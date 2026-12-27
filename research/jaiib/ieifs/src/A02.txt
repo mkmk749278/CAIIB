@@ -71,11 +71,11 @@ A dividend is a gift from the numbers. But it is only paid if these young people
 Now, how do others see us? Every year the World Bank puts all countries into four boxes. Low income, lower middle, upper middle, and high. || WORLD BANK: 4 income groups: low · lower-middle · upper-middle · high
 And what does it look at? Only the income for one person. It is called gross national income per capita, and it is almost the same as GDP per person. It only adds what our people earn abroad, and takes away what foreigners earn here. || Measured by GNI PER CAPITA (gross national income per person)
 India is in the second box from below. A lower middle income country. || India: LOWER-MIDDLE-INCOME
-Here is something to think about. India is the fourth largest economy in the world, and Switzerland is far behind. Still, Switzerland is in the top box, and India is not. How is that possible? || 4th largest, but not in the top box: why? || 7
+Here is something to think about. India is the fourth largest economy in the world, and Switzerland is far behind. Still, Switzerland is in the top box, and India is not. How is that possible? || 4th largest, but not in the top box: why? || 8
 Because the boxes ask about one person, not about the total. Few Swiss share a small pot, but each of them gets a full plate. || The boxes look at one person, not at the total
 What else do you find in a country that is still developing? Low productivity. A population that grows fast, with most of it on the land. Poverty, and unemployment that does not go away with the next good harvest. || DEVELOPING: low income and productivity · fast population growth · many on the land · poverty, structural unemployment
 Unemployment that is built into the way a country works is called structural. The skills of the people and the jobs of the time do not fit together. || STRUCTURAL UNEMPLOYMENT: skills and jobs do not match
-A paper gives four signs. Low income per person. Most workers on the land. Many different industries with the newest technology. Structural unemployment. Which one does not belong to a developing country? || Which sign does not belong? || 7
+A paper gives four signs. Low income per person. Most workers on the land. Many different industries with the newest technology. Structural unemployment. Which one does not belong to a developing country? || Which sign does not belong? || 8
 The newest technology in many industries. That is what a developed country looks like. || Many industries, advanced technology = DEVELOPED
 How poor is poor? For that the World Bank draws a line at three dollars a day for one person. In an older book it is two dollars fifteen. Below this line live about five in a hundred Indians. || EXTREME POVERTY: 3.00 dollars a day (old: 2.15) · India 5.3% (2022-23)
 Can a country leave this group? It depends on many things at once. If prices run away, or the population grows faster than the output, everybody becomes poorer. If people save, and the country sells more abroad, it moves up. So if a paper gives you such a list and asks which one does not matter, the answer is, none of them. || Inflation · population · trade balance · savings · government spending: ALL matter
@@ -95,18 +95,18 @@ The second note. A power company asks for a loan, and he has put it under servic
 No. Electricity, gas and water supply belong to the secondary sector. It feels strange, and that is exactly why it is asked. || Electricity, gas, water = SECONDARY
 The third note. A family of five works on a plot that three could harvest. He writes, no unemployment in this family. Is he right? || Note 3: five on a plot for three. "No unemployment"? || 6
 No. Two of them are in disguised unemployment. If they left, the harvest would stay the same. || Two are in disguised unemployment
-And the last note. India is rich, so the World Bank has it in the group upper middle income. Farida puts her pen down. Which group is right? || Note 4: "upper-middle income"? || 5
+And the last note. India is rich, so the World Bank has it in the group upper middle income. Farida puts her pen down. Which group is right? || Note 4: "upper-middle income"? || 6
 Lower middle income. The upper one is the next box, and India is not there yet. || LOWER-middle income
 ## Five questions, the way the paper asks them
 And now five short ones, as they come in the paper. First. In the last thirty years, how much of India's GVA came from industry? Ten to fifteen per cent, twenty-five to thirty, or fifty to sixty? || 1. Industry's share for thirty years? || 6
 Twenty-five to thirty. Fifty to sixty is the piece that belongs to services. || 25 to 30%
-Second. Which sector's share in the output has gone down, decade after decade? || 2. Whose share keeps falling? || 5
+Second. Which sector's share in the output has gone down, decade after decade? || 2. Whose share keeps falling? || 6
 Agriculture, the primary sector. || PRIMARY (agriculture)
 Third. On what basis does the World Bank put countries into its groups? || 3. The World Bank's basis? || 6
 Gross national income per capita, the income for one person. || GNI PER CAPITA
-Fourth. By which year does India want to be a developed nation? || 4. Viksit Bharat: the year? || 5
+Fourth. By which year does India want to be a developed nation? || 4. Viksit Bharat: the year? || 6
 Twenty forty-seven. || 2047
-Fifth. India has government steel plants and private steel plants at the same time. What is the name for such an economy? || 5. Public and private together? || 5
+Fifth. India has government steel plants and private steel plants at the same time. What is the name for such an economy? || 5. Public and private together? || 6
 A mixed economy. || MIXED ECONOMY
 ## From memory
 Before we go, build the whole thing once more in your head, like a house with three floors. What work is done on each floor, primary, secondary and tertiary? || M: WHAT KIND OF ECONOMY → THREE SECTORS: primary (nature, mines) under 20% · secondary (makes, power, building) about 25% · tertiary (services) over 55% → JOBS: farming about 43% · disguised unemployment → THE JUMP: farm to services → KIND: mixed · low per person · unequal · demographic dividend → WORLD BANK: 4 groups · GNI per capita · lower-middle → 2047: Yuva, Garib, Mahilayen, Annadata || 12

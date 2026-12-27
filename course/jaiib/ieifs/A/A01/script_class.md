@@ -70,7 +70,7 @@ N014 · So India sold much more to the world than it bought. When a country sell
 
 N015 · A small question for you. A trader's ship leaves Surat full of cloth in the year seventeen hundred, and comes back almost empty, with only one heavy chest. What is in the chest?
 
-> 1 C: "What is in the chest?" · H: 5 s
+> 1 C: "What is in the chest?" · H: 6 s
 
 N016 · Bullion, gold and silver. The cloth went out, and there was not much to bring back except the money.
 
@@ -128,7 +128,7 @@ N028 · Put it together, and you understand Maddison's second figure. In sevente
 
 N029 · Now you. A question paper gives three effects of colonial rule. Capital and raw material went to Britain without a return. The social sector was neglected. And, thanks to the railways and schools, the country had a high-quality labour force. Which one is false?
 
-> 1 C: "Which effect is false?" · H: 6 s
+> 1 C: "Which effect is false?" · H: 8 s
 
 N030 · The labour force. It sounds friendly, and that is why it is offered. But when five out of six people cannot read, nobody can call it high quality.
 
@@ -174,7 +174,7 @@ N039 · In the nineteen eighties the train became faster. Some licences were rem
 
 N040 · Mythili gets a slip of paper from Anusuya. A student writes that the Hindu rate of growth describes the years nineteen eighty to eighty-five. Right or wrong, and why?
 
-> 1 C: ""Hindu rate of growth = 1980 to 1985"?" · H: 6 s
+> 1 C: ""Hindu rate of growth = 1980 to 1985"?" · H: 8 s
 
 N041 · Wrong. By then the train was already running faster. The slow years are the three decades before, up to nineteen eighty.
 
@@ -214,228 +214,232 @@ N049 · When a paper asks for the LPG phase in years, it means the time from nin
 
 > 1 C: "The LPG phase: 1992 to 2008"
 
-N050 · Why does it end there? Because of what happened next. In its last years, from two thousand and three on, India grew by almost nine per cent a year. The slow train had become an express.
+N050 · Why ninety-two? Because that was the first full year after the reforms of July. The middle of this time was not easy. In nineteen ninety-seven a crisis began in Thailand and ran through half of Asia, and India was only touched by it.
+
+> 1 C: "1997: Asian financial crisis (from Thailand)"
+
+N051 · But from two thousand and three on, India grew by almost nine per cent a year. The slow train had become an express.
 
 > 1 C: "2003-04 to 2007-08: more than 8.5% a year"
 
-N051 · Then, in two thousand and eight, big banks in America failed, and the whole world stopped lending and buying. The global financial crisis. India's growth fell below seven per cent, but it did not stop.
+N052 · Then, in two thousand and eight, big banks in America failed, and the whole world stopped lending and buying. The global financial crisis. India's growth fell below seven per cent, but it did not stop.
 
 > 1 C: "2008: GLOBAL FINANCIAL CRISIS · India's growth 6.7% in 2008-09"
 
-N052 · Now we can cut the road after independence into four pieces. The slow, planned years. The eighties, when things loosened. The reforms from nineteen ninety-one. And the time since two thousand and eight, with shocks from outside, phones that pay, and a virus.
+N053 · Now we can cut the road after independence into four pieces. The slow, planned years. The eighties, when things loosened. The reforms from nineteen ninety-one. And the time since two thousand and eight, with one shock after another from outside, and at the end the pandemic.
 
 > 1 C: "FOUR PHASES: 1951-80 · the 1980s · from 1991 · from 2008 (some papers: before 1947 · 1947-91 · 1991-2010 · after 2010)"
 
-N053 · Your turn. Four storms, and I give them to you in the wrong order. The virus of twenty twenty. The Asian financial crisis, which began in Thailand in nineteen ninety-seven. The global financial crisis. India's own balance of payments crisis. What is the right order, the oldest first?
+N054 · Your turn. Four storms, and I give them to you in the wrong order. The pandemic. The Asian financial crisis, the one from Thailand. The global financial crisis. India's own balance of payments crisis. What is the right order, the oldest first?
 
 > 1 C: "Put four crises in order, oldest first" · H: 12 s
 
-N054 · India's balance of payments crisis, nineteen ninety-one. The Asian crisis, nineteen ninety-seven. The global crisis, two thousand and eight. And then the virus, twenty twenty.
+N055 · India's balance of payments crisis, nineteen ninety-one. The Asian crisis, nineteen ninety-seven. The global crisis, two thousand and eight. And then the pandemic, twenty twenty.
 
 > 1 C: "1991 India's BoP → 1997 Asia → 2008 global → 2020 COVID-19"
 
-N055 · The virus was the hardest blow. In that year the economy did not grow slowly, it became smaller, by almost six per cent. The year after, it grew by nine.
+N056 · The pandemic was the hardest blow. In that year the economy did not grow slowly, it became smaller, by almost six per cent. The year after, it grew by nine.
 
 > 1 C: "2020-21: minus 5.8% · 2021-22: plus 9.1% (2011-12 base)"
 
-N056 · And today? In twenty twenty-five to twenty-six the real GDP grew by seven point seven per cent. Real means that higher prices are taken out, so only the additional goods are counted.
+N057 · And today? In twenty twenty-five to twenty-six the real GDP grew by seven point seven per cent. Real means that higher prices are taken out, so only the additional goods are counted.
 
 > 1 C: "2025-26: REAL GDP +7.7% (nominal +8.9%, real GVA +7.9%) · July to September 2026: +7.9%"
 
-N057 · One more change, because old books will be wrong here. Growth is always compared with the prices of one fixed year, the base year. Since February twenty twenty-six, that year is twenty twenty-two to twenty-three. In an old book you will read twenty eleven to twelve.
+N058 · One more change, because old books will be wrong here. Growth is always compared with the prices of one fixed year, the base year. Since February twenty twenty-six, that year is twenty twenty-two to twenty-three. In an old book you will read twenty eleven to twelve.
 
 > 1 C: "BASE YEAR of GDP: 2022-23 (since 27 February 2026) · old: 2011-12"
 
 ## Two cuttings, one country
 
-N058 · Now back to the table, where two cuttings are still waiting. Third or fourth? Anusuya takes Mythili out to Jamna Bai's tea stall in front of the station.
+N059 · Now back to the table, where two cuttings are still waiting. Third or fourth? Anusuya takes Mythili out to Jamna Bai's tea stall in front of the station.
 
 > 1 C: "Third or fourth? Ask at the tea stall"
 
-N059 · How much is a tea? Ten rupees. And what does a cup of tea cost in New York? Mythili looks it up. About three dollars.
+N060 · How much is a tea? Ten rupees. And what does a cup of tea cost in New York? Mythili looks it up. About three dollars.
 
 > 1 C: "Itarsi: Rs 10 · New York: 3 dollars (illustration)"
 
-N060 · Now suppose one dollar costs ninety rupees in the bank. Jamna Bai's ten rupees are then only eleven American cents. For that, nobody in New York would even give you the empty cup.
+N061 · Now suppose one dollar costs ninety rupees in the bank. Divide Jamna Bai's ten rupees by ninety, and her tea costs only eleven American cents. For that, nobody in New York would even give you the empty cup.
 
 > 1 C: "Rs 10 at Rs 90 a dollar = about 11 cents"
 
-N061 · But it is the same tea. It makes the same tired man happy. So if we change all Indian output into dollars at the bank's rate, India looks smaller than it is, because most things are cheap here.
+N062 · But it is the same tea. It makes the same tired man happy. So if we change all Indian output into dollars at the bank's rate, India looks smaller than it is, because most things are cheap here.
 
 > 1 C: "Same tea, but it looks smaller in dollars"
 
-N062 · There are two ways to measure, then. The first one simply uses the bank's exchange rate. Books call it nominal GDP in dollars. In this list India is the fourth largest economy, with about four and a half trillion dollars.
+N063 · There are two ways to measure, then. The first one simply uses the bank's exchange rate. Books call it nominal GDP in dollars. In this list India is the fourth largest economy, with about four and a half trillion dollars.
 
 > 1 C: "NOMINAL, at the exchange rate: 4th · about 4.51 trillion dollars (2026)"
 
-N063 · We passed Britain some years ago, and we came to the fourth place in twenty twenty-five. A book that says fifth is simply old.
+N064 · We passed Britain some years ago, and we came to the fourth place in twenty twenty-five. A book that says fifth is simply old.
 
 > 1 C: "Old books: 5th. Projected: 3rd by 2030, 7.3 trillion dollars"
 
-N064 · The second way asks, how much tea, how much rice and how many haircuts can you really buy with that money? This is purchasing power parity, or PPP.
+N065 · The second way asks, how much tea, how much rice and how many haircuts can you really buy with that money? This is purchasing power parity, or PPP.
 
 > 1 C: "PPP = PURCHASING POWER PARITY: what the money can really buy"
 
-N065 · In this list India is third, with about twenty trillion dollars. Only China and the United States are ahead. Not Russia, although an option may say so.
+N066 · In this list India is third, with about twenty trillion dollars. Only China and the United States are ahead. Not Russia, although an option may say so.
 
 > 1 C: "By PPP: 3rd · about 20 trillion dollars · behind China and the USA"
 
-N066 · So both newspapers were right. They only forgot to say which list they meant. From today, Mythili never says third or fourth without the list.
+N067 · So both newspapers were right. They only forgot to say which list they meant. From today, Mythili never says third or fourth without the list.
 
 > 1 C: "Exchange rate: 4th · PPP: 3rd"
 
-N067 · How is PPP worked out? You fill the same basket in both countries. Rice, soap, a haircut, a bus ticket. Then you divide the cost of the basket here by the cost of the same basket there.
+N068 · How is PPP worked out? You fill the same basket in both countries. Rice, soap, a haircut, a bus ticket. Then you divide the cost of the basket here by the cost of the same basket there.
 
 > 1 C: "PPP rate = cost of the basket in India ÷ cost of the same basket in the USA"
 
-N068 · Try it with small numbers. The basket costs two thousand rupees in Itarsi, and one hundred dollars in New York. How many rupees have the same buying power as one dollar?
+N069 · Try it with small numbers. The basket costs two thousand rupees in Itarsi, and one hundred dollars in New York. How many rupees have the same buying power as one dollar?
 
 > 1 C: "Rs 2,000 here, 100 dollars there: the PPP rate?" · H: 10 s
 
-N069 · Twenty rupees. Two thousand divided by one hundred. In the bank you pay ninety for a dollar, but at the stall twenty rupees already do the work of one.
+N070 · Twenty rupees. Two thousand divided by one hundred. In the bank you pay ninety for a dollar, but at the stall twenty rupees already do the work of one.
 
 > 1 C: "2000 ÷ 100 = Rs 20 for one dollar"
 
-N070 · Mythili is proud now. Third in the world, she says, so we are rich. Jamna Bai laughs so much that she spills the milk. Why does she laugh?
+N071 · Mythili is proud now. Third in the world, she says, so we are rich. Jamna Bai laughs so much that she spills the milk. Why does she laugh?
 
-> 1 C: "Third in the world. So are we rich?" · H: 6 s
+> 1 C: "Third in the world. So are we rich?" · H: 8 s
 
-N071 · Because the big total has to be shared by more than a hundred and forty crore people. Divide it, and India falls far down the list. A large family with a large pot is not the same as a full plate.
+N072 · Because the big total has to be shared by more than a hundred and forty crore people. Divide it, and India falls far down the list. A large family with a large pot is not the same as a full plate.
 
 > 1 C: "Total ÷ a very large population = low PER CAPITA INCOME (income per person)"
 
-N072 · So keep the two reasons apart. The total is high because we are many, and because things are cheap here. The income for one person is low because we are many.
+N073 · So keep the two reasons apart. The total is high because we are many, and because things are cheap here. The income for one person is low because we are many.
 
 > 1 C: "High total: many people, low prices. Low per person: many people"
 
-## Two small things on the way back
+## On the way back
 
-N073 · On the way back Mythili asks a question. Which country became industrial the fastest? China, says Anusuya. It opened its market at the end of the seventies, and then grew faster and for longer than any other country on that road.
+N074 · On the way back Mythili is still thinking about the two countries ahead of us. America has been rich for a long time. But how did China get there so quickly? By building factories, says Anusuya. No country has ever become industrial faster. It opened its market at the end of the seventies, and then grew faster and for longer than any other country on that road.
 
 > 1 C: "Fastest growth while becoming industrial: CHINA"
 
-N074 · And India took another road. It went from the field almost straight to the office. We will look at that next time.
+N075 · And India took another road. It went from the field almost straight to the office. We will look at that next time.
 
 > 1 C: "India: from farming almost straight to services"
 
-N075 · The other small thing is a short name, ISEC. In Bengaluru there is an institute that studies villages, poverty and planning. Institute for Social and Economic Change. Professor VKRV Rao founded it in nineteen seventy-two.
+N076 · Somebody has to study all this, why one country runs and the other walks, and why a village stays poor. In Bengaluru there is an institute for it, and its name has come up in the exam. The Institute for Social and Economic Change, ISEC. Professor VKRV Rao founded it in nineteen seventy-two.
 
 > 1 C: "ISEC = INSTITUTE FOR SOCIAL AND ECONOMIC CHANGE, Bengaluru (1972, Prof. V.K.R.V. Rao)"
 
-N076 · At the bank you will meet the same short name on a paper from a khadi society. There it is a certificate for a cheaper loan, and we will come to it later in this module.
+N077 · In the bank you will meet the same four letters once more, for something quite different. There ISEC is a certificate that gives khadi weavers a cheaper loan. So look first who is talking, a professor or a weaver.
 
 > 1 C: "The other ISEC: Interest Subsidy Eligibility Certificate (khadi)"
 
 ## Umaria, Johila Bank
 
-N077 · Let us see if it also works two hundred kilometres further east. In Umaria, at Johila Bank, two trainees are preparing a wall poster for the school next door. Ilma writes, and Tarun checks.
+N078 · Now let us try everything that you have learned today, in another town. In Umaria, at Johila Bank, two trainees are preparing a wall poster for the school next door. Ilma writes, and Tarun checks.
 
 > 1 C: "Johila Bank, Umaria: a poster for the school"
 
-N078 · Ilma's first line says, India is the fifth largest economy, at the exchange rate. What should Tarun write above it?
+N079 · Ilma's first line says, India is the fifth largest economy, at the exchange rate. What should Tarun write above it?
 
-> 1 C: "Line 1: "5th largest, at the exchange rate"" · H: 5 s
+> 1 C: "Line 1: "5th largest, at the exchange rate"" · H: 6 s
 
-N079 · Fourth. Fifth was right a few years ago, and it is still in many books. Third would also be wrong here, because the line says at the exchange rate.
+N080 · Fourth. Fifth was right a few years ago, and it is still in many books. Third would also be wrong here, because the line says at the exchange rate.
 
 > 1 C: "4th (since 2025). "3rd" belongs to PPP"
 
-N080 · Her second line says, the reforms of nineteen ninety-one began because the farmers had lost their harvest. What was the real reason?
+N081 · Her second line says, the reforms of nineteen ninety-one began because the farmers had lost their harvest. What was the real reason?
 
 > 1 C: "Line 2: why did the reforms begin?" · H: 6 s
 
-N081 · A balance of payments crisis. The country had almost no foreign money left to pay for its imports. A bad harvest hurts, but it did not cause this.
+N082 · A balance of payments crisis. The country had almost no foreign money left to pay for its imports. A bad harvest hurts, but it did not cause this.
 
 > 1 C: "The balance of payments crisis of 1991"
 
-N082 · The third line says, under colonial rule India sold finished cloth and bought raw cotton. Tarun turns the paper around twice. What is wrong?
+N083 · The third line says, under colonial rule India sold finished cloth and bought raw cotton. Tarun turns the paper around twice. What is wrong?
 
 > 1 C: "Line 3: "sold finished cloth, bought raw cotton"" · H: 6 s
 
-N083 · It is the wrong way round. India sold the raw cotton and bought the finished cloth. That turn is what de-industrialisation means.
+N084 · It is the wrong way round. India sold the raw cotton and bought the finished cloth. That turn is what de-industrialisation means.
 
 > 1 C: "Raw cotton out, finished cloth in"
 
-N084 · And the last line. A committee gave the name Hindu rate of growth. Tarun smiles, because this one he knows. Who was it really?
+N085 · And the last line. A committee gave the name Hindu rate of growth. Tarun smiles, because this one he knows. Who was it really?
 
-> 1 C: "Line 4: "A committee coined the term"" · H: 5 s
+> 1 C: "Line 4: "A committee coined the term"" · H: 6 s
 
-N085 · One man, Professor Raj Krishna. An option with a committee looks more official, and that is all it has.
+N086 · One man, Professor Raj Krishna. A committee only sounds more official.
 
 > 1 C: "One economist: Raj Krishna"
 
 ## Five questions, the way the paper asks them
 
-N086 · Five questions now, all on things that we have talked about and not yet tested. First. Which economist gives us the long-run estimates of India's share in world output?
+N087 · Now five quick ones, for the things that we have not asked yet. First. Which economist gives us the long-run estimates of India's share in world output?
 
-> 1 C: "1. Whose long-run GDP estimates?" · H: 5 s
+> 1 C: "1. Whose long-run GDP estimates?" · H: 6 s
 
-N087 · Angus Maddison.
+N088 · Angus Maddison.
 
 > 1 C: "ANGUS MADDISON"
 
-N088 · Second. Who wrote Poverty and Un-British Rule in India, and which idea is it famous for?
+N089 · Second. Who wrote Poverty and Un-British Rule in India, and which idea is it famous for?
 
 > 1 C: "2. The author, and the idea?" · H: 8 s
 
-N089 · Dadabhai Naoroji, and the drain of wealth.
+N090 · Dadabhai Naoroji, and the drain of wealth.
 
 > 1 C: "DADABHAI NAOROJI · DRAIN OF WEALTH"
 
-N090 · Third. An examiner offers three periods for the LPG phase. From nineteen ninety-two to two thousand and eight. From two thousand and eight to twenty thirteen. After twenty fourteen. Which one?
+N091 · Third. An examiner offers three periods for the LPG phase. From nineteen ninety-two to two thousand and eight. From two thousand and eight to twenty thirteen. After twenty fourteen. Which one?
 
 > 1 C: "3. The LPG phase?" · H: 6 s
 
-N091 · The first. After two thousand and eight, the global crisis had already changed the picture.
+N092 · The first. After two thousand and eight, the global crisis had already changed the picture.
 
 > 1 C: "1992 to 2008"
 
-N092 · Fourth. Which statement is wrong? Pre-British villages were largely self-sufficient. Exports were paid for in bullion. India had to import most of its cloth.
+N093 · Fourth. Which statement is wrong? Pre-British villages were largely self-sufficient. Exports were paid for in bullion. India had to import most of its cloth.
 
-> 1 C: "4. Which is wrong, for the time before the British?" · H: 7 s
+> 1 C: "4. Which is wrong, for the time before the British?" · H: 8 s
 
-N093 · The last one. Cloth was exactly what India sold.
+N094 · The last one. Cloth was exactly what India sold.
 
 > 1 C: "Wrong: "imported most of its cloth""
 
-N094 · Fifth. What is the base year of India's GDP series now?
+N095 · Fifth. What is the base year of India's GDP series now?
 
-> 1 C: "5. The base year now?" · H: 5 s
+> 1 C: "5. The base year now?" · H: 6 s
 
-N095 · Twenty twenty-two to twenty-three. If only twenty eleven to twelve is in your head, the old book has won.
+N096 · Twenty twenty-two to twenty-three. If only twenty eleven to twelve is in your head, the old book has won.
 
 > 1 C: "2022-23"
 
 ## From memory
 
-N096 · Close your eyes for a moment, and tell this story to a friend who missed the class. Start in seventeen hundred. How much of the world's output came from India, and how much was left by nineteen fifty?
+N097 · Close your eyes for a moment, and tell this story to a friend who missed the class. Start in seventeen hundred. How much of the world's output came from India, and how much was left by nineteen fifty?
 
 > 1 M: INDIA'S ECONOMIC ROAD → BEFORE 1947: Maddison 1700 about 24% · villages, muslin, bullion · de-industrialisation · drain: Naoroji · 1950 about 4% → 1951-80: planned · 3.5% · Raj Krishna → 1980s: looser, above 5% → 1991: BoP crisis · L P G · 1992-2008 → SINCE 2008: 2008 crisis · 2020 virus · base year 2022-23 → RANK: exchange rate 4th · PPP 3rd · per person low · H: 8 s
 
-N097 · About a quarter, and then about four per cent.
+N098 · About a quarter, and then about four per cent.
 
 > 1 C: "About 24% → about 4%"
 
-N098 · And what is a labour-intensive industry, the kind that Raj Krishna wanted?
+N099 · And what is a labour-intensive industry, the kind that Raj Krishna wanted?
 
 > 1 C: "Labour-intensive means?" · H: 6 s
 
-N099 · One that needs many hands, such as the small workshops in a village.
+N100 · One that needs many hands, such as the small workshops in a village.
 
 > 1 C: "It needs many hands"
 
-N100 · And one last thing for your friend. What do you divide by what, to get a PPP rate?
+N101 · And one last thing for your friend. What do you divide by what, to get a PPP rate?
 
 > 1 C: "The PPP rate = ? ÷ ?" · H: 6 s
 
-N101 · The cost of the basket here, divided by the cost of the same basket there.
+N102 · The cost of the basket here, divided by the cost of the same basket there.
 
 > 1 C: "Basket here ÷ basket there"
 
-N102 · Now a question to take home. Walk through any Indian town in the morning. Which work do most people do, and which work earns the most rupees? Is it the same work?
+N103 · Now a question to take home. Walk through any Indian town in the morning. Which work do most people do, and which work earns the most rupees? Is it the same work?
 
 > 1 C: "Which work has the most people, and which one the most rupees?"
 
-N103 · Jamna Bai sends the boy after us, because Anusuya has forgotten to pay. Ten rupees. Or eleven cents, says Mythili, and she runs back with the coin.
+N104 · Jamna Bai sends the boy after us, because Anusuya has forgotten to pay. Ten rupees. Or eleven cents, says Mythili, and she runs back with the coin.
 
 > 1 C: "Ten rupees"
