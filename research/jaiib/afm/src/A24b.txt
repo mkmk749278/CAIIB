@@ -40,7 +40,7 @@ Nine hundred. And Kabir's is one thousand eight hundred. || 900 · Kabir 1,800
 Three months go by. Marimuthu has to pay the whole ninety thousand to the bank, for he is the acceptor. So Kabir must bring him his part before that day. How much? || Before the due date, Kabir brings his part: how much? || 11
 Sixty thousand. Two thirds of ninety thousand, not of what the bank paid. || 90,000 × 2/3 = Rs 60,000 (of the FULL bill)
 Check it. Kabir had fifty-eight thousand two hundred and gives sixty thousand. The difference is one thousand eight hundred, his part of the cost. It fits. || 60,000 − 58,200 = 1,800 = his discount
-And the entries? Exactly those of a trade bill. Bills receivable, bills payable, discount. Nothing new. || ENTRIES: the SAME as for a trade bill
+And what about the accounting entries? They are the exact same as a trade bill, using bills receivable, bills payable, and discount accounts. || ENTRIES: the SAME as for a trade bill
 The entries for accommodation bills are different from those for trade bills. True or false? || Different entries from a trade bill: true? || 7
 False. || FALSE: the same
 ## Why Zakira says no
@@ -51,10 +51,10 @@ Marimuthu pushes the napkin back. Kabir will ask for a small loan in the normal 
 Which papers show a banker that a bill has a real sale behind it? || Real sale: which papers show it? || 9
 The invoice and the transport document. || INVOICE · TRANSPORT DOCUMENT
 ## Two books for bills
-That covers accommodation bills. Now let us come over to Ponnusamy for our second topic: before a festival a trader may hold forty bills, each with a different due day. || forty bills, forty due dates
+That covers accommodation bills. Next, imagine a trader who holds forty real or favour bills before a festival, each with a different due day, and needs a neat way to track them. || forty bills, forty due dates
 So he keeps a book for the bills that he received. The bills receivable book. And another for the bills that he accepted. The bills payable book. || BILLS RECEIVABLE BOOK: bills received · BILLS PAYABLE BOOK: bills accepted
 You remember day books, like the sales book. These two work the same way. They are books of first entry, not ledger accounts. || SUBSIDIARY books = books of ORIGINAL ENTRY
-In the bills receivable book, each customer is credited on his own page at once. And at the month end, the total goes in one line to the debit of bills receivable. || B/R BOOK: each debtor Cr at once · periodic TOTAL → Dr of BILLS RECEIVABLE A/c
+In the bills receivable book, each customer's account is credited individually right away. Then at the month end, the total goes in one line to the debit of the bills receivable account. || B/R BOOK: each debtor Cr at once · periodic TOTAL → Dr of BILLS RECEIVABLE A/c
 In the bills payable book, each supplier is debited at once. Where does the total go? || B/P BOOK: each creditor Dr at once · TOTAL → ? || 9
 To the credit of bills payable. || → Cr of BILLS PAYABLE A/c
 What goes into the columns? The date, the names, the term, the due date with days of grace, the amount, and a final remarks column showing what happened to it. || COLUMNS: date · names · term · DUE DATE (with 3 days of grace) · amount · REMARKS: honoured, discounted, endorsed, dishonoured
@@ -64,7 +64,7 @@ In the bills receivable book. || BILLS RECEIVABLE BOOK
 The total of the bills receivable book. Is it posted to the debit or to the credit of the bills receivable account? || B/R book TOTAL: debit or credit? || 7
 To the debit. || DEBIT
 ## The last day of the year
-One thing is left, and it belongs only to banks. On the first of March, our bank discounted Sankari's bill. Three months, and we wrote one thousand eight hundred as income on that day. || Discounted 1 MARCH · 3 months · income Rs 1,800
+One last rule belongs only to banks at year end: suppose on the first of March, our bank discounted Sankari's three-month bill and booked one thousand eight hundred as income right away. || Discounted 1 MARCH · 3 months · income Rs 1,800
 But our year ends on the thirty-first of March. Of these three months, how many belong to this year? || How many of the 3 months belong to this year? || 7
 Only one. || 1 (March) · next year: April, May
 So two thirds of the discount are not earned yet. How much is that? || Not yet earned: 2/3 of 1,800? || 8

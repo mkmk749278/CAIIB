@@ -154,7 +154,7 @@ N034 · These three have a common name. Negotiable instruments. The word means t
 
 > 1 C: "NEGOTIABLE INSTRUMENTS: pass on the paper = pass on the right"
 
-N035 · The Act of eighteen eighty-one names exactly three: promissory note, bill of exchange, and cheque, payable to a named person, called order, or to whoever holds it, called bearer.
+N035 · The Act of eighteen eighty-one names exactly three: promissory note, bill of exchange, and cheque. Each can be payable to a named person, called order, or to whoever holds it, called bearer.
 
 > 1 C: "NEGOTIABLE INSTRUMENTS ACT, 1881: NOTE · BILL · CHEQUE"
 
@@ -174,7 +174,7 @@ N039 · The fixed deposit receipt.
 
 > 1 C: "FIXED DEPOSIT RECEIPT"
 
-N040 · One more cheque-like paper you may see in the exam is a traveller's cheque: a bank sells it for a fixed amount before a journey, and you sign it once when you buy it and once more in front of the person who pays you.
+N040 · Before we leave cheques, remember one cheque-like paper from the exam, a traveller's cheque: a bank sells it for a fixed amount before a journey, and you sign it once when you buy it and once more in front of the person who pays you.
 
 > 1 C: "TRAVELLER'S CHEQUE: prepaid, fixed amount, TWO signatures: when bought, when cashed"
 
@@ -184,7 +184,7 @@ N041 · Sankari has really sold pickles. So her bill is a trade bill. If two fri
 
 > 1 C: "TRADE BILL: real sale · ACCOMMODATION BILL: no sale, only to raise money"
 
-N042 · Also remember a one-line term from history: Indian traders used such papers long before the English law came, and they called them hundis.
+N042 · Before English law came to India, Indian traders already used similar credit papers, and they called them hundis.
 
 > 1 C: "HUNDI: old Indian credit paper"
 
@@ -234,11 +234,11 @@ N053 · An endorsement.
 
 > 1 C: "ENDORSEMENT"
 
-N054 · While we are speaking of writing on cheques and bills, remember crossing on cheques: two parallel lines across the face mean the money goes only through a bank, which is called a general crossing.
+N054 · Endorsement is written on the back, and there is also a marking on the face of a cheque called crossing: two parallel lines mean the money goes only through a bank, which is a general crossing.
 
 > 1 C: "TWO LINES → GENERAL CROSSING → pay only through a bank"
 
-N055 · With the name of a bank across it, it is a special crossing, and then not even the lines are necessary.
+N055 · If you write the name of a specific bank across the face, it is a special crossing, and then the two parallel lines are not even needed.
 
 > 1 C: "NAME of a BANK → SPECIAL CROSSING (lines not necessary)"
 

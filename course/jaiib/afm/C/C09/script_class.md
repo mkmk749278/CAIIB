@@ -64,7 +64,7 @@ N013 · Thirteen thousand six hundred and eighty rupees.
 
 > 1 C: "57,000 × 8 × 3 ÷ 100 = Rs 13,680"
 
-N014 · And what does the interest in the third year look like, compared with the first year?
+N014 · And how does the interest in the third year compare with the first year?
 
 > 1 C: "SIMPLE INTEREST: year 3 compared with year 1?" · H: 7 s
 
@@ -156,7 +156,7 @@ N035 · On your calculator it is quick. Ten per cent means times one point one. 
 
 > 1 C: "1.1 × 1.1 × 1.1 = 1.331"
 
-N036 · Multiply it by the principal, and you have the amount. The formula says, principal times one plus r, to the power of n.
+N036 · Multiply it by the principal, and you have the amount. The formula says, principal times one plus r, to the power of n, where r is the rate written as a decimal, like zero point one for ten per cent.
 
 > 1 C: "AMOUNT = P × (1 + r)ⁿ"
 
@@ -190,7 +190,7 @@ N043 · One point zero five times one point zero five is one point one zero two 
 
 > 1 C: "1.05 × 1.05 = 1.1025 → 11,02,500"
 
-N044 · For five years, multiply by one point zero five five times. You get about twelve lakh seventy-six thousand.
+N044 · For five years, multiply by one point zero five, five separate times. You get about twelve lakh seventy-six thousand.
 
 > 1 C: "1.05⁵ = 1.27628 → 12,76,282"
 
@@ -202,7 +202,7 @@ N046 · And how many lived there three years ago? Now you go back in time, so yo
 
 > 1 C: "PAST: DIVIDE"
 
-N047 · One point zero five three times is one point one five seven six. Ten lakh divided by that is about eight lakh sixty-four thousand.
+N047 · One point zero five, multiplied by itself three times, is one point one five seven six. Ten lakh divided by that is about eight lakh sixty-four thousand.
 
 > 1 C: "10,00,000 ÷ 1.157625 = 8,63,838"
 
@@ -244,7 +244,7 @@ N056 · What a sum of today will be worth later is its future value. You get it 
 
 > 1 C: "FUTURE VALUE: today → later = COMPOUNDING (×)"
 
-N057 · What a sum of later is worth today is its present value. You get it by discounting, by dividing.
+N057 · What a future sum is worth today is its present value. You get it by discounting, by dividing.
 
 > 1 C: "PRESENT VALUE: later → today = DISCOUNTING (÷)"
 
@@ -298,7 +298,7 @@ N069 · If prices rise by five per cent in the same year, only about three per c
 
 > 1 C: "REAL RATE ≈ NOMINAL − INFLATION = 8 − 5 = 3%"
 
-N070 · The nominal rate also does not tell you how often interest is added in a year. That is our topic for the next class.
+N070 · Remember that the word nominal has one more use in banking: it also does not show how often interest is compounded within a year, which we will cover in the next class.
 
 > 1 C: "NOMINAL also ignores: how OFTEN it is compounded"
 

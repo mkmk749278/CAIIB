@@ -95,13 +95,13 @@ On TReDS, who can be the seller of a bill? || TREDS: SELLER = ? || 7
 Only a micro, small or medium enterprise. || MSME
 ## Perambalur, Marudaiyar Bank
 Now let us test you in Perambalur, in the maize country. At Marudaiyar Bank, George sorts requests, and Selvanayaki asks him, which way fits? || Marudaiyar Bank, Perambalur
-A listed company with a very good rating needs twenty crore for sixty days, without security. || LISTED, top RATING, 20 crore, 60 days, unsecured: = ? || 8
+A listed company with a very good rating needs twenty crore for sixty days, without security. What fits? || LISTED, top RATING, 20 crore, 60 days, unsecured: = ? || 8
 A commercial paper. || COMMERCIAL PAPER
-A maize mill has bills on forty shops. It wants money now, and nobody has time to run after the shops. || BILLS on 40 shops, wants COLLECTION too: = ? || 8
+A maize mill has bills on forty shops. It wants money now, and nobody has time to run after the shops. What fits here? || BILLS on 40 shops, wants COLLECTION too: = ? || 8
 Factoring. || FACTORING
-A small bolt maker has a bill on a government company, and several banks are to bid for it. || MSME, bill on a big buyer, banks BID: = ? || 7
+A small bolt maker has a bill on a government company, and several banks are to bid for it. Where does the bill go? || MSME, bill on a big buyer, banks BID: = ? || 7
 TReDS. || TREDS
-A machine goes to Kenya, and the buyer pays over four years with promissory notes. || EXPORT, 4 YEARS, PROMISSORY NOTES: = ? || 7
+A machine goes to Kenya, and the buyer pays over four years with promissory notes. What is this called? || EXPORT, 4 YEARS, PROMISSORY NOTES: = ? || 7
 Forfaiting. || FORFAITING
 ## Five questions, the way the paper asks them
 George closes the last file, and now five questions, the way the paper asks them. First. After how many days may a commercial paper be bought back at the earliest? || 1. CP BUYBACK: after ? || 7
@@ -116,7 +116,7 @@ Fifth. A limited liability partnership has a net worth of fifty crore. Can it is
 No. A hundred crore are needed. || NO: 100 CRORE
 ## From memory
 Six ways, and you walk through them once more. || M: PUBLIC DEPOSIT: 6 to 36 months → ICD: company to company, unsecured → RIGHTS DEBENTURES: own shareholders → COMMERCIAL PAPER: 5 lakh, 7 days to 1 year, A3, unsecured → FACTORING: 80%, collects · FORFAITING: exports, 100%, no recourse → TREDS: MSMEs
-Four facts about the commercial paper. Amount, time, rating, security. || CP: AMOUNT · TIME · RATING · SECURITY = ? || 13
+What are the four facts about the commercial paper, amount, time, rating and security? || CP: AMOUNT · TIME · RATING · SECURITY = ? || 13
 Five lakh. Seven days to one year. A three. And none. || Rs 5 LAKH · 7 DAYS to 1 YEAR · A3 · UNSECURED
 And factoring or forfaiting, which one is always without recourse? || always WITHOUT RECOURSE: which? || 7
 Forfaiting. || FORFAITING

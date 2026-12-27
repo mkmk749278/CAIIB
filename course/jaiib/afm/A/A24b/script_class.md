@@ -136,7 +136,7 @@ N030 · Check it. Kabir had fifty-eight thousand two hundred and gives sixty tho
 
 > 1 C: "60,000 − 58,200 = 1,800 = his discount"
 
-N031 · And the entries? Exactly those of a trade bill. Bills receivable, bills payable, discount. Nothing new.
+N031 · And what about the accounting entries? They are the exact same as a trade bill, using bills receivable, bills payable, and discount accounts.
 
 > 1 C: "ENTRIES: the SAME as for a trade bill"
 
@@ -176,7 +176,7 @@ N039 · The invoice and the transport document.
 
 ## Two books for bills
 
-N040 · That covers accommodation bills. Now let us come over to Ponnusamy for our second topic: before a festival a trader may hold forty bills, each with a different due day.
+N040 · That covers accommodation bills. Next, imagine a trader who holds forty real or favour bills before a festival, each with a different due day, and needs a neat way to track them.
 
 > 1 C: "forty bills, forty due dates"
 
@@ -188,7 +188,7 @@ N042 · You remember day books, like the sales book. These two work the same way
 
 > 1 C: "SUBSIDIARY books = books of ORIGINAL ENTRY"
 
-N043 · In the bills receivable book, each customer is credited on his own page at once. And at the month end, the total goes in one line to the debit of bills receivable.
+N043 · In the bills receivable book, each customer's account is credited individually right away. Then at the month end, the total goes in one line to the debit of the bills receivable account.
 
 > 1 C: "B/R BOOK: each debtor Cr at once · periodic TOTAL → Dr of BILLS RECEIVABLE A/c"
 
@@ -226,7 +226,7 @@ N051 · To the debit.
 
 ## The last day of the year
 
-N052 · One thing is left, and it belongs only to banks. On the first of March, our bank discounted Sankari's bill. Three months, and we wrote one thousand eight hundred as income on that day.
+N052 · One last rule belongs only to banks at year end: suppose on the first of March, our bank discounted Sankari's three-month bill and booked one thousand eight hundred as income right away.
 
 > 1 C: "Discounted 1 MARCH · 3 months · income Rs 1,800"
 

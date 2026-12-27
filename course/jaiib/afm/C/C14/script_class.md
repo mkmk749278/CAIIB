@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Two hundred crore rupees, cut into papers of a thousand each. Cousin Arul has brought one of them from Chennai, and it goes from hand to hand in Kuttalam. Aunt Valliammai smells at it.
+N001 · Two hundred crore rupees, cut into papers of a thousand each. Cousin Arul has brought one of them from Chennai, and it goes from hand to hand in Kuttalam. Aunt Valliammai sniffs it.
 
 > 1 C: "one paper: Rs 1,000 · from Arul's cement company"
 
@@ -86,7 +86,7 @@ N018 · And if the debentures can later be turned into shares, the general meeti
 
 > 1 C: "CONVERTIBLE into shares: SPECIAL RESOLUTION (75%)"
 
-N019 · What if the company does not pay on the day? Then the holders go to the Tribunal, and it can order the payment at once.
+N019 · What if the company does not pay on the day? Then the holders can go to the National Company Law Tribunal, and it can order payment at once.
 
 > 1 C: "NOT PAID → TRIBUNAL orders repayment"
 
@@ -188,7 +188,7 @@ N042 · One thousand and thirty-five.
 
 ## The big family
 
-N043 · Now to the brothers and sisters. The simplest is the plain vanilla bond. A fixed coupon, a fixed end, and nothing else. Like vanilla ice, no nuts, no sauce.
+N043 · Now to the brothers and sisters. The simplest is the plain vanilla bond. A fixed coupon, a fixed end, and nothing else. Like plain vanilla ice cream, no nuts, no sauce.
 
 > 1 C: "PLAIN VANILLA: fixed COUPON, fixed MATURITY, no options"
 
@@ -248,7 +248,7 @@ N057 · Last, whose name stands on it? Nobody's, on a bearer bond. Who holds it 
 
 > 1 C: "BEARER bond: no OWNER'S NAME · whoever holds it"
 
-N058 · On a registered bond the owner is written in a register.
+N058 · On a registered bond, the owner's name is recorded in a register.
 
 > 1 C: "REGISTERED bond: owner RECORDED"
 
@@ -388,7 +388,7 @@ N091 · Fifty rupees.
 
 > 1 C: "2,000 ÷ 40 = Rs 50"
 
-N092 · And on the fourth stands, the investor may return this bond after two years. What is the word?
+N092 · And on the fourth paper, it says the investor may return the bond after two years. What is the word?
 
 > 1 C: "the INVESTOR may return it: = ?" · H: 7 s
 
@@ -464,6 +464,6 @@ N109 · Aunt Valliammai wants to buy the paper. Then she hears that in the marke
 
 > 1 C: "FACE VALUE Rs 1,000 · MARKET PRICE Rs 950: why?"
 
-N110 · No, Aunty, it is not broken. It is only that others pay ten per cent now, and this one pays eight. How the price comes out of that, we will see next time.
+N110 · No, Aunty, it is not broken. It is only because new bonds in the market pay ten per cent now, while this one pays just eight. How the price comes out of that, we will see next time.
 
 > 1 C: "next: the VALUE of a bond"

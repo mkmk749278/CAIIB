@@ -12,14 +12,14 @@ How much will it be after four years, at eight per cent? You could count each pa
 Such a row of equal payments is an annuity. You will learn what it grows to, and what it is worth today. And you will see why it matters whether you pay on the first day or on the last. || ANNUITY: FUTURE VALUE · PRESENT VALUE · first day or last day?
 ## What an annuity is
 An annuity is a row of equal payments, at equal distances, for a fixed time. Five thousand, every year, four times. || ANNUITY = EQUAL payments · REGULAR intervals · FIXED number
-If the amounts differ, it is not an annuity. Then you must count each one alone. || unequal amounts ✗ → one by one
+If the amounts differ, it is not an annuity, and you have to calculate each payment separately. || unequal amounts ✗ → one by one
 The rate has to stay the same, too. If each year has another rate, you also go one by one. || changing rates → one by one
-A rate for a later period, which is hidden in today's rates, is called a forward rate. We will meet it again with the banks' own deals. || FORWARD RATE: rate for a FUTURE period, implied in today's rates
+By the way, in later classes we will also see a related term called a forward rate, which is a rate for a future period built into today's rates. || FORWARD RATE: rate for a FUTURE period, implied in today's rates
 Now the one question that decides everything. When do you pay, at the end of the year or at the beginning? || WHEN: END or BEGINNING?
 If the payment comes at the end of each period, it is an ordinary annuity. The instalment of a loan is like that. You get the loan today, and pay for the first time after a month. || ORDINARY ANNUITY: at the END · loan INSTALMENTS, bond INTEREST
 If it comes at the beginning, it is an annuity due. The rent is like that, or an insurance premium. First you pay, then you may live there. || ANNUITY DUE: at the BEGINNING · RENT, LEASE, INSURANCE PREMIUM
 And there is a third one, which never ends. This is a perpetuity. || PERPETUITY: never ENDS
-What is it worth today? Simply the payment, divided by the rate. A temple shall get eight thousand rupees every year for ever, at eight per cent. Then you need one lakh today. || PERPETUITY: VALUE TODAY = PAYMENT ÷ RATE = 8,000 ÷ 0.08 = Rs 1,00,000
+What is it worth today? Simply the payment, divided by the rate. Suppose a temple is to receive eight thousand rupees every year forever, at eight per cent. Then you need one lakh rupees today. || PERPETUITY: VALUE TODAY = PAYMENT ÷ RATE = 8,000 ÷ 0.08 = Rs 1,00,000
 Shop rent, paid on the first day of each month. Ordinary annuity, or annuity due? || SHOP RENT on day 1: which kind? || 7
 Annuity due. || ANNUITY DUE
 Interest on a bond, paid at the end of each half-year? || BOND INTEREST at the period end: which kind? || 7
@@ -30,7 +30,7 @@ Fifty thousand rupees. || 3,000 ÷ 0.06 = Rs 50,000
 Back to the tin that is now a bank account. Sankari pays at the end of each year, so it is an ordinary annuity. || Rs 5,000 at the END of each year · 8% · 4 years
 First the long way, so that you believe the short one. The first payment lies there for three years, the second for two, the third for one. And the last one? It comes on the last day, and earns nothing. || year 1: 3 years of interest · year 2: 2 · year 3: 1 · year 4: NOTHING
 Six thousand two hundred and ninety-nine, five thousand eight hundred and thirty-two, five thousand four hundred, and five thousand. Together about twenty-two thousand five hundred and thirty-one rupees. || 6,298.56 + 5,832 + 5,400 + 5,000 = Rs 22,530.56
-Now the short way, in three steps. One point zero eight, four times by itself, is one point three six zero five. || step 1: 1.08⁴ = 1.360489
+Now the short way, in three steps. One point zero eight raised to the power of four is one point three six zero five. || step 1: 1.08⁴ = 1.360489
 Take away one, zero point three six zero five. Divide by the rate, zero point zero eight. That gives four point five zero six. || step 2: (1.360489 − 1) ÷ 0.08 = 4.506112
 And times five thousand, you are at the same amount. || step 3: × 5,000 = Rs 22,530.56
 So remember, multiply up, minus one, divided by the rate, times the payment. || FUTURE VALUE = C × [(1 + r)ⁿ − 1] ÷ r
@@ -68,7 +68,7 @@ And if Sankari pays on the first day of the year, and not on the last? Then each
 So you do not learn a new formula. You take the ordinary annuity, and multiply once more by one plus the rate. || ANNUITY DUE = ORDINARY × (1 + r)
 Twenty-two thousand five hundred and thirty-one, times one point zero eight, is twenty-four thousand three hundred and thirty-three. || 22,530.56 × 1.08 = Rs 24,333
 It is the same for the present value. Aunt Valliammai's twenty-four thousand eight hundred and sixty-nine, times one point one, would be about twenty-seven thousand three hundred and fifty-five. || PRESENT VALUE due: 24,868.52 × 1.10 = Rs 27,355.37
-You can check it. The first ten thousand comes today, whole. The other two are worth seventeen thousand three hundred and fifty-five. || check: 10,000 + 9,090.91 + 8,264.46 = Rs 27,355.37
+You can check it. The first ten thousand comes today, whole. The other two payments, coming after one and two years, are together worth seventeen thousand three hundred and fifty-five. || check: 10,000 + 9,090.91 + 8,264.46 = Rs 27,355.37
 So the annuity due is always worth more, in the future and also today. || ANNUITY DUE > ORDINARY, both FUTURE and PRESENT value
 Same instalment, same rate, same time. Which one gives the higher future value, ordinary annuity or annuity due? || higher FUTURE VALUE: ORDINARY or DUE? || 7
 The annuity due. || ANNUITY DUE
@@ -82,7 +82,7 @@ His wife does the same, but always on the first day of the year. And she? || sam
 Thirty-six thousand four hundred and ten. Ten per cent more. || DUE: 33,100 × 1.10 = Rs 36,410
 A school wants a prize of six thousand rupees every year, for ever. The bank gives six per cent. How much must be paid in today? || Rs 6,000 for ever · 6%: TODAY? || 12
 One lakh rupees. || PERPETUITY: 6,000 ÷ 0.06 = Rs 1,00,000
-And a shop needs sixty-six thousand two hundred rupees in three years, at ten per cent. How much at the end of each year? || TARGET Rs 66,200 · 3 years · 10%: each year? || 18
+And a shop needs sixty-six thousand two hundred rupees in three years, at ten per cent, using the same factor of three point three one. How much at the end of each year? || TARGET Rs 66,200 · 3 years · 10%: each year? || 18
 Twenty thousand rupees. Sixty-six thousand two hundred by three point three one. || SINKING FUND: 66,200 ÷ 3.31 = Rs 20,000
 ## Five questions, the way the paper asks them
 Nazar gets a cup of tea, and you get five questions, the way the paper asks them. First. A fixed sum, paid regularly over a certain time. What is this called? || 1. FIXED sum, REGULAR, for a time = ? || 6

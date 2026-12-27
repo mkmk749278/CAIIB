@@ -7,7 +7,7 @@
 - Greeting / goodbye: fresh for C14.
 ===
 ## Opening
-Two hundred crore rupees, cut into papers of a thousand each. Cousin Arul has brought one of them from Chennai, and it goes from hand to hand in Kuttalam. Aunt Valliammai smells at it. || one paper: Rs 1,000 · from Arul's cement company
+Two hundred crore rupees, cut into papers of a thousand each. Cousin Arul has brought one of them from Chennai, and it goes from hand to hand in Kuttalam. Aunt Valliammai sniffs it. || one paper: Rs 1,000 · from Arul's cement company
 Is it like my shares, she asks? No, Aunty. With this paper you do not own the company. You lend it money. || not a SHARE · a LOAN to the company
 Today we read this paper together, line by line. Then I show you its brothers and sisters, because the exam has more than a dozen names for them. And at the end we look at who may end it early. || 1. the words on it · 2. the KINDS · 3. who may end it EARLY
 ## Lender, not owner
@@ -27,7 +27,7 @@ Because so many small people lend, the law takes care of them. Three rules, all 
 If the company offers debentures to the public, or to more than five hundred members, it must first appoint a debenture trustee. That is somebody who watches for all of them. || DEBENTURE TRUSTEE: before a PUBLIC offer, or to MORE than 500 members
 It must put a part of its profits aside for the day of repayment. The debenture redemption reserve, D-R-R. For nothing else may it be used. || DEBENTURE REDEMPTION RESERVE: from PROFITS, only to REDEEM debentures
 And if the debentures can later be turned into shares, the general meeting has to agree by a special resolution. That needs three quarters of the votes. || CONVERTIBLE into shares: SPECIAL RESOLUTION (75%)
-What if the company does not pay on the day? Then the holders go to the Tribunal, and it can order the payment at once. || NOT PAID → TRIBUNAL orders repayment
+What if the company does not pay on the day? Then the holders can go to the National Company Law Tribunal, and it can order payment at once. || NOT PAID → TRIBUNAL orders repayment
 Whoever does not obey this order can go to prison for up to three years, or pay a fine of two to five lakh rupees. || disobeyed: up to 3 YEARS prison, or Rs 2 to 5 LAKH fine, or both
 Debentures are offered to four hundred members, not to the public. Must there be a trustee? || 400 MEMBERS, no public offer: TRUSTEE needed? || 8
 No. Only above five hundred. || NO: > 500
@@ -54,7 +54,7 @@ In the market you read the clean one. From your account goes the dirty one. || Q
 A clean price of one thousand and twenty rupees, and fifteen rupees of accrued interest. What do you pay? || CLEAN Rs 1,020 · ACCRUED Rs 15: you pay? || 8
 One thousand and thirty-five. || DIRTY: Rs 1,035
 ## The big family
-Now to the brothers and sisters. The simplest is the plain vanilla bond. A fixed coupon, a fixed end, and nothing else. Like vanilla ice, no nuts, no sauce. || PLAIN VANILLA: fixed COUPON, fixed MATURITY, no options
+Now to the brothers and sisters. The simplest is the plain vanilla bond. A fixed coupon, a fixed end, and nothing else. Like plain vanilla ice cream, no nuts, no sauce. || PLAIN VANILLA: fixed COUPON, fixed MATURITY, no options
 If the interest moves with a benchmark, it is a floating rate bond. || FLOATING RATE bond: coupon follows a BENCHMARK
 If there is no interest at all, it is a zero coupon bond. You buy it cheap, for example for six hundred, and later get a thousand. The gain is hidden in the price. || ZERO COUPON: no interest · bought at a DISCOUNT, repaid at FACE VALUE
 If the discount is very large, it is also called a deep discount bond. || DEEP DISCOUNT bond: far below face value
@@ -69,7 +69,7 @@ A covered bond is issued by a bank, with a pool of good loans behind it. The loa
 That makes it different from asset-backed securities, where the loans leave the bank's books. || ASSET-BACKED securities: assets LEAVE the balance sheet · COVERED bond is not one of them
 And with a sinking fund bond the company must save for the repayment on the way. || SINKING FUND bond: issuer sets money aside regularly
 Last, whose name stands on it? Nobody's, on a bearer bond. Who holds it in his hand, gets the money. If it is stolen, bad luck. || BEARER bond: no OWNER'S NAME · whoever holds it
-On a registered bond the owner is written in a register. || REGISTERED bond: owner RECORDED
+On a registered bond, the owner's name is recorded in a register. || REGISTERED bond: owner RECORDED
 Which bond pays no interest, and is sold below its face value? || no INTEREST, sold at a DISCOUNT: = ? || 7
 The zero coupon bond. || ZERO COUPON
 Which one carries the lowest risk? || LOWEST risk: which bond? || 6
@@ -105,7 +105,7 @@ The second is worth ten thousand in ten years, and pays nothing until then. What
 A zero coupon bond. || ZERO COUPON
 The third can be changed into forty shares. Its face value is two thousand. What is the conversion price? || FACE VALUE Rs 2,000 → 40 SHARES: CONVERSION PRICE? || 10
 Fifty rupees. || 2,000 ÷ 40 = Rs 50
-And on the fourth stands, the investor may return this bond after two years. What is the word? || the INVESTOR may return it: = ? || 7
+And on the fourth paper, it says the investor may return the bond after two years. What is the word? || the INVESTOR may return it: = ? || 7
 Puttable. || PUTTABLE
 ## Five questions, the way the paper asks them
 Nazir closes the trunk, and you get five questions, the way the paper asks them. First. A standard bond with a fixed coupon and no options. Its name? || 1. fixed COUPON, no OPTIONS = ? || 6
@@ -125,4 +125,4 @@ From more than five hundred. || > 500
 Who gains from a call, and who from a put? || CALL: good for? PUT: good for? || 9
 The call is good for the company, the put for the investor. || ISSUER · INVESTOR
 Aunt Valliammai wants to buy the paper. Then she hears that in the market it costs only nine hundred and fifty rupees today. Is it broken, she asks? || FACE VALUE Rs 1,000 · MARKET PRICE Rs 950: why?
-No, Aunty, it is not broken. It is only that others pay ten per cent now, and this one pays eight. How the price comes out of that, we will see next time. || next: the VALUE of a bond
+No, Aunty, it is not broken. It is only because new bonds in the market pay ten per cent now, while this one pays just eight. How the price comes out of that, we will see next time. || next: the VALUE of a bond

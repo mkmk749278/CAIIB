@@ -21,7 +21,7 @@ For three years, four lakh times ten times three, divided by a hundred. One lakh
 Add the principal, and you have the amount to be paid back, five lakh twenty thousand. || AMOUNT = P + INTEREST = Rs 5,20,000
 Now you. Fifty-seven thousand rupees at eight per cent simple interest for three years. How much is the interest? || Rs 57,000 · 8% · 3 years: SIMPLE INTEREST? || 15
 Thirteen thousand six hundred and eighty rupees. || 57,000 × 8 × 3 ÷ 100 = Rs 13,680
-And what does the interest in the third year look like, compared with the first year? || SIMPLE INTEREST: year 3 compared with year 1? || 7
+And how does the interest in the third year compare with the first year? || SIMPLE INTEREST: year 3 compared with year 1? || 7
 Exactly the same. || the SAME every year
 ## Months, days and slabs
 The paper loves to give the time in months. Then you divide by twelve first. || MONTHS ÷ 12 = years
@@ -45,7 +45,7 @@ After one year eleven thousand. After two years twelve thousand one hundred. Aft
 With simple interest it would be thirteen thousand. The three hundred and ten more is interest on interest. || SIMPLE: 13,000 · COMPOUND: 13,310 → + 310
 So the two are equal for the first year, and after that compound interest runs ahead. || year 1: EQUAL · after that COMPOUND is higher
 On your calculator it is quick. Ten per cent means times one point one. Three years, so one point one times one point one times one point one. That is one point three three one. || 1.1 × 1.1 × 1.1 = 1.331
-Multiply it by the principal, and you have the amount. The formula says, principal times one plus r, to the power of n. || AMOUNT = P × (1 + r)ⁿ
+Multiply it by the principal, and you have the amount. The formula says, principal times one plus r, to the power of n, where r is the rate written as a decimal, like zero point one for ten per cent. || AMOUNT = P × (1 + r)ⁿ
 Now you. Twelve thousand rupees at ten per cent, compounded every year, for three years. What is the amount? || Rs 12,000 · 10% · 3 years, compound: AMOUNT? || 20
 Fifteen thousand nine hundred and seventy-two rupees. || 12,000 × 1.331 = Rs 15,972
 Careful, the question before was for the amount. What is the compound interest alone? || and the COMPOUND INTEREST only? || 9
@@ -54,10 +54,10 @@ Three thousand nine hundred and seventy-two. The amount minus the principal. || 
 You would not expect it in a paper for bankers, but one sum there is about people. A town has ten lakh people today, and it grows by five per cent every year. How many are there after two years? || TOWN: 10,00,000 people · + 5% a year
 It is the same sum. The new children have children too, so a town grows like compound interest. || population = COMPOUND growth
 One point zero five times one point zero five is one point one zero two five. Times ten lakh, eleven lakh two thousand five hundred. || 1.05 × 1.05 = 1.1025 → 11,02,500
-For five years, multiply by one point zero five five times. You get about twelve lakh seventy-six thousand. || 1.05⁵ = 1.27628 → 12,76,282
+For five years, multiply by one point zero five, five separate times. You get about twelve lakh seventy-six thousand. || 1.05⁵ = 1.27628 → 12,76,282
 In some papers the town has one million people. One million is ten lakh, nothing else. || 1 MILLION = 10 LAKH
 And how many lived there three years ago? Now you go back in time, so you divide. || PAST: DIVIDE
-One point zero five three times is one point one five seven six. Ten lakh divided by that is about eight lakh sixty-four thousand. || 10,00,000 ÷ 1.157625 = 8,63,838
+One point zero five, multiplied by itself three times, is one point one five seven six. Ten lakh divided by that is about eight lakh sixty-four thousand. || 10,00,000 ÷ 1.157625 = 8,63,838
 Many people take five per cent off three times. That is wrong. Going back means dividing. || not × 0.95 · DIVIDE by 1.05
 You want to know a population in the future. Do you multiply or divide? || FUTURE: × or ÷? || 6
 Multiply. For the past you divide. || FUTURE × · PAST ÷
@@ -68,7 +68,7 @@ Now the idea behind all this. Sankari may choose. A hundred rupees today, or a h
 Today, of course. She can put it into the bank, and in three years it is more. This is called the time value of money. || TIME VALUE OF MONEY: a rupee TODAY is worth more than a rupee LATER
 In the words of the paper, today's rupee can be invested and earn a return. || because it can be INVESTED and earn
 What a sum of today will be worth later is its future value. You get it by compounding. || FUTURE VALUE: today → later = COMPOUNDING (×)
-What a sum of later is worth today is its present value. You get it by discounting, by dividing. || PRESENT VALUE: later → today = DISCOUNTING (÷)
+What a future sum is worth today is its present value. You get it by discounting, by dividing. || PRESENT VALUE: later → today = DISCOUNTING (÷)
 A shop in Chennai promises Sankari ten thousand rupees in three years. At ten per cent, what is this promise worth today? || Rs 10,000 in 3 years · 10%
 Ten thousand divided by one point three three one is about seven thousand five hundred and thirteen rupees. || 10,000 ÷ 1.331 = Rs 7,513
 There is a second way. First one divided by one point three three one. That is zero point seven five one three. This number is called the discounting factor. || DISCOUNTING FACTOR = 1 ÷ (1 + r)ⁿ = 0.7513
@@ -82,7 +82,7 @@ The present value. || PRESENT VALUE
 One question is still open. Ponnusamy keeps his savings at eight per cent. He is proud of it. Then he buys a sack of rice. || savings at 8% … and the price of rice?
 The eight per cent is the nominal rate. It is the rate as it stands on the paper, before you look at rising prices. || NOMINAL RATE: the stated rate, BEFORE inflation
 If prices rise by five per cent in the same year, only about three per cent is really left. That is the real rate. || REAL RATE ≈ NOMINAL − INFLATION = 8 − 5 = 3%
-The nominal rate also does not tell you how often interest is added in a year. That is our topic for the next class. || NOMINAL also ignores: how OFTEN it is compounded
+Remember that the word nominal has one more use in banking: it also does not show how often interest is compounded within a year, which we will cover in the next class. || NOMINAL also ignores: how OFTEN it is compounded
 A paper asks, which rate is stated before inflation is considered, nominal or real? || stated BEFORE inflation: NOMINAL or REAL? || 7
 Nominal. || NOMINAL
 A deposit gives seven per cent, and prices rise by four. What is the real rate, roughly? || 7% nominal · inflation 4%: REAL? || 8

@@ -36,12 +36,12 @@ Now some real deposits. Ten thousand rupees for one year, at twelve per cent, ev
 One point zero three, four times, is one point one two five five. So eleven thousand two hundred and fifty-five rupees. || 1.03⁴ = 1.12551 → Rs 11,255
 This one looks hard and is only long. Five thousand rupees for seven years, at nine per cent, every half-year. || Rs 5,000 · 9% HALF-YEARLY · 7 years
 Half of nine is four and a half per cent. Two times seven is fourteen periods. || 9% ÷ 2 = 4.5% · 7 × 2 = 14 periods
-Fourteen times one point zero four five? You can be clever. Do it seven times, and you have one point three six zero nine. Multiply this by itself, and all fourteen are done. || 1.045⁷ = 1.36086 → × itself = 1.85194
+Multiply one point zero four five by itself fourteen times? You can be clever. Do it seven times, and you have one point three six zero nine. Multiply this by itself, and all fourteen are done. || 1.045⁷ = 1.36086 → × itself = 1.85194
 One point eight five one nine times five thousand is nine thousand two hundred and sixty rupees, almost. || 5,000 × 1.85194 = Rs 9,259.72
 On many calculators you need not even type the number again. You press times once, and then the equals key again and again. Try it with yours before the exam. || calculator: 1.045 × then = = = … (test it on yours)
 And a real term deposit. Ten thousand rupees at eight and a half per cent, every quarter, for four years. How many periods, and at what rate? || Rs 10,000 · 8.5% QUARTERLY · 4 years: PERIODS? RATE? || 12
 Sixteen periods, at two point one two five per cent. || 16 periods · 8.5 ÷ 4 = 2.125%
-Now the amount comes easily. Multiply one point zero two one two five by itself four times over in pairs. By itself, then the answer by itself, then again, and once more. That is sixteen. || square 4 times: 2 → 4 → 8 → 16 periods
+Now the amount comes easily. Square one point zero two one two five four times in a row, that takes the power from two, to four, to eight, and finally to sixteen. || square 4 times: 2 → 4 → 8 → 16 periods
 It gives one point four. Ten thousand rupees become fourteen thousand, almost to the rupee. || 1.02125¹⁶ = 1.39995 → Rs 13,999.52
 You try a small one. Ten thousand rupees for one year at ten per cent, every half-year. What is the amount? || Rs 10,000 · 10% HALF-YEARLY · 1 year: AMOUNT? || 18
 Eleven thousand and twenty-five rupees. Five per cent, two times. || 1.05 × 1.05 = 1.1025 → Rs 11,025
@@ -51,7 +51,7 @@ For him there is the rule of seventy-two. Divide seventy-two by the rate, and yo
 At nine per cent, seventy-two by nine, eight years. And if you check it with one point zero nine, eight times, you get one point nine nine. Almost two. || 72 ÷ 9 = 8 years · check: 1.09⁸ = 1.99
 It also works backwards. You want to double your money in six years. Seventy-two by six, so you need twelve per cent. || 72 ÷ 6 years = 12%
 It is only an estimate, and it is made for compound interest. || an ESTIMATE · only for COMPOUND interest
-At simple interest nothing speeds up. At ten per cent simple, you need ten full years to double. || SIMPLE interest: 100 ÷ RATE = years to double
+With simple interest, interest never earns interest, so nothing speeds up. At ten per cent simple, you need ten full years to double. || SIMPLE interest: 100 ÷ RATE = years to double
 A customer gets eight per cent, compounded. After how many years has the money doubled, roughly? || 8% compound: DOUBLE after how many years? || 9
 After nine years. || 72 ÷ 8 = 9 years
 Does the rule of seventy-two work for simple interest? || RULE OF 72 for SIMPLE interest? || 6
@@ -62,7 +62,7 @@ Where does the hundred come from? The first year brought one thousand interest, 
 So for two years there is a short way. Principal, times the rate, times the rate again. Ten thousand times zero point one times zero point one, a hundred. || 2 YEARS: DIFFERENCE = P × r²
 For three years it is principal times r squared, times three plus r. || 3 YEARS: DIFFERENCE = P × r² × (3 + r)
 With our ten thousand, that is a hundred times three point one, three hundred and ten. You saw this three hundred and ten in the last class. || 100 × 3.1 = Rs 310
-And in general, it is what compound interest gives, minus rate times years, all times the principal. || GENERAL: P × [(1 + r)ⁿ − 1 − n × r]
+And in general, take one plus r to the power of n minus one, then subtract rate times years, and finally multiply by the principal. || GENERAL: P × [(1 + r)ⁿ − 1 − n × r]
 Five thousand rupees at eight per cent for two years. How large is the difference between the two? || Rs 5,000 · 8% · 2 years: DIFFERENCE? || 15
 Thirty-two rupees. || 5,000 × 0.08 × 0.08 = Rs 32
 ## Two hard ones from the paper
@@ -77,11 +77,11 @@ Then go back in time with compound interest, so divide. One point zero six, thre
 Two lakh thirty-six thousand divided by that is one lakh ninety-eight thousand one hundred and fifty rupees. || 2,36,000 ÷ 1.191016 = Rs 1,98,150
 Why is it less than two lakh? || why LESS than Rs 2,00,000? || 8
 Because compound interest works harder, so you need less money at the start. || COMPOUND grows faster
-And our town is back as well. It has twenty-four lakh people, and grows by seven per cent. What is the difference between the number in six years and the number four years ago? || 24 LAKH · 7%: 6 years LATER − 4 years AGO
+One more tricky exam sum brings back our town from the last class: it has twenty-four lakh people, and grows by seven per cent. What is the difference between the number in six years and the number four years ago? || 24 LAKH · 7%: 6 years LATER − 4 years AGO
 Later means multiply, six times. Thirty-six lakh one thousand seven hundred and fifty-three. || 24,00,000 × 1.07⁶ = 36,01,753
 Ago means divide, four times. Eighteen lakh thirty thousand nine hundred and forty-nine. || 24,00,000 ÷ 1.07⁴ = 18,30,949
 One minus the other is about seventeen lakh seventy-one thousand. || DIFFERENCE = 17,70,804
-If the paper asks only for the growth between the fifth and the sixth year, take the number of the fifth year, and five or seven per cent of it, whatever the rate is. || YEAR 6 − YEAR 5 = P₅ × r
+If the paper asks only for the growth between the fifth and the sixth year, take the fifth year's population and simply calculate the given percentage rate on it. || YEAR 6 − YEAR 5 = P₅ × r
 ## Aranthangi, Pambar Commercial Bank
 Now let us test it in Aranthangi. At Pambar Commercial Bank, Leelavathi asks the questions today, and Aslam is only allowed to use his calculator. || Pambar Commercial Bank, Aranthangi
 A deposit at six per cent, compounded every half-year. What is the effective rate? || 6% HALF-YEARLY: EFFECTIVE RATE? || 15

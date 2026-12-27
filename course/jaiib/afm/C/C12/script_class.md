@@ -28,7 +28,7 @@ N004 · An annuity is a row of equal payments, at equal distances, for a fixed t
 
 > 1 C: "ANNUITY = EQUAL payments · REGULAR intervals · FIXED number"
 
-N005 · If the amounts differ, it is not an annuity. Then you must count each one alone.
+N005 · If the amounts differ, it is not an annuity, and you have to calculate each payment separately.
 
 > 1 C: "unequal amounts ✗ → one by one"
 
@@ -36,7 +36,7 @@ N006 · The rate has to stay the same, too. If each year has another rate, you a
 
 > 1 C: "changing rates → one by one"
 
-N007 · A rate for a later period, which is hidden in today's rates, is called a forward rate. We will meet it again with the banks' own deals.
+N007 · By the way, in later classes we will also see a related term called a forward rate, which is a rate for a future period built into today's rates.
 
 > 1 C: "FORWARD RATE: rate for a FUTURE period, implied in today's rates"
 
@@ -56,7 +56,7 @@ N011 · And there is a third one, which never ends. This is a perpetuity.
 
 > 1 C: "PERPETUITY: never ENDS"
 
-N012 · What is it worth today? Simply the payment, divided by the rate. A temple shall get eight thousand rupees every year for ever, at eight per cent. Then you need one lakh today.
+N012 · What is it worth today? Simply the payment, divided by the rate. Suppose a temple is to receive eight thousand rupees every year forever, at eight per cent. Then you need one lakh rupees today.
 
 > 1 C: "PERPETUITY: VALUE TODAY = PAYMENT ÷ RATE = 8,000 ÷ 0.08 = Rs 1,00,000"
 
@@ -98,7 +98,7 @@ N021 · Six thousand two hundred and ninety-nine, five thousand eight hundred an
 
 > 1 C: "6,298.56 + 5,832 + 5,400 + 5,000 = Rs 22,530.56"
 
-N022 · Now the short way, in three steps. One point zero eight, four times by itself, is one point three six zero five.
+N022 · Now the short way, in three steps. One point zero eight raised to the power of four is one point three six zero five.
 
 > 1 C: "step 1: 1.08⁴ = 1.360489"
 
@@ -244,7 +244,7 @@ N056 · It is the same for the present value. Aunt Valliammai's twenty-four thou
 
 > 1 C: "PRESENT VALUE due: 24,868.52 × 1.10 = Rs 27,355.37"
 
-N057 · You can check it. The first ten thousand comes today, whole. The other two are worth seventeen thousand three hundred and fifty-five.
+N057 · You can check it. The first ten thousand comes today, whole. The other two payments, coming after one and two years, are together worth seventeen thousand three hundred and fifty-five.
 
 > 1 C: "check: 10,000 + 9,090.91 + 8,264.46 = Rs 27,355.37"
 
@@ -298,7 +298,7 @@ N069 · One lakh rupees.
 
 > 1 C: "PERPETUITY: 6,000 ÷ 0.06 = Rs 1,00,000"
 
-N070 · And a shop needs sixty-six thousand two hundred rupees in three years, at ten per cent. How much at the end of each year?
+N070 · And a shop needs sixty-six thousand two hundred rupees in three years, at ten per cent, using the same factor of three point three one. How much at the end of each year?
 
 > 1 C: "TARGET Rs 66,200 · 3 years · 10%: each year?" · H: 18 s
 

@@ -32,7 +32,7 @@ N005 · A floating rate moves with something outside. Another name for it is var
 
 > 1 C: "FLOATING = VARIABLE rate: moves with a BENCHMARK"
 
-N006 · The water on which the boat swims is called the benchmark. For most small borrowers it must be something that everybody can see, an external benchmark.
+N006 · The water on which the boat floats is called the benchmark. For most small borrowers it must be something that everybody can see, an external benchmark.
 
 > 1 C: "BENCHMARK · EXTERNAL benchmark"
 
@@ -60,7 +60,7 @@ N012 · In an older question you read the words base rate margin. It means the s
 
 > 1 C: "BASE RATE MARGIN: what is ADDED to the base rate"
 
-N013 · In the margin is the risk of the customer, and also the length of the loan.
+N013 · The margin includes the customer's credit risk and the length of the loan.
 
 > 1 C: "margin covers: CREDIT RISK, TENOR"
 
@@ -94,7 +94,7 @@ N020 · M-C-L-R stands for marginal cost of funds based lending rate. It is an i
 
 > 1 C: "MCLR = MARGINAL COST of FUNDS based LENDING RATE: INTERNAL"
 
-N021 · Four things go into it. What new money costs the bank. What it loses because its cash reserve at the Reserve Bank earns nothing. Its running costs. And something extra for a longer time.
+N021 · Four things go into it. What new money costs the bank. What it loses because its cash reserve ratio at the Reserve Bank earns nothing. Its operating costs. And a tenor premium for a longer loan.
 
 > 1 C: "MCLR: 1. MARGINAL COST of funds · 2. NEGATIVE CARRY on CRR · 3. OPERATING COSTS · 4. TENOR PREMIUM"
 
@@ -120,7 +120,7 @@ N026 · The boat can also rise. If the rate goes up, Sankari has to pay more. Ei
 
 > 1 C: "rate UP → bigger INSTALMENT or more MONTHS"
 
-N027 · But there is a border. The instalment must at least cover the interest of the month. Otherwise the loan would grow, although she pays every month.
+N027 · But there is a border. The instalment must at least cover the interest of the month. Otherwise the loan balance would actually grow, even though she pays every month.
 
 > 1 C: "INSTALMENT must cover the month's INTEREST"
 
@@ -146,7 +146,7 @@ N032 · Negative amortisation. The loan grows by a thousand rupees.
 
 ## First or last
 
-N033 · Now to the trick. Isakki knows a moneylender near the bus stand. You ask for ten thousand rupees, and he gives you nine thousand. The thousand, he says, is my interest, and I take it now.
+N033 · Now that you know how loan rates move, let us look at a trick with how interest is collected. Isakki knows a moneylender near the bus stand. You ask for ten thousand rupees, and he gives you nine thousand. The thousand, he says, is my interest, and I take it now.
 
 > 1 C: "asks for Rs 10,000 · gets Rs 9,000"
 
@@ -240,7 +240,7 @@ N055 · Today it is always the daily product. Up to one lakh rupees a bank must 
 
 > 1 C: "SAVINGS: DAILY PRODUCT · up to Rs 1 LAKH: UNIFORM rate · above: may DIFFER"
 
-N056 · And it must put the interest into the account every quarter, or more often. Even if the account is frozen.
+N056 · And the bank must credit this interest every quarter, or more often, even if the account is frozen.
 
 > 1 C: "credited QUARTERLY or more often · also on FROZEN accounts"
 
@@ -260,7 +260,7 @@ N060 · And the interest at nine per cent?
 
 > 1 C: "at 9%: INTEREST?" · H: 18 s
 
-N061 · Two hundred and eighty-one rupees.
+N061 · Two hundred and eighty-one rupees. Eleven lakh forty thousand times nine, divided by a hundred and by three hundred and sixty-five.
 
 > 1 C: "11,40,000 × 9% = 1,02,600 ÷ 365 = Rs 281.10"
 
