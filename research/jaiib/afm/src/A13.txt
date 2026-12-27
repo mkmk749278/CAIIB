@@ -57,6 +57,7 @@ This is the imprest system. A fixed sum, and you fill it up by what was spent. |
 If you just give some money whenever she asks, that is the ordinary system. || ORDINARY system: money as needed
 The book can be simple, with one column for everything. Or it has a column for each kind, one for tea, one for bus. That is the columnar one, and it is also called analytical. || SIMPLE book: one column ↔ COLUMNAR (ANALYTICAL) book: one column for each kind
 When Sankari fills the tin, petty cash is debited, and cash is credited. What is left in it is a current asset, with a debit balance. || PETTY CASH Dr, CASH Cr · balance = CURRENT ASSET, debit
+And at the end of the week the small bills are booked. Each expense is debited, tea, stamps, bus, and cash is credited with the same sum. || REFILL: EXPENSE accounts Dr → To CASH / BANK
 Two thousand is the fixed sum. Seventeen hundred and fifty were spent. How much is given at the end of the week? || Float 2,000 · spent 1,750: refill? || 9
 Seventeen hundred and fifty. || Rs 1,750
 Money is paid to the petty cashier. Which account is debited? || Money to the petty cashier: debit? || 7

@@ -1,6 +1,6 @@
 # A14 · "Nobody is wrong" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 19 of 19 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8 / 8 / 8 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A4.1 to A4.5, A4.7 and A4.10 (cash book, pass book, causes of difference, need for reconciliation).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · rules as on 31 December 2026". General accounting and banking practice.
 - Story: Porunai Bank counter, Tenkasi: Sankari angry with her passbook; Thenmozhi, Ponnusamy, Zakira. Case: Suruliyar Commercial Bank, Kovilpatti: Malar, Antony.

@@ -1,6 +1,6 @@
 # B13 · "Seventy-nine rupees" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 34 of 34 past questions · last two fresh listeners 8 / 8 / 9 / 9 and 9 / 9 / 9.5 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B6.1 (cash reserve ratio and statutory liquidity ratio).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module B · May / June 2027 · rules as on 31 December 2026". CRR 3.0%, SLR 18%.
 - Story: Tawa Bank, Itarsi, the strong room: Mythili, Deshraj, Anusuya; Vikas. Case: Purna Commercial Bank, Akola: Vaishali, Harun.

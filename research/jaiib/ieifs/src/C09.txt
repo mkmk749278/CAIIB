@@ -20,7 +20,7 @@ It may buy and sell foreign money and government paper. It may lend to banks and
 And on a bad day, when no bank wants to lend and trade stands still, it may even buy the bills of the merchants directly. That is section eighteen, for emergencies. || SECTION 18: emergency, DIRECT DISCOUNT
 Then it is the banker of the government. The Central Government must bring all its money there, and it gets no interest for it. For the States it is by agreement, but in fact they do it too. || BANKER to the CENTRAL GOVERNMENT (Sections 20, 21) · STATES by AGREEMENT (21A)
 It also looks after the debt of the government, and sells its bonds. || Manages the PUBLIC DEBT
-Suppose a bank opens a branch in a village. Does that come under section seventeen? One old paper made it sound like it does, but no, branch permission comes under the other law, the Banking Regulation Act. || New branch of a bank: Section 23 of the BANKING REGULATION ACT, not Section 17
+Suppose a bank opens a branch in a village. Do not let a tricky question push you to section seventeen, branch permission comes under the other law, the Banking Regulation Act. || New branch of a bank: Section 23 of the BANKING REGULATION ACT, not Section 17
 What does section seventeen cover? || Section 17 is about? || 7
 The business that the Reserve Bank may do. || BUSINESS RBI MAY TRANSACT
 Does it pay interest on the money that the government keeps there? || Interest on government deposits? || 6
@@ -49,10 +49,10 @@ Forty-two of the Reserve Bank's law, and twenty-four of the Banking Regulation A
 In February, from which date to which date does the second fortnight run? || Second fortnight of February? || 7
 From the sixteenth to the last day. || 16th to the LAST DAY
 ## The company in the window
-Now to the small finance company. It is not a bank, but it lends money, so it is a non-banking financial company, an NBFC. || NBFC = NON-BANKING FINANCIAL COMPANY
+Now to the finance company near the station. It is not a bank, yet it lends money, so it is a non-banking financial company, an NBFC. || NBFC = NON-BANKING FINANCIAL COMPANY
 In the nineties many of these took the savings of the people and vanished. So in nineteen ninety-seven a whole chapter was made sharper. It is chapter three B. || CHAPTER III-B, sharpened in 1997: NBFCs
 Before it does its first business, such a company needs two things. A certificate of registration from the Reserve Bank, and enough money of its own, called net owned fund. || SECTION 45-IA: CERTIFICATE OF REGISTRATION + minimum NET OWNED FUND
-Then, under section forty-five MA, an auditor must check its books and see whether it has sent the Reserve Bank everything it wants. If not, he must report it. || SECTION 45MA: duties of the AUDITOR of an NBFC
+Then, under section forty-five MA, an auditor must check the company's books to see whether it has sent the Reserve Bank every required report, and if not, he must report the lapse. || SECTION 45MA: duties of the AUDITOR of an NBFC
 And if a big NBFC runs into trouble? Under section forty-five MBA, the Reserve Bank can resolve or split it, letting the healthy part continue while separating the bad part, and no, it has nothing to do with a college degree. || SECTION 45MBA: RBI can RESOLVE or SPLIT an NBFC in the public interest
 Registration, auditors, splitting. Which of the three is section forty-five MA? || Registration · auditors · splitting: which is Section 45MA? || 8
 The auditors. || AUDITORS
@@ -65,7 +65,7 @@ A for aim, B for board, and N for not reached. That is my little memory trick, u
 One quick note on this same part of the act: just before the MPC chapter, the law also gives the Reserve Bank power to regulate derivatives, which are contracts whose value depends on something else, like next month's dollar price. || CHAPTER III-D: DERIVATIVES (45U), directions (45W)
 Under which section must the Reserve Bank explain why it has missed the target? || Missed target, report to the government: Section? || 8
 Forty-five ZN. || 45ZN
-Before we move to the end of the act, watch out for two common exam traps: this law does not contain the Banking Regulation Act, because they are two separate laws. || RBI ACT and BANKING REGULATION ACT: TWO separate laws
+Before we reach the end of the act, keep two common traps out of your way: the Banking Regulation Act is not inside this law, they are two separate laws. || RBI ACT and BANKING REGULATION ACT: TWO separate laws
 Trade policy with foreign countries does not come from the Reserve Bank either. The commerce ministry makes it. || FOREIGN TRADE POLICY: Commerce Ministry, not RBI
 ## The two lists at the back
 At the very end of the act are two lists, called schedules. Our own bank is listed in the second schedule, and that is why we are called a scheduled bank. || SECOND SCHEDULE = the list of SCHEDULED BANKS

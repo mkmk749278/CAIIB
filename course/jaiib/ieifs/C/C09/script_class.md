@@ -60,7 +60,7 @@ N012 · It also looks after the debt of the government, and sells its bonds.
 
 > 1 C: "Manages the PUBLIC DEBT"
 
-N013 · Suppose a bank opens a branch in a village. Does that come under section seventeen? One old paper made it sound like it does, but no, branch permission comes under the other law, the Banking Regulation Act.
+N013 · Suppose a bank opens a branch in a village. Do not let a tricky question push you to section seventeen, branch permission comes under the other law, the Banking Regulation Act.
 
 > 1 C: "New branch of a bank: Section 23 of the BANKING REGULATION ACT, not Section 17"
 
@@ -170,7 +170,7 @@ N038 · From the sixteenth to the last day.
 
 ## The company in the window
 
-N039 · Now to the small finance company. It is not a bank, but it lends money, so it is a non-banking financial company, an NBFC.
+N039 · Now to the finance company near the station. It is not a bank, yet it lends money, so it is a non-banking financial company, an NBFC.
 
 > 1 C: "NBFC = NON-BANKING FINANCIAL COMPANY"
 
@@ -182,7 +182,7 @@ N041 · Before it does its first business, such a company needs two things. A ce
 
 > 1 C: "SECTION 45-IA: CERTIFICATE OF REGISTRATION + minimum NET OWNED FUND"
 
-N042 · Then, under section forty-five MA, an auditor must check its books and see whether it has sent the Reserve Bank everything it wants. If not, he must report it.
+N042 · Then, under section forty-five MA, an auditor must check the company's books to see whether it has sent the Reserve Bank every required report, and if not, he must report the lapse.
 
 > 1 C: "SECTION 45MA: duties of the AUDITOR of an NBFC"
 
@@ -232,7 +232,7 @@ N053 · Forty-five ZN.
 
 > 1 C: "45ZN"
 
-N054 · Before we move to the end of the act, watch out for two common exam traps: this law does not contain the Banking Regulation Act, because they are two separate laws.
+N054 · Before we reach the end of the act, keep two common traps out of your way: the Banking Regulation Act is not inside this law, they are two separate laws.
 
 > 1 C: "RBI ACT and BANKING REGULATION ACT: TWO separate laws"
 

@@ -57,6 +57,7 @@ Some shareholder does not pay in time. This unpaid money is called calls in arre
 Later he pays. The clerk credits share capital, but he should have credited calls in arrears. || He pays later: SHARE CAPITAL credited, should be CALLS IN ARREARS
 So what is the rectifying entry? || Rectifying entry? || 12
 Debit share capital, credit calls in arrears. || Share Capital Dr → To Calls in Arrears
+And if the money was written to the shareholder's own account instead, you debit that account, and again credit calls in arrears. || SHAREHOLDER's A/c Dr → To CALLS IN ARREARS
 Are calls in arrears added to the capital, or deducted? || Calls in arrears: added or deducted? || 6
 Deducted. || DEDUCTED
 ## Only one side is wrong

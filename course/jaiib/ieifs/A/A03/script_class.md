@@ -116,7 +116,7 @@ N025 · Who works it out? Not RBI, though many people tick that. The National St
 
 > 1 C: "Compiled by the NATIONAL STATISTICAL OFFICE (NSO), under MoSPI"
 
-N026 · Eight industries count so much that they are watched separately. Think of what a building site needs before the first brick. Steel, cement and electricity.
+N026 · Eight industries count so much that they are watched separately as the eight core industries. Think of what a building site needs before the first brick. Steel, cement and electricity.
 
 > 1 C: "EIGHT CORE INDUSTRIES: steel · cement · electricity"
 
@@ -162,7 +162,7 @@ N036 · What do we find on this floor? People who carry, sell or host. People wh
 
 > 1 C: "Trade, hotels, transport, communication · finance, real estate, IT · public administration, defence, other"
 
-N037 · And in which sector is a bank? Ten candidates have reported exactly this question. Finance, so services. Tertiary.
+N037 · And where does a bank sit? Candidates get this exact question again and again: finance is a service, so it is in the tertiary sector.
 
 > 1 C: "BANKING = TERTIARY sector"
 
@@ -212,7 +212,7 @@ N048 · But she does not leave the services floor completely. It is more like a 
 
 > 1 C: "Quaternary = a SUB-SECTOR of the TERTIARY sector"
 
-N049 · Research costs money for years before it earns any. So there is now a government fund for research, development and innovation, of one lakh crore rupees over six years.
+N049 · Labs like Doctor Shabnam's spend money for years before research earns a rupee, so the government now has a research, development and innovation fund of one lakh crore rupees over six years.
 
 > 1 C: "RDI FUND: Rs 1 lakh crore over 6 years"
 
@@ -284,7 +284,7 @@ N065 · And more than half of those who work are their own boss, like Halke or a
 
 > 1 C: "Self-employed 56.2% · regular salary 23.6% · casual labour 20.2%"
 
-N066 · On the floor with the machines only about twelve in a hundred find work in a factory. That is why everybody talks about new factories.
+N066 · Among all those who work, only about twelve in a hundred work in a factory. That is why everybody talks about new factories.
 
 > 1 C: "Manufacturing: 12.1% of workers (2025)"
 

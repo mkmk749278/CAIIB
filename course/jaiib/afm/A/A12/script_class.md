@@ -1,6 +1,6 @@
 # A12 · "Three cupboards" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 41 of 41 past questions · last two fresh listeners 8 / 8 / 9 / 9 and 8 / 8 / 9 / 8 (clarity, flow, exam, keep watching)
 - Syllabus: A3.1 and A3.2 (accounting records; kinds of account).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · rules as on 31 December 2026". General accounting practice; Companies Act, 2013.
 - Story: Old record room of Porunai Bank, Tenkasi: Thenmozhi, Ponnusamy, peon Isakki; Sankari's papers. Case: Ramanadhi Commercial Bank, Tirunelveli: Deepa, Nagoor.
