@@ -4,7 +4,7 @@ Read this first, then `research/jaiib/STATUS.md` (long history), `tasks/SCRIPT_R
 
 ## Where we are
 - **PPB: all 147 locked (27 Dec, 9:00 AM IST).** All past questions read, nothing missing. Voice page (private): https://claude.ai/artifact/1N72bP3gUoF5EuGi2cbiud (rebuild: PLAYBOOK §9, "voice page"). Next: the owner records into Drive `JAIIB/PPB/<ID>/voice/part_N.mp3`.
-- **RBWM: every class is written, every past question read, 104 of 107 locked (27 Dec, 10:15 AM IST).** Out: B08 and B09c (taken back: a third listen gave 7 for clarity and flow; mended, r10a and r10b), D10 (mended again, r6a and r6b). Lists: `github_test/GEMINI1.md` and `GEMINI2.md`. Gemini 1 works in GitHub too when its chat is open.
+- **RBWM: every class is written, every past question read, 104 of 107 locked (27 Dec, 10:00 AM IST).** Out: B08 and B09c (taken back: a third listen gave 7 for clarity and flow; mended, r10a and r10b), D10 (mended again, r6a and r6b). Lists: `github_test/GEMINI1.md` and `GEMINI2.md`. Gemini 1 works in GitHub too when its chat is open.
 - The eight classes with an old first listen (B03, B06, B08, B09b, B09c, B18, B18c, C02b) were heard a third time on 27 Dec: six hold, B08 and B09c did not. A third listen is worth it where the first one stands under 0.95.
 - **IE & IFS and AFM: no scripts yet.** Waiting for reading jobs: IE & IFS caption batches 22 and 24, AFM batches 6 to 28 (Drive `_gemini/paused_jaiib/`, state `wait` in `tasks/queue/queue.tsv`). They hold recalled questions, so they go through Drive only. They stay parked until the listening is done. Then: `make_new.py`, close the bank, plans, scripts.
 
