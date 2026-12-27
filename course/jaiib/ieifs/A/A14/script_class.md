@@ -52,7 +52,7 @@ N010 · Health care. A hospital bed can be taken only once.
 
 > 1 C: "HEALTH CARE"
 
-N011 · And do not think only of hospitals when you hear health care. Medicines belong to it, laboratories, machines, and the doctor on the telephone. And private firms work in it as well as the State.
+N011 · And do not think only of hospitals when you hear health care. It also covers medicines, laboratories, medical equipment, and telemedicine over the phone, and private firms work in it as well as the government.
 
 > 1 C: "Health sector: hospitals · medicines · tests · devices · telemedicine · public AND private"
 
@@ -90,7 +90,7 @@ N019 · And his roof? For houses there is PM Awas Yojana, again with a half for 
 
 > 1 C: "PM AWAS YOJANA (PMAY): GRAMEEN and URBAN"
 
-N020 · In the half for towns there was a help that bank officers still get asked about. If a poor family took a housing loan, the government paid a part of the interest. The credit linked subsidy scheme.
+N020 · In the urban half there was a subsidy scheme that bank officers still get asked about. If a poor family took a housing loan, the government paid a part of the interest, the credit linked subsidy scheme.
 
 > 1 C: "CLSS = CREDIT LINKED SUBSIDY SCHEME, part of PMAY-URBAN · up to Rs 2.67 lakh · ended by March 2022"
 
@@ -128,11 +128,11 @@ N028 · And since September twenty twenty-four, everybody who is seventy or olde
 
 > 1 C: "And ALL citizens aged 70 AND ABOVE (since 11 September 2024)"
 
-N029 · It makes no difference. From seventy on, nobody asks about income, and nobody asks about another insurance.
+N029 · It makes no difference. From seventy onwards, nobody asks about income, and nobody asks if you already have private insurance.
 
 > 1 C: "Even with private insurance: VAY VANDANA card"
 
-N030 · The second part is a house, not a card. It is the small health centre near your home, where a nurse measures your blood pressure for nothing. The Ayushman Arogya Mandir.
+N030 · The second part is a clinic, not a card. It is the small health centre near your home, where a nurse checks your blood pressure for free, the Ayushman Arogya Mandir.
 
 > 1 C: "2. AYUSHMAN AROGYA MANDIR = the HEALTH CENTRE near you, free basic care · over 1.86 lakh"
 
@@ -140,7 +140,7 @@ N031 · In books you still find its old name, health and wellness centre. A past
 
 > 1 C: "Old name: Health and Wellness Centre · recalled figure for one centre: Rs 20 lakh"
 
-N032 · The third part is a number. All your reports and prescriptions hang on it, so that a doctor in another city can see them. The ABHA number.
+N032 · The third part is a number. All your reports and prescriptions are linked to it, so a doctor in another city can see them, the ABHA number.
 
 > 1 C: "3. ABHA = a NUMBER for your health RECORDS"
 
@@ -160,7 +160,7 @@ N036 · That the number only holds his records. For the money he needs the PM-JA
 
 > 1 C: "ABHA = records · PM-JAY = money"
 
-N037 · How much should the State spend on health at all? The health policy of twenty seventeen wrote down a goal. Two and a half per cent of GDP.
+N037 · How much should the government aim to spend on health? The health policy of twenty seventeen set a target of two and a half per cent of GDP.
 
 > 1 C: "NATIONAL HEALTH POLICY 2017: goal 2.5% of GDP"
 

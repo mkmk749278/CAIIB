@@ -18,7 +18,7 @@ A school is a little different. When all benches are taken, one more child finds
 But a child who can read helps all of us later. So society wants many of them, and the State pays a large part. School and doctor stand in the middle, and are called quasi-public goods. Quasi means almost. || QUASI-PUBLIC (merit) goods: EDUCATION and HEALTH CARE
 Defence, street lighting, health care. Which one is quasi-public? || Defence · street lighting · health care: which is quasi-public? || 6
 Health care. A hospital bed can be taken only once. || HEALTH CARE
-And do not think only of hospitals when you hear health care. Medicines belong to it, laboratories, machines, and the doctor on the telephone. And private firms work in it as well as the State. || Health sector: hospitals · medicines · tests · devices · telemedicine · public AND private
+And do not think only of hospitals when you hear health care. It also covers medicines, laboratories, medical equipment, and telemedicine over the phone, and private firms work in it as well as the government. || Health sector: hospitals · medicines · tests · devices · telemedicine · public AND private
 ## The tap
 Now to the family. Phulmati fetches water from a pump, four hundred metres away. She goes six times a day. || Water: 400 metres, six times a day
 For villages there is the mission that brings a tap into each house. Jal is water, and jeevan is life. Jal Jeevan Mission. || JAL JEEVAN MISSION: a tap in every RURAL home
@@ -28,7 +28,7 @@ It has two halves, one for villages and one for towns. || Two parts: GRAMEEN (vi
 But Nathu does not live in a village. He lives behind a goods yard, in a town. For towns there is a mission of its own, AMRUT. The word means nectar, the drink of the gods. || AMRUT = ATAL MISSION FOR REJUVENATION AND URBAN TRANSFORMATION
 It began in June twenty fifteen in five hundred cities and towns. Water pipes, sewers, drains for the rain, and a park for the children. Its aim is that life in towns becomes better. || 25 June 2015 · 500 cities · water, sewerage, drains, parks
 And his roof? For houses there is PM Awas Yojana, again with a half for villages and one for towns. || PM AWAS YOJANA (PMAY): GRAMEEN and URBAN
-In the half for towns there was a help that bank officers still get asked about. If a poor family took a housing loan, the government paid a part of the interest. The credit linked subsidy scheme. || CLSS = CREDIT LINKED SUBSIDY SCHEME, part of PMAY-URBAN · up to Rs 2.67 lakh · ended by March 2022
+In the urban half there was a subsidy scheme that bank officers still get asked about. If a poor family took a housing loan, the government paid a part of the interest, the credit linked subsidy scheme. || CLSS = CREDIT LINKED SUBSIDY SCHEME, part of PMAY-URBAN · up to Rs 2.67 lakh · ended by March 2022
 You know a scheme with almost the same name. The one for machines had one more letter, a C for capital. Mehrunnisa's machine, CLCSS. The house, CLSS. || CLSS = house · CLCSS = machines (Capital)
 A town wants to renew its sewers, and a village wants taps. Which mission is for each? || Sewers in a town · taps in a village || 9
 AMRUT for the town, and Jal Jeevan Mission for the village. || AMRUT · JAL JEEVAN MISSION
@@ -38,15 +38,15 @@ This is the reason for Ayushman Bharat. It has several parts, and most mistakes 
 The first is a card, and the card pays the hospital. Five lakh rupees a year, for the whole family together. That is PM-JAY. || 1. PM-JAY = the CARD THAT PAYS: Rs 5 LAKH per FAMILY per YEAR, in hospital
 Who gets it? The poorest forty per cent of all families. || For the poorest 40% of families
 And since September twenty twenty-four, everybody who is seventy or older, rich or poor. Mrs D'Souza lifts a finger. I am seventy-two, she says, and I already have private health insurance. || And ALL citizens aged 70 AND ABOVE (since 11 September 2024)
-It makes no difference. From seventy on, nobody asks about income, and nobody asks about another insurance. || Even with private insurance: VAY VANDANA card
-The second part is a house, not a card. It is the small health centre near your home, where a nurse measures your blood pressure for nothing. The Ayushman Arogya Mandir. || 2. AYUSHMAN AROGYA MANDIR = the HEALTH CENTRE near you, free basic care · over 1.86 lakh
+It makes no difference. From seventy onwards, nobody asks about income, and nobody asks if you already have private insurance. || Even with private insurance: VAY VANDANA card
+The second part is a clinic, not a card. It is the small health centre near your home, where a nurse checks your blood pressure for free, the Ayushman Arogya Mandir. || 2. AYUSHMAN AROGYA MANDIR = the HEALTH CENTRE near you, free basic care · over 1.86 lakh
 In books you still find its old name, health and wellness centre. A past paper also asked how much the government gave for building one in a smaller town. Twenty lakh rupees. || Old name: Health and Wellness Centre · recalled figure for one centre: Rs 20 lakh
-The third part is a number. All your reports and prescriptions hang on it, so that a doctor in another city can see them. The ABHA number. || 3. ABHA = a NUMBER for your health RECORDS
+The third part is a number. All your reports and prescriptions are linked to it, so a doctor in another city can see them, the ABHA number. || 3. ABHA = a NUMBER for your health RECORDS
 This number pays for nothing. That is the most common mistake of all. || ABHA does not pay. The PM-JAY card pays
 And the fourth is called PM-ABHIM. It is building work, new laboratories and beds, with sixty-four thousand crore rupees. || 4. PM-ABHIM = BUILDING hospitals and laboratories · Rs 64,180 crore, 2021-26
 A young man shows his ABHA number at a hospital, and wants to be treated for nothing. What must they tell him? || "I have an ABHA number, so it is free" || 6
 That the number only holds his records. For the money he needs the PM-JAY card. || ABHA = records · PM-JAY = money
-How much should the State spend on health at all? The health policy of twenty seventeen wrote down a goal. Two and a half per cent of GDP. || NATIONAL HEALTH POLICY 2017: goal 2.5% of GDP
+How much should the government aim to spend on health? The health policy of twenty seventeen set a target of two and a half per cent of GDP. || NATIONAL HEALTH POLICY 2017: goal 2.5% of GDP
 ## The school
 In June the boy starts school. Phulmati asks what that costs. Nothing, says Mrs D'Souza, and her voice becomes the voice of a teacher. From six to fourteen it is free, and it is his right by law, by the Right to Education Act. || ARTICLE 21A: free and compulsory education from 6 to 14 years
 She has read everything about the new education policy, of twenty twenty. When she was young, a school had ten years and then two more. Now it is counted as five, three, three, four. || NATIONAL EDUCATION POLICY 2020: 5 + 3 + 3 + 4 instead of 10 + 2

@@ -1,0 +1,107 @@
+# D22 · "Five bids before lunch" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: D9.14 to D9.17 (TReDS: meaning, participants, process, eligibility of the operator).
+- Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026". RBI (Trade Receivables Discounting System) Directions, 2026, of 23 June 2026.
+- Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya; customer Tahira (sews uniforms). Case: Gundar Commercial Bank, Madurai: Karthik, Meena.
+- Greeting / goodbye: fresh for D22.
+===
+## Opening
+Who has left the fan on the papers? Tahira's bills are all over the floor. Never mind, I like them there, look how many there are. || JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026
+She sews uniforms for the railway workshop. It is a good customer, and it always pays. But late. || TAHIRA: uniforms · buyer: RAILWAY WORKSHOP, pays LATE
+I asked for a place where many banks bid for one such bill, on a screen. It exists, and she put her first bill there this morning. || Many banks bid for one bill, on a screen
+Before lunch she had five bids. The place is called TReDS, and more than a hundred past questions have been asked about it. || TReDS
+We see what it is, who sits in it, how a bill moves through it, and who may run such a place. || 1. What it is 2. Who is in it 3. The way of a bill 4. Who may run it
+## What is it?
+TReDS means Trade Receivables Discounting System. || TReDS = TRADE RECEIVABLES DISCOUNTING SYSTEM
+It is an electronic platform. Small firms sell their unpaid bills there, and many financiers compete for them. || ELECTRONIC PLATFORM: small firms sell unpaid bills, many FINANCIERS bid
+The Reserve Bank thought of it. Its first guidelines are from December twenty fourteen. || RBI GUIDELINES: 3 DECEMBER 2014
+Now everything is in one set of rules from June twenty twenty-six. || RBI (TReDS) DIRECTIONS, 23 JUNE 2026
+The regulator is the Reserve Bank, and not SEBI, although there is bidding. It gives the licence under the Payment and Settlement Systems Act of two thousand and seven. || REGULATOR: RBI, not SEBI · PAYMENT AND SETTLEMENT SYSTEMS ACT, 2007
+And the most important sentence. It is always without recourse to the seller. If the workshop does not pay, nobody comes to Tahira for the money. || ALWAYS WITHOUT RECOURSE to the small firm
+And when the buyer has accepted a bill there, he must pay. He cannot say later, the buttons were loose. || Accepted bill: buyer MUST PAY, no deductions
+What does the letter D in TReDS mean? || TReDS: the D? || 6
+Discounting. || DISCOUNTING
+Who regulates it, the Reserve Bank or SEBI? || TReDS: RBI or SEBI? || 6
+The Reserve Bank. || RBI
+The buyer does not pay. Must the small firm return the money? || Buyer does not pay: seller returns the money? || 6
+No. || NO: WITHOUT RECOURSE
+## Who is in it?
+First the sellers. Only micro, small and medium enterprises. That is what it was built for. || SELLERS: only MICRO, SMALL and MEDIUM ENTERPRISES
+A large steel company cannot sell its bills there. || Large companies: NOT as sellers
+Then the buyers. Large companies, public sector undertakings, and government departments. || BUYERS: COMPANIES · PUBLIC SECTOR UNDERTAKINGS · GOVERNMENT departments
+And the financiers, who give the money. Banks and factoring companies. Not only banks, please. || FINANCIERS: BANKS · NBFC-FACTORS and others RBI permits
+For years there were these three. In June twenty twenty-three a fourth came, the insurance companies. They insure the financier, in case the buyer does not pay. || FOURTH, since 7 JUNE 2023: INSURANCE COMPANIES
+And with the new rules a fifth one came, the government's guarantee fund for small firms. || FIFTH, since 2026: CREDIT GUARANTEE FUND TRUST (CGTMSE)
+Its guarantee goes up to ten crore if the buyer is a small firm, and up to two crore for a small seller. || GUARANTEE: up to Rs 10 CRORE for an MSE buyer · Rs 2 CRORE for an MSE seller · covers 75%
+There are several such platforms. The first was R-X-I-L, the Receivables Exchange of India. || First platform: RXIL = RECEIVABLES EXCHANGE OF INDIA LIMITED
+Two institutions founded it together. SIDBI, the bank for small industry, and the National Stock Exchange. || RXIL: SIDBI + NSE
+Who may sell on TReDS? || TReDS: sellers? || 6
+Only micro, small and medium enterprises. || MSMEs only
+Who came as the fourth participant in twenty twenty-three? || Fourth participant, 2023? || 6
+Insurance companies. || INSURANCE COMPANIES
+Which two founded R-X-I-L? || RXIL: founded by? || 7
+SIDBI and the National Stock Exchange. || SIDBI and NSE
+## The way of a bill
+Let us pick up one bill from the floor. Eight lakh rupees, for four hundred uniforms, payable in ninety days. || Invoice: Rs 8 LAKH, 90 days
+Step one. Tahira uploads it. On the platform it gets a new name, factoring unit. || 1. UPLOAD: the bill becomes a FACTORING UNIT
+A factoring unit can be an invoice or a bill of exchange. Not only invoices. || FACTORING UNIT: INVOICE or BILL OF EXCHANGE
+Step two. The workshop looks at it and accepts. Yes, we have got the uniforms, and we will pay. || 2. BUYER ACCEPTS
+Step three. The financiers bid. One says nine per cent, one says eight and a half. || 3. FINANCIERS BID: the lowest discount wins
+Why so cheap for a small tailor? Because they look at who has to pay, and that is the railway workshop. || Rate depends on the BUYER's credit, not on the small seller's
+Step four. Tahira chooses the best bid. The next working day the money is in her account. || 4. SELLER CHOOSES → money on T+1
+For eight lakh at eight per cent and ninety days, the discount is sixteen thousand. || 8,00,000 × 8% ÷ 4 = Rs 16,000 → she gets Rs 7,84,000
+Step five. On the due date the platform takes the eight lakh from the workshop's account and pays the financier. || 5. DUE DATE: buyer's account DEBITED → FINANCIER paid
+Tahira sleeps on that day. She has nothing more to do with it. || The seller is out of it
+Now turn it round. Sometimes the workshop itself uploads the bill, to help its suppliers. This is called reverse factoring. || BUYER uploads: REVERSE FACTORING · SELLER uploads: FACTORING
+What is a bill called after it has been uploaded? || Uploaded bill: called? || 6
+A factoring unit. || FACTORING UNIT
+The buyer uploads the bill. What is this called? || Buyer uploads: called? || 6
+Reverse factoring. || REVERSE FACTORING
+When does the seller get the money, after choosing a bid? || Money after choosing the bid? || 6
+On the next working day. || T+1
+How high is the discount on four lakh for ninety days at nine per cent? || 4 lakh · 9% · 90 days: discount? || 12
+Nine thousand rupees. || 4,00,000 × 9% ÷ 4 = Rs 9,000
+## Who may run such a place?
+Deshraj asks, can I open one in my garage? Not quite. || Who may OPERATE a platform?
+It must be a company, registered in India, and its papers must say that it runs such a platform. || A COMPANY incorporated in INDIA
+It needs a net worth of at least twenty-five crore, and not only on the first day, but always. || NET WORTH: at least Rs 25 CRORE, all the time
+In older questions you read paid-up capital of twenty-five crore. The number is the same. || OLD wording: paid-up capital Rs 25 crore
+Platforms that already work have time for this until March twenty twenty-eight. || Existing platforms: by 31 MARCH 2028
+The guidelines of twenty fourteen had one more rule, and it is still asked. Somebody who is not a promoter could hold at most ten per cent of the shares. || GUIDELINES 2014: NON-PROMOTER at most 10% each
+The owners must be honest people with a good record, and the Reserve Bank can ask SEBI, the C-B-I and the Enforcement Directorate about them. || Promoters FIT AND PROPER · RBI may ask SEBI, CBI, ED
+The technology must be strong, with a plan for the day when it breaks down. || Strong TECHNOLOGY · BUSINESS CONTINUITY PLAN
+And the platform itself takes no risk. It brings people together, it does not lend. || The platform takes NO credit risk
+If the applicant is already under another regulator, it needs a letter that says no objection. After that it has forty-five days to apply. || Under another regulator: NO OBJECTION CERTIFICATE, then apply within 45 DAYS
+A company has twenty crore of net worth. Is that enough? || Net worth 20 crore: enough? || 6
+No, it needs twenty-five. || NO: Rs 25 CRORE
+Does the platform lend its own money to the seller? || Platform lends its own money? || 6
+No, the financiers do. || NO: FINANCIERS
+## Madurai, Gundar Commercial Bank
+Now let us test this on a maker of screws. In Madurai, Karthik of Gundar Commercial Bank helps her with her first bill, and Meena asks him the hard questions. || Gundar Commercial Bank, Madurai
+The bill is for fifteen lakh, and the buyer, a public company, has uploaded it. Is this factoring or reverse factoring? || Buyer uploads: factoring or reverse factoring? || 7
+Reverse factoring. || REVERSE FACTORING
+Six financiers bid. Two of them are not banks. Is that allowed? || Financiers that are not banks: allowed? || 7
+Yes, factoring companies may bid too. || YES: NBFC-FACTORS
+The public company pays three months late. Must the screw maker give back a part? || Buyer pays late: seller gives back? || 7
+No, nothing. || NO: WITHOUT RECOURSE
+A steel giant next door wants to sell its bills there too. May it? || Large steel company as a seller? || 7
+No, only as a buyer. || NO: only MSMEs sell
+## Five questions, the way the paper asks them
+Pick up one bill each, and answer while you do it. First. In which year did the Reserve Bank publish its first guidelines for TReDS? || 1. First guidelines: year? || 6
+In twenty fourteen. || 2014
+Second. Bills on TReDS, are they financed with or without recourse to the seller? || 2. Recourse to the seller? || 6
+Without recourse. || WITHOUT RECOURSE
+Third. Under which act does the Reserve Bank give the licence? || 3. Licence under which Act? || 8
+The Payment and Settlement Systems Act. || PAYMENT AND SETTLEMENT SYSTEMS ACT, 2007
+Fourth. Who are the financiers? || 4. Financiers? || 6
+Banks and factoring companies. || BANKS and NBFC-FACTORS
+Fifth. How much net worth does the operator of a platform need? || 5. Operator: net worth? || 6
+Twenty-five crore. || Rs 25 CRORE
+## From memory
+The floor is clean, now your head. Which five steps does a bill take? || M: TReDS: RBI, 2014, Directions 2026, PSS Act, without recourse → SELLERS: MSMEs · BUYERS: companies, PSUs, government · FINANCIERS: banks, NBFC-Factors · INSURERS 2023 · CGTMSE → WAY: upload (factoring unit) → accept → bid → choose, T+1 → buyer pays → buyer uploads = reverse factoring → OPERATOR: Rs 25 crore, no credit risk · RXIL = SIDBI + NSE || 14
+Upload, accept, bid, choose, and the buyer pays. || UPLOAD → ACCEPT → BID → CHOOSE → BUYER PAYS
+And who can be a seller there? || Seller? || 6
+Only a micro, small or medium enterprise. || MSME
+All this works when you have sold something. But this afternoon two young engineers were here. They have a dryer for grain that runs on the sun, and one single model of it. || A solar grain dryer: one model, no sales, no land
+No sales, no land, no bills. No bank will lend them money. Who would put money into such an idea, and what does he want for it? Tahira, here is the last one, it was under my shoe. || Who puts money into an idea?
