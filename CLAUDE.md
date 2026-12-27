@@ -28,7 +28,7 @@ Never a new loose doc.
     `research/abm/tasks/github/GEMINI2.md` (ABM). Collect: `gh_pull.sh` (JAIIB), `tools/research/abm_github_lane.py pull` (ABM). Drive goes on beside it for Gemini 1 and 5; Gemini 3 and 4 have only Drive.
   - **Videos:** AR (https://youtu.be/gfPcxsac2JI, public 27 Dec 1:00 PM IST) and B01 (https://youtu.be/Hx70MAFYxr8, public 27 Dec 4:00 PM IST) uploaded and scheduled on 27 Dec with the owner's yes; `course.py` and `mock_links.py` run.
     All of 00 to A22 are public with their first comment. The OfficerOS app page on claude.ai stays public (owner, 27 Dec: "keep it public and add AR and B01"); both added.
-  - **B02 (27 Dec, 9:20 AM IST):** voice checked (nothing changed by the enhancer), final takes and stage audio in Drive, video job `STAGE_B02` r1 sent to the Geminis (`course/bfm/_batches/voice_check_2026-12-27.md`). A new container first needs `pip install kaggle`. The owner records B03 onward.
+  - **B02 (27 Dec):** 1080p60 master passed, uploaded with the owner's yes (https://youtu.be/C1YwGZ8nwnI, public 27 Dec 7:00 PM IST); app files made. A new container first needs `pip install kaggle`. The owner records B03 onward.
   - **Geminis:** `tools/gemini/pool_state.py` shows who works. Gemini 4 saves again since 27 Dec, 8:51 AM IST. Gemini 2 through GitHub (chat open) does a class in under a minute: 66 answers in one hour on 27 Dec.
   - **Open PRs, on purpose:** 244 (tracking), 640 and 647 (JAIIB listening answers, "do not merge", that session reads them), 579, 586, 596, 603 (old rounds of AR and B01, replaced by the merged ones: can be closed).
     JAIIB: `research/jaiib/session/HANDOFF.md`.
