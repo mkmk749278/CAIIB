@@ -1,6 +1,6 @@
 # D05 · "Why a hundred became ninety-six" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 15 of 15 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D3.2 (bond valuation, yields, bond theorems, duration, day count).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026".
 - Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya; customer Mr Wadhwa. Case: Malprabha Vikas Bank, Ballari: Deepa, Shankar.

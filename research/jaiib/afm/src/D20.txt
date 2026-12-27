@@ -3,7 +3,7 @@
 - Status: draft for the listeners
 - Syllabus: D7.1 to D7.3, D7.5, D7.6 (budget, budgetary control, budget manual, fixed and flexible budgets, advantages, limits, installing the system).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module D · May / June 2027 · rules as on 31 December 2026". ICMAI and CIMA terminology on budgets and budgetary control.
-- Story: Kuttalam and Tenkasi: Sankari, Marimuthu, Esakkiammal, Zakira, Thenmozhi. Case: Nanguneri (Mayura Bank): Ezhumalai, Paavai.
+- Story: Kuttalam and Tenkasi: Sankari, Marimuthu, Esakkiammal, Zakira, Thenmozhi. Case: Nanguneri (Alagar Bank): Ezhumalai, Paavai.
 - Greeting / goodbye: fresh for D20.
 ===
 ## Opening
@@ -87,8 +87,8 @@ Finally the period. Mostly a year, cut into months or quarters. || BUDGET PERIOD
 Or a rolling budget. When one quarter is over, a new one is added at the other end. So you always look a whole year ahead. || ROLLING, CONTINUOUS BUDGET: 1 QUARTER ends, 1 is ADDED
 A budget which always has the next twelve months before it. What is it called? || always 12 MONTHS ahead: ? || 7
 A rolling budget. || ROLLING BUDGET
-## Nanguneri, Mayura Bank
-Now let us test you in Nanguneri, where wind mills turn over the dry land. At Mayura Bank, Paavai is looking at a maker of wooden doors, and Ezhumalai has questions about his plan. || Mayura Bank, Nanguneri
+## Nanguneri, Alagar Bank
+Now let us test you in Nanguneri, where wind mills turn over the dry land. At Alagar Bank, Paavai is looking at a maker of wooden doors, and Ezhumalai has questions about his plan. || Alagar Bank, Nanguneri
 He planned one hundred doors, with two lakh for wood. He made seventy, and the wood cost one lakh forty-five thousand. Has he saved? || PLAN: 100 DOORS, WOOD 2,00,000 · ACTUAL: 70, 1,45,000: SAVED? || 16
 No. Seventy doors should have cost one lakh forty thousand. He spent five thousand too much. || 70 × 2,000 = 1,40,000: 5,000 TOO MUCH
 Which kind of budget did you use for that? || which BUDGET? || 6

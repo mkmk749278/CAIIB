@@ -1,6 +1,6 @@
 # A18b · "The last day and the first" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 12 of 12 past questions · last two fresh listeners 8 / 8 / 9 / 9 and 8 / 8 / 9 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: A5.9 and A5.10 (errors found after the final accounts; adjusting, closing, opening and reversing entries).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · rules as on 31 December 2026". General accounting practice; prior-period errors under Ind AS 8 are met in the company classes. Calculator: basic, 12 digits.
 - Story: Porunai Bank, the morning after, Tenkasi: Thenmozhi, Ponnusamy, Zakira, Isakki; the staff store. Case: Manjalar Bank, Batlagundu: Mumtaz, Kathir.

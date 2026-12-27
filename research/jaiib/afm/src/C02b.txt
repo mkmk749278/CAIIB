@@ -1,0 +1,132 @@
+# C02b · "Whose money is it?" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: C1.7 to C1.11 (agency problem, business ethics and social responsibility, treasurer and controller, finance and its neighbours, the manager in India today).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module C · May / June 2027 · rules as on 31 December 2026". Companies Act 2013, section 135 and Schedule VII (CSR). The Corporate Laws (Amendment) Bill 2026 would raise the profit test; not found passed: check at the fact freeze.
+- Story: Kuttalam and Chennai: Arul's cement company, Sankari, Zakira, Thenmozhi. Case: Cumbum (Mullaiyar Bank): Sekar, Nadhiya.
+- Greeting / goodbye: fresh for C02b.
+===
+## Opening
+A swimming pool on the roof of the head office. The cement will not become better from it. But the director will have a nice morning. || a POOL on the ROOF: for the COMPANY or the DIRECTOR?
+Arul owns a small part of this company, like forty thousand others. Nobody has asked him. || ARUL: 1 of 40,000 SHAREHOLDERS
+In Sankari's workshop this cannot happen, because she is owner and manager in one person. In a large company they are two. || OWNER ≠ MANAGER
+Today we look at what goes wrong between these two, and how you hold it together. Then at what a company owes to others. And at the end, who does what in the finance department. || OWNER ↔ MANAGER → SOCIETY → FINANCE DEPARTMENT
+## Two people, two wishes
+The shareholders own the company. They are the principals. The managers work for them. They are the agents. || PRINCIPALS: SHAREHOLDERS · AGENTS: MANAGERS
+The principal wants his share to be worth more. The agent perhaps wants a large office, a car, and a bonus this year. || wealth of the OWNERS ↔ own GOALS of the MANAGER
+When these wishes pull in different directions, the books call it the agency problem, or agency conflict. || AGENCY PROBLEM = CONFLICT OF INTEREST
+It is not always about luxury. Some managers buy one company after the other, only to rule over something bigger. || PERKS · EMPIRE BUILDING · SHORT-TERM BONUS
+There is a second pair with the same trouble. The shareholders and those who have lent the money. || also: SHAREHOLDERS ↔ CREDITORS
+After the loan has been paid out, the company starts something very risky. If it goes well, the owners win. If it goes badly, the bank pays. || after the LOAN: more RISK, the BANK carries it
+A sentence from a past paper. Managers always act in the best interest of the shareholders. Correct or not? || "MANAGERS ALWAYS act for SHAREHOLDERS": ? || 7
+Not correct. || NOT CORRECT
+Who is the principal here, the manager or the shareholder? || PRINCIPAL: ? || 6
+The shareholder. || SHAREHOLDER
+## What it costs to be careful
+You cannot trust blindly, and control is not free either. So there are agency costs, of three kinds. || AGENCY COSTS: 3 KINDS
+The owners watch. They pay an auditor and a board. These are the monitoring costs. || 1. MONITORING: AUDIT, BOARD
+The managers bind themselves. They give guarantees and sign promises. These are the bonding costs. || 2. BONDING: GUARANTEES
+And still something goes wrong here and there. This is the residual loss. || 3. RESIDUAL LOSS
+With no contract in the world do these costs become zero. || never ZERO
+An audit is paid for by the owners. Which kind of agency cost is that? || AUDIT: which AGENCY COST? || 7
+Monitoring cost. || MONITORING COST
+## How to pull them to one side
+Now what would you do about the pool? There are several ways. || CURES
+Give the managers a share in the result, for example shares of the company after some years. Then they think like owners. || 1. PAY linked to PERFORMANCE, STOCK OPTIONS
+Put independent people on the board, and do not give one man all the power. || 2. INDEPENDENT BOARD, no unchecked POWER
+Show everything openly, and let an outsider check it. || 3. TRANSPARENCY, EXTERNAL AUDIT
+The bank writes conditions into the loan. And a badly led company may simply be bought by another one. That keeps managers awake. || 4. LOAN COVENANTS · 5. THREAT of a TAKEOVER
+But be careful with the bonus. If it depends only on this year's profit, somebody will stop the research, and the profit is nice for one year. || BONUS on 1 YEAR's PROFIT → cuts RESEARCH
+Openness, less unchecked power, pay by the share price. Which of these helps against the agency problem? || TRANSPARENCY · LESS POWER · PAY by SHARE PRICE: which helps? || 9
+All of them. || ALL
+## Not only the owners
+Around the cement works people live in dust. There are workers, dealers, the bank, and the town. All of them have something at stake. They are the stakeholders. || STAKEHOLDERS: WORKERS · CUSTOMERS · SUPPLIERS · CREDITORS · COMMUNITY · GOVERNMENT · SHAREHOLDERS
+The stakeholder theory says, a company has duties towards all of them, and not only towards its owners. || STAKEHOLDER THEORY: DUTIES to ALL, inside and outside
+So keep the two theories apart. The agency theory looks at owner and manager. The stakeholder theory looks at everybody around. || AGENCY: OWNER ↔ MANAGER · STAKEHOLDER: EVERYBODY
+Both have to do with conflicts of interest. That has been asked as well. || BOTH: CONFLICT OF INTEREST
+Now something finer. A thing can be allowed and still be wrong. The company may cancel all contracts with small dealers in the week before Diwali. It is legal. Is it decent? || LEGAL, but DECENT?
+This is where business ethics begins. Honesty, openness, fair dealing. It asks for more than the law. || BUSINESS ETHICS: HONEST · OPEN · FAIR, MORE than the LAW
+And it forbids things like beautified accounts, or trading in shares with inside knowledge. || NO: false ACCOUNTS, INSIDER TRADING
+Many firms write such rules down for their people. That is a code of conduct. || CODE OF CONDUCT: guides BEHAVIOUR
+Which theory stresses the duties towards customers, workers and the community? || DUTIES to CUSTOMERS, WORKERS, COMMUNITY: which THEORY? || 8
+The stakeholder theory. || STAKEHOLDER THEORY
+Is ethics the same as obeying the law? || ETHICS = LAW? || 6
+No, it is more. || MORE than the LAW
+## Two per cent for society
+A part of this duty is even written in the law. It is called corporate social responsibility, CSR. || CORPORATE SOCIAL RESPONSIBILITY, CSR
+Protecting nature, helping people, honest business, and giving. All four belong to it. || ENVIRONMENT · SOCIAL DEVELOPMENT · ETHICS · PHILANTHROPY
+A company that gives a part of its profit to a children's home in its town. That is an example. || e.g. DONATING a part of the PROFIT to a local CHARITY
+For large companies section one hundred and thirty-five of the Companies Act makes it a duty. One of three tests is enough. || SECTION 135, COMPANIES ACT 2013: any 1 of 3
+A net worth of five hundred crore, sales of one thousand crore, or a net profit of five crore, in the year just before. || NET WORTH Rs 500 CRORE · TURNOVER Rs 1,000 CRORE · NET PROFIT Rs 5 CRORE
+And how much? At least two per cent of the average net profit of the last three years. || at least 2% of the AVERAGE NET PROFIT of the 3 PRECEDING YEARS
+Ten times this has been asked. Not five per cent, not one year, and not the profit that is distributed. || not 5% · not 1 YEAR · not DISTRIBUTABLE PROFIT
+Arul's company made ninety crore, one hundred crore, and one hundred and ten crore. How much must it spend? || PROFITS 90 · 100 · 110 CRORE: CSR? || 14
+Two crore rupees. || AVERAGE 100 × 2% = Rs 2 CRORE
+The board forms a committee for it, of three or more directors, and at least one is independent. || CSR COMMITTEE: 3 or more DIRECTORS, at least 1 INDEPENDENT
+If the amount is fifty lakh or less, this committee is not needed, and the board does the work itself. || amount up to Rs 50 LAKH: no COMMITTEE needed
+And who sits on this committee must stand in the board's report. If the money was not spent, the reason must stand there too. || in the BOARD'S REPORT: MEMBERS, and the REASON if UNSPENT
+Now three statements. CSR is purely voluntary for a company of this size. It has nothing to do with its reputation. It helps the trust of the people. Which one is right? || 1. VOLUNTARY · 2. no link to REPUTATION · 3. builds TRUST: RIGHT? || 12
+Only the third. || ONLY 3
+How many per cent, and of how many years? || ? % of ? YEARS || 7
+Two per cent, three years. || 2% · 3 YEARS
+Net worth one hundred crore, sales three hundred crore, and a profit of seven crore. Does section one hundred and thirty-five apply? || NET WORTH 100 · SALES 300 · PROFIT 7 CRORE: CSR? || 10
+Yes, because of the profit. One test is enough. || YES: PROFIT over Rs 5 CRORE
+## Two keys in the finance department
+Now we go up to the seventh floor, to the chief financial officer. Below this chair there are two doors. || CHIEF FINANCIAL OFFICER, CFO → 2 DOORS
+Behind the first sits the treasurer. Everything that has to do with money and banks. Raising it, keeping it, paying it out, protecting it. || TREASURER: RAISE FUNDS · CASH · BANKS · CREDIT POLICY · DIVIDEND · HEDGING
+Behind the second sits the controller. Everything that has to do with numbers. The accounts, the budget, the costs, the tax. || CONTROLLER: ACCOUNTS · BUDGETS · COSTING · TAX · INTERNAL AUDIT
+Why two people? Because whoever pays out the money should not write it into the book himself. || who PAYS does not RECORD: INTERNAL CHECK
+In a small firm one person does both, and there the owner must look more closely. || SMALL FIRM: 1 PERSON for BOTH
+Who negotiates a loan with the bank, the treasurer or the controller? || LOAN from the BANK: ? || 6
+The treasurer. || TREASURER
+And who prepares the budget? || BUDGET: ? || 6
+The controller. || CONTROLLER
+## The neighbours of finance
+Finance lives next door to two others. One is economics. || FINANCE and ECONOMICS
+From the large view it takes the weather. Interest rates, rising prices, growth, taxes. || MACROECONOMICS: INTEREST · INFLATION · GROWTH · POLICY
+From the small view it takes a way of thinking. Is one more worth what one more costs? || MICROECONOMICS: MARGINAL REVENUE ↔ MARGINAL COST
+The other neighbour is accounting. They are not the same, although many believe it. || FINANCE and ACCOUNTING
+Accounting looks back, and writes down what has happened, when it was earned. || ACCOUNTING: PAST · ACCRUAL BASIS · RECORDS
+Finance looks forward, and asks when the money really comes, and what we should do with it. || FINANCE: FUTURE · CASH FLOW · DECISIONS
+So a firm can have a profit in its books, and still be unable to pay its loan. || PROFIT, but no CASH
+On which basis does accounting record, on cash or on accrual? || ACCOUNTING: CASH or ACCRUAL? || 6
+On accrual. || ACCRUAL
+And what does finance look at above all? || FINANCE: ? || 6
+At cash flows. || CASH FLOWS
+## The manager of today
+Thirty years ago such a manager in India kept the books and brought the loans. || EARLIER: BOOKS + LOANS
+Then the capital markets grew. Then came the goods and services tax, the new accounting standards, payments by phone, and rates that move every day. || CAPITAL MARKETS · GST · Ind AS · DIGITAL PAYMENTS · moving RATES
+So today he sits at the table where the plans are made. He looks after risk, after good governance, after the digital systems, and after what the company does to nature. || TODAY: STRATEGIC PARTNER · GOVERNANCE · RISK · DIGITAL · ESG
+The last one has even become a matter of price. A clean firm gets some money more cheaply. || SUSTAINABILITY → COST OF CAPITAL
+The passive writer of the past, or the active creator of value. Which one describes the finance manager of today? || RECORD KEEPER or VALUE CREATOR: today? || 7
+The creator of value. || VALUE CREATOR
+## Cumbum, Mullaiyar Bank
+Now let us test you in Cumbum, where the grapes grow. At Mullaiyar Bank, Sekar has a grape juice company before him that wants a large loan, and Nadhiya asks the questions. || Mullaiyar Bank, Cumbum
+The managing director owns no share himself. In this year of losses he has bought himself a second car. Which problem do you see? || no SHARE, LOSS, 2nd CAR: which PROBLEM? || 10
+The agency problem. || AGENCY PROBLEM
+Sekar writes into the loan, no new loans and no dividend without our consent. Which kind of cure is that? || "no DIVIDEND without CONSENT": ? || 8
+A loan covenant. || COVENANT
+The company had profits of four crore, six crore and eight crore. How much must it give for society? || 4 · 6 · 8 CRORE: CSR? || 14
+Twelve lakh rupees. || AVERAGE 6 CRORE × 2% = Rs 12 LAKH
+And one clerk both pays the bills and writes the cash book. What do you recommend? || 1 CLERK PAYS and RECORDS: ? || 9
+To divide the two tasks. || SEPARATE the DUTIES
+## Five questions, the way the paper asks them
+Nadhiya puts a grape in her mouth, and we take five questions, the way the paper asks them. First. What is agency conflict? || 1. AGENCY CONFLICT = ? || 9
+A conflict of interest between shareholders and managers. || SHAREHOLDERS ↔ MANAGERS
+Second. What are the three tests for CSR? || 2. CSR: 3 TESTS = ? || 12
+Net worth five hundred crore, turnover one thousand crore, net profit five crore. || 500 · 1,000 · 5 CRORE
+Third. Is the corporate social responsibility part of the board's report? || 3. CSR in the BOARD'S REPORT? || 7
+Yes. || YES, SECTION 135
+Fourth. Who arranges the hedge against the dollar, the treasurer or the controller? || 4. DOLLAR HEDGE: ? || 6
+The treasurer. || TREASURER
+Fifth. A firm shows a profit and cannot pay its loan. How is that possible? || 5. PROFIT, but cannot PAY: HOW? || 9
+Because profit is counted on accrual, and loans are paid with cash. || ACCRUAL ↔ CASH
+## From memory
+Stand on the roof beside the pool, and look down. || M: OWNER ↔ MANAGER: AGENCY PROBLEM → COSTS: MONITORING, BONDING, RESIDUAL → CURES: share options, board, audit, covenants, takeover → EVERYBODY: STAKEHOLDERS, ETHICS, CSR 2% of 3 YEARS → CFO: TREASURER money, CONTROLLER numbers
+Name the three agency costs. Which are they? || 3 AGENCY COSTS = ? || 11
+Monitoring, bonding, and residual loss. || MONITORING · BONDING · RESIDUAL LOSS
+Treasurer and controller. Who has the money, and who has the numbers? || MONEY: ? · NUMBERS: ? || 8
+The treasurer the money, the controller the numbers. || TREASURER · CONTROLLER
+At the next meeting Arul asked about the pool, and two hundred others with him. The roof has become a roof garden for the workers. || the POOL became a GARDEN
+And Sankari still has her letter in her hand. She wants the loan. || SANKARI's LETTER: the LOAN?
+Then I must first read your papers, says Zakira. But I do not read them like a book. I divide. || next: READING BY DIVIDING: RATIOS

@@ -184,7 +184,7 @@ A budget which always has the next twelve months before it. What is it called? (
 
 A rolling budget.
 
-Now let us test you in Nanguneri, where wind mills turn over the dry land. At Mayura Bank, Paavai is looking at a maker of wooden doors, and Ezhumalai has questions about his plan.
+Now let us test you in Nanguneri, where wind mills turn over the dry land. At Alagar Bank, Paavai is looking at a maker of wooden doors, and Ezhumalai has questions about his plan.
 
 He planned one hundred doors, with two lakh for wood. He made seventy, and the wood cost one lakh forty-five thousand. Has he saved? (pause 16 seconds)
 

@@ -1,6 +1,6 @@
 # D02 · "Fifty crore until tomorrow" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 41 of 41 past questions · last two fresh listeners 8 / 9 / 9 / 9 and 8 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D2.1, D2.2, D2.6, D2.7, D2.9 (call, notice, term money; repo; tri-party repo; LTRO and TLTRO).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026".
 - Story: Tawa Bank, treasury room at head office, Bhopal: Mythili, Anusuya, dealer Tarini. Case: Mahisagar Commercial Bank, Anand: Devang, Hetal.
@@ -192,292 +192,300 @@ N044 · An outright sale is permanent, whereas a repo is not.
 
 > 1 C: "NOT an outright sale"
 
-N045 · How long may it run? From one day to one year.
+N045 · Money market mutual funds also put their cash into such short papers.
+
+> 1 C: "MONEY MARKET MUTUAL FUNDS hold short papers too"
+
+N046 · And one number about people like you and me. In an issue of commercial paper, all individuals together may buy at most twenty-five per cent.
+
+> 1 C: "COMMERCIAL PAPER: all INDIVIDUALS together, up to 25%"
+
+N047 · How long may it run? From one day to one year.
 
 > 1 C: "1 DAY to 1 YEAR"
 
-N046 · And with which papers? Government bonds, listed company bonds, commercial paper and certificates of deposit. Since last November the bonds of cities, too.
+N048 · And with which papers? Government bonds, listed company bonds, commercial paper and certificates of deposit. Since last November the bonds of cities, too.
 
 > 1 C: "GOVERNMENT SECURITIES · LISTED CORPORATE BONDS · CP, CD · DEBT ETFs · MUNICIPAL BONDS (new)"
 
-N047 · Units of debt funds that are traded on the exchange, the debt E-T-Fs, may be used too.
+N049 · Units of debt funds that are traded on the exchange, the debt E-T-Fs, may be used too.
 
 > 1 C: "also DEBT ETFs"
 
-N048 · The lender is careful. For a bond worth a hundred it does not give a hundred. What it holds back is the haircut.
+N050 · The lender is careful. For a bond worth a hundred it does not give a hundred. What it holds back is the haircut.
 
 > 1 C: "HAIRCUT: the lender gives less than the paper is worth"
 
-N049 · At least two per cent for company bonds, and one and a half for commercial paper and certificates of deposit.
+N051 · At least two per cent for company bonds, and one and a half for commercial paper and certificates of deposit.
 
 > 1 C: "At least 2%: listed CORPORATE BONDS · 1.5%: CP and CD"
 
-N050 · With government bonds she can trade till four o'clock, with the others till five.
+N052 · With government bonds she can trade till four o'clock, with the others till five.
 
 > 1 C: "GOVERNMENT SECURITIES: 9 to 4 · others: 9 to 5"
 
-N051 · And she must report it in fifteen minutes, on CROMS for government bonds, on F-TRAC for the others.
+N053 · And she must report it in fifteen minutes, on CROMS for government bonds, on F-TRAC for the others.
 
 > 1 C: "REPORT in 15 minutes: CROMS (government) · F-TRAC (others)"
 
-N052 · There is one more big benefit. Money borrowed against government bonds is exempt from the cash reserve and liquidity ratio rules.
+N054 · There is one more big benefit. Money borrowed against government bonds is exempt from the cash reserve and liquidity ratio rules.
 
 > 1 C: "Borrowed against government securities: NO CRR, NO SLR on it"
 
-N053 · Tarini uses a company bond worth ten crore. How much can she get for it at most?
+N055 · Tarini uses a company bond worth ten crore. How much can she get for it at most?
 
 > 1 C: "Listed corporate bond worth 10 crore: at most?" · H: 14 s
 
-N054 · Two per cent less. Nine crore and eighty lakh.
+N056 · Two per cent less. Nine crore and eighty lakh.
 
 > 1 C: "10 − 2% = Rs 9.80 CRORE"
 
-N055 · Is a repo an outright sale, or a loan with security?
+N057 · Is a repo an outright sale, or a loan with security?
 
 > 1 C: "Repo: outright sale or secured loan?" · H: 6 s
 
-N056 · A loan with security.
+N058 · A loan with security.
 
 > 1 C: "SECURED LOAN"
 
 ## A third person in the middle
 
-N057 · Two banks do not always trust each other with the papers. Who keeps them? Who checks what they are worth?
+N059 · Two banks do not always trust each other with the papers. Who keeps them? Who checks what they are worth?
 
 > 1 C: "Who keeps the papers?"
 
-N058 · So a third one steps between, the tri-party agent. The deal is then a tri-party repo.
+N060 · So a third one steps between, the tri-party agent. The deal is then a tri-party repo.
 
 > 1 C: "TRI-PARTY REPO: + TRI-PARTY AGENT"
 
-N059 · The agent picks the papers, moves the money, keeps the papers safe and looks after them until the end.
+N061 · The agent picks the papers, moves the money, keeps the papers safe and looks after them until the end.
 
 > 1 C: "AGENT: collateral selection · payment and settlement · custody · management"
 
-N060 · In India the screen is called TREPS, and the agent is CCIL, the Clearing Corporation of India.
+N062 · In India the screen is called TREPS, and the agent is CCIL, the Clearing Corporation of India.
 
 > 1 C: "TREPS · agent: CCIL, CLEARING CORPORATION OF INDIA"
 
-N061 · CCIL does even more. It stands between the two and guarantees that both get what is theirs.
+N063 · CCIL does even more. It stands between the two and guarantees that both get what is theirs.
 
 > 1 C: "CCIL is also CENTRAL COUNTERPARTY"
 
-N062 · It came in November twenty eighteen, in the place of CBLO.
+N064 · It came in November twenty eighteen, in the place of CBLO.
 
 > 1 C: "Replaced CBLO, November 2018"
 
-N063 · A bank, a stock exchange or a clearing house can ask to become such an agent. It needs twenty-five crore of paid-up capital, always.
+N065 · A bank, a stock exchange or a clearing house can ask to become such an agent. It needs twenty-five crore of paid-up capital, always.
 
 > 1 C: "To become AGENT: paid-up capital Rs 25 CRORE"
 
-N064 · And the gift holds here too. Against government bonds, no cash reserve, no liquidity ratio on that money.
+N066 · And the gift holds here too. Against government bonds, no cash reserve, no liquidity ratio on that money.
 
 > 1 C: "Government securities: NO CRR, NO SLR"
 
-N065 · Who runs TREPS, the Reserve Bank or CCIL?
+N067 · Who runs TREPS, the Reserve Bank or CCIL?
 
 > 1 C: "TREPS: run by RBI or CCIL?" · H: 6 s
 
-N066 · CCIL.
+N068 · CCIL.
 
 > 1 C: "CCIL"
 
-N067 · How much capital does an agent need?
+N069 · How much capital does an agent need?
 
 > 1 C: "Tri-party agent: paid-up capital?" · H: 6 s
 
-N068 · Twenty-five crore.
+N070 · Twenty-five crore.
 
 > 1 C: "Rs 25 CRORE"
 
-N069 · Keeping the papers, moving the money, fixing the repo rate of the country. What does the agent not do?
+N071 · Keeping the papers, moving the money, fixing the repo rate of the country. What does the agent not do?
 
 > 1 C: "Custody · settlement · fixing the policy rate: NOT the agent?" · H: 8 s
 
-N070 · Fixing the repo rate.
+N072 · Fixing the repo rate.
 
 > 1 C: "POLICY RATE: RBI"
 
 ## Long money from the Reserve Bank
 
-N071 · Normally the Reserve Bank lends for a night or two. In February twenty twenty it did something new. It lent for one year and for three years.
+N073 · Normally the Reserve Bank lends for a night or two. In February twenty twenty it did something new. It lent for one year and for three years.
 
 > 1 C: "FEBRUARY 2020: RBI lends for 1 YEAR and 3 YEARS"
 
-N072 · This is the long-term repo operation, LTRO. Banks should have cheap money for a long time, and make their own loans cheaper.
+N074 · This is the long-term repo operation, LTRO. Banks should have cheap money for a long time, and make their own loans cheaper.
 
 > 1 C: "LTRO = LONG-TERM REPO OPERATION: durable, cheap money for banks"
 
-N073 · The rate was the repo rate, and it stayed fixed to the end. The interest was added every year and paid at the end.
+N075 · The rate was the repo rate, and it stayed fixed to the end. The interest was added every year and paid at the end.
 
 > 1 C: "FIXED at the repo rate · compounded yearly · paid at MATURITY"
 
-N074 · The smallest offer was one crore.
+N076 · The smallest offer was one crore.
 
 > 1 C: "Smallest bid: Rs 1 CRORE"
 
-N075 · The pledged bonds had to mature on or after the loan's end date. Still, a bank could swap them for other eligible bonds in between as often as it liked.
+N077 · The pledged bonds had to mature on or after the loan's end date. Still, a bank could swap them for other eligible bonds in between as often as it liked.
 
 > 1 C: "Security: at least as long as the loan · may be EXCHANGED any number of times"
 
-N076 · And their value was checked every three months.
+N078 · And their value was checked every three months.
 
 > 1 C: "Valued QUARTERLY"
 
-N077 · For that the prices of FBIL were used, the company that publishes the benchmark prices.
+N079 · For that the prices of FBIL were used, the company that publishes the benchmark prices.
 
 > 1 C: "valued QUARTERLY at FBIL prices"
 
-N078 · Then came the pandemic, and companies got no money. In March the Reserve Bank lent again, but with a condition. Use it for company bonds and commercial paper.
+N080 · Then came the pandemic, and companies got no money. In March the Reserve Bank lent again, but with a condition. Use it for company bonds and commercial paper.
 
 > 1 C: "MARCH 2020: money ONLY for company bonds, CP"
 
-N079 · That is the targeted long-term repo operation, TLTRO. The first letter says it, targeted.
+N081 · That is the targeted long-term repo operation, TLTRO. The first letter says it, targeted.
 
 > 1 C: "TLTRO = TARGETED LONG-TERM REPO OPERATION"
 
-N080 · The company bonds had to have a good rating, investment grade. And here too the smallest bid was one crore.
+N082 · The company bonds had to have a good rating, investment grade. And here too the smallest bid was one crore.
 
 > 1 C: "TLTRO: INVESTMENT-GRADE bonds, CP, debentures · minimum bid Rs 1 CRORE"
 
-N081 · One lakh crore in four parts, for up to three years. Its rate moved with the repo rate.
+N083 · One lakh crore in four parts, for up to three years. Its rate moved with the repo rate.
 
 > 1 C: "Rs 1 LAKH CRORE in 4 parts · up to 3 YEARS · rate linked to the repo rate"
 
-N082 · In April there was a second round for finance companies. At least half of it had to go to the small and middle ones, and to microfinance.
+N084 · In April there was a second round for finance companies. At least half of it had to go to the small and middle ones, and to microfinance.
 
 > 1 C: "TLTRO 2.0 (April 2020): for NBFCs · at least 50% to SMALL and MID-SIZED ones and MFIs"
 
-N083 · Around the same time, State governments also received help through larger ways and means advances.
+N085 · Around the same time, State governments also received help through larger ways and means advances.
 
 > 1 C: "+ higher WAYS AND MEANS ADVANCES for States"
 
-N084 · For how long did the first LTRO money run?
+N086 · For how long did the first LTRO money run?
 
 > 1 C: "LTRO: for how long?" · H: 6 s
 
-N085 · One year and three years.
+N087 · One year and three years.
 
 > 1 C: "1 YEAR and 3 YEARS"
 
-N086 · What was TLTRO money meant for?
+N088 · What was TLTRO money meant for?
 
 > 1 C: "TLTRO: meant for?" · H: 7 s
 
-N087 · For company bonds and commercial paper.
+N089 · For company bonds and commercial paper.
 
 > 1 C: "CORPORATE BONDS, CP, debentures"
 
-N088 · How much of the second round had to go to small and mid-sized NBFCs and microfinance firms?
+N090 · How much of the second round had to go to small and mid-sized NBFCs and microfinance firms?
 
 > 1 C: "TLTRO 2.0: share for small NBFCs and MFIs?" · H: 6 s
 
-N089 · At least half.
+N091 · At least half.
 
 > 1 C: "50%"
 
 ## Anand, Mahisagar Commercial Bank
 
-N090 · In Anand it is half past four, and at Mahisagar Commercial Bank Devang has three people on three lines. Hetal is calling for a co-operative bank.
+N092 · In Anand it is half past four, and at Mahisagar Commercial Bank Devang has three people on three lines. Hetal is calling for a co-operative bank.
 
 > 1 C: "Mahisagar Commercial Bank, Anand, 4.30 p.m."
 
-N091 · She needs money for ten days, without security. What is it called?
+N093 · She needs money for ten days, without security. What is it called?
 
 > 1 C: "10 days, no security?" · H: 6 s
 
-N092 · Notice money.
+N094 · Notice money.
 
 > 1 C: "NOTICE MONEY"
 
-N093 · Her bank has two thousand crore of deposits, and she wants fifty crore. May she?
+N095 · Her bank has two thousand crore of deposits, and she wants fifty crore. May she?
 
 > 1 C: "Deposits 2,000 crore, wants 50: allowed?" · H: 14 s
 
-N094 · No. Two per cent is forty crore.
+N096 · No. Two per cent is forty crore.
 
 > 1 C: "2% = Rs 40 CRORE → NO"
 
-N095 · On the second line a finance company wants money for forty days. Is this allowed today?
+N097 · On the second line a finance company wants money for forty days. Is this allowed today?
 
 > 1 C: "NBFC, 40 days: allowed today?" · H: 9 s
 
-N096 · Yes, it is term money. Since November twenty twenty-six.
+N098 · Yes, it is term money. Since November twenty twenty-six.
 
 > 1 C: "YES: TERM MONEY, since 30 November 2026"
 
-N097 · And the third wants a repo with government bonds. It is half past four. Is there still time?
+N099 · And the third wants a repo with government bonds. It is half past four. Is there still time?
 
 > 1 C: "Repo with government bonds at 4.30 p.m.?" · H: 8 s
 
-N098 · No, that closed at four.
+N100 · No, that closed at four.
 
 > 1 C: "NO: closes at 4 P.M."
 
 ## Five questions, the way the paper asks them
 
-N099 · Tarini eats the samosa at last, so ask her. First. How long is call money?
+N101 · Tarini eats the samosa at last, so ask her. First. How long is call money?
 
 > 1 C: "1. Call money: how long?" · H: 6 s
 
-N100 · One day.
+N102 · One day.
 
 > 1 C: "1 DAY"
 
-N101 · Second. How much may a co-operative bank borrow in these markets?
+N103 · Second. How much may a co-operative bank borrow in these markets?
 
 > 1 C: "2. Co-operative bank: limit?" · H: 7 s
 
-N102 · Two per cent of its deposits.
+N104 · Two per cent of its deposits.
 
 > 1 C: "2% of aggregate deposits"
 
-N103 · Third. Which security does notice money need, government bonds or none?
+N105 · Third. Which security does notice money need, government bonds or none?
 
 > 1 C: "3. Notice money: which security?" · H: 6 s
 
-N104 · None.
+N106 · None.
 
 > 1 C: "NONE: UNSECURED"
 
-N105 · Fourth. What was there before TREPS?
+N107 · Fourth. What was there before TREPS?
 
 > 1 C: "4. Before TREPS?" · H: 6 s
 
-N106 · CBLO.
+N108 · CBLO.
 
 > 1 C: "CBLO"
 
-N107 · Fifth. What was the smallest offer in an LTRO, one crore or two?
+N109 · Fifth. What was the smallest offer in an LTRO, one crore or two?
 
 > 1 C: "5. LTRO: smallest bid?" · H: 6 s
 
-N108 · One crore.
+N110 · One crore.
 
 > 1 C: "Rs 1 CRORE"
 
 ## From memory
 
-N109 · The screens go dark at seven. Until then, which three kinds are there without security, and for how many days?
+N111 · The screens go dark at seven. Until then, which three kinds are there without security, and for how many days?
 
 > 1 M: SHORT MONEY → NO SECURITY: call 1 day, notice 2 to 14, term over 14 days to 1 year · bank 100% and 125%, co-operative 2%, dealer 225% → SECURITY: repo 1 day to 1 year, haircut 2% and 1.5% · TREPS, CCIL → FROM RBI: LTRO 1 and 3 years, TLTRO targeted, 50% · H: 14 s
 
-N110 · Call for one day, notice for two to fourteen, term for more than fourteen up to a year.
+N112 · Call for one day, notice for two to fourteen, term for more than fourteen up to a year.
 
 > 1 C: "1 · 2 to 14 · 15 to 1 YEAR"
 
-N111 · And what does she give in a repo?
+N113 · And what does she give in a repo?
 
 > 1 C: "Repo: what does she give?" · H: 6 s
 
-N112 · Securities, and she buys them back.
+N114 · Securities, and she buys them back.
 
 > 1 C: "SECURITIES, bought back later"
 
-N113 · On her desk lies one more thing, a list with four papers that can be bought and sold like tomatoes. One from the government, one from a bank, one from a tyre factory, one is only a bill.
+N115 · On her desk lies one more thing, a list with four papers that can be bought and sold like tomatoes. One from the government, one from a bank, one from a tyre factory, one is only a bill.
 
 > 1 C: "Government · bank · tyre factory · a bill: four papers"
 
-N114 · Which one would you buy for three months with your own money, and what would you ask first? Close the door softly, she is phoning again.
+N116 · Which one would you buy for three months with your own money, and what would you ask first? Close the door softly, she is phoning again.
 
 > 1 C: "Which would you buy for 3 months?"

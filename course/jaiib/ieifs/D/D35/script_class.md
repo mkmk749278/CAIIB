@@ -1,6 +1,6 @@
 # D35 · "Twelve digits on a slip" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 21 of 21 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D15.1 to D15.6 (pension system, products, defined benefit and contribution, UPS, EPF, PPF, annuity).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026". EPFO wage ceiling Rs 25,000 since 17 September 2026.
 - Story: old age home garden wall / walking path at Tawa dam: Mythili, Deshraj, Anusuya; Asif, his helper Lakhan. Case: Kundah Commercial Bank, Udhagamandalam: Shanthi, Prakash.

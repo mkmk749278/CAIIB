@@ -1,6 +1,6 @@
 # A22 · "Which side of the line" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 37 of 37 past questions · last two fresh listeners 8 / 9 / 9 / 9 and 8.5 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A7.1 to A7.3 (capital and revenue expenditure, capital and revenue receipts).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · rules as on 31 December 2026". AS 10, AS 26. Calculator: basic, 12 digits.
 - Story: Sankari's workshop, Kuttalam: Sankari, Marimuthu, Zakira, Thenmozhi. Case: Mukurthi Bank, Manjoor: Leela, Anwar.

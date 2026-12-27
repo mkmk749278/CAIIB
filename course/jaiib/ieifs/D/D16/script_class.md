@@ -1,6 +1,6 @@
 # D16 · "Twenty times, eight years, twenty-one days" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 13 of 13 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8 / 8.5 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D7.6 to D7.9 (SEBI regulation of merchant bankers, permitted activities, limits and duties, code of conduct).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026". SEBI (Merchant Bankers) Regulations, 1992, as amended from 3 January 2026.
 - Story: Bhopal, the office of Nisar's merchant banker: Mythili, Anusuya, Nisar, Ms Farida (merchant banker). Case: Vishwamitri Commercial Bank, Vadodara: Harshad, Komal.

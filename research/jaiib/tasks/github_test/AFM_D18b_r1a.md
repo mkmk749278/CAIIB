@@ -188,7 +188,7 @@ Does a lower rent improve the margin of safety? (pause 6 seconds)
 
 Yes.
 
-Now let us test you in Kolathur, where the ropes are twisted. At Vaigaiyar Bank, Sekar wants to enlarge his rope works, and Susila asks for only four numbers.
+Now let us test you in Kolathur, where the ropes are twisted. At Kundaru Bank, Sekar wants to enlarge his rope works, and Susila asks for only four numbers.
 
 Sales ten lakh, variable cost six lakh, fixed cost two lakh eighty thousand. The profit? (pause 13 seconds)
 
@@ -242,4 +242,6 @@ By the actual sales.
 
 The rain does come, and it was four hundred jars in the end. She has slept well.
 
-In the new year she does not want to be surprised any more. She takes a large sheet, writes twelve months across the top, and asks, what will come in, and when?
+Then Mr Ganapathy, the auditor, looks at the month with the five hundred jars. She had made six hundred, and one hundred still stand on the shelf.
+
+You earned five thousand, he says. She says, four thousand. Both have calculated correctly.

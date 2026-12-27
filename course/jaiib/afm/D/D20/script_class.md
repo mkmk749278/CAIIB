@@ -3,7 +3,7 @@
 - Status: draft for the listeners
 - Syllabus: D7.1 to D7.3, D7.5, D7.6 (budget, budgetary control, budget manual, fixed and flexible budgets, advantages, limits, installing the system).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module D · May / June 2027 · rules as on 31 December 2026". ICMAI and CIMA terminology on budgets and budgetary control.
-- Story: Kuttalam and Tenkasi: Sankari, Marimuthu, Esakkiammal, Zakira, Thenmozhi. Case: Nanguneri (Mayura Bank): Ezhumalai, Paavai.
+- Story: Kuttalam and Tenkasi: Sankari, Marimuthu, Esakkiammal, Zakira, Thenmozhi. Case: Nanguneri (Alagar Bank): Ezhumalai, Paavai.
 - Greeting / goodbye: fresh for D20.
 
 ---
@@ -318,11 +318,11 @@ N074 · A rolling budget.
 
 > 1 C: "ROLLING BUDGET"
 
-## Nanguneri, Mayura Bank
+## Nanguneri, Alagar Bank
 
-N075 · Now let us test you in Nanguneri, where wind mills turn over the dry land. At Mayura Bank, Paavai is looking at a maker of wooden doors, and Ezhumalai has questions about his plan.
+N075 · Now let us test you in Nanguneri, where wind mills turn over the dry land. At Alagar Bank, Paavai is looking at a maker of wooden doors, and Ezhumalai has questions about his plan.
 
-> 1 C: "Mayura Bank, Nanguneri"
+> 1 C: "Alagar Bank, Nanguneri"
 
 N076 · He planned one hundred doors, with two lakh for wood. He made seventy, and the wood cost one lakh forty-five thousand. Has he saved?
 

@@ -220,4 +220,6 @@ The safe rate, plus beta times the market minus the safe rate.
 
 Sankari unfolds the letter again. I will do it, she says, if you give me the loan. And everybody looks at Zakira.
 
-Then I must first read your papers, says Zakira. But I do not read them like a book. I divide.
+But before she can answer, Arul's telephone rings. His cement company is building a new head office, with a swimming pool on the roof, and nobody has asked the shareholders.
+
+Arul puts the phone down. Whose money is that, he asks.

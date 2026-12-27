@@ -198,7 +198,7 @@ And if expenses are sorted by large programmes, not by departments? (pause 6 sec
 
 Programme budgeting.
 
-Now let us test you in Radhapuram, near the southern sea. At Thamirai Bank, Sulaiman dries fish and wants a loan for the rainy months, and Jothi asks for his sheets.
+Now let us test you in Radhapuram, near the southern sea. At Melagiri Bank, Sulaiman dries fish and wants a loan for the rainy months, and Jothi asks for his sheets.
 
 He wants to sell two thousand packets, has three hundred, and wants to keep two hundred. How many must he produce? (pause 12 seconds)
 
