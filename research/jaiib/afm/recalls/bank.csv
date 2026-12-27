@@ -460,7 +460,7 @@ AFM-0458,B3.3,define,Under what head is Rs 5 lakh received from cumulative prefe
 AFM-0459,B3.3,define,"What does Section 43 of the Companies Act, 2013 deal with?",,2024 | 2024-05 | 2024-06 | 2026-05,6,Kinds of share capital (equity share capital and preference share capital),"Lists three kinds: equity with voting rights, equity with differential rights, preference share capital"
 AFM-0460,B3.3,define,What is meant by Reserve Capital of a company?,,2023-05 | 2025-05 | 2026-05,4,The portion of subscribed capital that has not yet been called up (reserved to be called only on winding up),Also framed as uncalled capital set aside to be called only on winding up
 AFM-0461,B3.3,topic,Topic only: called-up capital and paid-up capital,,2023-10 | 2023-11,3,,
-AFM-0462,B3.3,topic,Topic only: debentures,,2023-05,2,,
+AFM-0462,B3.3,topic,Topic only: debentures,,2023-05 | 2026-11,3,,
 AFM-0463,B3.3,topic,Topic only: equity share capital,,2023-05|2024-05|2024-10,4,,
 AFM-0464,B3.3,topic,"Topic only: issued, subscribed, and paid-up share capital",,2023-05 | 2024-06 | 2026-05,6,,
 AFM-0465,B3.3,topic,Topic only: Paid-up capital,,2026-05,1,,
@@ -824,99 +824,99 @@ AFM-0822,C3.11,topic,Topic only: bullet repayment,,2023-05|2024-10|2025-11,6,,Al
 AFM-0823,C3.11,topic,Topic only: EMI calculation for a bike loan,,2025-05,1,,
 AFM-0824,C3.11,topic,Topic only: equated monthly instalment (EMI),,2022-05|2023-05|2024-10|2025-05|2025-11|2026-05|2026-11,32,,2-mark numerical; also paired with annuity
 AFM-0825,C3.11,topic,Topic only: straight-line method and EMI calculation,,2025-05,1,,
-AFM-0826,C4.2,topic,Topic only: Bonds,,2022-05 | 2022-11 | 2025-11 | 2026-11,5,,
+AFM-0826,C4.2,topic,Topic only: Bonds,,2022-05 | 2022-11 | 2023-10 | 2024-10 | 2025-11 | 2026-11,7,,V3574 mentions outstanding bonds
 AFM-0827,C4.3,topic,Topic only: Maturity (bond term),,2026-05,1,,
 AFM-0828,C4.4,define,Which financial instrument is an example of a 'Plain Vanilla' instrument?,,2026-05,1,Standard fixed-rate bond with no embedded options,
-AFM-0829,C4.4,topic,Topic only: Coupon bond,,2023-11,2,,
+AFM-0829,C4.4,topic,Topic only: Coupon bond,,2023-11 | 2026-11,3,,
 AFM-0830,C4.4,topic,Topic only: Perpetual bond,,2026-11,1,,
-AFM-0831,C4.4,topic,Topic only: Plain vanilla bond,,2023-11,2,,
+AFM-0831,C4.4,topic,Topic only: Plain vanilla bond,,2023-10 | 2023-11 | 2024-10,4,,V2155 notes standard bond paying fixed specified interest
 AFM-0832,C4.4,topic,Topic only: Sinking fund bond,,2024-05,1,,
-AFM-0833,C4.4,topic,"Topic only: Types, classification, and features of bonds",,2026-11,2,,
-AFM-0834,C4.5,define,What is a defining characteristic of a callable bond?,,2023-05,1,The issuer has the option to redeem it before maturity,
+AFM-0833,C4.4,topic,"Topic only: Types, classification, and features of bonds",,2025 | 2026-11,3,,
+AFM-0834,C4.5,define,What is a defining characteristic of a callable bond?,,2023-05,2,The issuer has the option to redeem it before maturity,Contrasts callable bonds (issuer right) with putable bonds (investor right)
 AFM-0835,C4.5,define,What is the defining feature of a callable bond?,,2023-05,1,The issuer has the option to redeem the bond before maturity,
 AFM-0836,C4.5,topic,Topic only: Callable bonds,,2024-05,1,,
-AFM-0837,C4.6,sum,"Calculate the approximate intrinsic value of a five-year annual-coupon bond given its face value, coupon rate, and required discount rate.","Face value Rs 1,000; coupon rate 12%; discount rate 10%; maturity 5 years",2026-05,1,"Rs 1,075.82",
+AFM-0837,C4.6,sum,"Calculate the approximate intrinsic value of a five-year annual-coupon bond given its face value, coupon rate, and required discount rate.","Face value Rs 1,000; coupon rate 12%; discount rate 10%; maturity 5 years",2026-05 | unknown,3,"Rs 1,075.82","Non-callable; PVIFA=3.791, PVIF=0.621; ans Rs 1,075.82–1,076"
 AFM-0838,C4.6,sum,Calculate the approximate present value of a zero-coupon bond maturing in 5 years at an 8% discount rate.,"Face value = Rs 10,000; Maturity = 5 years; Discount rate = 8%",2026-05,1,"Rs 6,806",
 AFM-0839,C4.6,sum,Calculate the intrinsic (present) value of a 6-year coupon-bearing bond at a required rate of return of 12%.,"Face value = Rs 1,000; Coupon = 10% p.a.; Maturity = 6 years; Required return = 12%; PVIFA = 4.111; PVF = 0.507",2026-05,1,Rs 917.80,
-AFM-0840,C4.6,sum,"Calculate the value of a bond from its face value, coupon rate, maturity period, and required rate of return.",Coupon = 12%; face value = 100; maturity = 3 years; required rate = 10%,2025-05,1,,
+AFM-0840,C4.6,sum,"Calculate the value of a bond from its face value, coupon rate, maturity period, and required rate of return.",Coupon = 12%; face value = 100; maturity = 3 years; required rate = 10%,2025-05,3,,ans 104.97 (V1347 omits discount rate)
 AFM-0841,C4.6,sum,"Calculate the value of a bond given its par value, coupon rate, maturity period, and required rate of return.",Par value = 100; coupon rate = 8%; maturity = 3 years; required rate = 8%,2023-11,1,99.99,
-AFM-0842,C4.6,topic,Topic only: Bond valuation concepts,,2025-05 | 2026-11,3,,
-AFM-0843,C4.6,topic,Topic only: Bond valuation numerical,,2024-05 | 2026-05,3,,
-AFM-0844,C4.6,topic,Topic only: Bond valuation using PVIF and PVIFA tables,,2026-05,1,,
-AFM-0845,C4.6,topic,Topic only: Intrinsic value of a bond,,2025-05 | 2026-11,2,,
+AFM-0842,C4.6,topic,Topic only: Bond valuation concepts,,2025-05 | 2026-11 | May 2026 | May 2026 (pre-Nov 2026) | Nov 2025 | Oct 2023,9,,Includes theory & numerical mentions (V3867 notes 3 questions)
+AFM-0843,C4.6,topic,Topic only: Bond valuation numerical,,2024-05 | 2026-05 | unknown,4,,
+AFM-0844,C4.6,topic,Topic only: Bond valuation using PVIF and PVIFA tables,,2026-05 | May 2025 | May 2026 (pre-Nov 2026),3,,V3816 notes 20-year bond with PV factors given in brackets
+AFM-0845,C4.6,topic,Topic only: Intrinsic value of a bond,,2025-05 | 2025-11 | 2026-05 | 2026-11,10,,"Includes discounting pattern (5-yr, 10%)"
 AFM-0846,C4.6,topic,Topic only: Numerical on intrinsic value of a bond,,2025-05,1,,
-AFM-0847,C4.6,topic,Topic only: present value of bond,,2022-11,1,,
-AFM-0848,C4.8,sum,"Calculate the current yield of a bond from its face value, coupon rate, and market price.",Face value = Rs. 100; coupon rate = 8%; market price = Rs. 80,2023-11 | 2024-06,2,10%,"Coupon Rs 150, market price Rs 1,500; current yield 10%"
-AFM-0849,C4.8,define,What is the formula for calculating the current yield on a bond?,,2026-05,1,Current Yield = (Annual Coupon Payment / Current Market Price) x 100,
+AFM-0847,C4.6,topic,Topic only: present value of bond,,2022-11 | unknown,2,,
+AFM-0848,C4.8,sum,"Calculate the current yield of a bond from its face value, coupon rate, and market price.",Face value = Rs. 100; coupon rate = 8%; market price = Rs. 80,2023-10 | 2023-11 | 2024-06 | 2025-11,8,10%,"Coupon Rs 150, market price Rs 1,500; current yield 10%; Option B: 10% (V1195 unclearly states 80 market value and 8%)"
+AFM-0849,C4.8,define,What is the formula for calculating the current yield on a bond?,,2026-05 | May 2023 | May 2026 (pre-Nov 2026),3,Current Yield = (Annual Coupon Payment / Current Market Price) x 100,"Example: FV Rs 1,000, coupon 7% p.a., CMP Rs 1,100"
 AFM-0850,C4.8,topic,Topic only: Bond yield,,2023-11,2,,
-AFM-0851,C4.8,topic,Topic only: Current yield on a bond,,2022-05 | 2022-11 | 2023-11 | 2024-05 | 2025-11,7,,
-AFM-0852,C4.8,topic,Topic only: YTM and current yield,,2025-05 | 2026-05,2,,
+AFM-0851,C4.8,topic,Topic only: Current yield on a bond,,2022-05 | 2022-11 | 2023-11 | 2024-05 | 2024-06 | 2025-05 | 2025-11 | 2026-05 | 2026-11 | unknown,16,,"Illustrative ex in V563: FV Rs 1,000, coupon 8%, MP Rs 960"
+AFM-0852,C4.8,topic,Topic only: YTM and current yield,,2025-05 | 2026-05 | May 2026 (pre-Nov 2026),4,,
 AFM-0853,C4.9,sum,Calculate the actual yield for a 7-year instrument at the given interest rate.,Period = 7 years; rate = 10%,2025-05,1,,
-AFM-0854,C4.9,compare,"If the market interest rate remains constant, is the return on a bond calculated as simple interest or compound interest?",,2024-10,2,,
+AFM-0854,C4.9,compare,"If the market interest rate remains constant, is the return on a bond calculated as simple interest or compound interest?",,2024-10,3,,Specifies both market interest rate and coupon rate remain constant; claimed Compound interest
 AFM-0855,C4.9,define,What is meant by the Yield to Maturity (YTM) of a bond?,,2026-05,1,Total return expected if the bond is held until maturity,
-AFM-0856,C4.9,define,"What is the approximate formula for calculating the Yield to Maturity (YTM) of a bond or debenture given annual interest payment, maturity value M, market price P, and years to maturity n?","Variables: M (maturity value), P (market price), n (years to maturity)",2023-05,1,[Annual Interest + (M - P)/n] / (0.6*P + 0.4*M) (option text garbled in source),
+AFM-0856,C4.9,define,"What is the approximate formula for calculating the Yield to Maturity (YTM) of a bond or debenture given annual interest payment, maturity value M, market price P, and years to maturity n?","Variables: M (maturity value), P (market price), n (years to maturity)",2023-05 | 2023-10 | 2025-11 | 2026-11 | unknown,5,[Annual Interest + (M - P)/n] / (0.6*P + 0.4*M) (option text garbled in source),Uses RV/MV and NP/CMP notations
 AFM-0857,C4.9,define,"What is the approximation formula for the Yield to Maturity (YTM) of a bond or debenture bought in the secondary market, using maturity value (M), market price (P), and years to maturity (n)?",,2023-05,1,(D) Annual Interest Payment + (M - P)/n (denominator truncated in recall),
-AFM-0858,C4.9,topic,Topic only: Definition of YTM,,2023-05,2,,
-AFM-0859,C4.9,topic,Topic only: Properties of YTM,,2025-11,1,,
-AFM-0860,C4.9,topic,Topic only: Yield to Maturity (YTM),,2022-05|2024-10|2025-05|2025-11|2026-11,14,,Also mentions Held to Maturity (HTM)
-AFM-0861,C4.9,topic,Topic only: YTM calculation / numerical,,2022-11 | 2024-06 | 2025-05 | 2025-11,6,,
-AFM-0862,C4.10,define,How are a bond's market price and its yield to maturity (YTM) related?,,2023-05,2,Inversely proportional (row 1764) | Directly proportional (row 1799) CONFLICT,
-AFM-0863,C4.10,define,How does a bond's price move when the required or expected rate of return (yield) increases?,,2023-05,1,Bond price decreases,
-AFM-0864,C4.10,incorrect-statement,Identify the incorrect statement about Yield to Maturity (YTM) and bond value theorems.,,2026-05,1,,
+AFM-0858,C4.9,topic,Topic only: Definition of YTM,,2023-05,3,,Also recalled as ATM
+AFM-0859,C4.9,topic,Topic only: Properties of YTM,,2025-11,3,,
+AFM-0860,C4.9,topic,Topic only: Yield to Maturity (YTM),,2022-05 | 2023-10 | 2024-10 | 2025-05 | 2025-11 | 2026 | 2026-05 | 2026-11 | unknown,30,,Also mentions Held to Maturity (HTM); V307 notes Shift 1 and Shift 3; conceptual
+AFM-0861,C4.9,topic,Topic only: YTM calculation / numerical,,2022-11 | 2024 | 2024-06 | 2025-05 | 2025-11 | 2026-11 | unknown,15,,
+AFM-0862,C4.10,define,How are a bond's market price and its yield to maturity (YTM) related?,,2023-05 | 2023-10 | 2024-05 | 2024-06 | 2026-11,9,Inversely proportional (row 1764) | Directly proportional (row 1799) CONFLICT,bond value theorem statement
+AFM-0863,C4.10,define,How does a bond's price move when the required or expected rate of return (yield) increases?,,2023-05,3,Bond price decreases,statement-based; price rise implies yield falls and vice versa
+AFM-0864,C4.10,incorrect-statement,Identify the incorrect statement about Yield to Maturity (YTM) and bond value theorems.,,2026-05 | May 2025 | May 2026 (pre-Nov 2026),3,,options testing which is not a bond theorem; 6-statement variant
 AFM-0865,C4.10,define,What is the relationship between market interest rates and bond prices?,,2023-11,1,Inverse,
-AFM-0866,C4.10,define,"Which statement(s) about bond value theorems—covering maturity, coupon rate, YTM level, and required return versus coupon rate—are correct?",,2023-11,1,II only (higher coupon bonds show smaller percentage price change for a given YTM change),
-AFM-0867,C4.10,topic,Topic only: Bond value theorems,,2023-11 | 2025-05 | 2025-11 | 2026-05,9,,
+AFM-0866,C4.10,define,"Which statement(s) about bond value theorems—covering maturity, coupon rate, YTM level, and required return versus coupon rate—are correct?",,2023-11 | 2024-06,2,II only (higher coupon bonds show smaller percentage price change for a given YTM change),Ans: bond price is inversely related to YTM
+AFM-0867,C4.10,topic,Topic only: Bond value theorems,,2023-11 | 2025 | 2025-05 | 2025-11 | 2026-05 | June 2024 | May 2025 | May 2026 | May 2026 (pre-Nov 2026) | Nov 2025 | Nov 2026 | Oct 2023,22,,Also mentions YTM and Spot Rate; inverse YTM-price; maturity & coupon vs volatility; Kd/YTM & coupon relations; numericals; duration
 AFM-0868,C4.10,topic,Topic only: Effect of a change in expected rate of return on bond price,,unknown,1,,
-AFM-0869,C4.10,topic,Topic only: Relationship between bond price and YTM,,2023-11,2,,
-AFM-0870,C4.10,topic,Topic only: Relationship between coupon rate and YTM,,2024-10,3,,
-AFM-0871,C4.10,topic,Topic only: Relationship between market interest rates and bond prices,,2026-11,1,,
+AFM-0869,C4.10,topic,Topic only: Relationship between bond price and YTM,,2023-11 | 2026-05,3,,
+AFM-0870,C4.10,topic,Topic only: Relationship between coupon rate and YTM,,2024-10 | 2026-11 | unknown,8,,At par when Coupon = YTM; at premium when Coupon > YTM; premium vs discount vs par
+AFM-0871,C4.10,topic,Topic only: Relationship between market interest rates and bond prices,,2026-05 | 2026-11,2,,actual return from bond
 AFM-0872,C4.10,topic,Topic only: YTM theorem,,2026-05,1,,
 AFM-0873,C4.12,sum,Calculate the duration of a bond from the given coupon rate and YTM.,Coupon = 7%; YTM = 10%,2025-05,1,,
-AFM-0874,C4.12,sum,"Calculate the duration of a bond using the given face value, coupon rate, maturity, and YTM.",Face value = 100; coupon = 12%; maturity = 6 years; YTM = 10%,2026-11,1,,
+AFM-0874,C4.12,sum,"Calculate the duration of a bond using the given face value, coupon rate, maturity, and YTM.",Face value = 100; coupon = 12%; maturity = 6 years; YTM = 10%,2026 | 2026-11,2,,
 AFM-0875,C4.12,sum,"Calculate the modified duration of a bond given its Macaulay duration, YTM, and expected market rate.",Macaulay duration = 6.5 years; YTM = 4.2%; expected market rate = 15%,2023-11,1,6.24 years,
 AFM-0876,C4.12,sum,"Calculate the modified duration of a semi-annual coupon bond using the given par value, price, coupon rate, YTM, and maturity.",Coupon = 8% (semi-annual); YTM = 8%; maturity = 2 years; face value = 1000; price = 1000,2023-11,1,1.811,
-AFM-0877,C4.12,topic,Topic only: Bond duration,,2022-11 | 2024-05 | 2026-05 | 2026-11,5,,
-AFM-0878,C4.12,topic,Topic only: Macaulay duration of a bond,,2026-11,4,,
+AFM-0877,C4.12,topic,Topic only: Bond duration,,2022-11 | 2024-05 | 2026-05 | 2026-11 | May 2026 | May 2026 (pre-Nov 2026) | May/June 2024 | Nov 2026,10,,modified duration; properties; definition/features; relationship with bond price
+AFM-0878,C4.12,topic,Topic only: Macaulay duration of a bond,,2026 | 2026-11,10,,numerical; formula; zero-coupon bond duration
 AFM-0879,C4.12,topic,Topic only: Modified duration according to RBI,,2023-11,1,,
-AFM-0880,C4.12,topic,Topic only: Modified duration of a bond,,2022-05 | 2023-11 | 2025-05,4,,
-AFM-0881,C4.13,topic,Topic only: Features and properties of bond duration,,2026-11,1,,
+AFM-0880,C4.12,topic,Topic only: Modified duration of a bond,,2022-05 | 2023-10 | 2023-11 | 2025-05 | 2026-11 | unknown,14,,formula MD = Macaulay Duration / (1 + YTM/n); r = 10%; % price change = -MD * change in YTM
+AFM-0881,C4.13,topic,Topic only: Features and properties of bond duration,,2025-05 | 2026-11,4,,"coupon, maturity, zero-coupon"
 AFM-0882,C4.14,sum,Calculate the bond's elasticity (recalled as income elasticity) from the given percentage changes in bond price and YTM.,% change in bond price = 4%; % change in YTM = 2%,2023-05,2,2 (row 1766) | 0.5 (row 1828) CONFLICT,
 AFM-0883,C4.14,define,Which statement accurately explains bond price volatility and interest rate risk?,,2023-11,1,The extent of change in bond prices for a change in YTM measures interest rate risk,
-AFM-0884,C4.14,topic,Topic only: Bond price volatility,,2023-11 | 2025-11,3,,Bond price sensitivity
+AFM-0884,C4.14,topic,Topic only: Bond price volatility,,2023-10 | 2023-11 | 2025-11 | 2026-11,7,,Bond price sensitivity; price/YTM/coupon direction; interest rate risk & elasticity; duration & YTM change
 AFM-0885,C4.14,topic,Topic only: interest rate elasticity,,2024-05,1,,
 AFM-0886,C5.1,sum,"Given the INR borrowing rate, USD deposit rate, spot USD/INR rate, and 1-year forward rate, determine if an arbitrage opportunity exists and identify the strategy.",INR borrowing rate = 9% p.a.; USD deposit rate = 5% p.a.; Spot USD/INR = ₹82; 1-year forward rate = ₹86,2026-05,1,"Yes, borrow INR, convert to USD, deposit, and sell forward",
-AFM-0887,C5.1,sum,"In a forex arbitrage strategy, an investor borrows in one country and invests in another; what is the approximate net theoretical gain?",Borrowing rate = 5%; Investment rate = 9%,2026-05,1,4%,
-AFM-0888,C5.1,define,"In foreign exchange trading, what does the TOM rate refer to and when is it settled?",,2023-05 | unknown,2,Spot rate settled on the next business day | TOM,
-AFM-0889,C5.1,match,"Match the foreign exchange settlement rates (Cash, TOM, Spot, and Forward) with their settlement timelines.",,2026-11,3,,
-AFM-0890,C5.1,topic,Topic only: Exchange rate,,2023-11 | 2025-11,4,,
-AFM-0891,C5.1,topic,Topic only: Foreign exchange concepts and transactions,,2022-05 | 2022-11 | 2023-11 | 2025-11 | 2026-11 | unknown,9,,
-AFM-0892,C5.1,topic,Topic only: Foreign exchange settlement and value date,,2025-11 | 2026-11,2,,
-AFM-0893,C5.1,topic,Topic only: Spot and TOM forex settlement rates,,2026-11,5,,
-AFM-0894,C5.1,topic,Topic only: Spot rate in foreign exchange,,2022-11 | 2024-05 | 2026-05 | 2026-11,4,,
+AFM-0887,C5.1,sum,"In a forex arbitrage strategy, an investor borrows in one country and invests in another; what is the approximate net theoretical gain?",Borrowing rate = 5%; Investment rate = 9%,2026-05,2,4%,"Country A borrow 5%, Country B invest 9%; ignores transaction costs and FX fluctuations"
+AFM-0888,C5.1,define,"In foreign exchange trading, what does the TOM rate refer to and when is it settled?",,2023-05 | 2024-10 | 2026-11 | unknown,7,Spot rate settled on the next business day | TOM,Monday deal settles Tuesday (T+1)
+AFM-0889,C5.1,match,"Match the foreign exchange settlement rates (Cash, TOM, Spot, and Forward) with their settlement timelines.",,2023-10 | 2024-10 | 2026-11,9,,"Forward, Tom, and Spot rates; Cash/Ready=T+0, Tom=T+1, Spot=T+2, Forward=beyond T+2"
+AFM-0890,C5.1,topic,Topic only: Exchange rate,,2023-11 | 2025-11,6,,Purpose/use and simple calculation
+AFM-0891,C5.1,topic,Topic only: Foreign exchange concepts and transactions,,2022-05 | 2022-11 | 2023-11 | 2025 | 2025-11 | 2026-11 | May 2023 | May 2026 (pre-Nov 2026) | Nov 2025 | Oct 2023 | unknown,15,,"Cross-border transaction, forex features, ledger/journal, terminology, statement-based"
+AFM-0892,C5.1,topic,Topic only: Foreign exchange settlement and value date,,2025-11 | 2026 | 2026-11 | unknown,7,,"Cash/Ready T+0, Tom T+1, Spot T+2, Forward beyond T+2 in working days; Spot/next working day settlement and value dates"
+AFM-0893,C5.1,topic,Topic only: Spot and TOM forex settlement rates,,2026-11 | unknown,10,,Forward rate; Tom (T+1) and Spot (T+2) settlement days and calculation
+AFM-0894,C5.1,topic,Topic only: Spot rate in foreign exchange,,2022-11 | 2024-05 | 2026-05 | 2026-11,7,,T+2 (second working day) and numerical
 AFM-0895,C5.2,define,What is the full form of LERMS in the Indian foreign exchange market?,,2023-11,2,,
 AFM-0896,C5.2,define,What is the full form of LERMS?,,2023-11,1,Liberalised Exchange Rate Management System,
-AFM-0897,C5.3,define,What is the home currency price of one unit of foreign currency called?,,2023-05,2,Direct rate | Indirect rate CONFLICT,
-AFM-0898,C5.3,topic,Topic only: Direct and indirect exchange rate quotes,,2024-05 | 2025-11,5,,
+AFM-0897,C5.3,define,What is the home currency price of one unit of foreign currency called?,,2023-05 | 2024 | 2024-05 | 2024-06 | 2025-05 | unknown,8,Direct rate | Indirect rate CONFLICT,Indian national perspective: 1 EUR = Rs 100; USD 1 = INR 82.45
+AFM-0898,C5.3,topic,Topic only: Direct and indirect exchange rate quotes,,2023-10 | 2024-05 | 2024-06 | 2025-11 | unknown,9,,Also mentions Spot Rate; Conversion and cross rate context
 AFM-0899,C5.4,sum,"An export customer holds a bill in euros; given Mumbai USD/INR rates and the London EUR/USD rate, calculate the EUR/INR rate.","Export bill = EUR 100,000; Mumbai USD/INR = 78.8450/545; London EUR/USD = 0.9927",2023-11,1,78.29,
-AFM-0900,C5.4,topic,Topic only: Arbitrage,,2022-11,1,,
+AFM-0900,C5.4,topic,Topic only: Arbitrage,,2022-11 | 2026-05,3,,Borrowing at lower rate in one country and depositing at higher rate in another
 AFM-0901,C5.4,topic,Topic only: Buying rate for customer in foreign exchange,,2026-05,1,,
-AFM-0902,C5.4,topic,Topic only: Chain rule in forex arithmetic,,2026-11,2,,
-AFM-0903,C5.4,topic,Topic only: Cross rate in foreign exchange,,2025-11,1,,
+AFM-0902,C5.4,topic,Topic only: Chain rule in forex arithmetic,,2023-10 | 2026-11 | unknown,6,,USD/INR and USD/EUR to convert EUR to INR
+AFM-0903,C5.4,topic,Topic only: Cross rate in foreign exchange,,2025-11 | unknown,2,,Direct quotes for INR/USD and USD/EUR to find INR/EUR
 AFM-0904,C5.4,topic,Topic only: foreign exchange cross rate calculation,,2022-11,1,,
-AFM-0905,C5.4,topic,Topic only: Forex calculation,,2023-11,2,,
-AFM-0906,C5.4,topic,Topic only: USD currency conversion,,2025-11,1,,
+AFM-0905,C5.4,topic,Topic only: Forex calculation,,2023-10 | 2023-11 | unknown,4,,"Tom, Spot, and Forward rate theory/numericals"
+AFM-0906,C5.4,topic,Topic only: USD currency conversion,,2025 | 2025-11 | unknown,8,,V1583 mentions unclear caption (2 USD and Rs 180); Rupees to USD conversion
 AFM-0907,C5.5,sum,Calculate the 3-month forward USD/INR rate given the spot rate and 3-month forward points (premium on USD).,Spot USD/INR = ₹83.00; 3-month forward points = +0.75 (premium on USD),2026-05,1,₹83.75,
-AFM-0908,C5.5,sum,Calculate the 3-month forward USD/INR rate given the spot rate and 3-month forward points in paise.,Spot USD/INR = 82.50; 3-month forward points = 20/25 paise,2026-05,2,,
+AFM-0908,C5.5,sum,Calculate the 3-month forward USD/INR rate given the spot rate and 3-month forward points in paise.,Spot USD/INR = 82.50; 3-month forward points = 20/25 paise,2026-05 | May 2026 | May 2026 (pre-Nov 2026),4,,3-month forward buying (82.70) and selling (82.75) rates
 AFM-0909,C5.5,sum,"Calculate the annualised interest rate differential using the given forward points, spot rate, and forward period.",Forward points = 0.01650; Days in year = 365; Spot rate = 1.25; Forward period = 90 days,2023-05,2,5.35% | 5.90% CONFLICT,
-AFM-0910,C5.5,sum,Calculate the forward USD/INR rate given the spot rate and forward points.,Spot rate = ₹82.50/$; Forward points = +0.75,2026-05,1,₹83.25/$,
-AFM-0911,C5.5,define,How is the forward exchange rate calculated from the spot rate and forward points or premium?,,2022-05 | 2026-05 | 2026-11,3,Forward Rate = Spot Rate + Forward Point Premium,
-AFM-0912,C5.5,define,"Under direct exchange rate quotes, if the forward rate exceeds the spot rate, what is the base currency said to be trading at?",,2023-05,2,"base currency, premium",
+AFM-0910,C5.5,sum,Calculate the forward USD/INR rate given the spot rate and forward points.,Spot rate = ₹82.50/$; Forward points = +0.75,2026-05,2,₹83.25/$,
+AFM-0911,C5.5,define,How is the forward exchange rate calculated from the spot rate and forward points or premium?,,2022-05 | 2025-05 | 2025-11 | 2026-05 | 2026-11,6,Forward Rate = Spot Rate + Forward Point Premium,"3-month EUR/USD example: add forward points when at premium; Add premium, subtract discount; points garbled as 2025 (likely 20/25)"
+AFM-0912,C5.5,define,"Under direct exchange rate quotes, if the forward rate exceeds the spot rate, what is the base currency said to be trading at?",,2023-05 | 2025-05,3,"base currency, premium","USD 1M 90-day payable; spot Rs 80 vs forward Rs 100; options: Rupee/Dollar at premium, Rupee appreciating, arbitrage guaranteed"
 AFM-0913,C5.5,define,What is the primary benefit of using a forward transaction to hedge foreign exchange risk?,,2026-05,1,"Locking in a fixed exchange rate today for a future transaction, eliminating exchange rate uncertainty",
-AFM-0914,C5.5,define,What is the purpose of forward points in a foreign exchange quote?,,2026-05,1,Adjust the spot rate to arrive at the forward exchange rate,
-AFM-0915,C5.5,topic,Topic only: Forward contract in foreign exchange,,2025-11,1,,
-AFM-0916,C5.5,topic,Topic only: Forward exchange rates,,2025-05 | 2026-11,2,,
+AFM-0914,C5.5,define,What is the purpose of forward points in a foreign exchange quote?,,2026-05,2,Adjust the spot rate to arrive at the forward exchange rate,Used to calculate forward exchange rate from spot rate
+AFM-0915,C5.5,topic,Topic only: Forward contract in foreign exchange,,2025-11 | 2026-11,4,,
+AFM-0916,C5.5,topic,Topic only: Forward exchange rates,,2025-05 | 2025-11 | 2026-11 | unknown,7,,Also recalled as Forward Rate Agreement
 AFM-0917,C5.5,topic,Topic only: forward market,,2023-05,2,,
-AFM-0918,C5.5,topic,Topic only: Forward points in foreign exchange,,2024-05 | 2025-11 | 2026-11,5,,
+AFM-0918,C5.5,topic,Topic only: Forward points in foreign exchange,,2023-10 | 2024-05 | 2024-06 | 2025 | 2025-11 | 2026-11,12,,Formulas and interest rate differential context
 AFM-0919,C5.5,topic,Topic only: Interest rate differential based on spot rate in forex,,2026-11,3,,
 AFM-0920,C5.5,topic,Topic only: Variable rates,,2023-11,2,,
 AFM-0921,C6.1,topic,Topic only: capital of a firm and types/structure of business capital,,2026-11,2,,
@@ -958,7 +958,7 @@ AFM-0956,C7.1,define,What category of budget does capital budgeting belong to?,,
 AFM-0957,C7.1,define,What does the payback period method of investment appraisal primarily measure?,,2025-05,1,Time required to recover the initial investment,
 AFM-0958,C7.1,compare,What is a fundamental distinction between the Net Present Value (NPV) and Internal Rate of Return (IRR) appraisal methods?,,2023-05,2,"Site claims NPV assumes reinvestment at IRR and IRR at cost of capital (reversed; NPV gives absolute monetary value and assumes cost of capital, IRR gives a percentage)",
 AFM-0959,C7.1,compare,What is a key difference between the Net Present Value (NPV) and Internal Rate of Return (IRR) methods of investment appraisal?,,2023-05,1,"NPV provides the actual monetary gain or loss, while IRR expresses returns as a percentage.",
-AFM-0960,C7.1,define,"What is the Internal Rate of Return (IRR), defined as the discount rate at which the present value of inflows equals the initial investment (making NPV zero)?",,2023-05 | 2025-05 | unknown,4,Internal Rate of Return (IRR); discount rate that makes NPV zero,"When NPV = 0, IRR equals the required rate of return (cost of capital)"
+AFM-0960,C7.1,define,"What is the Internal Rate of Return (IRR), defined as the discount rate at which the present value of inflows equals the initial investment (making NPV zero)?",,2023-05 | 2024-06 | 2025-05 | unknown,5,Internal Rate of Return (IRR); discount rate that makes NPV zero,"When NPV = 0, IRR equals the required rate of return (cost of capital)"
 AFM-0961,C7.1,define,Which budgeting approach evaluates project costs and benefits to choose the most financially viable investments and maximise return on investment?,,2023-05,2,Capital Budgeting,
 AFM-0962,C7.1,define,Which capital budgeting techniques qualify as discounted cash flow (DCF) methods of investment appraisal?,,2023-05,2,NPV Method | Both IRR and NPV Methods CONFLICT,
 AFM-0963,C7.1,define,"Which financial management area uses Net Present Value (NPV), Internal Rate of Return (IRR), and Accounting Rate of Return (ARR)?",,2023-05,1,Capital Investment Decisions,
@@ -970,13 +970,13 @@ AFM-0968,C7.1,define,"Which statements about the Internal Rate of Return (IRR) d
 AFM-0969,C7.1,define,"Which statements regarding the payback period method (units, industry variation, time value of money, profitability, and post-payback cash flows) are correct?",,2023-11,1,"I, II and IV only",
 AFM-0970,C7.1,topic,Topic only: Accounting Rate of Return (ARR),2 marks noted in one recall,2023-10 | 2023-11 | 2024-05 | unknown,7,,
 AFM-0971,C7.1,topic,Topic only: Accounting Rate of Return (ARR) and Net Present Value (NPV),,2022-05 | 2025,2,,Case-study recall
-AFM-0972,C7.1,topic,Topic only: capital budgeting,,2022-05|2023-05|2024-10|2025-05,7,,"Includes NPV, IRR, Payback Period, ARR"
-AFM-0973,C7.1,topic,Topic only: Internal Rate of Return (IRR),,2022-11|2023-10|2023-11|2024-10|2026-11,12,,
+AFM-0972,C7.1,topic,Topic only: capital budgeting,,2022-05 | 2023-05 | 2024-10 | 2025-05,8,,"Includes NPV, IRR, Payback Period, ARR"
+AFM-0973,C7.1,topic,Topic only: Internal Rate of Return (IRR),,2022-11 | 2023-10 | 2023-11 | 2024-10 | 2026-11,13,,Conceptual / odd-one-out
 AFM-0974,C7.1,topic,Topic only: Internal Rate of Return (IRR) numerical calculation,,2023-10 | 2024-10 | 2026-11,4,,
 AFM-0975,C7.1,topic,Topic only: investment appraisal,,2023-11,2,,
-AFM-0976,C7.1,topic,Topic only: Net Present Value (NPV),3 questions noted in one recall,2022-11 | 2023-10 | 2025-05 | 2025-11 | 2026-11 | unknown,15,,3-4 questions noted
+AFM-0976,C7.1,topic,Topic only: Net Present Value (NPV),3 questions noted in one recall,2022-11 | 2023-10 | 2024-06 | 2025-05 | 2025-11 | 2026-11 | unknown,16,,3-4 questions noted
 AFM-0977,C7.1,topic,Topic only: Net Present Value (NPV) and Internal Rate of Return (IRR),,2022-05 | 2023-05 | 2024-05,3,,
-AFM-0978,C7.1,topic,Topic only: Net Present Value (NPV) numerical calculation,,2025-11 | 2026-11,7,,
+AFM-0978,C7.1,topic,Topic only: Net Present Value (NPV) numerical calculation,,2025-11 | 2026-11,8,,
 AFM-0979,C7.1,topic,"Topic only: NPV, IRR, and ARR concepts",,2023-05,2,,
 AFM-0980,C7.1,topic,Topic only: payback period,,2023-10 | 2023-11 | 2026-05 | unknown,7,,
 AFM-0981,C7.2,define,For what primary purpose does a business raise long-term borrowings?,,2023-05,2,"Financing capital investments and expansion | All of the above (capital investments, fixed assets, and part of current assets) CONFLICT",
@@ -2340,3 +2340,73 @@ AFM-2338,D7.8,define,Evaluate the assertion and reason on performance budgeting:
 AFM-2339,D7.8,topic,Topic only: Production and performance budgeting,,2023-05,1,Production and performance budgeting,
 AFM-2340,D7.8,define,What does a programme budget focus on?,,2023-10 | 2024-05,2,What is being carried out and results/outcomes of specific programmes or functions,
 AFM-2341,D7.8,define,What is an individual or function-based budget also called?,,2023-05,1,Programme budget,
+AFM-2342,C4.3,define,What is the periodic interest received by an investor on bonds called?,,2026-05,2,Coupon / coupon payments,
+AFM-2343,C4.3,define,What is the specific amount repaid to a bondholder at maturity called?,,2026-05,2,Face value,
+AFM-2344,C4.4,define,"What is a bond rated below investment grade by credit rating agencies called? (Options: Convertible, Zero Coupon, High Yield, Inflation-Indexed.)",,unknown,1,High Yield Bond,
+AFM-2345,C4.4,define,What is a hybrid debt security that pays fixed interest initially and gives an option to convert the debt into an equity or ownership stake called?,,2025-11,1,Convertible bond,
+AFM-2346,C4.4,define,"Into what type of securities can convertible bonds issued by a company be converted? (Options: preference shares, equity shares, equity or preference shares.)",,2025-11,3,Equity shares or preference shares depending on issue terms,
+AFM-2347,C4.4,match,"Match Government Bond, Covered Bond, Bearer Bond, and Zero Coupon Bond with their descriptions (issued by government, backed by a collateral pool, carries no owner name, pays no periodic interest and issued at discount).",,2025-11,3,"Government=issued by govt; Covered=backed by collateral pool; Bearer=no owner name; Zero Coupon=no periodic interest, issued at discount",
+AFM-2348,C4.4,match,"Match Sovereign Gold Bonds, Deep Discount Bonds, Registered Bonds, and Mortgage Bonds with their defining characteristics.",,2025-11,1,SGB=govt gold-linked; Deep Discount=zero-coupon below face value; Registered=owner recorded by issuer; Mortgage=backed by real estate/assets,
+AFM-2349,C4.4,define,Which type of bond carries the lowest risk (also referred to as a Treasury bond)?,,2023-10,2,Government bond / Treasury Bond (risk-free),
+AFM-2350,C4.4,topic,Topic only: Bearer bond.,,2026-11,2,,
+AFM-2351,C4.4,topic,Topic only: Zero coupon bond.,,2026-05 | 2023-10 | 2024-10,4,No periodic interest; issued at discount to face value,
+AFM-2352,C4.4,incorrect-statement,Which of the given instruments is not specifically classified as an asset-backed security?,,2026-05,1,Covered bonds,
+AFM-2353,C4.6,sum,"Calculate the present (intrinsic) value of a 5-year bond given its annual coupon amount, redemption value, and discount rate.","Coupon = Rs 1,200; Redemption/Face value = Rs 10,000; Term = 5 years; Discount rate = 10%",2026-05,1,"Rs 10,758.16",
+AFM-2354,C4.7,sum,"Calculate the current value of a 4-year semi-annual coupon bond given its par value, coupon rate, and required annual yield.","Par = Rs 5,000; Coupon = 10.75% semi-annual; Maturity = 4 years; Required yield = 8% p.a.",unknown,1,"Rs 5,462.91",
+AFM-2355,C4.8,sum,"Calculate the current yield of a bond given its face value, annual coupon rate, and current market price.","Face value = Rs 1,000; Coupon = 15% (Rs 150); Market price = Rs 1,500",2024 | 2026-05,3,10%,
+AFM-2356,C4.8,sum,"Calculate the current yield of a bond given its face value, annual coupon rate, and market price. (Options: 8%, 9.5%, 10%, 12.5%.)","Face value = Rs 1,000; Annual coupon rate = 8% (Rs 80); Market price = Rs 800",unknown,1,10% (Option C),
+AFM-2357,C4.8,sum,"Calculate the current yield of a 15-year bond given its face value, annual coupon rate, and current market price.","Face value = Rs 1,000; Coupon rate = 7%; Maturity = 15 years; Market price = Rs 1,250",2023-05,1,5.6% (Option D),
+AFM-2358,C4.9,sum,Calculate the Yield to Maturity (YTM) of a 5-year bond when its maturity value and current market price both equal its face value.,"Face value = Rs 1,000; Coupon = 9%; Maturity = 5 years; Market price = Rs 1,000; Maturity value = Rs 1,000",2026-05,3,9%,
+AFM-2359,C4.9,define,What is the rate of return called when the market interest rate equals the coupon rate of a bond so that its value equals par value?,,2023-25 | 2024-11 | 2024-10,4,Yield to Maturity (YTM),
+AFM-2360,C4.9,sum,"Calculate the approximate Yield to Maturity (YTM) of a 5-year bond given its annual coupon interest, face/redemption value, and issue price.","Annual interest = Rs 80; Face/Redemption value = Rs 1,000; Issue price = Rs 920; Maturity = 5 years",2025-05,1,10%,
+AFM-2361,C4.9,sum,"Calculate the Yield to Maturity (YTM) or value of a 5-year bond given its face value, annual coupon rate, and discount rate.","Face value = Rs 1,000; Coupon rate = 8% (Rs 80/yr); Maturity = 5 years; Discount rate = 10%",2025-05,1,,
+AFM-2362,C4.10,define,"When the current market yield is less than the coupon rate, does a bond trade at a premium, par, or discount?",,2026-05,3,Premium | At a premium (bond value increases above par),
+AFM-2363,C4.10,compare,"A bond pays an 8% coupon and currently earns an 8% yield; if the market yield suddenly rises to 10%, what happens to the bond market price?",Coupon = 8%; Initial yield = 8%; New market yield = 10%,2025-05,1,Current market price falls below par,
+AFM-2364,C4.10,define,Which of the following bond valuation theorem statements are correct: (1) market interest rate equals coupon rate means bond value equals par; (2) market interest rate greater than coupon rate means discount declines as maturity approaches; (3) bond price is inversely related to YTM; (4) market interest rate less than coupon rate means premium declines as maturity approaches?,,2023-05,4,All four statements are correct,
+AFM-2365,C4.10,define,"Evaluate five bond price theorem statements: (1) bond prices move inversely to market rates; (2) if coupon rate exceeds required return, the bond sells at a discount; (3) percentage price change for a given yield change is greater for longer-maturity bonds; (4) price sensitivity increases at a diminishing rate with maturity; (5) a yield decrease raises price more than an equal yield increase lowers it. Which are correct?",,2026-05,2,"Statements 1, 3, 4, and 5 (statement 2 should say premium)",
+AFM-2366,C4.10,incorrect-statement,Identify the incorrect statement about YTM and bond valuation: (A) market rate equals coupon rate implies value equals par; (B) market rate greater than coupon rate implies discount declines as maturity approaches; (C) bond price is inversely related to YTM; (D) market rate less than coupon rate implies premium increases as maturity approaches.,,2023-05,1,"Option D (premium decreases, not increases, as maturity approaches)",
+AFM-2367,C4.10,define,"If the market interest rate (YTM) equals a bond coupon rate, what is the bond price relative to its face value?",,2023-05,1,Equal to par / face value,
+AFM-2368,C4.10,define,"If the market value of a bond equals its face value, what is the relationship between its coupon rate and yield to maturity (YTM)?",,unknown,1,YTM equals the coupon rate,
+AFM-2369,C4.10,define,Which statement is correct regarding bond valuation theorems: (1) bond price is inversely related to YTM; (2) longer maturity gives a smaller price change; (3) higher coupon gives greater price sensitivity; (4) price increases linearly as yield decreases?,,2024,1,Statement 1 only (price is inversely related to YTM),
+AFM-2370,C4.10,incorrect-statement,Which statement regarding bond valuation and interest rates is NOT correct: market rate above coupon means market value below face value; falling interest rates raise bond price; required return equal to coupon means bond value equals face value; or interest rate elasticity is always positive?,,2026-05,2,Interest rate elasticity is always positive (incorrect),
+AFM-2371,C4.12,sum,Calculate the modified duration of a bond given its Macaulay duration of 7 years and yield to maturity (YTM) of 10%.,Macaulay duration = 7 years; YTM = 10%,2025-05 | 2023-10,9,6.36 years | 6.3,
+AFM-2372,C4.12,sum,"Using Macaulay duration formula for a perpetual bond, calculate the duration of a perpetual bond yielding 10%.",Perpetual bond; rate = 10% (r = 0.10),2025-05,1,11 years,
+AFM-2373,C4.12,define,Which statements about bond duration are correct: (1) duration increases with yield; (2) higher coupon frequency reduces duration; (3) duration falls as a bond approaches maturity?,,unknown,1,Statements 2 and 3 (duration decreases as yield rises),
+AFM-2374,C4.12,compare,"Between a 10-year 8% coupon bond and a 10-year zero-coupon bond, which bond has a duration equal to its maturity?","Bond 1: 10-year, 8% coupon; Bond 2: 10-year, zero-coupon",2025-05,1,Zero-coupon bond,
+AFM-2375,C4.12,define,What is the formula for calculating the duration of a perpetual bond with yield rate r?,,2026-11,2,(1 + r) / r,
+AFM-2376,C4.12,define,Which statement best defines duration in bond valuation?,,2026-05,2,Holding period at the end of which the bondholder is immunised from interest rate risk,
+AFM-2377,C4.12,sum,"A 10% bond redeemable after 4 years at an 8% premium is evaluated at a 12% market rate; given the sum of (PV of cash flows multiplied by t) and the sum of PV of cash flows, calculate its duration.","FV = Rs 1,000; Coupon = 10%; Maturity = 4 years; Redemption premium = 8%; Market rate = 12%; Sum(PV x t) = 420; Sum(PV) = 110",2026-05,1,3.82 years,
+AFM-2378,C4.13,define,"For a zero-coupon bond, what does its duration equal?",,2025-05,2,Equal to maturity,
+AFM-2379,C4.13,compare,"A 7-year corporate bond yield to maturity (YTM) rises from 8% to 11%; based on duration properties, how does the bond duration change?",Maturity = 7 years; YTM rises from 8% to 11%,2025-05,1,Duration decreases,
+AFM-2380,C4.13,case,"In a bond duration case comparing a 12-year high annual coupon bond (Bond A) and a 12-year zero-coupon bond (Bond B), which statements are correct: (1) Bond B duration equals maturity; (2) rising market yield increases Bond A duration; (3) higher coupon implies lower duration; (4) any factor increasing duration increases interest-rate elasticity; (5) semi-annual coupon frequency increases duration?",Maturity = 12 years,2026-05,1,"Statements 1, 3, and 4",
+AFM-2381,C4.13,define,What is the relationship between bond duration and yield to maturity (YTM)?,,2025-05,1,"Inverse relationship (YTM rises, duration falls)",
+AFM-2382,C4.13,compare,"Between two 15-year bonds where one pays a 12% coupon and the other pays a 6% coupon, which bond has the lower duration?",Maturity = 15 years; Coupon rates = 12% vs 6%,2025-05,1,12% coupon bond (higher coupon bond),
+AFM-2383,C4.13,incorrect-statement,Which of the following is NOT a property of bond duration: less than term to maturity for coupon bonds; equal to maturity for zero-coupon bonds; lower coupon means higher duration; or duration increases as YTM increases?,,2026-05,2,Duration increases as YTM increases (incorrect; duration decreases as YTM rises),
+AFM-2384,C4.13,define,Which of the following are properties of bond duration: (1) inversely related to coupon rate; (2) positively related to time to maturity; (3) inversely related to yield to maturity (YTM)?,,unknown,1,"All three statements (1, 2, and 3)",
+AFM-2385,C4.14,define,The extent of change in bond prices for a given change in yield to maturity (YTM) measures which characteristic of a bond?,,2024 | 2024-06 | 2024-06 | 2024-05,4,Interest rate risk | Interest rate sensitivity / price volatility (CONFLICT),
+AFM-2386,C4.14,define,Which statements about bond price volatility are correct: (1) sensitivity of bond price to interest rate changes is bond volatility; (2) interest rate risk is a function of interest rate elasticity; (3) interest rate elasticity is always negative; (4) duration and interest rate elasticity are inversely related?,,2023-10 | unknown,4,"Statements 1, 2, and 3 (duration and elasticity are directly related)",
+AFM-2387,C4.14,compare,"If interest rates are expected to decrease, which type of bond provides maximum price appreciation (and note the issuer vs investor framing conflict in recalled notes)?",,2023-05,4,Low coupon and long maturity (investor capital gain; issuer framing disputed),
+AFM-2388,C5.1,define,"In foreign exchange trading, what is the exchange rate for a transaction settling beyond T+2 called?",,2025-11,1,Forward Rate,
+AFM-2389,C5.1,define,What is a foreign currency account maintained by an Indian bank with a foreign bank abroad (such as in the UK) called from the Indian bank's perspective?,,2025-05 | 2026-05,2,Nostro account (our account with you),
+AFM-2390,C5.1,define,What term describes the exchange of currencies settled on the second working day (T+2) after the deal date?,T+2,2023-05 | 2025-05,2,Spot exchange | Spot rate,
+AFM-2391,C5.1,incorrect-statement,Which statement about foreign exchange transactions in India is NOT correct?,,2023-10 | unknown,5,Foreign exchange rates in India are decided by RBI (incorrect; market demand and supply determine rates),
+AFM-2392,C5.2,define,Which statements regarding foreign exchange quotes and rate determination in India are correct?,$1 = Rs 93,2026-05,1,"1, 3 and 5 (converts currencies/settles obligations; market demand/supply; direct and indirect quotes are reciprocal)",
+AFM-2393,C5.3,compare,What is the difference between an indirect exchange rate quote and a direct exchange rate quote?,Rs 1 = $0.012 (indirect); $1 = Rs 82.4050 (direct),2023-05,1,Indirect quote expresses 1 unit of home currency in foreign currency; direct quote expresses 1 unit of foreign currency in home currency,
+AFM-2394,C5.4,sum,"An Indian customer buys 1,000 units of a foreign bond priced at USD 1 each when the spot USD/INR rate is quoted as Rs 92.04 - 92.14. How much INR does the customer pay?","1,000 USD; spot quote Rs 92.04 - 92.14/USD",2026-05,2,"Rs 92,140 (at ask rate Rs 92.14)",
+AFM-2395,C5.4,define,"When a bank has no direct quotation for a currency (such as EUR) and derives the INR/EUR rate using INR/USD and USD/EUR rates, what is that derived rate called?",,unknown,1,Cross rate,
+AFM-2396,C5.4,sum,"Given USD/INR = Rs 94.92 and EUR/USD = 1.1715, calculate the approximate cross rate of 1 EUR in INR.",USD/INR = Rs 94.92; EUR/USD = 1.1715,2026-05,1,Rs 111.20 (approx Rs 111),
+AFM-2397,C5.4,sum,"Given USD 1 = INR 82 and EUR 1 = USD 1.2, calculate the cross rate for EUR 1 in terms of INR.",USD 1 = INR 82; EUR 1 = USD 1.2,2025-05,1,,
+AFM-2398,C5.5,sum,"Calculate the approximate forward points for a 90-day forward contract given a spot rate of 1.5, an interest rate differential of 3%, and a 360-day year basis.",Spot rate = 1.5; interest differential = 3%; forward period = 90 days; basis = 360 days,2025-11 | unknown,4,0.01125,
+AFM-2399,C5.5,sum,"Calculate the approximate 180-day USD/INR forward points given a spot rate of 80, an interest rate differential of 4%, and a 360-day count basis.",Spot = 80; interest differential = 4%; period = 180 days; basis = 360 days,2025-11,1,1.6,
+AFM-2400,C5.5,sum,"Calculate the approximate 90-day forward premium (forward points) given a spot rate of Rs 82, an interest rate differential of 4%, and a 360-day count basis.",Spot = Rs 82; interest differential = 4%; period = 90 days; basis = 360 days,2025-05,1,0.82,
+AFM-2401,C5.5,sum,Calculate the 3-month forward rate given a spot rate of Rs 82.50 and 3-month forward premium points of 100/150.,Spot = Rs 82.50; 3-month forward premium = 100/150 points,2026-05,2,Rs 82.650,
+AFM-2402,C5.5,define,An agreement to exchange currency 3 months from now at a fixed price uses what type of foreign exchange rate or contract?,3 months,2023-25 | 2024-11 | 2024-10,5,Forward exchange rate / Forward contract (beyond T+2),
+AFM-2403,C5.5,define,"In a foreign exchange forward quote where forward points are given in ascending order (such as 32/35), is the currency at a premium or a discount?",32 / 35,2026-11,1,Premium (ascending = premium; descending = discount),
+AFM-2404,C5.5,define,"What is the formula for calculating forward points in foreign exchange from the spot rate, interest rate differential, forward period (days), and day-count basis?",360 days,2025 | 2024-06 | 2026-05 | 2025-11 | 2026-11,10,Spot rate * interest rate differential * days / (360 * 100) vs 365 days CONFLICT,
+AFM-2405,C5.5,define,"Which factors are considered when calculating forward points in foreign exchange (interest rate, spot rate, and interest rate differential)?",,2024 | 2024-06 | 2024-06 | 2024-05,4,"All three (spot rate, interest rate, interest rate differential; days in period)",
+AFM-2406,C5.5,compare,What is the difference between a forward exchange rate and a spot exchange rate?,,2025-05,1,Forward rate is for future settlement; spot rate is current rate,
+AFM-2407,C5.5,define,"Which option among Cash/Ready, T+2 spot, and beyond-T+2 contracts is classified as a forward rate?",T+2,2025-05,1,,
+AFM-2408,C5.5,define,"How is a forward or futures price calculated from the spot rate, carrying cost, and income?",,2025,1,Spot rate + cost - income,
+AFM-2409,C5.5,case,"An exporter enters a forward contract with a bank to sell USD at a fixed rate of Rs 83 per USD. If the market spot rate changes later, what is the exporter's obligation?",Forward rate = Rs 83/USD,2026-05,1,Legally bound to fulfill at Rs 83 regardless of market spot rate,
+AFM-2410,C5.5,topic,Topic only: Using forward points for forex arbitrage,,2026-05,1,,
+AFM-2411,C5.5,topic,Topic only: Forward exchange and derivatives,,2024-10,1,,
