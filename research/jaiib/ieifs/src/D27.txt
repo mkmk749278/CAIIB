@@ -1,0 +1,101 @@
+# D27 · "Three letters on a poster" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: D12.1 to D12.6 (credit rating: meaning, agencies, history, features, importance, benefits).
+- Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026". SEBI (Credit Rating Agencies) Regulations, 1999.
+- Story: railway platform poster in Itarsi: Mythili, Deshraj, Anusuya; retired teacher Mr Lakhera. Case: Suvarnamukhi Commercial Bank, Tirupati is not used; case Manjira Commercial Bank, Sangareddy: Swapna, Kareem.
+- Greeting / goodbye: fresh for D27.
+===
+## Opening
+Lift your feet, the sweeper wants to pass. And then look at the poster over there, for it holds our whole class. || JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026
+A housing company wants money from the public. Nine point four per cent interest. And in the corner there are three letters, double A plus. || Bond issue: 9.4% · AA+
+Halke had a number beside his name, seven hundred and forty. That is a score, for a person. These letters are a rating, for a company or its bond. || 740 = a SCORE, for a person · AA+ = a RATING, for a company or a bond
+Mr Lakhera wants to put in his pension money. Can he trust the letters? To say that, we must know who writes them, what they mean, and what they do not say. || 1. What is a rating? 2. Who gives it? 3. How did it begin? 4. For whom is it good?
+## What is a rating?
+A rating is an opinion. Somebody independent says how safe it is that you get your interest and your money back in time. || CREDIT RATING: an independent OPINION on timely payment of INTEREST and PRINCIPAL
+The words in the exam are degree of safety. They mean just this, repayment in time. || DEGREE OF SAFETY = timely repayment
+And now what it is not. It is no advice to buy. || NOT advice to buy, sell or hold
+It does not say whether the price of the bond will fall. And nobody has audited the books for it. || NOT about price · NOT an audit
+So Mr Lakhera must still think for himself. Does it suit me, and do I need the money earlier? || The investor must still DECIDE for himself
+What is rated? Bonds, debentures, commercial paper, certificates of deposit. And also companies, cities, and whole countries. || RATED: bonds · debentures · commercial paper · certificates of deposit · companies · cities · countries
+Not rated is your savings account. Nor a loan from one company to another, the inter-corporate deposit. || NOT RATED: savings account · INTER-CORPORATE DEPOSIT
+And the bonds of our own government in rupees are not rated either. The State itself stands behind them. || Government of India bonds in rupees: NOT rated
+If the letters are for one bond, it is an instrument rating. If they are for the whole company, it is an issuer rating. || INSTRUMENT RATING: one bond · ISSUER RATING: the whole company
+A rating saves the investor all work of his own. Is that true? || "With a rating, no analysis is needed": true? || 7
+No. || NOT TRUE
+Commercial paper, savings account, debenture. Which one is not rated? || Commercial paper · savings account · debenture: NOT rated? || 7
+The savings account. || SAVINGS ACCOUNT
+What does degree of safety mean? || Degree of safety? || 7
+That interest and principal are paid in time. || TIMELY PAYMENT
+## Who gives it?
+The letters come from a credit rating agency. In India there are seven, and SEBI registers them. || CREDIT RATING AGENCIES: registered with SEBI
+Four are asked most. CRISIL, ICRA, CARE, and India Ratings. || CRISIL · ICRA · CARE · INDIA RATINGS
+The other three are Acuité, Infomerics and Brickwork. || ACUITÉ · INFOMERICS · BRICKWORK
+In the world there are three great ones. Standard and Poor's, Moody's, and Fitch. || WORLD: S&P · MOODY'S · FITCH
+Now the trap that costs marks every year. CIBIL, Equifax, Experian and CRIF are not rating agencies. They keep the scores of people, and they are under the Reserve Bank. || TRAP: CIBIL · EQUIFAX · EXPERIAN · CRIF = NOT rating agencies (scores, RBI)
+So letters, SEBI. Numbers, Reserve Bank. || LETTERS → SEBI · NUMBERS → RBI
+And an agency may not own ten per cent or more of another agency. They should compete. || One agency may NOT hold 10% or more of another
+CRISIL, CARE, Experian. Which one is not a rating agency? || CRISIL · CARE · EXPERIAN: NOT a rating agency? || 7
+Experian. || EXPERIAN
+With whom must a rating agency register? || Registered with? || 6
+With SEBI. || SEBI
+## How did it begin?
+In America people bought railway bonds, and nobody knew which railway would go bankrupt. In nineteen nine John Moody printed a book with letters. || 1909: JOHN MOODY rates RAILWAY bonds, USA
+India waited till eighty-seven. A committee under Vaghul wrote about the money market, and it said, we need such an agency. || VAGHUL COMMITTEE, 1987
+So ICICI and UTI founded CRISIL, our first. || CRISIL, 1987: ICICI + UTI, India's FIRST
+Then ICRA in ninety-one, founded by IFCI. And CARE in ninety-three, founded by IDBI. || ICRA, 1991: IFCI · CARE, 1993: IDBI
+In ninety-nine SEBI wrote rules for all of them. || SEBI REGULATIONS, 1999
+Which was the first rating agency in India? || First rating agency in India? || 6
+CRISIL. || CRISIL
+Who founded it? || CRISIL: founded by? || 6
+ICICI and UTI. || ICICI · UTI
+And whose committee had recommended it? || CRISIL: which committee? || 6
+Vaghul's. || VAGHUL
+## A rating lives
+Double A plus today does not mean double A plus for ever. The agency watches the bond until the last day. This is surveillance. || SURVEILLANCE: until the bond is repaid
+If things go better, there is an upgrade. If they go worse, a downgrade. || UPGRADE · DOWNGRADE
+Suppose the company is angry and does not answer any more. Then the agency goes on, and writes beside the rating, issuer not cooperating. || ISSUER NOT COOPERATING: the rating continues
+And suppose the company does not like its letters. May it hide them? No. The agency must publish them even then. || The rating is PUBLISHED, even if the company does not accept it
+Otherwise companies would go from shop to shop until somebody gives them nice letters. || Prevents RATING SHOPPING
+The company does not accept its rating. Must the agency publish it? || Company refuses its rating: published? || 6
+Yes. || YES
+How long does the agency watch a rated bond? || Surveillance: how long? || 6
+Until it is repaid. || until MATURITY
+## For whom is it good?
+For Mr Lakhera, first of all. He cannot read a balance sheet of two hundred pages. He can read three letters. || INVESTOR: easy to read · saves research · compares
+For the company. Good letters mean lower interest, and buyers who have never heard of it. || COMPANY: LOWER interest · more buyers · good name
+And for banks. For a loan to a well rated company, a bank must keep less capital. || BANK: rating decides the RISK WEIGHT → capital
+Pension funds and insurers may buy only what is at least of investment grade. What that is, we see tomorrow. || PENSION FUNDS, INSURERS: only good ratings
+All of this makes the market more open. One side knew everything, and the other nothing. The rating stands between them. || Bridges the gap: company KNOWS ↔ investor does NOT
+A company improves from single A to double A. Does it pay more or less interest on its next bond? || Better rating: interest up or down? || 7
+Less. || LESS
+What does a bank use the rating for in its own capital? || Bank: rating is used for? || 7
+For the risk weight of the loan. || RISK WEIGHT
+## Sangareddy, Manjira Commercial Bank
+Now let us test this at a bank counter. In Sangareddy, people bring advertisements to Manjira Commercial Bank, and Swapna and Kareem explain them. || Manjira Commercial Bank, Sangareddy
+A woman says, my own rating from CIBIL is seven eighty. What is wrong in this sentence? || "My CIBIL RATING is 780": what is wrong? || 9
+It is a score and not a rating. || SCORE, not rating
+A man says, triple A, so the price of this bond can never fall. Is he right? || "AAA, so the price cannot fall": right? || 7
+No. The rating speaks only of repayment. || NO: only about REPAYMENT
+A company wants a bond issue, and an agency has given it poor letters. It wants to hide them. May it? || Hide a poor rating? || 6
+No. || NO
+A company pays ten per cent. With better letters it would pay nine and a half on two hundred crore. How much does it save in a year? || Rs 200 crore × 0.5% = ? || 14
+One crore. || Rs 1 CRORE a year
+## Five questions, the way the paper asks them
+The goods train is passing, so I speak up. First. In which year was CRISIL founded? || 1. CRISIL: year? || 6
+Nineteen eighty-seven. || 1987
+Second. Which institution founded CARE? || 2. CARE: founded by? || 6
+IDBI. || IDBI
+Third. Who published the first ratings in the world? || 3. First ratings in the world? || 6
+John Moody. || JOHN MOODY, 1909
+Fourth. A rating is a recommendation to buy. Is that true? || 4. "A recommendation to buy": true? || 6
+No, it is an opinion. || NOT TRUE
+Fifth. Debenture, bond, inter-corporate deposit. Which one is not rated? || 5. Debenture · bond · inter-corporate deposit: NOT rated? || 7
+The inter-corporate deposit. || INTER-CORPORATE DEPOSIT
+## From memory
+Turn your back to the poster. What is a rating, in one sentence? || M: RATING = opinion on timely payment · not advice, not audit → AGENCIES (SEBI): CRISIL 1987 ICICI + UTI, ICRA IFCI, CARE IDBI, India Ratings → NOT: CIBIL, Experian, Equifax, CRIF → 1909 MOODY · VAGHUL 1987 · SEBI 1999 → SURVEILLANCE → GOOD FOR: investor, company, bank || 13
+An independent opinion whether interest and principal will be paid in time. || OPINION on TIMELY PAYMENT
+And which three agencies come from which three institutions? || CRISIL · ICRA · CARE: founders? || 11
+CRISIL from ICICI and UTI, ICRA from IFCI, CARE from IDBI. || ICICI, UTI · IFCI · IDBI
+Mr Lakhera asks a very good thing. Double A plus is good, he understands. But is there something above it? And from which letter on should he keep away? || What is above AA+? Where does it become dangerous?
+And how do they find these letters, does somebody throw dice? His train is here, so hold his bag, Deshraj. || How are the letters found?

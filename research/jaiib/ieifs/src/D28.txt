@@ -1,0 +1,113 @@
+# D28 · "From triple A to D" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: D12.7 to D12.12 (rating factors, process, symbols, outlook, SEBI rules, fees).
+- Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026". SEBI (Credit Rating Agencies) Regulations, 1999.
+- Story: the ladder in the godown of Nisar's new factory, Itarsi: Mythili, Deshraj, Anusuya; Nisar. Case: Pranhita Commercial Bank, Chandrapur: Mangala, Sudhir.
+- Greeting / goodbye: fresh for D28.
+===
+## Opening
+That ladder has nine rungs, I have counted them, and please nobody climbs it. We only need it to look at. || JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026
+Is there something above double A plus? Yes, one step, triple A. And from double B on Mr Lakhera should keep away. || Above AA+: AAA · from BB on: keep away
+And nobody throws dice. Four or five people work for weeks, and then a committee votes. || Not dice: analysts + a RATING COMMITTEE
+Nisar needs forty crore for his factory, and he will sell bonds. So the agency comes to him. We go with it, and look at what it asks, how it decides, what the letters mean, and what the law wants of the agency. || 1. What they look at 2. The steps 3. The ladder 4. Outlook and watch 5. Rules and fees
+## What do they look at?
+First, the business. Do people need his goods, how strong are his rivals, is his trade good one year and bad the next? This is business risk. || BUSINESS RISK: industry · competition · market share · efficiency
+Second, the money. How much debt has he, and does his cash cover it? This is financial risk. || FINANCIAL RISK: debt · cash flow · liquidity
+Here there is one number that is asked. Take the cash that the business earns, and divide it by the interest and instalments of the year. This is the debt service coverage ratio. || DEBT SERVICE COVERAGE RATIO = cash from business ÷ (interest + instalments)
+If it is one, he can just pay. If it is two, he sleeps well. || 1.0 = just enough · 2.0 = comfortable
+Third, the people. Do they pay their debts in time, are they honest, and who comes after Nisar? This is management risk. || MANAGEMENT RISK: record · governance · succession
+And then, does somebody stand behind him, a rich parent company or the government? || SUPPORT: parent, group, government
+Which ratio shows whether the cash covers the debts of the year? || Cash against interest and instalments: which ratio? || 7
+The debt service coverage ratio. || DEBT SERVICE COVERAGE RATIO
+A strong rival opens next door. Business risk or financial risk? || A strong rival: which risk? || 6
+Business risk. || BUSINESS RISK
+## Step by step
+It starts when Nisar asks for it and signs an agreement. || 1. REQUEST and AGREEMENT
+The agency chooses a team, and the team collects papers. || 2. TEAM · 3. INFORMATION
+It visits the factory and talks to the management. || 4. SITE VISIT and MANAGEMENT MEETING
+It works everything through, and writes a report for the rating committee. || 5. ANALYSIS · 6. REPORT to the RATING COMMITTEE
+And only this committee gives the letters. Not the man who visited him, and never the man who sold him the contract. || 7. The RATING COMMITTEE decides, nobody else
+Then Nisar is told. If he has new facts, he may ask them to look again. || 8. Told to the company, which may APPEAL
+And then it is published, and the watching begins. || 9. PUBLISHED + SURVEILLANCE
+Who decides on the letters, the analyst or the rating committee? || Who decides the rating? || 6
+The rating committee. || RATING COMMITTEE
+What comes first, the management meeting or the publication? || First: management meeting or publication? || 6
+The management meeting. || MANAGEMENT MEETING
+## The ladder
+Now look up. This ladder is for long debts, more than one year. || LONG-TERM scale: more than 1 YEAR
+On top, triple A. The highest degree of safety. || AAA: HIGHEST safety
+Then double A, high safety. Then single A, adequate. || AA: HIGH · A: ADEQUATE
+Then triple B, moderate. This is a border. Everything from triple A down to triple B is investment grade. || BBB: MODERATE · AAA to BBB = INVESTMENT GRADE
+Below the border it becomes dangerous. Double B, moderate risk of default. Single B, high risk. C, very high risk. || BB: moderate RISK of default · B: HIGH risk · C: VERY HIGH risk
+Do you see how the word changes? Above, moderate is about safety. Below, moderate is about risk. The exam plays with it. || BBB = moderate SAFETY ↔ BB = moderate RISK
+And D means default. He has not paid. || D: DEFAULT
+So there are three broad grades. Investment, non-investment, and default. || 3 GRADES: INVESTMENT (AAA to BBB) · NON-INVESTMENT (BB to C) · DEFAULT (D)
+A plus or a minus shows a little higher or lower on the same rung. || + and −: small steps, from AA to C
+For debts of up to one year there is a shorter ladder. A one is the best, then two, three, four, and D. || SHORT-TERM, up to 1 year: A1 · A2 · A3 · A4 · D
+So A one is no long-term letter. And here there is only plus, never minus. || A1 = SHORT-TERM only · only "+"
+Two endings in brackets. S-O is for structured finance, where many loans were tied into one packet. || (SO): STRUCTURED finance
+And C-E means that somebody else guarantees the payment. || (CE): CREDIT ENHANCEMENT, a guarantee from outside
+Which is the lowest letter of investment grade? || Lowest investment grade? || 6
+Triple B. || BBB
+What does D mean? || D? || 6
+Default. || DEFAULT
+Triple A, double B, A one. Which one is a short-term symbol? || AAA · BB · A1: short-term? || 6
+A one. || A1
+Which is safer, triple B or double A? || Safer: BBB or AA? || 6
+Double A. || AA
+Moderate safety, or moderate risk of default. Which one is double B? || BB: moderate safety, or moderate risk of default? || 7
+Moderate risk of default. || MODERATE RISK
+## Where is it going?
+A letter is a photo. But where does the person in the photo walk to? For that there are two more words. || OUTLOOK ↔ WATCH
+The outlook looks one or two years ahead. Positive, stable or negative. || RATING OUTLOOK: 1 to 2 years · POSITIVE · STABLE · NEGATIVE
+It does not promise a change. It shows only the direction. || A direction, NOT a promise
+The watch is a bell. Something has just happened, a merger or a court order, and within about ninety days they will decide. || RATING WATCH: an EVENT · decision in about 90 days
+Short-term letters have no outlook. Their life is too short for it. || SHORT-TERM ratings: no outlook
+A company announces a large merger tomorrow. Outlook or watch? || Sudden merger: outlook or watch? || 6
+Watch. || RATING WATCH
+Which one looks one or two years ahead? || 1 to 2 years ahead: which? || 6
+The outlook. || OUTLOOK
+## Rules and fees
+SEBI wants that an agency is strong and clean. It needs a net worth of twenty-five crore. Old books say five. || NET WORTH: Rs 25 CRORE (old: Rs 5 crore)
+The promoter, that is the founder behind it, must hold at least twenty-six per cent. || PROMOTER: at least 26%
+And an agency cannot simply take a rating away while the bond is still running. || NO withdrawal while the bond is outstanding
+The records are kept for five years after the bond is repaid. || RECORDS: 5 YEARS after maturity
+And who pays for all this? Not Mr Lakhera. Nisar pays, the company that is rated. || ISSUER PAYS
+First a fee that depends on the size of the issue. Then every year a smaller one for watching. || INITIAL FEE (by issue size) + yearly SURVEILLANCE FEE
+You feel the danger at once. Who pays, wants good letters. So the people who rate may not talk about money with him. || DANGER: conflict of interest → analysts may NOT discuss FEES
+And the agency must show on its website how many of its good letters later defaulted. || Must publish DEFAULT RATES and fees
+How much net worth does an agency need? || Agency: net worth? || 6
+Twenty-five crore. || Rs 25 CRORE
+Who pays for the rating? || Who pays? || 6
+The company that is rated. || THE ISSUER
+May an analyst talk about the fee? || Analyst discusses the fee: allowed? || 6
+No. || NO
+## Chandrapur, Pranhita Commercial Bank
+Now let us read four real looking lines. In Chandrapur, Mangala has a list of bonds at Pranhita Commercial Bank, and Sudhir may buy only investment grade. || Pranhita Commercial Bank, Chandrapur · only investment grade
+A cement company, triple B minus. May he buy? || BBB−: allowed? || 7
+Yes, just so. || YES: still investment grade
+A sugar mill, double B plus. May he? || BB+: allowed? || 6
+No. || NO
+A power company earns ninety crore of cash and must pay sixty this year. What is its debt service coverage ratio? || 90 ÷ 60 = ? || 10
+One and a half. || 1.5
+Beside a hotel chain it says, single A, outlook negative. Will it surely be downgraded? || A, outlook negative: downgrade certain? || 7
+No, it only may be. || NOT certain
+## Five questions, the way the paper asks them
+Nisar has closed the gate against the dust. First. Single A, triple A, triple B. What is the right order, the safest first? || 1. Order: A · AAA · BBB? || 9
+Triple A, single A, triple B. || AAA > A > BBB
+Second. Into how many broad grades are ratings divided? || 2. How many broad grades? || 6
+Three. || THREE
+Third. How much must the promoter hold at least? || 3. Promoter: at least? || 6
+Twenty-six per cent. || 26%
+Fourth. Which ending shows a guarantee from outside? || 4. Guarantee from outside: ending? || 6
+C-E. || (CE)
+Fifth. For which debts is A one? || 5. A1: for which debts? || 6
+For debts of up to one year. || up to 1 YEAR
+## From memory
+Look away from the ladder. Say the rungs from above. || M: LOOK AT: business, finance (debt service coverage), management → COMMITTEE decides → AAA · AA · A · BBB | BB · B · C | D → SHORT: A1 to A4, D → OUTLOOK 1 to 2 years · WATCH 90 days → SEBI: 25 crore, 26% → ISSUER PAYS || 13
+Triple A, double A, single A, triple B. Then double B, single B, C, and D. || AAA AA A BBB · BB B C · D
+And where is the border? || Border? || 6
+Below triple B. || below BBB
+Nisar is through. But his brother Asif stands here with a red face. The bank refused him a credit card, and a machine gave him six hundred and ten. || Asif: 610, refused
+From how much to how much does this number go? Who keeps it, and can he see it for nothing? Let go of the ladder now, slowly. || Range of the score? Who keeps it? Is it free?
