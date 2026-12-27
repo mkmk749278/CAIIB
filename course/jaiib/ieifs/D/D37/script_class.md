@@ -44,7 +44,7 @@ N008 · It may be a primary dealer. It may underwrite an issue. And it may sell 
 
 > 1 C: "PRIMARY DEALER · UNDERWRITING · SELLING funds and insurance for a FEE"
 
-N009 · The second bag it may only open through another company of its group. That is where its own customers' money would hang on the market.
+N009 · The second bag can only be opened through a group company, because that is where customers' money is exposed to market risk.
 
 > 1 C: "ONLY THROUGH A GROUP COMPANY"
 
@@ -168,7 +168,7 @@ N038 · And it needs financial strength. For an insurance company that carries r
 
 > 1 C: "INSURANCE WITH RISK: net worth Rs 1,000 CRORE"
 
-N039 · For selling insurance through a subsidiary without risk, five hundred crore of net worth. For managing pensions, five hundred crore of net worth must remain.
+N039 · For selling insurance through a subsidiary without risk, five hundred crore of net worth. For managing pension funds, the bank also needs five hundred crore of net worth.
 
 > 1 C: "WITHOUT risk: Rs 500 crore · PENSION FUND: Rs 500 crore left after investing"
 
@@ -206,7 +206,7 @@ N047 · In an escrow account.
 
 ## What must be shown?
 
-N048 · The bank earns well by selling. Is this honest business or pressure? To see it, everybody must be able to read it.
+N048 · The bank earns well from selling these products. To make sure it is honest business and not pressure, those earnings must be clearly disclosed.
 
 > 1 C: "Fee income must be VISIBLE"
 
@@ -244,7 +244,7 @@ N056 · Now let us test the two bags with a board paper. In Junagadh, the board 
 
 > 1 C: "Bhavnath Commercial Bank, Junagadh · capital and reserves Rs 6,000 crore"
 
-N057 · They want to manage the shares of rich customers in a department of the bank. Allowed?
+N057 · They want to do portfolio management for wealthy customers inside a department of the bank. Allowed?
 
 > 1 C: "Portfolio management in a department: allowed?" · H: 8 s
 
@@ -328,7 +328,7 @@ N076 · Itself, leasing, hire purchase and factoring. Through a company, mutual 
 
 > 1 C: "ITSELF ↔ GROUP COMPANY"
 
-N077 · And which two limits for its own money?
+N077 · And what are the two limits on the bank's own capital?
 
 > 1 C: "One company? all together?" · H: 7 s
 

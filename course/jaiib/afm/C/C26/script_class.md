@@ -58,7 +58,7 @@ N011 · Sometimes a company has too much cash, and another one too little. So th
 
 > 1 C: "ICD = INTER-CORPORATE DEPOSIT: COMPANY lends to COMPANY"
 
-N012 · It is quick, with little paper. The rate is a matter of talking. And there is no market for it that has fixed rules.
+N012 · It is quick, with little paperwork. The interest rate is negotiated directly, and there is no regulated market for it.
 
 > 1 C: "simple · RATE negotiable · no organised market"
 
@@ -126,7 +126,7 @@ N027 · Whoever has only a good name to pledge must really have a good name. So 
 
 > 1 C: "RATING: at least A3"
 
-N028 · The smallest amount is five lakh, and then in steps of five lakh. So no pickle maker buys it by the way.
+N028 · The minimum amount is five lakh, and then in multiples of five lakh. So no small pickle maker buys it casually.
 
 > 1 C: "at least Rs 5 LAKH, in multiples of Rs 5 LAKH"
 
@@ -180,7 +180,7 @@ N040 · Unsecured.
 
 ## Who may write one?
 
-N041 · Companies may, and finance companies, and the big institutions of the country.
+N041 · Now, who may issue commercial paper? Companies, finance companies, and the big financial institutions of the country.
 
 > 1 C: "COMPANIES, NBFCs, housing finance companies, all-India institutions, REITs, InvITs"
 
@@ -260,7 +260,7 @@ N059 · Without recourse, he bears it himself.
 
 > 1 C: "WITHOUT RECOURSE: the FACTOR bears it"
 
-N060 · This is the difference to the discounting of a bill. There the bank normally comes back to the seller, and it keeps no books for him.
+N060 · This is the difference from bill discounting. There the bank normally comes back to the seller, and it keeps no sales ledger for him.
 
 > 1 C: "BILL DISCOUNTING: normally with recourse, only FINANCE"
 
@@ -412,7 +412,7 @@ N095 · Fifth. A limited liability partnership has a net worth of fifty crore. C
 
 > 1 C: "5. LLP, NET WORTH 50 CRORE: CP?" · H: 8 s
 
-N096 · No. A hundred crore are needed.
+N096 · No. A hundred crore is needed.
 
 > 1 C: "NO: 100 CRORE"
 

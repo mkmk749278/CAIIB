@@ -104,9 +104,9 @@ For loans and bonds across the border, the Reserve Bank lays down what is allowe
 
 And whoever breaks the law pays up to three times the amount. If nobody can say how much it was, up to two lakh rupees.
 
-If the person goes on with it, five thousand rupees more for each day.
+If the violation continues, the penalty can be five thousand rupees more for each day.
 
-The banks that deal in foreign money have also formed a club of their own, since nineteen fifty-eight. It is called FEDAI, and it makes the common rules of the trade. It is not a regulator like the Reserve Bank.
+The banks that deal in foreign exchange have also had their own association since nineteen fifty-eight, FEDAI, the Foreign Exchange Dealers' Association of India, which makes the common rules for the market. It is not a regulator like the Reserve Bank.
 
 Two clock times complete this. Banks trade the dollar against the rupee from nine in the morning until half past three. And at about one o'clock the company FBIL publishes the reference rate of the day.
 

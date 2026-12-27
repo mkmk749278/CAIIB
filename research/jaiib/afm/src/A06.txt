@@ -57,7 +57,7 @@ When one company controls another, the parent and subsidiary prepare one consoli
 What they sell to each other is taken out, or it would be counted twice. || Sales INSIDE the group are ELIMINATED
 A company has twenty per cent or more of the votes in another. It has a say, but it cannot command. That is an associate, A-S twenty-three. || SIGNIFICANT INFLUENCE, usually 20% or more → ASSOCIATE → AS 23
 Instead of adding all of the associate's sales and expenses, the investor shows just its share of profit in one single line. That is called the equity method. || shown by the EQUITY METHOD
-Two companies run a third one together. That is a joint venture, A-S twenty-seven. Each takes its own share of every item. || JOINT CONTROL → JOINT VENTURE → AS 27, PROPORTIONATE consolidation
+Two companies run a third one together. That is a joint venture, A-S twenty-seven, where each partner adds its own share of every asset, income, and expense, not just one line of profit. || JOINT CONTROL → JOINT VENTURE → AS 27, PROPORTIONATE consolidation
 It has three forms. They share operations, they share assets, or they share a company. || JOINTLY CONTROLLED: OPERATIONS · ASSETS · ENTITIES
 And if two firms become one, that is A-S fourteen, amalgamation. There are two ways. || AS 14: AMALGAMATION, 2 methods
 If it is a true merger, all figures are carried over as they stand. That is pooling of interests. || MERGER → POOLING OF INTERESTS: existing book values
@@ -79,7 +79,7 @@ Thirty thousand. We compare with seventy, the higher one. || 1,00,000 − 70,000
 Which standard deals with deferred tax? || Deferred tax: AS? || 6
 Twenty-two. || AS 22
 ## Virudhunagar, Mottai Commercial Bank
-Now let us test the family on real papers. In Virudhunagar, Rahim at Mottai Commercial Bank has the report of an oil mill group, and Gomathi asks him. || Mottai Commercial Bank, Virudhunagar
+Now let us test these standards on real bank papers. In Virudhunagar, Rahim at Mottai Commercial Bank has the report of an oil mill group, and Gomathi asks him. || Mottai Commercial Bank, Virudhunagar
 The mill holds sixty per cent of a transport firm and controls it. Which standard for the common statement? || 60% and control: AS? || 7
 Twenty-one. || AS 21
 It sold oil for two crore to this transport firm. What happens to these two crore in the group's statement? || Sales of Rs 2 crore inside the group: what happens? || 7
@@ -93,7 +93,7 @@ Everybody has eaten, so nobody runs away. Five questions. First. Which standard 
 Nineteen. || AS 19
 Second. Somebody writes that related parties come under A-S seventeen. Which standard is actually right? || 2. "Related parties: AS 17". Right is? || 6
 A-S eighteen. Seventeen is segment reporting. || AS 18
-Third. In which part does a pickle maker show the money from his customers? || 3. Money from customers: which part? || 6
+Third. In which part does a pickle maker show the money from customers? || 3. Money from customers: which part? || 6
 Operating. || OPERATING
 Fourth. Which two figures does A-S twenty ask for? || 4. AS 20: which two figures? || 7
 Basic and diluted earnings per share. || BASIC · DILUTED EPS

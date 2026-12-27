@@ -134,11 +134,11 @@ N029 · Now to the right house, the World Bank. Here nobody is in a hurry. Loans
 
 > 1 C: "WORLD BANK: LONG-TERM DEVELOPMENT loans"
 
-N030 · There are two doors in it. Through one go countries that can pay interest, though not very easily. This is the old part from nineteen forty-four, the IBRD.
+N030 · There are two doors in it. Through one go middle-income countries that can pay interest. This is the original arm from nineteen forty-four, IBRD, the International Bank for Reconstruction and Development.
 
 > 1 C: "IBRD = International Bank for Reconstruction and Development: middle-income countries"
 
-N031 · Through the other go the poorest. They get loans almost without interest, or a gift that they need not pay back. That is IDA.
+N031 · Through the other go the poorest countries. They get loans almost without interest, or grants they need not pay back, that is IDA, the International Development Association.
 
 > 1 C: "IDA = International Development Association: the POOREST countries, interest-free credits and grants"
 
@@ -180,7 +180,7 @@ N040 · In the second room there is insurance. Suppose a firm wants to build in 
 
 > 1 C: "MIGA = Multilateral Investment GUARANTEE Agency: insures POLITICAL risk"
 
-N041 · It gives no loan at all. Just look at the G. It stands for guarantee.
+N041 · It gives no loan at all, MIGA stands for Multilateral Investment Guarantee Agency, where the G stands for guarantee.
 
 > 1 C: "G = GUARANTEE, not a loan · it encourages FDI into developing countries"
 
@@ -314,7 +314,7 @@ N072 · The long loans for roads.
 
 > 1 C: "Long loans are not MIGA's work"
 
-N073 · Fifth. Name the four institutions of the World Bank Group that India is a member of.
+N073 · Fifth. Which four institutions of the World Bank Group is India a member of?
 
 > 1 C: "5. India's four?"
 
@@ -348,7 +348,7 @@ N080 · And which institution of the World Bank Group is India not a member of?
 
 > 1 C: "India is missing in?" · H: 6 s
 
-N081 · In ICSID.
+N081 · ICSID, India is not a member of ICSID.
 
 > 1 C: "ICSID"
 

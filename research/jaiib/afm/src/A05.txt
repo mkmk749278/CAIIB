@@ -13,13 +13,13 @@ Why yes, and why no? Everything that brings the machine to its place and makes i
 Five things wait for us. The machine itself. The interest on the loan. Things that you cannot touch, like a brand. Foreign money. And the money that the government gives. || AS 10 · AS 16 · AS 26 · AS 11 · AS 12, and two short ones, AS 13 and AS 14
 ## A-S ten: the machine
 A-S ten is property, plant and equipment, so land, buildings, machines. Its old name was fixed assets. || AS 10: PROPERTY, PLANT AND EQUIPMENT (old: fixed assets)
-When is a thing an asset and not simply a cost of the year? If it helps Sankari's business for several years, and if we can measure what it cost. || ASSET if: FUTURE BENEFIT is probable + COST can be measured
+When is an item an asset and not simply an expense of the year? When it helps Sankari's business for more than one year, and we can measure what it cost. || ASSET if: FUTURE BENEFIT is probable + COST can be measured
 Suppose Marimuthu writes the whole machine, say, five lakh, as a cost of this single year. That is wrong; he has broken A-S ten. || Machine written off as an expense → AS 10 VIOLATED
 Now let us add up. The price is four lakh. The customs duty is forty thousand. Freight and setting it up, thirty thousand. The floor that had to be made strong, ten thousand. || Price 4,00,000 · duty 40,000 · freight and installation 30,000 · site preparation 10,000
 Together four lakh eighty thousand. That is the cost of the machine. || COST = Rs 4,80,000
 And what stays out? The small feast on the first day. The advertisement. The training of the helper. And a share of the office expenses. || NOT in the cost: INAUGURATION · ADVERTISING · STAFF TRAINING · GENERAL OFFICE overheads
 A discount from the seller is taken off. And a tax that she gets back, such as the G-S-T credit, does not count either. || minus TRADE DISCOUNT · REFUNDABLE tax does not count
-Suppose she pays over two years, and pays twenty thousand more for that. This is not the price of the machine. It is interest. || PAID LATER: the extra = INTEREST, not cost
+Suppose she spreads payment over two years and pays twenty thousand extra for the delay. That extra amount is not the price of the machine, it is interest. || PAID LATER: the extra = INTEREST, not cost
 And when the machine is old and stands in the yard for sale? Then it is shown at its book value, meaning its cost minus the wear and tear charged so far, or at what she would get by selling it, whichever is lower. || RETIRED, held for sale: LOWER of book value and NRV
 What does A-S ten deal with? || AS 10? || 6
 Property, plant and equipment. || PROPERTY, PLANT AND EQUIPMENT
@@ -46,7 +46,7 @@ Everybody here says that Sankari's pickle is the best in the district. She has a
 Only if you buy a business and pay more than its assets are worth, goodwill appears. || GOODWILL appears only when you BUY a business
 That purchased goodwill comes up in two exam standards: first, when two companies join, which is A-S fourteen, amalgamation, where the goodwill is written off step by step, normally within five years. || AS 14, AMALGAMATION: goodwill written off, normally within 5 YEARS
 And separately, when a big parent company buys control of another company, called its subsidiary, that falls under A-S twenty-one. If the parent pays more than its share is worth, that extra amount is goodwill on the combined group's balance sheet. || AS 21: price paid − share of equity = GOODWILL in the CONSOLIDATED balance sheet
-Now a favourite question, research and development. Sankari tries out ten recipes. That is research. Nobody knows whether anything will come of it, so it is a cost. || RESEARCH: always a COST
+Now a favourite question, research and development. Sankari tries out ten recipes. That is research. Nobody knows whether anything will come of it, so it is charged as an expense. || RESEARCH: always a COST
 One recipe works, and she makes it ready for sale. That is development, and this may become an asset. || DEVELOPMENT: may become an ASSET, if the conditions are met
 A firm spent ten lakh on finding out whether an idea works at all. Cost or asset? || Finding out whether an idea works: cost or asset? || 7
 Cost. It is research. || RESEARCH: COST
@@ -69,7 +69,7 @@ No. || NO
 ## Two short ones, and then the case
 The government gives Sankari a subsidy for food machines. That is A-S twelve, government grants. || AS 12: GOVERNMENT GRANTS
 Other names for a government grant are subsidy, cash incentive, and duty drawback, which is a refund of customs duty, whereas a royalty paid to use someone's brand or patent is not a grant. || also: SUBSIDY · CASH INCENTIVE · DUTY DRAWBACK · NOT: royalty
-She may write it only when she is sure of two things. She will fulfil the conditions, and the money will come. || Record when: CONDITIONS will be met + money will be RECEIVED
+She may recognise it in her books only when she is sure of two things: she will fulfil the conditions, and the money will come. || Record when: CONDITIONS will be met + money will be RECEIVED
 And while we are on twelve, remember the very next number too: if Sankari parks spare money in shares or bonds, that comes under A-S thirteen, investments. || AS 13: INVESTMENTS
 Subsidy, duty drawback, royalty. Which one is not a government grant? || Subsidy · duty drawback · royalty: NOT a grant? || 7
 Royalty. || ROYALTY

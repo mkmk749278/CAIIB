@@ -23,7 +23,7 @@ Twenty-five rupees. || 50 ÷ 2 = Rs 25
 To how many decimal places for a debt fund? || Debt fund: decimals? || 6
 Four. || 4
 ## What does it cost?
-The cook wants to be paid. Every day a small piece is taken from the pot. This is the expense ratio. || EXPENSE RATIO: yearly cost in % of the pot
+The fund manager has to be paid too. Every day a small fee is taken from the fund. This is the expense ratio. || EXPENSE RATIO: yearly cost in % of the pot
 There is an upper limit for it, and the new rules have made it cleaner. It is now called base expense ratio, and taxes are charged separately. || Since April 2026: BASE EXPENSE RATIO, taxes counted apart
 For an index fund it is at most zero point nine per cent. || INDEX FUND: at most 0.90%
 Then there was a fee for coming in, the entry load. It is forbidden since two thousand nine. || ENTRY LOAD: abolished, AUGUST 2009
@@ -35,7 +35,7 @@ The entry load. || ENTRY LOAD
 Who gets the exit load? || Exit load goes to? || 6
 The scheme, that is the other investors. || THE SCHEME
 ## The needle
-Now the dial. It has six fields. It begins with low, and then low to moderate. || 1. LOW · 2. LOW TO MODERATE
+Now look at the dial. It has six levels. It begins with low, and then low to moderate. || 1. LOW · 2. LOW TO MODERATE
 Then moderate, and moderately high. Then high, and at the end very high. || 3. MODERATE · 4. MODERATELY HIGH · 5. HIGH · 6. VERY HIGH
 Until twenty twenty there were five. Very high is new since January twenty twenty-one. || SIX levels since JANUARY 2021 (old: five)
 It is checked every month, with what is really in the pot, and shown within ten days. || Checked every MONTH, shown within 10 days

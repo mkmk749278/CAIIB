@@ -1,6 +1,6 @@
 # D15 · "The banker without a cash counter" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 15 of 15 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8.5 / 8.5 / 9 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: D7.1 to D7.5 (merchant banking: meaning, history, India, difference from commercial banks, registration and capital).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026". SEBI's new rules for merchant bankers have been in force since 3 January 2026.
 - Story: Tawa Bank, Itarsi and Nisar's new factory: Mythili, Deshraj, Anusuya; customer Nisar. Case: Kollidam Commercial Bank, Trichy: Senthil, Nandini.

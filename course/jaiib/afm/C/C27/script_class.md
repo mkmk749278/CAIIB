@@ -70,7 +70,7 @@ N014 · Third, more people trade, so buying and selling the thing itself becomes
 
 > 1 C: "3. LIQUIDITY, lower costs"
 
-N015 · But simple it is not. Prices and contracts here are more difficult than in the normal market.
+N015 · But derivatives are not simple, pricing and contracts here are much more complex than in the regular market.
 
 > 1 C: "NOT simple: pricing is COMPLEX"
 
@@ -162,7 +162,7 @@ N036 · Many scold him. But without him the hedger would find nobody who takes t
 
 > 1 C: "he takes the other side → LIQUIDITY"
 
-N037 · The third one believes nothing. He sees that the same thing costs more in one place than in the other. So he buys here and sells there at the same moment.
+N037 · The third one makes no guess about the future. He sees the same thing priced higher in one place than another, so he buys here and sells there at the same moment, he is an arbitrageur.
 
 > 1 C: "ARBITRAGEUR: buys low, sells high, at the SAME time, without risk"
 
@@ -216,7 +216,7 @@ N049 · Let us go along for two days. You buy a future on a thousand dollars at 
 
 > 1 C: "BUY 1,000 dollars at 85.00"
 
-N050 · On the first evening it stands at eighty-five forty. Forty paise times a thousand. Four hundred rupees come to you.
+N050 · On the first evening it stands at eighty-five forty. Forty paise times a thousand, four hundred rupees comes to you.
 
 > 1 C: "DAY 1: 85.40 → + 0.40 × 1,000 = + Rs 400"
 
@@ -250,7 +250,7 @@ N057 · This comparison has come up nine times. So put the two next to each othe
 
 > 1 C: "FORWARD | FUTURE"
 
-N058 · The forward is made between two, to measure. The future is made on an exchange, in standard size.
+N058 · The forward is tailor-made between two parties. The future is traded on an exchange, in a standard size.
 
 > 1 C: "OTC, TAILOR-MADE | EXCHANGE, STANDARD"
 
@@ -296,7 +296,7 @@ N068 · How much may a future on gold cost? Think as a trader. You could also bu
 
 > 1 C: "buy TODAY and KEEP it?"
 
-N069 · Then you pay today's price, plus the interest for your money, plus the store.
+N069 · Then you pay today's price, plus the interest on your money, plus the storage cost.
 
 > 1 C: "SPOT + INTEREST + STORAGE"
 
@@ -362,11 +362,11 @@ N084 · He pays four hundred rupees.
 
 > 1 C: "−4 × 100 = − Rs 400"
 
-N085 · His deposit was two thousand, and the lowest line is eighteen hundred. Must he pay something in?
+N085 · His initial margin was two thousand, and the maintenance margin is eighteen hundred. Must he top it up?
 
 > 1 C: "MARGIN 2,000 − 400 · lowest line 1,800: pay in?" · H: 11 s
 
-N086 · Yes. Only sixteen hundred are left.
+N086 · Yes. Only sixteen hundred is left.
 
 > 1 C: "1,600 < 1,800 → TOP UP"
 

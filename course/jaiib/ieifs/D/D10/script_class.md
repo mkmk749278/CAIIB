@@ -1,6 +1,6 @@
 # D10 · "The market that never sleeps" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 24 of 24 past questions · last two fresh listeners 8 / 8 / 9 / 9 and 8.5 / 8.5 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D5.1 to D5.4, D5.6 (foreign exchange market, evolution, settlement, quotes, participants, FEDAI).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026".
 - Story: Tawa Bank, Bhopal and Itarsi: Mythili, Anusuya, dealer Tarini; customer Halke (soya cake). Case: Kalisindh Mercantile Bank, Ujjain: Tarun, Lakshmi.

@@ -186,7 +186,7 @@ N042 · If it jumps up and down, you take Miller and Orr. They set an upper limi
 
 > 1 C: "MILLER-ORR: uncertain flows · UPPER limit, LOWER limit, RETURN point"
 
-N043 · What is too much can be parked for a few weeks, in Treasury Bills for example. First comes safety, then the way out, and only then the interest.
+N043 · Surplus cash can be parked for a few weeks, in Treasury Bills for example. First comes safety, then liquidity, how fast you can get it back, and only then the return.
 
 > 1 C: "MARKETABLE SECURITIES: SAFETY → LIQUIDITY → YIELD"
 
@@ -262,11 +262,11 @@ N060 · The certificate of deposit. Banks issue it, not companies.
 
 ## The bank steps in
 
-N061 · Now let us go to the bank. Its help comes in two forms. With money, cash credit, overdraft, bill discounting. And without money, letters of credit and guarantees.
+N061 · Now let us go to the bank. Its help comes in two forms: fund-based facilities, cash credit, overdraft, bill discounting, and non-fund-based facilities, letters of credit and guarantees.
 
 > 1 C: "FUND BASED: cash credit, overdraft, bills · NON-FUND BASED: LC, guarantee"
 
-N062 · In a cash credit, Sankari pledges stock and debtors by hypothecation, and may draw up to a limit. She draws, and pays back, and draws again. Interest is only for what she uses, day by day.
+N062 · In a cash credit, Sankari gives stock and debtors as security by hypothecation, and may draw up to a limit. She draws, pays back, and draws again. Interest is charged only on what she uses, day by day.
 
 > 1 C: "CASH CREDIT: against STOCK and DEBTORS · drawing power · REVOLVING · interest on the daily balance"
 
@@ -380,7 +380,7 @@ N088 · A sugar mill presses for five months, and sells for twelve. Its money go
 
 > 1 C: "SUGAR: 5 months of work, 12 months of sales"
 
-N089 · So you write down for each month what comes in and what goes out. The cash budget. And you look for the month with the deepest hole.
+N089 · So you write down for each month what comes in and what goes out, the cash budget, and look for the month with the deepest hole, the peak cash deficit.
 
 > 1 C: "CASH BUDGET METHOD: limit = the PEAK DEFICIT"
 

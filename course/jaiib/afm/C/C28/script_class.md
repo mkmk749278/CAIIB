@@ -18,7 +18,7 @@ N002 · Arul says, that is possible. You pay the tea seller ten rupees today. Fo
 
 > 1 C: "pay 10 today → the RIGHT to buy at 80"
 
-N003 · This is an option. It is the largest part of today's class. Before it we take two contracts for interest, which banks use every day.
+N003 · That mango deal is an option, and it is the largest part of today's class, but before we come back to Isakki, let us first look at two interest-rate contracts that banks use every day.
 
 > 1 C: "1. FRA: one interest rate · 2. SWAP: many · 3. OPTION: the right to say no"
 
@@ -60,7 +60,7 @@ N012 · But this is paid at the start of the three months, not at the end. So br
 
 > 1 C: "paid at the START → discount it"
 
-N013 · Divide by one, plus nine per cent for a quarter of a year. That is one point zero two two five.
+N013 · So we discount the twenty-five thousand at the nine per cent market rate for a quarter of a year, dividing by one plus nine per cent for three months, which is one point zero two two five.
 
 > 1 C: "25,000 ÷ 1.0225 = Rs 24,449.88"
 
@@ -118,7 +118,7 @@ N026 · Swaps are allowed in India, and the Reserve Bank regulates them. It sets
 
 > 1 C: "allowed in INDIA, regulated by RBI · no cap on NOTIONAL PRINCIPAL"
 
-N027 · Small users may only hedge with them. Larger companies may do more, if they have a net worth of five hundred crore, or a turnover of a thousand.
+N027 · Small users may use swaps only to hedge their risk. Larger companies may go beyond simple hedging if they have a net worth of five hundred crore or a turnover of one thousand crore.
 
 > 1 C: "RETAIL users: only HEDGING · others: net worth Rs 500 CRORE or turnover Rs 1,000 CRORE"
 
@@ -272,7 +272,7 @@ N063 · And now carefully, a short put. You sold somebody the right to sell to y
 
 > 1 C: "SHORT PUT: OBLIGATION to BUY"
 
-N064 · And a short call? Then you must deliver.
+N064 · And a short call? You sold someone the right to buy, so you must sell and deliver if they ask.
 
 > 1 C: "SHORT CALL: OBLIGATION to SELL"
 
@@ -380,7 +380,7 @@ N089 · There is one more name that you should have heard, the butterfly. It is 
 
 > 1 C: "BUTTERFLY SPREAD: 4 options, 3 STRIKES"
 
-N090 · You buy one below, sell two in the middle, and buy one above. The most comes out if the price stays in the middle.
+N090 · You buy one option at a lower strike, sell two at the middle strike, and buy one at a higher strike, and you earn the highest profit if the price stays in the middle.
 
 > 1 C: "BUY 1 low · SELL 2 middle · BUY 1 high → best if PRICE = MIDDLE strike"
 

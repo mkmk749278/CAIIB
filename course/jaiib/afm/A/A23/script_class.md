@@ -218,7 +218,7 @@ N049 · This signature is an endorsement. The person who signs is the endorser, 
 
 > 1 C: "ENDORSEMENT · ENDORSER → ENDORSEE"
 
-N050 · Usually it is signed on the back, though the front is allowed too, or an attached slip if there is no more space.
+N050 · Usually it is signed on the back, though the front is allowed too, or an attached slip called an allonge if there is no more space.
 
 > 1 C: "back, face, or an attached slip (ALLONGE)"
 
@@ -230,7 +230,7 @@ N052 · If she writes, pay to the salt merchant, and signs, it is an endorsement
 
 > 1 C: "name + "pay to …" → IN FULL"
 
-N053 · What does a signature on the back of a cheque show, when it is given to another person?
+N053 · What is a signature on the back of a cheque called when it is passed to another person?
 
 > 1 C: "Signature on the BACK, given to another: what is it?" · H: 8 s
 
@@ -352,7 +352,7 @@ N081 · It is an order, and it comes from Annapurani.
 
 > 1 C: "an ORDER by the DRAWER"
 
-N082 · On the due day David does not pay. What do you say of the bill?
+N082 · On the due date David does not pay. What has happened to the bill?
 
 > 1 C: "David does not pay on the due date: the bill is?" · H: 7 s
 
@@ -420,7 +420,7 @@ N097 · His acceptance.
 
 > 1 C: "ACCEPTANCE"
 
-N098 · And which official writes down the formal note that a bill was not paid?
+N098 · And which official records the formal note that a bill was not paid?
 
 > 1 C: "Who records a dishonour?" · H: 6 s
 

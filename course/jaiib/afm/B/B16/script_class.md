@@ -78,7 +78,7 @@ N016 · Fourteen.
 
 ## Top to bottom
 
-N017 · Form B has four floors. Income, expenditure, profit, and at last, what do we do with it? Appropriations.
+N017 · A bank's profit and loss account is called Form B, and it has four parts: income, expenditure, profit, and finally appropriations, which means how that profit is shared or kept aside.
 
 > 1 C: "FORM B: I. INCOME II. EXPENDITURE III. PROFIT / LOSS IV. APPROPRIATIONS"
 
@@ -290,7 +290,7 @@ N067 · One more special item, schedule eight again. Since April twenty twenty-f
 
 > 1 C: "INVESTMENTS since 1 April 2024: three categories"
 
-N068 · Held to maturity. It waits until the end, so the price of today does not matter. It stays at amortised cost.
+N068 · First is held to maturity: the bank plans to keep it until it ends, so today's market price does not matter, and it stays at amortised cost, its purchase cost adjusted steadily over time.
 
 > 1 C: "HELD TO MATURITY (HTM): AMORTISED COST, not marked to market"
 

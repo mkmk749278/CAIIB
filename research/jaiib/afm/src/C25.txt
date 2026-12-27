@@ -53,7 +53,7 @@ For the day on which the pump breaks. The precautionary motive. || PRECAUTIONARY
 And for the day on which limes are suddenly half the price. The speculative motive. || SPECULATIVE: for a bargain
 How much should it be? There are two models. If the cash goes out evenly, like water from a tap, Baumol's model fits. It treats cash like stock. || BAUMOL: steady, certain flows · cash like INVENTORY
 If it jumps up and down, you take Miller and Orr. They set an upper limit, a lower limit, and a point to return to. || MILLER-ORR: uncertain flows · UPPER limit, LOWER limit, RETURN point
-What is too much can be parked for a few weeks, in Treasury Bills for example. First comes safety, then the way out, and only then the interest. || MARKETABLE SECURITIES: SAFETY → LIQUIDITY → YIELD
+Surplus cash can be parked for a few weeks, in Treasury Bills for example. First comes safety, then liquidity, how fast you can get it back, and only then the return. || MARKETABLE SECURITIES: SAFETY → LIQUIDITY → YIELD
 Banks also park money with each other, without security. For one night it is call money. From two to fourteen days, notice money. || CALL MONEY: OVERNIGHT · NOTICE MONEY: 2 to 14 DAYS
 And from fifteen days up to one year it is term money. || TERM MONEY: more than 14 days, up to 1 YEAR
 A bank lends another one money for ten days, without security. Which market is that? || 10 DAYS, unsecured: = ? || 7
@@ -73,8 +73,8 @@ In this sum, two traps wait. Divide by ninety-eight, not by a hundred. And count
 Trade credit, accruals, deposits from other companies, certificate of deposit. Which one is not a source of working capital for a company? || NOT for a company: TRADE CREDIT, ACCRUALS, INTER-CORPORATE DEPOSITS, CERTIFICATE OF DEPOSIT? || 10
 The certificate of deposit. Banks issue it, not companies. || CERTIFICATE OF DEPOSIT = issued by BANKS
 ## The bank steps in
-Now let us go to the bank. Its help comes in two forms. With money, cash credit, overdraft, bill discounting. And without money, letters of credit and guarantees. || FUND BASED: cash credit, overdraft, bills · NON-FUND BASED: LC, guarantee
-In a cash credit, Sankari pledges stock and debtors by hypothecation, and may draw up to a limit. She draws, and pays back, and draws again. Interest is only for what she uses, day by day. || CASH CREDIT: against STOCK and DEBTORS · drawing power · REVOLVING · interest on the daily balance
+Now let us go to the bank. Its help comes in two forms: fund-based facilities, cash credit, overdraft, bill discounting, and non-fund-based facilities, letters of credit and guarantees. || FUND BASED: cash credit, overdraft, bills · NON-FUND BASED: LC, guarantee
+In a cash credit, Sankari gives stock and debtors as security by hypothecation, and may draw up to a limit. She draws, pays back, and draws again. Interest is charged only on what she uses, day by day. || CASH CREDIT: against STOCK and DEBTORS · drawing power · REVOLVING · interest on the daily balance
 An overdraft is a similar thing in a current account, often against a fixed deposit. || OVERDRAFT: in a CURRENT ACCOUNT, often against a deposit
 Such limits are given for one year, and then looked at again. But on paper the bank may ask for the money at any time. || sanctioned for 1 YEAR · repayable ON DEMAND
 For how long is a cash credit limit normally sanctioned? || CASH CREDIT: for how long? || 7
@@ -104,7 +104,7 @@ And how much is the whole need? || the whole NEED? || 9
 Twelve and a half lakh. || 25% = Rs 12.5 LAKH
 ## How much, by the calendar
 A sugar mill presses for five months, and sells for twelve. Its money goes up and down like the river. No yearly sum helps here. || SUGAR: 5 months of work, 12 months of sales
-So you write down for each month what comes in and what goes out. The cash budget. And you look for the month with the deepest hole. || CASH BUDGET METHOD: limit = the PEAK DEFICIT
+So you write down for each month what comes in and what goes out, the cash budget, and look for the month with the deepest hole, the peak cash deficit. || CASH BUDGET METHOD: limit = the PEAK DEFICIT
 This deepest hole is the limit. Not the hole at the end of the year. || PEAK, not year-end
 The method suits seasonal trades, sugar and tea, builders, and software firms. All whose money does not flow evenly. || SEASONAL: sugar, tea · CONSTRUCTION · SOFTWARE, services
 Depreciation has no place in it, because it is no cash. || no DEPRECIATION

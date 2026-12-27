@@ -1,6 +1,6 @@
 # A16 · "The list that must agree" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 16 of 16 past questions · last two fresh listeners 8 / 8.5 / 9 / 9 and 8 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A5.1 to A5.4 (trial balance: meaning, purpose, methods, stages, sides, why it disagrees).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · rules as on 31 December 2026". General accounting practice. Calculator: basic, 12 digits.
 - Story: Porunai Bank at night, Tenkasi: Ponnusamy, Thenmozhi, Zakira, Isakki; the books of the staff store. Case: Shanmuganadhi Bank, Sankarankovil: Kanagavalli, Prabhu.

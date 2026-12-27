@@ -86,7 +86,7 @@ N018 · And what was built since then, and nobody has measured yet? That is the 
 
 > 1 C: "WORK UNCERTIFIED: at COST"
 
-N019 · Does the customer now pay all that was certified? No. He keeps a part back, usually ten to twenty per cent.
+N019 · Does the customer now pay all that was certified? No, he holds back a part of it, usually ten to twenty per cent, as security.
 
 > 1 C: "RETENTION MONEY: usually 10 to 20% kept back"
 
@@ -156,7 +156,7 @@ N035 · The escalation clause.
 
 > 1 C: "ESCALATION CLAUSE"
 
-N036 · Which costing knows both progress payments and this clause?
+N036 · Which costing method uses both progress payments and an escalation clause?
 
 > 1 C: "PROGRESS PAYMENTS + ESCALATION CLAUSE: ?" · H: 7 s
 
@@ -174,7 +174,7 @@ N039 · On the right, the credit side, goes what still has a value. Material tha
 
 > 1 C: "CREDIT: MATERIAL left · PLANT, value today · WORK CERTIFIED + UNCERTIFIED"
 
-N040 · And the cash that the customer has paid? Here nearly everybody makes the mistake. It is not in this account at all. It belongs to the customer's own account.
+N040 · And what about the cash the customer has paid? Nearly everyone gets this wrong: because the contract account tracks only costs and work value, cash received never goes here, it goes to the customer's own account.
 
 > 1 C: "CASH RECEIVED: NOT here → CUSTOMER'S ACCOUNT"
 
@@ -272,7 +272,7 @@ N063 · And if there is a loss? Then nothing is divided. The whole loss is writt
 
 > 1 C: "LOSS: ALL of it, at once"
 
-N064 · The standard for this is number seven, construction contracts. It works with the percentage of completion.
+N064 · Accounting Standard seven deals with construction contracts, and it works on the percentage of completion method.
 
 > 1 C: "AS 7: PERCENTAGE OF COMPLETION"
 
@@ -326,7 +326,7 @@ N076 · No. It belongs to the customer's account.
 
 > 1 C: "NO: CUSTOMER'S ACCOUNT"
 
-N077 · How many per cent of the certified work has the customer kept back?
+N077 · What percentage of the certified work has the customer held back?
 
 > 1 C: "CERTIFIED 40, PAID 32: RETENTION?" · H: 9 s
 

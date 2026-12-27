@@ -62,10 +62,10 @@ Inland. It is drawn in India, on a person who lives in India. || INLAND
 ## Passing it on
 Sankari owes the salt merchant some money. Can she pay him with this bill? Yes. She signs on the back and gives it to him. || pay your own creditor with the bill?
 This signature is an endorsement. The person who signs is the endorser, the one who receives it the endorsee. || ENDORSEMENT · ENDORSER → ENDORSEE
-Usually it is signed on the back, though the front is allowed too, or an attached slip if there is no more space. || back, face, or an attached slip (ALLONGE)
+Usually it is signed on the back, though the front is allowed too, or an attached slip called an allonge if there is no more space. || back, face, or an attached slip (ALLONGE)
 If she writes only her name, everybody who holds the paper can ask for the money. That is an endorsement in blank. || only the NAME → IN BLANK → payable to BEARER
 If she writes, pay to the salt merchant, and signs, it is an endorsement in full. || name + "pay to …" → IN FULL
-What does a signature on the back of a cheque show, when it is given to another person? || Signature on the BACK, given to another: what is it? || 8
+What is a signature on the back of a cheque called when it is passed to another person? || Signature on the BACK, given to another: what is it? || 8
 An endorsement. || ENDORSEMENT
 Endorsement is written on the back, and there is also a marking on the face of a cheque called crossing: two parallel lines mean the money goes only through a bank, which is a general crossing. || TWO LINES → GENERAL CROSSING → pay only through a bank
 If you write the name of a specific bank across the face, it is a special crossing, and then the two parallel lines are not even needed. || NAME of a BANK → SPECIAL CROSSING (lines not necessary)
@@ -97,7 +97,7 @@ David has not signed yet. Can the bank ask him for the money? || David has NOT a
 No. Without acceptance he is not bound by the bill. || NO
 Karim says, it is an unconditional promise by David. What is wrong in this sentence? || "An unconditional PROMISE by David": what is wrong? || 10
 It is an order, and it comes from Annapurani. || an ORDER by the DRAWER
-On the due day David does not pay. What do you say of the bill? || David does not pay on the due date: the bill is? || 7
+On the due date David does not pay. What has happened to the bill? || David does not pay on the due date: the bill is? || 7
 It is dishonoured, by non-payment. || DISHONOURED by NON-PAYMENT
 ## Five questions, the way the paper asks them
 Mr Selvaraj looks at his watch, so quickly now. First. How many parties are in a promissory note, and how many in a bill? || 1. PARTIES: note? bill? || 7
@@ -115,7 +115,7 @@ Let him sign, and meanwhile you repeat. A note, a bill, a cheque. Who writes eac
 The debtor writes the note, the creditor the bill, and the account holder the cheque. || NOTE: debtor · BILL: creditor · CHEQUE: customer of the bank
 What makes the drawee liable? || What makes the DRAWEE liable? || 6
 His acceptance. || ACCEPTANCE
-And which official writes down the formal note that a bill was not paid? || Who records a dishonour? || 6
+And which official records the formal note that a bill was not paid? || Who records a dishonour? || 6
 A notary public. || NOTARY PUBLIC
 Mr Selvaraj has signed. Accepted, it says across the bill, and below it stands today's date. Marimuthu counts on his fingers. || ACCEPTED: Selvaraj
 Three months, he says, so I go to him on that very day. Not quite, says Zakira. If you go on that day, he may send you home, and he would be right. || Three months later, and still too early?

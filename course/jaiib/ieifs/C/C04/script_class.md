@@ -1,6 +1,6 @@
 # C04 · "Fourteen names on a Saturday" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 30 of 30 past questions · last two fresh listeners 9 / 9 / 9.5 / 9 and 9 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C2.2 (evolution of banking: early banks, State Bank, nationalisation, mergers).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · rules as on 31 December 2026".
 - Story: Mr Dubey's (retired banker) verandah in Itarsi: Mythili, Deshraj, Anusuya. Case: Tungabhadra Commercial Bank, Hospet: Lalitha, Basavaraj.

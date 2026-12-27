@@ -32,7 +32,7 @@ N005 · SEBI is the Securities and Exchange Board of India. The government set i
 
 > 1 C: "SEBI = SECURITIES AND EXCHANGE BOARD OF INDIA · April 1988: without a law"
 
-N006 · It got its power by the SEBI Act, from the thirtieth of January, nineteen ninety-two. It sits in Mumbai.
+N006 · It got its power through the SEBI Act on the thirtieth of January, nineteen ninety-two, and its headquarters is in Mumbai.
 
 > 1 C: "SEBI ACT, 1992: in force 30 JANUARY 1992 · MUMBAI"
 
@@ -106,7 +106,7 @@ N023 · Must SEBI wait until the damage is done? No. After an inquiry it can say
 
 > 1 C: "CEASE AND DESIST ORDER, section 11D: after an INQUIRY"
 
-N024 · It may give this order to anybody, not only to a registered broker. It also holds when somebody is only about to break the rule.
+N024 · It may give this order to anybody, not only to a registered broker. It also applies when someone is only about to break the rule.
 
 > 1 C: "ANY PERSON, not only registered brokers · also if a breach is LIKELY · preventive"
 
@@ -160,7 +160,7 @@ N036 · It was the Malhotra committee that wanted it, in ninety-three. The act i
 
 > 1 C: "MALHOTRA COMMITTEE, 1993 → IRDA ACT, 1999 → 19 April 2000"
 
-N037 · The government chooses all ten. One chairperson, up to five who work full time, and up to four who come only for meetings.
+N037 · The government chooses all ten. One chairperson, up to five full-time members, and up to four part-time members who come only for meetings.
 
 > 1 C: "1 CHAIRPERSON + up to 5 WHOLE-TIME + up to 4 PART-TIME = 10"
 
@@ -250,7 +250,7 @@ N058 · Somebody must write down that it is hers. That is the central recordkeep
 
 > 1 C: "CENTRAL RECORDKEEPING AGENCY (CRA): keeps the records"
 
-N059 · Then the pension fund invests the money, while the trustee bank handles the cash flows.
+N059 · Then the pension fund invests the money, while a trustee bank moves the cash safely between all these bodies.
 
 > 1 C: "PENSION FUND: invests · TRUSTEE BANK: moves the money"
 
@@ -346,7 +346,7 @@ N081 · Twenty-five. Three times seven is only twenty-one.
 
 > 1 C: "25 > 21"
 
-N082 · Fourth. Who on the board of SEBI comes from the Reserve Bank, one person or two?
+N082 · Fourth. How many people on the board of SEBI come from the Reserve Bank, one or two?
 
 > 1 C: "4. SEBI board: from RBI, 1 or 2?" · H: 6 s
 
@@ -354,7 +354,7 @@ N083 · One. The two come from the government.
 
 > 1 C: "1 from RBI · 2 from the GOVERNMENT"
 
-N084 · Fifth. From which year did the PFRDA Act come into force?
+N084 · Fifth. In which year did the PFRDA Act come into force?
 
 > 1 C: "5. PFRDA Act in force since?" · H: 7 s
 

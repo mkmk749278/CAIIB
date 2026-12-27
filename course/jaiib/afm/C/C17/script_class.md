@@ -154,11 +154,11 @@ N034 · And whoever breaks the law pays up to three times the amount. If nobody 
 
 > 1 C: "PENALTY: up to 3 TIMES the amount · not measurable: up to Rs 2 LAKH"
 
-N035 · If the person goes on with it, five thousand rupees more for each day.
+N035 · If the violation continues, the penalty can be five thousand rupees more for each day.
 
 > 1 C: "continuing: up to Rs 5,000 a DAY"
 
-N036 · The banks that deal in foreign money have also formed a club of their own, since nineteen fifty-eight. It is called FEDAI, and it makes the common rules of the trade. It is not a regulator like the Reserve Bank.
+N036 · The banks that deal in foreign exchange have also had their own association since nineteen fifty-eight, FEDAI, the Foreign Exchange Dealers' Association of India, which makes the common rules for the market. It is not a regulator like the Reserve Bank.
 
 > 1 C: "FEDAI, 1958 = FOREIGN EXCHANGE DEALERS' ASSOCIATION OF INDIA · self-regulatory"
 

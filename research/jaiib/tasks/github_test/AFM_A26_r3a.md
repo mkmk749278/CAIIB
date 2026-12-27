@@ -74,7 +74,7 @@ Is finding fraud also the main purpose of the statutory audit, that yearly check
 
 No. Its purpose is an opinion on the accounts.
 
-Computers need a check too. Who may enter the system, are the data right, does the bank go on when the power fails? That is the information systems audit, or IS audit.
+Computers need a check too. Who may enter the system, are the data right, does the bank keep running when the power fails? That is the information systems audit, or IS audit.
 
 It is planned by risk as well, like the internal audit that we come to in a moment.
 
@@ -104,7 +104,7 @@ Only one of the three is in the auditor's own hands. Which one? (pause 8 seconds
 
 Detection risk. If he looks at more, he misses less.
 
-Now to the lady from head office. She has nine hundred branches and forty people. In former times her people went to every branch and looked at every voucher.
+Now to the lady from head office. She has nine hundred branches and forty people. Earlier, her team went to every branch and checked every voucher.
 
 But where should you look first, at a quiet branch in a village, or where they deal in dollars and three officers have just left?
 
@@ -128,7 +128,7 @@ What are the two sides of the nine boxes? (pause 9 seconds)
 
 The risk in the business, and the risk in the controls.
 
-The lady gets no bonus when our branch gives more loans. Why not, asks Thenmozhi. Because then she would like our loans too much.
+The lady gets no bonus when our branch gives more loans. Why not, asks Thenmozhi. Because then she would have a bias toward our loans.
 
 Her department does no daily work that it later has to check. It even checks the risk management department.
 

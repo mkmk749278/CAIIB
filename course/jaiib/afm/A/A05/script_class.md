@@ -32,7 +32,7 @@ N005 · A-S ten is property, plant and equipment, so land, buildings, machines. 
 
 > 1 C: "AS 10: PROPERTY, PLANT AND EQUIPMENT (old: fixed assets)"
 
-N006 · When is a thing an asset and not simply a cost of the year? If it helps Sankari's business for several years, and if we can measure what it cost.
+N006 · When is an item an asset and not simply an expense of the year? When it helps Sankari's business for more than one year, and we can measure what it cost.
 
 > 1 C: "ASSET if: FUTURE BENEFIT is probable + COST can be measured"
 
@@ -56,7 +56,7 @@ N011 · A discount from the seller is taken off. And a tax that she gets back, s
 
 > 1 C: "minus TRADE DISCOUNT · REFUNDABLE tax does not count"
 
-N012 · Suppose she pays over two years, and pays twenty thousand more for that. This is not the price of the machine. It is interest.
+N012 · Suppose she spreads payment over two years and pays twenty thousand extra for the delay. That extra amount is not the price of the machine, it is interest.
 
 > 1 C: "PAID LATER: the extra = INTEREST, not cost"
 
@@ -160,7 +160,7 @@ N036 · And separately, when a big parent company buys control of another compan
 
 > 1 C: "AS 21: price paid − share of equity = GOODWILL in the CONSOLIDATED balance sheet"
 
-N037 · Now a favourite question, research and development. Sankari tries out ten recipes. That is research. Nobody knows whether anything will come of it, so it is a cost.
+N037 · Now a favourite question, research and development. Sankari tries out ten recipes. That is research. Nobody knows whether anything will come of it, so it is charged as an expense.
 
 > 1 C: "RESEARCH: always a COST"
 
@@ -248,7 +248,7 @@ N057 · Other names for a government grant are subsidy, cash incentive, and duty
 
 > 1 C: "also: SUBSIDY · CASH INCENTIVE · DUTY DRAWBACK · NOT: royalty"
 
-N058 · She may write it only when she is sure of two things. She will fulfil the conditions, and the money will come.
+N058 · She may recognise it in her books only when she is sure of two things: she will fulfil the conditions, and the money will come.
 
 > 1 C: "Record when: CONDITIONS will be met + money will be RECEIVED"
 

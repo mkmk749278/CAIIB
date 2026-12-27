@@ -70,7 +70,7 @@ N014 · Four.
 
 ## What does it cost?
 
-N015 · The cook wants to be paid. Every day a small piece is taken from the pot. This is the expense ratio.
+N015 · The fund manager has to be paid too. Every day a small fee is taken from the fund. This is the expense ratio.
 
 > 1 C: "EXPENSE RATIO: yearly cost in % of the pot"
 
@@ -116,7 +116,7 @@ N025 · The scheme, that is the other investors.
 
 ## The needle
 
-N026 · Now the dial. It has six fields. It begins with low, and then low to moderate.
+N026 · Now look at the dial. It has six levels. It begins with low, and then low to moderate.
 
 > 1 C: "1. LOW · 2. LOW TO MODERATE"
 

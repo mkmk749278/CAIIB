@@ -1,6 +1,6 @@
 # A19 · "Fifty thousand, three years later" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 20 of 20 past questions · last two fresh listeners 8 / 8.5 / 9.5 / 9 and 8 / 8 / 9 / 8 (clarity, flow, exam, keep watching)
 - Syllabus: A6.1 to A6.5 (depreciation: meaning, causes, need, factors, entries).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · rules as on 31 December 2026". AS 10; Companies Act, 2013, section 123 and Schedule II. Calculator: basic, 12 digits.
 - Story: Porunai Bank and the staff store, Tenkasi: Isakki, Ponnusamy, Thenmozhi, Zakira. Case: Aliyar Bank, Pollachi: Sumathi, Basheer.

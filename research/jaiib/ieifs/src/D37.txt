@@ -16,7 +16,7 @@ First the core. Deposits and loans must stay in the bank itself. It may never gi
 Section five b of the Banking Regulation Act describes the core. And section six is the list of what a bank may do besides. || SECTION 5(b): core · SECTION 6(1): other permitted business
 Now the first bag. This the bank may do under its own roof. Leasing, hire purchase, factoring. || BANK ITSELF MAY: LEASING · HIRE PURCHASE · FACTORING
 It may be a primary dealer. It may underwrite an issue. And it may sell what others make, funds and policies, for a fee. || PRIMARY DEALER · UNDERWRITING · SELLING funds and insurance for a FEE
-The second bag it may only open through another company of its group. That is where its own customers' money would hang on the market. || ONLY THROUGH A GROUP COMPANY
+The second bag can only be opened through a group company, because that is where customers' money is exposed to market risk. || ONLY THROUGH A GROUP COMPANY
 Its own mutual fund. Its own insurance company. Managing a pension fund. || own MUTUAL FUND · own INSURANCE company · PENSION FUND management
 Portfolio management, which means managing the shares of wealthy customers, giving investment advice, and buying shares for customers as a broker. || PORTFOLIO MANAGEMENT · INVESTMENT ADVICE · BROKING
 Do you hear the difference? Selling another company's fund, yes, at our counter. Making our own fund, only outside. || SELLING a fund: at the counter ↔ MAKING a fund: group company
@@ -48,7 +48,7 @@ Next, let us look at the rules for the group and who is eligible. One business, 
 And something that is not in the rules at all needs the approval of the Reserve Bank first. || NEW kind of business: RBI's PRIOR APPROVAL
 For the bigger steps the bank must be healthy. Profit in the last three years, and net non-performing assets, that is, net bad loans, of not more than three per cent. || HEALTHY: PROFIT in 3 years · NET NPA at most 3%
 And it needs financial strength. For an insurance company that carries risk, the bank needs one thousand crore of net worth. || INSURANCE WITH RISK: net worth Rs 1,000 CRORE
-For selling insurance through a subsidiary without risk, five hundred crore of net worth. For managing pensions, five hundred crore of net worth must remain. || WITHOUT risk: Rs 500 crore · PENSION FUND: Rs 500 crore left after investing
+For selling insurance through a subsidiary without risk, five hundred crore of net worth. For managing pension funds, the bank also needs five hundred crore of net worth. || WITHOUT risk: Rs 500 crore · PENSION FUND: Rs 500 crore left after investing
 For trading in currency futures on an exchange, five hundred as well. || CURRENCY FUTURES member: Rs 500 crore
 Whoever sells for others, sells only for a fee. No promise and no risk. || AGENCY: only FEE, NO risk
 And there is one service I must explain, because it is asked. Two strangers do business. The buyer is afraid to pay, and the seller is afraid to deliver. || Two strangers: who goes first?
@@ -58,7 +58,7 @@ One thousand crore. || Rs 1,000 CRORE
 In which account does the bank hold money until a condition is met? || Money held until a condition is met: which account? || 7
 In an escrow account. || ESCROW
 ## What must be shown?
-The bank earns well by selling. Is this honest business or pressure? To see it, everybody must be able to read it. || Fee income must be VISIBLE
+The bank earns well from selling these products. To make sure it is honest business and not pressure, those earnings must be clearly disclosed. || Fee income must be VISIBLE
 So the fees from insurance are written down in the notes to accounts. || BANCASSURANCE fees → NOTES TO ACCOUNTS
 And in the profit and loss account they are part of other income, schedule fourteen. || Commission and fees → OTHER INCOME, SCHEDULE 14
 And our staff takes nothing from an insurer, neither cash nor gifts. || STAFF: nothing from the insurer
@@ -68,7 +68,7 @@ And in which schedule of the profit and loss account are they? || Commission: wh
 Fourteen, other income. || SCHEDULE 14
 ## Junagadh, Bhavnath Commercial Bank
 Now let us test the two bags with a board paper. In Junagadh, the board of Bhavnath Commercial Bank has four ideas, and Hetal and Salim must answer. || Bhavnath Commercial Bank, Junagadh · capital and reserves Rs 6,000 crore
-They want to manage the shares of rich customers in a department of the bank. Allowed? || Portfolio management in a department: allowed? || 8
+They want to do portfolio management for wealthy customers inside a department of the bank. Allowed? || Portfolio management in a department: allowed? || 8
 No, only through a group company. || NO: GROUP COMPANY
 They want to put seven hundred crore into one finance company. The bank has six thousand. Allowed? || Rs 700 crore of Rs 6,000 crore: allowed? || 10
 No, at most six hundred. || NO: 10% = Rs 600 CRORE
@@ -90,7 +90,7 @@ Three per cent. || 3%
 ## From memory
 Switch off the torch, we are there. Which three things may the bank do under its own roof, and which three not? || M: PARA = beside → BANK ITSELF: leasing, hire purchase, factoring, primary dealer, underwriting, selling for a fee → GROUP COMPANY: mutual fund, insurance, pension fund, portfolio, advice, broking → 10% one, 20% all · 20% share: RBI → 3 years' profit, 3% NPA, Rs 1,000 crore → NOTES, SCHEDULE 14 || 14
 Itself, leasing, hire purchase and factoring. Through a company, mutual funds, insurance and pension funds. || ITSELF ↔ GROUP COMPANY
-And which two limits for its own money? || One company? all together? || 7
+And what are the two limits on the bank's own capital? || One company? all together? || 7
 Ten per cent into one, twenty into all. || 10% · 20%
 Look up there, at the top of the hill. That glass office belongs to four thousand people, and one of them is a peon of our bank. || A glass office with 4,000 owners
 He put in three hundred and eighty rupees. How can a man own a piece of an office tower? Good night, and wipe your shoes at the door. || How can one own a piece of an office tower?

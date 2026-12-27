@@ -22,7 +22,7 @@ N003 · I asked you to find out at home since when we can choose our insurer. Th
 
 > 1 C: "Open → closed (1956, 1972) → open again (2000)"
 
-N004 · So we trace those three turns of the door, open, closed, and open again. Then we look at who may own an insurer, and at two numbers with which one measures how well a country is insured.
+N004 · So we trace those three turns of the door, open, closed, and open again. Then we look at who may own an insurer, and at two numbers used to measure how well a country is insured.
 
 > 1 C: "1. History 2. Who may own it 3. How large 4. Penetration and density"
 
@@ -36,7 +36,7 @@ N006 · In eighteen fifty came the first one for ships, fire and goods. Triton, 
 
 > 1 C: "1850: TRITON INSURANCE COMPANY, Calcutta = first GENERAL insurer"
 
-N007 · In nineteen twelve there was a law only for life insurance. In thirty-eight came the great one for both, the Insurance Act. It still holds.
+N007 · In nineteen twelve there was a law only for life insurance. In nineteen thirty-eight came the main law for both, the Insurance Act, and it still holds.
 
 > 1 C: "1912: law for LIFE only · 1938: INSURANCE ACT, life + general"
 
@@ -122,7 +122,7 @@ N027 · Older question papers have seventy-four as the answer. If a hundred is t
 
 > 1 C: "Old answer: 74%"
 
-N028 · Brokers and corporate agents' firms got this earlier: for these insurance intermediaries, one hundred per cent foreign ownership has been allowed since twenty nineteen under the automatic route, without prior government approval.
+N028 · Middlemen like insurance brokers and corporate agents got this earlier: for these insurance intermediaries, one hundred per cent foreign ownership has been allowed since twenty nineteen under the automatic route, without prior government approval.
 
 > 1 C: "INTERMEDIARIES (brokers, surveyors): 100%, AUTOMATIC ROUTE, since 2019"
 
@@ -168,7 +168,7 @@ N038 · Now let us look at how big India's insurance market is today. Of all the
 
 > 1 C: "LIFE: 91% of the money managed · about 75% of premiums"
 
-N039 · Rafiq says, but everybody insures the motorbike. True, and for long motor insurance was the largest among the others. Now health is larger, about forty-one per cent.
+N039 · Rafiq says, but everybody insures the motorbike. True, and for a long time motor insurance was the largest among the non-life segments. Now health is larger, at about forty-one per cent of that non-life share.
 
 > 1 C: "GENERAL INSURANCE: HEALTH is largest, 41% (ahead of MOTOR)"
 
@@ -238,7 +238,7 @@ N055 · And density, which is usually quoted in US dollars, was ninety-seven dol
 
 > 1 C: "DENSITY: 97 US DOLLARS a person"
 
-N056 · Now we calculate. All premiums together are ten lakh crore, and the GDP is two hundred and fifty lakh crore.
+N056 · Now we calculate. What the country earns in a year is its GDP; suppose all premiums together are ten lakh crore, and the GDP is two hundred and fifty lakh crore.
 
 > 1 C: "Premium 10 · GDP 250 lakh crore"
 
@@ -304,7 +304,7 @@ N071 · Twenty-four thousand divided by eight lakh, times a hundred. Three per c
 
 > 1 C: "24,000 ÷ 8,00,000 × 100 = 3%"
 
-N072 · In the State live six crore people. What is the density?
+N072 · The State has six crore people, and the same twenty-four thousand crore in premiums. What is the density?
 
 > 1 C: "6 crore people: density?" · H: 15 s
 
@@ -338,7 +338,7 @@ N079 · In nineteen seventy-two.
 
 > 1 C: "1972"
 
-N080 · Third. How much may foreigners own of a broker's firm for insurance?
+N080 · Third. How much may foreigners own in an insurance broker's firm?
 
 > 1 C: "3. FDI in insurance intermediaries?" · H: 6 s
 

@@ -29,7 +29,7 @@ The first and the third. || 1 and 3
 Is finding fraud also the main purpose of the statutory audit, that yearly check of the accounts? || FRAUD detection = main purpose of the STATUTORY audit? || 7
 No. Its purpose is an opinion on the accounts. || NO
 ## Two more for the list
-Computers need a check too. Who may enter the system, are the data right, does the bank go on when the power fails? That is the information systems audit, or IS audit. || INFORMATION SYSTEMS (IS) AUDIT: access · data · continuity
+Computers need a check too. Who may enter the system, are the data right, does the bank keep running when the power fails? That is the information systems audit, or IS audit. || INFORMATION SYSTEMS (IS) AUDIT: access · data · continuity
 It is planned by risk as well, like the internal audit that we come to in a moment. || risk based too
 For internal audit in a computerised setting, the Institute of Chartered Accountants has a specific standard. Older exam papers call it standard fourteen. || ICAI: Standard on Internal Audit, SIA 14 = Internal Audit in an INFORMATION TECHNOLOGY environment
 Today it has been replaced by standard number five hundred and twenty, still on internal audit in a computerised setting. || replaced by SIA 520
@@ -46,7 +46,7 @@ Multiply the three, and you have the audit risk. || AUDIT RISK = INHERENT × CON
 Only one of the three is in the auditor's own hands. Which one? || Which one can the AUDITOR change? || 8
 Detection risk. If he looks at more, he misses less. || DETECTION RISK
 ## Which branch first?
-Now to the lady from head office. She has nine hundred branches and forty people. In former times her people went to every branch and looked at every voucher. || earlier: every branch, every VOUCHER
+Now to the lady from head office. She has nine hundred branches and forty people. Earlier, her team went to every branch and checked every voucher. || earlier: every branch, every VOUCHER
 But where should you look first, at a quiet branch in a village, or where they deal in dollars and three officers have just left? || look first where the RISK is
 This is risk based internal audit. The more that can go wrong in a branch, the sooner and the deeper head office checks it. || RISK BASED INTERNAL AUDIT (RBIA)
 She asks two questions about each branch. How risky is the business? And how weak are the controls? Each answer is low, medium or high. || 1. INHERENT BUSINESS RISK: low · medium · high | 2. CONTROL RISK: low · medium · high
@@ -59,7 +59,7 @@ The Board of the bank decides on the policy. It may leave the yearly plan to its
 What are the two sides of the nine boxes? || RBIA matrix: its two sides? || 9
 The risk in the business, and the risk in the controls. || INHERENT BUSINESS RISK · CONTROL RISK
 ## Free from everybody
-The lady gets no bonus when our branch gives more loans. Why not, asks Thenmozhi. Because then she would like our loans too much. || pay NOT linked to the business she audits
+The lady gets no bonus when our branch gives more loans. Why not, asks Thenmozhi. Because then she would have a bias toward our loans. || pay NOT linked to the business she audits
 Her department does no daily work that it later has to check. It even checks the risk management department. || independent · no operating work · audits even RISK MANAGEMENT
 First the branch itself takes care. Second is the risk management department. And third is internal audit. Together they are called the three lines of defence. || 1st the business · 2nd RISK MANAGEMENT · 3rd INTERNAL AUDIT
 May the bank give this whole work to a firm outside? No. It may hire a specialist for something that it cannot do itself. But the report stays with its own people. || INTERNAL AUDIT cannot be OUTSOURCED · experts on contract allowed · report belongs to the bank's staff

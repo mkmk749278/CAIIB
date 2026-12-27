@@ -28,7 +28,7 @@ N004 · Isakki, are you a bank, if your neighbours leave their savings with you?
 
 > 1 C: "taking money from neighbours: BANKING?"
 
-N005 · Then he is not. Banking means, you take deposits from the public, in order to lend them or to invest them.
+N005 · Then he is not. Banking means accepting deposits from the public for the purpose of lending or investment.
 
 > 1 C: "BANKING (section 5): accepting DEPOSITS from the PUBLIC for LENDING or INVESTMENT"
 
@@ -140,7 +140,7 @@ N031 · So read the question. If it says, under section seventeen, take twenty. 
 
 > 1 C: ""under section 17" → 20% · a sum today → 25%"
 
-N032 · Net profit eighty crore. How much goes into the statutory reserve?
+N032 · A commercial bank today has a net profit of eighty crore. How much goes into the statutory reserve?
 
 > 1 C: "NET PROFIT 80 crore: STATUTORY RESERVE today?" · H: 9 s
 
@@ -156,11 +156,11 @@ N035 · No. The reserve comes out of profit.
 
 > 1 C: "NO: only from NET PROFIT"
 
-N036 · Two more numbers from this act, and then we go to the slips. Each month a bank tells the Reserve Bank about its liquid assets and its deposits. Within twenty days after the month.
+N036 · Two more rules from this act, and then we go to the slips. Each month a bank submits a return of its liquid assets and deposits to the Reserve Bank within twenty days after the month ends.
 
 > 1 C: "SECTION 24(3): monthly return of LIQUID ASSETS, within 20 DAYS"
 
-N037 · And if two banks want to merge by themselves, section forty-four A. The shareholders of each bank must agree, a majority of heads, and these heads must hold two thirds of the value. Then the Reserve Bank gives its sanction.
+N037 · And if two banks want a voluntary merger, that is section forty-four A. The shareholders of each bank must approve it by a majority in number representing two-thirds in value, and then the Reserve Bank gives its sanction.
 
 > 1 C: "SECTION 44A: majority in NUMBER + 2/3 in VALUE of each bank's shareholders + RBI SANCTION"
 
@@ -378,7 +378,7 @@ N088 · The subsidiary ledger, the day book, the general ledger.
 
 > 1 C: "SUBSIDIARY LEDGER · DAY BOOK · GENERAL LEDGER"
 
-N089 · And what stands behind twenty-nine, thirty and thirty-one?
+N089 · And what do sections twenty-nine, thirty and thirty-one stand for?
 
 > 1 C: "Sections 29 · 30 · 31?" · H: 9 s
 

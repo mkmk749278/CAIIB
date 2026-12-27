@@ -68,7 +68,7 @@ A profit on the sale of an old jeep? (pause 6 seconds)
 
 Fourteen.
 
-Form B has four floors. Income, expenditure, profit, and at last, what do we do with it? Appropriations.
+A bank's profit and loss account is called Form B, and it has four parts: income, expenditure, profit, and finally appropriations, which means how that profit is shared or kept aside.
 
 Let us go down once, in lakh. Interest earned twelve hundred, other income two hundred. That is fourteen hundred.
 
@@ -170,7 +170,7 @@ No. Only when an instalment is missed on its day.
 
 One more special item, schedule eight again. Since April twenty twenty-four a bank sorts its investments into three groups.
 
-Held to maturity. It waits until the end, so the price of today does not matter. It stays at amortised cost.
+First is held to maturity: the bank plans to keep it until it ends, so today's market price does not matter, and it stays at amortised cost, its purchase cost adjusted steadily over time.
 
 The second group is available for sale, and the third is fair value through profit and loss, which includes held for trading, where today's market price directly affects the books.
 

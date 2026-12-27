@@ -13,12 +13,12 @@ Not allowed. It is called a rebate, and it can cost the agent up to ten lakh rup
 Why so hard? Because then people buy the policy with the largest present, and not the right one. || People should choose the right policy, not the largest present
 Today we meet everyone who stands between you and the insurer. Then we ask who insures the insurer. And at the end we find a place for these seven papers where it never rains. || 1. The laws 2. Agents and brokers 3. Reinsurance 4. The e-insurance account
 ## The laws and their teeth
-Three laws govern the entire insurance sector: the Insurance Act of nineteen thirty-eight, the LIC Act of fifty-six, and the IRDA Act of ninety-nine. || INSURANCE ACT, 1938 · LIC ACT, 1956 · IRDA ACT, 1999
-The new law that brought the hundred per cent for foreigners changed all three at once, in December twenty twenty-five. || All three amended by the SABKA BIMA SABKI RAKSHA ACT, 2025
+Three laws govern the entire insurance sector: the Insurance Act of nineteen thirty-eight, the LIC Act of nineteen fifty-six, and the IRDA Act of nineteen ninety-nine. || INSURANCE ACT, 1938 · LIC ACT, 1956 · IRDA ACT, 1999
+The new law that raised the foreign direct investment limit to one hundred per cent amended all three acts at once, in December twenty twenty-five. || All three amended by the SABKA BIMA SABKI RAKSHA ACT, 2025
 It also gave IRDAI much stronger penalty powers. Earlier, an insurer that broke the rules could be fined at most one crore rupees; now it is ten crore. || HIGHEST PENALTY: Rs 10 CRORE (old: Rs 1 crore)
 And there is a new fund to teach and protect those who hold policies. || POLICYHOLDERS' EDUCATION AND PROTECTION FUND
 One old rule remains unchanged: policyholders' money cannot be invested outside India. || Policyholders' money: NOT invested outside India (section 27E, old 27C)
-And every insurer must do a part of its business in villages and with poor people. || A share of business in RURAL and SOCIAL sectors
+And every insurer must do a fixed share of its business in the rural and social sectors, in villages and among weaker sections. || A share of business in RURAL and SOCIAL sectors
 What is the maximum penalty for an insurer now? || Largest penalty now? || 6
 Ten crore. || Rs 10 CRORE
 May an insurer put Rafiq's money into shares in New York? || Policyholders' money into foreign shares? || 6
@@ -69,7 +69,7 @@ It has its own number, a login and a password, and it costs nothing. || Own numb
 You can open it even if you have no policy yet. And old papers can be changed into electronic ones. || Even WITHOUT a policy · old paper policies can be converted
 You may name an authorised representative who can access the account after your death. But this person does not receive the claim money, the money goes to the nominee. || AUTHORISED REPRESENTATIVE: may see the account, does NOT get the money → NOMINEE
 And the repository only stores policies. It does not sell policies, and it does not issue them. || A repository does NOT sell or issue policies
-Five of them got permission at the start. The two share depositories back the first two insurance repositories, followed by Stock Holding, Karvy and CAMS. || 5: NSDL's NDML · CDSL's CENTRAL INSURANCE REPOSITORY · SHCIL PROJECTS · KARVY · CAMS
+Five of them got permission at the start. The two share depositories, NSDL and CDSL, back the first two insurance repositories, followed by Stock Holding, Karvy, and CAMS. || 5: NSDL's NDML · CDSL's CENTRAL INSURANCE REPOSITORY · SHCIL PROJECTS · KARVY · CAMS
 If you buy a policy on an insurer's website, this account must be made for you within fifteen days. || Policy bought online: account within 15 DAYS
 How many e-insurance accounts may Rafiq have? || E-insurance accounts per person? || 6
 One. || ONE
@@ -96,7 +96,7 @@ Third. The customer pays the broker a fee. True or false? || 3. "The customer pa
 False. || FALSE
 Fourth. What was the maximum penalty before the new law, and what is it now? || 4. Largest penalty: old and new? || 7
 One crore before, ten crore now. || Rs 1 CRORE → Rs 10 CRORE
-Fifth. When did IRDAI start the repositories, in which year? || 5. Insurance repositories: year? || 6
+Fifth. In which year did IRDAI launch the insurance repositories? || 5. Insurance repositories: year? || 6
 In twenty thirteen. || 2013
 ## From memory
 Turn the papers over with me, and tell me while you do it. What is the difference between an agent and a broker? || M: INSURANCE RULES → LAWS: 1938, 1956, 1999, changed 2025, penalty 10 crore → BETWEEN: agent = one insurer, broker = customer, many insurers, TPA, surveyor, no rebate (10 lakh) → REINSURANCE: GIC Re, treaty or facultative, foreign branch 1,000 crore → E-ACCOUNT: one per person, free, 15 days, repository does not sell || 12

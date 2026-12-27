@@ -22,7 +22,7 @@ The lessee. || LESSEE
 And who is the owner? || OWNER = ? || 6
 The lessor. || LESSOR
 ## Why not simply buy?
-Stella has a small till. If she buys, she must bring a part of the price from her own pocket. In a lease she brings nothing at the start. || 100% FINANCING, no margin money
+Stella has a small till. If she buys, she must bring a margin from her own pocket. In a lease she brings nothing at the start, that is hundred per cent financing. || 100% FINANCING, no margin money
 So her money stays free for cloth and thread, and her limit at the bank too. || WORKING CAPITAL and credit limits stay free
 And sewing machines grow old quickly. In three years there is a better one. Then she gives this one back. || protection against OBSOLESCENCE
 There is also a reason with tax. Somebody who makes no profit cannot use the depreciation. The owner can, and gives a part of the advantage back through a lower rent. || TAX: the LESSOR claims depreciation → lower RENT
@@ -32,10 +32,10 @@ Hundred per cent financing. || 100% FINANCING
 ## The two that decide everything
 Now to the most important pair. Imagine two people with a van. || two ways to use a VAN
 The first one rents it for eight years, and it will hardly live longer than that. He pays its whole price in the rents, he repairs it, and he cannot simply give it back. || 8 years, whole price, own repairs, no way out
-On paper he is not the owner. But in truth all risks and all joys of an owner are his. This is a finance lease. || FINANCE LEASE: substantially all RISKS and REWARDS → LESSEE
+On paper he is not the owner. But in reality, all the risks and rewards of ownership are his. This is a finance lease. || FINANCE LEASE: substantially all RISKS and REWARDS → LESSEE
 The second one takes the van for six months, for the season. The rental firm repairs it, and afterwards it goes to the next customer. || 6 months, repairs by the owner, then the next customer
 Here the risks stay with the owner. This is an operating lease. || OPERATING LEASE: RISKS and REWARDS stay with the LESSOR
-So the paper looks at the substance, not at the paper of the title. Who carries the risks and rewards? || SUBSTANCE over FORM
+So accounting looks at the economic substance, not just the legal title document: who actually carries the risks and rewards of ownership? || SUBSTANCE over FORM
 In a finance lease the lessor gets his full price back from this one customer. It is a full payout lease. || FINANCE LEASE = FULL PAYOUT, normally NOT cancellable, also called CAPITAL LEASE
 In an operating lease he does not. He needs several customers, one after the other. || OPERATING LEASE = NON-PAYOUT, often CANCELLABLE, several lessees
 How do you recognise a finance lease? The lease covers most of the life of the machine. Or the rents together are worth about its full price today. || signs: most of the ECONOMIC LIFE · PRESENT VALUE of rents ≈ FAIR VALUE
@@ -65,7 +65,7 @@ Wrong. That is a wet lease. || WRONG: that is WET
 Now let us read Stella's sheet. Who the two are. Which machines exactly, with their numbers. How long, and how much rent. || PARTIES · ASSET with serial numbers · TERM · RENT
 Who repairs, who insures, who pays the tax. Whether she may pass them on. || MAINTENANCE, INSURANCE, TAXES, SUB-LEASING
 And what happens in the end. Return them, go on renting, or buy them. || at the END: RETURN · RENEW · PURCHASE
-Many contracts have two parts. A main time, in which the price is earned. And then a second one, with a small rent. || PRIMARY period · SECONDARY period
+Many lease contracts have two parts: a primary period in which the asset's cost is recovered, and then a secondary period with a much smaller rent. || PRIMARY period · SECONDARY period
 If she leaves a finance lease early, she must normally pay the rest of the rents, at today's value. || early exit from a FINANCE LEASE → present value of the remaining RENTALS
 Such a contract binds both. It can be for a flat, a shop or a machine, and it is not only for companies. || legally BINDING · residential, commercial, equipment · NOT only for companies
 ## The law
@@ -80,14 +80,14 @@ The Indian Contract Act. || INDIAN CONTRACT ACT, 1872
 ## In whose books?
 Now we come to a question where two answers seem to fight. Take your time here. || in whose BOOKS is the asset?
 First the income tax. There the legal owner counts. So the lessor claims the depreciation, and the rents are his taxable income. || INCOME TAX: LESSOR claims DEPRECIATION · RENTALS are his income
-The lessee takes off the rent as an expense. || LESSEE: RENT is a deductible expense
+The lessee claims the lease rent as a tax-deductible expense. || LESSEE: RENT is a deductible expense
 But in the accounts the substance counts. For small and unlisted companies, the old Accounting Standard nineteen applies. || AS 19: for companies without Ind AS
 With a finance lease, the lessee writes the machine into his own books as an asset, and what he owes as a liability. And he depreciates it. || AS 19, FINANCE LEASE: LESSEE books ASSET + LIABILITY, depreciates
 At which amount? At the fair value, or at the present value of the rents, whichever is lower. || at the LOWER of FAIR VALUE and PRESENT VALUE of minimum lease payments
 The lessor then has no machine in his books, only a claim to money. || LESSOR: a RECEIVABLE
 With an operating lease it is simple. The lessee only books the rent, and the machine stays in the books of the lessor. || AS 19, OPERATING LEASE: LESSEE only RENT · asset with the LESSOR
 Large and listed companies follow Ind AS one hundred and sixteen. For the lessee, it knows no two kinds any more. || IND AS 116: one model for the LESSEE
-He always books a right to use, called the right-of-use asset, and a lease liability. || RIGHT-OF-USE ASSET, ROU + LEASE LIABILITY
+He always books a right-of-use asset and a lease liability on the balance sheet, and charges depreciation and interest in the profit statement instead of rent. || RIGHT-OF-USE ASSET, ROU + LEASE LIABILITY
 There are two exceptions. Leases of up to twelve months, and things of low value. || EXCEPT: up to 12 MONTHS · LOW VALUE
 Only the lessor still divides them into finance and operating. || LESSOR: still FINANCE and OPERATING
 Under Ind AS one hundred and sixteen, a lessee's profit statement shows two costs in place of the rent. Which ones? || IND AS 116, LESSEE: rent becomes ? + ? || 10
@@ -104,9 +104,9 @@ So we compare what each way costs him, after tax, in today's money. || compare P
 Which rate do we use? A lease is as firm as a debt. So we take what debt costs after tax. || RATE = COST OF DEBT AFTER TAX, not WACC
 A loan costs ten per cent, and the tax is thirty per cent. So seven per cent. || 10 × 0.70 = 7%
 First way, lease. Sixty thousand of rent, at the end of each of two years. After tax that is forty-two thousand. || LEASE: 60,000 × 0.70 = Rs 42,000 a year
-Two years at seven per cent have together a factor of one point eight zero eight. Forty-two thousand times that is seventy-five thousand nine hundred and thirty-six. || 0.9346 + 0.8734 = 1.8080 × 42,000 = Rs 75,936
-Second way, buy. One lakh goes out. But fifty thousand of depreciation a year save tax, fifteen thousand each year. || BUY: 1,00,000 · DEPRECIATION 50,000 × 30% = 15,000 saved a year
-In today's money, twenty-seven thousand one hundred and twenty are saved. So buying costs him seventy-two thousand eight hundred and eighty. || 15,000 × 1.808 = 27,120 → 1,00,000 − 27,120 = Rs 72,880
+At seven per cent for two years, the present value annuity factor is one point eight zero eight; forty-two thousand times that gives seventy-five thousand nine hundred and thirty-six. || 0.9346 + 0.8734 = 1.8080 × 42,000 = Rs 75,936
+Second way, buy. One lakh goes out. But fifty thousand of depreciation a year saves fifteen thousand in tax each year. || BUY: 1,00,000 · DEPRECIATION 50,000 × 30% = 15,000 saved a year
+In today's money, twenty-seven thousand one hundred and twenty is saved. So buying costs him seventy-two thousand eight hundred and eighty. || 15,000 × 1.808 = 27,120 → 1,00,000 − 27,120 = Rs 72,880
 Seventy-five thousand nine hundred and thirty-six for the lease, seventy-two thousand eight hundred and eighty for buying. What do you advise? || LEASE 75,936 · BUY 72,880: which? || 8
 Buy. It is about three thousand cheaper. || BUY: 3,056 less
 If the thing is still worth something at the end, that speaks for buying as well. The lessee gives it back, and gets nothing. || SALVAGE VALUE → a plus for BUYING

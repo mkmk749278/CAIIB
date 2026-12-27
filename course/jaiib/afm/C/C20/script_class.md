@@ -82,7 +82,7 @@ N017 · Eight by ninety-eight, that is eight point one six per cent.
 
 > 1 C: "8 ÷ 98 = 8.16%"
 
-N018 · The formula looks long, but it only says this. Interest after tax, plus the yearly part of the loss, by the average.
+N018 · The formula looks long, but it only says this: interest after tax, plus the yearly share of the loss, divided by the average of net proceeds and repayment value.
 
 > 1 C: "Kd = [INTEREST × (1 − TAX) + (REPAID − RECEIVED) ÷ YEARS] ÷ AVERAGE"
 
@@ -284,7 +284,7 @@ N065 · Fifteen point four per cent.
 
 > 1 C: "7 + 1.4 × 6 = 7 + 8.4 = 15.4%"
 
-N066 · And one with a half. Safe five and a half per cent, market thirteen and a half, beta one point two five. What does equity cost?
+N066 · Now one with decimals. Safe five and a half per cent, market thirteen and a half, beta one point two five. What does equity cost?
 
 > 1 C: "Rf 5.5% · Rm 13.5% · BETA 1.25: Ke = ?" · H: 17 s
 
