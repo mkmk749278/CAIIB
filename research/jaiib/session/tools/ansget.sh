@@ -1,0 +1,2 @@
+cd /home/user/CAIIB; P=$1; k=$2; o=.cache/jaiib/ans_in/${P}_$k; mkdir -p $o; tools/drive/drive.sh rclone copy gd:_gemini/handoff/JAIIB_${P}_ANSWERS_$k $o --include 'from_gemini*' --drive-export-formats txt 2>/dev/null; [ "$(ls $o)" ] || rmdir $o; [ -d $o ] && python3 -I -c "import re,sys;from pathlib import Path
+for f in Path(sys.argv[1]).iterdir(): t=f.read_text(); f.write_text(re.sub(chr(91)+chr(0xe000)+chr(45)+chr(0xf8ff)+chr(0x200b)+chr(0xfeff)+chr(0x2060)+chr(93),str(),t).replace(chr(13),str()))" $o
