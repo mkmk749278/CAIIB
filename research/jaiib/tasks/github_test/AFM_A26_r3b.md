@@ -82,7 +82,7 @@ For internal audit in a computerised setting, the Institute of Chartered Account
 
 Today it has been replaced by standard number five hundred and twenty, still on internal audit in a computerised setting.
 
-And if a loan is big, somebody has to look again at the papers of the house or land behind it. The legal audit. From what loan amount onwards does that apply, do you think?
+And if a loan is big, somebody has to re-verify the property ownership papers, called title deeds, behind it. That is the legal audit. From what loan amount onwards does that apply, do you think?
 
 Five crore and above. And again and again, until the loan is paid back.
 
@@ -92,7 +92,7 @@ No. They are checked again from time to time until it is repaid.
 
 Mr Ganapathy stirs his tea. Even a careful auditor can say, everything is fine, and be wrong. This danger has a name and a formula.
 
-First, some businesses are difficult by nature. Dollars, big loans, a lot of cash. That is inherent risk.
+First, some banking activities are risky by nature, such as foreign exchange dealings, big loans, and heavy cash handling. That is inherent risk.
 
 Second, the bank's own controls may not catch a mistake. Control risk.
 
@@ -106,7 +106,7 @@ Detection risk. If he looks at more, he misses less.
 
 Now to the lady from head office. She has nine hundred branches and forty people. Earlier, her team went to every branch and checked every voucher.
 
-But where should you look first, at a quiet branch in a village, or where they deal in dollars and three officers have just left?
+But where should you look first: at a quiet rural branch, or at a busy branch handling foreign exchange where three officers have just resigned?
 
 This is risk based internal audit. The more that can go wrong in a branch, the sooner and the deeper head office checks it.
 
@@ -136,13 +136,13 @@ First the branch itself takes care. Second is the risk management department. An
 
 May the bank give this whole work to a firm outside? No. It may hire a specialist for something that it cannot do itself. But the report stays with its own people.
 
-A retired officer of the bank can also help, for three years at most.
+A retired officer of the bank can also be engaged to help with internal audit, for three years at most.
 
 At the top stands the head of internal audit, a senior executive. He or she stays for at least three years, if possible.
 
 And for the internal audit staff, the Board sets a minimum posting period as well.
 
-Now the point that they turn around in the exam. The head of internal audit may report to the managing director. Then the Audit Committee must meet this person alone, without the managing director.
+Now here is a point that they often twist in the exam. Even if the head of internal audit reports to the managing director, the Audit Committee must still meet the head of internal audit alone, without the managing director.
 
 How often? (pause 6 seconds)
 

@@ -62,7 +62,7 @@ N012 · Ten per cent. Nine by ninety.
 
 ## If it is paid back one day
 
-N013 · Most bonds are paid back. Then there is a second cost. You received ninety-six, but you must give back a hundred.
+N013 · Most bonds are paid back at maturity, these are called redeemable bonds, and they have a second cost. Suppose you received ninety-six rupees, but you must pay back a hundred.
 
 > 1 C: "REDEEMABLE: received 96, repay 100"
 
@@ -120,7 +120,7 @@ N026 · If it is paid back, you do as with the bond. Received ninety-six, repaid
 
 > 1 C: "received 96 · repay 104 · 4 years → Rs 2 a year"
 
-N027 · Twelve plus two is fourteen, by the average of a hundred. Fourteen per cent.
+N027 · Twelve plus two is fourteen, divided by the average of ninety-six and a hundred and four, which is a hundred, giving fourteen per cent.
 
 > 1 C: "(12 + 2) ÷ 100 = 14%"
 
@@ -192,7 +192,7 @@ N043 · And if the dividend is given in per cent, it is per cent of the face val
 
 > 1 C: "DIVIDEND 12% of FACE VALUE 10 = Rs 1.20"
 
-N044 · The price was ninety-eight, and the growth four per cent. So the answer was only five point two two per cent.
+N044 · In that exam sum, the price was ninety-eight and the growth four per cent, so one rupee twenty divided by ninety-eight plus four per cent gave only five point two two per cent.
 
 > 1 C: "1.20 ÷ 98 + 4% = 1.22% + 4% = 5.22%"
 
@@ -230,7 +230,7 @@ N052 · Six point six seven per cent.
 
 > 1 C: "10 ÷ 150 = 6.67%"
 
-N053 · There is one more way for a company with bonds. Take the return on its own bonds, and add a few per cent for the risk.
+N053 · There is one more method for a company that has issued bonds, called the bond yield plus risk premium approach: take the return on its own bonds, and add a few per cent for the extra risk of equity.
 
 > 1 C: "BOND YIELD + RISK PREMIUM"
 
@@ -312,7 +312,7 @@ N072 · Fourteen per cent.
 
 > 1 C: "6 + 1 × 8 = 14%"
 
-N073 · And it can be turned round, to find beta. Cost of equity sixteen, safe six, market fourteen. Ten above safe for the share, eight for the market.
+N073 · And you can also turn the formula round to find beta. Cost of equity sixteen, safe six, market fourteen: that is ten above safe for the share and eight for the market, so ten divided by eight gives a beta of one point two five.
 
 > 1 C: "BETA = (Ke − Rf) ÷ (Rm − Rf) = 10 ÷ 8 = 1.25"
 
@@ -330,7 +330,7 @@ N076 · It brings sixteen per cent. That is more than the return you require. So
 
 > 1 C: "brings 16% > 13.75% → UNDERPRICED → buy"
 
-N077 · If it brings less than it should, it is too expensive. Overpriced. Many turn this round under stress. More return, lower price.
+N077 · If it brings less than it should, it is too expensive, or overpriced. Many students mix this up under exam stress, so remember: higher actual return means a lower price, which is underpriced.
 
 > 1 C: "brings LESS → OVERPRICED → sell · trap: they are not reversed"
 
@@ -348,7 +348,7 @@ N080 · One kind of money is left, the profit that a firm keeps. Sankari thought
 
 > 1 C: "RETAINED EARNINGS = kept profit"
 
-N081 · It belongs to the shareholders. They could have had it as a dividend. So it costs about the same as equity.
+N081 · Retained earnings belong to the shareholders, who could have received that profit as a dividend, so they cost about the same as equity.
 
 > 1 C: "cost of RETAINED EARNINGS ≈ cost of EQUITY, never zero"
 

@@ -1,6 +1,6 @@
 # B02 · "What the book forgot" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 20 of 20 past questions · last two fresh listeners 8 / 8 / 9 / 9 and 7 / 8 / 8.5 / 8 and 8 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B2.1 and B2.2 (trial balance to final accounts, adjustment entries).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · rules as on 31 December 2026". AS 1, AS 2. Calculator: basic, 12 digits.
 - Story: Porunai Bank, Tenkasi: Sankari, Ponnusamy, Thenmozhi. Case: Muvattupuzha Commercial Bank, Koothattukulam: Aleyamma, Nizar.
@@ -212,164 +212,168 @@ N048 · This is a further bad debt. Add it to the bad debts in the profit and lo
 
 > 1 C: "FURTHER BAD DEBTS: + bad debts in P&L · − DEBTORS"
 
-N049 · Two lakh is left. From experience, five per cent of this amount will not be recovered. She sets that aside.
+N049 · The entry is, debit bad debts, credit the debtor.
+
+> 1 C: "Bad Debts Dr → To DEBTOR"
+
+N050 · Two lakh is left. From experience, five per cent of this amount will not be recovered. She sets that aside.
 
 > 1 C: "PROVISION for DOUBTFUL DEBTS 5%"
 
-N050 · Five per cent of which amount, of two lakh five thousand or of two lakh?
+N051 · Five per cent of which amount, of two lakh five thousand or of two lakh?
 
 > 1 C: "5% of which amount?" · H: 8 s
 
-N051 · Of two lakh. Take away the lost ones first.
+N052 · Of two lakh. Take away the lost ones first.
 
 > 1 C: "of 2,00,000: FIRST deduct further bad debts"
 
-N052 · So the provision is ten thousand. And how much stands in the balance sheet for debtors?
+N053 · So the provision is ten thousand. And how much stands in the balance sheet for debtors?
 
 > 1 C: "Debtors in the BALANCE SHEET?" · H: 8 s
 
-N053 · One lakh ninety thousand.
+N054 · One lakh ninety thousand.
 
 > 1 C: "2,00,000 − 10,000 = Rs 1,90,000"
 
-N054 · Now the profit and loss account. In the trial balance there were already four thousand of bad debts, and an old provision of six thousand from last year.
+N055 · Now the profit and loss account. In the trial balance there were already four thousand of bad debts, and an old provision of six thousand from last year.
 
 > 1 C: "bad debts in the trial balance 4,000 · OLD provision 6,000"
 
-N055 · Add the old bad debts of four thousand, the further bad debts of five thousand, and the new provision of ten thousand. Then subtract last year's old provision of six thousand, because it already reduces the burden.
+N056 · Add the old bad debts of four thousand, the further bad debts of five thousand, and the new provision of ten thousand. Then subtract last year's old provision of six thousand, because it already reduces the burden.
 
 > 1 C: "4,000 + 5,000 + 10,000 − 6,000"
 
-N056 · How much is the charge?
+N057 · How much is the charge?
 
 > 1 C: "Charge to P&L?" · H: 11 s
 
-N057 · Thirteen thousand.
+N058 · Thirteen thousand.
 
 > 1 C: "Rs 13,000"
 
-N058 · And if the closed hotel pays after all, two years later? Then it is income. Debit cash, credit bad debts recovered, not the hotel, because its account is already closed.
+N059 · And if the closed hotel pays after all, two years later? Then it is income. Debit cash, credit bad debts recovered, not the hotel, because its account is already closed.
 
 > 1 C: "BAD DEBT RECOVERED: Cash Dr → To BAD DEBTS RECOVERED (never the debtor) → income in P&L"
 
 ## Koothattukulam, Muvattupuzha Commercial Bank
 
-N059 · Now let us test you with a rubber dealer. At Muvattupuzha Commercial Bank in Koothattukulam, Aleyamma reads his list, and Nizar has the calculator.
+N060 · Now let us test you with a rubber dealer. At Muvattupuzha Commercial Bank in Koothattukulam, Aleyamma reads his list, and Nizar has the calculator.
 
 > 1 C: "Muvattupuzha Commercial Bank, Koothattukulam"
 
-N060 · Debtors fifty thousand, five thousand of them lost, and on the rest a provision of eight per cent. What does the balance sheet show?
+N061 · Debtors fifty thousand, five thousand of them lost, and on the rest a provision of eight per cent. What does the balance sheet show?
 
 > 1 C: "Debtors 50,000 · bad 5,000 · provision 8% on the rest: net debtors?" · H: 14 s
 
-N061 · Forty-one thousand four hundred.
+N062 · Forty-one thousand four hundred.
 
 > 1 C: "45,000 − 3,600 = Rs 41,400"
 
-N062 · Bad debts stand inside his trial balance. Does Nizar take them off the debtors again?
+N063 · Bad debts stand inside his trial balance. Does Nizar take them off the debtors again?
 
 > 1 C: "Bad debts INSIDE the trial balance: deduct from debtors again?" · H: 9 s
 
-N063 · No. Because it is already inside the trial balance, it was already deducted from debtors earlier.
+N064 · No. Because it is already inside the trial balance, it was already deducted from debtors earlier.
 
 > 1 C: "NO: only P&L"
 
-N064 · A tenant paid the rent for April and May already in March. Where does it go?
+N065 · A tenant paid the rent for April and May already in March. Where does it go?
 
 > 1 C: "Rent for April, May received in March: where?" · H: 9 s
 
-N065 · Out of the income, and to the liabilities.
+N066 · Out of the income, and to the liabilities.
 
 > 1 C: "− INCOME · LIABILITY (income in advance)"
 
-N066 · Before our quick revision, here is one more exam-favourite adjustment: manager's commission after charging commission. Suppose the dealer pays his manager ten per cent of the profit left after that commission, and profit before commission is two lakh twenty thousand.
+N067 · Before our quick revision, here is one more exam-favourite adjustment: manager's commission after charging commission. Suppose the dealer pays his manager ten per cent of the profit left after that commission, and profit before commission is two lakh twenty thousand.
 
 > 1 C: "Profit 2,20,000 before commission · 10% of the profit AFTER commission"
 
-N067 · So the profit after it is one hundred parts, the commission ten, together one hundred and ten. How much is the commission?
+N068 · So the profit after it is one hundred parts, the commission ten, together one hundred and ten. How much is the commission?
 
 > 1 C: "2,20,000 × 10 ÷ 110 = ?" · H: 12 s
 
-N068 · Twenty thousand.
+N069 · Twenty thousand.
 
 > 1 C: "Rs 20,000 (10% of 2,00,000)"
 
 ## Five questions, the way the paper asks them
 
-N069 · The drawer is empty, only a rubber band is left in it. Five questions. First. What is the entry for accrued income?
+N070 · The drawer is empty, only a rubber band is left in it. Five questions. First. What is the entry for accrued income?
 
 > 1 C: "1. ACCRUED INCOME: entry?" · H: 8 s
 
-N070 · Debit accrued income, credit income.
+N071 · Debit accrued income, credit income.
 
 > 1 C: "Accrued Income Dr → To Income"
 
-N071 · Second. Prepaid expenses. Asset or liability?
+N072 · Second. Prepaid expenses. Asset or liability?
 
 > 1 C: "2. PREPAID expense?" · H: 6 s
 
-N072 · Asset.
+N073 · Asset.
 
 > 1 C: "ASSET"
 
-N073 · Third. What does FIFO stand for?
+N074 · Third. What does FIFO stand for?
 
 > 1 C: "3. FIFO = ?" · H: 6 s
 
-N074 · First in, first out.
+N075 · First in, first out.
 
 > 1 C: "FIRST IN, FIRST OUT"
 
-N075 · Fourth. Outstanding wages outside the trial balance. Which two places?
+N076 · Fourth. Outstanding wages outside the trial balance. Which two places?
 
 > 1 C: "4. OUTSTANDING WAGES outside the trial balance: which two places?" · H: 9 s
 
-N076 · Added to wages, and shown as a liability.
+N077 · Added to wages, and shown as a liability.
 
 > 1 C: "+ WAGES · LIABILITY"
 
-N077 · Fifth. A bad debt from last year is recovered. Which account do you credit?
+N078 · Fifth. A bad debt from last year is recovered. Which account do you credit?
 
 > 1 C: "5. Old bad debt RECOVERED: credit?" · H: 7 s
 
-N078 · Bad debts recovered.
+N079 · Bad debts recovered.
 
 > 1 C: "BAD DEBTS RECOVERED A/c"
 
 ## From memory
 
-N079 · Put the rubber band around the four papers. What were they called?
+N080 · Put the rubber band around the four papers. What were they called?
 
 > 1 M: TRIAL BALANCE = list → ADJUSTMENT: outside = 2 places, inside = 1 → outstanding: + expense, liability · prepaid: − expense, asset · accrued: + income, asset · in advance: − income, liability → CLOSING STOCK: Trading Cr, asset, FIFO or average, no LIFO → BAD DEBTS first, then provision → recovered = income · H: 11 s
 
-N080 · Outstanding, prepaid, accrued, and received in advance.
+N081 · Outstanding, prepaid, accrued, and received in advance.
 
 > 1 C: "OUTSTANDING · PREPAID · ACCRUED · IN ADVANCE"
 
-N081 · Which ones are liabilities?
+N082 · Which ones are liabilities?
 
 > 1 C: "Which are LIABILITIES?" · H: 7 s
 
-N082 · Outstanding expenses, and income in advance.
+N083 · Outstanding expenses, and income in advance.
 
 > 1 C: "OUTSTANDING · IN ADVANCE"
 
-N083 · What do you take off first, the lost debts or the provision?
+N084 · What do you take off first, the lost debts or the provision?
 
 > 1 C: "FIRST off the debtors?" · H: 6 s
 
-N084 · The lost debts.
+N085 · The lost debts.
 
 > 1 C: "BAD DEBTS"
 
-N085 · Now the list is complete, thirty lines long. Sankari sighs. And how does this become a profit?
+N086 · Now the list is complete, thirty lines long. Sankari sighs. And how does this become a profit?
 
 > 1 C: "30 lines: how do they become a PROFIT?"
 
-N086 · Ponnusamy puts three empty boxes on the table. Every line goes into exactly one, he says.
+N087 · Ponnusamy puts three empty boxes on the table. Every line goes into exactly one, he says.
 
 > 1 C: "three boxes: ?, ?, ?"
 
-N087 · Take the first line, carriage inward.
+N088 · Take the first line, carriage inward.
 
 > 1 C: "Into which box?"

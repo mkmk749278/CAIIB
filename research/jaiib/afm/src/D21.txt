@@ -15,7 +15,7 @@ And then we meet three other ways of thinking about a budget, and one of them ha
 You begin with what holds you back. With Sankari these are the customers. She could make a thousand jars, but nobody would buy them. || PRINCIPAL BUDGET FACTOR: what LIMITS you
 So the sales budget comes first. With most firms it is so. || mostly SALES BUDGET FIRST
 Only where a machine or a material is scarce, you begin there. || unless a MACHINE or MATERIAL is SCARCE
-From the sales follows what is made, from that the material and the hours, and then the costs and the money. || SALES → PRODUCTION → MATERIAL, LABOUR → OVERHEADS → CASH
+From the sales budget comes the production plan, then the material and labour hours needed, and finally the costs and the cash. || SALES → PRODUCTION → MATERIAL, LABOUR → OVERHEADS → CASH
 Each of these sheets belongs to one function of the firm. So they are called functional budgets. || FUNCTIONAL BUDGETS: one per FUNCTION
 A budget for a new machine or a building is one of them too, the capital expenditure budget. || also: CAPITAL EXPENDITURE BUDGET, for FIXED ASSETS
 And at the end all of them are put together in one. A planned profit and loss account and a planned balance sheet. This is the master budget. || MASTER BUDGET = BUDGETED PROFIT AND LOSS + BUDGETED BALANCE SHEET
@@ -42,7 +42,7 @@ And depreciation? Does anybody hand over money for it? || DEPRECIATION in the CA
 No. So it stays outside. Also provisions, and goodwill that is written off. || NOT in it: DEPRECIATION · PROVISIONS · WRITE-OFFS
 Now April. In the box are twenty thousand rupees. Cash sales bring fifty thousand, and customers from March pay forty thousand. How much is there in all? || 20,000 + 50,000 + 40,000 = ? || 11
 One lakh ten thousand. || Rs 1,10,000
-Purchases of thirty-five thousand, wages of twenty-five, and overheads of twenty thousand go out. But five thousand of the overheads are depreciation. How much is really paid? || PURCHASES 35,000 · WAGES 25,000 · OVERHEADS 20,000, incl. DEPRECIATION 5,000: PAID? || 16
+Cash going out is thirty-five thousand for purchases, twenty-five thousand for wages, and twenty thousand for overheads, except five thousand of those overheads are depreciation. How much is really paid? || PURCHASES 35,000 · WAGES 25,000 · OVERHEADS 20,000, incl. DEPRECIATION 5,000: PAID? || 16
 Seventy-five thousand. || 35,000 + 25,000 + 15,000 = Rs 75,000
 So what remains at the end of April? || 1,10,000 − 75,000 = ? || 8
 Thirty-five thousand rupees. || CLOSING CASH: Rs 35,000
@@ -55,7 +55,7 @@ The depreciation. || DEPRECIATION
 Why do you make a cash budget? || CASH BUDGET: WHY? || 9
 To see in advance when money is short and when there is too much. || SHORTAGE, SURPLUS seen in ADVANCE
 ## Four ways to sort them
-The paper likes to ask on what basis budgets are divided. There are four. || 4 BASES
+We have now met several kinds of budgets, and the paper likes to ask on what basis they are divided. There are four. || 4 BASES
 By scope, functional or master. By capacity, fixed or flexible. || 1. SCOPE: FUNCTIONAL, MASTER · 2. CAPACITY: FIXED, FLEXIBLE
 By time, short or long. And by conditions, basic or current. || 3. PERIOD: SHORT, LONG · 4. CONDITIONS: BASIC, CURRENT
 Only the last pair is new. A basic budget stays unchanged for a long time. A current budget is made for a short time, for the conditions of today. || BASIC: LONG, UNCHANGED · CURRENT: SHORT, TODAY'S CONDITIONS
@@ -74,7 +74,7 @@ Does zero mean that everybody gets nothing? || ZERO = no MONEY? || 6
 No. You only start your reasons at zero. || NO: the REASONS start at ZERO
 It has four steps. First, you divide the work into small parts about which management can decide, called decision units. || 1. DECISION UNITS
 For each one you write a package. What it costs, what it gives, and what would happen with less or more. || 2. DECISION PACKAGES: MINIMUM · CURRENT · HIGHER level
-Then you rank these packages. And from the top down they get money, until it is used up. || 3. RANK · 4. ALLOCATE until the MONEY is used up
+Then you rank these packages, and from the top down you allocate money to them until it is used up. || 3. RANK · 4. ALLOCATE until the MONEY is used up
 It suits best where nobody sees the use directly. Training, advertising, research, public offices. || best for TRAINING, ADVERTISING, RESEARCH, GOVERNMENT
 For routine items like mangoes she does not need it, a standard cost card is enough there. And because zero-based budgeting involves so much paperwork, firms do not do it everywhere every year. || much PAPERWORK · not for DIRECT MATERIAL
 There is also the priority-based budget. There scarce money goes first to what matters most. || PRIORITY-BASED, "PREMIUM" BUDGET: MONEY to TOP PRIORITIES
@@ -89,7 +89,7 @@ So it is built on the aim of the spending, not only on the list of expenses. || 
 It does not forget the money, it ties it to the result. || links MONEY and RESULT
 And programme budgeting looks further. It takes a large programme, for example health in the villages, and puts all the expenses for it together, whichever department they come from. || PROGRAMME BUDGETING, PPBS: by PROGRAMME, across DEPARTMENTS
 You read in it what is being carried out, what it costs, and what is expected from it. || shows: WHAT is carried out · its COST · expected RESULTS
-But not what is left undone. That has been asked five times. || NOT: what is NOT carried out
+What it does not show is work that is left undone, and that exact point has been asked five times. || NOT: what is NOT carried out
 Both are at home in government, in public companies, and in charities, where profit is not the measure. || GOVERNMENT · PUBLIC SECTOR · NON-PROFIT
 The head of a town wants better water for the people. Which method do you recommend? || better WATER for a TOWN: which METHOD? || 8
 Performance budgeting. || PERFORMANCE BUDGETING

@@ -12,8 +12,9 @@ Nothing at all. And today you will see why, step by step, with the calculator. |
 We need four things for it: what is deducted first, the tax slabs, the rebate at the end, and the choice between the new and old tax regimes. || 1. STANDARD DEDUCTION · 2. SLABS · 3. REBATE, CESS · 4. NEW or OLD REGIME
 ## Two ways of paying
 There are two ways, and we call them regimes. The new one is the default regime. If you say nothing, you are automatically in it. || NEW REGIME = DEFAULT, section 202(1) (old: 115BAC)
+It stands in section two hundred and two. Older papers write one hundred and fifteen B-A-C. || SECTION 202 (old: 115BAC)
 It has low rates, but hardly anything may be taken off. || NEW: LOW rates, few DEDUCTIONS
-Whoever wants may choose the old one. The rates are higher, but there you may take off your savings, your insurance and your rent. || OLD: HIGHER rates, many DEDUCTIONS, only if you CHOOSE it
+Anyone who wants can choose the old regime. The rates are higher, but there you can claim deductions for your savings, your insurance and your rent. || OLD: HIGHER rates, many DEDUCTIONS, only if you CHOOSE it
 Thenmozhi says nothing to her bank about it. In which regime is she? || says NOTHING: which REGIME? || 6
 In the new one. || NEW REGIME
 ## Before the tax begins
@@ -35,7 +36,7 @@ Twelve thousand five hundred. || Rs 12,500
 A taxable income of ten lakh. What is the tax under these slabs? || TAXABLE Rs 10 LAKH: ? || 15
 Forty thousand. Twenty for the step to eight lakh, and twenty for the two lakh above it. || 4 LAKH × 5% = 20,000 · 2 LAKH × 10% = 20,000 → Rs 40,000
 ## The rebate
-But I said, she pays nothing. The reason is the rebate. If your taxable income is not more than twelve lakh, the State gives the tax back. || REBATE, section 156 (old: 87A)
+But I said she pays nothing. The reason is the rebate: if your taxable income is not more than twelve lakh, the government wipes out the tax. || REBATE, section 156 (old: 87A)
 It is the whole tax, but at most sixty thousand rupees. Look, that is exactly the tax on twelve lakh. || NEW REGIME: income up to Rs 12 LAKH → up to Rs 60,000
 Check it. Four lakh at five per cent is twenty thousand. Four lakh at ten per cent is forty thousand. Together sixty thousand. || 20,000 + 40,000 = 60,000
 So her twelve thousand five hundred disappears. || 12,500 − 12,500 = 0
@@ -65,18 +66,18 @@ Ponnusamy has stayed in the old regime. He has insurance, a provident fund and a
 Up to two lakh fifty thousand free. From sixty years of age three lakh, and from eighty years five lakh. || NIL up to: Rs 2.5 LAKH · from 60: Rs 3 LAKH · from 80: Rs 5 LAKH
 Then five per cent up to five lakh, twenty up to ten lakh, and thirty above it. || up to 5 LAKH: 5% · 5 to 10: 20% · above 10: 30%
 These age limits are only in the old regime. A favourite trap, because in the new one four lakh is free for a girl of twenty and for a man of ninety. || trap: AGE counts only in the OLD regime
-Now a sum that has been asked. A salary of nine lakh after the standard deduction, rent of three lakh, and savings interest of fifty thousand. What do they make together? || SALARY 9,00,000 + RENT 3,00,000 + SAVINGS INTEREST 50,000 = ? || 10
+Now a sum that has been asked in the exam. A salary of nine lakh after the standard deduction, rental income of three lakh, and savings interest of fifty thousand. What do they make together? || SALARY 9,00,000 + RENT 3,00,000 + SAVINGS INTEREST 50,000 = ? || 10
 Twelve lakh fifty thousand. This is the gross total income. || GROSS TOTAL INCOME Rs 12,50,000
 Then he takes off his savings, one lakh fifty thousand, and his health insurance, twenty-five thousand. And of the savings interest, ten thousand is free. || − 1,50,000 (80C, now 123) − 25,000 (80D, now 126) − 10,000 (80TTA, now 153)
 What remains as total income? || 12,50,000 − 1,85,000 = ? || 11
 Ten lakh sixty-five thousand rupees. || TOTAL INCOME Rs 10,65,000
-Some keys forget the ten thousand, and get ten lakh seventy-five thousand. If the paper offers only that, take it. || if 80TTA is not in the options: Rs 10,75,000
+Some exam answer keys forget the ten thousand, and get ten lakh seventy-five thousand. If the paper offers only that, take it. || if 80TTA is not in the options: Rs 10,75,000
 How much is free for a person of sixty-five, in the old regime? || AGE 65, OLD regime: free up to ? || 7
 Three lakh. || Rs 3 LAKH
 And in the new regime? || AGE 65, NEW regime? || 6
 Four lakh, as for everybody. || Rs 4 LAKH
 ## The rent
-One old-regime item is still missing, because Thenmozhi pays rent. Her salary contains a house rent allowance. A part of it can be free. But only in the old regime. || HOUSE RENT ALLOWANCE, HRA: exempt only in the OLD regime
+One old-regime item is still missing, which matters if someone like Thenmozhi pays rent and picks the old regime. Her salary contains a house rent allowance, and a part of it can be free, but only in the old regime. || HOUSE RENT ALLOWANCE, HRA: exempt only in the OLD regime
 There are three numbers, and the smallest of them is free. || EXEMPT = the LEAST of THREE
 The allowance that she really gets. The rent that she pays, less ten per cent of her salary. And forty per cent of the salary, in the largest cities fifty. || 1. HRA received · 2. RENT − 10% of SALARY · 3. 40% of SALARY (METROS 50%)
 Suppose her salary for this purpose is four lakh eighty thousand. She gets one lakh eighty thousand as allowance, and pays one lakh forty-four thousand in rent. || SALARY 4,80,000 · HRA 1,80,000 · RENT 1,44,000
@@ -85,7 +86,7 @@ Ninety-six thousand. || Rs 96,000
 Forty per cent of the salary is one lakh ninety-two thousand. So which of the three is free? || 1,80,000 · 96,000 · 1,92,000: which? || 8
 Ninety-six thousand, the smallest. || EXEMPT Rs 96,000
 Anyone who pays rent without receiving HRA can still claim a deduction under another section, but again only in the old regime. || no HRA: deduction for RENT (old: 80GG), OLD regime
-In the old regime there is also the professional tax, which may be taken off the salary. || PROFESSIONAL TAX paid: deduction, OLD regime
+In the old regime there is also professional tax, which can be deducted from the salary. || PROFESSIONAL TAX paid: deduction, OLD regime
 ## Vilathikulam, Vaippar Bank
 Now let us test you in Vilathikulam, where the chillies are drying on the road. At Vaippar Bank, Devaraj sneezes, and Poongodi hands him three pay slips. || Vaippar Bank, Vilathikulam
 A doctor gets a salary of seven lakh from the hospital, and nothing else. New regime. How much tax? || DOCTOR: SALARY Rs 7 LAKH, NEW regime: TAX? || 11

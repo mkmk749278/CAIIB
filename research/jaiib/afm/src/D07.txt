@@ -11,12 +11,12 @@ Aunt Valliammai lays the bill for her new mixer on the counter. Four thousand ru
 Thenmozhi looks at the bill. There are two lines on it, C-G-S-T and S-G-S-T, three hundred and sixty rupees each. || CGST 360 + SGST 360
 At the end of this class you can read every line of that bill. We begin with the two families of taxes. Then we see how one tax took the place of many. And then its four names, its rates, and the people who decide them. || DIRECT, INDIRECT → GST → 4 NAMES → RATES → COUNCIL
 ## Two families
-You need two words for this. Impact and incidence. The impact is on the one who must hand the tax to the State. The incidence is on the one whose purse becomes lighter in the end. || IMPACT: who must PAY it to the State · INCIDENCE: who BEARS it
+You need two words for this. Impact and incidence. Impact falls on the person who pays the tax to the government. Incidence falls on the person who actually bears the cost in the end. || IMPACT: who must PAY it to the State · INCIDENCE: who BEARS it
 With the income tax it is the same person. The aunt owes it, and the aunt pays it. She cannot pass it on to anybody. That is a direct tax. || DIRECT TAX: impact and incidence on the SAME person
 Income tax and corporate tax belong here. || INCOME TAX · CORPORATE TAX
 With the mixer it is different. The shop hands the money to the State, but the aunt has paid it, within the price. That is an indirect tax. || INDIRECT TAX: the seller hands it over, the CONSUMER bears it
 This group includes GST, the old value added tax, and customs duty at the border. || GST · VAT · CUSTOMS DUTY
-There is a third direct tax that you meet only in the exam, the wealth tax. One per cent on certain wealth above thirty lakh. It was abolished from April twenty sixteen. || WEALTH TAX: DIRECT, 1% above Rs 30 LAKH, ABOLISHED from 1 April 2016
+Before we move on, there is one more direct tax you still see in exam papers: wealth tax, charged at one per cent on certain wealth above thirty lakh, though it was abolished from April twenty sixteen. || WEALTH TAX: DIRECT, 1% above Rs 30 LAKH, ABOLISHED from 1 April 2016
 It brought in too little for so much work. But if you are asked for its kind, it is still direct. || abolished, but its KIND: DIRECT
 GST, customs duty, wealth tax. Which one is direct? || GST · CUSTOMS · WEALTH TAX: which is DIRECT? || 7
 The wealth tax. || WEALTH TAX
@@ -45,7 +45,7 @@ Kerala. || KERALA: destination
 Which of these is no longer charged today, central GST, integrated GST, or service tax? || CGST · IGST · SERVICE TAX: which is gone? || 7
 The service tax. || SERVICE TAX
 ## Four names
-Now back to the bill. Buyer and seller are both in Tamil Nadu. Then two of them share the tax, half and half. || same STATE: two HALVES
+Now back to the bill. When buyer and seller are both in Tamil Nadu, the Centre and the State share the tax, half and half. || same STATE: two HALVES
 CGST for the Centre, and SGST for the State. || CGST: CENTRAL · SGST: STATE
 If you are in a Union Territory without a legislature of its own, for example in Lakshadweep, the State's half is called UTGST. || UTGST: UNION TERRITORY without a legislature
 And if the thing crosses a State border, or is imported from abroad? Then there is only one line on the bill, the integrated one, IGST. The Centre collects it, and passes the State's share on to the State that uses the thing. || another STATE, or IMPORT: IGST, INTEGRATED
@@ -76,14 +76,14 @@ No. They have two thirds, and three quarters are needed. || NO: 2/3 < 3/4
 Petrol, packaged food, alcohol. Which one is under GST? || PETROL · PACKAGED FOOD · ALCOHOL: which has GST? || 7
 The packaged food. || PACKAGED FOOD
 ## Kundadam, Peranai Bank
-Now let us step out of the shop for a quick bill-checking drill at Peranai Bank in Kundadam, where wind turbines stand between the goats, Edison has a pile of bills, and Meenatchi holds one after the other against the light. || Peranai Bank, Kundadam
+Now let us step out of the shop for a quick bill-checking drill at Peranai Bank in Kundadam, where wind turbines stand between the goats. Edison has a pile of bills, and Meenatchi holds them up one by one. || Peranai Bank, Kundadam
 A pump for ten thousand rupees, sold within Tamil Nadu, at eighteen per cent. Which lines are on the bill? || PUMP Rs 10,000, same STATE, 18%: ? || 11
 CGST nine hundred and SGST nine hundred. || CGST 900 + SGST 900
 A machine that came from Germany by ship. Which GST? || IMPORT: which GST? || 7
 IGST. || IGST
 A clerk says that GST is a direct tax, because the shop pays it itself. Is that right? || the SHOP pays, so DIRECT? || 8
 No. The consumer bears it, so it is indirect. || NO: INDIRECT
-And V-T GST, does that exist? || VTGST? || 6
+And what if an exam option mentions V-T GST, does any such tax exist? || VTGST? || 6
 No. There are only four names. || NO: CGST, SGST, UTGST, IGST
 ## Five questions, the way the paper asks them
 Meenatchi ties the bills together, and we take five questions, the way the paper asks them. First. When did GST begin? || 1. GST: START? || 6

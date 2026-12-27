@@ -44,7 +44,7 @@ Has the bank already earned the part for April? || discount for APRIL: earned by
 No. It is income received too early. So we take it out of this year's income. Rebate on bills discounted, or unexpired discount. || REBATE ON BILLS DISCOUNTED = UNEXPIRED DISCOUNT
 Because it is income received in advance, we show it as a liability under schedule five, other liabilities and provisions, and deduct it from interest earned. || Dr INTEREST AND DISCOUNT (less in 13) · Cr REBATE ON BILLS DISCOUNTED (in 5)
 Then on the first of April, that entry is reversed so the amount counts as income in the new financial year. || reversed on 1 April
-Now the sum. Three lakh sixty-five thousand, twelve per cent, thirty days left. || Rs 3,65,000 · 12% · 30 days left
+Now let us work out a quick sum on this: suppose the bill amount is three lakh sixty-five thousand rupees, the annual discount rate is twelve per cent, and thirty days fall in the next year. || Rs 3,65,000 · 12% · 30 days left
 One year is forty-three thousand eight hundred. Divide by three hundred and sixty-five, times thirty. How much is it? || 3,65,000 × 12% × 30 ÷ 365 = ? || 14
 Three thousand six hundred rupees. || Rs 3,600
 And now you can solve what the paper likes to ask. Interest one lakh, discount twenty thousand, dividend on investments ten thousand, commission five thousand. Unexpired discount two thousand. || interest 1,00,000 · discount 20,000 · dividend on investments 10,000 · commission 5,000 · unexpired discount 2,000
@@ -63,7 +63,7 @@ Interest on a bad loan. Accrual or cash? || interest on an NPA: accrual or cash?
 Cash. || CASH
 ## How much do we put aside?
 Even for good loans we put a little aside. Farm loans, small firms and home loans, a quarter per cent. || STANDARD: 0.25%: agriculture, micro and small, individual housing
-Medium firms and all others, zero point four. Loans to commercial real estate builders carry one per cent, or zero point seven five per cent if the builder's project is residential housing. || 0.40%: medium and all others · 1.00%: commercial real estate · 0.75%: its residential housing part
+For medium firms and all other standard loans, the provision is zero point four per cent. Loans to commercial real estate builders carry one per cent, or zero point seven five per cent if the builder's project is residential housing. || 0.40%: medium and all others · 1.00%: commercial real estate · 0.75%: its residential housing part
 Substandard, fifteen per cent of the whole loan. And if there was no security from the beginning, twenty-five. || SUBSTANDARD: 15% of the total · UNSECURED: 25% (infrastructure with escrow: 20%)
 We have a mortgage, says Thenmozhi. Can I deduct it, before I take the fifteen per cent? || deduct the SECURITY before taking 15%? || 7
 No. Fifteen per cent of everything that is owed. || NO: on the TOTAL outstanding
@@ -79,11 +79,11 @@ If the bad loan was a fraud, the bank may spread the provision over four quarter
 And a staff home loan, where the interest is paid only after the principal? Is the interest overdue from the first quarter? || STAFF HOUSING LOAN, interest after principal: overdue at once? || 7
 No. Only when an instalment is missed on its day. || NO: only on default on the due date
 ## The investments
-One more special item, schedule eight again. Since April twenty twenty-four a bank sorts its investments into three groups. || INVESTMENTS since 1 April 2024: three categories
+Now one more special item, this time on the investments side, which sits in schedule eight of the balance sheet. Since April twenty twenty-four, a bank sorts its investments into three groups. || INVESTMENTS since 1 April 2024: three categories
 First is held to maturity: the bank plans to keep it until it ends, so today's market price does not matter, and it stays at amortised cost, its purchase cost adjusted steadily over time. || HELD TO MATURITY (HTM): AMORTISED COST, not marked to market
 The second group is available for sale, and the third is fair value through profit and loss, which includes held for trading, where today's market price directly affects the books. || AVAILABLE FOR SALE (AFS) · FAIR VALUE THROUGH PROFIT AND LOSS (FVTPL), with HELD FOR TRADING (HFT)
-Two old numbers have gone. The limit of twenty-five per cent for held to maturity, and the ninety days for held for trading. || gone: HTM limit 25% ✗ · HFT 90 days ✗
-Units of a mutual fund. Are they SLR investments? || MUTUAL FUND units: SLR or non-SLR? || 6
+Two old RBI limits have been removed under the new rules: the old twenty-five per cent cap on held to maturity investments, and the ninety-day holding limit for held for trading. || gone: HTM limit 25% ✗ · HFT 90 days ✗
+SLR stands for Statutory Liquidity Ratio, the approved liquid securities a bank is required to hold. Now tell me, do units of a mutual fund count as SLR investments? || MUTUAL FUND units: SLR or non-SLR? || 6
 No, non-SLR. || NON-SLR
 ## Pattukkottai, Agniyar Bank
 Now let us test you where the coconuts are stacked at the roadside. At Agniyar Bank in Pattukkottai, Selvarani prepares the year end, and Rahim calculates. || Agniyar Bank, Pattukkottai

@@ -74,6 +74,8 @@ The average rate.
 
 Now the aunt. On a fixed deposit the bank deducts ten per cent, but only once the interest of the year has crossed a line.
 
+Older papers know this rule as section one hundred and ninety-four A, for interest that does not come from securities.
+
 For most people the line is fifty thousand rupees a year. For people of sixty and above it is one lakh.
 
 Old papers have forty and fifty thousand. That changed in April twenty twenty-five.

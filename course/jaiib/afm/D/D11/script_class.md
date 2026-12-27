@@ -44,7 +44,7 @@ N008 · The prime cost, one lakh fifty thousand.
 
 > 1 C: "PRIME COST Rs 1,50,000"
 
-N009 · Now the overheads of the factory come on top, thirty thousand. That gives the works cost.
+N009 · Now factory overheads of thirty thousand are added on top, bringing the works cost to one lakh eighty thousand.
 
 > 1 C: "+ FACTORY OVERHEADS 30,000 = WORKS COST 1,80,000"
 
@@ -64,7 +64,7 @@ N013 · Five rupees and twenty-five paise.
 
 > 1 C: "Rs 5.25"
 
-N014 · And if a stock is left? Bricks that are only half made are adjusted at the works cost. Finished bricks are adjusted after the cost of production.
+N014 · And what if some stock is left over? Half-made bricks, called work-in-progress, are adjusted at works cost, while finished bricks are adjusted after cost of production.
 
 > 1 C: "HALF-MADE stock: at WORKS COST · FINISHED stock: after COST OF PRODUCTION"
 
@@ -114,7 +114,7 @@ N025 · What is written on it? First, the material, taken from the store against
 
 > 1 C: "MATERIAL: MATERIAL REQUISITION NOTE"
 
-N026 · If something is left and goes back to the store, a second slip is written, and the amount is taken off the card.
+N026 · If unused material goes back to the store, a material return note is written, and that amount is deducted from the job cost card.
 
 > 1 C: "left over → MATERIAL RETURN NOTE: subtract"
 
@@ -164,7 +164,7 @@ N037 · Second, a cost that several departments share is divided fairly. That is
 
 > 1 C: "2. APPORTIONMENT: SHARED cost → divided"
 
-N038 · What is fair? The rent by floor space, the canteen by the number of people, and the power by the horsepower of the machines.
+N038 · What is a fair basis? Rent is shared by floor area, canteen expenses by the number of employees, and power by the horsepower of the machines.
 
 > 1 C: "RENT: FLOOR AREA · CANTEEN: HEADS · POWER: HORSEPOWER"
 
@@ -280,7 +280,7 @@ N065 · Each new lot costs her two hours of cleaning and setting up. So large lo
 
 > 1 C: "SET-UP COST per lot: large LOTS are good"
 
-N066 · But jars that stand on the shelf cost money too, for space and interest, that is called holding or shelf cost, so small lots would be good.
+N066 · But jars sitting on the shelf also cost money for storage space and tied-up capital, which is called holding or carrying cost, so smaller lots help reduce it.
 
 > 1 C: "CARRYING COST: small LOTS are good"
 
@@ -288,7 +288,7 @@ N067 · In between there is a size where both together cost the least. That is t
 
 > 1 C: "ECONOMIC BATCH QUANTITY, EBQ"
 
-N068 · The formula goes like this. Two, times the need of the year, times the set-up cost of one lot. Divide by the cost of keeping one piece for a year, known as the carrying cost. And from that the square root.
+N068 · The formula is the square root of two times annual demand, times the set-up cost per batch, divided by the annual carrying cost per unit.
 
 > 1 C: "EBQ = √( 2 × A × S ÷ C )"
 

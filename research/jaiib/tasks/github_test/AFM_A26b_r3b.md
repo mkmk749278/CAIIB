@@ -68,7 +68,7 @@ Suppose a partner of an audit firm sits on the Board of the bank. Can another pa
 
 No. The whole firm is out.
 
-And if the firm does its work very badly, the bank gives it a chance to explain and then ends the contract. It tells its Audit Committee, the Reserve Bank and the Institute of Chartered Accountants.
+And if the firm's performance is unsatisfactory, the bank gives it a chance to explain before ending the contract, and then reports this to its Audit Committee, the Reserve Bank, and the Institute of Chartered Accountants.
 
 Who makes these rules for concurrent auditors in banks? (pause 6 seconds)
 
@@ -86,7 +86,7 @@ Who prepares the accounts, he asks Thenmozhi. You, she says. No. The bank prepar
 
 His opinion is whether they give a true and fair view, and whether laws and standards were followed. He also looks at the controls.
 
-In a bank he looks above all at the loans. And at priority sector lending, CRR, SLR and the capital, and whether the rules of the Reserve Bank were followed.
+In a bank he looks closely at the loans and advances, along with priority sector lending, C-R-R, S-L-R, capital adequacy, and whether Reserve Bank guidelines were followed.
 
 His report is printed with the accounts, so everybody can read it.
 
@@ -128,7 +128,7 @@ Older books say four years. That is over.
 
 Can the concurrent auditor of a bank also be its statutory auditor? No. He would check his own work.
 
-And between other work for the bank and the audit there has to be a gap of one year.
+And if a firm has done any other non-audit work for the bank, there must be a cooling-off gap of one year before it can become statutory auditor.
 
 One firm cannot take every bank in the country. In one year at most four commercial banks, and only one of them from the public sector.
 
@@ -140,7 +140,7 @@ A small bank needs one firm. A big one needs at least two, who work together. Jo
 
 Where does big begin? At assets of fifteen thousand crore.
 
-There is also a maximum limit, set in four slabs by asset size. Up to five lakh crore, four firms; up to ten lakh crore, six firms.
+There is also a maximum limit on joint audit firms, set in four slabs by the bank's asset size: up to five lakh crore, four firms; up to ten lakh crore, six firms.
 
 Up to twenty lakh crore, eight firms. And above twenty lakh crore, twelve.
 
@@ -166,9 +166,9 @@ The Board reads it, writes its view, and sends it to the Reserve Bank. Within ho
 
 The accounts themselves also go to the Reserve Bank, with the auditor's report, in three copies. Within three months of the end of the year.
 
-And if the auditor himself worked badly, the bank tells the Reserve Bank within two months after the audit.
+And if the statutory auditor's work is found unsatisfactory, the bank must report this to the Reserve Bank within two months after the audit.
 
-Sometimes the Reserve Bank is not satisfied. Then it can order a special audit, of a single transaction or of a whole period, in the interest of the public or the depositors.
+Sometimes the Reserve Bank is not satisfied with the audit, so it can order a special audit of a single transaction or of a whole period, in the interest of the public or the depositors.
 
 Under which section does the Reserve Bank order a special audit? (pause 8 seconds)
 

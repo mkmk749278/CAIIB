@@ -178,6 +178,8 @@ Whether he really had costs does not matter.
 
 But do not mix it up. This section, the old eighty U, is for the person himself. If somebody looks after a disabled son or mother, that is another section, the old eighty D-D.
 
+Its number today is one hundred and fifty-four.
+
 A resident with a certified disability of fifty per cent spent nothing on doctors this year. What is deducted? (pause 9 seconds)
 
 Seventy-five thousand.

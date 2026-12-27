@@ -35,7 +35,7 @@ Eighty kilos should have been enough, ninety were used, and the standard price i
 Three hundred, adverse. || − 10 × 30 = 300 A
 ## Why?
 A number is not yet a reason. Why does a material cost more than it should? || CAUSES of a MATERIAL VARIANCE
-Three groups. Another price. Another quantity. Or something unusual, theft, fire, breakage. || PRICE · QUANTITY · THEFT, FIRE, DAMAGE
+They fall into three groups: a change in purchase price, a change in quantity used, or an unusual event like theft, fire, or breakage. || PRICE · QUANTITY · THEFT, FIRE, DAMAGE
 And why is too much used? Because the goods were bad. Because somebody worked carelessly. Or because a knife was blunt and a machine wrongly set. || TOO MUCH USED: bad MATERIAL · poor WORK · poor TOOLS, MACHINES
 In the paper all three stand there, and then the answer is, all of the above. || often: ALL OF THE ABOVE
 With Sankari it was the first one. The cheap mangoes were small, with much peel and little fruit. So the two parts belonged together. || CHEAP mangoes → more PEEL: connected
@@ -61,7 +61,7 @@ Mix and yield. || MIX + YIELD
 ## The work
 Labour works in the same way, only the names change. Price is called the rate, and quantity is called time. || LABOUR: PRICE → RATE · QUANTITY → HOURS
 One hundred jars should take twenty hours, at fifty rupees. In fact twenty-two hours were paid, at forty-seven. || STANDARD 20 HOURS × 50 · ACTUAL 22 × 47
-The whole. One thousand minus one thousand and thirty-four. Thirty-four rupees, adverse. || 1,000 − 1,034 = 34 A: LABOUR COST VARIANCE
+The total labour cost variance is one thousand minus one thousand and thirty-four, which is thirty-four rupees, adverse. || 1,000 − 1,034 = 34 A: LABOUR COST VARIANCE
 Now the rate. Three rupees less an hour, for all hours paid. How much? || RATE VARIANCE = (50 − 47) × 22 = ? || 11
 Sixty-six, favourable. || + 66 F
 And the time. Two hours too long, at the rate on the card. How much? || EFFICIENCY VARIANCE = (20 − 22) × 50 = ? || 11
@@ -77,7 +77,7 @@ The idle time variance. || IDLE TIME
 Fifty hours were the standard, forty-six were worked, the standard rate is sixty. The efficiency variance? || STANDARD 50 HOURS · WORKED 46 · RATE 60: ? || 11
 Two hundred and forty, favourable. || 4 × 60 = 240 F
 ## The rent
-Now the overheads, meaning all workshop costs other than direct material and labour. For the variable ones it works just as before, one part for spending and one for efficiency. || VARIABLE OVERHEADS: EXPENDITURE + EFFICIENCY
+Now the overheads, meaning all workshop costs other than direct material and labour. For variable overheads it works just like labour, split into an expenditure variance for spending and an efficiency variance for hours. || VARIABLE OVERHEADS: EXPENDITURE + EFFICIENCY
 The fixed ones are different. The rent is the same, whether she makes many jars or few. But every jar has been given a share of it. || FIXED OVERHEADS: RENT is the same, each JAR carries a SHARE
 She planned six thousand rupees for six hundred jars. So ten rupees a jar. || PLAN 6,000 ÷ 600 = Rs 10 per JAR
 In fact she spent six thousand three hundred, and made only five hundred and sixty jars. || SPENT 6,300 · MADE 560
@@ -85,13 +85,13 @@ First the spending. The plan minus what was spent. How much? || EXPENDITURE VARI
 Three hundred, adverse. || 300 A
 Then the number. Five hundred and sixty jars have absorbed only five thousand six hundred rupees. So how much of the planned rent was left uncovered? || VOLUME VARIANCE = 5,600 − 6,000 = ? || 11
 Four hundred, adverse. || 400 A
-Together seven hundred. This second part, the volume variance, exists only with fixed overheads. || TOTAL 700 A · VOLUME VARIANCE: only FIXED overheads
-The volume can be missed for three reasons. People worked slowly, the machines were not used fully, or there were too few working days. || VOLUME = EFFICIENCY + CAPACITY + CALENDAR
+Together, three hundred plus four hundred gives seven hundred rupees adverse, and this second part, the volume variance, exists only with fixed overheads. || TOTAL 700 A · VOLUME VARIANCE: only FIXED overheads
+The fixed overhead volume variance splits into three parts: efficiency when people work slowly, capacity when machines are under-used, and calendar when there are fewer working days. || VOLUME = EFFICIENCY + CAPACITY + CALENDAR
 With which overheads is there a volume variance? || VOLUME VARIANCE: which OVERHEADS? || 6
 With the fixed ones. || FIXED
 ## What happens to them in the books
 Once you find a variance, where do you record it? Small differences, and those that come from something unusual, go straight to the costing profit and loss account. The good ones on the credit side, the bad ones on the debit side. || small or ABNORMAL → COSTING PROFIT AND LOSS · F: CREDIT · A: DEBIT
-But if the standard itself was wrong and the difference is large, it is shared out over what is sold and what is still in stock. || WRONG STANDARD, large → shared over WORK IN PROGRESS, STOCK, COST OF GOODS SOLD
+But if the standard itself was wrongly set and the variance is large, it is apportioned between cost of goods sold and closing stock. || WRONG STANDARD, large → shared over WORK IN PROGRESS, STOCK, COST OF GOODS SOLD
 An adverse variance. On which side of the costing profit and loss account? || ADVERSE: DEBIT or CREDIT? || 6
 On the debit side. || DEBIT
 ## Melur, Mayura Bank

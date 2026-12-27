@@ -14,7 +14,7 @@ So today we look at long-term finance. First, a loan for a machine. Then a promi
 A term loan is given for a fixed asset, and it is paid back in instalments, over three to ten years. For a road or a power plant it can be longer. || TERM LOAN: for FIXED ASSETS, 3 to 10 years, in INSTALMENTS
 Land, a building, a machine, the furniture of an office. For such things a bank gives a term loan. || land, building, machinery, office equipment
 For limes and for customers who pay later, it does not. There the cash credit is the right thing. || CURRENT ASSETS: cash credit, overdraft, NOT term loan
-Once it is paid back, a term loan is finished. You cannot draw it again, as with a cash credit. || not REVOLVING
+Once a term loan is repaid, it is closed. You cannot withdraw money from it again, unlike a cash credit limit. || not REVOLVING
 Often there is a pause at the start, because the machine must first be set up. This is the moratorium. || MORATORIUM = pause before the first instalment
 Long money may also carry a part of the daily business. Some stock is always there, summer and winter. That permanent part belongs on long money too. || LONG-TERM FUNDS: fixed assets + the PERMANENT part of working capital
 And if somebody buys a building with short money? Then the bill comes long before the building has earned it. || short funds for long assets = MISMATCH, diversion of funds
@@ -25,13 +25,13 @@ Current assets. || CURRENT ASSETS
 ## How it is paid back
 The usual way is the instalment, a bit of interest and a bit of the loan each month, until nothing is left. || AMORTISING: principal paid off step by step
 But there are two others, and their names are easy to mix up. A bullet, and a balloon. || BULLET · BALLOON
-A bullet hits once. During the years you pay only interest, and at the end the whole loan in one shot. || BULLET: only INTEREST during the term · 100% of PRINCIPAL at the end
+A bullet hits once. During the loan period you pay only interest, and at the end you repay the full principal in one shot. || BULLET: only INTEREST during the term · 100% of PRINCIPAL at the end
 A balloon is something that swells. You pay small instalments, with a part of the loan in them. And what is left at the end is large. || BALLOON: part of PRINCIPAL in instalments · a LARGE last payment
 A company pays only interest for five years, and then the full ten crore. Which one is it? || only INTEREST, then all 10 CRORE: = ? || 8
 A bullet. || BULLET
 ## Can the machine carry the loan?
 Now the bank asks, does the business earn enough for interest and instalments? For this there is one ratio, the debt service coverage ratio, DSCR. || DSCR = DEBT SERVICE COVERAGE RATIO
-On top stands the cash that the business makes. Profit after tax, plus depreciation, plus the interest. If there is lease rent, that too. || TOP: PROFIT AFTER TAX + DEPRECIATION + INTEREST (+ lease rentals)
+In the numerator goes the cash the business makes: profit after tax, plus depreciation, plus interest, and lease rent if there is any. || TOP: PROFIT AFTER TAX + DEPRECIATION + INTEREST (+ lease rentals)
 Why do we add depreciation? Because it reduced profit, not cash. It is still in the till. || DEPRECIATION: no cash went out
 Below stands what must be paid. The interest, and the instalment of the loan. || BELOW: INTEREST + PRINCIPAL due
 Let us do one. Profit after tax eighteen lakh, depreciation twelve, interest ten. That is forty lakh. || 18 + 12 + 10 = 40 LAKH
@@ -85,7 +85,7 @@ Now it is built. The day on which it starts to work has a long name, the date of
 Everybody knows that building takes longer than planned. So the bank may move this day, and the loan is still standard. Up to three years for infrastructure, up to two for the others. || DCCO may move: INFRASTRUCTURE up to 3 YEARS · others up to 2 YEARS → still STANDARD
 And if the project becomes more expensive, the bank may lend up to ten per cent over the original cost. || COST OVERRUN: up to 10% of the original cost
 During the building the bank puts aside one per cent of the loan as a provision. For commercial real estate, one and a quarter. || PROVISION in construction: 1% · commercial real estate 1.25%
-As soon as it runs, it is less. Forty paise for a hundred rupees, as with normal loans. || operational: 0.40% · commercial real estate 1%
+As soon as it runs, it drops to zero point four per cent, or forty paise per hundred rupees, as with normal loans. || operational: 0.40% · commercial real estate 1%
 And how long may such a loan run? With the pause at the start, at most eighty-five per cent of the life of the project. || TENOR incl. MORATORIUM: at most 85% of the ECONOMIC LIFE
 A bridge will live for forty years. How long may the loan run at most? || LIFE 40 years: loan at most ? || 11
 Thirty-four years. || 40 × 0.85 = 34 YEARS
@@ -96,9 +96,9 @@ Fifty-one per cent. || 51%
 ## What the bank looks at
 When an old firm takes a loan, the bank looks back. At its balance sheets, its profits, and its security. || CORPORATE LOAN: looks BACK · balance sheet, profit, security
 A new project has no past. So the bank must look forward. || PROJECT: looks FORWARD · future cash, DSCR, IRR
-And if it goes wrong, the bank can often take only the project, not the houses of the founders. This is called limited recourse. || LIMITED RECOURSE: only the project stands for the loan
+And if the project fails, the bank can usually claim only the project assets, not the other assets of the promoters. This is called limited recourse. || LIMITED RECOURSE: only the project stands for the loan
 So the bank does five appraisals, technical, commercial, financial, economic, and managerial. Does it work technically? Will somebody buy it? Does the money add up? Is it good for the country? And are the people running it capable? || TECHNICAL · COMMERCIAL · FINANCIAL · ECONOMIC · MANAGERIAL
-A fine IRR is of no use if the river shifts its course. All five must be right. || all FIVE must hold
+A fine internal rate of return, or IRR, is of no use if the river shifts its course. All five must be right. || all FIVE must hold
 Is there somebody who has built such a thing before? To which kind of appraisal does this question belong? || has the promoter done it before? → which appraisal? || 9
 To the managerial one. || MANAGERIAL
 ## Hosur, Markandeya Bank

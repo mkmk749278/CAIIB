@@ -1,6 +1,6 @@
 # D16 · "Sixty-four rupees too much" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 7 of 7 past questions · last two fresh listeners 8 / 9 / 9 / 9 and 7 / 7.5 / 8.5 / 8 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D5.6 and D5.7 (material, labour and overhead variances, their causes and their accounting).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module D · May / June 2027 · rules as on 31 December 2026". Variance formulas as in cost accounting practice (ICMAI, CIMA terminology).
 - Story: Kuttalam: Sankari, Marimuthu, Esakkiammal, Thenmozhi. Case: Melur (Mayura Bank): Sekar, Gunaseeli.
@@ -116,7 +116,7 @@ N025 · A number is not yet a reason. Why does a material cost more than it shou
 
 > 1 C: "CAUSES of a MATERIAL VARIANCE"
 
-N026 · Three groups. Another price. Another quantity. Or something unusual, theft, fire, breakage.
+N026 · They fall into three groups: a change in purchase price, a change in quantity used, or an unusual event like theft, fire, or breakage.
 
 > 1 C: "PRICE · QUANTITY · THEFT, FIRE, DAMAGE"
 
@@ -216,7 +216,7 @@ N049 · One hundred jars should take twenty hours, at fifty rupees. In fact twen
 
 > 1 C: "STANDARD 20 HOURS × 50 · ACTUAL 22 × 47"
 
-N050 · The whole. One thousand minus one thousand and thirty-four. Thirty-four rupees, adverse.
+N050 · The total labour cost variance is one thousand minus one thousand and thirty-four, which is thirty-four rupees, adverse.
 
 > 1 C: "1,000 − 1,034 = 34 A: LABOUR COST VARIANCE"
 
@@ -278,7 +278,7 @@ N064 · Two hundred and forty, favourable.
 
 ## The rent
 
-N065 · Now the overheads, meaning all workshop costs other than direct material and labour. For the variable ones it works just as before, one part for spending and one for efficiency.
+N065 · Now the overheads, meaning all workshop costs other than direct material and labour. For variable overheads it works just like labour, split into an expenditure variance for spending and an efficiency variance for hours.
 
 > 1 C: "VARIABLE OVERHEADS: EXPENDITURE + EFFICIENCY"
 
@@ -310,11 +310,11 @@ N072 · Four hundred, adverse.
 
 > 1 C: "400 A"
 
-N073 · Together seven hundred. This second part, the volume variance, exists only with fixed overheads.
+N073 · Together, three hundred plus four hundred gives seven hundred rupees adverse, and this second part, the volume variance, exists only with fixed overheads.
 
 > 1 C: "TOTAL 700 A · VOLUME VARIANCE: only FIXED overheads"
 
-N074 · The volume can be missed for three reasons. People worked slowly, the machines were not used fully, or there were too few working days.
+N074 · The fixed overhead volume variance splits into three parts: efficiency when people work slowly, capacity when machines are under-used, and calendar when there are fewer working days.
 
 > 1 C: "VOLUME = EFFICIENCY + CAPACITY + CALENDAR"
 
@@ -332,7 +332,7 @@ N077 · Once you find a variance, where do you record it? Small differences, and
 
 > 1 C: "small or ABNORMAL → COSTING PROFIT AND LOSS · F: CREDIT · A: DEBIT"
 
-N078 · But if the standard itself was wrong and the difference is large, it is shared out over what is sold and what is still in stock.
+N078 · But if the standard itself was wrongly set and the variance is large, it is apportioned between cost of goods sold and closing stock.
 
 > 1 C: "WRONG STANDARD, large → shared over WORK IN PROGRESS, STOCK, COST OF GOODS SOLD"
 

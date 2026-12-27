@@ -60,7 +60,7 @@ N012 · But this is paid at the start of the three months, not at the end. So br
 
 > 1 C: "paid at the START → discount it"
 
-N013 · So we discount the twenty-five thousand at the nine per cent market rate for a quarter of a year, dividing by one plus nine per cent for three months, which is one point zero two two five.
+N013 · So we discount that twenty-five thousand at the nine per cent market rate for three months: nine per cent divided by four is two point two five per cent, so we divide twenty-five thousand by one point zero two two five.
 
 > 1 C: "25,000 ÷ 1.0225 = Rs 24,449.88"
 
@@ -114,7 +114,7 @@ N025 · That is five lakh.
 
 > 1 C: "1% × 10,00,00,000 ÷ 2 = Rs 5,00,000"
 
-N026 · Swaps are customised contracts traded over the counter; they are allowed in India, and the Reserve Bank regulates them, with no upper limit on the amount.
+N026 · Swaps are customised contracts traded over the counter, meaning directly between two parties; they are allowed in India, and the Reserve Bank regulates them, with no upper limit on the amount.
 
 > 1 C: "allowed in INDIA, regulated by RBI · no cap on NOTIONAL PRINCIPAL"
 
@@ -194,7 +194,7 @@ N044 · Over the counter.
 
 ## The right to say no
 
-N045 · Now back to Isakki. His ten rupees have bought a right, and no duty. That is the difference between an option and everything that we had so far.
+N045 · Now back to Isakki. His ten rupees have bought a right, with no obligation. That is the difference between an option and everything we have seen so far.
 
 > 1 C: "OPTION: BUYER has the RIGHT, not the OBLIGATION"
 
@@ -356,7 +356,7 @@ N083 · And if a borrower buys a cap and sells a floor at the same time, he move
 
 > 1 C: "COLLAR = buy a CAP + sell a FLOOR"
 
-N084 · They do not stand in the balance sheet as a loan. And the buyer again risks only his premium.
+N084 · They stay off the balance sheet and are not shown as a loan, and the buyer again risks only his premium.
 
 > 1 C: "OFF BALANCE SHEET · limited loss for the BUYER"
 
@@ -376,7 +376,7 @@ N088 · A floor.
 
 > 1 C: "FLOOR"
 
-N089 · There is one more name that you should have heard, the butterfly. It is made of four options with three strike prices.
+N089 · Before we wrap up options, there is one more exam term you should know: the butterfly strategy, which combines four options across three strike prices.
 
 > 1 C: "BUTTERFLY SPREAD: 4 options, 3 STRIKES"
 
@@ -428,7 +428,7 @@ N100 · A credit default swap.
 
 ## Five questions, the way the paper asks them
 
-N101 · A sheep looks in through the door, and we have five questions, the way the paper asks them. First. Which contract gives the buyer a right, but no duty?
+N101 · A sheep looks in through the door, and we have five questions, the way the paper asks them. First. Which contract gives the buyer a right, with no obligation?
 
 > 1 C: "1. RIGHT, no OBLIGATION: = ?" · H: 6 s
 

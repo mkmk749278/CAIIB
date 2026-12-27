@@ -17,18 +17,18 @@ Six thousand rupees, six hundred jars. How much rent is in each? || 6,000 ÷ 600
 Ten rupees. So for him a jar costs forty. || 30 + 10 = Rs 40
 The jar has absorbed its share of the fixed cost, as bread absorbs milk. That is absorption costing, also called full costing. || ABSORPTION COSTING = FULL COSTING
 All costs of making go into the product, the variable and the fixed ones. || PRODUCT COST: VARIABLE + FIXED MANUFACTURING COST
-All costs of making, please. Not the salesman, and not the office. Those belong to the month, here too. || SELLING, ADMINISTRATION: NOT in the STOCK
+Only the costs of making go into the jar, not the salesman and not the office. Those belong to the month in absorption costing too. || SELLING, ADMINISTRATION: NOT in the STOCK
 Which costing puts the variable and the fixed production costs into the product? || VARIABLE + FIXED into the PRODUCT: ? || 7
 Absorption costing. || ABSORPTION COSTING
 Does the salesman's commission go into the value of the stock? || COMMISSION in the STOCK? || 6
 No. || NO
 ## Two sums from the paper
 A factory makes twenty thousand lamps a year. Material and direct labour cost forty-five rupees a lamp. The variable overheads are seventy-five thousand in all, and the fixed ones two lakh twenty thousand. || 20,000 LAMPS · DIRECT 45 · VARIABLE OVERHEADS 75,000 · FIXED 2,20,000
-The trap is that the first number is per lamp, and the other two are for the whole year. So divide those first. How much is fixed cost per lamp, and how much variable? || PER LAMP: FIXED? VARIABLE? || 17
+The trap is that the first number is per lamp, while the two overhead figures are for the whole year. So divide both overheads by twenty thousand first. How much is fixed overhead per lamp, and how much is variable overhead per lamp? || PER LAMP: FIXED? VARIABLE? || 17
 Eleven rupees, and three rupees seventy-five. || 11.00 · 3.75
 And the whole lamp? || 45 + 3.75 + 11 = ? || 8
 Fifty-nine rupees seventy-five. || Rs 59.75
-Now the hard one. It has been asked nine times. The variable cost is two hundred rupees, and the total cost two hundred and eighty. The fixed cost is forty lakh, and the margin of safety twenty per cent. || VARIABLE 200 · TOTAL 280 · FIXED 40,00,000 · SAFETY 20%
+Now let us try a tougher exam question that has been asked nine times, combining absorption costing with break-even. The variable cost is two hundred rupees, the total cost is two hundred and eighty, the fixed cost is forty lakh, and the margin of safety is twenty per cent. || VARIABLE 200 · TOTAL 280 · FIXED 40,00,000 · SAFETY 20%
 You look for the units and the price. It takes three small steps. How much fixed cost is in one piece, and how many pieces are that? || 1. FIXED per UNIT? → UNITS? || 16
 Eighty rupees. So fifty thousand pieces. || 280 − 200 = 80 → 40,00,000 ÷ 80 = 50,000
 Second. With twenty per cent safety, where is the break-even point? || 2. BREAK-EVEN = 80% of 50,000 = ? || 10
@@ -45,7 +45,7 @@ So if she makes only five hundred and fifty jars, how much rent have they absorb
 Five thousand five hundred. || Rs 5,500
 But six thousand were paid. Five hundred rupees have found no jar. That is under-absorption. || 6,000 − 5,500 = 500 UNDER-ABSORBED
 If she makes more than six hundred, it is over-absorption. In both cases the difference is put right in the profit and loss account. || more than 600: OVER-ABSORBED · adjusted in PROFIT AND LOSS
-With marginal costing there is no such thing. The rent is never put into the jars. || MARGINAL: no UNDER- or OVER-ABSORPTION
+With Sankari's method, which is called marginal costing, there is no such thing, because the rent is never put into the jars. || MARGINAL: no UNDER- or OVER-ABSORPTION
 Ten thousand rupees were absorbed, and nine thousand spent. Under or over? || ABSORBED 10,000 · SPENT 9,000: ? || 7
 Over-absorption. || OVER-ABSORBED by 1,000
 ## Side by side
@@ -54,19 +54,19 @@ First, the fixed cost of production. In marginal costing it belongs to the month
 Second, the stock. Without the fixed part it is worth less, with it more. || 2. STOCK: LOWER ↔ HIGHER
 Third, the middle line of the profit statement: marginal costing shows contribution, while absorption costing shows gross profit. || 3. CONTRIBUTION ↔ GROSS PROFIT
 Fourth, the purpose: marginal costing is for internal management decisions and break-even analysis, while absorption costing is required by accounting standards for published accounts. || 4. DECISIONS, BREAK-EVEN ↔ PUBLISHED ACCOUNTS, AS 2, Ind AS 2
-And the last one, under- and over-absorption, exists only on one side. || 5. UNDER-, OVER-ABSORPTION: only ABSORPTION COSTING
-But one thing is common to both. The fixed cost is paid in both, the question is only when. || BOTH deduct FIXED COST: only the TIME differs
+And the last one, under- and over-absorption, exists only in absorption costing. || 5. UNDER-, OVER-ABSORPTION: only ABSORPTION COSTING
+But one thing is common to both: the fixed cost is paid in both methods, and the question is only when it is charged against profit. || BOTH deduct FIXED COST: only the TIME differs
 Now two statements. First, absorption costing puts the fixed production cost into the product. Second, that is why you need it for the break-even point. Are they right? || 1. FIXED cost INTO the PRODUCT · 2. so needed for BREAK-EVEN: ? || 13
 The first is right, the second is wrong. For the break-even point you need marginal costing. || 1 TRUE · 2 FALSE
 Which of the two do the accounting standards demand for the stock? || AS 2, Ind AS 2: which COSTING? || 6
 Absorption costing. || ABSORPTION
 In which of the two is the stock valued lower? || lower STOCK VALUE: ? || 6
 In marginal costing. || MARGINAL
-And which one is used for cost-volume-profit analysis? || CVP ANALYSIS: ? || 6
+And which one is used for cost-volume-profit, or break-even, analysis? || CVP ANALYSIS: ? || 6
 Marginal costing. || MARGINAL
 ## Where the thousand rupees went
 Now both methods in full. Five hundred jars at fifty rupees give twenty-five thousand of sales, for both. || SALES 25,000
-Sankari takes off fifteen thousand for the jars sold, and the whole rent of six thousand. Four thousand. || MARGINAL: 25,000 − 500 × 30 − 6,000 = 4,000
+Sankari takes off fifteen thousand for the five hundred jars sold at thirty rupees each, and the whole rent of six thousand, leaving four thousand. || MARGINAL: 25,000 − 500 × 30 − 6,000 = 4,000
 Mr Ganapathy takes off five hundred jars at forty rupees. How much is left for him? || ABSORPTION: 25,000 − 500 × 40 = ? || 11
 Five thousand. || Rs 5,000
 Because one hundred jars are still on the shelf, each with ten rupees of rent inside. This part of the rent waits there for the next month. || 100 JARS × Rs 10 = Rs 1,000 of RENT wait on the SHELF

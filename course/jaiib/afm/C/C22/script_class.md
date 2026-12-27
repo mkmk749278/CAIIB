@@ -66,7 +66,7 @@ N013 · False.
 
 ## When do I have my money back?
 
-N014 · The first way is the one that everybody uses in the yard. How long does it take until I have my money back? This is the payback period.
+N014 · The first method is the simplest one business owners use: how many years will it take to recover my original investment? This is the payback period.
 
 > 1 C: "PAYBACK PERIOD = time until the investment is RECOVERED"
 
@@ -120,7 +120,7 @@ N026 · The second way comes from the bookkeeper. The accounting rate of return,
 
 > 1 C: "ARR = ACCOUNTING RATE OF RETURN · uses ACCOUNTING PROFIT, not cash"
 
-N027 · The machine loses seventy-five thousand a year in value. One lakh twenty minus seventy-five leaves a profit of forty-five thousand.
+N027 · Over four years, the three-lakh machine loses seventy-five thousand a year in depreciation, so one lakh twenty thousand minus seventy-five thousand leaves an accounting profit of forty-five thousand.
 
 > 1 C: "DEPRECIATION 3,00,000 ÷ 4 = 75,000 · PROFIT 1,20,000 − 75,000 = 45,000"
 
@@ -276,7 +276,7 @@ N064 · At ten per cent it is minus five hundred and twenty-eight. So the answer
 
 > 1 C: "at 10%: NPV −528"
 
-N065 · From plus to minus it is one thousand seven hundred and eighty in all. Of this we need one thousand two hundred and fifty-two. That is zero point seven.
+N065 · From plus one thousand two hundred and fifty-two to minus five hundred and twenty-eight is a total gap of one thousand seven hundred and eighty, and one thousand two hundred and fifty-two divided by one thousand seven hundred and eighty is zero point seven.
 
 > 1 C: "1,252 + 528 = 1,780 · 1,252 ÷ 1,780 = 0.70"
 
@@ -366,7 +366,7 @@ N085 · And if the cash flow turns negative again in later years, say for a big 
 
 > 1 C: "unusual cash flows → several IRRs"
 
-N086 · What if one machine lives three years, and the other five? Then you compare them per year. This is the equivalent annual annuity.
+N086 · What if two mutually exclusive machines have unequal lives, say three years versus five years? Then you convert each NPV into a yearly figure to compare them, called the equivalent annual annuity.
 
 > 1 C: "UNEQUAL LIVES → EQUIVALENT ANNUAL ANNUITY, or replacement chain"
 

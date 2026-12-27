@@ -40,7 +40,7 @@ N007 · Only where a machine or a material is scarce, you begin there.
 
 > 1 C: "unless a MACHINE or MATERIAL is SCARCE"
 
-N008 · From the sales follows what is made, from that the material and the hours, and then the costs and the money.
+N008 · From the sales budget comes the production plan, then the material and labour hours needed, and finally the costs and the cash.
 
 > 1 C: "SALES → PRODUCTION → MATERIAL, LABOUR → OVERHEADS → CASH"
 
@@ -144,7 +144,7 @@ N032 · One lakh ten thousand.
 
 > 1 C: "Rs 1,10,000"
 
-N033 · Purchases of thirty-five thousand, wages of twenty-five, and overheads of twenty thousand go out. But five thousand of the overheads are depreciation. How much is really paid?
+N033 · Cash going out is thirty-five thousand for purchases, twenty-five thousand for wages, and twenty thousand for overheads, except five thousand of those overheads are depreciation. How much is really paid?
 
 > 1 C: "PURCHASES 35,000 · WAGES 25,000 · OVERHEADS 20,000, incl. DEPRECIATION 5,000: PAID?" · H: 16 s
 
@@ -194,7 +194,7 @@ N044 · To see in advance when money is short and when there is too much.
 
 ## Four ways to sort them
 
-N045 · The paper likes to ask on what basis budgets are divided. There are four.
+N045 · We have now met several kinds of budgets, and the paper likes to ask on what basis they are divided. There are four.
 
 > 1 C: "4 BASES"
 
@@ -268,7 +268,7 @@ N062 · For each one you write a package. What it costs, what it gives, and what
 
 > 1 C: "2. DECISION PACKAGES: MINIMUM · CURRENT · HIGHER level"
 
-N063 · Then you rank these packages. And from the top down they get money, until it is used up.
+N063 · Then you rank these packages, and from the top down you allocate money to them until it is used up.
 
 > 1 C: "3. RANK · 4. ALLOCATE until the MONEY is used up"
 
@@ -326,7 +326,7 @@ N076 · You read in it what is being carried out, what it costs, and what is exp
 
 > 1 C: "shows: WHAT is carried out · its COST · expected RESULTS"
 
-N077 · But not what is left undone. That has been asked five times.
+N077 · What it does not show is work that is left undone, and that exact point has been asked five times.
 
 > 1 C: "NOT: what is NOT carried out"
 

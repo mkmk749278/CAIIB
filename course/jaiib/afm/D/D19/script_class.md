@@ -48,7 +48,7 @@ N009 · All costs of making go into the product, the variable and the fixed ones
 
 > 1 C: "PRODUCT COST: VARIABLE + FIXED MANUFACTURING COST"
 
-N010 · All costs of making, please. Not the salesman, and not the office. Those belong to the month, here too.
+N010 · Only the costs of making go into the jar, not the salesman and not the office. Those belong to the month in absorption costing too.
 
 > 1 C: "SELLING, ADMINISTRATION: NOT in the STOCK"
 
@@ -74,7 +74,7 @@ N015 · A factory makes twenty thousand lamps a year. Material and direct labour
 
 > 1 C: "20,000 LAMPS · DIRECT 45 · VARIABLE OVERHEADS 75,000 · FIXED 2,20,000"
 
-N016 · The trap is that the first number is per lamp, and the other two are for the whole year. So divide those first. How much is fixed cost per lamp, and how much variable?
+N016 · The trap is that the first number is per lamp, while the two overhead figures are for the whole year. So divide both overheads by twenty thousand first. How much is fixed overhead per lamp, and how much is variable overhead per lamp?
 
 > 1 C: "PER LAMP: FIXED? VARIABLE?" · H: 17 s
 
@@ -90,7 +90,7 @@ N019 · Fifty-nine rupees seventy-five.
 
 > 1 C: "Rs 59.75"
 
-N020 · Now the hard one. It has been asked nine times. The variable cost is two hundred rupees, and the total cost two hundred and eighty. The fixed cost is forty lakh, and the margin of safety twenty per cent.
+N020 · Now let us try a tougher exam question that has been asked nine times, combining absorption costing with break-even. The variable cost is two hundred rupees, the total cost is two hundred and eighty, the fixed cost is forty lakh, and the margin of safety is twenty per cent.
 
 > 1 C: "VARIABLE 200 · TOTAL 280 · FIXED 40,00,000 · SAFETY 20%"
 
@@ -156,7 +156,7 @@ N035 · If she makes more than six hundred, it is over-absorption. In both cases
 
 > 1 C: "more than 600: OVER-ABSORBED · adjusted in PROFIT AND LOSS"
 
-N036 · With marginal costing there is no such thing. The rent is never put into the jars.
+N036 · With Sankari's method, which is called marginal costing, there is no such thing, because the rent is never put into the jars.
 
 > 1 C: "MARGINAL: no UNDER- or OVER-ABSORPTION"
 
@@ -190,11 +190,11 @@ N043 · Fourth, the purpose: marginal costing is for internal management decisio
 
 > 1 C: "4. DECISIONS, BREAK-EVEN ↔ PUBLISHED ACCOUNTS, AS 2, Ind AS 2"
 
-N044 · And the last one, under- and over-absorption, exists only on one side.
+N044 · And the last one, under- and over-absorption, exists only in absorption costing.
 
 > 1 C: "5. UNDER-, OVER-ABSORPTION: only ABSORPTION COSTING"
 
-N045 · But one thing is common to both. The fixed cost is paid in both, the question is only when.
+N045 · But one thing is common to both: the fixed cost is paid in both methods, and the question is only when it is charged against profit.
 
 > 1 C: "BOTH deduct FIXED COST: only the TIME differs"
 
@@ -222,7 +222,7 @@ N051 · In marginal costing.
 
 > 1 C: "MARGINAL"
 
-N052 · And which one is used for cost-volume-profit analysis?
+N052 · And which one is used for cost-volume-profit, or break-even, analysis?
 
 > 1 C: "CVP ANALYSIS: ?" · H: 6 s
 
@@ -236,7 +236,7 @@ N054 · Now both methods in full. Five hundred jars at fifty rupees give twenty-
 
 > 1 C: "SALES 25,000"
 
-N055 · Sankari takes off fifteen thousand for the jars sold, and the whole rent of six thousand. Four thousand.
+N055 · Sankari takes off fifteen thousand for the five hundred jars sold at thirty rupees each, and the whole rent of six thousand, leaving four thousand.
 
 > 1 C: "MARGINAL: 25,000 − 500 × 30 − 6,000 = 4,000"
 

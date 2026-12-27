@@ -36,7 +36,7 @@ N006 · For limes and for customers who pay later, it does not. There the cash c
 
 > 1 C: "CURRENT ASSETS: cash credit, overdraft, NOT term loan"
 
-N007 · Once it is paid back, a term loan is finished. You cannot draw it again, as with a cash credit.
+N007 · Once a term loan is repaid, it is closed. You cannot withdraw money from it again, unlike a cash credit limit.
 
 > 1 C: "not REVOLVING"
 
@@ -78,7 +78,7 @@ N016 · But there are two others, and their names are easy to mix up. A bullet, 
 
 > 1 C: "BULLET · BALLOON"
 
-N017 · A bullet hits once. During the years you pay only interest, and at the end the whole loan in one shot.
+N017 · A bullet hits once. During the loan period you pay only interest, and at the end you repay the full principal in one shot.
 
 > 1 C: "BULLET: only INTEREST during the term · 100% of PRINCIPAL at the end"
 
@@ -100,7 +100,7 @@ N021 · Now the bank asks, does the business earn enough for interest and instal
 
 > 1 C: "DSCR = DEBT SERVICE COVERAGE RATIO"
 
-N022 · On top stands the cash that the business makes. Profit after tax, plus depreciation, plus the interest. If there is lease rent, that too.
+N022 · In the numerator goes the cash the business makes: profit after tax, plus depreciation, plus interest, and lease rent if there is any.
 
 > 1 C: "TOP: PROFIT AFTER TAX + DEPRECIATION + INTEREST (+ lease rentals)"
 
@@ -308,7 +308,7 @@ N071 · During the building the bank puts aside one per cent of the loan as a pr
 
 > 1 C: "PROVISION in construction: 1% · commercial real estate 1.25%"
 
-N072 · As soon as it runs, it is less. Forty paise for a hundred rupees, as with normal loans.
+N072 · As soon as it runs, it drops to zero point four per cent, or forty paise per hundred rupees, as with normal loans.
 
 > 1 C: "operational: 0.40% · commercial real estate 1%"
 
@@ -350,7 +350,7 @@ N081 · A new project has no past. So the bank must look forward.
 
 > 1 C: "PROJECT: looks FORWARD · future cash, DSCR, IRR"
 
-N082 · And if it goes wrong, the bank can often take only the project, not the houses of the founders. This is called limited recourse.
+N082 · And if the project fails, the bank can usually claim only the project assets, not the other assets of the promoters. This is called limited recourse.
 
 > 1 C: "LIMITED RECOURSE: only the project stands for the loan"
 
@@ -358,7 +358,7 @@ N083 · So the bank does five appraisals, technical, commercial, financial, econ
 
 > 1 C: "TECHNICAL · COMMERCIAL · FINANCIAL · ECONOMIC · MANAGERIAL"
 
-N084 · A fine IRR is of no use if the river shifts its course. All five must be right.
+N084 · A fine internal rate of return, or IRR, is of no use if the river shifts its course. All five must be right.
 
 > 1 C: "all FIVE must hold"
 

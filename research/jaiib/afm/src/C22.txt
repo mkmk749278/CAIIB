@@ -22,7 +22,7 @@ The level of the stock. || INVENTORY LEVEL
 A statement says, capital investment decisions are easy to reverse. True or false? || "easily reversible": true? || 7
 False. || FALSE
 ## When do I have my money back?
-The first way is the one that everybody uses in the yard. How long does it take until I have my money back? This is the payback period. || PAYBACK PERIOD = time until the investment is RECOVERED
+The first method is the simplest one business owners use: how many years will it take to recover my original investment? This is the payback period. || PAYBACK PERIOD = time until the investment is RECOVERED
 Three lakh, divided by one lakh twenty thousand. Two and a half years. || 3,00,000 ÷ 1,20,000 = 2.5 YEARS
 If the money comes in unevenly, you add it up year by year until the sum is full. || uneven inflows → add up year by year
 It is quick, and it tells you how long you must worry. But it has two blind eyes. || quick, shows LIQUIDITY · but …
@@ -36,7 +36,7 @@ What does the payback period not consider? Name both. || PAYBACK ignores ? and ?
 The time value of money, and the cash after the payback. || TIME VALUE · later CASH
 ## Profit by investment
 The second way comes from the bookkeeper. The accounting rate of return, ARR. It does not look at cash, but at the profit in the books, after depreciation and tax. || ARR = ACCOUNTING RATE OF RETURN · uses ACCOUNTING PROFIT, not cash
-The machine loses seventy-five thousand a year in value. One lakh twenty minus seventy-five leaves a profit of forty-five thousand. || DEPRECIATION 3,00,000 ÷ 4 = 75,000 · PROFIT 1,20,000 − 75,000 = 45,000
+Over four years, the three-lakh machine loses seventy-five thousand a year in depreciation, so one lakh twenty thousand minus seventy-five thousand leaves an accounting profit of forty-five thousand. || DEPRECIATION 3,00,000 ÷ 4 = 75,000 · PROFIT 1,20,000 − 75,000 = 45,000
 Divide this by the investment. But which one? At the start it is three lakh, and at the end nothing. On average, one lakh fifty thousand. || AVERAGE INVESTMENT = 3,00,000 ÷ 2 = 1,50,000
 Forty-five thousand by one lakh fifty thousand is thirty per cent. || ARR = 45,000 ÷ 1,50,000 = 30%
 On the first investment it would be only fifteen. So always read which one the question wants. || on INITIAL investment: 45,000 ÷ 3,00,000 = 15%
@@ -76,7 +76,7 @@ The rule again. IRR above the cost of capital, accept. Below, reject. || IRR > C
 How do you find it without a computer? You try. One rate that is a little too low, and one that is a little too high. || try TWO rates
 One lakh is spent, and forty thousand comes in every year for three years. At nine per cent the NPV is plus one thousand two hundred and fifty-two. || at 9%: NPV +1,252
 At ten per cent it is minus five hundred and twenty-eight. So the answer lies in between, a little closer to ten. || at 10%: NPV −528
-From plus to minus it is one thousand seven hundred and eighty in all. Of this we need one thousand two hundred and fifty-two. That is zero point seven. || 1,252 + 528 = 1,780 · 1,252 ÷ 1,780 = 0.70
+From plus one thousand two hundred and fifty-two to minus five hundred and twenty-eight is a total gap of one thousand seven hundred and eighty, and one thousand two hundred and fifty-two divided by one thousand seven hundred and eighty is zero point seven. || 1,252 + 528 = 1,780 · 1,252 ÷ 1,780 = 0.70
 So nine point seven per cent. || IRR = 9 + 0.70 × 1 = 9.7%
 The trap is the minus. You add the two amounts, you do not take one off the other. || trap: −(−528) = +528 → ADD
 A project has an IRR of fourteen per cent, and the money costs twelve. Accept or reject? || IRR 14% · COST 12%: ACCEPT or REJECT? || 7
@@ -100,7 +100,7 @@ The small one has a high rate, and the large one brings more rupees. What does t
 And of two good projects, you take the one with the higher NPV. Five lakh is better than four lakh fifty thousand. || the HIGHER NPV
 There is a reason in the theory too. The NPV assumes that the money that comes back is invested at the cost of capital. The IRR assumes that it earns the IRR again, and that is often too hopeful. || REINVESTMENT: NPV at COST OF CAPITAL · IRR at the IRR itself
 And if the cash flow turns negative again in later years, say for a big repair or shutdown cost, there can even be more than one IRR. || unusual cash flows → several IRRs
-What if one machine lives three years, and the other five? Then you compare them per year. This is the equivalent annual annuity. || UNEQUAL LIVES → EQUIVALENT ANNUAL ANNUITY, or replacement chain
+What if two mutually exclusive machines have unequal lives, say three years versus five years? Then you convert each NPV into a yearly figure to compare them, called the equivalent annual annuity. || UNEQUAL LIVES → EQUIVALENT ANNUAL ANNUITY, or replacement chain
 A proposal has a positive NPV, but the IRR is below a target that the company has set for itself. What does the owner's wealth say? || NPV positive · IRR below the own target: decide? || 9
 Accept. The NPV counts. || ACCEPT
 Project A has an NPV of five lakh, and project B four lakh fifty thousand. You may take only one. Which one? || A: 5,00,000 · B: 4,50,000 · only ONE: which? || 7

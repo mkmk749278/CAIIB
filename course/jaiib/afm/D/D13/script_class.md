@@ -1,6 +1,6 @@
 # D13 · "Ninety-five tonnes come out" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 25 of 25 past questions · last two fresh listeners 7 / 8.5 / 9 / 8 and 8 / 9 / 9 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D4.15 to D4.20 (process costing: flow, normal loss, abnormal loss and gain, equivalent units, inter-process profit).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module D · May / June 2027 · rules as on 31 December 2026". Cost accounting practice for process accounts; AS 2 and Ind AS 2 (no LIFO).
 - Story: Chennai: Arul's cement works, his plant manager; Kuttalam: Sankari, Marimuthu. Case: Bodi (Vaigaiyar Bank): Paavai, Anbu.
@@ -40,7 +40,7 @@ N007 · Fourteen past questions want the industries. Oil refining and chemicals 
 
 > 1 C: "OIL · CHEMICALS · PAPER · SUGAR · CEMENT · SOAP · TEXTILES"
 
-N008 · And what does not belong here? A shop, a bus, a tailor who works by measure, a painter of pictures.
+N008 · And what does not use process costing? A retail shop, a bus service, a bespoke tailor, or an artist painting custom pictures.
 
 > 1 C: "NOT: RETAIL · TRANSPORT · TAILOR · PAINTINGS"
 
@@ -48,7 +48,7 @@ N009 · Each stage has an account of its own. It records the material, the wages
 
 > 1 C: "each PROCESS: own ACCOUNT → average COST per UNIT"
 
-N010 · Mostly the stages follow one after the other. That is sequential. Sometimes two run side by side and meet later, that is parallel. And sometimes one material is divided into different goods, that is selective.
+N010 · Usually the stages follow one after another, which is sequential processing. Sometimes two stages run side by side and merge later, called parallel processing, and sometimes one raw material splits into different products, called selective processing.
 
 > 1 C: "SEQUENTIAL · PARALLEL · SELECTIVE"
 
@@ -102,7 +102,7 @@ N022 · Fifty-three rupees and thirty-three paise.
 
 > 1 C: "Rs 53.33"
 
-N023 · If the loss brings no money at all, like petrol in the air, only the number falls, and the cost stays.
+N023 · If the normal loss has no scrap value, like petrol evaporating into the air, only the expected output falls, while the total cost stays the same, raising the cost per good unit.
 
 > 1 C: "no SCRAP VALUE: divide the FULL COST by fewer UNITS"
 
@@ -168,7 +168,7 @@ N038 · Now the opposite. One day nine hundred and ten come out, ten more than e
 
 > 1 C: "CAME 910 > 900: ABNORMAL GAIN"
 
-N039 · It has the same value per piece, fifty-five. It is written on the debit side of the process account, and then it goes to the costing profit and loss account.
+N039 · Those ten extra pieces have the same value of fifty-five rupees each, or five hundred and fifty rupees in all, written on the debit side of the process account and then taken to the costing profit and loss account.
 
 > 1 C: "at NORMAL COST · DEBIT the PROCESS ACCOUNT → PROFIT"
 
@@ -222,7 +222,7 @@ N051 · One hundred and fifty.
 
 > 1 C: "150 EQUIVALENT UNITS"
 
-N052 · But careful. The material usually goes in at the beginning, all at once, and the work grows slowly. So you must count each of them for itself.
+N052 · Be careful here. Raw material usually goes in all at once at the start, while labour and overheads build up gradually, so you must calculate equivalent units separately for material and for conversion.
 
 > 1 C: "MATERIAL and LABOUR: SEPARATELY"
 
@@ -304,7 +304,7 @@ N071 · So the account has three columns, total, cost and profit. And the profit
 
 > 1 C: "3 COLUMNS: TOTAL · COST · PROFIT → PROVISION for UNREALISED PROFIT"
 
-N072 · The share is found like this. Profit column over total column, times the stock.
+N072 · You find the unrealised profit in closing stock like this: divide the profit column by the total column, and multiply by the closing stock.
 
 > 1 C: "UNREALISED = PROFIT ÷ TOTAL × CLOSING STOCK"
 

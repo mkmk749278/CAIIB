@@ -1,6 +1,6 @@
 # C05 · "And on a Monday in seven years?" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 26 of 26 past questions · last two fresh listeners 8.5 / 9 / 9.5 / 9 and 7 / 9 / 9.5 / 8.5 and 8 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C2.5 (debt-equity, debt ratio, TOL / TNW, interest coverage, DSCR, fixed assets ratio).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module C · May / June 2027 · rules as on 31 December 2026". General knowledge and usual bank practice; every sum solved in two ways, on a basic calculator.
 - Story: Porunai Bank, Tenkasi: Sankari, Zakira, Thenmozhi, aunt Valliammai. Case: Kortalaiyar Bank, Uthukottai: Glory, Imran.
@@ -78,7 +78,7 @@ N016 · One point five. Three lakh divided by two lakh.
 
 ## Its two neighbours
 
-N017 · The debt ratio takes another bottom. Total debt, divided by all assets. For Sankari seven out of twelve, that is fifty-eight per cent.
+N017 · The debt ratio uses a different denominator: total debt divided by total assets. Since total assets equal total funding, for Sankari that is seven lakh out of twelve lakh, which is fifty-eight per cent.
 
 > 1 C: "DEBT RATIO = TOTAL DEBT ÷ TOTAL ASSETS = 7 ÷ 12 = 58%"
 
@@ -94,7 +94,7 @@ N020 · And see what happens here. Half is borrowed, half is her own. So debt to
 
 > 1 C: "DEBT-EQUITY 1 : 1 = DEBT RATIO 50%"
 
-N021 · The bank likes a third one, and it has an ugly name. T-O-L by T-N-W, Total Outside Liabilities divided by Tangible Net Worth, meaning all that you owe to others divided by tangible net worth.
+N021 · Banks also watch a third ratio with a heavy name: T-O-L by T-N-W, which stands for Total Outside Liabilities divided by Tangible Net Worth, meaning everything the business owes outsiders compared to its real net worth.
 
 > 1 C: "TOL / TNW = TOTAL OUTSIDE LIABILITIES ÷ TANGIBLE NET WORTH"
 
@@ -148,7 +148,7 @@ N033 · Or turn the loan into shares, if the lender agrees.
 
 > 1 C: "or CONVERT debt into equity"
 
-N034 · She borrows two lakh more and buys a van. What happens to the debt ratio?
+N034 · Now test this on the debt ratio: if Sankari borrows two lakh more and buys a van, what happens to the debt ratio?
 
 > 1 C: "BORROWS and buys an asset: DEBT RATIO up or down?" · H: 8 s
 
@@ -190,7 +190,7 @@ N043 · But what if somebody's fixed assets are one hundred and twenty per cent 
 
 > 1 C: "FIXED ASSETS = 120% of long-term funds"
 
-N044 · Then he has bought walls with money that he must give back in ninety days.
+N044 · That means he has used short-term money, which must be repaid in ninety days, to pay for long-term buildings and machines.
 
 > 1 C: "short-term money sits in FIXED ASSETS"
 
@@ -284,7 +284,7 @@ N066 · Sometimes they give you the profit before interest and tax. Since intere
 
 > 1 C: "given EBIT: EBIT − TAX + DEPRECIATION"
 
-N067 · Twelve lakh, minus three lakh tax, plus two lakh depreciation. The total debt service for the year is seven lakh.
+N067 · For example, take profit before interest and tax of twelve lakh, subtract three lakh tax, and add two lakh depreciation. If the total debt service for the year is seven lakh, divide the two.
 
 > 1 C: "12 − 3 + 2 = 11 lakh · yearly EMIs 7 lakh"
 

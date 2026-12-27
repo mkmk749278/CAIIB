@@ -15,9 +15,9 @@ First, we look at how a continuous factory like this calculates its cost. Then a
 Limestone is crushed, then ground, then burned, then ground once more. What leaves one stage is the raw material for the next. || OUTPUT of one stage = INPUT of the next
 At the end every bag is like the other. Nobody can say, this bag was made for Mr Mani. That is process costing. || PROCESS COSTING: HOMOGENEOUS product, CONTINUOUS stages
 Fourteen past questions want the industries. Oil refining and chemicals above all, then paper, sugar, cement and soap. || OIL · CHEMICALS · PAPER · SUGAR · CEMENT · SOAP · TEXTILES
-And what does not belong here? A shop, a bus, a tailor who works by measure, a painter of pictures. || NOT: RETAIL · TRANSPORT · TAILOR · PAINTINGS
+And what does not use process costing? A retail shop, a bus service, a bespoke tailor, or an artist painting custom pictures. || NOT: RETAIL · TRANSPORT · TAILOR · PAINTINGS
 Each stage has an account of its own. It records the material, the wages, and the overheads of that stage, and gives an average cost per tonne. || each PROCESS: own ACCOUNT → average COST per UNIT
-Mostly the stages follow one after the other. That is sequential. Sometimes two run side by side and meet later, that is parallel. And sometimes one material is divided into different goods, that is selective. || SEQUENTIAL · PARALLEL · SELECTIVE
+Usually the stages follow one after another, which is sequential processing. Sometimes two stages run side by side and merge later, called parallel processing, and sometimes one raw material splits into different products, called selective processing. || SEQUENTIAL · PARALLEL · SELECTIVE
 Oil refinery, car maker, chemical works, fashion designer. Which two use process costing? || OIL REFINERY · CARS · CHEMICALS · FASHION: which 2? || 10
 The oil refinery and the chemical works. || OIL REFINERY · CHEMICALS
 What kind of products come out of a process, all alike or each different? || PRODUCTS: ALIKE or DIFFERENT? || 6
@@ -31,7 +31,7 @@ Now a sum from the paper. Ten thousand pieces go in, and the cost is five lakh r
 One thousand pieces, and twenty thousand rupees. || 1,000 × 20 = Rs 20,000
 Now the cost of one good piece. What is four lakh eighty thousand, divided by nine thousand? || 4,80,000 ÷ 9,000 = ? || 13
 Fifty-three rupees and thirty-three paise. || Rs 53.33
-If the loss brings no money at all, like petrol in the air, only the number falls, and the cost stays. || no SCRAP VALUE: divide the FULL COST by fewer UNITS
+If the normal loss has no scrap value, like petrol evaporating into the air, only the expected output falls, while the total cost stays the same, raising the cost per good unit. || no SCRAP VALUE: divide the FULL COST by fewer UNITS
 And in the account the normal loss is written only at its scrap value. Never at the full cost. || in the ACCOUNT: at SCRAP VALUE only
 Once more, a small one. Cost fifty thousand, one thousand pieces, ten per cent lost, five rupees of scrap each. What does a good piece cost? || 50,000 · 1,000 · LOSS 10% · SCRAP Rs 5: per UNIT? || 19
 Fifty-five rupees. || (50,000 − 500) ÷ 900 = Rs 55
@@ -48,7 +48,7 @@ One thousand one hundred rupees. || 20 × 55 = Rs 1,100
 The scrap of these twenty brings five rupees each. How much goes to profit and loss in the end? || 1,100 − 20 × 5 = ? || 10
 One thousand. || Rs 1,000
 Now the opposite. One day nine hundred and ten come out, ten more than expected. That is an abnormal gain. || CAME 910 > 900: ABNORMAL GAIN
-It has the same value per piece, fifty-five. It is written on the debit side of the process account, and then it goes to the costing profit and loss account. || at NORMAL COST · DEBIT the PROCESS ACCOUNT → PROFIT
+Those ten extra pieces have the same value of fifty-five rupees each, or five hundred and fifty rupees in all, written on the debit side of the process account and then taken to the costing profit and loss account. || at NORMAL COST · DEBIT the PROCESS ACCOUNT → PROFIT
 But a little must be taken off. Ten pieces less were lost, so at five rupees each, there is fifty rupees less scrap to sell. || minus the SCRAP not sold
 So how much is the gain in the end? || 10 × 55 − 10 × 5 = ? || 11
 Five hundred rupees. || Rs 500
@@ -62,7 +62,7 @@ Two half cups of tea are as much tea as one full cup. With this thought it works
 You turn half-finished pieces into finished ones. The number of units times their degree of completion, meaning how far finished they are. These are the equivalent units. || EQUIVALENT UNITS = UNITS × DEGREE OF COMPLETION
 Two hundred bolts are three quarters finished. How many whole ones is that? || 200 × 75% = ? || 8
 One hundred and fifty. || 150 EQUIVALENT UNITS
-But careful. The material usually goes in at the beginning, all at once, and the work grows slowly. So you must count each of them for itself. || MATERIAL and LABOUR: SEPARATELY
+Be careful here. Raw material usually goes in all at once at the start, while labour and overheads build up gradually, so you must calculate equivalent units separately for material and for conversion. || MATERIAL and LABOUR: SEPARATELY
 In a mixing hall stand one thousand pieces. The material is ninety per cent in, the work thirty per cent done. How many units is that for the material, and how many for the work? || 1,000: MATERIAL 90%, LABOUR 30%: EQUIVALENT? || 13
 Nine hundred for the material, and three hundred for the work. || 900 · 300
 And with five thousand pieces, all the material in, and sixty per cent of the work done? || 5,000: MATERIAL 100%, LABOUR 60%: ? || 11
@@ -83,7 +83,7 @@ One last thing. Arul wants to know whether each hall is worth its money. So the 
 This is called inter-process profit. It shows how good each hall is. || INTER-PROCESS PROFIT: each stage as a PROFIT CENTRE
 But is it earned? Not as long as the cement is still sitting in Arul's own store. You cannot get rich by selling to yourself. || not REALISED while the stock is still in the HOUSE
 So the account has three columns, total, cost and profit. And the profit that sits in the stock at the end of the year is taken out again. || 3 COLUMNS: TOTAL · COST · PROFIT → PROVISION for UNREALISED PROFIT
-The share is found like this. Profit column over total column, times the stock. || UNREALISED = PROFIT ÷ TOTAL × CLOSING STOCK
+You find the unrealised profit in closing stock like this: divide the profit column by the total column, and multiply by the closing stock. || UNREALISED = PROFIT ÷ TOTAL × CLOSING STOCK
 In the last hall the total is two lakh, and forty thousand of it is profit. The stock there is worth fifty thousand. How much of it is unrealised profit? || 40,000 ÷ 2,00,000 × 50,000 = ? || 13
 Ten thousand rupees. || Rs 10,000
 In the balance sheet, does the stock stand at cost, or with this inter-process profit? || BALANCE SHEET: STOCK at ? || 7

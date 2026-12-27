@@ -52,7 +52,7 @@ Let us fill one for a month. Clay and coal eighty thousand. Wages sixty thousand
 
 The prime cost, one lakh fifty thousand.
 
-Now the overheads of the factory come on top, thirty thousand. That gives the works cost.
+Now factory overheads of thirty thousand are added on top, bringing the works cost to one lakh eighty thousand.
 
 Then office and administration overheads, twenty thousand, bringing the cost of production to two lakh.
 
@@ -62,7 +62,7 @@ He burned and sold forty thousand bricks. What does one brick cost? (pause 12 se
 
 Five rupees and twenty-five paise.
 
-And if a stock is left? Bricks that are only half made are adjusted at the works cost. Finished bricks are adjusted after the cost of production.
+And what if some stock is left over? Half-made bricks, called work-in-progress, are adjusted at works cost, while finished bricks are adjusted after cost of production.
 
 You add what was there at the beginning, and take away what is left at the end. The result after the finished stock is the cost of goods sold.
 
@@ -86,7 +86,7 @@ This sheet is called the job cost card. It stays open until the order is finishe
 
 What is written on it? First, the material, taken from the store against a requisition slip.
 
-If something is left and goes back to the store, a second slip is written, and the amount is taken off the card.
+If unused material goes back to the store, a material return note is written, and that amount is deducted from the job cost card.
 
 If it goes to another order, a transfer note.
 
@@ -110,7 +110,7 @@ First, a cost that clearly belongs to one department goes there whole. That is a
 
 Second, a cost that several departments share is divided fairly. That is apportionment.
 
-What is fair? The rent by floor space, the canteen by the number of people, and the power by the horsepower of the machines.
+What is a fair basis? Rent is shared by floor area, canteen expenses by the number of employees, and power by the horsepower of the machines.
 
 And third, from the department into the single piece. That is absorption.
 
@@ -166,11 +166,11 @@ One question is left. The hotel is happy and wants small jars every month. Shoul
 
 Each new lot costs her two hours of cleaning and setting up. So large lots would be good.
 
-But jars that stand on the shelf cost money too, for space and interest, that is called holding or shelf cost, so small lots would be good.
+But jars sitting on the shelf also cost money for storage space and tied-up capital, which is called holding or carrying cost, so smaller lots help reduce it.
 
 In between there is a size where both together cost the least. That is the economic batch quantity.
 
-The formula goes like this. Two, times the need of the year, times the set-up cost of one lot. Divide by the cost of keeping one piece for a year, known as the carrying cost. And from that the square root.
+The formula is the square root of two times annual demand, times the set-up cost per batch, divided by the annual carrying cost per unit.
 
 She needs three thousand six hundred jars a year. Setting up costs fifty rupees, and keeping one jar for a year costs one rupee. What is under the root? (pause 14 seconds)
 

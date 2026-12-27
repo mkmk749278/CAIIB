@@ -32,7 +32,7 @@ N005 · Zakira puts the sheet on the table. In three months the bank buys five t
 
 > 1 C: "FORWARD CONTRACT: price fixed TODAY, delivery LATER"
 
-N006 · Everything that is settled later than two working days is a forward. Cash, TOM and spot are not.
+N006 · Any currency deal settled later than two working days is a forward contract, unlike cash, tomorrow, or spot deals.
 
 > 1 C: "later than T + 2 = FORWARD"
 
@@ -94,7 +94,7 @@ N020 · If they climb, small first and then large, you climb too. Add them. The 
 
 > 1 C: "20 / 25 ASCENDING → ADD → PREMIUM"
 
-N021 · If they go down, large first and then small, you go down too. Take them off. The dollar is cheaper later, at a discount.
+N021 · If the points go down, larger number first and smaller number second, you go down too and subtract them. The dollar is cheaper later, so it is at a discount.
 
 > 1 C: "25 / 20 DESCENDING → SUBTRACT → DISCOUNT"
 
@@ -310,11 +310,11 @@ N072 · In rupees. Then you change them, invest the dollars, and sell them forwa
 
 > 1 C: "borrow RUPEES → dollars → sell FORWARD"
 
-N073 · The same logic holds for gold, wheat, or any forward price: today's price, plus storage or carrying cost, minus any income it earns in the meantime.
+N073 · Beyond currencies, the same pricing logic holds for gold, wheat, or any other forward: today's spot price, plus storage or carrying cost, minus any income the asset earns in the meantime.
 
 > 1 C: "FORWARD PRICE = SPOT + CARRYING COST − INCOME"
 
-N074 · And how is a forward different from a future? A future is traded on an exchange, always in the same size, and it is settled every evening. You will meet it again in the class on derivatives.
+N074 · And how is a forward different from a futures contract? A future is traded on an exchange, in standard fixed sizes, and is settled daily every evening. You will meet it again in the class on derivatives.
 
 > 1 C: "FORWARD: OTC, tailor-made, settled at the end · FUTURE: EXCHANGE, standard size, settled DAILY"
 

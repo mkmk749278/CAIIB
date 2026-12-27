@@ -56,7 +56,7 @@ N011 · And if you leave out the direct material, and add the direct labour, dir
 
 > 1 C: "CONVERSION COST = DIRECT LABOUR + DIRECT EXPENSES + FACTORY OVERHEADS"
 
-N012 · This is the conversion cost. With the same numbers, how much?
+N012 · This is called conversion cost. Using the same numbers, two thousand four hundred for wages, six hundred for the stamp, and one thousand eight hundred for rent and light, how much is it?
 
 > 1 C: "2,400 + 600 + 1,800 = ?" · H: 11 s
 
@@ -132,7 +132,7 @@ N029 · And some costs are both. A part stays, and a part grows with the work. T
 
 > 1 C: "SEMI-VARIABLE: a fixed part + a part that grows"
 
-N030 · A factory has electricity of two lakh, whatever happens, and fifty rupees more for each piece. How much is it with ten thousand pieces?
+N030 · A factory pays a fixed electricity charge of two lakh rupees, plus fifty rupees for every piece made. What is the total cost for ten thousand pieces?
 
 > 1 C: "ELECTRICITY 2,00,000 + 50 per piece, 10,000 pieces: ?" · H: 13 s
 
@@ -144,7 +144,7 @@ N032 · One more word. The cost of one additional piece is the marginal cost. An
 
 > 1 C: "MARGINAL COST: one MORE unit = VARIABLE cost"
 
-N033 · And a standard cost is something else again. It is fixed in advance, as a measure.
+N033 · And a standard cost is different: it is a pre-determined cost fixed in advance as a benchmark to compare actual costs against.
 
 > 1 C: "STANDARD COST: set in ADVANCE, a benchmark"
 
@@ -182,7 +182,7 @@ N041 · That is the opportunity cost. What the next best choice would have broug
 
 > 1 C: "OPPORTUNITY COST: what the next best CHOICE would bring: COUNTS"
 
-N042 · A few more, quickly. If a cost really leaves the purse in cash, it is called out-of-pocket.
+N042 · A few more, quickly. If a cost actually involves a cash payment, it is called an out-of-pocket cost.
 
 > 1 C: "OUT-OF-POCKET: paid in CASH"
 
@@ -286,7 +286,7 @@ N066 · Is nothing made, but a service given? Bus, hospital, hotel. Service cost
 
 > 1 C: "BUS, HOSPITAL, HOTEL: SERVICE, OPERATING COSTING"
 
-N067 · And is a thing put together from many parts, like a bicycle? Then you need several methods at once. Multiple costing.
+N067 · And when a product is assembled from many different parts, like a bicycle, you combine several methods at once. That is multiple costing.
 
 > 1 C: "BICYCLE, CAR: MULTIPLE, COMPOSITE COSTING"
 
@@ -386,11 +386,11 @@ N090 · Today there are twenty-five. Older papers say twenty-four.
 
 > 1 C: "CAS-1 to CAS-25 (old: 24)"
 
-N091 · The first is about sorting costs. The second about capacity, and the third about the overheads of production.
+N091 · C-A-S one is about classification of costs, C-A-S two is about capacity, and C-A-S three is about production overheads.
 
 > 1 C: "CAS-1: CLASSIFICATION · CAS-2: CAPACITY · CAS-3: PRODUCTION OVERHEADS"
 
-N092 · For the exam, just remember a few key numbers: number four is cost of production, number six is material, and number seven is employees.
+N092 · For the exam, remember three more key numbers: C-A-S four is cost of production, six is material cost, and seven is employee cost.
 
 > 1 C: "CAS-4: COST OF PRODUCTION · CAS-6: MATERIAL · CAS-7: EMPLOYEES"
 

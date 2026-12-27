@@ -308,128 +308,132 @@ N071 · But do not mix it up. This section, the old eighty U, is for the person 
 
 > 1 C: "80U: the PERSON HIMSELF · 80DD: a disabled DEPENDANT"
 
-N072 · A resident with a certified disability of fifty per cent spent nothing on doctors this year. What is deducted?
+N072 · Its number today is one hundred and fifty-four.
+
+> 1 C: "SECTION 154 (old: 80U)"
+
+N073 · A resident with a certified disability of fifty per cent spent nothing on doctors this year. What is deducted?
 
 > 1 C: "DISABILITY 50%, costs 0: DEDUCTION?" · H: 9 s
 
-N073 · Seventy-five thousand.
+N074 · Seventy-five thousand.
 
 > 1 C: "Rs 75,000"
 
-N074 · And with ninety per cent?
+N075 · And with ninety per cent?
 
 > 1 C: "DISABILITY 90%: ?" · H: 6 s
 
-N075 · One lakh twenty-five thousand.
+N076 · One lakh twenty-five thousand.
 
 > 1 C: "Rs 1,25,000"
 
 ## Pappireddipatti, Vaniyar Bank
 
-N076 · Now let us test you in Pappireddipatti, below the Shevaroy hills, where the bank smells of turmeric. At Vaniyar Bank, Velan has brought in his own shoebox, and Nallamma takes out one paper after the other.
+N077 · Now let us test you in Pappireddipatti, below the Shevaroy hills, where the bank smells of turmeric. At Vaniyar Bank, Velan has brought in his own shoebox, and Nallamma takes out one paper after the other.
 
 > 1 C: "Vaniyar Bank, Pappireddipatti"
 
-N077 · Principal of a home loan, one lakh. National savings certificates, thirty thousand. Which section, and how much?
+N078 · Principal of a home loan, one lakh. National savings certificates, thirty thousand. Which section, and how much?
 
 > 1 C: "PRINCIPAL 1,00,000 + NSC 30,000: SECTION? how much?" · H: 12 s
 
-N078 · Eighty C, today one hundred and twenty-three. One lakh thirty thousand.
+N079 · Eighty C, today one hundred and twenty-three. One lakh thirty thousand.
 
 > 1 C: "80C → 123 · Rs 1,30,000"
 
-N079 · His own payment into the National Pension System, sixty thousand, claimed only under the extra rule. How much?
+N080 · His own payment into the National Pension System, sixty thousand, claimed only under the extra rule. How much?
 
 > 1 C: "NPS 60,000, EXTRA rule: ?" · H: 9 s
 
-N080 · Fifty thousand.
+N081 · Fifty thousand.
 
 > 1 C: "Rs 50,000"
 
-N081 · Interest on the education loan for his daughter, two lakh ten thousand. Is there a limit?
+N082 · Interest on the education loan for his daughter, two lakh ten thousand. Is there a limit?
 
 > 1 C: "EDUCATION LOAN INTEREST Rs 2,10,000: LIMIT?" · H: 8 s
 
-N082 · No. All of it is deducted.
+N083 · No. All of it is deducted.
 
 > 1 C: "NO LIMIT: Rs 2,10,000"
 
-N083 · And royalty from a school textbook that he wrote. Deduction?
+N084 · And royalty from a school textbook that he wrote. Deduction?
 
 > 1 C: "ROYALTY from a TEXTBOOK?" · H: 7 s
 
-N084 · None.
+N085 · None.
 
 > 1 C: "NO"
 
 ## Five questions, the way the paper asks them
 
-N085 · Velan packs his box again, and we take five questions, the way the paper asks them. First. The limit for eighty C, eighty C-C-C and eighty C-C-D one together?
+N086 · Velan packs his box again, and we take five questions, the way the paper asks them. First. The limit for eighty C, eighty C-C-C and eighty C-C-D one together?
 
 > 1 C: "1. 80C + 80CCC + 80CCD(1): LIMIT?" · H: 7 s
 
-N086 · One lakh fifty thousand.
+N087 · One lakh fifty thousand.
 
 > 1 C: "Rs 1,50,000"
 
-N087 · Second. Which section was for a health insurance premium?
+N088 · Second. Which section was for a health insurance premium?
 
 > 1 C: "2. HEALTH INSURANCE: old SECTION?" · H: 6 s
 
-N088 · Eighty D.
+N089 · Eighty D.
 
 > 1 C: "80D → 126"
 
-N089 · Third. Up to how much interest can a senior citizen deduct?
+N090 · Third. Up to how much interest can a senior citizen deduct?
 
 > 1 C: "3. SENIOR CITIZEN, INTEREST: up to ?" · H: 6 s
 
-N090 · Fifty thousand.
+N091 · Fifty thousand.
 
 > 1 C: "Rs 50,000, 80TTB → 153"
 
-N091 · Fourth. Who can claim section eighty U?
+N092 · Fourth. Who can claim section eighty U?
 
 > 1 C: "4. 80U: for WHOM?" · H: 7 s
 
-N092 · For a person with a disability himself.
+N093 · For a person with a disability himself.
 
 > 1 C: "the person WITH a DISABILITY → 154"
 
-N093 · Fifth. The largest cash gift for which there is a deduction?
+N094 · Fifth. The largest cash gift for which there is a deduction?
 
 > 1 C: "5. CASH DONATION: at most ?" · H: 6 s
 
-N094 · Two thousand rupees.
+N095 · Two thousand rupees.
 
 > 1 C: "Rs 2,000"
 
 ## From memory
 
-N095 · The box is empty, and the heaps lie on the table.
+N096 · The box is empty, and the heaps lie on the table.
 
 > 1 M: OLD REGIME only → 80C (123): 1.5 lakh · NPS + 50,000 → 80D (126): 25,000, 50,000 → 80E (129): interest, no limit · 80G (133): cash 2,000 → 80QQB, 80RRB: 3 lakh → 80TTA 10,000, 80TTB 50,000 → 80U (154): 75,000, 1,25,000
 
-N096 · Which deductions have no upper limit, and which ones have a limit of three lakh?
+N097 · Which deductions have no upper limit, and which ones have a limit of three lakh?
 
 > 1 C: "NO LIMIT = ? · Rs 3 LAKH = ?" · H: 12 s
 
-N097 · The interest on an education loan has none. Authors and inventors have three lakh.
+N098 · The interest on an education loan has none. Authors and inventors have three lakh.
 
 > 1 C: "EDUCATION LOAN INTEREST · AUTHORS, INVENTORS"
 
-N098 · Eighty T-T-A or eighty T-T-B, which one is for the aunt?
+N099 · Eighty T-T-A or eighty T-T-B, which one is for the aunt?
 
 > 1 C: "AUNT, 70: 80TTA or 80TTB?" · H: 7 s
 
-N099 · Eighty T-T-B.
+N100 · Eighty T-T-B.
 
 > 1 C: "80TTB"
 
-N100 · The wig goes back into the box, and the bus ticket too. But aunt Valliammai is angry. The bank has taken ten per cent from my interest, she says, before I ever saw it. Who allowed that?
+N101 · The wig goes back into the box, and the bus ticket too. But aunt Valliammai is angry. The bank has taken ten per cent from my interest, she says, before I ever saw it. Who allowed that?
 
 > 1 C: "10% gone from the INTEREST: who allowed it?"
 
-N101 · The law did. It is called tax at source, and it is our own work at the counter.
+N102 · The law did. It is called tax at source, and it is our own work at the counter.
 
 > 1 C: "next: TDS and TCS"

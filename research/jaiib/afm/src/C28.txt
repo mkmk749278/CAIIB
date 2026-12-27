@@ -20,7 +20,7 @@ Only the difference in interest is paid. If the market stands at nine on that da
 So who buys an FRA? Whoever fears that rates rise, a borrower. And whoever fears a fall sells it, a lender. || BUYER = borrower, fears a RISE · SELLER = lender, fears a FALL
 How much is it? One per cent of a crore is one lakh, for a year. For three months it is twenty-five thousand. || 1% × 1,00,00,000 × 90 ÷ 360 = Rs 25,000
 But this is paid at the start of the three months, not at the end. So bring it down to that day. || paid at the START → discount it
-So we discount the twenty-five thousand at the nine per cent market rate for a quarter of a year, dividing by one plus nine per cent for three months, which is one point zero two two five. || 25,000 ÷ 1.0225 = Rs 24,449.88
+So we discount that twenty-five thousand at the nine per cent market rate for three months: nine per cent divided by four is two point two five per cent, so we divide twenty-five thousand by one point zero two two five. || 25,000 ÷ 1.0225 = Rs 24,449.88
 A two by five FRA. How many months does it cover? || 2 × 5 FRA: how many MONTHS? || 7
 Three. || 5 − 2 = 3 MONTHS
 The agreed rate is seven, and the market stands at six. Who pays whom? || AGREED 7% · MARKET 6%: who PAYS? || 9
@@ -34,7 +34,7 @@ Fixed against floating is the simplest form. It is called plain vanilla, like th
 The floating rate needs a base that nobody can bend, for example MIBOR, the rate between banks in Mumbai. || benchmark: OBJECTIVE and transparent, such as MIBOR
 Let us calculate one half-year. Ten crore, fixed eight per cent, floating nine. The firm that pays fixed gets one per cent, for half a year. || 10 CRORE · FIXED 8% · FLOATING 9% · half a year
 That is five lakh. || 1% × 10,00,00,000 ÷ 2 = Rs 5,00,000
-Swaps are customised contracts traded over the counter; they are allowed in India, and the Reserve Bank regulates them, with no upper limit on the amount. || allowed in INDIA, regulated by RBI · no cap on NOTIONAL PRINCIPAL
+Swaps are customised contracts traded over the counter, meaning directly between two parties; they are allowed in India, and the Reserve Bank regulates them, with no upper limit on the amount. || allowed in INDIA, regulated by RBI · no cap on NOTIONAL PRINCIPAL
 Small users may use swaps only to hedge their risk. Larger companies may go beyond simple hedging if they have a net worth of five hundred crore or a turnover of one thousand crore. || RETAIL users: only HEDGING · others: net worth Rs 500 CRORE or turnover Rs 1,000 CRORE
 What do the two parties exchange in an interest rate swap? || INTEREST RATE SWAP: exchange of ? || 7
 Interest payments. || INTEREST PAYMENTS
@@ -55,7 +55,7 @@ Credit default swap. || CREDIT DEFAULT SWAP
 Are swaps traded on an exchange, or over the counter? || SWAPS: EXCHANGE or OTC? || 6
 Over the counter. || OTC
 ## The right to say no
-Now back to Isakki. His ten rupees have bought a right, and no duty. That is the difference between an option and everything that we had so far. || OPTION: BUYER has the RIGHT, not the OBLIGATION
+Now back to Isakki. His ten rupees have bought a right, with no obligation. That is the difference between an option and everything we have seen so far. || OPTION: BUYER has the RIGHT, not the OBLIGATION
 What he pays for it is the premium. The price at which he may buy, eighty, is the strike price, or exercise price. || PREMIUM = 10 · STRIKE PRICE, EXERCISE PRICE = 80
 There are two kinds. The right to buy is a call. The right to sell is a put. || CALL = right to BUY · PUT = right to SELL
 How do you remember it? You call a thing to you. And you put it away. || CALL it to you · PUT it away
@@ -97,12 +97,12 @@ Now let us bring both parts of the class together. There are options on interest
 A borrower with a floating rate buys a cap. That is a ceiling. If the rate climbs above it, the seller pays the difference. || CAP = ceiling · for the BORROWER, fears a RISE
 A lender buys a floor. If the rate falls below it, he gets the difference. || FLOOR = lowest rate · for the LENDER, fears a FALL
 And if a borrower buys a cap and sells a floor at the same time, he moves between two walls. This is a collar. || COLLAR = buy a CAP + sell a FLOOR
-They do not stand in the balance sheet as a loan. And the buyer again risks only his premium. || OFF BALANCE SHEET · limited loss for the BUYER
+They stay off the balance sheet and are not shown as a loan, and the buyer again risks only his premium. || OFF BALANCE SHEET · limited loss for the BUYER
 The rate climbs from seven to eleven per cent, and the cap is at nine. How much does the seller pay? || RATE 11% · CAP 9%: seller pays? || 8
 Two per cent. || 11 − 9 = 2%
 Whoever fears falling rates, does he buy a cap or a floor? || fears FALLING rates: CAP or FLOOR? || 7
 A floor. || FLOOR
-There is one more name that you should have heard, the butterfly. It is made of four options with three strike prices. || BUTTERFLY SPREAD: 4 options, 3 STRIKES
+Before we wrap up options, there is one more exam term you should know: the butterfly strategy, which combines four options across three strike prices. || BUTTERFLY SPREAD: 4 options, 3 STRIKES
 You buy one option at a lower strike, sell two at the middle strike, and buy one at a higher strike, and you earn the highest profit if the price stays in the middle. || BUY 1 low · SELL 2 middle · BUY 1 high → best if PRICE = MIDDLE strike
 Gain and loss are both limited. || limited GAIN, limited LOSS
 ## Mecheri, Thoppaiyar Bank
@@ -116,7 +116,7 @@ Eleven. || 85 − 70 = 15 − 4 = 11
 A bank holds a bond, and wants to pass on the danger of a default, but keep the bond. What does it need? || keep the BOND, pass on the DEFAULT risk: = ? || 8
 A credit default swap. || CREDIT DEFAULT SWAP
 ## Five questions, the way the paper asks them
-A sheep looks in through the door, and we have five questions, the way the paper asks them. First. Which contract gives the buyer a right, but no duty? || 1. RIGHT, no OBLIGATION: = ? || 6
+A sheep looks in through the door, and we have five questions, the way the paper asks them. First. Which contract gives the buyer a right, with no obligation? || 1. RIGHT, no OBLIGATION: = ? || 6
 An option. || OPTION
 Second. In a three by six FRA, is the principal paid? || 2. FRA: PRINCIPAL paid? || 6
 No, only the difference. || NO

@@ -32,7 +32,7 @@ N005 · It is large and expensive. It is made at the customer's place, and not i
 
 > 1 C: "LARGE · at the SITE · LONG, often over 1 YEAR"
 
-N006 · Bridges, dams, roads, houses, ships.
+N006 · Typical examples are bridges, dams, roads, buildings, and ships.
 
 > 1 C: "BRIDGES · DAMS · ROADS · BUILDINGS · SHIPS"
 
@@ -94,7 +94,7 @@ N020 · It is a security for him. If a wall cracks, or the builder runs away, he
 
 > 1 C: "SECURITY against BAD WORK, DELAY"
 
-N021 · It is not lost. When everything is finished and the time for repairs is over, Arockiam gets it.
+N021 · That retention money is not lost: once the building is finished and the defect-liability period for repairs is over, Arockiam gets it back.
 
 > 1 C: "REFUNDED after the DEFECT period"
 
@@ -174,7 +174,7 @@ N039 · On the right, the credit side, goes what still has a value. Material tha
 
 > 1 C: "CREDIT: MATERIAL left · PLANT, value today · WORK CERTIFIED + UNCERTIFIED"
 
-N040 · And what about the cash the customer has paid? Nearly everyone gets this wrong: because the contract account tracks only costs and work value, cash received never goes here, it goes to the customer's own account.
+N040 · And what about the cash the customer has paid? Nearly everyone gets this wrong: because the contract account tracks only costs and work value, cash received never goes into it; it goes to the customer's, or contractee's, account.
 
 > 1 C: "CASH RECEIVED: NOT here → CUSTOMER'S ACCOUNT"
 
@@ -182,7 +182,7 @@ N041 · If thieves take cement, that is not a cost of the school. It leaves this
 
 > 1 C: "THEFT, FIRE: out → COSTING PROFIT AND LOSS"
 
-N042 · And if he sells spare material at a small gain, that gain is not a profit of the school either.
+N042 · And if he sells spare material at a small gain, that gain also goes to the profit and loss account, not as profit on the school.
 
 > 1 C: "GAIN, LOSS on selling MATERIAL: also → PROFIT AND LOSS"
 
@@ -276,7 +276,7 @@ N064 · Accounting Standard seven deals with construction contracts, and it work
 
 > 1 C: "AS 7: PERCENTAGE OF COMPLETION"
 
-N065 · In the balance sheet the school then stands as work in progress. Certified plus uncertified, less the reserve, less the cash received.
+N065 · In the balance sheet, the unfinished school is shown as work in progress: work certified plus work uncertified, minus the profit reserve, and minus the cash received.
 
 > 1 C: "WORK IN PROGRESS = CERTIFIED + UNCERTIFIED − RESERVE − CASH"
 

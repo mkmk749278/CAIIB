@@ -32,10 +32,10 @@ An audit is paid for by the owners. Which kind of agency cost is that? || AUDIT:
 Monitoring cost. || MONITORING COST
 ## How to pull them to one side
 Now what would you do about the pool? There are several ways. || CURES
-Give the managers a share in the result, for example shares of the company after some years. Then they think like owners. || 1. PAY linked to PERFORMANCE, STOCK OPTIONS
+Give managers a stake in long-term performance, for example employee stock options that vest after some years, so they begin to think like owners. || 1. PAY linked to PERFORMANCE, STOCK OPTIONS
 Put independent people on the board, and do not give one man all the power. || 2. INDEPENDENT BOARD, no unchecked POWER
 Show everything openly, and let an outsider check it. || 3. TRANSPARENCY, EXTERNAL AUDIT
-The bank writes strict conditions, called loan covenants, into the loan agreement. And a badly run company may simply be bought by another firm, which keeps managers alert. || 4. LOAN COVENANTS · 5. THREAT of a TAKEOVER
+The bank writes strict conditions, called loan covenants, into the loan agreement. And a badly run company faces the threat of a hostile takeover by another firm, which keeps managers alert. || 4. LOAN COVENANTS · 5. THREAT of a TAKEOVER
 But be careful with the bonus. If it depends only on this year's profit, somebody will stop the research, and the profit is nice for one year. || BONUS on 1 YEAR's PROFIT → cuts RESEARCH
 Openness, less unchecked power, pay by the share price. Which of these helps against the agency problem? || TRANSPARENCY · LESS POWER · PAY by SHARE PRICE: which helps? || 9
 All of them. || ALL
@@ -46,7 +46,7 @@ So keep the two theories apart. The agency theory looks at owner and manager. Th
 Both have to do with conflicts of interest. That has been asked as well. || BOTH: CONFLICT OF INTEREST
 Now something finer. A thing can be allowed and still be wrong. The company may cancel all contracts with small dealers in the week before Diwali. It is legal. Is it decent? || LEGAL, but DECENT?
 This is where business ethics begins. Honesty, openness, fair dealing. It asks for more than the law. || BUSINESS ETHICS: HONEST · OPEN · FAIR, MORE than the LAW
-And it forbids practices like dressing up accounts to look better than they are, or insider trading using secret company information. || NO: false ACCOUNTS, INSIDER TRADING
+And it forbids practices like window dressing, which means making accounts look better than they really are, or insider trading using unpublished company information. || NO: false ACCOUNTS, INSIDER TRADING
 Many firms write such rules down for their people. That is a code of conduct. || CODE OF CONDUCT: guides BEHAVIOUR
 Which theory stresses the duties towards customers, workers and the community? || DUTIES to CUSTOMERS, WORKERS, COMMUNITY: which THEORY? || 8
 The stakeholder theory. || STAKEHOLDER THEORY
@@ -57,7 +57,7 @@ A part of this duty is even written in the law. It is called corporate social re
 Protecting nature, helping people, honest business, and giving. All four belong to it. || ENVIRONMENT · SOCIAL DEVELOPMENT · ETHICS · PHILANTHROPY
 A company that gives a part of its profit to a children's home in its town. That is an example. || e.g. DONATING a part of the PROFIT to a local CHARITY
 For large companies section one hundred and thirty-five of the Companies Act makes it a duty. One of three tests is enough. || SECTION 135, COMPANIES ACT 2013: any 1 of 3
-A net worth of five hundred crore, sales of one thousand crore, or a net profit of five crore, in the year just before. || NET WORTH Rs 500 CRORE · TURNOVER Rs 1,000 CRORE · NET PROFIT Rs 5 CRORE
+A net worth of five hundred crore or more, turnover of one thousand crore or more, or a net profit of five crore or more, in the immediately preceding financial year. || NET WORTH Rs 500 CRORE · TURNOVER Rs 1,000 CRORE · NET PROFIT Rs 5 CRORE
 And how much? At least two per cent of the average net profit of the last three years. || at least 2% of the AVERAGE NET PROFIT of the 3 PRECEDING YEARS
 Ten times this has been asked. Not five per cent, not one year, and not the profit that is distributed. || not 5% · not 1 YEAR · not DISTRIBUTABLE PROFIT
 Arul's company made ninety crore, one hundred crore, and one hundred and ten crore. How much must it spend? || PROFITS 90 · 100 · 110 CRORE: CSR? || 14
@@ -84,7 +84,7 @@ The controller. || CONTROLLER
 ## The neighbours of finance
 Finance lives next door to two others. One is economics. || FINANCE and ECONOMICS
 From macroeconomics, the large view, it reads the economic climate: interest rates, rising prices, growth, and taxes. || MACROECONOMICS: INTEREST · INFLATION · GROWTH · POLICY
-From the small view of microeconomics, it takes a simple rule: check whether one extra unit brings in more benefit than it costs. || MICROECONOMICS: MARGINAL REVENUE ↔ MARGINAL COST
+From microeconomics, the smaller firm-level view, finance borrows marginal analysis: check whether one extra unit brings in more benefit than it costs. || MICROECONOMICS: MARGINAL REVENUE ↔ MARGINAL COST
 The other neighbour is accounting. They are not the same, although many believe it. || FINANCE and ACCOUNTING
 Accounting looks back and records transactions on the accrual basis, meaning when income is earned or an expense is incurred, even before cash moves. || ACCOUNTING: PAST · ACCRUAL BASIS · RECORDS
 Finance looks forward, and asks when the money really comes, and what we should do with it. || FINANCE: FUTURE · CASH FLOW · DECISIONS

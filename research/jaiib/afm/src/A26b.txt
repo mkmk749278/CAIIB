@@ -25,7 +25,7 @@ Often it is a firm from outside. In one branch it may stay for three years, in t
 It can also be a retired officer of the bank, but not above the age of seventy. || RETIRED staff: up to 70 years of age
 Suppose a partner of an audit firm sits on the Board of the bank. Can another partner of the same firm be concurrent auditor there? || Partner A on the bank's BOARD: can partner B audit? || 8
 No. The whole firm is out. || NO: the whole FIRM is barred
-And if the firm does its work very badly, the bank gives it a chance to explain and then ends the contract. It tells its Audit Committee, the Reserve Bank and the Institute of Chartered Accountants. || serious failure → CANCELLED, reported to AUDIT COMMITTEE · RBI · ICAI
+And if the firm's performance is unsatisfactory, the bank gives it a chance to explain before ending the contract, and then reports this to its Audit Committee, the Reserve Bank, and the Institute of Chartered Accountants. || serious failure → CANCELLED, reported to AUDIT COMMITTEE · RBI · ICAI
 Who makes these rules for concurrent auditors in banks? || Rules for CONCURRENT AUDITORS: from whom? || 6
 The Reserve Bank. || RBI
 How long may such a firm stay in one branch? And in the bank? || One branch? the bank? || 7
@@ -35,7 +35,7 @@ And now to Mr Ganapathy himself. Statutory audit. A statute is a law. So the ban
 For banks, the law is section thirty of the Banking Regulation Act. || BANKING REGULATION ACT, SECTION 30
 Who prepares the accounts, he asks Thenmozhi. You, she says. No. The bank prepares them, and I give an opinion on them. || the BANK prepares · the AUDITOR gives an OPINION
 His opinion is whether they give a true and fair view, and whether laws and standards were followed. He also looks at the controls. || TRUE AND FAIR VIEW · laws, standards · controls
-In a bank he looks above all at the loans. And at priority sector lending, CRR, SLR and the capital, and whether the rules of the Reserve Bank were followed. || LOANS · PRIORITY SECTOR · CRR · SLR · CAPITAL · RBI rules
+In a bank he looks closely at the loans and advances, along with priority sector lending, C-R-R, S-L-R, capital adequacy, and whether Reserve Bank guidelines were followed. || LOANS · PRIORITY SECTOR · CRR · SLR · CAPITAL · RBI rules
 His report is printed with the accounts, so everybody can read it. || the report is PUBLIC
 And he must be a chartered accountant, or a firm in which most of the partners in India are chartered accountants. || CHARTERED ACCOUNTANT, or a firm with a majority of CA partners in India
 The exam paper likes to give you three wrong statements on this. The management decides how often it is done. The auditor prepares the accounts. Its first aim is to make the work more efficient. All three are wrong. || ✗ management sets how often · ✗ auditor prepares the accounts · ✗ first aim is efficiency
@@ -58,14 +58,14 @@ And then he must go, guess how long he must stay away before he can come back to
 For six years. Even if he was there for only one. || 6 YEARS, even after a shorter stay
 Older books say four years. That is over. || old: 4 years ✗
 Can the concurrent auditor of a bank also be its statutory auditor? No. He would check his own work. || CONCURRENT auditor ≠ STATUTORY auditor of the same bank
-And between other work for the bank and the audit there has to be a gap of one year. || other work for the bank ↔ audit: 1 YEAR gap
+And if a firm has done any other non-audit work for the bank, there must be a cooling-off gap of one year before it can become statutory auditor. || other work for the bank ↔ audit: 1 YEAR gap
 One firm cannot take every bank in the country. In one year at most four commercial banks, and only one of them from the public sector. || ONE FIRM: max 4 commercial banks a year, only 1 PUBLIC SECTOR bank
 A firm leaves a bank after its three years in twenty twenty-seven. In which year may it be back at the earliest? || Leaves in 2027: back at the earliest in? || 9
 In twenty thirty-three. || 2027 + 6 = 2033
 ## How many of them
 A small bank needs one firm. A big one needs at least two, who work together. Joint audit. || JOINT AUDIT: at least 2 firms
 Where does big begin? At assets of fifteen thousand crore. || assets of Rs 15,000 CRORE and above → at least 2 FIRMS
-There is also a maximum limit, set in four slabs by asset size. Up to five lakh crore, four firms; up to ten lakh crore, six firms. || up to 5 LAKH CRORE: 4 firms · up to 10: 6
+There is also a maximum limit on joint audit firms, set in four slabs by the bank's asset size: up to five lakh crore, four firms; up to ten lakh crore, six firms. || up to 5 LAKH CRORE: 4 firms · up to 10: 6
 Up to twenty lakh crore, eight firms. And above twenty lakh crore, twelve. || up to 20: 8 · above 20: 12
 Our bank has assets of forty thousand crore. How many firms does it need at least? || Assets 40,000 crore: at least how many firms? || 7
 Two. || 2
@@ -79,8 +79,8 @@ Does the long one replace the short one? || Does the LFAR REPLACE the audit repo
 No. It is submitted in addition to the short report. || NO: in ADDITION
 The Board reads it, writes its view, and sends it to the Reserve Bank. Within how many days? Sixty. || LFAR + views of the Board → RBI within 60 DAYS
 The accounts themselves also go to the Reserve Bank, with the auditor's report, in three copies. Within three months of the end of the year. || ACCOUNTS + audit report: 3 COPIES to RBI within 3 MONTHS (can be extended by 3 more)
-And if the auditor himself worked badly, the bank tells the Reserve Bank within two months after the audit. || serious lapse by the AUDITOR → bank reports to RBI within 2 MONTHS
-Sometimes the Reserve Bank is not satisfied. Then it can order a special audit, of a single transaction or of a whole period, in the interest of the public or the depositors. || SPECIAL AUDIT: ordered by the RBI · section 30(1B) · any transaction or period
+And if the statutory auditor's work is found unsatisfactory, the bank must report this to the Reserve Bank within two months after the audit. || serious lapse by the AUDITOR → bank reports to RBI within 2 MONTHS
+Sometimes the Reserve Bank is not satisfied with the audit, so it can order a special audit of a single transaction or of a whole period, in the interest of the public or the depositors. || SPECIAL AUDIT: ordered by the RBI · section 30(1B) · any transaction or period
 Under which section does the Reserve Bank order a special audit? || SPECIAL AUDIT: which section? || 8
 Section thirty, sub-section one B. || SECTION 30(1B)
 ## Palappilly, Chimmini Bank

@@ -62,7 +62,7 @@ A statement says, capital investment decisions are easy to reverse. True or fals
 
 False.
 
-The first way is the one that everybody uses in the yard. How long does it take until I have my money back? This is the payback period.
+The first method is the simplest one business owners use: how many years will it take to recover my original investment? This is the payback period.
 
 Three lakh, divided by one lakh twenty thousand. Two and a half years.
 
@@ -88,7 +88,7 @@ The time value of money, and the cash after the payback.
 
 The second way comes from the bookkeeper. The accounting rate of return, ARR. It does not look at cash, but at the profit in the books, after depreciation and tax.
 
-The machine loses seventy-five thousand a year in value. One lakh twenty minus seventy-five leaves a profit of forty-five thousand.
+Over four years, the three-lakh machine loses seventy-five thousand a year in depreciation, so one lakh twenty thousand minus seventy-five thousand leaves an accounting profit of forty-five thousand.
 
 Divide this by the investment. But which one? At the start it is three lakh, and at the end nothing. On average, one lakh fifty thousand.
 
@@ -164,7 +164,7 @@ One lakh is spent, and forty thousand comes in every year for three years. At ni
 
 At ten per cent it is minus five hundred and twenty-eight. So the answer lies in between, a little closer to ten.
 
-From plus to minus it is one thousand seven hundred and eighty in all. Of this we need one thousand two hundred and fifty-two. That is zero point seven.
+From plus one thousand two hundred and fifty-two to minus five hundred and twenty-eight is a total gap of one thousand seven hundred and eighty, and one thousand two hundred and fifty-two divided by one thousand seven hundred and eighty is zero point seven.
 
 So nine point seven per cent.
 
@@ -206,7 +206,7 @@ There is a reason in the theory too. The NPV assumes that the money that comes b
 
 And if the cash flow turns negative again in later years, say for a big repair or shutdown cost, there can even be more than one IRR.
 
-What if one machine lives three years, and the other five? Then you compare them per year. This is the equivalent annual annuity.
+What if two mutually exclusive machines have unequal lives, say three years versus five years? Then you convert each NPV into a yearly figure to compare them, called the equivalent annual annuity.
 
 A proposal has a positive NPV, but the IRR is below a target that the company has set for itself. What does the owner's wealth say? (pause 9 seconds)
 

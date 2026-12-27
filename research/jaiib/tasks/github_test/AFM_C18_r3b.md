@@ -46,7 +46,7 @@ And you will learn to read two small numbers on the screen, from which the paper
 
 Zakira puts the sheet on the table. In three months the bank buys five thousand dollars from Sankari, at a price that is fixed today.
 
-Everything that is settled later than two working days is a forward. Cash, TOM and spot are not.
+Any currency deal settled later than two working days is a forward contract, unlike cash, tomorrow, or spot deals.
 
 It is made only between the two of them, over the counter, not on an exchange. So the amount and the day can be tailor-made for her.
 
@@ -76,7 +76,7 @@ Do we add them, or take them off? The numbers themselves tell us.
 
 If they climb, small first and then large, you climb too. Add them. The dollar is then more expensive later, and we say, it is at a premium.
 
-If they go down, large first and then small, you go down too. Take them off. The dollar is cheaper later, at a discount.
+If the points go down, larger number first and smaller number second, you go down too and subtract them. The dollar is cheaper later, so it is at a discount.
 
 So here, twenty and twenty-five, we climb. Eighty-two fifty plus twenty paise is eighty-two seventy. For this the bank buys.
 
@@ -180,9 +180,9 @@ The forward rate is above the fair price. In which currency do you borrow, in ru
 
 In rupees. Then you change them, invest the dollars, and sell them forward.
 
-The same logic holds for gold, wheat, or any forward price: today's price, plus storage or carrying cost, minus any income it earns in the meantime.
+Beyond currencies, the same pricing logic holds for gold, wheat, or any other forward: today's spot price, plus storage or carrying cost, minus any income the asset earns in the meantime.
 
-And how is a forward different from a future? A future is traded on an exchange, always in the same size, and it is settled every evening. You will meet it again in the class on derivatives.
+And how is a forward different from a futures contract? A future is traded on an exchange, in standard fixed sizes, and is settled daily every evening. You will meet it again in the class on derivatives.
 
 Now let us test it in Virudhunagar. At Arjunanadhi Bank a chilli exporter has come, and Kathiravan sneezes while Kanagavalli reads out the numbers.
 

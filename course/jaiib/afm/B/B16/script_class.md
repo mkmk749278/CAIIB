@@ -152,7 +152,7 @@ N034 · Then on the first of April, that entry is reversed so the amount counts 
 
 > 1 C: "reversed on 1 April"
 
-N035 · Now the sum. Three lakh sixty-five thousand, twelve per cent, thirty days left.
+N035 · Now let us work out a quick sum on this: suppose the bill amount is three lakh sixty-five thousand rupees, the annual discount rate is twelve per cent, and thirty days fall in the next year.
 
 > 1 C: "Rs 3,65,000 · 12% · 30 days left"
 
@@ -224,7 +224,7 @@ N051 · Even for good loans we put a little aside. Farm loans, small firms and h
 
 > 1 C: "STANDARD: 0.25%: agriculture, micro and small, individual housing"
 
-N052 · Medium firms and all others, zero point four. Loans to commercial real estate builders carry one per cent, or zero point seven five per cent if the builder's project is residential housing.
+N052 · For medium firms and all other standard loans, the provision is zero point four per cent. Loans to commercial real estate builders carry one per cent, or zero point seven five per cent if the builder's project is residential housing.
 
 > 1 C: "0.40%: medium and all others · 1.00%: commercial real estate · 0.75%: its residential housing part"
 
@@ -286,7 +286,7 @@ N066 · No. Only when an instalment is missed on its day.
 
 ## The investments
 
-N067 · One more special item, schedule eight again. Since April twenty twenty-four a bank sorts its investments into three groups.
+N067 · Now one more special item, this time on the investments side, which sits in schedule eight of the balance sheet. Since April twenty twenty-four, a bank sorts its investments into three groups.
 
 > 1 C: "INVESTMENTS since 1 April 2024: three categories"
 
@@ -298,11 +298,11 @@ N069 · The second group is available for sale, and the third is fair value thro
 
 > 1 C: "AVAILABLE FOR SALE (AFS) · FAIR VALUE THROUGH PROFIT AND LOSS (FVTPL), with HELD FOR TRADING (HFT)"
 
-N070 · Two old numbers have gone. The limit of twenty-five per cent for held to maturity, and the ninety days for held for trading.
+N070 · Two old RBI limits have been removed under the new rules: the old twenty-five per cent cap on held to maturity investments, and the ninety-day holding limit for held for trading.
 
 > 1 C: "gone: HTM limit 25% ✗ · HFT 90 days ✗"
 
-N071 · Units of a mutual fund. Are they SLR investments?
+N071 · SLR stands for Statutory Liquidity Ratio, the approved liquid securities a bank is required to hold. Now tell me, do units of a mutual fund count as SLR investments?
 
 > 1 C: "MUTUAL FUND units: SLR or non-SLR?" · H: 6 s
 
