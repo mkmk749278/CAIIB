@@ -40,7 +40,7 @@ N007 · There are three sizes. With one column, it has only cash.
 
 > 1 C: "SINGLE column: CASH"
 
-N008 · With two, cash and bank. Or cash and discount.
+N008 · A double-column cash book has two columns: usually cash and bank, or cash and discount.
 
 > 1 C: "DOUBLE column: CASH + BANK (or CASH + DISCOUNT)"
 
@@ -86,7 +86,7 @@ N018 · She paid eighteen thousand for goods and wages, and four thousand for a 
 
 > 1 C: "Paid 18,000 + stove 4,000 = 22,000"
 
-N019 · Thirty minus twenty-two. So eight thousand must be in the tin.
+N019 · That is thirty thousand in, minus twenty-two thousand out, so eight thousand must be in the tin.
 
 > 1 C: "30,000 − 22,000 = Rs 8,000"
 
@@ -144,7 +144,7 @@ N032 · But if she takes it out for a saree? Then the money never reaches the ti
 
 > 1 C: "Cash from the bank for PERSONAL use: DRAWINGS, NOT contra"
 
-N033 · What is an entry called that touches cash and bank at the same time?
+N033 · What is an entry called when money moves between cash and bank in the same book?
 
 > 1 C: "Cash AND bank in one deal: called?" · H: 6 s
 
@@ -248,7 +248,7 @@ N057 · No, drawings.
 
 > 1 C: "NO: DRAWINGS"
 
-N058 · And shells that were broken go back to the seller. In which book do they stand?
+N058 · And just to revise last class, shells that were broken go back to the seller. In which book do they stand?
 
 > 1 C: "Goods returned to the seller: which book?" · H: 8 s
 
@@ -312,7 +312,7 @@ N072 · And what makes an entry a contra entry?
 
 > 1 C: "Contra entry: when?" · H: 8 s
 
-N073 · When cash and bank both move in one deal.
+N073 · When money moves between the cash box and the bank account in the same transaction.
 
 > 1 C: "CASH and BANK both move"
 

@@ -74,316 +74,320 @@ N015 · We are at the bottom, and now it jerks. It goes up, slowly. This is the 
 
 > 1 C: "RECOVERY: output, jobs, income and loans begin to rise, prices still calm"
 
-N016 · Now it goes faster. That is the expansion. More work, more pay, more spending, and because of that even more work. The banks lend gladly.
+N016 · The bank feels it as well. People ask for loans again, and fewer loans go bad.
+
+> 1 C: "RECOVERY: bank CREDIT up, new NPAs down"
+
+N017 · Now it goes faster. That is the expansion. More work, more pay, more spending, and because of that even more work. The banks lend gladly.
 
 > 1 C: "EXPANSION: output, jobs, profits and credit grow"
 
-N017 · And near the top comes the boom. Everybody works, the machines run day and night. There are not enough masons, so wages rise, and prices with them.
+N018 · And near the top comes the boom. Everybody works, the machines run day and night. There are not enough masons, so wages rise, and prices with them.
 
 > 1 C: "BOOM: full employment, full capacity, wages and prices UP"
 
-N018 · People want more than can be made. And everybody is cheerful, and thinks that it will go on for ever.
+N019 · People want more than can be made. And everybody is cheerful, and thinks that it will go on for ever.
 
 > 1 C: "Demand is more than the economy can supply · great optimism"
 
-N019 · Then the wheel stops for a moment. We are at the very top. This is the peak, the upper turning point.
+N020 · Then the wheel stops for a moment. We are at the very top. This is the peak, the upper turning point.
 
 > 1 C: "PEAK: the HIGHEST turning point"
 
-N020 · In a country the GDP has been growing for three years, fewer people are without work, and prices begin to rise. In which phase is it?
+N021 · In a country the GDP has been growing for three years, fewer people are without work, and prices begin to rise. In which phase is it?
 
 > 1 C: "GDP up for 3 years, jobs up, prices starting to rise: which phase?" · H: 7 s
 
-N021 · The expansion.
+N022 · The expansion.
 
 > 1 C: "EXPANSION"
 
-N022 · And what follows directly after the recovery?
+N023 · And what follows directly after the recovery?
 
 > 1 C: "After recovery comes ...?" · H: 6 s
 
-N023 · The expansion, up to the boom.
+N024 · The expansion, up to the boom.
 
 > 1 C: "EXPANSION / BOOM"
 
 ## Down
 
-N024 · And now your stomach feels it. We go down. This is the recession, or contraction. People buy less.
+N025 · And now your stomach feels it. We go down. This is the recession, or contraction. People buy less.
 
 > 1 C: "RECESSION = CONTRACTION: demand, output, profits fall"
 
-N025 · Do you know where you see it first? In the shed. Mr Bakshi made a thousand boxes, and only six hundred were sold. Nobody planned this heap. The books call it unplanned inventory.
+N026 · Do you know where you see it first? In the shed. Mr Bakshi made a thousand boxes, and only six hundred were sold. Nobody planned this heap. The books call it unplanned inventory.
 
 > 1 C: "UNPLANNED INVENTORY piles up"
 
-N026 · Then he lowers his price, buys no new machine, and sends people home.
+N027 · Then he lowers his price, buys no new machine, and sends people home.
 
 > 1 C: "Prices cut · less investment · jobs lost"
 
-N027 · As a rule of thumb, economists call it a recession when GDP has shrunk for two consecutive quarters.
+N028 · As a rule of thumb, economists call it a recession when GDP has shrunk for two consecutive quarters.
 
 > 1 C: "Rule of thumb: GDP falls for TWO QUARTERS in a row"
 
-N028 · And if it goes on, and becomes deep and long, it is a depression. Hardly anybody buys. Many have no work. Prices are at their lowest.
+N029 · And if it goes on, and becomes deep and long, it is a depression. Hardly anybody buys. Many have no work. Prices are at their lowest.
 
 > 1 C: "DEPRESSION: deep and long · heavy unemployment · prices LOWEST"
 
-N029 · The lowest point is called the trough. There the wheel turns up again.
+N030 · The lowest point is called the trough. There the wheel turns up again.
 
 > 1 C: "TROUGH: the LOWEST turning point"
 
-N030 · So a recession is a cold, and a depression is a long illness.
+N031 · So a recession is a cold, and a depression is a long illness.
 
 > 1 C: "Recession: moderate · Depression: severe and long"
 
-N031 · Goods are piling up that nobody planned. Which phase is this?
+N032 · Goods are piling up that nobody planned. Which phase is this?
 
 > 1 C: "Unplanned stocks pile up: which phase?" · H: 6 s
 
-N032 · The recession.
+N033 · The recession.
 
 > 1 C: "RECESSION"
 
-N033 · In which phase are prices the lowest?
+N034 · In which phase are prices the lowest?
 
 > 1 C: "Prices lowest: which phase?" · H: 6 s
 
-N034 · In the depression, at the trough.
+N035 · In the depression, at the trough.
 
 > 1 C: "DEPRESSION / TROUGH"
 
-N035 · A statement says, the peak is the lowest point. True or false?
+N036 · A statement says, the peak is the lowest point. True or false?
 
 > 1 C: ""The peak is the lowest point"" · H: 6 s
 
-N036 · False. It is the highest. The lowest is the trough.
+N037 · False. It is the highest. The lowest is the trough.
 
 > 1 C: "FALSE: TROUGH is lowest"
 
-N037 · A second statement says, in a depression there is fast growth and high inflation. What about this one?
+N038 · A second statement says, in a depression there is fast growth and high inflation. What about this one?
 
 > 1 C: ""Depression: rapid growth, high inflation"" · H: 6 s
 
-N038 · False as well. That is the boom.
+N039 · False as well. That is the boom.
 
 > 1 C: "FALSE"
 
 ## Letters in the sky
 
-N039 · How does it come up again? From up here you could draw it in the sky, and it looks like letters.
+N040 · How does it come up again? From up here you could draw it in the sky, and it looks like letters.
 
 > 1 C: "Shapes of recovery"
 
-N040 · A V. Down steeply, and at once up steeply again, as far as before. As if somebody bounced a ball. Hardly any damage remains.
+N041 · A V. Down steeply, and at once up steeply again, as far as before. As if somebody bounced a ball. Hardly any damage remains.
 
 > 1 C: "V: sharp fall, QUICK rebound to the old level"
 
-N041 · A U stays down for a while before it rises. And a W falls a second time, just when everybody was glad.
+N042 · A U stays down for a while before it rises. And a W falls a second time, just when everybody was glad.
 
 > 1 C: "U: longer at the bottom · W: falls TWICE"
 
-N042 · An L falls and stays down. And a K goes two ways at once. Some get richer, and others go on falling.
+N043 · An L falls and stays down. And a K goes two ways at once. Some get richer, and others go on falling.
 
 > 1 C: "L: stays down · K: some up, others down"
 
-N043 · A country falls sharply in spring, and by winter it makes as much as before. Which letter?
+N044 · A country falls sharply in spring, and by winter it makes as much as before. Which letter?
 
 > 1 C: "Sharp fall, quickly back: which letter?" · H: 6 s
 
-N044 · A V.
+N045 · A V.
 
 > 1 C: "V-SHAPED"
 
-N045 · A town shrinks for a year, grows for half a year, and shrinks again. Which letter?
+N046 · A town shrinks for a year, grows for half a year, and shrinks again. Which letter?
 
 > 1 C: "Down, up, down again: which letter?" · H: 6 s
 
-N046 · A W.
+N047 · A W.
 
 > 1 C: "W-SHAPED"
 
 ## Who sees it first?
 
-N047 · From the top seat you see the river before the people below see it. Some numbers are like that. They turn before the rest does.
+N048 · From the top seat you see the river before the people below see it. Some numbers are like that. They turn before the rest does.
 
 > 1 C: "LEADING indicators turn FIRST"
 
-N048 · The stock market, for example. New building permits. New orders of the factories.
+N049 · The stock market, for example. New building permits. New orders of the factories.
 
 > 1 C: "LEADING: share prices · building permits · new orders"
 
-N049 · Others go along with it, like what the factories make, and what the shops sell.
+N050 · Others go along with it, like what the factories make, and what the shops sell.
 
 > 1 C: "COINCIDENT: industrial production · retail sales · payrolls"
 
-N050 · And some come late. When the factory has work again, it first lets its old people work longer, and hires only later. So unemployment comes behind.
+N051 · And some come late. When the factory has work again, it first lets its old people work longer, and hires only later. So unemployment comes behind.
 
 > 1 C: "LAGGING: unemployment · inflation (CPI)"
 
-N051 · And our bad loans too. Mr Bakshi pays his instalments for months from his savings, before he cannot pay any more.
+N052 · And our bad loans too. Mr Bakshi pays his instalments for months from his savings, before he cannot pay any more.
 
 > 1 C: "LAGGING too: bad loans (NPA)"
 
-N052 · Unemployment, share prices, factory output. Which of them turns first?
+N053 · Unemployment, share prices, factory output. Which of them turns first?
 
 > 1 C: "Unemployment · share prices · factory output: which turns FIRST?" · H: 7 s
 
-N053 · Share prices.
+N054 · Share prices.
 
 > 1 C: "SHARE PRICES"
 
 ## What to do
 
-N054 · What should the government do on this wheel? Always lean to the other side.
+N055 · What should the government do on this wheel? Always lean to the other side.
 
 > 1 C: "COUNTER-CYCLICAL policy: lean against the wind"
 
-N055 · In the boom, when it gets too hot, the Reserve Bank raises its rate, and the government spends less.
+N056 · In the boom, when it gets too hot, the Reserve Bank raises its rate, and the government spends less.
 
 > 1 C: "BOOM: raise rates, spend less"
 
-N056 · In the recession the rate goes down, the government builds roads, and takes less tax.
+N057 · In the recession the rate goes down, the government builds roads, and takes less tax.
 
 > 1 C: "RECESSION: cut rates, spend more, lower taxes"
 
-N057 · And do not confuse the two. The rate and the money belong to the central bank, that is monetary policy. Spending and taxes belong to the government, that is fiscal policy.
+N058 · And do not confuse the two. The rate and the money belong to the central bank, that is monetary policy. Spending and taxes belong to the government, that is fiscal policy.
 
 > 1 C: "MONETARY policy: RBI · FISCAL policy: government"
 
-N058 · And what about a bank? It makes its worst loans in the best years. In a boom everybody looks healthy, so banks are not strict enough.
+N059 · And what about a bank? It makes its worst loans in the best years. In a boom everybody looks healthy, so banks are not strict enough.
 
 > 1 C: "Bad loans are MADE in the boom ..."
 
-N059 · They turn bad in the recession, all at once. So a wise bank puts more capital aside while things go well.
+N060 · They turn bad in the recession, all at once. So a wise bank puts more capital aside while things go well.
 
 > 1 C: "... and seen in the recession → build a CAPITAL BUFFER in good years"
 
-N060 · In a recession somebody proposes higher taxes, so that the State has more. Is that wise?
+N061 · In a recession somebody proposes higher taxes, so that the State has more. Is that wise?
 
 > 1 C: "Higher taxes in a recession?" · H: 7 s
 
-N061 · No. People would buy even less.
+N062 · No. People would buy even less.
 
 > 1 C: "NO: it makes the fall deeper"
 
-N062 · Fiscal policy means that the central bank changes the money supply. True or false?
+N063 · Fiscal policy means that the central bank changes the money supply. True or false?
 
 > 1 C: ""Fiscal policy = central bank changes money supply"" · H: 6 s
 
-N063 · False. That is monetary policy.
+N064 · False. That is monetary policy.
 
 > 1 C: "FALSE"
 
 ## Jagdalpur, Indravati Bank
 
-N064 · Now let us test this on a branch case from Jagdalpur, where Samuel is reviewing three years of files and Lata lets him figure out what the next year will bring.
+N065 · Now let us test this on a branch case from Jagdalpur, where Samuel is reviewing three years of files and Lata lets him figure out what the next year will bring.
 
 > 1 C: "Indravati Bank, Jagdalpur"
 
-N065 · Three years ago loans grew by thirty per cent, everybody had work, and wages were rising fast. Which phase was that?
+N066 · Three years ago loans grew by thirty per cent, everybody had work, and wages were rising fast. Which phase was that?
 
 > 1 C: "Loans +30%, full employment, wages rising: phase?" · H: 6 s
 
-N066 · The boom.
+N067 · The boom.
 
 > 1 C: "BOOM"
 
-N067 · Now the GDP has fallen for two quarters. What do you call this?
+N068 · Now the GDP has fallen for two quarters. What do you call this?
 
 > 1 C: "GDP down for two quarters: name?" · H: 6 s
 
-N068 · A recession.
+N069 · A recession.
 
 > 1 C: "RECESSION"
 
-N069 · He has a biscuit factory and a maker of machine tools among his customers. Whom will it hit harder?
+N070 · He has a biscuit factory and a maker of machine tools among his customers. Whom will it hit harder?
 
 > 1 C: "Biscuits or machine tools: who is hit harder?" · H: 7 s
 
-N070 · The one with the machine tools.
+N071 · The one with the machine tools.
 
 > 1 C: "MACHINE TOOLS"
 
-N071 · And he says, our bad loans are still low, so all is well. What does Lata tell him?
+N072 · And he says, our bad loans are still low, so all is well. What does Lata tell him?
 
 > 1 C: ""Bad loans are still low, so all is well": right?" · H: 9 s
 
-N072 · Wait. Bad loans come late.
+N073 · Wait. Bad loans come late.
 
 > 1 C: "NO: LAGGING indicator"
 
 ## Five questions, the way the paper asks them
 
-N073 · The wheel slows down. Five seats must empty before ours. First. What is the lowest turning point called?
+N074 · The wheel slows down. Five seats must empty before ours. First. What is the lowest turning point called?
 
 > 1 C: "1. Lowest turning point?" · H: 6 s
 
-N074 · The trough.
+N075 · The trough.
 
 > 1 C: "TROUGH"
 
-N075 · Second. What follows immediately after the peak?
+N076 · Second. What follows immediately after the peak?
 
 > 1 C: "2. After the peak?" · H: 6 s
 
-N076 · The recession.
+N077 · The recession.
 
 > 1 C: "RECESSION"
 
-N077 · Third. Which phase has full employment, and rising wages and prices?
+N078 · Third. Which phase has full employment, and rising wages and prices?
 
 > 1 C: "3. Full employment, rising wages and prices?" · H: 6 s
 
-N078 · The boom.
+N079 · The boom.
 
 > 1 C: "BOOM"
 
-N079 · Fourth. Recurring, wave-like, touching only a few industries. Which one is not true for a business cycle?
+N080 · Fourth. Recurring, wave-like, touching only a few industries. Which one is not true for a business cycle?
 
 > 1 C: "4. Recurring · wave-like · touches only a few: which is NOT true?" · H: 7 s
 
-N080 · That it touches only a few.
+N081 · That it touches only a few.
 
 > 1 C: "It is PERVASIVE"
 
-N081 · Fifth. What is a V-shaped recovery?
+N082 · Fifth. What is a V-shaped recovery?
 
 > 1 C: "5. V-shaped recovery?" · H: 8 s
 
-N082 · A sharp fall and a quick return to the old level.
+N083 · A sharp fall and a quick return to the old level.
 
 > 1 C: "SHARP FALL, QUICK REBOUND"
 
 ## From memory
 
-N083 · One last round, with your eyes closed. We start at the bottom. Which phases do we go through?
+N084 · One last round, with your eyes closed. We start at the bottom. Which phases do we go through?
 
 > 1 M: THE BIG WHEEL → recurring, no fixed length, all together → UP: recovery, expansion, boom, PEAK → DOWN: recession, depression, TROUGH → LETTERS: V, U, W, L, K → WHO FIRST: share prices lead, output goes along, jobs and bad loans lag → LEAN AGAINST IT: boom, higher rate · recession, lower rate · H: 12 s
 
-N084 · Recovery, expansion, boom, peak. And then recession, depression, trough.
+N085 · Recovery, expansion, boom, peak. And then recession, depression, trough.
 
 > 1 C: "UP: recovery → expansion → peak · DOWN: recession → trough"
 
-N085 · What is the difference between recession and depression?
+N086 · What is the difference between recession and depression?
 
 > 1 C: "Recession or depression?" · H: 7 s
 
-N086 · The depression is deeper and lasts longer.
+N087 · The depression is deeper and lasts longer.
 
 > 1 C: "DEEPER and LONGER"
 
-N087 · And what does the Reserve Bank do in a boom?
+N088 · And what does the Reserve Bank do in a boom?
 
 > 1 C: "RBI in a boom?" · H: 6 s
 
-N088 · It raises the rate.
+N089 · It raises the rate.
 
 > 1 C: "RAISES the rate"
 
-N089 · So all the time I say, the Reserve Bank raises its rate. As if there were one person with a big lever. But who is it really that decides this? How many are they, and may one of them say no?
+N090 · So all the time I say, the Reserve Bank raises its rate. As if there were one person with a big lever. But who is it really that decides this? How many are they, and may one of them say no?
 
 > 1 C: ""The Reserve Bank raises its rate": WHO decides that? How many people?"
 
-N090 · Hold on to the bar until it stands still. Mr Bakshi is waving from below, he has bought us peanuts.
+N091 · Hold on to the bar until it stands still. Mr Bakshi is waving from below, he has bought us peanuts.
 
 > 1 C: "Peanuts from Mr Bakshi"

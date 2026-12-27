@@ -128,11 +128,11 @@ Sankari has drunk her water, and she smiles again. Now we write it all on one sh
 
 Who makes it? Not the bank. The one who has the account.
 
-It is not an account, and no debit or credit entry is passed in it. It is simply a statement prepared as on a particular date.
+It is not an account, not part of the double-entry books, and no debit or credit entry is passed in it. It is simply a statement prepared as on a particular date.
 
 And there is one question you ask at each line: what did the other book do? If the other book is higher than the one you started from, add; if it is lower, subtract.
 
-Is it required by law? No. But whoever does without it lives dangerously.
+Is it required by law? No, but skipping it puts your money and controls at real risk.
 
 It shows the true money in the bank. It shows a cheque that has been stuck for weeks, and a cheque in India is good for only three months.
 
@@ -148,7 +148,7 @@ Is it a part of the double entry books? (pause 6 seconds)
 
 No.
 
-Now let us test your eye with a new pair of books. In Kovilpatti, a maker of peanut sweets has sent both to Suruliyar Commercial Bank. Antony names an item, and Malar says which book is higher.
+Now let us practice with another business. A peanut-sweets maker in Kovilpatti has brought his books to Suruliyar Commercial Bank, where Antony reads each item and you answer which book is higher along with Malar.
 
 His son's fees of four thousand were paid by the bank on a standing instruction.
 
@@ -172,7 +172,7 @@ Sankari wants to join in too, so here are five quick questions for all of us. Fi
 
 Its mirror image.
 
-Second. Finds differences, helps against fraud, is required by law for each firm. Which one is wrong about reconciliation? (pause 9 seconds)
+Second. It finds differences, it helps prevent fraud, and it is required by law for every firm. Which one is wrong about reconciliation? (pause 9 seconds)
 
 Required by law.
 

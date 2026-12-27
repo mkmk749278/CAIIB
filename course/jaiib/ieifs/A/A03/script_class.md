@@ -44,11 +44,11 @@ N008 · What do we get from this floor? Our food, and the income of most village
 
 > 1 C: "Food · village incomes · raw material"
 
-N009 · Last year India harvested more than thirty-five crore tonnes of foodgrains. In some tables the same harvest is written as three thousand five hundred lakh tonnes.
+N009 · Last year India harvested more than thirty-five crore tonnes of foodgrains, and keep in mind that some exam tables write the same number as three thousand five hundred lakh tonnes.
 
 > 1 C: "Foodgrains 2024-25: 3,577.3 lakh tonnes = 357.73 million tonnes"
 
-N010 · And the people on this floor have a colour. They work in the open, and the sun burns the neck. Red-collar workers.
+N010 · Workers on this floor even have a collar colour. Because they work outdoors under the sun, they are called red-collar workers.
 
 > 1 C: "RED COLLAR: primary"
 
@@ -104,7 +104,7 @@ N022 · The colour here is easy. Blue, like the overall of a mechanic.
 
 ## How do we know if the factories are busy?
 
-N023 · Gendalal asks Anusuya whether this is a good year for industry. She does not look out of the window for that. She looks at one number, which comes every month.
+N023 · Now, how do we actually track whether factories are doing well? Gendalal asks Anusuya at our branch whether this is a good year for industry, and she checks one monthly number.
 
 > 1 C: "Is industry busy? One number a month"
 
@@ -186,7 +186,7 @@ N042 · Keep the two figures apart. Fourteen sectors for things that are made in
 
 > 1 C: "14 = PLI, goods · 12 = champion sectors, services"
 
-N043 · Not every service needs an office or a shop. Has somebody ever rung your bell and sold your mother a pressure cooker? This is direct selling. The companies that do it have a club, the Indian Direct Selling Association, IDSA, and it has come up in the exam. It sets rules for its own members.
+N043 · Before we leave the services floor, there is one more type of service that does not even need a shop. Has somebody ever rung your bell and sold your mother a pressure cooker? That is direct selling. The companies that do it have a club, the Indian Direct Selling Association, IDSA, and it has come up in the exam. It sets rules for its own members.
 
 > 1 C: "IDSA = INDIAN DIRECT SELLING ASSOCIATION: self-regulatory body of direct sellers"
 
@@ -204,7 +204,7 @@ N046 · What does she sell? Not a thing, and not really a service at the counter
 
 > 1 C: "QUATERNARY: the KNOWLEDGE SECTOR"
 
-N047 · Quater is Latin and means four. Research, computer science, the analysis of data, advice to companies, higher education.
+N047 · Quater is Latin and means four. This floor covers research, computer science, data analysis, business advice, and higher education.
 
 > 1 C: "R&D · IT · data analytics · consulting · education · financial planning"
 
@@ -394,7 +394,7 @@ N091 · What a factory gives to the industries and services that come after it.
 
 > 1 C: "Supplies to those after it"
 
-N092 · And for which two things do we have fourteen and twelve?
+N092 · And which two schemes had the numbers fourteen and twelve?
 
 > 1 C: "14 and 12?" · H: 8 s
 

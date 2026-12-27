@@ -228,136 +228,140 @@ N052 · Now, how do we cure inflation? If too much money is chasing goods, you m
 
 > 1 C: "Against DEMAND-PULL: higher interest rates, less credit"
 
-N053 · The government can help by spending less, or by taking more tax.
+N053 · Its target is four per cent, with two up and two down. If it misses that for three quarters in a row, it has to explain itself to the government in writing.
+
+> 1 C: "TARGET: CPI 4% ± 2% · missed for 3 quarters in a row → REPORT to the government"
+
+N054 · The government can help by spending less, or by taking more tax.
 
 > 1 C: "... and less government spending"
 
-N054 · But against costly diesel, a higher interest rate is poor medicine. It does not produce a single extra litre. There it helps to cut fuel taxes, import more, or release buffer stocks, the government's stored reserves of food and essentials.
+N055 · But against costly diesel, a higher interest rate is poor medicine. It does not produce a single extra litre. There it helps to cut fuel taxes, import more, or release buffer stocks, the government's stored reserves of food and essentials.
 
 > 1 C: "Against COST-PUSH: cut taxes on goods, import, release stocks"
 
-N055 · And against the rotting onions there are only cold stores and good roads.
+N056 · And against the rotting onions there are only cold stores and good roads.
 
 > 1 C: "Against STRUCTURAL: storage, roads"
 
-N056 · The Reserve Bank raises its rate. Which kind of inflation is it fighting, the pulled or the pushed one?
+N057 · The Reserve Bank raises its rate. Which kind of inflation is it fighting, the pulled or the pushed one?
 
 > 1 C: "Higher interest rate: mainly against which?" · H: 6 s
 
-N057 · The pulled one.
+N058 · The pulled one.
 
 > 1 C: "DEMAND-PULL"
 
 ## Shajapur, Kshipra Gramin Bank
 
-N058 · Now let us test these ideas with a quick practice round. In Shajapur, Aparna has to speak to the farmers' club on Saturday about why everything is so costly, and Yusuf asks her the questions the farmers will raise.
+N059 · Now let us test these ideas with a quick practice round. In Shajapur, Aparna has to speak to the farmers' club on Saturday about why everything is so costly, and Yusuf asks her the questions the farmers will raise.
 
 > 1 C: "Kshipra Gramin Bank, Shajapur"
 
-N059 · Their basket cost two hundred last year, and now it costs two hundred and twenty-four. How much per cent is that?
+N060 · Their basket cost two hundred last year, and now it costs two hundred and twenty-four. How much per cent is that?
 
 > 1 C: "200 → 224: inflation?" · H: 14 s
 
-N060 · Twenty-four by two hundred is twelve per cent.
+N061 · Twenty-four by two hundred is twelve per cent.
 
 > 1 C: "12%"
 
-N061 · Without food and fuel it was only four. What do you call this second number?
+N062 · Without food and fuel it was only four. What do you call this second number?
 
 > 1 C: "4% without food and fuel: which name?" · H: 6 s
 
-N062 · Core inflation.
+N063 · Core inflation.
 
 > 1 C: "CORE"
 
-N063 · The potash for the fields has become dearer all over the world. Which cause is that?
+N064 · The potash for the fields has become dearer all over the world. Which cause is that?
 
 > 1 C: "Fertiliser dearer worldwide: which cause?" · H: 6 s
 
-N064 · Cost-push.
+N065 · Cost-push.
 
 > 1 C: "COST-PUSH"
 
-N065 · And a farmer says, my loan has a fixed instalment, so inflation helps me. Is he right?
+N066 · And a farmer says, my loan has a fixed instalment, so inflation helps me. Is he right?
 
 > 1 C: "Fixed instalment: does inflation help him?" · H: 8 s
 
-N066 · With this loan, yes, if his own prices rise as well.
+N067 · With this loan, yes, if his own prices rise as well.
 
 > 1 C: "YES: the debt becomes lighter"
 
 ## Five questions, the way the paper asks them
 
-N067 · Back at Guddi's cart, she is packing up with five mangoes left, so let us do five quick revision questions. First. Too much money chasing too few goods. Which inflation is it?
+N068 · Back at Guddi's cart, she is packing up with five mangoes left, so let us do five quick revision questions. First. Too much money chasing too few goods. Which inflation is it?
 
 > 1 C: "1. "Too much money chasing too few goods"?" · H: 6 s
 
-N068 · Demand-pull.
+N069 · Demand-pull.
 
 > 1 C: "DEMAND-PULL"
 
-N069 · Second. Wages and raw materials become dearer. Which one?
+N070 · Second. Wages and raw materials become dearer. Which one?
 
 > 1 C: "2. Wages and raw materials dearer?" · H: 6 s
 
-N070 · Cost-push.
+N071 · Cost-push.
 
 > 1 C: "COST-PUSH"
 
-N071 · Third. High inflation, no growth and many without work. What is it called?
+N072 · Third. High inflation, no growth and many without work. What is it called?
 
 > 1 C: "3. High inflation + no growth + unemployment?" · H: 6 s
 
-N072 · Stagflation.
+N073 · Stagflation.
 
 > 1 C: "STAGFLATION"
 
-N073 · Fourth. Someone says, cost-push happens when good alternatives are available. True or false?
+N074 · Fourth. Someone says, cost-push happens when good alternatives are available. True or false?
 
 > 1 C: "4. "Cost-push happens when suitable alternatives are available"" · H: 8 s
 
-N074 · False. It happens when there are none.
+N075 · False. It happens when there are none.
 
 > 1 C: "FALSE"
 
-N075 · Fifth. Name one good side of a little inflation.
+N076 · Fifth. Name one good side of a little inflation.
 
 > 1 C: "5. What is one good side of mild inflation?" · H: 8 s
 
-N076 · The debt gets lighter. Or, traders invest more.
+N077 · The debt gets lighter. Or, traders invest more.
 
 > 1 C: "LIGHTER DEBT · MORE INVESTMENT"
 
 ## From memory
 
-N077 · Look at the slate once more, sixty crossed out, seventy below it. Which two reasons can Guddi have?
+N078 · Look at the slate once more, sixty crossed out, seventy below it. Which two reasons can Guddi have?
 
 > 1 M: THE SLATE → general, lasting rise · (new − old) ÷ old → SPEED: creeps, walks, runs, gallops, hyper → WORDS: deflation, disinflation, reflation, stagflation · headline, core (no food, no fuel) → WHO: pension loses, borrower gains → WHY: pull (money) · push (cost) · structure → CURE: rate against pull, supply against push · H: 12 s
 
-N078 · Too many buyers with money, or higher costs. Pull or push.
+N079 · Too many buyers with money, or higher costs. Pull or push.
 
 > 1 C: "PULL · PUSH"
 
-N079 · What is the difference between deflation and disinflation?
+N080 · What is the difference between deflation and disinflation?
 
 > 1 C: "Deflation? Disinflation?" · H: 8 s
 
-N080 · In deflation prices fall. In disinflation they only rise more slowly.
+N081 · In deflation prices fall. In disinflation they only rise more slowly.
 
 > 1 C: "FALL · SLOWER RISE"
 
-N081 · And what does core inflation leave out?
+N082 · And what does core inflation leave out?
 
 > 1 C: "Core leaves out?" · H: 6 s
 
-N082 · Food and fuel.
+N083 · Food and fuel.
 
 > 1 C: "FOOD AND FUEL"
 
-N083 · All the time I have spoken of a bag that is always the same. But whose bag? Kashibai buys rice and medicine, and Vikas buys petrol and shoes. The trader in the grain market buys by the wagon. Who in India decides what goes into the bag?
+N084 · All the time I have spoken of a bag that is always the same. But whose bag? Kashibai buys rice and medicine, and Vikas buys petrol and shoes. The trader in the grain market buys by the wagon. Who in India decides what goes into the bag?
 
 > 1 C: "Whose bag is it? Who decides what goes into it?"
 
-N084 · Guddi says that she will wipe the slate tomorrow, if the rain is good. Let us hope with her.
+N085 · Guddi says that she will wipe the slate tomorrow, if the rain is good. Let us hope with her.
 
 > 1 C: "If the rain is good"

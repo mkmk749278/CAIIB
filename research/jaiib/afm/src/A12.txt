@@ -31,19 +31,19 @@ A van bought on credit goes into none of these books because she does not trade 
 Three papers often get mixed up. When a customer pays, you give a receipt. || RECEIPT: customer has paid
 When she sends bad limes back to the seller, she sends a debit note with them. He now has to give her something. || DEBIT NOTE: to the SUPPLIER, for goods you send BACK
 And when a customer brings jars back, she gives him a credit note. || CREDIT NOTE: to the CUSTOMER, for goods he brings BACK
-And a bank has many ledgers for its customers, so there is one above them all, the general ledger. It has a control account for each of them, and also the profit and loss, and all assets and debts. || GENERAL LEDGER: CONTROL accounts of all personal ledgers + profit and loss + assets and liabilities
+Back to the ledgers for a moment. A bank has many ledgers for its customers, so it keeps one master book above them all, the general ledger. It holds a control account for each customer ledger, and also the profit and loss, and all assets and debts. || GENERAL LEDGER: CONTROL accounts of all personal ledgers + profit and loss + assets and liabilities
 Limes bought for cash. Do they go into the purchases book? || Limes for cash: purchases book? || 6
 No, into the cash book. || NO: CASH BOOK
 A customer returns two jars. Which note does Sankari give him? || Customer returns goods: which note? || 7
 A credit note. || CREDIT NOTE
 ## The first cupboard: persons
 Now to the cupboards. Isakki opens the first one. On the door it says, persons. || PERSONAL ACCOUNTS
-Here are real people, Ram, Fathima, Joseph. They are natural persons. || NATURAL persons: Ram, Fathima
-Here are companies, clubs, banks. They are persons for the law, artificial persons. So the account that you have with a bank is a personal account, and so is a loan from it. || ARTIFICIAL persons: company, BANK, bank LOAN
+Inside are real people like Ram, Fathima and Joseph. We call them natural persons. || NATURAL persons: Ram, Fathima
+Next to them are companies, clubs and banks. For the law they are persons too, artificial persons. So the account that you have with a bank is a personal account, and so is a loan from it. || ARTIFICIAL persons: company, BANK, bank LOAN
 And Sankari's capital is here too, because behind it stands Sankari. || CAPITAL, DRAWINGS: the owner = PERSONAL
 Now the drawer that causes the most mistakes. It says, outstanding rent. Rent is a cost, so why is it here? || OUTSTANDING RENT?
 Because it stands for a man, the landlord who still waits for his money. So it is a representative personal account. || REPRESENTATIVE personal account: a PERSON stands behind it
-Salary still to be paid, insurance paid in advance, rent that somebody still owes you, commission that came too early. All of them. || OUTSTANDING · PREPAID · RECEIVABLE · RECEIVED IN ADVANCE = PERSONAL
+Salary still to be paid, insurance paid in advance, rent that somebody still owes you, and commission received in advance. All of these belong here. || OUTSTANDING · PREPAID · RECEIVABLE · RECEIVED IN ADVANCE = PERSONAL
 Listen for these small words. Outstanding, prepaid, accrued, in advance. If you hear one, it is personal. || Small words: outstanding, prepaid, accrued, in advance → PERSONAL
 People who owe us money are debtors. People to whom we owe money are creditors. Both are here, along with bills receivable and bills payable. || DEBTOR: owes US · CREDITOR: WE owe · BILLS RECEIVABLE: personal
 Prepaid insurance. Which kind of account? || Prepaid insurance: which kind? || 7
@@ -66,8 +66,9 @@ The third cupboard is almost empty, and there is a reason for it. Here are costs
 Salary, rent, and carriage, which means transport cost. Interest, depreciation, bad debts and commission too. || SALARY · RENT · CARRIAGE · INTEREST · DEPRECIATION · BAD DEBTS · COMMISSION
 At the end of the year they are emptied into the trading account and the profit and loss account, and next year they begin at zero. || Year end: CLOSED into TRADING and PROFIT AND LOSS → start again at zero
 These two accounts are nominal themselves. || TRADING, PROFIT AND LOSS ACCOUNT = NOMINAL
+But money that comes from the owners is never income. Sometimes a company sells a new share of ten rupees for fifteen. The extra five is called a premium. It is a capital receipt, and goes into the reserves. || SHARE PREMIUM = CAPITAL RECEIPT → RESERVES, not income
 The other two cupboards stay full. Personal and real accounts are carried forward into the balance sheet and into the next year. || PERSONAL and REAL → BALANCE SHEET, carried forward
-There is also another way to sort, the modern one. It has five boxes. Assets, liabilities, capital, income, expenses. || MODERN: 5 kinds: ASSETS · LIABILITIES · CAPITAL · REVENUE · EXPENSES
+Besides these three cupboards there is a modern way to sort accounts, into five boxes. They are assets, liabilities, capital, income and expenses. || MODERN: 5 kinds: ASSETS · LIABILITIES · CAPITAL · REVENUE · EXPENSES
 Salary, salary outstanding. Which kind is each one? || Salary · salary outstanding: which kinds? || 9
 Salary is nominal. Salary outstanding is personal. || NOMINAL · PERSONAL
 Personal, real, nominal, notional. Which one does not exist? || Personal · real · nominal · notional: which does NOT exist? || 7
@@ -76,7 +77,7 @@ Which two kinds go into the balance sheet? || Into the balance sheet: which two?
 Personal and real. || PERSONAL · REAL
 ## Tirunelveli, Ramanadhi Commercial Bank
 Now let us test this with a full pile. In Tirunelveli, a halwa maker has brought his papers in a sweet box to Ramanadhi Commercial Bank. Nagoor holds up a slip, and Deepa names the cupboard. || Ramanadhi Commercial Bank, Tirunelveli
-Rent paid, a machine bought, money given to a supplier. Which three kinds? || Rent paid · machine · supplier paid: which kinds? || 12
+Rent, a machine, and a supplier. Which three kinds of account? || Rent paid · machine · supplier paid: which kinds? || 12
 Nominal, real, personal. || NOMINAL · REAL · PERSONAL
 The bank has rented his front room for an A-T-M, and has not paid yet. Rent receivable, fifty thousand. Which kind? || Rent receivable Rs 50,000: which kind? || 8
 Personal. The bank owes it to him. || PERSONAL

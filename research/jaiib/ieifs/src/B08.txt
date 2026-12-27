@@ -31,6 +31,7 @@ The old theory leans on one thing, that everybody who wants work has work. Full 
 They had a sentence for it. Whatever is produced, finds its buyer, because those who made it earn money with it. || SAY'S LAW: supply creates its own demand
 Then came the nineteen thirties. In America every fourth worker was without work, for years. The factories were there, and the workers too, and nothing went by itself. || The 1930s: mass unemployment that did not cure itself
 John Maynard Keynes looked at it, and wrote his General Theory. His first point was exactly this. Full employment is not the normal case. || KEYNES, 1936: full employment is NOT normal
+The full title is The General Theory of Employment, Interest and Money, and the year is nineteen thirty-six. || THE GENERAL THEORY OF EMPLOYMENT, INTEREST AND MONEY, 1936
 His second point is cleverer. How much Kashibai saves does not depend on the rate alone. It depends mostly on her income. And that changes when Mr Bakshi builds or does not build. || Saving depends on INCOME, and income depends on investment
 So you cannot say where the line of saving lies until you know the income. The theory gives no clear answer. It is indeterminate, he said. || Classical theory is INDETERMINATE
 And third, it forgets that people like to have cash. || It ignores the wish to hold CASH
@@ -58,6 +59,7 @@ So if rates go up, the price of old bonds goes down. And the other way round. ||
 If the rate is very low already, it can only go up. Then bonds would lose, so everybody waits with cash. || Very low rate → people expect bond prices to fall → hold cash
 And now a strange thing can happen. The central bank gives out more and more money, and all of it goes into the tins. The rate does not move any more. This is the liquidity trap. || LIQUIDITY TRAP: at a very low rate all new money is just held
 In the trap the central bank is helpless. The government must spend by itself. || In the trap: MONETARY policy fails, FISCAL policy works
+On paper the line of the demand for money becomes flat there, horizontal. And what the government does, taxes and spending, is fiscal policy. || LIQUIDITY TRAP: demand curve HORIZONTAL · way out: FISCAL POLICY
 Interest rates fall. What happens to the price of your old bond? || Rates fall: price of an old bond? || 6
 It rises. || RISES
 ## How the rate is found

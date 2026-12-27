@@ -1,0 +1,115 @@
+# C05 · "And on a Monday in seven years?" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: C2.5 (debt-equity, debt ratio, TOL / TNW, interest coverage, DSCR, fixed assets ratio).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module C · May / June 2027 · rules as on 31 December 2026". General knowledge and usual bank practice; every sum solved in two ways, on a basic calculator.
+- Story: Porunai Bank, Tenkasi: Sankari, Zakira, Thenmozhi, aunt Valliammai. Case: Kortalaiyar Bank, Uthukottai: Glory, Imran.
+- Greeting / goodbye: fresh for C05.
+===
+## Opening
+Seven years is a long time for a loan. In seven years the machine is old, the children are grown, and we at the bank want our last instalment. || JAIIB Accounting & Financial Management for Bankers · Module C · May / June 2027 · Rules as on 31 December 2026
+So today we do not ask whether Sankari can pay on Monday. We ask two other things. Has she loaded too much debt on herself? And does she earn enough each year to carry it? || SOLVENCY: 1 HOW MUCH debt? · 2 can she CARRY it each year?
+Every one of these ratios is asked, and debt-equity more than any other ratio in the whole paper. || DEBT-EQUITY: the most asked ratio
+## Whose money is in it?
+Let us write down where the money in her business comes from, after our loan. Her own, five lakh. Long-term loan, four lakh. Short debts, three lakh. Together twelve. || EQUITY 5 · LONG-TERM DEBT 4 · CURRENT LIABILITIES 3 = 12 lakh
+Debt-equity ratio. Long-term debt, divided by what the owners have put in. || DEBT-EQUITY = LONG-TERM DEBT ÷ SHAREHOLDERS' EQUITY
+Four divided by five. How much? || 4 ÷ 5 = ? || 7
+Zero point eight. || 0.8 : 1
+So for each rupee of her own she has eighty paise from us. The lower the number, the safer we sleep. || LOW = safer · HIGH = more FINANCIAL LEVERAGE, more risk
+If the question says total debt, then you take the short debts too. Read it twice. || "TOTAL debt" → 7 ÷ 5 · otherwise LONG-TERM debt
+What stands on the top of this fraction? || DEBT-EQUITY: the NUMERATOR? || 6
+Long-term debt. || LONG-TERM DEBT
+And what does a high ratio tell you? || a HIGH debt-equity ratio means? || 7
+Much borrowed money, and more risk. || HIGH LEVERAGE, higher financial RISK
+The paper often hides the long-term debt. Total assets ten lakh, current liabilities five lakh, equity two lakh. What is left is the long-term debt. || TOTAL 10,00,000 − current liabilities 5,00,000 − equity 2,00,000 = ?
+What is the debt-equity ratio? || DEBT-EQUITY? || 13
+One point five. Three lakh divided by two lakh. || 3,00,000 ÷ 2,00,000 = 1.5 : 1
+## Its two neighbours
+The debt ratio takes another bottom. Total debt, divided by all assets. For Sankari seven out of twelve, that is fifty-eight per cent. || DEBT RATIO = TOTAL DEBT ÷ TOTAL ASSETS = 7 ÷ 12 = 58%
+Debts five lakh, assets ten lakh. What is the debt ratio? || 5,00,000 ÷ 10,00,000 = ? || 7
+Zero point five, or fifty per cent. || 0.5 = 50%
+And see what happens here. Half is borrowed, half is her own. So debt to equity is one to one, but the debt ratio is one half. The same house, two numbers. || DEBT-EQUITY 1 : 1 = DEBT RATIO 50%
+The bank likes a third one, and it has an ugly name. T-O-L by T-N-W. All that you owe to others, divided by the tangible net worth. || TOL / TNW = TOTAL OUTSIDE LIABILITIES ÷ TANGIBLE NET WORTH
+Net worth you know, the share capital plus the reserves, minus the old losses. || NET WORTH = CAPITAL + RESERVES − accumulated LOSSES, fictitious assets
+Tangible means, what you can touch. So goodwill and patents go out too. || TANGIBLE: also − GOODWILL, PATENTS, TRADEMARKS
+Capital five hundred, reserves two hundred and fifty, old losses fifty. The net worth? || 500 + 250 − 50 = ? || 8
+Seven hundred. || 700
+All outside debts seven lakh, tangible net worth three lakh fifty thousand. The ratio? || 7,00,000 ÷ 3,50,000 = ? || 8
+Two. || 2 : 1
+## Is the aunt a debt?
+Aunt Valliammai has shares in cousin Arul's company, preference shares. She gets six per cent, and one day she wants her money back. Is she an owner, or a lender? || PREFERENCE SHARES: equity or debt?
+The bank asks when she gets it back. Within twelve years, then she counts as debt. Later, or never, she counts as equity. || redeemable within 12 YEARS → DEBT · later or never → EQUITY
+Preference shares, redeemable in ten years. Debt or equity? || PREFERENCE SHARES, 10 years: debt or equity? || 6
+Debt. || DEBT
+How can Sankari make her debt-equity ratio better, that means lower? Bring in more of her own money. Leave the profit inside. Pay back a loan. || to LOWER it: new EQUITY · RETAIN profit · REPAY debt
+Or turn the loan into shares, if the lender agrees. || or CONVERT debt into equity
+She borrows two lakh more and buys a van. What happens to the debt ratio? || BORROWS and buys an asset: DEBT RATIO up or down? || 8
+Up. || ↑
+And if she puts in two lakh of her own? || brings in own EQUITY: DEBT RATIO up or down? || 6
+Down. || ↓
+## Long things, long money
+One more picture from the same page. Sankari's shed and machine, six lakh. Her long money is five plus four, nine lakh. || FIXED ASSETS 6 · LONG-TERM FUNDS 5 + 4 = 9 lakh
+Fixed assets divided by long-term funds. || FIXED ASSETS RATIO = NET FIXED ASSETS ÷ LONG-TERM FUNDS
+Six divided by nine? || 6 ÷ 9 = ? || 8
+Zero point six seven. || 0.67
+That is just what the book calls satisfactory. The long money pays for the machine, and a third of it is left for the daily business. || 0.67 = SATISFACTORY · below 1: long-term money also feeds the working capital
+But what if somebody's fixed assets are one hundred and twenty per cent of his long-term funds? || FIXED ASSETS = 120% of long-term funds
+Then he has bought walls with money that he must give back in ninety days. || short-term money sits in FIXED ASSETS
+What is his net working capital then, positive or negative? || his NET WORKING CAPITAL: + or −? || 8
+Negative. || NEGATIVE
+## Can she carry it?
+Now the second question. How much there is, that we know. But how heavy is it in a year? || each YEAR: interest and instalment
+First only the interest. Sankari earns two lakh forty thousand before interest and tax. The interest is sixty thousand. || EBIT 2,40,000 · INTEREST 60,000
+How many times can she pay it? || 2,40,000 ÷ 60,000 = ? || 8
+Four times. || INTEREST COVERAGE RATIO = 4 times
+Interest coverage. Take the profit before interest and tax, never the one after tax. For interest is paid before the tax comes. || INTEREST COVERAGE = EBIT ÷ INTEREST · not PAT
+But we also want the loan itself back. Seventy thousand a year. For this there is the ratio that a term lender loves best. || + PRINCIPAL 70,000 a year
+Debt service coverage, DSCR. On top, all the cash that is there for us. What is left after tax, one lakh fifty thousand. || DSCR: top: PROFIT AFTER TAX 1,50,000
+Plus the depreciation, fifty thousand, for that never left the house. Plus the interest, sixty thousand, for that is just what we are asking about. || + DEPRECIATION 50,000 + INTEREST 60,000 = 2,60,000
+Below, what she has to pay. Interest and principal. Sixty and seventy thousand. || bottom: INTEREST 60,000 + PRINCIPAL 70,000 = 1,30,000
+Now divide. How much? || DSCR = 2,60,000 ÷ 1,30,000 = ? || 9
+Two. She has two rupees for each one that is due. || DSCR = 2.0
+Under one, the money does not reach. Just over one is thin. Banks usually like to see one and a quarter to one and a half, or more. || below 1: NOT enough · banks usually want 1.25 to 1.5 and more
+What do you add to the profit after tax on the top? || DSCR numerator = PAT + ? + ? || 10
+Depreciation and interest. || + DEPRECIATION + INTEREST
+And what must never be missing below? || DSCR denominator = INTEREST + ? || 7
+The instalment of the principal. || + PRINCIPAL
+A road company. Profit after tax four point five crore, depreciation one point five, interest one point two, principal one point eight. || PAT 4.5 · depreciation 1.5 · interest 1.2 · principal 1.8 crore
+The debt service coverage? || DSCR? || 15
+Two point four. Seven point two divided by three. || 7.2 ÷ 3.0 = 2.4
+Sometimes they give you the profit before interest and tax. Then take the tax off and add the depreciation. || given EBIT: EBIT − TAX + DEPRECIATION
+Twelve lakh, minus three lakh tax, plus two lakh depreciation. The instalments of a year are seven lakh. || 12 − 3 + 2 = 11 lakh · yearly EMIs 7 lakh
+The ratio? || 11 ÷ 7 = ? || 10
+One point five seven. || 1.57
+And if the question gives nothing but five lakh and four lakh, then divide just those. One point two five. || only EBIT 5,00,000 and repayment 4,00,000 → 1.25: satisfactory
+## Uthukottai, Kortalaiyar Bank
+Now let us test you near the border of Andhra, where the mango trucks change their drivers. At Kortalaiyar Bank in Uthukottai, Glory decides, and Imran prepares the figures. || Kortalaiyar Bank, Uthukottai
+A juice factory. Profit after tax eight lakh, depreciation four, interest three, principal seven. || PAT 8 · depreciation 4 · interest 3 · principal 7 lakh
+The debt service coverage? || DSCR? || 14
+One point five. Fifteen divided by ten. || 15 ÷ 10 = 1.5
+Imran calculates eleven divided by ten. What did he forget? || Imran: 11 ÷ 10: what is missing? || 9
+The depreciation. || + DEPRECIATION 4
+The factory has fixed assets of forty lakh and long-term funds of sixty lakh. Is that healthy? || FIXED ASSETS 40 · LONG-TERM FUNDS 60 lakh: healthy? || 9
+Yes. Zero point six seven. || 0.67 ✓
+It has a loan of thirty lakh and equity of thirty lakh. It also has preference shares of ten lakh, due in eight years. || LOAN 30 · EQUITY 30 · PREFERENCE 10 lakh (8 years)
+What is the debt? || DEBT = ? || 8
+Forty lakh. || Rs 40 LAKH
+## Five questions, the way the paper asks them
+Sankari has bitten her thumbnail off, so let us hurry. First. The formula of debt-equity? || 1. DEBT-EQUITY = ? || 7
+Long-term debt divided by equity. || LONG-TERM DEBT ÷ EQUITY
+Second. What does debt-equity measure, short-term or long-term solvency? || 2. DEBT-EQUITY: SHORT-TERM or LONG-TERM solvency? || 6
+Long-term. || LONG-TERM
+Third. Fixed assets four lakh, long-term funds six lakh. The ratio? || 3. FIXED ASSETS 4,00,000 ÷ LONG-TERM FUNDS 6,00,000 = ? || 9
+Zero point six seven. || 0.67
+Fourth. Profit before interest and tax nine lakh, interest three lakh. The interest coverage? || 4. EBIT 9 · INTEREST 3 lakh: COVERAGE? || 7
+Three times. || 3 times
+Fifth. Which ratio does a bank look at first for a machine loan of seven years? || 5. MACHINE loan, 7 years: which ratio? || 6
+Debt service coverage. || DSCR
+## From memory
+Close the folder, only the formulas now. || M: DEBT-EQUITY = long-term debt ÷ equity → DEBT RATIO = total debt ÷ total assets → TOL / TNW: goodwill out → preference within 12 years = DEBT → FIXED ASSETS ÷ LONG-TERM FUNDS: 0.67 good, over 1 = negative working capital → INTEREST COVERAGE = EBIT ÷ interest → DSCR = (PAT + depreciation + interest) ÷ (interest + principal)
+Build the debt service coverage ratio from memory. What is on top, and what is below? || DSCR: top? bottom? || 14
+Profit after tax, depreciation and interest, divided by interest and principal. || (PAT + DEPRECIATION + INTEREST) ÷ (INTEREST + PRINCIPAL)
+And two ways to lower debt-equity? || LOWER debt-equity: two ways? || 9
+More own money, and paying back loans. || new EQUITY · REPAY debt
+Two rupees for one, says Zakira, that is good. But Sankari, these sixty days that Chennai lets you wait, they worry me. || the money comes, but WHEN?
+And how long does a jar stand in your shed, before anybody buys it? Sankari looks up. Some of them know my mother. || next: how FAST? TURNOVER RATIOS

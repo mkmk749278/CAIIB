@@ -1,0 +1,111 @@
+# C02 · "Four decisions and one fear" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: C1.2 to C1.6 (what financial management decides; its aims; time value; the theories; risk and return).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module C · May / June 2027 · rules as on 31 December 2026". General finance knowledge; no rule is quoted.
+- Story: Porunai Bank, Tenkasi and Kuttalam: Sankari, Zakira, Thenmozhi, cousin Arul, Marimuthu. Case: Valliyar Bank, Colachel: Mercy, Ansar.
+- Greeting / goodbye: fresh for C02.
+===
+## Opening
+Sit down, Sankari, and put the letter from Chennai on the table. Ten times as many jars. Before you say yes, you have to decide four things. || JAIIB Accounting & Financial Management for Bankers · Module C · May / June 2027 · Rules as on 31 December 2026
+Buy a machine or not? Whose money? What do you do with the profit? And is there enough cash in the drawer until Chennai pays? || INVEST · FINANCE · DIVIDEND · LIQUIDITY
+Every firm in the world has these four, the pickle workshop and the cement company. In the large one a chief financial officer sits on them, with a treasurer for the money and a controller for the accounts. || large firm: CHIEF FINANCIAL OFFICER (CFO) → TREASURER (money) · CONTROLLER (accounts)
+## The four decisions
+First the machine. It costs five lakh and works for eight years. Which assets do we buy? This is the investment decision. || 1. INVESTMENT decision: which assets, which projects?
+For long-term things it has a name of its own, capital budgeting. || long-term assets = CAPITAL BUDGETING
+Then, where do the five lakh come from? Her own savings, or our loan? The mixture is called capital structure, and choosing it is the financing decision. || 2. FINANCING decision: DEBT or EQUITY = CAPITAL STRUCTURE
+Third, the profit. Does she take it home, or does she leave it in the business? In a company this is the dividend decision. || 3. DIVIDEND decision: pay out or RETAIN
+And fourth, the drawer. Garlic must be paid today, Chennai pays in sixty days. The liquidity decision, working capital. || 4. LIQUIDITY decision: WORKING CAPITAL
+With too little cash you can fail in the middle of a good year. With too much of it, your money sleeps. || too LITTLE: cannot pay · too MUCH: idle money, low return
+Arul's company thinks about a new kiln. Which decision is that? || a new KILN: which decision? || 6
+The investment decision. || INVESTMENT (capital budgeting)
+And whether half of it should be borrowed? || how much of it to BORROW? || 6
+The financing decision. || FINANCING
+## Money from inside, money from outside
+For the second decision you need a map of the sources. Some money is in the house already, some must come through the door. || sources of finance: INTERNAL · EXTERNAL
+Inside is the profit that nobody took out. Retained earnings. And what is written off as depreciation, for no cash leaves the house for it. || INTERNAL: RETAINED EARNINGS · DEPRECIATION
+Outside is everything else. Shares, debentures, loans, public deposits, an overdraft, the credit of the garlic dealer, factoring. || EXTERNAL: shares · DEBENTURES · term loans · public deposits · overdraft · TRADE CREDIT · FACTORING
+Debentures, trade credit, factoring, retained earnings. Which one comes from inside? || Debentures · trade credit · factoring · RETAINED EARNINGS: which is INTERNAL? || 7
+Retained earnings. || RETAINED EARNINGS
+Now a simple rule for the match. Long things need long money, short things need short money. || LONG-TERM asset ← LONG-TERM money
+A firm needs one hundred crore for land, a building and heavy machines. Trade credit, public deposits, or long-term debentures? || Rs 100 crore for LAND, BUILDING, MACHINES: trade credit, public deposits or long-term DEBENTURES? || 8
+Long-term debentures. Or shares. || LONG-TERM DEBENTURES or EQUITY
+## What is it all for?
+Marimuthu knows what it is for. Profit, he says, as much as possible, this year. || aim 1: PROFIT MAXIMISATION
+And I can give you a higher profit this year, says Arul. Do not repair the boiler. || more profit this year: do not repair the boiler
+Marimuthu is silent. That is the weakness of profit. It looks at a short time, it does not see the risk, and it does not ask when the money comes. || weakness: SHORT term · ignores RISK · ignores TIMING
+So the better aim is wealth. What is the whole business worth, with all the money that it will still bring in? For a company you can read it in the price of the share. || aim 2: WEALTH MAXIMISATION = present value of future cash flows = SHARE PRICE
+It looks far, it counts the risk, and it counts the time. || LONG term · RISK · TIME VALUE
+If the paper asks for the aims of financial management, you name both. If it asks for the better one, which? || the BETTER aim? || 7
+Wealth maximisation. || WEALTH MAXIMISATION
+And what belongs to a finance manager's work? Good use of the money, sound investments, the right capital structure, and the returns to the authorities on time. || FINANCE MANAGER: use of funds · sound investment · capital structure · regulatory returns on time
+Is it also his work that everybody comes to the factory each morning? || high ATTENDANCE of workers: a function of finance? || 6
+No. || NO: HR
+## Three rules of the trade
+Before you calculate anything, three rules. The first one your grandmother knew. A rupee today is worth more than a rupee next year. || rule 1: TIME VALUE OF MONEY
+For today's rupee can work for a year. If you want to compare money from different years, you must first bring it to the same day. || today → future: COMPOUNDING · future → today: DISCOUNTING
+The second. Count only what changes because of your decision. || rule 2: INCREMENTAL cash flows
+Sankari has already paid eight thousand for a study of the market. Must she count it, when she decides about the machine? || Rs 8,000 already spent on a STUDY: count it? || 8
+No. It is gone, whatever she does. A sunk cost. || NO: SUNK COST
+But if she could rent out the shed where the machine will stand, she loses that rent. This she must count. Opportunity cost. || lost RENT of the shed: COUNT: OPPORTUNITY COST
+The third. Profit is an opinion, cash is a fact. You cannot pay the garlic with depreciation. || rule 3: CASH FLOW, not accounting profit
+But depreciation makes the tax smaller, and so it saves cash after all. || DEPRECIATION: no cash out, but it SAVES TAX
+Which one is worth more, a thousand rupees today or a thousand in one year? || Rs 1,000 TODAY or in 1 YEAR: worth more? || 6
+Today's. || TODAY
+## The price of fear
+Now to the fear. The bank pays Sankari seven per cent on a deposit, and she sleeps well. If the pickles brought only seven too, would she get up at four? || deposit 7% · pickles 7%?
+Of course not. For more uncertainty she wants more return. The trade-off between risk and return. || RISK-RETURN TRADE-OFF: higher risk → higher EXPECTED return
+But listen to the word expected. It is not promised. If it were promised, there would be no risk. || EXPECTED, never GUARANTEED
+So what she demands has two parts. What she gets without any risk, and something on top for each fear. || REQUIRED RETURN = RISK-FREE RATE + RISK PREMIUM
+The fear about the business itself, about too many loans, about selling in a hurry, about people who do not pay. || premium for: BUSINESS · FINANCIAL · LIQUIDITY · DEFAULT risk
+Does a higher risk promise a higher return? || higher risk = GUARANTEED higher return? || 6
+No. It is only expected. || NO: EXPECTED
+And here is a question about banks. Bad loans, wild markets, stolen passwords, strict rules. Which one does not make a bank riskier? || Bad loans · volatile markets · cyber attacks · STRICT REGULATION: which does NOT raise risk? || 8
+Strict rules. They hold the risk down. || STRICT REGULATION
+## Two kinds of risk
+If the lid of one jar is loose, only that jar goes bad. But if the monsoon fails, everybody's mangoes are gone. || one JAR ↔ the MONSOON
+So there are two kinds. What hits one firm alone, a strike, a fire, is unsystematic risk. || UNSYSTEMATIC risk: one FIRM: strike, fire, bad management
+What hits everybody, inflation, interest rates, a recession, is systematic risk. || SYSTEMATIC risk: the whole MARKET: inflation, interest rates, recession
+Against the first one there is a simple medicine. Do not put everything into one jar. Diversification. || DIVERSIFICATION removes UNSYSTEMATIC risk
+Does it help against the second one too? || diversification against SYSTEMATIC risk? || 6
+No. || NO
+Four clever people have built theories out of this, and the paper asks who said what. Markowitz said, mix things that do not all fall at the same time, and your risk sinks. Portfolio theory. || MARKOWITZ: MODERN PORTFOLIO THEORY: mix assets with LOW CORRELATION
+Then came a formula. The market moves by one, and how much does my share move? This number is called beta. || BETA: how strongly a share moves with the market (systematic risk)
+The return that I may expect is the safe rate, plus beta times what the market pays above the safe rate. The capital asset pricing model. || CAPM: RISK-FREE + BETA × (MARKET − RISK-FREE)
+Let us do it once. The safe rate is seven, the market brings twelve, beta is one point two. What may you expect? || risk-free 7% · market 12% · beta 1.2: expected return? || 12
+Thirteen per cent. Twelve minus seven is five, times one point two is six, plus seven. || 7 + 1.2 × (12 − 7) = 13%
+And which risk does this model pay you for? Only the systematic one. For the other one you could have protected yourself. || CAPM pays only for SYSTEMATIC risk
+The third theory says, prices already know the news. The efficient market. If they know only the old prices, it is weak. If they know everything that is public, semi-strong. And with the secrets too, strong. || EFFICIENT MARKET HYPOTHESIS: WEAK: past prices · SEMI-STRONG: all PUBLIC information · STRONG: public and PRIVATE
+And two gentlemen called Modigliani and Miller said, a cake does not grow if you cut it differently. In a perfect world without tax it does not matter for the value of a firm how much of it is borrowed. || MODIGLIANI-MILLER: no tax, perfect market → firm value does NOT depend on DEBT / EQUITY
+Which form of the market knows all public news, but no secrets? || prices know all PUBLIC news: which form? || 6
+The semi-strong form. || SEMI-STRONG
+## Colachel, Valliyar Bank
+Now let us test you at a harbour, where the boats come in at five. At Valliyar Bank in Colachel, Mercy talks with fishermen, and Ansar writes. || Valliyar Bank, Colachel
+A boat owner wants to buy an ice machine for ten years with a loan for six months. || ICE MACHINE for 10 years · loan for 6 MONTHS
+Is that sensible? || Sensible? || 7
+No. A long-lived thing needs long money. || NO: long asset ← long money
+He owns five boats in five harbours, so a storm in Colachel does not ruin him. What is this called? || 5 boats in 5 harbours: called? || 6
+Diversification. || DIVERSIFICATION
+But diesel becomes more expensive for all boats in India. Which kind of risk is it? || DIESEL price up for everybody: which risk? || 6
+Systematic risk. || SYSTEMATIC
+Risk-free rate six, market eleven, beta zero point eight. Ansar calculates ten. Right? || risk-free 6% · market 11% · beta 0.8: 10%? || 11
+Right. Five times zero point eight is four, plus six. || 6 + 0.8 × 5 = 10%
+## Five questions, the way the paper asks them
+Sankari has folded the letter very small. First. Which four decisions does financial management take? || 1. The FOUR decisions? || 9
+Investment, financing, dividend and liquidity. || INVESTMENT · FINANCING · DIVIDEND · LIQUIDITY
+Second. Which source of money is internal? || 2. One INTERNAL source? || 6
+Retained earnings. || RETAINED EARNINGS
+Third. Which risk can you remove by diversification? || 3. DIVERSIFICATION removes which risk? || 6
+The unsystematic one. || UNSYSTEMATIC
+Fourth. What does the trade-off between risk and return say? || 4. RISK-RETURN TRADE-OFF = ? || 7
+A higher risk goes with a higher expected return. || higher RISK ↔ higher EXPECTED return
+Fifth. What is the money called that is already spent, and that you must not count? || 5. Already SPENT, never counted: called? || 6
+Sunk cost. || SUNK COST
+## From memory
+Leave the letter where it is, and collect it all. || M: INVEST · FINANCE · DIVIDEND · LIQUIDITY → INTERNAL: retained earnings, depreciation · EXTERNAL: the rest → aims: PROFIT < WEALTH → time value · incremental (sunk ✗, opportunity ✓) · cash, not profit → RISK-RETURN: risk-free + premium → UNSYSTEMATIC: diversify · SYSTEMATIC: beta → MARKOWITZ · CAPM · EFFICIENT MARKET · MM
+Two reasons are enough. Why is wealth a better aim than profit? || WEALTH better than PROFIT: two reasons? || 11
+It counts the risk, and it counts the time. || RISK · TIME (and the LONG term)
+And how do you calculate the return with beta? || CAPM = ? || 11
+The safe rate, plus beta times the market minus the safe rate. || RISK-FREE + BETA × (MARKET − RISK-FREE)
+Sankari unfolds the letter again. I will do it, she says, if you give me the loan. And everybody looks at Zakira. || the LOAN: yes or no?
+Then I must first read your papers, says Zakira. But I do not read them like a book. I divide. || next: READING BY DIVIDING: RATIOS

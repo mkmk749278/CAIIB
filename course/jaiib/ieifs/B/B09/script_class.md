@@ -18,7 +18,7 @@ N002 · One line comes from Delhi and goes down to Chennai. The other one comes 
 
 > 1 C: "Two lines, ONE junction"
 
-N003 · Your friend said, the saving depends on the income, and so does the cash in the tin. Nobody tells me the income. He is right. With one line alone you find nothing. You need two, and they must cross.
+N003 · Remember the puzzle from our last class? Both saving and the cash people hold depend on income, so one curve alone cannot tell you the interest rate. You need two curves, and they must cross.
 
 > 1 C: "One line alone does not give the answer"
 
@@ -28,7 +28,7 @@ N004 · That is the whole of IS and LM. It looks difficult, and it has only four
 
 ## The paper on the railing
 
-N005 · Mythili puts a sheet on the railing. Before we draw, we say what stands where. Up the side, the rate of interest. Along the bottom, the income of the country.
+N005 · Mythili spreads a sheet on the railing. Before we draw, let us label the two axes: up the vertical side is the rate of interest, and along the bottom is the income of the country.
 
 > 1 C: "Vertical: RATE OF INTEREST · horizontal: INCOME (output)"
 
@@ -88,7 +88,7 @@ N018 · Now the tin with the cash. If the town earns more, everybody needs more 
 
 > 1 C: "Higher INCOME → more cash wanted"
 
-N019 · But the central bank has not given out more money. Many want it, and it is not more than before. So the price of money goes up, and that is the rate.
+N019 · But the central bank has not added any new money. More people want cash while the supply stays fixed, so the price of money, the interest rate, goes up.
 
 > 1 C: "Money supply the same → the RATE rises"
 
@@ -176,7 +176,7 @@ N039 · Look where the new crossing lies. Farther to the right, and higher up. T
 
 > 1 C: "IS right → INCOME UP, RATE UP"
 
-N040 · And there is a small bitterness in it. Because the rate is higher now, Mr Bakshi leaves his machine for later. The government has pushed him out a little. It is called crowding out.
+N040 · And there is a catch here. Because the interest rate is higher now, Mr Bakshi postpones buying his machine. The government has pushed private investment out a little, and this is called crowding out.
 
 > 1 C: "CROWDING OUT: higher rate → less private investment"
 
@@ -192,7 +192,7 @@ N043 · Three hundred crore.
 
 > 1 C: "Rs 300 crore"
 
-N044 · Now the Reserve Bank. It gives more money into the market. That moves the money line to the right.
+N044 · Now look at the Reserve Bank. When it puts more money into the market, that shifts the LM money line to the right.
 
 > 1 C: "More MONEY SUPPLY → LM shifts RIGHT"
 
@@ -208,148 +208,156 @@ N047 · And when prices rise too fast, the Reserve Bank pulls the other way. It 
 
 > 1 C: "Against inflation: RBI SELLS government securities (OMO)"
 
-N048 · Or it requires the banks to keep more in cash. That is the CRR, and it comes in a class of its own.
+N048 · This is an open market operation, OMO.
+
+> 1 C: "OPEN MARKET OPERATION (OMO)"
+
+N049 · Or it requires the banks to keep more in cash. That is the CRR, and it comes in a class of its own.
 
 > 1 C: "... or raises the CRR"
 
-N049 · Then there is less money, and the money line goes to the left. The rate rises, and the country buys less.
+N050 · Then there is less money, and the money line goes to the left. The rate rises, and the country buys less.
 
 > 1 C: "Less money → LM shifts LEFT → rate UP, income DOWN"
 
-N050 · A statement says, less money supply moves the LM line to the right. True or false?
+N051 · A statement says, less money supply moves the LM line to the right. True or false?
 
 > 1 C: ""Less money supply shifts LM right"" · H: 7 s
 
-N051 · False. It goes to the left.
+N052 · False. It goes to the left.
 
 > 1 C: "FALSE: LEFT"
 
-N052 · Another one. Government spending moves only the LM line. True or false?
+N053 · Another one. Government spending moves only the LM line. True or false?
 
 > 1 C: ""Government spending shifts only LM"" · H: 7 s
 
-N053 · False. It moves the IS line.
+N054 · False. It moves the IS line.
 
 > 1 C: "FALSE: IS"
 
-N054 · The government raises the taxes. Which line, and which way?
+N055 · The government raises the taxes. Which line, and which way?
 
 > 1 C: "Higher taxes: which line, which way?" · H: 8 s
 
-N055 · The IS line, to the left.
+N056 · The IS line, to the left.
 
 > 1 C: "IS LEFT"
 
 ## Thanjavur, Cauvery National Bank
 
-N056 · Now let us test these shifts on a blackboard in Thanjavur, where Stephen reads out the news and Kaveri draws the curves.
+N057 · Now let us test these shifts on a blackboard in Thanjavur, where Stephen reads out the news and Kaveri draws the curves.
 
 > 1 C: "Cauvery National Bank, Thanjavur"
 
-N057 · He reads, the government will build roads for two lakh crore. Which line does she move?
+N058 · He reads, the government will build roads for two lakh crore. Which line does she move?
 
 > 1 C: "Big road programme: which line, which way?" · H: 7 s
 
-N058 · IS, to the right.
+N059 · IS, to the right.
 
 > 1 C: "IS RIGHT"
 
-N059 · What happens to the rate of interest?
+N060 · What happens to the rate of interest?
 
 > 1 C: "Rate of interest?" · H: 6 s
 
-N060 · It goes up.
+N061 · It goes up.
 
 > 1 C: "UP"
 
-N061 · He reads on. The Reserve Bank is selling bonds in the market. Which line now, and which way?
+N062 · He reads on. The Reserve Bank is selling bonds in the market. Which line now, and which way?
 
 > 1 C: "RBI sells bonds: which line, which way?" · H: 8 s
 
-N062 · LM, to the left.
+N063 · LM, to the left.
 
 > 1 C: "LM LEFT"
 
-N063 · A small factory owner in the back asks, both raise the rate, so what does it mean for me? What does Kaveri answer?
+N064 · A small factory owner in the back asks, both raise the rate, so what does it mean for me? What does Kaveri answer?
 
 > 1 C: "Both raise the rate: what does it mean for private investment?" · H: 9 s
 
-N064 · Loans get costlier, so fewer businesses will invest.
+N065 · Loans get costlier, so fewer businesses will invest.
 
 > 1 C: "LESS private investment"
 
 ## Five questions, the way the paper asks them
 
-N065 · A goods train goes through, with fifty-eight wagons. We need only five. First. What is on the vertical axis of the graph?
+N066 · A goods train goes through, with fifty-eight wagons. We need only five. First. What is on the vertical axis of the graph?
 
 > 1 C: "1. Vertical axis?" · H: 6 s
 
-N066 · The rate of interest.
+N067 · The rate of interest.
 
 > 1 C: "RATE OF INTEREST"
 
-N067 · Second. Along which line is saving equal to investment?
+N068 · Second. Along which line is saving equal to investment?
 
 > 1 C: "2. Saving = investment along which line?" · H: 6 s
 
-N068 · IS.
+N069 · IS.
 
 > 1 C: "IS"
 
-N069 · Third. Which way does the IS line slope?
+N070 · Third. Which way does the IS line slope?
 
 > 1 C: "3. IS slopes ...?" · H: 6 s
 
-N070 · Down.
+N071 · Down.
 
 > 1 C: "DOWNWARD"
 
-N071 · Fourth. The Reserve Bank gives more money. Income and rate, what does each of them do?
+N072 · Fourth. The Reserve Bank gives more money. Income and rate, what does each of them do?
 
 > 1 C: "4. More money supply: income? Rate?" · H: 8 s
 
-N072 · Income goes up, the rate goes down.
+N073 · Income goes up, the rate goes down.
 
 > 1 C: "INCOME UP · RATE DOWN"
 
-N073 · Fifth. Which comes first in the synthesis, the crossing or the two lines?
+N074 · Fifth. Which comes first in the synthesis, the crossing or the two lines?
 
 > 1 C: "5. First the crossing or first the lines?" · H: 6 s
 
-N074 · The two lines. Without them there is nothing that could cross.
+N075 · The two lines. Without them there is nothing that could cross.
 
 > 1 C: "IS, then LM, then the crossing"
 
 ## From memory
 
-N075 · Look down from the bridge once more. Which line goes down, which one goes up, and what is at rest on each?
+N076 · Look down from the bridge once more. Which line goes down, which one goes up, and what is at rest on each?
 
 > 1 M: ONE JUNCTION → IS: goods, investment = saving, slopes down, classical → LM: money, cash wanted = money supply, slopes up, Keynes → CROSSING: rate and income together (Hicks 1937, Hansen) → GOVERNMENT moves IS: income up, rate up, crowding out → RBI moves LM: income up, rate down · H: 12 s
 
-N076 · IS goes down, and there the goods are at rest. LM goes up, and there it is the money.
+N077 · IS goes down, and there the goods are at rest. LM goes up, and there it is the money.
 
 > 1 C: "IS: GOODS, DOWN · LM: MONEY, UP"
 
-N077 · Who moves which one?
+N078 · Who moves which one?
 
 > 1 C: "Who moves which?" · H: 7 s
 
-N078 · The government moves IS, and the Reserve Bank moves LM.
+N079 · The government moves IS, and the Reserve Bank moves LM.
 
 > 1 C: "GOVERNMENT: IS · RBI: LM"
 
-N079 · And what is crowding out?
+N080 · In the words of the exam, fiscal policy moves IS, and monetary policy moves LM.
+
+> 1 C: "FISCAL POLICY → IS · MONETARY POLICY → LM"
+
+N081 · And what is crowding out?
 
 > 1 C: "Crowding out?" · H: 8 s
 
-N080 · The government spends, the rate goes up, and private people invest less.
+N082 · The government spends, the interest rate goes up, and private businesses invest less.
 
 > 1 C: "Private investment pushed out"
 
-N081 · On paper the two lines cross so nicely, and all is at rest. But look over there at Mr Bakshi's yard. Two years ago his lamps were burning day and night. Now the tiles are piled up to the roof, and the watchman is asleep. Why does a country not simply stay at the junction?
+N083 · On paper the two lines cross so nicely, and all is at rest. But look over there at Mr Bakshi's yard. Two years ago his lamps were burning day and night. Now the tiles are piled up to the roof, and the watchman is asleep. Why does a country not simply stay at the junction?
 
 > 1 C: "Two years ago: work day and night. Now: full sheds, no buyers. Why does it go up and down?"
 
-N082 · Come down carefully, the third step is loose. It has been loose since Deshraj was young.
+N084 · Come down carefully, the third step is loose. It has been loose since Deshraj was young.
 
 > 1 C: "The loose step"

@@ -1,0 +1,107 @@
+# C07 · "Forty paise, ten paise" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: C2.5 (gross, operating and net profit ratios, return on capital, return on equity, DuPont).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module C · May / June 2027 · rules as on 31 December 2026". General knowledge; every sum solved in two ways, on a basic calculator.
+- Story: Porunai Bank, Tenkasi: Sankari, Zakira, Thenmozhi, Marimuthu, cousin Arul. Case: Perinjankutty Bank, Adimali: Lissy, Nazar.
+- Greeting / goodbye: fresh for C07.
+===
+## Opening
+Lay a rupee coin on the table, Marimuthu. This is what a customer gives you for pickles. And now we take away, piece by piece, what does not belong to you. || JAIIB Accounting & Financial Management for Bankers · Module C · May / June 2027 · Rules as on 31 December 2026
+First the garlic and the oil. Then the wages, the rent, the van. Then the interest, then the tax. What is still on the table at the end? || SALES → − COST → − EXPENSES → − INTEREST → − TAX → ?
+At each stop there is a ratio. And after that we ask the harder question, is this enough for all the money that is in the business? || 1 the MARGINS (per rupee of SALES) · 2 the RETURNS (per rupee of MONEY put in)
+## The first stop
+Sankari sells for fifteen lakh. The goods have cost nine lakh. What is the gross profit? || SALES 15,00,000 − COST 9,00,000 = ? || 7
+Six lakh. || GROSS PROFIT 6,00,000
+Divided by the sales, forty per cent. || GROSS PROFIT RATIO = GROSS PROFIT ÷ NET SALES × 100 = 40%
+So of the rupee forty paise are still there. This is also called the sales margin. || = SALES MARGIN = MARGIN ON SALES
+But a trader often says, I add so much to the cost. That is the markup, and it has another bottom. Six divided by nine, sixty-seven per cent. || MARKUP ON COST = 6 ÷ 9 = 67% · bottom: COST
+The same six lakh, forty per cent of sales, sixty-seven per cent of cost. Which one does the gross profit ratio use? || GROSS PROFIT RATIO: divided by SALES or COST? || 6
+Sales. || NET SALES
+Sales one lakh thirty thousand two hundred, cost seventy thousand eight hundred. The gross profit ratio? || SALES 1,30,200 · COST 70,800: GROSS PROFIT RATIO? || 15
+Forty-five point six two per cent. || 59,400 ÷ 1,30,200 × 100 = 45.62%
+## The second stop
+Now wages, rent, light and van. Three lakh sixty thousand. These are operating expenses. || OPERATING EXPENSES: 3,60,000
+Six lakh minus three lakh sixty thousand? || OPERATING PROFIT = 6,00,000 − 3,60,000 = ? || 8
+Two lakh forty thousand, the operating profit. It is the profit before interest and tax. || 2,40,000 = EBIT
+Two ratios live here, and they are like two halves of one coin. The operating ratio asks, how much of each rupee do the costs eat? || OPERATING RATIO = (COST + OPERATING EXPENSES) ÷ SALES
+Nine lakh plus three lakh sixty thousand, divided by fifteen lakh. Eighty-four per cent. || 12,60,000 ÷ 15,00,000 = 84%
+And the operating profit ratio asks, how much is left? How much is that? || OPERATING PROFIT RATIO = 100 − 84 = ? || 7
+Sixteen per cent. || 16%
+Together always one hundred. And now think, is a high operating ratio good? || HIGH operating ratio: good or bad? || 7
+No, bad. It is the costs. || BAD: LOWER is better
+Interest does not belong to the operating ratio, and a loss from an old machine that was sold does not either. || without INTEREST, without LOSS on sale of assets
+And sometimes they ask only for the operating expense ratio. That is without the cost of goods. Three lakh sixty thousand divided by fifteen lakh. || OPERATING EXPENSE RATIO = OPERATING EXPENSES ÷ SALES
+How many per cent? || 3,60,000 ÷ 15,00,000 = ? || 9
+Twenty-four. || 24%
+Sales one thousand, cost six hundred and fifty, operating expenses one hundred and fifty. The operating ratio? || SALES 1,000 · COST 650 · EXPENSES 150: OPERATING RATIO? || 9
+Eighty per cent. || 80%
+## The last stop
+Now our bank takes its interest, sixty thousand. And the tax office thirty thousand. What is left of two lakh forty thousand? || 2,40,000 − 60,000 − 30,000 = ? || 8
+One lakh fifty thousand. The net profit, profit after tax. || NET PROFIT (PAT) 1,50,000
+And per rupee of sales? || NET PROFIT RATIO = 1,50,000 ÷ 15,00,000 = ? || 8
+Ten per cent. Ten paise of the coin belong to Sankari. || 10%
+Marimuthu stares at the coin. Ten? Yes, ten. || of Rs 1: 10 paise
+A piece of land was sold once, and the net profit jumps to thirty per cent. Should we be glad? || a ONE-TIME sale of land: net profit jumps: a good sign? || 8
+No. Next year there is no land to sell. || NO: not from the business
+Now the long form that the paper likes. Gross profit seventy-five thousand. The office costs fifteen thousand and selling twenty-six thousand. The interest is ten thousand, and an accident cost nine thousand. || 75,000 − 15,000 − 26,000 − 10,000 − 9,000
+And rent of fifteen thousand comes in. What is the net profit? || + RENT received 15,000 = ? || 13
+Thirty thousand. || Rs 30,000
+And on sales of three lakh? || 30,000 ÷ 3,00,000 = ? || 6
+Ten per cent. || 10%
+## Is it enough for the money?
+Arul has listened all the time. Ten per cent of sales, he says, is nice. But I do not put my money into sales. I put it into a business. || SALES ↔ MONEY put in
+In Sankari's business there are five lakh of her own and four lakh of ours for the long term. Capital employed, nine lakh. || CAPITAL EMPLOYED = EQUITY 5 + LONG-TERM DEBT 4 = 9,00,000
+You can find it from the other side too. All assets twelve lakh, minus the short debts of three lakh. || = TOTAL ASSETS 12 − CURRENT LIABILITIES 3 = 9
+This money belongs to two people, her and us. So we take the profit before the interest, two lakh forty thousand. || EBIT 2,40,000
+Divided by nine lakh? || 2,40,000 ÷ 9,00,000 = ? || 10
+Twenty-six point six seven per cent. Return on capital employed, or return on investment. || RETURN ON CAPITAL EMPLOYED (ROCE) = RETURN ON INVESTMENT (ROI) = EBIT ÷ CAPITAL EMPLOYED = 26.67%
+And only for Sankari? Then we take what is left after us and after the tax, and only her five lakh. || RETURN ON EQUITY (ROE) = PAT ÷ EQUITY
+One lakh fifty thousand divided by five lakh? || 1,50,000 ÷ 5,00,000 = ? || 8
+Thirty per cent. || 30%
+Why is thirty more than twenty-six? Because our money costs her less than it earns for her. The difference goes to her. || borrowed money costs LESS than 26.67% → more for the OWNER
+That is good leverage. If the business earned only ten, the loan would eat her own part. || return ABOVE the cost of debt: ROE rises · BELOW: ROE falls
+Ten lakh put into a project, and one lakh fifty thousand of profit. The return on investment? || PROFIT 1,50,000 ÷ INVESTMENT 10,00,000 = ? || 8
+Fifteen per cent. || 15%
+Which papers do you need for it? || RETURN ON INVESTMENT: which statements? || 7
+Both. The profit from one, the capital from the other. || PROFIT AND LOSS + BALANCE SHEET
+## Three small levers
+A company called DuPont once asked, why is our return on equity good, and why is it bad in another year? And it took the ratio apart into three. || DUPONT: ROE = 3 levers
+First the margin. How much of each rupee stays? Ten per cent. || 1. NET PROFIT MARGIN = PAT ÷ SALES = 10%
+Second the speed. How much does each rupee of assets sell? One point two five. || 2. ASSET TURNOVER = SALES ÷ TOTAL ASSETS = 1.25
+Third the borrowed part. How many assets stand on each rupee of her own? Twelve divided by five, two point four. || 3. EQUITY MULTIPLIER = TOTAL ASSETS ÷ EQUITY = 2.4
+Ten per cent, times one point two five, times two point four. How much is it? || 10% × 1.25 × 2.4 = ? || 11
+Thirty per cent, the same as before. || 30% ✓
+So a jeweller earns with the margin, a vegetable shop with the speed, and a bank with the third lever. || jeweller: MARGIN · vegetable shop: SPEED · bank: LEVERAGE
+Margin five per cent, turnover two, multiplier two. The return on equity? || 5% × 2 × 2 = ? || 9
+Twenty per cent. || 20%
+## Adimali, Perinjankutty Bank
+Now let us test you between cardamom and waterfalls. At Perinjankutty Bank in Adimali, Lissy reads the accounts of two spice shops, and Nazar has the calculator. || Perinjankutty Bank, Adimali
+Shop one, sales eight lakh, cost six lakh. The gross profit ratio? || SALES 8 · COST 6 lakh: GROSS PROFIT RATIO? || 8
+Twenty-five per cent. || 2 ÷ 8 = 25%
+Its operating expenses are one lakh twenty thousand. The operating profit ratio? || OPERATING EXPENSES 1,20,000: OPERATING PROFIT RATIO? || 11
+Ten per cent. || 80,000 ÷ 8,00,000 = 10%
+And the operating ratio, without calculating? || OPERATING RATIO? || 6
+Ninety. || 90%
+Shop two has a profit after tax of sixty thousand, equity of four lakh. Nazar divides by all assets. What should stand below for the return on equity? || ROE: 60,000 ÷ ? || 7
+The equity. || EQUITY: 60,000 ÷ 4,00,000 = 15%
+## Five questions, the way the paper asks them
+The coin still lies there, whoever answers all five may keep it. First. What is the denominator of the net profit ratio? || 1. NET PROFIT RATIO: the DENOMINATOR? || 6
+Net sales. || NET SALES
+Second. Operating ratio seventy-eight per cent. The operating profit ratio? || 2. OPERATING RATIO 78%: OPERATING PROFIT RATIO? || 7
+Twenty-two. || 22%
+Third. What does return on investment measure? || 3. RETURN ON INVESTMENT measures? || 8
+The profit on the capital that is employed. || EBIT per rupee of CAPITAL EMPLOYED
+Fourth. Return on equity, what is on top? || 4. RETURN ON EQUITY: on top? || 6
+The profit after tax. || PROFIT AFTER TAX
+Fifth. Name the three levers of DuPont. || 5. DUPONT: 3 levers?
+Which three are they? || the THREE? || 11
+Margin, asset turnover, equity multiplier. || MARGIN × ASSET TURNOVER × EQUITY MULTIPLIER
+## From memory
+Take the coin apart once more, without paper. || M: GROSS PROFIT ÷ SALES (markup: ÷ cost) → OPERATING RATIO + OPERATING PROFIT RATIO = 100 → NET PROFIT = PAT ÷ SALES → ROCE = EBIT ÷ (EQUITY + LONG-TERM DEBT) → ROE = PAT ÷ EQUITY → DUPONT: MARGIN × TURNOVER × MULTIPLIER
+What is the difference between return on capital employed and return on equity? || ROCE ↔ ROE? || 13
+The first is before interest, on everybody's money. The second is after tax, on the owner's money only. || EBIT on ALL long-term money · PAT on the OWNER's money
+And which one is better when it is low, the operating ratio or the operating profit ratio? || better when LOW? || 7
+The operating ratio. || OPERATING RATIO
+Marimuthu puts the coin back into his pocket, a little ashamed. || Rs 1
+In our company nobody asks me for all these, says Arul. The shareholders ask one thing. How much for my share? || next: what does the SHAREHOLDER get?

@@ -40,11 +40,13 @@ In Gandhinagar. || GANDHINAGAR
 ## What NaBFID is
 Now to our young house. The full name is National Bank for Financing Infrastructure and Development. || NaBFID = NATIONAL BANK FOR FINANCING INFRASTRUCTURE AND DEVELOPMENT
 It has its own law from twenty twenty-one. The President signed in March, and in April it began. || NaBFID ACT, 2021 · signed 28 March · in force 19 APRIL 2021
+Such a house is called a development financial institution. || DEVELOPMENT FINANCIAL INSTITUTION (DFI)
 It sits in Mumbai. It is the fifth all India financial institution, and the Reserve Bank regulates it. || Head office: MUMBAI · 5th AIFI · regulated by RBI
 In the government it belongs to the Ministry of Finance, not to the ministry for roads. || Ministry of FINANCE
 Why was it built? Because nobody in India could lend enough money for such a long time. || Problem: too little LONG-TERM money for infrastructure
 It has two tasks, and the exam loves to take one away. The financial task is to lend, to invest, and to bring other investors in. || 1. FINANCIAL: lend, invest, attract investors
 The development task is to help a real market to grow, where bonds and loans for bridges are bought and sold. || 2. DEVELOPMENTAL: a deep market for bonds, loans and derivatives
+Derivatives on them belong to it too. || market for BONDS, LOANS and DERIVATIVES
 Someone says, it has only the development task. That is wrong, it has both. || "Only developmental": WRONG
 And it may help a private bridge as well as one of the government. The project may even lie partly outside India. || Government AND private projects · wholly or partly in India
 Can you open a savings account there? No. It takes no deposits from the public. || NO deposits from the public
@@ -80,6 +82,7 @@ The board is asked surprisingly often, so go round the table once. At the head s
 Next to them are two officers of the government. || 2 directors from the GOVERNMENT
 The managing director does the daily work. This one is appointed by the board, and so are up to three deputies. || MANAGING DIRECTOR + up to 3 deputies: by the BOARD
 The shareholders may choose up to three directors. || Up to 3 elected by SHAREHOLDERS
+But only those who hold ten per cent or more. || shareholders with 10% or more
 And then the independent directors, who have no business with the house. Remember at most three for them. || INDEPENDENT DIRECTORS: up to 3
 Who appoints these independent ones? Many say the government. No, the board does it, after a small committee has suggested the names. || Appointed by the BOARD, on advice of its Nomination and Remuneration Committee
 One more governance point: regular banking laws do not apply to NaBFID automatically, only the specific provisions that the government notifies for it. || Banking Regulation Act, RBI Act: as far as the GOVERNMENT NOTIFIES

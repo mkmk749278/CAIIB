@@ -88,15 +88,15 @@ I-F-R-S nine is about financial instruments. What is its number in India? (pause
 
 One hundred and nine.
 
-Now that we can read the numbers, we take the older group. Ind A-S one tells how financial statements are presented. It asks for the accrual basis, with one exception, the cash flow.
+Now that we can read the numbers, we take the older group. Ind A-S one tells how financial statements are presented. It asks for the accrual basis, recording items when earned or owed, with one exception, the cash flow statement.
 
-Ind A-S two is stock, and there LIFO is forbidden as well.
+Ind A-S two is stock, and there LIFO, meaning last in first out, is forbidden as well.
 
 Ind A-S seven is the cash flow statement. Interest that a cement company pays, in which drawer? In financing. The world lets you choose here, India does not.
 
 And interest or dividend that it receives goes into investing.
 
-Ind A-S sixteen is property, plant and equipment, with depreciation. You see, not ten.
+Ind A-S sixteen is property, plant and equipment, with depreciation. Notice the number is sixteen, not ten like in A-S.
 
 Ind A-S twenty-one is foreign exchange rates. It has a word of its own, the functional currency.
 
@@ -118,7 +118,7 @@ Ind A-S one.
 
 It is dark outside now, and Arul has a small lamp. He writes the numbers above one hundred, and we need eight of them.
 
-One hundred and three, business combinations. One hundred and eight, operating segments.
+First, one hundred and three is for business combinations. Next, one hundred and eight is for operating segments.
 
 There the company shows the parts as its own top manager looks at them. A segment counts if it makes up at least ten per cent of total revenue, profit, or assets.
 
@@ -136,7 +136,7 @@ Stage one, no. Then you count the loss that may come in the next twelve months.
 
 Stage two, yes, the risk has grown a lot. Now you count for the whole life of the loan.
 
-Stage three, the loan is already damaged. The whole life again.
+Stage three, the loan is already damaged, so you count the loss for the whole life again.
 
 The next one is one hundred and twelve, for interests in other entities, meaning ownership stakes, not loan interest, where a company discloses its subsidiaries, joint ventures, and associates.
 

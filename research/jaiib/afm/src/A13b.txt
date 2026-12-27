@@ -14,10 +14,12 @@ Do you still have the three rules? Receiver and giver. Comes in, goes out. Expen
 ## What an entry looks like
 First the form. One entry has the date, then the debit line, and below it the credit line, a little to the right, with the word to. || DATE · debit line "Dr" · below it "To" credit line
 Below that you write in a few words what happened. This is the narration, and it often begins with the word being. || NARRATION: a short explanation in brackets, "Being …"
+It stands only in the journal, not in the ledger. If there are several debits or credits in one entry, we call it a compound entry. || NARRATION: only in the JOURNAL · several debits or credits: COMPOUND ENTRY
 Beside it is the number of the page in the ledger, the folio. || LEDGER FOLIO (L.F.): page number in the ledger
 The journal goes by date, so it is chronological. The ledger goes by account, so it is analytical. In the exam someone will turn this round. || JOURNAL: by DATE ↔ LEDGER: by ACCOUNT (final entry)
 And at the end of the month you find the difference between the two sides of each account. If the left is larger, you write the balance on the right, so that both are equal. This is balancing. || BALANCING: debit larger → "By balance c/d" on the CREDIT side
 We say, record in the journal, and post in the ledger. || RECORDED in the journal · POSTED in the ledger
+So the way of an entry is, the bill, the journal, the ledger, the trial balance, the final accounts. The ledger is the principal book. || SOURCE DOCUMENT → JOURNAL → LEDGER (principal book) → TRIAL BALANCE → FINAL ACCOUNTS
 What is the short explanation below an entry called? || Short explanation below an entry: called? || 6
 Narration. || NARRATION
 Which of the two books goes by date? || By date: which book? || 6
@@ -33,6 +35,7 @@ Mani is debited, sales is credited. || MANI Dr 4,000 · To SALES 4,000
 If a name is said and no word about cash, it is credit. || NAME, no "cash" = CREDIT sale
 On the fourth Mani brings two jars back, two hundred rupees. And now? || 4. Mani returns jars, Rs 200: Dr? Cr? || 10
 Sales return is debited, Mani is credited. || SALES RETURN Dr 200 · To MANI 200
+And Mani receives a credit note. || CREDIT NOTE to the customer
 And then he sends a cheque for the rest. What is debited, and what is credited? || 5. Mani's cheque Rs 3,800: Dr? Cr? || 10
 Bank is debited, Mani is credited. || BANK Dr 3,800 · To MANI 3,800
 ## The costs
@@ -43,6 +46,7 @@ On the thirty-first of March the rent of March, six thousand, is not paid yet. T
 Rent is debited, outstanding rent is credited. || RENT Dr 6,000 · To OUTSTANDING RENT 6,000
 And the other way round. On the twenty-eighth of March she already paid the shed's rent for April, one thousand. At the year end it must leave this year's costs. What do you write? || 7. April's rent paid on 28 March, Rs 1,000, at year end: Dr? Cr? || 13
 Prepaid rent is debited, rent is credited. || PREPAID RENT Dr 1,000 · To RENT 1,000
+At the end of the year all costs are carried into the profit and loss account. That is a closing entry. || CLOSING ENTRY: PROFIT AND LOSS Dr, expenses Cr
 Then she puts another twenty thousand of her own into the business. What is credited? || 8. Owner brings Rs 20,000: Cr? || 7
 Capital. Cash is debited. || CASH Dr 20,000 · To CAPITAL 20,000
 ## Discounts
@@ -79,6 +83,7 @@ Goods for twenty-five thousand came from Arul on credit. Who is credited? || Goo
 Arul. || ARUL Rs 25,000
 A scale for three lakh sixty thousand, installation twenty-four thousand, paid partly in cash, partly by cheque, partly by bill. How much is debited to equipment? || Scale 3,60,000 + installation 24,000: Dr? || 11
 Three lakh eighty-four thousand. || Rs 3,84,000
+If she gives an old machine in exchange as a part of the price, that is only another way of paying. The cost stays the same. || OLD machine in exchange = part of the PAYMENT, not less cost
 ## Five questions, the way the paper asks them
 Rest your hand, and answer five quick questions out loud. First. In a ledger, are deals recorded or posted? || 1. Ledger: recorded or posted? || 6
 Posted. || POSTED

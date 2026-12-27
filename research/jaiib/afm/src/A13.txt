@@ -15,7 +15,7 @@ In the cash book you write every rupee on the day when it moves. So it is a jour
 But it also has a left side for what comes in, and a right side for what goes out, and a balance at the end. So it is a ledger as well. || Left RECEIPTS, right PAYMENTS, a balance → also a LEDGER
 That is why you need no other page for cash in the ledger. || No separate CASH account in the ledger
 There are three sizes. With one column, it has only cash. || SINGLE column: CASH
-With two, cash and bank. Or cash and discount. || DOUBLE column: CASH + BANK (or CASH + DISCOUNT)
+A double-column cash book has two columns: usually cash and bank, or cash and discount. || DOUBLE column: CASH + BANK (or CASH + DISCOUNT)
 With three, cash, bank and discount. A column for purchases does not exist in it. || TRIPLE column: CASH + BANK + DISCOUNT · NO purchase column
 The discount here is the one for quick payment. A customer owes five hundred, he pays today, and Sankari lets him off ten rupees. This is a cash discount. || CASH DISCOUNT: for PROMPT payment
 The cash book is a journal, a ledger, or both? || Cash book: journal, ledger, or both? || 6
@@ -27,7 +27,7 @@ Cash discount. || CASH DISCOUNT
 ## How much must be in the tin?
 Now let us count. In the morning there were five thousand rupees. During the day twenty-five thousand came in. || Opening 5,000 + receipts 25,000 = 30,000
 She paid eighteen thousand for goods and wages, and four thousand for a new stove. || Paid 18,000 + stove 4,000 = 22,000
-Thirty minus twenty-two. So eight thousand must be in the tin. || 30,000 − 22,000 = Rs 8,000
+That is thirty thousand in, minus twenty-two thousand out, so eight thousand must be in the tin. || 30,000 − 22,000 = Rs 8,000
 Esakkiammal counts, and it is right. The stove is an asset, not an expense, but cash still went out. || Stove = asset, but the CASH has gone
 Can the tin ever have less than nothing? No, you cannot pay out what you do not have. So cash has a debit balance or none at all. || CASH: DEBIT balance or ZERO, never credit
 With the bank it is different. The bank may let you go below zero, and that is an overdraft. Then the bank column has a credit balance. || BANK column: can be CREDIT = OVERDRAFT
@@ -42,7 +42,7 @@ Both are in the same book, one on the left and one on the right. This is called 
 You do not post it anywhere else, because both sides are already recorded here. || NO further posting
 It is the same if she takes money out of the bank for the shop. || Cash from the bank for the OFFICE: CONTRA
 But if she takes it out for a saree? Then the money never reaches the tin. That is drawings, and it is not contra. || Cash from the bank for PERSONAL use: DRAWINGS, NOT contra
-What is an entry called that touches cash and bank at the same time? || Cash AND bank in one deal: called? || 6
+What is an entry called when money moves between cash and bank in the same book? || Cash AND bank in one deal: called? || 6
 A contra entry. || CONTRA ENTRY
 Cash paid into the bank, cash taken out for the office, cash taken out for the family. Which one is not contra? || Into the bank · out for the office · out for the family: NOT contra? || 9
 The one for the family. || for the FAMILY: DRAWINGS
@@ -69,7 +69,7 @@ Goods sold on credit for twenty thousand. Do they go into the cash book? || Cred
 No, no cash has moved. || NO
 The owner paid his son's college fees by a cheque from the shop. Contra? || College fees by the shop's cheque: contra? || 7
 No, drawings. || NO: DRAWINGS
-And shells that were broken go back to the seller. In which book do they stand? || Goods returned to the seller: which book? || 8
+And just to revise last class, shells that were broken go back to the seller. In which book do they stand? || Goods returned to the seller: which book? || 8
 In the purchases return book. || PURCHASES RETURN BOOK
 ## Five questions, the way the paper asks them
 Esakkiammal rolls up the mats, and we do five questions. First. What is the normal closing balance of the cash account? || 1. Cash account: normal balance? || 6
@@ -86,6 +86,6 @@ Simple and columnar. || SIMPLE · COLUMNAR
 Close the big tin and hold the small one. Why is the cash book two books at the same time? || M: CASH BOOK = journal + ledger → 1 column cash · 2 cash, bank · 3 cash, bank, discount → CONTRA (C): cash ↔ bank, not for the family → CASH never credit · BANK credit = overdraft → PETTY CASH: imprest = refill what was spent · simple, columnar || 12
 You write in it day by day, and it has the balance as well. || JOURNAL + LEDGER
 And what makes an entry a contra entry? || Contra entry: when? || 8
-When cash and bank both move in one deal. || CASH and BANK both move
+When money moves between the cash box and the bank account in the same transaction. || CASH and BANK both move
 Sankari wants to learn more. Tomorrow it will rain, and nobody will come to buy, she says. Bring your journal, and I tell you every deal of this month. || Tomorrow: every deal of the month, one by one
 Then we will write real entries, line by line, with debit and with credit. Esakkiammal, the bus ticket is under your foot. || Real journal entries: next

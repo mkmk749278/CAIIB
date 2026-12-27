@@ -14,6 +14,7 @@ How do we decide such a thing? There is a rule for it, and we look at it closely
 ## A-S one: say how you do it
 We begin with the easiest. Two shops can value their stock in two ways, and both may be allowed. So each must say which way it chose. That is A-S one, disclosure of accounting policies. || AS 1: DISCLOSURE OF ACCOUNTING POLICIES
 All significant accounting policies must be disclosed together in one place, as part of the financial statements. || ALL SIGNIFICANT policies · in ONE PLACE · PART of the statements
+Three things guide the choice of a policy. Prudence, substance over form, and materiality. || choosing a policy: PRUDENCE · SUBSTANCE OVER FORM · MATERIALITY
 Then there are three things that everybody takes for granted. They are called fundamental assumptions. || THREE FUNDAMENTAL ASSUMPTIONS
 The business will go on. That is going concern. You do it the same way each year. That is consistency. And you write what is earned and owed, not only cash. That is accrual. || GOING CONCERN · CONSISTENCY · ACCRUAL
 If you follow these three, you say nothing. Only if you do not follow one, you must say so. || Followed: say NOTHING · not followed: DISCLOSE
@@ -34,6 +35,7 @@ And the fire? On the thirty-first of March there was no fire. So the old figures
 But a major fire matters to a lender like us, so it is disclosed in the board's report. || Important → DISCLOSED in the report of the approving authority
 There is one hard exception. If the damage is so great that the business cannot go on, the assumption of a going concern has fallen, and the accounts must be changed. || EXCEPTION: business cannot go on → accounts must be CHANGED
 So ask yourself one question: did that condition already exist on the balance sheet date? If yes, adjust. If no, only disclose. || Was it already so on the last day? YES → ADJUST · NO → only DISCLOSE
+A dividend that is proposed only after that date is not a debt of the old year. || DIVIDEND proposed after the balance sheet date: NOT a liability of that year
 What does A-S four deal with? || AS 4? || 6
 Contingencies and events after the balance sheet date. || CONTINGENCIES and EVENTS AFTER THE BALANCE SHEET DATE
 A customer was already in trouble in March and is declared bankrupt in April. Adjusting or non-adjusting? || Weak in March, bankrupt in April: which kind? || 8

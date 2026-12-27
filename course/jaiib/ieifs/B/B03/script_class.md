@@ -1,6 +1,6 @@
 # B03 · "Where both sides meet" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 12 of 12 past questions · last two fresh listeners 9 / 8.5 / 10 / 9 and 8.5 / 8.5 / 10 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B2.4 to B2.9 (supply, shifts, equilibrium, shortage and surplus, price controls, who bears a tax).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module B · May / June 2027".
 - Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customers: Ratan (soya, tomatoes), Phool Singh (dal mill). Case: Wardha Bank, Amravati: Sulabha, Irfan.

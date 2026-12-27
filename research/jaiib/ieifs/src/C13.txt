@@ -32,6 +32,7 @@ SIDBI. || SIDBI
 ## The oil for Dubai
 Next crate. Who helps India to sell abroad? EXIM Bank, the Export-Import Bank of India. || EXIM BANK = EXPORT-IMPORT BANK OF INDIA
 The law is from nineteen eighty-one, and the work began in eighty-two. Its head office is in Mumbai, and it belongs to the government alone. || Act 1981 · began 1982 · MUMBAI · 100% GOVERNMENT OF INDIA
+Like the others in this row, it is an all India financial institution, and the Reserve Bank regulates it. || ALL INDIA FINANCIAL INSTITUTION (AIFI), regulated by RBI
 In the exam, a common wrong option says that the Reserve Bank owns EXIM Bank, so watch out for that. || NOT owned by RBI
 It pays for exports, and for imports too. It even pays for trade between two other countries, when India only stands in between. || Finances EXPORTS · IMPORTS · trade between THIRD COUNTRIES
 It buys machines and leases them out, and it refinances banks that give loans for foreign trade. || LEASE and hire purchase of machinery · REFINANCE to banks
@@ -47,6 +48,7 @@ There is no limit. || NO LIMIT
 The third crate smells of earth. This is NABARD, the National Bank for Agriculture and Rural Development. || NABARD = NATIONAL BANK FOR AGRICULTURE AND RURAL DEVELOPMENT
 Until nineteen eighty-two the Reserve Bank looked after farm credit itself. A committee under Mr Sivaraman said, give it a house of its own. Its short name was CRAFICARD. || CRAFICARD (1979), Chairman B. SIVARAMAN → NABARD
 So on the twelfth of July, nineteen eighty-two, it was cut out of the Reserve Bank. || Born 12 JULY 1982, carved out of RBI
+It has a law of its own from nineteen eighty-one, and it also manages the rural infrastructure fund, RIDF. || NABARD ACT, 1981 · manages RIDF
 It began with a hundred crore, and since twenty eighteen its authorised capital can go up to thirty thousand crore. An old answer key says three hundred crore, which is wrong. || CAPITAL: began with Rs 100 crore · may go up to Rs 30,000 CRORE (2018)
 At first the Reserve Bank held a part, today the government holds everything. || Owner today: 100% GOVERNMENT OF INDIA
 What does it do? It refinances the banks that lend in the village. || REFINANCE for rural lending

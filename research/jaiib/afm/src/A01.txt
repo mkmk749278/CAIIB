@@ -30,6 +30,7 @@ Now that we know the steps, why does anybody take this trouble? For Sankari ther
 She learns whether she made a profit or a loss. She learns what she owns and what she owes. || PURPOSE 2: PROFIT or LOSS · 3: FINANCIAL POSITION
 And she can tell others, for example us, the bank, or the tax office. || PURPOSE 4: COMMUNICATE to owners, lenders, government
 A company must do it by law as well. Its statements must give a true and fair view. || COMPANIES ACT, 2013: TRUE AND FAIR VIEW · financial accounting is compulsory
+The Companies Act says it in sections one hundred and twenty-eight and one hundred and twenty-nine. The books must be kept by double entry, on the accrual basis. || COMPANIES ACT, sections 128 and 129: DOUBLE ENTRY · ACCRUAL (mercantile) · true and fair view
 Now the limits. Her customers love her, and her helper is honest. You will not find this in any book, because nobody can write it in rupees. || LIMIT 1: only what can be measured in MONEY
 Her grinder cost nine thousand rupees ten years ago, and it still stands there at the old price. || LIMIT 2: OLD COST, rising prices are ignored
 And some figures are a guess. How long will the grinder last? Two honest people give two answers. || LIMIT 3: ESTIMATES and personal judgement
@@ -68,9 +69,11 @@ In stewardship accounting. || STEWARDSHIP
 ## Newer ideas
 One last group of names, and the exam asks you to match them. We start from Sankari's old grinder. || MATCH these names
 Prices have doubled since she bought it. Inflation accounting corrects the old figures for rising prices. || INFLATION ACCOUNTING: corrects for RISING PRICES
+Without it, the depreciation is too small, and so the profit looks larger than it is. || old cost → DEPRECIATION too low → PROFIT too high
 Fair value accounting asks, what would I get for it in the market today? || FAIR VALUE ACCOUNTING: today's MARKET value
 Value accounting asks something else. What did each department add to the worth of the firm in the long run? || VALUE ACCOUNTING: what EACH DEPARTMENT contributes, long-term value
 Human resource accounting treats training and hiring as an investment in people. But the people themselves do not appear in the balance sheet as an asset. || HUMAN RESOURCE ACCOUNTING: staff as an investment · NOT an asset in the balance sheet
+And social responsibility accounting asks what the firm does for the village, for schools and for clean water. || SOCIAL RESPONSIBILITY ACCOUNTING
 And green accounting counts what the firm does to water and air. || ENVIRONMENTAL ACCOUNTING · SOCIAL ACCOUNTING
 Which one corrects old figures for rising prices? || Corrects for rising prices? || 6
 Inflation accounting. || INFLATION ACCOUNTING

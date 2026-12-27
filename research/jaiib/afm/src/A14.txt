@@ -58,9 +58,9 @@ Yes, a cheque of twelve thousand. || YES: Rs 12,000
 ## The statement, and why we need it
 Sankari has drunk her water, and she smiles again. Now we write it all on one sheet, on which each reason stands with its amount. This is the bank reconciliation statement. || BANK RECONCILIATION STATEMENT (BRS)
 Who makes it? Not the bank. The one who has the account. || Made by the ACCOUNT HOLDER, not by the bank
-It is not an account, and no debit or credit entry is passed in it. It is simply a statement prepared as on a particular date. || NOT part of double entry: a memorandum, on ONE date
+It is not an account, not part of the double-entry books, and no debit or credit entry is passed in it. It is simply a statement prepared as on a particular date. || NOT part of double entry: a memorandum, on ONE date
 And there is one question you ask at each line: what did the other book do? If the other book is higher than the one you started from, add; if it is lower, subtract. || For each item: what did the OTHER book do? HIGHER → ADD · LOWER → SUBTRACT
-Is it required by law? No. But whoever does without it lives dangerously. || NOT required by law
+Is it required by law? No, but skipping it puts your money and controls at real risk. || NOT required by law
 It shows the true money in the bank. It shows a cheque that has been stuck for weeks, and a cheque in India is good for only three months. || TRUE bank balance · STUCK cheques · cheque valid 3 MONTHS
 It finds the mistakes of both sides early, and you can ask the bank to give wrong charges back. || finds ERRORS early
 And it keeps people honest. A cashier who puts a deposit into his own pocket is found out at the next statement. || prevents FRAUD · control over the staff
@@ -69,7 +69,7 @@ The account holder. || ACCOUNT HOLDER
 Is it a part of the double entry books? || BRS: part of double entry? || 6
 No. || NO
 ## Kovilpatti, Suruliyar Commercial Bank
-Now let us test your eye with a new pair of books. In Kovilpatti, a maker of peanut sweets has sent both to Suruliyar Commercial Bank. Antony names an item, and Malar says which book is higher. || Suruliyar Commercial Bank, Kovilpatti
+Now let us practice with another business. A peanut-sweets maker in Kovilpatti has brought his books to Suruliyar Commercial Bank, where Antony reads each item and you answer which book is higher along with Malar. || Suruliyar Commercial Bank, Kovilpatti
 His son's fees of four thousand were paid by the bank on a standing instruction. || Fees paid by standing instruction: higher is?
 Which book is higher? || cash book or passbook? || 6
 The cash book. || CASH BOOK
@@ -82,7 +82,7 @@ An overdraft. || OVERDRAFT
 ## Five questions, the way the paper asks them
 Sankari wants to join in too, so here are five quick questions for all of us. First. What do we call the passbook, compared with the cash book? || 1. The passbook compared with the cash book is …? || 7
 Its mirror image. || MIRROR IMAGE
-Second. Finds differences, helps against fraud, is required by law for each firm. Which one is wrong about reconciliation? || 2. Finds differences · helps against fraud · required by law: WRONG? || 9
+Second. It finds differences, it helps prevent fraud, and it is required by law for every firm. Which one is wrong about reconciliation? || 2. Finds differences · helps against fraud · required by law: WRONG? || 9
 Required by law. || REQUIRED BY LAW
 Third. Prepared for a certain date, prepared by the bank, explains the difference. Which one is not true? || 3. For a date · by the bank · explains the difference: NOT true? || 8
 Prepared by the bank. || PREPARED BY THE BANK

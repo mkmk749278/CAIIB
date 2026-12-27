@@ -162,200 +162,204 @@ N036 · In its first phase almost thirty-five thousand kilometres were planned, 
 
 > 1 C: "Phase I: 34,800 km planned · 22,590 km completed (March 2026)"
 
-N037 · Now there are two more garlands, and here past papers are full of mix-ups. Sagar is the sea. So Sagarmala is about ports.
+N037 · The highways authority NHAI builds it, for the ministry of road transport.
+
+> 1 C: "agencies: NHAI, Ministry of Road Transport and Highways"
+
+N038 · Now there are two more garlands, and here past papers are full of mix-ups. Sagar is the sea. So Sagarmala is about ports.
 
 > 1 C: "SAGARMALA: ports and coasts"
 
-N038 · And parvat is the mountain. What do you build on a mountain, where a road would need thirty bends? A rope with cabins on it.
+N039 · And parvat is the mountain. What do you build on a mountain, where a road would need thirty bends? A rope with cabins on it.
 
 > 1 C: "PARVATMALA: mountains → ROPEWAYS"
 
-N039 · So Parvatmala is the national programme for ropeways, in the hills, and also in very crowded cities.
+N040 · So Parvatmala is the national programme for ropeways, in the hills, and also in very crowded cities.
 
 > 1 C: "PARVATMALA PARIYOJANA = NATIONAL ROPEWAYS DEVELOPMENT PROGRAMME"
 
-N040 · More than two hundred and fifty of them are planned within five years, with twelve hundred kilometres in all, together with private companies.
+N041 · More than two hundred and fifty of them are planned within five years, with twelve hundred kilometres in all, together with private companies.
 
 > 1 C: "Over 250 projects · 1,200 KM · 5 years · PPP"
 
-N041 · It belongs to the road ministry, strange as it sounds, and a company of the highway authority carries it out.
+N042 · It belongs to the road ministry, strange as it sounds, and a company of the highway authority carries it out.
 
 > 1 C: "Ministry of Road Transport and Highways · carried out by NHLML"
 
-N042 · A small town in Uttarakhand gets a cable car up to its temple. A harbour in Gujarat gets a new berth for ships. A six-lane road joins two industrial cities. Which garland is each?
+N043 · A small town in Uttarakhand gets a cable car up to its temple. A harbour in Gujarat gets a new berth for ships. A six-lane road joins two industrial cities. Which garland is each?
 
 > 1 C: "Cable car · quay · six-lane road: which "mala"?" · H: 12 s
 
-N043 · Parvatmala, Sagarmala and Bharatmala.
+N044 · Parvatmala, Sagarmala and Bharatmala.
 
 > 1 C: "PARVATMALA · SAGARMALA · BHARATMALA"
 
 ## In the air
 
-N044 · And then there is the air, for things that cannot wait. Medicine, flowers, and people whose mother is ill.
+N045 · And then there is the air, for things that cannot wait. Medicine, flowers, and people whose mother is ill.
 
 > 1 C: "For what cannot wait"
 
-N045 · Not long ago only seventy-four towns in India had an airport that was in use. Now there are more than twice as many.
+N046 · Not long ago only seventy-four towns in India had an airport that was in use. Now there are more than twice as many.
 
 > 1 C: "Operational airports: 74 (2014) → 165 (July 2026)"
 
-N046 · Many of them are small, and no airline would fly there for its own pleasure. So the government pays a part of the empty seats, and the ticket stays cheap. The scheme is called UDAN, which means flight.
+N047 · Many of them are small, and no airline would fly there for its own pleasure. So the government pays a part of the empty seats, and the ticket stays cheap. The scheme is called UDAN, which means flight.
 
 > 1 C: "UDAN: regional air routes, with support so that fares stay low"
 
-N047 · It has just been extended for ten more years, with a hundred new airports, and landing places for helicopters.
+N048 · It has just been extended for ten more years, with a hundred new airports, and landing places for helicopters.
 
 > 1 C: "MODIFIED UDAN (March 2026): 10 years, to 2035-36 · Rs 28,840 crore · 100 airports, 200 helipads"
 
-N048 · And at the gate? You look into a camera, and the door opens. No paper, no card. Digi Yatra.
+N049 · And at the gate? You look into a camera, and the door opens. No paper, no card. Digi Yatra.
 
 > 1 C: "DIGI YATRA: your FACE is your boarding pass · 38 airports"
 
-N049 · A town with an old airstrip gets a daily flight to the capital, with a cheap ticket. Which scheme is behind it?
+N050 · A town with an old airstrip gets a daily flight to the capital, with a cheap ticket. Which scheme is behind it?
 
 > 1 C: "A small town, a daily cheap flight: which scheme?" · H: 6 s
 
-N050 · UDAN.
+N051 · UDAN.
 
 > 1 C: "UDAN"
 
 ## What the bank sees
 
-N051 · Back to our sack. Why should a bank officer stand in a goods yard at five in the morning? Because every point on this journey is a customer.
+N052 · Back to our sack. Why should a bank officer stand in a goods yard at five in the morning? Because every point on this journey is a customer.
 
 > 1 C: "Why does it matter to a bank?"
 
-N052 · Ratan needs money until the ship has arrived. Salma wants a sixth lorry. And someone has to build the warehouse, with a loan for infrastructure.
+N053 · Ratan needs money until the ship has arrived. Salma wants a sixth lorry. And someone has to build the warehouse, with a loan for infrastructure.
 
 > 1 C: "Farmer · transporter · warehouse: three loans"
 
-N053 · And every hour that the sack does not lie here makes Ratan's soya cheaper in Dubai, without him getting less.
+N054 · And every hour that the sack does not lie here makes Ratan's soya cheaper in Dubai, without him getting less.
 
 > 1 C: "Less waiting → a lower price abroad, with the same income for the farmer"
 
-N054 · What brings a sack faster to the ship, a faster lorry, or less waiting between the lorry and the train?
+N055 · What brings a sack faster to the ship, a faster lorry, or less waiting between the lorry and the train?
 
 > 1 C: "A faster lorry, or less waiting?" · H: 6 s
 
-N055 · Less waiting. The lorry needs three hours, and the waiting needed ten.
+N056 · Less waiting. The lorry needs three hours, and the waiting needed ten.
 
 > 1 C: "10 hours of waiting against 3 hours of driving"
 
 ## Nagpur, Wainganga Bank
 
-N056 · In the middle of the country lies Nagpur, where everything crosses. At Wainganga Bank a project for a large warehouse is on the table, and Joseph has written a summary for Archana. She does not trust it.
+N057 · In the middle of the country lies Nagpur, where everything crosses. At Wainganga Bank a project for a large warehouse is on the table, and Joseph has written a summary for Archana. She does not trust it.
 
 > 1 C: "Wainganga Bank, Nagpur: a logistics park"
 
-N057 · He writes, GatiShakti has five engines. How many should it be?
+N058 · He writes, GatiShakti has five engines. How many should it be?
 
 > 1 C: ""Five engines"?" · H: 6 s
 
-N058 · Seven.
+N059 · Seven.
 
 > 1 C: "7"
 
-N059 · He writes, a new highway passes by, and it was built under Sagarmala. What would you change?
+N060 · He writes, a new highway passes by, and it was built under Sagarmala. What would you change?
 
 > 1 C: ""A highway under Sagarmala"?" · H: 6 s
 
-N060 · Bharatmala. Sagarmala belongs to the ports.
+N061 · Bharatmala. Sagarmala belongs to the ports.
 
 > 1 C: "BHARATMALA"
 
-N061 · He writes, the goods line in the east is longer than the one in the west.
+N062 · He writes, the goods line in the east is longer than the one in the west.
 
 > 1 C: ""The eastern corridor is longer""
 
-N062 · Is that right?
+N063 · Is that right?
 
 > 1 C: "Is it?" · H: 6 s
 
-N063 · No, the western one is longer.
+N064 · No, the western one is longer.
 
 > 1 C: "WESTERN: 1,506 km"
 
-N064 · And he writes, the ropeway in the hills nearby is a project of the railways. Under which programme does it run?
+N065 · And he writes, the ropeway in the hills nearby is a project of the railways. Under which programme does it run?
 
 > 1 C: "The ropeway: which programme?" · H: 6 s
 
-N065 · Under Parvatmala, which belongs to the road ministry.
+N066 · Under Parvatmala, which belongs to the road ministry.
 
 > 1 C: "PARVATMALA, Ministry of Road Transport"
 
 ## Five questions, the way the paper asks them
 
-N066 · Now five that you should answer before the train is out of sight. First. What is the main purpose of PM GatiShakti?
+N067 · Now five that you should answer before the train is out of sight. First. What is the main purpose of PM GatiShakti?
 
 > 1 C: "1. The purpose of PM GatiShakti?" · H: 7 s
 
-N067 · That all kinds of transport are planned together, and goods move without a break.
+N068 · That all kinds of transport are planned together, and goods move without a break.
 
 > 1 C: "Multimodal connectivity, lower logistics cost"
 
-N068 · Second. Is it true that airports are not covered by GatiShakti?
+N069 · Second. Is it true that airports are not covered by GatiShakti?
 
 > 1 C: "2. "Airports are not covered"?" · H: 6 s
 
-N069 · Not true. They are one of the seven engines.
+N070 · Not true. They are one of the seven engines.
 
 > 1 C: "Airports ARE an engine"
 
-N070 · Third. How many kilometres of ropeway does Parvatmala want, and within how many years?
+N071 · Third. How many kilometres of ropeway does Parvatmala want, and within how many years?
 
 > 1 C: "3. Parvatmala: how long, how soon?" · H: 8 s
 
-N071 · Twelve hundred kilometres, within five years.
+N072 · Twelve hundred kilometres, within five years.
 
 > 1 C: "1,200 KM · 5 YEARS"
 
-N072 · Fourth. In the budget of twenty twenty-two, how many Vande Bharat trains were announced?
+N073 · Fourth. In the budget of twenty twenty-two, how many Vande Bharat trains were announced?
 
 > 1 C: "4. Vande Bharat trains?" · H: 6 s
 
-N073 · Four hundred.
+N074 · Four hundred.
 
 > 1 C: "400"
 
-N074 · Fifth. Which programme for highways was approved in twenty seventeen, and what does its name mean?
+N075 · Fifth. Which programme for highways was approved in twenty seventeen, and what does its name mean?
 
 > 1 C: "5. Highways, 2017?" · H: 7 s
 
-N075 · Bharatmala, a garland for India.
+N076 · Bharatmala, a garland for India.
 
 > 1 C: "BHARATMALA"
 
 ## From memory
 
-N076 · The train is gone, and the sack with the M is on it. Can you say all seven engines, on the way from the farm to the ship?
+N077 · The train is gone, and the sack with the M is on it. Can you say all seven engines, on the way from the farm to the ship?
 
 > 1 M: ONE SACK → SEVEN ENGINES: roads · railways · ports · waterways · airports · mass transport · logistics → MULTIMODAL · Logistics Policy 2022 → RAILS: 99.6% electric · freight corridors (west longer) · Kavach → GARLANDS: Bharat = highways · Sagar = ports · Parvat = ropeways → AIR: UDAN · Digi Yatra · H: 15 s
 
-N077 · Roads and railways. Ports and waterways. Airports, mass transport, and logistics infrastructure.
+N078 · Roads and railways. Ports and waterways. Airports, mass transport, and logistics infrastructure.
 
 > 1 C: "7 engines"
 
-N078 · What does Kavach do when a driver misses a red signal?
+N079 · What does Kavach do when a driver misses a red signal?
 
 > 1 C: "Kavach: what does it do?" · H: 6 s
 
-N079 · It brakes the train.
+N080 · It brakes the train.
 
 > 1 C: "Automatic braking"
 
-N080 · And which policy came in September twenty twenty-two?
+N081 · And which policy came in September twenty twenty-two?
 
 > 1 C: "September 2022?" · H: 6 s
 
-N081 · The National Logistics Policy.
+N082 · The National Logistics Policy.
 
 > 1 C: "NATIONAL LOGISTICS POLICY"
 
-N082 · A last thought for the way. The man who loaded our sack lives in a hut without a tap. His son is seven, and has a cough that does not go away. Do roads and rails help this family? What does it need?
+N083 · A last thought for the way. The man who loaded our sack lives in a hut without a tap. His son is seven, and has a cough that does not go away. Do roads and rails help this family? What does it need?
 
 > 1 C: "A hut without a tap, a sick child: what does this family need?"
 
-N083 · Mythili has chalk on her nose. Nobody tells her. In Dubai, some weeks from now, somebody will wonder about the letter M.
+N084 · Mythili has chalk on her nose. Nobody tells her. In Dubai, some weeks from now, somebody will wonder about the letter M.
 
 > 1 C: "The letter M, on its way to Dubai"

@@ -36,11 +36,11 @@ From this comes a trap. Somebody writes, Ind A-S three, business combinations. T
 I-F-R-S nine is about financial instruments. What is its number in India? || IFRS 9 → Ind AS? || 7
 One hundred and nine. || Ind AS 109
 ## The old numbers: one, seven, sixteen, twenty-one, thirty-eight
-Now that we can read the numbers, we take the older group. Ind A-S one tells how financial statements are presented. It asks for the accrual basis, with one exception, the cash flow. || Ind AS 1: PRESENTATION OF FINANCIAL STATEMENTS · accrual, EXCEPT cash flow information
-Ind A-S two is stock, and there LIFO is forbidden as well. || Ind AS 2: INVENTORIES · FIFO, weighted average · no LIFO
+Now that we can read the numbers, we take the older group. Ind A-S one tells how financial statements are presented. It asks for the accrual basis, recording items when earned or owed, with one exception, the cash flow statement. || Ind AS 1: PRESENTATION OF FINANCIAL STATEMENTS · accrual, EXCEPT cash flow information
+Ind A-S two is stock, and there LIFO, meaning last in first out, is forbidden as well. || Ind AS 2: INVENTORIES · FIFO, weighted average · no LIFO
 Ind A-S seven is the cash flow statement. Interest that a cement company pays, in which drawer? In financing. The world lets you choose here, India does not. || Ind AS 7: CASH FLOWS · non-financial company: INTEREST PAID = FINANCING, no choice
 And interest or dividend that it receives goes into investing. || INTEREST and DIVIDEND RECEIVED = INVESTING
-Ind A-S sixteen is property, plant and equipment, with depreciation. You see, not ten. || Ind AS 16: PROPERTY, PLANT AND EQUIPMENT, depreciation (AS 10)
+Ind A-S sixteen is property, plant and equipment, with depreciation. Notice the number is sixteen, not ten like in A-S. || Ind AS 16: PROPERTY, PLANT AND EQUIPMENT, depreciation (AS 10)
 Ind A-S twenty-one is foreign exchange rates. It has a word of its own, the functional currency. || Ind AS 21: FOREIGN EXCHANGE RATES
 That is the money of the place in which the company really lives and works. For Arul's company, the rupee. || FUNCTIONAL CURRENCY: money of the main economic surroundings
 And Ind A-S thirty-eight is intangible assets. In the exam somebody will write A-S thirty-eight. There is none, the list of A-S ends at twenty-nine. || Ind AS 38: INTANGIBLE ASSETS (AS 26) · "AS 38" does not exist
@@ -52,7 +52,7 @@ Which Ind A-S deals with the presentation of financial statements? || Presentati
 Ind A-S one. || Ind AS 1
 ## The new numbers, above one hundred
 It is dark outside now, and Arul has a small lamp. He writes the numbers above one hundred, and we need eight of them. || Eight numbers above 100
-One hundred and three, business combinations. One hundred and eight, operating segments. || Ind AS 103: BUSINESS COMBINATIONS · Ind AS 108: OPERATING SEGMENTS
+First, one hundred and three is for business combinations. Next, one hundred and eight is for operating segments. || Ind AS 103: BUSINESS COMBINATIONS · Ind AS 108: OPERATING SEGMENTS
 There the company shows the parts as its own top manager looks at them. A segment counts if it makes up at least ten per cent of total revenue, profit, or assets. || 108: as the CHIEF OPERATING DECISION MAKER sees them · 10% test
 One hundred and seven and one hundred and nine are a pair. Both are about financial instruments, so loans, bonds, shares. || 107 and 109: FINANCIAL INSTRUMENTS
 Ind A-S one hundred and seven says what you must disclose about them, how important they are to you, and what risks they bring. || Ind AS 107: DISCLOSURES · their SIGNIFICANCE + nature and extent of RISKS
@@ -61,7 +61,7 @@ You do not wait until the borrower stops paying. You ask from the first day, how
 There are three stages, and only one question decides. Has the credit risk grown a lot since the loan was given? || Question: SIGNIFICANT INCREASE IN CREDIT RISK since the start?
 Stage one, no. Then you count the loss that may come in the next twelve months. || STAGE 1: no → loss of the next 12 MONTHS
 Stage two, yes, the risk has grown a lot. Now you count for the whole life of the loan. || STAGE 2: yes → loss over the WHOLE LIFE
-Stage three, the loan is already damaged. The whole life again. || STAGE 3: credit-impaired → WHOLE LIFE
+Stage three, the loan is already damaged, so you count the loss for the whole life again. || STAGE 3: credit-impaired → WHOLE LIFE
 The next one is one hundred and twelve, for interests in other entities, meaning ownership stakes, not loan interest, where a company discloses its subsidiaries, joint ventures, and associates. || Ind AS 112: DISCLOSURE OF INTERESTS IN OTHER ENTITIES
 One hundred and thirteen is fair value measurement. The price you would get if you sold the thing today in the market, so an exit price. || Ind AS 113: FAIR VALUE MEASUREMENT · EXIT PRICE
 One hundred and fifteen is revenue from contracts with customers. It came in place of Ind A-S eighteen. || Ind AS 115: REVENUE FROM CONTRACTS WITH CUSTOMERS (replaced Ind AS 18)

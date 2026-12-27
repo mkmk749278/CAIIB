@@ -98,286 +98,298 @@ N021 · A company must do it by law as well. Its statements must give a true and
 
 > 1 C: "COMPANIES ACT, 2013: TRUE AND FAIR VIEW · financial accounting is compulsory"
 
-N022 · Now the limits. Her customers love her, and her helper is honest. You will not find this in any book, because nobody can write it in rupees.
+N022 · The Companies Act says it in sections one hundred and twenty-eight and one hundred and twenty-nine. The books must be kept by double entry, on the accrual basis.
+
+> 1 C: "COMPANIES ACT, sections 128 and 129: DOUBLE ENTRY · ACCRUAL (mercantile) · true and fair view"
+
+N023 · Now the limits. Her customers love her, and her helper is honest. You will not find this in any book, because nobody can write it in rupees.
 
 > 1 C: "LIMIT 1: only what can be measured in MONEY"
 
-N023 · Her grinder cost nine thousand rupees ten years ago, and it still stands there at the old price.
+N024 · Her grinder cost nine thousand rupees ten years ago, and it still stands there at the old price.
 
 > 1 C: "LIMIT 2: OLD COST, rising prices are ignored"
 
-N024 · And some figures are a guess. How long will the grinder last? Two honest people give two answers.
+N025 · And some figures are a guess. How long will the grinder last? Two honest people give two answers.
 
 > 1 C: "LIMIT 3: ESTIMATES and personal judgement"
 
-N025 · So accounts do not show the exact value of a business. And they do not promise that every fraud is found.
+N026 · So accounts do not show the exact value of a business. And they do not promise that every fraud is found.
 
 > 1 C: "NOT the exact value · NO guarantee against fraud"
 
-N026 · What makes a statement useful? Four qualities: it is understandable, it is relevant, meaning it matters for the decision, it is reliable, and it is comparable with last year.
+N027 · What makes a statement useful? Four qualities: it is understandable, it is relevant, meaning it matters for the decision, it is reliable, and it is comparable with last year.
 
 > 1 C: "FOUR QUALITIES: UNDERSTANDABLE · RELEVANT · RELIABLE · COMPARABLE"
 
-N027 · And a last rule that sounds like Sankari's grandmother. A business lives on only if it brings in more than it costs.
+N028 · And a last rule that sounds like Sankari's grandmother. A business lives on only if it brings in more than it costs.
 
 > 1 C: "A business survives only if RETURNS are more than COSTS"
 
-N028 · A strike makes all the workers unhappy. Is their mood recorded in the accounts?
+N029 · A strike makes all the workers unhappy. Is their mood recorded in the accounts?
 
 > 1 C: "Workers' mood: in the accounts?" · H: 6 s
 
-N029 · No. It cannot be measured in money.
+N030 · No. It cannot be measured in money.
 
 > 1 C: "NO: money only"
 
-N030 · Which four qualities make a financial statement useful?
+N031 · Which four qualities make a financial statement useful?
 
 > 1 C: "Four qualities?" · H: 10 s
 
-N031 · Understandable, relevant, reliable, comparable.
+N032 · Understandable, relevant, reliable, comparable.
 
 > 1 C: "UNDERSTANDABLE · RELEVANT · RELIABLE · COMPARABLE"
 
 ## Three branches
 
-N032 · So far we spoke as if there were only one kind of accounting. In fact there are three, because three different questions get asked.
+N033 · So far we spoke as if there were only one kind of accounting. In fact there are three, because three different questions get asked.
 
 > 1 C: "THREE people, THREE questions"
 
-N033 · The bank asks, how did the whole business do last year? That is financial accounting. It looks back, and it is for people outside.
+N034 · The bank asks, how did the whole business do last year? That is financial accounting. It looks back, and it is for people outside.
 
 > 1 C: "FINANCIAL ACCOUNTING: whole business · looks BACK · for OUTSIDERS"
 
-N034 · Sankari asks, what does one jar cost me? That is cost accounting.
+N035 · Sankari asks, what does one jar cost me? That is cost accounting.
 
 > 1 C: "COST ACCOUNTING: cost of ONE unit, and how to control it"
 
-N035 · And she asks, shall I open a second stall next year? That is management accounting. It looks ahead, and only she sees it.
+N036 · And she asks, shall I open a second stall next year? That is management accounting. It looks ahead, and only she sees it.
 
 > 1 C: "MANAGEMENT ACCOUNTING: decisions · looks AHEAD · for INSIDERS"
 
-N036 · There is also the question of when to write. If you write only when cash moves, that is the cash basis. If you record an income as soon as you earn it, or an expense as soon as you owe it, that is the accrual basis.
+N037 · There is also the question of when to write. If you write only when cash moves, that is the cash basis. If you record an income as soon as you earn it, or an expense as soon as you owe it, that is the accrual basis.
 
 > 1 C: "CASH BASIS: when cash moves ↔ ACCRUAL BASIS: when earned or owed"
 
-N037 · Some mix the two, and that is called hybrid. A company has no choice. It must use accrual.
+N038 · Some mix the two, and that is called hybrid. A company has no choice. It must use accrual.
 
 > 1 C: "HYBRID: a mixture · COMPANIES: ACCRUAL is compulsory"
 
-N038 · Which branch finds out the cost of one jar?
+N039 · Which branch finds out the cost of one jar?
 
 > 1 C: "Cost of one jar: which branch?" · H: 6 s
 
-N039 · Cost accounting.
+N040 · Cost accounting.
 
 > 1 C: "COST ACCOUNTING"
 
-N040 · Which branch prepares the balance sheet for the bank?
+N041 · Which branch prepares the balance sheet for the bank?
 
 > 1 C: "Balance sheet for the bank: which branch?" · H: 6 s
 
-N041 · Financial accounting.
+N042 · Financial accounting.
 
 > 1 C: "FINANCIAL ACCOUNTING"
 
-N042 · Which basis must a company use?
+N043 · Which basis must a company use?
 
 > 1 C: "Company: which basis?" · H: 6 s
 
-N043 · Accrual.
+N044 · Accrual.
 
 > 1 C: "ACCRUAL"
 
 ## Where does it come from?
 
-N044 · You now know what accounting is. So who thought of it? In India, Kautilya. More than two thousand years ago, in the Arthashastra, he wrote about the king's treasury, about audits, and about officers who steal.
+N045 · You now know what accounting is. So who thought of it? In India, Kautilya. More than two thousand years ago, in the Arthashastra, he wrote about the king's treasury, about audits, and about officers who steal.
 
 > 1 C: "KAUTILYA, ARTHASHASTRA: treasury accounts and audit"
 
-N045 · In Europe it was a monk, Luca Pacioli. In fourteen ninety-four, in Venice, he printed the first book on double entry.
+N046 · In Europe it was a monk, Luca Pacioli. In fourteen ninety-four, in Venice, he printed the first book on double entry.
 
 > 1 C: "LUCA PACIOLI, 1494, VENICE: first printed book on DOUBLE ENTRY"
 
-N046 · We call him the father of accounting. But he did not invent it. The merchants of Venice worked like this already, and he wrote it down.
+N047 · We call him the father of accounting. But he did not invent it. The merchants of Venice worked like this already, and he wrote it down.
 
 > 1 C: "FATHER of accounting · he wrote down what merchants already did"
 
-N047 · His book is called Summa de Arithmetica.
+N048 · His book is called Summa de Arithmetica.
 
 > 1 C: "Book: SUMMA DE ARITHMETICA"
 
-N048 · For a long time accounts were kept by a steward, a man who looked after his master's money. He only had to show that nothing was missing. This is stewardship accounting.
+N049 · For a long time accounts were kept by a steward, a man who looked after his master's money. He only had to show that nothing was missing. This is stewardship accounting.
 
 > 1 C: "STEWARDSHIP ACCOUNTING: the manager shows that the owner's money is safe"
 
-N049 · Then came the factories and the big companies. The owners were now thousands of shareholders who never saw the factory. They needed proper reports and an auditor.
+N050 · Then came the factories and the big companies. The owners were now thousands of shareholders who never saw the factory. They needed proper reports and an auditor.
 
 > 1 C: "INDUSTRIAL REVOLUTION: owners ≠ managers → REPORTS and AUDIT"
 
-N050 · In India, the Institute of Chartered Accountants was founded in nineteen forty-nine. In nineteen seventy-seven it set up the board that writes our accounting standards.
+N051 · In India, the Institute of Chartered Accountants was founded in nineteen forty-nine. In nineteen seventy-seven it set up the board that writes our accounting standards.
 
 > 1 C: "ICAI, 1949 · ACCOUNTING STANDARDS BOARD, 1977"
 
-N051 · Who is called the father of accounting?
+N052 · Who is called the father of accounting?
 
 > 1 C: "Father of accounting?" · H: 6 s
 
-N052 · Luca Pacioli.
+N053 · Luca Pacioli.
 
 > 1 C: "LUCA PACIOLI"
 
-N053 · In which kind of accounting does a manager only show that the owner's money is safe?
+N054 · In which kind of accounting does a manager only show that the owner's money is safe?
 
 > 1 C: "Owner's money is safe: which accounting?" · H: 6 s
 
-N054 · In stewardship accounting.
+N055 · In stewardship accounting.
 
 > 1 C: "STEWARDSHIP"
 
 ## Newer ideas
 
-N055 · One last group of names, and the exam asks you to match them. We start from Sankari's old grinder.
+N056 · One last group of names, and the exam asks you to match them. We start from Sankari's old grinder.
 
 > 1 C: "MATCH these names"
 
-N056 · Prices have doubled since she bought it. Inflation accounting corrects the old figures for rising prices.
+N057 · Prices have doubled since she bought it. Inflation accounting corrects the old figures for rising prices.
 
 > 1 C: "INFLATION ACCOUNTING: corrects for RISING PRICES"
 
-N057 · Fair value accounting asks, what would I get for it in the market today?
+N058 · Without it, the depreciation is too small, and so the profit looks larger than it is.
+
+> 1 C: "old cost → DEPRECIATION too low → PROFIT too high"
+
+N059 · Fair value accounting asks, what would I get for it in the market today?
 
 > 1 C: "FAIR VALUE ACCOUNTING: today's MARKET value"
 
-N058 · Value accounting asks something else. What did each department add to the worth of the firm in the long run?
+N060 · Value accounting asks something else. What did each department add to the worth of the firm in the long run?
 
 > 1 C: "VALUE ACCOUNTING: what EACH DEPARTMENT contributes, long-term value"
 
-N059 · Human resource accounting treats training and hiring as an investment in people. But the people themselves do not appear in the balance sheet as an asset.
+N061 · Human resource accounting treats training and hiring as an investment in people. But the people themselves do not appear in the balance sheet as an asset.
 
 > 1 C: "HUMAN RESOURCE ACCOUNTING: staff as an investment · NOT an asset in the balance sheet"
 
-N060 · And green accounting counts what the firm does to water and air.
+N062 · And social responsibility accounting asks what the firm does for the village, for schools and for clean water.
+
+> 1 C: "SOCIAL RESPONSIBILITY ACCOUNTING"
+
+N063 · And green accounting counts what the firm does to water and air.
 
 > 1 C: "ENVIRONMENTAL ACCOUNTING · SOCIAL ACCOUNTING"
 
-N061 · Which one corrects old figures for rising prices?
+N064 · Which one corrects old figures for rising prices?
 
 > 1 C: "Corrects for rising prices?" · H: 6 s
 
-N062 · Inflation accounting.
+N065 · Inflation accounting.
 
 > 1 C: "INFLATION ACCOUNTING"
 
-N063 · Which one measures the contribution of each department?
+N066 · Which one measures the contribution of each department?
 
 > 1 C: "Contribution of each department?" · H: 6 s
 
-N064 · Value accounting.
+N067 · Value accounting.
 
 > 1 C: "VALUE ACCOUNTING"
 
 ## Shengottai, Chittar Commercial Bank
 
-N065 · Now let us test all of this at another counter. In Shengottai, Jerald at Chittar Commercial Bank has a rice mill owner before him, and Bhuvana helps.
+N068 · Now let us test all of this at another counter. In Shengottai, Jerald at Chittar Commercial Bank has a rice mill owner before him, and Bhuvana helps.
 
 > 1 C: "Chittar Commercial Bank, Shengottai"
 
-N066 · The owner says, my brand is famous, write that in the accounts. Can he?
+N069 · The owner says, my brand is famous, write that in the accounts. Can he?
 
 > 1 C: ""My brand is famous": in the accounts?" · H: 7 s
 
-N067 · No, his reputation cannot be measured in money.
+N070 · No, his reputation cannot be measured in money.
 
 > 1 C: "NO: not measured in money"
 
-N068 · He asks, what does it cost me to mill one bag? Which branch answers him?
+N071 · He asks, what does it cost me to mill one bag? Which branch answers him?
 
 > 1 C: "Cost of milling one bag: which branch?" · H: 6 s
 
-N069 · Cost accounting.
+N072 · Cost accounting.
 
 > 1 C: "COST ACCOUNTING"
 
-N070 · He says, an auditor has checked my accounts, so there is certainly no fraud. Is he right?
+N073 · He says, an auditor has checked my accounts, so there is certainly no fraud. Is he right?
 
 > 1 C: ""Audited, so no fraud": right?" · H: 6 s
 
-N071 · No. Accounts do not guarantee that.
+N074 · No. Accounts do not guarantee that.
 
 > 1 C: "NO GUARANTEE"
 
-N072 · Now he wants to know which department of his mill really creates value over the years. Which accounting is this?
+N075 · Now he wants to know which department of his mill really creates value over the years. Which accounting is this?
 
 > 1 C: "Profit but no cash; which department creates long-term value?" · H: 9 s
 
-N073 · Value accounting.
+N076 · Value accounting.
 
 > 1 C: "VALUE ACCOUNTING"
 
 ## Five questions, the way the paper asks them
 
-N074 · Sankari is getting nervous, so we do five questions quickly. First. In which year did Pacioli's book appear?
+N077 · Sankari is getting nervous, so we do five questions quickly. First. In which year did Pacioli's book appear?
 
 > 1 C: "1. Pacioli's book: year?" · H: 6 s
 
-N075 · Fourteen ninety-four.
+N078 · Fourteen ninety-four.
 
 > 1 C: "1494"
 
-N076 · Second. Accounting replaces memory, it helps to prepare statements, it records things that have no money value. Which of these three is wrong?
+N079 · Second. Accounting replaces memory, it helps to prepare statements, it records things that have no money value. Which of these three is wrong?
 
 > 1 C: "2. NOT an advantage: replaces memory · prepares statements · records non-money events?" · H: 8 s
 
-N077 · It records things that have no money value. It does not.
+N080 · It records things that have no money value. It does not.
 
 > 1 C: "NON-MONEY EVENTS are not recorded"
 
-N078 · Third. In which stage is the balance sheet made, recording or reporting?
+N081 · Third. In which stage is the balance sheet made, recording or reporting?
 
 > 1 C: "3. Balance sheet: which stage?" · H: 6 s
 
-N079 · Reporting.
+N082 · Reporting.
 
 > 1 C: "REPORTING"
 
-N080 · Fourth. Who wrote the Arthashastra?
+N083 · Fourth. Who wrote the Arthashastra?
 
 > 1 C: "4. Arthashastra: who?" · H: 6 s
 
-N081 · Kautilya.
+N084 · Kautilya.
 
 > 1 C: "KAUTILYA"
 
-N082 · Fifth. Is a firm safe in the long run if its costs are higher than its returns?
+N085 · Fifth. Is a firm safe in the long run if its costs are higher than its returns?
 
 > 1 C: "5. Costs higher than returns: safe?" · H: 6 s
 
-N083 · No.
+N086 · No.
 
 > 1 C: "NO"
 
 ## From memory
 
-N084 · Close the notebook with the tiger. Which three branches are there, and what does each one ask?
+N087 · Close the notebook with the tiger. Which three branches are there, and what does each one ask?
 
 > 1 M: ACCOUNTING: record, classify, summarise, interpret → LIMITS: money only, old cost, estimates → 4 QUALITIES → BRANCHES: financial (back, outside) · cost (one unit) · management (ahead, inside) → KAUTILYA · PACIOLI 1494 · ICAI 1949, board 1977 → INFLATION · FAIR VALUE · VALUE · HUMAN RESOURCE · H: 14 s
 
-N085 · Financial, how did the whole business do? Cost, what does one unit cost? Management, what shall we do next?
+N088 · Financial, how did the whole business do? Cost, what does one unit cost? Management, what shall we do next?
 
 > 1 C: "FINANCIAL · COST · MANAGEMENT"
 
-N086 · And where does bookkeeping end?
+N089 · And where does bookkeeping end?
 
 > 1 C: "Bookkeeping ends where?" · H: 6 s
 
-N087 · After recording and classifying.
+N090 · After recording and classifying.
 
 > 1 C: "after CLASSIFYING"
 
-N088 · Now Sankari has a good question. If I write my book in my way, and the rice mill in its way, how will the bank compare us?
+N091 · Now Sankari has a good question. If I write my book in my way, and the rice mill in its way, how will the bank compare us?
 
 > 1 C: "How can the bank compare two books?"
 
-N089 · There must be rules that are the same for everybody. But who writes them, and who must obey? Take the pickle with you, Ponnusamy, before it eats through the paper.
+N092 · There must be rules that are the same for everybody. But who writes them, and who must obey? Take the pickle with you, Ponnusamy, before it eats through the paper.
 
 > 1 C: "Who writes the rules? Who must follow them?"

@@ -1,6 +1,6 @@
 # A08 · "Two tailors, one coat" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 6 of 6 past questions · last two fresh listeners 8 / 8 / 8 / 8 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A1.5 to A1.7 (US GAAP, IFRS and their differences).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · rules as on 31 December 2026". Companies (Accounting Standards) Rules, 2021; Companies (Indian Accounting Standards) Rules, 2015.
 - Story: A tailor's street in Chennai: Thenmozhi buys a coat for the training; Ponnusamy; tailors Kabir and Stella. Case: Panimuthar Commercial Bank, Tiruppur: Kavitha, Imran.

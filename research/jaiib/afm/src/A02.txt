@@ -15,6 +15,7 @@ So first we see who makes a standard into law, and who must follow it. Then we c
 Our auditor, Mr Ganapathy, is climbing with us. He explains it like this. A standard is a rule for writing one kind of thing, for example stock, or a building. || ACCOUNTING STANDARD: the rule for recording and showing ONE kind of item
 So all firms do it in the same way, and nobody can choose what looks nice. || Purpose: COMPARABLE and TRANSPARENT, not what the manager likes
 Three bodies are at work. The first is the Accounting Standards Board inside the institute. It writes the draft. || 1. ACCOUNTING STANDARDS BOARD of ICAI: WRITES the draft
+It was founded in nineteen seventy-seven. || ACCOUNTING STANDARDS BOARD: 1977
 The second reviews the draft and monitors whether companies follow it. That is the National Financial Reporting Authority, N-F-R-A. || 2. NATIONAL FINANCIAL REPORTING AUTHORITY (NFRA): examines, RECOMMENDS, and ENFORCES
 The third makes it law. That is the central government, under section one hundred and thirty-three of the Companies Act. || 3. CENTRAL GOVERNMENT: NOTIFIES, section 133 of the Companies Act, 2013
 So write, check, notify. The institute alone cannot bind a company. || WRITE (ICAI) → CHECK (NFRA) → NOTIFY (government)
@@ -26,6 +27,8 @@ The central government. || CENTRAL GOVERNMENT, section 133
 Now that we know who makes them, who must obey? Every company. But only for things that are material, that means big enough to matter. A box of pins is not material. || FOR COMPANIES · only for MATERIAL items
 Then there is a second set, for large companies. It is called Indian Accounting Standards, and the short name is Ind A-S. It is close to the rules of the world. || SECOND SET for large companies: INDIAN ACCOUNTING STANDARDS (Ind AS)
 We have a class of our own for it. Today only three points. Once a company has changed to Ind A-S, it can never go back, even if it becomes small. || Ind AS: once chosen, NO WAY BACK
+Four numbers of this second set come up in matching questions. One is the presentation of the statements, and seven is cash flows. || Ind AS 1: PRESENTATION of financial statements · Ind AS 7: CASH FLOWS
+Sixteen is property, plant and equipment. And eighteen was revenue, until one hundred and fifteen took its place in twenty eighteen. || Ind AS 16: PROPERTY, PLANT, EQUIPMENT · Ind AS 18: revenue → since 1 April 2018 Ind AS 115
 A company on the small exchange, the S-M-E exchange, need not change. || SME-listed company: Ind AS NOT compulsory
 And banks and insurers have their own timetable, from the Reserve Bank and from the insurance regulator. || BANKS: timetable from RBI · INSURERS: from IRDAI
 Banks also have a form of their own for the balance sheet, from the Banking Regulation Act, and not the general form for companies. || BANKS: form of the BANKING REGULATION ACT, not Schedule III
@@ -39,6 +42,7 @@ One. She first says how she keeps her books. Accounting policies. || AS 1: DISCL
 Two. She counts the jars on the shelf. Inventories, that is stock. || AS 2: VALUATION OF INVENTORIES
 Three. She looks into the cash box. Cash flow statements. || AS 3: CASH FLOW STATEMENTS
 Four. The year is over, and next week the store burns. Events after the balance sheet date. || AS 4: CONTINGENCIES AND EVENTS AFTER THE BALANCE SHEET DATE
+That is between the last day of the year and the day when the board signs. The same standard speaks of a gain or a loss that hangs on something uncertain. || between BALANCE SHEET DATE and APPROVAL by the board · CONTINGENT gain, loss: depends on an uncertain future event
 Five. She finds a mistake from last year. Net profit, prior period items, and changes in policies. || AS 5: NET PROFIT OR LOSS, PRIOR PERIOD ITEMS, CHANGES IN POLICIES
 So one to five is policy, stock, cash, events after, and mistakes. || 1 policy · 2 stock · 3 cash · 4 after the date · 5 last year's mistakes
 Six is empty. It was depreciation, and it has moved into ten. || AS 6: WITHDRAWN, moved into AS 10
@@ -46,6 +50,8 @@ Seven. A builder builds her a shed. Construction contracts. || AS 7: CONSTRUCTIO
 Eight is empty as well. It was research, and it has moved into twenty-six. || AS 8: WITHDRAWN, moved into AS 26
 Nine. She sells. Revenue recognition. || AS 9: REVENUE RECOGNITION
 Ten. She buys a machine. Property, plant and equipment, with depreciation inside. || AS 10: PROPERTY, PLANT AND EQUIPMENT (with depreciation)
+Preparing the ground for it belongs to its cost. If she pays later and pays more for that, the extra is interest. || AS 10: SITE PREPARATION = cost · extra for DEFERRED PAYMENT = INTEREST
+And an old machine that only waits to be sold stands at its book value or at what it will bring, whichever is lower. || retired, held for disposal: LOWER of carrying amount and NET REALISABLE VALUE · sold: removed from the books, gain or loss
 Two steps are missing, six and eight. So how many standards are in force? Twenty-nine minus two, that is twenty-seven. || 29 − 2 = 27 standards in force
 Which number is for the valuation of inventories? || Valuation of inventories: AS? || 6
 Two. || AS 2

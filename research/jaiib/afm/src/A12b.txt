@@ -25,6 +25,7 @@ Now things, and for this you only need to look at the water. A table is carried 
 Cash goes out for it, so right. || Cash goes OUT: CREDIT
 Debit what comes in, credit what goes out. || REAL: DEBIT what COMES IN, CREDIT what GOES OUT
 It is the same for goodwill and for a patent, even though you cannot see them. || also for GOODWILL, PATENT
+If she sells goods to a hotel on credit, the hotel receives, so debit the hotel. And the goods go out, so credit sales. || CREDIT SALE: HOTEL Dr (receiver) · SALES Cr (goods GO OUT)
 What is the rule for real accounts? || Rule for REAL accounts? || 8
 Debit what comes in, credit what goes out. || DEBIT what COMES IN, CREDIT what GOES OUT
 Which rule belongs to the cash account? || Cash account: which rule? || 7
@@ -48,6 +49,7 @@ Assets and expenses grow on the left. Liabilities, capital and income grow on th
 If they shrink, it is the other way round. She pays back a loan, the debt gets smaller, so debit. || LOAN repaid: liability SHRINKS = DEBIT
 From this you also see on which side the balance usually lies. An asset has a debit balance. A debt has a credit balance. || NORMAL BALANCE: assets, expenses, drawings = DEBIT · liabilities, capital, income = CREDIT
 A debtor has a debit balance, and a creditor a credit balance. The words tell you. || DEBTOR: debit balance · CREDITOR: credit balance
+A debtor owes us money, so he is an asset. We owe the creditor, so he is a liability. || DEBTOR: owes US = ASSET · CREDITOR: we owe HIM = LIABILITY · both PERSONAL accounts
 And at the end of the year the profit goes to the owner. To move that profit out of the profit and loss account and into the owner's capital, the profit and loss account is debited and capital is credited. || PROFIT to the owner: PROFIT AND LOSS Dr · CAPITAL Cr
 Which balance does an asset normally have? || Asset: normal balance? || 6
 Debit. || DEBIT

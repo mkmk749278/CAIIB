@@ -106,274 +106,282 @@ N023 · The law is from nineteen eighty-one, and the work began in eighty-two. I
 
 > 1 C: "Act 1981 · began 1982 · MUMBAI · 100% GOVERNMENT OF INDIA"
 
-N024 · In the exam, a common wrong option says that the Reserve Bank owns EXIM Bank, so watch out for that.
+N024 · Like the others in this row, it is an all India financial institution, and the Reserve Bank regulates it.
+
+> 1 C: "ALL INDIA FINANCIAL INSTITUTION (AIFI), regulated by RBI"
+
+N025 · In the exam, a common wrong option says that the Reserve Bank owns EXIM Bank, so watch out for that.
 
 > 1 C: "NOT owned by RBI"
 
-N025 · It pays for exports, and for imports too. It even pays for trade between two other countries, when India only stands in between.
+N026 · It pays for exports, and for imports too. It even pays for trade between two other countries, when India only stands in between.
 
 > 1 C: "Finances EXPORTS · IMPORTS · trade between THIRD COUNTRIES"
 
-N026 · It buys machines and leases them out, and it refinances banks that give loans for foreign trade.
+N027 · It buys machines and leases them out, and it refinances banks that give loans for foreign trade.
 
 > 1 C: "LEASE and hire purchase of machinery · REFINANCE to banks"
 
-N027 · A list with all of these is in the paper again and again, and the answer is, it does them all.
+N028 · A list with all of these is in the paper again and again, and the answer is, it does them all.
 
 > 1 C: ""Which of these does it do?" ALL"
 
-N028 · Here is the special thing. A country in Africa needs buses, but it has no money now. EXIM Bank gives this government a loan, and with it the government buys buses from India. It pays later.
+N029 · Here is the special thing. A country in Africa needs buses, but it has no money now. EXIM Bank gives this government a loan, and with it the government buys buses from India. It pays later.
 
 > 1 C: "Loan to a FOREIGN GOVERNMENT, to buy from India"
 
-N029 · That is a line of credit. The money goes abroad on paper, but the work stays here.
+N030 · That is a line of credit. The money goes abroad on paper, but the work stays here.
 
 > 1 C: "LINE OF CREDIT (LOC): deferred payment for INDIAN goods and services"
 
-N030 · And there is an old limit. When an Indian firm built a dam abroad, EXIM Bank could agree only up to a hundred million dollars. This limit is gone.
+N031 · And there is an old limit. When an Indian firm built a dam abroad, EXIM Bank could agree only up to a hundred million dollars. This limit is gone.
 
 > 1 C: "PROJECT EXPORTS: old limit USD 100 million → today NO LIMIT"
 
-N031 · Under which facility does a foreign government get a loan to buy our goods?
+N032 · Under which facility does a foreign government get a loan to buy our goods?
 
 > 1 C: "Loan to a foreign government for Indian goods?" · H: 6 s
 
-N032 · Under a line of credit.
+N033 · Under a line of credit.
 
 > 1 C: "LINE OF CREDIT"
 
-N033 · Up to how much may EXIM Bank approve a project abroad today?
+N034 · Up to how much may EXIM Bank approve a project abroad today?
 
 > 1 C: "Project exports: limit today?" · H: 6 s
 
-N034 · There is no limit.
+N035 · There is no limit.
 
 > 1 C: "NO LIMIT"
 
 ## The seed
 
-N035 · The third crate smells of earth. This is NABARD, the National Bank for Agriculture and Rural Development.
+N036 · The third crate smells of earth. This is NABARD, the National Bank for Agriculture and Rural Development.
 
 > 1 C: "NABARD = NATIONAL BANK FOR AGRICULTURE AND RURAL DEVELOPMENT"
 
-N036 · Until nineteen eighty-two the Reserve Bank looked after farm credit itself. A committee under Mr Sivaraman said, give it a house of its own. Its short name was CRAFICARD.
+N037 · Until nineteen eighty-two the Reserve Bank looked after farm credit itself. A committee under Mr Sivaraman said, give it a house of its own. Its short name was CRAFICARD.
 
 > 1 C: "CRAFICARD (1979), Chairman B. SIVARAMAN → NABARD"
 
-N037 · So on the twelfth of July, nineteen eighty-two, it was cut out of the Reserve Bank.
+N038 · So on the twelfth of July, nineteen eighty-two, it was cut out of the Reserve Bank.
 
 > 1 C: "Born 12 JULY 1982, carved out of RBI"
 
-N038 · It began with a hundred crore, and since twenty eighteen its authorised capital can go up to thirty thousand crore. An old answer key says three hundred crore, which is wrong.
+N039 · It has a law of its own from nineteen eighty-one, and it also manages the rural infrastructure fund, RIDF.
+
+> 1 C: "NABARD ACT, 1981 · manages RIDF"
+
+N040 · It began with a hundred crore, and since twenty eighteen its authorised capital can go up to thirty thousand crore. An old answer key says three hundred crore, which is wrong.
 
 > 1 C: "CAPITAL: began with Rs 100 crore · may go up to Rs 30,000 CRORE (2018)"
 
-N039 · At first the Reserve Bank held a part, today the government holds everything.
+N041 · At first the Reserve Bank held a part, today the government holds everything.
 
 > 1 C: "Owner today: 100% GOVERNMENT OF INDIA"
 
-N040 · What does it do? It refinances the banks that lend in the village.
+N042 · What does it do? It refinances the banks that lend in the village.
 
 > 1 C: "REFINANCE for rural lending"
 
-N041 · It also looks into the books of the co-operative banks in the districts, and of the regional rural banks.
+N043 · It also looks into the books of the co-operative banks in the districts, and of the regional rural banks.
 
 > 1 C: "SUPERVISES: State and District Co-operative Banks, REGIONAL RURAL BANKS"
 
-N042 · Notice I said supervise and inspect their books, the rules themselves still come from the Reserve Bank.
+N044 · Notice I said supervise and inspect their books, the rules themselves still come from the Reserve Bank.
 
 > 1 C: "Regulates: RBI · supervises: NABARD"
 
-N043 · And two things that every village knows were thought of here. In ninety-two it brought women's savings groups together with banks. And it drew the plan for the Kisan Credit Card.
+N045 · And two things that every village knows were thought of here. In ninety-two it brought women's savings groups together with banks. And it drew the plan for the Kisan Credit Card.
 
 > 1 C: "SHG-BANK LINKAGE (1992) · model of the KISAN CREDIT CARD"
 
-N044 · Which institution was NABARD carved out of?
+N046 · Which institution was NABARD carved out of?
 
 > 1 C: "NABARD was carved out of?" · H: 6 s
 
-N045 · Out of the Reserve Bank.
+N047 · Out of the Reserve Bank.
 
 > 1 C: "RBI"
 
-N046 · Which committee asked for it?
+N048 · Which committee asked for it?
 
 > 1 C: "Committee for NABARD?" · H: 6 s
 
-N047 · The Sivaraman committee, CRAFICARD.
+N049 · The Sivaraman committee, CRAFICARD.
 
 > 1 C: "SIVARAMAN COMMITTEE (CRAFICARD)"
 
 ## The doors
 
-N048 · And the last one. A house takes a man half his life, but in the seventies nobody gave him a loan for so long. A study for the seventh five-year plan put its finger on this.
+N050 · And the last one. A house takes a man half his life, but in the seventies nobody gave him a loan for so long. A study for the seventh five-year plan put its finger on this.
 
 > 1 C: "SEVENTH FIVE-YEAR PLAN: NO LONG-TERM HOUSING LOANS for individual families"
 
-N049 · So in nineteen eighty-eight came the National Housing Bank, NHB. The law is from the year before.
+N051 · So in nineteen eighty-eight came the National Housing Bank, NHB. The law is from the year before.
 
 > 1 C: "NHB = NATIONAL HOUSING BANK · Act 1987 · set up 1988 · NEW DELHI"
 
-N050 · It does not build houses, and gives no loan to you. It gives money to banks and to housing finance companies, and these lend to you.
+N052 · It does not build houses, and gives no loan to you. It gives money to banks and to housing finance companies, and these lend to you.
 
 > 1 C: "REFINANCE to banks and housing finance companies"
 
-N051 · For thirty years it was a subsidiary of the Reserve Bank. In twenty nineteen two things changed, and they went in opposite directions.
+N053 · For thirty years it was a subsidiary of the Reserve Bank. In twenty nineteen two things changed, and they went in opposite directions.
 
 > 1 C: "2019: two changes"
 
-N052 · The ownership went from the Reserve Bank to the government.
+N054 · The ownership went from the Reserve Bank to the government.
 
 > 1 C: "OWNER: RBI → GOVERNMENT (100%)"
 
-N053 · And the power to make the rules for housing finance companies went from NHB to the Reserve Bank.
+N055 · And the power to make the rules for housing finance companies went from NHB to the Reserve Bank.
 
 > 1 C: "RULES for HOUSING FINANCE COMPANIES (HFCs): NHB → RBI"
 
-N054 · NHB still looks into their books. So it is like NABARD. The rules come from the Reserve Bank, and the visit comes from NHB.
+N056 · NHB still looks into their books. So it is like NABARD. The rules come from the Reserve Bank, and the visit comes from NHB.
 
 > 1 C: "HFCs: RBI REGULATES · NHB SUPERVISES"
 
-N055 · Who makes the rules for housing finance companies today?
+N057 · Who makes the rules for housing finance companies today?
 
 > 1 C: "Rules for housing finance companies: by?" · H: 6 s
 
-N056 · The Reserve Bank.
+N058 · The Reserve Bank.
 
 > 1 C: "RBI"
 
-N057 · And who owns NHB?
+N059 · And who owns NHB?
 
 > 1 C: "Owner of NHB?" · H: 6 s
 
-N058 · The Government of India.
+N060 · The Government of India.
 
 > 1 C: "GOVERNMENT OF INDIA"
 
 ## All four side by side
 
-N059 · Let us push the crates together. When you mix up the years, think of the crop first. Farms and foreign trade came in eighty-two, houses in eighty-eight, small firms in ninety.
+N061 · Let us push the crates together. When you mix up the years, think of the crop first. Farms and foreign trade came in eighty-two, houses in eighty-eight, small firms in ninety.
 
 > 1 C: "1982: NABARD, EXIM BANK · 1988: NHB · 1990: SIDBI"
 
-N060 · And the towns. Two are in Mumbai, NABARD and EXIM Bank. NHB is in Delhi, SIDBI in Lucknow.
+N062 · And the towns. Two are in Mumbai, NABARD and EXIM Bank. NHB is in Delhi, SIDBI in Lucknow.
 
 > 1 C: "MUMBAI: NABARD, EXIM Bank · NEW DELHI: NHB · LUCKNOW: SIDBI"
 
-N061 · Which one is the youngest of the four?
+N063 · Which one is the youngest of the four?
 
 > 1 C: "Youngest of the four?" · H: 6 s
 
-N062 · SIDBI.
+N064 · SIDBI.
 
 > 1 C: "SIDBI, 1990"
 
 ## Leh, Shyok Bank
 
-N063 · Now let us test all four institutions with a quick practice drill. High up in Leh, the road is closed for months so Shyok Bank writes many letters; Kunzang dictates them, and Vikram asks where each one should go.
+N065 · Now let us test all four institutions with a quick practice drill. High up in Leh, the road is closed for months so Shyok Bank writes many letters; Kunzang dictates them, and Vikram asks where each one should go.
 
 > 1 C: "Shyok Bank, Leh"
 
-N064 · A women's group wants to be linked with our bank. Whose programme is it?
+N066 · A women's group wants to be linked with our bank. Whose programme is it?
 
 > 1 C: "Women's group linked to a bank: whose programme?" · H: 7 s
 
-N065 · NABARD's.
+N067 · NABARD's.
 
 > 1 C: "NABARD"
 
-N066 · A small firm for apricot oil wants to apply once, and reach many banks. Which portal?
+N068 · A small firm for apricot oil wants to apply once, and reach many banks. Which portal?
 
 > 1 C: "One application, many lenders: which portal?" · H: 7 s
 
-N067 · Udyami Mitra, from SIDBI.
+N069 · Udyami Mitra, from SIDBI.
 
 > 1 C: "UDYAMI MITRA"
 
-N068 · A housing finance company asks, whom do we write to about a new rule, NHB or the Reserve Bank?
+N070 · A housing finance company asks, whom do we write to about a new rule, NHB or the Reserve Bank?
 
 > 1 C: "New rule for a housing finance company: NHB or RBI?" · H: 7 s
 
-N069 · To the Reserve Bank.
+N071 · To the Reserve Bank.
 
 > 1 C: "RBI"
 
-N070 · And an exporter of shawls says, EXIM Bank belongs to the Reserve Bank. Does Vikram agree?
+N072 · And an exporter of shawls says, EXIM Bank belongs to the Reserve Bank. Does Vikram agree?
 
 > 1 C: ""EXIM Bank belongs to RBI": right?" · H: 6 s
 
-N071 · No. It belongs to the government.
+N073 · No. It belongs to the government.
 
 > 1 C: "GOVERNMENT OF INDIA"
 
 ## Five questions, the way the paper asks them
 
-N072 · Back on the platform, the train is ten minutes late, so we have time for five quick revision questions. First. What does the S in SMILE mean, small or SIDBI?
+N074 · Back on the platform, the train is ten minutes late, so we have time for five quick revision questions. First. What does the S in SMILE mean, small or SIDBI?
 
 > 1 C: "1. SMILE: S stands for?" · H: 6 s
 
-N073 · SIDBI.
+N075 · SIDBI.
 
 > 1 C: "SIDBI Make in India Soft Loan Fund"
 
-N074 · Second. Which law made EXIM Bank, and from which year is it?
+N076 · Second. Which law made EXIM Bank, and from which year is it?
 
 > 1 C: "2. EXIM Bank: which Act and year?" · H: 7 s
 
-N075 · The Export-Import Bank of India Act, nineteen eighty-one.
+N077 · The Export-Import Bank of India Act, nineteen eighty-one.
 
 > 1 C: "EXPORT-IMPORT BANK OF INDIA ACT, 1981"
 
-N076 · Third. When was NABARD born?
+N078 · Third. When was NABARD born?
 
 > 1 C: "3. NABARD: since?" · H: 6 s
 
-N077 · On the twelfth of July, nineteen eighty-two.
+N079 · On the twelfth of July, nineteen eighty-two.
 
 > 1 C: "12 JULY 1982"
 
-N078 · Fourth. SMILE, for how many years at most?
+N080 · Fourth. SMILE, for how many years at most?
 
 > 1 C: "4. SMILE: at most how long?" · H: 6 s
 
-N079 · Ten years.
+N081 · Ten years.
 
 > 1 C: "10 YEARS"
 
-N080 · Fifth. Who supervises the regional rural banks?
+N082 · Fifth. Who supervises the regional rural banks?
 
 > 1 C: "5. Regional Rural Banks: supervised by?" · H: 6 s
 
-N081 · NABARD.
+N083 · NABARD.
 
 > 1 C: "NABARD"
 
 ## From memory
 
-N082 · They are loading now. As each crate goes in, which house belongs to it, and in which town does it sit?
+N084 · They are loading now. As each crate goes in, which house belongs to it, and in which town does it sit?
 
 > 1 M: FOUR HOUSES → WORKSHOP: SIDBI, 1990, Lucknow · Udyami Mitra, GST Sahay, SMILE → TRADE: EXIM Bank, 1982, Mumbai · line of credit → VILLAGE: NABARD, 1982, Mumbai · Sivaraman, SHG, Kisan card → HOUSE: NHB, 1988, Delhi · owner Government, rules RBI · H: 14 s
 
-N083 · SIDBI in Lucknow, EXIM Bank and NABARD in Mumbai, NHB in Delhi.
+N085 · SIDBI in Lucknow, EXIM Bank and NABARD in Mumbai, NHB in Delhi.
 
 > 1 C: "LUCKNOW · MUMBAI · MUMBAI · NEW DELHI"
 
-N084 · Which two came in the same year?
+N086 · Which two came in the same year?
 
 > 1 C: "Same year?" · H: 6 s
 
-N085 · NABARD and EXIM Bank, in eighty-two.
+N087 · NABARD and EXIM Bank, in eighty-two.
 
 > 1 C: "NABARD and EXIM BANK, 1982"
 
-N086 · There were five houses, and we have opened only four crates. The fifth thing does not fit on any trolley. It is a bridge over the Narmada, eleven years of work.
+N088 · There were five houses, and we have opened only four crates. The fifth thing does not fit on any trolley. It is a bridge over the Narmada, eleven years of work.
 
 > 1 C: "The fifth: a bridge over the Narmada"
 
-N087 · Which house is young enough to be called a baby, and large enough to pay for a bridge? And why was it needed, when we have so many banks?
+N089 · Which house is young enough to be called a baby, and large enough to pay for a bridge? And why was it needed, when we have so many banks?
 
 > 1 C: "The youngest DFI: why did we need it?"
 
-N088 · There, the guard whistles. Step back from the edge, all of you.
+N090 · There, the guard whistles. Step back from the edge, all of you.
 
 > 1 C: "Step back"

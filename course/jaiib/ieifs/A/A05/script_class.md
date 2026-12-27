@@ -214,178 +214,186 @@ N048 · The second way does not exist any more. The five-year plans ended in twe
 
 > 1 C: "The last plan: the 12TH (2012-17)"
 
-N049 · Since then the budget no longer asks if a rupee belongs to the plan or not. It asks something more sensible, is it revenue or capital? Will this rupee be used up this year, like a salary? Or will it still be there in twenty years, like a bridge?
+N049 · Before that, NITI Aayog had already taken the place of the Planning Commission, on the first of January twenty fifteen.
+
+> 1 C: "NITI AAYOG: from 1 JANUARY 2015"
+
+N050 · Since then the budget no longer asks if a rupee belongs to the plan or not. It asks something more sensible, is it revenue or capital? Will this rupee be used up this year, like a salary? Or will it still be there in twenty years, like a bridge?
 
 > 1 C: "Since Budget 2017-18: "plan / non-plan" is gone → REVENUE or CAPITAL expenditure"
 
-N050 · A state gets its share of the income tax from the Centre. Who has said how much that is?
+N051 · A state gets its share of the income tax from the Centre. Who has said how much that is?
 
 > 1 C: "A state's share of the taxes: who decides on it?" · H: 6 s
 
-N051 · The Finance Commission.
+N052 · The Finance Commission.
 
 > 1 C: "FINANCE COMMISSION"
 
 ## Seventy-five years
 
-N052 · A family plans towards a big day. In twenty eighteen India did the same. The country was going to be seventy-five years old.
+N053 · A family plans towards a big day. In twenty eighteen India did the same. The country was going to be seventy-five years old.
 
 > 1 C: "The country's 75th year of independence"
 
-N053 · The body that thinks for the government today is called NITI Aayog. It wrote a paper with a long name. Strategy for New India at seventy-five.
+N054 · The body that thinks for the government today is called NITI Aayog. It wrote a paper with a long name. Strategy for New India at seventy-five.
 
 > 1 C: "NITI AAYOG: "STRATEGY FOR NEW INDIA @ 75" (19 December 2018)"
 
-N054 · What was it for? To say clearly where the country wanted to be by twenty twenty-two to twenty-three, and to show the way there. It is not one more five-year plan, and it gives no money.
+N055 · What was it for? To say clearly where the country wanted to be by twenty twenty-two to twenty-three, and to show the way there. It is not one more five-year plan, and it gives no money.
 
 > 1 C: "Goal: clear aims for 2022-23 · not a Five-Year Plan"
 
-N055 · It has four parts, and you can see them as a bus. The engine is called drivers. That is what makes the country go, farming, industry, new ideas, and private companies that find it easy to do business.
+N056 · It has four parts, and you can see them as a bus. The engine is called drivers. That is what makes the country go, farming, industry, new ideas, and private companies that find it easy to do business.
 
 > 1 C: "1. DRIVERS: growth, jobs, industry, modern farming, innovation"
 
-N056 · The road is infrastructure. Railways, power, and the internet.
+N057 · The road is infrastructure. Railways, power, and the internet.
 
 > 1 C: "2. INFRASTRUCTURE: physical and digital"
 
-N057 · That nobody is left standing at the bus stop, is inclusion. Schools, health, women, the poor.
+N058 · That nobody is left standing at the bus stop, is inclusion. Schools, health, women, the poor.
 
 > 1 C: "3. INCLUSION: health, education, the left-out groups"
 
-N058 · And the man at the wheel, who keeps to the rules, is governance.
+N059 · And the man at the wheel, who keeps to the rules, is governance.
 
 > 1 C: "4. GOVERNANCE"
 
-N059 · An engine, a road, room for everybody, and a good driver. Four parts, forty-one chapters.
+N060 · An engine, a road, room for everybody, and a good driver. Four parts, forty-one chapters.
 
 > 1 C: "4 sections, 41 chapters: Drivers · Infrastructure · Inclusion · Governance"
 
-N060 · Where do banks come in? The paper wants less cash and more digital payment. So we show people how UPI works, we help the shopkeeper with his code, and we open the first account.
+N061 · Where do banks come in? The paper wants less cash and more digital payment. So we show people how UPI works, we help the shopkeeper with his code, and we open the first account.
 
 > 1 C: "Banks: awareness of digital payments · merchants · Jan Dhan accounts"
 
-N061 · And when a village gets a good road and good internet, what changes for the bank? It can work there at a lower cost. So more people get an account and a loan.
+N062 · And when a village gets a good road and good internet, what changes for the bank? It can work there at a lower cost. So more people get an account and a loan.
 
 > 1 C: "Rural roads and internet → banking reaches further, at lower cost"
 
-N062 · A paper says, this strategy leaves out private companies and thinks only of the State. Would you accept that?
+N063 · A paper says, this strategy leaves out private companies and thinks only of the State. Would you accept that?
 
 > 1 C: ""The strategy ignores private enterprise": right or wrong?" · H: 6 s
 
-N063 · Wrong. It wants to make it easier to do business, and to make Indian factories stronger.
+N064 · Wrong. It wants to make it easier to do business, and to make Indian factories stronger.
 
 > 1 C: "Wrong: it supports ease of doing business and manufacturing"
 
+N065 · The plan has four parts, by the way. What drives growth, infrastructure, including everybody, and governance. And it picks out twelve services, champions, in which India can win.
+
+> 1 C: "STRATEGY FOR NEW INDIA @ 75: DRIVERS · INFRASTRUCTURE · INCLUSION · GOVERNANCE · 12 CHAMPION SERVICES"
+
 ## Vellore, Palar Bank
 
-N064 · Let us leave Deshraj's family to their wedding plans now, and take the train south to Vellore to spot a few mistakes. At Palar Bank, Selvi and Yusuf are reading an old speech that is to go up on the wall, with a red pencil in hand.
+N066 · Let us leave Deshraj's family to their wedding plans now, and take the train south to Vellore to spot a few mistakes. At Palar Bank, Selvi and Yusuf are reading an old speech that is to go up on the wall, with a red pencil in hand.
 
 > 1 C: "Palar Bank, Vellore: a red pencil"
 
-N065 · The speech says, our plans were paid for mainly by foreign friends. What does Selvi write above it?
+N067 · The speech says, our plans were paid for mainly by foreign friends. What does Selvi write above it?
 
 > 1 C: ""Mainly paid by foreign friends"" · H: 6 s
 
-N066 · Mainly by ourselves. Domestic budgetary resources were the largest source.
+N068 · Mainly by ourselves. Domestic budgetary resources were the largest source.
 
 > 1 C: "Mainly DOMESTIC resources"
 
-N067 · Then, every weaver in our district must make forty saris a month, and that is the law. Which kind of planning would that be?
+N069 · Then, every weaver in our district must make forty saris a month, and that is the law. Which kind of planning would that be?
 
 > 1 C: "Forty saris a month, by law: which kind?" · H: 6 s
 
-N068 · Imperative planning. India guides, it does not order.
+N070 · Imperative planning. India guides, it does not order.
 
 > 1 C: "IMPERATIVE"
 
-N069 · Then, our district wants to look twenty years ahead. The word for such a plan?
+N071 · Then, our district wants to look twenty years ahead. The word for such a plan?
 
 > 1 C: "Twenty years ahead: which plan?" · H: 6 s
 
-N070 · A perspective plan.
+N072 · A perspective plan.
 
 > 1 C: "PERSPECTIVE PLAN"
 
-N071 · And at the end, NITI Aayog will give our district forty crore rupees for a canal. Yusuf puts a thick line through that. Why?
+N073 · And at the end, NITI Aayog will give our district forty crore rupees for a canal. Yusuf puts a thick line through that. Why?
 
 > 1 C: ""NITI Aayog will give us Rs 40 crore"" · H: 8 s
 
-N072 · Because NITI Aayog has no money to give. It advises. Money for the states comes through the Finance Commission and the budget.
+N074 · Because NITI Aayog has no money to give. It advises. Money for the states comes through the Finance Commission and the budget.
 
 > 1 C: "NITI Aayog advises. It does not allocate funds"
 
 ## Five questions, the way the paper asks them
 
-N073 · Now five questions, the way the exam asks them. First. Raising growth, reducing poverty, creating jobs. Which of the three are goals of Indian planning?
+N075 · Now five questions, the way the exam asks them. First. Raising growth, reducing poverty, creating jobs. Which of the three are goals of Indian planning?
 
 > 1 C: "1. Growth · less poverty · jobs: which are goals?" · H: 8 s
 
-N074 · All three.
+N076 · All three.
 
 > 1 C: "ALL THREE"
 
-N075 · Second. Which source paid the largest part of the five-year plans? Deficit financing, foreign aid, or domestic budgetary resources?
+N077 · Second. Which source paid the largest part of the five-year plans? Deficit financing, foreign aid, or domestic budgetary resources?
 
 > 1 C: "2. The largest source?" · H: 6 s
 
-N076 · Domestic budgetary resources.
+N078 · Domestic budgetary resources.
 
 > 1 C: "DOMESTIC BUDGETARY RESOURCES"
 
-N077 · Third. Which one is not a way of deficit financing? Borrowing from RBI. Using cash kept with RBI. Borrowing directly from private companies.
+N079 · Third. Which one is not a way of deficit financing? Borrowing from RBI. Using cash kept with RBI. Borrowing directly from private companies.
 
 > 1 C: "3. NOT deficit financing?" · H: 8 s
 
-N078 · Borrowing directly from private companies.
+N080 · Borrowing directly from private companies.
 
 > 1 C: "Direct borrowing from the PRIVATE SECTOR"
 
-N079 · Fourth. Into how many sections is the Strategy for New India at seventy-five divided?
+N081 · Fourth. Into how many sections is the Strategy for New India at seventy-five divided?
 
 > 1 C: "4. How many sections?" · H: 6 s
 
-N080 · Four. If you were tempted by forty-one, those are the chapters.
+N082 · Four. If you were tempted by forty-one, those are the chapters.
 
 > 1 C: "4 sections (41 chapters)"
 
-N081 · Fifth. With which five-year plan did India change to indicative planning?
+N083 · Fifth. With which five-year plan did India change to indicative planning?
 
 > 1 C: "5. Indicative planning: from which plan?" · H: 6 s
 
-N082 · With the eighth, in nineteen ninety-two.
+N084 · With the eighth, in nineteen ninety-two.
 
 > 1 C: "8th PLAN, 1992-97"
 
 ## From memory
 
-N083 · Fold up the sheet, and tell your neighbour on the bus about it. What are the four great goals, in your own words?
+N085 · Fold up the sheet, and tell your neighbour on the bus about it. What are the four great goals, in your own words?
 
 > 1 M: PLANNING → WHAT: body · targets · time · resources · checking → GOALS: growth · modernisation · self-reliance · equity → KINDS: imperative / indicative (8th Plan) · perspective, annual, rolling, core · decentralised → MONEY: domestic (largest) · foreign · deficit financing (RBI) · never forex reserves → NEW INDIA @ 75: drivers, infrastructure, inclusion, governance · H: 12 s
 
-N084 · More, better, with our own hands, and for all. Growth, modernisation, self-reliance and equity.
+N086 · More, better, with our own hands, and for all. Growth, modernisation, self-reliance and equity.
 
 > 1 C: "GROWTH · MODERNISATION · SELF-RELIANCE · EQUITY"
 
-N085 · What do you do in a core plan?
+N087 · What do you do in a core plan?
 
 > 1 C: "A core plan?" · H: 6 s
 
-N086 · You keep only the most important projects, because the money is short.
+N088 · You keep only the most important projects, because the money is short.
 
 > 1 C: "Only the essential projects"
 
-N087 · And what danger comes with deficit financing?
+N089 · And what danger comes with deficit financing?
 
 > 1 C: "The danger of deficit financing?" · H: 6 s
 
-N088 · Rising prices.
+N090 · Rising prices.
 
 > 1 C: "INFLATION"
 
-N089 · Now the question for the next days. There were twelve plans in sixty-six years. Which one brought wheat, which one steel, and who switched the light off at the end?
+N091 · Now the question for the next days. There were twelve plans in sixty-six years. Which one brought wheat, which one steel, and who switched the light off at the end?
 
 > 1 C: "12 plans: which one for wheat, which one for steel?"
 
-N090 · Deshraj has crossed out the elephant. He says he will come himself, on the scooter, with flowers on it. We are all invited.
+N092 · Deshraj has crossed out the elephant. He says he will come himself, on the scooter, with flowers on it. We are all invited.
 
 > 1 C: "The elephant is crossed out"

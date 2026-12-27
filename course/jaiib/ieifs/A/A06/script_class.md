@@ -66,330 +66,346 @@ N013 · And two years later, a council with all the chief ministers. It had to s
 
 > 1 C: "NATIONAL DEVELOPMENT COUNCIL (NDC): 6 August 1952 · approved the plans"
 
-N014 · Now to the picture with the railway siding. The first plan, nineteen fifty-one to fifty-six. People were hungry, so it was about farming and water.
+N014 · And who paid for the plans? Taxes, the profits of public companies, loans from the people, money from abroad, and at last deficit financing.
+
+> 1 C: "five sources: BUDGET revenue · PUBLIC ENTERPRISE surplus · market BORROWING, small savings · EXTERNAL help · DEFICIT FINANCING"
+
+N015 · Now to the picture with the railway siding. The first plan, nineteen fifty-one to fifty-six. People were hungry, so it was about farming and water.
 
 > 1 C: "1ST PLAN, 1951-56: AGRICULTURE"
 
-N015 · The thinking behind it is called the Harrod-Domar model. It says one simple thing. Save more, invest more, and you will grow faster.
+N016 · The thinking behind it is called the Harrod-Domar model. It says one simple thing. Save more, invest more, and you will grow faster.
 
 > 1 C: "HARROD-DOMAR MODEL: more saving, more investment → more growth"
 
-N016 · It went well, also because it rained well. So the next one became bolder. The men with helmets, nineteen fifty-nine, stand in front of a steel plant.
+N017 · It went well, also because it rained well. So the next one became bolder. The men with helmets, nineteen fifty-nine, stand in front of a steel plant.
 
 > 1 C: "The men with helmets: a steel plant"
 
-N017 · The second plan, from nineteen fifty-six to sixty-one. Heavy industry. First the machines that make machines, and only later the shirts and the bicycles.
+N018 · The second plan, from nineteen fifty-six to sixty-one. Heavy industry. First the machines that make machines, and only later the shirts and the bicycles.
 
 > 1 C: "2ND PLAN, 1956-61: HEAVY INDUSTRY and capital goods"
 
-N018 · It was the work of a professor of statistics from Kolkata, Mahalanobis. In his model India stands alone. It buys nothing from the world and sells nothing to it. That is called a closed economy.
+N019 · It was the work of a professor of statistics from Kolkata, Mahalanobis. In his model India stands alone. It buys nothing from the world and sells nothing to it. That is called a closed economy.
 
 > 1 C: "Prof. P.C. MAHALANOBIS · assumes a CLOSED ECONOMY"
 
-N019 · So keep these two side by side. First the field, then the furnace. Harrod-Domar with the field, Mahalanobis with the furnace.
+N020 · So keep these two side by side. First the field, then the furnace. Harrod-Domar with the field, Mahalanobis with the furnace.
 
 > 1 C: "1st: field, Harrod-Domar · 2nd: furnace, Mahalanobis"
 
-N020 · A statement in the paper. The second plan was made by Mahalanobis, it wanted heavy industry, and its main interest was farming. Which part is wrong?
+N021 · A statement in the paper. The second plan was made by Mahalanobis, it wanted heavy industry, and its main interest was farming. Which part is wrong?
 
 > 1 C: "Which part about the second plan is wrong?" · H: 6 s
 
-N021 · The farming. That was the first plan.
+N022 · The farming. That was the first plan.
 
 > 1 C: "Farming = 1ST plan"
 
 ## The queue with the empty bags
 
-N022 · Then comes the sad picture. Nineteen sixty-six. The third plan wanted a country that could stand on its own feet. But there was a war with China, then a war with Pakistan, and then the rain did not come, two years in a row.
+N023 · Then comes the sad picture. Nineteen sixty-six. The third plan wanted a country that could stand on its own feet. But there was a war with China, then a war with Pakistan, and then the rain did not come, two years in a row.
 
 > 1 C: "3RD PLAN, 1961-66: self-reliance · two wars and a drought"
 
-N023 · There was simply no money for a fourth plan. For three years they only planned from one year to the next. Books call it the plan holiday.
+N024 · There was simply no money for a fourth plan. For three years they only planned from one year to the next. Books call it the plan holiday.
 
 > 1 C: "PLAN HOLIDAY: 1966-69 · three ANNUAL PLANS"
 
-N024 · It was not a holiday for anyone, by the way. In exactly these years the new wheat came to the fields, and the queues became shorter.
+N025 · It was not a holiday for anyone, by the way. In exactly these years the new wheat came to the fields, and the queues became shorter.
 
 > 1 C: "In the same years: the green revolution"
 
-N025 · The fourth plan, from nineteen sixty-nine, wanted growth with stability. And the fifth has two words that everybody in India knows. Garibi Hatao. Remove poverty.
+N026 · The fourth plan, from nineteen sixty-nine, wanted growth with stability. And the fifth has two words that everybody in India knows. Garibi Hatao. Remove poverty.
 
 > 1 C: "4TH, 1969-74: growth with stability · 5TH, 1974-78: "GARIBI HATAO""
 
-N026 · The fifth plan was stopped one year early, because a new government had come. That one tried the rolling plan, which we know from the wedding.
+N027 · The fifth plan was stopped one year early, because a new government had come. That one tried the rolling plan, which we know from the wedding.
 
 > 1 C: "5th plan ended a year early → ROLLING PLAN, 1978-80"
 
-N027 · Then the sixth and the seventh, in the nineteen eighties. Here the slow train gets faster. For the first time growth goes clearly over five per cent.
+N028 · Then the sixth and the seventh, in the nineteen eighties. Here the slow train gets faster. For the first time growth goes clearly over five per cent.
 
 > 1 C: "6TH, 1980-85 · 7TH, 1985-90: growth above 5%"
 
-N028 · For thirty years India had grown by about three and a half per cent, and people called it the Hindu rate of growth. These two plans broke it. The fifth had already come close to five.
+N029 · For thirty years India had grown by about three and a half per cent, and people called it the Hindu rate of growth. These two plans broke it. The fifth had already come close to five.
 
 > 1 C: "The 6th and 7th broke the "Hindu rate of growth""
 
-N029 · Two gaps on the string so far. Three years without a five-year plan in the sixties, and two years in the late seventies. What was the name of each?
+N030 · Two gaps on the string so far. Three years without a five-year plan in the sixties, and two years in the late seventies. What was the name of each?
 
 > 1 C: "1966-69? 1978-80?" · H: 9 s
 
-N030 · The plan holiday, and the rolling plan.
+N031 · The plan holiday, and the rolling plan.
 
 > 1 C: "PLAN HOLIDAY · ROLLING PLAN"
 
 ## The last pictures are in colour
 
-N031 · The next gap comes in nineteen ninety. The country has no foreign money left, and nobody can think five years ahead. Two annual plans again.
+N032 · The next gap comes in nineteen ninety. The country has no foreign money left, and nobody can think five years ahead. Two annual plans again.
 
 > 1 C: "1990-92: two ANNUAL PLANS (balance of payments crisis)"
 
-N032 · With the eighth plan, in nineteen ninety-two, a new time begins. The State no longer wants to build everything. It wants people to be healthy, and able to read.
+N033 · With the eighth plan, in nineteen ninety-two, a new time begins. The State no longer wants to build everything. It wants people to be healthy, and able to read.
 
 > 1 C: "8TH PLAN, 1992-97: HUMAN DEVELOPMENT, with the reforms"
 
-N033 · From there on, one idea comes back in the titles, growth must reach everybody. The ninth says growth with social justice. The eleventh says faster and more inclusive. Inclusive means that nobody is left outside the door.
+N034 · From there on, one idea comes back in the titles, growth must reach everybody. The ninth says growth with social justice. The eleventh says faster and more inclusive. Inclusive means that nobody is left outside the door.
 
 > 1 C: "9TH: growth with social justice · 11TH, 2007-12: faster, more INCLUSIVE growth"
 
-N034 · And the twelfth adds one more word, sustainable, meaning future generations should still have resources left. That was the last one, from twenty twelve to twenty seventeen.
+N035 · And the twelfth adds one more word, sustainable, meaning future generations should still have resources left. That was the last one, from twenty twelve to twenty seventeen.
 
 > 1 C: "12TH, 2012-17: faster, more inclusive and SUSTAINABLE · the LAST Five-Year Plan"
 
-N035 · Look at the wall now, from left to right. It begins with a field and a furnace. Then come the hungry years, and the promise to remove poverty. Then a faster train and a crisis. And at the end the word inclusive. Sixty-six years.
+N036 · Look at the wall now, from left to right. It begins with a field and a furnace. Then come the hungry years, and the promise to remove poverty. Then a faster train and a crisis. And at the end the word inclusive. Sixty-six years.
 
 > 1 C: "Field → furnace → empty bags → Garibi Hatao → faster → crisis → inclusive"
 
-N036 · Four pictures, and I tell you only what is on them. A steel plant. A poster that says remove poverty. A canal for wheat. And a report with the word sustainable in the title. Which plan is each?
+N037 · Four pictures, and I tell you only what is on them. A steel plant. A poster that says remove poverty. A canal for wheat. And a report with the word sustainable in the title. Which plan is each?
 
 > 1 C: "Steel plant · "remove poverty" · canal for wheat · "sustainable": which plans?" · H: 14 s
 
-N037 · The second, the fifth, the first, and the twelfth.
+N038 · The second, the fifth, the first, and the twelfth.
 
 > 1 C: "2nd · 5th · 1st · 12th"
 
 ## Did it help?
 
-N038 · Mythili holds the first and the last photograph next to each other. Did all this help? Anusuya does not answer with an opinion. She asks, how long did people live?
+N039 · Mythili holds the first and the last photograph next to each other. Did all this help? Anusuya does not answer with an opinion. She asks, how long did people live?
 
 > 1 C: "Did it help? Look at how long people lived"
 
-N039 · At the beginning an Indian could expect to live thirty-one years. At the end of the twelfth plan it was sixty-eight.
+N040 · At the beginning an Indian could expect to live thirty-one years. At the end of the twelfth plan it was sixty-eight.
 
 > 1 C: "LIFE EXPECTANCY: 31.4 years → 68.4 years"
 
-N040 · Of a hundred people eighteen could read. Then seventy-four.
+N041 · Of a hundred people eighteen could read. Then seventy-four.
 
 > 1 C: "LITERACY: 18% → 74%"
 
-N041 · And the harvest became six times as large. The country that once lived from ship to mouth now fills its own stores.
+N042 · And the harvest became six times as large. The country that once lived from ship to mouth now fills its own stores.
 
 > 1 C: "FOODGRAINS: 45 → 272 million tonnes (2016-17) · 357.7 million tonnes (2024-25)"
 
-N042 · Something else came too. Steel and power, medicines, the great technical institutes, a rocket that flies to the moon. But poverty came down more slowly than promised, and factories never absorbed all the workers leaving the fields.
+N043 · Something else came too. Steel and power, medicines, the great technical institutes, a rocket that flies to the moon. But poverty came down more slowly than promised, and factories never absorbed all the workers leaving the fields.
 
 > 1 C: "Steel, power, pharma, IITs, IIMs, ISRO · but slow on poverty and factory jobs"
 
 ## Who switched off the light?
 
-N043 · And then came the end of the old office. On the first of January twenty fifteen a new one took its place.
+N044 · And then came the end of the old office. On the first of January twenty fifteen a new one took its place.
 
 > 1 C: "1 JANUARY 2015: the Planning Commission is replaced"
 
-N044 · NITI Aayog. In Hindi niti means policy. But the letters also stand for something in English, and that is worth two marks. National Institution for Transforming India.
+N045 · NITI Aayog. In Hindi niti means policy. But the letters also stand for something in English, and that is worth two marks. National Institution for Transforming India.
 
 > 1 C: "NITI = NATIONAL INSTITUTION FOR TRANSFORMING INDIA"
 
-N045 · Neither the old nor the new one is in the Constitution. And there is no law of Parliament for them either. The government made both by a simple decision, a cabinet resolution.
+N046 · Neither the old nor the new one is in the Constitution. And there is no law of Parliament for them either. The government made both by a simple decision, a cabinet resolution.
 
 > 1 C: "Both: by GOVERNMENT RESOLUTION · not constitutional, not statutory"
 
-N046 · And who has the chair? In both, the Prime Minister. Not because he was elected to it, but because he is Prime Minister. This is called ex officio.
+N047 · And who has the chair? In both, the Prime Minister. Not because he was elected to it, but because he is Prime Minister. This is called ex officio.
 
 > 1 C: "Chairperson: the PRIME MINISTER, EX OFFICIO (because of his office)"
 
-N047 · So what is different? The old one planned from the top, and it had a purse. The states came to Delhi and asked. The new one has no purse at all.
+N048 · So what is different? The old one planned from the top, and it had a purse. The states came to Delhi and asked. The new one has no purse at all.
 
 > 1 C: "Old: top-down, gave money. New: advises, NO FUNDS"
 
-N048 · It is a think tank. A house where people think, compare and advise. That is why the most popular question of this whole class sounds like this. Which of these is not the work of NITI Aayog? And the answer is, to give money to the states.
+N049 · It is a think tank. A house where people think, compare and advise. That is why the most popular question of this whole class sounds like this. Which of these is not the work of NITI Aayog? And the answer is, to give money to the states.
 
 > 1 C: "THINK TANK · NOT its work: allocating funds to the States"
 
-N049 · What is its work, then? To find a common aim, together with the states. To begin the plan in the village and go up from there. To see that the safety of the nation is not forgotten, and that nobody weak is left behind.
+N050 · What is its work, then? To find a common aim, together with the states. To begin the plan in the village and go up from there. To see that the safety of the nation is not forgotten, and that nobody weak is left behind.
 
 > 1 C: "Shared vision with the States · plans from the village up · national security in economic policy · weaker sections"
 
-N050 · The Centre and the states work as partners, not as master and servant. The name for that is cooperative federalism.
+N051 · The Centre and the states work as partners, not as master and servant. The name for that is cooperative federalism.
 
 > 1 C: "COOPERATIVE FEDERALISM: Centre and States as partners"
 
-N051 · That is why it has a governing council. All chief ministers sit there, those of the union territories too, and the lieutenant governors.
+N052 · That is why it has a governing council. All chief ministers sit there, those of the union territories too, and the lieutenant governors.
 
 > 1 C: "GOVERNING COUNCIL: Prime Minister · Chief Ministers of States and UTs · Lieutenant Governors and Administrators"
 
-N052 · For daily work there is a vice-chairperson, some members, and a CEO, whom the Prime Minister appoints.
+N053 · For daily work there is a vice-chairperson, some members, and a CEO, whom the Prime Minister appoints.
 
 > 1 C: "Vice-Chairperson · members · CEO · Team India Hub · Knowledge and Innovation Hub"
 
-N053 · A chief minister writes, dear NITI Aayog, please send us the money for our hospital. What must they answer?
+N054 · Under them there are two workrooms. One works with the states, that is Team India. The other one collects knowledge and new ideas, the knowledge and innovation hub.
+
+> 1 C: "two hubs: TEAM INDIA HUB (states) · KNOWLEDGE AND INNOVATION HUB"
+
+N055 · For questions that touch only some states there are regional councils, and experts come as special invitees.
+
+> 1 C: "REGIONAL COUNCILS · SPECIAL INVITEES"
+
+N056 · A chief minister writes, dear NITI Aayog, please send us the money for our hospital. What must they answer?
 
 > 1 C: ""Please send the money for our hospital"" · H: 6 s
 
-N054 · That they cannot. They may help him with advice. For the money he must go to the finance ministry.
+N057 · That they cannot. They may help him with advice. For the money he must go to the finance ministry.
 
 > 1 C: "No funds. Advice only"
 
 ## Fifteen, seven, three
 
-N055 · If there are no more five-year plans, what is there? Mythili puts up three new cards, a large one, a middle one and a small one.
+N058 · If there are no more five-year plans, what is there? Mythili puts up three new cards, a large one, a middle one and a small one.
 
 > 1 C: "Instead of Five-Year Plans?"
 
-N056 · The large one looks fifteen years ahead. That is the vision, the dream. The middle one is for seven years, the strategy, the way there. And the small one is for three years, an action agenda, the things to do now.
+N059 · The large one looks fifteen years ahead. That is the vision, the dream. The middle one is for seven years, the strategy, the way there. And the small one is for three years, an action agenda, the things to do now.
 
 > 1 C: "15-YEAR VISION · 7-YEAR STRATEGY · 3-YEAR ACTION AGENDA"
 
-N057 · A dream, a way, and a list for the kitchen door. The longer it is, the less exact.
+N060 · A dream, a way, and a list for the kitchen door. The longer it is, the less exact.
 
 > 1 C: "The dream · the way · the list"
 
-N058 · NITI Aayog also runs some things of its own. Its best known one is the Aspirational Districts Programme. It took the districts that had been left behind, a hundred and fifteen at the start, and measures every month if children there learn to read and get their vaccines.
+N061 · NITI Aayog also runs some things of its own. Its best known one is the Aspirational Districts Programme. It took the districts that had been left behind, a hundred and fifteen at the start, and measures every month if children there learn to read and get their vaccines.
 
 > 1 C: "ASPIRATIONAL DISTRICTS PROGRAMME: 5 January 2018 · 115 districts"
 
-N059 · Another brings a room with tools and small computers into schools, so that children can invent something. The Atal Innovation Mission.
+N062 · Another brings a room with tools and small computers into schools, so that children can invent something. The Atal Innovation Mission.
 
 > 1 C: "ATAL INNOVATION MISSION (AIM): innovation and entrepreneurship"
 
-N060 · And it compares the states with each other in health and many other things, called competitive federalism. If your neighbour is better than you, you run faster.
+N063 · For grown-up founders it has Atal incubation centres. And there is a platform for women who want to start a business, the Women Entrepreneurship Platform.
+
+> 1 C: "ATAL INCUBATION CENTRES · WOMEN ENTREPRENEURSHIP PLATFORM (WEP)"
+
+N064 · And it compares the states with each other in health and many other things, called competitive federalism. If your neighbour is better than you, you run faster.
 
 > 1 C: "Indices that compare the States · National Multidimensional Poverty Index · Women Entrepreneurship Platform"
 
-N061 · It also says how a good government should be. There are seven points, and in fact they describe a good branch manager. For the people. Acting before the trouble comes. Asking everybody to join in.
+N065 · It also says how a good government should be. There are seven points, and in fact they describe a good branch manager. For the people. Acting before the trouble comes. Asking everybody to join in.
 
 > 1 C: "7 PILLARS: pro-people · pro-activity · participation ..."
 
-N062 · Empowering women, leaving nobody out, equal opportunity for everyone, and transparency like an open book.
+N066 · Empowering women, leaving nobody out, equal opportunity for everyone, and transparency like an open book.
 
 > 1 C: "... empowering women · inclusion · equality of opportunity · TRANSPARENCY"
 
-N063 · Back to the three papers of NITI Aayog for a moment. Is the seven-year paper the vision, or the strategy?
+N067 · Back to the three papers of NITI Aayog for a moment. Is the seven-year paper the vision, or the strategy?
 
 > 1 C: "Seven years: vision or strategy?" · H: 6 s
 
-N064 · The strategy. The vision is the long one, fifteen years.
+N068 · The strategy. The vision is the long one, fifteen years.
 
 > 1 C: "7 years = STRATEGY · 15 years = VISION"
 
 ## Surat, Tapi National Bank
 
-N065 · Now to Surat, to Tapi National Bank. Hiren has written a quiz for the staff, and Parveen reads his answers before the staff does.
+N069 · Now to Surat, to Tapi National Bank. Hiren has written a quiz for the staff, and Parveen reads his answers before the staff does.
 
 > 1 C: "Tapi National Bank, Surat: a quiz for Friday"
 
-N066 · Question one. Who is the chairperson of NITI Aayog? He has written, the finance minister, because it is about money. What is right?
+N070 · Question one. Who is the chairperson of NITI Aayog? He has written, the finance minister, because it is about money. What is right?
 
 > 1 C: "Chairperson: the finance minister?" · H: 6 s
 
-N067 · The Prime Minister. And it is not even about money.
+N071 · The Prime Minister. And it is not even about money.
 
 > 1 C: "PRIME MINISTER"
 
-N068 · Question two. NITI Aayog was created by a law of Parliament. How was it really created?
+N072 · Question two. NITI Aayog was created by a law of Parliament. How was it really created?
 
 > 1 C: ""Created by a law of Parliament"?" · H: 6 s
 
-N069 · By a cabinet resolution, on the first of January twenty fifteen.
+N073 · By a cabinet resolution, on the first of January twenty fifteen.
 
 > 1 C: "CABINET RESOLUTION, 1 January 2015"
 
-N070 · Question three. The first plan built steel plants, after the Mahalanobis model. Two things are wrong. What should it say?
+N074 · Question three. The first plan built steel plants, after the Mahalanobis model. Two things are wrong. What should it say?
 
 > 1 C: ""The first plan: steel, Mahalanobis"" · H: 8 s
 
-N071 · The first plan was for farming, and it followed the Harrod-Domar model.
+N075 · The first plan was for farming, and it followed the Harrod-Domar model.
 
 > 1 C: "1st: agriculture · HARROD-DOMAR"
 
-N072 · And the last one. The Atal Innovation Mission belongs to the ministry for small industries. Does it?
+N076 · And the last one. The Atal Innovation Mission belongs to the ministry for small industries. Does it?
 
 > 1 C: "Atal Innovation Mission: whose is it?" · H: 6 s
 
-N073 · No, it belongs to NITI Aayog.
+N077 · No, it belongs to NITI Aayog.
 
 > 1 C: "NITI AAYOG"
 
 ## Five questions, the way the paper asks them
 
-N074 · Five now, as they come in the paper. First. Which institution did NITI Aayog replace?
+N078 · Five now, as they come in the paper. First. Which institution did NITI Aayog replace?
 
 > 1 C: "1. NITI Aayog replaced ...?" · H: 6 s
 
-N075 · The Planning Commission.
+N079 · The Planning Commission.
 
 > 1 C: "PLANNING COMMISSION"
 
-N076 · Second. What do the four letters of NITI stand for?
+N080 · Second. What do the four letters of NITI stand for?
 
 > 1 C: "2. The full form of NITI?" · H: 7 s
 
-N077 · National Institution for Transforming India.
+N081 · National Institution for Transforming India.
 
 > 1 C: "NATIONAL INSTITUTION FOR TRANSFORMING INDIA"
 
-N078 · Third. Three times the sequence of five-year plans had a gap, because the country had to wait. In which decade was each of them?
+N082 · Third. Three times the sequence of five-year plans had a gap, because the country had to wait. In which decade was each of them?
 
 > 1 C: "3. Three gaps: which decades?" · H: 9 s
 
-N079 · The sixties, the seventies, and the early nineties.
+N083 · The sixties, the seventies, and the early nineties.
 
 > 1 C: "1966-69 · 1978-80 · 1990-92"
 
-N080 · Fourth. Who approved the five-year plans in the old days?
+N084 · Fourth. Who approved the five-year plans in the old days?
 
 > 1 C: "4. Who approved the plans?" · H: 6 s
 
-N081 · The National Development Council.
+N085 · The National Development Council.
 
 > 1 C: "NATIONAL DEVELOPMENT COUNCIL"
 
-N082 · Fifth. How many districts were in the Aspirational Districts Programme when it began?
+N086 · Fifth. How many districts were in the Aspirational Districts Programme when it began?
 
 > 1 C: "5. Aspirational Districts: how many?" · H: 6 s
 
-N083 · One hundred and fifteen.
+N087 · One hundred and fifteen.
 
 > 1 C: "115"
 
 ## From memory
 
-N084 · The string is full. Turn your back to the wall. What did the very first plan care about, and which one was the last?
+N088 · The string is full. Turn your back to the wall. What did the very first plan care about, and which one was the last?
 
 > 1 M: SIXTY-SIX YEARS → BEFORE: Visvesvaraya 1934 · Nehru's committee 1938 · Bombay Plan 1944 → 1st: farming · 2nd: heavy industry · 3rd: wars, drought · holiday 1966-69 · 5th: Garibi Hatao · rolling 1978-80 · 6th, 7th: above 5% · 1990-92 · 8th: human development · 11th inclusive · 12th sustainable → NITI AAYOG 2015: think tank, no funds · PM · 15, 7, 3 · H: 9 s
 
-N085 · It cared about farming. And the last was the twelfth, the one with the word sustainable.
+N089 · It cared about farming. And the last was the twelfth, the one with the word sustainable.
 
 > 1 C: "1st: agriculture · 12th: sustainable"
 
-N086 · What do we call it when the Centre and the states work as partners?
+N090 · What do we call it when the Centre and the states work as partners?
 
 > 1 C: "Centre and States as partners?" · H: 6 s
 
-N087 · Cooperative federalism.
+N091 · Cooperative federalism.
 
 > 1 C: "COOPERATIVE FEDERALISM"
 
-N088 · And how long did a person live, on average, when it all began?
+N092 · And how long did a person live, on average, when it all began?
 
 > 1 C: "Life expectancy at the start?" · H: 6 s
 
-N089 · Thirty-one years. Nobody in this room would have met Deshraj.
+N093 · Thirty-one years. Nobody in this room would have met Deshraj.
 
 > 1 C: "About 31 years"
 
-N090 · One question to take home with you. A bank also has its own little plan each year, and the government has a hand in it. Of a hundred rupees that we lend, how many must go to people whom banks would rather forget?
+N094 · One question to take home with you. A bank also has its own little plan each year, and the government has a hand in it. Of a hundred rupees that we lend, how many must go to people whom banks would rather forget?
 
 > 1 C: "Of every Rs 100 lent, how much must go to the priority sectors?"
 
-N091 · Deshraj has found one more photograph, behind the shelf. A thin young man with a very large collar, at the counter of this branch. He will not let us hang it up.
+N095 · Deshraj has found one more photograph, behind the shelf. A thin young man with a very large collar, at the counter of this branch. He will not let us hang it up.
 
 > 1 C: "One photograph stays off the wall"

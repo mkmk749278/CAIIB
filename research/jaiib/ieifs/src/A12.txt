@@ -58,6 +58,7 @@ Deshraj has something to tell about this bridge. First the road office made a fi
 All of India laughs about that, and pays for it. In October twenty twenty-one something was done about it, and you must know its name. PM GatiShakti. Past papers have asked for it more than forty times. || PM GATISHAKTI: launched 13 OCTOBER 2021
 It is not a new fund, and it is not a building company. It is one large digital map. Sixteen ministries put their plans on it, roads, rails, pipes, cables. So each one sees what the others want to do. || One digital platform · 16 MINISTRIES plan together
 The map is made of layers from satellites, like glass plates on top of each other. This is called a GIS, a geographic information system. An institute with the name BISAG-N builds it. || GIS map, built by BISAG-N
+Gati Shakti began in October twenty twenty-one, and seven engines pull it. Roads, railways, airports and ports are four. Then mass transport, waterways, and the storehouses of logistics. || PM GATI SHAKTI: 13 OCTOBER 2021 · 7 ENGINES: ROADS · RAILWAYS · AIRPORTS · PORTS · MASS TRANSPORT · WATERWAYS · LOGISTICS
 And who keeps the sixteen together? Not the road ministry, and not NITI Aayog. It is the department for industry, the same one that recognises startups. DPIIT. || Coordinated by DPIIT, Ministry of Commerce and Industry
 A colleague says, GatiShakti is a programme of the road ministry for new highways. Which two mistakes has he made? || "The road ministry's programme for highways": two mistakes? || 9
 It is coordinated by DPIIT. And it is not only for highways, it is a common plan of sixteen ministries. || DPIIT · 16 ministries, all kinds of infrastructure
@@ -66,6 +67,8 @@ Next, the tower with the red lamp. Many people here are afraid of it. They say, 
 For them the telecom department has a website. You type in your place, and you see each tower, and if its radiation is within the limit. Tarang Sanchar. Tarang is a wave. || TARANG SANCHAR: portal of the DEPARTMENT OF TELECOMMUNICATIONS · towers and EMF radiation
 In this field there are three more things to know. Foreigners may own a telephone company completely, without asking the government first. || Telecom: 100% FOREIGN DIRECT INVESTMENT, automatic route
 There is PM-WANI, public wireless internet from small shops. And there is BharatNet, a glass fibre cable to the village councils. || PM-WANI: public Wi-Fi · BHARATNET (earlier NOFN): optical fibre to gram panchayats
+On these lines run your UPI payments and your mobile bank. Without the cable there is no digital bank in the village. || telecom → UPI, MOBILE BANKING, e-KYC
+And factories that build telephone equipment in India get a reward from the state, the PLI scheme. || PLI scheme for TELECOM
 To the villages, note that. A wrong option says, to the large cities. || BharatNet is for VILLAGES, not for metros
 You live next to a new tower and want to know its radiation. Which portal do you open? || The radiation of a tower: which portal? || 6
 Tarang Sanchar. || TARANG SANCHAR
@@ -77,6 +80,7 @@ In wind it is fourth. That makes a good trap, because three, three and three wou
 By twenty thirty, five hundred gigawatt are to come from sources that need no coal and no oil. And by twenty seventy, India wants to put no more harmful gas into the air than nature can take out again. That is called net zero. || 500 GW non-fossil by 2030 · NET ZERO by 2070
 But the sun has one fault. It goes down. While it is dark here, it is noon somewhere else. So why not connect all countries with one cable, and send the sunlight around the world? || When it is dark here, it is day somewhere else
 India proposed that, at the first meeting of the solar alliance. One Sun, One World, One Grid. A grid is a network of power lines. || OSOWOG = ONE SUN ONE WORLD ONE GRID · International Solar Alliance
+That was in twenty eighteen. Later Britain joined the idea, with its own plan for green grids. || proposed 2018 · joined with the UK's GREEN GRIDS INITIATIVE
 And small things count too. Pannalal has his panels on the roof now. The programme is called PM Surya Ghar. It wants to reach one crore homes, with up to three hundred units a month for free. || PM SURYA GHAR: 1 crore homes · up to 300 units free a month · subsidy Rs 30,000 to 78,000
 One statement says that India is third in wind. Another says that electricity is a primary energy. What do you make of the two? || "India is 3rd in wind" · "electricity is primary energy" || 9
 Both are wrong. In wind India is fourth, and electricity is secondary energy. || Wind: 4th · electricity: SECONDARY

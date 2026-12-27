@@ -1,0 +1,111 @@
+# C03 · "She does not read, she divides" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: C2.1 to C2.4, C2.6 (what a ratio is; groups; uses; limits; who looks at which).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module C · May / June 2027 · rules as on 31 December 2026". RBI (Commercial Banks) Credit Facilities Directions, 2025; the rest is general knowledge.
+- Story: Porunai Bank, Tenkasi: Zakira, Thenmozhi, Sankari, Ponnusamy. Case: Uppanar Bank, Sirkazhi: Renuka, Haneef.
+- Greeting / goodbye: fresh for C03.
+===
+## Opening
+Two shops ask for a loan. One made four lakh profit, the other made two. Which one is better? || JAIIB Accounting & Financial Management for Bankers · Module C · May / June 2027 · Rules as on 31 December 2026
+The first, says Thenmozhi quickly. Then Zakira tells her that the first one sold for eighty lakh and the second for ten. || shop 1: profit 4 of sales 80 lakh · shop 2: profit 2 of sales 10 lakh
+Now the first one keeps five paise of each rupee, and the second one twenty. A figure alone says nothing. Two figures, divided, begin to talk. || 4 ÷ 80 = 5% · 2 ÷ 10 = 20%
+That is a ratio, and today you learn how to sort them, what they are good for, and when they lie. || 1 what a RATIO is · 2 the GROUPS · 3 the USES · 4 the LIMITS · 5 WHO looks at which
+## Three ways to say it
+A ratio puts two figures of the accounts in relation to each other. And they must have something to do with each other. || RATIO: relation between TWO RELATED figures
+Sales divided by the number of windows is a calculation, but not a ratio that helps anybody. || no link → no meaning
+You can write it in three ways. As a proportion, two to one. As a percentage, twenty per cent. Or as times, six times a year. || PROPORTION 2 : 1 · PERCENTAGE 20% · TIMES 6 times
+The stock was sold six times in a year. Which way is that? || stock sold 6 TIMES a year: which way? || 6
+Times, a rate. || TIMES
+And even a good ratio is lonely. Twenty per cent, is that much? You must compare it. || one ratio alone says LITTLE
+With last year, inside the firm. With the neighbour, between firms. Or with your own plan. || compare: LAST YEARS (intra-firm) · OTHER FIRMS (inter-firm) · the BUDGET
+## Sorting them by paper
+How do we bring order into forty ratios? There are two ways. The old one asks only, on which paper did I find the two figures? || TRADITIONAL grouping: by STATEMENT
+Both in the balance sheet, then it is a balance sheet ratio. Current assets and current liabilities, for example. || both from the BALANCE SHEET: current ratio, debt-equity
+Both in the profit and loss account, like profit and sales. A profit and loss ratio. || both from the PROFIT AND LOSS: gross profit, net profit ratio
+And one figure from here, one from there. A composite ratio. Sales come from one paper, stock from the other. || one from EACH: COMPOSITE (mixed): turnover ratios, return on capital
+Net profit divided by sales. Which of the three? || NET PROFIT ÷ SALES: which group? || 6
+A profit and loss ratio. || PROFIT AND LOSS ratio
+Sales divided by fixed assets? || SALES ÷ FIXED ASSETS: which group? || 6
+Composite. || COMPOSITE
+## Sorting them by question
+The second way is the one that you need in the bank. It asks, what do I want to know? And there are five questions. || FUNCTIONAL grouping: by PURPOSE
+Can she pay her bills this month? Liquidity. Current ratio and quick ratio. || 1. LIQUIDITY: CURRENT RATIO, QUICK RATIO
+Can she carry her debts for years? Solvency, also called leverage. Debt to equity, and the two coverage ratios. || 2. SOLVENCY (LEVERAGE): DEBT-EQUITY · DEBT TO TOTAL ASSETS · INTEREST COVERAGE · DEBT SERVICE COVERAGE (DSCR)
+How fast does she turn her goods into money? Activity, or turnover. || 3. ACTIVITY (TURNOVER, EFFICIENCY)
+Here you find the turnover of stock, of debtors, of creditors, of fixed assets and of total assets. || INVENTORY · DEBTORS · CREDITORS · FIXED ASSETS · TOTAL ASSETS turnover
+Does she earn? Profitability. Gross profit, net profit, the operating ratio, the return on capital and on equity. || 4. PROFITABILITY: GROSS, NET PROFIT · OPERATING RATIO · RETURN ON CAPITAL EMPLOYED · RETURN ON EQUITY
+And the fifth one is only for shares on the exchange. What does the market say? || 5. MARKET (VALUATION): earnings per share · price-earnings · dividend yield · payout
+Now the paper turns this into a game, find the stranger. Debt-equity, interest coverage, quick ratio, debt to total assets. Which one is not a solvency ratio? || Debt-equity · interest coverage · QUICK · debt to total assets: NOT solvency? || 9
+The quick ratio. It is liquidity. || QUICK RATIO = LIQUIDITY
+Stock turnover, debtors turnover, debt-equity. Which one is not an activity ratio? || Stock turnover · debtors turnover · DEBT-EQUITY: NOT activity? || 7
+Debt-equity. || DEBT-EQUITY = SOLVENCY
+Liquidity, solvency, expenditure, profitability. Which group does not exist? || Liquidity · solvency · EXPENDITURE · profitability: which is NOT a group? || 7
+Expenditure ratios. || EXPENDITURE ratios ✗
+And the operating ratio, to which group does it belong? || OPERATING RATIO: which group? || 6
+Profitability. || PROFITABILITY
+## What they are good for
+Ponnusamy looks over his glasses. In my time we smelled a bad firm, he says. A ratio is a nose that everybody can use. || uses of ratios
+It makes a long account short. It shows which way the firm is going, over five years. || SIMPLIFY accounts · show the TREND
+It lets you compare a small shop with a large one. It helps you to plan. And it warns early. || COMPARE firms · PLAN and forecast · EARLY WARNING
+But it shows only the fever, not the illness. Why does the ratio sink? For that you have to go to the shop. || shows SYMPTOMS, not CAUSES
+The Reserve Bank uses them too. If a bank lends to a real estate trust, a REIT, its board must have fixed which debt service coverage it wants to see. || lending to REITs / InvITs: BOARD-APPROVED policy with DSCR benchmark
+The Reserve Bank does not give one number for everybody. || RBI prescribes NO single DSCR number
+And for large projects the bank keeps an electronic record, with debt-equity and coverage. If they change, it must be corrected within fifteen days. || PROJECT FINANCE: electronic database: D/E, DSCR · changes within 15 DAYS
+One more thing for the exporters. The bank calculates a highest amount of working capital, but a genuine export order may go above it. || EXPORT credit: additional need met even ABOVE the calculated maximum (MPBF)
+A change in a large project's figures, within how many days into the record? || PROJECT data changed: update within? || 6
+Fifteen days. || 15 DAYS
+## When they lie
+On the thirtieth of March a trader pays back half of what he owes. On the second of April he borrows it all again. || paid on 30 March · borrowed again on 2 April
+On the thirty-first his balance sheet looked wonderful. This is window dressing. || WINDOW DRESSING: the accounts made pretty for ONE day
+It is a limitation of ratios, and it is asked a lot. Against it you look at averages, and at what happened in April. || check: AVERAGES · cash flow · April
+Second, the old prices. A factory from nineteen ninety stands in the books for almost nothing. So its sales look huge for so little factory. || HISTORICAL COST: ignores INFLATION: old assets look too productive
+Third, the rules of counting. One firm values its stock first in, first out. The other one takes an average. Can you compare their ratios? || firm A: FIFO · firm B: weighted AVERAGE: comparable? || 7
+Not fairly. || NOT meaningful
+So what must two firms have in common, before you compare them? || essential condition for a fair COMPARISON? || 8
+The same accounting policies. || SAME ACCOUNTING POLICIES
+And fourth, no ratio tells you that the owner drinks, or that everybody loves the pickles. || no QUALITATIVE facts: management, brand
+Window dressing, comparing two firms, comparing two years. Which one is a limitation? || WINDOW DRESSING · inter-firm comparison · intra-firm comparison: which is a LIMITATION? || 7
+Window dressing. The other two are uses. || WINDOW DRESSING
+## Who looks where?
+Everybody who reads the accounts has another worry, and so another ratio. || each READER, another RATIO
+The garlic dealer gives thirty days. He only wants to know, can she pay soon? Liquidity. || SUPPLIER, short-term lender → LIQUIDITY
+We give her money for the stock, a working capital loan. Which ratio do we look at first? || WORKING CAPITAL loan: which ratio first? || 7
+The current ratio. || CURRENT RATIO
+But for the machine we wait for seven years. Will she earn enough each year for the instalment and the interest? || TERM LOAN, 7 years: enough each year?
+So which one is now the most important? || TERM LOAN: the most important ratio? || 8
+The debt service coverage ratio. || DEBT SERVICE COVERAGE RATIO (DSCR)
+Someone who buys a share looks at the return on equity and at the price-earnings ratio. || INVESTOR → RETURN ON EQUITY, earnings per share, PRICE-EARNINGS
+And the owner inside looks at the turnover of stock and the operating ratio, for these she can change herself. || MANAGEMENT → TURNOVER ratios, OPERATING RATIO, return on capital
+If a bank lends to a housing finance company, it looks at long-term debt to equity, at the past, and at how well that company gets its own loans back. || loan to a HOUSING FINANCE company: LONG-TERM DEBT-EQUITY · track record · RECOVERY
+## Sirkazhi, Uppanar Bank
+Now let us test you between two rivers and a temple tank. At Uppanar Bank in Sirkazhi, Renuka divides, and Haneef asks. || Uppanar Bank, Sirkazhi
+A rice mill wants cash for three months, for paddy. Haneef calculates only the debt-equity ratio. || cash for 3 MONTHS · only DEBT-EQUITY checked
+Which group did he forget? || which GROUP is missing? || 7
+Liquidity. || LIQUIDITY
+Mill A writes off its machines in equal parts, mill B on the reduced balance. Renuka compares their profit ratios without a word. || straight line ↔ written down value
+Is it fair? || Fair? || 6
+No. The accounting policies differ. || NO: different POLICIES
+A shop has a net profit of three lakh and sales of sixty lakh. How many per cent? || net profit 3 lakh · sales 60 lakh = ? || 9
+Five per cent. || 3 ÷ 60 = 5%
+And is this a ratio of the balance sheet? || a BALANCE SHEET ratio? || 6
+No. Of the profit and loss account. || NO: PROFIT AND LOSS
+## Five questions, the way the paper asks them
+Sankari still waits outside with her folder, so let us be quick. First. Which ratios show whether a firm can pay in the short term? || 1. SHORT-TERM paying power: which ratios? || 7
+Liquidity ratios. || LIQUIDITY: CURRENT, QUICK
+Second. Stock turnover belongs to which group? || 2. STOCK TURNOVER: which group? || 6
+Activity. || ACTIVITY (TURNOVER)
+Third. Which ratio does a term lender need most? || 3. TERM LENDER: which ratio? || 6
+Debt service coverage. || DSCR
+Fourth. What is it called when the accounts are made pretty for the last day? || 4. Accounts made pretty for one day: called? || 6
+Window dressing. || WINDOW DRESSING
+Fifth. What must be the same, if you want to compare two firms? || 5. To COMPARE firms: the same what? || 6
+The accounting policies. || ACCOUNTING POLICIES
+## From memory
+Push the folder aside and draw it from your head. || M: RATIO: 2 related figures: proportion, %, times → by PAPER: balance sheet · profit and loss · composite → by QUESTION: LIQUIDITY · SOLVENCY · ACTIVITY · PROFITABILITY · MARKET → uses: trend, compare, warn → lies: window dressing, old prices, other policies, no quality → supplier: liquidity · term lender: DSCR · investor: ROE, P/E
+Which five questions can a ratio answer? || the FIVE functional groups? || 13
+Liquidity, solvency, activity, profitability and market value. || LIQUIDITY · SOLVENCY · ACTIVITY · PROFITABILITY · MARKET
+And which two limits do ratios have? || two LIMITS? || 9
+Window dressing, and old prices. || WINDOW DRESSING · HISTORICAL COST
+Come in, Sankari. She puts the folder down, and her hands smell of mustard oil. || Sankari's folder
+Zakira opens it and asks the shortest question that a bank has. Can you pay on Monday? || next: LIQUIDITY: CURRENT and QUICK ratio

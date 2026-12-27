@@ -15,6 +15,7 @@ There is one sum in it that has been in the exam many times, and we do it with r
 First, what do we call stock, or inventory? Three things: finished goods like jars ready for sale, work in progress like pickle still in the barrel, and raw materials like limes, oil and salt waiting to be used. || INVENTORY: FINISHED goods · WORK IN PROGRESS · RAW MATERIALS and supplies
 And now four things that A-S two does not touch, because other rules exist for them. || AS 2 does NOT apply to:
 A half-built bridge of a contractor. The unfinished work of a service firm, say a lawyer. Shares and bonds that a dealer holds. And animals, crops and forest produce with the farmer. || CONSTRUCTION work in progress · SERVICE providers' work · SHARES, DEBENTURES · LIVESTOCK, farm and forest produce
+Oil and ores from the ground do not belong to it either. || also not: MINERAL OILS, ORES, GASES
 So ask, is this a thing that somebody makes and sells in his normal trade? Then A-S two. || Goods made or held for normal SALE → AS 2
 Finished goods in a shop. Does A-S two apply? || Finished goods in a shop: AS 2? || 6
 Yes. || YES
@@ -45,6 +46,7 @@ Then the eighty that are left are from January. Eighty times ten is eight hundre
 And the cost of the sold ones is a hundred at twelve, and twenty at ten. One thousand four hundred. || LIFO cost of sales: 100 × 12 + 20 × 10 = Rs 1,400
 You see it. The same jars, but the stock is nine hundred and sixty or eight hundred. When prices rise, LIFO makes the cost of goods sold higher, so both closing stock and profit look lower. || PRICES RISE: LIFO → LOWER stock, LOWER profit
 That is why it is not allowed in India. A-S two allows only two ways, FIFO and the weighted average. || AS 2 allows: FIFO · WEIGHTED AVERAGE · LIFO NOT allowed
+It is the same in Ind A-S two, and in the rest of the world. And it holds for half-finished goods too. || LIFO ✗ in AS 2, Ind AS 2, IFRS · also for WORK-IN-PROGRESS
 America still allows LIFO. That is where the trap comes from. || US rules: LIFO allowed
 And the weighted average? Mix all jars. Two thousand two hundred rupees for two hundred jars, that is eleven for each. || WEIGHTED AVERAGE: 2,200 ÷ 200 = Rs 11
 Eighty times eleven is eight hundred and eighty. It lies in the middle. || 80 × 11 = Rs 880

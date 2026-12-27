@@ -60,7 +60,7 @@ N012 · Suppose she pays over two years, and pays twenty thousand more for that.
 
 > 1 C: "PAID LATER: the extra = INTEREST, not cost"
 
-N013 · And when the machine is old and stands in the yard for sale? Then it is shown at the book value or at what she would get for it, the lower one.
+N013 · And when the machine is old and stands in the yard for sale? Then it is shown at its book value, meaning what it stands at in the books, or at what she would get for it, whichever is lower.
 
 > 1 C: "RETIRED, held for sale: LOWER of book value and NRV"
 
@@ -90,7 +90,7 @@ N019 · Six lakh eighty thousand. Training stays out.
 
 ## A-S sixteen: the interest
 
-N020 · Now to the loan, under A-S sixteen, borrowing costs. Sankari pays us interest. Usually interest is a cost of the year, and that is all.
+N020 · Now to the loan, under A-S sixteen, borrowing costs. Sankari pays interest to the bank on this loan. Usually interest is a cost of the year, and that is all.
 
 > 1 C: "BORROWING COSTS: normally a cost of the YEAR"
 
@@ -140,7 +140,7 @@ N031 · No.
 
 ## A-S twenty-six: things you cannot touch
 
-N032 · You can knock on this machine. You cannot knock on a patent. But both can be worth money. A-S twenty-six is for intangible assets, assets without a body.
+N032 · You can knock on this machine. You cannot knock on a patent. But both can be worth money. A-S twenty-six is for intangible assets, meaning assets that you cannot physically touch.
 
 > 1 C: "TANGIBLE: land, machine ↔ INTANGIBLE: PATENT · COPYRIGHT · SOFTWARE · TRADEMARK"
 
@@ -156,7 +156,7 @@ N035 · If two companies join, that is A-S fourteen, amalgamation. The goodwill 
 
 > 1 C: "AS 14, AMALGAMATION: goodwill written off, normally within 5 YEARS"
 
-N036 · And if a parent company buys a subsidiary, that is A-S twenty-one. If it pays more than its share is worth, the goodwill stands in the group's balance sheet.
+N036 · And if a big parent company buys control of another company, its subsidiary, that is A-S twenty-one. If it pays more than its share is worth, the goodwill stands in the combined group's balance sheet.
 
 > 1 C: "AS 21: price paid − share of equity = GOODWILL in the CONSOLIDATED balance sheet"
 
@@ -202,7 +202,7 @@ N046 · On the day of the deal you take the rate of that day. Ninety rupees, so 
 
 > 1 C: "DAY OF THE DEAL: rate of that day · 5,000 × 90 = Rs 4,50,000"
 
-N047 · On the thirty-first of March she has not paid yet, and the euro costs ninety-two. Now look at what is still open. The debt is a monetary item, so it is revalued at the closing rate to four lakh sixty thousand.
+N047 · On the thirty-first of March she has not paid yet, and the euro costs ninety-two. Now look at what is still open. Because the debt must be settled in money, it is a monetary item, so it is revalued at the closing rate to four lakh sixty thousand.
 
 > 1 C: "YEAR END: MONEY items at the CLOSING RATE · debt 5,000 × 92 = Rs 4,60,000"
 
@@ -252,7 +252,7 @@ N058 · She may write it only when she is sure of two things. She will fulfil th
 
 > 1 C: "Record when: CONDITIONS will be met + money will be RECEIVED"
 
-N059 · One quick extra note: if she buys shares or bonds with spare money, that falls under A-S thirteen, investments.
+N059 · And just to keep the standard numbers straight, if she buys shares or bonds with spare money, that falls under A-S thirteen, investments.
 
 > 1 C: "AS 13: INVESTMENTS"
 

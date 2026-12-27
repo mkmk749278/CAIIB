@@ -18,7 +18,10 @@ Repo is short for repurchase. The bank sells the bond and promises to buy it bac
 The other direction is called reverse repo. Now the bank gives its spare money to the Reserve Bank, and receives a bond for it. || REVERSE REPO: RBI TAKES money from banks
 So always look from the side of the Reserve Bank. Repo puts money into the market. Reverse repo takes money out. || REPO → money IN · REVERSE REPO → money OUT
 There is a fixed reverse repo rate, three point three five per cent. It is very old, and nobody goes there any more. You will see at once why. || FIXED REVERSE REPO RATE: 3.35%, hardly used now
+It is fixed by the Reserve Bank, not by the market. || set by the RBI, not by market forces
 All of this together is called the liquidity adjustment facility, L-A-F. Liquidity means money that is ready to use. It began in two thousand. || LIQUIDITY ADJUSTMENT FACILITY (LAF), since 2000
+Most of it runs through auctions today, for about seven days. Variable rate repo, if money is short. Variable rate reverse repo, if there is too much. || VARIABLE RATE REPO (VRR) · VARIABLE RATE REVERSE REPO (VRRR): auctions
+If money is missing for a long time, the Reserve Bank does not lend, it buys bonds for good. These are open market operations. || short-term need: LAF · lasting need: OPEN MARKET OPERATIONS (OMO)
 Vikas saw a question. The Reserve Bank lends to banks against government bonds. Which rate is that? || RBI lends against government bonds: which rate? || 7
 The repo rate. || REPO RATE
 Does a repo put money into the market, or take it out? || Repo: money in or out? || 6
@@ -57,6 +60,7 @@ Six point two five, and six point seven five. || 6.25 · 6.75
 Now, why did six point two five appear twice? The second six point two five is the Bank Rate, the oldest rate of them all. || BANK RATE: 6.25%
 In old times a trader had a bill. That is a paper on which a buyer promises to pay in three months. The bank bought it from him, and the Reserve Bank bought it from the bank. || Trader → bank → RBI: a BILL is REDISCOUNTED
 The rate at which the Reserve Bank buys such bills is the Bank Rate. It is in section forty-nine of the Reserve Bank of India Act. || BANK RATE: RBI buys or rediscounts bills · SECTION 49, RBI ACT
+It is also called the discount rate, and the scheduled commercial banks may use it. || BANK RATE = DISCOUNT RATE · for SCHEDULED COMMERCIAL BANKS
 But in India few such bills are traded. So as a tool the Bank Rate has almost no effect. That is a past question. || Weak tool: the BILL MARKET is UNDERDEVELOPED
 What is it used for today? As a measure for penalties. If a bank keeps too little cash with the Reserve Bank, its fine is counted from the Bank Rate. || Today: basis for PENALTIES
 And it is always as high as the marginal standing facility. So you never have to learn two numbers. || BANK RATE = MSF rate
@@ -69,6 +73,7 @@ Imagine a leaf floating in the water between the lower and upper steps, it moves
 The leaf is the rate at which banks lend to each other for one night, without security. You know it from last time, the call rate. || CALL RATE: banks lend to each other overnight
 The Reserve Bank wants the leaf to swim near the middle step. That is why there is a floor and a ceiling. || Goal: call rate near the REPO RATE
 If prices rise too fast, the committee moves all three steps up. Loans become costlier, and people buy less. Such a policy is called hawkish, like the hawk. || Prices too high → rates UP: HAWKISH
+Sometimes it also raises the cash reserve ratio, or sells bonds. These are tools of monetary policy as well. || other tools: CASH RESERVE RATIO · OMO sales
 If business is weak and people lose work, it moves them down. This is dovish, like the dove. || Weak business → rates DOWN: DOVISH
 And watch what does not belong here. Income tax is the government's tool. The interest on your savings account is made by your bank. Neither is a policy rate. || NOT policy rates: INCOME TAX · savings and deposit rates · MCLR
 Growth has been weak for half a year and people lose their jobs. Should the rates go up or down? || Weak growth, fewer jobs: rates up or down? || 8
