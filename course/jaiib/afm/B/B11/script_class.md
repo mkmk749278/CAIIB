@@ -1,0 +1,395 @@
+# B11 · "Three signatures" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: B4.1 and B4.2 (company financial statements: who, when, units, deviations, consolidation; Ind AS presentation).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · rules as on 31 December 2026". Companies Act, 2013, sections 2(40), 96, 129, 134; Schedule III, Divisions I to III; Ind AS.
+- Story: Porunai Bank, Tenkasi: Thenmozhi, Zakira, Ponnusamy, cousin Arul on the telephone. Case: Sarabanga Bank, Omalur: Devika, Salim.
+- Greeting / goodbye: fresh for B11.
+
+---
+
+## Opening
+
+N001 · Put the telephone in the middle, so that Arul can hear us. He is back in Chennai, and Thenmozhi still sits over his report, with her finger under the three signatures.
+
+> 1 C: "JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · Rules as on 31 December 2026"
+
+N002 · Who signs, who checks, she asked. We begin there. Then you learn what belongs to the set, what a company must say if it broke a rule, and why some reports suddenly begin with the assets.
+
+> 1 C: "1 WHO and by WHEN 2 the SET 3 a rule BROKEN 4 a GROUP of companies 5 the Ind AS report"
+
+N003 · It is a class of many small facts. I give each of them a place in Arul's report, page by page.
+
+> 1 C: "small facts, each on its page"
+
+## Who and by when
+
+N004 · The accounts are not made by the auditor. They are the work of the board of directors, and the board is responsible.
+
+> 1 C: "BOARD OF DIRECTORS prepares and is responsible"
+
+N005 · It lays them before the shareholders at every annual general meeting.
+
+> 1 C: "laid at every ANNUAL GENERAL MEETING (AGM): section 129(2)"
+
+N006 · And until when? The meeting must be held within six months after the year has ended. So for March, by the end of September.
+
+> 1 C: "AGM within 6 MONTHS of the year end: 31 March → 30 SEPTEMBER"
+
+N007 · Who signs? The chairperson, if the board has authorised him. Or two directors, and one of them is the managing director, if there is one.
+
+> 1 C: "SIGNED by: CHAIRPERSON authorised by the Board, or TWO DIRECTORS (one the MD)"
+
+N008 · Also the chief executive, the chief financial officer and the company secretary, where the company has them.
+
+> 1 C: "+ CEO · CFO · COMPANY SECRETARY, where appointed"
+
+N009 · And the checking is done by the auditor. He writes whether the accounts are true and fair.
+
+> 1 C: "AUDITOR: TRUE AND FAIR VIEW?"
+
+N010 · Who presents the accounts to the shareholders, the auditor or the board?
+
+> 1 C: "Who LAYS the accounts before the AGM?" · H: 6 s
+
+N011 · The board.
+
+> 1 C: "BOARD OF DIRECTORS"
+
+## What belongs to the set
+
+N012 · Page through the report. Balance sheet. Statement of profit and loss. Then the cash flow statement.
+
+> 1 C: "FINANCIAL STATEMENTS, section 2(40): 1. BALANCE SHEET 2. PROFIT AND LOSS 3. CASH FLOW"
+
+N013 · If the company follows Ind A-S, a page on how the owners' money changed. Statement of changes in equity.
+
+> 1 C: "4. STATEMENT OF CHANGES IN EQUITY (if applicable)"
+
+N014 · And at the end forty pages of notes. Do they belong to the accounts, or are they only an explanation?
+
+> 1 C: "NOTES TO ACCOUNTS: part of the statements?" · H: 7 s
+
+N015 · They belong to them. A balance sheet without its notes is not complete.
+
+> 1 C: "5. EXPLANATORY NOTES: an INTEGRAL part"
+
+N016 · Notes break up each figure, name the accounting policies, and tell what stands in no column.
+
+> 1 C: "notes: break-up · POLICIES · DISCLOSURES"
+
+N017 · Now two sheets that you will not find there. The cost sheet, which says what one bag of cement costs. And the funds flow statement.
+
+> 1 C: "NOT in the set: ✗ COST SHEET · ✗ FUNDS FLOW STATEMENT"
+
+N018 · They are made for the managers, not for the law.
+
+> 1 C: "for MANAGEMENT only"
+
+N019 · Cost sheet, cash flow, balance sheet, profit and loss. Which one is not part of the financial statements?
+
+> 1 C: "Cost sheet · cash flow · balance sheet · P&L: which is NOT part?" · H: 7 s
+
+N020 · The cost sheet.
+
+> 1 C: "COST SHEET"
+
+N021 · And the way of writing is prescribed too. Double entry, and accrual basis. You remember, what is earned counts, even if it is not paid.
+
+> 1 C: "books: DOUBLE ENTRY · ACCRUAL basis (section 128)"
+
+## Crore, lakh, or rupee?
+
+N022 · Look at the top right corner of the page. Rupees in crore, it says. A company may round off its figures.
+
+> 1 C: "top right: "Rs in CRORE""
+
+N023 · But the size decides. If its total income is below one hundred crore, it rounds to hundreds, thousands, lakhs or millions.
+
+> 1 C: "TOTAL INCOME below Rs 100 CRORE: HUNDREDS · THOUSANDS · LAKHS · MILLIONS"
+
+N024 · From one hundred crore on, it may use lakhs, millions or crores.
+
+> 1 C: "Rs 100 crore and more: LAKHS · MILLIONS · CRORES"
+
+N025 · Older questions say turnover. Since twenty twenty-one it is total income.
+
+> 1 C: "since 1 April 2021: TOTAL INCOME, not turnover"
+
+N026 · Sankari's company of the future, income of two crore. May it write its balance sheet in crores?
+
+> 1 C: "total income 2 crore: figures in CRORES?" · H: 7 s
+
+N027 · No. In hundreds, thousands, lakhs or millions.
+
+> 1 C: "NO"
+
+## If a rule was broken
+
+N028 · Arul coughs on the telephone. Once we did not follow an accounting standard, he says. We had a reason.
+
+> 1 C: "an ACCOUNTING STANDARD not followed"
+
+N029 · That can happen. But you may not hide it. The law wants three sentences.
+
+> 1 C: "section 129(5): THREE disclosures"
+
+N030 · What did we do differently? Why? And how much money does it change?
+
+> 1 C: "1. the DEVIATION · 2. the REASONS · 3. the FINANCIAL EFFECT"
+
+N031 · This is one of the most repeated questions of the whole module. Say the three once more.
+
+> 1 C: "asked again and again"
+
+N032 · A company deviates from a standard. Which three things must it disclose?
+
+> 1 C: "Deviation from a standard: which THREE things?" · H: 9 s
+
+N033 · The deviation, the reasons, and the financial effect.
+
+> 1 C: "DEVIATION · REASONS · FINANCIAL EFFECT"
+
+## A family of companies
+
+N034 · In the middle of the report everything comes a second time, but with larger numbers. Thenmozhi thinks it is a printing mistake.
+
+> 1 C: "the same statements TWICE?"
+
+N035 · Arul laughs. We have a subsidiary that makes ready-mix concrete. First you see us alone, then the whole family together.
+
+> 1 C: "1st: the company ALONE · 2nd: the GROUP"
+
+N036 · These are the consolidated financial statements. Every company with a subsidiary has to make them, and lay them at the meeting too.
+
+> 1 C: "CONSOLIDATED FINANCIAL STATEMENTS: section 129(3), if one or more SUBSIDIARIES"
+
+N037 · Associates and joint ventures count here as well.
+
+> 1 C: "also for ASSOCIATES and JOINT VENTURES"
+
+N038 · The two sections stand close together, so keep them apart. Subsection three is the family. Subsection five is the broken rule.
+
+> 1 C: "129(3) = GROUP · 129(5) = DEVIATION"
+
+N039 · Which section deals with consolidated financial statements?
+
+> 1 C: "CONSOLIDATED statements: which section?" · H: 7 s
+
+N040 · Section one hundred and twenty-nine, subsection three.
+
+> 1 C: "129(3)"
+
+## When the assets come first
+
+N041 · Now Zakira brings a second report, from a steel company in Hosur. It begins with the assets. Did they turn it round?
+
+> 1 C: "a report that begins with ASSETS"
+
+N042 · No. The schedule has three divisions. The first is for companies with the old standards. You know it, money sources first.
+
+> 1 C: "DIVISION I: AS companies: EQUITY AND LIABILITIES first"
+
+N043 · The second is for companies with Ind A-S. There the assets come first. And the third is for finance companies with Ind A-S.
+
+> 1 C: "DIVISION II: Ind AS companies: ASSETS first · DIVISION III: Ind AS NBFCs"
+
+N044 · All of them vertical. A balance sheet with a left and a right side is not allowed for a company.
+
+> 1 C: "always VERTICAL · T-form ✗"
+
+N045 · At the bottom of the profit and loss there is one part more in Ind A-S. Gains that nobody has cashed yet, for example land that was valued higher. Other comprehensive income.
+
+> 1 C: "P&L + OTHER COMPREHENSIVE INCOME (OCI)"
+
+N046 · It goes into the owners' money, but it does not count for the earnings per share.
+
+> 1 C: "OCI → OTHER EQUITY · not in EPS"
+
+N047 · And do you remember aunt Valliammai's preference share? It has to be paid back one day. For Ind A-S that is a debt, not equity.
+
+> 1 C: "REDEEMABLE PREFERENCE SHARES in Ind AS = a LIABILITY"
+
+N048 · So the dividend on it stands with the interest, as a finance cost. What happens to the debt to equity ratio?
+
+> 1 C: "their dividend = FINANCE COST · DEBT-EQUITY ratio: up or down?" · H: 7 s
+
+N049 · It goes up.
+
+> 1 C: "UP"
+
+N050 · In a Division two balance sheet, what comes first?
+
+> 1 C: "DIVISION II: what comes FIRST?" · H: 6 s
+
+N051 · Assets.
+
+> 1 C: "ASSETS"
+
+## The numbers with a story
+
+N052 · Before the case, let us walk through the Ind A-S numbers that the paper asks in this chapter. Most of them you have met. Ind A-S one is the presentation itself.
+
+> 1 C: "Ind AS 1: PRESENTATION OF FINANCIAL STATEMENTS"
+
+N053 · It names the full set, and it allows no extraordinary items. It gives no fixed form, that comes from the schedule.
+
+> 1 C: "Ind AS 1: complete set · NO extraordinary items · no rigid FORMAT"
+
+N054 · And if a company changes its policy backwards, it must show a third balance sheet, that of the beginning.
+
+> 1 C: "policy changed RETROSPECTIVELY → + OPENING balance sheet"
+
+N055 · One hundred and ten is the family again, consolidation. The test is control, and control has three parts.
+
+> 1 C: "Ind AS 110: CONSOLIDATED STATEMENTS: CONTROL = 3 parts"
+
+N056 · You have power over the other firm. Your gain depends on how it does. And you can use the power to change that gain.
+
+> 1 C: "1. POWER 2. VARIABLE RETURNS 3. the ability to USE the power"
+
+N057 · One hundred and three is buying a business. Only one method is left, the acquisition method, and goodwill is not written off year by year. It is tested.
+
+> 1 C: "Ind AS 103: BUSINESS COMBINATIONS: ACQUISITION method · goodwill: yearly IMPAIRMENT test"
+
+N058 · In the old A-S fourteen there were two, pooling of interests and purchase, and goodwill went away within five years.
+
+> 1 C: "AS 14: POOLING OF INTERESTS or PURCHASE · goodwill amortised ≤ 5 years"
+
+N059 · Sixteen is property, plant and equipment, like the new A-S ten. A plane is written off in parts, the engine for itself, the seats for themselves.
+
+> 1 C: "Ind AS 16 (≈ AS 10): COMPONENT accounting · COST or REVALUATION model"
+
+N060 · And every year the company looks again at useful life and method.
+
+> 1 C: "useful life, residual value, method: REVIEWED every year"
+
+N061 · Forty is investment property, a house held for rent. In India only at cost, and the fair value is told in the notes.
+
+> 1 C: "Ind AS 40: INVESTMENT PROPERTY: COST model only, fair value in notes"
+
+N062 · One hundred and thirteen says what fair value is. The price that you would get if you sold it, today, in the market.
+
+> 1 C: "Ind AS 113: FAIR VALUE = EXIT price between market participants"
+
+N063 · Seven has the cash flow. Twenty-nine is for countries where prices run wild, hyperinflation.
+
+> 1 C: "Ind AS 7: CASH FLOWS · Ind AS 29: HYPERINFLATIONARY ECONOMIES"
+
+N064 · One hundred and three, one hundred and ten, one hundred and thirteen. Which one is about control?
+
+> 1 C: "Ind AS 103 · 110 · 113: CONTROL?" · H: 8 s
+
+N065 · One hundred and ten.
+
+> 1 C: "Ind AS 110"
+
+## Omalur, Sarabanga Bank
+
+N066 · Now let us test you with a company that weaves carpets. At Sarabanga Bank in Omalur, Devika holds its report, and Salim asks.
+
+> 1 C: "Sarabanga Bank, Omalur"
+
+N067 · Its year ended on the thirty-first of March. Today is the tenth of October, and there was no annual general meeting yet. Is that in order?
+
+> 1 C: "year end 31 March · 10 October, no AGM: in order?" · H: 8 s
+
+N068 · No. It had to be held by the end of September.
+
+> 1 C: "NO: by 30 SEPTEMBER"
+
+N069 · It holds seventy per cent of a dye factory, but the report shows only one set of accounts. What is missing?
+
+> 1 C: "holds 70% of another company, ONE set of accounts: missing?" · H: 8 s
+
+N070 · The consolidated financial statements.
+
+> 1 C: "CONSOLIDATED STATEMENTS"
+
+N071 · Its stock was not valued by the accounting standard. In the notes you read, we deviated, because the software was new. Which sentence is still missing?
+
+> 1 C: "note: deviation + reason: what is missing?" · H: 8 s
+
+N072 · The financial effect.
+
+> 1 C: "FINANCIAL EFFECT"
+
+N073 · Its income is thirty crore, and it writes in lakhs. Allowed?
+
+> 1 C: "income 30 crore, figures in LAKHS: allowed?" · H: 6 s
+
+N074 · Yes.
+
+> 1 C: "YES"
+
+## Five questions, the way the paper asks them
+
+N075 · Arul answers with you, let us see who is faster. First. In which form does a company show its balance sheet?
+
+> 1 C: "1. FORM of a company balance sheet?" · H: 6 s
+
+N076 · In vertical form.
+
+> 1 C: "VERTICAL"
+
+N077 · Second. Which sheet is for the managers only, cash flow or funds flow?
+
+> 1 C: "2. NOT in the financial statements: cash flow or funds flow?" · H: 6 s
+
+N078 · Funds flow.
+
+> 1 C: "FUNDS FLOW"
+
+N079 · Third. Below one hundred crore, a company may round off to which units?
+
+> 1 C: "3. Total income below 100 crore: ROUND OFF to?" · H: 8 s
+
+N080 · Hundreds, thousands, lakhs or millions.
+
+> 1 C: "HUNDREDS · THOUSANDS · LAKHS · MILLIONS"
+
+N081 · Fourth. Which division of the schedule is for Ind A-S companies that are not finance companies?
+
+> 1 C: "4. Ind AS company, not an NBFC: which DIVISION?" · H: 6 s
+
+N082 · Division two.
+
+> 1 C: "DIVISION II"
+
+N083 · Fifth. Under Ind A-S, a redeemable preference share is what?
+
+> 1 C: "5. REDEEMABLE PREFERENCE SHARE under Ind AS?" · H: 7 s
+
+N084 · A financial liability.
+
+> 1 C: "FINANCIAL LIABILITY"
+
+## From memory
+
+N085 · Close the report, and go through its pages in your head.
+
+> 1 M: BOARD prepares, AGM in 6 months, signatures, auditor → SET: balance sheet, P&L, cash flow, changes in equity, notes; not cost sheet, not funds flow → UNITS: 100 crore total income → 129(5): deviation, reasons, effect → 129(3): consolidated → DIVISION I / II / III → Ind AS 1, 16, 40, 103, 110, 113
+
+N086 · Which five parts does the set have?
+
+> 1 C: "The five parts of the SET?" · H: 12 s
+
+N087 · Balance sheet, profit and loss, cash flow, changes in equity, and the notes.
+
+> 1 C: "BALANCE SHEET · P&L · CASH FLOW · CHANGES IN EQUITY · NOTES"
+
+N088 · And the three sentences after a broken rule?
+
+> 1 C: "Three disclosures?" · H: 8 s
+
+N089 · Deviation, reasons, financial effect.
+
+> 1 C: "DEVIATION · REASONS · FINANCIAL EFFECT"
+
+N090 · Hello, says Arul, are you still there? Look at page ninety. The ready-mix company made a profit of four crore, and still it had to borrow for the wages.
+
+> 1 C: "profit 4 crore, and no money for WAGES"
+
+N091 · Thenmozhi thinks of Sankari in the spring. She had the same thing, on one page of a school notebook. Where did the money go?
+
+> 1 C: "profit, but no CASH: where did it go?"

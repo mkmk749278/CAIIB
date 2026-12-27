@@ -1,0 +1,106 @@
+# B12 · "Where did the money go?" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: B5.1 and B5.3 (cash flow statement).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · rules as on 31 December 2026". AS 3; Ind AS 7; Companies Act, 2013, section 2(40).
+- Story: Porunai Bank and Sankari's yard: Thenmozhi, Ponnusamy, Sankari, Zakira. Case: Chinnar Bank, Pennagaram: Rekha, Farook.
+- Greeting / goodbye: fresh for B12.
+===
+## Opening
+Three buckets stand at the well in Sankari's yard, and today you may get wet. For Ponnusamy says that money moves like water, and most people look only at one bucket. || JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · Rules as on 31 December 2026
+Where did the money go, was the question. The profit cannot tell us, because it is made on the accrual basis. It counts a sale before the customer has paid. || PROFIT: accrual basis ≠ CASH
+There is one statement that looks only at real money. The cash flow statement, A-S three. || CASH FLOW STATEMENT: AS 3 (Ind AS 7): CASH basis
+We ask first what cash is. Then we sort every payment into one of three buckets. And then you calculate one, in two ways. || 1 what is CASH? 2 THREE buckets 3 bank or not? 4 the SUM, two ways
+## What is cash?
+The notes in the box, of course, and the money in the current account. || CASH: in hand + DEMAND DEPOSITS with banks
+But companies also park money for a few weeks, in a treasury bill for example. It is as good as cash. A cash equivalent. || CASH EQUIVALENTS: short-term, highly liquid
+It must quickly turn into a known amount, and its value may hardly change. And it runs three months or less. || known AMOUNT · little RISK of change · 3 MONTHS or less
+Three months counted from when? From the day on which you bought it, not from the balance sheet. || counted from the date of ACQUISITION
+A treasury bill had ten months to run when the company bought it. On the day of the balance sheet only one month is left. Is it a cash equivalent now? || T-Bill bought with 10 months to run · 1 month left now: cash equivalent? || 9
+No. What counts is the day of buying, and then it was ten months. || NO: 10 months at ACQUISITION
+Shares are out as well, their price jumps. || EQUITY SHARES ✗
+Sankari takes twenty thousand from the box and puts it into the bank. Has cash flowed out? || cash box → bank, 20,000: a cash flow? || 7
+No. It only changed its pocket. || NO: between cash and cash = no flow
+And one more thing never comes in. The company buys a machine and pays with shares. No money moved. || machine paid with SHARES: NOT in the statement, only in the notes
+## Three buckets
+First bucket. What does she live from? Customers pay, she pays for limes, wages, rent. Operating activities. || 1. OPERATING: the main REVENUE-producing activities
+Money from customers, from fees and royalties. Money to suppliers, to workers, and to the tax office. || from customers, fees, royalties · to suppliers, EMPLOYEES · INCOME TAX
+Second bucket. She buys a boiler, or she sells the old van. Things that stay for years. Investing activities. || 2. INVESTING: buying and selling LONG-TERM ASSETS, and investments
+It does not matter if she buys the shed or builds it herself. || also SELF-CONSTRUCTED property
+Third bucket. Who gave her the money? Owners and lenders. It comes in, and it goes back. Financing activities. || 3. FINANCING: OWNERS' capital and BORROWINGS
+Issue of shares, debentures, a loan. Paying back the loan, buying back shares, and the dividend. || issue / redemption of SHARES, DEBENTURES · loans · BUY-BACK · DIVIDEND PAID
+There is no fourth bucket. If the paper offers you speculative activities, you know what to do. || ✗ "SPECULATIVE activities"
+Now quickly, one after the other. The wages of the women in the yard? || WAGES: which activity? || 6
+Operating. || OPERATING
+Sale of an old machine? || SALE of an old machine? || 6
+Investing. || INVESTING
+A dividend is paid to the shareholders? || DIVIDEND PAID? || 6
+Financing. || FINANCING
+The company pays for a building that it puts up itself? || own BUILDING under construction? || 6
+Investing. || INVESTING
+## The same thing in a bank
+Here is the place where the examiner smiles. For whom do you make this statement? For Sankari or for a bank? || for a COMPANY or for a BANK?
+Sankari pays interest to us. That is the price of borrowed money. So it goes into financing. || INTEREST PAID: ordinary company → FINANCING
+We pay interest on savings accounts every day. That is our business. So for a bank it is operating. || INTEREST PAID: BANK → OPERATING
+The same with interest and dividend that come in. For her, investing. For a bank, operating. || INTEREST / DIVIDEND RECEIVED: company → INVESTING · BANK → OPERATING
+Loans to customers, deposits, and bonds that the dealer buys and sells every day, all of it is operating for a bank. || BANK: loans, deposits, TRADING securities → OPERATING
+And the dividend that is paid out? It goes to the owners. In a company and in a bank it is the same. || DIVIDEND PAID: always FINANCING, bank or not
+Interest paid by a steel company. Which bucket? || Steel company: INTEREST PAID? || 6
+Financing. || FINANCING
+Interest paid by Porunai Bank? || Bank: INTEREST PAID? || 6
+Operating. || OPERATING
+And the bank buys a building for a new branch? || Bank buys a BRANCH building? || 6
+Investing. That is not its daily business. || INVESTING
+## The sum
+Now the first bucket in figures. There are two ways. The direct one looks at every payment, what came in from customers, what went out. || DIRECT method: gross RECEIPTS and PAYMENTS
+The indirect one starts with the profit and repairs it. Both give the same answer. Does the choice change the other two buckets? || INDIRECT method: start from PROFIT and adjust · other two buckets change? || 6
+No. || NO: only OPERATING has two methods
+Let us repair a profit. One lakh fifty thousand before tax. || PROFIT before tax 1,50,000
+In it there is depreciation, thirty thousand. That was a cost, but did anybody pay it to someone? No. So we add it back. || + DEPRECIATION 30,000 (no cash went out)
+Everything of that kind comes back. Patents written off, or a loss when a machine was sold. A gain on such a sale is taken off, for the money stands in the second bucket. || add back: AMORTISATION, LOSS on sale · subtract: GAIN on sale
+Then we look at the yard. Customers owe her twenty-five thousand more than last year. Is that good for her cash? || DEBTORS up 25,000: cash better or worse? || 7
+Worse. She has sold, but the money is not there. Minus. || − 25,000
+There are fewer jars on the shelf, fifteen thousand less. So she turned stock into money. Plus. || STOCK down 15,000: + 15,000
+And her suppliers wait for ten thousand more. She kept that money for the moment. Plus or minus? || CREDITORS up 10,000: plus or minus? || 7
+Plus. || + 10,000
+At last the income tax, thirty-five thousand, paid. || − INCOME TAX paid 35,000
+Type along with me. One lakh fifty thousand, plus thirty, minus twenty-five, plus fifteen, plus ten, minus thirty-five. What do you get? || 1,50,000 + 30,000 − 25,000 + 15,000 + 10,000 − 35,000 = ? || 16
+One lakh forty-five thousand. || Rs 1,45,000 OPERATING CASH FLOW
+If you ever forget the signs, one sentence helps. More money in stock and customers, less in the box. || current ASSET up = cash DOWN · current LIABILITY up = cash UP
+In the end the three buckets together must explain the change of cash from last year to this year. If they do not, look for a mistake. || OPERATING + INVESTING + FINANCING = change in cash = reconciled with the BALANCE SHEET
+## Who need not make it?
+All companies have to, says the law, but four kinds are let off. || CASH FLOW STATEMENT: all companies except …
+The one person company, the small company, the dormant one, and a young private company that counts as a start-up. || ONE PERSON · SMALL · DORMANT · private START-UP
+A listed company with a loss. Must it make one? || LISTED company, with a loss: must it? || 6
+Yes. || YES
+And now the answer for the ready-mix company. Four crore of profit. Six crore stand with builders who have not paid. So it borrows for the wages. || profit 4 crore · customers owe 6 crore MORE → negative operating cash
+A bank reads that before it reads the profit. || for a LENDER: cash first
+## Pennagaram, Chinnar Bank
+Now let us test you beside another waterfall. At Chinnar Bank in Pennagaram, Rekha reads the figures of a ready-made garments company, and Farook sorts them. || Chinnar Bank, Pennagaram
+Profit four lakh, depreciation sixty thousand. Creditors up by thirty thousand, stock up by seventy thousand. The operating cash flow? || profit 4,00,000 · depreciation 60,000 · creditors + 30,000 · stock + 70,000: OPERATING? || 16
+Four lakh twenty thousand. || 4,00,000 + 60,000 + 30,000 − 70,000 = Rs 4,20,000
+It sold an old machine for fifty thousand and bought a new one for one lakh. Investing? || sold 50,000 · bought 1,00,000: INVESTING? || 9
+Minus fifty thousand. || − Rs 50,000
+It lost eight thousand on the old machine. What happens to this loss in the first bucket? || LOSS on the sale 8,000: in operating? || 8
+It is added back. || + 8,000
+Farook puts the interest on our loan into operating. Right? || garments company, INTEREST PAID → operating? || 7
+Wrong. For a company that is not in finance it is financing. || FINANCING
+## Five questions, the way the paper asks them
+Dry your hands, and answer. First. Which accounting standard is about cash flow? || 1. CASH FLOW STATEMENTS: which AS? || 6
+A-S three. || AS 3
+Second. Which statement is not made on the accrual basis? || 2. NOT on ACCRUAL basis: which statement? || 6
+The cash flow statement. || CASH FLOW STATEMENT
+Third. How many months may a cash equivalent run at most? || 3. CASH EQUIVALENT: at most? || 6
+Three, from the day of buying. || 3 MONTHS from acquisition
+Fourth. Money from issuing debentures. Which activity? || 4. ISSUE OF DEBENTURES: which activity? || 6
+Financing. || FINANCING
+Fifth. Which company need not make this statement? One is enough. || 5. EXEMPT: name one? || 7
+A one person company, or a small one, or a dormant one. || OPC · SMALL · DORMANT · private START-UP
+## From memory
+Tip out the buckets, but keep their names. || M: CASH + EQUIVALENTS (3 months from buying) → OPERATING: customers, suppliers, staff, tax → INVESTING: long-term assets → FINANCING: owners, lenders, dividend → BANK: interest = operating, dividend paid = still financing → INDIRECT: profit + depreciation + loss, assets up −, liabilities up + → exempt: OPC, small, dormant, start-up
+What lies in each of the three buckets? || Three buckets: what is in each? || 14
+Daily business. Long-term assets. Owners and lenders. || OPERATING · INVESTING · FINANCING
+And two things are added back to the profit although nobody paid them. Which ones, for example? || Added back to PROFIT: examples? || 9
+Depreciation, and a loss on the sale of an asset. || DEPRECIATION · LOSS ON SALE
+Ponnusamy wipes his glasses. When I was young, he says, we did not have this statement. We had another one, on yellow paper. And with it I once caught a man who had bought a cinema with our crop loan. || an older sheet, on YELLOW paper
+How can a sheet of paper see a cinema, asks Thenmozhi. || Which sheet shows money used for the WRONG thing?

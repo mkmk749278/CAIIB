@@ -1,0 +1,112 @@
+# B15 · "A walk with twelve numbers" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: B6.5 and B6.9 (Form A, schedules 1 to 12; notes and disclosures).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · rules as on 31 December 2026". Banking Regulation Act, 1949, Third Schedule, Form A; RBI (Commercial Banks) Financial Statements: Presentation and Disclosures Directions, 2025.
+- Story: Porunai Bank, Tenkasi: Zakira, Thenmozhi, Ponnusamy, Isakki. Case: Kudamurutti Bank, Papanasam: Vasantha, Iqbal.
+- Greeting / goodbye: fresh for B15.
+===
+## Opening
+Take the keys, Isakki, all of them. Today we do not sit. We walk through our own branch, and at every door you get a number. || JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · Rules as on 31 December 2026
+A bank's balance sheet is one short page. Behind it stand schedules, twelve of them for the balance sheet, and each one has a fixed number. The paper asks these numbers nearly every time. || FORM A: SCHEDULES 1 to 12
+One to five, that is what we owe. Six to eleven, that is what we have. And twelve is a door with a question mark. || 1 to 5: CAPITAL AND LIABILITIES · 6 to 11: ASSETS · 12: ?
+## One to five, what we owe
+We begin in front of the photograph of the founders. Who gave the first money? The owners. Number one, capital. || 1. CAPITAL
+Beside it hangs what the bank has saved over the years, reserves and surplus. Two. || 2. RESERVES AND SURPLUS
+The statutory reserve, you know it from last night, has a line of its own there. || STATUTORY RESERVE shown separately · capital reserve · share premium · revenue reserves
+Now the counter, with the long queue. Everything that these people have brought us. Three, deposits. || 3. DEPOSITS
+There are three boxes in it. Demand deposits, savings deposits, term deposits. || DEMAND · SAVINGS (also inoperative accounts) · TERM
+Here is a trap. Muthammal's fixed deposit ended last week, and she has not come. Is it still a term deposit? || FIXED DEPOSIT matured, not collected: which box? || 7
+No. She can take it any time now, so it is a demand deposit. || → DEMAND DEPOSITS
+If we need money ourselves, from the Reserve Bank or from another bank, that is four. Borrowings. || 4. BORROWINGS: from RBI, other banks, institutions
+And five is the drawer for the rest, other liabilities and provisions. Drafts that we have issued and nobody has cashed, interest that we owe. || 5. OTHER LIABILITIES AND PROVISIONS: bills payable (drafts, pay orders) · interest accrued · provisions for standard assets
+Say them while you walk. Capital, reserves, deposits, borrowings, other. || 1 CAPITAL · 2 RESERVES · 3 DEPOSITS · 4 BORROWINGS · 5 OTHER
+Which number has deposits? || DEPOSITS: Schedule? || 6
+Three. || 3
+And borrowings? || BORROWINGS: Schedule? || 6
+Four. || 4
+Current deposits thirteen point six five lakh, savings seventeen point two, fixed eight point seven five. What stands in schedule three? || current 13.65 + savings 17.20 + fixed 8.75 lakh = ? || 11
+Thirty-nine lakh sixty thousand. || Rs 39.60 LAKH
+## Six to eleven, what we have
+Now turn to the back. The order is simple. What is cash comes first, what is hard to sell comes last. The order of liquidity. || order of LIQUIDITY
+Strongroom. The notes here, foreign ones too, and our money at the Reserve Bank. Six. || 6. CASH and BALANCES WITH THE RESERVE BANK
+Money that lies with other banks is not in there. It has its own number, seven. || 7. BALANCES WITH BANKS and MONEY AT CALL AND SHORT NOTICE
+Call and short notice, that is money lent to other banks for up to fourteen days. || up to 14 DAYS · inter-bank
+Eight, investments. Government securities, shares, bonds, our subsidiaries. || 8. INVESTMENTS: government securities · shares · bonds · subsidiaries · others
+Nine is the largest door in the house, advances. What we have lent. || 9. ADVANCES: bills purchased and discounted · cash credit, overdraft, demand loans · term loans
+Ten, the house itself, the land, the chairs, the van. Fixed assets. || 10. FIXED ASSETS: premises (with land) · furniture, fixtures, vehicles
+And eleven, other assets. Stamps, tax paid in advance, interest that is on its way to us. || 11. OTHER ASSETS: interest accrued · advance tax · stationery, stamps
+Cash, banks, investments, advances, fixed, other. Six to eleven. || 6 CASH · 7 BANKS · 8 INVESTMENTS · 9 ADVANCES · 10 FIXED · 11 OTHER
+Which schedule is money at call and short notice? || MONEY AT CALL AND SHORT NOTICE: Schedule? || 6
+Seven. || 7
+And fixed assets? || FIXED ASSETS: Schedule? || 6
+Ten. || 10
+## Four things that change the door
+Now to your gold, Isakki. A bank holds gold as an investment. So where does it go? || GOLD: Schedule? || 7
+Into eight, investments, under others. || GOLD → 8. INVESTMENTS (others)
+And the silver lamp? Silver does not count as an investment. Eleven, other assets. || SILVER → 11. OTHER ASSETS
+Gold eight, silver eleven. Everybody writes them into one drawer, and that is why the paper asks it so often. || asked again and again
+Second, the staff. Ponnusamy has a house loan from the bank, with interest. Every loan with interest is an advance. Nine. || STAFF LOAN with INTEREST → 9. ADVANCES
+Thenmozhi got a festival advance, without interest. Is this nine as well? || FESTIVAL ADVANCE, no interest: Schedule? || 7
+No. Eleven, other assets. || NO INTEREST → 11. OTHER ASSETS
+Third, a rice mill that we took over from a borrower who did not pay. It is a building. But do we work in it? || BUILDING taken over from a defaulter
+No. So it does not belong to ten, but to eleven. And the law gives us seven years at most to sell it. || NON-BANKING ASSET → 11. OTHER ASSETS · sell within 7 YEARS
+Fourth, the open account between our branches. It can lean to either side. If we owe in the end, it is a liability. If we get, it is an asset. || INTER-OFFICE ADJUSTMENTS: only the NET figure
+Net credit, schedule five. Net debit, schedule eleven. Never both. || net CREDIT → 5 · net DEBIT → 11
+Inter-office adjustments, net debit. Which schedule? || INTER-OFFICE, net DEBIT: Schedule? || 6
+Eleven. || 11
+And silver? || SILVER: Schedule? || 6
+Eleven too. || 11
+## Door twelve
+At the end of the corridor there is a door that is painted on the wall. Behind it there is nothing, yet. || Schedule 12
+We gave a guarantee for a contractor. If he does his work, we never pay a rupee. If not, we pay it all. || a GUARANTEE: perhaps we pay, perhaps not
+This is a contingent liability. It is written under the balance sheet, and it is not added to the total. || 12. CONTINGENT LIABILITIES: a FOOTNOTE, never added to the total
+What stands there? Guarantees, claims that we do not accept, forward contracts in foreign money. || GUARANTEES · CLAIMS not acknowledged as debts · FORWARD EXCHANGE CONTRACTS
+And acceptances and endorsements, for example under a letter of credit. || ACCEPTANCES, ENDORSEMENTS and other obligations
+Now think carefully. We have discounted a bill for a trader. Is it a contingent liability? || BILL DISCOUNTED by us: contingent liability? || 7
+No. It is a loan, schedule nine. || NO: 9. ADVANCES
+But if we sell this bill on to another bank, and the trader does not pay, that bank comes to us. So a rediscounted bill is contingent. || BILL REDISCOUNTED → 12. CONTINGENT
+Which schedule has acceptances and endorsements? || ACCEPTANCES, ENDORSEMENTS: Schedule? || 6
+Twelve. || 12
+## Behind the twelve
+Four more numbers belong to the profit and loss account. They come next time. || 13 to 16: PROFIT AND LOSS (Form B)
+And two are only text. Seventeen, by which rules did we count? The significant accounting policies. || 17. SIGNIFICANT ACCOUNTING POLICIES
+Eighteen, notes to accounts. This is where a careful reader begins. || 18. NOTES TO ACCOUNTS
+How strong is the capital? How are the investments divided? How many loans are bad, and how did they grow or shrink? || CAPITAL ratio (CRAR) · INVESTMENTS · GROSS and NET NPA, movement
+Did the Reserve Bank find more bad loans than the bank had told? If the difference is large, it must be written here. Divergence. || DIVERGENCE: RBI's NPA figure > the bank's own
+How many customers complained? Did we write letters of comfort for somebody? || CUSTOMER COMPLAINTS · LETTERS OF COMFORT
+And every penalty of the Reserve Bank, even a small one. Is a penalty of ten thousand rupees too small to be told? || RBI PENALTY Rs 10,000: disclose? || 7
+No. Each one has to be disclosed. || YES: every penalty, whatever the amount
+Where do you read about the bad loans of a bank? || NPA figures: Schedule? || 6
+In schedule eighteen. || 18
+## Papanasam, Kudamurutti Bank
+Now let us test you between rice fields. At Kudamurutti Bank in Papanasam, Vasantha calls out, and Iqbal runs to the doors. || Kudamurutti Bank, Papanasam
+Demand drafts issued, not yet paid. || DRAFTS issued, not yet paid
+Which schedule? || Schedule? || 7
+Five, bills payable. || 5
+A vehicle loan with interest to a clerk. || VEHICLE LOAN to a clerk, with interest
+Which one? || Schedule? || 6
+Nine. || 9
+Iqbal adds the guarantees to the total of the liabilities. Right? || GUARANTEES added to the total? || 7
+Wrong. They stay below, in schedule twelve. || NO: 12, footnote
+Gold twelve lakh, silver three lakh. He writes fifteen lakh into investments. How much is right? || gold 12 + silver 3 lakh: into INVESTMENTS? || 9
+Twelve lakh. The silver goes to eleven. || Rs 12 LAKH
+## Five questions, the way the paper asks them
+Give me back the keys, Isakki, and stand at the door. First. Schedule six is? || 1. SCHEDULE 6? || 6
+Cash and balances with the Reserve Bank. || CASH AND BALANCES WITH RBI
+Second. In which order are the assets of a bank shown? || 2. ORDER of a bank's assets? || 6
+In the order of liquidity. || LIQUIDITY
+Third. Reserves and surplus, which schedule? || 3. RESERVES AND SURPLUS: Schedule? || 6
+Two. || 2
+Fourth. A term deposit has matured, and nobody has taken it. What is it now? || 4. MATURED term deposit = ? || 6
+A demand deposit. || DEMAND DEPOSIT
+Fifth. Which schedule has the notes to accounts? || 5. NOTES TO ACCOUNTS: Schedule? || 6
+Eighteen. || 18
+## From memory
+Walk back alone, without keys, from the founders to the painted door. || M: 1 CAPITAL · 2 RESERVES · 3 DEPOSITS · 4 BORROWINGS · 5 OTHER LIABILITIES → 6 CASH + RBI · 7 BANKS + CALL · 8 INVESTMENTS (gold) · 9 ADVANCES (staff loans with interest) · 10 FIXED · 11 OTHER (silver, no-interest staff advances, taken-over property) → 12 CONTINGENT, footnote → 17 POLICIES · 18 NOTES
+What are one to five? || 1 to 5? || 12
+Capital, reserves, deposits, borrowings, other liabilities. || CAPITAL · RESERVES · DEPOSITS · BORROWINGS · OTHER LIABILITIES
+And six to eleven? || 6 to 11? || 13
+Cash, balances with banks, investments, advances, fixed assets, other assets. || CASH · BANKS · INVESTMENTS · ADVANCES · FIXED · OTHER
+Isakki hangs up the keys. And where is my salary, he asks. I did not see it at any door. || STAFF SALARY: which schedule?
+It is not at a door, says Zakira. It has already gone. Tomorrow we look at what goes through the house. || what comes in and goes out in a year: PROFIT

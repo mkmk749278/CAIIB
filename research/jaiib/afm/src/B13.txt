@@ -1,0 +1,104 @@
+# B13 · "The cinema on yellow paper" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: B5.2 and B5.4 (funds flow statement; funds flow against cash flow).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · rules as on 31 December 2026". Funds flow: management practice, not required by the Companies Act; AS 3 for the comparison.
+- Story: Porunai Bank, Tenkasi: Ponnusamy, Thenmozhi, Zakira. Case: Pachaimalai Bank, Thuraiyur: Glory, Hameed.
+- Greeting / goodbye: fresh for B13.
+===
+## Opening
+Blow the dust off first, please, this sheet is from nineteen ninety-four. Ponnusamy has kept it in his lower drawer all these years, between two ledgers. || JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · Rules as on 31 December 2026
+A farmer had taken a crop loan from us, for one season, and in the balance sheet everything looked fine. Only this sheet showed the cinema. || a short CROP LOAN → a CINEMA?
+It is called funds flow statement. You will learn what fund means here, how to see money moving with two balance sheets only, and how it differs from the cash flow of last time. || FUNDS FLOW STATEMENT: 1 what is a FUND? 2 SOURCES and USES 3 the SUMS 4 FUNDS or CASH flow?
+## What is a fund?
+Funds are not cash here. They are what is left in the shop to work with, if you take away what must be paid soon. || FUNDS = NET WORKING CAPITAL
+Current assets minus current liabilities. This difference is the working capital. || CURRENT ASSETS − CURRENT LIABILITIES
+Stock one lakh, customers fifty thousand, suppliers sixty thousand. How large is it? || stock 1,00,000 + debtors 50,000 − creditors 60,000 = ? || 9
+Ninety thousand. || Rs 90,000
+When does it change? Think of a river with two banks. On this side everything that is current, on the other side everything that lasts. || CURRENT | NON-CURRENT
+Only what crosses the river changes the fund. || FLOW OF FUNDS: one current + one NON-CURRENT account
+A customer pays. Money comes, his debt goes. Both stand on this side. Has anything crossed? || a debtor PAYS: flow of funds? || 7
+No. || NO: current ↔ current
+A machine is paid with new shares. Both stand on the other side. No again. || machine for SHARES: NO: non-current ↔ non-current
+And a machine paid from the bank account? || MACHINE paid by cheque: flow of funds? || 7
+Yes. The money was here, the machine stands there. || YES: current → non-current
+Goods are bought on credit from a supplier. Does the fund change? || GOODS bought on credit: flow of funds? || 7
+No. Both are current. || NO
+## Where from, and where to?
+Take two balance sheets, last year and this year, and put them side by side. Every difference is an answer. || two BALANCE SHEETS, compared
+If a debt has grown, money came from there. If a long asset has become smaller, it was sold, and money came from there too. Sources. || SOURCE: a LIABILITY or CAPITAL up · an ASSET down
+If an asset has grown, money went into it. If a debt has become smaller, it was paid. Uses, or applications. || APPLICATION (use): an ASSET up · a LIABILITY down
+New shares, long loans, the sale of land, and the profit from the business. All of these are sources. || SOURCES: shares · debentures · long loans · sale of fixed assets · FUNDS FROM OPERATIONS
+Machines, repaid loans, dividend, tax. Uses. || USES: fixed assets · loans repaid · DIVIDEND · tax
+Buying a machine, paying a dividend, more current liabilities. Which one gives the firm money? || Machine bought · dividend paid · current liabilities UP: which one brings money? || 9
+More current liabilities. || CURRENT LIABILITIES up
+And here the cinema appears. Short money belongs into short things, limes, seed, stock. Long money belongs into long things. || SHORT sources → SHORT uses · LONG sources → LONG uses
+On the farmer's sheet stood a source, crop loan, for eight months. And a use, building and projector. Long. || source: CROP LOAN, short · use: BUILDING, long
+Short money in a long thing. This is diversion of funds. After eight months he had to pay, and a cinema cannot be harvested. || DIVERSION: short-term funds in LONG-TERM use
+A shop buys a delivery van out of its cash credit limit. What do you call that? || VAN bought from the CASH CREDIT limit: called? || 7
+Diversion of funds. || DIVERSION OF FUNDS
+## First sum, the working capital
+The sheet has two parts. The first is the schedule of changes in working capital. Line by line you ask, better or worse? || SCHEDULE OF CHANGES IN WORKING CAPITAL
+A current asset up, working capital up. A current liability up, working capital down. || CURRENT ASSET up → WC up · CURRENT LIABILITY up → WC DOWN
+Take last year. Stock sixty thousand, customers ninety, cash thirty. That is one lakh eighty. Suppliers fifty and bills payable twenty. Seventy. How much working capital? || YEAR 1: 60 + 90 + 30 = 1,80,000 · 50 + 20 = 70,000 · WC? || 10
+One lakh ten thousand. || Rs 1,10,000
+This year stock eighty-five, customers seventy-five, cash forty-five. Two lakh five. Suppliers forty and bills thirty-five. Seventy-five. And now? || YEAR 2: 85 + 75 + 45 = 2,05,000 · 40 + 35 = 75,000 · WC? || 10
+One lakh thirty thousand. Twenty thousand more. || Rs 1,30,000 → + Rs 20,000
+Where do these twenty thousand go on the sheet, to the sources or to the uses? || WC UP by 20,000: source or use? || 8
+To the uses. The money is bound in the shop. || INCREASE in WC = APPLICATION · decrease = SOURCE
+## Second sum, funds from operations
+The second question is, how much did the business itself bring? Again we repair the profit. || FUNDS FROM OPERATIONS
+Profit one lakh forty thousand. In it four things were deducted that left no money. || NET PROFIT 1,40,000
+Depreciation thirty-five thousand. Goodwill written off, twelve. Loss on a machine, eight. And twenty that were only put into the reserve. All four come back. || + 35,000 + 12,000 + 8,000 + 20,000 (transfer to reserve) = + 75,000
+And two things came in that have nothing to do with the business. A gain on an investment, fifteen, and a dividend, ten. They go out. || − 15,000 gain on investment − 10,000 dividend received = − 25,000
+How much did the business bring? || 1,40,000 + 75,000 − 25,000 = ? || 12
+One lakh ninety thousand. || Rs 1,90,000
+In this repair, what about stock and customers? Do we touch them here, as in the cash flow? || STOCK and DEBTORS: adjusted here? || 7
+No. They are already in the working capital. || NO: they are inside the WORKING CAPITAL
+Now everything together. A trader buys a machine for two lakh and sells the old one for fifty thousand. He brings in one lakh, and he pays back sixty thousand of a term loan. || machine − 2,00,000 · old one + 50,000 · capital + 1,00,000 · term loan − 60,000
+Sources one lakh fifty. Uses two lakh sixty. How much did he take out of the working capital? || sources 1,50,000 · uses 2,60,000: working capital? || 12
+One lakh ten thousand. It went down, and this decrease stands with the sources. || WC DOWN by Rs 1,10,000 = a SOURCE
+## Yellow or white?
+Now lay the two sheets side by side, Ponnusamy's yellow one and the white one of last time. || FUNDS FLOW ↔ CASH FLOW
+The yellow one looks at the working capital, the white one at cash. || NET WORKING CAPITAL ↔ CASH and equivalents
+The yellow one thinks in years, will the money be long enough? The white one thinks in weeks, can they pay? || MEDIUM / LONG-TERM planning ↔ SHORT-TERM liquidity
+The yellow one needs the schedule of working capital. The white one does not. || needs the WC SCHEDULE ↔ does not
+And the law asks only for one. Which one? || Required by LAW: which one? || 6
+The white one, cash flow. Funds flow is a tool for managers and for bankers. || CASH FLOW: AS 3, Companies Act · FUNDS FLOW: management tool
+Can one go up while the other goes down? Watch. A trader has fifty thousand in cash, customers owe him forty, he owes thirty. || start: cash 50,000 · debtors 40,000 · creditors 30,000 → WC 60,000
+He sells on credit for one lakh. The goods cost him seventy thousand, paid in cash. And his old customers bring the forty. || sells 1,00,000 on CREDIT · pays 70,000 cash for goods · collects 40,000
+Cash now, fifty plus forty minus seventy? || CASH = 50 + 40 − 70 thousand = ? || 9
+Twenty thousand. It fell by thirty. || Rs 20,000 (− 30,000)
+But customers now owe him one lakh. So the working capital is twenty plus one hundred minus thirty, ninety thousand. It grew by thirty. || WC = 20 + 100 − 30 = Rs 90,000 (+ 30,000)
+So a firm can look healthy on yellow paper and still miss its instalment. || WC up, CASH down: may still DEFAULT
+Profit rises by ten per cent every year, and cash flow is negative every year. Is that a good sign for a lender? || PROFIT + 10% a year, CASH FLOW negative for years: good? || 8
+No. It is a warning. The profit sits in customers and stock. || WARNING: profit trapped in DEBTORS and STOCK
+## Thuraiyur, Pachaimalai Bank
+Now let us test you in an onion market. At Pachaimalai Bank in Thuraiyur, Glory compares two balance sheets, and Hameed draws the arrows. || Pachaimalai Bank, Thuraiyur
+Long-term loans rose by five lakh. Source or use? || long-term LOANS up 5 lakh: source or use? || 6
+Source. || SOURCE
+Land was bought for seven lakh. Of that, two lakh came out of the short-term limit. What does Glory write into her report? || LAND 7 lakh, 2 lakh of it from the short-term limit: called? || 8
+Diversion of two lakh. || DIVERSION of short-term funds: Rs 2 LAKH
+Working capital was four lakh, now it is three. Where does the one lakh stand? || WC 4 → 3 lakh: where? || 7
+With the sources. || SOURCES
+The onion trader paid his supplier from the current account. Flow of funds? || CREDITOR paid from the bank account: flow of funds? || 7
+No. Both are current. || NO
+## Five questions, the way the paper asks them
+Fold the yellow paper carefully. First. In this statement, funds means what? || 1. FUNDS = ? || 6
+Net working capital. || NET WORKING CAPITAL
+Second. A current asset rises. Does the working capital rise or fall? || 2. CURRENT ASSET up: working capital? || 6
+It rises. || UP
+Third. What do you learn from a funds flow statement? || 3. FUNDS FLOW STATEMENT shows? || 8
+Where funds came from and where they went, between two balance sheet dates. || SOURCES and APPLICATIONS between TWO balance sheet dates
+Fourth. Increase in working capital, source or application? || 4. INCREASE in working capital: source or application? || 6
+Application. || APPLICATION
+Fifth. Which of the two statements is compulsory for a company? || 5. COMPULSORY: funds flow or cash flow? || 6
+Cash flow. || CASH FLOW
+## From memory
+Think of the river, and put things on both sides. || M: FUNDS = current assets − current liabilities → flow only ACROSS the river → SOURCE: liability up, asset down · USE: asset up, liability down → short money, long use = DIVERSION → WC up = use, down = source → FUNDS FROM OPERATIONS: profit + depreciation, goodwill, loss, reserve − other gains → CASH FLOW: law, short-term · FUNDS FLOW: tool, long-term
+When is there a flow of funds? || FLOW OF FUNDS: when? || 9
+When one account is current and the other one is not. || one CURRENT, one NON-CURRENT
+And which two sources can you name? || two SOURCES? || 8
+New shares, a long loan, the sale of a fixed asset, funds from operations. || SHARES · LONG LOANS · SALE OF ASSETS · FUNDS FROM OPERATIONS
+Zakira has listened from the door. Now you can read everybody's accounts, she says to Thenmozhi. The pickles, the cement, the cinema. Only one house is missing. || pickles, cement, cinema … and?
+Ours. A bank does not follow schedule three. It has a law of its own, and it is older than Ponnusamy. || the accounts of a BANK: which law?
