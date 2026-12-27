@@ -17,11 +17,11 @@ Vikas has the new kind. His rate is measured by something outside the bank, so i
 Outside means, the bank cannot change it. It may be the repo rate, or the yield of treasury bills of three or six months. || BENCHMARK: REPO RATE · 3-month or 6-month TREASURY BILL yield · another FBIL rate
 New floating loans to people and to small firms must be of this kind. And the rate is adjusted at least every three months. || NEW floating RETAIL and MSME loans · reset at least every 3 MONTHS
 So Vikas feels it soon, upwards and downwards. || Fast, UP and DOWN
-Naveen's loan is older. His rate comes from inside the bank, from what money costs us. It is the marginal cost of funds based lending rate, M-C-L-R. || MARGINAL COST OF FUNDS BASED LENDING RATE (MCLR), since April 2016
+Naveen's loan is older. His rate comes from inside the bank, the marginal cost of funds based lending rate, M-C-L-R, which replaced the base rate in April twenty sixteen. || MARGINAL COST OF FUNDS BASED LENDING RATE (MCLR), since April 2016
 Marginal means the next rupee. What would we pay today for new deposits? || MARGINAL = the cost of the NEXT rupee
 It has four parts. The first is that cost of new money. || 1. MARGINAL COST OF FUNDS
-The second you can explain yourselves since yesterday. Three rupees of every hundred earn nothing at the Reserve Bank. That loss is counted too. || 2. NEGATIVE CARRY ON CRR
-The third is our running cost, salaries and rent. The fourth is a little more for longer loans. || 3. OPERATING COST · 4. TENOR PREMIUM
+The second is the negative carry on the cash reserve, the loss because three rupees of every hundred earn nothing at the Reserve Bank. || 2. NEGATIVE CARRY ON CRR
+The third is our operating cost, such as salaries and rent. The fourth is a tenor premium, a little extra for longer loans. || 3. OPERATING COST · 4. TENOR PREMIUM
 The exam slips in a fifth one, the statutory liquidity ratio, or the risk of the customer. Neither belongs to the four. || TRAP: SLR and credit risk are NOT in it
 A bank must publish it for five periods. One night, one month, three months, six months and one year. Two months is not required. || FIVE PERIODS: overnight · 1 · 3 · 6 months · 1 year (not 2 months)
 Now you see why Naveen waits. Our deposits get more expensive only slowly, and then his rate is changed only on its own day, often once a year. || Slow: deposits change slowly, reset often once a YEAR
@@ -37,7 +37,7 @@ The strongest tool is this. It buys and sells government bonds in the market. Th
 Always ask, where does the money go? If the Reserve Bank buys bonds, it pays for them. So money comes into the market. || RBI BUYS → money IN
 If it sells bonds, it receives money. So money leaves the market. || RBI SELLS → money OUT
 One key to an old question had this the wrong way round, and called buying a contraction. Do not follow it. Buying expands. || TRAP: BUYING is EXPANSIONARY, not contractionary
-Such a purchase is for long. For a few days there are auctions. The Reserve Bank says, bring me your spare money, and tell me your rate. || For LONG: OMO · for a FEW DAYS: auctions
+Such an open market operation is for the long term. For just a few days, the Reserve Bank holds auctions and says, bring me your spare money and quote your rate. || For LONG: OMO · for a FEW DAYS: auctions
 Because the banks themselves offer the rate, it is variable. This is the variable rate reverse repo auction, V-R-R-R. It takes money out. || VARIABLE RATE REVERSE REPO (VRRR): banks BID · money OUT
 Most of them run for seven days, and they can run from one night to fourteen days. || mostly 7 DAYS · overnight to 14 days
 Without the word reverse it brings money in. Variable rate repo. || VARIABLE RATE REPO (VRR): money IN
@@ -45,7 +45,7 @@ And then the time of two thousand four. So many dollars came into India that the
 The government sold special bonds, and locked the money away. It could not be spent. That is the market stabilisation scheme, M-S-S. || MARKET STABILISATION SCHEME (MSS), 2004: absorbs EXCESS money for long
 A trap. The government does not use this money for its budget. || TRAP: NOT for the government's deficit
 All these tools hit everybody at once. We call them quantitative. The rates and the two ratios belong here too. || QUANTITATIVE: rates · CRR · SLR · OMO · MSS → for EVERYBODY
-Others aim at one place. Whoever pledges gold or shares may get less for them. Or the Reserve Bank talks seriously to the banks, that is moral suasion. || QUALITATIVE: MARGIN on loans · credit rationing · MORAL SUASION → for ONE place
+Others are qualitative tools that aim at specific areas, such as tighter margins on gold or shares, or the Reserve Bank talking seriously to banks, called moral suasion. || QUALITATIVE: MARGIN on loans · credit rationing · MORAL SUASION → for ONE place
 The Reserve Bank buys bonds in the market. Does this raise or lower the amount of money? || RBI buys bonds: more or less money? || 7
 More money. || MORE
 What does the variable rate reverse repo do, bring money in or take it out? || VRRR: money in or out? || 7
@@ -61,7 +61,7 @@ Did our banks lose much on American paper? No, almost nothing. They had very lit
 But it came in by the back door. Foreigners took their money home. Our exporters lost orders. Credit from abroad became scarce. || INDIRECT: money leaves · exports fall · less credit from abroad
 Growth had been above nine per cent a year. It fell to six point seven. || GROWTH: 9.4% → 6.7% in 2008-09
 So the Reserve Bank turned round, and opened everything. In a few months the repo rate went from nine to four point seven five. || REPO RATE: 9% → 4.75%
-The cash reserve ratio went from nine to five. The other ratio went from twenty-five to twenty-four. || CRR: 9% → 5% · SLR: 25% → 24%
+The cash reserve ratio went from nine to five, and the statutory liquidity ratio went from twenty-five to twenty-four. || CRR: 9% → 5% · SLR: 25% → 24%
 It bought back the special bonds of two thousand four, so that locked money came out again. || MSS unwound → money IN
 It sold dollars, so that the rupee did not fall too fast. And it gave sixteen thousand crore to SIDBI, to the housing bank and to EXIM Bank. || Sold DOLLARS · Rs 16,000 CRORE for SIDBI, NHB, EXIM BANK
 When business was better, in early twenty ten, it slowly closed the doors again. || EXIT: from early 2010

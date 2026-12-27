@@ -70,7 +70,7 @@ N014 · Bank-based.
 
 ## Its parts
 
-N015 · The machine has four parts. Institutions, markets, instruments and services.
+N015 · Now, what is this financial machine made of? It has four parts: institutions, markets, instruments, and services.
 
 > 1 C: "INSTITUTIONS · MARKETS · INSTRUMENTS · SERVICES"
 
@@ -78,7 +78,7 @@ N016 · Institutions are banks, insurers, pension funds, mutual funds, and finan
 
 > 1 C: "INSTITUTIONS: banks · insurers · pension funds · mutual funds · NBFCs"
 
-N017 · Markets are places where money is traded, even if they are only in a computer. The money market, the capital market, the market for dollars.
+N017 · Markets are places where money is traded, even if they exist only on a computer, the money market, the capital market, and the foreign exchange market.
 
 > 1 C: "MARKETS: money · capital · foreign exchange"
 
@@ -98,11 +98,11 @@ N021 · IRDAI for insurance. And PFRDA for pensions.
 
 > 1 C: "IRDAI: insurance · PFRDA: pensions"
 
-N022 · There is one group with a strange name, the non-intermediary institutions. They lend for development, but they do not take deposits from the public.
+N022 · Among institutions, there is one special group called non-intermediary institutions, development bodies that lend for long-term growth without taking deposits from the public.
 
 > 1 C: "NON-INTERMEDIARY INSTITUTIONS: finance development, NO public deposits"
 
-N023 · Finance companies, mutual funds, funds that buy bad loans. All of these are financial companies without being banks, and all of them are regulated.
+N023 · Alongside them sit non-bank financial intermediaries, finance companies, mutual funds, and funds that buy bad loans, which are not banks, yet all of them are regulated.
 
 > 1 C: "NON-BANK, but REGULATED: NBFC · mutual fund · asset reconstruction company · infrastructure debt fund"
 
@@ -186,11 +186,11 @@ N042 · Now the history, and you need only four drawers. The exam gives you an e
 
 > 1 C: "FOUR PHASES"
 
-N043 · The first drawer goes up to nineteen fifty-one, before the plans. Few banks, many moneylenders, nothing for the village.
+N043 · The first drawer goes up to nineteen fifty-one, before the five-year plans. The system was mostly unorganised, few banks, many moneylenders, and nothing for the village.
 
 > 1 C: "PHASE 1: up to 1951, mostly UNORGANISED"
 
-N044 · But three foundations were laid in it. The Imperial Bank in twenty-one, the Reserve Bank in thirty-five, and the Banking Regulation Act in forty-nine.
+N044 · Yet three big foundations were laid in it: the Imperial Bank in nineteen twenty-one, the Reserve Bank in nineteen thirty-five, and the Banking Regulation Act in nineteen forty-nine.
 
 > 1 C: "1921 IMPERIAL BANK · 1935 RBI · 1949 BANKING REGULATION ACT"
 
