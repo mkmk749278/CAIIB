@@ -44,7 +44,7 @@ N008 · The second duty. After the auction it always names two prices, one for b
 
 > 1 C: "DUTY 2: two-way prices, MARKET MAKER"
 
-N009 · Who watches them? The Reserve Bank, not SEBI.
+N009 · Who regulates them? The Reserve Bank, not SEBI.
 
 > 1 C: "REGULATOR: RBI, not SEBI"
 

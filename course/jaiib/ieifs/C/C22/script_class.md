@@ -18,7 +18,7 @@ N002 · And she is right. SEBI has nine people on its board, IRDAI has ten, and 
 
 > 1 C: "BOARDS: SEBI 9 · IRDAI 10 · PFRDA 7"
 
-N003 · You also had a question about two pensions. Her father was in a factory, so he has the provident fund, and that belongs to the Ministry of Labour. Hers is the National Pension System, and PFRDA watches it.
+N003 · You also had a question about two pensions. Her father was in a factory, so he has the provident fund, and that belongs to the Ministry of Labour. Hers is the National Pension System, and PFRDA regulates it.
 
 > 1 C: "Father: EPF, Ministry of LABOUR · Mythili: NPS, PFRDA"
 
@@ -48,11 +48,11 @@ N009 · And five others, of whom at least three work there full time. That makes
 
 > 1 C: "+ 5 others (at least 3 WHOLE-TIME) = 9"
 
-N010 · Whom does it watch? The stock exchanges, BSE and NSE. The depositories, where shares lie, NSDL and CDSL. And brokers and mutual funds.
+N010 · Whom does it regulate? The stock exchanges, BSE and NSE. The depositories, where shares lie, NSDL and CDSL. And brokers and mutual funds.
 
 > 1 C: "Watches: BSE, NSE · NSDL, CDSL · brokers · MUTUAL FUNDS"
 
-N011 · How many of the five others must work full time at least?
+N011 · Out of those five other members, at least how many must be full-time?
 
 > 1 C: "Whole-time members: at least?" · H: 6 s
 
@@ -60,7 +60,7 @@ N012 · Three.
 
 > 1 C: "3"
 
-N013 · Who watches NSDL, where Rukhmini's shares lie?
+N013 · Who regulates NSDL, where investors' shares are held?
 
 > 1 C: "NSDL: regulator?" · H: 6 s
 
@@ -126,7 +126,7 @@ N028 · The higher the court, the longer the time. So forty-five first, then six
 
 > 1 C: "45 → 60"
 
-N029 · Someone has gained ten crore by insider trading. How high can the penalty be?
+N029 · Someone has gained ten crore rupees through insider trading. What is the maximum penalty SEBI can impose?
 
 > 1 C: "Profit 10 crore: penalty up to?" · H: 12 s
 
@@ -168,7 +168,7 @@ N038 · One, five, four. More than twenty past questions want only these three n
 
 > 1 C: "1 + 5 + 4"
 
-N039 · How long do they stay? Five years, but nobody stays after sixty-five.
+N039 · What is their tenure? Five years, or until they turn sixty-five, whichever is earlier.
 
 > 1 C: "TERM: 5 YEARS or up to age 65, whichever is earlier"
 
@@ -180,7 +180,7 @@ N041 · There is also a council that gives advice, the Insurance Advisory Commit
 
 > 1 C: "INSURANCE ADVISORY COMMITTEE: up to 25 members"
 
-N042 · As we speak of committees, let us put the four names side by side. Malhotra is insurance.
+N042 · As we speak of committees, let us put the three names side by side. Malhotra is insurance.
 
 > 1 C: "MALHOTRA (1993): INSURANCE"
 
@@ -222,7 +222,7 @@ N051 · One chairperson, three full time, three part time. Seven.
 
 > 1 C: "1 CHAIRPERSON + 3 WHOLE-TIME + 3 PART-TIME = 7"
 
-N052 · It began in two thousand three, but only as a trial. Its act was passed in September twenty thirteen, and it holds since the first of February, twenty fourteen.
+N052 · It began in two thousand three as an interim body without its own law. Its act was passed in September twenty thirteen, and came into force on the first of February, twenty fourteen.
 
 > 1 C: "2003: interim · PFRDA ACT passed 19 SEPTEMBER 2013 · in force 1 FEBRUARY 2014"
 
@@ -230,7 +230,7 @@ N053 · In the government it belongs to the Department of Financial Services in 
 
 > 1 C: "DEPARTMENT OF FINANCIAL SERVICES, MINISTRY OF FINANCE"
 
-N054 · It watches the National Pension System, NPS, and the Atal Pension Yojana for people with small incomes.
+N054 · It regulates the National Pension System, NPS, and the Atal Pension Yojana for people with small incomes.
 
 > 1 C: "NATIONAL PENSION SYSTEM (NPS) · ATAL PENSION YOJANA (APY)"
 
@@ -266,7 +266,7 @@ N062 · The pension fund.
 
 > 1 C: "PENSION FUND"
 
-N063 · Provident fund, NPS, Atal Pension Yojana. Which one does PFRDA not watch?
+N063 · Provident fund, NPS, Atal Pension Yojana. Which one does PFRDA not regulate?
 
 > 1 C: "EPF · NPS · Atal Pension Yojana: NOT PFRDA?" · H: 7 s
 
@@ -288,7 +288,7 @@ N067 · Lavanya is alone at the counter of Pennar Commercial Bank in Nellore, wh
 
 > 1 C: "Pennar Commercial Bank, Nellore"
 
-N068 · The engineer writes, a man in a chat group gained eleven crore by fraud with shares. How high can the penalty be?
+N068 · The engineer writes: a man in a chat group gained eleven crore through share-market fraud. What is the maximum penalty?
 
 > 1 C: "Fraud, profit 11 crore: penalty up to?" · H: 14 s
 
@@ -354,7 +354,7 @@ N083 · One. The two come from the government.
 
 > 1 C: "1 from RBI · 2 from the GOVERNMENT"
 
-N084 · Fifth. Since which year does the act for PFRDA hold?
+N084 · Fifth. From which year did the PFRDA Act come into force?
 
 > 1 C: "5. PFRDA Act in force since?" · H: 7 s
 

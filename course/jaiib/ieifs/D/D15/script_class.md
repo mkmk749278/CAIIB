@@ -194,7 +194,7 @@ N044 · We take deposits from everybody, and we give loans. A merchant bank take
 
 > 1 C: "COMMERCIAL: DEPOSITS and LOANS · MERCHANT: NO public deposits"
 
-N045 · We are watched by the Reserve Bank. They are watched by SEBI.
+N045 · We are regulated by the Reserve Bank. They are regulated by SEBI.
 
 > 1 C: "COMMERCIAL: RBI · MERCHANT: SEBI"
 

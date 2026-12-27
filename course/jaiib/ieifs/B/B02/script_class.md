@@ -368,6 +368,6 @@ N085 · So far we have looked only at the buyers. But when mangoes cost more, so
 
 > 1 C: "Price up: what do the FARMERS do? Where do both sides meet?"
 
-N086 · Guddi gives you the last mango for nothing. You know what it is worth to you now.
+N086 · Guddi gives you the last mango for free. You know what it is worth to you now.
 
 > 1 C: "The last mango"

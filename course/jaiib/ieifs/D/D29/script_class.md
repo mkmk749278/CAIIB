@@ -14,7 +14,7 @@ N001 · Asif, put the hammer down for half an hour, we want to talk about your s
 
 > 1 C: "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026"
 
-N002 · The number goes from three hundred to nine hundred. It is kept by a credit information company. And once a year he may see it for nothing. Those were my questions.
+N002 · The number goes from three hundred to nine hundred. It is kept by a credit information company. And once a year he may see it for free. Those were my questions.
 
 > 1 C: "SCORE: 300 to 900 · kept by a CREDIT INFORMATION COMPANY · FREE once a year"
 
@@ -194,7 +194,7 @@ N044 · Uniform credit reporting format.
 
 ## What can Asif do?
 
-N045 · First, look. Each of the four must give him one full report every year for nothing.
+N045 · First, look. Each of the four must give him one full report every year free of charge.
 
 > 1 C: "FREE FULL CREDIT REPORT: once a calendar year from EACH company"
 
@@ -218,7 +218,7 @@ N050 · After thirty days without an answer he gets a hundred rupees for every f
 
 > 1 C: "Later than 30 days: Rs 100 A DAY to the customer"
 
-N051 · How often can he see his report for nothing?
+N051 · How often can he see his report free of charge?
 
 > 1 C: "Free report: how often?" · H: 6 s
 

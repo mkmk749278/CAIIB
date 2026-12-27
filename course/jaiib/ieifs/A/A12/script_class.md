@@ -274,7 +274,7 @@ N062 · India proposed that, at the first meeting of the solar alliance. One Sun
 
 > 1 C: "OSOWOG = ONE SUN ONE WORLD ONE GRID · International Solar Alliance"
 
-N063 · And small things count too. Pannalal has his panels on the roof now. The programme is called PM Surya Ghar. It wants to reach one crore homes, with up to three hundred units a month for nothing.
+N063 · And small things count too. Pannalal has his panels on the roof now. The programme is called PM Surya Ghar. It wants to reach one crore homes, with up to three hundred units a month for free.
 
 > 1 C: "PM SURYA GHAR: 1 crore homes · up to 300 units free a month · subsidy Rs 30,000 to 78,000"
 
@@ -334,7 +334,7 @@ N076 · All four.
 
 > 1 C: "ALL FOUR"
 
-N077 · Second. Which one is not infrastructure? Irrigation, telecommunication, railways, manufacturing.
+N077 · Second. Irrigation, telecommunication, railways, manufacturing. Which one is not infrastructure?
 
 > 1 C: "2. Which is NOT infrastructure?" · H: 6 s
 

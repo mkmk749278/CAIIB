@@ -114,7 +114,7 @@ N025 · So accounts do not show the exact value of a business. And they do not p
 
 > 1 C: "NOT the exact value · NO guarantee against fraud"
 
-N026 · What makes a statement useful? Four qualities. One can understand it. It is relevant, that means it matters for the decision. One can rely on it. And one can compare it with last year.
+N026 · What makes a statement useful? Four qualities: it is understandable, it is relevant, meaning it matters for the decision, it is reliable, and it is comparable with last year.
 
 > 1 C: "FOUR QUALITIES: UNDERSTANDABLE · RELEVANT · RELIABLE · COMPARABLE"
 
@@ -122,7 +122,7 @@ N027 · And a last rule that sounds like Sankari's grandmother. A business lives
 
 > 1 C: "A business survives only if RETURNS are more than COSTS"
 
-N028 · A strike makes all the workers unhappy. Is their mood written in the accounts?
+N028 · A strike makes all the workers unhappy. Is their mood recorded in the accounts?
 
 > 1 C: "Workers' mood: in the accounts?" · H: 6 s
 
@@ -140,7 +140,7 @@ N031 · Understandable, relevant, reliable, comparable.
 
 ## Three branches
 
-N032 · So far we had one kind of accounting. In fact there are three, because three people ask three different questions.
+N032 · So far we spoke as if there were only one kind of accounting. In fact there are three, because three different questions get asked.
 
 > 1 C: "THREE people, THREE questions"
 
@@ -156,7 +156,7 @@ N035 · And she asks, shall I open a second stall next year? That is management 
 
 > 1 C: "MANAGEMENT ACCOUNTING: decisions · looks AHEAD · for INSIDERS"
 
-N036 · There is also the question of when to write. If you write only when cash moves, that is the cash basis. If you write as soon as you have earned or owe it, that is the accrual basis.
+N036 · There is also the question of when to write. If you write only when cash moves, that is the cash basis. If you record an income as soon as you earn it, or an expense as soon as you owe it, that is the accrual basis.
 
 > 1 C: "CASH BASIS: when cash moves ↔ ACCRUAL BASIS: when earned or owed"
 
@@ -214,7 +214,7 @@ N049 · Then came the factories and the big companies. The owners were now thous
 
 > 1 C: "INDUSTRIAL REVOLUTION: owners ≠ managers → REPORTS and AUDIT"
 
-N050 · In India the Institute of Chartered Accountants was founded in forty-nine. In seventy-seven it set up the board that writes our accounting standards.
+N050 · In India, the Institute of Chartered Accountants was founded in nineteen forty-nine. In nineteen seventy-seven it set up the board that writes our accounting standards.
 
 > 1 C: "ICAI, 1949 · ACCOUNTING STANDARDS BOARD, 1977"
 
@@ -286,7 +286,7 @@ N066 · The owner says, my brand is famous, write that in the accounts. Can he?
 
 > 1 C: ""My brand is famous": in the accounts?" · H: 7 s
 
-N067 · No, his good name has no measured price.
+N067 · No, his reputation cannot be measured in money.
 
 > 1 C: "NO: not measured in money"
 
@@ -306,7 +306,7 @@ N071 · No. Accounts do not guarantee that.
 
 > 1 C: "NO GUARANTEE"
 
-N072 · And he shows a profit, but he has no cash. Now he wants to know which department really creates value over the years. Which accounting is this?
+N072 · Now he wants to know which department of his mill really creates value over the years. Which accounting is this?
 
 > 1 C: "Profit but no cash; which department creates long-term value?" · H: 9 s
 

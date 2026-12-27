@@ -14,7 +14,7 @@ N001 · Six files lie in a row on the floor of Tawa Bank in Itarsi, because the 
 
 > 1 C: "JAIIB Indian Economy & Indian Financial System · Module A · May / June 2027 · rules as on 31 December 2026"
 
-N002 · All six want the green slip. All six are standing in front of the right door, two from farming, a student, a family, a doctor, and a company with solar panels. But Anusuya has a ruler in her hand today.
+N002 · All six want the green slip. All six are standing in front of the right door, two from farming, a student, a family, a doctor, and a retired man with solar panels. But Anusuya has a ruler in her hand today.
 
 > 1 C: "The right door is not enough"
 
@@ -80,7 +80,7 @@ N016 · The largest cities, with fifty lakh people or more. Fifty lakh rupees. T
 
 > 1 C: "50 lakh people or more: loan up to Rs 50 LAKH"
 
-N017 · The middle ones, from ten lakh people up. Forty-five lakh. And everywhere else, thirty-five.
+N017 · In middle-sized towns, from ten to fifty lakh people, the limit is forty-five lakh. And everywhere else, thirty-five lakh.
 
 > 1 C: "10 to below 50 lakh people: Rs 45 LAKH · below 10 lakh: Rs 35 LAKH"
 
@@ -176,7 +176,7 @@ N039 · Yes, up to thirty-five crore, also for public purposes such as street li
 
 > 1 C: "Yes: up to Rs 35 crore"
 
-N040 · All limits are now on one card. Pause here and copy it, twenty-five lakh for education, fifty, forty-five and thirty-five for houses, eight and twelve crore for schools and hospitals, thirty-five crore for clean power.
+N040 · Let us put all the limits together once, and you can pause here to note them: twenty-five lakh for education, fifty, forty-five and thirty-five lakh for houses, eight and twelve crore for schools and hospitals, and ten lakh or thirty-five crore for clean power.
 
 > 1 C: "EDUCATION 25 lakh · HOUSING 50 / 45 / 35 lakh (cost 63 / 57 / 44) · SCHOOLS, WATER 8 crore · HEALTH 12 crore · RENEWABLE 35 crore, household 10 lakh"
 
@@ -240,7 +240,7 @@ N054 · Its name is Rural Infrastructure Development Fund, RIDF. RBI can also na
 
 > 1 C: "RIDF = RURAL INFRASTRUCTURE DEVELOPMENT FUND, with NABARD · or other funds (NHB, SIDBI, MUDRA)"
 
-N055 · The bank gets interest on it, but very little. RBI has an official rate, the bank rate, and from that something is taken away. The more is missing, the more is taken.
+N055 · The bank gets interest on it, but very little. RBI has an official rate, the bank rate, and a cut is taken off it. The bigger the shortfall, the bigger the cut.
 
 > 1 C: "Interest = BANK RATE minus a cut"
 
@@ -336,7 +336,7 @@ N077 · Fourth. Which statement about the certificates is wrong? They are traded
 
 > 1 C: "4. PSLC: which statement is wrong?" · H: 8 s
 
-N078 · The last. The risk stays with the seller.
+N078 · The last one is wrong. The risk stays with the seller.
 
 > 1 C: "Wrong: "the buyer takes the risk""
 
@@ -350,7 +350,7 @@ N080 · The bank must put the missing amount into the rural fund or another one 
 
 ## From memory
 
-N081 · The files go back on the shelf. Say the three heights for a house once more, from the largest city down to the small town, only the loans.
+N081 · The files go back on the shelf. Say the three heights for a house once more, from the largest city down to the small town, only the loans. What are they?
 
 > 1 M: HOW LARGE? → AGRICULTURE: farm credit · infrastructure · ancillary → EDUCATION 25 lakh → HOUSING: loan 50, 45, 35 · cost 63, 57, 44 → SOCIAL: 8 crore, health 12 · Tier II to VI → RENEWABLE: 35 crore, household 10 lakh → SHORT? PSLC (4 types, e-Kuber, 31 March, no risk) · RIDF: Bank Rate −2, −3, −4 · H: 10 s
 

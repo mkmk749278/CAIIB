@@ -14,7 +14,7 @@ For each of them there is a scheme. In a list of names you would mix them up wit
 ## First, a name on a list
 Mehrunnisa is first, and Anusuya asks her, are you registered? She is not. Then we cannot begin yet, because nobody can help a business that does not officially exist. || Are you registered?
 The register is called Udyam. The owner does it on the internet, without paper and without a fee. He declares everything himself. || UDYAM REGISTRATION: online, paperless, SELF-DECLARATION (since 1 July 2020)
-And for the very small ones, who have no tax number and no computer, there is a helper beside it, the Udyam Assist Platform. A bank fills it in for them. || UDYAM ASSIST PLATFORM: for INFORMAL MICRO enterprises
+And for the very small units that have no tax number and no computer, there is a companion portal beside it, the Udyam Assist Platform. A bank fills it in for them. || UDYAM ASSIST PLATFORM: for INFORMAL MICRO enterprises
 In old books you read Udyog Aadhaar. That was the register before twenty twenty. || Old: Udyog Aadhaar, replaced on 1 July 2020
 Guddi with the fruit cart has no tax number at all. Which of the two doors is hers? || Guddi has no tax papers: which one? || 6
 The Udyam Assist Platform, because hers is an informal micro enterprise. || UDYAM ASSIST PLATFORM
@@ -36,7 +36,7 @@ The name tells you when it is used. Not on ordinary days, but when something hit
 Many books say that it ended in twenty twenty-three. But in May twenty twenty-six it came back, as version five. It runs until March twenty twenty-seven. || ECLGS 5.0: May 2026 to 31 March 2027, or until Rs 2.55 lakh crore of guarantees
 And now two figures. For micro, small and medium enterprises the government covers everything, a hundred per cent. For other businesses, such as an airline, ninety. || Cover: 100% for MSMEs · 90% for non-MSMEs, including airlines · no guarantee fee
 A small airline and a bakery both need such a loan. With which of the two does the bank still carry a small part of the risk? || Who is covered only 90%? || 6
-For the ones that are not MSMEs. Ninety is covered, and ten stay with the bank. || Non-MSME borrowers
+The small airline, because it is not an MSME. Ninety per cent is covered, and ten per cent stays with the bank. || Non-MSME borrowers
 ## Phool Singh's unpaid bill
 Phool Singh has no wish for a new loan. The money is already his. A large hotel company owes him eight lakh rupees for dal, and it will pay in five months. || Rs 8 lakh, but only in five months
 The question that I left you with was, how can he have it now? He can sell the bill. || He can SELL THE BILL
@@ -61,14 +61,14 @@ It began on the seventeenth of September twenty twenty-three, and covers eightee
 What does it give? First a short training. Then fifteen thousand rupees for new tools. And then a loan, up to three lakh in two steps. || Training · TOOLKIT Rs 15,000 · LOAN up to Rs 3 LAKH, no collateral
 The first step is one lakh, for a year and a half. The second is two lakh, for two and a half years. || Step 1: Rs 1 lakh, 18 months · step 2: Rs 2 lakh, 30 months
 Badri pays only five per cent interest. The real interest is higher, and the government pays the other eight. || Borrower pays 5% · Government pays 8%
-The two figures are often exchanged in papers. Just ask yourself who needs the help. The poor man pays the smaller number. || Smaller number = Badri
+The two figures are often swapped in exam papers. Just ask yourself who needs the help. The borrower pays the smaller number. || Smaller number = Badri
 All this money comes from the central government alone, thirteen thousand crore rupees for five years. || Rs 13,000 crore, 2023-24 to 2027-28, fully by the Centre
 A potter hears about it and asks, can I get three lakh at once for a new oven? || Three lakh at once? || 6
 No. First one lakh, and when that is in order, two lakh more. || First Rs 1 lakh, then Rs 2 lakh
 ## And everybody else?
 What about someone who is no vendor and no artisan? The boy who opens a tyre repair shop, or a woman who starts a beauty parlour? || Any other very small business?
 For them there is Mudra. It is a loan without security for very small businesses, outside farming. || PM MUDRA YOJANA: very small businesses outside farming, no collateral
-And here the names are children growing up. Shishu is the baby, up to fifty thousand. Kishore is the boy, up to five lakh. Tarun is the young man, up to ten. || SHISHU up to Rs 50,000 · KISHORE up to Rs 5 lakh · TARUN up to Rs 10 lakh
+And here the names are children growing up. Shishu is the baby, up to fifty thousand. Kishore is the boy, up to five lakh. Tarun is the young man, up to ten lakh. || SHISHU up to Rs 50,000 · KISHORE up to Rs 5 lakh · TARUN up to Rs 10 lakh
 Since twenty twenty-four he may grow a little more. Tarun Plus goes up to twenty lakh. But only for someone who has already paid back a Tarun loan. || TARUN PLUS: up to Rs 20 LAKH, only after a Tarun loan is repaid
 And one more, for those who start something completely new, and who need help on top of the loan. The Prime Minister's Employment Generation Programme, PMEGP. The government pays a part of the project as a subsidy. || PMEGP: a NEW unit, loan with a subsidy
 The whole project may cost fifty lakh if you make something, and twenty lakh if you offer a service. Both figures are twice what stands in an old book. || PMEGP: project up to Rs 50 LAKH (manufacturing) · Rs 20 LAKH (services) · old: 25 and 10
@@ -92,7 +92,7 @@ Ten crore. || Rs 10 CRORE
 Third. What did Udyam Registration replace? || 3. Udyam replaced ...? || 6
 Udyog Aadhaar. || UDYOG AADHAAR
 Fourth. PM Vishwakarma. It has eighteen trades. It gives up to three lakh. The borrower pays eight per cent. Which one is wrong? || 4. PM Vishwakarma: which is wrong? || 8
-The last. He pays five, and eight is the government's part. || Borrower 5% · Government 8%
+The last statement is wrong. He pays five per cent, and eight per cent is the government's part. || Borrower 5% · Government 8%
 Fifth. Four names from Mudra. Tarun, Shishu, Tarun Plus, Kishore. What is the order, the smallest loan first? || 5. Smallest first? || 10
 Shishu, Kishore, Tarun, Tarun Plus. || SHISHU → KISHORE → TARUN → TARUN PLUS
 ## From memory

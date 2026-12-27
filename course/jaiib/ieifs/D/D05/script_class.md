@@ -254,7 +254,7 @@ N059 · If it rises by only half a per cent, it falls by about two and a half.
 
 > 1 C: "Yield +0.5% → about −2.5%"
 
-N060 · The slip is to take the first number, five point two, straight away.
+N060 · The common mistake is to take the first number, five point two, straight away.
 
 > 1 C: "SLIP: using Macaulay without dividing"
 

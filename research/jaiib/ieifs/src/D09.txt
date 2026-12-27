@@ -18,7 +18,7 @@ In nineteen ninety came one for small and middle companies, which the large hous
 Two years later the National Stock Exchange, NSE. || NSE (NATIONAL STOCK EXCHANGE), 1992
 And in GIFT City there are two more. The first one there was India INX, and it belongs to BSE. || GIFT CITY: INDIA INX (promoted by BSE), the FIRST international exchange · NSE IX
 More than twenty past questions want them in the right order. BSE, Calcutta, the one over the counter, NSE, and GIFT City at the end. || ORDER: BSE 1875 → CALCUTTA 1908 → OTCEI 1990 → NSE 1992 → GIFT CITY 2016, 2017
-All of them are watched by SEBI. || REGULATOR: SEBI
+All of them are regulated by SEBI. || REGULATOR: SEBI
 There are three laws, one for contracts, one for SEBI, one for depositories. A bill wants to make a single code out of them, but it is not yet a law. || SCRA 1956 · SEBI ACT 1992 · DEPOSITORIES ACT 1996 · Securities Markets Code: only a BILL
 An exchange is called an auction market. Everybody calls a price, and the best ones find each other. || AUCTION MARKET: buy and sell orders are matched
 Which one is the oldest in Asia? || Oldest exchange in Asia? || 6
@@ -60,7 +60,7 @@ Then the preference share. It has a fixed dividend, and it is paid before the eq
 There is one exception, and it is asked. If it has got no dividend for two years, it may vote on everything. || Dividend unpaid for 2 YEARS → VOTE on all matters
 Some of them collect. What was not paid this year must be paid later. These are cumulative. || CUMULATIVE: unpaid dividend is carried forward
 The debenture you know. A lender, not an owner. || DEBENTURE: CREDITOR, fixed interest
-And there are baskets. An ETF, Exchange Traded Fund, is a basket of shares that you buy like one share. A REIT, Real Estate Investment Trust, is a basket of office buildings, and an InvIT, Infrastructure Investment Trust, is a basket of roads and power lines. || ETF = EXCHANGE TRADED FUND · REIT = REAL ESTATE INVESTMENT TRUST · InvIT = INFRASTRUCTURE INVESTMENT TRUST
+And there are baskets. An ETF is an Exchange Traded Fund, a basket of shares that you buy like one share. A REIT is a Real Estate Investment Trust, a basket of office buildings. And an InvIT is an Infrastructure Investment Trust, a basket of roads and power lines. || ETF = EXCHANGE TRADED FUND · REIT = REAL ESTATE INVESTMENT TRUST · InvIT = INFRASTRUCTURE INVESTMENT TRUST
 You can buy bonus shares and rights shares there as well, once they are listed. But not a treasury bill, that is money market. || Rights and bonus shares: tradable · T-bill, CP, CD: MONEY market
 Now a small profit. Rukhmini bought fifty shares at two hundred and forty rupees, and paid sixty rupees of charges. || 50 × 240 + 60
 That is twelve thousand and sixty in all. She sells them for three hundred each and gets fifteen thousand. || Cost 12,060 · sale 50 × 300 = 15,000

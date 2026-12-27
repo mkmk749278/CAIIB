@@ -82,11 +82,11 @@ How many statements come with the budget under this law? || FRBM: how many state
 Three. || THREE
 ## Nadiad, Wagh River Commercial Bank
 Now let us test it with a small invented country. In Nadiad, Heena and Mukesh at Wagh River Commercial Bank have written its budget on a blackboard, and you calculate with them. || Wagh River Commercial Bank, Nadiad
-The country spends a thousand crore. Taxes and fees bring seven hundred. It sells an old factory for fifty. How high is the fiscal deficit? || Spends 1,000 · taxes and fees 700 · sale 50: fiscal deficit = ? || 16
+The country spends a thousand crore. Taxes and fees bring seven hundred. It sells an old factory for fifty. What is the fiscal deficit? || Spends 1,000 · taxes and fees 700 · sale 50: fiscal deficit = ? || 16
 Two hundred and fifty crore. || 1,000 − 700 − 50 = Rs 250 CRORE
-A hundred and fifty of the spending is interest. How high is the primary deficit? || Interest 150: primary deficit = ? || 11
+A hundred and fifty of the spending is interest. What is the primary deficit? || Interest 150: primary deficit = ? || 11
 A hundred crore. || 250 − 150 = Rs 100 CRORE
-Eight hundred of the thousand are daily costs. How high is the revenue deficit? || Daily costs 800, taxes and fees 700: revenue deficit = ? || 12
+Eight hundred of the thousand are daily costs. What is the revenue deficit? || Daily costs 800, taxes and fees 700: revenue deficit = ? || 12
 A hundred crore. || 800 − 700 = Rs 100 CRORE
 Its GDP is five thousand crore. What per cent is the fiscal deficit, and is that within three per cent? || 250 ÷ 5,000 = ? || 15
 Five per cent. That is too much. || 5% → above 3%

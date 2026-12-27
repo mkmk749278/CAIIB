@@ -200,7 +200,7 @@ N046 · Now the storm. Until September two thousand eight the Reserve Bank had a
 
 > 1 C: "UNTIL SEPTEMBER 2008: fight against inflation, rates UP"
 
-N047 · Then a large bank broke down in New York, Lehman Brothers. And within weeks no bank in the world trusted another.
+N047 · Then a large bank collapsed in New York, Lehman Brothers. And within weeks no bank in the world trusted another.
 
 > 1 C: "SEPTEMBER 2008: LEHMAN BROTHERS fails"
 

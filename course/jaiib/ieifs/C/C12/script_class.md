@@ -146,7 +146,7 @@ N032 · In nineteen ninety-nine it did something that no Indian house of this ki
 
 > 1 C: "1999: first Indian DFI on the NEW YORK STOCK EXCHANGE (first Asian outside Japan)"
 
-N033 · And in two thousand two it did something that sounds unusual: the parent company merged into its own daughter company, ICICI became part of ICICI Bank.
+N033 · And in two thousand two it did something that sounds unusual: the parent company merged into its own subsidiary: ICICI became part of ICICI Bank.
 
 > 1 C: "2002: ICICI merged INTO ICICI BANK"
 

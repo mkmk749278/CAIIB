@@ -70,7 +70,7 @@ Say Macaulay is five point two years. The yield is eight per cent, and it pays t
 Eight divided by two is four per cent, or zero point zero four, so add one and divide five point two by one point zero four, which gives five. || 5.2 ÷ 1.04 = 5.0
 And now it speaks. If interest rises by one per cent, the price falls by about five per cent. || Yield +1% → price about −5%
 If it rises by only half a per cent, it falls by about two and a half. || Yield +0.5% → about −2.5%
-The slip is to take the first number, five point two, straight away. || SLIP: using Macaulay without dividing
+The common mistake is to take the first number, five point two, straight away. || SLIP: using Macaulay without dividing
 A bond has a modified duration of six. Interest falls by one per cent. What does the price do? || Modified duration 6, yield −1%: price? || 9
 It rises by about six per cent. || ABOUT +6%
 ## Counting the days

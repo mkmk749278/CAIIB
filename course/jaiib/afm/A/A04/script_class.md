@@ -28,7 +28,7 @@ N004 · There is one sum in it that has been in the exam many times, and we do i
 
 ## What counts as stock?
 
-N005 · First, what do we call stock, or inventory? Three things. Jars ready for sale. Pickle that is still in the barrel. And limes, oil and salt that wait to be used.
+N005 · First, what do we call stock, or inventory? Three things: finished goods like jars ready for sale, work in progress like pickle still in the barrel, and raw materials like limes, oil and salt waiting to be used.
 
 > 1 C: "INVENTORY: FINISHED goods · WORK IN PROGRESS · RAW MATERIALS and supplies"
 
@@ -148,7 +148,7 @@ N033 · And the cost of the sold ones is a hundred at twelve, and twenty at ten.
 
 > 1 C: "LIFO cost of sales: 100 × 12 + 20 × 10 = Rs 1,400"
 
-N034 · You see it. The same jars, but the stock is nine hundred and sixty or eight hundred. When prices rise, LIFO makes the stock and the profit small.
+N034 · You see it. The same jars, but the stock is nine hundred and sixty or eight hundred. When prices rise, LIFO makes the cost of goods sold higher, so both closing stock and profit look lower.
 
 > 1 C: "PRICES RISE: LIFO → LOWER stock, LOWER profit"
 
@@ -168,7 +168,7 @@ N038 · Eighty times eleven is eight hundred and eighty. It lies in the middle.
 
 > 1 C: "80 × 11 = Rs 880"
 
-N039 · And a large shop may use a standard cost, or work backwards from the selling price. That is allowed if the result is close to the real cost.
+N039 · And a large shop may use standard cost, or the retail method, working backwards from the selling price, if the result is close to the real cost.
 
 > 1 C: "STANDARD COST and RETAIL METHOD: allowed if CLOSE to actual cost"
 
@@ -214,7 +214,7 @@ N049 · That is A-S nine, revenue recognition. For other income it gives three s
 
 > 1 C: "AS 9: REVENUE RECOGNITION"
 
-N050 · Interest counts with time, day by day. A royalty, as the contract says. A dividend, when the right to it is there.
+N050 · Interest counts with time, day by day. A royalty, as the contract says. A dividend, when the right to receive it is established.
 
 > 1 C: "INTEREST: by TIME · ROYALTY: as per AGREEMENT · DIVIDEND: when the RIGHT is established"
 
@@ -294,7 +294,7 @@ N068 · A hundred pairs at three hundred and fifty. Thirty-five thousand.
 
 > 1 C: "100 × 350 = Rs 35,000"
 
-N069 · Old sandals cost two hundred. Nobody pays more than one hundred and twenty now. At which value do they stand?
+N069 · Old sandals cost two hundred rupees, and nobody will pay more than one hundred and twenty now. At what value should they be shown?
 
 > 1 C: "Cost 200, can be sold for 120: value?" · H: 7 s
 
@@ -320,7 +320,7 @@ N074 · No, the shoes still belong to the factory.
 
 ## Five questions, the way the paper asks them
 
-N075 · Put the jars back on the shelf while we go on, please, and softly. First. In which standard do you find FIFO and the weighted average?
+N075 · Put the jars back on the shelf gently while we go on, please. First. In which standard do you find FIFO and the weighted average?
 
 > 1 C: "1. FIFO and weighted average: AS?" · H: 6 s
 
@@ -362,7 +362,7 @@ N084 · All of it.
 
 ## From memory
 
-N085 · Look at the full shelf and not at the board. At which of two values do we show the stock?
+N085 · Look at the full shelf and not at the board. At which value do we show the stock?
 
 > 1 M: AS 2: LOWER of cost and NRV · FIFO, WEIGHTED AVERAGE · not LIFO · not construction, services, shares, livestock → AS 9: ownership and risk pass + payment certain · interest time, royalty agreement, dividend right → AS 7: percentage of completion · whole loss at once · H: 13 s
 

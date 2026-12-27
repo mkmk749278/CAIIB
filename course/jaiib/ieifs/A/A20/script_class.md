@@ -176,7 +176,7 @@ N039 · A wrong option once said that IFC is a subsidiary of RBI. You can smile 
 
 > 1 C: "NOT a subsidiary of RBI"
 
-N040 · In the second one there is insurance. A firm wants to build in a country where the government may fall tomorrow, or take the factory away. MIGA insures this danger.
+N040 · In the second room there is insurance. Suppose a firm wants to build in a country where the government might fall tomorrow or seize the factory. MIGA insures against this political risk.
 
 > 1 C: "MIGA = Multilateral Investment GUARANTEE Agency: insures POLITICAL risk"
 
@@ -210,7 +210,7 @@ N047 · To MIGA.
 
 ## Who may come in, and who decides
 
-N048 · You cannot simply walk into the third room. First you must be a member of the Fund, the doctors. Only then are you let into IBRD. And only from there into the others.
+N048 · You cannot join these World Bank Group bodies directly. First a country must join the IMF, the doctors; only then can it join IBRD, and from there the other three.
 
 > 1 C: "IMF → IBRD → IDA, IFC, MIGA"
 
@@ -234,7 +234,7 @@ N053 · Someone says, the income limits of the World Bank have been the same for
 
 > 1 C: ""The income limits never change": true?" · H: 6 s
 
-N054 · No. They are set anew every year.
+N054 · No. They are updated every year.
 
 > 1 C: "Updated each 1 July"
 
@@ -268,7 +268,7 @@ N061 · Every five years.
 
 > 1 C: "EVERY 5 YEARS"
 
-N062 · And on it stands, for a power plant abroad you get insurance from the IFC.
+N062 · And the poster says that for a power plant abroad, you get insurance from the IFC.
 
 > 1 C: ""Insurance from the IFC""
 
@@ -314,7 +314,7 @@ N072 · The long loans for roads.
 
 > 1 C: "Long loans are not MIGA's work"
 
-N073 · Fifth. Name the four institutions of the group in which India sits.
+N073 · Fifth. Name the four institutions of the World Bank Group that India is a member of.
 
 > 1 C: "5. India's four?"
 
@@ -344,7 +344,7 @@ N079 · A reserve that the IMF has created for its members.
 
 > 1 C: "A RESERVE ASSET"
 
-N080 · And in which house of the group is India missing?
+N080 · And which institution of the World Bank Group is India not a member of?
 
 > 1 C: "India is missing in?" · H: 6 s
 

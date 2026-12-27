@@ -52,7 +52,7 @@ N010 · More than twenty past questions want them in the right order. BSE, Calcu
 
 > 1 C: "ORDER: BSE 1875 → CALCUTTA 1908 → OTCEI 1990 → NSE 1992 → GIFT CITY 2016, 2017"
 
-N011 · All of them are watched by SEBI.
+N011 · All of them are regulated by SEBI.
 
 > 1 C: "REGULATOR: SEBI"
 
@@ -214,7 +214,7 @@ N049 · The debenture you know. A lender, not an owner.
 
 > 1 C: "DEBENTURE: CREDITOR, fixed interest"
 
-N050 · And there are baskets. An ETF, Exchange Traded Fund, is a basket of shares that you buy like one share. A REIT, Real Estate Investment Trust, is a basket of office buildings, and an InvIT, Infrastructure Investment Trust, is a basket of roads and power lines.
+N050 · And there are baskets. An ETF is an Exchange Traded Fund, a basket of shares that you buy like one share. A REIT is a Real Estate Investment Trust, a basket of office buildings. And an InvIT is an Infrastructure Investment Trust, a basket of roads and power lines.
 
 > 1 C: "ETF = EXCHANGE TRADED FUND · REIT = REAL ESTATE INVESTMENT TRUST · InvIT = INFRASTRUCTURE INVESTMENT TRUST"
 

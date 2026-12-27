@@ -180,7 +180,7 @@ N041 · For long loans, for land and wells, there is another staircase with only
 
 > 1 C: "LONG LOANS: 2 STEPS (primary and State land banks)"
 
-N042 · Who watches over them? For everything that is banking, the Reserve Bank. It got more power in twenty twenty, over their boards, their books, and over mergers.
+N042 · Who regulates them? For everything that is banking, the Reserve Bank. It got more power in twenty twenty, over their boards, their books, and over mergers.
 
 > 1 C: "RBI: regulates and supervises · more power since 2020"
 

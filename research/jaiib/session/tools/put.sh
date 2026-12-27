@@ -1,4 +1,4 @@
 # put.sh CLASS ROUND : build, check, queue two listens and send them
 cd /home/user/CAIIB; c=$1; r=$2; export P=${P:-IEIFS}; p=${P,,}; s=research/jaiib/$p/src; mkdir -p $s; q=script_ie; [ $P = AFM ] && q=script_afm; [ -f .cache/$q/$c.txt ] && cp .cache/$q/$c.txt $s/
 python3 research/jaiib/tasks/build_class.py $c $s/$c.txt; f=course/jaiib/$p/${c:0:1}/$c/script_class.md; python3 tools/gemini/script_check.py $f | tail -5; python3 research/jaiib/tasks/pause_check.py $f; python3 research/jaiib/tasks/taught_check.py $f
-[ "$3" = dry ] && exit; bash research/jaiib/tasks/queue_listen.sh $c $r 2 || exit 1; d=.cache/jaiib/ls_$c$r; mkdir -p $d; cp .cache/jaiib/listen/JAIIB_${P}_LISTEN_${c}_$r?.md $d/; timeout 60 python3 .cache/sendraw.py $d '*.md'; sed -i -E "/JAIIB_${P}_LISTEN_${c}_$r/s/wait\$/open/" .cache/jaiib/queue.tsv
+[ "$3" = dry ] && exit; bash research/jaiib/tasks/queue_listen.sh $c $r 2 || exit 1; d=.cache/jaiib/ls_${P}_$c$r; mkdir -p $d; cp .cache/jaiib/listen/JAIIB_${P}_LISTEN_${c}_$r?.md $d/; timeout 60 python3 .cache/sendraw.py $d '*.md'; sed -i -E "/JAIIB_${P}_LISTEN_${c}_$r/s/wait\$/open/" .cache/jaiib/queue.tsv

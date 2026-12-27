@@ -114,7 +114,7 @@ N025 · The bank.
 
 > 1 C: "BANK"
 
-N026 · Who watches over mutual funds?
+N026 · Who regulates mutual funds?
 
 > 1 C: "Mutual funds: regulator?" · H: 6 s
 

@@ -1,0 +1,99 @@
+# B06 · "Two, three, seven" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: B3.1 (company numbers: members, directors, capital, small company; amalgamation and acquisition).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · rules as on 31 December 2026". Companies Act, 2013; Rules as amended to 1 December 2025.
+- Story: Porunai Bank, Tenkasi: Arul, Marimuthu, Sankari, Zakira, Thenmozhi. Case: Keecheri Bank, Wadakkanchery: Rosy, Ashraf.
+- Greeting / goodbye: fresh for B06.
+===
+## Opening
+Dry the table first. Then Arul draws three columns on a sheet, and on top he writes three letters. O, for one person. Private. Public. || JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · Rules as on 31 December 2026
+Members, directors, capital. They are only small numbers. But the exam swaps them, and whoever has not said them aloud once will swap them too. || MEMBERS · DIRECTORS · CAPITAL
+So today we speak in numbers. At the end you also see what happens when one company swallows another. || then: MERGER and ACQUISITION
+## How many members
+Members are the owners, the shareholders. Marimuthu holds up two fingers, himself and Sankari. Is that enough for a private company? || PRIVATE company: 2 members, enough? || 7
+Yes. Two are enough. || PRIVATE: minimum 2
+And the upper end is two hundred. || PRIVATE: maximum 200
+Those who work there and hold shares are not counted. Even if they have left, as long as they got the shares while they worked there. || not counted: present and former EMPLOYEES
+One person company, that is easy. || OPC: 1
+And a public company? It needs more people to begin. Seven. || PUBLIC: minimum 7
+And at the top? || PUBLIC: maximum members? || 6
+No limit at all. The cement company has forty thousand. || NO LIMIT
+Say them with me. One, two, seven. || OPC 1 · PRIVATE 2 · PUBLIC 7
+A private company has a hundred and ninety shareholders, and thirty of its workers hold shares too. Is it over the limit? || PRIVATE: 190 members + 30 employee shareholders: too many? || 9
+No. The workers do not count. || NO: 190
+## How many directors
+Members own. Directors lead. They sit on the board. Here the numbers are close by, and that is the trap. || DIRECTORS: the BOARD
+One person company, one. Private, two. Public, three. || OPC 1 · PRIVATE 2 · PUBLIC 3
+So for a public company you hear two numbers. Seven for what, and three for what? || PUBLIC: 7 = ? · 3 = ? || 7
+Seven members, three directors. || 7 MEMBERS · 3 DIRECTORS
+At the top there are fifteen. Does a company need the permission of the government for a sixteenth? || maximum 15 DIRECTORS · more: government permission? || 8
+No. The shareholders can allow it themselves. It takes a special resolution, that is, three out of four votes. || NO: SPECIAL RESOLUTION of the members (75% of votes)
+How many directors does a private company need at least? || PRIVATE company: minimum directors? || 6
+Two. || 2
+## How much money
+Now the third number, and Marimuthu puts a hundred rupee note on the table. How much capital must a private company have on the first day? || PRIVATE company: minimum paid-up CAPITAL? || 8
+Nothing. There is no minimum. || NO MINIMUM
+Until twenty fifteen it was one lakh for a private and five lakh for a public one. These two numbers are still in many books, and in the options. || old, until May 2015: Rs 1 lakh private · Rs 5 lakh public ✗
+And today, for a public company? || PUBLIC company today: minimum capital? || 6
+No minimum either. || NO MINIMUM
+## Small means something
+There is a word that sounds like small talk, small company. But the law has given it numbers. || SMALL COMPANY: a legal term
+A small company saves a lot of paper. So who is small? Two conditions, and both must be met. || BOTH conditions
+The paid-up capital is not above ten crore. And the turnover is not above one hundred crore. || PAID-UP CAPITAL ≤ Rs 10 CRORE and TURNOVER ≤ Rs 100 CRORE
+These are new. They hold since the first of December, twenty twenty-five. Before that it was four crore and forty crore. || since 1 DECEMBER 2025 · old: 4 crore and 40 crore ✗
+And some can never be small, whatever their numbers are. A public company. A holding company or a subsidiary. A section eight company, and one with its own act. || NEVER small: PUBLIC · HOLDING · SUBSIDIARY · SECTION 8 · own Act
+Capital six crore, turnover ninety crore, private, on its own. Is it small? || Private · capital 6 crore · turnover 90 crore: small? || 9
+Yes. || YES
+Capital three crore, turnover twenty crore, but a subsidiary of the cement company. Small? || capital 3 · turnover 20 crore · SUBSIDIARY: small? || 8
+No. A subsidiary never is. || NO
+## Two become one
+Now Thenmozhi asks something that she has read in the newspaper. Two banks are merged, it said. What is that exactly? || MERGED: what is that?
+Imagine two drops of water on this table. If they touch, only one drop is left. This is an amalgamation. Two or more companies become one. || AMALGAMATION: two or more companies → ONE
+If the small drop runs into the big one, and the big one keeps its name, people say merger. A goes into B, and B lives on. || MERGER: A goes into B, B lives on
+Or both disappear, and there is a new one, C. That is an amalgamation too. || or A + B → a NEW company C
+In the law, the two sides have names that sound almost the same. The one that gives itself up is the transferor. The one that takes it in is the transferee. || TRANSFEROR = gives itself up, is merged · TRANSFEREE = receives, survives
+A memory hook. Transferor, with O-R, like donor. The donor gives. Transferee, with double E, like payee. The payee receives. || transferOR ~ donOR gives · transferEE ~ payEE receives
+Bank A is merged into Bank B. Which one is the transferor? || Bank A merges INTO Bank B: TRANSFEROR? || 7
+Bank A. || BANK A
+And there is another way. The big company only buys the shares of the small one, or its business. Both can live on. || ACQUISITION: buys a controlling share, or the business
+This is an acquisition. If it is about control, more than half of the votes, you also read takeover. || TAKEOVER: control, more than 50% of votes
+What do they have then? A holding company and a subsidiary. You know them from last time. || → HOLDING + SUBSIDIARY
+And in the books, the accounting standard fourteen deals with amalgamations. || AS 14: AMALGAMATIONS (Ind AS 103)
+The cement company buys sixty per cent of a ready-mix company, and both go on. Amalgamation or acquisition? || Buys 60%, both live on: amalgamation or acquisition? || 9
+Acquisition. || ACQUISITION
+## Wadakkanchery, Keecheri Bank
+Now let us test you where they dry areca nuts. At Keecheri Bank in Wadakkanchery, Rosy checks new companies, and Ashraf fills in the numbers. || Keecheri Bank, Wadakkanchery
+Five cousins want to form a public company. || 5 persons, PUBLIC company
+Is that possible? || Possible? || 6
+No. They need seven. || NO: 7
+A private company has one director, who has fallen ill. How many are missing? || PRIVATE, only 1 director: missing? || 7
+One. It needs two. || 1 (needs 2)
+A statement in Ashraf's old book says, a private company has no limit for its members. || "PRIVATE company: no limit on members": right?
+Right or wrong? || Right or wrong? || 6
+Wrong. Two hundred. || WRONG: 200
+A private company with a capital of eight crore and a turnover of one hundred and thirty crore calls itself small. || capital 8 crore · turnover 130 crore: small?
+Is it? || Small? || 7
+No. The turnover is too high. || NO: both conditions
+## Five questions, the way the paper asks them
+Fingers on the table, Marimuthu, and count along. First. How many members does a private company have at least and at most? || 1. PRIVATE: members minimum, maximum? || 7
+Two and two hundred. || 2 · 200
+Second. How many directors does a public company need? || 2. PUBLIC: minimum directors? || 6
+Three. || 3
+Third. What allows a company to have more than fifteen directors? || 3. MORE than 15 directors: how? || 7
+A special resolution. || SPECIAL RESOLUTION
+Fourth. The minimum paid-up capital of a public company? || 4. PUBLIC: minimum paid-up capital? || 6
+There is none. || NONE
+Fifth. A company takes over another one and lives on. Is it the transferor or the transferee? || 5. The company that RECEIVES and lives on? || 7
+The transferee. || TRANSFEREE
+## From memory
+Turn Arul's sheet over. The three columns, members first. || M: MEMBERS: OPC 1 · PRIVATE 2 to 200 · PUBLIC 7, no limit → DIRECTORS: 1 · 2 · 3, maximum 15, more by special resolution → CAPITAL: no minimum → SMALL: capital ≤ 10 crore and turnover ≤ 100 crore, never public, holding, subsidiary → TRANSFEROR gives, TRANSFEREE receives → ACQUISITION: control
+How many members do the three kinds need at least? || Members: OPC, private, public? || 8
+One, two and seven. || 1 · 2 · 7
+And directors? || Directors? || 6
+One, two and three. || 1 · 2 · 3
+Which two numbers make a company small? || SMALL COMPANY: two numbers? || 8
+Ten crore of capital, one hundred crore of turnover. || 10 CRORE · 100 CRORE
+So we are two, says Marimuthu, and we need no minimum. Then where does the money come from? Aunt Valliammai would put something in. || aunt Valliammai wants to put money in
+But she says, I want my six per cent every year, and I do not want to vote on anything. || 6% every year, no vote
+Arul raises his eyebrows. Your aunt has just invented something that the law knows very well. || What did the aunt invent?

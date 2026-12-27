@@ -34,7 +34,7 @@ There is one group with a strange name, the non-intermediary institutions. They 
 Finance companies, mutual funds, funds that buy bad loans. All of these are financial companies without being banks, and all of them are regulated. || NON-BANK, but REGULATED: NBFC · mutual fund · asset reconstruction company · infrastructure debt fund
 Share, bond, bank. Which of the three is an institution? || Share · bond · bank: which is an institution? || 6
 The bank. || BANK
-Who watches over mutual funds? || Mutual funds: regulator? || 6
+Who regulates mutual funds? || Mutual funds: regulator? || 6
 SEBI. || SEBI
 ## Who stays outside?
 And now to the neem tree. Seth Kanhaiya lends quickly, he asks for no form, and he knows every family. But nobody watches over him. || UNDER THE TREE: quick, no papers, no regulator

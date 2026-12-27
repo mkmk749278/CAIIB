@@ -16,7 +16,7 @@ Think of a village doctor. He has to come when he is called, also at night. For 
 The primary dealer is such a doctor for government bonds. The Reserve Bank brought this system in nineteen ninety-five. || PRIMARY DEALERS (PDs): since 1995, by RBI
 The first duty. At each auction the dealer promises to take a part, even if nobody else bids. That is underwriting. || DUTY 1: UNDERWRITE the auctions
 The second duty. After the auction it always names two prices, one for buying and one for selling. So everybody can come and go. That is a market maker. || DUTY 2: two-way prices, MARKET MAKER
-Who watches them? The Reserve Bank, not SEBI. || REGULATOR: RBI, not SEBI
+Who regulates them? The Reserve Bank, not SEBI. || REGULATOR: RBI, not SEBI
 There are two kinds. Some are companies of their own, the standalone primary dealers. By law they are non-banking finance companies, and under RBI's layer rules they always sit in the middle layer. || STANDALONE PRIMARY DEALER (SPD) = NBFC, always MIDDLE LAYER
 And some are a department in a bank. || BANK primary dealer: a DEPARTMENT of a bank
 A company of its own needs a net owned fund of a hundred and fifty crore. If it does other business too, such as company bonds, it needs two hundred and fifty. || SPD: net owned fund Rs 150 CRORE (core) · Rs 250 CRORE (with other business)

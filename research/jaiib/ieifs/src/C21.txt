@@ -12,10 +12,10 @@ That is just what I asked you last time. Four boards, four watchmen, and a storm
 It is the Financial Stability and Development Council, FSDC, and at the head of the table sits the finance minister. || FSDC = FINANCIAL STABILITY AND DEVELOPMENT COUNCIL · Chair: FINANCE MINISTER
 Tonight we go round this table by candlelight. First all the watchmen, and then the oldest one, the Reserve Bank, a little closer. || 1. The regulators 2. The Reserve Bank: board and tasks 3. Notes 4. Your deposit 5. Its subsidiaries
 ## Round the table
-The Reserve Bank watches banks, finance companies and the money market. It began on the first of April, nineteen thirty-five. || RBI: banks, NBFCs, money market · since 1 APRIL 1935
-SEBI watches shares, and also the mutual funds. It has had its own law since ninety-two. || SEBI: securities, MUTUAL FUNDS · 1988, law 1992
-IRDAI watches insurance, by the law of ninety-nine. || IRDAI: insurance · 1999
-PFRDA watches pensions. It began in two thousand three, and got its law in twenty thirteen. || PFRDA: pensions · 2003, law 2013
+The Reserve Bank regulates banks, finance companies and the money market. It began on the first of April, nineteen thirty-five. || RBI: banks, NBFCs, money market · since 1 APRIL 1935
+SEBI regulates shares, and also the mutual funds. It has had its own law since ninety-two. || SEBI: securities, MUTUAL FUNDS · 1988, law 1992
+IRDAI regulates insurance, by the law of ninety-nine. || IRDAI: insurance · 1999
+PFRDA regulates pensions. It began in two thousand three, and got its law in twenty thirteen. || PFRDA: pensions · 2003, law 2013
 These four in the order of their birth are a favourite question. Bank, shares, insurance, pension. || ORDER: RBI → SEBI → IRDAI → PFRDA
 There are two smaller ones too. IBBI is for firms that cannot pay any more, and IFSCA is for GIFT City. || IBBI: insolvency · IFSCA: international centres (GIFT City)
 RERA is for flats and builders. It appears in the options, but it does not regulate money. || RERA: real estate, NOT a financial regulator
@@ -26,7 +26,7 @@ Who sits at the head of the FSDC, the Governor or the finance minister? || FSDC:
 The finance minister. || FINANCE MINISTER
 SEBI, RERA, IRDAI, PFRDA. Which one is not a financial regulator? || SEBI · RERA · IRDAI · PFRDA: NOT a financial regulator? || 7
 RERA. || RERA
-Who watches mutual funds? || Mutual funds: regulator? || 6
+Who regulates mutual funds? || Mutual funds: regulator? || 6
 SEBI. || SEBI
 ## The oldest one
 The idea of the Reserve Bank came from a commission in nineteen twenty-six, the Hilton Young Commission. || HILTON YOUNG COMMISSION, 1926 → RBI

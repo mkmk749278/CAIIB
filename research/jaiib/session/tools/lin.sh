@@ -1,0 +1,1 @@
+cd /home/user/CAIIB; for f in .cache/lis/JAIIB_{IEIFS,AFM}_LISTEN_*; do [ -e "$f" ] || continue; b=$(basename $f); n=${b%%__*}; k=${n#JAIIB_}; k=${k/_LISTEN_/_}; d=.cache/jaiib/listen_in/$k; [ -d $d ] && continue; mkdir -p $d; cp $f $d/; echo $k; done

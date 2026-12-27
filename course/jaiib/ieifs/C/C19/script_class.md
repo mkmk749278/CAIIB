@@ -18,7 +18,7 @@ N002 · It is Rafiq's life policy, and Mythili's father has the same one in Sale
 
 > 1 C: "Two towns, one company: LIC"
 
-N003 · You were to ask at home since when we can choose. The door opened in the year two thousand. Before that the government had closed it, and even earlier it had been wide open.
+N003 · I asked you to find out at home since when we can choose our insurer. The door opened in the year two thousand. Before that the government had closed it, and even earlier it had been wide open.
 
 > 1 C: "Open → closed (1956, 1972) → open again (2000)"
 
@@ -48,7 +48,7 @@ N009 · On the first of September, nineteen fifty-six, the Life Insurance Corpor
 
 > 1 C: "LIC: 1 SEPTEMBER 1956 · LIC Act, 1956 · capital Rs 5 CRORE from the Government"
 
-N010 · Sixteen years later came general insurance. In seventy-two everything went into one house with four daughters, GIC.
+N010 · Sixteen years later came general insurance. In seventy-two all general insurers were brought under one holding company, GIC, with four subsidiaries.
 
 > 1 C: "1972: GENERAL INSURANCE nationalised → GIC + 4 subsidiaries"
 
@@ -64,11 +64,11 @@ N013 · The post office may sell life insurance in the villages. And GIC should 
 
 > 1 C: "POSTAL LIFE INSURANCE in villages · GIC: at most 5% in one company"
 
-N014 · The exam changes these numbers. Eighty for fifty, two hundred for a hundred, ten for five.
+N014 · In the exam, these numbers are often twisted, fifty per cent becomes eighty, a hundred crore becomes two hundred, and five per cent becomes ten.
 
 > 1 C: "Wrong options: 80% · 200 crore · 10%"
 
-N015 · And he said, build a watchman. It came in ninety-nine by law, and in April two thousand it began. Today we call it IRDAI, the Insurance Regulatory and Development Authority of India.
+N015 · And he recommended setting up an independent regulator. It was created by law in nineteen ninety-nine, and began work in April two thousand. Today we call it IRDAI, the Insurance Regulatory and Development Authority of India.
 
 > 1 C: "IRDA ACT, 1999 · in force 19 APRIL 2000 → IRDAI, INSURANCE REGULATORY AND DEVELOPMENT AUTHORITY OF INDIA"
 
@@ -122,7 +122,7 @@ N027 · Older question papers have seventy-four as the answer. If a hundred is t
 
 > 1 C: "Old answer: 74%"
 
-N028 · The brokers and agents' firms were earlier. For these go-betweens it is one hundred already since twenty nineteen, and without asking first.
+N028 · Brokers and corporate agents' firms got this earlier: for these insurance intermediaries, one hundred per cent foreign ownership has been allowed since twenty nineteen under the automatic route.
 
 > 1 C: "INTERMEDIARIES (brokers, surveyors): 100%, AUTOMATIC ROUTE, since 2019"
 
@@ -164,7 +164,7 @@ N037 · No. Only from five per cent.
 
 ## How large is it?
 
-N038 · Of all the money that insurers look after in India, ninety-one per cent belongs to life insurance.
+N038 · Now let us look at how big India's insurance market is today. Of all the money that insurers manage in India, ninety-one per cent belongs to life insurance.
 
 > 1 C: "LIFE: 91% of the money managed · about 75% of premiums"
 
@@ -184,7 +184,7 @@ N042 · Among those that sell directly are twenty-six for life, twenty-six gener
 
 > 1 C: "26 LIFE · 26 GENERAL · 7 HEALTH only · 2 SPECIAL: ECGC (exports), AIC (agriculture)"
 
-N043 · And where should it go? IRDAI wants every Indian insured by twenty forty-seven, when the country is a hundred years free.
+N043 · And where should it go? IRDAI wants every Indian insured by twenty forty-seven, when the country completes a hundred years of independence.
 
 > 1 C: "INSURANCE FOR ALL BY 2047"
 
@@ -192,7 +192,7 @@ N044 · For this, life policies and personal health policies are free of GST sin
 
 > 1 C: "NO GST on life and individual health policies, since 22 September 2025"
 
-N045 · The plan has three helpers with Bima in their names. Bima Sugam is a market on the internet, Bima Vistaar a simple policy for the village, and Bima Vahak the woman who brings it there.
+N045 · The plan has three initiatives with Bima in their names: Bima Sugam is an online marketplace, Bima Vistaar is a simple policy for rural areas, and Bima Vahak is the woman agent who brings it to the village.
 
 > 1 C: "BIMA SUGAM (online market) · BIMA VISTAAR (simple village policy) · BIMA VAHAK (women who sell it)"
 
@@ -234,7 +234,7 @@ N054 · In India, penetration was three point seven per cent in twenty twenty-fo
 
 > 1 C: "India 2024-25: PENETRATION 3.7% (life 2.7 + others 1.0)"
 
-N055 · And density was ninety-seven dollars.
+N055 · And density, which is usually quoted in US dollars, was ninety-seven dollars.
 
 > 1 C: "DENSITY: 97 US DOLLARS a person"
 
@@ -250,7 +250,7 @@ N058 · And now density. The premiums are two lakh crore, and the country has te
 
 > 1 C: "Premium 2 lakh crore · population 10 crore"
 
-N059 · Crore against crore goes away. Two lakh divided by ten is twenty thousand rupees a person.
+N059 · Crore cancels crore, so two lakh divided by ten gives twenty thousand rupees per person.
 
 > 1 C: "2,00,000 crore ÷ 10 crore = Rs 20,000"
 
@@ -266,7 +266,7 @@ N062 · Density.
 
 > 1 C: "DENSITY"
 
-N063 · Premium six lakh crore, GDP two hundred lakh crore. How high is penetration?
+N063 · Premium six lakh crore, GDP two hundred lakh crore. What is the penetration?
 
 > 1 C: "Premium 6 · GDP 200 lakh crore: penetration?" · H: 14 s
 
@@ -274,7 +274,7 @@ N064 · Six divided by two hundred, times a hundred. Three per cent.
 
 > 1 C: "6 ÷ 200 × 100 = 3%"
 
-N065 · Premium sixty billion dollars, one point two billion people. How high is density?
+N065 · Premium sixty billion dollars, one point two billion people. What is the density?
 
 > 1 C: "Premium 60 billion dollars · 1.2 billion people: density?" · H: 15 s
 
@@ -284,7 +284,7 @@ N066 · Sixty divided by one point two is fifty dollars.
 
 ## Sitapur, Gomti Mercantile Bank
 
-N067 · A retired teacher and a visitor from abroad sit side by side in Sitapur, at Gomti Mercantile Bank. Shalini explains, and Raghuvir writes it down for a talk.
+N067 · Now let us test these ideas with four quick branch questions. At Gomti Mercantile Bank in Sitapur, a retired teacher and a visitor from abroad sit side by side while Shalini explains and Raghuvir takes notes for a talk.
 
 > 1 C: "Gomti Mercantile Bank, Sitapur"
 
@@ -296,7 +296,7 @@ N069 · Yes, one hundred per cent, since December twenty twenty-five.
 
 > 1 C: "YES: 100%"
 
-N070 · For his talk Raghuvir has numbers of a State. Premiums twenty-four thousand crore, its product eight lakh crore. How high is penetration?
+N070 · For his talk, Raghuvir has the figures for a State: total premiums are twenty-four thousand crore, and its State GDP is eight lakh crore. What is the penetration?
 
 > 1 C: "Premium 24,000 · product 8,00,000 crore: penetration?" · H: 18 s
 
@@ -304,7 +304,7 @@ N071 · Twenty-four thousand divided by eight lakh, times a hundred. Three per c
 
 > 1 C: "24,000 ÷ 8,00,000 × 100 = 3%"
 
-N072 · In the State live six crore people. How high is density?
+N072 · In the State live six crore people. What is the density?
 
 > 1 C: "6 crore people: density?" · H: 15 s
 
@@ -346,7 +346,7 @@ N081 · One hundred per cent.
 
 > 1 C: "100%"
 
-N082 · Fourth. Malhotra wanted that GIC holds at most how much of one company?
+N082 · Fourth. The Malhotra committee recommended that GIC hold at most what share of any one company?
 
 > 1 C: "4. Malhotra: GIC in one company, at most?" · H: 7 s
 
@@ -364,7 +364,7 @@ N085 · Penetration.
 
 ## From memory
 
-N086 · Put the paper back into its cover, carefully, it breaks at the fold. Which years belong to closed, and which to open?
+N086 · Put the policy paper back into its cover carefully so it does not tear at the fold. In which years was the insurance sector closed to private firms, and when did it open again?
 
 > 1 M: INSURANCE → 1818 Oriental (life), 1850 Triton (general), 1938 Act → CLOSED: LIC 1956, 5 crore · GIC 1972 → MALHOTRA 1993: 50%, 100 crore, 5% → OPEN: IRDA Act 1999, April 2000 → FDI 26, 49, 74, 100 → SIZE: 10th, health before motor, 2047 → penetration ÷ GDP, density ÷ people · H: 14 s
 

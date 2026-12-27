@@ -32,7 +32,7 @@ N005 · Today we meet everyone who stands between you and the insurer. Then we a
 
 ## The laws and their teeth
 
-N006 · Three laws carry the whole house. The Insurance Act of nineteen thirty-eight, the LIC Act of fifty-six, and the IRDA Act of ninety-nine.
+N006 · Three laws govern the entire insurance sector: the Insurance Act of nineteen thirty-eight, the LIC Act of fifty-six, and the IRDA Act of ninety-nine.
 
 > 1 C: "INSURANCE ACT, 1938 · LIC ACT, 1956 · IRDA ACT, 1999"
 
@@ -40,7 +40,7 @@ N007 · The new law that brought the hundred per cent for foreigners changed all
 
 > 1 C: "All three amended by the SABKA BIMA SABKI RAKSHA ACT, 2025"
 
-N008 · It also gave the watchman larger teeth. An insurer that breaks the rules could be fined one crore at most. Now it is ten crore.
+N008 · It also gave IRDAI much stronger penalty powers. Earlier, an insurer that broke the rules could be fined at most one crore rupees; now it is ten crore.
 
 > 1 C: "HIGHEST PENALTY: Rs 10 CRORE (old: Rs 1 crore)"
 
@@ -48,7 +48,7 @@ N009 · And there is a new fund to teach and protect those who hold policies.
 
 > 1 C: "POLICYHOLDERS' EDUCATION AND PROTECTION FUND"
 
-N010 · One old rule stays, with a new number. The money of the policyholders may not be invested outside India.
+N010 · One old rule remains unchanged: policyholders' money cannot be invested outside India.
 
 > 1 C: "Policyholders' money: NOT invested outside India (section 27E, old 27C)"
 
@@ -56,7 +56,7 @@ N011 · And every insurer must do a part of its business in villages and with po
 
 > 1 C: "A share of business in RURAL and SOCIAL sectors"
 
-N012 · How high is the largest penalty for an insurer now?
+N012 · What is the maximum penalty for an insurer now?
 
 > 1 C: "Largest penalty now?" · H: 6 s
 
@@ -78,7 +78,7 @@ N016 · Between Rafiq and the insurer there is nearly always somebody. All of th
 
 > 1 C: "INTERMEDIARIES: link customer and insurer · licensed by IRDAI · CODE OF CONDUCT"
 
-N017 · Take the agent first. An agent sells for one life insurer. The agent is the mouth of the company.
+N017 · Take the agent first. An agent sells for one life insurer and represents the company.
 
 > 1 C: "AGENT: represents ONE insurer"
 
@@ -156,7 +156,7 @@ N035 · Think of the flood in the south. One night, and forty thousand houses un
 
 > 1 C: "One night, 40,000 houses"
 
-N036 · It would break. So it has given away a part of the risk before, to another insurer. This is reinsurance, insurance for insurers.
+N036 · It would collapse. So it passes on a part of the risk beforehand to another insurer. This is reinsurance, insurance for insurers.
 
 > 1 C: "REINSURANCE = INSURANCE FOR INSURERS"
 
@@ -222,7 +222,7 @@ N051 · Now the seven papers. One has a hole already where the name was.
 
 > 1 C: "7 papers, one damaged"
 
-N052 · You know that shares lie in a demat account and not in a drawer. The same exists for policies. The house that keeps them is an insurance repository.
+N052 · You know that shares are held in a demat account and not in a drawer. The same system exists for policies, and the institution that stores them is called an insurance repository.
 
 > 1 C: "INSURANCE REPOSITORY: keeps policies in ELECTRONIC form"
 
@@ -242,11 +242,11 @@ N056 · You can open it even if you have no policy yet. And old papers can be ch
 
 > 1 C: "Even WITHOUT a policy · old paper policies can be converted"
 
-N057 · You may name an authorised representative, who can look into the account when you are dead. But this person does not get the money. The money goes to the nominee.
+N057 · You may name an authorised representative who can access the account after your death. But this person does not receive the claim money, the money goes to the nominee.
 
 > 1 C: "AUTHORISED REPRESENTATIVE: may see the account, does NOT get the money → NOMINEE"
 
-N058 · And the repository only keeps. It does not sell policies, and it does not issue them.
+N058 · And the repository only stores policies. It does not sell policies, and it does not issue them.
 
 > 1 C: "A repository does NOT sell or issue policies"
 
@@ -346,7 +346,7 @@ N081 · False.
 
 > 1 C: "FALSE"
 
-N082 · Fourth. How high was the largest penalty before the new law, and how high is it now?
+N082 · Fourth. What was the maximum penalty before the new law, and what is it now?
 
 > 1 C: "4. Largest penalty: old and new?" · H: 7 s
 

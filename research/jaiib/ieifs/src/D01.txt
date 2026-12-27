@@ -35,7 +35,7 @@ Which office fixed the price of new shares before SEBI? || Price of new shares b
 The Controller of Capital Issues. || CONTROLLER OF CAPITAL ISSUES
 ## Short and long
 Here vegetables are on the left and grain on the right. What spoils soon, and what keeps for long. Money is sorted in the same way, by time. || Sorted by TIME
-Up to one year it is the money market. The Reserve Bank watches it. || MONEY MARKET: up to 1 YEAR · RBI
+Up to one year it is the money market. The Reserve Bank regulates it. || MONEY MARKET: up to 1 YEAR · RBI
 Over one year it is the capital market, shares and long bonds. There it is mainly SEBI. || CAPITAL MARKET: over 1 YEAR, shares and bonds · SEBI
 On the left side lie these papers. Treasury bills, by which the government borrows for ninety-one, a hundred and eighty-two, or three hundred and sixty-four days. || TREASURY BILLS: Government of India, 91 · 182 · 364 days, no interest coupon, sold below face value
 Commercial paper is the short promise of a strong company, without security. And the certificate of deposit is the short paper of a bank. || COMMERCIAL PAPER (CP): company, UNSECURED · CERTIFICATE OF DEPOSIT (CD): bank
