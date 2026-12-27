@@ -1,0 +1,150 @@
+<title>B03 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B03 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/rbwm/B/B03/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Three shelves + How wide, how long, how deep? + May a bank sell everything? + The top shelf: money that may go at any time + Money that stays + A little more for some people + What is not on our shelf? + Payyanur, Kuppam Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N088)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N088", "text": "There is a drawing on the wall of the staff room at Bhadra Bank in Davanagere. It shows a grocer's shop with three long shelves, and on the shelves are no lentils, but bank accounts. Come closer, the pencil lines are thin. Chethan, our young sales officer, has drawn it. Last week he got an idea for a product wrong, and now he wants to know what we have already. You counted your own products too. Which bring the bank a deposit, which are a loan, and which bring only a fee? Then you have the three shelves already. On the top shelf is everything that brings money in. The deposits. We owe this money, so these are the liability products. On the middle shelf is everything that takes money out and brings it back to us. Loans and credit cards. Since customers owe this to us, these are the asset products. And at the bottom is all that brings a fee. Lockers, sending money, insurance, mutual funds. Now four things are on the counter. A recurring deposit, a home loan, a current account, a credit card. Which two are not liability products? The home loan and the credit card. They are assets of the bank. A credit card looks like a service, but behind it is a loan. That is why it is on the middle shelf. At eleven, Kalavathi comes in. She has a real grocer's shop, and she laughs at the drawing. But then she looks closer. You think as I do, she says. How many kinds of things do I have? Rice, oil, soap. That is the width. How many different items do I have in all, if I count every variety across all my shelves? That is the length. And how many sorts of one thing? I have eleven sorts of rice. That is the depth. We have a savings account for salaries, one for women, one for senior citizens. And the last one. Do my things go together? I do not sell shoes beside the oil. The book calls it consistency. All four together are called the product mix. A bank has only deposits and loans, but fourteen kinds of home loan. What is small here, and what is large? The width is small, the depth is large. Kalavathi asks, could you also sell my rice? No. A bank may only do what the law allows it. It is written in Section six of the Banking Regulation Act. Besides deposits and loans, a bank may borrow money itself, and deal in trade bills like bills of exchange. Selling insurance is not in that list. A bank may do it only as an agent, for a fee. It may give letters of credit, and it may keep other people's things in safe deposit vaults. Also foreign exchange, gold and silver, and securities, which means shares and bonds. Running an insurance company ourselves is not on the list, so we may only sell other companies' policies, for a fee. Accepting deposits, giving loans, issuing credit cards, bearing the risk of an insurance. Which of these may the bank not do itself? Bear the risk of an insurance. Kalavathi wants an account for her shop. She puts in and takes out twenty times a day. For her we have the current account. No limit on the number of withdrawals. And no interest. There is one exception, and it is a sad one. If the owner dies, his balance gets the savings rate, from the day of his death until the family is paid. Her father-in-law Shivanna has his pension with us, in a savings account. It bears interest, but the bank may limit how often he takes money out. The interest is calculated on the balance of each single day. And it is credited every three months, or more often. Up to one lakh, all customers in a bank get the same rate. Above one lakh, the bank may pay different rates. If an old book talks about the lowest balance between the tenth and the last day of the month, leave it aside, that rule ended in twenty ten. Not everybody may have a savings account. A shop cannot, and a government department cannot, and a political party cannot either. A person can, a Hindu undivided family can, that is, a joint family which the tax law treats as one. And so can a self-help group. Current and savings, both have to be paid back at any time. So they are demand deposits, known as CASA, current and savings accounts. The women of a self-help group want a savings account, and a cloth merchant wants one for his shop. Whom do we send away? The cloth merchant, for his shop. He gets a current account. Shivanna has another two lakh that he will not need for a year. For that we have the term deposit. A fixed time, a fixed rate. There are several sorts. All at once, that is the fixed deposit. A little each month, that is the recurring deposit. The interest stays in and earns interest again, that is the reinvestment deposit, or the cumulative one. Or you get your money back with interest in equal parts each month. That is the annuity deposit. How short may a term deposit be? At least seven days. And how large must one single deposit be, so that we may talk about a special rate? Three crore. Then it is a bulk deposit. Before June twenty twenty-four it was two. If Shivanna suddenly needs the money, may he break the deposit? For one person's deposits up to one crore, the bank must allow it. That is why a fixed deposit is both safe and easy to take out when needed. If a customer wants just that, do not send him to shares or mutual funds. And what if he forgets it? The deposit is due, and nobody comes. Then it earns the savings rate or the old rate, whichever is lower. A deposit at seven per cent became due in March, and the owner came only in August. The savings rate is three. What does he get for these months? Three per cent, the lower one. Shivanna is seventy. On his term deposit he gets a higher rate than me, says Chethan. Yes, a bank may offer a higher rate for senior citizens. But the money must be his own. If he is the head of a joint family and puts in the money of the family, there is no extra. And people who work in the bank, or did work in it? They may get up to one per cent more. If a retired colleague is also a senior citizen, he may get both. And then there are our people abroad. A deposit of a non-resident in an NRE, or Non-Resident External account, with money from abroad, must stay one year at least. In an NRO, or Non-Resident Ordinary account, for income from India, seven days are enough. A son in Dubai wants to put his salary from there into an NRE term deposit for six months. Is that possible? No. One year at least. Before we leave the top shelf, Kalavathi spots two words in the newspaper: treasury bill and commercial paper. Are they on your top shelf too? No. In a treasury bill the government borrows. In a commercial paper a large company borrows. The bank owes nothing there. Always check who owes the money. Only if the bank owes it is it a liability product of the bank. Corporate bond, treasury bill, fixed deposit. Which of them is a liability product of a bank? The fixed deposit. Now some practice. Draw your own shelves in Payyanur, where Haneef works for Kuppam Commercial Bank. A widow brings the papers of her late husband. He had forty thousand in the current account of his shop. She asks, will it earn any interest until I get it? Yes, the savings rate, from the day of his death. A man has a deposit of sixty lakh for two years, and he must break it now. The clerk says, for such large sums that is not possible. Is he right? No. Up to one crore the bank must allow it. Mrs Pillai, seventy-four, is the head of a joint family. She wants to put in the family's money. Does she get the higher rate for senior citizens? No, because the money belongs to the family. And Haneef's bank has nineteen kinds of savings account. Which word describes that, width or depth? Depth. Now five quick questions, the way the exam asks them. One. Which of these is an asset product: fixed deposit, credit card, recurring deposit? The credit card. Two. What is the shortest time for a term deposit in India? Seven days. Three. What is the smallest amount for a bulk deposit? From three crore. Four. Which two accounts are demand deposits? Current and savings. Five. At what intervals must savings interest be credited? Every quarter, or more often. The pencil is blunt, so let us check three things from memory. One. What are the four words of the product mix? Width, length, depth, consistency. Two. A deposit into which you pay a little each month. What is its name? Recurring deposit. And the last one. How much extra may the staff of a bank get? Up to one per cent. Kalavathi buys the drawing from Chethan, for a packet of biscuits. She wants to hang it in her shop, to show her sons how to keep order. Think of the middle shelf till next time. Two men come to us. One needs money for a house, and the other for a wedding. Who gets the lower rate, and why? Rahmath eats the first biscuit. A good price for a picture, she says."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

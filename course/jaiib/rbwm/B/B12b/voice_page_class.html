@@ -1,0 +1,150 @@
+<title>B12b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B12b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/rbwm/B/B12b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + The card of the account + Our own network + Cash from the machine + If the machine keeps the money + Two names on one card + Now the beep + Tap or number? + Oddanchatram, Nanganji Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N091)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N091", "text": "Beep, says the little machine on Nirmala's fruit stall outside Bhadra Bank, and four mangoes are paid for. She has had it since this morning. Try it with your own card, she wants to hear it again. You held your card to it, and it did not ask for your secret number. Up to how much does it do that? Asked twenty-five times. And before we say it, we begin with the card in your hand. Most people in the queue at Nirmala's stall have a debit card. It is linked to their own account. If there are three hundred rupees in it, you cannot buy for four hundred. The machine says no. Who gets such a card? Whoever has a savings or a current account. Not for a loan account or a cash credit. Two exceptions you have heard. Jan Dhan accounts with an overdraft, and the Kisan Credit Card. A bank needs no permission from RBI for debit cards. And it may not force anybody to take one. In the bank next door, Kiran has opened an account, and five minutes later he has a card in his hand. But his name is not on it. Why? Because it was lying in the drawer. An instant card, the same for all. On his account there are fifteen thousand rupees. He wants to buy a phone for twenty thousand with his debit card. What happens? The payment is refused. Paying in a shop, drawing cash, buying now and paying later. Which of these is not a feature of a debit card? Buy now, pay later. Nirmala's machine shows three signs, Visa, Mastercard, RuPay. The third one is ours. It was brought in by the National Payments Corporation of India, NPCI, in twenty twelve. Who introduced RuPay: RBI, NPCI, or the State Bank? NPCI. Lokesh, our cashier, hears one question every day: how many times can I withdraw cash for free? At the machines of our own bank, five times a month. At those of other banks, three times in the large metro cities, and five times elsewhere. At other banks, metro and non-metro together cannot cross five. Three plus five does not make eight. Looking at the balance counts too. After that, each time costs up to twenty-three rupees, plus tax. In old papers it is twenty-one. And at another bank's machine, not more than ten thousand at one time. In a shop, you know, two thousand, and ten thousand in a month. A clerk was in Mumbai this month and drew three times from other banks. Then twice at home, in Davanagere, also from other banks. Now he goes once more. Is it free? No. He has used up his five. Sometimes the account is debited, and no money comes out. Then the bank must put it right without being asked. Within five days after the day itself. We write T plus five. After that, it pays a hundred rupees for each day. It is the same if a card payment in a shop fails. On the first of the month, the machine kept three thousand. They came back on the ninth. How much must the bank pay on top? Until the sixth it was in time. Three days too late, three hundred rupees. Today every card has a chip. Cards that have only the black stripe may not be issued any more. And if you save your card in a shop on the internet, the shop does not get your number, but only a stand-in, a token. If the shop is robbed, the thieves have a token that works nowhere else. Ravikumar buys a pineapple. He flies every week, and on his card there are two names, our bank and an airline. This is a co-branded card. For each trip he gets miles, and next year a free flight. What do both win? The airline gets loyal passengers. And the bank gets their purchases. But the partner has a limited role, only marketing, distribution, and offering its own goods and discounts. What Ravikumar buys with it, the airline may never see. The name of the bank must be on it, large. And the customer must know that the two share the income. And it still runs on Visa, Mastercard or RuPay. The partner does not replace the network. Permission from RBI is not needed for it. But an urban co-operative bank may not issue such cards. A petrol company would like to have a list of everything that its card holders buy, so that it can plan better. What does the bank say? No. The partner may not have these data. Which sentence is false? Co-branded cards bring loyalty. They need no network. The bank's name is on them. They need no network. Back to the mangoes. In the card there is a tiny antenna. If it comes near the machine, both of them talk to each other. The technique is called near field communication, NFC. It works over a few centimetres. And now the number. Up to five thousand rupees, without entering your PIN. Before twenty twenty-one, it was two thousand. Only in shops. Never at the cash machine, and never on the internet. Nobody can force you to use tap and pay. If you would rather put in the card and type the number, the shop must accept it. And when a card is new, tap and pay is switched off. It only works at ATMs and shops in India when you insert the card. Everything else, tapping, internet, abroad, you switch on yourself. Four mango boxes for five thousand two hundred rupees. Nirmala holds the card to the machine. What does it want now? The secret number. It is more than five thousand. A new card, fresh from the envelope. Kiran wants to pay with it for a film from abroad, on the internet. Why does it not work? He has not switched it on. Do not mix up two cards. The contactless one is of plastic. You hold it to the machine in the shop, and it lasts for years. The virtual one is only a number, for the internet, often only for a short time. Which of them can you lose in the bus? The contactless one. Now some practice. The next beep comes from a vegetable market. In Oddanchatram, Thenmozhi helps card customers of Nanganji Commercial Bank. A trader wants a debit card for his cash credit account. What does she say? That is not possible. Only for savings and current accounts. A machine debited two thousand on the tenth and gave nothing. It was put right on the fifteenth. Does the bank owe him something more? No. That is exactly five days after. Mr Ebenezer, the manager, says that a shop may refuse all customers who do not want to tap. Is that right? No. The customer chooses. And a cinema wants to make a card together with the bank, and see where its visitors spend their money. Which part is allowed? The card, yes. The data, no. Five from the paper. One. Which technique is behind tap and pay? Near field communication. Two. Up to how much is no secret number needed? Five thousand rupees. Three. How many free transactions a month at the bank's own machines? Five. Four. What is the role of a co-branding partner? Marketing and distribution, and its own goods. Five. What takes the place of the card number in online shops? A token. The mangoes are sold, so let us check three things from memory. One. When did NPCI bring RuPay? In twenty twelve. Two. How much for each day, if a failed withdrawal comes back too late? A hundred rupees. And the last one. What is a new card not able to do, before you switch it on? Tapping, internet, and payments abroad. In the evening Nirmala counts. Sixty-one beeps. And then she holds her own card to the machine, for one banana, just to hear it once more. You have paid by card, by phone, and by code. But how does the money get from one bank to the other? And who watches over all these roads? Rahmath eats her mango over the sink. That is the only right way, she says."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

@@ -1,6 +1,6 @@
 # A07 · "How Wide Is the Wobble: Standard Deviation, Variance, and Coefficient of Variation" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r5, then r7, every point fixed · before that: c1.3 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A07_r1.md`), corrected by Claude; every sum checked · blind listening r1, r2: 7 / 7 / 9 / 7.5, fixed; r3: 9 / 9 / 9.5 / 9 · second listen before recording, 27 Dec 2026, r8: 7 / 7 / 9 / 8, mended, heard again · 27 Dec 2026, r9: 7 / 8 / 9 / 9, mended, heard again · second listen before recording, 27 Dec 2026, r10: 7 / 7 / 9 / 8, mended, heard again
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r5, then r7, every point fixed · before that: c1.3 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A07_r1.md`), corrected by Claude; every sum checked · blind listening r1, r2: 7 / 7 / 9 / 7.5, fixed; r3: 9 / 9 / 9.5 / 9 · second listen before recording, 27 Dec 2026, r8: 7 / 7 / 9 / 8, mended, heard again · 27 Dec 2026, r9: 7 / 8 / 9 / 9, mended, heard again · second listen before recording, 27 Dec 2026, r10: 7 / 7 / 9 / 8, mended, heard again · r11: 7 / 7 / 9 / 8, combined spread and standard error now worked before they are asked, heard again
 - Syllabus: A3.10. Facts with opened sources: `gemini_ABM_SCRIPT_A07_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Vedavati Bank, Kadapa: Prakash, Meenakshi, Arvind, Jyoti.
@@ -18,7 +18,7 @@ N002 · Now Kalpana lays two collection reports side by side on Alka's desk. Luc
 
 > 1 N: "Previous homework check: Open-ended top class breaks Range (no max), but QD = (Q₃ − Q₁) ÷ 2 still works ✓"
 
-N003 · Today you will learn to measure spread with variance and standard deviation on a basic calculator, for a short list of figures and for a grouped table. Then we will see what happens to the spread when every figure is shifted or scaled, and the coefficient of variation will settle Kalpana's two-branch contest.
+N003 · Today you will learn to measure spread with variance and standard deviation on a basic calculator, for a short list of figures and for a grouped table. Then we will see what happens to the spread when every figure is shifted or scaled, when two groups are merged into one, and when we only have a sample. And at the end the coefficient of variation will settle Kalpana's two-branch contest.
 
 > 1 M: 4-branch lesson map — "Ungrouped SD & Variance" · "Grouped Table SD" · "Zero SD, Shift & Scale" · "Coefficient of Variation"
 
@@ -104,7 +104,7 @@ N023 · One quick exam-hall habit: check whether the question says population, c
 
 > 1 N: "Exam check: 'population / census' → ÷ N · 'sample' → ÷ (n − 1)"
 
-N024 · Also watch a fast one-tap question that has appeared in a past exam: if the question already hands you the variance — say population variance equals sixty-four — do not re-square anything. Standard deviation is simply the square root of variance, so press the square-root key once and you are done.
+N024 · Also watch a fast one-tap question that has appeared in a past exam: if the question already hands you the variance — say population variance equals sixty-four — do not re-square anything. Standard deviation is simply the square root of variance, so press the square-root key once on sixty-four, you have eight, and you are done.
 
 > 1 N: "Given Variance → press √ once to get SD · Given SD → multiply SD × SD to get Variance"
 
@@ -154,7 +154,7 @@ N035 · Step four: add the four weighted squares: four hundred fifty plus sevent
 
 > 1 G: "Σf·(m−25)² = 1,050 · σ² = 1,050 ÷ 10 = 105 · σ = √105 = 10.25 hours ✓"
 
-N036 · Let us verify one thousand fifty using the grouped shortcut: sum of f times m squared, minus N times mean squared. Take the first row: ten times ten is one hundred, times its frequency two is two hundred. The second row gives four hundred times three, one thousand two hundred. The third gives nine hundred times three, two thousand seven hundred. The fourth gives one thousand six hundred times two, three thousand two hundred. Add the four rows, and you have seven thousand three hundred.
+N036 · Let us verify one thousand fifty using the grouped shortcut: sum of f times m squared, minus N times mean squared. Take the first row: ten times ten is one hundred, times its frequency two is two hundred. Second row: twenty times twenty is four hundred, times three is one thousand two hundred. Third row: thirty times thirty is nine hundred, times three is two thousand seven hundred. Fourth row: forty times forty is one thousand six hundred, times two is three thousand two hundred. Add the four rows, and you have seven thousand three hundred.
 
 > 1 B: "Shortcut check: Σ(f·m²) = 200 + 1,200 + 2,700 + 3,200 = 7,300"
 
@@ -220,17 +220,17 @@ N051 · Let us check. Drop the minus four completely because subtracting a const
 
 > 1 G: "Var(Y) = (5 × 5) × 7 = 25 × 7 = 175 · SD(Y) = √175 = 13.23 ✓"
 
-N051a · So a flat addition does nothing to the spread, and a multiplier stretches it. There is one more way to change it, and the exam likes it. The Regional Office merges two groups into one. What happens to the spread? It has two parts now: the spread inside each group, and the distance between the two groups.
+N051a · So a flat addition does nothing to the spread, and a multiplier stretches it. Both of them change one group. But now the Regional Office merges two groups into one, and the exam likes to ask what happens to the spread. It has two parts then: the spread inside each group, and the distance between the two groups.
 
 
 > 1 S: two small clouds of dots, arrows inside each "within the group", one long arrow between them "between the groups"
 
-N051b · So each group contributes two parts: its own variance, plus the square of the gap between its mean and the combined mean. Average those, then take the square root. Pause the video and try it with two teams of ten clerks each. Team one clears four files an hour on average, team two eight, and both have a standard deviation of three. What is the standard deviation of all twenty together?
+N051b · Let us work one together. Two teams have ten clerks each. Team one clears four files an hour on average, team two clears eight, and both have a standard deviation of three. We want the standard deviation of all twenty clerks together.
 
 
-> 1 C: "variance inside + distance² , then √" · "10 clerks, mean 4, SD 3 · 10 clerks, mean 8, SD 3 · together SD = ?" · H: 35 s
+> 1 C: "10 clerks, mean 4, SD 3 · 10 clerks, mean 8, SD 3 · together SD = ?" · "variance inside + distance², average, then √"
 
-N051c · Since both teams have the same size, the combined mean is six. Inside each team, the variance is three squared, which is nine. Between each team and the combined mean, the gap is two, and two squared is four. Add nine and four to get thirteen, and take the square root: three point six one.
+N051c · The teams have the same size, so the combined mean lies in the middle, at six. Start with the spread inside a team. Three squared is nine. Then comes the distance. Four and eight are both two away from six, and two squared is four. Nine plus four is thirteen. That is the same for both teams, so the average is thirteen as well. Press the square root and the combined standard deviation is three point six one.
 
 
 > 1 B: calculator "within 9 + between 4 = 13 · √13 = 3.61"
@@ -256,11 +256,11 @@ N051s · The two parts have names, and one paper asked them. The spread inside e
 
 > 1 C: "Within-group = spread inside each group · Between-group = distance of group means from the combined mean"
 
-N051t · So far we asked how much the single figures wobble. But if you take a sample, its mean can wobble too. That wobble is called the standard error, and past papers like to place it beside the standard deviation. The formula is short: standard deviation divided by the square root of the number of values. Try it, and pause the video if you need to. The variance is one point zero six, and there are forty values. What are the standard deviation and the standard error?
+N051t · So far we asked how much the single figures wobble. But take one sample of customers today and another one tomorrow. Their averages will also differ a little. This wobble of the average is called the standard error. Past papers like to place it beside the standard deviation. The formula is short: standard deviation divided by the square root of the number of values. Say the standard deviation is ten minutes and the sample has twenty-five customers. The root of twenty-five is five. Ten divided by five is two. So the average wobbles by about two minutes only, because the high and the low figures balance out. Now your turn, and pause the video if you need more time. This time you get the variance, and not the standard deviation. The variance is one point zero six, and there are forty values. What are the standard deviation and the standard error?
 
-> 1 B: "SE = SD ÷ √n · variance 1.06 · n = 40 → SD = ? SE = ?" · H: 22 s
+> 1 B: "SE = SD ÷ √n · SD 10, n 25 → 10 ÷ 5 = 2 · Your turn: variance 1.06 · n = 40 → SD = ? SE = ?" · H: 25 s
 
-N051u · The root of one point zero six is one point zero three. The root of forty is six point three two. Divide, and you have zero point one six. Many divide by forty itself. That is the mistake to avoid.
+N051u · The root of one point zero six is one point zero three. The root of forty is six point three two. Divide, and you have zero point one six. Many divide by forty itself, and that is the mistake to avoid.
 
 > 1 B: "SD = √1.06 = 1.03 · √40 = 6.32 · SE = 1.03 ÷ 6.32 = 0.16 · not ÷ 40"
 
@@ -328,7 +328,7 @@ N065 · Now let us put every tool to work at another bank. At Vedavati Bank's Ka
 
 > 1 S: Vedavati Bank, Kadapa branch — Prakash, Meenakshi, Arvind, and Jyoti at the review table
 
-N066 · Question one comes from Meenakshi's recovery comparison. Kadapa's North Wing averages fifty lakh rupees in monthly recoveries with a standard deviation of nine lakh, while the South Wing averages seventy-five lakh with a standard deviation of twelve lakh. Compute both coefficients of variation and name which wing is more consistent.
+N066 · Question one comes from Meenakshi's recovery comparison. Kadapa's North Wing averages fifty lakh rupees in monthly recoveries with a standard deviation of nine lakh, while the South Wing averages seventy-five lakh with a standard deviation of twelve lakh. Compute both coefficients of variation and name which wing is more consistent. Pause the video if you need more time.
 
 > 1 C: Case Q1 "North: Mean ₹50L, SD ₹9L · South: Mean ₹75L, SD ₹12L → Find both CVs & steadier wing" · H: 30 s
 
@@ -364,7 +364,7 @@ N074 · Question five closes Prakash's review. Kadapa's fee-income desk targets 
 
 > 1 C: Case Q5 "Mean = ₹60L · CV = 12.5% → Find SD" · H: 22 s
 
-N075 · Rearranging CV equals SD over Mean times one hundred gives SD equals CV times Mean, divided by one hundred. Multiply twelve point five by sixty to get seven hundred fifty, divide by one hundred, and the standard deviation is seven point five zero lakh rupees. Check: seven point five divided by sixty is zero point one two five, times one hundred equals twelve point five per cent.
+N075 · Here we turn the same formula the other way: SD equals CV times Mean, divided by one hundred. Multiply twelve point five by sixty to get seven hundred fifty, divide by one hundred, and the standard deviation is seven point five zero lakh rupees. Check: seven point five divided by sixty is zero point one two five, times one hundred equals twelve point five per cent.
 
 > 1 G: "SD = (12.5 × 60) ÷ 100 = 750 ÷ 100 = ₹7.50L ✓"
 
@@ -392,13 +392,13 @@ N086 · Because the mean stands below the line, and nothing can be divided by ze
 
 ## Close
 
-N087 · Before we close the Lucknow desk: four main tools carried this lesson. Say their names from memory first.
+N087 · Before we close the Lucknow desk: six tools carried this lesson. Say as many as you can from memory first.
 
-> 1 S: 4-branch Mind Map with "SD & CV" at centre · H: 12 s
+> 1 S: 6-branch Mind Map with "SD & CV" at centre · H: 14 s
 
-N088 · First, ungrouped variance and standard deviation — dividing by N for a population and by n minus one for a sample. Second, grouped table standard deviation weighting every squared gap by its frequency f. Third, zero spread for identical values plus the origin-and-scale rules. Fourth, Coefficient of Variation to compare relative consistency across different averages and back-solve missing means.
+N088 · First, ungrouped variance and standard deviation — dividing by N for a population and by n minus one for a sample. Second, grouped table standard deviation weighting every squared gap by its frequency f. Third, the rules for shifting and scaling. Fourth, the combined standard deviation of two groups. Fifth, the standard error of a sample mean. And sixth, the Coefficient of Variation that settled our contest.
 
-> 1 M: reveal 4 nodes "Ungrouped SD & Variance" · "Grouped Table SD" · "Zero SD, Shift & Scale" · "Coefficient of Variation"
+> 1 M: reveal 6 nodes "Ungrouped SD & Variance" · "Grouped Table SD" · "Zero SD, Shift & Scale" · "Combined SD" · "Standard Error" · "Coefficient of Variation"
 
 > 1 M: centre "Standard Deviation and CV" · "Ungrouped Variance SD: Population divides by N, sample n-1 (trap); Variance never negative, SD = square root; Shortcut: sum x² - n*mean²" · "Grouped Standard Deviation: Sum f*(m-mean)² divided by total N; Shortcut: sum f*m² - N*mean²" · "Shift Scale Combined: Identical values give zero spread; Adding constant leaves SD and variance unchanged; Multiply by k: SD*|k|, variance*k²; Combined variance adds within and between groups" · "CV and Standard Error: CV = (SD/Mean)*100, lower CV steadier (trap); Coefficient of SD = SD/Mean, needs Mean>0; Back-solve Mean = (SD/CV)*100; Standard Error = SD / sqrt(n)"
 

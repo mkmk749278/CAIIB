@@ -1,0 +1,150 @@
+<title>B06c Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B06c voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/rbwm/B/B06c/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + How an account falls asleep + Waking it up + After ten years + Whom shall we call? + When somebody has died + Three small rules from the counter + Kottarakkara, Ithikkara Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N087)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N087", "text": "A letter with a maple leaf on the stamp has come to Bhadra Bank in Davanagere. Dear Sir, it begins, I believe I once had some money with you. Let us read what it says. It is from Prabhakar, who lives in Toronto. In twenty fifteen he withdrew two hundred rupees here, and then he moved abroad. We ended our last class with this letter. Eleven years without a sign of life. Where is the money? Gone, says Chethan, our sales officer. No, says Rahmath. It is safe, but it is not here any more. To see what happened to it, we go through those eleven years one by one. When does an account fall asleep? If the customer has done nothing with it for more than two years. The customer, please note. If the bank adds interest or takes a fee, that does not wake it. But a standing order that he once gave, for example five hundred rupees each month for his insurance, does count. Such an account is called inoperative. The paper asks for this number again and again, two years. The bank does not wait until then. After one year without a movement, it writes to him. A few accounts are never called inoperative. Those for scholarships and for money from the government. In an account, there has been nothing for twenty-six months, only the interest from the bank, every quarter. Is it inoperative? Yes. The bank paid that interest. The customer himself did nothing. And how can Prabhakar wake it up again? He writes to us, or tells us in the app, and proves who he is. That is fresh KYC. Within three working days the account must be active again. And it costs him nothing. While it slept, there was no penalty for a low balance either, and he still got his interest. After that we watch the account more closely for six months, because thieves like sleeping accounts best. A farmer's account slept for three years. The bank wakes it up, and takes two hundred rupees as a fee. Is this right? No. It is free. But Prabhakar did not write after two years, and not after five. When ten years are over, the money must leave our bank. It goes to a fund at RBI. The Depositor Education and Awareness Fund. RBI runs it, not the government, and not the State Bank. Each such account gets its own number, so that the money can be found again. Once a year, within thirty days after the end of the year, each bank reports to RBI which deposits nobody has claimed. So Prabhakar's money has been in that fund since last year. Is it lost? No. He or his heirs can come at any time. We pay him, with interest where it is due, and get it back from the fund. Two years, and ten years. What happens to the account after each of them? After more than two years it is inoperative. After ten years the money goes to the fund at RBI. An account can also be restricted for a completely different reason, even when the customer uses it regularly. Every few years the bank must check his KYC papers again. A retired teacher used his account every month. But for ten years he had not renewed his papers, and he answered no message. Suddenly his transfer failed. What was the reason? His periodic KYC was overdue, so the bank had put a limit on the account. Back to the letter from Toronto. Prabhakar has no wife and no children. If he had died there, whom would we have called? We would have needed a name. At this moment Gulzar Begum comes in with four grown children. She has come for exactly that, to give us a name. A nominee is the person to whom the bank pays after a death. It makes things much easier for the family. It is in the Banking Regulation Act. For deposits Section forty-five ZA, for lockers Section forty-five ZE. Until October twenty twenty-five, she could name only one. She had four children, and three were hurt. Since the first of November twenty twenty-five, she can name up to four. The amendment was passed in April of that year, while this nomination rule took effect in November. The exam likes to mix up those two dates. There are two ways. Either all at once, each with a share. Forty, thirty, twenty, ten. That is simultaneous nomination. Or one after the other. The second one gets the money only if the first is no longer alive. That is successive nomination. For a deposit she can choose between the two. For a locker, only the successive kind is allowed. Why? Because you can divide money. But how do you divide a necklace into forty and thirty per cent? For her locker, Gulzar Begum wants to name her two daughters with a fifty per cent share each. Can we write that down? No. For a locker only one after the other. And if two people have rented a locker together, both must sign the nomination. And you can always change your mind. You can make a nomination, cancel it, or change it. Earlier the bank had three forms for that, one for each, and today one form is enough. Now, what happens to this nomination if a depositor passes away and the family brings the papers? How long may the bank take to pay? Fifteen calendar days, from the day when all the papers are there. This has been asked twelve times. If it takes longer, and it is the bank's fault, it pays interest at RBI's Bank Rate plus four per cent a year. If the bank is late with opening a locker for the family, it pays a fixed amount, five thousand rupees for each day. And if there is no nominee? Then the family would normally need a paper from the court, to prove that they are the heirs. But up to fifteen lakh, the bank makes it easy. A simple claim is enough, without the court. If two people hold a deposit together, the nominee has to wait. He gets the money only when both have died. Husband and wife have a deposit together, their son is the nominee. The husband dies. The son says, now it is mine. Is he right? No. The mother is still alive. Now the deposit is safe, asleep or awake, and the family is taken care of. That leaves a few everyday counter rules, and while Gulzar Begum fills in her form, three customers walk up to Lokesh at the cash counter. A man brings a cheque from the first of February. Today is the twentieth of May. Too old. A cheque and a demand draft stay valid for three months. A woman without an account wants cash for a cheque. She can get it only if the cheque is not crossed, and only at the specific branch of that bank where the account is held. If a cheque has two lines across it, it is a crossed cheque, and the money goes only into an account. And a man wants to buy a demand draft of sixty thousand rupees in cash. No, from fifty thousand rupees onwards, it must be bought through an account. And there are three things that a savings customer gets free of charge. The first is the passbook. It must show the address and telephone number of the branch, its code, and how much of the deposit is insured. The second is twenty-five cheque leaves a year. And the third is sending money online by NEFT. A draft for forty-nine thousand rupees in cash, and a draft for fifty thousand in cash. Which one can Lokesh make? Only the first one. Now some practice. In Kottarakkara, Noufal opens the post for Ithikkara Commercial Bank, and today there are four cases in it. A sailor has not used his account for three years. He asks to reactivate it on Monday. By when must it be active again? Within three working days, so by Thursday. A daughter claims the deposit of her late father. All papers have been there since the first of April. On which day must it be settled at the latest? On the sixteenth of April. Mrs Thampi, the manager, reads in a deposit form, nominees, my three sons, one after the other. The first son has died before his father. Who gets the money now? The second son. A man has eighteen thousand in an old account from twenty thirteen, and never touched it again. He believes that the bank has kept it. Who has it? RBI, in its fund. But he can still claim it here. And now five short ones, as they come in the exam. One. After which time without a transaction is an account inoperative? After more than two years. Two. How many nominees may a depositor have at the most? Four. Three. Who runs the Depositor Education and Awareness Fund? The Reserve Bank. Four. In how many days must a claim after a death be settled? In fifteen. Five. For how long is a demand draft valid? For three months. The letter lies open. Before we finish, let us check three things from memory. One. Which kind of nomination works with shares in per cent? The simultaneous one. Two. After how many years is a deposit treated as unclaimed? Ten. And the last one. What does waking up a sleeping account cost? Nothing. Gulzar Begum has decided. Four children, twenty-five per cent each. For the locker she writes the youngest first. The other three look at each other for a long time. Prabhakar has eleven thousand rupees coming, and he wants to put them away for three years, at a fixed rate. But if he needs them after one year, what happens with the interest? Rahmath cuts out the stamp with the maple leaf. For Roopa, she says. She can put it next to the elephant."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

@@ -1,0 +1,150 @@
+<title>B09 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B09 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/rbwm/B/B09/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + What does a car really cost? + Whose car is it? + When does she begin to pay? + New or used? + Now to the wedding + Ambasamudram, Manimuthar Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N077)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N077", "text": "In front of Bhadra Bank stands a red car with a ribbon on the roof, and the whole staff has suddenly something to do at the window. Get in at the back, but take your shoes off. It is a test car. Kavya, the nurse, wants to buy one like it. And next to her sits Mahadeva, who needs money for his daughter's wedding. You thought about it on your way. A car, a college, a wedding. For which of them can the bank see the thing before it pays? Only for the car. So we start with it. On the sign is written, seven lakh fifty thousand. That is the price in the shop, ex-showroom. But with that she cannot drive out yet. There is the road tax, thirty thousand. And the insurance, twenty thousand. How much is it all together, until the car is on the road? Eight lakh. This is the on-road price, and we calculate with it. For a new car, the bank gives from seventy-five to ninety per cent of it. The rest is her margin. Our bank wants a margin of fifteen per cent. So how much can Kavya borrow? Six lakh eighty thousand. And if she had asked only for five lakh? Then she gets five. Never more than she asks, never more than the rule. In the table it says, for each lakh over five years, she pays about two thousand one hundred a month. How much is that for six lakh eighty thousand? Fourteen thousand two hundred and eighty rupees. Chethan, our sales officer, asks, does she earn enough? She earns thirty-five thousand a month. By our rule, half of it may go into instalments. So how much could she pay each month at the most, if she has no other loan? Seventeen thousand five hundred. Fourteen thousand fits. Now the big question. Kavya drives, and we paid most of it. Whose car is it? It is hers. She owns it, and she has it. But we have a right to it, if she does not pay. That is hypothecation. Not a pledge, or the car would have to stay parked in our custody. Not a mortgage either, that is for land and houses. So that nobody buys it from her without knowing, our right is written into the registration book of the car. And the car must have comprehensive insurance, with our bank's name noted in the policy. If it burns, the money comes to us first. A man bought a scooter with our loan, and sells it to his cousin, without a word. Where could the cousin have seen that the bank has a right to it? In the registration book. With the house, there was a pause of many months. With a car? None. She drives home, and next month she pays. This was asked twenty-one times. No other question in this unit comes so often. Why no pause? The house must first be built. The car is already here, and it gets older every day. For how long? From three to seven years. Never longer. After seven years there is not much left of the car. A loan for a house in construction, for a college, and for a car. For which one does the first full instalment come at once? For the car. Behind the red car stands a grey one, eight years old. The dealer lifts his eyebrows. Half the price, he says. We finance used cars too, but more carefully. The margin is larger, about twenty-five to thirty per cent. The rate is higher, and the time is shorter, three to five years. Because nobody knows what the grey one has been through. In the exam paper, you see three statements. New cars need a margin of thirty per cent. Used ones need fifty. The security is hypothecation. Which one is right? Only the third. Why is the dealer so friendly with us? Because we have an agreement. He sends us buyers, and we decide quickly. But we check for ourselves, whatever he says. And we want the bill of the car from an authorised dealer. If the rate is floating, it is linked to an external benchmark, like a home loan, and closing it early is free. The car drives away, and Mahadeva remains. Three lakh for the wedding, he says. Here there is no asset to take as security; it is an unsecured personal loan. So we look at him alone. Does he earn regularly? How much does he already pay? And what does his credit score say? The rate is higher, and the time is short, from one to five years. And how does he get the money? If it is for a thing, for example a fridge, we pay the shop directly. For a wedding there is no single shop. So it goes into his account. Suppose an exam statement says a personal loan is always paid into the borrower's account. What is wrong with it? The word always. If it is possible, the bank pays the seller directly. Every three months he gets a statement, how much was interest, how much was loan, and what is still to come. Two people with the same salary want three lakh. One for a car, and one for a holiday. Who gets the higher rate? The one with the holiday. Now some practice. Another ribbon, another roof. In Ambasamudram, Kumaran calculates car loans for Manimuthar Commercial Bank. A car costs five lakh forty thousand in the shop. Road tax and insurance are sixty thousand together. The margin is ten per cent. How large is the loan? Five lakh forty thousand. Ninety per cent of six lakh. The buyer asks for a three-month moratorium before the first instalment, like his brother got for his house. What does Kumaran say? There is no moratorium for a car loan. Mrs Devaki, the manager, wants to keep the car keys in the safe until all is paid. What would that be, instead of a hypothecation? A pledge. And the buyer has only third-party insurance, covering damage to others. Is that enough? No. The car itself must be insured, fully, with the bank's name. Five from the paper. One. What is the moratorium of a car loan? None. Two. What is the longest time for a loan on a four-wheeler, usually? Seven years. Three. How is a car loan secured? By hypothecation. Four. New or used car, which one gets the lower rate? The new one. Five. Is a personal loan generally secured or unsecured? Unsecured. The ribbon lies on the floor, so let us check three things from memory. One. Which three amounts make the on-road price? The shop price, the road tax, and the insurance. Two. Who has the car during the loan, the borrower or the bank? The borrower. And the last one. Why does a bank work with car dealers? It meets the buyers at the moment when they buy. In the evening Kavya drives past the bank and sounds the horn. It is louder than she thought, and she waves, a little red in the face, like the car. A girl from the village has got a place in a medical college. The fees are eleven lakh, and her father breaks stones. What could the bank take as security from him? Lokesh, our cashier, has found the ribbon. He has tied it around the cash box."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

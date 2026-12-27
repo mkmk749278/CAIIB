@@ -1,0 +1,150 @@
+<title>D15 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D15 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/rbwm/D/D15/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Three ways + What it brings in + The ground under it + Stripes + Fields + Who may value? + What a buyer should see + Rapur, Kandaleru Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N085)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N085", "text": "Mr Anantha is lying on his stomach in the empty flat, and he looks along the floor. A marble is rolling away from him, quite slowly, towards the kitchen. Two centimetres, he says, and writes it down. He values houses for Bhadra Bank. Good morning, please step over the tape. How does he find out what a house is worth? We closed our last class with this question. He has three methods, and he chooses the one that fits the property. The first is the cost method. What would it cost to buy the land today, and to build this house again? From that he subtracts the depreciation, the loss of value because the building is old. The second is the sales comparison method. At what price were similar houses sold in this area recently? And the third is the income method. How much rent does the property bring in? Take an old school building. Nobody sells such buildings, and nobody rents them. Which of the three methods fits? The cost method. And a flat in a building with ninety flats, where four similar ones were sold this year. Which method fits here? The sales comparison method. The third method needs a calculation. A shop brings in three lakh rupees a year, after all costs. In this street, owners expect a return of six per cent. This rate is called the capitalisation rate. We divide the net yearly rent by it, that means multiplying by one hundred and dividing by the percentage number. What is the value of the shop? Fifty lakh. We can also ask the other way round. How much rent do I get each year, as a percentage of the price? This is the gross rental yield. A plot costs forty-five lakh, and the house on it costs thirty-five lakh. The rent is forty-eight thousand rupees a month. For a whole year, the rent is five lakh seventy-six thousand. Adding the plot and the house gives eighty lakh in all, so what is the gross rental yield on eighty lakh? Seven point two per cent. If the owner wanted nine per cent, this house does not give him enough. That was the gross yield. If we first subtract tax and repairs from the rent, we get the net yield. A running business is valued in a similar way. We take all the money that it will bring in later, and calculate its present value, meaning what that future money is worth in today's rupees. This is the discounted cash flow method. It also belongs to the income approach. In all these methods, remember one difference. A building loses value with age. Land does not. When a bank takes land as security, it uses only the current market price. Not the old cost, and not what somebody hopes to get one day. The value of land depends on its location, on the road, and on how much may be built on it. How much may be built is given by the floor space index, FSI. It is the total floor area, divided by the area of the plot. A plot has two thousand square feet, and the floor space index is one point five. How much floor area may be built in all? Three thousand square feet. What loses value with age, the flat or the land under it? The flat. Now a method that comes in every second paper. It is for a plot with only a short side on the road, which goes back very deep. Is the land at the back worth as much as the land at the front? No. Nobody opens a shop at the back. So Mr Anantha divides the plot into strips, parallel to the road. These strips are called belts, and this is the belting method. The first belt, at the road, counts at the full price. The second belt counts two thirds, and the third belt one half. For this he looks at the road, at the width of the plot along the road, called the frontage, and at the depth. He does not look at what the town may plan there one day. This has been asked. Let us calculate one. A plot has three belts of one thousand square feet each. At the front, one square foot costs three thousand rupees. The first belt is worth thirty lakh. The second belt counts two thirds, so two thousand rupees for a square foot, and that is twenty lakh. The third belt counts one half. How much is the third belt worth, and how much is the whole plot worth? The third belt is fifteen lakh, and the whole plot is sixty-five lakh. Without the belts, at three thousand rupees everywhere, it would have been ninety lakh. That is far too much. For which plot does he need the belting method, a wide and shallow one, or a narrow and deep one? The narrow and deep one. And if it is not a flat, but a farm field? He usually values it by sales comparison. He looks at the prices of similar fields. Or he uses the income method. He takes the crop income of a year after all costs, and divides it by the rate. Water, soil, the road, and the distance to the market also change the value. A field brings in a net income of ninety thousand rupees a year, and the expected rate is six per cent. What is it worth? Fifteen lakh. Who may do such a valuation? The valuer must be qualified and independent. He may not have any interest in the property, and he may not be related to the buyer or the seller. The bank keeps a list of approved valuers. And for a property of fifty crore rupees or more, the bank needs at least two valuations, from two different valuers. A factory is worth forty crore, and a shopping mall seventy. For which of them does the bank need two valuations? For the mall. Forty crore is still below the limit. The bank is protected now. But who protects a buyer like Purushottam from a pretty brochure? The real estate law, RERA, the Real Estate Regulation and Development Act. The builder must show him the approved plans, and the dates when each stage will be ready. And every three months the builder must update the RERA website, showing how many flats are sold and how far the construction has progressed. Before we practise, two quick exam facts from abroad. The textbook compares our protection for home buyers with two foreign rules. In England and Wales, a seller once had to prepare a folder with all the papers of the house, called the home information pack. And in the United States, the Consumer Financial Protection Bureau supervises the people who arrange home loans. In which country did sellers need a home information pack? In England and Wales. Now some practice. In Rapur, Aparna of Kandaleru Commercial Bank checks the reports of valuers. A house brings in a net rent of four lakh rupees a year, and the rate is eight per cent. What is its value? Fifty lakh. In the second report, the valuer is the brother of the seller. What should she do? She must ask an independent valuer. A deep plot has two belts of five hundred square feet each. At the front, one square foot costs six thousand rupees. What is the plot worth? Fifty lakh. Thirty lakh for the first belt, and twenty lakh for the second. Finally, the branch manager, Mrs Rego Pinto, says land loses two per cent of its value every year. Is that right? No. Only a building loses value with age. Now let us take five questions, the way the paper asks them. One. What are the three methods of valuing a property? The cost method, the sales comparison method, and the income method. Two. Which method looks at the frontage and the depth of a plot? The belting method. Three. Under which of the three main approaches do we calculate the present value of future income? The income method. Four. The total floor area, divided by the plot area. What is this number called? The floor space index. Five. At which price does a bank take land as security? At the current market price. The marble has reached the kitchen. Before we finish, let us check three things from memory. One. In the belting method, how much do the second and the third belt count? Two thirds, and one half. Two. From what property value does the bank need two valuations? From fifty crore rupees. And the last one. Net rent, divided by the rate. Which method is this? The income method. Mr Anantha gets up, with dust on his nose. The flat is worth its price, he says. And the floor? The floor you must simply love, he says. But the building loses value every year. How much is that in a year? And who pays for a new house one day? Purushottam puts the marble in his pocket."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

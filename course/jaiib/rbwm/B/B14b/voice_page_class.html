@@ -1,0 +1,150 @@
+<title>B14b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B14b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/rbwm/B/B14b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + The old way + The new way + The permission + Money from the government + A finger on the glass + All bills in one place + Which one for what? + Porumamilla, Sagileru Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N084)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N084", "text": "Eighty brown envelopes lie in rows on a wall at the building site, each with a stone on it so that the wind does not take the wages. Gurumurthy the builder calls out the names. Chethan of Bhadra Bank watches him for a while. Take the envelope of Ismail, he is on the roof. Every month I need a whole day for this, says Gurumurthy. And if I do it by phone, I must send eighty payments. Must he? We closed our last class with this question. No. One file, one debit, eighty credits. This idea is thirty years old. It was called the electronic clearing service, ECS. There were two directions. One pays many. The wages, the pensions, the dividends of a company. That was ECS credit. And many pay one, such as electricity bills or loan instalments. That was ECS debit. But each region had its own office. And since January twenty twenty it has been closed. You still meet ECS in old exam questions: if a bank was late in settling, it had to pay a penalty of the RBI repo rate plus two per cent. A telephone company collects the bills of two lakh customers on the fifth of each month. Which direction is that, credit or debit? Debit. Many pay one. What took its place? The National Automated Clearing House, NACH. It is one office for the whole country, run by NPCI. It has the same two directions. Wages for eighty people, NACH credit. Instalments from eighty people, NACH debit. Companies may use it, banks, and the government as well. Since August twenty twenty-one, it works every day, including Sundays. Before that, no salary came on a holiday. If the first of August is a Sunday, do the workers get their wages by NACH? Yes. If a NACH payment fails to reach the receiver, the money must be reversed within one day after the transaction day; after that, the bank pays a hundred rupees a day as compensation. Now the other direction. Can a finance company simply take the instalment out of my account? No. You must have allowed it, once, in writing or in the app. This permission is called a mandate. The mandate takes a short route: the collecting company's bank, called the sponsor bank, sends it to NPCI. NPCI gives it a number, the unique mandate reference number. And the customer's bank looks at it, and says yes or no. Only then can money be taken from the account. And what if there is not enough balance in the account on that day? It is an offence, just like a bounced cheque. Which of the two is called the sponsor bank, the finance company's bank, or the customer's bank? The finance company's bank, because it collects. NACH also helps with government transfers: take Honnamma in the village, who gets her gas subsidy even though the office does not know her account and only has her Aadhaar number. The money still arrives. NACH has a bridge for it, the Aadhaar payment bridge. It finds the bank account that is linked to the number. This is how the direct benefit transfer works. What does the government office need to pay Honnamma by this bridge, her account number, or her Aadhaar number? Her Aadhaar number. And how does she get her money? The nearest branch is nineteen kilometres away. In her village there is Lakshman, with a small machine under a tamarind tree. He is an agent of a bank. She tells him her Aadhaar number and the name of her bank, and puts her finger on the glass. No card, no signature. This is the Aadhaar enabled payment system, AePS. Made by NPCI, and led by the banks. What can she do there? She can draw cash, put cash in, see her balance, get a mini statement, and send money. Her account must be linked with her Aadhaar. And her account does not have to be with Lakshman's bank. RBI watches agents like Lakshman closely. If he is inactive for three months, his KYC papers must be checked again. If the machine debits her account and gives no cash, the money must be reversed within five days, or the bank pays her a hundred rupees a day as compensation. And who must correct it? Lakshman's bank, not hers. Honnamma has forgotten her passbook, and never had a card. Can she still draw five hundred rupees? Yes. Her number and her finger are enough. Back in town, Gurumurthy sits down in the evening and pays the bills of his house. Water, electricity, gas, the school. Earlier, he stood in four queues. Today there is one place for all. The Bharat bill payment system. In an app, on the web, or at an agent, with cash if he likes. And he gets a receipt at once. Above it stands a subsidiary of NPCI, called NPCI Bharat Bill Pay, for bills alone. It settles the payments between all the banks and billers, and it guarantees that the money arrives. Below it are the operating units, banks and others, who bring in the customers and the companies. They no longer need separate permission from RBI, though any non-bank operating unit must keep customers' money in a separate dedicated account. He has paid the electricity bill through one bank, and the electricity company has its account with another. Who makes sure that the money gets there? The central unit, NPCI Bharat Bill Pay. Three long names to keep apart. They become easy if you ask who pays whom. One pays many, or many pay one, again and again. NACH. Somebody draws cash with a finger instead of a card. AePS. And a bill to a company. The bill payment system. A company pays dividends to nine thousand shareholders. A grandmother draws cash at the agent. A student pays the hostel's electricity. Which system fits each one? NACH, AePS, and the bill payment system. Now let us practise with a fresh branch. In Porumamilla, Rajitha looks after company payments for Sagileru Commercial Bank. A cement plant wants to pay two thousand workers from one account. Which service does she recommend today? NACH credit. A wage was not credited, and came back three days too late. How much does the bank owe to the worker? Three hundred rupees. Mr Abraham, the manager, wants to debit a customer's instalments without a mandate, because he knows him well. What does she say? No. Without permission, nothing. And a village agent was ill for four months. What must happen before he works again? His KYC papers must be checked again. Let us take five questions of the kind that comes in the paper. One. Who runs NACH? NPCI. Two. Salaries for many, from one account. Is that credit or debit? Credit. Three. What number does each mandate get? A unique mandate reference number. Four. With what does a customer identify himself in AePS? With his Aadhaar number and his fingerprint. Five. Which company runs the bill payment system? NPCI Bharat Bill Pay. The wall is empty. Before we finish, let us check three things from memory. One. When did ECS end? In January twenty twenty. Two. Which part of NACH works with Aadhaar numbers? The Aadhaar payment bridge. And the last one. Which bank says yes or no to a mandate, the customer's or the company's? The customer's. On the first of the next month, eighty phones beep on the building site, almost in one tone. Gurumurthy stands there with empty hands. And then he takes a day off, the first in eleven years. All of this runs on computers. If the one in our branch burns down, are the accounts gone? Ismail has kept his last envelope. In it are nails now."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

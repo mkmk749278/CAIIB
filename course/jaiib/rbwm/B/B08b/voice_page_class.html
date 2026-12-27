@@ -1,0 +1,150 @@
+<title>B08b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B08b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/rbwm/B/B08b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Stone by stone + Interest before the first instalment + When does the real instalment begin? + Steps up, steps down + The rate that moves + The last day + When the roof leaks + Kattakada, Killi Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N084)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N084", "text": "A goat is looking at us, and we are standing in a field outside Davanagere, in good shoes. Rahmath from the loan desk has a camera, and Chethan has mud up to his ankles. Walk on the stones, please. Here the house of Basavanna will stand, with eleven windows. Thirty-two lakh is sanctioned. Do we give him everything today? Look around you. If we did, we would have lent thirty-two lakh on a goat. So the money comes with the building. The foundation is ready, a part. The walls, a part. The roof, the next one. Rahmath comes each time and takes photographs. Some builders wanted something else. Pay me eighty per cent now, and the rest when you get the key. RBI has forbidden it, as long as the house is not finished. An education loan works in the same way. The fees of each year, one after the other. For a car we pay everything at once. The car is there. And Basavanna signs one more thing. That he builds exactly as in the plan that the town has approved. When it is ready, he brings a certificate within three months. If not, the bank may ask the loan back. Home loan for a house in construction, car loan, education loan. Which one is paid out in one sum? The car loan. The foundation is ready. We have paid him six lakh out of thirty-two. Must he now pay the full instalment? No. For now he pays only the interest, and only on what he really has. This is called pre-E-M-I interest. Nine per cent a year on six lakh. How much is that for a year? Fifty-four thousand. And for one month? Four thousand five hundred rupees. In the paper, they give you both numbers, sanctioned and paid out. Take only the second. Another man has a sanctioned loan of twenty lakh, at eight per cent. Three lakh have been paid out. What is his interest for one month? Two thousand rupees. Twenty-four thousand a year, by twelve. The time until then has a name, moratorium. A pause for the loan itself, not for the interest. For a house that is being built, up to eighteen months from the first payment. This was asked twelve times. Or a few months after it is ready, whichever comes first. For a finished flat, about three months are enough. The first payment was in January. The house was ready in October, so after nine months. Does he still have a pause until the eighteenth month? No. What comes first counts. It ends a few months after October. Chethan asks, he is young, and will earn more later. Can we begin with small instalments? Yes. Low at first, and higher every few years. The step-up plan. And if somebody will retire in eight years? The other way round, high now, low later, called the step-down plan. A teacher of twenty-six, a clerk of fifty-four. Whom do we offer step-up, and whom step-down? Step-up for the teacher, step-down for the clerk. Basavanna's loan has a floating rate, linked to RBI's repo rate, the rate at which RBI lends to banks. If RBI raises it, his rate rises too, within three months at the latest. And then? The bank must let him choose. A higher instalment, a longer time, both, or he pays back a part. Only one thing is not allowed. That the instalment no longer covers the interest, and the debt grows. RBI lowers the repo rate by half a per cent. The bank says, wonderful, and does not tell the borrower. After how many months at the latest must his rate follow? Within three months. A good customer comes. The bank opposite is cheaper, I am leaving, he says. He has always paid. What should a clever bank do? Lower his rate, by its own policy, and keep him. Because we cannot even hold him with a prepayment penalty. If a person has a floating loan, not for business, closing it early costs him nothing. No matter where the money comes from, and no matter after how many months. A man pays back his whole home loan after five months, with money from another bank. The rate was floating. How much may the bank charge him? Nothing. One day it is paid, all of it. Then he wants his papers back. The sale deed, and everything else that lies in our safe. Within thirty days. And the mortgage charge at the registrar's office must be removed as well. The last instalment was paid on the second of May. On the tenth of June the sale deed is still with the bank. Is that allowed? No. More than thirty days have passed. We are in the future now. Twelve years later, the roof leaks. Can Basavanna get money for the repair? Yes, a home improvement loan. For the roof, the pipes, the paint, the floor. All that belongs to the house itself. If we have financed the house, we may add it, within our limit. This too can count as priority sector, up to ten lakh in a small town, and up to fifteen in a very large one. And Shobha wants something else. A modular kitchen, a sofa, a lamp with crystals. That is a home decor loan. It makes the house pretty, but not stronger. Often it is a top-up on the old home loan. A little more, on top. But the rate is higher and the time is shorter. And it does not count as priority sector. New pipes, a new sofa, a new floor. Which one belongs to home decor? The sofa. Now some practice. Another field, this time without a goat. In Kattakada, Arun looks after building loans for Killi Commercial Bank. Twelve lakh are sanctioned at ten per cent, and three lakh have been paid out. How much interest is it in the first month? Two thousand five hundred rupees. The builder asks for eighty per cent at once, because then the cement is cheaper. What does Arun say? No. The money follows the building. The borrower, a nurse of twenty-five, expects much more salary in five years. Which plan suits her? Step-up. And Mrs Beevi, the manager, wants to charge two per cent from someone who closes his floating home loan early. Is that allowed? No, nothing at all. Five from the paper. One. On which amount is pre-E-M-I interest calculated? On the amount that has been paid out. Two. How long is the usual pause for a house in construction, at the most? Eighteen months. Three. RBI raises the repo rate. What happens to the EMI or the tenure of a floating loan? One of them goes up, or both. Four. Within how many days must the papers be given back? Within thirty. Five. A small extra loan for furniture, on top of a home loan. What is it called? A top-up loan. The shoes are ruined, so let us check three things from memory. One. Which loan, besides one for a house in construction, is paid out in parts? The education loan. Two. Within how many months after the house is ready must the certificate come? Three. And the last one. For whom is step-down good? For somebody who will soon retire. On the way back Rahmath looks at her photographs. On all of them there is the goat. In the file it is now called, stage zero. A driver of ours, says Rahmath, earns two and a half lakh a year. A house of his own? With the government's help, perhaps. What do you think, how much of his interest does it pay? The goat has eaten a corner of the wedding card. The window number eleven is gone."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

@@ -1,0 +1,150 @@
+<title>D09 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D09 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/rbwm/D/D09/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Beside the bank + The rules of the messenger + Selling funds + Selling insurance + What suits whom? + When it is needed + Bhimadole, Upputeru Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N080)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N080", "text": "Purushottam is turning over his insurance policy on the desk of Bhadra Bank, like a coin whose date he cannot find. On the front there is our name, small. On the back there is another one, large. So whose is it, he asks. Good day, come and read along, you have the better eyes. Does a bank make the insurance policies and the funds that it sells? You took this question with you from our last class. No, it does not. Our name is on the policy only because the bank is the agent. The main work of a bank is to take deposits and to give loans. Other financial services beside that are called para-banking. Selling insurance, selling mutual funds, and holding shares for customers are examples. Why does a bank do this? It earns a fee, and it takes no risk of its own. And it can sell more to the customers whom it already has. That is called cross-selling, and it works best when something new is happening in the customer's life. A home loan, a savings account, and the insurance policy of another company. Which one of these is para-banking? The insurance policy. As an agent, the bank must follow six rules. First, it works only for a fee, and it bears no risk. Second, it sells only products that are regulated, for example by SEBI or by the insurance authority. Third, it never promises a return. It tells the customer clearly that the risk is his. Fourth, it forces nobody. A loan may never depend on buying a policy. Fifth, for fifty thousand rupees or more it takes no cash. The money must come from an account or by cheque. And sixth, it does not use or share the customer's data without his consent. A clerk says, your loan will go through faster if you take this policy. Which rule does he break? The fourth one. Nobody may be forced to buy. A customer wants to pay sixty thousand rupees in cash for a mutual fund. Can the bank accept it? No, not in cash. He must pay from his account or by cheque. There is also a smaller role, the referral. The bank only sends the customer to another company, and the bank's name may not appear on that company's papers. In all its selling, the bank may not attract customers with lotteries or foreign trips, and even for borrowers, only a small gift worth up to two hundred and fifty rupees is allowed. Now let us look at mutual funds. Before a bank staff member like Chethan may sell them, he must pass an exam, the NISM Series five A. He sends the customer's form to the mutual fund, or to its registrar, the company that keeps the fund's records. Because the bank is only a distributor, it may not buy units back from one customer and sell them to the next. And it must keep the customers' units separate from its own investments. The bank earns a commission for as long as the customer stays invested. There is no entry load, no upfront buying fee, because it has been abolished. If the bank wants to run a mutual fund of its own, it needs a separate group company for that. Equity funds are also sorted by the size of the companies that they buy. Please learn these three numbers. The hundred largest listed companies are large cap. The companies from rank one hundred and one to two hundred and fifty are mid cap. And all companies from rank two hundred and fifty-one onwards are small cap. A company has rank one hundred and eighty by size. Is it large cap, mid cap or small cap? Mid cap. One more fund name to know before we move on: a fund that buys shares, bonds and gold together is called a hybrid or multi-asset fund. Insurance works in a similar way. The bank may sell insurance itself, for a fee, as a corporate agent or as a broker. An agent works for the insurers, a broker works for the customer. To act as a broker, the bank needs three things: a board-approved written policy, a licence from the insurance authority, and a fixed deposit kept with another bank. But if it wants to be the insurer and bear the risk, it needs a subsidiary or a joint venture. And its own net worth must be at least one thousand crore rupees. After putting money into that company, it must still have five hundred crore left. Its net bad loans may be at most three per cent, and it must have made a profit for three years. Before Chethan sells a policy with an investment part, he must check whether it suits the customer. A pure term policy, which pays only if the person dies, needs no such check. And the insurance company may give the bank's staff no reward at all, not even a watch. An insurer promises a trip to Goa to the best seller in our branch. May he accept it? No. Before we look at specific policies, here is one exam term: how does an insurer know what premium to charge? It calculates how many people of an age die or fall ill in a year, and this is called actuarial science. Now take a health insurance case. Jayamma is sixty-two, and she wants health insurance for herself and her sister. Should it be one policy for both, or one for each? One policy with one amount that the whole family shares is called a family floater. It is good for young families. But the premium depends on the oldest member. And if one person uses up the whole amount, nothing is left for the others. So people above sixty are better off with a separate policy. A husband and wife, both thirty, have one child. Which one suits them, a family floater or separate policies? A floater. Apart from health cover, banks also sell insurance for a house. It pays what it costs to build the house again. The land is not insured, because land cannot burn. Now for life insurance: when a policyholder dies, the insurer must pay the claim within fifteen days after receiving all the papers. If it has to investigate the case, it has forty-five days. If it pays late, it must also pay interest at two per cent above the RBI's Bank Rate. The papers of a widow were complete on the first of the month, and there is nothing to investigate. By which day must the insurer pay? By the sixteenth. Now some practice. In Bhimadole, Lokeshwari of Upputeru Commercial Bank sells the products of three insurers and two mutual funds. A customer asks, will your bank pay me if the fund loses money? No. The risk is the customer's. She sees from the payments that a family is preparing a wedding, so she offers these existing customers two more products, a joint account and a travel loan. What is this kind of selling called? Cross-selling. Here it is linked to an event in life. Mr Pais Prabhu, the manager, says, without a policy there is no locker. Is that allowed? No. Nobody may be forced to buy. And the bank would like to start its own insurance company. Its net worth is eight hundred crore. Is that enough? No. It needs one thousand crore. Let us take five questions of the kind that comes in the paper. One. Financial services beside deposits and loans. What are they called? Para-banking. Two. When a bank sells a fund, from what amount may it not take cash? From fifty thousand rupees. Three. Which companies belong to large cap? The hundred largest listed companies. Four. What does a bank earn when it sells mutual funds? A commission. Five. One health policy covers the whole family. What is it called? A family floater. The policy is back in its cover. Before we finish, let us check three things from memory. One. Which exam must a clerk pass to sell mutual funds? NISM Series five A. Two. Within how many days must a death claim be paid, without an investigation, and with one? Fifteen days without, forty-five with. And the last one. Which part of a house is not insured? The land. So if I am angry, asks Purushottam, whom do I shout at? You may begin with us, says Poornima. We will pass it on. But Jayamma has very little money. Is there an insurance that costs only twenty rupees a year? Purushottam practises his shouting, very quietly, on the way to the door."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

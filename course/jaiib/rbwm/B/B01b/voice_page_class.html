@@ -1,0 +1,150 @@
+<title>B01b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B01b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/rbwm/B/B01b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + You cannot touch it + Five letters + What is inside assurance? + Where does it break? + Who is the lady? + The same service for everybody + If money has disappeared + Kumble, Shiriya Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N089)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N089", "text": "The lady with the red umbrella has been sitting in the hall of Bhadra Bank for forty minutes. She asks a small question, waits, looks at the clock, and writes something into a notebook. Sit down beside her, and pretend that you know nothing. You remembered a day when you were angry in some office. And I am quite sure, it was seldom the thing itself. It was the waiting, or a face, or an answer that nobody could understand. That is just as true for a bank. Because what do we really sell? A buyer of shoes puts his foot in, walks up and down, and then he pays. Can you try on a fixed deposit? No. You cannot touch a service, and you cannot try it before buying. The word is intangible. So the customer buys something else from us. A promise that he will be satisfied when he uses it. And if he is not, he has six other banks in this street. That was not so thirty years ago. Then the customer had to be glad if we opened the counter. Today it is a buyer's market. The buyer chooses, and the seller must run. And what does he expect? That it is quick, without mistakes, without hidden charges, and open at any hour. And that a human being listens when something has gone wrong. Why is it harder to sell a savings account than a pair of shoes: because it costs more, or because you cannot see and try it before? Because the customer cannot see and try it before. He has to trust us. Three researchers, Parasuraman, Zeithaml and Berry, asked many customers, what is good service? They got five answers. Their yardstick is called SERVQUAL, from service and quality. The first letters give an English word, RATER. A rater is one who gives marks. That is just what the customer does. Let us look for the five here in the hall. The lady has asked Lokesh, our cashier, to add up her interest. He did it, and it was right. Yesterday also. You can depend on him. That is the R, reliability. Now she asks him about a senior citizen deposit. He knows the answer, he says it politely, and she believes him. That is the A, assurance. She looks around. The floor is clean, the board is readable, the app opens at once. All that you can see and touch. That is the T, tangibles. An old man cannot read the form. Rahmath gets up, sits next to him, and explains it in his own language. That is the E, empathy. And the second R. A customer complains that his card has been swallowed by the machine. And Lokesh gets up at once, and in five minutes it is solved. That is responsiveness. So there are two Rs. The first asks, is it correct? The second asks, is it quick? A branch never makes a mistake in any account. But a complaint lies there for six weeks before somebody opens it. Which dimension is good, and which is bad? Reliability is good, responsiveness is bad. The paper likes to look into the A. Assurance has four parts. Competence, they know their work. Courtesy, they are polite and show respect. Credibility, you can believe them. And security, you have no risk and no doubt. Three begin with a C. And because of that, there is always a fourth C in the options which does not belong. Communication. Communication belongs to empathy, which has three parts: access, being easy to reach, communication, and understanding the customer. Before that, the three researchers had ten points. Then they packed them into these five. That is why Assurance and Empathy contain those sub-parts inside them. A bank officer is polite, and customers trust what he says. Is that empathy or assurance? Assurance. Courtesy and credibility. The lady writes, the poster at the door says, account in ten minutes. I have been waiting for forty. What she expected, and what she perceived, that is, what she really felt. Between the two there is a gap. In the model it is the fifth gap, and it is the one that the customer feels. Where does it come from? From four small gaps inside the bank. One. We do not know what people want. We think of cheap loans, and they think of short queues. That is the knowledge gap. Two. We know it, but we made no rule for it. Nobody has written down how long a customer may wait. The standards gap. Three. There is a rule, but we do not keep to it, because two people are on leave. The delivery gap. Four. The poster promises more than we can do. The communication gap. Our poster says ten minutes, and our own rule book says thirty. Which of the four gaps is that? The communication gap. We promise more than we planned to give. At five to one she goes to the desk of Poornima, our manager, and shuts the umbrella. Good day, she says, I am not a customer. Chethan, our new sales officer, turns pale. She was sent to test us, dressed like anybody. This is called mystery shopping. She looks at how long it takes, how the staff behave, and if we tell the truth about charges. For years, an institution did this across the country, the Banking Codes and Standards Board of India, BCSBI, which existed from two thousand six until two thousand nineteen. Chethan asks, but is it fair to come in secret? Poornima says, would you have been so friendly if you had known? A tester tells the staff in the morning, today I am checking your service. Is that still mystery shopping? No. The staff must not know it. There is a line in her notebook with two stars. At eleven, Venkatesh was at the counter. He teaches music, and he is blind. He asked for a cheque book. In many offices they tell such a customer, better not, it is dangerous for you. Lokesh gave it to him, and he was right. RBI says, a visually impaired person gets every service that others get. Cheque book, ATM card, internet banking, locker, loan, credit card. Also cheques for other people, third-party cheques. Is the bank allowed to refuse him internet banking for his own safety? No. And one more line. A man came running in. Four thousand rupees are gone from my account, I did not do anything. What does he have to bear? Suppose the fault was neither with him nor with us, but somewhere else in the system. Then the time counts, from the day the bank's message reached him. If he tells us within three working days, he loses nothing. If he takes four to seven working days, he bears a part, but never more than a fixed limit. For a basic savings account, the kind without a minimum balance, the limit is five thousand rupees. For other savings accounts, ten thousand. For large credit cards and ordinary current accounts, twenty-five thousand. These are the rules until the end of twenty twenty-six. A new one is already printed, and from January twenty twenty-seven it counts five calendar days. We look at it when we come to complaints. A schoolteacher has an ordinary savings account. By the older rule, she told the bank on the fifth working day that nine thousand rupees were gone, without her fault. A clerk says, then you lose nothing at all. Is he right? No. That holds only up to three working days. After that she can lose up to ten thousand, so here she bears the whole nine thousand. Now some practice. This time you carry the umbrella. In Kumble you test a branch of Shiriya Commercial Bank, and Vineetha serves you. She smiles, but she cannot tell you the rate for a two year deposit. Which part of assurance is missing? Competence. The chairs are broken, and the notice board is empty. Which dimension? Tangibles. You complain, and Mr Kamath, the manager, solves it before your tea is cold. Which dimension? Responsiveness. His own rule says, each complaint gets an answer in two days. But in the drawer there are eleven from last month. Which of the four inner gaps is this? The delivery gap. The rule is there, and nobody keeps it. Now five quick questions, the way the exam asks them. One. What does a customer mainly expect when he buys a service that he cannot touch? A promise of satisfaction. Two. Competence, courtesy, communication, credibility. Which one is not a part of assurance? Communication. Three. Politeness and trustworthiness of the staff. Which dimension? Assurance. Four. How many dimensions does SERVQUAL have in the final model? Five. Five. What do we call the gap between the expected and the perceived service? Gap five, the customer's gap. The notebook is shut, so let us check three things from memory. One. Which word is made of the five first letters? RATER. Two. What are the three parts of empathy? Access, communication, and understanding the customer. And the last one. In which market do banks work today, a buyer's or a seller's? A buyer's market. The lady stands up and gives us eight out of ten. Two are missing because of the forty minutes. But when it starts to rain, it is Lokesh who holds the door for her. She stops, and changes something in her notebook. For the next class, look into your bathroom. There is a bar of soap. What do you really buy with it, the soap, the smell, or the name on the paper? Chethan takes the poster from the door. He writes thirty over the ten, and hangs it up again."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

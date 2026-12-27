@@ -1,0 +1,150 @@
+<title>C01b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C01b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/rbwm/C/C01b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + The first four + In the bank + And three more + Why a service is different + Who makes the price? + Ponnampet, Lakshmantirtha Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N082)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N082", "text": "Chethan of Bhadra Bank has written a list on a paper napkin, and a drop of tea has run through the middle of it. One to seven, it says. Seven things in which the stall of Shakuntala differs from that of Govinda. Hold the napkin by the corner, please, it is wet. What did you find? Same tea, same price, and still nineteen in the queue. You may have three or four. Together we shall find all seven. In marketing, these seven things are called the seven Ps. The first P is the product. What do you get here? The tea. And if you like, with ginger in it. What does it cost? Price. Where do I get it? Right beside the bus stop. Place. And how do I hear of it? Govinda shouts. Promotion. Four words, all with P. For soap and biscuits they are enough. Promotion, place, people, price. Which one does not belong to the first four Ps? People. That comes in a moment. Now let us apply this to a bank. The product is the account, the loan, and the card, with all their features. And the insurance policies we sell for other companies. Inside each product there is a core, the thing that people really come for. In a savings account it is that the money is safe. The passbook and the card are built around it. Now a question from a past exam. A cake of soap, with paper, plastic and print around it. What is the core product? The soap itself. The rest is only a wrapping. The price of a deposit is the interest that we pay. The price of a loan is the interest that we take. And there is more to it. Fees, penal charges, the minimum balance. A statement says, price in a bank is only the interest. Is that right? No. The place, once this was only the building. Today it is also the phone in your hand. So of all the Ps, place has changed the most. It no longer needs walls. And promotion? A poster, a talk at the counter, a small gift with a new account, a newspaper advertisement, an SMS. A bank brings out an app, new cash machines, and internet banking. Which P is it working on? Place. And another one designs a savings account for young engineers, and gives them half a per cent more. Which two Ps? Product and price. But a bank is no soap. Nobody can touch a loan. So there are three more. Who serves me? Shakuntala, who knows about the sugar. People. How does it go? At her stall, you pay after you have drunk. At his, you queue twice. Process. And what do I see? She wipes the counter, and the glasses shine. Physical evidence. In a bank it is the branch hall, the card, the statement, the receipt. And what about the app? That you can bank on it from anywhere, that is place. How clean its screen looks, that is physical evidence. Why does it matter? Because the service itself is invisible. The customer wants to see something that he can trust. So four and three, that is seven. A loan takes nineteen days because the file passes through six hands. Which P has a problem? Process. And what if the ceiling of the branch is leaking right onto the customers? Which P is that? Physical evidence. Which of the seven matters most, when somebody stands in front of you? The people. In exam questions, you will often see strange Ps in the options, such as presence, priority, and participants. They do not belong here. Why does a service need these three more? Because a service has some traits that a cake of soap does not have. The first trait. Soap you can pick up and smell in the shop. A service, good advice for example, you cannot touch. We say, it is intangible. The second. It is made and used at the same moment, so Shakuntala cannot stay at home. That makes a service inseparable. The third. It is not the same each time. In the morning she is fresh, and in the evening tired. So a service is variable. The fourth. You cannot store it. An hour without a customer is gone forever. That is called perishability. And a bank has one more trait. People hand over their savings, and you must look after them as if they were your own. This is called fiduciary trust. From two to three nobody came to the counter. Can Chethan save up this hour for Monday? Which trait is this? No. It is perishable. Now let us go back to one P that needs a closer look, the price. How does a bank arrive at the price of a loan? Shakuntala counts milk, sugar and gas. The bank counts what its own funds cost, then its staff and other running costs, and then the risk that somebody does not pay back. Then it looks at what other banks are charging. The bank also checks whether customers will leave if the price goes up. And which of these decides most? In a past exam the answer was the risk, on the advice of the bank's risk management team. A customer who has five products with the same bank may get a better price. This is relationship pricing. And whatever it costs, it must be stated openly. Two teachers ask for the same personal loan. One always paid on time, the other was often late, and she pays two per cent more. What has made the difference? The risk. Now some practice. In Ponnampet, Harshitha of Lakshmantirtha Commercial Bank walks through her branch, and names what she sees. A clerk speaks Kodava with an old lady. Which P? People. A poster for gold loans hangs in the window. Which one is this? Promotion. The fee for a locker has gone up. Which one now? Price. And Mr Rego, the manager, says, we have four Ps, that must do. What does she answer? For soap, yes. A service needs seven. Let us take five questions of the kind that comes in the paper. One. Which three Ps are added for services? People, process and physical evidence. Two. Internet banking and cash machines. Which P? Place. Three. Interest on a deposit. Which P? Price. Four. What does physical evidence mean? Everything that a customer can see and touch, although the service itself is invisible. Five. Is presence one of the seven? No. The napkin has dried. Before we finish, let us check three things from memory. One. The first four Ps? Product, price, place, promotion. Two. What do we mean when we say a service is inseparable? It is made and used at the same moment. And the last one. Which P has lost its walls? Place. Yes, seven things. But Chethan has added an eighth note, quite small, at the bottom. Shakuntala laughs. And how does our own branch look? Is there a ramp at the door, and how big must the notice board be? Govinda, by the way, has bought a sponge this morning."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

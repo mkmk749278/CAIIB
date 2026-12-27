@@ -1,6 +1,6 @@
 # B11 · "Is This Rating Fair?" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c2.1 locked first 23 Dec 2026 · blind listening r1 7/7.5, r2 9/8.5, every point fixed · from Gemini r1. · second listen before recording, 27 Dec 2026, r7: 7 / 8.5 / 9 / 8.5, mended, heard again · second listen before recording, 27 Dec 2026, r8: 7 / 8 / 9 / 8, mended, heard again · second listen before recording, 27 Dec 2026, r9: 7 / 9 / 9 / 9, mended, heard again
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c2.1 locked first 23 Dec 2026 · blind listening r1 7/7.5, r2 9/8.5, every point fixed · from Gemini r1. · second listen before recording, 27 Dec 2026, r7: 7 / 8.5 / 9 / 8.5, mended, heard again · second listen before recording, 27 Dec 2026, r8: 7 / 8 / 9 / 8, mended, heard again · second listen before recording, 27 Dec 2026, r9: 7 / 9 / 9 / 9, mended, heard again · r10: 9 / 8 / 9 / 9, passed and mended
 
 - Plan: gemini_ABM_PLAN_B_r1.md §B11 + B_status.md + gemini_ABM_DEPTH_BD_r1.md Part 2 & Part 3. Course order: B10b → B11 → B12.
 
@@ -188,7 +188,7 @@ N038 · So here is your practical rule for the exam hall. If a question with no 
 
 > 1 C: exam-hall rule "No-option count of traditional methods → 8 · Traditional = past-focused, single-rater"
 
-N039 · Before Suhas puts the traditional forms away, he has to total Nirmala's own sheet. That is the one calculation every banker meets here: a weighted Key Result Area score, or KRA score. Pick up your basic calculator.
+N039 · So the forms are filled in, and now somebody has to add them up. Before Suhas puts them away, he totals Nirmala's sheet. It is the one calculation every banker meets here: a weighted Key Result Area score, or KRA score. Pick up your basic calculator.
 
 > 1 S: Weighted KRA Calculator Card appears for Nirmala at Vadodara branch
 
@@ -262,7 +262,7 @@ N056 · Notice what seven-twenty is not: it does not simply double the number of
 
 > 1 C: trap card "720° ≠ double raters once · 720° = 2 rounds (targets first, follow-up guidance second)" [F8] [F9]
 
-N057 · Head Office HR then names three more modern tools. The bank does not use them for every branch rating, but Suhas should know their names. First, Psychological Appraisal focuses on future potential rather than past output, taking employee motivation, emotional stability, and analytical ability into account through in-depth interviews and psychological tests.
+N057 · Head Office HR then names three more modern tools. The bank does not use them for every branch rating, but Suhas should know their names. First, Psychological Appraisal looks at future potential rather than past output. With in-depth interviews and psychological tests, it checks an officer's motivation, emotional stability and analytical ability.
 
 > 1 N: "Psychological Appraisal: assesses future potential & employee motivation (interviews + tests)" [F8]
 
@@ -304,7 +304,7 @@ N066 · Tuesday morning: Nirmala's file comes up. Her credit appraisal quality, 
 
 > 1 S: Tuesday card — Nirmala file: 1 November argument → low marks across all traits
 
-N067 · That negative spillover is the Horns Effect — the exact opposite of the Halo Effect. Past exam options often swap these two, so never mix them up: Halo lifts from one bright spot; Horns drag down from one dark mark.
+N067 · That negative spillover is our third error, the Horns Effect — the exact opposite of the Halo Effect. Past exam options often swap these two, so never mix them up: Halo lifts from one bright spot; Horns drag down from one dark mark.
 
 > 1 M: Lens 3 "Horns Effect: 1 negative trait drags down ALL ratings" [F7] · 1 C: hook card 3 "Halo lifts from one bright spot; Horns drag down from one dark mark"
 
@@ -312,7 +312,7 @@ N068 · Wednesday afternoon: Suhas has seven files left, starting with retail of
 
 > 1 S: Wednesday card — Bharat + 6 officers all clustered at 3 / 5
 
-N069 · That safe clustering in the middle — refusing to use either the top or the bottom of the scale — is Central Tendency Error. It fails to separate strong performers from weak ones, so hard workers feel unseen and poor performers never hear the truth.
+N069 · That safe clustering in the middle — refusing to use either the top or the bottom of the scale — is our fourth error, Central Tendency Error. It fails to separate strong performers from weak ones, so hard workers feel unseen and poor performers never hear the truth.
 
 > 1 M: Lens 4 "Central Tendency: clustering everyone at average (e.g. 3/5) to avoid extremes" [F2] [F7]
 
@@ -366,7 +366,7 @@ N081 · First, he picks a quiet, familiar setting and opens with a non-directive
 
 > 1 N: "1. Familiar private setting · 2. Employee-led opening (non-directive: 'Tell me how you think you are doing')" [F2]
 
-N082 · Second, he describes the work instead of judging the person — staying descriptive rather than evaluative by citing specific observed behaviours and dated work data instead of personality labels. He shares both positives and gaps honestly, never compares Nirmala with Mihir or any other peer, and keeps this developmental talk separate from arguments about salary or punishment.
+N082 · Second, he stays descriptive rather than evaluative. He describes the work and does not judge the person, with things he has seen and dates he has written down, and no labels. He shares both positives and gaps honestly, never compares Nirmala with Mihir or any other peer, and keeps this developmental talk separate from arguments about salary or punishment.
 
 > 1 N: "3. Data & behaviour (not personality) · 4. Positives + gaps · 5. No peer comparisons · 6. Separate from pay/punishment" [F2]
 
@@ -410,7 +410,7 @@ N091 · Behaviourally Anchored Rating Scales, or BARS, developed by Patricia Smi
 
 N092 · Question three: Eapen suggests Seven-Twenty-Degree Appraisal for senior branch heads, and Venu objects, saying, we do not have twice as many raters to survey. How should Eapen correct Venu?
 
-> 1 C: "Case Q3: How does 720° differ from 360°?" · H: 8 s
+> 1 C: "Case Q3: How does 720° differ from 360°?" · H: 11 s
 
 N093 · Seven-Twenty-Degree Appraisal does not mean doubling the number of raters in one round. It means conducting a three-sixty-degree appraisal twice — an initial round to evaluate performance and set targets, followed months later by a second round to review progress and provide feedback and guidance. The trap is treating seven-twenty as a larger one-shot survey.
 
@@ -440,7 +440,7 @@ N098 · Before we wrap up, five quick ones, the way past papers put them.
 
 N099 · Question one, with your calculator: a branch head uses the Paired Comparison method for a small team of six officers. How many total pairs must the branch head compare?
 
-> 1 C: "Round Q1: Paired Comparison for 6 officers → key presses: 6 × 5 ÷ 2 =" · H: 7 s
+> 1 C: "Round Q1: Paired Comparison for 6 officers → key presses: 6 × 5 ÷ 2 =" · H: 14 s
 
 N100 · Fifteen pairs. On your calculator: six times five equals thirty, divided by two gives fifteen. Double-check by adding each officer's new pairs: five plus four plus three plus two plus one equals fifteen. Exact.
 
@@ -456,7 +456,7 @@ N102 · Free-Form Essay — it is a classic traditional narrative method, wherea
 
 N103 · Question three: which approach puts a money value on people, as if they belonged on the balance sheet, and who coined its name in the late nineteen sixties?
 
-> 1 C: "Round Q3: Employees as appreciating assets + who coined Human Asset Accounting?" · H: 7 s
+> 1 C: "Round Q3: Employees as appreciating assets + who coined Human Asset Accounting?" · H: 10 s
 
 N104 · Human Asset Accounting — also known as Human Resource Accounting — coined by Rensis Likert in the late nineteen sixties, and further defined by Eric Flamholtz as measuring the cost and value of people as organisational resources.
 

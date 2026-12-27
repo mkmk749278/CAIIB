@@ -1,0 +1,150 @@
+<title>B13c Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B13c voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/rbwm/B/B13c/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + The first way: she calls + The second way: star ninety-nine hash + The third way: small money in the app + A rupee that is not paper + Money from far away + How other countries do it + How good are we? + Rayachoti, Papagni Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N083)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N083", "text": "The bus stops where the asphalt ends. Rahmath and Chethan of Bhadra Bank get out, and hold their phones up to the sky. No bars. Behind them stands an old lady with a telephone that has real buttons, and she is laughing at them. Come out of the sun. This is Basamma, the mother of our coconut seller. She sells buttermilk to the workers in the fields. Can she pay and be paid as well, without the internet? You took this question home from our last class. Yes, she can. There are three ways to pay without the internet, and we try them one after the other. Here is the first way. She takes her phone and dials a number. A voice speaks Kannada with her, and asks, whom do you want to pay, and how much? This is called UPI one two three pay. It is made for feature phones, the simple ones without internet. It came in March twenty twenty-two, and it speaks twelve languages. It works in four forms. You call a number, that is one. You give a missed call to a shop, that is the second. The third is a small app that is built into the feature phone. And the fourth works with a sound, when two phones are close together. Scanning a QR code is not one of the four. For that you need a camera and a smartphone app. How much can she pay at one time? Up to ten thousand rupees. Before January twenty twenty-five it was five thousand. A missed call, scanning a QR code, calling a number, a sound. Which of the four is not a part of one two three pay? Scanning a QR code. Her grandson knows the second way. He types star, ninety-nine, hash, and presses the green button. A menu appears. The service behind it is called USSD. It works on every mobile phone, without internet. For one payment the limit is five thousand rupees. This was asked thirteen times. The telephone company may charge fifty paise for it at the most. A worker wants to send eight thousand rupees by star ninety-nine hash. Can he? No. Five thousand is the limit. And can he send it with one two three pay? Yes, up to ten thousand. Those were two ways for a phone with buttons. The third one is on Chethan's smartphone. It is a small pocket in the app for small payments, called UPI Lite. He can keep up to five thousand rupees in it. And for each payment up to one thousand rupees, he does not need his PIN. Why was it made? So that the big computers of the banks do not have to work for every cup of tea. There is also a rule for any payment that is made completely offline. Five hundred rupees at one time, and two thousand in all, until you are online again. So keep the two apart. In UPI Lite, one thousand for a payment and five thousand in the pocket. Offline, five hundred for a payment and two thousand in all. Chethan has to pay nine hundred rupees, and there are four thousand in his UPI Lite. Does the app ask for his PIN? No. Up to one thousand it does not ask. Now all three together. Star ninety-nine hash, one two three pay, UPI Lite. What is the limit for one payment in each? Five thousand, ten thousand, and one thousand. So we can pay without the internet. Can we also have cash without paper? Rahmath takes a note out of her purse, and then she shows a picture on her phone that looks just like it. This is the digital rupee, she says. It is not money in a bank account. It is issued by RBI itself, and it is worth the same as cash. Its full name is Central Bank Digital Currency, CBDC. Ordinary people have been able to use it since December twenty twenty-two. It lies in a wallet of its own. It earns no interest, just like a note. And you can pay with it at the same QR code as with UPI. If I hold a digital rupee, who owes me this money, my bank or RBI? RBI, just as with a note. All this was money inside India. And what if it comes from abroad? Basamma's younger son works in Doha. He goes to a shop there and pays in the money, and half an hour later she collects it in the next town. This is the money transfer service scheme, MTSS. It brings personal money into India, and never out. One payment can be up to two thousand five hundred dollars, and one person can receive up to thirty such transfers in a year. She may take up to fifty thousand rupees in cash. The part above that goes into an account, or she gets a cheque. Can she also send something to him through this scheme? No. It is only for money that comes in. On the way back in the bus, Chethan asks, and how do people pay in other countries? In America, the Federal Reserve started an instant payment system in July twenty twenty-three. It is open day and night, and it is called FedNow. In the United Kingdom there is CHAPS, for large sums. Each payment is settled on the same day, one by one. The Bank of England runs it. And in Europe there is one area for payments in euro, called SEPA. Forty-one countries belong to it, more than those that use the euro. CHAPS, SEPA, FedNow. Which one belongs to America? FedNow. And how good is India at this? RBI has compared our payment systems with those of other countries, twice. It compared us with twenty other countries, on forty indicators. In twenty-five of them we were a leader, or strong. We are a leader in fast payments, in low cost, and in supervision. In eight of them we were weak, because we still use too much cash and too many cheques. RBI also measures how digital payments grow in our country. That is the digital payments index. March twenty eighteen is taken as one hundred. The index is published twice a year. It is built from five things. The largest one, almost a half, is payment performance, how much people really pay in a digital way. If this index stands at four hundred and fifty, what does it mean, compared with March twenty eighteen? Digital payments are four and a half times as much as then. Now some practice. In Rayachoti, Swarna travels to the villages for Papagni Commercial Bank, and she meets another phone with buttons. A shepherd wants to pay nine thousand rupees for medicine, by calling a number on his old phone. Is that possible? Yes. Up to ten thousand. A student has four thousand eight hundred rupees in his UPI Lite, and wants to add five hundred. Can he? No. Five thousand is the most he can keep in it. Mr Khan, the manager, calls the digital rupee a deposit in his bank. What is it really? It is money from RBI, like cash. And a woman gets seventy thousand rupees from her daughter in Kuwait, through the money transfer scheme. How much of it can she take in cash? Fifty thousand at the most. Now five quick questions, the way the exam asks them. One. What is the limit for one payment by star ninety-nine hash? Five thousand rupees. Two. For which phones was one two three pay made? For feature phones, without internet. Three. How much may be in a UPI Lite pocket? Five thousand. Four. What is the base period of the digital payments index? March twenty eighteen. Five. FedNow belongs to the central bank of which country? America. The bus rattles. Before we finish, let us check three things from memory. One. How much can one completely offline payment be, and how much in all? Five hundred, and two thousand. Two. Since when can ordinary people use the digital rupee? Since December twenty twenty-two. And the last one. In which direction does the money transfer service work? Only into India. Basamma has given each of them a glass of buttermilk, and would take nothing for it. At the first bar of signal, Chethan's phone buzzes. A missed call. She only wanted to try it. A builder wants to send forty lakh this afternoon, and a pensioner four hundred rupees. Which way of sending do you give to each of them? We shall see in the next class. On Rahmath's lips there is still a white line. Nobody tells her until Davanagere."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

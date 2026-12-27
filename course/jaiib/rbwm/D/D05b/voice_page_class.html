@@ -1,0 +1,150 @@
+<title>D05b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D05b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/rbwm/D/D05b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Sun and rain + The great exchange + Four tools + Three steps + Was he good? + Utnoor, Peddavagu Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N084)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N084", "text": "It is raining on the ice cream cart of Ganesh, outside Bhadra Bank. Nobody wants ice cream today. He pulls a tarpaulin aside, and under it hang fourteen umbrellas. By noon he has sold nine. Come in under the roof, and watch him well. He is our teacher this morning. You went home from our last class with a question, why does a manager sell shares that have gone up? Because they had become too large a part of the portfolio. The plan said twenty per cent, and they had grown to thirty. So he sold some of them, to go back to the plan. But why does a portfolio need such a plan? Ganesh can show us. If he sold only ice cream, he would have some very good days and some terrible days. If he sold only umbrellas, it would be the same. With both, he sells something every day. That is the whole secret of diversification. You choose things that do not go wrong on the same day. How closely two investments move together is measured by a number called correlation. Plus one means they always move together. Zero means they have nothing to do with each other. Minus one means one goes up when the other goes down. As long as the correlation is below plus one, mixing them lowers the risk. Let us see it in a small sum. You put half your money in share A, which has a risk of twenty per cent. The other half goes into share B, with a risk of ten per cent. If they always moved together, the risk of the whole would be the average, fifteen per cent. But if the correlation is zero, their ups and downs partly cancel out, so the risk drops to only about eleven per cent. Notice that the expected return stays the same in both cases, while the risk has become smaller. Ice cream and cold drinks. Ice cream and umbrellas. Which pair gives Ganesh the steadier income? Ice cream and umbrellas. But if there is a war, nobody buys either of them. That is market risk, and diversification cannot remove it. So diversification lowers risk. But some risk always remains, because every investor makes one basic trade-off, risk against return. A higher risk brings the chance of a higher return. A lower risk brings a lower one. It is only a chance. Nobody guarantees it. So what does a good manager look for? Not simply the highest return. He looks for the best return for the risk that his client can bear. And what does a client want from her portfolio? Growth, safety of her money, and a regular income. She also wants to access her money quickly when needed, and that is liquidity. She wants to pay little tax, and she wants to stay ahead of rising prices. In portfolio management, what is the basic trade-off? Risk against return. To reach that balance, the manager has four tools. The first is asset allocation. How much goes into shares, how much into bonds, how much into gold? In the long run this matters most. The second you know from Ganesh, diversification. The third is rebalancing. He sells what has grown too large, buys what has fallen behind, and goes back to the plan. And the fourth is tax-loss harvesting. He sells an investment at a loss, because this loss can lower the tax on a gain. Accounting is not one of these tools. Exam questions like to hide it among the tools. Asset allocation, diversification, accounting, rebalancing. Which one is not a tool of the portfolio manager? Accounting. And how does he work with these tools? In three steps, again and again. Step one is planning. What does the client want, and what are her limits? He writes it down in an investment policy statement. A limit is, for example, I need this money in March. Step two is execution. He judges the markets, decides how much goes where, chooses the shares and bonds, and buys them. Step three is feedback. He checks whether the portfolio has moved away from the plan, and how well it has done. Planning, execution, feedback. And then he starts again from the first step. In which step does he write down what the client wants? In the first one, planning. The third step raises a question. How do we measure whether a manager did well? You know the first measure already, the Sharpe ratio. We take the return, minus the risk-free rate, and divide it by the total risk, the standard deviation. His fund made fifteen per cent. The risk-free rate is six. The standard deviation is twelve. What is the Sharpe ratio? Zero point seven five. The second measure uses beta. Beta tells us how strongly a share moves with the market. A beta of one means it moves just like the market. A beta of one point two means, if the market rises by ten per cent, the share rises by about twelve. And it falls by twelve in the same way. How do we calculate beta? We take how closely the share moves with the market, called covariance, and divide it by how much the market itself moves, called variance. Now the Treynor ratio. We take the return, minus the risk-free rate, and this time we divide it by beta. The return is fifteen, the risk-free rate is six, and beta is one point two. What is the Treynor ratio? Seven and a half. And the third measure asks, did he earn more than we could expect at this risk? The extra part is called alpha, or Jensen's alpha. What return could we expect? Take the risk-free rate, plus beta times the market's extra return above the risk-free rate. The market made twelve per cent, which is six more than the risk-free rate. One point two times six is seven point two. Add the six, and we expect thirteen point two. But he made fifteen. What is his alpha? One point eight per cent. That part is his own skill. A share has a beta of zero point five. The market falls by twenty per cent. By how much will the share fall, roughly? By about ten per cent. Now some practice. In Utnoor, Siddharth of Peddavagu Commercial Bank goes through the portfolio of a customer with her. She holds the shares of three banks. I have diversified, she says. Is she right? Not really. All three belong to one industry, so they move together. Her fund made eighteen per cent, the risk-free rate is six, and the standard deviation is sixteen. What is the Sharpe ratio? Zero point seven five. Her plan was half in shares. Now shares have grown to two thirds of the portfolio. What does he suggest? Rebalancing. Sell some shares, and go back to half. And Mrs Correia, the manager, says, a high risk brings a high return for certain. Is that right? No. The higher return is only possible, not certain. Now five quick questions, the way the exam asks them. One. What is the basic trade-off of an investor? Risk against return. Two. Which ratio measures the return for the total risk? The Sharpe ratio. Three. Which tool sells what has grown too large, and buys what has fallen behind? Rebalancing. Four. Diversification lowers risk, because not everything falls at once. True, or false? True. Five. In the long run, on what does the success of a portfolio depend most? On asset allocation. The rain has stopped. Before we finish, let us check three things from memory. One. What are the four tools of the manager? Asset allocation, diversification, rebalancing, tax-loss harvesting. Two. What does a beta of one mean? The share moves just like the market. And the last one. At which correlation does diversification not help at all? At plus one, when both always move together. Now the sun is out, and Ganesh has five umbrellas left, and all his ice cream. He turns the tarpaulin round. On the back it says, cold and sweet. And what he earns today, must he pay tax on it? For which year? Vanajakshi buys an umbrella and an ice cream. You never know, she says."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

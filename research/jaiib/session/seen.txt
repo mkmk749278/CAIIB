@@ -547,6 +547,8 @@ seen_RBWM_B07b_r1b
 seen_RBWM_B07b_r2b
 seen_RBWM_B07c_r1a
 seen_RBWM_B07c_r1b
+seen_RBWM_B08_r10a
+seen_RBWM_B08_r10b
 seen_RBWM_B08_r1a
 seen_RBWM_B08_r1b
 seen_RBWM_B08_r2b
@@ -561,6 +563,8 @@ seen_RBWM_B09b_r1a
 seen_RBWM_B09b_r1b
 seen_RBWM_B09b_r2b
 seen_RBWM_B09b_r9a
+seen_RBWM_B09c_r10a
+seen_RBWM_B09c_r10b
 seen_RBWM_B09c_r1a
 seen_RBWM_B09c_r1b
 seen_RBWM_B09c_r2b
@@ -810,6 +814,8 @@ seen_RBWM_D10_r3a
 seen_RBWM_D10_r3b
 seen_RBWM_D10_r4a
 seen_RBWM_D10_r5a
+seen_RBWM_D10_r6a
+seen_RBWM_D10_r6b
 seen_RBWM_D11_r2a
 seen_RBWM_D11_r2b
 seen_RBWM_D11_r3a

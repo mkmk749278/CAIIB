@@ -1,0 +1,150 @@
+<title>B09b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B09b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/rbwm/B/B09b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + A loan for a head + What does it pay for? + How much must the family bring? + And the security? + When does she pay? + If the government pays the interest + The road for good colleges + Not everybody studies medicine + Alangulam, Gadananathi Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N093)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N093", "text": "Hanumappa breaks stones at the edge of Davanagere. Today he has a clean shirt on, and in his hand is a letter that he cannot read. His daughter Sowmya reads it to him for the fourth time, and we may listen. She has a place at a medical college. Four and a half years, eleven lakh of fees. What can Bhadra Bank take from this man as a security? You thought about it. He has a hammer, and a daughter. The answer is more beautiful than you think. A good part of it is, nothing. We call it the education loan. The banks have a common pattern for it, from their association, the IBA. The usual ceiling is ten lakh for studies in India, and twenty lakh for studies abroad. A bank may give more to a good student who needs it. And up to twenty-five lakh, it counts under priority sector lending, the essential areas banks are required to fund. In old books that is twenty. This was asked fifteen times. Three numbers. Ten, twenty, twenty-five. Which one is the usual ceiling for studies in India? Ten lakh. Sowmya asks, only the fees? No. Also the hostel, the examination, the library. If she lives outside in a room, that too, as long as it is reasonable. And for studies abroad, the flight. Then the books, instruments, a computer. But not more than twenty per cent of the whole tuition fee. And the caution deposit that the college keeps until the end, up to ten per cent. The tuition fee of another boy is six lakh in all. How much may be for books and the computer, at the most? One lakh twenty thousand. An exam option says the loan covers tuition and books, but not a room outside the college. What is wrong with it? The last one. A reasonable room outside is covered. Just like in a home loan, does the family have to bring a part of the cost themselves? Hanumappa looks at the floor. Up to four lakh, nothing. The margin is nil. Above four lakh, five per cent if she studies in India, and fifteen per cent abroad. And not on the first day. Each year, a part with the fees of that year. If she gets a scholarship, it counts as well. A boy needs six lakh for a course in Pune. How much is the part of the family? Thirty thousand rupees. And if the same six lakh were for a course in Germany? Ninety thousand. Now to your question. Up to seven and a half lakh, the bank asks for no house, no gold, and no stranger who signs for her. But one of the parents must sign as well, as a joint borrower. Why can a bank be so generous? Because somebody else stands behind it. If she does not pay, the government bears seventy-five per cent of the loss. In old papers, there is a step in between. From four to seven and a half lakh, a third person had to sign as a guarantor. And above seven and a half lakh? Then the bank wants tangible collateral, land, a deposit, or a house. And one thing more, which I find moving: the student assigns a part of her future income to the bank. Sowmya needs more than seven and a half lakh. But her college is on a special list, so there is another road for her. Wait a moment. One student takes four lakh, one seven lakh, and one twelve lakh. Which of them needs tangible collateral? Only the one with twelve lakh. While she studies, she earns nothing, so the loan waits for the whole course plus one year after it, we call this waiting period the moratorium. After that she has up to fifteen years. But the interest does not sleep. It is counted all the time, as simple interest. If a student pays this interest during the study period itself, the bank gives a one per cent concession. If a student does not pay it during the study period, it is added to the loan at the end. And if somebody starts a company of his own after the course? Then the pause can be up to two years. A course lasts three years, from June twenty twenty-seven to June twenty thirty. In which year must the first instalment come, by this rule? In twenty thirty-one. One year after the end. The father has understood only one word, interest. How much, he asks quietly? How much do you earn in the year? A lakh and a half, he says. Then listen, says Rahmath. There is an old scheme, the central interest subsidy, CSIS. If the family earns not more than four and a half lakh a year, the government pays the whole interest during the pause. For loans up to ten lakh, and for technical and professional courses. But only for the pause. When the instalments begin, she pays it herself. In the options they write, for the whole time of the loan. Wrong. A family earns five lakh a year. Their son studies engineering. Does the government pay the whole interest by this scheme? No. Four and a half is the limit. And now the other road. It is called PM Vidyalaxmi, and it is quite new. There is a list of very good colleges, about fourteen hundred of them. Whoever gets a place there by merit, gets a loan without security and without a guarantor. Whoever bought a place through the management quota or the quota for NRIs, does not. If the family earns up to eight lakh, there is help of three per cent on the interest during the pause, on loans up to ten lakh. And one website for everything. You apply there once, and choose your bank. Sowmya types in the name of her college. Everybody holds his breath. It is on the list. Four and a half lakh of family income, or eight lakh. Which one belongs to Vidyalaxmi, and how much help is it? Eight lakh, and three per cent. Finance companies also give such loans, often faster, but at a higher rate. And with them, there is none of this help from the government. Her cousin does not want to go to a college. He wants to become an electrician. There is a loan for him too, the skill loan. Up to seven and a half lakh. It used to be one and a half. And if a student falls ill before the last examination? Then the bank does not immediately cancel or recall the loan. It looks at the reason, and gives more time. But if he has given up his studies for good, it stops paying, and the family begins to repay. A student has missed the final examination because of an operation. What should the bank do? Extend the time. Now some practice. Another letter, another father. In Alangulam, Stella looks after education loans for Gadananathi Commercial Bank. A girl needs three lakh eighty thousand for nursing. How much margin must her family bring? None. It is below four lakh. A boy wants twenty lakh for a master's degree in Ireland. What is the margin, in rupees? Three lakh. Mr Raja, the manager, wants the house of an uncle as security for a loan of six lakh. What does Stella tell him? Not needed. Up to seven and a half lakh there is the guarantee of the government. The girl pays the interest during her course itself. What does she get for it? One per cent less interest. Five questions from past papers now. One. What is the moratorium of an education loan? The course, plus one year. Two. What is the margin for studies abroad, above four lakh? Fifteen per cent. Three. What is the income limit for the full interest subsidy, CSIS? Four and a half lakh a year. Four. Above seven and a half lakh, what does the student assign, besides the collateral? The future income. Five. What is the highest skill loan today? Seven and a half lakh. The letter is folded again, so let us check three things from memory. One. How much of a default does the government guarantee bear? Seventy-five per cent. Two. Up to what percentage of the tuition fee can books and a computer cost? Twenty per cent. And the last one. Who always signs together with the student? A parent. Hanumappa puts his thumb under the paper. Then he asks Rahmath how long it takes to become a doctor. Four and a half years, she says. He nods. I have been breaking stones for thirty. A woman comes tomorrow with four gold bangles and wants cash for ten days. How much of their value may we lend her? Is it the same for a little gold and for a lot? On the table lies the letter from the college. Hanumappa has left it there for us, so that we can read it too."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

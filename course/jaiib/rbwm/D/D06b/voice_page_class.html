@@ -1,0 +1,150 @@
+<title>D06b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D06b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/rbwm/D/D06b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Two doors + The second door is closed for some + The man from nowhere + Two sorts of residents + What for? + Cherla, Taliperu Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N074)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N074", "text": "In the passport of Naveen there are forty-one stamps, and Mr Srinivas is counting days with a pencil. In and out, in and out. Naveen drives a crane in Dubai, and is at home for five months this year. Good morning. Please do not speak to him now, or he must begin again. At the end of our last class you were asked, does Naveen have to pay tax in India? The law does not ask where he was born, or which passport he has. It counts the days that he spent in India. This is his residential status. There are two tests to become a resident. Passing one of them is enough. The first test. He was in India for a hundred and eighty-two days or more in this tax year. That is about half a year. The second test. He was in India for at least sixty days in this year, and also for at least three hundred and sixty-five days in the four years before it. If he passes neither test, he is a non-resident. A man was in India for a hundred and ninety days this year, and never before. Is he a resident? Yes, by the first test. A woman was here for seventy days this year, and for four hundred days in the four years before. Is she a resident? Yes, by the second test. But the second test would be unfair to some people. Think of a man who leaves India in October for a job in Oman. In the years before, he was always here. So with only sixty days this year he would already be a resident. That is why, for him, only the hundred and eighty-two days count. The same rule holds for the crew of an Indian ship. And what about Naveen? He lives abroad, and he only visits India. For him, too, sixty days would be too strict. If his income from India is not more than fifteen lakh rupees, again only the hundred and eighty-two days count. If it is more than fifteen lakh, the second test comes back in a softer form. A hundred and twenty days this year, and three hundred and sixty-five days in the four years before. When checking that fifteen-lakh limit, we do not count income from foreign countries. Mr Srinivas has finished counting. Naveen was here for a hundred and fifty days this year, and for four hundred days in the four years before. His only income in India is the rent of a shop, two lakh rupees. So what is Naveen, a resident or a non-resident? A non-resident. His Indian income is small, so he would need a hundred and eighty-two days, and he has only a hundred and fifty. And if that rent were twenty lakh, with the same days? The paper has asked this. What would he be? A resident. Now a hundred and twenty days are enough, and he has the three hundred and sixty-five days too. Some people try to escape both tests. A month here, a month there, never long in one country, and no tax anywhere. For them there is a special rule. An Indian citizen who earns more than fifteen lakh from India, and who is not liable to tax in any other country, is a deemed resident. Even without a single day in India. This rule applies only if he is not already a resident under the day-count tests. An Indian citizen lives on a yacht. He earns forty lakh from India, he pays tax in no country, and he was here for eleven days. What is his status? A deemed resident. Now, not all residents are taxed the same way. There are two kinds: ordinarily resident, and not ordinarily resident, such as someone who has just returned to India. How do we know the second kind? He was a non-resident in nine of the ten years before this one. Or he was in India for seven hundred and twenty-nine days or less in the seven years before. One of the two is enough. The deemed resident is also not ordinarily resident. And so is the visitor who became a resident by the hundred and twenty days. So there are three statuses. Ordinarily resident, not ordinarily resident, and non-resident. An OCI, an Overseas Citizen of India, is not one of them. That is a card for travel, not a tax status. A man comes home after eleven years in Muscat, and stays for good. He is here for the whole year. What is his status in this first year? Resident, but not ordinarily resident. He was away in nine of the ten years before. A case from the paper. A hundred and eighty-five days this year, four hundred days in the four years before. Is this person a resident? Yes, he is a resident. To know whether he is ordinarily resident or not ordinarily resident, we also need his days from the last ten years and the last seven years. Why do we do all this counting? Because the status decides which income is taxed in India. An ordinarily resident person pays tax here on the income from the whole world. A non-resident pays only on income that is earned in India, or received in India. The not ordinarily resident is almost like a non-resident. His foreign income is taxed here only if it comes from a business that he controls from India. So Naveen pays no tax here on his salary from Dubai. But on the rent of his shop in Davanagere, he does. And the interest on his NRE account, the Non-Resident External account where he parks his foreign earnings, is exempt from tax in India. A nurse lives in Doha, and she is a non-resident. Her salary in Doha is thirty lakh. An ordinary deposit in Kochi gives her forty thousand rupees of interest. On which income does she pay tax in India? Only on the forty thousand from Kochi. And if a non-resident works in Pune for a month, is the salary of that month taxed here? Yes, because it was earned in India. Now some practice. In Cherla, Anvesh of Taliperu Commercial Bank has three passports in front of him. A teacher left India for a job in Kuwait on the first of September. This year he was here for a hundred and fifty-three days. What is his status? Non-resident. He left for a job, so only the hundred and eighty-two days count. An aunt from London spent two hundred days this year with her sister in Cherla. What is her status? Resident. Two hundred is more than a hundred and eighty-two. A sailor works on an Indian ship. He spent seventy days on land in India this year, and he lived here in all the years before. What is his status? Non-resident. For the crew of an Indian ship, only the hundred and eighty-two days count. Mrs Lobo, the manager, says, everybody with an OCI card is a non-resident. Is that right? No. Only the days decide. Let us take five questions of the kind that comes in the paper. One. How many days make a person a resident by the first test? A hundred and eighty-two. Two. And what does the second test ask for? Sixty days this year, and three hundred and sixty-five days in the four years before. Three. On which income does a non-resident pay tax in India? On income earned in India, or received in India. Four. Above what Indian income can a citizen become a deemed resident? Above fifteen lakh. Five. What are the three kinds of residential status? Ordinarily resident, not ordinarily resident, and non-resident. The pencil is blunt. Before we finish, let us check three things from memory. One. For whom do only the hundred and eighty-two days count? For somebody who leaves for a job abroad. Two. To be not ordinarily resident, in how many of the last ten years must a person have been a non-resident? In nine. And the last one. Is the interest on an NRE account taxed in India? No, it is exempt. So I can stay for thirty-one more days, says Naveen. Mr Srinivas hands him the pencil. Then you count, he says. And Ganesh, who is here all year? He has the cart, a room which he rents out, and interest from a deposit. Is all this the same kind of income? Thirty-one, says Ganesh. That is just enough to repair the roof."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

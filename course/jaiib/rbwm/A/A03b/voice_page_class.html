@@ -1,0 +1,150 @@
+<title>A03b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A03b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/rbwm/A/A03b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Rupees or per cent? + What is profit good for? + Three steps down + Gross profit, slowly + Four ways to turn the question + And what does a bank sell? + Siddapura, Kubja Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N100)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N100", "text": "Six small glasses of tea stand on the wall outside Bhadra Bank, and one of them is yours. Keep your calculator in the other hand, today we count. Basanna has had this tea stall at our gate for eleven years. Last year he earned three lakh, after all his costs. The textile mill at the edge of the town earned three crore. Which is the better business, the mill with three crore, or the tea stall with three lakh? Our last class ended with this question. Chethan, our new sales officer, laughs. Three crore, of course. Poornima, our manager, drinks her tea and says only one sentence. Ask them how much they needed for it. So Chethan asks. The mill has machines, land and stock worth sixty crore. Basanna has a cart, a stove and some glasses. Five lakh, all in all. Take your calculator. The mill, three crore out of sixty crore. How many per cent is that? Five per cent. And Basanna, three lakh out of five lakh? Sixty per cent. Each rupee in his cart works twelve times as hard as a rupee in the mill. We now have two different words for these two answers. The three crore and the three lakh are profit. Profit is an amount in rupees. It is all the income of a year minus all the expenses. The five per cent and the sixty per cent are profitability. It compares the profit with what was needed to earn it. With what do we compare it? With the sales, the cost, the assets, or the owners' own money. So profitability shows how well a business works, how efficient it is, and if it can last. In past exams, they simply swapped the two. Profit is relative, and profitability is an absolute amount, says a sentence. Is it right? No, it is just the other way round. Now two banks. The first earns five hundred crore with assets of fifty thousand crore. The second earns three hundred crore with twenty thousand crore. Which one has the higher profit, and which one the higher profitability? The first has the higher profit, five hundred. But that is only one per cent of its assets. The second makes one and a half per cent, so its profitability is higher. So can a firm make a profit, and still not be very profitable? Yes, the mill has just shown it to us. Basanna wants to know what the mill does with three crore. He himself bought a second stove. The owners get a part, the dividend. A part stays in the business as a reserve. That reserve carries it through a bad year, and it pays for the next machine. And now Rahmath, from the loan desk, asks him something unkind. If you closed the stall and worked in the hotel opposite, what would they pay you? Two lakh a year, says Basanna. You give that up to stand here. No bill shows it, but it is a cost. It is called opportunity cost. The accountant does not see it. He counts only what was paid and written down. So his three lakh is the accounting profit. Take away the two lakh as well, and one lakh is left. That is the economic profit. A tailor shows an accounting profit of four lakh. In a factory he could have earned five lakh. Is his economic profit above zero or below? Below zero. Four minus five, he is one lakh short. Next to Basanna is Shanta's sweet shop. She comes with her yearly statement for a loan, and Chethan is confused. There are three profits here, he says. Which one is true? All three. We go down a staircase, and on every step something more is taken away. At the top are the sales. Take away what the sweets themselves cost, the milk, the sugar, the gas. What is left is the gross profit. It is the first level. Then take away the running costs of the shop: rent, salaries, and electricity. What is left is the operating profit. And last, take away the interest on her loans and the tax. Now we have the net profit, and this is what is really hers. Gross, operating, net. In this order, from top to bottom. Shanta pays her shop assistant ninety thousand a year. Between which two profits is this money taken away? Between gross profit and operating profit. And in exam options you may meet a netted profit. It is a trap, there is no such thing. Today we stay mostly on the first step. The other two get their full turn in the next class. The cost of what was sold has a name of its own. Cost of goods sold, COGS. For Shanta it is milk, sugar, gas, and the man who stirs the pot. Net sales minus the cost of goods sold. That is the gross profit. Net sales simply means total sales minus any goods returned by customers. Shanta sold sweets for fifty lakh. They cost her thirty lakh to make. What is her gross profit? Twenty lakh. And is twenty lakh good? For that we need the per cent, the gross profit margin. We divide by the sales. Twenty divided by fifty. On the calculator you press twenty, divide, fifty, and the per cent key. What do you get? Forty per cent. From every hundred rupees of sales, forty are left after the sweets are made. Chethan has divided by the cost, twenty by thirty, and he gets almost sixty-seven. That is the most common mistake. The margin is always on the sales. Now you, alone. A shoe shop has sales of eighty lakh and goods that cost sixty lakh. What is the gross profit margin? The gross profit is twenty. Twenty divided by eighty is twenty-five per cent. The examiner likes to turn this sum around. The first way. He gives you the sales and the gross profit, and he wants the cost. Sales minus gross profit, nothing else. Sales of ninety lakh, gross profit of thirty-six lakh. What did the goods cost? Fifty-four lakh. The second way is a small trick with units. One number comes in crore, and the other in lakh. First make them equal. One crore is a hundred lakh. Sales of three crore, cost of goods of seventy-five lakh. What is the gross profit? Three hundred minus seventy-five is two hundred and twenty-five lakh. That is two crore twenty-five lakh. In the third way he goes one step further down and asks for the operating profit. Take a furniture shop. In three months, it had sales of a hundred and twenty lakh. The goods cost seventy-two lakh. The rent and the salaries came to thirty lakh. First the gross profit. A hundred and twenty minus seventy-two? Forty-eight. And now take away the thirty. What is the operating profit? Eighteen lakh. And its margin? Again we divide by the sales. Eighteen by a hundred and twenty, how many per cent? Fifteen per cent. And the gross margin, forty-eight by a hundred and twenty, is forty. The fourth way uses two other words. A variable cost grows with every piece you sell, like the milk. A fixed cost stays the same, like the rent. A printer has an income of forty lakh. His variable cost is half of the income, and his fixed cost is eight lakh. What is his profit? Half of forty is twenty. Twenty and eight are twenty-eight. Forty minus twenty-eight, twelve lakh. Shanta packs her papers. And you, she asks, what are your goods? What does your milk cost? Everybody is quiet for a moment. Then Rahmath says, our goods are money. We buy it from savers, and we sell it to borrowers. What we get from the borrowers is interest earned. What we pay to the savers is interest expended. Expended only means paid out. The difference is our first step, and it stands in the place of the gross profit. It is called net interest income, NII. Our branch earned a hundred and twenty lakh of interest last year, and it paid out seventy-five lakh. What is our net interest income? Forty-five lakh. And from that we still have to pay everybody who is drinking tea here. Rahmath's salary, the interest on Savitramma's deposit, the electricity bill. Which one of these is already taken away before we reach the net interest income? The interest on the deposit. The other two come later. Now some practice. Same calculator, another town. In Siddapura, Ashwini looks at loan papers for Kubja Commercial Bank. A tile shop had sales of two crore. The tiles had cost one crore twenty lakh. What is the gross profit, in lakh? Eighty lakh. And what is its gross profit margin, eighty out of two hundred? Forty per cent. Rent and salaries are fifty lakh. What is the operating profit? Thirty lakh. Mr Nayak, her manager, says, the tile shop earns more rupees than the medical shop, so it is more profitable. What has he mixed up? Profit and profitability. He must ask what each of them needed for it. Her own branch earned ninety lakh in interest, and paid fifty-five. What is this first step called in a bank, and how much is it? Net interest income, thirty-five lakh. Five from the paper. One. Which profit is the first level of profitability? Gross profit. Two. What is taken away from net sales to get the gross profit? The cost of goods sold. Three. Gross profit fifteen lakh, sales sixty lakh. What is the margin? Twenty-five per cent. Four. Which profit also takes away the costs that no bill shows? The economic profit. Five. Put them in order from the top of the statement: net profit, gross profit, operating profit. Which comes first, which second, which third? Gross, operating, net. The glasses are empty, so let us check three things from memory. One. Is profitability an amount in rupees or a percentage? A percentage. Two. By what do we always divide for a gross profit margin? By the sales. And the last one. Name two things that a firm can do with its profit. Pay a dividend, build reserves, cover losses, or grow. Any two are fine. Basanna collects the glasses and will not take our money. Sixty per cent, he says, and shakes his head. Now everybody in the street will want a tea stall. One thing for the way home. Our branch has forty-five lakh of net interest income. It must still pay salaries, rent, bad loans and tax. In which order would you take them away? Chethan washes his own glass. It is the first time that Rahmath has seen him do it."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

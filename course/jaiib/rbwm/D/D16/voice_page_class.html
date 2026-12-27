@@ -1,0 +1,150 @@
+<title>D16 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D16 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/rbwm/D/D16/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Turned round + Who may? + How is it paid? + How much? + And at the end? + Udayagiri, Boggeru Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N094)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N094", "text": "Venkoba has polished his shoes. For thirty years he was head cashier here, and he has never yet asked for anything on this side of the counter of Bhadra Bank. His wife Savitramma gives him a gentle push in the back. Good morning. Today we all get up. Can an old couple live on their house, without selling it? You took this question with you from our last class. Yes, they can. And that is what these two have come for. It is called a reverse mortgage. With a home loan, the bank gives you a large amount once. You pay it back month after month, and your debt falls. Now turn everything round. The bank pays you, month after month, and your debt grows. That is why it is called reverse. And what do you pay? Nothing, as long as you live in the house. You remain the owner, and you sleep in your own bed. A past exam question offered this: the house goes over to the bank at once. That is wrong. In which loan does the debt grow every month, the home loan or the reverse mortgage? In the reverse mortgage. Who can get it? Senior citizens, from the age of sixty. If a couple applies, one of them must be at least sixty, and the other at least fifty-five. So an option that says fifty-five is enough for both is wrong. A husband is sixty-three, and his wife is fifty-seven. Can they get a reverse mortgage? Yes. The house must be their own, and they must live in it. And the building must have at least twenty years of life left. Three people apply. One lives in a rented flat. One owns a house, but has rented it out. One lives in his own house. Which of them can get a reverse mortgage? The one who lives in his own house. Banks and housing finance companies offer it. The scheme was introduced by the National Housing Bank in two thousand seven. So if an exam option claims that only housing finance companies offer it, mark it wrong. How is the money paid? Every month, every quarter, or every year, as they like. For medical treatment, a part can also be paid at once, as a lump sum. In the exam, the lump sum is at most half of the loan, and not more than fifteen lakh rupees. And the monthly payment is at most fifty thousand rupees. The bank pays for at most twenty years. And after these twenty years? The payments stop, but they can go on living in the house. They can use the money for daily life, for repairs of the house, or for the doctor. But not for business, and not to buy shares. Savitramma needs an operation for nine lakh rupees, and their loan is sixteen lakh. How much can they get as a lump sum at most? Eight lakh, half of the loan. How large can the loan be? The bank has the house valued, and it lends a part of that value. The older the borrowers are, the larger that part is, because the bank expects to pay them for fewer years. Because house prices change over time, the bank checks the value of the house again about every five years. Now the calculation. Their house is worth thirty lakh rupees, and the bank will go up to sixty per cent. How much is sixty per cent of thirty lakh? Eighteen lakh. But they do not receive eighteen lakh. This is what the debt may be at the end, with all the interest in it. So how much can the bank pay them each year? We know the amount at the end, and we look for the yearly payment. Do you remember this kind of question? It is the sinking fund from our last class, and we use the same formula. The time is fifteen years, and the rate is nine per cent. F is three point six four two five. The upper part is eighteen lakh multiplied by zero point zero nine, one lakh sixty-two thousand. The lower part is F minus one, two point six four two five. Divide the two. How much can the bank pay them each year? About sixty-one thousand three hundred rupees. That is a little more than five thousand rupees a month. Venkoba looks at Savitramma. She nods. Why do we not use the EMI formula here? Because in a home loan the debt falls to zero. Here it grows to a fixed amount. Now one from the paper. A house is worth forty lakh, and the bank goes up to sixty per cent. The rate is twelve per cent a year, and it pays every quarter, for fifteen years. We need three numbers. What is the amount at the end, what is the rate for one quarter, and how many quarters are there? Twenty-four lakh rupees, three per cent, and sixty quarters. The paper gives us F, five point eight nine one six. Multiply twenty-four lakh by zero point zero three, and divide by F minus one, pause the video if you need a few extra seconds on your calculator. How much is paid each quarter? About fourteen thousand seven hundred and twenty rupees. And when must this loan be paid back? When the last borrower has died. Or when they sell the house, or move out for good. If only one of the two dies, the other one stays in the house, and nothing has to be paid. When the loan is due, the bank first asks the heirs, usually the children. Do you want to pay the debt, and keep the house? If they do not, the house is sold. The bank takes its debt, and what is left goes to the heirs. And if the house brings in less than the debt? Then the bank bears the loss. The heirs do not have to pay more. Suppose Venkoba dies, and his wife still lives in the house. Must she pay the loan back now? No. She can stay as long as she lives. In another family, the debt is eighteen lakh, and the house is sold for forty lakh. How much do the heirs get? Twenty-two lakh. One more advantage is the tax. The monthly payments are a loan, and not an income. So there is no income tax on them. And there is no capital gains tax, the tax you pay on profit from selling a property, when the house is mortgaged, because nothing was sold. Must Venkoba pay income tax on his monthly payments from the bank? No. They are a loan. Now some practice. Let us step into another branch for practice: in Udayagiri, a widow of sixty-eight, who lives in her own house, sits in front of Sahithi of Boggeru Commercial Bank. Her building has only fourteen years of life left. Can she get a reverse mortgage on it? No. It needs at least twenty years. Her sister's house is worth fifty lakh, and the bank goes up to half of the value. How large can the debt be at the end? Twenty-five lakh. The sister asks, how much must I pay to the bank every month? Nothing. The bank pays her. And Mr Nazareth, the manager, says, after twenty years she must leave the house. Is that right? No. The payments stop, but she can stay in her house. And now five short ones, as they come in the exam. One. For whom is the reverse mortgage meant? For senior citizens who live in their own house. Two. Which institution introduced it, and in which year? The National Housing Bank, in two thousand seven. Three. For how many years can the bank pay at most? For twenty years. Four. If a couple applies, how old must the younger one be at least? Fifty-five. Five. When does the loan become due? When the last borrower dies, sells the house, or moves out for good. Savitramma is holding the pen. Before we finish, let us check three things from memory. One. How many years of life must the building still have? At least twenty years. Two. Which formula do we use for the yearly payment, the one for the EMI, or the one for the sinking fund? The one for the sinking fund. And the last one. When the loan is due, whom does the bank ask first? The heirs. They sign, both of them, slowly. Then Lokesh counts out the first five thousand rupees, and gives the notes to Venkoba. Count them, he says. You taught me that. Venkoba counts. It is correct. And with this, our course comes to an end too. From the first deposit to the last house. You know Chethan, Rahmath, Poornima and Lokesh now, and you know much more than on the first day. What is left for you to do? Take one revision map a day, and say aloud what is on it. Then practise with the questions. At half past five Poornima pulls down the shutter. Halfway, she stops, and looks out. You can still come in, she says."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

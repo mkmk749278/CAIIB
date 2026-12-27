@@ -1,0 +1,150 @@
+<title>A02b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A02b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/rbwm/A/A02b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Two kinds of customer + Which one is safer? + Which one pays better? + One office for all the loans + Money without a loan + Day one, day thirty-one, day ninety-one + Soraba, Dandavathi Commercial Bank (N001–N076)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N076", "text": "The road to the mill is full of cotton dust, and Rahmath is driving. Sit in the back with Chethan, please, and hold the files. We are on the way to Mr Patil, the owner of a textile mill in Davanagere. He wants fifteen crore for new looms. And at the gate, his weavers are waiting, because they want scooters. At the end of our last class you had one crore rupees to lend. All of it to Mr Patil's mill, or to twenty weavers, five lakh each? Most people say, the mill, it is less work. Some say, the weavers, it is safer. The nice thing is, both are right. And that is our class today. In the office of the mill, everything is large. The table, the numbers, the owner. When a bank serves a company, it is corporate banking. Another word is wholesale banking. Business to business, B to B. At the gate stands Shankrappa, a weaver, with his helmet already bought. For him, it is retail banking, business to consumer. If a new colleague asks you for the main difference between the two, begin here, with the customer. Who is it? Everything else follows from that. This question has come up nineteen times. Shankrappa gets the same scooter loan as everybody. It is a ready-made product. For Mr Patil we sit down for three weeks. What will the looms earn, when can he pay, which security do we take? His loan is made to measure. Such work has names. A loan for one large project is project finance. And when one loan is too big for one bank, several banks give it together, that is a syndicated loan. And one thing is never retail. When one company buys another, or two become one, banks earn money by helping them. That is called mergers and acquisitions. Savings accounts, home loans, advice for a very rich family, the merger of two cement companies. Which one is not part of retail banking? The merger. The very rich family is still a family. Now to the risk. We gave fifteen crore to one mill. If it fails, we feel it in every branch. The risk is concentrated. Twenty weavers have five lakh each. If Shankrappa stops paying, we lose sleep over five lakh. The risk is dispersed, it is spread out. And because most retail loans are small, and many have a house or a vehicle as security, the share that goes bad is usually lower than with companies. Rahmath raises her hand. But the work, she says. For Mr Patil I open one file a month. For twenty weavers I make twenty calls, and half of them do not pick up. So keep these two apart. Retail loans fail less, but it is more work to watch them and to recover them. A friend says, small loans are easier to recover, because the amounts are small. What do you tell him? No. There are so many of them that the work for each rupee is greater. That is why nobody does it by hand any more. A computer watches all the accounts and sends a message when a payment is late. For the mill, a person looks at the books. Mr Patil pours tea, and then he bargains for an hour over a quarter of a per cent. He can. Three other banks have called him this week. Shankrappa asks only one thing, how much is it a month. So the difference between what we charge and what we pay, the spread, is wider with him. And their deposits? Mr Patil has two crore lying with us. This morning he said, another bank offers a little more. By Friday it may be gone. Shankrappa has forty thousand, and it has been here for six years. A bank has many deposits from companies and few from households. Interest rates in the market rise a little. Which deposits will move first? Those of the companies. They look at every quarter per cent. Now a question where many go wrong. If we compare three kinds of business as a whole, investment banking, corporate banking and retail banking, which one has the most risk, and the most return? Investment banking is on top. It helps companies to raise money from the market, and it stands in the middle of every storm. Then comes corporate banking, with its few large loans. And at the end is retail banking, the calm one. But did we not say that retail has the wider spread? Yes, on a single loan. This ranking is about the whole business line, its overall risk and return. Now turn it around. Corporate, investment, retail: how do they go from the lowest risk to the highest? Retail, corporate, investment. Look closely whether they ask for the rising or the falling order. On the way back, Chethan holds twenty scooter applications on his knees. So this evening we check all of them, he asks? Not we, says Rahmath. We only talk to the people and collect the papers. The checking is done in one central office for all branches of the region. In public sector banks you will hear its name, retail assets centralised processing centre. Everybody says RACPC. Why is that good? Every weaver is judged by the same rules, whether his branch manager likes him or not. And it is quicker. A computer gives each applicant points, for income, for past payments. That is credit scoring. Private and foreign banks go one step further. There the application often starts on the phone, and nobody carries paper on his knees. So how a bank uses all these ideas depends on where it comes from. How many branches does it have, how old are its systems, whom does it want to serve, and is that in a city or in a village? In a village the branch is far, so an agent with a small machine comes to the house. He is a business correspondent, a BC. And a person who only brings us loan customers is a direct selling agent, a DSA. Chethan has a dark thought. All this digital work, he says, is only there to get rid of us. Is saving staff the main aim? No. The main aim is to make banking easier and faster for the customer. If an exam option says that the aim is fewer workers, it is wrong. So why do banks do all of this? Three reasons are behind every retail plan. Segmentation, dividing the customers into groups. Cross-selling, offering them more. And risk-based pricing, a safer customer pays less. We stop at the branch. A woman leaves the locker room, and behind her a man sends money to Pune. Chethan asks, are we lending anything here? No. No deposit comes in to be lent out. We do a service, and we get a fee. We call these non-intermediation services, because we do not stand between a saver and a borrower. Lockers. Sending money. Collecting a cheque for somebody. Selling an insurance policy or a mutual fund. And two that Mr Patil uses. In a bank guarantee we promise, if he does not pay, we will. In a letter of credit we promise his supplier abroad, bring the right papers, and you get your money. Which of these earns interest and not only a fee: a locker, a car loan, or a bank guarantee? The car loan. It is lending, the other two are services. On Rahmath's screen, one name is yellow. A weaver from the other shift has missed his instalment. In banking, late payment has a formal name: delinquency. RBI wants us to see it early, long before the loan is lost. So from the very first day, the account gets a mark. It becomes a special mention account, SMA. Three steps, thirty days each. From day one to day thirty, it is SMA zero. From thirty-one to sixty, SMA one. From sixty-one to ninety, SMA two. And after that? When a term loan is overdue for more than ninety days, it is a non-performing asset, an NPA. A term loan is a loan paid back in instalments over a fixed time. Mind the edge. On the ninetieth day it is still SMA two. Three weavers are late: twenty days, forty-five days, ninety-one days. What are their loans called? SMA zero, SMA one, and NPA. Mr Patil has another kind of account, a cash credit. He takes money out and puts it back, again and again, up to a limit. Such an account is called revolving. There, a few days over the limit are normal. So for cash credit and overdraft there is no SMA zero. It starts with SMA one, when the account has been over the limit for more than thirty days. A shopkeeper's overdraft has been above its limit for twelve days without a break. Is it SMA zero? No. An overdraft has no SMA zero. Now some practice. Another branch, another pile of files. Rukmini has just come to Dandavathi Commercial Bank in Soraba. The branch has given twenty crore to one sugar factory, and twenty crore to nine hundred families. Mr Quadri, her manager, asks, in which half can a single failure hurt us badly? In the factory's half. There the risk is concentrated. In which half does she need more hands to follow up late payments? With the nine hundred families. The interest that the bank earns above its own cost is two per cent in one half, and four in the other. Which half earns the four? The families. They have less power to bargain. One family's car loan, a term loan, is seventy days late. Mr Quadri says, it is already an NPA. Is he right? No. It is SMA two. It becomes an NPA after more than ninety days. And the sugar factory asks for a letter of credit. Does the bank lend out deposits for that? No. It gives a promise and takes a fee."}]}, {"file": "part_2.mp3", "section": "Five questions, the way they come in the paper + From memory (N077–N093)", "turns": [{"speaker": "Teacher", "first": "N077", "last": "N093", "text": "Five from the paper. One. What is the main difference to start with when you compare retail and corporate banking? The customer segment, who the customer is. Two. Which of the two gives products made to measure? Corporate banking. Three. Which has the higher risk and return, investment banking or corporate banking? Investment banking. Four. A loan is too large for one bank, so five banks give it together. What is it called? A syndicated loan. Five. Where are scooter loans of many branches checked in a public sector bank? In the retail assets centralised processing centre. The files are on the table, so let us check three things from memory. One. What are the three reasons behind every retail plan? Segmentation, cross-selling, and risk-based pricing. Two. On which day of delay does SMA two begin? On day sixty-one. And the last one. Whose deposits are sticky, the mill's or the weaver's? The weaver's. Shankrappa has his scooter by the evening. He rides it once around the bus stand, very slowly, with the helmet on, so that everybody can see him. Here is your question for the way home. A gold dealer opposite our branch takes deposits from his customers, and tomorrow he wants to paint the words Gold Bank over his door. May he? Rahmath washes the cotton dust off her hands. It takes her two rounds of soap."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

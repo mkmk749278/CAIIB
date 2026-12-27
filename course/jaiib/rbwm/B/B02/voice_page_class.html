@@ -1,0 +1,150 @@
+<title>B02 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B02 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/rbwm/B/B02/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + What is a product? + Four boxes, one inside the other + Another man, three boxes + A life like ours + What do we do at each age? + When does it begin to pay? + Kasaragod, Chandragiri Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N094)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N094", "text": "It smells of sandalwood at Bhadra Bank, right up to the cash counter. Zeenath has come in with a basket. She makes soap at home, and she would like a loan. Take a piece and smell it. You looked at the soap in your own bathroom. What do you really buy with it? The soap, the smell, or the name on the paper? Chethan, our young sales officer, says, soap is soap. Zeenath laughs. Then why does one cost ten rupees, and another one a hundred and fifty? If we can answer that, we also understand our own savings account. For a customer, a product is all that satisfies his need. A part of it he can touch, and a part he cannot. Theodore Levitt said it that way, a teacher of marketing. Take our debit card. The plastic you can touch. The trust that it works in Delhi at midnight, you cannot. The textbook has two fine sentences for this. A product is the fulcrum of retail banking. A fulcrum is the point on which a seesaw turns. And, a product is a complex cluster of value satisfaction. In plain words, a bundle of many things that please the customer. Someone writes, a bank product is a purely intangible thing. Is that how Levitt sees it? No. It is both, tangible and intangible. Zeenath puts four boxes on the table, each a little bigger than the one before. Levitt thought of a product just like that. In the smallest box is the bare thing itself. A plain piece of soap without a brand name, just to clean. This is the generic product. The core. With us, that is a simple savings account or a plain fixed deposit. Money goes in safely, money comes out. Here all banks are alike, so the generic product is the least differentiated, there is the smallest difference between one bank and the next. The second box. What does everybody take for granted? A soap must have paper around it and must not break. That is the expected product. Nobody will praise you for a passbook, a cheque book, an ATM that works, or a message on the phone. But if one is missing, he leaves. Now the third box. Zeenath puts a small dried flower on each piece. Nobody asked for it. Everybody is happy about it. That is the augmented product. Augmented means, made larger. In the book it says, unsolicited value-added features, that is, a gift that nobody demanded. With us, free doorstep cheque collection, a lounge at the airport, or a dedicated relationship manager. And the flexi deposit. It is a savings account from which the extra money goes by itself into a fixed deposit, and comes back when it is needed. Two in one. A bank sends all customers a message for each withdrawal. And it brings cash to old people's homes, without being asked. Which is expected, and which is augmented? The message is expected. The cash at home is augmented. And the fourth box is empty. Zeenath says, for what I do not know yet. All that a product can one day become. That is the potential product. Cash from the ATM without a card, using just your fingerprint. Paying by voice. Or a program that knows your need before you do. But one thing to remember. The boxes shift over time. Internet banking was a bonus extra twenty years ago. Today everybody expects it. The paper gives you examples to match with the four levels. Take a fixed deposit, and paying by voice. Which one is generic, and which one is potential? The fixed deposit is generic. Paying by voice is potential. Another great name in marketing, Philip Kotler, managed with three. The core product, that is the benefit itself. My money is safe. The actual product, all that belongs to it, the card, the rate, the app. And the augmented product, the extras. You see, it is the same thought. So for a famous bath soap, what is the core? The name, the smell, or the soap itself? The soap itself. It makes you clean, and that is what you need. Why do you need the loan now, Rahmath asks from the loan desk? Zeenath says, for one year I sold almost nothing. Since spring I cannot keep up. A product lives like a person. It is born, it grows, it stands in the middle of life, and one day it gets old. This is called the product life cycle. First, the introduction. Nobody knows it. You sell little, and you spend a lot on advertising. So there is no profit, more likely a loss. Second is growth: it spreads by word of mouth, and sales shoot up. Here, for the first time, what comes in is as much as what goes out. No loss any more, and no profit yet. This is the break-even point. Third, maturity. Everybody knows it, everybody has it. The sales are at their highest, and so is the profit. But look around you. By now, five others make it as well. So prices are under pressure, and the sales grow no more. They stay flat. And the fourth, decline. People want something else. Who still buys a traveller's cheque? So put these two side by side. Break-even is in the growth. The highest profit is in maturity. A wallet app was a great success three years ago. Now its income is standing still, and UPI takes its customers. The sales are high, but no longer rising. Which stage is it in? Maturity. It would be decline only if the sales were falling for good. A mother does different things for a baby and for a grown son. So does a bank. For the young product we spend money. We make it known. A mature one we defend. We add something new, we make a bundle, we watch the costs. Does maturity mean that we must stop at once? No. Most of our products are there, the savings account and the home loan too, and they feed us all. And for the old one there are two ways. A new life with new features, or a quiet goodbye. Loans that you take directly by UPI, these are young. Sometimes the book has five stages. Then there is saturation between maturity and decline. The market is full. Expansion and evolution, though, are not stages at all. They are only there to catch you. A sentence says, in the growth stage, the sales stand still. What do you say? Wrong. In growth they rise quickly. Zeenath wants to know when her business will carry itself. Rahmath takes the calculator. How much do you pay each year, even if you do not sell a single piece? The rent for the shed and the machine, sixty thousand. That is the fixed cost. And what does one more box of soap cost you? Oil, scent, paper, eighty rupees. That is the variable cost. You sell a box for two hundred. So how much of each box is left to pay the rent? A hundred and twenty. This is called the contribution. Each box contributes it. And how many boxes do we need until sixty thousand are paid? Five hundred boxes. From box number five hundred and one, she earns. Many divide by the price, by two hundred. Then they get three hundred, and wonder why there is no money. Now a second one, alone. A bank machine for small shops. The fixed cost is eight lakh, each one is sold for five thousand, and costs three thousand to make. How many must be sold? Four hundred. The contribution is two thousand, and eight lakh by two thousand is four hundred. And if somebody wants it in rupees? The number of pieces times the price. Four hundred times five thousand, twenty lakh. At exactly four hundred pieces, how large is the profit? Zero. Now some practice. Take the smell of soap with you to the coast. In Kasaragod, Althaf looks after the accounts of Chandragiri Commercial Bank. He offers fishermen a savings account, with a weather report on the phone every morning, free, and nobody had asked for it. Which level is this report? Augmented. It has been on the market for four months, costs a lot of advertising, and eighty people have it. Which stage? Introduction. The new software costs nine lakh, fixed. Each account brings five hundred a year, and costs two hundred. How many accounts must he win? Three thousand. Three hundred remain from each one. Mrs Menon, the regional manager, says after half a year, no profit, stop it. What can Althaf answer her? In the introduction no product has a profit. The break-even comes with the growth. Five from the paper. One. Which product is the least differentiated? The generic product. Two. In which stage is the profit highest? In maturity. Three. Introduction, growth, evolution, decline. Which one is not a stage? Evolution. Four. Airport lounge for card holders. Expected or augmented? Augmented. Five. Selling price minus variable cost. What is that? The contribution. The basket is half empty, so let us check three things from memory. One. Name Levitt's four levels, from the smallest box. Generic, expected, augmented, potential. Two. In which stage do we first reach the break-even? In growth. And the last one. Is a savings account young, mature or old? Mature. Zeenath gets her loan. And everybody at the bank gets a piece of soap, with a dried flower on it. Lokesh, our cashier, does not use his. He has put it into the cash drawer, and now the notes smell of sandalwood. Until next time, you are an inventor. If you could give our bank one new product, what would it be? And whom would you ask first if it is a good idea? Chethan has an idea already. He does not tell us, because he is afraid that somebody could copy it."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

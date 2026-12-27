@@ -1,0 +1,150 @@
+<title>B15b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B15b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/rbwm/B/B15b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + The workshop in Hyderabad + The road + The language + The switch + A cloud over the banks + The four children + Bukkapatnam, Chitravati Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N076)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N076", "text": "Shivappa has brought his old postbag to Bhadra Bank. The leather is worn through at the shoulder. He lays it on Chethan's desk and says, for thirty-four years I knew every road my letters took. Now tell me the road of my money. Pull up a chair, he has brought groundnuts. You took this question with you from our last class. The accounts are far away in one place. Do they come to us over the open internet? No. The banks have a road of their own. Who builds something like that? In the nineties, every bank was trying to build its own technology alone. So in nineteen ninety-four, a committee said India's banks need one common institute. That was the Saraf Committee. And in March nineteen ninety-six RBI founded it, in Hyderabad. The institute for development and research in banking technology, IDRBT. It is registered as a society, and since two thousand four it has been self-funded. There, they think about what banks will need tomorrow. Blockchain, for example. Under the Information Technology Act, it also serves as the certifying authority for banks, giving out their electronic signatures. And a new one. You may have seen that the web addresses of banks now end with bank dot in. Only IDRBT issues these domains, so that a fraudster cannot build a fake bank page. A new bank needs an address on the web that customers can trust. To whom does it go, and in which town? To IDRBT, in Hyderabad. Now the road. It opened in June nineteen ninety-nine. The Indian financial network, INFINET. At first the messages went up to a satellite and came back down. Today they travel through cables on the ground. Shivappa asks, and who may drive on it? Only banks and member financial institutions can use it. It is a closed user group. And what travels there? NEFT, RTGS, the RBI's own accounts, the trade in government bonds. Can a customer of the bank dial into INFINET from home? No. It is closed. A road is not enough. Shivappa knows that. On every letter the address was in the same place, or it did not arrive. The banks too need one form, which every machine can read. Since December two thousand one they have it. The structured financial messaging system, SFMS. It was made after a model. SWIFT, with which the banks of the world write to each other. SFMS is the same, within India. So one is the road, and the other the letter. INFINET is the road. SFMS is the letter. A NEFT of yours leaves the bank. In what form is it written, and on what does it travel? Written in SFMS, on INFINET. Then IDRBT built a third system, in August two thousand four. Until then you could draw money only at the machine of your own bank. A few banks had formed small circles among themselves, with names like Cash Tree. Now all machines were joined together. The national financial switch, NFS. You use your Davanagere card at another bank's ATM in Guwahati. The switch asks your bank if there is enough balance, and the ATM counts out the cash. In December two thousand nine it moved to another owner, one that you know. NPCI. So who built it, and who runs it, are two questions. In the exam, both come. For this service, the bank whose ATM you used charges your own bank an interchange fee. It charges for a cash withdrawal and for checking the balance, but not for a new PIN or a mobile top-up. And a trick question from a paper. If you hold your card to a shop's machine and it beeps, do you need this switch? No. The switch is for cash machines. In a shop, the card network carries it, and the little beep itself is near field communication, NFC. One last detail about the cash machine before we move on: who checks your PIN there? In the bank's data centre sits a steel box that guards the keys to all PINs, and if anyone forces it open, it wipes itself. The exam calls it a host security module. Now for the fourth system IDRBT built. A small bank needs only a few computers on ordinary days, but many on the last day of the month. Must it buy them all? No. It can borrow the power of other computers, and pay for what it uses. This is cloud computing. You can borrow it in three ways. Think of a kitchen. You rent only the empty kitchen, with stove and water. Infrastructure as a service. Or a kitchen with pots and spices, and you only cook. Platform as a service. Or you order the meal, ready on the plate. Software as a service. Now ask a different question: whose kitchen is it? That is the deployment model. It can be public for all, private for only you, community for a group, or hybrid as a mixture. In twenty thirteen the workshop made one for a group, for the banks of India. The Indian banking community cloud. A bank uses a ready email service online and installs nothing. Which of the three is that? Software as a service. Four works, one workshop. The road, the letter, the switch, the cloud. UPI is not among them. That was NPCI. Later, these four systems were transferred. The switch went to NPCI. The other three, INFINET, SFMS and the banking cloud, went in April twenty sixteen to a company called IFTAS. That is the Indian Financial Technology and Allied Services. And since twenty nineteen IFTAS belongs wholly to RBI. Which one of these was not built by IDRBT? The cloud, UPI, the switch, or the letter? UPI. Now some practice. In Bukkapatnam, Tejaswi of Chitravati Commercial Bank is preparing a talk for new colleagues. She writes on the board, the committee that led to IDRBT. Which name comes there? Saraf. A colleague says, INFINET is a kind of internet for everybody. What does she tell him? It is a closed user group. Mrs Fernandes, the manager, asks who runs the switch between the cash machines today. Who is it? NPCI. And a customer gets a new PIN at the machine of another bank. Is there an interchange fee? No. And now five short ones, as they come in the exam. One. In which town is IDRBT? In Hyderabad. Two. On which network do NEFT messages travel? On INFINET. Three. What was the model for SFMS? SWIFT. Four. Who is the certifying authority for banks? IDRBT. Five. Name the three service models of the cloud. Infrastructure, platform and software as a service. The groundnuts are nearly finished. Before we finish, let us check three things from memory. One. Which came first, the letter or the road? The road, INFINET. Two. Who owns IFTAS? RBI. And the last one. Community cloud. Is that a service model, or a deployment model? A deployment model. Shivappa has drawn it on the back of an envelope. A road, a letter, a switch, a cloud. The cloud looks like a sheep. And one thing is left to do in our branch. The computer that burnt last week must be replaced. Poornima has a catalogue. With what does one begin, when a bank buys technology? The postbag stays with us for now. The bag hangs on a nail beside the door, and Lokesh keeps his sweets in it."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

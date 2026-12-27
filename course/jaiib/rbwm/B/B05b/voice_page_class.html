@@ -1,0 +1,150 @@
+<title>B05b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B05b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/rbwm/B/B05b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Why do we ask at all? + The six papers + She lives somewhere else now + How dangerous are you? + Write it down once, for all + Without a visit + The man with the gold watch + Vaikom, Mangalam Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N098)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N098", "text": "There are nine papers on Chethan's desk at Bhadra Bank, and he must decide which of them actually prove who a person is. Turn your own purse out next to them, then we can sort together. The papers belong to Manjula, a nurse who moved to Davanagere a week ago. She wants an account for her salary. You looked for the paper which everybody takes for a proof, although it is not. Did you find it? Lay it on the table. In a few minutes we will know. Manjula is a little hurt. I am a nurse, not a thief, she says. She is right, and still we have to ask. Because one in a thousand is. He wants to hide money from drugs or bribes, in an account with a false name. So the law says to each bank, know your customer. KYC. It is the Prevention of Money Laundering Act of two thousand two, with its rules of two thousand five. Money laundering means, to wash dirty money until it looks clean. Every bank writes down how it does this, in a KYC policy. And the board of the bank has to approve it. It stands on four legs. Whom we accept, how we recognise him, how risky he is, and what he does afterwards. In the language of the policy: customer acceptance, customer identification, risk management, and monitoring of transactions. Two of the legs are acceptance and monitoring. What are the other two? Identification, and risk management. Now we sort. There is a fixed list of papers which a bank must accept. They are called officially valid documents, OVD. And there are exactly six. Manjula has a passport. Yes. And a driving licence. Yes, but not a learner's licence. The Aadhaar. Yes. And the voter card, yes. Two more are on the list, for people in villages. The NREGA job card of the rural work scheme, signed by an officer of the State. And a letter from the National Population Register, with name and address. Six, no more. Each of them proves both, who she is, and where she lives. And what is still lying there? Her PAN card. Chethan takes it to the good pile. Rahmath takes it out again. The PAN is not on the list. It is a number for the tax. We need it, but it does not prove who she is. It was asked ten times. Whoever has none fills in a form instead. For years that was Form sixty. The new income tax rules call it Form ninety-seven. The ration card also goes out. It is meant for a different purpose. In front of you are a voter card, a ration card, a PAN card, and a passport. Which two may Chethan accept as a proof of who somebody is? The voter card and the passport. On Manjula's Aadhaar is her old address, in Haveri. Now she lives here. What do we do? For the address alone, some other papers are good enough. An electricity bill, a water bill, a gas bill, or a telephone bill. But not older than two months. This number was asked seven times. Also the receipt for the property tax, or the letter about a pension from the government. An uncle comes with her and says, I have been your customer for thirty years, I vouch for her. Is that a help? Not anymore. Earlier you needed such an introduction. Today the bank may not even ask for it. A student brings an electricity bill of the third of March. Today is the tenth of June. Is it still good? No. It is more than two months old. Now the account is open, and nobody sees it, but on the screen we make a small mark, her risk category. Low, medium, or high. A nurse with a salary is low. A dealer in diamonds with friends in ten countries is not. May we tell the customer? No, neither the mark, nor the reason for it. Otherwise a bad one would be warned. We look at the mark again every six months. And depending on it, we ask for the papers again. High risk, every two years. Medium, every eight years. Low, every ten. Two, eight, ten. In the options they like to add a five. There is no five. Three customers. A nurse with low risk, a jeweller with high, a doctor with medium risk. After how many years is each one asked again? Ten, two, and eight. And if nothing has changed? Then nobody has to come to the bank. She only tells us, everything as before. By email, by a message from her own number, at the ATM, or in the app. Next week, says Manjula, I will buy a mutual fund. She is afraid that she must show all this once more. No. We send her KYC data into a large register, for the whole country. The central KYC records registry. She gets a number, and with this number, others can look it up. Who runs this register? An institution with a long name, short CERSAI, CERSAI. It has been asked sixteen times. It also keeps the register of property that has been mortgaged. That is where its name comes from. We must send the data within ten days. For persons, banks have been doing this since January twenty seventeen. Who keeps the central KYC register: CIBIL, CERSAI, or the Aadhaar authority? CERSAI. And when her KYC number goes to the credit bureau too, nobody mixes her up with another Manjula. And within our own bank it is easier still. If she opens a second account here, or moves to another branch, we need nothing new. Unless it was just time for the new check anyway. Her sister works in Kuwait on a ship and cannot come. For her there is the video. An officer of the bank sees her live, she shows her papers, and she agrees to it. It counts as much as a visit here. Everything is recorded, with date and place, so that it can be checked later. That is an audit trail. An exam question once claimed that an audit trail is not necessary for video KYC. That is wrong. And the account itself? In many banks, the branch only scans the papers. One central office checks them, opens the account, and sends out the passbook and the cheque book. If the customer agrees, it can also take her details electronically from the Aadhaar system. May we give this work to another company? Its people may carry papers. But the decision, is this customer all right, stays with us. A software company offers to check the faces and decide who gets accepted. What must the bank answer? No. The bank itself must decide. At a quarter to four, a man with a heavy watch sits down. An account, quickly please, and in the name of my dog. No, he says, only a joke. In the name of a friend. An account in a false name, or for somebody who does not know of it, is called benami, and it is forbidden. Chethan asks for his papers. Why do you want to know so much, says the man. Either you open it, or I go. Then he must go. If somebody refuses to cooperate with KYC, we do not open the account. And when he is outside, Poornima, our manager, thinks about a suspicious transaction report. The papers of such a case must not simply be forgotten. Mobile wallets follow the same KYC logic: without full KYC, at most ten thousand rupees may be in it; with full KYC, two lakh. An old customer refuses again and again to show his new papers. May the bank just go on as before? No. It has to stop the relationship in the end. Now some practice. Another desk with nine papers. In Vaikom, Rafeeq opens accounts for Mangalam Commercial Bank. A boatman shows his PAN card and his ration card. Is that enough? No. Neither of them is an officially valid document. Then he takes out the job card from the village, but nobody has signed it. What is missing? The signature of an officer of the State Government. Mrs Das, the manager, says, bring two old customers who know you. What is wrong with that? A bank may not ask for introductions. A customer with medium risk was checked in twenty twenty-one. In which year at the latest is he due again? In twenty twenty-nine. Five from the paper. One. How many officially valid documents are there? Six. Two. How old may an electricity bill be? Not more than two months. Three. After how many years is a customer with high risk checked again? After two. Four. Who operates the central KYC register? CERSAI. Five. Does a video KYC need an audit trail? Yes. Nine papers, two piles, so let us check three things from memory. One. Name four of the six documents. Passport, driving licence, Aadhaar, voter card, job card, letter of the population register. Any four. Two. Within how many days must the bank send the data to the register? Ten. And the last one. May we tell a customer that he is high risk? No. It is confidential. Manjula has her account. When she goes, she turns back once more. And who has checked you, she asks? Chethan shows her the badge on his shirt. She reads it twice. And you, think of this until we meet again. A company comes to the counter. It has no face and no passport. How do you find out who it is? The dog of the man with the watch is sitting outside in the car. It has a gold collar."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

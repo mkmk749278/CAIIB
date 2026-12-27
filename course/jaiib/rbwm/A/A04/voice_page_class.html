@@ -1,0 +1,150 @@
+<title>A04 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A04 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/rbwm/A/A04/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Shanta's staircase + From rupees to per cent + Three ways he makes it harder + Now our own bank + The margin of a bank + Spread and burden + What counts as a fee? + Sirsi, Shalmala Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N103)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N103", "text": "It smells of cardamom at the loan desk of Bhadra Bank this morning. Shanta from the sweet shop is here, with a paper bag of peda and a paper bag full of bills. Take a peda, and take your calculator. At the end of our last class you were left with a question. Our branch has forty-five lakh of net interest income. Salaries, rent, bad loans and tax must still be paid. In which order do we take them away? Chethan, our new sales officer, says, does the order matter? At the end the same amount is left. At the end, yes. But on the way down we stop twice, and each stop has a name. Mix up the order, and both names are wrong. First we do it for Shanta's shop, and then for our bank. Shanta sold sweets for fifty lakh last year. Milk, sugar and gas cost her thirty. What was left on the first step, the gross profit? Twenty lakh. Now comes the running of the shop. The rent and the salaries, eight lakh. These are operating expenses. In the paper they are also called selling, general and administrative expenses, SG and A. And there is one more, which nobody sees. Her big freezer cost ten lakh and will live for five years. So each year, two lakh of it are used up. That is depreciation, and it goes in here too. Eight and two are ten. Twenty minus ten? Ten lakh. That is the operating profit. Gross profit minus operating expenses. It tells you how good the shop is as a shop, before the bank and the tax office take their part. That is why another name for it is EBIT, earnings before interest and tax. Now the bank and the tax office come. Interest on her loan, three lakh. Tax, two lakh. What does she keep? Five lakh. That is her net profit, the last line of the paper. Because it stands at the very bottom, people call it the bottom line. It is what remains after every expense. A student writes, net profit is what we have before interest and taxes. Which profit has he really described? The operating profit. Net profit always comes after interest and taxes. Shanta wants to know if five lakh is good. So we turn it into a margin, and you know how, we divide by the sales. Operating profit ten, sales fifty. What is the operating profit margin? Twenty per cent. And the net profit margin, five by fifty? Ten per cent. Out of every hundred rupees that come over her counter, ten are hers. This last formula is the one that comes back most. Net profit, divided by sales, times a hundred. So let us do one whole staircase, step by step. A bakery. Sales eighty lakh, cost of goods fifty lakh. Gross profit? Thirty. Operating expenses, with depreciation, are fourteen. Operating profit? Sixteen. Interest is four, and tax is four. Net profit? Eight lakh. And now the net profit margin, eight by eighty. How many per cent is that? Ten per cent. Four small steps, and none of them is hard. The sum itself stays the same. But the paper has three tricks. The first one. He gives you a number that you do not need. A firm has an operating profit of thirty thousand. Its cost of goods was one lakh, its sales were six lakh. What is the operating profit margin? Thirty thousand by six lakh is five per cent. The cost of goods was only there to confuse you. It has been taken away already. The second trick. He writes the running costs one by one. Rent four thousand, office three thousand, others one thousand. You add them first, and then you take them away together. The third is crore and lakh in the same sum. Turn everything into lakh before you begin. Let us do that one. A cement dealer had sales of four crore. The goods cost two and a half crore. In lakh, what is the gross profit? A hundred and fifty lakh. Operating expenses were ninety lakh. Interest and tax together thirty lakh. What is the net profit? Thirty lakh. And thirty by four hundred is seven and a half per cent. Shanta has her loan. She closes the bag of bills, and then she asks, and you? Show me your staircase. Poornima, our manager, takes the sheet of the branch. We begin with what we know. Interest earned, a hundred and twenty lakh. Interest paid to savers, seventy-five. That left forty-five, our net interest income. For a commercial bank, this interest on loans is the main source of profit. Do you see the first difference? For Shanta, interest came at the end. For us, interest is the milk and the sugar. It is taken away right at the beginning. Next, we add something that Shanta does not have. The fees from lockers, from insurance, from guarantees. Five lakh. We call it other income, or non-interest income. Then we take away our running costs: salaries, rent, electricity, and computers. Twenty-eight lakh. Forty-five plus five minus twenty-eight. What is our operating profit? Twenty-two lakh. And now, what about the loans that will never come back? For those we put money aside. The accounts call this provisions and contingencies. And we pay income tax. Both come after the operating profit, never before it. Provisions seven lakh and tax five lakh. What is our net profit? Ten lakh. Contingencies, by the way, are things that may happen, and that we prepare for. So this is the answer to the homework. First salaries and rent, then bad loans, then tax. In a bank, a clerk takes away the provision for bad loans first, and calls the result operating profit. What is his mistake? Provisions belong after the operating profit. For the margin, Shanta divided by her sales. What are the sales of a bank? Everything that comes in. The interest and the other income together. A hundred and twenty plus five is a hundred and twenty-five. Our net profit is ten. What is our net profit margin? Eight per cent. Many divide by the forty-five here. No. The whole income, before the savers are paid. Now a long one, the longest that has been asked. We go slowly, all in crore. A bank has seven hundred of interest income, a hundred of other income, and it pays four hundred and fifty of interest. Its operating expenses are two hundred. What is the operating profit? A hundred and fifty. Now provisions of fifty. What is left before tax? A hundred. The tax is twenty per cent of that. So what is the net profit? Eighty crore. And for the margin, eighty by eight hundred, the total income. How many per cent? Ten per cent. The tax came last, on what was left after the provisions. Head office has its own short way to say all this. Only two words. The first is the spread. Here it means an amount in rupees, the interest earned minus the interest paid. For us, forty-five. The second is the burden. A burden is a load that you carry. We carry our running costs, and the fees help us to carry them. Running costs twenty-eight, fees five. How heavy is our burden? Twenty-three. And spread minus burden, forty-five minus twenty-three, is twenty-two. The same operating profit as before. So a manager can do two things about the load. Spend less, or earn more fees. Another branch has a spread of sixty lakh, running costs of thirty-five, and fees of fifteen. What is its operating profit? The burden is twenty, so sixty minus twenty, forty lakh. Fees sound small, but the paper likes to sort them. Rahmath, from the loan desk, calls out, and Chethan answers, other income or not. Commission for selling an insurance policy. Yes. The fee for keeping somebody's shares safely, the custodial fee. Yes. And underwriting commission. A company sells new shares, and we promise, what nobody buys, we will take. For that promise we are paid. Also yes. Our treasury, the department that trades in bonds, sells one at a profit. Yes, that is other income too. Interest on a cash credit account, says Rahmath. And Chethan says, yes. Is he right? No. All interest on loans is interest income, including on a cash credit or an overdraft. A bank has eight crore of commission, thirty crore of interest on loans, and four crore of treasury profit. How much is its non-interest income? Twelve crore. Eight and four. Now some practice. Same staircase, but in the hills. In Sirsi, Farida checks the papers of an areca nut trader for Shalmala Commercial Bank. His sales were two crore, and the nuts cost him one crore forty lakh. Rent, salaries and depreciation came to thirty lakh. What is his operating profit, in lakh? Thirty lakh. He paid six lakh of interest and four lakh of tax. First find the net profit, then divide by two hundred. What is his net profit margin? Net profit twenty lakh, so ten per cent. Mr Bhat, her manager, now shows her the branch. Spread seventy lakh, burden forty. What is the operating profit? Thirty lakh. He wants to reduce the burden without cutting staff. What can he do? Earn more fees, for example from insurance and lockers. Five from the paper. One. Gross profit minus operating expenses. What is that? Operating profit. Two. For the net profit margin of a bank, what do we divide the net profit by? By the total income, interest and other income together. Three. Does depreciation come before or after the operating profit? Before. It is an operating expense. Four. Custodial fee, interest on a home loan, insurance commission. Which one is not other income? The interest on the home loan. Five. What is a bank's operating profit in two words, one minus the other? Spread minus burden. The peda box is nearly empty, so let us check three things from memory. One. In a bank, what do we take away from the operating profit to reach the net profit? Provisions and contingencies, and tax. Two. Operating profit nine lakh, interest two lakh, tax one lakh. What is a shop's net profit? Six lakh. And the last one. Which profit do people call the bottom line? The net profit. Shanta folds her paper bag to use it again. So I earn five lakh, she says, and you in this whole branch only ten. Shall I give you a loan? A thought for the evening. Our branch could earn more if it lent out every rupee of its deposits. Why does no bank in the world do that? Chethan finds the last peda, breaks it in two, and gives one half to Rahmath. Net of tax, he says."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

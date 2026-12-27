@@ -1,0 +1,150 @@
+<title>B16 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B16 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/rbwm/B/B16/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Three behind one button + The road of the money + Before she says yes + What the app wants to see + If something goes wrong + When the service provider gives a guarantee + Madhira, Munneru Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N084)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N084", "text": "Congratulations Girija, your loan is ready, five minutes, no papers. Girija holds her phone away from her as if it were hot. The whole queue in Bhadra Bank has heard it, and an old man asks, where do you get that? Come closer, we shall look at it together. Last time you were asked, who is really lending, when an app offers a loan? Three parties stand behind such an offer, and you must be able to tell them apart. The first has the money, and the permission to lend. It is a bank, or a finance company. RBI calls it the regulated entity. The second helps the lender. It finds the customers, checks their papers, and reminds them to pay. It is called the lending service provider. And the third is the only one that Girija sees, the app itself. It is the digital lending app. Often the service provider's name is up front in bright colours, while the lender's name appears below in small print. And if the service provider does something wrong, the lender is fully responsible, just as if the lender had done it directly. A lending service provider's staff threaten a borrower at night. The bank says, that is not our staff. Does that excuse protect the bank? No. The bank is responsible. And how do you find out whether an app is genuine? RBI keeps a list of such apps on its website. But be careful. The lenders report the apps, and RBI does not check each one. Where does the loan money go? It goes from the lender's account straight to Girija's account. And her instalments go straight back to the lender. The service provider's account does not touch the money, not even for one minute. Money that rests in between can disappear. The service provider's fee is also paid by the lender, and not by Girija. An app writes, please transfer the instalment to the account of our service company. May it do that? No. Before she takes the loan, RBI gives her clear protections. First, she gets a sheet with everything on it. You know it from the class on how a loan is made, the key facts statement. It shows the yearly rate that includes every fee and charge. If one service provider works for several lenders, it must show all the suitable offers. It may not push her to one of them with a big green button. And what if she regrets it the next morning? Then she can give the loan back. The time for this is called the cooling-off period. The lender's board fixes it, and it is at least one day. She pays the money back, with the interest for that short time, and no penalty. In old questions you sometimes read, three days, fixed by RBI. That is no longer true. And later, may the app raise her loan limit by itself, because she pays so well? Never. She must ask for it herself. Girija takes twenty thousand on Monday, and wants to return it on Tuesday, within the cooling-off period. What does she pay besides the twenty thousand? A penalty, or the interest for one day? Only the interest for that one day. Now look at this. Before Girija can read on, the app wants her contacts, her photos and her call list. Why do they want this? So that they can ring up her sister, if she is late. That is forbidden. A loan app may not touch her files, her contacts or her call list. It may use the camera, the microphone and the location only once, at the start, to check who she is, and only if she agrees. For everything else, too, the app needs her clear yes. She can take that yes back, and have her data deleted. It may not store her fingerprints, unless a law allows it. And the data must be stored in India; if it was processed abroad, it must be deleted from those servers within one day. An app passes on the borrowers' numbers to an insurance company, without asking. Is that allowed, as they are all customers? No. They must agree first. And where do I complain, asks Girija? First to the lender, or to its service provider. They have thirty days to answer. After that, or if she is not satisfied, she can complain to RBI on its website. And her loan is reported to the credit bureau. This is so for every loan, even four hundred rupees for nine days. Who reports it? The lender, not the app. And what if you buy a pair of shoes and pay in three parts, without noticing that it is a loan? It is a loan all the same. Buy now, pay later follows the same rules, with the key facts statement, the cooling-off period and the credit bureau. A student buys headphones, payable in thirty days, through an app. Who must report that to the bureau? The lender behind the app. Why should a bank trust customers whom a stranger has found? The service provider says, if they do not pay, I will pay a part. This is the default loss guarantee. But RBI does not want the service provider to carry the whole risk. Then the bank would no longer check the customers carefully. So the guarantee may be five per cent at the most. Of what? Of the money that was really paid out in this group of loans, and not of what was sanctioned. A bank pays out forty crore through a service provider. How much may the guarantee be? Two crore. It must be real money, either cash, or a fixed deposit in the bank's favour, or a bank guarantee. When a borrower is late, the bank must use the guarantee within a hundred and twenty days. And what has been used is gone. The guarantee does not fill up again, even if the borrower pays later. This guarantee is not allowed for credit cards, or for revolving credit limits that renew as you repay. And within seven working days of the end of each month, the service provider must publish on its website the total guarantee amount and the loans it covers. Of the two crore, half a crore was used. Later the borrowers pay after all. How much guarantee is left, one and a half crore, or two? One and a half crore. Now some practice. In Madhira, Sravani of Munneru Commercial Bank checks a new partner, a company with a loan app. The partner wants the instalments into its own account first, and will pass them on each Friday. What does she say? No. Straight to the bank. It offers a guarantee of ten per cent of the loans. What percentage may she take? Five. Mr Mathew, the manager, says, small loans under a thousand need not be reported to the credit bureau. Is he right? No. Every loan is reported. And the app asks customers for access to their contact list, though it lets them say no. Is that allowed? No. It must not ask for the contact list at all. Now five quick questions, the way the exam asks them. One. Who is responsible when a service provider breaks the rules? The regulated lender. Two. What is the highest default loss guarantee? Five per cent of the portfolio. Three. After how many days may a borrower go to RBI? After thirty. Four. Who reports the loans of a lending app to the credit bureaus? The lender. Five. At least how long is the cooling-off period? One day. The queue has grown shorter. Before we finish, let us check three things from memory. One. Through whose account does the loan pass on its way to Girija? Nobody's. It comes directly from the lender. Two. Which three things may the app use once, for the check at the start? Camera, microphone and location. And the last one. In what three forms may the guarantee be given? Cash, a fixed deposit, or a bank guarantee. Girija has looked for the lender's name in the small letters. There is none. She presses delete. At the counter, the bank officer Rahmath could offer her a better loan if she could see Girija's accounts in three other banks. Must Girija run about and collect papers? The old man from the queue wants to know how to delete it. They sit on the bench now, the two of them."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

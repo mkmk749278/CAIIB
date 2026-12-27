@@ -1,0 +1,150 @@
+<title>C04 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C04 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/rbwm/C/C04/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Three ways to the customer + Our own + Vikram + Who pays for it? + Two kinds of helpers in the village + Where the customer already is + Tiruvuru, Yerrakalva Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N080)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N080", "text": "In front of the railway station of Davanagere a young man called Vikram is putting up an umbrella and a folding table. Credit card, loan, free pen, he calls. The umbrella says Bhadra Bank. But nobody in Bhadra Bank has ever seen him. Take a pen, and come with me. At the end of our last class you were asked, who brings in the customers, our own people, or somebody on commission? The answer is both. And there is a third way too. Let us take them one by one. The first way is to sell in-house, with the bank's own staff. The second way is to outsource, to pay somebody from outside. Vikram is one of them. And the third way is a partnership, with somebody who already meets the customers. The car dealer, the builder, the college. Why not use only one of them? The bank can guide its own staff well. But it pays their salaries even on a day without a single sale. An agent costs money only when he brings business, and he reaches more people. But the bank does not hear what he promises them. A bank wants to offer complex investment products to wealthy families. Should it use its own staff, or agents at the station? Its own staff. Let us start in our own house. The first seller is Chethan himself. He pays out cash, he checks papers, he listens to a complaint, and in between he asks, have you thought of insurance? What does he need for it? He must know the customer, and he must offer what suits the customer, not what brings him a prize. And he must be able to feel what the other person feels. That is empathy. The staff themselves are called internal customers. If the bank treats them well, they treat the customer well. But Chethan has only two hands. The queue is long, and he cannot go out to the villages. An old man has lost his wife, and wants to close her account. The clerk first says, sit down, take your time. Which quality is this? Empathy. So some banks have employees who do nothing but win customers. They are called dedicated marketing managers. They know the products better, they visit you at home, and they have clear targets. They are employees, so the bank's rules apply to them. But their salary is a fixed cost. And the person who sells a loan should never be the one who approves it. A customer wants somebody to come home and explain a loan. Who is meant for that, the branch clerk or the dedicated marketing manager? The marketing manager. Now back to the man with the umbrella. He does not work for the bank, he works for a commission. He is a direct selling agent, a DSA. He finds people, explains the card, fills in the form, and collects the papers. But one thing he may never do, and that is approve a loan. Only the bank does that. He is paid by commission. The more business he brings, the more he earns. And that is where the danger lies. He says, no fee for life, money in one hour. And neither is true. This is called mis-selling. Who gets the blame? Not Vikram. The name on the umbrella does. So the biggest risk with agents is reputational risk, the damage to the bank's good name. A bank checks every loan itself, but its agents promise everything under the sun. Which risk is the biggest here: credit risk, market risk, or reputational risk? Reputational risk. A woman gave Vikram a cheque for the bank, and he took the money for himself. Who must compensate her for the loss? The bank must. The bank can outsource the work, but never the responsibility. You will meet this sentence in every module. And some work it may not outsource at all. Internal audit, compliance, and decisions like approving a customer's KYC. For selling agents there is also a code of conduct. The bank writes its own code, or follows at least the model code of the Indian Banks' Association, and puts it on its website. Here is a case. An agent brought in a machine loan, and it went bad. The papers did not match the machine. The borrower's sister had signed as guarantor. What can the bank do? It can call on the sister's guarantee. And it cannot blame the agent, because the bank itself approved the loan. Agents work in the villages too. You know Lakshman with his machine under the tamarind tree. He takes deposits and pays out cash for the bank. He is a business correspondent. There is a second kind, who only helps and never touches money. He finds borrowers, explains the loan, helps with the form, and reminds them to pay. He is the business facilitator. A farmers' club, a self-help group, a post office or an insurance agent can be a facilitator. Keep them apart like this. C for correspondent, and C for cash. And the correspondent may not charge the customer any fee. In the village of Anaji, a teacher explains loans to women's groups, but takes no money. Is he a facilitator, or a correspondent? A facilitator. From April twenty twenty-seven, correspondents will need an advanced certificate from IIBF. The rule has been issued, but it is not in force yet. Now the third way, partnership. A man stands in a showroom, and he has just fallen in love with a car. At this moment the bank stands beside him, with a small table. This is called a tie-up. Banks have tie-ups with car dealers, builders, colleges, and employers. What is the advantage? It costs less to win each customer. And the loan is quicker, because the bank has already checked the building or the college. The bank may be called the preferred financier, and it may keep a counter in the showroom. It may also lend the dealer money to stock the cars that he has not sold yet. All of this is allowed. But careful. The dealer would like a high price, so the bank must value the car or the flat itself. And it may never give a loan only because the college has a good name. It must check and appraise every student's loan application on its own merits. A college says, we are in partnership, so please approve all our students without checking their files. Can the bank agree? No. It appraises each student separately. Now some practice. In Tiruvuru, Lasya of Yerrakalva Commercial Bank has to decide who should sell what. She wants to sell two hundred credit cards a week, in five towns, and she wants to pay no fixed salaries. Whom does she use? Direct selling agents. She wants to offer tractor loans right in the dealer's showroom. What is such an arrangement called? A tie-up. One of her agents says that he can approve loans up to fifty thousand himself. Is that right? No. Only the bank approves loans. And Mr Andrade, the manager, says that if an agent cheats a customer, the customer must chase the agent and not the bank. Is he right? No. The bank is responsible for its agent. Let us take five questions of the kind that comes in the paper. One. How is a direct selling agent paid? By commission. Two. What is the biggest risk with such agents? Reputational risk. Three. Who may handle cash, the business correspondent or the business facilitator? The business correspondent. Four. To feel what the customer feels. What is this quality called? Empathy. Five. An ATM, or a direct selling agent. Which one is a channel with human intervention? The direct selling agent. Vikram folds up his table. Before we finish, let us check three things from memory. One. What are the three ways to reach the customer? Own staff, outsourced agents, and partnerships. Two. Which work may a bank never outsource? Can you name one? Internal audit, for example, or compliance. And the last one. Where must the code of conduct for selling agents be published? On the bank's website. Vikram was genuine, by the way. Head office had appointed him, and had only forgotten to tell us. So now we know who brings the customer in. But how do we keep that customer for twenty years? The free pen does not write. Lokesh repairs it."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

@@ -1,0 +1,150 @@
+<title>D01 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D01 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/rbwm/D/D01/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + What are you living for? + What it is not + Six steps + What is there? + How much can she bear? + When will she need it? + Is it enough? + Chodavaram, Sarada Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N082)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N082", "text": "In the biscuit tin there are no biscuits. Vanajakshi has sold her cashew factory, and in the tin lies the bank draft for one crore and ten lakh. She puts it on Poornima's desk in Bhadra Bank, keeps her hand on the lid, and says, good morning, speak softly, please. At the end of our last class you were asked, if somebody has more money than she needs, what comes first? Chethan already has a leaflet for a fund in his hand. Poornima takes it away from him. Questions come first, not products. What do you want to do with your life now, asks Poornima. Vanajakshi thinks for a long time. See the Himalayas. Not be a burden to my daughter. And the school in my village shall have a well. Nobody has spoken of percentages yet. This is how wealth management works. It begins with the goals of a person, and not with a product. Then it brings everything into one plan. Investment, tax, insurance, retirement, and what her daughter will inherit one day. It rests on four pillars, which exams also call the aims of wealth management. The first is to create wealth. The second is to protect it. The third is to make it grow. And the fourth is to transfer it to the next generation. A clerk says, today we have a fund with twelve per cent, would you like it? Is this wealth management, or just selling a product? Just selling a product. People often mix it up with something smaller. If somebody manages only the investments of a client, that is portfolio management. Wealth management is the whole house, and portfolio management is one room in it. And how much money does such a firm manage for all its clients together? That number is called assets under management, AUM. A retirement plan, tax advice, a trust, a will, and stock trading. Which one is not a service of wealth management? Stock trading. And what does such a firm offer? Mutual funds, portfolio management, alternative assets like gold or real estate, and insurance. In one past exam question, EPS was placed as a wrong option. That is only a ratio, earnings per share, and not a product. Ordinary banking at the counter for everybody is not wealth management either. That is retail banking. How does it work in practice? Poornima takes a sheet of paper and writes down six steps, always in the same order. The first step is to build a relationship. They get to know each other. The second is to collect data. What does she own, what does she owe, what does she earn? The third is to set the goals. The fourth is to make the plan. The fifth is to carry it out. And the sixth is to review it, again and again. Which step comes just before the plan? Setting the goals. Let us do the second step now, and collect the data. She has one crore and ten lakh in the bank draft, and a house worth sixty lakh. And she still owes twenty lakh for old machines. What she owns, minus what she owes, is her net worth. How much is her net worth? One crore and fifty lakh. Poornima also asks what is left over at the end of each month, and whether she has enough insurance. And one thing comes before any investment, an emergency fund. It holds the expenses of three to six months, and she must be able to take it out at once. She spends forty thousand rupees a month. How much should be in her emergency fund, at least and at most? At least one lakh twenty thousand, and at most two lakh forty thousand. Before the plan, Poornima must know one more thing. How much risk can Vanajakshi take? These are really two questions. First, if she loses a quarter of the money, can she still meet her living expenses? That is her risk capacity. You can calculate it. Second, if she loses a quarter, can she still sleep? That is her risk tolerance. It is a feeling. A good plan looks at both. A young engineer has no debts and a good salary, but he is terrified when a share falls. Which one is high, and which one is low: his risk capacity, and his risk tolerance? His risk capacity is high, and his risk tolerance is low. Now to the goals. The journey is next year. The well is in four years. And the money for old age must be there in ten. So the money does not go into one place. What she needs within three years goes into deposits and liquid funds, where it is safe. What she needs in three to five years goes into a mix of shares and bonds, a hybrid fund. And what has more than five years can go into shares, and grow. Because over ten years, a bad year in the market can recover. In one year, it cannot. A father needs money for his daughter's wedding in eighteen months. Should it be in shares, or in a deposit? In a deposit. And will the money be enough? Poornima calculates what the well will cost in four years, and how much money will be there by then. The difference is the gap. This is called gap analysis. She must also add inflation, because everything becomes more expensive. And every year they will sit down together again, because life changes. A grandchild, an illness, a new tax law. What does the client gain from all this? Discipline. Without a plan, people buy when everybody is buying, and sell when everybody is afraid. And a plan is more important today than before, because people live longer, and hospitals cost more. In four years the well will cost nine lakh. By then there will be seven lakh for it. How big is the gap? Two lakh. Now some practice. In Chodavaram, a dentist with forty-five lakh in savings sits in front of Manaswini of Sarada Commercial Bank. Mr Fonseca, the manager, says, offer him our new fund at once. What should she do first? Ask about his situation and his goals. Along with his forty-five lakh in savings, the dentist has a house worth seventy lakh, and a loan of twenty-five lakh. What is his net worth? Ninety lakh. All his money is locked up in long deposits and in the house. What is missing? An emergency fund. And he says, once the plan is ready, we never need to meet again. Is he right? No. The plan must be reviewed every year. Five questions from past papers now. One. What are the aims of wealth management? To create wealth, to protect it, to make it grow, and to transfer it. Two. What does AUM stand for? Assets under management. Three. Which one is wider, wealth management or portfolio management? Wealth management. Four. What is the last of the six steps? The review. Five. For how many months of expenses should the emergency fund last? For three to six months. Her hand has left the lid. Before we finish, let us check three things from memory. One. What are the four pillars? Create, protect, grow, transfer. Two. What is the difference between risk capacity and risk tolerance? Capacity is what she can afford to lose, tolerance is what she can bear to lose. And the last one. Where do you keep money that you need within a year? In a deposit or a liquid fund. At the end she has not bought anything yet. But she has a sheet of paper, and the Himalayas stand at the top of it. The bank draft is still in the tin. May the bank itself manage her shares and funds, or must somebody else do that? And now, says Vanajakshi, I would like a biscuit. There are none."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

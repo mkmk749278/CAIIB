@@ -1,0 +1,150 @@
+<title>D12 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D12 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/rbwm/D/D12/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + What is a mortgage? + Six kinds + The two that matter + Whose house? + Getting it back + Sabbavaram, Megadrigedda Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N079)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N079", "text": "The deeds of the flat are lying on the table of Bhadra Bank, held together by a red ribbon. Purushottam pushes them across to Rahmath, and then pulls them back a little. They smell of ink, he says. Do come and smell. He is right. What must he hand over, so that the house becomes the security for the loan? Our last class ended with this question. Not the keys, but the title deeds. He goes on living in the house, and the bank keeps the papers. We cannot put a house into a safe. So the owner gives the bank a right in it. The law calls it a transfer of an interest in specific immovable property, to secure a loan. That is a mortgage. You find it in section fifty-eight of the Transfer of Property Act of eighteen eighty-two. The borrower, who gives the mortgage, is the mortgagor. The bank, which gets it, is the mortgagee. Remember the three words. For gold it is a pledge, for a car it is hypothecation, and for land and houses it is a mortgage. A bank takes a warehouse building as security. What is this called: pledge, hypothecation, or mortgage? A mortgage. And who is the mortgagee here, Purushottam or the bank? The bank. Under the law, there are six kinds of mortgage. Let us look at the special feature of each one. The first is the simple mortgage. The borrower stays in the house, and he personally promises to pay. If he does not pay, the bank can have the house sold through the court. The second is the mortgage by conditional sale. The house is sold only on paper. If he does not pay, the sale becomes final. Here the lender cannot ask the court for a sale. He can only ask for foreclosure. That means, the borrower loses the house for ever. The third is the usufructuary mortgage. The lender takes the house, and keeps its rent or its harvest, until the debt is paid. The fourth is the English mortgage. The house is transferred fully to the lender, and the borrower personally promises to pay on a fixed date. If he pays, he gets it back. The fifth is the mortgage by deposit of title deeds, where the borrower only hands over the deeds. It is also called the equitable mortgage, and it is the one Purushottam is creating today. And the sixth is the anomalous mortgage, any mortgage that does not fit neatly into the other five. A lender takes the coconuts of a grove until the debt is paid. Which kind of mortgage is that? A usufructuary mortgage. In which kind can the lender ask only for foreclosure, and not for a sale? In the mortgage by conditional sale. In a bank you will see mostly two of them, the simple mortgage and the equitable mortgage. So let us compare these two. For a simple mortgage there must be a written deed. It is stamped, signed by witnesses, and registered. For an equitable mortgage no such deed is needed. The owner delivers his title deeds to the bank, with the intention to create a security. So three things must be present. A debt, the title deeds, and the intention. It does not need a registered mortgage deed, though some States require a simple notice of the deposit to be filed. But it is not possible everywhere. The deeds must be delivered in Kolkata, Chennai or Mumbai, or in a town that the State government has notified. The house itself can be in any other place. Only the place of delivery counts. The bank takes two letters for its file. Before the deposit, the letter of intent. And after it, the letter of confirmation. The paper says, an equitable mortgage can be created in any village of India. Is this true? No. Only in the three cities and in notified towns. What if the original deed is lost? An equitable mortgage is still possible, if the owner brings four things: a certified copy from the registration office, a police report, a notice in two newspapers, and an affidavit. Which three things must be present for an equitable mortgage? A debt, the title deeds, and the intention. Now let us look at a few tricky situations that come up with mortgages. First, must the house belong to the borrower? No, a mother can take a loan on her son's house, if the son himself creates the mortgage. And if the owner secretly sells the house later? The mortgage stays on it, and the bank can still act against it. And if he mortgages the same house to three banks? The first one in time has the first right. Sometimes several banks lend together, and they agree on equal rights. This is called pari passu, on an equal footing. Then they share the money in proportion to their loans. Two banks have a pari passu charge. One has lent sixty lakh, the other forty lakh. The house is sold for fifty lakh. How much does each bank get? The first gets thirty lakh, the second gets twenty. Now suppose there is no such agreement, and the bank with sixty lakh was first in time. How much of the fifty lakh does it get? All fifty lakh. Every mortgage has an end. If Purushottam pays everything back, he has the right to get his deeds back. This is the right of redemption. The opposite is foreclosure. The court ends his right, and he can never get the house back. And how long can the bank wait before going to court? To claim the money or ask for a sale of the house, the limit is twelve years. For foreclosure, thirty years. The time starts on the day on which the money was due. So remember, twelve years for a sale, and thirty for foreclosure. A bank wants to have a house sold through the court. The money was due thirteen years ago. Is it too late? Yes. The limit was twelve years. Now some practice. In Sabbavaram, four people bring title deeds to Poojitha of Megadrigedda Commercial Bank. A widow leaves her deeds at the bank only for safe keeping. Is this a mortgage? No. The intention to create a security is missing. A miller stays in his mill. He signs a mortgage deed, and it is registered. Which kind of mortgage is this? A simple mortgage. Two banks have a mortgage on the same house, one since March, the other since July. Which one has the first right? The one since March. And Mr Furtado, the manager, says, for an equitable mortgage the owner must move out of the house. Is that right? No. He stays in his house. The bank only keeps the deeds. Now let us try five exam-style questions. One. Which Act defines a mortgage, and in which section? The Transfer of Property Act, section fifty-eight. Two. What is the other name for a mortgage by deposit of title deeds? Equitable mortgage. Three. Several banks have a pari passu charge. What does pari passu mean? On an equal footing. Four. Within how many years must a suit for foreclosure be filed? Within thirty years. Five. Which mortgage must be registered, the simple one or the equitable one? The simple one. The ribbon has been tied again. Before we finish, let us check three things from memory. One. What are the six kinds of mortgage? Simple, conditional sale, usufructuary, English, deposit of title deeds, anomalous. Two. Which two letters does the bank take for an equitable mortgage? The letter of intent, and the letter of confirmation. And the last one. Once the borrower repays everything, he can get his house back. What is this right called? The right of redemption. Purushottam lets go of the ribbon. Now you have my balcony, he says. Only the paper of it, says Rahmath. But how can another bank find out that this house is already mortgaged to us? In the safe it smells of ink now."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

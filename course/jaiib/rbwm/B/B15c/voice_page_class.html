@@ -1,0 +1,150 @@
+<title>B15c Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B15c voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/rbwm/B/B15c/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Before you buy + The price and the true price + Someone else's hands + Shelves + What do we know about Girija? + The good customer + Black bars and chains + Koilkuntla, Kundu Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N088)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N088", "text": "The catalogue is as thick as a brick, and it lies open at page two hundred on the desk of Poornima, the manager of Bhadra Bank. Mr Kiran, a salesman in a white shirt, has already poured himself some tea. There is a cup for you too, and a chair next to Chethan. This system does everything, says Mr Kiran. You could sign today. Last time we left this question open. A bank buys technology. What is the first step? It is not the signature, and not the installation. The first step is to ask whether the bank should buy it at all. Poornima takes a sheet of paper. She writes down what the bank needs it for, whether it can be done, what it costs, and what the bank gains. This is the feasibility study. It comes first. Second, she asks the people who will work with it what the system must be able to do. This is called gathering the requirements. Third, the system is designed and built. And before it goes to customers, the bank staff who will actually use it test it, like Rahmath on an ordinary Tuesday. This is called user acceptance testing. Only then is it installed for all. The paper once said, installation is the first stage of evaluating new technology. Is that right? No. The first stage is the feasibility study. And if the feasibility study is not among the options, choose the next step, gathering the requirements. Now to the money. How much is it, asks Rahmath. Eight lakh, says Mr Kiran. And what costs come after that, asks Rahmath, while Mr Kiran takes a sip of tea. There is annual maintenance of one lakh, plus staff training, upgrades to the next version, and disposal after seven years. All these costs together, over the whole life of the system, are called the total cost of ownership. Let us calculate. The first system costs eight lakh, and then one lakh every year. The second costs eleven lakh, and then thirty thousand a year. Both run for seven years. Which one is cheaper over the seven years? The first comes to fifteen lakh, the second to thirteen lakh ten thousand. So the second is cheaper overall, although its upfront price is higher. For a whole bank, the high cost of machines, data centres, security and trained people is the biggest hurdle. But once the system is up and running, each extra transaction costs almost nothing. Mr Kiran has another offer. We can run the whole system for you, he says. That is outsourcing. It sounds good, until his company has a fire. Then our app stops as well. Or somebody steals our customers' data from his company. Or he raises the price, and we cannot easily leave. And if half the banks in the country use the same company, one failure hits all of them. This is concentration risk. A bank can outsource the work, but not the responsibility. To RBI, the bank answers for everything. So the bank must check the company before it signs, write down what the company must deliver, inspect it regularly, and have a plan to leave. By a mistake of the software company, customers' data is leaked. Whom does RBI hold responsible, the company or the bank? The bank. Before Poornima decides, she wants to know how the new system stores our data. You remember the two models from the beginning of our course. In a horizontal organisation, each product has its own system, with its own customer data. The deposit system knows nothing about the loans. In a vertical organisation, all products share one system, and there is one record for each customer. And between them there are two mixtures. Mostly separate systems with some common data is called predominantly horizontal. Mostly common data with some separate systems is called predominantly vertical. A bank has separate product systems, but it shares a few parts and some customer data. Which of the four models is it? Predominantly horizontal. And what can a bank do with such data? Girija comes in for change. She has a sweet shop. While Lokesh counts the coins, Poornima wonders what we really know about her. We know a lot, but it lies in nine different systems. So the bank brings it together in one large store, the data warehouse. Customer analytics then studies who she is, what she pays, and how she behaves. It also uses what she tells us herself. Her feedback makes the picture much clearer. Analytics has four levels, and each one answers a question. What has happened? Her deposits have fallen. That is descriptive analytics. Why did it happen? The rent of her shop has gone up. That is diagnostic analytics. What will happen? In May she will be short of money. That is predictive analytics. And what should we do? Offer her a small loan limit in April. That is prescriptive analytics. A programme says, this customer will probably leave us within three months. Which of the four levels is that? Predictive. Analytics can also find the best customers among one lakh accounts. It uses three letters, R, F and M. R is recency, when she was here last. F is frequency, how often she comes. And M is monetary value, how much money she brings. These letters show where a customer stands today. But she also moves on with us over the years, through a life cycle. We acquire her, she grows, and we retain her. An old exam question put a fourth word beside them, termination, and that one is not a stage of the customer life cycle. Girija is in the second stage, she grows with us. She has a savings account, and now the bank offers her insurance for her shop. You remember what that is called, cross-selling. With very large amounts of data, all this works even better. Banks can spot trends, notice early who might leave, and catch fraudulent payments. One customer paid eleven times yesterday, two lakh in all. Another one was last here in March. Which of the three letters shows first that the second customer is slipping away? R, for recency. But customer data must also be protected. Mr Kiran's company wants to test the new system with real customers. With their real names, says Rahmath, shocked. No. The names and numbers are changed so they look like real customer records, though no real person is behind them. This is called data masking. So masking keeps data secret. But sometimes the problem is the other way round. Several banks want to share one record, and none of them trusts the other to keep it. For that Mr Kiran shows us blockchain, a digital record book that no single bank controls. Every entry is linked to the one before it, like a chain, and many computers keep the same copy. If somebody wants to change one entry, he must change all the later ones too, in every copy. So nobody can secretly change it, and everybody can see it. We say, it is immutable and transparent. Banks try it for trade documents like letters of credit, for payments to other countries, and for sharing KYC data. But it is slow when there are many payments, and it needs a lot of electricity. Two banks want a common record of trade documents that neither of them can secretly change. Do they need data masking, or blockchain? Blockchain. So far the technology worked for the bank. The last page of the catalogue is for customers with savings. There are robo-advisors, programs that ask a few questions and invest the money automatically. They are cheap and work round the clock, though for a complicated inheritance, you still need a human advisor. Now some practice. In Koilkuntla, Vamsi of Kundu Commercial Bank has got the task of finding a new loan program. Mrs Pinto, the manager, says, install it in one branch first, then we will see whether we need it. What should come first? The feasibility study. The system costs six lakh, and the annual maintenance is fifty thousand, for five years. What is the total cost of ownership? Eight and a half lakh. The supplier wants a list of real customers for a test. What kind of data should Vamsi give him? Masked data. The system tells him not only who may stop paying, but also whom he should call on Monday, and with what offer. Which level of analytics is that? Prescriptive. Let us take five questions of the kind that comes in the paper. One. What does RFM stand for? Recency, frequency, monetary value. Two. Which technology makes records immutable and transparent? Blockchain. Three. Where does a bank bring all its customer data together? In a data warehouse. Four. A customer with a savings account is offered a credit card. What is this called? Cross-selling. Five. In user acceptance testing, who tests the system? The people who will use it. The tea is cold. Before we finish, let us check three things from memory. One. Besides the price, what else belongs to the total cost of ownership? Annual maintenance, training, upgrades, and disposal at the end. Two. The four levels of analytics, in order? Descriptive, diagnostic, predictive, prescriptive. And the last one. If a supplier makes a mistake, who answers to RBI? The bank. Poornima closes the catalogue. She will not sign today. Mr Kiran finishes his tea, and asks for the recipe. Meanwhile Girija has got a message. A loan in five minutes, from an app that nobody knows. Who is really behind such an app? She has read it out aloud, and the whole queue has turned round."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

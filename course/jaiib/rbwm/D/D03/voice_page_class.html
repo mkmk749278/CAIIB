@@ -1,0 +1,150 @@
+<title>D03 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D03 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/rbwm/D/D03/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + What is it for? + Four kinds for life + One policy for many + When something happens + New rules + Seethampeta, Sileru Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N068)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N068", "text": "Vanajakshi has not come alone today. Her daughter Shalini sits beside her in Bhadra Bank, and has a boy on her lap, who is trying to eat the pen. On the page with the line there is now a third column, and it is empty. Good morning, just push the toys aside. You went home from our last class with a question, what is still missing on her page, if somebody falls ill or dies tomorrow? Insurance. But who needs it more, the mother with the money, or the daughter with the children? The daughter, Shalini. Three people live on her income. If it stops, they have nothing. Many people buy insurance to save money. That is the wrong reason. You buy insurance because you do not know what will happen. You transfer a risk to a company that carries it for many people. So the reasons for insurance are probability, uncertainty and risk. Saving is not one of them. And no single policy covers every risk. Shalini pays the premium for ten years, and nothing happens. Has she lost her money? No. For ten years she had protection, and that is what she paid for. For a family there is life insurance. It comes in four kinds, and at least one of them is in every paper. The first is term insurance. If she dies within the term, the family gets the full amount. If she lives, she gets nothing back. So it has the lowest premium. The second is endowment. It pays the full amount at the end of the term, or earlier if she dies. That costs much more. The third is money back. It pays back a part every few years. And if she dies, the family still gets the full amount. And the fourth is the unit-linked insurance plan, ULIP. One part of the premium pays for life cover, and another part goes into a market fund, so it can rise and fall. The money is locked for five years. So term pays only on death. Endowment pays at the end. Money back pays on the way. And unit-linked moves with the market. A policy pays twenty thousand rupees every five years, and on death the family gets the full two lakh. Which kind is it? Money back. Which kind has the lowest premium for the largest cover? Term insurance. So what suits Shalini? She is thirty-four, she has two children and a small budget. She needs a large cover at a low price. Term insurance, says Mr Hegde. And she can put her savings somewhere else. Her company also does something for her. It has one single policy for all its four hundred employees. This is group insurance. It is cheap, because the risk is spread over many people. The company holds the policy, which is called the master policy. Shalini gets only a certificate. But when she leaves the company, the cover usually ends. A bank covers all its home loan customers with one single policy. What kind of insurance is that? Group insurance. So much for life. For things, and for hospital bills, there is general insurance. Fire, motor, health, marine, theft. It pays only if the event happens. So the textbook calls it event-based. And for a loss of property it pays only the actual loss, never more. This principle is called indemnity. Nobody should become rich by a fire. A shop worth three lakh is insured for five lakh, and it burns down completely. How much does the insurer pay? Three lakh. An old exam question listed four risks for a house: fire, flood, earthquake, and riots. It asked which one an ordinary home policy does not cover automatically. The answer there was riots. But for your own house, please read the policy, because many cover them today. Some insurance rules have changed recently, and old books are wrong here. If you buy a policy and regret it, you have thirty days to give it back. This is the free look period. Earlier it was fifteen days. In health insurance, once a policy has run for five years, the company can refuse a claim only for fraud, whereas earlier that period was eight years. On individual life and health premiums there is no GST any more, since September twenty twenty-five. And one more recent rule change for the exam: foreign investors may now own up to a hundred per cent of an insurance company. A man received his policy on the first of May. On the twentieth he regrets it. Can he still give it back? Yes. He has thirty days. Now some practice. In Seethampeta, four people with four worries come to Pranathi of Sileru Commercial Bank. A young father wants the largest cover that he can get for three hundred rupees a month. Which policy suits him? Term insurance. A farmer wants life cover, and also some money every five years, to buy seed. Which policy suits him? A money back policy. An old man has savings of forty lakh, and nobody depends on his income. Does he need life insurance? No. Life insurance is meant to protect people who depend on your income. And Mr Dantas, the manager, says, sell them unit-linked plans, they can take the money out after a year. Is that right? No. The money is locked for five years. Let us take five questions of the kind that comes in the paper. One. Which life policy pays nothing if you live to the end of the term? Term insurance. Two. Risk, uncertainty, saving. Which one is not a reason for insurance? Saving. Three. How many days is the free look period? Thirty days. Four. Nobody may make a profit from a loss. What is this principle called? Indemnity. Five. For how many years is a unit-linked plan locked? Five years. The boy has got the pen. Before we finish, let us check three things from memory. One. What are the four kinds of life insurance? Term, endowment, money back, unit-linked. Two. After how many years can a health insurer refuse a claim only for fraud? After five years. And the last one. In group insurance, who holds the master policy? The employer, or the bank. In the third column there is now one word, insurance, and beside it Shalini's name. Vanajakshi breathes out. And save somewhere else, Mr Hegde had said. Shalini has two thousand rupees a month for that. Is it enough to invest? The pen has a tooth mark now. Only one, because he has only one tooth."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

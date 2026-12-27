@@ -1,0 +1,150 @@
+<title>B18c Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B18c voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/rbwm/B/B18c/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + What is a provision? + A little for the healthy + The first room + The second room + Now a full sum + In the balance sheet + Madhugiri, Jayamangali Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N075)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N075", "text": "Under Poornima's desk at Bhadra Bank stands an umbrella, though it has not rained in Davanagere for four months. The auditor Savitha pulls it out and says, that is my whole profession. Welcome, and take the dry chair. In our last class I asked you at the end how much a bank must put aside for a bad loan. It depends on two things. In which room does it lie, and is there a security? First, what is it? The bank takes a part of its profit and says, this I shall not touch. It is for loans that may not come back. It has nothing to do with the income tax. For that there is a provision too, but it is another one. And it is made even for healthy loans. Because one never knows. Today's rates hold until the end of March twenty twenty-seven. From April onwards, banks will calculate provisions in a new way, based on expected loss. For your exam, learn these rates. For healthy loans it is a small slice of the whole amount. For farmers, for micro and small firms, and for a person's own house, a quarter per cent. The smallest. For most other healthy loans, cars, personal loans, and medium firms, it is zero point four per cent. For builders who build homes to sell them, zero point seven five per cent. And for shops and offices, commercial real estate, it is one per cent. The more it hangs on the property market, the more. And there is a two per cent rate for teaser home loans, which tempt you with a very low interest rate at the start. Rahmath has a healthy personal loan of five lakh, and a healthy house loan of twenty lakh. What does the bank put aside for each? Two thousand for the personal loan, and five thousand for the house. Now to the sick ones. In the first room, substandard, fifteen per cent of everything he owes. And don't subtract the bus first. The rate is on the whole. And if there is no security at all? Then ten more. Twenty-five. What counts as without security? If from the first day it was worth no more than a tenth of the loan. Mahantesh owes six lakh for the bus. It is substandard, and the bus is there. How much? Ninety thousand. And a personal loan of two lakh, a hundred and twenty days late? Fifty thousand. NPA, substandard, without security. In the doubtful room you must first cut the debt in two. One piece is covered by the security. The other one hangs in the air. For the part that hangs in the air, the unsecured part, the bank puts aside all of it. A hundred per cent, in every stage. What is covered goes up step by step. In the first year, twenty-five per cent. In the second and third year, forty per cent. After that, a hundred per cent. Twenty-five, forty, a hundred. And the last room, loss? Everything. How much for the covered part of a loan that has been doubtful for two years? Forty per cent. Now all together. The bus loan has become doubtful, in the first year. Six lakh are owed, and the bus now brings only four. First, cut it. Four are covered, two hang in the air. Of the four, a quarter. One lakh. Of the two, all. Two lakh. Together three lakh. So half of the whole debt. Now you. The same loan a year later, in stage D-two. The bus is worth three lakh by now. How much? Forty per cent of three, one lakh twenty thousand. And the other three wholly. Together four lakh twenty thousand. A question from the paper has a house. Ten lakh are owed, and the house is worth fourteen. So all of it is covered. Healthy, substandard, then doubtful in D-one, D-two and D-three. How much each time? Two thousand five hundred. One lakh fifty thousand. Two lakh fifty thousand. Four lakh. And ten lakh. Where do you find this umbrella in the books? For the healthy loans, not beside the loans, but on the other side. Among the other liabilities. Schedule five, on a line of its own. Does one subtract it from the healthy loans? No. A colleague looks for the provision for healthy loans in schedule nine, with the advances. Where should he look? In schedule five. Now some practice. In Madhugiri, Namratha of Jayamangali Commercial Bank is doing the last pages before the year closes. A house loan of thirty lakh has been late since November. It is the end of March, and the house is worth more. How much does she put aside? It is substandard. Four lakh fifty thousand. A healthy loan for a shopping centre, two crore. What does she put aside here? One per cent. Two lakh. Mr Rozario, the manager, puts a medium firm among those with a quarter per cent. Is that right? No. Zero point four per cent. And an old loan, doubtful for four years, with a field shed worth a lakh as security. Five lakh are owed. How much? All five. Five from the paper. One. Which rate for commercial real estate, if it is healthy? One per cent. Two. How much more for an unsecured substandard loan? Ten per cent more, twenty-five in all. Three. The secured part of a doubtful loan, in stage D-two? Forty per cent. Four. Which healthy loans have the lowest rate? Farm loans, micro and small firms, and a person's own house. Five. In which schedule is the provision for healthy loans? Five. Savitha closes the umbrella, so let us check three things from memory. One. What is done first with a doubtful loan? You split it into the secured part and the unsecured part. Two. The three rates for the covered part? Twenty-five, forty, a hundred. And the last one. When is a loan called unsecured? If the security was worth a tenth or less, from the start. So you hope that it will not rain, says Rahmath. No, says Savitha. I hope that it rains on someone with an umbrella. Now the money is put aside, but we would rather have the real one back. May we send someone to Mahantesh in the evening? It begins to drip outside. Nobody believes it, until Chethan holds out his hand."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

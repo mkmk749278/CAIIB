@@ -12,8 +12,8 @@ Zubeda needs cash for ten days, until her husband's lorry money comes. She will 
 When we parted last time, you were asked, how much of their value may we lend her, and is it the same for a little gold and for a lot? || Homework: how much of the value?
 For a smaller gold loan, we lend a higher share of the value; for a larger loan, a smaller share. Let us weigh the bangles. || Little gold: more · much gold: less
 ## On the scale
-A small man with a magnifying glass comes, the gold valuer. Then the bangles lie in our safe, until she has paid. So it is a pledge. || GOLD LOAN: security = PLEDGE of gold or silver ORNAMENTS
-How much we lend depends on the size of the loan. For needs of the household there are three steps. || LOAN TO VALUE in THREE steps (consumption loans)
+A small man with a magnifying glass comes, the gold valuer. Then the bangles lie in our safe until she has paid. We hold the gold ourselves, so it is a pledge. || GOLD LOAN: security = PLEDGE of gold or silver ORNAMENTS
+How much we lend depends on the size of the loan. For household needs, there are three steps. || LOAN TO VALUE in THREE steps (consumption loans)
 Up to two and a half lakh, eighty-five per cent of the value. || Loan up to Rs 2.5 LAKH: 85 %
 Above that, up to five lakh, eighty per cent. || Above Rs 2.5 up to 5 LAKH: 80 %
 And above five lakh, seventy-five per cent. || Above Rs 5 LAKH: 75 %
@@ -51,17 +51,17 @@ At twelve a shopkeeper comes. I do not want a loan, he says. I want money that c
 For him there are two closely related options. The overdraft, where he may draw more than he has in the current account, up to a limit. || OVERDRAFT (OD): draw below zero in a current account, up to a limit
 And the cash credit, usually against his goods. The more goods there are in the shop, the more he may draw. || CASH CREDIT (CC): limit against stock and money due from customers
 In both, he pays interest only on what he really uses, and only for those days. || INTEREST only on the amount USED, for the days used
-One question remains. If a customer already has big loans at other banks, may we still open an account for him? For a cash credit, yes, always. For a current account or an overdraft, look at the total of his loans at all banks. From ten crore upwards, only a bank with at least a tenth of that total may open one. This is the ten crore rule. || CC: no restriction · OD, current account: the Rs 10 crore rule
-And on a cash credit or overdraft loan account, he gets no debit card. || Debit card on CC or loan accounts ✗
-Except for the Jan Dhan account and the Kisan Credit Card for farmers. || Exceptions: PMJDY overdraft · KISAN CREDIT CARD
 His limit is three lakh. He uses one lakh for ten days, and then nothing. On how much does he pay interest? || Limit 3 lakh, uses 1 lakh for 10 days → interest on? || 7
 On one lakh, for ten days. || Rs 1 lakh, 10 days
+One question remains. If a customer already has big loans at other banks, may we still open an account for him? For a cash credit, yes, always. For a current account or an overdraft, look at the total of his loans at all banks. From ten crore upwards, only a bank that lends him at least a tenth of that total may open one. This is the ten crore rule. || CC: no restriction · OD, current account: the Rs 10 crore rule
+And on a cash credit or overdraft loan account, he gets no debit card. || Debit card on CC or loan accounts ✗
+The only exceptions are the Jan Dhan account with its overdraft, and the Kisan Credit Card for farmers. || Exceptions: PMJDY overdraft · KISAN CREDIT CARD
 ## The small shelf
 The shopkeeper leaves, and three smaller loans are left that the exam also likes to name. The first is for things like a fridge, the consumer durable loan. || CONSUMER DURABLE loan
 The second is a loan on a life insurance policy, as long as it has built up a surrender value, the cash value you get if you close it early. || Loan against a LIFE INSURANCE policy
 And the third is for old people who have a house, but no money. The bank pays them each month, and one day the house pays it back. The reverse mortgage. We have a class of its own for it. || REVERSE MORTGAGE for senior citizens (own class later)
 So which loan should Chethan, our sales officer, offer to each customer? He asks two simple questions: is there any security behind it, and for how long is the money needed? || Which loan? 1. Is there a SECURITY? 2. For HOW LONG?
-Long, with a house, home loan. Some years, with a car, car loan. Short, with gold, gold loan. || House: long · car: some years · gold: short
+For a long time and with a house, it is a home loan. For a few years and with a car, a car loan. For a short time and with gold, a gold loan. || House: long · car: some years · gold: short
 Short and with nothing in the hand, then a personal loan. It costs the most, so it comes last. || Nothing behind it → PERSONAL loan, last choice, highest rate
 A farmer has gold for a lakh, and needs fifty thousand for two months. Personal loan, or gold loan? || Gold in the house, Rs 50,000 for two months → which loan? || 6
 The gold loan. It is cheaper. || Gold loan

@@ -1,6 +1,6 @@
 # B09c · "Four bangles" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Gold loans in three steps with sums, gold bonds, loans against shares and for new shares, overdraft and cash credit, other small loans, the choice of the right loan; part of the plan of B09
+- Status: **c1.2 LOCKED (27 Dec 2026)** · 6 of 6 past questions · last two fresh listeners 9 / 8 / 9 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B5.8 (other retail loans).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027". Loans against securities: RBI rules in force since 1 July 2026.
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Zubeda (four bangles), Mr Kulkarni (retired, owns shares). Case: Karumeni Commercial Bank, Sathankulam: Peter, Mrs Fathima.
@@ -28,11 +28,11 @@ N004 · For a smaller gold loan, we lend a higher share of the value; for a larg
 
 ## On the scale
 
-N005 · A small man with a magnifying glass comes, the gold valuer. Then the bangles lie in our safe, until she has paid. So it is a pledge.
+N005 · A small man with a magnifying glass comes, the gold valuer. Then the bangles lie in our safe until she has paid. We hold the gold ourselves, so it is a pledge.
 
 > 1 C: "GOLD LOAN: security = PLEDGE of gold or silver ORNAMENTS"
 
-N006 · How much we lend depends on the size of the loan. For needs of the household there are three steps.
+N006 · How much we lend depends on the size of the loan. For household needs, there are three steps.
 
 > 1 C: "LOAN TO VALUE in THREE steps (consumption loans)"
 
@@ -178,25 +178,25 @@ N040 · In both, he pays interest only on what he really uses, and only for thos
 
 > 1 C: "INTEREST only on the amount USED, for the days used"
 
-N041 · One question remains. If a customer already has big loans at other banks, may we still open an account for him? For a cash credit, yes, always. For a current account or an overdraft, look at the total of his loans at all banks. From ten crore upwards, only a bank with at least a tenth of that total may open one. This is the ten crore rule.
-
-> 1 C: "CC: no restriction · OD, current account: the Rs 10 crore rule"
-
-N042 · And on a cash credit or overdraft loan account, he gets no debit card.
-
-> 1 C: "Debit card on CC or loan accounts ✗"
-
-N043 · Except for the Jan Dhan account and the Kisan Credit Card for farmers.
-
-> 1 C: "Exceptions: PMJDY overdraft · KISAN CREDIT CARD"
-
-N044 · His limit is three lakh. He uses one lakh for ten days, and then nothing. On how much does he pay interest?
+N041 · His limit is three lakh. He uses one lakh for ten days, and then nothing. On how much does he pay interest?
 
 > 1 C: "Limit 3 lakh, uses 1 lakh for 10 days → interest on?" · H: 7 s
 
-N045 · On one lakh, for ten days.
+N042 · On one lakh, for ten days.
 
 > 1 C: "Rs 1 lakh, 10 days"
+
+N043 · One question remains. If a customer already has big loans at other banks, may we still open an account for him? For a cash credit, yes, always. For a current account or an overdraft, look at the total of his loans at all banks. From ten crore upwards, only a bank that lends him at least a tenth of that total may open one. This is the ten crore rule.
+
+> 1 C: "CC: no restriction · OD, current account: the Rs 10 crore rule"
+
+N044 · And on a cash credit or overdraft loan account, he gets no debit card.
+
+> 1 C: "Debit card on CC or loan accounts ✗"
+
+N045 · The only exceptions are the Jan Dhan account with its overdraft, and the Kisan Credit Card for farmers.
+
+> 1 C: "Exceptions: PMJDY overdraft · KISAN CREDIT CARD"
 
 ## The small shelf
 
@@ -216,7 +216,7 @@ N049 · So which loan should Chethan, our sales officer, offer to each customer?
 
 > 1 C: "Which loan? 1. Is there a SECURITY? 2. For HOW LONG?"
 
-N050 · Long, with a house, home loan. Some years, with a car, car loan. Short, with gold, gold loan.
+N050 · For a long time and with a house, it is a home loan. For a few years and with a car, a car loan. For a short time and with gold, a gold loan.
 
 > 1 C: "House: long · car: some years · gold: short"
 

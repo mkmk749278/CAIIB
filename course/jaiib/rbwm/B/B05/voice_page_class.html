@@ -1,0 +1,150 @@
+<title>B05 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B05 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/rbwm/B/B05/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Money that you may take back at any minute + Who owes whom? + His account and her account + No interest, with one exception + And if the bank dies? + Thodupuzha, Cheruthoni Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N075)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N075", "text": "At six in the morning Ismail has already sold four tonnes of onions. At ten he comes to Bhadra Bank for the first time, and by five he will have been here nine times. Stand aside a little, he has a sack with him. In the sack is money. And he gets no interest for it, not one rupee, and still he wants no other account. Last time we left this question open. Why? Ask him yourself, and he says, because nobody here counts how often I come. We begin with the family to which his account belongs. The demand deposits. On demand means, I ask, and I get it. I need not announce it, and I need not wait for a date. There are two kinds. The current account and the savings account. Together, CASA. Fixed and recurring deposits do not belong here. They have a date. They are term deposits. Two of these are not demand deposits: savings, recurring, current, fixed. Which two? Recurring and fixed. And why does each bank run after CASA? Because it is the cheapest money there is. On current accounts we pay nothing, and on savings accounts very little. Ismail pours the notes onto the counter. Lokesh, our cashier, counts them. At this moment something turns around. A minute ago it was his money. Now it is ours, and we owe it to him. The one who owes is the debtor. The one to whom it is owed is the creditor. So the bank is the debtor, and Ismail is the creditor. This was asked seven times. If he takes a loan, everything turns around again. A widow has two lakh in savings with us, and a gold loan of fifty thousand. In which of the two is she the debtor? In the gold loan. At eleven his wife Shabnam comes. She has a savings account. They stand side by side, and so we can compare. His is for business, hers is for saving. He may put in and take out as often as he likes. With her, the bank may set a limit. He gets no interest. She gets some. He must keep a larger minimum balance. And there is one thing that she usually does not have. If his money is not enough on some day, he may go a little below zero, up to an agreed limit. That is an overdraft. So it bridges a few days, until the hotels have paid him. This daily money that a business needs to keep running is called working capital. Then there are services for busy businesses. We collect his cheques in other towns, and pay two hundred suppliers in one go. That is cash management. Suppose an exam statement says a current account brings interest, limits withdrawals, and teaches people to save. How much of it is true? Nothing. All three belong to a savings account. Shabnam asks something that nobody likes to ask. If something happens to him, will the money simply lie there? No. When the owner of such an account dies, the balance begins to earn. The rate is that of a savings account. From the day of his death, until the day on which we pay the family. A sole proprietor, by the way, is somebody who owns his business all by himself, like Ismail. Why this exception? The family can do nothing with the money during these weeks. It would be unfair if only the bank had a profit. Now we calculate. A trader has died and left five lakh in his current account. The savings rate is three per cent. How much is that for a whole year? Fifteen thousand. But the family got the money after seventy-three days. So we take seventy-three out of three hundred and sixty-five. Fifteen thousand, times seventy-three, divided by three hundred and sixty-five, and remember, seventy-three is exactly one-fifth of three hundred and sixty-five. How much is it? Three thousand rupees. Now without me. Two lakh, three per cent, a hundred and forty-six days. First one year, then the days. How much interest is it? Two thousand four hundred. The whole year would be six thousand. A company has a current account. One of its directors dies. Does the balance earn interest from that day? No. The company is still alive. The exception is for a person, and for a business with a single owner. Ismail laughs. And if you die? If the bank breaks down? Then somebody else pays. The Deposit Insurance and Credit Guarantee Corporation, DICGC, belongs to RBI. It pays each depositor up to five lakh rupees, principal and interest together. Per depositor and per bank. If he has three accounts in his own name with us, they are added up. But an account in his own name, and one that he runs as the guardian of his son, are two different capacities. Each one is insured separately. And he does not even have to wait until the bank is finally closed down. If RBI stops all its business, the insurance must pay within ninety days. In one bank, Shabnam has four lakh in savings, and a fixed deposit of three lakh, both in her own name. The bank fails. How much does she get from the insurance? Five lakh. Both are added up, and five is the limit. Now some practice. Other vegetables, another counter. In Thodupuzha, Anila opens accounts for Cheruthoni Commercial Bank. A pepper dealer needs sixty payments a day, and sometimes a little more than he has. Which account do you give him? A current account with an overdraft. He asks for four per cent interest on it, because he always leaves so much there. What does Anila say? That is not possible. No interest on a current account. Another dealer has died. His balance was one lakh, the savings rate is three per cent, and his son is paid after seventy-three days. How much interest does the son get? Six hundred rupees. Mr Paulose, the manager, has six lakh in one deposit in his own bank. If it fails, he says, I get everything back. Is he right? No. The insurance pays five lakh at the most. Let us take five questions of the kind that comes in the paper. One. Savings bank deposit. Who is the debtor? The bank. Two. Which deposits have the lowest cost for a bank? Current and savings, CASA. Three. In which account may you withdraw money without any limit on the number of withdrawals? In the current account. Four. At which rate does the current account of a deceased trader earn interest? At the savings rate. Five. Up to how much is a deposit insured? Five lakh. The sack is empty, so let us check three things from memory. One. What does on demand mean? At any time, without notice. Two. Within how many days must the insurance pay, if RBI has stopped a bank? Ninety. And the last one. Which two things does a current account offer, but a savings account usually does not have? No limit on withdrawals, and an overdraft. At five in the evening Ismail comes for the ninth time. This time he has no money with him, only a bag of onions for Lokesh. For counting, he says. For next time, look into your own purse. Which papers in there prove who you are, and where you live? And which one does everybody believe is a proof, although it is not? Lokesh counts the onions too. Eleven, he says. He has a habit."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>
