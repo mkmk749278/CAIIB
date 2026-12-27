@@ -62,9 +62,11 @@ Once in twelve months. || 12 MONTHS
 ## The digital doors
 At last the customer. She comes through five doors now, branch, cash machine, computer, telephone, app. If each door knows nothing of the other, that is multi-channel. || MULTI-CHANNEL: many doors, each for itself
 Muthammal starts a loan form on her nephew's phone, and finishes it here at the counter, and we see everything. That is omni-channel. || OMNI-CHANNEL: all channels JOINED, one view of the customer
+It works because all these channels read from the same central computer. || all channels ↔ one CORE BANKING SYSTEM
 And what do we call a bank with no branch door at all, only an app? Take a guess. || only an APP, no branch: called? || 6
 A neo bank. || NEO BANK
 In India it cannot have a licence of its own. So behind every neo bank stands a real bank with a licence. || no separate digital-only LICENCE in India → works with a LICENSED bank
+What it is good at is speed. You open the account in minutes, without a branch, and every payment is on your screen at once. || fast ONBOARDING · no BRANCHES, low cost · REAL-TIME view
 And how does money travel electronically? You need three names. NEFT settles in half-hourly batches, like trains running day and night, forty-eight batches a day. || NEFT: 24 × 7, 48 half-hourly BATCHES, net settlement
 RTGS goes at once, one by one, for large sums from two lakh. Day and night since December twenty twenty. || RTGS: REAL TIME, gross, from Rs 2 LAKH, 24 × 7 since 14 Dec 2020
 And IMPS, at once too, for up to five lakh. || IMPS: at once, up to Rs 5 LAKH

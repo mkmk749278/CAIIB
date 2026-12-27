@@ -27,7 +27,7 @@ You cannot trust blindly, and control is not free either. So there are agency co
 The owners watch. They pay an auditor and a board. These are the monitoring costs. || 1. MONITORING: AUDIT, BOARD
 The managers bind themselves. They give guarantees and sign promises. These are the bonding costs. || 2. BONDING: GUARANTEES
 And still something goes wrong here and there. This is the residual loss. || 3. RESIDUAL LOSS
-With no contract in the world do these costs become zero. || never ZERO
+No contract in the world can bring these costs down to zero. || never ZERO
 An audit is paid for by the owners. Which kind of agency cost is that? || AUDIT: which AGENCY COST? || 7
 Monitoring cost. || MONITORING COST
 ## How to pull them to one side
@@ -35,7 +35,7 @@ Now what would you do about the pool? There are several ways. || CURES
 Give the managers a share in the result, for example shares of the company after some years. Then they think like owners. || 1. PAY linked to PERFORMANCE, STOCK OPTIONS
 Put independent people on the board, and do not give one man all the power. || 2. INDEPENDENT BOARD, no unchecked POWER
 Show everything openly, and let an outsider check it. || 3. TRANSPARENCY, EXTERNAL AUDIT
-The bank writes conditions into the loan. And a badly led company may simply be bought by another one. That keeps managers awake. || 4. LOAN COVENANTS · 5. THREAT of a TAKEOVER
+The bank writes strict conditions, called loan covenants, into the loan agreement. And a badly run company may simply be bought by another firm, which keeps managers alert. || 4. LOAN COVENANTS · 5. THREAT of a TAKEOVER
 But be careful with the bonus. If it depends only on this year's profit, somebody will stop the research, and the profit is nice for one year. || BONUS on 1 YEAR's PROFIT → cuts RESEARCH
 Openness, less unchecked power, pay by the share price. Which of these helps against the agency problem? || TRANSPARENCY · LESS POWER · PAY by SHARE PRICE: which helps? || 9
 All of them. || ALL
@@ -46,7 +46,7 @@ So keep the two theories apart. The agency theory looks at owner and manager. Th
 Both have to do with conflicts of interest. That has been asked as well. || BOTH: CONFLICT OF INTEREST
 Now something finer. A thing can be allowed and still be wrong. The company may cancel all contracts with small dealers in the week before Diwali. It is legal. Is it decent? || LEGAL, but DECENT?
 This is where business ethics begins. Honesty, openness, fair dealing. It asks for more than the law. || BUSINESS ETHICS: HONEST · OPEN · FAIR, MORE than the LAW
-And it forbids things like beautified accounts, or trading in shares with inside knowledge. || NO: false ACCOUNTS, INSIDER TRADING
+And it forbids practices like dressing up accounts to look better than they are, or insider trading using secret company information. || NO: false ACCOUNTS, INSIDER TRADING
 Many firms write such rules down for their people. That is a code of conduct. || CODE OF CONDUCT: guides BEHAVIOUR
 Which theory stresses the duties towards customers, workers and the community? || DUTIES to CUSTOMERS, WORKERS, COMMUNITY: which THEORY? || 8
 The stakeholder theory. || STAKEHOLDER THEORY
@@ -64,7 +64,7 @@ Arul's company made ninety crore, one hundred crore, and one hundred and ten cro
 Two crore rupees. || AVERAGE 100 × 2% = Rs 2 CRORE
 The board forms a committee for it, of three or more directors, and at least one is independent. || CSR COMMITTEE: 3 or more DIRECTORS, at least 1 INDEPENDENT
 If the amount is fifty lakh or less, this committee is not needed, and the board does the work itself. || amount up to Rs 50 LAKH: no COMMITTEE needed
-And who sits on this committee must stand in the board's report. If the money was not spent, the reason must stand there too. || in the BOARD'S REPORT: MEMBERS, and the REASON if UNSPENT
+The names of the committee members must be disclosed in the board's report. If the money was not spent, the reason must be stated there too. || in the BOARD'S REPORT: MEMBERS, and the REASON if UNSPENT
 Now three statements. CSR is purely voluntary for a company of this size. It has nothing to do with its reputation. It helps the trust of the people. Which one is right? || 1. VOLUNTARY · 2. no link to REPUTATION · 3. builds TRUST: RIGHT? || 12
 Only the third. || ONLY 3
 How many per cent, and of how many years? || ? % of ? YEARS || 7
@@ -73,7 +73,7 @@ Net worth one hundred crore, sales three hundred crore, and a profit of seven cr
 Yes, because of the profit. One test is enough. || YES: PROFIT over Rs 5 CRORE
 ## Two keys in the finance department
 Now we go up to the seventh floor, to the chief financial officer. Below this chair there are two doors. || CHIEF FINANCIAL OFFICER, CFO → 2 DOORS
-Behind the first sits the treasurer. Everything that has to do with money and banks. Raising it, keeping it, paying it out, protecting it. || TREASURER: RAISE FUNDS · CASH · BANKS · CREDIT POLICY · DIVIDEND · HEDGING
+Behind the first sits the treasurer, who handles everything to do with money and banks, raising funds, keeping cash safe, paying it out, and protecting against currency or rate risks. || TREASURER: RAISE FUNDS · CASH · BANKS · CREDIT POLICY · DIVIDEND · HEDGING
 Behind the second sits the controller. Everything that has to do with numbers. The accounts, the budget, the costs, the tax. || CONTROLLER: ACCOUNTS · BUDGETS · COSTING · TAX · INTERNAL AUDIT
 Why two people? Because whoever pays out the money should not write it into the book himself. || who PAYS does not RECORD: INTERNAL CHECK
 In a small firm one person does both, and there the owner must look more closely. || SMALL FIRM: 1 PERSON for BOTH
@@ -84,9 +84,9 @@ The controller. || CONTROLLER
 ## The neighbours of finance
 Finance lives next door to two others. One is economics. || FINANCE and ECONOMICS
 From the large view it takes the weather. Interest rates, rising prices, growth, taxes. || MACROECONOMICS: INTEREST · INFLATION · GROWTH · POLICY
-From the small view it takes a way of thinking. Is one more worth what one more costs? || MICROECONOMICS: MARGINAL REVENUE ↔ MARGINAL COST
+From the small view of microeconomics, it takes a simple rule: check whether one extra unit brings in more benefit than it costs. || MICROECONOMICS: MARGINAL REVENUE ↔ MARGINAL COST
 The other neighbour is accounting. They are not the same, although many believe it. || FINANCE and ACCOUNTING
-Accounting looks back, and writes down what has happened, when it was earned. || ACCOUNTING: PAST · ACCRUAL BASIS · RECORDS
+Accounting looks back and records transactions on the accrual basis, meaning when income is earned or an expense is incurred, even before cash moves. || ACCOUNTING: PAST · ACCRUAL BASIS · RECORDS
 Finance looks forward, and asks when the money really comes, and what we should do with it. || FINANCE: FUTURE · CASH FLOW · DECISIONS
 So a firm can have a profit in its books, and still be unable to pay its loan. || PROFIT, but no CASH
 On which basis does accounting record, on cash or on accrual? || ACCOUNTING: CASH or ACCRUAL? || 6

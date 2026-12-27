@@ -105,7 +105,7 @@ The accounting policies. || ACCOUNTING POLICIES
 Push the folder aside and draw it from your head. || M: RATIO: 2 related figures: proportion, %, times → by PAPER: balance sheet · profit and loss · composite → by QUESTION: LIQUIDITY · SOLVENCY · ACTIVITY · PROFITABILITY · MARKET → uses: trend, compare, warn → lies: window dressing, old prices, other policies, no quality → supplier: liquidity · term lender: DSCR · investor: ROE, P/E
 Which five questions can a ratio answer? || the FIVE functional groups? || 13
 Liquidity, solvency, activity, profitability and market value. || LIQUIDITY · SOLVENCY · ACTIVITY · PROFITABILITY · MARKET
-And name any two limits that ratios have. || two LIMITS? || 9
+And can you name any two limits that ratios have? || two LIMITS? || 9
 Window dressing, and old prices. || WINDOW DRESSING · HISTORICAL COST
 Come in, Sankari. She puts the folder down, and her hands smell of mustard oil. || Sankari's folder
 Zakira opens it and asks the shortest question that a bank has. Can you pay on Monday? || next: LIQUIDITY: CURRENT and QUICK ratio

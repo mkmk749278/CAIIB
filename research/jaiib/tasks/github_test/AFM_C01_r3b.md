@@ -56,6 +56,8 @@ Next to it is the family's board. A Hindu undivided family can run a business to
 
 The oldest leads it, the karta. He answers with everything that he has. The others, the coparceners, only with their share in the family business.
 
+There is no contract behind it, only the family law of the Hindus, with its two schools, Mitakshara and Dayabhaga.
+
 In the family business, whose own house is in danger? (pause 6 seconds)
 
 The house of the karta.
@@ -73,6 +75,8 @@ So the bank can take the whole amount from one single partner. Marimuthu puts th
 At most fifty people may be partners. In the act you find one hundred, but the rule has fixed fifty.
 
 Who registers such a firm? Not a ministry in Delhi. The registrar of firms of the state.
+
+It is not a must. But a firm that is not registered can hardly sue its own customer in court.
 
 Can a bank take the whole debt of the firm from one partner? (pause 6 seconds)
 

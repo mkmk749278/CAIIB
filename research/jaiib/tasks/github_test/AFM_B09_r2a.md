@@ -94,6 +94,8 @@ You may. You do not have to. If the price is eighty, what do you do? (pause 7 se
 
 Nothing. It is a right, not a duty.
 
+For the company it is a kind of salary. So its value goes into the books as an employee cost, spread over the years of waiting.
+
 Shares for an invention, given today. Is that an option or sweat equity? (pause 7 seconds)
 
 Sweat equity.
@@ -103,6 +105,8 @@ Now the word that the exam loves, bonus shares. You hold two, you get one free o
 No. A chapati cut into three pieces is not more than one cut into two.
 
 In the books, reserves become capital. One goes down, the other goes up, and together they stay the same.
+
+The entry goes in two steps. Reserves, debit, bonus to shareholders, credit. Then bonus to shareholders, debit, share capital, credit.
 
 On Sankari's slate. One lakh shares of ten rupees, one new for every two old. How many new ones? (pause 9 seconds)
 
@@ -161,6 +165,10 @@ The shareholders, by special resolution.
 Now, coming back to dividend: if the securities premium cannot pay a dividend, what can? Profits, this year's or older ones, after deducting depreciation and old losses first.
 
 Older profits often lie in the general reserve. That is a free reserve.
+
+It can also pay for a buy-back or for bonus shares. Only one thing it cannot do, bring in money for new shares.
+
+And one more thing. A dividend that is only proposed after the year has ended is not yet a debt. It is told in the notes.
 
 Capital reserve, securities premium, revaluation reserve, general reserve. From which one can a dividend come? (pause 8 seconds)
 

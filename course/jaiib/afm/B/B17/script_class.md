@@ -220,164 +220,172 @@ N050 · Muthammal starts a loan form on her nephew's phone, and finishes it here
 
 > 1 C: "OMNI-CHANNEL: all channels JOINED, one view of the customer"
 
-N051 · And what do we call a bank with no branch door at all, only an app? Take a guess.
+N051 · It works because all these channels read from the same central computer.
+
+> 1 C: "all channels ↔ one CORE BANKING SYSTEM"
+
+N052 · And what do we call a bank with no branch door at all, only an app? Take a guess.
 
 > 1 C: "only an APP, no branch: called?" · H: 6 s
 
-N052 · A neo bank.
+N053 · A neo bank.
 
 > 1 C: "NEO BANK"
 
-N053 · In India it cannot have a licence of its own. So behind every neo bank stands a real bank with a licence.
+N054 · In India it cannot have a licence of its own. So behind every neo bank stands a real bank with a licence.
 
 > 1 C: "no separate digital-only LICENCE in India → works with a LICENSED bank"
 
-N054 · And how does money travel electronically? You need three names. NEFT settles in half-hourly batches, like trains running day and night, forty-eight batches a day.
+N055 · What it is good at is speed. You open the account in minutes, without a branch, and every payment is on your screen at once.
+
+> 1 C: "fast ONBOARDING · no BRANCHES, low cost · REAL-TIME view"
+
+N056 · And how does money travel electronically? You need three names. NEFT settles in half-hourly batches, like trains running day and night, forty-eight batches a day.
 
 > 1 C: "NEFT: 24 × 7, 48 half-hourly BATCHES, net settlement"
 
-N055 · RTGS goes at once, one by one, for large sums from two lakh. Day and night since December twenty twenty.
+N057 · RTGS goes at once, one by one, for large sums from two lakh. Day and night since December twenty twenty.
 
 > 1 C: "RTGS: REAL TIME, gross, from Rs 2 LAKH, 24 × 7 since 14 Dec 2020"
 
-N056 · And IMPS, at once too, for up to five lakh.
+N058 · And IMPS, at once too, for up to five lakh.
 
 > 1 C: "IMPS: at once, up to Rs 5 LAKH"
 
-N057 · A customer wants to send twelve lakh, and it must be there in a minute. Which one?
+N059 · A customer wants to send twelve lakh, and it must be there in a minute. Which one?
 
 > 1 C: "Rs 12 LAKH, at once: which?" · H: 7 s
 
-N058 · RTGS.
+N060 · RTGS.
 
 > 1 C: "RTGS"
 
-N059 · Beware of two thieves. One writes, with a false link, that is phishing. The other one calls, that is vishing.
+N061 · Beware of two thieves. One writes, with a false link, that is phishing. The other one calls, that is vishing.
 
 > 1 C: "PHISHING: false mail or link · VISHING: false phone CALL"
 
-N060 · And the little lock on a web page, HTTPS, only says that the line is encrypted. Does it prove that the page is honest?
+N062 · And the little lock on a web page, HTTPS, only says that the line is encrypted. Does it prove that the page is honest?
 
 > 1 C: "HTTPS: proves an honest page?" · H: 7 s
 
-N061 · No. A thief can buy a lock too.
+N063 · No. A thief can buy a lock too.
 
 > 1 C: "NO: only the LINE is encrypted"
 
 ## Mannargudi, Vennar Bank
 
-N062 · Now let us test you where the canals run full. At Vennar Bank in Mannargudi, Kalpana prepares the results, and Yasin looks after the computers.
+N064 · Now let us test you where the canals run full. At Vennar Bank in Mannargudi, Kalpana prepares the results, and Yasin looks after the computers.
 
 > 1 C: "Vennar Bank, Mannargudi"
 
-N063 · The bank is listed. The June quarter has ended. Kalpana wants to send the results on the twentieth of August.
+N065 · The bank is listed. The June quarter has ended. Kalpana wants to send the results on the twentieth of August.
 
 > 1 C: "quarter ends 30 June · results on 20 August: in time?"
 
-N064 · In time?
+N066 · In time?
 
 > 1 C: "In time?" · H: 8 s
 
-N065 · No. Forty-five days end on the fourteenth of August.
+N067 · No. Forty-five days end on the fourteenth of August.
 
 > 1 C: "NO: 14 AUGUST"
 
-N066 · Yasin tests the holes in the mobile app once a year. Enough?
+N068 · Yasin tests the holes in the mobile app once a year. Enough?
 
 > 1 C: "customer app, VULNERABILITY ASSESSMENT once a year: enough?" · H: 8 s
 
-N067 · No. Every six months.
+N069 · No. Every six months.
 
 > 1 C: "NO: every 6 MONTHS"
 
-N068 · A man telephones, he is from the head office, and wants the code from the customer's phone. What is this called?
+N070 · A man telephones, he is from the head office, and wants the code from the customer's phone. What is this called?
 
 > 1 C: "a false CALL asking for the code: called?" · H: 6 s
 
-N069 · Vishing.
+N071 · Vishing.
 
 > 1 C: "VISHING"
 
-N070 · Kalpana writes, we need not say anything about Ind A-S, for it is put off.
+N072 · Kalpana writes, we need not say anything about Ind A-S, for it is put off.
 
 > 1 C: ""Ind AS is deferred, so nothing to disclose": right?"
 
-N071 · Right or wrong?
+N073 · Right or wrong?
 
 > 1 C: "Right or wrong?" · H: 7 s
 
-N072 · Wrong. The bank must still disclose its strategy and progress.
+N074 · Wrong. The bank must still disclose its strategy and progress.
 
 > 1 C: "WRONG: strategy and progress"
 
 ## Five questions, the way the paper asks them
 
-N073 · The wind has died down, so you can hear every word. First. What is pillar three about?
+N075 · The wind has died down, so you can hear every word. First. What is pillar three about?
 
 > 1 C: "1. PILLAR 3 = ?" · H: 6 s
 
-N074 · Disclosure.
+N076 · Disclosure.
 
 > 1 C: "DISCLOSURE, market discipline"
 
-N075 · Second. Within how many days are quarterly results due?
+N077 · Second. Within how many days are quarterly results due?
 
 > 1 C: "2. QUARTERLY RESULTS of a listed bank: within?" · H: 6 s
 
-N076 · Forty-five.
+N078 · Forty-five.
 
 > 1 C: "45 DAYS"
 
-N077 · Third. What does the I in CIA stand for?
+N079 · Third. What does the I in CIA stand for?
 
 > 1 C: "3. CIA triad: I = ?" · H: 6 s
 
-N078 · Integrity.
+N080 · Integrity.
 
 > 1 C: "INTEGRITY"
 
-N079 · Fourth. Which kind of banking joins all channels into one?
+N081 · Fourth. Which kind of banking joins all channels into one?
 
 > 1 C: "4. All channels JOINED: called?" · H: 6 s
 
-N080 · Omni-channel.
+N082 · Omni-channel.
 
 > 1 C: "OMNI-CHANNEL"
 
-N081 · Fifth. How many batches does NEFT settle in a day?
+N083 · Fifth. How many batches does NEFT settle in a day?
 
 > 1 C: "5. NEFT: batches a day?" · H: 6 s
 
-N082 · Forty-eight.
+N084 · Forty-eight.
 
 > 1 C: "48"
 
 ## From memory
 
-N083 · Shut the thick chapter, and look out at the rain.
+N085 · Shut the thick chapter, and look out at the rain.
 
 > 1 M: SHOW: PILLAR 3 (DF tables, no audit) → results: 45 days, limited review · 60 days, audited → Ind AS deferred, progress told → ECL from 1 April 2027, 3 stages → PROTECT: CIA · MFA · firewall, IDS alerts, IPS blocks · VA 6, PT 12 months → DOORS: omni-channel · neo bank · NEFT 48 · RTGS 2 lakh · IMPS 5 lakh
 
-N084 · What are the two result deadlines for a listed bank?
+N086 · What are the two result deadlines for a listed bank?
 
 > 1 C: "LISTED bank: two deadlines?" · H: 8 s
 
-N085 · Forty-five days for a quarter, sixty for the year.
+N087 · Forty-five days for a quarter, sixty for the year.
 
 > 1 C: "45 · 60 DAYS"
 
-N086 · And the three words of protection?
+N088 · And the three words of protection?
 
 > 1 C: "C · I · A?" · H: 8 s
 
-N087 · Confidentiality, integrity, availability.
+N089 · Confidentiality, integrity, availability.
 
 > 1 C: "CONFIDENTIALITY · INTEGRITY · AVAILABILITY"
 
-N088 · Suddenly it is dark. The rain has taken the electricity. All screens are black. Only Ponnusamy smiles, takes a pencil, and opens his old ledger.
+N090 · Suddenly it is dark. The rain has taken the electricity. All screens are black. Only Ponnusamy smiles, takes a pencil, and opens his old ledger.
 
 > 1 C: "a POWER CUT: who can still work?"
 
-N089 · That works too, he says. And then somebody asks, where is Muthammal's balance now, if the screen is dark?
+N091 · That works too, he says. And then somebody asks, where is Muthammal's balance now, if the screen is dark?
 
 > 1 C: "where do the balances LIVE?"

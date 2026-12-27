@@ -86,7 +86,7 @@ N018 · And still something goes wrong here and there. This is the residual loss
 
 > 1 C: "3. RESIDUAL LOSS"
 
-N019 · With no contract in the world do these costs become zero.
+N019 · No contract in the world can bring these costs down to zero.
 
 > 1 C: "never ZERO"
 
@@ -116,7 +116,7 @@ N025 · Show everything openly, and let an outsider check it.
 
 > 1 C: "3. TRANSPARENCY, EXTERNAL AUDIT"
 
-N026 · The bank writes conditions into the loan. And a badly led company may simply be bought by another one. That keeps managers awake.
+N026 · The bank writes strict conditions, called loan covenants, into the loan agreement. And a badly run company may simply be bought by another firm, which keeps managers alert.
 
 > 1 C: "4. LOAN COVENANTS · 5. THREAT of a TAKEOVER"
 
@@ -158,7 +158,7 @@ N035 · This is where business ethics begins. Honesty, openness, fair dealing. I
 
 > 1 C: "BUSINESS ETHICS: HONEST · OPEN · FAIR, MORE than the LAW"
 
-N036 · And it forbids things like beautified accounts, or trading in shares with inside knowledge.
+N036 · And it forbids practices like dressing up accounts to look better than they are, or insider trading using secret company information.
 
 > 1 C: "NO: false ACCOUNTS, INSIDER TRADING"
 
@@ -228,7 +228,7 @@ N052 · If the amount is fifty lakh or less, this committee is not needed, and t
 
 > 1 C: "amount up to Rs 50 LAKH: no COMMITTEE needed"
 
-N053 · And who sits on this committee must stand in the board's report. If the money was not spent, the reason must stand there too.
+N053 · The names of the committee members must be disclosed in the board's report. If the money was not spent, the reason must be stated there too.
 
 > 1 C: "in the BOARD'S REPORT: MEMBERS, and the REASON if UNSPENT"
 
@@ -262,7 +262,7 @@ N060 · Now we go up to the seventh floor, to the chief financial officer. Below
 
 > 1 C: "CHIEF FINANCIAL OFFICER, CFO → 2 DOORS"
 
-N061 · Behind the first sits the treasurer. Everything that has to do with money and banks. Raising it, keeping it, paying it out, protecting it.
+N061 · Behind the first sits the treasurer, who handles everything to do with money and banks, raising funds, keeping cash safe, paying it out, and protecting against currency or rate risks.
 
 > 1 C: "TREASURER: RAISE FUNDS · CASH · BANKS · CREDIT POLICY · DIVIDEND · HEDGING"
 
@@ -304,7 +304,7 @@ N070 · From the large view it takes the weather. Interest rates, rising prices,
 
 > 1 C: "MACROECONOMICS: INTEREST · INFLATION · GROWTH · POLICY"
 
-N071 · From the small view it takes a way of thinking. Is one more worth what one more costs?
+N071 · From the small view of microeconomics, it takes a simple rule: check whether one extra unit brings in more benefit than it costs.
 
 > 1 C: "MICROECONOMICS: MARGINAL REVENUE ↔ MARGINAL COST"
 
@@ -312,7 +312,7 @@ N072 · The other neighbour is accounting. They are not the same, although many 
 
 > 1 C: "FINANCE and ACCOUNTING"
 
-N073 · Accounting looks back, and writes down what has happened, when it was earned.
+N073 · Accounting looks back and records transactions on the accrual basis, meaning when income is earned or an expense is incurred, even before cash moves.
 
 > 1 C: "ACCOUNTING: PAST · ACCRUAL BASIS · RECORDS"
 

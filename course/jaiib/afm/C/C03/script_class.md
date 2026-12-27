@@ -384,7 +384,7 @@ N089 · Liquidity, solvency, activity, profitability and market value.
 
 > 1 C: "LIQUIDITY · SOLVENCY · ACTIVITY · PROFITABILITY · MARKET"
 
-N090 · And name any two limits that ratios have.
+N090 · And can you name any two limits that ratios have?
 
 > 1 C: "two LIMITS?" · H: 9 s
 

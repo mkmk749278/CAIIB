@@ -58,6 +58,8 @@ And what are its drawbacks? Look around you. No current, no work.
 
 It costs a lot to set up at the beginning, the staff must be trained, and there is always the risk of cyberattacks and online fraud.
 
+A machine can also break down, and the program is old after a few years.
+
 Does one posting in a computer system have to be typed twice, for debit and for credit? (pause 6 seconds)
 
 No. One voucher, once.
@@ -138,11 +140,15 @@ Now to our question. In a cool hall, far from here, stand the machines of the wh
 
 Our screens are windows. Core stands for centralised online real-time environment.
 
+Between the windows and the big database stand two helpers. An application server that does the work, and a middleware that connects ATM, phone and internet to it.
+
 So she can go to any branch, or to a cash machine in Delhi at midnight. She is a customer of the bank, not of the branch.
 
 And how do we reach the hall? The screens in this room are tied together by a small net, LAN, local area network.
 
 All branches connect to the data centre through a wide area network, or WAN, while a network covering a single city is a metropolitan area network, or MAN.
+
+And what travels to your phone travels in secret writing, encrypted. You see it by the letters HTTPS.
 
 A branch in Tenkasi and the data centre in Mumbai. Which net? (pause 6 seconds)
 

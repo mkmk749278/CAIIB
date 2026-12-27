@@ -38,12 +38,14 @@ And she cannot sell these shares for three years. || may not be sold for 3 YEARS
 Its little sister is the option. The company tells its people, in three years you may buy a share for one hundred, whatever it costs then. || ESOP: EMPLOYEE STOCK OPTION: a right to buy at a FUTURE DATE at a price FIXED TODAY
 You may. You do not have to. If the price is eighty, what do you do? || Option at 100 · market 80: buy? || 7
 Nothing. It is a right, not a duty. || a RIGHT, not an obligation
+For the company it is a kind of salary. So its value goes into the books as an employee cost, spread over the years of waiting. || ESOP value = EMPLOYEE COST over the VESTING period
 Shares for an invention, given today. Is that an option or sweat equity? || Shares for KNOW-HOW: ESOP or sweat equity? || 7
 Sweat equity. || SWEAT EQUITY
 ## Free shares
 Now the word that the exam loves, bonus shares. You hold two, you get one free of charge. Is anybody richer? || BONUS 1 : 2: is anyone RICHER? || 8
 No. A chapati cut into three pieces is not more than one cut into two. || the same chapati, more pieces
 In the books, reserves become capital. One goes down, the other goes up, and together they stay the same. || RESERVES ↓ · SHARE CAPITAL ↑ · NET WORTH unchanged
+The entry goes in two steps. Reserves, debit, bonus to shareholders, credit. Then bonus to shareholders, debit, share capital, credit. || RESERVES Dr → To BONUS TO SHAREHOLDERS; then BONUS TO SHAREHOLDERS Dr → To SHARE CAPITAL
 On Sankari's slate. One lakh shares of ten rupees, one new for every two old. How many new ones? || 1,00,000 shares of Rs 10 · bonus 1 : 2: new shares? || 9
 Fifty thousand. Five lakh rupees leave the reserves, and the capital is fifteen lakh now. || 50,000 → Rs 5 lakh · capital 10 → Rs 15 LAKH
 Out of which reserves? Three are allowed. Free reserves, securities premium, and the capital redemption reserve. || SECTION 63: FREE RESERVES · SECURITIES PREMIUM · CAPITAL REDEMPTION RESERVE
@@ -76,6 +78,8 @@ The shareholders, by special resolution. || SPECIAL RESOLUTION
 ## And the dividend?
 Now, coming back to dividend: if the securities premium cannot pay a dividend, what can? Profits, this year's or older ones, after deducting depreciation and old losses first. || DIVIDEND (section 123): from PROFITS, after DEPRECIATION and past LOSSES
 Older profits often lie in the general reserve. That is a free reserve. || GENERAL RESERVE = a FREE reserve ✓
+It can also pay for a buy-back or for bonus shares. Only one thing it cannot do, bring in money for new shares. || GENERAL RESERVE: dividend, BUY-BACK, BONUS · not an issue of NEW shares for cash
+And one more thing. A dividend that is only proposed after the year has ended is not yet a debt. It is told in the notes. || PROPOSED DIVIDEND after year-end: NOTES only, not a LIABILITY
 Capital reserve, securities premium, revaluation reserve, general reserve. From which one can a dividend come? || Capital · premium · revaluation · GENERAL: dividend from which? || 8
 The general reserve. || GENERAL RESERVE
 And one thing from last time, now that you know the premium. A share of ten is sold at twelve, and the holder has paid eight, two of them premium. His share is forfeited. How much goes to forfeited shares? || face 10 + premium 2 · paid 8, of which 2 premium · FORFEITED SHARES? || 11

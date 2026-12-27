@@ -52,330 +52,338 @@ N010 · The oldest leads it, the karta. He answers with everything that he has. 
 
 > 1 C: "KARTA: UNLIMITED liability · COPARCENERS: limited to their SHARE"
 
-N011 · In the family business, whose own house is in danger?
+N011 · There is no contract behind it, only the family law of the Hindus, with its two schools, Mitakshara and Dayabhaga.
+
+> 1 C: "HINDU LAW: MITAKSHARA · DAYABHAGA"
+
+N012 · In the family business, whose own house is in danger?
 
 > 1 C: "HUF debts: whose PRIVATE property?" · H: 6 s
 
-N012 · The house of the karta.
+N013 · The house of the karta.
 
 > 1 C: "the KARTA's"
 
 ## The board of two
 
-N013 · Sankari and Brother, reads Marimuthu, and he likes it. A partnership.
+N014 · Sankari and Brother, reads Marimuthu, and he likes it. A partnership.
 
 > 1 C: "3. PARTNERSHIP: Act of 1932"
 
-N014 · The act says, persons have agreed to share the profits of a business, and it is run by all, or by one of them for all.
+N015 · The act says, persons have agreed to share the profits of a business, and it is run by all, or by one of them for all.
 
 > 1 C: "AGREED to SHARE PROFITS of a business carried on by ALL, or any of them ACTING FOR ALL"
 
-N015 · Remember the last three words, acting for all, in exam terms, mutual agency. That is the real test of a partner, because a manager may also get a share of the profit and still not be a partner.
+N016 · Remember the last three words, acting for all, in exam terms, mutual agency. That is the real test of a partner, because a manager may also get a share of the profit and still not be a partner.
 
 > 1 C: "the true test: MUTUAL AGENCY, not only a share of profit"
 
-N016 · And the debts? Each partner owes them together with the others, and each one owes them alone. Jointly and severally.
+N017 · And the debts? Each partner owes them together with the others, and each one owes them alone. Jointly and severally.
 
 > 1 C: "liability: JOINT and SEVERAL, UNLIMITED"
 
-N017 · So the bank can take the whole amount from one single partner. Marimuthu puts the board down again.
+N018 · So the bank can take the whole amount from one single partner. Marimuthu puts the board down again.
 
 > 1 C: "the bank may claim ALL from ONE partner"
 
-N018 · At most fifty people may be partners. In the act you find one hundred, but the rule has fixed fifty.
+N019 · At most fifty people may be partners. In the act you find one hundred, but the rule has fixed fifty.
 
 > 1 C: "maximum: 50 partners (Rule 10; the Act's ceiling: 100)"
 
-N019 · Who registers such a firm? Not a ministry in Delhi. The registrar of firms of the state.
+N020 · Who registers such a firm? Not a ministry in Delhi. The registrar of firms of the state.
 
 > 1 C: "registered with: REGISTRAR OF FIRMS (STATE Government)"
 
-N020 · Can a bank take the whole debt of the firm from one partner?
+N021 · It is not a must. But a firm that is not registered can hardly sue its own customer in court.
+
+> 1 C: "registration OPTIONAL · UNREGISTERED: cannot SUE to enforce a contract"
+
+N022 · Can a bank take the whole debt of the firm from one partner?
 
 > 1 C: "one partner: liable for the WHOLE debt?" · H: 6 s
 
-N021 · Yes. Jointly and severally.
+N023 · Yes. Jointly and severally.
 
 > 1 C: "YES: JOINT and SEVERAL"
 
-N022 · And how many partners may there be at most?
+N024 · And how many partners may there be at most?
 
 > 1 C: "PARTNERSHIP: maximum?" · H: 6 s
 
-N023 · Fifty.
+N025 · Fifty.
 
 > 1 C: "50"
 
 ## The board that ends in LLP
 
-N024 · Then somebody had a good idea. Why not a partnership, in which nobody loses his house? Limited liability partnership.
+N026 · Then somebody had a good idea. Why not a partnership, in which nobody loses his house? Limited liability partnership.
 
 > 1 C: "4. LIMITED LIABILITY PARTNERSHIP (LLP): Act of 2008"
 
-N025 · It is a person of its own, a body corporate. If a partner dies or leaves, it lives on. Perpetual succession.
+N027 · It is a person of its own, a body corporate. If a partner dies or leaves, it lives on. Perpetual succession.
 
 > 1 C: "BODY CORPORATE · separate LEGAL PERSON · PERPETUAL SUCCESSION"
 
-N026 · At least two partners, and no upper limit.
+N028 · At least two partners, and no upper limit.
 
 > 1 C: "minimum 2 partners · NO maximum"
 
-N027 · Two of them are designated, they answer to the law. Both are human beings, and at least one lives in India.
+N029 · Two of them are designated, they answer to the law. Both are human beings, and at least one lives in India.
 
 > 1 C: "2 DESIGNATED PARTNERS, individuals, 1 RESIDENT in India"
 
-N028 · Here, resident means staying in India for at least one hundred and twenty days in the financial year. The old number was one hundred and eighty-two.
+N030 · Here, resident means staying in India for at least one hundred and twenty days in the financial year. The old number was one hundred and eighty-two.
 
 > 1 C: "resident = at least 120 DAYS in the financial year (old: 182)"
 
-N029 · What if one partner leaves and only one is left? For six months nothing happens. After six months, if he knows he is the only partner left, he becomes personally liable for any new debts the LLP takes on.
+N031 · What if one partner leaves and only one is left? For six months nothing happens. After six months, if he knows he is the only partner left, he becomes personally liable for any new debts the LLP takes on.
 
 > 1 C: "only ONE partner left for more than 6 MONTHS → personally liable for debts after that"
 
-N030 · And the registration? This time it is the registrar of the central ministry, corporate affairs.
+N032 · And the registration? This time it is the registrar of the central ministry, corporate affairs.
 
 > 1 C: "registered with: REGISTRAR under the MINISTRY OF CORPORATE AFFAIRS"
 
-N031 · A firm, and an LLP. Who registers the firm, who the LLP?
+N033 · A firm, and an LLP. Who registers the firm, who the LLP?
 
 > 1 C: "PARTNERSHIP FIRM ↔ LLP: registered with?" · H: 9 s
 
-N032 · The firm, the registrar of firms of the state. The LLP, the registrar under the Ministry of Corporate Affairs.
+N034 · The firm, the registrar of firms of the state. The LLP, the registrar under the Ministry of Corporate Affairs.
 
 > 1 C: "FIRM → REGISTRAR OF FIRMS (state) · LLP → REGISTRAR, MCA"
 
-N033 · How many partners may an LLP have at most?
+N035 · How many partners may an LLP have at most?
 
 > 1 C: "LLP: maximum?" · H: 6 s
 
-N034 · There is no limit.
+N036 · There is no limit.
 
 > 1 C: "NO LIMIT"
 
 ## The boards that end in Limited
 
-N035 · Now the painter needs more paint, for the names get longer. A company. It is always a person of its own, and the owners lose only what their shares cost.
+N037 · Now the painter needs more paint, for the names get longer. A company. It is always a person of its own, and the owners lose only what their shares cost.
 
 > 1 C: "5. COMPANY: separate LEGAL PERSON · liability LIMITED to the shares"
 
-N036 · A private company needs two members, and may have two hundred. It does not sell its shares to the public, and one cannot sell them on freely.
+N038 · A private company needs two members, and may have two hundred. It does not sell its shares to the public, and one cannot sell them on freely.
 
 > 1 C: "PRIVATE: 2 to 200 members · share transfer RESTRICTED · no offer to the PUBLIC"
 
-N037 · A public company needs seven, and has no limit.
+N039 · A public company needs seven, and has no limit.
 
 > 1 C: "PUBLIC: minimum 7 · NO maximum"
 
-N038 · And beware. If a public company owns a private one, the law treats the small one as public too.
+N040 · And beware. If a public company owns a private one, the law treats the small one as public too.
 
 > 1 C: "subsidiary of a PUBLIC company = deemed PUBLIC"
 
-N039 · Now, what if Sankari wants a company all by herself without a second member? Can the law allow that?
+N041 · Now, what if Sankari wants a company all by herself without a second member? Can the law allow that?
 
 > 1 C: "a company with ONE member?" · H: 6 s
 
-N040 · Yes, a one person company, which sits on the same private-company board because in law it is a private company.
+N042 · Yes, a one person company, which sits on the same private-company board because in law it is a private company.
 
 > 1 C: "6. ONE PERSON COMPANY (OPC) = a PRIVATE company"
 
-N041 · Somebody must stand ready if she dies, so she names a person in writing, a nominee, and that person agrees.
+N043 · Somebody must stand ready if she dies, so she names a person in writing, a nominee, and that person agrees.
 
 > 1 C: "NOMINEE with written consent"
 
-N042 · Isn't that the same as her shop today? No. Her shop is Sankari herself. The one person company is somebody else, even if she alone owns it.
+N044 · Isn't that the same as her shop today? No. Her shop is Sankari herself. The one person company is somebody else, even if she alone owns it.
 
 > 1 C: "OPC ≠ SOLE PROPRIETORSHIP: the OPC is a separate legal person"
 
-N043 · How many members does a public company need at least?
+N045 · How many members does a public company need at least?
 
 > 1 C: "PUBLIC COMPANY: minimum members?" · H: 6 s
 
-N044 · Seven.
+N046 · Seven.
 
 > 1 C: "7"
 
-N045 · And a private one, at most?
+N047 · And a private one, at most?
 
 > 1 C: "PRIVATE COMPANY: maximum members?" · H: 6 s
 
-N046 · Two hundred.
+N048 · Two hundred.
 
 > 1 C: "200"
 
 ## The board of the many
 
-N047 · The last board is for the women who peel the garlic. They could form a cooperative society.
+N049 · The last board is for the women who peel the garlic. They could form a cooperative society.
 
 > 1 C: "7. CO-OPERATIVE SOCIETY"
 
-N048 · Ten adults at least. They do not work for the highest profit, but for each other.
+N050 · Ten adults at least. They do not work for the highest profit, but for each other.
 
 > 1 C: "at least 10 ADULTS · for MUTUAL BENEFIT"
 
-N049 · In a company, whoever holds more shares gets more votes. Here, every member gets one vote, rich or poor.
+N051 · In a company, whoever holds more shares gets more votes. Here, every member gets one vote, rich or poor.
 
 > 1 C: "ONE MEMBER, ONE VOTE"
 
-N050 · Once it is registered, it is a legal person, and the liability is limited.
+N052 · Once it is registered, it is a legal person, and the liability is limited.
 
 > 1 C: "registered: separate LEGAL PERSON · limited liability"
 
-N051 · A member owns half of the capital of the society. How many votes does she have?
+N053 · A member owns half of the capital of the society. How many votes does she have?
 
 > 1 C: "member with HALF the capital: how many votes?" · H: 6 s
 
-N052 · One.
+N054 · One.
 
 > 1 C: "1"
 
-N053 · Now put the seven boards in two rows. Which three are not persons of their own?
+N055 · Now put the seven boards in two rows. Which three are not persons of their own?
 
 > 1 C: "which THREE have NO separate legal personality?" · H: 10 s
 
-N054 · The sole proprietorship, the family business and the partnership firm.
+N056 · The sole proprietorship, the family business and the partnership firm.
 
 > 1 C: "SOLE PROPRIETORSHIP · HUF · PARTNERSHIP FIRM"
 
 ## When does a business live long?
 
-N055 · Now that all seven legal forms are clear, Sankari asks one practical finance question that decides survival for any of them: which business actually lasts the longest?
+N057 · Now that all seven legal forms are clear, Sankari asks one practical finance question that decides survival for any of them: which business actually lasts the longest?
 
 > 1 C: "which business LASTS?"
 
-N056 · That does not depend on the name. Her money has a price, the interest of the bank, and what she herself wants for her savings. Cost of capital.
+N058 · That does not depend on the name. Her money has a price, the interest of the bank, and what she herself wants for her savings. Cost of capital.
 
 > 1 C: "COST OF CAPITAL: the price of all the money in the business"
 
-N057 · If the business earns more than this price, it lives. If it earns less, it eats itself up, slowly, even if there is a profit on paper.
+N059 · If the business earns more than this price, it lives. If it earns less, it eats itself up, slowly, even if there is a profit on paper.
 
 > 1 C: "survives in the long run: RETURN > COST OF CAPITAL"
 
-N058 · The money costs twelve per cent, and the business earns ten. Can it last?
+N060 · The money costs twelve per cent, and the business earns ten. Can it last?
 
 > 1 C: "cost 12% · return 10%: can it LAST?" · H: 7 s
 
-N059 · No. Not in the long run.
+N061 · No. Not in the long run.
 
 > 1 C: "NO"
 
 ## Masinagudi, Sigur Bank
 
-N060 · Now let us test you at the edge of the forest, where an elephant sometimes blocks the road. At Sigur Bank in Masinagudi, Rosamma checks loan forms, and Akbar reads them out.
+N062 · Now let us test you at the edge of the forest, where an elephant sometimes blocks the road. At Sigur Bank in Masinagudi, Rosamma checks loan forms, and Akbar reads them out.
 
 > 1 C: "Sigur Bank, Masinagudi"
 
-N061 · A homestay belongs to three brothers in partnership. Two have gone abroad. The loan is not paid.
+N063 · A homestay belongs to three brothers in partnership. Two have gone abroad. The loan is not paid.
 
 > 1 C: "PARTNERSHIP of 3 brothers · 2 abroad · loan not paid"
 
-N062 · How much may the bank ask of the third brother?
+N064 · How much may the bank ask of the third brother?
 
 > 1 C: "from the 3rd brother: how much?" · H: 7 s
 
-N063 · The whole loan.
+N065 · The whole loan.
 
 > 1 C: "ALL"
 
-N064 · Sixty friends want to start a partnership firm for a resort.
+N066 · Sixty friends want to start a partnership firm for a resort.
 
 > 1 C: "60 friends, PARTNERSHIP"
 
-N065 · Can they?
+N067 · Can they?
 
 > 1 C: "Allowed?" · H: 7 s
 
-N066 · No. Fifty is the limit. They can take an LLP.
+N068 · No. Fifty is the limit. They can take an LLP.
 
 > 1 C: "NO: maximum 50 → LLP"
 
-N067 · A guide has a one person company, and it goes bankrupt. Is his own house in danger?
+N069 · A guide has a one person company, and it goes bankrupt. Is his own house in danger?
 
 > 1 C: "OPC bankrupt: the owner's HOUSE?" · H: 7 s
 
-N068 · No. The company is a person of its own.
+N070 · No. The company is a person of its own.
 
 > 1 C: "NO: separate legal person"
 
-N069 · Some honey collectors want to form a cooperative society with eight adults.
+N071 · Some honey collectors want to form a cooperative society with eight adults.
 
 > 1 C: "CO-OPERATIVE with 8 adults"
 
-N070 · Enough?
+N072 · Enough?
 
 > 1 C: "Enough?" · H: 6 s
 
-N071 · No. At least ten.
+N073 · No. At least ten.
 
 > 1 C: "NO: 10"
 
 ## Five questions, the way the paper asks them
 
-N072 · The paint is drying, and we use the time. First. Which one is not a form of business, a firm, an LLP, a sole banker, a private company?
+N074 · The paint is drying, and we use the time. First. Which one is not a form of business, a firm, an LLP, a sole banker, a private company?
 
 > 1 C: "1. Firm · LLP · SOLE BANKER · private company: which is NOT a form?" · H: 7 s
 
-N073 · The sole banker.
+N075 · The sole banker.
 
 > 1 C: "SOLE BANKER"
 
-N074 · Second. Who manages the business of a Hindu undivided family?
+N076 · Second. Who manages the business of a Hindu undivided family?
 
 > 1 C: "2. HUF: who MANAGES it?" · H: 6 s
 
-N075 · The karta.
+N077 · The karta.
 
 > 1 C: "KARTA"
 
-N076 · Third. With whom is an LLP registered?
+N078 · Third. With whom is an LLP registered?
 
 > 1 C: "3. LLP: registered with?" · H: 7 s
 
-N077 · With the registrar under the Ministry of Corporate Affairs.
+N079 · With the registrar under the Ministry of Corporate Affairs.
 
 > 1 C: "REGISTRAR, MINISTRY OF CORPORATE AFFAIRS"
 
-N078 · Fourth. How does a cooperative society vote?
+N080 · Fourth. How does a cooperative society vote?
 
 > 1 C: "4. CO-OPERATIVE: voting?" · H: 6 s
 
-N079 · One member, one vote.
+N081 · One member, one vote.
 
 > 1 C: "ONE MEMBER, ONE VOTE"
 
-N080 · Fifth. When can a business last in the long run?
+N082 · Fifth. When can a business last in the long run?
 
 > 1 C: "5. A business LASTS when?" · H: 7 s
 
-N081 · When its return is higher than its cost of capital.
+N083 · When its return is higher than its cost of capital.
 
 > 1 C: "RETURN > COST OF CAPITAL"
 
 ## From memory
 
-N082 · Look at the seven boards once more, with half-closed eyes.
+N084 · Look at the seven boards once more, with half-closed eyes.
 
 > 1 M: NOT separate persons: SOLE TRADER · HUF (karta unlimited) · PARTNERSHIP (max 50, joint and several, state registrar) → SEPARATE persons: LLP (min 2, no max, 120 days, MCA) · PRIVATE 2 to 200 · PUBLIC from 7 · OPC (nominee) · CO-OPERATIVE (10 adults, one vote each) → lasts: return > cost of capital
 
-N083 · Partnership at most, private company at most, public company at least, cooperative at least. What are the four numbers?
+N085 · Partnership at most, private company at most, public company at least, cooperative at least. What are the four numbers?
 
 > 1 C: "PARTNERSHIP max · PRIVATE max · PUBLIC min · CO-OPERATIVE min?" · H: 13 s
 
-N084 · Fifty, two hundred, seven, ten.
+N086 · Fifty, two hundred, seven, ten.
 
 > 1 C: "50 · 200 · 7 · 10"
 
-N085 · And what is the real test of a partnership?
+N087 · And what is the real test of a partnership?
 
 > 1 C: "true test of a PARTNERSHIP?" · H: 7 s
 
-N086 · That each one acts for all. Mutual agency.
+N088 · That each one acts for all. Mutual agency.
 
 > 1 C: "MUTUAL AGENCY"
 
-N087 · Leave the old board, says Sankari at last. First I want to know whether this order is worth it.
+N089 · Leave the old board, says Sankari at last. First I want to know whether this order is worth it.
 
 > 1 C: "first: is the ORDER worth it?"
 
-N088 · The painter shrugs and washes his brush. That, says Zakira, is a question of four decisions.
+N090 · The painter shrugs and washes his brush. That, says Zakira, is a question of four decisions.
 
 > 1 C: "next: the FOUR DECISIONS of finance"

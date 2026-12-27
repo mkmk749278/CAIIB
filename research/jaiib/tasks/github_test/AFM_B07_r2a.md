@@ -48,6 +48,8 @@ Each year she gets her fixed dividend first. And when the company is closed, her
 
 Sankari and Marimuthu take what is left. Perhaps nothing, perhaps a lot. These are the equity shares, the real owners.
 
+The profits that the company has kept belong to them too. Share capital and these retained earnings together are the shareholders' equity.
+
 The law says it in one short sentence. Share capital that is not preference is equity. Section forty-three.
 
 What does section forty-three deal with? (pause 7 seconds)
@@ -155,6 +157,8 @@ Until twenty nineteen the rule was different, twenty-six per cent of the capital
 The rules of the company must allow it, and the shareholders must agree. Is it a special resolution? (pause 7 seconds)
 
 No, an ordinary one is enough. More than half of the votes.
+
+And whoever holds such shares also gets bonus shares and rights shares, like everybody.
 
 And shares that exist already cannot be changed into such shares.
 
