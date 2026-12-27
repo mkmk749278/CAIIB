@@ -1,6 +1,6 @@
 # B08 · "A roof over eleven people" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.2 LOCKED (26 Dec 2026)** · 17 of 17 past questions · last two fresh listeners 8 / 9 / 9 / 9 and 8 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
+- Status: **c1 written by Claude (26 Dec 2026)** · Home loans: loan to value with sums, stamp duty, risk weight, provision, priority sector, how large a loan the income can carry; part of the plan of B08
 - Syllabus: B5.1 (home loans).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Basavanna and Shobha (want to buy a house). Case: Karamana Commercial Bank, Nedumangad: Lekha, Mr Philip.
@@ -18,7 +18,7 @@ N002 · At the end of our last class you heard three numbers. Ninety, eighty, se
 
 > 1 C: "Homework: 90, 80, 75 per cent: up to which amounts?"
 
-N003 · Shobha has heard it. What do they mean, she asks? Good, says Rahmath from the loan desk, then we begin with you.
+N003 · The same three numbers hang on the wall of the bank. Shobha points at them and asks what they mean. Good, says Rahmath from the loan desk, then we begin with you.
 
 > 1 C: ""What do they mean?""
 
@@ -40,11 +40,11 @@ N007 · Above thirty and up to seventy-five lakh, eighty per cent. Margin twenty
 
 > 1 C: "Above Rs 30 up to 75 LAKH: 80 % → margin 20 %"
 
-N008 · Above seventy-five lakh, seventy-five per cent. That line was asked twelve times.
+N008 · And above seventy-five lakh, seventy-five per cent, margin twenty-five. The exam has asked that step twelve times.
 
 > 1 C: "Above Rs 75 LAKH: 75 % → margin 25 % (asked 12 times)"
 
-N009 · For Basavanna's forty-lakh house, the loan will cross thirty lakh. So how much can he get at the most?
+N009 · Now Basavanna's house, forty lakh. Ninety per cent of it would be thirty-six lakh. But that is more than thirty lakh, so the first step is closed to him, and he comes under the second one. How much can he get at the most?
 
 > 1 C: "80 % of Rs 40 lakh = ?" · H: 12 s
 
@@ -60,7 +60,7 @@ N012 · Seventy-five per cent.
 
 > 1 C: "LTV = 75 %"
 
-N013 · A flat costs one crore. What is the largest loan, and how much must the buyer bring?
+N013 · A flat costs one crore, and the buyer wants the largest loan he can get. What is it, and how much must the buyer bring?
 
 > 1 C: "Flat Rs 1 crore → loan? margin?" · H: 14 s
 
@@ -158,7 +158,7 @@ N035 · That holds if the loan is up to seventy-five lakh, and at most eighty pe
 
 > 1 C: "LTV up to 80 % (loan up to Rs 75 lakh) → 35 %"
 
-N036 · If a loan up to thirty lakh has an L-T-V above eighty and up to ninety per cent, the risk weight is fifty per cent, and loans above seventy-five lakh also carry fifty per cent.
+N036 · Two kinds of home loan are heavier, and carry fifty per cent. The first is a small loan, up to thirty lakh, where the L-T-V is above eighty and up to ninety. The second is any big loan, above seventy-five lakh.
 
 > 1 C: "LTV above 80 to 90 % (loan up to Rs 30 lakh) → 50 % · loan above Rs 75 lakh → 50 %"
 
@@ -178,7 +178,7 @@ N040 · Fifty per cent of twenty, ten lakh.
 
 > 1 C: "20 × 50 % = Rs 10 lakh"
 
-N041 · And even for a regular, good loan, the bank sets a little money aside, just in case. This is called the provision for standard assets.
+N041 · So the risk weight tells us how much capital the bank needs. But what is this risk? That the man may not pay us back. This is called credit risk, and it can also hit a good loan one day. So for every good loan, the bank takes a little out of its profit and keeps it aside. This is the provision for standard assets.
 
 > 1 C: "STANDARD ASSET PROVISION: a little for every good loan"
 
@@ -186,7 +186,7 @@ N042 · For a home loan it is a quarter of one per cent.
 
 > 1 C: "HOME LOAN of a person: 0.25 %"
 
-N043 · For commercial real estate residential housing, like a builder putting up flats, three quarters of a per cent. And for commercial real estate, like shops and offices, one per cent.
+N043 · For a builder it is more, because he builds to sell. If he builds flats, three quarters of a per cent. The exam calls this commercial real estate, residential housing. If he builds shops and offices, one per cent. That is plain commercial real estate.
 
 > 1 C: "Builder of homes (CRE-RH): 0.75 % · COMMERCIAL REAL ESTATE: 1 %"
 
@@ -202,7 +202,7 @@ N046 · Ten thousand rupees.
 
 > 1 C: "Rs 10,000"
 
-N047 · And if the man stops paying after nineteen years, which risk has come true?
+N047 · A man pays well for nineteen years, and then he stops. Which risk has come true?
 
 > 1 C: "Borrower stops paying → which risk?" · H: 5 s
 
@@ -212,23 +212,23 @@ N048 · Credit risk.
 
 ## A loan that counts twice
 
-N049 · Poornima, our manager, looks at the drawing with the eleven windows. This one also helps us with our target, she says.
+N049 · Poornima, our manager, looks at the drawing with the eleven windows. This loan also helps us with our target, she says. Every bank must give a fixed share of its loans to certain needs of the country, farming, small business, small houses. That share is called the priority sector.
 
 > 1 C: "PRIORITY SECTOR target"
 
-N050 · Small home loans count as priority sector. How small, that depends on the town.
+N050 · So small home loans count for the target. How small, that depends on the town, and there are three sizes.
 
 > 1 C: "Home loans count, up to a limit by size of town"
 
-N051 · Fifty lakh people or more, the loan up to fifty lakh, and the house up to sixty-three.
+N051 · In a big city, with fifty lakh people or more, the loan may be up to fifty lakh, and the house may cost up to sixty-three lakh.
 
 > 1 C: "Town of 50 LAKH people and more: loan up to Rs 50 LAKH, house up to Rs 63 LAKH"
 
-N052 · From ten to fifty lakh people, forty-five and fifty-seven.
+N052 · In a middle one, with ten to fifty lakh people, the loan may be up to forty-five lakh, and the house up to fifty-seven lakh.
 
 > 1 C: "10 to 50 lakh people: Rs 45 LAKH / Rs 57 LAKH"
 
-N053 · And in smaller towns, thirty-five and forty-four.
+N053 · And in a smaller town, the loan may be up to thirty-five lakh, and the house up to forty-four lakh.
 
 > 1 C: "Below 10 lakh people: Rs 35 LAKH / Rs 44 LAKH"
 
@@ -240,7 +240,7 @@ N055 · Yes. Both are within the limits.
 
 > 1 C: "Yes: ≤ 35 and ≤ 44"
 
-N056 · Loans to our own staff do not count, by the way.
+N056 · One exception. A home loan to our own staff does not count for the target.
 
 > 1 C: "Loans to the bank's own employees ✗"
 
@@ -284,7 +284,7 @@ N065 · Eight thousand seven hundred and fifty rupees.
 
 ## Five questions, the way they come in the paper
 
-N066 · Let us take five questions of the kind that comes in the paper. One. A home loan of twenty-five lakh. What is the minimum margin of the borrower?
+N066 · Now five questions, the way the paper asks them. One. A home loan of twenty-five lakh. What is the minimum margin of the borrower?
 
 > 1 C: "1. Loan Rs 25 lakh: minimum margin?" · H: 6 s
 

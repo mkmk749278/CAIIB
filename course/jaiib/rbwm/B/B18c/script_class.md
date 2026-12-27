@@ -1,6 +1,6 @@
 # B18c · "Money for a rainy day" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.2 LOCKED (26 Dec 2026)** · 17 of 17 past questions · last two fresh listeners 8.5 / 9 / 9 / 9 and 8 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
+- Status: **c1.2 LOCKED (27 Dec 2026)** · 17 of 17 past questions · last two fresh listeners 8 / 9 / 9 / 9 and 8 / 8 / 8 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B10.4 (provisioning).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Mahantesh (wedding band); Savitha (auditor). Case: Jayamangali Commercial Bank, Madhugiri: Namratha, Mr Rozario.
@@ -126,15 +126,15 @@ N027 · For the part that hangs in the air, the unsecured part, the bank puts as
 
 > 1 C: "UNSECURED part: 100 %, always"
 
-N028 · What is covered, step by step. In the first year, twenty-five.
+N028 · What is covered goes up step by step. In the first year, twenty-five per cent.
 
 > 1 C: "SECURED part, D1: 25 %"
 
-N029 · In the second and third, forty.
+N029 · In the second and third year, forty per cent.
 
 > 1 C: "D2: 40 %"
 
-N030 · After that, a hundred.
+N030 · After that, a hundred per cent.
 
 > 1 C: "D3: 100 %"
 

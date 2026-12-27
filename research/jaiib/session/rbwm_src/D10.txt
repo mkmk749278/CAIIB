@@ -26,7 +26,7 @@ The way back is also possible. Electronic shares can be turned into paper again.
 Electronic shares have no certificate numbers. Each one is as good as the other, and that is called fungible. || FUNGIBLE: no certificate numbers
 Purushottam would like to have one of his electronic shares on paper, to put on his wall. What is this process called? || Electronic share → paper → ? || 6
 Rematerialisation. || Rematerialisation
-Such a demat account has no minimum balance. It may even be empty. || MINIMUM BALANCE: NONE
+The account for these electronic shares is called a demat account. It has no minimum balance. It may even be empty. || MINIMUM BALANCE: NONE
 You can have more than one. But you need a PAN, and the bank must do the K-Y-C check. || Several accounts: allowed · PAN and KYC: needed
 Can a minor have one? Yes, but only as the sole holder, not together with somebody else. || MINOR: YES, only as SOLE holder (asked 5 times)
 The guardian operates the account until the child is eighteen. || Run by the GUARDIAN until 18
@@ -37,10 +37,10 @@ No. The account must be in the son's name alone, and the father operates it as g
 Now somebody has many shares, and no time to look after them. He wants the bank to do it for him. That is portfolio management. The bank itself may not do it, only a group company, with the approval of RBI. || PORTFOLIO MANAGEMENT: only a GROUP company, with RBI approval
 Three small rules often come up in the exam. First, the money must be taken for at least one year. || Money for at least 1 YEAR
 Second, it may not be lent out in the call money market, where banks borrow from each other for a day. || NOT into call money, not lent to companies
-And third, if a client's money lies unused, it counts as a borrowing of the bank. So the bank must keep a cash reserve with RBI on it. || Unused client money = borrowing → CRR and SLR
+And third, if a client's money lies unused, it is treated like money the bank has borrowed. So a cash reserve must be kept with RBI on it. || Unused client money = borrowing → CRR and SLR
 ## Selling a bill
-Now Sudeep comes in with his tin boxes. Do you remember him? He sold goods for six lakh, and he must wait ninety days for the money. || Sudeep: invoices, 90 days to wait
-He could use TReDS, the online platform where small sellers get quick money for their unpaid bills, and the loss never falls back on them. But there is also an older way, factoring. He sells his unpaid bills to a factor. || FACTORING: SELLS his receivables to a factor
+So the bank can look after somebody's shares. It can also help a businessman who is waiting for his money. Here comes Sudeep with his tin boxes. Do you remember him? He sold goods for six lakh, and he must wait ninety days for the money. || Sudeep: invoices, 90 days to wait
+He could use TReDS, the online platform where small sellers get quick money for their unpaid bills, and the loss never falls back on them. But there is also an older way, factoring. He sells his unpaid bills to a special company, the factor. || FACTORING: SELLS his receivables to a factor
 The factor pays him most of the money at once, and later collects the full amount from the buyer. || Money now · the factor COLLECTS from the buyer
 There are three parties. Sudeep, who sells the bills, is the assignor. || ASSIGNOR: the seller
 The buyer, who has to pay, is the debtor. And the third is the factor. || DEBTOR: the buyer · FACTOR: bank or factoring company
@@ -53,21 +53,21 @@ With recourse, it is a loan to the seller. Without recourse, it is a loan to the
 Each sale of bills is registered with CERSAI, the central registry, so that nobody sells the same bills twice. || Registered with CERSAI
 A factor has bought bills without recourse, and the buyer goes bankrupt. Who bears the loss? || Without recourse, buyer bankrupt → loss for? || 6
 The factor. || Factor
-On TReDS, a small seller, a large buyer and the financiers meet. What is the biggest advantage for the small seller? || TReDS: seller, buyer, financiers → main gain for the MSME? || 7
+On TReDS, a small seller, a large buyer and the financiers meet. What are the two big gains for the small seller? || TReDS: seller, buyer, financiers → main gain for the MSME? || 7
 Quick money, and without recourse. || Quick finance, without recourse
 One last point on factoring: a bank can also invest in a factoring company, up to ten per cent of its own capital and reserves. || Bank's investment in a factoring company: at most 10 % of capital and reserves
 ## Other things beside
-Now look at our bank for a moment. It takes money from savers and gives it to borrowers, so it stands in the middle. Mutual funds and insurers do the same. All of them are called financial intermediaries. || FINANCIAL INTERMEDIARIES: banks, NBFCs, mutual funds, insurers, pension funds
-But the ones who only make the rules and watch, like RBI and SEBI, are not in the middle. They are regulators. || NOT intermediaries: RBI, SEBI, IRDAI (regulators)
-An insurance company, a bank, a mutual fund, IRDAI. Which one is not a financial intermediary? || Insurer · bank · mutual fund · IRDAI → not an intermediary? || 6
-IRDAI. It watches over the insurers. || IRDAI (regulator)
+Shares, bills, and there is more to come. But what is the main work of our bank? It takes money from savers and gives it to borrowers, so it stands in the middle. Mutual funds and insurers do the same. All of them are called financial intermediaries. || FINANCIAL INTERMEDIARIES: banks, NBFCs, mutual funds, insurers, pension funds
+But the ones who only make the rules and watch, like RBI, SEBI, and IRDAI for insurance, are not in the middle. They are regulators. || NOT intermediaries: RBI, SEBI, IRDAI (regulators)
+An insurance company, a bank, a mutual fund, SEBI. Which one is not a financial intermediary? || Insurer · bank · mutual fund · SEBI → not an intermediary? || 6
+SEBI. It watches over the market. || SEBI (regulator)
 But a bank can also do more than stand in the middle. The extra services are called para-banking. You know two of them already, portfolio management and factoring. Four are left, a machine, the Government, a pension and gold. || M: "PARA-BANKING: 1 leasing · 2 work for the Government · 3 pension fund · 4 gold" || Other para-banking
 So first the machine. In leasing, the bank buys it, and a company uses it and pays for the use. For the bank, that counts as a loan. || EQUIPMENT LEASING, hire purchase: treated as LOANS
 Next, the Government. The bank works for it too. It sells government bonds to the public. || Retail sale of GOVERNMENT SECURITIES
 It also collects taxes and pays pensions. RBI appoints it as an agency bank for that, and pays it a commission. || GOVERNMENT BUSINESS as AGENCY BANK of RBI: commission
 The bank must send its claim for this commission to RBI within sixty days after the end of the quarter. || Claim within 60 DAYS after the quarter (old: 90)
 If it has claimed too much, it pays penal interest, two per cent above RBI's Bank Rate. || Wrong claim: BANK RATE + 2 %
-The third is the pension. A bank may run a pension fund, but only through a subsidiary. For that, the bank's own net worth must be at least five hundred crore, not a thousand crore as in insurance. It must have made a profit for three years, and its net bad loans may be at most three per cent. || PENSION FUND through a subsidiary: net worth Rs 500 CRORE · net NPA at most 3 %
+The third is the pension. A bank may run a pension fund, but only through a subsidiary, a company of its own. And the bank must pass three tests. Its net worth, its own money, is at least five hundred crore. For insurance it was a thousand, remember. It has made a profit for three years. And its net bad loans are at most three per cent. || PENSION FUND through a subsidiary: net worth Rs 500 CRORE · net NPA at most 3 %
 And the last one is gold. A bank can take gold as a deposit, just like money. That is the Gold Monetisation Scheme of twenty fifteen. Gold that lies idle in cupboards is used, and the country imports less. || GOLD MONETISATION SCHEME, 2015: use idle household gold, fewer imports
 The medium-term and long-term gold deposits ended in March twenty twenty-five. A bank may still offer the short-term gold deposits of up to three years. || Medium and long term: ENDED 26 March 2025 · short term (1 to 3 years): bank's choice
 ## Wyra, Errupalem Commercial Bank
@@ -83,14 +83,14 @@ No. It is a depository participant. || No: a depository participant
 ## Five questions, the way they come in the paper
 And now five short ones, as they come in the exam. One. What are the names of the two depositories? || 1. Two depositories? || 6
 NSDL and CDSL. || NSDL · CDSL
-Two. Electronic shares are turned into paper. What is this called? || 2. Electronic → paper? || 5
-Rematerialisation. || Rematerialisation
+Two. RBI owes the bank a commission for its work for the Government. Within how many days after the quarter must the bank ask for it? || 2. Agency commission: claim within? || 5
+Within sixty days. || 60 days
 Three. Can a minor have a demat account? || 3. Demat account for a minor? || 5
 Yes, as the sole holder, and the guardian operates it. || Yes: sole holder, guardian operates
 Four. In factoring without recourse, who bears the loss if the buyer does not pay? || 4. Without recourse: loss? || 5
 The factor. || Factor
-Five. Who works as the agent of a depository? || 5. Agent of the depository? || 5
-The depository participant. || Depository participant
+Five. A bank wants to run a pension fund through a subsidiary. How much net worth does it need? || 5. Pension fund: net worth of the bank? || 5
+At least five hundred crore. || Rs 500 CRORE
 ## From memory
 The frame hangs straight again. Before we finish, let us check three things from memory. One. Who gets the dividend on electronic shares, the depository or you? || Memory 1: dividend goes to? || 5
 You do. Two. What are the three kinds of factoring? || Memory 2: three kinds of factoring? || 8

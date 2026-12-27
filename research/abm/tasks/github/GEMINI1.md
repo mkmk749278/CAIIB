@@ -8,7 +8,7 @@ For Gemini 1. The owner asked for this: requests and answers in GitHub, no Drive
    Its last line of Part 3 says where to save in Drive: do not do that. Save the answer as `research/abm/tasks/github/answers/D01_r8.md` on your branch.
    Skip a job whose answer is already there. Commit after every job, not at the end. Go on by yourself, without asking, until every job has an answer.
 
-   `A07_r10`, `B11_r9`
+   
 
 3. First line of every answer: `Listener: Gemini 1 · Model: <the model you run on now, as the app shows it>`. If you cannot see it, write `not known`.
    On a light model (Helium, Hydrogen, Flash, Flash-Lite) do no job, and say so.

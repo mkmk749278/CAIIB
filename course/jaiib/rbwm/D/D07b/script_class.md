@@ -1,6 +1,6 @@
 # D07b · "Mother's list" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Deductions of the old regime: 80C (now 123), 80D (126), 80E (129), 80TTA and 80TTB (153); PPF, Sukanya, ULIP; new and old numbers; trust by will, will and tax, a deceased person; second part of the plan of D07
+- Status: **c1.2 LOCKED (27 Dec 2026)** · 18 of 18 past questions of its syllabus points (shared points read in the sister classes too) · last two fresh listeners 9 / 8.5 / 9.5 / 9 and 8 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D3.11, D3.13, D3.14 (tax-saving products; tax and wills).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Shalini, Vanajakshi, Mr Srinivas. Case: Akeru Commercial Bank, Mulugu: Srinidhi, Mr Dsouza.
@@ -56,7 +56,7 @@ N011 · Only individuals and Hindu undivided families can use this section, comp
 
 > 1 C: "For INDIVIDUALS and HUFs"
 
-N012 · Shalini pays ninety thousand into the provident fund, and one lakh into an Equity Linked Savings Scheme. How much can she deduct?
+N012 · Vanajakshi's daughter Shalini pays ninety thousand into the provident fund, and one lakh into an Equity Linked Savings Scheme. How much can she deduct?
 
 > 1 C: "EPF 90,000 + ELSS 1,00,000 → deduction?" · H: 9 s
 
@@ -116,7 +116,7 @@ N025 · For yourself, your husband or wife, and your children, you can deduct up
 
 > 1 C: "SELF and family: Rs 25,000"
 
-N026 · If one of you is a senior citizen, sixty or older, it is up to fifty thousand.
+N026 · If you or your spouse is a senior citizen, sixty or older, it is up to fifty thousand.
 
 > 1 C: "Senior citizen: Rs 50,000"
 
@@ -236,7 +236,7 @@ N053 · The sale in October.
 
 ## Mulugu, Akeru Commercial Bank
 
-N054 · Now some practice. In Mulugu, Srinidhi of Akeru Commercial Bank goes through a customer's receipts. He is in the old regime.
+N054 · Now some practice. In Mulugu, Srinidhi of Akeru Commercial Bank goes through a customer's receipts. The customer is in the old regime.
 
 > 1 C: "Case: Akeru Commercial Bank, Mulugu · Srinidhi (old regime)"
 

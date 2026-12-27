@@ -1,6 +1,6 @@
 # B11 · "Is This Rating Fair?" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c2.1 locked first 23 Dec 2026 · blind listening r1 7/7.5, r2 9/8.5, every point fixed · from Gemini r1. · second listen before recording, 27 Dec 2026, r7: 7 / 8.5 / 9 / 8.5, mended, heard again · second listen before recording, 27 Dec 2026, r8: 7 / 8 / 9 / 8, mended, heard again
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c2.1 locked first 23 Dec 2026 · blind listening r1 7/7.5, r2 9/8.5, every point fixed · from Gemini r1. · second listen before recording, 27 Dec 2026, r7: 7 / 8.5 / 9 / 8.5, mended, heard again · second listen before recording, 27 Dec 2026, r8: 7 / 8 / 9 / 8, mended, heard again · second listen before recording, 27 Dec 2026, r9: 7 / 9 / 9 / 9, mended, heard again
 
 - Plan: gemini_ABM_PLAN_B_r1.md §B11 + B_status.md + gemini_ABM_DEPTH_BD_r1.md Part 2 & Part 3. Course order: B10b → B11 → B12.
 
@@ -136,7 +136,7 @@ N025 · It stops a soft manager from marking everybody outstanding, but look at 
 
 > 1 B: "Catch: small strong team still has someone forced into bottom bucket" [F2]
 
-N026 · Method four is a lookalike: Forced Choice. People mix up Forced Distribution and Forced Choice all the time, so let us split them cleanly.
+N026 · Method four sounds almost the same: Forced Choice. People mix up Forced Distribution and Forced Choice all the time, so let us split them cleanly.
 
 > 1 S: side-by-side split card "Forced Distribution" vs "Forced Choice" [F1] [F2]
 
@@ -148,11 +148,11 @@ N028 · Keep that split in one line: Forced Choice hides the key; Forced Distrib
 
 > 1 C: hook card 2 "Forced Choice hides the key; Forced Distribution caps the buckets"
 
-N029 · Method four: Checklist. Suhas receives a list of simple job statements — for instance, completes daily cash balancing on time — and ticks yes or no down the page. Just like Forced Choice, the Human Resources department often weights and scores the ticks afterwards.
+N029 · Method five: Checklist. Suhas receives a list of simple job statements — for instance, completes daily cash balancing on time — and ticks yes or no down the page. Just like Forced Choice, the Human Resources department often weights and scores the ticks afterwards.
 
 > 1 N: "4. Checklist: manager ticks Yes/No on behaviour statements; HR scores" [F1] [F2]
 
-N030 · Method five: Graphic Rating Scale, also called the Linear Rating Scale. This is the oldest and most widely used form in banking. Down the page are traits and outputs — dependability, initiative, quality of work, quantity of work — and beside each one sits a numbered line from one to five.
+N030 · Method six: Graphic Rating Scale, also called the Linear Rating Scale. This is the oldest and most widely used form in banking. Down the page are traits and outputs — dependability, initiative, quality of work, quantity of work — and beside each one sits a numbered line from one to five.
 
 > 1 N: "5. Graphic / Linear Rating Scale: traits + work quality/quantity on a 1–5 scale" [F2]
 
@@ -160,7 +160,7 @@ N031 · Suhas simply ticks a number on each line. It is quick and easy to total,
 
 > 1 B: "Fast & quantifiable, but trait labels stay subjective" [F2]
 
-N032 · Method six: Critical Incident Method, pioneered by John Flanagan in nineteen fifty-four. Here Suhas keeps a running log throughout the year of specific, unusually effective or unusually ineffective actions on the job — such as Nirmala spotting a forged title deed before disbursement.
+N032 · Method seven: Critical Incident Method, pioneered by John Flanagan in nineteen fifty-four. Here Suhas keeps a running log throughout the year of specific, unusually effective or unusually ineffective actions on the job — such as Nirmala spotting a forged title deed before disbursement.
 
 > 1 N: "6. Critical Incident (Flanagan, 1954): year-round log of key good/bad actions" [F2] [F4]
 
@@ -168,19 +168,19 @@ N033 · Because it records real behaviour rather than vague personality labels, 
 
 > 1 B: "Rich behaviour evidence, but time-consuming & hard to rank" [F2]
 
-N034 · Method seven: Free-Form Essay Method. Suhas puts away every tick-box and writes an open paragraph describing the officer's strengths, weaknesses, and future potential. It gives full context, but a glowing rating can depend more on the manager's English writing skill than on the officer's actual work.
+N034 · Method eight: Free-Form Essay Method. Suhas puts away every tick-box and writes an open paragraph describing the officer's strengths, weaknesses, and future potential. It gives full context, but a glowing rating can depend more on the manager's English writing skill than on the officer's actual work.
 
 > 1 N: "7. Free-Form Essay: open narrative paragraph (depends on rater writing skill)" [F1]
 
-N035 · Method eight: Confidential Report. Familiar in government departments and older public sector banks, the supervisor writes a sealed annual report on conduct, integrity, and work, and sends it straight up the chain — traditionally without showing it to the officer, leaving zero room for developmental feedback.
+N035 · Method nine: Confidential Report. Familiar in government departments and older public sector banks, the supervisor writes a sealed annual report on conduct, integrity, and work, and sends it straight up the chain — traditionally without showing it to the officer, leaving zero room for developmental feedback.
 
 > 1 N: "8. Confidential Report: sealed upward report, traditionally not shared with officer"
 
-N036 · How many forms is that? It matters, because past candidates were asked exactly this. In two recent cycles, the exam asked — with no options given — how many traditional methods of performance appraisal exist.
+N036 · We counted nine. But how many will the exam count? It matters, because past candidates were asked exactly this. In two recent cycles, the exam asked — with no options given — how many traditional methods of performance appraisal exist.
 
 > 1 B: exam alert "Past no-option question: How many traditional appraisal methods?"
 
-N037 · Books count differently, some seven, some nine. The Indian banking course text counts eight, because it takes the Essay and the Confidential Report as one method.
+N037 · Books count differently, some seven, some nine as we did. The Indian banking course text counts eight, because it takes the Essay and the Confidential Report as one method.
 
 > 1 N: "Textbooks vary (IGNOU: 7 · some texts: 9 · CAIIB course text: 8) — Ranking · Paired Comparison · Grading / Forced Distribution · Forced Choice · Checklist · Graphic Rating Scale · Critical Incident · Essay / Confidential Report" [F1] [F2]
 
@@ -320,7 +320,7 @@ N070 · Thursday morning: Suhas compares notes with two neighbouring branch head
 
 > 1 S: Thursday card — split: Boss A marks everyone 90+ · Boss B marks everyone <70
 
-N071 · Together, these two opposites are our fifth error. Consistently overstating performance to avoid friction is Leniency Error, also called positive leniency. Consistently marking everyone too harshly is Strictness Error, also called negative leniency. Both destroy fairness across branches when ratings feed into bank-wide promotions.
+N071 · Our fifth error is a pair of opposites, and books count the pair as one. Consistently overstating performance to avoid friction is Leniency Error, also called positive leniency. Consistently marking everyone too harshly is Strictness Error, also called negative leniency. Both destroy fairness across branches when ratings feed into bank-wide promotions.
 
 > 1 M: Lens 5 "Leniency (too high) / Strictness (too low) Error" [F2] [F7]
 
@@ -416,7 +416,7 @@ N093 · Seven-Twenty-Degree Appraisal does not mean doubling the number of rater
 
 > 1 N: "Case A3: 360° done twice — Round 1 targets + Round 2 follow-up guidance (not double raters once)" [F8] [F9]
 
-N094 · Question four: Eapen also wants a method for a fast-track officer pool that specifically takes employee motivation and future potential into account using depth interviews and psychological tests. Which appraisal method is that?
+N094 · Question four: Eapen also wants a method for a fast-track officer pool that specifically takes employee motivation and future potential into account using long interviews and special tests. Which appraisal method is that?
 
 > 1 C: "Case Q4: Method considering employee motivation & future potential via interviews/tests = ?" · H: 5 s
 
@@ -490,6 +490,6 @@ N110 · First Set and Share. Then Measure and Compare. And at the end, Talk and 
 
 > 1 M: centre "Performance Appraisal Management" · "Purpose and Process: Judging = administrative pay, Developing = coaching; Set, Share, Measure, Compare, Talk, Act; Immediate fixes fire, basic fixes root cause" · "Traditional Appraisal Methods: Eight single-boss methods: Ranking, Paired n(n-1)/2; Forced Distribution buckets, Forced Choice key (trap); Graphic Scale 1-5, Checklist, Essay, Confidential; Critical Incident by John Flanagan 1954" · "Weighted KRA Score: Multiply each KRA score by percentage weight; Sum weighted scores for final KRA total" · "Modern Appraisal Methods: MBO Peter Drucker 1954: joint goals, self-control; BARS Smith-Kendall 1963: behaviourally anchored rating scales; 360-degree multi-rater, 720-degree runs two rounds (trap); Psychological tests potential, Likert-Flamholtz Human Asset" · "Six Rater Errors: Halo bright lifts, Horns dark drags; Recency weighs March, Primacy locks first impression; Central Tendency middle, Leniency vs Strictness; Contrast compares prior peer, Similar-to-Me, Spillover" · "Management and Review: Appraisal: annual exam, Management: whole year; Open non-directive, stay descriptive on observed behaviour; Never compare peers or link to pay"
 
-N111 · We leave Vadodara with cleaner sheets and sharper eyes — keep those six lenses handy, and I will meet you at the counselling table next time.
+N111 · We leave Vadodara with cleaner sheets and sharper eyes — keep the six steps and the six errors handy, and I will meet you at the counselling table next time.
 
 > 1 S: Vadodara regional office closing card; Narmada Bank desk neat and clear

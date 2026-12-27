@@ -82,7 +82,7 @@ N017 · Rematerialisation.
 
 > 1 C: "Rematerialisation"
 
-N018 · Such a demat account has no minimum balance. It may even be empty.
+N018 · The account for these electronic shares is called a demat account. It has no minimum balance. It may even be empty.
 
 > 1 C: "MINIMUM BALANCE: NONE"
 
@@ -124,17 +124,17 @@ N027 · Second, it may not be lent out in the call money market, where banks bor
 
 > 1 C: "NOT into call money, not lent to companies"
 
-N028 · And third, if a client's money lies unused, it counts as a borrowing of the bank. So the bank must keep a cash reserve with RBI on it.
+N028 · And third, if a client's money lies unused, it is treated like money the bank has borrowed. So a cash reserve must be kept with RBI on it.
 
 > 1 C: "Unused client money = borrowing → CRR and SLR"
 
 ## Selling a bill
 
-N029 · Now Sudeep comes in with his tin boxes. Do you remember him? He sold goods for six lakh, and he must wait ninety days for the money.
+N029 · So the bank can look after somebody's shares. It can also help a businessman who is waiting for his money. Here comes Sudeep with his tin boxes. Do you remember him? He sold goods for six lakh, and he must wait ninety days for the money.
 
 > 1 C: "Sudeep: invoices, 90 days to wait"
 
-N030 · He could use TReDS, the online platform where small sellers get quick money for their unpaid bills, and the loss never falls back on them. But there is also an older way, factoring. He sells his unpaid bills to a factor.
+N030 · He could use TReDS, the online platform where small sellers get quick money for their unpaid bills, and the loss never falls back on them. But there is also an older way, factoring. He sells his unpaid bills to a special company, the factor.
 
 > 1 C: "FACTORING: SELLS his receivables to a factor"
 
@@ -186,7 +186,7 @@ N042 · The factor.
 
 > 1 C: "Factor"
 
-N043 · On TReDS, a small seller, a large buyer and the financiers meet. What is the biggest advantage for the small seller?
+N043 · On TReDS, a small seller, a large buyer and the financiers meet. What are the two big gains for the small seller?
 
 > 1 C: "TReDS: seller, buyer, financiers → main gain for the MSME?" · H: 7 s
 
@@ -200,21 +200,21 @@ N045 · One last point on factoring: a bank can also invest in a factoring compa
 
 ## Other things beside
 
-N046 · Now look at our bank for a moment. It takes money from savers and gives it to borrowers, so it stands in the middle. Mutual funds and insurers do the same. All of them are called financial intermediaries.
+N046 · Shares, bills, and there is more to come. But what is the main work of our bank? It takes money from savers and gives it to borrowers, so it stands in the middle. Mutual funds and insurers do the same. All of them are called financial intermediaries.
 
 > 1 C: "FINANCIAL INTERMEDIARIES: banks, NBFCs, mutual funds, insurers, pension funds"
 
-N047 · But the ones who only make the rules and watch, like RBI and SEBI, are not in the middle. They are regulators.
+N047 · But the ones who only make the rules and watch, like RBI, SEBI, and IRDAI for insurance, are not in the middle. They are regulators.
 
 > 1 C: "NOT intermediaries: RBI, SEBI, IRDAI (regulators)"
 
-N048 · An insurance company, a bank, a mutual fund, IRDAI. Which one is not a financial intermediary?
+N048 · An insurance company, a bank, a mutual fund, SEBI. Which one is not a financial intermediary?
 
-> 1 C: "Insurer · bank · mutual fund · IRDAI → not an intermediary?" · H: 6 s
+> 1 C: "Insurer · bank · mutual fund · SEBI → not an intermediary?" · H: 6 s
 
-N049 · IRDAI. It watches over the insurers.
+N049 · SEBI. It watches over the market.
 
-> 1 C: "IRDAI (regulator)"
+> 1 C: "SEBI (regulator)"
 
 N050 · But a bank can also do more than stand in the middle. The extra services are called para-banking. You know two of them already, portfolio management and factoring. Four are left, a machine, the Government, a pension and gold.
 
@@ -240,7 +240,7 @@ N055 · If it has claimed too much, it pays penal interest, two per cent above R
 
 > 1 C: "Wrong claim: BANK RATE + 2 %"
 
-N056 · The third is the pension. A bank may run a pension fund, but only through a subsidiary. For that, the bank's own net worth must be at least five hundred crore, not a thousand crore as in insurance. It must have made a profit for three years, and its net bad loans may be at most three per cent.
+N056 · The third is the pension. A bank may run a pension fund, but only through a subsidiary, a company of its own. And the bank must pass three tests. Its net worth, its own money, is at least five hundred crore. For insurance it was a thousand, remember. It has made a profit for three years. And its net bad loans are at most three per cent.
 
 > 1 C: "PENSION FUND through a subsidiary: net worth Rs 500 CRORE · net NPA at most 3 %"
 
@@ -300,13 +300,13 @@ N069 · NSDL and CDSL.
 
 > 1 C: "NSDL · CDSL"
 
-N070 · Two. Electronic shares are turned into paper. What is this called?
+N070 · Two. RBI owes the bank a commission for its work for the Government. Within how many days after the quarter must the bank ask for it?
 
-> 1 C: "2. Electronic → paper?" · H: 5 s
+> 1 C: "2. Agency commission: claim within?" · H: 5 s
 
-N071 · Rematerialisation.
+N071 · Within sixty days.
 
-> 1 C: "Rematerialisation"
+> 1 C: "60 days"
 
 N072 · Three. Can a minor have a demat account?
 
@@ -324,13 +324,13 @@ N075 · The factor.
 
 > 1 C: "Factor"
 
-N076 · Five. Who works as the agent of a depository?
+N076 · Five. A bank wants to run a pension fund through a subsidiary. How much net worth does it need?
 
-> 1 C: "5. Agent of the depository?" · H: 5 s
+> 1 C: "5. Pension fund: net worth of the bank?" · H: 5 s
 
-N077 · The depository participant.
+N077 · At least five hundred crore.
 
-> 1 C: "Depository participant"
+> 1 C: "Rs 500 CRORE"
 
 ## From memory
 

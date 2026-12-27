@@ -1,6 +1,6 @@
 # B09c · "Four bangles" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.2 LOCKED (26 Dec 2026)** · 6 of 6 past questions · last two fresh listeners 8 / 9 / 9 / 9 and 8.5 / 8 / 9 / 8.5 (clarity, flow, exam, keep watching)
+- Status: **c1 written by Claude (26 Dec 2026)** · Gold loans in three steps with sums, gold bonds, loans against shares and for new shares, overdraft and cash credit, other small loans, the choice of the right loan; part of the plan of B09
 - Syllabus: B5.8 (other retail loans).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027". Loans against securities: RBI rules in force since 1 July 2026.
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Zubeda (four bangles), Mr Kulkarni (retired, owns shares). Case: Karumeni Commercial Bank, Sathankulam: Peter, Mrs Fathima.
@@ -40,11 +40,11 @@ N007 · Up to two and a half lakh, eighty-five per cent of the value.
 
 > 1 C: "Loan up to Rs 2.5 LAKH: 85 %"
 
-N008 · Above that, up to five lakh, eighty.
+N008 · Above that, up to five lakh, eighty per cent.
 
 > 1 C: "Above Rs 2.5 up to 5 LAKH: 80 %"
 
-N009 · And above five lakh, seventy-five.
+N009 · And above five lakh, seventy-five per cent.
 
 > 1 C: "Above Rs 5 LAKH: 75 %"
 
@@ -98,7 +98,7 @@ N021 · Where? In the books where the bond is kept. The law for it is the Govern
 
 > 1 C: "Under the GOVERNMENT SECURITIES ACT, 2006"
 
-N022 · If we did not sell him the bond ourselves, it is done by the office that received his application, or by the public debt office of RBI.
+N022 · If we did not sell him the bond ourselves, the lien is marked by the office that received his application, or by the public debt office of RBI.
 
 > 1 C: "Marked by the RECEIVING OFFICE or RBI's PUBLIC DEBT OFFICE"
 
@@ -120,11 +120,11 @@ N026 · That is why we lend less on them. At most sixty per cent of the value fo
 
 > 1 C: "LISTED SHARES: at most 60 % of the value"
 
-N027 · And one person can get up to one crore in all, on such papers.
+N027 · And one person can borrow up to one crore in all against shares.
 
 > 1 C: "Up to Rs 1 CRORE per person"
 
-N028 · In old books it is quite different. Twenty lakh on shares in the Demat account, and ten lakh on printed ones.
+N028 · In old books it is quite different. Twenty lakh on shares in a Demat account, that means electronic ones, and ten lakh on shares printed on paper.
 
 > 1 C: "Old: DEMAT shares Rs 20 LAKH, margin 25 % · PHYSICAL shares Rs 10 LAKH, margin 50 %"
 
@@ -136,7 +136,7 @@ N030 · He must pay at least a quarter himself.
 
 > 1 C: "At least 25 % own cash (old: 50 %)"
 
-N031 · The same holds for people who buy shares of their own company, by a staff plan, the E-S-O-P.
+N031 · Both rules, the twenty-five lakh and the quarter, also hold for people who buy shares of their own company, by a staff plan, the E-S-O-P.
 
 > 1 C: "ESOP (employees' shares): also up to Rs 25 LAKH (old: Rs 20 lakh)"
 
@@ -178,7 +178,7 @@ N040 · In both, he pays interest only on what he really uses, and only for thos
 
 > 1 C: "INTEREST only on the amount USED, for the days used"
 
-N041 · For cash credit, no bank is barred no matter how large the borrower's total loans are. For an overdraft or a current account, however, the ten crore rule applies, restricting which banks can open it when exposure crosses that mark.
+N041 · One question remains. If a customer already has big loans at other banks, may we still open an account for him? For a cash credit, yes, always. For a current account or an overdraft, look at the total of his loans at all banks. From ten crore upwards, only a bank with at least a tenth of that total may open one. This is the ten crore rule.
 
 > 1 C: "CC: no restriction · OD, current account: the Rs 10 crore rule"
 
@@ -200,15 +200,15 @@ N045 · On one lakh, for ten days.
 
 ## The small shelf
 
-N046 · A few more are on this shelf. A loan for a fridge, the consumer durable loan.
+N046 · The shopkeeper leaves, and three smaller loans are left that the exam also likes to name. The first is for things like a fridge, the consumer durable loan.
 
 > 1 C: "CONSUMER DURABLE loan"
 
-N047 · A loan on a life insurance policy, as long as it has built up a surrender value, the cash value you get if you close it early.
+N047 · The second is a loan on a life insurance policy, as long as it has built up a surrender value, the cash value you get if you close it early.
 
 > 1 C: "Loan against a LIFE INSURANCE policy"
 
-N048 · And for old people who have a house, but no money. The bank pays them each month, and one day the house pays it back. The reverse mortgage. We have a class of its own for it.
+N048 · And the third is for old people who have a house, but no money. The bank pays them each month, and one day the house pays it back. The reverse mortgage. We have a class of its own for it.
 
 > 1 C: "REVERSE MORTGAGE for senior citizens (own class later)"
 
@@ -246,11 +246,11 @@ N056 · Yes, exactly. The loan is between two and a half and five lakh, so eight
 
 > 1 C: "80 % of 5 lakh = 4 lakh"
 
-N057 · A man has printed shares in a drawer, and a clerk says, on these we can lend up to ten lakh. From which rule is that?
+N057 · A man has printed shares in a drawer, and a clerk says, on these we can lend up to ten lakh. Is that today's rule, or the old one?
 
 > 1 C: "Q2. "Physical shares: Rs 10 lakh, 50 %" → which rule?" · H: 6 s
 
-N058 · From the old one.
+N058 · The old one.
 
 > 1 C: "Old rule"
 

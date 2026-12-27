@@ -19,7 +19,7 @@ The five-year tax-saving deposit, the Sukanya Samriddhi account for a daughter, 
 School or college fees, the tuition part, for two children. And the principal of a home loan, the part of the instalment that repays the loan itself. || TUITION fees, 2 children · home loan PRINCIPAL
 What does not belong here? The interest on the home loan, and health insurance. They have sections of their own. || NOT here: home loan INTEREST · HEALTH insurance
 Only individuals and Hindu undivided families can use this section, companies cannot. || For INDIVIDUALS and HUFs
-Shalini pays ninety thousand into the provident fund, and one lakh into an Equity Linked Savings Scheme. How much can she deduct? || EPF 90,000 + ELSS 1,00,000 → deduction? || 9
+Vanajakshi's daughter Shalini pays ninety thousand into the provident fund, and one lakh into an Equity Linked Savings Scheme. How much can she deduct? || EPF 90,000 + ELSS 1,00,000 → deduction? || 9
 One and a half lakh. That is the limit. || Rs 1.50 lakh (limit)
 Does a unit-linked plan have a separate limit of one lakh? || ULIP: own limit of Rs 1 lakh? || 5
 No. It is inside the same one and a half lakh. || No: within Rs 1.5 lakh
@@ -35,7 +35,7 @@ No. It must be opened before she is ten. || No: BELOW 10 years
 ## The drawer for health
 The next one is section eighty D, for health insurance. In the new Act it is section one hundred and twenty-six. || OLD 80D → NEW SECTION 126: HEALTH insurance
 For yourself, your husband or wife, and your children, you can deduct up to twenty-five thousand rupees. || SELF and family: Rs 25,000
-If one of you is a senior citizen, sixty or older, it is up to fifty thousand. || Senior citizen: Rs 50,000
+If you or your spouse is a senior citizen, sixty or older, it is up to fifty thousand. || Senior citizen: Rs 50,000
 For your parents there is an extra amount. Twenty-five thousand, or fifty thousand if they are senior citizens. || PARENTS extra: Rs 25,000 · senior: Rs 50,000
 These limits also include five thousand rupees for a preventive health check-up. It is not on top of the limit, it is inside it. || PREVENTIVE CHECK-UP: Rs 5,000, INSIDE the limit (asked 7 times)
 Shalini pays a premium of twenty-two thousand for herself and her children, and five thousand for a check-up. How much can she deduct? || Premium 22,000 + check-up 5,000 → deduction? || 9
@@ -67,7 +67,7 @@ A will works only after death, and can be changed until then. A trust can also b
 Now back to inheriting a house. Suppose a daughter inherits a house in March, and sells it in October. Which of the two brings capital gains tax? || Inherits in March · sells in October → tax on which? || 6
 The sale in October. || Only the SALE
 ## Mulugu, Akeru Commercial Bank
-Now some practice. In Mulugu, Srinidhi of Akeru Commercial Bank goes through a customer's receipts. He is in the old regime. || Case: Akeru Commercial Bank, Mulugu · Srinidhi (old regime)
+Now some practice. In Mulugu, Srinidhi of Akeru Commercial Bank goes through a customer's receipts. The customer is in the old regime. || Case: Akeru Commercial Bank, Mulugu · Srinidhi (old regime)
 He paid one lakh into the Public Provident Fund, and seventy thousand in school fees for two children. How much can he deduct under eighty C? || Q1. PPF 1,00,000 + school fees 70,000 → ? || 8
 One and a half lakh. || Rs 1.50 lakh
 Is the interest on his home loan also deducted under eighty C? || Q2. Home loan interest: in 80C? || 5

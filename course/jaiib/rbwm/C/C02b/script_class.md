@@ -1,6 +1,6 @@
 # C02b · "It gave nothing" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.2 LOCKED (26 Dec 2026)** · 24 of 24 past questions · last two fresh listeners 8 / 9 / 9 / 8.5 and 8 / 9 / 8 / 9 (clarity, flow, exam, keep watching)
+- Status: **c1.2 LOCKED (27 Dec 2026)** · 24 of 24 past questions · last two fresh listeners 8 / 9 / 8 / 9 and 9 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C2.3 (ATM).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module C · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Zubeida (tailor). Case: Kakkabbe Commercial Bank, Napoklu: Bopanna, Mrs Tauro.
@@ -130,7 +130,7 @@ N028 · And if the machine is empty, or the line is down? Then this visit does n
 
 ## How much?
 
-N029 · At another bank's machine, not more than ten thousand at a time.
+N029 · At another bank's machine, you can draw not more than ten thousand at a time.
 
 > 1 C: "OTHER bank's ATM: Rs 10,000 per withdrawal"
 

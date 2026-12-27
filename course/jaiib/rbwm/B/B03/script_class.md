@@ -1,6 +1,6 @@
 # B03 · "Chethan draws a shop" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.2 LOCKED (26 Dec 2026)** · 6 of 6 past questions · last two fresh listeners 8 / 8 / 9 / 8 and 8.5 / 8 / 9 / 8.5 (clarity, flow, exam, keep watching)
+- Status: **c1.2 LOCKED (27 Dec 2026)** · 6 of 6 past questions · last two fresh listeners 8.5 / 8 / 9 / 8.5 and 9 / 9 / 9.5 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B2.3, B2.4 (retail products; liability products).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Kalavathi (grocer), her father-in-law Shivanna. Case: Kuppam Commercial Bank, Payyanur: Haneef, Mrs Pillai.
@@ -328,7 +328,7 @@ N075 · Seven days.
 
 > 1 C: "7 days"
 
-N076 · Three. From which amount is a deposit a bulk deposit?
+N076 · Three. What is the smallest amount for a bulk deposit?
 
 > 1 C: "3. Bulk deposit from?" · H: 5 s
 
