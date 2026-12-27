@@ -72,7 +72,7 @@ N015 · And there is a strange one, called STRIPS. Imagine that you cut a bond w
 
 > 1 C: "STRIPS: interest and principal are SEPARATED"
 
-N016 · Each piece then pays only once, at its end. So each is a zero coupon paper.
+N016 · Each piece then pays only once, at its end, with no regular interest in between. Since regular interest on a bond is called a coupon, each piece is a zero coupon paper.
 
 > 1 C: "Each piece = ZERO COUPON"
 
@@ -118,7 +118,7 @@ N026 · Sometimes it says G-O-I in place of G-S, Government of India. It is the 
 
 > 1 C: "GS or GOI: the same"
 
-N027 · And if two bonds have the same rate and the same year? Then the month is put behind.
+N027 · And if two bonds have the same rate and the same year? Then the month of maturity is added at the end.
 
 > 1 C: "Same rate, same year: + MONTH (for example 6.05% GS 2019 FEB)"
 
@@ -160,7 +160,7 @@ N036 · It is called NDS-OM, Negotiated Dealing System, Order Matching.
 
 > 1 C: "NDS-OM = NEGOTIATED DEALING SYSTEM, ORDER MATCHING"
 
-N037 · It belongs to the Reserve Bank. And CCIL makes sure that money and papers really change hands.
+N037 · It belongs to the Reserve Bank. And CCIL, the Clearing Corporation of India Limited, makes sure that money and papers really change hands.
 
 > 1 C: "OWNED by RBI · settled through CCIL"
 
@@ -180,7 +180,7 @@ N041 · A bond that is bought today is delivered on the next working day. You kn
 
 > 1 C: "SETTLEMENT: T+1"
 
-N042 · Then there is a market for bonds that are not born yet. The auction is announced, but nothing is issued. People trade already, for the case that it is issued. That is when issued.
+N042 · Then there is a market for bonds that are not born yet. The auction is announced, but nothing is issued. People start trading it in advance, on the condition that it actually gets issued. That is the when issued market.
 
 > 1 C: "WHEN ISSUED: trading BEFORE the security is issued"
 
@@ -218,7 +218,7 @@ N050 · On Monday.
 
 ## The auction
 
-N051 · Now we buy. The auction runs on the machine of the Reserve Bank, e-Kuber. Do not mix the two. New bonds come on e-Kuber, old bonds change hands on NDS-OM.
+N051 · Now let us see how new bonds are bought. The auction runs on the Reserve Bank's platform, e-Kuber. Do not mix the two. New bonds come on e-Kuber, old bonds change hands on NDS-OM.
 
 > 1 C: "AUCTION: e-KUBER · later trading: NDS-OM"
 
@@ -242,7 +242,7 @@ N056 · Dutch, all the same. French, each their own.
 
 > 1 C: "DUTCH = same · FRENCH = own"
 
-N057 · And Mr Wadhwa, what should he bid? He knows nothing about yields. He need not. He says only how much he wants, and gets the price that comes out. This is non-competitive bidding.
+N057 · And Mr Wadhwa, what should he bid? He knows nothing about calculating yields or bidding prices. He need not. He says only how much he wants, and gets the price that comes out. This is non-competitive bidding.
 
 > 1 C: "NON-COMPETITIVE BIDDING: only the AMOUNT, no price"
 
@@ -360,7 +360,7 @@ N084 · The end.
 
 ## From memory
 
-N085 · Give the glass back, you do not need it now. Which two days are there when a holiday comes in between?
+N085 · Give the glass back, you do not need it now. If a holiday falls on the payment day, when does the interest come, and when does the principal come?
 
 > 1 M: GOVERNMENT SECURITIES → KINDS: T-bills, dated 3 to 50 years, State securities, STRIPS · half-yearly interest, Rs 10,000 → NAME: rate + GS + end year → HOLIDAY: interest next, maturity previous → TRADE: NDS-OM (RBI), T+1, When Issued only long for NRIs → AUCTION: e-Kuber, Dutch same, French own, 5% and 10% · H: 12 s
 

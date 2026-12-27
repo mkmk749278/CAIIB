@@ -48,7 +48,7 @@ N009 · Who watches them? The Reserve Bank, not SEBI.
 
 > 1 C: "REGULATOR: RBI, not SEBI"
 
-N010 · There are two kinds. Some are companies of their own, the standalone primary dealers. By law they are finance companies, and they always sit in the middle layer.
+N010 · There are two kinds. Some are companies of their own, the standalone primary dealers. By law they are non-banking finance companies, and under RBI's layer rules they always sit in the middle layer.
 
 > 1 C: "STANDALONE PRIMARY DEALER (SPD) = NBFC, always MIDDLE LAYER"
 
@@ -60,7 +60,7 @@ N012 · A company of its own needs a net owned fund of a hundred and fifty crore
 
 > 1 C: "SPD: net owned fund Rs 150 CRORE (core) · Rs 250 CRORE (with other business)"
 
-N013 · Its capital must be fifteen per cent of its risks.
+N013 · Its capital must be at least fifteen per cent of its risk-weighted assets.
 
 > 1 C: "Capital ratio (CRAR): 15%"
 
@@ -134,7 +134,7 @@ N030 · And FEDAI, which sounds alike, is the club for foreign exchange, and for
 
 > 1 C: "FEDAI: foreign exchange, 1958"
 
-N031 · Earlier it also published the daily rates of the market. For the main ones this is done today by another company, FBIL. FIMMDA still gives the extra for company bonds.
+N031 · Earlier it also published the daily rates of the market. For the main ones this is done today by another company, FBIL, Financial Benchmarks India. FIMMDA still publishes the extra margin on company bonds.
 
 > 1 C: "Benchmarks (MIBOR, G-Sec yields): now FBIL · corporate bond spreads: FIMMDA"
 
@@ -180,7 +180,7 @@ N041 · He can hold it alone or with his wife, and he can name two people who ge
 
 > 1 C: "Single or JOINT · up to 2 NOMINEES"
 
-N042 · Who may open one? Only people of flesh and blood. An Indian abroad may, too. A company may not.
+N042 · Who may open one? Only individual persons, including an Indian living abroad. A company may not.
 
 > 1 C: "INDIVIDUALS, also eligible NRIs · NO companies"
 
@@ -238,11 +238,11 @@ N055 · And if two traders deal in such a bond, they must report it to the excha
 
 > 1 C: "Trades reported within 15 MINUTES, to stock exchanges"
 
-N056 · May a primary dealer buy them? Yes, with two fences. The bond must have a rating.
+N056 · May a primary dealer buy them? Yes, with two conditions. First, the bond must have a credit rating.
 
 > 1 C: "PRIMARY DEALER: only RATED bonds"
 
-N057 · And of this part of its money at most ten per cent may be in bonds that are not listed.
+N057 · And out of its non-government bond holdings, at most ten per cent may be in bonds that are not listed.
 
 > 1 C: "UNLISTED: up to 10% of its non-government bonds"
 
@@ -376,7 +376,7 @@ N088 · Ten crore.
 
 ## Five questions, the way the paper asks them
 
-N089 · While Mr Wadhwa looks for his password, five more. First. Which two duties has a primary dealer?
+N089 · While Mr Wadhwa looks for his password, five more. First. What are the two duties of a primary dealer?
 
 > 1 C: "1. Primary dealer: two duties?" · H: 9 s
 
@@ -430,7 +430,7 @@ N101 · And how much can a dealer borrow from companies?
 
 > 1 C: "SPD: ICD limit?" · H: 6 s
 
-N102 · A hundred and fifty per cent of its own funds.
+N102 · A hundred and fifty per cent of its net owned fund.
 
 > 1 C: "150% of NET OWNED FUND"
 
