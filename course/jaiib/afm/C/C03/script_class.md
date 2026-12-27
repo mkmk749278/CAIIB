@@ -70,7 +70,7 @@ N014 · Both in the profit and loss account, like profit and sales. A profit and
 
 > 1 C: "both from the PROFIT AND LOSS: gross profit, net profit ratio"
 
-N015 · And one figure from here, one from there. A composite ratio. Sales come from one paper, stock from the other.
+N015 · And if one figure comes from the balance sheet and the other from the profit and loss account, that is a composite ratio: sales from one statement, stock from the other.
 
 > 1 C: "one from EACH: COMPOSITE (mixed): turnover ratios, return on capital"
 
@@ -100,7 +100,7 @@ N021 · Can she pay her bills this month? Liquidity. Current ratio and quick rat
 
 > 1 C: "1. LIQUIDITY: CURRENT RATIO, QUICK RATIO"
 
-N022 · Can she carry her debts for years? Solvency, also called leverage. Debt to equity, and the two coverage ratios.
+N022 · Can she carry her debts for years? Solvency, also called leverage: debt to equity, and the two coverage ratios, interest coverage and debt service coverage.
 
 > 1 C: "2. SOLVENCY (LEVERAGE): DEBT-EQUITY · DEBT TO TOTAL ASSETS · INTEREST COVERAGE · DEBT SERVICE COVERAGE (DSCR)"
 
@@ -170,7 +170,7 @@ N038 · But it shows only the fever, not the illness.
 
 > 1 C: "shows SYMPTOMS, not CAUSES"
 
-N039 · In banking practice, the Reserve Bank also links three exam rules to these credit checks: first, if a bank lends to a real estate investment trust, a REIT, its board must fix its own minimum debt service coverage ratio.
+N039 · Before we look at where ratios can mislead you, note three Reserve Bank credit rules that exams link to these checks: first, if a bank lends to a real estate investment trust, a REIT, its board must fix its own minimum debt service coverage ratio.
 
 > 1 C: "lending to REITs / InvITs: BOARD-APPROVED policy with DSCR benchmark"
 
@@ -208,7 +208,7 @@ N047 · It is a limitation of ratios, and it is asked a lot. Against it you look
 
 > 1 C: "check: AVERAGES · cash flow · April"
 
-N048 · Second, the old prices. A factory from nineteen ninety stands in the books for almost nothing. So its sales look huge compared to the small book value of the factory.
+N048 · Second, historical cost, or old prices. A factory from nineteen ninety stands in the books for almost nothing, so its sales look huge compared to the small book value of the factory.
 
 > 1 C: "HISTORICAL COST: ignores INFLATION: old assets look too productive"
 
@@ -278,13 +278,13 @@ N064 · And the owner inside looks at the turnover of stock and the operating ra
 
 > 1 C: "MANAGEMENT → TURNOVER ratios, OPERATING RATIO, return on capital"
 
-N065 · If a bank lends to a housing finance company, it looks at long-term debt to equity, at its past track record, and at how well that company recovers its own loans.
+N065 · Similarly, when a bank lends to a housing finance company, it looks at long-term debt to equity, its past track record, and how well that company recovers its own loans.
 
 > 1 C: "loan to a HOUSING FINANCE company: LONG-TERM DEBT-EQUITY · track record · RECOVERY"
 
 ## Sirkazhi, Uppanar Bank
 
-N066 · Now let us test you between two rivers and a temple tank. At Uppanar Bank in Sirkazhi, Renuka divides, and Haneef asks.
+N066 · Now let us test these rules at a branch between two rivers and a temple tank. At Uppanar Bank in Sirkazhi, Renuka divides, and Haneef asks.
 
 > 1 C: "Uppanar Bank, Sirkazhi"
 
@@ -330,7 +330,7 @@ N076 · No. Of the profit and loss account.
 
 ## Five questions, the way the paper asks them
 
-N077 · Sankari still waits outside with her folder, so let us be quick. First. Which ratios show whether a firm can pay in the short term?
+N077 · Sankari still waits outside with her folder, so let us do five quick questions. First. Which ratios show whether a firm can pay in the short term?
 
 > 1 C: "1. SHORT-TERM paying power: which ratios?" · H: 7 s
 
@@ -372,7 +372,7 @@ N086 · The accounting policies.
 
 ## From memory
 
-N087 · Push the folder aside and draw it from your head.
+N087 · Push the folder aside and recall these two points from memory.
 
 > 1 M: RATIO: 2 related figures: proportion, %, times → by PAPER: balance sheet · profit and loss · composite → by QUESTION: LIQUIDITY · SOLVENCY · ACTIVITY · PROFITABILITY · MARKET → uses: trend, compare, warn → lies: window dressing, old prices, other policies, no quality → supplier: liquidity · term lender: DSCR · investor: ROE, P/E
 

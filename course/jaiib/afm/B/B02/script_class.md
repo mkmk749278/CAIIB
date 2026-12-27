@@ -104,7 +104,7 @@ N022 · Debit prepaid insurance, credit insurance. So in the insurance account, 
 
 > 1 C: "PREPAID Insurance Dr 9,000 → To Insurance 9,000"
 
-N023 · Traditional accounting rules call it a personal account, because it stands for a person who owes us something.
+N023 · Traditional accounting rules classify prepaid expenses as a representative personal account, because it stands for a person who owes us a service.
 
 > 1 C: "PREPAID EXPENSE = (representative) PERSONAL account"
 
@@ -116,11 +116,11 @@ N025 · Debit accrued rent, credit rent.
 
 > 1 C: "Accrued Income Dr → To Income"
 
-N026 · Fourth paper. A hotel has already paid two thousand for April. She has the money, but not earned it.
+N026 · Fourth paper. A hotel has already paid two thousand for April. She has the money, but has not earned it yet, this is income received in advance.
 
 > 1 C: "Income received IN ADVANCE (unearned): − INCOME · ?"
 
-N027 · It comes out of the income. And on which side of the balance sheet does it stand?
+N027 · We deduct it from this year's income. And on which side of the balance sheet does it stand?
 
 > 1 C: "… on which side of the BALANCE SHEET?" · H: 8 s
 
@@ -182,7 +182,7 @@ N041 · Now think. Prices rise all year. Which way gives the higher closing stoc
 
 > 1 C: "prices RISE: higher closing stock with FIFO or LIFO?" · H: 10 s
 
-N042 · First in, first out. The dear ones are left.
+N042 · First in, first out. The costlier ones are left in stock.
 
 > 1 C: "FIFO"
 
@@ -204,7 +204,7 @@ N046 · It is too low, by eight thousand seven hundred.
 
 ## Customers who will not pay
 
-N047 · A last pile. Her debtors owe her two lakh five thousand. One hotel has closed for good and owes five thousand of it. This money is gone.
+N047 · Now for the last adjustment: bad debts. Her debtors owe her two lakh five thousand, and one hotel that owes five thousand has closed for good. This money is gone.
 
 > 1 C: "Debtors 2,05,000 · hotel closed: 5,000 is LOST"
 
@@ -282,7 +282,7 @@ N065 · Out of the income, and to the liabilities.
 
 > 1 C: "− INCOME · LIABILITY (income in advance)"
 
-N066 · One more exam favourite before we finish: commission after charging commission. Suppose he pays his manager ten per cent of the profit left after that commission, and profit before commission is two lakh twenty thousand.
+N066 · Before our quick revision, here is one more exam-favourite adjustment: manager's commission after charging commission. Suppose the dealer pays his manager ten per cent of the profit left after that commission, and profit before commission is two lakh twenty thousand.
 
 > 1 C: "Profit 2,20,000 before commission · 10% of the profit AFTER commission"
 

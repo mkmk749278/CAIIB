@@ -94,7 +94,7 @@ N020 · It is counted in pieces, not in rupees. What it costs stands in the prod
 
 > 1 C: "PRODUCTION BUDGET: in UNITS · its COST: PRODUCTION COST BUDGET"
 
-N021 · It also says which quality is wanted, and later you check with it whether the target was reached.
+N021 · The production budget also notes the quality expected, and later you check against it whether the output target was reached.
 
 > 1 C: "sets QUANTITY, QUALITY → then VARIANCES"
 
@@ -232,7 +232,7 @@ N053 · The approval.
 
 ## From zero
 
-N054 · Now the favourite of the examiners. In many offices next year's budget is easy to make. You take last year's and add five per cent.
+N054 · Now the favourite of the examiners. In many offices next year's budget is easy to make, you just take last year's figures and add five per cent, which is called incremental budgeting.
 
 > 1 C: "LAST YEAR + 5%: INCREMENTAL BUDGETING"
 
@@ -260,7 +260,7 @@ N060 · No. You only start your reasons at zero.
 
 > 1 C: "NO: the REASONS start at ZERO"
 
-N061 · It has four steps. You divide the work into units about which one can decide.
+N061 · It has four steps. First, you divide the work into small parts about which management can decide, called decision units.
 
 > 1 C: "1. DECISION UNITS"
 
@@ -276,7 +276,7 @@ N064 · It suits best where nobody sees the use directly. Training, advertising,
 
 > 1 C: "best for TRAINING, ADVERTISING, RESEARCH, GOVERNMENT"
 
-N065 · For the mangoes she does not need it. There the standard card is enough. And as it means much paper, one does not do it everywhere every year.
+N065 · For routine items like mangoes she does not need it, a standard cost card is enough there. And because zero-based budgeting involves so much paperwork, firms do not do it everywhere every year.
 
 > 1 C: "much PAPERWORK · not for DIRECT MATERIAL"
 
@@ -352,7 +352,7 @@ N082 · Programme budgeting.
 
 ## Radhapuram, Melagiri Bank
 
-N083 · Now let us test you in Radhapuram, near the southern sea. At Melagiri Bank, Sulaiman dries fish and wants a loan for the rainy months, and Jothi asks for his sheets.
+N083 · Now let us step out of Sankari's workshop for one final drill at Melagiri Bank in Radhapuram, near the southern sea, where Sulaiman dries fish, wants a loan for the rainy months, and Jothi checks his budget sheets.
 
 > 1 C: "Melagiri Bank, Radhapuram"
 

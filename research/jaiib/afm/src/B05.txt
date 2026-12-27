@@ -14,14 +14,14 @@ What changes from glass to glass? Only a few things. Who owns, who pays when it 
 Under the first glass is Sankari today, running the business alone, a sole proprietorship. She and her business are one before the law. If the business cannot pay, the bank can take her house. || SOLE OWNER: owner = business · UNLIMITED liability
 Under the second glass she would have a partner, let us say Marimuthu. They agree to share the profits of a business, and it is run by all of them, or by one for all. || PARTNERSHIP (Indian Partnership Act, 1932): persons who AGREE to SHARE PROFITS, business run by all or by any for all
 By one for all, that is the dangerous part. If Marimuthu orders ten tons of salt tonight, Sankari owes for it too. || each partner acts for ALL
-And with everything she has. Each partner is liable for all debts of the firm, together with the others and also alone. || liability: UNLIMITED, JOINT AND SEVERAL
+And with everything she has, meaning unlimited liability: each partner is liable for all debts of the firm, jointly with the others and also individually. || liability: UNLIMITED, JOINT AND SEVERAL
 The law does not see the firm as a person of its own. The firm is only the people in it. || the firm: NO separate legal entity
 Two people are enough. And how many can it be at most? || PARTNERS: minimum 2 · maximum? || 7
 Fifty. Even though this is a partnership, the Companies Act gives the government power to cap it up to one hundred, and the rule in force says fifty. || maximum 50 (Rules of 2014) · ceiling in the Act: 100
 Old books say ten or twenty. Those are gone. || old: 10, 20 ✗
 What they agree on, they write down. This paper is the partnership deed. Who gets what part, who works, who gets a salary. || PARTNERSHIP DEED: the written agreement
 And if they have written nothing? Then the law helps. Profits are shared equally. Nobody gets a salary, and nobody gets interest on capital. || deed SILENT: profits EQUAL · no salary · no interest on capital
-That is the Indian Partnership Act of nineteen thirty-two. And the law for the other one, the LLP, is from two thousand eight. || INDIAN PARTNERSHIP ACT, 1932 · LLP ACT, 2008
+All of these partnership rules come from the Indian Partnership Act of nineteen thirty-two, while the limited liability partnership we will see next has its own law from two thousand eight. || INDIAN PARTNERSHIP ACT, 1932 · LLP ACT, 2008
 But if a partner lent money to the firm, he gets six per cent. || loan by a partner: 6% a year
 One brother put in ninety thousand, the other ten thousand, and nothing was written. How do they share the profit? || Capital 90,000 and 10,000 · NO deed: profit shared how? || 8
 Equally. || EQUALLY
@@ -36,7 +36,7 @@ In the partnership firm. || PARTNERSHIP FIRM
 ## The company
 Now the fourth glass. A company is a person too, but one that nobody can shake hands with. The law has made it. An artificial legal person. || COMPANY = ARTIFICIAL LEGAL PERSON, separate from its members
 It can own a house, sign a contract, go to court. In its own name. || owns, signs, sues in its OWN name
-Only a citizen it is not, so it cannot vote. || a person, but not a CITIZEN
+However, a company is not a citizen, so it cannot vote. || a person, but not a CITIZEN
 Its owners come and go. They die, they sell. It lives on. Perpetual succession. || PERPETUAL SUCCESSION
 And if it fails? You bought a share for ten rupees and have paid six. How much can they still ask from you? || Share Rs 10 · paid Rs 6 · company fails: you still owe? || 8
 Four rupees. Only what is still unpaid on your share. || only the UNPAID amount: Rs 4
@@ -47,7 +47,7 @@ Which forms of business are persons of their own before the law? || SEPARATE LEG
 The company, and the L-L-P. || COMPANY · LLP
 ## Sorted by birth
 Now the kinds. The exam sorts them in four ways, and it always asks, on what basis? || KINDS: on what BASIS?
-First, by birth, how did it come into the world? The oldest way was a letter from a king or a queen. A royal charter. || 1. by INCORPORATION: a) CHARTERED: by ROYAL CHARTER
+First, on the basis of incorporation, or how the company came into the world. The oldest way was a letter from a king or a queen, a royal charter. || 1. by INCORPORATION: a) CHARTERED: by ROYAL CHARTER
 You know the most famous one. It came for pepper, and stayed for two hundred years. || EAST INDIA COMPANY
 The British East India Company. So which type was it, by birth? || EAST INDIA COMPANY by incorporation: which type? || 7
 A chartered company. And because its capital came from many people pooling their money together, it belongs to the broader family called joint-stock companies. || CHARTERED COMPANY · also a JOINT-STOCK COMPANY
@@ -69,13 +69,14 @@ Fifty-one per cent. || 51%
 ## Private, public, one person
 The fourth basis is the one that Marimuthu needs. How many people, and how open is the door? || 4. by MEMBERSHIP
 A private company keeps its door half closed. Three things stand in its rules. The shares cannot be sold freely. The number of members is limited. And it may not ask the public for money. || PRIVATE: 1. RESTRICTS transfer of shares 2. LIMITS members to 200 3. NO invitation to the PUBLIC
-Limited means, from two to two hundred members, and workers who hold shares are not counted. || PRIVATE: 2 to 200 members, EMPLOYEE members not counted
+Limited means from two to two hundred members, and employees who hold shares are not counted in that limit. || PRIVATE: 2 to 200 members, EMPLOYEE members not counted
+And its name ends with the words Private Limited. || name ends: PRIVATE LIMITED
 Every company that is not private is public. As simple as that. || PUBLIC = a company that is NOT private
 It needs at least seven members, and there is no highest number. || PUBLIC: at least 7, no maximum
 But if a private company is the subsidiary of a public one, it counts as public as well. || subsidiary of a PUBLIC company → treated as PUBLIC
 And since twenty thirteen one person alone can have a company. One person company, O-P-C. It is a kind of private company. || ONE PERSON COMPANY (OPC): 1 member, a kind of PRIVATE company
 But who takes over, when this one person dies? That is why a second name must be written down from the beginning. The nominee, who has agreed in writing. || + 1 NOMINEE, with written consent, named in the MEMORANDUM
-Outside those four ways, remember two extra special types. A company that serves a good purpose and shares out no profit is a section eight company. And one that sleeps, made for a future project, or doing no business for two years, is a dormant company. || SECTION 8: not for profit · DORMANT: future project, or no business for 2 years
+Outside those four ways, remember two extra special types. A company set up for a charitable or non-profit purpose that distributes no profit is a section eight company. And an inactive company, made for a future project or doing no business for two years, is a dormant company. || SECTION 8: not for profit · DORMANT: future project, or no business for 2 years
 Can you sell your shares in a private company freely to anybody? || PRIVATE company: shares freely transferable? || 7
 No. || NO: RESTRICTED
 ## Pulpally, Kabani Commercial Bank

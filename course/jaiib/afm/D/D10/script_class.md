@@ -14,7 +14,7 @@ N001 · Hold the jar against the light. You see mango, oil, glass. You know who 
 
 > 1 C: "in the JAR: MANGO, OIL, GLASS · not in it: LIGHT, RENT"
 
-N002 · With this difference we begin. Then we ask which costs grow when more jars are made. Then where a cost arises. And at the end, which way of counting suits which trade.
+N002 · With this difference we begin. Then we ask which costs grow when more jars are made and which ones matter for decisions, then where a cost arises, and finally which costing methods, techniques, and standards suit each trade.
 
 > 1 C: "DIRECT or INDIRECT → FIXED or VARIABLE → WHERE → METHOD"
 
@@ -52,7 +52,7 @@ N010 · Nine thousand rupees. Rent and light stay outside.
 
 > 1 C: "6,000 + 2,400 + 600 = Rs 9,000"
 
-N011 · And if you leave out the material, but take the overheads of the workshop, you get another number. It is what you pay to turn mangoes into pickle.
+N011 · And if you leave out the direct material, and add the direct labour, direct expenses, and workshop overheads together, you get another number, what you pay to turn mangoes into pickle.
 
 > 1 C: "CONVERSION COST = DIRECT LABOUR + DIRECT EXPENSES + FACTORY OVERHEADS"
 
@@ -78,7 +78,7 @@ N016 · The overheads have three pots, and it depends on what the money was for.
 
 > 1 C: "OVERHEADS by FUNCTION"
 
-N017 · For making, that is the factory pot. For leading and writing, the administration pot. For selling and delivering, the third one.
+N017 · For making, that is the factory pot. For leading and writing, the administration pot. And for selling and delivering, the third pot, selling and distribution overheads.
 
 > 1 C: "FACTORY · ADMINISTRATION · SELLING AND DISTRIBUTION"
 
@@ -390,11 +390,11 @@ N091 · The first is about sorting costs. The second about capacity, and the thi
 
 > 1 C: "CAS-1: CLASSIFICATION · CAS-2: CAPACITY · CAS-3: PRODUCTION OVERHEADS"
 
-N092 · The fourth is about the cost of production, the sixth about material, and the seventh about employees.
+N092 · For the exam, just remember a few key numbers: number four is cost of production, number six is material, and number seven is employees.
 
 > 1 C: "CAS-4: COST OF PRODUCTION · CAS-6: MATERIAL · CAS-7: EMPLOYEES"
 
-N093 · Number twenty-four is about revenue in the cost statements, and the newest about the value of the stock.
+N093 · At the end of the list, number twenty-four is about revenue in the cost statements, and the newest one, number twenty-five, is about the value of stock.
 
 > 1 C: "CAS-24: REVENUE in cost statements · CAS-25: INVENTORY"
 
@@ -408,7 +408,7 @@ N095 · Number one.
 
 ## Lalgudi, Korayar Bank
 
-N096 · Now let us test you in Lalgudi, among the banana fields. At Korayar Bank, Kaleel has the papers of three borrowers, and Karpagam asks him, faster and faster.
+N096 · Now let us step out of Sankari's workshop and practise at Korayar Bank in Lalgudi, among the banana fields, where Kaleel has the papers of three borrowers and Karpagam asks him, faster and faster.
 
 > 1 C: "Korayar Bank, Lalgudi"
 

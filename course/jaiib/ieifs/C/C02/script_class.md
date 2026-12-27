@@ -1,6 +1,6 @@
 # C02 · "The same doctor, twice" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 24 of 24 past questions · last two fresh listeners 8 / 8 / 9 / 8 and 8 / 7 / 9 / 8 and 9 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C1.5, C1.7 (Narasimham Committees I and II; the present picture).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · rules as on 31 December 2026".
 - Story: a clinic waiting room in Itarsi: Mythili with a cough, Deshraj, Anusuya. Case: Teesta Mercantile Bank, Jalpaiguri: Pritha, Dorji.
@@ -14,7 +14,7 @@ N001 · No, it is only a cough, Mythili's, and the doctor is late. So we hold ou
 
 > 1 C: "JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · Rules as on 31 December 2026"
 
-N002 · I asked who wrote the plan for the banks twice. M Narasimham. He had been governor of the Reserve Bank. In ninety-one he examined the banks like a doctor. And in ninety-eight he came for the second visit.
+N002 · Who wrote the reform plan for Indian banks not once, but twice? M Narasimham, a former governor of the Reserve Bank. In ninety-one he examined the banks like a doctor. And in ninety-eight he came for the second visit.
 
 > 1 C: "M NARASIMHAM: 1991 and 1998"
 
@@ -28,7 +28,7 @@ N004 · More than sixty past questions come from here, so today we take only thi
 
 ## Why was a doctor needed?
 
-N005 · In ninety-one the banks were ill. Of a hundred rupees, more than half was locked away by the government and the Reserve Bank.
+N005 · In nineteen ninety-one Indian banks were ill. Out of every hundred rupees in deposits, more than half was locked away by the government and the Reserve Bank.
 
 > 1 C: "1991: more than HALF of deposits locked in CRR and SLR"
 
@@ -136,7 +136,7 @@ N030 · Strong banks should merge with strong banks. Not a strong one with a wea
 
 > 1 C: "MERGE STRONG with STRONG"
 
-N031 · And government bonds are not without risk either. So a bank should keep two and a half per cent of capital against their price as well.
+N031 · And government bonds are not without risk either, because their market prices can fall when interest rates change. So a bank should keep two and a half per cent of capital against their price risk as well.
 
 > 1 C: "MARKET RISK on GOVERNMENT BONDS: 2.5% weight"
 
@@ -152,7 +152,7 @@ N034 · This too was not done. The law wants at least fifty-one per cent even to
 
 > 1 C: "Not done: the law keeps 51%"
 
-N035 · And in that same reform wave, to manage daily cash in the banking system, the Liquidity Adjustment Facility with repo and reverse repo started in June two thousand.
+N035 · And in that same reform wave, to help RBI manage daily cash in the banking system, the Liquidity Adjustment Facility, using repo and reverse repo, started in June two thousand.
 
 > 1 C: "LIQUIDITY ADJUSTMENT FACILITY: June 2000"
 
@@ -270,7 +270,7 @@ N062 · Padmanabhan.
 
 ## And how is the patient today?
 
-N063 · Now coming back to Narasimham's prescriptions, did the doctor help? Of twenty-seven government banks there are twelve today.
+N063 · Now coming back to Narasimham's prescriptions, did the doctor help? Following his merger vision, out of twenty-seven government banks there are twelve left today.
 
 > 1 C: "PUBLIC SECTOR BANKS: 27 → 12"
 
@@ -292,7 +292,7 @@ N067 · State Bank, HDFC Bank and ICICI Bank.
 
 ## Jalpaiguri, Teesta Mercantile Bank
 
-N068 · Now let us test this with some old newspaper cuttings. In Jalpaiguri, Pritha reads them out at Teesta Mercantile Bank, and Dorji says the year. You are Dorji.
+N068 · Now let us step out of the waiting room for a quick drill with some old newspaper cuttings at Teesta Mercantile Bank in Jalpaiguri, where Pritha reads them out and Dorji calls the year. You are Dorji.
 
 > 1 C: "Teesta Mercantile Bank, Jalpaiguri"
 

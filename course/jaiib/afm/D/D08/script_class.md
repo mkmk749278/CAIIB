@@ -1,6 +1,6 @@
 # D08 · "Sankari gets her part back" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 19 of 19 past questions · last two fresh listeners 7 / 7.5 / 9 / 8 and 8 / 8 / 9 / 9 and 8 / 8 / 9 / 8 (clarity, flow, exam, keep watching)
 - Syllabus: D2.2 (registration, composition, time and place of supply, input tax credit, zero-rated supply, returns).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module D · May / June 2027 · rules as on 31 December 2026". CGST Act, 2017, sections 2(6), 8, 10, 12, 13, 16, 22, 24, 37, 39, 44, 49, 50; IGST Act, 2017; CGST Rules, rule 80; Notification 10/2017-Integrated Tax.
 - Story: Kuttalam and Tenkasi: Sankari, Marimuthu, Thenmozhi, Kabir, auditor Mr Ganapathy. Case: Meykarungulam (Kovilur Bank): Pandiyan, Kathija.
@@ -32,7 +32,7 @@ N005 · Anyone who supplies services, or goods and services together, must regis
 
 > 1 C: "SERVICES or MIXED: above Rs 20 LAKH"
 
-N006 · In some States, mostly in the hills, both lines are lower. Twenty for goods, and ten for services. Fourteen past questions asked for these four numbers.
+N006 · In some special category States, mostly in the hills, both limits are lower: twenty lakh for goods, and ten lakh for services. Fourteen past questions asked for these four numbers.
 
 > 1 C: "SPECIAL CATEGORY STATES: 20 · 10 LAKH"
 
@@ -74,7 +74,7 @@ N015 · No. That is below every line.
 
 ## The simple way
 
-N016 · For smaller businesses there is a simple way, the composition scheme. A small fixed rate on the turnover, and little paper.
+N016 · For smaller businesses there is a simpler option, the composition scheme: a small fixed tax rate on turnover, and much less paperwork.
 
 > 1 C: "COMPOSITION SCHEME: small FLAT RATE"
 
@@ -86,7 +86,7 @@ N018 · They pay once in a quarter, and send one return a year.
 
 > 1 C: "PAY every QUARTER · one RETURN a year"
 
-N019 · But there is a price for it. They may not write GST on the bill, and they get nothing back.
+N019 · But there is a catch: they may not charge GST on the bill, and they cannot claim any credit for the GST they paid on their own purchases.
 
 > 1 C: "no GST on the BILL · no INPUT TAX CREDIT"
 
@@ -174,7 +174,7 @@ N039 · And a fifth rule comes later. She must pay the supplier within one hundr
 
 > 1 C: "PAY the SUPPLIER within 180 DAYS, or ITC goes back + INTEREST"
 
-N040 · There is an order as well. The credit from IGST must be used up first, and only then the two others.
+N040 · There is a set-off order as well: the credit from IGST must be used up first, and only then CGST and SGST.
 
 > 1 C: "use IGST credit FIRST"
 
@@ -212,7 +212,7 @@ N048 · Zero-rated.
 
 ## Two things in one box
 
-N049 · At Deepavali Sankari sells a gift box, with pickle, a steel spoon and a candle. One price. Which rate?
+N049 · Now, what if a seller bundles different items together? At Deepavali, Sankari sells a gift box with pickle, a steel spoon and a candle for one price. Which rate applies?
 
 > 1 C: "GIFT BOX: one PRICE, several GOODS"
 
@@ -246,7 +246,7 @@ N056 · The second is G-S-T-R three B. It is the summary, and with it the money 
 
 > 1 C: "GSTR-3B: SUMMARY + PAYMENT: 20th"
 
-N057 · Whoever has a turnover up to five crore may choose to send both only once a quarter. The first then on the thirteenth. In older papers the line stood at one and a half crore.
+N057 · Whoever has a turnover up to five crore may choose to file both returns quarterly, with G-S-T-R one due on the thirteenth. In older papers that limit stood at one and a half crore.
 
 > 1 C: "up to Rs 5 CRORE: QUARTERLY, GSTR-1 on the 13th (QRMP) · old Rs 1.5 CRORE"
 

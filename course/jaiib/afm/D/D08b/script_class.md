@@ -70,7 +70,7 @@ N014 · So here it is Kerala, and IGST stands on the bill.
 
 > 1 C: "KERALA → IGST"
 
-N015 · Only if the bank has no address of him, the place of the branch counts.
+N015 · Only if the bank has no address on record for him, the place of the branch counts.
 
 > 1 C: "no ADDRESS: the BRANCH"
 
@@ -84,7 +84,7 @@ N017 · CGST and SGST.
 
 ## The buyer pays the tax
 
-N018 · Now turn the thing round. Normally the seller collects the tax and sends it. This is the forward charge.
+N018 · Now let us flip the rule around. Normally the seller collects the tax and sends it. This is the forward charge.
 
 > 1 C: "FORWARD CHARGE: the SUPPLIER pays"
 
@@ -104,7 +104,7 @@ N022 · And here is the point that the paper likes. This tax must be paid in cas
 
 > 1 C: "pay in CASH, never with ITC"
 
-N023 · Not in banknotes, of course. It means money from the electronic cash ledger.
+N023 · Not in banknotes, of course. It means paying from your online cash balance on the GST portal, called the electronic cash ledger.
 
 > 1 C: "ELECTRONIC CASH LEDGER"
 
@@ -180,7 +180,7 @@ N040 · Half.
 
 ## A lease
 
-N041 · One more banking case: leasing versus hire purchase. A machine that is only rented out is a service, and GST applies on each rental payment.
+N041 · Before we leave bank transactions, look at one more case: leasing versus hire purchase. A machine that is only rented out is a service, and GST applies on each rental payment.
 
 > 1 C: "OPERATING LEASE, RENT: supply of SERVICES, GST on the RENTALS"
 
@@ -264,7 +264,7 @@ N060 · For fraud it is the whole tax once again.
 
 > 1 C: "FRAUD: 100% of the TAX"
 
-N061 · And with really large sums there is prison. Above one crore up to one year. Above two crore up to three. Above five crore up to five years.
+N061 · And when the tax evaded is very large, there is prison. Above one crore, up to one year. Above two crore, up to three. Above five crore, up to five years.
 
 > 1 C: "PRISON: > 1 CRORE: 1 YEAR · > 2: 3 YEARS · > 5: 5 YEARS"
 

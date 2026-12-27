@@ -150,19 +150,19 @@ One point two five.
 
 And her working capital, the day-to-day money tied up in running the business, is three lakh. Fifteen divided by three is five times, which is the working capital turnover.
 
-Here you use sales on top, because sales come from all assets working together. Only stock turnover uses cost.
+Here you use net sales, sales after taking out returns, on top, because sales come from all assets working together. Only stock turnover uses cost.
 
 Which figure is on top for the working capital turnover? (pause 6 seconds)
 
 The net sales.
 
-Now let us test you at the coast of the salt pans. At Malattar Bank in Kadaladi, Regina looks at a salt trader, and Faizal calculates.
+Now let us test these ratios on a real branch case at the coast of the salt pans. At Malattar Bank in Kadaladi, Regina looks at a salt trader, and Faizal calculates.
 
 Gross sales twenty-eight lakh fifty thousand. Cash sales three lakh fifty thousand, returns one lakh. The net credit sales? (pause 11 seconds)
 
 Twenty-four lakh.
 
-Debtors and bills were two lakh twenty thousand at first and three lakh at last. The average? (pause 9 seconds)
+Debtors and bills were two lakh twenty thousand at the start of the year and three lakh at the end. The average? (pause 9 seconds)
 
 Two lakh sixty thousand.
 

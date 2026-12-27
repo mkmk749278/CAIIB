@@ -60,7 +60,7 @@ Now what about return on equity, the return for Sankari alone? For that we take 
 One lakh fifty thousand divided by five lakh? || 1,50,000 ÷ 5,00,000 = ? || 8
 Thirty per cent. That is Sankari's return on equity, or ROE. || 30%
 Why is thirty more than twenty-six? Because our money costs her less than it earns for her. The difference goes to her. || borrowed money costs LESS than 26.67% → more for the OWNER
-Our loan costs fifteen per cent, and the business earns more than twenty-six, that is good leverage. If the business earned only ten, the loan would eat into her own return. || return ABOVE the cost of debt: ROE rises · BELOW: ROE falls
+Our loan costs fifteen per cent, and the business earns more than twenty-six; using borrowed money to lift her own return like this is good leverage. If the business earned only ten, the loan would eat into her own return. || return ABOVE the cost of debt: ROE rises · BELOW: ROE falls
 Ten lakh put into a project, and one lakh fifty thousand of profit. The return on investment? || PROFIT 1,50,000 ÷ INVESTMENT 10,00,000 = ? || 8
 Fifteen per cent. || 15%
 Which financial statements do you need for it? || RETURN ON INVESTMENT: which statements? || 7
@@ -76,7 +76,7 @@ So a jeweller earns with the margin, a vegetable shop with the speed, and a bank
 Margin five per cent, turnover two, multiplier two. The return on equity? || 5% × 2 × 2 = ? || 9
 Twenty per cent. || 20%
 ## Adimali, Perinjankutty Bank
-Now let us test you between cardamom and waterfalls. At Perinjankutty Bank in Adimali, Lissy reads the accounts of two spice shops, and Nazar has the calculator. || Perinjankutty Bank, Adimali
+Now let us test these ratios on a real branch case between cardamom and waterfalls. At Perinjankutty Bank in Adimali, Lissy reads the accounts of two spice shops, and Nazar has the calculator. || Perinjankutty Bank, Adimali
 Shop one, sales eight lakh, cost six lakh. The gross profit ratio? || SALES 8 · COST 6 lakh: GROSS PROFIT RATIO? || 8
 Twenty-five per cent. || 2 ÷ 8 = 25%
 Its operating expenses are one lakh twenty thousand. The operating profit ratio? || OPERATING EXPENSES 1,20,000: OPERATING PROFIT RATIO? || 11

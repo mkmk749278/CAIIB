@@ -74,7 +74,7 @@ N015 · They belong to them. A balance sheet without its notes is not complete.
 
 > 1 C: "5. EXPLANATORY NOTES: an INTEGRAL part"
 
-N016 · Notes break up each figure, name the accounting policies, and tell what stands in no column.
+N016 · Notes break down each figure, state the accounting policies, and disclose important items that do not appear in any column.
 
 > 1 C: "notes: break-up · POLICIES · DISCLOSURES"
 
@@ -126,7 +126,7 @@ N027 · No. In hundreds, thousands, lakhs or millions.
 
 ## If a rule was broken
 
-N028 · Arul coughs on the telephone. Once we did not follow an accounting standard, he says. We had a reason.
+N028 · Now for a compliance rule. Arul coughs on the telephone: once we did not follow an accounting standard, he says, because we had a reason.
 
 > 1 C: "an ACCOUNTING STANDARD not followed"
 
@@ -186,7 +186,7 @@ N041 · Now Zakira brings a second report, from a steel company in Hosur. It beg
 
 > 1 C: "a report that begins with ASSETS"
 
-N042 · No. The schedule has three divisions. The first is for companies with the old standards. You know it, money sources first.
+N042 · No. Schedule Three of the Companies Act has three divisions. The first is for companies using the old standards, where equity and liabilities, the sources of money, come first.
 
 > 1 C: "DIVISION I: AS companies: EQUITY AND LIABILITIES first"
 
@@ -236,7 +236,7 @@ N053 · Before the case, let us walk through the Ind A-S numbers that the paper 
 
 > 1 C: "Ind AS 1: PRESENTATION OF FINANCIAL STATEMENTS"
 
-N054 · It names the full set, and it allows no extraordinary items. It gives no fixed form, that comes from the schedule.
+N054 · Ind A-S one names the full set of statements, allows no extraordinary items, and gives no fixed format, that layout comes from Schedule Three.
 
 > 1 C: "Ind AS 1: complete set · NO extraordinary items · no rigid FORMAT"
 
@@ -256,7 +256,7 @@ N058 · The old A-S twenty-one was simpler. More than half of the votes, or cont
 
 > 1 C: "AS 21: over 50% of VOTES, or control of the BOARD"
 
-N059 · One hundred and three is buying a business. Only one method is left, the acquisition method, and goodwill is not written off year by year. It is tested.
+N059 · Ind A-S one hundred and three covers business combinations, or buying a business. Only one method is left, the acquisition method, and goodwill is not written off year by year, it is tested for impairment.
 
 > 1 C: "Ind AS 103: BUSINESS COMBINATIONS: ACQUISITION method · goodwill: yearly IMPAIRMENT test"
 
@@ -284,11 +284,11 @@ N065 · The costs of selling are not taken off. And there are three levels. A pr
 
 > 1 C: "TRANSACTION COSTS not deducted · LEVEL 1: market price · LEVEL 2: observable inputs · LEVEL 3: own estimate"
 
-N066 · It is used for things and for papers alike, whenever another standard asks for fair value.
+N066 · It applies to both physical assets and financial instruments alike, whenever another standard asks for fair value.
 
 > 1 C: "FINANCIAL and NON-FINANCIAL items"
 
-N067 · And its neighbour one hundred and seven wants to know about the papers. How important are loans and shares for this company, and what can go wrong with them? The borrower, the cash, the market.
+N067 · And Ind A-S one hundred and seven covers disclosures for financial instruments like loans and shares, how important they are for the company, and the risks around them: credit risk, liquidity risk, and market risk.
 
 > 1 C: "Ind AS 107: FINANCIAL INSTRUMENTS: DISCLOSURES: significance + CREDIT, LIQUIDITY, MARKET RISK"
 
@@ -306,7 +306,7 @@ N070 · One hundred and ten.
 
 ## Omalur, Sarabanga Bank
 
-N071 · Now let us test you with a company that weaves carpets. At Sarabanga Bank in Omalur, Devika holds its report, and Salim asks.
+N071 · Now let us put Arul on hold for a minute and test these rules on a carpet-weaving company at Sarabanga Bank in Omalur, where Devika holds its report and Salim asks the questions.
 
 > 1 C: "Sarabanga Bank, Omalur"
 

@@ -13,6 +13,7 @@ Halke had a number beside his name, seven hundred and forty. That is a score, fo
 Mr Lakhera wants to put in his pension money. Can he trust the letters? To say that, we must know who writes them, what they mean, and what they do not say. || 1. What is a rating? 2. Who gives it? 3. How did it begin? 4. For whom is it good?
 ## What is a rating?
 A rating is an opinion. Somebody independent says how safe it is that you get your interest and your money back in time. || CREDIT RATING: an independent OPINION on timely payment of INTEREST and PRINCIPAL
+A high rating means that the chance of a default is low. || HIGH RATING = LOW chance of DEFAULT
 The words in the exam are degree of safety. They mean just this, repayment in time. || DEGREE OF SAFETY = timely repayment
 And now what it is not. It is not advice to buy. || NOT advice to buy, sell or hold
 It does not say whether the price of the bond will fall. And nobody has audited the books for it. || NOT about price · NOT an audit

@@ -98,7 +98,7 @@ Is it also his work that everybody comes to the factory each morning? (pause 6 s
 
 No.
 
-Before you calculate anything, three rules. The first one your grandmother knew. A rupee today is worth more than a rupee next year.
+Before Sankari calculates whether the machine is worth it, she needs three basic rules of finance. The first one your grandmother knew: a rupee today is worth more than a rupee next year.
 
 For today's rupee can work for a year. If you want to compare money from different years, you must first bring it to the same day.
 
@@ -188,7 +188,7 @@ Risk-free rate six, market eleven, beta zero point eight. Ansar calculates ten. 
 
 Right. Five times zero point eight is four, plus six.
 
-Sankari has folded the letter very small. First. Which four decisions does financial management take? (pause 9 seconds)
+Sankari has folded the letter very small, so let us do five quick questions. First. Which four decisions does financial management take? (pause 9 seconds)
 
 Investment, financing, dividend and liquidity.
 

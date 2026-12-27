@@ -8,7 +8,7 @@ The students watch a video, so a picture is on the screen while the voice speaks
 **Part 2: the fixes.** For each fault that matters, one line edit: `OLD: "<the exact sentence>"` then `NEW: "<better sentence>"` and one line why. Simple Indian English, words a teacher would say. Never change a fact, a name, a year, a count or a pause. A new line must not say, or hint at, the answer to a later question. Always give the five weakest lines, also when the scores are high: a report without any OLD / NEW edit is not counted.
 **Part 3: the pauses.** For every "(pause N seconds)": is the answer already given in the lines before it, or is the pause too short to think? List only the faults.
 
-Save your answer as `research/jaiib/tasks/github_test/answers/AFM_C17_r2b.md` on the branch `gemini/listen-2`.
+Save your answer as `research/jaiib/tasks/github_test/answers/AFM_C17_r2b.md` on the branch `gemini/listen-1`.
 
 ---
 
@@ -100,7 +100,7 @@ You may only deal with an authorised person. That is somebody to whom the Reserv
 
 For everyday current account payments, like a bill for goods, you may as a rule buy dollars. Any limits come from the central government, in consultation with the Reserve Bank.
 
-For loans and bonds across the border, the Reserve Bank lays down what is allowed, and asks the government.
+For capital account transactions, like loans and bonds across the border, the Reserve Bank lays down what is allowed, in consultation with the central government.
 
 And whoever breaks the law pays up to three times the amount. If nobody can say how much it was, up to two lakh rupees.
 
@@ -108,7 +108,7 @@ If the violation continues, the penalty can be five thousand rupees more for eac
 
 The banks that deal in foreign exchange have also had their own association since nineteen fifty-eight, FEDAI, the Foreign Exchange Dealers' Association of India, which makes the common rules for the market. It is not a regulator like the Reserve Bank.
 
-Two clock times complete this. Banks trade the dollar against the rupee from nine in the morning until half past three. And at about one o'clock the company FBIL publishes the reference rate of the day.
+Two clock times complete this. Banks trade the dollar against the rupee from nine in the morning until half past three. And at about one o'clock, FBIL, Financial Benchmarks India Limited, publishes the reference rate of the day.
 
 Somebody buys ten lakh rupees' worth of dollars in violation of FEMA. How high can the penalty be? (pause 8 seconds)
 
@@ -142,7 +142,7 @@ When the bank buys, it takes the margin off. When it sells, it puts the margin o
 
 Take a margin of zero point one per cent. For buying, eighty-four rupees minus eight point four paise gives eighty-three point nine one six rupees.
 
-For selling, let us say the margin is zero point one five per cent. Eighty-four rupees twenty paise, plus twelve point six paise.
+For selling, let us say the margin is zero point one five per cent. Eighty-four rupees twenty paise plus twelve point six paise gives eighty-four point three two six rupees.
 
 The price when the money has already arrived by wire is called the TT rate. TT stands for telegraphic transfer.
 
@@ -190,7 +190,7 @@ Ninety-eight rupees forty.
 
 An exporter has a bill for a lakh of euros. The euro is at zero point nine nine two seven dollars, and Mumbai gives two prices for the dollar. Do you take the lower or the higher one? (pause 9 seconds)
 
-The lower one, the bid, because the bank buys. In the paper it was seventy-eight point eight four five, and that made about seventy-eight lakh twenty-seven thousand rupees.
+The lower one, the bid, because the bank buys. In that past exam question, multiplying zero point nine nine two seven by the lower rate of seventy-eight point eight four five gave about seventy-eight lakh twenty-seven thousand rupees.
 
 There are people who look at such prices all day and search for a mistake. If the euro is cheaper by the direct way than over the dollar, they buy here and sell there, in the same second.
 
@@ -212,7 +212,7 @@ A father needs two thousand dollars for his daughter's college. What does he pay
 
 One lakh eighty-one thousand.
 
-The deal is on Thursday. Friday is a working day, and the weekend is free. On which day is spot? (pause 10 seconds)
+The deal is on Thursday. Friday is a working day, and Saturday and Sunday are bank holidays. On which day is spot? (pause 10 seconds)
 
 On Monday. Friday is the first working day, and Monday the second.
 

@@ -24,7 +24,7 @@ Seventeen point six per cent. || 3.6 + 14 = 17.6%
 Most companies have a third kind of money, preference shares. Nothing changes. Three weights, three costs, and add. || WACC = Wd × Kd (1 − TAX) + Wp × Kp + We × Ke
 Before you begin, look at the debt. Is its cost given before tax or after tax? If before, take the tax off first. || step 1: DEBT before tax → × (1 − TAX)
 Here is one from the paper. Equity forty per cent, at fifteen. Preference shares twenty per cent, at ten. Debt forty per cent, at eight before tax. The tax rate is thirty per cent. || EQUITY 40% at 15 · PREFERENCE 20% at 10 · DEBT 40% at 8 before tax · TAX 30%
-First the debt. Eight times zero point seven is five point six. || 8 × 0.70 = 5.6%
+First the debt. With thirty per cent tax, you keep seventy per cent of the cost, so eight times zero point seven is five point six. || 8 × 0.70 = 5.6%
 Now add. Two point two four for the debt, two for the preference shares, six for the equity. Ten point two four per cent. || 2.24 + 2.00 + 6.00 = 10.24%
 The tax touches only the debt. Not the preference shares, and not the equity. || TAX only on DEBT
 Now you, with paper. Equity fifty per cent, at sixteen. Preference ten per cent, at twelve. Debt forty per cent, at nine before tax, and the tax is twenty-five per cent. What is the WACC? || EQUITY 50% at 16 · PREFERENCE 10% at 12 · DEBT 40% at 9 before tax · TAX 25%: WACC? || 30
@@ -51,13 +51,13 @@ Let us see how much it matters. After tax, debt costs eight per cent, preference
 In the books there are forty lakh of debt, ten lakh of preference shares and fifty lakh of equity. That gives eleven point seven per cent. || BOOK: 40 · 10 · 50 lakh → 3.2 + 1.0 + 7.5 = 11.7%
 In the market the equity is worth a crore and fifty lakh. Now the total is two crore, and equity has a weight of seventy-five per cent. || MARKET: 40 · 10 · 150 lakh = 200 → 20% · 5% · 75%
 The average climbs to thirteen point three five. Because the expensive part has grown. || 1.60 + 0.50 + 11.25 = 13.35%
-Mind the reserves here. In the books you add them to the share capital. In the market price they are already inside, so never count them twice. || RESERVES: book → add to share capital · market → already in the PRICE
+Mind the reserves here, the past profits kept in the business. In book value you add them to share capital, but in the market price they are already built in, so never count them twice. || RESERVES: book → add to share capital · market → already in the PRICE
 Which weights are preferred in theory, book value or market value? || preferred: BOOK or MARKET VALUE? || 7
 Market value. || MARKET VALUE
 ## What moves it from inside and outside
 Some things push the WACC up and down, and the firm can do nothing about them. Interest rates in the market, the tax rate, inflation, and the reward that the market asks for risk. || EXTERNAL: MARKET INTEREST RATES, TAX RATE, INFLATION, MARKET RISK PREMIUM
 And three things it has in its own hands. Its capital structure, its dividends, and the projects that it chooses. || INTERNAL: CAPITAL STRUCTURE policy, DIVIDEND policy, INVESTMENT policy
-If the government raises the tax rate, what happens to the cost of debt after tax? It falls, because the shield grows. || TAX RATE rises → Kd after tax FALLS → WACC falls
+If the government raises the tax rate, what happens to the cost of debt after tax? It falls, because interest saves you tax, and that tax shield grows. || TAX RATE rises → Kd after tax FALLS → WACC falls
 Dividend policy, capital structure, investment policy, market interest rates. Which one is not internal? || NOT INTERNAL: DIVIDEND, CAPITAL STRUCTURE, INVESTMENT, MARKET INTEREST? || 9
 The market interest rates. || MARKET INTEREST RATES
 ## The next rupee
@@ -73,9 +73,9 @@ A firm has twenty lakh of kept profit, and equity is to be fifty per cent. What 
 Forty lakh. || 20 ÷ 0.5 = 40 LAKH
 ## How much should a firm invest?
 Now picture two lines on one sheet. The first plots the return of each project, highest on the left, so the line slopes down. || INVESTMENT OPPORTUNITY SCHEDULE: projects by return, FALLING
-On the second one stands the cost of the next rupee. It climbs. || WMCC: cost of the next rupee, RISING
+The second line shows the cost of each new rupee of capital, and it climbs. || WMCC: cost of the next rupee, RISING
 Where they cross, you stop. Up to there each project brings more than it costs. This is the optimal capital budget. || they CROSS = OPTIMAL CAPITAL BUDGET
-One project brings fourteen per cent, the next thirteen, and the last twelve. The money costs eleven point six at first, and then twelve point two. Does the last one get through? || 14% · 13% · 12% · the next rupee costs 12.2%: the LAST one? || 11
+One project brings fourteen per cent, the next thirteen, and the last twelve. Money costs eleven point six per cent for the first two, and twelve point two per cent for the last one. Does the last one get through? || 14% · 13% · 12% · the next rupee costs 12.2%: the LAST one? || 11
 No. Twelve is less than twelve point two. || 12% < 12.2% → REJECT
 Sometimes a firm stops earlier, because it cannot or will not raise more. That is called capital rationing. || CAPITAL RATIONING = a fixed limit
 ## One bar for everybody?
@@ -88,8 +88,8 @@ Yes. It brings more than its own cost. || YES: 9% > 7%
 ## What the issue costs
 Selling new shares or bonds costs money, for the agents, the lawyers and the printing. We call these flotation costs, or issue costs. || FLOTATION COST: underwriting, brokerage, legal, listing, printing
 So less money comes in, and each rupee that does come in costs more. || lower NET PROCEEDS → HIGHER cost
-Next year's dividend is ten rupees, the price a hundred, the growth five per cent. Without issue costs that would be fifteen. || D1 10 · P0 100 · g 5% → 15%
-But five per cent goes to the agents. Only ninety-five rupees comes in. Ten divided by ninety-five, plus five, is fifteen point five three per cent. || 10 ÷ (100 × 0.95) + 5% = 10.53 + 5 = 15.53%
+Cost of equity is next year's dividend divided by the share price, plus growth. Here, ten divided by a hundred is ten per cent, plus five per cent growth gives fifteen per cent. || D1 10 · P0 100 · g 5% → 15%
+But five per cent goes to the agents, so only ninety-five rupees comes in. Ten divided by ninety-five is ten point five three per cent, and adding five per cent growth gives fifteen point five three per cent. || 10 ÷ (100 × 0.95) + 5% = 10.53 + 5 = 15.53%
 In the formula, you multiply the price by one minus the flotation cost. || Ke = D1 ÷ [P0 × (1 − F)] + g
 Kept profit has no issue costs. Only new money from outside has them. || RETAINED EARNINGS: no FLOTATION COST
 There is also a short exam sum for flotation cost on WACC. If WACC is fifteen per cent and flotation cost is five per cent, fifteen divided by zero point nine five gives fifteen point seven nine per cent. || ADJUSTED WACC = 15 ÷ (1 − 0.05) = 15.79%

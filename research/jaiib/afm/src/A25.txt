@@ -8,7 +8,7 @@
 ===
 ## Opening
 Lower your head, the door behind the counter is small. In the shelf lie leather books with dust on them, and next to them hums a computer. Both are the books of our bank. || JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026
-Thenmozhi has learnt journal, ledger, trial balance. Now Ponnusamy says something that upsets her. A bank turns this round. We go to the customer's account first. || a shop: JOURNAL → LEDGER → TRIAL BALANCE · a bank: turned round
+Thenmozhi has learnt journal, ledger, trial balance. Now Ponnusamy says something that upsets her. A bank turns that usual order around. It does not write a journal first, it goes straight to the account of the customer. And today we see how it keeps its slips and its daily cash. || a shop: JOURNAL → LEDGER → TRIAL BALANCE · a bank: turned round
  || 1 SLIP SYSTEM · 2 VOUCHERS · 3 ENTRIES of a day
 ## Slips instead of a journal
 Imagine our counter at eleven o'clock. Thirty people wait, and each one wants to see the right balance at once. If we first wrote a journal, the last one would go home at night. || 30 people, each wants the right balance NOW
@@ -25,7 +25,7 @@ No. Daily. || WRONG: DAILY
 ## Which slip is which
 Each slip, called a voucher, has a side. Ask only one thing. What happens to the account of the customer? || VOUCHER: which side?
 He takes money out, so he has less with us. A withdrawal form, a cheque, a draft that we pay. These are debit vouchers. || DEBIT VOUCHERS: CHEQUE · WITHDRAWAL FORM · PAID DRAFT, PAY ORDER · DEBIT NOTE
-A credit voucher is for money coming into the bank or into a customer's account: a pay-in slip, a tax challan, or the application for a draft. || CREDIT VOUCHERS: PAY-IN SLIP · CHALLAN · APPLICATION for a DRAFT
+A credit voucher is for money coming into the bank or into a customer's account, for example a pay-in slip, a tax challan, or a form applying for a demand draft. || CREDIT VOUCHERS: PAY-IN SLIP · CHALLAN · APPLICATION for a DRAFT
 A challan, that is such a payment form for taxes or fees. || CHALLAN = form for paying taxes or fees
 Mr Ram puts fifty thousand into his savings account. Which voucher is it? || Ram deposits 50,000: which voucher? || 7
 A credit voucher. || CREDIT voucher
@@ -62,7 +62,7 @@ Somebody buys a draft for forty thousand and pays forty thousand two hundred in 
 The person named in the draft. Until then it is our debt. The account is called drafts payable. || Cash Dr 40,200 → To DRAFTS PAYABLE 40,000 → To COMMISSION 200
 A draft is sold. Which account is credited with the amount of the draft? || Draft sold: its amount is credited to? || 8
 Drafts payable. || DRAFTS PAYABLE
-A customer gives us a cheque on another bank. We send it for clearing. Debit clearing, credit the customer. But he can use the money only once the cheque actually clears. || CHEQUE on another bank: CLEARING Dr → Customer (usable after it is paid)
+A customer deposits a cheque drawn on another bank, and we send it for clearing: debit clearing account, credit the customer, though he can withdraw the money only once the cheque actually clears. || CHEQUE on another bank: CLEARING Dr → Customer (usable after it is paid)
 A company pays back two lakh fifty thousand of its loan, from its current account. The loan is our asset, and it becomes smaller. What is the entry? || Loan repaid 2,50,000 from the current account: entry? || 11
 Debit the current account, credit the loan account. || Current A/c Dr 2,50,000 → To LOAN A/c 2,50,000
 ## A deposit that ends too early
@@ -71,9 +71,9 @@ He gets less interest than was agreed. Let us say five per cent, after the penal
 Two thousand five hundred. || Rs 2,500
 So we debit the fixed deposit with one lakh, for this debt is over. We debit interest paid with two thousand five hundred, for that is our expense. And the customer's savings account is credited with? || Fixed Deposit Dr 1,00,000 · Interest Paid Dr 2,500 → To Customer ? || 8
 One lakh two thousand five hundred. || → To Customer 1,02,500
-And if we had already paid him too much interest, by one thousand? Then we take it back out of the deposit. Debit fixed deposit one lakh, credit interest one thousand, credit the customer ninety-nine thousand. || too much interest paid, 1,000: Fixed Deposit Dr 1,00,000 → To Interest Paid 1,000 → To Customer 99,000
+And what if we had already paid him one thousand rupees too much interest earlier? Then we recover it from the principal: debit fixed deposit one lakh, credit interest one thousand, and credit the customer's account ninety-nine thousand. || too much interest paid, 1,000: Fixed Deposit Dr 1,00,000 → To Interest Paid 1,000 → To Customer 99,000
 ## Close the cash
-Four o'clock, the grille comes down. The box had two lakh fifty thousand in the morning. Take your calculator. || Opening cash 2,50,000
+Four o'clock, the grille comes down, and it is time to tally the cash book. The box started with two lakh fifty thousand rupees in the morning, follow the numbers with me. || Opening cash 2,50,000
 Deposits in cash, one lakh eighty thousand. The draft, forty thousand two hundred. How much came in? || IN: 1,80,000 + 40,200 = ? || 9
 Two lakh twenty thousand two hundred. || 2,20,200
 A trader took out ninety-five thousand, and the electricity bill was five thousand two hundred. How much went out? || OUT: 95,000 + 5,200 = ? || 9
@@ -88,7 +88,7 @@ It has to be a true and fair view. If a bank borrows deposits for one night, onl
 Which form is the balance sheet of a bank? || BALANCE SHEET of a bank: Form A or B? || 6
 Form A. || FORM A
 ## Vattavada, Idamalai Bank
-Now let us test you in the mountains, where garlic is sold. At Idamalai Bank in Vattavada, Annamma sits at the cash, and Rafiq checks her. || Idamalai Bank, Vattavada
+Now let us step away from our own counter for a quick branch drill at Idamalai Bank in the garlic-growing hills of Vattavada, where Annamma sits at the cash and Rafiq checks her. || Idamalai Bank, Vattavada
 A farmer hands in a cheque of his own and takes twelve thousand in cash. Which voucher is it? || Own cheque, 12,000 cash taken: which voucher? || 7
 A debit voucher. || DEBIT voucher
 Annamma pays a customer in Kochi, at another branch, from the farmer's account. Whom does she credit? || Farmer's account → customer of ANOTHER branch: she credits? || 9

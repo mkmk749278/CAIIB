@@ -132,7 +132,7 @@ But the tax office lets him write off more in the first year, for example twenty
 
 So this year his taxable profit is smaller, by one lakh fifty thousand. He pays less now. But in later years it reverses, and he pays more.
 
-An honest book writes that down today. One lakh fifty thousand times thirty per cent.
+Proper accounting records that future tax today: one lakh fifty thousand times thirty per cent.
 
 That is the deferred tax liability. Nobody sends a bill for it. It is tax that he has only pushed into the future.
 
@@ -154,7 +154,7 @@ But a fine for a broken rule? In the books it is a cost, and the tax office neve
 
 That is a permanent difference. For it there is no deferred tax at all.
 
-The same with farm income. It is in the profit, and it is never taxed.
+The same applies to agricultural, or farm, income. It sits in the book profit, and it is never taxed.
 
 This rule is given in accounting standard twenty-two. It looks at the profit and loss account and calls them timing differences.
 
@@ -168,7 +168,7 @@ A last trap. What does a deferred tax asset do to the profit of the year? (pause
 
 It raises it, because the tax cost becomes smaller. A deferred tax liability lowers it.
 
-So the tax of a year has two parts, the current tax and the deferred tax. And for the current one the books set aside an amount, the provision for taxation.
+So the tax of a year has two parts, the current tax and the deferred tax. And for the current year's tax, the company sets aside an estimated amount in the books, called the provision for taxation.
 
 A fine of twenty thousand. How much deferred tax does it cause? (pause 7 seconds)
 

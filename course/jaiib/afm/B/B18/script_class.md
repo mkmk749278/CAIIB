@@ -28,7 +28,7 @@ N004 · Watch his hand. He writes the entry. Then he takes it over into one page
 
 > 1 C: "MANUAL: entry → posted by hand, each side"
 
-N005 · The machine wants it once. You type the voucher, and the account, the ledger and the trial balance change in the same second.
+N005 · The computer needs it only once. You type the voucher, and the account, the ledger and the trial balance change in the same second.
 
 > 1 C: "COMPUTER: SINGLE-POINT ENTRY: one voucher updates ALL books"
 
@@ -36,7 +36,7 @@ N006 · But the rules are the same. A debit is a debit, in pencil or in light.
 
 > 1 C: "same DOUBLE-ENTRY principles"
 
-N007 · The machine's work has four steps. Put in, store, process, report.
+N007 · The computer's work has four steps: input, store, process, and report.
 
 > 1 C: "INPUT → STORE → PROCESS → REPORT"
 
@@ -94,7 +94,7 @@ N020 · People who work with computers say, garbage in, garbage out.
 
 > 1 C: "GIGO: GARBAGE IN, GARBAGE OUT"
 
-N021 · So we need helpers. One types, another one checks and lets it pass. Maker and checker.
+N021 · So we need helpers. One person types the entry, and another person checks and approves it. Maker and checker.
 
 > 1 C: "MAKER-CHECKER: two persons"
 
@@ -120,7 +120,7 @@ N026 · A logical error.
 
 ## A few words from inside
 
-N027 · There are three kinds of computers. One measures things that flow, like heat or pressure. Think of an old thermometer. Analog.
+N027 · Before we look at how bank data is stored, remember one basic classification the exam asks: there are three kinds of computers. One measures things that flow, like heat or pressure. Think of an old thermometer. Analog.
 
 > 1 C: "ANALOG: continuous quantities: temperature, pressure, voltage · science, engineering"
 
@@ -246,7 +246,7 @@ N056 · All branches connect to the data centre through a wide area network, or 
 
 > 1 C: "WAN: branches ↔ data centre, across the country · MAN: one CITY"
 
-N057 · And what travels to your phone travels in secret writing, encrypted. You see it by the letters HTTPS.
+N057 · And what travels to your phone travels in a secret code, encrypted. You see it by the letters HTTPS.
 
 > 1 C: "WEB: HTTPS, encrypted (TLS)"
 
@@ -278,7 +278,7 @@ N064 · The bank also keeps internal accounts for temporary or open items, such 
 
 > 1 C: "OFFICE accounts: SUSPENSE · INTER-OFFICE · POINTING (item matched with item)"
 
-N065 · In the exam, if a question asks which of these internal accounts always needs a reference number before you can open it on screen, the answer is none of them.
+N065 · And watch out for one tricky exam question: none of these internal accounts always needs a reference number just to open it on screen.
 
 > 1 C: "recalled answer: none of these needs one fixed reference number for access"
 

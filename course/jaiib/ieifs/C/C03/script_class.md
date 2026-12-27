@@ -18,7 +18,7 @@ N002 · An inspector marks a bank in the same way, by six letters. CAMELS, like 
 
 > 1 C: "CAMELS: six marks for a bank · PADMANABHAN, 1995"
 
-N003 · Last time I asked how much of the reform medicine the banks really swallowed between ninety-two and two thousand eight. Almost all of it, one step after another.
+N003 · After the Narasimham prescriptions, how much of that reform medicine did Indian banks actually swallow between nineteen ninety-two and two thousand eight? Almost all of it, one step after another.
 
 > 1 C: "1992 to 2008: the reforms, step by step"
 
@@ -110,7 +110,7 @@ N024 · Since March two thousand four a loan is bad if nothing is paid for ninet
 
 > 1 C: "MARCH 2004: bad loan after 90 DAYS (old: 180)"
 
-N025 · And the machines come. One central computer system linking all branches, called core banking. In two thousand four RTGS for large payments, a year later NEFT for small ones.
+N025 · Then technology arrives: one central computer system linking all branches, called core banking, followed by RTGS in two thousand four for large instant payments, and NEFT a year later in two thousand five for smaller transfers.
 
 > 1 C: "CORE BANKING · RTGS 2004 · NEFT 2005"
 
@@ -172,7 +172,7 @@ N039 · And the chairman and the chief executive should be two different people.
 
 > 1 C: "CHAIRMAN and CHIEF EXECUTIVE: two people"
 
-N040 · One more name that often pops up in this module is economist Raj Krishna, not a banker, but famous for naming India's slow three-and-a-half per cent growth the Hindu rate of growth.
+N040 · Before we move to digital banking, here is one extra name that often pops up in this module's past papers, economist Raj Krishna, not a banker, but famous for naming India's slow three-and-a-half per cent growth the Hindu rate of growth.
 
 > 1 C: "RAJ KRISHNA: "HINDU RATE OF GROWTH", about 3.5%"
 
@@ -180,7 +180,7 @@ N041 · And he measured unemployment by four things. By time, by income, by will
 
 > 1 C: "UNEMPLOYMENT by TIME · INCOME · WILLINGNESS · PRODUCTIVITY"
 
-N042 · By time means, whoever works less than twenty-eight hours a week is badly short of work. From twenty-eight to forty-eight hours, a little less so.
+N042 · By time means whoever works less than twenty-eight hours a week is severely short of work, while someone working twenty-eight to forty-eight hours is mildly underemployed.
 
 > 1 C: "under 28 HOURS a week: intensely unemployed · 28 to 48: less so"
 
@@ -202,7 +202,7 @@ N046 · Raj Krishna.
 
 ## Fintech or techfin?
 
-N047 · The reform goes on, but now it comes from the mobile phone. Two words look like the same word turned round, and they are not the same.
+N047 · Now back to banking, the reform continues, this time from the mobile phone. Two exam terms look like the same word flipped around, yet they mean very different things.
 
 > 1 C: "FINTECH ↔ TECHFIN"
 
@@ -252,7 +252,7 @@ N058 · A neo bank.
 
 ## Jamshedpur, Subarnarekha Commercial Bank
 
-N059 · Now let us give marks to a bank ourselves. In Jamshedpur, Joba prepares for the inspector at Subarnarekha Commercial Bank, and Tapan has the list.
+N059 · Now let us step out of Golu's classroom for a quick inspection drill at Subarnarekha Commercial Bank in Jamshedpur, where Joba prepares for the inspector and Tapan has the list.
 
 > 1 C: "Subarnarekha Commercial Bank, Jamshedpur"
 

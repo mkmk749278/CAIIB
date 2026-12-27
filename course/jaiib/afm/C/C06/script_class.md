@@ -248,7 +248,7 @@ N057 · And her working capital, the day-to-day money tied up in running the bus
 
 > 1 C: "WORKING CAPITAL TURNOVER = SALES ÷ NET WORKING CAPITAL = 5 times"
 
-N058 · Here you use sales on top, because sales come from all assets working together. Only stock turnover uses cost.
+N058 · Here you use net sales, sales after taking out returns, on top, because sales come from all assets working together. Only stock turnover uses cost.
 
 > 1 C: "SALES on top · STOCK: COST on top"
 
@@ -262,7 +262,7 @@ N060 · The net sales.
 
 ## Kadaladi, Malattar Bank
 
-N061 · Now let us test you at the coast of the salt pans. At Malattar Bank in Kadaladi, Regina looks at a salt trader, and Faizal calculates.
+N061 · Now let us test these ratios on a real branch case at the coast of the salt pans. At Malattar Bank in Kadaladi, Regina looks at a salt trader, and Faizal calculates.
 
 > 1 C: "Malattar Bank, Kadaladi"
 
@@ -274,7 +274,7 @@ N063 · Twenty-four lakh.
 
 > 1 C: "Rs 24,00,000"
 
-N064 · Debtors and bills were two lakh twenty thousand at first and three lakh at last. The average?
+N064 · Debtors and bills were two lakh twenty thousand at the start of the year and three lakh at the end. The average?
 
 > 1 C: "2,20,000 · 3,00,000: AVERAGE?" · H: 9 s
 

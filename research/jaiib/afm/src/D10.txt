@@ -8,7 +8,7 @@
 ===
 ## Opening
 Hold the jar against the light. You see mango, oil, glass. You know who filled it. But the light bulb over the table you do not see, and yet it was burning. || in the JAR: MANGO, OIL, GLASS · not in it: LIGHT, RENT
-With this difference we begin. Then we ask which costs grow when more jars are made. Then where a cost arises. And at the end, which way of counting suits which trade. || DIRECT or INDIRECT → FIXED or VARIABLE → WHERE → METHOD
+With this difference we begin. Then we ask which costs grow when more jars are made and which ones matter for decisions, then where a cost arises, and finally which costing methods, techniques, and standards suit each trade. || DIRECT or INDIRECT → FIXED or VARIABLE → WHERE → METHOD
 ## Direct and indirect
 Everything that you can trace to one jar, clearly and without guessing, is a direct cost. || DIRECT COST: TRACEABLE to ONE UNIT
 There are three sorts of it. Material, labour, and other expenses. || DIRECT MATERIAL · DIRECT LABOUR · DIRECT EXPENSES
@@ -18,14 +18,14 @@ Everything that cannot be traced to one jar is indirect. The light, the rent, th
 And there is the trap. Many write, prime cost is material, labour and overheads. No. The overheads are never in it. || PRIME COST: NO OVERHEADS
 In one week Sankari needs six thousand rupees of material, two thousand four hundred of wages for filling, six hundred for the stamp of an order, and one thousand eight hundred for rent and light. What is the prime cost? || MATERIAL 6,000 · FILLING 2,400 · STAMP 600 · RENT, LIGHT 1,800: PRIME COST? || 16
 Nine thousand rupees. Rent and light stay outside. || 6,000 + 2,400 + 600 = Rs 9,000
-And if you leave out the material, but take the overheads of the workshop, you get another number. It is what you pay to turn mangoes into pickle. || CONVERSION COST = DIRECT LABOUR + DIRECT EXPENSES + FACTORY OVERHEADS
+And if you leave out the direct material, and add the direct labour, direct expenses, and workshop overheads together, you get another number, what you pay to turn mangoes into pickle. || CONVERSION COST = DIRECT LABOUR + DIRECT EXPENSES + FACTORY OVERHEADS
 This is the conversion cost. With the same numbers, how much? || 2,400 + 600 + 1,800 = ? || 11
 Four thousand eight hundred. || Rs 4,800
 The wages of the watchman at the gate, direct or indirect? || WATCHMAN: DIRECT or INDIRECT? || 7
 Indirect. || INDIRECT
 ## Three pots of overheads
 The overheads have three pots, and it depends on what the money was for. || OVERHEADS by FUNCTION
-For making, that is the factory pot. For leading and writing, the administration pot. For selling and delivering, the third one. || FACTORY · ADMINISTRATION · SELLING AND DISTRIBUTION
+For making, that is the factory pot. For leading and writing, the administration pot. And for selling and delivering, the third pot, selling and distribution overheads. || FACTORY · ADMINISTRATION · SELLING AND DISTRIBUTION
 Where does the rent of a warehouse for finished jars belong? The jars are made already. They only wait for the customer. || WAREHOUSE for FINISHED goods: which POT? || 9
 With distribution. || DISTRIBUTION
 And the commission of the salesman, and the advertisement? || COMMISSION, ADVERTISING: which POT? || 7
@@ -106,12 +106,12 @@ A technique. || TECHNIQUE
 Like the other accountants, the cost accountants too have standards. They come from their own institute, I-C-M-A-I, and are called C-A-S. || COST ACCOUNTING STANDARDS, CAS: issued by ICMAI
 Today there are twenty-five. Older papers say twenty-four. || CAS-1 to CAS-25 (old: 24)
 The first is about sorting costs. The second about capacity, and the third about the overheads of production. || CAS-1: CLASSIFICATION · CAS-2: CAPACITY · CAS-3: PRODUCTION OVERHEADS
-The fourth is about the cost of production, the sixth about material, and the seventh about employees. || CAS-4: COST OF PRODUCTION · CAS-6: MATERIAL · CAS-7: EMPLOYEES
-Number twenty-four is about revenue in the cost statements, and the newest about the value of the stock. || CAS-24: REVENUE in cost statements · CAS-25: INVENTORY
+For the exam, just remember a few key numbers: number four is cost of production, number six is material, and number seven is employees. || CAS-4: COST OF PRODUCTION · CAS-6: MATERIAL · CAS-7: EMPLOYEES
+At the end of the list, number twenty-four is about revenue in the cost statements, and the newest one, number twenty-five, is about the value of stock. || CAS-24: REVENUE in cost statements · CAS-25: INVENTORY
 Which standard is about the classification of costs? || CLASSIFICATION OF COST: CAS-? || 6
 Number one. || CAS-1
 ## Lalgudi, Korayar Bank
-Now let us test you in Lalgudi, among the banana fields. At Korayar Bank, Kaleel has the papers of three borrowers, and Karpagam asks him, faster and faster. || Korayar Bank, Lalgudi
+Now let us step out of Sankari's workshop and practise at Korayar Bank in Lalgudi, among the banana fields, where Kaleel has the papers of three borrowers and Karpagam asks him, faster and faster. || Korayar Bank, Lalgudi
 A maker of banana chips has bananas for eighty thousand, wages for frying of thirty thousand, and rent of ten thousand. The prime cost? || BANANAS 80,000 · FRYING WAGES 30,000 · RENT 10,000: PRIME COST? || 13
 One lakh ten thousand. || Rs 1,10,000
 A press prints wedding cards, each time different. Which method? || WEDDING CARDS: METHOD? || 7

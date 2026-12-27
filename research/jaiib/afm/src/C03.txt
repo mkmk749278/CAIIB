@@ -23,7 +23,7 @@ With last year, inside the firm. With the neighbour, between firms. Or with your
 How do we bring order into forty ratios? There are two ways. The old one asks only, on which paper did I find the two figures? || TRADITIONAL grouping: by STATEMENT
 Both in the balance sheet, then it is a balance sheet ratio. Current assets and current liabilities, for example. || both from the BALANCE SHEET: current ratio, debt-equity
 Both in the profit and loss account, like profit and sales. A profit and loss ratio. || both from the PROFIT AND LOSS: gross profit, net profit ratio
-And one figure from here, one from there. A composite ratio. Sales come from one paper, stock from the other. || one from EACH: COMPOSITE (mixed): turnover ratios, return on capital
+And if one figure comes from the balance sheet and the other from the profit and loss account, that is a composite ratio: sales from one statement, stock from the other. || one from EACH: COMPOSITE (mixed): turnover ratios, return on capital
 Net profit divided by sales. Which of the three? || NET PROFIT ÷ SALES: which group? || 6
 A profit and loss ratio. || PROFIT AND LOSS ratio
 Sales divided by fixed assets? || SALES ÷ FIXED ASSETS: which group? || 6
@@ -31,7 +31,7 @@ Composite. || COMPOSITE
 ## Sorting them by question
 The second way is the one that you need in the bank. It asks, what do I want to know? And there are five questions. || FUNCTIONAL grouping: by PURPOSE
 Can she pay her bills this month? Liquidity. Current ratio and quick ratio. || 1. LIQUIDITY: CURRENT RATIO, QUICK RATIO
-Can she carry her debts for years? Solvency, also called leverage. Debt to equity, and the two coverage ratios. || 2. SOLVENCY (LEVERAGE): DEBT-EQUITY · DEBT TO TOTAL ASSETS · INTEREST COVERAGE · DEBT SERVICE COVERAGE (DSCR)
+Can she carry her debts for years? Solvency, also called leverage: debt to equity, and the two coverage ratios, interest coverage and debt service coverage. || 2. SOLVENCY (LEVERAGE): DEBT-EQUITY · DEBT TO TOTAL ASSETS · INTEREST COVERAGE · DEBT SERVICE COVERAGE (DSCR)
 How fast does she turn her goods into money? Activity, or turnover. || 3. ACTIVITY (TURNOVER, EFFICIENCY)
 Here you find the turnover of stock, of debtors, of creditors, of fixed assets and of total assets. || INVENTORY · DEBTORS · CREDITORS · FIXED ASSETS · TOTAL ASSETS turnover
 Does she earn? Profitability. Gross profit, net profit, the operating ratio, the return on capital and on equity. || 4. PROFITABILITY: GROSS, NET PROFIT · OPERATING RATIO · RETURN ON CAPITAL EMPLOYED · RETURN ON EQUITY
@@ -49,7 +49,7 @@ Ponnusamy looks over his glasses. In my time we smelled a bad firm, he says. A r
 It makes a long account short. It shows which way the firm is going, over five years. || SIMPLIFY accounts · show the TREND
 It lets you compare a small shop with a large one. It helps you to plan. And it warns early. || COMPARE firms · PLAN and forecast · EARLY WARNING
 But it shows only the fever, not the illness.  || shows SYMPTOMS, not CAUSES
-In banking practice, the Reserve Bank also links three exam rules to these credit checks: first, if a bank lends to a real estate investment trust, a REIT, its board must fix its own minimum debt service coverage ratio. || lending to REITs / InvITs: BOARD-APPROVED policy with DSCR benchmark
+Before we look at where ratios can mislead you, note three Reserve Bank credit rules that exams link to these checks: first, if a bank lends to a real estate investment trust, a REIT, its board must fix its own minimum debt service coverage ratio. || lending to REITs / InvITs: BOARD-APPROVED policy with DSCR benchmark
 The Reserve Bank does not give one number for everybody. || RBI prescribes NO single DSCR number
 And for large projects the bank keeps an electronic record, with debt-equity and coverage. If they change, it must be corrected within fifteen days. || PROJECT FINANCE: electronic database: D/E, DSCR · changes within 15 DAYS
 One more thing for the exporters. The bank fixes a maximum limit for working capital, but a genuine export order may go above it. || EXPORT credit: additional need met even ABOVE the calculated maximum (MPBF)
@@ -59,7 +59,7 @@ Fifteen days. || 15 DAYS
 On the thirtieth of March a trader pays back half of what he owes. On the second of April he borrows it all again. || paid on 30 March · borrowed again on 2 April
 On the thirty-first his balance sheet looked wonderful. This is window dressing. || WINDOW DRESSING: the accounts made pretty for ONE day
 It is a limitation of ratios, and it is asked a lot. Against it you look at averages, and at what happened in April. || check: AVERAGES · cash flow · April
-Second, the old prices. A factory from nineteen ninety stands in the books for almost nothing. So its sales look huge compared to the small book value of the factory. || HISTORICAL COST: ignores INFLATION: old assets look too productive
+Second, historical cost, or old prices. A factory from nineteen ninety stands in the books for almost nothing, so its sales look huge compared to the small book value of the factory. || HISTORICAL COST: ignores INFLATION: old assets look too productive
 Third, different accounting policies. One firm values its stock first in, first out, while the other takes an average. Can you compare their ratios? || firm A: FIFO · firm B: weighted AVERAGE: comparable? || 7
 Not fairly. || NOT meaningful
 So what must two firms have in common, before you compare them? || essential condition for a fair COMPARISON? || 8
@@ -77,9 +77,9 @@ So which one is now the most important? || TERM LOAN: the most important ratio? 
 The debt service coverage ratio. || DEBT SERVICE COVERAGE RATIO (DSCR)
 Someone who buys a share looks at the return on equity and at the price-earnings ratio. || INVESTOR → RETURN ON EQUITY, earnings per share, PRICE-EARNINGS
 And the owner inside looks at the turnover of stock and the operating ratio, for these she can change herself. || MANAGEMENT → TURNOVER ratios, OPERATING RATIO, return on capital
-If a bank lends to a housing finance company, it looks at long-term debt to equity, at its past track record, and at how well that company recovers its own loans. || loan to a HOUSING FINANCE company: LONG-TERM DEBT-EQUITY · track record · RECOVERY
+Similarly, when a bank lends to a housing finance company, it looks at long-term debt to equity, its past track record, and how well that company recovers its own loans. || loan to a HOUSING FINANCE company: LONG-TERM DEBT-EQUITY · track record · RECOVERY
 ## Sirkazhi, Uppanar Bank
-Now let us test you between two rivers and a temple tank. At Uppanar Bank in Sirkazhi, Renuka divides, and Haneef asks. || Uppanar Bank, Sirkazhi
+Now let us test these rules at a branch between two rivers and a temple tank. At Uppanar Bank in Sirkazhi, Renuka divides, and Haneef asks. || Uppanar Bank, Sirkazhi
 A rice mill wants cash for three months, for paddy. Haneef calculates only the debt-equity ratio. || cash for 3 MONTHS · only DEBT-EQUITY checked
 Which group did he forget? || which GROUP is missing? || 7
 Liquidity. || LIQUIDITY
@@ -91,7 +91,7 @@ Five per cent. || 3 ÷ 60 = 5%
 And is this a ratio of the balance sheet? || a BALANCE SHEET ratio? || 6
 No. Of the profit and loss account. || NO: PROFIT AND LOSS
 ## Five questions, the way the paper asks them
-Sankari still waits outside with her folder, so let us be quick. First. Which ratios show whether a firm can pay in the short term? || 1. SHORT-TERM paying power: which ratios? || 7
+Sankari still waits outside with her folder, so let us do five quick questions. First. Which ratios show whether a firm can pay in the short term? || 1. SHORT-TERM paying power: which ratios? || 7
 Liquidity ratios. || LIQUIDITY: CURRENT, QUICK
 Second. Stock turnover belongs to which group? || 2. STOCK TURNOVER: which group? || 6
 Activity. || ACTIVITY (TURNOVER)
@@ -102,7 +102,7 @@ Window dressing. || WINDOW DRESSING
 Fifth. What must be the same, if you want to compare two firms? || 5. To COMPARE firms: the same what? || 6
 The accounting policies. || ACCOUNTING POLICIES
 ## From memory
-Push the folder aside and draw it from your head. || M: RATIO: 2 related figures: proportion, %, times → by PAPER: balance sheet · profit and loss · composite → by QUESTION: LIQUIDITY · SOLVENCY · ACTIVITY · PROFITABILITY · MARKET → uses: trend, compare, warn → lies: window dressing, old prices, other policies, no quality → supplier: liquidity · term lender: DSCR · investor: ROE, P/E
+Push the folder aside and recall these two points from memory. || M: RATIO: 2 related figures: proportion, %, times → by PAPER: balance sheet · profit and loss · composite → by QUESTION: LIQUIDITY · SOLVENCY · ACTIVITY · PROFITABILITY · MARKET → uses: trend, compare, warn → lies: window dressing, old prices, other policies, no quality → supplier: liquidity · term lender: DSCR · investor: ROE, P/E
 Which five questions can a ratio answer? || the FIVE functional groups? || 13
 Liquidity, solvency, activity, profitability and market value. || LIQUIDITY · SOLVENCY · ACTIVITY · PROFITABILITY · MARKET
 And can you name any two limits that ratios have? || two LIMITS? || 9

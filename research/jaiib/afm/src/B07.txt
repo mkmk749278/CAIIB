@@ -61,7 +61,7 @@ The issued capital can never be higher than which one? || ISSUED cannot exceed? 
 The authorised capital. || AUTHORISED
 ## Two names turned round
 Sit down on the last step, for here comes the pair that everybody mixes up. Reserve capital and capital reserve. || RESERVE CAPITAL ↔ CAPITAL RESERVE
-Three rupees of each share are still not called. The company can decide, by special resolution, that it will ask for them only on the day when it is closed. || uncalled part, to be called only on WINDING UP
+Three rupees of each share are still not called. The company can decide, by a special resolution, a three-fourths vote of shareholders, that it will ask for them only on the day when it is closed. || uncalled part, to be called only on WINDING UP
 That is reserve capital. It is no money yet, so you do not see it in the balance sheet. || RESERVE CAPITAL: not in the BALANCE SHEET
 Capital reserve is real. It is a profit that did not come from pickles, for example from selling land. It stands under reserves. || CAPITAL RESERVE: from CAPITAL PROFITS, shown under RESERVES & SURPLUS
 Listen to the last word of each. Reserve capital is capital, not paid yet. Capital reserve is a reserve, already there. || the LAST word tells you what it is
@@ -71,7 +71,7 @@ Reserve capital. || RESERVE CAPITAL
 Marimuthu has thought of something. Could we also sell normal shares, but with fewer votes, so that we keep the say? || equity with FEWER votes?
 Yes. The law calls them equity shares with differential rights. Often you read D-V-R, differential voting rights. In the exam also non-voting shares. || EQUITY SHARES WITH DIFFERENTIAL VOTING RIGHTS (DVR) = "non-voting shares"
 But not without limits. All these shares together may have at most seventy-four per cent of all votes. || maximum 74% of TOTAL VOTING POWER
-Until twenty nineteen the rule was different, twenty-six per cent of the capital. That number still sits in old question banks, and also twenty-five. || old, until August 2019: 26% of paid-up equity ✗ · 25% ✗
+Until twenty nineteen the limit was twenty-six per cent of the capital, and older question banks still print that old number or twenty-five, do not pick them. || old, until August 2019: 26% of paid-up equity ✗ · 25% ✗
 The rules of the company must allow it, and the shareholders must agree. Is it a special resolution? || ARTICLES allow it + which RESOLUTION? || 7
 No, an ordinary one is enough. More than half of the votes. || ORDINARY RESOLUTION
 And whoever holds such shares also gets bonus shares and rights shares, like everybody. || DVR holders: BONUS and RIGHTS shares too
@@ -91,7 +91,7 @@ Yes, on everything. || YES, on all matters
 The company wants to issue preference shares that never end. What does Fathima say? || PREFERENCE shares without an end: allowed? || 7
 Not allowed. Twenty years at most. || NO: maximum 20 YEARS
 ## Five questions, the way the paper asks them
-The aunt closes her eyes, but she listens. First. Which two kinds of share capital are there? || 1. TWO KINDS of share capital? || 6
+The aunt closes her eyes, but she listens while we do five quick questions. First. Which two kinds of share capital are there? || 1. TWO KINDS of share capital? || 6
 Equity and preference. || EQUITY · PREFERENCE
 Second. Where do you find the authorised capital written down? || 2. AUTHORISED CAPITAL is stated in? || 7
 In the memorandum of association. || MEMORANDUM OF ASSOCIATION

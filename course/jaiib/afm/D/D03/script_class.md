@@ -210,7 +210,7 @@ N048 · So this year his taxable profit is smaller, by one lakh fifty thousand. 
 
 > 1 C: "DIFFERENCE 1,50,000: less tax NOW, more LATER"
 
-N049 · An honest book writes that down today. One lakh fifty thousand times thirty per cent.
+N049 · Proper accounting records that future tax today: one lakh fifty thousand times thirty per cent.
 
 > 1 C: "1,50,000 × 30% = Rs 45,000"
 
@@ -256,7 +256,7 @@ N059 · That is a permanent difference. For it there is no deferred tax at all.
 
 > 1 C: "PERMANENT DIFFERENCE → NO deferred tax"
 
-N060 · The same with farm income. It is in the profit, and it is never taxed.
+N060 · The same applies to agricultural, or farm, income. It sits in the book profit, and it is never taxed.
 
 > 1 C: "AGRICULTURAL INCOME: permanent too"
 
@@ -284,7 +284,7 @@ N066 · It raises it, because the tax cost becomes smaller. A deferred tax liabi
 
 > 1 C: "DTA → PROFIT ↑ · DTL → PROFIT ↓"
 
-N067 · So the tax of a year has two parts, the current tax and the deferred tax. And for the current one the books set aside an amount, the provision for taxation.
+N067 · So the tax of a year has two parts, the current tax and the deferred tax. And for the current year's tax, the company sets aside an estimated amount in the books, called the provision for taxation.
 
 > 1 C: "TAX EXPENSE = CURRENT TAX ± DEFERRED TAX · Dr TAX EXPENSE, Cr PROVISION FOR TAXATION"
 

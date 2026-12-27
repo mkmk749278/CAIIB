@@ -59,7 +59,7 @@ There are two profits. One is in his books, and one is in the tax return. And th
 Take a machine for ten lakh. In his books he writes off ten per cent a year, one lakh. || MACHINE 10,00,000 · BOOKS: 10% = 1,00,000
 But the tax office lets him write off more in the first year, for example twenty-five per cent, two lakh fifty thousand. || TAX: 25% = 2,50,000 (our example)
 So this year his taxable profit is smaller, by one lakh fifty thousand. He pays less now. But in later years it reverses, and he pays more. || DIFFERENCE 1,50,000: less tax NOW, more LATER
-An honest book writes that down today. One lakh fifty thousand times thirty per cent. || 1,50,000 × 30% = Rs 45,000
+Proper accounting records that future tax today: one lakh fifty thousand times thirty per cent. || 1,50,000 × 30% = Rs 45,000
 That is the deferred tax liability. Nobody sends a bill for it. It is tax that he has only pushed into the future. || DEFERRED TAX LIABILITY, DTL = tax for LATER
 And it can be the other way round. The company sets aside forty thousand for a bonus. In the books it is a cost at once. The tax office accepts it only when it is paid. || BONUS set aside: a cost in the BOOKS now, for the TAX only when PAID
 So he pays more tax now, and less later. What do you think, is that a debt or an asset? || more tax NOW, less LATER: LIABILITY or ASSET? || 8
@@ -71,14 +71,14 @@ A deferred tax liability. || DTL on 10 LAKH
 Such a difference is called a timing difference, because it begins in one year and reverses in another. Sixteen past questions were about this. || TIMING DIFFERENCE: arises in one year, REVERSES later
 But a fine for a broken rule? In the books it is a cost, and the tax office never accepts it. Not this year, and not in ten years. || FINE, PENALTY: NEVER allowed
 That is a permanent difference. For it there is no deferred tax at all. || PERMANENT DIFFERENCE → NO deferred tax
-The same with farm income. It is in the profit, and it is never taxed. || AGRICULTURAL INCOME: permanent too
+The same applies to agricultural, or farm, income. It sits in the book profit, and it is never taxed. || AGRICULTURAL INCOME: permanent too
 This rule is given in accounting standard twenty-two. It looks at the profit and loss account and calls them timing differences. || AS 22: PROFIT AND LOSS approach, TIMING differences
 The larger companies use Ind A-S twelve. It uses the balance sheet approach, comparing the book value with the tax value, and calls them temporary differences. || Ind AS 12: BALANCE SHEET approach, TEMPORARY differences
 With our machine, nine lakh in the books, and seven lakh fifty thousand for the tax. The difference is again one lakh fifty thousand. || 9,00,000 − 7,50,000 = 1,50,000: same result
 And in the balance sheet, deferred tax is always shown as non-current, even if it reverses within a year. || Ind AS 1: always NON-CURRENT
 A last trap. What does a deferred tax asset do to the profit of the year? || DTA recognised: PROFIT up or down? || 8
 It raises it, because the tax cost becomes smaller. A deferred tax liability lowers it. || DTA → PROFIT ↑ · DTL → PROFIT ↓
-So the tax of a year has two parts, the current tax and the deferred tax. And for the current one the books set aside an amount, the provision for taxation. || TAX EXPENSE = CURRENT TAX ± DEFERRED TAX · Dr TAX EXPENSE, Cr PROVISION FOR TAXATION
+So the tax of a year has two parts, the current tax and the deferred tax. And for the current year's tax, the company sets aside an estimated amount in the books, called the provision for taxation. || TAX EXPENSE = CURRENT TAX ± DEFERRED TAX · Dr TAX EXPENSE, Cr PROVISION FOR TAXATION
 A fine of twenty thousand. How much deferred tax does it cause? || FINE 20,000: DEFERRED TAX? || 7
 None. It is a permanent difference. || 0
 Which standard uses the balance sheet approach? || BALANCE SHEET approach: AS 22 or Ind AS 12? || 7

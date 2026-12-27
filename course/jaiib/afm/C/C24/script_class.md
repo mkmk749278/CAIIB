@@ -78,7 +78,7 @@ N016 · And sewing machines grow old quickly. In three years there is a better o
 
 > 1 C: "protection against OBSOLESCENCE"
 
-N017 · There is also a reason with tax. Somebody who makes no profit cannot use the depreciation. The owner can, and gives a part of the advantage back through a lower rent.
+N017 · There is also a tax advantage. Depreciation cuts taxable profit, so someone with no profit cannot use it. The profitable owner can, and passes part of that saving back as a lower rent.
 
 > 1 C: "TAX: the LESSOR claims depreciation → lower RENT"
 
@@ -220,7 +220,7 @@ N050 · Wrong. That is a wet lease.
 
 ## What stands in the contract
 
-N051 · Now let us read Stella's sheet. Who the two are. Which machines exactly, with their numbers. How long, and how much rent.
+N051 · Now let us see what is written in Stella's lease agreement: who the two parties are, the exact machines with their numbers, how long the lease runs, and how much rent she pays.
 
 > 1 C: "PARTIES · ASSET with serial numbers · TERM · RENT"
 
@@ -312,7 +312,7 @@ N072 · With an operating lease it is simple. The lessee only books the rent, an
 
 > 1 C: "AS 19, OPERATING LEASE: LESSEE only RENT · asset with the LESSOR"
 
-N073 · Large and listed companies follow Ind AS one hundred and sixteen. For the lessee, it knows no two kinds any more.
+N073 · Large and listed companies follow Ind AS one hundred and sixteen. For the lessee, it removes the split between finance and operating leases.
 
 > 1 C: "IND AS 116: one model for the LESSEE"
 
@@ -336,7 +336,7 @@ N078 · Depreciation, and interest.
 
 > 1 C: "DEPRECIATION + INTEREST"
 
-N079 · In a finance lease, in whose books does the machine stand?
+N079 · In a finance lease, whose balance sheet shows the machine as an asset?
 
 > 1 C: "FINANCE LEASE: ASSET in the books of ?" · H: 7 s
 
@@ -386,11 +386,11 @@ N090 · At seven per cent for two years, the present value annuity factor is one
 
 > 1 C: "0.9346 + 0.8734 = 1.8080 × 42,000 = Rs 75,936"
 
-N091 · Second way, buy. One lakh goes out. But fifty thousand of depreciation a year saves fifteen thousand in tax each year.
+N091 · Second way, buy. One lakh goes out today. Over two years, depreciation is fifty thousand a year, which at thirty per cent tax saves fifteen thousand every year.
 
 > 1 C: "BUY: 1,00,000 · DEPRECIATION 50,000 × 30% = 15,000 saved a year"
 
-N092 · In today's money, twenty-seven thousand one hundred and twenty is saved. So buying costs him seventy-two thousand eight hundred and eighty.
+N092 · Multiply fifteen thousand by the same one point eight zero eight factor, and you save twenty-seven thousand one hundred and twenty in today's money. So buying costs seventy-two thousand eight hundred and eighty.
 
 > 1 C: "15,000 × 1.808 = 27,120 → 1,00,000 − 27,120 = Rs 72,880"
 

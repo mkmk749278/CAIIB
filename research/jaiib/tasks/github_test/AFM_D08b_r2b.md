@@ -64,13 +64,13 @@ What counts is the address of the customer in the books of the bank. Not the pla
 
 So here it is Kerala, and IGST stands on the bill.
 
-Only if the bank has no address of him, the place of the branch counts.
+Only if the bank has no address on record for him, the place of the branch counts.
 
 The customer's address in the books is in Chennai, and the branch is in Madurai. Both are in Tamil Nadu. Which tax? (pause 9 seconds)
 
 CGST and SGST.
 
-Now turn the thing round. Normally the seller collects the tax and sends it. This is the forward charge.
+Now let us flip the rule around. Normally the seller collects the tax and sends it. This is the forward charge.
 
 But a cotton farmer knows nothing of invoices and returns. So for some goods and services, the law says the buyer must pay the tax, this is called reverse charge.
 
@@ -80,7 +80,7 @@ It is the same with a service that you buy from a foreign firm that is not regis
 
 And here is the point that the paper likes. This tax must be paid in cash. You may not set your credit against it.
 
-Not in banknotes, of course. It means money from the electronic cash ledger.
+Not in banknotes, of course. It means paying from your online cash balance on the GST portal, called the electronic cash ledger.
 
 An Indian mill buys advice from a firm in London. Who pays the GST? (pause 8 seconds)
 
@@ -116,7 +116,7 @@ Which part of the credit is lost with this option? (pause 6 seconds)
 
 Half.
 
-One more banking case: leasing versus hire purchase. A machine that is only rented out is a service, and GST applies on each rental payment.
+Before we leave bank transactions, look at one more case: leasing versus hire purchase. A machine that is only rented out is a service, and GST applies on each rental payment.
 
 The same applies to a shop or an office that is rented out.
 
@@ -156,7 +156,7 @@ And whoever only pays late pays the interest that you know from the last class, 
 
 For fraud it is the whole tax once again.
 
-And with really large sums there is prison. Above one crore up to one year. Above two crore up to three. Above five crore up to five years.
+And when the tax evaded is very large, there is prison. Above one crore, up to one year. Above two crore, up to three. Above five crore, up to five years.
 
 And for a breach that no other rule names, up to twenty-five thousand rupees.
 

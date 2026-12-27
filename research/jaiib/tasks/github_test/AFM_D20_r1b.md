@@ -8,7 +8,7 @@ The students watch a video, so a picture is on the screen while the voice speaks
 **Part 2: the fixes.** For each fault that matters, one line edit: `OLD: "<the exact sentence>"` then `NEW: "<better sentence>"` and one line why. Simple Indian English, words a teacher would say. Never change a fact, a name, a year, a count or a pause. A new line must not say, or hint at, the answer to a later question. Always give the five weakest lines, also when the scores are high: a report without any OLD / NEW edit is not counted.
 **Part 3: the pauses.** For every "(pause N seconds)": is the answer already given in the lines before it, or is the pause too short to think? List only the faults.
 
-Save your answer as `research/jaiib/tasks/github_test/answers/AFM_D20_r1b.md` on the branch `gemini/listen-2`.
+Save your answer as `research/jaiib/tasks/github_test/answers/AFM_D20_r1b.md` on the branch `gemini/listen-1`.
 
 ---
 
@@ -124,7 +124,7 @@ Next month it shall run at one hundred per cent. That is ten thousand pieces. Fi
 
 One lakh. Ten rupees for each piece.
 
-The electricity. Sixteen thousand of it were variable, two rupees a piece. How much is the bill now? (pause 12 seconds)
+Now the electricity, remember ten thousand was fixed, and sixteen thousand was variable, which is two rupees a piece. How much is the full bill at ten thousand pieces now? (pause 12 seconds)
 
 Thirty thousand.
 
@@ -134,7 +134,7 @@ It stays at forty thousand.
 
 Together that is one lakh seventy thousand.
 
-Whoever simply multiplies the old total by one hundred over eighty gets one lakh eighty-two thousand five hundred. That is the trap, because the rent grew with it.
+Whoever simply multiplies the old total of one lakh forty-six thousand by one hundred over eighty gets one lakh eighty-two thousand five hundred. That is the trap, because fixed costs like rent and fixed electricity wrongly grow with it.
 
 But sales do grow in proportion. At sixty per cent of capacity a firm sells for forty-five thousand rupees. How much at seventy per cent? (pause 12 seconds)
 
@@ -162,13 +162,13 @@ A good budget does the opposite. It gives the responsibility downwards.
 
 And the weak side? It stands on estimates, and prices can run away. It costs time and money. Departments quarrel.
 
-And in March all of them run and spend the rest, so that next year nothing is cut.
+And every March, departments rush to spend whatever money is left in their budget, just so next year's amount is not cut.
 
 Better planning, clear responsibility, centralisation of authority. Which one is no advantage of a budget? (pause 9 seconds)
 
 Centralisation of authority.
 
-If a customer wants to introduce such a system, what must be there first?
+Now suppose one of our bank's business customers wants to set up a budgeting system from scratch, what must be in place first?
 
 The chief must want it himself. Otherwise the sheets end in a drawer.
 
@@ -186,7 +186,7 @@ A budget which always has the next twelve months before it. What is it called? (
 
 A rolling budget.
 
-Now let us test you in Nanguneri, where wind mills turn over the dry land. At Alagar Bank, Paavai is looking at a maker of wooden doors, and Ezhumalai has questions about his plan.
+Now let us step out of Sankari's workshop for a quick drill at Alagar Bank in Nanguneri, where windmills turn over the dry land, Paavai is looking at a wooden-door maker's plan, and Ezhumalai asks the questions.
 
 He planned one hundred doors, with two lakh for wood. He made seventy, and the wood cost one lakh forty-five thousand. Has he saved? (pause 16 seconds)
 

@@ -80,15 +80,15 @@ So only three thousand is this year's expense. Nine thousand is prepaid. Deduct 
 
 Debit prepaid insurance, credit insurance. So in the insurance account, the prepaid part stands on the credit side.
 
-Traditional accounting rules call it a personal account, because it stands for a person who owes us something.
+Traditional accounting rules classify prepaid expenses as a representative personal account, because it stands for a person who owes us a service.
 
 Third paper. A cousin rents a corner of her yard. The rent for March, one thousand, has not come yet. She has earned it all the same.
 
 Debit accrued rent, credit rent.
 
-Fourth paper. A hotel has already paid two thousand for April. She has the money, but not earned it.
+Fourth paper. A hotel has already paid two thousand for April. She has the money, but has not earned it yet, this is income received in advance.
 
-It comes out of the income. And on which side of the balance sheet does it stand? (pause 8 seconds)
+We deduct it from this year's income. And on which side of the balance sheet does it stand? (pause 8 seconds)
 
 With the liabilities. She still owes pickles for it.
 
@@ -118,7 +118,7 @@ A third way says, the last ones went first. Last in, first out. This is not allo
 
 Now think. Prices rise all year. Which way gives the higher closing stock, first in first out, or last in first out? (pause 10 seconds)
 
-First in, first out. The dear ones are left.
+First in, first out. The costlier ones are left in stock.
 
 May a company use last in, first out? (pause 6 seconds)
 
@@ -128,7 +128,7 @@ And why does the counting matter so much? If she forgets limes for eight thousan
 
 It is too low, by eight thousand seven hundred.
 
-A last pile. Her debtors owe her two lakh five thousand. One hotel has closed for good and owes five thousand of it. This money is gone.
+Now for the last adjustment: bad debts. Her debtors owe her two lakh five thousand, and one hotel that owes five thousand has closed for good. This money is gone.
 
 This is a further bad debt. Add it to the bad debts in the profit and loss account, and take it off the debtors.
 
@@ -166,7 +166,7 @@ A tenant paid the rent for April and May already in March. Where does it go? (pa
 
 Out of the income, and to the liabilities.
 
-One more exam favourite before we finish: commission after charging commission. Suppose he pays his manager ten per cent of the profit left after that commission, and profit before commission is two lakh twenty thousand.
+Before our quick revision, here is one more exam-favourite adjustment: manager's commission after charging commission. Suppose the dealer pays his manager ten per cent of the profit left after that commission, and profit before commission is two lakh twenty thousand.
 
 So the profit after it is one hundred parts, the commission ten, together one hundred and ten. How much is the commission? (pause 12 seconds)
 

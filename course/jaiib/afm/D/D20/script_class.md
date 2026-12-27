@@ -194,7 +194,7 @@ N044 · One lakh. Ten rupees for each piece.
 
 > 1 C: "Rs 1,00,000"
 
-N045 · The electricity. Sixteen thousand of it were variable, two rupees a piece. How much is the bill now?
+N045 · Now the electricity, remember ten thousand was fixed, and sixteen thousand was variable, which is two rupees a piece. How much is the full bill at ten thousand pieces now?
 
 > 1 C: "POWER: 10,000 + 10,000 × 2 = ?" · H: 12 s
 
@@ -214,7 +214,7 @@ N049 · Together that is one lakh seventy thousand.
 
 > 1 C: "TOTAL: Rs 1,70,000"
 
-N050 · Whoever simply multiplies the old total by one hundred over eighty gets one lakh eighty-two thousand five hundred. That is the trap, because the rent grew with it.
+N050 · Whoever simply multiplies the old total of one lakh forty-six thousand by one hundred over eighty gets one lakh eighty-two thousand five hundred. That is the trap, because fixed costs like rent and fixed electricity wrongly grow with it.
 
 > 1 C: "1,46,000 × 100 ÷ 80 = 1,82,500 ✗"
 
@@ -272,7 +272,7 @@ N063 · And the weak side? It stands on estimates, and prices can run away. It c
 
 > 1 C: "LIMITS: ESTIMATES · COST, TIME · FRICTION"
 
-N064 · And in March all of them run and spend the rest, so that next year nothing is cut.
+N064 · And every March, departments rush to spend whatever money is left in their budget, just so next year's amount is not cut.
 
 > 1 C: ""USE IT or LOSE IT": spending in MARCH"
 
@@ -286,7 +286,7 @@ N066 · Centralisation of authority.
 
 ## Before you begin
 
-N067 · If a customer wants to introduce such a system, what must be there first?
+N067 · Now suppose one of our bank's business customers wants to set up a budgeting system from scratch, what must be in place first?
 
 > 1 C: "BEFORE it starts"
 
@@ -324,7 +324,7 @@ N075 · A rolling budget.
 
 ## Nanguneri, Alagar Bank
 
-N076 · Now let us test you in Nanguneri, where wind mills turn over the dry land. At Alagar Bank, Paavai is looking at a maker of wooden doors, and Ezhumalai has questions about his plan.
+N076 · Now let us step out of Sankari's workshop for a quick drill at Alagar Bank in Nanguneri, where windmills turn over the dry land, Paavai is looking at a wooden-door maker's plan, and Ezhumalai asks the questions.
 
 > 1 C: "Alagar Bank, Nanguneri"
 

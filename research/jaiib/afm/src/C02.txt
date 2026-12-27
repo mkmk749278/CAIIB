@@ -42,7 +42,7 @@ And what belongs to a finance manager's work? Good use of the money, sound inves
 Is it also his work that everybody comes to the factory each morning? || high ATTENDANCE of workers: a function of finance? || 6
 No. || NO: HR
 ## Three rules of the trade
-Before you calculate anything, three rules. The first one your grandmother knew. A rupee today is worth more than a rupee next year. || rule 1: TIME VALUE OF MONEY
+Before Sankari calculates whether the machine is worth it, she needs three basic rules of finance. The first one your grandmother knew: a rupee today is worth more than a rupee next year. || rule 1: TIME VALUE OF MONEY
 For today's rupee can work for a year. If you want to compare money from different years, you must first bring it to the same day. || today → future: COMPOUNDING · future → today: DISCOUNTING
 The second. Count only what changes because of your decision. || rule 2: INCREMENTAL cash flows
 Sankari has already paid eight thousand for a study of the market. Must she count it, when she decides about the machine? || Rs 8,000 already spent on a STUDY: count it? || 8
@@ -91,7 +91,7 @@ Systematic risk. || SYSTEMATIC
 Risk-free rate six, market eleven, beta zero point eight. Ansar calculates ten. Right? || risk-free 6% · market 11% · beta 0.8: 10%? || 11
 Right. Five times zero point eight is four, plus six. || 6 + 0.8 × 5 = 10%
 ## Five questions, the way the paper asks them
-Sankari has folded the letter very small. First. Which four decisions does financial management take? || 1. The FOUR decisions? || 9
+Sankari has folded the letter very small, so let us do five quick questions. First. Which four decisions does financial management take? || 1. The FOUR decisions? || 9
 Investment, financing, dividend and liquidity. || INVESTMENT · FINANCING · DIVIDEND · LIQUIDITY
 Second. Which source of money is internal? || 2. One INTERNAL source? || 6
 Retained earnings. || RETAINED EARNINGS

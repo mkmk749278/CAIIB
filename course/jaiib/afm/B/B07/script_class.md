@@ -1,6 +1,6 @@
 # B07 · "Aunt Valliammai wants no vote" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 30 of 30 past questions · last two fresh listeners 7 / 9 / 9 / 8.5 and 8 / 8 / 9 / 9 and 8.5 / 8.5 / 9.5 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B3.3 and B3.6 (kinds of share capital; equity shares with differential rights).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · rules as on 31 December 2026". Companies Act, 2013, sections 43, 47, 55; Share Capital and Debentures Rules, 2014.
 - Story: Sankari's yard, Kuttalam: aunt Valliammai, Arul, Marimuthu, Sankari, Thenmozhi. Case: Tirur Bank, Edappal: Fathima, Shaji.
@@ -216,7 +216,7 @@ N049 · Sit down on the last step, for here comes the pair that everybody mixes 
 
 > 1 C: "RESERVE CAPITAL ↔ CAPITAL RESERVE"
 
-N050 · Three rupees of each share are still not called. The company can decide, by special resolution, that it will ask for them only on the day when it is closed.
+N050 · Three rupees of each share are still not called. The company can decide, by a special resolution, a three-fourths vote of shareholders, that it will ask for them only on the day when it is closed.
 
 > 1 C: "uncalled part, to be called only on WINDING UP"
 
@@ -254,7 +254,7 @@ N058 · But not without limits. All these shares together may have at most seven
 
 > 1 C: "maximum 74% of TOTAL VOTING POWER"
 
-N059 · Until twenty nineteen the rule was different, twenty-six per cent of the capital. That number still sits in old question banks, and also twenty-five.
+N059 · Until twenty nineteen the limit was twenty-six per cent of the capital, and older question banks still print that old number or twenty-five, do not pick them.
 
 > 1 C: "old, until August 2019: 26% of paid-up equity ✗ · 25% ✗"
 
@@ -330,7 +330,7 @@ N076 · Not allowed. Twenty years at most.
 
 ## Five questions, the way the paper asks them
 
-N077 · The aunt closes her eyes, but she listens. First. Which two kinds of share capital are there?
+N077 · The aunt closes her eyes, but she listens while we do five quick questions. First. Which two kinds of share capital are there?
 
 > 1 C: "1. TWO KINDS of share capital?" · H: 6 s
 

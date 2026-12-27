@@ -14,7 +14,7 @@ N001 · Lower your head, the door behind the counter is small. In the shelf lie 
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026"
 
-N002 · Thenmozhi has learnt journal, ledger, trial balance. Now Ponnusamy says something that upsets her. A bank turns this round. We go to the customer's account first.
+N002 · Thenmozhi has learnt journal, ledger, trial balance. Now Ponnusamy says something that upsets her. A bank turns that usual order around. It does not write a journal first, it goes straight to the account of the customer. And today we see how it keeps its slips and its daily cash.
 
 > 1 C: "a shop: JOURNAL → LEDGER → TRIAL BALANCE · a bank: turned round"
 
@@ -78,7 +78,7 @@ N016 · He takes money out, so he has less with us. A withdrawal form, a cheque,
 
 > 1 C: "DEBIT VOUCHERS: CHEQUE · WITHDRAWAL FORM · PAID DRAFT, PAY ORDER · DEBIT NOTE"
 
-N017 · A credit voucher is for money coming into the bank or into a customer's account: a pay-in slip, a tax challan, or the application for a draft.
+N017 · A credit voucher is for money coming into the bank or into a customer's account, for example a pay-in slip, a tax challan, or a form applying for a demand draft.
 
 > 1 C: "CREDIT VOUCHERS: PAY-IN SLIP · CHALLAN · APPLICATION for a DRAFT"
 
@@ -220,7 +220,7 @@ N050 · Drafts payable.
 
 > 1 C: "DRAFTS PAYABLE"
 
-N051 · A customer gives us a cheque on another bank. We send it for clearing. Debit clearing, credit the customer. But he can use the money only once the cheque actually clears.
+N051 · A customer deposits a cheque drawn on another bank, and we send it for clearing: debit clearing account, credit the customer, though he can withdraw the money only once the cheque actually clears.
 
 > 1 C: "CHEQUE on another bank: CLEARING Dr → Customer (usable after it is paid)"
 
@@ -254,13 +254,13 @@ N058 · One lakh two thousand five hundred.
 
 > 1 C: "→ To Customer 1,02,500"
 
-N059 · And if we had already paid him too much interest, by one thousand? Then we take it back out of the deposit. Debit fixed deposit one lakh, credit interest one thousand, credit the customer ninety-nine thousand.
+N059 · And what if we had already paid him one thousand rupees too much interest earlier? Then we recover it from the principal: debit fixed deposit one lakh, credit interest one thousand, and credit the customer's account ninety-nine thousand.
 
 > 1 C: "too much interest paid, 1,000: Fixed Deposit Dr 1,00,000 → To Interest Paid 1,000 → To Customer 99,000"
 
 ## Close the cash
 
-N060 · Four o'clock, the grille comes down. The box had two lakh fifty thousand in the morning. Take your calculator.
+N060 · Four o'clock, the grille comes down, and it is time to tally the cash book. The box started with two lakh fifty thousand rupees in the morning, follow the numbers with me.
 
 > 1 C: "Opening cash 2,50,000"
 
@@ -316,7 +316,7 @@ N072 · Form A.
 
 ## Vattavada, Idamalai Bank
 
-N073 · Now let us test you in the mountains, where garlic is sold. At Idamalai Bank in Vattavada, Annamma sits at the cash, and Rafiq checks her.
+N073 · Now let us step away from our own counter for a quick branch drill at Idamalai Bank in the garlic-growing hills of Vattavada, where Annamma sits at the cash and Rafiq checks her.
 
 > 1 C: "Idamalai Bank, Vattavada"
 

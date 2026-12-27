@@ -9,7 +9,7 @@
 ## Opening
 Mind the lemons on the step. Today we work in Sankari's workshop at Kuttalam, and the new filling machine stands in the middle, still shining. || JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026
 How big is each year's part of its cost? There are two answers. Equal parts, or a part that gets smaller each year. || EQUAL parts, or SMALLER each year?
-These two methods bring more sums to the exam than any others in this chapter. You will do both with the same machine, and then turn them backwards. || STRAIGHT LINE · WRITTEN DOWN VALUE: the same machine, twice
+Keep your basic calculator handy, because these two methods bring more sums to the exam than any others in this chapter. You will do both with the same machine, and then turn them backwards. || STRAIGHT LINE · WRITTEN DOWN VALUE: the same machine, twice
 ## Equal parts
 The machine cost ninety thousand, and the fitting ten thousand. So the cost is one lakh. || Price 90,000 + fitting 10,000 = COST Rs 1,00,000
 It should work for five years, and then a scrap dealer will give ten thousand. || LIFE 5 years · RESIDUAL Rs 10,000
@@ -80,7 +80,7 @@ Two lakh eighteen thousand seven hundred. || 3,00,000 × 0.9 × 0.9 × 0.9 = Rs 
 A machine for one lakh, thirty per cent, three years. The salvage value of ten thousand is there only to confuse you. || 1,00,000 · 30% · 3 years · (salvage 10,000)
 What is the book value? || Book value? || 13
 Thirty-four thousand three hundred. || 1,00,000 × 0.7 × 0.7 × 0.7 = Rs 34,300
-And five years go just as fast: press twenty thousand, times zero point eight, five times, at twenty per cent. After five years, you get six thousand five hundred and fifty-three rupees and sixty paise. || 20,000 × 0.8 five times = Rs 6,553.60
+And five years at twenty per cent go just as fast: press twenty thousand, times zero point eight, five times. After five years, you get six thousand five hundred and fifty-three rupees and sixty paise. || 20,000 × 0.8 five times = Rs 6,553.60
 ## What exactly do they ask?
 Many marks are lost here not in the sum, but in the question. Look at the words. Three things can be asked, the book value, the depreciation of one year, or the total depreciation. || BOOK VALUE · depreciation of ONE YEAR · TOTAL depreciation
 Total depreciation is easy when you have the book value. Cost minus book value. One lakh minus fifty-one thousand two hundred is forty-eight thousand eight hundred. || TOTAL = COST − BOOK VALUE: 1,00,000 − 51,200 = Rs 48,800
@@ -92,7 +92,7 @@ Forty thousand five hundred. || Rs 40,500
 The value at the beginning of the third year, what is that? The same as the value at the end of the second. || BEGINNING of year 3 = END of year 2
 Using reducing balance, four lakh at fifteen per cent, multiply by zero point eight five twice. What is the value at the beginning of the third year? || 4,00,000 · 15%: value at the BEGINNING of year 3? || 14
 Two lakh eighty-nine thousand. || 4,00,000 × 0.85 × 0.85 = Rs 2,89,000
-One last type on the reducing balance method: a motor car cost fifty-eight thousand, and accumulated depreciation so far is eleven thousand six hundred. The rate is twenty per cent. || Car 58,000 · accumulated depreciation 11,600 · 20%
+One last type on the reducing balance method: a motor car cost fifty-eight thousand, and its accumulated depreciation, the total charged so far, is eleven thousand six hundred. The rate is twenty per cent. || Car 58,000 · accumulated depreciation 11,600 · 20%
 What is this year's depreciation? || This year's depreciation? || 13
 Nine thousand two hundred and eighty. Twenty per cent of forty-six thousand four hundred. || 58,000 − 11,600 = 46,400 → × 20% = Rs 9,280
 ## Side by side
@@ -104,7 +104,7 @@ The straight line method. || STRAIGHT LINE
 In which method is the first year's depreciation the highest of all years? || First year the HIGHEST: which method? || 7
 The written down value method. || WDV
 ## Mettupalayam, Siruvani Bank
-Now let us test you at a place where the hills begin. At Siruvani Bank in Mettupalayam, Deepa checks a tea packer's sums, and Yakub reads them out. || Siruvani Bank, Mettupalayam
+Now let us test both methods at a branch where the hills begin. At Siruvani Bank in Mettupalayam, Deepa checks a tea packer's sums, and Yakub reads them out. || Siruvani Bank, Mettupalayam
 A packing machine, five lakh, scrap fifty thousand, five years, straight line. What is the yearly amount? || 5,00,000 · scrap 50,000 · 5 years · STRAIGHT LINE: per year? || 11
 Ninety thousand. || 4,50,000 ÷ 5 = Rs 90,000
 A second machine, four lakh, twenty per cent, reducing balance. What is the book value after two years? || 4,00,000 · 20% · REDUCING BALANCE: after 2 years? || 12
@@ -114,7 +114,7 @@ Five lakh twenty-four thousand eight hundred. The life and the salvage value wer
 For a small van the packer has written zero as the book value, by the reducing balance method. Can that be? || WDV, book value ZERO: possible? || 7
 No. It never reaches zero. || NO
 ## Five questions, the way the paper asks them
-Marimuthu brings lemon water, so be quick. First. Which method gives the same amount every year? || 1. SAME amount every year: which method? || 6
+Marimuthu brings lemon water, so let us do five quick questions. First. Which method gives the same amount every year? || 1. SAME amount every year: which method? || 6
 The straight line method. || STRAIGHT LINE
 Second. What is the other name of the reducing balance method? || 2. Another name for REDUCING BALANCE? || 7
 Written down value, or diminishing balance. || WRITTEN DOWN VALUE, DIMINISHING BALANCE
