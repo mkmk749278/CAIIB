@@ -40,7 +40,7 @@ N007 · This is the production method. It is also called the value added method,
 
 > 1 C: "PRODUCTION METHOD = VALUE ADDED = OUTPUT method: sum of GVA of all sectors"
 
-N008 · What you get for the whole country is the GVA at basic prices. Add the taxes on products, take away the subsidies on products, and there is the GDP at market prices.
+N008 · When you add up the value added for the whole country, you get Gross Value Added, or GVA, at basic prices. Add the taxes on products and subtract the subsidies on products, and you get the GDP at market prices.
 
 > 1 C: "GVA at basic prices + product taxes − product subsidies = GDP at MARKET PRICES"
 
@@ -82,7 +82,7 @@ N017 · Nine hundred. The pensions stay outside.
 
 > 1 C: "900"
 
-N018 · If you need the GDP at market price from it, you put back the wear, and the taxes less the subsidies.
+N018 · To move from that income figure to GDP at market price, you add back the wear and tear of machines, and you add taxes minus subsidies.
 
 > 1 C: "+ depreciation + net indirect taxes → GDP at market price"
 
@@ -96,7 +96,7 @@ N020 · There are four of them. The families buy, and this is the letter C, for 
 
 > 1 C: "C = households · I = investment · G = government"
 
-N021 · And the fourth is the foreigner who buys our mangoes. But we also buy his oil, and this was not made here, so it goes off.
+N021 · And the fourth is the foreigner who buys our mangoes. But we also buy his oil, and since it was not made here, we subtract it.
 
 > 1 C: "X − M = exports minus imports"
 
@@ -112,7 +112,7 @@ N024 · Four hundred. Exports and imports cancel each other.
 
 > 1 C: "400 cr"
 
-N025 · If the imports are larger, it becomes less than nothing, and you take it off. Try it. C twelve thousand, I five thousand, G four thousand five hundred. Exports two thousand, imports two thousand three hundred.
+N025 · If imports are larger than exports, that part becomes negative, so you subtract it from the total. Try it. C twelve thousand, I five thousand, G four thousand five hundred. Exports two thousand, imports two thousand three hundred.
 
 > 1 C: "C 12,000 · I 5,000 · G 4,500 · X 2,000 · M 2,300"
 
@@ -166,7 +166,7 @@ N037 · Five hundred times one hundred, fifty thousand. The nominal one is sixty
 
 > 1 C: "Real 50,000 · nominal 60,000"
 
-N038 · Now divide the nominal by the real, and take it times a hundred. Sixty by fifty, that is a hundred and twenty.
+N038 · Now divide the nominal GDP by the real GDP, and multiply by a hundred. Sixty by fifty, that is a hundred and twenty.
 
 > 1 C: "60,000 ÷ 50,000 × 100 = 120"
 
@@ -178,7 +178,7 @@ N040 · In the base year itself it is exactly a hundred.
 
 > 1 C: "Nominal = real → deflator 100"
 
-N041 · And unlike the CPI, it has no fixed basket. It takes everything that is made in the country. What we import is not in it.
+N041 · And unlike the Consumer Price Index, or CPI, it has no fixed basket of items. It covers everything made in the country, and what we import is not in it.
 
 > 1 C: "All goods MADE AT HOME · NO imports · no fixed basket"
 
@@ -274,7 +274,7 @@ N063 · In one kind of past question you match two lists. So here are the three 
 
 > 1 C: "GFCF ÷ GDP = share of output that goes into fixed capital (GFCF = gross fixed capital formation)"
 
-N064 · Savings divided by the same thing tell you how far we pay for it from our own purse.
+N064 · Savings divided by fixed capital formation tells you how far we pay for those machines and buildings from our own purse.
 
 > 1 C: "SAVINGS ÷ GFCF = how far our own savings pay for investment"
 
@@ -292,7 +292,7 @@ N067 · Savings by fixed capital formation.
 
 ## What it does not see
 
-N068 · Deshraj's wife and her roti, you remember. Work at home is not in it.
+N068 · Now, what can GDP not see? Think of Deshraj's wife making roti at home, unpaid work at home is not counted in GDP.
 
 > 1 C: "NOT SEEN: unpaid work at home"
 

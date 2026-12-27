@@ -126,7 +126,7 @@ N028 · The gain is three rupees fifty, and you divide by ninety-six fifty.
 
 > 1 C: "3.50 ÷ 96.50"
 
-N029 · And then for the year? Try it on your calculator.
+N029 · And now with your calculator. What does it bring for a whole year?
 
 > 1 C: "× 365 ÷ 182 × 100 = ?" · H: 20 s
 

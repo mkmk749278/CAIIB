@@ -1,0 +1,109 @@
+# D07 · "Money that never goes back" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: D4.1, D4.6 (primary market; IPO, FPO, rights, bonus, preferential, composite issue; red herring prospectus).
+- Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026".
+- Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya; customer Nisar (workshop). Case: Denwa Commercial Bank, Hoshangabad: Suresh, Meenakshi.
+- Greeting / goodbye: fresh for D07.
+===
+## Opening
+Duck your heads, the shutter is only half up. We are in Nisar's workshop today, and he has drawn his factory on the wall with chalk. || JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026
+He asked for money that he never has to pay back. I asked you what he gives away for it. || Money never paid back: what does he give?
+He gives away a part of the workshop. Who buys a share is an owner, not a lender. The owner gets a part of the profit, if there is one, and may vote. || SHARE = a part of the OWNERSHIP: profit if there is one, and a VOTE
+So he must think well. A loan costs interest, a share costs a piece of himself. || LOAN: interest · SHARE: a part of the company
+Today we see how such shares come into the world. There are six ways, and one red book. || 1. Primary and secondary 2. Offers to the public 3. Offers to the old owners 4. Offers to a few 5. The red herring prospectus
+## Where shares are born
+The market for long money is the capital market, for more than one year. In it there are shares and also long bonds. || CAPITAL MARKET: over 1 YEAR · shares AND long-term debt
+It has two rooms. In the first room new papers are born, and the money goes to the company. That is the primary market, or new issue market. || PRIMARY MARKET = NEW ISSUE MARKET: money goes to the COMPANY → capital formation
+In the second room old papers change hands. There the company gets nothing, but the owner can get out again. || SECONDARY MARKET: between investors → LIQUIDITY
+If Nisar sells new shares and builds a hall with the money, it was the first room. || New hall built → PRIMARY
+Two years later his uncle sells his shares to a teacher. That is the second room. || Uncle sells to a teacher → SECONDARY
+In which of the two rooms does a country get new factories? || Capital formation: which market? || 6
+In the primary market. || PRIMARY MARKET
+Which market do we call the capital market, the one under a year or over a year? || Capital market: under or over 1 year? || 6
+Over a year. || OVER 1 YEAR
+## To everybody
+First way. Until now only the family owned the firm. Now for the first time everybody may buy. || For the first time to the public
+That is the initial public offer, I-P-O. The company was not listed on any exchange before. || INITIAL PUBLIC OFFER (IPO): by an UNLISTED company to the PUBLIC
+Second way. A company is on the exchange already, and needs more money from everybody. This is a further public offer, F-P-O. || FURTHER PUBLIC OFFER (FPO): by a LISTED company to the PUBLIC
+So one word decides. Listed or not listed. || UNLISTED → IPO · LISTED → FPO
+In an IPO a small investor may ask for shares up to two lakh rupees. Then he is a retail individual investor. || RETAIL INDIVIDUAL INVESTOR: up to Rs 2 LAKH
+Who asks for more is in another group, the non-institutional investors. || Over Rs 2 lakh: NON-INSTITUTIONAL INVESTOR
+And the smallest piece costs between ten and fifteen thousand rupees. || Smallest application: Rs 10,000 to 15,000
+Every issue must stay open for at least three working days, and not more than ten. || Open 3 to 10 WORKING DAYS
+And ninety per cent must be ordered, or all the money goes back. || MINIMUM SUBSCRIPTION: 90%
+A steel company is on the exchange since long, and offers new shares to everybody. IPO or FPO? || Listed, offers to the public: IPO or FPO? || 7
+FPO. || FPO
+Up to how much may a retail investor apply in an IPO? || Retail investor: up to? || 6
+Up to two lakh rupees. || Rs 2 LAKH
+How much of an issue must be ordered at least? || Minimum subscription? || 6
+Ninety per cent. || 90%
+## To those who are inside already
+Third way. Nisar has a cousin who bought shares early. If new shares go to strangers, the cousin's part becomes smaller. That is not fair. || New shares for strangers → the old owner's part SHRINKS
+So the company asks its owners first. For four that you have you may buy one more, and you pay for it. That is the rights issue. || RIGHTS ISSUE: to EXISTING shareholders, in proportion, they PAY
+Who counts as an owner? Whoever stands in the book on one fixed day, the record date. || RECORD DATE: who is in the register on this day
+Fourth way. The company has saved profits for years. It gives its owners new shares as a present. That is a bonus issue. || BONUS ISSUE: to existing shareholders, FREE
+But is it really a present? The cake is cut into more pieces, but it does not become larger. || More shares, the same company
+And no new money comes in. The company only moves its own savings into its capital. || NO new money: reserves become capital
+It may use three pots for this. The free reserves, the securities premium, and the capital redemption reserve. || FROM: FREE RESERVES · SECURITIES PREMIUM · CAPITAL REDEMPTION RESERVE
+So rights you pay for, a bonus is free. The examiner likes to change the two. || RIGHTS = pay · BONUS = free
+The cousin has two hundred shares, and gets one new share for every four, for money. What kind of issue is it, and how many can he buy? || 200 shares, 1 for 4, against payment: which issue? how many? || 12
+A rights issue, and fifty shares. || RIGHTS ISSUE · 200 ÷ 4 = 50
+Does a company get new money by a bonus issue? || Bonus issue: new money? || 6
+No. || NO
+Free reserves, securities premium, a bank loan. From which one can no bonus be paid? || Free reserves · securities premium · bank loan: NOT for a bonus? || 7
+From the bank loan. || BANK LOAN
+## To a few
+Fifth way. A listed company does not want the whole world, only three investors whom it has chosen. That is a preferential issue. || PREFERENTIAL ISSUE: listed company, to a SELECTED person or group
+It is a kind of private placement. You and I are not asked. || PRIVATE PLACEMENT: not open to the public
+And if only the large institutions are asked, it is a qualified institutions placement. This one comes in the next class. || Only large institutions: QUALIFIED INSTITUTIONS PLACEMENT (next class)
+Sixth way. A listed company does two things at the same time. It offers shares to the public, and it offers shares to its old owners. This is a composite issue. || COMPOSITE ISSUE: PUBLIC + RIGHTS at the same time
+Shares for the public and for the owners at once. What is it called? || Public and rights together: called? || 6
+A composite issue. || COMPOSITE ISSUE
+Shares for one chosen investor, in private? || Shares for one chosen investor: called? || 6
+A preferential issue. || PREFERENTIAL ISSUE
+## The red book
+Now imagine that Nisar goes to the public. People ask, what do you do, how much do you earn, what can go wrong, and what do you want to do with my money? || Business · accounts · RISKS · use of the money
+All this must stand in a book, the prospectus. || PROSPECTUS
+But what does a share cost? He does not know it yet. First he must hear what people would give. This is called book building. || BOOK BUILDING: collect bids first, then fix the price
+So he brings out a book in which everything stands except the price, or how many shares there will be. This is the red herring prospectus, R-H-P. || RED HERRING PROSPECTUS (RHP): WITHOUT the final PRICE or QUANTITY
+It gives only a band, from a lowest price to a highest price. || PRICE BAND: floor to cap
+The highest must be at least five per cent above the lowest, and at most twenty per cent. || CAP: 105% to 120% of the FLOOR
+If the floor is a hundred rupees, the top may be anything from a hundred and five to a hundred and twenty. || Floor 100 → cap 105 to 120
+Then the orders come in, and from them the real price is found. || Bids → FINAL PRICE
+This book goes to the Registrar of Companies, at least three days before the offer opens. || FILED with the REGISTRAR OF COMPANIES at least 3 DAYS before opening
+More than thirty past questions are about this red book, and nearly all want one thing. What is missing in it? || What does it NOT contain?
+What is missing in a red herring prospectus? || RHP: what is missing? || 7
+The final price, or the number of shares. || FINAL PRICE / QUANTITY
+Risks, use of the money, business, final price. Which one will you not find there? || Risks · use of money · business · final price: NOT in it? || 7
+The final price. || FINAL PRICE
+The lowest price is two hundred and fifty rupees. How high may the top be at most? || Floor 250: highest cap? || 12
+A hundred and twenty per cent, three hundred rupees. || 250 × 120% = Rs 300
+## Hoshangabad, Denwa Commercial Bank
+Now two customers on one morning in Hoshangabad. Meenakshi sits with them at Denwa Commercial Bank, and Suresh asks her afterwards. || Denwa Commercial Bank, Hoshangabad
+The first is a flour mill, not listed. It wants to offer shares to everybody. What is it? || Unlisted, to the public? || 6
+An IPO. || IPO
+It wants to file its red book one day before the start. Is this in time? || RHP filed 1 day before: in time? || 7
+No, it must be three days at least. || NO: 3 DAYS
+The second is a listed sugar factory. It gives its owners one free share for each two, out of its reserves. What is this? || Listed, 1 free share for 2, from reserves? || 7
+A bonus issue. || BONUS ISSUE
+And it also sells shares to two chosen investors. What is this? || Shares to two chosen investors? || 6
+A preferential issue. || PREFERENTIAL ISSUE
+## Five questions, the way the paper asks them
+Nisar has tea in glasses with no handles, so hold them at the rim. First. What does IPO stand for? || 1. IPO: full form? || 6
+Initial public offer. || INITIAL PUBLIC OFFER
+Second. To whom are rights shares offered? || 2. Rights shares: to whom? || 6
+To the shareholders that a company already has. || EXISTING SHAREHOLDERS
+Third. What must owners pay for bonus shares? || 3. Bonus shares: price? || 6
+Nothing. || FREE
+Fourth. With whom is the red herring prospectus filed? || 4. RHP: filed with? || 6
+With the Registrar of Companies. || REGISTRAR OF COMPANIES
+Fifth. Which market gives an investor the chance to sell again? || 5. Selling again: which market? || 6
+The secondary market. || SECONDARY MARKET
+## From memory
+There is still chalk. Write the six ways on the wall. Which are they? || M: CAPITAL MARKET over 1 year → PRIMARY: new, money to the company · SECONDARY: old, liquidity → PUBLIC: IPO (unlisted), FPO (listed) → OWNERS: rights (pay), bonus (free, 3 reserves) → A FEW: preferential → BOTH: composite → RED BOOK: no final price, cap 105 to 120%, 3 days before → 90%, 3 to 10 days, 2 lakh || 16
+IPO, FPO, rights, bonus, preferential, composite. || IPO · FPO · RIGHTS · BONUS · PREFERENTIAL · COMPOSITE
+And the one thing that the red book leaves open? || RHP leaves open? || 6
+The final price, or the number of shares. || FINAL PRICE / QUANTITY
+Nisar puts the chalk down and asks, may I do it next month? He has earned four crore last year. || Profit 4 crore last year: may he do an IPO?
+SEBI has three numbers for him. And his customers ask, when I order a share, does my money leave my account at once? What do you think? Mind your head at the shutter. || Which numbers? And where is the investor's money?

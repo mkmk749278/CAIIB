@@ -9,7 +9,7 @@
 ## Opening
 Look at this ten rupee note. It has been in so many hands that it is soft like cloth. But one thing you can still read on it, Reserve Bank of India, and below it a signature. || JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · Rules as on 31 December 2026
 All the banks we have met stand under this one bank. It gives them their licence, and it looks into their books. So I asked you, who looks after the Reserve Bank? Who owns it, and may anyone give it an order? || Who owns RBI? Who runs it? Who may order it?
-The government owns it. A board runs it. And yes, there is one who may give it an order, but he must first ask somebody. || OWNER: Government of India · RUN BY: the Central Board
+The government owns it, and a board runs it. And yes, the government can give it an order, but it must first consult someone. || OWNER: Government of India · RUN BY: the Central Board
 We go to its birth first, then to its money, then to the table where the board sits. || 1. Birth 2. Money 3. The board 4. Who may give orders
 ## How it was born
 A hundred years ago India had no central bank. The government looked after the notes, and the Imperial Bank looked after some of the rest. || Before RBI: government + Imperial Bank
@@ -24,10 +24,10 @@ The Hilton Young Commission. || HILTON YOUNG
 And when did it start its work? || Started work? || 6
 On the first of April, nineteen thirty-five. || 1 APRIL 1935
 ## The two laws
-The law of nineteen thirty-four is about the Reserve Bank itself. In its first version it had five chapters. Others were put in between later. At the end there are two lists, called schedules. || RBI ACT: 5 original chapters (later ones inserted) + 2 SCHEDULES
+The law of nineteen thirty-four is about the Reserve Bank itself. In its original version it had five chapters, and more chapters were added in between later. At the end there are two lists, called schedules. || RBI ACT: 5 original chapters (later ones inserted) + 2 SCHEDULES
 The first schedule divides India into four areas. The second names the scheduled banks. || FIRST: 4 areas · SECOND: scheduled banks
 Section three is its birth certificate. There shall be a bank, it says, and it shall be called the Reserve Bank of India. || SECTION 3: RBI is established
-And the other banks? Until then they stood in the companies law, like a cloth mill. The Indian Companies Act of nineteen thirteen had a small part for them. || Banks before 1949: INDIAN COMPANIES ACT, 1913 (Part XA, since 1936)
+And what about the other banks? Until then they were covered under the companies law, just like a cloth mill. The Indian Companies Act of nineteen thirteen had a small part for them. || Banks before 1949: INDIAN COMPANIES ACT, 1913 (Part XA, since 1936)
 That was not enough. When a cloth mill fails, its owners lose. When a bank fails, a whole town loses. || Not enough for banks
 So in March nineteen forty-nine they got their own law. At first it was called the Banking Companies Act, and since nineteen sixty-six it has been the Banking Regulation Act. || BANKING REGULATION ACT, 1949 · in force 16 March 1949 · old name: Banking Companies Act (until 1 March 1966)
 In twenty twenty-five Parliament changed both of them, and the laws of the State banks too, with one single act. || BANKING LAWS (AMENDMENT) ACT, 2025: 19 changes in 5 laws
@@ -38,7 +38,7 @@ Section three. || 3
 ## Its own money
 Now guess. The bank of all banks, with all the gold and all the dollars. How large is its capital? || RBI's own capital?
 Five crore rupees. That is less than some houses in Mumbai cost. || CAPITAL OF RBI: Rs 5 CRORE (Section 4)
-It was a great sum in nineteen thirty-five, and nobody has changed it since. Close to thirty past questions ask for it, so keep it. || Unchanged since 1935
+It was a huge sum in nineteen thirty-five, and nobody has changed it since. Close to thirty past questions ask for it, so remember this number. || Unchanged since 1935
 It also has reserves, of course, and they are very large. But the capital is five crore. || Reserves are separate
 And does it pay income tax? Section forty-eight says no. No income tax and no super tax. || SECTION 48: NO INCOME TAX, NO SUPER TAX
 Somebody may ask about GST. The section does not say a word about it. || GST: not mentioned in Section 48
@@ -54,7 +54,7 @@ Now India is large. It has four areas, west, east, north and south, and each has
 Then the government names ten others, from industry, from farming, from universities. || + 10 DIRECTORS named by the Central Government
 And two of its own officers. In old books there is only one, but today it is two. || + 2 GOVERNMENT OFFICIALS (old books: 1)
 Five, four, ten and two. That makes twenty-one. || 5 + 4 + 10 + 2 = 21
-How long may they stay? The governor and his deputies for not more than five years at a time, and they can be appointed again. || GOVERNOR and DEPUTY GOVERNORS: up to 5 YEARS
+How long can they stay? The governor and his deputies can hold office for not more than five years at a time, and they can be appointed again. || GOVERNOR and DEPUTY GOVERNORS: up to 5 YEARS
 The ten others stay for four years, and may come back once. So eight years at most. || The 10 DIRECTORS: 4 YEARS, at most 2 terms
 And those from the four local boards sit here only as long as they sit there. || Local Board directors: as long as they are on the Local Board
 There is one title that sounds as if it belonged here, executive director. He is an officer of the Reserve Bank, but he has no chair on this board. The head of the bankers' association has none either. || NOT on the board: EXECUTIVE DIRECTORS of RBI · CEO of the Indian Banks' Association
@@ -66,7 +66,7 @@ A governor, a deputy governor, an executive governor. Which of them does not exi
 The executive governor. || "EXECUTIVE GOVERNOR"
 ## How the board works
 The board must meet at least six times a year. And there must be at least one meeting in each quarter, so that nobody puts all six into winter. || MEETINGS (Section 13): at least 6 A YEAR, at least 1 in each QUARTER
-Do you remember the other table, with six chairs? That was the MPC, and there it was four times a year. So board six, MPC four. || CENTRAL BOARD: 6 · MPC: 4
+Do you remember the other table with six chairs? That was the Monetary Policy Committee, or MPC, which meets four times a year. So the board meets six times, and the MPC meets four. || CENTRAL BOARD: 6 · MPC: 4
 The governor takes the chair. If the votes are equal, he votes a second time. You know that already from the other table. || TIE: the Governor's second, CASTING vote
 At that other table one of the deputy governors sits too, but he never leads it. The chair is always for the governor. || Deputy Governor: member of the MPC, never its chairperson
 How often must the Central Board meet in a year? || Central Board meetings? || 6
