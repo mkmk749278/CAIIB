@@ -32,6 +32,7 @@ Price and yield move in the same direction. False. || "PRICE and YIELD: same dir
 A shorter bond is more sensitive. False. || "SHORTER bond: more sensitive" ✗
 A higher coupon makes the price move more. False. || "HIGHER coupon: moves more" ✗
 And the finest one. If the coupon is above the market rate, the bond sells at a discount. False, it sells at a premium. You know that from last time. || "COUPON > MARKET RATE: discount" ✗ → PREMIUM
+And if the coupon is equal to the market rate, the price is equal to the face value. The bond stands at par. || COUPON = MARKET RATE (YTM) → PRICE = FACE VALUE
 Then this one. A premium grows as the last day comes near. Also false. Both a premium and a discount shrink until the price is at par. || "PREMIUM grows near maturity" ✗ → it SHRINKS
 You try it. The price rises in a straight line when the yield falls. True or false? || "the price rises in a STRAIGHT LINE" : true? || 8
 False. It is a curve. || FALSE: CONVEX

@@ -25,7 +25,7 @@ From the brother we go to the aunt. Under A-S nineteen on leases, she gives the 
 At the end, who has really used up this van? Sankari. She also carries the repairs and the risk. So it is nearly as if she had bought it. This is a finance lease. || FINANCE LEASE: nearly all RISKS and REWARDS go to the user
 Then she shows the van in her books as an asset, and what she still has to pay as a debt. || User shows: ASSET + LIABILITY
 And if she took it only for the festival week? Then it is a plain rent. We call it an operating lease, and the rent is a cost. || OPERATING LEASE: only rent, a cost
-A contract for a service alone, say a cook for a wedding, is no lease at all. || Pure SERVICE contract: NOT a lease · AS 19 for leases from 1 APRIL 2001
+A contract for a service alone, say a cook for a wedding, is no lease at all. And the standard counts for leases from the first of April two thousand and one. || Pure SERVICE contract: NOT a lease · AS 19 for leases from 1 APRIL 2001
 Which are the two kinds of lease under A-S nineteen? || Two kinds of lease? || 7
 Finance lease and operating lease. || FINANCE LEASE · OPERATING LEASE
 A machine lasts eight years and is leased for one month. Which kind? || Life 8 years, lease 1 month: which kind? || 7
@@ -43,6 +43,7 @@ Now Marimuthu asks something wise. She has a profit, so why is her box empty? Th
 It has three drawers. The first is operating. Money from selling pickles, and money for limes and wages. || 1. OPERATING: daily business
 The second is investing. She buys a machine, or she sells one. || 2. INVESTING: buying and selling long-term assets
 The third is financing. A loan comes in, shares are sold, a loan is paid back. || 3. FINANCING: loans, shares, capital
+And where do interest and dividends go? If a normal company pays them, that is financing. If it receives them, that is investing. || INTEREST, DIVIDENDS (non-financial firm): PAID = FINANCING · RECEIVED = INVESTING
 In a bank it is different, of course. For us, loans and deposits are the daily business. So they are operating. || BANK: loans and deposits = OPERATING
 And what counts as cash? The box, the bank account, and also what turns into cash within three months, almost without risk. That is a cash equivalent. || CASH EQUIVALENT: up to 3 MONTHS, almost no risk
 Which are the three drawers of the cash flow statement? || Three parts? || 8
@@ -62,6 +63,7 @@ It has three forms. They share operations, they share assets, or they share a co
 And if two firms become one, that is A-S fourteen, amalgamation. There are two ways. || AS 14: AMALGAMATION, 2 methods
 If it is a true merger, all figures are carried over as they stand. That is pooling of interests. || MERGER → POOLING OF INTERESTS: existing book values
 If one buys the other, it is the purchase method, and the assets and liabilities may be revalued. || PURCHASE → PURCHASE METHOD: fair values possible
+If the buyer pays more than the firm's assets are worth, the extra is goodwill, and it is normally written off within five years. || GOODWILL on amalgamation: written off over up to 5 YEARS
 A firm holds twenty-five per cent of the votes in another. What is the other one called? || 25% of the votes: the other is called? || 7
 An associate. || ASSOCIATE
 In which method do all book values stay as they are? || Book values stay: which method? || 7
@@ -70,6 +72,7 @@ Pooling of interests. || POOLING OF INTERESTS
 Before the payasam comes, five more, and for each one just one idea. || One idea each
 First, A-S seventeen, segment reporting: a large firm shows its results separately for each business segment, pickles here and papad there. || AS 17, SEGMENT REPORTING: by business and by region
 Next, A-S twenty-two. The tax office calculates profit in one way, and the company's books in another. When those timing differences even out in later years, the tax shifted to a future year is called deferred tax. || AS 22, TAXES ON INCOME: TIMING differences → DEFERRED TAX
+If the books show more profit than the tax office does, more tax will come later. That is a deferred tax liability. In the opposite case it is a deferred tax asset. || BOOK profit > TAX profit → DEFERRED TAX LIABILITY · opposite → DEFERRED TAX ASSET
 Next, A-S twenty-four, discontinuing operations. When a part of the business is being closed or sold, the reader must see this part separately. || AS 24, DISCONTINUING OPERATIONS: the closing part is shown separately
 Then A-S twenty-five, interim financial reporting. That means a report in between the annual ones, for example every quarter. The law or the market regulator decides who must publish an interim report, not this standard. || AS 25, INTERIM REPORTING: what it must contain · WHO must publish: law or SEBI
 Finally, A-S twenty-eight, impairment of assets. Suppose a machine stands in the books at one lakh, but it is really worth only seventy thousand. That drop in value is called impairment. || AS 28, IMPAIRMENT: book value > RECOVERABLE amount

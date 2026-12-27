@@ -104,7 +104,7 @@ N022 · On top stands the cash that the business makes. Profit after tax, plus d
 
 > 1 C: "TOP: PROFIT AFTER TAX + DEPRECIATION + INTEREST (+ lease rentals)"
 
-N023 · Why do we add depreciation? Because it has cost profit, but no cash. It is still in the till.
+N023 · Why do we add depreciation? Because it reduced profit, not cash. It is still in the till.
 
 > 1 C: "DEPRECIATION: no cash went out"
 
@@ -116,7 +116,7 @@ N025 · Let us do one. Profit after tax eighteen lakh, depreciation twelve, inte
 
 > 1 C: "18 + 12 + 10 = 40 LAKH"
 
-N026 · To pay are ten lakh of interest and fifteen lakh of principal. Twenty-five lakh.
+N026 · What must be paid is ten lakh of interest and fifteen lakh of principal. Twenty-five lakh.
 
 > 1 C: "10 + 15 = 25 LAKH"
 
@@ -280,11 +280,11 @@ N064 · Let us walk with the project from the beginning to the end, and pick up 
 
 > 1 C: "three phases: DESIGN · CONSTRUCTION · OPERATIONAL"
 
-N065 · Before the building starts, the money must be promised. When firm promises cover ninety per cent of the cost, we speak of financial closure.
+N065 · Before construction starts, the money must be tied up. When firm promises cover ninety per cent of the cost, we speak of financial closure.
 
 > 1 C: "FINANCIAL CLOSURE: binding commitments for at least 90% of the COST"
 
-N066 · Then the land. Before the first rupee goes out, at least half of it must be there, if it is infrastructure together with the government. For all other projects, three quarters.
+N066 · Then the land. Before the first rupee goes out, at least half of it must be there, if it is infrastructure built together with the government, a PPP. For all other projects, three quarters.
 
 > 1 C: "LAND before first payment: PPP infrastructure 50% · all others 75%"
 
@@ -358,7 +358,7 @@ N083 · So it asks five questions. Does it work technically? Will somebody buy i
 
 > 1 C: "TECHNICAL · COMMERCIAL · FINANCIAL · ECONOMIC · MANAGERIAL"
 
-N084 · A fine IRR helps nothing if the river moves its bed. All five must be right.
+N084 · A fine IRR is of no use if the river shifts its course. All five must be right.
 
 > 1 C: "all FIVE must hold"
 
@@ -404,7 +404,7 @@ N094 · The building is delayed by two and a half years. It is infrastructure. M
 
 > 1 C: "INFRASTRUCTURE, DCCO + 2.5 years: STANDARD?" · H: 9 s
 
-N095 · Yes. Up to three years are allowed.
+N095 · Yes. Up to three years is allowed.
 
 > 1 C: "YES: up to 3 YEARS"
 

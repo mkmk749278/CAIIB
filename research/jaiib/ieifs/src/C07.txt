@@ -53,6 +53,7 @@ These five are there the whole day. It is their work, so they are called whole-t
 Now India is large. It has four areas, west, east, north and south, and each has a small board of its own. One person comes from each of them. || 4 LOCAL BOARDS: Mumbai, Kolkata, New Delhi, Chennai → 1 each = 4
 Then the government names ten others, from industry, from farming, from universities. || + 10 DIRECTORS named by the Central Government
 And two of its own officers. In old books there is only one, but today it is two. || + 2 GOVERNMENT OFFICIALS (old books: 1)
+All this stands in section eight. The two officers may speak, but they may not vote, and they stay as long as the government wishes. || SECTION 8: Central Board · the 2 officials: NO VOTE, at the government's PLEASURE
 Five, four, ten and two. That makes twenty-one. || 5 + 4 + 10 + 2 = 21
 How long can they stay? The governor and his deputies can hold office for not more than five years at a time, and they can be appointed again. || GOVERNOR and DEPUTY GOVERNORS: up to 5 YEARS
 The ten others stay for four years, and may come back once. So eight years at most. || The 10 DIRECTORS: 4 YEARS, at most 2 terms

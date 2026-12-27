@@ -188,7 +188,7 @@ N043 · So the buyer pays into a special account at the bank. The bank gives the
 
 > 1 C: "ESCROW ACCOUNT: a third party holds the money until the CONDITIONS are met"
 
-N044 · What net worth does an insurance company with risk need from its bank?
+N044 · What net worth must a bank have to start an insurance company with risk?
 
 > 1 C: "Insurance with risk: net worth?" · H: 6 s
 
@@ -218,7 +218,7 @@ N050 · And in the profit and loss account they are part of other income, schedu
 
 > 1 C: "Commission and fees → OTHER INCOME, SCHEDULE 14"
 
-N051 · And our staff takes nothing from an insurer, neither cash nor gifts.
+N051 · And bank staff must not accept anything from an insurer, neither cash nor gifts.
 
 > 1 C: "STAFF: nothing from the insurer"
 
@@ -252,7 +252,7 @@ N058 · No, only through a group company.
 
 > 1 C: "NO: GROUP COMPANY"
 
-N059 · They want to put seven hundred crore into one finance company. The bank has six thousand. Allowed?
+N059 · They want to put seven hundred crore into one finance company. The bank has six thousand crore of capital and reserves. Allowed?
 
 > 1 C: "Rs 700 crore of Rs 6,000 crore: allowed?" · H: 10 s
 
@@ -278,7 +278,7 @@ N064 · Yes.
 
 ## Five questions, the way the paper asks them
 
-N065 · I can see our lights already, so five more until the gate. First. Which services are called para-banking, those in the core or those beside it?
+N065 · I can see our lights already, so five quick questions before we reach the gate. First. Which services are called para-banking, those in the core or those beside it?
 
 > 1 C: "1. Para-banking: core or beside it?" · H: 7 s
 
@@ -302,7 +302,7 @@ N070 · Pension fund management.
 
 > 1 C: "PENSION FUND MANAGEMENT"
 
-N071 · Fourth. What is a subsidiary called that belongs to the bank completely?
+N071 · Fourth. What do we call a subsidiary that belongs completely to the bank?
 
 > 1 C: "4. Owned 100%: called?" · H: 6 s
 

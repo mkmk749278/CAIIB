@@ -32,10 +32,10 @@ A bullet. || BULLET
 ## Can the machine carry the loan?
 Now the bank asks, does the business earn enough for interest and instalments? For this there is one ratio, the debt service coverage ratio, DSCR. || DSCR = DEBT SERVICE COVERAGE RATIO
 On top stands the cash that the business makes. Profit after tax, plus depreciation, plus the interest. If there is lease rent, that too. || TOP: PROFIT AFTER TAX + DEPRECIATION + INTEREST (+ lease rentals)
-Why do we add depreciation? Because it has cost profit, but no cash. It is still in the till. || DEPRECIATION: no cash went out
+Why do we add depreciation? Because it reduced profit, not cash. It is still in the till. || DEPRECIATION: no cash went out
 Below stands what must be paid. The interest, and the instalment of the loan. || BELOW: INTEREST + PRINCIPAL due
 Let us do one. Profit after tax eighteen lakh, depreciation twelve, interest ten. That is forty lakh. || 18 + 12 + 10 = 40 LAKH
-To pay are ten lakh of interest and fifteen lakh of principal. Twenty-five lakh. || 10 + 15 = 25 LAKH
+What must be paid is ten lakh of interest and fifteen lakh of principal. Twenty-five lakh. || 10 + 15 = 25 LAKH
 Forty by twenty-five is one point six. So for each rupee that is due, one rupee sixty has come in. || DSCR = 40 ÷ 25 = 1.6
 Take care that the interest stands in both places, on top and below. Many forget it once. || INTEREST: on top AND below
 Now you. Profit after tax ten lakh, depreciation six, interest four, principal due six. What is the DSCR? || PROFIT 10 · DEPRECIATION 6 · INTEREST 4 · PRINCIPAL 6: DSCR? || 18
@@ -78,8 +78,8 @@ Energy, transport, water, communication, and retail trade. Which one is not infr
 Retail trade. || RETAIL TRADE
 ## Numbers for the big project
 Let us walk with the project from the beginning to the end, and pick up the numbers on the way. It has three phases. It is designed, it is built, and it runs. || three phases: DESIGN · CONSTRUCTION · OPERATIONAL
-Before the building starts, the money must be promised. When firm promises cover ninety per cent of the cost, we speak of financial closure. || FINANCIAL CLOSURE: binding commitments for at least 90% of the COST
-Then the land. Before the first rupee goes out, at least half of it must be there, if it is infrastructure together with the government. For all other projects, three quarters. || LAND before first payment: PPP infrastructure 50% · all others 75%
+Before construction starts, the money must be tied up. When firm promises cover ninety per cent of the cost, we speak of financial closure. || FINANCIAL CLOSURE: binding commitments for at least 90% of the COST
+Then the land. Before the first rupee goes out, at least half of it must be there, if it is infrastructure built together with the government, a PPP. For all other projects, three quarters. || LAND before first payment: PPP infrastructure 50% · all others 75%
 PPP means public private partnership. || PPP = PUBLIC PRIVATE PARTNERSHIP
 Now it is built. The day on which it starts to work has a long name, the date of commencement of commercial operations. Short, DCCO. || DCCO = DATE OF COMMENCEMENT OF COMMERCIAL OPERATIONS
 Everybody knows that building takes longer than planned. So the bank may move this day, and the loan is still standard. Up to three years for infrastructure, up to two for the others. || DCCO may move: INFRASTRUCTURE up to 3 YEARS · others up to 2 YEARS → still STANDARD
@@ -98,7 +98,7 @@ When an old firm takes a loan, the bank looks back. At its balance sheets, its p
 A new project has no past. So the bank must look forward. || PROJECT: looks FORWARD · future cash, DSCR, IRR
 And if it goes wrong, the bank can often take only the project, not the houses of the founders. This is called limited recourse. || LIMITED RECOURSE: only the project stands for the loan
 So it asks five questions. Does it work technically? Will somebody buy it? Does the money add up? Is it good for the country? And are the people capable? || TECHNICAL · COMMERCIAL · FINANCIAL · ECONOMIC · MANAGERIAL
-A fine IRR helps nothing if the river moves its bed. All five must be right. || all FIVE must hold
+A fine IRR is of no use if the river shifts its course. All five must be right. || all FIVE must hold
 Is there somebody who has built such a thing before? To which kind of appraisal does this question belong? || has the promoter done it before? → which appraisal? || 9
 To the managerial one. || MANAGERIAL
 ## Hosur, Markandeya Bank
@@ -110,7 +110,7 @@ No. That is working capital. || NO: CASH CREDIT
 The second file is a power plant, not with the government. How much of the land must be there before the first payment? || POWER PLANT, not PPP: LAND at least ? || 9
 Seventy-five per cent. || 75%
 The building is delayed by two and a half years. It is infrastructure. May the loan stay standard? || INFRASTRUCTURE, DCCO + 2.5 years: STANDARD? || 9
-Yes. Up to three years are allowed. || YES: up to 3 YEARS
+Yes. Up to three years is allowed. || YES: up to 3 YEARS
 ## Five questions, the way the paper asks them
 Basheer has a plaster on his finger, and you have five questions, the way the paper asks them. First. Interest during the term, and all of the principal at the end? || 1. INTEREST only, all PRINCIPAL at the end = ? || 7
 Bullet repayment. || BULLET

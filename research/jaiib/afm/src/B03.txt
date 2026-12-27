@@ -21,7 +21,7 @@ What is left is the gross profit. || → GROSS PROFIT (or gross loss)
 And if we lost money on the goods? Then the gross loss makes up the missing amount on the credit side. || GROSS LOSS: on the CREDIT side of Trading
 Closing stock, gross loss, carriage inward. Which one stands on the debit side of the trading account? || Closing stock · gross loss · carriage inward: DEBIT side of Trading? || 9
 Carriage inward. || CARRIAGE INWARD
-A shop for electronics buys computer parts to sell them. Which account? || Computer parts bought for RESALE: which account? || 7
+An electronics shop buys computer parts to sell them. Which account? || Computer parts bought for RESALE: which account? || 7
 Trading, as purchases. || TRADING, debit
 ## The second box
 Now the jar is on the shelf. But somebody has to run the office, talk to customers and send the parcels. || running the office, selling, sending
@@ -39,7 +39,7 @@ Profit and loss, on the credit side. || P&L, credit
 Import duty on raw material, or a provision for doubtful debts. Which one belongs to trading? || IMPORT DUTY on raw material, or PROVISION for doubtful debts: Trading? || 9
 The import duty. || IMPORT DUTY
 ## The third box
-The third box is no account at all. It is a picture, the balance sheet. || BALANCE SHEET: a STATEMENT, not an account
+The third box is not an account at all. It is a picture, the balance sheet. || BALANCE SHEET: a STATEMENT, not an account
 Into it goes what lives on after the thirty-first of March. Machines, stock, debtors, cash, loans, creditors, capital. || what lives ON: assets · liabilities · capital
 You remember the three kinds of accounts. Real, personal, nominal. Now you see what they are good for. The nominal ones, income and expense, die at the year end. They are closed into the first two boxes. || NOMINAL accounts (income, expense) → closed to TRADING, P&L
 Real and personal accounts live on, in the third box. || REAL and PERSONAL accounts → BALANCE SHEET
@@ -63,7 +63,7 @@ And suppose a fire burns the store. Such a loss does not come every year. It goe
 The net profit is known. And now, who gets it? For this there is a small box behind, the profit and loss appropriation account. || PROFIT & LOSS APPROPRIATION ACCOUNT: who GETS the profit?
 To appropriate means to share out. On the credit side stands what can be shared. This year's net profit, what was left from last year, and money taken out of a reserve. || CREDIT: net profit · balance from last year · amount withdrawn from RESERVES
 On the debit side we show how it is distributed: transfers to reserves, dividends to shareholders, and the balance carried forward to next year. || DEBIT: transfer to RESERVES · DIVIDEND · balance carried forward
-Now a trap. The income tax of this year. Is it sharing out the profit? No. It has to be paid, it is a charge against the profit. So it stands in the profit and loss account. || INCOME TAX of this year = a CHARGE → P&L, not Appropriation
+Now a trap. This year's income tax. Is it sharing out the profit? No. It has to be paid, it is a charge against the profit. So it stands in the profit and loss account. || INCOME TAX of this year = a CHARGE → P&L, not Appropriation
 Everything that must be paid, whether we like it or not, is a charge. What we decide ourselves is an appropriation. || must → CHARGE (P&L) · decide → APPROPRIATION
 A company wants to pay a dividend. Out of which account? || DIVIDEND: out of which account? || 8
 The profit and loss appropriation account. || P&L APPROPRIATION
@@ -102,7 +102,7 @@ In the order of liquidity. || LIQUIDITY
 Fifth. The accounts of debtors and creditors. Closed to profit and loss, or carried to the balance sheet? || 5. DEBTORS, CREDITORS: P&L or balance sheet? || 7
 To the balance sheet. || BALANCE SHEET
 ## From memory
-Shake each box once. What belongs in the first? || M: TRADING: opening stock, purchases, DIRECT expenses | sales, closing stock → GROSS PROFIT → P&L: INDIRECT expenses | gross profit, other income → NET PROFIT → APPROPRIATION: reserves, dividend | profit, reserves used → BALANCE SHEET: real + personal, on a DATE; banks liquidity, companies permanence → banks 25% to reserve || 11
+Shake each box once. What goes into the first box? || M: TRADING: opening stock, purchases, DIRECT expenses | sales, closing stock → GROSS PROFIT → P&L: INDIRECT expenses | gross profit, other income → NET PROFIT → APPROPRIATION: reserves, dividend | profit, reserves used → BALANCE SHEET: real + personal, on a DATE; banks liquidity, companies permanence → banks 25% to reserve || 11
 Everything around the goods. Stock, purchases, direct expenses, sales. || the GOODS
 Inward or outward, which carriage goes to trading? || CARRIAGE to Trading: inward or outward? || 6
 Inward. || INWARD

@@ -14,7 +14,7 @@ And because you already know how a REIT works, half of today's class is already 
 ## The same, and different
 First, what is the same? Both are trusts, both are under SEBI, and both have rules of twenty fourteen. || SAME: TRUST · SEBI · 2014
 Both must give out at least ninety per cent of their cash. || SAME: at least 90% PAID OUT
-Both are business trusts for the tax. And in both a new issue starts at ten to fifteen thousand rupees, and later you can buy one single unit. || SAME: BUSINESS TRUST · Rs 10,000 to Rs 15,000 · 1 unit
+Both are treated as business trusts for tax purposes. And in both a new issue starts at ten to fifteen thousand rupees, and later you can buy one single unit. || SAME: BUSINESS TRUST · Rs 10,000 to Rs 15,000 · 1 unit
 In old papers it says one lakh for an InvIT, and before that ten lakh. || OLD InvIT minimum: Rs 1 lakh, Rs 10 lakh
 And what is different? The thing that they own. Buildings here, infrastructure there. || DIFFERENT: REAL ESTATE ↔ INFRASTRUCTURE
 What must both pay out at least? || REIT and InvIT: pay out? || 6
@@ -43,7 +43,7 @@ The builder gets his money back, the bank gets its loan back, and both can start
 The government does the same with its old roads. It gives them away for some years and gets money at once. This is monetisation. || NATIONAL MONETISATION PIPELINE: old roads → money for new ones
 The road is not sold for ever. It comes back. || NOT sold for ever: it comes BACK
 The first public InvIT in India was IRB in twenty seventeen, with toll roads. || FIRST: IRB INVIT FUND, 2017
-And a report of the government in twenty twenty-three counted one lakh forty thousand crore in all InvITs. || Government report, 2023: Rs 1.4 LAKH CRORE under management
+And a government report in twenty twenty-three counted one lakh forty thousand crore across all InvITs. || Government report, 2023: Rs 1.4 LAKH CRORE under management
 Which problem of the banks does an InvIT solve? || Which bank problem does it solve? || 8
 Short deposits against long loans. || ASSET-LIABILITY MISMATCH
 ## Two kinds
@@ -51,12 +51,12 @@ Next, let us look at the types of InvITs. There are only two kinds, public and p
 The public one is for everybody, for Ramdin too. So at least eighty per cent must be finished roads that already earn. || PUBLIC: for all · at least 80% COMPLETED and earning · pays every 6 months
 The private one is only for large investors. It may also have roads that are still being built. || PRIVATE: large investors only · may hold projects UNDER CONSTRUCTION
 And by sector, an InvIT can be in energy, transport and logistics, or communication, all three are allowed. || BRANCHES: ENERGY · TRANSPORT and LOGISTICS · COMMUNICATION
-An InvIT may borrow up to forty-nine per cent, and with the very best rating up to seventy. || LOANS: 49% · up to 70% with AAA and a good record
+An InvIT may borrow up to forty-nine per cent of its asset value, and with the very best rating up to seventy. || LOANS: 49% · up to 70% with AAA and a good record
 Public, private, hybrid. Which one does not exist? || Public · private · hybrid InvIT: which does not exist? || 7
 Hybrid. || HYBRID
 How much of a public InvIT must be finished and earning? || Public InvIT: finished and earning? || 6
 Eighty per cent. || 80%
-Up to which share may an InvIT borrow with the best rating? || With AAA: loans up to? || 6
+Up to what percentage may an InvIT borrow with the best rating? || With AAA: loans up to? || 6
 Seventy per cent. || 70%
 ## Good and bad
 What is good? The money comes in steadily, for fifteen or thirty years. Tolls often rise with prices. || GOOD: steady income 15 to 30 years · tolls rise with prices
@@ -74,7 +74,7 @@ Gains on listed units. More than twelve months, twelve and a half per cent above
 In the old rule it was three years, not one. And short-term was fifteen. || OLD: 36 months · short-term 15%
 Ramdin sells InvIT units after two years. Long-term or short-term? || Sold after 2 years: long or short? || 6
 Long-term. || LONG-TERM
-At which rate is it taxed above the free sum? || Long-term rate? || 6
+At what rate is it taxed above the exempt limit? || Long-term rate? || 6
 Twelve and a half per cent. || 12.5%
 ## Pandharpur, Bhima Valley Commercial Bank
 Now let us test both trusts side by side. In Pandharpur, Rukaiya has four slips at Bhima Valley Commercial Bank, and Tanaji says REIT or InvIT, or he does the sum. || Bhima Valley Commercial Bank, Pandharpur

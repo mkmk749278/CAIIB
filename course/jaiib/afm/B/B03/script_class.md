@@ -64,7 +64,7 @@ N013 · Carriage inward.
 
 > 1 C: "CARRIAGE INWARD"
 
-N014 · A shop for electronics buys computer parts to sell them. Which account?
+N014 · An electronics shop buys computer parts to sell them. Which account?
 
 > 1 C: "Computer parts bought for RESALE: which account?" · H: 7 s
 
@@ -132,7 +132,7 @@ N029 · The import duty.
 
 ## The third box
 
-N030 · The third box is no account at all. It is a picture, the balance sheet.
+N030 · The third box is not an account at all. It is a picture, the balance sheet.
 
 > 1 C: "BALANCE SHEET: a STATEMENT, not an account"
 
@@ -224,7 +224,7 @@ N051 · On the debit side we show how it is distributed: transfers to reserves, 
 
 > 1 C: "DEBIT: transfer to RESERVES · DIVIDEND · balance carried forward"
 
-N052 · Now a trap. The income tax of this year. Is it sharing out the profit? No. It has to be paid, it is a charge against the profit. So it stands in the profit and loss account.
+N052 · Now a trap. This year's income tax. Is it sharing out the profit? No. It has to be paid, it is a charge against the profit. So it stands in the profit and loss account.
 
 > 1 C: "INCOME TAX of this year = a CHARGE → P&L, not Appropriation"
 
@@ -372,7 +372,7 @@ N086 · To the balance sheet.
 
 ## From memory
 
-N087 · Shake each box once. What belongs in the first?
+N087 · Shake each box once. What goes into the first box?
 
 > 1 M: TRADING: opening stock, purchases, DIRECT expenses | sales, closing stock → GROSS PROFIT → P&L: INDIRECT expenses | gross profit, other income → NET PROFIT → APPROPRIATION: reserves, dividend | profit, reserves used → BALANCE SHEET: real + personal, on a DATE; banks liquidity, companies permanence → banks 25% to reserve · H: 11 s
 

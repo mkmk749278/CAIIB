@@ -1,6 +1,6 @@
 # C10 · "Whose soya is this?" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 26 of 26 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8 / 8 / 9 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: C3.4, C3.5 (Banking Regulation Act 1949: definition, business, board, capital, dividend, shares, SLR, nomination).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · rules as on 31 December 2026".
 - Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customer: Badri (grain trader). Case: Shivnath Bank, Durg: Ananya, Farooq.
@@ -198,242 +198,246 @@ N045 · And if a bank takes something out of this fund, it must tell the Reserve
 
 > 1 C: "Taking money OUT: report to RBI within 21 DAYS"
 
-N046 · Our profit is fifty crore. By law, how much goes into the reserve fund at least?
+N046 · The central government can free a bank from this duty, once the reserve fund and the share premium together are as large as the paid-up capital.
+
+> 1 C: "EXEMPTION by CENTRAL GOVT: reserve fund + share premium ≥ PAID-UP CAPITAL"
+
+N047 · Our profit is fifty crore. By law, how much goes into the reserve fund at least?
 
 > 1 C: "Profit 50 crore: to the Reserve Fund at least?" · H: 9 s
 
-N047 · Ten crore.
+N048 · Ten crore.
 
 > 1 C: "10 CRORE"
 
-N048 · How much may one owner vote with, if he has forty per cent of the shares?
+N049 · How much may one owner vote with, if he has forty per cent of the shares?
 
 > 1 C: "Holds 40% of the shares: voting rights?" · H: 7 s
 
-N049 · Twenty-six per cent.
+N050 · Twenty-six per cent.
 
 > 1 C: "26%"
 
 ## Shares and friends
 
-N050 · Under section nineteen, may a bank own another company? Yes, it may own a subsidiary company, as long as that company does work related to banking.
+N051 · Under section nineteen, may a bank own another company? Yes, it may own a subsidiary company, as long as that company does work related to banking.
 
 > 1 C: "SECTION 19(1): SUBSIDIARY only for PERMITTED business"
 
-N051 · But a subsidiary that makes shoes, no.
+N052 · But a subsidiary that makes shoes, no.
 
 > 1 C: "No subsidiary for other business"
 
-N052 · And if it only buys shares? Then at most thirty per cent of that company, or thirty per cent of its own capital and reserves, and always the smaller of the two.
+N053 · And if it only buys shares? Then at most thirty per cent of that company, or thirty per cent of its own capital and reserves, and always the smaller of the two.
 
 > 1 C: "SECTION 19(2): at most 30% of THAT company's capital or 30% of OUR capital and reserves, the LESSER"
 
-N053 · Let us count it once. A cement company has a capital of two hundred crore. Our own capital and reserves are five hundred. How many crore of shares may we hold?
+N054 · Let us count it once. A cement company has a capital of two hundred crore. Our own capital and reserves are five hundred. How many crore of shares may we hold?
 
 > 1 C: "Company's capital 200 · our capital + reserves 500: at most?" · H: 14 s
 
-N054 · Thirty per cent of two hundred is sixty, and of five hundred it is one hundred and fifty. The smaller one counts, so sixty crore.
+N055 · Thirty per cent of two hundred is sixty, and of five hundred it is one hundred and fifty. The smaller one counts, so sixty crore.
 
 > 1 C: "60 or 150 → 60 CRORE"
 
-N055 · Then section twenty stops risky favours. We may not lend against our own shares, and we may not give an unsecured loan to a director or to a firm linked to them.
+N056 · Then section twenty stops risky favours. We may not lend against our own shares, and we may not give an unsecured loan to a director or to a firm linked to them.
 
 > 1 C: "SECTION 20: NO loan against our OWN SHARES · NO UNSECURED loan to DIRECTORS or their firms"
 
-N056 · Can you see why? If the bank falls, its own shares are paper.
+N057 · Can you see why? If the bank falls, its own shares are paper.
 
 > 1 C: "Own shares are worthless when you need them"
 
-N057 · And under section twenty-one, the Reserve Bank can control bank advances, telling banks whom they may lend to, for what purpose, and how much margin or security they must take.
+N058 · And under section twenty-one, the Reserve Bank can control bank advances, telling banks whom they may lend to, for what purpose, and how much margin or security they must take.
 
 > 1 C: "SECTION 21: RBI may control ADVANCES"
 
-N058 · Which section holds the rule for subsidiaries and for shares?
+N059 · Which section holds the rule for subsidiaries and for shares?
 
 > 1 C: "Subsidiaries and shares: Section?" · H: 6 s
 
-N059 · Nineteen.
+N060 · Nineteen.
 
 > 1 C: "19"
 
 ## The great section
 
-N060 · Now the one with thirty questions, so stand still for a moment. Section twenty-four, the Statutory Liquidity Ratio, SLR.
+N061 · Now the one with thirty questions, so stand still for a moment. Section twenty-four, the Statutory Liquidity Ratio, SLR.
 
 > 1 C: "SECTION 24: STATUTORY LIQUIDITY RATIO (SLR)"
 
-N061 · A part of what we owe our depositors must lie ready, in cash, in gold, or in government bonds that are not pledged to anybody.
+N062 · A part of what we owe our depositors must lie ready, in cash, in gold, or in government bonds that are not pledged to anybody.
 
 > 1 C: "CASH · GOLD · UNENCUMBERED APPROVED SECURITIES"
 
-N062 · How much, the Reserve Bank decides. But the law draws a line above it, not more than forty per cent.
+N063 · How much, the Reserve Bank decides. But the law draws a line above it, not more than forty per cent.
 
 > 1 C: "RBI fixes it · the Act's CEILING: 40%"
 
-N063 · Today it is eighteen per cent. There used to be a floor of twenty-five too, but this floor is gone since two thousand seven.
+N064 · Today it is eighteen per cent. There used to be a floor of twenty-five too, but this floor is gone since two thousand seven.
 
 > 1 C: "Now 18% · old floor of 25%: gone since 2007"
 
-N064 · Under which act and section is the SLR?
+N065 · Under which act and section is the SLR?
 
 > 1 C: "SLR: Act and Section?" · H: 6 s
 
-N065 · Section twenty-four of the Banking Regulation Act.
+N066 · Section twenty-four of the Banking Regulation Act.
 
 > 1 C: "SECTION 24, BANKING REGULATION ACT, 1949"
 
-N066 · And the highest rate that the law allows?
+N067 · And the highest rate that the law allows?
 
 > 1 C: "Highest SLR the Act allows?" · H: 6 s
 
-N067 · Forty per cent.
+N068 · Forty per cent.
 
 > 1 C: "40%"
 
 ## Who gets it after me?
 
-N068 · Before we practise, here is one counter rule updated in November twenty twenty-five: instead of just one nominee, a customer may now name up to four nominees to receive their money.
+N069 · Before we practise, here is one counter rule updated in November twenty twenty-five: instead of just one nominee, a customer may now name up to four nominees to receive their money.
 
 > 1 C: "NOMINATION: up to FOUR persons, since 1 November 2025 (old: one)"
 
-N069 · For a deposit, you can name them together with fixed shares, half to the wife, and a quarter to each child, as long as the shares add up to a hundred per cent.
+N070 · For a deposit, you can name them together with fixed shares, half to the wife, and a quarter to each child, as long as the shares add up to a hundred per cent.
 
 > 1 C: "DEPOSITS: SIMULTANEOUS (shares add up to 100%) or SUCCESSIVE"
 
-N070 · Or one after the other. If the first one is no longer alive, the second one gets it.
+N071 · Or one after the other. If the first one is no longer alive, the second one gets it.
 
 > 1 C: "SUCCESSIVE: one after the other"
 
-N071 · For a locker only the second way is allowed. You cannot cut a necklace into four pieces.
+N072 · For a locker only the second way is allowed. You cannot cut a necklace into four pieces.
 
 > 1 C: "LOCKERS and safe custody: only SUCCESSIVE"
 
-N072 · And for a loan there is no nominee. Nobody wants to inherit it.
+N073 · And for a loan there is no nominee. Nobody wants to inherit it.
 
 > 1 C: "LOANS: NO nomination"
 
-N073 · Deposit, locker, loan. For which of them is there no nominee?
+N074 · Deposit, locker, loan. For which of them is there no nominee?
 
 > 1 C: "Deposit · locker · loan: NO nomination for?" · H: 6 s
 
-N074 · For the loan.
+N075 · For the loan.
 
 > 1 C: "LOAN"
 
 ## Durg, Shivnath Bank
 
-N075 · Now let us test these rules with four quick cases: in Durg, the directors of Shivnath Bank meet tomorrow, and Ananya looks through their wishes while Farooq keeps the book of the law on his knees.
+N076 · Now let us test these rules with four quick cases: in Durg, the directors of Shivnath Bank meet tomorrow, and Ananya looks through their wishes while Farooq keeps the book of the law on his knees.
 
 > 1 C: "Shivnath Bank, Durg"
 
-N076 · They have taken over a hotel, and want to keep it for nine years. The Reserve Bank knows nothing about it. Does Ananya let it pass?
+N077 · They have taken over a hotel, and want to keep it for nine years. The Reserve Bank knows nothing about it. Does Ananya let it pass?
 
 > 1 C: "A seized hotel for 9 years, RBI not asked: allowed?" · H: 7 s
 
-N077 · No. Seven years, and for more they must ask.
+N078 · No. Seven years, and for more they must ask.
 
 > 1 C: "NO: 7 YEARS, then RBI's permission"
 
-N078 · The profit was eighty crore. They want to put twelve into the reserve fund. Is it enough?
+N079 · The profit was eighty crore. They want to put twelve into the reserve fund. Is it enough?
 
 > 1 C: "Profit 80 · to the Reserve Fund 12: enough?" · H: 10 s
 
-N079 · No. Twenty per cent of eighty is sixteen.
+N080 · No. Twenty per cent of eighty is sixteen.
 
 > 1 C: "NO: 16 CRORE"
 
-N080 · A large customer asks for a loan, and brings shares of their own bank, Shivnath Bank, as security. May they accept it?
+N081 · A large customer asks for a loan, and brings shares of their own bank, Shivnath Bank, as security. May they accept it?
 
 > 1 C: "Loan against the bank's OWN shares?" · H: 6 s
 
-N081 · No.
+N082 · No.
 
 > 1 C: "NO: Section 20"
 
-N082 · And a widow wants to share her deposit among three nephews, fifty, thirty and twenty per cent. Is it allowed?
+N083 · And a widow wants to share her deposit among three nephews, fifty, thirty and twenty per cent. Is it allowed?
 
 > 1 C: "Deposit, three nominees: 50, 30, 20%: allowed?" · H: 8 s
 
-N083 · Yes. It is not more than four, and it makes a hundred.
+N084 · Yes. It is not more than four, and it makes a hundred.
 
 > 1 C: "YES"
 
 ## Five questions, the way the paper asks them
 
-N084 · The rat has gone, so we can sit down on the sacks. First. Trading in goods is forbidden by which section?
+N085 · The rat has gone, so we can sit down on the sacks. First. Trading in goods is forbidden by which section?
 
 > 1 C: "1. No trading in goods: Section?" · H: 6 s
 
-N085 · Section eight.
+N086 · Section eight.
 
 > 1 C: "8"
 
-N086 · Second. Borrowing, lending without security, letters of credit. Which of them may a bank not do?
+N087 · Second. Borrowing, lending without security, letters of credit. Which of them may a bank not do?
 
 > 1 C: "2. Borrowing · unsecured lending · letters of credit: which is NOT allowed?" · H: 8 s
 
-N087 · It may do all three.
+N088 · It may do all three.
 
 > 1 C: "ALL THREE are allowed (Section 6)"
 
-N088 · Third. Somebody says, section twenty-four is about the CRR. What is right?
+N089 · Third. Somebody says, section twenty-four is about the CRR. What is right?
 
 > 1 C: "3. "Section 24 = CRR": right?" · H: 7 s
 
-N089 · It is the SLR.
+N090 · It is the SLR.
 
 > 1 C: "24 = SLR"
 
-N090 · Fourth. Until when was one nominee the limit, and how many are there now?
+N091 · Fourth. Until when was one nominee the limit, and how many are there now?
 
 > 1 C: "4. Nominees now? Since when?" · H: 8 s
 
-N091 · Now four, since November twenty twenty-five.
+N092 · Now four, since November twenty twenty-five.
 
 > 1 C: "4, since 1 NOVEMBER 2025"
 
-N092 · Fifth. How much of the profit goes into the reserve fund by law?
+N093 · Fifth. How much of the profit goes into the reserve fund by law?
 
 > 1 C: "5. Reserve Fund: share of the profit?" · H: 6 s
 
-N093 · At least twenty per cent.
+N094 · At least twenty per cent.
 
 > 1 C: "20%"
 
 ## From memory
 
-N094 · Close the book, and look at the door of the warehouse. How did we answer Badri? Keep it, fill it, sell it?
+N095 · Close the book, and look at the door of the warehouse. How did we answer Badri? Keep it, fill it, sell it?
 
 > 1 M: A BANK MAY → BE: deposits from the public, for lending, withdrawable (5b) · the word bank (7) → NOT: trade (8), property over 7 years (9), managing agent (10) → BOARD: 51%, 8 years → PROFIT: 20% to the reserve (17), votes 26% (12) → SHARES: 30% (19), own shares never (20) → READY: SLR, at most 40% (24) → NOMINEES: 4 · H: 12 s
 
-N095 · Keep it for seven years. Do not fill it. And sell only what was pledged to us.
+N096 · Keep it for seven years. Do not fill it. And sell only what was pledged to us.
 
 > 1 C: "7 YEARS · NO TRADING · SELL THE SECURITY"
 
-N096 · Which two numbers belong to the owners, one for voting and one for the reserve fund?
+N097 · Which two numbers belong to the owners, one for voting and one for the reserve fund?
 
 > 1 C: "Voting? Reserve Fund?" · H: 8 s
 
-N097 · Twenty-six and twenty.
+N098 · Twenty-six and twenty.
 
 > 1 C: "26% · 20%"
 
-N098 · And what must a bank hold by section twenty-four?
+N099 · And what must a bank hold by section twenty-four?
 
 > 1 C: "Section 24?" · H: 6 s
 
-N099 · Cash, gold, and unpledged government bonds.
+N100 · Cash, gold, and unpledged government bonds.
 
 > 1 C: "CASH · GOLD · APPROVED SECURITIES"
 
-N100 · A last thought at the gate. All these rules are of no use if nobody looks. Who gives a bank its licence, and who may take it away? What happens when a bank fails on a Monday morning?
+N101 · A last thought at the gate. All these rules are of no use if nobody looks. Who gives a bank its licence, and who may take it away? What happens when a bank fails on a Monday morning?
 
 > 1 C: "Who licenses, who checks, who saves a bank?"
 
-N101 · And in my cupboard there are three accounts that nobody has touched for eleven years. What must we do with that money?
+N102 · And in my cupboard there are three accounts that nobody has touched for eleven years. What must we do with that money?
 
 > 1 C: "Accounts untouched for 11 years?"
 
-N102 · Lock the door, please, and give Badri his umbrella. He left it on the sacks.
+N103 · Lock the door, please, and give Badri his umbrella. He left it on the sacks.
 
 > 1 C: "Badri's umbrella"

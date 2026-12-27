@@ -17,7 +17,7 @@ Three hundred. || 300 JARS
 At the three hundredth jar the rent is paid. She has gained nothing, and she has lost nothing. This is the break-even point. || BREAK-EVEN POINT: NO PROFIT, NO LOSS
 There the sales are as large as all the costs together, the fixed and the variable ones. || TOTAL SALES = TOTAL COST, FIXED + VARIABLE
 And said in the other way, there the contribution is as large as the fixed cost. || CONTRIBUTION = FIXED COST
-So the first formula is what we have just done. || BREAK-EVEN in UNITS = FIXED COST ÷ CONTRIBUTION per UNIT
+So the first formula for break-even in units is what we have just done: fixed cost divided by contribution per unit. || BREAK-EVEN in UNITS = FIXED COST ÷ CONTRIBUTION per UNIT
 Not divided by the price. The fifty rupees do not all belong to the rent, thirty of them go for mangoes and work. || not ÷ PRICE ✗
 And every jar after that is worth twenty rupees of profit to her. If she sells three hundred and one, how much has she earned? || 301 JARS: PROFIT? || 8
 Twenty rupees. || Rs 20
@@ -28,7 +28,7 @@ To the fixed cost. || FIXED COST
 ## The same point in rupees
 The bank does not want to hear about jars. It wants rupees. Three hundred jars at fifty rupees, how much is that? || 300 × 50 = ? || 8
 Fifteen thousand rupees. || Rs 15,000
-Now the second formula. If you know the P/V ratio, you do not need the jars at all. || BREAK-EVEN in RUPEES = FIXED COST ÷ P/V RATIO
+Now the second formula, for break-even sales in rupees: fixed cost divided by the P/V ratio, so you do not need the jars at all. || BREAK-EVEN in RUPEES = FIXED COST ÷ P/V RATIO
 Her ratio was forty per cent. Six thousand, divided by point four. How much? || 6,000 ÷ 0.4 = ? || 10
 Fifteen thousand. The same. || Rs 15,000 ✓
 On your small calculator you can divide by forty, and then multiply by one hundred. || KEYS: 6000 ÷ 40 × 100 = 15000
@@ -47,7 +47,7 @@ Price sixty, variable cost forty, fixed cost two lakh. This time, how much are t
 Six lakh rupees. Ten thousand pieces, times sixty. || 2,00,000 ÷ 20 = 10,000 × 60 = Rs 6,00,000
 Do it here by way of the pieces. The ratio would be thirty-three point three three, and then you only get a crooked number. || crooked RATIO: go via the UNITS
 Now one with four costs. Factory overheads ten thousand and selling overheads fifteen thousand, both fixed. For each piece fifteen rupees for making and five for selling. The price is twenty-five. || FIXED 10,000 + 15,000 · VARIABLE 15 + 5 · PRICE 25
-First add what belongs together. How many pieces are it then? || UNITS? || 16
+First add the fixed costs together and the variable costs together. How many pieces is that? || UNITS? || 16
 Five thousand. Twenty-five thousand, divided by five. || 25,000 ÷ 5 = 5,000
 And the sixth. An app costs forty thousand to build. Each download brings five rupees and costs two. How many downloads? || FIXED 40,000 · PRICE 5 · VARIABLE 2: DOWNLOADS? || 14
 Thirteen thousand three hundred and thirty-three, and a little more. To cover everything you need one more, thirteen thousand three hundred and thirty-four. || 40,000 ÷ 3 = 13,333.33 → full cover: 13,334 · options often 13,333
@@ -58,7 +58,7 @@ One lakh rupees. || Rs 1,00,000
 And if the firm already earns something? Sales four lakh, ratio forty per cent, profit sixty thousand. || SALES 4,00,000 · P/V 40% · PROFIT 60,000
 The contribution is one lakh sixty thousand. So how much of it is fixed cost? || 1,60,000 − 60,000 = ? || 9
 One lakh rupees. || FIXED COST = SALES × P/V − PROFIT = Rs 1,00,000
-And if you want a certain profit, you treat it like one more rent. Fixed cost plus wanted profit, divided by the ratio. || TARGET PROFIT: (FIXED COST + PROFIT) ÷ P/V
+And if you want a certain profit, you treat it like one more rent: fixed cost plus target profit, divided by contribution per unit for units, or by the P/V ratio for rupees. || TARGET PROFIT: (FIXED COST + PROFIT) ÷ P/V
 Sankari wants two thousand rupees a month for herself. Six and two are eight thousand. How many jars? || (6,000 + 2,000) ÷ 20 = ? || 10
 Four hundred. || 400 JARS
 ## Two lines that cross
@@ -87,7 +87,7 @@ The third. The profit at that point is always zero, and it moves nothing. || 3 i
 Ponnusamy has listened and shakes his head. In real life it is not so smooth. || real life is not so SMOOTH
 He is right. We have assumed that every cost is either fixed or variable. || costs: FIXED or VARIABLE
 That the price and the cost per piece do not change. That the mixture of products stays the same. And that everything that is made is also sold. || PRICE, UNIT COST constant · SAME MIX · MADE = SOLD
-Still it helps very much. For the price, for the plan of the year, for a bonus to the staff. || USES: PRICING · PROFIT PLANNING · INCENTIVES
+Still, it helps very much, for setting prices, planning the year's budget, and deciding staff bonuses. || USES: PRICING · PROFIT PLANNING · INCENTIVES
 And for us in the bank. If a customer reaches the point only when he sells nine tenths of all he can make, a small bad month is enough, and he cannot pay the instalment. || CREDIT APPRAISAL: can he reach it and still PAY?
 To which branch of accounting does all this belong? || BREAK-EVEN: which ACCOUNTING? || 6
 To cost and management accounting. || COST and MANAGEMENT ACCOUNTING

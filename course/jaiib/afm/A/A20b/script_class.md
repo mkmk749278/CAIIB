@@ -88,7 +88,7 @@ N018 · Written down value.
 
 ## Good and bad sides
 
-N019 · Let us be fair to both. What speaks for equal parts? A child can calculate it. And it brings the book value exactly to zero, or to the scrap value.
+N019 · Let us be fair to both. What are the advantages of the straight line method? A child can calculate it. And it brings the book value exactly to zero, or to the scrap value.
 
 > 1 C: "STRAIGHT LINE + : simple · reaches ZERO or residual value"
 
@@ -96,11 +96,11 @@ N020 · What goes against straight line? The total yearly cost keeps rising, and
 
 > 1 C: "STRAIGHT LINE − : burden rises with repairs · not for tax"
 
-N021 · And for the written down value? The even burden. And it takes away much at the beginning, so when a better model comes after three years, little is left in the book.
+N021 · And for the written down value? The even burden. And it writes off a larger share in the early years, so when a better model comes after three years, very little book value is left.
 
 > 1 C: "WDV + : even burden · fits things that are soon OUTDATED · accepted for tax"
 
-N022 · Against it, something always stays in the book. And to find the exact rate from cost, life and scrap, you need an n-th root formula, which a basic calculator cannot easily do.
+N022 · Against it, a small book value always remains on the books. And to find the exact rate from cost, life and scrap, you need an n-th root formula, which a basic calculator cannot easily do.
 
 > 1 C: "WDV − : never zero · finding the RATE needs a root formula"
 
@@ -180,7 +180,7 @@ N040 · The revenue-based one.
 
 > 1 C: "REVENUE-based"
 
-N041 · One quick trap from past papers: you may see the word FIFO in the options, is FIFO a method of depreciation?
+N041 · One quick trap from past papers: you may see FIFO, First In First Out, in the options. Is FIFO a method of depreciation?
 
 > 1 C: "FIFO: a method of depreciation?" · H: 6 s
 
@@ -194,7 +194,7 @@ N043 · One relative of written down value is in a great hurry. It is called dou
 
 > 1 C: "DOUBLE DECLINING BALANCE"
 
-N044 · You take the rate of the equal parts and double it. With a life of five years, one fifth is twenty per cent a year. Double is forty.
+N044 · You take the straight line rate and double it. With a life of five years, one fifth is twenty per cent a year. Double is forty.
 
 > 1 C: "Life 5 years: 1 ÷ 5 = 20% → DOUBLE = 40%"
 

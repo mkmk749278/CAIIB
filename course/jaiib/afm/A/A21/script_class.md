@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Keep your chair, the man with the counter in his hand is already inside. His name is Mr Rajan, and he sells labelling machines that count every bottle.
+N001 · Stay seated, because a visitor with a bottle counter in his hand is already inside. His name is Mr Rajan, and he sells labelling machines that count every bottle.
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026"
 
@@ -146,11 +146,11 @@ N033 · Forty thousand.
 
 > 1 C: "4 slices = Rs 40,000"
 
-N034 · You see that much comes at the beginning and less later. In this it is like written down value. The books call it an accelerated method.
+N034 · Notice how a larger share comes in the early years and less in the later years. In this it is like written down value. The books call it an accelerated method.
 
 > 1 C: "ACCELERATED: high first, then less (like WDV)"
 
-N035 · But there is a difference. After fifteen slices nothing is left over. The book stands exactly at the residual value, as with the straight line.
+N035 · But there is a difference. After fifteen slices nothing is left over. The book value lands exactly at the residual value, just like in the straight-line method.
 
 > 1 C: "ends exactly at the RESIDUAL VALUE (like straight line)"
 
@@ -274,7 +274,7 @@ N064 · In the second year it earns about three thousand and twenty-one, and whe
 
 > 1 C: "+ 3,021.15 + 30,211.50 = 63,444.15"
 
-N065 · In the third year it earns six thousand three hundred and forty-four, and the last amount comes. One lakh.
+N065 · In the third year it earns six thousand three hundred and forty-four, and when she adds the last yearly instalment, the total reaches one lakh.
 
 > 1 C: "+ 6,344.42 + 30,211.50 = 1,00,000 (about)"
 
@@ -300,7 +300,7 @@ N070 · Investments that are tied to one purpose like this have a name in the pa
 
 ## Not only for machines
 
-N071 · A sinking fund also helps repay debts. Suppose a company has borrowed through debentures, long-term company bonds, and must pay back everything on one day.
+N071 · A sinking fund is not only for replacing machines; it also helps repay debts. Suppose a company has borrowed through debentures, long-term company bonds, and must pay back everything on one day.
 
 > 1 C: "also to REPAY a debt on one day (debentures)"
 
@@ -316,7 +316,7 @@ N074 · For both, a sinking fund makes the last day easy.
 
 > 1 C: "SINKING FUND prepares for that day"
 
-N075 · If the paper asks for the formula for the final fund value, write C for each year's payment, r for the interest rate, and n for the number of years: take one plus r to the power n, subtract one, divide that by r, and multiply by C.
+N075 · If the paper asks for the formula for the final fund value, write C for each year's payment, r for the interest rate, and n for the number of years: raise one plus r to the power n, then subtract one from that result, divide the whole thing by r, and multiply by C.
 
 > 1 C: "A = C × [(1 + r)ⁿ − 1] ÷ r"
 

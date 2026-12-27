@@ -74,7 +74,7 @@ N015 · Direct.
 
 ## Money on the way
 
-N016 · Arockiam cannot buy cement for two years out of his own pocket. So the customer pays on the way, in parts.
+N016 · Arockiam cannot buy cement for two years out of his own pocket. So the customer pays on the way, in stages, through what are called progress payments.
 
 > 1 C: "PROGRESS PAYMENTS, RUNNING BILLS"
 
@@ -86,7 +86,7 @@ N018 · And what was built since then, and nobody has measured yet? That is the 
 
 > 1 C: "WORK UNCERTIFIED: at COST"
 
-N019 · Does the customer now pay all that was certified? No, he holds back a part of it, usually ten to twenty per cent, as security.
+N019 · Does the customer now pay all that was certified? No, he holds back a part of it, usually ten to twenty per cent, as security. This is the retention money.
 
 > 1 C: "RETENTION MONEY: usually 10 to 20% kept back"
 
@@ -144,7 +144,7 @@ N032 · Now a sum. In the contract the cement stands at four hundred rupees a ba
 
 > 1 C: "BASE 400 → 450 · PLANNED 1,000 bags · USED 1,100: CLAIM?" · H: 18 s
 
-N033 · Fifty thousand rupees. Fifty rupees for each of the planned thousand. The hundred bags too many are his own affair.
+N033 · Fifty thousand rupees. Fifty rupees for each of the planned thousand. The extra hundred bags are his own waste, so he has to bear that cost himself.
 
 > 1 C: "(450 − 400) × 1,000 = Rs 50,000"
 
@@ -236,7 +236,7 @@ N054 · From a half to below ninety per cent, two thirds.
 
 > 1 C: "50% to under 90%: 2/3"
 
-N055 · And in both cases you multiply once more, by the cash received over the work certified. Because what the customer still holds back, he has not got.
+N055 · And in both cases you multiply once more, by the cash received over the work certified. Because the builder has not actually received the money the customer is still holding back.
 
 > 1 C: "× CASH RECEIVED ÷ WORK CERTIFIED"
 

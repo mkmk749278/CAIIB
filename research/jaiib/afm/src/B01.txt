@@ -21,14 +21,14 @@ And it is a photograph. It shows one single day, not a year. || a BALANCE SHEET:
 Capital is one lakh eighty thousand, and liabilities are one lakh. What are the total assets? || Capital 1,80,000 · liabilities 1,00,000: total assets? || 9
 Two lakh eighty thousand. || Rs 2,80,000
 ## What is really hers
-Now turn it round. Suppose she sells everything today and pays back everybody. What stays in her hand? || sell all, pay all: what stays?
+Now let us turn the equation around. Suppose she sells everything today and pays back everybody. What stays in her hand? || sell all, pay all: what stays?
 Assets minus liabilities. This is the net worth. For her it is the same as capital. || NET WORTH = ASSETS − OUTSIDE LIABILITIES
 In a company, there is a second way to the same number. The share capital, plus the reserves, that is, profits that were kept. || NET WORTH = SHARE CAPITAL + RESERVES & SURPLUS
 Does a loan belong to the net worth? No. She has to give it back. || a LOAN is NOT net worth
 Total assets five lakh, liabilities three lakh. Net worth? || Assets 5,00,000 · liabilities 3,00,000: net worth? || 8
 Two lakh. || Rs 2,00,000
 If only the assets are given one by one, add them first. Machinery one lakh twenty thousand, debtors thirty-five thousand, cash forty-five thousand. The capital is one lakh. || Machinery 1,20,000 · debtors 35,000 · cash 45,000 · capital 1,00,000
-How much are the outside liabilities? || OUTSIDE LIABILITIES? || 14
+What are the outside liabilities? || OUTSIDE LIABILITIES? || 14
 One lakh. The assets are two lakh together. || 2,00,000 − 1,00,000 = Rs 1,00,000
 Bankers are more careful still. They subtract items you cannot sell separately, like goodwill, the value of a business's reputation. What remains is called tangible net worth. || TANGIBLE NET WORTH = net worth − INTANGIBLE and fictitious assets
 ## Four ways to move
@@ -59,12 +59,12 @@ Liabilities and assets rise by the same amount. What happens to capital? || Asse
 It stays the same. || UNCHANGED
 ## With numbers
 Now the machine questions. A company buys a machine for fifty lakh. Sixty per cent it pays in cash, the rest comes from a bank loan. || Machine 50 lakh · 60% cash · 40% bank loan
-How big is the loan? || The loan? || 7
+What is the loan amount? || The loan? || 7
 Twenty lakh. || 40% of 50 lakh = 20 lakh
 So the machine is plus fifty, the cash minus thirty. By how much do the total assets rise? || Assets: + 50 − 30 = ? || 8
 By twenty lakh. And on the right side the loan rises by twenty as well. || + 20 lakh = loan + 20 lakh
 Let us try one more. Start with assets of ten lakh, liabilities of two lakh, and capital of eight lakh. The company borrows one lakh fifty thousand, and from this it buys equipment for fifty thousand. || Assets 10 lakh = 2 + 8 · borrows 1,50,000 · buys equipment 50,000 from it
-How big are the assets now? || Total assets now? || 11
+What are the total assets now? || Total assets now? || 11
 Eleven lakh fifty thousand. The equipment only took the place of cash. || Rs 11,50,000 · liabilities 3,50,000 · capital 8,00,000
 And now selling. She sells pickles that cost her one lakh twenty thousand, for one lakh fifty-five thousand in cash. || Goods costing 1,20,000 sold for 1,55,000 cash
 The stock falls, the cash rises. By how much does her capital grow? || Capital + ? || 9
@@ -80,7 +80,7 @@ On the thirty-first of March, assets ten lakh eighty thousand, liabilities three
 Seven lakh forty thousand. || Rs 7,40,000
 So it grew by one lakh ninety thousand. Is this all profit? Careful. He put in one lakh of new money himself. That is not profit, so take it off. || + 1,90,000 · but NEW capital 1,00,000: subtract
 And he took sixty thousand home as drawings. That also came out of his earnings, so add it back. || DRAWINGS 60,000: add back
-How big is the profit? || PROFIT? || 11
+How much is the profit? || PROFIT? || 11
 One lakh fifty thousand. || 1,90,000 − 1,00,000 + 60,000 = Rs 1,50,000
 Closing capital, minus opening capital, plus drawings, minus new capital. || PROFIT = CLOSING − OPENING + DRAWINGS − NEW CAPITAL
 ## Ramanattukara, Kallayi Bank
@@ -107,7 +107,7 @@ Take the lime off again. What is on the left, and what are the two parts on the 
 Assets on the left. Liabilities and capital on the right. || ASSETS = LIABILITIES + CAPITAL
 Which two things make capital grow? || What makes CAPITAL grow? || 6
 New money from the owner, and profit. || FRESH CAPITAL · PROFIT
-Do we add drawings or take them off, when we look for the profit? || Finding profit: DRAWINGS add or subtract? || 6
+Do we add drawings or subtract them, when we calculate the profit? || Finding profit: DRAWINGS add or subtract? || 6
 We add them. || ADD
 Good, says Zakira, then please bring me the accounts of the year. Sankari opens her book. But on the last page something is wrong. || the accounts of the year, please
 She has written down everything that was paid. She has not written the electricity of March, because the bill has not come yet. || not paid yet = not written?

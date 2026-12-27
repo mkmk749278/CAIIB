@@ -22,7 +22,7 @@ N003 · The whole art of this class lies in that. What was lost because it had t
 
 > 1 C: "had to be → NORMAL · need not → ABNORMAL"
 
-N004 · We first look at how such a works counts at all. Then at the two losses, with the sums. And then at what is only half finished on the thirty-first of March.
+N004 · First, we look at how a continuous factory like this calculates its cost. Then at the two losses, with the sums. And then at what is only half finished on the thirty-first of March.
 
 > 1 C: "PROCESS → LOSSES → HALF FINISHED"
 
@@ -44,7 +44,7 @@ N008 · And what does not belong here? A shop, a bus, a tailor who works by meas
 
 > 1 C: "NOT: RETAIL · TRANSPORT · TAILOR · PAINTINGS"
 
-N009 · Each stage has an account of its own. In it stand the material, the wages and the overheads of the stage, and from it comes an average cost per tonne.
+N009 · Each stage has an account of its own. It records the material, the wages, and the overheads of that stage, and gives an average cost per tonne.
 
 > 1 C: "each PROCESS: own ACCOUNT → average COST per UNIT"
 
@@ -168,11 +168,11 @@ N038 · Now the opposite. One day nine hundred and ten come out, ten more than e
 
 > 1 C: "CAME 910 > 900: ABNORMAL GAIN"
 
-N039 · It has the same value per piece, fifty-five. It is written on the left side of the process account, and then it goes to the profit.
+N039 · It has the same value per piece, fifty-five. It is written on the debit side of the process account, and then it goes to the costing profit and loss account.
 
 > 1 C: "at NORMAL COST · DEBIT the PROCESS ACCOUNT → PROFIT"
 
-N040 · But a little must be taken off. Ten pieces less were lost, so there is also less scrap to sell.
+N040 · But a little must be taken off. Ten pieces less were lost, so at five rupees each, there is fifty rupees less scrap to sell.
 
 > 1 C: "minus the SCRAP not sold"
 
@@ -210,7 +210,7 @@ N048 · Two half cups of tea are as much tea as one full cup. With this thought 
 
 > 1 C: "2 HALF cups = 1 FULL cup"
 
-N049 · You turn half-finished pieces into finished ones. The number, times how far they are. These are the equivalent units.
+N049 · You turn half-finished pieces into finished ones. The number of units times their degree of completion, meaning how far finished they are. These are the equivalent units.
 
 > 1 C: "EQUIVALENT UNITS = UNITS × DEGREE OF COMPLETION"
 
@@ -242,7 +242,7 @@ N056 · Five thousand, and three thousand.
 
 > 1 C: "5,000 · 3,000"
 
-N057 · Now a whole month. One thousand pieces were begun. Eight hundred are finished, and two hundred are left. In those the material is complete, but only half the work is done.
+N057 · Now a whole month. One thousand pieces were started. Eight hundred are finished, and two hundred are left. In those the material is complete, but only half the work is done.
 
 > 1 C: "1,000 begun · 800 DONE · 200 LEFT: MATERIAL 100%, WORK 50%"
 
@@ -258,7 +258,7 @@ N060 · So one piece costs forty rupees of material, and thirty of work. What is
 
 > 1 C: "40,000 ÷ 1,000 = 40 · 27,000 ÷ 900 = 30: STOCK = ?" · H: 17 s
 
-N061 · Eleven thousand rupees.
+N061 · Eleven thousand rupees, eight thousand for two hundred material units, and three thousand for one hundred work units.
 
 > 1 C: "200 × 40 + 100 × 30 = Rs 11,000"
 
@@ -296,7 +296,7 @@ N069 · This is called inter-process profit. It shows how good each hall is.
 
 > 1 C: "INTER-PROCESS PROFIT: each stage as a PROFIT CENTRE"
 
-N070 · But is it earned? Not as long as the cement lies in the own store. You cannot get rich by selling to yourself.
+N070 · But is it earned? Not as long as the cement is still sitting in Arul's own store. You cannot get rich by selling to yourself.
 
 > 1 C: "not REALISED while the stock is still in the HOUSE"
 
@@ -316,7 +316,7 @@ N074 · Ten thousand rupees.
 
 > 1 C: "Rs 10,000"
 
-N075 · In the balance sheet, does the stock stand at cost, or with this inner profit?
+N075 · In the balance sheet, does the stock stand at cost, or with this inter-process profit?
 
 > 1 C: "BALANCE SHEET: STOCK at ?" · H: 7 s
 

@@ -48,7 +48,7 @@ N009 · And said in the other way, there the contribution is as large as the fix
 
 > 1 C: "CONTRIBUTION = FIXED COST"
 
-N010 · So the first formula is what we have just done.
+N010 · So the first formula for break-even in units is what we have just done: fixed cost divided by contribution per unit.
 
 > 1 C: "BREAK-EVEN in UNITS = FIXED COST ÷ CONTRIBUTION per UNIT"
 
@@ -90,7 +90,7 @@ N019 · Fifteen thousand rupees.
 
 > 1 C: "Rs 15,000"
 
-N020 · Now the second formula. If you know the P/V ratio, you do not need the jars at all.
+N020 · Now the second formula, for break-even sales in rupees: fixed cost divided by the P/V ratio, so you do not need the jars at all.
 
 > 1 C: "BREAK-EVEN in RUPEES = FIXED COST ÷ P/V RATIO"
 
@@ -164,7 +164,7 @@ N037 · Now one with four costs. Factory overheads ten thousand and selling over
 
 > 1 C: "FIXED 10,000 + 15,000 · VARIABLE 15 + 5 · PRICE 25"
 
-N038 · First add what belongs together. How many pieces are it then?
+N038 · First add the fixed costs together and the variable costs together. How many pieces is that?
 
 > 1 C: "UNITS?" · H: 16 s
 
@@ -206,7 +206,7 @@ N047 · One lakh rupees.
 
 > 1 C: "FIXED COST = SALES × P/V − PROFIT = Rs 1,00,000"
 
-N048 · And if you want a certain profit, you treat it like one more rent. Fixed cost plus wanted profit, divided by the ratio.
+N048 · And if you want a certain profit, you treat it like one more rent: fixed cost plus target profit, divided by contribution per unit for units, or by the P/V ratio for rupees.
 
 > 1 C: "TARGET PROFIT: (FIXED COST + PROFIT) ÷ P/V"
 
@@ -316,7 +316,7 @@ N073 · That the price and the cost per piece do not change. That the mixture of
 
 > 1 C: "PRICE, UNIT COST constant · SAME MIX · MADE = SOLD"
 
-N074 · Still it helps very much. For the price, for the plan of the year, for a bonus to the staff.
+N074 · Still, it helps very much, for setting prices, planning the year's budget, and deciding staff bonuses.
 
 > 1 C: "USES: PRICING · PROFIT PLANNING · INCENTIVES"
 

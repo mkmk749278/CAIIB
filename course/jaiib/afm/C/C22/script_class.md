@@ -314,7 +314,7 @@ N073 · But the IRR tells you the price. At fifteen per cent everything together
 
 > 1 C: "at the IRR: PRESENT VALUE = PRICE"
 
-N074 · So take the two sums of factors. At eleven per cent three point six nine five nine, and at fifteen three point three five two two. The difference is zero point three four three seven.
+N074 · The project gives fifty-five thousand times the eleven per cent factor, and it costs fifty-five thousand times the fifteen per cent factor. So take the two sums of factors. At eleven per cent three point six nine five nine, and at fifteen three point three five two two. The difference is zero point three four three seven.
 
 > 1 C: "3.6959 − 3.3522 = 0.3437"
 
@@ -362,7 +362,7 @@ N084 · There is a reason in the theory too. The NPV assumes that the money that
 
 > 1 C: "REINVESTMENT: NPV at COST OF CAPITAL · IRR at the IRR itself"
 
-N085 · And if the cash changes its sign several times, there may even be more than one IRR.
+N085 · And if the cash flow turns negative again in later years, say for a big repair or shutdown cost, there can even be more than one IRR.
 
 > 1 C: "unusual cash flows → several IRRs"
 
@@ -388,7 +388,7 @@ N090 · Project A.
 
 ## Manapparai, Ponnaniyar Bank
 
-N091 · Now let us test you in Manapparai, where the murukku comes from. At Ponnaniyar Bank a maker wants a frying line, and Anbarasi and Rafeek work on it with full mouths.
+N091 · Now let us test you in Manapparai, where the murukku comes from. At Ponnaniyar Bank, a snack maker wants a new frying line, and Anbarasi and Rafeek are checking the numbers over a plate of murukku.
 
 > 1 C: "Ponnaniyar Bank, Manapparai · frying line"
 

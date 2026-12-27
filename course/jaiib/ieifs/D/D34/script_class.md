@@ -14,7 +14,7 @@ N001 · Move the bench a little, a branch of the neem is loose. So, Nagma, open 
 
 > 1 C: "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026"
 
-N002 · Four hundred and thirty-six rupees, and twenty rupees. Together four hundred and fifty-six for one year, leaving four rupees out of four hundred and sixty.
+N002 · Four hundred and thirty-six rupees, and twenty rupees. Together that is four hundred and fifty-six rupees for a whole year, still four rupees less than four hundred and sixty.
 
 > 1 C: "Rs 436 + Rs 20 = Rs 456 a year"
 
@@ -118,7 +118,7 @@ N026 · Both schemes began on the ninth of May twenty fifteen, and in both the y
 
 > 1 C: "BOTH: since 9 MAY 2015 · bank or post office ACCOUNT"
 
-N027 · Even an Indian abroad may join, if he has his account here.
+N027 · Even an Indian living abroad, an NRI, may join if he holds his account here.
 
 > 1 C: "NRI with an account in India: allowed"
 
@@ -218,11 +218,11 @@ N050 · And our own staff may not take a gift from the insurance company. No mon
 
 > 1 C: "STAFF: no cash or gifts from the insurer"
 
-N051 · If a bank wants its own insurance company, it needs a net worth of one thousand crore. And after paying for it, five hundred must still be there.
+N051 · If a bank wants to set up its own insurance company, it needs a net worth of one thousand crore, and after investing in it, at least five hundred crore must still remain.
 
 > 1 C: "OWN INSURANCE COMPANY: net worth Rs 1,000 CRORE · at least Rs 500 crore left after investing"
 
-N052 · Between the bank and this company there must be arm's length. They deal like two strangers, at fair prices.
+N052 · The bank and this insurance company must deal at arm's length, just like two strangers, at fair market prices.
 
 > 1 C: "ARM'S LENGTH: deal like strangers, at fair terms"
 
@@ -256,7 +256,7 @@ N059 · Now Nagma's last question. The company does not pay. Where does she go?
 
 > 1 C: "Company does not pay: where to go?"
 
-N060 · First she writes to the company. If there is no answer after one month, or a bad one, she goes to the Insurance Ombudsman.
+N060 · First she writes to the company. If there is no reply after one month, or she is not satisfied with the reply, she can go to the Insurance Ombudsman.
 
 > 1 C: "1. Write to the INSURER · 2. After 1 MONTH without reply → INSURANCE OMBUDSMAN"
 
@@ -284,7 +284,7 @@ N066 · But if the case is already in court, he does not touch it.
 
 > 1 C: "Already in COURT: not accepted"
 
-N067 · And the member of a group policy may come too.
+N067 · And even a member covered under a group policy can approach the Ombudsman.
 
 > 1 C: "Member of a GROUP policy: allowed"
 

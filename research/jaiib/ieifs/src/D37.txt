@@ -53,7 +53,7 @@ For trading in currency futures on an exchange, five hundred as well. || CURRENC
 Whoever sells for others, sells only for a fee. No promise and no risk. || AGENCY: only FEE, NO risk
 And there is one service I must explain, because it is asked. Two strangers do business. The buyer is afraid to pay, and the seller is afraid to deliver. || Two strangers: who goes first?
 So the buyer pays into a special account at the bank. The bank gives the money out only when the goods are there. That is an escrow account. || ESCROW ACCOUNT: a third party holds the money until the CONDITIONS are met
-What net worth does an insurance company with risk need from its bank? || Insurance with risk: net worth? || 6
+What net worth must a bank have to start an insurance company with risk? || Insurance with risk: net worth? || 6
 One thousand crore. || Rs 1,000 CRORE
 In which account does the bank hold money until a condition is met? || Money held until a condition is met: which account? || 7
 In an escrow account. || ESCROW
@@ -61,7 +61,7 @@ In an escrow account. || ESCROW
 The bank earns well from selling these products. To make sure it is honest business and not pressure, those earnings must be clearly disclosed. || Fee income must be VISIBLE
 So the fees from insurance are written down in the notes to accounts. || BANCASSURANCE fees → NOTES TO ACCOUNTS
 And in the profit and loss account they are part of other income, schedule fourteen. || Commission and fees → OTHER INCOME, SCHEDULE 14
-And our staff takes nothing from an insurer, neither cash nor gifts. || STAFF: nothing from the insurer
+And bank staff must not accept anything from an insurer, neither cash nor gifts. || STAFF: nothing from the insurer
 Where are the fees from selling insurance disclosed? || Insurance fees: disclosed where? || 7
 In the notes to accounts. || NOTES TO ACCOUNTS
 And in which schedule of the profit and loss account are they? || Commission: which schedule? || 7
@@ -70,20 +70,20 @@ Fourteen, other income. || SCHEDULE 14
 Now let us test the two bags with a board paper. In Junagadh, the board of Bhavnath Commercial Bank has four ideas, and Hetal and Salim must answer. || Bhavnath Commercial Bank, Junagadh · capital and reserves Rs 6,000 crore
 They want to do portfolio management for wealthy customers inside a department of the bank. Allowed? || Portfolio management in a department: allowed? || 8
 No, only through a group company. || NO: GROUP COMPANY
-They want to put seven hundred crore into one finance company. The bank has six thousand. Allowed? || Rs 700 crore of Rs 6,000 crore: allowed? || 10
+They want to put seven hundred crore into one finance company. The bank has six thousand crore of capital and reserves. Allowed? || Rs 700 crore of Rs 6,000 crore: allowed? || 10
 No, at most six hundred. || NO: 10% = Rs 600 CRORE
 They want to buy twenty-five per cent of a payment company. What do they need? || 25% of a company: what is needed? || 8
 The approval of the Reserve Bank, before they buy. || RBI's PRIOR APPROVAL
 They want to sell the policies of an insurer at all branches for a fee. Allowed in the bank itself? || Selling policies for a fee: in the bank? || 7
 Yes. || YES
 ## Five questions, the way the paper asks them
-I can see our lights already, so five more until the gate. First. Which services are called para-banking, those in the core or those beside it? || 1. Para-banking: core or beside it? || 7
+I can see our lights already, so five quick questions before we reach the gate. First. Which services are called para-banking, those in the core or those beside it? || 1. Para-banking: core or beside it? || 7
 Those beside it. || BESIDE CORE BANKING
 Second. Which section of the Banking Regulation Act lists what a bank may do besides? || 2. Which section lists other business? || 7
 Section six. || SECTION 6(1)
 Third. Factoring, lending, pension fund management. Which one needs a group company? || 3. Factoring · lending · pension fund management: group company? || 8
 Pension fund management. || PENSION FUND MANAGEMENT
-Fourth. What is a subsidiary called that belongs to the bank completely? || 4. Owned 100%: called? || 6
+Fourth. What do we call a subsidiary that belongs completely to the bank? || 4. Owned 100%: called? || 6
 A wholly owned subsidiary. || WHOLLY OWNED SUBSIDIARY
 Fifth. How much net non-performing assets may a bank have for the bigger steps? || 5. Net NPA: at most? || 7
 Three per cent. || 3%

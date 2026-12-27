@@ -48,7 +48,7 @@ N009 · Do you still need the real numbers then? Of course. Without them there i
 
 > 1 C: "ACTUAL costs still recorded"
 
-N010 · And from this comes a rule for busy people. If everything is as planned, nobody has to look. You look only where it went far off. In English books, management by exception.
+N010 · And from this comes a rule for busy people: if everything goes as planned, nobody has to look, you look only where it went far off. In textbooks, this is called management by exception.
 
 > 1 C: "MANAGEMENT BY EXCEPTION: look only where it DIFFERS much"
 
@@ -214,7 +214,7 @@ N049 · Twenty, ten and ten. A jar should cost forty rupees, and last month it w
 
 > 1 C: "STANDARD: 20 + 10 + 10 = Rs 40 ↔ ACTUAL Rs 40.30"
 
-N050 · Normally, not at the very best. If she divided by the highest number that the workshop could ever make, the rate would be too small.
+N050 · We divide by normal output, not maximum capacity, if she divided by the highest number the workshop could ever make, the rate would be too small.
 
 > 1 C: "NORMAL capacity, not MAXIMUM"
 
@@ -320,7 +320,7 @@ N074 · And only what is large enough. Nobody searches two hours for five rupees
 
 > 1 C: "only MATERIAL differences"
 
-N075 · What nobody in the house can help, for example the world price of oil, stands separately.
+N075 · Uncontrollable costs that nobody inside the firm can change, such as the world price of oil, are shown separately.
 
 > 1 C: "CONTROLLABLE ↔ UNCONTROLLABLE: apart"
 
@@ -344,7 +344,7 @@ N080 · And about the quantity that is used?
 
 > 1 C: "QUANTITY used: ?" · H: 6 s
 
-N081 · The production.
+N081 · The production department.
 
 > 1 C: "PRODUCTION DEPARTMENT"
 
@@ -412,7 +412,7 @@ N096 · The attainable one.
 
 > 1 C: "CURRENTLY ATTAINABLE"
 
-N097 · Fourth. Basic, ideal, currently attainable, fixed. Which one is no name of a standard?
+N097 · Fourth. Basic, ideal, currently attainable, fixed. Which one is not a type of standard?
 
 > 1 C: "4. BASIC · IDEAL · ATTAINABLE · FIXED: which NOT?" · H: 8 s
 

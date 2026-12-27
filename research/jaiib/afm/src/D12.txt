@@ -24,10 +24,10 @@ Contract costing. || CONTRACT COSTING
 Are most costs of a contract direct or indirect? || CONTRACT: most COSTS? || 6
 Direct. || DIRECT
 ## Money on the way
-Arockiam cannot buy cement for two years out of his own pocket. So the customer pays on the way, in parts. || PROGRESS PAYMENTS, RUNNING BILLS
+Arockiam cannot buy cement for two years out of his own pocket. So the customer pays on the way, in stages, through what are called progress payments. || PROGRESS PAYMENTS, RUNNING BILLS
 But only for what is really standing. An architect comes, measures, and signs. That is the work certified. || WORK CERTIFIED: by the ARCHITECT, at CONTRACT PRICE
 And what was built since then, and nobody has measured yet? That is the work uncertified. It is counted only at cost. || WORK UNCERTIFIED: at COST
-Does the customer now pay all that was certified? No, he holds back a part of it, usually ten to twenty per cent, as security. || RETENTION MONEY: usually 10 to 20% kept back
+Does the customer now pay all that was certified? No, he holds back a part of it, usually ten to twenty per cent, as security. This is the retention money. || RETENTION MONEY: usually 10 to 20% kept back
 It is a security for him. If a wall cracks, or the builder runs away, he has something in his hand. || SECURITY against BAD WORK, DELAY
 It is not lost. When everything is finished and the time for repairs is over, Arockiam gets it. || REFUNDED after the DEFECT period
 The architect certifies thirty lakh, and the customer keeps ten per cent back. How much cash comes in? || CERTIFIED 30 LAKH · RETENTION 10%: CASH? || 11
@@ -42,7 +42,7 @@ And a contract with such a clause is still a fixed-price contract. || still a FI
 The opposite kind is cost plus. There the customer pays what it cost, and an agreed profit on top. || COST-PLUS CONTRACT: COST + agreed PROFIT
 Sometimes there is also a sentence for the customer. If the prices fall, the contract price falls as well. That is the de-escalation clause. || DE-ESCALATION CLAUSE: protects the CUSTOMER
 Now a sum. In the contract the cement stands at four hundred rupees a bag, for one thousand bags. The price rises to four hundred and fifty. But Arockiam has used eleven hundred bags. How much more may he ask for? || BASE 400 → 450 · PLANNED 1,000 bags · USED 1,100: CLAIM? || 18
-Fifty thousand rupees. Fifty rupees for each of the planned thousand. The hundred bags too many are his own affair. || (450 − 400) × 1,000 = Rs 50,000
+Fifty thousand rupees. Fifty rupees for each of the planned thousand. The extra hundred bags are his own waste, so he has to bear that cost himself. || (450 − 400) × 1,000 = Rs 50,000
 Which clause protects a builder against rising wages? || RISING WAGES: which CLAUSE? || 6
 The escalation clause. || ESCALATION CLAUSE
 Which costing method uses both progress payments and an escalation clause? || PROGRESS PAYMENTS + ESCALATION CLAUSE: ? || 7
@@ -66,7 +66,7 @@ How large the part is depends on how far the work is. You compare the work certi
 Below a quarter, nothing at all. || under 25%: NIL
 From a quarter to below a half, one third of the notional profit. || 25% to under 50%: 1/3
 From a half to below ninety per cent, two thirds. || 50% to under 90%: 2/3
-And in both cases you multiply once more, by the cash received over the work certified. Because what the customer still holds back, he has not got. || × CASH RECEIVED ÷ WORK CERTIFIED
+And in both cases you multiply once more, by the cash received over the work certified. Because the builder has not actually received the money the customer is still holding back. || × CASH RECEIVED ÷ WORK CERTIFIED
 Now for Arockiam. Certified thirty lakh, contract fifty lakh. Which part does he get? || 30 ÷ 50 = 60%: which PART? || 11
 Two thirds. || 2/3
 Two thirds of six lakh, that is four lakh. And now times twenty-seven over thirty. What comes out? || 4,00,000 × 27 ÷ 30 = ? || 13

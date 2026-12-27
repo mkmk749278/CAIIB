@@ -17,7 +17,7 @@ Then you work, and write down what it really cost. And then you compare. This wh
 The difference between the two is the variance. || VARIANCE = DIFFERENCE
 It is not the same as an estimate. An estimate says what a jar will probably cost, with all our mistakes. A standard says what it should cost. || ESTIMATE: what it WILL cost · STANDARD: what it SHOULD cost
 Do you still need the real numbers then? Of course. Without them there is nothing to compare. || ACTUAL costs still recorded
-And from this comes a rule for busy people. If everything is as planned, nobody has to look. You look only where it went far off. In English books, management by exception. || MANAGEMENT BY EXCEPTION: look only where it DIFFERS much
+And from this comes a rule for busy people: if everything goes as planned, nobody has to look, you look only where it went far off. In textbooks, this is called management by exception. || MANAGEMENT BY EXCEPTION: look only where it DIFFERS much
 A budget is a relative of it, but larger. A budget is for a whole department or a year, a standard for one single jar. || STANDARD: ONE UNIT · BUDGET: DEPARTMENT, PERIOD
 Is standard costing a report about the past? || STANDARD COSTING = history? || 7
 No. The costs are fixed before. || NO: PREDETERMINED
@@ -60,7 +60,7 @@ Twelve minutes a jar, that is a fifth of an hour. And the wage is fifty rupees a
 Ten rupees. || Rs 10
 And the overheads? She takes the rent of the month and divides it by the number of jars that she normally makes. Six thousand rupees, and six hundred jars. So ten rupees a jar. || OVERHEADS: BUDGETED COST ÷ NORMAL OUTPUT = 6,000 ÷ 600 = Rs 10
 Twenty, ten and ten. A jar should cost forty rupees, and last month it was thirty paise more. || STANDARD: 20 + 10 + 10 = Rs 40 ↔ ACTUAL Rs 40.30
-Normally, not at the very best. If she divided by the highest number that the workshop could ever make, the rate would be too small. || NORMAL capacity, not MAXIMUM
+We divide by normal output, not maximum capacity, if she divided by the highest number the workshop could ever make, the rate would be too small. || NORMAL capacity, not MAXIMUM
 Fixed and variable overheads are kept apart, you will see why in the next class. || FIXED and VARIABLE: separate RATES
 Should the normal loss be in the standard quantity? || NORMAL LOSS in the STANDARD? || 6
 Yes. || YES
@@ -88,13 +88,13 @@ Functional benchmarking. || FUNCTIONAL
 Something went wrong. Who gets the news? The one who can do something about it. || REPORT → the one who can ACT
 The supervisor needs it every day, in kilos and hours. The manager needs it every month, in rupees. || SUPERVISOR: DAILY, KILOS, HOURS · MANAGER: MONTHLY, RUPEES
 And only what is large enough. Nobody searches two hours for five rupees. || only MATERIAL differences
-What nobody in the house can help, for example the world price of oil, stands separately. || CONTROLLABLE ↔ UNCONTROLLABLE: apart
+Uncontrollable costs that nobody inside the firm can change, such as the world price of oil, are shown separately. || CONTROLLABLE ↔ UNCONTROLLABLE: apart
 And look a second time before you praise somebody. The buyer has found cheap mangoes, and saved much. But they were half rotten, and the women peeled twice as long. || CHEAP but BAD: PRICE good, USAGE and TIME bad
 So the good news in one line caused the bad news in the next. || variances are CONNECTED
 Who can do something about the price, the buyer or the worker at the table? || PRICE: BUYER or WORKER? || 6
 The buyer. || PURCHASE DEPARTMENT
 And about the quantity that is used? || QUANTITY used: ? || 6
-The production. || PRODUCTION DEPARTMENT
+The production department. || PRODUCTION DEPARTMENT
 ## Paramakudi, Thamirai Bank
 Now let us test you in Paramakudi, where silk saris are woven. At Thamirai Bank, Ezhumalai is studying the figures of a weaving mill, and Panchavarnam puts questions to him over the loom noise. || Thamirai Bank, Paramakudi
 The mill takes the average of the last five years as its standard. Which kind is that, and what is wrong with it? || AVERAGE of 5 PAST YEARS: which STANDARD? wrong? || 11
@@ -112,7 +112,7 @@ Second. What helps you to fix a standard price, the past purchase cost or the co
 The past purchase cost. || PAST PURCHASE COST
 Third. Which standard allows for normal losses and can be reached? || 3. allows NORMAL LOSS, can be REACHED: ? || 7
 The attainable one. || CURRENTLY ATTAINABLE
-Fourth. Basic, ideal, currently attainable, fixed. Which one is no name of a standard? || 4. BASIC · IDEAL · ATTAINABLE · FIXED: which NOT? || 8
+Fourth. Basic, ideal, currently attainable, fixed. Which one is not a type of standard? || 4. BASIC · IDEAL · ATTAINABLE · FIXED: which NOT? || 8
 Fixed. || FIXED
 Fifth. How do you find the standard labour cost? || 5. STANDARD LABOUR COST = ? || 8
 Standard hours times standard rate. || STANDARD HOURS × STANDARD RATE

@@ -62,7 +62,7 @@ N012 · Two lakh eighty thousand.
 
 ## What is really hers
 
-N013 · Now turn it round. Suppose she sells everything today and pays back everybody. What stays in her hand?
+N013 · Now let us turn the equation around. Suppose she sells everything today and pays back everybody. What stays in her hand?
 
 > 1 C: "sell all, pay all: what stays?"
 
@@ -90,7 +90,7 @@ N019 · If only the assets are given one by one, add them first. Machinery one l
 
 > 1 C: "Machinery 1,20,000 · debtors 35,000 · cash 45,000 · capital 1,00,000"
 
-N020 · How much are the outside liabilities?
+N020 · What are the outside liabilities?
 
 > 1 C: "OUTSIDE LIABILITIES?" · H: 14 s
 
@@ -208,7 +208,7 @@ N047 · Now the machine questions. A company buys a machine for fifty lakh. Sixt
 
 > 1 C: "Machine 50 lakh · 60% cash · 40% bank loan"
 
-N048 · How big is the loan?
+N048 · What is the loan amount?
 
 > 1 C: "The loan?" · H: 7 s
 
@@ -228,7 +228,7 @@ N052 · Let us try one more. Start with assets of ten lakh, liabilities of two l
 
 > 1 C: "Assets 10 lakh = 2 + 8 · borrows 1,50,000 · buys equipment 50,000 from it"
 
-N053 · How big are the assets now?
+N053 · What are the total assets now?
 
 > 1 C: "Total assets now?" · H: 11 s
 
@@ -290,7 +290,7 @@ N067 · And he took sixty thousand home as drawings. That also came out of his e
 
 > 1 C: "DRAWINGS 60,000: add back"
 
-N068 · How big is the profit?
+N068 · How much is the profit?
 
 > 1 C: "PROFIT?" · H: 11 s
 
@@ -392,7 +392,7 @@ N091 · New money from the owner, and profit.
 
 > 1 C: "FRESH CAPITAL · PROFIT"
 
-N092 · Do we add drawings or take them off, when we look for the profit?
+N092 · Do we add drawings or subtract them, when we calculate the profit?
 
 > 1 C: "Finding profit: DRAWINGS add or subtract?" · H: 6 s
 

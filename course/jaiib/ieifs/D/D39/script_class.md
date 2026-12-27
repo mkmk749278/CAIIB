@@ -36,7 +36,7 @@ N006 · Both must give out at least ninety per cent of their cash.
 
 > 1 C: "SAME: at least 90% PAID OUT"
 
-N007 · Both are business trusts for the tax. And in both a new issue starts at ten to fifteen thousand rupees, and later you can buy one single unit.
+N007 · Both are treated as business trusts for tax purposes. And in both a new issue starts at ten to fifteen thousand rupees, and later you can buy one single unit.
 
 > 1 C: "SAME: BUSINESS TRUST · Rs 10,000 to Rs 15,000 · 1 unit"
 
@@ -148,7 +148,7 @@ N033 · The first public InvIT in India was IRB in twenty seventeen, with toll r
 
 > 1 C: "FIRST: IRB INVIT FUND, 2017"
 
-N034 · And a report of the government in twenty twenty-three counted one lakh forty thousand crore in all InvITs.
+N034 · And a government report in twenty twenty-three counted one lakh forty thousand crore across all InvITs.
 
 > 1 C: "Government report, 2023: Rs 1.4 LAKH CRORE under management"
 
@@ -178,7 +178,7 @@ N040 · And by sector, an InvIT can be in energy, transport and logistics, or co
 
 > 1 C: "BRANCHES: ENERGY · TRANSPORT and LOGISTICS · COMMUNICATION"
 
-N041 · An InvIT may borrow up to forty-nine per cent, and with the very best rating up to seventy.
+N041 · An InvIT may borrow up to forty-nine per cent of its asset value, and with the very best rating up to seventy.
 
 > 1 C: "LOANS: 49% · up to 70% with AAA and a good record"
 
@@ -198,7 +198,7 @@ N045 · Eighty per cent.
 
 > 1 C: "80%"
 
-N046 · Up to which share may an InvIT borrow with the best rating?
+N046 · Up to what percentage may an InvIT borrow with the best rating?
 
 > 1 C: "With AAA: loans up to?" · H: 6 s
 
@@ -266,7 +266,7 @@ N061 · Long-term.
 
 > 1 C: "LONG-TERM"
 
-N062 · At which rate is it taxed above the free sum?
+N062 · At what rate is it taxed above the exempt limit?
 
 > 1 C: "Long-term rate?" · H: 6 s
 

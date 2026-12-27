@@ -182,7 +182,7 @@ One past exam sum does not even give you the initial outlay. Fifty-five thousand
 
 But the IRR tells you the price. At fifteen per cent everything together is worth exactly what the project costs.
 
-So take the two sums of factors. At eleven per cent three point six nine five nine, and at fifteen three point three five two two. The difference is zero point three four three seven.
+The project gives fifty-five thousand times the eleven per cent factor, and it costs fifty-five thousand times the fifteen per cent factor. So take the two sums of factors. At eleven per cent three point six nine five nine, and at fifteen three point three five two two. The difference is zero point three four three seven.
 
 Times fifty-five thousand is about eighteen thousand nine hundred. That is the NPV.
 
@@ -204,7 +204,7 @@ And of two good projects, you take the one with the higher NPV. Five lakh is bet
 
 There is a reason in the theory too. The NPV assumes that the money that comes back is invested at the cost of capital. The IRR assumes that it earns the IRR again, and that is often too hopeful.
 
-And if the cash changes its sign several times, there may even be more than one IRR.
+And if the cash flow turns negative again in later years, say for a big repair or shutdown cost, there can even be more than one IRR.
 
 What if one machine lives three years, and the other five? Then you compare them per year. This is the equivalent annual annuity.
 
@@ -216,7 +216,7 @@ Project A has an NPV of five lakh, and project B four lakh fifty thousand. You m
 
 Project A.
 
-Now let us test you in Manapparai, where the murukku comes from. At Ponnaniyar Bank a maker wants a frying line, and Anbarasi and Rafeek work on it with full mouths.
+Now let us test you in Manapparai, where the murukku comes from. At Ponnaniyar Bank, a snack maker wants a new frying line, and Anbarasi and Rafeek are checking the numbers over a plate of murukku.
 
 The line costs six lakh, and brings two lakh in cash each year. How long is the payback? (pause 9 seconds)
 

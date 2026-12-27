@@ -136,11 +136,11 @@ N030 · But for certain industries the government can order that a company keeps
 
 > 1 C: "SECTION 148, Companies Act 2013: COST RECORDS, COST AUDIT for notified industries"
 
-N031 · The profession has had its own law since nineteen fifty-nine, and an institute of its own, I-C-M-A-I, the cost accountants.
+N031 · The profession has had its own law since nineteen fifty-nine, and an institute of its own, I-C-M-A-I, the Institute of Cost Accountants of India.
 
 > 1 C: "COST AND WORKS ACCOUNTANTS ACT, 1959 → ICMAI"
 
-N032 · How did the subject grow? First you only recorded what had been spent. Then you set a target beforehand. Then you looked at the extra cost of one more piece. And in the end you planned the cost before the product even existed.
+N032 · Cost accounting grew in four stages: first recording past spending, then setting standard targets beforehand, then checking the extra marginal cost of one more piece, and finally planning the cost before the product even existed.
 
 > 1 C: "HISTORICAL → STANDARD COSTING, BUDGETS → MARGINAL COSTING → STRATEGIC: ABC, TARGET COSTING, KAIZEN"
 
@@ -282,7 +282,7 @@ N065 · How often? The one all the time, the other every quarter and every year.
 
 > 1 C: "CONTINUOUS ↔ PERIODIC"
 
-N066 · About what? The one about the single product, the other about the whole firm.
+N066 · What does each cover? Cost accounting looks at the single product, while financial accounting looks at the whole firm.
 
 > 1 C: "PRODUCT ↔ WHOLE FIRM"
 

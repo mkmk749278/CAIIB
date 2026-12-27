@@ -8,7 +8,7 @@ The students watch a video, so a picture is on the screen while the voice speaks
 **Part 2: the fixes.** For each fault that matters, one line edit: `OLD: "<the exact sentence>"` then `NEW: "<better sentence>"` and one line why. Simple Indian English, words a teacher would say. Never change a fact, a name, a year, a count or a pause. A new line must not say, or hint at, the answer to a later question. Always give the five weakest lines, also when the scores are high: a report without any OLD / NEW edit is not counted.
 **Part 3: the pauses.** For every "(pause N seconds)": is the answer already given in the lines before it, or is the pause too short to think? List only the faults.
 
-Save your answer as `research/jaiib/tasks/github_test/answers/AFM_D17_r1a.md` on the branch `gemini/listen-1`.
+Save your answer as `research/jaiib/tasks/github_test/answers/AFM_D17_r1a.md` on the branch `gemini/listen-2`.
 
 ---
 
@@ -44,7 +44,7 @@ No. The rent is paid, with or without the hotel. So what do these jars really co
 
 This one question is the whole class. We first divide the cost, then we meet the word contribution, and then a percentage that the paper asks for again and again.
 
-On the card stand twenty rupees of mango, ten of work, and ten of rent. If she makes one jar more, she needs more mangoes and more work. The rent stays.
+On Sankari's cost card, each jar takes twenty rupees of mango, ten of work, and ten of rent. If she makes one more jar, she needs more mangoes and more work, while the rent stays the same.
 
 So one more jar costs thirty rupees. That is the marginal cost. The cost of one additional piece.
 
@@ -114,7 +114,7 @@ Four hundred posters more cost two thousand rupees more. So how much is it per p
 
 Five rupees. The rest, three thousand, is fixed.
 
-This is the high-low method. You could also draw a graph, or calculate a line by the least squares.
+This is the high-low method. You could also plot a scatter graph, or use the least squares method.
 
 And a sentence that is often wrong in the paper. In the short run, fixed costs vary with the output. True or false? (pause 7 seconds)
 
@@ -160,7 +160,7 @@ Can the stock in the balance sheet be valued at marginal cost? (pause 6 seconds)
 
 No.
 
-And what helps you against the mistakes from last class, setting a standard and comparing? That is standard costing. Both can be used together.
+And remember from last class, setting a standard and comparing actuals is standard costing, and marginal costing can be used together with it.
 
 Of the fifty rupees for a jar, twenty are contribution. Which percentage is that? (pause 8 seconds)
 
@@ -186,13 +186,13 @@ Seven lakh more profit on thirty-five lakh more sales. The ratio? (pause 9 secon
 
 Twenty per cent.
 
-You can also go backwards. A new product shall have a ratio of twenty-five per cent, and its variable cost is three hundred rupees. What is the lowest price? (pause 15 seconds)
+You can also work backwards. A new product needs a P/V ratio of twenty-five per cent, and its variable cost is three hundred rupees. What is the lowest price? (pause 15 seconds)
 
 Four hundred rupees. The three hundred are seventy-five per cent of the price.
 
 The trap is to add twenty-five per cent to three hundred. That gives three hundred and seventy-five, and it is wrong.
 
-And if the contribution is three hundred, with the same ratio, how much are the sales? (pause 11 seconds)
+And if the contribution is three hundred, with the same ratio, what are the sales? (pause 11 seconds)
 
 One thousand two hundred.
 

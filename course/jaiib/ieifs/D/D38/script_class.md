@@ -144,7 +144,7 @@ N032 · Twenty-five per cent.
 
 ## Which kinds are there?
 
-N033 · The question comes in three forms, and they must not be mixed. First, how does it earn?
+N033 · Now, types of REITs. The exam asks about them in three ways, and you must not mix them up. First, how does it earn?
 
 > 1 C: "1. HOW DOES IT EARN?"
 
@@ -218,7 +218,7 @@ N050 · There are also mutual funds for real estate. They buy securities of many
 
 > 1 C: "REAL ESTATE MUTUAL FUND: spreads wider, NO 90% duty"
 
-N051 · But it is no fixed deposit, Ramdin. The price goes up and down, and if a big tenant leaves, the rent falls.
+N051 · But it is not a fixed deposit, Ramdin. The price goes up and down, and if a big tenant leaves, the rent falls.
 
 > 1 C: "RISKS: price moves · empty floors · NO guarantee"
 
@@ -314,7 +314,7 @@ N073 · Thirty-six crore.
 
 > 1 C: "Rs 36 CRORE"
 
-N074 · The second has buildings of one thousand crore. Seven hundred are finished and rented. Is that enough?
+N074 · The second has buildings of one thousand crore. Seven hundred crore are finished and rented. Is that enough?
 
 > 1 C: "Rs 1,000 crore, 700 rented: enough?" · H: 9 s
 
@@ -340,7 +340,7 @@ N079 · Ten thousand rupees.
 
 ## Five questions, the way the paper asks them
 
-N080 · Nobody touches the glass, it is newly cleaned. First. From how many investors at least does a REIT take money?
+N080 · Nobody touches the glass, it is newly cleaned. First. What is the minimum number of investors a REIT must collect money from?
 
 > 1 C: "1. REIT: at least how many investors?" · H: 7 s
 

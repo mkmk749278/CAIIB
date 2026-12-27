@@ -96,9 +96,9 @@ For most firms this is voluntary. Sankari may do it, and nobody forces her.
 
 But for certain industries the government can order that a company keeps cost records, and even that a cost auditor checks them. It is in section one hundred and forty-eight of the Companies Act.
 
-The profession has had its own law since nineteen fifty-nine, and an institute of its own, I-C-M-A-I, the cost accountants.
+The profession has had its own law since nineteen fifty-nine, and an institute of its own, I-C-M-A-I, the Institute of Cost Accountants of India.
 
-How did the subject grow? First you only recorded what had been spent. Then you set a target beforehand. Then you looked at the extra cost of one more piece. And in the end you planned the cost before the product even existed.
+Cost accounting grew in four stages: first recording past spending, then setting standard targets beforehand, then checking the extra marginal cost of one more piece, and finally planning the cost before the product even existed.
 
 Which section can force a company to a cost audit? (pause 7 seconds)
 
@@ -166,7 +166,7 @@ For whom? The one for managers inside, the other for people outside.
 
 How often? The one all the time, the other every quarter and every year.
 
-About what? The one about the single product, the other about the whole firm.
+What does each cover? Cost accounting looks at the single product, while financial accounting looks at the whole firm.
 
 And is it compulsory by law? Cost accounting mostly is not, while financial accounting always is.
 

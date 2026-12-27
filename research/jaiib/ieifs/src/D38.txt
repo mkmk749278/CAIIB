@@ -42,7 +42,7 @@ The manager. || MANAGER
 Above what level of borrowing is a credit rating needed? || Loans above what per cent: rating needed? || 7
 Twenty-five per cent. || 25%
 ## Which kinds are there?
-The question comes in three forms, and they must not be mixed. First, how does it earn? || 1. HOW DOES IT EARN?
+Now, types of REITs. The exam asks about them in three ways, and you must not mix them up. First, how does it earn? || 1. HOW DOES IT EARN?
 An equity REIT owns buildings and earns rent. Ours are nearly all like this. || EQUITY REIT: OWNS → RENT
 A mortgage REIT owns nothing. It lends money on buildings, and earns interest. || MORTGAGE REIT: LENDS → INTEREST
 And a hybrid REIT does both. || HYBRID REIT: both
@@ -61,7 +61,7 @@ Now, is a REIT actually good for Ramdin compared to buying property directly? Su
 Here he needs a few hundred rupees, and he can sell in a minute. || REIT: small sum · sold in a minute · professional manager
 And the shares of a builder? A builder may have half a tower and no money. He need not pay anything out. A REIT has finished towers, and must. || BUILDER'S SHARE: building risk, no duty to pay ↔ REIT: finished, must pay 90%
 There are also mutual funds for real estate. They buy securities of many firms, so they spread more. But they have no duty to give out ninety per cent. || REAL ESTATE MUTUAL FUND: spreads wider, NO 90% duty
-But it is no fixed deposit, Ramdin. The price goes up and down, and if a big tenant leaves, the rent falls. || RISKS: price moves · empty floors · NO guarantee
+But it is not a fixed deposit, Ramdin. The price goes up and down, and if a big tenant leaves, the rent falls. || RISKS: price moves · empty floors · NO guarantee
 When interest rates rise, REITs suffer. Loans cost more, and people prefer deposits. || RATES UP → REIT price down
 And because it gives out nearly everything, it cannot save much for new buildings. || pays out 90% → little left to GROW
 For the builder it is good too. He sells the finished tower to the REIT, and builds the next one with the money. || BUILDER: gets his money out → builds again
@@ -86,14 +86,14 @@ Twenty per cent. || 20%
 Now let us test it with a retired sailor. In Margao, he asks Lourdes at Zuari Commercial Bank about four REITs, and Vinayak does the sums. || Zuari Commercial Bank, Margao
 The first can give out forty crore this year. How much must it give at least? || Rs 40 crore × 90% = ? || 10
 Thirty-six crore. || Rs 36 CRORE
-The second has buildings of one thousand crore. Seven hundred are finished and rented. Is that enough? || Rs 1,000 crore, 700 rented: enough? || 9
+The second has buildings of one thousand crore. Seven hundred crore are finished and rented. Is that enough? || Rs 1,000 crore, 700 rented: enough? || 9
 No, it must be eight hundred. || NO: 80% = Rs 800 crore
 The third has loans of thirty per cent. What does it need? || Loans 30%: what does it need? || 7
 A credit rating. || CREDIT RATING
 He sold units after eight months with a gain of fifty thousand. What is the tax? || 8 months, gain Rs 50,000 × 20% = ? || 11
 Ten thousand rupees. || Rs 10,000
 ## Five questions, the way the paper asks them
-Nobody touches the glass, it is newly cleaned. First. From how many investors at least does a REIT take money? || 1. REIT: at least how many investors? || 7
+Nobody touches the glass, it is newly cleaned. First. What is the minimum number of investors a REIT must collect money from? || 1. REIT: at least how many investors? || 7
 Two hundred. || 200
 Second. Which was the first listed REIT in India? || 2. India's first listed REIT? || 6
 Embassy Office Parks. || EMBASSY OFFICE PARKS
