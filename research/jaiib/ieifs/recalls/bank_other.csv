@@ -55,3 +55,25 @@ UNREADABLE,topic,Unreadable recall: heading fragment 'The details of the topics 
 UNREADABLE,topic,Unreadable recall: truncated fragment 'Banking which.',,2023-05,1,
 UNREADABLE,topic,Unreadable recall: truncated fragment 'Which of the following is not a Hard.',,2024-05,1,
 UNREADABLE,topic,Unreadable recall: truncated label 'End'.,,2026-05,1,
+OTHER,topic,Topic only: Limited Liability Partnership (LLP) (other JAIIB paper),,2025-11,1,not given
+UNREADABLE,topic,Unreadable: Tax exemption related to infrastructure (caption garbled as 'super tax exemption'),,2026-11,1,not given
+UNREADABLE,topic,Unreadable: 2-mark question on price of a mobile (details unclear in caption),,2025-05,1,not given
+OTHER,time,Tenure of government directors (caption unclear on exact body; filed under fiscal policy/governance),,unknown,1,not given
+OTHER,topic,Topic only: Numerical calculation on Compound Annual Growth Rate (CAGR).,,2025-11,1,
+OTHER,topic,Topic only: Income Tax Act and health insurance premium deduction (Section 80D).,,2025-11,4,not given
+OTHER,define,What is the Composition Scheme under GST and who is eligible for it?,,unknown,1,Simplified tax scheme for small taxpayers/traders/manufacturers below a prescribed turnover limit
+OTHER,figure,What are the commission percentage or charges on NEFT transactions?,,2025-11,1,not given
+OTHER,topic,Topic only: UPI 2.0.,,2025-11,1,not given
+OTHER,topic,Topic only: Account Opening and Customer Due Diligence (CDD),,2024-06,1,not given
+UNREADABLE,time,"Garbled/unclear question asking about a maximum or minimum tenor of 60 months / 5 years, with the instrument unidentified in the caption.",60 months / 5 years,2025-11,1,60 months / 5 years
+OTHER,topic,"Topic only: Future Value of Money (belongs to JAIIB AFM, not IEIFS).",,2025-11,1,not given
+UNREADABLE,figure,"Unreadable: specified forex limit of 50,000 without rule, platform, or currency unit stated.",50000,2026-11,1,50000
+OTHER,define,What is the formula and basis of Accounting Rate of Return (ARR)?,,2026-11,1,"ARR = (Average Annual Profit / Average Investment) * 100; based on accounting profit, ignores cash flow and time value of money"
+OTHER,case,Topic only: Case study on bank deposits (other JAIIB paper),,2026-11,1,not given
+OTHER,topic,Topic only: National Automated Clearing House (NACH) and its types (other JAIIB paper),,unknown,1,not given
+OTHER,who,Which organisation supports the Swachh Bharat Mission initiative?,,unknown,1,not given
+OTHER,define,What are the benefits of the Jan Dhan–Aadhaar–Mobile (JAM) trinity linkage?,,2026-11,1,not given
+UNREADABLE,topic,Unreadable: Income Tax deduction/exemption section with garbled Hindi caption ('ए टीडी सी'),,2025-11,1,80CCD / 80D (unclear caption)
+UNREADABLE,figure,Unreadable: Revised monetary threshold limit reduced from Rs 500 crore to Rs 100 crore (entity/topic unclear in caption),Rs 500 crore to Rs 100 crore,2026-11,1,Rs 100 crore
+UNREADABLE,topic,Unreadable: Question on prudential limits (exact entity and limit not given),,unknown,1,not given
+UNREADABLE,topic,Unreadable: Two questions on banking/financial committees (exact committee names not given),2 questions,unknown,1,not given
