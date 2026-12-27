@@ -1,6 +1,6 @@
 # D08 · "Bought and sold" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Capital gains: capital asset and what is not, 12 and 24 months, how to reckon, rates for shares and others, before and after 23 July 2024, inflation index, inherited property, conversion into stock; first part of the plan of D08
+- Status: **c1.2 LOCKED (27 Dec 2026)** · 36 of 36 past questions of its syllabus points (shared points read in the sister classes too) · last two fresh listeners 8 / 8 / 9 / 9 and 8.5 / 8 / 9 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: D3.15, D7.3 (capital gains).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Purushottam (Vanajakshi's brother, sold a flat), Mr Srinivas. Case: Haldi Commercial Bank, Sangareddy: Tejasvi, Mr Vaz.
@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Purushottam has sold a flat, and he is in a splendid mood. He has brought a box of sweets to Bhadra Bank, and is sharing them out to people whom he does not know. Only Mr Srinivas does not take one yet. When did you buy it, he asks. You may help yourself, do take one with cashew.
+N001 · Purushottam has sold a flat, and he is in a splendid mood. He has brought a box of sweets to Bhadra Bank and is handing them out even to people he does not know. Only Mr Srinivas does not take one yet. When did you buy it, he asks. You may help yourself, do take one with cashew.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 
@@ -48,7 +48,7 @@ N009 · Agricultural land in a village is not a capital asset. Agricultural land
 
 > 1 C: "NO: RURAL farm land · URBAN farm land: YES"
 
-N010 · And cash, or money in the bank, is not one either.
+N010 · And cash, or money lying in a bank account, is not a capital asset either.
 
 > 1 C: "NO: cash, bank balance"
 
@@ -164,7 +164,7 @@ N036 · On seventy-five thousand. One lakh twenty-five thousand is free.
 
 N037 · And at twelve and a half per cent, how much tax is that?
 
-> 1 C: "12.5 % of 75,000 = ?" · H: 8 s
+> 1 C: "12.5 % of 75,000 = ?" · H: 12 s
 
 N038 · Nine thousand three hundred and seventy-five rupees, before the cess.
 
@@ -202,7 +202,7 @@ N045 · You multiply the old cost, or the cost of an improvement, by the index o
 
 N046 · A plot was bought for ten lakh, when the index was one hundred and sixty-seven. It was sold when the index was three hundred and forty-eight. What is the indexed cost?
 
-> 1 C: "10,00,000 × 348 ÷ 167 = ?" · H: 14 s
+> 1 C: "10,00,000 × 348 ÷ 167 = ?" · H: 20 s
 
 N047 · About twenty lakh eighty-four thousand rupees.
 
@@ -220,7 +220,7 @@ N050 · There is one exception. Land or a building, bought before that day, by a
 
 > 1 C: "EXCEPTION: LAND, BUILDING bought BEFORE 23 July 2024, RESIDENT person or HUF"
 
-N051 · This person may calculate both ways, and pay the lower tax. Twelve and a half per cent without indexation, or twenty per cent with it.
+N051 · Such a resident can calculate the tax both ways, twelve and a half per cent without indexation, or twenty per cent with indexation, and pay whichever is lower.
 
 > 1 C: "LOWER of: 12.5 % plain · 20 % with indexation"
 
@@ -274,7 +274,7 @@ N063 · Long-term.
 
 > 1 C: "Long-term"
 
-N064 · And if fire or a flood destroys a house, the money from the insurance also counts as a capital gain. It is taxed in the year in which it comes.
+N064 · One more special case. If fire or a flood destroys a house, the money from the insurance also counts as a capital gain. It is taxed in the year in which it comes.
 
 > 1 C: "INSURANCE money for a destroyed asset (fire, flood, riot): capital gain in the year of RECEIPT"
 

@@ -7,7 +7,7 @@
 - Greeting / goodbye: fresh for D08.
 ===
 ## Opening
-Purushottam has sold a flat, and he is in a splendid mood. He has brought a box of sweets to Bhadra Bank, and is sharing them out to people whom he does not know. Only Mr Srinivas does not take one yet. When did you buy it, he asks. You may help yourself, do take one with cashew. || JAIIB Retail Banking & Wealth Management · Module D · May / June 2027
+Purushottam has sold a flat, and he is in a splendid mood. He has brought a box of sweets to Bhadra Bank and is handing them out even to people he does not know. Only Mr Srinivas does not take one yet. When did you buy it, he asks. You may help yourself, do take one with cashew. || JAIIB Retail Banking & Wealth Management · Module D · May / June 2027
 How much tax does he pay on such a gain? We closed our last class with this question. || Homework: sold a flat at a profit: what does one pay?
 It depends on two things. What did he sell, and how long did he hold it? || 1. WHAT was sold? · 2. HOW LONG was it held?
 ## What counts at all?
@@ -17,7 +17,7 @@ The goods of a trader are not. They are his stock-in-trade, and the profit on th
 Personal things are not capital assets either. A shirt, a sofa, a scooter. || NO: PERSONAL things: clothes, furniture
 But jewellery and paintings count, even if you wear them or hang them on your wall. || but jewellery, art: YES
 Agricultural land in a village is not a capital asset. Agricultural land in a town is. || NO: RURAL farm land · URBAN farm land: YES
-And cash, or money in the bank, is not one either. || NO: cash, bank balance
+And cash, or money lying in a bank account, is not a capital asset either. || NO: cash, bank balance
 A necklace, a used cupboard, the rice in a grocer's shop. Which one is a capital asset? || Necklace · used cupboard · grocer's rice → capital asset? || 7
 The necklace. || Jewellery
 ## Twelve or twenty-four
@@ -47,7 +47,7 @@ A short-term gain on listed shares and equity funds is taxed at twenty per cent.
 And a short-term gain on anything else is added to your income, and taxed at your slab rate. || SHORT-TERM, all else: your SLAB rate
 A man held listed shares for two years, and he gained two lakh rupees. On how much of it does he pay tax? || Listed shares, held 2 years, gain Rs 2 lakh → taxed on? || 8
 On seventy-five thousand. One lakh twenty-five thousand is free. || 2.00 − 1.25 = Rs 75,000
-And at twelve and a half per cent, how much tax is that? || 12.5 % of 75,000 = ? || 8
+And at twelve and a half per cent, how much tax is that? || 12.5 % of 75,000 = ? || 12
 Nine thousand three hundred and seventy-five rupees, before the cess. || Rs 9,375 (+ cess)
 A woman sold listed shares after five months, and she gained one lakh rupees. How much tax does she pay? || Listed shares, 5 months, gain Rs 1 lakh → tax? || 7
 Twenty thousand rupees. For a short-term gain there is no free amount. || 20 % = Rs 20,000
@@ -57,12 +57,12 @@ And now the word that is asked more often than any other in this chapter, indexa
 Forty lakh rupees in twenty twenty could buy more than forty lakh today. So the old law allowed you to raise your old cost on paper, because prices had risen. || Raise the OLD COST by inflation
 For that there is an index number for every year, the Cost Inflation Index. It starts with one hundred in the year two thousand one to two. || COST INFLATION INDEX (CII): 2001-02 = 100
 You multiply the old cost, or the cost of an improvement, by the index of the year of sale, and divide by the index of the year of purchase. The result is the indexed cost. || INDEXED COST = cost × index of SALE year ÷ index of PURCHASE year
-A plot was bought for ten lakh, when the index was one hundred and sixty-seven. It was sold when the index was three hundred and forty-eight. What is the indexed cost? || 10,00,000 × 348 ÷ 167 = ? || 14
+A plot was bought for ten lakh, when the index was one hundred and sixty-seven. It was sold when the index was three hundred and forty-eight. What is the indexed cost? || 10,00,000 × 348 ÷ 167 = ? || 20
 About twenty lakh eighty-four thousand rupees. || Rs 20,83,832
 A higher cost means a smaller gain, and less tax. || Smaller gain, less tax
 But since the twenty-third of July twenty twenty-four, indexation is gone. Instead, the rate has come down from twenty per cent to twelve and a half. || Since 23 JULY 2024: indexation GONE, rate 12.5 % (old: 20 % with indexation)
 There is one exception. Land or a building, bought before that day, by a person who is resident in India. || EXCEPTION: LAND, BUILDING bought BEFORE 23 July 2024, RESIDENT person or HUF
-This person may calculate both ways, and pay the lower tax. Twelve and a half per cent without indexation, or twenty per cent with it. || LOWER of: 12.5 % plain · 20 % with indexation
+Such a resident can calculate the tax both ways, twelve and a half per cent without indexation, or twenty per cent with indexation, and pay whichever is lower. || LOWER of: 12.5 % plain · 20 % with indexation
 Purushottam's tax without indexation was three lakh. Suppose that with indexation his gain is only fifteen lakh. How much is twenty per cent of that? || 20 % of 15 lakh = ? · or 3 lakh → which? || 10
 Also three lakh. So for him it makes no difference. || Rs 3 lakh: the same
 And if he had bought the flat in twenty twenty-five, could he use indexation? || Bought in 2025 → choice? || 5
@@ -76,7 +76,7 @@ One more case. Somebody turns his own asset into stock for a business. A collect
 Then there is a capital gain too, but it is taxed only in the year in which he sells the painting. || Gain taxed in the year of actual SALE
 A mother owned a plot for twenty years. Her son inherits it, and sells it after one month. Is his gain long-term, or short-term? || Mother held 20 years, son 1 month → ? || 6
 Long-term. || Long-term
-And if fire or a flood destroys a house, the money from the insurance also counts as a capital gain. It is taxed in the year in which it comes. || INSURANCE money for a destroyed asset (fire, flood, riot): capital gain in the year of RECEIPT
+One more special case. If fire or a flood destroys a house, the money from the insurance also counts as a capital gain. It is taxed in the year in which it comes. || INSURANCE money for a destroyed asset (fire, flood, riot): capital gain in the year of RECEIPT
 ## Sangareddy, Haldi Commercial Bank
 Now some practice. In Sangareddy, a customer of Haldi Commercial Bank has sold many things this year. Tejasvi helps him with the tax. || Case: Haldi Commercial Bank, Sangareddy · Tejasvi
 He sold gold after three years, with a gain of eight lakh. How much tax is that, before the cess? || Q1. Gold, 3 years, gain Rs 8 lakh → tax? || 9

@@ -1,6 +1,6 @@
 # D16 · "The house pays" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Reverse mortgage: idea, who, which house, how much, 20 years, how it is paid, repayment, heirs, tax, formula with sums; last class of the paper
+- Status: **c1.2 LOCKED (27 Dec 2026)** · 19 of 19 past questions of its syllabus points (shared points read in the sister classes too) · last two fresh listeners 8 / 9 / 9 / 9 and 8.5 / 9 / 9.5 / 9.5 (clarity, flow, exam, keep watching)
 - Syllabus: D8.5 (reverse mortgage).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager), Lokesh (cashier); Venkoba (75, former head cashier) and his wife Savitramma (70), their son in Pune. Case: Boggeru Commercial Bank, Udayagiri: Sahithi, Mr Nazareth.
@@ -98,7 +98,7 @@ N021 · The scheme was introduced by the National Housing Bank in two thousand s
 
 > 1 C: "Scheme by the NATIONAL HOUSING BANK (NHB), 2007"
 
-N022 · If an option says that only housing finance companies offer it, it is wrong.
+N022 · So if an exam option claims that only housing finance companies offer it, mark it wrong.
 
 > 1 C: ""Only housing finance companies" = wrong"
 
@@ -218,9 +218,9 @@ N050 · The paper gives us F, five point eight nine one six.
 
 > 1 C: "F = 5.8916"
 
-N051 · Multiply twenty-four lakh by zero point zero three, and divide by F minus one. How much is paid each quarter?
+N051 · Multiply twenty-four lakh by zero point zero three, and divide by F minus one, pause the video if you need a few extra seconds on your calculator. How much is paid each quarter?
 
-> 1 C: "24,00,000 × 0.03 ÷ 4.8916 = ?" · H: 14 s
+> 1 C: "24,00,000 × 0.03 ÷ 4.8916 = ?" · H: 24 s
 
 N052 · About fourteen thousand seven hundred and twenty rupees.
 
@@ -272,7 +272,7 @@ N063 · One more advantage is the tax. The monthly payments are a loan, and not 
 
 > 1 C: "Monthly money: LOAN, not income → NO income tax"
 
-N064 · And there is no capital gains tax when the house is mortgaged, because nothing was sold.
+N064 · And there is no capital gains tax, the tax you pay on profit from selling a property, when the house is mortgaged, because nothing was sold.
 
 > 1 C: "Mortgaging: no capital gains tax"
 
@@ -286,7 +286,7 @@ N066 · No. They are a loan.
 
 ## Udayagiri, Boggeru Commercial Bank
 
-N067 · Now some practice. In Udayagiri, a widow of sixty-eight, who lives in her own house, sits in front of Sahithi of Boggeru Commercial Bank.
+N067 · Now some practice. Let us step into another branch for practice: in Udayagiri, a widow of sixty-eight, who lives in her own house, sits in front of Sahithi of Boggeru Commercial Bank.
 
 > 1 C: "Case: Boggeru Commercial Bank, Udayagiri · Sahithi · widow, 68"
 
@@ -394,7 +394,7 @@ N092 · And with this, our course comes to an end too. From the first deposit to
 
 > 1 C: "From the first deposit to the last house"
 
-N093 · What is left for you to do? Take one map a day, and say aloud what is on it. Then practise with the questions.
+N093 · What is left for you to do? Take one revision map a day, and say aloud what is on it. Then practise with the questions.
 
 > 1 C: "One map a day, aloud · then the questions"
 

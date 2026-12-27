@@ -90,7 +90,7 @@ N019 · There are two traps. First, the rate must be for one month. Twelve per c
 
 > 1 C: "12 % a year → 0.01 a month"
 
-N020 · Second, n is in months. Ten years are a hundred and twenty months.
+N020 · Second, n must be in months, so ten years is a hundred and twenty months.
 
 > 1 C: "10 years → n = 120"
 
@@ -138,7 +138,7 @@ N030 · Ten times as much, about eighty-eight thousand eight hundred and fifty r
 
 N031 · And for a loan of one lakh twenty thousand, with the same rate and time, what is the instalment?
 
-> 1 C: "Same terms, Rs 1,20,000 → 1.2 × 8,885 = ?" · H: 9 s
+> 1 C: "Same terms, Rs 1,20,000 → 1.2 × 8,885 = ?" · H: 13 s
 
 N032 · Ten thousand six hundred and sixty-two.
 
@@ -200,11 +200,11 @@ N045 · And after five years of paying, he still owes almost twenty-three lakh, 
 
 ## From the instalment to the loan
 
-N046 · Sometimes the question is turned round. A woman knows how much she can pay every month. How large a loan can she get?
+N046 · Sometimes the exam turns the question around: a woman knows how much she can pay every month, and asks how large a loan she can get.
 
 > 1 C: "Given: EMI → loan?"
 
-N047 · Then we turn the formula round. The instalment, multiplied by F minus one, and divided by r multiplied by F.
+N047 · Then we flip the formula around: take the instalment, multiply by F minus one, and divide by r times F.
 
 > 1 C: "P = EMI × (F − 1) ÷ (r × F)"
 
@@ -228,7 +228,7 @@ N052 · Less.
 
 > 1 C: "Less"
 
-N053 · That same reverse formula also tells us how much somebody still owes, we simply take n as the months that are left.
+N053 · That same reverse formula also tells us how much somebody still owes, we simply take n as the number of months left.
 
 > 1 C: "OUTSTANDING balance = instalment × (F − 1) ÷ (r × F), with n = months LEFT (asked: 60 of 240 paid)"
 
@@ -246,11 +246,11 @@ N056 · But the time cannot be stretched so far that the instalment does not eve
 
 > 1 C: "NO negative amortisation: EMI must cover the interest"
 
-N057 · One more moment in the life of a loan. The house is still being built, and the bank has paid out only a part of the loan. So he pays only the interest on that part. This is called pre-E-M-I interest.
+N057 · Now look at one more stage in a home loan: while the house is still being built, the bank pays out only part of the loan. So he pays only the interest on that part. This is called pre-E-M-I interest.
 
 > 1 C: "PRE-EMI INTEREST: only interest, on the part paid out"
 
-N058 · Eight lakh of his loan have been paid out, at nine per cent a year. How much interest does he pay for one month?
+N058 · Eight lakh of his loan has been paid out at nine per cent a year. How much interest does he pay for one month?
 
 > 1 C: "Rs 8 lakh paid out, 9 % → one month?" · H: 9 s
 
@@ -282,7 +282,7 @@ N064 · Eight hundred and thirty-three rupees.
 
 N065 · And how much of the first instalment is principal?
 
-> 1 C: "Q2. 8,792 − 833 = ?" · H: 7 s
+> 1 C: "Q2. 8,792 − 833 = ?" · H: 10 s
 
 N066 · Seven thousand nine hundred and fifty-nine.
 
@@ -290,7 +290,7 @@ N066 · Seven thousand nine hundred and fifty-nine.
 
 N067 · He pays twelve such instalments. How much interest does he pay in the whole year?
 
-> 1 C: "Q3. 8,792 × 12 − 1,00,000 = ?" · H: 10 s
+> 1 C: "Q3. 8,792 × 12 − 1,00,000 = ?" · H: 18 s
 
 N068 · Five thousand five hundred and four.
 

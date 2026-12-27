@@ -1,6 +1,6 @@
 # C20 · "Paying Out the Loan: Consortium, Syndication, Straight-Through Lending, and Co-Lending" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, r8, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C20_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8.5 / 8, fixed; r2: 9 / 9 / 9 / 9
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, r8, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C20_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8.5 / 8, fixed; r2: 9 / 9 / 9 / 9 · second listen before recording, 27 Dec 2026, r9: 8.5 / 8 / 9.5 / 8.5, mended
 - Syllabus: C5.3 disbursal, consortium, syndication, straight-through processing and co-lending. Facts with opened sources: `gemini_ABM_SCRIPT_C20_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Bhandara Commercial Bank, Bhandara: Ramling, Manjula; borrower Kailash.
@@ -154,11 +154,11 @@ N040 · And fourth, the bank must use the reports of the credit information comp
 
 > 1 N: "Para 128(4): Mandatory Credit Information Company (CIC) reports" [F6]
 
-N040a · But is this not the customer's secret? So the loan agreement itself must have a clause that lets the banks exchange his information. If an exam statement says banks should avoid such a clause, it is wrong. It is the same with avoiding credit reports.
+N040a · But is this not the customer's secret? So the loan agreement itself must have a clause that lets the banks exchange his information. Watch out for this exam trap: any statement saying banks should avoid such an exchange clause, or skip credit bureau reports, is wrong.
 
 > 1 N: "Para 128(5): suitable clauses in loan agreements for exchange of credit information (confidentiality)" [F6]
 
-N041 · One more duty. The borrower has loans in dollars, and nothing protects him if the rupee falls. Somebody must watch this risk for all the banks.
+N041 · There is one more duty when a borrower has unhedged dollar loans with no protection if the rupee falls: someone must monitor this risk for all the banks.
 
 > 1 C: "Unhedged foreign currency exposure: who watches it?"
 
@@ -190,7 +190,7 @@ N043e · Any other bank can keep only a collection account. Money may come in, b
 
 > 1 C: "Other banks: collection account only · money moved within 2 working days to the designated account"
 
-N043f · Banks must check all this at least once every half year. And here is the trap. Until March twenty twenty-six, the old circular had five crore and fifty crore rupees, not ten. Your options may still have them.
+N043f · Banks must check all this at least once every half year. And watch out for this trap: until March twenty twenty-six, the old circular used five crore and fifty crore rupees instead of ten, and exam options may still include those old figures.
 
 > 1 C: "Check at least half-yearly · old lines: ₹5 crore, ₹50 crore (2022 circular) ✗ · now: ₹10 crore"
 
@@ -296,7 +296,7 @@ N066 · A good bank also watches the machine. It tests the model from time to ti
 
 ## Chapter 5 · Co-Lending Arrangements under RBI's Two Thousand Twenty-Six Rules
 
-N067 · The last way of sharing is new, and the exam likes new things. It is co-lending: two lenders give one loan together, each from its own money.
+N067 · Now the last way of sharing, and it is new: co-lending. Two lenders give one loan together, each from its own money.
 
 > 1 S: Co-Lending 2026 Numbers Strip appears · header "RBI 12888 & 13151 Part B · Effective Jan 1, 2026"
 
@@ -312,11 +312,11 @@ N070 · Do these rules also cover a consortium, multiple banking or a syndicatio
 
 > 1 H: 5 s · B: "Do Co-Lending rules cover Consortium, MBA, or Syndication?"
 
-N071 · No. RBI keeps all three outside.
+N071 · No. RBI keeps all three outside the co-lending rules.
 
 > 1 G: "Explicit exclusion: CLA rules do NOT apply to MBA, Consortium, or Syndication" [F10]
 
-N072 · Now the rules, first three with a number. Each lender must keep at least ten per cent of every loan in its own books.
+N072 · Now let us look at the main co-lending rules, starting with three important numbers. First, each lender must keep at least ten per cent of every loan on its own books.
 
 > 1 N: "Rule 1: Minimum 10% retention by EACH RE on individual loans (12888 para 10 / 13151 para 101)" [F11]
 
@@ -428,11 +428,19 @@ N101 · The ten per cent share is fine. But eight per cent of loss cover is abov
 
 ## Closing & Homework
 
-N102 · Four things from memory. Whom does the bank pay for a machine? What makes a group of banks a consortium? Who fills the gap in an underwritten syndication? And in co-lending, how much must each lender keep, and by which day must the share move?
+N102 · Two things from memory. Whom does the bank pay for a machine? And what makes a group of banks a consortium?
 
-> 1 H: 30 s · C: "Say it from memory: Pay whom? · Consortium · Underwritten gap · Co-lending numbers"
+> 1 H: 14 s · C: "Say it from memory: Pay whom? · Consortium = ?"
 
-N103 · The seller, directly. A formal agreement, a lead bank and joint papers. The arranger. And each lender keeps ten per cent, and the share moves within fifteen days.
+N102a · The seller, directly. And a formal agreement, with a lead bank and joint papers.
+
+> 1 G: "Pay the seller directly · Consortium = formal agreement + lead bank + joint papers"
+
+N102b · Now the other two. Who fills the gap in an underwritten syndication? And in co-lending, how much must each lender keep, and by which day must the share move?
+
+> 1 H: 16 s · C: "Underwritten gap = ? · Co-lending: share kept? · by which day?"
+
+N103 · The arranger. And each lender keeps ten per cent, and the share moves within fifteen days.
 
 > 1 C: "Summary: Direct vendor pay · MBA ≠ Consortium (Annex II quarterly) · MLA Syndication · STP APIs · CLA 10% / 15d / 5%"
 

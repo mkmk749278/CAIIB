@@ -1,6 +1,6 @@
 # A21 · "Growth or the Festival? Seasonal Index, Irregular Shocks, and Forecasting" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A21_r1.md`), corrected by Claude; every sum checked · blind listening r1: 7 / 8 / 9 / 8, fixed; r2: 8.5 / 8.5 / 9 / 8.5, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A21_r1.md`), corrected by Claude; every sum checked · blind listening r1: 7 / 8 / 9 / 8, fixed; r2: 8.5 / 8.5 / 9 / 8.5, fixed · second listen before recording, 27 Dec 2026, r8: 9 / 8 / 9.5 / 9, mended
 - Syllabus: A7.4, A7.5, A7.6. Facts with opened sources: `gemini_ABM_SCRIPT_A21_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Sone Commercial Bank, Ranchi: Manoj, Pallavi, Vikas.
@@ -107,7 +107,7 @@ N023 · But what if the sales are also climbing every year? Then the simple meth
 N023a · First, take the average of every four quarters in a row. This is the moving average. It has all four seasons inside it, so the season goes out. But four is an even number, so the middle of four quarters falls between two quarters.
 > 1 C: "Q1 Q2 | Q3 Q4 → the middle falls between Q2 and Q3"
 
-N023b · So we take the average of two such averages, one after the other. Now it sits exactly on one quarter. This is the centred moving average, CMA. Then divide each real figure by its CMA, times one hundred. Take the average for each quarter, and bring the total to four hundred.
+N023b · So we average two consecutive four-quarter averages, and now it sits exactly on one quarter. This is the centred moving average, CMA. Then divide each real figure by its CMA, times one hundred. Take the average for each quarter, and bring the total to four hundred.
 > 1 C: "Centred Moving Average (CMA) → actual ÷ CMA × 100 → average each quarter → total 400"
 
 N024 · That last step is needed in every method. Four quarterly indices must add up to four hundred, and twelve monthly ones to one thousand two hundred. If they do not, multiply each one by four hundred and divide by the total you have.
@@ -122,7 +122,7 @@ N024a · One small exam twist inside that averaging step: papers often ask for t
 N024b · For the first quarter, the ratios are eighty-two, eighty-six, eighty-eight, ninety, and one hundred fourteen. What is the modified mean?
 
 
-> 1 C: "82 · 86 · 88 · 90 · 114 → modified mean = ?" · H: 12 s
+> 1 C: "82 · 86 · 88 · 90 · 114 → modified mean = ?" · H: 18 s
 
 N024c · Throw out eighty-two and one hundred fourteen. The other three add up to two hundred sixty-four, and divided by three, that is eighty-eight. The ordinary average would say ninety-two, only because of that one strange year.
 
@@ -206,7 +206,7 @@ N041 · It is the sudden shock: a flood that closes the roads, a strike, an eart
 
 > 1 C: irregular examples "Floods · Strikes · Earthquakes · Sudden policy shocks → Random, never extrapolated"
 
-N042 · Past papers give an example and ask you which kind it is. Look at the clock.
+N042 · Past papers give an example and ask you which kind it is. Look at the calendar.
 
 > 1 C: 3-way split "Seasonal: fixed calendar ≤ 1 year · Cyclical: multi-year boom/recession > 1 year · Irregular: sudden random one-off shock"
 
@@ -278,7 +278,7 @@ N058 · Notice how cleanly the error-correction check confirms F four: month thr
 
 N059 · Your turn by ear. Alpha equals zero point four zero, last month's forecast was one hundred fifty accounts, and last month's actual figure came in at one hundred sixty-five accounts. Compute next month's forecast using single exponential smoothing.
 
-> 1 N: "α = 0.40 · F_old = 150 · D_old = 165 → F_next = ?" · H: 12 s
+> 1 N: "α = 0.40 · F_old = 150 · D_old = 165 → F_next = ?" · H: 18 s
 
 N060 · Multiply zero point four zero by one hundred sixty-five to get sixty-six. One minus zero point four zero is zero point six zero; multiply zero point six zero by one hundred fifty to get ninety. Add sixty-six and ninety — next month's forecast is one hundred fifty-six accounts.
 
@@ -356,7 +356,7 @@ N077 · Now a new branch. Step east to Ranchi, at Sone Commercial Bank's regiona
 
 > 1 S: Sone Commercial Bank, Ranchi — Manoj (Branch Manager), Pallavi (Analytics Officer), and Vikas (Operations Officer) reviewing ATM cash-demand sheets
 
-N078 · Branch Manager Manoj, Analytics Officer Pallavi, and Operations Officer Vikas are reviewing automated teller machine — ATM — cash demand and deposit forecasts. Five exam-style questions — let us work through them one by one.
+N078 · Branch Manager Manoj, Analytics Officer Pallavi, and Operations Officer Vikas are reviewing ATM cash demand and deposit forecasts. Five exam-style questions — let us work through them one by one.
 
 > 1 C: case header "Sone Commercial Bank, Ranchi · 5 Questions"
 
@@ -398,7 +398,7 @@ N087 · Do not mix up a one-off strike or flood with seasonal variation just bec
 
 N088 · Question four. Next, Vikas wants to forecast weekly branch footfall using single exponential smoothing. Because weekly footfall bounces around with random noise, he wants a very smooth forecast line, so he sets alpha equal to zero point eight five. Is Vikas right or wrong, and what should he pick instead?
 
-> 1 C: Q4 "Noisy weekly footfall · Goal: smooth forecast · Vikas picks α = 0.85 → Right or wrong?" · H: 5 s
+> 1 C: Q4 "Noisy weekly footfall · Goal: smooth forecast · Vikas picks α = 0.85 → Right or wrong?" · H: 9 s
 
 N089 · Vikas is wrong. Setting alpha to zero point eight five puts eighty-five per cent weight on last week's noisy jump and makes the forecast swing wildly; to smooth out random noise, he should pick a small alpha such as zero point one five or zero point two zero.
 
@@ -420,7 +420,7 @@ N093 · The common slip here is assuming equal MAD means equal MSE — squaring 
 
 > 1 C: Q5 trap note "MSE squares errors, penalising one large miss far more heavily than MAD"
 
-N093a · Manoj signs off on Ranchi's ATM cash plan, and before we close today's class, take one forecasting name that came up repeatedly in twenty twenty-six exam papers: ARMA. It sounds hard, but you already know both halves of it.
+N093a · Manoj signs off on Ranchi's ATM cash plan. Before we wrap up, there is one more forecasting name that came up repeatedly in twenty twenty-six exam papers, and it builds straight on the smoothing idea you just learned: ARMA. It sounds hard, but you already know both halves of it.
 
 
 > 1 C: "ARMA = AR + MA"
@@ -435,7 +435,7 @@ N093c · MA is moving average, but not the moving average that we drew before. H
 
 > 1 S: small gaps between forecast and actual, arrows to today "residuals = past errors" · 2 C: "MA: moving average of past errors"
 
-N093d · Let us use it once. The model starts with twenty. It adds zero point seven times last month's figure, and zero point four times last month's error. Last month was one hundred crore, and the real figure was five crore above the forecast. What is this month's forecast?
+N093d · Let us use it once. The model has a fixed constant of twenty, plus zero point seven times last month's figure and zero point four times last month's error. Last month was one hundred crore, and the real figure was five crore above the forecast. What is this month's forecast?
 
 
 > 1 C: "20 + 0.7 × last figure + 0.4 × last error · last figure 100 · last error +5 · forecast = ?" · H: 12 s
@@ -453,7 +453,7 @@ N093f · ARMA works only when the series is steady, with no climb and no fall in
 N093g · So in ARMA, which word means the past values, and which word means the past errors?
 
 
-> 1 C: "Past values = ? · past errors = ?" · H: 5 s
+> 1 C: "Past values = ? · past errors = ?" · H: 8 s
 
 N093h · Lags are the past values. Residuals are the past errors.
 

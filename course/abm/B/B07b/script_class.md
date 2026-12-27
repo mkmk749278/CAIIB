@@ -1,6 +1,6 @@
 # B07b · "The Complaint: Dates, Inquiry and Safeguards" · CLASS EDITION (r2, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 LOCKED (22 Dec 2026) · blind listening r1 all 8 or 9, every fix made · · Claude read every line against the Act: dense lists loosened, section 3 and IPC 354A / 354 against BNS 75 / 74 now spoken (the section number is what past exams ask most); base: Gemini r2 · second listen before recording, 26 Dec 2026, r7: 7 / 6 / 8 / 7, second half put in order (section 26 whole, checks beside their rule), next listen r8
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 LOCKED (22 Dec 2026) · blind listening r1 all 8 or 9, every fix made · · Claude read every line against the Act: dense lists loosened, section 3 and IPC 354A / 354 against BNS 75 / 74 now spoken (the section number is what past exams ask most); base: Gemini r2 · second listen before recording, 26 Dec 2026, r7: 7 / 6 / 8 / 7, second half put in order (section 26 whole, checks beside their rule), next listen r8 · second listen before recording, 27 Dec 2026, r8: 8 / 8.5 / 9.5 / 9, mended
 
 - Plan: gemini_ABM_PLAN_B_r1.md §B07 + B_status.md + gemini_ABM_DEPTH_BD_r1.md. Course order: B07 → B07b → B08.
 
@@ -56,7 +56,7 @@ N007 · What if illness or another genuine reason stops a woman from filing with
 N008 · Yes, by up to three more months, provided the committee records its reasons in writing under section nine. On Kavya's calendar, that outer limit is the fifth of September.
 > 1 M: "+3 months extension (reasons in writing) → 5 Sep 2026 (s. 9(1) second proviso)" [F8]
 
-N009 · What if physical or mental incapacity, or death, stops a woman from filing at all? Her legal heir, or a prescribed person such as a relative, friend, or co-worker, may file for her.
+N009 · What if physical or mental incapacity, or death, stops a woman from filing at all? Her legal heir may file for her. So may another person the rules allow, such as a relative, a friend or a co-worker.
 > 1 N: "s. 9(2) + Rule 6: legal heir / relative / friend / co-worker / NCW-SWC / person with written consent" [F8]
 
 N010 · Kavya does not wait. On the tenth of April, two thousand twenty-six, she hands Vasudha six written copies of her complaint with supporting details. The rules ask for six, because one goes to Prakash and the committee needs the others.
@@ -122,7 +122,7 @@ N027 · Count sixty days from the eleventh of July: twenty days left in July, th
 N028 · What if either Prakash or Kavya disagrees with the recommendations, or the bank fails to act? Either side may appeal within ninety days of the recommendations.
 > 1 M: "11 Jul + 90 days → 9 Oct 2026 Appeal Deadline (s. 18(2))" [F9]
 
-N029 · Ninety days from the eleventh of July is twenty in July, thirty-one in August, thirty in September, and nine in October: the ninth of October.
+N029 · Notice we count again from the eleventh of July, not from September: twenty days in July, thirty-one in August, thirty in September, and nine in October brings us to the ninth of October.
 > 1 N: "20 Jul + 31 Aug + 30 Sep + 9 Oct = 90 days → 9 Oct 2026" [F9]
 
 N030 · Let us test this calendar with three fresh dates. First, an incident happens on the twelfth of February, two thousand twenty-six. When does the normal filing window end, and what is the outer extended date?
@@ -132,7 +132,7 @@ N031 · Three months from the twelfth of February is the twelfth of May. With th
 > 1 N: "Check 1A: 12 May 2026 · Extended: 12 Aug 2026 ✓ (s. 9)" [F8]
 
 N032 · Second, a written complaint arrives on the first of June, two thousand twenty-six. By what exact date must the ninety-day inquiry finish?
-> 1 N: "Check 1B: Complaint 1 Jun 2026 → 90-day inquiry deadline?" · H: 15 s
+> 1 N: "Check 1B: Complaint 1 Jun 2026 → 90-day inquiry deadline?" · H: 25 s
 
 N033 · Twenty-nine days left in June, thirty-one in July, and thirty in August make ninety days. The deadline is the thirtieth of August.
 > 1 N: "Check 1B: 30 Aug 2026 ✓ (29 Jun + 31 Jul + 30 Aug = 90 days; s. 11)" [F9]
@@ -196,11 +196,11 @@ N047 · What if an employer ignores all this, or never forms an Internal Committ
 N048 · And if the employer breaks the law a second time, the same section doubles the punishment, and the business can even lose its licence.
 > 1 N: "s. 26(2): Repeat = 2× punishment + licence/registration cancellation · s. 27: non-cognizable" [F10]
 
-N047a · Past papers sometimes ask only for a section number. You have met most of them on the way. Section fifteen is how the compensation is decided, from her trauma to his income. Section nineteen is the list of the employer's duties that we just went through. And section eight is a small one: the Government gives grants, and from them the members of the district's Local Committee get their fees.
+N047a · Past papers sometimes ask only for a section number. You have met most of them on the way. Section fifteen is how the compensation is decided, from her trauma to his income. Section nineteen is the list of the employer's duties that we just went through. One small stray section past papers also pick up is section eight: the Government gives grants, and from them the members of the district's Local Committee get their fees.
 
 > 1 C: "POSH Act: s. 15 compensation · s. 19 employer's duties · s. 8 grants for the Local Committee"
 
-N047b · One more pair. Which section keeps her name secret, even against a Right to Information request? And which one punishes the person who leaks it?
+N047b · One more pair. Which section keeps her name secret, even against a Right to Information request? And can you guess which section punishes the person who leaks it?
 
 > 1 C: "secret = s. ? · penalty for the leak = s. ?" · H: 7 s
 
@@ -229,12 +229,12 @@ N053 · What if a woman does not know her committee's contacts, or works in the 
 N054 · SHe-Box lets any woman in the public or private, organised or unorganised sector file and track a complaint online. Revamped in August two thousand twenty-four, it links with the Mission Shakti app and lists committees centrally.
 > 1 G: "SHe-Box 2.0 (Aug 2024): public & private, organised & unorganised · Mission Shakti · central IC/LC registry" [F12]
 
-N055 · Has any of this changed lately? In two thousand sixteen, the Internal Complaints Committee became simply the Internal Committee, and the Local one was shortened in the same way. Since then, Parliament has not amended the POSH Act. You may read about bills in the news; they are only proposals.
+N055 · Before we move to a full exam case, let us clear up one common doubt: has the POSH law itself changed lately? In two thousand sixteen, the Internal Complaints Committee became simply the Internal Committee, and the Local one was shortened in the same way. Since then, Parliament has not amended the POSH Act. You may read about bills in the news; they are only proposals.
 > 1 N: "Status Dec 2026: POSH Act 2013 (amended 2016) active · Private Member Bills not enacted" [F4] [F7]
 
 ## Five-Mark Case Study · Godavari Grameen Bank, Satara Rural Branch
 
-N060 · Now a full five-mark exam case with fresh faces at Godavari Grameen Bank's rural branch in Satara, which has eight employees in total.
+N060 · Now let us put all these dates and safeguards together in a full five-mark exam case at Godavari Grameen Bank's rural branch in Satara, which has eight employees in total.
 > 1 S: Case Study Card "Godavari Grameen Bank · Satara Rural Branch (8 staff)"
 
 N061 · Pallavi is a probationary officer posted there. Over December and early January, Branch Manager Mahesh makes repeated unwelcome remarks to her, the last on the tenth of January, two thousand twenty-six.
@@ -268,7 +268,7 @@ N070 · No, for two reasons under section ten: conciliation is allowed only at t
 > 1 N: "Case Q3: Unlawful ✗ (s. 10: woman's request only + NO monetary settlement)" [F8]
 
 N071 · Question four. The inquiry ended on the tenth of August, and the report reached the District Officer on the twentieth of August. Was the report on time, and by what exact date must the District Officer act?
-> 1 N: "Case Q4: 10 Aug → report 20 Aug (on time?) · 60-day action deadline from 20 Aug?" · H: 15 s
+> 1 N: "Case Q4: 10 Aug → report 20 Aug (on time?) · 60-day action deadline from 20 Aug?" · H: 25 s
 
 N072 · Yes, ten days meets section thirteen. Sixty days from the twentieth of August is eleven days left in August, thirty in September, and nineteen in October, landing on the nineteenth of October.
 > 1 N: "Case Q4: 20 Aug = 10 days ✓ · Action deadline = 19 Oct 2026 ✓ (11 Aug + 30 Sep + 19 Oct = 60d; s. 13)" [F9]

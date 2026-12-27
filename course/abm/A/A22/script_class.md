@@ -1,6 +1,6 @@
 # A22 · "Four Corners, One Best Mix: Linear Programming with a Graph" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A22_r1.md`), corrected by Claude; every sum checked · blind listening r1: 7.5 / 8 / 9 / 8.5, fixed; r2: 9 / 8.5 / 9 / 9
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A22_r1.md`), corrected by Claude; every sum checked · blind listening r1: 7.5 / 8 / 9 / 8.5, fixed; r2: 9 / 8.5 / 9 / 9 · second listen before recording, 27 Dec 2026, r9: 8 / 8 / 9.5 / 9, mended
 - Syllabus: A8.1. Facts with opened sources: `gemini_ABM_SCRIPT_A22_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Kshipra Bank, Ujjain: Devendra, Meenakshi, Harsh.
@@ -150,7 +150,7 @@ N035 · Corner one, zero comma zero: zero profit. Corner two, fifty comma zero: 
 
 > 1 B: "Row 1: (0,0) -> 0 | Row 2: (50,0) -> 50 × 50 = 2,500 (₹25.00 lakh)."
 
-N036 · Corner three, zero comma fifty five: press forty times fifty five, equals two thousand two hundred thousand, or twenty two lakh rupees.
+N036 · Corner three, zero comma fifty five: press forty times fifty five, equals two thousand two hundred. We count in thousand rupees, so that is twenty two lakh rupees.
 
 > 1 B: "Row 3: (0,55) -> 40 × 55 = 2,200 (₹22.00 lakh)."
 
@@ -278,11 +278,11 @@ N067 · Result three: no limit, called an unbounded solution. This happens when 
 
 > 1 B: "Diagram 3: Open region in Max direction -> Unbounded."
 
-N068 · Remember two quick method boundaries too. First, a flat graph has only two axes, X and Y, so whenever a bank has three or more loan products, the graphical method cannot be used and you must switch to the simplex method, which we will learn in our very next class.
+N068 · Keep two quick limits of the graph method in mind too. First, a flat graph has only two axes, X and Y, so whenever a bank has three or more loan products, the graphical method cannot be used and you must switch to the simplex method, which we will learn in our very next class.
 
 > 1 C: "Boundary note 1: 2 variables -> Graphical Method | 3+ variables -> Simplex Method (A22b)."
 
-N069 · Second, past exams also ask about a special linear programming case called the assignment problem: matching an equal number of officers to jobs, one officer per job, in a square cost table to keep total cost or time as low as possible, which is solved by the Hungarian method.
+N069 · Second, before our practice case, past exams also ask about one special linear programming problem called the assignment problem: matching an equal number of officers to jobs, one officer per job, in a square cost table to keep total cost or time as low as possible, using the Hungarian method.
 
 > 1 C: "Boundary note 2 (Dec 2026 PYQ): Assignment Problem = n×n square matrix, 1-to-1 matching (1 officer -> 1 task), solved by Hungarian Method."
 
@@ -296,7 +296,7 @@ N069b · Step one, go row by row. In each row, find the smallest number and take
 
 > 1 B: "Row step · 7, 0, 5 · 3, 1, 0 · 4, 7, 0"
 
-N069c · Step two, do the same column by column. Only the first column has no zero. Its smallest remaining number is three, so subtract three from every entry in column one, giving four, zero, and one. Now see where the zeros stand. Officer one has a zero at job two. Officer two has zeros at jobs one and three. Officer three has a zero at job three.
+N069c · Step two, do the same column by column. Only the first column has no zero. Its smallest number now is three. Subtract three from each entry there, and four, zero and one are left. Now see where the zeros stand. Officer one has a zero at job two. Officer two has zeros at jobs one and three. Officer three has a zero at job three.
 
 
 > 1 B: "Column step · 4, 0, 5 · 0, 1, 0 · 1, 7, 0"
@@ -311,7 +311,7 @@ N069e · Officer one takes job two, officer two takes job one, and officer three
 
 > 1 G: "1 → job 2 · 2 → job 1 · 3 → job 3 · total 2 + 6 + 1 = 9 hours"
 
-N069f · And if the lines are fewer than the officers? Take the smallest number that no line covers. Subtract that smallest uncovered number from every uncovered cell, add it wherever two lines cross, leave single-line cells unchanged, and draw the lines again.
+N069f · And if the lines are fewer than the officers? Take the smallest number that no line covers. Subtract that smallest uncovered number from every uncovered cell, and add it wherever two lines cross. Leave cells on a single line unchanged, and draw the lines again.
 
 
 > 1 C: "Lines fewer than n: smallest uncovered number → subtract from uncovered, add at crossings, repeat"

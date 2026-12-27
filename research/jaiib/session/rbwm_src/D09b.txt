@@ -8,7 +8,7 @@
 ===
 ## Opening
 Jayamma has a twenty-rupee note in her fist, and two grown-up sons beside her. Manju paints houses, on ladders. Raju drives a lorry at night. She puts the note on the counter of Bhadra Bank, and says, for these two. Good morning. We shall need just a little more, but not much. || JAIIB Retail Banking & Wealth Management · Module D · May / June 2027
-Is there really an insurance for twenty rupees a year? Last time we left this question open. || Homework: insurance for Rs 20 a year: does it exist?
+Is there really an insurance plan for twenty rupees a year? Last time we left this question open. || Homework: insurance for Rs 20 a year: does it exist?
 There is. And for twenty rupees it is a very good one. || Yes
 ## For accidents
 It is called the Pradhan Mantri Suraksha Bima Yojana. It is an accident insurance. || PRADHAN MANTRI SURAKSHA BIMA YOJANA (PMSBY): ACCIDENT insurance
@@ -34,7 +34,7 @@ Raju is forty-five. Can he join Jeevan Jyoti? || Raju, 45 → join? || 5
 Yes. You can join up to fifty. || Yes: up to 50
 Can Jayamma, at sixty-two, join it as well? || Jayamma, 62 → join? || 5
 No. She is above fifty. || No
-If you join later in the year, you pay less. From December, for example, it is two hundred and twenty-eight rupees. || Joining later: June to August 436 · September 342 · December 228 · March 114
+If you join Jeevan Jyoti later in the insurance year, you pay less, from December, for example, it is two hundred and twenty-eight rupees. || Joining later: June to August 436 · September 342 · December 228 · March 114
 ## The first thirty days
 Now a rule that is asked again and again. || Careful
 In the first thirty days after joining, Jeevan Jyoti pays nothing for a death by illness. This is called the lien period. || First 30 DAYS: NO claim for a natural death (LIEN period)
@@ -48,10 +48,10 @@ Yes. An accident is covered from day one. || Payable
 The bank takes the premium from your account once a year, automatically. But only if you have given your consent. || AUTO-DEBIT once a year, only with CONSENT
 A bank that simply takes the twenty rupees from everybody breaks the rule. || Without consent: NOT allowed
 Each person can have each policy only once, even with four bank accounts. If two people hold a joint account, each of them can join separately. || ONE policy per person · joint holders: each one separately
-And somebody who lives abroad? If he has an account here, he can join. But the claim is paid in rupees. || NRI with an Indian account: YES · claim paid in RUPEES
+What about someone who lives abroad? If they have a bank account in India, they can join, and any claim is paid in rupees. || NRI with an Indian account: YES · claim paid in RUPEES
 Who is the insurer? For Jeevan Jyoti it is LIC, and other life insurance companies. || PMJJBY: LIC and other LIFE insurers
 For Suraksha Bima it is a general insurance company, not LIC. || PMSBY: public and other GENERAL insurers, NOT LIC
-Of Jeevan Jyoti's four hundred and thirty-six rupees, three hundred and ninety-five go to the insurer, thirty to the agent, and eleven to the bank. || 436 = 395 insurer + 30 agent + 11 bank
+Out of Jeevan Jyoti's four hundred and thirty-six rupees, three hundred and ninety-five rupees goes to the insurer, thirty to the agent, and eleven to the bank. || 436 = 395 insurer + 30 agent + 11 bank
 A nurse in Bahrain has an account in Kochi. Can she join, and in which currency is a claim paid? || Nurse in Bahrain, account in Kochi → join? · paid in? || 7
 She can join, and the claim is paid in rupees. || Yes · in rupees
 ## For old age
@@ -73,7 +73,7 @@ The Atal Pension Yojana gives a pension, and you can join from eighteen to forty
 So remember the highest ages, seventy, fifty, forty. || Up to 70 · 50 · 40
 Which of the three schemes can you join at the highest age? || Highest age for joining? || 5
 Suraksha Bima, the accident insurance. || PMSBY: 70
-Raju takes both insurances, for twenty rupees and for four hundred and thirty-six. How much does he pay in a year? || Both together for Raju = ? || 7
+Raju takes both insurance schemes, for twenty rupees and four hundred and thirty-six rupees. How much does he pay in a year? || Both together for Raju = ? || 7
 Four hundred and fifty-six rupees. || 20 + 436 = Rs 456
 ## Nuzvid, Budameru Commercial Bank
 Now some practice. In Nuzvid, Deepthi of Budameru Commercial Bank has four cases on her desk. || Case: Budameru Commercial Bank, Nuzvid · Deepthi
@@ -83,7 +83,7 @@ A farmer died of a snake bite. He had only the insurance for twenty rupees. Does
 Yes. A snake bite counts as an accident. || Yes: accident (with proof)
 Next, the branch manager, Mr Rodrigues, wants to insure all savings customers at once and tell them later. Is that allowed? || Q3. Insure all, tell them later → ? || 5
 No. Each customer must give consent first. || Consent first
-And a clerk of thirty, who pays income tax, wants to join the Atal Pension Yojana. Can he? || Q4. Pays income tax, 30 → Atal pension? || 5
+And a thirty-year-old clerk who pays income tax wants to join the Atal Pension Yojana. Can he? || Q4. Pays income tax, 30 → Atal pension? || 5
 No. Income tax payers cannot join. || No
 ## Five questions, the way they come in the paper
 Five questions from past papers now. One. What is the yearly premium of Jeevan Jyoti? || 1. PMJJBY premium? || 5

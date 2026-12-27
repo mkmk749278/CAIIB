@@ -1,6 +1,6 @@
 # C24 · "Protection Without Selling: Credit Derivatives and Credit Information Companies" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C24_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 8 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C24_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 8 / 9 / 9, fixed · second listen before recording, 27 Dec 2026, r7: 9 / 8 / 9 / 9, mended
 - Syllabus: C7.1 credit derivatives; C7.2 credit information companies, CRILC, LEI. Facts with opened sources: `gemini_ABM_SCRIPT_C24_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Yeldari Mercantile Bank, Parli: Vedanti, Prasanna; Digambar Agro Mills.
@@ -108,7 +108,7 @@ N036 · In India, RBI decides who can do this, and on what.
 
 > 1 C: "RBI (Credit Derivatives) Directions, 2026"
 
-N037 · On what? Rupee corporate bonds that have a rating, and short-term money market papers. Unrated bonds are allowed only if they belong to a special company made for an infrastructure project.
+N037 · On what? Rupee corporate bonds that have a rating, and short-term money market papers. Unrated bonds are allowed only if they belong to a special company made for an infrastructure project, called a Special Purpose Vehicle or SPV.
 
 > 1 C: "Allowed on: rated rupee corporate bonds · money market papers · unrated bonds of infrastructure SPVs only"
 
@@ -116,7 +116,7 @@ N038 · Who can sell and quote prices as a market-maker? Commercial banks, prima
 
 > 1 C: "Market-makers: commercial banks, primary dealers, upper / middle layer NBFCs, AIFIs · not SFBs, payments banks, LABs, RRBs"
 
-N039 · You and I, as individuals, cannot buy a CDS at all. A small company can buy one only to protect a bond that it holds. If it sells the bond, it must close the CDS within one month.
+N039 · You and I, as individuals, cannot buy a CDS at all. A small company, a retail user, can buy one only to protect a bond that it holds. If it sells the bond, it must close the CDS within one month.
 
 > 1 C: "Individuals: not allowed · retail user (a company): only to hedge, exit within 1 month of losing the bond"
 
@@ -155,7 +155,7 @@ N046 · The TRS. In a CDS nothing has happened, because there is no credit event
 
 ## Credit bureaus
 
-N047 · Good, the bond is safe. Now Sahyadri Auto Components.
+N047 · Good, the bond is safe. Now let us return to Faizan's news about Sahyadri Auto Components, and how a bank checks if a borrower is late elsewhere without relying on market gossip.
 
 > 1 C: "Sahyadri Auto Components: what does it do at other banks?"
 
@@ -167,7 +167,7 @@ N049 · India has four of them: CIBIL, Equifax, Experian, and CRIF High Mark.
 
 > 1 C: "TransUnion CIBIL · Equifax · Experian · CRIF High Mark"
 
-N049a · How much capital does such a bureau need? In the Act of two thousand five it is an authorised capital of thirty crore and an issued capital of twenty crore, three fourths of it paid. Some exam notes mention one hundred crore for the net owned fund, but that figure is not in the Act.
+N049a · How much capital does such a bureau need? In the Act of two thousand five it is an authorised capital of thirty crore and an issued capital of twenty crore, with three fourths of it, fifteen crore, paid up. Some exam notes mention one hundred crore for the net owned fund, but that figure is not in the Act.
 
 > 1 C: "CIC, Act of 2005: authorised ₹30 crore · issued ₹20 crore · 75 % paid up · (one recalled answer: ₹100 crore)"
 
@@ -187,7 +187,7 @@ N053 · From July twenty twenty-six, it goes four times a month. On the ninth, t
 
 > 1 C: "From 1 July 2026: as on the 9th, 16th, 23rd and last day"
 
-N054 · The last-day file is the full one, and it must reach them by the fifth of the next month. In the other three, only the changes are sent, within four days.
+N054 · The last-day file is the full one, and it must reach them by the fifth of the next month. For the ninth, sixteenth, and twenty-third, only the changes are sent, within four days.
 
 > 1 C: "Full file: by the 5th of next month · changes: within 4 calendar days"
 

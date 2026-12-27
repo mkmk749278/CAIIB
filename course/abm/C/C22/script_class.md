@@ -1,6 +1,6 @@
 # C22 · "Credit Risk: Where It Comes From and What Softens It" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C22_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 8 / 9 / 9, fixed; r2: 9 / 9 / 9 / 9
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C22_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 8 / 9 / 9, fixed; r2: 9 / 9 / 9 / 9 · second listen before recording, 27 Dec 2026, r8: 8 / 7.5 / 9.5 / 8.5, mended, heard again
 - Syllabus: C7.1–C7.3 credit risk: sources, measurement, mitigation. Facts with opened sources: `gemini_ABM_SCRIPT_C22_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Aghanashini Commercial Bank, Kumta: Ganapati, Samina, Vidya.
@@ -142,7 +142,7 @@ N035 · How much will we lose? This is the Loss Given Default, LGD. If the bank 
 
 > 1 C: "LGD (Loss Given Default) = 100% − Recovery Rate"
 
-N035a · And nobody knows this number before. The bank may get less than it hoped, or much later. Exam papers call that recovery risk, and group it with default, spread, and downgrade as the four credit risk types on a single loan.
+N035a · And nobody knows this number before. The bank may get less than it hoped, or much later. Exam papers call that recovery risk. For a single loan they list four: default, a wider spread, a downgrade, and recovery.
 
 > 1 C: "Transaction risk: default · spread · downgrade · recovery (how much comes back, and when)"
 
@@ -250,9 +250,9 @@ N061 · The second is a guarantee. Someone stronger promises to pay. ECGC does i
 
 N061a · A case has come on this. A company sells abroad and takes an export guarantee. What is the main purpose: more profit, more customers, less tax, or less risk?
 
-> 1 C: "Export guarantee, main purpose? profit · market share · tax · risk" · H: 4 s
+> 1 C: "Export guarantee, main purpose? profit · market share · tax · risk" · H: 8 s
 
-N061b · Less risk. If the buyer abroad does not pay, the loss is covered. Before claiming the guarantee, the bank and the exporter first sit together and talk to the buyer. And if the guarantee agency sets more money aside in reserves, the reason is simple: it wants to be ready in case many buyers fail.
+N061b · Less risk. If the buyer abroad does not pay, the loss is covered. Before the bank claims, it sits down with the exporter, and together they first talk to the buyer. And sometimes the agency itself puts more money into its reserves. That is simply to be ready in case many buyers fail.
 
 > 1 C: "Purpose: reduce export risk · buyer delays: bank and exporter negotiate first, then claim · stricter provisions = ready for defaults"
 
@@ -264,13 +264,9 @@ N063 · The fourth is to spread. Lend to different industries and places, and sh
 
 > 1 N: "4. Diversification & Syndication: spread across sectors, geographies, and multiple lenders"
 
-N063s · For this a bank writes limits for itself. So much for steel at the most, so much for real estate. It looks at risk on two levels, the single loan, that is micro, and the whole book of loans together, that is macro. A past paper said macro looks only at single loans. That was the wrong statement.
+N063s · For this a bank writes limits for itself. So much for steel at the most, so much for real estate. It looks at risk on two levels, the single loan, that is micro, and the whole book of loans together, that is macro. Watch out for a common exam trap: a past paper claimed macro risk looks only at single loans, which is backwards.
 
 > 1 C: "Own limits for each sector · Micro: one loan · Macro: the whole portfolio"
-
-N063t · At the single loan level, when an account shows stress, banks use three steps that exam papers call the three Rs. Rectification: the borrower puts the account in order. Restructuring: he gets easier terms. Recovery: the bank goes for its money.
-
-> 1 C: "Stress → Rectification · Restructuring · Recovery (details in the class on restructuring)"
 
 N063a · That same idea of spreading applies to the bank's own investments too, holding some Government bonds, some company bonds, and a little in shares. When one falls, another may stand. The papers call it diversification.
 
@@ -279,6 +275,10 @@ N063a · That same idea of spreading applies to the bank's own investments too, 
 N064 · The fifth is covenants, the borrower's written promises. Some say what he will do: insure the machine, send his accounts. Others say what he will not do without asking us: take a new loan, or sell a fixed asset.
 
 > 1 C: "5. Covenants: Affirmative (insure, report) & Negative (no fresh debt / no asset sale without consent)"
+
+N064t · And if an account still shows stress, in spite of all five, banks have three steps. Exam papers call them the three Rs. Rectification: the borrower puts the account in order. Restructuring: he gets easier terms. Recovery: the bank goes for its money.
+
+> 1 C: "Stress → Rectification · Restructuring · Recovery (details in the class on restructuring)"
 
 N065 · There is one more tool, for bonds, and exams like it very much. It is called Partial Credit Enhancement, PCE.
 
@@ -328,7 +328,7 @@ N074a · Now, the bank's own capital for this line. It uses the bond's rating be
 N074b · Take a line of fifty crore on a triple B bond. The risk weight is one hundred per cent, and the capital needed is nine per cent. How much capital does the bank keep?
 
 
-> 1 B: "₹50 cr × 100% × 9% = ?" · H: 12 s
+> 1 B: "₹50 cr × 100% × 9% = ?" · H: 14 s
 
 N074c · Four point five crore.
 
@@ -366,7 +366,7 @@ N081 · To do that, it must know exactly who the borrower is. Two companies can 
 
 > 1 C: "₹5 crore threshold: 20-digit LEI mandatory for non-individual borrowers · CRILC reporting starts at ₹5 crore"
 
-N082 · Second, borrowers with foreign money. You remember Panhala Castings: a dollar loan, and no protection. If the dollar goes up, it owes more rupees. For such borrowers the bank must work out how much they could lose, and if it is a lot, keep extra provision and capital.
+N082 · Second, borrowers with loans in foreign money. You remember Panhala Castings: a dollar loan, and no protection. If the dollar goes up, it owes more rupees, and nothing makes up for that. For such borrowers the bank must work out how much they could lose, and if it is a lot, keep extra provision and capital.
 
 > 1 N: "UFCE: measure potential FX loss vs EBID → incremental provisioning (20–80 bps) & +25% pts risk weight above 75%"
 
@@ -382,7 +382,7 @@ N084 · Both stand on Tier One capital, not on the total capital.
 
 > 1 C: "LEF Base: Eligible Capital Base = Effective Tier 1 Capital (NOT Tier 1 + Tier 2)"
 
-N084a · One more number hides here. When does RBI call an exposure large at all? When it reaches ten per cent of Tier One capital. So ten is the definition. Twenty and twenty-five are the ceilings.
+N084a · One more threshold to remember: RBI calls an exposure a large exposure once it reaches ten per cent of Tier One capital. So ten is the definition. Twenty and twenty-five are the ceilings.
 
 
 > 1 C: "10% of Tier 1 = 'large exposure' · 20% single, 25% group = ceilings"
@@ -445,7 +445,7 @@ N102 · No, for two reasons. It cannot be a guarantee. And double B plus is belo
 
 > 1 G: "Q4 Answer: Not permissible — fails on both form (no guarantee) and rating floor (needs ≥ BBB−)"
 
-N103 · Question five: Vidya finds a loan on a property worth sixty crore rupees. There is one valuation report in the file, from a good, independent valuer. What is missing?
+N103 · Question five: Vidya finds a loan on a property worth sixty crore rupees. In the file there is just one valuation report, from a good, independent valuer. What is missing?
 
 > 1 C: "Case Q5: ₹60 crore property accepted with 1 valuation report — what RBI rule is breached?" · H: 5 s
 
@@ -455,11 +455,19 @@ N104 · A second report. From fifty crore, the bank needs at least two.
 
 ## Closing recall
 
-N118 · Close your notes. Which three things do you multiply for the Expected Loss? Which of them does good security bring down? What is capital for? And what are the limits for one borrower and for a group?
+N118 · Close your notes. Which three things do you multiply for the Expected Loss? And which of them does good security bring down?
 
-> 1 C: "Closing Recall: 1. EL formula · 2. Collateral cuts PD or LGD? · 3. UL buffer · 4. LEF single & group caps" · H: 20 s
+> 1 H: 12 s · C: "EL = ? × ? × ? · Security cuts which one?"
 
-N119 · PD, LGD and EAD. Security brings down the LGD. Capital is for the Unexpected Loss. And twenty per cent for one borrower, twenty-five for a group, of Tier One capital.
+N118a · PD, LGD and EAD. Security brings down the LGD.
+
+> 1 G: "EL = PD × LGD × EAD · Security ↓ LGD"
+
+N118b · And what is capital for? And what are the two limits, for one borrower and for a group?
+
+> 1 H: 14 s · C: "Capital covers = ? · One borrower ? % · Group ? %"
+
+N119 · Capital is for the Unexpected Loss. And twenty per cent for one borrower, twenty-five for a group, of Tier One capital.
 
 > 1 G: "Recap: EL = PD×LGD×EAD · Collateral → LGD · Capital → UL · LEF 20% / 25% of Tier 1"
 

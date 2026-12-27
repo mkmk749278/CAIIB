@@ -36,7 +36,7 @@ N006 · How long it is worth using is its economic life. This one is shorter.
 
 > 1 C: "ECONOMIC life: how long it PAYS: shorter"
 
-N007 · Because one day the repairs cost more than the building brings in, although it is still standing.
+N007 · It is shorter because one day the repairs cost more than the building brings in, even though the walls are still standing.
 
 > 1 C: "Costs more than it brings"
 
@@ -122,7 +122,7 @@ N026 · A building is worth forty lakh, and the rate is twenty per cent. In the 
 
 N027 · In the second year it loses twenty per cent of thirty-two lakh. How much is that, and how much is left?
 
-> 1 C: "Year 2: 20 % of 32 = ? · left?" · H: 10 s
+> 1 C: "Year 2: 20 % of 32 = ? · left?" · H: 14 s
 
 N028 · Six lakh forty thousand. And twenty-five lakh sixty thousand are left.
 
@@ -146,9 +146,9 @@ N032 · Seventy-two thousand nine hundred.
 
 N033 · Sixty lakh rupees, a rate of twenty-five per cent, and three years. What is the written down value here?
 
-> 1 C: "60 lakh × 0.75 × 0.75 × 0.75 = ?" · H: 13 s
+> 1 C: "60 lakh × 0.75 × 0.75 × 0.75 = ?" · H: 22 s
 
-N034 · Twenty-five lakh thirty-one thousand.
+N034 · Twenty-five lakh thirty-one thousand, rounded to the nearest thousand.
 
 > 1 C: "Rs 25,31,250"
 
@@ -198,13 +198,13 @@ N045 · And it does not make the building last longer.
 
 > 1 C: "It does NOT make the house last longer"
 
-N046 · What is a sinking fund for, a new tap or a new building?
+N046 · A pipe bursts, and the owner pays the plumber out of his sinking fund. Is that what the fund is for?
 
-> 1 C: "Sinking fund: for a new tap or a new house?" · H: 5 s
+> 1 C: "Burst pipe → sinking fund?" · H: 5 s
 
-N047 · A new building.
+N047 · No. It is there for the day when the building must be replaced.
 
-> 1 C: "Replacement"
+> 1 C: "No: only for REPLACEMENT"
 
 ## How much into the tin?
 
@@ -216,7 +216,7 @@ N049 · In the annuity we knew the yearly payment, and we looked for the amount 
 
 > 1 C: "Annuity turned round"
 
-N050 · The formula is the target amount, multiplied by the rate, and divided by F minus one. F is again one plus the rate, multiplied once for each year.
+N050 · The formula is the target amount, multiplied by the rate, and divided by F minus one. F is again the compound factor, one plus the rate, multiplied by itself once for each year.
 
 > 1 C: "YEARLY SUM = S × r ÷ (F − 1) · F = (1 + r) to the power n"
 
@@ -230,7 +230,7 @@ N052 · The upper part is five lakh multiplied by zero point zero eight, forty t
 
 N053 · Divide the two. How much must he put in every year?
 
-> 1 C: "40,000 ÷ 0.4693 = ?" · H: 11 s
+> 1 C: "40,000 ÷ 0.4693 = ?" · H: 16 s
 
 N054 · About eighty-five thousand two hundred and thirty rupees.
 
@@ -246,7 +246,7 @@ N056 · Now you. He needs five lakh rupees in five years, at six per cent. F is 
 
 N057 · How much must he put in every year?
 
-> 1 C: "30,000 ÷ 0.3382 = ?" · H: 12 s
+> 1 C: "30,000 ÷ 0.3382 = ?" · H: 22 s
 
 N058 · About eighty-eight thousand seven hundred rupees.
 
@@ -262,7 +262,7 @@ N060 · He needs thirty lakh rupees in twenty-five years, and the factor is zero
 
 N061 · How much must he put in every year?
 
-> 1 C: "30,00,000 × 0.02095 = ?" · H: 11 s
+> 1 C: "30,00,000 × 0.02095 = ?" · H: 18 s
 
 N062 · Sixty-two thousand eight hundred and fifty.
 
@@ -280,13 +280,13 @@ N065 · Sinking funds are not only for buildings. A town that has borrowed money
 
 > 1 C: "Towns and companies: to REPAY BONDS"
 
-N066 · In the balance sheet it is shown as sinking fund investment.
+N066 · Because that money is set aside and invested outside, in the balance sheet it is shown as sinking fund investment.
 
 > 1 C: "Balance sheet: SINKING FUND INVESTMENT (asset), with a reserve"
 
 ## Narasaraopet, Ongeru Commercial Bank
 
-N067 · Now some practice. In Narasaraopet, Jahnavi of Ongeru Commercial Bank looks at an oil press that costs fifteen lakh rupees.
+N067 · Now some practice. Let us step out of Bhadra Bank for a quick branch drill: in Narasaraopet, Jahnavi of Ongeru Commercial Bank looks at an oil press that costs fifteen lakh rupees.
 
 > 1 C: "Case: Ongeru Commercial Bank, Narasaraopet · Jahnavi · press Rs 15 lakh"
 
@@ -298,9 +298,9 @@ N069 · One lakh fifty thousand rupees.
 
 > 1 C: "Rs 1,50,000"
 
-N070 · Now the written down value method for the same press, at twenty per cent. What is its value after two years?
+N070 · Now use the written down value method on the same press's full cost, without subtracting scrap value, at twenty per cent. What is its value after two years?
 
-> 1 C: "Q2. 15 lakh × 0.8 × 0.8 = ?" · H: 10 s
+> 1 C: "Q2. 15 lakh × 0.8 × 0.8 = ?" · H: 15 s
 
 N071 · Nine lakh sixty thousand.
 

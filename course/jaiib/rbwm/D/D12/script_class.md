@@ -1,6 +1,6 @@
 # D12 · "The deeds on the table" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Mortgage: definition, six kinds, simple and equitable side by side, who may give it, several banks, pari passu, redemption, foreclosure, limitation 12 and 30 years; first part of the plan of D12
+- Status: **c1.2 LOCKED (27 Dec 2026)** · 24 of 24 past questions of its syllabus points (shared points read in the sister classes too) · last two fresh listeners 8 / 8 / 9 / 9 and 9 / 8.5 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D5.8, D5.9 (mortgage).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Purushottam. Case: Megadrigedda Commercial Bank, Sabbavaram: Poojitha, Mr Furtado.
@@ -58,7 +58,7 @@ N011 · The bank.
 
 ## Six kinds
 
-N012 · The law knows six kinds of mortgage. Let us find the special feature of each one.
+N012 · Under the law, there are six kinds of mortgage. Let us look at the special feature of each one.
 
 > 1 C: "SIX kinds"
 
@@ -86,7 +86,7 @@ N018 · The fifth is the mortgage by deposit of title deeds, where the borrower 
 
 > 1 C: "5. DEPOSIT OF TITLE DEEDS = EQUITABLE mortgage (asked 16 times)"
 
-N019 · And the sixth is the anomalous mortgage. It is everything that does not fit into the other five.
+N019 · And the sixth is the anomalous mortgage, any mortgage that does not fit neatly into the other five.
 
 > 1 C: "6. ANOMALOUS: any other"
 
@@ -208,7 +208,7 @@ N047 · The opposite is foreclosure. The court ends his right, and he can never 
 
 > 1 C: "FORECLOSURE: court ends that right"
 
-N048 · And how long can the bank wait before it goes to court? For the money, or for a sale of the house, twelve years.
+N048 · And how long can the bank wait before going to court? To claim the money or ask for a sale of the house, the limit is twelve years.
 
 > 1 C: "LIMITATION: money or sale: 12 YEARS"
 
@@ -272,7 +272,7 @@ N062 · No. He stays in his house. The bank only keeps the deeds.
 
 ## Five questions, the way they come in the paper
 
-N063 · Let us take five questions of the kind that comes in the paper. One. Which Act defines a mortgage, and in which section?
+N063 · Now let us try five exam-style questions. One. Which Act defines a mortgage, and in which section?
 
 > 1 C: "1. Mortgage: Act, section?" · H: 6 s
 
@@ -322,7 +322,7 @@ N074 · Simple, conditional sale, usufructuary, English, deposit of title deeds,
 
 > 1 C: "Memory 2: two letters?" · H: 6 s
 
-N075 · The letter of intent, and the letter of confirmation. And the last one. The borrower pays everything, and he may get his house back. What is this right called?
+N075 · The letter of intent, and the letter of confirmation. And the last one. Once the borrower repays everything, he can get his house back. What is this right called?
 
 > 1 C: "Memory 3: right to get it back?" · H: 5 s
 

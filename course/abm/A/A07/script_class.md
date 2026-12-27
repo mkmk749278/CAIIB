@@ -1,6 +1,6 @@
 # A07 · "How Wide Is the Wobble: Standard Deviation, Variance, and Coefficient of Variation" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r5, then r7, every point fixed · before that: c1.3 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A07_r1.md`), corrected by Claude; every sum checked · blind listening r1, r2: 7 / 7 / 9 / 7.5, fixed; r3: 9 / 9 / 9.5 / 9
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r5, then r7, every point fixed · before that: c1.3 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A07_r1.md`), corrected by Claude; every sum checked · blind listening r1, r2: 7 / 7 / 9 / 7.5, fixed; r3: 9 / 9 / 9.5 / 9 · second listen before recording, 27 Dec 2026, r8: 7 / 7 / 9 / 8, mended, heard again
 - Syllabus: A3.10. Facts with opened sources: `gemini_ABM_SCRIPT_A07_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Vedavati Bank, Kadapa: Prakash, Meenakshi, Arvind, Jyoti.
@@ -10,7 +10,7 @@
 
 ## Warm-up
 
-N001 · Good to be back at the Lucknow counter with you. First, last class's homework: a loan table whose last class reads above sixty days. Range breaks, because there is no highest figure. Quartile deviation still works, because it uses only the middle fifty per cent.
+N001 · Good to be back at the Lucknow counter with you. First, the homework from our previous session: a loan table whose last bracket reads above sixty days. Range breaks, because there is no highest figure. Quartile deviation still works, because it uses only the middle fifty per cent.
 
 > 0 C: edition card "CAIIB ABM · Standard Deviation, Variance & Coefficient of Variation · May / June 2027" · 1 S: Lucknow branch desk; Kalpana placing Lucknow and Kanpur collection sheets before Alka, Dheeraj and Farooq
 
@@ -220,42 +220,6 @@ N051 · Let us check. Drop the minus four completely because subtracting a const
 
 > 1 G: "Var(Y) = (5 × 5) × 7 = 25 × 7 = 175 · SD(Y) = √175 = 13.23 ✓"
 
-N051a · One more spread sum comes up in the exam, and then we answer Kalpana. Two groups become one. What happens to the spread? It has two parts now: the spread inside each group, and the distance between the two groups.
-
-
-> 1 S: two small clouds of dots, arrows inside each "within the group", one long arrow between them "between the groups"
-
-N051b · So the rule is: variance inside, plus the square of the distance from the combined mean. Then the root. Try it. Two teams have ten clerks each. Team one clears four files an hour on average, team two eight, and both have a standard deviation of three. What is the standard deviation of all twenty together?
-
-
-> 1 C: "variance inside + distance² , then √" · "10 clerks, mean 4, SD 3 · 10 clerks, mean 8, SD 3 · together SD = ?" · H: 20 s
-
-N051c · Since both teams have the same size, the combined mean is six. Inside each team, the variance is three squared, which is nine. Between each team and the combined mean, the gap is two, and two squared is four. Add nine and four to get thirteen, and take the square root: three point six one.
-
-
-> 1 B: calculator "within 9 + between 4 = 13 · √13 = 3.61"
-
-N051d · The slip is to answer three, because both teams have three. The teams are different from each other, so together the spread is bigger.
-
-
-> 1 N: "SD 3 and 3 → together 3 ✗ · 3.61 ✓"
-
-N051p · If the two groups are not equal in size, we weight each group by its count. Forty loans average ten lakh with a standard deviation of three, and sixty loans average fifteen lakh with a standard deviation of four. First find the combined mean: forty times ten is four hundred, sixty times fifteen is nine hundred, and their sum divided by one hundred is thirteen.
-
-> 1 B: "Group 1: n 40, mean 10, SD 3 · Group 2: n 60, mean 15, SD 4 · combined mean = 1300 ÷ 100 = 13"
-
-N051q · Now each group has two parts: its own variance, and the square of its distance from thirteen. Group one: the variance is nine. The distance is three, squared is nine. Together eighteen. Group two: the variance is sixteen. The distance is two, squared is four. Together twenty.
-
-> 1 B: "Group 1: 3² + (10 − 13)² = 9 + 9 = 18 · Group 2: 4² + (15 − 13)² = 16 + 4 = 20"
-
-N051r · Forty times eighteen is seven hundred twenty. Sixty times twenty is one thousand two hundred. Together one thousand nine hundred twenty, divided by one hundred: nineteen point two. The square root is four point three eight.
-
-> 1 B: "Combined variance = (40 × 18 + 60 × 20) ÷ 100 = 19.2 · SD = √19.2 = 4.38"
-
-N051s · The two parts have names, and one paper asked them. The spread inside each group is the within-group variation. The distance between the group averages and the combined average is the between-group variation.
-
-> 1 C: "Within-group = spread inside each group · Between-group = distance of group means from the combined mean"
-
 ## Part 4: Coefficient of Variation — Comparing Steadiness Across Different Averages
 
 N052 · Now Alka turns back to Kalpana's opening question on the Lucknow desk. Lucknow averages forty lakh with a standard deviation of six lakh. Kanpur averages eighty lakh with a standard deviation of eight lakh. At first glance, six lakh is smaller than eight lakh — so is Lucknow steadier?
@@ -282,7 +246,7 @@ N056a · Some papers do not say per cent. They say coefficient of standard devia
 
 > 1 B: "Coefficient of SD = SD ÷ mean = 0.15 · CV = 0.15 × 100 = 15 %"
 
-N057 · Note one quick domain boundary on CV: because Mean sits in the denominator, Coefficient of Variation requires a strictly positive mean. If the mean is zero, dividing by zero is undefined, and if values cross from negative to positive around a near-zero mean, CV explodes and becomes meaningless.
+N057 · Watch out for one quick catch with CV: because the mean sits below the line, Coefficient of Variation only works when the mean is clearly above zero. If the mean is zero, dividing by zero is undefined, and if values cross from negative to positive around a near-zero mean, CV explodes and becomes meaningless.
 
 > 1 N: "CV requires Mean > 0 (undefined when Mean = 0)"
 
@@ -308,13 +272,49 @@ N062 · So: CV is SD over Mean times one hundred — lower CV means steadier per
 
 N063 · Your turn on back-solving the mean. A branch fee-income stream has a standard deviation of nine lakh and a coefficient of variation of fifteen per cent. Find the arithmetic mean in lakh rupees.
 
-> 1 C: Learner Sum L4 "SD = ₹9L · CV = 15% → Find Arithmetic Mean" · H: 10 s
+> 1 C: Learner Sum L4 "SD = ₹9L · CV = 15% → Find Arithmetic Mean" · H: 16 s
 
 N064 · Let us check your calculator. Nine divided by fifteen equals zero point six zero. Multiply by one hundred: the arithmetic mean is sixty lakh rupees. Quick check: nine divided by sixty is zero point one five, times one hundred equals fifteen per cent.
 
 > 1 G: "Mean = (9 ÷ 15) × 100 = 0.60 × 100 = ₹60L ✓"
 
-N064a · One more short sum that past papers put beside these: the standard error. It has its own class later. The sum is the standard deviation, divided by the square root of the number of values. Try it, and pause the video if you need to. The variance is one point zero six, and there are forty values. What are the standard deviation and the standard error?
+N051a · Kalpana has her answer. Before we practise at another bank, one more spread sum that comes up in the exam. Two groups become one. What happens to the spread? It has two parts now: the spread inside each group, and the distance between the two groups.
+
+
+> 1 S: two small clouds of dots, arrows inside each "within the group", one long arrow between them "between the groups"
+
+N051b · So each group contributes two parts: its own variance, plus the square of the gap between its mean and the combined mean. Average those, then take the square root. Pause the video and try it with two teams of ten clerks each. Team one clears four files an hour on average, team two eight, and both have a standard deviation of three. What is the standard deviation of all twenty together?
+
+
+> 1 C: "variance inside + distance² , then √" · "10 clerks, mean 4, SD 3 · 10 clerks, mean 8, SD 3 · together SD = ?" · H: 35 s
+
+N051c · Since both teams have the same size, the combined mean is six. Inside each team, the variance is three squared, which is nine. Between each team and the combined mean, the gap is two, and two squared is four. Add nine and four to get thirteen, and take the square root: three point six one.
+
+
+> 1 B: calculator "within 9 + between 4 = 13 · √13 = 3.61"
+
+N051d · The slip is to answer three, because both teams have three. The teams are different from each other, so together the spread is bigger.
+
+
+> 1 N: "SD 3 and 3 → together 3 ✗ · 3.61 ✓"
+
+N051p · If the two groups are not equal in size, the bigger one counts for more. So we multiply each group's figure by its count, add them up, and divide by the total count, before we take the square root. Forty loans average ten lakh with a standard deviation of three, and sixty loans average fifteen lakh with a standard deviation of four. First find the combined mean. Forty times ten is four hundred. Sixty times fifteen is nine hundred. Their sum divided by one hundred is thirteen.
+
+> 1 B: "Group 1: n 40, mean 10, SD 3 · Group 2: n 60, mean 15, SD 4 · combined mean = 1300 ÷ 100 = 13"
+
+N051q · Now each group has two parts: its own variance, and the square of its distance from thirteen. Group one: the variance is nine. The distance is three, squared is nine. Together eighteen. Group two: the variance is sixteen. The distance is two, squared is four. Together twenty.
+
+> 1 B: "Group 1: 3² + (10 − 13)² = 9 + 9 = 18 · Group 2: 4² + (15 − 13)² = 16 + 4 = 20"
+
+N051r · Forty times eighteen is seven hundred twenty. Sixty times twenty is one thousand two hundred. Together one thousand nine hundred twenty, divided by one hundred: nineteen point two. The square root is four point three eight.
+
+> 1 B: "Combined variance = (40 × 18 + 60 × 20) ÷ 100 = 19.2 · SD = √19.2 = 4.38"
+
+N051s · The two parts have names, and one paper asked them. The spread inside each group is the within-group variation. The distance between the group averages and the combined average is the between-group variation.
+
+> 1 C: "Within-group = spread inside each group · Between-group = distance of group means from the combined mean"
+
+N064a · Past papers also slip one more quick formula beside these: the standard error, which measures how much a sample mean wobbles and gets its own class later. The formula is simple: standard deviation divided by the square root of the number of values. Try it, and pause the video if you need to. The variance is one point zero six, and there are forty values. What are the standard deviation and the standard error?
 
 > 1 B: "SE = SD ÷ √n · variance 1.06 · n = 40 → SD = ? SE = ?" · H: 15 s
 
@@ -330,7 +330,7 @@ N065 · Now let us put every tool to work at another bank. At Vedavati Bank's Ka
 
 N066 · Question one comes from Meenakshi's recovery comparison. Kadapa's North Wing averages fifty lakh rupees in monthly recoveries with a standard deviation of nine lakh, while the South Wing averages seventy-five lakh with a standard deviation of twelve lakh. Compute both coefficients of variation and name which wing is more consistent.
 
-> 1 C: Case Q1 "North: Mean ₹50L, SD ₹9L · South: Mean ₹75L, SD ₹12L → Find both CVs & steadier wing" · H: 20 s
+> 1 C: Case Q1 "North: Mean ₹50L, SD ₹9L · South: Mean ₹75L, SD ₹12L → Find both CVs & steadier wing" · H: 30 s
 
 N067 · For North Wing: nine divided by fifty equals zero point one eight, times one hundred gives eighteen per cent. For South Wing: twelve divided by seventy-five equals zero point one six, times one hundred gives sixteen per cent. Because sixteen per cent is lower than eighteen per cent, South Wing is more consistent. The near miss is picking North Wing merely because its raw standard deviation of nine lakh is smaller than twelve lakh.
 
@@ -362,7 +362,7 @@ N073 · Drop the plus ten completely because adding a constant leaves spread unt
 
 N074 · Question five closes Prakash's review. Kadapa's fee-income desk targets a mean of sixty lakh rupees and reports a coefficient of variation of twelve point five per cent. This time the mean is given and the spread is missing. Find the standard deviation in lakh rupees.
 
-> 1 C: Case Q5 "Mean = ₹60L · CV = 12.5% → Find SD" · H: 15 s
+> 1 C: Case Q5 "Mean = ₹60L · CV = 12.5% → Find SD" · H: 22 s
 
 N075 · Rearranging CV equals SD over Mean times one hundred gives SD equals CV times Mean, divided by one hundred. Multiply twelve point five by sixty to get seven hundred fifty, divide by one hundred, and the standard deviation is seven point five zero lakh rupees. Check: seven point five divided by sixty is zero point one two five, times one hundred equals twelve point five per cent.
 
@@ -392,7 +392,7 @@ N086 · Because the mean stands below the line, and nothing can be divided by ze
 
 ## Close
 
-N087 · Before we close the Lucknow desk: four tools carried this lesson. Say all four names from memory first.
+N087 · Before we close the Lucknow desk: four main tools carried this lesson, apart from the two short exam extras on combined spread and standard error. Say the four main names from memory first.
 
 > 1 S: 4-branch Mind Map with "SD & CV" at centre · H: 12 s
 
