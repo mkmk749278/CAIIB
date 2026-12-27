@@ -1,6 +1,6 @@
 # C20 · "Half my commission in cash" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 21 of 21 past questions · last two fresh listeners 8 / 9 / 9 / 8 and 7 / 8 / 8 / 8 and 8.5 / 8.5 / 9.5 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C7.6 to C7.9 (insurance laws, intermediaries, reinsurance, insurance repositories and e-insurance account).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · rules as on 31 December 2026".
 - Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customer: Rafiq. Case: Ambika Commercial Bank, Navsari: Farida, Komal.
@@ -32,11 +32,11 @@ N005 · Today we meet everyone who stands between you and the insurer. Then we a
 
 ## The laws and their teeth
 
-N006 · Three laws govern the entire insurance sector: the Insurance Act of nineteen thirty-eight, the LIC Act of fifty-six, and the IRDA Act of ninety-nine.
+N006 · Three laws govern the entire insurance sector: the Insurance Act of nineteen thirty-eight, the LIC Act of nineteen fifty-six, and the IRDA Act of nineteen ninety-nine.
 
 > 1 C: "INSURANCE ACT, 1938 · LIC ACT, 1956 · IRDA ACT, 1999"
 
-N007 · The new law that brought the hundred per cent for foreigners changed all three at once, in December twenty twenty-five.
+N007 · The new law that raised the foreign direct investment limit to one hundred per cent amended all three acts at once, in December twenty twenty-five.
 
 > 1 C: "All three amended by the SABKA BIMA SABKI RAKSHA ACT, 2025"
 
@@ -52,7 +52,7 @@ N010 · One old rule remains unchanged: policyholders' money cannot be invested 
 
 > 1 C: "Policyholders' money: NOT invested outside India (section 27E, old 27C)"
 
-N011 · And every insurer must do a part of its business in villages and with poor people.
+N011 · And every insurer must do a fixed share of its business in the rural and social sectors, in villages and among weaker sections.
 
 > 1 C: "A share of business in RURAL and SOCIAL sectors"
 
@@ -250,7 +250,7 @@ N058 · And the repository only stores policies. It does not sell policies, and 
 
 > 1 C: "A repository does NOT sell or issue policies"
 
-N059 · Five of them got permission at the start. The two share depositories back the first two insurance repositories, followed by Stock Holding, Karvy and CAMS.
+N059 · Five of them got permission at the start. The two share depositories, NSDL and CDSL, back the first two insurance repositories, followed by Stock Holding, Karvy, and CAMS.
 
 > 1 C: "5: NSDL's NDML · CDSL's CENTRAL INSURANCE REPOSITORY · SHCIL PROJECTS · KARVY · CAMS"
 
@@ -354,7 +354,7 @@ N083 · One crore before, ten crore now.
 
 > 1 C: "Rs 1 CRORE → Rs 10 CRORE"
 
-N084 · Fifth. When did IRDAI start the repositories, in which year?
+N084 · Fifth. In which year did IRDAI launch the insurance repositories?
 
 > 1 C: "5. Insurance repositories: year?" · H: 6 s
 

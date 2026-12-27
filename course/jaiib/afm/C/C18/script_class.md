@@ -56,7 +56,7 @@ N011 · It works in both directions. If the market pays only seventy-eight, the 
 
 > 1 C: "market Rs 78 → the bank still pays Rs 83"
 
-N012 · If she really has to get out before the day, she can cancel. Then the bank turns the deal round at the rate of that day, and the difference is paid by the one who loses.
+N012 · If she really has to get out before the day, she can cancel. Then the bank cancels it by booking an opposite deal at that day's rate, and the side that loses pays the difference.
 
 > 1 C: "CANCELLED early: reversed at the MARKET rate, difference settled"
 
@@ -310,7 +310,7 @@ N072 · In rupees. Then you change them, invest the dollars, and sell them forwa
 
 > 1 C: "borrow RUPEES → dollars → sell FORWARD"
 
-N073 · The same thought holds for gold, for wheat, for any forward price. The price today, plus what it costs to keep the thing, minus what it brings in the meantime.
+N073 · The same logic holds for gold, wheat, or any forward price: today's price, plus storage or carrying cost, minus any income it earns in the meantime.
 
 > 1 C: "FORWARD PRICE = SPOT + CARRYING COST − INCOME"
 

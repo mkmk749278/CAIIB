@@ -70,7 +70,7 @@ Now divide by the average of what came in and what goes out. Ninety-six and a hu
 
 Eight by ninety-eight, that is eight point one six per cent.
 
-The formula looks long, but it only says this. Interest after tax, plus the yearly part of the loss, by the average.
+The formula looks long, but it only says this: interest after tax, plus the yearly share of the loss, divided by the average of net proceeds and repayment value.
 
 Be careful with one thing. The tax belongs only to the interest, not to those four rupees. Unless the question says so.
 
@@ -166,7 +166,7 @@ Your turn. Safe seven per cent, market thirteen, beta one point four. What does 
 
 Fifteen point four per cent.
 
-And one with a half. Safe five and a half per cent, market thirteen and a half, beta one point two five. What does equity cost? (pause 17 seconds)
+Now one with decimals. Safe five and a half per cent, market thirteen and a half, beta one point two five. What does equity cost? (pause 17 seconds)
 
 Fifteen and a half per cent.
 

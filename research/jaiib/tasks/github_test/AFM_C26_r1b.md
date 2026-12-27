@@ -58,7 +58,7 @@ Thirty-six months.
 
 Sometimes a company has too much cash, and another one too little. So the first one lends to the second, directly, without a bank. This is an inter-corporate deposit, ICD.
 
-It is quick, with little paper. The rate is a matter of talking. And there is no market for it that has fixed rules.
+It is quick, with little paperwork. The interest rate is negotiated directly, and there is no regulated market for it.
 
 But it is unsecured. So it costs more than a commercial paper.
 
@@ -90,7 +90,7 @@ Back to Arul's photo. A commercial paper, CP, is a promise to pay, a promissory 
 
 Whoever has only a good name to pledge must really have a good name. So it needs a rating, at least A three.
 
-The smallest amount is five lakh, and then in steps of five lakh. So no pickle maker buys it by the way.
+The minimum amount is five lakh, and then in multiples of five lakh. So no small pickle maker buys it casually.
 
 It runs from seven days up to one year.
 
@@ -116,7 +116,7 @@ Is it secured or unsecured? (pause 6 seconds)
 
 Unsecured.
 
-Companies may, and finance companies, and the big institutions of the country.
+Now, who may issue commercial paper? Companies, finance companies, and the big financial institutions of the country.
 
 A cooperative society or a partnership with limited liability may too. But only with a net worth of at least a hundred crore.
 
@@ -154,7 +154,7 @@ And if the shop never pays? That depends on the contract. With recourse, the fac
 
 Without recourse, he bears it himself.
 
-This is the difference to the discounting of a bill. There the bank normally comes back to the seller, and it keeps no books for him.
+This is the difference from bill discounting. There the bank normally comes back to the seller, and it keeps no sales ledger for him.
 
 With what does a factor deal? (pause 7 seconds)
 
@@ -226,7 +226,7 @@ The assignor.
 
 Fifth. A limited liability partnership has a net worth of fifty crore. Can it issue a commercial paper? (pause 8 seconds)
 
-No. A hundred crore are needed.
+No. A hundred crore is needed.
 
 Six ways, and you walk through them once more.
 

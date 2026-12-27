@@ -26,7 +26,7 @@ These four rupees you spread over the years. The bond runs for four years, so on
 Interest after tax seven, plus one, is eight rupees a year. || 7 + 1 = Rs 8 a year
 Now divide by the average of what came in and what goes out. Ninety-six and a hundred, on average ninety-eight. || AVERAGE: (100 + 96) ÷ 2 = 98
 Eight by ninety-eight, that is eight point one six per cent. || 8 ÷ 98 = 8.16%
-The formula looks long, but it only says this. Interest after tax, plus the yearly part of the loss, by the average. || Kd = [INTEREST × (1 − TAX) + (REPAID − RECEIVED) ÷ YEARS] ÷ AVERAGE
+The formula looks long, but it only says this: interest after tax, plus the yearly share of the loss, divided by the average of net proceeds and repayment value. || Kd = [INTEREST × (1 − TAX) + (REPAID − RECEIVED) ÷ YEARS] ÷ AVERAGE
 Be careful with one thing. The tax belongs only to the interest, not to those four rupees. Unless the question says so. || tax only on the INTEREST
 You receive ninety-five and give back a hundred and five after five years. How much is it for each year? || received 95 · repay 105 · 5 YEARS: a year? || 10
 Two rupees. || 10 ÷ 5 = Rs 2
@@ -79,7 +79,7 @@ Safe six per cent, market twelve, beta one point five. Twelve minus six is six. 
 On a basic calculator, do the bracket first: twelve minus six, times one point five, plus six. That way you get the right answer every time. || keys: 12 − 6 × 1.5 + 6 =
 Your turn. Safe seven per cent, market thirteen, beta one point four. What does equity cost? || Rf 7% · Rm 13% · BETA 1.4: Ke = ? || 16
 Fifteen point four per cent. || 7 + 1.4 × 6 = 7 + 8.4 = 15.4%
-And one with a half. Safe five and a half per cent, market thirteen and a half, beta one point two five. What does equity cost? || Rf 5.5% · Rm 13.5% · BETA 1.25: Ke = ? || 17
+Now one with decimals. Safe five and a half per cent, market thirteen and a half, beta one point two five. What does equity cost? || Rf 5.5% · Rm 13.5% · BETA 1.25: Ke = ? || 17
 Fifteen and a half per cent. || 5.5 + 1.25 × 8 = 5.5 + 10 = 15.5%
 Safe twelve per cent, market sixteen, beta one point zero five. What does equity cost? || Rf 12% · Rm 16% · BETA 1.05: Ke = ? || 16
 Sixteen point two per cent. || 12 + 1.05 × 4 = 16.2%

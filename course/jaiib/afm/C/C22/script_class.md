@@ -186,7 +186,7 @@ N042 · Add up these four numbers. Two point nine seven four five. Times one lak
 
 > 1 C: "SUM 2.9745 × 1,20,000 = Rs 3,56,940"
 
-N043 · That is what all four years are worth today. And now take off what the machine costs. Fifty-six thousand nine hundred and forty are left.
+N043 · That is what all four years are worth today. Now subtract what the machine costs. Fifty-six thousand nine hundred and forty is left.
 
 > 1 C: "− 3,00,000 = + Rs 56,940"
 
@@ -268,7 +268,7 @@ N062 · How do you find it without a computer? You try. One rate that is a littl
 
 > 1 C: "try TWO rates"
 
-N063 · One lakh is spent, and forty thousand come in for three years. At nine per cent the NPV is plus one thousand two hundred and fifty-two.
+N063 · One lakh is spent, and forty thousand comes in every year for three years. At nine per cent the NPV is plus one thousand two hundred and fifty-two.
 
 > 1 C: "at 9%: NPV +1,252"
 
@@ -306,7 +306,7 @@ N071 · Eleven point seven five per cent.
 
 ## A sum that looks impossible
 
-N072 · One recalled sum gives you no price at all. Fifty-five thousand a year for five years, an IRR of fifteen per cent, and a cost of capital of eleven. What is the NPV?
+N072 · One past exam sum does not even give you the initial outlay. Fifty-five thousand a year for five years, an IRR of fifteen per cent, and a cost of capital of eleven. What is the NPV?
 
 > 1 C: "55,000 a year · 5 YEARS · IRR 15% · COST 11% · price: ?"
 
@@ -324,7 +324,7 @@ N075 · Times fifty-five thousand is about eighteen thousand nine hundred. That 
 
 ## How much for one rupee?
 
-N076 · There is a little sister of the NPV. You do not subtract, you divide. What do I get today's value for each rupee that I spend?
+N076 · There is a close cousin of NPV called the profitability index. Instead of subtracting, you divide: how much present value do I get for each rupee I spend?
 
 > 1 C: "PROFITABILITY INDEX, PI = PRESENT VALUE of inflows ÷ OUTLAY"
 
@@ -480,7 +480,7 @@ N112 · The NPV.
 
 > 1 C: "NPV"
 
-N113 · And how do you get the present value of a rupee after three years on the calculator?
+N113 · And at ten per cent, how do you get the present value of one rupee after three years on the calculator?
 
 > 1 C: "1 rupee after 3 YEARS at 10%: keys?" · H: 9 s
 

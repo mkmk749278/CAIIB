@@ -23,7 +23,7 @@ First, it moves a risk from one who fears it to one who is ready to carry it. Th
 Careful, the risk does not disappear from the world. It only moves to another house. || risk is MOVED, not destroyed
 Second, everybody can see what the market expects for next March. We call it price discovery. || 2. PRICE DISCOVERY: what the market EXPECTS
 Third, more people trade, so buying and selling the thing itself becomes easier too. || 3. LIQUIDITY, lower costs
-But simple it is not. Prices and contracts here are more difficult than in the normal market. || NOT simple: pricing is COMPLEX
+But derivatives are not simple, pricing and contracts here are much more complex than in the regular market. || NOT simple: pricing is COMPLEX
 Why do banks use forwards and other derivatives in the first place? || BANKS use DERIVATIVES mainly for ? || 8
 For hedging. || HEDGING
 High leverage, price discovery, simple pricing, regulated by the Reserve Bank. Which one does not fit derivatives? || HIGH LEVERAGE, PRICE DISCOVERY, SIMPLE PRICING, RBI regulated: which is wrong? || 9
@@ -47,7 +47,7 @@ Now let us look at three people. The first one is Arul's company. It must pay fo
 So it fixes the price today. That is a hedger. An exporter does the same the other way round. He sells his dollars forward. || IMPORTER buys dollars forward · EXPORTER sells dollars forward
 The second one has no coal and no dollars. He believes that the dollar will rise, and bets on it. He is a speculator. || SPECULATOR: takes a risk on purpose, for a GAIN
 Many scold him. But without him the hedger would find nobody who takes the risk off his hands. || he takes the other side → LIQUIDITY
-The third one believes nothing. He sees that the same thing costs more in one place than in the other. So he buys here and sells there at the same moment. || ARBITRAGEUR: buys low, sells high, at the SAME time, without risk
+The third one makes no guess about the future. He sees the same thing priced higher in one place than another, so he buys here and sells there at the same moment, he is an arbitrageur. || ARBITRAGEUR: buys low, sells high, at the SAME time, without risk
 A farmer sells his wheat in January for a price in April, because he fears a fall. Which of the three is he? || FARMER fixes the price: = ? || 7
 A hedger. || HEDGER
 Somebody buys gold in Mumbai and sells it at once at a higher price in Chennai. Which of the three is he? || buys and sells at the SAME time: = ? || 7
@@ -61,7 +61,7 @@ So at the start each one puts down a deposit, the initial margin. || INITIAL MAR
 And every evening there is a settlement. Whoever lost today pays today, and whoever won gets it today. This is called mark to market. || MARK TO MARKET, MTM: settled EVERY DAY
 If the deposit falls below a certain line, the maintenance margin, he must fill it up again. || MAINTENANCE MARGIN = the lowest line → top up
 Let us go along for two days. You buy a future on a thousand dollars at eighty-five. || BUY 1,000 dollars at 85.00
-On the first evening it stands at eighty-five forty. Forty paise times a thousand. Four hundred rupees come to you. || DAY 1: 85.40 → + 0.40 × 1,000 = + Rs 400
+On the first evening it stands at eighty-five forty. Forty paise times a thousand, four hundred rupees comes to you. || DAY 1: 85.40 → + 0.40 × 1,000 = + Rs 400
 On the second evening it is eighty-five ten. What happens, and how much is it? || DAY 2: 85.10 → ? || 14
 You pay three hundred rupees. We count from yesterday's price, not from the first one. || 85.10 − 85.40 = −0.30 × 1,000 = − Rs 300
 Both days together, plus a hundred. And that is exactly the ten paise by which the price is above eighty-five. || + 400 − 300 = + Rs 100 = 0.10 × 1,000
@@ -70,7 +70,7 @@ You have sold a future. How do you get out of it before the last day? || SOLD a 
 You buy the same one. || BUY it back
 ## Future or forward?
 This comparison has come up nine times. So put the two next to each other. || FORWARD | FUTURE
-The forward is made between two, to measure. The future is made on an exchange, in standard size. || OTC, TAILOR-MADE | EXCHANGE, STANDARD
+The forward is tailor-made between two parties. The future is traded on an exchange, in a standard size. || OTC, TAILOR-MADE | EXCHANGE, STANDARD
 The forward is settled once, at the end. The future every evening. || settled at MATURITY | settled DAILY
 With a forward, the other one can fail. With a future, the clearing house stands in between. || high COUNTERPARTY RISK | CLEARING HOUSE, very low
 A forward needs no margin. A future needs one from the first day. || no margin by rule | INITIAL MARGIN
@@ -82,7 +82,7 @@ An exporter has sold ten thousand dollars forward at eighty-three. On the day th
 Eight lakh thirty thousand. He is bound. || 10,000 × 83 = Rs 8,30,000
 ## What must a future cost?
 How much may a future on gold cost? Think as a trader. You could also buy the gold today and keep it until March. || buy TODAY and KEEP it?
-Then you pay today's price, plus the interest for your money, plus the store. || SPOT + INTEREST + STORAGE
+Then you pay today's price, plus the interest on your money, plus the storage cost. || SPOT + INTEREST + STORAGE
 And if the thing brings you something in the meantime, like the dividend of a share, you take that off. || − INCOME
 This is the cost of carry. The future costs the spot price, plus what it costs to carry it, minus what it brings. || COST OF CARRY: FUTURE = SPOT + CARRYING COST − INCOME
 Spot a hundred rupees, interest for the time two, store one, no income. A hundred and three. || 100 + 2 + 1 − 0 = Rs 103
@@ -99,8 +99,8 @@ It makes a contract for exactly forty tonnes, with one trader, without an exchan
 A forward. || FORWARD
 Haroon has bought a future on a hundred shares at two hundred. In the evening it stands at one hundred and ninety-six. What does he pay or get? || FUTURE: 100 SHARES at 200 → 196: ? || 12
 He pays four hundred rupees. || −4 × 100 = − Rs 400
-His deposit was two thousand, and the lowest line is eighteen hundred. Must he pay something in? || MARGIN 2,000 − 400 · lowest line 1,800: pay in? || 11
-Yes. Only sixteen hundred are left. || 1,600 < 1,800 → TOP UP
+His initial margin was two thousand, and the maintenance margin is eighteen hundred. Must he top it up? || MARGIN 2,000 − 400 · lowest line 1,800: pay in? || 11
+Yes. Only sixteen hundred is left. || 1,600 < 1,800 → TOP UP
 ## Five questions, the way the paper asks them
 Haroon wipes tomato juice from the slip, and you get five questions, the way the paper asks them. First. In which act does the definition of a derivative for the Reserve Bank stand? || 1. DERIVATIVE defined in which ACT? || 8
 In the Reserve Bank of India Act, section forty-five U. || RBI ACT, 1934, section 45U

@@ -19,7 +19,7 @@ What does she gain? Certainty. She gives away the risk that the rate moves. In t
 And now listen well. This promise binds both. Say the price is eighty-three, and on the day the market pays eighty-eight. || forward Rs 83 · market on the day Rs 88
 Can she say, no thank you, I will sell in the market instead? She cannot. She must deliver her dollars at eighty-three. || BINDING on BOTH sides, whatever the market does
 It works in both directions. If the market pays only seventy-eight, the bank must still give her eighty-three. || market Rs 78 → the bank still pays Rs 83
-If she really has to get out before the day, she can cancel. Then the bank turns the deal round at the rate of that day, and the difference is paid by the one who loses. || CANCELLED early: reversed at the MARKET rate, difference settled
+If she really has to get out before the day, she can cancel. Then the bank cancels it by booking an opposite deal at that day's rate, and the side that loses pays the difference. || CANCELLED early: reversed at the MARKET rate, difference settled
 An exporter has sold dollars forward at eighty-three. The market is now at eighty-six. What must the exporter do? || FORWARD Rs 83 · MARKET Rs 86: the exporter must …? || 9
 Deliver at eighty-three. || deliver at Rs 83
 And what is the main benefit of a forward contract? || main BENEFIT? || 7
@@ -85,7 +85,7 @@ Ninety-two paise is left for him on each dollar, without any risk. This is calle
 Do that with ten million dollars, and the price will not stay wrong for long. So many do it that the gap closes. || the deals push the price back to PARITY
 The forward rate is above the fair price. In which money do you borrow, in rupees or in dollars? || FORWARD too HIGH: borrow RUPEES or DOLLARS? || 9
 In rupees. Then you change them, invest the dollars, and sell them forward. || borrow RUPEES → dollars → sell FORWARD
-The same thought holds for gold, for wheat, for any forward price. The price today, plus what it costs to keep the thing, minus what it brings in the meantime. || FORWARD PRICE = SPOT + CARRYING COST − INCOME
+The same logic holds for gold, wheat, or any forward price: today's price, plus storage or carrying cost, minus any income it earns in the meantime. || FORWARD PRICE = SPOT + CARRYING COST − INCOME
 And how is a forward different from a future? A future is traded on an exchange, always in the same size, and it is settled every evening. You will meet it again in the class on derivatives. || FORWARD: OTC, tailor-made, settled at the end · FUTURE: EXCHANGE, standard size, settled DAILY
 ## Virudhunagar, Arjunanadhi Bank
 Now let us test it in Virudhunagar. At Arjunanadhi Bank a chilli exporter has come, and Kathiravan sneezes while Kanagavalli reads out the numbers. || Arjunanadhi Bank, Virudhunagar

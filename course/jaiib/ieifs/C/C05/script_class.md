@@ -1,6 +1,6 @@
 # C05 · "The board at the bus stand" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 21 of 21 past questions · last two fresh listeners 8.5 / 8.5 / 9 / 8.5 and 9 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C2.1, C2.3, C2.4, C2.5 (functions of banks, scheduled and non-scheduled banks, local area banks, regional rural banks).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · rules as on 31 December 2026". RBI licensing guidelines updated 3 December 2026.
 - Story: Itarsi bus stand, a row of bank boards: Mythili, Deshraj, Anusuya; tea seller Ballu. Case: Pampa Commercial Bank, Tiruvalla: Mariamma, Shaji.

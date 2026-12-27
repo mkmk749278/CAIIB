@@ -18,11 +18,11 @@ N002 · Three hundred years ago in Osaka, people in Japan sold rice that nobody 
 
 > 1 C: "OSAKA, Japan, 1730: rice sold BEFORE the harvest"
 
-N003 · Such a contract has no value of its own. It lives from the price of the rice. That was my question last time, a paper that lives from another price.
+N003 · Such a contract has no value of its own. It gets its value from the price of the rice. That was my question last time, a paper whose value comes from another price.
 
 > 1 C: "A paper that lives from ANOTHER price = DERIVATIVE"
 
-N004 · Its name comes from derive. Today you hear what it is, what it can live from, where it is traded, who uses it, and which four kinds there are.
+N004 · Its name comes from derive. Today you will hear what it is, what it can be based on, where it is traded, who uses it, and which four kinds there are.
 
 > 1 C: "1. What is it? 2. A short history 3. On what? 4. Where? 5. Who and why? 6. Four kinds"
 
@@ -52,7 +52,7 @@ N010 · The second sign is the favourite exam trap. If an exam choice says a der
 
 > 1 C: "TRAP: "large initial investment" is WRONG"
 
-N011 · And then the last part of my question. Why does one win what the other loses? Badri sells his wheat today for later at two thousand five hundred a quintal. Then the market price rises by a hundred.
+N011 · And then the last part of my question. Why does one win what the other loses? Badri agrees today to sell his wheat later at two thousand five hundred a quintal. Then the market price rises by a hundred.
 
 > 1 C: "Agreed: 2,500 · market later: 2,600"
 
@@ -114,7 +114,7 @@ N025 · How large is all this in the world? The contracts outside the exchanges 
 
 > 1 C: "WORLD, over the counter: 846 TRILLION dollars NOTIONAL (June 2025)"
 
-N026 · But this is only the amount on which they are calculated, the notional amount. What the contracts are really worth is about twenty-two trillion.
+N026 · But this is only the base amount on which payouts are calculated, called the notional amount. What the contracts are really worth in actual market value is about twenty-two trillion.
 
 > 1 C: "NOTIONAL 846 ↔ real MARKET VALUE 21.8 trillion"
 
@@ -198,7 +198,7 @@ N045 · Where are derivatives traded? In two places: on an exchange, or directly
 
 > 1 C: "EXCHANGE-TRADED ↔ OVER THE COUNTER (OTC)"
 
-N046 · Think of clothes. On the exchange you buy a shirt in a fixed size. Over the counter a tailor makes one for you.
+N046 · Think of clothes. On the exchange you buy a standardised shirt in a fixed size. Over the counter a tailor makes one for you.
 
 > 1 C: "EXCHANGE: STANDARD sizes · OTC: made to MEASURE"
 
@@ -302,7 +302,7 @@ N070 · If an exam option says a future can be customised to your needs, it is w
 
 > 1 C: "TRAP: futures are NOT customisable"
 
-N071 · A swap is an exchange of payments, again and again, for example fixed interest against floating.
+N071 · A swap is an exchange of payments at regular intervals, for example a fixed interest rate against a changing, floating rate.
 
 > 1 C: "SWAP: exchange of PAYMENT STREAMS"
 

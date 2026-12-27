@@ -8,7 +8,7 @@ The students watch a video, so a picture is on the screen while the voice speaks
 **Part 2: the fixes.** For each fault that matters, one line edit: `OLD: "<the exact sentence>"` then `NEW: "<better sentence>"` and one line why. Simple Indian English, words a teacher would say. Never change a fact, a name, a year, a count or a pause. A new line must not say, or hint at, the answer to a later question. Always give the five weakest lines, also when the scores are high: a report without any OLD / NEW edit is not counted.
 **Part 3: the pauses.** For every "(pause N seconds)": is the answer already given in the lines before it, or is the pause too short to think? List only the faults.
 
-Save your answer as `research/jaiib/tasks/github_test/answers/AFM_C10_r2a.md` on the branch `gemini/listen-1`.
+Save your answer as `research/jaiib/tasks/github_test/answers/AFM_C10_r2a.md` on the branch `gemini/listen-2`.
 
 ---
 
@@ -48,7 +48,7 @@ Every quarter means four times a year. So the bank does not take ten per cent at
 
 That is one point zero two five, four times by itself. Ponnusamy types, and gets one point one zero three eight.
 
-So a hundred rupees become one hundred and ten rupees and thirty-eight paise. Sankari really pays ten point three eight per cent.
+So a hundred rupees becomes one hundred and ten rupees and thirty-eight paise. Sankari really pays ten point three eight per cent.
 
 The rule is short. Divide the rate, and multiply the periods.
 
@@ -58,7 +58,7 @@ A deposit is compounded quarterly for one year. How many periods do you count, a
 
 Four periods, and the rate is divided by four.
 
-As a formula for one year of quarterly compounding, the amount is P times one plus r by four, to the power of four, the paper has asked for this exact line.
+As a formula for one year of quarterly compounding, the amount is P times one plus r by four, to the power of four. The paper has asked for this exact formula.
 
 The ten per cent on the paper is the nominal rate. The ten point three eight is the effective annual rate. It tells you what you really pay or earn in a year.
 
@@ -100,7 +100,7 @@ Sixteen periods, at two point one two five per cent.
 
 Now the amount comes easily. Square one point zero two one two five four times in a row, that takes the power from two, to four, to eight, and finally to sixteen.
 
-It gives one point four. Ten thousand rupees become fourteen thousand, almost to the rupee.
+It gives one point four. Ten thousand rupees becomes fourteen thousand, almost to the rupee.
 
 You try a small one. Ten thousand rupees for one year at ten per cent, every half-year. What is the amount? (pause 18 seconds)
 
@@ -148,7 +148,7 @@ You know only this. Simple interest for four years is one thousand six hundred. 
 
 And the compound interest for two years is eight hundred and thirty-two. Simple would be eight hundred. So thirty-two is the interest on the first four hundred.
 
-Thirty-two of four hundred is eight per cent. There is the rate. And four hundred is eight per cent of five thousand. There is the principal.
+Thirty-two out of four hundred is eight per cent, that is the rate. And four hundred is eight per cent of five thousand, that is the principal.
 
 In the paper there are four options. Then it is even easier. Take each option and ask, does it give four hundred a year?
 
@@ -180,7 +180,7 @@ A deposit at six per cent, compounded every half-year. What is the effective rat
 
 Six point zero nine per cent. Three per cent, two times.
 
-Fifty thousand rupees go into this deposit for one year. How much comes back? (pause 12 seconds)
+Fifty thousand rupees goes into this deposit for one year. How much comes back? (pause 12 seconds)
 
 Fifty-three thousand and forty-five rupees.
 

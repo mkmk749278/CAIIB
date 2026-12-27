@@ -36,7 +36,7 @@ N006 · That is one point zero two five, four times by itself. Ponnusamy types, 
 
 > 1 C: "1.025 × 1.025 × 1.025 × 1.025 = 1.1038"
 
-N007 · So a hundred rupees become one hundred and ten rupees and thirty-eight paise. Sankari really pays ten point three eight per cent.
+N007 · So a hundred rupees becomes one hundred and ten rupees and thirty-eight paise. Sankari really pays ten point three eight per cent.
 
 > 1 C: "Rs 100 → Rs 110.38 → 10.38%"
 
@@ -56,7 +56,7 @@ N011 · Four periods, and the rate is divided by four.
 
 > 1 C: "4 periods · r ÷ 4"
 
-N012 · As a formula for one year of quarterly compounding, the amount is P times one plus r by four, to the power of four, the paper has asked for this exact line.
+N012 · As a formula for one year of quarterly compounding, the amount is P times one plus r by four, to the power of four. The paper has asked for this exact formula.
 
 > 1 C: "AMOUNT = P × (1 + r/4)⁴ for 1 year"
 
@@ -144,7 +144,7 @@ N032 · Now the amount comes easily. Square one point zero two one two five four
 
 > 1 C: "square 4 times: 2 → 4 → 8 → 16 periods"
 
-N033 · It gives one point four. Ten thousand rupees become fourteen thousand, almost to the rupee.
+N033 · It gives one point four. Ten thousand rupees becomes fourteen thousand, almost to the rupee.
 
 > 1 C: "1.02125¹⁶ = 1.39995 → Rs 13,999.52"
 
@@ -246,7 +246,7 @@ N056 · And the compound interest for two years is eight hundred and thirty-two.
 
 > 1 C: "COMPOUND, 2 years: 832 − 800 = 32"
 
-N057 · Thirty-two of four hundred is eight per cent. There is the rate. And four hundred is eight per cent of five thousand. There is the principal.
+N057 · Thirty-two out of four hundred is eight per cent, that is the rate. And four hundred is eight per cent of five thousand, that is the principal.
 
 > 1 C: "32 ÷ 400 = 8% → 400 ÷ 0.08 = Rs 5,000"
 
@@ -312,7 +312,7 @@ N072 · Six point zero nine per cent. Three per cent, two times.
 
 > 1 C: "1.03 × 1.03 = 1.0609 → 6.09%"
 
-N073 · Fifty thousand rupees go into this deposit for one year. How much comes back?
+N073 · Fifty thousand rupees goes into this deposit for one year. How much comes back?
 
 > 1 C: "Rs 50,000 for 1 year: AMOUNT?" · H: 12 s
 

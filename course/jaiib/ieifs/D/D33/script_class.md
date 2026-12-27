@@ -180,7 +180,7 @@ N041 · And one for life. Asif takes a policy of five lakh with twenty premiums,
 
 > 1 C: "Rs 5 lakh · 12 of 20 premiums paid"
 
-N042 · He keeps twelve twentieths of it. That is three lakh, the paid-up value.
+N042 · He keeps twelve by twenty of it. That is three lakh, the paid-up value.
 
 > 1 C: "PAID-UP VALUE = 5 lakh × 12 ÷ 20 = Rs 3 LAKH"
 
@@ -234,7 +234,7 @@ N054 · For a car, one part is a must by law. The harm that you do to others, th
 
 > 1 C: "MOTOR: THIRD-PARTY cover is compulsory"
 
-N055 · Health pays for the hospital. And what you pay for it lowers your income tax. That was section eighty-D, and now it is section one hundred and twenty-six, under the old tax regime.
+N055 · Health insurance pays for hospital bills. And the premium you pay lowers your income tax, that was section eighty-D, and now it is section one hundred and twenty-six under the old tax regime.
 
 > 1 C: "HEALTH: hospital costs · tax deduction: section 80D → section 126 of the 2025 Act (old tax regime)"
 
@@ -288,7 +288,7 @@ N067 · Self-help groups and voluntary bodies sell it, close to the people.
 
 > 1 C: "sold by SELF-HELP GROUPS, NGOs, MICROFINANCE"
 
-N068 · And Nagma asks, will I really get it? If he names his wife, his children or his parents, the money truly belongs to them.
+N068 · And Nagma asks, will I really get it? If he names his wife, his children or his parents as beneficial nominees, the money truly belongs to them.
 
 > 1 C: "NOMINEE wife, children, parents = BENEFICIAL nominee: the money is theirs"
 
@@ -330,7 +330,7 @@ N077 · The insurable interest.
 
 > 1 C: "INSURABLE INTEREST"
 
-N078 · Goods worth ten lakh are insured for ten, and goods for four lakh burn. The owner asks for ten. What does he get?
+N078 · Goods worth ten lakh are insured for ten, and goods worth four lakh burn. The owner asks for ten. What does he get?
 
 > 1 C: "Worth 10 · insured 10 · loss 4: paid?" · H: 8 s
 
@@ -390,7 +390,7 @@ N091 · Third-party cover.
 
 ## From memory
 
-N092 · Cups down, and take your fingers for it. What are the principles?
+N092 · Cups down, and count them on your fingers. What are the principles?
 
 > 1 M: RISK → premium · only PURE → IRDAI, MALHOTRA → GOOD FAITH · INTEREST · INDEMNITY · SUBROGATION · CONTRIBUTION · PROXIMATE CAUSE → AVERAGE CLAUSE: loss × insured ÷ value → LIFE: term, endowment, ULIP 5 years · GENERAL · HEALTH → MASTER POLICY → MICRO 2 lakh · H: 14 s
 

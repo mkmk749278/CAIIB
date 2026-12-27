@@ -66,7 +66,7 @@ N013 · The lessor.
 
 ## Why not simply buy?
 
-N014 · Stella has a small till. If she buys, she must bring a part of the price from her own pocket. In a lease she brings nothing at the start.
+N014 · Stella has a small till. If she buys, she must bring a margin from her own pocket. In a lease she brings nothing at the start, that is hundred per cent financing.
 
 > 1 C: "100% FINANCING, no margin money"
 
@@ -104,7 +104,7 @@ N022 · The first one rents it for eight years, and it will hardly live longer t
 
 > 1 C: "8 years, whole price, own repairs, no way out"
 
-N023 · On paper he is not the owner. But in truth all risks and all joys of an owner are his. This is a finance lease.
+N023 · On paper he is not the owner. But in reality, all the risks and rewards of ownership are his. This is a finance lease.
 
 > 1 C: "FINANCE LEASE: substantially all RISKS and REWARDS → LESSEE"
 
@@ -116,7 +116,7 @@ N025 · Here the risks stay with the owner. This is an operating lease.
 
 > 1 C: "OPERATING LEASE: RISKS and REWARDS stay with the LESSOR"
 
-N026 · So the paper looks at the substance, not at the paper of the title. Who carries the risks and rewards?
+N026 · So accounting looks at the economic substance, not just the legal title document: who actually carries the risks and rewards of ownership?
 
 > 1 C: "SUBSTANCE over FORM"
 
@@ -232,7 +232,7 @@ N053 · And what happens in the end. Return them, go on renting, or buy them.
 
 > 1 C: "at the END: RETURN · RENEW · PURCHASE"
 
-N054 · Many contracts have two parts. A main time, in which the price is earned. And then a second one, with a small rent.
+N054 · Many lease contracts have two parts: a primary period in which the asset's cost is recovered, and then a secondary period with a much smaller rent.
 
 > 1 C: "PRIMARY period · SECONDARY period"
 
@@ -288,7 +288,7 @@ N066 · First the income tax. There the legal owner counts. So the lessor claims
 
 > 1 C: "INCOME TAX: LESSOR claims DEPRECIATION · RENTALS are his income"
 
-N067 · The lessee takes off the rent as an expense.
+N067 · The lessee claims the lease rent as a tax-deductible expense.
 
 > 1 C: "LESSEE: RENT is a deductible expense"
 
@@ -316,7 +316,7 @@ N073 · Large and listed companies follow Ind AS one hundred and sixteen. For th
 
 > 1 C: "IND AS 116: one model for the LESSEE"
 
-N074 · He always books a right to use, called the right-of-use asset, and a lease liability.
+N074 · He always books a right-of-use asset and a lease liability on the balance sheet, and charges depreciation and interest in the profit statement instead of rent.
 
 > 1 C: "RIGHT-OF-USE ASSET, ROU + LEASE LIABILITY"
 
@@ -382,15 +382,15 @@ N089 · First way, lease. Sixty thousand of rent, at the end of each of two year
 
 > 1 C: "LEASE: 60,000 × 0.70 = Rs 42,000 a year"
 
-N090 · Two years at seven per cent have together a factor of one point eight zero eight. Forty-two thousand times that is seventy-five thousand nine hundred and thirty-six.
+N090 · At seven per cent for two years, the present value annuity factor is one point eight zero eight; forty-two thousand times that gives seventy-five thousand nine hundred and thirty-six.
 
 > 1 C: "0.9346 + 0.8734 = 1.8080 × 42,000 = Rs 75,936"
 
-N091 · Second way, buy. One lakh goes out. But fifty thousand of depreciation a year save tax, fifteen thousand each year.
+N091 · Second way, buy. One lakh goes out. But fifty thousand of depreciation a year saves fifteen thousand in tax each year.
 
 > 1 C: "BUY: 1,00,000 · DEPRECIATION 50,000 × 30% = 15,000 saved a year"
 
-N092 · In today's money, twenty-seven thousand one hundred and twenty are saved. So buying costs him seventy-two thousand eight hundred and eighty.
+N092 · In today's money, twenty-seven thousand one hundred and twenty is saved. So buying costs him seventy-two thousand eight hundred and eighty.
 
 > 1 C: "15,000 × 1.808 = 27,120 → 1,00,000 − 27,120 = Rs 72,880"
 

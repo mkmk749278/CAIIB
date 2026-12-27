@@ -51,7 +51,7 @@ Now only a part burns, twenty lakh. Many people still say, twenty. But he insure
 So he gets only four fifths of the loss, loss times sum insured, divided by the value. Twenty lakh times zero point eight is sixteen lakh. || 20 × 0.8 = Rs 16 LAKH
 This is the average clause. Anyone who under-insures has to bear a part of the loss himself. || AVERAGE CLAUSE: loss × insured ÷ value
 And one for life. Asif takes a policy of five lakh with twenty premiums, and after twelve he cannot pay any more. || Rs 5 lakh · 12 of 20 premiums paid
-He keeps twelve twentieths of it. That is three lakh, the paid-up value. || PAID-UP VALUE = 5 lakh × 12 ÷ 20 = Rs 3 LAKH
+He keeps twelve by twenty of it. That is three lakh, the paid-up value. || PAID-UP VALUE = 5 lakh × 12 ÷ 20 = Rs 3 LAKH
 A restaurant is worth ten lakh and insured for eight. The fire costs six lakh. What is paid? || Worth 10 · insured 8 · loss 6: paid? || 16
 Four lakh eighty thousand. || 6 × 0.8 = Rs 4.8 LAKH
 Goods worth sixty lakh are insured for forty-five and completely lost. What is paid? || Worth 60 · insured 45 · all lost: paid? || 9
@@ -65,7 +65,7 @@ A money-back policy pays back small parts of the amount at regular intervals. An
 In a unit linked plan, ULIP, a part goes to the market like in a fund. The money is locked for five years. || UNIT LINKED INSURANCE PLAN (ULIP): insurance + market · locked 5 YEARS
 General insurance covers property and other non-life risks, fire, marine, travel, crops, and cars. || GENERAL: fire · marine · motor · travel · crop · liability
 For a car, one part is a must by law. The harm that you do to others, third party. || MOTOR: THIRD-PARTY cover is compulsory
-Health pays for the hospital. And what you pay for it lowers your income tax. That was section eighty-D, and now it is section one hundred and twenty-six, under the old tax regime. || HEALTH: hospital costs · tax deduction: section 80D → section 126 of the 2025 Act (old tax regime)
+Health insurance pays for hospital bills. And the premium you pay lowers your income tax, that was section eighty-D, and now it is section one hundred and twenty-six under the old tax regime. || HEALTH: hospital costs · tax deduction: section 80D → section 126 of the 2025 Act (old tax regime)
 And who insures the insurers? That is reinsurance. In India it is GIC Re. || REINSURANCE: insurer of insurers = GIC Re
 Which policy pays on death and also at maturity? || Pays on death AND at maturity: which? || 6
 An endowment policy. || ENDOWMENT
@@ -79,7 +79,7 @@ It is cheaper for each member. But nobody is allowed to form a group just to get
 Banks do it as well. The borrowers are insured together, and if one dies, the company pays the loan. || GROUP CREDIT LIFE: pays the loan on death
 And for poor families there is microinsurance, up to two lakh. The old limit was fifty thousand. || MICRO-INSURANCE: up to Rs 2 LAKH (old: Rs 50,000)
 Self-help groups and voluntary bodies sell it, close to the people. || sold by SELF-HELP GROUPS, NGOs, MICROFINANCE
-And Nagma asks, will I really get it? If he names his wife, his children or his parents, the money truly belongs to them. || NOMINEE wife, children, parents = BENEFICIAL nominee: the money is theirs
+And Nagma asks, will I really get it? If he names his wife, his children or his parents as beneficial nominees, the money truly belongs to them. || NOMINEE wife, children, parents = BENEFICIAL nominee: the money is theirs
 What do we call the one policy for a whole group? || One policy for the group: called? || 6
 A master policy. || MASTER POLICY
 Up to what sum does microinsurance go? || Micro-insurance: up to? || 6
@@ -90,7 +90,7 @@ A warehouse kept chemicals that burn easily, and told nobody. Which principle di
 Utmost good faith. || UTMOST GOOD FAITH
 A man wants to insure his neighbour's cow. What is missing? || Neighbour's cow: what is missing? || 6
 The insurable interest. || INSURABLE INTEREST
-Goods worth ten lakh are insured for ten, and goods for four lakh burn. The owner asks for ten. What does he get? || Worth 10 · insured 10 · loss 4: paid? || 8
+Goods worth ten lakh are insured for ten, and goods worth four lakh burn. The owner asks for ten. What does he get? || Worth 10 · insured 10 · loss 4: paid? || 8
 Four lakh. Indemnity means no profit. || Rs 4 LAKH: INDEMNITY
 A policy of ten lakh, twenty-five premiums, ten paid. What is the paid-up value? || 10 lakh × 10 ÷ 25 = ? || 12
 Four lakh. || Rs 4 LAKH
@@ -106,7 +106,7 @@ GIC Re. || GIC Re
 Fifth. Which cover does a car need by law? || 5. Compulsory for a car? || 6
 Third-party cover. || THIRD-PARTY
 ## From memory
-Cups down, and take your fingers for it. What are the principles? || M: RISK → premium · only PURE → IRDAI, MALHOTRA → GOOD FAITH · INTEREST · INDEMNITY · SUBROGATION · CONTRIBUTION · PROXIMATE CAUSE → AVERAGE CLAUSE: loss × insured ÷ value → LIFE: term, endowment, ULIP 5 years · GENERAL · HEALTH → MASTER POLICY → MICRO 2 lakh || 14
+Cups down, and count them on your fingers. What are the principles? || M: RISK → premium · only PURE → IRDAI, MALHOTRA → GOOD FAITH · INTEREST · INDEMNITY · SUBROGATION · CONTRIBUTION · PROXIMATE CAUSE → AVERAGE CLAUSE: loss × insured ÷ value → LIFE: term, endowment, ULIP 5 years · GENERAL · HEALTH → MASTER POLICY → MICRO 2 lakh || 14
 Good faith, insurable interest, indemnity, subrogation, contribution, and proximate cause. || SIX PRINCIPLES
 And how do you calculate when somebody insured too little? || Insured too little: how to calculate? || 9
 Loss times sum insured, divided by the value. || LOSS × INSURED ÷ VALUE

@@ -92,7 +92,7 @@ N019 · No. Its purpose is an opinion on the accounts.
 
 ## Two more for the list
 
-N020 · Computers need a check too. Who may enter the system, are the data right, does the bank go on when the power fails? That is the information systems audit, or IS audit.
+N020 · Computers need a check too. Who may enter the system, are the data right, does the bank keep running when the power fails? That is the information systems audit, or IS audit.
 
 > 1 C: "INFORMATION SYSTEMS (IS) AUDIT: access · data · continuity"
 
@@ -156,7 +156,7 @@ N034 · Detection risk. If he looks at more, he misses less.
 
 ## Which branch first?
 
-N035 · Now to the lady from head office. She has nine hundred branches and forty people. In former times her people went to every branch and looked at every voucher.
+N035 · Now to the lady from head office. She has nine hundred branches and forty people. Earlier, her team went to every branch and checked every voucher.
 
 > 1 C: "earlier: every branch, every VOUCHER"
 
@@ -206,7 +206,7 @@ N046 · The risk in the business, and the risk in the controls.
 
 ## Free from everybody
 
-N047 · The lady gets no bonus when our branch gives more loans. Why not, asks Thenmozhi. Because then she would like our loans too much.
+N047 · The lady gets no bonus when our branch gives more loans. Why not, asks Thenmozhi. Because then she would have a bias toward our loans.
 
 > 1 C: "pay NOT linked to the business she audits"
 

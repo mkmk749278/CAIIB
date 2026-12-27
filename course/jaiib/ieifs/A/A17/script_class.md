@@ -1,6 +1,6 @@
 # A17 · "Turmeric for Hamburg" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 9 of 9 past questions · last two fresh listeners 9 / 9 / 9.5 / 9 and 8.5 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A8.1 to A8.3 (foreign trade policy: before and after 1991, FTP 2015-20, FTP 2023 and export promotion).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module A · May / June 2027 · rules as on 31 December 2026".
 - Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customer: Zubeda (spice grinder, first export). Case: Panchavati Bank, Sangli: Swapnil, Irene.

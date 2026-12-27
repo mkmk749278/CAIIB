@@ -1,6 +1,6 @@
 # A19 · "The girl with the bricks" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 16 of 16 past questions · last two fresh listeners 8.5 / 8.5 / 9 / 9 and 8.5 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A8.6, A8.7, A11.1 to A11.6 (growth and development, poverty, unemployment, inequality, migration, remedies, the pandemic).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module A · May / June 2027 · figures as on 31 December 2026".
 - Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customers: Dinesh (mason from Balaghat) and his daughter Rani, 9. Case: Pench Bank, Chhindwara: Kavita, Harish.

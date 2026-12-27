@@ -12,13 +12,13 @@ Her aunt says, pay the bank back as fast as you can, debt is a sin. Her cousin A
 Today we find out what borrowed money does to a business. First to the profit, and then to the value of the whole firm. || 1. WORDS · 2. LEVERAGE · 3. WHAT DECIDES · 4. THREE THEORIES · 5. TAX
 ## The mix has a name
 A business needs money that stays for a long time. Shares, profits that were kept, preference shares, and long loans. The mix of these is the capital structure. || CAPITAL STRUCTURE = the mix of LONG-TERM funds: equity, reserves, preference shares, long-term debt
-What the firm owes for a short time, to the lime seller for example, is not part of it. || trade creditors, overdraft: NOT in capital structure
+Short-term debts, current liabilities, like what the firm owes the lime seller, are not part of it. || trade creditors, overdraft: NOT in capital structure
 If you count these short debts as well, you get everything that finances the firm. That is the financial structure. || FINANCIAL STRUCTURE = ALL funds, short-term too · minus CURRENT LIABILITIES = CAPITAL STRUCTURE
 Money can come from inside, that is kept profit. Or from outside, from new shares, debentures, a bank, or a supplier who waits. || INTERNAL: retained earnings · EXTERNAL: shares, debentures, loans, trade credit, factoring
 And which mix is the best one? The one at which the money costs the least on average, and the firm is worth the most. || OPTIMAL = lowest average COST OF CAPITAL, highest VALUE of the firm
 Sankari owes her lime seller twenty thousand, payable in a month. Does it belong to her capital structure? || LIME SELLER, 1 month: in CAPITAL STRUCTURE? || 8
 No. Only to the financial structure. || NO · only FINANCIAL STRUCTURE
-And what do we call the mix of long-term debt and equity in one word pair? || mix of long-term DEBT and EQUITY = ? || 7
+And what is the term for this mix of long-term debt and equity? || mix of long-term DEBT and EQUITY = ? || 7
 Capital structure. || CAPITAL STRUCTURE
 ## A lever
 With a long iron bar you can lift a stone that you could never lift by hand. This is a lever. In a firm, fixed costs work like a lever. || LEVERAGE: a small push, a big effect

@@ -8,7 +8,7 @@ The students watch a video, so a picture is on the screen while the voice speaks
 **Part 2: the fixes.** For each fault that matters, one line edit: `OLD: "<the exact sentence>"` then `NEW: "<better sentence>"` and one line why. Simple Indian English, words a teacher would say. Never change a fact, a name, a year, a count or a pause. A new line must not say, or hint at, the answer to a later question. Always give the five weakest lines, also when the scores are high: a report without any OLD / NEW edit is not counted.
 **Part 3: the pauses.** For every "(pause N seconds)": is the answer already given in the lines before it, or is the pause too short to think? List only the faults.
 
-Save your answer as `research/jaiib/tasks/github_test/answers/AFM_A05_r5a.md` on the branch `gemini/listen-1`.
+Save your answer as `research/jaiib/tasks/github_test/answers/AFM_A05_r5a.md` on the branch `gemini/listen-2`.
 
 ---
 
@@ -46,9 +46,9 @@ Five things wait for us. The machine itself. The interest on the loan. Things th
 
 A-S ten is property, plant and equipment, so land, buildings, machines. Its old name was fixed assets.
 
-When is a thing an asset and not simply a cost of the year? If it helps Sankari's business for several years, and if we can measure what it cost.
+When is an item an asset and not simply an expense of the year? When it helps Sankari's business for more than one year, and we can measure what it cost.
 
-Suppose Marimuthu writes the whole machine as a cost of this year, five lakh. That is wrong. He has broken A-S ten.
+Suppose Marimuthu writes the whole machine, say, five lakh, as a cost of this single year. That is wrong; he has broken A-S ten.
 
 Now let us add up. The price is four lakh. The customs duty is forty thousand. Freight and setting it up, thirty thousand. The floor that had to be made strong, ten thousand.
 
@@ -58,7 +58,7 @@ And what stays out? The small feast on the first day. The advertisement. The tra
 
 A discount from the seller is taken off. And a tax that she gets back, such as the G-S-T credit, does not count either.
 
-Suppose she pays over two years, and pays twenty thousand more for that. This is not the price of the machine. It is interest.
+Suppose she spreads payment over two years and pays twenty thousand extra for the delay. That extra amount is not the price of the machine, it is interest.
 
 And when the machine is old and stands in the yard for sale? Then it is shown at its book value, meaning its cost minus the wear and tear charged so far, or at what she would get by selling it, whichever is lower.
 
@@ -104,11 +104,11 @@ Everybody here says that Sankari's pickle is the best in the district. She has a
 
 Only if you buy a business and pay more than its assets are worth, goodwill appears.
 
-If two companies join, that is A-S fourteen, amalgamation. The goodwill is then written off step by step, normally within five years.
+That purchased goodwill comes up in two exam standards: first, when two companies join, which is A-S fourteen, amalgamation, where the goodwill is written off step by step, normally within five years.
 
 And separately, when a big parent company buys control of another company, called its subsidiary, that falls under A-S twenty-one. If the parent pays more than its share is worth, that extra amount is goodwill on the combined group's balance sheet.
 
-Now a favourite question, research and development. Sankari tries out ten recipes. That is research. Nobody knows whether anything will come of it, so it is a cost.
+Now a favourite question, research and development. Sankari tries out ten recipes. That is research. Nobody knows whether anything will come of it, so it is charged as an expense.
 
 One recipe works, and she makes it ready for sale. That is development, and this may become an asset.
 
@@ -128,9 +128,9 @@ The machine came from Germany and the seller wants five thousand euros, which br
 
 On the day of the deal you take the rate of that day. Ninety rupees, so four lakh fifty thousand.
 
-On the thirty-first of March she has not paid yet, and the euro costs ninety-two. Now look at what is still open. Because the debt must be settled in money, it is a monetary item, so it is revalued at the closing rate to four lakh sixty thousand.
+On the thirty-first of March she has not paid yet, and the euro costs ninety-two. Now look at what is still open. Because the debt must be settled in money, it is a monetary item, so we revalue those five thousand euros at the closing rate of ninety-two, giving four lakh sixty thousand.
 
-So the euro has cost her ten thousand rupees more, and this is a loss of the year.
+So the euro has cost her ten thousand rupees more, and this goes to the profit and loss account as a loss of the year.
 
 But the machine itself is not money. It stays at the old rate, four lakh fifty thousand.
 
@@ -148,11 +148,11 @@ No.
 
 The government gives Sankari a subsidy for food machines. That is A-S twelve, government grants.
 
-Other names for a government grant are subsidy, cash incentive, and duty drawback, whereas a royalty paid to use someone's brand or patent is not a grant.
+Other names for a government grant are subsidy, cash incentive, and duty drawback, which is a refund of customs duty, whereas a royalty paid to use someone's brand or patent is not a grant.
 
-She may write it only when she is sure of two things. She will fulfil the conditions, and the money will come.
+She may recognise it in her books only when she is sure of two things: she will fulfil the conditions, and the money will come.
 
-And one related standard number to keep in mind: if Sankari parks spare money by buying shares or bonds, that is covered under A-S thirteen, investments.
+And while we are on twelve, remember the very next number too: if Sankari parks spare money in shares or bonds, that comes under A-S thirteen, investments.
 
 Subsidy, duty drawback, royalty. Which one is not a government grant? (pause 7 seconds)
 

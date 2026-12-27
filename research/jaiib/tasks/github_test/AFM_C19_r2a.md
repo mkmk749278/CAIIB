@@ -44,7 +44,7 @@ Today we find out what borrowed money does to a business. First to the profit, a
 
 A business needs money that stays for a long time. Shares, profits that were kept, preference shares, and long loans. The mix of these is the capital structure.
 
-What the firm owes for a short time, to the lime seller for example, is not part of it.
+Short-term debts, current liabilities, like what the firm owes the lime seller, are not part of it.
 
 If you count these short debts as well, you get everything that finances the firm. That is the financial structure.
 
@@ -56,7 +56,7 @@ Sankari owes her lime seller twenty thousand, payable in a month. Does it belong
 
 No. Only to the financial structure.
 
-And what do we call the mix of long-term debt and equity in one word pair? (pause 7 seconds)
+And what is the term for this mix of long-term debt and equity? (pause 7 seconds)
 
 Capital structure.
 

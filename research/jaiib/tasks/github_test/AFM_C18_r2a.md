@@ -58,7 +58,7 @@ Can she say, no thank you, I will sell in the market instead? She cannot. She mu
 
 It works in both directions. If the market pays only seventy-eight, the bank must still give her eighty-three.
 
-If she really has to get out before the day, she can cancel. Then the bank turns the deal round at the rate of that day, and the difference is paid by the one who loses.
+If she really has to get out before the day, she can cancel. Then the bank cancels it by booking an opposite deal at that day's rate, and the side that loses pays the difference.
 
 An exporter has sold dollars forward at eighty-three. The market is now at eighty-six. What must the exporter do? (pause 9 seconds)
 
@@ -180,7 +180,7 @@ The forward rate is above the fair price. In which money do you borrow, in rupee
 
 In rupees. Then you change them, invest the dollars, and sell them forward.
 
-The same thought holds for gold, for wheat, for any forward price. The price today, plus what it costs to keep the thing, minus what it brings in the meantime.
+The same logic holds for gold, wheat, or any forward price: today's price, plus storage or carrying cost, minus any income it earns in the meantime.
 
 And how is a forward different from a future? A future is traded on an exchange, always in the same size, and it is settled every evening. You will meet it again in the class on derivatives.
 

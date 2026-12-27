@@ -40,7 +40,7 @@ N007 · Not more than ten per cent of it may still be under construction.
 
 > 1 C: "UNDER CONSTRUCTION: at most 10%"
 
-N008 · And the most important number. At least ninety per cent of the cash that it can give out, it must give out.
+N008 · And the most important number. It must distribute at least ninety per cent of its distributable cash to investors.
 
 > 1 C: "PAYOUT: at least 90% of NET DISTRIBUTABLE CASH FLOW"
 
@@ -90,7 +90,7 @@ N019 · Let us look at the people who run a REIT. There is a sponsor, who founds
 
 > 1 C: "SPONSOR: founds it, brings the first buildings"
 
-N020 · He must stay in it himself, with at least fifteen per cent. In older books it is twenty-five.
+N020 · The sponsor must hold at least fifteen per cent of the REIT himself. In older books it is twenty-five.
 
 > 1 C: "SPONSOR keeps at least 15% (old: 25%)"
 
@@ -134,7 +134,7 @@ N030 · The manager.
 
 > 1 C: "MANAGER"
 
-N031 · Above which share of loans is a rating needed?
+N031 · Above what level of borrowing is a credit rating needed?
 
 > 1 C: "Loans above what per cent: rating needed?" · H: 7 s
 
@@ -256,7 +256,7 @@ N059 · Finally, let us look at how a REIT is taxed. In the income tax law a REI
 
 > 1 C: "INCOME-TAX ACT, 2025: REIT = BUSINESS TRUST"
 
-N060 · The rent passes through it, and is taxed only at the end, with Ramdin. This is pass-through.
+N060 · The rent passes through the trust, and is taxed only in the hands of the investor, Ramdin. This is pass-through.
 
 > 1 C: "PASS-THROUGH: taxed at the INVESTOR, not twice"
 
@@ -394,7 +394,7 @@ N092 · And what is the difference between an equity and a mortgage REIT?
 
 > 1 C: "Equity ↔ mortgage REIT?" · H: 8 s
 
-N093 · The one owns and takes rent. The other lends and takes interest.
+N093 · An equity REIT owns buildings and earns rent, while a mortgage REIT lends money and earns interest.
 
 > 1 C: "OWNS, RENT ↔ LENDS, INTEREST"
 

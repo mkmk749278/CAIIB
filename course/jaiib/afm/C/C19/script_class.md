@@ -28,7 +28,7 @@ N004 · A business needs money that stays for a long time. Shares, profits that 
 
 > 1 C: "CAPITAL STRUCTURE = the mix of LONG-TERM funds: equity, reserves, preference shares, long-term debt"
 
-N005 · What the firm owes for a short time, to the lime seller for example, is not part of it.
+N005 · Short-term debts, current liabilities, like what the firm owes the lime seller, are not part of it.
 
 > 1 C: "trade creditors, overdraft: NOT in capital structure"
 
@@ -52,7 +52,7 @@ N010 · No. Only to the financial structure.
 
 > 1 C: "NO · only FINANCIAL STRUCTURE"
 
-N011 · And what do we call the mix of long-term debt and equity in one word pair?
+N011 · And what is the term for this mix of long-term debt and equity?
 
 > 1 C: "mix of long-term DEBT and EQUITY = ?" · H: 7 s
 

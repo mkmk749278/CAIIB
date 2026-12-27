@@ -14,12 +14,12 @@ Then we look at deposits that are counted twice or four times a year. We find a 
 Compound interest you know. The interest is added, and from then on it earns interest too. The only new thing is, how often in a year is it added? || how OFTEN is interest ADDED?
 Every quarter means four times a year. So the bank does not take ten per cent at a time, but a quarter of it, two and a half per cent. And it does that four times. || QUARTERLY: 10% ÷ 4 = 2.5% · 4 times
 That is one point zero two five, four times by itself. Ponnusamy types, and gets one point one zero three eight. || 1.025 × 1.025 × 1.025 × 1.025 = 1.1038
-So a hundred rupees become one hundred and ten rupees and thirty-eight paise. Sankari really pays ten point three eight per cent. || Rs 100 → Rs 110.38 → 10.38%
+So a hundred rupees becomes one hundred and ten rupees and thirty-eight paise. Sankari really pays ten point three eight per cent. || Rs 100 → Rs 110.38 → 10.38%
 The rule is short. Divide the rate, and multiply the periods. || RATE ÷ m · YEARS × m
 Every half-year, the rate by two and the periods times two. Every quarter, by four and times four. Every month, by twelve and times twelve. || HALF-YEARLY: 2 · QUARTERLY: 4 · MONTHLY: 12
 A deposit is compounded quarterly for one year. How many periods do you count, and what do you do with the rate? || QUARTERLY · 1 year: how many periods? the rate? || 9
 Four periods, and the rate is divided by four. || 4 periods · r ÷ 4
-As a formula for one year of quarterly compounding, the amount is P times one plus r by four, to the power of four, the paper has asked for this exact line. || AMOUNT = P × (1 + r/4)⁴ for 1 year
+As a formula for one year of quarterly compounding, the amount is P times one plus r by four, to the power of four. The paper has asked for this exact formula. || AMOUNT = P × (1 + r/4)⁴ for 1 year
 ## The effective rate
 The ten per cent on the paper is the nominal rate. The ten point three eight is the effective annual rate. It tells you what you really pay or earn in a year. || NOMINAL 10% → EFFECTIVE ANNUAL RATE 10.38%
 You find it like this. One plus the rate of one period, multiplied by itself for each period in the year. Then take away one. || EFFECTIVE ANNUAL RATE = (1 + r/m)ᵐ − 1
@@ -42,7 +42,7 @@ On many calculators you need not even type the number again. You press times onc
 And a real term deposit. Ten thousand rupees at eight and a half per cent, every quarter, for four years. How many periods, and at what rate? || Rs 10,000 · 8.5% QUARTERLY · 4 years: PERIODS? RATE? || 12
 Sixteen periods, at two point one two five per cent. || 16 periods · 8.5 ÷ 4 = 2.125%
 Now the amount comes easily. Square one point zero two one two five four times in a row, that takes the power from two, to four, to eight, and finally to sixteen. || square 4 times: 2 → 4 → 8 → 16 periods
-It gives one point four. Ten thousand rupees become fourteen thousand, almost to the rupee. || 1.02125¹⁶ = 1.39995 → Rs 13,999.52
+It gives one point four. Ten thousand rupees becomes fourteen thousand, almost to the rupee. || 1.02125¹⁶ = 1.39995 → Rs 13,999.52
 You try a small one. Ten thousand rupees for one year at ten per cent, every half-year. What is the amount? || Rs 10,000 · 10% HALF-YEARLY · 1 year: AMOUNT? || 18
 Eleven thousand and twenty-five rupees. Five per cent, two times. || 1.05 × 1.05 = 1.1025 → Rs 11,025
 ## When does it double?
@@ -69,7 +69,7 @@ Thirty-two rupees. || 5,000 × 0.08 × 0.08 = Rs 32
 Two sums have come up that make people nervous. The first one hides both the principal and the rate. || find P and R
 You know only this. Simple interest for four years is one thousand six hundred. So for one year it is four hundred. || SIMPLE, 4 years: 1,600 → 400 a year
 And the compound interest for two years is eight hundred and thirty-two. Simple would be eight hundred. So thirty-two is the interest on the first four hundred. || COMPOUND, 2 years: 832 − 800 = 32
-Thirty-two of four hundred is eight per cent. There is the rate. And four hundred is eight per cent of five thousand. There is the principal. || 32 ÷ 400 = 8% → 400 ÷ 0.08 = Rs 5,000
+Thirty-two out of four hundred is eight per cent, that is the rate. And four hundred is eight per cent of five thousand, that is the principal. || 32 ÷ 400 = 8% → 400 ÷ 0.08 = Rs 5,000
 In the paper there are four options. Then it is even easier. Take each option and ask, does it give four hundred a year? || in the paper: TEST the options: P × R = 400 a year?
 The second one. Somebody puts two lakh at six per cent simple interest for three years. How much must another person put at six per cent compound interest, to end with the same amount? || Rs 2,00,000 · 6% SIMPLE · 3 years = same amount by COMPOUND: P?
 First the simple side. Thirty-six thousand interest, so two lakh thirty-six thousand at the end. || 2,00,000 + 36,000 = Rs 2,36,000
@@ -86,7 +86,7 @@ If the paper asks only for the growth between the fifth and the sixth year, take
 Now let us test it in Aranthangi. At Pambar Commercial Bank, Leelavathi asks the questions today, and Aslam is only allowed to use his calculator. || Pambar Commercial Bank, Aranthangi
 A deposit at six per cent, compounded every half-year. What is the effective rate? || 6% HALF-YEARLY: EFFECTIVE RATE? || 15
 Six point zero nine per cent. Three per cent, two times. || 1.03 × 1.03 = 1.0609 → 6.09%
-Fifty thousand rupees go into this deposit for one year. How much comes back? || Rs 50,000 for 1 year: AMOUNT? || 12
+Fifty thousand rupees goes into this deposit for one year. How much comes back? || Rs 50,000 for 1 year: AMOUNT? || 12
 Fifty-three thousand and forty-five rupees. || 50,000 × 1.0609 = Rs 53,045
 At six per cent, how many years until the money has doubled? || 6%: DOUBLE after? || 9
 About twelve years. || 72 ÷ 6 = 12

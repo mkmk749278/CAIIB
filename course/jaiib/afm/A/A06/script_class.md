@@ -200,7 +200,7 @@ N045 · Instead of adding all of the associate's sales and expenses, the investo
 
 > 1 C: "shown by the EQUITY METHOD"
 
-N046 · Two companies run a third one together. That is a joint venture, A-S twenty-seven. Each takes its own share of every item.
+N046 · Two companies run a third one together. That is a joint venture, A-S twenty-seven, where each partner adds its own share of every asset, income, and expense, not just one line of profit.
 
 > 1 C: "JOINT CONTROL → JOINT VENTURE → AS 27, PROPORTIONATE consolidation"
 
@@ -284,7 +284,7 @@ N065 · Twenty-two.
 
 ## Virudhunagar, Mottai Commercial Bank
 
-N066 · Now let us test the family on real papers. In Virudhunagar, Rahim at Mottai Commercial Bank has the report of an oil mill group, and Gomathi asks him.
+N066 · Now let us test these standards on real bank papers. In Virudhunagar, Rahim at Mottai Commercial Bank has the report of an oil mill group, and Gomathi asks him.
 
 > 1 C: "Mottai Commercial Bank, Virudhunagar"
 
@@ -338,7 +338,7 @@ N078 · A-S eighteen. Seventeen is segment reporting.
 
 > 1 C: "AS 18"
 
-N079 · Third. In which part does a pickle maker show the money from his customers?
+N079 · Third. In which part does a pickle maker show the money from customers?
 
 > 1 C: "3. Money from customers: which part?" · H: 6 s
 

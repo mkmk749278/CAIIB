@@ -116,6 +116,8 @@ The fixed deposit receipt.
 
 Before we leave cheques, remember one cheque-like paper from the exam, a traveller's cheque: a bank sells it for a fixed amount before a journey, and you sign it once when you buy it and once more in front of the person who pays you.
 
+It is not a cheque under the law, and if it is lost before the second signature, the bank replaces it.
+
 Sankari has really sold pickles. So her bill is a trade bill. If two friends draw a bill without any sale, only to get money, it is an accommodation bill. You will meet it soon, with its dangers.
 
 Before English law came to India, Indian traders already used similar credit papers, and they called them hundis.
@@ -132,13 +134,13 @@ Sankari owes the salt merchant some money. Can she pay him with this bill? Yes. 
 
 This signature is an endorsement. The person who signs is the endorser, the one who receives it the endorsee.
 
-Usually it is signed on the back, though the front is allowed too, or an attached slip if there is no more space.
+Usually it is signed on the back, though the front is allowed too, or an attached slip called an allonge if there is no more space.
 
 If she writes only her name, everybody who holds the paper can ask for the money. That is an endorsement in blank.
 
 If she writes, pay to the salt merchant, and signs, it is an endorsement in full.
 
-What does a signature on the back of a cheque show, when it is given to another person? (pause 8 seconds)
+What is a signature on the back of a cheque called when it is passed to another person? (pause 8 seconds)
 
 An endorsement.
 
@@ -196,7 +198,7 @@ Karim says, it is an unconditional promise by David. What is wrong in this sente
 
 It is an order, and it comes from Annapurani.
 
-On the due day David does not pay. What do you say of the bill? (pause 7 seconds)
+On the due date David does not pay. What has happened to the bill? (pause 7 seconds)
 
 It is dishonoured, by non-payment.
 
@@ -228,7 +230,7 @@ What makes the drawee liable? (pause 6 seconds)
 
 His acceptance.
 
-And which official writes down the formal note that a bill was not paid? (pause 6 seconds)
+And which official records the formal note that a bill was not paid? (pause 6 seconds)
 
 A notary public.
 

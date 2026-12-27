@@ -9,8 +9,8 @@
 ## Opening
 Deshraj, please give everybody one grain of rice from your tiffin. Only one, and do not eat it. || JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026
 Three hundred years ago in Osaka, people in Japan sold rice that nobody had harvested yet. They agreed on the price today, and the rice came months later. || OSAKA, Japan, 1730: rice sold BEFORE the harvest
-Such a contract has no value of its own. It lives from the price of the rice. That was my question last time, a paper that lives from another price. || A paper that lives from ANOTHER price = DERIVATIVE
-Its name comes from derive. Today you hear what it is, what it can live from, where it is traded, who uses it, and which four kinds there are. || 1. What is it? 2. A short history 3. On what? 4. Where? 5. Who and why? 6. Four kinds
+Such a contract has no value of its own. It gets its value from the price of the rice. That was my question last time, a paper whose value comes from another price. || A paper that lives from ANOTHER price = DERIVATIVE
+Its name comes from derive. Today you will hear what it is, what it can be based on, where it is traded, who uses it, and which four kinds there are. || 1. What is it? 2. A short history 3. On what? 4. Where? 5. Who and why? 6. Four kinds
 ## What is it?
 A derivative is a contract. It is settled on a later day, and its value depends on something else, the underlying. || DERIVATIVE: settled at a FUTURE DATE, value depends on an UNDERLYING
 For banks it is defined in the Reserve Bank of India Act, section forty-five U. || RBI ACT, 1934, SECTION 45U
@@ -18,7 +18,7 @@ The next useful section is forty-five W. It gives the Reserve Bank the power to 
 For derivatives on shares there is another law, the Securities Contracts Act, and there SEBI makes the rules. || Shares: SECURITIES CONTRACTS (REGULATION) ACT, 1956, section 2(ac) · SEBI
 Three signs tell you that something is a derivative. Its value moves with something else. You pay little or nothing at the start. And it is settled later. || 3 SIGNS: moves with an UNDERLYING · LITTLE or NO money at the start · settled LATER
 The second sign is the favourite exam trap. If an exam choice says a derivative needs a large investment at the start, it is wrong. || TRAP: "large initial investment" is WRONG
-And then the last part of my question. Why does one win what the other loses? Badri sells his wheat today for later at two thousand five hundred a quintal. Then the market price rises by a hundred. || Agreed: 2,500 · market later: 2,600
+And then the last part of my question. Why does one win what the other loses? Badri agrees today to sell his wheat later at two thousand five hundred a quintal. Then the market price rises by a hundred. || Agreed: 2,500 · market later: 2,600
 Badri loses a hundred, and the buyer gains exactly this hundred. Together it is zero. So we call it a zero-sum game. || −100 + 100 = 0: ZERO-SUM GAME
 Which section of the Reserve Bank Act defines a derivative? || RBI Act: derivative defined in? || 7
 Section forty-five U. || SECTION 45U
@@ -34,7 +34,7 @@ India began in June two thousand, with futures on a share index. The L. C. Gupta
 A year later came index options and stock options. And in November two thousand one came futures on single shares. || 2001: index options (June) · stock options (July) · stock futures (November)
 And for dollars against rupees? Currency futures came in August two thousand and eight. || CURRENCY FUTURES: AUGUST 2008
 How large is all this in the world? The contracts outside the exchanges add up to eight hundred and forty-six trillion dollars. || WORLD, over the counter: 846 TRILLION dollars NOTIONAL (June 2025)
-But this is only the amount on which they are calculated, the notional amount. What the contracts are really worth is about twenty-two trillion. || NOTIONAL 846 ↔ real MARKET VALUE 21.8 trillion
+But this is only the base amount on which payouts are calculated, called the notional amount. What the contracts are really worth in actual market value is about twenty-two trillion. || NOTIONAL 846 ↔ real MARKET VALUE 21.8 trillion
 Most of it, nearly four fifths, is about interest rates. || INTEREST RATE derivatives: 79%
 In which month and year did derivatives trading begin in India? || India: derivatives since? || 7
 In June, two thousand. || JUNE 2000
@@ -56,7 +56,7 @@ Currency futures, gold futures. Which one is a financial derivative? || Currency
 Currency futures. || CURRENCY FUTURES
 ## Where is it traded?
 Where are derivatives traded? In two places: on an exchange, or directly between two parties, over the counter. || EXCHANGE-TRADED ↔ OVER THE COUNTER (OTC)
-Think of clothes. On the exchange you buy a shirt in a fixed size. Over the counter a tailor makes one for you. || EXCHANGE: STANDARD sizes · OTC: made to MEASURE
+Think of clothes. On the exchange you buy a standardised shirt in a fixed size. Over the counter a tailor makes one for you. || EXCHANGE: STANDARD sizes · OTC: made to MEASURE
 On the exchange the clearing corporation stands between the two. If one cannot pay, it pays. Over the counter you carry this risk yourself. || EXCHANGE: CLEARING CORPORATION guarantees · OTC: COUNTERPARTY RISK
 On the exchange you give a security deposit first, the margin. And every evening gains and losses are settled. || EXCHANGE: MARGIN + DAILY settlement (MARK TO MARKET)
 Currency contracts on the exchange run for twelve months at most, and are settled in rupees, even euro against dollar. || CURRENCY on the exchange: up to 12 MONTHS, settled in RUPEES
@@ -83,7 +83,7 @@ Too much speculation. || SPECULATION
 Now let us meet the four kinds of derivatives. First, a forward is customised between two parties, and both must fulfil it. || FORWARD: OTC, made to measure, BOTH must perform
 A future is the same thing in a standard size, on an exchange. || FUTURE: EXCHANGE, STANDARD
 If an exam option says a future can be customised to your needs, it is wrong. That is a forward. || TRAP: futures are NOT customisable
-A swap is an exchange of payments, again and again, for example fixed interest against floating. || SWAP: exchange of PAYMENT STREAMS
+A swap is an exchange of payments at regular intervals, for example a fixed interest rate against a changing, floating rate. || SWAP: exchange of PAYMENT STREAMS
 And an option is different. The buyer has a right, but no duty. Only the seller has a duty. || OPTION: BUYER has a RIGHT, no duty · SELLER has the DUTY
 In the first three, gain and loss move equally on both sides like a straight line, so books call them linear. An option is not linear, because the buyer's loss is capped at the price paid for it. || LINEAR: forward, future, swap · NON-LINEAR: OPTION, buyer loses only the PREMIUM
 Does an option put a duty on both sides? || Option: duty for both? || 6

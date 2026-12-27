@@ -12,7 +12,7 @@ Which law do our accounts follow? The Banking Regulation Act of nineteen forty-n
 First the law, with its numbers, for the examiner loves section numbers here. Then we follow one single slip of paper through this hall until it lands in the balance sheet. || 1 the LAW and its sections · 2 the way of a SLIP · 3 the BOOKS
 ## What is banking?
 Isakki, are you a bank, if your neighbours leave their savings with you? He laughs. I only keep them in a tin. || taking money from neighbours: BANKING?
-Then he is not. Banking means, you take deposits from the public, in order to lend them or to invest them. || BANKING (section 5): accepting DEPOSITS from the PUBLIC for LENDING or INVESTMENT
+Then he is not. Banking means accepting deposits from the public for the purpose of lending or investment. || BANKING (section 5): accepting DEPOSITS from the PUBLIC for LENDING or INVESTMENT
 And you give them back, on demand or at a fixed time, by cheque, draft or order. || repayable on DEMAND or otherwise · withdrawable by CHEQUE, draft, order
 So what is missing in the tin? || the TIN: what is missing? || 7
 He does not lend it or invest it. || LENDING or INVESTMENT
@@ -41,12 +41,12 @@ The first gate is section fifteen. If the bank still carries preliminary expense
 The second gate is section seventeen. A part of the profit has to go into a reserve fund, before anybody gets a rupee. || SECTION 17: transfer to the RESERVE FUND first
 How large is it? The Act states twenty per cent. But the Reserve Bank requires commercial banks to transfer twenty-five per cent. || Act: not less than 20% · RBI for COMMERCIAL BANKS: 25% of net profit
 So read the question. If it says, under section seventeen, take twenty. If it is a sum about a bank today, take twenty-five. || "under section 17" → 20% · a sum today → 25%
-Net profit eighty crore. How much goes into the statutory reserve? || NET PROFIT 80 crore: STATUTORY RESERVE today? || 9
+A commercial bank today has a net profit of eighty crore. How much goes into the statutory reserve? || NET PROFIT 80 crore: STATUTORY RESERVE today? || 9
 Twenty crore. || 25% × 80 = Rs 20 CRORE
 Now a new bank says, our headquarters has become more valuable, we write that up and call it statutory reserve. Can it? || REVALUATION of the building as statutory reserve? || 7
 No. The reserve comes out of profit. || NO: only from NET PROFIT
-Two more numbers from this act, and then we go to the slips. Each month a bank tells the Reserve Bank about its liquid assets and its deposits. Within twenty days after the month. || SECTION 24(3): monthly return of LIQUID ASSETS, within 20 DAYS
-And if two banks want to merge by themselves, section forty-four A. The shareholders of each bank must agree, a majority of heads, and these heads must hold two thirds of the value. Then the Reserve Bank gives its sanction. || SECTION 44A: majority in NUMBER + 2/3 in VALUE of each bank's shareholders + RBI SANCTION
+Two more rules from this act, and then we go to the slips. Each month a bank submits a return of its liquid assets and deposits to the Reserve Bank within twenty days after the month ends. || SECTION 24(3): monthly return of LIQUID ASSETS, within 20 DAYS
+And if two banks want a voluntary merger, that is section forty-four A. The shareholders of each bank must approve it by a majority in number representing two-thirds in value, and then the Reserve Bank gives its sanction. || SECTION 44A: majority in NUMBER + 2/3 in VALUE of each bank's shareholders + RBI SANCTION
 The return of liquid assets, by when? || LIQUID ASSETS return: how many days after the month? || 6
 Within twenty days. || 20 DAYS
 ## A slip goes for a walk
@@ -103,7 +103,7 @@ Twenty per cent. || 20%
 Lights out in the hall, only the lamp over the ledger. || M: BANKING = deposits from the public to lend / invest → 29 write (Form A, Form B) · 30 audit · 31 send: 3 copies, 3 months · newspaper 6 months → 15: write off first · 17: reserve 20%, RBI 25% → 24(3): 20 days · 44A: majority + 2/3 → VOUCHER → SUBSIDIARY LEDGER → DAY BOOK → GENERAL LEDGER → daily TRIAL BALANCE
 Trace the path of a slip. Which three stations come after the voucher? || VOUCHER → ? → ? → ? || 11
 The subsidiary ledger, the day book, the general ledger. || SUBSIDIARY LEDGER · DAY BOOK · GENERAL LEDGER
-And what stands behind twenty-nine, thirty and thirty-one? || Sections 29 · 30 · 31? || 9
+And what do sections twenty-nine, thirty and thirty-one stand for? || Sections 29 · 30 · 31? || 9
 Prepare, audit, send. || PREPARE · AUDIT · SEND
 Isakki locks the strongroom, and there he stops. Madam, our gold lies in here, and the old silver lamp of the bank. Do they stand in the same place in the balance sheet? || GOLD and SILVER: the same schedule?
 Everybody thinks so, says Zakira. And everybody is wrong. || not the same place

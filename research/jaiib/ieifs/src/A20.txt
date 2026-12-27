@@ -40,8 +40,8 @@ Three statements about SDR. The IMF created it. It has five currencies in the ba
 That the public can pay with it. || FALSE: the public cannot use it
 ## The builders
 Now to the right house, the World Bank. Here nobody is in a hurry. Loans run for twenty or thirty years, for schools, water, farming. || WORLD BANK: LONG-TERM DEVELOPMENT loans
-There are two doors in it. Through one go countries that can pay interest, though not very easily. This is the old part from nineteen forty-four, the IBRD. || IBRD = International Bank for Reconstruction and Development: middle-income countries
-Through the other go the poorest. They get loans almost without interest, or a gift that they need not pay back. That is IDA. || IDA = International Development Association: the POOREST countries, interest-free credits and grants
+There are two doors in it. Through one go middle-income countries that can pay interest. This is the original arm from nineteen forty-four, IBRD, the International Bank for Reconstruction and Development. || IBRD = International Bank for Reconstruction and Development: middle-income countries
+Through the other go the poorest countries. They get loans almost without interest, or grants they need not pay back, that is IDA, the International Development Association. || IDA = International Development Association: the POOREST countries, interest-free credits and grants
 Because it is so soft, it is called the soft loan window. This name is asked for again and again. || IDA = the SOFT LOAN WINDOW
 IBRD and IDA together are the World Bank. India has been to both doors. || WORLD BANK = IBRD + IDA
 And you have seen the results. Clean India, schooling for all, water for the fields, the cleaning of the Ganga, the women's groups in the villages. The World Bank has put money into all of these. || World Bank support in India: SWACHH BHARAT · SARVA SHIKSHA ABHIYAN · PMKSY · GANGA BASIN · NRLM
@@ -52,7 +52,7 @@ The right house has grown. There are three more rooms today, and all five togeth
 In the first room no government is served, only private firms. It gives them loans, and buys shares. The IFC. || IFC = International Finance Corporation: PRIVATE SECTOR
 A wrong option once said that IFC is a subsidiary of RBI. You can smile and cross that out. || NOT a subsidiary of RBI
 In the second room there is insurance. Suppose a firm wants to build in a country where the government might fall tomorrow or seize the factory. MIGA insures against this political risk. || MIGA = Multilateral Investment GUARANTEE Agency: insures POLITICAL risk
-It gives no loan at all. Just look at the G. It stands for guarantee. || G = GUARANTEE, not a loan · it encourages FDI into developing countries
+It gives no loan at all, MIGA stands for Multilateral Investment Guarantee Agency, where the G stands for guarantee. || G = GUARANTEE, not a loan · it encourages FDI into developing countries
 And in the third room people quarrel. An investor says, your country has cheated me. The country says no. A judge in between listens to both. That is ICSID. || ICSID: settles DISPUTES between investors and countries
 And now comes the question that everybody must know. Of these five India is in four. In one it is not. Which one might that be? || India is a member of FOUR of the five
 The room where people quarrel. India did not want a foreign judge over itself. || India is NOT a member of ICSID
@@ -87,7 +87,7 @@ Third. What is the soft loan window of the World Bank? || 3. The soft loan windo
 IDA. || IDA
 Fourth. MIGA encourages investment, insures against political risk, and gives long loans for roads. Which of these is not its work? || 4. Encourages FDI · insures political risk · long loans for roads: which is NOT MIGA? || 8
 The long loans for roads. || Long loans are not MIGA's work
-Fifth. Name the four institutions of the World Bank Group that India is a member of. || 5. India's four?
+Fifth. Which four institutions of the World Bank Group is India a member of? || 5. India's four?
 Which four are they? || Which four? || 9
 IBRD, IDA, IFC and MIGA. || IBRD · IDA · IFC · MIGA
 ## From memory
@@ -96,6 +96,6 @@ On the left the IMF, short help when the dollars run out. On the right the World
 What is an SDR, if it is not a currency? || What is an SDR? || 7
 A reserve that the IMF has created for its members. || A RESERVE ASSET
 And which institution of the World Bank Group is India not a member of? || India is missing in? || 6
-In ICSID. || ICSID
+ICSID, India is not a member of ICSID. || ICSID
 In the last letter there is a photo. The cook stands by a lake, in front of another house, and on the back is written, here they quarrel about every single bicycle that crosses a border. It is not Washington. Which house is this, and what are the rules in it? || A house by a lake, about every bicycle that crosses a border: which one?
 Deshraj has put the box under his arm. Gauri's wedding is in February, and one invitation will go to Washington. || One invitation to Washington

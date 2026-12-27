@@ -20,7 +20,7 @@ What is the longest time for a public deposit with a company? || PUBLIC DEPOSIT:
 Thirty-six months. || 36 MONTHS
 ## From company to company
 Sometimes a company has too much cash, and another one too little. So the first one lends to the second, directly, without a bank. This is an inter-corporate deposit, ICD. || ICD = INTER-CORPORATE DEPOSIT: COMPANY lends to COMPANY
-It is quick, with little paper. The rate is a matter of talking. And there is no market for it that has fixed rules. || simple · RATE negotiable · no organised market
+It is quick, with little paperwork. The interest rate is negotiated directly, and there is no regulated market for it. || simple · RATE negotiable · no organised market
 But it is unsecured. So it costs more than a commercial paper. || UNSECURED → a higher RATE
 There are three kinds. Call deposits, which can be called back with one day's notice. Three months, the most common. And six months. || CALL (1 day's notice) · 3 MONTHS, most common · 6 MONTHS
 How much may a company lend like this? There is a ceiling in section one hundred and eighty-six. Above it, the shareholders must agree by a special resolution. || COMPANIES ACT, section 186: ceiling · above it → SPECIAL RESOLUTION
@@ -38,7 +38,7 @@ To the existing shareholders. || EXISTING SHAREHOLDERS
 ## The paper of the strong
 Back to Arul's photo. A commercial paper, CP, is a promise to pay, a promissory note. It is unsecured, and it runs for a short time. || COMMERCIAL PAPER, CP = UNSECURED PROMISSORY NOTE, money market
 Whoever has only a good name to pledge must really have a good name. So it needs a rating, at least A three. || RATING: at least A3
-The smallest amount is five lakh, and then in steps of five lakh. So no pickle maker buys it by the way. || at least Rs 5 LAKH, in multiples of Rs 5 LAKH
+The minimum amount is five lakh, and then in multiples of five lakh. So no small pickle maker buys it casually. || at least Rs 5 LAKH, in multiples of Rs 5 LAKH
 It runs from seven days up to one year. || 7 DAYS to 1 YEAR
 There is no real paper any more. It lives only in a demat account. || only in DEMAT form
 It is sold below its value, and paid back in full. The difference is the interest. || sold at a DISCOUNT, repaid at FACE VALUE
@@ -52,7 +52,7 @@ Five lakh rupees. || Rs 5 LAKH
 Is it secured or unsecured? || CP: SECURED or UNSECURED? || 6
 Unsecured. || UNSECURED
 ## Who may write one?
-Companies may, and finance companies, and the big institutions of the country. || COMPANIES, NBFCs, housing finance companies, all-India institutions, REITs, InvITs
+Now, who may issue commercial paper? Companies, finance companies, and the big financial institutions of the country. || COMPANIES, NBFCs, housing finance companies, all-India institutions, REITs, InvITs
 A cooperative society or a partnership with limited liability may too. But only with a net worth of at least a hundred crore. || COOPERATIVE SOCIETY, LLP, other bodies: NET WORTH at least Rs 100 CRORE
 And their loans must be in order, standard, not bad. || all their loans must be STANDARD
 A cooperative society has a net worth of twenty-five crore. May it issue a commercial paper? || COOPERATIVE SOCIETY, NET WORTH 25 CRORE: may it? || 8
@@ -73,7 +73,7 @@ He also keeps the book of debtors, sends the reminders, and collects the money. 
 Three people belong to it. Sankari, who sells the bill, is the assignor. The factor. And the shop, the debtor. || ASSIGNOR = seller · FACTOR · DEBTOR = buyer
 And if the shop never pays? That depends on the contract. With recourse, the factor comes back to Sankari. || WITH RECOURSE: the SELLER bears the loss
 Without recourse, he bears it himself. || WITHOUT RECOURSE: the FACTOR bears it
-This is the difference to the discounting of a bill. There the bank normally comes back to the seller, and it keeps no books for him. || BILL DISCOUNTING: normally with recourse, only FINANCE
+This is the difference from bill discounting. There the bank normally comes back to the seller, and it keeps no sales ledger for him. || BILL DISCOUNTING: normally with recourse, only FINANCE
 With what does a factor deal? || a FACTOR deals with ? || 7
 With trade receivables, that is, unpaid bills. || TRADE RECEIVABLES
 In factoring without recourse, who bears the loss if the debtor does not pay? || WITHOUT RECOURSE: loss with ? || 7
@@ -113,7 +113,7 @@ No. || UNSECURED
 Fourth. In factoring, what do we call the one who sells the bill? || 4. FACTORING: SELLER of the bill = ? || 7
 The assignor. || ASSIGNOR
 Fifth. A limited liability partnership has a net worth of fifty crore. Can it issue a commercial paper? || 5. LLP, NET WORTH 50 CRORE: CP? || 8
-No. A hundred crore are needed. || NO: 100 CRORE
+No. A hundred crore is needed. || NO: 100 CRORE
 ## From memory
 Six ways, and you walk through them once more. || M: PUBLIC DEPOSIT: 6 to 36 months → ICD: company to company, unsecured → RIGHTS DEBENTURES: own shareholders → COMMERCIAL PAPER: 5 lakh, 7 days to 1 year, A3, unsecured → FACTORING: 80%, collects · FORFAITING: exports, 100%, no recourse → TREDS: MSMEs
 What are the four facts about the commercial paper, amount, time, rating and security? || CP: AMOUNT · TIME · RATING · SECURITY = ? || 13
