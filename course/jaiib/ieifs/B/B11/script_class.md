@@ -44,7 +44,7 @@ N008 · Taxes do not belong to it. How much income tax you pay is decided by the
 
 > 1 C: "NOT monetary policy: tax rates, government spending"
 
-N009 · And stable, how much is that? You know the number already, four per cent, with two above and two below.
+N009 · And what counts as stable prices? The target is four per cent CPI inflation, with two per cent above and two per cent below.
 
 > 1 C: "TARGET: CPI inflation 4% ± 2%"
 
@@ -52,7 +52,7 @@ N010 · Who set it? Not the Reserve Bank. It would be strange if a student wrote
 
 > 1 C: "Set by the CENTRAL GOVERNMENT, in consultation with RBI, once in FIVE years · Section 45ZA"
 
-N011 · The government gives the target, and the Reserve Bank must reach it. If it fails for three quarters in a row, it must write its letter.
+N011 · The government gives the target, and the Reserve Bank must reach it. If it misses the band for three quarters in a row, it must write a formal report to the government explaining why.
 
 > 1 C: "Government sets · RBI must deliver · 3 quarters outside → report"
 
@@ -190,7 +190,7 @@ N043 · So you see the first rule again. Growth is good, and so they could take 
 
 > 1 C: "Growth good → they act on prices"
 
-N044 · Old notes will show you other rates. In the exam, whatever rate was valid on the last day of December is what counts.
+N044 · Old notes will show you different rates. For your May exam, whatever rate was valid on the last day of the previous December is what counts.
 
 > 1 C: "Exam: rates as on 31 DECEMBER 2026"
 
@@ -220,7 +220,7 @@ N050 · So keep three things apart. The aim is stable prices. The target is four
 
 > 1 C: "AIM: stable prices · TARGET: 4% CPI · DAILY: call rate near the repo rate"
 
-N051 · How do they hold it there? They have put a floor under it, and a ceiling over it. At the floor the Reserve Bank takes any money, and at the ceiling it gives it.
+N051 · How do they hold the call rate there? They have put a floor under it and a ceiling over it. At the floor the Reserve Bank absorbs extra money from banks, and at the ceiling it lends money to them.
 
 > 1 C: "FLOOR: SDF · CEILING: MSF · the repo rate in the MIDDLE"
 
@@ -280,7 +280,7 @@ N064 · The governor, with his casting vote.
 
 ## Five questions, the way the paper asks them
 
-N065 · The drivers have gone back to their lorries. On the bench there is room for five questions. First. How many come from the Reserve Bank, and how many from outside?
+N065 · Back at our tea stall, the drivers have gone back to their lorries, so let us do five quick revision questions on the bench. First. How many come from the Reserve Bank, and how many from outside?
 
 > 1 C: "1. RBI members? External members?" · H: 6 s
 
@@ -346,7 +346,7 @@ N080 · The call rate.
 
 > 1 C: "WACR"
 
-N081 · Six per cent, said the television. But when I look at the Reserve Bank's page, I find four numbers beside each other. Five point seven five, six, and six point two five twice. Which of them did our bank pay last night, when it needed money, and what would it have got if it had had too much?
+N081 · Six per cent, said the television. But when I look at the Reserve Bank's page, I find four numbers beside each other. Five point seven five, six, and six point two five twice. Which of them did our bank pay last night when it needed money, and what would it have earned if it had extra cash?
 
 > 1 C: "5.75 · 6.00 · 6.25 · 6.25: which one is for whom?"
 

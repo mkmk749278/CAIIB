@@ -54,7 +54,7 @@ N010 · No. It has grown. If people live better, we do not know yet.
 
 ## How to measure a good life
 
-N011 · Then what do we measure, if not only money? The United Nations take three things. How long do people live? How long do they go to school? And what do they earn?
+N011 · Then what do we measure, if not only money? The United Nations takes three things. How long do people live? How long do they go to school? And what do they earn?
 
 > 1 C: "Three questions: how long, how learned, how much"
 
@@ -184,7 +184,7 @@ N041 · Two things did it. At home there was one harvest, and too many hands. Th
 
 > 1 C: "MIGRATION: PUSH (low farm income, too little work, drought) · PULL (wages, jobs, schools)"
 
-N042 · Can you say, it was only the drought? The drought was one reason, but there were debts too, and a brother who had already gone. You cannot separate them cleanly. An option that says it is easy is wrong.
+N042 · Can you say, it was only the drought? The drought was one reason, but there were debts too, and a brother who had already gone. You cannot separate them cleanly. An option that says it is easy to separate them is wrong.
 
 > 1 C: "Environment, economy and family act TOGETHER: not easy to separate"
 
@@ -230,7 +230,7 @@ N052 · Guaranteed work in the villages in the lean months. Money that goes stra
 
 > 1 C: "Guaranteed rural work · DIRECT BENEFIT TRANSFER · self-help groups: up to Rs 20 LAKH without collateral"
 
-N053 · For these women's groups there is a mission of its own, for the villages, the National Rural Livelihoods Mission. A group must have lived for six months, by its own books.
+N053 · For these women's groups there is a mission of its own, for the villages, the National Rural Livelihoods Mission. A group must have been active for six months, keeping its own books.
 
 > 1 C: "DAY-NRLM = Deendayal Antyodaya Yojana, NATIONAL RURAL LIVELIHOODS MISSION · groups of women · at least 6 months active"
 
@@ -378,7 +378,7 @@ N087 · For poor, the multidimensional index. For work, the labour survey. For u
 
 > 1 C: "MPI · PLFS · GINI"
 
-N088 · From what score on is a family poor?
+N088 · From what score onwards is a family poor?
 
 > 1 C: "MPI: poor from?" · H: 6 s
 

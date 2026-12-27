@@ -148,7 +148,7 @@ N033 · The L. C. Gupta Committee.
 
 ## What can it live from?
 
-N034 · Nearly everything that has a clear price. We put it into two baskets.
+N034 · Now, what can be the underlying of a derivative? Nearly everything that has a clear price. We put them into two baskets.
 
 > 1 C: "UNDERLYING: anything with a clear PRICE"
 
@@ -194,7 +194,7 @@ N044 · Currency futures.
 
 ## Where is it traded?
 
-N045 · There are two places. On an exchange, or directly between two parties, over the counter.
+N045 · Where are derivatives traded? In two places: on an exchange, or directly between two parties, over the counter.
 
 > 1 C: "EXCHANGE-TRADED ↔ OVER THE COUNTER (OTC)"
 
@@ -236,7 +236,7 @@ N054 · Over the counter.
 
 ## Who uses it, and why?
 
-N055 · Three kinds of people meet here. Halke exports soya cake and fears a falling dollar. He wants to sleep well. He is a hedger.
+N055 · Who uses derivatives? Three kinds of people meet here. Halke exports soya cake and fears a falling dollar. He wants to sleep well, so he is a hedger.
 
 > 1 C: "HEDGER: has a real risk, wants to REDUCE it"
 
@@ -290,7 +290,7 @@ N067 · Too much speculation.
 
 ## Four kinds
 
-N068 · Now the family. A forward is made to measure between two parties. Both must fulfil it.
+N068 · Now let us meet the four kinds of derivatives. First, a forward is customised between two parties, and both must fulfil it.
 
 > 1 C: "FORWARD: OTC, made to measure, BOTH must perform"
 
@@ -298,7 +298,7 @@ N069 · A future is the same thing in a standard size, on an exchange.
 
 > 1 C: "FUTURE: EXCHANGE, STANDARD"
 
-N070 · If somebody writes that a future can be adjusted to your wishes, it is wrong. That is a forward.
+N070 · If an exam option says a future can be customised to your needs, it is wrong. That is a forward.
 
 > 1 C: "TRAP: futures are NOT customisable"
 

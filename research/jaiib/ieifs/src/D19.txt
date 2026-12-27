@@ -60,7 +60,7 @@ The Reserve Bank has written new rules for this. They have been in force since t
 The rules of twenty twenty-two are gone. || OLD: Directions of 2022
 First, who may offer such contracts? That is a market-maker. Large commercial banks, primary dealers, and the large development institutions. || MARKET-MAKERS: commercial BANKS · STANDALONE PRIMARY DEALERS · ALL-INDIA FINANCIAL INSTITUTIONS
 Four kinds of banks may not. Payments banks, small finance banks, local area banks, and regional rural banks. || NOT: PAYMENTS BANKS · SMALL FINANCE BANKS · LOCAL AREA BANKS · REGIONAL RURAL BANKS
-Private persons may not be offered such a contract at all. || Not for INDIVIDUALS
+Individuals may not be offered a credit default swap at all. || Not for INDIVIDUALS
 A company counts as non-retail if its net worth is five hundred crore, or its turnover a thousand crore. You know these two numbers from the dollar market. || NON-RETAIL: net worth Rs 500 CRORE OR turnover Rs 1,000 CRORE
 A smaller company may only insure what it really has. If it sells the bond, it must end the contract within a month. || RETAIL USER: only for a real exposure · exit within 1 MONTH
 All foreign investors together may sell protection for at most five per cent of all corporate bonds. || FOREIGN PORTFOLIO INVESTORS: sell protection up to 5% of all corporate bonds
@@ -70,15 +70,15 @@ The payments bank. || PAYMENTS BANK
 Within how many minutes must a deal be reported? || Reported within? || 6
 Thirty. || 30 MINUTES
 ## One paper for all
-Tarini has made fifty swaps with the same bank in London. Does she write a new contract of eighty pages each time? || 50 swaps with one bank: 50 long contracts?
+Now, what legal agreement holds all these swaps together? Tarini has made fifty swaps with the same bank in London. Does she write a new eighty-page contract each time? || 50 swaps with one bank: 50 long contracts?
 No. There is one large contract that both sign once. It comes from the International Swaps and Derivatives Association, ISDA. || ISDA = INTERNATIONAL SWAPS AND DERIVATIVES ASSOCIATION
 It has four parts. The first is the master agreement. It is printed, and the same all over the world. || 1. MASTER AGREEMENT: standard text for everybody
-The second is the schedule. There the two banks write what they want to have differently. || 2. SCHEDULE: what the two sides CHANGE or ADD
-The third is about security, that is who has to deposit how much when the value moves. || 3. CREDIT SUPPORT ANNEX: COLLATERAL
+The second is the schedule, where the two banks write any custom changes they agree on. || 2. SCHEDULE: what the two sides CHANGE or ADD
+The third is the credit support annex, which sets the rules on security, who has to deposit how much collateral when values move. || 3. CREDIT SUPPORT ANNEX: COLLATERAL
 And the fourth is the confirmation. A short paper for each single deal, with amount, rate and date. || 4. CONFIRMATION: the details of EACH deal
 Why is it so important that all is one contract? Suppose the London bank fails. In some swaps it owes us four crore, in others we owe it one and a half. || They owe us 4 crore · we owe 1.5 crore
 Without this contract, somebody could demand our one and a half and never pay us the four. || Danger: only the good deals are picked
-With it, everything is closed on the same day and counted together. Four minus one and a half. We are owed two and a half crore. || CLOSE-OUT NETTING: 4 − 1.5 = Rs 2.5 CRORE, ONE amount
+With it, everything is closed on the same day and netted together, called close-out netting. Four minus one and a half means we are owed two and a half crore. || CLOSE-OUT NETTING: 4 − 1.5 = Rs 2.5 CRORE, ONE amount
 Where do two banks write their special wishes, in the schedule or in the confirmation? || Special terms between two banks: schedule or confirmation? || 7
 In the schedule. || SCHEDULE
 Which part has the amount and the rate of a single deal? || One single deal: which part? || 6

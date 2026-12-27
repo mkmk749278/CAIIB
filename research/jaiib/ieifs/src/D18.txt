@@ -14,7 +14,7 @@ We stay on this line today. First the forward, then this contract for interest, 
 ## The forward
 Halke will get forty thousand dollars in three months. Today he agrees with our bank on eighty-four rupees sixty. || Halke: 40,000 dollars in 3 months at 84.60
 On that day he brings the dollars and gets eighty-four sixty, whatever the market says. Both sides are bound. || FORWARD: price fixed TODAY, exchange LATER, BOTH are bound
-It is made between him and the bank, to measure. Any amount, any date. || OVER THE COUNTER · any AMOUNT, any DATE
+It is customised between him and the bank, tailor-made for any amount and any date. || OVER THE COUNTER · any AMOUNT, any DATE
 A forward for currency means later than two working days. Up to two days it is still spot. || Later than T+2
 If the paper says that a forward has a fixed standard maturity, that is wrong. || TRAP: "standard maturity" is WRONG for a forward
 How long may it run? As long as the business behind it. The hedge must not be larger or longer than the real bill. || HEDGE: not LARGER and not LONGER than the real exposure
@@ -43,7 +43,7 @@ Three months. || 6 − 3 = 3 MONTHS
 How many parties are there in such an agreement? || FRA: how many parties? || 6
 Two, a buyer and a seller. || 2: BUYER and SELLER
 ## The future
-Now the brother of the forward, who lives on the exchange. || FUTURE: on an EXCHANGE
+Now meet the future, the brother of the forward, who lives on the exchange. || FUTURE: on an EXCHANGE
 Everything is standard there. The amount and the last day are fixed. You take it as it is, or you leave it. || STANDARD amount, STANDARD date
 Before you begin, you put down a deposit, the initial margin. || INITIAL MARGIN
 And every evening it is settled. If the price went against you today, you pay today. This is called mark to market. || DAILY settlement: MARK TO MARKET
@@ -52,7 +52,7 @@ Currency futures run for twelve months at most, and only for the seven pairs tha
 The exchange has opening hours. Forwards between banks go on all night. || FUTURES: exchange hours · FORWARDS: 24 hours
 Now, how is the price of a future found? From today's price and the two interest rates. Take spot eighty-four rupees, India seven per cent, America five, for six months. || Spot 84 · India 7% · America 5% · 6 months
 For half a year this is three and a half per cent here, and two and a half there. || Half a year: 3.5% and 2.5%
-Eighty-four, multiply by one point zero three five, divide by one point zero two five. The answer is eighty-four rupees eighty-two. || 84 × 1.035 ÷ 1.025 = Rs 84.82
+Multiply spot eighty-four by one plus the Indian rate, one point zero three five, and divide by one plus the American rate, one point zero two five. The answer is eighty-four rupees eighty-two. || 84 × 1.035 ÷ 1.025 = Rs 84.82
 The dollar is costlier later, because our interest is higher. || HIGHER interest in India → dollar at a PREMIUM
 Forward or future, where is there a daily settlement? || Daily settlement: forward or future? || 6
 In a future. || FUTURE
@@ -61,7 +61,7 @@ The initial margin. || INITIAL MARGIN
 For how many months can a currency future run at most? || Currency future: at most? || 6
 Twelve. || 12 MONTHS
 ## The option
-Forward and future bind you. What if you want protection, but also the chance? Then you buy an option. || OPTION: protection AND a chance
+Forward and future bind you. What if you want protection from a loss, but still want the chance to gain if prices move in your favour? Then you buy an option. || OPTION: protection AND a chance
 It is like booking a hall for a wedding. You pay a deposit. If you find a better hall, you do not come, and only the deposit is lost. || You pay a PREMIUM · you MAY, you need not
 There are two. A call is the right to buy. A put is the right to sell. || CALL = right to BUY · PUT = right to SELL
 The price in the contract is the strike price. || STRIKE PRICE: the price fixed in the option
@@ -85,7 +85,7 @@ So the option is worth a hundred and fifty. This is the intrinsic value. || INTR
 For a call, market price minus strike. For a put, strike minus market price. And it is never below zero. || CALL: SPOT − STRIKE · PUT: STRIKE − SPOT · never below 0
 If it is worth something, it is in the money. If both prices are equal, it is at the money. If it is worth nothing, it is out of the money. || IN the money · AT the money · OUT of the money
 Until the last day you pay a little more than that, because something can still happen. This part is the time value. || PREMIUM = INTRINSIC VALUE + TIME VALUE
-Now a full sum. You buy a hundred units at one thousand eight hundred, and pay a premium of one hundred for each. Then you sell at two thousand one hundred and fifty. || 100 units · buy 1,800 · premium 100 · sell 2,150
+Now a full sum. You buy a call option for a hundred units at a strike price of one thousand eight hundred, paying a premium of one hundred per unit. At expiry the market price is two thousand one hundred and fifty. || 100 units · buy 1,800 · premium 100 · sell 2,150
 The gain for one unit is three hundred and fifty. Subtract the premium, two hundred and fifty remain. || 2,150 − 1,800 = 350 · 350 − 100 = 250
 Times a hundred is twenty-five thousand rupees. || 250 × 100 = Rs 25,000
 And a word for the newspaper. All contracts that are still open, not closed and not expired, are the open interest. || OPEN INTEREST: contracts still OPEN

@@ -1,0 +1,110 @@
+# A06 · "Limes from her own brother" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: A1.4 (AS 3, 14, 17 to 25, 27 and 28).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · rules as on 31 December 2026". Companies (Accounting Standards) Rules, 2021; Companies (Indian Accounting Standards) Rules, 2015.
+- Story: Porunai Bank, Tenkasi: Sankari's family lunch, the firm imagined as a group of companies: Thenmozhi, Ponnusamy, Zakira; Sankari, Marimuthu, aunt Valliammai. Case: Mottai Commercial Bank, Virudhunagar: Gomathi, Rahim.
+- Greeting / goodbye: fresh for A06.
+===
+## Opening
+Move up a little on the mat, more people are coming. This is Sunday lunch at Sankari's, and half of the people here sell something to the other half. || JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026
+Marimuthu sells her the limes. Aunt Valliammai lets her the van. And last time he asked us a good question. Can the bank trust a price between brother and sister? || Limes from the brother · van from the aunt
+Perhaps the price is fair. But we want to know that they are related. There is a standard exactly for this, and we start with it. || The bank wants to KNOW that they are related
+Then we look at the van, at one share of the profit, at the cash box, and at firms that belong together. Everything on this mat, and nothing is deep. For most of these standards the exam asks for the name and one idea. || RELATED PARTIES · LEASES · PER SHARE · CASH FLOW · GROUPS · the rest: ONE idea each
+## A-S eighteen: relatives
+Related parties are people or firms where one can steer the other. A parent company and its subsidiary, a director and his wife's firm. || AS 18: RELATED PARTY DISCLOSURES
+If they buy and sell to each other, the company tells it in the notes. || TRANSACTIONS with related parties: disclose
+Now the point where many go wrong. What if one controls the other, but this year they did not buy anything from each other? The name and the relation must be told all the same. || CONTROL exists: NAME and RELATIONSHIP are disclosed EVEN WITHOUT any transaction
+And it counts for the accounts of one company and for the accounts of the whole group. || for SEPARATE and CONSOLIDATED statements
+What does A-S eighteen deal with? || AS 18? || 6
+Related party disclosures. || RELATED PARTY DISCLOSURES
+A mother company sold nothing to its subsidiary this year. Must the relation be told? || Control, but no transactions: disclose? || 7
+Yes. || YES
+## A-S nineteen: the van
+From the brother we go to the aunt. She lets the van to Sankari for five years. The van is new, and it lasts about six years. || Van: lease for 5 years, life about 6 years
+At the end, who has really used up this van? Sankari. She also carries the repairs and the risk. So it is nearly as if she had bought it. This is a finance lease. || FINANCE LEASE: nearly all RISKS and REWARDS go to the user
+Then she shows the van in her books as an asset, and what she still has to pay as a debt. || User shows: ASSET + LIABILITY
+And if she took it only for the festival week? Then it is a plain rent. We call it an operating lease, and the rent is a cost. || OPERATING LEASE: only rent, a cost
+A contract for a service alone, say a cook for a wedding, is no lease at all. || Pure SERVICE contract: NOT a lease · AS 19 for leases from 1 APRIL 2001
+Which are the two kinds of lease under A-S nineteen? || Two kinds of lease? || 7
+Finance lease and operating lease. || FINANCE LEASE · OPERATING LEASE
+A machine lasts eight years and is leased for one month. Which kind? || Life 8 years, lease 1 month: which kind? || 7
+Operating lease. || OPERATING LEASE
+## A-S twenty: one share
+Suppose Sankari had a company with ten thousand shares, and it earned fifty thousand rupees for the shareholders. How much falls on one share? || Profit Rs 50,000 · 10,000 equity shares
+Five rupees. This is earnings per share, E-P-S. || EARNINGS PER SHARE (EPS) = 50,000 ÷ 10,000 = Rs 5
+Two small things. You take only the profit that belongs to the ordinary shareholders, so after the preference dividend. And if new shares came in the middle of the year, you take a weighted average. || Profit AFTER preference dividend ÷ WEIGHTED AVERAGE number of equity shares
+A company shows two such figures. The basic one, and the diluted one. Diluted means, as if all who may still become shareholders were already in. || BASIC EPS · DILUTED EPS: as if all possible new shares existed
+More shares, the same profit, so diluted is usually smaller. || DILUTED is usually LOWER
+A company earns nine lakh and pays one lakh to preference shareholders. It has two lakh equity shares. What is the earnings per share? || Profit 9 lakh · preference dividend 1 lakh · 2 lakh shares: EPS? || 14
+Eight lakh by two lakh. Four rupees. || 8 ÷ 2 = Rs 4
+## A-S three: the cash box
+Now Marimuthu asks something wise. She has a profit, so why is her box empty? That is why there is a cash flow statement, A-S three. || AS 3: CASH FLOW STATEMENTS · profit is not cash
+It has three drawers. The first is operating. Money from selling pickles, and money for limes and wages. || 1. OPERATING: daily business
+The second is investing. She buys a machine, or she sells one. || 2. INVESTING: buying and selling long-term assets
+The third is financing. A loan comes in, shares are sold, a loan is paid back. || 3. FINANCING: loans, shares, capital
+In a bank it is different, of course. For us, loans and deposits are the daily business. So they are operating. || BANK: loans and deposits = OPERATING
+And what counts as cash? The box, the bank account, and also what turns into cash within three months, almost without risk. That is a cash equivalent. || CASH EQUIVALENT: up to 3 MONTHS, almost no risk
+Which are the three drawers of the cash flow statement? || Three parts? || 8
+Operating, investing, financing. || OPERATING · INVESTING · FINANCING
+A pickle maker sells an old machine. Which drawer? || Old machine sold: which part? || 6
+Investing. || INVESTING
+A deposit that ends in two months. Is it a cash equivalent? || Deposit, 2 months to go: cash equivalent? || 6
+Yes. || YES
+## Firms that belong together
+The rice is coming, so let us build a big family of firms, like the people on this mat. || How strong is the tie?
+A company controls another one. Then parent and subsidiary make one common statement, as if they were one. That is A-S twenty-one. || CONTROL → SUBSIDIARY → AS 21, CONSOLIDATED statements
+What they sell to each other is taken out, or it would be counted twice. || Sales INSIDE the group are ELIMINATED
+A company has twenty per cent or more of the votes in another. It has a say, but it cannot command. That is an associate, A-S twenty-three. || SIGNIFICANT INFLUENCE, usually 20% or more → ASSOCIATE → AS 23
+And it is shown in one line, by the equity method. || shown by the EQUITY METHOD
+Two companies run a third one together. That is a joint venture, A-S twenty-seven. Each takes its own share of every item. || JOINT CONTROL → JOINT VENTURE → AS 27, PROPORTIONATE consolidation
+It has three forms. They share operations, they share assets, or they share a company. || JOINTLY CONTROLLED: OPERATIONS · ASSETS · ENTITIES
+And if two firms become one, that is A-S fourteen, amalgamation. There are two ways. || AS 14: AMALGAMATION, 2 methods
+If it is a true merger, all figures are carried over as they stand. That is pooling of interests. || MERGER → POOLING OF INTERESTS: existing book values
+If one buys the other, it is the purchase method, and the values may be set anew. || PURCHASE → PURCHASE METHOD: fair values possible
+A firm holds twenty-five per cent of the votes in another. What is the other one called? || 25% of the votes: the other is called? || 7
+An associate. || ASSOCIATE
+In which method do all book values stay as they are? || Book values stay: which method? || 7
+Pooling of interests. || POOLING OF INTERESTS
+## Five short ones
+Before the payasam comes, five more, and for each one just one idea. || One idea each
+Seventeen. A large firm shows its results for each segment, pickles here, papad there. || AS 17, SEGMENT REPORTING: by business and by region
+Twenty-two. The tax office counts the profit in one way, and the books in another. Some differences go away again with time. The tax on them is called deferred tax. || AS 22, TAXES ON INCOME: TIMING differences → DEFERRED TAX
+Twenty-four. A part of the business is being closed or sold. The reader must see this part separately. || AS 24, DISCONTINUING OPERATIONS: the closing part is shown separately
+Twenty-five. The report in between, for example every quarter. Who must give one is said by the law or by the market regulator, not by this standard. || AS 25, INTERIM REPORTING: what it must contain · WHO must publish: law or SEBI
+Twenty-eight. The machine stands in the books at one lakh, but it is really worth only seventy thousand. This is called impairment. || AS 28, IMPAIRMENT: book value > RECOVERABLE amount
+And what is it really worth? You look at two figures, what you get if you sell it, and what it still earns for you. You take the higher one. || RECOVERABLE AMOUNT = HIGHER of net selling price and VALUE IN USE
+In the books one lakh. If sold, sixty thousand. In use, seventy thousand. How big is the loss? || Book 1,00,000 · sale 60,000 · in use 70,000: impairment loss? || 14
+Thirty thousand. We compare with seventy, the higher one. || 1,00,000 − 70,000 = Rs 30,000
+Which standard has to do with deferred tax? || Deferred tax: AS? || 6
+Twenty-two. || AS 22
+## Virudhunagar, Mottai Commercial Bank
+Now let us test the family on real papers. In Virudhunagar, Rahim at Mottai Commercial Bank has the report of an oil mill group, and Gomathi asks him. || Mottai Commercial Bank, Virudhunagar
+The mill holds sixty per cent of a transport firm and controls it. Which standard for the common statement? || 60% and control: AS? || 7
+Twenty-one. || AS 21
+It sold oil for two crore to this transport firm. What happens to these two crore in the group's statement? || Sales of Rs 2 crore inside the group: what happens? || 7
+They are taken out. || ELIMINATED
+It paid back a term loan of fifty lakh. Which drawer of the cash flow statement? || Term loan repaid: which part of the cash flow? || 6
+Financing. || FINANCING
+And it rents a tanker for its whole life. Which lease? || Tanker for its whole life: which lease? || 6
+A finance lease. || FINANCE LEASE
+## Five questions, the way the paper asks them
+Everybody has eaten, so nobody runs away. Five questions. First. Which standard deals with leases? || 1. Leases: AS? || 6
+Nineteen. || AS 19
+Second. Somebody writes, related parties are A-S fifteen. What is right? || 2. "Related parties: AS 15". Right is? || 6
+A-S eighteen. Fifteen is employee benefits. || AS 18
+Third. In which part does a pickle maker show the money from his customers? || 3. Money from customers: which part? || 6
+Operating. || OPERATING
+Fourth. Which two figures does A-S twenty ask for? || 4. AS 20: which two figures? || 7
+Basic and diluted earnings per share. || BASIC · DILUTED EPS
+Fifth. A firm is closing its papad business. Which standard? || 5. Closing a line of business: AS? || 6
+Twenty-four. || AS 24
+## From memory
+Look around the mat, and give each person a number. The brother who sells limes? || M: AS 18: control = tell even without a deal → AS 19: finance lease (asset + debt), operating lease (rent) → AS 20: basic, diluted → AS 3: operating, investing, financing · 3 months → AS 21 control · AS 23 20% · AS 27 together · AS 14 merger = pooling → AS 17 segments · 22 deferred tax · 24 closing · 25 interim · 28 impairment || 13
+Eighteen, related parties. || AS 18
+The aunt with the van? || The aunt's van? || 6
+Nineteen, leases. || AS 19
+And the empty cash box? || The empty cash box? || 6
+Three, cash flow statements. || AS 3
+On our way out a cousin from Chennai calls after us. In my company we do not use A-S nineteen, he says. We use Ind A-S one hundred and sixteen. || "We use Ind AS 116"
+The same van, but another number and another rule? Take a banana leaf with you, Thenmozhi, aunt Valliammai insists. || Another set of rules for large companies: next

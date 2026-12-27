@@ -1,0 +1,97 @@
+# A11 · "The scale in the market" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: A2.3 to A2.6 (dual aspect, prudence, realisation, accrual).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · rules as on 31 December 2026". Companies Act, 2013; Companies (Accounting Standards) Rules, 2021.
+- Story: Tenkasi vegetable market with an old scale: Thenmozhi, Ponnusamy; vegetable seller Muthammal; Sankari. Case: Karumeniyar Commercial Bank, Ambasamudram: Hema, Yacob.
+- Greeting / goodbye: fresh for A11.
+===
+## Opening
+Watch your toes, somebody is pushing a cart of drumsticks through. We are in the vegetable market at six in the morning, and I want to show you a scale. || JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026
+It is Muthammal's old scale, with two pans. When she puts something on one side, the other side must answer, or it hangs crooked. || Two pans: always in BALANCE
+At Sankari's wall we said, every deal has two sides, and one equation holds the house up. This scale is the equation. || Every deal has TWO SIDES
+We put a few deals on it now. After that come three ideas about the right moment. When may I write a gain? When does a sale count? And is it the cash that counts, or the promise? || 1. TWO SIDES 2. PRUDENCE 3. REALISATION 4. CASH or ACCRUAL
+## Both pans
+In the left pan lie the things that the business has. Jars, a machine, cash. These are the assets. || LEFT PAN: ASSETS, what the business HAS
+In the right pan lies the question, who gave the money for them? Others, that is liabilities. And the owner, that is capital. || RIGHT PAN: LIABILITIES (others) + CAPITAL (owner)
+Assets are liabilities plus capital. It is always so, after every single deal. || ASSETS = LIABILITIES + CAPITAL
+Let us try. Sankari puts in fifty thousand of her own. Cash fifty on the left, capital fifty on the right. || Owner brings 50,000: cash +50,000 = capital +50,000
+She borrows twenty thousand from us. Cash becomes seventy on the left. On the right come twenty of debt. || Loan 20,000: cash 70,000 = loan 20,000 + capital 50,000
+She buys a grinder for ten thousand in cash. Now only the left pan moves. Ten out of the cash, ten into the grinder. || Grinder 10,000 in cash: cash −10,000, machine +10,000
+Three deals, and the scale never hung crooked. This idea is called dual aspect, and the way of writing it is double entry. || DUAL ASPECT → DOUBLE ENTRY: each deal has two equal, opposite sides, a DEBIT and a CREDIT
+A company must write like this, by law. || COMPANY: DOUBLE ENTRY + ACCRUAL basis, by law
+A firm has assets of eight lakh, and it owes others three lakh. How much is the capital? || Assets 8 lakh · liabilities 3 lakh: capital? || 9
+Five lakh. || 8 − 3 = Rs 5 LAKH
+She buys limes for two thousand on credit. What happens to assets, and what to liabilities? || Limes Rs 2,000 on credit: assets? liabilities? || 9
+Both rise by two thousand. || BOTH + Rs 2,000
+## One side only
+Muthammal laughs. I write only my cash and who owes me money, she says. That is called single entry. || SINGLE ENTRY: only the CASH BOOK and PERSONAL accounts
+It is cheap and quick. But her costs, her scale and her cart stand nowhere. So she cannot make a trial balance, and she cannot check whether her sums are right. || No machines, no expenses → NO TRIAL BALANCE, no check
+For her small stall it may do. For a company it is forbidden. || COMPANY: NOT allowed
+Has double entry any weak points? Yes, two. It needs trained people and more books. And it does not find every mistake. || DOUBLE ENTRY, weak points: more COST and work · does NOT find every error
+If a deal is forgotten completely, both pans are empty, and the scale hangs straight. || A deal FORGOTTEN on both sides: still balances
+Which accounts does single entry leave out, the personal ones, or those for things and costs? || Single entry leaves out? || 8
+Those for things and costs. || THINGS (real) and COSTS (nominal)
+Can you make a trial balance from it? || Trial balance from single entry? || 6
+No. || NO
+## When may I write a gain?
+Now the ideas about the right moment. Muthammal bought tomatoes at twenty rupees a kilo. She hears that tomorrow they will cost forty. May she write the gain today? || Bought at 20, tomorrow perhaps 40: a gain today?
+No, only when she has sold them. But if she hears that they will rot, she writes the loss at once. That is prudence, also called conservatism. || PRUDENCE (CONSERVATISM): NO gain before it is REAL · losses AT ONCE
+The exam gives you cases of this again and again. Stock at the lower of cost and market. Money set aside for customers who may not pay. A reserve for bad days. || STOCK at the lower of cost and NRV · PROVISION for doubtful debts · CONTINGENCY reserve
+And if partners have a life insurance together, it stands at the surrender value, so what they would get today. || JOINT LIFE POLICY at SURRENDER VALUE
+A loss is likely, but we do not know the exact amount. Do we wait? No, we take the best guess. || Amount not sure: BEST ESTIMATE
+But careful does not mean secret. She may not hide profits on purpose. || NO SECRET RESERVES
+Stock at the lower value, money for doubtful customers, writing a gain that is not yet there. Which one breaks the rule of prudence? || Lower value · doubtful debts · unrealised gain: which BREAKS prudence? || 9
+Writing a gain that is not yet there. || UNREALISED GAIN
+## When does the sale count?
+A hotel owner is taking brinjal on trial. If my cook does not like them, he says, I bring them back within two days. Is it a sale now? || Goods ON APPROVAL
+Not yet. It is a sale when he says yes, or when the two days are over. || SALE ON APPROVAL: when ACCEPTED, or when the RETURN TIME is over
+The idea is called realisation. The work must be done, or nearly done, before the income counts. || REALISATION: the earning process is COMPLETE or nearly complete
+From this come a few cases. Sankari puts ten jars into a friend's shop, and he sells them for her. This is consignment. It counts only when he has sold them. || CONSIGNMENT: when the agent has SOLD to a third person
+Goods that are paid at the door count when the cash is there. || CASH ON DELIVERY: when the CASH is received
+A software firm gets the money for five years in advance. It writes one fifth each year, as it does the work. || 5-YEAR SERVICE, paid in advance: 1/5 each year, as the work is done
+And if a customer goes bankrupt after the sale? Then you do not take the sale back. You make a provision for the loss. || DOUBT AFTER the sale: keep the revenue, make a PROVISION
+Goods for five lakh go out, with thirty days to return them. When is it revenue? || Rs 5 lakh, 30 days' right of return: revenue when? || 9
+When the thirty days are over, or when he accepts them earlier. || on ACCEPTANCE, or after the 30 DAYS
+Ten jars lie in a friend's shop on consignment. He has sold four. How many count? || 10 on consignment, 4 sold: how many count? || 7
+Four. || 4
+## Cash or promise?
+The last question of the morning. In December Ponnusamy's nephew repaired a computer. He was paid in January. In which month did he earn the money? || Work in DECEMBER, cash in JANUARY
+In December. He had the right to the money then. This is accrual. || ACCRUAL: December, when the RIGHT to the money arises
+On the cash basis it would be January, when the money came. || CASH BASIS: January, when the money COMES
+On the cash basis there is nothing prepaid and nothing outstanding. || CASH BASIS: no prepaid, no outstanding items
+Some doctors mix both. Income when the cash comes, costs when they are owed. This is hybrid, and a company may not do it. || HYBRID: income on cash, expenses on accrual · NOT for companies
+Now something for us bankers. On a good loan we count the interest day by day. On a bad loan, an N-P-A, we count it only when the money is really there. || BANK: good loan = ACCRUAL · NPA = only when RECEIVED
+And one statement never follows accrual, because it is about cash itself. You know its name, it is the cash flow statement. || CASH FLOW STATEMENT: NOT on accrual
+Work done in March, money comes in May. In which month does accrual write the income? || Work in March, money in May: accrual? || 6
+In March. || MARCH
+How does a bank count the interest on a bad loan? || Interest on an NPA: counted when? || 6
+Only when it is received. || when RECEIVED
+## Ambasamudram, Karumeniyar Commercial Bank
+Now let us test all this at the river. In Ambasamudram, Yacob at Karumeniyar Commercial Bank reads the books of a furniture maker, and Hema asks. || Karumeniyar Commercial Bank, Ambasamudram
+He bought wood for thirty thousand on credit. Which two things rose? || Wood on credit Rs 30,000: which two rise? || 8
+The assets and the liabilities. || ASSETS · LIABILITIES
+He writes a gain, because his teak costs more now. Right? || Teak now costs more, he writes a gain: right? || 6
+No, he has not sold it. || NO: PRUDENCE
+A school has paid sixty thousand for a repair service of three years. How much is income in the first year? || Rs 60,000 for 3 years of service: income in year 1? || 10
+Twenty thousand. || Rs 20,000
+He owns goods and tools for nine lakh, and his own capital is four lakh. How much does he owe others? || Assets 9 lakh · capital 4 lakh: liabilities? || 9
+Five lakh. || Rs 5 LAKH
+## Five questions, the way the paper asks them
+Muthammal has a break, so she plays with us. Five questions. First. Every debit has a credit of the same size. Under which concept? || 1. Every debit has an equal credit: which concept? || 7
+Dual aspect. || DUAL ASPECT
+Second. Which statement is not made on the accrual basis? Balance sheet, profit and loss account, or cash flow statement? || 2. NOT on accrual: balance sheet · profit and loss · cash flow? || 8
+The cash flow statement. || CASH FLOW STATEMENT
+Third. Which concept asks whether the money is really earned, so whether the work is done? || 3. "Is the earning process complete?" Which concept? || 7
+Realisation. || REALISATION
+Fourth. We make a provision for doubtful customers. Which convention tells us to? || 4. Provision for doubtful debts: which convention? || 7
+Conservatism, or prudence. || CONSERVATISM (PRUDENCE)
+Fifth. Which idea separates the cash that has come from the right to get it? || 5. Cash received ↔ right to receive: which concept? || 8
+Accrual. || ACCRUAL
+## From memory
+Look at the two pans once more. What lies left, and what lies right? || M: ASSETS = LIABILITIES + CAPITAL · every deal two sides → SINGLE ENTRY: no trial balance → PRUDENCE: losses now, gains when real → REALISATION: approval, consignment, cash on delivery, service by year → ACCRUAL: right to the money · CASH: money itself · NPA on cash || 13
+Left the assets. Right the liabilities and the capital. || ASSETS = LIABILITIES + CAPITAL
+A gain and a loss are both only possible. Which one do you write today? || Possible gain, possible loss: which one today? || 8
+The loss. || the LOSS
+On the way back Thenmozhi carries the brinjal. Now I know that there are two sides, she says. But on which one do I write the brinjal? || Which side? DEBIT or CREDIT?
+For that you must first know what kind of thing you have in your hand. A person, a thing, or a cost. Put the bag on the shady side of the bench. || PERSON, THING or COST? next

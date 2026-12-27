@@ -32,7 +32,7 @@ N005 · Not every finance company may take deposits. It needs a special permissi
 
 > 1 C: "PUBLIC DEPOSITS: only NBFCs that RBI has AUTHORISED"
 
-N006 · And if it may, four numbers hold. First the time. At least twelve months, at most sixty.
+N006 · And if it is allowed to take deposits, four key rules apply. First is the tenure: at least twelve months, and at most sixty.
 
 > 1 C: "TENURE: 12 to 60 MONTHS"
 
@@ -118,7 +118,7 @@ N026 · Then look at what the company has lent to its own sisters and to other f
 
 > 1 C: "− money in GROUP COMPANIES and other NBFCs above 10% of owned fund = NET OWNED FUND"
 
-N027 · Let us do one. The owned fund is a hundred crore, and eighteen crore are with a sister firm. Ten may stay, eight go off. Ninety-two are left.
+N027 · Let us do one example. Suppose the owned fund is a hundred crore, and eighteen crore is lent to a sister firm. Ten crore stays, the extra eight crore is deducted, so ninety-two crore is left.
 
 > 1 C: "100 − (18 − 10) = Rs 92 CRORE"
 
@@ -130,7 +130,7 @@ N029 · Two crore for a company that only brings lenders and borrowers together 
 
 > 1 C: "Rs 2 CRORE: P2P (peer-to-peer lending) · ACCOUNT AGGREGATOR"
 
-N030 · And three hundred crore for the two that pay for roads and power.
+N030 · And three hundred crore for the two infrastructure finance NBFCs, IFC and IDF, that fund roads and power.
 
 > 1 C: "Rs 300 CRORE: INFRASTRUCTURE FINANCE COMPANY, INFRASTRUCTURE DEBT FUND"
 
@@ -276,7 +276,7 @@ N064 · If she does not like the decision, she has thirty days for an appeal. It
 
 > 1 C: "APPEAL: 30 DAYS → EXECUTIVE DIRECTOR of RBI (not Deputy Governor)"
 
-N065 · And large companies need an ombudsman inside their own house. Those with deposits need one from ten branches on, those without deposits from five thousand crore.
+N065 · And large companies need an Internal Ombudsman of their own: deposit-taking ones with ten or more branches, and non-deposit ones with five thousand crore or more in assets.
 
 > 1 C: "INTERNAL OMBUDSMAN: deposit-taking with 10 branches · others from Rs 5,000 CRORE"
 
@@ -298,7 +298,7 @@ N069 · For the core investment company.
 
 ## The building once more
 
-N070 · In the lorry we climbed four floors. Now I can tell you who else lives there.
+N070 · Remember the four regulatory layers we climbed earlier for finance companies? Now let us see which specialised companies sit in each layer.
 
 > 1 C: "BASE · MIDDLE · UPPER · TOP"
 
@@ -314,7 +314,7 @@ N073 · And the upper layer has a clear line since June twenty twenty-six. One l
 
 > 1 C: "UPPER: from Rs 1 LAKH CRORE (since 24 June 2026) · old: top 10 + scoring"
 
-N074 · Who comes in there has three months to make a plan and twenty-four months to carry it out. And it stays under these rules for at least five years.
+N074 · Any company placed in the upper layer gets three months to draw up a plan and twenty-four months to carry it out, and it stays under these rules for at least five years.
 
 > 1 C: "UPPER: plan in 3 MONTHS · comply in 24 MONTHS · stay at least 5 YEARS"
 
@@ -326,7 +326,7 @@ N076 · In the middle layer.
 
 > 1 C: "MIDDLE LAYER"
 
-N077 · From how much on does a company belong to the upper layer?
+N077 · From what asset size onwards does a company move into the upper layer?
 
 > 1 C: "Upper layer: from?" · H: 6 s
 
@@ -336,7 +336,7 @@ N078 · From one lakh crore.
 
 ## Tiruppur, Noyyal Commercial Bank
 
-N079 · In Tiruppur, between bales of T-shirts, a finance company asks Noyyal Commercial Bank for credit. Sundaram is its director, and Nithya has the rule book open.
+N079 · Now let us test all these rules with a quick branch case. In Tiruppur, between bales of T-shirts, a finance company asks Noyyal Commercial Bank for credit; Sundaram is its director, and Nithya has the rule book open.
 
 > 1 C: "Noyyal Commercial Bank, Tiruppur"
 

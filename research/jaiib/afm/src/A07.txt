@@ -1,0 +1,108 @@
+# A07 · "The cousin from Chennai" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: A1.4 (Indian Accounting Standards).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · rules as on 31 December 2026". Companies (Accounting Standards) Rules, 2021; Companies (Indian Accounting Standards) Rules, 2015.
+- Story: Night bus from Tenkasi to Chennai: Thenmozhi, Ponnusamy; cousin Arul, accountant in a listed cement company. Case: Kousiga Commercial Bank, Salem: Yamuna, Peter.
+- Greeting / goodbye: fresh for A07.
+===
+## Opening
+Have you all found your seats? Then put your bags under the bench, because this bus stops only at midnight. Thenmozhi and Ponnusamy are going to a training in Chennai, and we go with them. || JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026
+In front of us sits Arul, the cousin who told us about Ind A-S one hundred and sixteen. He keeps the books of a big cement company. || Arul: accounts of a large listed company
+He says, small companies use A-S, the big ones use Ind A-S. That means Indian Accounting Standards, and the numbers go up to over one hundred. || AS: smaller companies ↔ INDIAN ACCOUNTING STANDARDS (Ind AS): large companies
+Three stops tonight. Who must use them, and since when? Why are the numbers so strange? And which five or six does the exam really ask? || 1. WHO and WHEN 2. The NUMBERS 3. The ones the exam asks
+## Who and since when
+Arul begins. In the whole world, companies use one set of rules, the international one. India did not copy it word for word. We took it, and changed what did not fit us. This is called convergence. || CONVERGENCE with the international standards (IFRS), NOT a word-for-word copy
+It came in two steps, and the exam loves the figures. A company is measured by its net worth, that is, what belongs to the shareholders. || Measured by NET WORTH
+The first step was in April twenty sixteen. All companies with a net worth of five hundred crore or more, whether they are on the exchange or not. || PHASE 1: 1 APRIL 2016 · net worth Rs 500 CRORE or more, listed OR unlisted
+The second step was one year later. Now all other listed companies, however small. And unlisted ones from two hundred and fifty crore. || PHASE 2: 1 APRIL 2017 · ALL other listed + unlisted from Rs 250 CRORE
+And with each of them its family. The holding company, the subsidiaries, associates and joint ventures. || plus HOLDING, SUBSIDIARY, ASSOCIATE, JOINT VENTURE
+Finance companies, the N-B-F-Cs, followed in twenty eighteen and twenty nineteen, with the same two figures. || NBFCs: 1 April 2018 (Rs 500 crore) · 1 April 2019 (listed, or Rs 250 crore)
+And the banks? The Reserve Bank has put it off until further notice, because the Banking Regulation Act must be changed first. || BANKS: DEFERRED by RBI till further notice
+From which net worth in the first step? || Phase 1: net worth? || 6
+Five hundred crore. || Rs 500 CRORE
+A listed company with a net worth of ninety crore on the main exchange. Must it use Ind A-S today? || Main exchange, net worth Rs 90 crore: Ind AS? || 8
+Yes, every listed one. || YES, from phase 2
+An unlisted company with two hundred crore. Must it? || Unlisted, Rs 200 crore: Ind AS? || 7
+No. || NO, below Rs 250 crore
+Do our commercial banks use Ind A-S today? || Banks: Ind AS today? || 6
+No. || NO, deferred
+## Why the numbers are so strange
+Now to the numbers. We need Arul's pen here. The world's rules have two kinds of names. The old ones are called I-A-S, with numbers up to forty-one. The newer ones are called I-F-R-S, and they start again from one. || World: IAS 1 to 41 (old) · IFRS 1, 2, 3 … (new)
+If India had copied that, we would have had two rules with the same number. So for the newer ones India puts a hundred in front. || IFRS + 100 = Ind AS
+I-F-R-S sixteen is leases. So in India it is one hundred and sixteen. || IFRS 16 → Ind AS 116
+The old ones keep their number. I-A-S two is stock, and Ind A-S two is stock. || IAS 2 → Ind AS 2
+From this comes a trap. Somebody writes, Ind A-S three, business combinations. There is no Ind A-S three. It is one hundred and three. || TRAP: Ind AS 3 does not exist · BUSINESS COMBINATIONS = Ind AS 103
+I-F-R-S nine is about financial instruments. What is its number in India? || IFRS 9 → Ind AS? || 7
+One hundred and nine. || Ind AS 109
+## The old numbers: one, seven, sixteen, twenty-one, thirty-eight
+Now that we can read the numbers, we take the older group. Ind A-S one tells how financial statements are presented. It asks for the accrual basis, with one exception, the cash flow. || Ind AS 1: PRESENTATION OF FINANCIAL STATEMENTS · accrual, EXCEPT cash flow information
+Ind A-S two is stock, and there LIFO is forbidden as well. || Ind AS 2: INVENTORIES · FIFO, weighted average · no LIFO
+Ind A-S seven is the cash flow statement. Interest that a cement company pays, in which drawer? In financing. The world lets you choose here, India does not. || Ind AS 7: CASH FLOWS · non-financial company: INTEREST PAID = FINANCING, no choice
+And interest or dividend that it receives goes into investing. || INTEREST and DIVIDEND RECEIVED = INVESTING
+Ind A-S sixteen is property, plant and equipment, with depreciation. You see, not ten. || Ind AS 16: PROPERTY, PLANT AND EQUIPMENT, depreciation (AS 10)
+Ind A-S twenty-one is foreign exchange rates. It has a word of its own, the functional currency. || Ind AS 21: FOREIGN EXCHANGE RATES
+That is the money of the place in which the company really lives and works. For Arul's company, the rupee. || FUNCTIONAL CURRENCY: money of the main economic surroundings
+And Ind A-S thirty-eight is intangible assets. In the exam somebody will write A-S thirty-eight. There is none, the list of A-S ends at twenty-nine. || Ind AS 38: INTANGIBLE ASSETS (AS 26) · "AS 38" does not exist
+Under Ind A-S, where does a cement company show the interest that it pays? || Ind AS 7: interest paid, cement company? || 7
+Under financing. || FINANCING
+What is the money of the main economic surroundings called? || Money of the main economic surroundings: called? || 7
+Functional currency. || FUNCTIONAL CURRENCY
+Which Ind A-S deals with the presentation of financial statements? || Presentation of statements: Ind AS? || 6
+Ind A-S one. || Ind AS 1
+## The new numbers, above one hundred
+It is dark outside now, and Arul has a small lamp. He writes the numbers above one hundred, and we need eight of them. || Eight numbers above 100
+One hundred and three, business combinations. One hundred and eight, operating segments. || Ind AS 103: BUSINESS COMBINATIONS · Ind AS 108: OPERATING SEGMENTS
+There the company shows the parts as its own top manager looks at them. A part counts if it makes ten per cent. || 108: as the CHIEF OPERATING DECISION MAKER sees them · 10% test
+One hundred and seven and one hundred and nine are a pair. Both are about financial instruments, so loans, bonds, shares. || 107 and 109: FINANCIAL INSTRUMENTS
+One hundred and seven says what you must tell about them. How important they are for you, and which risks they bring. || Ind AS 107: DISCLOSURES · their SIGNIFICANCE + nature and extent of RISKS
+One hundred and nine says how you value them, and how you set money aside for bad loans. This is the expected credit loss. || Ind AS 109: valuation + EXPECTED CREDIT LOSS (ECL)
+You do not wait until the borrower stops paying. You ask from the first day, how much might I lose? || ECL looks AHEAD
+There are three stages, and only one question decides. Has the credit risk grown a lot since the loan was given? || Question: SIGNIFICANT INCREASE IN CREDIT RISK since the start?
+Stage one, no. Then you count the loss that may come in the next twelve months. || STAGE 1: no → loss of the next 12 MONTHS
+Stage two, yes, the risk has grown a lot. Now you count for the whole life of the loan. || STAGE 2: yes → loss over the WHOLE LIFE
+Stage three, the loan is already damaged. The whole life again. || STAGE 3: credit-impaired → WHOLE LIFE
+The next one is one hundred and twelve, for interests in other entities. Here a company tells about its subsidiaries, partners and associates. || Ind AS 112: DISCLOSURE OF INTERESTS IN OTHER ENTITIES
+One hundred and thirteen is fair value measurement. The price you would get if you sold the thing today in the market, so an exit price. || Ind AS 113: FAIR VALUE MEASUREMENT · EXIT PRICE
+One hundred and fifteen is revenue from contracts with customers. It came in place of Ind A-S eighteen. || Ind AS 115: REVENUE FROM CONTRACTS WITH CUSTOMERS (replaced Ind AS 18)
+And one hundred and sixteen, leases, for aunt Valliammai's van. || Ind AS 116: LEASES
+You remember the two kinds, finance lease and operating lease. For the user this difference is gone. Every longer lease comes into his books, as a right to use the van and as a debt. || USER: ONE model · RIGHT-OF-USE ASSET + LEASE LIABILITY
+Only the owner, who gives the van, still knows both kinds. || OWNER (lessor): still finance and operating lease
+On which question do the three stages of expected credit loss depend? || ECL stages depend on? || 9
+Has the credit risk grown a lot since the start? || SIGNIFICANT INCREASE IN CREDIT RISK
+In stage one, the loss of which period is counted? || Stage 1: loss of which period? || 7
+The next twelve months. || 12 MONTHS
+Ind A-S one hundred and thirteen. What is it about? || Ind AS 113? || 6
+Fair value measurement. || FAIR VALUE MEASUREMENT
+Under Ind A-S one hundred and sixteen, who still has two kinds of leases, the user or the owner? || Ind AS 116: two kinds only for? || 7
+The owner. || the LESSOR (owner)
+## Salem, Kousiga Commercial Bank
+The bus has stopped, tea for ten rupees. Now let us test it with a file. In Salem, Peter at Kousiga Commercial Bank lends to a listed steel company, and Yamuna asks. || Kousiga Commercial Bank, Salem
+The company has rented forty trucks for five years. Do they appear in its balance sheet? || 40 trucks rented for 5 years, Ind AS: in the balance sheet? || 8
+Yes, as a right of use and as a debt. || YES: RIGHT-OF-USE ASSET + LIABILITY
+It tells in the notes about its risks from loans and bonds. Which number? || Risks from financial instruments, in the notes: Ind AS? || 8
+One hundred and seven. || Ind AS 107
+It has bought another steel firm. Which number? || Bought another firm: Ind AS? || 7
+One hundred and three. || Ind AS 103
+Its net worth has now fallen to two hundred crore. Can it go back to A-S? || Net worth fell to Rs 200 crore: back to AS? || 6
+No, never. || NO WAY BACK
+## Five questions, the way the paper asks them
+Back on the bus, please, all of you. Five questions while the driver looks for his glasses. First. Where is the expected credit loss written? || 1. Expected credit loss: Ind AS? || 6
+Ind A-S one hundred and nine. || Ind AS 109
+Second. One hundred and nine financial instruments, one hundred and thirteen fair value, three business combinations, one hundred and sixteen leases. Which pair is wrong? || 2. 109 · 113 · 3 business combinations · 116: which is wrong? || 10
+Business combinations. It is one hundred and three. || Ind AS 103, not 3
+Third. What does Ind A-S one hundred and twelve deal with? || 3. Ind AS 112? || 7
+The disclosure of interests in other entities. || INTERESTS IN OTHER ENTITIES
+Fourth. When did the second step begin? || 4. Phase 2: when? || 6
+On the first of April, twenty seventeen. || 1 APRIL 2017
+Fifth. Which number replaced Ind A-S eighteen? || 5. Ind AS 18 was replaced by? || 7
+One hundred and fifteen. || Ind AS 115
+## From memory
+The lamp is out, so say it in the dark. How do you get from the world's new numbers to ours? || M: Phase 1: 2016, 500 crore → Phase 2: 2017, all listed, unlisted 250 → banks: deferred → IFRS + 100 → 1 presentation · 7 cash, interest paid financing · 16 property · 21 functional currency · 38 intangible → 103 combinations · 107 tell · 109 ECL · 112 other entities · 113 fair value · 115 revenue · 116 leases || 13
+You add a hundred. || + 100
+What are the two dates and the two amounts? || Two dates, two amounts? || 12
+April twenty sixteen with five hundred crore, and April twenty seventeen with two hundred and fifty. || 2016: Rs 500 crore · 2017: Rs 250 crore (unlisted), all listed
+And what must have grown a lot before a loan goes from stage one to stage two? || Stage 1 or 2: what has grown? || 8
+The credit risk. || CREDIT RISK
+Arul is nearly asleep, but one thing still worries him. His company wants to borrow in New York. And there, he says, they do not use the world's rules at all. They have their own. || In America: other rules
+There even LIFO is allowed. Pull your blanket up, it gets cold before Chennai. || Why do two families of rules exist in the world?

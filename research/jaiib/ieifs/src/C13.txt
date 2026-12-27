@@ -18,7 +18,7 @@ For firms like his there is SIDBI, the Small Industries Development Bank of Indi
 It sits in Lucknow. Everybody guesses Mumbai. || Head office: LUCKNOW
 It is the main house for micro, small and medium firms. It gives the banks money for them, and it also lends directly. || Principal institution for MSMEs · REFINANCE + DIRECT loans
 The largest owner is the government with about twenty-eight per cent, then State Bank, then LIC. || Owners: Government 27.57% · SBI 14.32% · LIC 12.20%
-SIDBI has given its helpers names, and the names are asked. On the website Udyami Mitra a small firm asks once, and many banks see it. The word means friend of the entrepreneur. || UDYAMI MITRA: SIDBI's portal, one application, many lenders
+SIDBI has given its portals and schemes distinct names, and the exam asks for them. On the Udyami Mitra portal, a small firm applies once and many banks can see it, the name means friend of the entrepreneur. || UDYAMI MITRA: SIDBI's portal, one application, many lenders
 On an app called GST Sahay a firm gets money for a bill that it has written and nobody has paid yet. It needs no paper and no security, because the GST data show that the bill is real. || GST SAHAY: loan against INVOICES, paperless, no collateral
 And there is a soft loan with the friendly name SMILE. The full name is SIDBI Make in India Soft Loan Fund for micro, small and medium enterprises. || SMILE = SIDBI MAKE IN INDIA SOFT LOAN FUND for MICRO, SMALL & MEDIUM ENTERPRISES
 For a machine it begins at ten lakh rupees, and for other things at twenty-five. || From Rs 10 LAKH for EQUIPMENT · from Rs 25 LAKH for others
@@ -32,9 +32,9 @@ SIDBI. || SIDBI
 ## The oil for Dubai
 Next crate. Who helps India to sell abroad? EXIM Bank, the Export-Import Bank of India. || EXIM BANK = EXPORT-IMPORT BANK OF INDIA
 The law is from nineteen eighty-one, and the work began in eighty-two. Its head office is in Mumbai, and it belongs to the government alone. || Act 1981 · began 1982 · MUMBAI · 100% GOVERNMENT OF INDIA
-A wrong option says that the Reserve Bank owns it. || NOT owned by RBI
+In the exam, a common wrong option says that the Reserve Bank owns EXIM Bank, so watch out for that. || NOT owned by RBI
 It pays for exports, and for imports too. It even pays for trade between two other countries, when India only stands in between. || Finances EXPORTS · IMPORTS · trade between THIRD COUNTRIES
-It buys machines and lets them on lease. And it refinances banks that give loans for foreign trade. || LEASE and hire purchase of machinery · REFINANCE to banks
+It buys machines and leases them out, and it refinances banks that give loans for foreign trade. || LEASE and hire purchase of machinery · REFINANCE to banks
 A list with all of these is in the paper again and again, and the answer is, it does them all. || "Which of these does it do?" ALL
 Here is the special thing. A country in Africa needs buses, but it has no money now. EXIM Bank gives this government a loan, and with it the government buys buses from India. It pays later. || Loan to a FOREIGN GOVERNMENT, to buy from India
 That is a line of credit. The money goes abroad on paper, but the work stays here. || LINE OF CREDIT (LOC): deferred payment for INDIAN goods and services
@@ -47,13 +47,13 @@ There is no limit. || NO LIMIT
 The third crate smells of earth. This is NABARD, the National Bank for Agriculture and Rural Development. || NABARD = NATIONAL BANK FOR AGRICULTURE AND RURAL DEVELOPMENT
 Until nineteen eighty-two the Reserve Bank looked after farm credit itself. A committee under Mr Sivaraman said, give it a house of its own. Its short name was CRAFICARD. || CRAFICARD (1979), Chairman B. SIVARAMAN → NABARD
 So on the twelfth of July, nineteen eighty-two, it was cut out of the Reserve Bank. || Born 12 JULY 1982, carved out of RBI
-It began with a hundred crore. Since twenty eighteen its capital may go up to thirty thousand crore. In a past answer someone said three hundred, and that is wrong. || CAPITAL: began with Rs 100 crore · may go up to Rs 30,000 CRORE (2018)
+It began with a hundred crore, and since twenty eighteen its authorised capital can go up to thirty thousand crore. An old answer key says three hundred crore, which is wrong. || CAPITAL: began with Rs 100 crore · may go up to Rs 30,000 CRORE (2018)
 At first the Reserve Bank held a part, today the government holds everything. || Owner today: 100% GOVERNMENT OF INDIA
 What does it do? It refinances the banks that lend in the village. || REFINANCE for rural lending
 It also looks into the books of the co-operative banks in the districts, and of the regional rural banks. || SUPERVISES: State and District Co-operative Banks, REGIONAL RURAL BANKS
-Look into the books, I say. The rules still come from the Reserve Bank. || Regulates: RBI · supervises: NABARD
+Notice I said supervise and inspect their books, the rules themselves still come from the Reserve Bank. || Regulates: RBI · supervises: NABARD
 And two things that every village knows were thought of here. In ninety-two it brought women's savings groups together with banks. And it drew the plan for the Kisan Credit Card. || SHG-BANK LINKAGE (1992) · model of the KISAN CREDIT CARD
-Out of which house was NABARD cut? || NABARD was carved out of? || 6
+Which institution was NABARD carved out of? || NABARD was carved out of? || 6
 Out of the Reserve Bank. || RBI
 Which committee asked for it? || Committee for NABARD? || 6
 The Sivaraman committee, CRAFICARD. || SIVARAMAN COMMITTEE (CRAFICARD)
@@ -61,7 +61,7 @@ The Sivaraman committee, CRAFICARD. || SIVARAMAN COMMITTEE (CRAFICARD)
 And the last one. A house takes a man half his life, but in the seventies nobody gave him a loan for so long. A study for the seventh five-year plan put its finger on this. || SEVENTH FIVE-YEAR PLAN: NO LONG-TERM HOUSING LOANS for individual families
 So in nineteen eighty-eight came the National Housing Bank, NHB. The law is from the year before. || NHB = NATIONAL HOUSING BANK · Act 1987 · set up 1988 · NEW DELHI
 It does not build houses, and gives no loan to you. It gives money to banks and to housing finance companies, and these lend to you. || REFINANCE to banks and housing finance companies
-For thirty years it was a daughter of the Reserve Bank. In twenty nineteen two things changed, and they went in opposite directions. || 2019: two changes
+For thirty years it was a subsidiary of the Reserve Bank. In twenty nineteen two things changed, and they went in opposite directions. || 2019: two changes
 The ownership went from the Reserve Bank to the government. || OWNER: RBI → GOVERNMENT (100%)
 And the power to make the rules for housing finance companies went from NHB to the Reserve Bank. || RULES for HOUSING FINANCE COMPANIES (HFCs): NHB → RBI
 NHB still looks into their books. So it is like NABARD. The rules come from the Reserve Bank, and the visit comes from NHB. || HFCs: RBI REGULATES · NHB SUPERVISES
@@ -75,7 +75,7 @@ And the towns. Two are in Mumbai, NABARD and EXIM Bank. NHB is in Delhi, SIDBI i
 Which one is the youngest of the four? || Youngest of the four? || 6
 SIDBI. || SIDBI, 1990
 ## Leh, Shyok Bank
-High up in Leh the road is closed for months, so Shyok Bank writes many letters. Kunzang dictates, and Vikram asks where each one must go. || Shyok Bank, Leh
+Now let us test all four institutions with a quick practice drill. High up in Leh, the road is closed for months so Shyok Bank writes many letters; Kunzang dictates them, and Vikram asks where each one should go. || Shyok Bank, Leh
 A women's group wants to be linked with our bank. Whose programme is it? || Women's group linked to a bank: whose programme? || 7
 NABARD's. || NABARD
 A small firm for apricot oil wants to apply once, and reach many banks. Which portal? || One application, many lenders: which portal? || 7
@@ -85,7 +85,7 @@ To the Reserve Bank. || RBI
 And an exporter of shawls says, EXIM Bank belongs to the Reserve Bank. Does Vikram agree? || "EXIM Bank belongs to RBI": right? || 6
 No. It belongs to the government. || GOVERNMENT OF INDIA
 ## Five questions, the way the paper asks them
-The train is ten minutes late, so there is time for five. First. What does the S in SMILE mean, small or SIDBI? || 1. SMILE: S stands for? || 6
+Back on the platform, the train is ten minutes late, so we have time for five quick revision questions. First. What does the S in SMILE mean, small or SIDBI? || 1. SMILE: S stands for? || 6
 SIDBI. || SIDBI Make in India Soft Loan Fund
 Second. Which law made EXIM Bank, and from which year is it? || 2. EXIM Bank: which Act and year? || 7
 The Export-Import Bank of India Act, nineteen eighty-one. || EXPORT-IMPORT BANK OF INDIA ACT, 1981

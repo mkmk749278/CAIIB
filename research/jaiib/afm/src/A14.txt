@@ -1,0 +1,99 @@
+# A14 · "Nobody is wrong" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: A4.1 to A4.5, A4.7 and A4.10 (cash book, pass book, causes of difference, need for reconciliation).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · rules as on 31 December 2026". General accounting and banking practice.
+- Story: Porunai Bank counter, Tenkasi: Sankari angry with her passbook; Thenmozhi, Ponnusamy, Zakira. Case: Suruliyar Commercial Bank, Kovilpatti: Malar, Antony.
+- Greeting / goodbye: fresh for A14.
+===
+## Opening
+Bring a chair for Sankari, please, and a glass of water. She has walked here in the sun, and she is angry. || JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026
+On the counter lie two books. In her cash book the bank column says fifty thousand. In our passbook it says fifty-nine. || Her CASH BOOK: 50,000 · our PASSBOOK: 59,000
+Last time I asked, who is wrong? Nobody. The two books do not know the same things at the same time, and that is all. || Nobody is wrong: they do not know the SAME things at the SAME time
+Finding out what one book knows and the other does not is called bank reconciliation. More than a hundred past questions come from it, and it is easy if you understand it once. || BANK RECONCILIATION: explain every rupee of the DIFFERENCE
+Today we do it with our heads, without big sums. The sums come in the next class. || Today: WHY · next class: the SUMS
+## Two mirrors
+First let us put the books side by side. In Sankari's book, money that goes into the bank stands on the left. It is debit. || HER book: deposit = DEBIT
+In ours, she is a person who gives. So the same money is credit. || OUR book: the same deposit = CREDIT
+You see your left hand in the mirror, and it looks like a right hand. The passbook is the mirror of the cash book. || The PASSBOOK is the MIRROR IMAGE of the bank column
+So if she has money with us, her book shows a debit balance, and ours a credit balance. Both say the same thing, money is there. || MONEY THERE: cash book DEBIT = passbook CREDIT (FAVOURABLE)
+And if she has used more than she had, it is an overdraft. Then her book shows a credit balance, and ours a debit balance. || OVERDRAFT: cash book CREDIT = passbook DEBIT
+The passbook shows a credit balance. Does the customer have money, or an overdraft? || Passbook CREDIT balance: money or overdraft? || 7
+Money. || MONEY (favourable)
+The cash book shows a credit balance in the bank column. Money or overdraft? || Cash book CREDIT balance: money or overdraft? || 7
+Overdraft. || OVERDRAFT
+## First reason: the cheque is on its way
+Now why do they differ? There are three kinds of reasons. The first is time. || CAUSE 1: TIME
+On Monday Sankari gave a cheque for twelve thousand to a jar maker in Madurai. She wrote it in her book on Monday. || Cheque ISSUED Rs 12,000: in her book on MONDAY
+The jar maker is slow, and the cheque is still in his pocket. We know nothing about it. So our book is still higher. || NOT YET PRESENTED → PASSBOOK is HIGHER
+Now the other direction. On Friday she gave us a cheque from a hotel, eight thousand. She wrote it at once. || Cheque DEPOSITED Rs 8,000: in her book on FRIDAY
+We must first get the money from the hotel's bank, and until then we write nothing. So her book is higher. || NOT YET COLLECTED → CASH BOOK is HIGHER
+A cheque given away makes the passbook higher. A cheque brought in makes the cash book higher. || ISSUED: passbook higher · DEPOSITED: cash book higher
+Nobody has to correct anything here. In a few days it goes away by itself. || Goes away with TIME: no entry needed
+A cheque was issued and has not been presented. Which book is higher? || Issued, not presented: which book is higher? || 8
+The passbook. || PASSBOOK
+A cheque was deposited and not yet collected. Which book is higher? || Deposited, not collected: which book is higher? || 8
+The cash book. || CASH BOOK
+## Second reason: the bank knew it first
+The second kind of reason is that we did something, and Sankari does not know it yet. || CAUSE 2: the BANK knew it first
+We took charges of two hundred. We paid her electricity bill of one thousand, because she once told us to do it every month. That is a standing instruction. || BANK CHARGES · STANDING INSTRUCTION (bill, rent, instalment) → passbook LOWER
+And a cheque came back unpaid, so we took the money away from her account again. For us that is a debit. || DISHONOURED cheque: the bank DEBITS her account → passbook LOWER
+But there are pleasant things too. Interest from us. A dividend that we collected. And a tourist from Pune sent money straight to her account. || INTEREST · DIVIDEND collected · DIRECT transfer by a customer → passbook HIGHER
+She did not write one of these, because she sees them only when she looks into the passbook. || She learns it only from the PASSBOOK
+Here it is not enough to wait. She must write them into her own book. || She must ENTER them in her cash book
+The bank paid the electricity bill by standing instruction. Which book is higher now? || Bill paid by the bank: which book is higher? || 8
+The cash book. || CASH BOOK
+A customer has transferred money directly to the account. Which book is higher? || Direct transfer by a customer: which book is higher? || 7
+The passbook. || PASSBOOK
+## Third reason: somebody made a mistake
+And the third kind is what everybody thinks of first. Somebody made a mistake. || CAUSE 3: ERRORS
+She added up the left side and wrote one thousand too much. This is called overcasting. Then her book is too high. || Receipts side OVERCAST by 1,000 → CASH BOOK too high
+Or she forgot to write a cheque, or wrote four hundred and fifty instead of five hundred and forty. || a cheque left out · a wrong amount
+And we can make mistakes too. We put another Sankari's money into this account. She may not correct that in her book. She tells us, and we correct it. || BANK's error: corrected by the BANK, never in her cash book
+So three kinds. Time, things that the bank knew first, and mistakes. || TIME · BANK FIRST · ERRORS
+The receipts side of the cash book is overcast. Which book is too high? || Receipts side overcast: which book is too high? || 7
+The cash book. || CASH BOOK
+The cash book says fifty-five thousand and the passbook sixty-seven. Can a cheque that was issued and not presented be the reason? || Cash book 55,000 · passbook 67,000: a cheque issued, not presented? || 10
+Yes, a cheque of twelve thousand. || YES: Rs 12,000
+## The statement, and why we need it
+Sankari has drunk her water, and she smiles again. Now we write it all on one sheet, on which each reason stands with its amount. This is the bank reconciliation statement. || BANK RECONCILIATION STATEMENT (BRS)
+Who makes it? Not the bank. The one who has the account. || Made by the ACCOUNT HOLDER, not by the bank
+It is no account, and no debit and credit happens in it. It is a sheet that explains, for one certain day. || NOT part of double entry: a memorandum, on ONE date
+And there is one question that you ask at each line. What did the other book do? If it is higher, add. If it is lower, take away. || For each item: what did the OTHER book do? HIGHER → ADD · LOWER → SUBTRACT
+Is it required by law? No. But whoever does without it lives dangerously. || NOT required by law
+It shows the true money in the bank. It shows a cheque that has been stuck for weeks, and a cheque in India is good for only three months. || TRUE bank balance · STUCK cheques · cheque valid 3 MONTHS
+It finds the mistakes of both sides early, and you can ask the bank to give wrong charges back. || finds ERRORS early
+And it keeps people honest. A cashier who puts a deposit into his own pocket is found out at the next statement. || prevents FRAUD · control over the staff
+Who prepares the bank reconciliation statement? || BRS: prepared by? || 6
+The account holder. || ACCOUNT HOLDER
+Is it a part of the double entry books? || BRS: part of double entry? || 6
+No. || NO
+## Kovilpatti, Suruliyar Commercial Bank
+Now let us test your eye with a new pair of books. In Kovilpatti, a maker of peanut sweets has sent both to Suruliyar Commercial Bank. Antony names an item, and Malar says which book is higher. || Suruliyar Commercial Bank, Kovilpatti
+His son's fees of four thousand were paid by the bank on a standing instruction. || Fees paid by standing instruction: higher is?
+Which book is higher? || cash book or passbook? || 6
+The cash book. || CASH BOOK
+The bank collected a dividend of two thousand for him. Which one is higher? || Dividend collected: which book is higher? || 6
+The passbook. || PASSBOOK
+A cheque from a shop bounced. Does the bank debit or credit his account? || Cheque bounced: bank debits or credits? || 7
+It debits it. || DEBIT
+And the passbook shows a debit balance of nine thousand. What does that mean? || Passbook DEBIT balance Rs 9,000: means? || 7
+An overdraft. || OVERDRAFT
+## Five questions, the way the paper asks them
+Sankari wants to play too, so here are five questions for all of us. First. What do we call the passbook, compared with the cash book? || 1. The passbook compared with the cash book is …? || 7
+Its mirror image. || MIRROR IMAGE
+Second. Finds differences, helps against fraud, is required by law for each firm. Which one is wrong about reconciliation? || 2. Finds differences · helps against fraud · required by law: WRONG? || 9
+Required by law. || REQUIRED BY LAW
+Third. Prepared for a certain date, prepared by the bank, explains the difference. Which one is not true? || 3. For a date · by the bank · explains the difference: NOT true? || 8
+Prepared by the bank. || PREPARED BY THE BANK
+Fourth. Which kind of difference goes away by itself after some days? || 4. Goes away by itself: which kind? || 7
+The one from time, so cheques on their way. || TIMING: cheques on the way
+Fifth. Which book does a bank charge make lower first? || 5. Bank charge: lower first is? || 6
+The passbook. || PASSBOOK
+## From memory
+Close both books and put your hands on them. Which three kinds of reasons are there? || M: PASSBOOK = MIRROR: debit there, credit here → TIME: issued = passbook higher · deposited = cash book higher → BANK FIRST: charges, bills, bounce = lower · interest, dividend, transfer = higher → ERRORS: cash book, bank → BRS by the ACCOUNT HOLDER, outside double entry, not law || 11
+Time, things that the bank knew first, and mistakes. || TIME · BANK FIRST · ERRORS
+And which question do you ask at each line? || At each line: which question? || 8
+What did the other book do? || What did the OTHER book do?
+So nobody was wrong. But Sankari taps on the page. Show me with numbers how fifty becomes fifty-nine, she says, to the last rupee. || 50,000 → 59,000: to the last rupee?
+We will, tonight after closing time, with a calculator. Leave the chair here, we need it again. || The sums: next

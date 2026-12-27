@@ -32,7 +32,7 @@ Now the first question. Must it be given back? If I pay income tax, the governme
 The larger part is tax. Some taxes you pay on what you earn, income tax, and a company pays corporation tax. These are direct. || DIRECT: INCOME TAX · CORPORATION TAX
 Others are hidden in the price. GST, customs at the port, excise on petrol. These are indirect. || INDIRECT: GST · CUSTOMS · UNION EXCISE
 This year, individuals actually pay more than companies: income tax is fourteen point seven lakh crore, and corporation tax is twelve point three. || Budget 2026-27: income tax 14.66 lakh crore · corporation tax 12.31 · GST 10.19
-The Centre may not keep all of it. Forty-one per cent of the common pool goes to the States. So says the Sixteenth Finance Commission. || STATES get 41% of the divisible pool · 16th FINANCE COMMISSION
+The Centre cannot keep all the tax it collects. Forty-one per cent of the shared tax pool goes to the States, as recommended by the Sixteenth Finance Commission. || STATES get 41% of the divisible pool · 16th FINANCE COMMISSION
 The rest of the revenue is not tax. Interest that the States pay on their loans, and the profit of the Reserve Bank and of the government's companies. And grants from abroad, and fees. || NON-TAX REVENUE: INTEREST · DIVIDENDS AND PROFITS · fees · external grants
 Among these the profits are the largest. || Dividends and profits 3.91 of 6.66 lakh crore
 The exam likes to put a stranger among them. Interest, dividends, customs, grants from abroad. Which one is not non-tax revenue? || Interest · dividends · customs · external grants: which is NOT non-tax revenue? || 9
@@ -41,7 +41,7 @@ Now the other way round. Corporation tax, GST cess, excise, receipts of the Unio
 The receipts of the Union Territories. || UNION TERRITORIES' receipts
 And there is a payment that goes from the Centre to the States, because they had lost tax through GST. It is called GST compensation. For whom is it an income? || GST COMPENSATION: whose income? || 6
 For the States, not for the Centre. || STATES, not the Centre
-No tax without a law, by the way. That is Article two hundred and sixty-five. || No tax without law: ARTICLE 265
+Before we move on from taxes, remember one key constitutional rule: the government cannot collect any tax without a law, which is Article two hundred and sixty-five. || No tax without law: ARTICLE 265
 ## Money that comes in: capital
 And if it must be given back, or if something was sold for it? Then it is a capital receipt. || CAPITAL RECEIPT: creates a debt, or an asset leaves
 The largest is borrowing. The government gets it today, and must pay it back tomorrow. || BORROWINGS: must be repaid = DEBT receipt
@@ -60,22 +60,22 @@ Salaries, pensions, subsidies, and above all interest. Interest alone is fourtee
 If it builds a bridge, the bridge stays. That is capital expenditure. || CAPITAL EXPENDITURE: creates an asset or reduces a debt
 Paying back an old loan is also capital, because the debt gets smaller. And a loan to a State is, because the State now owes us something. || Also: REPAYING a loan · LENDING to States
 Put them together. Forty-one lakh crore is revenue, and twelve lakh crore is capital. In all fifty-three lakh crore, about thirteen and a half per cent of the GDP. || Budget 2026-27: revenue 41.25 + capital 12.22 = 53.47 lakh crore, 13.6% of GDP
-Now something fine. The Centre gives a State a grant to build a road. For the Centre the money is gone, so it is revenue. But the road stands there. || GRANT to a State for a ROAD: revenue in the books, but an asset exists
+Now look at one subtle case. The Centre gives a State a grant to build a road. For the Centre the money is gone, so it counts as revenue expenditure, yet the road stands there. || GRANT to a State for a ROAD: revenue in the books, but an asset exists
 So they add these grants to the capital expenditure, and call it effective capital expenditure. || EFFECTIVE CAPITAL EXPENDITURE = CAPITAL EXPENDITURE + GRANTS for creating capital assets
 Twelve point two lakh crore in capital spending, and four point nine lakh crore in grants. How much is that together, roughly? || 12.22 + 4.93 = ? || 12
 Seventeen point one five lakh crore. || 17.15 lakh crore
 Paying interest, and paying back the loan. Which one is revenue? || Interest paid · loan repaid: which is REVENUE expenditure? || 7
 The interest. || INTEREST
 ## How it becomes law
-The ministries first ask for their money. That is called the Demands for Grants, and the Lok Sabha votes on them. || DEMANDS FOR GRANTS (Article 113): VOTED
-Some things may be talked about, but not voted. They are charged on the Fund, the pay of the President for example. || CHARGED expenditure: discussed, NOT voted
+Now that you know how spending is classified, how does Parliament approve it? First, the ministries ask for their money through Demands for Grants, and the Lok Sabha votes on them. || DEMANDS FOR GRANTS (Article 113): VOTED
+Some expenses can be discussed in Parliament, but not voted on. They are charged on the Consolidated Fund, meaning they are paid automatically, like the pay of the President. || CHARGED expenditure: discussed, NOT voted
 Then comes the Appropriation Bill. Only with it does the box open, and the money may go out. || APPROPRIATION BILL (Article 114): opens the Consolidated Fund
 And the Finance Bill is the other side. It says what taxes will be paid. || FINANCE BILL: the TAX proposals
 If the year begins and nothing is passed yet, Parliament allows a small part, so that salaries can be paid. This is the vote on account. || VOTE ON ACCOUNT (Article 116): advance money until the budget is passed
 The box opens with which bill, the Finance Bill or the Appropriation Bill? || Money OUT of the Fund: which bill? || 6
 The Appropriation Bill. || APPROPRIATION BILL
 ## What is gone
-Nathu's father sold tea at the station for forty years, and he still asks when the railway budget comes. It does not come any more. || The old RAILWAY BUDGET
+Before we practise, two old budget practices are now gone. Nathu's father sold tea at the station for forty years, and he still asks when the railway budget comes, because it does not come separately any more. || The old RAILWAY BUDGET
 From nineteen twenty-four the railway had its own budget. It was only a custom, no law asked for it. Since twenty seventeen it is one part of the big one. || Separate since 1924 (a convention) → MERGED from 2017-18
 Before, the railway asked Parliament with sixteen demands, and now with one. || Demands for Grants of Railways: 16 → 1
 And a second thing is gone. Expenditure used to be split into Plan and Non-Plan. || PLAN and NON-PLAN expenditure

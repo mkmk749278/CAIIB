@@ -1,0 +1,125 @@
+# A02 · "Twenty-nine numbers on a wall" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: A1.4 (accounting standards: who makes them, who must follow them, the full list).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · rules as on 31 December 2026". Companies (Accounting Standards) Rules, 2021.
+- Story: Porunai Bank, Tenkasi: the staircase with 29 steps to the hill temple at Thirumalai Kovil: Thenmozhi, Ponnusamy, Zakira; auditor Mr Ganapathy. Case: Hanumanadhi Commercial Bank, Alangulam: Rajeswari, Nazeer.
+- Greeting / goodbye: fresh for A02.
+===
+## Opening
+Shoes off, please, and count with me as we climb. This stairway to the hill temple is perfect for us, because we need twenty-nine steps. || JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026
+Yesterday Sankari asked, who writes the rules so that the bank can compare two books? The rules are called accounting standards, and the Institute of Chartered Accountants of India writes them. We call it I-C-A-I. || ACCOUNTING STANDARDS · written by the INSTITUTE OF CHARTERED ACCOUNTANTS OF INDIA (ICAI)
+They are numbered from one to twenty-nine. This list is the most asked point of the whole module, about fifty past questions. Most of them say, match the number with the name. || AS 1 to AS 29 · "match the number with the name"
+So first we see who makes a standard into law, and who must follow it. Then we climb the twenty-nine steps, in small groups, with a little story for each. || 1. Who makes them 2. Who must follow 3. The 29 steps
+## From a draft to a law
+Our auditor, Mr Ganapathy, is climbing with us. He explains it like this. A standard is a rule for writing one kind of thing, for example stock, or a building. || ACCOUNTING STANDARD: the rule for recording and showing ONE kind of item
+So all firms do it in the same way, and nobody can choose what looks nice. || Purpose: COMPARABLE and TRANSPARENT, not what the manager likes
+Three bodies are at work. The first is the Accounting Standards Board inside the institute. It writes the draft. || 1. ACCOUNTING STANDARDS BOARD of ICAI: WRITES the draft
+The second checks it, and also watches that companies obey. It is the National Financial Reporting Authority, N-F-R-A. || 2. NATIONAL FINANCIAL REPORTING AUTHORITY (NFRA): examines, RECOMMENDS, and ENFORCES
+The third makes it law. That is the central government, under section one hundred and thirty-three of the Companies Act. || 3. CENTRAL GOVERNMENT: NOTIFIES, section 133 of the Companies Act, 2013
+So write, check, notify. The institute alone cannot bind a company. || WRITE (ICAI) → CHECK (NFRA) → NOTIFY (government)
+Who writes the draft of an accounting standard? || Writes the draft? || 6
+The Accounting Standards Board of the institute. || ACCOUNTING STANDARDS BOARD, ICAI
+And who makes it binding for companies? || Makes it binding for companies? || 6
+The central government. || CENTRAL GOVERNMENT, section 133
+## Who must follow, and which set?
+Now that we know who makes them, who must obey? Every company. But only for things that are material, that means big enough to matter. A box of pins is not material. || FOR COMPANIES · only for MATERIAL items
+Then there is a second set, for large companies. It is called Indian Accounting Standards, and the short name is Ind A-S. It is close to the rules of the world. || SECOND SET for large companies: INDIAN ACCOUNTING STANDARDS (Ind AS)
+We have a class of our own for it. Today only three points. Once a company has changed to Ind A-S, it can never go back, even if it becomes small. || Ind AS: once chosen, NO WAY BACK
+A company on the small exchange, the S-M-E exchange, need not change. || SME-listed company: Ind AS NOT compulsory
+And banks and insurers have their own timetable, from the Reserve Bank and from the insurance regulator. || BANKS: timetable from RBI · INSURERS: from IRDAI
+Banks also have a form of their own for the balance sheet, from the Banking Regulation Act, and not the general form for companies. || BANKS: form of the BANKING REGULATION ACT, not Schedule III
+A company has changed to Ind A-S, and now its net worth has fallen. May it go back to the old set? || Net worth has fallen: back from Ind AS? || 6
+No. || NO
+Who tells the banks when to use Ind A-S? || Banks and Ind AS: who decides? || 6
+The Reserve Bank. || RBI
+## Steps one to ten
+Now we climb. I say the number and the name, and you imagine Sankari's shop, as if it had become a company. || Imagine Sankari's shop as a company
+One. She first says how she keeps her books. Accounting policies. || AS 1: DISCLOSURE OF ACCOUNTING POLICIES
+Two. She counts the jars on the shelf. Inventories, that is stock. || AS 2: VALUATION OF INVENTORIES
+Three. She looks into the cash box. Cash flow statements. || AS 3: CASH FLOW STATEMENTS
+Four. The year is over, and next week the store burns. Events after the balance sheet date. || AS 4: CONTINGENCIES AND EVENTS AFTER THE BALANCE SHEET DATE
+Five. She finds a mistake from last year. Net profit, prior period items, and changes in policies. || AS 5: NET PROFIT OR LOSS, PRIOR PERIOD ITEMS, CHANGES IN POLICIES
+So one to five is policy, stock, cash, after, mistakes. || 1 policy · 2 stock · 3 cash · 4 after the date · 5 last year's mistakes
+Six is empty. It was depreciation, and it has moved into ten. || AS 6: WITHDRAWN, moved into AS 10
+Seven. A builder builds her a shed. Construction contracts. || AS 7: CONSTRUCTION CONTRACTS
+Eight is empty as well. It was research, and it has moved into twenty-six. || AS 8: WITHDRAWN, moved into AS 26
+Nine. She sells. Revenue recognition. || AS 9: REVENUE RECOGNITION
+Ten. She buys a machine. Property, plant and equipment, with depreciation inside. || AS 10: PROPERTY, PLANT AND EQUIPMENT (with depreciation)
+Two steps are missing, six and eight. So how many standards are in force? Twenty-nine minus two, that is twenty-seven. || 29 − 2 = 27 standards in force
+Which number is for the valuation of inventories? || Valuation of inventories: AS? || 6
+Two. || AS 2
+Which number is for cash flow statements? || Cash flow statements: AS? || 6
+Three. || AS 3
+A-S nine. What is it about? || AS 9? || 6
+Revenue recognition. || REVENUE RECOGNITION
+Which two numbers are withdrawn? || Withdrawn: which two? || 7
+Six and eight. || AS 6 · AS 8
+## Steps eleven to twenty
+Catch your breath, there is a bench here. Then the next ten. Now the shop deals with the outside world. || AS 11 to AS 20
+Eleven. She sells to Singapore and gets dollars. Foreign exchange rates. || AS 11: EFFECTS OF CHANGES IN FOREIGN EXCHANGE RATES
+Twelve. The government gives her a subsidy. Government grants. || AS 12: GOVERNMENT GRANTS
+Thirteen. She puts spare money into bonds. Investments. || AS 13: INVESTMENTS
+Fourteen. She joins with another firm. Amalgamations. || AS 14: AMALGAMATIONS
+Fifteen. She pays gratuity to her helper. Employee benefits. || AS 15: EMPLOYEE BENEFITS
+Sixteen. She pays interest to us. Borrowing costs. || AS 16: BORROWING COSTS
+Seventeen. Pickles here, papad there, she shows them apart. Segment reporting. || AS 17: SEGMENT REPORTING
+Eighteen. She buys the limes from her own brother. Related party disclosures. || AS 18: RELATED PARTY DISCLOSURES
+Nineteen. She rents a van for five years. Leases. || AS 19: LEASES
+Twenty. How much profit falls on one share? Earnings per share. || AS 20: EARNINGS PER SHARE
+The trap here is twelve and eighteen. Twelve is the government, eighteen is the relatives. || TRAP: 12 = GOVERNMENT GRANTS · 18 = RELATED PARTIES
+Which number is for leases? || Leases: AS? || 6
+Nineteen. || AS 19
+A-S sixteen. What is it about? || AS 16? || 6
+Borrowing costs. || BORROWING COSTS
+Somebody writes, A-S eighteen is government grants. Right or wrong? || "AS 18: government grants": right or wrong? || 6
+Wrong. That is twelve. || WRONG: AS 12
+Which number is for employee benefits? || Employee benefits: AS? || 6
+Fifteen. || AS 15
+## Steps twenty-one to twenty-nine
+The bell is already near. The last nine are for a large group of companies. || AS 21 to AS 29
+Twenty-one. A mother company and its subsidiaries in one statement. Consolidated financial statements. || AS 21: CONSOLIDATED FINANCIAL STATEMENTS
+Twenty-two. Taxes on income. || AS 22: TAXES ON INCOME
+Twenty-three. A firm in which she has a large say, but no control. Associates. || AS 23: INVESTMENTS IN ASSOCIATES
+Twenty-four. She closes the papad business. Discontinuing operations. || AS 24: DISCONTINUING OPERATIONS
+Twenty-five. A report in the middle of the year. Interim financial reporting. || AS 25: INTERIM FINANCIAL REPORTING
+Twenty-six. Things that you cannot touch, a patent or software. Intangible assets. || AS 26: INTANGIBLE ASSETS
+Twenty-seven. A business together with a partner. Joint ventures. || AS 27: JOINT VENTURES
+Twenty-eight. The machine is worth much less than the books say. Impairment of assets. || AS 28: IMPAIRMENT OF ASSETS
+Twenty-nine. A customer goes to court against her, and perhaps she must pay. Provisions and contingent liabilities. || AS 29: PROVISIONS, CONTINGENT LIABILITIES, CONTINGENT ASSETS
+Is there a standard for the debt-equity ratio? No. Ratios have no standard of their own. || NO standard for RATIOS such as debt-equity
+Which number is for intangible assets? || Intangible assets: AS? || 6
+Twenty-six. || AS 26
+A-S twenty-nine. What is it about? || AS 29? || 6
+Provisions and contingent liabilities. || PROVISIONS, CONTINGENT LIABILITIES
+Which number is for consolidated statements? || Consolidated statements: AS? || 6
+Twenty-one. || AS 21
+## Alangulam, Hanumanadhi Commercial Bank
+Now let us test the numbers with real sentences. In Alangulam, Nazeer reads from the report of a textile company at Hanumanadhi Commercial Bank, and Rajeswari says the number. || Hanumanadhi Commercial Bank, Alangulam
+We bought yarn from a firm of the managing director's wife. Which standard? || Bought from the director's wife: AS? || 7
+Eighteen, related parties. || AS 18
+The yarn in the store has been counted and valued. Which standard? || Yarn in the store: AS? || 6
+Two, inventories. || AS 2
+We received a subsidy for new looms. Which standard? || Subsidy for looms: AS? || 6
+Twelve, government grants. || AS 12
+Our export bills are in dollars. Which standard? || Export bills in dollars: AS? || 6
+Eleven, foreign exchange rates. || AS 11
+## Five questions, the way the paper asks them
+We are at the top, and the wind is cool. Five questions with the bell in our ears. First. How many accounting standards are in force today? || 1. How many in force? || 6
+Twenty-seven. || 27
+Second. A-S one, A-S three, A-S ten, A-S nineteen. What are they? || 2. AS 1 · 3 · 10 · 19? || 14
+Policies, cash flow, property plant and equipment, leases. || POLICIES · CASH FLOW · PROPERTY, PLANT · LEASES
+Third. A-S seven, twelve, twenty-six. What are they? || 3. AS 7 · 12 · 26? || 12
+Construction contracts, government grants, intangible assets. || CONSTRUCTION · GRANTS · INTANGIBLES
+Fourth. Where has the old standard for depreciation gone? || 4. Depreciation, old AS 6: now in? || 6
+Into A-S ten. || AS 10
+Fifth. A firm follows the notified rules even though the manager would like it otherwise. What do we call these rules? || 5. Notified rules above the manager's wish: called? || 8
+Accounting standards. || ACCOUNTING STANDARDS
+## From memory
+Now we walk down, and you say the names while I say the numbers. One, two, three, four, five? || M: WRITE ICAI → CHECK NFRA → NOTIFY government, s. 133 · 27 in force → 1 policies 2 stock 3 cash flow 4 after date 5 prior period 7 construction 9 revenue 10 property → 11 forex 12 grants 13 investments 14 amalgamation 15 staff 16 borrowing 17 segment 18 related 19 leases 20 per share → 21 group 22 tax 23 associates 24 closing 25 interim 26 intangible 27 joint 28 impairment 29 provisions || 15
+Policies, stock, cash flow, events after the date, and last year's mistakes. || AS 1 · 2 · 3 · 4 · 5
+Eleven, twelve, sixteen, eighteen, nineteen? || 11 · 12 · 16 · 18 · 19? || 15
+Foreign exchange, grants, borrowing costs, related parties, leases. || FOREX · GRANTS · BORROWING · RELATED · LEASES
+Tonight, write the numbers on a paper and hang it near your mirror. It takes one week, and then these marks belong to you for ever. || One week near the mirror = sure marks
+Mr Ganapathy stops at step number four. He says, this one costs companies more sleep than all the others. The year is closed, and then something happens. || Next: AS 1, 4, 5 and 29
+Must she write it into the old year or into the new one? Look at your feet, please, the steps are smooth. || Old year or new year?

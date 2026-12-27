@@ -57,7 +57,7 @@ Now put our own bank beside it. Exam papers love this comparison. They give you 
 We take deposits from everybody, and we give loans. A merchant bank takes no deposits from the public. || COMMERCIAL: DEPOSITS and LOANS · MERCHANT: NO public deposits
 We are watched by the Reserve Bank. They are watched by SEBI. || COMMERCIAL: RBI · MERCHANT: SEBI
 We earn interest. They earn fees. The books say fund-based and fee-based. || FUND-BASED ↔ FEE-BASED
-We have to do with debt. They bring companies mostly shares, that is equity, and sometimes bonds too. || DEBT ↔ mainly EQUITY
+We deal mainly in debt. They help companies raise mostly shares, that is equity, and sometimes bonds too. || DEBT ↔ mainly EQUITY
 Our customers are Jamna Bai and Nisar. Theirs are companies, funds and governments. || EVERYBODY ↔ COMPANIES, institutions
 We must keep a part of our deposits with the Reserve Bank and in bonds. They have no deposits, so no C-R-R and no S-L-R. || CRR, SLR: only COMMERCIAL banks
 And our danger is that a loan is not repaid. Their danger is a false word in a prospectus. || Risk: BAD LOANS ↔ bad DUE DILIGENCE, lost name
@@ -71,10 +71,10 @@ A commercial bank. || COMMERCIAL
 Who is the regulator of merchant banks, the Reserve Bank or SEBI? || Merchant banks: RBI or SEBI? || 6
 SEBI. || SEBI
 ## The new licence
-For many years the licence was cheap. Then SEBI looked again, and since the third of January twenty twenty-six there are new rules. || NEW RULES since 3 JANUARY 2026
+Now, how does a firm get a merchant banker licence? For many years the licence was cheap. Then SEBI revised the framework, and since the third of January twenty twenty-six there are new rules. || NEW RULES since 3 JANUARY 2026
 Now there are two categories. Category one may do everything. || CATEGORY I: ALL permitted activities
 Category two may do everything except one thing. It may not manage a share issue on the main board, that is the large market for the big companies. || CATEGORY II: all EXCEPT equity issues on the MAIN BOARD
-A small company on the S-M-E platform, or a bond issue, that it may do. || Category II may: SME issues, debt issues
+It may still manage a small company's issue on the S-M-E platform, or a bond issue. || Category II may: SME issues, debt issues
 How much capital do they need? Category one, a net worth of fifty crore. Category two, ten crore. || NET WORTH: Category I Rs 50 CRORE · Category II Rs 10 CRORE
 A part of it must be quickly at hand. This is the liquid net worth, and it is a quarter each time. Twelve and a half crore, and two and a half. || LIQUID NET WORTH: Rs 12.5 CRORE · Rs 2.5 CRORE
 The old figure was five crore. Many books still print it. || OLD: Rs 5 crore
@@ -83,7 +83,7 @@ They also need people. At least two with a professional degree, in finance, law,
 And the registration does not run out. It stays until SEBI suspends or cancels it. || REGISTRATION: PERMANENT, unless suspended or cancelled
 Some old questions speak of four categories. So here they are, once. || OLD RULES: 4 categories, until 1997
 Category one did everything, issue management too. Two could advise, underwrite and co-manage. Three could underwrite and advise. And four could only give advice, and needed no capital. || OLD: I = all · II = co-manager, underwriter, adviser · III = underwriter, adviser · IV = ADVISER only, NIL capital
-Two, three and four were abolished in nineteen ninety-seven. If a question says today, the answer is two categories. || TODAY: only CATEGORY I and CATEGORY II
+Two, three and four were abolished in nineteen ninety-seven, leaving only category one, until SEBI brought in the new two-category system in January twenty twenty-six. So if a question asks about today, the answer is two categories. || TODAY: only CATEGORY I and CATEGORY II
 How much net worth does category one need today? || Category I: net worth today? || 6
 Fifty crore. || Rs 50 CRORE
 A firm has category two. May it manage a large share issue on the main board? || Category II: main-board share issue? || 7
@@ -114,7 +114,7 @@ Twelve and a half crore. || Rs 12.5 CRORE
 Fifth. Savings banker, category one, category two. Which one is not a kind of merchant banker? || 5. Savings banker · Category I · Category II: NOT a merchant banker? || 7
 Savings banker. || SAVINGS BANKER
 ## From memory
-Look at the wall, not at your notes. In what do the two kinds of bank differ? || M: MERCHANT BANK: issue management, underwriting, advice, FEES, SEBI ↔ COMMERCIAL: deposits, loans, INTEREST, RBI, CRR and SLR → HISTORY: Italy, London, Glass-Steagall 1933, repeal 1999 → INDIA: Grindlays 1967, Citibank 1970, SBI 1972, SEBI 1992 → TODAY: Category I 50 crore, liquid 12.5 · Category II 10 crore, liquid 2.5, no main board · permanent || 14
+Look at the wall, not at your notes. How do commercial banks and merchant banks differ? || M: MERCHANT BANK: issue management, underwriting, advice, FEES, SEBI ↔ COMMERCIAL: deposits, loans, INTEREST, RBI, CRR and SLR → HISTORY: Italy, London, Glass-Steagall 1933, repeal 1999 → INDIA: Grindlays 1967, Citibank 1970, SBI 1972, SEBI 1992 → TODAY: Category I 50 crore, liquid 12.5 · Category II 10 crore, liquid 2.5, no main board · permanent || 14
 We take deposits, earn interest, and are under the Reserve Bank. They earn fees and are under SEBI. || DEPOSITS, INTEREST, RBI ↔ FEES, SEBI
 And the two new numbers for net worth? || Net worth: I and II? || 7
 Fifty crore and ten crore. || Rs 50 CRORE · Rs 10 CRORE

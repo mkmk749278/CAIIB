@@ -18,7 +18,7 @@ N002 · The contractor, Mr Solanki, asked Deshraj whether Tawa Bank would lend f
 
 > 1 C: "Bridge: 20 years · deposits: a few months"
 
-N003 · In the last class I said that there is a fifth house, young and very large, and it was made for bridges. It is called NaBFID. We speak it nab-fid.
+N003 · In the last class I told you about a fifth institution, young and very large, built for big projects like bridges. It is called NaBFID, and we pronounce it nab-fid.
 
 > 1 C: "NaBFID"
 
@@ -94,7 +94,7 @@ N020 · And for money from abroad there is a whole town, GIFT City in Gandhinaga
 
 > 1 C: "GIFT CITY, GANDHINAGAR, GUJARAT: first INTERNATIONAL FINANCIAL SERVICES CENTRE (IFSC)"
 
-N021 · The options offer Ahmedabad and Mumbai too.
+N021 · In the exam, the wrong options often list Ahmedabad and Mumbai to confuse you, so remember Gandhinagar.
 
 > 1 C: "NOT Ahmedabad, NOT Mumbai"
 
@@ -118,7 +118,7 @@ N026 · Debt. Infrastructure debt fund.
 
 > 1 C: "INFRASTRUCTURE DEBT FUND"
 
-N027 · In which town stands GIFT City?
+N027 · In which city is GIFT City located?
 
 > 1 C: "GIFT City: town?" · H: 6 s
 
@@ -144,7 +144,7 @@ N032 · In the government it belongs to the Ministry of Finance, not to the mini
 
 > 1 C: "Ministry of FINANCE"
 
-N033 · Why was it built? Because in India there was nobody who gives enough money for so long a time.
+N033 · Why was it built? Because nobody in India could lend enough money for such a long time.
 
 > 1 C: "Problem: too little LONG-TERM money for infrastructure"
 
@@ -210,7 +210,7 @@ N048 · For this it takes a small fee, at most zero point one per cent. That is 
 
 > 1 C: "Guarantee fee: at most 0.1%"
 
-N049 · It may also pay back what the house loses when the dollar goes up.
+N049 · The government may also cover any loss NaBFID faces if the dollar becomes costlier.
 
 > 1 C: "+ may reimburse the cost of hedging against currency moves"
 
@@ -286,7 +286,7 @@ N066 · The managing director does the daily work. This one is appointed by the 
 
 > 1 C: "MANAGING DIRECTOR + up to 3 deputies: by the BOARD"
 
-N067 · The shareholders may choose up to three.
+N067 · The shareholders may choose up to three directors.
 
 > 1 C: "Up to 3 elected by SHAREHOLDERS"
 
@@ -298,7 +298,7 @@ N069 · Who appoints these independent ones? Many say the government. No, the bo
 
 > 1 C: "Appointed by the BOARD, on advice of its Nomination and Remuneration Committee"
 
-N070 · Do the banking laws hold here? Only those parts that the government has named for it.
+N070 · One more governance point: regular banking laws do not apply to NaBFID automatically, only the specific provisions that the government notifies for it.
 
 > 1 C: "Banking Regulation Act, RBI Act: as far as the GOVERNMENT NOTIFIES"
 
@@ -320,7 +320,7 @@ N074 · The board.
 
 ## Bhandara, Kanhan Commercial Bank
 
-N075 · Far from the noise, in Bhandara, a sun power firm has a plan for eighteen years. At Kanhan Commercial Bank Shirin reads it aloud, and Raghav stops her four times.
+N075 · Far from the noise, in Bhandara, a solar power firm has a plan for eighteen years. At Kanhan Commercial Bank Shirin reads it aloud, and Raghav stops her four times.
 
 > 1 C: "Kanhan Commercial Bank, Bhandara: solar plant, 18 years"
 
@@ -358,7 +358,7 @@ N083 · An infrastructure debt fund.
 
 ## Five questions, the way the paper asks them
 
-N084 · The men have a tea break, so it is quiet, and I ask quickly. First. In which year was NaBFID set up?
+N084 · Back at the bridge, the workers have a tea break, so let us do five quick revision questions while it is quiet. First. In which year was NaBFID set up?
 
 > 1 C: "1. NaBFID: year?" · H: 6 s
 

@@ -106,7 +106,7 @@ N023 · There are also debentures that must be converted.
 
 > 1 C: "3. COMPULSORILY CONVERTIBLE DEBENTURES"
 
-N024 · Then an unusual thing, a conditional loan. It has no fixed interest. The company pays a part of its sales, as soon as it sells something.
+N024 · Then an unusual instrument, a conditional loan. It has no fixed interest; instead, the company pays a royalty on its sales as soon as it starts selling.
 
 > 1 C: "4. CONDITIONAL LOAN: no interest, a ROYALTY on sales"
 
@@ -178,7 +178,7 @@ N040 · The second is that a large company buys the whole firm.
 
 > 1 C: "2. SALE to a company, MERGER"
 
-N041 · The third is that another fund buys his part.
+N041 · The third exit is a secondary sale, where another fund buys the investor's stake.
 
 > 1 C: "3. SECONDARY SALE: to another fund"
 
@@ -186,7 +186,7 @@ N042 · In the fourth way the founders buy back his shares themselves.
 
 > 1 C: "4. BUYBACK by the PROMOTERS"
 
-N043 · And the sad way, the company is closed, and he writes his money off.
+N043 · And the fifth is the sad way, liquidation, where the company is closed and the investor writes the money off.
 
 > 1 C: "5. LIQUIDATION, write-off"
 
@@ -194,11 +194,11 @@ N044 · If the options are public issue, merger and buyback, then all of them ar
 
 > 1 C: "TRAP: "all of these" is often RIGHT"
 
-N045 · Two rights belong here. Suppose the fund has a buyer for the whole firm, but a small owner refuses. The fund may drag him along.
+N045 · Two exit rights belong here. Suppose the fund has a buyer for the whole firm, but a small shareholder refuses; the fund uses its drag-along right to bring him along.
 
 > 1 C: "DRAG-ALONG: the small owner MUST sell too"
 
-N046 · And the other way round. If the founders sell, the fund may say, take me along at the same price.
+N046 · And the other way round is the tag-along right. If the founders sell, the fund can say, take me along at the same price.
 
 > 1 C: "TAG-ALONG: the investor MAY sell too, same price"
 
@@ -236,7 +236,7 @@ N054 · Category one has funds that are useful for the country. Venture capital,
 
 > 1 C: "CATEGORY I: VENTURE CAPITAL · SME · INFRASTRUCTURE · SOCIAL · ANGEL"
 
-N055 · Category two is what is left between. Private equity and debt funds.
+N055 · Category two covers funds that do not fall into category one or three, such as private equity funds and debt funds.
 
 > 1 C: "CATEGORY II: PRIVATE EQUITY · DEBT FUNDS"
 

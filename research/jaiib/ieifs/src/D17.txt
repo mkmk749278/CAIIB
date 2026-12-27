@@ -43,7 +43,7 @@ Index futures. || INDEX FUTURES
 Which committee prepared derivatives on shares? || Committee for share derivatives? || 7
 The L. C. Gupta Committee. || L. C. GUPTA
 ## What can it live from?
-Nearly everything that has a clear price. We put it into two baskets. || UNDERLYING: anything with a clear PRICE
+Now, what can be the underlying of a derivative? Nearly everything that has a clear price. We put them into two baskets. || UNDERLYING: anything with a clear PRICE
 In the first basket are financial things. Shares, a share index, bonds, interest rates, currencies. || FINANCIAL: shares, index, bonds, INTEREST RATES, CURRENCIES
 Also the danger that somebody does not pay. That is called credit risk. || CREDIT RISK: a borrower does not pay
 In the second basket are goods. Wheat, cotton, gold, silver, oil. || COMMODITIES: wheat, cotton, GOLD, SILVER, crude OIL
@@ -55,7 +55,7 @@ Yes. || YES: COMMODITY
 Currency futures, gold futures. Which one is a financial derivative? || Currency futures or gold futures: FINANCIAL? || 6
 Currency futures. || CURRENCY FUTURES
 ## Where is it traded?
-There are two places. On an exchange, or directly between two parties, over the counter. || EXCHANGE-TRADED ↔ OVER THE COUNTER (OTC)
+Where are derivatives traded? In two places: on an exchange, or directly between two parties, over the counter. || EXCHANGE-TRADED ↔ OVER THE COUNTER (OTC)
 Think of clothes. On the exchange you buy a shirt in a fixed size. Over the counter a tailor makes one for you. || EXCHANGE: STANDARD sizes · OTC: made to MEASURE
 On the exchange the clearing corporation stands between the two. If one cannot pay, it pays. Over the counter you carry this risk yourself. || EXCHANGE: CLEARING CORPORATION guarantees · OTC: COUNTERPARTY RISK
 On the exchange you give a security deposit first, the margin. And every evening gains and losses are settled. || EXCHANGE: MARGIN + DAILY settlement (MARK TO MARKET)
@@ -66,7 +66,7 @@ Exchange-traded. || EXCHANGE-TRADED
 Where do you have the risk that your partner does not pay? || Partner may not pay: exchange or OTC? || 6
 Over the counter. || OTC
 ## Who uses it, and why?
-Three kinds of people meet here. Halke exports soya cake and fears a falling dollar. He wants to sleep well. He is a hedger. || HEDGER: has a real risk, wants to REDUCE it
+Who uses derivatives? Three kinds of people meet here. Halke exports soya cake and fears a falling dollar. He wants to sleep well, so he is a hedger. || HEDGER: has a real risk, wants to REDUCE it
 A man in Indore has no export at all. He only thinks that the dollar will rise, and bets on it. He is a speculator. || SPECULATOR: no real exposure, BETS on a price
 Do not despise him. He takes the risk that Halke wants to give away. || He takes over risk and brings LIQUIDITY
 And the third sees two different prices for the same thing, and buys and sells in the same second. The arbitrageur. || ARBITRAGEUR: buys and sells AT THE SAME TIME, no risk
@@ -80,9 +80,9 @@ A speculator. || SPECULATOR
 Which is a disadvantage of these markets, price discovery or too much speculation? || Disadvantage: price discovery or speculation? || 7
 Too much speculation. || SPECULATION
 ## Four kinds
-Now the family. A forward is made to measure between two parties. Both must fulfil it. || FORWARD: OTC, made to measure, BOTH must perform
+Now let us meet the four kinds of derivatives. First, a forward is customised between two parties, and both must fulfil it. || FORWARD: OTC, made to measure, BOTH must perform
 A future is the same thing in a standard size, on an exchange. || FUTURE: EXCHANGE, STANDARD
-If somebody writes that a future can be adjusted to your wishes, it is wrong. That is a forward. || TRAP: futures are NOT customisable
+If an exam option says a future can be customised to your needs, it is wrong. That is a forward. || TRAP: futures are NOT customisable
 A swap is an exchange of payments, again and again, for example fixed interest against floating. || SWAP: exchange of PAYMENT STREAMS
 And an option is different. The buyer has a right, but no duty. Only the seller has a duty. || OPTION: BUYER has a RIGHT, no duty · SELLER has the DUTY
 In the first three, gain and loss are equally open for both sides. The books say linear. The option is not linear, because the buyer can only lose what he paid for it. || LINEAR: forward, future, swap · NON-LINEAR: OPTION, buyer loses only the PREMIUM

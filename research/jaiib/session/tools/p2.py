@@ -1,6 +1,6 @@
 import re,sys,glob
 for n in sys.argv[1:]:
-    f=glob.glob(f'.cache/lis/*LISTEN_{n}__*')
+    f=glob.glob(f".cache/lis/*{__import__('os').environ.get('P','IEIFS')}_LISTEN_{n}__*")
     if not f: print('##',n,'none'); continue
     t=open(f[0]).read().replace('**','').replace('\\',''); print('\n##',n,re.findall(r'Gemini \d',t[:80]))
     i=t.rfind('Part 2'); t=t[i:]

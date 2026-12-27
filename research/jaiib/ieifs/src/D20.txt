@@ -59,12 +59,12 @@ The buyer. || BUYER
 ## How much, and at what price?
 How much does Asif get at once? Usually up to eighty per cent. || ADVANCE: up to 80%
 Of ten lakh he has eight on Friday. Saturday is saved. || 10 lakh × 80% = Rs 8 LAKH
-The other twenty stay with the factor until the customer has paid. They cover returned goods and disputes. || 20% kept as MARGIN, paid later
-He pays two things for it. Interest on the money that he had early. And a fee for the work. || COST: 1. DISCOUNT CHARGE (interest) 2. SERVICE FEE
+The remaining twenty per cent stays with the factor until the customer pays, to cover returned goods or disputes. || 20% kept as MARGIN, paid later
+He pays two things for it: a discount charge, which is interest on the money he got early, and a service fee for the collection and ledger work. || COST: 1. DISCOUNT CHARGE (interest) 2. SERVICE FEE
 Let us calculate. Eight lakh for ninety days at twelve per cent. || 8 lakh · 12% · 90 days
 For a year it would be ninety-six thousand. A quarter of a year is twenty-four thousand. || 8,00,000 × 12% = 96,000 · ÷ 4 = Rs 24,000
 And the fee, say one per cent of the invoice, ten thousand. Together thirty-four thousand. || Fee 1% of 10 lakh = 10,000 · total Rs 34,000
-Without recourse the fee is higher, because the factor carries the danger. || WITHOUT RECOURSE: HIGHER fee
+Without recourse the fee is higher, because the factor carries the risk of default. || WITHOUT RECOURSE: HIGHER fee
 What if the customer is late? Ninety days after the due date the bank must count it as a bad asset, an N-P-A. || Not paid 90 DAYS after the due date: NPA
 And how does the factor know that Asif has not sold the same bill twice? He looks into a central register, CERSAI. || CERSAI: register, against DOUBLE financing
 An invoice is for fifty lakh. How much can be paid in advance at most? || Invoice 50 lakh: advance up to? || 8
@@ -80,7 +80,7 @@ And one in Kenya, the import factor. He knows the customer, vouches for him, and
 This is the two-factor system, or dual factoring. Now there are four parties. || TWO-FACTOR SYSTEM (DUAL FACTORING): 4 PARTIES
 The bank's risk is then the import factor, no longer the customer. || Exposure: on the IMPORT FACTOR
 And if the import factor himself does not pay? Then the export factor has the loss. || Import factor fails → EXPORT FACTOR bears it
-There are simpler ways. In the single-factor system the export factor does nearly all the work. The import factor comes in only when the customer does not pay. || SINGLE-FACTOR SYSTEM: import factor only if the buyer DEFAULTS
+There are simpler ways. In the single-factor system, one factor, the export factor, handles almost everything day to day, and an import factor steps in only if the customer defaults. || SINGLE-FACTOR SYSTEM: import factor only if the buyer DEFAULTS
 And in direct import factoring Asif deals straight with the factor in Kenya. There is no export factor. || DIRECT IMPORT FACTORING: only the factor in the BUYER's country
 How many parties are there in the two-factor system? || Two-factor system: parties? || 6
 Four. || 4: SELLER · BUYER · EXPORT FACTOR · IMPORT FACTOR
@@ -92,7 +92,7 @@ In the single-factor system. || SINGLE-FACTOR
 Deshraj says, we have done this since I was young. We discount bills. Is it not the same? || BILL DISCOUNTING: the same?
 No. In discounting there is one bill, and one loan against it. We give the full amount, minus the interest. || BILL DISCOUNTING: ONE bill · 100% minus discount
 Factoring goes on and on, for all bills of a seller. And it gives about eighty per cent. || FACTORING: CONTINUOUS · about 80%
-In discounting we only give money. The factor also keeps the books and collects. || DISCOUNTING: only FINANCE · FACTORING: + LEDGER + COLLECTION
+In bill discounting we only lend money. The factor also maintains the sales ledger and collects from customers. || DISCOUNTING: only FINANCE · FACTORING: + LEDGER + COLLECTION
 And in discounting the bank can nearly always come back to the seller. || DISCOUNTING: usually WITH RECOURSE
 Look what Asif has gained. Quick money, no new mortgage, and nobody in his workshop has to phone customers any more. || BENEFITS: quick cash · no mortgage · no collection work
 Who also keeps the sales ledger, the bank that discounts or the factor? || Keeps the sales ledger: which one? || 6

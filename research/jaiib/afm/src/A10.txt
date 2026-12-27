@@ -1,0 +1,99 @@
+# A10 · "The floor under the house" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: A2.1 and A2.2 (accounting concepts; going concern and business entity).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · rules as on 31 December 2026". Companies (Accounting Standards) Rules, 2021 (AS 1).
+- Story: Porunai Bank, Tenkasi: Sankari's new workshop is being built: Thenmozhi, Ponnusamy, Zakira; Sankari, mason Arockiam. Case: Kallar Commercial Bank, Theni: Vasuki, Rafiq.
+- Greeting / goodbye: fresh for A10.
+===
+## Opening
+Walk on the planks only, please, because the cement is wet. Sankari is building a real workshop now, and Arockiam the mason has just finished the floor. || JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026
+Nobody will see this floor later. But if it is crooked, every wall is crooked. In accounting there is such a floor too. || The FLOOR nobody sees
+Thenmozhi asked in the evening, why do we write a building at its old price? The answer lies in this floor. It is made of a few simple ideas, and they are called accounting concepts and conventions. || ACCOUNTING CONCEPTS and CONVENTIONS
+More than a hundred past questions stand on this floor. Most of them tell a little story and ask, which concept is it? So we will do the same. || The exam: a short STORY → which CONCEPT?
+We take them in two groups, those that help when you write, and those that help when you report. And at the end two of them once more, slowly. || 1. When you WRITE 2. When you REPORT 3. ENTITY and GOING CONCERN again
+## When you write: four concepts
+We begin with the ideas for the notebook. Yesterday Sankari took five hundred rupees from the box and bought a saree. Is this a cost of the pickle business? || Rs 500 from the box for a saree
+No. Sankari is one person, and her business is another one, at least in the books. This is the business entity concept. || BUSINESS ENTITY: the owner and the business are SEPARATE
+So the saree is not a cost. It is a drawing. || Private use = DRAWINGS
+Second. Her new workshop stands beside the temple, and everybody admires the place. We write only what the land cost. Honour and beauty cannot be written in rupees. || MONEY MEASUREMENT: only what can be put in MONEY
+For the same reason her clever helper is not in the balance sheet. || Staff, skill, loyalty, prestige: NOT recorded
+Third. She bought the land for three lakh. The neighbour says, it is worth five. We write three. This is the cost concept. || COST CONCEPT: the price PAID, plus the cost to make it ready
+A gain that is only in the air does not count. And we write only what has already happened, with a bill as proof. || Unrealised gains: ignored · HISTORICAL RECORD: past events with proof
+Fourth. Every deal has two sides. The land comes, the money goes. This is the dual aspect, and we will give it a class of its own. || DUAL ASPECT: every transaction has TWO sides
+These four belong to the recording stage. Entity, money, cost, two sides. || RECORDING STAGE: ENTITY · MONEY · COST · DUAL ASPECT
+A company buys land for its head office and writes the price, but not the fame of the street. Which concept? || Price yes, fame of the street no: which concept? || 8
+Money measurement. || MONEY MEASUREMENT
+A car was bought for ten lakh, and the market price is now higher. At what value is it recorded, and by which concept? || Bought at Rs 10 lakh, market higher: value and concept? || 9
+Ten lakh, the cost concept. || Rs 10 LAKH · COST CONCEPT
+The owner pays his daughter's school fees from the shop. What is it called in the books? || School fees from the shop: called? || 7
+Drawings. || DRAWINGS
+## When you report: time and matching
+The year is over, and now we want to know what came out. For this we need other ideas. A business does not stop by itself, so we cut its life into equal pieces, usually twelve months. || ACCOUNTING PERIOD: life cut into equal pieces, usually 12 MONTHS
+Now Arockiam's question. Sankari paid an insurance of nine thousand rupees for three years. How much of it belongs to this year? || Insurance Rs 9,000 for 3 years: cost of this year?
+Three thousand. The cost must stand in the same year as the income that it helped to earn. This is the matching concept. || MATCHING: costs with the revenue of the SAME period → Rs 3,000
+That is why we have prepaid expenses, outstanding expenses and depreciation. || → PREPAID · OUTSTANDING · DEPRECIATION
+When does a sale count? You know that from the jars. When the goods have become the buyer's, not when the order comes. This is realisation. || REALISATION: revenue when EARNED, not when ordered or paid
+And accrual says, write it when it is earned or owed, even if no cash has moved. || ACCRUAL: when EARNED or OWED
+A firm counts its prepaid and its outstanding expenses at the end of the year. Which concept? || Prepaid, outstanding expenses: which concept? || 7
+Matching. || MATCHING
+A machine lasts ten years, and its cost is spread over ten years. First we cut the life of the firm into years, and this makes it possible. Which concept is that? || Life of the firm cut into years: which concept? || 9
+Accounting period. || ACCOUNTING PERIOD
+## When you report: the good habits
+Four more habits help the reader. We call them conventions. The first is consistency, the same method every year. Otherwise nobody can compare. || CONSISTENCY: the SAME method every year → comparable
+If you change, for a good reason, you tell it and show what it changes. || Change: DISCLOSE the effect
+The second is prudence, also called conservatism. Losses early, gains late. || PRUDENCE (conservatism): expected losses YES, expected gains NO
+The third is full disclosure. The bank must hear everything important, even if it stands only in a footnote. For example, what the investments would bring in the market today. || FULL DISCLOSURE: footnotes, for example MARKET VALUE of investments
+The fourth is materiality. A wall clock for four hundred rupees will hang here for ten years. Do we spread that over ten years? No. It is too small, and we write it off at once. || MATERIALITY: only what could CHANGE a reader's decision · wall clock → cost at once
+There is no fixed amount for it. Four hundred is nothing for a mill, but much for a tea stall. || No fixed amount: depends on the size
+And there is one more, substance over form. Look at what really happens, not only at the paper. In a finance lease the paper says rent, but in truth it is a purchase. || SUBSTANCE OVER FORM: the reality, not only the paper
+So now two groups of three that the exam likes to mix. The assumptions are going concern, consistency, accrual. || 3 ASSUMPTIONS: GOING CONCERN · CONSISTENCY · ACCRUAL
+And when you choose a policy you think of prudence, substance over form, and materiality. || 3 CONSIDERATIONS for choosing a policy: PRUDENCE · SUBSTANCE OVER FORM · MATERIALITY
+A stapler that lasts many years is written off at once. Which concept? || Stapler written off at once: which concept? || 7
+Materiality. || MATERIALITY
+The market value of investments stands in a footnote. Which convention? || Market value in a footnote: which convention? || 8
+Full disclosure. || FULL DISCLOSURE
+Is prudence one of the three fundamental assumptions? || Prudence: a fundamental assumption? || 7
+No. || NO: going concern, consistency, accrual
+## The two big ones once more
+Now the two that come most often. First the business entity again, because something strange follows from it. || BUSINESS ENTITY
+Sankari puts one lakh into her business. For the business this is money from somebody else, so it owes it to her. Her capital is a liability. || Owner's CAPITAL = LIABILITY of the business · owner = a CREDITOR
+The profit belongs to her too, so it is also on that side. And drawings make it smaller. || PROFIT increases capital · DRAWINGS reduce it
+What belongs to her in the end is called the net worth. All assets minus all debts to others. || NET WORTH = TOTAL ASSETS − OUTSIDE LIABILITIES
+And now the going concern. We think that this workshop will go on, and nobody wants to close it. That is why we may write the floor at its cost, a little less each year. || GOING CONCERN: goes on for the FORESEEABLE future → COST minus depreciation
+If she had to close next month, this floor would be worth nothing. Nobody can carry it away. Then other values count. || Closing down → SALE values, and it must be DISCLOSED
+Does it mean that the business makes a profit? No. A firm can lose money for three years and still be a going concern, if the lenders stay. || Losses for some years: can STILL be a going concern
+Under which concept is the owner a creditor of the business? || Owner = creditor: which concept? || 7
+Business entity. || BUSINESS ENTITY
+A firm has made losses for three years, but it goes on, and its machines stand at cost minus depreciation. Which concept? || 3 years of losses, machines at cost less depreciation: which concept? || 9
+Going concern. || GOING CONCERN
+When must a company say something about the going concern? || Going concern: disclose when? || 7
+Only when it is no longer one. || only if NOT followed
+## Theni, Kallar Commercial Bank
+Now let us test the floor with stories, as the paper does. In Theni, Rafiq sits at Kallar Commercial Bank over the books of a cardamom trader, and Vasuki says which concept it is. || Kallar Commercial Bank, Theni
+The trader has a bank account for the shop and another one for the house. Which concept does he follow? || Shop account and house account apart: which concept? || 7
+Business entity. || BUSINESS ENTITY
+He expects that cardamom will rise, and wants to write the gain now. Which convention says no? || Expected gain written now: which convention says NO? || 7
+Prudence. || PRUDENCE
+Every year he shows the figures of two years side by side, always by the same method. Which one is it? || Two years side by side, same method: which concept? || 7
+Consistency. || CONSISTENCY
+He has assets of forty lakh and owes others twenty-five. What is his net worth? || Assets 40 lakh · owes others 25 lakh: net worth? || 9
+Fifteen lakh. || 40 − 25 = Rs 15 LAKH
+## Five questions, the way the paper asks them
+Arockiam is mixing the last bucket, and until then we do five questions. First. Entity, money measurement, cost, going concern. Which one does not belong to the recording stage? || 1. Entity · money · cost · going concern: NOT recording stage? || 9
+Going concern. || GOING CONCERN
+Second. Why are human beings not in the balance sheet? Which concept? || 2. Staff not in the balance sheet: which concept? || 8
+Money measurement. || MONEY MEASUREMENT
+Third. Revenue counts only when cash comes. True or false? || 3. "Revenue only when cash comes": true or false? || 6
+False. It counts when it is earned. || FALSE: when EARNED
+Fourth. Net worth is the total of all buildings and machines. True or false? || 4. "Net worth = buildings + machines": true or false? || 6
+False. It is assets minus debts. || FALSE: ASSETS − OUTSIDE LIABILITIES
+Fifth. A firm changes its depreciation method and shows the effect clearly. Which convention was touched? || 5. New depreciation method, effect shown: which convention? || 8
+Consistency. || CONSISTENCY
+## From memory
+Step back from the wet cement and close your eyes. Which four stones do you need for writing? || M: WRITE: entity · money · cost · dual aspect → REPORT: period · matching · realisation · accrual → HABITS: consistency · prudence · full disclosure · materiality · substance over form → 3 ASSUMPTIONS: going concern, consistency, accrual → CAPITAL = liability · NET WORTH = assets − debts || 14
+Entity, money, cost, two sides. || ENTITY · MONEY · COST · DUAL ASPECT
+Which are the three assumptions? || Three assumptions? || 9
+Going concern, consistency, accrual. || GOING CONCERN · CONSISTENCY · ACCRUAL
+Before we go, Sankari puts her hand on the wall. This wall has two sides, she says, one for me and one for the sun. || Every wall has TWO sides
+That is a good beginning for the next time. Every deal has two sides, and one little equation holds the whole house up. Shoes off at the door, please, you have cement on them. || Two sides, one EQUATION: next

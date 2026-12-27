@@ -52,7 +52,7 @@ N010 · The largest owner is the government with about twenty-eight per cent, th
 
 > 1 C: "Owners: Government 27.57% · SBI 14.32% · LIC 12.20%"
 
-N011 · SIDBI has given its helpers names, and the names are asked. On the website Udyami Mitra a small firm asks once, and many banks see it. The word means friend of the entrepreneur.
+N011 · SIDBI has given its portals and schemes distinct names, and the exam asks for them. On the Udyami Mitra portal, a small firm applies once and many banks can see it, the name means friend of the entrepreneur.
 
 > 1 C: "UDYAMI MITRA: SIDBI's portal, one application, many lenders"
 
@@ -106,7 +106,7 @@ N023 · The law is from nineteen eighty-one, and the work began in eighty-two. I
 
 > 1 C: "Act 1981 · began 1982 · MUMBAI · 100% GOVERNMENT OF INDIA"
 
-N024 · A wrong option says that the Reserve Bank owns it.
+N024 · In the exam, a common wrong option says that the Reserve Bank owns EXIM Bank, so watch out for that.
 
 > 1 C: "NOT owned by RBI"
 
@@ -114,7 +114,7 @@ N025 · It pays for exports, and for imports too. It even pays for trade between
 
 > 1 C: "Finances EXPORTS · IMPORTS · trade between THIRD COUNTRIES"
 
-N026 · It buys machines and lets them on lease. And it refinances banks that give loans for foreign trade.
+N026 · It buys machines and leases them out, and it refinances banks that give loans for foreign trade.
 
 > 1 C: "LEASE and hire purchase of machinery · REFINANCE to banks"
 
@@ -164,7 +164,7 @@ N037 · So on the twelfth of July, nineteen eighty-two, it was cut out of the Re
 
 > 1 C: "Born 12 JULY 1982, carved out of RBI"
 
-N038 · It began with a hundred crore. Since twenty eighteen its capital may go up to thirty thousand crore. In a past answer someone said three hundred, and that is wrong.
+N038 · It began with a hundred crore, and since twenty eighteen its authorised capital can go up to thirty thousand crore. An old answer key says three hundred crore, which is wrong.
 
 > 1 C: "CAPITAL: began with Rs 100 crore · may go up to Rs 30,000 CRORE (2018)"
 
@@ -180,7 +180,7 @@ N041 · It also looks into the books of the co-operative banks in the districts,
 
 > 1 C: "SUPERVISES: State and District Co-operative Banks, REGIONAL RURAL BANKS"
 
-N042 · Look into the books, I say. The rules still come from the Reserve Bank.
+N042 · Notice I said supervise and inspect their books, the rules themselves still come from the Reserve Bank.
 
 > 1 C: "Regulates: RBI · supervises: NABARD"
 
@@ -188,7 +188,7 @@ N043 · And two things that every village knows were thought of here. In ninety-
 
 > 1 C: "SHG-BANK LINKAGE (1992) · model of the KISAN CREDIT CARD"
 
-N044 · Out of which house was NABARD cut?
+N044 · Which institution was NABARD carved out of?
 
 > 1 C: "NABARD was carved out of?" · H: 6 s
 
@@ -218,7 +218,7 @@ N050 · It does not build houses, and gives no loan to you. It gives money to ba
 
 > 1 C: "REFINANCE to banks and housing finance companies"
 
-N051 · For thirty years it was a daughter of the Reserve Bank. In twenty nineteen two things changed, and they went in opposite directions.
+N051 · For thirty years it was a subsidiary of the Reserve Bank. In twenty nineteen two things changed, and they went in opposite directions.
 
 > 1 C: "2019: two changes"
 
@@ -270,7 +270,7 @@ N062 · SIDBI.
 
 ## Leh, Shyok Bank
 
-N063 · High up in Leh the road is closed for months, so Shyok Bank writes many letters. Kunzang dictates, and Vikram asks where each one must go.
+N063 · Now let us test all four institutions with a quick practice drill. High up in Leh, the road is closed for months so Shyok Bank writes many letters; Kunzang dictates them, and Vikram asks where each one should go.
 
 > 1 C: "Shyok Bank, Leh"
 
@@ -308,7 +308,7 @@ N071 · No. It belongs to the government.
 
 ## Five questions, the way the paper asks them
 
-N072 · The train is ten minutes late, so there is time for five. First. What does the S in SMILE mean, small or SIDBI?
+N072 · Back on the platform, the train is ten minutes late, so we have time for five quick revision questions. First. What does the S in SMILE mean, small or SIDBI?
 
 > 1 C: "1. SMILE: S stands for?" · H: 6 s
 

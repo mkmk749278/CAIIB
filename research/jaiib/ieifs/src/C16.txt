@@ -19,7 +19,7 @@ It said more. The loan should help people to earn. At least three quarters of th
 Take no security. Collect without threats. Limit what the company earns on the loan. || NO collateral · NO force in recovery · limits on the lender's margin
 And before you lend, look how much the person already owes. For this there are credit information bureaus, and every such company must be a member. || CREDIT INFORMATION BUREAUS: every MFI a member → no multiple lending
 One question in the paper stretches this to any loan officer. What do you check first? The credit report, and the loans that are already there. || First check: CREDIT REPORT and existing loans
-And another asks how a bank should set money aside for bad loans. Early, by looking at the risk, not only after somebody has stopped paying. || Provisions: look at the RISK early, do not wait for default
+And on that same risk theme, another exam question asks how a bank should set money aside for bad loans: early, by assessing risk in advance, not only after somebody stops paying. || Provisions: look at the RISK early, do not wait for default
 Which committee do we thank for the class NBFC-MFI? || NBFC-MFI: which committee? || 6
 The Malegam committee. || MALEGAM COMMITTEE
 For what kind of work should at least three quarters of the loans be? || At least 75% of loans for? || 7
@@ -42,9 +42,9 @@ Half of it is twelve thousand. That is the wall. || 50% = Rs 12,000
 And what does she pay to the four? Three thousand five hundred, three thousand, two thousand five hundred, and two thousand. Together it is eleven thousand. || 3,500 + 3,000 + 2,500 + 2,000 = Rs 11,000
 So there is room for one thousand more, no more. The fifth man wanted two thousand five hundred a month. He may not lend. || Room: 12,000 − 11,000 = Rs 1,000 · fifth loan needs 2,500 → NO
 Earlier the rule counted the lenders. Not more than two companies for one person. Today it counts what she must pay. || Old: at most 2 companies per borrower · today: the 50% wall
-And how much interest may they take? The Reserve Bank had a cap for these companies once. It is gone since twenty twenty-two. Every lender's own board must fix a fair price, and show it. || INTEREST: no RBI cap since 2022 · BOARD-APPROVED PRICING POLICY
+And how much interest can they charge? The Reserve Bank used to set a cap for these companies, but it was removed in twenty twenty-two. Now each lender's own board must fix a fair rate and display it clearly. || INTEREST: no RBI cap since 2022 · BOARD-APPROVED PRICING POLICY
 A family earns twenty thousand in a month, and pays six thousand for loans. How large may one more instalment be at most? || Income 20,000 a month · already pays 6,000: room for how much? || 14
-Half is ten thousand, so four thousand are left. || 10,000 − 6,000 = Rs 4,000
+Half is ten thousand, so four thousand is left. || 10,000 − 6,000 = Rs 4,000
 ## What the company itself must have
 Leave the kitchen for a moment, and look at the company. The Reserve Bank registers and regulates it. || NBFC-MFI: registered and regulated by RBI
 First, it must really do microfinance. At least sixty per cent of its assets must be such loans. Until June twenty twenty-five it was seventy-five. || QUALIFYING ASSETS: at least 60% of total assets (since 6 June 2025) · old: 75%
@@ -62,9 +62,9 @@ Twenty-five per cent. || 25%
 Deshraj asks, and if we give money to such a company, and it lends to Sukhwati? Does this help our priority sector target? || Bank → MFI → borrower: priority sector?
 Yes, on one condition. The company must be a member of a self-regulatory organisation, an SRO, that the Reserve Bank has recognised. || YES, if the MFI is a member of an RBI-recognised SELF-REGULATORY ORGANISATION (SRO)
 An SRO is a club of the companies, which watches over its own members. There are two, MFIN and Sa-Dhan. || SROs: MFIN and SA-DHAN
-Small finance banks have one more limit. For them the company may have lent out five hundred crore at most. || SMALL FINANCE BANKS: only if the MFI's loans are up to Rs 500 CRORE
+Small finance banks have one extra limit: for their loan to qualify, the microfinance company's total loan book can be at most five hundred crore. || SMALL FINANCE BANKS: only if the MFI's loans are up to Rs 500 CRORE
 Loans to self-help groups and joint liability groups count too, and they count under weaker sections. || SHG and JLG loans → WEAKER SECTIONS
-For weaker sections a normal bank must lend twelve per cent of its adjusted credit, and a regional rural bank fifteen. || WEAKER SECTIONS: 12% of ANBC (Regional Rural Banks 15%)
+Under weaker sections, a normal commercial bank must lend twelve per cent of its adjusted net bank credit, and a regional rural bank fifteen per cent. || WEAKER SECTIONS: 12% of ANBC (Regional Rural Banks 15%)
 Name one of the two clubs that the Reserve Bank has recognised. || One recognised SRO? || 6
 MFIN, or Sa-Dhan. || MFIN · SA-DHAN
 ## The man at the door
@@ -72,14 +72,14 @@ Now back to Thursday. The man comes at seven in the evening and shouts, so that 
 For a microfinance loan nobody may call or come before nine in the morning, and not after six in the evening. || MICROFINANCE: only 9 A.M. to 6 P.M.
 For other loans it is eight to seven. That is why his seven o'clock looked right to him. || Other loans: 8 a.m. to 7 p.m.
 Each company must have a fair practices code. It hangs in every office, in a language that the borrower understands. || FAIR PRACTICES CODE: board-approved, displayed, in the BORROWER'S LANGUAGE
-Sukhwati must also get a loan card. It shows the price in simple words, the conditions, every payment that she has made, and whom she can call when something is wrong. || LOAN CARD: price sheet · terms · receipts · contact for complaints
+Sukhwati must also get a loan card. It clearly shows the interest and charges in simple words, the conditions, every payment that she has made, and whom she can call when something is wrong. || LOAN CARD: price sheet · terms · receipts · contact for complaints
 The company may not ask for a deposit first. And its code says, one borrower belongs to one group, not to two. || NO SECURITY DEPOSIT · a borrower in only ONE group
-The men themselves must be trained to be polite, and there is a minimum of schooling that they need. In the options you find a maximum, and that is wrong. || FIELD STAFF: training, MINIMUM qualification (not maximum)
+The recovery staff must be trained to be polite, and they need a minimum level of schooling. In exam options you may see a maximum instead, and that is wrong. || FIELD STAFF: training, MINIMUM qualification (not maximum)
 And they should be paid for good service, not only for the money that they bring back. || Pay: for SERVICE, not only recovery
 At half past eight in the morning a man comes for a microfinance loan. Is this allowed? || Microfinance, 8.30 a.m.: allowed? || 6
 No. From nine o'clock. || NO: from 9 A.M.
 ## Erode, Amaravati Gramin Bank
-A family of weavers comes to Amaravati Gramin Bank in Erode, and in the next room waits a microfinance company. Selvi takes the weavers, and Dilip the company. || Amaravati Gramin Bank, Erode
+Now let us test these rules with a quick branch case. A family of weavers comes to Amaravati Gramin Bank in Erode, while a microfinance company waits in the next room; Selvi handles the weavers, and Dilip handles the company. || Amaravati Gramin Bank, Erode
 The weavers earn two lakh sixteen thousand in a year, and pay five thousand a month for old loans. How large may the new instalment be? || Income 2,16,000 a year · pays 5,000 a month: room? || 18
 Eighteen thousand a month, half is nine thousand, so four thousand are left. || 2,16,000 ÷ 12 = 18,000 · half 9,000 − 5,000 = Rs 4,000
 They have fifteen thousand in a deposit with us. May Selvi keep it as security? || Keep their deposit as security? || 6
@@ -89,7 +89,7 @@ By the end of March twenty twenty-seven. || 31 MARCH 2027
 It is a member of Sa-Dhan. Does our loan to it count for priority sector? || Member of Sa-Dhan: priority sector? || 6
 Yes. || YES
 ## Five questions, the way the paper asks them
-Sukhwati pours tea, so I have both hands free. First. Up to which yearly income is a household right for microfinance? || 1. Household income up to? || 6
+Back in Sukhwati's kitchen, she pours tea, so let us do five quick revision questions. First: up to what yearly income is a household eligible for microfinance? || 1. Household income up to? || 6
 Three lakh rupees. || Rs 3 LAKH
 Second. All instalments together may be how much of the monthly income? || 2. Instalments: at most? || 6
 Fifty per cent. || 50%

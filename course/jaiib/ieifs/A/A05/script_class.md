@@ -54,7 +54,7 @@ N010 · The time. A plan without a date is only a wish.
 
 ## What does a country want?
 
-N011 · On the left of the sheet, Deshraj has put four things in thick letters. India did that too. Four goals, and the first is easy, more. More goods and more income for each person.
+N011 · On the left of the sheet, Deshraj has written four things in bold letters. India did that too. Four goals, and the first is easy, more. More goods and more income for each person.
 
 > 1 C: "1. GROWTH: more output, more income per person"
 

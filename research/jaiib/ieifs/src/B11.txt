@@ -16,9 +16,9 @@ Monetary policy sounds large. It means only this. How much money there is, and w
 The law says what it is for. To keep prices stable, and at the same time not to forget growth. || PRIMARY OBJECTIVE: PRICE STABILITY, while keeping GROWTH in mind · RBI Act, 1934
 The order matters. Prices first. A doctor also brings down the fever first, and then he thinks of the holidays. || First prices, then growth
 Taxes do not belong to it. How much income tax you pay is decided by the government, and that is fiscal policy. || NOT monetary policy: tax rates, government spending
-And stable, how much is that? You know the number already, four per cent, with two above and two below. || TARGET: CPI inflation 4% ± 2%
+And what counts as stable prices? The target is four per cent CPI inflation, with two per cent above and two per cent below. || TARGET: CPI inflation 4% ± 2%
 Who set it? Not the Reserve Bank. It would be strange if a student wrote his own exam. The central government sets it every five years, after talking to the Reserve Bank. || Set by the CENTRAL GOVERNMENT, in consultation with RBI, once in FIVE years · Section 45ZA
-The government gives the target, and the Reserve Bank must reach it. If it fails for three quarters in a row, it must write its letter. || Government sets · RBI must deliver · 3 quarters outside → report
+The government gives the target, and the Reserve Bank must reach it. If it misses the band for three quarters in a row, it must write a formal report to the government explaining why. || Government sets · RBI must deliver · 3 quarters outside → report
 Who decides the inflation target, the government or the Reserve Bank? || Who decides the inflation target? || 6
 The government, after talking to the Reserve Bank. || CENTRAL GOVERNMENT, with RBI
 A stable price level, growth in mind, a lower income tax. Which one is not an aim of monetary policy? || Stable prices · growth in mind · lower income tax: which is NOT its aim? || 7
@@ -54,7 +54,7 @@ Now to the television again. The repo rate is what a bank pays when it borrows f
 Before that it was five and a half. So they raised it by fifty basis points. A basis point is a hundredth of a per cent. || +50 BASIS POINTS · 100 basis points = 1 percentage point
 Why did they raise it? They expect that prices will rise by more than five per cent this year. That is in the band, but it is near the edge. || RBI's forecast for 2026-27: inflation 5.3%, growth 7.5%
 So you see the first rule again. Growth is good, and so they could take care of the prices. || Growth good → they act on prices
-Old notes will show you other rates. In the exam, whatever rate was valid on the last day of December is what counts. || Exam: rates as on 31 DECEMBER 2026
+Old notes will show you different rates. For your May exam, whatever rate was valid on the last day of the previous December is what counts. || Exam: rates as on 31 DECEMBER 2026
 From five and a half to six per cent. How many basis points is that? || 5.50% → 6.00%: basis points? || 7
 Fifty. || 50
 ## From the table to the market
@@ -62,7 +62,7 @@ But a vote is only a word. How does it reach a bank in Itarsi? For this there is
 In the evening one bank has too much money, and another one has too little. So they lend it to each other, for one night. That is the call market. || CALL MONEY: banks lend to each other for one night
 The average price for that is the weighted average call rate. The Reserve Bank wants it to stay close to the repo rate. || WEIGHTED AVERAGE CALL RATE (WACR) = OPERATING TARGET
 So keep three things apart. The aim is stable prices. The target is four per cent. And the operating target they steer every day is the call rate. || AIM: stable prices · TARGET: 4% CPI · DAILY: call rate near the repo rate
-How do they hold it there? They have put a floor under it, and a ceiling over it. At the floor the Reserve Bank takes any money, and at the ceiling it gives it. || FLOOR: SDF · CEILING: MSF · the repo rate in the MIDDLE
+How do they hold the call rate there? They have put a floor under it and a ceiling over it. At the floor the Reserve Bank absorbs extra money from banks, and at the ceiling it lends money to them. || FLOOR: SDF · CEILING: MSF · the repo rate in the MIDDLE
 This is the next class. Today it is enough that you know the call rate is between them, like a ball in a room. || Details: next class
 What is the operating target of monetary policy, the CPI or the call rate? || Operating target? || 6
 The weighted average call rate. || WACR
@@ -78,7 +78,7 @@ No, in twenty sixteen. || WRONG: 2016
 And at the bottom, if the votes are equal, the finance minister decides. What should it be? || "In a tie the Finance Minister decides": what is right? || 7
 The governor, with his casting vote. || GOVERNOR
 ## Five questions, the way the paper asks them
-The drivers have gone back to their lorries. On the bench there is room for five questions. First. How many come from the Reserve Bank, and how many from outside? || 1. RBI members? External members? || 6
+Back at our tea stall, the drivers have gone back to their lorries, so let us do five quick revision questions on the bench. First. How many come from the Reserve Bank, and how many from outside? || 1. RBI members? External members? || 6
 Three and three. || 3 + 3
 Second. Who is the chairperson? || 2. Chairperson of the MPC? || 6
 The governor. || GOVERNOR, ex officio
@@ -95,5 +95,5 @@ How many must be present? || Quorum? || 6
 Four, and one of them the governor or the deputy governor. || 4
 And what do they steer day by day? || Day by day? || 6
 The call rate. || WACR
-Six per cent, said the television. But when I look at the Reserve Bank's page, I find four numbers beside each other. Five point seven five, six, and six point two five twice. Which of them did our bank pay last night, when it needed money, and what would it have got if it had had too much? || 5.75 · 6.00 · 6.25 · 6.25: which one is for whom?
+Six per cent, said the television. But when I look at the Reserve Bank's page, I find four numbers beside each other. Five point seven five, six, and six point two five twice. Which of them did our bank pay last night when it needed money, and what would it have earned if it had extra cash? || 5.75 · 6.00 · 6.25 · 6.25: which one is for whom?
 Finish your tea. Vikas has already asked me twice what this means for his loan. || Vikas and his loan

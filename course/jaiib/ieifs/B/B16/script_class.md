@@ -58,11 +58,11 @@ N011 · Three hundred.
 
 ## With taxes, or without?
 
-N012 · Take one tile. In the shop it costs a hundred and twelve rupees. Mr Bakshi gets only a hundred. Twelve go to the State as tax.
+N012 · Now for our first question: with taxes or without? Take one tile. In the shop it costs a hundred and twelve rupees, but Mr Bakshi gets only a hundred, because twelve go to the State as tax.
 
 > 1 C: "Shop price 112 · maker gets 100 · tax 12"
 
-N013 · So there are two prices for the same tile. What the buyer pays is the market price. What those get who made it, is the factor cost.
+N013 · So there are two prices for the same tile. What the buyer pays is the market price, and what the makers actually receive is the factor cost.
 
 > 1 C: "MARKET PRICE: what the buyer pays · FACTOR COST: what the makers earn"
 
@@ -94,7 +94,7 @@ N020 · So it is a staircase with three steps. Below is the factor cost. With th
 
 > 1 C: "FACTOR COST → (+ production taxes) → BASIC PRICES → (+ product taxes) → MARKET PRICE"
 
-N021 · In all three, take away the subsidy of the same kind.
+N021 · At each upward step, you also subtract the matching subsidy, production subsidies at the first step, and product subsidies at the second.
 
 > 1 C: "each time minus the subsidy of that kind"
 
@@ -228,7 +228,7 @@ N052 · Less eighteen hundred, plus six hundred. Twelve thousand three hundred c
 
 > 1 C: "− 1,800 + 600 = Rs 12,300 cr"
 
-N053 · If the paper also gives you exports and imports, let them lie. They are already in the GDP.
+N053 · If the exam question also gives you exports and imports, simply ignore them, because they are already counted in the GDP.
 
 > 1 C: "Exports and imports: already INSIDE the GDP"
 
@@ -268,7 +268,7 @@ N061 · Seven hundred and fifty. That is the disposable income.
 
 ## Kottayam, Sabari Mercantile Bank
 
-N062 · In Kottayam every second family has somebody in the Gulf, and so they know this subject from the kitchen. Annamma asks, and Vishnu has the chalk.
+N062 · Now let us test all of this with a quick practice round. In Kottayam, every second family has somebody in the Gulf, so they know this subject well; Annamma asks the questions, and Vishnu holds the chalk.
 
 > 1 C: "Sabari Mercantile Bank, Kottayam"
 
@@ -280,7 +280,7 @@ N064 · In the GNP. She is one of ours, but she earns outside.
 
 > 1 C: "GNP"
 
-N065 · GDP one thousand billion. Taxes five, subsidies three, and depreciation is only nought point nought five. What is the net domestic product at factor cost?
+N065 · GDP is one thousand billion, taxes are five, subsidies are three, and depreciation is only zero point zero five. What is the net domestic product at factor cost?
 
 > 1 C: "GDP 1,000 · depreciation 0.05 · taxes 5 · subsidies 3: NDP at factor cost?" · H: 25 s
 
