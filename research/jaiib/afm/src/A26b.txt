@@ -38,7 +38,7 @@ His opinion is whether they give a true and fair view, and whether laws and stan
 In a bank he looks above all at the loans. And at priority sector lending, CRR, SLR and the capital, and whether the rules of the Reserve Bank were followed. || LOANS · PRIORITY SECTOR · CRR · SLR · CAPITAL · RBI rules
 His report is printed with the accounts, so everybody can read it. || the report is PUBLIC
 And he must be a chartered accountant, or a firm in which most of the partners in India are chartered accountants. || CHARTERED ACCOUNTANT, or a firm with a majority of CA partners in India
-The paper likes to give you three wrong sentences on this. The management decides how often it is done. The auditor prepares the accounts. Its first aim is to make the work more efficient. All three are wrong. || ✗ management sets how often · ✗ auditor prepares the accounts · ✗ first aim is efficiency
+The exam paper likes to give you three wrong statements on this. The management decides how often it is done. The auditor prepares the accounts. Its first aim is to make the work more efficient. All three are wrong. || ✗ management sets how often · ✗ auditor prepares the accounts · ✗ first aim is efficiency
 What is the primary objective of the statutory audit? || STATUTORY AUDIT: primary objective? || 9
 An independent opinion on whether the accounts give a true and fair view. || OPINION: TRUE AND FAIR VIEW
 And does section thirty deal with the internal audit? || SECTION 30 = internal audit? || 6
@@ -54,7 +54,7 @@ Who appoints the statutory auditor of a private sector bank? || PRIVATE bank: st
 The shareholders, at the annual general meeting. || SHAREHOLDERS at the AGM
 ## Three years in, six years out
 Mr Ganapathy holds up his letter again. He gets three years in a row, and each year it has to be approved again. || 3 YEARS in a row, approved each year
-And then he must go. For how long, before he can come back to the same bank? || Then OUT for how long? || 7
+And then he must go, guess how long he must stay away before he can come back to the same bank? || Then OUT for how long? || 7
 For six years. Even if he was there for only one. || 6 YEARS, even after a shorter stay
 Older books say four years. That is over. || old: 4 years ✗
 Can the concurrent auditor of a bank also be its statutory auditor? No. He would check his own work. || CONCURRENT auditor ≠ STATUTORY auditor of the same bank
@@ -66,7 +66,7 @@ In twenty thirty-three. || 2027 + 6 = 2033
 A small bank needs one firm. A big one needs at least two, who work together. Joint audit. || JOINT AUDIT: at least 2 firms
 Where does big begin? At assets of fifteen thousand crore. || assets of Rs 15,000 CRORE and above → at least 2 FIRMS
 There is also a maximum limit, set in four slabs by asset size. Up to five lakh crore, four firms; up to ten lakh crore, six firms. || up to 5 LAKH CRORE: 4 firms · up to 10: 6
-Up to twenty, eight firms. And above that, twelve. || up to 20: 8 · above 20: 12
+Up to twenty lakh crore, eight firms. And above twenty lakh crore, twelve. || up to 20: 8 · above 20: 12
 Our bank has assets of forty thousand crore. How many firms does it need at least? || Assets 40,000 crore: at least how many firms? || 7
 Two. || 2
 And how many can it have at most? || At most? || 6
@@ -91,7 +91,7 @@ Shafi proposes the firm that has been doing the concurrent audit. They know us s
 That is not allowed. || NOT ALLOWED
 The managing director is angry with an auditor and wants to end the contract tomorrow. What is missing? || Remove the statutory auditor TOMORROW: what is missing? || 9
 The prior approval of the Reserve Bank. || PRIOR APPROVAL of the RBI
-The long report came in on the first of June. Until when must it reach the Reserve Bank? || LFAR received 1 June: to RBI by? || 10
+The long form audit report came in on the first of June. By when must it reach the Reserve Bank? || LFAR received 1 June: to RBI by? || 10
 By the end of July. Sixty days. || within 60 DAYS: 31 July
 ## Five questions, the way the paper asks them
 Mr Ganapathy closes his bag, but he waits for your answers. First. What does the word statute mean? || 1. STATUTE = ? || 6
@@ -100,7 +100,7 @@ Second. How long is one firm the statutory auditor of the same bank? || 2. STATU
 Three years. || 3 YEARS
 Third. Finding fraud is the primary purpose of the statutory audit. True or false? || 3. "FRAUD detection is its primary purpose": true? || 6
 False. || FALSE
-Fourth. From which size on does a bank need a joint audit? || 4. JOINT AUDIT from assets of? || 8
+Fourth. From what asset size does a bank need a joint audit? || 4. JOINT AUDIT from assets of? || 8
 Fifteen thousand crore. || Rs 15,000 CRORE
 Fifth. In which report does he write down the weak areas of the bank? || 5. WEAK AREAS of the bank: in which report? || 7
 In the long form audit report. || LFAR

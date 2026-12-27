@@ -66,13 +66,13 @@ Are most costs of a contract direct or indirect? (pause 6 seconds)
 
 Direct.
 
-Arockiam cannot buy cement for two years out of his own pocket. So the customer pays on the way, in parts.
+Arockiam cannot buy cement for two years out of his own pocket. So the customer pays on the way, in stages, through what are called progress payments.
 
 But only for what is really standing. An architect comes, measures, and signs. That is the work certified.
 
 And what was built since then, and nobody has measured yet? That is the work uncertified. It is counted only at cost.
 
-Does the customer now pay all that was certified? No, he holds back a part of it, usually ten to twenty per cent, as security.
+Does the customer now pay all that was certified? No, he holds back a part of it, usually ten to twenty per cent, as security. This is the retention money.
 
 It is a security for him. If a wall cracks, or the builder runs away, he has something in his hand.
 
@@ -100,7 +100,7 @@ Sometimes there is also a sentence for the customer. If the prices fall, the con
 
 Now a sum. In the contract the cement stands at four hundred rupees a bag, for one thousand bags. The price rises to four hundred and fifty. But Arockiam has used eleven hundred bags. How much more may he ask for? (pause 18 seconds)
 
-Fifty thousand rupees. Fifty rupees for each of the planned thousand. The hundred bags too many are his own affair.
+Fifty thousand rupees. Fifty rupees for each of the planned thousand. The extra hundred bags are his own waste, so he has to bear that cost himself.
 
 Which clause protects a builder against rising wages? (pause 6 seconds)
 
@@ -144,7 +144,7 @@ From a quarter to below a half, one third of the notional profit.
 
 From a half to below ninety per cent, two thirds.
 
-And in both cases you multiply once more, by the cash received over the work certified. Because what the customer still holds back, he has not got.
+And in both cases you multiply once more, by the cash received over the work certified. Because the builder has not actually received the money the customer is still holding back.
 
 Now for Arockiam. Certified thirty lakh, contract fifty lakh. Which part does he get? (pause 11 seconds)
 

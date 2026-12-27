@@ -8,7 +8,7 @@ The students watch a video, so a picture is on the screen while the voice speaks
 **Part 2: the fixes.** For each fault that matters, one line edit: `OLD: "<the exact sentence>"` then `NEW: "<better sentence>"` and one line why. Simple Indian English, words a teacher would say. Never change a fact, a name, a year, a count or a pause. A new line must not say, or hint at, the answer to a later question. Always give the five weakest lines, also when the scores are high: a report without any OLD / NEW edit is not counted.
 **Part 3: the pauses.** For every "(pause N seconds)": is the answer already given in the lines before it, or is the pause too short to think? List only the faults.
 
-Save your answer as `research/jaiib/tasks/github_test/answers/AFM_D15_r1a.md` on the branch `gemini/listen-1`.
+Save your answer as `research/jaiib/tasks/github_test/answers/AFM_D15_r1a.md` on the branch `gemini/listen-2`.
 
 ---
 
@@ -54,7 +54,7 @@ It is not the same as an estimate. An estimate says what a jar will probably cos
 
 Do you still need the real numbers then? Of course. Without them there is nothing to compare.
 
-And from this comes a rule for busy people. If everything is as planned, nobody has to look. You look only where it went far off. In English books, management by exception.
+And from this comes a rule for busy people: if everything goes as planned, nobody has to look, you look only where it went far off. In textbooks, this is called management by exception.
 
 A budget is a relative of it, but larger. A budget is for a whole department or a year, a standard for one single jar.
 
@@ -134,7 +134,7 @@ And the overheads? She takes the rent of the month and divides it by the number 
 
 Twenty, ten and ten. A jar should cost forty rupees, and last month it was thirty paise more.
 
-Normally, not at the very best. If she divided by the highest number that the workshop could ever make, the rate would be too small.
+We divide by normal output, not maximum capacity, if she divided by the highest number the workshop could ever make, the rate would be too small.
 
 Fixed and variable overheads are kept apart, you will see why in the next class.
 
@@ -184,7 +184,7 @@ The supervisor needs it every day, in kilos and hours. The manager needs it ever
 
 And only what is large enough. Nobody searches two hours for five rupees.
 
-What nobody in the house can help, for example the world price of oil, stands separately.
+Uncontrollable costs that nobody inside the firm can change, such as the world price of oil, are shown separately.
 
 And look a second time before you praise somebody. The buyer has found cheap mangoes, and saved much. But they were half rotten, and the women peeled twice as long.
 
@@ -196,7 +196,7 @@ The buyer.
 
 And about the quantity that is used? (pause 6 seconds)
 
-The production.
+The production department.
 
 Now let us test you in Paramakudi, where silk saris are woven. At Thamirai Bank, Ezhumalai is studying the figures of a weaving mill, and Panchavarnam puts questions to him over the loom noise.
 
@@ -228,7 +228,7 @@ Third. Which standard allows for normal losses and can be reached? (pause 7 seco
 
 The attainable one.
 
-Fourth. Basic, ideal, currently attainable, fixed. Which one is no name of a standard? (pause 8 seconds)
+Fourth. Basic, ideal, currently attainable, fixed. Which one is not a type of standard? (pause 8 seconds)
 
 Fixed.
 

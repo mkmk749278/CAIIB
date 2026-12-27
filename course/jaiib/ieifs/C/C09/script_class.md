@@ -1,6 +1,6 @@
 # C09 · "The umpire does not bat" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 22 of 22 past questions · last two fresh listeners 9 / 8 / 9 / 9 and 7.5 / 7.5 / 9 / 8.5 and 8 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C3.2, C3.3 (business RBI may and may not do, government's banker, CRR, NBFCs, monetary policy sections, schedules).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · rules as on 31 December 2026".
 - Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customer: Imran (cricket ground). Case: Darna Commercial Bank, Sinnar: Prakash, Neelam.
@@ -246,182 +246,186 @@ N056 · At the very end of the act are two lists, called schedules. Our own bank
 
 > 1 C: "SECOND SCHEDULE = the list of SCHEDULED BANKS"
 
-N057 · What must a bank show to get on it? At least five lakh rupees of capital and reserves. And the Reserve Bank must be satisfied that it does not harm its depositors.
+N057 · The meaning of a scheduled bank is written in section two, letter e.
+
+> 1 C: "SCHEDULED BANK: defined in SECTION 2(e)"
+
+N058 · What must a bank show to get on it? At least five lakh rupees of capital and reserves. And the Reserve Bank must be satisfied that it does not harm its depositors.
 
 > 1 C: "Needed: capital + reserves of at least Rs 5 LAKH · business not harmful to DEPOSITORS (Section 42(6))"
 
-N058 · Five lakh is a joke today, yet that is still what the law says.
+N059 · Five lakh is a joke today, yet that is still what the law says.
 
 > 1 C: "Rs 5 lakh, since 1934"
 
-N059 · Must it earn a profit every year? No. That is not a condition, and the paper offers it as the wrong one.
+N060 · Must it earn a profit every year? No. That is not a condition, and the paper offers it as the wrong one.
 
 > 1 C: "NOT a condition: income above expenditure every year"
 
-N060 · Who is not on the list? The few local area banks, for example, and some small co-operative banks.
+N061 · Who is not on the list? The few local area banks, for example, and some small co-operative banks.
 
 > 1 C: "NOT scheduled: LOCAL AREA BANKS, some co-operative banks"
 
-N061 · The first list is a map. It cuts India into four pieces, for the four local boards.
+N062 · The first list is a map. It cuts India into four pieces, for the four local boards.
 
 > 1 C: "FIRST SCHEDULE = the 4 AREAS of the Local Boards"
 
-N062 · Where do you think we are, in Madhya Pradesh? We belong to the west, with Mumbai, Gujarat and Goa.
+N063 · Where do you think we are, in Madhya Pradesh? We belong to the west, with Mumbai, Gujarat and Goa.
 
 > 1 C: "WESTERN AREA: Maharashtra, Gujarat, Goa, MADHYA PRADESH"
 
-N063 · The south has its five States with Chennai. The east goes from Bihar to Arunachal, with Kolkata. And Delhi, Punjab, Uttar Pradesh and Rajasthan are the north.
+N064 · The south has its five States with Chennai. The east goes from Bihar to Arunachal, with Kolkata. And Delhi, Punjab, Uttar Pradesh and Rajasthan are the north.
 
 > 1 C: "SOUTHERN · EASTERN (Bihar, Bengal, Odisha, North-East) · NORTHERN (Delhi, Punjab, UP, Rajasthan)"
 
-N064 · Scheduled banks, or the areas of the local boards. Which one is listed in the second schedule?
+N065 · Scheduled banks, or the areas of the local boards. Which one is listed in the second schedule?
 
 > 1 C: "Second Schedule: areas or banks?" · H: 6 s
 
-N065 · The banks.
+N066 · The banks.
 
 > 1 C: "SCHEDULED BANKS"
 
-N066 · Which area does Madhya Pradesh belong to?
+N067 · Which area does Madhya Pradesh belong to?
 
 > 1 C: "Madhya Pradesh: which area?" · H: 6 s
 
-N067 · The western.
+N068 · The western.
 
 > 1 C: "WESTERN"
 
 ## The two rooms once more
 
-N068 · That covers the sections and schedules of the act. Now let us look at the Reserve Bank's balance sheet: you already know the Issue Department holds gold and securities, so let us see what it owes on the other side.
+N069 · That covers the sections and schedules of the act. Now let us look at the Reserve Bank's balance sheet: you already know the Issue Department holds gold and securities, so let us see what it owes on the other side.
 
 > 1 C: "RBI's balance sheet: two departments"
 
-N069 · What it owes are the notes themselves, because every currency note is a written promise by the Reserve Bank to pay the bearer.
+N070 · What it owes are the notes themselves, because every currency note is a written promise by the Reserve Bank to pay the bearer.
 
 > 1 C: "ISSUE DEPARTMENT owes: NOTES"
 
-N070 · In the other room, the Banking Department, it owes the deposits kept by banks and governments, along with its small capital owed to the government as owner.
+N071 · In the other room, the Banking Department, it owes the deposits kept by banks and governments, along with its small capital owed to the government as owner.
 
 > 1 C: "BANKING DEPARTMENT owes: DEPOSITS of banks and governments, capital, reserves"
 
-N071 · And what does it own there? Its loans, its investments and the bills it has bought.
+N072 · And what does it own there? Its loans, its investments and the bills it has bought.
 
 > 1 C: "BANKING DEPARTMENT owns: LOANS, INVESTMENTS, BILLS"
 
-N072 · The money that our bank keeps with the Reserve Bank for the CRR. Does the Reserve Bank own it, or owe it?
+N073 · The money that our bank keeps with the Reserve Bank for the CRR. Does the Reserve Bank own it, or owe it?
 
 > 1 C: "Our CRR money: does RBI own it or owe it?" · H: 8 s
 
-N073 · It owes it to us.
+N074 · It owes it to us.
 
 > 1 C: "LIABILITY of RBI"
 
 ## Sinnar, Darna Commercial Bank
 
-N074 · In Sinnar the directors have sent four questions, and they want the answers before lunch. Prakash writes, and Neelam checks.
+N075 · In Sinnar the directors have sent four questions, and they want the answers before lunch. Prakash writes, and Neelam checks.
 
 > 1 C: "Darna Commercial Bank, Sinnar"
 
-N075 · Could the Reserve Bank buy ten per cent of our shares, so that people trust us more?
+N076 · Could the Reserve Bank buy ten per cent of our shares, so that people trust us more?
 
 > 1 C: "May RBI buy 10% of our shares?" · H: 6 s
 
-N076 · No. Section nineteen.
+N077 · No. Section nineteen.
 
 > 1 C: "NO: SECTION 19"
 
-N077 · On which days in March do our two fortnights end?
+N078 · On which days in March do our two fortnights end?
 
 > 1 C: "March: the two fortnights end on?" · H: 9 s
 
-N078 · On the fifteenth and on the thirty-first.
+N079 · On the fifteenth and on the thirty-first.
 
 > 1 C: "15 MARCH · 31 MARCH"
 
-N079 · A friend wants to start a finance company, and says, I begin now, and ask the Reserve Bank later. What do we tell him?
+N080 · A friend wants to start a finance company, and says, I begin now, and ask the Reserve Bank later. What do we tell him?
 
 > 1 C: ""Start now, register later": allowed?" · H: 6 s
 
-N080 · No. First the certificate.
+N081 · No. First the certificate.
 
 > 1 C: "NO: certificate FIRST"
 
-N081 · And in which schedule are we listed as a scheduled bank?
+N082 · And in which schedule are we listed as a scheduled bank?
 
 > 1 C: "Scheduled banks: which Schedule?" · H: 6 s
 
-N082 · In the second.
+N083 · In the second.
 
 > 1 C: "SECOND SCHEDULE"
 
 ## Five questions, the way the paper asks them
 
-N083 · Imran is batting again, so we must watch the ball too. First. Seventeen or nineteen. Which is the forbidden business?
+N084 · Imran is batting again, so we must watch the ball too. First. Seventeen or nineteen. Which is the forbidden business?
 
 > 1 C: "1. Prohibited business: Section 17 or 19?" · H: 6 s
 
-N084 · Nineteen.
+N085 · Nineteen.
 
 > 1 C: "19"
 
-N085 · Second. Under which act is the CRR?
+N086 · Second. Under which act is the CRR?
 
 > 1 C: "2. CRR for scheduled banks: which Act?" · H: 6 s
 
-N086 · The Reserve Bank of India Act.
+N087 · The Reserve Bank of India Act.
 
 > 1 C: "RBI ACT, 1934"
 
-N087 · Third. On which deposits may the Reserve Bank pay interest?
+N088 · Third. On which deposits may the Reserve Bank pay interest?
 
 > 1 C: "3. RBI may pay interest on deposits under?" · H: 7 s
 
-N088 · Under the Standing Deposit Facility.
+N089 · Under the Standing Deposit Facility.
 
 > 1 C: "STANDING DEPOSIT FACILITY"
 
-N089 · Fourth. Five lakh of capital, no harm to depositors, a profit every year. What is not needed for a scheduled bank?
+N090 · Fourth. Five lakh of capital, no harm to depositors, a profit every year. What is not needed for a scheduled bank?
 
 > 1 C: "4. Rs 5 lakh · no harm to depositors · profit every year: which is NOT a condition?" · H: 8 s
 
-N090 · The profit.
+N091 · The profit.
 
 > 1 C: "PROFIT EVERY YEAR"
 
-N091 · Fifth. Who makes the foreign trade policy, the Reserve Bank or the commerce ministry?
+N092 · Fifth. Who makes the foreign trade policy, the Reserve Bank or the commerce ministry?
 
 > 1 C: "5. Foreign Trade Policy: RBI or Commerce Ministry?" · H: 6 s
 
-N092 · The commerce ministry.
+N093 · The commerce ministry.
 
 > 1 C: "COMMERCE MINISTRY"
 
 ## From memory
 
-N093 · The over is finished, so let us do a quick recap of four key sections of the Reserve Bank Act: seventeen, nineteen, twenty-two from our earlier class, and forty-two. Which section has which job?
+N094 · The over is finished, so let us do a quick recap of four key sections of the Reserve Bank Act: seventeen, nineteen, twenty-two from our earlier class, and forty-two. Which section has which job?
 
 > 1 M: THE UMPIRE → MAY: 17 business · 18 emergency · 20, 21 government's banker · 22 notes → MAY NOT: 19 trade, shares, loans on houses → HOLDS: banks 42 CRR · NBFCs 45-IA certificate, 45MA auditor, 45MBA splitting → POLICY: 45ZA aim, 45ZB committee, 45ZN failure → LISTS: 1st areas, 2nd scheduled banks · H: 14 s
 
-N094 · Seventeen may, nineteen may not. Twenty-two the notes, forty-two the cash reserve.
+N095 · Seventeen may, nineteen may not. Twenty-two the notes, forty-two the cash reserve.
 
 > 1 C: "17 MAY · 19 MAY NOT · 22 NOTES · 42 CRR"
 
-N095 · And how do the two fortnights run?
+N096 · And how do the two fortnights run?
 
 > 1 C: "The two fortnights?" · H: 7 s
 
-N096 · From the first to the fifteenth, and from the sixteenth to the end.
+N097 · From the first to the fifteenth, and from the sixteenth to the end.
 
 > 1 C: "1 to 15 · 16 to the end"
 
-N097 · Now you have seen how the Reserve Bank is bound. But we have a law of our own, and it is much stricter with us.
+N098 · Now you have seen how the Reserve Bank is bound. But we have a law of our own, and it is much stricter with us.
 
 > 1 C: "Next: the BANKING REGULATION ACT"
 
-N098 · A trader could not pay, and since last week his warehouse belongs to our bank. How long may we keep it? And when we earn a profit, how much must we put away, before the owners see one rupee?
+N099 · A trader could not pay, and since last week his warehouse belongs to our bank. How long may we keep it? And when we earn a profit, how much must we put away, before the owners see one rupee?
 
 > 1 C: "A seized warehouse: how long? · Profit: how much into reserves?"
 
-N099 · There, now he has hit it over the wall. Run, somebody must fetch the ball.
+N100 · There, now he has hit it over the wall. Run, somebody must fetch the ball.
 
 > 1 C: "Six"

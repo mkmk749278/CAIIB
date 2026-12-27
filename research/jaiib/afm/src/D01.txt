@@ -9,7 +9,7 @@
 ## Opening
 Aunt Valliammai holds the letter against the light. Two questions are in it. Who are you, and what did you earn in the tax year? || INCOME-TAX DEPARTMENT: WHO are you? WHAT did you earn?
 Mr Ganapathy, the auditor, wipes his glasses and says, that is not a threat. It is the whole income tax in two questions. || WHO pays, and on WHAT
-There is a new law, and many old question papers have the numbers of the old one. We learn today's law, and the old numbers you see on the cards. || TODAY: Income-tax Act, 2025 · OLD: Income-tax Act, 1961
+There is a new law, and many old question papers still use the old section numbers. We will learn today's law and note the key old numbers along the way. || TODAY: Income-tax Act, 2025 · OLD: Income-tax Act, 1961
 First the law and its year. Then who counts as a person, and who is a resident. Then the five boxes into which each rupee goes, and at the end the incomes that nobody taxes. || LAW and YEAR → PERSON → RESIDENT → FIVE HEADS → EXEMPT INCOME
 ## The new law
 Who may take a tax on income in India at all? The Constitution says it, in entry eighty-two of the Union List. Parliament may, but not on farm income. || UNION LIST, ENTRY 82: income tax, except AGRICULTURAL income
@@ -58,7 +58,7 @@ No. The line is one hundred and eighty-two. || NO: 182
 Now to the second question of the letter, the income. Mr Ganapathy puts five empty jars on the table. Every rupee goes into one of them. || FIVE HEADS OF INCOME, section 13 (old: 14)
 The first is salaries. The pay of Thenmozhi, and later her pension too. || 1. SALARIES: pay, PENSION
 The second is house property. That is the rent. And if somebody lives in his own house with a loan on it, the interest is taken off here. || 2. HOUSE PROPERTY: rent · less HOME LOAN INTEREST, section 22 (old: 24(b))
-For your own house up to two lakh a year, if it is finished within five years, and the lender certifies it. That is in the old way of paying tax, which many still choose. || own house: up to Rs 2 LAKH, old regime · otherwise Rs 30,000
+For your own house, up to two lakh rupees a year, if it is finished within five years and the lender certifies it, that is under the old tax regime, which many still choose. || own house: up to Rs 2 LAKH, old regime · otherwise Rs 30,000
 The third is business or profession. The jars of Sankari, and the fees of a doctor or of a freelancer. || 3. PROFITS AND GAINS OF BUSINESS OR PROFESSION
 The fourth is capital gains. You sell shares, a fund or a plot for more than you paid. || 4. CAPITAL GAINS: sale of shares, funds, property
 And the fifth is income from other sources, for everything that fits nowhere else. Interest on a savings account or a fixed deposit, for example. || 5. OTHER SOURCES: bank interest
@@ -81,9 +81,9 @@ Some money does not go into any jar. It is called exempt income. In the old law 
 The best known is farm income. Then the share that a partner gets from the profit of his firm, because the firm has paid already. || AGRICULTURAL INCOME · PARTNER'S SHARE of the firm's profit
 The interest on a public provident fund. Gratuity up to its limits. The maturity amount from a life insurance policy, subject to conditions. And the travel allowance for a journey home on leave. || PPF INTEREST · GRATUITY within limits · LIFE INSURANCE maturity, old 10(10D) · LEAVE TRAVEL CONCESSION
 Careful, there is a difference between exempt and deduction. Exempt is never counted. A deduction is counted first, and then taken off. || EXEMPT ≠ DEDUCTION
-The premium for a life insurance is a deduction. The money that comes out of it can be exempt. || PREMIUM paid: DEDUCTION · MONEY received: EXEMPT
+The premium for a life insurance policy is a deduction, while the maturity money that comes out of it can be exempt. || PREMIUM paid: DEDUCTION · MONEY received: EXEMPT
 Interest on the savings account is not exempt. It is counted, and in the old way of paying tax up to ten thousand rupees is taken off again. For people over sixty, up to fifty thousand, with fixed deposits as well. || SAVINGS INTEREST: taxable · deduction Rs 10,000, SENIOR CITIZENS Rs 50,000, section 153 (old: 80TTA, 80TTB)
-And the temple trust up the hill? A charitable trust is free, if it is registered and uses the money for its purpose. || CHARITABLE or RELIGIOUS TRUST: exempt if REGISTERED and money used for the purpose (old: sections 11, 12)
+And the temple trust up the hill? A charitable trust is exempt from tax if it is registered and uses its money for its purpose. || CHARITABLE or RELIGIOUS TRUST: exempt if REGISTERED and money used for the purpose (old: sections 11, 12)
 Whoever gives money to such a charity gets a deduction himself, section one hundred and thirty-three. In the old law it was the famous eighty G. || DONOR: DEDUCTION, section 133 (old: 80G) · cash gift above Rs 2,000: none
 Farm income, gratuity, interest on savings. Which one is not exempt? || NOT EXEMPT: FARM INCOME, GRATUITY, SAVINGS INTEREST? || 9
 The interest on savings. || SAVINGS INTEREST
@@ -99,7 +99,7 @@ No. || NO
 Now let us test you in Coonoor, between tea bushes and mist. At Kundah Bank, Ibrahim reads four slips from customers, and Yuvarani has the jars. || Kundah Bank, Coonoor
 Slip one. An estate owner lets out a house, and gets rent. Which head? || RENT: which head? || 6
 House property. || HOUSE PROPERTY
-Slip two. He grows vegetables on his own field, and sells them. Tax? || VEGETABLES from his own FIELD: TAX? || 8
+Slip two. He grows vegetables on his own field and sells them. Is that income taxed? || VEGETABLES from his own FIELD: TAX? || 8
 No. It is farm income. || AGRICULTURAL INCOME: EXEMPT
 Slip three. His daughter works in London, and was here for ninety days. In the four years before, for a hundred days in all. Is she a resident? || 90 DAYS · 4 years before: 100 DAYS: RESIDENT? || 12
 No. Ninety is less than one hundred and eighty-two. And for the second way, the three hundred and sixty-five days are missing. || 90 < 182 · 100 < 365 → NON-RESIDENT

@@ -56,6 +56,7 @@ Then, section seventeen. Of each year's profit at least twenty per cent goes int
 People call it the statutory reserve fund. And the Reserve Bank asks the commercial banks for a little more, twenty-five. But the law says twenty. || = STATUTORY RESERVE FUND · RBI asks scheduled commercial banks for 25%
 If the fund has grown large enough, the government can free a bank from it. || Central Government may EXEMPT, if the fund is large enough
 And if a bank takes something out of this fund, it must tell the Reserve Bank within twenty-one days. || Taking money OUT: report to RBI within 21 DAYS
+The central government can free a bank from this duty, once the reserve fund and the share premium together are as large as the paid-up capital. || EXEMPTION by CENTRAL GOVT: reserve fund + share premium ≥ PAID-UP CAPITAL
 Our profit is fifty crore. By law, how much goes into the reserve fund at least? || Profit 50 crore: to the Reserve Fund at least? || 9
 Ten crore. || 10 CRORE
 How much may one owner vote with, if he has forty per cent of the shares? || Holds 40% of the shares: voting rights? || 7

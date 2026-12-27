@@ -88,7 +88,7 @@ The sugar cost ten lakh. The molasses brings sixty thousand, and twenty thousand
 
 Nine lakh sixty thousand rupees.
 
-And if you do want to give the by-product a cost, you count backwards. From its price you take off the profit, the selling cost and the later work. What remains is its share.
+And if you do want to give the by-product a cost, you use the reverse cost method and count backwards: from its price you subtract the profit, selling cost, and further work, and what remains is its share.
 
 Sawdust in a saw mill. Joint product or by-product? (pause 6 seconds)
 
@@ -98,7 +98,7 @@ And petrol and diesel? (pause 6 seconds)
 
 Joint products.
 
-Isakki takes the bus to Tenkasi every morning. The bus makes nothing. And yet its owner wants to know what he must charge.
+Now we leave factories behind. Isakki takes the bus to Tenkasi every morning, the bus makes nothing, yet its owner still needs to know what to charge.
 
 This is service costing. In the books it is also called operating costing.
 
@@ -110,7 +110,7 @@ The costs fall into three heaps. Those that run even when the bus stands still, 
 
 Those that come when it runs, above all diesel. These are the running charges.
 
-And repairs and tyres, somewhere in between.
+And repairs and tyres sit in between as semi-variable repair costs.
 
 Now, per what? Per kilometre is not enough, because a full bus gives more service than an empty one. So you multiply. Passengers times kilometres.
 
@@ -146,7 +146,7 @@ A lorry drives one hundred kilometres with ten tonnes, and then fifty kilometres
 
 One thousand two hundred. This is the absolute one.
 
-Or you take the whole way, one hundred and fifty kilometres, times the average load, seven tonnes. That gives one thousand and fifty. This is the commercial one.
+Or you take the whole distance, one hundred and fifty kilometres, times the average of ten and four, which is seven tonnes, giving one thousand and fifty, this is the commercial tonne-kilometre.
 
 Each part of the way with its own load. Which tonne-kilometre is that? (pause 7 seconds)
 
@@ -154,7 +154,7 @@ The absolute one.
 
 And what does a bicycle maker do? The tubes come from one hall in a stream, the pedals in batches, and at the end all is put together.
 
-He needs several methods in one house. That is multiple costing, or composite costing. Ten past questions want this word.
+He needs several methods under one roof. That is multiple costing, or composite costing, and ten past questions test this term.
 
 Cars, aircraft, computers, radios. Always when many parts are assembled.
 

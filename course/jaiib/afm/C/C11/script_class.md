@@ -86,7 +86,7 @@ N018 · Before the external benchmark, banks used benchmarks that they counted t
 
 > 1 C: "benchmarks over the years"
 
-N019 · First came the B-P-L-R, in two thousand and three. Then the base rate in twenty ten, and then M-C-L-R in twenty sixteen. Since twenty nineteen these floating loans to families and small firms go with the external benchmark.
+N019 · First came B-P-L-R, the Benchmark Prime Lending Rate, in two thousand and three. Then the base rate in twenty ten, and then M-C-L-R in twenty sixteen. Since twenty nineteen these floating loans to families and small firms go with the external benchmark.
 
 > 1 C: "BPLR 2003 → BASE RATE 2010 → MCLR 2016 → EXTERNAL BENCHMARK 2019"
 
@@ -170,7 +170,7 @@ N038 · With the same rate on the paper, front-end always costs more.
 
 > 1 C: "same nominal rate: FRONT-END costs MORE"
 
-N039 · There is a formula as well. The rate, divided by one minus the rate. Zero point one by zero point nine is again eleven point one per cent.
+N039 · There is a formula as well: the rate as a decimal, divided by one minus the rate. Zero point one divided by zero point nine is again eleven point one per cent.
 
 > 1 C: "EFFECTIVE = r ÷ (1 − r) = 0.10 ÷ 0.90 = 11.11%"
 
@@ -212,7 +212,7 @@ N048 · Now to savings accounts. The balance goes up and down the whole month. O
 
 > 1 C: "SAVINGS: the balance changes every day"
 
-N049 · On each one, for as long as it stood there. You take the balance and multiply it by its days. This is called a product.
+N049 · On each daily balance, for as many days as it stood there. You multiply the balance by its days, and this is called a product.
 
 > 1 C: "PRODUCT = BALANCE × DAYS"
 
@@ -256,7 +256,7 @@ N059 · Eleven lakh forty thousand. Six lakh and five lakh forty thousand.
 
 > 1 C: "6,00,000 + 5,40,000 = 11,40,000"
 
-N060 · And the interest at nine per cent?
+N060 · Now use your calculator: what is the interest at nine per cent?
 
 > 1 C: "at 9%: INTEREST?" · H: 18 s
 
@@ -278,7 +278,7 @@ N064 · Nine and a half per cent.
 
 > 1 C: "9.5%"
 
-N065 · The mill asks after five months why its rate has not been looked at since the beginning. Is the mill right?
+N065 · The mill asks after five months why its rate has not been reset since the beginning. Is the mill right?
 
 > 1 C: "no RESET for 5 months: right to complain?" · H: 8 s
 

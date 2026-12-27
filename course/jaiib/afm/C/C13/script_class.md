@@ -1,6 +1,6 @@
 # C13 · "Sixty equal lines" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 16 of 16 past questions · last two fresh listeners 8 / 9 / 9 / 8.5 and 8 / 8 / 8.5 / 8 (clarity, flow, exam, keep watching)
 - Syllabus: C3.11 (equated monthly instalment, repayment table, flat rate, bullet and balloon payment, sinking fund).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module C · May / June 2027 · rules as on 31 December 2026". General knowledge; every sum solved in two ways, on a basic calculator.
 - Story: Tenkasi and Kuttalam: Sankari, Zakira, Ponnusamy, Isakki, Marimuthu. Case: Paralayar Bank, Kuzhithurai: Chellammal, Daniel.
@@ -208,178 +208,182 @@ N047 · Stop. Flat means that the interest is counted on the first amount, the w
 
 > 1 C: "FLAT RATE (straight-line): interest on the ORIGINAL loan all the time"
 
-N048 · One lakh for two years at seven per cent flat. Seven thousand a year, fourteen thousand in all.
+N048 · Some papers call it the straight line method.
+
+> 1 C: "also: STRAIGHT-LINE METHOD"
+
+N049 · One lakh for two years at seven per cent flat. Seven thousand a year, fourteen thousand in all.
 
 > 1 C: "Rs 1,00,000 · 2 years · 7% FLAT: interest Rs 14,000"
 
-N049 · But on average he owes only about half of the lakh in these two years. So the true rate is almost double, around thirteen per cent.
+N050 · But on average he owes only about half of the lakh in these two years. So the true rate is almost double, around thirteen per cent.
 
 > 1 C: "true rate ≈ 13% on the REDUCING BALANCE"
 
-N050 · That is why you never compare a flat rate with a rate on the reducing balance.
+N051 · That is why you never compare a flat rate with a rate on the reducing balance.
 
 > 1 C: "never compare FLAT with REDUCING"
 
-N051 · Eight per cent flat, or ten per cent on the reducing balance, for three years. Which one costs less?
+N052 · Eight per cent flat, or ten per cent on the reducing balance, for three years. Which one costs less?
 
 > 1 C: "8% FLAT or 10% REDUCING, 3 years: which costs LESS?" · H: 9 s
 
-N052 · Ten per cent on the reducing balance.
+N053 · Ten per cent on the reducing balance.
 
 > 1 C: "10% REDUCING"
 
 ## Bullet and balloon
 
-N053 · Not every loan is paid back in equal steps. Some borrowers pay the whole principal in one shot, on the last day. That is a bullet repayment.
+N054 · Not every loan is paid back in equal steps. Some borrowers pay the whole principal in one shot, on the last day. That is a bullet repayment.
 
 > 1 C: "BULLET: the whole PRINCIPAL at MATURITY, no instalments"
 
-N054 · The interest may be paid on the way, or it is also paid at the end.
+N055 · The interest may be paid on the way, or it is also paid at the end.
 
 > 1 C: "interest: paid on the way, or at the end"
 
-N055 · Most bonds are like that. For years only interest, and then on one day the whole amount.
+N056 · Most bonds are like that. For years only interest, and then on one day the whole amount.
 
 > 1 C: "example: most BONDS"
 
-N056 · The balloon is something between the two. Small instalments the whole time, and then one very large payment at the end.
+N057 · The balloon is something between the two. Small instalments the whole time, and then one very large payment at the end.
 
 > 1 C: "BALLOON: small regular instalments + one LARGE last payment"
 
-N057 · Think of the shape. A bullet is one single shot. A balloon hangs on a thin string, and at the end of the string it is big.
+N058 · Think of the shape. A bullet is one single shot. A balloon hangs on a thin string, and at the end of the string it is big.
 
 > 1 C: "BULLET = one shot · BALLOON = thin string, big end"
 
-N058 · Ten lakh rupees, only interest every year, and the ten lakh on the last day. What is it called?
+N059 · Ten lakh rupees, only interest every year, and the ten lakh on the last day. What is it called?
 
 > 1 C: "only INTEREST on the way, PRINCIPAL on the last day: = ?" · H: 7 s
 
-N059 · Bullet repayment.
+N060 · Bullet repayment.
 
 > 1 C: "BULLET"
 
-N060 · Small instalments for five years, and then eight lakh in one payment?
+N061 · Small instalments for five years, and then eight lakh in one payment?
 
 > 1 C: "SMALL instalments, then a LARGE payment: = ?" · H: 7 s
 
-N061 · Balloon payment.
+N062 · Balloon payment.
 
 > 1 C: "BALLOON"
 
-N062 · And whoever faces such a big payment one day can build a sinking fund for it, for example, to collect five lakh in four years at ten per cent takes one lakh seven thousand seven hundred and thirty-five rupees a year.
+N063 · And whoever faces such a big payment one day can build a sinking fund for it, for example, to collect five lakh in four years at ten per cent takes one lakh seven thousand seven hundred and thirty-five rupees a year.
 
 > 1 C: "SINKING FUND: DEPOSIT = TARGET × r ÷ [(1 + r)ⁿ − 1] = Rs 1,07,735"
 
-N063 · In total only four lakh thirty-one thousand go in. The other sixty-nine thousand are interest.
+N064 · In total only four lakh thirty-one thousand go in. The other sixty-nine thousand are interest.
 
 > 1 C: "paid in: Rs 4,30,942 · INTEREST earns Rs 69,058"
 
 ## Kuzhithurai, Paralayar Bank
 
-N064 · Now let us test it in Kuzhithurai, at Paralayar Bank. Chellammal has a repayment table in front of her, and somebody has spilled tea on it. Daniel has to fill in what is gone.
+N065 · Now let us test it in Kuzhithurai, at Paralayar Bank. Chellammal has a repayment table in front of her, and somebody has spilled tea on it. Daniel has to fill in what is gone.
 
 > 1 C: "Paralayar Bank, Kuzhithurai"
 
-N065 · A loan of two lakh rupees at twelve per cent, and the instalment is nine thousand four hundred and fifteen. How much interest is in the first one?
+N066 · A loan of two lakh rupees at twelve per cent, and the instalment is nine thousand four hundred and fifteen. How much interest is in the first one?
 
 > 1 C: "Rs 2,00,000 · 12% · EMI Rs 9,415: INTEREST in month 1?" · H: 12 s
 
-N066 · Two thousand rupees. One per cent of two lakh.
+N067 · Two thousand rupees. One per cent of two lakh.
 
 > 1 C: "1% × 2,00,000 = Rs 2,000"
 
-N067 · How much of it goes into the loan, and what is still owed?
+N068 · How much of it goes into the loan, and what is still owed?
 
 > 1 C: "PRINCIPAL part? BALANCE?" · H: 15 s
 
-N068 · Seven thousand four hundred and fifteen. So one lakh ninety-two thousand five hundred and eighty-five are left.
+N069 · Seven thousand four hundred and fifteen. So one lakh ninety-two thousand five hundred and eighty-five are left.
 
 > 1 C: "9,415 − 2,000 = 7,415 → Rs 1,92,585"
 
-N069 · Will the interest in the second month be more or less than two thousand?
+N070 · Will the interest in the second month be more or less than two thousand?
 
 > 1 C: "INTEREST in month 2: more or less?" · H: 7 s
 
-N070 · Less. The balance is smaller.
+N071 · Less. The balance is smaller.
 
 > 1 C: "LESS"
 
-N071 · The customer asks for thirty-six months instead of twenty-four. What happens to the instalment, and to the total interest?
+N072 · The customer asks for thirty-six months instead of twenty-four. What happens to the instalment, and to the total interest?
 
 > 1 C: "36 months, not 24: EMI? TOTAL INTEREST?" · H: 9 s
 
-N072 · The instalment goes down, and the total interest goes up.
+N073 · The instalment goes down, and the total interest goes up.
 
 > 1 C: "EMI ↓ · TOTAL INTEREST ↑"
 
 ## Five questions, the way the paper asks them
 
-N073 · Daniel wipes the table dry, and you get five questions, the way the paper asks them. First. In the formula for the E-M-I, which rate is the small r?
+N074 · Daniel wipes the table dry, and you get five questions, the way the paper asks them. First. In the formula for the E-M-I, which rate is the small r?
 
 > 1 C: "1. EMI formula: r = ?" · H: 7 s
 
-N074 · The rate for one month, the yearly rate by twelve.
+N075 · The rate for one month, the yearly rate by twelve.
 
 > 1 C: "yearly rate ÷ 12"
 
-N075 · Second. The whole principal in one payment at the end, and nothing before. What is this called?
+N076 · Second. The whole principal in one payment at the end, and nothing before. What is this called?
 
 > 1 C: "2. PRINCIPAL in ONE payment at maturity = ?" · H: 7 s
 
-N076 · Bullet repayment.
+N077 · Bullet repayment.
 
 > 1 C: "BULLET"
 
-N077 · Third. One lakh, one per cent a month, and the annuity factor is eleven point two five five. What do you do?
+N078 · Third. One lakh, one per cent a month, and the annuity factor is eleven point two five five. What do you do?
 
 > 1 C: "3. Rs 1,00,000 · FACTOR 11.255: what next?" · H: 9 s
 
-N078 · Divide. One lakh by eleven point two five five is about eight thousand eight hundred and eighty-five.
+N079 · Divide. One lakh by eleven point two five five is about eight thousand eight hundred and eighty-five.
 
 > 1 C: "LOAN ÷ FACTOR = Rs 8,885"
 
-N079 · Fourth. As the months pass, what happens to the interest inside the instalment?
+N080 · Fourth. As the months pass, what happens to the interest inside the instalment?
 
 > 1 C: "4. INTEREST part over time?" · H: 7 s
 
-N080 · It falls.
+N081 · It falls.
 
 > 1 C: "FALLS"
 
-N081 · Fifth. Interest is counted on the first amount for the whole time. Flat rate or reducing balance?
+N082 · Fifth. Interest is counted on the first amount for the whole time. Flat rate or reducing balance?
 
 > 1 C: "5. interest on the ORIGINAL amount: which method?" · H: 7 s
 
-N082 · Flat rate.
+N083 · Flat rate.
 
 > 1 C: "FLAT RATE"
 
 ## From memory
 
-N083 · Turn the sheet over. Can you say it without looking?
+N084 · Turn the sheet over. Can you say it without looking?
 
 > 1 M: EMI = P × r × (1 + r)ⁿ ÷ [(1 + r)ⁿ − 1], r and n MONTHLY → inside: INTEREST falls, PRINCIPAL rises → more months: EMI ↓, total interest ↑ → FLAT: on the first amount ↔ REDUCING: on the balance → BULLET: all at the end ↔ BALLOON: small ones, then a large one
 
-N084 · What is the smallest amount that an instalment can never go below?
+N085 · What is the smallest amount that an instalment can never go below?
 
 > 1 C: "EMI is always more than?" · H: 9 s
 
-N085 · The loan divided by the number of months.
+N086 · The loan divided by the number of months.
 
 > 1 C: "LOAN ÷ MONTHS"
 
-N086 · And which loan is cheaper, at the same number on the paper, flat or reducing?
+N087 · And which loan is cheaper, at the same number on the paper, flat or reducing?
 
 > 1 C: "same rate: cheaper FLAT or REDUCING?" · H: 7 s
 
-N087 · Reducing.
+N088 · Reducing.
 
 > 1 C: "REDUCING"
 
-N088 · Sankari pins the sheet to the wall, next to her pickle labels. Then her cousin Arul calls from Chennai. His cement company also needs money, two hundred crore.
+N089 · Sankari pins the sheet to the wall, next to her pickle labels. Then her cousin Arul calls from Chennai. His cement company also needs money, two hundred crore.
 
 > 1 C: "Arul's company needs Rs 200 CRORE"
 
-N089 · From a bank? No, he says, we cut it into small papers of a thousand rupees each, and you can buy one too. She holds the phone away from her ear. What kind of paper?
+N090 · From a bank? No, he says, we cut it into small papers of a thousand rupees each, and you can buy one too. She holds the phone away from her ear. What kind of paper?
 
 > 1 C: "next: BONDS"

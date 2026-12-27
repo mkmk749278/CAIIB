@@ -1,6 +1,6 @@
 # A06 · "Limes from her own brother" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 23 of 23 past questions · last two fresh listeners 8 / 8 / 8 / 8 and 8 / 8 / 8 / 8 (clarity, flow, exam, keep watching)
 - Syllabus: A1.4 (AS 3, 14, 17 to 25, 27 and 28).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · rules as on 31 December 2026". Companies (Accounting Standards) Rules, 2021; Companies (Indian Accounting Standards) Rules, 2015.
 - Story: Porunai Bank, Tenkasi: Sankari's family lunch, the firm imagined as a group of companies: Thenmozhi, Ponnusamy, Zakira; Sankari, Marimuthu, aunt Valliammai. Case: Mottai Commercial Bank, Virudhunagar: Gomathi, Rahim.
@@ -78,7 +78,7 @@ N016 · And if she took it only for the festival week? Then it is a plain rent. 
 
 > 1 C: "OPERATING LEASE: only rent, a cost"
 
-N017 · A contract for a service alone, say a cook for a wedding, is no lease at all.
+N017 · A contract for a service alone, say a cook for a wedding, is no lease at all. And the standard counts for leases from the first of April two thousand and one.
 
 > 1 C: "Pure SERVICE contract: NOT a lease · AS 19 for leases from 1 APRIL 2001"
 
@@ -146,252 +146,264 @@ N032 · The third is financing. A loan comes in, shares are sold, a loan is paid
 
 > 1 C: "3. FINANCING: loans, shares, capital"
 
-N033 · In a bank it is different, of course. For us, loans and deposits are the daily business. So they are operating.
+N033 · And where do interest and dividends go? If a normal company pays them, that is financing. If it receives them, that is investing.
+
+> 1 C: "INTEREST, DIVIDENDS (non-financial firm): PAID = FINANCING · RECEIVED = INVESTING"
+
+N034 · In a bank it is different, of course. For us, loans and deposits are the daily business. So they are operating.
 
 > 1 C: "BANK: loans and deposits = OPERATING"
 
-N034 · And what counts as cash? The box, the bank account, and also what turns into cash within three months, almost without risk. That is a cash equivalent.
+N035 · And what counts as cash? The box, the bank account, and also what turns into cash within three months, almost without risk. That is a cash equivalent.
 
 > 1 C: "CASH EQUIVALENT: up to 3 MONTHS, almost no risk"
 
-N035 · Which are the three drawers of the cash flow statement?
+N036 · Which are the three drawers of the cash flow statement?
 
 > 1 C: "Three parts?" · H: 8 s
 
-N036 · Operating, investing, financing.
+N037 · Operating, investing, financing.
 
 > 1 C: "OPERATING · INVESTING · FINANCING"
 
-N037 · A pickle maker sells an old machine. Which drawer?
+N038 · A pickle maker sells an old machine. Which drawer?
 
 > 1 C: "Old machine sold: which part?" · H: 6 s
 
-N038 · Investing.
+N039 · Investing.
 
 > 1 C: "INVESTING"
 
-N039 · A deposit that ends in two months. Is it a cash equivalent?
+N040 · A deposit that ends in two months. Is it a cash equivalent?
 
 > 1 C: "Deposit, 2 months to go: cash equivalent?" · H: 6 s
 
-N040 · Yes.
+N041 · Yes.
 
 > 1 C: "YES"
 
 ## Firms that belong together
 
-N041 · The rice is coming, so let us build a big family of firms, like the people on this mat.
+N042 · The rice is coming, so let us build a big family of firms, like the people on this mat.
 
 > 1 C: "How strong is the tie?"
 
-N042 · When one company controls another, the parent and subsidiary prepare one consolidated financial statement, as if they were a single firm. That is A-S twenty-one.
+N043 · When one company controls another, the parent and subsidiary prepare one consolidated financial statement, as if they were a single firm. That is A-S twenty-one.
 
 > 1 C: "CONTROL → SUBSIDIARY → AS 21, CONSOLIDATED statements"
 
-N043 · What they sell to each other is taken out, or it would be counted twice.
+N044 · What they sell to each other is taken out, or it would be counted twice.
 
 > 1 C: "Sales INSIDE the group are ELIMINATED"
 
-N044 · A company has twenty per cent or more of the votes in another. It has a say, but it cannot command. That is an associate, A-S twenty-three.
+N045 · A company has twenty per cent or more of the votes in another. It has a say, but it cannot command. That is an associate, A-S twenty-three.
 
 > 1 C: "SIGNIFICANT INFLUENCE, usually 20% or more → ASSOCIATE → AS 23"
 
-N045 · Instead of adding all of the associate's sales and expenses, the investor shows just its share of profit in one single line. That is called the equity method.
+N046 · Instead of adding all of the associate's sales and expenses, the investor shows just its share of profit in one single line. That is called the equity method.
 
 > 1 C: "shown by the EQUITY METHOD"
 
-N046 · Two companies run a third one together. That is a joint venture, A-S twenty-seven, where each partner adds its own share of every asset, income, and expense, not just one line of profit.
+N047 · Two companies run a third one together. That is a joint venture, A-S twenty-seven, where each partner adds its own share of every asset, income, and expense, not just one line of profit.
 
 > 1 C: "JOINT CONTROL → JOINT VENTURE → AS 27, PROPORTIONATE consolidation"
 
-N047 · It has three forms. They share operations, they share assets, or they share a company.
+N048 · It has three forms. They share operations, they share assets, or they share a company.
 
 > 1 C: "JOINTLY CONTROLLED: OPERATIONS · ASSETS · ENTITIES"
 
-N048 · And if two firms become one, that is A-S fourteen, amalgamation. There are two ways.
+N049 · And if two firms become one, that is A-S fourteen, amalgamation. There are two ways.
 
 > 1 C: "AS 14: AMALGAMATION, 2 methods"
 
-N049 · If it is a true merger, all figures are carried over as they stand. That is pooling of interests.
+N050 · If it is a true merger, all figures are carried over as they stand. That is pooling of interests.
 
 > 1 C: "MERGER → POOLING OF INTERESTS: existing book values"
 
-N050 · If one buys the other, it is the purchase method, and the assets and liabilities may be revalued.
+N051 · If one buys the other, it is the purchase method, and the assets and liabilities may be revalued.
 
 > 1 C: "PURCHASE → PURCHASE METHOD: fair values possible"
 
-N051 · A firm holds twenty-five per cent of the votes in another. What is the other one called?
+N052 · If the buyer pays more than the firm's assets are worth, the extra is goodwill, and it is normally written off within five years.
+
+> 1 C: "GOODWILL on amalgamation: written off over up to 5 YEARS"
+
+N053 · A firm holds twenty-five per cent of the votes in another. What is the other one called?
 
 > 1 C: "25% of the votes: the other is called?" · H: 7 s
 
-N052 · An associate.
+N054 · An associate.
 
 > 1 C: "ASSOCIATE"
 
-N053 · In which method do all book values stay as they are?
+N055 · In which method do all book values stay as they are?
 
 > 1 C: "Book values stay: which method?" · H: 7 s
 
-N054 · Pooling of interests.
+N056 · Pooling of interests.
 
 > 1 C: "POOLING OF INTERESTS"
 
 ## Five short ones
 
-N055 · Before the payasam comes, five more, and for each one just one idea.
+N057 · Before the payasam comes, five more, and for each one just one idea.
 
 > 1 C: "One idea each"
 
-N056 · First, A-S seventeen, segment reporting: a large firm shows its results separately for each business segment, pickles here and papad there.
+N058 · First, A-S seventeen, segment reporting: a large firm shows its results separately for each business segment, pickles here and papad there.
 
 > 1 C: "AS 17, SEGMENT REPORTING: by business and by region"
 
-N057 · Next, A-S twenty-two. The tax office calculates profit in one way, and the company's books in another. When those timing differences even out in later years, the tax shifted to a future year is called deferred tax.
+N059 · Next, A-S twenty-two. The tax office calculates profit in one way, and the company's books in another. When those timing differences even out in later years, the tax shifted to a future year is called deferred tax.
 
 > 1 C: "AS 22, TAXES ON INCOME: TIMING differences → DEFERRED TAX"
 
-N058 · Next, A-S twenty-four, discontinuing operations. When a part of the business is being closed or sold, the reader must see this part separately.
+N060 · If the books show more profit than the tax office does, more tax will come later. That is a deferred tax liability. In the opposite case it is a deferred tax asset.
+
+> 1 C: "BOOK profit > TAX profit → DEFERRED TAX LIABILITY · opposite → DEFERRED TAX ASSET"
+
+N061 · Next, A-S twenty-four, discontinuing operations. When a part of the business is being closed or sold, the reader must see this part separately.
 
 > 1 C: "AS 24, DISCONTINUING OPERATIONS: the closing part is shown separately"
 
-N059 · Then A-S twenty-five, interim financial reporting. That means a report in between the annual ones, for example every quarter. The law or the market regulator decides who must publish an interim report, not this standard.
+N062 · Then A-S twenty-five, interim financial reporting. That means a report in between the annual ones, for example every quarter. The law or the market regulator decides who must publish an interim report, not this standard.
 
 > 1 C: "AS 25, INTERIM REPORTING: what it must contain · WHO must publish: law or SEBI"
 
-N060 · Finally, A-S twenty-eight, impairment of assets. Suppose a machine stands in the books at one lakh, but it is really worth only seventy thousand. That drop in value is called impairment.
+N063 · Finally, A-S twenty-eight, impairment of assets. Suppose a machine stands in the books at one lakh, but it is really worth only seventy thousand. That drop in value is called impairment.
 
 > 1 C: "AS 28, IMPAIRMENT: book value > RECOVERABLE amount"
 
-N061 · And what is it really worth? You compare two figures: what you would get if you sold it today, and the total money it can still earn over its remaining use. You take whichever is higher.
+N064 · And what is it really worth? You compare two figures: what you would get if you sold it today, and the total money it can still earn over its remaining use. You take whichever is higher.
 
 > 1 C: "RECOVERABLE AMOUNT = HIGHER of net selling price and VALUE IN USE"
 
-N062 · In the books one lakh. If sold, sixty thousand. In use, seventy thousand. How big is the loss?
+N065 · In the books one lakh. If sold, sixty thousand. In use, seventy thousand. How big is the loss?
 
 > 1 C: "Book 1,00,000 · sale 60,000 · in use 70,000: impairment loss?" · H: 14 s
 
-N063 · Thirty thousand. We compare with seventy, the higher one.
+N066 · Thirty thousand. We compare with seventy, the higher one.
 
 > 1 C: "1,00,000 − 70,000 = Rs 30,000"
 
-N064 · Which standard deals with deferred tax?
+N067 · Which standard deals with deferred tax?
 
 > 1 C: "Deferred tax: AS?" · H: 6 s
 
-N065 · Twenty-two.
+N068 · Twenty-two.
 
 > 1 C: "AS 22"
 
 ## Virudhunagar, Mottai Commercial Bank
 
-N066 · Now let us test these standards on real bank papers. In Virudhunagar, Rahim at Mottai Commercial Bank has the report of an oil mill group, and Gomathi asks him.
+N069 · Now let us test these standards on real bank papers. In Virudhunagar, Rahim at Mottai Commercial Bank has the report of an oil mill group, and Gomathi asks him.
 
 > 1 C: "Mottai Commercial Bank, Virudhunagar"
 
-N067 · The mill holds sixty per cent of a transport firm and controls it. Which standard for the common statement?
+N070 · The mill holds sixty per cent of a transport firm and controls it. Which standard for the common statement?
 
 > 1 C: "60% and control: AS?" · H: 7 s
 
-N068 · Twenty-one.
+N071 · Twenty-one.
 
 > 1 C: "AS 21"
 
-N069 · It sold oil for two crore to this transport firm. What happens to these two crore in the group's statement?
+N072 · It sold oil for two crore to this transport firm. What happens to these two crore in the group's statement?
 
 > 1 C: "Sales of Rs 2 crore inside the group: what happens?" · H: 7 s
 
-N070 · They are taken out.
+N073 · They are taken out.
 
 > 1 C: "ELIMINATED"
 
-N071 · It paid back a term loan of fifty lakh. Which drawer of the cash flow statement?
+N074 · It paid back a term loan of fifty lakh. Which drawer of the cash flow statement?
 
 > 1 C: "Term loan repaid: which part of the cash flow?" · H: 6 s
 
-N072 · Financing.
+N075 · Financing.
 
 > 1 C: "FINANCING"
 
-N073 · And it rents a tanker for its entire useful life. Which lease is that?
+N076 · And it rents a tanker for its entire useful life. Which lease is that?
 
 > 1 C: "Tanker for its whole life: which lease?" · H: 6 s
 
-N074 · A finance lease.
+N077 · A finance lease.
 
 > 1 C: "FINANCE LEASE"
 
 ## Five questions, the way the paper asks them
 
-N075 · Everybody has eaten, so nobody runs away. Five questions. First. Which standard deals with leases?
+N078 · Everybody has eaten, so nobody runs away. Five questions. First. Which standard deals with leases?
 
 > 1 C: "1. Leases: AS?" · H: 6 s
 
-N076 · Nineteen.
+N079 · Nineteen.
 
 > 1 C: "AS 19"
 
-N077 · Second. Somebody writes that related parties come under A-S seventeen. Which standard is actually right?
+N080 · Second. Somebody writes that related parties come under A-S seventeen. Which standard is actually right?
 
 > 1 C: "2. "Related parties: AS 17". Right is?" · H: 6 s
 
-N078 · A-S eighteen. Seventeen is segment reporting.
+N081 · A-S eighteen. Seventeen is segment reporting.
 
 > 1 C: "AS 18"
 
-N079 · Third. In which part does a pickle maker show the money from customers?
+N082 · Third. In which part does a pickle maker show the money from customers?
 
 > 1 C: "3. Money from customers: which part?" · H: 6 s
 
-N080 · Operating.
+N083 · Operating.
 
 > 1 C: "OPERATING"
 
-N081 · Fourth. Which two figures does A-S twenty ask for?
+N084 · Fourth. Which two figures does A-S twenty ask for?
 
 > 1 C: "4. AS 20: which two figures?" · H: 7 s
 
-N082 · Basic and diluted earnings per share.
+N085 · Basic and diluted earnings per share.
 
 > 1 C: "BASIC · DILUTED EPS"
 
-N083 · Fifth. A firm is closing its papad business. Which standard?
+N086 · Fifth. A firm is closing its papad business. Which standard?
 
 > 1 C: "5. Closing a line of business: AS?" · H: 6 s
 
-N084 · Twenty-four.
+N087 · Twenty-four.
 
 > 1 C: "AS 24"
 
 ## From memory
 
-N085 · Look around the mat, and give each person a number. The brother who sells limes?
+N088 · Look around the mat, and give each person a number. The brother who sells limes?
 
 > 1 M: AS 18: control = tell even without a deal → AS 19: finance lease (asset + debt), operating lease (rent) → AS 20: basic, diluted → AS 3: operating, investing, financing · 3 months → AS 21 control · AS 23 20% · AS 27 together · AS 14 merger = pooling → AS 17 segments · 22 deferred tax · 24 closing · 25 interim · 28 impairment · H: 13 s
 
-N086 · Eighteen, related parties.
+N089 · Eighteen, related parties.
 
 > 1 C: "AS 18"
 
-N087 · The aunt with the van?
+N090 · The aunt with the van?
 
 > 1 C: "The aunt's van?" · H: 6 s
 
-N088 · Nineteen, leases.
+N091 · Nineteen, leases.
 
 > 1 C: "AS 19"
 
-N089 · And the empty cash box?
+N092 · And the empty cash box?
 
 > 1 C: "The empty cash box?" · H: 6 s
 
-N090 · Three, cash flow statements.
+N093 · Three, cash flow statements.
 
 > 1 C: "AS 3"
 
-N091 · On our way out a cousin from Chennai calls after us. In my company we do not use A-S nineteen, he says. We use Ind A-S one hundred and sixteen.
+N094 · On our way out a cousin from Chennai calls after us. In my company we do not use A-S nineteen, he says. We use Ind A-S one hundred and sixteen.
 
 > 1 C: ""We use Ind AS 116""
 
-N092 · The same van, but another number and another rule? Take a banana leaf with you before you go, aunt Valliammai insists.
+N095 · The same van, but another number and another rule? Take a banana leaf with you before you go, aunt Valliammai insists.
 
 > 1 C: "Another set of rules for large companies: next"

@@ -12,7 +12,7 @@ Wait, says Sankari. If I make these hundred jars, does the landlord want more re
 No. The rent is paid, with or without the hotel. So what do these jars really cost me more? || what do they cost EXTRA?
 This one question is the whole class. We first divide the cost, then we meet the word contribution, and then a percentage that the paper asks for again and again. || MARGINAL COST → CONTRIBUTION → P/V RATIO
 ## The cost of one more
-On the card stand twenty rupees of mango, ten of work, and ten of rent. If she makes one jar more, she needs more mangoes and more work. The rent stays. || 20 MANGO + 10 WORK + 10 RENT
+On Sankari's cost card, each jar takes twenty rupees of mango, ten of work, and ten of rent. If she makes one more jar, she needs more mangoes and more work, while the rent stays the same. || 20 MANGO + 10 WORK + 10 RENT
 So one more jar costs thirty rupees. That is the marginal cost. The cost of one additional piece. || MARGINAL COST = cost of ONE MORE UNIT = VARIABLE COST = Rs 30
 Direct material, direct labour, direct expenses, and the variable overheads. All that grows with the number. || DIRECT MATERIAL + LABOUR + EXPENSES + VARIABLE OVERHEADS
 Now the hotel. Thirty-five come in, and thirty go out. What remains from each jar? || 35 − 30 = ? || 8
@@ -49,7 +49,7 @@ Before you can count in this way, you must cut such a cost in two. || SEMI-VARIA
 The simplest way takes the best month and the weakest month. In the printing shop next door, the best had one thousand posters and a bill of eight thousand. The weakest had six hundred posters and six thousand. || HIGH: 1,000 POSTERS, Rs 8,000 · LOW: 600 POSTERS, Rs 6,000
 Four hundred posters more cost two thousand rupees more. So how much is it per poster? || 2,000 ÷ 400 = ? || 8
 Five rupees. The rest, three thousand, is fixed. || Rs 5 per POSTER · 8,000 − 5,000 = 3,000 FIXED
-This is the high-low method. You could also draw a graph, or calculate a line by the least squares. || HIGH-LOW · SCATTER GRAPH · LEAST SQUARES
+This is the high-low method. You could also plot a scatter graph, or use the least squares method. || HIGH-LOW · SCATTER GRAPH · LEAST SQUARES
 And a sentence that is often wrong in the paper. In the short run, fixed costs vary with the output. True or false? || FIXED costs vary in the SHORT RUN: true? || 7
 False. The total stays the same. || FALSE: TOTAL FIXED COST stays
 And the variable cost? Per jar it stays the same, but in total it grows. || VARIABLE: per UNIT same, TOTAL grows
@@ -74,7 +74,7 @@ And here is a fine difference. With absorption costing, whoever makes many jars 
 With marginal costing that is not possible. The profit grows only if you sell. || MARGINAL: PROFIT follows SALES
 Can the stock in the balance sheet be valued at marginal cost? || BALANCE SHEET at MARGINAL COST? || 6
 No. || NO
-And what helps you against the mistakes from last class, setting a standard and comparing? That is standard costing. Both can be used together. || STANDARD COSTING: CONTROL · MARGINAL COSTING: DECISIONS · both TOGETHER possible
+And remember from last class, setting a standard and comparing actuals is standard costing, and marginal costing can be used together with it. || STANDARD COSTING: CONTROL · MARGINAL COSTING: DECISIONS · both TOGETHER possible
 ## Twenty out of fifty
 Of the fifty rupees for a jar, twenty are contribution. Which percentage is that? || 20 ÷ 50 = ? || 8
 Forty per cent. || 40%
@@ -88,10 +88,10 @@ And now with two years. You are not told the variable cost, only the sales and t
 The fixed cost stays the same. So what the profit has gained comes only from the additional sales. || P/V = CHANGE in PROFIT ÷ CHANGE in SALES
 Seven lakh more profit on thirty-five lakh more sales. The ratio? || 7 ÷ 35 = ? || 9
 Twenty per cent. || 20%
-You can also go backwards. A new product shall have a ratio of twenty-five per cent, and its variable cost is three hundred rupees. What is the lowest price? || P/V 25% · VARIABLE 300: PRICE? || 15
+You can also work backwards. A new product needs a P/V ratio of twenty-five per cent, and its variable cost is three hundred rupees. What is the lowest price? || P/V 25% · VARIABLE 300: PRICE? || 15
 Four hundred rupees. The three hundred are seventy-five per cent of the price. || 300 ÷ 0.75 = Rs 400
 The trap is to add twenty-five per cent to three hundred. That gives three hundred and seventy-five, and it is wrong. || 300 + 25% = 375 ✗
-And if the contribution is three hundred, with the same ratio, how much are the sales? || CONTRIBUTION 300 · P/V 25%: SALES? || 11
+And if the contribution is three hundred, with the same ratio, what are the sales? || CONTRIBUTION 300 · P/V 25%: SALES? || 11
 One thousand two hundred. || 300 ÷ 0.25 = Rs 1,200
 How do you make the ratio better? A higher price, a lower variable cost, or more of the product with the better ratio. || BETTER P/V: PRICE ↑ · VARIABLE COST ↓ · better MIX
 And a lower rent? That gives more profit, but the ratio does not move. || lower FIXED COST: P/V unchanged

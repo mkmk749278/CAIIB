@@ -18,7 +18,7 @@ N002 · Mr Ganapathy, the auditor, wipes his glasses and says, that is not a thr
 
 > 1 C: "WHO pays, and on WHAT"
 
-N003 · There is a new law, and many old question papers have the numbers of the old one. We learn today's law, and the old numbers you see on the cards.
+N003 · There is a new law, and many old question papers still use the old section numbers. We will learn today's law and note the key old numbers along the way.
 
 > 1 C: "TODAY: Income-tax Act, 2025 · OLD: Income-tax Act, 1961"
 
@@ -204,7 +204,7 @@ N046 · The second is house property. That is the rent. And if somebody lives in
 
 > 1 C: "2. HOUSE PROPERTY: rent · less HOME LOAN INTEREST, section 22 (old: 24(b))"
 
-N047 · For your own house up to two lakh a year, if it is finished within five years, and the lender certifies it. That is in the old way of paying tax, which many still choose.
+N047 · For your own house, up to two lakh rupees a year, if it is finished within five years and the lender certifies it, that is under the old tax regime, which many still choose.
 
 > 1 C: "own house: up to Rs 2 LAKH, old regime · otherwise Rs 30,000"
 
@@ -292,7 +292,7 @@ N067 · Careful, there is a difference between exempt and deduction. Exempt is n
 
 > 1 C: "EXEMPT ≠ DEDUCTION"
 
-N068 · The premium for a life insurance is a deduction. The money that comes out of it can be exempt.
+N068 · The premium for a life insurance policy is a deduction, while the maturity money that comes out of it can be exempt.
 
 > 1 C: "PREMIUM paid: DEDUCTION · MONEY received: EXEMPT"
 
@@ -300,7 +300,7 @@ N069 · Interest on the savings account is not exempt. It is counted, and in the
 
 > 1 C: "SAVINGS INTEREST: taxable · deduction Rs 10,000, SENIOR CITIZENS Rs 50,000, section 153 (old: 80TTA, 80TTB)"
 
-N070 · And the temple trust up the hill? A charitable trust is free, if it is registered and uses the money for its purpose.
+N070 · And the temple trust up the hill? A charitable trust is exempt from tax if it is registered and uses its money for its purpose.
 
 > 1 C: "CHARITABLE or RELIGIOUS TRUST: exempt if REGISTERED and money used for the purpose (old: sections 11, 12)"
 
@@ -360,7 +360,7 @@ N083 · House property.
 
 > 1 C: "HOUSE PROPERTY"
 
-N084 · Slip two. He grows vegetables on his own field, and sells them. Tax?
+N084 · Slip two. He grows vegetables on his own field and sells them. Is that income taxed?
 
 > 1 C: "VEGETABLES from his own FIELD: TAX?" · H: 8 s
 

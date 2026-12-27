@@ -28,7 +28,7 @@ N004 · Madhav's cousin burns bricks. Every brick is like the other. There it is
 
 > 1 C: "UNIT COSTING: TOTAL COST ÷ NUMBER of UNITS"
 
-N005 · This is called unit costing, or output costing. Bricks, coal, cement, a flour mill.
+N005 · This is called unit costing, or output costing, you see it in bricks, coal, cement, or a flour mill.
 
 > 1 C: "UNIT, OUTPUT, SINGLE COSTING: BRICKS · COAL · CEMENT · FLOUR"
 
@@ -48,11 +48,11 @@ N009 · Now the overheads of the factory come on top, thirty thousand. That give
 
 > 1 C: "+ FACTORY OVERHEADS 30,000 = WORKS COST 1,80,000"
 
-N010 · Then the office, twenty thousand. That gives the cost of production.
+N010 · Then office and administration overheads, twenty thousand, bringing the cost of production to two lakh.
 
 > 1 C: "+ ADMINISTRATION 20,000 = COST OF PRODUCTION 2,00,000"
 
-N011 · And then selling and delivery, ten thousand. That gives the cost of sales.
+N011 · And then selling and delivery, ten thousand, bringing the total cost of sales to two lakh ten thousand.
 
 > 1 C: "+ SELLING, DISTRIBUTION 10,000 = COST OF SALES 2,10,000"
 
@@ -110,7 +110,7 @@ N024 · This sheet is called the job cost card. It stays open until the order is
 
 > 1 C: "JOB COST CARD: own JOB NUMBER, open until DONE"
 
-N025 · What is written on it? The material, by a slip with which it is taken from the store.
+N025 · What is written on it? First, the material, taken from the store against a requisition slip.
 
 > 1 C: "MATERIAL: MATERIAL REQUISITION NOTE"
 
@@ -164,7 +164,7 @@ N037 · Second, a cost that several departments share is divided fairly. That is
 
 > 1 C: "2. APPORTIONMENT: SHARED cost → divided"
 
-N038 · What is fair? The rent by floor space, the canteen by the number of people, and the power by the strength of the machines.
+N038 · What is fair? The rent by floor space, the canteen by the number of people, and the power by the horsepower of the machines.
 
 > 1 C: "RENT: FLOOR AREA · CANTEEN: HEADS · POWER: HORSEPOWER"
 
@@ -280,7 +280,7 @@ N065 · Each new lot costs her two hours of cleaning and setting up. So large lo
 
 > 1 C: "SET-UP COST per lot: large LOTS are good"
 
-N066 · But jars that stand on the shelf cost money too, room and interest. So small lots would be good.
+N066 · But jars that stand on the shelf cost money too, for space and interest, that is called holding or shelf cost, so small lots would be good.
 
 > 1 C: "CARRYING COST: small LOTS are good"
 
@@ -288,7 +288,7 @@ N067 · In between there is a size where both together cost the least. That is t
 
 > 1 C: "ECONOMIC BATCH QUANTITY, EBQ"
 
-N068 · The formula goes like this. Two, times the need of the year, times the set-up cost of one lot. Divide by the cost of keeping one piece for a year. And from that the square root.
+N068 · The formula goes like this. Two, times the need of the year, times the set-up cost of one lot. Divide by the cost of keeping one piece for a year, known as the carrying cost. And from that the square root.
 
 > 1 C: "EBQ = √( 2 × A × S ÷ C )"
 
@@ -354,7 +354,7 @@ N083 · Eight hundred and sixty rupees.
 
 > 1 C: "Rs 860"
 
-N084 · And his overheads were charged with fifty thousand, but only forty-six thousand were spent. What is that?
+N084 · And he charged fifty thousand rupees of overheads to the orders, but only forty-six thousand were actually spent. What is that?
 
 > 1 C: "CHARGED 50,000 · SPENT 46,000: ?" · H: 9 s
 
@@ -410,7 +410,7 @@ N096 · Let the five hundred jars pass before you once more.
 
 > 1 M: PRIME COST + FACTORY = WORKS COST + OFFICE = COST OF PRODUCTION + SELLING = COST OF SALES → JOB: card per order → ALLOCATE · APPORTION · ABSORB → BATCH: lot ÷ number → EBQ √(2AS ÷ C)
 
-N097 · Build the cost sheet from the bottom to the top. What are the four steps?
+N097 · Build the cost sheet from the top to the bottom. What are the four steps?
 
 > 1 C: "4 STEPS = ?" · H: 13 s
 

@@ -120,7 +120,7 @@ N026 · Nine lakh sixty thousand rupees.
 
 > 1 C: "10,00,000 − 40,000 = Rs 9,60,000"
 
-N027 · And if you do want to give the by-product a cost, you count backwards. From its price you take off the profit, the selling cost and the later work. What remains is its share.
+N027 · And if you do want to give the by-product a cost, you use the reverse cost method and count backwards: from its price you subtract the profit, selling cost, and further work, and what remains is its share.
 
 > 1 C: "REVERSE COST METHOD: PRICE − PROFIT − SELLING − LATER WORK"
 
@@ -142,7 +142,7 @@ N031 · Joint products.
 
 ## Where nothing is made
 
-N032 · Isakki takes the bus to Tenkasi every morning. The bus makes nothing. And yet its owner wants to know what he must charge.
+N032 · Now we leave factories behind. Isakki takes the bus to Tenkasi every morning, the bus makes nothing, yet its owner still needs to know what to charge.
 
 > 1 C: "BUS: makes NOTHING, but has COSTS"
 
@@ -166,7 +166,7 @@ N037 · Those that come when it runs, above all diesel. These are the running ch
 
 > 1 C: "2. RUNNING: DIESEL · OIL"
 
-N038 · And repairs and tyres, somewhere in between.
+N038 · And repairs and tyres sit in between as semi-variable repair costs.
 
 > 1 C: "3. MAINTENANCE: REPAIRS · TYRES"
 
@@ -240,7 +240,7 @@ N055 · One thousand two hundred. This is the absolute one.
 
 > 1 C: "ABSOLUTE: each LEG by itself = 1,200"
 
-N056 · Or you take the whole way, one hundred and fifty kilometres, times the average load, seven tonnes. That gives one thousand and fifty. This is the commercial one.
+N056 · Or you take the whole distance, one hundred and fifty kilometres, times the average of ten and four, which is seven tonnes, giving one thousand and fifty, this is the commercial tonne-kilometre.
 
 > 1 C: "COMMERCIAL: 150 × AVERAGE 7 = 1,050"
 
@@ -258,7 +258,7 @@ N059 · And what does a bicycle maker do? The tubes come from one hall in a stre
 
 > 1 C: "BICYCLE: TUBES by PROCESS, PEDALS by BATCH, then ASSEMBLY"
 
-N060 · He needs several methods in one house. That is multiple costing, or composite costing. Ten past questions want this word.
+N060 · He needs several methods under one roof. That is multiple costing, or composite costing, and ten past questions test this term.
 
 > 1 C: "MULTIPLE, COMPOSITE COSTING: 2 or more METHODS together"
 

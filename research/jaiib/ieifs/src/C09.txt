@@ -69,6 +69,7 @@ Before we reach the end of the act, keep two common traps out of your way: the B
 Trade policy with foreign countries does not come from the Reserve Bank either. The commerce ministry makes it. || FOREIGN TRADE POLICY: Commerce Ministry, not RBI
 ## The two lists at the back
 At the very end of the act are two lists, called schedules. Our own bank is listed in the second schedule, and that is why we are called a scheduled bank. || SECOND SCHEDULE = the list of SCHEDULED BANKS
+The meaning of a scheduled bank is written in section two, letter e. || SCHEDULED BANK: defined in SECTION 2(e)
 What must a bank show to get on it? At least five lakh rupees of capital and reserves. And the Reserve Bank must be satisfied that it does not harm its depositors. || Needed: capital + reserves of at least Rs 5 LAKH · business not harmful to DEPOSITORS (Section 42(6))
 Five lakh is a joke today, yet that is still what the law says. || Rs 5 lakh, since 1934
 Must it earn a profit every year? No. That is not a condition, and the paper offers it as the wrong one. || NOT a condition: income above expenditure every year

@@ -4,4 +4,4 @@ echo open $(wc -l < .cache/open.txt); grep -v LISTEN .cache/open.txt | tr '\n' '
 [ -n "$N" ] && bash .cache/get.sh .cache/lis $N; for x in $N; do y=${x#JAIIB_}; echo -n "${y%%_*} "; P=${y%%_*} python3 .cache/rep.py 10 ${x#JAIIB_*_LISTEN_} 2>/dev/null| sed -n 2,3p | tr '\n' ' '; echo; done; python3 tools/gemini/pool_state.py | tail -6
 # 27 Dec 2026: past-question answers from Drive (jobs JAIIB_<PAPER>_COVER_Z<class>)
 C=$(grep from_ .cache/ls.txt | grep -oE '^JAIIB_(IEIFS|AFM)_COVER_Z\w+' | sort -u | while read n; do [ -s .cache/cov_in/${n#JAIIB_}.md ] || echo $n; done)
-[ -n "$C" ] && { rm -rf .cache/cvt; bash .cache/get.sh .cache/cvt $C; for n in $C; do cat .cache/cvt/${n}__* > .cache/cov_in/${n#JAIIB_}.md && echo "cover in $n"; done; }
+[ -n "$C" ] && { rm -rf .cache/cvt; bash .cache/get.sh .cache/cvt $C; for n in $C; do cat .cache/cvt/${n}__* | sed -E 's/ *`?((IEIFS|AFM)-[0-9]{4})([`* ]*\\?\|)/\n\1\3/g' > .cache/cov_in/${n#JAIIB_}.md && echo "cover in $n"; done; }

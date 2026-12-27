@@ -10,12 +10,13 @@
 Mr Wadhwa is here before all of us, with a magnifying glass. He is eighty-one, and he wants to buy a government bond that ends when he is eighty-eight. || JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026
 So he can read Tarini's paper for us. Seven point two five per cent, G-S, twenty thirty-three. || 7.25% GS 2033
 The first is the interest for a year. G-S means government security, so the Government of India pays. And the last is the year in which the money comes back. || 7.25% = COUPON · GS = GOVERNMENT SECURITY · 2033 = year of MATURITY
+Because the income is fixed, such papers are called fixed income securities. Another name is debt instruments, because the money is borrowed. || FIXED INCOME SECURITIES = DEBT INSTRUMENTS
 Many read twenty thirty-three as the year of issue. No, it is the end. || NOT the year of issue
 Today we learn what kinds of these papers there are, how you read them, where they are traded, and how you buy one at an auction. || 1. The kinds 2. Name and pay days 3. Where they trade 4. The auction
 ## Long loans to the government
-The treasury bill ends within a year. What is longer is called a dated security, because the day of its end is written on it. || SHORT: treasury bills · LONG: DATED GOVERNMENT SECURITIES (G-Secs)
+The treasury bill ends within a year. Anything longer is called a dated security, because its maturity date is written on it. || SHORT: treasury bills · LONG: DATED GOVERNMENT SECURITIES (G-Secs)
 How long can it be? From three years to fifty. Fifty is new, since twenty twenty-three. || 3 to 50 YEARS (old books: 5 to 40)
-Think of it. A child is born today, and will get the money when it is a grandparent. || 50 years
+Think of it. A child is born today, and will get the money when they are a grandparent. || 50 years
 You can begin with ten thousand rupees. || Minimum Rs 10,000 and multiples
 And the interest comes twice a year, every six months. || INTEREST: HALF-YEARLY
 Mr Wadhwa buys for one lakh, at seven point two five per cent. How much does he get each time? || 1 lakh at 7.25%
@@ -24,7 +25,7 @@ State governments borrow too. Their bonds used to be called State development lo
 They also pay every six months, and the Reserve Bank holds their auctions as well. || Half-yearly interest · auctions by RBI
 And there is a strange one, called STRIPS. Imagine that you cut a bond with scissors. Each interest payment becomes a small paper of its own, and the final amount becomes one too. || STRIPS: interest and principal are SEPARATED
 Each piece then pays only once, at its end, with no regular interest in between. Since regular interest on a bond is called a coupon, each piece is a zero coupon paper. || Each piece = ZERO COUPON
-Since June twenty twenty-five this can be done with the papers of the States as well, if they have at most fourteen years left and at least a thousand crore is outstanding. || State securities too since 12 JUNE 2025: up to 14 years left, at least Rs 1,000 CRORE outstanding
+Since June twenty twenty-five this can be done with State government securities as well, if they have at most fourteen years left and at least a thousand crore is outstanding. || State securities too since 12 JUNE 2025: up to 14 years left, at least Rs 1,000 CRORE outstanding
 How often does a State pay interest on its papers? || State securities: interest? || 6
 Every six months. || HALF-YEARLY
 How long may a government bond run at most today? || Government bond: longest? || 6
@@ -74,7 +75,7 @@ Everybody pays the same price. Which auction is it, Dutch or French? || All pay 
 Dutch, the uniform price. || DUTCH = UNIFORM PRICE
 The government sells bonds for twenty thousand crore. How much is kept for small bidders? || Centre, 20,000 crore: reserved? || 10
 Five per cent, a thousand crore. || 5% = Rs 1,000 CRORE
-On which machine is the auction held? || Auction: on which system? || 6
+On which platform is the auction held? || Auction: on which system? || 6
 On e-Kuber. || e-KUBER
 ## Aluva, Chalakudy River Bank
 Now a case from Kerala. Mathew sells pepper in Dubai, he is a non-resident, and he is home for ten days. At Chalakudy River Bank Reshma has two circulars for him. || Chalakudy River Bank, Aluva · Mathew, NRI
@@ -87,7 +88,7 @@ No, he may only buy. || ONLY LONG
 And in twenty thirty-six the last day falls on a holiday. When does he get his money? || Maturity on a holiday: paid on? || 7
 On the working day before. || PREVIOUS WORKING DAY
 ## Five questions, the way the paper asks them
-Mr Wadhwa lends you his glass for five more. First. What is the new name of State development loans? || 1. State development loans: new name? || 6
+Mr Wadhwa lends you his magnifying glass for five more. First. What is the new name of State development loans? || 1. State development loans: new name? || 6
 State government securities. || STATE GOVERNMENT SECURITIES
 Second. What is the smallest amount for a government bond? || 2. Smallest amount? || 6
 Ten thousand rupees. || Rs 10,000

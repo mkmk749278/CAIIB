@@ -28,10 +28,10 @@ What does a company do, then? It may use straight line in its own accounts, and 
 Which method does income tax law recognise for general business assets? || INCOME TAX, general business: which method? || 7
 Written down value. || WDV
 ## Good and bad sides
-Let us be fair to both. What speaks for equal parts? A child can calculate it. And it brings the book value exactly to zero, or to the scrap value. || STRAIGHT LINE + : simple · reaches ZERO or residual value
+Let us be fair to both. What are the advantages of the straight line method? A child can calculate it. And it brings the book value exactly to zero, or to the scrap value. || STRAIGHT LINE + : simple · reaches ZERO or residual value
 What goes against straight line? The total yearly cost keeps rising, and income tax law does not accept it for ordinary businesses. || STRAIGHT LINE − : burden rises with repairs · not for tax
-And for the written down value? The even burden. And it takes away much at the beginning, so when a better model comes after three years, little is left in the book. || WDV + : even burden · fits things that are soon OUTDATED · accepted for tax
-Against it, something always stays in the book. And to find the exact rate from cost, life and scrap, you need an n-th root formula, which a basic calculator cannot easily do. || WDV − : never zero · finding the RATE needs a root formula
+And for the written down value? The even burden. And it writes off a larger share in the early years, so when a better model comes after three years, very little book value is left. || WDV + : even burden · fits things that are soon OUTDATED · accepted for tax
+Against it, a small book value always remains on the books. And to find the exact rate from cost, life and scrap, you need an n-th root formula, which a basic calculator cannot easily do. || WDV − : never zero · finding the RATE needs a root formula
 Both methods share one weakness. The money in the machine could have earned interest, and neither of them counts that. || BOTH: ignore the INTEREST on the money invested
 A complicated formula to find the rate. Is this a weakness of straight line or of written down value? || Needs a ROOT to find the rate: which method? || 8
 Of written down value. || WDV
@@ -52,11 +52,11 @@ Three of these get a class of their own next, so do not learn them now. || (thre
 But one idea is forbidden for machines: revenue-based depreciation, where you say, this year I sold for ten lakh, so I will take more depreciation. Sales depend on prices and luck, not on the wear of a machine. || NOT allowed by AS 10: depreciation based on REVENUE
 Straight line, units of production, revenue-based. Which one is not a proper method for a machine? || Straight line · units of production · REVENUE-based: not allowed for a machine? || 8
 The revenue-based one. || REVENUE-based
-One quick trap from past papers: you may see the word FIFO in the options, is FIFO a method of depreciation? || FIFO: a method of depreciation? || 6
+One quick trap from past papers: you may see FIFO, First In First Out, in the options. Is FIFO a method of depreciation? || FIFO: a method of depreciation? || 6
 No, that is for the value of stock. || NO: for STOCK
 ## The fastest of all
 One relative of written down value is in a great hurry. It is called double declining balance. || DOUBLE DECLINING BALANCE
-You take the rate of the equal parts and double it. With a life of five years, one fifth is twenty per cent a year. Double is forty. || Life 5 years: 1 ÷ 5 = 20% → DOUBLE = 40%
+You take the straight line rate and double it. With a life of five years, one fifth is twenty per cent a year. Double is forty. || Life 5 years: 1 ÷ 5 = 20% → DOUBLE = 40%
 Then you use it like written down value, on what is left. || on the OPENING book value
 Sankari's computer cost sixty thousand, it lives three years, and nothing is left at the end. One third, doubled, is two thirds. || Computer 60,000 · 3 years · residual nil → rate 2/3
 In the first year two thirds of sixty thousand, forty thousand. How much is left in the book? || Year 1: 60,000 × 2 ÷ 3 = 40,000 → left? || 7

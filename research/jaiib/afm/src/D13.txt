@@ -10,13 +10,13 @@
 In Arul's cement works one hundred tonnes go into the mill, and ninety-five come out. Has somebody stolen five tonnes? || 100 TONNES in, 95 out: STOLEN?
 The plant manager laughs. No, that is dust and moisture, it happens every day. But last Tuesday it was only eighty-eight. And that is no longer funny. || DUST, MOISTURE: always · but 88?
 The whole art of this class lies in that. What was lost because it had to be, and what was lost because somebody slept? || had to be → NORMAL · need not → ABNORMAL
-We first look at how such a works counts at all. Then at the two losses, with the sums. And then at what is only half finished on the thirty-first of March. || PROCESS → LOSSES → HALF FINISHED
+First, we look at how a continuous factory like this calculates its cost. Then at the two losses, with the sums. And then at what is only half finished on the thirty-first of March. || PROCESS → LOSSES → HALF FINISHED
 ## One stage after the other
 Limestone is crushed, then ground, then burned, then ground once more. What leaves one stage is the raw material for the next. || OUTPUT of one stage = INPUT of the next
 At the end every bag is like the other. Nobody can say, this bag was made for Mr Mani. That is process costing. || PROCESS COSTING: HOMOGENEOUS product, CONTINUOUS stages
 Fourteen past questions want the industries. Oil refining and chemicals above all, then paper, sugar, cement and soap. || OIL · CHEMICALS · PAPER · SUGAR · CEMENT · SOAP · TEXTILES
 And what does not belong here? A shop, a bus, a tailor who works by measure, a painter of pictures. || NOT: RETAIL · TRANSPORT · TAILOR · PAINTINGS
-Each stage has an account of its own. In it stand the material, the wages and the overheads of the stage, and from it comes an average cost per tonne. || each PROCESS: own ACCOUNT → average COST per UNIT
+Each stage has an account of its own. It records the material, the wages, and the overheads of that stage, and gives an average cost per tonne. || each PROCESS: own ACCOUNT → average COST per UNIT
 Mostly the stages follow one after the other. That is sequential. Sometimes two run side by side and meet later, that is parallel. And sometimes one material is divided into different goods, that is selective. || SEQUENTIAL · PARALLEL · SELECTIVE
 Oil refinery, car maker, chemical works, fashion designer. Which two use process costing? || OIL REFINERY · CARS · CHEMICALS · FASHION: which 2? || 10
 The oil refinery and the chemical works. || OIL REFINERY · CHEMICALS
@@ -48,8 +48,8 @@ One thousand one hundred rupees. || 20 × 55 = Rs 1,100
 The scrap of these twenty brings five rupees each. How much goes to profit and loss in the end? || 1,100 − 20 × 5 = ? || 10
 One thousand. || Rs 1,000
 Now the opposite. One day nine hundred and ten come out, ten more than expected. That is an abnormal gain. || CAME 910 > 900: ABNORMAL GAIN
-It has the same value per piece, fifty-five. It is written on the left side of the process account, and then it goes to the profit. || at NORMAL COST · DEBIT the PROCESS ACCOUNT → PROFIT
-But a little must be taken off. Ten pieces less were lost, so there is also less scrap to sell. || minus the SCRAP not sold
+It has the same value per piece, fifty-five. It is written on the debit side of the process account, and then it goes to the costing profit and loss account. || at NORMAL COST · DEBIT the PROCESS ACCOUNT → PROFIT
+But a little must be taken off. Ten pieces less were lost, so at five rupees each, there is fifty rupees less scrap to sell. || minus the SCRAP not sold
 So how much is the gain in the end? || 10 × 55 − 10 × 5 = ? || 11
 Five hundred rupees. || Rs 500
 On which value is an abnormal loss counted, the scrap value or the cost of a good piece? || ABNORMAL LOSS at ? || 8
@@ -59,7 +59,7 @@ The good pieces. || GOOD UNITS
 ## Half finished on the thirty-first of March
 The mill does not stop because the year ends. On that evening there is always something inside that is neither raw nor finished. How do you count it? || 31 MARCH: WORK IN PROGRESS
 Two half cups of tea are as much tea as one full cup. With this thought it works. || 2 HALF cups = 1 FULL cup
-You turn half-finished pieces into finished ones. The number, times how far they are. These are the equivalent units. || EQUIVALENT UNITS = UNITS × DEGREE OF COMPLETION
+You turn half-finished pieces into finished ones. The number of units times their degree of completion, meaning how far finished they are. These are the equivalent units. || EQUIVALENT UNITS = UNITS × DEGREE OF COMPLETION
 Two hundred bolts are three quarters finished. How many whole ones is that? || 200 × 75% = ? || 8
 One hundred and fifty. || 150 EQUIVALENT UNITS
 But careful. The material usually goes in at the beginning, all at once, and the work grows slowly. So you must count each of them for itself. || MATERIAL and LABOUR: SEPARATELY
@@ -67,11 +67,11 @@ In a mixing hall stand one thousand pieces. The material is ninety per cent in, 
 Nine hundred for the material, and three hundred for the work. || 900 · 300
 And with five thousand pieces, all the material in, and sixty per cent of the work done? || 5,000: MATERIAL 100%, LABOUR 60%: ? || 11
 Five thousand, and three thousand. || 5,000 · 3,000
-Now a whole month. One thousand pieces were begun. Eight hundred are finished, and two hundred are left. In those the material is complete, but only half the work is done. || 1,000 begun · 800 DONE · 200 LEFT: MATERIAL 100%, WORK 50%
+Now a whole month. One thousand pieces were started. Eight hundred are finished, and two hundred are left. In those the material is complete, but only half the work is done. || 1,000 begun · 800 DONE · 200 LEFT: MATERIAL 100%, WORK 50%
 The material cost forty thousand rupees, and the work twenty-seven thousand. How many units do you count for each? || UNITS for MATERIAL? for WORK? || 15
 One thousand for the material. Nine hundred for the work, eight hundred and a hundred. || MATERIAL 800 + 200 = 1,000 · WORK 800 + 100 = 900
 So one piece costs forty rupees of material, and thirty of work. What is the stock of half-finished pieces worth? || 40,000 ÷ 1,000 = 40 · 27,000 ÷ 900 = 30: STOCK = ? || 17
-Eleven thousand rupees. || 200 × 40 + 100 × 30 = Rs 11,000
+Eleven thousand rupees, eight thousand for two hundred material units, and three thousand for one hundred work units. || 200 × 40 + 100 × 30 = Rs 11,000
 If something was already inside at the beginning of the month, there are two ways to count. You mix the old and the new costs, that is the weighted average. Or you finish the old ones first, that is first in, first out. || OPENING stock: WEIGHTED AVERAGE or FIFO
 The third way that you may remember, last in, first out, is not used here, and the standards do not allow it either. || LIFO: NOT used, not allowed by AS 2, Ind AS 2
 Which method is not used to value work in progress? || WORK IN PROGRESS: not by ? || 6
@@ -81,12 +81,12 @@ One hundred. || 100
 ## Profit inside the house
 One last thing. Arul wants to know whether each hall is worth its money. So the mill sells to the kiln, not at cost, but with a small profit. || MILL → KILN: at COST + PROFIT
 This is called inter-process profit. It shows how good each hall is. || INTER-PROCESS PROFIT: each stage as a PROFIT CENTRE
-But is it earned? Not as long as the cement lies in the own store. You cannot get rich by selling to yourself. || not REALISED while the stock is still in the HOUSE
+But is it earned? Not as long as the cement is still sitting in Arul's own store. You cannot get rich by selling to yourself. || not REALISED while the stock is still in the HOUSE
 So the account has three columns, total, cost and profit. And the profit that sits in the stock at the end of the year is taken out again. || 3 COLUMNS: TOTAL · COST · PROFIT → PROVISION for UNREALISED PROFIT
 The share is found like this. Profit column over total column, times the stock. || UNREALISED = PROFIT ÷ TOTAL × CLOSING STOCK
 In the last hall the total is two lakh, and forty thousand of it is profit. The stock there is worth fifty thousand. How much of it is unrealised profit? || 40,000 ÷ 2,00,000 × 50,000 = ? || 13
 Ten thousand rupees. || Rs 10,000
-In the balance sheet, does the stock stand at cost, or with this inner profit? || BALANCE SHEET: STOCK at ? || 7
+In the balance sheet, does the stock stand at cost, or with this inter-process profit? || BALANCE SHEET: STOCK at ? || 7
 At cost. || COST
 ## Bodi, Vaigaiyar Bank
 Now let us test you in Bodi, where it smells of cardamom in every street. At Vaigaiyar Bank, Anbu has the books of a soap factory, and Paavai brings the calculator. || Vaigaiyar Bank, Bodi

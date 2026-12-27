@@ -128,7 +128,7 @@ N028 · And he must be a chartered accountant, or a firm in which most of the pa
 
 > 1 C: "CHARTERED ACCOUNTANT, or a firm with a majority of CA partners in India"
 
-N029 · The paper likes to give you three wrong sentences on this. The management decides how often it is done. The auditor prepares the accounts. Its first aim is to make the work more efficient. All three are wrong.
+N029 · The exam paper likes to give you three wrong statements on this. The management decides how often it is done. The auditor prepares the accounts. Its first aim is to make the work more efficient. All three are wrong.
 
 > 1 C: "✗ management sets how often · ✗ auditor prepares the accounts · ✗ first aim is efficiency"
 
@@ -188,7 +188,7 @@ N042 · Mr Ganapathy holds up his letter again. He gets three years in a row, an
 
 > 1 C: "3 YEARS in a row, approved each year"
 
-N043 · And then he must go. For how long, before he can come back to the same bank?
+N043 · And then he must go, guess how long he must stay away before he can come back to the same bank?
 
 > 1 C: "Then OUT for how long?" · H: 7 s
 
@@ -234,7 +234,7 @@ N053 · There is also a maximum limit, set in four slabs by asset size. Up to fi
 
 > 1 C: "up to 5 LAKH CRORE: 4 firms · up to 10: 6"
 
-N054 · Up to twenty, eight firms. And above that, twelve.
+N054 · Up to twenty lakh crore, eight firms. And above twenty lakh crore, twelve.
 
 > 1 C: "up to 20: 8 · above 20: 12"
 
@@ -330,7 +330,7 @@ N076 · The prior approval of the Reserve Bank.
 
 > 1 C: "PRIOR APPROVAL of the RBI"
 
-N077 · The long report came in on the first of June. Until when must it reach the Reserve Bank?
+N077 · The long form audit report came in on the first of June. By when must it reach the Reserve Bank?
 
 > 1 C: "LFAR received 1 June: to RBI by?" · H: 10 s
 
@@ -364,7 +364,7 @@ N084 · False.
 
 > 1 C: "FALSE"
 
-N085 · Fourth. From which size on does a bank need a joint audit?
+N085 · Fourth. From what asset size does a bank need a joint audit?
 
 > 1 C: "4. JOINT AUDIT from assets of?" · H: 8 s
 

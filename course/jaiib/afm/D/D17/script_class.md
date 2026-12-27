@@ -28,7 +28,7 @@ N004 · This one question is the whole class. We first divide the cost, then we 
 
 ## The cost of one more
 
-N005 · On the card stand twenty rupees of mango, ten of work, and ten of rent. If she makes one jar more, she needs more mangoes and more work. The rent stays.
+N005 · On Sankari's cost card, each jar takes twenty rupees of mango, ten of work, and ten of rent. If she makes one more jar, she needs more mangoes and more work, while the rent stays the same.
 
 > 1 C: "20 MANGO + 10 WORK + 10 RENT"
 
@@ -172,7 +172,7 @@ N039 · Five rupees. The rest, three thousand, is fixed.
 
 > 1 C: "Rs 5 per POSTER · 8,000 − 5,000 = 3,000 FIXED"
 
-N040 · This is the high-low method. You could also draw a graph, or calculate a line by the least squares.
+N040 · This is the high-low method. You could also plot a scatter graph, or use the least squares method.
 
 > 1 C: "HIGH-LOW · SCATTER GRAPH · LEAST SQUARES"
 
@@ -268,7 +268,7 @@ N062 · No.
 
 > 1 C: "NO"
 
-N063 · And what helps you against the mistakes from last class, setting a standard and comparing? That is standard costing. Both can be used together.
+N063 · And remember from last class, setting a standard and comparing actuals is standard costing, and marginal costing can be used together with it.
 
 > 1 C: "STANDARD COSTING: CONTROL · MARGINAL COSTING: DECISIONS · both TOGETHER possible"
 
@@ -322,7 +322,7 @@ N075 · Twenty per cent.
 
 > 1 C: "20%"
 
-N076 · You can also go backwards. A new product shall have a ratio of twenty-five per cent, and its variable cost is three hundred rupees. What is the lowest price?
+N076 · You can also work backwards. A new product needs a P/V ratio of twenty-five per cent, and its variable cost is three hundred rupees. What is the lowest price?
 
 > 1 C: "P/V 25% · VARIABLE 300: PRICE?" · H: 15 s
 
@@ -334,7 +334,7 @@ N078 · The trap is to add twenty-five per cent to three hundred. That gives thr
 
 > 1 C: "300 + 25% = 375 ✗"
 
-N079 · And if the contribution is three hundred, with the same ratio, how much are the sales?
+N079 · And if the contribution is three hundred, with the same ratio, what are the sales?
 
 > 1 C: "CONTRIBUTION 300 · P/V 25%: SALES?" · H: 11 s
 

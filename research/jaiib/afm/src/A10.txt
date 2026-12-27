@@ -9,6 +9,7 @@
 ## Opening
 Walk on the planks only, please, because the cement is wet. Sankari is building a real workshop now, and Arockiam the mason has just finished the floor. || JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026
 Nobody will see this floor later. But if it is crooked, every wall is crooked. In accounting there is such a floor too. || The FLOOR nobody sees
+People call accounting the language of business, and this floor is its grammar. || ACCOUNTING = the LANGUAGE OF BUSINESS
 Thenmozhi asked in the evening, why do we write a building at its old price? The answer lies in this floor. It is made of a few simple ideas, and they are called accounting concepts and conventions. || ACCOUNTING CONCEPTS and CONVENTIONS
 More than a hundred past questions stand on this floor. Most of them tell a little story and ask, which concept is it? So we will do the same. || The exam: a short STORY → which CONCEPT?
 We take them in two groups, those that help when you write, and those that help when you report. And at the end two of them once more, slowly. || 1. When you WRITE 2. When you REPORT 3. ENTITY and GOING CONCERN again
@@ -18,9 +19,11 @@ No. Sankari is one person, and her business is another one, at least in the book
 So the saree is not a cost. It is a drawing. || Private use = DRAWINGS
 Second is the money measurement concept. Her new workshop stands beside the temple and everybody admires the place, yet we write only what the land cost. Honour and beauty cannot be written in rupees. || MONEY MEASUREMENT: only what can be put in MONEY
 For the same reason her clever helper is not in the balance sheet. || Staff, skill, loyalty, prestige: NOT recorded
+And the rupee itself is treated as if it never changes. Rising prices are simply ignored. || assumes a STABLE rupee: INFLATION ignored
 Third, the cost concept. She bought the land for three lakh, and even if the neighbour says it is worth five, we still write three. || COST CONCEPT: the price PAID, plus the cost to make it ready
 A gain that is only in the air does not count. And we write only what has already happened, with a bill as proof. || Unrealised gains: ignored · HISTORICAL RECORD: past events with proof
 Fourth. Every deal has two sides. The land comes, the money goes. This is the dual aspect, and we will give it a class of its own. || DUAL ASPECT: every transaction has TWO sides
+And if she buys on credit? Then her stock goes up, and what she owes goes up as well. || CREDIT purchase: STOCK up + CREDITORS up
 These four belong to the recording stage. Entity, money, cost, two sides. || RECORDING STAGE: ENTITY · MONEY · COST · DUAL ASPECT
 A company buys land for its head office and writes the price, but not the fame of the street. Which concept? || Price yes, fame of the street no: which concept? || 8
 Money measurement. || MONEY MEASUREMENT
@@ -46,8 +49,10 @@ The second is prudence, also called conservatism. Losses early, gains late. || P
 The third is full disclosure. The bank must hear everything important, even if it stands only in a footnote. For example, what the investments would bring in the market today. || FULL DISCLOSURE: footnotes, for example MARKET VALUE of investments
 The fourth is materiality. A wall clock for four hundred rupees will hang here for ten years. Do we spread that over ten years? No. It is too small, and we write it off at once. || MATERIALITY: only what could CHANGE a reader's decision · wall clock → cost at once
 There is no fixed amount for it. Four hundred is nothing for a mill, but much for a tea stall. || No fixed amount: depends on the size
+The test is whether it could change the decision of the person who reads the accounts. || TEST: could it change the reader's DECISION?
 Alongside those four, there is one more useful idea called substance over form. Look at what really happens, not only at the paper. In a finance lease the paper says rent, but in truth it is a purchase. || SUBSTANCE OVER FORM: the reality, not only the paper
 So now two groups of three that the exam likes to mix. The three fundamental assumptions are going concern, which we will look at next, consistency, and accrual. || 3 ASSUMPTIONS: GOING CONCERN · CONSISTENCY · ACCRUAL
+They stand in Accounting Standard one, on the disclosure of accounting policies. || AS 1: DISCLOSURE OF ACCOUNTING POLICIES
 And when you choose a policy you think of prudence, substance over form, and materiality. || 3 CONSIDERATIONS for choosing a policy: PRUDENCE · SUBSTANCE OVER FORM · MATERIALITY
 A stapler that lasts many years is written off at once. Which concept? || Stapler written off at once: which concept? || 7
 Materiality. || MATERIALITY

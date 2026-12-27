@@ -1,6 +1,6 @@
 # C07 · "Who sits on top?" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 25 of 25 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 9 / 8.5 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C3.1, C3.2 (birth of the Reserve Bank, RBI Act 1934, capital, Central Board, directions of the government).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · rules as on 31 December 2026".
 - Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Case: Mahanadi Commercial Bank, Sambalpur: Sujata, Bikram.
@@ -186,228 +186,232 @@ N042 · And two of its own officers. In old books there is only one, but today i
 
 > 1 C: "+ 2 GOVERNMENT OFFICIALS (old books: 1)"
 
-N043 · Five, four, ten and two. That makes twenty-one.
+N043 · All this stands in section eight. The two officers may speak, but they may not vote, and they stay as long as the government wishes.
+
+> 1 C: "SECTION 8: Central Board · the 2 officials: NO VOTE, at the government's PLEASURE"
+
+N044 · Five, four, ten and two. That makes twenty-one.
 
 > 1 C: "5 + 4 + 10 + 2 = 21"
 
-N044 · How long can they stay? The governor and his deputies can hold office for not more than five years at a time, and they can be appointed again.
+N045 · How long can they stay? The governor and his deputies can hold office for not more than five years at a time, and they can be appointed again.
 
 > 1 C: "GOVERNOR and DEPUTY GOVERNORS: up to 5 YEARS"
 
-N045 · The ten others stay for four years, and may come back once. So eight years at most.
+N046 · The ten others stay for four years, and may come back once. So eight years at most.
 
 > 1 C: "The 10 DIRECTORS: 4 YEARS, at most 2 terms"
 
-N046 · And the four directors from the local boards stay on the Central Board only for as long as they remain members of their local board.
+N047 · And the four directors from the local boards stay on the Central Board only for as long as they remain members of their local board.
 
 > 1 C: "Local Board directors: as long as they are on the Local Board"
 
-N047 · There is one title that sounds as if it belonged here, executive director. He is an officer of the Reserve Bank, but he has no chair on this board. The head of the bankers' association has none either.
+N048 · There is one title that sounds as if it belonged here, executive director. He is an officer of the Reserve Bank, but he has no chair on this board. The head of the bankers' association has none either.
 
 > 1 C: "NOT on the board: EXECUTIVE DIRECTORS of RBI · CEO of the Indian Banks' Association"
 
-N048 · How many deputy governors may there be?
+N049 · How many deputy governors may there be?
 
 > 1 C: "Deputy Governors: at most?" · H: 6 s
 
-N049 · Four.
+N050 · Four.
 
 > 1 C: "4"
 
-N050 · And how many people come from the local boards?
+N051 · And how many people come from the local boards?
 
 > 1 C: "From the Local Boards?" · H: 6 s
 
-N051 · Four, one from each.
+N052 · Four, one from each.
 
 > 1 C: "4"
 
-N052 · A governor, a deputy governor, an executive director. Which of them has no seat on the board?
+N053 · A governor, a deputy governor, an executive director. Which of them has no seat on the board?
 
 > 1 C: "Governor · Deputy Governor · "Executive Governor": who is NOT a member?" · H: 7 s
 
-N053 · The executive governor.
+N054 · The executive governor.
 
 > 1 C: ""EXECUTIVE GOVERNOR""
 
 ## How the board works
 
-N054 · The board must meet at least six times a year. And there must be at least one meeting in each quarter, so that nobody puts all six into winter.
+N055 · The board must meet at least six times a year. And there must be at least one meeting in each quarter, so that nobody puts all six into winter.
 
 > 1 C: "MEETINGS (Section 13): at least 6 A YEAR, at least 1 in each QUARTER"
 
-N055 · Do you remember the other table with six chairs? That was the Monetary Policy Committee, or MPC, which meets four times a year. So the board meets six times, and the MPC meets four.
+N056 · Do you remember the other table with six chairs? That was the Monetary Policy Committee, or MPC, which meets four times a year. So the board meets six times, and the MPC meets four.
 
 > 1 C: "CENTRAL BOARD: 6 · MPC: 4"
 
-N056 · The governor takes the chair. If the votes are equal, he votes a second time. You know that already from the other table.
+N057 · The governor takes the chair. If the votes are equal, he votes a second time. You know that already from the other table.
 
 > 1 C: "TIE: the Governor's second, CASTING vote"
 
-N057 · On the Monetary Policy Committee too, one deputy governor sits beside the governor, but the governor always holds the chair.
+N058 · On the Monetary Policy Committee too, one deputy governor sits beside the governor, but the governor always holds the chair.
 
 > 1 C: "Deputy Governor: member of the MPC, never its chairperson"
 
-N058 · How often must the Central Board meet in a year?
+N059 · How often must the Central Board meet in a year?
 
 > 1 C: "Central Board meetings?" · H: 6 s
 
-N059 · At least six times.
+N060 · At least six times.
 
 > 1 C: "AT LEAST 6"
 
 ## Who may give it an order?
 
-N060 · Now the last question. Suppose the government wants something, and the Reserve Bank does not.
+N061 · Now the last question. Suppose the government wants something, and the Reserve Bank does not.
 
 > 1 C: "Government against RBI?"
 
-N061 · Section seven answers it. The Central Government may give directions to the Reserve Bank, if it is needed in the public interest.
+N062 · Section seven answers it. The Central Government may give directions to the Reserve Bank, if it is needed in the public interest.
 
 > 1 C: "SECTION 7: the CENTRAL GOVERNMENT may give DIRECTIONS in the PUBLIC INTEREST"
 
-N062 · But first it must talk to the governor. It must listen to him. It need not agree with him.
+N063 · But first it must talk to the governor. It must listen to him. It need not agree with him.
 
 > 1 C: "First CONSULT the GOVERNOR"
 
-N063 · Once the order is given in writing, the Reserve Bank has to follow it. The governor can resign, but he cannot refuse.
+N064 · Once the order is given in writing, the Reserve Bank has to follow it. The governor can resign, but he cannot refuse.
 
 > 1 C: "After that RBI must follow · the Governor can only resign"
 
-N064 · It is a door that nobody likes to open. But it is there, and it is asked.
+N065 · It is a door that nobody likes to open. But it is there, and it is asked.
 
 > 1 C: "Rarely used, often asked"
 
-N065 · With whom must the government talk before it gives an order?
+N066 · With whom must the government talk before it gives an order?
 
 > 1 C: "Consult whom before a direction?" · H: 6 s
 
-N066 · With the governor.
+N067 · With the governor.
 
 > 1 C: "THE GOVERNOR"
 
-N067 · And under which section?
+N068 · And under which section?
 
 > 1 C: "Which Section?" · H: 6 s
 
-N068 · Section seven.
+N069 · Section seven.
 
 > 1 C: "7"
 
 ## Sambalpur, Mahanadi Commercial Bank
 
-N069 · Now let us test these rules with a quick mistake-spotting drill. In Sambalpur, Sujata has painted a chart on the Reserve Bank for the training room, and Bikram has the habit of reading everything twice.
+N070 · Now let us test these rules with a quick mistake-spotting drill. In Sambalpur, Sujata has painted a chart on the Reserve Bank for the training room, and Bikram has the habit of reading everything twice.
 
 > 1 C: "Mahanadi Commercial Bank, Sambalpur"
 
-N070 · She has written, capital five crore, and it pays income tax like any company. What must go?
+N071 · She has written, capital five crore, and it pays income tax like any company. What must go?
 
 > 1 C: ""Capital Rs 5 crore, pays income tax": what is wrong?" · H: 8 s
 
-N071 · The tax. The Reserve Bank pays no income tax.
+N072 · The tax. The Reserve Bank pays no income tax.
 
 > 1 C: "NO INCOME TAX: Section 48"
 
-N072 · Then, governor, four deputies, four from the local boards, ten directors, one government officer. Bikram counts twenty. Where is the mistake?
+N073 · Then, governor, four deputies, four from the local boards, ten directors, one government officer. Bikram counts twenty. Where is the mistake?
 
 > 1 C: "1 + 4 + 4 + 10 + 1 = 20: what is wrong?" · H: 10 s
 
-N073 · There are two government officers, so twenty-one.
+N074 · There are two government officers, so twenty-one.
 
 > 1 C: "2 officials → 21"
 
-N074 · Then, she has written that the governor is appointed for ten years.
+N075 · Then, she has written that the governor is appointed for ten years.
 
 > 1 C: ""Governor's term: more than 10 years""
 
-N075 · What is the correct limit?
+N076 · What is the correct limit?
 
 > 1 C: "Right?" · H: 6 s
 
-N076 · Not more than five.
+N077 · Not more than five.
 
 > 1 C: "UP TO 5 YEARS"
 
-N077 · And at the bottom, the Central Government can never give directions to the Reserve Bank. Is it so?
+N078 · And at the bottom, the Central Government can never give directions to the Reserve Bank. Is it so?
 
 > 1 C: ""Government can never give directions": right?" · H: 7 s
 
-N078 · No. It can, after it has talked to the governor.
+N079 · No. It can, after it has talked to the governor.
 
 > 1 C: "WRONG: Section 7"
 
 ## Five questions, the way the paper asks them
 
-N079 · Now let us do five quick revision questions before we hand this ten-rupee note back for tea. First. The act was passed in thirty-four. When did the Reserve Bank start its work?
+N080 · Now let us do five quick revision questions before we hand this ten-rupee note back for tea. First. The act was passed in thirty-four. When did the Reserve Bank start its work?
 
 > 1 C: "1. RBI began work in?" · H: 6 s
 
-N080 · In April nineteen thirty-five.
+N081 · In April nineteen thirty-five.
 
 > 1 C: "APRIL 1935"
 
-N081 · Second. When was it nationalised?
+N082 · Second. When was it nationalised?
 
 > 1 C: "2. Nationalised?" · H: 6 s
 
-N082 · On the first of January, nineteen forty-nine.
+N083 · On the first of January, nineteen forty-nine.
 
 > 1 C: "1 JANUARY 1949"
 
-N083 · Third. How many local boards are there?
+N084 · Third. How many local boards are there?
 
 > 1 C: "3. Local Boards?" · H: 6 s
 
-N084 · Four.
+N085 · Four.
 
 > 1 C: "4"
 
-N085 · Fourth. For how long do the ten directors sit there?
+N086 · Fourth. For how long do the ten directors sit there?
 
 > 1 C: "4. Term of the 10 nominated directors?" · H: 6 s
 
-N086 · For four years.
+N087 · For four years.
 
 > 1 C: "4 YEARS"
 
-N087 · Fifth. Who votes a second time in a tie?
+N088 · Fifth. Who votes a second time in a tie?
 
 > 1 C: "5. Casting vote?" · H: 6 s
 
-N088 · The governor.
+N089 · The governor.
 
 > 1 C: "THE GOVERNOR"
 
 ## From memory
 
-N089 · Before we wrap up, tell me from memory. How do you build the twenty-one?
+N090 · Before we wrap up, tell me from memory. How do you build the twenty-one?
 
 > 1 M: THE RESERVE BANK → BORN: Hilton Young 1926 · Act 1934 · work 1 April 1935 · nationalised 1 January 1949 → MONEY: capital Rs 5 crore · no income tax (48) → BOARD: Governor + 4 deputies + 4 local + 10 + 2 = 21 · meets 6 times → ORDER: Section 7, Central Government after consulting the Governor · H: 12 s
 
-N090 · Governor and four deputies, four from the local boards, ten directors, two officers.
+N091 · Governor and four deputies, four from the local boards, ten directors, two officers.
 
 > 1 C: "1 + 4 + 4 + 10 + 2 = 21"
 
-N091 · What is its capital?
+N092 · What is its capital?
 
 > 1 C: "Capital?" · H: 6 s
 
-N092 · Five crore rupees.
+N093 · Five crore rupees.
 
 > 1 C: "Rs 5 CRORE"
 
-N093 · And which section lets the government give directions?
+N094 · And which section lets the government give directions?
 
 > 1 C: "Government directions: Section?" · H: 6 s
 
-N094 · Section seven.
+N095 · Section seven.
 
 > 1 C: "7"
 
-N095 · Tomorrow Ratan comes with his tin box. There are three thousand rupees in it, all in ten rupee coins, and a five hundred rupee note that his goat has half eaten. The new boy at the counter wants to send him away. Is he allowed to?
+N096 · Tomorrow Ratan comes with his tin box. There are three thousand rupees in it, all in ten rupee coins, and a five hundred rupee note that his goat has half eaten. The new boy at the counter wants to send him away. Is he allowed to?
 
 > 1 C: "Rs 3,000 in coins · half a Rs 500 note: may we refuse?"
 
-N096 · And who has printed all this? I keep the note until then. Deshraj must pay for his tea himself.
+N097 · And who has printed all this? I keep the note until then. Deshraj must pay for his tea himself.
 
 > 1 C: "Who makes our notes and coins?"

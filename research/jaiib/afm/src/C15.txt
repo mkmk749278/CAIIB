@@ -22,6 +22,7 @@ Together nine hundred and fifty rupees and twenty-six paise. There it is, Aunty,
 There is a shorter way, for bonds that run longer. The coupons are an annuity, so you take the annuity factor. For three years at ten per cent it is two point four eight seven. || COUPONS = ANNUITY: factor 2.486852
 Eighty times this factor is a hundred and ninety-nine. A thousand by one point three three one is seven hundred and fifty-one. Together again nine hundred and fifty. || 198.95 + 751.31 = Rs 950.26
 The paper often gives you both factors in the question. One for the coupons, one for the face value. Then you only multiply twice and add. || tables: PVIFA for COUPONS · PVIF for FACE VALUE
+In the tables they are called P-V-I-F-A, for the row of coupons, and P-V-I-F, for the single sum at the end. || PVIFA = annuity factor · PVIF = single-sum factor
 Which part of the value is an annuity, the coupons or the face value? || ANNUITY: the COUPONS or the FACE VALUE? || 7
 The coupons. The face value is one single amount. || COUPONS
 ## Discount, par, premium

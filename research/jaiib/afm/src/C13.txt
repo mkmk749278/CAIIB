@@ -59,6 +59,7 @@ The term of the loan. || LOAN TERM
 ## The flat rate
 Marimuthu has seen an advertisement for a scooter. Only seven per cent, flat. That is cheaper than the bank, he says, and is already taking out his pen. || "only 7%, FLAT"
 Stop. Flat means that the interest is counted on the first amount, the whole time, even when half of it is already paid back. || FLAT RATE (straight-line): interest on the ORIGINAL loan all the time
+Some papers call it the straight line method. || also: STRAIGHT-LINE METHOD
 One lakh for two years at seven per cent flat. Seven thousand a year, fourteen thousand in all. || Rs 1,00,000 · 2 years · 7% FLAT: interest Rs 14,000
 But on average he owes only about half of the lakh in these two years. So the true rate is almost double, around thirteen per cent. || true rate ≈ 13% on the REDUCING BALANCE
 That is why you never compare a flat rate with a rate on the reducing balance. || never compare FLAT with REDUCING

@@ -40,8 +40,8 @@ Cost accountancy. || COST ACCOUNTANCY
 ## Must anybody do it?
 For most firms this is voluntary. Sankari may do it, and nobody forces her. || mostly VOLUNTARY
 But for certain industries the government can order that a company keeps cost records, and even that a cost auditor checks them. It is in section one hundred and forty-eight of the Companies Act. || SECTION 148, Companies Act 2013: COST RECORDS, COST AUDIT for notified industries
-The profession has had its own law since nineteen fifty-nine, and an institute of its own, I-C-M-A-I, the cost accountants. || COST AND WORKS ACCOUNTANTS ACT, 1959 → ICMAI
-How did the subject grow? First you only recorded what had been spent. Then you set a target beforehand. Then you looked at the extra cost of one more piece. And in the end you planned the cost before the product even existed. || HISTORICAL → STANDARD COSTING, BUDGETS → MARGINAL COSTING → STRATEGIC: ABC, TARGET COSTING, KAIZEN
+The profession has had its own law since nineteen fifty-nine, and an institute of its own, I-C-M-A-I, the Institute of Cost Accountants of India. || COST AND WORKS ACCOUNTANTS ACT, 1959 → ICMAI
+Cost accounting grew in four stages: first recording past spending, then setting standard targets beforehand, then checking the extra marginal cost of one more piece, and finally planning the cost before the product even existed. || HISTORICAL → STANDARD COSTING, BUDGETS → MARGINAL COSTING → STRATEGIC: ABC, TARGET COSTING, KAIZEN
 Which section can force a company to a cost audit? || COST AUDIT: SECTION? || 7
 Section one hundred and forty-eight. || SECTION 148
 ## The third kind
@@ -78,7 +78,7 @@ Budgetary control. || BUDGETARY CONTROL
 Now the comparison, and with it nine past questions. Cost accounting against financial accounting. || COST ↔ FINANCIAL ACCOUNTING
 For whom? The one for managers inside, the other for people outside. || INSIDE ↔ OUTSIDE
 How often? The one all the time, the other every quarter and every year. || CONTINUOUS ↔ PERIODIC
-About what? The one about the single product, the other about the whole firm. || PRODUCT ↔ WHOLE FIRM
+What does each cover? Cost accounting looks at the single product, while financial accounting looks at the whole firm. || PRODUCT ↔ WHOLE FIRM
 And is it compulsory by law? Cost accounting mostly is not, while financial accounting always is. || mostly VOLUNTARY ↔ COMPULSORY
 So the two may even show different profits, for example because interest received is pure financial income and is not in the cost books at all. Then somebody must explain the difference, in a reconciliation. || DIFFERENT PROFIT → RECONCILIATION
 If the firm keeps only one set of books for both, there is nothing to explain. This is an integrated system. || INTEGRATED system: ONE set of books, no reconciliation
