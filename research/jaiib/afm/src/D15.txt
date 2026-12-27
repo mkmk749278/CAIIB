@@ -20,11 +20,11 @@ Do you still need the real numbers then? Of course. Without them there is nothin
 And from this comes a rule for busy people: if everything goes as planned, nobody has to look, you look only where it went far off. In textbooks, this is called management by exception. || MANAGEMENT BY EXCEPTION: look only where it DIFFERS much
 A budget is a relative of it, but larger. A budget is for a whole department or a year, a standard for one single jar. || STANDARD: ONE UNIT · BUDGET: DEPARTMENT, PERIOD
 Is standard costing a report about the past? || STANDARD COSTING = history? || 7
-No. The costs are fixed before. || NO: PREDETERMINED
+No. Standard costs are fixed before the work begins. || NO: PREDETERMINED
 You only look at what went far off. What is this principle called? || look only at the DIFFERENCES: ? || 7
 Management by exception. || MANAGEMENT BY EXCEPTION
 ## Where it helps, and where not
-It gives you a yardstick. It shows who can do something about a loss. It makes it easier to value the stock, and faster to name a price. || + YARDSTICK · RESPONSIBILITY · STOCK VALUE · QUOTES
+ || + YARDSTICK · RESPONSIBILITY · STOCK VALUE · QUOTES
 It works best where the same thing is done again and again. A biscuit factory, a cement works, or the back office of a bank. || best for REPEATED work: MASS PRODUCTION, BACK OFFICE
 Where every order is different, it helps little. || custom orders: little use
 And it costs something. Setting good standards takes time. If prices jump, they are soon out of date. And if they are too strict, people lose heart. || − EXPENSIVE to set · OUTDATED by inflation · too STRICT: demotivates
@@ -67,7 +67,7 @@ Yes. || YES
 A worker needs half an hour, at eighty rupees an hour. The standard labour cost? || 0.5 HOURS × Rs 80 = ? || 8
 Forty rupees. || Rs 40
 ## Seven steps
-And how does the whole thing run through the year? The paper gives you seven steps in disorder. So let us walk them once. || 7 STEPS
+And how does standard costing run through the year? The paper often gives you the seven steps jumbled up, so let us walk through them in order. || 7 STEPS
 You set the standard. You use it for the price and the budget. You write down the real cost. || 1. SET · 2. USE for PRICE, BUDGET · 3. RECORD ACTUAL
 You find the difference. You ask why. || 4. FIND the VARIANCE · 5. ANALYSE the CAUSE
 You do something about it. And in the end, if necessary, you change the standard. || 6. ACT · 7. READJUST the STANDARD
@@ -85,13 +85,13 @@ But do not copy blindly. A machine that is worth it for ten thousand jars is not
 A hospital learns from an airline how to check in guests. Which kind is that? || HOSPITAL learns from an AIRLINE: ? || 7
 Functional benchmarking. || FUNCTIONAL
 ## Who must hear it?
-Something went wrong. Who gets the news? The one who can do something about it. || REPORT → the one who can ACT
+Now, when a variance shows up, who should receive the report? Always the person who can act on it. || REPORT → the one who can ACT
 The supervisor needs it every day, in kilos and hours. The manager needs it every month, in rupees. || SUPERVISOR: DAILY, KILOS, HOURS · MANAGER: MONTHLY, RUPEES
 And only what is large enough. Nobody searches two hours for five rupees. || only MATERIAL differences
 Uncontrollable costs that nobody inside the firm can change, such as the world price of oil, are shown separately. || CONTROLLABLE ↔ UNCONTROLLABLE: apart
 And look a second time before you praise somebody. The buyer has found cheap mangoes, and saved much. But they were half rotten, and the women peeled twice as long. || CHEAP but BAD: PRICE good, USAGE and TIME bad
 So the good news in one line caused the bad news in the next. || variances are CONNECTED
-Who can do something about the price, the buyer or the worker at the table? || PRICE: BUYER or WORKER? || 6
+Who can control the purchase price, the buyer or the production department? || PRICE: BUYER or WORKER? || 6
 The buyer. || PURCHASE DEPARTMENT
 And about the quantity that is used? || QUANTITY used: ? || 6
 The production department. || PRODUCTION DEPARTMENT

@@ -210,7 +210,7 @@ N047 · Then each rupee of cheap debt pulls the average down. And the firm becom
 
 > 1 C: "more DEBT → Ko FALLS → VALUE RISES · best: as much debt as possible"
 
-N048 · Let us see it with a company from an old paper. It earns four crore a year, and has only shares. They expect twenty per cent. So it is worth twenty crore.
+N048 · Let us see it with a company from an old paper. It earns four crore a year, and has only shares. Shareholders expect twenty per cent, so divide four crore by twenty per cent, and the firm is worth twenty crore.
 
 > 1 C: "EBIT 4 crore ÷ 20% = V 20 CRORE"
 
@@ -264,11 +264,11 @@ N060 · A firm earns two lakh before interest, and the overall cost is ten per c
 
 > 1 C: "V = EBIT ÷ Ko = 2 lakh ÷ 10% = 20 LAKH"
 
-N061 · Five lakh is debt, at eight per cent. Then the shares are worth fifteen lakh, and one lakh sixty thousand is left for them.
+N061 · Five lakh is debt at eight per cent, so interest is forty thousand. That leaves one lakh sixty thousand for shareholders, whose shares are worth fifteen lakh.
 
 > 1 C: "S = 20 − 5 = 15 LAKH · left: 2,00,000 − 40,000 = 1,60,000"
 
-N062 · That is ten point six seven per cent. A little more than the ten from before, because these shareholders carry more risk.
+N062 · One lakh sixty thousand divided by fifteen lakh is ten point six seven per cent, slightly higher than the ten per cent before, because shareholders now carry more risk.
 
 > 1 C: "Ke = 1,60,000 ÷ 15,00,000 = 10.67%"
 
@@ -332,7 +332,7 @@ N076 · These theories only work in a very simple world. There is only debt and 
 
 > 1 C: "ASSUMED: only DEBT and EQUITY"
 
-N077 · There is no tax. All profit is paid out as dividend. The profit does not grow, the assets do not change, and the business risk stays the same.
+N077 · In the basic models, there is no tax. All profit is paid out as dividend, the profit does not grow, the assets do not change, and the business risk stays the same.
 
 > 1 C: "no TAX · 100% PAYOUT · constant EBIT · fixed ASSETS · same BUSINESS RISK"
 
@@ -340,7 +340,7 @@ N078 · Which of these is not an assumption? No taxes, full payout, or the exist
 
 > 1 C: "NOT assumed: no tax, full payout, PREFERENCE SHARES?" · H: 9 s
 
-N079 · Preference shares. They do not occur there.
+N079 · Preference shares. These basic theories assume there are none.
 
 > 1 C: "PREFERENCE SHARES"
 
@@ -476,7 +476,7 @@ N110 · Sankari puts her sheet away, and you put yours away too.
 
 > 1 M: CAPITAL STRUCTURE = long-term mix → OPERATING = contribution ÷ EBIT · FINANCIAL = EBIT ÷ EBT · COMBINED = × → TRADING ON EQUITY → NET INCOME: Ko falls · NET OPERATING INCOME: Ko constant · TRADITIONAL: U shape → MM with tax: + tax rate × debt
 
-N111 · Three answers to one question. Does more debt make the firm more valuable? Say them once.
+N111 · Three answers to one question. Does more debt make the firm more valuable? Recall all three.
 
 > 1 C: "NET INCOME · NET OPERATING INCOME · TRADITIONAL = ?" · H: 12 s
 

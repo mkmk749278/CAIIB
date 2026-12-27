@@ -26,12 +26,12 @@ Cost is simply the money that something takes. || COST: the MONEY spent
 Costing is the work of finding it out. The technique and the process. || COSTING: the TECHNIQUE of finding the cost
 Cost accounting is the whole system of books for it. You record, you sort, you share out, and you add up. || COST ACCOUNTING: the SYSTEM: record, classify, allocate
 And cost accountancy is the roof over all of it. Here also belong controlling the costs, budgets and the cost audit. || COST ACCOUNTANCY: widest: + CONTROL, BUDGETS, COST AUDIT
-So its three jobs are, find the cost, show it, and keep it in hand. || FIND · PRESENT · CONTROL
+So its three jobs are to find the cost, present it, and keep it under control. || FIND · PRESENT · CONTROL
 What for? To know the cost of one piece. To set a price. To see what each product earns. To value the stock. And to decide, for example, whether you make a thing yourself or buy it. || UNIT COST · PRICE · PROFIT per product · STOCK VALUE · MAKE or BUY
 The first aim of all, and the paper asks for exactly this one, is finding out the cost. || PRIMARY AIM: ASCERTAINMENT of COST
 And what is not its aim? To satisfy the law and the accounting standards. That is the work of the first kind. || NOT its aim: statutory reporting, GAAP
 A small difference that is often asked. Cost control keeps the cost inside a limit that was set before. Cost reduction pushes it down for good, without making the product worse. || COST CONTROL: within the LIMIT · COST REDUCTION: down for GOOD, same QUALITY
-Marimuthu finds a glass maker who sells the same jar for two rupees less, for ever. Control or reduction? || same JAR, Rs 2 less, for good: CONTROL or REDUCTION? || 8
+Marimuthu finds a glass maker who sells the same jar for two rupees less permanently. Control or reduction? || same JAR, Rs 2 less, for good: CONTROL or REDUCTION? || 8
 Reduction. || COST REDUCTION
 What do you call the technique of finding out the cost? || TECHNIQUE of finding the cost = ? || 6
 Costing. || COSTING
@@ -76,8 +76,8 @@ Comparing the budget with the real numbers, what is it called? || BUDGET ↔ ACT
 Budgetary control. || BUDGETARY CONTROL
 ## Keeping the three apart
 Now the comparison, and with it nine past questions. Cost accounting against financial accounting. || COST ↔ FINANCIAL ACCOUNTING
-For whom? The one for managers inside, the other for people outside. || INSIDE ↔ OUTSIDE
-How often? The one all the time, the other every quarter and every year. || CONTINUOUS ↔ PERIODIC
+For whom? Cost accounting is for managers inside, financial accounting for people outside. || INSIDE ↔ OUTSIDE
+How often? Cost accounting runs all the time, financial accounting every quarter and every year. || CONTINUOUS ↔ PERIODIC
 What does each cover? Cost accounting looks at the single product, while financial accounting looks at the whole firm. || PRODUCT ↔ WHOLE FIRM
 And is it compulsory by law? Cost accounting mostly is not, while financial accounting always is. || mostly VOLUNTARY ↔ COMPULSORY
 So the two may even show different profits, for example because interest received is pure financial income and is not in the cost books at all. Then somebody must explain the difference, in a reconciliation. || DIFFERENT PROFIT → RECONCILIATION

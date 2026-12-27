@@ -76,6 +76,7 @@ So far we asked, how many rupees for one dollar? That is a direct quote. Home mo
 You can turn it round, and ask how many dollars you get for a hundred rupees. That is an indirect quote. || INDIRECT QUOTE: Rs 100 = 1.19 DOLLARS
 India used the indirect one until nineteen ninety-three. Since the second of August of that year we use the direct one. || INDIA: DIRECT quotes since 2 AUGUST 1993
 One is the reciprocal of the other. One divided by eighty-four is zero point zero one one nine dollars for a rupee. || 1 ÷ 84 = 0.0119 dollar per rupee
+So if you turn rupees into dollars, you divide, and you use the rate at which the bank sells. || RUPEES → DOLLARS: ÷ the bank's SELLING rate
 With two prices you must also swap their places, because dividing by the larger number gives the smaller rate, the new bid comes from the old ask. || INDIRECT BID = 1 ÷ DIRECT ASK · INDIRECT ASK = 1 ÷ DIRECT BID
 And the rule turns round as well. With an indirect quote the bank buys high, and sells low. || INDIRECT: BUY HIGH, SELL LOW
 One rupee is zero point zero one two dollars. Direct or indirect, for us in India? || Rs 1 = 0.012 DOLLAR: DIRECT or INDIRECT? || 8

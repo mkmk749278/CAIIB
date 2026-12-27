@@ -1,6 +1,6 @@
 # JAIIB_AFM_COVER_ZC27: can a student answer every past question from what was SAID in class?
 
-Save your answer as `research/jaiib/tasks/github_test/answers/AFM_COVER_ZC27.md` on the branch `gemini/listen-1`.
+Save your answer as `research/jaiib/tasks/github_test/answers/AFM_COVER_ZC27.md` on the branch `gemini/listen-2`.
 
 For each class below you get (1) the spoken words of the class, line by line, and (2) the past questions that belong to it, with the right answer. A student only HEARS the class.
 For EVERY question write one line, nothing else:
