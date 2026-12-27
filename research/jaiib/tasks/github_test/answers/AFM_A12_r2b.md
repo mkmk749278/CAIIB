@@ -73,8 +73,6 @@ NEW: "Back to ledgers for a moment: a bank has many ledgers for its customers, s
 Why: Signals the brief return to ledgers after the debit/credit note diversion so the listener doesn't lose the thread.
 
 5.
-OLD: "Both are in the same book, one on the left and one on the right."
-WAIT—that sentence is in A13, not A12! Let's use an actual A12 sentence:
 OLD: "Here are real people, Ram, Fathima, Joseph. They are natural persons."
 NEW: "Inside are real people like Ram, Fathima, and Joseph. We call them natural persons."
 Why: Connects smoothly to the cupboard door opening and avoids choppy listing.
