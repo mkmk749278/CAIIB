@@ -29,8 +29,7 @@ Never a new loose doc.
     `research/abm/tasks/github/GEMINI2.md` (ABM). Collect: `gh_pull.sh` (JAIIB), `tools/research/abm_github_lane.py pull` (ABM). Drive goes on beside it for Gemini 1 and 5; Gemini 3 and 4 have only Drive.
   - **Videos:** AR and B01 1080p masters passed the checks (Drive `BFM/AR/renders/`, `BFM/B01/renders/master_1080p60.mp4`), texts ready in `course/bfm/youtube/`. **Not uploaded: the upload needs the owner's own yes**, then
     `publish.py AR`, `publish.py B01`, `tools/app/course.py`, `tools/check/mock_links.py`. All of 00 to A22 are public with their first comment.
-  - **B02 voice (27 Dec, 8:00 AM IST):** the block is over (a new container first needs `pip install kaggle`). Enhanced and raw words compared: 32 suspect places, heard again as short clips by the Kaggle job `caiib-b02-clips-1227`
-    (`unset KAGGLE_API_TOKEN; python3 tools/voice/kaggle_maya.py get caiib-b02-clips-1227 <dir>`). Next: re-enhance and splice the words that really changed, as `course/bfm/_batches/voice_check_2026-12-25.md` → `stage_audio.py B02` → `start_next.py`. After it the owner records B03 onward.
+  - **B02 (27 Dec, 9:20 AM IST):** voice checked (nothing changed by the enhancer), final takes and stage audio in Drive, video job `STAGE_B02` r1 sent to the Geminis (`course/bfm/_batches/voice_check_2026-12-27.md`). A new container first needs `pip install kaggle`. The owner records B03 onward.
   - **Geminis:** `tools/gemini/pool_state.py` shows who works. Gemini 4 saves again since 27 Dec, 8:51 AM IST. Gemini 2 through GitHub (chat open) does a class in under a minute: 66 answers in one hour on 27 Dec.
   - **Open PRs, on purpose:** 244 (tracking), 640 and 647 (JAIIB listening answers, "do not merge", that session reads them), 579, 586, 596, 603 (old rounds of AR and B01, replaced by the merged ones: can be closed).
     JAIIB: `research/jaiib/session/HANDOFF.md`.
