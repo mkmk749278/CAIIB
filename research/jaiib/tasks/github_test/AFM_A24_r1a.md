@@ -132,7 +132,7 @@ Had she sold it to the bank? Then the bank takes everything back from her accoun
 
 Had she given it to the salt merchant? Then she owes him again. Credit the salt merchant.
 
-And with collection, credit bills sent for collection with the bill, and the bank with the hundred.
+And if it was sent for collection, credit bills sent for collection for the bill, and credit the bank for the hundred rupees it paid on her behalf.
 
 Mr Selvaraj writes the reverse of what he wrote at the beginning. Debit bills payable, debit noting charges, credit Sankari.
 
@@ -140,7 +140,7 @@ A bill was discounted with the bank and is dishonoured. In the drawer's book, wh
 
 The bank.
 
-You see the entry, debit the drawee, credit bills receivable. The bill was accepted long ago. What has happened? (pause 9 seconds)
+In the drawer's book, you see this entry: debit the drawee, credit bills receivable, for a bill accepted long ago. What has happened? (pause 9 seconds)
 
 The bill was dishonoured.
 
@@ -148,7 +148,7 @@ Mr Selvaraj does not run away. He comes himself, with twenty thousand in cash, a
 
 So the old bill is cancelled. You write it like a dishonour, only without a notary. He is a debtor for sixty thousand.
 
-He pays twenty thousand. Forty thousand are left. But time costs money. Twelve per cent on forty thousand, for three months.
+He pays twenty thousand, so forty thousand is left unpaid. Time costs money: calculate interest at twelve per cent on forty thousand for three months.
 
 How much interest is that? (pause 10 seconds)
 
@@ -192,7 +192,7 @@ Another customer sent a bill only for collection. Is it in his book as money in 
 
 No. Only when the bank has collected it.
 
-Ponnusamy stamps the bill, and you have the time of five stamps. First. The drawer endorses a bill of twenty thousand to Z. What does he debit? (pause 8 seconds)
+Before Ponnusamy finishes stamping the bill, let us take five quick questions. First. The drawer endorses a bill of twenty thousand to Z. What does he debit? (pause 8 seconds)
 
 Z.
 
@@ -204,7 +204,7 @@ Third. The drawee pays on the due day. What does he debit? (pause 6 seconds)
 
 Bills payable.
 
-Fourth. The drawer discounts the bill. What is the entry of the drawee? (pause 6 seconds)
+Fourth. If the drawer discounts the bill with the bank, what entry does the drawee pass? (pause 6 seconds)
 
 There is none.
 

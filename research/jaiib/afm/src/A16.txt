@@ -47,13 +47,13 @@ This is the closing stock. Somebody counts it after the shop is closed. No accou
 Opening stock is inside, closing stock is outside. But there is one exception. || OPENING stock: inside · CLOSING stock: outside
 Suppose you see the words adjusted purchases in the list. Somebody has already done a sum there. Opening stock, plus purchases, minus closing stock. || ADJUSTED PURCHASES = opening stock + purchases − closing stock
 In our store, twenty thousand plus eighty thousand, minus twenty-five thousand that is still on the shelves. Seventy-five thousand. || 20,000 + 80,000 − 25,000 = Rs 75,000
-In this case the closing stock has an account of its own and stands inside the list. It goes only to the balance sheet, and not again to the trading account, or you would count it twice. || Then CLOSING STOCK is INSIDE → only to the BALANCE SHEET, not again to TRADING
+In this case the closing stock has an account of its own and stands inside the list. It goes only to the balance sheet, and not again to the trading account where profit from buying and selling is worked out, or you would count it twice. || Then CLOSING STOCK is INSIDE → only to the BALANCE SHEET, not again to TRADING
 Capital, outstanding expenses, closing stock, accounts receivable. Which one is normally not in the trial balance? || Capital · outstanding expenses · closing stock · accounts receivable: normally NOT there? || 9
 The closing stock. || CLOSING STOCK
 And if the list shows adjusted purchases, where does the closing stock go? || ADJUSTED PURCHASES in the list: closing stock goes where? || 9
 Only to the balance sheet. || only to the BALANCE SHEET
 ## What it is good for
-Why does he stay so late for a list, asks Isakki from the door? Because of three uses. || Why make it? THREE uses
+ || Why make it? THREE uses
 It checks the arithmetic of the ledger. It gives you all balances on one sheet, which an auditor loves. And the final accounts are built straight from it. || 1 checks ARITHMETIC · 2 all balances on ONE sheet · 3 base for the FINAL ACCOUNTS
 There are three ways to prepare it. The usual one lists only the balance of each account. This is the balance method. || BALANCE method: net balance of each account (most common)
 The total method lists the full debit total and the full credit total of each account. And the compound method shows both, totals and balances. || TOTAL method: both totals · COMPOUND method: totals + balances
@@ -69,7 +69,7 @@ Suppose both sides agree. Is every entry right? Thenmozhi says yes. Ponnusamy sm
 Take a bill that nobody ever entered. No debit, and no credit. Both sides are short by the same amount, and the list agrees. This is a complete omission. || Bill never entered: no Dr, no Cr → STILL AGREES (complete omission)
 Or a cupboard was bought, and somebody debited purchases in place of furniture. The amount stands on the debit side, only on the wrong page. The list agrees. This breaks a principle. || Cupboard in PURCHASES, not FURNITURE → STILL AGREES (error of principle)
 Or two mistakes of equal size cancel each other. One side too much by a hundred here, too little by a hundred there. The paper calls them compensating errors. || Two mistakes cancel → STILL AGREES (compensating errors)
-Or the amount went to the wrong person, but on the right side. It agrees again. || Wrong PERSON, right side → STILL AGREES
+Or the amount went to the wrong person's account, but on the right side. It still agrees, even though it is a posting error. || Wrong PERSON, right side → STILL AGREES
 So agreement is a good sign, but not a proof. The exam says it in Latin. Prima facie, at first sight. Not conclusive. || PRIMA FACIE evidence of accuracy, NOT CONCLUSIVE
 A question from past papers makes this very clear. Ten thousand for a machine was debited to repairs. The total of the trial balance is one lakh ninety-nine thousand. What is the total after you mend it? || Rs 10,000: REPAIRS in place of MACHINERY · total 1,99,000 → after correction? || 12
 Still one lakh ninety-nine thousand. Ten thousand leaves one debit account and enters another. || Still Rs 1,99,000: Dr −10,000, Dr +10,000
@@ -79,11 +79,11 @@ False. || FALSE: only prima facie
 Back to the ninety rupees. When do the two sides differ? Only when the mistake touched one side alone. || They differ only when ONE SIDE went wrong
 Somebody added up a page wrongly. Somebody posted the debit and forgot the credit. Somebody wrote a wrong amount on one page. Or he left one account out of the list. || wrong TOTAL · one side NOT posted · wrong AMOUNT in one account · account LEFT OUT
 In the paper, wrong posting, wrong adding and wrong balancing carry one name. Error of commission. Of the four well-known kinds, this is the one that a trial balance can show. || ERROR OF COMMISSION (wrong posting, adding, balancing): the kind it can SHOW
-Now two clues from Ponnusamy, and both cost you only one key on the calculator. || Two clues: ÷ 2 and ÷ 9
+Now two clues from Ponnusamy, and each takes just one quick division on your calculator. || Two clues: ÷ 2 and ÷ 9
 First clue, two. An amount of five hundred belongs on the credit side, and somebody puts it on the debit side. One side has five hundred too much, and the other has five hundred too little. || Rs 500 on the WRONG SIDE: Dr +500, Cr −500
 The difference is a thousand, double the amount. So halve your difference, and look for that figure. || Difference = 2 × amount = 1,000 → HALVE it
 Second clue, nine. Somebody writes seventy-four as forty-seven. The digits changed places. The difference is twenty-seven, and you can divide it by nine. || 74 written as 47: difference 27 = 9 × 3 (TRANSPOSITION)
-Or he loses a zero. Four hundred and fifty becomes forty-five. The difference is four hundred and five, and again it divides by nine. The figure has slid. || 450 written as 45: difference 405 = 9 × 45 (SLIDE)
+Or he loses a zero. Four hundred and fifty becomes forty-five. The difference is four hundred and five, and again it divides by nine. A zero was dropped, so the digits shifted one place. || 450 written as 45: difference 405 = 9 × 45 (SLIDE)
 A credit of three hundred was posted as a debit. By how much does the trial balance differ? || Rs 300 credit posted as debit: difference? || 9
 By six hundred. || 2 × 300 = Rs 600
 Now try the ninety yourself. His debit side shows one lakh forty-nine thousand nine hundred and ten, and his credit side one lakh fifty thousand. Which clue fits, if no balance of forty-five stands in the ledger? || Dr 1,49,910 · Cr 1,50,000 · no 45 anywhere: ÷ 2 or ÷ 9? || 12

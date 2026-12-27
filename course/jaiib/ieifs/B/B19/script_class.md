@@ -122,7 +122,7 @@ N027 · In most years it is smaller, because it is only the rice, and in the fis
 
 > 1 C: "Our budget: revenue deficit 1.5% · fiscal deficit 4.3%"
 
-N028 · And a small sister. The government does not only borrow, it also lends, to the States for example. If you take off what it has lent on, you get the net fiscal deficit.
+N028 · There is one related figure too. The government does not only borrow; it also lends money, to the States for example. If you take off what it has lent on, you get the net fiscal deficit.
 
 > 1 C: "NET FISCAL DEFICIT = GROSS FISCAL DEFICIT − NET LENDING by the government"
 
@@ -144,7 +144,7 @@ N032 · Take the fiscal deficit, and take off the interest. This is the primary 
 
 > 1 C: "PRIMARY DEFICIT = FISCAL DEFICIT − INTEREST PAYMENTS"
 
-N033 · Sixteen point nine six, minus fourteen point zero four. Two point nine two lakh crore are left, zero point seven per cent of the GDP.
+N033 · Sixteen point nine six, minus fourteen point zero four. Two point nine two lakh crore is left, which is zero point seven per cent of the GDP.
 
 > 1 C: "16.96 − 14.04 = 2.92 lakh crore = 0.7% of GDP"
 
@@ -362,7 +362,7 @@ N084 · No.
 
 > 1 C: "FALSE"
 
-N085 · Fifth. The budgetary deficit was given up. In which year?
+N085 · Fifth. In which year was the concept of budgetary deficit discontinued?
 
 > 1 C: "5. Budgetary deficit given up in?" · H: 7 s
 

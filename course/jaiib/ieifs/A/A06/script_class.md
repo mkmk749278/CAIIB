@@ -1,6 +1,6 @@
 # A06 · "Twelve plans on the wall" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 22 of 22 past questions · last two fresh listeners 9 / 8.5 / 9 / 9 and 8 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A2.2, A2.5 (from the first plans of 1934 to the 12th plan, the Planning Commission and NITI Aayog, what planning achieved).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module A · May / June 2027 · figures as on 31 December 2026".
 - Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya; old photographs from the branch's record room. Case: Tapi National Bank, Surat: Hiren, Parveen.
@@ -280,132 +280,136 @@ N064 · And it compares the states with each other in health and many other thin
 
 > 1 C: "Indices that compare the States · National Multidimensional Poverty Index · Women Entrepreneurship Platform"
 
-N065 · It also says how a good government should be. There are seven points, and in fact they describe a good branch manager. For the people. Acting before the trouble comes. Asking everybody to join in.
+N065 · One of its papers has a name that the exam has printed. Strategy for New India at seventy-five. It set the goals for the year twenty twenty-two to twenty-three, and it has four parts, drivers, infrastructure, inclusion and governance.
+
+> 1 C: "STRATEGY FOR NEW INDIA @ 75 (goals for 2022-23): DRIVERS · INFRASTRUCTURE · INCLUSION · GOVERNANCE"
+
+N066 · It also says how a good government should be. There are seven points, and in fact they describe a good branch manager. For the people. Acting before the trouble comes. Asking everybody to join in.
 
 > 1 C: "7 PILLARS: pro-people · pro-activity · participation ..."
 
-N066 · Empowering women, leaving nobody out, equal opportunity for everyone, and transparency like an open book.
+N067 · Empowering women, leaving nobody out, equal opportunity for everyone, and transparency like an open book.
 
 > 1 C: "... empowering women · inclusion · equality of opportunity · TRANSPARENCY"
 
-N067 · Back to the three papers of NITI Aayog for a moment. Is the seven-year paper the vision, or the strategy?
+N068 · Back to the three papers of NITI Aayog for a moment. Is the seven-year paper the vision, or the strategy?
 
 > 1 C: "Seven years: vision or strategy?" · H: 6 s
 
-N068 · The strategy. The vision is the long one, fifteen years.
+N069 · The strategy. The vision is the long one, fifteen years.
 
 > 1 C: "7 years = STRATEGY · 15 years = VISION"
 
 ## Surat, Tapi National Bank
 
-N069 · Now to Surat, to Tapi National Bank. Hiren has written a quiz for the staff, and Parveen reads his answers before the staff does.
+N070 · Now to Surat, to Tapi National Bank. Hiren has written a quiz for the staff, and Parveen reads his answers before the staff does.
 
 > 1 C: "Tapi National Bank, Surat: a quiz for Friday"
 
-N070 · Question one. Who is the chairperson of NITI Aayog? He has written, the finance minister, because it is about money. What is right?
+N071 · Question one. Who is the chairperson of NITI Aayog? He has written, the finance minister, because it is about money. What is right?
 
 > 1 C: "Chairperson: the finance minister?" · H: 6 s
 
-N071 · The Prime Minister. And it is not even about money.
+N072 · The Prime Minister. And it is not even about money.
 
 > 1 C: "PRIME MINISTER"
 
-N072 · Question two. NITI Aayog was created by a law of Parliament. How was it really created?
+N073 · Question two. NITI Aayog was created by a law of Parliament. How was it really created?
 
 > 1 C: ""Created by a law of Parliament"?" · H: 6 s
 
-N073 · By a cabinet resolution, on the first of January twenty fifteen.
+N074 · By a cabinet resolution, on the first of January twenty fifteen.
 
 > 1 C: "CABINET RESOLUTION, 1 January 2015"
 
-N074 · Question three. The first plan built steel plants, after the Mahalanobis model. Two things are wrong. What should it say?
+N075 · Question three. The first plan built steel plants, after the Mahalanobis model. Two things are wrong. What should it say?
 
 > 1 C: ""The first plan: steel, Mahalanobis"" · H: 8 s
 
-N075 · The first plan was for farming, and it followed the Harrod-Domar model.
+N076 · The first plan was for farming, and it followed the Harrod-Domar model.
 
 > 1 C: "1st: agriculture · HARROD-DOMAR"
 
-N076 · And the last one. The Atal Innovation Mission belongs to the ministry for small industries. Does it?
+N077 · And the last one. The Atal Innovation Mission belongs to the ministry for small industries. Does it?
 
 > 1 C: "Atal Innovation Mission: whose is it?" · H: 6 s
 
-N077 · No, it belongs to NITI Aayog.
+N078 · No, it belongs to NITI Aayog.
 
 > 1 C: "NITI AAYOG"
 
 ## Five questions, the way the paper asks them
 
-N078 · Five now, as they come in the paper. First. Which institution did NITI Aayog replace?
+N079 · Five now, as they come in the paper. First. Which institution did NITI Aayog replace?
 
 > 1 C: "1. NITI Aayog replaced ...?" · H: 6 s
 
-N079 · The Planning Commission.
+N080 · The Planning Commission.
 
 > 1 C: "PLANNING COMMISSION"
 
-N080 · Second. What do the four letters of NITI stand for?
+N081 · Second. What do the four letters of NITI stand for?
 
 > 1 C: "2. The full form of NITI?" · H: 7 s
 
-N081 · National Institution for Transforming India.
+N082 · National Institution for Transforming India.
 
 > 1 C: "NATIONAL INSTITUTION FOR TRANSFORMING INDIA"
 
-N082 · Third. Three times the sequence of five-year plans had a gap, because the country had to wait. In which decade was each of them?
+N083 · Third. Three times the sequence of five-year plans had a gap, because the country had to wait. In which decade was each of them?
 
 > 1 C: "3. Three gaps: which decades?" · H: 9 s
 
-N083 · The sixties, the seventies, and the early nineties.
+N084 · The sixties, the seventies, and the early nineties.
 
 > 1 C: "1966-69 · 1978-80 · 1990-92"
 
-N084 · Fourth. Who approved the five-year plans in the old days?
+N085 · Fourth. Who approved the five-year plans in the old days?
 
 > 1 C: "4. Who approved the plans?" · H: 6 s
 
-N085 · The National Development Council.
+N086 · The National Development Council.
 
 > 1 C: "NATIONAL DEVELOPMENT COUNCIL"
 
-N086 · Fifth. How many districts were in the Aspirational Districts Programme when it began?
+N087 · Fifth. How many districts were in the Aspirational Districts Programme when it began?
 
 > 1 C: "5. Aspirational Districts: how many?" · H: 6 s
 
-N087 · One hundred and fifteen.
+N088 · One hundred and fifteen.
 
 > 1 C: "115"
 
 ## From memory
 
-N088 · The string is full. Turn your back to the wall. What did the very first plan care about, and which one was the last?
+N089 · The string is full. Turn your back to the wall. What did the very first plan care about, and which one was the last?
 
 > 1 M: SIXTY-SIX YEARS → BEFORE: Visvesvaraya 1934 · Nehru's committee 1938 · Bombay Plan 1944 → 1st: farming · 2nd: heavy industry · 3rd: wars, drought · holiday 1966-69 · 5th: Garibi Hatao · rolling 1978-80 · 6th, 7th: above 5% · 1990-92 · 8th: human development · 11th inclusive · 12th sustainable → NITI AAYOG 2015: think tank, no funds · PM · 15, 7, 3 · H: 9 s
 
-N089 · It cared about farming. And the last was the twelfth, the one with the word sustainable.
+N090 · It cared about farming. And the last was the twelfth, the one with the word sustainable.
 
 > 1 C: "1st: agriculture · 12th: sustainable"
 
-N090 · What do we call it when the Centre and the states work as partners?
+N091 · What do we call it when the Centre and the states work as partners?
 
 > 1 C: "Centre and States as partners?" · H: 6 s
 
-N091 · Cooperative federalism.
+N092 · Cooperative federalism.
 
 > 1 C: "COOPERATIVE FEDERALISM"
 
-N092 · And how long did a person live, on average, when it all began?
+N093 · And how long did a person live, on average, when it all began?
 
 > 1 C: "Life expectancy at the start?" · H: 6 s
 
-N093 · Thirty-one years. Nobody in this room would have met Deshraj.
+N094 · Thirty-one years. Nobody in this room would have met Deshraj.
 
 > 1 C: "About 31 years"
 
-N094 · One question to take home with you. A bank also has its own little plan each year, and the government has a hand in it. Of a hundred rupees that we lend, how many must go to people whom banks would rather forget?
+N095 · One question to take home with you. A bank also has its own little plan each year, and the government has a hand in it. Of a hundred rupees that we lend, how many must go to people whom banks would rather forget?
 
 > 1 C: "Of every Rs 100 lent, how much must go to the priority sectors?"
 
-N095 · Deshraj has found one more photograph, behind the shelf. A thin young man with a very large collar, at the counter of this branch. He will not let us hang it up.
+N096 · Deshraj has found one more photograph, behind the shelf. A thin young man with a very large collar, at the counter of this branch. He will not let us hang it up.
 
 > 1 C: "One photograph stays off the wall"

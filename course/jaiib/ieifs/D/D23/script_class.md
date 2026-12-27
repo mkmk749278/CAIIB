@@ -52,7 +52,7 @@ N010 · But he does not run the company. Meghna and Farhan do that every day.
 
 > 1 C: "Does NOT run the daily business"
 
-N011 · In India such funds belong to the alternative investment funds, category one. SEBI makes the rules for them, since twenty twelve in a new set.
+N011 · In India such funds belong to the alternative investment funds, category one. SEBI makes the rules for them, under a new set of regulations since twenty twelve.
 
 > 1 C: "INDIA: ALTERNATIVE INVESTMENT FUND, CATEGORY I · SEBI, 2012"
 
@@ -86,7 +86,7 @@ N018 · The founders.
 
 ## How it came to India
 
-N019 · In nineteen seventy-two a committee said that India has clever engineers, but nobody gives them risk money. It was the Bhatt Committee.
+N019 · Now let us see how this began in India. In nineteen seventy-two, the Bhatt Committee said that India has clever engineers, but nobody gives them risk money.
 
 > 1 C: "BHATT COMMITTEE, 1972"
 
@@ -98,7 +98,7 @@ N021 · Three years later IFCI founded the Risk Capital Foundation.
 
 > 1 C: "1975: RISK CAPITAL FOUNDATION, by IFCI"
 
-N022 · IDBI followed with a fund in eighty-six.
+N022 · IDBI followed with a fund in nineteen eighty-six.
 
 > 1 C: "1986: IDBI fund"
 
@@ -106,11 +106,11 @@ N023 · And in nineteen eighty-eight, ICICI and UTI founded T-D-I-C-I, the Techn
 
 > 1 C: "1988: TDICI, by ICICI and UTI → today ICICI VENTURE"
 
-N024 · In the same year the government wrote its first guidelines.
+N024 · In the same year, the government issued its first venture capital guidelines.
 
 > 1 C: "1988: first government guidelines"
 
-N025 · Then in two thousand another committee said, one office should watch all of them, and this should be SEBI. It was led by Chandrasekhar.
+N025 · Then in two thousand, the Chandrasekhar Committee said one regulator should oversee all of them, and that should be SEBI.
 
 > 1 C: "CHANDRASEKHAR COMMITTEE, 2000: SEBI as the one regulator"
 
@@ -296,7 +296,7 @@ N069 · Fourth, they agree on the price and on the rights, and write it in a ter
 
 > 1 C: "4. STRUCTURING and VALUATION: TERM SHEET"
 
-N070 · One right is asked. If new shares are sold cheaper later, the first investor must not suffer. This is the anti-dilution clause.
+N070 · One right investors commonly ask for is the anti-dilution clause, so if new shares are sold cheaper later, the first investor does not suffer.
 
 > 1 C: "ANTI-DILUTION: protection if later shares are CHEAPER"
 

@@ -17,7 +17,7 @@ To accommodate someone means to do him a favour. This is an accommodation bill. 
 It has two nicknames that the paper uses. Kite bill, because it flies on nothing but air. And wind bill. || = KITE BILL = WIND BILL
 What is missing behind an accommodation bill that every trade bill has? || Behind a trade bill, not behind this one: what? || 8
 A real sale of goods. || a real SALE
-A bill that two friends accept to help each other is called a mutual bill. Is this name right in the paper? || "MUTUAL BILL": right name? || 7
+Some people call a bill between two friends a mutual bill, is that the right name in the exam paper? || "MUTUAL BILL": right name? || 7
 No. Accommodation bill. || NO: ACCOMMODATION BILL
 ## What the law says
 Now suppose the two friends quarrel. Can Kabir go to court and say, Marimuthu, you accepted, so pay me ninety thousand? || Can Kabir claim the money from Marimuthu?
@@ -32,7 +32,7 @@ No. The bank gave value for the bill. || NO: holder for value
 Often both friends need money. Then they share what the bank pays, and here comes a sum that you must be able to do. || both use the money → SHARE
 Ninety thousand, three months, twelve per cent. How much is the discount? || 90,000 · 3 months · 12%: discount? || 10
 Two thousand seven hundred. So eighty-seven thousand three hundred come in. || 90,000 × 12% × 3 ÷ 12 = 2,700 → net 87,300
-Kabir takes two thirds, Marimuthu one third. How much does Marimuthu get? || Kabir 2/3 · Marimuthu 1/3 of 87,300: Marimuthu gets? || 11
+From the eighty-seven thousand three hundred that came in, Kabir takes two thirds and Marimuthu takes one third. How much does Marimuthu get? || Kabir 2/3 · Marimuthu 1/3 of 87,300: Marimuthu gets? || 11
 Twenty-nine thousand one hundred. Kabir keeps fifty-eight thousand two hundred. || 29,100 · Kabir 58,200
 And the cost, the two thousand seven hundred, who carries it? Both, in the same proportion. || the DISCOUNT is shared in the SAME ratio
 So how much of the discount is Marimuthu's? || Marimuthu's share of 2,700? || 9
@@ -51,7 +51,7 @@ Marimuthu pushes the napkin back. Kabir will ask for a small loan in the normal 
 Which papers show a banker that a bill has a real sale behind it? || Real sale: which papers show it? || 9
 The invoice and the transport document. || INVOICE · TRANSPORT DOCUMENT
 ## Two books for bills
-Now come over to Ponnusamy. Mr Selvaraj's bill is not the only one. Before a festival a trader may hold forty of them, and each has another due day. || forty bills, forty due dates
+That covers accommodation bills. Now let us come over to Ponnusamy for our second topic: before a festival a trader may hold forty bills, each with a different due day. || forty bills, forty due dates
 So he keeps a book for the bills that he received. The bills receivable book. And another for the bills that he accepted. The bills payable book. || BILLS RECEIVABLE BOOK: bills received · BILLS PAYABLE BOOK: bills accepted
 You remember day books, like the sales book. These two work the same way. They are books of first entry, not ledger accounts. || SUBSIDIARY books = books of ORIGINAL ENTRY
 In the bills receivable book, each customer is credited on his own page at once. And at the month end, the total goes in one line to the debit of bills receivable. || B/R BOOK: each debtor Cr at once · periodic TOTAL → Dr of BILLS RECEIVABLE A/c
@@ -102,7 +102,7 @@ Let the paper boat swim in your glass. What makes a bill an accommodation bill? 
 There is no sale behind it, only the wish for money. || NO CONSIDERATION
 Who can always recover from the acceptor? || Who can recover from the acceptor all the same? || 7
 A holder who gave value, such as the bank. || HOLDER FOR VALUE
-And what do we do on the thirty-first of March with discount for April and May? || Discount for next year's months: what do we do? || 9
+And on the thirty-first of March, how do we treat discount that belongs to April and May? || Discount for next year's months: what do we do? || 9
 We take it out of the income and show it as a liability. || out of income → REBATE ON BILLS DISCOUNTED
 Thenmozhi has watched all this from behind the counter. Every shop has its books, she says. But I have never seen ours. Where are they? || Every shop has its books. Where are the BANK's?
 Ponnusamy gets up and opens a small door behind the counter that you never noticed. After you. || A door behind the counter: the back office

@@ -144,7 +144,7 @@ N032 · Fifteen lakh. Two lakh a year, five lakh gone.
 
 > 1 C: "20,00,000 − 2,00,000 × 2.5 = Rs 15,00,000"
 
-N033 · A tractor for four lakh is also bought in October. Five years, no scrap. What is its book value when its five years are over?
+N033 · Now a quick trick question: a tractor for four lakh is also bought in October, five years, no scrap. What is its book value when its five years are over?
 
 > 1 C: "Tractor 4,00,000 · 5 years · nil: value after its 5 years?" · H: 8 s
 
@@ -290,7 +290,7 @@ N067 · Thirty-four thousand three hundred.
 
 > 1 C: "1,00,000 × 0.7 × 0.7 × 0.7 = Rs 34,300"
 
-N068 · And five years go just as fast. Twenty thousand at twenty per cent. After five years, six thousand five hundred and fifty-three, and sixty paise.
+N068 · And five years go just as fast: press twenty thousand, times zero point eight, five times, at twenty per cent. After five years, you get six thousand five hundred and fifty-three rupees and sixty paise.
 
 > 1 C: "20,000 × 0.8 five times = Rs 6,553.60"
 
@@ -328,7 +328,7 @@ N076 · The value at the beginning of the third year, what is that? The same as 
 
 > 1 C: "BEGINNING of year 3 = END of year 2"
 
-N077 · Four lakh, fifteen per cent. What is the value at the beginning of the third year?
+N077 · Using reducing balance, four lakh at fifteen per cent, multiply by zero point eight five twice. What is the value at the beginning of the third year?
 
 > 1 C: "4,00,000 · 15%: value at the BEGINNING of year 3?" · H: 14 s
 
@@ -336,7 +336,7 @@ N078 · Two lakh eighty-nine thousand.
 
 > 1 C: "4,00,000 × 0.85 × 0.85 = Rs 2,89,000"
 
-N079 · Last kind. A motor car cost fifty-eight thousand, and eleven thousand six hundred of depreciation has been collected so far. The rate is twenty per cent.
+N079 · Last kind, still on the reducing balance method: a motor car cost fifty-eight thousand, and eleven thousand six hundred of depreciation has been collected so far. The rate is twenty per cent.
 
 > 1 C: "Car 58,000 · accumulated depreciation 11,600 · 20%"
 

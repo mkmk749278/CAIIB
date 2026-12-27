@@ -290,7 +290,7 @@ N066 · Too low.
 
 ## Money that comes in
 
-N067 · Now the same line for money that comes in. Sankari got a bank loan of two lakh. Is that income?
+N067 · We have sorted money going out; now draw the same line for money coming in. Sankari got a bank loan of two lakh, is that income?
 
 > 1 C: "Bank LOAN 2,00,000 received: income?"
 
@@ -334,7 +334,7 @@ N077 · One thing needs care. An old machine stands in the book at thirty thousa
 
 > 1 C: "Old machine: book value 30,000 · sold for 36,000"
 
-N078 · The thirty-six thousand are the capital receipt. Only the gain goes into the profit and loss account. How much is it?
+N078 · The full thirty-six thousand is the capital receipt, and only the gain goes into the profit and loss account. How much is it?
 
 > 1 C: "Capital receipt 36,000 · to P&L only the GAIN = ?" · H: 8 s
 
@@ -342,13 +342,13 @@ N079 · Six thousand.
 
 > 1 C: "Rs 6,000"
 
-N080 · And interest on capital that an owner receives, is it capital because of its name? No. It comes every year, it is revenue income.
+N080 · And watch the name: interest on capital that an owner receives is not a capital receipt, it comes every year, so it is revenue income for the owner.
 
 > 1 C: "INTEREST ON CAPITAL received → REVENUE income"
 
 ## How much was added?
 
-N081 · One small sum from past papers fits here. You see the fixed assets at the beginning of the year, one lakh, and at the end, one lakh twenty thousand. The depreciation of the year was fifteen thousand.
+N081 · Before we test you, here is one small past-paper sum to find the year's capital expenditure: fixed assets start at one lakh and end at one lakh twenty thousand, and depreciation for the year was fifteen thousand.
 
 > 1 C: "Opening 1,00,000 · closing 1,20,000 · depreciation 15,000: ADDED in the year?"
 

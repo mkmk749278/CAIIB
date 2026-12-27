@@ -14,11 +14,11 @@ First we see what all banks do. Then we sort these boards into two boxes. And th
 ## What does a bank do?
 Two things make a bank a bank. It takes deposits, and it gives loans. These are its primary functions. || PRIMARY: DEPOSITS + LOANS
 Deposits on demand, that is savings and current accounts. And deposits for a time, fixed and recurring. || DEMAND: savings, current · TIME: fixed, recurring
-Loans come as a term loan, as cash credit, as an overdraft, or by discounting a bill. || LOANS: term loan · cash credit · overdraft · bill discounting
+Loans come as a term loan, a running business limit called cash credit, an overdraft, or paying a trade bill early, called discounting a bill. || LOANS: term loan · cash credit · overdraft · bill discounting
 Everything else is secondary. It sends money, collects cheques, gives guarantees, rents lockers, and sells insurance. || SECONDARY: transfers · collection · guarantees · lockers · insurance
 And by lending, a bank creates new deposits, each loan spent comes back into the banking system as someone else's deposit. || By lending, banks CREATE CREDIT
 Around it there are helpers that are asked by name. IMPS, the immediate payment service. It works day and night, up to five lakh rupees at once. || IMPS = IMMEDIATE PAYMENT SERVICE: 24 × 7, up to Rs 5 LAKH, by NPCI
-Then NACH, the national automated clearing house. If ten thousand instalments or salaries go out on one day, that is NACH. It replaced the old electronic clearing. || NACH = NATIONAL AUTOMATED CLEARING HOUSE: BULK payments (EMI, SIP, salary) · replaced ECS
+Then NACH, the national automated clearing house. If ten thousand instalments or salaries go out on one day, that is NACH. It replaced the old Electronic Clearing Service, or ECS. || NACH = NATIONAL AUTOMATED CLEARING HOUSE: BULK payments (EMI, SIP, salary) · replaced ECS
 The cash machine over there has no bank's name on it. It belongs to a company that is not a bank. This is a white label ATM. The first was Indicash, by Tata. || WHITE LABEL ATM: owned by a NON-BANK · first: INDICASH (Tata)
 And if two people do not trust each other, a bank holds the money between them until both have done their part. That is an escrow account. || ESCROW ACCOUNT: a neutral third party holds the money
 Which two functions are primary? || Primary functions: two? || 7
@@ -48,7 +48,7 @@ Twelve public sector banks. Private banks, old and new. Foreign banks. || PUBLIC
 And then regional rural banks, small finance banks, and payments banks. || REGIONAL RURAL · SMALL FINANCE · PAYMENTS
 A foreign bank may come with branches, or with a subsidiary company of its own in India. || FOREIGN BANK: BRANCHES or a wholly owned SUBSIDIARY
 If it has twenty branches or more, it must lend as much to the priority sectors as our banks, forty per cent. || 20 or more branches → PRIORITY SECTOR 40%
-And one word that puzzled people in the hall. Market bankers. These are banks that trade a lot in shares and bonds, beside taking deposits. || MARKET BANKERS: active in CAPITAL and MONEY MARKETS
+And one term that puzzled students in the exam hall is market bankers: banks that trade heavily in shares and bonds alongside taking deposits. || MARKET BANKERS: active in CAPITAL and MONEY MARKETS
 Which kind of bank has most branches in India? || Most branches: which kind? || 6
 The scheduled commercial banks. || SCHEDULED COMMERCIAL BANKS
 Is a foreign bank in India scheduled or non-scheduled? || Foreign bank: scheduled? || 6
@@ -71,7 +71,7 @@ The central government opens it, if a large bank asks for it and stands behind i
 Now the three owners again. Think of a family that buys a cow. The centre pays half. The sponsor, who does the work, pays thirty-five. And the State pays the small rest, fifteen. || CENTRE 50 · SPONSOR 35 · STATE 15
 The exam swaps the last two. The larger one is the bank's. || TRAP: SPONSOR BANK 35, STATE 15, not the other way
 Its authorised capital was five crore at first. Since twenty fifteen it is two thousand crore. || AUTHORISED CAPITAL: Rs 5 crore → Rs 2,000 CRORE (2015)
-And there were a hundred and ninety-six of them once. Now the rule is, one State, one village bank. Since May twenty twenty-five there are twenty-eight. || ONE STATE, ONE RRB: 196 → 43 → 28 (1 May 2025)
+And there were a hundred and ninety-six of them once. Now the rule is one State, one regional rural bank, so since May twenty twenty-five there are twenty-eight. || ONE STATE, ONE RRB: 196 → 43 → 28 (1 May 2025)
 What is the sponsor bank's share? || Sponsor bank: share? || 6
 Thirty-five per cent. || 35%
 And the State's? || State government: share? || 6
@@ -87,7 +87,7 @@ Seventy crore. || 200 × 35% = Rs 70 CRORE
 It says, a local area bank keeps its cash reserve under section forty-two. Right? || Local area bank under section 42: right? || 8
 No, section eighteen of the Banking Regulation Act. || NO: SECTION 18
 And, one thousand crore is needed to come into the second schedule. Right? || "Rs 1,000 crore for the Second Schedule": right? || 8
-No, five lakh. The thousand crore are for a new universal bank. || NO: Rs 5 LAKH
+No, five lakh. The thousand crore is for a new universal bank. || NO: Rs 5 LAKH
 ## Five questions, the way the paper asks them
 The bus is on the bridge, so be quick. First. What does IMPS stand for? || 1. IMPS? || 6
 Immediate payment service. || IMMEDIATE PAYMENT SERVICE

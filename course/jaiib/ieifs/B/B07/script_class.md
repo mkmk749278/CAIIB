@@ -76,7 +76,7 @@ N016 · Twenty twenty-four.
 
 > 1 C: "2024"
 
-N017 · And there is a trap with a third year, twenty sixteen. That belongs to a smaller sister, the index for industrial workers. The Labour Bureau makes it, and wages are adjusted by it.
+N017 · And there is a trap with a third year, twenty sixteen. That belongs to a smaller sister, the index for industrial workers. The Labour Bureau publishes it, and industrial wages are adjusted using it.
 
 > 1 C: "CPI-IW (industrial workers): base 2016 · LABOUR BUREAU"
 
@@ -98,7 +98,7 @@ N021 · There are only goods in the wagon, no haircuts. And the price is the one
 
 > 1 C: "WPI: goods only · BASIC PRICE, without net taxes, trade and transport margins"
 
-N022 · And in the wagon there are three heaps. The smallest is fuel and power, about fourteen per cent. Then what comes from the fields and the mines, about twenty-three.
+N022 · And in the wagon there are three heaps. The smallest is fuel and power, about fourteen per cent. Then primary articles, what comes from the fields and the mines, at about twenty-three per cent.
 
 > 1 C: "FUEL & POWER 14.11% · PRIMARY ARTICLES 22.76%"
 
@@ -362,7 +362,7 @@ N084 · The family's bag, by the statistical office, with goods and services. Th
 
 > 1 C: "CPI: NSO · WPI: ECONOMIC ADVISER"
 
-N085 · Which are the two new base years?
+N085 · What are the two new base years for CPI and WPI?
 
 > 1 C: "New base years: CPI? WPI?" · H: 8 s
 

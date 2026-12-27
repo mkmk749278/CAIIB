@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · How is it? Out. That was Imran, and he is not happy about it. We are at the railway ground today, on the small wall, because I need the man in the white coat for my lesson.
+N001 · Howzat? Out. That was Imran, and he is not happy about it. We are at the railway ground today, on the small wall, because I need the umpire in the white coat for my lesson.
 
 > 1 C: "JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · Rules as on 31 December 2026"
 
@@ -94,7 +94,7 @@ N020 · It may not lend against land and houses. A central bank must get its mon
 
 > 1 C: "NO loans on IMMOVABLE PROPERTY"
 
-N021 · It may not sign a bill that is to be paid in three months. If the Reserve Bank promises to pay, then at once.
+N021 · It may not sign a trade bill that is payable after three months; if the Reserve Bank promises to pay, it must be payable at once.
 
 > 1 C: "NO drawing or accepting BILLS payable otherwise than ON DEMAND"
 
@@ -106,7 +106,7 @@ N023 · What do all these have in common? Its money must never be stuck, and it 
 
 > 1 C: "Why? Never stuck, never with a favourite"
 
-N024 · Taking deposits, rediscounting a bill, lending on a house, selling dollars. Which one may the Reserve Bank not do?
+N024 · Taking deposits, buying a merchant's bill, lending on a house, selling dollars. Which one may the Reserve Bank not do?
 
 > 1 C: "Taking deposits · rediscounting bills · lending on a house · selling dollars: which is PROHIBITED?" · H: 9 s
 
@@ -140,7 +140,7 @@ N031 · So cash lies with the Reserve Bank, and stands in the Reserve Bank's law
 
 > 1 C: "CRR → RBI Act 42 · SLR → BR Act 24"
 
-N032 · A small bank that is not scheduled also keeps a cash reserve, but by our law, section eighteen.
+N032 · A small bank that is not scheduled also keeps a cash reserve, under section eighteen of the Banking Regulation Act, not section eighteen of the Reserve Bank Act.
 
 > 1 C: "Non-scheduled banks: Section 18, BR Act"
 
@@ -186,7 +186,7 @@ N042 · Then, under section forty-five MA, an auditor must check its books and s
 
 > 1 C: "SECTION 45MA: duties of the AUDITOR of an NBFC"
 
-N043 · And if it goes badly? Then the Reserve Bank can take the company apart. The good part goes on, and the bad part is put aside. This is section forty-five MBA, and I promise you it has nothing to do with a college.
+N043 · And if a big NBFC runs into trouble? Under section forty-five MBA, the Reserve Bank can resolve or split it, letting the healthy part continue while separating the bad part, and no, it has nothing to do with a college degree.
 
 > 1 C: "SECTION 45MBA: RBI can RESOLVE or SPLIT an NBFC in the public interest"
 
@@ -220,7 +220,7 @@ N050 · A for aim, B for board, and N for not reached. That is my little memory 
 
 > 1 C: "A = aim · B = board · N = not reached"
 
-N051 · Just before that chapter, the law also covers contracts whose value depends on something else, like next month's dollar price. These are derivatives, and here too the Reserve Bank can issue directions.
+N051 · Just before the MPC chapter, the same act also lets the Reserve Bank regulate derivatives, contracts whose value depends on something else, like next month's dollar price.
 
 > 1 C: "CHAPTER III-D: DERIVATIVES (45U), directions (45W)"
 
@@ -232,7 +232,7 @@ N053 · Forty-five ZN.
 
 > 1 C: "45ZN"
 
-N054 · And a sentence that is wrong, though it sounds right. This law, they write, also contains the Banking Regulation Act. It does not. Those are two laws.
+N054 · Before we move to the end of the act, watch out for two common exam traps: this law does not contain the Banking Regulation Act, because they are two separate laws.
 
 > 1 C: "RBI ACT and BANKING REGULATION ACT: TWO separate laws"
 
@@ -296,7 +296,7 @@ N068 · Now let us look at the Reserve Bank's balance sheet. You already know th
 
 > 1 C: "RBI's balance sheet: two departments"
 
-N069 · What it owes are the notes themselves. Each note is a promise.
+N069 · What it owes are the notes themselves, because every currency note is a written promise by the Reserve Bank to pay the bearer.
 
 > 1 C: "ISSUE DEPARTMENT owes: NOTES"
 

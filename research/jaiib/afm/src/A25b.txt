@@ -8,7 +8,7 @@
 ===
 ## Opening
 Read it aloud once more. The twentieth of May, eighty-four thousand rupees, from Tenkasi to our branch in Thoothukudi. No answer. And today it is almost the end of December. || JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026
-Zakira is already on the phone. Entries like this are where money gets lost, and where thieves like to hide. So the Reserve Bank has given fixed limits. Six months. Two years, three years, five years. || 6 MONTHS · 2 YEARS · 3 YEARS · 5 YEARS
+Zakira is already on the phone. Entries like this are where money gets lost, and where thieves like to hide. So the Reserve Bank has given fixed time limits to clear these entries, ranging from six months up to five years. We will match each limit to its account as we go. || 6 MONTHS · 2 YEARS · 3 YEARS · 5 YEARS
 You learn who does this work, how you compare two books, and which limit belongs to which account. The limits are asked nearly every time, because they are so easy to mix up. || who · how · which LIMIT
 ## In front and behind
 Out there at the counter sits the front office. It meets the customers, takes deposits, gives loans. In the treasury, it makes the deals. || FRONT OFFICE: customers · deposits · loans · dealing
@@ -21,7 +21,7 @@ You may also read that computers have made the back office unnecessary. Right or
 Wrong too. The work has moved to central offices, but it is still done. || WRONG: work CENTRALISED, not gone
 And these central processing offices must be checked all the time. They stand under concurrent audit, a check that runs along with the daily work. You will meet it soon. || CENTRALISED PROCESSING CENTRES → under CONCURRENT AUDIT
 ## Two books, one truth
-What does she actually do with the list? She reconciles. That means, you lay two books about the same money next to each other and look for what is missing in one of them. || RECONCILIATION: two books on the same money, find what is missing
+Now coming back to Zakira and her open-entries list, what does she actually do with it? She reconciles. That means, you lay two books about the same money next to each other and look for what is missing in one of them. || RECONCILIATION: two books on the same money, find what is missing
 You know this already from Sankari's bank statement. A bank does it in many places. || like the bank reconciliation of a shop
 With the Reserve Bank. With the clearing house. With the cash machines and the phone payments, where money leaves one bank and comes into another. || RBI account · CLEARING HOUSE · ATM, UPI
 And inside the house, with accounts that hold an amount only for a while, until somebody knows where it belongs. Suspense, sundry deposits, and accounts for parking an amount. || inside: SUSPENSE · SUNDRY DEPOSITS · PARKING accounts
@@ -49,7 +49,7 @@ Transfers, debits twenty, credits fifty. Here the credits are bigger, by thirty.
 Clearing, debits eighteen, credits ten. That makes a net debit of eight. || Clearing: Dr 18 · Cr 10 → net debit 8
 Now somebody says, we have thirty too much on the credit side in transfers, so let us use them against the others. Is this allowed? || use the 30 credit against the others? || 8
 No. One category must not help another. || NO SET-OFF between categories
-So how much provision does the bank need? || Provision? || 10
+Remember, drafts had a net debit of fifteen lakh, transfers had zero provision, and clearing had a net debit of eight lakh. So how much total provision does the bank need? || Provision? || 10
 Twenty-three lakh. || 15 + 8 = Rs 23 lakh
 You may read of twenty-five per cent after three months. Such a step does not exist in this rule. || "25% after 3 months" ✗: no such rule
 And old books speak of one year or of three years. Today it is six months. || old books: 1 year, 3 years ✗ → 6 MONTHS
@@ -66,7 +66,7 @@ In the blocked account. || BLOCKED ACCOUNT
 ## The account abroad
 Our bank also has an account in New York, with another bank, in dollars. For us it is a Nostro account. Nostro means ours. || NOSTRO: OUR account with a bank ABROAD, in foreign currency
 There, too, two books must agree, ours and that of the bank in New York. The Reserve Bank wants this check to run all the time, in real time, and big differences go straight to the top. || reconciled in REAL TIME · differences reported to top management at once
-And the limits are other ones. Listen to the pair. A debit that is open for more than two years needs full provision. || NOSTRO DEBIT > 2 YEARS → 100% PROVISION
+And for Nostro accounts, the time limits are different. Listen carefully to this pair. A debit that is open for more than two years needs full provision. || NOSTRO DEBIT > 2 YEARS → 100% PROVISION
 A credit that is open for more than three years goes to the blocked account. || NOSTRO CREDIT > 3 YEARS → BLOCKED ACCOUNT, counts for CRR and SLR
 Now lay both accounts side by side. At home, six months and five years. Abroad, two years and three years. || BRANCHES: debit 6 months · credit 5 years | NOSTRO: debit 2 years · credit 3 years
 At home the bank can ask its own people, so the debit has only a short time. || own branches answer quickly → short time for debits
@@ -81,7 +81,7 @@ What provision does Shihab make? || Provision? || 9
 Twelve lakh. The credit does not help. || Rs 12 lakh
 A credit in the Nostro account is four years old, and the manager wants to book it as income before the year end. What does Philomina say? || Nostro CREDIT, 4 years: book as INCOME? || 9
 No. It goes to the blocked account. || NO: BLOCKED ACCOUNT
-Two lakh have to be paid out of the blocked account between branches. Shihab and Philomina both sign. Is that enough? || 2 lakh out of the blocked account, two signatures from the BRANCH: enough? || 10
+Two lakh rupees has to be paid out of the blocked account between branches. Shihab and Philomina both sign. Is that enough? || 2 lakh out of the blocked account, two signatures from the BRANCH: enough? || 10
 No. Above one lakh, one of the two must come from the controlling office or the head office. || NO: one from CONTROLLING or HEAD OFFICE
 A customer of another bank gets money through the clearing house. Is this entry inter-branch? || payment to ANOTHER BANK through clearing: inter-branch? || 7
 No, inter-bank. || INTER-BANK
@@ -98,7 +98,7 @@ Fifth. Must the bank keep CRR for the blocked account? || 5. Blocked account: CR
 Yes, and SLR as well. || YES, both
 ## From memory
 Take the pencil from behind Ponnusamy's ear, he will not notice. Which four limits belong to which account? || M: FRONT deals ↔ BACK settles, books, RECONCILES → open entry: time lag, mistake, FRAUD → BRANCHES: net debit > 6 months = 100%, category by category, no set-off · credit > 5 years = BLOCKED → NOSTRO: debit > 2 years = 100% · credit > 3 years = BLOCKED → blocked: CRR + SLR, 2 officials, > 1 lakh one from HO → never to profit || 14
-Between branches six months and five years, with the Nostro account two and three years. || BRANCHES 6 months · 5 years | NOSTRO 2 · 3 years
+Between branches, six months for an open debit and five years for an open credit. With the Nostro account, two years for an open debit and three years for an open credit. || BRANCHES 6 months · 5 years | NOSTRO 2 · 3 years
 May a net credit in one category reduce the debit in another? || Set-off between categories? || 6
 No. || NO
 Zakira laughs and puts down the receiver. Thoothukudi had typed forty-eight thousand instead of eighty-four. It lay in another list since May. || 84,000 typed as 48,000

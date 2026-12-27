@@ -56,7 +56,7 @@ N011 · One question in the paper stretches this to any loan officer. What do yo
 
 > 1 C: "First check: CREDIT REPORT and existing loans"
 
-N012 · And on that same risk theme, another exam question asks how a bank should set money aside for bad loans: early, by assessing risk in advance, not only after somebody stops paying.
+N012 · Keep the same idea in mind for any bank loan too: money for bad loans should be set aside early by judging the risk in advance, not only after a borrower stops paying.
 
 > 1 C: "Provisions: look at the RISK early, do not wait for default"
 
@@ -86,7 +86,7 @@ N018 · Two things make a loan a microfinance loan. There is no security. And th
 
 > 1 C: "MICROFINANCE LOAN = NO COLLATERAL + household income up to Rs 3 LAKH a year (village and town)"
 
-N019 · Earlier the village and the town had different limits, one and a quarter lakh, and two. Old papers still show them.
+N019 · Earlier, villages and towns had different limits, one and a quarter lakh in villages and two lakh in towns. Old papers still show them.
 
 > 1 C: "Old: 1.25 lakh village, 2 lakh town"
 
@@ -186,7 +186,7 @@ N042 · In very old papers you read five crore, and two for the north-east.
 
 > 1 C: "Old: 5 crore · north-east 2 crore"
 
-N043 · Third, a cushion for losses. For every hundred rupees of risky assets it needs fifteen of capital. A bank needs nine.
+N043 · Third, a capital cushion for losses. For every hundred rupees of risky assets it must keep fifteen rupees of capital, while a bank needs nine.
 
 > 1 C: "CAPITAL RATIO: at least 15% (banks 9%)"
 
@@ -228,7 +228,7 @@ N052 · Loans to self-help groups and joint liability groups count too, and they
 
 > 1 C: "SHG and JLG loans → WEAKER SECTIONS"
 
-N053 · Under weaker sections, a normal commercial bank must lend twelve per cent of its adjusted net bank credit, and a regional rural bank fifteen per cent.
+N053 · Under weaker sections, a normal commercial bank must lend twelve per cent of its adjusted net bank credit, roughly its main lending base, and a regional rural bank fifteen per cent.
 
 > 1 C: "WEAKER SECTIONS: 12% of ANBC (Regional Rural Banks 15%)"
 
@@ -292,7 +292,7 @@ N067 · The weavers earn two lakh sixteen thousand in a year, and pay five thous
 
 > 1 C: "Income 2,16,000 a year · pays 5,000 a month: room?" · H: 18 s
 
-N068 · Eighteen thousand a month, half is nine thousand, so four thousand are left.
+N068 · Eighteen thousand a month, half is nine thousand, so four thousand is left.
 
 > 1 C: "2,16,000 ÷ 12 = 18,000 · half 9,000 − 5,000 = Rs 4,000"
 

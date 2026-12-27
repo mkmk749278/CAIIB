@@ -48,7 +48,7 @@ N009 · Who regulates them? The Reserve Bank, not SEBI.
 
 > 1 C: "REGULATOR: RBI, not SEBI"
 
-N010 · There are two kinds. Some are companies of their own, the standalone primary dealers. By law they are non-banking finance companies, and under RBI's layer rules they always sit in the middle layer.
+N010 · There are two kinds. Some are companies of their own, the standalone primary dealers. By law they are non-banking finance companies, and under RBI's size-and-risk grouping called the layer rules, they always sit in the middle layer.
 
 > 1 C: "STANDALONE PRIMARY DEALER (SPD) = NBFC, always MIDDLE LAYER"
 
@@ -72,7 +72,7 @@ N015 · A bank needs more. A net owned fund of a thousand crore, a capital ratio
 
 > 1 C: "BANK: net owned fund Rs 1,000 CRORE · CRAR 9% · net NPA under 3% · profit for 3 YEARS"
 
-N016 · The last yes comes from a department with a long name, the Internal Debt Management Department of the Reserve Bank.
+N016 · The final approval comes from a department with a long name, the Internal Debt Management Department of the Reserve Bank.
 
 > 1 C: "Final permission: INTERNAL DEBT MANAGEMENT DEPARTMENT (IDMD), RBI"
 
@@ -122,7 +122,7 @@ N027 · It is a club of banks, dealers, insurers and public institutions. It sta
 
 > 1 C: "Since 3 JUNE 1998 · banks, primary dealers, insurers, financial institutions"
 
-N028 · It makes standard papers and good habits. But it is not a government body, and it cannot punish by law.
+N028 · It prepares standard contract formats and market practices that members agree to follow. But it is not a government body, and it cannot punish by law.
 
 > 1 C: "Voluntary, SELF-REGULATORY · NOT a statutory regulator"
 
@@ -130,7 +130,7 @@ N029 · Two questions about dates. FIMMDA is older than FEMA, the foreign exchan
 
 > 1 C: "FIMMDA 1998 → FEMA 1999"
 
-N030 · And FEDAI, which sounds alike, is the club for foreign exchange, and forty years older.
+N030 · And FEDAI, which sounds similar, is the association for foreign exchange dealers, and it is forty years older than FIMMDA.
 
 > 1 C: "FEDAI: foreign exchange, 1958"
 
@@ -192,7 +192,7 @@ N044 · Not the bonds of a company, even if it is the best one in the country.
 
 > 1 C: "NOT corporate bonds"
 
-N045 · New ones he orders at the auction, without naming a price. The Reserve Bank takes his order. Old ones he buys on NDS-OM.
+N045 · New ones he orders at the auction without quoting a price, accepting whatever price the auction sets. Old ones he buys on RBI's online trading screen, NDS-OM.
 
 > 1 C: "AUCTION: non-competitive bid, taken by RBI · old bonds: NDS-OM"
 
@@ -246,7 +246,7 @@ N057 · And out of its non-government bond holdings, at most ten per cent may be
 
 > 1 C: "UNLISTED: up to 10% of its non-government bonds"
 
-N058 · Foreign funds buy here as well. For them there was a door for the patient ones, the voluntary retention route. They promised to stay for three years, and some limits did not count for them.
+N058 · Foreign funds buy here as well. For long-term foreign investors, there was a special option called the voluntary retention route. They promised to stay for three years, and some limits did not count for them.
 
 > 1 C: "VOLUNTARY RETENTION ROUTE (VRR): long-term foreign money, at least 3 YEARS, fewer limits"
 
@@ -296,7 +296,7 @@ N069 · Up as well.
 
 ## From one company to another
 
-N070 · The last one is quite simple. One company has money for a few months, another needs it. It lends without a bank and without security.
+N070 · The last topic is the inter-corporate deposit, and it is quite simple: one company has spare money for a few months, and another company borrows it. It lends without a bank and without security.
 
 > 1 C: "INTER-CORPORATE DEPOSIT (ICD): company to company, UNSECURED, short"
 

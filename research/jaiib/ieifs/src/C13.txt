@@ -16,13 +16,13 @@ We open one crate after the other, and at each we ask the same things. Since whe
 This one goes to Nisar. A workshop with six people is too large for a tiny loan and too small for a big bank. || Nisar's workshop
 For firms like his there is SIDBI, the Small Industries Development Bank of India. The law is from eighty-nine, and it began on the second of April, nineteen ninety. || SIDBI: SMALL INDUSTRIES DEVELOPMENT BANK OF INDIA · began 2 APRIL 1990
 It sits in Lucknow. Everybody guesses Mumbai. || Head office: LUCKNOW
-It is the main house for micro, small and medium firms. It gives the banks money for them, and it also lends directly. || Principal institution for MSMEs · REFINANCE + DIRECT loans
+It is the main house for micro, small and medium firms. It refinances banks that lend to them, and it also lends directly. || Principal institution for MSMEs · REFINANCE + DIRECT loans
 The largest owner is the government with about twenty-eight per cent, then State Bank, then LIC. || Owners: Government 27.57% · SBI 14.32% · LIC 12.20%
 SIDBI has given its portals and schemes distinct names, and the exam asks for them. On the Udyami Mitra portal, a small firm applies once and many banks can see it, the name means friend of the entrepreneur. || UDYAMI MITRA: SIDBI's portal, one application, many lenders
 On an app called GST Sahay a firm gets money for a bill that it has written and nobody has paid yet. It needs no paper and no security, because the GST data show that the bill is real. || GST SAHAY: loan against INVOICES, paperless, no collateral
 And there is a soft loan with the friendly name SMILE. The full name is SIDBI Make in India Soft Loan Fund for micro, small and medium enterprises. || SMILE = SIDBI MAKE IN INDIA SOFT LOAN FUND for MICRO, SMALL & MEDIUM ENTERPRISES
 For a machine it begins at ten lakh rupees, and for other things at twenty-five. || From Rs 10 LAKH for EQUIPMENT · from Rs 25 LAKH for others
-You may take up to ten years to pay it back, and in the first three years you need not repay. No other direct loan of SIDBI runs so long. || Up to 10 YEARS, of which up to 36 MONTHS free = the longest
+You may take up to ten years to pay it back, with a moratorium of up to three years before principal repayment starts. No other direct loan of SIDBI runs so long. || Up to 10 YEARS, of which up to 36 MONTHS free = the longest
 Where does SIDBI have its head office? || SIDBI: head office? || 6
 In Lucknow. || LUCKNOW
 Nisar wants a machine for eight lakh. Is it enough for SMILE? || Machine for 8 lakh: enough for SMILE? || 7
@@ -34,7 +34,7 @@ Next crate. Who helps India to sell abroad? EXIM Bank, the Export-Import Bank of
 The law is from nineteen eighty-one, and the work began in eighty-two. Its head office is in Mumbai, and it belongs to the government alone. || Act 1981 · began 1982 · MUMBAI · 100% GOVERNMENT OF INDIA
 Like the others in this row, it is an all India financial institution, and the Reserve Bank regulates it. || ALL INDIA FINANCIAL INSTITUTION (AIFI), regulated by RBI
 In the exam, a common wrong option says that the Reserve Bank owns EXIM Bank, so watch out for that. || NOT owned by RBI
-It pays for exports, and for imports too. It even pays for trade between two other countries, when India only stands in between. || Finances EXPORTS · IMPORTS · trade between THIRD COUNTRIES
+It pays for exports, and for imports too. It even finances trade between two foreign countries where an Indian firm acts as the middleman. || Finances EXPORTS · IMPORTS · trade between THIRD COUNTRIES
 It buys machines and leases them out, and it refinances banks that give loans for foreign trade. || LEASE and hire purchase of machinery · REFINANCE to banks
 A list with all of these is in the paper again and again, and the answer is, it does them all. || "Which of these does it do?" ALL
 Here is the special thing. A country in Africa needs buses, but it has no money now. EXIM Bank gives this government a loan, and with it the government buys buses from India. It pays later. || Loan to a FOREIGN GOVERNMENT, to buy from India
@@ -49,7 +49,7 @@ The third crate smells of earth. This is NABARD, the National Bank for Agricultu
 Until nineteen eighty-two the Reserve Bank looked after farm credit itself. A committee under Mr Sivaraman said, give it a house of its own. Its short name was CRAFICARD. || CRAFICARD (1979), Chairman B. SIVARAMAN → NABARD
 So on the twelfth of July, nineteen eighty-two, it was cut out of the Reserve Bank. || Born 12 JULY 1982, carved out of RBI
 It has a law of its own from nineteen eighty-one, and it also manages the rural infrastructure fund, RIDF. || NABARD ACT, 1981 · manages RIDF
-It began with a hundred crore, and since twenty eighteen its authorised capital can go up to thirty thousand crore. An old answer key says three hundred crore, which is wrong. || CAPITAL: began with Rs 100 crore · may go up to Rs 30,000 CRORE (2018)
+It began with a hundred crore, and since twenty eighteen its authorised capital can go up to thirty thousand crore, so ignore any old answer key that says three hundred crore. || CAPITAL: began with Rs 100 crore · may go up to Rs 30,000 CRORE (2018)
 At first the Reserve Bank held a part, today the government holds everything. || Owner today: 100% GOVERNMENT OF INDIA
 What does it do? It refinances the banks that lend in the village. || REFINANCE for rural lending
 It also looks into the books of the co-operative banks in the districts, and of the regional rural banks. || SUPERVISES: State and District Co-operative Banks, REGIONAL RURAL BANKS
@@ -72,7 +72,7 @@ The Reserve Bank. || RBI
 And who owns NHB? || Owner of NHB? || 6
 The Government of India. || GOVERNMENT OF INDIA
 ## All four side by side
-Let us push the crates together. When you mix up the years, think of the crop first. Farms and foreign trade came in eighty-two, houses in eighty-eight, small firms in ninety. || 1982: NABARD, EXIM BANK · 1988: NHB · 1990: SIDBI
+Let us push the crates together. To keep the years straight, remember the order of need: farms and foreign trade came first in eighty-two, houses in eighty-eight, and small firms in ninety. || 1982: NABARD, EXIM BANK · 1988: NHB · 1990: SIDBI
 And the towns. Two are in Mumbai, NABARD and EXIM Bank. NHB is in Delhi, SIDBI in Lucknow. || MUMBAI: NABARD, EXIM Bank · NEW DELHI: NHB · LUCKNOW: SIDBI
 Which one is the youngest of the four? || Youngest of the four? || 6
 SIDBI. || SIDBI, 1990

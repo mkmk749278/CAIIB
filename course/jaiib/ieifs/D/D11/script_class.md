@@ -32,7 +32,7 @@ N005 · LIBOR means London Interbank Offered Rate. Every morning some large bank
 
 > 1 C: "LIBOR = LONDON INTERBANK OFFERED RATE"
 
-N006 · Loans, bonds and swaps all over the world were tied to it.
+N006 · Loans, bonds, and interest-rate exchange deals called swaps all over the world were tied to it.
 
 > 1 C: "Loans, bonds and swaps were linked to it"
 
@@ -186,7 +186,7 @@ N042 · FBIL.
 
 ## How strong is the dollar?
 
-N043 · Now let us move to our next global benchmark. On the news they often say the dollar index rose today. What is that?
+N043 · That covers interest rates. Now, on the news they often say the dollar index rose today, what is that? What is that?
 
 > 1 C: "US DOLLAR INDEX (USDX)"
 
@@ -222,7 +222,7 @@ N051 · The basket changed only once, in nineteen ninety-nine, when the euro rep
 
 > 1 C: "Changed ONCE: 1999, the EURO came in"
 
-N052 · There are also futures on this index. At the end the six currencies are really delivered, not only a cash difference.
+N052 · There are also future contracts on this index, and when they end, the six currencies are actually delivered, not just settled by paying the cash difference.
 
 > 1 C: "USDX FUTURES: PHYSICALLY settled in the 6 currencies"
 
@@ -252,7 +252,7 @@ N058 · Six.
 
 ## An Indian share in New York
 
-N059 · A software company from Bengaluru wants money from American investors. But Americans do not want to open an account in Mumbai and pay in rupees.
+N059 · Now for our last topic, how Indian companies raise money from foreign share investors. Imagine a software company from Bengaluru that wants money from American investors. But Americans do not want to open an account in Mumbai and pay in rupees.
 
 > 1 C: "American investors, Indian shares"
 
@@ -264,7 +264,7 @@ N061 · It can be bought and sold in New York like any American share.
 
 > 1 C: "Traded on US exchanges (NYSE, NASDAQ) or over the counter"
 
-N062 · There are three levels. Level one trades over the counter with no new money, level two is listed on an exchange with no new money, and at level three it is listed and the company raises new money.
+N062 · There are three levels. There are three levels. Level one trades privately between dealers, not on an exchange, with no new money. Level two is listed on an exchange, still with no new money. Level three is listed on an exchange and raises new money for the company.
 
 > 1 C: "LEVEL I: over the counter, NO new money · LEVEL III: listed, raises NEW money"
 

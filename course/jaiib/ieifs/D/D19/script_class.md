@@ -32,7 +32,7 @@ N005 · Mr Bakshi pays a floating rate. It rises and falls, and he sleeps badly.
 
 > 1 C: "His loan: FLOATING · his wish: FIXED"
 
-N006 · Somewhere there is somebody who wants the opposite. The two make a contract. He pays him a fixed rate, and gets the floating one in return.
+N006 · Somewhere there is another party that wants the opposite. The two make a contract: Mr Bakshi pays a fixed rate, and receives the floating rate in return.
 
 > 1 C: "He PAYS FIXED, RECEIVES FLOATING"
 
@@ -60,7 +60,7 @@ N012 · And next time, if floating is seven, he pays.
 
 > 1 C: "Floating 7%: he pays Rs 50,000"
 
-N013 · You know the forward rate agreement from the line on the floor. It is for one period only. The swap is for many.
+N013 · Remember the forward rate agreement: it locks interest for one period only, while a swap covers many periods.
 
 > 1 C: "FRA: ONE period · IRS: MANY periods"
 
@@ -202,7 +202,7 @@ N046 · The Reserve Bank has written new rules for this. They have been in force
 
 > 1 C: "RBI (CREDIT DERIVATIVES) DIRECTIONS, 2026: in force since 25 JUNE 2026"
 
-N047 · The rules of twenty twenty-two are gone.
+N047 · They replace the older rules of twenty twenty-two.
 
 > 1 C: "OLD: Directions of 2022"
 
@@ -218,7 +218,7 @@ N050 · Individuals may not be offered a credit default swap at all.
 
 > 1 C: "Not for INDIVIDUALS"
 
-N051 · A company counts as non-retail if its net worth is five hundred crore, or its turnover a thousand crore. You know these two numbers from the dollar market.
+N051 · A company counts as non-retail if its net worth is five hundred crore, or its turnover is a thousand crore, the same two thresholds used in the dollar market.
 
 > 1 C: "NON-RETAIL: net worth Rs 500 CRORE OR turnover Rs 1,000 CRORE"
 
@@ -272,7 +272,7 @@ N063 · The third is the credit support annex, which sets the rules on security,
 
 > 1 C: "3. CREDIT SUPPORT ANNEX: COLLATERAL"
 
-N064 · And the fourth is the confirmation. A short paper for each single deal, with amount, rate and date.
+N064 · And the fourth is the confirmation, a short note for each individual deal, listing the amount, rate, and date.
 
 > 1 C: "4. CONFIRMATION: the details of EACH deal"
 

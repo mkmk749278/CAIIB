@@ -18,20 +18,20 @@ So if you mend an old error, a machine you still call by its name. But wages of 
 In its place you take the profit and loss adjustment account. It stands in for every income and every expense of a closed year. || PROFIT & LOSS ADJUSTMENT A/c = stand-in for all NOMINAL accounts of a closed year
 So for Isakki's machine, debit machinery, credit profit and loss adjustment, five thousand. || Machinery Dr 5,000 → To P&L Adjustment 5,000
 Does it make sense? Last year's expenses were five thousand too high, so last year's profit was five thousand too low. Now you give it back. || Last year's profit was 5,000 too LOW → now given back
-The sales account of last year was overcast by ten thousand, and the difference is waiting in suspense. Which account do you debit? || LAST year's Sales overcast 10,000: DEBIT which account? || 11
+Last year's sales account was added up too high, overcast, by ten thousand, and the difference is waiting in suspense. Which account do you debit? || LAST year's Sales overcast 10,000: DEBIT which account? || 11
 Profit and loss adjustment, and you credit suspense. || P&L Adjustment Dr 10,000 → To Suspense 10,000
 At the end this stand-in is emptied as well. Its balance goes to the capital of the owner. Never to this year's trading account. || Balance of P&L Adjustment → CAPITAL (never this year's Trading A/c)
 Last year, a sale to Rahim was debited to Rahman. Do you need the profit and loss adjustment account? || LAST year: Rahim's sale debited to RAHMAN: P&L Adjustment? || 11
 No. Both are persons, and they live on. Debit Rahim, credit Rahman. || NO: Rahim Dr → To Rahman
 ## Three times, three roads
 Now put the whole of the mending together. It depends on when you find the error. || WHEN is it found?
-Before the trial balance. One side wrong, a note on the page. Two sides wrong, an entry. || 1. BEFORE the trial balance: one-sided → NOTE · two-sided → entry
+If you find the error before the trial balance, a one-sided error needs only a note on the page, while a two-sided error needs a journal entry. || 1. BEFORE the trial balance: one-sided → NOTE · two-sided → entry
 After the trial balance, but the year is still open. One side wrong, an entry with suspense. || 2. AFTER it, year OPEN: one-sided → with SUSPENSE
 After the final accounts. Every income and expense is replaced by profit and loss adjustment. || 3. AFTER the final accounts: nominal accounts → P&L ADJUSTMENT
 Is machinery replaced by the stand-in at the third stage? || Stage 3: is MACHINERY replaced? || 7
 No. It keeps its own name. || NO: only NOMINAL accounts
 ## Adjusting: what belongs to this year
-The store closes its own year this week. Before you can see the profit, some things have to be put into the right year. This is the work of the adjusting entries. || ADJUSTING ENTRIES: at the end of the period, before the final accounts
+That finishes mending old errors. Now let us come to this week's year-end at the store, where before you can see the true profit, some items have to be put into the right year through adjusting entries. || ADJUSTING ENTRIES: at the end of the period, before the final accounts
 You remember the two ideas from the early classes. Accrual, count it when it happens, not when it is paid. And matching, every income with its own expenses. || ACCRUAL + MATCHING
 There are four cases, and all four come in the exam. In the first, you have used something and not paid for it. || FOUR cases
 The room of the store costs ten thousand for March, and the owner has not come for the money. Rent is an expense of this year. Debit rent. And you owe it, so credit outstanding rent. || 1. OUTSTANDING expense: Rent Dr 10,000 → To Outstanding Rent 10,000
@@ -47,14 +47,14 @@ In the third case, the income is earned, but the money has not come. Interest on
 Accrued interest is a claim. Asset or liability? || ACCRUED INTEREST: asset or liability? || 6
 A current asset. || CURRENT ASSET
 And in the fourth case, money has come that you have not earned yet. A member has paid next year's locker rent in March. This is unearned income, or income received in advance. || 4. UNEARNED income = income received IN ADVANCE
-You still owe that member something, the use of the locker. So it is a liability. Debit rent received, credit rent received in advance. || Rent Received Dr → To Rent Received in Advance · LIABILITY
+You still owe that member the use of the locker, so it is a liability, and you reduce this year's income. Debit rent received, credit rent received in advance. || Rent Received Dr → To Rent Received in Advance · LIABILITY
 Four cases, four words. Which two are assets? || Outstanding · prepaid · accrued · in advance: which TWO are ASSETS? || 11
 Prepaid and accrued. || ASSETS: PREPAID expense, ACCRUED income
 And which two are liabilities? || Which two are LIABILITIES? || 7
 Outstanding expenses, and income received in advance. || LIABILITIES: OUTSTANDING expense, income IN ADVANCE
 ## The stock at the end
-One figure can spoil everything here, and Zakira always checks it herself. The closing stock. || CLOSING STOCK: one figure that moves the PROFIT
-It stands on the credit side of the trading account. If somebody counts five thousand too much, the gross profit is five thousand too high, and the net profit too. || Closing stock +5,000 → GROSS profit +5,000 → NET profit +5,000
+Before we move to closing the books, remember one figure that can spoil the profit here, and Zakira always checks it herself: the closing stock. || CLOSING STOCK: one figure that moves the PROFIT
+Because closing stock reduces the cost of goods sold, it stands on the credit side of the trading account. So if somebody counts five thousand too much, both gross profit and net profit jump five thousand too high. || Closing stock +5,000 → GROSS profit +5,000 → NET profit +5,000
 You find it and correct it. What happens to the gross profit? || You correct the overstated stock: gross profit? || 8
 It falls by the same amount. || FALLS by the same amount
 ## Closing: empty the incomes and the expenses

@@ -1,6 +1,6 @@
 # A15 · "The cancelled order" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 12 of 12 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8.5 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A6.1 to A6.4, A7.5 (globalisation, fair globalisation, deglobalisation and protection; balance of payments and FEMA).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module A · May / June 2027 · rules as on 31 December 2026".
 - Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customer: Mr Upadhyay (soya mill, exporter). Case: Satpura Commercial Bank, Indore: Lubna, Vinayak.
@@ -212,174 +212,182 @@ N048 · The soya and the machines, things that you can see at the harbour, are c
 
 > 1 C: "VISIBLE: merchandise · INVISIBLES: services, primary income, secondary income"
 
-N049 · In the second part, something stays behind. A foreigner buys a factory here, and afterwards he owns something in India. Or we take a loan abroad, and afterwards we owe something. This is the capital account.
+N049 · Interest and dividends are primary income. The money from the son is secondary income, because nobody gives anything back for it.
+
+> 1 C: "PRIMARY INCOME: interest, dividends · SECONDARY INCOME: money sent home, gifts"
+
+N050 · And when a foreign fund buys Indian shares or bonds, that is not in the current account at all. It stands in the financial account.
+
+> 1 C: "FINANCIAL ACCOUNT: FDI, FPI, loans"
+
+N051 · In the second part, something stays behind. A foreigner buys a factory here, and afterwards he owns something in India. Or we take a loan abroad, and afterwards we owe something. This is the capital account.
 
 > 1 C: "CAPITAL (and financial) ACCOUNT: changes what we OWN or OWE abroad"
 
-N050 · So ask, is it all over after the payment, or does something remain, a property or a debt?
+N052 · So ask, is it all over after the payment, or does something remain, a property or a debt?
 
 > 1 C: "Finished → current · something remains → capital"
 
-N051 · India usually buys more from the world than it sells. So the current account is short, what books call a current account deficit. And the money that investors bring in fills the hole. If that is not enough, the reserves at RBI become smaller.
+N053 · India usually buys more from the world than it sells. So the current account is short, what books call a current account deficit. And the money that investors bring in fills the hole. If that is not enough, the reserves at RBI become smaller.
 
 > 1 C: "CURRENT ACCOUNT DEFICIT: filled by capital inflows, or by the RESERVES"
 
-N052 · And somebody has to say how such a book is written, so that all countries can compare. The International Monetary Fund does that, in a manual.
+N054 · And somebody has to say how such a book is written, so that all countries can compare. The International Monetary Fund does that, in a manual.
 
 > 1 C: "BALANCE OF PAYMENTS MANUAL (BPM6): published by the IMF"
 
-N053 · After the nineteen ninety-one crisis, India appointed a committee under Rangarajan to fix the balance of payments, do not confuse him with Narasimham, who handled banking reforms.
+N055 · After the nineteen ninety-one crisis, India appointed a committee under Rangarajan to fix the balance of payments, do not confuse him with Narasimham, who handled banking reforms.
 
 > 1 C: "HIGH LEVEL COMMITTEE ON BALANCE OF PAYMENTS (1991-93): Dr C. RANGARAJAN · Narasimham = banking reforms"
 
-N054 · Three entries for the book. A tourist from France pays a hotel in Goa. An American firm builds a factory in Chennai. A daughter in Canada sends her mother fifty thousand rupees. Which one goes into the capital account?
+N056 · Three entries for the book. A tourist from France pays a hotel in Goa. An American firm builds a factory in Chennai. A daughter in Canada sends her mother fifty thousand rupees. Which one goes into the capital account?
 
 > 1 C: "Hotel in Goa · factory in Chennai · money from Canada: which is CAPITAL?" · H: 9 s
 
-N055 · The factory. It stays, and the American firm owns it. The other two are over when the money has arrived.
+N057 · The factory. It stays, and the American firm owns it. The other two are over when the money has arrived.
 
 > 1 C: "The factory = CAPITAL account"
 
 ## The law about foreign money
 
-N056 · Mr Upadhyay has one more wish. He wants to send dollars to Italy, for the repair of a machine. Mythili is not sure. Must she ask RBI for permission?
+N058 · Mr Upadhyay has one more wish. He wants to send dollars to Italy, for the repair of a machine. Mythili is not sure. Must she ask RBI for permission?
 
 > 1 C: "Dollars for a repair: is permission needed?"
 
-N057 · There was a time when the answer was yes, and whoever broke the rule could go to prison. The law was called FERA, from nineteen seventy-three.
+N059 · There was a time when the answer was yes, and whoever broke the rule could go to prison. The law was called FERA, from nineteen seventy-three.
 
 > 1 C: "Old law: FERA, 1973: strict, criminal"
 
-N058 · The new one is called FEMA, from nineteen ninety-nine. One letter has changed, and the whole spirit with it. The R stood for regulation, and the M stands for management.
+N060 · The new one is called FEMA, from nineteen ninety-nine. One letter has changed, and the whole spirit with it. The R stood for regulation, and the M stands for management.
 
 > 1 C: "FEMA = FOREIGN EXCHANGE MANAGEMENT ACT, 1999 (R = regulation, M = management)"
 
-N059 · Now current payments, like this repair, are free. You go to a bank that is allowed to deal in foreign money, and you get your dollars, except for a few things that the government has forbidden.
+N061 · Now current payments, like this repair, are free. You go to a bank that is allowed to deal in foreign money, and you get your dollars, except for a few things that the government has forbidden.
 
 > 1 C: "CURRENT account payments: free through an authorised bank, with a few restrictions"
 
-N060 · And if someone breaks the law? It is a civil matter, about money. The penalty can be up to three times the amount.
+N062 · And if someone breaks the law? It is a civil matter, about money. The penalty can be up to three times the amount.
 
 > 1 C: "PENALTY: up to 3 TIMES the amount · if it cannot be measured: up to Rs 2 lakh · up to Rs 5,000 a day if it goes on"
 
-N061 · A man sent ten lakh rupees abroad in a forbidden way. What is the maximum penalty?
+N063 · A man sent ten lakh rupees abroad in a forbidden way. What is the maximum penalty?
 
 > 1 C: "Rs 10 lakh sent against the rules: the highest penalty?" · H: 8 s
 
-N062 · Thirty lakh rupees, three times the amount.
+N064 · Thirty lakh rupees, three times the amount.
 
 > 1 C: "3 × 10 = Rs 30 lakh"
 
 ## Indore, Satpura Commercial Bank
 
-N063 · In Indore they also have customers who trade with half the world. At Satpura Commercial Bank, Lubna is on the foreign desk, and Vinayak is learning it. He has four slips of paper for you.
+N065 · In Indore they also have customers who trade with half the world. At Satpura Commercial Bank, Lubna is on the foreign desk, and Vinayak is learning it. He has four slips of paper for you.
 
 > 1 C: "Satpura Commercial Bank, Indore"
 
-N064 · A software firm got money from a German customer. He writes, capital account, because it is so much money. What is right?
+N066 · A software firm got money from a German customer. He writes, capital account, because it is so much money. What is right?
 
 > 1 C: "Software sold to Germany: capital account?" · H: 6 s
 
-N065 · Current account. It is a service, and the amount does not matter.
+N067 · Current account. It is a service, and the amount does not matter.
 
 > 1 C: "CURRENT: an invisible"
 
-N066 · A medicine company buys a factory in Poland. And this one?
+N068 · A medicine company buys a factory in Poland. And this one?
 
 > 1 C: "A factory bought in Poland?" · H: 6 s
 
-N067 · Capital account. Afterwards it owns something abroad.
+N069 · Capital account. Afterwards it owns something abroad.
 
 > 1 C: "CAPITAL"
 
-N068 · A trader complains that he must pay GST on a foreign machine. He says, this is protectionism. What does Lubna answer?
+N070 · A trader complains that he must pay GST on a foreign machine. He says, this is protectionism. What does Lubna answer?
 
 > 1 C: ""GST on a foreign machine is protectionism"?" · H: 7 s
 
-N069 · That an Indian machine carries the same GST. So it protects nobody.
+N071 · That an Indian machine carries the same GST. So it protects nobody.
 
 > 1 C: "No: same tax on home goods"
 
-N070 · And one slip says, for breaking FEMA you always go to prison. Which law was he thinking of?
+N072 · And one slip says, for breaking FEMA you always go to prison. Which law was he thinking of?
 
 > 1 C: ""Prison for every FEMA breach": which law was that?" · H: 6 s
 
-N071 · The old one, FERA.
+N073 · The old one, FERA.
 
 > 1 C: "FERA, 1973"
 
 ## Five questions, the way the paper asks them
 
-N072 · Five questions, and Mr Upadhyay wants to answer them with you. First. In which year did globalisation formally come to India?
+N074 · Five questions, and Mr Upadhyay wants to answer them with you. First. In which year did globalisation formally come to India?
 
 > 1 C: "1. Globalisation in India: the year?" · H: 6 s
 
-N073 · Nineteen ninety-one.
+N075 · Nineteen ninety-one.
 
 > 1 C: "1991"
 
-N074 · Second. At which levels must fair globalisation be supported, national, regional or global?
+N076 · Second. At which levels must fair globalisation be supported, national, regional or global?
 
 > 1 C: "2. National, regional or global?" · H: 6 s
 
-N075 · At all three.
+N077 · At all three.
 
 > 1 C: "ALL THREE"
 
-N076 · Third. In which part of the balance of payments do you find the export of goods?
+N078 · Third. In which part of the balance of payments do you find the export of goods?
 
 > 1 C: "3. Export of goods: which account?" · H: 6 s
 
-N077 · In the current account, under visible trade.
+N079 · In the current account, under visible trade.
 
 > 1 C: "CURRENT ACCOUNT: merchandise"
 
-N078 · Fourth. Which organisation writes the manual for the balance of payments? World Bank, WTO or IMF?
+N080 · Fourth. Which organisation writes the manual for the balance of payments? World Bank, WTO or IMF?
 
 > 1 C: "4. The BoP manual: World Bank, WTO or IMF?" · H: 6 s
 
-N079 · The IMF.
+N081 · The IMF.
 
 > 1 C: "IMF"
 
-N080 · Fifth. Who chaired the high level committee on the balance of payments?
+N082 · Fifth. Who chaired the high level committee on the balance of payments?
 
 > 1 C: "5. The committee on BoP: chaired by?" · H: 6 s
 
-N081 · Rangarajan.
+N083 · Rangarajan.
 
 > 1 C: "Dr C. RANGARAJAN"
 
 ## From memory
 
-N082 · Mr Upadhyay has drunk his tea now, cold as it is. Tell him once more, which four things cross the border when the world grows together?
+N084 · Mr Upadhyay has drunk his tea now, cold as it is. Tell him once more, which four things cross the border when the world grows together?
 
 > 1 M: THE WORLD → GROWING TOGETHER: trade, capital, technology, labour · India 1991 → FAIR: economic, social, environment · all levels → CLOSING: tariff, quota, licence, standards · NOT: GST, free trade agreement → THE BOOK: current (goods, invisibles) · capital (owned or owed) · IMF manual · Rangarajan → THE LAW: FERA → FEMA, 3 times · H: 12 s
 
-N083 · Goods and services, capital, technology and labour.
+N085 · Goods and services, capital, technology and labour.
 
 > 1 C: "TRADE · CAPITAL · TECHNOLOGY · LABOUR"
 
-N084 · What is the difference between a tariff and a quota?
+N086 · What is the difference between a tariff and a quota?
 
 > 1 C: "Tariff or quota?" · H: 8 s
 
-N085 · A tariff is a duty on the goods. A quota is a limit on the quantity.
+N087 · A tariff is a duty on the goods. A quota is a limit on the quantity.
 
 > 1 C: "Duty · quantity limit"
 
-N086 · And the test for the capital account?
+N088 · And the test for the capital account?
 
 > 1 C: "Capital account: the test?" · H: 7 s
 
-N087 · Something remains afterwards, a possession or a debt.
+N089 · Something remains afterwards, a possession or a debt.
 
 > 1 C: "Something is owned or owed abroad"
 
-N088 · We have often said it now, nineteen ninety-one. L, P, G, three letters. But what really happened in those weeks in July, and which of all the changes touched a bank like ours? That is next.
+N090 · We have often said it now, nineteen ninety-one. L, P, G, three letters. But what really happened in those weeks in July, and which of all the changes touched a bank like ours? That is next.
 
 > 1 C: "July 1991: what really changed?"
 
-N089 · Mr Upadhyay gets up from the manager's chair, and is startled. He had not noticed where he was sitting.
+N091 · Mr Upadhyay gets up from the manager's chair, and is startled. He had not noticed where he was sitting.
 
 > 1 C: "The wrong chair"

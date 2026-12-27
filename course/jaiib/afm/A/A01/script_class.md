@@ -1,6 +1,6 @@
 # A01 · "A school notebook with a tiger on it" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 19 of 19 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8 / 8 / 8 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A1.1 to A1.3 (accounting: purposes, branches, history, newer approaches).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · rules as on 31 December 2026". Companies Act, 2013.
 - Story: Porunai Bank, Tenkasi: Thenmozhi (new officer, studied Tamil literature), Ponnusamy (31 years with ledgers), Zakira (manager); Sankari (sells pickles at Kuttalam). Case: Chittar Commercial Bank, Shengottai: Bhuvana, Jerald.

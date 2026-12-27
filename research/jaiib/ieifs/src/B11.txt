@@ -21,12 +21,12 @@ Who set it? Not the Reserve Bank. It would be strange if a student wrote his own
 The government gives the target, and the Reserve Bank must reach it. If it misses the band for three quarters in a row, it must write a formal report to the government explaining why. || Government sets · RBI must deliver · 3 quarters outside → report
 Who decides the inflation target, the government or the Reserve Bank? || Who decides the inflation target? || 6
 The government, after talking to the Reserve Bank. || CENTRAL GOVERNMENT, with RBI
-A stable price level, growth in mind, a lower income tax. Which one is not an aim of monetary policy? || Stable prices · growth in mind · lower income tax: which is NOT its aim? || 7
+Keeping prices stable, keeping growth in mind, and lowering income tax, which one is not an aim of monetary policy? || Stable prices · growth in mind · lower income tax: which is NOT its aim? || 7
 The lower income tax. || INCOME TAX = fiscal policy
 ## The six chairs
 Until twenty sixteen the governor could decide alone. That was a heavy load for one pair of shoulders. Then the law was changed, and there came a committee. || Until 2016: the Governor alone
 It is called the Monetary Policy Committee, the MPC. The government set it up by a notice in the Gazette, on the twenty-ninth of September, twenty sixteen. || MONETARY POLICY COMMITTEE (MPC) · Section 45ZB, RBI Act · first set up 29 September 2016 by the CENTRAL GOVERNMENT
-Three of the six come from the Reserve Bank. The governor takes the chair, because of his office. || 3 from RBI: 1. GOVERNOR = Chairperson (ex officio)
+Three of the six come from the Reserve Bank. The governor chairs the committee automatically by virtue of his office, ex-officio chairperson. || 3 from RBI: 1. GOVERNOR = Chairperson (ex officio)
 Beside him sits the deputy governor who looks after monetary policy. And one more officer, whom the board of the Reserve Bank names. || 2. DEPUTY GOVERNOR in charge of monetary policy · 3. one RBI OFFICER named by the Central Board
 The other three come from outside. They are people who know the economy, and the government picks them. || 3 from outside, appointed by the CENTRAL GOVERNMENT
 These three external members serve a single term of four years and cannot be reappointed. || External members: 4 YEARS, NO re-appointment
@@ -86,10 +86,10 @@ Third. What is the first aim of monetary policy? || 3. Primary objective? || 6
 Stable prices, with growth in mind. || PRICE STABILITY, growth in mind
 Fourth. How long is the silent period? || 4. Silent period? || 6
 Seven days before, and seven days after. || 7 + 7 DAYS
-Fifth. Who may end the inflation target of four per cent, and set another one? || 5. Who can set a new inflation target? || 6
+Fifth. Who has the power to change the four per cent inflation target and set a new one? || 5. Who can set a new inflation target? || 6
 The central government, with the Reserve Bank. || CENTRAL GOVERNMENT, in consultation with RBI
 ## From memory
-Draw the table on your napkin, with six chairs. Who sits on them? || M: ONE TABLE → AIM: stable prices, growth in mind · target 4% ± 2% by the government, every 5 years → SIX: Governor, Deputy Governor, one officer + three from outside, 4 years, only once → RULES: 4 meetings a year, quorum 4, one vote each, Governor breaks a tie, binding, 7 days silent before and after → DAILY: call rate near the repo rate 6% || 12
+Picture that table with six chairs again. Who sits in those six seats? || M: ONE TABLE → AIM: stable prices, growth in mind · target 4% ± 2% by the government, every 5 years → SIX: Governor, Deputy Governor, one officer + three from outside, 4 years, only once → RULES: 4 meetings a year, quorum 4, one vote each, Governor breaks a tie, binding, 7 days silent before and after → DAILY: call rate near the repo rate 6% || 12
 The governor, a deputy governor, one officer, and three from outside. || 3 RBI + 3 EXTERNAL
 How many must be present? || Quorum? || 6
 Four, and one of them the governor or the deputy governor. || 4

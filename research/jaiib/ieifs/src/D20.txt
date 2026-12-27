@@ -33,7 +33,7 @@ It said, India needs factors. In ninety-one the State Bank and Canara Bank each 
 Much later came the law, the Factoring Regulation Act of twenty eleven. || FACTORING REGULATION ACT, 2011
 Who may be a factor? A bank may, without registering for it. And a finance company may, if factoring is its main business. || BANKS: no separate registration · NBFC-FACTOR: registered with RBI
 Main business means half. At least half of its assets and half of its income must come from factoring. || NBFC-FACTOR: at least 50% of ASSETS and 50% of INCOME from factoring
-If it also discounts bills, that does not count. || Bill discounting does NOT count
+If it also does ordinary bill discounting, that does not count toward this fifty per cent limit. || Bill discounting does NOT count
 Which study group recommended factoring? || Factoring: recommended by? || 7
 Kalyanasundaram. || KALYANASUNDARAM, 1988
 How much of its income must a finance company earn from factoring to be a factor? || NBFC-Factor: income from factoring? || 7
@@ -42,7 +42,7 @@ At least fifty per cent. || 50%
 This is the question that is asked most. There are two main kinds, and the word is recourse. It means, can the factor come back to Asif? || RECOURSE: can the factor come back to the seller?
 With recourse he can. If the customer does not pay, Asif must give the money back. So Asif bears the loss. || WITH RECOURSE: the SELLER bears the loss
 Without recourse he cannot. The factor bears the loss himself. || WITHOUT RECOURSE: the FACTOR bears the loss
-You find it also as non-recourse. And there is something in between, limited recourse. || also: NON-RECOURSE · LIMITED RECOURSE
+Exams also call it non-recourse. And there is a middle option called limited recourse, where the seller shares only part of the loss. || also: NON-RECOURSE · LIMITED RECOURSE
 All of them are allowed in India. If a sentence says only one is, it is false. || ALL are allowed
 So whom does the bank look at before it signs? With recourse, at Asif. Without recourse, at the customer. || Bank's EXPOSURE: with recourse = SELLER · without = BUYER
 Now some smaller kinds. If the customer is told about it, it is disclosed. If he is not told, it is undisclosed. || DISCLOSED ↔ UNDISCLOSED
@@ -66,7 +66,7 @@ For a year it would be ninety-six thousand. A quarter of a year is twenty-four t
 And the fee, say one per cent of the invoice, ten thousand. Together thirty-four thousand. || Fee 1% of 10 lakh = 10,000 · total Rs 34,000
 Without recourse the fee is higher, because the factor carries the risk of default. || WITHOUT RECOURSE: HIGHER fee
 What if the customer is late? Ninety days after the due date the bank must count it as a bad asset, an N-P-A. || Not paid 90 DAYS after the due date: NPA
-And how does the factor know that Asif has not sold the same bill twice? He looks into a central register, CERSAI. || CERSAI: register, against DOUBLE financing
+And how does the factor check that Asif has not sold the same bill twice? It searches a central online register called CERSAI. || CERSAI: register, against DOUBLE financing
 An invoice is for fifty lakh. How much can be paid in advance at most? || Invoice 50 lakh: advance up to? || 8
 Forty lakh. || 80% = Rs 40 LAKH
 Where does a factor check whether a bill has already been sold? || Sold twice? Check where? || 7
@@ -92,7 +92,7 @@ In the single-factor system. || SINGLE-FACTOR
 Deshraj says, we have done this since I was young. We discount bills. Is it not the same? || BILL DISCOUNTING: the same?
 No. In discounting there is one bill, and one loan against it. We give the full amount, minus the interest. || BILL DISCOUNTING: ONE bill · 100% minus discount
 Factoring goes on and on, for all bills of a seller. And it gives about eighty per cent. || FACTORING: CONTINUOUS · about 80%
-In bill discounting we only lend money. The factor also maintains the sales ledger and collects from customers. || DISCOUNTING: only FINANCE · FACTORING: + LEDGER + COLLECTION
+In bill discounting, the bank only lends money. A factor goes further, it also maintains the sales ledger and collects payment from customers. || DISCOUNTING: only FINANCE · FACTORING: + LEDGER + COLLECTION
 And in discounting the bank can nearly always come back to the seller. || DISCOUNTING: usually WITH RECOURSE
 Look what Asif has gained. Quick money, no new mortgage, and nobody in his workshop has to phone customers any more. || BENEFITS: quick cash · no mortgage · no collection work
 Who also keeps the sales ledger, the bank that discounts or the factor? || Keeps the sales ledger: which one? || 6
@@ -103,7 +103,7 @@ With recourse. || WITH RECOURSE
 Now let us test this on a cloth firm in Tirupati. Before festivals it sells three times as much as usual. Its owner is with Kavitha at Swarnamukhi Commercial Bank, and Mohan takes notes. || Swarnamukhi Commercial Bank, Tirupati
 He wants money for single invoices, only before the festivals. Which kind does Kavitha propose? || Single invoices, only before festivals: which kind? || 8
 Spot factoring. || SPOT FACTORING
-His customers should not hear of it. Which word belongs to that? || Customers must not know: which kind? || 7
+His customers should not hear about it. Which kind of factoring fits? || Customers must not know: which kind? || 7
 Then it must be undisclosed. || UNDISCLOSED
 His invoice is forty lakh. How much can he get at once? || Invoice 40 lakh: at once up to? || 8
 Thirty-two lakh. || 80% = Rs 32 LAKH

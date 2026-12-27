@@ -48,7 +48,7 @@ N009 · A real sale of goods.
 
 > 1 C: "a real SALE"
 
-N010 · A bill that two friends accept to help each other is called a mutual bill. Is this name right in the paper?
+N010 · Some people call a bill between two friends a mutual bill, is that the right name in the exam paper?
 
 > 1 C: ""MUTUAL BILL": right name?" · H: 7 s
 
@@ -104,7 +104,7 @@ N022 · Two thousand seven hundred. So eighty-seven thousand three hundred come 
 
 > 1 C: "90,000 × 12% × 3 ÷ 12 = 2,700 → net 87,300"
 
-N023 · Kabir takes two thirds, Marimuthu one third. How much does Marimuthu get?
+N023 · From the eighty-seven thousand three hundred that came in, Kabir takes two thirds and Marimuthu takes one third. How much does Marimuthu get?
 
 > 1 C: "Kabir 2/3 · Marimuthu 1/3 of 87,300: Marimuthu gets?" · H: 11 s
 
@@ -176,7 +176,7 @@ N039 · The invoice and the transport document.
 
 ## Two books for bills
 
-N040 · Now come over to Ponnusamy. Mr Selvaraj's bill is not the only one. Before a festival a trader may hold forty of them, and each has another due day.
+N040 · That covers accommodation bills. Now let us come over to Ponnusamy for our second topic: before a festival a trader may hold forty bills, each with a different due day.
 
 > 1 C: "forty bills, forty due dates"
 
@@ -372,7 +372,7 @@ N086 · A holder who gave value, such as the bank.
 
 > 1 C: "HOLDER FOR VALUE"
 
-N087 · And what do we do on the thirty-first of March with discount for April and May?
+N087 · And on the thirty-first of March, how do we treat discount that belongs to April and May?
 
 > 1 C: "Discount for next year's months: what do we do?" · H: 9 s
 

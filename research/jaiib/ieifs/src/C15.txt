@@ -10,7 +10,7 @@
 Take off your shoes and sit on the mat. There is no chair here, and Parvati Bai does not start before everybody sits. || JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · Rules as on 31 December 2026
 These are the fourteen women from under the bridge. Last time I asked you what they have that a bank can trust, and now you see it standing in the middle. It is a tin box with three locks. || 14 women · one box · three locks
 Every Tuesday each one puts fifty rupees in. When somebody needs money for a doctor, she gets it from the box, and pays it back with interest. For eight months not one rupee has been lost. || Rs 50 a week each · small loans to each other · 8 months, nothing lost
-So they have no land, but they have eight months of proof, and thirteen others who look. That is worth more than a piece of paper, and a large part of banking in India stands on it. || PROOF + THE GROUP = the security
+So they have no land, but they have eight months of proof, and thirteen other members watching over each other. That is worth more than a piece of paper, and a large part of banking in India stands on it. || PROOF + THE GROUP = the security
 Today we hear who had this idea, what a self-help group is, what a joint liability group is, and what you may never ask from them. || 1. Microfinance 2. Grameen 3. Self-help group (SHG) 4. Joint liability group (JLG)
 ## What is microfinance?
 A normal bank asks, what can you give me if you do not pay? The poor family has nothing to give. So it went to the moneylender. || No security → no bank loan → moneylender
@@ -18,9 +18,9 @@ Microfinance means small loans without security, for families with a low income.
 And loans are only one part. It also means small savings, small insurance and a small pension. || MICRO-CREDIT · MICRO-SAVINGS · MICRO-INSURANCE · MICRO-PENSION
 A loan to a large company sometimes appears among the options. That is never microfinance. || NOT: loans to large companies
 It does not matter whether the money comes over the counter or by an app. If it is without security and for such a family, it is a microfinance loan. || Counter or app: the same rules
-In India this grew in three steps: first the co-operatives and rural branches, then in the nineties the self-help groups, and after two thousand came companies set up specifically for microfinance. || 1. CO-OPERATIVES, social banking → 2. SHGs in the 1990s → 3. Companies, then apps
+In India this grew in three steps. First came co-operatives and rural branches, then self-help groups in the nineties, and after two thousand came companies built just for microfinance. || 1. CO-OPERATIVES, social banking → 2. SHGs in the 1990s → 3. Companies, then apps
 Those companies are the NBFC-MFI, the non-banking finance companies for microfinance. They work for profit. || NBFC-MFI = finance company for microfinance, FOR PROFIT
-Beside them there are trusts, societies, co-operatives, and Section eight companies under company law, all of which work not for profit. || TRUSTS · SOCIETIES · SECTION 8 COMPANIES · CO-OPERATIVES: not for profit
+Beside them there are trusts, societies, co-operatives, and Section eight companies, which are registered under company law to work not for profit. || TRUSTS · SOCIETIES · SECTION 8 COMPANIES · CO-OPERATIVES: not for profit
 And many banks do not go to the village themselves. They send a business correspondent. || also: banks with BUSINESS CORRESPONDENTS
 In twenty ten there was trouble with these firms. A committee under Mr Malegam looked into it, and since the end of twenty eleven they have rules of their own. || MALEGAM COMMITTEE (January 2011) → NBFC-MFI rules from 2 December 2011
 Those rules we take in the next class. || Rules in detail: next class
@@ -58,7 +58,7 @@ Now we count. How many sit on this mat? Fourteen. A self-help group, SHG, has no
 More than twenty would have to be registered. Up to twenty it can stay as it is. || Up to 20: no registration needed
 And in the hills, in far tribal villages, or for people with disabilities? There you will not easily find ten. So five are enough. || Hills, remote tribal areas, persons with disabilities: at least 5
 Its first aim is to learn saving. The loan comes later. || First aim: the SAVINGS HABIT
-Many of these groups belong to a government programme, the National Rural Livelihoods Mission, NRLM. The money comes from Delhi and from the State together. || DAY-NRLM: NATIONAL RURAL LIVELIHOODS MISSION, Centre + State
+Many of these groups are supported by a government scheme called the National Rural Livelihoods Mission, or NRLM, and the money comes from Delhi and from the State together. || DAY-NRLM: NATIONAL RURAL LIVELIHOODS MISSION, Centre + State
 In a normal State the share is sixty to forty. In the north-eastern and Himalayan States, Delhi pays ninety and the State ten. In a union territory Delhi pays all. || CENTRE : STATE = 60 : 40 · north-east and Himalaya 90 : 10 · union territories 100%
 A good group keeps five rules. They are called Panchasutra, five threads. || PANCHASUTRA: 5 rules
 They meet regularly, and they save regularly. They lend to each other regularly. They repay in time, and they keep their books up to date. || 1. MEET 2. SAVE 3. LEND TO EACH OTHER 4. REPAY IN TIME 5. BOOKS UP TO DATE
@@ -74,7 +74,7 @@ On Thursday they came to open the account. Mythili had put fourteen forms on the
 For a savings account it is enough to check those who will act for the group, the president, the secretary, the treasurer. Not every member. || Savings account: KYC only of the OFFICE BEARERS
 What do they bring? Their own identity papers, and a paper on which the group decides to open the account and who may sign. || Papers of the office bearers + RESOLUTION of the group
 Only when the loan comes, every member is checked. || At the LOAN: every member
-And when may the loan come? The group must have worked for six months. You read that in its own book, not on the date when the account was opened. || LOAN after 6 MONTHS of active life, BY ITS OWN BOOKS, not from the account's date
+And when may the loan come? The group must have worked for six months, and you check that in the group's own register, not from the date the bank account was opened. || LOAN after 6 MONTHS of active life, BY ITS OWN BOOKS, not from the account's date
 This is a real exam trap. Parvati's group opened its account only last week, yet it can get a loan today because its own register shows eight months of activity. || Account: 1 week · book: 8 months → YES
 For a loan up to ten lakh rupees you take nothing. No security, no margin, and you may not lock their savings. || Up to Rs 10 LAKH: NO collateral · NO margin · NO lien on savings
 A margin is the part that the borrower must bring herself. || MARGIN = the borrower's own part

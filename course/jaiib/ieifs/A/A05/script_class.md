@@ -1,6 +1,6 @@
 # A05 · "A budget for a wedding" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 13 of 13 past questions · last two fresh listeners 8 / 9 / 9 / 9 and 9 / 8.5 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A2.1, A2.3, A2.4, A2.6 (what planning is, its goals, its kinds, and who paid for it; Strategy for New India @ 75).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module A · May / June 2027 · figures as on 31 December 2026".
 - Story: Tawa Bank, Itarsi: Mythili, Deshraj (his daughter Gauri marries in February), Anusuya. Case: Palar Bank, Vellore: Selvi, Yusuf.

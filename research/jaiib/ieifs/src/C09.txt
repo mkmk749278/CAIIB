@@ -7,7 +7,7 @@
 - Greeting / goodbye: fresh for C09.
 ===
 ## Opening
-How is it? Out. That was Imran, and he is not happy about it. We are at the railway ground today, on the small wall, because I need the man in the white coat for my lesson. || JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · Rules as on 31 December 2026
+Howzat? Out. That was Imran, and he is not happy about it. We are at the railway ground today, on the small wall, because I need the umpire in the white coat for my lesson. || JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · Rules as on 31 December 2026
 Look at the umpire. He says who may play, and he may send a player off. But he himself never takes a bat. That is the Reserve Bank. || RBI = the UMPIRE: it decides, it does not play
 You asked if it could buy the small finance company at the station. No, it could not. An umpire does not own a team. || May RBI buy the company? NO
 And the paper in the window? That is the permission to play. Without it, the company may not even begin. || The paper in the window = permission to start
@@ -29,10 +29,10 @@ No. || NO
 Section nineteen is the other list, and here is the umpire again. No trade. No share in a factory, a shop or any firm. || SECTION 19: PROHIBITED business · NO TRADE, no interest in any commercial or industrial undertaking
 It may not buy the shares of a bank or a company. || NO buying of SHARES of banks or companies
 It may not lend against land and houses. A central bank must get its money back quickly, and a house does not sell in a day. || NO loans on IMMOVABLE PROPERTY
-It may not sign a bill that is to be paid in three months. If the Reserve Bank promises to pay, then at once. || NO drawing or accepting BILLS payable otherwise than ON DEMAND
+It may not sign a trade bill that is payable after three months; if the Reserve Bank promises to pay, it must be payable at once. || NO drawing or accepting BILLS payable otherwise than ON DEMAND
 And no interest on current accounts. || NO interest on current accounts and ordinary deposits
 What do all these have in common? Its money must never be stuck, and it must never have a favourite. || Why? Never stuck, never with a favourite
-Taking deposits, rediscounting a bill, lending on a house, selling dollars. Which one may the Reserve Bank not do? || Taking deposits · rediscounting bills · lending on a house · selling dollars: which is PROHIBITED? || 9
+Taking deposits, buying a merchant's bill, lending on a house, selling dollars. Which one may the Reserve Bank not do? || Taking deposits · rediscounting bills · lending on a house · selling dollars: which is PROHIBITED? || 9
 Lending on a house. || LOAN ON IMMOVABLE PROPERTY
 And in which section do you find that? || Prohibited business: Section? || 6
 Section nineteen. || 19
@@ -41,7 +41,7 @@ Now whom does it hold? First the banks. A part of the deposits must lie with the
 For scheduled banks it is in section forty-two, and this number has been asked more than fifteen times. || SECTION 42(1) of the RBI ACT: CRR
 And its sister, the SLR, gold and government bonds in the bank's own hands? That is in the other law, section twenty-four of the Banking Regulation Act. || SLR: SECTION 24 of the BANKING REGULATION ACT
 So cash lies with the Reserve Bank, and stands in the Reserve Bank's law. The bonds lie with us, and stand in our law. || CRR → RBI Act 42 · SLR → BR Act 24
-A small bank that is not scheduled also keeps a cash reserve, but by our law, section eighteen. || Non-scheduled banks: Section 18, BR Act
+A small bank that is not scheduled also keeps a cash reserve, under section eighteen of the Banking Regulation Act, not section eighteen of the Reserve Bank Act. || Non-scheduled banks: Section 18, BR Act
 How is it counted? As an average over a fortnight. Until twenty twenty-five the fortnight went from a Saturday to a Friday, and nobody could keep that in mind. || CRR = daily AVERAGE over a FORTNIGHT
 Since the fifteenth of December twenty twenty-five it is simple. From the first to the fifteenth, and from the sixteenth to the last day of the month. || NEW FORTNIGHT: 1st to 15th · 16th to the LAST DAY · since 15 December 2025
 Which section holds the CRR, and which the SLR? || CRR: Section? · SLR: Section? || 8
@@ -53,7 +53,7 @@ Now to the small finance company. It is not a bank, but it lends money, so it is
 In the nineties many of these took the savings of the people and vanished. So in nineteen ninety-seven a whole chapter was made sharper. It is chapter three B. || CHAPTER III-B, sharpened in 1997: NBFCs
 Before it does its first business, such a company needs two things. A paper from the Reserve Bank, the certificate of registration, and enough money of its own. || SECTION 45-IA: CERTIFICATE OF REGISTRATION + minimum NET OWNED FUND
 Then, under section forty-five MA, an auditor must check its books and see whether it has sent the Reserve Bank everything it wants. If not, he must report it. || SECTION 45MA: duties of the AUDITOR of an NBFC
-And if it goes badly? Then the Reserve Bank can take the company apart. The good part goes on, and the bad part is put aside. This is section forty-five MBA, and I promise you it has nothing to do with a college. || SECTION 45MBA: RBI can RESOLVE or SPLIT an NBFC in the public interest
+And if a big NBFC runs into trouble? Under section forty-five MBA, the Reserve Bank can resolve or split it, letting the healthy part continue while separating the bad part, and no, it has nothing to do with a college degree. || SECTION 45MBA: RBI can RESOLVE or SPLIT an NBFC in the public interest
 Registration, auditors, splitting. Which of the three is section forty-five MA? || Registration · auditors · splitting: which is Section 45MA? || 8
 The auditors. || AUDITORS
 What must an NBFC have, before it does its first business? || Before its first business? || 7
@@ -62,10 +62,10 @@ The certificate of registration, and its own funds. || CERTIFICATE OF REGISTRATI
 The Monetary Policy Committee, with its six chairs, is in this law too, under chapter three F. Three sections of it are asked in the exam. || CHAPTER III-F: monetary policy
 Forty-five ZA, the inflation target, which the government sets every five years. Forty-five ZB, the committee. And forty-five ZN, the letter, if the target was missed. || 45ZA: TARGET · 45ZB: COMMITTEE · 45ZN: FAILURE, the report
 A for aim, B for board, and N for not reached. That is my little memory trick, use it if it helps. || A = aim · B = board · N = not reached
-Just before that chapter, the law also covers contracts whose value depends on something else, like next month's dollar price. These are derivatives, and here too the Reserve Bank can issue directions. || CHAPTER III-D: DERIVATIVES (45U), directions (45W)
+Just before the MPC chapter, the same act also lets the Reserve Bank regulate derivatives, contracts whose value depends on something else, like next month's dollar price. || CHAPTER III-D: DERIVATIVES (45U), directions (45W)
 Under which section must the Reserve Bank explain why it has missed the target? || Missed target, report to the government: Section? || 8
 Forty-five ZN. || 45ZN
-And a sentence that is wrong, though it sounds right. This law, they write, also contains the Banking Regulation Act. It does not. Those are two laws. || RBI ACT and BANKING REGULATION ACT: TWO separate laws
+Before we move to the end of the act, watch out for two common exam traps: this law does not contain the Banking Regulation Act, because they are two separate laws. || RBI ACT and BANKING REGULATION ACT: TWO separate laws
 Trade policy with foreign countries does not come from the Reserve Bank either. The commerce ministry makes it. || FOREIGN TRADE POLICY: Commerce Ministry, not RBI
 ## The two lists at the back
 At the very end of the act are two lists, called schedules. Our own bank is listed in the second schedule, and that is why we are called a scheduled bank. || SECOND SCHEDULE = the list of SCHEDULED BANKS
@@ -82,7 +82,7 @@ Which area does Madhya Pradesh belong to? || Madhya Pradesh: which area? || 6
 The western. || WESTERN
 ## The two rooms once more
 Now let us look at the Reserve Bank's balance sheet. You already know the Issue Department holds gold and securities, let us see what it owes on the other side. || RBI's balance sheet: two departments
-What it owes are the notes themselves. Each note is a promise. || ISSUE DEPARTMENT owes: NOTES
+What it owes are the notes themselves, because every currency note is a written promise by the Reserve Bank to pay the bearer. || ISSUE DEPARTMENT owes: NOTES
 In the other room, the Banking Department, it owes the deposits of the banks and the governments, and there is its small capital. || BANKING DEPARTMENT owes: DEPOSITS of banks and governments, capital, reserves
 And what does it own there? Its loans, its investments and the bills it has bought. || BANKING DEPARTMENT owns: LOANS, INVESTMENTS, BILLS
 The money that our bank keeps with the Reserve Bank for the CRR. Does the Reserve Bank own it, or owe it? || Our CRR money: does RBI own it or owe it? || 8

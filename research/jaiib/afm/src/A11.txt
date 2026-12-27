@@ -64,6 +64,9 @@ In December. He had the right to the money then. This is accrual. || ACCRUAL: De
 On the cash basis it would be January, when the money came. || CASH BASIS: January, when the money COMES
 On the cash basis there is nothing prepaid and nothing outstanding. || CASH BASIS: no prepaid, no outstanding items
 With accrual there is. Salary that is due and not yet paid, debit salary, credit outstanding salary. Income that is earned and not yet received, debit accrued income, credit income. || arrears: Dr SALARY, Cr OUTSTANDING SALARY · Dr ACCRUED INCOME, Cr INCOME
+An entry with more than two accounts is a compound entry. And each entry goes the same way, first the journal, then the ledger, then the trial balance, then the final accounts. || COMPOUND ENTRY: more than two accounts · JOURNAL → LEDGER → TRIAL BALANCE → FINAL ACCOUNTS
+A trade discount is taken off before the entry, and is never booked. A cash discount for paying early is booked, as a loss for the one who gives it. || TRADE DISCOUNT: not recorded · CASH DISCOUNT: recorded
+One more old rule goes with this. A thing stands in the books at what it cost, not at what it would bring today. That is the cost concept. || COST CONCEPT: recorded at the PRICE PAID
 So the cost of a year meets the income of the same year. That is the matching concept. || MATCHING CONCEPT
 Some doctors mix both. Income when the cash comes, costs when they are owed. This is hybrid, and a company may not do it. || HYBRID: income on cash, expenses on accrual · NOT for companies
 Now something for us bankers. On a good loan we count the interest day by day. On a bad loan, an N-P-A, we count it only when the money is really there. || BANK: good loan = ACCRUAL · NPA = only when RECEIVED

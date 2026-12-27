@@ -1,6 +1,6 @@
 # A12b · "Under the waterfall" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 20 of 20 past questions · last two fresh listeners 8 / 8 / 9 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A3.3 (golden rules, debit and credit, normal balances).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · rules as on 31 December 2026". General accounting practice.
 - Story: Kuttalam waterfall, near Sankari's stall: Thenmozhi, Ponnusamy, Isakki, Sankari. Case: Jambunadhi Commercial Bank, Courtallam road, Nagercoil: Sheeba, Rajan.

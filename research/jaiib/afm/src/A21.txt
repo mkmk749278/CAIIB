@@ -83,12 +83,12 @@ False. It goes to the fund. || FALSE: to the SINKING FUND account
 Investments that are tied to one purpose like this have a name in the paper. Earmarked investments. || EARMARKED investments: held for ONE purpose
 ## Not only for machines
 A sinking fund also serves for debts. Suppose a company has borrowed on debentures and must pay back everything on one day. || also to REPAY a debt on one day (debentures)
-A loan that is paid back in one single sum at the end is a bullet repayment. The rider comes once, with everything. || BULLET repayment: the whole principal in ONE sum at the end
+A loan that is paid back in one single sum at the end is called a bullet repayment, the whole amount hits in one shot. || BULLET repayment: the whole principal in ONE sum at the end
 And if you pay small instalments and then a big rest at the end, that is a balloon repayment. || BALLOON repayment: small instalments + a BIG last one
 For both, a sinking fund makes the last day easy. || SINKING FUND prepares for that day
-And if the paper wants the formula? You pay C every year, the rate is r, and there are n years. One plus r, to the power n, minus one, divided by r, times C. || A = C × [(1 + r)ⁿ − 1] ÷ r
+And if the paper wants the formula, write C for each year's payment, r for the rate, and n for the years: take one plus r to the power n, subtract one, divide that whole result by r, and multiply by C. || A = C × [(1 + r)ⁿ − 1] ÷ r
 In words, it is what equal yearly payments grow to with compound interest. You meet it again in module B. || = future value of equal yearly payments (Module B)
-Unexpected expenses, a bonus for the staff, repayment of a debt. For which of these is a sinking fund? || Unexpected expenses · staff bonus · repaying a DEBT: sinking fund for which? || 8
+Unexpected expenses, a bonus for the staff, or repayment of a debt, for which of these do you build a sinking fund? || Unexpected expenses · staff bonus · repaying a DEBT: sinking fund for which? || 8
 The repayment of a debt, or a new asset. || DEBT repayment or asset REPLACEMENT
 ## Kotagiri, Moyar Bank
 Now let us test you in the hills. At Moyar Bank in Kotagiri, Fathima and Suresh look at a carrot washing machine. || Moyar Bank, Kotagiri
@@ -96,7 +96,7 @@ It costs five lakh, residual value fifty thousand, and it can wash one lakh sack
 Forty-five thousand. || 4.50 × 10,000 = Rs 45,000
 Suresh wants the sum of the digits for another one. Ten thousand, salvage one thousand, four years. The second year? || SYD: 10,000 · salvage 1,000 · 4 years: year 2? || 14
 Two thousand seven hundred. Three out of ten. || 9,000 × 3/10 = Rs 2,700
-The farmer has a sinking fund of two years, and this is the last. Should he buy more securities? || Last year of the fund: buy more securities? || 7
+The farmer has a two-year sinking fund, and this is the final year. Should he buy more securities? || Last year of the fund: buy more securities? || 7
 No. He sells them. || NO: SELL
 Which method lets him carry nothing in a year when the machine never ran? || Machine never ran, depreciation NIL: which method? || 8
 Units of production. || UNITS OF PRODUCTION
@@ -109,7 +109,7 @@ Third. In which year is the depreciation highest under the sum of the digits? ||
 In the first. || YEAR 1
 Fourth. How is a sinking fund built up? || 4. A SINKING FUND: built up how? || 9
 By equal yearly amounts that are invested and earn compound interest. || equal periodic amounts, invested at COMPOUND INTEREST
-Fifth. Machine value three thousand, three years, no scrap, sum of the digits. What comes in the first year? || 5. 3,000 · 3 years · SYD: year 1? || 10
+Fifth. A machine costs three thousand, lasts three years with no scrap, using sum of the digits. What is the first year's depreciation? || 5. 3,000 · 3 years · SYD: year 1? || 10
 One thousand five hundred. Three slices out of six. || 3/6 × 3,000 = Rs 1,500
 ## From memory
 Peel your lemon and think. In the units method, what do you divide by? || M: UNITS: ÷ total units × this year's units, zero output = zero → SYD: sum n(n+1)/2, years AHEAD ÷ sum, accelerated, ends at residual → SINKING FUND: equal charge + equal cash OUTSIDE, interest back to fund, last year no purchase → bullet, balloon || 8

@@ -42,7 +42,7 @@ Two lakh fifty thousand is gone. What is left? || 1,00,000 × 2.5 = 2,50,000 gon
 Seven lakh fifty thousand. || Rs 7,50,000
 And if the same car had cost twenty lakh? || Car for 20,00,000? || 10
 Fifteen lakh. Two lakh a year, five lakh gone. || 20,00,000 − 2,00,000 × 2.5 = Rs 15,00,000
-A tractor for four lakh is also bought in October. Five years, no scrap. What is its book value when its five years are over? || Tractor 4,00,000 · 5 years · nil: value after its 5 years? || 8
+Now a quick trick question: a tractor for four lakh is also bought in October, five years, no scrap. What is its book value when its five years are over? || Tractor 4,00,000 · 5 years · nil: value after its 5 years? || 8
 Zero. || ZERO
 ## Backwards
 Now the exam gives you the answer and asks for the beginning. Depreciation ten thousand a year, five years, salvage value five thousand. What did the asset cost? || 10,000 a year · 5 years · salvage 5,000: COST?
@@ -80,7 +80,7 @@ Two lakh eighteen thousand seven hundred. || 3,00,000 × 0.9 × 0.9 × 0.9 = Rs 
 A machine for one lakh, thirty per cent, three years. The salvage value of ten thousand is there only to confuse you. || 1,00,000 · 30% · 3 years · (salvage 10,000)
 What is the book value? || Book value? || 13
 Thirty-four thousand three hundred. || 1,00,000 × 0.7 × 0.7 × 0.7 = Rs 34,300
-And five years go just as fast. Twenty thousand at twenty per cent. After five years, six thousand five hundred and fifty-three, and sixty paise. || 20,000 × 0.8 five times = Rs 6,553.60
+And five years go just as fast: press twenty thousand, times zero point eight, five times, at twenty per cent. After five years, you get six thousand five hundred and fifty-three rupees and sixty paise. || 20,000 × 0.8 five times = Rs 6,553.60
 ## What exactly do they ask?
 Many marks are lost here not in the sum, but in the question. Look at the words. Three things can be asked, the book value, the depreciation of one year, or the total depreciation. || BOOK VALUE · depreciation of ONE YEAR · TOTAL depreciation
 Total depreciation is easy when you have the book value. Cost minus book value. One lakh minus fifty-one thousand two hundred is forty-eight thousand eight hundred. || TOTAL = COST − BOOK VALUE: 1,00,000 − 51,200 = Rs 48,800
@@ -90,9 +90,9 @@ Next, the depreciation of the third year only. Five lakh, ten per cent. First go
 Four lakh five thousand. And ten per cent of it? || 5,00,000 × 0.9 × 0.9 = 4,05,000 → × 10%? || 9
 Forty thousand five hundred. || Rs 40,500
 The value at the beginning of the third year, what is that? The same as the value at the end of the second. || BEGINNING of year 3 = END of year 2
-Four lakh, fifteen per cent. What is the value at the beginning of the third year? || 4,00,000 · 15%: value at the BEGINNING of year 3? || 14
+Using reducing balance, four lakh at fifteen per cent, multiply by zero point eight five twice. What is the value at the beginning of the third year? || 4,00,000 · 15%: value at the BEGINNING of year 3? || 14
 Two lakh eighty-nine thousand. || 4,00,000 × 0.85 × 0.85 = Rs 2,89,000
-Last kind. A motor car cost fifty-eight thousand, and eleven thousand six hundred of depreciation has been collected so far. The rate is twenty per cent. || Car 58,000 · accumulated depreciation 11,600 · 20%
+Last kind, still on the reducing balance method: a motor car cost fifty-eight thousand, and eleven thousand six hundred of depreciation has been collected so far. The rate is twenty per cent. || Car 58,000 · accumulated depreciation 11,600 · 20%
 What is this year's depreciation? || This year's depreciation? || 13
 Nine thousand two hundred and eighty. Twenty per cent of forty-six thousand four hundred. || 58,000 − 11,600 = 46,400 → × 20% = Rs 9,280
 ## Side by side

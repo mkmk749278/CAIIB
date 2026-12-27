@@ -60,7 +60,7 @@ N012 · For the year it is seven thousand two hundred and fifty. And half of it 
 
 > 1 C: "7,250 a year → Rs 3,625 every 6 MONTHS"
 
-N013 · States borrow too. Their papers were called State development loans. The new name is State government securities.
+N013 · State governments borrow too. Their bonds used to be called State development loans, and the new name is State government securities.
 
 > 1 C: "STATE GOVERNMENT SECURITIES (SGS), old name STATE DEVELOPMENT LOANS (SDL)"
 
@@ -106,7 +106,7 @@ N023 · Seven thousand. The whole year is fourteen thousand.
 
 ## Reading the name, finding the day
 
-N024 · Now a name yourself. A bond is issued in twenty twenty-seven for six years, and it pays seven point one per cent. What will its name be?
+N024 · Now try naming one yourself. A bond is issued in twenty twenty-seven for six years, and it pays seven point one per cent. What will its name be?
 
 > 1 C: "Issued 2027, 6 years, 7.10%: name?" · H: 12 s
 
@@ -188,7 +188,7 @@ N043 · Someone who thinks that the price will fall may sell there without havin
 
 > 1 C: "SHORT: selling what you do not have · LONG: buying"
 
-N044 · So families, that is Hindu undivided families, and Indians who live abroad may only buy there, only go long.
+N044 · So Hindu undivided families and non-resident Indians may only buy there, called going long, and may not sell short.
 
 > 1 C: "HUFs, NRIs, OCIs: only LONG positions"
 
@@ -242,7 +242,7 @@ N056 · Dutch, all the same. French, each their own.
 
 > 1 C: "DUTCH = same · FRENCH = own"
 
-N057 · And Mr Wadhwa, what should he bid? He knows nothing about calculating yields or bidding prices. He need not. He says only how much he wants, and gets the price that comes out. This is non-competitive bidding.
+N057 · And Mr Wadhwa, what should he bid? He knows nothing about calculating returns or bidding prices. He need not. He says only how much he wants, and gets the price that comes out. This is non-competitive bidding.
 
 > 1 C: "NON-COMPETITIVE BIDDING: only the AMOUNT, no price"
 

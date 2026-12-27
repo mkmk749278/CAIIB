@@ -30,7 +30,7 @@ No. || NO: WITHOUT RECOURSE
 Now, who are the participants on TReDS? First, the sellers: only micro, small and medium enterprises, because that is what it was built for. || SELLERS: only MICRO, SMALL and MEDIUM ENTERPRISES
 A large steel company cannot sell its bills there. || Large companies: NOT as sellers
 Then the buyers. Large companies, public sector undertakings, and government departments. || BUYERS: COMPANIES · PUBLIC SECTOR UNDERTAKINGS · GOVERNMENT departments
-And the financiers, who give the money. Banks and factoring companies. Not only banks, please. || FINANCIERS: BANKS · NBFC-FACTORS and others RBI permits
+And the financiers who provide the money: both banks and factoring companies, not only banks. || FINANCIERS: BANKS · NBFC-FACTORS and others RBI permits
 For years there were these three. In June twenty twenty-three a fourth came, the insurance companies. They insure the financier, in case the buyer does not pay. || FOURTH, since 7 JUNE 2023: INSURANCE COMPANIES
 And with the new rules a fifth one came, the government's guarantee fund for small firms. || FIFTH, since 2026: CREDIT GUARANTEE FUND TRUST (CGTMSE)
 Where a small firm participates as a buyer, this guarantee goes up to ten crore, and up to two crore for a small seller. || GUARANTEE: up to Rs 10 CRORE for an MSE buyer · Rs 2 CRORE for an MSE seller · covers 75%
@@ -49,7 +49,7 @@ A factoring unit can be an invoice or a bill of exchange. Not only invoices. || 
 Step two. The workshop looks at it and accepts. Yes, we have got the uniforms, and we will pay. || 2. BUYER ACCEPTS
 Step three. The financiers bid. One says nine per cent, one says eight and a half. || 3. FINANCIERS BID: the lowest discount wins
 Why so cheap for a small tailor? Because they look at who has to pay, and that is the railway workshop. || Rate depends on the BUYER's credit, not on the small seller's
-Step four. Rehana chooses the best bid. The next working day the money is in her account. || 4. SELLER CHOOSES → money on T+1
+Step four: Rehana picks the best bid, and on the next working day the money reaches her account. || 4. SELLER CHOOSES → money on T+1
 For eight lakh at eight per cent, a full year is sixty-four thousand, so for ninety days, one quarter, the discount is sixteen thousand. || 8,00,000 × 8% ÷ 4 = Rs 16,000 → she gets Rs 7,84,000
 Step five. On the due date the platform takes the eight lakh from the workshop's account and pays the financier. || 5. DUE DATE: buyer's account DEBITED → FINANCIER paid
 Rehana sleeps on that day. She has nothing more to do with it. || The seller is out of it
@@ -69,11 +69,11 @@ It needs a net worth of at least twenty-five crore, and not only on the first da
 In older questions you read paid-up capital of twenty-five crore. The number is the same. || OLD wording: paid-up capital Rs 25 crore
 Platforms that already work have time for this until March twenty twenty-eight. || Existing platforms: by 31 MARCH 2028
 The guidelines of twenty fourteen had one more rule, and it is still asked. Somebody who is not a promoter could hold at most ten per cent of the shares. || GUIDELINES 2014: NON-PROMOTER at most 10% each
-The owners must be honest people with a good record, and the Reserve Bank can ask SEBI, the C-B-I and the Enforcement Directorate about them. || Promoters FIT AND PROPER · RBI may ask SEBI, CBI, ED
+The owners must be honest people with a clean record, and the Reserve Bank can check their background with SEBI, the C-B-I, and the Enforcement Directorate. || Promoters FIT AND PROPER · RBI may ask SEBI, CBI, ED
 The technology must be strong, with a plan for the day when it breaks down. || Strong TECHNOLOGY · BUSINESS CONTINUITY PLAN
 And the platform itself takes no risk. It brings people together, it does not lend. || The platform takes NO credit risk
-If the applicant is already under another regulator, it needs a No Objection Certificate, or NOC, and then has forty-five days to apply. || Under another regulator: NO OBJECTION CERTIFICATE, then apply within 45 DAYS
-A company has twenty crore of net worth. Is that enough? || Net worth 20 crore: enough? || 6
+If the applicant is already regulated by another body, it needs a No Objection Certificate, or NOC, and then has forty-five days to apply to the Reserve Bank. || Under another regulator: NO OBJECTION CERTIFICATE, then apply within 45 DAYS
+Suppose a company wants to run a TReDS platform and has twenty crore of net worth. Is that enough? || Net worth 20 crore: enough? || 6
 No, it needs twenty-five. || NO: Rs 25 CRORE
 Does the platform lend its own money to the seller? || Platform lends its own money? || 6
 No, the financiers do. || NO: FINANCIERS

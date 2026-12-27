@@ -14,7 +14,7 @@ N001 · Read it aloud once more. The twentieth of May, eighty-four thousand rupe
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026"
 
-N002 · Zakira is already on the phone. Entries like this are where money gets lost, and where thieves like to hide. So the Reserve Bank has given fixed limits. Six months. Two years, three years, five years.
+N002 · Zakira is already on the phone. Entries like this are where money gets lost, and where thieves like to hide. So the Reserve Bank has given fixed time limits to clear these entries, ranging from six months up to five years. We will match each limit to its account as we go.
 
 > 1 C: "6 MONTHS · 2 YEARS · 3 YEARS · 5 YEARS"
 
@@ -62,7 +62,7 @@ N012 · And these central processing offices must be checked all the time. They 
 
 ## Two books, one truth
 
-N013 · What does she actually do with the list? She reconciles. That means, you lay two books about the same money next to each other and look for what is missing in one of them.
+N013 · Now coming back to Zakira and her open-entries list, what does she actually do with it? She reconciles. That means, you lay two books about the same money next to each other and look for what is missing in one of them.
 
 > 1 C: "RECONCILIATION: two books on the same money, find what is missing"
 
@@ -170,7 +170,7 @@ N038 · No. One category must not help another.
 
 > 1 C: "NO SET-OFF between categories"
 
-N039 · So how much provision does the bank need?
+N039 · Remember, drafts had a net debit of fifteen lakh, transfers had zero provision, and clearing had a net debit of eight lakh. So how much total provision does the bank need?
 
 > 1 C: "Provision?" · H: 10 s
 
@@ -234,7 +234,7 @@ N053 · There, too, two books must agree, ours and that of the bank in New York.
 
 > 1 C: "reconciled in REAL TIME · differences reported to top management at once"
 
-N054 · And the limits are other ones. Listen to the pair. A debit that is open for more than two years needs full provision.
+N054 · And for Nostro accounts, the time limits are different. Listen carefully to this pair. A debit that is open for more than two years needs full provision.
 
 > 1 C: "NOSTRO DEBIT > 2 YEARS → 100% PROVISION"
 
@@ -292,7 +292,7 @@ N067 · No. It goes to the blocked account.
 
 > 1 C: "NO: BLOCKED ACCOUNT"
 
-N068 · Two lakh have to be paid out of the blocked account between branches. Shihab and Philomina both sign. Is that enough?
+N068 · Two lakh rupees has to be paid out of the blocked account between branches. Shihab and Philomina both sign. Is that enough?
 
 > 1 C: "2 lakh out of the blocked account, two signatures from the BRANCH: enough?" · H: 10 s
 
@@ -356,7 +356,7 @@ N082 · Take the pencil from behind Ponnusamy's ear, he will not notice. Which f
 
 > 1 M: FRONT deals ↔ BACK settles, books, RECONCILES → open entry: time lag, mistake, FRAUD → BRANCHES: net debit > 6 months = 100%, category by category, no set-off · credit > 5 years = BLOCKED → NOSTRO: debit > 2 years = 100% · credit > 3 years = BLOCKED → blocked: CRR + SLR, 2 officials, > 1 lakh one from HO → never to profit · H: 14 s
 
-N083 · Between branches six months and five years, with the Nostro account two and three years.
+N083 · Between branches, six months for an open debit and five years for an open credit. With the Nostro account, two years for an open debit and three years for an open credit.
 
 > 1 C: "BRANCHES 6 months · 5 years | NOSTRO 2 · 3 years"
 

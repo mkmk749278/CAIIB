@@ -68,7 +68,7 @@ Each slip, called a voucher, has a side. Ask only one thing. What happens to the
 
 He takes money out, so he has less with us. A withdrawal form, a cheque, a draft that we pay. These are debit vouchers.
 
-He brings money, so he has more with us. A pay-in slip. The tax form with which he pays. The application for a draft. These are credit vouchers.
+A credit voucher is for money coming into the bank or into a customer's account: a pay-in slip, a tax challan, or the application for a draft.
 
 A challan, that is such a payment form for taxes or fees.
 
@@ -128,7 +128,7 @@ He sends money to another customer in our branch. Debit the sender, credit the r
 
 But if the receiver has his account in Madurai, our branch cannot credit him itself. It credits an account between the branches. And Madurai debits this account and credits the receiver.
 
-Somebody buys a draft for forty thousand and pays forty thousand two hundred in cash. Two hundred are our commission. And the forty thousand, who will get them?
+Somebody buys a draft for forty thousand and pays forty thousand two hundred in cash. Two hundred are our commission. And that forty thousand rupees, who will get it?
 
 The person named in the draft. Until then it is our debt. The account is called drafts payable.
 
@@ -172,7 +172,7 @@ Ponnusamy counts the notes and nods. If there were one note less, nobody would g
 
 And on the last day of the year, a law tells us how to close. Section twenty-nine of the Banking Regulation Act. Balance sheet and profit and loss account, in the forms of the Third Schedule.
 
-Form A is the balance sheet, with schedules one to twelve. Form B is the profit and loss account, thirteen to sixteen.
+Form A is the balance sheet, covering schedules one to twelve, and Form B is the profit and loss account, covering schedules thirteen to sixteen.
 
 It has to be a true and fair view. If a bank borrows deposits for one night, only to look bigger on that day, that is window dressing, and it is punished.
 
@@ -206,7 +206,7 @@ Second. How often is the general ledger balanced in a bank? (pause 6 seconds)
 
 Daily.
 
-Third. Which item is written as a contra entry? Name one. (pause 8 seconds)
+Third. Name one off-balance-sheet item that a bank writes as a contra entry. (pause 8 seconds)
 
 A letter of credit, a guarantee, or a bill for collection.
 

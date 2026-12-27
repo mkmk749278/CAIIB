@@ -70,7 +70,7 @@ N014 · Then it helps the other lenders. A bank gives a farmer a loan, and the D
 
 > 1 C: "REFINANCE: the DFI lends to the lender"
 
-N015 · And here is something you will need in the branch. If a bank does not lend enough to farmers and small firms, it must put the shortfall into a fund with one of these institutions, for farmers, that is the rural infrastructure fund, RIDF, with NABARD.
+N015 · And here is something you will need in the branch. If a bank does not lend enough to farmers and small firms, it must put the shortfall into a fund with one of these institutions. For farmers, that is the Rural Infrastructure Development Fund, RIDF, with NABARD.
 
 > 1 C: "SHORTFALL in PRIORITY SECTOR lending → funds such as RIDF, with NABARD, SIDBI, NHB"
 
@@ -112,7 +112,7 @@ N024 · It was made by the government, by an act of its own, and not by the Rese
 
 > 1 C: "Set up by the GOVERNMENT, not by RBI"
 
-N025 · It also founded others. The Management Development Institute near Delhi, the rating company ICRA, a finance company for tourism, and an organisation for village development in the north-east.
+N025 · It also helped set up the Management Development Institute near Delhi, the rating agency ICRA, the Tourism Finance Corporation of India, and the North Eastern Development Finance Corporation.
 
 > 1 C: "IFCI founded: MDI · ICRA · TFCI · RGVN"
 
@@ -134,7 +134,7 @@ N029 · IFCI, nineteen forty-eight.
 
 ## The one from Washington
 
-N030 · The second one had a godmother. In nineteen fifty-five the World Bank said, India also needs a house for private industry. Together with the government and Indian firms, ICICI was born.
+N030 · The second one had a godmother. In nineteen fifty-five the World Bank said, India also needs a house for private industry. Together with the government and Indian firms, ICICI, the Industrial Credit and Investment Corporation of India, was born.
 
 > 1 C: "1955: ICICI, INDUSTRIAL CREDIT AND INVESTMENT CORPORATION OF INDIA · WORLD BANK + Government + industry"
 
@@ -230,7 +230,7 @@ N052 · ICICI was the first that did it, and IDBI came after.
 
 > 1 C: "1st: ICICI (2002) · then IDBI (2004)"
 
-N053 · There is one trap here. A professor called Raghuram Rajan also led a committee, but that was ten years later, and about something else.
+N053 · Watch out for one trap here: Raghuram Rajan also led a committee ten years later, in two thousand eight, on broader financial sector reforms, not on turning DFIs into universal banks.
 
 > 1 C: "NOT the Raghuram Rajan Committee (2008)"
 
@@ -264,15 +264,15 @@ N060 · Listen carefully to all five names: NABARD for villages, SIDBI for small
 
 > 1 C: "NABARD · SIDBI · NHB · EXIM BANK · NaBFID (2021)"
 
-N061 · Three of them mostly give refinance, those for village, small firms and houses. The other two lend directly.
+N061 · Three of them, NABARD, SIDBI, and NHB, mostly give refinance, while EXIM Bank and NaBFID mostly lend directly.
 
 > 1 C: "REFINANCE: NABARD, SIDBI, NHB · DIRECT: EXIM Bank, NaBFID"
 
-N062 · IFCI, ICICI, IDBI and UTI are not among those five any more. Watch out for UTI in particular, it is a mutual fund, and exam questions often put it among the options as a trap.
+N062 · IFCI, ICICI, and IDBI are no longer among those five, and watch out for UTI too, it is a mutual fund that exams often drop in as a trap.
 
 > 1 C: "NOT AIFIs today: IFCI, ICICI, IDBI, UTI"
 
-N063 · Below them each State has its own, the State financial corporations, since nineteen fifty-one.
+N063 · At the state level, State Financial Corporations have been funding smaller state industries since nineteen fifty-one.
 
 > 1 C: "STATES: STATE FINANCIAL CORPORATIONS (SFCs), 1951"
 
@@ -332,7 +332,7 @@ N076 · Only SIDBI.
 
 ## Five questions, the way the paper asks them
 
-N077 · Put the mango by the window, it needs light. And here are five. First. Which DFI was not founded by the Reserve Bank, IDBI or IFCI?
+N077 · Put the mango plant by the window, it needs light. And here are five quick questions. First. Which DFI was not founded by the Reserve Bank, IDBI or IFCI?
 
 > 1 C: "1. NOT founded by RBI: IDBI or IFCI?" · H: 6 s
 

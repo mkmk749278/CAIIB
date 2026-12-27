@@ -164,7 +164,7 @@ N037 · In our store, twenty thousand plus eighty thousand, minus twenty-five th
 
 > 1 C: "20,000 + 80,000 − 25,000 = Rs 75,000"
 
-N038 · In this case the closing stock has an account of its own and stands inside the list. It goes only to the balance sheet, and not again to the trading account, or you would count it twice.
+N038 · In this case the closing stock has an account of its own and stands inside the list. It goes only to the balance sheet, and not again to the trading account where profit from buying and selling is worked out, or you would count it twice.
 
 > 1 C: "Then CLOSING STOCK is INSIDE → only to the BALANCE SHEET, not again to TRADING"
 
@@ -186,7 +186,7 @@ N042 · Only to the balance sheet.
 
 ## What it is good for
 
-N043 · Why does he stay so late for a list, asks Isakki from the door? Because of three uses.
+N043 · 
 
 > 1 C: "Why make it? THREE uses"
 
@@ -248,7 +248,7 @@ N057 · Or two mistakes of equal size cancel each other. One side too much by a 
 
 > 1 C: "Two mistakes cancel → STILL AGREES (compensating errors)"
 
-N058 · Or the amount went to the wrong person, but on the right side. It agrees again.
+N058 · Or the amount went to the wrong person's account, but on the right side. It still agrees, even though it is a posting error.
 
 > 1 C: "Wrong PERSON, right side → STILL AGREES"
 
@@ -286,7 +286,7 @@ N066 · In the paper, wrong posting, wrong adding and wrong balancing carry one 
 
 > 1 C: "ERROR OF COMMISSION (wrong posting, adding, balancing): the kind it can SHOW"
 
-N067 · Now two clues from Ponnusamy, and both cost you only one key on the calculator.
+N067 · Now two clues from Ponnusamy, and each takes just one quick division on your calculator.
 
 > 1 C: "Two clues: ÷ 2 and ÷ 9"
 
@@ -302,7 +302,7 @@ N070 · Second clue, nine. Somebody writes seventy-four as forty-seven. The digi
 
 > 1 C: "74 written as 47: difference 27 = 9 × 3 (TRANSPOSITION)"
 
-N071 · Or he loses a zero. Four hundred and fifty becomes forty-five. The difference is four hundred and five, and again it divides by nine. The figure has slid.
+N071 · Or he loses a zero. Four hundred and fifty becomes forty-five. The difference is four hundred and five, and again it divides by nine. A zero was dropped, so the digits shifted one place.
 
 > 1 C: "450 written as 45: difference 405 = 9 × 45 (SLIDE)"
 

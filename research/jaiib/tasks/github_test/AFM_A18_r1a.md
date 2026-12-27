@@ -110,7 +110,7 @@ What was made? Debit Arjun, credit sales. What should be? Debit purchases, credi
 
 So debit purchases seven hundred and fifty, because the debit is missing. Debit sales seven hundred and fifty, to take the false sale out.
 
-And Arjun? He has a wrong debit of seven hundred and fifty, and a credit of seven hundred and fifty is missing.
+Now look at Arjun's account. He already has a wrong debit of seven hundred and fifty, and the right credit of seven hundred and fifty is missing.
 
 How much do you credit to him? (pause 10 seconds)
 
@@ -118,7 +118,7 @@ One thousand five hundred. Once to cancel, and once to put it right.
 
 The same doubling comes back whenever an amount is on the wrong side. A balance was carried to the debit side in place of the credit side. You credit twice the amount.
 
-One case comes from companies, not from stores. A company sells shares and asks for the money in parts. Each part that it asks for is a call.
+Now one quick example from companies, not from a store. When a company sells shares, it may ask for the money in parts, and each part is called a call.
 
 Some shareholder does not pay in time. This unpaid money is called calls in arrears. It has a debit balance, and it is deducted from the share capital in the balance sheet.
 
@@ -168,13 +168,13 @@ What is the entry? (pause 13 seconds)
 
 Debit suspense, credit purchases, two thousand seven hundred.
 
-In the list of debtors, a balance of six thousand was forgotten. A debit is missing. So debit sundry debtors, that is, the many small debtors together, and credit suspense.
+In the list of debtors, a balance of six thousand was forgotten. A debit is missing. So debit sundry debtors, which is all the small debtors added together, and credit suspense.
 
 Before the trial balance, does a one-sided error need the suspense account? (pause 8 seconds)
 
 No. A note on the page is enough.
 
-And does the counter in the purchases ever need it? (pause 8 seconds)
+And does the new counter wrongly put in purchases ever need the suspense account? (pause 8 seconds)
 
 Never. Two accounts were wrong, and the list agreed.
 
@@ -204,7 +204,7 @@ Seven thousand two hundred, debit. More mistakes are still waiting.
 
 If the year ends and the account is still open, it must stand somewhere. A debit balance goes to the assets, a credit balance to the liabilities.
 
-In the balance sheet of a bank, the places have numbers. A suspense account with a debit balance is under other assets, Schedule eleven.
+In a bank's balance sheet, each heading has a fixed schedule number. A suspense account with a debit balance goes under other assets, Schedule eleven.
 
 With a credit balance, it is under other liabilities and provisions, Schedule five.
 

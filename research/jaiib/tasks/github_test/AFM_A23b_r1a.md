@@ -78,7 +78,7 @@ So when is it due? (pause 8 seconds)
 
 On the sixteenth of June.
 
-The next one. Drawn on the twelfth of January, three months.
+The next one. Try the next one: drawn on the twelfth of January for three months after date.
 
 When is it due? (pause 9 seconds)
 
@@ -92,7 +92,7 @@ Which day is it, if the year is not a leap year? (pause 9 seconds)
 
 The third of March.
 
-And in a leap year? The month ends on the twenty-ninth. Three days later it is again the third of March.
+And in a leap year? February ends on the twenty-ninth, so counting the first, second, and third of March still brings you to the third of March.
 
 If the bill speaks of days, you have to count them one by one, and here most mistakes are made.
 
@@ -126,7 +126,7 @@ So never change days into months.
 
 The fourth step. You have the due day, and it is a Sunday or a public holiday. The bank is closed. Does he pay one day earlier, or one day later?
 
-Everybody guesses later. The law says earlier. On the business day before.
+Everybody guesses the day after, but the law says earlier, on the business day before.
 
 Why? A Sunday does not come as a surprise. He knew it, so he can prepare.
 
@@ -154,7 +154,7 @@ In one habit, every month has thirty days and the year three hundred and sixty. 
 
 In the other you take the real days, and the year has three hundred and sixty-five. For bills in rupees in India, this is the usual one.
 
-A bill of seventy-three thousand has twenty days to run, at ten per cent. Real days, over three hundred and sixty-five.
+A bill of seventy-three thousand has twenty days to run, at ten per cent, hint, seventy-three divides neatly into three hundred and sixty-five.
 
 How much is the charge? (pause 14 seconds)
 

@@ -78,7 +78,7 @@ N016 · He takes money out, so he has less with us. A withdrawal form, a cheque,
 
 > 1 C: "DEBIT VOUCHERS: CHEQUE · WITHDRAWAL FORM · PAID DRAFT, PAY ORDER · DEBIT NOTE"
 
-N017 · He brings money, so he has more with us. A pay-in slip. The tax form with which he pays. The application for a draft. These are credit vouchers.
+N017 · A credit voucher is for money coming into the bank or into a customer's account: a pay-in slip, a tax challan, or the application for a draft.
 
 > 1 C: "CREDIT VOUCHERS: PAY-IN SLIP · CHALLAN · APPLICATION for a DRAFT"
 
@@ -204,7 +204,7 @@ N046 · But if the receiver has his account in Madurai, our branch cannot credit
 
 > 1 C: "other branch: Sender Dr → INTER-BRANCH A/c · MADURAI: INTER-BRANCH A/c Dr → Receiver"
 
-N047 · Somebody buys a draft for forty thousand and pays forty thousand two hundred in cash. Two hundred are our commission. And the forty thousand, who will get them?
+N047 · Somebody buys a draft for forty thousand and pays forty thousand two hundred in cash. Two hundred are our commission. And that forty thousand rupees, who will get it?
 
 > 1 C: "DEMAND DRAFT 40,000 + commission 200, in cash"
 
@@ -298,7 +298,7 @@ N068 · And on the last day of the year, a law tells us how to close. Section tw
 
 > 1 C: "BANKING REGULATION ACT, SECTION 29 · THIRD SCHEDULE"
 
-N069 · Form A is the balance sheet, with schedules one to twelve. Form B is the profit and loss account, thirteen to sixteen.
+N069 · Form A is the balance sheet, covering schedules one to twelve, and Form B is the profit and loss account, covering schedules thirteen to sixteen.
 
 > 1 C: "FORM A: BALANCE SHEET, Schedules 1–12 · FORM B: PROFIT & LOSS, Schedules 13–16"
 
@@ -370,7 +370,7 @@ N085 · Daily.
 
 > 1 C: "DAILY"
 
-N086 · Third. Which item is written as a contra entry? Name one.
+N086 · Third. Name one off-balance-sheet item that a bank writes as a contra entry.
 
 > 1 C: "3. One CONTRA item?" · H: 8 s
 

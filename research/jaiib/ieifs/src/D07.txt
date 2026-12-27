@@ -11,7 +11,7 @@ Duck your heads, the shutter is only half up. We are in Nisar's workshop today, 
 He asked for money that he never has to pay back. I asked you what he gives away for it. || Money never paid back: what does he give?
 He gives away a part of the workshop. Anyone who buys a share is an owner, not a lender. The owner gets a part of the profit, if there is one, and may vote. || SHARE = a part of the OWNERSHIP: profit if there is one, and a VOTE
 So he must think well. A loan costs interest, a share costs a piece of himself. || LOAN: interest · SHARE: a part of the company
-Today we see how such shares come into the world. There are six ways, and one red book. || 1. Primary and secondary 2. Offers to the public 3. Offers to the old owners 4. Offers to a few 5. The red herring prospectus
+Today we see how such shares come into the world. There are six ways to issue them, and one special red document you must know. || 1. Primary and secondary 2. Offers to the public 3. Offers to the old owners 4. Offers to a few 5. The red herring prospectus
 ## Where shares are born
 The market for long money is the capital market, for more than one year. In it there are shares and also long bonds. || CAPITAL MARKET: over 1 YEAR · shares AND long-term debt
 It has two rooms. In the first room new papers are born, and the money goes to the company. That is the primary market, or new issue market. || PRIMARY MARKET = NEW ISSUE MARKET: money goes to the COMPANY → capital formation
@@ -28,7 +28,7 @@ That is the initial public offer, I-P-O. The company was not listed on any excha
 Second way. A company is on the exchange already, and needs more money from everybody. This is a further public offer, F-P-O. || FURTHER PUBLIC OFFER (FPO): by a LISTED company to the PUBLIC
 So one word decides. Listed or not listed. || UNLISTED → IPO · LISTED → FPO
 In an IPO a small investor may ask for shares up to two lakh rupees. Then he is a retail individual investor. || RETAIL INDIVIDUAL INVESTOR: up to Rs 2 LAKH
-Anyone who asks for more is in another group, the non-institutional investors. || Over Rs 2 lakh: NON-INSTITUTIONAL INVESTOR
+Any individual or non-bank buyer who asks for more is placed in another group, the non-institutional investors. || Over Rs 2 lakh: NON-INSTITUTIONAL INVESTOR
 You cannot buy just one share; the smallest bundle, called a lot, costs between ten and fifteen thousand rupees. || Smallest application: Rs 10,000 to 15,000
 Every issue must stay open for at least three working days, and not more than ten. || Open 3 to 10 WORKING DAYS
 And at least ninety per cent of the issue must be subscribed, or all the money goes back. || MINIMUM SUBSCRIPTION: 90%
@@ -45,7 +45,7 @@ Who counts as an owner? Whoever is in the register on one fixed day, the record 
 Fourth way. The company has saved profits for years. It gives its owners new shares as a present. That is a bonus issue. || BONUS ISSUE: to existing shareholders, FREE
 But is it really a present? The cake is cut into more pieces, but it does not become larger. || More shares, the same company
 And no new money comes in. The company only moves its own savings into its capital. || NO new money: reserves become capital
-It may use three reserve accounts for this: free reserves, the securities premium account, and the capital redemption reserve. || FROM: FREE RESERVES · SECURITIES PREMIUM · CAPITAL REDEMPTION RESERVE
+It may use three saved accounts for this: free reserves, meaning extra profits kept aside, the securities premium account from earlier share sales above face value, and the capital redemption reserve. || FROM: FREE RESERVES · SECURITIES PREMIUM · CAPITAL REDEMPTION RESERVE
 So rights you pay for, a bonus is free. The examiner likes to change the two. || RIGHTS = pay · BONUS = free
 The cousin has two hundred shares, and gets one new share for every four, for money. What kind of issue is it, and how many can he buy? || 200 shares, 1 for 4, against payment: which issue? how many? || 12
 A rights issue, and fifty shares. || RIGHTS ISSUE · 200 ÷ 4 = 50
@@ -56,7 +56,7 @@ From the bank loan. || BANK LOAN
 ## To a few
 Fifth way. A listed company does not want the whole world, only three investors whom it has chosen. That is a preferential issue. || PREFERENTIAL ISSUE: listed company, to a SELECTED person or group
 It is a kind of private placement. You and I are not asked. || PRIVATE PLACEMENT: not open to the public
-And if only the large institutions are asked, it is a qualified institutions placement. This one comes in the next class. || Only large institutions: QUALIFIED INSTITUTIONS PLACEMENT (next class)
+And if a listed company asks only large institutions, it is a qualified institutions placement, which we will study in detail in the next class. || Only large institutions: QUALIFIED INSTITUTIONS PLACEMENT (next class)
 Sixth way. A listed company does two things at the same time. It offers shares to the public, and it offers shares to its old owners. This is a composite issue. || COMPOSITE ISSUE: PUBLIC + RIGHTS at the same time
 Shares for the public and for the owners at once. What is it called? || Public and rights together: called? || 6
 A composite issue. || COMPOSITE ISSUE
@@ -85,7 +85,7 @@ The first is a flour mill, not listed. It wants to offer shares to everybody. Wh
 An IPO. || IPO
 It wants to file its red book one day before the start. Is this in time? || RHP filed 1 day before: in time? || 7
 No, it must be three days at least. || NO: 3 DAYS
-The second is a listed sugar factory. It gives its owners one free share for each two, out of its reserves. What is this? || Listed, 1 free share for 2, from reserves? || 7
+The second is a listed sugar factory. It gives its owners one free share for every two they already hold, out of its reserves. What is this? || Listed, 1 free share for 2, from reserves? || 7
 A bonus issue. || BONUS ISSUE
 And it also sells shares to two chosen investors. What is this? || Shares to two chosen investors? || 6
 A preferential issue. || PREFERENTIAL ISSUE

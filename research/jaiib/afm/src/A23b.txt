@@ -31,14 +31,14 @@ Third step, the counting itself. If the bill speaks of months, you do not count 
 Drawn on the thirteenth of May, for one month. The thirteenth of June. Now add the three days. || 13 May + 1 month = 13 June → + 3 days
 So when is it due? || Due? || 8
 On the sixteenth of June. || 16 JUNE
-The next one. Drawn on the twelfth of January, three months. || 12 January · 3 months
+The next one. Try the next one: drawn on the twelfth of January for three months after date. || 12 January · 3 months
 When is it due? || Due? || 9
 On the fifteenth of April. || 12 April + 3 = 15 APRIL
 Now comes a mean one. Drawn on the thirty-first of January, for one month. There is no thirty-first of February. || 31 January + 1 month = ?
 Then you take the last day of that month. The twenty-eighth of February. And three days more. || no such day → LAST day of the month: 28 February → + 3
 Which day is it, if the year is not a leap year? || Not a leap year: due? || 9
 The third of March. || 3 MARCH
-And in a leap year? The month ends on the twenty-ninth. Three days later it is again the third of March. || Leap year: 29 February + 3 = 3 MARCH
+And in a leap year? February ends on the twenty-ninth, so counting the first, second, and third of March still brings you to the third of March. || Leap year: 29 February + 3 = 3 MARCH
 ## Days
 If the bill speaks of days, you have to count them one by one, and here most mistakes are made. || DAYS → count every day
 The day on which the bill was drawn does not count. You begin with the next day. || the DATE of the bill is NOT counted
@@ -57,7 +57,7 @@ Ninety days and three months are not the same. How many days have May, June and 
 So never change days into months. || never turn DAYS into MONTHS
 ## When the day is a holiday
 The fourth step. You have the due day, and it is a Sunday or a public holiday. The bank is closed. Does he pay one day earlier, or one day later? || Due day = SUNDAY or PUBLIC HOLIDAY: earlier or later?
-Everybody guesses later. The law says earlier. On the business day before. || → the business day BEFORE
+Everybody guesses the day after, but the law says earlier, on the business day before. || → the business day BEFORE
 Why? A Sunday does not come as a surprise. He knew it, so he can prepare. || a known holiday is no surprise
 But sometimes a holiday is declared suddenly, on the evening before, because of a flood, for example. Nobody could know that. Then it moves to the next business day. || SUDDEN, unforeseen holiday → the business day AFTER
 Now one from a past paper. Drawn on the twenty-third of November twenty twenty-four, two months. || 23 November 2024 · 2 months
@@ -72,7 +72,7 @@ The next business day. || the NEXT business day
 The due day also tells you for how many days the bank takes its charge. And for this there are two habits of counting. || How many DAYS of interest?
 In one habit, every month has thirty days and the year three hundred and sixty. It is easy to calculate. || 30 / 360: every month 30 days, year 360
 In the other you take the real days, and the year has three hundred and sixty-five. For bills in rupees in India, this is the usual one. || ACTUAL / 365: real days ÷ 365 → usual for RUPEE bills
-A bill of seventy-three thousand has twenty days to run, at ten per cent. Real days, over three hundred and sixty-five. || Rs 73,000 · 20 days · 10% · ÷ 365
+A bill of seventy-three thousand has twenty days to run, at ten per cent, hint, seventy-three divides neatly into three hundred and sixty-five. || Rs 73,000 · 20 days · 10% · ÷ 365
 How much is the charge? || Charge? || 14
 Four hundred rupees. || 73,000 × 10% × 20 ÷ 365 = Rs 400
 And do not mix this up with the three days of grace. Those come from the law on bills, whatever way you count the interest. || 3 days of grace = the NEGOTIABLE INSTRUMENTS ACT, separate from the day count

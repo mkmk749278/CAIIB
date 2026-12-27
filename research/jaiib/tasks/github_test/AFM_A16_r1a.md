@@ -110,7 +110,7 @@ Suppose you see the words adjusted purchases in the list. Somebody has already d
 
 In our store, twenty thousand plus eighty thousand, minus twenty-five thousand that is still on the shelves. Seventy-five thousand.
 
-In this case the closing stock has an account of its own and stands inside the list. It goes only to the balance sheet, and not again to the trading account, or you would count it twice.
+In this case the closing stock has an account of its own and stands inside the list. It goes only to the balance sheet, and not again to the trading account where profit from buying and selling is worked out, or you would count it twice.
 
 Capital, outstanding expenses, closing stock, accounts receivable. Which one is normally not in the trial balance? (pause 9 seconds)
 
@@ -120,7 +120,7 @@ And if the list shows adjusted purchases, where does the closing stock go? (paus
 
 Only to the balance sheet.
 
-Why does he stay so late for a list, asks Isakki from the door? Because of three uses.
+
 
 It checks the arithmetic of the ledger. It gives you all balances on one sheet, which an auditor loves. And the final accounts are built straight from it.
 
@@ -150,7 +150,7 @@ Or a cupboard was bought, and somebody debited purchases in place of furniture. 
 
 Or two mistakes of equal size cancel each other. One side too much by a hundred here, too little by a hundred there. The paper calls them compensating errors.
 
-Or the amount went to the wrong person, but on the right side. It agrees again.
+Or the amount went to the wrong person's account, but on the right side. It still agrees, even though it is a posting error.
 
 So agreement is a good sign, but not a proof. The exam says it in Latin. Prima facie, at first sight. Not conclusive.
 
@@ -168,7 +168,7 @@ Somebody added up a page wrongly. Somebody posted the debit and forgot the credi
 
 In the paper, wrong posting, wrong adding and wrong balancing carry one name. Error of commission. Of the four well-known kinds, this is the one that a trial balance can show.
 
-Now two clues from Ponnusamy, and both cost you only one key on the calculator.
+Now two clues from Ponnusamy, and each takes just one quick division on your calculator.
 
 First clue, two. An amount of five hundred belongs on the credit side, and somebody puts it on the debit side. One side has five hundred too much, and the other has five hundred too little.
 
@@ -176,7 +176,7 @@ The difference is a thousand, double the amount. So halve your difference, and l
 
 Second clue, nine. Somebody writes seventy-four as forty-seven. The digits changed places. The difference is twenty-seven, and you can divide it by nine.
 
-Or he loses a zero. Four hundred and fifty becomes forty-five. The difference is four hundred and five, and again it divides by nine. The figure has slid.
+Or he loses a zero. Four hundred and fifty becomes forty-five. The difference is four hundred and five, and again it divides by nine. A zero was dropped, so the digits shifted one place.
 
 A credit of three hundred was posted as a debit. By how much does the trial balance differ? (pause 9 seconds)
 

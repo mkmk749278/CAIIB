@@ -52,7 +52,7 @@ N010 · Does it make sense? Last year's expenses were five thousand too high, so
 
 > 1 C: "Last year's profit was 5,000 too LOW → now given back"
 
-N011 · The sales account of last year was overcast by ten thousand, and the difference is waiting in suspense. Which account do you debit?
+N011 · Last year's sales account was added up too high, overcast, by ten thousand, and the difference is waiting in suspense. Which account do you debit?
 
 > 1 C: "LAST year's Sales overcast 10,000: DEBIT which account?" · H: 11 s
 
@@ -78,7 +78,7 @@ N016 · Now put the whole of the mending together. It depends on when you find t
 
 > 1 C: "WHEN is it found?"
 
-N017 · Before the trial balance. One side wrong, a note on the page. Two sides wrong, an entry.
+N017 · If you find the error before the trial balance, a one-sided error needs only a note on the page, while a two-sided error needs a journal entry.
 
 > 1 C: "1. BEFORE the trial balance: one-sided → NOTE · two-sided → entry"
 
@@ -100,7 +100,7 @@ N021 · No. It keeps its own name.
 
 ## Adjusting: what belongs to this year
 
-N022 · The store closes its own year this week. Before you can see the profit, some things have to be put into the right year. This is the work of the adjusting entries.
+N022 · That finishes mending old errors. Now let us come to this week's year-end at the store, where before you can see the true profit, some items have to be put into the right year through adjusting entries.
 
 > 1 C: "ADJUSTING ENTRIES: at the end of the period, before the final accounts"
 
@@ -164,7 +164,7 @@ N037 · And in the fourth case, money has come that you have not earned yet. A m
 
 > 1 C: "4. UNEARNED income = income received IN ADVANCE"
 
-N038 · You still owe that member something, the use of the locker. So it is a liability. Debit rent received, credit rent received in advance.
+N038 · You still owe that member the use of the locker, so it is a liability, and you reduce this year's income. Debit rent received, credit rent received in advance.
 
 > 1 C: "Rent Received Dr → To Rent Received in Advance · LIABILITY"
 
@@ -186,11 +186,11 @@ N042 · Outstanding expenses, and income received in advance.
 
 ## The stock at the end
 
-N043 · One figure can spoil everything here, and Zakira always checks it herself. The closing stock.
+N043 · Before we move to closing the books, remember one figure that can spoil the profit here, and Zakira always checks it herself: the closing stock.
 
 > 1 C: "CLOSING STOCK: one figure that moves the PROFIT"
 
-N044 · It stands on the credit side of the trading account. If somebody counts five thousand too much, the gross profit is five thousand too high, and the net profit too.
+N044 · Because closing stock reduces the cost of goods sold, it stands on the credit side of the trading account. So if somebody counts five thousand too much, both gross profit and net profit jump five thousand too high.
 
 > 1 C: "Closing stock +5,000 → GROSS profit +5,000 → NET profit +5,000"
 

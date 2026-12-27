@@ -9,7 +9,7 @@
 ## Opening
 Careful, there is a rat behind the sacks. We are inside the warehouse, all three of us, and our bank has the key since Tuesday. The trader who built it could not pay his loan. || JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · Rules as on 31 December 2026
 Badri stands at the gate and already makes plans for us. Keep the house, he says, fill it with soya, and sell when the price is high. You are rich people. || "Keep it, buy soya, sell it when the price is high"
-Not one of the three is allowed. There is a law that ties a bank by its hands and feet, and it is the Banking Regulation Act of nineteen forty-nine. || BANKING REGULATION ACT, 1949: what a bank may do, own and hold
+Not one of the three is allowed. There is a law that ties a bank's hands and feet, and it is the Banking Regulation Act of nineteen forty-nine. || BANKING REGULATION ACT, 1949: what a bank may do, own and hold
 Between twenty and thirty past questions are on this law as a whole, and thirty more on one single section of it. So let us walk through the warehouse, and answer Badri point by point. || 1. What is a bank? 2. Buying and owning 3. The board 4. The profit 5. SLR and nominees
 ## What is a bank?
 Badri lends money too. Is he a bank? || Badri lends money. Is he a bank?
@@ -26,14 +26,14 @@ The farm credit society. || PACS
 In which section is banking defined? || Definition of banking: Section? || 6
 Section five b. || 5(b)
 ## What may it do?
-Section six is the list of what a bank may do besides. It may borrow money. It may lend with security or without. || SECTION 6: other permitted business
+Section six lists what else a bank may do, besides taking deposits and lending. It may borrow money. It may lend with security or without. || SECTION 6: other permitted business
 It may issue letters of credit and travellers' cheques, act as an agent, and rent you a locker. || Borrowing · lending with or without security · letters of credit, travellers' cheques · agency · lockers
 Section eight is the first no to Badri. A bank may not buy and sell goods. No soya, no cloth, no scooters. || SECTION 8: NO TRADING in goods
 Only if goods were the security for a loan, we may sell them, to get our money. The sacks that lie here belong to the borrower. We may sell them, but we may not buy new ones. || Exception: selling the SECURITY for a loan
-And the second no is for the house. What we do not need for ourselves, we may keep for seven years at most. || SECTION 9: land and buildings not for own use: at most 7 YEARS
+And the second no is for the warehouse. Any property we do not need for our own use, we may keep for seven years at most. || SECTION 9: land and buildings not for own use: at most 7 YEARS
 If we find no buyer, the Reserve Bank may give us up to five years more, if this is good for the depositors. So twelve at the very end. || RBI may EXTEND by up to 5 YEARS → 12 in all
 Why? Because our depositors want money, and not a warehouse with a rat. || Depositors want money, not buildings
-How long may we keep this house without asking anybody? || Property not for own use: how long? || 6
+How long may we keep this warehouse without asking anybody? || Property not for own use: how long? || 6
 Seven years. || 7 YEARS
 Under section eight we may sell the sacks. May we buy more soya with the money? || Buy more soya? || 6
 No. || NO: Section 8
@@ -42,7 +42,7 @@ That settles what a bank may trade and hold; now let us look at who runs the ban
 You already heard the next rule in our last class. At least fifty-one per cent of the board must have special knowledge in fields useful to a bank. || SECTION 10A: at least 51% with special knowledge or experience
 And an ordinary director goes after eight years in a row. || DIRECTORS: at most 8 YEARS in a row (co-operative banks 10)
 What if the chair of the managing director stands empty for months? Then the Reserve Bank may put somebody on it, by section ten BB. || SECTION 10BB: RBI may appoint a CHAIRMAN or MANAGING DIRECTOR if the post is vacant
-And there is a new number. If a director holds a share of more than two crore in a firm, the law says that he has an interest in it. Until twenty twenty-five it was five lakh, since nineteen sixty-eight. || SUBSTANTIAL INTEREST: Rs 2 CRORE since 1 August 2025 (old: Rs 5 lakh)
+And there is a new number: if a director holds shares of more than two crore in a firm, the law calls it a substantial interest. Until twenty twenty-five it was five lakh, since nineteen sixty-eight. || SUBSTANTIAL INTEREST: Rs 2 CRORE since 1 August 2025 (old: Rs 5 lakh)
 How much of the board must have special knowledge? || Directors with special knowledge: at least? || 6
 Fifty-one per cent. || 51%
 Which section forbids managing agents? || Managing agents forbidden: Section? || 6
@@ -50,7 +50,7 @@ Section ten. || 10
 ## The owners and the profit
 Now a word to the owners, because they always want their money first. || The owners
 Before it opens, a bank must have a minimum amount of capital. That is section eleven. Only a minimum, mind you, the law never sets a ceiling on how much capital a bank can have. || SECTION 11: MINIMUM paid-up capital and reserves
-However many shares somebody has, he may not vote with more than twenty-six per cent. In old books you find ten. || SECTION 12: VOTING RIGHTS at most 26% (old: 10%)
+No matter how many shares one owner holds, their voting power is capped at twenty-six per cent. In old books you find ten. || SECTION 12: VOTING RIGHTS at most 26% (old: 10%)
 And when may they have a dividend? First, all the old starting expenses, like the cost of setting up the bank, must be written off the books. || SECTION 15: NO DIVIDEND until capitalised expenses are written off
 Then, section seventeen. Of each year's profit at least twenty per cent goes into a reserve fund, before anybody sees a dividend. || SECTION 17: at least 20% OF PROFIT to the RESERVE FUND, before any dividend
 People call it the statutory reserve fund. And the Reserve Bank asks the commercial banks for a little more, twenty-five. But the law says twenty. || = STATUTORY RESERVE FUND · RBI asks scheduled commercial banks for 25%
@@ -61,14 +61,14 @@ Ten crore. || 10 CRORE
 How much may one owner vote with, if he has forty per cent of the shares? || Holds 40% of the shares: voting rights? || 7
 Twenty-six per cent. || 26%
 ## Shares and friends
-May a bank own another company? Yes, it may own a subsidiary company, as long as that company does work related to banking. || SECTION 19(1): SUBSIDIARY only for PERMITTED business
+Under section nineteen, may a bank own another company? Yes, it may own a subsidiary company, as long as that company does work related to banking. || SECTION 19(1): SUBSIDIARY only for PERMITTED business
 But a subsidiary that makes shoes, no. || No subsidiary for other business
 And if it only buys shares? Then at most thirty per cent of that company, or thirty per cent of its own capital and reserves, and always the smaller of the two. || SECTION 19(2): at most 30% of THAT company's capital or 30% of OUR capital and reserves, the LESSER
 Let us count it once. A cement company has a capital of two hundred crore. Our own capital and reserves are five hundred. How many crore of shares may we hold? || Company's capital 200 · our capital + reserves 500: at most? || 14
 Thirty per cent of two hundred is sixty, and of five hundred it is one hundred and fifty. The smaller one counts, so sixty crore. || 60 or 150 → 60 CRORE
 Then section twenty, against friends. We may not lend against our own shares. And we may not give a loan without security to a director, or to a firm of his. || SECTION 20: NO loan against our OWN SHARES · NO UNSECURED loan to DIRECTORS or their firms
 Can you see why? If the bank falls, its own shares are paper. || Own shares are worthless when you need them
-And in section twenty-one the Reserve Bank may say to whom banks shall lend, and with how much security. || SECTION 21: RBI may control ADVANCES
+And under section twenty-one, the Reserve Bank can control bank advances, telling banks whom they may lend to, for what purpose, and how much margin or security they must take. || SECTION 21: RBI may control ADVANCES
 Which section holds the rule for subsidiaries and for shares? || Subsidiaries and shares: Section? || 6
 Nineteen. || 19
 ## The great section
@@ -81,7 +81,7 @@ Section twenty-four of the Banking Regulation Act. || SECTION 24, BANKING REGULA
 And the highest rate that the law allows? || Highest SLR the Act allows? || 6
 Forty per cent. || 40%
 ## Who gets it after me?
-Now one last rule that every customer asks about at the counter, since November twenty twenty-five: you may name up to four nominees to receive your money. || NOMINATION: up to FOUR persons, since 1 November 2025 (old: one)
+Before we practise, here is one counter rule updated in November twenty twenty-five: under the banking law, a customer may now name up to four nominees to receive their money. || NOMINATION: up to FOUR persons, since 1 November 2025 (old: one)
 For a deposit you can say, all at once, each with his part. Half to the wife, and a quarter to each child. It must make a hundred. || DEPOSITS: SIMULTANEOUS (shares add up to 100%) or SUCCESSIVE
 Or one after the other. If the first one is no longer alive, the second one gets it. || SUCCESSIVE: one after the other
 For a locker only the second way is allowed. You cannot cut a necklace into four pieces. || LOCKERS and safe custody: only SUCCESSIVE
@@ -115,7 +115,7 @@ Keep it for seven years. Do not fill it. And sell only what was pledged to us. |
 Which two numbers belong to the owners, one for voting and one for the reserve fund? || Voting? Reserve Fund? || 8
 Twenty-six and twenty. || 26% · 20%
 And what must a bank hold by section twenty-four? || Section 24? || 6
-Cash, gold and government bonds. || CASH · GOLD · APPROVED SECURITIES
+Cash, gold, and unpledged government bonds. || CASH · GOLD · APPROVED SECURITIES
 A last thought at the gate. All these rules are of no use if nobody looks. Who gives a bank its licence, and who may take it away? What happens when a bank fails on a Monday morning? || Who licenses, who checks, who saves a bank?
 And in my cupboard there are three accounts that nobody has touched for eleven years. What must we do with that money? || Accounts untouched for 11 years?
 Lock the door, please, and give Badri his umbrella. He left it on the sacks. || Badri's umbrella

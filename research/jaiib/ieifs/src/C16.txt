@@ -19,7 +19,7 @@ It said more. The loan should help people to earn. At least three quarters of th
 Take no security. Collect without threats. Limit what the company earns on the loan. || NO collateral · NO force in recovery · limits on the lender's margin
 And before you lend, look how much the person already owes. For this there are credit information bureaus, and every such company must be a member. || CREDIT INFORMATION BUREAUS: every MFI a member → no multiple lending
 One question in the paper stretches this to any loan officer. What do you check first? The credit report, and the loans that are already there. || First check: CREDIT REPORT and existing loans
-And on that same risk theme, another exam question asks how a bank should set money aside for bad loans: early, by assessing risk in advance, not only after somebody stops paying. || Provisions: look at the RISK early, do not wait for default
+Keep the same idea in mind for any bank loan too: money for bad loans should be set aside early by judging the risk in advance, not only after a borrower stops paying. || Provisions: look at the RISK early, do not wait for default
 Which committee do we thank for the class NBFC-MFI? || NBFC-MFI: which committee? || 6
 The Malegam committee. || MALEGAM COMMITTEE
 For what kind of work should at least three quarters of the loans be? || At least 75% of loans for? || 7
@@ -27,7 +27,7 @@ For work that brings income. || INCOME-GENERATING activities
 ## What a microfinance loan is
 Since twenty twenty-two one set of rules holds for everybody who gives such loans, banks and companies alike. || Since 2022: ONE rule for all lenders
 Two things make a loan a microfinance loan. There is no security. And the household earns at most three lakh rupees in a year, in the village and in the town. || MICROFINANCE LOAN = NO COLLATERAL + household income up to Rs 3 LAKH a year (village and town)
-Earlier the village and the town had different limits, one and a quarter lakh, and two. Old papers still show them. || Old: 1.25 lakh village, 2 lakh town
+Earlier, villages and towns had different limits, one and a quarter lakh in villages and two lakh in towns. Old papers still show them. || Old: 1.25 lakh village, 2 lakh town
 Who belongs to a household? Husband, wife, and children who are not married. Sukhwati's married son counts as a house of his own. || HOUSEHOLD = husband, wife, UNMARRIED children
 And no security means none. You may not even lock the savings account of the borrower. || NO LIEN on the deposit account
 The lender must have a written way to find out the income, approved by its board. And it reports the loan to the credit bureaus. || Board-approved INCOME ASSESSMENT · report to credit bureaus
@@ -53,7 +53,7 @@ So sixty is a floor, and twenty-five is a ceiling. Do not swap them. || 60% = FL
 Second, its own money. Net owned fund is what really belongs to the owners. It must be ten crore. || NET OWNED FUND (NOF): Rs 10 CRORE
 Older companies have time until the end of March twenty twenty-seven. Till then seven crore is enough, and in the north-east five. || Old companies: 7 crore (north-east 5) → 10 crore by 31 MARCH 2027, everywhere
 In very old papers you read five crore, and two for the north-east. || Old: 5 crore · north-east 2 crore
-Third, a cushion for losses. For every hundred rupees of risky assets it needs fifteen of capital. A bank needs nine. || CAPITAL RATIO: at least 15% (banks 9%)
+Third, a capital cushion for losses. For every hundred rupees of risky assets it must keep fifteen rupees of capital, while a bank needs nine. || CAPITAL RATIO: at least 15% (banks 9%)
 What share of its assets must an NBFC-MFI have in microfinance today? || NBFC-MFI: microfinance assets at least? || 6
 Sixty per cent. || 60%
 And a finance company that is not an MFI, how much may it have? || Other NBFC: at most? || 6
@@ -64,7 +64,7 @@ Yes, on one condition. The company must be a member of a self-regulatory organis
 An SRO is a club of the companies, which watches over its own members. There are two, MFIN and Sa-Dhan. || SROs: MFIN and SA-DHAN
 Small finance banks have one extra limit: for their loan to qualify, the microfinance company's total loan book can be at most five hundred crore. || SMALL FINANCE BANKS: only if the MFI's loans are up to Rs 500 CRORE
 Loans to self-help groups and joint liability groups count too, and they count under weaker sections. || SHG and JLG loans → WEAKER SECTIONS
-Under weaker sections, a normal commercial bank must lend twelve per cent of its adjusted net bank credit, and a regional rural bank fifteen per cent. || WEAKER SECTIONS: 12% of ANBC (Regional Rural Banks 15%)
+Under weaker sections, a normal commercial bank must lend twelve per cent of its adjusted net bank credit, roughly its main lending base, and a regional rural bank fifteen per cent. || WEAKER SECTIONS: 12% of ANBC (Regional Rural Banks 15%)
 Name one of the two clubs that the Reserve Bank has recognised. || One recognised SRO? || 6
 MFIN, or Sa-Dhan. || MFIN · SA-DHAN
 ## The man at the door
@@ -81,7 +81,7 @@ No. From nine o'clock. || NO: from 9 A.M.
 ## Erode, Amaravati Gramin Bank
 Now let us test these rules with a quick branch case. A family of weavers comes to Amaravati Gramin Bank in Erode, while a microfinance company waits in the next room; Selvi handles the weavers, and Dilip handles the company. || Amaravati Gramin Bank, Erode
 The weavers earn two lakh sixteen thousand in a year, and pay five thousand a month for old loans. How large may the new instalment be? || Income 2,16,000 a year · pays 5,000 a month: room? || 18
-Eighteen thousand a month, half is nine thousand, so four thousand are left. || 2,16,000 ÷ 12 = 18,000 · half 9,000 − 5,000 = Rs 4,000
+Eighteen thousand a month, half is nine thousand, so four thousand is left. || 2,16,000 ÷ 12 = 18,000 · half 9,000 − 5,000 = Rs 4,000
 They have fifteen thousand in a deposit with us. May Selvi keep it as security? || Keep their deposit as security? || 6
 No. || NO LIEN
 The company has a net owned fund of nine crore, and it is an old one. Until when must it have ten? || NOF 9 crore, old company: 10 crore by? || 7

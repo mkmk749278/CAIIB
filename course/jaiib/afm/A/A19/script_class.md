@@ -178,7 +178,7 @@ N040 · The second, I repair it so well. Repairs keep a thing working, but they 
 
 > 1 C: ""I maintain it well" → still depreciate"
 
-N041 · Which of these is a reason to calculate depreciation, to know the market value, or to spread the cost over the useful life?
+N041 · Which of these is the purpose of depreciation: to know today's market value, or to spread the cost over the useful life?
 
 > 1 C: "Purpose: market value, or spreading the cost?" · H: 8 s
 
@@ -208,7 +208,7 @@ N047 · Third, what you will still get for it at the end, when you sell it as ol
 
 > 1 C: "3. RESIDUAL value = SALVAGE = SCRAP value"
 
-N048 · All three are partly estimates. Only the cost is a fact.
+N048 · Two of those three, useful life and residual value, are estimates; only the cost is a fact.
 
 > 1 C: "cost = fact · life and scrap = ESTIMATES"
 
@@ -242,7 +242,7 @@ N055 · Can a company simply claim that its machine lives a hundred years? The C
 
 > 1 C: "COMPANIES ACT, 2013 → SCHEDULE II: useful lives"
 
-N056 · A few of its numbers are worth keeping. A concrete building, sixty years. A factory building, thirty. General plant and machinery, fifteen.
+N056 · A few of its numbers are worth keeping, group them in your head from longest to shortest. A concrete building, sixty years; a factory building, thirty; general plant and machinery, fifteen.
 
 > 1 C: "RCC building 60 · FACTORY building 30 · general PLANT & MACHINERY 15"
 
@@ -258,7 +258,7 @@ N059 · The residual value normally should not be more than five per cent of the
 
 > 1 C: "RESIDUAL value: not more than 5% of cost · other life or value → disclose and justify"
 
-N060 · And if a factory runs two shifts, the machine wears out faster. For that time, depreciation goes up by fifty per cent. With three shifts, by one hundred per cent.
+N060 · And if a factory runs two shifts, the machine wears out faster. For the days it runs two shifts, depreciation goes up by fifty per cent; for three shifts, by one hundred per cent.
 
 > 1 C: "DOUBLE shift +50% · TRIPLE shift +100%"
 
@@ -300,7 +300,7 @@ N069 · The first way is direct. Credit the machine itself. Next year the machin
 
 > 1 C: "WAY 1: Depreciation Dr 5,000 → To Machinery 5,000 → asset shown at 45,000 (book value)"
 
-N070 · In the second way, you do not touch the machine page. It stays at fifty thousand. You credit a page of its own, the provision for depreciation, also called accumulated depreciation.
+N070 · In the second way, you do not touch the machine account. It stays at fifty thousand, and you credit a separate account called provision for depreciation, also called accumulated depreciation.
 
 > 1 C: "WAY 2: Depreciation Dr 5,000 → To PROVISION FOR DEPRECIATION (ACCUMULATED DEPRECIATION) 5,000"
 

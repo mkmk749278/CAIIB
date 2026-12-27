@@ -164,7 +164,7 @@ N037 · So debit purchases seven hundred and fifty, because the debit is missing
 
 > 1 C: "Purchases Dr 750 · Sales Dr 750"
 
-N038 · And Arjun? He has a wrong debit of seven hundred and fifty, and a credit of seven hundred and fifty is missing.
+N038 · Now look at Arjun's account. He already has a wrong debit of seven hundred and fifty, and the right credit of seven hundred and fifty is missing.
 
 > 1 C: "Arjun: wrong Dr 750 + missing Cr 750"
 
@@ -182,7 +182,7 @@ N041 · The same doubling comes back whenever an amount is on the wrong side. A 
 
 ## Calls in arrears
 
-N042 · One case comes from companies, not from stores. A company sells shares and asks for the money in parts. Each part that it asks for is a call.
+N042 · Now one quick example from companies, not from a store. When a company sells shares, it may ask for the money in parts, and each part is called a call.
 
 > 1 C: "Company asks for share money in parts: each part = a CALL"
 
@@ -286,7 +286,7 @@ N066 · Debit suspense, credit purchases, two thousand seven hundred.
 
 > 1 C: "Suspense Dr 2,700 → To Purchases 2,700"
 
-N067 · In the list of debtors, a balance of six thousand was forgotten. A debit is missing. So debit sundry debtors, that is, the many small debtors together, and credit suspense.
+N067 · In the list of debtors, a balance of six thousand was forgotten. A debit is missing. So debit sundry debtors, which is all the small debtors added together, and credit suspense.
 
 > 1 C: "Debtors 6,000 left out → Sundry Debtors Dr 6,000 → To Suspense"
 
@@ -298,7 +298,7 @@ N069 · No. A note on the page is enough.
 
 > 1 C: "NO: a direct note"
 
-N070 · And does the counter in the purchases ever need it?
+N070 · And does the new counter wrongly put in purchases ever need the suspense account?
 
 > 1 C: "Error of PRINCIPLE: suspense?" · H: 8 s
 
@@ -362,7 +362,7 @@ N084 · If the year ends and the account is still open, it must stand somewhere.
 
 > 1 C: "Still open at year end: Dr → ASSETS side · Cr → LIABILITIES side"
 
-N085 · In the balance sheet of a bank, the places have numbers. A suspense account with a debit balance is under other assets, Schedule eleven.
+N085 · In a bank's balance sheet, each heading has a fixed schedule number. A suspense account with a debit balance goes under other assets, Schedule eleven.
 
 > 1 C: "BANK: Dr balance → Schedule 11, OTHER ASSETS"
 

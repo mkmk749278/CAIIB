@@ -8,14 +8,16 @@ For Gemini 2. The owner asked for this: requests and answers in GitHub, no Drive
    Gemini, not the scripts. Skip a job whose answer is already on your branch. Commit after every job, not at the end. After every ten jobs, and after the last one, read this page on
    `main` again: new jobs are added all the time, often at the front. Go on by yourself, without asking, until every job on the page has an answer.
 
-   `IEIFS_COVER_X13`, `IEIFS_COVER_X15`, `IEIFS_A03_r3b`, `IEIFS_A21_r3b`, `IEIFS_B04_r3b`, `IEIFS_B17_r3b`, `IEIFS_B18_r3b`, `IEIFS_B14_r2b`,
-   `IEIFS_B15_r2b`, `IEIFS_B16_r2b`, `IEIFS_C01_r2b`, `IEIFS_C02_r2b`, `IEIFS_C03_r2b`, `IEIFS_C04_r2b`, `IEIFS_C05_r2b`, `IEIFS_C06_r1a`,
-   `IEIFS_D09_r1a`, `IEIFS_D10_r1a`, `IEIFS_D13_r1a`, `IEIFS_D15_r1a`, `IEIFS_D16_r1a`, `IEIFS_D18_r1a`, `IEIFS_D21_r1a`, `IEIFS_D25_r1a`,
-   `AFM_A05_r3b`, `AFM_A06_r3b`, `AFM_A12_r3b`, `AFM_A15_r3b`, `AFM_A26_r1b`, `AFM_A26b_r1b`, `AFM_B01_r1b`, `AFM_B02_r1b`, `AFM_B03_r1b`,
-   `AFM_B04_r1b`, `AFM_B05_r1b`, `AFM_B06_r1b`, `AFM_B07_r1b`, `AFM_B08_r1b`, `AFM_B09_r1b`, `AFM_B10_r1b`, `AFM_B11_r1b`, `AFM_B12_r1b`,
-   `AFM_B13_r1b`, `AFM_B14_r1b`, `AFM_B15_r1b`, `AFM_B16_r1b`, `AFM_B17_r1b`, `AFM_B18_r1b`, `AFM_C01_r1b`, `AFM_C02_r1b`, `AFM_C03_r1b`,
-   `AFM_C04_r1b`, `AFM_C05_r1b`, `AFM_C06_r1b`, `AFM_C07_r1b`, `AFM_C08_r1b`, `AFM_C09_r1b`, `AFM_C10_r1b`, `AFM_C11_r1b`, `AFM_C12_r1b`,
-   `AFM_C13_r1b`, `AFM_C14_r1b`, `AFM_C15_r1b`, `AFM_C16_r1b`
+   `IEIFS_COVER_X13`, `IEIFS_COVER_X15`, `IEIFS_COVER_X22`, `IEIFS_COVER_X24`, `IEIFS_A03_r3b`, `IEIFS_A21_r3b`, `IEIFS_B04_r3b`, `IEIFS_B17_r3b`,
+   `IEIFS_B18_r3b`, `IEIFS_C03_r3b`, `IEIFS_C07_r3b`, `IEIFS_C08_r3b`, `IEIFS_C09_r3b`, `IEIFS_C10_r3b`, `IEIFS_C14_r3b`, `IEIFS_C16_r3b`,
+   `IEIFS_C18_r3b`, `IEIFS_B14_r2b`, `IEIFS_B15_r2b`, `IEIFS_B16_r2b`, `IEIFS_C01_r2b`, `IEIFS_C02_r2b`, `IEIFS_C04_r2b`, `IEIFS_C05_r2b`,
+   `IEIFS_D06_r2b`, `IEIFS_D08_r2b`, `IEIFS_D09_r2b`, `IEIFS_D10_r2b`, `IEIFS_D11_r2b`, `IEIFS_D12_r2b`, `IEIFS_D13_r2b`, `IEIFS_D14_r2b`,
+   `IEIFS_D15_r2b`, `IEIFS_D18_r2b`, `IEIFS_D21_r2b`, `IEIFS_D25_r2b`, `IEIFS_C06_r1a`, `IEIFS_D16_r1a`, `AFM_A05_r3b`, `AFM_A06_r3b`, `AFM_A12_r3b`,
+   `AFM_A15_r3b`, `AFM_A18b_r2b`, `AFM_A23_r2b`, `AFM_A24b_r2b`, `AFM_A25b_r2b`, `AFM_A26_r1b`, `AFM_A26b_r1b`, `AFM_B01_r1b`, `AFM_B02_r1b`,
+   `AFM_B03_r1b`, `AFM_B04_r1b`, `AFM_B05_r1b`, `AFM_B06_r1b`, `AFM_B07_r1b`, `AFM_B08_r1b`, `AFM_B09_r1b`, `AFM_B10_r1b`, `AFM_B11_r1b`,
+   `AFM_B12_r1b`, `AFM_B13_r1b`, `AFM_B14_r1b`, `AFM_B15_r1b`, `AFM_B16_r1b`, `AFM_B17_r1b`, `AFM_B18_r1b`, `AFM_C01_r1b`, `AFM_C02_r1b`,
+   `AFM_C03_r1b`, `AFM_C04_r1b`, `AFM_C05_r1b`, `AFM_C06_r1b`, `AFM_C07_r1b`, `AFM_C08_r1b`, `AFM_C09_r1b`, `AFM_C10_r1b`, `AFM_C11_r1b`,
+   `AFM_C12_r1b`, `AFM_C13_r1b`, `AFM_C14_r1b`, `AFM_C15_r1b`, `AFM_C16_r1b`
 
 3. First line of every answer: `Listener: Gemini 2 · Model: <the model you run on now, as the app shows it>`. If you cannot see it, write `not known`.
    On a light model (Helium, Hydrogen, Flash, Flash-Lite) do no job, and say so.

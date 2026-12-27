@@ -40,8 +40,8 @@ Now guess. The bank of all banks, with all the gold and all the dollars. How lar
 Five crore rupees. That is less than some houses in Mumbai cost. || CAPITAL OF RBI: Rs 5 CRORE (Section 4)
 It was a huge sum in nineteen thirty-five, and nobody has changed it since. Close to thirty past questions ask for it, so remember this number. || Unchanged since 1935
 It also has reserves, of course, and they are very large. But the capital is five crore. || Reserves are separate
-And does it pay income tax? Section forty-eight says no. No income tax and no super tax. || SECTION 48: NO INCOME TAX, NO SUPER TAX
-Somebody may ask about GST. The section does not say a word about it. || GST: not mentioned in Section 48
+And does it pay income tax? Section forty-eight says no. No income tax and no super tax, which was an old extra tax on high incomes. || SECTION 48: NO INCOME TAX, NO SUPER TAX
+Somebody may ask about GST, but Section forty-eight does not say a word about it because GST came much later. || GST: not mentioned in Section 48
 How much is the capital of the Reserve Bank? || Capital of RBI? || 6
 Five crore rupees. || Rs 5 CRORE
 Which section frees it from income tax? || Free from income tax: Section? || 6
@@ -75,7 +75,7 @@ At least six times. || AT LEAST 6
 Now the last question. Suppose the government wants something, and the Reserve Bank does not. || Government against RBI?
 Section seven answers it. The Central Government may give directions to the Reserve Bank, if it is needed in the public interest. || SECTION 7: the CENTRAL GOVERNMENT may give DIRECTIONS in the PUBLIC INTEREST
 But first it must talk to the governor. It must listen to him. It need not agree with him. || First CONSULT the GOVERNOR
-And if the order has then been given in writing, the Reserve Bank has to follow it. The governor can go, but he cannot refuse. || After that RBI must follow · the Governor can only resign
+Once the order is given in writing, the Reserve Bank has to follow it. The governor can resign, but he cannot refuse. || After that RBI must follow · the Governor can only resign
 It is a door that nobody likes to open. But it is there, and it is asked. || Rarely used, often asked
 With whom must the government talk before it gives an order? || Consult whom before a direction? || 6
 With the governor. || THE GOVERNOR
@@ -93,7 +93,7 @@ Not more than five. || UP TO 5 YEARS
 And at the bottom, the Central Government can never give directions to the Reserve Bank. Is it so? || "Government can never give directions": right? || 7
 No. It can, after it has talked to the governor. || WRONG: Section 7
 ## Five questions, the way the paper asks them
-Now let us do five quick revision questions before Deshraj takes his ten-rupee note back for tea. First. The act was passed in thirty-four. When did the Reserve Bank start its work? || 1. RBI began work in? || 6
+Now let us do five quick revision questions before we hand this ten-rupee note back for tea. First. The act was passed in thirty-four. When did the Reserve Bank start its work? || 1. RBI began work in? || 6
 In April nineteen thirty-five. || APRIL 1935
 Second. When was it nationalised? || 2. Nationalised? || 6
 On the first of January, nineteen forty-nine. || 1 JANUARY 1949
@@ -104,7 +104,7 @@ For four years. || 4 YEARS
 Fifth. Who votes a second time in a tie? || 5. Casting vote? || 6
 The governor. || THE GOVERNOR
 ## From memory
-Turn the note over in your hand, and tell me. How do you build the twenty-one? || M: THE RESERVE BANK → BORN: Hilton Young 1926 · Act 1934 · work 1 April 1935 · nationalised 1 January 1949 → MONEY: capital Rs 5 crore · no income tax (48) → BOARD: Governor + 4 deputies + 4 local + 10 + 2 = 21 · meets 6 times → ORDER: Section 7, Central Government after consulting the Governor || 12
+Before we wrap up, tell me from memory. How do you build the twenty-one? || M: THE RESERVE BANK → BORN: Hilton Young 1926 · Act 1934 · work 1 April 1935 · nationalised 1 January 1949 → MONEY: capital Rs 5 crore · no income tax (48) → BOARD: Governor + 4 deputies + 4 local + 10 + 2 = 21 · meets 6 times → ORDER: Section 7, Central Government after consulting the Governor || 12
 Governor and four deputies, four from the local boards, ten directors, two officers. || 1 + 4 + 4 + 10 + 2 = 21
 What is its capital? || Capital? || 6
 Five crore rupees. || Rs 5 CRORE

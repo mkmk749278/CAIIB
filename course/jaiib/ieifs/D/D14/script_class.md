@@ -102,7 +102,7 @@ N022 · Nine.
 
 ## One drop, many rings
 
-N023 · Last time I said that everything begins in the overnight market. Now let us follow one drop.
+N023 · That covers cross-border clearing between Asian central banks. Now let us move inside the markets, starting where everything begins, the overnight market, and follow one ripple through the system.
 
 > 1 C: "Start: OVERNIGHT MONEY"
 
@@ -110,7 +110,7 @@ N024 · Money becomes scarce this evening. Banks pay more for one night. Then ce
 
 > 1 C: "CALL, REPO up → CD, CP rates up"
 
-N025 · Now the bank itself pays more for its money, so it asks more for loans. The drop has reached the credit market.
+N025 · Now the bank itself pays more for its money, so it asks more for loans. The higher cost has now reached the credit market.
 
 > 1 C: "→ LOAN rates up"
 
@@ -126,11 +126,11 @@ N028 · Finance companies are part of this chain. They live on bank money. When 
 
 > 1 C: "BANKS ↔ NBFCs: loans, co-lending, securitisation"
 
-N029 · And land and houses. When prices rise, people can borrow more on the same house, and prices rise again. When they fall, it works the other way.
+N029 · The same chain reaches land and houses: when prices rise, people can borrow more against the same house as security, pushing prices higher still, and when prices fall, the reverse happens.
 
 > 1 C: "ASSET PRICES up → more COLLATERAL → more LOANS, and the reverse"
 
-N030 · Then the last ring, foreign exchange. When American rates go up, foreign funds sell Indian shares and buy dollars. The share market and the rupee fall on the same day.
+N030 · Finally, this reaches foreign exchange. When American interest rates go up, foreign funds sell Indian shares and buy dollars. The share market and the rupee fall on the same day.
 
 > 1 C: "US rates up → foreign funds SELL shares → RUPEE weaker"
 
@@ -184,7 +184,7 @@ N042 · Do not mix them. The open position is a quarter. The gaps are six times.
 
 > 1 C: "25% ↔ 6 TIMES"
 
-N043 · And since March twenty twenty-six there is one more cap on top of this: the end-of-day open position in rupees against foreign currencies may be at most a hundred million dollars.
+N043 · And since March twenty twenty-six, there is an extra cap on top of that: the end-of-day open position in rupees against foreign currencies may be at most a hundred million dollars.
 
 > 1 C: "Open position in RUPEE: at most USD 100 MILLION at day end, since March 2026"
 

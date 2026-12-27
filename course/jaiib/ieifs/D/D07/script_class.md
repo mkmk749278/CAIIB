@@ -26,7 +26,7 @@ N004 · So he must think well. A loan costs interest, a share costs a piece of h
 
 > 1 C: "LOAN: interest · SHARE: a part of the company"
 
-N005 · Today we see how such shares come into the world. There are six ways, and one red book.
+N005 · Today we see how such shares come into the world. There are six ways to issue them, and one special red document you must know.
 
 > 1 C: "1. Primary and secondary 2. Offers to the public 3. Offers to the old owners 4. Offers to a few 5. The red herring prospectus"
 
@@ -90,7 +90,7 @@ N019 · In an IPO a small investor may ask for shares up to two lakh rupees. The
 
 > 1 C: "RETAIL INDIVIDUAL INVESTOR: up to Rs 2 LAKH"
 
-N020 · Anyone who asks for more is in another group, the non-institutional investors.
+N020 · Any individual or non-bank buyer who asks for more is placed in another group, the non-institutional investors.
 
 > 1 C: "Over Rs 2 lakh: NON-INSTITUTIONAL INVESTOR"
 
@@ -156,7 +156,7 @@ N035 · And no new money comes in. The company only moves its own savings into i
 
 > 1 C: "NO new money: reserves become capital"
 
-N036 · It may use three reserve accounts for this: free reserves, the securities premium account, and the capital redemption reserve.
+N036 · It may use three saved accounts for this: free reserves, meaning extra profits kept aside, the securities premium account from earlier share sales above face value, and the capital redemption reserve.
 
 > 1 C: "FROM: FREE RESERVES · SECURITIES PREMIUM · CAPITAL REDEMPTION RESERVE"
 
@@ -198,7 +198,7 @@ N045 · It is a kind of private placement. You and I are not asked.
 
 > 1 C: "PRIVATE PLACEMENT: not open to the public"
 
-N046 · And if only the large institutions are asked, it is a qualified institutions placement. This one comes in the next class.
+N046 · And if a listed company asks only large institutions, it is a qualified institutions placement, which we will study in detail in the next class.
 
 > 1 C: "Only large institutions: QUALIFIED INSTITUTIONS PLACEMENT (next class)"
 
@@ -310,7 +310,7 @@ N072 · No, it must be three days at least.
 
 > 1 C: "NO: 3 DAYS"
 
-N073 · The second is a listed sugar factory. It gives its owners one free share for each two, out of its reserves. What is this?
+N073 · The second is a listed sugar factory. It gives its owners one free share for every two they already hold, out of its reserves. What is this?
 
 > 1 C: "Listed, 1 free share for 2, from reserves?" · H: 7 s
 

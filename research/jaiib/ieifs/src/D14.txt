@@ -31,14 +31,14 @@ The ACU euro. || ACU EURO
 How many members are there? || ACU: members? || 6
 Nine. || 9
 ## One drop, many rings
-Last time I said that everything begins in the overnight market. Now let us follow one drop. || Start: OVERNIGHT MONEY
+That covers cross-border clearing between Asian central banks. Now let us move inside the markets, starting where everything begins, the overnight market, and follow one ripple through the system. || Start: OVERNIGHT MONEY
 Money becomes scarce this evening. Banks pay more for one night. Then certificates of deposit and commercial papers become costlier too. || CALL, REPO up → CD, CP rates up
-Now the bank itself pays more for its money, so it asks more for loans. The drop has reached the credit market. || → LOAN rates up
+Now the bank itself pays more for its money, so it asks more for loans. The higher cost has now reached the credit market. || → LOAN rates up
 A large company looks at all three. Is a bank loan cheaper, or a commercial paper, or a bond? It takes the cheapest one. So the three prices stay close. || COMPANIES choose: bank LOAN · CP · BOND
 A company bond is priced on top of a government bond. If the government pays seven, a good company pays perhaps seven and three quarters. This extra is the spread. || CORPORATE BOND yield = G-SEC yield + SPREAD: 7% + 0.75% = 7.75%
 Finance companies are part of this chain. They live on bank money. When they get into trouble, the banks feel it. || BANKS ↔ NBFCs: loans, co-lending, securitisation
-And land and houses. When prices rise, people can borrow more on the same house, and prices rise again. When they fall, it works the other way. || ASSET PRICES up → more COLLATERAL → more LOANS, and the reverse
-Then the last ring, foreign exchange. When American rates go up, foreign funds sell Indian shares and buy dollars. The share market and the rupee fall on the same day. || US rates up → foreign funds SELL shares → RUPEE weaker
+The same chain reaches land and houses: when prices rise, people can borrow more against the same house as security, pushing prices higher still, and when prices fall, the reverse happens. || ASSET PRICES up → more COLLATERAL → more LOANS, and the reverse
+Finally, this reaches foreign exchange. When American interest rates go up, foreign funds sell Indian shares and buy dollars. The share market and the rupee fall on the same day. || US rates up → foreign funds SELL shares → RUPEE weaker
 Government bonds of ten years pay six and a half per cent. A company's spread is one and a quarter. What does the company pay? || G-Sec 6.5% + spread 1.25% = ? || 9
 Seven and three quarters per cent. || 7.75%
 Foreign funds sell shares worth thousands of crores. What happens to the rupee? || Foreign funds leave: rupee? || 6
@@ -52,7 +52,7 @@ The net overnight open position limit, or NOOP, may be at most a quarter of the 
 The second danger is time. Dollars come in March, but we must pay in May. Such differences are gaps. || GAP: money in and money out on different dates
 All gaps together may be at most six times the total capital. This is the aggregate gap limit. || AGGREGATE GAP LIMIT: at most 6 TIMES total capital
 Do not mix them. The open position is a quarter. The gaps are six times. || 25% ↔ 6 TIMES
-And since March twenty twenty-six there is one more cap on top of this: the end-of-day open position in rupees against foreign currencies may be at most a hundred million dollars. || Open position in RUPEE: at most USD 100 MILLION at day end, since March 2026
+And since March twenty twenty-six, there is an extra cap on top of that: the end-of-day open position in rupees against foreign currencies may be at most a hundred million dollars. || Open position in RUPEE: at most USD 100 MILLION at day end, since March 2026
 Our tier one is eight hundred crore, and tier two is two hundred. How high may the overnight open position be? || Tier 1: 800 · Tier 2: 200 → 25% = ? || 12
 A quarter of a thousand. Two hundred and fifty crore. || 25% × 1,000 = Rs 250 CRORE
 And how high may all the gaps be? || 6 × 1,000 = ? || 8

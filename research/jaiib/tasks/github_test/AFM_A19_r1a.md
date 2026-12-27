@@ -116,7 +116,7 @@ Two excuses you will hear, and neither of them counts. The first, my building ha
 
 The second, I repair it so well. Repairs keep a thing working, but they do not make it live for ever.
 
-Which of these is a reason to calculate depreciation, to know the market value, or to spread the cost over the useful life? (pause 8 seconds)
+Which of these is the purpose of depreciation: to know today's market value, or to spread the cost over the useful life? (pause 8 seconds)
 
 To spread the cost.
 
@@ -130,7 +130,7 @@ Second, the useful life. For how many years do you expect to use it?
 
 Third, what you will still get for it at the end, when you sell it as old iron. This is the residual value. Salvage value and scrap value mean the same.
 
-All three are partly estimates. Only the cost is a fact.
+Two of those three, useful life and residual value, are estimates; only the cost is a fact.
 
 Take the residual value from the cost, and you have the amount that must be spread. The depreciable amount.
 
@@ -146,7 +146,7 @@ The replacement price, what a new one would cost. The market value of today is n
 
 Can a company simply claim that its machine lives a hundred years? The Companies Act has a table for this, Schedule Two.
 
-A few of its numbers are worth keeping. A concrete building, sixty years. A factory building, thirty. General plant and machinery, fifteen.
+A few of its numbers are worth keeping, group them in your head from longest to shortest. A concrete building, sixty years; a factory building, thirty; general plant and machinery, fifteen.
 
 Furniture, ten. A car, eight. Office equipment, five.
 
@@ -154,7 +154,7 @@ And computers, there you must look twice. Servers and networks, six years. But y
 
 The residual value normally should not be more than five per cent of the cost. A company that wants something different must explain it, with technical advice.
 
-And if a factory runs two shifts, the machine wears out faster. For that time, depreciation goes up by fifty per cent. With three shifts, by one hundred per cent.
+And if a factory runs two shifts, the machine wears out faster. For the days it runs two shifts, depreciation goes up by fifty per cent; for three shifts, by one hundred per cent.
 
 A last point. An aircraft has engines, seats and a body, and they do not live equally long. So each big part gets its own depreciation. This is component accounting.
 
@@ -174,7 +174,7 @@ Depreciation is an expense, so in both ways it is debited. Only the credit is di
 
 The first way is direct. Credit the machine itself. Next year the machine page shows forty-five thousand.
 
-In the second way, you do not touch the machine page. It stays at fifty thousand. You credit a page of its own, the provision for depreciation, also called accumulated depreciation.
+In the second way, you do not touch the machine account. It stays at fifty thousand, and you credit a separate account called provision for depreciation, also called accumulated depreciation.
 
 Then the balance sheet shows both. Cost fifty thousand, less five thousand collected so far. The reader sees how old the machine is.
 

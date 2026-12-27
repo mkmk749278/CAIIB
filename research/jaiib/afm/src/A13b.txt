@@ -67,6 +67,7 @@ A year later he suddenly brings five hundred. His account is long closed, so we 
 Now a new cupboard. It cost two lakh. She paid fifty thousand in cash, eighty thousand by cheque, and for the rest she signed a bill. The man who set it up took twenty thousand. || Furniture 2,00,000 · cash 50,000 · cheque 80,000 · rest by bill · setting up 20,000
 Remember, everything that makes it ready counts. By what amount is furniture debited? || Furniture is debited with? || 12
 Two lakh twenty thousand. How she paid does not matter for this. || 2,00,000 + 20,000 = Rs 2,20,000
+On the credit side stand three accounts. Cash, bank for the cheque, and bills payable for the bill that she signed. || Cr CASH 50,000 · Cr BANK 80,000 · Cr BILLS PAYABLE 70,000 (+ 20,000 for setting up)
 A cupboard bought on credit does not go into the purchases book, because she does not trade in cupboards. It goes into the journal proper. || Asset on CREDIT: JOURNAL PROPER, not the purchases book
 The journal proper is the place for everything that has no book of its own. Opening, closing, corrections. || JOURNAL PROPER: opening, closing, adjusting, correcting entries
 A new year begins with an opening entry. She has assets of seventy-five thousand, a loan of twenty, and owes ten to suppliers. How much is her capital in it? || Assets 75,000 · loan 20,000 · suppliers 10,000: capital? || 14

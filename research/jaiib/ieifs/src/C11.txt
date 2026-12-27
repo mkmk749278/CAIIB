@@ -9,7 +9,7 @@
 ## Opening
 Straighten the chairs, he is already at the door. The gentleman with the thin file is Mr Raghuvanshi from the Reserve Bank, and he has not told us that he is coming. || JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · Rules as on 31 December 2026
 May he do that? Yes. The Reserve Bank gives a bank its licence, it may look into every book, and it may take the licence away. || RBI: gives the LICENCE · INSPECTS · may CANCEL
-And the first thing he asks for are my three old accounts. So today we follow a bank through its life. Its birth, its yearly duties, a visit, an illness, and the operation. || 1. Licence 2. Yearly duties 3. Inspection 4. When a bank falls ill 5. Co-operative banks
+And the first thing he asks for is my three old accounts. So today we follow a bank through its life. Its birth, its yearly duties, a visit, an illness, and the operation. || 1. Licence 2. Yearly duties 3. Inspection 4. When a bank falls ill 5. Co-operative banks
 ## The licence
 Nobody may do banking in India without a licence from the Reserve Bank. This is section twenty-two, and fifteen past questions come from it. || SECTION 22: NO BANKING WITHOUT A LICENCE from RBI
 What does the Reserve Bank ask before it gives one? The first question is the most important. Can you pay back every depositor, today's and tomorrow's, in full, when he comes? || 1. Able to PAY ALL DEPOSITORS in full, present and future
@@ -17,7 +17,7 @@ Then, are you doing nothing that harms them? Are the people at the top honest? |
 Do you have enough capital, and can you earn enough? And is the bank good for the public? || 4. ADEQUATE CAPITAL and earning prospects · 5. PUBLIC INTEREST
 And when can it be taken away? If the bank stops banking in India. Or if it breaks a condition of the licence. Or if one of those first questions can no longer be answered with yes. || CANCELLED, if it STOPS banking in India · BREAKS a condition · no longer MEETS the licensing conditions
 Is a year with a loss a reason? By itself, no. The paper likes to put it among the reasons. || A loss in one year alone: NOT a ground
-A bank also needs permission for each new branch. And for moving a branch to another town. Across the street in the same town, it may move without asking. || SECTION 23: permission for a NEW BRANCH, or moving it to ANOTHER town
+A bank also needs permission for each new branch. And for moving a branch to another town. If it only shifts across the street within the same town, it does not need permission. || SECTION 23: permission for a NEW BRANCH, or moving it to ANOTHER town
 Stopping the business, breaking a condition, a smaller profit than last year. For which one is the licence not cancelled? || Stops business · breaks a condition · smaller profit: which is NOT a ground? || 9
 For the smaller profit. || SMALLER PROFIT
 What is the first thing the Reserve Bank wants to be sure of? || First licensing condition? || 7
@@ -34,7 +34,7 @@ Within thirty days after the end of the year. || 30 DAYS after 31 December
 ## The yearly duties
 He goes on turning pages. Once a year a bank makes its accounts and its balance sheet, and an auditor checks them. || SECTION 29: ACCOUNTS · SECTION 30: AUDIT
 Then it sends three copies to the Reserve Bank, and it has three months for that. If it asks nicely, it can get three more. || SECTION 31: 3 COPIES to RBI within 3 MONTHS (+ up to 3 more)
-There is also a rule against taking depositors' money out of the country. Of all that a bank owes in India, its liabilities, it must hold at least seventy-five per cent as assets here in India, measured on the last Friday of each quarter. || SECTION 25: ASSETS IN INDIA at least 75% of demand and time liabilities, last Friday of every QUARTER
+Alongside yearly filings, section twenty-five stops banks from shifting all local deposits abroad: on the last Friday of each quarter, they must hold at least seventy-five per cent of their Indian liabilities as assets inside India. || SECTION 25: ASSETS IN INDIA at least 75% of demand and time liabilities, last Friday of every QUARTER
 A foreign bank cannot collect money in Itarsi and take it all to London. || So deposits stay in the country
 How many copies go to the Reserve Bank, and in how many months? || Copies? Months? || 7
 Three copies in three months. || 3 COPIES · 3 MONTHS
@@ -42,9 +42,9 @@ Three copies in three months. || 3 COPIES · 3 MONTHS
 And now the visit itself. Section thirty-five. The Reserve Bank may inspect any bank, at any time. The government can also tell it to go. || SECTION 35: INSPECTION at any time, or when the Central Government directs
 If it finds something, it need not only talk. By section thirty-five A it gives directions, and the bank must follow them. || SECTION 35A: binding DIRECTIONS, for the public, for banking policy, for depositors
 Add one more letter, section thirty-five AA, and we are at bad loans. If the government authorises it, the Reserve Bank can direct a bank to take a borrower to the insolvency court. || SECTION 35AA: RBI, authorised by the Central Government, directs a bank to start INSOLVENCY against a defaulter
-And thirty-five AB is for all other stressed loans. || SECTION 35AB: directions on STRESSED ASSETS
+And under section thirty-five AB, the Reserve Bank can issue directions to resolve any other stressed assets, even outside insolvency court. || SECTION 35AB: directions on STRESSED ASSETS
 And if somebody hides a book from the inspector, or writes a false number, there is punishment. || SECTION 46: PENALTIES for false statements, hiding documents
-And here is one place where the law protects banks directly. A borrower cannot go to a court and ask the judge to reduce the interest rate just because he feels it is too high. || SECTION 21A: a court cannot REOPEN a loan because the bank's interest is too high
+And while we are on RBI's powers, remember section twenty-one A protects banks from courts: a borrower cannot ask a judge to cut an interest rate just because he feels it is too high. || SECTION 21A: a court cannot REOPEN a loan because the bank's interest is too high
 Which section lets the Reserve Bank look into our books? || Inspection: Section? || 6
 Section thirty-five. || 35
 And give orders? || Directions: Section? || 6

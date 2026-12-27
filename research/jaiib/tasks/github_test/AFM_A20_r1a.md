@@ -100,7 +100,7 @@ And if the same car had cost twenty lakh? (pause 10 seconds)
 
 Fifteen lakh. Two lakh a year, five lakh gone.
 
-A tractor for four lakh is also bought in October. Five years, no scrap. What is its book value when its five years are over? (pause 8 seconds)
+Now a quick trick question: a tractor for four lakh is also bought in October, five years, no scrap. What is its book value when its five years are over? (pause 8 seconds)
 
 Zero.
 
@@ -170,7 +170,7 @@ What is the book value? (pause 13 seconds)
 
 Thirty-four thousand three hundred.
 
-And five years go just as fast. Twenty thousand at twenty per cent. After five years, six thousand five hundred and fifty-three, and sixty paise.
+And five years go just as fast: press twenty thousand, times zero point eight, five times, at twenty per cent. After five years, you get six thousand five hundred and fifty-three rupees and sixty paise.
 
 Many marks are lost here not in the sum, but in the question. Look at the words. Three things can be asked, the book value, the depreciation of one year, or the total depreciation.
 
@@ -188,11 +188,11 @@ Forty thousand five hundred.
 
 The value at the beginning of the third year, what is that? The same as the value at the end of the second.
 
-Four lakh, fifteen per cent. What is the value at the beginning of the third year? (pause 14 seconds)
+Using reducing balance, four lakh at fifteen per cent, multiply by zero point eight five twice. What is the value at the beginning of the third year? (pause 14 seconds)
 
 Two lakh eighty-nine thousand.
 
-Last kind. A motor car cost fifty-eight thousand, and eleven thousand six hundred of depreciation has been collected so far. The rate is twenty per cent.
+Last kind, still on the reducing balance method: a motor car cost fifty-eight thousand, and eleven thousand six hundred of depreciation has been collected so far. The rate is twenty per cent.
 
 What is this year's depreciation? (pause 13 seconds)
 

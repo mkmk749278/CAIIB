@@ -60,16 +60,16 @@ Only the credit changes. Ask, where was the bill, and who has lost the money? ||
 Was it in her own drawer? Then credit bills receivable sixty thousand, and cash one hundred, because she paid the notary. || kept: To Bills Receivable 60,000 → To Cash 100
 Had she sold it to the bank? Then the bank takes everything back from her account. Credit bank sixty thousand one hundred. || discounted: To BANK 60,100
 Had she given it to the salt merchant? Then she owes him again. Credit the salt merchant. || endorsed: To ENDORSEE 60,100
-And with collection, credit bills sent for collection with the bill, and the bank with the hundred. || for collection: To Bills Sent for Collection 60,000 → To Bank 100
+And if it was sent for collection, credit bills sent for collection for the bill, and credit the bank for the hundred rupees it paid on her behalf. || for collection: To Bills Sent for Collection 60,000 → To Bank 100
 Mr Selvaraj writes the reverse of what he wrote at the beginning. Debit bills payable, debit noting charges, credit Sankari. || DRAWEE: Bills Payable Dr 60,000 · Noting Charges Dr 100 → To Sankari 60,100
 A bill was discounted with the bank and is dishonoured. In the drawer's book, whom do you credit? || Discounted bill, DISHONOURED: drawer credits? || 9
 The bank. || BANK
-You see the entry, debit the drawee, credit bills receivable. The bill was accepted long ago. What has happened? || Entry: DRAWEE Dr → To Bills Receivable. What happened? || 9
+In the drawer's book, you see this entry: debit the drawee, credit bills receivable, for a bill accepted long ago. What has happened? || Entry: DRAWEE Dr → To Bills Receivable. What happened? || 9
 The bill was dishonoured. || DISHONOUR
 ## He asks for time
 Mr Selvaraj does not run away. He comes himself, with twenty thousand in cash, and asks for three more months. || RENEWAL: pays 20,000 now, the rest later
 So the old bill is cancelled. You write it like a dishonour, only without a notary. He is a debtor for sixty thousand. || 1. cancel the old bill: Selvaraj Dr 60,000
-He pays twenty thousand. Forty thousand are left. But time costs money. Twelve per cent on forty thousand, for three months. || 2. cash 20,000 → 40,000 left · 3. interest 12%, 3 months
+He pays twenty thousand, so forty thousand is left unpaid. Time costs money: calculate interest at twelve per cent on forty thousand for three months. || 2. cash 20,000 → 40,000 left · 3. interest 12%, 3 months
 How much interest is that? || Interest? || 10
 One thousand two hundred. || 40,000 × 12% × 3 ÷ 12 = Rs 1,200
 It is income for Sankari. Debit Mr Selvaraj, credit interest. And then she draws the new bill. For how much? || Selvaraj Dr 1,200 → To INTEREST 1,200 · new bill for? || 9
@@ -94,13 +94,13 @@ Eighty thousand one hundred and fifty. || Rs 80,150
 Another customer sent a bill only for collection. Is it in his book as money in the bank? || Sent for COLLECTION: already money in the bank? || 8
 No. Only when the bank has collected it. || NO: Bills Sent for Collection
 ## Five questions, the way the paper asks them
-Ponnusamy stamps the bill, and you have the time of five stamps. First. The drawer endorses a bill of twenty thousand to Z. What does he debit? || 1. Bill 20,000 endorsed to Z: drawer DEBITS? || 8
+Before Ponnusamy finishes stamping the bill, let us take five quick questions. First. The drawer endorses a bill of twenty thousand to Z. What does he debit? || 1. Bill 20,000 endorsed to Z: drawer DEBITS? || 8
 Z. || Z Dr 20,000 → To Bills Receivable
 Second. A bill is sent for collection. What is the entry? || 2. Sent for COLLECTION: entry? || 9
 Debit bills sent for collection, credit bills receivable. || Bills Sent for Collection Dr → To Bills Receivable
 Third. The drawee pays on the due day. What does he debit? || 3. Drawee PAYS: he debits? || 6
 Bills payable. || BILLS PAYABLE
-Fourth. The drawer discounts the bill. What is the entry of the drawee? || 4. Drawer discounts: DRAWEE's entry? || 6
+Fourth. If the drawer discounts the bill with the bank, what entry does the drawee pass? || 4. Drawer discounts: DRAWEE's entry? || 6
 There is none. || NO ENTRY
 Fifth. When is bills receivable debited? || 5. BILLS RECEIVABLE is debited when? || 7
 When an accepted bill is received. || on RECEIPT of an accepted bill

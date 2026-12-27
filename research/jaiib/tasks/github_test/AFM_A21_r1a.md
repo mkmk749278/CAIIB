@@ -178,17 +178,17 @@ Investments that are tied to one purpose like this have a name in the paper. Ear
 
 A sinking fund also serves for debts. Suppose a company has borrowed on debentures and must pay back everything on one day.
 
-A loan that is paid back in one single sum at the end is a bullet repayment. The rider comes once, with everything.
+A loan that is paid back in one single sum at the end is called a bullet repayment, the whole amount hits in one shot.
 
 And if you pay small instalments and then a big rest at the end, that is a balloon repayment.
 
 For both, a sinking fund makes the last day easy.
 
-And if the paper wants the formula? You pay C every year, the rate is r, and there are n years. One plus r, to the power n, minus one, divided by r, times C.
+And if the paper wants the formula, write C for each year's payment, r for the rate, and n for the years: take one plus r to the power n, subtract one, divide that whole result by r, and multiply by C.
 
 In words, it is what equal yearly payments grow to with compound interest. You meet it again in module B.
 
-Unexpected expenses, a bonus for the staff, repayment of a debt. For which of these is a sinking fund? (pause 8 seconds)
+Unexpected expenses, a bonus for the staff, or repayment of a debt, for which of these do you build a sinking fund? (pause 8 seconds)
 
 The repayment of a debt, or a new asset.
 
@@ -202,7 +202,7 @@ Suresh wants the sum of the digits for another one. Ten thousand, salvage one th
 
 Two thousand seven hundred. Three out of ten.
 
-The farmer has a sinking fund of two years, and this is the last. Should he buy more securities? (pause 7 seconds)
+The farmer has a two-year sinking fund, and this is the final year. Should he buy more securities? (pause 7 seconds)
 
 No. He sells them.
 
@@ -226,7 +226,7 @@ Fourth. How is a sinking fund built up? (pause 9 seconds)
 
 By equal yearly amounts that are invested and earn compound interest.
 
-Fifth. Machine value three thousand, three years, no scrap, sum of the digits. What comes in the first year? (pause 10 seconds)
+Fifth. A machine costs three thousand, lasts three years with no scrap, using sum of the digits. What is the first year's depreciation? (pause 10 seconds)
 
 One thousand five hundred. Three slices out of six.
 

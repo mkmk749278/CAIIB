@@ -48,7 +48,7 @@ N009 · Three signs tell you that something is a derivative. Its value moves wit
 
 > 1 C: "3 SIGNS: moves with an UNDERLYING · LITTLE or NO money at the start · settled LATER"
 
-N010 · The second sign is the favourite trap. If an option says it needs a large investment at the start, it is wrong.
+N010 · The second sign is the favourite exam trap. If an exam choice says a derivative needs a large investment at the start, it is wrong.
 
 > 1 C: "TRAP: "large initial investment" is WRONG"
 
@@ -102,7 +102,7 @@ N022 · India began in June two thousand, with futures on a share index. The L. 
 
 > 1 C: "INDIA: JUNE 2000, INDEX FUTURES · L. C. GUPTA COMMITTEE"
 
-N023 · A year later came index options and stock options, and in November two thousand one futures on single shares.
+N023 · A year later came index options and stock options. And in November two thousand one came futures on single shares.
 
 > 1 C: "2001: index options (June) · stock options (July) · stock futures (November)"
 
@@ -214,7 +214,7 @@ N049 · Currency contracts on the exchange run for twelve months at most, and ar
 
 > 1 C: "CURRENCY on the exchange: up to 12 MONTHS, settled in RUPEES"
 
-N050 · A trap. A trading screen for banks, an electronic trading platform, is not an exchange. What is traded there counts as over the counter.
+N050 · Watch one exam trap: even if banks use an electronic trading platform on a screen, it is not an exchange, so deals there still count as over the counter.
 
 > 1 C: "ELECTRONIC TRADING PLATFORM: counts as OTC"
 
@@ -244,7 +244,7 @@ N056 · A man in Indore has no export at all. He only thinks that the dollar wil
 
 > 1 C: "SPECULATOR: no real exposure, BETS on a price"
 
-N057 · Do not despise him. He takes the risk that Halke wants to give away.
+N057 · Do not look down on him. He takes the risk that Halke wants to give away.
 
 > 1 C: "He takes over risk and brings LIQUIDITY"
 
@@ -310,7 +310,7 @@ N072 · And an option is different. The buyer has a right, but no duty. Only the
 
 > 1 C: "OPTION: BUYER has a RIGHT, no duty · SELLER has the DUTY"
 
-N073 · In the first three, gain and loss are equally open for both sides. The books say linear. The option is not linear, because the buyer can only lose what he paid for it.
+N073 · In the first three, gain and loss move equally on both sides like a straight line, so books call them linear. An option is not linear, because the buyer's loss is capped at the price paid for it.
 
 > 1 C: "LINEAR: forward, future, swap · NON-LINEAR: OPTION, buyer loses only the PREMIUM"
 

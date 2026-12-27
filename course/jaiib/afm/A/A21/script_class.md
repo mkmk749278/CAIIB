@@ -304,7 +304,7 @@ N071 · A sinking fund also serves for debts. Suppose a company has borrowed on 
 
 > 1 C: "also to REPAY a debt on one day (debentures)"
 
-N072 · A loan that is paid back in one single sum at the end is a bullet repayment. The rider comes once, with everything.
+N072 · A loan that is paid back in one single sum at the end is called a bullet repayment, the whole amount hits in one shot.
 
 > 1 C: "BULLET repayment: the whole principal in ONE sum at the end"
 
@@ -316,7 +316,7 @@ N074 · For both, a sinking fund makes the last day easy.
 
 > 1 C: "SINKING FUND prepares for that day"
 
-N075 · And if the paper wants the formula? You pay C every year, the rate is r, and there are n years. One plus r, to the power n, minus one, divided by r, times C.
+N075 · And if the paper wants the formula, write C for each year's payment, r for the rate, and n for the years: take one plus r to the power n, subtract one, divide that whole result by r, and multiply by C.
 
 > 1 C: "A = C × [(1 + r)ⁿ − 1] ÷ r"
 
@@ -324,7 +324,7 @@ N076 · In words, it is what equal yearly payments grow to with compound interes
 
 > 1 C: "= future value of equal yearly payments (Module B)"
 
-N077 · Unexpected expenses, a bonus for the staff, repayment of a debt. For which of these is a sinking fund?
+N077 · Unexpected expenses, a bonus for the staff, or repayment of a debt, for which of these do you build a sinking fund?
 
 > 1 C: "Unexpected expenses · staff bonus · repaying a DEBT: sinking fund for which?" · H: 8 s
 
@@ -354,7 +354,7 @@ N083 · Two thousand seven hundred. Three out of ten.
 
 > 1 C: "9,000 × 3/10 = Rs 2,700"
 
-N084 · The farmer has a sinking fund of two years, and this is the last. Should he buy more securities?
+N084 · The farmer has a two-year sinking fund, and this is the final year. Should he buy more securities?
 
 > 1 C: "Last year of the fund: buy more securities?" · H: 7 s
 
@@ -404,7 +404,7 @@ N095 · By equal yearly amounts that are invested and earn compound interest.
 
 > 1 C: "equal periodic amounts, invested at COMPOUND INTEREST"
 
-N096 · Fifth. Machine value three thousand, three years, no scrap, sum of the digits. What comes in the first year?
+N096 · Fifth. A machine costs three thousand, lasts three years with no scrap, using sum of the digits. What is the first year's depreciation?
 
 > 1 C: "5. 3,000 · 3 years · SYD: year 1?" · H: 10 s
 

@@ -100,7 +100,7 @@ N021 · It begins with the two rupee note. A note of a thousand would be allowed
 
 > 1 C: "2 · 5 · 10 · 20 · 50 · 100 · 500 · 1,000 · 5,000 · 10,000"
 
-N022 · Three sections of the Reserve Bank of India Act are often mixed up in exam tables, so remember them together: twenty, RBI must do the Central Government's banking; twenty-one, it has the right to do it; twenty-two, issuing notes.
+N022 · Three sections of the Reserve Bank of India Act are often mixed up in exam tables: section twenty makes it RBI's duty to do the Central Government's banking, section twenty-one gives it the exclusive right to do it, and section twenty-two covers issuing notes.
 
 > 1 C: "SECTION 20: duty to do Government business · 21: right to do it · 22: NOTES"
 
@@ -212,7 +212,7 @@ N047 · The Central Government, when the board of the Reserve Bank recommends it
 
 ## Rules that our branch lives by
 
-N048 · The box is empty. And there are a few rules in this chapter that do not belong to coins, but to us. I tell them as they come through our door.
+N048 · The box is empty, so let us quickly run through a few everyday branch rules from this same chapter, starting from our counter and working outward.
 
 > 1 C: "Rules for the branch"
 
@@ -232,7 +232,7 @@ N052 · Then, whom do we serve? A branch looks first at its own streets and the 
 
 > 1 C: "PRIMARY territory: the branch's area and its immediate surroundings · SECONDARY: beyond"
 
-N053 · Then the safe side. If a bank lends a hundred, it needs some money of its own behind it. In the world at least eight, in India nine.
+N053 · Next is capital adequacy: for every hundred rupees of risky loans, global rules ask for eight rupees of capital, while India asks for nine.
 
 > 1 C: "CAPITAL (CRAR): world 8% · INDIA 9%"
 
@@ -252,7 +252,7 @@ N057 · Then a loan on which nothing has come in for ninety days. It is a non-pe
 
 > 1 C: "NPA: overdue more than 90 DAYS"
 
-N058 · And a part of all loans must go to farmers, small firms and the poor. Forty per cent for a bank like ours, sixty for a small finance bank, and seventy-five for a regional rural bank.
+N058 · Next is priority sector lending, loans to farmers, small firms, and weaker sections: forty per cent for commercial banks, sixty for small finance banks, and seventy-five for regional rural banks.
 
 > 1 C: "PRIORITY SECTOR: 40% · Small Finance Banks 60% · RRBs 75%"
 
@@ -272,7 +272,7 @@ N062 · A director who does not work there the whole day may stay for eight year
 
 > 1 C: "Non-executive directors: 8 YEARS · co-operative banks 10"
 
-N063 · And a rule that Ratan can use at once. He may now name up to four people who get his money after him.
+N063 · And one final rule Ratan can use right away: for nomination on his account, he may now name up to four people to receive his money after him.
 
 > 1 C: "NOMINEES: up to 4 (since 2025)"
 
@@ -318,7 +318,7 @@ N073 · Head office wants a counter at the Gwalior fair for twenty days, and the
 
 > 1 C: "Fair counter, same city, 20 days: permission?" · H: 7 s
 
-N074 · No. It is less than a month.
+N074 · No, because the temporary counter is in the same town for less than one month.
 
 > 1 C: "NO"
 
@@ -398,6 +398,6 @@ N092 · What gives the Reserve Bank power over a company that is not even a bank
 
 > 1 C: "RBI's power over a non-bank? May RBI BUY it?"
 
-N093 · Now go, and wash your hands, please. You have touched the note with the goat.
+N093 · Now go, and wash your hands, please. You have been holding the note that the goat chewed.
 
 > 1 C: "The goat's note"

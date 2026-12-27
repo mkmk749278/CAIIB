@@ -204,7 +204,7 @@ N046 · So the cost is thirteen lakh twenty thousand. The licence runs six years
 
 > 1 C: "13,20,000 · 6 years legal, 4 years useful · RESIDUAL value?"
 
-N047 · For machines you had a limit of five per cent. For intangible assets the standard says zero. Nobody buys old software from you.
+N047 · For machines, Schedule Two normally caps residual value at five per cent. For intangible assets, A-S twenty-six assumes zero. Nobody buys old software from you.
 
 > 1 C: "RESIDUAL VALUE of an intangible: ZERO"
 
@@ -216,7 +216,7 @@ N049 · And the method? If you cannot say how the benefit is used up, take the s
 
 > 1 C: "METHOD: pattern not clear → STRAIGHT LINE"
 
-N050 · What is the amortisation of one year?
+N050 · Remember: cost thirteen lakh twenty thousand, four years, residual value zero. What is the amortisation of one year?
 
 > 1 C: "13,20,000 ÷ ? = per year?" · H: 12 s
 
@@ -262,7 +262,7 @@ N060 · On land.
 
 > 1 C: "LAND"
 
-N061 · A copyright follows the same rule as a patent. The time of the law, or the time of real use, whichever is shorter, and normally not above ten years.
+N061 · A copyright follows the same rule as a patent: take the shorter of the legal life and the real useful life, and normally not more than ten years.
 
 > 1 C: "COPYRIGHT: shorter of legal and economic life, normally up to 10 years"
 
@@ -364,7 +364,7 @@ N084 · The shorter one.
 
 > 1 C: "the SHORTER"
 
-N085 · And what happens to her own good name?
+N085 · And what happens to the good name she built up herself?
 
 > 1 C: "Her own brand?" · H: 6 s
 

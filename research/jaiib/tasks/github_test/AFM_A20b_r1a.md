@@ -78,7 +78,7 @@ What speaks against it? The rising burden, and the tax.
 
 And for the written down value? The even burden. And it takes away much at the beginning, so when a better model comes after three years, little is left in the book.
 
-Against it, something always stays in the book. And to find the right rate from cost, life and scrap, you need a root, which is not a sum for your basic calculator.
+Against it, something always stays in the book. And to find the exact rate from cost, life and scrap, you need an n-th root formula, which a basic calculator cannot easily do.
 
 Both methods share one weakness. The money in the machine could have earned interest, and neither of them counts that.
 
@@ -106,7 +106,7 @@ Are these two the only methods? No. The accounting standard for fixed assets, AS
 
 It wants only that the method follows the way in which the asset is used up. And it names three. Straight line, diminishing balance, and units of production, where you count what the machine makes.
 
-The textbooks add more. Sum of the years' digits, sinking fund, annuity, machine hour rate. And revaluation for loose tools, where you simply value them again each year.
+Textbooks add a few more names you should recognise: sum of the years' digits, sinking fund, annuity, machine hour rate, and revaluation for loose tools, where you simply value them again each year.
 
 Three of these get a class of their own next, so do not learn them now.
 
@@ -132,7 +132,7 @@ In the first year two thirds of sixty thousand, forty thousand. How much is left
 
 Twenty thousand.
 
-And the depreciation of the second year is two thirds of that.
+And the depreciation of the second year is two thirds of twenty thousand.
 
 How much is it? (pause 11 seconds)
 
@@ -144,7 +144,7 @@ Straight line, ordinary written down value, sum of the digits, double declining.
 
 Double declining balance.
 
-Marimuthu's car came on the first of October. How much of the first year does it carry in the accounts?
+One quick timing reminder before we finish: Marimuthu's car came on the first of October. How much of the first year does it carry in the accounts?
 
 In your own books you count the months. October to March, six months, so half of the yearly amount.
 
@@ -160,7 +160,7 @@ After three years Sankari wants to change from one method to the other. May she?
 
 Yes, if the new method fits the use of the machine better. And what about the three years behind her? They stay as they are.
 
-AS Ten treats the change as a change in an estimate. You go on from today's book value, and only the coming years change. The old rule wanted everything calculated again from the start. That is gone.
+AS Ten treats the change as a change in an estimate. You go on from today's book value, and only the coming years change. The old rule wanted every past year calculated again from the start, but that rule is gone.
 
 Is a change of method corrected in the past years, or only for the future? (pause 8 seconds)
 

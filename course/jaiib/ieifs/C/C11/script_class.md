@@ -18,7 +18,7 @@ N002 · May he do that? Yes. The Reserve Bank gives a bank its licence, it may l
 
 > 1 C: "RBI: gives the LICENCE · INSPECTS · may CANCEL"
 
-N003 · And the first thing he asks for are my three old accounts. So today we follow a bank through its life. Its birth, its yearly duties, a visit, an illness, and the operation.
+N003 · And the first thing he asks for is my three old accounts. So today we follow a bank through its life. Its birth, its yearly duties, a visit, an illness, and the operation.
 
 > 1 C: "1. Licence 2. Yearly duties 3. Inspection 4. When a bank falls ill 5. Co-operative banks"
 
@@ -48,7 +48,7 @@ N009 · Is a year with a loss a reason? By itself, no. The paper likes to put it
 
 > 1 C: "A loss in one year alone: NOT a ground"
 
-N010 · A bank also needs permission for each new branch. And for moving a branch to another town. Across the street in the same town, it may move without asking.
+N010 · A bank also needs permission for each new branch. And for moving a branch to another town. If it only shifts across the street within the same town, it does not need permission.
 
 > 1 C: "SECTION 23: permission for a NEW BRANCH, or moving it to ANOTHER town"
 
@@ -112,7 +112,7 @@ N024 · Then it sends three copies to the Reserve Bank, and it has three months 
 
 > 1 C: "SECTION 31: 3 COPIES to RBI within 3 MONTHS (+ up to 3 more)"
 
-N025 · There is also a rule against taking depositors' money out of the country. Of all that a bank owes in India, its liabilities, it must hold at least seventy-five per cent as assets here in India, measured on the last Friday of each quarter.
+N025 · Alongside yearly filings, section twenty-five stops banks from shifting all local deposits abroad: on the last Friday of each quarter, they must hold at least seventy-five per cent of their Indian liabilities as assets inside India.
 
 > 1 C: "SECTION 25: ASSETS IN INDIA at least 75% of demand and time liabilities, last Friday of every QUARTER"
 
@@ -142,7 +142,7 @@ N031 · Add one more letter, section thirty-five AA, and we are at bad loans. If
 
 > 1 C: "SECTION 35AA: RBI, authorised by the Central Government, directs a bank to start INSOLVENCY against a defaulter"
 
-N032 · And thirty-five AB is for all other stressed loans.
+N032 · And under section thirty-five AB, the Reserve Bank can issue directions to resolve any other stressed assets, even outside insolvency court.
 
 > 1 C: "SECTION 35AB: directions on STRESSED ASSETS"
 
@@ -150,7 +150,7 @@ N033 · And if somebody hides a book from the inspector, or writes a false numbe
 
 > 1 C: "SECTION 46: PENALTIES for false statements, hiding documents"
 
-N034 · And here is one place where the law protects banks directly. A borrower cannot go to a court and ask the judge to reduce the interest rate just because he feels it is too high.
+N034 · And while we are on RBI's powers, remember section twenty-one A protects banks from courts: a borrower cannot ask a judge to cut an interest rate just because he feels it is too high.
 
 > 1 C: "SECTION 21A: a court cannot REOPEN a loan because the bank's interest is too high"
 
