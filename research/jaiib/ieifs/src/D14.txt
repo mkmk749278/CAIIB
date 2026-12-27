@@ -1,0 +1,115 @@
+# D14 · "The shorter road to Dhaka" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: D6.7, D6.9 to D6.14 (ACU; money, credit and capital market links; exposure limits; integrated treasury; contagion).
+- Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026".
+- Story: Tawa Bank, treasury, Bhopal: Mythili, Anusuya, Tarini, Mr Venugopal of the mid office; customers Badri, Nisar. Case: Kathajodi Commercial Bank, Cuttack: Subhasis, Priyadarshini.
+- Greeting / goodbye: fresh for D14.
+===
+## Opening
+Careful with the glass door, it swings. Behind it nobody runs and nobody shouts, although a few hundred crore move here every day. || JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026
+We are in the treasury in Bhopal again, because Badri's wheat goes to Dhaka. I asked whether every bill between neighbours must go through New York. || Wheat to Dhaka: through New York?
+No, it need not. Nine countries of Asia have a club for this. They add up what each owes the others, and only pay the difference. || A club of 9 COUNTRIES: only the DIFFERENCE is paid
+We begin with this club. Then we follow money from the overnight market into loans and shares. And at the end we see how this room protects itself. || 1. The club, ACU 2. Money, loans, shares 3. Two limits 4. Three offices 5. How a crisis spreads
+## The club of nine
+It is the Asian Clearing Union, A-C-U. It was founded in nineteen seventy-four, and its office is in Tehran. || ACU = ASIAN CLEARING UNION, December 1974, TEHRAN
+Its members are central banks. So for India it is the Reserve Bank, not our Tawa Bank. || Members: CENTRAL BANKS
+Which countries? Think of a map. India in the middle, and the neighbours around it. Pakistan, Nepal, Bhutan, Bangladesh, Myanmar. || INDIA · PAKISTAN · NEPAL · BHUTAN · BANGLADESH · MYANMAR
+Then two islands to the south, Sri Lanka and the Maldives. And far in the west, Iran. || SRI LANKA · MALDIVES · IRAN
+Nine in all. Many past questions ask who is not a member. || 9 MEMBERS
+Afghanistan is not in it, although it is close by. Japan is not, China is not, and Indonesia and Iraq are not. || NOT members: AFGHANISTAN · JAPAN · CHINA · INDONESIA · IRAQ
+How does it work? Suppose we owe Bangladesh ninety, and Bangladesh owes us seventy. Then only twenty has to be paid. || 90 − 70 = 20 is paid
+This saves dollars, because less has to move. || SAVES foreign exchange
+They count in Asian Monetary Units. One unit is worth one dollar, one euro or one yen. || ASIAN MONETARY UNIT (AMU): ACU DOLLAR · ACU EURO · ACU YEN, each worth 1 dollar, 1 euro, 1 yen
+But the euro has been suspended since the first of July twenty sixteen. || ACU EURO: SUSPENDED since 1 JULY 2016
+What is the full form of A-C-U? || ACU? || 6
+Asian Clearing Union. || ASIAN CLEARING UNION
+Iran, Afghanistan, Myanmar. Which one is not a member? || Iran · Afghanistan · Myanmar: NOT a member? || 7
+Afghanistan. || AFGHANISTAN
+Which of its units has been suspended? || Suspended unit? || 6
+The ACU euro. || ACU EURO
+How many members are there? || ACU: members? || 6
+Nine. || 9
+## One drop, many rings
+Last time I said that everything begins in the overnight market. Now let us follow one drop. || Start: OVERNIGHT MONEY
+Money becomes scarce this evening. Banks pay more for one night. Then certificates of deposit and commercial papers become costlier too. || CALL, REPO up → CD, CP rates up
+Now the bank itself pays more for its money, so it asks more for loans. The drop has reached the credit market. || → LOAN rates up
+A large company looks at all three. Is a bank loan cheaper, or a commercial paper, or a bond? It takes the cheapest one. So the three prices stay close. || COMPANIES choose: bank LOAN · CP · BOND
+A company bond is priced on top of a government bond. If the government pays seven, a good company pays perhaps seven and three quarters. This extra is the spread. || CORPORATE BOND yield = G-SEC yield + SPREAD: 7% + 0.75% = 7.75%
+Finance companies are part of this chain. They live on bank money. When they get into trouble, the banks feel it. || BANKS ↔ NBFCs: loans, co-lending, securitisation
+And land and houses. When prices rise, people can borrow more on the same house, and prices rise again. When they fall, it works the other way. || ASSET PRICES up → more COLLATERAL → more LOANS, and the reverse
+Then the last ring, foreign exchange. When American rates go up, foreign funds sell Indian shares and buy dollars. The share market and the rupee fall on the same day. || US rates up → foreign funds SELL shares → RUPEE weaker
+Government bonds of ten years pay six and a half per cent. A company's spread is one and a quarter. What does the company pay? || G-Sec 6.5% + spread 1.25% = ? || 9
+Seven and three quarters per cent. || 7.75%
+Foreign funds sell shares worth thousands of crores. What happens to the rupee? || Foreign funds leave: rupee? || 6
+It becomes weaker. || WEAKER
+Overnight money becomes costlier. Will the rates on commercial paper rise or fall? || Overnight rate up: CP rates? || 6
+They rise. || RISE
+## Two limits for foreign money
+The bank buys and sells dollars all day. In the evening something is always left over, too many dollars or too few. This is an open position. || OPEN POSITION: foreign money not yet matched
+And an open position overnight is a risk. While we sleep, the price can move. So there is a limit. || Overnight: the price can move
+The net overnight open position limit may be at most a quarter of the bank's total capital. Total means tier one and tier two together. || NET OVERNIGHT OPEN POSITION LIMIT: at most 25% of TOTAL CAPITAL (Tier 1 + Tier 2)
+The second danger is time. Dollars come in March, but we must pay in May. Such differences are gaps. || GAP: money in and money out on different dates
+All gaps together may be at most six times the total capital. This is the aggregate gap limit. || AGGREGATE GAP LIMIT: at most 6 TIMES total capital
+Do not mix them. The open position is a quarter. The gaps are six times. || 25% ↔ 6 TIMES
+And since March twenty twenty-six there is one more. The open position in rupees against foreign money may be at most a hundred million dollars at the end of the day. || Open position in RUPEE: at most USD 100 MILLION at day end, since March 2026
+Our tier one is eight hundred crore, and tier two is two hundred. How high may the overnight open position be? || Tier 1: 800 · Tier 2: 200 → 25% = ? || 12
+A quarter of a thousand. Two hundred and fifty crore. || 25% × 1,000 = Rs 250 CRORE
+And how high may all the gaps be? || 6 × 1,000 = ? || 8
+Six thousand crore. || Rs 6,000 CRORE
+## One room, three offices
+In the old days a bank had one desk for rupees and another one for dollars, and they hardly spoke. Today both are together. This is an integrated treasury. || INTEGRATED TREASURY: RUPEE desk + FOREX desk under one roof
+Why? If Tarini has too many dollars and too few rupees, she does not have to borrow rupees. She swaps. || FX SWAP: surplus dollars → rupees
+She sells dollars today, and at the same moment agrees to buy them back in a month. So the bank has rupees for one month. || SELL dollars now, BUY back later = rupees for a month
+But in this room there is one iron rule. The person who trades may never write down and settle the same trade. || SEGREGATION OF DUTIES
+So there are three offices. The front office trades. That is Tarini. || FRONT OFFICE: DEALS
+The middle office watches. Mr Venugopal counts how much risk she has, and whether she stays inside her limits. || MID OFFICE: measures RISK, watches LIMITS
+And the back office confirms the trade, pays, and writes the books. || BACK OFFICE: CONFIRMS, SETTLES, ACCOUNTS
+A bank in Singapore once let one man do both, trade and write the books. He hid his losses for years, and the bank fell. || BARINGS, 1995: one person did BOTH
+Who checks whether the dealer keeps to her limits? || Checks the limits? || 6
+The mid office. || MID OFFICE
+Who settles the trade? || Settles the trade? || 6
+The back office. || BACK OFFICE
+Tarini wants to confirm her own trade quickly, because the clerk is ill. Is that allowed? || Dealer confirms her own trade: allowed? || 7
+No, never. || NO
+## How a crisis spreads
+You know the word contagion. But how does the illness really move? There are four ways. || CONTAGION: 4 channels
+One. A lender loses money in one country, and calls back its loans in another. || 1. COMMON LENDER calls back loans
+Two. Somebody needs cash at once, and sells whatever can be sold. That is often a good paper, and so even good things fall. || 2. FIRE SALES of good, liquid assets
+Three. A bank fails, and those who lent to it are in trouble too. || 3. COUNTERPARTY fails
+Four. Fear. Everybody runs because everybody runs, towards gold and dollars. || 4. HERD behaviour, FLIGHT TO SAFETY
+The world has seen it often. In nineteen ninety-seven it began in Thailand, the Asian crisis. Fixed rates, and debts in dollars. || 1997: ASIAN FINANCIAL CRISIS, fixed rates + short-term dollar debt
+In two thousand and eight it was houses in America, bought with loans that could not be paid back. || 2008: GLOBAL FINANCIAL CRISIS, US SUBPRIME home loans
+And from twenty ten the debts of some euro countries. || 2010 to 2012: EUROZONE DEBT CRISIS
+Which crisis began with American home loans? || US home loans: which crisis? || 6
+The one of two thousand and eight. || 2008
+In a panic, do people sell only bad papers? || Panic: only bad papers sold? || 7
+No, they sell the good ones too, because those can be sold. || NO: liquid, good ones too
+## Cuttack, Kathajodi Commercial Bank
+Now let us see whether all this holds at another desk. At Kathajodi Commercial Bank in Cuttack, Subhasis has three export bills, and Priyadarshini has the evening report. || Kathajodi Commercial Bank, Cuttack
+The bills are for Colombo, Yangon and Kabul. Which one cannot go through the Asian Clearing Union? || Colombo · Yangon · Kabul: not through ACU? || 9
+Kabul. Afghanistan is not a member. || KABUL, Afghanistan
+The bank has tier one of two thousand four hundred crore and tier two of six hundred. The open position tonight is six hundred and eighty. Is it inside the limit? || Capital 2,400 + 600 · open position 680: inside? || 15
+Yes. A quarter of three thousand is seven hundred and fifty. || 25% × 3,000 = 750 → YES
+How large may the sum of all gaps be? || 6 × 3,000 = ? || 8
+Eighteen thousand crore. || Rs 18,000 CRORE
+And who in the bank should have made this report, the front office or the mid office? || Risk report: made by? || 7
+The mid office. || MID OFFICE
+## Five questions, the way the paper asks them
+Tarini gives us five minutes at her desk. First. Bhutan, Maldives, Japan. Which one is not in the Asian Clearing Union? || 1. Bhutan · Maldives · Japan: NOT in ACU? || 8
+Japan. || JAPAN
+Second. How many times its capital may a bank's gaps in foreign money be? || 2. Aggregate gap limit? || 7
+Six times. || 6 TIMES
+Third. The net overnight open position, what is its limit? || 3. Net overnight open position limit? || 7
+Twenty-five per cent of total capital. || 25%
+Fourth. In which office does the dealer sit? || 4. The dealer: which office? || 6
+In the front office. || FRONT OFFICE
+Fifth. What is the unit of the Asian Clearing Union called? || 5. ACU: unit of account? || 6
+The Asian Monetary Unit. || ASIAN MONETARY UNIT
+## From memory
+Before we go through the glass door again, turn your back to the screens. Which nine countries are in the club? || M: ACU 1974, Tehran, 9 members, AMU, euro suspended → DROP: overnight → CD, CP → loans → bonds (G-Sec + spread) → shares → rupee → LIMITS: open position 25%, gaps 6 times, USD 100 million → OFFICES: front deals, mid watches, back settles → CONTAGION: lender, fire sale, counterparty, fear · 1997, 2008, 2010 || 16
+India and its five land neighbours in the club, from Pakistan to Myanmar. Then Sri Lanka and the Maldives, and Iran. || INDIA · PAKISTAN · NEPAL · BHUTAN · BANGLADESH · MYANMAR · SRI LANKA · MALDIVES · IRAN
+And the three offices? || Three offices? || 6
+Front, mid and back. || FRONT · MID · BACK
+Mythili, Nisar called again. He is serious now, a hundred and twenty crore from the public. || Nisar: an issue of 120 crore
+May Tawa Bank simply write his prospectus and sell his shares? Or does it need a special licence for that, and from whom? Mind the glass door. || Who may manage a public issue? Whose licence?

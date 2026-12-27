@@ -1,0 +1,116 @@
+# D13 · "One announcement, four prices" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: D6.1 to D6.6, D6.8 (interconnectedness of markets: drivers, benefits, heterogeneity, Indian markets, levels, costs).
+- Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026".
+- Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya; customers Halke, Rukhmini, Nisar. Case: Sahyadri Mercantile Bank, Nashik: Raghav, Meenakshi.
+- Greeting / goodbye: fresh for D13.
+===
+## Opening
+Leave the shutter half down, please. We have twenty minutes before the first customer, and I want the whole branch to hear this. || JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026
+First Halke. His dollars come in three months, and he wants to fix the price today. Yes, he can. It is called a forward, and the bank tells him today how many rupees he will get. || Halke: a FORWARD fixes the price today
+It is no gift. The price contains the difference between the interest in India and the interest in America. So his dollar price depends on interest rates. || FORWARD PRICE = spot + INTEREST DIFFERENCE
+And this is our whole class. No market is alone. On the fourth of December the Reserve Bank raised one rate, and before lunch four prices had moved in this branch. || One rate, FOUR prices
+Let us see how the markets are linked, what linked them, what is good about it, what is dangerous, and why they are still not all the same. || 1. The links 2. What built them 3. Benefits 4. Dangers 5. Still different 6. How far?
+## What does linked mean?
+Which four prices moved? Banks borrowed from each other at a higher rate. Bonds fell. Nisar's loan became costlier. And Rukhmini's share went down a little. || CALL MONEY · BONDS · LOANS · SHARES
+This is what interconnectedness means. The markets for money, bonds, loans, shares and foreign exchange are linked, so what happens in one is soon felt in the others. || INTERCONNECTEDNESS: money, debt, credit, equity and forex markets move each other
+Four things link them. The same banks and funds work in all of them. They use the same benchmark rates. Money moves to wherever it earns more. And they share the same payment systems. || LINKS: same PARTICIPANTS · same BENCHMARKS · ARBITRAGE · same PAYMENT SYSTEMS
+Where does it begin? In the overnight money market, where the Reserve Bank sets its rate. From there it moves outwards. || START: OVERNIGHT MONEY MARKET, RBI's policy rate
+One of these links is asked again and again, bonds and shares. When bond yields rise, share prices usually fall. || BOND YIELDS UP → SHARE PRICES usually DOWN: INVERSE relation
+Why? A safe bond now pays more, so people want fewer shares. And the future profits of a company are worth less today when the interest rate is higher. || Safe bonds pay more · future profits are worth less today
+The repo rate goes up. Which market feels it first, shares or overnight money? || Repo rate up: felt first in? || 7
+Overnight money. || OVERNIGHT MONEY MARKET
+Bond yields rise sharply. What do share prices usually do? || Bond yields rise: share prices? || 6
+They fall. || FALL: inverse relation
+Is interconnectedness only about links between countries? || Only between countries? || 7
+No, also between the markets inside one country. || NO: inside a country too
+## What brought them together?
+Forty years ago in India these markets were like separate rooms with closed doors. Three things opened the doors. || 3 DRIVERS
+First, the rules were loosened. Before the reforms the authorities fixed most interest rates. Since then the market finds most of them. || 1. DEREGULATION: interest rates set by the MARKET
+In nineteen ninety-seven the government stopped covering its needs automatically with special treasury bills from the Reserve Bank. Since then it gets only short advances, Ways and Means Advances. || 1997: ad hoc T-bills ended → WAYS AND MEANS ADVANCES
+In two thousand came the Liquidity Adjustment Facility. That is the Reserve Bank's tool for repo and reverse repo. || 2000: LIQUIDITY ADJUSTMENT FACILITY (LAF)
+Second, technology. The clearing house CCIL came in two thousand one, and the bond screen NDS-OM in two thousand five. Money and papers move in minutes. || 2. TECHNOLOGY: CCIL 2001 · NDS-OM 2005 · RTGS, SWIFT
+Third, large investors. A fund from Singapore buys shares in the morning, bonds at noon, and dollars in the evening. One pair of hands, three markets. || 3. INVESTORS and capital flows across markets
+And one change you see at our own counter. Nisar's loan follows the repo rate directly. This is the external benchmark lending rate. || EXTERNAL BENCHMARK LENDING RATE (EBLR): loan linked to the REPO RATE
+Older loans follow the bank's own cost of money, M-C-L-R. They move too, but more slowly. || MCLR = MARGINAL COST OF FUNDS BASED LENDING RATE: INTERNAL, slower
+Which one follows a rate change faster, EBLR or MCLR? || Faster: EBLR or MCLR? || 7
+The external benchmark rate. || EBLR
+What replaced the automatic treasury bills in nineteen ninety-seven? || Ad hoc T-bills replaced by? || 8
+Ways and Means Advances. || WAYS AND MEANS ADVANCES
+## What is good about it?
+First, the Reserve Bank turns one tap, and water comes out in every room. Its rate reaches loans and bonds quickly. This is called transmission. || BETTER MONETARY TRANSMISSION
+Second, savings find the best use. A teacher in Kochi can pay for a factory in Gujarat. That makes loans cheaper. || SAVINGS go to the best use · LOWER cost of capital
+Third, prices are fairer, because many people look at them and every piece of news is in them quickly. || Better PRICE DISCOVERY, more LIQUIDITY
+And fourth, you can spread your risk over many places. || DIVERSIFICATION of risk
+But careful. Spread does not mean gone. Linked markets do not remove risk, they pass it on. || TRAP: risk is spread, not removed
+Do linked markets help the Reserve Bank, or do they weaken its policy? || Linked markets: help transmission or weaken it? || 7
+They help. Its rate gets through faster. || HELP
+More trade between countries. Is that a benefit or a cost of linked markets? || Expanding trade: benefit or cost? || 6
+A benefit. || BENEFIT
+## And what is dangerous?
+If the rooms have open doors, smoke moves too. A crisis in one country reaches the others quickly. This is contagion. || CONTAGION: a crisis spreads
+Prices jump more, because money comes in fast and goes out fast. The rupee feels this first. || VOLATILITY of prices, exchange rate, capital flows
+And a central bank loses a little of its freedom. This idea is called the impossible trinity. || IMPOSSIBLE TRINITY
+Think of three wishes. A fixed exchange rate, free movement of capital, and an interest rate that we choose ourselves. A country can have only two of them. || Only 2 of 3: FIXED EXCHANGE RATE · FREE CAPITAL MOVEMENT · INDEPENDENT MONETARY POLICY
+Take an example. The rate is fixed, and money may move freely. If we make interest lower than America, everybody takes the money out, and the fixed rate breaks. || Fixed rate + free capital → own interest rate impossible
+Then there is a bank so linked with others that its fall would pull them down. We say, too interconnected to fail. || TOO INTERCONNECTED TO FAIL
+To look at one bank is microprudential. To look at the whole system is macroprudential, and against these dangers you need the second. || MICROPRUDENTIAL: one bank · MACROPRUDENTIAL: the whole SYSTEM
+Extra capital for the very large banks, and a buffer that is filled in good years. Such rules protect the system. || Extra capital for systemically important banks · countercyclical buffer · exposure limits
+How many of the three wishes can a country have at the same time? || Impossible trinity: how many of 3? || 6
+Two. || 2 of 3
+Extra capital for very large banks. Is this microprudential or macroprudential? || Extra capital for very large banks: micro or macro? || 8
+Macroprudential. || MACROPRUDENTIAL
+A crisis in one country spreads to its neighbours. What do we call this? || A crisis spreads: called? || 6
+Contagion. || CONTAGION
+## Still not the same
+If everything is linked, why is a loan in Tokyo so much cheaper than one in Itarsi? Because markets are still different. The exam calls this heterogeneity. || HETEROGENEITY: markets remain DIFFERENT
+Countries have different laws, taxes and accounting rules. And people do not like risk equally. || Different LAWS, TAXES, ACCOUNTING, RISK APPETITE
+Moving money costs something, not everybody has the same information, and some countries limit how much may leave. || TRANSACTION COSTS · unequal INFORMATION · CAPITAL CONTROLS
+In India you see it too. Government bonds are traded all day. Company bonds are often not traded for weeks. || INDIA: G-Secs LIQUID · corporate bonds less liquid
+And a village moneylender lives in a different world. || Informal rural credit: hardly linked
+Which market in India is more liquid, government bonds or company bonds? || More liquid: G-Secs or company bonds? || 6
+Government bonds. || GOVERNMENT SECURITIES
+Name one reason why prices in two countries do not become equal. || One reason why prices stay different? || 8
+Taxes, laws, costs, or limits on capital. || TAXES · LAWS · COSTS · CAPITAL CONTROLS
+## How far does it go?
+There are three levels. The first is one market in many places. Call money costs the same in Mumbai and Kolkata. This is horizontal. || 1. HORIZONTAL: SAME market, different places
+The second is between different markets in one country, for example call money and bonds. This is vertical. || 2. VERTICAL: DIFFERENT markets in one country
+The third is between countries. First a region, like the euro countries, and then the whole world. || 3. REGIONAL and GLOBAL: between countries
+How do you measure it between countries? With an old rule. If money can move freely, you should earn the same everywhere after the change of currency. || PARITY: equal return after changing the currency
+If you fix the exchange rate with a forward, it is covered interest parity. This is what sits inside Halke's price. || COVERED INTEREST PARITY: WITH a forward
+If you do not fix it and simply trust your forecast, it is uncovered. || UNCOVERED INTEREST PARITY: WITHOUT a forward, expected rate
+And if it holds even after inflation is taken out, it is real interest parity. || REAL INTEREST PARITY: after inflation
+Two economists, Feldstein and Horioka, found something strange. Countries that save much also invest much at home. So money does not travel as freely as we think. || FELDSTEIN-HORIOKA: domestic SAVING and INVESTMENT move together
+Call money in Mumbai and Kolkata has the same price. Horizontal or vertical? || Same market, two cities: horizontal or vertical? || 7
+Horizontal. || HORIZONTAL
+Which parity uses a forward contract? || Parity with a forward contract? || 6
+Covered interest parity. || COVERED
+## Nashik, Sahyadri Mercantile Bank
+Now let us test this on a bad morning in Nashik. At Sahyadri Mercantile Bank, Raghav looks at the news, and Meenakshi has three grape farmers in front of her. || Sahyadri Mercantile Bank, Nashik
+American yields went up overnight, and foreign funds are selling Indian shares and taking dollars home. Does the rupee become stronger or weaker? || Foreign funds sell and leave: the rupee? || 9
+Weaker. They all need dollars. || WEAKER
+Is this good or bad for the farmers, who export grapes and are paid in dollars? || Exporters, paid in dollars: good or bad? || 8
+Good for them. Each dollar gives them more rupees. || GOOD: more rupees for a dollar
+Meenakshi's borrower has a loan linked to the repo rate. The Reserve Bank has changed nothing today. Does his rate move? || Loan linked to the repo rate, repo unchanged: moves? || 9
+No, only when the repo rate moves. || NO
+And which word does Raghav use for trouble that came from America in one night? || Trouble from abroad in one night? || 6
+Contagion. || CONTAGION
+## Five questions, the way the paper asks them
+I can hear people outside. So quickly, five. First. When bond yields rise, share prices usually fall. Is this relation direct or inverse? || 1. Yields and shares: direct or inverse? || 6
+Inverse. || INVERSE
+Second. Which of these is a cost, better price discovery or higher volatility? || 2. A cost: price discovery or volatility? || 7
+Higher volatility. || VOLATILITY
+Third. Fixed rate, free capital, and what is the last part of the impossible trinity? || 3. Impossible trinity: the third part? || 9
+An independent monetary policy. || INDEPENDENT MONETARY POLICY
+Fourth. Different laws and taxes keep markets different. What is the exam's word for it? || 4. Markets remain different: the word? || 8
+Heterogeneity. || HETEROGENEITY
+Fifth. Which rule looks at the whole system, microprudential or macroprudential? || 5. The whole system: micro or macro? || 6
+Macroprudential. || MACROPRUDENTIAL
+## From memory
+One minute more, with eyes closed. What links the markets, and what comes with it? || M: LINKED MARKETS: money, debt, credit, equity, forex → LINKS: participants, benchmarks, arbitrage, payment systems → DRIVERS: deregulation, technology, investors → BENEFITS: transmission, cheaper capital, price discovery → COSTS: contagion, volatility, impossible trinity 2 of 3 → DIFFERENT: laws, taxes, costs → LEVELS: horizontal, vertical, global; covered parity uses a forward || 14
+The same participants, the same benchmarks, arbitrage and payment systems. It brings faster transmission, and it also brings contagion. || LINKS → TRANSMISSION and CONTAGION
+And what can a country never have all at once? || Impossible trinity: all three? || 9
+A fixed exchange rate, free capital, and its own interest rate. || FIXED RATE · FREE CAPITAL · OWN POLICY
+Badri has a new buyer for his wheat, a mill in Dhaka. The bill is in dollars. || Wheat to Dhaka, in dollars
+Must every such bill between neighbours really go through New York? Or is there a shorter road? Now pull the shutter up, they are knocking. || Dhaka and India: must every bill go through New York?
