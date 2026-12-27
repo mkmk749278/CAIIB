@@ -52,7 +52,7 @@ N010 · Those who give money, families, funds, insurers, and investors from abro
 
 > 1 C: "INVESTORS: households, mutual funds, insurers, pension funds, foreign investors"
 
-N011 · And between them the brokers, and above them the watchmen from the last classes.
+N011 · Between them sit the brokers, and above them sit the regulators, like the Reserve Bank and SEBI, that we met in earlier classes.
 
 > 1 C: "INTERMEDIARIES: brokers, dealers · REGULATORS: RBI, SEBI, IRDAI, PFRDA"
 
@@ -82,7 +82,7 @@ N017 · The shouting on the floor became a screen. The paper share became an ent
 
 > 1 C: "SCREEN-BASED TRADING · DEMATERIALISATION"
 
-N018 · And the government stopped printing money for itself by short papers without a limit, the ad hoc treasury bills. Since April ninety-seven it gets only small advances for a few weeks, the ways and means advances.
+N018 · The government also stopped borrowing without limit through ad hoc treasury bills, which meant printing money. Since April nineteen ninety-seven, it only gets temporary short-term advances, called ways and means advances.
 
 > 1 C: "AD HOC TREASURY BILLS ended → WAYS AND MEANS ADVANCES, April 1997"
 
@@ -124,7 +124,7 @@ N027 · Over one year it is the capital market, shares and long bonds. There it 
 
 > 1 C: "CAPITAL MARKET: over 1 YEAR, shares and bonds · SEBI"
 
-N028 · On the left side lie these papers. Treasury bills, by which the government borrows for ninety-one, a hundred and eighty-two, or three hundred and sixty-four days.
+N028 · On the left, the short-term side, lie these papers. Treasury bills, by which the government borrows for ninety-one, a hundred and eighty-two, or three hundred and sixty-four days.
 
 > 1 C: "TREASURY BILLS: Government of India, 91 · 182 · 364 days, no interest coupon, sold below face value"
 
@@ -198,7 +198,7 @@ N045 · And a third way to sort them: on an exchange everything is standardised,
 
 > 1 C: "EXCHANGE-TRADED: standard contracts, central counterparty"
 
-N046 · Over the counter, OTC, two people agree by themselves, and it is made to measure.
+N046 · Over the counter, or OTC, two sides agree directly with each other, and the deal is custom-made for them.
 
 > 1 C: "OVER THE COUNTER (OTC): two parties, made to measure"
 
@@ -244,7 +244,7 @@ N056 · A financial market can do two things more: it can pass on risk to somebo
 
 > 1 C: "5. RISK TRANSFER"
 
-N057 · And when the Reserve Bank changes its rate, the market carries this into every loan.
+N057 · And when the Reserve Bank changes its policy rate, the market passes that change along into every loan rate.
 
 > 1 C: "6. TRANSMITS the Reserve Bank's policy rate"
 

@@ -28,6 +28,7 @@ For her there is Stand-Up India. Here it does not matter how new the idea is. It
 So keep the two apart by the question that they ask. Startup asks, is the idea new? Stand-Up asks, who is the owner? || START-UP: is the IDEA new? · STAND-UP: who is the OWNER?
 The loan is between ten lakh and one crore rupees. || Loan: from Rs 10 LAKH to Rs 1 CRORE
 And every branch of a bank has a duty. At least one such loan to somebody from a scheduled caste or tribe, and at least one to a woman. Yes, our little branch too. || Per bank BRANCH: at least one SC / ST borrower and at least one woman
+Stand-Up India began on the fifth of April twenty sixteen. The new firm may make things, offer a service, trade, or do work close to farming. || STAND-UP INDIA: 5 APRIL 2016 · manufacturing, services, trading, activities allied to agriculture
 Only one condition concerns the project. It must be the first business of her life. If you build on an empty green meadow, it is called a greenfield project. || GREENFIELD: the first venture · manufacturing, services, trade, or work allied to farming
 And if Tahira has partners? Then at least fifty-one per cent must belong to the woman, or to the person from the scheduled caste or tribe. || Company or partnership: at least 51% held by them
 She has seven years to pay back. And for the first year and a half she may wait, until the machines run. Such a waiting time is called a moratorium. || Repayment up to 7 YEARS · MORATORIUM up to 18 months
@@ -46,6 +47,7 @@ Six and a half. Listen well here, because many people learn that the subsidy is 
 But cheap money alone does not save a craft. Kashibai's weavers sit in thirty villages, and each buys yarn alone and sells alone. What if they did it together? || 30 villages, each one alone
 Then they could have one dye house for all, and one good designer. Such a group in one place, with the same craft, is called a cluster. || CLUSTER: many small units of the same craft, together
 The scheme that builds such clusters is called SFURTI. In Hindi the word means energy. The R in the middle stands for regeneration, new life for traditional industries. || SFURTI = SCHEME OF FUND FOR REGENERATION OF TRADITIONAL INDUSTRIES
+The money goes to three kinds of help. Soft help, that means training and design. Hard help, that means a common workshop with machines. And thematic help, that means a brand and marketing for many clusters together. || SFURTI: SOFT (training, design) · HARD (common facility, machines) · THEMATIC (brand, marketing)
 It belongs to the ministry for small industry, and works for handicrafts, khadi, bamboo, honey. || Ministry of MSME · KVIC · training, common facilities, markets
 A question says, SFURTI is a fund for new technology companies. What is wrong in it? || "SFURTI: a fund for technology startups"? || 6
 It is for the old crafts, and it brings them into clusters. || Traditional industries and artisans, in CLUSTERS
@@ -63,10 +65,13 @@ MSE-CDP, because it is something common for a cluster. || MSE-CDP
 Behind many of these schemes sits one institution: SIDBI, the bank for small industry. It runs the startup fund of funds, stands behind the credit guarantee, and also has three tools of its own. || SIDBI = SMALL INDUSTRIES DEVELOPMENT BANK OF INDIA
 The first is a portal, Udyami Mitra. Mitra is a friend. A small firm can look at loans from many banks there, compare them, and somebody helps with the papers. Past papers have asked for this portal more than forty times. || UDYAMI MITRA: SIDBI's portal · credit from many lenders + handholding
 Udyam and Udyami Mitra sound like brothers, but they are not. Udyam is the register, from the ministry. Udyami Mitra is the helper, from SIDBI, and it is optional. || UDYAM = register (ministry) · UDYAMI MITRA = help with loans (SIDBI), not compulsory
+The paper names two more portals beside it. P-S-B Loans in fifty-nine minutes gives a first yes from a bank in under an hour. And Jan Samarth is the government's one portal for loans under its schemes. || PSB LOANS IN 59 MINUTES: approval in principle · JAN SAMARTH: government's portal for credit-linked schemes
 The second is an app, GST Sahay. A micro firm sells goods and writes a bill with GST. The app sees the bill, and lends money against it, on the phone and without paper. || GST SAHAY: SIDBI's app · small loans against INVOICES · for MICRO enterprises
+Two systems work behind the app. Account aggregators bring the data of the firm, if it agrees. And OCEN, the open credit enablement network, connects lenders and apps. || behind it: ACCOUNT AGGREGATOR (data, with consent) · OCEN = OPEN CREDIT ENABLEMENT NETWORK
 It is like a tap. You open it when you need water, and not for the whole year. That is why they say, on tap. || "On tap": a small amount, whenever a bill needs it
 And the third has a friendly name, SMILE. SIDBI Make in India soft loan fund. Soft, because you pay back late and gently. || SMILE = SIDBI MAKE IN INDIA SOFT LOAN FUND for MSMEs
 You get up to ten years to repay, with a moratorium of up to three years. The minimum loan is ten lakh for machines, and twenty-five lakh for everything else. || Up to 10 years, moratorium up to 36 months · from Rs 10 lakh (equipment) or Rs 25 lakh (others)
+SMILE is meant above all for the twenty-five sectors of the Make in India campaign. || SMILE: focus on the 25 MAKE IN INDIA sectors
 Why does a firm need this? A bank lends only if the owner also brings a part. If his part is too small, the soft loan fills the gap. || It fills the gap in the owner's own money (quasi-equity)
 But watch out for a trap. There is another SMILE, from another ministry, and it helps transgender persons and people who beg. The same name, and quite different people. || The other SMILE: Ministry of Social Justice: marginalised persons
 Three situations at the counter. A tailor wants to compare the offers of five banks. A shop wants money today against a bill with GST. A factory needs a gentle loan for ten years. Which of SIDBI's three does each of them need? || Compare banks · money against a bill · a gentle long loan || 12
@@ -74,6 +79,7 @@ Udyami Mitra, GST Sahay and SMILE. || UDYAMI MITRA · GST SAHAY · SMILE
 ## The lion
 All these firms make something in this country, and that has a name and a picture too. A lion made of cog wheels. Make in India, from September twenty fourteen. || MAKE IN INDIA: 25 September 2014
 Its aim is that the world designs and builds its goods here. And the campaign rests on four pillars that are all new. || Aim: a global hub for design and manufacturing
+Factories shall also grow to a quarter of all that the country produces, twenty-five per cent of the GDP. || goal: MANUFACTURING = 25% of GDP
 New processes, so that you do not need forty stamps to open a factory. New infrastructure, that means roads, ports and industrial areas. || 1. NEW PROCESSES (ease of doing business) · 2. NEW INFRASTRUCTURE
 New sectors, some that foreigners could not enter before. And a new mindset. The officer helps the businessman, and no longer sits on his file. || 3. NEW SECTORS · 4. NEW MINDSET: government as a helper
 The best known result is in your hand. Almost every phone that is used in India is now made in India. || 99.2% of the mobile phones used in India are made here

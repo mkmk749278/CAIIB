@@ -36,7 +36,7 @@ N006 · A venture capital fund must have at least twenty crore in each scheme. T
 
 > 1 C: "CORPUS: at least Rs 20 CRORE per scheme"
 
-N007 · A fund that wants to do social good needs only five.
+N007 · A fund that wants to do social good needs only five crore.
 
 > 1 C: "SOCIAL IMPACT FUND: Rs 5 CRORE"
 
@@ -48,7 +48,7 @@ N009 · And the fund must put at least seventy-five per cent of its money into y
 
 > 1 C: "At least 75% in UNLISTED shares of young companies (old: two thirds)"
 
-N010 · Now a warning, because old questions print old numbers. The rules of ninety-six said, five crore for the fund and five lakh for the investor.
+N010 · Now a warning, because old questions still print old numbers. The rules of nineteen ninety-six said five crore for the fund and five lakh for the investor.
 
 > 1 C: "OLD, 1996: corpus Rs 5 crore · investor Rs 5 lakh"
 
@@ -102,7 +102,7 @@ N022 · Most often it takes preference shares that must become equity later. So 
 
 > 1 C: "2. COMPULSORILY CONVERTIBLE PREFERENCE SHARES: most used"
 
-N023 · There are also debentures that must be converted.
+N023 · There are also debentures, that is loan papers of the company, that must be converted into shares.
 
 > 1 C: "3. COMPULSORILY CONVERTIBLE DEBENTURES"
 
@@ -190,7 +190,7 @@ N043 · And the fifth is the sad way, liquidation, where the company is closed a
 
 > 1 C: "5. LIQUIDATION, write-off"
 
-N044 · If the options are public issue, merger and buyback, then all of them are right.
+N044 · If an exam question lists public issue, merger and buyback as exit routes, all of them are right.
 
 > 1 C: "TRAP: "all of these" is often RIGHT"
 
@@ -244,7 +244,7 @@ N056 · Category three may borrow in order to bet more, and trade with derivativ
 
 > 1 C: "CATEGORY III: HEDGE FUNDS, may use LEVERAGE and derivatives"
 
-N057 · One and two may not borrow, only for a short time when money is late.
+N057 · Categories one and two may not borrow, except for a short time to meet temporary funding gaps.
 
 > 1 C: "I and II: no leverage, except temporary"
 

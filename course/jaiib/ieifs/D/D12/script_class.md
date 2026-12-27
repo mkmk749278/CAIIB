@@ -102,7 +102,7 @@ N022 · Capital account payments are the other way round. They are restricted, u
 
 > 1 C: "CAPITAL: RESTRICTED unless permitted"
 
-N023 · Mr Bakshi imports a kiln from Italy. He pays through his bank, for example with a letter of credit. That is a current account payment.
+N023 · Mr Bakshi imports a kiln from Italy and pays through his bank, for example using a bank payment promise called a letter of credit. That is a current account payment.
 
 > 1 C: "IMPORT of goods: current account · pay by LETTER OF CREDIT through an authorised bank"
 
@@ -156,7 +156,7 @@ N035 · What does Dr Bhavna have to bring? Her PAN, and the form for sending mon
 
 > 1 C: "NEEDED: PAN and FORM A2"
 
-N036 · One paper in the options is wrong. The certificate for money that came in from abroad, the foreign inward remittance certificate. She is sending money out, so she does not need it.
+N036 · One document that exam options often try to trick you with is the foreign inward remittance certificate, which is only for money coming in from abroad. She is sending money out, so she does not need it.
 
 > 1 C: "NOT needed: FOREIGN INWARD REMITTANCE CERTIFICATE (that is for money coming IN)"
 
@@ -264,7 +264,7 @@ N061 · The customer sees the market price of the dollar in rupees and can place
 
 > 1 C: "Any BANK CUSTOMER · approval by his RELATIONSHIP BANK · no licence needed"
 
-N062 · He can choose the day. Cash, tom, spot, and also a forward for up to thirteen months.
+N062 · He can choose the settlement day: cash for today, tom for tomorrow, spot for two working days later, and also a forward for up to thirteen months.
 
 > 1 C: "CASH · TOM · SPOT · FORWARD up to 13 MONTHS"
 
@@ -284,7 +284,7 @@ N066 · And the charge? Nothing up to fifty thousand dollars a day. Above that, 
 
 > 1 C: "CHARGE: ZERO up to USD 50,000 a day · above: 0.0004%"
 
-N067 · Since October twenty twenty-five it is also connected with Bharat Connect. So people can reach it from a payment app.
+N067 · Since October twenty twenty-five it is also connected with the Bharat Connect payment network, so people can reach it from a payment app.
 
 > 1 C: "Linked with BHARAT CONNECT, October 2025"
 

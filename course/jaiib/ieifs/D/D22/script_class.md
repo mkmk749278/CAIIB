@@ -98,7 +98,7 @@ N021 · Then the buyers. Large companies, public sector undertakings, and govern
 
 > 1 C: "BUYERS: COMPANIES · PUBLIC SECTOR UNDERTAKINGS · GOVERNMENT departments"
 
-N022 · And the financiers, who give the money. Banks and factoring companies. Not only banks, please.
+N022 · And the financiers who provide the money: both banks and factoring companies, not only banks.
 
 > 1 C: "FINANCIERS: BANKS · NBFC-FACTORS and others RBI permits"
 
@@ -172,7 +172,7 @@ N039 · Why so cheap for a small tailor? Because they look at who has to pay, an
 
 > 1 C: "Rate depends on the BUYER's credit, not on the small seller's"
 
-N040 · Step four. Rehana chooses the best bid. The next working day the money is in her account.
+N040 · Step four: Rehana picks the best bid, and on the next working day the money reaches her account.
 
 > 1 C: "4. SELLER CHOOSES → money on T+1"
 
@@ -250,7 +250,7 @@ N058 · The guidelines of twenty fourteen had one more rule, and it is still ask
 
 > 1 C: "GUIDELINES 2014: NON-PROMOTER at most 10% each"
 
-N059 · The owners must be honest people with a good record, and the Reserve Bank can ask SEBI, the C-B-I and the Enforcement Directorate about them.
+N059 · The owners must be honest people with a clean record, and the Reserve Bank can check their background with SEBI, the C-B-I, and the Enforcement Directorate.
 
 > 1 C: "Promoters FIT AND PROPER · RBI may ask SEBI, CBI, ED"
 
@@ -262,11 +262,11 @@ N061 · And the platform itself takes no risk. It brings people together, it doe
 
 > 1 C: "The platform takes NO credit risk"
 
-N062 · If the applicant is already under another regulator, it needs a No Objection Certificate, or NOC, and then has forty-five days to apply.
+N062 · If the applicant is already regulated by another body, it needs a No Objection Certificate, or NOC, and then has forty-five days to apply to the Reserve Bank.
 
 > 1 C: "Under another regulator: NO OBJECTION CERTIFICATE, then apply within 45 DAYS"
 
-N063 · A company has twenty crore of net worth. Is that enough?
+N063 · Suppose a company wants to run a TReDS platform and has twenty crore of net worth. Is that enough?
 
 > 1 C: "Net worth 20 crore: enough?" · H: 6 s
 

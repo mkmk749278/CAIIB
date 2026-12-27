@@ -78,7 +78,7 @@ N016 · Look at what the red pencil finds. A purchase for five hundred and ninet
 
 > 1 C: "590 written as 950: a TRANSPOSITION → commission"
 
-N017 · The sales book was added up wrongly, five hundred too much. In the exam, too much is overcast, and too little is undercast.
+N017 · Or the sales book was added up five hundred too high. In the exam, adding too high is called overcast, and adding too low is called undercast.
 
 > 1 C: "Total too high = OVERCAST · too low = UNDERCAST → commission"
 
@@ -220,7 +220,7 @@ N050 · The fourth stands alone. An error of principle is not clerical.
 
 > 1 C: "ERROR OF PRINCIPLE: NOT clerical"
 
-N051 · You also hear of one-sided and two-sided errors. One-sided means that only one account is wrong, and the list differs. Two-sided means that two accounts are wrong or nothing was entered at all, and the list agrees.
+N051 · You also hear of one-sided and two-sided errors. One-sided means only one account is affected, so the trial balance differs. Two-sided means two accounts are affected, or nothing was entered at all, so it still agrees.
 
 > 1 C: "ONE-SIDED: one account wrong → DIFFERS · TWO-SIDED → AGREES"
 
@@ -304,7 +304,7 @@ N070 · Step four. Divide it by nine. If it goes evenly, look for changed digits
 
 > 1 C: "4. ÷ 9: TRANSPOSITION or SLIDE"
 
-N071 · Step five. Only now go back into the books. Check the balances of the accounts, the totals of the day books, and at last each posting.
+N071 · Step five. Only now go back into the books. Check the balances of the accounts, the totals of the day books such as the sales and purchases books, and at last each posting.
 
 > 1 C: "5. Ledger BALANCES → TOTALS of the day books → POSTINGS"
 

@@ -17,13 +17,13 @@ The primary dealer is such a doctor for government bonds. The Reserve Bank broug
 The first duty. At each auction the dealer promises to take a part, even if nobody else bids. That is underwriting. || DUTY 1: UNDERWRITE the auctions
 The second duty. After the auction it always names two prices, one for buying and one for selling. So everybody can come and go. That is a market maker. || DUTY 2: two-way prices, MARKET MAKER
 Who regulates them? The Reserve Bank, not SEBI. || REGULATOR: RBI, not SEBI
-There are two kinds. Some are companies of their own, the standalone primary dealers. By law they are non-banking finance companies, and under RBI's layer rules they always sit in the middle layer. || STANDALONE PRIMARY DEALER (SPD) = NBFC, always MIDDLE LAYER
+There are two kinds. Some are companies of their own, the standalone primary dealers. By law they are non-banking finance companies, and under RBI's size-and-risk grouping called the layer rules, they always sit in the middle layer. || STANDALONE PRIMARY DEALER (SPD) = NBFC, always MIDDLE LAYER
 And some are a department in a bank. || BANK primary dealer: a DEPARTMENT of a bank
 A company of its own needs a net owned fund of a hundred and fifty crore. If it does other business too, such as company bonds, it needs two hundred and fifty. || SPD: net owned fund Rs 150 CRORE (core) · Rs 250 CRORE (with other business)
 Its capital must be at least fifteen per cent of its risk-weighted assets. || Capital ratio (CRAR): 15%
 And at least half of all that it invests must be in government bonds, on every single day. || At least 50% of investments in GOVERNMENT SECURITIES, at any time
 A bank needs more. A net owned fund of a thousand crore, a capital ratio of nine per cent, net bad loans under three per cent, and three years of profit. || BANK: net owned fund Rs 1,000 CRORE · CRAR 9% · net NPA under 3% · profit for 3 YEARS
-The last yes comes from a department with a long name, the Internal Debt Management Department of the Reserve Bank. || Final permission: INTERNAL DEBT MANAGEMENT DEPARTMENT (IDMD), RBI
+The final approval comes from a department with a long name, the Internal Debt Management Department of the Reserve Bank. || Final permission: INTERNAL DEBT MANAGEMENT DEPARTMENT (IDMD), RBI
 What may such a dealer not do? Take deposits from the public. || NOT allowed: PUBLIC DEPOSITS
 You remember how much it may borrow in call money, two hundred and twenty-five per cent of its net owned fund. || Call and notice money: up to 225% of net owned fund
 Since which year do we have primary dealers? || Primary dealers since? || 6
@@ -36,9 +36,9 @@ The Reserve Bank. || RBI
 If two traders in Mumbai say, we do it as always, somebody must have written down what that means. || Who writes the customs of the market?
 For bonds, for the money market and for derivatives it is FIMMDA, the Fixed Income Money Market and Derivatives Association of India. || FIMMDA = FIXED INCOME MONEY MARKET AND DERIVATIVES ASSOCIATION OF INDIA
 It is a club of banks, dealers, insurers and public institutions. It started on the third of June, nineteen ninety-eight. || Since 3 JUNE 1998 · banks, primary dealers, insurers, financial institutions
-It makes standard papers and good habits. But it is not a government body, and it cannot punish by law. || Voluntary, SELF-REGULATORY · NOT a statutory regulator
+It prepares standard contract formats and market practices that members agree to follow. But it is not a government body, and it cannot punish by law. || Voluntary, SELF-REGULATORY · NOT a statutory regulator
 Two questions about dates. FIMMDA is older than FEMA, the foreign exchange act, by one year. || FIMMDA 1998 → FEMA 1999
-And FEDAI, which sounds alike, is the club for foreign exchange, and forty years older. || FEDAI: foreign exchange, 1958
+And FEDAI, which sounds similar, is the association for foreign exchange dealers, and it is forty years older than FIMMDA. || FEDAI: foreign exchange, 1958
 Earlier it also published the daily rates of the market. For the main ones this is done today by another company, FBIL, Financial Benchmarks India. FIMMDA still publishes the extra margin on company bonds. || Benchmarks (MIBOR, G-Sec yields): now FBIL · corporate bond spreads: FIMMDA
 Is FIMMDA a regulator by law, like SEBI? || FIMMDA: regulator by law? || 6
 No, it is an association. || NO: SELF-REGULATORY ASSOCIATION
@@ -54,7 +54,7 @@ He can hold it alone or with his wife, and he can name two people who get it aft
 Who may open one? Only individual persons, including an Indian living abroad. A company may not. || INDIVIDUALS, also eligible NRIs · NO companies
 And there are four things on the shelf. Treasury bills, bonds of the centre, bonds of the States, and sovereign gold bonds. || BUY: T-BILLS · DATED G-SECS · STATE SECURITIES · SOVEREIGN GOLD BONDS
 Not the bonds of a company, even if it is the best one in the country. || NOT corporate bonds
-New ones he orders at the auction, without naming a price. The Reserve Bank takes his order. Old ones he buys on NDS-OM. || AUCTION: non-competitive bid, taken by RBI · old bonds: NDS-OM
+New ones he orders at the auction without quoting a price, accepting whatever price the auction sets. Old ones he buys on RBI's online trading screen, NDS-OM. || AUCTION: non-competitive bid, taken by RBI · old bonds: NDS-OM
 What does the Reserve Bank take each year for the account? || Yearly fee? || 6
 Nothing. || ZERO
 Mr Bakshi wants to open one for his tile company. Can he? || For a company? || 6
@@ -68,7 +68,7 @@ So both move together. If the government must pay more, the company must pay mor
 And if two traders deal in such a bond, they must report it to the exchange within fifteen minutes. || Trades reported within 15 MINUTES, to stock exchanges
 May a primary dealer buy them? Yes, with two conditions. First, the bond must have a credit rating. || PRIMARY DEALER: only RATED bonds
 And out of its non-government bond holdings, at most ten per cent may be in bonds that are not listed. || UNLISTED: up to 10% of its non-government bonds
-Foreign funds buy here as well. For them there was a door for the patient ones, the voluntary retention route. They promised to stay for three years, and some limits did not count for them. || VOLUNTARY RETENTION ROUTE (VRR): long-term foreign money, at least 3 YEARS, fewer limits
+Foreign funds buy here as well. For long-term foreign investors, there was a special option called the voluntary retention route. They promised to stay for three years, and some limits did not count for them. || VOLUNTARY RETENTION ROUTE (VRR): long-term foreign money, at least 3 YEARS, fewer limits
 In December twenty twenty-six the Reserve Bank closed this door for new money. Those who are already inside may stay until their promise ends. || WITHDRAWN on 4 DECEMBER 2026 · old commitments run on
 If your paper asks about it, look at the options. The aim was long and steady money, not quick money. || Aim: LONG-TERM, stable money
 And one bond has a colour. A green bond brings money only for clean things, sun, wind, trains, water. || GREEN BOND: money ONLY for climate-friendly projects
@@ -81,7 +81,7 @@ No. || NO
 The government's yield goes up. What does the yield of company bonds do, up or down? || Government yield up: corporate yield? || 6
 Up as well. || UP
 ## From one company to another
-The last one is quite simple. One company has money for a few months, another needs it. It lends without a bank and without security. || INTER-CORPORATE DEPOSIT (ICD): company to company, UNSECURED, short
+The last topic is the inter-corporate deposit, and it is quite simple: one company has spare money for a few months, and another company borrows it. It lends without a bank and without security. || INTER-CORPORATE DEPOSIT (ICD): company to company, UNSECURED, short
 It is quick, but you must trust each other. || Rests on TRUST
 A primary dealer may take such money, for at least seven days. || SPD may BORROW: at least 7 DAYS
 How much? Up to a hundred and fifty per cent of its net owned fund as on last March. || Up to 150% of NET OWNED FUND (last March)

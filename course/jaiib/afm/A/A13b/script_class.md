@@ -1,6 +1,6 @@
 # A13b · "A rainy day and a journal" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 42 of 42 past questions · last two fresh listeners 8 / 8 / 9 / 9 and 9 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A3.5 (journal entries and ledger posting).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · rules as on 31 December 2026". General accounting practice; Companies (Accounting Standards) Rules, 2021 (AS 10).
 - Story: Sankari's workshop on a rainy day: Thenmozhi writes, Ponnusamy checks, Sankari and Marimuthu tell the deals. Case: Nambiyar Commercial Bank, Thoothukudi: Reena, Hussain.
@@ -240,136 +240,140 @@ N055 · Two lakh twenty thousand. How she paid does not matter for this.
 
 > 1 C: "2,00,000 + 20,000 = Rs 2,20,000"
 
-N056 · A cupboard bought on credit does not go into the purchases book, because she does not trade in cupboards. It goes into the journal proper.
+N056 · On the credit side stand three accounts. Cash, bank for the cheque, and bills payable for the bill that she signed.
+
+> 1 C: "Cr CASH 50,000 · Cr BANK 80,000 · Cr BILLS PAYABLE 70,000 (+ 20,000 for setting up)"
+
+N057 · A cupboard bought on credit does not go into the purchases book, because she does not trade in cupboards. It goes into the journal proper.
 
 > 1 C: "Asset on CREDIT: JOURNAL PROPER, not the purchases book"
 
-N057 · The journal proper is the place for everything that has no book of its own. Opening, closing, corrections.
+N058 · The journal proper is the place for everything that has no book of its own. Opening, closing, corrections.
 
 > 1 C: "JOURNAL PROPER: opening, closing, adjusting, correcting entries"
 
-N058 · A new year begins with an opening entry. She has assets of seventy-five thousand, a loan of twenty, and owes ten to suppliers. How much is her capital in it?
+N059 · A new year begins with an opening entry. She has assets of seventy-five thousand, a loan of twenty, and owes ten to suppliers. How much is her capital in it?
 
 > 1 C: "Assets 75,000 · loan 20,000 · suppliers 10,000: capital?" · H: 14 s
 
-N059 · Forty-five thousand.
+N060 · Forty-five thousand.
 
 > 1 C: "75,000 − 30,000 = Rs 45,000"
 
-N060 · Raw material on credit from a mill, two lakh. Which book?
+N061 · Raw material on credit from a mill, two lakh. Which book?
 
 > 1 C: "Raw material on credit: which book?" · H: 7 s
 
-N061 · The purchases book.
+N062 · The purchases book.
 
 > 1 C: "PURCHASES BOOK"
 
 ## Thoothukudi, Nambiyar Commercial Bank
 
-N062 · Now let us test your hand with other people's deals. In Thoothukudi, Hussain at Nambiyar Commercial Bank reads out the month of a salt trader, and Reena writes.
+N063 · Now let us test your hand with other people's deals. In Thoothukudi, Hussain at Nambiyar Commercial Bank reads out the month of a salt trader, and Reena writes.
 
 > 1 C: "Nambiyar Commercial Bank, Thoothukudi"
 
-N063 · Salaries forty thousand, rent fifteen, electricity five, all in cash. How much is credited, and to which account?
+N064 · Salaries forty thousand, rent fifteen, electricity five, all in cash. How much is credited, and to which account?
 
 > 1 C: "40,000 + 15,000 + 5,000 cash: Cr?" · H: 12 s
 
-N064 · Sixty thousand, to cash.
+N065 · Sixty thousand, to cash.
 
 > 1 C: "CASH Cr Rs 60,000"
 
-N065 · Rent paid by cheque. What is debited, and what is credited?
+N066 · Rent paid by cheque. What is debited, and what is credited?
 
 > 1 C: "Rent by cheque: Dr? Cr?" · H: 9 s
 
-N066 · Rent is debited, bank is credited.
+N067 · Rent is debited, bank is credited.
 
 > 1 C: "RENT Dr · To BANK"
 
-N067 · Goods for twenty-five thousand came from Arul on credit. Who is credited?
+N068 · Goods for twenty-five thousand came from Arul on credit. Who is credited?
 
 > 1 C: "Goods from Arul on credit: Cr?" · H: 7 s
 
-N068 · Arul.
+N069 · Arul.
 
 > 1 C: "ARUL Rs 25,000"
 
-N069 · A scale for three lakh sixty thousand, installation twenty-four thousand, paid partly in cash, partly by cheque, partly by bill. How much is debited to equipment?
+N070 · A scale for three lakh sixty thousand, installation twenty-four thousand, paid partly in cash, partly by cheque, partly by bill. How much is debited to equipment?
 
 > 1 C: "Scale 3,60,000 + installation 24,000: Dr?" · H: 11 s
 
-N070 · Three lakh eighty-four thousand.
+N071 · Three lakh eighty-four thousand.
 
 > 1 C: "Rs 3,84,000"
 
-N071 · If she gives an old machine in exchange as a part of the price, that is only another way of paying. The cost stays the same.
+N072 · If she gives an old machine in exchange as a part of the price, that is only another way of paying. The cost stays the same.
 
 > 1 C: "OLD machine in exchange = part of the PAYMENT, not less cost"
 
 ## Five questions, the way the paper asks them
 
-N072 · Rest your hand, and answer five quick questions out loud. First. In a ledger, are deals recorded or posted?
+N073 · Rest your hand, and answer five quick questions out loud. First. In a ledger, are deals recorded or posted?
 
 > 1 C: "1. Ledger: recorded or posted?" · H: 6 s
 
-N073 · Posted.
+N074 · Posted.
 
 > 1 C: "POSTED"
 
-N074 · Second. Commission comes in cash. Which account is debited?
+N075 · Second. Commission comes in cash. Which account is debited?
 
 > 1 C: "2. Commission received in cash: Dr?" · H: 7 s
 
-N075 · Cash.
+N076 · Cash.
 
 > 1 C: "CASH"
 
-N076 · Third. The journal is analytical and the ledger is by date. True or false?
+N077 · Third. The journal is analytical and the ledger is by date. True or false?
 
 > 1 C: "3. "Journal by account, ledger by date": true or false?" · H: 7 s
 
-N077 · False, it is the other way round.
+N078 · False, it is the other way round.
 
 > 1 C: "FALSE"
 
-N078 · Fourth. Goods are sold to Mr Prakash, and nothing else is said. Which account is debited?
+N079 · Fourth. Goods are sold to Mr Prakash, and nothing else is said. Which account is debited?
 
 > 1 C: "4. Goods sold to Mr Prakash: Dr?" · H: 7 s
 
-N079 · Prakash.
+N080 · Prakash.
 
 > 1 C: "PRAKASH"
 
-N080 · Fifth. A crossed cheque comes from a customer. What is debited, cash or bank?
+N081 · Fifth. A crossed cheque comes from a customer. What is debited, cash or bank?
 
 > 1 C: "5. Crossed cheque: cash or bank Dr?" · H: 6 s
 
-N081 · Bank.
+N082 · Bank.
 
 > 1 C: "BANK"
 
 ## From memory
 
-N082 · Turn your sheet over and look at the rain. Which two discounts are there, and which one is written?
+N083 · Turn your sheet over and look at the rain. Which two discounts are there, and which one is written?
 
 > 1 M: ENTRY: date · Dr · To Cr · narration → credit sale: customer Dr, sales Cr → outstanding: expense Dr, outstanding Cr → prepaid: prepaid Dr, expense Cr → TRADE discount no entry · CASH discount yes → BAD DEBT: cash Dr, bad debts Dr, customer Cr → ASSET with installation · JOURNAL PROPER · H: 13 s
 
-N083 · Trade discount and cash discount. Only the cash discount is written.
+N084 · Trade discount and cash discount. Only the cash discount is written.
 
 > 1 C: "CASH DISCOUNT only"
 
-N084 · An expense of this year has not been paid yet. Which two accounts are affected?
+N085 · An expense of this year has not been paid yet. Which two accounts are affected?
 
 > 1 C: "Cost not yet paid: Dr? Cr?" · H: 9 s
 
-N085 · The cost is debited, the outstanding cost is credited.
+N086 · The cost is debited, the outstanding cost is credited.
 
 > 1 C: "EXPENSE Dr · To OUTSTANDING EXPENSE"
 
-N086 · Sankari looks at our pages and nods. Then she pulls a passbook out of the drawer. By my book I have fifty thousand in the bank, she says. By your book it is fifty-nine.
+N087 · Sankari looks at our pages and nods. Then she pulls a passbook out of the drawer. By my book I have fifty thousand in the bank, she says. By your book it is fifty-nine.
 
 > 1 C: "Her book: Rs 50,000 · our passbook: about Rs 59,000"
 
-N087 · Who is wrong? Perhaps nobody. Hang your umbrella by the door, it is dripping on the prepaid rent.
+N088 · Who is wrong? Perhaps nobody. Hang your umbrella by the door, it is dripping on the prepaid rent.
 
 > 1 C: "Two books, two numbers: who is wrong?"

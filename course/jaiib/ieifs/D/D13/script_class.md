@@ -132,7 +132,7 @@ N029 · Ways and Means Advances.
 
 ## What is good about it?
 
-N030 · Now, what are the benefits of linked markets? First, the Reserve Bank turns one tap, and water comes out in every room. Its rate reaches loans and bonds quickly. This is called transmission.
+N030 · Now, what are the benefits of linked markets? Now, what are the benefits of linked markets? First, the Reserve Bank turns one tap, and water comes out in every room. Its rate reaches loans and bonds quickly. This is called transmission.
 
 > 1 C: "BETTER MONETARY TRANSMISSION"
 

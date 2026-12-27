@@ -24,13 +24,13 @@ And food has become lighter. Before, it was nearly forty-six per cent of the bag
 The number comes out every month. || CPI: MONTHLY
 Older question papers still say twenty twelve. If both years appear in the options, which one do you choose? || Base year of the CPI today? || 6
 Twenty twenty-four. || 2024
-And there is a trap with a third year, twenty sixteen. That belongs to a smaller sister, the index for industrial workers. The Labour Bureau makes it, and wages are adjusted by it. || CPI-IW (industrial workers): base 2016 · LABOUR BUREAU
+And there is a trap with a third year, twenty sixteen. That belongs to a smaller sister, the index for industrial workers. The Labour Bureau publishes it, and industrial wages are adjusted using it. || CPI-IW (industrial workers): base 2016 · LABOUR BUREAU
 ## The wagon
 Now to Badri. He buys no bus ticket, he buys a wagon of wheat, and steel wire by the ton. What the big traders pay is in the Wholesale Price Index, the WPI. || WPI = WHOLESALE PRICE INDEX: prices in bulk trade
 This one is not made by the statisticians. It comes from the Office of the Economic Adviser, in the Ministry of Commerce and Industry. || Compiled by OFFICE OF ECONOMIC ADVISER, Ministry of Commerce and Industry
 You can remember it by the person. The family is counted by the statistical office, and the trader by the trade ministry. || Family → statistics ministry · trader → commerce ministry
 There are only goods in the wagon, no haircuts. And the price is the one at the factory gate, without taxes and without transport. It is called the basic price. || WPI: goods only · BASIC PRICE, without net taxes, trade and transport margins
-And in the wagon there are three heaps. The smallest is fuel and power, about fourteen per cent. Then what comes from the fields and the mines, about twenty-three. || FUEL & POWER 14.11% · PRIMARY ARTICLES 22.76%
+And in the wagon there are three heaps. The smallest is fuel and power, about fourteen per cent. Then primary articles, what comes from the fields and the mines, at about twenty-three per cent. || FUEL & POWER 14.11% · PRIMARY ARTICLES 22.76%
 And the largest by far is manufactured products, what the factories make, at about sixty-three per cent. || MANUFACTURED PRODUCTS 63.13%: the highest weight (old: 64.23%)
 The wagon also has a new base year. It was twenty eleven to twelve. Since June twenty twenty-six it is twenty twenty-two to twenty-three. || WPI base: 2022-23, since June 2026 (old: 2011-12)
 This one comes out every month, too. || WPI: MONTHLY
@@ -99,7 +99,7 @@ Four per cent, plus or minus two. || 4% ± 2%
 ## From memory
 Put the two bags side by side on the table. Who packs which one, and what is inside? || M: TWO BAGS → CPI: family, NSO, goods + services, base 2024, food heaviest → WPI: trader, Economic Adviser, goods only, base 2022-23, factory goods heaviest → NO BAG: deflator = nominal ÷ real × 100, quarterly, no imports → TARGET: CPI 4% ± 2%, to March 2031 · 3 quarters outside = report || 12
 The family's bag, by the statistical office, with goods and services. The trader's wagon, by the Economic Adviser, with goods only. || CPI: NSO · WPI: ECONOMIC ADVISER
-Which are the two new base years? || New base years: CPI? WPI? || 8
+What are the two new base years for CPI and WPI? || New base years: CPI? WPI? || 8
 Twenty twenty-four, and twenty twenty-two to twenty-three. || 2024 · 2022-23
 And when must the Reserve Bank write its letter? || When must RBI report to the government? || 7
 After three quarters in a row outside the band. || 3 QUARTERS outside

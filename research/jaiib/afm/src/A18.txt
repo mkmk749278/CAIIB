@@ -47,12 +47,12 @@ Debit sales returns, credit purchases. || Sales Returns Dr 4,000 → To Purchase
 The second one is harder, and past papers had it. Goods for seven hundred and fifty were bought from Arjun Traders, and somebody wrote them into the sales book. || Bought from ARJUN TRADERS 750, written in the SALES book
 What was made? Debit Arjun, credit sales. What should be? Debit purchases, credit Arjun. || MADE: Arjun Dr 750 → To Sales · RIGHT: Purchases Dr 750 → To Arjun
 So debit purchases seven hundred and fifty, because the debit is missing. Debit sales seven hundred and fifty, to take the false sale out. || Purchases Dr 750 · Sales Dr 750
-And Arjun? He has a wrong debit of seven hundred and fifty, and a credit of seven hundred and fifty is missing. || Arjun: wrong Dr 750 + missing Cr 750
+Now look at Arjun's account. He already has a wrong debit of seven hundred and fifty, and the right credit of seven hundred and fifty is missing. || Arjun: wrong Dr 750 + missing Cr 750
 How much do you credit to him? || Credit to Arjun? || 10
 One thousand five hundred. Once to cancel, and once to put it right. || To Arjun Traders 1,500 = 2 × 750
 The same doubling comes back whenever an amount is on the wrong side. A balance was carried to the debit side in place of the credit side. You credit twice the amount. || Balance on the WRONG SIDE → post 2 × the amount
 ## Calls in arrears
-One case comes from companies, not from stores. A company sells shares and asks for the money in parts. Each part that it asks for is a call. || Company asks for share money in parts: each part = a CALL
+Now one quick example from companies, not from a store. When a company sells shares, it may ask for the money in parts, and each part is called a call. || Company asks for share money in parts: each part = a CALL
 Some shareholder does not pay in time. This unpaid money is called calls in arrears. It has a debit balance, and it is deducted from the share capital in the balance sheet. || CALLS IN ARREARS = unpaid call money · Dr balance · DEDUCTED from share capital
 Later he pays. The clerk credits share capital, but he should have credited calls in arrears. || He pays later: SHARE CAPITAL credited, should be CALLS IN ARREARS
 So what is the rectifying entry? || Rectifying entry? || 12
@@ -79,10 +79,10 @@ And undercast by two thousand? Then it turns around. Debit suspense, credit sale
 Purchases of two thousand five hundred were posted as five thousand two hundred, in the purchases account only. || Purchases 2,500 posted as 5,200, one side only
 What is the entry? || Entry? || 13
 Debit suspense, credit purchases, two thousand seven hundred. || Suspense Dr 2,700 → To Purchases 2,700
-In the list of debtors, a balance of six thousand was forgotten. A debit is missing. So debit sundry debtors, that is, the many small debtors together, and credit suspense. || Debtors 6,000 left out → Sundry Debtors Dr 6,000 → To Suspense
+In the list of debtors, a balance of six thousand was forgotten. A debit is missing. So debit sundry debtors, which is all the small debtors added together, and credit suspense. || Debtors 6,000 left out → Sundry Debtors Dr 6,000 → To Suspense
 Before the trial balance, does a one-sided error need the suspense account? || One-sided error found BEFORE the trial balance: suspense? || 8
 No. A note on the page is enough. || NO: a direct note
-And does the counter in the purchases ever need it? || Error of PRINCIPLE: suspense? || 8
+And does the new counter wrongly put in purchases ever need the suspense account? || Error of PRINCIPLE: suspense? || 8
 Never. Two accounts were wrong, and the list agreed. || NO: only ONE-SIDED errors
 ## How much was in suspense
 The paper also turns the question around. Four totals were wrong, how big was the suspense account? Take the small sheet and draw two columns. || Four totals wrong → how big was SUSPENSE?
@@ -99,7 +99,7 @@ So debit discount allowed, credit suspense, two thousand four hundred. How much 
 Seven thousand two hundred, debit. More mistakes are still waiting. || 9,600 − 2,400 = Rs 7,200 Dr
 ## Where it stands
 If the year ends and the account is still open, it must stand somewhere. A debit balance goes to the assets, a credit balance to the liabilities. || Still open at year end: Dr → ASSETS side · Cr → LIABILITIES side
-In the balance sheet of a bank, the places have numbers. A suspense account with a debit balance is under other assets, Schedule eleven. || BANK: Dr balance → Schedule 11, OTHER ASSETS
+In a bank's balance sheet, each heading has a fixed schedule number. A suspense account with a debit balance goes under other assets, Schedule eleven. || BANK: Dr balance → Schedule 11, OTHER ASSETS
 With a credit balance, it is under other liabilities and provisions, Schedule five. || Cr balance → Schedule 5, OTHER LIABILITIES AND PROVISIONS
 Under which heading does a bank show a suspense account with a debit balance? || BANK, suspense Dr balance: heading? || 8
 Other assets. || OTHER ASSETS (Schedule 11)

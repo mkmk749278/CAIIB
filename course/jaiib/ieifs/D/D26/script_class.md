@@ -56,7 +56,7 @@ N011 · In every instalment there are two parts. A piece of the price, and the i
 
 > 1 C: "INSTALMENT = part of the PRICE + INTEREST"
 
-N012 · There is a brother that looks alike. In an instalment sale the thing is yours on the first day, and you only pay slowly.
+N012 · There is a close cousin that looks similar. In an instalment sale, the thing becomes yours on the first day, and you only pay in parts.
 
 > 1 C: "INSTALMENT SALE: ownership on the FIRST day"
 
@@ -128,7 +128,7 @@ N028 · Now let us look at the law, which has a strange story. In nineteen seven
 
 > 1 C: "HIRE-PURCHASE ACT, 1972"
 
-N029 · And then it was never switched on. For thirty-three years it was only paper, until Parliament repealed it in two thousand five.
+N029 · And yet it was never brought into force. For thirty-three years it stayed only on paper, until Parliament repealed it in two thousand five.
 
 > 1 C: "NEVER in force → REPEALED in 2005"
 
@@ -198,7 +198,7 @@ N045 · Finance companies of this kind have had many names. Today the Reserve Ba
 
 > 1 C: "Today: NBFC - INVESTMENT AND CREDIT COMPANY, since 2019"
 
-N046 · You may still hear the older hire-purchase names in the south, Sundaram Finance began in Chennai in nineteen fifty-four.
+N046 · You may still hear some older hire-purchase names in the south. For example, Sundaram Finance began in Chennai in nineteen fifty-four.
 
 > 1 C: "SUNDARAM FINANCE, 1954 · hire purchase in India since the 1920s"
 
@@ -220,7 +220,7 @@ N050 · The hirer.
 
 ## Lease and hire purchase, side by side
 
-N051 · Now both on one page. This comparison has been asked more than twenty times.
+N051 · Now let us compare lease and hire purchase side by side. This comparison has been asked more than twenty times.
 
 > 1 C: "LEASE ↔ HIRE PURCHASE"
 
@@ -244,7 +244,7 @@ N056 · And fifth, repairs. In an operating lease the lessor does them. In hire 
 
 > 1 C: "5. REPAIRS: lessor (operating lease) ↔ HIRER"
 
-N057 · So an airline that wants new aircraft every few years takes a lease. One that wants to keep them for ever can take hire purchase.
+N057 · So an airline that wants new aircraft every few years takes a lease. One that wants to keep them for their full working life can take hire purchase.
 
 > 1 C: "Wants to CHANGE often → LEASE · wants to KEEP → HIRE PURCHASE"
 

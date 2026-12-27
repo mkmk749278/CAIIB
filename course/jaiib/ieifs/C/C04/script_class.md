@@ -32,7 +32,7 @@ N005 · Bank of Hindustan, seventeen seventy, and long gone.
 
 > 1 C: "1770: BANK OF HINDUSTAN"
 
-N006 · Then the British open three banks, one in each of their big cities. They are called the presidency banks. Calcutta in eighteen six, Bombay in eighteen forty, Madras in eighteen forty-three.
+N006 · Then the British open three banks, one in each of their big cities. They are called the presidency banks. Calcutta in eighteen oh six, Bombay in eighteen forty, Madras in eighteen forty-three.
 
 > 1 C: "PRESIDENCY BANKS: CALCUTTA 1806 · BOMBAY 1840 · MADRAS 1843"
 
@@ -124,7 +124,7 @@ N027 · Nationalised means that the government owns at least fifty-one per cent.
 
 > 1 C: "NATIONALISED: government owns at least 51%"
 
-N028 · Now the names. Learn the six, for then all others are from sixty-nine.
+N028 · Now the names. Learn just the six from eighty, because all the other nationalised banks are from sixty-nine.
 
 > 1 C: "LEARN THE SIX"
 
@@ -144,7 +144,7 @@ N032 · Everything else is from nineteen sixty-nine. The exam likes Dena Bank, A
 
 > 1 C: "1969: DENA · ALLAHABAD · SYNDICATE · UCO · CANARA · UNION · BANK OF INDIA · BARODA · and others"
 
-N033 · How large had the deposits to be in sixty-nine?
+N033 · How large did the deposits have to be in sixty-nine?
 
 > 1 C: "1969: deposits at least?" · H: 6 s
 
@@ -222,7 +222,7 @@ N051 · Syndicate Bank goes into Canara Bank. And Allahabad Bank into Indian Ban
 
 > 1 C: "SYNDICATE → CANARA BANK · ALLAHABAD → INDIAN BANK"
 
-N052 · So of twenty-seven banks twelve are left. State Bank and eleven others.
+N052 · So out of twenty-seven public sector banks, counting State Bank, its associates, and the nationalised banks, twelve are left: State Bank and eleven others.
 
 > 1 C: "TODAY: 12 PUBLIC SECTOR BANKS"
 
@@ -394,6 +394,6 @@ N092 · Twelve banks belong to the government. But there are private banks, fore
 
 > 1 C: "Which other kinds of bank are there?"
 
-N093 · Who owns a village bank, a regional rural bank? Three owners it has, and the shares are asked every time. Leave the glasses, he will be offended.
+N093 · Who owns a village bank, a regional rural bank? Three owners it has, and the shares are asked every time. Leave the empty glasses on the table, or he will be offended.
 
 > 1 C: "Regional rural bank: which three owners? How much each?"

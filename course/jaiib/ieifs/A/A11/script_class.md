@@ -1,6 +1,6 @@
 # A11 · "Only an idea" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 19 of 19 past questions · last two fresh listeners 8.5 / 8 / 9 / 8.5 and 8 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A4.7, A4.9, A4.10, A4.11 (Startup India, Stand-Up India, Make in India, SIDBI's Udyami Mitra, GST Sahay and SMILE, SFURTI, ISEC, CLCSS, ASPIRE).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module A · May / June 2027 · rules as on 31 December 2026".
 - Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customers: Reva and Tahira (engineers), Mehrunnisa (plastic boxes), the khadi society of Hoshangabad with Kashibai. Case: Kovai National Bank, Coimbatore: Valli, Imtiaz.
@@ -90,316 +90,340 @@ N019 · And every branch of a bank has a duty. At least one such loan to somebod
 
 > 1 C: "Per bank BRANCH: at least one SC / ST borrower and at least one woman"
 
-N020 · Only one condition concerns the project. It must be the first business of her life. If you build on an empty green meadow, it is called a greenfield project.
+N020 · Stand-Up India began on the fifth of April twenty sixteen. The new firm may make things, offer a service, trade, or do work close to farming.
+
+> 1 C: "STAND-UP INDIA: 5 APRIL 2016 · manufacturing, services, trading, activities allied to agriculture"
+
+N021 · Only one condition concerns the project. It must be the first business of her life. If you build on an empty green meadow, it is called a greenfield project.
 
 > 1 C: "GREENFIELD: the first venture · manufacturing, services, trade, or work allied to farming"
 
-N021 · And if Tahira has partners? Then at least fifty-one per cent must belong to the woman, or to the person from the scheduled caste or tribe.
+N022 · And if Tahira has partners? Then at least fifty-one per cent must belong to the woman, or to the person from the scheduled caste or tribe.
 
 > 1 C: "Company or partnership: at least 51% held by them"
 
-N022 · She has seven years to pay back. And for the first year and a half she may wait, until the machines run. Such a waiting time is called a moratorium.
+N023 · She has seven years to pay back. And for the first year and a half she may wait, until the machines run. Such a waiting time is called a moratorium.
 
 > 1 C: "Repayment up to 7 YEARS · MORATORIUM up to 18 months"
 
-N023 · A woman already has a dairy, and wants sixty lakh rupees for a second hall. Stand-Up India, yes or no?
+N024 · A woman already has a dairy, and wants sixty lakh rupees for a second hall. Stand-Up India, yes or no?
 
 > 1 C: "A second hall for her old dairy, Rs 60 lakh" · H: 7 s
 
-N024 · No. The amount is right, and so is the owner. But it is not her first business, it is an extension.
+N025 · No. The amount is right, and so is the owner. But it is not her first business, it is an extension.
 
 > 1 C: "Not greenfield: no"
 
-N025 · And a man from a scheduled tribe wants to open his first workshop, with a loan of five lakh.
+N026 · And a man from a scheduled tribe wants to open his first workshop, with a loan of five lakh.
 
 > 1 C: "SC / ST owner, first workshop, loan Rs 5 lakh"
 
-N026 · Does that fit into Stand-Up India?
+N027 · Does that fit into Stand-Up India?
 
 > 1 C: "Does it fit?" · H: 6 s
 
-N027 · No, the loan is too small. It begins at ten lakh. He could look at Mudra.
+N028 · No, the loan is too small. It begins at ten lakh. He could look at Mudra.
 
 > 1 C: "Below Rs 10 lakh: too small"
 
 ## Kashibai and the khadi society
 
-N028 · From the newest to the oldest. In Hoshangabad there is a society of weavers. Kashibai has done its accounts since she was twenty. They make khadi, cloth that is spun and woven by hand.
+N029 · From the newest to the oldest. In Hoshangabad there is a society of weavers. Kashibai has done its accounts since she was twenty. They make khadi, cloth that is spun and woven by hand.
 
 > 1 C: "Khadi: spun and woven by hand"
 
-N029 · Their cloth is beautiful, but it takes long, and a loan at ten or eleven per cent would eat up everything that they earn.
+N030 · Their cloth is beautiful, but it takes long, and a loan at ten or eleven per cent would eat up everything that they earn.
 
 > 1 C: "A normal interest rate would eat their profit"
 
-N030 · So there is a certificate for them, and we met its short name in our very first class. ISEC, interest subsidy eligibility certificate. The body behind it is KVIC, the commission for khadi and village industries.
+N031 · So there is a certificate for them, and we met its short name in our very first class. ISEC, interest subsidy eligibility certificate. The body behind it is KVIC, the commission for khadi and village industries.
 
 > 1 C: "ISEC = INTEREST SUBSIDY ELIGIBILITY CERTIFICATE · by KVIC (since 1977-78)"
 
-N031 · With this certificate the society pays the bank only four per cent. KVIC pays the rest of the interest.
+N032 · With this certificate the society pays the bank only four per cent. KVIC pays the rest of the interest.
 
 > 1 C: "The society pays 4% · KVIC pays the difference"
 
-N032 · Say the bank takes ten and a half per cent. How much of this does KVIC pay?
+N033 · Say the bank takes ten and a half per cent. How much of this does KVIC pay?
 
 > 1 C: "The bank charges 10.5%: KVIC pays?" · H: 9 s
 
-N033 · Six and a half. Listen well here, because many people learn that the subsidy is four. Four is what the weaver pays.
+N034 · Six and a half. Listen well here, because many people learn that the subsidy is four. Four is what the weaver pays.
 
 > 1 C: "10.5 − 4 = 6.5% · 4% is the borrower's part, not the subsidy"
 
-N034 · But cheap money alone does not save a craft. Kashibai's weavers sit in thirty villages, and each buys yarn alone and sells alone. What if they did it together?
+N035 · But cheap money alone does not save a craft. Kashibai's weavers sit in thirty villages, and each buys yarn alone and sells alone. What if they did it together?
 
 > 1 C: "30 villages, each one alone"
 
-N035 · Then they could have one dye house for all, and one good designer. Such a group in one place, with the same craft, is called a cluster.
+N036 · Then they could have one dye house for all, and one good designer. Such a group in one place, with the same craft, is called a cluster.
 
 > 1 C: "CLUSTER: many small units of the same craft, together"
 
-N036 · The scheme that builds such clusters is called SFURTI. In Hindi the word means energy. The R in the middle stands for regeneration, new life for traditional industries.
+N037 · The scheme that builds such clusters is called SFURTI. In Hindi the word means energy. The R in the middle stands for regeneration, new life for traditional industries.
 
 > 1 C: "SFURTI = SCHEME OF FUND FOR REGENERATION OF TRADITIONAL INDUSTRIES"
 
-N037 · It belongs to the ministry for small industry, and works for handicrafts, khadi, bamboo, honey.
+N038 · The money goes to three kinds of help. Soft help, that means training and design. Hard help, that means a common workshop with machines. And thematic help, that means a brand and marketing for many clusters together.
+
+> 1 C: "SFURTI: SOFT (training, design) · HARD (common facility, machines) · THEMATIC (brand, marketing)"
+
+N039 · It belongs to the ministry for small industry, and works for handicrafts, khadi, bamboo, honey.
 
 > 1 C: "Ministry of MSME · KVIC · training, common facilities, markets"
 
-N038 · A question says, SFURTI is a fund for new technology companies. What is wrong in it?
+N040 · A question says, SFURTI is a fund for new technology companies. What is wrong in it?
 
 > 1 C: ""SFURTI: a fund for technology startups"?" · H: 6 s
 
-N039 · It is for the old crafts, and it brings them into clusters.
+N041 · It is for the old crafts, and it brings them into clusters.
 
 > 1 C: "Traditional industries and artisans, in CLUSTERS"
 
 ## Better machines, better ways
 
-N040 · Between the newest and the oldest there is Mehrunnisa, with her plastic boxes. Her machine is fifteen years old, and it wastes one box in ten.
+N042 · Between the newest and the oldest there is Mehrunnisa, with her plastic boxes. Her machine is fifteen years old, and it wastes one box in ten.
 
 > 1 C: "An old machine that wastes every tenth box"
 
-N041 · For a small firm that buys better technology, there was a subsidy on the loan, the Credit Linked Capital Subsidy. It was fifteen per cent, on a loan of up to one crore.
+N043 · For a small firm that buys better technology, there was a subsidy on the loan, the Credit Linked Capital Subsidy. It was fifteen per cent, on a loan of up to one crore.
 
 > 1 C: "CLCSS = CREDIT LINKED CAPITAL SUBSIDY SCHEME: 15% on loans up to Rs 1 crore"
 
-N042 · How much could that be at the most?
+N044 · How much could that be at the most?
 
 > 1 C: "15% of Rs 1 crore?" · H: 10 s
 
-N043 · Fifteen lakh rupees.
+N045 · Fifteen lakh rupees.
 
 > 1 C: "1,00,00,000 × 15 % = Rs 15 lakh"
 
-N044 · There are other programmes that carry a message in their name. Zero defect, zero effect. No faulty piece, and no harm to nature. Its short name is ZED.
+N046 · There are other programmes that carry a message in their name. Zero defect, zero effect. No faulty piece, and no harm to nature. Its short name is ZED.
 
 > 1 C: "ZED = ZERO DEFECT ZERO EFFECT · also LEAN, MSME INNOVATIVE, RAMP"
 
-N045 · And three short names that have been asked as a matching question. If you know the one important word in each, you will manage. ASPIRE is for villages. New village businesses, and incubators, where such a business is helped in its first years.
+N047 · And three short names that have been asked as a matching question. If you know the one important word in each, you will manage. ASPIRE is for villages. New village businesses, and incubators, where such a business is helped in its first years.
 
 > 1 C: "ASPIRE → innovation, RURAL industry, incubators"
 
-N046 · NMCP has the word competitiveness in it. It makes factories able to compete. And MSE-CDP has the word cluster. It builds the common halls.
+N048 · NMCP has the word competitiveness in it. It makes factories able to compete. And MSE-CDP has the word cluster. It builds the common halls.
 
 > 1 C: "NMCP → COMPETITIVENESS of manufacturing · MSE-CDP → CLUSTER development, common facilities"
 
-N047 · A testing laboratory that forty small foundries share. Which of the three has paid for it, ASPIRE, NMCP or MSE-CDP?
+N049 · A testing laboratory that forty small foundries share. Which of the three has paid for it, ASPIRE, NMCP or MSE-CDP?
 
 > 1 C: "One laboratory for 40 foundries: which scheme?" · H: 7 s
 
-N048 · MSE-CDP, because it is something common for a cluster.
+N050 · MSE-CDP, because it is something common for a cluster.
 
 > 1 C: "MSE-CDP"
 
 ## One bank, three doors
 
-N049 · Behind many of these schemes sits one institution: SIDBI, the bank for small industry. It runs the startup fund of funds, stands behind the credit guarantee, and also has three tools of its own.
+N051 · Behind many of these schemes sits one institution: SIDBI, the bank for small industry. It runs the startup fund of funds, stands behind the credit guarantee, and also has three tools of its own.
 
 > 1 C: "SIDBI = SMALL INDUSTRIES DEVELOPMENT BANK OF INDIA"
 
-N050 · The first is a portal, Udyami Mitra. Mitra is a friend. A small firm can look at loans from many banks there, compare them, and somebody helps with the papers. Past papers have asked for this portal more than forty times.
+N052 · The first is a portal, Udyami Mitra. Mitra is a friend. A small firm can look at loans from many banks there, compare them, and somebody helps with the papers. Past papers have asked for this portal more than forty times.
 
 > 1 C: "UDYAMI MITRA: SIDBI's portal · credit from many lenders + handholding"
 
-N051 · Udyam and Udyami Mitra sound like brothers, but they are not. Udyam is the register, from the ministry. Udyami Mitra is the helper, from SIDBI, and it is optional.
+N053 · Udyam and Udyami Mitra sound like brothers, but they are not. Udyam is the register, from the ministry. Udyami Mitra is the helper, from SIDBI, and it is optional.
 
 > 1 C: "UDYAM = register (ministry) · UDYAMI MITRA = help with loans (SIDBI), not compulsory"
 
-N052 · The second is an app, GST Sahay. A micro firm sells goods and writes a bill with GST. The app sees the bill, and lends money against it, on the phone and without paper.
+N054 · The paper names two more portals beside it. P-S-B Loans in fifty-nine minutes gives a first yes from a bank in under an hour. And Jan Samarth is the government's one portal for loans under its schemes.
+
+> 1 C: "PSB LOANS IN 59 MINUTES: approval in principle · JAN SAMARTH: government's portal for credit-linked schemes"
+
+N055 · The second is an app, GST Sahay. A micro firm sells goods and writes a bill with GST. The app sees the bill, and lends money against it, on the phone and without paper.
 
 > 1 C: "GST SAHAY: SIDBI's app · small loans against INVOICES · for MICRO enterprises"
 
-N053 · It is like a tap. You open it when you need water, and not for the whole year. That is why they say, on tap.
+N056 · Two systems work behind the app. Account aggregators bring the data of the firm, if it agrees. And OCEN, the open credit enablement network, connects lenders and apps.
+
+> 1 C: "behind it: ACCOUNT AGGREGATOR (data, with consent) · OCEN = OPEN CREDIT ENABLEMENT NETWORK"
+
+N057 · It is like a tap. You open it when you need water, and not for the whole year. That is why they say, on tap.
 
 > 1 C: ""On tap": a small amount, whenever a bill needs it"
 
-N054 · And the third has a friendly name, SMILE. SIDBI Make in India soft loan fund. Soft, because you pay back late and gently.
+N058 · And the third has a friendly name, SMILE. SIDBI Make in India soft loan fund. Soft, because you pay back late and gently.
 
 > 1 C: "SMILE = SIDBI MAKE IN INDIA SOFT LOAN FUND for MSMEs"
 
-N055 · You get up to ten years to repay, with a moratorium of up to three years. The minimum loan is ten lakh for machines, and twenty-five lakh for everything else.
+N059 · You get up to ten years to repay, with a moratorium of up to three years. The minimum loan is ten lakh for machines, and twenty-five lakh for everything else.
 
 > 1 C: "Up to 10 years, moratorium up to 36 months · from Rs 10 lakh (equipment) or Rs 25 lakh (others)"
 
-N056 · Why does a firm need this? A bank lends only if the owner also brings a part. If his part is too small, the soft loan fills the gap.
+N060 · SMILE is meant above all for the twenty-five sectors of the Make in India campaign.
+
+> 1 C: "SMILE: focus on the 25 MAKE IN INDIA sectors"
+
+N061 · Why does a firm need this? A bank lends only if the owner also brings a part. If his part is too small, the soft loan fills the gap.
 
 > 1 C: "It fills the gap in the owner's own money (quasi-equity)"
 
-N057 · But watch out for a trap. There is another SMILE, from another ministry, and it helps transgender persons and people who beg. The same name, and quite different people.
+N062 · But watch out for a trap. There is another SMILE, from another ministry, and it helps transgender persons and people who beg. The same name, and quite different people.
 
 > 1 C: "The other SMILE: Ministry of Social Justice: marginalised persons"
 
-N058 · Three situations at the counter. A tailor wants to compare the offers of five banks. A shop wants money today against a bill with GST. A factory needs a gentle loan for ten years. Which of SIDBI's three does each of them need?
+N063 · Three situations at the counter. A tailor wants to compare the offers of five banks. A shop wants money today against a bill with GST. A factory needs a gentle loan for ten years. Which of SIDBI's three does each of them need?
 
 > 1 C: "Compare banks · money against a bill · a gentle long loan" · H: 12 s
 
-N059 · Udyami Mitra, GST Sahay and SMILE.
+N064 · Udyami Mitra, GST Sahay and SMILE.
 
 > 1 C: "UDYAMI MITRA · GST SAHAY · SMILE"
 
 ## The lion
 
-N060 · All these firms make something in this country, and that has a name and a picture too. A lion made of cog wheels. Make in India, from September twenty fourteen.
+N065 · All these firms make something in this country, and that has a name and a picture too. A lion made of cog wheels. Make in India, from September twenty fourteen.
 
 > 1 C: "MAKE IN INDIA: 25 September 2014"
 
-N061 · Its aim is that the world designs and builds its goods here. And the campaign rests on four pillars that are all new.
+N066 · Its aim is that the world designs and builds its goods here. And the campaign rests on four pillars that are all new.
 
 > 1 C: "Aim: a global hub for design and manufacturing"
 
-N062 · New processes, so that you do not need forty stamps to open a factory. New infrastructure, that means roads, ports and industrial areas.
+N067 · Factories shall also grow to a quarter of all that the country produces, twenty-five per cent of the GDP.
+
+> 1 C: "goal: MANUFACTURING = 25% of GDP"
+
+N068 · New processes, so that you do not need forty stamps to open a factory. New infrastructure, that means roads, ports and industrial areas.
 
 > 1 C: "1. NEW PROCESSES (ease of doing business) · 2. NEW INFRASTRUCTURE"
 
-N063 · New sectors, some that foreigners could not enter before. And a new mindset. The officer helps the businessman, and no longer sits on his file.
+N069 · New sectors, some that foreigners could not enter before. And a new mindset. The officer helps the businessman, and no longer sits on his file.
 
 > 1 C: "3. NEW SECTORS · 4. NEW MINDSET: government as a helper"
 
-N064 · The best known result is in your hand. Almost every phone that is used in India is now made in India.
+N070 · The best known result is in your hand. Almost every phone that is used in India is now made in India.
 
 > 1 C: "99.2% of the mobile phones used in India are made here"
 
-N065 · You remember the production linked incentive, the reward for more production, with its fourteen sectors. Mobile phones are in it, medical devices, and cars. If a paper asks which of these three belong to it, take all of them.
+N071 · You remember the production linked incentive, the reward for more production, with its fourteen sectors. Mobile phones are in it, medical devices, and cars. If a paper asks which of these three belong to it, take all of them.
 
 > 1 C: "PLI, 14 sectors: mobile phones, medical devices, automobiles: all three are in"
 
-N066 · New processes, new sectors, new consumer, new mindset. One of them has been smuggled in. Which one?
+N072 · New processes, new sectors, new consumer, new mindset. One of them has been smuggled in. Which one?
 
 > 1 C: "Which is NOT a pillar of Make in India?" · H: 7 s
 
-N067 · New consumer. In its place should be new infrastructure.
+N073 · New consumer. In its place should be new infrastructure.
 
 > 1 C: "NEW INFRASTRUCTURE, not "new consumer""
 
 ## Coimbatore, Kovai National Bank
 
-N068 · Far in the south, in Coimbatore, looms and pumps can be heard on every street. At Kovai National Bank Imtiaz has written answers for four customers. Valli wants you to look at them.
+N074 · Far in the south, in Coimbatore, looms and pumps can be heard on every street. At Kovai National Bank Imtiaz has written answers for four customers. Valli wants you to look at them.
 
 > 1 C: "Kovai National Bank, Coimbatore"
 
-N069 · A woman wants eighty lakh for her first cold store. Imtiaz writes, Startup India, because it is a start. Which scheme is right?
+N075 · A woman wants eighty lakh for her first cold store. Imtiaz writes, Startup India, because it is a start. Which scheme is right?
 
 > 1 C: "First cold store, a woman, Rs 80 lakh: which scheme?" · H: 7 s
 
-N070 · Stand-Up India. The owner decides here, and not a new idea.
+N076 · Stand-Up India. The owner decides here, and not a new idea.
 
 > 1 C: "STAND-UP INDIA"
 
-N071 · A khadi society borrows at eleven per cent, with the certificate. He writes, they pay seven. How much do they really pay?
+N077 · A khadi society borrows at eleven per cent, with the certificate. He writes, they pay seven. How much do they really pay?
 
 > 1 C: "Khadi society with ISEC, bank rate of interest 11%: they pay?" · H: 6 s
 
-N072 · Four per cent. Seven is what KVIC pays.
+N078 · Four per cent. Seven is what KVIC pays.
 
 > 1 C: "They pay 4% · KVIC pays 7%"
 
-N073 · A maker of pumps, nine years old, sells for sixty crore and has a new kind of motor. He writes, too old for a startup. Is that right?
+N079 · A maker of pumps, nine years old, sells for sixty crore and has a new kind of motor. He writes, too old for a startup. Is that right?
 
 > 1 C: "9 years, Rs 60 crore, a new motor: too old?" · H: 7 s
 
-N074 · No. Up to ten years and up to a hundred crore is allowed.
+N080 · No. Up to ten years and up to a hundred crore is allowed.
 
 > 1 C: "≤ 10 years, ≤ Rs 100 crore: possible"
 
-N075 · And to the last one he said, you must register on Udyami Mitra, it is the law. What is the truth?
+N081 · And to the last one he said, you must register on Udyami Mitra, it is the law. What is the truth?
 
 > 1 C: ""Udyami Mitra is compulsory"?" · H: 6 s
 
-N076 · No, it is optional. SIDBI only offers it. The register is Udyam.
+N082 · No, it is optional. SIDBI only offers it. The register is Udyam.
 
 > 1 C: "Not compulsory"
 
 ## Five questions, the way the paper asks them
 
-N077 · Five more, the way they are printed. First. Which institution launched the portal Udyami Mitra?
+N083 · Five more, the way they are printed. First. Which institution launched the portal Udyami Mitra?
 
 > 1 C: "1. Udyami Mitra: launched by?" · H: 6 s
 
-N078 · SIDBI.
+N084 · SIDBI.
 
 > 1 C: "SIDBI"
 
-N079 · Second. In which range are the loans under Stand-Up India?
+N085 · Second. In which range are the loans under Stand-Up India?
 
 > 1 C: "2. Stand-Up India: the loan amount?" · H: 6 s
 
-N080 · From ten lakh to one crore rupees.
+N086 · From ten lakh to one crore rupees.
 
 > 1 C: "Rs 10 LAKH to Rs 1 CRORE"
 
-N081 · Third. What does ISEC stand for, in the world of khadi?
+N087 · Third. What does ISEC stand for, in the world of khadi?
 
 > 1 C: "3. ISEC, for khadi: the full form?" · H: 6 s
 
-N082 · Interest subsidy eligibility certificate.
+N088 · Interest subsidy eligibility certificate.
 
 > 1 C: "INTEREST SUBSIDY ELIGIBILITY CERTIFICATE"
 
-N083 · Fourth. With which sector do you connect SFURTI?
+N089 · Fourth. With which sector do you connect SFURTI?
 
 > 1 C: "4. SFURTI: which sector?" · H: 6 s
 
-N084 · With small industry, and there with the traditional crafts.
+N090 · With small industry, and there with the traditional crafts.
 
 > 1 C: "MSME: traditional industries"
 
-N085 · Fifth. What is the aim of Startup India? To give jobs in government, to support innovation and new firms, or to replace old industry?
+N091 · Fifth. What is the aim of Startup India? To give jobs in government, to support innovation and new firms, or to replace old industry?
 
 > 1 C: "5. The aim of Startup India?" · H: 6 s
 
-N086 · To support innovation and new firms.
+N092 · To support innovation and new firms.
 
 > 1 C: "Innovation, startups, growth and jobs"
 
 ## From memory
 
-N087 · Reva and Tahira have taken their laptop, and the smell of cardamom has stayed. Which question does Startup India ask, and which one Stand-Up India?
+N093 · Reva and Tahira have taken their laptop, and the smell of cardamom has stayed. Which question does Startup India ask, and which one Stand-Up India?
 
 > 1 M: WHO HELPS WHOM? → NEW IDEA: Startup India · 10 years, 100 crore · seed fund, fund of funds, guarantee 20 crore → NEW OWNER: Stand-Up India · women, SC / ST · 10 lakh to 1 crore · greenfield → OLD CRAFT: ISEC 4% (KVIC) · SFURTI clusters → BETTER MACHINES: CLCSS 15% · ZED → SIDBI: Udyami Mitra, GST Sahay, SMILE → MAKE IN INDIA: 4 new things · H: 8 s
 
-N088 · Is the idea new? And, who is the owner?
+N094 · Is the idea new? And, who is the owner?
 
 > 1 C: "The IDEA · the OWNER"
 
-N089 · What does greenfield mean?
+N095 · What does greenfield mean?
 
 > 1 C: "Greenfield?" · H: 6 s
 
-N090 · It is the first business of this person, and not the extension of an old one.
+N096 · It is the first business of this person, and not the extension of an old one.
 
 > 1 C: "First venture"
 
-N091 · And which of SIDBI's helpers lends money against a bill?
+N097 · And which of SIDBI's helpers lends money against a bill?
 
 > 1 C: "Money against a GST invoice?" · H: 6 s
 
-N092 · GST Sahay.
+N098 · GST Sahay.
 
 > 1 C: "GST SAHAY"
 
-N093 · Look out of the window on your way home. The new bridge over the railway, the poles with the wires, the hospital behind it. Somebody has paid for all that. Who, and what do we call all these things together?
+N099 · Look out of the window on your way home. The new bridge over the railway, the poles with the wires, the hospital behind it. Somebody has paid for all that. Who, and what do we call all these things together?
 
 > 1 C: "Bridge · power lines · hospital: what is it called, and who pays?"
 
-N094 · Tahira has left the paper bag on the stool for us. For the tea, she says. If it is good, tell people.
+N100 · Tahira has left the paper bag on the stool for us. For the tea, she says. If it is good, tell people.
 
 > 1 C: "Cardamom for the tea"

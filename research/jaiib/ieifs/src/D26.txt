@@ -19,7 +19,7 @@ But he is not the owner. Until the last instalment it belongs to the seller, or 
 And even then it is his choice. He has the right to buy, not the duty. || An OPTION to buy
 Before that he may also give it back, and he pays no further instalments. || May RETURN it and stop paying
 In every instalment there are two parts. A piece of the price, and the interest. || INSTALMENT = part of the PRICE + INTEREST
-There is a brother that looks alike. In an instalment sale the thing is yours on the first day, and you only pay slowly. || INSTALMENT SALE: ownership on the FIRST day
+There is a close cousin that looks similar. In an instalment sale, the thing becomes yours on the first day, and you only pay in parts. || INSTALMENT SALE: ownership on the FIRST day
 Halke drives home today. What does he have now, possession or ownership? || Today: possession or ownership? || 6
 Possession. || POSSESSION
 When does he become the owner? || Owner: when? || 6
@@ -38,7 +38,7 @@ The shop writes down the sale of the television. How much, and when? || TV, cash
 Fifty thousand, at delivery. || Rs 50,000 at DELIVERY
 ## A law that was never used
 Now let us look at the law, which has a strange story. In nineteen seventy-two, Parliament passed the Hire-Purchase Act. || HIRE-PURCHASE ACT, 1972
-And then it was never switched on. For thirty-three years it was only paper, until Parliament repealed it in two thousand five. || NEVER in force → REPEALED in 2005
+And yet it was never brought into force. For thirty-three years it stayed only on paper, until Parliament repealed it in two thousand five. || NEVER in force → REPEALED in 2005
 So what counts today? The Contract Act, just like for a lease. Until the end Halke is somebody who keeps another man's thing. He is a bailee. || Until the end: BAILMENT, INDIAN CONTRACT ACT, 1872 · Halke = BAILEE
 Only when he buys, it becomes a sale, under the Sale of Goods Act. || At the end: SALE, SALE OF GOODS ACT, 1930
 From this follows what he may not do. He may not sell the tractor, and he may not pledge it. How could he, it is not his. || May NOT sell, pledge or mortgage it
@@ -56,19 +56,19 @@ Who is the owner now? Not Mr Tomar any more. The finance company. || OWNER: the 
 Often there is a fourth, somebody who promises to pay if Halke does not. He is the guarantor, and he is liable for the same sum. || GUARANTOR: liable for the SAME amount (Contract Act, section 128)
 And who repairs the tractor and insures it? Always Halke. || REPAIRS and INSURANCE: the HIRER
 Finance companies of this kind have had many names. Today the Reserve Bank calls them investment and credit companies. || Today: NBFC - INVESTMENT AND CREDIT COMPANY, since 2019
-You may still hear the older hire-purchase names in the south, Sundaram Finance began in Chennai in nineteen fifty-four. || SUNDARAM FINANCE, 1954 · hire purchase in India since the 1920s
+You may still hear some older hire-purchase names in the south. For example, Sundaram Finance began in Chennai in nineteen fifty-four. || SUNDARAM FINANCE, 1954 · hire purchase in India since the 1920s
 In a contract with three parties, who owns the tractor before the last instalment? || Three parties: who is the owner? || 7
 The financier. || FINANCIER
 Who pays for repairs in hire purchase? || Repairs: who pays? || 6
 The hirer. || HIRER
 ## Lease and hire purchase, side by side
-Now both on one page. This comparison has been asked more than twenty times. || LEASE ↔ HIRE PURCHASE
+Now let us compare lease and hire purchase side by side. This comparison has been asked more than twenty times. || LEASE ↔ HIRE PURCHASE
 First, whose is it in the end? In a lease it stays with the lessor. In hire purchase it goes to the user. || 1. OWNERSHIP: lease → LESSOR · hire purchase → HIRER at the end
 Second, depreciation. In a lease the lessor counts it. In hire purchase the hirer. || 2. DEPRECIATION: LESSOR ↔ HIRER
 Third, what may the user count as a cost? In a lease the whole rent. In hire purchase only the interest. || 3. COST for tax: whole RENT ↔ only the INTEREST
 Fourth, the first day. A lease usually wants nothing. Hire purchase wants a down payment. || 4. DOWN PAYMENT: usually none ↔ 15 to 25%
 And fifth, repairs. In an operating lease the lessor does them. In hire purchase the hirer. || 5. REPAIRS: lessor (operating lease) ↔ HIRER
-So an airline that wants new aircraft every few years takes a lease. One that wants to keep them for ever can take hire purchase. || Wants to CHANGE often → LEASE · wants to KEEP → HIRE PURCHASE
+So an airline that wants new aircraft every few years takes a lease. One that wants to keep them for their full working life can take hire purchase. || Wants to CHANGE often → LEASE · wants to KEEP → HIRE PURCHASE
 Who claims depreciation in hire purchase? || Hire purchase: depreciation? || 6
 The hirer. || HIRER
 In a lease, may the user count the whole rent as a cost? || Lease: whole rent as a cost? || 6

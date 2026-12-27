@@ -32,7 +32,7 @@ N005 · Roads, railways, power, water. All of this together is infrastructure.
 
 > 1 C: "INFRASTRUCTURE: roads, rail, power, water"
 
-N006 · The largest payer is the government itself. In its budget for the year twenty twenty-six to twenty-seven it wants to spend twelve point two lakh crore on such things. Twelve years earlier it was two.
+N006 · The largest payer is the government itself. In its budget for the year twenty twenty-six to twenty-seven it wants to spend twelve point two lakh crore on such things. Twelve years earlier it was just two lakh crore.
 
 > 1 C: "Public capital spending: Rs 2 lakh crore (2014-15) → Rs 12.2 LAKH CRORE (budget 2026-27)"
 
@@ -90,7 +90,7 @@ N019 · It can be a trust under SEBI, or a company under the Reserve Bank.
 
 > 1 C: "Trust form: SEBI · company form: RBI"
 
-N020 · And for money from abroad there is a whole town, GIFT City in Gandhinagar in Gujarat. It is India's first international financial services centre.
+N020 · And to bring money from abroad more easily, India built a special zone called GIFT City in Gandhinagar in Gujarat, our first international financial services centre.
 
 > 1 C: "GIFT CITY, GANDHINAGAR, GUJARAT: first INTERNATIONAL FINANCIAL SERVICES CENTRE (IFSC)"
 
@@ -206,7 +206,7 @@ N047 · How much water did the government pour in at the start? Twenty thousand 
 
 > 1 C: "GOVERNMENT'S SHARES: Rs 20,000 CRORE"
 
-N048 · And one bucket was a present. Five thousand crore, for which the government got no shares.
+N048 · And one bucket was free support, five thousand crore, for which the government got no shares.
 
 > 1 C: "GRANT: Rs 5,000 CRORE, no shares"
 
@@ -306,11 +306,11 @@ N071 · And then the independent directors, who have no business with the house.
 
 > 1 C: "INDEPENDENT DIRECTORS: up to 3"
 
-N072 · Who appoints these independent ones? Many say the government. No, the board does it, after a small committee has suggested the names.
+N072 · Who appoints these independent directors? Many guess the government, but the board appoints them after a small committee suggests the names.
 
 > 1 C: "Appointed by the BOARD, on advice of its Nomination and Remuneration Committee"
 
-N073 · One more governance point: regular banking laws do not apply to NaBFID automatically, only the specific provisions that the government notifies for it.
+N073 · Also remember one legal rule: normal banking laws do not apply to NaBFID on their own, only the specific rules that the government officially announces for it.
 
 > 1 C: "Banking Regulation Act, RBI Act: as far as the GOVERNMENT NOTIFIES"
 

@@ -18,7 +18,7 @@ N002 · Badri stands at the gate and already makes plans for us. Keep the house,
 
 > 1 C: ""Keep it, buy soya, sell it when the price is high""
 
-N003 · Not one of the three is allowed. There is a law that ties a bank by its hands and feet, and it is the Banking Regulation Act of nineteen forty-nine.
+N003 · Not one of the three is allowed. There is a law that ties a bank's hands and feet, and it is the Banking Regulation Act of nineteen forty-nine.
 
 > 1 C: "BANKING REGULATION ACT, 1949: what a bank may do, own and hold"
 
@@ -82,7 +82,7 @@ N017 · Section five b.
 
 ## What may it do?
 
-N018 · Section six is the list of what a bank may do besides. It may borrow money. It may lend with security or without.
+N018 · Section six lists what else a bank may do, besides taking deposits and lending. It may borrow money. It may lend with security or without.
 
 > 1 C: "SECTION 6: other permitted business"
 
@@ -98,7 +98,7 @@ N021 · Only if goods were the security for a loan, we may sell them, to get our
 
 > 1 C: "Exception: selling the SECURITY for a loan"
 
-N022 · And the second no is for the house. What we do not need for ourselves, we may keep for seven years at most.
+N022 · And the second no is for the warehouse. Any property we do not need for our own use, we may keep for seven years at most.
 
 > 1 C: "SECTION 9: land and buildings not for own use: at most 7 YEARS"
 
@@ -110,7 +110,7 @@ N024 · Why? Because our depositors want money, and not a warehouse with a rat.
 
 > 1 C: "Depositors want money, not buildings"
 
-N025 · How long may we keep this house without asking anybody?
+N025 · How long may we keep this warehouse without asking anybody?
 
 > 1 C: "Property not for own use: how long?" · H: 6 s
 
@@ -144,7 +144,7 @@ N032 · What if the chair of the managing director stands empty for months? Then
 
 > 1 C: "SECTION 10BB: RBI may appoint a CHAIRMAN or MANAGING DIRECTOR if the post is vacant"
 
-N033 · And there is a new number. If a director holds a share of more than two crore in a firm, the law says that he has an interest in it. Until twenty twenty-five it was five lakh, since nineteen sixty-eight.
+N033 · And there is a new number: if a director holds shares of more than two crore in a firm, the law calls it a substantial interest. Until twenty twenty-five it was five lakh, since nineteen sixty-eight.
 
 > 1 C: "SUBSTANTIAL INTEREST: Rs 2 CRORE since 1 August 2025 (old: Rs 5 lakh)"
 
@@ -174,7 +174,7 @@ N039 · Before it opens, a bank must have a minimum amount of capital. That is s
 
 > 1 C: "SECTION 11: MINIMUM paid-up capital and reserves"
 
-N040 · However many shares somebody has, he may not vote with more than twenty-six per cent. In old books you find ten.
+N040 · No matter how many shares one owner holds, their voting power is capped at twenty-six per cent. In old books you find ten.
 
 > 1 C: "SECTION 12: VOTING RIGHTS at most 26% (old: 10%)"
 
@@ -216,7 +216,7 @@ N049 · Twenty-six per cent.
 
 ## Shares and friends
 
-N050 · May a bank own another company? Yes, it may own a subsidiary company, as long as that company does work related to banking.
+N050 · Under section nineteen, may a bank own another company? Yes, it may own a subsidiary company, as long as that company does work related to banking.
 
 > 1 C: "SECTION 19(1): SUBSIDIARY only for PERMITTED business"
 
@@ -244,7 +244,7 @@ N056 · Can you see why? If the bank falls, its own shares are paper.
 
 > 1 C: "Own shares are worthless when you need them"
 
-N057 · And in section twenty-one the Reserve Bank may say to whom banks shall lend, and with how much security.
+N057 · And under section twenty-one, the Reserve Bank can control bank advances, telling banks whom they may lend to, for what purpose, and how much margin or security they must take.
 
 > 1 C: "SECTION 21: RBI may control ADVANCES"
 
@@ -292,7 +292,7 @@ N067 · Forty per cent.
 
 ## Who gets it after me?
 
-N068 · Now one last rule that every customer asks about at the counter, since November twenty twenty-five: you may name up to four nominees to receive your money.
+N068 · Before we practise, here is one counter rule updated in November twenty twenty-five: under the banking law, a customer may now name up to four nominees to receive their money.
 
 > 1 C: "NOMINATION: up to FOUR persons, since 1 November 2025 (old: one)"
 
@@ -422,7 +422,7 @@ N098 · And what must a bank hold by section twenty-four?
 
 > 1 C: "Section 24?" · H: 6 s
 
-N099 · Cash, gold and government bonds.
+N099 · Cash, gold, and unpledged government bonds.
 
 > 1 C: "CASH · GOLD · APPROVED SECURITIES"
 

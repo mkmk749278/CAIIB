@@ -1,6 +1,6 @@
 # A02 · "Four brothers, one field" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 18 of 18 past questions · last two fresh listeners 8.5 / 8.5 / 9 / 9 and 8 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A1.2, A1.5, A3.6, A3.7 (what kind of economy India is; the three sectors, their share of output and of jobs).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module A · May / June 2027 · figures as on 31 December 2026".
 - Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customers: Halke (wheat farmer), Phool Singh (dal mill), Salma (goods transport). Case: Shipra Mercantile Bank, Ujjain: Farida, Hariprasad.

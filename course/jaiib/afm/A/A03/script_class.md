@@ -1,6 +1,6 @@
 # A03 · "The night the store burned" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 20 of 20 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A1.4 (AS 1, AS 4, AS 5 and AS 29).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · rules as on 31 December 2026". Companies (Accounting Standards) Rules, 2021.
 - Story: Porunai Bank, Tenkasi: Sankari's burnt pickle store at Kuttalam: Thenmozhi, Ponnusamy, Zakira; Sankari, brother Marimuthu, auditor Mr Ganapathy. Case: Karuppanadhi Commercial Bank, Kadayanallur: Sharmila, Vincent.

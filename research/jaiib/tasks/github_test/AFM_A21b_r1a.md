@@ -128,13 +128,13 @@ The training. That is the same rule as with machines.
 
 So the cost is thirteen lakh twenty thousand. The licence runs six years, but the program will be out of date in four. And the residual value?
 
-For machines you had a limit of five per cent. For intangible assets the standard says zero. Nobody buys old software from you.
+For machines, Schedule Two normally caps residual value at five per cent. For intangible assets, A-S twenty-six assumes zero. Nobody buys old software from you.
 
 Only if somebody has promised to buy it, or there is a real market for it, you may take another figure.
 
 And the method? If you cannot say how the benefit is used up, take the straight line.
 
-What is the amortisation of one year? (pause 12 seconds)
+Remember: cost thirteen lakh twenty thousand, four years, residual value zero. What is the amortisation of one year? (pause 12 seconds)
 
 Three lakh thirty thousand.
 
@@ -156,7 +156,7 @@ And on which of the four is neither depreciation nor amortisation charged? (paus
 
 On land.
 
-A copyright follows the same rule as a patent. The time of the law, or the time of real use, whichever is shorter, and normally not above ten years.
+A copyright follows the same rule as a patent: take the shorter of the legal life and the real useful life, and normally not more than ten years.
 
 Now let us test you in a colder place. At Kabbinal Bank in Coonoor, Noor and Prakash read the balance sheet of a tea brand.
 
@@ -204,7 +204,7 @@ Which life do you take, the legal or the economic one? (pause 6 seconds)
 
 The shorter one.
 
-And what happens to her own good name? (pause 6 seconds)
+And what happens to the good name she built up herself? (pause 6 seconds)
 
 It stays out of the book.
 

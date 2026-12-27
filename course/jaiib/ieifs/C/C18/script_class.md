@@ -86,11 +86,11 @@ N018 · Our Reserve Bank Act has a chapter only for these companies, Chapter thr
 
 > 1 C: "RBI ACT, CHAPTER III-B"
 
-N019 · Forty-five I A. No start without a certificate and without the minimum net owned fund.
+N019 · First is Section forty-five I A, which says no company can start without a certificate and the minimum net owned fund.
 
 > 1 C: "Section 45-IA: CERTIFICATE OF REGISTRATION + minimum NET OWNED FUND"
 
-N020 · Forty-five I B, the safe part of the deposits that we just had.
+N020 · Second is Section forty-five I B, which covers the safe liquid part of the deposits we just talked about.
 
 > 1 C: "Section 45-IB: LIQUID ASSETS"
 
@@ -122,7 +122,7 @@ N027 · Let us do one example. Suppose the owned fund is a hundred crore, and ei
 
 > 1 C: "100 − (18 − 10) = Rs 92 CRORE"
 
-N028 · And the minimum? Ten crore for the investment and credit company, for the microfinance company and for the factor.
+N028 · And what is the minimum? Ten crore for an investment and credit company, a microfinance company, and a factor, which is a firm that buys unpaid trade bills.
 
 > 1 C: "Rs 10 CRORE: ICC, MFI, FACTOR (old ones by 31 March 2027)"
 
@@ -188,7 +188,7 @@ N043 · And we may not take over bills that they have discounted, except when a 
 
 > 1 C: "NO rediscounting of their bills, except maker-to-dealer bills for VEHICLES"
 
-N044 · In a story in the paper a company for solar loans has more and more bad loans. What is wise? To lend together with a bank, co-lending, and share the risk.
+N044 · So if a finance company giving solar loans sees rising bad loans, the safer exam answer is co-lending, meaning it lends together with a bank to share the risk.
 
 > 1 C: "Rising defaults → CO-LENDING with a bank, share the risk"
 
@@ -260,7 +260,7 @@ N060 · It holds for companies that take deposits, and for those with customers 
 
 > 1 C: "NBFCs covered: DEPOSIT-TAKING, or with customers and assets of Rs 100 CRORE and more"
 
-N061 · Not for housing finance companies, not for core investment companies, not for the two that pay for roads.
+N061 · It does not cover housing finance companies, core investment companies that only hold group shares, or the two infrastructure finance companies.
 
 > 1 C: "NOT covered: HOUSING FINANCE · CORE INVESTMENT · INFRASTRUCTURE FINANCE and DEBT FUND · primary dealers"
 

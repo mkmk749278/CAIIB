@@ -100,7 +100,7 @@ N021 · On the sixteenth of June.
 
 > 1 C: "16 JUNE"
 
-N022 · The next one. Drawn on the twelfth of January, three months.
+N022 · The next one. Try the next one: drawn on the twelfth of January for three months after date.
 
 > 1 C: "12 January · 3 months"
 
@@ -128,7 +128,7 @@ N028 · The third of March.
 
 > 1 C: "3 MARCH"
 
-N029 · And in a leap year? The month ends on the twenty-ninth. Three days later it is again the third of March.
+N029 · And in a leap year? February ends on the twenty-ninth, so counting the first, second, and third of March still brings you to the third of March.
 
 > 1 C: "Leap year: 29 February + 3 = 3 MARCH"
 
@@ -200,7 +200,7 @@ N045 · The fourth step. You have the due day, and it is a Sunday or a public ho
 
 > 1 C: "Due day = SUNDAY or PUBLIC HOLIDAY: earlier or later?"
 
-N046 · Everybody guesses later. The law says earlier. On the business day before.
+N046 · Everybody guesses the day after, but the law says earlier, on the business day before.
 
 > 1 C: "→ the business day BEFORE"
 
@@ -258,7 +258,7 @@ N059 · In the other you take the real days, and the year has three hundred and 
 
 > 1 C: "ACTUAL / 365: real days ÷ 365 → usual for RUPEE bills"
 
-N060 · A bill of seventy-three thousand has twenty days to run, at ten per cent. Real days, over three hundred and sixty-five.
+N060 · A bill of seventy-three thousand has twenty days to run, at ten per cent, hint, seventy-three divides neatly into three hundred and sixty-five.
 
 > 1 C: "Rs 73,000 · 20 days · 10% · ÷ 365"
 

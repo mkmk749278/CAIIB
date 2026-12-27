@@ -1,6 +1,6 @@
 # C13 · "Four crates on platform two" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 20 of 20 past questions · last two fresh listeners 8 / 8 / 9 / 8 and 8 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C4.10 to C4.13 (SIDBI, EXIM Bank, NABARD, NHB).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · rules as on 31 December 2026".
 - Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customer: Nisar (workshop). Case: Shyok Bank, Leh: Kunzang, Vikram.
@@ -44,7 +44,7 @@ N008 · It sits in Lucknow. Everybody guesses Mumbai.
 
 > 1 C: "Head office: LUCKNOW"
 
-N009 · It is the main house for micro, small and medium firms. It gives the banks money for them, and it also lends directly.
+N009 · It is the main house for micro, small and medium firms. It refinances banks that lend to them, and it also lends directly.
 
 > 1 C: "Principal institution for MSMEs · REFINANCE + DIRECT loans"
 
@@ -68,7 +68,7 @@ N014 · For a machine it begins at ten lakh rupees, and for other things at twen
 
 > 1 C: "From Rs 10 LAKH for EQUIPMENT · from Rs 25 LAKH for others"
 
-N015 · You may take up to ten years to pay it back, and in the first three years you need not repay. No other direct loan of SIDBI runs so long.
+N015 · You may take up to ten years to pay it back, with a moratorium of up to three years before principal repayment starts. No other direct loan of SIDBI runs so long.
 
 > 1 C: "Up to 10 YEARS, of which up to 36 MONTHS free = the longest"
 
@@ -114,7 +114,7 @@ N025 · In the exam, a common wrong option says that the Reserve Bank owns EXIM 
 
 > 1 C: "NOT owned by RBI"
 
-N026 · It pays for exports, and for imports too. It even pays for trade between two other countries, when India only stands in between.
+N026 · It pays for exports, and for imports too. It even finances trade between two foreign countries where an Indian firm acts as the middleman.
 
 > 1 C: "Finances EXPORTS · IMPORTS · trade between THIRD COUNTRIES"
 
@@ -172,7 +172,7 @@ N039 · It has a law of its own from nineteen eighty-one, and it also manages th
 
 > 1 C: "NABARD ACT, 1981 · manages RIDF"
 
-N040 · It began with a hundred crore, and since twenty eighteen its authorised capital can go up to thirty thousand crore. An old answer key says three hundred crore, which is wrong.
+N040 · It began with a hundred crore, and since twenty eighteen its authorised capital can go up to thirty thousand crore, so ignore any old answer key that says three hundred crore.
 
 > 1 C: "CAPITAL: began with Rs 100 crore · may go up to Rs 30,000 CRORE (2018)"
 
@@ -260,7 +260,7 @@ N060 · The Government of India.
 
 ## All four side by side
 
-N061 · Let us push the crates together. When you mix up the years, think of the crop first. Farms and foreign trade came in eighty-two, houses in eighty-eight, small firms in ninety.
+N061 · Let us push the crates together. To keep the years straight, remember the order of need: farms and foreign trade came first in eighty-two, houses in eighty-eight, and small firms in ninety.
 
 > 1 C: "1982: NABARD, EXIM BANK · 1988: NHB · 1990: SIDBI"
 

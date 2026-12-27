@@ -100,7 +100,7 @@ N021 · And for the written down value? The even burden. And it takes away much 
 
 > 1 C: "WDV + : even burden · fits things that are soon OUTDATED · accepted for tax"
 
-N022 · Against it, something always stays in the book. And to find the right rate from cost, life and scrap, you need a root, which is not a sum for your basic calculator.
+N022 · Against it, something always stays in the book. And to find the exact rate from cost, life and scrap, you need an n-th root formula, which a basic calculator cannot easily do.
 
 > 1 C: "WDV − : never zero · finding the RATE needs a root formula"
 
@@ -160,7 +160,7 @@ N035 · It wants only that the method follows the way in which the asset is used
 
 > 1 C: "AS 10 names: STRAIGHT LINE · DIMINISHING BALANCE · UNITS OF PRODUCTION"
 
-N036 · The textbooks add more. Sum of the years' digits, sinking fund, annuity, machine hour rate. And revaluation for loose tools, where you simply value them again each year.
+N036 · Textbooks add a few more names you should recognise: sum of the years' digits, sinking fund, annuity, machine hour rate, and revaluation for loose tools, where you simply value them again each year.
 
 > 1 C: "+ SUM OF THE YEARS' DIGITS · SINKING FUND · ANNUITY · MACHINE HOUR RATE · REVALUATION (loose tools)"
 
@@ -214,7 +214,7 @@ N048 · Twenty thousand.
 
 > 1 C: "Rs 20,000"
 
-N049 · And the depreciation of the second year is two thirds of that.
+N049 · And the depreciation of the second year is two thirds of twenty thousand.
 
 > 1 C: "Year 2: 2/3 of 20,000"
 
@@ -240,7 +240,7 @@ N054 · Double declining balance.
 
 ## Part of a year
 
-N055 · Marimuthu's car came on the first of October. How much of the first year does it carry in the accounts?
+N055 · One quick timing reminder before we finish: Marimuthu's car came on the first of October. How much of the first year does it carry in the accounts?
 
 > 1 C: "Car, 1 OCTOBER, books close 31 MARCH"
 
@@ -274,7 +274,7 @@ N062 · Yes, if the new method fits the use of the machine better. And what abou
 
 > 1 C: "YES, if it fits the use better"
 
-N063 · AS Ten treats the change as a change in an estimate. You go on from today's book value, and only the coming years change. The old rule wanted everything calculated again from the start. That is gone.
+N063 · AS Ten treats the change as a change in an estimate. You go on from today's book value, and only the coming years change. The old rule wanted every past year calculated again from the start, but that rule is gone.
 
 > 1 C: "CHANGE IN ESTIMATE → only the FUTURE · old rule (recalculate the past): GONE"
 

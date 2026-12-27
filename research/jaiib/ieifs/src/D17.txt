@@ -17,7 +17,7 @@ For banks it is defined in the Reserve Bank of India Act, section forty-five U. 
 The next useful section is forty-five W. It gives the Reserve Bank the power to make rules for derivatives on interest, currency and credit. || SECTION 45W: RBI makes the rules for interest, currency and credit derivatives
 For derivatives on shares there is another law, the Securities Contracts Act, and there SEBI makes the rules. || Shares: SECURITIES CONTRACTS (REGULATION) ACT, 1956, section 2(ac) · SEBI
 Three signs tell you that something is a derivative. Its value moves with something else. You pay little or nothing at the start. And it is settled later. || 3 SIGNS: moves with an UNDERLYING · LITTLE or NO money at the start · settled LATER
-The second sign is the favourite trap. If an option says it needs a large investment at the start, it is wrong. || TRAP: "large initial investment" is WRONG
+The second sign is the favourite exam trap. If an exam choice says a derivative needs a large investment at the start, it is wrong. || TRAP: "large initial investment" is WRONG
 And then the last part of my question. Why does one win what the other loses? Badri sells his wheat today for later at two thousand five hundred a quintal. Then the market price rises by a hundred. || Agreed: 2,500 · market later: 2,600
 Badri loses a hundred, and the buyer gains exactly this hundred. Together it is zero. So we call it a zero-sum game. || −100 + 100 = 0: ZERO-SUM GAME
 Which section of the Reserve Bank Act defines a derivative? || RBI Act: derivative defined in? || 7
@@ -31,7 +31,7 @@ The first real market of this kind was the rice exchange in Osaka. So if they as
 Chicago followed in eighteen forty-eight with grain. || CHICAGO BOARD OF TRADE, 1848: grain
 Until about nineteen seventy it was mostly about harvests. Then exchange rates began to move freely, and derivatives on money appeared. || From the 1970s: CURRENCIES, SHARES, INTEREST
 India began in June two thousand, with futures on a share index. The L. C. Gupta Committee had prepared it. || INDIA: JUNE 2000, INDEX FUTURES · L. C. GUPTA COMMITTEE
-A year later came index options and stock options, and in November two thousand one futures on single shares. || 2001: index options (June) · stock options (July) · stock futures (November)
+A year later came index options and stock options. And in November two thousand one came futures on single shares. || 2001: index options (June) · stock options (July) · stock futures (November)
 And for dollars against rupees? Currency futures came in August two thousand and eight. || CURRENCY FUTURES: AUGUST 2008
 How large is all this in the world? The contracts outside the exchanges add up to eight hundred and forty-six trillion dollars. || WORLD, over the counter: 846 TRILLION dollars NOTIONAL (June 2025)
 But this is only the amount on which they are calculated, the notional amount. What the contracts are really worth is about twenty-two trillion. || NOTIONAL 846 ↔ real MARKET VALUE 21.8 trillion
@@ -60,7 +60,7 @@ Think of clothes. On the exchange you buy a shirt in a fixed size. Over the coun
 On the exchange the clearing corporation stands between the two. If one cannot pay, it pays. Over the counter you carry this risk yourself. || EXCHANGE: CLEARING CORPORATION guarantees · OTC: COUNTERPARTY RISK
 On the exchange you give a security deposit first, the margin. And every evening gains and losses are settled. || EXCHANGE: MARGIN + DAILY settlement (MARK TO MARKET)
 Currency contracts on the exchange run for twelve months at most, and are settled in rupees, even euro against dollar. || CURRENCY on the exchange: up to 12 MONTHS, settled in RUPEES
-A trap. A trading screen for banks, an electronic trading platform, is not an exchange. What is traded there counts as over the counter. || ELECTRONIC TRADING PLATFORM: counts as OTC
+Watch one exam trap: even if banks use an electronic trading platform on a screen, it is not an exchange, so deals there still count as over the counter. || ELECTRONIC TRADING PLATFORM: counts as OTC
 Which one is standardised, exchange-traded or over the counter? || Standardised: exchange or OTC? || 6
 Exchange-traded. || EXCHANGE-TRADED
 Where do you have the risk that your partner does not pay? || Partner may not pay: exchange or OTC? || 6
@@ -68,7 +68,7 @@ Over the counter. || OTC
 ## Who uses it, and why?
 Who uses derivatives? Three kinds of people meet here. Halke exports soya cake and fears a falling dollar. He wants to sleep well, so he is a hedger. || HEDGER: has a real risk, wants to REDUCE it
 A man in Indore has no export at all. He only thinks that the dollar will rise, and bets on it. He is a speculator. || SPECULATOR: no real exposure, BETS on a price
-Do not despise him. He takes the risk that Halke wants to give away. || He takes over risk and brings LIQUIDITY
+Do not look down on him. He takes the risk that Halke wants to give away. || He takes over risk and brings LIQUIDITY
 And the third sees two different prices for the same thing, and buys and sells in the same second. The arbitrageur. || ARBITRAGEUR: buys and sells AT THE SAME TIME, no risk
 So what are derivatives good for? They move risk from one who fears it to one who wants it. || FUNCTION 1: RISK TRANSFER (hedging)
 They show today what people expect for tomorrow. That is price discovery. || FUNCTION 2: PRICE DISCOVERY
@@ -85,7 +85,7 @@ A future is the same thing in a standard size, on an exchange. || FUTURE: EXCHAN
 If an exam option says a future can be customised to your needs, it is wrong. That is a forward. || TRAP: futures are NOT customisable
 A swap is an exchange of payments, again and again, for example fixed interest against floating. || SWAP: exchange of PAYMENT STREAMS
 And an option is different. The buyer has a right, but no duty. Only the seller has a duty. || OPTION: BUYER has a RIGHT, no duty · SELLER has the DUTY
-In the first three, gain and loss are equally open for both sides. The books say linear. The option is not linear, because the buyer can only lose what he paid for it. || LINEAR: forward, future, swap · NON-LINEAR: OPTION, buyer loses only the PREMIUM
+In the first three, gain and loss move equally on both sides like a straight line, so books call them linear. An option is not linear, because the buyer's loss is capped at the price paid for it. || LINEAR: forward, future, swap · NON-LINEAR: OPTION, buyer loses only the PREMIUM
 Does an option put a duty on both sides? || Option: duty for both? || 6
 No, only on the seller. || NO: only the SELLER
 Forward, future, option. Which one is not linear? || Forward · future · option: NOT linear? || 6

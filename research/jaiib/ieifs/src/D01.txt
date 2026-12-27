@@ -18,7 +18,7 @@ Every place or network where such things are made and traded is a financial mark
 You need a buyer, a seller, a thing and a price. You do not need a building. || NEEDED: buyer, seller, asset, price · NOT needed: a PHYSICAL PLACE
 Who comes there? Those who want money, companies, banks, and also the government, which is the largest borrower of all. || ISSUERS: companies, banks, GOVERNMENT
 Those who give money, families, funds, insurers, and investors from abroad. || INVESTORS: households, mutual funds, insurers, pension funds, foreign investors
-And between them the brokers, and above them the watchmen from the last classes. || INTERMEDIARIES: brokers, dealers · REGULATORS: RBI, SEBI, IRDAI, PFRDA
+Between them sit the brokers, and above them sit the regulators, like the Reserve Bank and SEBI, that we met in earlier classes. || INTERMEDIARIES: brokers, dealers · REGULATORS: RBI, SEBI, IRDAI, PFRDA
 Buyer, seller, price, building. What can be missing? || Buyer · seller · price · building: NOT needed? || 6
 The building. || PHYSICAL PLACE
 ## Before and after ninety-one
@@ -26,7 +26,7 @@ Before nineteen ninety-one it was hardly a market. The government said what a lo
 Even the price of a new share was fixed by an office, the Controller of Capital Issues. || CONTROLLER OF CAPITAL ISSUES (CCI) fixed the price of new shares
 Then this office was closed. SEBI got its law in January ninety-two. || CCI abolished · SEBI ACT, 30 January 1992
 The shouting on the floor became a screen. The paper share became an entry in an account. || SCREEN-BASED TRADING · DEMATERIALISATION
-And the government stopped printing money for itself by short papers without a limit, the ad hoc treasury bills. Since April ninety-seven it gets only small advances for a few weeks, the ways and means advances. || AD HOC TREASURY BILLS ended → WAYS AND MEANS ADVANCES, April 1997
+The government also stopped borrowing without limit through ad hoc treasury bills, which meant printing money. Since April nineteen ninety-seven, it only gets temporary short-term advances, called ways and means advances. || AD HOC TREASURY BILLS ended → WAYS AND MEANS ADVANCES, April 1997
 Another step came in twenty eighteen. For short loans against bonds there was a system called CBLO. In its place came TREPS, and the clearing corporation CCIL runs it. || 2018: CBLO → TREPS (TRI-PARTY REPO), run by CCIL
 How it works, you hear in the next class. || TREPS: next class
 What came in place of the ad hoc treasury bills? || Ad hoc treasury bills → ? || 7
@@ -37,7 +37,7 @@ The Controller of Capital Issues. || CONTROLLER OF CAPITAL ISSUES
 Here vegetables are on the left and grain on the right. What spoils soon, and what keeps for long. Money is sorted in the same way, by time. || Sorted by TIME
 Up to one year it is the money market. The Reserve Bank regulates it. || MONEY MARKET: up to 1 YEAR · RBI
 Over one year it is the capital market, shares and long bonds. There it is mainly SEBI. || CAPITAL MARKET: over 1 YEAR, shares and bonds · SEBI
-On the left side lie these papers. Treasury bills, by which the government borrows for ninety-one, a hundred and eighty-two, or three hundred and sixty-four days. || TREASURY BILLS: Government of India, 91 · 182 · 364 days, no interest coupon, sold below face value
+On the left, the short-term side, lie these papers. Treasury bills, by which the government borrows for ninety-one, a hundred and eighty-two, or three hundred and sixty-four days. || TREASURY BILLS: Government of India, 91 · 182 · 364 days, no interest coupon, sold below face value
 Commercial paper is the short promise of a strong company, without security. And the certificate of deposit is the short paper of a bank. || COMMERCIAL PAPER (CP): company, UNSECURED · CERTIFICATE OF DEPOSIT (CD): bank
 Then there is call money, from one bank to the other for a single night, without security. || CALL MONEY: 1 day, bank to bank, UNSECURED
 And the loan against bonds for a few days, the repo. || REPO: against securities
@@ -56,7 +56,7 @@ If it is new, the company gets the money. That is the primary market, for exampl
 If it is used, one investor sells to another. The company gets nothing. That is the secondary market, the stock exchange. || SECONDARY MARKET: investor to investor, the company gets NOTHING
 Without the second nobody would like the first. You buy more gladly when you know that you can sell again. || Secondary market gives LIQUIDITY
 And a third way to sort them: on an exchange everything is standardised, same lot size, same settlement day, and a clearing house in the middle guarantees the trade. || EXCHANGE-TRADED: standard contracts, central counterparty
-Over the counter, OTC, two people agree by themselves, and it is made to measure. || OVER THE COUNTER (OTC): two parties, made to measure
+Over the counter, or OTC, two sides agree directly with each other, and the deal is custom-made for them. || OVER THE COUNTER (OTC): two parties, made to measure
 Many think that this is without rules. No. In India such trades must be reported on platforms of their own. || OTC ≠ unregulated: reported on NDS-CALL, CROMS, F-TRAC
 Beside these there are markets for foreign currency, for derivatives, for insurance and for pensions. || Also: FOREX · DERIVATIVES · INSURANCE · PENSION markets
 Rukhmini buys shares on the exchange from somebody in Pune. Does the company get her money? || Shares bought on the exchange: does the company get money? || 7
@@ -68,7 +68,7 @@ He need not run from mill to mill. It saves time and money. || 2. LOWER SEARCH A
 He learns what soya is worth today. || 3. PRICE DISCOVERY
 And his sacks go where they are needed. With money it is the same, savings go into factories. || 4. SAVINGS → INVESTMENT
 A financial market can do two things more: it can pass on risk to somebody willing to carry it. || 5. RISK TRANSFER
-And when the Reserve Bank changes its rate, the market carries this into every loan. || 6. TRANSMITS the Reserve Bank's policy rate
+And when the Reserve Bank changes its policy rate, the market passes that change along into every loan rate. || 6. TRANSMITS the Reserve Bank's policy rate
 Good firms get money easily, weak firms must pay more. So the money goes to the better ones. || Better firms: cheaper money
 What does it not give? A guarantee. No market promises you a fixed gain. || NOT a function: GUARANTEED RETURN
 And who is always there to buy and to sell, even on a quiet day? The market maker. He names two prices all the time, one at which he buys, one at which he sells. || MARKET MAKER: always quotes a BUY and a SELL price (for example primary dealers)

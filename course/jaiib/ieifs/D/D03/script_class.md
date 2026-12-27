@@ -106,7 +106,7 @@ N023 · And this was only for ninety-one days. You want to know it for a whole y
 
 > 1 C: "× 365 ÷ 91"
 
-N024 · On the calculator, one point seven five, divided by ninety-eight point two five, times three hundred and sixty-five, divided by ninety-one, times a hundred.
+N024 · On your calculator, type one point seven five, divide by ninety-eight point two five, multiply by three hundred and sixty-five, divide by ninety-one, and multiply by a hundred.
 
 > 1 C: "1.75 ÷ 98.25 × 365 ÷ 91 × 100"
 
@@ -222,7 +222,7 @@ N051 · Its loans with the banks must be in order, that is, standard.
 
 > 1 C: "Bank loans classified STANDARD"
 
-N052 · A company no longer needs to show a minimum net worth, though other bodies such as a limited liability partnership still need a net worth of a hundred crore.
+N052 · For a regular company there is no minimum net worth rule now, though other bodies like an LLP still need a net worth of one hundred crore.
 
 > 1 C: "OTHER BODIES (for example an LLP): net worth Rs 100 CRORE · companies: no fixed amount now"
 
@@ -238,7 +238,7 @@ N055 · How much may individual investors buy, all of them together? A quarter o
 
 > 1 C: "INDIVIDUALS (with HUFs) together: up to 25% of the issue"
 
-N056 · And who does not pay back may not issue again until all is paid, or for six months, whichever comes first.
+N056 · Any company that defaults cannot issue fresh commercial paper until it clears the dues, or for six months, whichever comes first.
 
 > 1 C: "DEFAULT: barred until repaid or 6 MONTHS, whichever is earlier"
 
@@ -276,7 +276,7 @@ N064 · Now our bank needs money too. It goes to another bank with this bill, an
 
 > 1 C: "BILLS REDISCOUNTING SCHEME (BRDS): a bill discounted a SECOND time, bank to bank"
 
-N065 · It does not send all the little bills. It writes one paper over all of them, the derivative usance promissory note.
+N065 · It does not send all the little bills one by one. Instead, it writes one combined paper called a derivative usance promissory note, meaning a future-dated promise backed by those bills.
 
 > 1 C: "DERIVATIVE USANCE PROMISSORY NOTE: one paper for many bills"
 
@@ -346,7 +346,7 @@ N081 · Two crore.
 
 > 1 C: "Rs 2 CRORE"
 
-N082 · And his cousin has a bill for software work and wants the bank to rediscount it with another one. Possible?
+N082 · And his cousin has a bill for software work and wants the bank to rediscount it with another bank. Is that possible?
 
 > 1 C: "Bill for software work: BRDS?" · H: 7 s
 

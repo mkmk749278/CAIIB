@@ -1,6 +1,6 @@
 # A08 · "How large may the loan be?" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 11 of 11 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8 / 8.5 / 9.5 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A4.3 (priority sector: loan limits for education, housing, social infrastructure and renewable energy; priority sector lending certificates; shortfall and RIDF).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module A · May / June 2027 · rules as on 31 December 2026 · RBI Priority Sector Lending Directions, 2025".
 - Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customers: Ratan (soya farmer), Nisar (tractors for rent), Mr Ekka (house), Dr Bhavna (clinic), Pannalal (solar roof). Case: Godavari Commercial Bank, Nashik: Shaila, Abhay.

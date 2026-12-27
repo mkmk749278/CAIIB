@@ -210,7 +210,7 @@ N048 · Forty-five lakh.
 
 ## Why does she do it?
 
-N049 · Now, why does an exporter like forfaiting? First, a sale on credit becomes a sale for cash.
+N049 · Now, why does an exporter like forfaiting? Now, why does an exporter like forfaiting? First, a sale on credit becomes a sale for cash.
 
 > 1 C: "CREDIT SALE → CASH SALE"
 

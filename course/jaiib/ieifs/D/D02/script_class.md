@@ -44,7 +44,7 @@ N008 · In all three of them nobody gives a security. It is only the word of the
 
 > 1 C: "All three: UNSECURED"
 
-N009 · Notice money is the darling of the examiner, more than forty questions. Some offer you two to seven days. It is fourteen.
+N009 · Notice money is a favourite of the examiner, with more than forty questions. Wrong options often say two to seven days, but remember it is two to fourteen.
 
 > 1 C: "Trap: "2 to 7 days""
 
@@ -98,7 +98,7 @@ N021 · But since the thirtieth of November, twenty twenty-six, there are new di
 
 > 1 C: "NEW, 30 November 2026: TERM MONEY open to larger NBFCs and to all India financial institutions"
 
-N022 · Companies may lend there, but not borrow. And payments banks may only borrow.
+N022 · In term money, regular companies may lend but not borrow, and payments banks may only borrow.
 
 > 1 C: "TERM MONEY: COMPANIES only LEND · PAYMENTS BANKS only BORROW"
 
@@ -204,7 +204,7 @@ N047 · And she must report it in fifteen minutes, on CROMS for government bonds
 
 > 1 C: "REPORT in 15 minutes: CROMS (government) · F-TRAC (others)"
 
-N048 · There is one more gift. Money borrowed against government bonds does not count for the cash reserve and the liquidity ratio.
+N048 · There is one more big benefit. Money borrowed against government bonds is exempt from the cash reserve and liquidity ratio rules.
 
 > 1 C: "Borrowed against government securities: NO CRR, NO SLR on it"
 
@@ -300,7 +300,7 @@ N070 · The smallest offer was one crore.
 
 > 1 C: "Smallest bid: Rs 1 CRORE"
 
-N071 · The bonds that a bank pledged had to have a maturity at least as long as the loan, though it could substitute them with other bonds in between as often as it liked.
+N071 · The pledged bonds had to mature on or after the loan's end date. Still, a bank could swap them for other eligible bonds in between as often as it liked.
 
 > 1 C: "Security: at least as long as the loan · may be EXCHANGED any number of times"
 
@@ -324,7 +324,7 @@ N076 · In April there was a second round for finance companies. At least half o
 
 > 1 C: "TLTRO 2.0 (April 2020): for NBFCs · at least 50% to SMALL and MID-SIZED ones and MFIs"
 
-N077 · For the States there was help at the same time as well, larger ways and means advances.
+N077 · Around the same time, State governments also received help through larger ways and means advances.
 
 > 1 C: "+ higher WAYS AND MEANS ADVANCES for States"
 

@@ -45,15 +45,15 @@ What does a usance bill have that a cheque never has? || BILL has, CHEQUE has no
 An acceptance, a stamp and extra days. || ACCEPTANCE · STAMP · DAYS OF GRACE
 ## Who belongs to the club
 These three have a common name. Negotiable instruments. The word means that you can pass them on, and with the paper goes the right to the money. || NEGOTIABLE INSTRUMENTS: pass on the paper = pass on the right
-The Act of eighteen eighty-one names exactly three. Promissory note, bill of exchange and cheque, payable to order or to bearer. || NEGOTIABLE INSTRUMENTS ACT, 1881: NOTE · BILL · CHEQUE
+The Act of eighteen eighty-one names exactly three: promissory note, bill of exchange, and cheque, payable to a named person, called order, or to whoever holds it, called bearer. || NEGOTIABLE INSTRUMENTS ACT, 1881: NOTE · BILL · CHEQUE
 Section four is the note, section five the bill, section six the cheque. || s. 4 note · s. 5 bill · s. 6 cheque
 A fixed deposit receipt, a share certificate. They are worth money too, but this law does not count them here. || NOT: FIXED DEPOSIT RECEIPT · SHARE CERTIFICATE
 Promissory note, cheque, fixed deposit receipt, bill of exchange. Which one is not a negotiable instrument? || Note · cheque · fixed deposit receipt · bill: which is NOT? || 8
 The fixed deposit receipt. || FIXED DEPOSIT RECEIPT
-You may also meet the traveller's cheque. A bank sells it for a fixed amount before a journey. You sign it once when you buy it, and once more in front of the person who pays you. || TRAVELLER'S CHEQUE: prepaid, fixed amount, TWO signatures: when bought, when cashed
+One more cheque-like paper you may see in the exam is a traveller's cheque: a bank sells it for a fixed amount before a journey, and you sign it once when you buy it and once more in front of the person who pays you. || TRAVELLER'S CHEQUE: prepaid, fixed amount, TWO signatures: when bought, when cashed
 ## Real trade or not, here or abroad
 Sankari has really sold pickles. So her bill is a trade bill. If two friends draw a bill without any sale, only to get money, it is an accommodation bill. You will meet it soon, with its dangers. || TRADE BILL: real sale · ACCOMMODATION BILL: no sale, only to raise money
-Our traders used such papers long before the English law came. They are called hundis. || HUNDI: old Indian credit paper
+Also remember a one-line term from history: Indian traders used such papers long before the English law came, and they called them hundis. || HUNDI: old Indian credit paper
 And the paper knows two homes. If a bill is drawn in India, and it is payable in India or drawn on a person who lives in India, it is an inland bill. || INLAND: drawn in INDIA + payable in India or drawn on a person resident in India
 All others are foreign bills. || all others: FOREIGN
 A bill is drawn in Madurai on a trader who lives in Kochi, payable in Colombo. Inland or foreign? || Drawn in Madurai · on a resident of Kochi · payable in Colombo: inland or foreign? || 11
@@ -66,7 +66,7 @@ If she writes only her name, everybody who holds the paper can ask for the money
 If she writes, pay to the salt merchant, and signs, it is an endorsement in full. || name + "pay to …" → IN FULL
 What does a signature on the back of a cheque show, when it is given to another person? || Signature on the BACK, given to another: what is it? || 8
 An endorsement. || ENDORSEMENT
-A word on cheques again, since the paper mixes them in. Two parallel lines across the face, and the money goes only through a bank. That is a general crossing. || TWO LINES → GENERAL CROSSING → pay only through a bank
+While we are speaking of writing on cheques and bills, remember crossing on cheques: two parallel lines across the face mean the money goes only through a bank, which is called a general crossing. || TWO LINES → GENERAL CROSSING → pay only through a bank
 With the name of a bank across it, it is a special crossing, and then not even the lines are necessary. || NAME of a BANK → SPECIAL CROSSING (lines not necessary)
 ## Four words of the trade
 Back to our bill of sixty thousand. Four things can happen to it before or on the last day, and each has its own word. || Four words
@@ -114,7 +114,7 @@ Let him sign, and meanwhile you repeat. A note, a bill, a cheque. Who writes eac
 The debtor writes the note, the creditor the bill, and the account holder the cheque. || NOTE: debtor · BILL: creditor · CHEQUE: customer of the bank
 What makes the drawee liable? || What makes the DRAWEE liable? || 6
 His acceptance. || ACCEPTANCE
-And who writes down that a bill was not paid? || Who records a dishonour? || 6
+And which official writes down the formal note that a bill was not paid? || Who records a dishonour? || 6
 A notary public. || NOTARY PUBLIC
 Mr Selvaraj has signed. Accepted, it says across the bill, and below it stands today's date. Marimuthu counts on his fingers. || ACCEPTED: Selvaraj
 Three months, he says, so I go to him on that very day. Not quite, says Zakira. If you go on that day, he may send you home, and he would be right. || Three months later, and still too early?

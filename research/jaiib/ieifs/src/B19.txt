@@ -36,13 +36,13 @@ Total expenditure one hundred, revenue fifty, nothing else. How much must be bor
 Fifty. One old question gave these two numbers, and then a fiscal deficit of seventy beside them. That does not fit together. But remember the rule. What must be borrowed is the fiscal deficit, never something else. || BORROWING = FISCAL DEFICIT, always
 Can the revenue deficit be larger than the fiscal deficit? Many papers write, it is always larger. This is wrong. || "Revenue deficit is ALWAYS larger than fiscal deficit" = WRONG
 In most years it is smaller, because it is only the rice, and in the fiscal deficit are the rice and the bridges. || Our budget: revenue deficit 1.5% · fiscal deficit 4.3%
-And a small sister. The government does not only borrow, it also lends, to the States for example. If you take off what it has lent on, you get the net fiscal deficit. || NET FISCAL DEFICIT = GROSS FISCAL DEFICIT − NET LENDING by the government
+There is one related figure too. The government does not only borrow; it also lends money, to the States for example. If you take off what it has lent on, you get the net fiscal deficit. || NET FISCAL DEFICIT = GROSS FISCAL DEFICIT − NET LENDING by the government
 From the gross to the net fiscal deficit. What do you take off? || Gross → net fiscal deficit: minus? || 6
 The net lending. || NET LENDING
 ## Without the old burden
 Third question. A family has an old housing loan, taken by the grandfather. How do they live today, if you leave out the interest on the old loan? || And without the OLD burden?
 Take the fiscal deficit, and take off the interest. This is the primary deficit. No other question in this paper has come so often, close to fifty times. || PRIMARY DEFICIT = FISCAL DEFICIT − INTEREST PAYMENTS
-Sixteen point nine six, minus fourteen point zero four. Two point nine two lakh crore are left, zero point seven per cent of the GDP. || 16.96 − 14.04 = 2.92 lakh crore = 0.7% of GDP
+Sixteen point nine six, minus fourteen point zero four. Two point nine two lakh crore is left, which is zero point seven per cent of the GDP. || 16.96 − 14.04 = 2.92 lakh crore = 0.7% of GDP
 Do you see what that means? Of nearly seventeen lakh crore that we borrow, fourteen go only to pay interest on old loans. || Most of the new loan pays OLD interest
 Never add the interest. You take it off. || MINUS interest, never plus
 Fiscal deficit twelve point five trillion, interest one point eight. The primary deficit? || Fiscal deficit 12.5 trillion · interest 1.8 trillion: primary deficit? || 11
@@ -99,7 +99,7 @@ Third. How do you get from there to the primary deficit? || 3. Fiscal → primar
 Less the interest payments. || − INTEREST PAYMENTS
 Fourth. True or false: in a growing country, the fiscal deficit must always be zero by law? || 4. "In emerging economies fiscal deficit is legally always zero": true? || 6
 No. || FALSE
-Fifth. The budgetary deficit was given up. In which year? || 5. Budgetary deficit given up in? || 7
+Fifth. In which year was the concept of budgetary deficit discontinued? || 5. Budgetary deficit given up in? || 7
 Nineteen ninety-seven. || 1997
 ## From memory
 Write four lines on your page, one below the other, and beside each its question. Which are they? || M: HOW MUCH IS MISSING? → RICE: revenue deficit = revenue expenditure − revenue receipts → RICE WITHOUT ROADS: effective = − grants for assets → ALL: fiscal deficit = total expenditure − non-debt receipts = borrowing → WITHOUT OLD BURDEN: primary = − interest → FROM WHERE? market, small savings, abroad, cash, RBI → BRIDGE: ways and means advances || 14

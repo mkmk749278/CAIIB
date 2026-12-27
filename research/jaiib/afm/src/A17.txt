@@ -25,7 +25,7 @@ It differs. One half is missing. || DIFFERS: partial omission
 The next group is the biggest. Nothing was left out here. Somebody did the work, but the hand or the eye made a slip. || Work done, but with a SLIP
 In the paper, this is an error of commission. To commit means to do. So in an omission nothing was done, and in a commission it was done wrongly. || OMISSION: not done · COMMISSION: done WRONGLY
 Look at what the red pencil finds. A purchase for five hundred and ninety was written as nine hundred and fifty. Two digits changed places. || 590 written as 950: a TRANSPOSITION → commission
-The sales book was added up wrongly, five hundred too much. In the exam, too much is overcast, and too little is undercast. || Total too high = OVERCAST · too low = UNDERCAST → commission
+Or the sales book was added up five hundred too high. In the exam, adding too high is called overcast, and adding too low is called undercast. || Total too high = OVERCAST · too low = UNDERCAST → commission
 Fifteen thousand of rice for Mr Arjun was posted to the page of Mr Arvind. || Arjun's 15,000 on ARVIND's page → commission
 And six thousand that came from Mr Kumaran stands on the wrong side of his own page. || Kumaran's 6,000 on the WRONG SIDE → commission
 Does an error of commission always disturb the trial balance? Be careful here, the paper likes this trap. || Always a difference? CAREFUL
@@ -62,7 +62,7 @@ Commission. || COMMISSION
 ## Two families
 The exam also puts the four kinds into two families. A clerk can make three of them by carelessness. Omission, commission and compensating. These are clerical errors. || CLERICAL errors: OMISSION · COMMISSION · COMPENSATING
 The fourth stands alone. An error of principle is not clerical. || ERROR OF PRINCIPLE: NOT clerical
-You also hear of one-sided and two-sided errors. One-sided means that only one account is wrong, and the list differs. Two-sided means that two accounts are wrong or nothing was entered at all, and the list agrees. || ONE-SIDED: one account wrong → DIFFERS · TWO-SIDED → AGREES
+You also hear of one-sided and two-sided errors. One-sided means only one account is affected, so the trial balance differs. Two-sided means two accounts are affected, or nothing was entered at all, so it still agrees. || ONE-SIDED: one account wrong → DIFFERS · TWO-SIDED → AGREES
 Which of the four is not a clerical error? || NOT a clerical error? || 6
 The error of principle. || PRINCIPLE
 ## What happens to the profit
@@ -84,7 +84,7 @@ Step one. Add up the two columns of the trial balance once more. Often the slip 
 Step two. Look at the difference itself. Is there one ledger balance of exactly this amount that you forgot to copy? Compare with the list of last year. Is rent missing, is cash missing? || 2. A balance of EXACTLY this amount left out? COMPARE with LAST YEAR's list
 Step three. Halve the difference. Look for that amount on the wrong side. || 3. ÷ 2: an amount on the WRONG SIDE
 Step four. Divide it by nine. If it goes evenly, look for changed digits or a lost zero. || 4. ÷ 9: TRANSPOSITION or SLIDE
-Step five. Only now go back into the books. Check the balances of the accounts, the totals of the day books, and at last each posting. || 5. Ledger BALANCES → TOTALS of the day books → POSTINGS
+Step five. Only now go back into the books. Check the balances of the accounts, the totals of the day books such as the sales and purchases books, and at last each posting. || 5. Ledger BALANCES → TOTALS of the day books → POSTINGS
 And one more hint. A round difference, like one hundred or one thousand, smells of a wrong addition. || ROUND difference (100, 1,000) → WRONG ADDITION
 The difference is exactly one thousand. Do you first suspect changed digits, or a wrong total? || Difference 1,000: digits or total? || 9
 A wrong total. One thousand does not divide by nine. || WRONG TOTAL: 1,000 ÷ 9 does not go

@@ -1,6 +1,6 @@
 # A01 · "Third or fourth?" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 18 of 18 past questions · last two fresh listeners 8.5 / 8 / 9 / 9 and 9 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A1.1, A1.3, A1.4 (the Indian economy before 1947, after 1947, and since 2008).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module A · May / June 2027 · figures as on 31 December 2026".
 - Story: Tawa Bank, Itarsi: Mythili (new officer from Salem), Deshraj (counter), Anusuya (manager). Customer: Jamna Bai (tea stall). Case: Johila Bank, Umaria: Ilma, Tarun.

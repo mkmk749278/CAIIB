@@ -212,7 +212,7 @@ N048 · Had she given it to the salt merchant? Then she owes him again. Credit t
 
 > 1 C: "endorsed: To ENDORSEE 60,100"
 
-N049 · And with collection, credit bills sent for collection with the bill, and the bank with the hundred.
+N049 · And if it was sent for collection, credit bills sent for collection for the bill, and credit the bank for the hundred rupees it paid on her behalf.
 
 > 1 C: "for collection: To Bills Sent for Collection 60,000 → To Bank 100"
 
@@ -228,7 +228,7 @@ N052 · The bank.
 
 > 1 C: "BANK"
 
-N053 · You see the entry, debit the drawee, credit bills receivable. The bill was accepted long ago. What has happened?
+N053 · In the drawer's book, you see this entry: debit the drawee, credit bills receivable, for a bill accepted long ago. What has happened?
 
 > 1 C: "Entry: DRAWEE Dr → To Bills Receivable. What happened?" · H: 9 s
 
@@ -246,7 +246,7 @@ N056 · So the old bill is cancelled. You write it like a dishonour, only withou
 
 > 1 C: "1. cancel the old bill: Selvaraj Dr 60,000"
 
-N057 · He pays twenty thousand. Forty thousand are left. But time costs money. Twelve per cent on forty thousand, for three months.
+N057 · He pays twenty thousand, so forty thousand is left unpaid. Time costs money: calculate interest at twelve per cent on forty thousand for three months.
 
 > 1 C: "2. cash 20,000 → 40,000 left · 3. interest 12%, 3 months"
 
@@ -340,7 +340,7 @@ N078 · No. Only when the bank has collected it.
 
 ## Five questions, the way the paper asks them
 
-N079 · Ponnusamy stamps the bill, and you have the time of five stamps. First. The drawer endorses a bill of twenty thousand to Z. What does he debit?
+N079 · Before Ponnusamy finishes stamping the bill, let us take five quick questions. First. The drawer endorses a bill of twenty thousand to Z. What does he debit?
 
 > 1 C: "1. Bill 20,000 endorsed to Z: drawer DEBITS?" · H: 8 s
 
@@ -364,7 +364,7 @@ N084 · Bills payable.
 
 > 1 C: "BILLS PAYABLE"
 
-N085 · Fourth. The drawer discounts the bill. What is the entry of the drawee?
+N085 · Fourth. If the drawer discounts the bill with the bank, what entry does the drawee pass?
 
 > 1 C: "4. Drawer discounts: DRAWEE's entry?" · H: 6 s
 

@@ -1,6 +1,6 @@
 # A11 · "The scale in the market" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 22 of 22 past questions · last two fresh listeners 8 / 8 / 9 / 8 and 9 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A2.3 to A2.6 (dual aspect, prudence, realisation, accrual).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · rules as on 31 December 2026". Companies Act, 2013; Companies (Accounting Standards) Rules, 2021.
 - Story: Tenkasi vegetable market with an old scale: Thenmozhi, Ponnusamy; vegetable seller Muthammal; Sankari. Case: Karumeniyar Commercial Bank, Ambasamudram: Hema, Yacob.
@@ -228,144 +228,156 @@ N052 · With accrual there is. Salary that is due and not yet paid, debit salary
 
 > 1 C: "arrears: Dr SALARY, Cr OUTSTANDING SALARY · Dr ACCRUED INCOME, Cr INCOME"
 
-N053 · So the cost of a year meets the income of the same year. That is the matching concept.
+N053 · An entry with more than two accounts is a compound entry. And each entry goes the same way, first the journal, then the ledger, then the trial balance, then the final accounts.
+
+> 1 C: "COMPOUND ENTRY: more than two accounts · JOURNAL → LEDGER → TRIAL BALANCE → FINAL ACCOUNTS"
+
+N054 · A trade discount is taken off before the entry, and is never booked. A cash discount for paying early is booked, as a loss for the one who gives it.
+
+> 1 C: "TRADE DISCOUNT: not recorded · CASH DISCOUNT: recorded"
+
+N055 · One more old rule goes with this. A thing stands in the books at what it cost, not at what it would bring today. That is the cost concept.
+
+> 1 C: "COST CONCEPT: recorded at the PRICE PAID"
+
+N056 · So the cost of a year meets the income of the same year. That is the matching concept.
 
 > 1 C: "MATCHING CONCEPT"
 
-N054 · Some doctors mix both. Income when the cash comes, costs when they are owed. This is hybrid, and a company may not do it.
+N057 · Some doctors mix both. Income when the cash comes, costs when they are owed. This is hybrid, and a company may not do it.
 
 > 1 C: "HYBRID: income on cash, expenses on accrual · NOT for companies"
 
-N055 · Now something for us bankers. On a good loan we count the interest day by day. On a bad loan, an N-P-A, we count it only when the money is really there.
+N058 · Now something for us bankers. On a good loan we count the interest day by day. On a bad loan, an N-P-A, we count it only when the money is really there.
 
 > 1 C: "BANK: good loan = ACCRUAL · NPA = only when RECEIVED"
 
-N056 · And what we had counted already, but never received, we take back.
+N059 · And what we had counted already, but never received, we take back.
 
 > 1 C: "NPA: unpaid interest already booked = REVERSED"
 
-N057 · And one statement never follows accrual, because it is about cash itself. You know its name, it is the cash flow statement.
+N060 · And one statement never follows accrual, because it is about cash itself. You know its name, it is the cash flow statement.
 
 > 1 C: "CASH FLOW STATEMENT: NOT on accrual"
 
-N058 · Work done in March, money comes in May. In which month does accrual write the income?
+N061 · Work done in March, money comes in May. In which month does accrual write the income?
 
 > 1 C: "Work in March, money in May: accrual?" · H: 6 s
 
-N059 · In March.
+N062 · In March.
 
 > 1 C: "MARCH"
 
-N060 · How does a bank count the interest on a bad loan?
+N063 · How does a bank count the interest on a bad loan?
 
 > 1 C: "Interest on an NPA: counted when?" · H: 6 s
 
-N061 · Only when it is received.
+N064 · Only when it is received.
 
 > 1 C: "when RECEIVED"
 
 ## Ambasamudram, Karumeniyar Commercial Bank
 
-N062 · Now let us test all this at the river. In Ambasamudram, Yacob at Karumeniyar Commercial Bank reads the books of a furniture maker, and Hema asks.
+N065 · Now let us test all this at the river. In Ambasamudram, Yacob at Karumeniyar Commercial Bank reads the books of a furniture maker, and Hema asks.
 
 > 1 C: "Karumeniyar Commercial Bank, Ambasamudram"
 
-N063 · He bought wood for thirty thousand on credit. Which two things rose?
+N066 · He bought wood for thirty thousand on credit. Which two things rose?
 
 > 1 C: "Wood on credit Rs 30,000: which two rise?" · H: 8 s
 
-N064 · The assets and the liabilities.
+N067 · The assets and the liabilities.
 
 > 1 C: "ASSETS · LIABILITIES"
 
-N065 · He writes a gain, because his teak costs more now. Right?
+N068 · He writes a gain, because his teak costs more now. Right?
 
 > 1 C: "Teak now costs more, he writes a gain: right?" · H: 6 s
 
-N066 · No, he has not sold it.
+N069 · No, he has not sold it.
 
 > 1 C: "NO: PRUDENCE"
 
-N067 · A school has paid sixty thousand for a repair service of three years. How much is income in the first year?
+N070 · A school has paid sixty thousand for a repair service of three years. How much is income in the first year?
 
 > 1 C: "Rs 60,000 for 3 years of service: income in year 1?" · H: 10 s
 
-N068 · Twenty thousand.
+N071 · Twenty thousand.
 
 > 1 C: "Rs 20,000"
 
-N069 · He owns goods and tools worth nine lakh, and his own capital is four lakh. How much does he owe others?
+N072 · He owns goods and tools worth nine lakh, and his own capital is four lakh. How much does he owe others?
 
 > 1 C: "Assets 9 lakh · capital 4 lakh: liabilities?" · H: 9 s
 
-N070 · Five lakh.
+N073 · Five lakh.
 
 > 1 C: "Rs 5 LAKH"
 
 ## Five questions, the way the paper asks them
 
-N071 · Muthammal has a short break, so let us run through five quick questions. First. Every transaction has two equal sides, a debit and a credit of the same size. Under which concept?
+N074 · Muthammal has a short break, so let us run through five quick questions. First. Every transaction has two equal sides, a debit and a credit of the same size. Under which concept?
 
 > 1 C: "1. Every debit has an equal credit: which concept?" · H: 7 s
 
-N072 · Dual aspect.
+N075 · Dual aspect.
 
 > 1 C: "DUAL ASPECT"
 
-N073 · Second. Which statement is not made on the accrual basis? Balance sheet, profit and loss account, or cash flow statement?
+N076 · Second. Which statement is not made on the accrual basis? Balance sheet, profit and loss account, or cash flow statement?
 
 > 1 C: "2. NOT on accrual: balance sheet · profit and loss · cash flow?" · H: 8 s
 
-N074 · The cash flow statement.
+N077 · The cash flow statement.
 
 > 1 C: "CASH FLOW STATEMENT"
 
-N075 · Third. Which concept asks whether the money is really earned, so whether the work is done?
+N078 · Third. Which concept asks whether the money is really earned, so whether the work is done?
 
 > 1 C: "3. "Is the earning process complete?" Which concept?" · H: 7 s
 
-N076 · Realisation.
+N079 · Realisation.
 
 > 1 C: "REALISATION"
 
-N077 · Fourth. We make a provision for doubtful debts. Which convention requires this?
+N080 · Fourth. We make a provision for doubtful debts. Which convention requires this?
 
 > 1 C: "4. Provision for doubtful debts: which convention?" · H: 7 s
 
-N078 · Conservatism, or prudence.
+N081 · Conservatism, or prudence.
 
 > 1 C: "CONSERVATISM (PRUDENCE)"
 
-N079 · Fifth. Which idea separates the cash that has come from the right to get it?
+N082 · Fifth. Which idea separates the cash that has come from the right to get it?
 
 > 1 C: "5. Cash received ↔ right to receive: which concept?" · H: 8 s
 
-N080 · Accrual.
+N083 · Accrual.
 
 > 1 C: "ACCRUAL"
 
 ## From memory
 
-N081 · Picture the two pans of the scale once more. What goes on the left side, and what goes on the right side?
+N084 · Picture the two pans of the scale once more. What goes on the left side, and what goes on the right side?
 
 > 1 M: ASSETS = LIABILITIES + CAPITAL · every deal two sides → SINGLE ENTRY: no trial balance → PRUDENCE: losses now, gains when real → REALISATION: approval, consignment, cash on delivery, service by year → ACCRUAL: right to the money · CASH: money itself · NPA on cash · H: 13 s
 
-N082 · Left the assets. Right the liabilities and the capital.
+N085 · Left the assets. Right the liabilities and the capital.
 
 > 1 C: "ASSETS = LIABILITIES + CAPITAL"
 
-N083 · A gain and a loss are both only possible. Which one do you write today?
+N086 · A gain and a loss are both only possible. Which one do you write today?
 
 > 1 C: "Possible gain, possible loss: which one today?" · H: 8 s
 
-N084 · The loss.
+N087 · The loss.
 
 > 1 C: "the LOSS"
 
-N085 · On the way back Thenmozhi carries the brinjal. Now I know that there are two sides, she says. But on which one do I write the brinjal?
+N088 · On the way back Thenmozhi carries the brinjal. Now I know that there are two sides, she says. But on which one do I write the brinjal?
 
 > 1 C: "Which side? DEBIT or CREDIT?"
 
-N086 · For that you must first know what kind of thing you have in your hand. A person, a thing, or a cost. Put the bag on the shady side of the bench.
+N089 · For that you must first know what kind of thing you have in your hand. A person, a thing, or a cost. Put the bag on the shady side of the bench.
 
 > 1 C: "PERSON, THING or COST? next"

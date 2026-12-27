@@ -39,7 +39,7 @@ The external benchmark rate. || EBLR
 What replaced the automatic treasury bills in nineteen ninety-seven? || Ad hoc T-bills replaced by? || 8
 Ways and Means Advances. || WAYS AND MEANS ADVANCES
 ## What is good about it?
-Now, what are the benefits of linked markets? First, the Reserve Bank turns one tap, and water comes out in every room. Its rate reaches loans and bonds quickly. This is called transmission. || BETTER MONETARY TRANSMISSION
+Now, what are the benefits of linked markets? Now, what are the benefits of linked markets? First, the Reserve Bank turns one tap, and water comes out in every room. Its rate reaches loans and bonds quickly. This is called transmission. || BETTER MONETARY TRANSMISSION
 Second, savings find the best use. A teacher in Kochi can pay for a factory in Gujarat. That makes loans cheaper. || SAVINGS go to the best use · LOWER cost of capital
 Third, prices are fairer, because many people look at them and every piece of news is in them quickly. || Better PRICE DISCOVERY, more LIQUIDITY
 And fourth, you can spread your risk over many places. || DIVERSIFICATION of risk

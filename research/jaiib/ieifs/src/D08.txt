@@ -21,7 +21,7 @@ There is a small rule in the first one. Not more than half of these assets may b
 Nisar with his four crore fails at the second number. Is it over? No. There is another road. || 4 crore < 15 crore
 On this road he must give at least seventy-five per cent of the shares to large institutions. They can judge him, and if they do not want him, there is no issue. || SECOND ROAD: at least 75% to QUALIFIED INSTITUTIONAL BUYERS (QIBs)
 And the promoter, the founder, may not run away. Twenty per cent of the company must stay in his hands, and he cannot sell it for eighteen months. || PROMOTER: at least 20%, LOCKED IN for 18 MONTHS
-If most of the money goes into buildings and machines, it is three years. || Mainly for capital expenditure: 3 YEARS
+If most of the issue money goes into buildings and machines, that promoter lock-in period is three years. || Mainly for capital expenditure: 3 YEARS
 What must the average operating profit be on the normal road? || Average operating profit? || 6
 Fifteen crore. || Rs 15 CRORE
 And the net worth? || Net worth? || 6
@@ -35,7 +35,7 @@ At least fifteen for the rich ones, and at most fifty for the institutions. || N
 On the second road it is turned round. At least seventy-five for the institutions, at most fifteen for the rich, and at most ten for the small. || SECOND ROAD: QIB at least 75% · NII at most 15% · RETAIL at most 10%
 Listen to the words at least and at most. Half of the wrong options only change these. || AT LEAST or AT MOST?
 And there must be at least a thousand people who get shares. || At least 1,000 allottees
-If the price jumps wildly in the first weeks, there is a brake. The company may give out up to fifteen per cent more shares than planned, and use them to calm the price. This is the green shoe option. || GREEN SHOE OPTION: up to 15% extra shares, to STEADY the price after listing
+If the price jumps wildly in the first weeks, there is a brake: the company may give out up to fifteen per cent more shares than planned to add supply and calm the price, called the green shoe option. || GREEN SHOE OPTION: up to 15% extra shares, to STEADY the price after listing
 It is named after a shoe factory that did it first. || Named after the Green Shoe Company
 An issue on the normal road is worth two hundred crore. How much must go to retail investors at least? || Normal road, 200 crore: retail at least? || 12
 Thirty-five per cent, seventy crore. || 35% = Rs 70 CRORE
@@ -46,7 +46,7 @@ To keep the price steady after listing. || PRICE STABILISATION
 ## The people around the table
 Nisar cannot do this alone. First he needs a merchant banker, who leads everything. The merchant banker must be registered with SEBI. || MERCHANT BANKER = LEAD MANAGER, registered with SEBI
 Then somebody who writes down who ordered, and who gets what. That is the registrar to the issue. It must be connected with both depositories. || REGISTRAR TO THE ISSUE: connected with ALL depositories
-Syndicate members collect the orders. || SYNDICATE MEMBERS: collect bids
+Syndicate members, such as registered brokers, collect the share applications from investors. || SYNDICATE MEMBERS: collect bids
 And an underwriter promises, if nobody buys, I buy. If this promise is given early, before the issue opens, it is hard underwriting. || UNDERWRITER: takes what is left · HARD UNDERWRITING: promised before the issue opens
 Soft underwriting comes later, when the price is known, and it is a smaller risk. || SOFT: after the price is known
 And after that, who looks whether Nisar really builds a hall, and does not buy a car? || Who checks the use of the money?
@@ -79,10 +79,10 @@ No. Retail ends at two lakh. || NO: NON-INSTITUTIONAL
 A listed company needs money fast. A public offer takes months. Before two thousand six many went abroad for it. || Fast money for LISTED companies
 So SEBI made a quick door at home, the qualified institutions placement, Q-I-P. || QUALIFIED INSTITUTIONS PLACEMENT (QIP), 2006
 Only listed companies may use it, and only qualified institutional buyers may buy. That means funds, insurers, banks. || LISTED company → only QUALIFIED INSTITUTIONAL BUYERS
-And debentures? These are loans, as you know. Some can be changed into shares later, they are convertible. The others are not. || DEBENTURE: CONVERTIBLE into shares · NON-CONVERTIBLE (NCD): never
+Besides shares, companies can also raise long-term money through debentures, which are loans from investors, as you know. Some can be changed into shares later, they are convertible. The others are not. || DEBENTURE: CONVERTIBLE into shares · NON-CONVERTIBLE (NCD): never
 Anyone who holds a non-convertible one is a creditor and has no vote. || NCD holder: CREDITOR, no vote
 If a company sells convertible ones to the public, it needs three things. A rating. A debenture trustee, who fights for the holders. And a reserve for the day when it must pay back, where the law asks for it. || PUBLIC ISSUE: RATING · DEBENTURE TRUSTEE · DEBENTURE REDEMPTION RESERVE (where required)
-One last word, because it was asked. You owe me fifty, I owe you eighty. We do not pay both. I give you thirty. That is bilateral netting. || BILATERAL NETTING: two parties pay only the DIFFERENCE
+One last exchange term that shows up in exams is netting. Suppose you owe me fifty and I owe you eighty; we do not pay both ways, I just give you thirty, and that is bilateral netting. || BILATERAL NETTING: two parties pay only the DIFFERENCE
 On the stock exchange it is done with all at once, through the clearing house. That is multilateral. || Exchange: MULTILATERAL NETTING through the clearing corporation
 Can Rukhmini buy in a QIP? || QIP: open to Rukhmini? || 6
 No, only the large institutions. || ONLY QIBs

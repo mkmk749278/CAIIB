@@ -1,6 +1,6 @@
 # C15 · "Fourteen women and a tin box" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 23 of 23 past questions · last two fresh listeners 8 / 8 / 9 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C5.1 to C5.5 (microfinance: evolution, Grameen model, SHG-Bank Linkage, SHG, JLG).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · rules as on 31 December 2026".
 - Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customer: Parvati Bai (leader of the milk women). Case: Wana Gramin Bank, Hinganghat: Charu, Moreshwar.
@@ -22,7 +22,7 @@ N003 · Every Tuesday each one puts fifty rupees in. When somebody needs money f
 
 > 1 C: "Rs 50 a week each · small loans to each other · 8 months, nothing lost"
 
-N004 · So they have no land, but they have eight months of proof, and thirteen others who look. That is worth more than a piece of paper, and a large part of banking in India stands on it.
+N004 · So they have no land, but they have eight months of proof, and thirteen other members watching over each other. That is worth more than a piece of paper, and a large part of banking in India stands on it.
 
 > 1 C: "PROOF + THE GROUP = the security"
 
@@ -52,7 +52,7 @@ N010 · It does not matter whether the money comes over the counter or by an app
 
 > 1 C: "Counter or app: the same rules"
 
-N011 · In India this grew in three steps: first the co-operatives and rural branches, then in the nineties the self-help groups, and after two thousand came companies set up specifically for microfinance.
+N011 · In India this grew in three steps. First came co-operatives and rural branches, then self-help groups in the nineties, and after two thousand came companies built just for microfinance.
 
 > 1 C: "1. CO-OPERATIVES, social banking → 2. SHGs in the 1990s → 3. Companies, then apps"
 
@@ -60,7 +60,7 @@ N012 · Those companies are the NBFC-MFI, the non-banking finance companies for 
 
 > 1 C: "NBFC-MFI = finance company for microfinance, FOR PROFIT"
 
-N013 · Beside them there are trusts, societies, co-operatives, and Section eight companies under company law, all of which work not for profit.
+N013 · Beside them there are trusts, societies, co-operatives, and Section eight companies, which are registered under company law to work not for profit.
 
 > 1 C: "TRUSTS · SOCIETIES · SECTION 8 COMPANIES · CO-OPERATIVES: not for profit"
 
@@ -206,7 +206,7 @@ N047 · Its first aim is to learn saving. The loan comes later.
 
 > 1 C: "First aim: the SAVINGS HABIT"
 
-N048 · Many of these groups belong to a government programme, the National Rural Livelihoods Mission, NRLM. The money comes from Delhi and from the State together.
+N048 · Many of these groups are supported by a government scheme called the National Rural Livelihoods Mission, or NRLM, and the money comes from Delhi and from the State together.
 
 > 1 C: "DAY-NRLM: NATIONAL RURAL LIVELIHOODS MISSION, Centre + State"
 
@@ -268,7 +268,7 @@ N062 · Only when the loan comes, every member is checked.
 
 > 1 C: "At the LOAN: every member"
 
-N063 · And when may the loan come? The group must have worked for six months. You read that in its own book, not on the date when the account was opened.
+N063 · And when may the loan come? The group must have worked for six months, and you check that in the group's own register, not from the date the bank account was opened.
 
 > 1 C: "LOAN after 6 MONTHS of active life, BY ITS OWN BOOKS, not from the account's date"
 

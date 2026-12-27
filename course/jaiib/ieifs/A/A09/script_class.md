@@ -1,6 +1,6 @@
 # A09 · "How big is small?" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 14 of 14 past questions · last two fresh listeners 8 / 8 / 9 / 8 and 9 / 8.5 / 9 / 9.5 (clarity, flow, exam, keep watching)
 - Syllabus: A4.4 to A4.6, A4.8 (MSME: definition from 1 April 2025, role, figures; Atmanirbhar Bharat).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module A · May / June 2027 · rules as on 31 December 2026".
 - Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customers: Phool Singh (dal mill), Sarla (pickles), Mr Khandelwal (grain wholesaler). Case: Pravara Bank, Ahmednagar: Digambar, Nilofer.

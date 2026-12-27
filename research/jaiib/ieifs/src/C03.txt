@@ -10,7 +10,7 @@
 We may use this classroom until four, and Golu's school report is on the bench. Six subjects, six marks. Exactly what we need. || JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · Rules as on 31 December 2026
 An inspector marks a bank in the same way, by six letters. CAMELS, like the animals. They came from Padmanabhan in ninety-five. || CAMELS: six marks for a bank · PADMANABHAN, 1995
 And I asked what the banks really swallowed between ninety-two and two thousand eight. Almost everything, one spoon after the other. || 1992 to 2008: the reforms, step by step
-So first the six letters, then the spoons in their order, then the men who came after, and at the end the new names of today. || 1. CAMELS 2. The reforms 3. Later committees 4. Fintech and techfin
+So first the six letters, then the reforms in their order, then the key names that came after, and at the end the new digital terms of today. || 1. CAMELS 2. The reforms 3. Later committees 4. Fintech and techfin
 ## Six letters
 C is capital adequacy. Has the bank enough of its owners' money for its risks? || C = CAPITAL ADEQUACY
 A is asset quality. Are its loans good? If more and more loans go bad, it is this letter that suffers. || A = ASSET QUALITY · more bad loans → A gets worse
@@ -26,12 +26,12 @@ A, asset quality. || ASSET QUALITY
 Whose committee proposed these six letters? || CAMELS: whose committee? || 6
 Padmanabhan's. || PADMANABHAN
 ## One spoon after the other
-Now let us trace the reforms in order from nineteen ninety-two. They began with rules for honest books, what counts as income, what is a bad loan, provisioning, and capital, called prudential norms. || FROM 1992: PRUDENTIAL NORMS = income recognition · asset classification · provisions · capital
+Now let us trace the reforms in order from nineteen ninety-two. They began with rules for honest books, what counts as income, what is a bad loan, setting aside money for losses called provisioning, and capital, together called prudential norms. || FROM 1992: PRUDENTIAL NORMS = income recognition · asset classification · provisions · capital
 In ninety-three come the special courts for bank debts, the debt recovery tribunals. || 1993: DEBT RECOVERY TRIBUNALS
 In the same years new private banks open. HDFC Bank, ICICI Bank, and the one that is called Axis today. That is a reform by competition. || NEW PRIVATE BANKS: HDFC · ICICI · AXIS → a COMPETITIVE reform
 From two thousand on there is an office that remembers who pays his loans. CIBIL. || 2000: CIBIL, credit information
 In two thousand two the SARFAESI Act. A bank can take the security of a bad borrower without going to court. || 2002: SARFAESI ACT, security WITHOUT a court
-The legal groundwork on securitisation and taking security was prepared by the T R Andhyarujina Committee, after the second Narasimham Committee asked for such a law. || ANDHYARUJINA COMMITTEE: legal side of it
+The legal groundwork on bundling loans into tradable securities, called securitisation, and seizing collateral was prepared by the T R Andhyarujina Committee, after the second Narasimham Committee asked for such a law. || ANDHYARUJINA COMMITTEE: legal side of it
 Since March two thousand four a loan is bad if nothing is paid for ninety days. Before it was a hundred and eighty. || MARCH 2004: bad loan after 90 DAYS (old: 180)
 And the machines come. One computer for all branches, core banking. In two thousand four RTGS for large payments, a year later NEFT for small ones. || CORE BANKING · RTGS 2004 · NEFT 2005
 What none of these reforms wanted was less competition. An option that says fewer market forces is false. || TRAP: "reduce market forces" is WRONG
@@ -45,7 +45,7 @@ A competitive reform. || COMPETITIVE
 Which came first, the tribunals or CIBIL? || First: tribunals or CIBIL? || 6
 The tribunals, in ninety-three. || TRIBUNALS, 1993
 ## Two more names
-Next, two committees you will see in past papers. First, in January twenty fourteen, the Reserve Bank asked P J Nayak why public bank boards were so weak. || P J NAYAK, 2014: GOVERNANCE of bank BOARDS
+Next, an important committee you will see in past papers: in January twenty fourteen, the Reserve Bank asked P J Nayak why public bank boards were so weak. || P J NAYAK, 2014: GOVERNANCE of bank BOARDS
 His answer. The government should not own the banks directly, but through a company. And this company should own less than half. || BANK INVESTMENT COMPANY · government's part BELOW 50%
 Until then, a small office should choose the top people. This was the Bank Boards Bureau. || BANK BOARDS BUREAU: chooses top management
 And the chairman and the chief executive should be two different people. || CHAIRMAN and CHIEF EXECUTIVE: two people
@@ -56,12 +56,12 @@ The P J Nayak Committee. || P J NAYAK
 Who coined the phrase, Hindu rate of growth? || "Hindu rate of growth": who? || 6
 Raj Krishna. || RAJ KRISHNA
 ## Fintech or techfin?
-The reform goes on, but now it comes from the telephone. Two words look like the same word turned round, and they are not the same. || FINTECH ↔ TECHFIN
+The reform goes on, but now it comes from the mobile phone. Two words look like the same word turned round, and they are not the same. || FINTECH ↔ TECHFIN
 Fintech is a firm born for finance that uses technology, for example, a peer-to-peer lending app that connects lenders and borrowers directly. || FINTECH: starts with FINANCE · peer-to-peer lending
 Techfin is a technology giant that already has crores of users, for messages or for searching. And one day it adds payments. || TECHFIN: starts with TECHNOLOGY · then adds finance
 So WhatsApp Pay is techfin. Google Pay too. || WHATSAPP PAY · GOOGLE PAY = TECHFIN
 The test is one question. What was the firm before it touched money? || TEST: what did it do FIRST?
-And a neo bank? It lives only in the telephone. It has no branch, and in India it works together with a bank that has a licence. || NEO BANK: fully digital, NO BRANCH · with a licensed bank
+And a neo bank? It lives only on a mobile phone. It has no branch, and in India it works together with a bank that has a licence. || NEO BANK: fully digital, NO BRANCH · with a licensed bank
 What is WhatsApp Pay, fintech or techfin? || WhatsApp Pay: fintech or techfin? || 6
 Techfin. || TECHFIN
 What is a peer to peer lending app? || Peer-to-peer lending app: which? || 6

@@ -110,7 +110,7 @@ N024 · Main business means half. At least half of its assets and half of its in
 
 > 1 C: "NBFC-FACTOR: at least 50% of ASSETS and 50% of INCOME from factoring"
 
-N025 · If it also discounts bills, that does not count.
+N025 · If it also does ordinary bill discounting, that does not count toward this fifty per cent limit.
 
 > 1 C: "Bill discounting does NOT count"
 
@@ -144,7 +144,7 @@ N032 · Without recourse he cannot. The factor bears the loss himself.
 
 > 1 C: "WITHOUT RECOURSE: the FACTOR bears the loss"
 
-N033 · You find it also as non-recourse. And there is something in between, limited recourse.
+N033 · Exams also call it non-recourse. And there is a middle option called limited recourse, where the seller shares only part of the loss.
 
 > 1 C: "also: NON-RECOURSE · LIMITED RECOURSE"
 
@@ -238,7 +238,7 @@ N055 · What if the customer is late? Ninety days after the due date the bank mu
 
 > 1 C: "Not paid 90 DAYS after the due date: NPA"
 
-N056 · And how does the factor know that Asif has not sold the same bill twice? He looks into a central register, CERSAI.
+N056 · And how does the factor check that Asif has not sold the same bill twice? It searches a central online register called CERSAI.
 
 > 1 C: "CERSAI: register, against DOUBLE financing"
 
@@ -338,7 +338,7 @@ N079 · Factoring goes on and on, for all bills of a seller. And it gives about 
 
 > 1 C: "FACTORING: CONTINUOUS · about 80%"
 
-N080 · In bill discounting we only lend money. The factor also maintains the sales ledger and collects from customers.
+N080 · In bill discounting, the bank only lends money. A factor goes further, it also maintains the sales ledger and collects payment from customers.
 
 > 1 C: "DISCOUNTING: only FINANCE · FACTORING: + LEDGER + COLLECTION"
 
@@ -380,7 +380,7 @@ N089 · Spot factoring.
 
 > 1 C: "SPOT FACTORING"
 
-N090 · His customers should not hear of it. Which word belongs to that?
+N090 · His customers should not hear about it. Which kind of factoring fits?
 
 > 1 C: "Customers must not know: which kind?" · H: 7 s
 

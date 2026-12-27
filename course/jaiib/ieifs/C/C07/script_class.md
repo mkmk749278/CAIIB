@@ -136,11 +136,11 @@ N030 · It also has reserves, of course, and they are very large. But the capita
 
 > 1 C: "Reserves are separate"
 
-N031 · And does it pay income tax? Section forty-eight says no. No income tax and no super tax.
+N031 · And does it pay income tax? Section forty-eight says no. No income tax and no super tax, which was an old extra tax on high incomes.
 
 > 1 C: "SECTION 48: NO INCOME TAX, NO SUPER TAX"
 
-N032 · Somebody may ask about GST. The section does not say a word about it.
+N032 · Somebody may ask about GST, but Section forty-eight does not say a word about it because GST came much later.
 
 > 1 C: "GST: not mentioned in Section 48"
 
@@ -270,7 +270,7 @@ N062 · But first it must talk to the governor. It must listen to him. It need n
 
 > 1 C: "First CONSULT the GOVERNOR"
 
-N063 · And if the order has then been given in writing, the Reserve Bank has to follow it. The governor can go, but he cannot refuse.
+N063 · Once the order is given in writing, the Reserve Bank has to follow it. The governor can resign, but he cannot refuse.
 
 > 1 C: "After that RBI must follow · the Governor can only resign"
 
@@ -338,7 +338,7 @@ N078 · No. It can, after it has talked to the governor.
 
 ## Five questions, the way the paper asks them
 
-N079 · Now let us do five quick revision questions before Deshraj takes his ten-rupee note back for tea. First. The act was passed in thirty-four. When did the Reserve Bank start its work?
+N079 · Now let us do five quick revision questions before we hand this ten-rupee note back for tea. First. The act was passed in thirty-four. When did the Reserve Bank start its work?
 
 > 1 C: "1. RBI began work in?" · H: 6 s
 
@@ -380,7 +380,7 @@ N088 · The governor.
 
 ## From memory
 
-N089 · Turn the note over in your hand, and tell me. How do you build the twenty-one?
+N089 · Before we wrap up, tell me from memory. How do you build the twenty-one?
 
 > 1 M: THE RESERVE BANK → BORN: Hilton Young 1926 · Act 1934 · work 1 April 1935 · nationalised 1 January 1949 → MONEY: capital Rs 5 crore · no income tax (48) → BOARD: Governor + 4 deputies + 4 local + 10 + 2 = 21 · meets 6 times → ORDER: Section 7, Central Government after consulting the Governor · H: 12 s
 

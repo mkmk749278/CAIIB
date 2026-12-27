@@ -31,7 +31,7 @@ The law says it like this. A capital account transaction changes what you own or
 And everything else is current. || CURRENT: everything else, section 2(j)
 Now the rule that is asked. Current account payments are free, unless something is forbidden. || CURRENT: FREE unless restricted, section 5
 Capital account payments are the other way round. They are restricted, unless they are allowed. || CAPITAL: RESTRICTED unless permitted
-Mr Bakshi imports a kiln from Italy. He pays through his bank, for example with a letter of credit. That is a current account payment. || IMPORT of goods: current account · pay by LETTER OF CREDIT through an authorised bank
+Mr Bakshi imports a kiln from Italy and pays through his bank, for example using a bank payment promise called a letter of credit. That is a current account payment. || IMPORT of goods: current account · pay by LETTER OF CREDIT through an authorised bank
 A tourist pays for a hotel in Rome. Current or capital? || Hotel in Rome: current or capital? || 6
 Current. || CURRENT
 A man in Itarsi buys shares of an American company. Current or capital? || US shares: current or capital? || 6
@@ -45,7 +45,7 @@ It covers studies, travel, gifts and hospital bills, and also foreign shares and
 A child has this limit too. The parent signs for it. || MINORS too
 But a company, a partnership firm, a trust and a Hindu undivided family cannot use it. It is only for individuals. || ONLY RESIDENT INDIVIDUALS · not companies, firms, trusts, HUFs
 What does Dr Bhavna have to bring? Her PAN, and the form for sending money abroad, Form A two. || NEEDED: PAN and FORM A2
-One paper in the options is wrong. The certificate for money that came in from abroad, the foreign inward remittance certificate. She is sending money out, so she does not need it. || NOT needed: FOREIGN INWARD REMITTANCE CERTIFICATE (that is for money coming IN)
+One document that exam options often try to trick you with is the foreign inward remittance certificate, which is only for money coming in from abroad. She is sending money out, so she does not need it. || NOT needed: FOREIGN INWARD REMITTANCE CERTIFICATE (that is for money coming IN)
 How much may Dr Bhavna send in one financial year? || LRS: per person per year? || 6
 Two lakh fifty thousand dollars. || USD 2,50,000
 She sends forty thousand for the fees. How much could she still send this year? || 2,50,000 − 40,000 = ? || 8
@@ -73,12 +73,12 @@ Now for Dr Bhavna's last question: how does she get a fair price? In the past, a
 Since August twenty nineteen there is a platform for them, FX-Retail. || FX-RETAIL, since 5 AUGUST 2019
 The Clearing Corporation of India, CCIL, runs it. More than fifty past questions are about this platform. || Run by CCIL, CLEARING CORPORATION OF INDIA
 The customer sees the market price of the dollar in rupees and can place an order himself. He needs no licence, but his bank must approve him first. || Any BANK CUSTOMER · approval by his RELATIONSHIP BANK · no licence needed
-He can choose the day. Cash, tom, spot, and also a forward for up to thirteen months. || CASH · TOM · SPOT · FORWARD up to 13 MONTHS
+He can choose the settlement day: cash for today, tom for tomorrow, spot for two working days later, and also a forward for up to thirteen months. || CASH · TOM · SPOT · FORWARD up to 13 MONTHS
 What he cannot get there is a future. Futures are only on an exchange. || NOT available: FUTURES
 One single deal may be up to five million dollars. || One deal: up to USD 5 MILLION
 But there is no limit on how many deals he makes in a day. The options often invent one. || NO limit on the NUMBER of deals a day
 And the charge? Nothing up to fifty thousand dollars a day. Above that, it is a tiny fee of zero point zero zero zero four per cent. || CHARGE: ZERO up to USD 50,000 a day · above: 0.0004%
-Since October twenty twenty-five it is also connected with Bharat Connect. So people can reach it from a payment app. || Linked with BHARAT CONNECT, October 2025
+Since October twenty twenty-five it is also connected with the Bharat Connect payment network, so people can reach it from a payment app. || Linked with BHARAT CONNECT, October 2025
 Dr Bhavna buys forty thousand dollars there today. What does the platform charge her? || 40,000 dollars on FX-Retail: charge? || 7
 Nothing. || ZERO: under USD 50,000 a day
 Who runs FX-Retail? || FX-Retail: run by? || 6

@@ -68,7 +68,7 @@ In the paper, this is an error of commission. To commit means to do. So in an om
 
 Look at what the red pencil finds. A purchase for five hundred and ninety was written as nine hundred and fifty. Two digits changed places.
 
-The sales book was added up wrongly, five hundred too much. In the exam, too much is overcast, and too little is undercast.
+Or the sales book was added up five hundred too high. In the exam, adding too high is called overcast, and adding too low is called undercast.
 
 Fifteen thousand of rice for Mr Arjun was posted to the page of Mr Arvind.
 
@@ -136,7 +136,7 @@ The exam also puts the four kinds into two families. A clerk can make three of t
 
 The fourth stands alone. An error of principle is not clerical.
 
-You also hear of one-sided and two-sided errors. One-sided means that only one account is wrong, and the list differs. Two-sided means that two accounts are wrong or nothing was entered at all, and the list agrees.
+You also hear of one-sided and two-sided errors. One-sided means only one account is affected, so the trial balance differs. Two-sided means two accounts are affected, or nothing was entered at all, so it still agrees.
 
 Which of the four is not a clerical error? (pause 6 seconds)
 
@@ -176,7 +176,7 @@ Step three. Halve the difference. Look for that amount on the wrong side.
 
 Step four. Divide it by nine. If it goes evenly, look for changed digits or a lost zero.
 
-Step five. Only now go back into the books. Check the balances of the accounts, the totals of the day books, and at last each posting.
+Step five. Only now go back into the books. Check the balances of the accounts, the totals of the day books such as the sales and purchases books, and at last each posting.
 
 And one more hint. A round difference, like one hundred or one thousand, smells of a wrong addition.
 

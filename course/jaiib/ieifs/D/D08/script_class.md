@@ -64,7 +64,7 @@ N013 · And the promoter, the founder, may not run away. Twenty per cent of the 
 
 > 1 C: "PROMOTER: at least 20%, LOCKED IN for 18 MONTHS"
 
-N014 · If most of the money goes into buildings and machines, it is three years.
+N014 · If most of the issue money goes into buildings and machines, that promoter lock-in period is three years.
 
 > 1 C: "Mainly for capital expenditure: 3 YEARS"
 
@@ -118,7 +118,7 @@ N026 · And there must be at least a thousand people who get shares.
 
 > 1 C: "At least 1,000 allottees"
 
-N027 · If the price jumps wildly in the first weeks, there is a brake. The company may give out up to fifteen per cent more shares than planned, and use them to calm the price. This is the green shoe option.
+N027 · If the price jumps wildly in the first weeks, there is a brake: the company may give out up to fifteen per cent more shares than planned to add supply and calm the price, called the green shoe option.
 
 > 1 C: "GREEN SHOE OPTION: up to 15% extra shares, to STEADY the price after listing"
 
@@ -160,7 +160,7 @@ N036 · Then somebody who writes down who ordered, and who gets what. That is th
 
 > 1 C: "REGISTRAR TO THE ISSUE: connected with ALL depositories"
 
-N037 · Syndicate members collect the orders.
+N037 · Syndicate members, such as registered brokers, collect the share applications from investors.
 
 > 1 C: "SYNDICATE MEMBERS: collect bids"
 
@@ -288,7 +288,7 @@ N067 · Only listed companies may use it, and only qualified institutional buyer
 
 > 1 C: "LISTED company → only QUALIFIED INSTITUTIONAL BUYERS"
 
-N068 · And debentures? These are loans, as you know. Some can be changed into shares later, they are convertible. The others are not.
+N068 · Besides shares, companies can also raise long-term money through debentures, which are loans from investors, as you know. Some can be changed into shares later, they are convertible. The others are not.
 
 > 1 C: "DEBENTURE: CONVERTIBLE into shares · NON-CONVERTIBLE (NCD): never"
 
@@ -300,7 +300,7 @@ N070 · If a company sells convertible ones to the public, it needs three things
 
 > 1 C: "PUBLIC ISSUE: RATING · DEBENTURE TRUSTEE · DEBENTURE REDEMPTION RESERVE (where required)"
 
-N071 · One last word, because it was asked. You owe me fifty, I owe you eighty. We do not pay both. I give you thirty. That is bilateral netting.
+N071 · One last exchange term that shows up in exams is netting. Suppose you owe me fifty and I owe you eighty; we do not pay both ways, I just give you thirty, and that is bilateral netting.
 
 > 1 C: "BILATERAL NETTING: two parties pay only the DIFFERENCE"
 

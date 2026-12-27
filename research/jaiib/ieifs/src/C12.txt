@@ -23,7 +23,7 @@ Because their deposits were short, and the plant needed money for many years. ||
 First of all, it lends for a long time. But it does more. It helps a young man to plan his first factory, it gives advice, and it buys the shares that nobody else wants. || + advice, training of entrepreneurs, UNDERWRITING new shares
 It also goes where others do not like to go. A poor district, a small firm, a new kind of work. || BALANCED REGIONAL DEVELOPMENT: backward areas
 Then it helps the other lenders. A bank gives a farmer a loan, and the DFI gives the bank the money for it. This is refinance. || REFINANCE: the DFI lends to the lender
-And here is something you will need in the branch. If a bank does not lend enough to farmers and small firms, it must put the shortfall into a fund with one of these institutions, for farmers, that is the rural infrastructure fund, RIDF, with NABARD. || SHORTFALL in PRIORITY SECTOR lending → funds such as RIDF, with NABARD, SIDBI, NHB
+And here is something you will need in the branch. If a bank does not lend enough to farmers and small firms, it must put the shortfall into a fund with one of these institutions. For farmers, that is the Rural Infrastructure Development Fund, RIDF, with NABARD. || SHORTFALL in PRIORITY SECTOR lending → funds such as RIDF, with NABARD, SIDBI, NHB
 Where does a DFI itself get its money? From the government, from the market by selling bonds, and from the World Bank and others like it. All three. || FUNDS: GOVERNMENT · MARKET BORROWING · WORLD BANK, ADB and others
 Not from your savings account. A DFI does not take such deposits. And it does not run after a quick profit. || NOT: savings and current deposits · NOT: short-term profit
 Long loans, help for poor districts, quick profit, advice for new firms. What is not the work of a DFI? || Long loans · backward districts · quick profit · advice: which is NOT its aim? || 8
@@ -34,13 +34,13 @@ Refinance. || REFINANCE
 Now the three old ones, in the order of their birth. The first came only a year after independence, in nineteen forty-eight. It was for industry. || 1948: IFCI, INDUSTRIAL FINANCE CORPORATION OF INDIA
 IFCI, the Industrial Finance Corporation of India. The first one, in forty-eight. Close to thirty past questions want just this. || First DFI of India: IFCI, 1948
 It was made by the government, by an act of its own, and not by the Reserve Bank. || Set up by the GOVERNMENT, not by RBI
-It also founded others. The Management Development Institute near Delhi, the rating company ICRA, a finance company for tourism, and an organisation for village development in the north-east. || IFCI founded: MDI · ICRA · TFCI · RGVN
+It also helped set up the Management Development Institute near Delhi, the rating agency ICRA, the Tourism Finance Corporation of India, and the North Eastern Development Finance Corporation. || IFCI founded: MDI · ICRA · TFCI · RGVN
 In nineteen ninety-three it was turned into an ordinary company, so that it could collect money in the market by itself. || 1993: a COMPANY under the Companies Act, to raise money freely
 Later it was in trouble, and the government bought more than half of it. So since twenty fifteen it is a government company. || 2015: GOVERNMENT COMPANY (51%)
 Which was the first DFI in India, and in which year? || First DFI? Year? || 6
 IFCI, nineteen forty-eight. || IFCI · 1948
 ## The one from Washington
-The second one had a godmother. In nineteen fifty-five the World Bank said, India also needs a house for private industry. Together with the government and Indian firms, ICICI was born. || 1955: ICICI, INDUSTRIAL CREDIT AND INVESTMENT CORPORATION OF INDIA · WORLD BANK + Government + industry
+The second one had a godmother. In nineteen fifty-five the World Bank said, India also needs a house for private industry. Together with the government and Indian firms, ICICI, the Industrial Credit and Investment Corporation of India, was born. || 1955: ICICI, INDUSTRIAL CREDIT AND INVESTMENT CORPORATION OF INDIA · WORLD BANK + Government + industry
 Its work was to finance private factories. || For PRIVATE industry
 In nineteen ninety-nine it did something that no Indian house of this kind had done. It was listed on the New York Stock Exchange. No other finance house in Asia had done so before, outside Japan. || 1999: first Indian DFI on the NEW YORK STOCK EXCHANGE (first Asian outside Japan)
 And in two thousand two it did something that sounds unusual: the parent company merged into its own subsidiary: ICICI became part of ICICI Bank. || 2002: ICICI merged INTO ICICI BANK
@@ -65,7 +65,7 @@ Until then the government had given them cheap money. Now it stopped. Many of th
 A house without cheap money cannot lend cheaply. So the question came up, why two kinds of houses? || Why two kinds?
 In nineteen ninety-eight a working group under Mr Khan answered. Bring them together, step by step, into one house that does everything. That is a universal bank. || KHAN WORKING GROUP, 1998 → UNIVERSAL BANKING: DFIs and banks move together
 ICICI was the first that did it, and IDBI came after. || 1st: ICICI (2002) · then IDBI (2004)
-There is one trap here. A professor called Raghuram Rajan also led a committee, but that was ten years later, and about something else. || NOT the Raghuram Rajan Committee (2008)
+Watch out for one trap here: Raghuram Rajan also led a committee ten years later, in two thousand eight, on broader financial sector reforms, not on turning DFIs into universal banks. || NOT the Raghuram Rajan Committee (2008)
 Which group brought the idea of universal banks? || Universal banking: which group? || 6
 The Khan working group. || KHAN WORKING GROUP
 And which DFI became a universal bank first? || First DFI to become a universal bank? || 6
@@ -74,9 +74,9 @@ ICICI. || ICICI
 So were they all gone? No. The big factories have found their banks. But farms, small firms, houses, exports and roads still need long money. || Long money is still needed
 Today five of them stand under the Reserve Bank. They are called all India financial institutions. || 5 ALL INDIA FINANCIAL INSTITUTIONS (AIFIs), regulated by RBI
 Listen carefully to all five names: NABARD for villages, SIDBI for small firms, NHB for housing, EXIM Bank for foreign trade, and the youngest, set up in twenty twenty-one, NaBFID for roads and power. || NABARD · SIDBI · NHB · EXIM BANK · NaBFID (2021)
-Three of them mostly give refinance, those for village, small firms and houses. The other two lend directly. || REFINANCE: NABARD, SIDBI, NHB · DIRECT: EXIM Bank, NaBFID
-IFCI, ICICI, IDBI and UTI are not among those five any more. Watch out for UTI in particular, it is a mutual fund, and exam questions often put it among the options as a trap. || NOT AIFIs today: IFCI, ICICI, IDBI, UTI
-Below them each State has its own, the State financial corporations, since nineteen fifty-one. || STATES: STATE FINANCIAL CORPORATIONS (SFCs), 1951
+Three of them, NABARD, SIDBI, and NHB, mostly give refinance, while EXIM Bank and NaBFID mostly lend directly. || REFINANCE: NABARD, SIDBI, NHB · DIRECT: EXIM Bank, NaBFID
+IFCI, ICICI, and IDBI are no longer among those five, and watch out for UTI too, it is a mutual fund that exams often drop in as a trap. || NOT AIFIs today: IFCI, ICICI, IDBI, UTI
+At the state level, State Financial Corporations have been funding smaller state industries since nineteen fifty-one. || STATES: STATE FINANCIAL CORPORATIONS (SFCs), 1951
 State Bank, SEBI, SIDBI, a regional rural bank. Which one is a DFI? || SBI · SEBI · SIDBI · RRB: which is a DFI? || 7
 SIDBI. || SIDBI
 How many all India financial institutions are there today? || AIFIs today? || 6
@@ -92,7 +92,7 @@ Into the rural infrastructure fund, RIDF, with NABARD. || RIDF, with NABARD
 Suppose an exam question lists IFCI, IDBI, UTI and SIDBI. Which one of them is still one of the five? || IFCI · IDBI · UTI · SIDBI: which is an AIFI today? || 7
 Only SIDBI. || SIDBI
 ## Five questions, the way the paper asks them
-Put the mango by the window, it needs light. And here are five. First. Which DFI was not founded by the Reserve Bank, IDBI or IFCI? || 1. NOT founded by RBI: IDBI or IFCI? || 6
+Put the mango plant by the window, it needs light. And here are five quick questions. First. Which DFI was not founded by the Reserve Bank, IDBI or IFCI? || 1. NOT founded by RBI: IDBI or IFCI? || 6
 IFCI. || IFCI
 Second. A parent company merges into its own subsidiary. What is this called? || 2. Parent merges into its subsidiary? || 6
 A reverse merger. || REVERSE MERGER

@@ -168,7 +168,7 @@ A computer is written off as office expense. Is the profit of the year too high 
 
 Too low.
 
-Now the same line for money that comes in. Sankari got a bank loan of two lakh. Is that income?
+We have sorted money going out; now draw the same line for money coming in. Sankari got a bank loan of two lakh, is that income?
 
 Of course not. She has to give it back. So it goes to the left, into the balance sheet, as a liability.
 
@@ -190,13 +190,13 @@ The sale of goods.
 
 One thing needs care. An old machine stands in the book at thirty thousand, and it is sold for thirty-six thousand.
 
-The thirty-six thousand are the capital receipt. Only the gain goes into the profit and loss account. How much is it? (pause 8 seconds)
+The full thirty-six thousand is the capital receipt, and only the gain goes into the profit and loss account. How much is it? (pause 8 seconds)
 
 Six thousand.
 
-And interest on capital that an owner receives, is it capital because of its name? No. It comes every year, it is revenue income.
+And watch the name: interest on capital that an owner receives is not a capital receipt, it comes every year, so it is revenue income for the owner.
 
-One small sum from past papers fits here. You see the fixed assets at the beginning of the year, one lakh, and at the end, one lakh twenty thousand. The depreciation of the year was fifteen thousand.
+Before we test you, here is one small past-paper sum to find the year's capital expenditure: fixed assets start at one lakh and end at one lakh twenty thousand, and depreciation for the year was fifteen thousand.
 
 Without buying anything, only eighty-five thousand would be left at the end. But there are one lakh twenty thousand.
 

@@ -31,7 +31,7 @@ Written down value. || WDV
 Let us be fair to both. What speaks for equal parts? A child can calculate it. And it brings the book value exactly to zero, or to the scrap value. || STRAIGHT LINE + : simple · reaches ZERO or residual value
 What speaks against it? The rising burden, and the tax. || STRAIGHT LINE − : burden rises with repairs · not for tax
 And for the written down value? The even burden. And it takes away much at the beginning, so when a better model comes after three years, little is left in the book. || WDV + : even burden · fits things that are soon OUTDATED · accepted for tax
-Against it, something always stays in the book. And to find the right rate from cost, life and scrap, you need a root, which is not a sum for your basic calculator. || WDV − : never zero · finding the RATE needs a root formula
+Against it, something always stays in the book. And to find the exact rate from cost, life and scrap, you need an n-th root formula, which a basic calculator cannot easily do. || WDV − : never zero · finding the RATE needs a root formula
 Both methods share one weakness. The money in the machine could have earned interest, and neither of them counts that. || BOTH: ignore the INTEREST on the money invested
 A complicated formula to find the rate. Is this a weakness of straight line or of written down value? || Needs a ROOT to find the rate: which method? || 8
 Of written down value. || WDV
@@ -47,7 +47,7 @@ Straight line. || STRAIGHT LINE
 ## The whole family
 Are these two the only methods? No. The accounting standard for fixed assets, AS Ten, does not force one on you. || AS 10: a VARIETY of methods is allowed
 It wants only that the method follows the way in which the asset is used up. And it names three. Straight line, diminishing balance, and units of production, where you count what the machine makes. || AS 10 names: STRAIGHT LINE · DIMINISHING BALANCE · UNITS OF PRODUCTION
-The textbooks add more. Sum of the years' digits, sinking fund, annuity, machine hour rate. And revaluation for loose tools, where you simply value them again each year. || + SUM OF THE YEARS' DIGITS · SINKING FUND · ANNUITY · MACHINE HOUR RATE · REVALUATION (loose tools)
+Textbooks add a few more names you should recognise: sum of the years' digits, sinking fund, annuity, machine hour rate, and revaluation for loose tools, where you simply value them again each year. || + SUM OF THE YEARS' DIGITS · SINKING FUND · ANNUITY · MACHINE HOUR RATE · REVALUATION (loose tools)
 Three of these get a class of their own next, so do not learn them now. || (three of them: next class)
 But one idea is forbidden for machines. This year I sold for ten lakh, so I take more depreciation. Sales depend on prices and on luck, not on the wear of a machine. || NOT allowed by AS 10: depreciation based on REVENUE
 Straight line, units of production, revenue-based. Which one is not a proper method for a machine? || Straight line · units of production · REVENUE-based: not allowed for a machine? || 8
@@ -61,14 +61,14 @@ Then you use it like written down value, on what is left. || on the OPENING book
 Sankari's computer cost sixty thousand, it lives three years, and nothing is left at the end. One third, doubled, is two thirds. || Computer 60,000 · 3 years · residual nil → rate 2/3
 In the first year two thirds of sixty thousand, forty thousand. How much is left in the book? || Year 1: 60,000 × 2 ÷ 3 = 40,000 → left? || 7
 Twenty thousand. || Rs 20,000
-And the depreciation of the second year is two thirds of that. || Year 2: 2/3 of 20,000
+And the depreciation of the second year is two thirds of twenty thousand. || Year 2: 2/3 of 20,000
 How much is it? || How much? || 11
 Thirteen thousand three hundred and thirty-three. || 20,000 × 2 ÷ 3 = Rs 13,333.33
 Of all the methods, this one takes the most in the first two years. || HIGHEST in years 1 and 2
 Straight line, ordinary written down value, sum of the digits, double declining. Which takes the most in the first year? || Straight line · WDV · sum of the digits · double declining: MOST in year 1? || 8
 Double declining balance. || DOUBLE DECLINING BALANCE
 ## Part of a year
-Marimuthu's car came on the first of October. How much of the first year does it carry in the accounts? || Car, 1 OCTOBER, books close 31 MARCH
+One quick timing reminder before we finish: Marimuthu's car came on the first of October. How much of the first year does it carry in the accounts? || Car, 1 OCTOBER, books close 31 MARCH
 In your own books you count the months. October to March, six months, so half of the yearly amount. || ACCOUNTS: by the months (or days) → 6 ÷ 12 = HALF
 The car cost ten lakh, and the yearly rate is ten per cent, straight line. What is the first year's amount? || 10,00,000 · 10% straight line · from 1 October: year 1? || 11
 Fifty thousand. || 1,00,000 × 6 ÷ 12 = Rs 50,000
@@ -77,7 +77,7 @@ Three. || 3 of 12
 ## Changing your mind
 After three years Sankari wants to change from one method to the other. May she? || Change of METHOD: allowed?
 Yes, if the new method fits the use of the machine better. And what about the three years behind her? They stay as they are. || YES, if it fits the use better
-AS Ten treats the change as a change in an estimate. You go on from today's book value, and only the coming years change. The old rule wanted everything calculated again from the start. That is gone. || CHANGE IN ESTIMATE → only the FUTURE · old rule (recalculate the past): GONE
+AS Ten treats the change as a change in an estimate. You go on from today's book value, and only the coming years change. The old rule wanted every past year calculated again from the start, but that rule is gone. || CHANGE IN ESTIMATE → only the FUTURE · old rule (recalculate the past): GONE
 Is a change of method corrected in the past years, or only for the future? || Change of method: past years or future? || 8
 Only for the future. || FUTURE only (prospective)
 ## Gudalur, Pykara Bank

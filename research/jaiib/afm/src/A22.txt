@@ -81,7 +81,7 @@ And the other way round. He throws a machine to the right, as an expense. Then p
 A computer is written off as office expense. Is the profit of the year too high or too low? || Computer as OFFICE EXPENSE: profit? || 8
 Too low. || TOO LOW
 ## Money that comes in
-Now the same line for money that comes in. Sankari got a bank loan of two lakh. Is that income? || Bank LOAN 2,00,000 received: income?
+We have sorted money going out; now draw the same line for money coming in. Sankari got a bank loan of two lakh, is that income? || Bank LOAN 2,00,000 received: income?
 Of course not. She has to give it back. So it goes to the left, into the balance sheet, as a liability. || NO: must be repaid → LIABILITY
 This is a capital receipt. It creates a debt or capital, or it makes a fixed asset disappear. Loans, shares, debentures, and the money for an old machine. || CAPITAL RECEIPT: creates a LIABILITY or CAPITAL, or REDUCES a FIXED ASSET → loans · shares · debentures · sale of fixed assets
 And a grant of the government for buying a machine counts here too. || + government GRANT for a fixed asset
@@ -92,11 +92,11 @@ Because the company must pay it back. It creates a liability. || creates a LIABI
 Sale of pickles, issue of shares, a term loan. Which one is not a capital receipt? || Sale of goods · issue of shares · term loan: NOT a capital receipt? || 7
 The sale of goods. || SALE OF GOODS
 One thing needs care. An old machine stands in the book at thirty thousand, and it is sold for thirty-six thousand. || Old machine: book value 30,000 · sold for 36,000
-The thirty-six thousand are the capital receipt. Only the gain goes into the profit and loss account. How much is it? || Capital receipt 36,000 · to P&L only the GAIN = ? || 8
+The full thirty-six thousand is the capital receipt, and only the gain goes into the profit and loss account. How much is it? || Capital receipt 36,000 · to P&L only the GAIN = ? || 8
 Six thousand. || Rs 6,000
-And interest on capital that an owner receives, is it capital because of its name? No. It comes every year, it is revenue income. || INTEREST ON CAPITAL received → REVENUE income
+And watch the name: interest on capital that an owner receives is not a capital receipt, it comes every year, so it is revenue income for the owner. || INTEREST ON CAPITAL received → REVENUE income
 ## How much was added?
-One small sum from past papers fits here. You see the fixed assets at the beginning of the year, one lakh, and at the end, one lakh twenty thousand. The depreciation of the year was fifteen thousand. || Opening 1,00,000 · closing 1,20,000 · depreciation 15,000: ADDED in the year?
+Before we test you, here is one small past-paper sum to find the year's capital expenditure: fixed assets start at one lakh and end at one lakh twenty thousand, and depreciation for the year was fifteen thousand. || Opening 1,00,000 · closing 1,20,000 · depreciation 15,000: ADDED in the year?
 Without buying anything, only eighty-five thousand would be left at the end. But there are one lakh twenty thousand. || Without purchase: 1,00,000 − 15,000 = 85,000
 So how much was bought? || Bought? || 9
 Thirty-five thousand. || 1,20,000 − 85,000 = Rs 35,000

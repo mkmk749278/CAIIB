@@ -64,7 +64,7 @@ N013 · The government, after talking to the Reserve Bank.
 
 > 1 C: "CENTRAL GOVERNMENT, with RBI"
 
-N014 · A stable price level, growth in mind, a lower income tax. Which one is not an aim of monetary policy?
+N014 · Keeping prices stable, keeping growth in mind, and lowering income tax, which one is not an aim of monetary policy?
 
 > 1 C: "Stable prices · growth in mind · lower income tax: which is NOT its aim?" · H: 7 s
 
@@ -82,7 +82,7 @@ N017 · It is called the Monetary Policy Committee, the MPC. The government set 
 
 > 1 C: "MONETARY POLICY COMMITTEE (MPC) · Section 45ZB, RBI Act · first set up 29 September 2016 by the CENTRAL GOVERNMENT"
 
-N018 · Three of the six come from the Reserve Bank. The governor takes the chair, because of his office.
+N018 · Three of the six come from the Reserve Bank. The governor chairs the committee automatically by virtue of his office, ex-officio chairperson.
 
 > 1 C: "3 from RBI: 1. GOVERNOR = Chairperson (ex officio)"
 
@@ -312,7 +312,7 @@ N072 · Seven days before, and seven days after.
 
 > 1 C: "7 + 7 DAYS"
 
-N073 · Fifth. Who may end the inflation target of four per cent, and set another one?
+N073 · Fifth. Who has the power to change the four per cent inflation target and set a new one?
 
 > 1 C: "5. Who can set a new inflation target?" · H: 6 s
 
@@ -322,7 +322,7 @@ N074 · The central government, with the Reserve Bank.
 
 ## From memory
 
-N075 · Draw the table on your napkin, with six chairs. Who sits on them?
+N075 · Picture that table with six chairs again. Who sits in those six seats?
 
 > 1 M: ONE TABLE → AIM: stable prices, growth in mind · target 4% ± 2% by the government, every 5 years → SIX: Governor, Deputy Governor, one officer + three from outside, 4 years, only once → RULES: 4 meetings a year, quorum 4, one vote each, Governor breaks a tie, binding, 7 days silent before and after → DAILY: call rate near the repo rate 6% · H: 12 s
 

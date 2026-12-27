@@ -36,7 +36,7 @@ N006 · Deposits on demand, that is savings and current accounts. And deposits f
 
 > 1 C: "DEMAND: savings, current · TIME: fixed, recurring"
 
-N007 · Loans come as a term loan, as cash credit, as an overdraft, or by discounting a bill.
+N007 · Loans come as a term loan, a running business limit called cash credit, an overdraft, or paying a trade bill early, called discounting a bill.
 
 > 1 C: "LOANS: term loan · cash credit · overdraft · bill discounting"
 
@@ -52,7 +52,7 @@ N010 · Around it there are helpers that are asked by name. IMPS, the immediate 
 
 > 1 C: "IMPS = IMMEDIATE PAYMENT SERVICE: 24 × 7, up to Rs 5 LAKH, by NPCI"
 
-N011 · Then NACH, the national automated clearing house. If ten thousand instalments or salaries go out on one day, that is NACH. It replaced the old electronic clearing.
+N011 · Then NACH, the national automated clearing house. If ten thousand instalments or salaries go out on one day, that is NACH. It replaced the old Electronic Clearing Service, or ECS.
 
 > 1 C: "NACH = NATIONAL AUTOMATED CLEARING HOUSE: BULK payments (EMI, SIP, salary) · replaced ECS"
 
@@ -168,7 +168,7 @@ N038 · If it has twenty branches or more, it must lend as much to the priority 
 
 > 1 C: "20 or more branches → PRIORITY SECTOR 40%"
 
-N039 · And one word that puzzled people in the hall. Market bankers. These are banks that trade a lot in shares and bonds, beside taking deposits.
+N039 · And one term that puzzled students in the exam hall is market bankers: banks that trade heavily in shares and bonds alongside taking deposits.
 
 > 1 C: "MARKET BANKERS: active in CAPITAL and MONEY MARKETS"
 
@@ -256,7 +256,7 @@ N059 · Its authorised capital was five crore at first. Since twenty fifteen it 
 
 > 1 C: "AUTHORISED CAPITAL: Rs 5 crore → Rs 2,000 CRORE (2015)"
 
-N060 · And there were a hundred and ninety-six of them once. Now the rule is, one State, one village bank. Since May twenty twenty-five there are twenty-eight.
+N060 · And there were a hundred and ninety-six of them once. Now the rule is one State, one regional rural bank, so since May twenty twenty-five there are twenty-eight.
 
 > 1 C: "ONE STATE, ONE RRB: 196 → 43 → 28 (1 May 2025)"
 
@@ -318,7 +318,7 @@ N074 · And, one thousand crore is needed to come into the second schedule. Righ
 
 > 1 C: ""Rs 1,000 crore for the Second Schedule": right?" · H: 8 s
 
-N075 · No, five lakh. The thousand crore are for a new universal bank.
+N075 · No, five lakh. The thousand crore is for a new universal bank.
 
 > 1 C: "NO: Rs 5 LAKH"
 

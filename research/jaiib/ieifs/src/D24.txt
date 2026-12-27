@@ -14,10 +14,10 @@ Today we see the rules for the fund, with what paper it invests, what is good an
 ## The rules for the fund
 SEBI regulates it. The rules are the Alternative Investment Funds Regulations of twenty twelve. || SEBI (ALTERNATIVE INVESTMENT FUNDS) REGULATIONS, 2012
 A venture capital fund must have at least twenty crore in each scheme. This sum is called the corpus. || CORPUS: at least Rs 20 CRORE per scheme
-A fund that wants to do social good needs only five. || SOCIAL IMPACT FUND: Rs 5 CRORE
+A fund that wants to do social good needs only five crore. || SOCIAL IMPACT FUND: Rs 5 CRORE
 Each investor brings at least one crore. Only the people who work for the fund may come in with twenty-five lakh. || EACH INVESTOR: at least Rs 1 CRORE · employees Rs 25 LAKH
 And the fund must put at least seventy-five per cent of its money into young companies that are not listed on the big exchange. Before it was two thirds. || At least 75% in UNLISTED shares of young companies (old: two thirds)
-Now a warning, because old questions print old numbers. The rules of ninety-six said, five crore for the fund and five lakh for the investor. || OLD, 1996: corpus Rs 5 crore · investor Rs 5 lakh
+Now a warning, because old questions still print old numbers. The rules of nineteen ninety-six said five crore for the fund and five lakh for the investor. || OLD, 1996: corpus Rs 5 crore · investor Rs 5 lakh
 The rules of ninety-six are gone. Today it is twenty crore, and one crore. || TODAY: Rs 20 CRORE · Rs 1 CRORE
 And the old rules had a list of what was forbidden. Real estate, finance companies, and lending against gold. || OLD NEGATIVE LIST: REAL ESTATE · finance companies · GOLD financing
 For angel funds there is a special rule. Only accredited investors may join, that is people whose wealth has been checked and certified. || ANGEL FUNDS: only ACCREDITED INVESTORS
@@ -31,7 +31,7 @@ Seventy-five per cent. || 75%
 The fund does not simply give a bag of money. What does it get for it? || What does the fund receive?
 Often ordinary equity shares. || 1. EQUITY SHARES
 Most often it takes preference shares that must become equity later. So it is paid first if the company fails, and it is an owner if it succeeds. || 2. COMPULSORILY CONVERTIBLE PREFERENCE SHARES: most used
-There are also debentures that must be converted. || 3. COMPULSORILY CONVERTIBLE DEBENTURES
+There are also debentures, that is loan papers of the company, that must be converted into shares. || 3. COMPULSORILY CONVERTIBLE DEBENTURES
 Then an unusual instrument, a conditional loan. It has no fixed interest; instead, the company pays a royalty on its sales as soon as it starts selling. || 4. CONDITIONAL LOAN: no interest, a ROYALTY on sales
 And an income note is a mixture. A small interest, and a small part of the sales. || 5. INCOME NOTE: LOW interest + royalty
 The first three count as equity, also for the Reserve Bank. A debenture that is never converted does not. || EQUITY INSTRUMENTS: the first three · a non-convertible debenture is NOT
@@ -54,7 +54,7 @@ The second is that a large company buys the whole firm. || 2. SALE to a company,
 The third exit is a secondary sale, where another fund buys the investor's stake. || 3. SECONDARY SALE: to another fund
 In the fourth way the founders buy back his shares themselves. || 4. BUYBACK by the PROMOTERS
 And the fifth is the sad way, liquidation, where the company is closed and the investor writes the money off. || 5. LIQUIDATION, write-off
-If the options are public issue, merger and buyback, then all of them are right. || TRAP: "all of these" is often RIGHT
+If an exam question lists public issue, merger and buyback as exit routes, all of them are right. || TRAP: "all of these" is often RIGHT
 Two exit rights belong here. Suppose the fund has a buyer for the whole firm, but a small shareholder refuses; the fund uses its drag-along right to bring him along. || DRAG-ALONG: the small owner MUST sell too
 And the other way round is the tag-along right. If the founders sell, the fund can say, take me along at the same price. || TAG-ALONG: the investor MAY sell too, same price
 Another fund takes over the shares. What is this exit called? || Sold to another fund: called? || 7
@@ -68,7 +68,7 @@ Venture capital is only one room in a larger house. The house is called alternat
 Category one has funds that are useful for the country. Venture capital, small firms, infrastructure, social funds, and angels. || CATEGORY I: VENTURE CAPITAL · SME · INFRASTRUCTURE · SOCIAL · ANGEL
 Category two covers funds that do not fall into category one or three, such as private equity funds and debt funds. || CATEGORY II: PRIVATE EQUITY · DEBT FUNDS
 Category three may borrow in order to bet more, and trade with derivatives. Hedge funds belong here. || CATEGORY III: HEDGE FUNDS, may use LEVERAGE and derivatives
-One and two may not borrow, only for a short time when money is late. || I and II: no leverage, except temporary
+Categories one and two may not borrow, except for a short time to meet temporary funding gaps. || I and II: no leverage, except temporary
 A scheme may have a thousand investors at most. || At most 1,000 INVESTORS in a scheme
 And whoever manages the fund must put in his own money too. Two and a half per cent of the corpus or five crore, whichever is lower. || MANAGER'S OWN MONEY: 2.5% or Rs 5 CRORE, whichever is LOWER
 In category three it is more. Five per cent or ten crore, again the lower one. || CATEGORY III: 5% or Rs 10 CRORE, whichever is lower

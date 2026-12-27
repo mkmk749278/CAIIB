@@ -22,7 +22,7 @@ N003 · And I asked what the banks really swallowed between ninety-two and two t
 
 > 1 C: "1992 to 2008: the reforms, step by step"
 
-N004 · So first the six letters, then the spoons in their order, then the men who came after, and at the end the new names of today.
+N004 · So first the six letters, then the reforms in their order, then the key names that came after, and at the end the new digital terms of today.
 
 > 1 C: "1. CAMELS 2. The reforms 3. Later committees 4. Fintech and techfin"
 
@@ -82,7 +82,7 @@ N017 · Padmanabhan's.
 
 ## One spoon after the other
 
-N018 · Now let us trace the reforms in order from nineteen ninety-two. They began with rules for honest books, what counts as income, what is a bad loan, provisioning, and capital, called prudential norms.
+N018 · Now let us trace the reforms in order from nineteen ninety-two. They began with rules for honest books, what counts as income, what is a bad loan, setting aside money for losses called provisioning, and capital, together called prudential norms.
 
 > 1 C: "FROM 1992: PRUDENTIAL NORMS = income recognition · asset classification · provisions · capital"
 
@@ -102,7 +102,7 @@ N022 · In two thousand two the SARFAESI Act. A bank can take the security of a 
 
 > 1 C: "2002: SARFAESI ACT, security WITHOUT a court"
 
-N023 · The legal groundwork on securitisation and taking security was prepared by the T R Andhyarujina Committee, after the second Narasimham Committee asked for such a law.
+N023 · The legal groundwork on bundling loans into tradable securities, called securitisation, and seizing collateral was prepared by the T R Andhyarujina Committee, after the second Narasimham Committee asked for such a law.
 
 > 1 C: "ANDHYARUJINA COMMITTEE: legal side of it"
 
@@ -156,7 +156,7 @@ N035 · The tribunals, in ninety-three.
 
 ## Two more names
 
-N036 · Next, two committees you will see in past papers. First, in January twenty fourteen, the Reserve Bank asked P J Nayak why public bank boards were so weak.
+N036 · Next, an important committee you will see in past papers: in January twenty fourteen, the Reserve Bank asked P J Nayak why public bank boards were so weak.
 
 > 1 C: "P J NAYAK, 2014: GOVERNANCE of bank BOARDS"
 
@@ -198,7 +198,7 @@ N045 · Raj Krishna.
 
 ## Fintech or techfin?
 
-N046 · The reform goes on, but now it comes from the telephone. Two words look like the same word turned round, and they are not the same.
+N046 · The reform goes on, but now it comes from the mobile phone. Two words look like the same word turned round, and they are not the same.
 
 > 1 C: "FINTECH ↔ TECHFIN"
 
@@ -218,7 +218,7 @@ N050 · The test is one question. What was the firm before it touched money?
 
 > 1 C: "TEST: what did it do FIRST?"
 
-N051 · And a neo bank? It lives only in the telephone. It has no branch, and in India it works together with a bank that has a licence.
+N051 · And a neo bank? It lives only on a mobile phone. It has no branch, and in India it works together with a bank that has a licence.
 
 > 1 C: "NEO BANK: fully digital, NO BRANCH · with a licensed bank"
 
