@@ -21,7 +21,7 @@ No. It has grown. If people live better, we do not know yet. || That is GROWTH o
 ## How to measure a good life
 Then what do we measure, if not only money? The United Nations take three things. How long do people live? How long do they go to school? And what do they earn? || Three questions: how long, how learned, how much
 Together this is the Human Development Index. Life, school, income. || HUMAN DEVELOPMENT INDEX (HDI): LIFE EXPECTANCY · EDUCATION · INCOME per head (GNI, PPP)
-In India we also have a measure for the opposite, for poverty. And it does not ask for your salary at all. It asks, what are you lacking? || NATIONAL MULTIDIMENSIONAL POVERTY INDEX (MPI), NITI Aayog
+In India we also have a measure for the opposite, the Multidimensional Poverty Index. And it does not ask for your salary at all. It asks, what are you lacking? || NATIONAL MULTIDIMENSIONAL POVERTY INDEX (MPI), NITI Aayog
 There are three fields again. Health, education, and how one lives, with water, a toilet, a cooking stove, power. In all there are twelve points. || HEALTH · EDUCATION · STANDARD OF LIVING · equal weight · 12 indicators
 Each thing that is missing gives points. If a family has a third of all the points or more, it counts as poor. || Poor = a score of ONE THIRD (33.33%) or more
 In twenty sixteen it was one Indian in four. Five years later it was about one in seven. || 24.85% (2015-16) → 14.96% (2019-21)
@@ -31,7 +31,7 @@ Rani's family. No toilet, no year of school for her, no gas stove. In the index 
 It is poor, since forty is more than a third. And the wage does not matter, the index does not ask for it. || 40% ≥ 33.33% → POOR · income is not part of the MPI
 ## Who has work?
 Rani's father Dinesh worked on two days last week. On the others he stood at the crossing, and nobody took him. Does he have work, or not? It depends on how you ask. || Two days of work in one week: employed?
-Our labour survey asks in two ways. The first looks at the whole last year. What did you mostly do? || PLFS, USUAL STATUS: the last 365 DAYS
+Our labour survey asks in two ways. The first is called the usual status, and looks at the whole last year. What did you mostly do? || PLFS, USUAL STATUS: the last 365 DAYS
 The second looks at the last seven days. And there, one single hour of work is enough to count as employed. || CURRENT WEEKLY STATUS: the last 7 DAYS · at least 1 HOUR on any day = employed
 So Dinesh is employed by this count. When you see a small unemployment figure in the newspaper, remember that hour. || Dinesh: EMPLOYED by the weekly count
 Then there is the participation rate. Of a hundred grown people, how many work or look for work? Here it is about fifty-six. || LABOUR FORCE PARTICIPATION RATE (LFPR): working + looking for work · 55.7% (October 2026)
@@ -57,7 +57,7 @@ Can you say, it was only the drought? The drought was one reason, but there were
 For the town, it means more people on the same land. How many people live on one square kilometre? This is population density, and you only have to divide. || POPULATION DENSITY = people ÷ area
 Fifteen lakh people in a district of three thousand square kilometres. How many live on one square kilometre? || 15,00,000 people · 3,000 sq km: density? || 10
 Five hundred. || 15,00,000 ÷ 3,000 = 500 per sq km
-Until lately, somebody who went away lost his cheap grain, because the ration card belonged to the shop at home. Now it works everywhere. Dinesh shows his card in Itarsi, and gets his rice. || ONE NATION ONE RATION CARD (2019): the same card in any State
+Until lately, somebody who went away lost his cheap grain, because the ration card belonged to the shop at home. Now there is One Nation, One Ration Card, and it works everywhere. Dinesh shows his card in Itarsi, and gets his rice. || ONE NATION ONE RATION CARD (2019): the same card in any State
 He need not give back his card at home, or ask for a new one. || No new card needed
 And for people like him, without a contract and without a pension fund, there is a register, e-Shram. Each one gets a number. || e-SHRAM (August 2021): national database of UNORGANISED workers · more than 31 crore
 Someone who has a provident fund from his firm does not belong in it. It is meant for the others. || NOT for workers with EPFO
@@ -65,14 +65,14 @@ Someone who has a provident fund from his firm does not belong in it. It is mean
 Anusuya asks Mythili to say what she would do, if she were the government for one day. || What reduces poverty and unemployment?
 Mythili counts slowly on Rani's bricks. Factories that need many hands. Training. Roads in the villages. A bank account for each one. || Labour-intensive industry · skills · rural infrastructure · financial inclusion
 Guaranteed work in the villages in the lean months. Money that goes straight into the account. And loans for women's groups, now up to twenty lakh rupees without security. || Guaranteed rural work · DIRECT BENEFIT TRANSFER · self-help groups: up to Rs 20 LAKH without collateral
-For these women's groups there is a mission of its own, for the villages, with a long name. NRLM. A group must have lived for six months, by its own books. || DAY-NRLM = Deendayal Antyodaya Yojana, NATIONAL RURAL LIVELIHOODS MISSION · groups of women · at least 6 months active
+For these women's groups there is a mission of its own, for the villages, the National Rural Livelihoods Mission. A group must have lived for six months, by its own books. || DAY-NRLM = Deendayal Antyodaya Yojana, NATIONAL RURAL LIVELIHOODS MISSION · groups of women · at least 6 months active
 You see that it is not only gifts. A gift helps today. Training helps when I am no longer there, says Anusuya. || Not only cash: skills and work
 Four troubles stand in the paper. Poverty, growth without jobs, inequality, and migration that strains the towns. Which of them are challenges for India? || Poverty · jobless growth · inequality · migration: which are India's challenges? || 7
 All four. || ALL FOUR
 ## The spring when everybody walked
 Dinesh once walked the whole way home, for nine days, with Rani on his shoulders. That was in the spring of twenty twenty, when everything was shut. || March 2020: the lockdown
 In the first days the government gave a relief package of one point seven lakh crore rupees. Free grain, gas, and money for women with a Jan Dhan account. || PM GARIB KALYAN YOJANA, March 2020: Rs 1.70 lakh crore
-In May came the great package, twenty lakh crore, about a tenth of our GDP. || ATMANIRBHAR BHARAT package, 12 May 2020: Rs 20 LAKH CRORE, about 10% of GDP
+In May came the great package, Atmanirbhar Bharat, twenty lakh crore, about a tenth of our GDP. || ATMANIRBHAR BHARAT package, 12 May 2020: Rs 20 LAKH CRORE, about 10% of GDP
 Was it all money that was handed out? No. A large part were loans and help from RBI, so that the banks did not run dry. || Not only cash: also loans and RBI liquidity
 It stood on five pillars. Economy, infrastructure, system, people, demand. || 5 PILLARS: ECONOMY · INFRASTRUCTURE · SYSTEM · DEMOGRAPHY · DEMAND
 And which work stood up again first? The fields never stopped. The factories came back after the first wave. || First back: AGRICULTURE · then MANUFACTURING

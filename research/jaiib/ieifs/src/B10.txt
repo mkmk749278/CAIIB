@@ -3,18 +3,18 @@
 - Status: draft for the listeners
 - Syllabus: B5.1, B5.2 (business cycle: nature, indicators, phases, shapes of recovery, policy and banking).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module B · May / June 2027".
-- Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customer: Mr Wadhwa (factory). Case: Indravati Bank, Jagdalpur: Lata, Samuel.
+- Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customer: Mr Bakshi (tile factory). Case: Indravati Bank, Jagdalpur: Lata, Samuel.
 - Greeting / goodbye: fresh for B10.
 ===
 ## Opening
 You are afraid of heights? Then sit in the middle. The fair has come to Itarsi, and I have bought four tickets for the big wheel. We learn today's class while it turns. || JAIIB Indian Economy & Indian Financial System · Module B · May / June 2027
-You saw Mr Wadhwa's yard yesterday. Two years ago it worked day and night. Now his cement stands there up to the roof. I asked you why a country does not simply stay where it is. || Why does business go up and down?
+You saw Mr Bakshi's yard yesterday. Two years ago it worked day and night. Now his tiles stand there up to the roof. I asked you why a country does not simply stay where it is. || Why does business go up and down?
 Because it is like this wheel. It goes up, it stops for a moment at the top, it goes down, and it comes up again. This is the business cycle. || BUSINESS CYCLE: output, jobs, income and prices go up and down in waves
 We look at what kind of wheel it is, then we ride through its phases, one by one. And at the end, what a bank and a government should do in each. || 1. What kind of wheel 2. The phases 3. The way back up 4. What to do
 ## What kind of wheel
 It comes back. After a bad time there was always a good one, and after a good one always a bad one. The books say, it is recurring, and it moves like a wave. || RECURRING, WAVE-LIKE
 But it has no clock. This wheel here takes four minutes for one round. The one of a country may take three years, or eleven. No wave is like the one before. || NOT PERIODIC: no fixed length
-It takes everybody along. When Mr Wadhwa has no work, his masons do not go to the cinema, and the cinema feels it too. This is called pervasive, it goes through everything. || PERVASIVE: the whole economy
+It takes everybody along. When Mr Bakshi has no work, his masons do not go to the cinema, and the cinema feels it too. This is called pervasive, it goes through everything. || PERVASIVE: the whole economy
 And nearly all go at the same time. Synchronic is the word. Often even across the borders. || SYNCHRONIC: all sectors together · often INTERNATIONAL
 But not all go equally high. If times are bad, you still buy salt. The new fridge can wait. And the machine that makes fridges can wait even longer. || Swings most: MACHINES and DURABLE goods · least: daily needs
 And one more thing. Up it goes slowly, and down it goes fast. || Down is often FASTER and sharper than up
@@ -34,7 +34,7 @@ And what follows directly after the recovery? || After recovery comes ...? || 6
 The expansion, up to the boom. || EXPANSION / BOOM
 ## Down
 And now your stomach feels it. We go down. This is the recession, or contraction. People buy less. || RECESSION = CONTRACTION: demand, output, profits fall
-Do you know where you see it first? In the shed. Mr Wadhwa made a thousand sacks, and only six hundred were sold. Nobody planned this heap. The books call it unplanned inventory. || UNPLANNED INVENTORY piles up
+Do you know where you see it first? In the shed. Mr Bakshi made a thousand boxes, and only six hundred were sold. Nobody planned this heap. The books call it unplanned inventory. || UNPLANNED INVENTORY piles up
 Then he lowers his price, buys no new machine, and sends people home. || Prices cut · less investment · jobs lost
 As a rule of thumb one says recession when the GDP has shrunk for two quarters, one after the other. || Rule of thumb: GDP falls for TWO QUARTERS in a row
 And if it goes on, and becomes deep and long, it is a depression. Hardly anybody buys. Many have no work. Prices are at their lowest. || DEPRESSION: deep and long · heavy unemployment · prices LOWEST
@@ -62,7 +62,7 @@ From the top seat you see the river before the people below see it. Some numbers
 The stock market, for example. New building permits. New orders of the factories. || LEADING: share prices · building permits · new orders
 Others go along with it, like what the factories make, and what the shops sell. || COINCIDENT: industrial production · retail sales · payrolls
 And some come late. When the factory has work again, it first lets its old people work longer, and hires only later. So unemployment comes behind. || LAGGING: unemployment · inflation (CPI)
-And our bad loans too. Mr Wadhwa pays his instalments for months from his savings, before he cannot pay any more. || LAGGING too: bad loans (NPA)
+And our bad loans too. Mr Bakshi pays his instalments for months from his savings, before he cannot pay any more. || LAGGING too: bad loans (NPA)
 Unemployment, share prices, factory output. Which of them turns first? || Unemployment · share prices · factory output: which turns FIRST? || 7
 Share prices. || SHARE PRICES
 ## What to do
@@ -105,4 +105,4 @@ The depression is deeper and lasts longer. || DEEPER and LONGER
 And what does the Reserve Bank do in a boom? || RBI in a boom? || 6
 It raises the rate. || RAISES the rate
 So all the time I say, the Reserve Bank raises its rate. As if there were one person with a big lever. But who is it really that decides this? How many are they, and may one of them say no? || "The Reserve Bank raises its rate": WHO decides that? How many people?
-Hold on to the bar until it stands still. Mr Wadhwa is waving from below, he has bought us peanuts. || Peanuts from Mr Wadhwa
+Hold on to the bar until it stands still. Mr Bakshi is waving from below, he has bought us peanuts. || Peanuts from Mr Bakshi

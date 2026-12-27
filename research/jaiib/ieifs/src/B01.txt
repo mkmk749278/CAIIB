@@ -19,7 +19,7 @@ And one thing more. The field can be used for this or for that. If it could grow
 From this come three questions, and every country in the world must answer them. What do we produce? Wheat or cane, buses or tanks. || 3 CENTRAL PROBLEMS: 1. WHAT to produce
 How do we produce it? With many hands, or with one machine. || 2. HOW to produce: with labour or with machines
 And for whom? Who gets it in the end? You have just answered this one with a spoon. || 3. FOR WHOM to produce
-You can draw it, too. Suppose that a town uses everything it has. It can make a hundred bicycles and no bread, or a thousand loaves and no bicycle, or something in between. The line through all these points is its limit. || PRODUCTION POSSIBILITY FRONTIER (PPF): the most that is possible with given means
+You can draw it, too. Suppose that a town uses everything it has. It can make a hundred bicycles and no bread, or a thousand loaves and no bicycle, or something in between. The line through all these points is its limit, the production possibility frontier. || PRODUCTION POSSIBILITY FRONTIER (PPF): the most that is possible with given means
 On the line, everything is in use. Inside it, somebody is without work, or a machine stands still. And outside? This cannot be reached today. || ON the line: full use · INSIDE: idle resources · OUTSIDE: not possible
 A town has two hundred people without work and a closed factory. Is it on the line, or inside it? || People without work, a closed factory: on the line or inside? || 7
 Inside. It could make more than it does. || INSIDE the PPF

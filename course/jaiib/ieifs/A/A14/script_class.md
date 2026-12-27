@@ -136,7 +136,7 @@ N030 · The second part is a house, not a card. It is the small health centre ne
 
 > 1 C: "2. AYUSHMAN AROGYA MANDIR = the HEALTH CENTRE near you, free basic care · over 1.86 lakh"
 
-N031 · In books you still find its old name, health and wellness centre. An old paper also asked how much was given for building one in a smaller town, and the answer it wanted was twenty lakh rupees.
+N031 · In books you still find its old name, health and wellness centre. A past paper also asked how much the government gave for building one in a smaller town. Twenty lakh rupees.
 
 > 1 C: "Old name: Health and Wellness Centre · recalled figure for one centre: Rs 20 lakh"
 
@@ -148,7 +148,7 @@ N033 · This number pays for nothing. That is the most common mistake of all.
 
 > 1 C: "ABHA does not pay. The PM-JAY card pays"
 
-N034 · And the fourth is building work, new laboratories and beds, with sixty-four thousand crore rupees.
+N034 · And the fourth is called PM-ABHIM. It is building work, new laboratories and beds, with sixty-four thousand crore rupees.
 
 > 1 C: "4. PM-ABHIM = BUILDING hospitals and laboratories · Rs 64,180 crore, 2021-26"
 
@@ -166,7 +166,7 @@ N037 · How much should the State spend on health at all? The health policy of t
 
 ## The school
 
-N038 · In June the boy starts school. Phulmati asks what that costs. Nothing, says Mrs D'Souza, and her voice becomes the voice of a teacher. From six to fourteen it is free, and it is his right.
+N038 · In June the boy starts school. Phulmati asks what that costs. Nothing, says Mrs D'Souza, and her voice becomes the voice of a teacher. From six to fourteen it is free, and it is his right by law, by the Right to Education Act.
 
 > 1 C: "ARTICLE 21A: free and compulsory education from 6 to 14 years"
 
@@ -228,7 +228,7 @@ N052 · In the third stage families become smaller. And in the last one, few are
 
 > 1 C: "Stage 3: fewer births · Stage 4: few births, few deaths → DEMOGRAPHIC TRANSITION"
 
-N053 · Where is India? If each woman has two children and a little more, a people stays as large as it is. This figure is two point one. India is now at two.
+N053 · Where is India? If each woman has two children and a little more, a people stays as large as it is. This figure is two point one, the replacement level. India's own number, the total fertility rate, is now at two.
 
 > 1 C: "TOTAL FERTILITY RATE: India 2.0 (NFHS-6, May 2026) · replacement level 2.1"
 
@@ -272,7 +272,7 @@ N062 · Two lakh. The five lakh are for the whole family together, and not for e
 
 N063 · A father has a daughter of twelve in the government school. Must he pay fees for her?
 
-> 1 C: "A girl of 12 in a government school: fees?" · H: 5 s
+> 1 C: "A girl of 12 in a government school: fees?" · H: 6 s
 
 N064 · No. From six to fourteen it is free by law.
 
@@ -280,7 +280,7 @@ N064 · No. From six to fourteen it is free by law.
 
 N065 · And a clerk of the town council needs a new drain for the rain water. Which mission can pay for it?
 
-> 1 C: "A rain water drain for the town: which mission?" · H: 5 s
+> 1 C: "A rain water drain for the town: which mission?" · H: 6 s
 
 N066 · AMRUT.
 
@@ -290,7 +290,7 @@ N066 · AMRUT.
 
 N067 · Mrs D'Souza now gives us a test, with her watch in her hand. First. Airport, port, health care, pipeline. Which one is soft infrastructure?
 
-> 1 C: "1. Which is SOFT infrastructure?" · H: 5 s
+> 1 C: "1. Which is SOFT infrastructure?" · H: 6 s
 
 N068 · Health care.
 
@@ -314,7 +314,7 @@ N072 · Access, equity, quality, affordability and accountability.
 
 N073 · Fourth. What does PM eVidya deal with?
 
-> 1 C: "4. PM eVidya?" · H: 5 s
+> 1 C: "4. PM eVidya?" · H: 6 s
 
 N074 · With digital education.
 
@@ -322,7 +322,7 @@ N074 · With digital education.
 
 N075 · Fifth. The Radhakrishnan Commission. Was it about banks, taxes or universities?
 
-> 1 C: "5. Radhakrishnan: banks, taxes or universities?" · H: 5 s
+> 1 C: "5. Radhakrishnan: banks, taxes or universities?" · H: 6 s
 
 N076 · Universities.
 
@@ -348,7 +348,7 @@ N080 · In twenty fifteen, in five hundred.
 
 N081 · And why is a school a quasi-public good, and not a pure one?
 
-> 1 C: "Why only "quasi"?" · H: 7 s
+> 1 C: "Why only "quasi"?" · H: 8 s
 
 N082 · Because its places can be full, and somebody can be shut out.
 

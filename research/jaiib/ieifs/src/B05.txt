@@ -3,7 +3,7 @@
 - Status: draft for the listeners
 - Syllabus: B3.2 (money multiplier, credit creation, velocity of money, with sums).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module B · May / June 2027".
-- Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customers: Salma (lorries), Mr Bakshi (tiles). Case: Bhadar Bank, Rajkot: Falguni, Jignesh.
+- Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customers: Salma (lorries), Mr Bakshi (tile factory). Case: Bhadar Bank, Rajkot: Falguni, Jignesh.
 - Greeting / goodbye: fresh for B05.
 ===
 ## Opening
@@ -14,7 +14,7 @@ Today we watch one deposit on its way through Itarsi. From this we get the money
 ## One deposit goes for a walk
 Salma, who owns the lorries, brings a thousand rupees in cash, and puts it into her account. Mythili writes it down. || Salma deposits Rs 1,000
 A bank does not leave this money lying there. It must keep a part, let us say ten per cent. That is a hundred. The remaining nine hundred may be lent. || Keep 10% = Rs 100 (reserve) · lend Rs 900
-Mr Bakshi needs nine hundred for tiles. He borrows the money, and pays the tile dealer. || Loan Rs 900 → the tile dealer is paid
+Mr Bakshi needs nine hundred for clay, because he makes tiles. He borrows the money, and pays the clay dealer. || Loan Rs 900 → the clay dealer is paid
 And what does the dealer do? He brings the nine hundred to his bank. || The dealer deposits Rs 900
 Now stop and count. Salma still has a thousand in her account. The dealer has nine hundred in his. That is nineteen hundred, and there was only one thousand in cash. || Deposits now: 1,000 + 900 = 1,900 · cash: still 1,000
 Nobody has printed anything. The loan has made the nine hundred. This is called credit creation. || CREDIT CREATION: loans make new deposits
@@ -86,7 +86,7 @@ The velocity of money. || VELOCITY
 Fifth. Cash kept by the people, extra reserves, SLR bonds. Which one does not touch the multiplier? || 5. Cash held · extra reserves · SLR bonds: which does NOT affect the multiplier? || 8
 The SLR bonds. || SLR SECURITIES
 ## From memory
-Follow the thousand rupees once more, from Salma to the tile dealer. Why does the money become more? || M: A DEPOSIT GOES FOR A WALK → keep a part, lend the rest → loan = new deposit → SIMPLE: 1 ÷ reserve ratio → COUNTRY: M3 ÷ M0 (Friedman, Schwartz) → DOWN if: CRR, extra reserves, cash at home rise → SPEED: GDP ÷ M3 · M × V = P × Y || 12
+Follow the thousand rupees once more, from Salma to the clay dealer. Why does the money become more? || M: A DEPOSIT GOES FOR A WALK → keep a part, lend the rest → loan = new deposit → SIMPLE: 1 ÷ reserve ratio → COUNTRY: M3 ÷ M0 (Friedman, Schwartz) → DOWN if: CRR, extra reserves, cash at home rise → SPEED: GDP ÷ M3 · M × V = P × Y || 12
 Because each loan lands in another account, and is a new deposit there. || LOAN → NEW DEPOSIT
 Which two formulas have we had? || Multiplier? Velocity? || 10
 Broad money by reserve money, and GDP by broad money. || M3 ÷ M0 · GDP ÷ M3

@@ -74,7 +74,7 @@ N015 · Not in one go. It comes in three equal parts of two thousand, straight i
 
 > 1 C: "3 instalments of Rs 2,000 · DIRECT BENEFIT TRANSFER"
 
-N016 · His cousin has ten acres, and he is also a clerk in a government office. He gets nothing. The scheme leaves out those who already have a safe income.
+N016 · His cousin has ten acres, and he is also a clerk in a government office. He gets nothing. The scheme leaves out those who already have a safe income, a government job for example, or an income on which they pay tax.
 
 > 1 C: "NOT for: government and PSU employees · income-tax payers · holders of constitutional posts"
 
@@ -128,15 +128,15 @@ N028 · Honey is golden, and so is a ripe mango. The golden revolution is fruit,
 
 > 1 C: "GOLDEN: horticulture and honey · 1991 to 2003 · NIRPAKH TUTEJ"
 
-N029 · A prawn is pink, and so is an onion. The pink revolution also takes in medicines and the meat trade. The name that papers want with it is Durgesh Patel.
+N029 · A prawn is pink, and so is an onion. The pink revolution also takes in medicines and the meat trade, that is, the processing. The name that papers want with it is Durgesh Patel.
 
 > 1 C: "PINK: onions, prawns, medicines, meat and poultry · DURGESH PATEL"
 
-N030 · Grey, like cement dust, is fertiliser. Red is meat and tomatoes. Black, of course, is petroleum.
+N030 · Grey, like cement dust, is fertiliser. Red is meat and tomatoes. So if the paper says only meat, it is red, and prawns and onions are pink. Black, of course, is petroleum.
 
 > 1 C: "GREY: fertilisers · RED: meat and tomatoes · BLACK: petroleum"
 
-N031 · And brown is leather and cocoa. In the hills near Visakhapatnam the tribal farmers also grow coffee under that name.
+N031 · And brown is leather and cocoa. The coffee that tribal farmers grow in the hills near Visakhapatnam is counted here too.
 
 > 1 C: "BROWN: leather, cocoa, non-conventional energy"
 
@@ -146,7 +146,7 @@ N032 · Now the only real trick in this box. If the word fibre stands behind the
 
 N033 · Rukhmini is standing at the roadside and waves. She has forty boxes of bees and a small orchard. Which colour is she?
 
-> 1 C: "Bees and an orchard: which colour?" · H: 5 s
+> 1 C: "Bees and an orchard: which colour?" · H: 6 s
 
 N034 · Golden.
 
@@ -208,9 +208,9 @@ N047 · What is never on it is simple traditional farming. Farming is important,
 
 > 1 C: "NOT sunrise: traditional agriculture"
 
-N048 · More than forty recalls have asked about this, and you must be ready for its shape. They give four features, and one of them has crept in from the sunset. Growing public interest. Little innovation. Strong future. Interested investors. Which one does not fit?
+N048 · Past papers have asked this more than forty times, nearly always in the same way. They give four features, and one of them has crept in from the sunset. Growing public interest. Little innovation. Strong future. Interested investors. Which one does not fit?
 
-> 1 C: "Which is NOT true of a sunrise sector?" · H: 7 s
+> 1 C: "Which is NOT true of a sunrise sector?" · H: 8 s
 
 N049 · Little innovation. That is the petrol workshop.
 
@@ -252,7 +252,7 @@ N057 · The government's own money, which is less than twenty thousand crore, an
 
 ## Two helpers in one workshop
 
-N058 · Vikas has two helpers. One of them, Lakhan, sits at a table and writes bills. The other, Sonu, comes when there is work, and is paid in the evening.
+N058 · Now back into the workshop of Vikas, because we also want to know how people work there. He has two helpers. One of them, Lakhan, sits at a table and writes bills. The other, Sonu, comes when there is work, and is paid in the evening.
 
 > 1 C: "Lakhan and Sonu"
 
@@ -284,7 +284,7 @@ N065 · He enters his own details, nobody has to sign for him, and he gets a num
 
 > 1 C: "Self-declaration → UNIVERSAL ACCOUNT NUMBER · over 31.48 crore registered (26 January 2026)"
 
-N066 · Through the same door he now reaches fourteen central schemes, for example insurance, and the ration card that works in every state.
+N066 · Through the same portal he now reaches fourteen central schemes, for example insurance, and the ration card that works in every state.
 
 > 1 C: "One-stop solution: 14 central schemes"
 
@@ -318,9 +318,9 @@ N073 · Fibre. Eggs are silver. Silver fibre is cotton.
 
 > 1 C: "Eggs = SILVER"
 
-N074 · A firm makes typewriters, and sells fewer each year. He wrote sunrise, because the owner is so cheerful. What is it?
+N074 · A firm makes typewriters, and sells fewer each year. He wrote sunrise, because the firm is so famous. What is it?
 
-> 1 C: "Typewriters: sunrise?" · H: 5 s
+> 1 C: "Typewriters: sunrise?" · H: 6 s
 
 N075 · Sunset. Falling demand and old technology.
 
@@ -336,9 +336,9 @@ N077 · No. He declares his details himself. That is the whole point, because ma
 
 ## Five questions, the way the paper asks them
 
-N078 · Now five from the paper itself. First. Why is agriculture in the primary sector?
+N078 · Now five from the paper itself. First. Farming belongs to the primary sector, you know that from the last class. Why is it called primary?
 
-> 1 C: "1. Why is agriculture primary?" · H: 7 s
+> 1 C: "1. Why is agriculture primary?" · H: 8 s
 
 N079 · Because it takes its products directly from nature, from land, water, plants and animals.
 
@@ -362,17 +362,17 @@ N083 · Brown, and grey.
 
 N084 · Fourth. Four fields of business. Automobiles with electric motors, healthcare, medicines, agriculture. Which one is not a sunrise sector?
 
-> 1 C: "4. EVs · healthcare · pharma · agriculture: not sunrise?" · H: 6 s
+> 1 C: "4. EVs · healthcare · pharma · agriculture: not sunrise?" · H: 8 s
 
 N085 · Agriculture.
 
 > 1 C: "AGRICULTURE"
 
-N086 · Fifth. Three names and three products. Kurien, Tutej, Patel. Which revolution belongs to each?
+N086 · Fifth. I give you three names. Kurien, Tutej, Patel. Which revolution belongs to each of them?
 
 > 1 C: "5. Kurien · Tutej · Patel: which revolution?" · H: 12 s
 
-N087 · Kurien to the white one, milk. Tutej to the golden one, fruit and honey. Patel to the pink one.
+N087 · Kurien to the white one, milk. Tutej to the golden one, fruit and honey. Patel to the pink one, prawns and onions.
 
 > 1 C: "Kurien = WHITE · Tutej = GOLDEN · Patel = PINK"
 
@@ -388,7 +388,7 @@ N089 · Two thousand rupees. And there are three parts in a year, so after four 
 
 N090 · Which crop would you find in a wet field in August?
 
-> 1 C: "August, a field full of water: which crop?" · H: 5 s
+> 1 C: "August, a field full of water: which crop?" · H: 6 s
 
 N091 · Rice, the great kharif crop.
 

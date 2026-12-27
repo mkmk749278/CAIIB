@@ -62,7 +62,7 @@ N012 · Together this is the Human Development Index. Life, school, income.
 
 > 1 C: "HUMAN DEVELOPMENT INDEX (HDI): LIFE EXPECTANCY · EDUCATION · INCOME per head (GNI, PPP)"
 
-N013 · In India we also have a measure for the opposite, for poverty. And it does not ask for your salary at all. It asks, what are you lacking?
+N013 · In India we also have a measure for the opposite, the Multidimensional Poverty Index. And it does not ask for your salary at all. It asks, what are you lacking?
 
 > 1 C: "NATIONAL MULTIDIMENSIONAL POVERTY INDEX (MPI), NITI Aayog"
 
@@ -100,7 +100,7 @@ N021 · Rani's father Dinesh worked on two days last week. On the others he stoo
 
 > 1 C: "Two days of work in one week: employed?"
 
-N022 · Our labour survey asks in two ways. The first looks at the whole last year. What did you mostly do?
+N022 · Our labour survey asks in two ways. The first is called the usual status, and looks at the whole last year. What did you mostly do?
 
 > 1 C: "PLFS, USUAL STATUS: the last 365 DAYS"
 
@@ -200,7 +200,7 @@ N045 · Five hundred.
 
 > 1 C: "15,00,000 ÷ 3,000 = 500 per sq km"
 
-N046 · Until lately, somebody who went away lost his cheap grain, because the ration card belonged to the shop at home. Now it works everywhere. Dinesh shows his card in Itarsi, and gets his rice.
+N046 · Until lately, somebody who went away lost his cheap grain, because the ration card belonged to the shop at home. Now there is One Nation, One Ration Card, and it works everywhere. Dinesh shows his card in Itarsi, and gets his rice.
 
 > 1 C: "ONE NATION ONE RATION CARD (2019): the same card in any State"
 
@@ -230,7 +230,7 @@ N052 · Guaranteed work in the villages in the lean months. Money that goes stra
 
 > 1 C: "Guaranteed rural work · DIRECT BENEFIT TRANSFER · self-help groups: up to Rs 20 LAKH without collateral"
 
-N053 · For these women's groups there is a mission of its own, for the villages, with a long name. NRLM. A group must have lived for six months, by its own books.
+N053 · For these women's groups there is a mission of its own, for the villages, the National Rural Livelihoods Mission. A group must have lived for six months, by its own books.
 
 > 1 C: "DAY-NRLM = Deendayal Antyodaya Yojana, NATIONAL RURAL LIVELIHOODS MISSION · groups of women · at least 6 months active"
 
@@ -256,7 +256,7 @@ N058 · In the first days the government gave a relief package of one point seve
 
 > 1 C: "PM GARIB KALYAN YOJANA, March 2020: Rs 1.70 lakh crore"
 
-N059 · In May came the great package, twenty lakh crore, about a tenth of our GDP.
+N059 · In May came the great package, Atmanirbhar Bharat, twenty lakh crore, about a tenth of our GDP.
 
 > 1 C: "ATMANIRBHAR BHARAT package, 12 May 2020: Rs 20 LAKH CRORE, about 10% of GDP"
 

@@ -3,7 +3,7 @@
 - Status: draft for the listeners
 - Syllabus: B5.1, B5.2 (business cycle: nature, indicators, phases, shapes of recovery, policy and banking).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module B · May / June 2027".
-- Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customer: Mr Wadhwa (factory). Case: Indravati Bank, Jagdalpur: Lata, Samuel.
+- Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customer: Mr Bakshi (tile factory). Case: Indravati Bank, Jagdalpur: Lata, Samuel.
 - Greeting / goodbye: fresh for B10.
 
 ---
@@ -14,7 +14,7 @@ N001 · You are afraid of heights? Then sit in the middle. The fair has come to 
 
 > 1 C: "JAIIB Indian Economy & Indian Financial System · Module B · May / June 2027"
 
-N002 · You saw Mr Wadhwa's yard yesterday. Two years ago it worked day and night. Now his cement stands there up to the roof. I asked you why a country does not simply stay where it is.
+N002 · You saw Mr Bakshi's yard yesterday. Two years ago it worked day and night. Now his tiles stand there up to the roof. I asked you why a country does not simply stay where it is.
 
 > 1 C: "Why does business go up and down?"
 
@@ -36,7 +36,7 @@ N006 · But it has no clock. This wheel here takes four minutes for one round. T
 
 > 1 C: "NOT PERIODIC: no fixed length"
 
-N007 · It takes everybody along. When Mr Wadhwa has no work, his masons do not go to the cinema, and the cinema feels it too. This is called pervasive, it goes through everything.
+N007 · It takes everybody along. When Mr Bakshi has no work, his masons do not go to the cinema, and the cinema feels it too. This is called pervasive, it goes through everything.
 
 > 1 C: "PERVASIVE: the whole economy"
 
@@ -112,7 +112,7 @@ N024 · And now your stomach feels it. We go down. This is the recession, or con
 
 > 1 C: "RECESSION = CONTRACTION: demand, output, profits fall"
 
-N025 · Do you know where you see it first? In the shed. Mr Wadhwa made a thousand sacks, and only six hundred were sold. Nobody planned this heap. The books call it unplanned inventory.
+N025 · Do you know where you see it first? In the shed. Mr Bakshi made a thousand boxes, and only six hundred were sold. Nobody planned this heap. The books call it unplanned inventory.
 
 > 1 C: "UNPLANNED INVENTORY piles up"
 
@@ -220,7 +220,7 @@ N050 · And some come late. When the factory has work again, it first lets its o
 
 > 1 C: "LAGGING: unemployment · inflation (CPI)"
 
-N051 · And our bad loans too. Mr Wadhwa pays his instalments for months from his savings, before he cannot pay any more.
+N051 · And our bad loans too. Mr Bakshi pays his instalments for months from his savings, before he cannot pay any more.
 
 > 1 C: "LAGGING too: bad loans (NPA)"
 
@@ -384,6 +384,6 @@ N089 · So all the time I say, the Reserve Bank raises its rate. As if there wer
 
 > 1 C: ""The Reserve Bank raises its rate": WHO decides that? How many people?"
 
-N090 · Hold on to the bar until it stands still. Mr Wadhwa is waving from below, he has bought us peanuts.
+N090 · Hold on to the bar until it stands still. Mr Bakshi is waving from below, he has bought us peanuts.
 
-> 1 C: "Peanuts from Mr Wadhwa"
+> 1 C: "Peanuts from Mr Bakshi"

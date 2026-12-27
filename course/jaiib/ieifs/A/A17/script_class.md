@@ -36,7 +36,7 @@ N006 · Trade belongs to the Ministry of Commerce and Industry. And in this mini
 
 > 1 C: "TRADE: MINISTRY OF COMMERCE AND INDUSTRY → DGFT = DIRECTORATE GENERAL OF FOREIGN TRADE"
 
-N007 · This office gives Zubeda her number as an exporter, and it also writes the rule book, the Foreign Trade Policy.
+N007 · This office gives Zubeda her importer-exporter code, the IEC, and it also writes the rule book, the Foreign Trade Policy.
 
 > 1 C: "DGFT runs the FOREIGN TRADE POLICY (FTP)"
 
@@ -142,7 +142,7 @@ N031 · Think of Zubeda. In her turmeric there is tax hidden in many places. On 
 
 > 1 C: "Hidden taxes: fuel, electricity"
 
-N032 · So the new scheme counts these hidden taxes and returns them. It is called RoDTEP. The name is nothing but its own description.
+N032 · So the new scheme counts these hidden taxes and returns them. It is called RoDTEP. The long name says it all, remission of duties and taxes on exported products.
 
 > 1 C: "RoDTEP = REMISSION OF DUTIES AND TAXES ON EXPORTED PRODUCTS"
 
@@ -180,19 +180,19 @@ N040 · It stands on four pillars. The first you have just understood by yoursel
 
 > 1 C: "PILLAR 1: INCENTIVE TO REMISSION"
 
-N041 · The second, nobody exports alone. The Centre works with the States, with districts, and with our embassies.
+N041 · The second is collaboration, because nobody exports alone. The Centre works with the States, with districts, and with our embassies.
 
 > 1 C: "PILLAR 2: EXPORT PROMOTION THROUGH COLLABORATION"
 
-N042 · The third, less paper and less waiting. You apply at home on the computer.
+N042 · The third is ease of doing business, less paper and less waiting. You apply at home on the computer.
 
 > 1 C: "PILLAR 3: EASE OF DOING BUSINESS"
 
-N043 · And the fourth is for what is new. Selling through the internet. Every district as an exporter of its own special thing.
+N043 · And the fourth is for emerging areas, for what is new. Selling through the internet. Every district as an exporter of its own special thing.
 
 > 1 C: "PILLAR 4: EMERGING AREAS: e-commerce · DISTRICTS AS EXPORT HUBS · SCOMET"
 
-N044 · SCOMET is a strange word there. It is a list of goods that could also be used for weapons. For these you need a special permission.
+N044 · One more strange word belongs here, SCOMET. It is a list of goods that could also be used for weapons. For these you need a special permission.
 
 > 1 C: "SCOMET: list of goods with possible military use, export needs permission"
 

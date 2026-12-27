@@ -56,7 +56,7 @@ N011 · And for whom? Who gets it in the end? You have just answered this one wi
 
 > 1 C: "3. FOR WHOM to produce"
 
-N012 · You can draw it, too. Suppose that a town uses everything it has. It can make a hundred bicycles and no bread, or a thousand loaves and no bicycle, or something in between. The line through all these points is its limit.
+N012 · You can draw it, too. Suppose that a town uses everything it has. It can make a hundred bicycles and no bread, or a thousand loaves and no bicycle, or something in between. The line through all these points is its limit, the production possibility frontier.
 
 > 1 C: "PRODUCTION POSSIBILITY FRONTIER (PPF): the most that is possible with given means"
 

@@ -148,7 +148,7 @@ N032 · Who writes the plan? If it is only Delhi, it is centralised. If the stat
 
 N033 · In an office somebody says, we have a plan for twenty twenty-seven to twenty thirty-two. Each December we look at it again, and add a year. What is that called?
 
-> 1 C: "Looked at again every year, and one year added?" · H: 5 s
+> 1 C: "Looked at again every year, and one year added?" · H: 6 s
 
 N034 · A rolling plan.
 
@@ -180,7 +180,7 @@ N040 · What happens then? There is more money in the market, but not one shirt 
 
 > 1 C: "More money, no more goods → prices rise"
 
-N041 · For deficit financing the old meaning counts here, and it means RBI. Borrowing directly from private companies is not part of it.
+N041 · This third way is called deficit financing. In planning it means RBI, a loan from it or the cash that the government keeps there. Borrowing directly from private companies is not part of it.
 
 > 1 C: "NOT deficit financing: borrowing directly from the private sector"
 
@@ -192,7 +192,7 @@ N043 · No. They are like the grandmother's gold. It is kept for the day when th
 
 > 1 C: "Forex reserves = a cushion for imports, NOT a source of plan funds"
 
-N044 · So three sources in all, and in this order. Our own money, foreign help, and the RBI. And if a paper has five, it has only cut the first one into pieces.
+N044 · So three sources in all, and in this order. Our own money, foreign help, and the RBI. And if a book has five sources, it has only cut our own money into smaller pieces, like taxes and small savings.
 
 > 1 C: "3 sources: domestic · foreign · deficit financing (5 if domestic is split up)"
 
@@ -214,7 +214,7 @@ N048 · The second way does not exist any more. The five-year plans ended in twe
 
 > 1 C: "The last plan: the 12TH (2012-17)"
 
-N049 · Since then the budget no longer asks if a rupee belongs to the plan or not. It asks something more sensible. Will this rupee be used up this year, like a salary? Or will it still be there in twenty years, like a bridge?
+N049 · Since then the budget no longer asks if a rupee belongs to the plan or not. It asks something more sensible, is it revenue or capital? Will this rupee be used up this year, like a salary? Or will it still be there in twenty years, like a bridge?
 
 > 1 C: "Since Budget 2017-18: "plan / non-plan" is gone → REVENUE or CAPITAL expenditure"
 
@@ -228,7 +228,7 @@ N051 · The Finance Commission.
 
 ## Seventy-five years
 
-N052 · The wedding sheet also has a photo on it, of Gauri at school. Families like to plan towards a day. In twenty eighteen India did too. The country was going to be seventy-five years old.
+N052 · A family plans towards a big day. In twenty eighteen India did the same. The country was going to be seventy-five years old.
 
 > 1 C: "The country's 75th year of independence"
 
@@ -240,11 +240,11 @@ N054 · What was it for? To say clearly where the country wanted to be by twenty
 
 > 1 C: "Goal: clear aims for 2022-23 · not a Five-Year Plan"
 
-N055 · It has four parts, and you can see them as a bus. The engine is called drivers. That is what makes the country go, industry, farming, jobs, new ideas.
+N055 · It has four parts, and you can see them as a bus. The engine is called drivers. That is what makes the country go, farming, industry, new ideas, and private companies that find it easy to do business.
 
 > 1 C: "1. DRIVERS: growth, jobs, industry, modern farming, innovation"
 
-N056 · The road is infrastructure. Railways, power, and the net.
+N056 · The road is infrastructure. Railways, power, and the internet.
 
 > 1 C: "2. INFRASTRUCTURE: physical and digital"
 
@@ -264,7 +264,7 @@ N060 · Where do banks come in? The paper wants less cash and more digital payme
 
 > 1 C: "Banks: awareness of digital payments · merchants · Jan Dhan accounts"
 
-N061 · And when a village gets a good road and a good net, what changes for the bank? It can work there at a lower cost. So more people get an account and a loan.
+N061 · And when a village gets a good road and good internet, what changes for the bank? It can work there at a lower cost. So more people get an account and a loan.
 
 > 1 C: "Rural roads and internet → banking reaches further, at lower cost"
 
@@ -300,7 +300,7 @@ N068 · Imperative planning. India guides, it does not order.
 
 N069 · Then, our district wants to look twenty years ahead. The word for such a plan?
 
-> 1 C: "Twenty years ahead: which plan?" · H: 5 s
+> 1 C: "Twenty years ahead: which plan?" · H: 6 s
 
 N070 · A perspective plan.
 
@@ -308,7 +308,7 @@ N070 · A perspective plan.
 
 N071 · And at the end, NITI Aayog will give our district forty crore rupees for a canal. Yusuf puts a thick line through that. Why?
 
-> 1 C: ""NITI Aayog will give us Rs 40 crore"" · H: 7 s
+> 1 C: ""NITI Aayog will give us Rs 40 crore"" · H: 8 s
 
 N072 · Because NITI Aayog has no money to give. It advises. Money for the states comes through the Finance Commission and the budget.
 
@@ -316,9 +316,9 @@ N072 · Because NITI Aayog has no money to give. It advises. Money for the state
 
 ## Five questions, the way the paper asks them
 
-N073 · Here come five in the clothes of the exam. First. Raising growth, reducing poverty, creating jobs. Which of the three are goals of Indian planning?
+N073 · Now five questions, the way the exam asks them. First. Raising growth, reducing poverty, creating jobs. Which of the three are goals of Indian planning?
 
-> 1 C: "1. Growth · less poverty · jobs: which are goals?" · H: 6 s
+> 1 C: "1. Growth · less poverty · jobs: which are goals?" · H: 8 s
 
 N074 · All three.
 
@@ -326,7 +326,7 @@ N074 · All three.
 
 N075 · Second. Which source paid the largest part of the five-year plans? Deficit financing, foreign aid, or domestic budgetary resources?
 
-> 1 C: "2. The largest source?" · H: 5 s
+> 1 C: "2. The largest source?" · H: 6 s
 
 N076 · Domestic budgetary resources.
 
@@ -334,7 +334,7 @@ N076 · Domestic budgetary resources.
 
 N077 · Third. Which one is not a way of deficit financing? Borrowing from RBI. Using cash kept with RBI. Borrowing directly from private companies.
 
-> 1 C: "3. NOT deficit financing?" · H: 7 s
+> 1 C: "3. NOT deficit financing?" · H: 8 s
 
 N078 · Borrowing directly from private companies.
 
@@ -342,7 +342,7 @@ N078 · Borrowing directly from private companies.
 
 N079 · Fourth. Into how many sections is the Strategy for New India at seventy-five divided?
 
-> 1 C: "4. How many sections?" · H: 5 s
+> 1 C: "4. How many sections?" · H: 6 s
 
 N080 · Four. If you were tempted by forty-one, those are the chapters.
 
@@ -350,7 +350,7 @@ N080 · Four. If you were tempted by forty-one, those are the chapters.
 
 N081 · Fifth. With which five-year plan did India change to indicative planning?
 
-> 1 C: "5. Indicative planning: from which plan?" · H: 5 s
+> 1 C: "5. Indicative planning: from which plan?" · H: 6 s
 
 N082 · With the eighth, in nineteen ninety-two.
 
@@ -376,7 +376,7 @@ N086 · You keep only the most important projects, because the money is short.
 
 N087 · And what danger comes with deficit financing?
 
-> 1 C: "The danger of deficit financing?" · H: 5 s
+> 1 C: "The danger of deficit financing?" · H: 6 s
 
 N088 · Rising prices.
 
