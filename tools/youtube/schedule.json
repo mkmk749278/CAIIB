@@ -9,7 +9,8 @@
  ],
  "playlists": {
   "CAIIB BFM · Start here": "PLFtTdCqQimi4",
-  "CAIIB BFM · Module A · International Banking": "PLKqB1q5dAIBs"
+  "CAIIB BFM · Module A · International Banking": "PLKqB1q5dAIBs",
+  "CAIIB BFM · Module B · Risk Management": "PLWAaqStrOu08"
  },
  "videos": {
   "S00": {
@@ -241,6 +242,22 @@
    "publishAt": "2026-12-25T04:30:00Z",
    "uploadedAt": "2026-12-24T13:38:30.732373+05:30",
    "pinned": "An exporter sells 45,000 dollars on FX-Retail in the morning and 20,000 in the afternoon of the same day. How much is above the free limit? Write your sum below.",
+   "comment": null
+  },
+  "AR": {
+   "videoId": "gfPcxsac2JI",
+   "title": "CAIIB BFM Module A Revision: 28 Forex Classes in One Sitting (Rates, LRS, NRI, LC, ECB, GIFT City)",
+   "publishAt": "2026-12-27T07:30:00Z",
+   "uploadedAt": "2026-12-27T09:30:36.197417+05:30",
+   "pinned": "Which stop on the clock was the slowest for you, from twelve o'clock to eleven? Write the hour below, and I will tell you which class to open again.",
+   "comment": null
+  },
+  "B01": {
+   "videoId": "Hx70MAFYxr8",
+   "title": "CAIIB BFM Module B, Class 1: Types of Risk, Expected and Unexpected Loss, Trading Book",
+   "publishAt": "2026-12-27T10:30:00Z",
+   "uploadedAt": "2026-12-27T09:30:49.298797+05:30",
+   "pinned": "A bond sits in the AFS category. For capital today, is it in the trading book or the banking book? Write your answer with one reason.",
    "comment": null
   }
  },
