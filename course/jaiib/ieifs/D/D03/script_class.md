@@ -1,6 +1,6 @@
 # D03 · "Four papers on Tarini's desk" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 35 of 35 past questions · last two fresh listeners 8 / 9 / 9 / 9 and 8 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D2.3, D2.4, D2.5, D2.8 (treasury bills, certificates of deposit, commercial paper, bills rediscounting).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026".
 - Story: Tawa Bank, treasury room, Bhopal: Mythili, Anusuya, dealer Tarini. Case: Gautami Commercial Bank, Rajahmundry: Sravani, Nagesh.

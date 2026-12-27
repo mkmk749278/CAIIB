@@ -3,7 +3,7 @@
 - Status: draft for the listeners
 - Syllabus: D7.4, D7.7, D7.8 (functional budgets, production, cash and master budget, zero based, performance and programme budgeting).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module D · May / June 2027 · rules as on 31 December 2026". ICMAI and CIMA terminology on budgets; zero-based budgeting after Peter Pyhrr.
-- Story: Kuttalam and Tenkasi: Sankari, Marimuthu, Esakkiammal, Zakira, Thenmozhi, Ponnusamy. Case: Radhapuram (Thamirai Bank): Jothi, Sulaiman.
+- Story: Kuttalam and Tenkasi: Sankari, Marimuthu, Esakkiammal, Zakira, Thenmozhi, Ponnusamy. Case: Radhapuram (Melagiri Bank): Jothi, Sulaiman.
 - Greeting / goodbye: fresh for D21.
 
 ---
@@ -346,11 +346,11 @@ N081 · Programme budgeting.
 
 > 1 C: "PROGRAMME BUDGETING"
 
-## Radhapuram, Thamirai Bank
+## Radhapuram, Melagiri Bank
 
-N082 · Now let us test you in Radhapuram, near the southern sea. At Thamirai Bank, Sulaiman dries fish and wants a loan for the rainy months, and Jothi asks for his sheets.
+N082 · Now let us test you in Radhapuram, near the southern sea. At Melagiri Bank, Sulaiman dries fish and wants a loan for the rainy months, and Jothi asks for his sheets.
 
-> 1 C: "Thamirai Bank, Radhapuram"
+> 1 C: "Melagiri Bank, Radhapuram"
 
 N083 · He wants to sell two thousand packets, has three hundred, and wants to keep two hundred. How many must he produce?
 

@@ -184,7 +184,7 @@ Closing stock is the same as opening stock. Which profit is higher? (pause 7 sec
 
 Neither. They are equal.
 
-Now let us test you in Tiruttani, below the hill temple. At Noyil Bank, Anbu reads the accounts of a maker of steel cups, and Panchavarnam asks from the other side of the desk.
+Now let us test you in Tiruttani, below the hill temple. At Kolli Bank, Anbu reads the accounts of a maker of steel cups, and Panchavarnam asks from the other side of the desk.
 
 He has made five thousand cups. The variable cost of one is sixty rupees, and his fixed production costs are one lakh. The full cost of a cup? (pause 13 seconds)
 

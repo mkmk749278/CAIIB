@@ -3,7 +3,7 @@
 - Status: draft for the listeners
 - Syllabus: D6.5 and D6.7 (cost-volume-profit analysis, target profit, profit after tax, product mix, margin of safety).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module D · May / June 2027 · rules as on 31 December 2026". Cost accounting practice, marginal costing.
-- Story: Kuttalam: Sankari, Marimuthu, Thenmozhi, Zakira. Case: Kolathur (Vaigaiyar Bank): Susila, Sekar.
+- Story: Kuttalam: Sankari, Marimuthu, Thenmozhi, Zakira. Case: Kolathur (Kundaru Bank): Susila, Sekar.
 - Greeting / goodbye: fresh for D18b.
 
 ---
@@ -330,11 +330,11 @@ N076 · Yes.
 
 > 1 C: "YES"
 
-## Kolathur, Vaigaiyar Bank
+## Kolathur, Kundaru Bank
 
-N077 · Now let us test you in Kolathur, where the ropes are twisted. At Vaigaiyar Bank, Sekar wants to enlarge his rope works, and Susila asks for only four numbers.
+N077 · Now let us test you in Kolathur, where the ropes are twisted. At Kundaru Bank, Sekar wants to enlarge his rope works, and Susila asks for only four numbers.
 
-> 1 C: "Vaigaiyar Bank, Kolathur"
+> 1 C: "Kundaru Bank, Kolathur"
 
 N078 · Sales ten lakh, variable cost six lakh, fixed cost two lakh eighty thousand. The profit?
 

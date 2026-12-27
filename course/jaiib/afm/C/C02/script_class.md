@@ -396,6 +396,10 @@ N092 · Sankari unfolds the letter again. I will do it, she says, if you give me
 
 > 1 C: "the LOAN: yes or no?"
 
-N093 · Then I must first read your papers, says Zakira. But I do not read them like a book. I divide.
+N093 · But before she can answer, Arul's telephone rings. His cement company is building a new head office, with a swimming pool on the roof, and nobody has asked the shareholders.
 
-> 1 C: "next: READING BY DIVIDING: RATIOS"
+> 1 C: "ARUL's company: a POOL on the ROOF, for whom?"
+
+N094 · Arul puts the phone down. Whose money is that, he asks.
+
+> 1 C: "WHOSE MONEY? → next: OWNERS and MANAGERS"

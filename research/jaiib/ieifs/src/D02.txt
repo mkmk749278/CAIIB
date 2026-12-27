@@ -54,6 +54,8 @@ Sells? Yes, but in the same breath she promises to buy them back after a week, a
 The difference is the interest. It looks like two sales, but it is a loan. This is a repo, a repurchase agreement. || REPO = REPURCHASE AGREEMENT: a loan against securities
 For the other side, which buys first and gives back later, it is a reverse repo. || REVERSE REPO: the same deal seen by the LENDER
 An outright sale is permanent, whereas a repo is not. || NOT an outright sale
+Money market mutual funds also put their cash into such short papers. || MONEY MARKET MUTUAL FUNDS hold short papers too
+And one number about people like you and me. In an issue of commercial paper, all individuals together may buy at most twenty-five per cent. || COMMERCIAL PAPER: all INDIVIDUALS together, up to 25%
 How long may it run? From one day to one year. || 1 DAY to 1 YEAR
 And with which papers? Government bonds, listed company bonds, commercial paper and certificates of deposit. Since last November the bonds of cities, too. || GOVERNMENT SECURITIES · LISTED CORPORATE BONDS · CP, CD · DEBT ETFs · MUNICIPAL BONDS (new)
 Units of debt funds that are traded on the exchange, the debt E-T-Fs, may be used too. || also DEBT ETFs

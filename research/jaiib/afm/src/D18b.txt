@@ -3,7 +3,7 @@
 - Status: draft for the listeners
 - Syllabus: D6.5 and D6.7 (cost-volume-profit analysis, target profit, profit after tax, product mix, margin of safety).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module D · May / June 2027 · rules as on 31 December 2026". Cost accounting practice, marginal costing.
-- Story: Kuttalam: Sankari, Marimuthu, Thenmozhi, Zakira. Case: Kolathur (Vaigaiyar Bank): Susila, Sekar.
+- Story: Kuttalam: Sankari, Marimuthu, Thenmozhi, Zakira. Case: Kolathur (Kundaru Bank): Susila, Sekar.
 - Greeting / goodbye: fresh for D18b.
 ===
 ## Opening
@@ -91,8 +91,8 @@ Do you remember the ratio? The rent did not help there. Here it does, because th
 For Zakira this is the first number she looks at with a loan. A small margin means that the next bad season reaches the bank. || BANK: small MARGIN = RISK
 Does a lower rent improve the margin of safety? || lower RENT: SAFETY? || 6
 Yes. || YES
-## Kolathur, Vaigaiyar Bank
-Now let us test you in Kolathur, where the ropes are twisted. At Vaigaiyar Bank, Sekar wants to enlarge his rope works, and Susila asks for only four numbers. || Vaigaiyar Bank, Kolathur
+## Kolathur, Kundaru Bank
+Now let us test you in Kolathur, where the ropes are twisted. At Kundaru Bank, Sekar wants to enlarge his rope works, and Susila asks for only four numbers. || Kundaru Bank, Kolathur
 Sales ten lakh, variable cost six lakh, fixed cost two lakh eighty thousand. The profit? || 10,00,000 − 6,00,000 − 2,80,000 = ? || 13
 One lakh twenty thousand rupees. || Rs 1,20,000
 And his P/V ratio? || 4,00,000 ÷ 10,00,000 = ? || 8

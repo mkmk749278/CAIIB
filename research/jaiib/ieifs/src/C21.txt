@@ -18,6 +18,7 @@ IRDAI regulates insurance, by the law of ninety-nine. || IRDAI: insurance · 199
 PFRDA regulates pensions. It began in two thousand three, and got its law in twenty thirteen. || PFRDA: pensions · 2003, law 2013
 These four in the order of their birth are a favourite question. Bank, shares, insurance, pension. || ORDER: RBI → SEBI → IRDAI → PFRDA
 Each has its own board, and the sizes are asked too. SEBI nine, IRDAI ten, PFRDA seven, and the Reserve Bank at most twenty-one. || BOARD MEMBERS: SEBI 9 · IRDAI 10 · PFRDA 7 · RBI up to 21
+At SEBI that is the chairman, two from the government, one from the Reserve Bank, and five others. IRDAI has a chairperson, up to five whole-time and up to four part-time members. || SEBI 1 + 2 + 1 + 5 · IRDAI 1 + 5 + 4
 There are two smaller regulators too: IBBI handles firms that cannot pay their debts, and IFSCA regulates GIFT City, India's international financial hub. || IBBI: insolvency · IFSCA: international centres (GIFT City)
 RERA is for flats and builders. It appears in the options, but it does not regulate money. || RERA: real estate, NOT a financial regulator
 Below the big table there is a smaller one that meets more often, the sub-committee. There the Governor of the Reserve Bank sits at the head. || FSDC SUB-COMMITTEE · Chair: RBI GOVERNOR

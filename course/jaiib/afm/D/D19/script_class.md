@@ -3,7 +3,7 @@
 - Status: draft for the listeners
 - Syllabus: D6.8 to D6.10 (absorption costing, difference from marginal costing, income measurement under both).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module D · May / June 2027 · rules as on 31 December 2026". AS 2 and Ind AS 2 on the cost of inventories (production overheads included, selling and administration excluded).
-- Story: Kuttalam: Sankari, Mr Ganapathy, Marimuthu, Thenmozhi. Case: Tiruttani (Noyil Bank): Anbu, Panchavarnam.
+- Story: Kuttalam: Sankari, Mr Ganapathy, Marimuthu, Thenmozhi. Case: Tiruttani (Kolli Bank): Anbu, Panchavarnam.
 - Greeting / goodbye: fresh for D19.
 
 ---
@@ -318,11 +318,11 @@ N074 · Neither. They are equal.
 
 > 1 C: "EQUAL"
 
-## Tiruttani, Noyil Bank
+## Tiruttani, Kolli Bank
 
-N075 · Now let us test you in Tiruttani, below the hill temple. At Noyil Bank, Anbu reads the accounts of a maker of steel cups, and Panchavarnam asks from the other side of the desk.
+N075 · Now let us test you in Tiruttani, below the hill temple. At Kolli Bank, Anbu reads the accounts of a maker of steel cups, and Panchavarnam asks from the other side of the desk.
 
-> 1 C: "Noyil Bank, Tiruttani"
+> 1 C: "Kolli Bank, Tiruttani"
 
 N076 · He has made five thousand cups. The variable cost of one is sixty rupees, and his fixed production costs are one lakh. The full cost of a cup?
 

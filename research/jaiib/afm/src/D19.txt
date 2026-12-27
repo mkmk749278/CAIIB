@@ -3,7 +3,7 @@
 - Status: draft for the listeners
 - Syllabus: D6.8 to D6.10 (absorption costing, difference from marginal costing, income measurement under both).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module D · May / June 2027 · rules as on 31 December 2026". AS 2 and Ind AS 2 on the cost of inventories (production overheads included, selling and administration excluded).
-- Story: Kuttalam: Sankari, Mr Ganapathy, Marimuthu, Thenmozhi. Case: Tiruttani (Noyil Bank): Anbu, Panchavarnam.
+- Story: Kuttalam: Sankari, Mr Ganapathy, Marimuthu, Thenmozhi. Case: Tiruttani (Kolli Bank): Anbu, Panchavarnam.
 - Greeting / goodbye: fresh for D19.
 ===
 ## Opening
@@ -87,8 +87,8 @@ A bank officer should remember this when he reads a factory's accounts. A nice p
 Perhaps nobody wants the goods, and only the rent is hidden in them. || FIXED COST hidden in UNSOLD STOCK
 Closing stock is the same as opening stock. Which profit is higher? || CLOSING = OPENING: ? || 7
 Neither. They are equal. || EQUAL
-## Tiruttani, Noyil Bank
-Now let us test you in Tiruttani, below the hill temple. At Noyil Bank, Anbu reads the accounts of a maker of steel cups, and Panchavarnam asks from the other side of the desk. || Noyil Bank, Tiruttani
+## Tiruttani, Kolli Bank
+Now let us test you in Tiruttani, below the hill temple. At Kolli Bank, Anbu reads the accounts of a maker of steel cups, and Panchavarnam asks from the other side of the desk. || Kolli Bank, Tiruttani
 He has made five thousand cups. The variable cost of one is sixty rupees, and his fixed production costs are one lakh. The full cost of a cup? || 5,000 CUPS · VARIABLE 60 · FIXED 1,00,000: FULL COST? || 13
 Eighty rupees. || 60 + 20 = Rs 80
 He has sold four thousand, and began with an empty store. What is the closing stock worth in the balance sheet? || 1,000 CUPS × ? || 10

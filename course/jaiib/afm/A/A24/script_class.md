@@ -1,6 +1,6 @@
 # A24 · "The bill goes to the bank" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 23 of 23 past questions · last two fresh listeners 8 / 9 / 9 / 9 and 8.5 / 9 / 9.5 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A8.4 (entries for acceptance, honour, discounting, endorsement, collection, dishonour, retirement, renewal).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · rules as on 31 December 2026". General accounting practice; Negotiable Instruments Act, 1881. Calculator: basic, 12 digits.
 - Story: From Kuttalam to Porunai Bank, Tenkasi: Sankari, Mr Selvaraj, Ponnusamy, Zakira. Case: Parambikulam Commercial Bank, Anaimalai: Geetha, Salim.
