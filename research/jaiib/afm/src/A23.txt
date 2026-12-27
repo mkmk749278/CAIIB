@@ -51,6 +51,7 @@ A fixed deposit receipt, a share certificate. They are worth money too, but this
 Promissory note, cheque, fixed deposit receipt, bill of exchange. Which one is not a negotiable instrument? || Note · cheque · fixed deposit receipt · bill: which is NOT? || 8
 The fixed deposit receipt. || FIXED DEPOSIT RECEIPT
 Before we leave cheques, remember one cheque-like paper from the exam, a traveller's cheque: a bank sells it for a fixed amount before a journey, and you sign it once when you buy it and once more in front of the person who pays you. || TRAVELLER'S CHEQUE: prepaid, fixed amount, TWO signatures: when bought, when cashed
+It is not a cheque under the law, and if it is lost before the second signature, the bank replaces it. || not a CHEQUE under the NI Act · LOST before the 2nd signature → REPLACED
 ## Real trade or not, here or abroad
 Sankari has really sold pickles. So her bill is a trade bill. If two friends draw a bill without any sale, only to get money, it is an accommodation bill. You will meet it soon, with its dangers. || TRADE BILL: real sale · ACCOMMODATION BILL: no sale, only to raise money
 Before English law came to India, Indian traders already used similar credit papers, and they called them hundis. || HUNDI: old Indian credit paper

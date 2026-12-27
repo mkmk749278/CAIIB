@@ -178,260 +178,264 @@ N040 · Before we leave cheques, remember one cheque-like paper from the exam, a
 
 > 1 C: "TRAVELLER'S CHEQUE: prepaid, fixed amount, TWO signatures: when bought, when cashed"
 
+N041 · It is not a cheque under the law, and if it is lost before the second signature, the bank replaces it.
+
+> 1 C: "not a CHEQUE under the NI Act · LOST before the 2nd signature → REPLACED"
+
 ## Real trade or not, here or abroad
 
-N041 · Sankari has really sold pickles. So her bill is a trade bill. If two friends draw a bill without any sale, only to get money, it is an accommodation bill. You will meet it soon, with its dangers.
+N042 · Sankari has really sold pickles. So her bill is a trade bill. If two friends draw a bill without any sale, only to get money, it is an accommodation bill. You will meet it soon, with its dangers.
 
 > 1 C: "TRADE BILL: real sale · ACCOMMODATION BILL: no sale, only to raise money"
 
-N042 · Before English law came to India, Indian traders already used similar credit papers, and they called them hundis.
+N043 · Before English law came to India, Indian traders already used similar credit papers, and they called them hundis.
 
 > 1 C: "HUNDI: old Indian credit paper"
 
-N043 · Bills are also divided by where they belong: inland and foreign. If a bill is drawn in India, and it is payable in India or drawn on a person who lives in India, it is an inland bill.
+N044 · Bills are also divided by where they belong: inland and foreign. If a bill is drawn in India, and it is payable in India or drawn on a person who lives in India, it is an inland bill.
 
 > 1 C: "INLAND: drawn in INDIA + payable in India or drawn on a person resident in India"
 
-N044 · All others are foreign bills.
+N045 · All others are foreign bills.
 
 > 1 C: "all others: FOREIGN"
 
-N045 · A bill is drawn in Madurai on a trader who lives in Kochi, payable in Colombo. Inland or foreign?
+N046 · A bill is drawn in Madurai on a trader who lives in Kochi, payable in Colombo. Inland or foreign?
 
 > 1 C: "Drawn in Madurai · on a resident of Kochi · payable in Colombo: inland or foreign?" · H: 11 s
 
-N046 · Inland. It is drawn in India, on a person who lives in India.
+N047 · Inland. It is drawn in India, on a person who lives in India.
 
 > 1 C: "INLAND"
 
 ## Passing it on
 
-N047 · Sankari owes the salt merchant some money. Can she pay him with this bill? Yes. She signs on the back and gives it to him.
+N048 · Sankari owes the salt merchant some money. Can she pay him with this bill? Yes. She signs on the back and gives it to him.
 
 > 1 C: "pay your own creditor with the bill?"
 
-N048 · This signature is an endorsement. The person who signs is the endorser, the one who receives it the endorsee.
+N049 · This signature is an endorsement. The person who signs is the endorser, the one who receives it the endorsee.
 
 > 1 C: "ENDORSEMENT · ENDORSER → ENDORSEE"
 
-N049 · Usually it is signed on the back, though the front is allowed too, or an attached slip if there is no more space.
+N050 · Usually it is signed on the back, though the front is allowed too, or an attached slip if there is no more space.
 
 > 1 C: "back, face, or an attached slip (ALLONGE)"
 
-N050 · If she writes only her name, everybody who holds the paper can ask for the money. That is an endorsement in blank.
+N051 · If she writes only her name, everybody who holds the paper can ask for the money. That is an endorsement in blank.
 
 > 1 C: "only the NAME → IN BLANK → payable to BEARER"
 
-N051 · If she writes, pay to the salt merchant, and signs, it is an endorsement in full.
+N052 · If she writes, pay to the salt merchant, and signs, it is an endorsement in full.
 
 > 1 C: "name + "pay to …" → IN FULL"
 
-N052 · What does a signature on the back of a cheque show, when it is given to another person?
+N053 · What does a signature on the back of a cheque show, when it is given to another person?
 
 > 1 C: "Signature on the BACK, given to another: what is it?" · H: 8 s
 
-N053 · An endorsement.
+N054 · An endorsement.
 
 > 1 C: "ENDORSEMENT"
 
-N054 · Endorsement is written on the back, and there is also a marking on the face of a cheque called crossing: two parallel lines mean the money goes only through a bank, which is a general crossing.
+N055 · Endorsement is written on the back, and there is also a marking on the face of a cheque called crossing: two parallel lines mean the money goes only through a bank, which is a general crossing.
 
 > 1 C: "TWO LINES → GENERAL CROSSING → pay only through a bank"
 
-N055 · If you write the name of a specific bank across the face, it is a special crossing, and then the two parallel lines are not even needed.
+N056 · If you write the name of a specific bank across the face, it is a special crossing, and then the two parallel lines are not even needed.
 
 > 1 C: "NAME of a BANK → SPECIAL CROSSING (lines not necessary)"
 
 ## Four words of the trade
 
-N056 · Back to our bill of sixty thousand. Four things can happen to it before or on the last day, and each has its own word.
+N057 · Back to our bill of sixty thousand. Four things can happen to it before or on the last day, and each has its own word.
 
 > 1 C: "Four words"
 
-N057 · Sankari sells it to the bank today and gets the money, less a charge. Discounting.
+N058 · Sankari sells it to the bank today and gets the money, less a charge. Discounting.
 
 > 1 C: "1. DISCOUNTING: sold to a bank before the due date"
 
-N058 · Or she only gives it to the bank, which asks for the money on the due day. Collection.
+N059 · Or she only gives it to the bank, which asks for the money on the due day. Collection.
 
 > 1 C: "2. COLLECTION: the bank only collects on the due date"
 
-N059 · Mr Selvaraj has a good season and pays early. This is the retirement of the bill. And for the early payment he gets a small reduction, a rebate.
+N060 · Mr Selvaraj has a good season and pays early. This is the retirement of the bill. And for the early payment he gets a small reduction, a rebate.
 
 > 1 C: "3. RETIREMENT: paid BEFORE the due date → REBATE"
 
-N060 · Or the season is bad, and he asks for more time. The old bill is cancelled, and a new one is drawn, with interest. Renewal.
+N061 · Or the season is bad, and he asks for more time. The old bill is cancelled, and a new one is drawn, with interest. Renewal.
 
 > 1 C: "4. RENEWAL: old bill cancelled, NEW bill with interest"
 
-N061 · He pays before the due date. What is the reduction called?
+N062 · He pays before the due date. What is the reduction called?
 
 > 1 C: "Paid early: what is the reduction called?" · H: 7 s
 
-N062 · Rebate.
+N063 · Rebate.
 
 > 1 C: "REBATE"
 
-N063 · He cannot pay and asks for a new bill in place of the old one. What is this called?
+N064 · He cannot pay and asks for a new bill in place of the old one. What is this called?
 
 > 1 C: "New bill in place of the old: name?" · H: 7 s
 
-N064 · Renewal.
+N065 · Renewal.
 
 > 1 C: "RENEWAL"
 
 ## When he says no
 
-N065 · And if he simply does not pay? Then the bill is dishonoured. This can happen on two days.
+N066 · And if he simply does not pay? Then the bill is dishonoured. This can happen on two days.
 
 > 1 C: "DISHONOUR: two moments"
 
-N066 · On the first day, when he refuses to accept. Dishonour by non-acceptance. Or on the last day, when he has accepted but does not pay. Dishonour by non-payment.
+N067 · On the first day, when he refuses to accept. Dishonour by non-acceptance. Or on the last day, when he has accepted but does not pay. Dishonour by non-payment.
 
 > 1 C: "by NON-ACCEPTANCE (at the start) · by NON-PAYMENT (at maturity)"
 
-N067 · Now Sankari needs official proof. She goes to a notary public. He presents the bill once more, and writes on it the date, the reason and his fee. This is called noting.
+N068 · Now Sankari needs official proof. She goes to a notary public. He presents the bill once more, and writes on it the date, the reason and his fee. This is called noting.
 
 > 1 C: "NOTING: NOTARY PUBLIC records the dishonour on the bill"
 
-N068 · The holder pays the fee first. But who must bear it in the end?
+N069 · The holder pays the fee first. But who must bear it in the end?
 
 > 1 C: "Noting charges: who bears them in the end?" · H: 9 s
 
-N069 · The one who did not pay, the acceptor.
+N070 · The one who did not pay, the acceptor.
 
 > 1 C: "the defaulting ACCEPTOR"
 
-N070 · If she wants a formal certificate from the notary, that is a protest. For inland bills it is optional.
+N071 · If she wants a formal certificate from the notary, that is a protest. For inland bills it is optional.
 
 > 1 C: "PROTEST = formal CERTIFICATE · INLAND: optional"
 
-N071 · A foreign bill must be protested, if the law of the place where it was drawn asks for it.
+N072 · A foreign bill must be protested, if the law of the place where it was drawn asks for it.
 
 > 1 C: "FOREIGN: compulsory if the law of the place of drawing requires it"
 
-N072 · Is protest compulsory for a bill between Kuttalam and Tenkasi?
+N073 · Is protest compulsory for a bill between Kuttalam and Tenkasi?
 
 > 1 C: "Inland bill: protest compulsory?" · H: 7 s
 
-N073 · No.
+N074 · No.
 
 > 1 C: "NO: optional"
 
 ## Valparai, Sholayar Bank
 
-N074 · Now let us test you behind another counter. At Sholayar Bank in Valparai, Vimala holds a bill, and Karim asks the questions.
+N075 · Now let us test you behind another counter. At Sholayar Bank in Valparai, Vimala holds a bill, and Karim asks the questions.
 
 > 1 C: "Sholayar Bank, Valparai"
 
-N075 · A tea seller, Mrs Annapurani, sold tea on credit and drew the bill on a shop owner, Mr David. Who is the drawer?
+N076 · A tea seller, Mrs Annapurani, sold tea on credit and drew the bill on a shop owner, Mr David. Who is the drawer?
 
 > 1 C: "Annapurani SOLD tea to David and drew the bill: DRAWER?" · H: 8 s
 
-N076 · Annapurani, the seller.
+N077 · Annapurani, the seller.
 
 > 1 C: "ANNAPURANI"
 
-N077 · David has not signed yet. Can the bank ask him for the money?
+N078 · David has not signed yet. Can the bank ask him for the money?
 
 > 1 C: "David has NOT accepted: is he liable on the bill?" · H: 8 s
 
-N078 · No. Without acceptance he is not bound by the bill.
+N079 · No. Without acceptance he is not bound by the bill.
 
 > 1 C: "NO"
 
-N079 · Karim says, it is an unconditional promise by David. What is wrong in this sentence?
+N080 · Karim says, it is an unconditional promise by David. What is wrong in this sentence?
 
 > 1 C: ""An unconditional PROMISE by David": what is wrong?" · H: 10 s
 
-N080 · It is an order, and it comes from Annapurani.
+N081 · It is an order, and it comes from Annapurani.
 
 > 1 C: "an ORDER by the DRAWER"
 
-N081 · On the due day David does not pay. What do you say of the bill?
+N082 · On the due day David does not pay. What do you say of the bill?
 
 > 1 C: "David does not pay on the due date: the bill is?" · H: 7 s
 
-N082 · It is dishonoured, by non-payment.
+N083 · It is dishonoured, by non-payment.
 
 > 1 C: "DISHONOURED by NON-PAYMENT"
 
 ## Five questions, the way the paper asks them
 
-N083 · Mr Selvaraj looks at his watch, so quickly now. First. How many parties are in a promissory note, and how many in a bill?
+N084 · Mr Selvaraj looks at his watch, so quickly now. First. How many parties are in a promissory note, and how many in a bill?
 
 > 1 C: "1. PARTIES: note? bill?" · H: 7 s
 
-N084 · Two and three.
+N085 · Two and three.
 
 > 1 C: "2 · 3"
 
-N085 · Second. On whom is a cheque always drawn?
+N086 · Second. On whom is a cheque always drawn?
 
 > 1 C: "2. A cheque is always drawn on?" · H: 6 s
 
-N086 · On a bank.
+N087 · On a bank.
 
 > 1 C: "a specified BANKER"
 
-N087 · Third. Suppose an exam statement says a bill of exchange needs no stamp. Is that right for a usance bill?
+N088 · Third. Suppose an exam statement says a bill of exchange needs no stamp. Is that right for a usance bill?
 
 > 1 C: "3. "A usance bill needs NO stamp": right?" · H: 7 s
 
-N088 · No. It needs a stamp.
+N089 · No. It needs a stamp.
 
 > 1 C: "WRONG"
 
-N089 · Fourth. In which form must a promissory note be, spoken or written?
+N090 · Fourth. In which form must a promissory note be, spoken or written?
 
 > 1 C: "4. PROMISSORY NOTE: spoken or written?" · H: 6 s
 
-N090 · Written.
+N091 · Written.
 
 > 1 C: "in WRITING"
 
-N091 · Fifth. The bank buys a bill before its due date for less than its value. What is this called?
+N092 · Fifth. The bank buys a bill before its due date for less than its value. What is this called?
 
 > 1 C: "5. Bank buys a bill before the due date for less: name?" · H: 7 s
 
-N092 · Discounting.
+N093 · Discounting.
 
 > 1 C: "DISCOUNTING"
 
 ## From memory
 
-N093 · Let him sign, and meanwhile you repeat. A note, a bill, a cheque. Who writes each of them?
+N094 · Let him sign, and meanwhile you repeat. A note, a bill, a cheque. Who writes each of them?
 
 > 1 M: NOTE = promise by DEBTOR, 2 parties → BILL = order by CREDITOR, 3 parties, ACCEPTANCE binds → CHEQUE = order to a BANK, on demand, no stamp → endorsement blank / full → discount · collection · retirement + rebate · renewal → dishonour → noting → protest · H: 12 s
 
-N094 · The debtor writes the note, the creditor the bill, and the account holder the cheque.
+N095 · The debtor writes the note, the creditor the bill, and the account holder the cheque.
 
 > 1 C: "NOTE: debtor · BILL: creditor · CHEQUE: customer of the bank"
 
-N095 · What makes the drawee liable?
+N096 · What makes the drawee liable?
 
 > 1 C: "What makes the DRAWEE liable?" · H: 6 s
 
-N096 · His acceptance.
+N097 · His acceptance.
 
 > 1 C: "ACCEPTANCE"
 
-N097 · And which official writes down the formal note that a bill was not paid?
+N098 · And which official writes down the formal note that a bill was not paid?
 
 > 1 C: "Who records a dishonour?" · H: 6 s
 
-N098 · A notary public.
+N099 · A notary public.
 
 > 1 C: "NOTARY PUBLIC"
 
-N099 · Mr Selvaraj has signed. Accepted, it says across the bill, and below it stands today's date. Marimuthu counts on his fingers.
+N100 · Mr Selvaraj has signed. Accepted, it says across the bill, and below it stands today's date. Marimuthu counts on his fingers.
 
 > 1 C: "ACCEPTED: Selvaraj"
 
-N100 · Three months, he says, so I go to him on that very day. Not quite, says Zakira. If you go on that day, he may send you home, and he would be right.
+N101 · Three months, he says, so I go to him on that very day. Not quite, says Zakira. If you go on that day, he may send you home, and he would be right.
 
 > 1 C: "Three months later, and still too early?"
 
-N101 · Keep the bill flat, the ink is wet.
+N102 · Keep the bill flat, the ink is wet.
 
 > 1 C: "On which day exactly must he pay?"
