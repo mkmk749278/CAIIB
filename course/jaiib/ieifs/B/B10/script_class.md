@@ -1,6 +1,6 @@
 # B10 · "The big wheel" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 36 of 36 past questions · last two fresh listeners 8.5 / 8.5 / 8.5 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B5.1, B5.2 (business cycle: nature, indicators, phases, shapes of recovery, policy and banking).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module B · May / June 2027".
 - Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customer: Mr Bakshi (tile factory). Case: Indravati Bank, Jagdalpur: Lata, Samuel.

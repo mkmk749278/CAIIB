@@ -7,7 +7,7 @@
 - Greeting / goodbye: fresh for B06.
 ===
 ## Opening
-Dry the table first. Then Arul draws three columns on a sheet, and on top he writes three letters. O, for one person. Private. Public. || JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · Rules as on 31 December 2026
+Dry the table first. Then Arul draws three columns on a sheet: One Person Company, Private Company, and Public Company. || JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · Rules as on 31 December 2026
 Members, directors, capital. They are only small numbers. But the exam swaps them, and whoever has not said them aloud once will swap them too. || MEMBERS · DIRECTORS · CAPITAL
 So today we speak in numbers. At the end you also see what happens when one company swallows another. || then: MERGER and ACQUISITION
 ## How many members
@@ -15,7 +15,7 @@ Members are the owners, the shareholders. Marimuthu holds up two fingers, himsel
 Yes. Two are enough. || PRIVATE: minimum 2
 And the upper end is two hundred. || PRIVATE: maximum 200
 Those who work there and hold shares are not counted. Even if they have left, as long as they got the shares while they worked there. || not counted: present and former EMPLOYEES
-One person company, that is easy. || OPC: 1
+A one person company is easy, just one member, and only one. || OPC: 1
 And a public company? It needs more people to begin. Seven. || PUBLIC: minimum 7
 And at the top? || PUBLIC: maximum members? || 6
 No limit at all. The cement company has forty thousand. || NO LIMIT
@@ -23,7 +23,7 @@ Say them with me. One, two, seven. || OPC 1 · PRIVATE 2 · PUBLIC 7
 A private company has a hundred and ninety shareholders, and thirty of its workers hold shares too. Is it over the limit? || PRIVATE: 190 members + 30 employee shareholders: too many? || 9
 No. The workers do not count. || NO: 190
 ## How many directors
-Members own. Directors lead. They sit on the board. Here the numbers are close by, and that is the trap. || DIRECTORS: the BOARD
+Members own. Directors lead. They sit on the board. Here the numbers are very close to each other, and that is the trap. || DIRECTORS: the BOARD
 One person company, one. Private, two. Public, three. || OPC 1 · PRIVATE 2 · PUBLIC 3
 So for a public company you hear two numbers. Seven for what, and three for what? || PUBLIC: 7 = ? · 3 = ? || 7
 Seven members, three directors. || 7 MEMBERS · 3 DIRECTORS
@@ -39,16 +39,16 @@ And today, for a public company? || PUBLIC company today: minimum capital? || 6
 No minimum either. || NO MINIMUM
 ## Small means something
 There is a word that sounds like small talk, small company. But the law has given it numbers. || SMALL COMPANY: a legal term
-A small company saves a lot of paper. So who is small? Two conditions, and both must be met. || BOTH conditions
+A small company faces fewer filings and simpler rules under the law. So who counts as small? Two conditions, and both must be met. || BOTH conditions
 The paid-up capital is not above ten crore. And the turnover is not above one hundred crore. || PAID-UP CAPITAL ≤ Rs 10 CRORE and TURNOVER ≤ Rs 100 CRORE
-These are new. They hold since the first of December, twenty twenty-five. Before that it was four crore and forty crore. || since 1 DECEMBER 2025 · old: 4 crore and 40 crore ✗
+These are new limits, in force since the first of December, twenty twenty-five. Before that, it was four crore and forty crore. || since 1 DECEMBER 2025 · old: 4 crore and 40 crore ✗
 And some can never be small, whatever their numbers are. A public company. A holding company or a subsidiary. A section eight company, and one with its own act. || NEVER small: PUBLIC · HOLDING · SUBSIDIARY · SECTION 8 · own Act
 Capital six crore, turnover ninety crore, private, on its own. Is it small? || Private · capital 6 crore · turnover 90 crore: small? || 9
 Yes. || YES
 Capital three crore, turnover twenty crore, but a subsidiary of the cement company. Small? || capital 3 · turnover 20 crore · SUBSIDIARY: small? || 8
 No. A subsidiary never is. || NO
 ## Two become one
-Now Thenmozhi asks something that she has read in the newspaper. Two banks are merged, it said. What is that exactly? || MERGED: what is that?
+That finishes the numbers for one company. Now Thenmozhi asks what happens when two companies join, like two banks merging in the newspaper. || MERGED: what is that?
 Imagine two drops of water on this table. If they touch, only one drop is left. This is an amalgamation. Two or more companies become one. || AMALGAMATION: two or more companies → ONE
 If the small drop runs into the big one, and the big one keeps its name, people say merger. A goes into B, and B lives on. || MERGER: A goes into B, B lives on
 Or both disappear, and there is a new one, C. That is an amalgamation too. || or A + B → a NEW company C
@@ -59,7 +59,7 @@ Bank A. || BANK A
 And there is another way. The big company only buys the shares of the small one, or its business. Both can live on. || ACQUISITION: buys a controlling share, or the business
 This is an acquisition. If it is about control, more than half of the votes, you also read takeover. || TAKEOVER: control, more than 50% of votes
 What do they have then? A holding company and a subsidiary. You know them from last time. || → HOLDING + SUBSIDIARY
-And in the books, the accounting standard fourteen deals with amalgamations. || AS 14: AMALGAMATIONS (Ind AS 103)
+And in accounting, Accounting Standard fourteen deals with amalgamations. || AS 14: AMALGAMATIONS (Ind AS 103)
 The cement company buys sixty per cent of a ready-mix company, and both go on. Amalgamation or acquisition? || Buys 60%, both live on: amalgamation or acquisition? || 9
 Acquisition. || ACQUISITION
 ## Wadakkanchery, Keecheri Bank

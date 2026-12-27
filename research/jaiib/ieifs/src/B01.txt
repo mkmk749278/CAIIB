@@ -27,7 +27,9 @@ Inside. It could make more than it does. || INSIDE the PPF
 People have tried to say in one sentence what economics is. Four such sentences are in every book, and past papers asked for them more than fifty times. Imagine the four at one table. || Four definitions, asked over 50 times
 At the head sits the oldest, Adam Smith, a Scot. He looks at a purse. How does a nation become rich? His book has the answer already in its title, The Wealth of Nations. || ADAM SMITH, 1776: WEALTH definition · "An Inquiry into the Nature and Causes of the WEALTH OF NATIONS"
 Next to him sits Alfred Marshall, more than a hundred years younger. He shakes his head. It is not about money, it is about people's welfare, and how they live well in their ordinary days. || ALFRED MARSHALL, 1890: WELFARE definition · "mankind in the ordinary business of life"
+His book came out in eighteen ninety, the Principles of Economics. The Wealth of Nations was from seventeen seventy-six. || MARSHALL: PRINCIPLES OF ECONOMICS, 1890 · SMITH: 1776
 Then Lionel Robbins, and he looks at the plate. It is about choosing, he says. Endless wishes, which he calls ends, and few means, each of which can be used in different ways. || LIONEL ROBBINS, 1932: SCARCITY definition · unlimited ENDS, scarce MEANS with alternative uses
+That was in nineteen thirty-two. || ROBBINS: 1932
 And the last is Paul Samuelson from America. He says, yes, but tomorrow counts too. We choose today so that there is more for all later. || PAUL SAMUELSON: GROWTH definition · choices OVER TIME
 So one has the purse, one the people, one the plate, and one tomorrow. Smith, Marshall, Robbins, Samuelson. || PURSE = Smith · PEOPLE = Marshall · PLATE = Robbins · TOMORROW = Samuelson
 If the paper says ends and means, whom do you choose? || "Ends and means": who? || 6
@@ -41,18 +43,24 @@ From the aeroplane you see no shop any more. You see the whole. How much does In
 Adam Smith is called the father of the small view. For the large one it is John Maynard Keynes, a man from England. || Father of MICRO: ADAM SMITH · father of MACRO: JOHN MAYNARD KEYNES
 Keynes wrote his great book in nineteen thirty-six, when half the world had no work. The General Theory of Employment, Interest and Money. || KEYNES, 1936: "THE GENERAL THEORY OF EMPLOYMENT, INTEREST AND MONEY"
 The two words themselves come from somebody else, Ragnar Frisch from Norway. || The words micro and macro: RAGNAR FRISCH, 1933
+He used them for the first time in nineteen thirty-three. || 1933
 What can the ant not see? If one family saves, it gets richer. If all families save at the same time, nobody buys anything, the shops close, and all become poorer. || PARADOX OF THRIFT: good for one, bad if all do it
 So what is right for one need not be right for all. That is the limit of the small view. || Limitation of MICRO: it cannot explain the whole · it often assumes perfect competition and rational people
+If you still believe it, the mistake has a name, the fallacy of composition. An example is saving. One family that saves gets richer. If all save at once, the shops stay empty, and everybody gets poorer. That is the paradox of thrift. || FALLACY OF COMPOSITION · PARADOX OF THRIFT
+The books also say, micro cuts the economy into slices, macro puts it into one lump. The slicing method, and the lumping method. || MICRO = SLICING method · MACRO = LUMPING method
+And because micro asks how a price is made, it is also called price theory. || MICRO = PRICE THEORY
 And the plane does not see that one village has no water, though the average is fine. We need both. || MACRO misses the single case → both views are needed
 The rent of one shop, the price level of the whole country, the wage in one mill. Which of them is macro? || Rent of one shop · price level of the country · wage in one mill: which is MACRO? || 8
 The price level of the whole country. || PRICE LEVEL of the country = macro
 And here is a small thing that belongs to the ant. Who gets paid for what? The owner of the land gets rent, the worker wages. || FACTORS: LAND → RENT · LABOUR → WAGES
 The person who puts in the capital gets interest, and the person who takes the business risk gets the profit. || CAPITAL → INTEREST · ENTREPRENEUR → PROFIT
+That also answers the third question, for whom to produce. For those who have earned one of these four incomes. || → FOR WHOM to produce: those who earn an income
 Rent, wages, capital, profit. Which one is not an income? || Rent · wages · capital · profit: which is NOT an income? || 7
 Capital. It is what you put in, and interest is what you get for it. || CAPITAL is a factor, its income is INTEREST
 ## Who decides?
 Back to the spoon. Who decides in a whole country what is made, how, and for whom? There are three answers. || Who holds the spoon in a country?
 The first answer is nobody in particular: people own their property and make whatever brings them a profit, so market price decides. || MARKET (capitalist) economy: private ownership · prices · PROFIT
+This is a market economy, or a capitalist economy. There the buyer is king, because only what he buys is made. The books call it consumer sovereignty. || MARKET = CAPITALIST economy · CONSUMER SOVEREIGNTY
 Adam Smith called it an invisible hand. The French have a phrase for a State that keeps out of everything. Laissez-faire, let them do it. || INVISIBLE HAND · LAISSEZ-FAIRE: no government interference
 It is quick and full of ideas. But anyone who has no money gets no plate. || + efficiency, new ideas · − inequality
 The second is a command, or socialist, economy. Here the State decides. It owns the factories and the fields, and an office makes a plan. || COMMAND (socialist) economy: State ownership · central PLAN · social welfare

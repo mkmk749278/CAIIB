@@ -7,7 +7,7 @@
 - Greeting / goodbye: fresh for A19.
 ===
 ## Opening
-Hold the cloth in both hands and wipe the big scale, it is full of rice dust. Isakki's question is still in the air. The book says fifty thousand, and nobody would pay that. || JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026
+Hold the cloth in both hands and wipe the big scale, it is full of rice dust. Isakki asks a sharp question about it. The book says fifty thousand, and nobody would pay that today. || JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026
 So is the book wrong? Not wrong, but it is not finished. Every year a part of the scale should have become an expense, and nobody wrote it. || Weighing machine: Rs 50,000 in the book, three years old
 This part has a name, depreciation. It is one of the most asked words in this whole paper. || DEPRECIATION
 Today we answer five things. What it is, what causes it, why a business must write it, what you need to calculate it, and which entry goes into the book. || WHAT · CAUSES · WHY · THREE FIGURES · ENTRY
@@ -23,7 +23,7 @@ Depreciation. || DEPRECIATION
 Depreciation increases the cash profit of a business. True or false? || "Depreciation increases cash profit": true? || 7
 False. It does not touch the cash. || FALSE
 ## Which things get it
-Thenmozhi walks through the store with her pencil. The scale, yes. The counter, the cupboard, the delivery van, yes. You can touch them, and they serve for years. || Machine · furniture · vehicle · building: YES
+Now let us see which assets get depreciation and which ones do not. Thenmozhi walks through the store with her pencil. The scale, yes. The counter, the cupboard, the delivery van, yes. You can touch them, and they serve for years. || Machine · furniture · vehicle · building: YES
 Then the land behind the store, she says. And here you must stop her. Land is not used up. It has no end, so it gets no depreciation. || LAND: unlimited life → NO depreciation
 The building on it does. So if you buy both together, you separate the two prices first. || LAND + BUILDING: separate them; only the BUILDING
 There are rare exceptions, a quarry for example, where the stone is taken out and the land is really used up. || Exception: quarry, landfill site
@@ -84,7 +84,7 @@ Now Ponnusamy opens the book, and there are two ways to write it. Say five thous
 Depreciation is an expense, so in both ways it is debited. Only the credit is different. || Depreciation A/c Dr, always
 The first way is direct. Credit the machine itself. Next year the machine page shows forty-five thousand. || WAY 1: Depreciation Dr 5,000 → To Machinery 5,000 → asset shown at 45,000 (book value)
 In the second way, you do not touch the machine account. It stays at fifty thousand, and you credit a separate account called provision for depreciation, also called accumulated depreciation. || WAY 2: Depreciation Dr 5,000 → To PROVISION FOR DEPRECIATION (ACCUMULATED DEPRECIATION) 5,000
-Then the balance sheet shows both. Cost fifty thousand, less five thousand collected so far. The reader sees how old the machine is. || Balance sheet: cost 50,000 − accumulated 5,000 = 45,000
+Then the balance sheet shows both. Cost fifty thousand, less five thousand accumulated so far. The reader sees how old the machine is. || Balance sheet: cost 50,000 − accumulated 5,000 = 45,000
 In both ways the year ends with one more entry. Debit profit and loss, credit depreciation. || Year end: Profit & Loss Dr → To Depreciation
 With a provision account, at which value does the machine stand in its own account? || Way 2: the Machinery A/c shows which value? || 8
 At the original cost, until it is sold. || ORIGINAL COST

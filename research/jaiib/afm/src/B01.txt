@@ -18,7 +18,7 @@ Nothing can stand on the left without somebody having paid for it. So both sides
 That is the balance sheet equation. You met the thought behind it at the beginning. Every event has two sides, the dual aspect. || BALANCE SHEET EQUATION, from the DUAL ASPECT concept
 You can also read it like this. The right side shows where money came from. The left side shows what became of it. || right: SOURCES of funds · left: APPLICATION of funds
 And it is a photograph. It shows one single day, not a year. || a BALANCE SHEET: position ON ONE DATE
-Capital one lakh eighty thousand, liabilities one lakh. How big are the total assets? || Capital 1,80,000 · liabilities 1,00,000: total assets? || 9
+Capital is one lakh eighty thousand, and liabilities are one lakh. What are the total assets? || Capital 1,80,000 · liabilities 1,00,000: total assets? || 9
 Two lakh eighty thousand. || Rs 2,80,000
 ## What is really hers
 Now turn it round. Suppose she sells everything today and pays back everybody. What stays in her hand? || sell all, pay all: what stays?
@@ -30,7 +30,7 @@ Two lakh. || Rs 2,00,000
 If only the assets are given one by one, add them first. Machinery one lakh twenty thousand, debtors thirty-five thousand, cash forty-five thousand. The capital is one lakh. || Machinery 1,20,000 · debtors 35,000 · cash 45,000 · capital 1,00,000
 How much are the outside liabilities? || OUTSIDE LIABILITIES? || 14
 One lakh. The assets are two lakh together. || 2,00,000 − 1,00,000 = Rs 1,00,000
-Bankers are more careful still. They take out what they cannot sell, such as goodwill. This is the tangible net worth. || TANGIBLE NET WORTH = net worth − INTANGIBLE and fictitious assets
+Bankers are more careful still. They subtract items you cannot sell separately, like goodwill, the value of a business's reputation. What remains is called tangible net worth. || TANGIBLE NET WORTH = net worth − INTANGIBLE and fictitious assets
 ## Four ways to move
 Now let things happen, and watch the scales. Whatever you do, they never tip. There are only four movements. || FOUR movements, always in balance
 First, she buys a table for two thousand in cash. The table goes up, the cash goes down. All on the left. || 1. asset + , asset − (table for cash): totals UNCHANGED
@@ -40,7 +40,7 @@ Second, she buys oil on credit. Oil comes in on the left, and on the right the d
 Third, she pays the oil dealer. Cash goes down, debt goes down. Both sides fall. || 3. asset − , liability − (creditor or loan paid)
 The same thing happens if she takes money home. Cash falls, and capital falls. || drawings: asset − , capital −
 And fourth, only the right side moves. The bank is ready to become a part-owner instead of a lender. The loan falls, the capital grows. || 4. liability − , capital + (loan becomes capital)
-In a past paper it was the other way. A company turns share capital into a loan. What happens to the total of the balance sheet? || EQUITY converted into a LOAN: total of the balance sheet? || 9
+In a past paper it was the other way round: a company converts share capital into a loan. What happens to the total of the balance sheet? || EQUITY converted into a LOAN: total of the balance sheet? || 9
 Nothing. Only the mix on the right side changes. || NO CHANGE in total
 Buying goods on credit reduces the liabilities, says a statement. Right or wrong? || "Credit purchase DECREASES liabilities": right or wrong? || 7
 Wrong. It increases them. || WRONG: increases
@@ -50,7 +50,7 @@ No. She has more cash and more debt. Her own part is the same. || NO: assets + ,
 A loan can never make you richer. And neither can buying a machine. || borrowing, buying: capital unchanged
 Only two things make her part grow. New money from her own pocket, and profit. || CAPITAL + : fresh capital · PROFIT
 And two make it smaller. Losses, and what she takes out for herself. || CAPITAL − : LOSS · DRAWINGS
-So the long form of the equation is this. Assets are liabilities, plus the old capital, plus new capital, plus income, minus expenses, minus drawings. || EXTENDED: Assets = Liabilities + opening Capital + additional Capital + Revenues − Expenses − Drawings
+So the long form of the equation is this. Assets equal liabilities, plus the old capital, plus new capital, plus income, minus expenses, minus drawings. || EXTENDED: Assets = Liabilities + opening Capital + additional Capital + Revenues − Expenses − Drawings
 You will find this long form in the balance sheet, too. || used in the BALANCE SHEET
 That also explains something strange. Why does profit stand on the right side, with the debts? Because the business owes it to its owner. || PROFIT on the liabilities side: the business owes it to the OWNER
 A loan of five thousand is taken, and the owner brings twenty thousand of new capital. By how much does the net worth grow? || Loan 5,000 + new capital 20,000: NET WORTH grows by? || 9
@@ -63,14 +63,14 @@ How big is the loan? || The loan? || 7
 Twenty lakh. || 40% of 50 lakh = 20 lakh
 So the machine is plus fifty, the cash minus thirty. By how much do the total assets rise? || Assets: + 50 − 30 = ? || 8
 By twenty lakh. And on the right side the loan rises by twenty as well. || + 20 lakh = loan + 20 lakh
-Another one. Assets ten lakh, liabilities two, capital eight. The company borrows one lakh fifty thousand, and from this it buys equipment for fifty thousand. || Assets 10 lakh = 2 + 8 · borrows 1,50,000 · buys equipment 50,000 from it
+Let us try one more. Start with assets of ten lakh, liabilities of two lakh, and capital of eight lakh. The company borrows one lakh fifty thousand, and from this it buys equipment for fifty thousand. || Assets 10 lakh = 2 + 8 · borrows 1,50,000 · buys equipment 50,000 from it
 How big are the assets now? || Total assets now? || 11
 Eleven lakh fifty thousand. The equipment only took the place of cash. || Rs 11,50,000 · liabilities 3,50,000 · capital 8,00,000
 And now selling. She sells pickles that cost her one lakh twenty thousand, for one lakh fifty-five thousand in cash. || Goods costing 1,20,000 sold for 1,55,000 cash
 The stock falls, the cash rises. By how much does her capital grow? || Capital + ? || 9
 By thirty-five thousand. Only the profit, not the whole sale. || only the PROFIT: Rs 35,000
-Remember a machine that is sold above its book value. The same. The cash comes, the machine goes, and the gain goes to capital. || asset sold: cash + , asset − book value, GAIN → capital
-Five hundred of salary are paid in advance. What changes? || Salary 500 paid in ADVANCE: what changes? || 10
+Remember a machine that is sold above its book value. It works the same way. Cash comes in, the machine goes out, and the profit on the sale increases capital. || asset sold: cash + , asset − book value, GAIN → capital
+Now suppose five hundred rupees of salary is paid in advance. What changes? || Salary 500 paid in ADVANCE: what changes? || 10
 Only the mix of assets. Cash falls, and prepaid salary rises. || cash − 500 · PREPAID SALARY + 500 · totals same
 ## Finding the profit without a single bill
 Here is my favourite. A customer brings no books at all, only two photographs of his business. You can still find his profit. || no books, only TWO balance sheets: profit?
@@ -79,7 +79,7 @@ Five lakh fifty thousand. || Rs 5,50,000
 On the thirty-first of March, assets ten lakh eighty thousand, liabilities three lakh forty thousand. The capital now? || 31 March: 10,80,000 − 3,40,000 = ? || 9
 Seven lakh forty thousand. || Rs 7,40,000
 So it grew by one lakh ninety thousand. Is this all profit? Careful. He put in one lakh of new money himself. That is not profit, so take it off. || + 1,90,000 · but NEW capital 1,00,000: subtract
-And he took sixty thousand home. That was profit too, he has only spent it. So add it. || DRAWINGS 60,000: add back
+And he took sixty thousand home as drawings. That also came out of his earnings, so add it back. || DRAWINGS 60,000: add back
 How big is the profit? || PROFIT? || 11
 One lakh fifty thousand. || 1,90,000 − 1,00,000 + 60,000 = Rs 1,50,000
 Closing capital, minus opening capital, plus drawings, minus new capital. || PROFIT = CLOSING − OPENING + DRAWINGS − NEW CAPITAL

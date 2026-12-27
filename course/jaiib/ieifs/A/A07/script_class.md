@@ -1,6 +1,6 @@
 # A07 · "Forty rupees of every hundred" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 23 of 23 past questions · last two fresh listeners 8.5 / 8.5 / 9.5 / 9 and 8.5 / 8 / 9 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: A4.1, A4.2, A4.3 (priority sector lending: why it exists, its eight categories, the targets of each kind of bank).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module A · May / June 2027 · rules as on 31 December 2026 · RBI Priority Sector Lending Directions, 2025".
 - Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customers: Ratan (soya farmer from Kesla), Mr Chawla (highway resort). Case: Maharani Gramin Bank (a regional rural bank), Jaisalmer: Kamla, Altaf.
@@ -166,212 +166,224 @@ N037 · Inside that eighteen per cent, fourteen per cent must go to non-corporat
 
 > 1 C: "inside it: NON-CORPORATE FARMERS 14%"
 
-N038 · And inside the fourteen, ten for the small and marginal farmers, who have only a little land.
+N038 · Farm credit is more than the loan for seed. It also covers agriculture infrastructure, like a godown, and ancillary services, like a small food factory.
+
+> 1 C: "AGRICULTURE = FARM CREDIT + AGRICULTURE INFRASTRUCTURE + ANCILLARY SERVICES"
+
+N039 · And inside the fourteen, ten for the small and marginal farmers, who have only a little land.
 
 > 1 C: "inside that: SMALL AND MARGINAL FARMERS 10%"
 
-N039 · Think of three steel boxes that fit into each other. You never put them side by side. Eighteen, with fourteen in it, with ten in it. The bank gives eighteen in all, and not forty-two.
+N040 · Think of three steel boxes that fit into each other. You never put them side by side. Eighteen, with fourteen in it, with ten in it. The bank gives eighteen in all, and not forty-two.
 
 > 1 C: "18 ⊃ 14 ⊃ 10: never add them"
 
-N040 · Then, seven and a half for micro enterprises, the smallest businesses. And twelve for the weaker sections. The twelve were ten in older books.
+N041 · Then, seven and a half for micro enterprises, the smallest businesses. And twelve for the weaker sections. The twelve were ten in older books.
 
 > 1 C: "MICRO ENTERPRISES 7.5% · WEAKER SECTIONS 12% (old: 10%)"
 
-N041 · Deshraj asks Mythili something. We have lent ten per cent to small farmers. Must we now find fourteen more per cent for the non-corporate farmers? What does she say?
+N042 · Deshraj asks Mythili something. We have lent ten per cent to small farmers. Must we now find fourteen more per cent for the non-corporate farmers? What does she say?
 
 > 1 C: "10% to small farmers: how much more for the 14%?" · H: 7 s
 
-N042 · Only four more. A small farmer is also a non-corporate farmer, so the ten are already in the fourteen.
+N043 · Only four more. A small farmer is also a non-corporate farmer, so the ten are already in the fourteen.
 
 > 1 C: "14 − 10 = 4"
 
 ## Other banks, other numbers
 
-N043 · Why should every bank have the same target? A regional rural bank was born for the village. So it has seventy-five.
+N044 · Why should every bank have the same target? A regional rural bank was born for the village. So it has seventy-five.
 
 > 1 C: "REGIONAL RURAL BANKS (RRB): 75%"
 
-N044 · Its farming targets are like ours, eighteen, fourteen and ten. But for the weaker sections it has fifteen, and not twelve.
+N045 · Its farming targets are like ours, eighteen, fourteen and ten. But for the weaker sections it has fifteen, and not twelve.
 
 > 1 C: "RRB: agriculture 18 / 14 / 10 · micro 7.5% · WEAKER SECTIONS 15%"
 
-N045 · And it must not reach its seventy-five with the comfortable things. Medium companies, social infrastructure and renewable energy together count only up to fifteen.
+N046 · And it must not reach its seventy-five with the comfortable things. Medium companies, social infrastructure and renewable energy together count only up to fifteen.
 
 > 1 C: "RRB: medium enterprises + social infrastructure + renewable energy: at most 15%"
 
-N046 · Now the figure that has caught more people than any other. The small finance bank. It also was at seventy-five, for many years. Since twenty twenty-five it is sixty.
+N047 · Now the figure that has caught more people than any other. The small finance bank. It also was at seventy-five, for many years. Since twenty twenty-five it is sixty.
 
 > 1 C: "SMALL FINANCE BANKS (SFB): 60% (old: 75%, until 2024-25)"
 
-N047 · Why did RBI lower it? So that these young banks can spread their risk a little more. Forty go to the fixed targets, and for twenty the bank chooses the field in which it is good.
+N048 · Why did RBI lower it? So that these young banks can spread their risk a little more. Forty go to the fixed targets, and for twenty the bank chooses the field in which it is good.
 
 > 1 C: "40% by the usual rules + 20% where the bank is strong"
 
-N048 · But they stay banks for small people. At least half of their loans must be of twenty-five lakh rupees or less.
+N049 · But they stay banks for small people. At least half of their loans must be of twenty-five lakh rupees or less.
 
 > 1 C: "SFB: at least 50% of loans up to Rs 25 lakh"
 
-N049 · Urban co-operative banks have sixty as well. And both of them have the same smaller targets that we know, seven and a half for micro, and twelve for the weaker sections.
+N050 · Urban co-operative banks have sixty as well. And both of them have the same smaller targets that we know, seven and a half for micro, and twelve for the weaker sections.
 
 > 1 C: "URBAN CO-OPERATIVE BANKS (UCB): 60% · micro 7.5% · weaker sections 12%"
 
-N050 · The last one is the foreign bank with only a few branches, fewer than twenty. It also has forty. But how should a bank with one office in Mumbai find a small farmer?
+N051 · One kind of urban co-operative bank is free from all this, the salary earners' bank. Its members all have a salary, and it lends only to them.
+
+> 1 C: "SALARY EARNERS' BANKS: priority sector targets do not apply"
+
+N052 · The last one is the foreign bank with only a few branches, fewer than twenty. It also has forty. But how should a bank with one office in Mumbai find a small farmer?
 
 > 1 C: "FOREIGN BANKS, fewer than 20 branches: 40%"
 
-N051 · So up to thirty-two may be export credit, and at least eight must be something else. It has no target for farmers at all.
+N053 · So up to thirty-two may be export credit, and at least eight must be something else. It has no target for farmers at all.
 
 > 1 C: "up to 32% export credit · at least 8% other priority sectors · no sub-targets"
 
-N052 · Your turn, three banks. A regional rural bank, a small finance bank, and an Indian private bank. The total target of each?
+N054 · Your turn, three banks. A regional rural bank, a small finance bank, and an Indian private bank. The total target of each?
 
 > 1 C: "RRB? · SFB? · private bank?" · H: 12 s
 
-N053 · Seventy-five, sixty and forty. If you had seventy-five twice, change it before you go on.
+N055 · Seventy-five, sixty and forty. If you had seventy-five twice, change it before you go on.
 
 > 1 C: "RRB 75% · SFB 60% · domestic bank 40%"
 
-N054 · And a foreign bank with thirty branches. Does it have a target for small farmers?
+N056 · And a foreign bank with thirty branches. Does it have a target for small farmers?
 
 > 1 C: "Foreign bank, 30 branches: a target for small farmers?" · H: 6 s
 
-N055 · Yes, ten per cent, like an Indian bank. From twenty branches on, it is treated like one of us.
+N057 · Yes, ten per cent, like an Indian bank. From twenty branches on, it is treated like one of us.
 
 > 1 C: "20 or more branches: same sub-targets, SMALL FARMERS 10%"
 
 ## How do you find them?
 
-N056 · A target on paper has not yet sown any field. So how does Anusuya find the farmers? She goes where they already meet, to their co-operative society and their producer company.
+N058 · A target on paper has not yet sown any field. So how does Anusuya find the farmers? She goes where they already meet, to their co-operative society and their producer company.
 
 > 1 C: "Agriculture: work with farmers' co-operatives, producer organisations, SHGs"
 
-N057 · For small shops she has a loan that looks at the money going in and out each day, and not at a thick balance sheet that nobody there has.
+N059 · For small shops she has a loan that looks at the money going in and out each day, and not at a thick balance sheet that nobody there has.
 
 > 1 C: "MSME: loans based on cash flow · guarantee cover · bill discounting"
 
-N058 · And for the poorest you need people who go to them. Somebody who explains a passbook. A simple account form. A local helper with a small machine, the business correspondent.
+N060 · And for the poorest you need people who go to them. Somebody who explains a passbook. A simple account form. A local helper with a small machine, the business correspondent.
 
 > 1 C: "Weaker sections: financial literacy · simple KYC · SHGs · business correspondents"
 
-N059 · Alongside them, women's self-help groups have been linked with banks since nineteen ninety-two under a programme started by NABARD.
+N061 · Alongside them, women's self-help groups have been linked with banks since nineteen ninety-two under a programme started by NABARD.
 
 > 1 C: "SHG-BANK LINKAGE: NABARD, 1992"
 
-N060 · What happens if a bank does not reach its target? It has to put the shortfall into a rural development fund, where it earns very low interest. We will look at that closely in a later class.
+N062 · What happens if a bank does not reach its target? It has to put the shortfall into a rural development fund, where it earns very low interest. We will look at that closely in a later class.
 
 > 1 C: "Shortfall → money into funds such as RIDF, at low interest"
 
+N063 · And the Reserve Bank does not wait until March to look. It checks the numbers every three months.
+
+> 1 C: "RBI monitors PSL every QUARTER · average of 4 quarters at year end"
+
 ## Jaisalmer, Maharani Gramin Bank
 
-N061 · Out of the green, into the sand. In Jaisalmer stands Maharani Gramin Bank, a regional rural bank. Kamla checks a yearly report there, and Altaf has written it.
+N064 · Out of the green, into the sand. In Jaisalmer stands Maharani Gramin Bank, a regional rural bank. Kamla checks a yearly report there, and Altaf has written it.
 
 > 1 C: "Maharani Gramin Bank, Jaisalmer: a REGIONAL RURAL BANK"
 
-N062 · He starts with the sentence, our target is sixty per cent. What must stand there?
+N065 · He starts with the sentence, our target is sixty per cent. What must stand there?
 
 > 1 C: ""Our target is 60%"" · H: 6 s
 
-N063 · Seventy-five. Sixty belongs to small finance banks and urban co-operative banks.
+N066 · Seventy-five. Sixty belongs to small finance banks and urban co-operative banks.
 
 > 1 C: "RRB = 75%"
 
-N064 · Then he writes, weaker sections, twelve per cent. What does Kamla change?
+N067 · Then he writes, weaker sections, twelve per cent. What does Kamla change?
 
 > 1 C: ""Weaker sections: 12%"" · H: 6 s
 
-N065 · Fifteen, because it is a regional rural bank.
+N068 · Fifteen, because it is a regional rural bank.
 
 > 1 C: "RRB: 15%"
 
-N066 · The third line. The ANBC is one thousand crore. For medium companies, schools and solar parks together we have lent two hundred crore, and we count all of it. How much may they count?
+N069 · The third line. The ANBC is one thousand crore. For medium companies, schools and solar parks together we have lent two hundred crore, and we count all of it. How much may they count?
 
 > 1 C: "ANBC 1,000 crore · Rs 200 crore to medium, social, renewable: how much counts?" · H: 12 s
 
-N067 · A hundred and fifty crore. These three together count only up to fifteen per cent.
+N070 · A hundred and fifty crore. These three together count only up to fifteen per cent.
 
 > 1 C: "1000 × 15 % = 150 crore"
 
-N068 · And the last line. For our target we use the ANBC of next March. Which March is right?
+N071 · And the last line. For our target we use the ANBC of next March. Which March is right?
 
 > 1 C: ""The ANBC of next March"" · H: 6 s
 
-N069 · The last one, the thirty-first of March before the year began.
+N072 · The last one, the thirty-first of March before the year began.
 
 > 1 C: "31 March of the PRECEDING year"
 
 ## Five questions, the way the paper asks them
 
-N070 · Five questions from the paper now. First. What is priority sector lending for?
+N073 · Five questions from the paper now. First. What is priority sector lending for?
 
 > 1 C: "1. The purpose of PSL?" · H: 7 s
 
-N071 · To bring enough credit, in time, to sectors and people whom banks would otherwise leave out.
+N074 · To bring enough credit, in time, to sectors and people whom banks would otherwise leave out.
 
 > 1 C: "Timely, adequate credit for neglected sectors"
 
-N072 · Second. Three statements. Banks must lend a part of their credit to the priority sector. RBI sets the targets. Finance companies have the same targets. Which one is false?
+N075 · Second. Three statements. Banks must lend a part of their credit to the priority sector. RBI sets the targets. Finance companies have the same targets. Which one is false?
 
 > 1 C: "2. Which statement is false?" · H: 8 s
 
-N073 · The third. Finance companies that are not banks have no such targets.
+N076 · The third. Finance companies that are not banks have no such targets.
 
 > 1 C: "False: NBFCs have NO PSL targets"
 
-N074 · Third. How many categories does the priority sector have?
+N077 · Third. How many categories does the priority sector have?
 
 > 1 C: "3. How many categories?" · H: 6 s
 
-N075 · Eight.
+N078 · Eight.
 
 > 1 C: "8"
 
-N076 · Fourth. A small finance bank gives a farmer a loan for a modern harvester. Which category is this?
+N079 · Fourth. A small finance bank gives a farmer a loan for a modern harvester. Which category is this?
 
 > 1 C: "4. SFB, a harvester for a farmer: category?" · H: 6 s
 
-N077 · Agriculture. And inside agriculture, it is farm credit.
+N080 · Agriculture. And inside agriculture, it is farm credit.
 
 > 1 C: "AGRICULTURE: farm credit"
 
-N078 · Fifth. How much of the loans of a small finance bank must be small, and what does small mean here?
+N081 · Fifth. How much of the loans of a small finance bank must be small, and what does small mean here?
 
 > 1 C: "5. SFB: how much must be small, and how small?" · H: 9 s
 
-N079 · At least half, and small means up to twenty-five lakh rupees.
+N082 · At least half, and small means up to twenty-five lakh rupees.
 
 > 1 C: "At least 50% up to Rs 25 LAKH"
 
 ## From memory
 
-N080 · Before the bench fills again, go around the house with the doors once more. Which eight are they?
+N083 · Before the bench fills again, go around the house with the doors once more. Which eight are they?
 
 > 1 M: PRIORITY SECTOR → 8 DOORS: agriculture · MSME · export · education · housing · social infrastructure · renewable energy · others → BASE: ANBC or CEOBSE, the higher, 31 March before → 40%: domestic, foreign → 60%: SFB, UCB → 75%: RRB → INSIDE: agriculture 18 ⊃ 14 ⊃ 10 · micro 7.5 · weaker 12 (RRB 15) · H: 15 s
 
-N081 · Agriculture and small business. Education and housing. Social infrastructure and renewable energy. Export credit. And others.
+N084 · Agriculture and small business. Education and housing. Social infrastructure and renewable energy. Export credit. And others.
 
 > 1 C: "8 categories"
 
-N082 · A foreign bank with six branches. How much of its hundred may be export credit?
+N085 · A foreign bank with six branches. How much of its hundred may be export credit?
 
 > 1 C: "Foreign bank, 6 branches: export credit up to?" · H: 6 s
 
-N083 · Up to thirty-two.
+N086 · Up to thirty-two.
 
 > 1 C: "Up to 32%"
 
-N084 · And what is so special about the twenty rupees that a small finance bank has on top of its forty?
+N087 · And what is so special about the twenty rupees that a small finance bank has on top of its forty?
 
 > 1 C: "SFB: the extra 20%?" · H: 6 s
 
-N085 · For these it may choose the priority field in which it is strongest.
+N088 · For these it may choose the priority field in which it is strongest.
 
 > 1 C: "Any priority sub-sector of its strength"
 
-N086 · Ratan has his machine, and the green slip. And now you decide something until next time. If he builds a shed for his harvest, or if a trader buys tractors to rent them out, is that still agriculture?
+N089 · Ratan has his machine, and the green slip. And now you decide something until next time. If he builds a shed for his harvest, or if a trader buys tractors to rent them out, is that still agriculture?
 
 > 1 C: "A shed for the harvest? Tractors for rent? Still agriculture?"
 
-N087 · Mr Chawla stops at the door and asks if he can have a green slip too, for luck. Anusuya gives him a toffee.
+N090 · Mr Chawla stops at the door and asks if he can have a green slip too, for luck. Anusuya gives him a toffee.
 
 > 1 C: "No green slip, but a toffee"

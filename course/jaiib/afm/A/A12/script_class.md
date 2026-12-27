@@ -102,7 +102,7 @@ N022 · And when a customer brings jars back, she gives him a credit note.
 
 > 1 C: "CREDIT NOTE: to the CUSTOMER, for goods he brings BACK"
 
-N023 · Back to the ledgers for a moment. A bank has many ledgers for its customers, so it keeps one master book above them all, the general ledger. It holds a control account for each customer ledger, and also the profit and loss, and all assets and debts.
+N023 · One more book before we open the cupboards, and this one is specific to banks: a bank has many customer ledgers, so it keeps one master book above them all, the general ledger. It holds a summary control account for each customer ledger, showing its combined total, along with the profit and loss and all assets and debts.
 
 > 1 C: "GENERAL LEDGER: CONTROL accounts of all personal ledgers + profit and loss + assets and liabilities"
 
@@ -156,7 +156,7 @@ N035 · Listen for these small words. Outstanding, prepaid, accrued, in advance.
 
 > 1 C: "Small words: outstanding, prepaid, accrued, in advance → PERSONAL"
 
-N036 · People who owe us money are debtors. People to whom we owe money are creditors. Both are here, along with bills receivable and bills payable.
+N036 · People who owe us money are debtors. People to whom we owe money are creditors. Both are here, along with bills receivable and bills payable, written promises to receive or pay money later.
 
 > 1 C: "DEBTOR: owes US · CREDITOR: WE owe · BILLS RECEIVABLE: personal"
 
@@ -194,7 +194,7 @@ N044 · Cash, furniture, a machine, land, stock. You can touch all of them.
 
 > 1 C: "TANGIBLE: CASH · FURNITURE · MACHINE · LAND · STOCK"
 
-N045 · And there are some that you cannot touch. Goodwill, a patent, a trademark. They are here too.
+N045 · And there are some things you cannot touch, called intangible assets, goodwill, a patent, a trademark. They are here too.
 
 > 1 C: "INTANGIBLE: GOODWILL · PATENT · TRADEMARK = REAL"
 
@@ -220,7 +220,7 @@ N050 · Bank.
 
 ## The third cupboard: costs and incomes
 
-N051 · The third cupboard is almost empty, and there is a reason for it. Here are costs, losses, incomes and gains. They are called nominal accounts.
+N051 · On the door of the third cupboard it says, costs and incomes. It is almost empty, and there is a reason for it. Inside are costs, losses, incomes and gains, and they are called nominal accounts.
 
 > 1 C: "NOMINAL ACCOUNTS: EXPENSES, LOSSES, INCOMES, GAINS"
 

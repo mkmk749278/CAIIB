@@ -60,7 +60,7 @@ N012 · Our note is paper that cost a few rupees to print. It is money because t
 
 > 1 C: "FIAT MONEY: no value of its own, money by order of the State"
 
-N013 · And then there is something that is almost money. You cannot pay the barber with a Treasury bill, but you can turn it into cash very fast. Near money.
+N013 · And then there is something that is almost money. You cannot pay the barber with a short-term government bond like a Treasury bill, but you can turn it into cash very fast. Near money.
 
 > 1 C: "NEAR MONEY: Treasury bills, time deposits"
 
@@ -90,7 +90,7 @@ N019 · From two rupees upwards the notes come from the Reserve Bank. It also ca
 
 > 1 C: "RBI: notes of Rs 2 and above · puts the coins into circulation too"
 
-N020 · This right to issue money, given by law, is sometimes called the chartering of currency.
+N020 · This legal right given to the Reserve Bank to issue currency notes is sometimes called the chartering of currency.
 
 > 1 C: "CHARTERING OF CURRENCY: the legal right to issue money"
 
@@ -230,7 +230,7 @@ N053 · M zero.
 
 ## A sum with false friends
 
-N054 · In the exam they give you six figures, and you need only three. Take paper.
+N054 · In the exam they give you six figures, and you need only three. Listen closely to the six figures, and we will pick the three together.
 
 > 1 C: "Six figures, you need three"
 
@@ -304,7 +304,7 @@ N071 · There are also three circles named with an L, for liquidity. L one match
 
 > 1 C: "LIQUIDITY AGGREGATES: L1 = NM3 (broad money of residents) + post office savings banks (no NSC)"
 
-N072 · The second one adds the term money of big financial institutions, and the third one the public deposits of finance companies.
+N072 · Specifically, L two adds the term money of big financial institutions, and L three adds the public deposits of finance companies.
 
 > 1 C: "L2 = L1 + term money of financial institutions · L3 = L2 + public deposits of NBFCs"
 
@@ -398,7 +398,7 @@ N093 · Ten rupees.
 
 ## From memory
 
-N094 · Put the note back in your purse. Now draw the circles from the inside out. What do you write into each of them?
+N094 · Put the note back in your purse, and picture the circles, from M zero out to M four. What is in each of them?
 
 > 1 M: A PROMISE ON PAPER → FIAT money · medium, measure, store → WHO: coins and Re 1 = government · notes = RBI · coins up to Rs 1,000, 50 paise up to Rs 10 → CIRCLES: M0 base · M1 narrow (public + demand + other) · M3 broad (+ time deposits) · M2, M4 = + post office → SOURCES: credit + foreign assets + coins − non-monetary · H: 12 s
 

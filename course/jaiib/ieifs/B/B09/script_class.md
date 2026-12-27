@@ -1,6 +1,6 @@
 # B09 · "Two railway lines, one junction" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 20 of 20 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8 / 8.5 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B4.7 (IS and LM, Hicks and Hansen, effect of fiscal and monetary policy).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module B · May / June 2027".
 - Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customer: Mr Bakshi (tile factory). Case: Cauvery National Bank, Thanjavur: Kaveri, Stephen.

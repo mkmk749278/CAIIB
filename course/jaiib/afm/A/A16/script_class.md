@@ -106,11 +106,11 @@ N023 · Two are left, and here many officers slip in the exam. Goods came back f
 
 > 1 C: "Two left: SALES RETURNS 2,000 · PURCHASES RETURNS 1,000"
 
-N024 · Think of what each one makes smaller. Sales are credit. Goods that come back make the sales smaller, so sales returns are debit.
+N024 · Think of what each one makes smaller. Sales are credit. Goods that come back make the sales smaller, so sales returns, also called return inwards, are debit.
 
 > 1 C: "SALES RETURNS (return inwards) → reduce sales → DEBIT"
 
-N025 · Purchases are debit. Goods that go back make the purchases smaller, so purchases returns are credit.
+N025 · Purchases are debit. Goods that go back make the purchases smaller, so purchases returns, also called return outwards, are credit.
 
 > 1 C: "PURCHASES RETURNS (return outwards) → reduce purchases → CREDIT"
 
@@ -194,7 +194,7 @@ N044 · It checks the arithmetic of the ledger. It gives you all balances on one
 
 > 1 C: "1 checks ARITHMETIC · 2 all balances on ONE sheet · 3 base for the FINAL ACCOUNTS"
 
-N045 · There are three ways to prepare it. The usual one lists only the balance of each account. This is the balance method.
+N045 · Next, let us look at the three ways to prepare a trial balance. The usual one lists only the balance of each account. This is the balance method.
 
 > 1 C: "BALANCE method: net balance of each account (most common)"
 
@@ -282,7 +282,7 @@ N065 · Somebody added up a page wrongly. Somebody posted the debit and forgot t
 
 > 1 C: "wrong TOTAL · one side NOT posted · wrong AMOUNT in one account · account LEFT OUT"
 
-N066 · In the paper, wrong posting, wrong adding and wrong balancing carry one name. Error of commission. Of the four well-known kinds, this is the one that a trial balance can show.
+N066 · In the paper, wrong posting, wrong adding and wrong balancing carry one name. Error of commission. Of the four well-known kinds, this is the main one that a trial balance can show, whenever it hits one side only.
 
 > 1 C: "ERROR OF COMMISSION (wrong posting, adding, balancing): the kind it can SHOW"
 

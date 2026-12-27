@@ -32,7 +32,7 @@ N005 · Without physical substance. You cannot touch it.
 
 > 1 C: "WITHOUT PHYSICAL SUBSTANCE"
 
-N006 · Identifiable. You can separate it from the rest and say, this here is it. This software, this patent.
+N006 · Identifiable. That means you can separate it from the rest of the business and point to it, this software, this patent.
 
 > 1 C: "IDENTIFIABLE"
 
@@ -158,7 +158,7 @@ N035 · How long is this life? You estimate it. But the standard gives you a lim
 
 > 1 C: "AS 26 presumes: NOT more than 10 YEARS"
 
-N036 · Presumes, that is not a wall. If you have strong proof for a longer life, you may take it. The books say, a rebuttable presumption. To rebut means to disprove.
+N036 · Presumes does not mean a hard wall. If you have strong proof for a longer life, you may take it. The books call this a rebuttable presumption. To rebut means to disprove.
 
 > 1 C: "REBUTTABLE presumption: strong proof can change it"
 
@@ -166,7 +166,7 @@ N037 · Now the law gives some rights a life of their own. A patent in India las
 
 > 1 C: "PATENT in India: 20 YEARS from the date of FILING"
 
-N038 · But if in eight years everybody uses something better, the patent is worthless in the market. Then you take eight. The shorter of the two.
+N038 · But if in eight years everybody uses something better, the patent is worthless in the market. Then you take eight, the shorter of the legal life and the economic life.
 
 > 1 C: "LEGAL life or ECONOMIC life → the SHORTER"
 

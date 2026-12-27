@@ -14,7 +14,7 @@ N001 · Turn to the last page of Sankari's book and put your finger on the thirt
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · Rules as on 31 December 2026"
 
-N002 · The electricity of March is missing. The insurance is there, but half of it is for next year. The limes in the store are nowhere.
+N002 · The electricity of March is missing. The insurance is there, but half of it is for next year. And the limes still left in the store have not been counted in the books yet.
 
 > 1 C: "electricity of March · insurance for next year · limes in the store"
 
@@ -236,7 +236,7 @@ N054 · Now the profit and loss account. In the trial balance there were already
 
 > 1 C: "bad debts in the trial balance 4,000 · OLD provision 6,000"
 
-N055 · Bad debts, four and five thousand. New provision, ten thousand. And the old provision helps, so take it off.
+N055 · Bad debts, four and five thousand. New provision, ten thousand. And last year's old provision already reduces the burden, so subtract it.
 
 > 1 C: "4,000 + 5,000 + 10,000 − 6,000"
 
@@ -270,7 +270,7 @@ N062 · Bad debts stand inside his trial balance. Does Nizar take them off the d
 
 > 1 C: "Bad debts INSIDE the trial balance: deduct from debtors again?" · H: 9 s
 
-N063 · No. That was already done.
+N063 · No. Because it is already inside the trial balance, it was already deducted from debtors earlier.
 
 > 1 C: "NO: only P&L"
 
@@ -282,7 +282,7 @@ N065 · Out of the income, and to the liabilities.
 
 > 1 C: "− INCOME · LIABILITY (income in advance)"
 
-N066 · He pays his manager ten per cent of the profit that is left after this commission. The profit before it is two lakh twenty thousand.
+N066 · One more exam favourite before we finish: commission after charging commission. Suppose he pays his manager ten per cent of the profit left after that commission, and profit before commission is two lakh twenty thousand.
 
 > 1 C: "Profit 2,20,000 before commission · 10% of the profit AFTER commission"
 

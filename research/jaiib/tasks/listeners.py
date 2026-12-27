@@ -4,7 +4,8 @@
 import json, re, subprocess, sys
 from pathlib import Path
 R = Path(__file__).resolve().parents[3]; W = R / '.cache/jaiib/pool'; W.mkdir(parents=True, exist_ok=True)
-subprocess.run([str(R / 'tools/drive/drive.sh'), 'rclone', 'copy', 'gd:_gemini/pool/state.json', str(W)], check=True, timeout=90, capture_output=True)
+import os
+if not os.environ.get('NOPULL'): subprocess.run([str(R / 'tools/drive/drive.sh'), 'rclone', 'copy', 'gd:_gemini/pool/state.json', str(W)], check=True, timeout=90, capture_output=True)
 P, c, want = sys.argv[1], sys.argv[2], sys.argv[3:]; who = {}; K = c if P == 'PPB' else f'{P}_{c}'  # folder and hand-list name
 for k, g in json.loads((W / 'state.json').read_text())['last'].items():
     m = re.search(rf'JAIIB_{P}_LISTEN_{c}_(r\d+)([a-d])\|', k)

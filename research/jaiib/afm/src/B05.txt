@@ -11,13 +11,13 @@ Pour one more glass, cousin Arul has come from Chennai. He keeps the books of a 
 Arul does not laugh. He takes four glasses and turns them upside down. Alone, partners, a limited partnership, a company. || ALONE · PARTNERSHIP · LLP · COMPANY
 What changes from glass to glass? Only a few things. Who owns, who pays when it goes wrong, and what happens when somebody dies. After that you learn the kinds of companies, and the paper asks at least two of them. || who OWNS? who PAYS the debts? what if someone DIES? → then the KINDS of companies
 ## Alone and with partners
-Under the first glass is Sankari today. She and her business are one before the law. If the business cannot pay, the bank can take her house. || SOLE OWNER: owner = business · UNLIMITED liability
+Under the first glass is Sankari today, running the business alone, a sole proprietorship. She and her business are one before the law. If the business cannot pay, the bank can take her house. || SOLE OWNER: owner = business · UNLIMITED liability
 Under the second glass she would have a partner, let us say Marimuthu. They agree to share the profits of a business, and it is run by all of them, or by one for all. || PARTNERSHIP (Indian Partnership Act, 1932): persons who AGREE to SHARE PROFITS, business run by all or by any for all
 By one for all, that is the dangerous part. If Marimuthu orders ten tons of salt tonight, Sankari owes for it too. || each partner acts for ALL
 And with everything she has. Each partner is liable for all debts of the firm, together with the others and also alone. || liability: UNLIMITED, JOINT AND SEVERAL
 The law does not see the firm as a person of its own. The firm is only the people in it. || the firm: NO separate legal entity
 Two people are enough. And how many can it be at most? || PARTNERS: minimum 2 · maximum? || 7
-Fifty. The Companies Act allows the government to go up to one hundred, but the rule in force says fifty. || maximum 50 (Rules of 2014) · ceiling in the Act: 100
+Fifty. Even though this is a partnership, the Companies Act gives the government power to cap it up to one hundred, and the rule in force says fifty. || maximum 50 (Rules of 2014) · ceiling in the Act: 100
 Old books say ten or twenty. Those are gone. || old: 10, 20 ✗
 What they agree on, they write down. This paper is the partnership deed. Who gets what part, who works, who gets a salary. || PARTNERSHIP DEED: the written agreement
 And if they have written nothing? Then the law helps. Profits are shared equally. Nobody gets a salary, and nobody gets interest on capital. || deed SILENT: profits EQUAL · no salary · no interest on capital
@@ -26,10 +26,10 @@ One brother put in ninety thousand, the other ten thousand, and nothing was writ
 Equally. || EQUALLY
 ## The glass in between
 Marimuthu has become quiet. My house, he asks. Then look under the third glass, says Arul. Limited liability partnership, L-L-P. || LIMITED LIABILITY PARTNERSHIP (LLP), Act of 2008
-Inside, it is like a partnership. They agree among themselves how they work. Towards the outside, it is like a company. || inside: like a PARTNERSHIP · outside: like a COMPANY
-It is a person of its own, it lives on when a partner dies, and the partners do not answer with their house. || SEPARATE LEGAL ENTITY · lives on · LIMITED liability
+Inside, it works like a partnership, they agree among themselves how to run it. To the outside world, it is like a company. || inside: like a PARTNERSHIP · outside: like a COMPANY
+It is a separate legal person, it continues even if a partner dies, and the partners' personal assets like their house stay safe. || SEPARATE LEGAL ENTITY · lives on · LIMITED liability
 It must be registered. An ordinary partnership may be registered, but it does not have to be. || LLP: registration compulsory · partnership firm: optional
-And its accounts need an audit only when it grows. A turnover above forty lakh, or a contribution of the partners above twenty-five lakh. || LLP AUDIT: turnover > Rs 40 LAKH or contribution > Rs 25 LAKH
+And its accounts need an audit only when it grows, when yearly turnover goes above forty lakh, or the money the partners put in, their contribution, goes above twenty-five lakh. || LLP AUDIT: turnover > Rs 40 LAKH or contribution > Rs 25 LAKH
 A partnership firm and an L-L-P. In which one can the bank take the partner's house for the debts of the business? || Partner's HOUSE for business debts: firm or LLP? || 8
 In the partnership firm. || PARTNERSHIP FIRM
 ## The company
@@ -40,7 +40,7 @@ And if it fails? You bought a share for ten rupees and have paid six. How much c
 Four rupees. Only what is still unpaid on your share. || only the UNPAID amount: Rs 4
 That is a company limited by shares. || COMPANY LIMITED BY SHARES
 There is a price for all this. Every company needs a yearly audit, however small it is. || EVERY company: statutory AUDIT, whatever its size
-And which law stands behind it? The Companies Act of twenty thirteen. It says, a company is one that was registered under this act, or under an earlier company law. || "COMPANY" = incorporated under the COMPANIES ACT, 2013 or an earlier company law
+And which law governs companies? The Companies Act of twenty thirteen. It says, a company is one that was registered under this act, or under an earlier company law. || "COMPANY" = incorporated under the COMPANIES ACT, 2013 or an earlier company law
 Which forms of business are persons of their own before the law? || SEPARATE LEGAL IDENTITY: which forms? || 8
 The company, and the L-L-P. || COMPANY · LLP
 ## Sorted by birth
@@ -48,7 +48,7 @@ Now the kinds. The exam sorts them in four ways, and it always asks, on what bas
 First, by birth, how did it come into the world? The oldest way was a letter from a king or a queen. A royal charter. || 1. by INCORPORATION: a) CHARTERED: by ROYAL CHARTER
 You know the most famous one. It came for pepper, and stayed for two hundred years. || EAST INDIA COMPANY
 The British East India Company. So which type was it, by birth? || EAST INDIA COMPANY by incorporation: which type? || 7
-A chartered company. And because its capital came from many people who had put their money together, it is also called a joint-stock company. || CHARTERED COMPANY · also a JOINT-STOCK COMPANY
+A chartered company. And because its capital came from many people pooling their money together, it belongs to the broader family called joint-stock companies. || CHARTERED COMPANY · also a JOINT-STOCK COMPANY
 Second, a law made only for this one. Parliament passes an act, and it is there. Statutory. || b) STATUTORY: by a SPECIAL ACT of Parliament or a State
 The State Bank, the Reserve Bank, the L-I-C, and the Food Corporation of India. || SBI · RBI · LIC · FOOD CORPORATION OF INDIA (FCI)
 And third, all the others, which are registered under the Companies Act. || c) REGISTERED: under the COMPANIES ACT
@@ -56,12 +56,12 @@ Which type is the Life Insurance Corporation of India? || LIC: which type? || 6
 A statutory corporation. || STATUTORY CORPORATION
 ## Sorted by liability and by control
 The second basis is liability. By shares you know. By guarantee works in another way. The members promise a sum, and they pay it only when the company is closed. || 2. by LIABILITY: LIMITED BY SHARES · LIMITED BY GUARANTEE (members pay a promised sum on winding up) · UNLIMITED
-This suits clubs and charities. Who wants to start an ordinary business, takes shares. || guarantee → clubs, non-profit · business → by SHARES
+This suits clubs and charities. Anyone starting an ordinary business chooses a company limited by shares. || guarantee → clubs, non-profit · business → by SHARES
 A company limited by guarantee. On what basis is it classified? || LIMITED BY GUARANTEE: classified on what basis? || 8
 On the basis of liability. || LIABILITY
 The third basis is control. If one company holds more than half of the votes in another, or decides who sits on its board, it is the holding company. The other is its subsidiary. || 3. by CONTROL: HOLDING company → > 50% of votes, or controls the BOARD → SUBSIDIARY
 And if the government holds at least fifty-one per cent of the capital, it is a government company. || GOVERNMENT COMPANY: at least 51% held by Central / State Government(s)
-Do you see the difference to the State Bank? A government company is registered like any other. A statutory one has its own act. || GOVERNMENT company: registered under the Companies Act ↔ STATUTORY: its own Act
+Do you see the difference from the State Bank? A government company is registered like any other. A statutory one has its own act. || GOVERNMENT company: registered under the Companies Act ↔ STATUTORY: its own Act
 How much must the government hold at least? || GOVERNMENT COMPANY: at least? || 6
 Fifty-one per cent. || 51%
 ## Private, public, one person
@@ -71,7 +71,7 @@ Every company that is not private is public. As simple as that. || PUBLIC = a co
 But if a private company is the subsidiary of a public one, it counts as public as well. || subsidiary of a PUBLIC company → treated as PUBLIC
 And since twenty thirteen one person alone can have a company. One person company, O-P-C. It is a kind of private company. || ONE PERSON COMPANY (OPC): 1 member, a kind of PRIVATE company
 But who takes over, when this one person dies? That is why a second name must be written down from the beginning. The nominee, who has agreed in writing. || + 1 NOMINEE, with written consent, named in the MEMORANDUM
-Two more. A company that serves a good purpose and shares out no profit, a section eight company. And one that sleeps, because it was made for a project in the future, or did no business for two years. That is a dormant company. || SECTION 8: not for profit · DORMANT: future project, or no business for 2 years
+Outside those four ways, remember two extra special types. A company that serves a good purpose and shares out no profit is a section eight company. And one that sleeps, made for a future project, or doing no business for two years, is a dormant company. || SECTION 8: not for profit · DORMANT: future project, or no business for 2 years
 Can you sell your shares in a private company freely to anybody? || PRIVATE company: shares freely transferable? || 7
 No. || NO: RESTRICTED
 ## Pulpally, Kabani Commercial Bank

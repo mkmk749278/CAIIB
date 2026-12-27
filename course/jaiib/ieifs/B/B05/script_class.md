@@ -1,6 +1,6 @@
 # B05 · "How one rupee becomes five" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 16 of 16 past questions · last two fresh listeners 8 / 8.5 / 9 / 8.5 and 8 / 8 / 8 / 8 (clarity, flow, exam, keep watching)
 - Syllabus: B3.2 (money multiplier, credit creation, velocity of money, with sums).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module B · May / June 2027".
 - Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customers: Salma (lorries), Mr Bakshi (tile factory). Case: Bhadar Bank, Rajkot: Falguni, Jignesh.

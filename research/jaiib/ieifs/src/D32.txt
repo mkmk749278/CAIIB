@@ -16,7 +16,7 @@ The fund has shares worth ninety-eight lakh, and four lakh in cash. It owes two 
 Ninety-eight plus four is a hundred and two. Minus two is a hundred. A hundred lakh divided by five lakh is twenty. || 98 + 4 − 2 = 100 · 100 ÷ 5 = Rs 20
 So one unit is worth twenty rupees today. || NAV = Rs 20
 It must be on the website by eleven at night on every working day. || PUBLISHED: by 11 PM every business day (old: 9 PM)
-For share funds it is rounded to two decimal places. For bond funds and index funds to four. || DECIMALS: share funds 2 · debt and index funds 4
+For equity funds it is rounded to two decimal places; for debt funds and index funds, to four. || DECIMALS: share funds 2 · debt and index funds 4
 And at which value does Asif buy? At that of the day on which his money has really reached the fund. The clock stops at three in the afternoon. || Value of the day the MONEY ARRIVES, before 3 PM
 A fund has forty-nine lakh in shares, three lakh in cash, and owes two lakh. There are two lakh units. What is the net asset value? || (49 + 3 − 2) ÷ 2 = ? || 16
 Twenty-five rupees. || 50 ÷ 2 = Rs 25
@@ -55,10 +55,10 @@ Asif pays five hundred on the fifth of every month. That is a systematic investm
 Now see what happens. He gets many units when they are cheap, and few when they are costly. So he does not have to guess the right day. || Cheap → MANY units · costly → FEW: RUPEE COST AVERAGING
 Let us count. Three times a thousand rupees. The unit costs ten, then twenty, then twenty-five. || Rs 1,000 at 10 · at 20 · at 25
 He gets a hundred, then fifty, then forty. Together a hundred and ninety units for three thousand rupees. || 100 + 50 + 40 = 190 units for Rs 3,000
-So on average he paid about fifteen rupees seventy-nine for each. The average of the three prices would be more than eighteen. || 3,000 ÷ 190 = Rs 15.79 ↔ average price 18.33
+So on average he paid about fifteen rupees seventy-nine per unit, compared with an average price above eighteen, this benefit is called rupee cost averaging. || 3,000 ÷ 190 = Rs 15.79 ↔ average price 18.33
 Nisar has one lakh at once, and he is afraid of the market. He puts it into a liquid fund, and every month a part moves over into a share fund. || SYSTEMATIC TRANSFER PLAN (STP): from one FUND to another
-This is a systematic transfer plan. Mostly from bonds into shares, inside the same fund company. || STP: same AMC, usually DEBT → EQUITY
-And Mr Lakhera, who is retired, takes out six thousand every month. A systematic withdrawal plan. || SYSTEMATIC WITHDRAWAL PLAN (SWP): money OUT at fixed times
+This is a systematic transfer plan, S-T-P, mostly moving money from debt into equity inside the same fund house. || STP: same AMC, usually DEBT → EQUITY
+And Mr Lakhera, who is retired, takes out six thousand every month, a systematic withdrawal plan, S-W-P. || SYSTEMATIC WITHDRAWAL PLAN (SWP): money OUT at fixed times
 In, over, out. I, T, W. || I = IN · T = TRANSFER · W = WITHDRAWAL
 A fixed sum every month into a fund. Which plan? || Fixed sum into a fund: which plan? || 6
 S-I-P. || SIP
@@ -71,12 +71,12 @@ Two sums, and you will have them for life. Asif bought at twenty-five and the un
 Five on twenty-five. That is twenty per cent. This is the absolute return. It does not ask how long. || ABSOLUTE RETURN = (30 − 25) ÷ 25 = 20%
 But if it took years, we want to know how much it was per year. That is the compound annual growth rate, C-A-G-R. || COMPOUND ANNUAL GROWTH RATE (CAGR): per YEAR
 Ten thousand became twelve thousand one hundred in two years. Divide the end by the beginning. One point two one. || 12,100 ÷ 10,000 = 1.21
-Two years, so press the root key once. One point one. || √1.21 = 1.10
+For two years, take your calculator and press the square root key once, which gives one point one. || √1.21 = 1.10
 Take away one, and you have ten per cent a year. || 1.10 − 1 = 10% a year
 For four years press the root key twice. || 4 years: √ twice
 Five lakh became seven lakh. What is the absolute return? || Rs 5 lakh → 7 lakh: absolute return? || 11
 Forty per cent. || 2 ÷ 5 = 40%
-One lakh became one lakh forty-six thousand four hundred and ten in four years. What is the growth rate per year? || 1,46,410 ÷ 1,00,000 = 1.4641 · √ √ = ? || 18
+Use your calculator: one lakh became one lakh forty-six thousand four hundred and ten in four years. What is the growth rate per year? || 1,46,410 ÷ 1,00,000 = 1.4641 · √ √ = ? || 18
 Ten per cent a year. || 1.4641 → 1.21 → 1.10 → 10%
 ## Srikakulam, Vamsadhara Commercial Bank
 Now let us test this with one customer who asks everything. In Srikakulam, Rizwan sits with him at Vamsadhara Commercial Bank, and Padma listens. || Vamsadhara Commercial Bank, Srikakulam

@@ -86,7 +86,7 @@ N018 · Fifteen thousand of rice for Mr Arjun was posted to the page of Mr Arvin
 
 > 1 C: "Arjun's 15,000 on ARVIND's page → commission"
 
-N019 · And six thousand that came from Mr Kumaran stands on the wrong side of his own page.
+N019 · And six thousand received from Mr Kumaran was posted to the wrong side of his account.
 
 > 1 C: "Kumaran's 6,000 on the WRONG SIDE → commission"
 
@@ -250,7 +250,7 @@ N057 · And drawings are five hundred too high. Drawings are taken away from the
 
 > 1 C: "Drawings +500 → reduce CAPITAL by 500"
 
-N058 · The higher profit goes into the capital too, so at the end the total capital is again the same. But both lines are wrong, and the bank reads the profit.
+N058 · Because that higher profit gets added back to capital, total capital ends up unchanged, yet both profit and drawings are wrong, and the bank looks closely at the profit figure.
 
 > 1 C: "End capital: +500 − 500 = same, but BOTH lines wrong"
 
@@ -308,7 +308,7 @@ N071 · Step five. Only now go back into the books. Check the balances of the ac
 
 > 1 C: "5. Ledger BALANCES → TOTALS of the day books → POSTINGS"
 
-N072 · And one more hint. A round difference, like one hundred or one thousand, smells of a wrong addition.
+N072 · And one more hint. A round difference, like one hundred or one thousand, usually points to a totalling mistake.
 
 > 1 C: "ROUND difference (100, 1,000) → WRONG ADDITION"
 
@@ -342,7 +342,7 @@ N079 · Commission. A wrong amount was written.
 
 > 1 C: "COMMISSION"
 
-N080 · Goods were bought, and the bill was found later behind the scales. It stands nowhere in the books. Kind?
+N080 · Goods were bought, and the bill was found later behind the scales, never entered in the books. Which kind of error is this?
 
 > 1 C: "Purchase entered nowhere: kind?" · H: 6 s
 

@@ -8,7 +8,7 @@
 ===
 ## Opening
 Turn to the last page of Sankari's book and put your finger on the thirty-first of March. Everything above is right. And still, the profit that you read from it would be wrong. || JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · Rules as on 31 December 2026
-The electricity of March is missing. The insurance is there, but half of it is for next year. The limes in the store are nowhere. || electricity of March · insurance for next year · limes in the store
+The electricity of March is missing. The insurance is there, but half of it is for next year. And the limes still left in the store have not been counted in the books yet. || electricity of March · insurance for next year · limes in the store
 Before we make the final accounts, we repair such things. They are called adjustments. In the exam you get a list of them under the trial balance, and each one goes to two places. || ADJUSTMENTS: each goes to TWO places
 ## From the trial balance
 The starting point is the trial balance. You know it, a list of all balances, debits in one column, credits in the other. || TRIAL BALANCE: a LIST of all balances, not an account
@@ -66,7 +66,7 @@ Of two lakh. Take away the lost ones first. || of 2,00,000: FIRST deduct further
 So the provision is ten thousand. And how much stands in the balance sheet for debtors? || Debtors in the BALANCE SHEET? || 8
 One lakh ninety thousand. || 2,00,000 − 10,000 = Rs 1,90,000
 Now the profit and loss account. In the trial balance there were already four thousand of bad debts, and an old provision of six thousand from last year. || bad debts in the trial balance 4,000 · OLD provision 6,000
-Bad debts, four and five thousand. New provision, ten thousand. And the old provision helps, so take it off. || 4,000 + 5,000 + 10,000 − 6,000
+Bad debts, four and five thousand. New provision, ten thousand. And last year's old provision already reduces the burden, so subtract it. || 4,000 + 5,000 + 10,000 − 6,000
 How much is the charge? || Charge to P&L? || 11
 Thirteen thousand. || Rs 13,000
 And if the closed hotel pays after all, two years later? Then it is income. Debit cash, credit bad debts recovered. Not the hotel, it has no page any more. || BAD DEBT RECOVERED: Cash Dr → To BAD DEBTS RECOVERED (never the debtor) → income in P&L
@@ -75,10 +75,10 @@ Now let us test you with a rubber dealer. At Muvattupuzha Commercial Bank in Koo
 Debtors fifty thousand, five thousand of them lost, and on the rest a provision of eight per cent. What does the balance sheet show? || Debtors 50,000 · bad 5,000 · provision 8% on the rest: net debtors? || 14
 Forty-one thousand four hundred. || 45,000 − 3,600 = Rs 41,400
 Bad debts stand inside his trial balance. Does Nizar take them off the debtors again? || Bad debts INSIDE the trial balance: deduct from debtors again? || 9
-No. That was already done. || NO: only P&L
+No. Because it is already inside the trial balance, it was already deducted from debtors earlier. || NO: only P&L
 A tenant paid the rent for April and May already in March. Where does it go? || Rent for April, May received in March: where? || 9
 Out of the income, and to the liabilities. || − INCOME · LIABILITY (income in advance)
-He pays his manager ten per cent of the profit that is left after this commission. The profit before it is two lakh twenty thousand. || Profit 2,20,000 before commission · 10% of the profit AFTER commission
+One more exam favourite before we finish: commission after charging commission. Suppose he pays his manager ten per cent of the profit left after that commission, and profit before commission is two lakh twenty thousand. || Profit 2,20,000 before commission · 10% of the profit AFTER commission
 So the profit after it is one hundred parts, the commission ten, together one hundred and ten. How much is the commission? || 2,20,000 × 10 ÷ 110 = ? || 12
 Twenty thousand. || Rs 20,000 (10% of 2,00,000)
 ## Five questions, the way the paper asks them

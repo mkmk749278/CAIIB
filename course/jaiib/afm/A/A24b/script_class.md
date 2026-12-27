@@ -58,7 +58,7 @@ N011 · No. Accommodation bill.
 
 ## What the law says
 
-N012 · Now suppose the two friends quarrel. Can Kabir go to court and say, Marimuthu, you accepted, so pay me ninety thousand?
+N012 · Now suppose the two friends fall out. Can Kabir go to court and say, Marimuthu, you accepted, so pay me ninety thousand?
 
 > 1 C: "Can Kabir claim the money from Marimuthu?"
 
@@ -100,7 +100,7 @@ N021 · Ninety thousand, three months, twelve per cent. How much is the discount
 
 > 1 C: "90,000 · 3 months · 12%: discount?" · H: 10 s
 
-N022 · Two thousand seven hundred. So eighty-seven thousand three hundred come in.
+N022 · Two thousand seven hundred. So eighty-seven thousand three hundred comes in.
 
 > 1 C: "90,000 × 12% × 3 ÷ 12 = 2,700 → net 87,300"
 
@@ -200,7 +200,7 @@ N045 · To the credit of bills payable.
 
 > 1 C: "→ Cr of BILLS PAYABLE A/c"
 
-N046 · What stands in the columns? The date, the names, the term, the due day with the days of grace, the amount. And a last column, what became of it.
+N046 · What goes into the columns? The date, the names, the term, the due date with days of grace, the amount, and a final remarks column showing what happened to it.
 
 > 1 C: "COLUMNS: date · names · term · DUE DATE (with 3 days of grace) · amount · REMARKS: honoured, discounted, endorsed, dishonoured"
 
@@ -262,7 +262,7 @@ N060 · With the liabilities.
 
 > 1 C: "LIABILITY: Schedule 5, Other Liabilities and Provisions"
 
-N061 · And on the first of April, the entry is turned round, and the one thousand two hundred become income of the new year.
+N061 · And on the first of April, the entry is reversed, and that one thousand two hundred becomes income for the new year.
 
 > 1 C: "1 April: Rebate on Bills Discounted Dr → To Interest & Discount"
 

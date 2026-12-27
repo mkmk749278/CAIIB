@@ -32,6 +32,7 @@ It is not possible. The amount would be fine, but medium enterprises are not cov
 ## A guarantee for bad times
 A guarantee also saved Mehrunnisa once before. In twenty twenty, during the lockdown, her bank gave her extra money on top of her old loan, and did not ask for anything. || 2020: extra credit on top of the old loan
 It could do that, because the government promised to pay if she could not. This is the emergency credit line guarantee scheme, ECLGS. || ECLGS = EMERGENCY CREDIT LINE GUARANTEE SCHEME (2020)
+The promise runs through a company of the government with a long name, N-C-G-T-C. And the banks pay no fee for this guarantee. || NCGTC = NATIONAL CREDIT GUARANTEE TRUSTEE COMPANY · guarantee fee: NIL
 The name tells you when it is used. Not on ordinary days, but when something hits everybody at the same time. || For an emergency that hits everybody
 Many books say that it ended in twenty twenty-three. But in May twenty twenty-six it came back, as version five. It runs until March twenty twenty-seven. || ECLGS 5.0: May 2026 to 31 March 2027, or until Rs 2.55 lakh crore of guarantees
 And now two figures. For micro, small and medium enterprises the government covers everything, a hundred per cent. For other businesses, such as an airline, ninety. || Cover: 100% for MSMEs · 90% for non-MSMEs, including airlines · no guarantee fee
@@ -51,6 +52,7 @@ No. It was without recourse, so the loss stays with the one who bought the bill.
 Now the bananas. Guddi has been selling fruit at the station for nine years. At four each morning a man gives her a thousand rupees, and in the evening she returns eleven hundred. Think of that, ten per cent for one day. || Rs 1,000 in the morning, Rs 1,100 in the evening
 For people like her there is PM SVANidhi. It is for street vendors in towns, and it began in the summer of twenty twenty. || PM SVANIDHI: STREET VENDORS in towns, since June 2020
 It works like stairs. The first loan is fifteen thousand rupees. If she pays it back, she may have twenty-five thousand. And after that, fifty thousand. || Rs 15,000 → Rs 25,000 → Rs 50,000
+It comes from the ministry for housing and urban affairs. Whoever has paid back the second loan can also get a RuPay credit card, linked to UPI. || MINISTRY OF HOUSING AND URBAN AFFAIRS · UPI-linked RUPAY CREDIT CARD after the second loan
 No security, and a part of the interest comes back to her. If she takes payments by phone, she even gets a small reward. || No collateral · interest subsidy · cashback for digital payments
 In older books the stairs are ten, twenty and fifty thousand. Only the first two have changed. || Old: Rs 10,000 → 20,000 → 50,000
 She has paid back her first loan, right on time. How much can she have now? || First loan repaid: how much is the next? || 6
@@ -59,6 +61,7 @@ Twenty-five thousand rupees. || Rs 25,000
 The carpenter is called Badri. His father and grandfather made doors with the same chisels. For people who work with their hands and learned it at home, there is PM Vishwakarma. || PM VISHWAKARMA: traditional artisans and craftspeople
 It began on the seventeenth of September twenty twenty-three, and covers eighteen old trades. The carpenter, the potter, the blacksmith, the barber, the tailor. || 17 September 2023 · 18 TRADES
 What does it give? First a short training. Then fifteen thousand rupees for new tools. And then a loan, up to three lakh in two steps. || Training · TOOLKIT Rs 15,000 · LOAN up to Rs 3 LAKH, no collateral
+The artisan also gets a certificate and an identity card. And on each day of training he gets five hundred rupees. || PM VISHWAKARMA certificate and ID CARD · STIPEND Rs 500 a day in training
 The first step is one lakh, for a year and a half. The second is two lakh, for two and a half years. || Step 1: Rs 1 lakh, 18 months · step 2: Rs 2 lakh, 30 months
 Badri pays only five per cent interest, while the government pays the remaining eight per cent on top of it. || Borrower pays 5% · Government pays 8%
 The two figures are often swapped in exam papers. Just ask yourself who needs the help. The borrower pays the smaller number. || Smaller number = Badri
@@ -70,6 +73,7 @@ What about someone who is no vendor and no artisan? The boy who opens a tyre rep
 For them there is Mudra. It is a loan without security for very small businesses, outside farming. || PM MUDRA YOJANA: very small businesses outside farming, no collateral
 And here the names are children growing up. Shishu is the baby, up to fifty thousand. Kishore is the boy, up to five lakh. Tarun is the young man, up to ten lakh. || SHISHU up to Rs 50,000 · KISHORE up to Rs 5 lakh · TARUN up to Rs 10 lakh
 Since twenty twenty-four he may grow a little more. Tarun Plus goes up to twenty lakh. But only for someone who has already paid back a Tarun loan. || TARUN PLUS: up to Rs 20 LAKH, only after a Tarun loan is repaid
+The money goes through banks and small finance companies. Behind them stands a company called MUDRA. It belongs to SIDBI, and gives them the money back, called refinance. || MUDRA LTD, a subsidiary of SIDBI: REFINANCE, does not lend to the shop itself
 Finally, if someone is starting a brand-new business and needs a subsidy on top of the loan, there is the Prime Minister's Employment Generation Programme, or PMEGP. The government pays a part of the project as a subsidy. || PMEGP: a NEW unit, loan with a subsidy
 Under PMEGP, the project cost can go up to fifty lakh for manufacturing and twenty lakh for services, double the limits you will see in older books. || PMEGP: project up to Rs 50 LAKH (manufacturing) · Rs 20 LAKH (services) · old: 25 and 10
 Someone who has never had a loan wants fifteen lakh under Mudra. Is that possible? || Rs 15 lakh from Mudra, first loan of his life? || 7

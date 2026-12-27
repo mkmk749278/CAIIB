@@ -132,7 +132,7 @@ N029 · The receipts of the Union Territories.
 
 > 1 C: "UNION TERRITORIES' receipts"
 
-N030 · And there is a payment that goes from the Centre to the States, because they had lost tax through GST. It is called GST compensation. For whom is it an income?
+N030 · One quick exam check on GST compensation, paid to cover GST revenue loss: is it counted as an income for the Centre or for the States?
 
 > 1 C: "GST COMPENSATION: whose income?" · H: 6 s
 
@@ -162,7 +162,7 @@ N036 · Why capital? Because something has left the house, the loan paper or the
 
 > 1 C: "Asset gone, but nothing to repay"
 
-N037 · Loans recovered five hundred, shares sold three hundred, borrowed at home two thousand, borrowed abroad seven hundred. How large are the capital receipts?
+N037 · Loans recovered five hundred crore, shares sold three hundred crore, borrowed at home two thousand crore, borrowed abroad seven hundred crore. How large are the capital receipts?
 
 > 1 C: "Recovered 500 · shares sold 300 · market loans 2,000 · external 700: capital receipts?" · H: 15 s
 
@@ -178,7 +178,7 @@ N040 · Eight hundred.
 
 > 1 C: "800 cr"
 
-N041 · In our budget the borrowing is the largest single line of all, nearly seventeen lakh crore. The largest tax is the income tax.
+N041 · In our budget, borrowing is the largest single receipt line overall at nearly seventeen lakh crore, while among taxes, income tax is the largest.
 
 > 1 C: "Largest single source: BORROWINGS 16.96 lakh crore · largest TAX: income tax"
 
@@ -220,7 +220,7 @@ N050 · So they add these grants to the capital expenditure, and call it effecti
 
 > 1 C: "EFFECTIVE CAPITAL EXPENDITURE = CAPITAL EXPENDITURE + GRANTS for creating capital assets"
 
-N051 · Twelve point two lakh crore in capital spending, and four point nine lakh crore in grants. How much is that together, roughly?
+N051 · With rounded figures of twelve point two lakh crore in capital spending and four point nine lakh crore in grants, how much is that together, roughly?
 
 > 1 C: "12.22 + 4.93 = ?" · H: 12 s
 
@@ -382,7 +382,7 @@ N088 · Loans that come back, and disinvestment.
 
 ## From memory
 
-N089 · Take a clean page, and draw a purse with two openings. What do you write at each of them?
+N089 · Take a clean page, and draw a purse with one opening for money coming in and one for money going out. Which two heads do you write at each opening?
 
 > 1 M: THE PURSE · Article 112 · 1 February → IN, nothing to give back: tax + non-tax = REVENUE → IN, debt or asset gone: borrowing, loans recovered, disinvestment = CAPITAL → OUT, nothing stays: salary, interest = REVENUE → OUT, asset stays or debt falls: CAPITAL · + grants = effective → LAW: Demands, Appropriation Bill, Finance Bill · H: 12 s
 

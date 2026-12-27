@@ -32,7 +32,7 @@ N005 · A-S ten is property, plant and equipment, so land, buildings, machines. 
 
 > 1 C: "AS 10: PROPERTY, PLANT AND EQUIPMENT (old: fixed assets)"
 
-N006 · When is a thing an asset and not simply a cost of the year? If it will help her for years, and if we know what it cost.
+N006 · When is a thing an asset and not simply a cost of the year? If it helps Sankari's business for several years, and if we can measure what it cost.
 
 > 1 C: "ASSET if: FUTURE BENEFIT is probable + COST can be measured"
 
@@ -60,7 +60,7 @@ N012 · Suppose she pays over two years, and pays twenty thousand more for that.
 
 > 1 C: "PAID LATER: the extra = INTEREST, not cost"
 
-N013 · And when the machine is old and stands in the yard for sale? Then it is shown at its book value, meaning what it stands at in the books, or at what she would get for it, whichever is lower.
+N013 · And when the machine is old and stands in the yard for sale? Then it is shown at its book value, meaning its cost minus the wear and tear charged so far, or at what she would get by selling it, whichever is lower.
 
 > 1 C: "RETIRED, held for sale: LOWER of book value and NRV"
 
@@ -106,7 +106,7 @@ N023 · From which day? Not from the day of the loan. Three things must be there
 
 > 1 C: "START: money is SPENT + interest RUNS + WORK goes on, all three"
 
-N024 · If the work stops for a long time, the counting stops too.
+N024 · If the building work stops for a long period, we also stop adding interest to the asset's cost.
 
 > 1 C: "Work STOPS for long → capitalising STOPS"
 
@@ -140,7 +140,7 @@ N031 · No.
 
 ## A-S twenty-six: things you cannot touch
 
-N032 · You can knock on this machine. You cannot knock on a patent. But both can be worth money. A-S twenty-six is for intangible assets, meaning assets that you cannot physically touch.
+N032 · You can knock on this machine. You cannot knock on a patent. But both can be worth money. A-S twenty-six is for intangible assets like patents, brands, and software, meaning assets that you cannot physically touch.
 
 > 1 C: "TANGIBLE: land, machine ↔ INTANGIBLE: PATENT · COPYRIGHT · SOFTWARE · TRADEMARK"
 
@@ -156,7 +156,7 @@ N035 · If two companies join, that is A-S fourteen, amalgamation. The goodwill 
 
 > 1 C: "AS 14, AMALGAMATION: goodwill written off, normally within 5 YEARS"
 
-N036 · And if a big parent company buys control of another company, its subsidiary, that is A-S twenty-one. If it pays more than its share is worth, the goodwill stands in the combined group's balance sheet.
+N036 · And separately, when a big parent company buys control of another company, called its subsidiary, that falls under A-S twenty-one. If the parent pays more than its share is worth, that extra amount is goodwill on the combined group's balance sheet.
 
 > 1 C: "AS 21: price paid − share of equity = GOODWILL in the CONSOLIDATED balance sheet"
 
@@ -194,7 +194,7 @@ N044 · Five.
 
 ## A-S eleven: the euros
 
-N045 · The box came from Germany, and the seller wants five thousand euros, this is A-S eleven, foreign exchange rates. How do we write euros in a book of rupees?
+N045 · The machine came from Germany and the seller wants five thousand euros, which brings us to A-S eleven, foreign exchange rates. How do we write euros in a book of rupees?
 
 > 1 C: "Euros in a RUPEE book"
 
@@ -244,7 +244,7 @@ N056 · The government gives Sankari a subsidy for food machines. That is A-S tw
 
 > 1 C: "AS 12: GOVERNMENT GRANTS"
 
-N057 · Other names for it are subsidy, cash incentive, and duty drawback. A royalty is not a grant.
+N057 · Other names for a government grant are subsidy, cash incentive, and duty drawback, whereas a royalty paid to use someone's brand or patent is not a grant.
 
 > 1 C: "also: SUBSIDY · CASH INCENTIVE · DUTY DRAWBACK · NOT: royalty"
 
@@ -252,7 +252,7 @@ N058 · She may write it only when she is sure of two things. She will fulfil th
 
 > 1 C: "Record when: CONDITIONS will be met + money will be RECEIVED"
 
-N059 · And just to keep the standard numbers straight, if she buys shares or bonds with spare money, that falls under A-S thirteen, investments.
+N059 · And one related standard number to keep in mind: if Sankari parks spare money by buying shares or bonds, that is covered under A-S thirteen, investments.
 
 > 1 C: "AS 13: INVESTMENTS"
 

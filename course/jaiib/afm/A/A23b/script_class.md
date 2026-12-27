@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Take the calendar down from the nail and lay it next to the bill. Marimuthu wants to collect the money three months from today, on the very day, and Zakira says that this is too early.
+N001 · Take the calendar down from the nail and lay it next to the bill of exchange. Marimuthu wants to collect the money three months from today, on the very day, and Zakira says that this is too early.
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026"
 
@@ -36,7 +36,7 @@ N006 · If it says, three months after date, or sixty days after sight, it has a
 
 > 1 C: "a bill or note with a TERM → + 3 DAYS"
 
-N007 · These are the days of grace. So the bill matures on the third day after the day that is written in it.
+N007 · These are the days of grace. So the bill matures on the third day after its stated period ends.
 
 > 1 C: "DAYS OF GRACE: 3"
 
@@ -70,7 +70,7 @@ N014 · After sight means, after he has seen it and accepted it. So you count fr
 
 > 1 C: "AFTER SIGHT → from the date of ACCEPTANCE"
 
-N015 · And if he refuses to accept? Then from the day on which the notary recorded the refusal.
+N015 · And if he refuses to accept? Then from the day on which the notary public, an official witness, recorded the refusal.
 
 > 1 C: "not accepted → from NOTING or PROTEST"
 
@@ -186,7 +186,7 @@ N042 · Do you see the trap? In between lies the fifteenth of August, a holiday.
 
 > 1 C: "15 August lies BEFORE the due date → does not matter"
 
-N043 · Ninety days and three months are not the same. How many days have May, June and July together, counted from the fifteenth to the fifteenth of August? Ninety-two.
+N043 · Ninety days and three months are not the same. How many days are there from the fifteenth of May to the fifteenth of August? Ninety-two.
 
 > 1 C: "90 DAYS ≠ 3 MONTHS (15 May → 15 August = 92 days)"
 
@@ -246,7 +246,7 @@ N056 · The next business day.
 
 ## Days, for the interest
 
-N057 · The due day also tells you for how many days the bank takes its charge. And for this there are two habits of counting.
+N057 · Now, one extra point about bank charges. The due day also tells you for how many days the bank calculates its discount or interest charge, and there are two ways of counting days.
 
 > 1 C: "How many DAYS of interest?"
 

@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Hold the cloth in both hands and wipe the big scale, it is full of rice dust. Isakki's question is still in the air. The book says fifty thousand, and nobody would pay that.
+N001 · Hold the cloth in both hands and wipe the big scale, it is full of rice dust. Isakki asks a sharp question about it. The book says fifty thousand, and nobody would pay that today.
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026"
 
@@ -70,7 +70,7 @@ N014 · False. It does not touch the cash.
 
 ## Which things get it
 
-N015 · Thenmozhi walks through the store with her pencil. The scale, yes. The counter, the cupboard, the delivery van, yes. You can touch them, and they serve for years.
+N015 · Now let us see which assets get depreciation and which ones do not. Thenmozhi walks through the store with her pencil. The scale, yes. The counter, the cupboard, the delivery van, yes. You can touch them, and they serve for years.
 
 > 1 C: "Machine · furniture · vehicle · building: YES"
 
@@ -304,7 +304,7 @@ N070 · In the second way, you do not touch the machine account. It stays at fif
 
 > 1 C: "WAY 2: Depreciation Dr 5,000 → To PROVISION FOR DEPRECIATION (ACCUMULATED DEPRECIATION) 5,000"
 
-N071 · Then the balance sheet shows both. Cost fifty thousand, less five thousand collected so far. The reader sees how old the machine is.
+N071 · Then the balance sheet shows both. Cost fifty thousand, less five thousand accumulated so far. The reader sees how old the machine is.
 
 > 1 C: "Balance sheet: cost 50,000 − accumulated 5,000 = 45,000"
 

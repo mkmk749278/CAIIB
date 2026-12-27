@@ -32,7 +32,7 @@ N005 · First the core. Deposits and loans must stay in the bank itself. It may 
 
 > 1 C: "CORE: only in the BANK ITSELF (section 5(b) of the Banking Regulation Act)"
 
-N006 · Section five b describes the core. And section six is the list of what a bank may do besides.
+N006 · Section five b of the Banking Regulation Act describes the core. And section six is the list of what a bank may do besides.
 
 > 1 C: "SECTION 5(b): core · SECTION 6(1): other permitted business"
 
@@ -52,7 +52,7 @@ N010 · Its own mutual fund. Its own insurance company. Managing a pension fund.
 
 > 1 C: "own MUTUAL FUND · own INSURANCE company · PENSION FUND management"
 
-N011 · Managing the shares of rich people, giving investment advice, and buying shares for customers as a broker.
+N011 · Portfolio management, which means managing the shares of wealthy customers, giving investment advice, and buying shares for customers as a broker.
 
 > 1 C: "PORTFOLIO MANAGEMENT · INVESTMENT ADVICE · BROKING"
 
@@ -64,7 +64,7 @@ N013 · And in old question papers these rules have another name, the Master Dir
 
 > 1 C: "OLD: Master Direction 2016 → NOW: UNDERTAKING OF FINANCIAL SERVICES DIRECTIONS, 2025"
 
-N014 · A depository like NSDL is no para-banking of a bank. It stands for itself.
+N014 · One quick boundary: a depository like NSDL is not a para-banking service of a bank; it is an independent institution.
 
 > 1 C: "NOT para-banking: running a DEPOSITORY such as NSDL, CDSL"
 
@@ -94,7 +94,7 @@ N020 · Through a group company.
 
 ## How much money?
 
-N021 · A bank may not hang its heart on one company. Into any one company it may put at most ten per cent of its capital and reserves.
+N021 · Now let us look at the investment limits. A bank may not put too much money into one company. Into any one company it may put at most ten per cent of its capital and reserves.
 
 > 1 C: "ONE COMPANY: at most 10% of the bank's paid-up CAPITAL and RESERVES"
 
@@ -106,7 +106,7 @@ N023 · Take a bank with eight thousand crore. One company, eight hundred. All t
 
 > 1 C: "Rs 8,000 crore → Rs 800 crore · Rs 1,600 crore"
 
-N024 · Now look from the other side. How much of the company may the bank own? Below twenty per cent it need not ask. From twenty per cent on it must ask the Reserve Bank first.
+N024 · Now look from the other side. How much of the company may the bank own? Below twenty per cent it need not ask. At twenty per cent or more, it must take the Reserve Bank's permission first.
 
 > 1 C: "SHARE IN THE COMPANY: under 20% without RBI's approval · 20% or more: PRIOR APPROVAL"
 
@@ -152,7 +152,7 @@ N034 · Five hundred crore.
 
 ## On which conditions?
 
-N035 · One business, one place. Two companies in the same group should not do the same thing.
+N035 · Next, let us look at the rules for the group and who is eligible. One business, one place. Two companies in the same group should not do the same thing.
 
 > 1 C: "ONE business → only ONE entity in the group"
 
@@ -160,15 +160,15 @@ N036 · And something that is not in the rules at all needs the approval of the 
 
 > 1 C: "NEW kind of business: RBI's PRIOR APPROVAL"
 
-N037 · For the bigger steps the bank must be healthy. Profit in the last three years, and bad loans, net, of not more than three per cent.
+N037 · For the bigger steps the bank must be healthy. Profit in the last three years, and net non-performing assets, that is, net bad loans, of not more than three per cent.
 
 > 1 C: "HEALTHY: PROFIT in 3 years · NET NPA at most 3%"
 
-N038 · And it needs weight. For an insurance company that carries risk, one thousand crore of net worth. We know this from Nagma's bench under the neem.
+N038 · And it needs financial strength. For an insurance company that carries risk, the bank needs one thousand crore of net worth.
 
 > 1 C: "INSURANCE WITH RISK: net worth Rs 1,000 CRORE"
 
-N039 · For selling insurance through a subsidiary, without risk, five hundred. For managing pensions, five hundred must be left.
+N039 · For selling insurance through a subsidiary without risk, five hundred crore of net worth. For managing pensions, five hundred crore of net worth must remain.
 
 > 1 C: "WITHOUT risk: Rs 500 crore · PENSION FUND: Rs 500 crore left after investing"
 

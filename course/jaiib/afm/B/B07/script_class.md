@@ -18,7 +18,7 @@ N002 · My six per cent first, before you two get anything. My money back first,
 
 > 1 C: "FIRST the dividend · FIRST the money back · no vote"
 
-N003 · Two conditions, one renunciation, and a whole section of the Companies Act is explained. After that we climb down a staircase of numbers, from the capital that a company may have to the capital that it really has.
+N003 · Two conditions, one thing she gives up, and a whole section of the Companies Act is explained. After that we climb down a staircase of numbers, from the capital that a company may have to the capital that it really has.
 
 > 1 C: "1 two KINDS of shares · 2 the STAIRCASE of capital · 3 shares with unequal VOTES"
 
@@ -48,7 +48,7 @@ N009 · The kinds of share capital.
 
 > 1 C: "KINDS OF SHARE CAPITAL"
 
-N010 · Sometimes the paper mixes a third thing in. Debentures. That is no share at all, it is a loan. The holder is a creditor and gets interest.
+N010 · Keep those two clear, because sometimes the paper mixes a third thing in: debentures. A debenture is not a share at all, it is a loan, so the holder is a creditor and gets interest.
 
 > 1 C: "DEBENTURE = a LOAN: creditor, INTEREST ≠ share"
 
@@ -170,7 +170,7 @@ N038 · The fourth. A share costs ten rupees, but the company asks for only seve
 
 > 1 C: "4. CALLED-UP CAPITAL: asked for: 7 of 10 → 3,50,000"
 
-N039 · And the fifth. The aunt's neighbour has forgotten to pay ten thousand. These are calls in arrears.
+N039 · And the fifth step is what is actually paid. If the aunt's neighbour has not yet paid ten thousand that was called up, that unpaid amount is called calls in arrears.
 
 > 1 C: "calls in ARREARS 10,000"
 
@@ -270,7 +270,7 @@ N062 · On the stock exchange there is the opposite too. Founders of technology 
 
 > 1 C: "SEBI: SUPERIOR VOTING RIGHTS shares for founders of listed tech companies: 2 : 1 up to 10 : 1"
 
-N063 · Together with their other shares, they too get at most seventy-four per cent.
+N063 · Together with their other shares, they too can hold at most seventy-four per cent of all votes.
 
 > 1 C: "total: maximum 74%"
 
@@ -346,7 +346,7 @@ N080 · Paid-up capital.
 
 > 1 C: "PAID-UP"
 
-N081 · Fourth. Personal, real or nominal, which kind of account is share capital?
+N081 · Fourth, a quick throwback to our earlier lessons: personal, real or nominal, which kind of account is share capital?
 
 > 1 C: "4. SHARE CAPITAL A/c: personal, real or nominal?" · H: 8 s
 

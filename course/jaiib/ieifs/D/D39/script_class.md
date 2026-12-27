@@ -22,7 +22,7 @@ N003 · A REIT has offices and takes rent. An InvIT has roads, power lines, tele
 
 > 1 C: "REIT: OFFICES, rent ↔ INVIT: ROADS · POWER LINES · TOWERS · PIPELINES, tolls and fees"
 
-N004 · And because you know the REIT, half of today is a present. We only look at what is the same, what is different, why the country needs it, and what can go wrong.
+N004 · And because you already know how a REIT works, half of today's class is already done for you. We only look at what is the same, what is different, why the country needs it, and what can go wrong.
 
 > 1 C: "1. Same and different 2. Who does what 3. Why? 4. Two kinds 5. Good and bad 6. Tax"
 
@@ -74,7 +74,7 @@ N015 · SEBI.
 
 ## Who does what?
 
-N016 · The sponsor founds it and brings the first roads. Often it is a building company, or a government body.
+N016 · Now let us look at the people who run an InvIT. The sponsor founds it and brings the first roads. Often it is a building company, or a government body.
 
 > 1 C: "SPONSOR: brings the first projects (builder or government body)"
 
@@ -124,7 +124,7 @@ N027 · The investment manager.
 
 ## Why does the country need it?
 
-N028 · A road needs money for twenty years. Our depositors give us money for two or three. If a bank lends to too many roads, it gets into trouble.
+N028 · Now, why does the country need InvITs? A road needs money for twenty years. Our depositors give us money for two or three. If a bank lends to too many roads, it gets into trouble.
 
 > 1 C: "BANKS: short deposits ↔ ROADS: 20-year loans = MISMATCH"
 
@@ -162,7 +162,7 @@ N036 · Short deposits against long loans.
 
 ## Two kinds
 
-N037 · There are only two kinds, public and private. If an option says hybrid InvIT, it is wrong.
+N037 · Next, let us look at the types of InvITs. There are only two kinds, public and private. If an option says hybrid InvIT, it is wrong.
 
 > 1 C: "PUBLIC · PRIVATE (no "hybrid InvIT")"
 
@@ -174,7 +174,7 @@ N039 · The private one is only for large investors. It may also have roads that
 
 > 1 C: "PRIVATE: large investors only · may hold projects UNDER CONSTRUCTION"
 
-N040 · And by branch there are energy, transport and logistics, and communication. All three are allowed.
+N040 · And by sector, an InvIT can be in energy, transport and logistics, or communication, all three are allowed.
 
 > 1 C: "BRANCHES: ENERGY · TRANSPORT and LOGISTICS · COMMUNICATION"
 
@@ -212,7 +212,7 @@ N048 · What is good? The money comes in steadily, for fifteen or thirty years. 
 
 > 1 C: "GOOD: steady income 15 to 30 years · tolls rise with prices"
 
-N049 · A power line is even calmer than a road. It is paid for being ready, not for each unit.
+N049 · A power line is even calmer than a road. It is paid for keeping the line available, not for each unit of electricity carried.
 
 > 1 C: "POWER LINE: paid for being AVAILABLE → calmer"
 
@@ -224,7 +224,7 @@ N051 · If a new road opens beside it, fewer cars come. And if interest rates ri
 
 > 1 C: "fewer CARS · higher INTEREST · the government may change the FEE"
 
-N052 · And a part of what Ramdin gets is not a gain at all. It is his own money coming back, because loans are being repaid.
+N052 · And a part of what Ramdin gets is not income at all, it is simply his own money coming back as the project repays its debt.
 
 > 1 C: "PAYOUT = interest + dividend + REPAYMENT of loan (your own money back)"
 
@@ -246,7 +246,7 @@ N056 · The power line.
 
 ## And the tax?
 
-N057 · Here again you have it already. A business trust, the income passes through, and Ramdin pays.
+N057 · Taxation also works just like a REIT: it is a business trust, so the income passes through and Ramdin pays the tax.
 
 > 1 C: "BUSINESS TRUST · PASS-THROUGH"
 
@@ -288,7 +288,7 @@ N066 · A REIT.
 
 > 1 C: "REIT"
 
-N067 · An InvIT has two hundred crore to give out. How much must it be at least?
+N067 · An InvIT has two hundred crore to distribute. How much must it pay out at least?
 
 > 1 C: "Rs 200 crore × 90% = ?" · H: 9 s
 

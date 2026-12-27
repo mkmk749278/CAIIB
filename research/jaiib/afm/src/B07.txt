@@ -9,7 +9,7 @@
 ## Opening
 Bring the good chair for the aunt, the one with arms. She has two lakh in the post office, and she has thought about her conditions all night. || JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · Rules as on 31 December 2026
 My six per cent first, before you two get anything. My money back first, if it goes wrong. And leave me alone with your meetings. || FIRST the dividend · FIRST the money back · no vote
-Two conditions, one renunciation, and a whole section of the Companies Act is explained. After that we climb down a staircase of numbers, from the capital that a company may have to the capital that it really has. || 1 two KINDS of shares · 2 the STAIRCASE of capital · 3 shares with unequal VOTES
+Two conditions, one thing she gives up, and a whole section of the Companies Act is explained. After that we climb down a staircase of numbers, from the capital that a company may have to the capital that it really has. || 1 two KINDS of shares · 2 the STAIRCASE of capital · 3 shares with unequal VOTES
 ## Two kinds
 What the aunt wants is a preference share. Preference means, she is served first. Two times. || PREFERENCE SHARES: two preferences
 Each year she gets her fixed dividend first. And when the company is closed, her capital is paid back first. || 1. FIXED DIVIDEND before equity · 2. CAPITAL back before equity, on winding up
@@ -17,7 +17,7 @@ Sankari and Marimuthu take what is left. Perhaps nothing, perhaps a lot. These a
 The law says it in one short sentence. Share capital that is not preference is equity. Section forty-three. || SECTION 43: two kinds: EQUITY · PREFERENCE
 What does section forty-three deal with? || SECTION 43, Companies Act: about? || 7
 The kinds of share capital. || KINDS OF SHARE CAPITAL
-Sometimes the paper mixes a third thing in. Debentures. That is no share at all, it is a loan. The holder is a creditor and gets interest. || DEBENTURE = a LOAN: creditor, INTEREST ≠ share
+Keep those two clear, because sometimes the paper mixes a third thing in: debentures. A debenture is not a share at all, it is a loan, so the holder is a creditor and gets interest. || DEBENTURE = a LOAN: creditor, INTEREST ≠ share
 ## What the aunt should ask
 Not so fast with the pen, aunt. There are kinds of preference shares, and one word can cost you a year's income. || kinds of PREFERENCE shares
 Suppose the monsoon destroys the limes, and there is no profit. Do you get your six per cent for that year later? || a year WITHOUT profit: is the dividend lost?
@@ -49,7 +49,7 @@ No. It has a permission, not a rupee. So never add it into the balance sheet. ||
 The second step. They offer shares for six lakh. The issued capital. || 2. ISSUED CAPITAL: offered: 6 lakh
 The third. People want only five lakh of them. The subscribed capital. || 3. SUBSCRIBED CAPITAL: taken: 5 lakh
 The fourth. A share costs ten rupees, but the company asks for only seven at first. So on five lakh it has called three lakh fifty thousand. || 4. CALLED-UP CAPITAL: asked for: 7 of 10 → 3,50,000
-And the fifth. The aunt's neighbour has forgotten to pay ten thousand. These are calls in arrears. || calls in ARREARS 10,000
+And the fifth step is what is actually paid. If the aunt's neighbour has not yet paid ten thousand that was called up, that unpaid amount is called calls in arrears. || calls in ARREARS 10,000
 So how much is really paid? || 5. PAID-UP CAPITAL = ? || 9
 Three lakh forty thousand. || 3,50,000 − 10,000 = Rs 3,40,000
 Only this last step stands as share capital in the balance sheet. || PAID-UP CAPITAL → BALANCE SHEET
@@ -75,7 +75,7 @@ The rules of the company must allow it, and the shareholders must agree. Is it a
 No, an ordinary one is enough. More than half of the votes. || ORDINARY RESOLUTION
 And shares that exist already cannot be changed into such shares. || existing shares CANNOT be converted
 On the stock exchange there is the opposite too. Founders of technology companies can keep shares with more votes. From two to ten for each normal one. || SEBI: SUPERIOR VOTING RIGHTS shares for founders of listed tech companies: 2 : 1 up to 10 : 1
-Together with their other shares, they too get at most seventy-four per cent. || total: maximum 74%
+Together with their other shares, they too can hold at most seventy-four per cent of all votes. || total: maximum 74%
 What is the highest share of votes that shares with differential rights may have? || DVR shares: maximum voting power? || 7
 Seventy-four per cent. || 74%
 ## Edappal, Tirur Bank
@@ -95,7 +95,7 @@ Second. Where do you find the authorised capital written down? || 2. AUTHORISED 
 In the memorandum of association. || MEMORANDUM OF ASSOCIATION
 Third. Called-up capital minus calls in arrears is what? || 3. CALLED-UP − ARREARS = ? || 6
 Paid-up capital. || PAID-UP
-Fourth. Personal, real or nominal, which kind of account is share capital? || 4. SHARE CAPITAL A/c: personal, real or nominal? || 8
+Fourth, a quick throwback to our earlier lessons: personal, real or nominal, which kind of account is share capital? || 4. SHARE CAPITAL A/c: personal, real or nominal? || 8
 Personal. It stands for the shareholders. || PERSONAL
 Fifth. Which resolution do shares with differential voting rights need? || 5. DVR shares: which resolution? || 6
 An ordinary one. || ORDINARY

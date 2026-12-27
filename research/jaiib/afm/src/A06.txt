@@ -8,14 +8,14 @@
 ===
 ## Opening
 Move up a little on the mat, more people are coming. This is Sunday lunch at Sankari's, and half of the people here sell something to the other half. || JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026
-Marimuthu sells her the limes. Aunt Valliammai leases out her van to her. And last time he asked us a good question. Can the bank trust a price between brother and sister? || Limes from the brother · van from the aunt
+Marimuthu sells her the limes, and Aunt Valliammai leases out her van to her. Last time, Marimuthu asked us a good question. Can the bank trust a price between brother and sister? || Limes from the brother · van from the aunt
 Perhaps the price is fair. But we want to know that they are related. There is a standard exactly for this, and we start with it. || The bank wants to KNOW that they are related
 Then we look at the van, at one share of the profit, at the cash box, and at firms that belong together. Everything on this mat, and nothing is deep. For most of these standards the exam asks for the name and one idea. || RELATED PARTIES · LEASES · PER SHARE · CASH FLOW · GROUPS · the rest: ONE idea each
 ## A-S eighteen: relatives
 This is A-S eighteen, related party disclosures: related parties are people or firms where one can control or steer the other. A parent company and its subsidiary, a director and his wife's firm. || AS 18: RELATED PARTY DISCLOSURES
 If they buy and sell to each other, the company tells it in the notes. || TRANSACTIONS with related parties: disclose
 Now here is where many students go wrong. What if one controls the other, but they had no transactions with each other this year? The name and relationship must still be disclosed. || CONTROL exists: NAME and RELATIONSHIP are disclosed EVEN WITHOUT any transaction
-And it counts for the accounts of one company and for the accounts of the whole group. || for SEPARATE and CONSOLIDATED statements
+And this rule applies both to one company's own accounts and to the whole group's accounts. || for SEPARATE and CONSOLIDATED statements
 What does A-S eighteen deal with? || AS 18? || 6
 Related party disclosures. || RELATED PARTY DISCLOSURES
 A parent company sold nothing to its subsidiary this year. Must the relation still be disclosed? || Control, but no transactions: disclose? || 7
@@ -31,9 +31,9 @@ Finance lease and operating lease. || FINANCE LEASE · OPERATING LEASE
 A machine lasts eight years and is leased for one month. Which kind? || Life 8 years, lease 1 month: which kind? || 7
 Operating lease. || OPERATING LEASE
 ## A-S twenty: one share
-Now suppose Sankari turns her business into a company with ten thousand shares, earning fifty thousand rupees for shareholders, that brings us to A-S twenty, earnings per share. How much falls on one share? || Profit Rs 50,000 · 10,000 equity shares
+Now suppose Sankari turns her business into a company with ten thousand shares and earns fifty thousand rupees for her shareholders. That brings us to A-S twenty, earnings per share. How much falls on one share? || Profit Rs 50,000 · 10,000 equity shares
 Five rupees. This is earnings per share, or E-P-S. || EARNINGS PER SHARE (EPS) = 50,000 ÷ 10,000 = Rs 5
-Two small things. You take only the profit left for ordinary equity shareholders after paying the fixed preference dividend, and if new shares came in mid-year, you average them based on how long they were in place. || Profit AFTER preference dividend ÷ WEIGHTED AVERAGE number of equity shares
+Two small things. First, pay the fixed dividend owed to priority preference shareholders, and take only the profit left for ordinary equity shareholders. If new shares came in mid-year, you take a time-weighted average based on how many months they existed. || Profit AFTER preference dividend ÷ WEIGHTED AVERAGE number of equity shares
 A company shows two such figures. The basic one, and the diluted one. Diluted means we calculate EPS as if everyone holding a right to become a shareholder later, such as through convertible loans or stock options, were already in. || BASIC EPS · DILUTED EPS: as if all possible new shares existed
 More shares, the same profit, so diluted is usually smaller. || DILUTED is usually LOWER
 A company earns nine lakh and pays one lakh to preference shareholders. It has two lakh equity shares. What is the earnings per share? || Profit 9 lakh · preference dividend 1 lakh · 2 lakh shares: EPS? || 14
@@ -53,10 +53,10 @@ A deposit that ends in two months. Is it a cash equivalent? || Deposit, 2 months
 Yes. || YES
 ## Firms that belong together
 The rice is coming, so let us build a big family of firms, like the people on this mat. || How strong is the tie?
-A company controls another one. Then parent and subsidiary make one common statement, as if they were one. That is A-S twenty-one. || CONTROL → SUBSIDIARY → AS 21, CONSOLIDATED statements
+When one company controls another, the parent and subsidiary prepare one consolidated financial statement, as if they were a single firm. That is A-S twenty-one. || CONTROL → SUBSIDIARY → AS 21, CONSOLIDATED statements
 What they sell to each other is taken out, or it would be counted twice. || Sales INSIDE the group are ELIMINATED
 A company has twenty per cent or more of the votes in another. It has a say, but it cannot command. That is an associate, A-S twenty-three. || SIGNIFICANT INFLUENCE, usually 20% or more → ASSOCIATE → AS 23
-And instead of adding every item, it is shown in one single line as the investor's share, called the equity method. || shown by the EQUITY METHOD
+Instead of adding all of the associate's sales and expenses, the investor shows just its share of profit in one single line. That is called the equity method. || shown by the EQUITY METHOD
 Two companies run a third one together. That is a joint venture, A-S twenty-seven. Each takes its own share of every item. || JOINT CONTROL → JOINT VENTURE → AS 27, PROPORTIONATE consolidation
 It has three forms. They share operations, they share assets, or they share a company. || JOINTLY CONTROLLED: OPERATIONS · ASSETS · ENTITIES
 And if two firms become one, that is A-S fourteen, amalgamation. There are two ways. || AS 14: AMALGAMATION, 2 methods
@@ -69,11 +69,11 @@ Pooling of interests. || POOLING OF INTERESTS
 ## Five short ones
 Before the payasam comes, five more, and for each one just one idea. || One idea each
 First, A-S seventeen, segment reporting: a large firm shows its results separately for each business segment, pickles here and papad there. || AS 17, SEGMENT REPORTING: by business and by region
-Next, A-S twenty-two. The tax office counts the profit in one way, and the books in another. Some differences go away again with time, so the tax delayed or adjusted to a later year is called deferred tax. || AS 22, TAXES ON INCOME: TIMING differences → DEFERRED TAX
+Next, A-S twenty-two. The tax office calculates profit in one way, and the company's books in another. When those timing differences even out in later years, the tax shifted to a future year is called deferred tax. || AS 22, TAXES ON INCOME: TIMING differences → DEFERRED TAX
 Next, A-S twenty-four, discontinuing operations. When a part of the business is being closed or sold, the reader must see this part separately. || AS 24, DISCONTINUING OPERATIONS: the closing part is shown separately
-Then A-S twenty-five, interim financial reporting. That means a report in between the annual ones, for example every quarter. Who must give one is said by the law or by the market regulator, not by this standard. || AS 25, INTERIM REPORTING: what it must contain · WHO must publish: law or SEBI
+Then A-S twenty-five, interim financial reporting. That means a report in between the annual ones, for example every quarter. The law or the market regulator decides who must publish an interim report, not this standard. || AS 25, INTERIM REPORTING: what it must contain · WHO must publish: law or SEBI
 Finally, A-S twenty-eight, impairment of assets. Suppose a machine stands in the books at one lakh, but it is really worth only seventy thousand. That drop in value is called impairment. || AS 28, IMPAIRMENT: book value > RECOVERABLE amount
-And what is it really worth? You look at two figures, what you get if you sell it, and what it still earns for you. You take the higher one. || RECOVERABLE AMOUNT = HIGHER of net selling price and VALUE IN USE
+And what is it really worth? You compare two figures: what you would get if you sold it today, and the total money it can still earn over its remaining use. You take whichever is higher. || RECOVERABLE AMOUNT = HIGHER of net selling price and VALUE IN USE
 In the books one lakh. If sold, sixty thousand. In use, seventy thousand. How big is the loss? || Book 1,00,000 · sale 60,000 · in use 70,000: impairment loss? || 14
 Thirty thousand. We compare with seventy, the higher one. || 1,00,000 − 70,000 = Rs 30,000
 Which standard has to do with deferred tax? || Deferred tax: AS? || 6
@@ -107,4 +107,4 @@ Nineteen, leases. || AS 19
 And the empty cash box? || The empty cash box? || 6
 Three, cash flow statements. || AS 3
 On our way out a cousin from Chennai calls after us. In my company we do not use A-S nineteen, he says. We use Ind A-S one hundred and sixteen. || "We use Ind AS 116"
-The same van, but another number and another rule? Take a banana leaf with you, Thenmozhi, aunt Valliammai insists. || Another set of rules for large companies: next
+The same van, but another number and another rule? Take a banana leaf with you before you go, aunt Valliammai insists. || Another set of rules for large companies: next

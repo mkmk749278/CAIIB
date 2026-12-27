@@ -24,7 +24,7 @@ N003 · Goods sold, what did they cost? What did we earn on them? What is left a
 
 ## The cost of what was sold
 
-N004 · Think of her store. In the morning of the first of April there are pickles and limes for eighty thousand. During the year she buys for five lakh twenty thousand.
+N004 · Think of her store. On the morning of the first of April, she has pickles and limes worth eighty thousand. During the year she buys goods worth five lakh twenty thousand.
 
 > 1 C: "opening stock 80,000 · purchases 5,20,000"
 
@@ -64,7 +64,7 @@ N013 · Four lakh twenty thousand.
 
 > 1 C: "Rs 4,20,000"
 
-N014 · In the next one there is a number too much. Opening stock ten thousand, purchases forty thousand, direct expenses five thousand, sales fifty-six thousand, closing stock eighteen thousand.
+N014 · In the next sum, there is one extra number you do not need. Opening stock ten thousand, purchases forty thousand, direct expenses five thousand, sales fifty-six thousand, closing stock eighteen thousand.
 
 > 1 C: "Opening 10,000 · purchases 40,000 · direct expenses 5,000 · sales 56,000 · closing 18,000: COGS?"
 
@@ -226,7 +226,7 @@ N052 · A trader earns ten per cent on cost. His sales are six lakh sixty thousa
 
 > 1 C: "Sales 6,60,000 · profit 10% ON COST"
 
-N053 · Cost is one hundred, sales are one hundred and ten. Divide the sales by one hundred and ten, times one hundred. What do you get?
+N053 · Cost is one hundred, so sales are one hundred and ten. Divide the sales by one hundred and ten, and multiply by one hundred. What do you get?
 
 > 1 C: "6,60,000 ÷ 110 × 100 = ?" · H: 12 s
 
@@ -260,7 +260,7 @@ N060 · One quarter.
 
 ## Backwards
 
-N061 · Sometimes the closing stock is missing. A shop had a fire, and nobody has counted. Opening stock forty thousand, purchases two lakh sixty thousand, direct expenses twenty thousand. The goods sold had cost two lakh seventy thousand.
+N061 · Sometimes the closing stock is missing. A shop had a fire before anyone could count the closing stock. Opening stock forty thousand, purchases two lakh sixty thousand, direct expenses twenty thousand. The goods sold had cost two lakh seventy thousand.
 
 > 1 C: "Opening 40,000 · purchases 2,60,000 · direct expenses 20,000 · COGS 2,70,000 · closing stock = ?"
 
@@ -294,7 +294,7 @@ N068 · Six lakh fifty thousand.
 
 > 1 C: "Rs 6,50,000"
 
-N069 · Hamza has forgotten to count chairs for forty thousand in the closing stock. How big is the true net profit?
+N069 · Hamza forgot to count chairs worth forty thousand in the closing stock. What is the true net profit?
 
 > 1 C: "Closing stock was 40,000 TOO LOW: true net profit?" · H: 11 s
 
@@ -344,7 +344,7 @@ N080 · Seventy thousand.
 
 > 1 C: "Rs 70,000"
 
-N081 · Fifth. Opening stock forty thousand, purchases two lakh sixty thousand, direct expenses twenty thousand, closing stock fifty thousand, sales four lakh. The gross profit?
+N081 · Fifth and last, take it slowly. Opening stock forty thousand, purchases two lakh sixty thousand, direct expenses twenty thousand, closing stock fifty thousand, and sales four lakh. What is the gross profit?
 
 > 1 C: "5. 40,000 + 2,60,000 + 20,000 − 50,000 · sales 4,00,000: gross profit?" · H: 17 s
 

@@ -44,7 +44,7 @@ N008 · It must be on the website by eleven at night on every working day.
 
 > 1 C: "PUBLISHED: by 11 PM every business day (old: 9 PM)"
 
-N009 · For share funds it is rounded to two decimal places. For bond funds and index funds to four.
+N009 · For equity funds it is rounded to two decimal places; for debt funds and index funds, to four.
 
 > 1 C: "DECIMALS: share funds 2 · debt and index funds 4"
 
@@ -194,7 +194,7 @@ N044 · He gets a hundred, then fifty, then forty. Together a hundred and ninety
 
 > 1 C: "100 + 50 + 40 = 190 units for Rs 3,000"
 
-N045 · So on average he paid about fifteen rupees seventy-nine for each. The average of the three prices would be more than eighteen.
+N045 · So on average he paid about fifteen rupees seventy-nine per unit, compared with an average price above eighteen, this benefit is called rupee cost averaging.
 
 > 1 C: "3,000 ÷ 190 = Rs 15.79 ↔ average price 18.33"
 
@@ -202,11 +202,11 @@ N046 · Nisar has one lakh at once, and he is afraid of the market. He puts it i
 
 > 1 C: "SYSTEMATIC TRANSFER PLAN (STP): from one FUND to another"
 
-N047 · This is a systematic transfer plan. Mostly from bonds into shares, inside the same fund company.
+N047 · This is a systematic transfer plan, S-T-P, mostly moving money from debt into equity inside the same fund house.
 
 > 1 C: "STP: same AMC, usually DEBT → EQUITY"
 
-N048 · And Mr Lakhera, who is retired, takes out six thousand every month. A systematic withdrawal plan.
+N048 · And Mr Lakhera, who is retired, takes out six thousand every month, a systematic withdrawal plan, S-W-P.
 
 > 1 C: "SYSTEMATIC WITHDRAWAL PLAN (SWP): money OUT at fixed times"
 
@@ -256,7 +256,7 @@ N059 · Ten thousand became twelve thousand one hundred in two years. Divide the
 
 > 1 C: "12,100 ÷ 10,000 = 1.21"
 
-N060 · Two years, so press the root key once. One point one.
+N060 · For two years, take your calculator and press the square root key once, which gives one point one.
 
 > 1 C: "√1.21 = 1.10"
 
@@ -276,7 +276,7 @@ N064 · Forty per cent.
 
 > 1 C: "2 ÷ 5 = 40%"
 
-N065 · One lakh became one lakh forty-six thousand four hundred and ten in four years. What is the growth rate per year?
+N065 · Use your calculator: one lakh became one lakh forty-six thousand four hundred and ten in four years. What is the growth rate per year?
 
 > 1 C: "1,46,410 ÷ 1,00,000 = 1.4641 · √ √ = ?" · H: 18 s
 

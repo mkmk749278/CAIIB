@@ -110,7 +110,7 @@ N024 · That is why we have prepaid expenses, outstanding expenses and depreciat
 
 > 1 C: "→ PREPAID · OUTSTANDING · DEPRECIATION"
 
-N025 · When does a sale count? You know that from the jars. When the goods have become the buyer's, not when the order comes. This is realisation.
+N025 · When does a sale count? You know that from the jars. When ownership of the goods passes to the buyer, not when the order comes in. This is realisation.
 
 > 1 C: "REALISATION: revenue when EARNED, not when ordered or paid"
 
@@ -118,7 +118,7 @@ N026 · And accrual says, write it when it is earned or owed, even if no cash ha
 
 > 1 C: "ACCRUAL: when EARNED or OWED"
 
-N027 · A firm counts its prepaid and its outstanding expenses at the end of the year. Which concept?
+N027 · A firm adjusts for its prepaid and outstanding expenses at the end of the year. Which concept?
 
 > 1 C: "Prepaid, outstanding expenses: which concept?" · H: 7 s
 
@@ -140,7 +140,7 @@ N031 · Four more habits help the reader. We call them conventions. The first is
 
 > 1 C: "CONSISTENCY: the SAME method every year → comparable"
 
-N032 · If you change, for a good reason, you tell it and show what it changes.
+N032 · If you change the method for a good reason, you must disclose the change and show its effect on the accounts.
 
 > 1 C: "Change: DISCLOSE the effect"
 
@@ -164,7 +164,7 @@ N037 · Alongside those four, there is one more useful idea called substance ove
 
 > 1 C: "SUBSTANCE OVER FORM: the reality, not only the paper"
 
-N038 · So now two groups of three that the exam likes to mix. The assumptions are going concern, consistency, accrual.
+N038 · So now two groups of three that the exam likes to mix. The three fundamental assumptions are going concern, which we will look at next, consistency, and accrual.
 
 > 1 C: "3 ASSUMPTIONS: GOING CONCERN · CONSISTENCY · ACCRUAL"
 
@@ -222,7 +222,7 @@ N051 · If she had to close next month, this floor would be worth nothing. Nobod
 
 > 1 C: "Closing down → SALE values, and it must be DISCLOSED"
 
-N052 · Does it mean that the business makes a profit? No. A firm can lose money for three years and still be a going concern if the lenders stay, and because it is a default assumption, a company has to disclose it only when it is no longer a going concern.
+N052 · Does it mean the business must make a profit? No. A firm can lose money for three years and still be a going concern if the lenders stay. And because it is a default assumption, a company has to disclose it only when it is no longer a going concern.
 
 > 1 C: "Losses for some years: can STILL be a going concern"
 

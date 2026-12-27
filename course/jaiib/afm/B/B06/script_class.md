@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Dry the table first. Then Arul draws three columns on a sheet, and on top he writes three letters. O, for one person. Private. Public.
+N001 · Dry the table first. Then Arul draws three columns on a sheet: One Person Company, Private Company, and Public Company.
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · Rules as on 31 December 2026"
 
@@ -40,7 +40,7 @@ N007 · Those who work there and hold shares are not counted. Even if they have 
 
 > 1 C: "not counted: present and former EMPLOYEES"
 
-N008 · One person company, that is easy.
+N008 · A one person company is easy, just one member, and only one.
 
 > 1 C: "OPC: 1"
 
@@ -70,7 +70,7 @@ N014 · No. The workers do not count.
 
 ## How many directors
 
-N015 · Members own. Directors lead. They sit on the board. Here the numbers are close by, and that is the trap.
+N015 · Members own. Directors lead. They sit on the board. Here the numbers are very close to each other, and that is the trap.
 
 > 1 C: "DIRECTORS: the BOARD"
 
@@ -130,7 +130,7 @@ N028 · There is a word that sounds like small talk, small company. But the law 
 
 > 1 C: "SMALL COMPANY: a legal term"
 
-N029 · A small company saves a lot of paper. So who is small? Two conditions, and both must be met.
+N029 · A small company faces fewer filings and simpler rules under the law. So who counts as small? Two conditions, and both must be met.
 
 > 1 C: "BOTH conditions"
 
@@ -138,7 +138,7 @@ N030 · The paid-up capital is not above ten crore. And the turnover is not abov
 
 > 1 C: "PAID-UP CAPITAL ≤ Rs 10 CRORE and TURNOVER ≤ Rs 100 CRORE"
 
-N031 · These are new. They hold since the first of December, twenty twenty-five. Before that it was four crore and forty crore.
+N031 · These are new limits, in force since the first of December, twenty twenty-five. Before that, it was four crore and forty crore.
 
 > 1 C: "since 1 DECEMBER 2025 · old: 4 crore and 40 crore ✗"
 
@@ -164,7 +164,7 @@ N036 · No. A subsidiary never is.
 
 ## Two become one
 
-N037 · Now Thenmozhi asks something that she has read in the newspaper. Two banks are merged, it said. What is that exactly?
+N037 · That finishes the numbers for one company. Now Thenmozhi asks what happens when two companies join, like two banks merging in the newspaper.
 
 > 1 C: "MERGED: what is that?"
 
@@ -208,7 +208,7 @@ N047 · What do they have then? A holding company and a subsidiary. You know the
 
 > 1 C: "→ HOLDING + SUBSIDIARY"
 
-N048 · And in the books, the accounting standard fourteen deals with amalgamations.
+N048 · And in accounting, Accounting Standard fourteen deals with amalgamations.
 
 > 1 C: "AS 14: AMALGAMATIONS (Ind AS 103)"
 

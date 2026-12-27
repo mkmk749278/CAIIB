@@ -45,8 +45,8 @@ You remember the three kinds of accounts. Real, personal, nominal. Now you see w
 Real and personal accounts live on, in the third box. || REAL and PERSONAL accounts → BALANCE SHEET
 Which kind of account is the trading account itself? || TRADING ACCOUNT itself: which kind? || 7
 Nominal. || NOMINAL
-The order of the assets is not free. A bank begins with cash and ends with buildings. What is money soonest comes first. The order of liquidity. || ORDER OF LIQUIDITY: cash first → BANKS
-A company turns it round. What stays longest comes first. The order of permanence. || ORDER OF PERMANENCE: fixed assets first → COMPANIES
+The order of assets is not random. A bank begins with cash and ends with buildings, whatever turns into cash soonest comes first. That is the order of liquidity. || ORDER OF LIQUIDITY: cash first → BANKS
+A company reverses this order. Whatever stays longest comes first, the order of permanence. || ORDER OF PERMANENCE: fixed assets first → COMPANIES
 Arranging a balance sheet like this is called marshalling. || = MARSHALLING
 A statement in the paper goes, the balance sheet shows assets and liabilities for a period of time. Is this right? || "Balance sheet: for a PERIOD of time": right? || 8
 No. On one single date. || NO: AS ON A DATE
@@ -62,7 +62,7 @@ And suppose a fire burns the store. Such a loss does not come every year. It goe
 ## A small box behind the second
 The net profit is known. And now, who gets it? For this there is a small box behind, the profit and loss appropriation account. || PROFIT & LOSS APPROPRIATION ACCOUNT: who GETS the profit?
 To appropriate means to share out. On the credit side stands what can be shared. This year's net profit, what was left from last year, and money taken out of a reserve. || CREDIT: net profit · balance from last year · amount withdrawn from RESERVES
-On the debit side stands who gets it. The reserves, the shareholders as dividend, and what is kept for next year. || DEBIT: transfer to RESERVES · DIVIDEND · balance carried forward
+On the debit side we show how it is distributed: transfers to reserves, dividends to shareholders, and the balance carried forward to next year. || DEBIT: transfer to RESERVES · DIVIDEND · balance carried forward
 Now a trap. The income tax of this year. Is it sharing out the profit? No. It has to be paid, it is a charge against the profit. So it stands in the profit and loss account. || INCOME TAX of this year = a CHARGE → P&L, not Appropriation
 Everything that must be paid, whether we like it or not, is a charge. What we decide ourselves is an appropriation. || must → CHARGE (P&L) · decide → APPROPRIATION
 A company wants to pay a dividend. Out of which account? || DIVIDEND: out of which account? || 8
@@ -75,11 +75,11 @@ And the Reserve Bank asks for more. At least twenty-five per cent. That is what 
 How much of its net profit must a commercial bank transfer, by the direction of the Reserve Bank? || Commercial bank, RBI direction: at least how much? || 7
 Twenty-five per cent. || 25%
 And a last pair of words. Above the line and below the line. The line is the net profit. || the LINE = net profit
-Every provision and every write-off must stand above it, so that everybody sees how it presses the profit. || PROVISIONS, WRITE-OFFS → ABOVE the line
-If a bank takes money out of a reserve, which it may only do when the Reserve Bank agrees, this stands below it. || taken from RESERVES (with RBI approval) → BELOW the line
+Every provision and every write-off must appear above the line, so that everyone sees how it reduces the profit. || PROVISIONS, WRITE-OFFS → ABOVE the line
+If a bank withdraws money from a reserve, which needs the Reserve Bank's permission, that stands below the line. || taken from RESERVES (with RBI approval) → BELOW the line
 ## Mala, Vazhachal Bank
-Now let us test you with the boxes of a coir mill. At Vazhachal Bank in Mala, Thresiamma reads out, and Kunjali throws. || Vazhachal Bank, Mala
-Octroi on the coconut husks that came to the mill. || OCTROI (city tax) on raw material: which box?
+Now let us test you with the boxes of a coir mill. At Vazhachal Bank in Mala, Thresiamma reads out each item, and Kunjali sorts it into the right box. || Vazhachal Bank, Mala
+Octroi, the entry tax paid on the coconut husks brought into town for the mill. || OCTROI (city tax) on raw material: which box?
 Which box? || Which box? || 6
 Trading. || TRADING
 Commission that the mill received. || COMMISSION RECEIVED

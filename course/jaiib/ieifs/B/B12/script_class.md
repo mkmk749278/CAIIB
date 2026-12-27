@@ -1,6 +1,6 @@
 # B12 · "Three steps down to the river" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 37 of 37 past questions · last two fresh listeners 8 / 8 / 9 / 9 and 8.5 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B6.1 (monetary policy rates: repo, reverse repo, SDF, MSF, Bank Rate, LAF corridor).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module B · May / June 2027 · rules as on 31 December 2026". Policy rates of 4 December 2026.
 - Story: the bathing steps of the Narmada near Itarsi: Mythili, Deshraj, Anusuya; Vikas. Case: Hasdeo Commercial Bank, Korba: Ishwari, Pramod.

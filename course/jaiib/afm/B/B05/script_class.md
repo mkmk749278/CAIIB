@@ -24,7 +24,7 @@ N003 · What changes from glass to glass? Only a few things. Who owns, who pays 
 
 ## Alone and with partners
 
-N004 · Under the first glass is Sankari today. She and her business are one before the law. If the business cannot pay, the bank can take her house.
+N004 · Under the first glass is Sankari today, running the business alone, a sole proprietorship. She and her business are one before the law. If the business cannot pay, the bank can take her house.
 
 > 1 C: "SOLE OWNER: owner = business · UNLIMITED liability"
 
@@ -48,7 +48,7 @@ N009 · Two people are enough. And how many can it be at most?
 
 > 1 C: "PARTNERS: minimum 2 · maximum?" · H: 7 s
 
-N010 · Fifty. The Companies Act allows the government to go up to one hundred, but the rule in force says fifty.
+N010 · Fifty. Even though this is a partnership, the Companies Act gives the government power to cap it up to one hundred, and the rule in force says fifty.
 
 > 1 C: "maximum 50 (Rules of 2014) · ceiling in the Act: 100"
 
@@ -82,11 +82,11 @@ N017 · Marimuthu has become quiet. My house, he asks. Then look under the third
 
 > 1 C: "LIMITED LIABILITY PARTNERSHIP (LLP), Act of 2008"
 
-N018 · Inside, it is like a partnership. They agree among themselves how they work. Towards the outside, it is like a company.
+N018 · Inside, it works like a partnership, they agree among themselves how to run it. To the outside world, it is like a company.
 
 > 1 C: "inside: like a PARTNERSHIP · outside: like a COMPANY"
 
-N019 · It is a person of its own, it lives on when a partner dies, and the partners do not answer with their house.
+N019 · It is a separate legal person, it continues even if a partner dies, and the partners' personal assets like their house stay safe.
 
 > 1 C: "SEPARATE LEGAL ENTITY · lives on · LIMITED liability"
 
@@ -94,7 +94,7 @@ N020 · It must be registered. An ordinary partnership may be registered, but it
 
 > 1 C: "LLP: registration compulsory · partnership firm: optional"
 
-N021 · And its accounts need an audit only when it grows. A turnover above forty lakh, or a contribution of the partners above twenty-five lakh.
+N021 · And its accounts need an audit only when it grows, when yearly turnover goes above forty lakh, or the money the partners put in, their contribution, goes above twenty-five lakh.
 
 > 1 C: "LLP AUDIT: turnover > Rs 40 LAKH or contribution > Rs 25 LAKH"
 
@@ -136,7 +136,7 @@ N030 · There is a price for all this. Every company needs a yearly audit, howev
 
 > 1 C: "EVERY company: statutory AUDIT, whatever its size"
 
-N031 · And which law stands behind it? The Companies Act of twenty thirteen. It says, a company is one that was registered under this act, or under an earlier company law.
+N031 · And which law governs companies? The Companies Act of twenty thirteen. It says, a company is one that was registered under this act, or under an earlier company law.
 
 > 1 C: ""COMPANY" = incorporated under the COMPANIES ACT, 2013 or an earlier company law"
 
@@ -166,7 +166,7 @@ N037 · The British East India Company. So which type was it, by birth?
 
 > 1 C: "EAST INDIA COMPANY by incorporation: which type?" · H: 7 s
 
-N038 · A chartered company. And because its capital came from many people who had put their money together, it is also called a joint-stock company.
+N038 · A chartered company. And because its capital came from many people pooling their money together, it belongs to the broader family called joint-stock companies.
 
 > 1 C: "CHARTERED COMPANY · also a JOINT-STOCK COMPANY"
 
@@ -196,7 +196,7 @@ N044 · The second basis is liability. By shares you know. By guarantee works in
 
 > 1 C: "2. by LIABILITY: LIMITED BY SHARES · LIMITED BY GUARANTEE (members pay a promised sum on winding up) · UNLIMITED"
 
-N045 · This suits clubs and charities. Who wants to start an ordinary business, takes shares.
+N045 · This suits clubs and charities. Anyone starting an ordinary business chooses a company limited by shares.
 
 > 1 C: "guarantee → clubs, non-profit · business → by SHARES"
 
@@ -216,7 +216,7 @@ N049 · And if the government holds at least fifty-one per cent of the capital, 
 
 > 1 C: "GOVERNMENT COMPANY: at least 51% held by Central / State Government(s)"
 
-N050 · Do you see the difference to the State Bank? A government company is registered like any other. A statutory one has its own act.
+N050 · Do you see the difference from the State Bank? A government company is registered like any other. A statutory one has its own act.
 
 > 1 C: "GOVERNMENT company: registered under the Companies Act ↔ STATUTORY: its own Act"
 
@@ -254,7 +254,7 @@ N058 · But who takes over, when this one person dies? That is why a second name
 
 > 1 C: "+ 1 NOMINEE, with written consent, named in the MEMORANDUM"
 
-N059 · Two more. A company that serves a good purpose and shares out no profit, a section eight company. And one that sleeps, because it was made for a project in the future, or did no business for two years. That is a dormant company.
+N059 · Outside those four ways, remember two extra special types. A company that serves a good purpose and shares out no profit is a section eight company. And one that sleeps, made for a future project, or doing no business for two years, is a dormant company.
 
 > 1 C: "SECTION 8: not for profit · DORMANT: future project, or no business for 2 years"
 
