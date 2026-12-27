@@ -74,7 +74,7 @@ N015 · And when? In the month in which the salary is paid.
 
 > 1 C: "at the time of PAYMENT"
 
-N016 · Nearly everything else stands today in a single section, three hundred and ninety-three. In the old law these were dozens of sections.
+N016 · Nearly all other TDS payments are grouped today under a single section, three hundred and ninety-three, whereas the old law had dozens of sections.
 
 > 1 C: "all OTHER payments: SECTION 393"
 
@@ -190,7 +190,7 @@ N043 · And this buyer needs no TAN. He does it perhaps once in his life, so his
 
 > 1 C: "no TAN needed: PAN is enough (old: 194-IA)"
 
-N044 · Cash at the counter. If somebody takes out more than one crore in cash in a year, the bank keeps two per cent of the part above. For a co-operative society the line is three crore.
+N044 · Cash at the counter. If somebody withdraws more than one crore in cash in a year, the bank deducts two per cent, and unlike FD interest, only on the part above one crore. For a co-operative society the limit is three crore.
 
 > 1 C: "CASH WITHDRAWAL: 2% above Rs 1 CRORE · CO-OPERATIVE SOCIETY Rs 3 CRORE (old: 194N)"
 
@@ -224,7 +224,7 @@ N051 · The buyer of a house.
 
 ## The seller who collects
 
-N052 · Now the brother. Here it is not the payer who keeps something back. The seller asks for a little more than the price, and sends that to the government.
+N052 · Now for its brother, Tax Collected at Source, or TCS. Here the payer does not keep anything back; the seller collects a little extra on top of the price and sends it to the government.
 
 > 1 C: "TCS: the SELLER COLLECTS it on top of the PRICE"
 
@@ -248,7 +248,7 @@ N057 · A tour package to a foreign country, two per cent.
 
 > 1 C: "OVERSEAS TOUR PACKAGE: 2%"
 
-N058 · And money sent abroad, above ten lakh in a year. For studies and medical treatment two per cent, for everything else twenty.
+N058 · And for money sent abroad under the Liberalised Remittance Scheme above ten lakh in a year, TCS is two per cent for studies and medical treatment, and twenty per cent for everything else.
 
 > 1 C: "MONEY SENT ABROAD, above Rs 10 LAKH: 2% studies, medical · 20% other"
 
@@ -306,7 +306,7 @@ N071 · By what date must the return for April to June be sent?
 
 > 1 C: "Q1 RETURN: last DATE?" · H: 7 s
 
-N072 · Until the thirty-first of July.
+N072 · By the thirty-first of July.
 
 > 1 C: "31 JULY"
 

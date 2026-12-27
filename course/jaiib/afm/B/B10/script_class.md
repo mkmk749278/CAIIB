@@ -76,7 +76,7 @@ N016 · There is a third, small one. Somebody has paid for a paper that lets him
 
 > 1 C: "+ MONEY RECEIVED AGAINST SHARE WARRANTS"
 
-N017 · Shareholders' funds too, then.
+N017 · So share warrants also go under shareholders' funds.
 
 > 1 C: "→ SHAREHOLDERS' FUNDS"
 
@@ -132,7 +132,7 @@ N029 · Today this line is called property, plant and equipment; until twenty tw
 
 > 1 C: "old name, until 2021: TANGIBLE ASSETS"
 
-N030 · Next, what you cannot touch, but it is worth money. Goodwill, patents, trademarks, software.
+N030 · Next are intangible assets, things you cannot touch, but that are worth money. Goodwill, patents, trademarks, software.
 
 > 1 C: "INTANGIBLE ASSETS: goodwill · patents · trademarks · software"
 
@@ -262,7 +262,7 @@ N060 · The cement company gets interest on a deposit. Does it live from that?
 
 > 1 C: "cement company, INTEREST received: which line?" · H: 7 s
 
-N061 · No. So that is other income. A dividend that it receives is, too.
+N061 · No. So that is other income. A dividend that it receives is other income too.
 
 > 1 C: "OTHER INCOME (interest, dividend)"
 
@@ -400,7 +400,7 @@ N093 · Within twelve months, or within the operating cycle, whichever is longer
 
 > 1 C: "12 MONTHS or OPERATING CYCLE, the LONGER"
 
-N094 · Thenmozhi now finds the cash, at the bottom. But she also finds a small letter behind a name. Limited, it says, and three signatures under it.
+N094 · Thenmozhi now finds the cash, at the bottom. But she also notices a small word after the name. Limited, it says, with three signatures under it.
 
 > 1 C: "three SIGNATURES under the balance sheet"
 

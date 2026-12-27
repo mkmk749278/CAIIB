@@ -1,6 +1,6 @@
 # D34 · "Four rupees left over" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 25 of 25 past questions · last two fresh listeners 8 / 8 / 9.5 / 8.5 and 8.5 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D14.7 to D14.10 (social insurance, bancassurance, Insurance Ombudsman, PMJJBY and PMSBY).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026". RBI (Commercial Banks – Undertaking of Financial Services) Directions, 2025; Insurance Ombudsman Rules, 2017.
 - Story: the enrolment camp under the neem tree at Kesla: Mythili, Deshraj, Anusuya; Nagma. Case: Bhavani River Commercial Bank, Mettupalayam: Kavitha, Joseph.
@@ -288,132 +288,136 @@ N067 · And even a member covered under a group policy can approach the Ombudsma
 
 > 1 C: "Member of a GROUP policy: allowed"
 
-N068 · Up to what sum can the Insurance Ombudsman award?
+N068 · And if the insured person has died, the legal heir or the nominee may complain.
+
+> 1 C: "LEGAL HEIR or NOMINEE: allowed"
+
+N069 · Up to what sum can the Insurance Ombudsman award?
 
 > 1 C: "Ombudsman: up to?" · H: 6 s
 
-N069 · Fifty lakh.
+N070 · Fifty lakh.
 
 > 1 C: "Rs 50 LAKH"
 
-N070 · After how long without an answer may she go to him?
+N071 · After how long without an answer may she go to him?
 
 > 1 C: "No answer: after how long?" · H: 6 s
 
-N071 · After one month.
+N072 · After one month.
 
 > 1 C: "1 MONTH"
 
-N072 · Whom does the award bind?
+N073 · Whom does the award bind?
 
 > 1 C: "Award binds?" · H: 6 s
 
-N073 · The insurance company.
+N074 · The insurance company.
 
 > 1 C: "THE INSURER"
 
 ## Mettupalayam, Bhavani River Commercial Bank
 
-N074 · Now let us test it at another camp. In Mettupalayam, Joseph has four cases for Kavitha at the table of Bhavani River Commercial Bank.
+N075 · Now let us test it at another camp. In Mettupalayam, Joseph has four cases for Kavitha at the table of Bhavani River Commercial Bank.
 
 > 1 C: "Bhavani River Commercial Bank, Mettupalayam"
 
-N075 · A woman of fifty-two wants the life scheme. She was never in it. Possible?
+N076 · A woman of fifty-two wants the life scheme. She was never in it. Possible?
 
 > 1 C: "Age 52, new to PMJJBY: possible?" · H: 7 s
 
-N076 · No, only up to fifty.
+N077 · No, only up to fifty.
 
 > 1 C: "NO: join up to 50"
 
-N077 · A man was in both schemes and died in a bus accident. How much does his family get?
+N078 · A man was in both schemes and died in a bus accident. How much does his family get?
 
 > 1 C: "Both schemes, bus accident: total?" · H: 9 s
 
-N078 · Four lakh.
+N079 · Four lakh.
 
 > 1 C: "2 + 2 = Rs 4 LAKH"
 
-N079 · A man joined the life scheme for the first time and died of fever after twelve days. Does it pay?
+N080 · A man joined the life scheme for the first time and died of fever after twelve days. Does it pay?
 
 > 1 C: "Joined 12 days ago, died of fever: paid?" · H: 8 s
 
-N080 · No, not within the first thirty days.
+N081 · No, not within the first thirty days.
 
 > 1 C: "NO: 30 DAYS"
 
-N081 · A farmer insures cotton, a commercial crop, for two lakh. How much does he pay at most?
+N082 · A farmer insures cotton, a commercial crop, for two lakh. How much does he pay at most?
 
 > 1 C: "Commercial crop, Rs 2 lakh × 5% = ?" · H: 11 s
 
-N082 · Ten thousand rupees.
+N083 · Ten thousand rupees.
 
 > 1 C: "Rs 10,000"
 
 ## Five questions, the way the paper asks them
 
-N083 · The queue is short now, so five quick ones. First. Under the accident scheme, a partial disability brings one and a half lakh. True?
+N084 · The queue is short now, so five quick ones. First. Under the accident scheme, a partial disability brings one and a half lakh. True?
 
 > 1 C: "1. PMSBY partial disability: Rs 1.5 lakh? True?" · H: 7 s
 
-N084 · False, it is one lakh.
+N085 · False, it is one lakh.
 
 > 1 C: "FALSE: Rs 1 LAKH"
 
-N085 · Second. On which date do both schemes start their year?
+N086 · Second. On which date do both schemes start their year?
 
 > 1 C: "2. Year starts on?" · H: 6 s
 
-N086 · On the first of June.
+N087 · On the first of June.
 
 > 1 C: "1 JUNE"
 
-N087 · Third. How long does the ombudsman have to pass an award?
+N088 · Third. How long does the ombudsman have to pass an award?
 
 > 1 C: "3. Award within?" · H: 6 s
 
-N088 · Three months.
+N089 · Three months.
 
 > 1 C: "3 MONTHS"
 
-N089 · Fourth. What is it called when a bank sells insurance for a company?
+N090 · Fourth. What is it called when a bank sells insurance for a company?
 
 > 1 C: "4. Bank sells insurance: called?" · H: 6 s
 
-N090 · Bancassurance.
+N091 · Bancassurance.
 
 > 1 C: "BANCASSURANCE"
 
-N091 · Fifth. A kharif crop. What does the farmer pay at most?
+N092 · Fifth. A kharif crop. What does the farmer pay at most?
 
 > 1 C: "5. Kharif: at most?" · H: 6 s
 
-N092 · Two per cent.
+N093 · Two per cent.
 
 > 1 C: "2%"
 
 ## From memory
 
-N093 · Close your eyes, the wind does not mind. Which three numbers belong to the life scheme?
+N094 · Close your eyes, the wind does not mind. Which three numbers belong to the life scheme?
 
 > 1 M: LIFE (PMJJBY): 436 · join 50, stay 55 · 2 lakh any cause · 30 days → ACCIDENT (PMSBY): 20 · 70 · 2 lakh / 1 lakh → PM-JAY 5 lakh · CROP 2, 1.5, 5% → BANCASSURANCE: France, voluntary, 1,000 crore → OMBUDSMAN: 1 month, 1 year, 50 lakh, 3 months · H: 13 s
 
-N094 · Four hundred and thirty-six rupees, up to fifty to join, two lakh.
+N095 · Four hundred and thirty-six rupees, up to fifty to join, two lakh.
 
 > 1 C: "Rs 436 · 50 · Rs 2 LAKH"
 
-N095 · And the accident scheme?
+N096 · And the accident scheme?
 
 > 1 C: "PMSBY: three numbers?" · H: 9 s
 
-N096 · Twenty rupees, up to seventy, two lakh.
+N097 · Twenty rupees, up to seventy, two lakh.
 
 > 1 C: "Rs 20 · 70 · Rs 2 LAKH"
 
-N097 · Nagma signs, and she smiles for the first time today. And then Asif says, and if I do not die at all? If I simply grow old?
+N098 · Nagma signs, and she smiles for the first time today. And then Asif says, and if I do not die at all? If I simply grow old?
 
 > 1 C: "And if he grows old?"
 
-N098 · That is a good trouble to have, but it costs money every month. His helper in the workshop asks the same, and he has a paper with twelve digits on it. Mind the loose branch when you go.
+N099 · That is a good trouble to have, but it costs money every month. His helper in the workshop asks the same, and he has a paper with twelve digits on it. Mind the loose branch when you go.
 
 > 1 C: "Living long costs money · a number with 12 digits"

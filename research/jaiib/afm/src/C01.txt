@@ -17,13 +17,13 @@ The shop and she are one person. If the shop cannot pay, her house and her gold 
 Sometimes the exam paper lists a sole banker alongside sole trader and partnership. Does a sole banker exist as a form of business? || "SOLE BANKER": a form of business? || 6
 No. A sole trader does, a sole banker does not. || NO: SOLE TRADER exists, SOLE BANKER does not
 Next to it is the family's board. A Hindu undivided family can run a business too. Nobody signs a contract for it, you are born into it. Hindu law governs it. || 2. HINDU UNDIVIDED FAMILY (HUF): by HINDU LAW, not by contract
-The oldest leads it, the karta. He answers with everything that he has. The others, the coparceners, only with their share in the family business. || KARTA: UNLIMITED liability · COPARCENERS: limited to their SHARE
+The oldest member leads it, the karta, and he is personally liable with everything he owns. The others, the coparceners, are liable only up to their share in the family business. || KARTA: UNLIMITED liability · COPARCENERS: limited to their SHARE
 There is no contract behind it, only the family law of the Hindus, with its two schools, Mitakshara and Dayabhaga. || HINDU LAW: MITAKSHARA · DAYABHAGA
 In the family business, whose own house is in danger? || HUF debts: whose PRIVATE property? || 6
 The house of the karta. || the KARTA's
 ## The board of two
 Sankari and Brother, reads Marimuthu, and he likes it. A partnership. || 3. PARTNERSHIP: Act of 1932
-The act says, persons have agreed to share the profits of a business, and it is run by all, or by one of them for all. || AGREED to SHARE PROFITS of a business carried on by ALL, or any of them ACTING FOR ALL
+The act says persons have agreed to share the profits of a business carried on by all, or any of them acting for all. || AGREED to SHARE PROFITS of a business carried on by ALL, or any of them ACTING FOR ALL
 Remember the last three words, acting for all, in exam terms, mutual agency. That is the real test of a partner, because a manager may also get a share of the profit and still not be a partner. || the true test: MUTUAL AGENCY, not only a share of profit
 And the debts? Each partner owes them together with the others, and each one owes them alone. Jointly and severally. || liability: JOINT and SEVERAL, UNLIMITED
 So the bank can take the whole amount from one single partner. Marimuthu puts the board down again. || the bank may claim ALL from ONE partner
@@ -53,7 +53,7 @@ A public company needs seven, and has no limit. || PUBLIC: minimum 7 · NO maxim
 And beware. If a public company owns a private one, the law treats the small one as public too. || subsidiary of a PUBLIC company = deemed PUBLIC
 Now, what if Sankari wants a company all by herself without a second member? Can the law allow that? || a company with ONE member? || 6
 Yes, a one person company, which sits on the same private-company board because in law it is a private company. || 6. ONE PERSON COMPANY (OPC) = a PRIVATE company
-Somebody must stand ready if she dies, so she names a person in writing, a nominee, and that person agrees. || NOMINEE with written consent
+Someone must step in if she dies, so she names a nominee in writing, with that person's consent. || NOMINEE with written consent
 Isn't that the same as her shop today? No. Her shop is Sankari herself. The one person company is somebody else, even if she alone owns it. || OPC ≠ SOLE PROPRIETORSHIP: the OPC is a separate legal person
 How many members does a public company need at least? || PUBLIC COMPANY: minimum members? || 6
 Seven. || 7
@@ -88,7 +88,7 @@ Some honey collectors want to form a cooperative society with eight adults. || C
 Enough? || Enough? || 6
 No. At least ten. || NO: 10
 ## Five questions, the way the paper asks them
-The paint is drying, and we use the time. First. Which one is not a form of business, a firm, an LLP, a sole banker, a private company? || 1. Firm · LLP · SOLE BANKER · private company: which is NOT a form? || 7
+While the paint dries, let us do five quick questions. First. Which one is not a form of business, a firm, an LLP, a sole banker, a private company? || 1. Firm · LLP · SOLE BANKER · private company: which is NOT a form? || 7
 The sole banker. || SOLE BANKER
 Second. Who manages the business of a Hindu undivided family? || 2. HUF: who MANAGES it? || 6
 The karta. || KARTA
@@ -100,7 +100,7 @@ Fifth. When can a business last in the long run? || 5. A business LASTS when? ||
 When its return is higher than its cost of capital. || RETURN > COST OF CAPITAL
 ## From memory
 Look at the seven boards once more, with half-closed eyes. || M: NOT separate persons: SOLE TRADER · HUF (karta unlimited) · PARTNERSHIP (max 50, joint and several, state registrar) → SEPARATE persons: LLP (min 2, no max, 120 days, MCA) · PRIVATE 2 to 200 · PUBLIC from 7 · OPC (nominee) · CO-OPERATIVE (10 adults, one vote each) → lasts: return > cost of capital
-Partnership at most, private company at most, public company at least, cooperative at least. What are the four numbers? || PARTNERSHIP max · PRIVATE max · PUBLIC min · CO-OPERATIVE min? || 13
+Maximum partners in a partnership, maximum members in a private company, minimum in a public company, and minimum in a cooperative. What are the four numbers? || PARTNERSHIP max · PRIVATE max · PUBLIC min · CO-OPERATIVE min? || 13
 Fifty, two hundred, seven, ten. || 50 · 200 · 7 · 10
 And what is the real test of a partnership? || true test of a PARTNERSHIP? || 7
 That each one acts for all. Mutual agency. || MUTUAL AGENCY

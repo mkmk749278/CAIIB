@@ -9,7 +9,7 @@
 ## Opening
 Muthammal has a cow, and every morning ten litres of milk. From them she makes cream, and what is left is thin milk. She sells both. And now tell me, what did the cream cost her? || 10 LITRES of MILK → CREAM + THIN MILK: what did the CREAM cost?
 You cannot feed the cow only for the cream. The grass was for both. That is the riddle of today. || one COST for BOTH
-First we share such a cost fairly. Then we look at things that just fall off at the side. Then we count a bus, where nothing is made at all. And at the end you choose the right way for every trade. || JOINT → BY-PRODUCTS → SERVICES → CHOOSE
+First we share such a cost fairly. Then we look at things that just fall off at the side. Then we work out the cost of running a bus, where nothing is made at all. And at the end you choose the right way for every trade. || JOINT → BY-PRODUCTS → SERVICES → CHOOSE
 ## Two products of equal rank
 From crude oil come petrol, diesel and aircraft fuel. All of them are valuable, and none comes without the other. These are joint products. || JOINT PRODUCTS: SEVERAL, similar VALUE, from ONE process
 Up to a certain point they swim in one tank. There they part. This is the split-off point. || SPLIT-OFF POINT: here they part
@@ -24,14 +24,14 @@ The split-off point. || SPLIT-OFF POINT
 ## Sell now, or work on?
 Muthammal could turn the cream into butter. Then it brings five hundred and fifty instead of four hundred, but the work costs ninety. Should she? || CREAM 400 → BUTTER 550, WORK 90: do it? || 13
 Yes. One hundred and fifty more comes in, and only ninety goes out. || + 150 > 90 → YES
-And the two hundred and forty rupees of joint cost? They play no part here. They are spent, whatever she does. || JOINT COST: SUNK, does NOT count
+And the two hundred and forty rupees of joint cost? They play no part here. They are already spent, a sunk cost, whatever she does. || JOINT COST: SUNK, does NOT count
 So only one thing is compared. What comes in additionally, and what goes out additionally. || only EXTRA INCOME ↔ EXTRA COST
 If the butter brought only four hundred and sixty, with the same work of ninety. What then? || BUTTER 460, WORK 90: ? || 10
 Then she sells the cream. || + 60 < 90 → SELL the CREAM
 ## Things that fall off at the side
 Now to the sugar mill. It wants sugar. But at the side, molasses runs out, a dark syrup, and nobody can prevent it. Compared with sugar it is worth little. That is a by-product. || BY-PRODUCT: small VALUE, comes along by itself · MOLASSES
 Sawdust in the saw mill, glycerine in the soap factory. || SAWDUST · GLYCERINE · BAGASSE
-What makes the difference to a joint product? The value. || JOINT: similar VALUE ↔ BY-PRODUCT: small VALUE
+What separates a by-product from a joint product? The value. || JOINT: similar VALUE ↔ BY-PRODUCT: small VALUE
 And we do not take great trouble with it. What it brings, after its own costs, is simply taken off the cost of the main product. || its NET VALUE → REDUCES the cost of the MAIN PRODUCT
 Or it is written into the profit and loss account as other income. || or: OTHER INCOME
 The sugar cost ten lakh. The molasses brings sixty thousand, and twenty thousand goes for transport. What does the sugar cost then? || SUGAR 10,00,000 · MOLASSES 60,000 − 20,000: COST of SUGAR? || 14
@@ -87,7 +87,7 @@ A taxi company spent ninety thousand rupees and drove six thousand kilometres. T
 Fifteen rupees. || Rs 15
 An oil mill gets oil and oil cake from groundnuts. The joint cost is eighty thousand. The oil brings ninety thousand, and the cake thirty thousand. How much does the oil carry? || JOINT 80,000 · OIL 90,000 · CAKE 30,000: OIL carries ? || 14
 Sixty thousand rupees. Three quarters. || 80,000 × 90 ÷ 120 = Rs 60,000
-A man who puts together electric scooters from bought and own parts. Which costing? || SCOOTERS, assembled: ? || 7
+A man who assembles electric scooters from bought parts and parts he makes himself. Which costing? || SCOOTERS, assembled: ? || 7
 Multiple costing. || MULTIPLE COSTING
 ## Five questions, the way the paper asks them
 The market bell rings, and we take five questions, the way the paper asks them. First. Which costing is for buses, hotels and hospitals? || 1. BUS · HOTEL · HOSPITAL: ? || 6

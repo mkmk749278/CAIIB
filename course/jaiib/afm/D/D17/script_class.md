@@ -152,7 +152,7 @@ N034 · Contribution.
 
 ## Costs that are half and half
 
-N035 · An electricity bill has a fixed charge, and then so much for each unit. It is neither fixed nor variable.
+N035 · An electricity bill has a fixed charge, and then a charge for each unit. It is neither fixed nor variable; it is a semi-variable cost.
 
 > 1 C: "ELECTRICITY: FIXED CHARGE + per UNIT"
 
@@ -214,7 +214,7 @@ N049 · The mango. In one hour it brings one hundred rupees, and the lemon only 
 
 > 1 C: "per HOUR: MANGO 5 × 20 = 100 · LEMON 3 × 24 = 72"
 
-N050 · So not the contribution per jar counts, but the contribution per scarce hour.
+N050 · So it is not the contribution per jar that counts, but the contribution per scarce hour.
 
 > 1 C: "CONTRIBUTION per unit of the KEY FACTOR"
 
@@ -294,7 +294,7 @@ N068 · Fixed cost twelve thousand, price twelve rupees, variable cost nine. The
 
 > 1 C: "FIXED 12,000 · PRICE 12 · VARIABLE 9: P/V?" · H: 12 s
 
-N069 · Twenty-five per cent. And the twelve thousand were only there to confuse you.
+N069 · Twenty-five per cent. And the twelve thousand was only there to confuse you.
 
 > 1 C: "3 ÷ 12 = 25% · FIXED COST plays NO part"
 

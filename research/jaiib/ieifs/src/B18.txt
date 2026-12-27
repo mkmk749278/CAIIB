@@ -23,7 +23,7 @@ On the first of February. || 1 FEBRUARY
 ## Three boxes
 Where does the money lie? There are three boxes. Into the first goes nearly everything, taxes and loans. It is the Consolidated Fund of India. || 1. CONSOLIDATED FUND OF INDIA (Article 266): taxes, loans
 Nobody may take a rupee from it unless Parliament has allowed it by a law. || Out only with a LAW passed by Parliament
-In the second box lies money that does not belong to the government. It only keeps it, like the provident fund of its staff. This is the Public Account. || 2. PUBLIC ACCOUNT (Article 266): money held in trust, provident funds
+The second box holds money that does not belong to the government, it only keeps it in trust, like the provident fund of its staff. This is the Public Account. || 2. PUBLIC ACCOUNT (Article 266): money held in trust, provident funds
 The third is small, and for the day when the house is on fire. A cyclone does not wait for Parliament. It is the Contingency Fund, and it is in the hands of the President. || 3. CONTINGENCY FUND (Article 267): emergencies, with the President
 Money for a sudden flood, before Parliament can meet. From which box? || Sudden flood: which fund? || 6
 From the Contingency Fund. || CONTINGENCY FUND
@@ -46,7 +46,7 @@ One constitutional rule closes our tax section: under Article two hundred and si
 And if it must be given back, or if something was sold for it? Then it is a capital receipt. || CAPITAL RECEIPT: creates a debt, or an asset leaves
 The largest is borrowing. The government gets it today, and must pay it back tomorrow. || BORROWINGS: must be repaid = DEBT receipt
 Two others are capital, and still no debt. A State pays back an old loan. And the government sells its shares in a company, which is called disinvestment. || NON-DEBT capital receipts: RECOVERY OF LOANS · DISINVESTMENT
-Why capital? Because something has left the house, the loan paper or the shares. Why no debt? Because nobody can ask for it back. || Asset gone, but nothing to repay
+ || Asset gone, but nothing to repay
 Loans recovered five hundred crore, shares sold three hundred crore, borrowed at home two thousand crore, borrowed abroad seven hundred crore. How large are the capital receipts? || Recovered 500 · shares sold 300 · market loans 2,000 · external 700: capital receipts? || 15
 All four together, three thousand five hundred crore. || 3,500 cr
 And how much of it is not debt? || Of it, NON-DEBT? || 8
@@ -76,7 +76,7 @@ The box opens with which bill, the Finance Bill or the Appropriation Bill? || Mo
 The Appropriation Bill. || APPROPRIATION BILL
 ## What is gone
 Before we practise, two old budget practices are now gone. Nathu's father sold tea at the station for forty years, and he still asks when the railway budget comes, because it does not come separately any more. || The old RAILWAY BUDGET
-From nineteen twenty-four the railway had its own budget. It was only a custom, no law asked for it. Since twenty seventeen it is one part of the big one. || Separate since 1924 (a convention) → MERGED from 2017-18
+From nineteen twenty-four, the railways had their own budget. It was only a custom, not required by law, and since twenty seventeen it has been merged into the main Union Budget. || Separate since 1924 (a convention) → MERGED from 2017-18
 Before the merger, the railways sent Parliament sixteen separate Demands for Grants; now they send just one. || Demands for Grants of Railways: 16 → 1
 And a second thing is gone. Expenditure used to be split into Plan and Non-Plan. || PLAN and NON-PLAN expenditure
 Plan was for schemes, and Non-Plan was for what runs anyway, salaries and pensions. That sounds clean, but look at a school. The building was Plan, and that was good. The teacher was Non-Plan, and so he was called a waste. || School building = Plan · teacher's salary = Non-Plan
@@ -102,7 +102,7 @@ Third. When was the railway budget merged? || 3. Railway Budget merged from? || 
 From the twenty seventeen to eighteen budget. || 2017-18
 Fourth. Salaries, pensions, a new airport, normal running of an office. Which one is not revenue expenditure? || 4. Salaries · pensions · new airport · running an office: NOT revenue? || 8
 The new airport. || NEW AIRPORT = capital
-Fifth. Which two capital receipts are no debt? || 5. Two NON-DEBT capital receipts? || 8
+Fifth. Which two capital receipts are non-debt? || 5. Two NON-DEBT capital receipts? || 8
 Loans that come back, and disinvestment. || RECOVERY OF LOANS · DISINVESTMENT
 ## From memory
 Take a clean page, and draw a purse with one opening for money coming in and one for money going out. Which two heads do you write at each opening? || M: THE PURSE · Article 112 · 1 February → IN, nothing to give back: tax + non-tax = REVENUE → IN, debt or asset gone: borrowing, loans recovered, disinvestment = CAPITAL → OUT, nothing stays: salary, interest = REVENUE → OUT, asset stays or debt falls: CAPITAL · + grants = effective → LAW: Demands, Appropriation Bill, Finance Bill || 12

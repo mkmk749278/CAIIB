@@ -8,14 +8,14 @@
 ===
 ## Opening
 Five hundred jars sold this month, two hundred more than she needs for the rent. The monsoon is coming, and in the rain fewer guests come to Kuttalam. || SOLD 500 · BREAK-EVEN 300 · RAIN coming
-How bad may the month be, asks Sankari, before I must pay from my savings? || how BAD may it get?
+How much can sales drop this month, asks Sankari, before I have to pay from my savings? || how BAD may it get?
 Two hundred jars. This distance has a name, and every banker likes it, because it tells how safe a customer sleeps. || 500 − 300 = 200: her SAFETY
 First we look at the profit from all sides. Then at what happens with two products. And then at this safety. || PROFIT → 2 PRODUCTS → MARGIN OF SAFETY
 ## Cost, volume, profit
-You have already used it for two classes without its name. How do cost, volume and profit hang together? This is cost-volume-profit analysis, in short CVP. || COST-VOLUME-PROFIT ANALYSIS, CVP
+You have already used it for two classes without its name. How do cost, volume, and profit affect each other? This is cost-volume-profit analysis, or CVP. || COST-VOLUME-PROFIT ANALYSIS, CVP
 You turn one wheel, the price, the number, the cost of a jar, the rent, or the mixture, and look what happens to the profit. || PRICE · VOLUME · VARIABLE COST · FIXED COST · MIX → PROFIT
 Break-even analysis is a part of it. So is the P/V ratio, and also the margin of safety of today. || parts: BREAK-EVEN · P/V RATIO · MARGIN OF SAFETY
-It stands on the same assumptions. Costs are cut clean into fixed and variable, price and cost per piece stay, and what is made is sold. || ASSUMPTIONS: as at BREAK-EVEN
+It rests on the same assumptions: costs split cleanly into fixed and variable, selling price and unit cost stay constant, and everything made is sold. || ASSUMPTIONS: as at BREAK-EVEN
 Demand, price, cost of the goods, satisfied staff. Which of these does not act directly on the profit? || DEMAND · PRICE · COST · STAFF SATISFACTION: not DIRECTLY? || 9
 Satisfied staff. They act only indirectly. || STAFF SATISFACTION: only INDIRECT
 Which analysis is a part of CVP, break-even analysis or trend analysis? || part of CVP: ? || 6
@@ -28,7 +28,7 @@ In the exam book this result has a longer name. It is the profit before interest
 Now one from the paper. Fixed cost one lakh, variable cost one hundred and twenty, price one hundred and sixty, and three thousand five hundred pieces sold. Profit or loss? || FIXED 1,00,000 · 120 → 160 · 3,500 PIECES: ? || 17
 A profit of forty thousand. || 40 × 3,500 = 1,40,000 − 1,00,000 = Rs 40,000
 The trap is to forget the fixed cost and to answer one lakh forty thousand. || 1,40,000 = only CONTRIBUTION
-And with the ratio it is even shorter. Sales five lakh, ratio thirty per cent, fixed cost ninety thousand. The profit? || SALES × P/V − FIXED COST: 5,00,000 × 30% − 90,000 = ? || 14
+And with the P/V ratio it is even shorter. Sales five lakh, P/V ratio thirty per cent, fixed cost ninety thousand. What is the profit? || SALES × P/V − FIXED COST: 5,00,000 × 30% − 90,000 = ? || 14
 Sixty thousand rupees. || 1,50,000 − 90,000 = Rs 60,000
 ## With the tax man at the table
 Sometimes the question ends with a tax rate. Then you go one step more. || with TAX: 1 STEP more
@@ -36,7 +36,7 @@ Sales five lakh, variable cost three lakh, fixed cost one lakh, and tax of thirt
 One lakh rupees. || PROFIT BEFORE TAX = Rs 1,00,000
 And after tax? || × 70% = ? || 7
 Seventy thousand. || PROFIT AFTER TAX = Rs 70,000
-Now the hard direction. Somebody wants thirty-five thousand after tax, and the tax is thirty per cent. How much must he earn before tax? || AFTER TAX 35,000, TAX 30%: BEFORE? || 14
+Now the hard direction: to go from after-tax profit to before-tax profit, you divide by one minus the tax rate. Somebody wants thirty-five thousand after tax, and the tax is thirty per cent. How much must he earn before tax? || AFTER TAX 35,000, TAX 30%: BEFORE? || 14
 Fifty thousand. You divide by seventy per cent. || 35,000 ÷ 0.70 = Rs 50,000
 And then this fifty thousand goes on top of the fixed cost, as you already know. || → (FIXED COST + 50,000) ÷ P/V
 ## How many for a wish?
@@ -47,10 +47,10 @@ And now read carefully. The total variable cost is eighty thousand, the fixed co
 One thousand four hundred. Here the variable cost is given as a total. So you simply add all three, and divide by the price. || 1,40,000 ÷ 100 = 1,400
 So look first. Is the variable cost per piece, or in total? || VARIABLE COST: per UNIT or TOTAL?
 ## Two products in one kitchen
-Sankari also makes lemon pickle. It has a ratio of thirty per cent, and the mango pickle one of forty. || MANGO P/V 40% · LEMON 30%
+Now what happens when a business has two products? Sankari also makes lemon pickle with a P/V ratio of thirty per cent, while mango pickle has a P/V ratio of forty per cent. || MANGO P/V 40% · LEMON 30%
 With one product a formula is enough. With two you need the average of both ratios, weighted by the sales. || 2 PRODUCTS: WEIGHTED AVERAGE P/V
 Twenty thousand rupees of mango and ten thousand of lemon. What is the contribution of both together? || 20,000 × 40% + 10,000 × 30% = ? || 13
-Eleven thousand rupees. || 8,000 + 3,000 = Rs 11,000
+Eleven thousand rupees, eight thousand from mango and three thousand from lemon. || 8,000 + 3,000 = Rs 11,000
 On sales of thirty thousand that is nearly thirty-seven per cent. || 11,000 ÷ 30,000 = 36.67%
 If the guests buy more mango and less lemon, what happens to this average? || more MANGO: AVERAGE P/V? || 7
 It rises. And so the break-even point falls, although she does not sell one rupee more. || P/V ↑ → BREAK-EVEN ↓, with the SAME SALES
@@ -64,16 +64,16 @@ Forty per cent. So her sales may fall by forty per cent before she makes a loss.
 You always divide by the sales, not by the break-even point. That is the trap in nearly every one of these questions. || ÷ SALES, not ÷ BREAK-EVEN
 Sales seven hundred and fifty, break-even point five hundred. The margin of safety, and in per cent? || SALES 750 · BREAK-EVEN 500: MARGIN? %? || 13
 Two hundred and fifty. One third, so thirty-three point three three per cent. || 250 · 33.33%
-Sales two hundred and ten lakh, break-even ninety lakh. How many per cent? || SALES 210 · BREAK-EVEN 90: %? || 14
+Sales are two hundred and ten lakh, and break-even sales are ninety lakh. What is the margin of safety percentage? || SALES 210 · BREAK-EVEN 90: %? || 14
 Fifty-seven point one four. || 120 ÷ 210 = 57.14%
-And one hundred and ten lakh, with seventy lakh? || SALES 110 · BREAK-EVEN 70: %? || 13
+And with sales of one hundred and ten lakh and break-even sales of seventy lakh, what is the margin of safety percentage? || SALES 110 · BREAK-EVEN 70: %? || 13
 Thirty-six point three six. || 40 ÷ 110 = 36.36%
 Now a cunning one. Three numbers. Estimated sales fifty lakh, actual sales thirty, break-even sales twenty-five. Which sales do you take? || ESTIMATED 50 · ACTUAL 30 · BREAK-EVEN 25: which SALES? || 10
 The actual ones, if they are given. So five out of thirty, sixteen point six seven per cent. || ACTUAL: 5 ÷ 30 = 16.67%
 What does the margin of safety compare? || MARGIN OF SAFETY: ? with ? || 8
 Actual sales with break-even sales. || ACTUAL ↔ BREAK-EVEN SALES
 ## The short road through the profit
-There is a second road. Every rupee behind the break-even point leaves its whole contribution as profit. || behind BREAK-EVEN: CONTRIBUTION = PROFIT
+There is a second route. Every rupee of sales beyond the break-even point turns its whole contribution into profit. || behind BREAK-EVEN: CONTRIBUTION = PROFIT
 So margin of safety times ratio gives the profit. Ten thousand, times forty per cent? || 10,000 × 40% = ? || 8
 Four thousand. Just what we had at the beginning. || Rs 4,000 ✓
 And backwards. Profit divided by ratio gives the margin of safety. || MARGIN OF SAFETY = PROFIT ÷ P/V RATIO

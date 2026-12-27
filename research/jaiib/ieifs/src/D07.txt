@@ -36,7 +36,7 @@ A steel company has been listed for many years, and offers new shares to everybo
 FPO. || FPO
 Up to how much may a retail investor apply in an IPO? || Retail investor: up to? || 6
 Up to two lakh rupees. || Rs 2 LAKH
-How much of an issue must be ordered at least? || Minimum subscription? || 6
+At least what percentage of an issue must be subscribed? || Minimum subscription? || 6
 Ninety per cent. || 90%
 ## To those who are inside already
 Third way. Nisar has a cousin who bought shares early. If new shares go to strangers, the cousin's part becomes smaller. That is not fair. || New shares for strangers → the old owner's part SHRINKS
@@ -45,8 +45,8 @@ Who counts as an owner? Whoever is in the register on one fixed day, the record 
 Fourth way. The company has saved profits for years. It gives its owners new shares as a present. That is a bonus issue. || BONUS ISSUE: to existing shareholders, FREE
 But is it really a present? The cake is cut into more pieces, but it does not become larger. || More shares, the same company
 And no new money comes in. The company only moves its own savings into its capital. || NO new money: reserves become capital
-It may use three saved accounts for this: free reserves, meaning extra profits kept aside, the securities premium account from earlier share sales above face value, and the capital redemption reserve. || FROM: FREE RESERVES · SECURITIES PREMIUM · CAPITAL REDEMPTION RESERVE
-So rights you pay for, a bonus is free. The examiner likes to change the two. || RIGHTS = pay · BONUS = free
+It may use three saved accounts for this: free reserves, meaning extra profits kept aside, the securities premium account from earlier share sales above face value, and the capital redemption reserve, set aside when earlier shares were redeemed. || FROM: FREE RESERVES · SECURITIES PREMIUM · CAPITAL REDEMPTION RESERVE
+So rights you pay for, and a bonus is free. The examiner likes to mix up the two. || RIGHTS = pay · BONUS = free
 The cousin has two hundred shares, and gets one new share for every four, for money. What kind of issue is it, and how many can he buy? || 200 shares, 1 for 4, against payment: which issue? how many? || 12
 A rights issue, and fifty shares. || RIGHTS ISSUE · 200 ÷ 4 = 50
 Does a company get new money by a bonus issue? || Bonus issue: new money? || 6
@@ -83,7 +83,7 @@ A hundred and twenty per cent, three hundred rupees. || 250 × 120% = Rs 300
 Now two customers on one morning in Hoshangabad. Meenakshi sits with them at Denwa Commercial Bank, and Suresh asks her afterwards. || Denwa Commercial Bank, Hoshangabad
 The first is a flour mill, not listed. It wants to offer shares to everybody. What is it? || Unlisted, to the public? || 6
 An IPO. || IPO
-It wants to file its red book one day before the start. Is this in time? || RHP filed 1 day before: in time? || 7
+It wants to file its red herring prospectus one day before the offer opens. Is this in time? || RHP filed 1 day before: in time? || 7
 No, it must be three days at least. || NO: 3 DAYS
 The second is a listed sugar factory. It gives its owners one free share for every two they already hold, out of its reserves. What is this? || Listed, 1 free share for 2, from reserves? || 7
 A bonus issue. || BONUS ISSUE
@@ -105,5 +105,5 @@ There is still chalk. Write the six ways on the wall. Which are they? || M: CAPI
 IPO, FPO, rights, bonus, preferential, composite. || IPO · FPO · RIGHTS · BONUS · PREFERENTIAL · COMPOSITE
 And what does the red book leave open? || RHP leaves open? || 6
 The final price, or the number of shares. || FINAL PRICE / QUANTITY
-Nisar puts the chalk down and asks, may I do it next month? He has earned four crore last year. || Profit 4 crore last year: may he do an IPO?
+Nisar puts the chalk down and asks, may I do it next month? He earned four crore last year. || Profit 4 crore last year: may he do an IPO?
 SEBI has three numbers for him. And his customers ask, when I order a share, does my money leave my account at once? What do you think? Mind your head at the shutter. || Which numbers? And where is the investor's money?

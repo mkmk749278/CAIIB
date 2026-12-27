@@ -70,7 +70,7 @@ N014 · No.
 
 ## Two sums from the paper
 
-N015 · A factory makes twenty thousand lamps a year. Material and direct work are forty-five rupees a lamp. The variable overheads are seventy-five thousand in all, and the fixed ones two lakh twenty thousand.
+N015 · A factory makes twenty thousand lamps a year. Material and direct labour cost forty-five rupees a lamp. The variable overheads are seventy-five thousand in all, and the fixed ones two lakh twenty thousand.
 
 > 1 C: "20,000 LAMPS · DIRECT 45 · VARIABLE OVERHEADS 75,000 · FIXED 2,20,000"
 
@@ -114,11 +114,11 @@ N025 · And there the contribution must pay the whole forty lakh. How much is th
 
 > 1 C: "3. 40,00,000 ÷ 40,000 = ?" · H: 10 s
 
-N026 · One hundred rupees. So the price is three hundred.
+N026 · One hundred rupees of contribution per piece. Add the two hundred rupees of variable cost, and the selling price is three hundred.
 
 > 1 C: "CONTRIBUTION 100 → PRICE 200 + 100 = Rs 300"
 
-N027 · Do not take two hundred and eighty plus something. The way goes over the break-even point.
+N027 · Do not try to add a profit onto two hundred and eighty; always find the selling price through the break-even point.
 
 > 1 C: "via BREAK-EVEN, not via FULL COST"
 
@@ -130,7 +130,7 @@ N029 · One hundred and eighty.
 
 > 1 C: "Rs 180"
 
-N030 · And if the paper says twenty per cent on the selling price, you divide by point eight.
+N030 · And if the paper says twenty per cent profit on the selling price, then cost is eighty per cent of that price, so you divide the cost by point eight.
 
 > 1 C: "20% on the PRICE: COST ÷ 0.8"
 
@@ -170,23 +170,23 @@ N038 · Over-absorption.
 
 ## Side by side
 
-N039 · Now put the two next to each other. For what is the paper asking? Mostly for five differences.
+N039 · Now put the two methods side by side. What does the exam mostly ask here? Five clear differences.
 
 > 1 C: "5 DIFFERENCES"
 
-N040 · The fixed cost of production. In marginal costing it belongs to the month, in absorption costing to the product.
+N040 · First, the fixed cost of production. In marginal costing it belongs to the month, in absorption costing to the product.
 
 > 1 C: "1. FIXED PRODUCTION COST: PERIOD ↔ PRODUCT"
 
-N041 · The stock. Without the fixed part it is worth less, with it more.
+N041 · Second, the stock. Without the fixed part it is worth less, with it more.
 
 > 1 C: "2. STOCK: LOWER ↔ HIGHER"
 
-N042 · The word that stands in the middle. Here the contribution, there the gross profit.
+N042 · Third, the middle line of the profit statement: marginal costing shows contribution, while absorption costing shows gross profit.
 
 > 1 C: "3. CONTRIBUTION ↔ GROSS PROFIT"
 
-N043 · The purpose. One is for decisions in the house and for break-even, the other for the published accounts.
+N043 · Fourth, the purpose: marginal costing is for internal management decisions and break-even analysis, while absorption costing is required by accounting standards for published accounts.
 
 > 1 C: "4. DECISIONS, BREAK-EVEN ↔ PUBLISHED ACCOUNTS, AS 2, Ind AS 2"
 
@@ -198,7 +198,7 @@ N045 · But one thing is common to both. The fixed cost is paid in both, the que
 
 > 1 C: "BOTH deduct FIXED COST: only the TIME differs"
 
-N046 · Now a pair of sentences. First, absorption costing takes the fixed production cost into the product. Second, that is why you need it for the break-even point. Are they right?
+N046 · Now two statements. First, absorption costing puts the fixed production cost into the product. Second, that is why you need it for the break-even point. Are they right?
 
 > 1 C: "1. FIXED cost INTO the PRODUCT · 2. so needed for BREAK-EVEN: ?" · H: 13 s
 
@@ -232,7 +232,7 @@ N053 · Marginal costing.
 
 ## Where the thousand rupees went
 
-N054 · Now both months in full. Five hundred jars at fifty rupees are twenty-five thousand of sales, for both.
+N054 · Now both methods in full. Five hundred jars at fifty rupees give twenty-five thousand of sales, for both.
 
 > 1 C: "SALES 25,000"
 

@@ -258,7 +258,7 @@ N059 · Yes, because of the profit. One test is enough.
 
 ## Two keys in the finance department
 
-N060 · Now we go up to the seventh floor, to the chief financial officer. Below this chair there are two doors.
+N060 · Someone inside the company has to manage all this money cleanly, so now we go up to the seventh floor to the chief financial officer. Below this chair there are two doors.
 
 > 1 C: "CHIEF FINANCIAL OFFICER, CFO → 2 DOORS"
 
@@ -300,7 +300,7 @@ N069 · Finance lives next door to two others. One is economics.
 
 > 1 C: "FINANCE and ECONOMICS"
 
-N070 · From the large view it takes the weather. Interest rates, rising prices, growth, taxes.
+N070 · From macroeconomics, the large view, it reads the economic climate: interest rates, rising prices, growth, and taxes.
 
 > 1 C: "MACROECONOMICS: INTEREST · INFLATION · GROWTH · POLICY"
 

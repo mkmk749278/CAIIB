@@ -34,6 +34,7 @@ So half of its loans must be of twenty-five lakh or less. || At least 50% of loa
 And sixty per cent must go to the priority sectors. Here is a trap. Until last year it was seventy-five, and old questions still say so. || PRIORITY SECTOR: 60% (old: 75%)
 It may not depend on one customer. At most ten per cent of its capital to one, and fifteen to a group. || ONE borrower: 10% · a GROUP: 15% of capital funds
 To open a new small finance bank, the minimum capital needed is two hundred crore. || CAPITAL: Rs 200 CRORE
+If an urban co-operative bank turns into one, a hundred crore is enough at the start. || CO-OPERATIVE BANK converting: Rs 100 CRORE at first
 Can it grow up and become a normal bank? Yes, a universal bank. For that it needs a net worth of a thousand crore, five good years, and assets of fifty thousand crore on average. || → UNIVERSAL BANK: net worth Rs 1,000 CRORE · 5 years · average assets Rs 50,000 CRORE
 The last condition is new, since December twenty twenty-six. || Rs 50,000 crore: NEW since 3 December 2026
 What share must go to the priority sectors today? || Small finance bank: priority sector? || 6
@@ -52,6 +53,7 @@ In the village, short-term credit uses a staircase of three steps. At the bottom
 Above it sits the District Central Co-operative Bank, and at the top sits the State Co-operative Bank. || PRIMARY SOCIETY → DISTRICT CENTRAL → STATE CO-OPERATIVE BANK
 For long loans, for land and wells, there is another staircase with only two steps. || LONG LOANS: 2 STEPS (primary and State land banks)
 Who regulates them? For everything that is banking, the Reserve Bank. It got more power in twenty twenty, over their boards, their books, and over mergers. || RBI: regulates and supervises · more power since 2020
+The law for this is part five of the Banking Regulation Act, section fifty-six. || BR ACT, PART V, SECTION 56
 This is true even if the bank works in several States. || MULTI-STATE bank: RBI too
 But the small society in the village is not a bank, and the Reserve Bank does not regulate it. || VILLAGE SOCIETY: NOT under the RBI
 Also, a director on a co-operative bank's board may now serve for ten years, up from eight earlier. || DIRECTORS: up to 10 YEARS (old: 8)

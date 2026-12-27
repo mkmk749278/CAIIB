@@ -66,7 +66,7 @@ There is no fixed rate here. The bank estimates her tax for the whole year and s
 
 And when? In the month in which the salary is paid.
 
-Nearly everything else stands today in a single section, three hundred and ninety-three. In the old law these were dozens of sections.
+Nearly all other TDS payments are grouped today under a single section, three hundred and ninety-three, whereas the old law had dozens of sections.
 
 What does an employer use for the salary, a flat ten per cent or the average rate? (pause 7 seconds)
 
@@ -122,7 +122,7 @@ Land and houses. If the price is fifty lakh or more, the buyer keeps back one pe
 
 And this buyer needs no TAN. He does it perhaps once in his life, so his PAN is enough. Old papers call it section one hundred and ninety-four I-A.
 
-Cash at the counter. If somebody takes out more than one crore in cash in a year, the bank keeps two per cent of the part above. For a co-operative society the line is three crore.
+Cash at the counter. If somebody withdraws more than one crore in cash in a year, the bank deducts two per cent, and unlike FD interest, only on the part above one crore. For a co-operative society the limit is three crore.
 
 And dividends, which are taxed under income from other sources. Above ten thousand rupees the company deducts ten per cent. It used to be five thousand.
 
@@ -138,7 +138,7 @@ Which payer needs no TAN, the employer or the buyer of a house? (pause 7 seconds
 
 The buyer of a house.
 
-Now the brother. Here it is not the payer who keeps something back. The seller asks for a little more than the price, and sends that to the government.
+Now for its brother, Tax Collected at Source, or TCS. Here the payer does not keep anything back; the seller collects a little extra on top of the price and sends it to the government.
 
 Why only with some goods? These are trades in which a lot was sold without a trace. Scrap, alcohol, timber, tendu leaves, coal, and iron ore.
 
@@ -150,7 +150,7 @@ A car above ten lakh rupees has one per cent, and that on the whole price.
 
 A tour package to a foreign country, two per cent.
 
-And money sent abroad, above ten lakh in a year. For studies and medical treatment two per cent, for everything else twenty.
+And for money sent abroad under the Liberalised Remittance Scheme above ten lakh in a year, TCS is two per cent for studies and medical treatment, and twenty per cent for everything else.
 
 Some buyers are free from it. The Central government and the States, government companies, and embassies.
 
@@ -178,7 +178,7 @@ The form for salaries has a new number too, one hundred and forty. Older papers 
 
 By what date must the return for April to June be sent? (pause 7 seconds)
 
-Until the thirty-first of July.
+By the thirty-first of July.
 
 Now let us test you in Sulur, near the airfield. At Kowsika Bank, Musthafa has the TDS list on his desk, and Rajathi checks him, line by line.
 

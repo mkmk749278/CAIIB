@@ -50,11 +50,11 @@ N009 · Adverse, by forty.
 
 ## The mangoes
 
-N010 · On the card stand forty kilos for one hundred jars, at fifty rupees. In reality she used forty-three kilos, and paid forty-eight rupees a kilo.
+N010 · On the standard cost card, one hundred jars should take forty kilos at fifty rupees a kilo. In reality, she used forty-three kilos and paid forty-eight rupees a kilo.
 
 > 1 C: "STANDARD: 40 KG × 50 · ACTUAL: 43 KG × 48"
 
-N011 · The whole first. It should have been two thousand, and it was two thousand and sixty-four.
+N011 · First, look at the total cost. It should have been two thousand, and it was two thousand and sixty-four.
 
 > 1 C: "2,000 − 2,064 = − 64: MATERIAL COST VARIANCE"
 
@@ -162,7 +162,7 @@ N036 · In a spice mixture there are two powders. If somebody takes more of the 
 
 > 1 C: "2 POWDERS: wrong MIXTURE"
 
-N037 · So with mixtures the usage variance is divided once more. In mix and yield.
+N037 · So with mixtures, the usage variance is divided once more into mix and yield.
 
 > 1 C: "USAGE = MIX + YIELD"
 
@@ -182,7 +182,7 @@ N041 · What does this wrong mixture cost?
 
 > 1 C: "(60 − 70) × 20 + (40 − 30) × 10 = ?" · H: 15 s
 
-N042 · One hundred rupees, adverse.
+N042 · One hundred rupees, adverse, ten extra kilos at twenty rupees add two hundred, minus ten fewer kilos at ten rupees saving one hundred.
 
 > 1 C: "− 200 + 100 = 100 A: MIX VARIANCE"
 
@@ -208,7 +208,7 @@ N047 · Mix and yield.
 
 ## The work
 
-N048 · With the work it goes in just the same way, only the names change. The price is called the rate, and the quantity is the time.
+N048 · Labour works in the same way, only the names change. Price is called the rate, and quantity is called time.
 
 > 1 C: "LABOUR: PRICE → RATE · QUANTITY → HOURS"
 
@@ -278,7 +278,7 @@ N064 · Two hundred and forty, favourable.
 
 ## The rent
 
-N065 · Now the overheads. For the variable ones it is as before, one part for the spending, and one for the time.
+N065 · Now the overheads, meaning all workshop costs other than direct material and labour. For the variable ones it works just as before, one part for spending and one for efficiency.
 
 > 1 C: "VARIABLE OVERHEADS: EXPENDITURE + EFFICIENCY"
 
@@ -302,7 +302,7 @@ N070 · Three hundred, adverse.
 
 > 1 C: "300 A"
 
-N071 · Then the number. Five hundred and sixty jars have carried only five thousand six hundred. So how much of the planned rent has nobody carried?
+N071 · Then the number. Five hundred and sixty jars have absorbed only five thousand six hundred rupees. So how much of the planned rent was left uncovered?
 
 > 1 C: "VOLUME VARIANCE = 5,600 − 6,000 = ?" · H: 11 s
 
@@ -328,7 +328,7 @@ N076 · With the fixed ones.
 
 ## What happens to them in the books
 
-N077 · Small differences, and those that come from something unusual, go straight to the costing profit and loss account. The good ones on the credit side, the bad ones on the debit side.
+N077 · Once you find a variance, where do you record it? Small differences, and those that come from something unusual, go straight to the costing profit and loss account. The good ones on the credit side, the bad ones on the debit side.
 
 > 1 C: "small or ABNORMAL → COSTING PROFIT AND LOSS · F: CREDIT · A: DEBIT"
 
@@ -374,7 +374,7 @@ N087 · Four hundred and ten, favourable.
 
 > 1 C: "410 F"
 
-N088 · His workers were paid for two hundred hours, and ten of them the saw stood still. The standard rate is fifty. The idle time variance?
+N088 · His workers were paid for two hundred hours, and for ten of those hours the saw stood still. The standard rate is fifty rupees. What is the idle time variance?
 
 > 1 C: "IDLE 10 HOURS × 50 = ?" · H: 9 s
 
@@ -426,7 +426,7 @@ N099 · Favourable.
 
 ## From memory
 
-N100 · Two mango boxes and a clock, more you do not need.
+N100 · Two mango boxes and a clock, that is all you need.
 
 > 1 M: STANDARD − ACTUAL: + F, − A → MATERIAL: PRICE × actual quantity + QUANTITY × standard price → LABOUR: RATE × paid + HOURS × standard rate, IDLE always A → FIXED: SPENDING + VOLUME → MIXTURE: MIX + YIELD
 

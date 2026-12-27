@@ -40,7 +40,7 @@ N007 · It is customised directly between him and the bank, over the counter, no
 
 > 1 C: "OVER THE COUNTER · any AMOUNT, any DATE"
 
-N008 · A forward for currency means later than two working days. Up to two days it is still spot.
+N008 · A currency forward means settlement later than two working days. Up to two working days, it is still spot.
 
 > 1 C: "Later than T+2"
 
@@ -60,7 +60,7 @@ N012 · One more new rule. When an importer buys dollars forward to pay for good
 
 > 1 C: "FOREIGN EXCHANGE RISK RESERVE: 20% of the rupee amount, kept with RBI"
 
-N013 · Halke is not touched by it, because he sells dollars. And small enterprises are exempt.
+N013 · Halke is not affected by this rule because he sells dollars, and small enterprises are exempt.
 
 > 1 C: "NOT for those who SELL dollars · micro and small enterprises exempt"
 
@@ -118,7 +118,7 @@ N026 · One per cent of fifty lakh is fifty thousand for a year. For half a year
 
 > 1 C: "50,00,000 × 1% × 6 ÷ 12 = Rs 25,000 (before discounting)"
 
-N027 · So his loan costs nine, but he gets one back. He pays eight, as he wished.
+N027 · So his loan costs nine per cent, but he gets one per cent back. He ends up paying eight, just as he locked in.
 
 > 1 C: "9 − 1 = 8%"
 
@@ -242,7 +242,7 @@ N056 · Badri has wheat in his store, and he is afraid of a lower price. He buys
 
 > 1 C: "Afraid of a LOWER price: PUT"
 
-N057 · The buyer has a right and no duty. The seller, called the writer, has the duty, and gets the premium for it.
+N057 · The buyer has a right and no obligation. The seller, called the writer, has the obligation and gets the premium for it.
 
 > 1 C: "BUYER: RIGHT · SELLER (WRITER): DUTY, receives the premium"
 
@@ -274,7 +274,7 @@ N064 · The American one.
 
 > 1 C: "AMERICAN"
 
-N065 · Does the buyer of a put have a duty?
+N065 · Does the buyer of a put have an obligation?
 
 > 1 C: "PUT buyer: a duty?" · H: 6 s
 
@@ -392,7 +392,7 @@ N092 · European.
 
 ## Five questions, the way the paper asks them
 
-N093 · Do not step on the line, we still need it. First. What does F-R-A mean?
+N093 · Do not step on the line, we still need it for five quick questions. First. What does F-R-A mean?
 
 > 1 C: "1. FRA?" · H: 6 s
 

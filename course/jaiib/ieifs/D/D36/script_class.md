@@ -14,7 +14,7 @@ N001 · Five teas, please, and one without sugar. We are just in time, Savitri B
 
 > 1 C: "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026"
 
-N002 · You are thirty-eight, and that is lucky. For the pension that the government guarantees, one may begin only up to forty.
+N002 · Savitri Bai, you are thirty-eight, and that is lucky. For the pension that the government guarantees, a person can join only up to age forty.
 
 > 1 C: "ATAL PENSION YOJANA (APY): join from 18 to 40"
 
@@ -22,7 +22,7 @@ N003 · It is called Atal Pension Yojana. And beside us sits Dr Shabnam, who ear
 
 > 1 C: "Savitri Bai → APY · Dr Shabnam → NATIONAL PENSION SYSTEM (NPS)"
 
-N004 · Both are under one regulator, PFRDA. So we take first Savitri Bai, and then the doctor.
+N004 · Both are under one regulator, PFRDA, the Pension Fund Regulatory and Development Authority. So we take first Savitri Bai, and then the doctor.
 
 > 1 C: "BOTH: regulator PFRDA"
 
@@ -52,7 +52,7 @@ N010 · Someone who starts at eighteen pays forty-two rupees a month for the sma
 
 > 1 C: "START AT 18: Rs 42 (for 1,000) to Rs 210 (for 5,000) a month"
 
-N011 · Who starts at forty pays much more, two hundred and ninety-one up to one thousand four hundred and fifty-four.
+N011 · Someone who starts at forty pays much more, two hundred and ninety-one up to one thousand four hundred and fifty-four rupees.
 
 > 1 C: "START AT 40: Rs 291 to Rs 1,454 a month"
 
@@ -60,7 +60,7 @@ N012 · You see why one should not wait.
 
 > 1 C: "Early start = small payment"
 
-N013 · The bank takes the money from the account by itself, every month, every three months, or every six.
+N013 · The bank auto-debits the money from the account, every month, every three months, or every six months.
 
 > 1 C: "AUTO-DEBIT: monthly · quarterly · half-yearly"
 
@@ -234,11 +234,11 @@ N054 · For government staff the old split holds, sixty and forty.
 
 > 1 C: "GOVERNMENT staff: up to 60% cash · at least 40% ANNUITY"
 
-N055 · In older questions you will still see sixty and forty for everybody. And on tax, out of the lump sum you withdraw, up to sixty per cent of the total corpus is tax-free.
+N055 · In older questions you will still see sixty and forty for everybody. And on tax, out of the lump sum you withdraw, up to sixty per cent of the total corpus, meaning your pension pot, is tax-free.
 
 > 1 C: "OLD: 60 : 40 for all · TAX-FREE: 60% of the pot"
 
-N056 · If the pot is small, up to eight lakh, she may take everything. Before it was five.
+N056 · If the pot is small, up to eight lakh, she may take everything. Earlier that limit was five lakh.
 
 > 1 C: "Pot up to Rs 8 LAKH: take ALL (old: Rs 5 lakh)"
 

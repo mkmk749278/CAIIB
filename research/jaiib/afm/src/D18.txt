@@ -45,7 +45,7 @@ Now with the ratio. Price one hundred, ratio eighty per cent, fixed cost two lak
 Two thousand five hundred. Eighty per cent of one hundred is eighty, and that is the contribution. || CONTRIBUTION 100 × 80% = 80 → 2,00,000 ÷ 80 = 2,500
 Price sixty, variable cost forty, fixed cost two lakh. This time, how much are the sales in rupees? || PRICE 60 · VARIABLE 40 · FIXED 2,00,000: how many RUPEES? || 17
 Six lakh rupees. Ten thousand pieces, times sixty. || 2,00,000 ÷ 20 = 10,000 × 60 = Rs 6,00,000
-Do it here by way of the pieces. The ratio would be thirty-three point three three, and then you only get a crooked number. || crooked RATIO: go via the UNITS
+Find the units first here. The P/V ratio would be thirty-three point three three per cent, which gives an awkward decimal. || crooked RATIO: go via the UNITS
 Now one with four costs. Factory overheads ten thousand and selling overheads fifteen thousand, both fixed. For each piece fifteen rupees for making and five for selling. The price is twenty-five. || FIXED 10,000 + 15,000 · VARIABLE 15 + 5 · PRICE 25
 First add the fixed costs together and the variable costs together. How many pieces is that? || UNITS? || 16
 Five thousand. Twenty-five thousand, divided by five. || 25,000 ÷ 5 = 5,000
@@ -86,7 +86,7 @@ The third. The profit at that point is always zero, and it moves nothing. || 3 i
 ## What we have silently assumed
 Ponnusamy has listened and shakes his head. In real life it is not so smooth. || real life is not so SMOOTH
 He is right. We have assumed that every cost is either fixed or variable. || costs: FIXED or VARIABLE
-That the price and the cost per piece do not change. That the mixture of products stays the same. And that everything that is made is also sold. || PRICE, UNIT COST constant · SAME MIX · MADE = SOLD
+That the price and the cost per piece do not change. That the product mix stays the same. And that everything that is made is also sold. || PRICE, UNIT COST constant · SAME MIX · MADE = SOLD
 Still, it helps very much, for setting prices, planning the year's budget, and deciding staff bonuses. || USES: PRICING · PROFIT PLANNING · INCENTIVES
 And for us in the bank. If a customer reaches the point only when he sells nine tenths of all he can make, a small bad month is enough, and he cannot pay the instalment. || CREDIT APPRAISAL: can he reach it and still PAY?
 To which branch of accounting does all this belong? || BREAK-EVEN: which ACCOUNTING? || 6

@@ -156,7 +156,7 @@ N035 · Six lakh rupees. Ten thousand pieces, times sixty.
 
 > 1 C: "2,00,000 ÷ 20 = 10,000 × 60 = Rs 6,00,000"
 
-N036 · Do it here by way of the pieces. The ratio would be thirty-three point three three, and then you only get a crooked number.
+N036 · Find the units first here. The P/V ratio would be thirty-three point three three per cent, which gives an awkward decimal.
 
 > 1 C: "crooked RATIO: go via the UNITS"
 
@@ -312,7 +312,7 @@ N072 · He is right. We have assumed that every cost is either fixed or variable
 
 > 1 C: "costs: FIXED or VARIABLE"
 
-N073 · That the price and the cost per piece do not change. That the mixture of products stays the same. And that everything that is made is also sold.
+N073 · That the price and the cost per piece do not change. That the product mix stays the same. And that everything that is made is also sold.
 
 > 1 C: "PRICE, UNIT COST constant · SAME MIX · MADE = SOLD"
 

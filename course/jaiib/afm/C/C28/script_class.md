@@ -90,7 +90,7 @@ N019 · Take two firms. The first one has a loan with a floating rate, and sleep
 
 > 1 C: "FIRM 1: FLOATING rate · FIRM 2: FIXED rate"
 
-N020 · They change their interest payments. The first now pays fixed, and the second pays floating. The loans themselves stay where they are.
+N020 · They exchange their interest payments. The first now pays fixed, and the second pays floating. The loans themselves stay where they are.
 
 > 1 C: "INTEREST RATE SWAP, IRS: FIXED against FLOATING"
 
@@ -114,7 +114,7 @@ N025 · That is five lakh.
 
 > 1 C: "1% × 10,00,00,000 ÷ 2 = Rs 5,00,000"
 
-N026 · Swaps are allowed in India, and the Reserve Bank regulates them. It sets no upper limit on the amount.
+N026 · Swaps are customised contracts traded over the counter; they are allowed in India, and the Reserve Bank regulates them, with no upper limit on the amount.
 
 > 1 C: "allowed in INDIA, regulated by RBI · no cap on NOTIONAL PRINCIPAL"
 
@@ -210,7 +210,7 @@ N048 · How do you remember it? You call a thing to you. And you put it away.
 
 > 1 C: "CALL it to you · PUT it away"
 
-N049 · In May mangoes cost a hundred. Isakki buys at eighty. He is twenty ahead, minus his ten. Ten rupees gain.
+N049 · In May mangoes cost a hundred. Isakki buys at eighty, gains twenty rupees on the mangoes, minus his ten-rupee premium, ten rupees net gain.
 
 > 1 C: "PRICE 100: 100 − 80 − 10 = + 10"
 

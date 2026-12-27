@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · That ladder has nine rungs, I have counted them, and please nobody climbs it. We only need it to look at.
+N001 · Picture a rating ladder with nine rungs in front of you. Nobody has to climb it; we only use it to see how safe a bond is.
 
 > 1 C: "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026"
 
@@ -116,7 +116,7 @@ N025 · The management meeting.
 
 ## The ladder
 
-N026 · Now look up. This ladder is for long debts, more than one year.
+N026 · Now let us go through the long-term rating ladder, which is used for debts of more than one year.
 
 > 1 C: "LONG-TERM scale: more than 1 YEAR"
 
@@ -160,7 +160,7 @@ N036 · So A one is not a long-term rating. And on this short-term scale, you on
 
 > 1 C: "A1 = SHORT-TERM only · only "+""
 
-N037 · Two endings in brackets. S-O is for structured finance, where many loans were tied into one packet.
+N037 · Sometimes you also see two letters in brackets after a rating. S-O is used for structured finance, where many loans are bundled together into one packet.
 
 > 1 C: "(SO): STRUCTURED finance"
 
@@ -222,7 +222,7 @@ N051 · It does not promise a change. It shows only the direction.
 
 > 1 C: "A direction, NOT a promise"
 
-N052 · The watch is a bell. Something has just happened, a merger or a court order, and within about ninety days they will decide.
+N052 · A rating watch is like an alert bell. Something sudden has just happened, such as a merger or a court order, and the agency will decide within about ninety days.
 
 > 1 C: "RATING WATCH: an EVENT · decision in about 90 days"
 
@@ -248,7 +248,7 @@ N057 · The outlook.
 
 ## Rules and fees
 
-N058 · SEBI requires every rating agency to be strong and clean. It needs a net worth of twenty-five crore, though old books still say five.
+N058 · Now let us look at the rules. SEBI requires every rating agency to be financially strong and clean, with a net worth of twenty-five crore, though old books still say five.
 
 > 1 C: "NET WORTH: Rs 25 CRORE (old: Rs 5 crore)"
 
@@ -344,7 +344,7 @@ N080 · No, it only may be.
 
 ## Five questions, the way the paper asks them
 
-N081 · Nisar has closed the gate against the dust. First. Single A, triple A, triple B. What is the right order, the safest first?
+N081 · Now let us do a quick five-question revision. First: single A, triple A, triple B. What is the right order, with the safest first?
 
 > 1 C: "1. Order: A · AAA · BBB?" · H: 9 s
 

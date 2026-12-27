@@ -1,6 +1,6 @@
 # D39 · "Every car pays" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 18 of 18 past questions · last two fresh listeners 8 / 8 / 9 / 8 and 8 / 7.5 / 9 / 8.5 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D17.9 to D17.16 (InvITs: meaning, structure, need, growth, kinds, merits, income, tax). Last class of Module D.
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026". SEBI (Infrastructure Investment Trusts) Regulations, 2014.
 - Story: tea terrace beside the toll gate on the Indore highway: Mythili, Deshraj, Anusuya; Ramdin; Gauri's wedding card. Case: Bhima Valley Commercial Bank, Pandharpur: Rukaiya, Tanaji.
@@ -182,200 +182,204 @@ N041 · An InvIT may borrow up to forty-nine per cent of its asset value, and wi
 
 > 1 C: "LOANS: 49% · up to 70% with AAA and a good record"
 
-N042 · Public, private, hybrid. Which one does not exist?
+N042 · And above twenty-five per cent it needs a credit rating, just like a REIT.
+
+> 1 C: "above 25%: CREDIT RATING"
+
+N043 · Public, private, hybrid. Which one does not exist?
 
 > 1 C: "Public · private · hybrid InvIT: which does not exist?" · H: 7 s
 
-N043 · Hybrid.
+N044 · Hybrid.
 
 > 1 C: "HYBRID"
 
-N044 · How much of a public InvIT must be finished and earning?
+N045 · How much of a public InvIT must be finished and earning?
 
 > 1 C: "Public InvIT: finished and earning?" · H: 6 s
 
-N045 · Eighty per cent.
+N046 · Eighty per cent.
 
 > 1 C: "80%"
 
-N046 · Up to what percentage may an InvIT borrow with the best rating?
+N047 · Up to what percentage may an InvIT borrow with the best rating?
 
 > 1 C: "With AAA: loans up to?" · H: 6 s
 
-N047 · Seventy per cent.
+N048 · Seventy per cent.
 
 > 1 C: "70%"
 
 ## Good and bad
 
-N048 · What is good? The money comes in steadily, for fifteen or thirty years. Tolls often rise with prices.
+N049 · What is good? The money comes in steadily, for fifteen or thirty years. Tolls often rise with prices.
 
 > 1 C: "GOOD: steady income 15 to 30 years · tolls rise with prices"
 
-N049 · A power line is even calmer than a road. It is paid for keeping the line available, not for each unit of electricity carried.
+N050 · A power line is even calmer than a road. It is paid for keeping the line available, not for each unit of electricity carried.
 
 > 1 C: "POWER LINE: paid for being AVAILABLE → calmer"
 
-N050 · What is bad? One day the road goes back to the government. An office stays yours, a road does not. So the InvIT must always buy new ones.
+N051 · What is bad? One day the road goes back to the government. An office stays yours, a road does not. So the InvIT must always buy new ones.
 
 > 1 C: "BAD: the right to collect ENDS → always new projects needed"
 
-N051 · If a new road opens beside it, fewer cars come. And if interest rates rise, its loans cost more.
+N052 · If a new road opens beside it, fewer cars come. And if interest rates rise, its loans cost more.
 
 > 1 C: "fewer CARS · higher INTEREST · the government may change the FEE"
 
-N052 · And a part of what Ramdin gets is not income at all, it is simply his own money coming back as the project repays its debt.
+N053 · And a part of what Ramdin gets is not income at all, it is simply his own money coming back as the project repays its debt.
 
 > 1 C: "PAYOUT = interest + dividend + REPAYMENT of loan (your own money back)"
 
-N053 · What happens to the road at the end of the period?
+N054 · What happens to the road at the end of the period?
 
 > 1 C: "End of the period: the road?" · H: 6 s
 
-N054 · It goes back to the government.
+N055 · It goes back to the government.
 
 > 1 C: "BACK to the GOVERNMENT"
 
-N055 · Which has the calmer income, a toll road or a power line?
+N056 · Which has the calmer income, a toll road or a power line?
 
 > 1 C: "Calmer income: toll road or power line?" · H: 6 s
 
-N056 · The power line.
+N057 · The power line.
 
 > 1 C: "POWER LINE"
 
 ## And the tax?
 
-N057 · Taxation also works just like a REIT: it is a business trust, so the income passes through and Ramdin pays the tax.
+N058 · Taxation also works just like a REIT: it is a business trust, so the income passes through and Ramdin pays the tax.
 
 > 1 C: "BUSINESS TRUST · PASS-THROUGH"
 
-N058 · Gains on listed units. More than twelve months, twelve and a half per cent above one lakh twenty-five thousand. Up to twelve months, twenty per cent.
+N059 · Gains on listed units. More than twelve months, twelve and a half per cent above one lakh twenty-five thousand. Up to twelve months, twenty per cent.
 
 > 1 C: "LONG, over 12 months: 12.5% above Rs 1.25 lakh · SHORT: 20%"
 
-N059 · In the old rule it was three years, not one. And short-term was fifteen.
+N060 · In the old rule it was three years, not one. And short-term was fifteen.
 
 > 1 C: "OLD: 36 months · short-term 15%"
 
-N060 · Ramdin sells InvIT units after two years. Long-term or short-term?
+N061 · Ramdin sells InvIT units after two years. Long-term or short-term?
 
 > 1 C: "Sold after 2 years: long or short?" · H: 6 s
 
-N061 · Long-term.
+N062 · Long-term.
 
 > 1 C: "LONG-TERM"
 
-N062 · At what rate is it taxed above the exempt limit?
+N063 · At what rate is it taxed above the exempt limit?
 
 > 1 C: "Long-term rate?" · H: 6 s
 
-N063 · Twelve and a half per cent.
+N064 · Twelve and a half per cent.
 
 > 1 C: "12.5%"
 
 ## Pandharpur, Bhima Valley Commercial Bank
 
-N064 · Now let us test both trusts side by side. In Pandharpur, Rukaiya has four slips at Bhima Valley Commercial Bank, and Tanaji says REIT or InvIT, or he does the sum.
+N065 · Now let us test both trusts side by side. In Pandharpur, Rukaiya has four slips at Bhima Valley Commercial Bank, and Tanaji says REIT or InvIT, or he does the sum.
 
 > 1 C: "Bhima Valley Commercial Bank, Pandharpur"
 
-N065 · On the first slip there is a mall, and two warehouses with tenants. Is this for a REIT or an InvIT?
+N066 · On the first slip there is a mall, and two warehouses with tenants. Is this for a REIT or an InvIT?
 
 > 1 C: "Mall + warehouses with tenants: REIT or InvIT?" · H: 7 s
 
-N066 · A REIT.
+N067 · A REIT.
 
 > 1 C: "REIT"
 
-N067 · An InvIT has two hundred crore to distribute. How much must it pay out at least?
+N068 · An InvIT has two hundred crore to distribute. How much must it pay out at least?
 
 > 1 C: "Rs 200 crore × 90% = ?" · H: 9 s
 
-N068 · One hundred and eighty crore.
+N069 · One hundred and eighty crore.
 
 > 1 C: "Rs 180 CRORE"
 
-N069 · An InvIT has issued forty crore units. How many must the sponsor keep?
+N070 · An InvIT has issued forty crore units. How many must the sponsor keep?
 
 > 1 C: "40 crore units × 15% = ?" · H: 10 s
 
-N070 · Six crore.
+N071 · Six crore.
 
 > 1 C: "6 CRORE UNITS"
 
-N071 · A widow sold units after three years with a gain of two lakh twenty-five thousand. On how much does she pay?
+N072 · A widow sold units after three years with a gain of two lakh twenty-five thousand. On how much does she pay?
 
 > 1 C: "Gain Rs 2,25,000 − 1,25,000 = ?" · H: 11 s
 
-N072 · On one lakh. So the tax is twelve thousand five hundred.
+N073 · On one lakh. So the tax is twelve thousand five hundred.
 
 > 1 C: "Rs 1,00,000 × 12.5% = Rs 12,500"
 
 ## Five questions, the way the paper asks them
 
-N073 · Another bus at the gate, and I must shout. First. What is the key difference between a REIT and an InvIT?
+N074 · Another bus at the gate, and I must shout. First. What is the key difference between a REIT and an InvIT?
 
 > 1 C: "1. REIT ↔ InvIT: key difference?" · H: 9 s
 
-N074 · A REIT owns real estate, an InvIT infrastructure.
+N075 · A REIT owns real estate, an InvIT infrastructure.
 
 > 1 C: "REAL ESTATE ↔ INFRASTRUCTURE"
 
-N075 · Second. Which was the first public InvIT in India?
+N076 · Second. Which was the first public InvIT in India?
 
 > 1 C: "2. First public InvIT?" · H: 6 s
 
-N076 · IRB.
+N077 · IRB.
 
 > 1 C: "IRB INVIT FUND, 2017"
 
-N077 · Third. Who may invest in a private InvIT?
+N078 · Third. Who may invest in a private InvIT?
 
 > 1 C: "3. Private InvIT: who may invest?" · H: 6 s
 
-N078 · Only large investors.
+N079 · Only large investors.
 
 > 1 C: "LARGE INVESTORS"
 
-N079 · Fourth. How much of an InvIT's special purpose vehicle must be infrastructure?
+N080 · Fourth. How much of an InvIT's special purpose vehicle must be infrastructure?
 
 > 1 C: "4. SPV of an InvIT: at least?" · H: 7 s
 
-N080 · Ninety per cent.
+N081 · Ninety per cent.
 
 > 1 C: "90%"
 
-N081 · Fifth. Under which regulator are both?
+N082 · Fifth. Under which regulator are both?
 
 > 1 C: "5. Both under?" · H: 6 s
 
-N082 · SEBI.
+N083 · SEBI.
 
 > 1 C: "SEBI"
 
 ## From memory
 
-N083 · Turn your chair away from the road. What do both have in common, three things?
+N084 · Turn your chair away from the road. What do both have in common, three things?
 
 > 1 M: InvIT = roads, power lines, towers → SAME as REIT: trust, SEBI, 90%, business trust → DIFFERENT: project manager, SPV 90% → SPONSOR 15%, 3 years → WHY: long money, banks free → PUBLIC 80% finished · PRIVATE → the road GOES BACK → loans 49% / 70% → 12 months: 12.5% / 20% · H: 13 s
 
-N084 · Both are trusts, both under SEBI, and both pay out ninety per cent.
+N085 · Both are trusts, both under SEBI, and both pay out ninety per cent.
 
 > 1 C: "TRUST · SEBI · 90%"
 
-N085 · And what can an InvIT lose that a REIT keeps?
+N086 · And what can an InvIT lose that a REIT keeps?
 
 > 1 C: "What does an InvIT lose one day?" · H: 8 s
 
-N086 · Its property. The road goes back.
+N087 · Its property. The road goes back.
 
 > 1 C: "THE ROAD goes back"
 
-N087 · With this we have been through the whole house of finance, from the Reserve Bank down to a toll gate.
+N088 · With this we have been through the whole house of finance, from the Reserve Bank down to a toll gate.
 
 > 1 C: "MODULE D is complete"
 
-N088 · Deshraj has put something beside every glass. A red card, with Gauri's name in gold. Before we go there and dance, let us see in the revision class what is still in your heads. Pay for the tea, Ramdin, you are the landlord here.
+N089 · Deshraj has put something beside every glass. A red card, with Gauri's name in gold. Before we go there and dance, let us see in the revision class what is still in your heads. Pay for the tea, Ramdin, you are the landlord here.
 
 > 1 C: "Next: the revision class"

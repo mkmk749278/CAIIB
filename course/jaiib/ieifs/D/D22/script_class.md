@@ -110,7 +110,7 @@ N024 · And with the new rules a fifth one came, the government's guarantee fund
 
 > 1 C: "FIFTH, since 2026: CREDIT GUARANTEE FUND TRUST (CGTMSE)"
 
-N025 · Where a small firm participates as a buyer, this guarantee goes up to ten crore, and up to two crore for a small seller.
+N025 · Where a small firm also participates as a buyer, this guarantee goes up to ten crore, and up to two crore for a small seller.
 
 > 1 C: "GUARANTEE: up to Rs 10 CRORE for an MSE buyer · Rs 2 CRORE for an MSE seller · covers 75%"
 
@@ -188,7 +188,7 @@ N043 · Rehana sleeps on that day. She has nothing more to do with it.
 
 > 1 C: "The seller is out of it"
 
-N044 · Now turn it round. Sometimes the workshop itself uploads the bill, to help its suppliers. This is called reverse factoring.
+N044 · Now let us turn it around. Sometimes the workshop itself uploads the bill, to help its suppliers. This is called reverse factoring.
 
 > 1 C: "BUYER uploads: REVERSE FACTORING · SELLER uploads: FACTORING"
 
@@ -230,7 +230,7 @@ N053 · Deshraj asks, can I open one in my garage? Not quite.
 
 > 1 C: "Who may OPERATE a platform?"
 
-N054 · It must be a company, registered in India, and its papers must say that it runs such a platform.
+N054 · It must be a company registered in India, and its founding documents must state that it runs such a platform.
 
 > 1 C: "A COMPANY incorporated in INDIA"
 
@@ -284,7 +284,7 @@ N066 · No, the financiers do.
 
 ## Madurai, Gundar Commercial Bank
 
-N067 · Now let us test this on a maker of screws. In Madurai, Karthik of Gundar Commercial Bank helps her with her first bill, and Meena asks him the hard questions.
+N067 · Now let us test this on a small screw manufacturer. In Madurai, Karthik of Gundar Commercial Bank helps her with her first bill, and Meena asks him the hard questions.
 
 > 1 C: "Gundar Commercial Bank, Madurai"
 
@@ -304,7 +304,7 @@ N071 · Yes, factoring companies may bid too.
 
 > 1 C: "YES: NBFC-FACTORS"
 
-N072 · The public company pays three months late. Must the screw maker give back a part?
+N072 · The public company pays three months late. Must the screw maker return any of the money?
 
 > 1 C: "Buyer pays late: seller gives back?" · H: 7 s
 

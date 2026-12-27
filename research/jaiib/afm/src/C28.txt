@@ -28,13 +28,13 @@ The buyer pays the seller. || BUYER pays SELLER
 ## Changing interest for years
 An FRA is for one time. But a loan runs for years. For that there is the swap. || SWAP = an exchange of PAYMENTS over many dates
 Take two firms. The first one has a loan with a floating rate, and sleeps badly. The second one has a fixed rate, and believes that rates will fall. || FIRM 1: FLOATING rate · FIRM 2: FIXED rate
-They change their interest payments. The first now pays fixed, and the second pays floating. The loans themselves stay where they are. || INTEREST RATE SWAP, IRS: FIXED against FLOATING
+They exchange their interest payments. The first now pays fixed, and the second pays floating. The loans themselves stay where they are. || INTEREST RATE SWAP, IRS: FIXED against FLOATING
 Again there is only a notional principal. It is never exchanged. Both are in the same currency, and only the difference is paid. || same CURRENCY · PRINCIPAL not exchanged · only the net DIFFERENCE
 Fixed against floating is the simplest form. It is called plain vanilla, like the simplest ice cream. || PLAIN VANILLA = fixed for floating, same currency
 The floating rate needs a base that nobody can bend, for example MIBOR, the rate between banks in Mumbai. || benchmark: OBJECTIVE and transparent, such as MIBOR
 Let us calculate one half-year. Ten crore, fixed eight per cent, floating nine. The firm that pays fixed gets one per cent, for half a year. || 10 CRORE · FIXED 8% · FLOATING 9% · half a year
 That is five lakh. || 1% × 10,00,00,000 ÷ 2 = Rs 5,00,000
-Swaps are allowed in India, and the Reserve Bank regulates them. It sets no upper limit on the amount. || allowed in INDIA, regulated by RBI · no cap on NOTIONAL PRINCIPAL
+Swaps are customised contracts traded over the counter; they are allowed in India, and the Reserve Bank regulates them, with no upper limit on the amount. || allowed in INDIA, regulated by RBI · no cap on NOTIONAL PRINCIPAL
 Small users may use swaps only to hedge their risk. Larger companies may go beyond simple hedging if they have a net worth of five hundred crore or a turnover of one thousand crore. || RETAIL users: only HEDGING · others: net worth Rs 500 CRORE or turnover Rs 1,000 CRORE
 What do the two parties exchange in an interest rate swap? || INTEREST RATE SWAP: exchange of ? || 7
 Interest payments. || INTEREST PAYMENTS
@@ -59,7 +59,7 @@ Now back to Isakki. His ten rupees have bought a right, and no duty. That is the
 What he pays for it is the premium. The price at which he may buy, eighty, is the strike price, or exercise price. || PREMIUM = 10 · STRIKE PRICE, EXERCISE PRICE = 80
 There are two kinds. The right to buy is a call. The right to sell is a put. || CALL = right to BUY · PUT = right to SELL
 How do you remember it? You call a thing to you. And you put it away. || CALL it to you · PUT it away
-In May mangoes cost a hundred. Isakki buys at eighty. He is twenty ahead, minus his ten. Ten rupees gain. || PRICE 100: 100 − 80 − 10 = + 10
+In May mangoes cost a hundred. Isakki buys at eighty, gains twenty rupees on the mangoes, minus his ten-rupee premium, ten rupees net gain. || PRICE 100: 100 − 80 − 10 = + 10
 Or they cost sixty. Then he says, no, thank you. He has lost his ten rupees, and not one more. || PRICE 60: he says NO → loses only 10
 So the buyer can lose at most the premium. But with a call, his gain has no upper limit. || BUYER: loss at most the PREMIUM · CALL: gain unlimited
 And the tea seller? He has taken ten rupees, and now he must do what Isakki wants. He has no choice. || SELLER, WRITER: gets the PREMIUM, has the OBLIGATION

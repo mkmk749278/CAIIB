@@ -8,9 +8,9 @@
 ===
 ## Opening
 Five teas, please, and one without sugar. We are just in time, Savitri Bai was already folding the cloth. || JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026
-You are thirty-eight, and that is lucky. For the pension that the government guarantees, one may begin only up to forty. || ATAL PENSION YOJANA (APY): join from 18 to 40
+Savitri Bai, you are thirty-eight, and that is lucky. For the pension that the government guarantees, a person can join only up to age forty. || ATAL PENSION YOJANA (APY): join from 18 to 40
 It is called Atal Pension Yojana. And beside us sits Dr Shabnam, who earns well and pays income tax. She may not join it. For her there is the National Pension System. || Savitri Bai → APY · Dr Shabnam → NATIONAL PENSION SYSTEM (NPS)
-Both are under one regulator, PFRDA. So we take first Savitri Bai, and then the doctor. || BOTH: regulator PFRDA
+Both are under one regulator, PFRDA, the Pension Fund Regulatory and Development Authority. So we take first Savitri Bai, and then the doctor. || BOTH: regulator PFRDA
 ## Savitri Bai's pension
 From sixty on she gets a fixed sum every month as long as she lives. She chooses it herself. One, two, three, four or five thousand rupees. || FROM 60: Rs 1,000 · 2,000 · 3,000 · 4,000 · 5,000 a month
 Not five hundred and not ten thousand. These two stand in wrong options. || WRONG options: Rs 500 · Rs 10,000
@@ -18,9 +18,9 @@ The government guarantees it. The scheme is built for the unorganised sector, pe
 Who may join? A citizen from eighteen to forty with a savings account. But not if he pays income tax. That holds since October twenty twenty-two. || 18 to 40 · savings account · NOT an income-tax payer (since 1 October 2022)
 You pay until sixty. So everybody pays for at least twenty years. || Pay until 60 → at least 20 YEARS
 Someone who starts at eighteen pays forty-two rupees a month for the smallest pension, and two hundred and ten for the largest. || START AT 18: Rs 42 (for 1,000) to Rs 210 (for 5,000) a month
-Who starts at forty pays much more, two hundred and ninety-one up to one thousand four hundred and fifty-four. || START AT 40: Rs 291 to Rs 1,454 a month
+Someone who starts at forty pays much more, two hundred and ninety-one up to one thousand four hundred and fifty-four rupees. || START AT 40: Rs 291 to Rs 1,454 a month
 You see why one should not wait. || Early start = small payment
-The bank takes the money from the account by itself, every month, every three months, or every six. || AUTO-DEBIT: monthly · quarterly · half-yearly
+The bank auto-debits the money from the account, every month, every three months, or every six months. || AUTO-DEBIT: monthly · quarterly · half-yearly
 And if there is nothing in the account? Then she pays later, with one rupee a month for every hundred. Even this goes into her own pot. || LATE: Rs 1 per month for every Rs 100, into her own pension
 When she dies, her husband gets the same pension. And after both, the saved money goes to the nominee. || AFTER HER: the SPOUSE, the same pension → then the money to the NOMINEE
 Up to which age can one join the Atal Pension Yojana? || APY: join up to? || 6
@@ -65,8 +65,8 @@ The National Pension System. || NPS
 What does the doctor get at sixty? Here the rules changed in December twenty twenty-five, and old books are wrong. || AT 60: new rules since DECEMBER 2025
 She is not a government officer. So she may take up to eighty per cent at once. At least twenty per cent must buy an annuity, a monthly pension. || NOT government: up to 80% cash · at least 20% ANNUITY
 For government staff the old split holds, sixty and forty. || GOVERNMENT staff: up to 60% cash · at least 40% ANNUITY
-In older questions you will still see sixty and forty for everybody. And on tax, out of the lump sum you withdraw, up to sixty per cent of the total corpus is tax-free. || OLD: 60 : 40 for all · TAX-FREE: 60% of the pot
-If the pot is small, up to eight lakh, she may take everything. Before it was five. || Pot up to Rs 8 LAKH: take ALL (old: Rs 5 lakh)
+In older questions you will still see sixty and forty for everybody. And on tax, out of the lump sum you withdraw, up to sixty per cent of the total corpus, meaning your pension pot, is tax-free. || OLD: 60 : 40 for all · TAX-FREE: 60% of the pot
+If the pot is small, up to eight lakh, she may take everything. Earlier that limit was five lakh. || Pot up to Rs 8 LAKH: take ALL (old: Rs 5 lakh)
 And children? For them there is N-P-S Vatsalya. The parents pay at least two hundred and fifty rupees a year. || NPS VATSALYA: under 18 · at least Rs 250 a YEAR, run by a guardian
 A teacher at a private school retires. At least what share of his pot must go into an annuity? || Private teacher at 60: annuity at least? || 8
 Twenty per cent. || 20%

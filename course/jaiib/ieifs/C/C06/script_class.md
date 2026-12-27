@@ -1,6 +1,6 @@
 # C06 · "The bank that may not lend" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 19 of 19 past questions · last two fresh listeners 8 / 9 / 9 / 9 and 8 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C2.6, C2.7, C2.8 (co-operative banks, payments banks, small finance banks, NBFC layers in short).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · rules as on 31 December 2026".
 - Story: tea stall at Itarsi bus stand in the evening: Mythili, Deshraj, Anusuya; Ballu and his wife Saroj. Case: Banas Commercial Bank, Palanpur: Kinjal, Rafik.
@@ -114,256 +114,264 @@ N025 · To open a new small finance bank, the minimum capital needed is two hund
 
 > 1 C: "CAPITAL: Rs 200 CRORE"
 
-N026 · Can it grow up and become a normal bank? Yes, a universal bank. For that it needs a net worth of a thousand crore, five good years, and assets of fifty thousand crore on average.
+N026 · If an urban co-operative bank turns into one, a hundred crore is enough at the start.
+
+> 1 C: "CO-OPERATIVE BANK converting: Rs 100 CRORE at first"
+
+N027 · Can it grow up and become a normal bank? Yes, a universal bank. For that it needs a net worth of a thousand crore, five good years, and assets of fifty thousand crore on average.
 
 > 1 C: "→ UNIVERSAL BANK: net worth Rs 1,000 CRORE · 5 years · average assets Rs 50,000 CRORE"
 
-N027 · The last condition is new, since December twenty twenty-six.
+N028 · The last condition is new, since December twenty twenty-six.
 
 > 1 C: "Rs 50,000 crore: NEW since 3 December 2026"
 
-N028 · What share must go to the priority sectors today?
+N029 · What share must go to the priority sectors today?
 
 > 1 C: "Small finance bank: priority sector?" · H: 6 s
 
-N029 · Sixty per cent.
+N030 · Sixty per cent.
 
 > 1 C: "60%"
 
-N030 · Half of its loans must be how large at most?
+N031 · Half of its loans must be how large at most?
 
 > 1 C: "Half of the loans: up to?" · H: 6 s
 
-N031 · Twenty-five lakh.
+N032 · Twenty-five lakh.
 
 > 1 C: "Rs 25 LAKH"
 
-N032 · How much of its capital may it lend to one borrower?
+N033 · How much of its capital may it lend to one borrower?
 
 > 1 C: "One borrower: at most?" · H: 6 s
 
-N033 · Ten per cent.
+N034 · Ten per cent.
 
 > 1 C: "10%"
 
-N034 · Which of the two may lend, the payments bank or the small finance bank?
+N035 · Which of the two may lend, the payments bank or the small finance bank?
 
 > 1 C: "Payments or small finance: which may LEND?" · H: 6 s
 
-N035 · The small finance bank.
+N036 · The small finance bank.
 
 > 1 C: "SMALL FINANCE BANK"
 
 ## Saroj's bank
 
-N036 · A co-operative bank is a society of people who help one another. Saroj has a share of a hundred rupees, and she votes like everybody else.
+N037 · A co-operative bank is a society of people who help one another. Saroj has a share of a hundred rupees, and she votes like everybody else.
 
 > 1 C: "CO-OPERATIVE BANK: members · ONE MEMBER, ONE VOTE"
 
-N037 · There are two families. In the city the urban co-operative banks. They know their neighbourhood, the small shops and the savers.
+N038 · There are two families. In the city the urban co-operative banks. They know their neighbourhood, the small shops and the savers.
 
 > 1 C: "URBAN CO-OPERATIVE BANKS: small borrowers, local"
 
-N038 · Large business, foreign exchange and guarantees are rare there. That is a past question.
+N039 · Large business, foreign exchange and guarantees are rare there. That is a past question.
 
 > 1 C: "Rarely: wholesale banking · foreign exchange · non-fund business"
 
-N039 · In the village, short-term credit uses a staircase of three steps. At the bottom is the village society, the primary agricultural credit society.
+N040 · In the village, short-term credit uses a staircase of three steps. At the bottom is the village society, the primary agricultural credit society.
 
 > 1 C: "VILLAGE, short loans: 3 STEPS"
 
-N040 · Above it sits the District Central Co-operative Bank, and at the top sits the State Co-operative Bank.
+N041 · Above it sits the District Central Co-operative Bank, and at the top sits the State Co-operative Bank.
 
 > 1 C: "PRIMARY SOCIETY → DISTRICT CENTRAL → STATE CO-OPERATIVE BANK"
 
-N041 · For long loans, for land and wells, there is another staircase with only two steps.
+N042 · For long loans, for land and wells, there is another staircase with only two steps.
 
 > 1 C: "LONG LOANS: 2 STEPS (primary and State land banks)"
 
-N042 · Who regulates them? For everything that is banking, the Reserve Bank. It got more power in twenty twenty, over their boards, their books, and over mergers.
+N043 · Who regulates them? For everything that is banking, the Reserve Bank. It got more power in twenty twenty, over their boards, their books, and over mergers.
 
 > 1 C: "RBI: regulates and supervises · more power since 2020"
 
-N043 · This is true even if the bank works in several States.
+N044 · The law for this is part five of the Banking Regulation Act, section fifty-six.
+
+> 1 C: "BR ACT, PART V, SECTION 56"
+
+N045 · This is true even if the bank works in several States.
 
 > 1 C: "MULTI-STATE bank: RBI too"
 
-N044 · But the small society in the village is not a bank, and the Reserve Bank does not regulate it.
+N046 · But the small society in the village is not a bank, and the Reserve Bank does not regulate it.
 
 > 1 C: "VILLAGE SOCIETY: NOT under the RBI"
 
-N045 · Also, a director on a co-operative bank's board may now serve for ten years, up from eight earlier.
+N047 · Also, a director on a co-operative bank's board may now serve for ten years, up from eight earlier.
 
 > 1 C: "DIRECTORS: up to 10 YEARS (old: 8)"
 
-N046 · And one surprise. Of all kinds of banks in India, this is the most numerous. More than a thousand four hundred in the cities alone.
+N048 · And one surprise. Of all kinds of banks in India, this is the most numerous. More than a thousand four hundred in the cities alone.
 
 > 1 C: "MOST NUMEROUS: co-operative banks, more than 1,400 urban ones"
 
-N047 · Can such a bank be a scheduled bank? Yes, if it is large. Deposits of more than a thousand crore for two years, and a good cushion of capital.
+N049 · Can such a bank be a scheduled bank? Yes, if it is large. Deposits of more than a thousand crore for two years, and a good cushion of capital.
 
 > 1 C: "SCHEDULED: deposits above Rs 1,000 CRORE for 2 years (old: Rs 200 crore)"
 
-N048 · Who supervises the banking of a co-operative bank that works in several States?
+N050 · Who supervises the banking of a co-operative bank that works in several States?
 
 > 1 C: "Multi-State co-operative bank: who supervises banking?" · H: 7 s
 
-N049 · The Reserve Bank.
+N051 · The Reserve Bank.
 
 > 1 C: "RBI"
 
-N050 · How many steps does the short-term staircase in the village have?
+N052 · How many steps does the short-term staircase in the village have?
 
 > 1 C: "Short loans in the village: how many steps?" · H: 6 s
 
-N051 · Three.
+N053 · Three.
 
 > 1 C: "THREE"
 
-N052 · Which kind of bank is the most numerous in India?
+N054 · Which kind of bank is the most numerous in India?
 
 > 1 C: "Most numerous kind of bank?" · H: 6 s
 
-N053 · Co-operative banks.
+N055 · Co-operative banks.
 
 > 1 C: "CO-OPERATIVE BANKS"
 
 ## Three strange words
 
-N054 · Now for those three strange words I promised. First, shadow banking: when finance companies lend outside the normal rules for banks.
+N056 · Now for those three strange words I promised. First, shadow banking: when finance companies lend outside the normal rules for banks.
 
 > 1 C: "SHADOW BANKING: credit OUTSIDE normal bank rules"
 
-N055 · Finance companies are not in the shadow any more. The Reserve Bank has put them on four floors, by size and danger. Base, middle, upper, top. We go through that house later.
+N057 · Finance companies are not in the shadow any more. The Reserve Bank has put them on four floors, by size and danger. Base, middle, upper, top. We go through that house later.
 
 > 1 C: "FINANCE COMPANIES: 4 LAYERS: BASE · MIDDLE · UPPER · TOP"
 
-N056 · Second is a neo bank, a digital-only bank with no physical branch, just an app.
+N058 · Second is a neo bank, a digital-only bank with no physical branch, just an app.
 
 > 1 C: "NEO BANK: only DIGITAL"
 
-N057 · And free banking is a word from history. Each bank printed its own notes, and no central bank stopped it.
+N059 · And free banking is a word from history. Each bank printed its own notes, and no central bank stopped it.
 
 > 1 C: "FREE BANKING: banks print their OWN notes"
 
-N058 · Banks that print their own notes. What is that called?
+N060 · Banks that print their own notes. What is that called?
 
 > 1 C: "Banks print their own notes: called?" · H: 6 s
 
-N059 · Free banking.
+N061 · Free banking.
 
 > 1 C: "FREE BANKING"
 
-N060 · And lending outside the bank rules?
+N062 · And lending outside the bank rules?
 
 > 1 C: "Credit outside bank rules: called?" · H: 6 s
 
-N061 · Shadow banking.
+N063 · Shadow banking.
 
 > 1 C: "SHADOW BANKING"
 
 ## Palanpur, Banas Commercial Bank
 
-N062 · Now let us test the three banks with four people. In Palanpur, Rafik sends customers to the right door at Banas Commercial Bank, and Kinjal checks him.
+N064 · Now let us test the three banks with four people. In Palanpur, Rafik sends customers to the right door at Banas Commercial Bank, and Kinjal checks him.
 
 > 1 C: "Banas Commercial Bank, Palanpur"
 
-N063 · A porter wants to keep three lakh in a payments bank. What does Rafik say?
+N065 · A porter wants to keep three lakh in a payments bank. What does Rafik say?
 
 > 1 C: "Rs 3 lakh in a payments bank?" · H: 7 s
 
-N064 · Not possible. Two lakh is the limit.
+N066 · Not possible. Two lakh is the limit.
 
 > 1 C: "NO: Rs 2 LAKH"
 
-N065 · A payments bank has eighty crore of deposits. How much must be in government securities at least?
+N067 · A payments bank has eighty crore of deposits. How much must be in government securities at least?
 
 > 1 C: "Deposits Rs 80 crore: 75% = ?" · H: 11 s
 
-N066 · Sixty crore.
+N068 · Sixty crore.
 
 > 1 C: "80 × 75% = Rs 60 CRORE"
 
-N067 · A small finance bank has loans of four thousand crore. How much of it must be loans of twenty-five lakh or less?
+N069 · A small finance bank has loans of four thousand crore. How much of it must be loans of twenty-five lakh or less?
 
 > 1 C: "Loans Rs 4,000 crore: 50% = ?" · H: 11 s
 
-N068 · Two thousand crore.
+N070 · Two thousand crore.
 
 > 1 C: "Rs 2,000 CRORE"
 
-N069 · Its capital is six hundred crore. A sugar mill wants eighty crore. Is that possible?
+N071 · Its capital is six hundred crore. A sugar mill wants eighty crore. Is that possible?
 
 > 1 C: "Capital Rs 600 crore, loan 80 crore: 10% = ?" · H: 13 s
 
-N070 · No, sixty is the limit.
+N072 · No, sixty is the limit.
 
 > 1 C: "10% × 600 = 60 → NO"
 
 ## Five questions, the way the paper asks them
 
-N071 · Ballu wants his glasses back, so five short ones. First. How much capital does a new payments bank need?
+N073 · Ballu wants his glasses back, so five short ones. First. How much capital does a new payments bank need?
 
 > 1 C: "1. Payments bank: capital?" · H: 6 s
 
-N072 · A hundred crore.
+N074 · A hundred crore.
 
 > 1 C: "Rs 100 CRORE"
 
-N073 · Second. And a new small finance bank?
+N075 · Second. And a new small finance bank?
 
 > 1 C: "2. Small finance bank: capital?" · H: 6 s
 
-N074 · Two hundred crore.
+N076 · Two hundred crore.
 
 > 1 C: "Rs 200 CRORE"
 
-N075 · Third. Seventy-five per cent to the priority sectors. Is this still right for a small finance bank?
+N077 · Third. Seventy-five per cent to the priority sectors. Is this still right for a small finance bank?
 
 > 1 C: "3. "Priority sector 75%": still right?" · H: 7 s
 
-N076 · No, it is sixty.
+N078 · No, it is sixty.
 
 > 1 C: "NO: 60%"
 
-N077 · Fourth. Which bank is at the top of the village staircase?
+N079 · Fourth. Which bank is at the top of the village staircase?
 
 > 1 C: "4. Top of the 3 steps?" · H: 7 s
 
-N078 · The State co-operative bank.
+N080 · The State co-operative bank.
 
 > 1 C: "STATE CO-OPERATIVE BANK"
 
-N079 · Fifth. How many votes does a member of a co-operative bank have?
+N081 · Fifth. How many votes does a member of a co-operative bank have?
 
 > 1 C: "5. Member: how many votes?" · H: 6 s
 
-N080 · One.
+N082 · One.
 
 > 1 C: "ONE"
 
 ## From memory
 
-N081 · The lamp over the stall is on, and the bench must go in. What may a payments bank not do?
+N083 · The lamp over the stall is on, and the bench must go in. What may a payments bank not do?
 
 > 1 M: PAYMENTS BANK: 100 crore, 2 lakh per person, no loans, no credit card, 75% government securities → SMALL FINANCE BANK: 200 crore, 60% priority, 50% up to 25 lakh, 10% / 15% → CO-OPERATIVE: urban; village 3 steps, RBI supervises → SHADOW · NEO · FREE BANKING · H: 14 s
 
-N082 · Lend, give a credit card, or take a fixed deposit.
+N084 · Lend, give a credit card, or take a fixed deposit.
 
 > 1 C: "NO LOANS · NO CREDIT CARD · NO FIXED DEPOSIT"
 
-N083 · And what must a small finance bank do with half of its loans?
+N085 · And what must a small finance bank do with half of its loans?
 
 > 1 C: "Small finance bank: half of the loans?" · H: 7 s
 
-N084 · Keep them at twenty-five lakh or less.
+N086 · Keep them at twenty-five lakh or less.
 
 > 1 C: "up to Rs 25 LAKH"
 
-N085 · All these banks have a master who gives them their licence and looks into their books. We have said his name today a dozen times.
+N087 · All these banks have a master who gives them their licence and looks into their books. We have said his name today a dozen times.
 
 > 1 C: "The RESERVE BANK over all of them"
 
-N086 · But who looks after the Reserve Bank? Who owns it, and may anyone give it an order? Ballu, take the coins, the rest is for you.
+N088 · But who looks after the Reserve Bank? Who owns it, and may anyone give it an order? Ballu, take the coins, the rest is for you.
 
 > 1 C: "Who owns the RBI? May anyone give it an order?"

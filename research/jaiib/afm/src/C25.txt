@@ -56,7 +56,7 @@ If it jumps up and down, you take Miller and Orr. They set an upper limit, a low
 Surplus cash can be parked for a few weeks, in Treasury Bills for example. First comes safety, then liquidity, how fast you can get it back, and only then the return. || MARKETABLE SECURITIES: SAFETY → LIQUIDITY → YIELD
 Banks also park money with each other, without security. For one night it is call money. From two to fourteen days, notice money. || CALL MONEY: OVERNIGHT · NOTICE MONEY: 2 to 14 DAYS
 And from fifteen days up to one year it is term money. || TERM MONEY: more than 14 days, up to 1 YEAR
-A bank lends another one money for ten days, without security. Which market is that? || 10 DAYS, unsecured: = ? || 7
+One bank lends money to another bank for ten days, without security. Which market is that? || 10 DAYS, unsecured: = ? || 7
 Notice money. || NOTICE MONEY
 Which model fits if the cash jumps about without a pattern? || cash flows UNCERTAIN: which MODEL? || 7
 Miller and Orr. || MILLER-ORR
@@ -107,8 +107,8 @@ A sugar mill presses for five months, and sells for twelve. Its money goes up an
 So you write down for each month what comes in and what goes out, the cash budget, and look for the month with the deepest hole, the peak cash deficit. || CASH BUDGET METHOD: limit = the PEAK DEFICIT
 This deepest hole is the limit. Not the hole at the end of the year. || PEAK, not year-end
 The method suits seasonal trades, sugar and tea, builders, and software firms. All whose money does not flow evenly. || SEASONAL: sugar, tea · CONSTRUCTION · SOFTWARE, services
-Depreciation has no place in it, because it is no cash. || no DEPRECIATION
-The holes in four months are three, eight, five and two lakh. How high is the limit? || DEFICITS 3 · 8 · 5 · 2 lakh: LIMIT? || 8
+Depreciation has no place in it, because it is not a cash expense. || no DEPRECIATION
+The cash deficits in four months are three, eight, five and two lakh. What is the limit? || DEFICITS 3 · 8 · 5 · 2 lakh: LIMIT? || 8
 Eight lakh. || Rs 8 LAKH
 For which kind of borrower does a bank use the cash budget method? || CASH BUDGET METHOD: for whom? || 7
 For seasonal businesses. || SEASONAL industries

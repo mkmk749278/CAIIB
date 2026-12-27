@@ -72,7 +72,7 @@ Two per cent, three years. || 2% · 3 YEARS
 Net worth one hundred crore, sales three hundred crore, and a profit of seven crore. Does section one hundred and thirty-five apply? || NET WORTH 100 · SALES 300 · PROFIT 7 CRORE: CSR? || 10
 Yes, because of the profit. One test is enough. || YES: PROFIT over Rs 5 CRORE
 ## Two keys in the finance department
-Now we go up to the seventh floor, to the chief financial officer. Below this chair there are two doors. || CHIEF FINANCIAL OFFICER, CFO → 2 DOORS
+Someone inside the company has to manage all this money cleanly, so now we go up to the seventh floor to the chief financial officer. Below this chair there are two doors. || CHIEF FINANCIAL OFFICER, CFO → 2 DOORS
 Behind the first sits the treasurer, who handles everything to do with money and banks, raising funds, keeping cash safe, paying it out, and protecting against currency or rate risks. || TREASURER: RAISE FUNDS · CASH · BANKS · CREDIT POLICY · DIVIDEND · HEDGING
 Behind the second sits the controller. Everything that has to do with numbers. The accounts, the budget, the costs, the tax. || CONTROLLER: ACCOUNTS · BUDGETS · COSTING · TAX · INTERNAL AUDIT
 Why two people? Because whoever pays out the money should not write it into the book himself. || who PAYS does not RECORD: INTERNAL CHECK
@@ -83,7 +83,7 @@ And who prepares the budget? || BUDGET: ? || 6
 The controller. || CONTROLLER
 ## The neighbours of finance
 Finance lives next door to two others. One is economics. || FINANCE and ECONOMICS
-From the large view it takes the weather. Interest rates, rising prices, growth, taxes. || MACROECONOMICS: INTEREST · INFLATION · GROWTH · POLICY
+From macroeconomics, the large view, it reads the economic climate: interest rates, rising prices, growth, and taxes. || MACROECONOMICS: INTEREST · INFLATION · GROWTH · POLICY
 From the small view of microeconomics, it takes a simple rule: check whether one extra unit brings in more benefit than it costs. || MICROECONOMICS: MARGINAL REVENUE ↔ MARGINAL COST
 The other neighbour is accounting. They are not the same, although many believe it. || FINANCE and ACCOUNTING
 Accounting looks back and records transactions on the accrual basis, meaning when income is earned or an expense is incurred, even before cash moves. || ACCOUNTING: PAST · ACCRUAL BASIS · RECORDS

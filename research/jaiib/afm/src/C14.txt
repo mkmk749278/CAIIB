@@ -25,7 +25,7 @@ No, never. || NO
 ## Rules that protect her
 Because so many small people lend, the law takes care of them. Three rules, all from section seventy-one of the Companies Act. || COMPANIES ACT, section 71
 If the company offers debentures to the public, or to more than five hundred members, it must first appoint a debenture trustee. That is somebody who watches for all of them. || DEBENTURE TRUSTEE: before a PUBLIC offer, or to MORE than 500 members
-It must put a part of its profits aside for the day of repayment. The debenture redemption reserve, D-R-R. For nothing else may it be used. || DEBENTURE REDEMPTION RESERVE: from PROFITS, only to REDEEM debentures
+It must put a part of its profits aside for the day of repayment. The debenture redemption reserve, D-R-R. It cannot be used for anything else. || DEBENTURE REDEMPTION RESERVE: from PROFITS, only to REDEEM debentures
 And if the debentures can later be turned into shares, the general meeting has to agree by a special resolution. That needs three quarters of the votes. || CONVERTIBLE into shares: SPECIAL RESOLUTION (75%)
 What if the company does not pay on the day? Then the holders can go to the National Company Law Tribunal, and it can order payment at once. || NOT PAID → TRIBUNAL orders repayment
 Whoever does not obey this order can go to prison for up to three years, or pay a fine of two to five lakh rupees. || disobeyed: up to 3 YEARS prison, or Rs 2 to 5 LAKH fine, or both
@@ -50,7 +50,7 @@ Nothing. It stays at eighty rupees. || UNCHANGED: Rs 80
 You buy such a paper between two interest days. The seller has held it for two months, and he wants his part of the interest. || bought BETWEEN two coupon dates
 That is fair. So you pay the price, and in addition the interest that has grown since the last coupon. It is called accrued interest. || ACCRUED INTEREST: since the last COUPON date
 The price without it is the clean price. The price with it is the dirty price. || CLEAN PRICE + ACCRUED INTEREST = DIRTY PRICE
-In the market you read the clean one. From your account goes the dirty one. || QUOTED: CLEAN · PAID: DIRTY
+In the market you see the clean price quoted, but the dirty price is what goes out of your account. || QUOTED: CLEAN · PAID: DIRTY
 A clean price of one thousand and twenty rupees, and fifteen rupees of accrued interest. What do you pay? || CLEAN Rs 1,020 · ACCRUED Rs 15: you pay? || 8
 One thousand and thirty-five. || DIRTY: Rs 1,035
 ## The big family
@@ -67,8 +67,8 @@ And a subordinated bond stands further back in the queue, if the company closes.
 Then, what secures it? A mortgage bond has land or buildings behind it. || MORTGAGE bond: secured on REAL ESTATE, physical assets
 A covered bond is issued by a bank, with a pool of good loans behind it. The loans stay in the bank's own books. So the holder can go to the bank, and to the pool. || COVERED bond: a POOL of assets, stays ON the bank's BALANCE SHEET · double claim
 That makes it different from asset-backed securities, where the loans leave the bank's books. || ASSET-BACKED securities: assets LEAVE the balance sheet · COVERED bond is not one of them
-And with a sinking fund bond the company must save for the repayment on the way. || SINKING FUND bond: issuer sets money aside regularly
-Last, whose name is printed on it? Nobody's, on a bearer bond. Whoever holds it in hand gets the money, so if it is stolen, it is bad luck. || BEARER bond: no OWNER'S NAME · whoever holds it
+And with a sinking fund bond, the company must set aside money regularly over the years for repayment. || SINKING FUND bond: issuer sets money aside regularly
+Last, whose name is printed on it? Nobody's, on a bearer bond. Whoever physically holds the bond gets the money, so if it is stolen, the original owner loses out. || BEARER bond: no OWNER'S NAME · whoever holds it
 On a registered bond, the owner's name is recorded in a register. || REGISTERED bond: owner RECORDED
 Which bond pays no interest, and is sold below its face value? || no INTEREST, sold at a DISCOUNT: = ? || 7
 The zero coupon bond. || ZERO COUPON
@@ -110,7 +110,7 @@ Puttable. || PUTTABLE
 ## Five questions, the way the paper asks them
 Nazir closes the trunk, and you get five questions, the way the paper asks them. First. A standard bond with a fixed coupon and no options. Its name? || 1. fixed COUPON, no OPTIONS = ? || 6
 Plain vanilla bond. || PLAIN VANILLA
-Second. The amount repaid at maturity, what is it called? || 2. repaid at MATURITY = ? || 6
+Second. The stated amount printed on the bond, usually repaid at maturity, what is it called? || 2. repaid at MATURITY = ? || 6
 Face value, or par value. || FACE VALUE
 Third. Which rights does a callable bond give the issuer? || 3. CALLABLE: the issuer may …? || 7
 To repay it before maturity. || repay EARLY
@@ -121,7 +121,7 @@ Mortgage bond. || MORTGAGE
 ## From memory
 Hold the paper in your mind once more, front and back. || M: BOND, DEBENTURE = CREDITOR, no VOTE → FACE VALUE · COUPON · MATURITY → CLEAN + ACCRUED = DIRTY → KINDS: plain vanilla, floating, zero coupon, perpetual, government, high yield, covered, bearer → CALL: issuer, rates FALL ↔ PUT: investor, rates RISE → CONVERTIBLE: into shares
 Above how many members must a company appoint a debenture trustee? || TRUSTEE: more than ? members || 7
-From more than five hundred. || > 500
+More than five hundred. || > 500
 Who gains from a call, and who from a put? || CALL: good for? PUT: good for? || 9
 The call is good for the company, the put for the investor. || ISSUER · INVESTOR
 Aunt Valliammai wants to buy the paper. Then she hears that in the market it costs only nine hundred and fifty rupees today. Is it broken, she asks? || FACE VALUE Rs 1,000 · MARKET PRICE Rs 950: why?

@@ -48,7 +48,7 @@ All this is worth something only in the old regime. In the new one nearly all of
 
 And where in the sum are they taken off? First you add up the five heads. That is the gross total income. Then you take off the deductions. What remains is the total income.
 
-More than the gross total income you cannot take off. A deduction never makes a loss.
+You cannot deduct more than your gross total income, because a deduction can never create a loss.
 
 Thenmozhi has stayed in the new regime. May she deduct her insurance premium? (pause 7 seconds)
 
@@ -62,7 +62,7 @@ The largest heap is the savings. In the old law eighty C, today section one hund
 
 What is in it? Life insurance premium. Employee provident fund and public provident fund. National savings certificates.
 
-A tax saving fund with shares, which is locked for three years. A tax saving deposit for five years. The school fees of the children.
+A tax-saving equity fund called ELSS, locked for three years. A five-year tax-saving fixed deposit. And children's school tuition fees.
 
 And from the home loan the part that pays back the loan itself, the principal. The interest is somewhere else, you remember.
 
@@ -70,7 +70,7 @@ For all of it together there is one limit, one lakh fifty thousand rupees a year
 
 An insurance company's pension plan, old eighty C-C-C, belongs to it as well, and the normal payment into the National Pension System, old eighty C-C-D one. All under the same roof.
 
-But on top of that there is a little more room. If you pay into the National Pension System yourself, another fifty thousand can be taken off.
+But on top of that, under old section eighty C-C-D one-B, you can deduct another fifty thousand rupees if you contribute to the National Pension System yourself.
 
 Ponnusamy paid ninety thousand into his provident fund, forty thousand for life insurance, and fifty thousand of principal. How much counts? (pause 12 seconds)
 
@@ -116,7 +116,7 @@ Depending on the institution the whole gift counts, or half of it.
 
 And in cash, at most two thousand rupees. If you give more than two thousand in cash, no deduction is allowed, you must pay it through a bank.
 
-There was also an extra deduction for first-time house buyers, another fifty thousand rupees of home loan interest. But only for loans that were given between April twenty sixteen and March twenty seventeen.
+One older rule that still comes up in papers, old section eighty E-E, gave first-time home buyers an extra fifty thousand rupees of home loan interest, but only for loans sanctioned between April twenty sixteen and March twenty seventeen.
 
 The loan had to be at most thirty-five lakh, and the house at most fifty lakh.
 
@@ -226,7 +226,7 @@ Two thousand rupees.
 
 The box is empty, and the heaps lie on the table.
 
-Which heaps have no roof, and which have the roof of three lakh? (pause 12 seconds)
+Which deductions have no upper limit, and which ones have a limit of three lakh? (pause 12 seconds)
 
 The interest on an education loan has none. Authors and inventors have three lakh.
 

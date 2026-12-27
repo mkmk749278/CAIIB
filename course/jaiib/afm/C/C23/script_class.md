@@ -18,7 +18,7 @@ N002 · Both cost money. But if she buys the machine with the money for the lime
 
 > 1 C: "short money for a long thing → trouble"
 
-N003 · So today we look at money for long things. First the loan for a machine. Then a promise of the bank, which costs it no money. And then projects as large as a bridge, with quite new rules.
+N003 · So today we look at long-term finance. First, a loan for a machine. Then a promise from the bank that costs it no money upfront. And finally, projects as large as a bridge, with brand-new rules.
 
 > 1 C: "1. TERM LOAN · 2. GUARANTEE · 3. PROJECT FINANCE · 4. APPRAISAL"
 
@@ -258,7 +258,7 @@ N059 · Above that, five per cent, or a hundred and fifty crore, whichever is hi
 
 > 1 C: "above: 5% or Rs 150 crore, whichever is HIGHER"
 
-N060 · Infrastructure takes long to build, and long until it earns. It lives on a lot of debt. So is the risk for the lender lower?
+N060 · Infrastructure takes a long time to build and a long time to start earning, and it relies heavily on debt. So is the risk for the lender lower?
 
 > 1 C: "INFRASTRUCTURE: long building, high DEBT … risk for lender LOWER?" · H: 8 s
 
@@ -300,7 +300,7 @@ N069 · Everybody knows that building takes longer than planned. So the bank may
 
 > 1 C: "DCCO may move: INFRASTRUCTURE up to 3 YEARS · others up to 2 YEARS → still STANDARD"
 
-N070 · And if it becomes more expensive, the bank may lend up to ten per cent of the first cost on top.
+N070 · And if the project becomes more expensive, the bank may lend up to ten per cent over the original cost.
 
 > 1 C: "COST OVERRUN: up to 10% of the original cost"
 
@@ -354,7 +354,7 @@ N082 · And if it goes wrong, the bank can often take only the project, not the 
 
 > 1 C: "LIMITED RECOURSE: only the project stands for the loan"
 
-N083 · So it asks five questions. Does it work technically? Will somebody buy it? Does the money add up? Is it good for the country? And are the people capable?
+N083 · So the bank does five appraisals, technical, commercial, financial, economic, and managerial. Does it work technically? Will somebody buy it? Does the money add up? Is it good for the country? And are the people running it capable?
 
 > 1 C: "TECHNICAL · COMMERCIAL · FINANCIAL · ECONOMIC · MANAGERIAL"
 
@@ -456,7 +456,7 @@ N106 · Put the bridge and the machine next to each other in your mind.
 
 > 1 M: TERM LOAN: fixed assets, instalments → BULLET once, BALLOON swells → DSCR = (profit + depreciation + interest) ÷ (interest + principal) → GUARANTEE, LC: a promise → PROJECT FINANCE: 51% own cash · 90% closure · land 50 / 75% · delay 3 / 2 years · tenor 85%
 
-N107 · Four numbers of the big project. Own cash, closure, land without government, and life. Say them.
+N107 · Now say four key numbers for project finance: minimum repayment from project cash, financial closure, land for non-government projects, and maximum loan tenure as a share of project life.
 
 > 1 C: "OWN CASH · CLOSURE · LAND · LIFE = ?" · H: 13 s
 

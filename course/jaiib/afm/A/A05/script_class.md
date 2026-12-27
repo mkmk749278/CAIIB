@@ -28,7 +28,7 @@ N004 · Five things wait for us. The machine itself. The interest on the loan. T
 
 ## A-S ten: the machine
 
-N005 · A-S ten is property, plant and equipment, so land, buildings, machines. Its old name was fixed assets.
+N005 · A-S ten is property, plant and equipment, things like land, buildings, and machines. Its old name was fixed assets.
 
 > 1 C: "AS 10: PROPERTY, PLANT AND EQUIPMENT (old: fixed assets)"
 
@@ -94,7 +94,7 @@ N020 · Now to the loan, under A-S sixteen, borrowing costs. Sankari pays intere
 
 > 1 C: "BORROWING COSTS: normally a cost of the YEAR"
 
-N021 · But there is one case where it goes into the asset. If the asset needs a long time until it is ready, for example a factory hall. This is called a qualifying asset.
+N021 · But there is one case where it goes into the asset. If the asset takes a long time to get ready, for example a factory hall, it is called a qualifying asset.
 
 > 1 C: "QUALIFYING ASSET: needs a LONG time to get ready → interest goes INTO its cost"
 
@@ -110,7 +110,7 @@ N024 · If the building work stops for a long period, we also stop adding intere
 
 > 1 C: "Work STOPS for long → capitalising STOPS"
 
-N025 · And if part of the loan lies in a deposit for a while and earns interest, you take that off.
+N025 · And if part of the loan sits in a deposit for a while and earns interest, you deduct that income from the interest added to the asset.
 
 > 1 C: "minus INCOME from parking the loan"
 
@@ -346,7 +346,7 @@ N080 · A-S fourteen.
 
 ## From memory
 
-N081 · The box is empty, so sit on it and close your eyes. Which sentence decides what belongs to the cost?
+N081 · The box is empty, so sit on it and close your eyes. What is the main rule that decides what belongs to the cost of a machine?
 
 > 1 M: AS 10: price + duty + freight + site · NOT training, feast, adverts, office → AS 16: long time = qualifying asset · spent + interest + work → AS 26: bought yes, own goodwill no · research cost, development asset → AS 11: money at closing rate, machine at old rate → AS 12 grants · AS 13 investments · AS 14: goodwill 5 years · AS 21 group · H: 14 s
 

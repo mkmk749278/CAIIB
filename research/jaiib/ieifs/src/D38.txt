@@ -29,12 +29,14 @@ SEBI. || SEBI
 ## Who does what?
 Let us look at the people who run a REIT. There is a sponsor, who founds it and puts in the first buildings. || SPONSOR: founds it, brings the first buildings
 The sponsor must hold at least fifteen per cent of the REIT himself. In older books it is twenty-five. || SPONSOR keeps at least 15% (old: 25%)
+If there are several sponsors, each of them holds at least five. || several sponsors: each at least 5%
 There is a trustee, who holds the buildings for the investors. || TRUSTEE: holds the assets for the unit holders
 And the manager decides. He buys, he sells, he looks for tenants. || MANAGER: decides, day by day
 Often the building belongs to a small company, and the REIT owns this company. It is a special purpose vehicle, S-P-V. || SPECIAL PURPOSE VEHICLE (SPV): a company that holds the building
 At least eighty per cent of what it has must be buildings. || SPV: at least 80% in PROPERTY
 Between them there can be one more company, the holding company. All that it gets from below it must pass up. || HOLDING COMPANY: passes 100% of the SPVs' cash upwards
 And the REIT may borrow, but not more than forty-nine per cent of its value. Above twenty-five per cent, it needs a credit rating. || LOANS: at most 49% · above 25%: CREDIT RATING needed
+What such a loan costs in a year, with the interest and all fees, is called the annual percentage rate. It is not the repo rate of the Reserve Bank. || ANNUAL PERCENTAGE RATE (APR): yearly cost of a loan, interest + FEES · not the repo rate
 Who holds the assets for the investors? || Holds the assets? || 6
 The trustee. || TRUSTEE
 Who decides every day? || Decides every day? || 6
