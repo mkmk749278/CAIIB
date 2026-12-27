@@ -15,7 +15,7 @@ Today we see what a fund is, who does what in it, how it came to India, and who 
 The fund collects money from many people and buys shares, bonds, or gold with it. || Collects from many → SHARES · BONDS · GOLD
 Asif gets no shares. He gets units. A unit is a small piece of the whole pot. || UNITS = pieces of the pot
 If one company goes bankrupt, he hardly feels it, for there are forty-nine others. This is diversification. || DIVERSIFICATION: risk spread over many
-And a person who has learned it does the choosing. || PROFESSIONAL management
+And a trained professional manager does the choosing. || PROFESSIONAL management
 But nobody promises him anything. If the pot shrinks, his piece shrinks too. || NO GUARANTEED return: gain and loss go to the unit holders
 He can buy in two ways. Through a seller, that is the regular plan. Or straight from the fund, the direct plan. || REGULAR PLAN: through a distributor · DIRECT PLAN: straight from the fund
 It is the same pot. But in the direct plan no commission is taken out. So its costs are lower. || Same portfolio · DIRECT: no commission → LOWER cost
@@ -28,7 +28,7 @@ Direct. || DIRECT
 ## Who does what?
 In our feast there are three roles. The first is the one who had the idea and brought everybody together. That is the sponsor. || 1. SPONSOR: sets up the fund
 The fund itself is a trust, under the Indian Trusts Act. And who holds the money for the people? The trustees. || THE FUND = a TRUST (Indian Trusts Act, 1882) · 2. TRUSTEES: hold the assets for the unit holders
-The third is the cook. She buys, she decides, and she counts every evening. The asset management company, A-M-C. || 3. ASSET MANAGEMENT COMPANY (AMC): invests, calculates the value
+The third is the cook, the asset management company, A-M-C. She buys, decides, and calculates the value of a unit every evening. || 3. ASSET MANAGEMENT COMPANY (AMC): invests, calculates the value
 The trustees choose the cook, and they look over her shoulder all the time. || Trustees APPOINT and SUPERVISE the AMC
 And there are two helpers. The papers do not lie with the cook, but with the custodian. || CUSTODIAN: keeps the securities safe
 And somebody writes down who has how many units. This is the registrar and transfer agent. CAMS and KFintech are such firms. || REGISTRAR AND TRANSFER AGENT: records of unit holders (CAMS, KFintech)
@@ -41,7 +41,7 @@ The trustees. || TRUSTEES
 And who keeps the securities? || Keeps the securities? || 6
 The custodian. || CUSTODIAN
 ## How did it come to India?
-In sixty-three Parliament founded the Unit Trust of India, UTI. A year later came its first fund, Unit Scheme sixty-four. || 1963: UNIT TRUST OF INDIA · 1964: UNIT SCHEME 64, the first
+Now let us see how mutual funds grew in India. In nineteen sixty-three, Parliament founded the Unit Trust of India, UTI, and a year later came its first fund, Unit Scheme sixty-four. || 1963: UNIT TRUST OF INDIA · 1964: UNIT SCHEME 64, the first
 For twenty-three years it was alone in the country. || PHASE 1, 1964 to 1987: only UTI
 In eighty-seven the public sector banks came in, State Bank first. || PHASE 2, from 1987: PUBLIC SECTOR banks · SBI MUTUAL FUND
 In ninety-three the private ones, first Kothari Pioneer. And SEBI wrote its first rules. || PHASE 3, from 1993: PRIVATE funds · KOTHARI PIONEER · SEBI rules
@@ -52,11 +52,11 @@ The Unit Trust of India. || UTI
 Which was the first private one? || First private fund? || 6
 Kothari Pioneer. || KOTHARI PIONEER, 1993
 ## Who watches?
-SEBI regulates mutual funds. Not the Reserve Bank. || REGULATOR: SEBI
+Next, who watches over mutual funds? SEBI regulates them, not the Reserve Bank. || REGULATOR: SEBI
 But there is another name, and the exam likes to put it beside SEBI. AMFI, the Association of Mutual Funds in India, founded in ninety-five. || ASSOCIATION OF MUTUAL FUNDS IN INDIA (AMFI), 1995
 It is the club of the asset management companies. It wants the whole trade to grow and to be honest. || The industry's own body: develops the trade, CODE OF CONDUCT
 So, who regulates? SEBI. Who fosters and develops? AMFI. || REGULATES → SEBI · DEVELOPS → AMFI
-Whoever wants to sell funds needs a number from AMFI, the A-R-N. || SELLERS need an AMFI REGISTRATION NUMBER (ARN)
+Whoever wants to sell mutual funds must hold an AMFI Registration Number, called an A-R-N. || SELLERS need an AMFI REGISTRATION NUMBER (ARN)
 Two more things protect Asif. If he wants his money back, he must have it within three working days. || MONEY BACK: within 3 WORKING DAYS
 And if the fund changes its whole nature, he may leave within thirty days. || FUND CHANGES its basic nature: 30 DAYS to leave free
 Who regulates mutual funds? || Regulator? || 6
@@ -68,7 +68,7 @@ Within three working days. || 3 WORKING DAYS
 ## And what may a bank do?
 Our bank sells funds too, and there are three things it may not do. It may not promise a return. || BANK as a seller: NO promise of a return
 It may not buy units back from one customer and give them to another. And it must say clearly that it is not liable for a loss. || NOT buy back units · must say: the bank is NOT liable
-If a bank wants to have its own fund with risk, it needs a separate company for it. || OWN fund: only through a SUBSIDIARY or JOINT VENTURE
+If a bank wants to run its own mutual fund, it cannot do so inside a bank department; it must set up a separate subsidiary or a joint venture. || OWN fund: only through a SUBSIDIARY or JOINT VENTURE
 And what does it bring the country? Small savings go into companies. Funds buy when foreigners sell. And they vote at the meetings of the companies. || FOR THE COUNTRY: savings → companies · steadier market · better governance
 May a bank promise a customer eight per cent on a fund? || Bank promises 8% on a fund: allowed? || 6
 No. || NO

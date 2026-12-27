@@ -70,7 +70,7 @@ N014 · Now the three British banks. In nineteen twenty-one they become one, the
 
 > 1 C: "1921: three banks → IMPERIAL BANK OF INDIA"
 
-N015 · And on the first of July fifty-five the Imperial Bank becomes the State Bank of India, by a law of its own.
+N015 · And on the first of July nineteen fifty-five, the Imperial Bank became the State Bank of India by an Act of Parliament.
 
 > 1 C: "1 JULY 1955: IMPERIAL BANK → STATE BANK OF INDIA"
 
@@ -100,7 +100,7 @@ N021 · From three.
 
 ## Sixty-nine and eighty
 
-N022 · Mr Dubey was a young clerk then. On a Saturday in July he read in the newspaper that he now worked for the government.
+N022 · Mr Dubey was a young clerk then. On Saturday, the nineteenth of July nineteen sixty-nine, he read in the newspaper that he now worked for the government.
 
 > 1 C: "19 JULY 1969"
 
@@ -116,7 +116,7 @@ N025 · By deposits, not by capital. That is the trap.
 
 > 1 C: "TRAP: by DEPOSITS, not by capital"
 
-N026 · And in April eighty came six more. This time the line was two hundred crore.
+N026 · And in April nineteen eighty came six more banks; this time the deposit line was two hundred crore.
 
 > 1 C: "15 APRIL 1980: 6 BANKS · DEPOSITS of Rs 200 CRORE and more"
 
@@ -140,7 +140,7 @@ N031 · Say them once with me, from south to north. Vijaya, Corporation, Andhra.
 
 > 1 C: "VIJAYA · CORPORATION · ANDHRA · NEW BANK · ORIENTAL · PUNJAB AND SIND"
 
-N032 · Everything else is from the first time. The exam likes Dena Bank, Allahabad Bank, Syndicate Bank and UCO Bank.
+N032 · Everything else is from nineteen sixty-nine. The exam likes Dena Bank, Allahabad Bank, Syndicate Bank, and UCO Bank, which is headquartered in Kolkata.
 
 > 1 C: "1969: DENA · ALLAHABAD · SYNDICATE · UCO · CANARA · UNION · BANK OF INDIA · BARODA · and others"
 
@@ -186,7 +186,7 @@ N042 · UCO in sixty-nine, Andhra in eighty.
 
 ## The great mergers
 
-N043 · Then the calendars begin to disappear. The first in ninety-three. New Bank of India goes into Punjab National Bank.
+N043 · Then the calendars began to disappear. The first merger was in nineteen ninety-three, when New Bank of India merged into Punjab National Bank.
 
 > 1 C: "1993: NEW BANK OF INDIA → PUNJAB NATIONAL BANK"
 
@@ -206,7 +206,7 @@ N047 · Remember it with one word, D-V-B. Dena, Vijaya, Baroda.
 
 > 1 C: "D · V · B"
 
-N048 · And a year later ten banks become four.
+N048 · And in April twenty twenty, ten banks became four.
 
 > 1 C: "1 APRIL 2020: 10 banks → 4"
 

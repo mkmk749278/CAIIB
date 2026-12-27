@@ -90,7 +90,7 @@ N019 · For her small stall it may do. For a company it is forbidden.
 
 > 1 C: "COMPANY: NOT allowed"
 
-N020 · Has double entry any weak points? Yes, two. It needs trained people and more books. And it does not find every mistake.
+N020 · Does double entry have any limitations? Yes, two. It needs trained people and more books. And it does not find every mistake.
 
 > 1 C: "DOUBLE ENTRY, weak points: more COST and work · does NOT find every error"
 
@@ -128,11 +128,11 @@ N028 · The exam gives you cases of this again and again. Stock at the lower of 
 
 > 1 C: "STOCK at the lower of cost and NRV · PROVISION for doubtful debts · CONTINGENCY reserve"
 
-N029 · And if partners have a life insurance together, it stands at the surrender value, so what they would get today.
+N029 · And if partners hold a joint life insurance policy, it is shown at its lower surrender value, what they would get today, rather than the full insured sum.
 
 > 1 C: "JOINT LIFE POLICY at SURRENDER VALUE"
 
-N030 · A loss is likely, but we do not know the exact amount. Do we wait? No, we take the best guess.
+N030 · A loss is likely, but we do not know the exact amount. Do we wait? No, we take the best reasonable estimate.
 
 > 1 C: "Amount not sure: BEST ESTIMATE"
 
@@ -150,7 +150,7 @@ N033 · Writing a gain that is not yet there.
 
 ## When does the sale count?
 
-N034 · A hotel owner is taking brinjal on trial. If my cook does not like them, he says, I bring them back within two days. Is it a sale now?
+N034 · A hotel owner is taking brinjal on trial. If my cook does not like them, he says, I will bring them back within two days. Is it a sale now?
 
 > 1 C: "Goods ON APPROVAL"
 
@@ -166,7 +166,7 @@ N037 · From this come a few cases. Sankari puts ten jars into a friend's shop, 
 
 > 1 C: "CONSIGNMENT: when the agent has SOLD to a third person"
 
-N038 · Goods that are paid at the door count when the cash is there.
+N038 · Goods sold on cash on delivery count as revenue only when the cash is collected.
 
 > 1 C: "CASH ON DELIVERY: when the CASH is received"
 
@@ -270,7 +270,7 @@ N062 · Twenty thousand.
 
 > 1 C: "Rs 20,000"
 
-N063 · He owns goods and tools for nine lakh, and his own capital is four lakh. How much does he owe others?
+N063 · He owns goods and tools worth nine lakh, and his own capital is four lakh. How much does he owe others?
 
 > 1 C: "Assets 9 lakh · capital 4 lakh: liabilities?" · H: 9 s
 
@@ -280,7 +280,7 @@ N064 · Five lakh.
 
 ## Five questions, the way the paper asks them
 
-N065 · Muthammal has a break, so she plays with us. Five questions. First. Every debit has a credit of the same size. Under which concept?
+N065 · Muthammal has a short break, so let us run through five quick questions. First. Every transaction has two equal sides, a debit and a credit of the same size. Under which concept?
 
 > 1 C: "1. Every debit has an equal credit: which concept?" · H: 7 s
 
@@ -304,7 +304,7 @@ N070 · Realisation.
 
 > 1 C: "REALISATION"
 
-N071 · Fourth. We make a provision for doubtful customers. Which convention tells us to?
+N071 · Fourth. We make a provision for doubtful debts. Which convention requires this?
 
 > 1 C: "4. Provision for doubtful debts: which convention?" · H: 7 s
 
@@ -322,7 +322,7 @@ N074 · Accrual.
 
 ## From memory
 
-N075 · Look at the two pans once more. What lies left, and what lies right?
+N075 · Picture the two pans of the scale once more. What goes on the left side, and what goes on the right side?
 
 > 1 M: ASSETS = LIABILITIES + CAPITAL · every deal two sides → SINGLE ENTRY: no trial balance → PRUDENCE: losses now, gains when real → REALISATION: approval, consignment, cash on delivery, service by year → ACCRUAL: right to the money · CASH: money itself · NPA on cash · H: 13 s
 

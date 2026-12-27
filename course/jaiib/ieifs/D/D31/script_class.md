@@ -66,7 +66,7 @@ N013 · The close-ended one.
 
 ## The first tray, shares
 
-N014 · All companies on the exchange are put in one long row, the largest first.
+N014 · Now let us go along the five trays. Tray one is equity funds, all companies on the exchange are put in one long row, the largest first.
 
 > 1 C: "Companies in a row by MARKET VALUE"
 
@@ -132,7 +132,7 @@ N029 · Three.
 
 ## The second tray, bonds
 
-N030 · Here are sixteen kinds, and the exam wants four.
+N030 · Tray two is debt funds, which invest in bonds. SEBI lists sixteen kinds, and the exam asks about three of them.
 
 > 1 C: "DEBT FUNDS: 16 kinds"
 
@@ -148,7 +148,7 @@ N033 · A floater fund has at least sixty-five per cent in bonds whose interest 
 
 > 1 C: "FLOATER FUND: at least 65% in FLOATING RATE paper"
 
-N034 · And a rule for all of them. Not more than twenty per cent of the money into one branch of industry.
+N034 · And one rule for all debt funds: not more than twenty per cent of the money may go into any one sector.
 
 > 1 C: "ONE SECTOR: at most 20% of the fund"
 
@@ -194,7 +194,7 @@ N044 · The third tray is mixed, like a plate with sweet and salty. Shares and b
 
 > 1 C: "HYBRID: shares + bonds"
 
-N045 · The fourth is for one goal. For old age, or for the children.
+N045 · The fourth tray is solution-oriented funds, built for one goal like retirement or children's education.
 
 > 1 C: "SOLUTION-ORIENTED: RETIREMENT · CHILDREN"
 
@@ -248,7 +248,7 @@ N057 · It may be open for fifteen days at most, and for at least three working 
 
 > 1 C: "OPEN: at least 3 working days, at most 15 DAYS"
 
-N058 · There is a smallest sum that it must collect. If too little comes, everybody gets his money back.
+N058 · There is a minimum subscription amount it must collect; if too little comes in, everybody gets their money back.
 
 > 1 C: "THRESHOLD: minimum sum to collect, otherwise REFUND"
 

@@ -44,7 +44,7 @@ N008 · Everything else is secondary. It sends money, collects cheques, gives gu
 
 > 1 C: "SECONDARY: transfers · collection · guarantees · lockers · insurance"
 
-N009 · And by lending it creates new deposits. You remember the chain from the thousand rupees of Salma.
+N009 · And by lending, a bank creates new deposits, each loan spent comes back into the banking system as someone else's deposit.
 
 > 1 C: "By lending, banks CREATE CREDIT"
 
@@ -90,7 +90,7 @@ N019 · NACH.
 
 ## Two boxes
 
-N020 · Now sort the boards. The question is only this. Is the bank in the list at the back of the Reserve Bank of India Act?
+N020 · Now let us sort the boards into two boxes. The question is simple: is the bank listed in the second schedule of the Reserve Bank of India Act?
 
 > 1 C: "SECOND SCHEDULE of the RBI ACT, 1934"
 
@@ -118,7 +118,7 @@ N026 · A scheduled bank keeps its cash reserve under section forty-two. A non-s
 
 > 1 C: "CASH RESERVE: section 42 RBI ACT ↔ section 18 BANKING REGULATION ACT"
 
-N027 · And the minimum capital of any banking company is in section eleven.
+N027 · And the minimum capital requirement for any banking company is laid down in section eleven of the Banking Regulation Act.
 
 > 1 C: "MINIMUM CAPITAL of a banking company: SECTION 11, BANKING REGULATION ACT"
 
@@ -236,7 +236,7 @@ N054 · Non-scheduled.
 
 ## The bank with the tractor
 
-N055 · And here is our village bank. Its law is of seventy-six.
+N055 · And now our village bank, the regional rural bank, created under the Regional Rural Banks Act of nineteen seventy-six.
 
 > 1 C: "REGIONAL RURAL BANKS ACT, 1976"
 
@@ -314,7 +314,7 @@ N073 · No, section eighteen of the Banking Regulation Act.
 
 > 1 C: "NO: SECTION 18"
 
-N074 · And, one thousand crore are needed to come into the second schedule. Right?
+N074 · And, one thousand crore is needed to come into the second schedule. Right?
 
 > 1 C: ""Rs 1,000 crore for the Second Schedule": right?" · H: 8 s
 

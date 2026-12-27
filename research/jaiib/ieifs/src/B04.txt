@@ -22,7 +22,7 @@ Long ago money was worth something by itself, a silver coin for example. That is
 Our note is paper that cost a few rupees to print. It is money because the law says so. This is called fiat money. || FIAT MONEY: no value of its own, money by order of the State
 And then there is something that is almost money. You cannot pay the barber with a Treasury bill, but you can turn it into cash very fast. Near money. || NEAR MONEY: Treasury bills, time deposits
 A credit card is none of these. With it you do not pay with your money, you borrow somebody else's. || CREDIT CARD = a loan, NOT money
-A thing measures value, a thing stores value, a thing directly raises the output of a factory. Which of these three is not the work of money? || Measures value · stores value · directly raises output: which is NOT a function? || 8
+Measuring value, storing value, or directly raising the output of a factory. Which of these three is not a function of money? || Measures value · stores value · directly raises output: which is NOT a function? || 8
 The output of the factory. || RAISING OUTPUT
 ## Who makes the note, who makes the coin?
 Mythili has a one rupee note in the drawer, an old one. She turns it round. The governor's signature is missing. Somebody else has signed. || The Re 1 note: whose signature?
@@ -55,7 +55,7 @@ That is broad money, and when the newspaper says that the money supply has grown
 And two and four? They belong to the post office. If you add the post office savings accounts to M one, you have M two. || M2 = M1 + POST OFFICE SAVINGS deposits
 And if you add all post office deposits to M three, you have M four. || M4 = M3 + ALL POST OFFICE deposits
 But without the National Savings Certificates. || WITHOUT National Savings Certificates (NSC)
-So the odd ones are the banks, one and three. The even ones carry the post office on top. || 1 and 3 = banks · 2 and 4 = plus the POST OFFICE
+So remember it like this: the odd numbers, M one and M three, are only banks, while the even numbers, M two and M four, add the post office on top. || 1 and 3 = banks · 2 and 4 = plus the POST OFFICE
 One more thing is left out everywhere. If our bank keeps a deposit with another bank, this is not counted. Money between banks belongs to no customer. || INTER-BANK deposits: never counted
 Ten lakh rupees are lying in the vault of Tawa Bank. Do they count in M zero, or in M one? || Rs 10 lakh in our vault: M0 or M1? || 7
 In M zero. For M one, only the currency with the public counts. || M0
@@ -76,13 +76,13 @@ Now you, with the same figures. How large is narrow money, M one? || Same figure
 Ten thousand with the public, ten thousand demand deposits, and five thousand other deposits. Twenty-five thousand crore. || M1 = 10,000 + 10,000 + 5,000 = Rs 25,000 crore
 ## Where does it come from?
 You can look at the same money from the other side, too. So far we asked who holds it. Now we ask how it came into the world. || Same money, other side: its SOURCES
-It came when a bank gave credit. To the government. To shops and factories. || M3 SOURCES: 1. net bank credit to the GOVERNMENT + 2. bank credit to the COMMERCIAL SECTOR
+First, money enters when banks give credit to the government; second, when they give credit to shops and factories. || M3 SOURCES: 1. net bank credit to the GOVERNMENT + 2. bank credit to the COMMERCIAL SECTOR
 It came when dollars were bought, and paid for in rupees. And the government's coins are money too. || + 3. net FOREIGN ASSETS of banks + 4. government's CURRENCY liabilities (coins)
 And one thing is subtracted: non-monetary liabilities, which is the part of what banks owe that is not money, like their capital and reserves. || − 5. net NON-MONETARY LIABILITIES
 Four with a plus, one with a minus. In the exam, trick options often flip that last minus into a plus. || 1 + 2 + 3 + 4 − 5
 For M zero it is the same, only that the Reserve Bank stands there instead of all banks. || M0 sources: the same idea, with RBI's own credit and foreign assets
 And how often do we get these numbers? M zero every week, and M three every second week. || M0: WEEKLY · M3: FORTNIGHTLY
-There are also three circles named with an L, for liquidity. The first matches M four, going over the post office, and the next two reach the finance companies. || LIQUIDITY AGGREGATES: L1 = NM3 (broad money of residents) + post office savings banks (no NSC)
+There are also three circles named with an L, for liquidity. L one matches M four by covering the post office, while L two and L three reach out to financial institutions and finance companies. || LIQUIDITY AGGREGATES: L1 = NM3 (broad money of residents) + post office savings banks (no NSC)
 The second one adds the term money of big financial institutions, and the third one the public deposits of finance companies. || L2 = L1 + term money of financial institutions · L3 = L2 + public deposits of NBFCs
 Credit to the government, credit to business, foreign assets, non-monetary liabilities. Which of them do you subtract? || Which source item is SUBTRACTED? || 9
 The non-monetary liabilities. || NET NON-MONETARY LIABILITIES
@@ -94,7 +94,7 @@ Hafiz fills in the return for the Reserve Bank. A deposit that another bank keep
 No. Money between banks is left out. || NO: inter-bank
 A customer moves two lakh rupees from the savings account to a fixed deposit. What happens to M one, and what to M three? || Rs 2 lakh from savings to FD: M1? M3? || 10
 M one falls by two lakh. M three stays the same, because both kinds are in it. || M1 DOWN · M3 UNCHANGED
-And the customer asks which highest note is not printed today, though the law allows it. What does Nirmali say? || The highest note allowed by law? || 6
+And the customer asks what is the highest denomination note allowed by law, even though it is not printed today. What does Nirmali say? || The highest note allowed by law? || 6
 Ten thousand rupees. || Rs 10,000
 ## Five questions, the way the paper asks them
 Pannalal's coins are counted. On each heap Deshraj puts a slip with a question. First. What is M three also called? || 1. M3 is also called? || 6

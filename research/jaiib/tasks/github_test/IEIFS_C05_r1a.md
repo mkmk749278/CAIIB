@@ -8,7 +8,7 @@ The students watch a video, so a picture is on the screen while the voice speaks
 **Part 2: the fixes.** For each fault that matters, one line edit: `OLD: "<the exact sentence>"` then `NEW: "<better sentence>"` and one line why. Simple Indian English, words a teacher would say. Never change a fact, a name, a year, a count or a pause. A new line must not say, or hint at, the answer to a later question. Always give the five weakest lines, also when the scores are high: a report without any OLD / NEW edit is not counted.
 **Part 3: the pauses.** For every "(pause N seconds)": is the answer already given in the lines before it, or is the pause too short to think? List only the faults.
 
-Save your answer as `research/jaiib/tasks/github_test/answers/IEIFS_C05_r1a.md` on the branch `gemini/listen-1`.
+Save your answer as `research/jaiib/tasks/github_test/answers/IEIFS_C05_r1a.md` on the branch `gemini/listen-2`.
 
 ---
 
@@ -52,7 +52,7 @@ Loans come as a term loan, as cash credit, as an overdraft, or by discounting a 
 
 Everything else is secondary. It sends money, collects cheques, gives guarantees, rents lockers, and sells insurance.
 
-And by lending it creates new deposits. You remember the chain from the thousand rupees of Salma.
+And by lending, a bank creates new deposits, each loan spent comes back into the banking system as someone else's deposit.
 
 Around it there are helpers that are asked by name. IMPS, the immediate payment service. It works day and night, up to five lakh rupees at once.
 
@@ -74,7 +74,7 @@ Which system pays thousands of salaries and instalments at once? (pause 6 second
 
 NACH.
 
-Now sort the boards. The question is only this. Is the bank in the list at the back of the Reserve Bank of India Act?
+Now let us sort the boards into two boxes. The question is simple: is the bank listed in the second schedule of the Reserve Bank of India Act?
 
 If yes, it is a scheduled bank. If no, a non-scheduled bank.
 
@@ -88,7 +88,7 @@ So read the question. In the list, five lakh. A new licence, a thousand crore.
 
 A scheduled bank keeps its cash reserve under section forty-two. A non-scheduled one under section eighteen of the Banking Regulation Act.
 
-And the minimum capital of any banking company is in section eleven.
+And the minimum capital requirement for any banking company is laid down in section eleven of the Banking Regulation Act.
 
 How much capital and reserves does a bank need to come into the second schedule? (pause 7 seconds)
 
@@ -144,7 +144,7 @@ Scheduled or non-scheduled? (pause 6 seconds)
 
 Non-scheduled.
 
-And here is our village bank. Its law is of seventy-six.
+And now our village bank, the regional rural bank, created under the Regional Rural Banks Act of nineteen seventy-six.
 
 The central government opens it, if a large bank asks for it and stands behind it. That large bank is the sponsor bank.
 
@@ -182,7 +182,7 @@ It says, a local area bank keeps its cash reserve under section forty-two. Right
 
 No, section eighteen of the Banking Regulation Act.
 
-And, one thousand crore are needed to come into the second schedule. Right? (pause 8 seconds)
+And, one thousand crore is needed to come into the second schedule. Right? (pause 8 seconds)
 
 No, five lakh. The thousand crore are for a new universal bank.
 

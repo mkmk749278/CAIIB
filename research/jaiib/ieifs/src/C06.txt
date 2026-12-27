@@ -33,7 +33,7 @@ Small farmers, small shops, small workshops. Financial inclusion, says the paper
 So half of its loans must be of twenty-five lakh or less. || At least 50% of loans: up to Rs 25 LAKH each
 And sixty per cent must go to the priority sectors. Here is a trap. Until last year it was seventy-five, and old questions still say so. || PRIORITY SECTOR: 60% (old: 75%)
 It may not depend on one customer. At most ten per cent of its capital to one, and fifteen to a group. || ONE borrower: 10% · a GROUP: 15% of capital funds
-Its capital is two hundred crore. || CAPITAL: Rs 200 CRORE
+To open a new small finance bank, the minimum capital needed is two hundred crore. || CAPITAL: Rs 200 CRORE
 Can it grow up and become a normal bank? Yes, a universal bank. For that it needs a net worth of a thousand crore, five good years, and assets of fifty thousand crore on average. || → UNIVERSAL BANK: net worth Rs 1,000 CRORE · 5 years · average assets Rs 50,000 CRORE
 The last condition is new, since December twenty twenty-six. || Rs 50,000 crore: NEW since 3 December 2026
 What share must go to the priority sectors today? || Small finance bank: priority sector? || 6
@@ -48,13 +48,13 @@ The small finance bank. || SMALL FINANCE BANK
 A co-operative bank is a society of people who help one another. Saroj has a share of a hundred rupees, and she votes like everybody else. || CO-OPERATIVE BANK: members · ONE MEMBER, ONE VOTE
 There are two families. In the city the urban co-operative banks. They know their quarter, the small shops and the savers. || URBAN CO-OPERATIVE BANKS: small borrowers, local
 Large business, foreign exchange and guarantees are rare there. That is a past question. || Rarely: wholesale banking · foreign exchange · non-fund business
-In the village there is a staircase of three steps. At the bottom the society in the village, the primary agricultural credit society. || VILLAGE, short loans: 3 STEPS
-Above it the bank of the district. And at the top the bank of the State. || PRIMARY SOCIETY → DISTRICT CENTRAL → STATE CO-OPERATIVE BANK
+In the village, short-term credit uses a staircase of three steps. At the bottom is the village society, the primary agricultural credit society. || VILLAGE, short loans: 3 STEPS
+Above it sits the District Central Co-operative Bank, and at the top sits the State Co-operative Bank. || PRIMARY SOCIETY → DISTRICT CENTRAL → STATE CO-OPERATIVE BANK
 For long loans, for land and wells, there is another staircase with only two steps. || LONG LOANS: 2 STEPS (primary and State land banks)
 Who regulates them? For everything that is banking, the Reserve Bank. It got more power in twenty twenty, over their boards, their books, and over mergers. || RBI: regulates and supervises · more power since 2020
 This is true even if the bank works in several States. || MULTI-STATE bank: RBI too
 But the small society in the village is not a bank, and the Reserve Bank does not regulate it. || VILLAGE SOCIETY: NOT under the RBI
-A director may now stay for ten years. Before it was eight. || DIRECTORS: up to 10 YEARS (old: 8)
+Also, a director on a co-operative bank's board may now serve for ten years, up from eight earlier. || DIRECTORS: up to 10 YEARS (old: 8)
 And one surprise. Of all kinds of bank in India this is the most numerous. More than a thousand four hundred in the cities alone. || MOST NUMEROUS: co-operative banks, more than 1,400 urban ones
 Can such a bank be a scheduled bank? Yes, if it is large. Deposits of more than a thousand crore for two years, and a good cushion of capital. || SCHEDULED: deposits above Rs 1,000 CRORE for 2 years (old: Rs 200 crore)
 Who supervises the banking of a co-operative bank that works in several States? || Multi-State co-operative bank: who supervises banking? || 7
@@ -64,9 +64,9 @@ Three. || THREE
 Which kind of bank is the most numerous in India? || Most numerous kind of bank? || 6
 Co-operative banks. || CO-OPERATIVE BANKS
 ## Three strange words
-You know the finance companies that lend without being a bank. If lending happens outside the normal rules for banks, people call it shadow banking. || SHADOW BANKING: credit OUTSIDE normal bank rules
+Now for those three strange words I promised. First, shadow banking: when finance companies lend outside the normal rules for banks. || SHADOW BANKING: credit OUTSIDE normal bank rules
 Finance companies are not in the shadow any more. The Reserve Bank has put them on four floors, by size and danger. Base, middle, upper, top. We go through that house later. || FINANCE COMPANIES: 4 LAYERS: BASE · MIDDLE · UPPER · TOP
-The neo bank you know already. No branch, only an app. || NEO BANK: only DIGITAL
+Second is a neo bank, a digital-only bank with no physical branch, just an app. || NEO BANK: only DIGITAL
 And free banking is a word from history. Each bank printed its own notes, and no central bank stopped it. || FREE BANKING: banks print their OWN notes
 Banks that print their own notes. What is that called? || Banks print their own notes: called? || 6
 Free banking. || FREE BANKING

@@ -3,7 +3,7 @@
 - Status: draft for the listeners
 - Syllabus: D12.1 to D12.6 (credit rating: meaning, agencies, history, features, importance, benefits).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026". SEBI (Credit Rating Agencies) Regulations, 1999.
-- Story: railway platform poster in Itarsi: Mythili, Deshraj, Anusuya; retired teacher Mr Lakhera. Case: Suvarnamukhi Commercial Bank, Tirupati is not used; case Manjira Commercial Bank, Sangareddy: Swapna, Kareem.
+- Story: railway platform poster in Itarsi: Mythili, Deshraj, Anusuya; retired teacher Mr Lakhera. Case: Manjira Commercial Bank, Sangareddy: Swapna, Kareem.
 - Greeting / goodbye: fresh for D27.
 ===
 ## Opening
@@ -40,10 +40,10 @@ Experian. || EXPERIAN
 With whom must a rating agency register? || Registered with? || 6
 With SEBI. || SEBI
 ## How did it begin?
-In America people bought railway bonds, and nobody knew which railway would go bankrupt. In nineteen nine John Moody printed a book with letters. || 1909: JOHN MOODY rates RAILWAY bonds, USA
+Now, how did credit rating begin? In America, people bought railway bonds without knowing which railway might fail, so in nineteen oh nine John Moody printed a book with letter ratings. || 1909: JOHN MOODY rates RAILWAY bonds, USA
 India waited till eighty-seven. A committee under Vaghul wrote about the money market, and it said, we need such an agency. || VAGHUL COMMITTEE, 1987
 So ICICI and UTI founded CRISIL, our first. || CRISIL, 1987: ICICI + UTI, India's FIRST
-Then ICRA in ninety-one, founded by IFCI. And CARE in ninety-three, founded by IDBI. || ICRA, 1991: IFCI · CARE, 1993: IDBI
+Then came ICRA in nineteen ninety-one, founded by IFCI, and CARE in nineteen ninety-three, founded by IDBI. || ICRA, 1991: IFCI · CARE, 1993: IDBI
 In ninety-nine SEBI wrote rules for all of them. || SEBI REGULATIONS, 1999
 Which was the first rating agency in India? || First rating agency in India? || 6
 CRISIL. || CRISIL
@@ -52,19 +52,19 @@ ICICI and UTI. || ICICI · UTI
 And whose committee had recommended it? || CRISIL: which committee? || 6
 Vaghul's. || VAGHUL
 ## A rating lives
-Double A plus today does not mean double A plus for ever. The agency watches the bond until the last day. This is surveillance. || SURVEILLANCE: until the bond is repaid
+Next, what happens after a rating is given? Double A plus today does not stay double A plus for ever, the agency watches the bond until repayment, and this is called surveillance. || SURVEILLANCE: until the bond is repaid
 If things go better, there is an upgrade. If they go worse, a downgrade. || UPGRADE · DOWNGRADE
 Suppose the company is angry and does not answer any more. Then the agency goes on, and writes beside the rating, issuer not cooperating. || ISSUER NOT COOPERATING: the rating continues
 And suppose the company does not like its letters. May it hide them? No. The agency must publish them even then. || The rating is PUBLISHED, even if the company does not accept it
-Otherwise companies would go from shop to shop until somebody gives them nice letters. || Prevents RATING SHOPPING
+Otherwise companies would do rating shopping, going from agency to agency until somebody gives them nice letters. || Prevents RATING SHOPPING
 The company does not accept its rating. Must the agency publish it? || Company refuses its rating: published? || 6
 Yes. || YES
 How long does the agency watch a rated bond? || Surveillance: how long? || 6
 Until it is repaid. || until MATURITY
 ## For whom is it good?
-For Mr Lakhera, first of all. He cannot read a balance sheet of two hundred pages. He can read three letters. || INVESTOR: easy to read · saves research · compares
+Now, who benefits from credit ratings? First, investors like Mr Lakhera, he cannot read a two-hundred-page balance sheet, yet he can read three letters. || INVESTOR: easy to read · saves research · compares
 For the company. Good letters mean lower interest, and buyers who have never heard of it. || COMPANY: LOWER interest · more buyers · good name
-And for banks. For a loan to a well rated company, a bank must keep less capital. || BANK: rating decides the RISK WEIGHT → capital
+And for banks, a good rating lowers the risk weight of the loan, so the bank has to keep less capital. || BANK: rating decides the RISK WEIGHT → capital
 Pension funds and insurers may buy only what is at least of investment grade. What that is, we see tomorrow. || PENSION FUNDS, INSURERS: only good ratings
 All of this makes the market more open. One side knew everything, and the other nothing. The rating stands between them. || Bridges the gap: company KNOWS ↔ investor does NOT
 A company improves from single A to double A. Does it pay more or less interest on its next bond? || Better rating: interest up or down? || 7

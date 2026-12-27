@@ -96,7 +96,7 @@ Then there is one last door, the marginal standing facility, M-S-F. It lends for
 
 It costs more, so that nobody comes for fun. We call this a penal rate.
 
-What does the bank give, if it has no spare bonds? It has bonds that it must keep by law. Here it may use a part of those.
+What does the bank give if it has no spare bonds? It may dip into a part of the mandatory government bonds it holds for its SLR.
 
 How much? Two per cent of its deposits, roughly. Exactly, it is two per cent of its net demand and time liabilities.
 
@@ -104,7 +104,7 @@ In a normal repo that is not allowed. There you need extra bonds.
 
 And nobody will pay another bank more than six point two five, because this door is always open. So this is the ceiling.
 
-Between floor and ceiling is the corridor. It is half a per cent high, with the repo rate exactly in the middle.
+Between floor and ceiling is the corridor, half a per cent wide, with a quarter per cent below and a quarter per cent above the repo rate.
 
 Which rate is the ceiling of the corridor? (pause 6 seconds)
 
@@ -114,7 +114,7 @@ For how long does a bank borrow there? (pause 6 seconds)
 
 For one night.
 
-How much of its S-L-R may a bank use there? (pause 7 seconds)
+How much of its SLR may a bank use there? (pause 7 seconds)
 
 Two per cent of its net demand and time liabilities.
 
@@ -122,7 +122,7 @@ If the repo rate goes to six and a half, where are floor and ceiling? (pause 11 
 
 Six point two five, and six point seven five.
 
-The second six point two five is the Bank Rate. It is the oldest of them all.
+Now, why did six point two five appear twice? The second six point two five is the Bank Rate, the oldest rate of them all.
 
 In old times a trader had a bill. That is a paper on which a buyer promises to pay in three months. The bank bought it from him, and the Reserve Bank bought it from the bank.
 
@@ -142,7 +142,7 @@ Why is it a weak tool in India? (pause 8 seconds)
 
 Because few bills are traded here.
 
-Look at the leaf in the water. It moves up and down, but it stays between the two steps.
+Imagine a leaf floating in the water between the lower and upper steps, it moves up and down, yet stays inside the corridor.
 
 The leaf is the rate at which banks lend to each other for one night, without security. You know it from last time, the call rate.
 
@@ -168,7 +168,7 @@ Hawkish.
 
 Now let us test the steps in another branch, at ten in the evening. In Korba, Ishwari closes the books at Hasdeo Commercial Bank, and Pramod counts.
 
-Forty crore are left over, and no bank wants them. Where does she put them, and at what rate? (pause 9 seconds)
+Forty crore is left over, and no bank wants it. Where does she put it, and at what rate? (pause 9 seconds)
 
 Into the standing deposit facility, at five point seven five.
 
@@ -176,11 +176,11 @@ The next night she is short, and has only the bonds that the law wants. Which wi
 
 The marginal standing facility.
 
-The bank's net demand and time liabilities are eight thousand crore. How far may she go there below her S-L-R? (pause 12 seconds)
+The bank's net demand and time liabilities are eight thousand crore. How far may she go there below her SLR? (pause 12 seconds)
 
 A hundred and sixty crore.
 
-She borrows a hundred crore for one night. What does it cost, roughly, at six point two five per cent? (pause 20 seconds)
+Take your calculator: she borrows a hundred crore for one night at six point two five per cent a year. Divide by three sixty-five, what does one night cost, roughly? (pause 20 seconds)
 
 About one lakh seventy-one thousand rupees.
 
@@ -212,6 +212,6 @@ And the Bank Rate? (pause 6 seconds)
 
 As high as the upper step.
 
-Now you have heard two short names all afternoon, C-R-R and S-L-R. Vikas asks, if a bank receives a hundred rupees from me, how many may it lend?
+Now you have heard two short names all afternoon, CRR and SLR. Vikas asks, if a bank receives a hundred rupees from me, how many may it lend?
 
 How many must lie at the Reserve Bank, and how many must be in bonds? Deshraj, your slippers are swimming away.

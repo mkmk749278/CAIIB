@@ -86,11 +86,11 @@ N018 · Goods that go back have books too, the purchases return book and the sal
 
 > 1 C: "PURCHASES RETURN BOOK: goods sent back · SALES RETURN BOOK: goods that come back"
 
-N019 · A van bought on credit goes into none of them, because she does not trade in vans.
+N019 · A van bought on credit goes into none of these books because she does not trade in vans; it is recorded in the journal proper.
 
 > 1 C: "Van on credit: NOT in the purchases book"
 
-N020 · Four papers get mixed up. When a customer pays, you give a receipt.
+N020 · Three papers often get mixed up. When a customer pays, you give a receipt.
 
 > 1 C: "RECEIPT: customer has paid"
 
@@ -156,7 +156,7 @@ N035 · Listen for these small words. Outstanding, prepaid, accrued, in advance.
 
 > 1 C: "Small words: outstanding, prepaid, accrued, in advance → PERSONAL"
 
-N036 · People who owe us money are debtors. People to whom we owe money are creditors. Both are here, and bills too that we will be paid.
+N036 · People who owe us money are debtors. People to whom we owe money are creditors. Both are here, along with bills receivable and bills payable.
 
 > 1 C: "DEBTOR: owes US · CREDITOR: WE owe · BILLS RECEIVABLE: personal"
 
@@ -224,7 +224,7 @@ N051 · The third cupboard is almost empty, and there is a reason for it. Here a
 
 > 1 C: "NOMINAL ACCOUNTS: EXPENSES, LOSSES, INCOMES, GAINS"
 
-N052 · Salary, rent, carriage, interest, depreciation, bad debts, commission.
+N052 · Salary, rent, and carriage, which means transport cost. Interest, depreciation, bad debts and commission too.
 
 > 1 C: "SALARY · RENT · CARRIAGE · INTEREST · DEPRECIATION · BAD DEBTS · COMMISSION"
 
@@ -236,7 +236,7 @@ N054 · These two accounts are nominal themselves.
 
 > 1 C: "TRADING, PROFIT AND LOSS ACCOUNT = NOMINAL"
 
-N055 · The other two cupboards stay full. People and things go over into the balance sheet and into the next year.
+N055 · The other two cupboards stay full. Personal and real accounts are carried forward into the balance sheet and into the next year.
 
 > 1 C: "PERSONAL and REAL → BALANCE SHEET, carried forward"
 
@@ -282,7 +282,7 @@ N065 · Nominal, real, personal.
 
 > 1 C: "NOMINAL · REAL · PERSONAL"
 
-N066 · The bank has rented his front room for a cash machine, and has not paid yet. Rent receivable, fifty thousand. Which kind?
+N066 · The bank has rented his front room for an A-T-M, and has not paid yet. Rent receivable, fifty thousand. Which kind?
 
 > 1 C: "Rent receivable Rs 50,000: which kind?" · H: 8 s
 
@@ -308,7 +308,7 @@ N071 · A debit note.
 
 ## Five questions, the way the paper asks them
 
-N072 · Isakki sneezes, because of the dust, so five quick questions and then out. First. Which purchases stand in the purchases book?
+N072 · Isakki sneezes, because of the dust, so five quick questions and then out. First. Which purchases are recorded in the purchases book?
 
 > 1 C: "1. Purchases book: which purchases?" · H: 8 s
 
@@ -324,7 +324,7 @@ N075 · Interest.
 
 > 1 C: "INTEREST: nominal"
 
-N076 · Third. In which ledger do the control accounts stand?
+N076 · Third. In which ledger are the control accounts kept?
 
 > 1 C: "3. Control accounts: which ledger?" · H: 6 s
 
@@ -350,7 +350,7 @@ N081 · No. It is a capital receipt, and it goes into the reserves.
 
 ## From memory
 
-N082 · The lamp goes out, so do it in your head. What stands on the three doors?
+N082 · The lamp goes out, so picture it in your head. What is written on the three cupboard doors?
 
 > 1 M: PAPER → JOURNAL → LEDGER (posting) → TRIAL BALANCE → ADJUST → STATEMENTS → PERSONAL: natural, artificial (bank), representative (outstanding, prepaid) → REAL: cash, machine, stock, goodwill, patent → NOMINAL: costs, incomes, closed every year → DEBIT NOTE to supplier · CREDIT NOTE to customer · H: 12 s
 

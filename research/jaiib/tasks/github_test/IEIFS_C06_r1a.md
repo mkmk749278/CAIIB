@@ -8,7 +8,7 @@ The students watch a video, so a picture is on the screen while the voice speaks
 **Part 2: the fixes.** For each fault that matters, one line edit: `OLD: "<the exact sentence>"` then `NEW: "<better sentence>"` and one line why. Simple Indian English, words a teacher would say. Never change a fact, a name, a year, a count or a pause. A new line must not say, or hint at, the answer to a later question. Always give the five weakest lines, also when the scores are high: a report without any OLD / NEW edit is not counted.
 **Part 3: the pauses.** For every "(pause N seconds)": is the answer already given in the lines before it, or is the pause too short to think? List only the faults.
 
-Save your answer as `research/jaiib/tasks/github_test/answers/IEIFS_C06_r1a.md` on the branch `gemini/listen-1`.
+Save your answer as `research/jaiib/tasks/github_test/answers/IEIFS_C06_r1a.md` on the branch `gemini/listen-2`.
 
 ---
 
@@ -84,7 +84,7 @@ And sixty per cent must go to the priority sectors. Here is a trap. Until last y
 
 It may not depend on one customer. At most ten per cent of its capital to one, and fifteen to a group.
 
-Its capital is two hundred crore.
+To open a new small finance bank, the minimum capital needed is two hundred crore.
 
 Can it grow up and become a normal bank? Yes, a universal bank. For that it needs a net worth of a thousand crore, five good years, and assets of fifty thousand crore on average.
 
@@ -112,9 +112,9 @@ There are two families. In the city the urban co-operative banks. They know thei
 
 Large business, foreign exchange and guarantees are rare there. That is a past question.
 
-In the village there is a staircase of three steps. At the bottom the society in the village, the primary agricultural credit society.
+In the village, short-term credit uses a staircase of three steps. At the bottom is the village society, the primary agricultural credit society.
 
-Above it the bank of the district. And at the top the bank of the State.
+Above it sits the District Central Co-operative Bank, and at the top sits the State Co-operative Bank.
 
 For long loans, for land and wells, there is another staircase with only two steps.
 
@@ -124,7 +124,7 @@ This is true even if the bank works in several States.
 
 But the small society in the village is not a bank, and the Reserve Bank does not regulate it.
 
-A director may now stay for ten years. Before it was eight.
+Also, a director on a co-operative bank's board may now serve for ten years, up from eight earlier.
 
 And one surprise. Of all kinds of bank in India this is the most numerous. More than a thousand four hundred in the cities alone.
 
@@ -142,11 +142,11 @@ Which kind of bank is the most numerous in India? (pause 6 seconds)
 
 Co-operative banks.
 
-You know the finance companies that lend without being a bank. If lending happens outside the normal rules for banks, people call it shadow banking.
+Now for those three strange words I promised. First, shadow banking: when finance companies lend outside the normal rules for banks.
 
 Finance companies are not in the shadow any more. The Reserve Bank has put them on four floors, by size and danger. Base, middle, upper, top. We go through that house later.
 
-The neo bank you know already. No branch, only an app.
+Second is a neo bank, a digital-only bank with no physical branch, just an app.
 
 And free banking is a word from history. Each bank printed its own notes, and no central bank stopped it.
 

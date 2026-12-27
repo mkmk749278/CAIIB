@@ -136,7 +136,7 @@ N030 · It costs more, so that nobody comes for fun. We call this a penal rate.
 
 > 1 C: "More expensive: a PENAL RATE"
 
-N031 · What does the bank give, if it has no spare bonds? It has bonds that it must keep by law. Here it may use a part of those.
+N031 · What does the bank give if it has no spare bonds? It may dip into a part of the mandatory government bonds it holds for its SLR.
 
 > 1 C: "Bonds kept by law (SLR) may be used"
 
@@ -152,7 +152,7 @@ N034 · And nobody will pay another bank more than six point two five, because t
 
 > 1 C: "CEILING: MSF"
 
-N035 · Between floor and ceiling is the corridor. It is half a per cent high, with the repo rate exactly in the middle.
+N035 · Between floor and ceiling is the corridor, half a per cent wide, with a quarter per cent below and a quarter per cent above the repo rate.
 
 > 1 C: "CORRIDOR: 5.75 — 6.00 — 6.25 · width 0.50%"
 
@@ -172,7 +172,7 @@ N039 · For one night.
 
 > 1 C: "OVERNIGHT"
 
-N040 · How much of its S-L-R may a bank use there?
+N040 · How much of its SLR may a bank use there?
 
 > 1 C: "MSF: how much of the SLR?" · H: 7 s
 
@@ -190,7 +190,7 @@ N043 · Six point two five, and six point seven five.
 
 ## Why is one number there twice?
 
-N044 · The second six point two five is the Bank Rate. It is the oldest of them all.
+N044 · Now, why did six point two five appear twice? The second six point two five is the Bank Rate, the oldest rate of them all.
 
 > 1 C: "BANK RATE: 6.25%"
 
@@ -232,7 +232,7 @@ N053 · Because few bills are traded here.
 
 ## What is it all for?
 
-N054 · Look at the leaf in the water. It moves up and down, but it stays between the two steps.
+N054 · Imagine a leaf floating in the water between the lower and upper steps, it moves up and down, yet stays inside the corridor.
 
 > 1 C: "The leaf = the CALL RATE"
 
@@ -286,7 +286,7 @@ N066 · Now let us test the steps in another branch, at ten in the evening. In K
 
 > 1 C: "Hasdeo Commercial Bank, Korba"
 
-N067 · Forty crore are left over, and no bank wants them. Where does she put them, and at what rate?
+N067 · Forty crore is left over, and no bank wants it. Where does she put it, and at what rate?
 
 > 1 C: "Rs 40 crore left over: where? rate?" · H: 9 s
 
@@ -302,7 +302,7 @@ N070 · The marginal standing facility.
 
 > 1 C: "MSF"
 
-N071 · The bank's net demand and time liabilities are eight thousand crore. How far may she go there below her S-L-R?
+N071 · The bank's net demand and time liabilities are eight thousand crore. How far may she go there below her SLR?
 
 > 1 C: "NDTL Rs 8,000 crore: 2% = ?" · H: 12 s
 
@@ -310,7 +310,7 @@ N072 · A hundred and sixty crore.
 
 > 1 C: "8,000 × 2% = Rs 160 CRORE"
 
-N073 · She borrows a hundred crore for one night. What does it cost, roughly, at six point two five per cent?
+N073 · Take your calculator: she borrows a hundred crore for one night at six point two five per cent a year. Divide by three sixty-five, what does one night cost, roughly?
 
 > 1 C: "Rs 100 crore × 6.25% ÷ 365 = ?" · H: 20 s
 
@@ -378,7 +378,7 @@ N088 · As high as the upper step.
 
 > 1 C: "= MSF"
 
-N089 · Now you have heard two short names all afternoon, C-R-R and S-L-R. Vikas asks, if a bank receives a hundred rupees from me, how many may it lend?
+N089 · Now you have heard two short names all afternoon, CRR and SLR. Vikas asks, if a bank receives a hundred rupees from me, how many may it lend?
 
 > 1 C: "CRR and SLR: of Rs 100, how much may a bank lend?"
 

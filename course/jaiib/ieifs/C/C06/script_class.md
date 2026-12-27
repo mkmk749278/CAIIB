@@ -110,7 +110,7 @@ N024 · It may not depend on one customer. At most ten per cent of its capital t
 
 > 1 C: "ONE borrower: 10% · a GROUP: 15% of capital funds"
 
-N025 · Its capital is two hundred crore.
+N025 · To open a new small finance bank, the minimum capital needed is two hundred crore.
 
 > 1 C: "CAPITAL: Rs 200 CRORE"
 
@@ -168,11 +168,11 @@ N038 · Large business, foreign exchange and guarantees are rare there. That is 
 
 > 1 C: "Rarely: wholesale banking · foreign exchange · non-fund business"
 
-N039 · In the village there is a staircase of three steps. At the bottom the society in the village, the primary agricultural credit society.
+N039 · In the village, short-term credit uses a staircase of three steps. At the bottom is the village society, the primary agricultural credit society.
 
 > 1 C: "VILLAGE, short loans: 3 STEPS"
 
-N040 · Above it the bank of the district. And at the top the bank of the State.
+N040 · Above it sits the District Central Co-operative Bank, and at the top sits the State Co-operative Bank.
 
 > 1 C: "PRIMARY SOCIETY → DISTRICT CENTRAL → STATE CO-OPERATIVE BANK"
 
@@ -192,7 +192,7 @@ N044 · But the small society in the village is not a bank, and the Reserve Bank
 
 > 1 C: "VILLAGE SOCIETY: NOT under the RBI"
 
-N045 · A director may now stay for ten years. Before it was eight.
+N045 · Also, a director on a co-operative bank's board may now serve for ten years, up from eight earlier.
 
 > 1 C: "DIRECTORS: up to 10 YEARS (old: 8)"
 
@@ -230,7 +230,7 @@ N053 · Co-operative banks.
 
 ## Three strange words
 
-N054 · You know the finance companies that lend without being a bank. If lending happens outside the normal rules for banks, people call it shadow banking.
+N054 · Now for those three strange words I promised. First, shadow banking: when finance companies lend outside the normal rules for banks.
 
 > 1 C: "SHADOW BANKING: credit OUTSIDE normal bank rules"
 
@@ -238,7 +238,7 @@ N055 · Finance companies are not in the shadow any more. The Reserve Bank has p
 
 > 1 C: "FINANCE COMPANIES: 4 LAYERS: BASE · MIDDLE · UPPER · TOP"
 
-N056 · The neo bank you know already. No branch, only an app.
+N056 · Second is a neo bank, a digital-only bank with no physical branch, just an app.
 
 > 1 C: "NEO BANK: only DIGITAL"
 

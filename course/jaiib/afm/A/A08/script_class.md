@@ -40,15 +40,15 @@ N007 · The rules are written by a board, the Financial Accounting Standards Boa
 
 > 1 C: "Written by: FINANCIAL ACCOUNTING STANDARDS BOARD (FASB)"
 
-N008 · Listed companies must obey them, and that is watched by the market regulator of America, the Securities and Exchange Commission.
+N008 · Listed companies must follow them, and enforcement is handled by America's market regulator, the Securities and Exchange Commission.
 
 > 1 C: "Enforced by: SECURITIES AND EXCHANGE COMMISSION (SEC)"
 
-N009 · Since two thousand and nine all rules stand in one collection, the Accounting Standards Codification.
+N009 · Since two thousand and nine, all these rules have been compiled in one place, called the Accounting Standards Codification.
 
 > 1 C: "Since 2009: one collection, ACCOUNTING STANDARDS CODIFICATION"
 
-N010 · So the board writes, the commission enforces. Parliament does not write them, and there they call it Congress.
+N010 · So the board writes, the commission enforces. They are not written by the American legislature, Congress.
 
 > 1 C: "FASB writes · SEC enforces · NOT Congress"
 
@@ -86,7 +86,7 @@ N018 · India went to Stella, but our coat has a few changes. That is Ind A-S, a
 
 > 1 C: "INDIA: Ind AS = CONVERGED with IFRS, with carve-outs"
 
-N019 · A new one for insurance companies has come too, number one hundred and seventeen. It takes the place of one hundred and four, once the insurance regulator says so.
+N019 · India has also issued Ind A-S one hundred and seventeen for insurance companies, which will replace Ind A-S one hundred and four once the insurance regulator notifies it.
 
 > 1 C: "Ind AS 117, INSURANCE CONTRACTS, replaces 104 once IRDAI notifies"
 
@@ -136,11 +136,11 @@ N030 · Fourth, a loss in value. A machine was written down, and two years later
 
 > 1 C: "4. WRITTEN DOWN, now worth more: NO reversal ↔ reversal ALLOWED"
 
-N031 · But goodwill never comes back, in neither shop.
+N031 · But a write-down of goodwill is never reversed, in either shop.
 
 > 1 C: "GOODWILL: never reversed, in BOTH"
 
-N032 · Fifth, research and development. Research is a cost for both. But development is a cost for Kabir as well, and an asset for Stella if the conditions are met.
+N032 · Fifth, research and development. Research is a cost for both. But development is treated as an expense for Kabir as well, while for Stella it can be recorded as an asset once the technical and commercial conditions are met.
 
 > 1 C: "5. DEVELOPMENT: cost ↔ ASSET, if the conditions are met"
 
@@ -198,7 +198,7 @@ N045 · A forced sale in the night because somebody needs money is not a fair va
 
 > 1 C: "NOT a forced sale"
 
-N046 · A share was bought at ninety and is sold at one hundred and forty today. What is its fair value?
+N046 · A share was bought at ninety and trades in the market at one hundred and forty today. What is its fair value?
 
 > 1 C: "Bought at 90, today 140: fair value?" · H: 7 s
 
@@ -208,7 +208,7 @@ N047 · One hundred and forty.
 
 ## Tiruppur, Panimuthar Commercial Bank
 
-N048 · Now let us test the two coats on a real one. In Tiruppur, a T-shirt exporter has a daughter company in America, and at Panimuthar Commercial Bank Imran and Kavitha read both reports.
+N048 · Now let us test the two coats on a real one. In Tiruppur, a T-shirt exporter has a subsidiary in America, and at Panimuthar Commercial Bank Imran and Kavitha read both reports.
 
 > 1 C: "Panimuthar Commercial Bank, Tiruppur · exporter with a US company"
 

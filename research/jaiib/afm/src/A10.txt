@@ -16,7 +16,7 @@ We take them in two groups, those that help when you write, and those that help 
 We begin with the ideas for the notebook. Yesterday Sankari took five hundred rupees from the box and bought a saree. Is this a cost of the pickle business? || Rs 500 from the box for a saree
 No. Sankari is one person, and her business is another one, at least in the books. This is the business entity concept. || BUSINESS ENTITY: the owner and the business are SEPARATE
 So the saree is not a cost. It is a drawing. || Private use = DRAWINGS
-Second. Her new workshop stands beside the temple, and everybody admires the place. We write only what the land cost. Honour and beauty cannot be written in rupees. || MONEY MEASUREMENT: only what can be put in MONEY
+Second is the money measurement concept. Her new workshop stands beside the temple and everybody admires the place, yet we write only what the land cost, honour and beauty cannot be written in rupees. || MONEY MEASUREMENT: only what can be put in MONEY
 For the same reason her clever helper is not in the balance sheet. || Staff, skill, loyalty, prestige: NOT recorded
 Third. She bought the land for three lakh. The neighbour says, it is worth five. We write three. This is the cost concept. || COST CONCEPT: the price PAID, plus the cost to make it ready
 A gain that is only in the air does not count. And we write only what has already happened, with a bill as proof. || Unrealised gains: ignored · HISTORICAL RECORD: past events with proof
@@ -29,7 +29,7 @@ Ten lakh, the cost concept. || Rs 10 LAKH · COST CONCEPT
 The owner pays his daughter's school fees from the shop. What is it called in the books? || School fees from the shop: called? || 7
 Drawings. || DRAWINGS
 ## When you report: time and matching
-The year is over, and now we want to know what came out. For this we need other ideas. A business does not stop by itself, so we cut its life into equal pieces, usually twelve months. || ACCOUNTING PERIOD: life cut into equal pieces, usually 12 MONTHS
+The year is over, and now we want to know what came out. For this we need other ideas. A business does not stop by itself, so under the accounting period concept we cut its life into equal pieces, usually twelve months. || ACCOUNTING PERIOD: life cut into equal pieces, usually 12 MONTHS
 Now Arockiam's question. Sankari paid an insurance of nine thousand rupees for three years. How much of it belongs to this year? || Insurance Rs 9,000 for 3 years: cost of this year?
 Three thousand. The cost must stand in the same year as the income that it helped to earn. This is the matching concept. || MATCHING: costs with the revenue of the SAME period → Rs 3,000
 That is why we have prepaid expenses, outstanding expenses and depreciation. || → PREPAID · OUTSTANDING · DEPRECIATION
@@ -58,11 +58,11 @@ No. || NO: going concern, consistency, accrual
 ## The two big ones once more
 Now the two that come most often. First the business entity again, because something strange follows from it. || BUSINESS ENTITY
 Sankari puts one lakh into her business. For the business this is money from somebody else, so it owes it to her. Her capital is a liability. || Owner's CAPITAL = LIABILITY of the business · owner = a CREDITOR
-The profit belongs to her too, so it is also on that side. And drawings make it smaller. || PROFIT increases capital · DRAWINGS reduce it
+The profit belongs to her too, so it is also added on the liability side. And drawings make it smaller. || PROFIT increases capital · DRAWINGS reduce it
 What belongs to her in the end is called the net worth. All assets minus all debts to others. || NET WORTH = TOTAL ASSETS − OUTSIDE LIABILITIES
 And now the going concern. We think that this workshop will go on, and nobody wants to close it. That is why we may write the floor at its cost, a little less each year. || GOING CONCERN: goes on for the FORESEEABLE future → COST minus depreciation
 If she had to close next month, this floor would be worth nothing. Nobody can carry it away. Then other values count. || Closing down → SALE values, and it must be DISCLOSED
-Does it mean that the business makes a profit? No. A firm can lose money for three years and still be a going concern, if the lenders stay. || Losses for some years: can STILL be a going concern
+Does it mean that the business makes a profit? No. A firm can lose money for three years and still be a going concern if the lenders stay, and because it is a default assumption, a company has to disclose it only when it is no longer a going concern. || Losses for some years: can STILL be a going concern
 Under which concept is the owner a creditor of the business? || Owner = creditor: which concept? || 7
 Business entity. || BUSINESS ENTITY
 A firm has made losses for three years, but it goes on, and its machines stand at cost minus depreciation. Which concept? || 3 years of losses, machines at cost less depreciation: which concept? || 9
@@ -88,10 +88,10 @@ Third. Revenue counts only when cash comes. True or false? || 3. "Revenue only w
 False. It counts when it is earned. || FALSE: when EARNED
 Fourth. Net worth is the total of all buildings and machines. True or false? || 4. "Net worth = buildings + machines": true or false? || 6
 False. It is assets minus debts. || FALSE: ASSETS − OUTSIDE LIABILITIES
-Fifth. A firm changes its depreciation method and shows the effect clearly. Which convention was touched? || 5. New depreciation method, effect shown: which convention? || 8
+Fifth. A firm changes its depreciation method and shows the effect clearly. Which convention applies here? || 5. New depreciation method, effect shown: which convention? || 8
 Consistency. || CONSISTENCY
 ## From memory
-Step back from the wet cement and close your eyes. Which four stones do you need for writing? || M: WRITE: entity · money · cost · dual aspect → REPORT: period · matching · realisation · accrual → HABITS: consistency · prudence · full disclosure · materiality · substance over form → 3 ASSUMPTIONS: going concern, consistency, accrual → CAPITAL = liability · NET WORTH = assets − debts || 14
+Step back from the wet cement and close your eyes. Which four concepts do you need at the recording stage? || M: WRITE: entity · money · cost · dual aspect → REPORT: period · matching · realisation · accrual → HABITS: consistency · prudence · full disclosure · materiality · substance over form → 3 ASSUMPTIONS: going concern, consistency, accrual → CAPITAL = liability · NET WORTH = assets − debts || 14
 Entity, money, cost, two sides. || ENTITY · MONEY · COST · DUAL ASPECT
 Which are the three assumptions? || Three assumptions? || 9
 Going concern, consistency, accrual. || GOING CONCERN · CONSISTENCY · ACCRUAL

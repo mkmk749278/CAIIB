@@ -64,7 +64,7 @@ Punjab National Bank.
 
 Now the three British banks. In nineteen twenty-one they become one, the Imperial Bank of India.
 
-And on the first of July fifty-five the Imperial Bank becomes the State Bank of India, by a law of its own.
+And on the first of July nineteen fifty-five, the Imperial Bank became the State Bank of India by an Act of Parliament.
 
 So if they ask for its oldest ancestor, go back the whole way. It is the bank in Calcutta, eighteen six.
 
@@ -78,7 +78,7 @@ From how many banks was the Imperial Bank made? (pause 6 seconds)
 
 From three.
 
-Mr Dubey was a young clerk then. On a Saturday in July he read in the newspaper that he now worked for the government.
+Mr Dubey was a young clerk then. On Saturday, the nineteenth of July nineteen sixty-nine, he read in the newspaper that he now worked for the government.
 
 The banks belonged to big business houses, and they lent to big business houses. A farmer got almost nothing.
 
@@ -86,7 +86,7 @@ So the government took over fourteen banks. How did it choose? By their deposits
 
 By deposits, not by capital. That is the trap.
 
-And in April eighty came six more. This time the line was two hundred crore.
+And in April nineteen eighty came six more banks; this time the deposit line was two hundred crore.
 
 Nationalised means that the government owns at least fifty-one per cent.
 
@@ -98,7 +98,7 @@ Oriental Bank of Commerce. Punjab and Sind Bank. And Vijaya Bank.
 
 Say them once with me, from south to north. Vijaya, Corporation, Andhra. New Bank, Oriental, Punjab and Sind.
 
-Everything else is from the first time. The exam likes Dena Bank, Allahabad Bank, Syndicate Bank and UCO Bank.
+Everything else is from nineteen sixty-nine. The exam likes Dena Bank, Allahabad Bank, Syndicate Bank, and UCO Bank, which is headquartered in Kolkata.
 
 How large had the deposits to be in sixty-nine? (pause 6 seconds)
 
@@ -120,7 +120,7 @@ UCO Bank and Andhra Bank. Which year belongs to which? (pause 8 seconds)
 
 UCO in sixty-nine, Andhra in eighty.
 
-Then the calendars begin to disappear. The first in ninety-three. New Bank of India goes into Punjab National Bank.
+Then the calendars began to disappear. The first merger was in nineteen ninety-three, when New Bank of India merged into Punjab National Bank.
 
 That was the first merger of two government banks, and it was not voluntary.
 
@@ -130,7 +130,7 @@ Now the most frequent question of the whole module. April twenty nineteen. Dena 
 
 Remember it with one word, D-V-B. Dena, Vijaya, Baroda.
 
-And a year later ten banks become four.
+And in April twenty twenty, ten banks became four.
 
 Oriental Bank and United Bank of India go into Punjab National Bank.
 

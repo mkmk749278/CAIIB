@@ -28,18 +28,18 @@ Cash discount. || CASH DISCOUNT
 Now let us count. In the morning there were five thousand rupees. During the day twenty-five thousand came in. || Opening 5,000 + receipts 25,000 = 30,000
 She paid eighteen thousand for goods and wages, and four thousand for a new stove. || Paid 18,000 + stove 4,000 = 22,000
 Thirty minus twenty-two. So eight thousand must be in the tin. || 30,000 − 22,000 = Rs 8,000
-Esakkiammal counts, and it is right. The stove is an asset and no cost, but the cash is gone all the same. || Stove = asset, but the CASH has gone
+Esakkiammal counts, and it is right. The stove is an asset, not an expense, but cash still went out. || Stove = asset, but the CASH has gone
 Can the tin ever have less than nothing? No, you cannot pay out what you do not have. So cash has a debit balance or none at all. || CASH: DEBIT balance or ZERO, never credit
 With the bank it is different. The bank may let you go below zero, and that is an overdraft. Then the bank column has a credit balance. || BANK column: can be CREDIT = OVERDRAFT
-Karan starts with sixty thousand in cash. He buys a machine for twelve, and goods for ten. He receives eight. He pays Amit ten, and then five for salaries and rent. How much is left, in thousands? || 60 − 12 − 10 + 8 − 10 − 5 (thousands): cash left? || 20
-Sixty and eight are sixty-eight. Out go thirty-seven. Thirty-one thousand are left. || 68 − 37 = Rs 31,000
+Karan starts with sixty thousand in cash, and receives eight thousand more. He pays twelve for a machine, ten for goods, ten to Amit, and five for salaries and rent. How much is left, in thousands? || 60 − 12 − 10 + 8 − 10 − 5 (thousands): cash left? || 20
+Sixty and eight are sixty-eight. Out go thirty-seven. Thirty-one thousand is left. || 68 − 37 = Rs 31,000
 Which column can never have a credit balance? || Never a credit balance: which column? || 6
 Cash. || CASH
 ## One deal on both sides
 The two cheques have crossed lines on them. Such a cheque can only go through a bank. So where do we write it? Into the bank column. || CROSSED CHEQUE received → BANK column, receipts side
 Tomorrow morning Sankari takes six thousand from the tin and brings it to us. Now look what happens in her book. The cash goes out, the bank gets more. || Rs 6,000 from the tin to the bank: cash OUT, bank IN
 Both are in the same book, one on the left and one on the right. This is called a contra entry, and there is a small C beside it. || CONTRA ENTRY: BOTH cash and bank columns, marked C
-You post it nowhere else, because both sides are already here. || NO further posting
+You do not post it anywhere else, because both sides are already recorded here. || NO further posting
 It is the same if she takes money out of the bank for the shop. || Cash from the bank for the OFFICE: CONTRA
 But if she takes it out for a saree? Then the money never reaches the tin. That is drawings, and it is not contra. || Cash from the bank for PERSONAL use: DRAWINGS, NOT contra
 What is an entry called that touches cash and bank at the same time? || Cash AND bank in one deal: called? || 6
@@ -56,7 +56,7 @@ How much does Sankari give her now? Not one thousand again. Only six hundred and
 This is the imprest system. A fixed sum, and you fill it up by what was spent. || IMPREST SYSTEM: fixed float, refilled by the AMOUNT SPENT
 If you just give some money whenever she asks, that is the ordinary system. || ORDINARY system: money as needed
 The book can be simple, with one column for everything. Or it has a column for each kind, one for tea, one for bus. That is the columnar one, and it is also called analytical. || SIMPLE book: one column ↔ COLUMNAR (ANALYTICAL) book: one column for each kind
-When Sankari fills the tin, petty cash is debited, and cash is credited. What is left in it is an asset, with a debit balance. || PETTY CASH Dr, CASH Cr · balance = CURRENT ASSET, debit
+When Sankari fills the tin, petty cash is debited, and cash is credited. What is left in it is a current asset, with a debit balance. || PETTY CASH Dr, CASH Cr · balance = CURRENT ASSET, debit
 Two thousand is the fixed sum. Seventeen hundred and fifty were spent. How much is given at the end of the week? || Float 2,000 · spent 1,750: refill? || 9
 Seventeen hundred and fifty. || Rs 1,750
 Money is paid to the petty cashier. Which account is debited? || Money to the petty cashier: debit? || 7
@@ -65,7 +65,7 @@ Petty cash. || PETTY CASH
 Now let us test this at a busier place. In Tiruchendur by the sea, a shell shop shows its cash book to Fernandez at Pachaiyar Commercial Bank, and Nirosha has the calculator. || Pachaiyar Commercial Bank, Tiruchendur
 It started with fifty thousand, received two lakh fifty thousand, and paid one lakh eighty thousand for costs and forty thousand for a machine. How much cash is left? || 50,000 + 2,50,000 − 1,80,000 − 40,000? || 16
 Eighty thousand. || Rs 80,000
-Goods sold on credit for twenty thousand. Do they stand in the cash book? || Credit sale Rs 20,000: in the cash book? || 7
+Goods sold on credit for twenty thousand. Do they go into the cash book? || Credit sale Rs 20,000: in the cash book? || 7
 No, no cash has moved. || NO
 The owner paid his son's college fees by a cheque from the shop. Contra? || College fees by the shop's cheque: contra? || 7
 No, drawings. || NO: DRAWINGS
@@ -74,7 +74,7 @@ In the purchases return book. || PURCHASES RETURN BOOK
 ## Five questions, the way the paper asks them
 Esakkiammal rolls up the mats, and we do five questions. First. What is the normal closing balance of the cash account? || 1. Cash account: normal balance? || 6
 Debit. || DEBIT
-Second. Cash, bank, discount, purchases. Which one is no column of a cash book? || 2. NOT a column: cash · bank · discount · purchases? || 7
+Second. Cash, bank, discount, purchases. Which one is not a column of a cash book? || 2. NOT a column: cash · bank · discount · purchases? || 7
 Purchases. || PURCHASES
 Third. In the imprest system the same sum is paid every week, whatever was spent. True or false? || 3. "Imprest: the same sum every week": true or false? || 8
 False. Only what was spent is given back. || FALSE: only what was SPENT

@@ -32,11 +32,11 @@ N005 · Today we do it with our heads, without big sums. The sums come in the ne
 
 ## Two mirrors
 
-N006 · First let us put the books side by side. In Sankari's book, money that goes into the bank stands on the left. It is debit.
+N006 · First let us put the books side by side. In Sankari's book, money that goes into the bank is written on the left. It is debit.
 
 > 1 C: "HER book: deposit = DEBIT"
 
-N007 · In ours, she is a person who gives. So the same money is credit.
+N007 · In our bank's books, she is the giver of that money and we owe it back to her, so the same deposit goes on the credit side.
 
 > 1 C: "OUR book: the same deposit = CREDIT"
 
@@ -132,7 +132,7 @@ N029 · But there are pleasant things too. Interest from us. A dividend that we 
 
 > 1 C: "INTEREST · DIVIDEND collected · DIRECT transfer by a customer → passbook HIGHER"
 
-N030 · She did not write one of these, because she sees them only when she looks into the passbook.
+N030 · She has not recorded any of these yet, because she sees them only when she checks her passbook.
 
 > 1 C: "She learns it only from the PASSBOOK"
 
@@ -162,7 +162,7 @@ N036 · And the third kind is what everybody thinks of first. Somebody made a mi
 
 > 1 C: "CAUSE 3: ERRORS"
 
-N037 · She added up the left side and wrote one thousand too much. This is called overcasting. Then her book is too high.
+N037 · She added up the left side, which is the receipts side, and wrote one thousand too much. This is called overcasting, and it makes her book too high.
 
 > 1 C: "Receipts side OVERCAST by 1,000 → CASH BOOK too high"
 
@@ -170,7 +170,7 @@ N038 · Or she forgot to write a cheque, or wrote four hundred and fifty instead
 
 > 1 C: "a cheque left out · a wrong amount"
 
-N039 · And we can make mistakes too. We put another Sankari's money into this account. She may not correct that in her book. She tells us, and we correct it.
+N039 · And we can make mistakes too. We put another Sankari's money into this account. She should not change that in her own book. She tells us, and we correct it.
 
 > 1 C: "BANK's error: corrected by the BANK, never in her cash book"
 
@@ -204,11 +204,11 @@ N046 · Who makes it? Not the bank. The one who has the account.
 
 > 1 C: "Made by the ACCOUNT HOLDER, not by the bank"
 
-N047 · It is no account, and no debit and credit happens in it. It is a sheet that explains, for one certain day.
+N047 · It is not an account, and no debit or credit entry is passed in it. It is simply a statement prepared as on a particular date.
 
 > 1 C: "NOT part of double entry: a memorandum, on ONE date"
 
-N048 · And there is one question that you ask at each line. What did the other book do? If it is higher, add. If it is lower, take away.
+N048 · And there is one question you ask at each line: what did the other book do? If the other book is higher than the one you started from, add; if it is lower, subtract.
 
 > 1 C: "For each item: what did the OTHER book do? HIGHER → ADD · LOWER → SUBTRACT"
 
@@ -288,7 +288,7 @@ N066 · An overdraft.
 
 ## Five questions, the way the paper asks them
 
-N067 · Sankari wants to play too, so here are five questions for all of us. First. What do we call the passbook, compared with the cash book?
+N067 · Sankari wants to join in too, so here are five quick questions for all of us. First. What do we call the passbook, compared with the cash book?
 
 > 1 C: "1. The passbook compared with the cash book is …?" · H: 7 s
 
@@ -316,7 +316,7 @@ N073 · Fourth. Which kind of difference goes away by itself after some days?
 
 > 1 C: "4. Goes away by itself: which kind?" · H: 7 s
 
-N074 · The one from time, so cheques on their way.
+N074 · Timing differences, such as cheques in transit.
 
 > 1 C: "TIMING: cheques on the way"
 
