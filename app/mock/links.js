@@ -109,6 +109,11 @@ const LINKS = {
   "v": "3tThPQArru4",
   "on": "2026-12-25T01:30:00Z",
   "t": "Class 27: FEMA"
+ },
+ "B01": {
+  "v": "Hx70MAFYxr8",
+  "on": "2026-12-27T10:30:00Z",
+  "t": "Class 1: Types of Risk"
  }
 };
-const AT = {"nostro": 170, "spot": 64, "cross": 275, "lcgoods": 182, "five": 260, "cif": 123, "premium": 499, "cancel": 102, "pclimit": 183, "pcdraw": 297, "perunit": 2307, "billbuy": 1382, "billsell": 1463, "crystal": 1327, "shipyard": 1238, "fwdimport": 1291, "eefc": 1134, "country": 426, "confirmed": 1205, "ecgcdate": 1322, "lrs": 1202, "nrigift": 1107, "student": 1288, "inherit": 1318, "ecb": 185, "fdi": 1394, "ibu": 1181, "fedai": 763};
+const AT = {"nostro": 170, "spot": 64, "cross": 275, "lcgoods": 182, "five": 260, "cif": 123, "premium": 499, "cancel": 102, "pclimit": 183, "pcdraw": 297, "perunit": 2307, "billbuy": 1382, "billsell": 1463, "crystal": 1327, "shipyard": 1238, "fwdimport": 1291, "eefc": 1134, "country": 426, "confirmed": 1205, "ecgcdate": 1322, "lrs": 1202, "nrigift": 1107, "student": 1288, "inherit": 1318, "ecb": 185, "fdi": 1394, "ibu": 1181, "fedai": 763, "opdef": 2412, "strategic": 2445, "fxbook": 2349};

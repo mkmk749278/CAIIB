@@ -28,7 +28,8 @@ def add(ID, m, n, title):
     global live
     c = {'id': ID, 'm': m, 'n': n, 't': title}; v = V.get(ID); y = R / f'course/bfm/youtube/{ID}.json'
     if v and y.exists():
-        d = json.loads(y.read_text()); full = re.sub(r'^.*?Class \d+: ', '', d['title']); num = int(re.search(r'Class (\d+):', d['title']).group(1)); assert num == n, (ID, num, n)
+        d = json.loads(y.read_text()); full = re.sub(r'^.*?(?:Class \d+|Revision): ', '', d['title']); num = re.search(r'Class (\d+):', d['title'])
+        assert (int(num.group(1)) == n) if num else ID.endswith('R'), (ID, d['title'], n)  # a revision class has no number in its title
         w = json.loads(pathlib.Path(glob.glob(str(R / f'video/stage/{ID}/data/*_words.json'))[0]).read_text())
         c.update(t=full, h=d['thumb']['hand'], v=v['videoId'], on=v['publishAt'], len=round(w['duration']), ch=[[sec(l.split(' ', 1)[0]), l.split(' ', 1)[1]] for l in chapters(ID, d['chapters']).split('\n')],
                  pts=[l[2:] for l in d['intro'].split('\n') if l.startswith('• ')]); live += 1
