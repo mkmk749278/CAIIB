@@ -314,7 +314,7 @@ N073 · It must be within twenty-one days.
 
 > 1 C: "21 DAYS"
 
-N074 · And it will destroy all papers after five years.
+N074 · It will destroy all papers after five years. Is that right?
 
 > 1 C: "Papers destroyed after 5 years: right?" · H: 8 s
 
