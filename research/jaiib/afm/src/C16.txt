@@ -1,0 +1,124 @@
+# C16 · "How long must I wait?" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: C4.10, C4.12 to C4.15 (bond value theorems, duration, modified duration, price volatility).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module C · May / June 2027 · rules as on 31 December 2026". General knowledge; every sum solved in two ways, on a basic calculator.
+- Story: Kuttalam and Tenkasi: aunt Valliammai, cousin Arul, Sankari, Ponnusamy, Isakki. Case: Manimuktha Bank, Kallakurichi: Malarvizhi, Kasim.
+- Greeting / goodbye: fresh for C16.
+===
+## Opening
+Aunt Valliammai sleeps badly since she owns a bond. Each morning she asks the milkman whether interest rates have gone up. || rates UP → her bond?
+She has a good question, and she asks it well. By how much will my paper fall, she wants to know, and why does Arul's other paper fall more than mine? || by HOW MUCH? why does another bond fall MORE?
+There are five sentences about this, and the exam loves them. Then we count how long you wait for your money on average. And with this one number you can say what happens to the price. || FIVE THEOREMS → DURATION → CHANGE in PRICE
+## The seesaw
+Ponnusamy lays a wooden plank over a stone. On one end he puts the yield, on the other the price. When one goes up, the other goes down. || SEESAW: YIELD ↔ PRICE
+That is the first sentence. The price of a bond moves against the yield. Inversely, says the paper, and it has asked this ten times. || THEOREM 1: PRICE and YIELD move INVERSELY
+Why? The old paper pays eight. When new ones pay ten, nobody wants the old one, unless it gets cheaper. || new bonds pay more → the old one gets CHEAPER
+The second sentence is about time. A bond that runs long falls more than a short one. You are caught in it for longer. || THEOREM 2: LONGER maturity → LARGER price change
+The third belongs to it. Every extra year adds something, but always a little less. From two to ten years is a big step. From twenty to thirty, only a small one. || THEOREM 3: but each extra year adds LESS
+The fourth is a gift to the holder. If rates fall by one per cent, she gains more than she would lose if they rise by one per cent. || THEOREM 4: GAIN when yields fall > LOSS when they rise by the same
+The line of the price is not straight. It is bent, and this is called convexity. || the price line is CURVED = CONVEXITY
+And the fifth is about the coupon. A bond with a small coupon moves more than one with a large coupon. || THEOREM 5: LOWER coupon → LARGER price change
+A zero coupon bond moves most of all, because everything comes only on the last day. || ZERO COUPON: moves the MOST
+Rates go up. What happens to the price of an old bond? || RATES ↑ → PRICE of an old bond? || 6
+It falls. || FALLS
+Two bonds with the same coupon, one for three years, the other for fifteen. Which one falls more? || 3 YEARS or 15 YEARS: which falls MORE? || 7
+The one for fifteen years. || 15 YEARS
+And of two bonds for ten years, one pays six per cent, the other twelve. Which one moves more? || COUPON 6% or 12%: which moves MORE? || 7
+The one with six per cent. || 6%: LOWER coupon
+## Which sentence is false?
+The paper likes to give you four statements, and one is false. So here is what they try. || four statements, ONE is false
+Price and yield move in the same direction. False. || "PRICE and YIELD: same direction" ✗
+A shorter bond is more sensitive. False. || "SHORTER bond: more sensitive" ✗
+A higher coupon makes the price move more. False. || "HIGHER coupon: moves more" ✗
+And the finest one. If the coupon is above the market rate, the bond sells at a discount. False, it sells at a premium. You know that from last time. || "COUPON > MARKET RATE: discount" ✗ → PREMIUM
+Then this one. A premium grows as the last day comes near. Also false. Both a premium and a discount shrink until the price is at par. || "PREMIUM grows near maturity" ✗ → it SHRINKS
+You try it. The price rises in a straight line when the yield falls. True or false? || "the price rises in a STRAIGHT LINE" : true? || 8
+False. It is a curve. || FALSE: CONVEX
+Coupon eight per cent, market yield eight. Suddenly the market wants ten. Where will the price go? || COUPON 8% · YIELD 8% → 10%: PRICE? || 8
+Below the face value. The bond now trades at a discount. || below PAR: DISCOUNT
+## The average wait
+Now to Valliammai's wait. Her paper runs three years. But does she wait three years for all her money? || 3 YEARS for ALL the money?
+No. Eighty rupees come after one year, and eighty after two. Only the large rest comes at the end. So on average she waits a bit less than three years. || Rs 80 · Rs 80 · Rs 1,080 → on AVERAGE less than 3 years
+This average is the duration. It was thought out by a man called Macaulay, so we say Macaulay duration. It is counted in years. || MACAULAY DURATION = weighted AVERAGE TIME to get the money, in YEARS
+And it is a fair average. A payment that is worth more today counts more. || weights: PRESENT VALUE of each payment
+We have the present values from last time. Seventy-three, sixty-six, and eight hundred and eleven. || PRESENT VALUES: 72.73 · 66.12 · 811.42 = 950.26
+Take each one times its year. One times seventy-three, two times sixty-six, three times eight hundred and eleven. Added up, two thousand six hundred and thirty-nine. || 1 × 72.73 + 2 × 66.12 + 3 × 811.42 = 2,639.22
+Divide it by the price, nine hundred and fifty. Two point seven eight years. || ÷ 950.26 = 2.78 YEARS
+So the formula is short. The sum of time multiplied by present value, divided by the price. || DURATION = Σ (TIME × PRESENT VALUE) ÷ PRICE
+If the paper gives you both sums, only divide. Four hundred and twenty by one hundred and ten, three point eight two years. || given 420 and 110: 420 ÷ 110 = 3.82 YEARS
+In the same way they asked for a bond of a hundred rupees, twelve per cent, six years, and a yield of ten. There the answer is four point six seven years. || Rs 100 · 12% · 6 years · 10%: 507.16 ÷ 108.71 = 4.67 YEARS
+Now you, a small one. The two present values are ninety after one year, and nine hundred after two years. How long is the duration? || PV: 90 (year 1) · 900 (year 2): DURATION? || 25
+One point nine one years. Ninety, plus one thousand eight hundred, divided by nine hundred and ninety. || 1,890 ÷ 990 = 1.91 YEARS
+And in which unit is the Macaulay duration given? || MACAULAY DURATION: unit? || 6
+In years. || YEARS
+## What makes the wait longer
+Isakki asks about a zero coupon bond. How long do you wait there, on average? || ZERO COUPON: average wait?
+Everything comes on the last day. So the duration is exactly the time to maturity. || ZERO COUPON: DURATION = MATURITY
+Any bond with coupons has a shorter one. || with COUPONS: DURATION < MATURITY
+A larger coupon brings money earlier, so the wait gets shorter. Coupons twice a year instead of once, shorter again. || HIGHER coupon → SHORTER · HALF-YEARLY coupons → SHORTER
+A higher yield makes it shorter as well. The late money then counts less. || HIGHER YIELD → SHORTER duration
+More years make it longer, as a rule. And as the last day comes nearer, it gets shorter. || LONGER maturity → LONGER · near the end → SHORTER
+And a perpetual bond, that never ends? You would think, for ever. No. One plus the yield, divided by the yield. At ten per cent, one point one by zero point one, eleven years. || PERPETUAL: (1 + r) ÷ r = 1.10 ÷ 0.10 = 11 YEARS
+Two bonds for fifteen years. One pays twelve per cent, the other six. Which one has the shorter duration? || 15 YEARS: 12% or 6%: SHORTER duration? || 8
+The one with twelve per cent. || 12%
+The yield of a bond rises from eight to eleven per cent. What does its duration do? || YIELD 8% → 11%: DURATION? || 7
+It gets shorter. || SHORTER
+A ten-year bond with no coupon. How long is its duration? || ZERO COUPON · 10 years: DURATION? || 6
+Ten years. || 10 YEARS
+## From the wait to the price
+Why did we do all this? Because the wait tells you how much the price will move. We only need one small step. || from DURATION to PRICE
+Divide the duration by one plus the yield. This is the modified duration. || MODIFIED DURATION = MACAULAY DURATION ÷ (1 + YIELD)
+Two point seven eight by one point one is two point five two. || 2.7774 ÷ 1.10 = 2.52
+And that is the answer for Valliammai. If the yield goes up by one per cent, her paper falls by about two and a half per cent. || YIELD + 1% → PRICE − 2.52%
+Of nine hundred and fifty rupees that is about twenty-four. || 950.26 × 2.52% ≈ Rs 24 less
+If the bond pays twice a year, you divide by one plus half the yield. || HALF-YEARLY: ÷ (1 + YIELD ÷ 2)
+Now you, and this one has come nine times. The Macaulay duration is seven years, the yield ten per cent. What is the modified duration? || MACAULAY 7 YEARS · YIELD 10%: MODIFIED? || 15
+Six point three six. Seven by one point one. || 7 ÷ 1.10 = 6.36
+Another one had a trap in it. Duration six and a half years, yield four point two per cent, expected market rate fifteen per cent. Which of the two rates do you use? || 6.5 YEARS · YIELD 4.2% · expected market rate 15%: which rate? || 10
+The yield, four point two. The other number is only there to confuse you. Six and a half by one point zero four two is six point two four. || 6.5 ÷ 1.042 = 6.24
+The modified duration is five. The yield falls by two per cent. How much does the price move, roughly, and where to? || MODIFIED 5 · YIELD − 2%: PRICE? || 10
+Up, by about ten per cent. || + 10%
+## Small steps and a small mistake
+Dealers count in smaller steps, in basis points. One basis point is one hundredth of a per cent. So one per cent has a hundred of them. || 1 BASIS POINT = 0.01% · 100 = 1%
+How many rupees does a bond move for one basis point? This is the price value of a basis point. Modified duration, times price, times zero point zero zero zero one. || PRICE VALUE OF A BASIS POINT (PVBP) = MODIFIED DURATION × PRICE × 0.0001
+For Valliammai's one paper twenty-four paise. || 2.5249 × 950.26 × 0.0001 = Rs 0.24
+But this way of counting makes a small mistake, because it takes the curve for a straight line. When rates rise, the price falls a little less than you calculated. When they fall, it rises a little more. || DURATION = straight line · the real price is a CURVE
+The bend is on the side of the holder. For large moves dealers therefore add the convexity. || large moves: + CONVEXITY
+The paper has two more words for all this. How much the price moves when the yield moves, that is the price volatility, or the interest rate risk. || PRICE VOLATILITY = INTEREST RATE RISK
+And the interest rate elasticity. The change of the price in per cent, divided by the change of the yield in per cent. || INTEREST RATE ELASTICITY = % change in PRICE ÷ % change in YIELD
+Because the two run against each other, it always has a minus sign. The longer the duration, the greater the elasticity. || always NEGATIVE · longer DURATION → larger ELASTICITY
+The price moves by four per cent, and the yield by two per cent. How large is the elasticity, without the sign? || PRICE 4% · YIELD 2%: ELASTICITY? || 8
+Two. || 4 ÷ 2 = 2
+You expect rates to fall, and you want to gain as much as possible. Which bond do you buy, long or short, with a high or a low coupon? || RATES will FALL: LONG or SHORT? HIGH or LOW coupon? || 9
+Long, with a low coupon. Best of all, a long zero coupon bond. || LONG · LOW coupon → largest GAIN
+And there is one more use of duration. If you keep a bond exactly as long as its duration, a change in rates hardly hurts you. What you lose on the price, you win back on the coupons that you invest again. || hold for the DURATION: price risk and reinvestment risk cancel = IMMUNISED
+## Kallakurichi, Manimuktha Bank
+Now let us test it in Kallakurichi. At Manimuktha Bank, Malarvizhi writes numbers on the blackboard in the training room, and Kasim stands there with chalk on his nose. || Manimuktha Bank, Kallakurichi
+A bond for two years. The present values are eighty-two for the first year, and nine hundred and eighteen for the second. Together a thousand. What is the duration? || PV: 82 (year 1) · 918 (year 2) · PRICE 1,000: DURATION? || 20
+One point nine two years. Eighty-two, plus one thousand eight hundred and thirty-six, by a thousand. || 1,918 ÷ 1,000 = 1.92 YEARS
+The yield is nine per cent. And the modified duration? || YIELD 9%: MODIFIED? || 15
+One point seven six. || 1.918 ÷ 1.09 = 1.76
+The yield goes up by half a per cent. By how much does the price fall, in per cent? || YIELD + 0.5%: PRICE? || 12
+By about zero point eight eight per cent. || 1.76 × 0.5% = 0.88%
+The bank has ten lakh rupees in such bonds. How many rupees does it lose, about? || Rs 10,00,000 in these bonds: LOSS? || 12
+Eight thousand eight hundred rupees. || 10,00,000 × 0.88% = Rs 8,800
+## Five questions, the way the paper asks them
+Kasim wipes the board, and you get five questions, the way the paper asks them. First. How are the price of a bond and its yield related? || 1. PRICE and YIELD: relation? || 6
+Inversely. || INVERSE
+Second. Which bond has a duration equal to its maturity? || 2. DURATION = MATURITY: which bond? || 7
+The zero coupon bond. || ZERO COUPON
+Third. A perpetual bond yields ten per cent. How long is its duration? || 3. PERPETUAL · 10%: DURATION? || 10
+Eleven years. || 1.10 ÷ 0.10 = 11
+Fourth. How do you get from Macaulay to modified duration? || 4. MACAULAY → MODIFIED: how? || 8
+Divide by one plus the yield. || ÷ (1 + YIELD)
+Fifth. Somebody says, duration gets longer when the yield rises. True? || 5. "YIELD ↑ → DURATION ↑": true? || 7
+No. It gets shorter. || FALSE: SHORTER
+## From memory
+Think of the plank and the stone. || M: YIELD ↑ = PRICE ↓ → LONG maturity, LOW coupon = moves MORE → GAIN > LOSS (convexity) → DURATION = Σ (time × present value) ÷ price, in YEARS → ZERO COUPON: = maturity · PERPETUAL: (1 + r) ÷ r → MODIFIED = DURATION ÷ (1 + yield) → PRICE change ≈ − MODIFIED × change in yield
+Which three things make the duration shorter? || three things → SHORTER DURATION? || 12
+A higher coupon, a higher yield, and coupons more often. || HIGHER coupon · HIGHER yield · MORE OFTEN
+What does a modified duration of four tell you? || MODIFIED DURATION 4 means? || 9
+If the yield moves by one per cent, the price moves by about four per cent the other way. || YIELD ± 1% → PRICE ∓ 4%
+Valliammai has calmed down. Twenty-four rupees, she says, that is one coconut and a half. Then the telephone rings again, and this time somebody speaks German. || Herr Vogel calls from Germany
+Herr Vogel wants two thousand jars of pickle, and he will pay in dollars. Sankari looks at us. How many rupees is that? || next: EXCHANGE RATES

@@ -1,0 +1,239 @@
+# Blind listening: JAIIB lesson "What a bond is worth, and its yield"
+
+Work only with the text in this file. Do not open the script, its proof, the plan or any other file of this lesson, and forget them if you have seen them: a real student only hears the voice.
+
+The students watch a video, so a picture is on the screen while the voice speaks; still, a line that makes no sense without the picture is a fault.
+
+**Part 1: the student.** Do what the student asks below, bluntly. Scoring anchors: 9 = I would share this class with a friend; 8 = clear, small bumps; 7 = I followed with effort; any place where I would stop or rewind caps the score at 7. Quote the exact line for every fault.
+**Part 2: the fixes.** For each fault that matters, one line edit: `OLD: "<the exact sentence>"` then `NEW: "<better sentence>"` and one line why. Simple Indian English, words a teacher would say. Never change a fact, a name, a year, a count or a pause. A new line must not say, or hint at, the answer to a later question. Always give the five weakest lines, also when the scores are high: a report without any OLD / NEW edit is not counted.
+**Part 3: the pauses.** For every "(pause N seconds)": is the answer already given in the lines before it, or is the pause too short to think? List only the faults.
+
+Save your answer as `research/jaiib/tasks/github_test/answers/AFM_C15_r1a.md` on the branch `gemini/listen-1`.
+
+---
+
+I am preparing for the JAIIB exam (paper: Accounting and Financial Management for Bankers), and I sit it in May 2027. This is my first attempt. I joined a bank a few months ago. I studied science, not commerce, and I have never read a book on banking. I want to pass in one attempt.
+
+I am thinking of buying a video course. Below is the full narration of one of its lessons (C15). Please read it AS ME: a fresh candidate hearing this for the first time, in the evening after office, on a phone. You only hear the voice; you cannot rewind easily. Do not act as a teacher or an expert reviewer. React as the student.
+
+Tell me honestly:
+
+1. After listening once, what do I actually remember? Write it in your own words, as a student would, without looking back. Then say what is fuzzy.
+
+2. Does it feel like one connected class, or like separate points stuck together? Point to every place where the lesson jumps to a new topic and I would think "wait, why are we talking about this now?" Quote the line where the jump happens.
+
+3. Where would I get lost or confused? Quote the line and say what confused me (a word not explained, too fast, too many numbers, no reason given, a number that does not match, a count that does not match, etc.).
+
+4. Where does it feel clumsy, robotic, choppy or repetitive when heard aloud? Quote the lines.
+
+5. The lesson asks me questions and pauses for me to answer. Do these help me, or do they break the flow? Which ones are worth keeping, and which should go?
+
+6. For each place you found in 2 to 4, suggest how the teacher could say it better: one or two sentences, in simple Indian English, which connect it to what came before.
+
+7. Scores out of 10: clarity, flow between topics, how well it prepares me for exam questions, how likely I am to keep watching. Would I pay for a course of lessons like this? Why or why not?
+
+Be blunt. Praise only what truly works. Do not rewrite the whole lesson.
+
+C15 narration, exactly as spoken (pauses marked in brackets; the voice does not say them):
+
+Aunt Valliammai holds the paper against the lamp. On it stands one thousand rupees, and in the market it costs nine hundred and fifty. She looks for a hole in it.
+
+There is no hole, Aunty. The paper pays eight per cent, and other papers now pay ten. So nobody gives a full thousand for yours.
+
+Today we find out exactly how much it is worth. For this we need only two things that you know, an annuity and a present value.
+
+After that we turn it round. We know the price, and ask how much per cent it really brings. There are two answers, a quick one and a true one.
+
+What does the paper still bring her? Eighty rupees after one year, eighty after two years. And after three years, eighty and the thousand.
+
+All of this comes later, so we bring it back to today. At ten per cent, because this is what the market wants now.
+
+The value of a bond is the present value of all its coupons, plus the present value of its face value. This is called the intrinsic value.
+
+So, year by year. Eighty by one point one is seventy-two rupees seventy-three.
+
+Eighty by one point two one is sixty-six rupees twelve.
+
+And one thousand and eighty by one point three three one is eight hundred and eleven rupees forty-two.
+
+Together nine hundred and fifty rupees and twenty-six paise. There it is, Aunty, your nine hundred and fifty.
+
+There is a shorter way, for bonds that run longer. The coupons are an annuity, so you take the annuity factor. For three years at ten per cent it is two point four eight seven.
+
+Eighty times this factor is a hundred and ninety-nine. A thousand by one point three three one is seven hundred and fifty-one. Together again nine hundred and fifty.
+
+The paper often gives you both factors in the question. One for the coupons, one for the face value. Then you only multiply twice and add.
+
+Which part of the value is an annuity, the coupons or the face value? (pause 7 seconds)
+
+The coupons. The face value is one single amount.
+
+Now the rule behind it. If the bond pays less than the market wants, its price is under the face value. We say, it trades at a discount.
+
+If it pays more than the market wants, everybody runs after it, and the price is above the face value. It trades at a premium.
+
+And if both are the same, it costs exactly its face value. It trades at par.
+
+Then you need not calculate at all. A hundred rupees, eight per cent coupon, eight per cent wanted, three years. The answer is a hundred.
+
+Now you. A bond with a coupon of twelve per cent, and the market wants ten. Discount or premium? (pause 7 seconds)
+
+Premium.
+
+Let us count this one, for five years and a thousand rupees. The annuity factor is three point seven nine one, and the factor for the face value is zero point six two one.
+
+A hundred and twenty times three point seven nine one is four hundred and fifty-five. A thousand times zero point six two one is six hundred and twenty-one. Together about one thousand and seventy-six rupees.
+
+You see, it is above a thousand. If your result were below, you would know at once that something is wrong.
+
+Your turn. Face value a hundred, coupon twelve per cent, three years, and the market wants ten. The factors are two point four eight seven and zero point seven five one. What is it worth? (pause 25 seconds)
+
+About a hundred and five rupees. Twenty-nine point eight for the coupons, and seventy-five point one for the face value.
+
+A bond has a coupon of ten per cent, the market wants twelve, six years. The options are nine hundred and eighteen, one thousand, and one thousand and eighty. Which one do you take, without counting? (pause 10 seconds)
+
+Nine hundred and eighteen. It must be below the face value.
+
+When do you buy? If your intrinsic value is higher than the price in the market, the bond is cheap. Then you buy.
+
+A zero coupon bond is even easier. No coupons, no annuity. You only bring back the face value.
+
+Ten thousand rupees in five years, at eight per cent. One point zero eight, five times, is one point four six nine.
+
+Ten thousand divided by this is six thousand eight hundred and six rupees.
+
+And most bonds in India pay twice a year. Then you change three things. Half the coupon, half the rate, twice as many periods.
+
+A thousand rupees, eight per cent, two years, and the market wants ten. That means forty rupees, four times, at five per cent.
+
+The coupons are worth a hundred and forty-two today, and the face value eight hundred and twenty-three. Together nine hundred and sixty-five rupees, a little less.
+
+A question in the paper had larger numbers. Five thousand rupees, ten point seven five per cent, four years, half-yearly, and the market wants eight.
+
+Two hundred and sixty-eight rupees and seventy-five paise, eight times, at four per cent. That gives about five thousand four hundred and sixty-three. Above five thousand, because it pays more than the market wants.
+
+Half-yearly, five years, nine per cent wanted. How many periods, and which rate do you use? (pause 9 seconds)
+
+Ten periods, at four and a half per cent.
+
+Now the other question. Valliammai buys the paper for nine hundred and fifty. How much per cent does she earn?
+
+The quick answer is the current yield. The coupon of a year, divided by the price that you pay today.
+
+Eighty by nine hundred and fifty is eight point four two per cent.
+
+This question has come many times, so do it by hand. Face value a hundred, coupon eight per cent, market price eighty. What is the current yield? (pause 12 seconds)
+
+Ten per cent. Eight by eighty.
+
+And now a trap. Face value a thousand, coupon fifteen per cent, price one thousand five hundred.
+
+The coupon is a hundred and fifty, because it is counted on the face value. By one thousand five hundred, ten per cent.
+
+How long the bond still runs does not matter here. If the question says fifteen years, forget them.
+
+You again. A thousand rupees, seven per cent, fifteen years, and the price is one thousand two hundred and fifty. The current yield? (pause 15 seconds)
+
+Five point six per cent. Seventy by one thousand two hundred and fifty.
+
+If the price falls, what does the current yield do? (pause 7 seconds)
+
+It rises.
+
+But the quick answer forgets something. In three years Valliammai gets a thousand rupees for her nine hundred and fifty. These fifty are a gain too.
+
+The yield to maturity counts everything. Each coupon, the gain at the end, and the time.
+
+Exactly said, it is the one rate at which all future payments, brought back to today, give the market price. It is the internal rate of return of the bond.
+
+With our paper you know it already. At ten per cent we got nine hundred and fifty. So the yield to maturity is ten.
+
+It believes three things. You keep the bond until the end. The company pays. And you invest each coupon again, at the same rate.
+
+Because of this last point, it works with compound interest, not with simple interest. That has been asked, too.
+
+But if you do not know the rate, you would have to try and try. For the exam there is a short formula.
+
+On top, the coupon, and the gain per year. Below, the middle of face value and price.
+
+Take a coupon of eighty, face value a thousand, price nine hundred and twenty, five years. The gain is eighty, so sixteen a year.
+
+Eighty plus sixteen is ninety-six. The middle of a thousand and nine hundred and twenty is nine hundred and sixty. Ninety-six by nine hundred and sixty, ten per cent.
+
+Some books take another number below. Six tenths of the price, and four tenths of the face value. If the paper gives you this formula, use it.
+
+Now you. A coupon of ninety, face value a thousand, price nine hundred and forty, and three years to go. What is the yield to maturity, by the short formula? (pause 30 seconds)
+
+Eleven point three per cent. Ninety and twenty make a hundred and ten, and the middle is nine hundred and seventy.
+
+A bond costs exactly its face value, and the coupon is nine per cent. What is the yield to maturity? (pause 8 seconds)
+
+Nine per cent. At par, all three are the same.
+
+Put the three beside each other for our paper. Coupon rate eight, current yield eight point four, yield to maturity ten.
+
+At a discount they always climb like that. At a premium it is the other way round, the yield to maturity is the smallest.
+
+And there is one more thing to see. The closer the last day comes, the closer the price comes to a thousand. A discount melts, and a premium melts too.
+
+On the last day each bond is worth its face value. This is called pull to par.
+
+A bond trades at a premium, and nothing changes in the market. Does the premium grow or shrink over the years? (pause 8 seconds)
+
+It shrinks.
+
+For a discount bond, which is the largest of the three? (pause 7 seconds)
+
+The yield to maturity.
+
+Now let us test it in Rasipuram. At Thirumanimuthar Bank, Banu has four bonds of customers on the table, and Vetri has a pencil behind his ear.
+
+A bond of a thousand rupees pays nine per cent, for two years. The market wants ten. Is it worth more or less than a thousand? (pause 8 seconds)
+
+Less. It pays under the market.
+
+The factors are one point seven three five five and zero point eight two six four. How much is it worth exactly? (pause 25 seconds)
+
+Nine hundred and eighty-three rupees. A hundred and fifty-six for the coupons, and eight hundred and twenty-six for the face value.
+
+The second one has a face value of a thousand and a coupon of eight per cent. It costs eight hundred. What is the current yield? (pause 12 seconds)
+
+Ten per cent.
+
+And a zero coupon bond pays one thousand two hundred and ten rupees in two years. At ten per cent, what is it worth today? (pause 15 seconds)
+
+One thousand rupees.
+
+Vetri rubs out his notes, and you get five questions, the way the paper asks them. First. What is the yield to maturity? (pause 9 seconds)
+
+The one rate that makes the present value of all payments equal to the market price.
+
+Second. Current yield. What stands on top, and what below? (pause 8 seconds)
+
+The yearly coupon, divided by the market price.
+
+Third. The market rate equals the coupon rate. Where does the bond trade? (pause 7 seconds)
+
+At par.
+
+Fourth. The required return goes up. What happens to the present value of the bond? (pause 7 seconds)
+
+It falls.
+
+Fifth. Is the return of a bond counted with simple or with compound interest? (pause 7 seconds)
+
+With compound interest.
+
+Look at the lamp, not at the paper.
+
+Which three things do you change when a bond pays twice a year? (pause 9 seconds)
+
+The coupon by two, the rate by two, the periods times two.
+
+And which yield forgets the gain at the end? (pause 7 seconds)
+
+The current yield.
+
+Valliammai has bought the paper after all, for nine hundred and fifty. In the evening she hears in the news that rates may rise again. She calls at once.
+
+Will it get even cheaper? Yes, Aunty. But how much cheaper, that depends on how long you must wait for your money. Next time we measure this wait.
