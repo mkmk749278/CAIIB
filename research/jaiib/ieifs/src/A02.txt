@@ -37,7 +37,7 @@ Anusuya reads something from a magazine to us. Services have now reached more th
 Services. But the same magazine says on the next page that services have less than fifty-four per cent of GDP. Is that a printing mistake? || 56.4% of GVA, but 53.6% of GDP: a mistake? || 10
 No. GDP also contains the taxes on products, so the whole roti is a little larger. The same piece of a larger roti is a smaller share. || GDP is larger than GVA (taxes), so the share is smaller
 And how much do the factories alone bring? Manufacturing is only one part of industry. Without power, water and construction it is about sixteen or seventeen per cent. || MANUFACTURING alone: about 16 to 17% · all industry: about 25 to 28%
-The government wants to bring that up to twenty-five, with a programme called Make in India, and with a reward called the production linked incentive. A factory that produces more gets a part of the additional sales. || Target 25%: MAKE IN INDIA · Production Linked Incentive (PLI)
+The government wants to bring that up to twenty-five, with a programme called Make in India, and with a reward called the production linked incentive. A factory that produces more gets a cash reward from the government, equal to a percentage of its extra sales. || Target 25%: MAKE IN INDIA · Production Linked Incentive (PLI)
 Your turn. A paper says that industry brings about twenty-seven per cent. A student writes, so our factories make twenty-seven per cent of everything. What has he forgotten? || "27% of everything comes from factories"? || 6
 That industry is more than factories. Power, gas, water and all the building sites are in that figure too. || Industry = factories + power, gas, water + construction
 ## Four brothers
@@ -59,13 +59,13 @@ But a jump has its price. A factory can take a man who left school at twelve, an
 So the output moved to services, and the people did not move with it. Halke's brothers are still on the field, because the factory that could have taken them was never built. || The output moved. The people stayed
 A visitor from abroad says to Anusuya, India did what every country does. First farms, then a long time with factories on top, and now services. In which part is he wrong? || "Farms, then factories on top, then services"? || 7
 In the middle. In India, industry never was the largest sector. The lead went from farming directly to services. || Industry never led in India
-This also explains what happened when the virus came. The fields did not stop for a lockdown, and many people who lost their work in the city went back to them. But hotels, shops, trains and cinemas, where people meet each other, fell the deepest and came back last. || COVID-19: farming held · hotels, trade, transport came back last
+We saw this split clearly when the virus came. The fields did not stop for a lockdown, and many people who lost their work in the city went back to them. But hotels, shops, trains and cinemas, where people meet each other, fell the deepest and came back last. || COVID-19: farming held · hotels, trade, transport came back last
 ## What kind of country?
 Now we have all the pieces, the three sectors, the jobs and the jump. In the afternoon Anusuya asks Mythili to put them together, and to describe India's economy in five lines. || India in five lines
 First. A mixed economy. The government has railways, banks and steel plants, and right beside them are private airlines, private banks and private steel plants. Both sectors live in the same house. || 1. A MIXED ECONOMY: public and private side by side
 Second. The income for one person is low. All output, divided by all people, is about two lakh thirteen thousand rupees for one year. || 2. LOW PER CAPITA INCOME: Rs 2,12,979 a year (2025-26, constant 2022-23 prices)
 Third. Many people work in farming, but services bring the money. That we have seen since six in the morning. || 3. Jobs in farming, money from services
-Fourth. The incomes are far apart. A flat in Mumbai and Halke's kitchen are seven hundred kilometres apart, and in income even further. || 4. UNEQUAL INCOMES
+Fourth. The incomes are far apart. A flat in Mumbai and Halke's kitchen are seven hundred kilometres apart, and the gap in income is even wider. || 4. UNEQUAL INCOMES
 And fifth, something good. Most Indians are of working age, or will be soon. Few grandparents and few babies for each worker. This is called the demographic dividend. || 5. DEMOGRAPHIC DIVIDEND: a large share of people of working age
 A dividend is a gift from the numbers. But it is only paid if these young people have learnt something, and find work. || A dividend only if they have skills and jobs
 Now, how do others see us? Every year the World Bank puts all countries into four boxes. Low income, lower middle, upper middle, and high. || WORLD BANK: 4 income groups: low · lower-middle · upper-middle · high
@@ -74,17 +74,17 @@ India is in the second box from below. A lower middle income country. || India: 
 Here is something to think about. India is the fourth largest economy in the world, and Switzerland is far behind. Still, Switzerland is in the top box, and India is not. How is that possible? || 4th largest, but not in the top box: why? || 8
 Because the boxes ask about one person, not about the total. Few Swiss share a small pot, but each of them gets a full plate. || The boxes look at one person, not at the total
 What else do you find in a country that is still developing? Low productivity. A population that grows fast, with most of it on the land. Poverty, and unemployment that does not go away with the next good harvest. || DEVELOPING: low income and productivity · fast population growth · many on the land · poverty, structural unemployment
-Unemployment that is built into the way a country works is called structural. The skills of the people and the jobs of the time do not fit together. || STRUCTURAL UNEMPLOYMENT: skills and jobs do not match
+Unemployment that is built into the way a country works is called structural. The skills of the people and the jobs available today do not match. || STRUCTURAL UNEMPLOYMENT: skills and jobs do not match
 A paper gives four signs. Low income per person. Most workers on the land. Many different industries with the newest technology. Structural unemployment. Which one does not belong to a developing country? || Which sign does not belong? || 8
 The newest technology in many industries. That is what a developed country looks like. || Many industries, advanced technology = DEVELOPED
 How poor is poor? For that the World Bank draws a line at three dollars a day for one person. In an older book it is two dollars fifteen. Below this line live about five in a hundred Indians. || EXTREME POVERTY: 3.00 dollars a day (old: 2.15) · India 5.3% (2022-23)
-Can a country leave this group? It depends on many things at once. If prices run away, or the population grows faster than the output, everybody becomes poorer. If people save, and the country sells more abroad, it moves up. So if a paper gives you such a list and asks which one does not matter, the answer is, none of them. || Inflation · population · trade balance · savings · government spending: ALL matter
+Can a developing country move up out of the lower-middle-income group? It depends on many things at once. If prices run away, or the population grows faster than the output, everybody becomes poorer. If people save, and the country sells more abroad, it moves up. So an exam question may give you such a list, and ask which one does not affect development. The answer is, none. All of them matter. || Inflation · population · trade balance · savings · government spending: ALL matter
 ## The year two thousand and forty-seven
 India has set itself a date for leaving it. The date is on a poster above Anusuya's desk. Viksit Bharat, a developed India, by twenty forty-seven. || VIKSIT BHARAT @2047: a developed India
 Why just that year? Mythili counts. In nineteen forty-seven we became independent. So it is one hundred years of freedom. || 1947 + 100 = 2047
 A house needs pillars, and this one has four. Yuva, the young people. Garib, the poor. Mahilayen, the women. And Annadata, the farmers, the ones who give us food. || FOUR PILLARS: YUVA · GARIB · MAHILAYEN · ANNADATA
 You can see them all in our hall this morning. A student at the counter, an old porter from the station, two women from a savings group, and Halke. || The four pillars, in our own hall
-People could also send in their own ideas for it, through a government website, MyGov. || Citizens' ideas through MyGov
+The government even invited citizens to send their own ideas for Viksit Bharat through its online portal, MyGov. || Citizens' ideas through MyGov
 Two of the four pillars, quickly. The word for the farmer, and the word for the young. Which are they? || The farmer? The young? || 8
 Annadata, and Yuva. || ANNADATA · YUVA
 ## Ujjain, Shipra Mercantile Bank
@@ -95,7 +95,7 @@ The second note. A power company asks for a loan, and he has put it under servic
 No. Electricity, gas and water supply belong to the secondary sector. It feels strange, and that is exactly why it is asked. || Electricity, gas, water = SECONDARY
 The third note. A family of five works on a plot that three could harvest. He writes, no unemployment in this family. Is he right? || Note 3: five on a plot for three. "No unemployment"? || 6
 No. Two of them are in disguised unemployment. If they left, the harvest would stay the same. || Two are in disguised unemployment
-And the last note. India is rich, so the World Bank has it in the group upper middle income. Farida puts her pen down. Which group is right? || Note 4: "upper-middle income"? || 6
+And the last note. India is a huge economy, so the World Bank puts it in the upper-middle-income group. Farida puts her pen down. Which group is right? || Note 4: "upper-middle income"? || 6
 Lower middle income. The upper one is the next box, and India is not there yet. || LOWER-middle income
 ## Five questions, the way the paper asks them
 And now five short ones, as they come in the paper. First. In the last thirty years, how much of India's GVA came from industry? Ten to fifteen per cent, twenty-five to thirty, or fifty to sixty? || 1. Industry's share for thirty years? || 6

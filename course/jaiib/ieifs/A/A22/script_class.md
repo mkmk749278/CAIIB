@@ -54,7 +54,7 @@ N010 · In the year two thousand the world wrote itself a list for the first tim
 
 > 1 C: "MILLENNIUM DEVELOPMENT GOALS (MDGs): 8 goals, 2000-2015"
 
-N011 · When the time was over, it made a larger list. Seventeen goals, up to the year twenty thirty. The United Nations adopted them in twenty fifteen.
+N011 · When those fifteen years ended, it made a larger list: seventeen goals, broken into a hundred and sixty-nine targets, up to the year twenty thirty. The United Nations adopted them in twenty fifteen.
 
 > 1 C: "SUSTAINABLE DEVELOPMENT GOALS (SDGs): UNITED NATIONS, 2015 · 17 GOALS · 169 TARGETS · until 2030"
 
@@ -166,11 +166,11 @@ N037 · Each country writes its own promise. After five years it writes a new on
 
 > 1 C: "NATIONALLY DETERMINED CONTRIBUTIONS (NDCs): new every 5 YEARS, each stronger than the last"
 
-N038 · If a country has saved more than it promised, it can sell the rest to another one. This is trade in carbon, and it stands in article six.
+N038 · If a country has saved more than it promised, it can sell the rest to another one. This is carbon trading, and it is written in article six.
 
 > 1 C: "ARTICLE 6: countries may trade carbon savings"
 
-N039 · And how much is needed for one and a half degrees? By twenty thirty the world would have to put almost half less into the air than in twenty ten.
+N039 · And how much is needed for one and a half degrees? By twenty thirty, the world would have to cut its carbon output by almost half compared to twenty ten.
 
 > 1 C: "For 1.5°C: CO2 down 45% by 2030, against 2010"
 
@@ -212,7 +212,7 @@ N048 · Governance. How a company is led, honestly or not.
 
 > 1 C: "G = GOVERNANCE"
 
-N049 · ESG, then. In the exam green and growth stand beside it as options. Neither of them is right.
+N049 · ESG, then. In the exam, green and growth often appear as trick options. Neither of them is right.
 
 > 1 C: "ESG: NOT "green", NOT "growth""
 
@@ -238,7 +238,7 @@ N054 · Seven is clean energy, and thirteen is the climate.
 
 ## Hubballi, Malaprabha Bank
 
-N055 · In Hubballi a company makes pumps that run on sunlight, and it wants to issue green bonds. Malaprabha Bank shall help. Prakash Rao has read its brochure, and Nikhat puts a question mark at four places. Tell her why.
+N055 · Now let us check a quick real-world case from Hubballi. A company that makes solar pumps wants to issue green bonds, and Malaprabha Bank is helping them. Prakash Rao has read its brochure, and Nikhat has put a question mark at four places. Tell her why.
 
 > 1 C: "Malaprabha Bank, Hubballi"
 

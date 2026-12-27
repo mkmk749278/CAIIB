@@ -26,8 +26,8 @@ Inside. It could make more than it does. || INSIDE the PPF
 ## Four people explain it
 People have tried to say in one sentence what economics is. Four such sentences are in every book, and past papers asked for them more than fifty times. Imagine the four at one table. || Four definitions, asked over 50 times
 At the head sits the oldest, Adam Smith, a Scot. He looks at a purse. How does a nation become rich? His book has the answer already in its title, The Wealth of Nations. || ADAM SMITH, 1776: WEALTH definition · "An Inquiry into the Nature and Causes of the WEALTH OF NATIONS"
-Next to him sits Alfred Marshall, more than a hundred years younger. He shakes his head. It is not about money, it is about people, and how they live well in their ordinary days. || ALFRED MARSHALL, 1890: WELFARE definition · "mankind in the ordinary business of life"
-Then Lionel Robbins, and he looks at the plate. It is about choosing, he says. Endless wishes, few means, and each of them can be used in different ways. || LIONEL ROBBINS, 1932: SCARCITY definition · unlimited ENDS, scarce MEANS with alternative uses
+Next to him sits Alfred Marshall, more than a hundred years younger. He shakes his head. It is not about money, it is about people's welfare, and how they live well in their ordinary days. || ALFRED MARSHALL, 1890: WELFARE definition · "mankind in the ordinary business of life"
+Then Lionel Robbins, and he looks at the plate. It is about choosing, he says. Endless wishes, which he calls ends, and few means, each of which can be used in different ways. || LIONEL ROBBINS, 1932: SCARCITY definition · unlimited ENDS, scarce MEANS with alternative uses
 And the last is Paul Samuelson from America. He says, yes, but tomorrow counts too. We choose today so that there is more for all later. || PAUL SAMUELSON: GROWTH definition · choices OVER TIME
 So one has the purse, one the people, one the plate, and one tomorrow. Smith, Marshall, Robbins, Samuelson. || PURSE = Smith · PEOPLE = Marshall · PLATE = Robbins · TOMORROW = Samuelson
 If the paper says ends and means, whom do you choose? || "Ends and means": who? || 6
@@ -54,8 +54,8 @@ Capital. It is what you put in, and interest is what you get for it. || CAPITAL 
 Back to the spoon. Who decides in a whole country what is made, how, and for whom? There are three answers. || Who holds the spoon in a country?
 The first. Nobody. Each one owns what he owns, and does what brings him a profit. The price decides. || MARKET (capitalist) economy: private ownership · prices · PROFIT
 Adam Smith called it an invisible hand. The French have a phrase for a State that keeps out of everything. Laissez-faire, let them do it. || INVISIBLE HAND · LAISSEZ-FAIRE: no government interference
-It is quick and full of ideas. But who has no money gets no plate. || + efficiency, new ideas · − inequality
-The second. The State decides. It owns the factories and the fields, and an office makes a plan. || COMMAND (socialist) economy: State ownership · central PLAN · social welfare
+It is quick and full of ideas. But anyone who has no money gets no plate. || + efficiency, new ideas · − inequality
+The second is a command, or socialist, economy. Here the State decides. It owns the factories and the fields, and an office makes a plan. || COMMAND (socialist) economy: State ownership · central PLAN · social welfare
 Everybody gets something. But the office does not know that in Itarsi nobody wants grey shoes. || + equality · − waste, little choice
 And the third is a mixture. Private shops, and beside them a government railway, ration cards, and rules for all. Which country do you think of? || MIXED economy: private AND public together || 6
 India. Tawa Bank is private, the State Bank belongs to the government, and both stand in the same street. || INDIA = MIXED economy
@@ -67,11 +67,11 @@ And one last thing. Go through the market of Itarsi, and count the sellers. || C
 In the wheat market there are a hundred farmers, and the wheat is the same everywhere. If one asks for a rupee more, nobody comes. This is perfect competition. He must take the price as it is. || PERFECT COMPETITION: many sellers, same product, free entry · seller is a PRICE TAKER
 For the railway to Bhopal there is one seller only. That is a monopoly. || MONOPOLY: ONE seller, no close substitute, entry blocked
 For mobile phones there are three or four. When one lowers his price, the others look up at once. This is an oligopoly. || OLIGOPOLY: a FEW sellers, each watches the others
-And hair cutters? There are many, but each does it a little differently, and I always go to mine. This is monopolistic competition. || MONOPOLISTIC COMPETITION: many sellers, slightly DIFFERENT products, advertising
+And barbers? There are many, but each does it a little differently, and I always go to mine. This is monopolistic competition. || MONOPOLISTIC COMPETITION: many sellers, slightly DIFFERENT products, advertising
 Four companies sell all the cement in a region. When one raises the price, the others follow. Which form is it? || Four cement companies, watching each other: which form? || 6
 An oligopoly. || OLIGOPOLY
 ## Nanded, Penganga Bank
-In Nanded a new officer has to write about a customer, and Vaishali asks him to use the right words. Osman is not sure about four of them. You are, by now. || Penganga Bank, Nanded
+Now let us test these words on a branch case from Nanded. A new officer, Osman, has to write about a customer, and Vaishali asks him to use the right terms. He is not sure about four of them, but by now you are. || Penganga Bank, Nanded
 The customer has five acres, and can plant turmeric or maize. Whose definition does this remind you of? || Turmeric or maize on 5 acres: whose definition? || 6
 Robbins. Scarce land, with different uses. || LIONEL ROBBINS
 He is thinking whether to hire ten women for the harvest, or to rent a machine. Which of the three central questions is it? || Ten workers or one machine: which central problem? || 6

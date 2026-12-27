@@ -17,7 +17,7 @@ With money he cuts anybody's hair, and buys his rice from somebody else. So mone
 Second, it measures. A goat, a shirt, a bus ticket, we can compare them all because each has a price. || 2. UNIT OF ACCOUNT = measure of value
 Third, it keeps. You earn today, and you buy in March. A tomato does not last so long. || 3. STORE OF VALUE
 And with it you can also promise to pay later, as in every loan. || 4. STANDARD OF DEFERRED PAYMENT
-And what it does not do? It does not produce anything by itself. Money lying in a cupboard bakes no bread. || NOT a function: raising production directly
+And what does it not do? It does not produce anything by itself. Money lying in a cupboard bakes no bread. || NOT a function: raising production directly
 Long ago money was worth something by itself, a silver coin for example. That is commodity money. || COMMODITY MONEY: gold and silver coins, worth something themselves
 Our note is paper that cost a few rupees to print. It is money because the law says so. This is called fiat money. || FIAT MONEY: no value of its own, money by order of the State
 And then there is something that is almost money. You cannot pay the barber with a Treasury bill, but you can turn it into cash very fast. Near money. || NEAR MONEY: Treasury bills, time deposits
@@ -49,8 +49,8 @@ Now the next circle. It asks, what can people spend at once? The notes in your p
 Those are demand deposits. So M one is the currency with the public, plus demand deposits, plus the other deposits with the Reserve Bank. || M1 = CURRENCY WITH THE PUBLIC + DEMAND DEPOSITS + OTHER DEPOSITS WITH RBI
 It is called narrow money, because it counts only what is quickly at hand. || M1 = NARROW MONEY
 Look closely, one word has changed. In M zero it was currency in circulation. Here it is currency with the public. The notes in our vault are missing now. || M0: currency IN CIRCULATION (with vault cash) · M1: currency WITH THE PUBLIC (without it)
-And that is right so. If you bring me five hundred rupees, your account goes up by five hundred. If we counted the note in my vault as well, we would count it twice. || Why? The deposit is counted already. No double counting.
-Next, the fixed deposits. They are money too, only slower. Add them, and you have M three. || M3 = M1 + TIME DEPOSITS with banks
+And there is a good reason for that. If you bring me five hundred rupees, your account goes up by five hundred. If we counted the note in my vault as well, we would count it twice. || Why? The deposit is counted already. No double counting.
+Next, the fixed deposits, also called time deposits. They are money too, only slower. Add them, and you have M three. || M3 = M1 + TIME DEPOSITS with banks
 That is broad money, and when the newspaper says that the money supply has grown, this is the number they mean. || M3 = BROAD MONEY: the main measure in India
 And two and four? They belong to the post office. If you add the post office savings accounts to M one, you have M two. || M2 = M1 + POST OFFICE SAVINGS deposits
 And if you add all post office deposits to M three, you have M four. || M4 = M3 + ALL POST OFFICE deposits
@@ -68,7 +68,7 @@ In the exam they give you six figures, and you need only three. Take paper. || S
 Currency with the public, ten thousand crore. Currency in circulation, twelve thousand. || Currency with the PUBLIC: 10,000 cr · Currency in CIRCULATION: 12,000 cr
 All deposits with banks, eighteen thousand. Of these, demand deposits, ten thousand. || TOTAL deposits with banks: 18,000 cr · of these DEMAND deposits: 10,000 cr
 Other deposits with the Reserve Bank, five thousand. Post office savings, eight thousand. || OTHER deposits with RBI: 5,000 cr · POST OFFICE savings: 8,000 cr
-We want broad money, M three. First the currency with the public, ten thousand. We leave the circulation aside, that belongs to M zero. || M3: 10,000 ...
+We want broad money, M three. First the currency with the public, ten thousand. We leave currency in circulation out, because that belongs to M zero. || M3: 10,000 ...
 Then all bank deposits, eighteen thousand. The demand deposits are already in there, so do not add them again. || + 18,000 (demand deposits are inside)
 And the other deposits with the Reserve Bank, five thousand. The post office stays outside. || + 5,000 · post office stays outside
 Ten and eighteen and five is thirty-three. Thirty-three thousand crore. || M3 = Rs 33,000 crore
@@ -78,8 +78,8 @@ Ten thousand with the public, ten thousand demand deposits, and five thousand ot
 You can look at the same money from the other side, too. So far we asked who holds it. Now we ask how it came into the world. || Same money, other side: its SOURCES
 It came when a bank gave credit. To the government. To shops and factories. || M3 SOURCES: 1. net bank credit to the GOVERNMENT + 2. bank credit to the COMMERCIAL SECTOR
 It came when dollars were bought, and paid for in rupees. And the government's coins are money too. || + 3. net FOREIGN ASSETS of banks + 4. government's CURRENCY liabilities (coins)
-And one thing is taken away. A part of what banks owe is not money, their capital and reserves for example. || − 5. net NON-MONETARY LIABILITIES
-Four with plus, one with minus. It is the last one that the paper turns round. || 1 + 2 + 3 + 4 − 5
+And one thing is subtracted: non-monetary liabilities, which is the part of what banks owe that is not money, like their capital and reserves. || − 5. net NON-MONETARY LIABILITIES
+Four with a plus, one with a minus. In the exam, trick options often flip that last minus into a plus. || 1 + 2 + 3 + 4 − 5
 For M zero it is the same, only that the Reserve Bank stands there instead of all banks. || M0 sources: the same idea, with RBI's own credit and foreign assets
 And how often do we get these numbers? M zero every week, and M three every second week. || M0: WEEKLY · M3: FORTNIGHTLY
 There are also three circles named with an L, for liquidity. They go further out, over the post office to the finance companies. || LIQUIDITY AGGREGATES: L1 = NM3 (broad money of residents) + post office savings banks (no NSC)

@@ -11,7 +11,7 @@ Welcome to our first class on the Indian Economy and the Indian Financial System
 Mythili has been an officer here for one week. She is twenty-four, she comes from Salem, more than a thousand kilometres to the south, and in college she studied plants. || Mythili, 24, new officer, from Salem
 On her table lie two newspaper cuttings. One says, India is the fourth largest economy in the world. The other says, India is the third largest. Both were printed this year. || "India is the 4th largest" · "India is the 3rd largest"
 One of them is a printing mistake, says Mythili. Deshraj, who has stood at the counter of this branch since before she was born, shakes his head. No, he says. Both are right. || Can both be right?
-How can both be right? To see it, we first need to know how a country is measured at all, and how India came to this place. So we go back about three hundred years, and then we walk forward to today. || How is a country measured, and how did India get here?
+How can both be right? To see how both can be right, we first need to know how a country's economy is measured, and how India reached this place. So we go back about three hundred years, and then we walk forward to today. || How is a country measured, and how did India get here?
 ## Before the British
 How do you measure a country? Anusuya, the manager, points out of the window. Take every cup of tea, every shirt, every haircut and every train ticket made in India in one year. Add up what they are worth. || Everything made in the country in one year, added up
 That total is the gross domestic product, the GDP. Think of it as the yearly sales book of the whole country. || GDP = GROSS DOMESTIC PRODUCT: the value of all goods and services made inside a country in a year
@@ -74,7 +74,7 @@ Now back to the table, where two cuttings are still waiting. Third or fourth? An
 How much is a tea? Ten rupees. And what does a cup of tea cost in New York? Mythili looks it up. About three dollars. || Itarsi: Rs 10 · New York: 3 dollars (illustration)
 Now suppose one dollar costs ninety rupees in the bank. Divide Jamna Bai's ten rupees by ninety, and her tea costs only eleven American cents. For that, nobody in New York would even give you the empty cup. || Rs 10 at Rs 90 a dollar = about 11 cents
 But it is the same tea. It makes the same tired man happy. So if we change all Indian output into dollars at the bank's rate, India looks smaller than it is, because most things are cheap here. || Same tea, but it looks smaller in dollars
-There are two ways to measure, then. The first one simply uses the bank's exchange rate. Books call it nominal GDP in dollars. In this list India is the fourth largest economy, with about four and a half trillion dollars. || NOMINAL, at the exchange rate: 4th · about 4.51 trillion dollars (2026)
+There are two ways to measure, then. The first one uses current prices and the bank's exchange rate. Books call it nominal GDP in dollars. In this list India is the fourth largest economy, with about four and a half trillion dollars. || NOMINAL, at the exchange rate: 4th · about 4.51 trillion dollars (2026)
 We passed Britain some years ago, and we came to the fourth place in twenty twenty-five. A book that says fifth is simply old. || Old books: 5th. Projected: 3rd by 2030, 7.3 trillion dollars
 The second way asks, how much tea, how much rice and how many haircuts can you really buy with that money? This is purchasing power parity, or PPP. || PPP = PURCHASING POWER PARITY: what the money can really buy
 In this list India is third, with about twenty trillion dollars. Only China and the United States are ahead. Not Russia, although an option may say so. || By PPP: 3rd · about 20 trillion dollars · behind China and the USA
@@ -84,12 +84,12 @@ Try it with small numbers. The basket costs two thousand rupees in Itarsi, and o
 Twenty rupees. Two thousand divided by one hundred. In the bank you pay ninety for a dollar, but at the stall twenty rupees already do the work of one. || 2000 ÷ 100 = Rs 20 for one dollar
 Mythili is proud now. Third in the world, she says, so we are rich. Jamna Bai laughs so much that she spills the milk. Why does she laugh? || Third in the world. So are we rich? || 8
 Because the big total has to be shared by more than a hundred and forty crore people. Divide it, and India falls far down the list. A large family with a large pot is not the same as a full plate. || Total ÷ a very large population = low PER CAPITA INCOME (income per person)
-So keep the two reasons apart. The total is high because we are many, and because things are cheap here. The income for one person is low because we are many. || High total: many people, low prices. Low per person: many people
+So keep the two reasons apart. The total is high because we have so many people, and because things are cheap here. The income for one person is low because that total is shared by so many people. || High total: many people, low prices. Low per person: many people
 ## On the way back
 On the way back Mythili is still thinking about the two countries ahead of us. America has been rich for a long time. But how did China get there so quickly? By building factories, says Anusuya. No country has ever become industrial faster. It opened its market at the end of the seventies, and then grew faster and for longer than any other country on that road. || Fastest growth while becoming industrial: CHINA
 And India took another road. It went from the field almost straight to the office. We will look at that next time. || India: from farming almost straight to services
 Somebody has to study all this, why one country runs and the other walks, and why a village stays poor. In Bengaluru there is an institute for it, and its name has come up in the exam. The Institute for Social and Economic Change, ISEC. Professor VKRV Rao founded it in nineteen seventy-two. || ISEC = INSTITUTE FOR SOCIAL AND ECONOMIC CHANGE, Bengaluru (1972, Prof. V.K.R.V. Rao)
-In the bank you will meet the same four letters once more, for something quite different. There ISEC is a certificate that gives khadi weavers a cheaper loan. So look first who is talking, a professor or a weaver. || The other ISEC: Interest Subsidy Eligibility Certificate (khadi)
+In the bank you will meet the same four letters once more, for something quite different. There ISEC is a certificate that gives khadi weavers a cheaper loan. So check first who is talking, a professor or a weaver. || The other ISEC: Interest Subsidy Eligibility Certificate (khadi)
 ## Umaria, Johila Bank
 Now let us try everything that you have learned today, in another town. In Umaria, at Johila Bank, two trainees are preparing a wall poster for the school next door. Ilma writes, and Tarun checks. || Johila Bank, Umaria: a poster for the school
 Ilma's first line says, India is the fifth largest economy, at the exchange rate. What should Tarun write above it? || Line 1: "5th largest, at the exchange rate" || 6
@@ -97,7 +97,7 @@ Fourth. Fifth was right a few years ago, and it is still in many books. Third wo
 Her second line says, the reforms of nineteen ninety-one began because the farmers had lost their harvest. What was the real reason? || Line 2: why did the reforms begin? || 6
 A balance of payments crisis. The country had almost no foreign money left to pay for its imports. A bad harvest hurts, but it did not cause this. || The balance of payments crisis of 1991
 The third line says, under colonial rule India sold finished cloth and bought raw cotton. Tarun turns the paper around twice. What is wrong? || Line 3: "sold finished cloth, bought raw cotton" || 6
-It is the wrong way round. India sold the raw cotton and bought the finished cloth. That turn is what de-industrialisation means. || Raw cotton out, finished cloth in
+It is the wrong way round. India sold the raw cotton and bought the finished cloth. That reversal is what de-industrialisation means. || Raw cotton out, finished cloth in
 And the last line. A committee gave the name Hindu rate of growth. Tarun smiles, because this one he knows. Who was it really? || Line 4: "A committee coined the term" || 6
 One man, Professor Raj Krishna. A committee only sounds more official. || One economist: Raj Krishna
 ## Five questions, the way the paper asks them

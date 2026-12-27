@@ -56,7 +56,7 @@ N011 · A fund in London buys eight per cent of a listed cement company. A firm 
 
 > 1 C: "8% of a LISTED company · 4% of an UNLISTED one: which is FDI?" · H: 10 s
 
-N012 · The four per cent. The toy maker is not listed, so any share counts. The eight per cent are portfolio.
+N012 · The four per cent. The toy maker is not listed, so any share counts. The eight per cent is portfolio.
 
 > 1 C: "8% listed = FPI · 4% unlisted = FDI"
 
@@ -82,11 +82,11 @@ N017 · You will also read FII in the paper, foreign institutional investors. Th
 
 > 1 C: "FII (old name) → merged into FPI by SEBI · includes hedge funds"
 
-N018 · There are true statements about them, that they buy on the market, that they are quick, that they bring much money. And one false one stands between them. They build factories and lead the company. No, they do not.
+N018 · Remember what is true about FIIs: they buy on the stock market, they move quickly, and they bring large sums. What they do not do is build factories or run the company, watch out for that false option.
 
 > 1 C: "FALSE about FIIs: "long-term investment in factories, management control""
 
-N019 · And where does this money stand in the big account book? You remember the test, does something remain afterwards? For both of them, yes. So neither of them stands in the current account.
+N019 · And where does this money stand in the country's big account book? You remember the test: does something remain afterwards? For both of them, yes. So both go into the capital account, and neither stands in the current account.
 
 > 1 C: "Both FDI and FPI: CAPITAL / FINANCIAL ACCOUNT, never the current account"
 
@@ -226,7 +226,7 @@ N051 · And here there are both doors in one. Up to forty-nine nobody asks. From
 
 > 1 C: "Up to 49%: AUTOMATIC · above 49% to 74%: GOVERNMENT route"
 
-N052 · A bank that belongs to the State is much more careful. There it is only twenty.
+N052 · A public sector bank, which belongs to the State, is much more careful. There it is only twenty per cent.
 
 > 1 C: "PUBLIC SECTOR BANKS: 20%, government route"
 
@@ -242,7 +242,7 @@ N055 · The same number, and two meanings. For a private bank seventy-four per c
 
 > 1 C: "BANK: 74 = the END · DEFENCE: 74 = asking BEGINS"
 
-N056 · With medicines it depends on whether it is new. A new factory, a hundred per cent, first door. An old one that everybody needs, first door only to seventy-four, and then the guard.
+N056 · With medicines it depends on whether it is new. A new factory, a hundred per cent, first door. An existing medicine company, first door only up to seventy-four per cent, and then the guard.
 
 > 1 C: "PHARMA: greenfield 100% automatic · brownfield 74% automatic, above that government route"
 
@@ -276,7 +276,7 @@ N063 · She is right, that is possible for a company. It is called external comm
 
 > 1 C: "ECB = EXTERNAL COMMERCIAL BORROWING: a loan from a lender abroad"
 
-N064 · There was a fixed limit for it, seven hundred and fifty million dollars a year. Since February twenty twenty-six there is a new rule. A billion dollars, or three times the company's net worth, whichever is more.
+N064 · There was a fixed limit for it, seven hundred and fifty million dollars a year. Since February twenty twenty-six there is a new rule: a billion dollars, or three times the company's net worth, that is, the owners' own money in the business, whichever is more.
 
 > 1 C: "Old limit: USD 750 million a year · now (February 2026): USD 1 BILLION outstanding, or total borrowing up to 300% of net worth, whichever is HIGHER"
 

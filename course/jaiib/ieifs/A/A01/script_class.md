@@ -26,7 +26,7 @@ N004 · One of them is a printing mistake, says Mythili. Deshraj, who has stood 
 
 > 1 C: "Can both be right?"
 
-N005 · How can both be right? To see it, we first need to know how a country is measured at all, and how India came to this place. So we go back about three hundred years, and then we walk forward to today.
+N005 · How can both be right? To see how both can be right, we first need to know how a country's economy is measured, and how India reached this place. So we go back about three hundred years, and then we walk forward to today.
 
 > 1 C: "How is a country measured, and how did India get here?"
 
@@ -268,7 +268,7 @@ N062 · But it is the same tea. It makes the same tired man happy. So if we chan
 
 > 1 C: "Same tea, but it looks smaller in dollars"
 
-N063 · There are two ways to measure, then. The first one simply uses the bank's exchange rate. Books call it nominal GDP in dollars. In this list India is the fourth largest economy, with about four and a half trillion dollars.
+N063 · There are two ways to measure, then. The first one uses current prices and the bank's exchange rate. Books call it nominal GDP in dollars. In this list India is the fourth largest economy, with about four and a half trillion dollars.
 
 > 1 C: "NOMINAL, at the exchange rate: 4th · about 4.51 trillion dollars (2026)"
 
@@ -308,7 +308,7 @@ N072 · Because the big total has to be shared by more than a hundred and forty 
 
 > 1 C: "Total ÷ a very large population = low PER CAPITA INCOME (income per person)"
 
-N073 · So keep the two reasons apart. The total is high because we are many, and because things are cheap here. The income for one person is low because we are many.
+N073 · So keep the two reasons apart. The total is high because we have so many people, and because things are cheap here. The income for one person is low because that total is shared by so many people.
 
 > 1 C: "High total: many people, low prices. Low per person: many people"
 
@@ -326,7 +326,7 @@ N076 · Somebody has to study all this, why one country runs and the other walks
 
 > 1 C: "ISEC = INSTITUTE FOR SOCIAL AND ECONOMIC CHANGE, Bengaluru (1972, Prof. V.K.R.V. Rao)"
 
-N077 · In the bank you will meet the same four letters once more, for something quite different. There ISEC is a certificate that gives khadi weavers a cheaper loan. So look first who is talking, a professor or a weaver.
+N077 · In the bank you will meet the same four letters once more, for something quite different. There ISEC is a certificate that gives khadi weavers a cheaper loan. So check first who is talking, a professor or a weaver.
 
 > 1 C: "The other ISEC: Interest Subsidy Eligibility Certificate (khadi)"
 
@@ -356,7 +356,7 @@ N083 · The third line says, under colonial rule India sold finished cloth and b
 
 > 1 C: "Line 3: "sold finished cloth, bought raw cotton"" · H: 6 s
 
-N084 · It is the wrong way round. India sold the raw cotton and bought the finished cloth. That turn is what de-industrialisation means.
+N084 · It is the wrong way round. India sold the raw cotton and bought the finished cloth. That reversal is what de-industrialisation means.
 
 > 1 C: "Raw cotton out, finished cloth in"
 

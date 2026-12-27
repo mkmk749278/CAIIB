@@ -48,7 +48,7 @@ N009 · And with it you can also promise to pay later, as in every loan.
 
 > 1 C: "4. STANDARD OF DEFERRED PAYMENT"
 
-N010 · And what it does not do? It does not produce anything by itself. Money lying in a cupboard bakes no bread.
+N010 · And what does it not do? It does not produce anything by itself. Money lying in a cupboard bakes no bread.
 
 > 1 C: "NOT a function: raising production directly"
 
@@ -172,11 +172,11 @@ N039 · Look closely, one word has changed. In M zero it was currency in circula
 
 > 1 C: "M0: currency IN CIRCULATION (with vault cash) · M1: currency WITH THE PUBLIC (without it)"
 
-N040 · And that is right so. If you bring me five hundred rupees, your account goes up by five hundred. If we counted the note in my vault as well, we would count it twice.
+N040 · And there is a good reason for that. If you bring me five hundred rupees, your account goes up by five hundred. If we counted the note in my vault as well, we would count it twice.
 
 > 1 C: "Why? The deposit is counted already. No double counting."
 
-N041 · Next, the fixed deposits. They are money too, only slower. Add them, and you have M three.
+N041 · Next, the fixed deposits, also called time deposits. They are money too, only slower. Add them, and you have M three.
 
 > 1 C: "M3 = M1 + TIME DEPOSITS with banks"
 
@@ -246,7 +246,7 @@ N057 · Other deposits with the Reserve Bank, five thousand. Post office savings
 
 > 1 C: "OTHER deposits with RBI: 5,000 cr · POST OFFICE savings: 8,000 cr"
 
-N058 · We want broad money, M three. First the currency with the public, ten thousand. We leave the circulation aside, that belongs to M zero.
+N058 · We want broad money, M three. First the currency with the public, ten thousand. We leave currency in circulation out, because that belongs to M zero.
 
 > 1 C: "M3: 10,000 ..."
 
@@ -284,11 +284,11 @@ N066 · It came when dollars were bought, and paid for in rupees. And the govern
 
 > 1 C: "+ 3. net FOREIGN ASSETS of banks + 4. government's CURRENCY liabilities (coins)"
 
-N067 · And one thing is taken away. A part of what banks owe is not money, their capital and reserves for example.
+N067 · And one thing is subtracted: non-monetary liabilities, which is the part of what banks owe that is not money, like their capital and reserves.
 
 > 1 C: "− 5. net NON-MONETARY LIABILITIES"
 
-N068 · Four with plus, one with minus. It is the last one that the paper turns round.
+N068 · Four with a plus, one with a minus. In the exam, trick options often flip that last minus into a plus.
 
 > 1 C: "1 + 2 + 3 + 4 − 5"
 

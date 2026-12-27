@@ -32,7 +32,7 @@ N005 · The man calls eight rupees a kilo. Ratan does not lift his hand. At this
 
 > 1 C: "Rs 8 → 0 crates · Rs 15 → 10 · Rs 25 → 40"
 
-N006 · You see, it is just the other way round than with the buyers. The higher the price, the more is offered. This is the law of supply.
+N006 · You see, it is the exact opposite of buyers. The higher the price, the more is offered. This is the law of supply.
 
 > 1 C: "LAW OF SUPPLY: price up → quantity supplied UP, other things equal"
 
@@ -90,7 +90,7 @@ N019 · The taste of the customers.
 
 > 1 C: "TASTE"
 
-N020 · How strongly does he react? Count it as before, the change of the quantity by the change of the price. The price goes up by twenty per cent, and he offers thirty per cent more.
+N020 · How strongly does he react? Calculate it as before: percentage change in quantity divided by percentage change in price. The price goes up by twenty per cent, and he offers thirty per cent more.
 
 > 1 C: "ELASTICITY OF SUPPLY = % quantity ÷ % price · price +20%, quantity +30%"
 
@@ -132,7 +132,7 @@ N029 · On paper it is the point where the two lines cross.
 
 > 1 C: "The point where the two curves CROSS"
 
-N030 · A statement says, above the equilibrium price there is a shortage. Is it right?
+N030 · A statement says that above the equilibrium price there is a shortage. Is that right?
 
 > 1 C: ""Above the equilibrium price there is a shortage": right?" · H: 7 s
 
@@ -178,7 +178,7 @@ N040 · And test it with the other one. Twenty-eight plus twenty-four is fifty-t
 
 > 1 C: "Check: 28 + 24 = 52 ✓"
 
-N041 · Twelve stands among the options too, and it waits for those who stop too early.
+N041 · Twelve will also be in the options, waiting as a trap for those who stop too early.
 
 > 1 C: "Trap: 12 is the PRICE, 52 the QUANTITY"
 
@@ -254,7 +254,7 @@ N058 · If it is above the market price, much is offered and little is bought. T
 
 > 1 C: "Floor ABOVE equilibrium → SURPLUS"
 
-N059 · You read in the newspaper that rice is dearer because the government has limited its export. Is that so? If less goes abroad, more stays at home, and at home the price rather falls. Abroad it rises.
+N059 · Sometimes you read in the newspaper that rice is costlier because the government has limited its export. Is that true? If less goes abroad, more stays at home, so the price at home actually falls. Abroad it rises.
 
 > 1 C: "EXPORT LIMITS: more rice at home → home price tends to fall, world price rises"
 
@@ -276,7 +276,7 @@ N063 · A shortage of rooms.
 
 ## Amravati, Wardha Bank
 
-N064 · At Wardha Bank in Amravati there is a loan file for a dal mill, and in it are four remarks about the market. Irfan has collected them, and Sulabha wants to know what each one does to the price.
+N064 · Now let us apply these rules to a real bank file in Amravati. At Wardha Bank, there is a loan file for a dal mill with four market remarks that Irfan has collected, and Sulabha wants to know what each one does to the price.
 
 > 1 C: "Wardha Bank, Amravati: a dal mill"
 

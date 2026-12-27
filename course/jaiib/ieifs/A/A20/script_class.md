@@ -14,7 +14,7 @@ N001 · Deshraj has a shoe box on his knees, and he will not let anybody else op
 
 > 1 C: "JAIIB Indian Economy & Indian Financial System · Module A · May / June 2027 · as on 31 December 2026"
 
-N002 · She works as a cook in Washington, in a canteen between two large houses. And exactly these two houses we are looking for, here in the tea room of Tawa Bank in Itarsi.
+N002 · She works as a cook in Washington, in a canteen between two large houses. And those are the exact two houses we are going to understand today, here in the tea room of Tawa Bank in Itarsi.
 
 > 1 C: "Two houses in Washington"
 
@@ -96,7 +96,7 @@ N020 · It is called Special Drawing Rights, SDR. The IMF created it, so that co
 
 > 1 C: "SDR = SPECIAL DRAWING RIGHTS: a RESERVE ASSET created by the IMF"
 
-N021 · Is it a currency? No. You can buy no tea with it. Only governments and central banks may hold it.
+N021 · Is it a currency? No. You cannot buy a cup of tea with it. Only governments and central banks can hold it.
 
 > 1 C: "NOT a currency · not for the public"
 
@@ -104,7 +104,7 @@ N022 · It is more like a voucher. If India needs dollars, it can hand in some o
 
 > 1 C: "A potential claim on the currencies of other MEMBERS"
 
-N023 · And a claim against whom? Not against the IMF. Against the other members, who give the real money. In this sentence the paper likes to hide its mistake.
+N023 · And a claim against whom? Not against the IMF. Against the other members, who give the real money. Exam questions often hide a trap right in this line.
 
 > 1 C: "NOT a claim on the IMF"
 
@@ -116,7 +116,7 @@ N025 · The order is easy, the dollar is the largest, the euro next, and China t
 
 > 1 C: "Largest: US DOLLAR · INDIAN RUPEE: not in the basket"
 
-N026 · And every five years they look into the basket, and see if it still fits. The one of today is from August twenty twenty-two.
+N026 · And every five years they look into the basket, and see if it still fits. The current basket is from August twenty twenty-two.
 
 > 1 C: "REVIEW: every 5 YEARS · current basket from 1 August 2022"
 
@@ -172,7 +172,7 @@ N038 · In the first room no government is served, only private firms. It gives 
 
 > 1 C: "IFC = International Finance Corporation: PRIVATE SECTOR"
 
-N039 · A wrong option once said, the IFC is a daughter of RBI. You may smile about that.
+N039 · A wrong option once said that IFC is a subsidiary of RBI. You can smile and cross that out.
 
 > 1 C: "NOT a subsidiary of RBI"
 
@@ -222,11 +222,11 @@ N050 · That is why America has more weight than Nepal.
 
 > 1 C: "Large shareholders: more votes"
 
-N051 · And once a year, on the first of July, the World Bank sorts all countries by income per head. Low, lower middle, upper middle, high.
+N051 · Apart from lending, there is one more World Bank habit the exam tests: once a year, on the first of July, it sorts all countries by income per head into low, lower middle, upper middle, and high.
 
 > 1 C: "4 INCOME GROUPS by GNI per capita: LOW · LOWER-MIDDLE · UPPER-MIDDLE · HIGH"
 
-N052 · India is in lower middle. The limits between the groups change each year. If you read upper higher, that is an invention.
+N052 · India is in lower middle. The limits between the groups change each year. If an option says upper higher, ignore it, because that group is completely made up.
 
 > 1 C: "India: LOWER-MIDDLE · limits updated EVERY YEAR · "upper-higher" does not exist"
 
@@ -244,7 +244,7 @@ N055 · At Panchganga Bank in Kolhapur a wall poster is to be made for a school,
 
 > 1 C: "Panchganga Bank, Kolhapur: a poster"
 
-N056 · On it stands, the World Bank Group has five members, IMF, IBRD, IDA, IFC and MIGA. Which one does not belong there, and which one is missing?
+N056 · The poster says the World Bank Group has five members: IMF, IBRD, IDA, IFC and MIGA. Which one does not belong there, and which one is missing?
 
 > 1 C: "IMF · IBRD · IDA · IFC · MIGA: which is wrong, which is missing?" · H: 10 s
 

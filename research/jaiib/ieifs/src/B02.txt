@@ -67,11 +67,11 @@ Two is more than one. The customers react strongly, the demand is elastic, like 
 And salt? If salt doubles in price, you still put it into the dal. The quantity hardly moves. This is less than one, inelastic. || Less than 1 = INELASTIC, e.g. salt
 What does that mean for the money in the box? If the demand is elastic, Guddi earns more when she lowers her price. With salt it is the other way round. || ELASTIC: price down → total income UP · INELASTIC: price up → total income UP
 Now you. The price of umbrellas falls by ten per cent, and four per cent more are sold. How large is the elasticity, and what kind is it? || Price −10%, quantity +4%: elasticity? Which kind? || 12
-Four by ten is nought point four. Less than one, so it is inelastic. || 4 ÷ 10 = 0.4 → INELASTIC
+Four divided by ten is zero point four. Less than one, so it is inelastic. || 4 ÷ 10 = 0.4 → INELASTIC
 There are two sisters of this number. Instead of the price you can take the income. If it is above zero, the good is normal, and below zero it is inferior. || INCOME ELASTICITY: positive = NORMAL · above 1 = luxury · negative = INFERIOR
-Or you take the price of another thing. Tea gets dearer, and more coffee is sold. Plus, so they are substitutes. Petrol gets dearer, and fewer cars are sold. Minus, complements. || CROSS ELASTICITY: PLUS = substitutes · MINUS = complements
+Or you take the price of another good, which is called cross elasticity. Tea gets costlier, and more coffee is sold. Plus, so they are substitutes. Petrol gets costlier, and fewer cars are sold. Minus, so they are complements. || CROSS ELASTICITY: PLUS = substitutes · MINUS = complements
 Petrol goes up by ten per cent, and car sales fall by five per cent. What is the cross elasticity, and what are the two for each other? || Petrol +10%, cars −5%: cross elasticity? || 12
-Minus nought point five. They are complements. || −5 ÷ 10 = −0.5 → COMPLEMENTS
+Minus zero point five. They are complements. || −5 ÷ 10 = −0.5 → COMPLEMENTS
 ## Rourkela, Brahmani Bank
 To Rourkela now. Brahmani Bank is looking at the shop of a customer before it gives him a larger limit. Joseph has watched him for a week, and Swati wants to know what it means. || Brahmani Bank, Rourkela
 When the shop next door raised the price of coffee, our customer sold more tea. What are tea and coffee for each other? || Coffee dearer, more tea sold: they are ...? || 6
@@ -83,13 +83,13 @@ He walked along it. || MOVEMENT along the curve
 And he wants to sell salt more cheaply, to earn more. What does Swati advise? || Cheaper salt, to earn more: good idea? || 8
 Not to do it. Salt is inelastic. He would sell hardly any more, and earn less. || INELASTIC: a lower price means less income
 ## Five questions, the way the paper asks them
-Guddi weighs out five kilos, and with each comes one question. First. What stands on the Y axis of a demand curve, price or quantity? || 1. The Y axis: price or quantity? || 6
+Guddi weighs out five kilos, and with each comes one question. First. What goes on the Y axis of a demand curve, price or quantity? || 1. The Y axis: price or quantity? || 6
 The price. || PRICE
 Second. What does a demand schedule show? || 2. A demand schedule shows? || 7
 How much is wanted at each price. || QUANTITY demanded at each PRICE
 Third. Who spoke of conspicuous consumption? || 3. Conspicuous consumption: who? || 6
 Veblen. || THORSTEIN VEBLEN
-Fourth. A person buys fewer things at a higher price for two reasons. How are the two effects called? || 4. The two effects? || 7
+Fourth. A person buys fewer things at a higher price for two reasons. What are the two effects called? || 4. The two effects? || 7
 Substitution effect and income effect. || SUBSTITUTION · INCOME
 Fifth. Income goes up, taste changes, the price of the good itself falls. Which of these is only a movement along the curve? || 5. Income up · taste changes · own price falls: which is only a MOVEMENT? || 7
 The good's own price. || OWN PRICE
@@ -98,7 +98,7 @@ The basket is almost empty. Say it with the mango. Why is the second one worth l
 Each further one gives less joy. So people buy more only at a lower price, and the line goes down. || DIMINISHING UTILITY → DOWNWARD curve
 Who is Giffen, and who is Veblen? || Giffen? Veblen? || 8
 Giffen is the cheap staple of the poor. Veblen is the luxury that is bought for show. || GIFFEN: poor · VEBLEN: show
-And how do you count the price elasticity? || Price elasticity? || 8
+And how do you calculate the price elasticity? || Price elasticity? || 8
 Per cent of the quantity, divided by per cent of the price. || % quantity ÷ % price
 So far we have looked only at the buyers. But when mangoes cost more, somebody else gets busy at four in the morning. What do the farmers do when the price goes up? And at which price do the two sides meet in the end? || Price up: what do the FARMERS do? Where do both sides meet?
 Guddi gives you the last mango for nothing. You know what it is worth to you now. || The last mango
