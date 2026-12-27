@@ -1,0 +1,102 @@
+# C06 · "The bank that may not lend" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: C2.6, C2.7, C2.8 (co-operative banks, payments banks, small finance banks, NBFC layers in short).
+- Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · rules as on 31 December 2026".
+- Story: tea stall at Itarsi bus stand in the evening: Mythili, Deshraj, Anusuya; Ballu and his wife Saroj. Case: Banas Commercial Bank, Palanpur: Kinjal, Rafik.
+- Greeting / goodbye: fresh for C06.
+===
+## Opening
+Back again, and the bench is still warm. Ballu, five glasses, please, and one without sugar. || JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · Rules as on 31 December 2026
+His bank takes two lakh and not a rupee more, and it never lends. That is a payments bank. || BALLU: PAYMENTS BANK · up to Rs 2 LAKH · no loans
+And Saroj's bank belongs to its customers, because it is a co-operative bank. She has a share in it, and one vote. || SAROJ: CO-OPERATIVE BANK · members own it
+Between the two there is a third one, which lends mostly to small people. The small finance bank. Three banks, three rules, and at the end three strange words. || 1. Payments bank 2. Small finance bank 3. Co-operative bank 4. Strange words
+## Ballu's bank
+Ballu wants to send money home and pay by telephone. For that he does not need a large bank. So the payments bank was made. || PAYMENTS BANK: small savings and PAYMENTS
+It may take deposits that you can withdraw at any time. At the end of the day at most two lakh for one person. Before, it was one lakh. || DEMAND deposits only · at most Rs 2 LAKH per person at day end (old: 1 lakh)
+It gives him a debit card, and he can pay and send. || Debit card YES · payments YES
+But three things are forbidden. No loan. No credit card. And no fixed deposit. || NO LOANS · NO CREDIT CARD · NO FIXED DEPOSITS
+Then what does it do with his money? It must be safe. At least seventy-five per cent goes into government securities of up to one year. || At least 75% → GOVERNMENT SECURITIES up to 1 year
+And at most twenty-five per cent it may keep as deposits with other banks. || At most 25% → deposits with other BANKS
+Whoever wants to open such a bank needs a hundred crore. || CAPITAL: Rs 100 CRORE
+How much may one customer have in a payments bank at most? || Payments bank: maximum per customer? || 6
+Two lakh rupees. || Rs 2 LAKH
+Debit card, credit card. Which one may it give? || Payments bank: debit card or credit card? || 6
+The debit card. || DEBIT CARD
+How much of the money must go into government securities? || Payments bank: into government securities at least? || 7
+Seventy-five per cent. || 75%
+May it take a fixed deposit? || Payments bank: fixed deposit? || 6
+No. || NO
+## The bank for small borrowers
+Now the small finance bank. It is a real bank, it takes every kind of deposit and it lends. But small ones first. || SMALL FINANCE BANK: deposits AND loans, for small people
+Small farmers, small shops, small workshops. Financial inclusion, says the paper. || PURPOSE: FINANCIAL INCLUSION
+So half of its loans must be of twenty-five lakh or less. || At least 50% of loans: up to Rs 25 LAKH each
+And sixty per cent must go to the priority sectors. Here is a trap. Until last year it was seventy-five, and old questions still say so. || PRIORITY SECTOR: 60% (old: 75%)
+It may not depend on one customer. At most ten per cent of its capital to one, and fifteen to a group. || ONE borrower: 10% · a GROUP: 15% of capital funds
+Its capital is two hundred crore. || CAPITAL: Rs 200 CRORE
+Can it grow up and become a normal bank? Yes, a universal bank. For that it needs a net worth of a thousand crore, five good years, and assets of fifty thousand crore on average. || → UNIVERSAL BANK: net worth Rs 1,000 CRORE · 5 years · average assets Rs 50,000 CRORE
+The last condition is new, since December twenty twenty-six. || Rs 50,000 crore: NEW since 3 December 2026
+What share must go to the priority sectors today? || Small finance bank: priority sector? || 6
+Sixty per cent. || 60%
+Half of its loans must be how large at most? || Half of the loans: up to? || 6
+Twenty-five lakh. || Rs 25 LAKH
+How much of its capital may it lend to one borrower? || One borrower: at most? || 6
+Ten per cent. || 10%
+Which of the two may lend, the payments bank or the small finance bank? || Payments or small finance: which may LEND? || 6
+The small finance bank. || SMALL FINANCE BANK
+## Saroj's bank
+A co-operative bank is a society of people who help one another. Saroj has a share of a hundred rupees, and she votes like everybody else. || CO-OPERATIVE BANK: members · ONE MEMBER, ONE VOTE
+There are two families. In the city the urban co-operative banks. They know their quarter, the small shops and the savers. || URBAN CO-OPERATIVE BANKS: small borrowers, local
+Large business, foreign exchange and guarantees are rare there. That is a past question. || Rarely: wholesale banking · foreign exchange · non-fund business
+In the village there is a staircase of three steps. At the bottom the society in the village, the primary agricultural credit society. || VILLAGE, short loans: 3 STEPS
+Above it the bank of the district. And at the top the bank of the State. || PRIMARY SOCIETY → DISTRICT CENTRAL → STATE CO-OPERATIVE BANK
+For long loans, for land and wells, there is another staircase with only two steps. || LONG LOANS: 2 STEPS (primary and State land banks)
+Who watches over them? For everything that is banking, the Reserve Bank. It got more power in twenty twenty, over their boards, their books, and over mergers. || RBI: regulates and supervises · more power since 2020
+This is true even if the bank works in several States. || MULTI-STATE bank: RBI too
+But the small society in the village is not a bank, and the Reserve Bank does not regulate it. || VILLAGE SOCIETY: NOT under the RBI
+A director may now stay for ten years. Before it was eight. || DIRECTORS: up to 10 YEARS (old: 8)
+And one surprise. Of all kinds of bank in India this is the most numerous. More than a thousand four hundred in the cities alone. || MOST NUMEROUS: co-operative banks, more than 1,400 urban ones
+Can such a bank be a scheduled bank? Yes, if it is large. Deposits of more than a thousand crore for two years, and a good cushion of capital. || SCHEDULED: deposits above Rs 1,000 CRORE for 2 years (old: Rs 200 crore)
+Who supervises the banking of a co-operative bank that works in several States? || Multi-State co-operative bank: who supervises banking? || 7
+The Reserve Bank. || RBI
+How many steps has the short-term staircase in the village? || Short loans in the village: how many steps? || 6
+Three. || THREE
+Which kind of bank is the most numerous in India? || Most numerous kind of bank? || 6
+Co-operative banks. || CO-OPERATIVE BANKS
+## Three strange words
+You know the finance companies that lend without being a bank. If lending happens outside the normal rules for banks, people call it shadow banking. || SHADOW BANKING: credit OUTSIDE normal bank rules
+Finance companies are not in the shadow any more. The Reserve Bank has put them on four floors, by size and danger. Base, middle, upper, top. We go through that house later. || FINANCE COMPANIES: 4 LAYERS: BASE · MIDDLE · UPPER · TOP
+The neo bank you know already. No branch, only an app. || NEO BANK: only DIGITAL
+And free banking is a word from history. Each bank printed its own notes, and no central bank stopped it. || FREE BANKING: banks print their OWN notes
+Banks that print their own notes. What is that called? || Banks print their own notes: called? || 6
+Free banking. || FREE BANKING
+And lending outside the bank rules? || Credit outside bank rules: called? || 6
+Shadow banking. || SHADOW BANKING
+## Palanpur, Banas Commercial Bank
+Now let us test the three banks with four people. In Palanpur, Rafik sends customers to the right door at Banas Commercial Bank, and Kinjal checks him. || Banas Commercial Bank, Palanpur
+A porter wants to keep three lakh in a payments bank. What does Rafik say? || Rs 3 lakh in a payments bank? || 7
+Not possible. Two lakh is the limit. || NO: Rs 2 LAKH
+A payments bank has eighty crore of deposits. How much must be in government securities at least? || Deposits Rs 80 crore: 75% = ? || 11
+Sixty crore. || 80 × 75% = Rs 60 CRORE
+A small finance bank has loans of four thousand crore. How much of it must be loans of twenty-five lakh or less? || Loans Rs 4,000 crore: 50% = ? || 11
+Two thousand crore. || Rs 2,000 CRORE
+Its capital is six hundred crore. A sugar mill wants eighty crore. Is that possible? || Capital Rs 600 crore, loan 80 crore: 10% = ? || 13
+No, sixty is the limit. || 10% × 600 = 60 → NO
+## Five questions, the way the paper asks them
+Ballu wants his glasses back, so five short ones. First. How much capital does a new payments bank need? || 1. Payments bank: capital? || 6
+A hundred crore. || Rs 100 CRORE
+Second. And a new small finance bank? || 2. Small finance bank: capital? || 6
+Two hundred crore. || Rs 200 CRORE
+Third. Seventy-five per cent to the priority sectors. Is this still right for a small finance bank? || 3. "Priority sector 75%": still right? || 7
+No, it is sixty. || NO: 60%
+Fourth. Which bank is at the top of the village staircase? || 4. Top of the 3 steps? || 7
+The State co-operative bank. || STATE CO-OPERATIVE BANK
+Fifth. How many votes has a member of a co-operative bank? || 5. Member: how many votes? || 6
+One. || ONE
+## From memory
+The lamp over the stall is on, and the bench must go in. What may a payments bank not do? || M: PAYMENTS BANK: 100 crore, 2 lakh per person, no loans, no credit card, 75% government securities → SMALL FINANCE BANK: 200 crore, 60% priority, 50% up to 25 lakh, 10% / 15% → CO-OPERATIVE: urban; village 3 steps, RBI supervises → SHADOW · NEO · FREE BANKING || 14
+Lend, give a credit card, or take a fixed deposit. || NO LOANS · NO CREDIT CARD · NO FIXED DEPOSIT
+And what must a small finance bank do with half of its loans? || Small finance bank: half of the loans? || 7
+Keep them at twenty-five lakh or less. || up to Rs 25 LAKH
+All these banks have a master who gives them their licence and looks into their books. We have said his name today a dozen times. || The RESERVE BANK over all of them
+But who looks after the Reserve Bank? Who owns it, and may anyone give it an order? Ballu, take the coins, the rest is for you. || Who owns the RBI? May anyone give it an order?

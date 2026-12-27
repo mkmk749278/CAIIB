@@ -1,0 +1,101 @@
+# C01 · "Two men lend on the market road" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: C1.1 to C1.4 (financial system: meaning, parts, phases of development).
+- Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · rules as on 31 December 2026".
+- Story: weekly market in Itarsi: Mythili, Deshraj, Anusuya; bangle seller Munni Bai, moneylender Seth Kanhaiya. Case: Mandakini Commercial Bank, Srinagar in Garhwal: Bhuvan, Hema.
+- Greeting / goodbye: fresh for C01.
+===
+## Opening
+Mind the onions, the whole road is a market today. And look there, two men on this road lend money. One of them is our Deshraj, the other sits under the neem tree. || JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · Rules as on 31 December 2026
+Last time I asked who buys the government's bonds, and who watches over that market. Banks buy them, insurance companies and provident funds buy them, and the Reserve Bank watches. || GOVERNMENT BONDS: bought by BANKS, INSURERS, PROVIDENT FUNDS · watched by the RBI
+All of them together are parts of one great machine, the financial system. || THE FINANCIAL SYSTEM
+Today we see what this machine does, what it is made of, who stands outside it, and how it grew in India in four steps. || 1. What it does 2. Its parts 3. Formal and informal 4. Four phases
+## What does it do?
+Munni Bai sells bangles. In a good month she has five hundred rupees left. She is a saver. || SURPLUS: has money left → SAVER
+At the other end of the road a man wants to build a cold store, and he has not enough. || DEFICIT: needs money → INVESTOR
+These two will never meet. The financial system brings her money to him. That is its first task. || FIRST TASK: savings → investment
+And there is more. It gives the money to the man with the better plan. It spreads the risk over many. It lets people pay each other. And it finds a price for money. || ALSO: ALLOCATES capital · spreads RISK · PAYMENTS · PRICE of money
+Now, how does money go from savers to companies? In Germany and Japan mostly through banks. In America and Britain mostly through the share and bond markets. || BANK-BASED: GERMANY, JAPAN · MARKET-BASED: USA, UK
+And India? Both. Strong banks, and a growing market. So we are mixed. || INDIA: MIXED
+What is the first task of a financial system? || First task? || 7
+To bring savings to those who can invest them. || SAVINGS → INVESTMENT
+Is Germany bank-based or market-based? || Germany: bank-based or market-based? || 6
+Bank-based. || BANK-BASED
+## Its parts
+The machine has four parts. Institutions, markets, instruments and services. || INSTITUTIONS · MARKETS · INSTRUMENTS · SERVICES
+Institutions are banks, insurers, pension funds, mutual funds, and finance companies. || INSTITUTIONS: banks · insurers · pension funds · mutual funds · NBFCs
+Markets are places where money is traded, even if they are only in a computer. The money market, the capital market, the market for dollars. || MARKETS: money · capital · foreign exchange
+Instruments are the papers. A share, a bond, a deposit. || INSTRUMENTS: share · bond · deposit
+And services are the help around it. Somebody pays, somebody advises, somebody guarantees. || SERVICES: payment · advice · guarantee
+Over all of this there are four regulators. The Reserve Bank for banks and finance companies. SEBI for shares and mutual funds. || RBI: banks, NBFCs · SEBI: securities, mutual funds
+IRDAI for insurance. And PFRDA for pensions. || IRDAI: insurance · PFRDA: pensions
+There is one group with a strange name, the non-intermediary institutions. They lend for development, but they do not take deposits from the public. || NON-INTERMEDIARY INSTITUTIONS: finance development, NO public deposits
+Finance companies, mutual funds, funds that buy bad loans. All of these are financial companies without being banks, and all of them are regulated. || NON-BANK, but REGULATED: NBFC · mutual fund · asset reconstruction company · infrastructure debt fund
+Share, bond, bank. Which of the three is an institution? || Share · bond · bank: which is an institution? || 6
+The bank. || BANK
+Who watches over mutual funds? || Mutual funds: regulator? || 6
+SEBI. || SEBI
+## Who stays outside?
+And now to the neem tree. Seth Kanhaiya lends quickly, he asks for no form, and he knows every family. But nobody watches over him. || UNDER THE TREE: quick, no papers, no regulator
+That is the informal system. Moneylenders, old family bankers, and chit funds, where neighbours put money together every month. || INFORMAL: MONEYLENDERS · INDIGENOUS BANKERS · CHIT FUNDS
+It is cheap to run, and it has no fixed structure. Often its interest is terrible. || Low cost to run · no fixed structure · often high interest
+The formal system is all that has a licence and a regulator. Our bank, the insurer, the pension fund. || FORMAL: licence + REGULATOR
+A question gives you four names. Chit fund, finance company, pension fund, mutual fund. Which is not a recognised financial institution? The chit fund. || CHIT FUND: NOT a recognised financial institution
+How do you bring Munni Bai from the tree to the counter? With an account that needs no balance. That was the Jan Dhan plan, in August twenty fourteen. || PRADHAN MANTRI JAN DHAN YOJANA: 28 August 2014, ZERO BALANCE
+With it comes a RuPay card with accident cover of two lakh, and an overdraft of up to ten thousand. || RuPay card · accident cover Rs 2 LAKH · overdraft up to Rs 10,000
+And the account, the Aadhaar number and the mobile together are called JAM. So help from the government reaches her directly. || JAM: JAN DHAN · AADHAAR · MOBILE
+What is the difference between the formal and the informal system? || Formal ↔ informal: difference? || 8
+The formal one is regulated, the informal one is not. || REGULATED ↔ NOT REGULATED
+To which one does the moneylender belong? || Moneylender: which system? || 6
+To the informal one. || INFORMAL
+How much overdraft can a Jan Dhan account have? || Jan Dhan: overdraft up to? || 6
+Ten thousand rupees. || Rs 10,000
+## Four phases
+Now the history, and you need only four drawers. The exam gives you an event and asks, which drawer? || FOUR PHASES
+The first drawer goes up to nineteen fifty-one, before the plans. Few banks, many moneylenders, nothing for the village. || PHASE 1: up to 1951, mostly UNORGANISED
+But three foundations were laid in it. The Imperial Bank in twenty-one, the Reserve Bank in thirty-five, and the Banking Regulation Act in forty-nine. || 1921 IMPERIAL BANK · 1935 RBI · 1949 BANKING REGULATION ACT
+Since that act no company may do banking without a licence from the Reserve Bank. || No banking without an RBI LICENCE
+The second drawer, from fifty-one to the middle of the eighties. The government takes the lead. || PHASE 2: 1951 to mid-1980s, the GOVERNMENT leads
+State Bank in fifty-five. Life insurance corporation, LIC, in fifty-six. Fourteen banks become government banks in sixty-nine, and six more in eighty. || 1955 SBI · 1956 LIC · 1969 and 1980 NATIONALISATION
+And the banks for development come up, ICICI, IDBI, EXIM Bank, NABARD. || DEVELOPMENT BANKS: ICICI · IDBI · EXIM BANK · NABARD
+The third drawer opens with the crisis of ninety-one. The doors go up. SEBI becomes strong, the National Stock Exchange comes, and new private banks. || PHASE 3: after 1991, REFORMS · SEBI · NSE · private banks
+Banks may fix their own interest rates. And they must keep capital for their risks. || Free interest rates · CAPITAL rules
+The fourth drawer begins with the world crisis of two thousand eight. Now the word is safety. More capital, a council that watches over all, and then UPI in your hand. || PHASE 4: after 2008, SAFETY and DIGITAL · Basel III · FSDC · UPI
+Books call them pre-independence, post-independence, after liberalisation, and after the global crisis. A phase before or after Covid is not among them. || TRAP: "before / after COVID" is NOT a phase
+In which phase was the life insurance corporation founded? || LIC, 1956: which phase? || 7
+In the second. || PHASE 2
+And new private banks? || New private banks: which phase? || 6
+In the third. || PHASE 3
+Third phase, after independence. Is this pair right? || "Phase 3 = after independence": right? || 7
+No. That is the second. || WRONG: Phase 2
+In which phase did development banks come up? || Development banks: which phase? || 6
+In the second. || PHASE 2
+## Srinagar in Garhwal, Mandakini Commercial Bank
+Now let us test the drawers in the mountains. In Srinagar in Garhwal, Hema has a box of old papers at Mandakini Commercial Bank, and Bhuvan sorts them. || Mandakini Commercial Bank, Srinagar (Garhwal)
+The first paper is the licence that the bank had to get under the Act of forty-nine. Who gives such a licence? || Banking licence: from whom? || 7
+The Reserve Bank. || RBI
+The second is a receipt from a chit fund. Formal or informal? || Chit fund receipt: formal or informal? || 6
+Informal. || INFORMAL
+The third is a letter about the first loan rates that the bank fixed by itself. Which phase? || Bank fixes its own rates: which phase? || 7
+The third, after ninety-one. || PHASE 3
+And the last is a poster for UPI. Which phase? || UPI poster: which phase? || 6
+The fourth. || PHASE 4
+## Five questions, the way the paper asks them
+Munni Bai has packed up, so we may use her stool. First. What are the four parts of the financial system? || 1. Four parts? || 9
+Institutions, markets, instruments and services. || INSTITUTIONS · MARKETS · INSTRUMENTS · SERVICES
+Second. Who regulates pensions? || 2. Pensions: regulator? || 6
+PFRDA. || PFRDA
+Third. In which phase was the system mostly unorganised? || 3. Mostly unorganised: phase? || 6
+The first. || PHASE 1
+Fourth. Two countries whose system is based on the market? || 4. Market-based: two countries? || 7
+America and Britain. || USA · UK
+Fifth. What does J-A-M stand for? || 5. JAM? || 6
+Jan Dhan, Aadhaar, mobile. || JAN DHAN · AADHAAR · MOBILE
+## From memory
+Look down the empty road and count with me. Which four phases are there? || M: FINANCIAL SYSTEM: savings → investment · institutions, markets, instruments, services → RBI, SEBI, IRDAI, PFRDA → FORMAL ↔ INFORMAL → PHASE 1 to 1951 → PHASE 2 government leads → PHASE 3 after 1991 → PHASE 4 after 2008 || 13
+Before fifty-one, then to the eighties, after ninety-one, and after the world crisis. || 4 PHASES
+And who is outside the formal system? || Outside: who? || 6
+Moneylenders, old family bankers and chit funds. || INFORMAL
+In the third drawer there is one name on almost every paper. In ninety-one a committee sat down and wrote how the banks should change, and in ninety-eight the same man did it again. || 1991 and 1998: the same chairman
+Who was he, and what did he want the first time, and what the second time? Come away from the road now, the bullock carts are going home. || Who? What did he want in 1991, what in 1998?

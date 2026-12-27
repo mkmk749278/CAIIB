@@ -1,0 +1,109 @@
+# C02 · "The same doctor, twice" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: C1.5, C1.7 (Narasimham Committees I and II; the present picture).
+- Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · rules as on 31 December 2026".
+- Story: a clinic waiting room in Itarsi: Mythili with a cough, Deshraj, Anusuya. Case: Teesta Mercantile Bank, Jalpaiguri: Pritha, Dorji.
+- Greeting / goodbye: fresh for C02.
+===
+## Opening
+No, it is only a cough, Mythili's, and the doctor is late. So we hold our class in his waiting room, and it even fits. || JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · Rules as on 31 December 2026
+I asked who wrote the plan for the banks twice. M Narasimham. He had been governor of the Reserve Bank. In ninety-one he examined the banks like a doctor. And in ninety-eight he came for the second visit. || M NARASIMHAM: 1991 and 1998
+The first time he wanted to set the banks free and make them healthy. The second time he wanted to make them strong. || 1991: FREE and healthy · 1998: STRONG
+More than sixty past questions come from here, so today we take only this. The first visit, the second visit, what became of it, and the most common mix-ups. || 1. First visit 2. Second visit 3. The mix-ups 4. Who else?
+## Why was a doctor needed?
+In ninety-one the banks were ill. Of a hundred rupees, more than half was locked away by the government and the Reserve Bank. || 1991: more than HALF of deposits locked in CRR and SLR
+Whom they lent to, and at what rate, others decided. And nobody wrote in the books how many loans were already dead. || Rates and customers fixed from outside · bad loans HIDDEN
+## The first visit, ninety-one
+His committee was called the Committee on the Financial System. || 1991: COMMITTEE ON THE FINANCIAL SYSTEM = NARASIMHAM I
+Now, his prescriptions. First, give the banks their money back. The liquidity ratio should fall to twenty-five per cent, and the cash ratio to between three and five. || SLR → 25% · CRR → 3 to 5%
+Second, let the banks fix their own interest rates. || FREE INTEREST RATES
+Third, less lending by order. The share for the priority sectors should fall to ten per cent. This one the government did not accept. || PRIORITY SECTOR → 10%: NOT ACCEPTED
+Fourth, honest books. Say which loans are bad, and keep money aside for them. || HONEST BOOKS: income recognition, asset classification, provisions
+Fifth, a cushion. Banks need capital of eight per cent. || CAPITAL: 8%
+Sixth, for the bad loans, a fund that takes them over, and special courts that work faster. || ASSET RECONSTRUCTION FUND · special tribunals → DEBT RECOVERY TRIBUNALS (1993)
+Seventh, let new private banks and foreign banks in. And a bank should open a branch without asking for a licence each time. || NEW PRIVATE and FOREIGN BANKS · NO branch licensing
+Eighth, one master is enough. Until then the finance ministry and the Reserve Bank both gave orders. || End DUAL CONTROL
+And last, four floors of banks. On top three or four that work in the whole world. Then eight to ten for the whole country. Below them local banks, and at the bottom rural banks. || FOUR TIERS: 3 to 4 international · 8 to 10 national · LOCAL · RURAL
+How much capital did he want at the first visit? || 1991: capital? || 6
+Eight per cent. || 8%
+To what level should the statutory liquidity ratio fall? || 1991: SLR to? || 6
+Twenty-five per cent. || 25%
+Which of his prescriptions was not accepted? || 1991: NOT accepted? || 7
+Ten per cent for the priority sectors. || PRIORITY SECTOR at 10%
+How many tiers of banks did he want? || 1991: how many tiers? || 6
+Four. || FOUR
+## The second visit, ninety-eight
+Seven years later the patient walks again. But next door, in East Asia, whole banking systems have collapsed. So he comes back. || 1998: after the crisis in EAST ASIA
+Now the committee has another name, the Committee on Banking Sector Reforms. || 1998: COMMITTEE ON BANKING SECTOR REFORMS = NARASIMHAM II
+Eight per cent is not enough any more. Nine by two thousand, and ten by two thousand two. || CAPITAL: 9% by 2000 · 10% by 2002
+Bad loans should go to companies that do only this. Out of that came the asset reconstruction companies, and the SARFAESI Act of two thousand two. || ASSET RECONSTRUCTION COMPANIES → SARFAESI ACT, 2002
+No tricks with old loans. Some banks gave a sick borrower a new loan, only so that he could pay the old one. That is evergreening. It must stop. || Stop EVERGREENING: a new loan to hide a bad one
+Strong banks should merge with strong banks. Not a strong one with a weak one. || MERGE STRONG with STRONG
+And the weak ones? They should lend little, and put new money only into safe things like government bonds. This is narrow banking, and it is asked. || NARROW BANKING: weak banks invest only in SAFE, short-term assets
+And the government should own less. Only thirty-three per cent of its banks. || GOVERNMENT'S SHARE → 33%
+This too was not done. The law wants at least fifty-one per cent even today. || Not done: the law keeps 51%
+From the same time comes the facility with repo and reverse repo. It started in June two thousand. || LIQUIDITY ADJUSTMENT FACILITY: June 2000
+How much capital did he want at the second visit, at the end? || 1998: capital, finally? || 7
+Ten per cent. || 10% by 2002
+What does narrow banking mean? || Narrow banking? || 9
+Weak banks put their new money only into safe assets. || WEAK banks → only SAFE assets
+To which share should the government go down? || 1998: government's share → ? || 6
+Thirty-three per cent. || 33%
+## The mix-ups
+Here is where marks are lost. The two visits are mixed in the options. So let us put them side by side. || 1991 ↔ 1998
+Eight per cent belongs to the first. Nine and ten belong to the second. || 8% ↔ 9% and 10%
+A fund for bad loans, first. Companies for bad loans, second. || Reconstruction FUND ↔ Reconstruction COMPANIES
+The tribunals come from the first visit. || TRIBUNALS ← 1991
+Four tiers and private banks, first. Merging the strong, narrow banking and thirty-three per cent, second. || 4 TIERS, private banks ↔ STRONG mergers, NARROW BANKING, 33%
+And neither of them wanted more orders from above. If an option says more directed lending or more government control, it is false. || TRAP: "more directed lending", "more government control" are WRONG
+Thirty-three per cent for the government. First or second visit? || 33%: 1991 or 1998? || 6
+The second. || 1998
+Phased cuts of C-R-R and S-L-R. First or second? || Cuts in CRR and SLR: 1991 or 1998? || 6
+The first. || 1991
+Debt recovery tribunals. First or second? || Debt Recovery Tribunals: 1991 or 1998? || 6
+The first. || 1991
+## Who else examined the banks?
+In the table for matching there are always some other names. Each has only one subject. || MATCH: name ↔ subject
+Chakravarty in eighty-five looked at the money system, that is at monetary policy. || CHAKRAVARTY, 1985: MONETARY SYSTEM
+Padmanabhan in ninety-five looked at how banks are inspected. We meet him next time. || PADMANABHAN, 1995: BANK SUPERVISION
+Khan in ninety-eight asked how banks and development banks could become one, universal banks. || KHAN, 1998: BANKS + DEVELOPMENT BANKS → universal banking
+Malhotra is insurance, and Bhatt is venture capital. || MALHOTRA: INSURANCE · BHATT: VENTURE CAPITAL
+Which committee looked at the monetary system? || Monetary system: committee? || 6
+Chakravarty. || CHAKRAVARTY
+And which at bank inspection? || Bank supervision: committee? || 6
+Padmanabhan. || PADMANABHAN
+## And how is the patient today?
+Did the doctor help? Of twenty-seven government banks there are twelve today. || PUBLIC SECTOR BANKS: 27 → 12
+And three banks are so large that the country cannot let them fall. State Bank, HDFC Bank and ICICI Bank. || DOMESTIC SYSTEMICALLY IMPORTANT: SBI · HDFC BANK · ICICI BANK
+So they must keep some more capital than the others. State Bank zero point eight per cent more. HDFC Bank zero point four, and ICICI Bank zero point two. || EXTRA CAPITAL: SBI 0.80% · HDFC 0.40% · ICICI 0.20%
+Which three banks are too important to fall? || Systemically important: which three? || 8
+State Bank, HDFC Bank and ICICI Bank. || SBI · HDFC · ICICI
+## Jalpaiguri, Teesta Mercantile Bank
+Now let us test this with some old newspaper cuttings. In Jalpaiguri, Pritha reads them out at Teesta Mercantile Bank, and Dorji says the year. You are Dorji. || Teesta Mercantile Bank, Jalpaiguri
+Banks shall hold eight per cent capital. Which report? || "8% capital": 1991 or 1998? || 6
+Ninety-one. || 1991
+Weak banks shall buy only safe bonds. Which report? || "Weak banks: only safe bonds": which? || 6
+Ninety-eight. || 1998
+Banks may open branches without a licence for each. Which report? || "No branch licensing": which? || 6
+Ninety-one. || 1991
+Give the sick mill a new loan, so that it can pay the old one. What is this called, and who wanted to stop it? || New loan to pay the old one: called? || 9
+Evergreening, and it is the report of ninety-eight. || EVERGREENING · 1998
+## Five questions, the way the paper asks them
+The doctor's scooter is at the gate, so quickly. First. Who was the chairman of the Committee on the Financial System? || 1. Committee on the Financial System: chairman? || 6
+M Narasimham. || M NARASIMHAM
+Second. What was the committee of ninety-eight called? || 2. 1998: name of the committee? || 8
+Committee on Banking Sector Reforms. || COMMITTEE ON BANKING SECTOR REFORMS
+Third. Which law came from the idea of reconstruction companies? || 3. Reconstruction companies → which act? || 7
+The SARFAESI Act. || SARFAESI ACT, 2002
+Fourth. Ten per cent capital was a recommendation of ninety-one. Is that true? || 4. "10% capital, 1991": true? || 7
+No, it was eight. || NOT TRUE: 8%
+Fifth. Who recommended new private banks? || 5. New private banks: who? || 7
+The first Narasimham Committee. || NARASIMHAM I, 1991
+## From memory
+Put the magazine down. What did he want in ninety-one, and what in ninety-eight? || M: 1991, FINANCIAL SYSTEM: SLR 25%, CRR 3 to 5%, free rates, 8% capital, tribunals, private banks, 4 tiers, no dual control → 1998, BANKING SECTOR REFORMS: 9% and 10%, reconstruction companies, strong mergers, narrow banking, 33%, no evergreening || 16
+First freedom and honest books, with eight per cent. Then strength, with ten per cent, and a way out for bad loans. || 1991 FREE · 1998 STRONG
+And which two wishes were not fulfilled? || Not fulfilled: which two? || 8
+Ten per cent for the priority sectors, and thirty-three per cent for the government. || PRIORITY 10% · GOVERNMENT 33%
+A prescription is only paper. What did the banks really swallow between ninety-two and two thousand eight? || 1992 to 2008: what really happened?
+And there are six letters by which an inspector marks a bank even today. Which six? Go in, Mythili, he is calling you. || Six letters to mark a bank: which?

@@ -1,0 +1,108 @@
+# C05 · "The board at the bus stand" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: C2.1, C2.3, C2.4, C2.5 (functions of banks, scheduled and non-scheduled banks, local area banks, regional rural banks).
+- Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · rules as on 31 December 2026". RBI licensing guidelines updated 3 December 2026.
+- Story: Itarsi bus stand, a row of bank boards: Mythili, Deshraj, Anusuya; tea seller Ballu. Case: Pampa Commercial Bank, Tiruvalla: Mariamma, Shaji.
+- Greeting / goodbye: fresh for C05.
+===
+## Opening
+No bus for forty minutes, so sit on your bags and look up. Seven banks have their boards on this one bus stand. || JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · Rules as on 31 December 2026
+The one with the tractor on it is the village bank, the regional rural bank. I asked who owns it. The centre has fifty per cent, the sponsor bank thirty-five, and the State fifteen. || REGIONAL RURAL BANK: CENTRE 50% · SPONSOR BANK 35% · STATE 15%
+We will come back to it, because its shares are asked more often than anything else today. || Asked most: 50 · 35 · 15
+First we see what all banks do. Then we sort these boards into two boxes. And then we visit the two smallest, the local area bank and the village bank. || 1. What banks do 2. Scheduled or not 3. The kinds 4. Local area bank 5. Regional rural bank
+## What does a bank do?
+Two things make a bank a bank. It takes deposits, and it gives loans. These are its primary functions. || PRIMARY: DEPOSITS + LOANS
+Deposits on demand, that is savings and current accounts. And deposits for a time, fixed and recurring. || DEMAND: savings, current · TIME: fixed, recurring
+Loans come as a term loan, as cash credit, as an overdraft, or by discounting a bill. || LOANS: term loan · cash credit · overdraft · bill discounting
+Everything else is secondary. It sends money, collects cheques, gives guarantees, rents lockers, and sells insurance. || SECONDARY: transfers · collection · guarantees · lockers · insurance
+And by lending it creates new deposits. You remember the chain from the thousand rupees of Salma. || By lending, banks CREATE CREDIT
+Around it there are helpers that are asked by name. IMPS, the immediate payment service. It works day and night, up to five lakh rupees at once. || IMPS = IMMEDIATE PAYMENT SERVICE: 24 × 7, up to Rs 5 LAKH, by NPCI
+Then NACH, the national automated clearing house. If ten thousand instalments or salaries go out on one day, that is NACH. It replaced the old electronic clearing. || NACH = NATIONAL AUTOMATED CLEARING HOUSE: BULK payments (EMI, SIP, salary) · replaced ECS
+The cash machine over there has no bank's name on it. It belongs to a company that is not a bank. This is a white label ATM. The first was Indicash, by Tata. || WHITE LABEL ATM: owned by a NON-BANK · first: INDICASH (Tata)
+And if two people do not trust each other, a bank holds the money between them until both have done their part. That is an escrow account. || ESCROW ACCOUNT: a neutral third party holds the money
+Which two functions are primary? || Primary functions: two? || 7
+Taking deposits and giving loans. || DEPOSITS · LOANS
+Who owns a white label ATM? || White label ATM: owner? || 6
+A company that is not a bank. || A NON-BANK
+Which system pays thousands of salaries and instalments at once? || Bulk salaries, instalments: which system? || 6
+NACH. || NACH
+## Two boxes
+Now sort the boards. The question is only this. Is the bank in the list at the back of the Reserve Bank of India Act? || SECOND SCHEDULE of the RBI ACT, 1934
+If yes, it is a scheduled bank. If no, a non-scheduled bank. || IN the list → SCHEDULED · NOT in it → NON-SCHEDULED
+To come in, it needs paid-up capital and reserves of five lakh rupees, and the Reserve Bank must be satisfied that its depositors are safe. That is section forty-two. || SECTION 42(6): Rs 5 LAKH capital and reserves + depositors safe
+Five lakh, that is a number from ninety years ago. It is still the right answer. || Rs 5 LAKH: old, but STILL the law
+But if you want to open a new large bank today, a universal bank, you need one thousand crore. Until December it was five hundred. || NEW UNIVERSAL BANK: Rs 1,000 CRORE (old: Rs 500 crore), since 3 December 2026
+So read the question. In the list, five lakh. A new licence, a thousand crore. || LIST → 5 LAKH · LICENCE → 1,000 CRORE
+A scheduled bank keeps its cash reserve under section forty-two. A non-scheduled one under section eighteen of the Banking Regulation Act. || CASH RESERVE: section 42 RBI ACT ↔ section 18 BANKING REGULATION ACT
+And the minimum capital of any banking company is in section eleven. || MINIMUM CAPITAL of a banking company: SECTION 11, BANKING REGULATION ACT
+How much capital and reserves does a bank need to come into the second schedule? || Second Schedule: capital and reserves? || 7
+Five lakh rupees. || Rs 5 LAKH
+And for a new universal bank? || New universal bank: capital? || 6
+A thousand crore. || Rs 1,000 CRORE
+A bank is not in the second schedule. What is it called? || Not in the Second Schedule: called? || 6
+A non-scheduled bank. || NON-SCHEDULED
+## Which kinds are there?
+In the first box, the scheduled commercial banks, there are many kinds. Together they have most of the branches in the country. || SCHEDULED COMMERCIAL BANKS: most branches and business
+Twelve public sector banks. Private banks, old and new. Foreign banks. || PUBLIC SECTOR (12) · PRIVATE · FOREIGN
+And then regional rural banks, small finance banks, and payments banks. || REGIONAL RURAL · SMALL FINANCE · PAYMENTS
+A foreign bank may come with branches, or with a subsidiary company of its own in India. || FOREIGN BANK: BRANCHES or a wholly owned SUBSIDIARY
+If it has twenty branches or more, it must lend as much to the priority sectors as our banks, forty per cent. || 20 or more branches → PRIORITY SECTOR 40%
+And one word that puzzled people in the hall. Market bankers. These are banks that trade a lot in shares and bonds, beside taking deposits. || MARKET BANKERS: active in CAPITAL and MONEY MARKETS
+Which kind of bank has most branches in India? || Most branches: which kind? || 6
+The scheduled commercial banks. || SCHEDULED COMMERCIAL BANKS
+Is a foreign bank in India scheduled or non-scheduled? || Foreign bank: scheduled? || 6
+Scheduled. || SCHEDULED
+## The smallest of them
+You will not find the local area bank here. There are only two in the whole country. || LOCAL AREA BANK: only 2 in India
+They were invented in ninety-six, so that the savings of a small area become loans in the same area. || SINCE 1996: local savings → local loans
+Three districts at most, and they must touch each other. Capital of at least five crore. || At most 3 NEIGHBOURING districts · capital Rs 5 CRORE
+One is the Coastal Local Area Bank, the other Krishna Bhima Samruddhi. || COASTAL · KRISHNA BHIMA SAMRUDDHI
+And they are the example for a non-scheduled bank. || LOCAL AREA BANK = NON-SCHEDULED
+In how many districts may a local area bank work? || Local area bank: how many districts? || 6
+In three at most. || 3
+How many of these banks are there today? || Local area banks today? || 6
+Two. || TWO
+Scheduled or non-scheduled? || Local area bank: scheduled? || 6
+Non-scheduled. || NON-SCHEDULED
+## The bank with the tractor
+And here is our village bank. Its law is of seventy-six. || REGIONAL RURAL BANKS ACT, 1976
+The central government opens it, if a large bank asks for it and stands behind it. That large bank is the sponsor bank. || Opened by the CENTRAL GOVERNMENT at the request of a SPONSOR BANK
+Now the three owners again. Think of a family that buys a cow. The centre pays half. The sponsor, who does the work, pays thirty-five. And the State pays the small rest, fifteen. || CENTRE 50 · SPONSOR 35 · STATE 15
+The exam swaps the last two. The larger one is the bank's. || TRAP: SPONSOR BANK 35, STATE 15, not the other way
+Its authorised capital was five crore at first. Since twenty fifteen it is two thousand crore. || AUTHORISED CAPITAL: Rs 5 crore → Rs 2,000 CRORE (2015)
+And there were a hundred and ninety-six of them once. Now the rule is, one State, one village bank. Since May twenty twenty-five there are twenty-eight. || ONE STATE, ONE RRB: 196 → 43 → 28 (1 May 2025)
+What is the sponsor bank's share? || Sponsor bank: share? || 6
+Thirty-five per cent. || 35%
+And the State's? || State government: share? || 6
+Fifteen. || 15%
+What is the authorised capital today? || Authorised capital of an RRB? || 6
+Two thousand crore. || Rs 2,000 CRORE
+## Tiruvalla, Pampa Commercial Bank
+Now let us test this on real paper. In Tiruvalla, Mariamma and Shaji at Pampa Commercial Bank are preparing a leaflet for new customers, and it has mistakes. || Pampa Commercial Bank, Tiruvalla
+It says, the State owns thirty-five per cent of a regional rural bank. What is right? || "State 35% of an RRB": right figure? || 7
+Fifteen. || 15%
+The issued capital of such a bank is two hundred crore. How much did the sponsor bank pay? || Issued capital Rs 200 crore: sponsor 35% = ? || 12
+Seventy crore. || 200 × 35% = Rs 70 CRORE
+It says, a local area bank keeps its cash reserve under section forty-two. Right? || Local area bank under section 42: right? || 8
+No, section eighteen of the Banking Regulation Act. || NO: SECTION 18
+And, one thousand crore are needed to come into the second schedule. Right? || "Rs 1,000 crore for the Second Schedule": right? || 8
+No, five lakh. The thousand crore are for a new universal bank. || NO: Rs 5 LAKH
+## Five questions, the way the paper asks them
+The bus is on the bridge, so be quick. First. What does IMPS stand for? || 1. IMPS? || 6
+Immediate payment service. || IMMEDIATE PAYMENT SERVICE
+Second. In which year was the law for regional rural banks made? || 2. RRB Act: year? || 6
+Seventy-six. || 1976
+Third. What holds the money between buyer and seller until both have done their part? || 3. Money held between two parties: which account? || 7
+An escrow account. || ESCROW ACCOUNT
+Fourth. How much capital does a local area bank need? || 4. Local area bank: capital? || 6
+Five crore. || Rs 5 CRORE
+Fifth. How many regional rural banks are there since May twenty twenty-five? || 5. RRBs since May 2025? || 6
+Twenty-eight. || 28
+## From memory
+Bags on your shoulders, and tell me while you walk. Who owns a regional rural bank? || M: BANKS: deposits + loans → SCHEDULED (Second Schedule, 5 lakh): public, private, foreign, RRB, small finance, payments → NON-SCHEDULED: local area banks (2; 3 districts; 5 crore) → RRB 1976: 50 · 35 · 15; 2,000 crore; 28 → NEW UNIVERSAL BANK 1,000 crore || 14
+The centre fifty, the sponsor bank thirty-five, the State fifteen. || 50 · 35 · 15
+And what makes a bank a scheduled bank? || Scheduled bank: why? || 7
+It is in the second schedule of the Reserve Bank of India Act. || SECOND SCHEDULE
+Ballu, the tea seller, has an account with a bank that took two lakh from him, and not a rupee more. And that has never offered him a loan. || A bank that takes at most Rs 2 lakh and never lends
+What kind of bank is that? And his wife's bank belongs to its own customers. How can this be? Run, the driver does not wait. || Which bank never lends? Which bank belongs to its customers?
