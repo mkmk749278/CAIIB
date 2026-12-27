@@ -124,7 +124,7 @@ Fifth. By how many years at most may the start of an infrastructure project be m
 By three years. || 3 YEARS
 ## From memory
 Put the bridge and the machine next to each other in your mind. || M: TERM LOAN: fixed assets, instalments → BULLET once, BALLOON swells → DSCR = (profit + depreciation + interest) ÷ (interest + principal) → GUARANTEE, LC: a promise → PROJECT FINANCE: 51% own cash · 90% closure · land 50 / 75% · delay 3 / 2 years · tenor 85%
-Now say four key numbers for project finance: minimum repayment from project cash, financial closure, land for non-government projects, and maximum loan tenure as a share of project life. || OWN CASH · CLOSURE · LAND · LIFE = ? || 13
+Now four key numbers for project finance. What are the minimum repayment from project cash, the financial closure, the land for non-government projects, and the longest loan as a share of the project life? || OWN CASH · CLOSURE · LAND · LIFE = ? || 13
 Fifty-one, ninety, seventy-five, and eighty-five. || 51% · 90% · 75% · 85%
 And what stands on top in the DSCR? || DSCR, top line = ? || 9
 Profit after tax, depreciation, and interest. || PROFIT AFTER TAX + DEPRECIATION + INTEREST

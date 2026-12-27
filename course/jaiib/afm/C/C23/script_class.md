@@ -456,7 +456,7 @@ N106 · Put the bridge and the machine next to each other in your mind.
 
 > 1 M: TERM LOAN: fixed assets, instalments → BULLET once, BALLOON swells → DSCR = (profit + depreciation + interest) ÷ (interest + principal) → GUARANTEE, LC: a promise → PROJECT FINANCE: 51% own cash · 90% closure · land 50 / 75% · delay 3 / 2 years · tenor 85%
 
-N107 · Now say four key numbers for project finance: minimum repayment from project cash, financial closure, land for non-government projects, and maximum loan tenure as a share of project life.
+N107 · Now four key numbers for project finance. What are the minimum repayment from project cash, the financial closure, the land for non-government projects, and the longest loan as a share of the project life?
 
 > 1 C: "OWN CASH · CLOSURE · LAND · LIFE = ?" · H: 13 s
 
