@@ -74,7 +74,7 @@ N015 · The highest loan with such a guarantee is ten crore rupees for one borro
 
 > 1 C: "Up to Rs 10 CRORE per borrower (since 1 April 2025)"
 
-N016 · This limit has grown again and again. One crore, two crore, five, and now ten. So all four stand in the options, and only the last one is right.
+N016 · Over the years, this limit rose from one crore to two crore, then five, and now ten, so when all four appear in the options, only ten crore is right.
 
 > 1 C: "Old: Rs 1 crore, 2 crore, 5 crore"
 
@@ -146,7 +146,7 @@ N032 · A receivable is money that somebody owes you. Phool Singh puts his bill 
 
 > 1 C: "Seller uploads the bill → buyer accepts → financiers bid → money within days"
 
-N033 · And if the hotel does not pay in five months? That is the best part. The bank cannot come back to Phool Singh. It is a sale, and his part is finished. We say, without recourse.
+N033 · And if the hotel does not pay in five months? That is the best part. The bank cannot come back to Phool Singh. Because it is a final sale of the bill, Phool Singh is completely done, in banking terms, that is called without recourse.
 
 > 1 C: "WITHOUT RECOURSE: the bank cannot come back to the seller"
 
@@ -210,7 +210,7 @@ N047 · The first step is one lakh, for a year and a half. The second is two lak
 
 > 1 C: "Step 1: Rs 1 lakh, 18 months · step 2: Rs 2 lakh, 30 months"
 
-N048 · Badri pays only five per cent interest. The real interest is higher, and the government pays the other eight.
+N048 · Badri pays only five per cent interest, while the government pays the remaining eight per cent on top of it.
 
 > 1 C: "Borrower pays 5% · Government pays 8%"
 
@@ -248,11 +248,11 @@ N056 · Since twenty twenty-four he may grow a little more. Tarun Plus goes up t
 
 > 1 C: "TARUN PLUS: up to Rs 20 LAKH, only after a Tarun loan is repaid"
 
-N057 · And one more, for those who start something completely new, and who need help on top of the loan. The Prime Minister's Employment Generation Programme, PMEGP. The government pays a part of the project as a subsidy.
+N057 · Finally, if someone is starting a brand-new business and needs a subsidy on top of the loan, there is the Prime Minister's Employment Generation Programme, or PMEGP. The government pays a part of the project as a subsidy.
 
 > 1 C: "PMEGP: a NEW unit, loan with a subsidy"
 
-N058 · The whole project may cost fifty lakh if you make something, and twenty lakh if you offer a service. Both figures are twice what stands in an old book.
+N058 · Under PMEGP, the project cost can go up to fifty lakh for manufacturing and twenty lakh for services, double the limits you will see in older books.
 
 > 1 C: "PMEGP: project up to Rs 50 LAKH (manufacturing) · Rs 20 LAKH (services) · old: 25 and 10"
 

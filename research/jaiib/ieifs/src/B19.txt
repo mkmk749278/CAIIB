@@ -28,7 +28,7 @@ Second question, the most famous one. How much is missing altogether, if nobody 
 Take all that is spent, running costs and bridges. Then take off all that comes in without a debt. || FISCAL DEFICIT = TOTAL EXPENDITURE − (REVENUE RECEIPTS + NON-DEBT CAPITAL RECEIPTS)
 What comes in without a debt? The revenue, the old loans that come back, and the shares that were sold. The borrowing stays out. || Receipts WITHOUT borrowings
 Now with the real numbers. Fifty-three point four seven go out. Thirty-five point three three come as revenue, and one point one eight as loans recovered and shares sold. || 53.47 − (35.33 + 1.18)
-Sixteen point nine six lakh crore are missing. And look, that is the line I have struck out. The fiscal deficit is exactly what must be borrowed. || = 16.96 lakh crore = THE BORROWINGS
+So sixteen point nine six lakh crore is the gap. And look, that is the line I have struck out. The fiscal deficit is exactly what must be borrowed. || = 16.96 lakh crore = THE BORROWINGS
 Nobody says it in crores. It is said as a part of the GDP. Four point three per cent. || Expressed as % OF GDP: 4.3%
 Now you. Total expenditure nine hundred, revenue receipts six hundred, loans recovered fifty. How large is the fiscal deficit? || Total expenditure 900 · revenue receipts 600 · loans recovered 50: fiscal deficit? || 14
 Two hundred and fifty. || 250
@@ -52,14 +52,14 @@ The interest is larger than the whole fiscal deficit. Without the old loans ther
 And one more. The fiscal deficit goes from one hundred down to ninety. The primary deficit goes from forty up to fifty. What happened to the interest? || Fiscal deficit 100 → 90 · primary deficit 40 → 50: interest? || 16
 At first it was one hundred less forty, that is sixty. Then ninety less fifty, that is forty. The interest has fallen. || 100 − 40 = 60 → 90 − 50 = 40: interest FELL
 An old key says that it has risen. You have worked it out yourself, so trust your sum. || An old answer key says "rose": the sum shows it FELL
-In one past paper, they even applied this idea to a bank. What can cause a primary deficit for a bank? Setting aside more money as provisions for bad loans, because that is a cost other than interest. || Asked about a bank: more PROVISIONS for bad loans → primary deficit
+One quick exam twist: a past paper even used this primary deficit idea for a bank. There, setting aside more money for bad loans counts as a cost other than interest, so it can push the bank into a primary deficit. || Asked about a bank: more PROVISIONS for bad loans → primary deficit
 ## Where does the money come from?
 Something is missing, so it must come from somewhere. This is called deficit financing. || DEFICIT FINANCING: where the missing money comes from
 Mostly the government borrows in the market. It sells government securities, and treasury bills for the short time. || 1. MARKET: GOVERNMENT SECURITIES, TREASURY BILLS
 It takes the small savings of the people, from the post office. And a little it borrows abroad. || 2. SMALL SAVINGS · 3. EXTERNAL loans
 It can use up its cash that lies with the Reserve Bank. And the Reserve Bank itself can lend. || 4. CASH BALANCE with RBI · 5. borrowing from RBI
 If the Reserve Bank lends, new money comes into the country. This part has its own name, monetised deficit. || MONETISED DEFICIT = increase in net RBI credit to the government
-What it does not do, it does not go to a private firm and ask for a loan at the door. In the paper this is the wrong one among four. || NOT a method: borrowing directly from the private sector
+What the government does not do is walk up to a private company and ask for a loan. On an exam MCQ, that is usually the wrong option. || NOT a method: borrowing directly from the private sector
 Market loans, cash with the Reserve Bank, a loan directly from a private company, foreign loans. Which is not a method? || Market · cash with RBI · directly from a private company · foreign loans: which is NOT a method? || 9
 Directly from a private company. || DIRECTLY FROM THE PRIVATE SECTOR
 ## Until the tax comes in
@@ -77,7 +77,7 @@ A loan for a railway line can earn its own interest. But if the State borrows to
 When the government borrows heavily from the same banks as a private businessman like Mr Bakshi, loans become costlier, so he drops his plan to build a second brick kiln. This is called crowding out. || Higher interest → CROWDING OUT private investment
 And if the money comes from the Reserve Bank, prices rise. || Monetised → INFLATION
 And next year there is more interest to pay, so the deficit grows again. || More interest → larger deficit
-Therefore they now look at the whole mountain of debt too. For the Centre it is fifty-five point six per cent of the GDP, and it should go down. || CENTRE'S DEBT: 55.6% of GDP (budget 2026-27), falling
+Because yearly borrowing piles up, policymakers also track the Centre's total debt, now fifty-five point six per cent of GDP, and aim to bring it down. || CENTRE'S DEBT: 55.6% of GDP (budget 2026-27), falling
 The government borrows much, and firms get no cheap loans any more. What is this called? || Heavy government borrowing, firms get no cheap loans: name? || 6
 Crowding out. || CROWDING OUT
 ## Dindigul, Vaigai Bank
@@ -97,7 +97,7 @@ Second. Which deficit shows the whole borrowing? || 2. Which deficit = total bor
 The fiscal deficit. || FISCAL DEFICIT
 Third. How do you get from there to the primary deficit? || 3. Fiscal → primary deficit? || 6
 Less the interest payments. || − INTEREST PAYMENTS
-Fourth. Somebody writes that in growing countries the fiscal deficit is by law always zero. Is that true? || 4. "In emerging economies fiscal deficit is legally always zero": true? || 6
+Fourth. True or false: in a growing country, the fiscal deficit must always be zero by law? || 4. "In emerging economies fiscal deficit is legally always zero": true? || 6
 No. || FALSE
 Fifth. The budgetary deficit was given up. In which year? || 5. Budgetary deficit given up in? || 7
 Nineteen ninety-seven. || 1997

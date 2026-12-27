@@ -28,7 +28,7 @@ You and I gained as well. In nineteen eighty-five a family waited years for a sc
 And the country gained work that did not exist before, in software and in call centres. || India's IT and services boom
 But Deshraj knows the other side. His cousin made toys from wood. Then came the plastic ones from China, for a quarter of the price. The workshop closed. || The other side: lost jobs in small industry
 So the gain is spread among everybody, and nobody sees it. But the loss falls on a few people, and they see it every day. That is why many are against globalisation. || Many gain a little. A few lose a lot
-They speak of lost jobs, and of rich people who get richer. They are afraid that a whole country stops because one factory far away is closed. And they are afraid for their language and their culture. || Against it: lost JOBS · INEQUALITY · supply shocks from abroad · CULTURE
+They speak of lost jobs, and of rich people who get richer. They worry that supply chains could break down across the whole country if a single key factory abroad shuts down. And they are afraid for their language and their culture. || Against it: lost JOBS · INEQUALITY · supply shocks from abroad · CULTURE
 Why do people in a rich country want to keep out cheap foreign shoes, although each of them would save money on shoes? || Cheap shoes from abroad: why are people against them? || 8
 Because the shoe workers lose their jobs, and this loss is large and easy to see. The saving is small and spread over all. || A visible loss for few, a small gain for all
 ## A fairer way
@@ -39,12 +39,12 @@ It is not something that one country can do alone. It needs the country, the reg
 Now comes a list from the exam, and one word does not fit. Social development, protection of nature, inclusion, privatisation. || Social development · environment · inclusion · privatisation
 Which of them is not part of fair globalisation? || Which is NOT part of it? || 7
 Privatisation. Fairness says nothing about who owns the factory. || PRIVATISATION is not part of it
-In world trade, there is also a rule in this spirit. A poor country gets more time to open its market, and its goods may enter rich countries at a lower duty. || WTO: SPECIAL AND DIFFERENTIAL TREATMENT for developing countries · lower duties under the GSP
+In the same spirit, world trade rules give poorer countries extra time to open their markets and lower duties on their exports to rich countries. || WTO: SPECIAL AND DIFFERENTIAL TREATMENT for developing countries · lower duties under the GSP
 ## The door that closes
 And now to the e-mail. For some years the wind has turned. A war here, a virus there, and suddenly a whole industry had no computer chips. Everybody asks, should we not make this at home again? || Shocks: missing chips, missing medicines
 When countries move apart again, it is called deglobalisation. || DEGLOBALISATION: integration slows down or turns back
 Firms look for a second place, so that they do not depend only on China. Others go only to friendly countries. That is a chance for India too. || CHINA PLUS ONE · FRIEND-SHORING · RESHORING (back home)
-And governments build walls to protect their own factories. That is protectionism. RBI also says that it is gaining ground. || PROTECTIONISM: shielding home industry from foreign competition
+When governments raise walls to shield their own factories, that is protectionism, and even the RBI has noted that it is on the rise. || PROTECTIONISM: shielding home industry from foreign competition
 What does such a wall look like? The oldest kind is a tax at the border. Toys come in, and the owner must pay a duty. That is a tariff. || TARIFF = duty on imports
 Then there are walls without a tax. Only ten thousand toys may come in each year. That is a quota. || QUOTA = a limit on the quantity
 Or you need a licence. Or a foreign firm sells below its own cost, and that is called dumping. Then it must pay an anti-dumping duty. || LICENCES · ANTI-DUMPING DUTY · local content rules
@@ -58,13 +58,13 @@ Mr Upadhyay wants to know what India does. It does two things at once. It helps 
 And for himself? He will put a filter on his chimney. Anusuya already has the form for the loan. || A filter, and a loan for it
 ## The account with the world
 Now the last room, with the large book. Its name is the balance of payments. When you keep a book for your home, you write down what comes in and what goes out. India does that too, for everything between people here and people abroad. || BALANCE OF PAYMENTS (BoP): all transactions between RESIDENTS and NON-RESIDENTS
-The book has two parts. In the first is what is over when it is done. Soya sold, a hotel bill paid, a son in Dubai who sends money home. That is the current account. || CURRENT ACCOUNT: goods, services, incomes, money sent home
+The book has two parts. The first part is the current account, which records transactions that are finished once paid, like soya sold abroad, a hotel bill paid, or a son in Dubai sending money home. || CURRENT ACCOUNT: goods, services, incomes, money sent home
 The soya and the machines, things that you can see at the harbour, are called visible trade. Everything else in this account, the software, the interest, the money from the son, is called invisible. || VISIBLE: merchandise · INVISIBLES: services, primary income, secondary income
 In the second part, something stays behind. A foreigner buys a factory here, and afterwards he owns something in India. Or we take a loan abroad, and afterwards we owe something. This is the capital account. || CAPITAL (and financial) ACCOUNT: changes what we OWN or OWE abroad
 So ask, is it all over after the payment, or does something remain, a property or a debt? || Finished → current · something remains → capital
 India usually buys more from the world than it sells. So the current account is short, what books call a current account deficit. And the money that investors bring in fills the hole. If that is not enough, the reserves at RBI become smaller. || CURRENT ACCOUNT DEFICIT: filled by capital inflows, or by the RESERVES
 And somebody has to say how such a book is written, so that all countries can compare. The International Monetary Fund does that, in a manual. || BALANCE OF PAYMENTS MANUAL (BPM6): published by the IMF
-After the crisis of nineteen ninety-one, India also asked an expert how to bring this account in order. He was called Rangarajan. Not Narasimham, he was the one for the banks. || HIGH LEVEL COMMITTEE ON BALANCE OF PAYMENTS (1991-93): Dr C. RANGARAJAN · Narasimham = banking reforms
+After the nineteen ninety-one crisis, India appointed a committee under Rangarajan to fix the balance of payments, do not confuse him with Narasimham, who handled banking reforms. || HIGH LEVEL COMMITTEE ON BALANCE OF PAYMENTS (1991-93): Dr C. RANGARAJAN · Narasimham = banking reforms
 Three entries for the book. A tourist from France pays a hotel in Goa. An American firm builds a factory in Chennai. A daughter in Canada sends her mother fifty thousand rupees. Which one goes into the capital account? || Hotel in Goa · factory in Chennai · money from Canada: which is CAPITAL? || 9
 The factory. It stays, and the American firm owns it. The other two are over when the money has arrived. || The factory = CAPITAL account
 ## The law about foreign money

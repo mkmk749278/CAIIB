@@ -48,7 +48,7 @@ N009 · The second is the closed door. India kept foreign goods out, and foreign
 
 > 1 C: "2. INWARD-LOOKING trade and foreign investment policy"
 
-N010 · And the third is the State's own firms. There were very many of them, in every field, and most of them earned hardly anything.
+N010 · And the third fault was the huge number of government-owned companies spread across every sector, most of which barely made a profit.
 
 > 1 C: "3. INEFFICIENT PUBLIC SECTOR enterprises"
 
@@ -208,11 +208,11 @@ N047 · The second one came seven years later. The chains were off, and now the 
 
 > 1 C: "COMMITTEE II, 1998, banking sector: make the banks STRONG"
 
-N048 · Three things from it are asked. First, capital is needed not only for loans, but also for the danger that prices on the market fall. Even for government bonds a small weight was set, two and a half per cent.
+N048 · Three things from it are asked. First, banks must hold capital not only for loans, but also against the risk that market prices fall, setting a small risk weight of two and a half per cent even on government bonds.
 
 > 1 C: "1. Capital for MARKET RISK too: 2.5% weight on government securities (from March 2000)"
 
-N049 · Second, no more make-up. A customer cannot pay his interest, so the bank gives him a new loan, and he pays the old interest with it. The books look green like a painted lawn. This is called evergreening, and it was forbidden.
+N049 · Second, it stopped banks from hiding bad loans by giving a struggling borrower a new loan just to pay the old interest. The books look green like a painted lawn. This is called evergreening, and it was forbidden.
 
 > 1 C: "2. No EVERGREENING: a fresh loan to pay the old interest"
 
@@ -254,7 +254,7 @@ N058 · A year later there was only one, made by the market. And from nineteen n
 
 > 1 C: "1993: one market rate · 1994: CURRENT ACCOUNT CONVERTIBILITY"
 
-N059 · And if you invest in shares, there is somebody who watches as well. SEBI got its own law in nineteen ninety-two.
+N059 · Alongside banking supervision, the stock market got its own statutory watchdog too, when SEBI was given its own law in nineteen ninety-two.
 
 > 1 C: "SEBI ACT, 1992"
 
@@ -322,7 +322,7 @@ N074 · The second Narasimham committee. The price of a bond can fall, even if t
 
 > 1 C: "NARASIMHAM II: market risk"
 
-N075 · And who at RBI will ask about all this at the next inspection?
+N075 · And which body inside RBI will check all of this during the next bank inspection?
 
 > 1 C: "Who watches at RBI?" · H: 6 s
 

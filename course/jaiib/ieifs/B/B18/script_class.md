@@ -100,7 +100,7 @@ N021 · Others are hidden in the price. GST, customs at the port, excise on petr
 
 > 1 C: "INDIRECT: GST · CUSTOMS · UNION EXCISE"
 
-N022 · This year, individuals actually pay more than companies: income tax is fourteen point seven lakh crore, and corporation tax is twelve point three.
+N022 · In this budget, individuals actually pay more than companies: income tax is fourteen point seven lakh crore, and corporation tax is twelve point three.
 
 > 1 C: "Budget 2026-27: income tax 14.66 lakh crore · corporation tax 12.31 · GST 10.19"
 
@@ -116,7 +116,7 @@ N025 · Among these the profits are the largest.
 
 > 1 C: "Dividends and profits 3.91 of 6.66 lakh crore"
 
-N026 · The exam likes to put a stranger among them. Interest, dividends, customs, grants from abroad. Which one is not non-tax revenue?
+N026 · The exam likes to put a stranger among them. Interest, dividends, customs, grants from abroad. Which one of these is actually a tax, not non-tax revenue?
 
 > 1 C: "Interest · dividends · customs · external grants: which is NOT non-tax revenue?" · H: 9 s
 
@@ -276,7 +276,7 @@ N063 · From nineteen twenty-four the railway had its own budget. It was only a 
 
 > 1 C: "Separate since 1924 (a convention) → MERGED from 2017-18"
 
-N064 · Before, the railway asked Parliament with sixteen demands, and now with one.
+N064 · Before the merger, the railways sent Parliament sixteen separate Demands for Grants; now they send just one.
 
 > 1 C: "Demands for Grants of Railways: 16 → 1"
 
@@ -360,7 +360,7 @@ N083 · Third. When was the railway budget merged?
 
 > 1 C: "3. Railway Budget merged from?" · H: 6 s
 
-N084 · From twenty seventeen to eighteen.
+N084 · From the twenty seventeen to eighteen budget.
 
 > 1 C: "2017-18"
 

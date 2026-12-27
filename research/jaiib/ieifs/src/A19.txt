@@ -26,7 +26,7 @@ There are three fields again. Health, education, and how one lives, with water, 
 Each thing that is missing gives points. If a family has a third of all the points or more, it counts as poor. || Poor = a score of ONE THIRD (33.33%) or more
 In twenty sixteen it was one Indian in four. Five years later it was about one in seven. || 24.85% (2015-16) → 14.96% (2019-21)
 The older way was a line in rupees. How much does a person need so that he gets enough to eat? One expert, Rangarajan, said in twenty fourteen, nine hundred and seventy-two rupees a month in the village, and fourteen hundred and seven in town. || POVERTY LINE, RANGARAJAN 2014: Rs 972 (rural) · Rs 1,407 (urban) a month per person
-Before him it was Tendulkar, with lower figures. His line for the village was eight hundred and sixteen. || TENDULKAR: Rs 816 (rural) · Rs 1,000 (urban)
+Before Rangarajan, the Tendulkar committee used lower cut-offs, setting the rural poverty line at eight hundred and sixteen rupees a month. || TENDULKAR: Rs 816 (rural) · Rs 1,000 (urban)
 Rani's family. No toilet, no year of school for her, no gas stove. In the index the family gets forty per cent of the points. Is it poor by the index? And would it matter if her father earned well this month? || A score of 40%: poor by the MPI? Does this month's wage matter? || 9
 It is poor, since forty is more than a third. And the wage does not matter, the index does not ask for it. || 40% ≥ 33.33% → POOR · income is not part of the MPI
 ## Who has work?
@@ -44,8 +44,8 @@ As employed. || EMPLOYED
 Now picture a hundred people in a row, the poorest in front, the richest at the end, and one cake for all. If the first half gets half of the cake, everything is equal. || 100 people in a row, one cake
 In truth the first half gets much less. If you draw that, you get a line that sags like a wet washing line. This is the Lorenz curve. || LORENZ CURVE: share of people against share of income · straight line = equality
 The more it sags, the more unequal. And because nobody can say how much a line sags, it was turned into a number, the Gini coefficient. || GINI COEFFICIENT: measures INEQUALITY
-Zero is, all have the same. One is, a single person has everything. || 0 = perfect equality · 1 = complete inequality
-So a small Gini is a good one. For what people spend, it has gone down in India, in the villages and also in the towns. || Consumption, 2023-24: rural 0.237 · urban 0.284 (both lower than a year before)
+A score of zero means everyone has the same share, while one means a single person owns everything. || 0 = perfect equality · 1 = complete inequality
+So a lower Gini number means more equality, and in India, the Gini based on spending has gone down in both villages and towns. || Consumption, 2023-24: rural 0.237 · urban 0.284 (both lower than a year before)
 A person in town spends about seven thousand rupees a month, and one in the village about four thousand. This gap is getting smaller, too. || Spending per person a month: Rs 6,996 urban · Rs 4,122 rural · gap 70%
 But be careful. That is about spending. In wealth, houses and land and shares, the difference is far larger. A world report said that the poorer half of mankind owns only two per cent of all wealth. || WORLD INEQUALITY REPORT 2022: the poorest half of the world owns about 2% of wealth
 The Gini of a country falls from point three five to point three. Has it become more equal, or less? || Gini from 0.35 to 0.30: more equal or less? || 6
@@ -63,7 +63,7 @@ And for people like him, without a contract and without a pension fund, there is
 Someone who has a provident fund from his firm does not belong in it. It is meant for the others. || NOT for workers with EPFO
 ## What helps?
 Anusuya asks Mythili to say what she would do, if she were the government for one day. || What reduces poverty and unemployment?
-Mythili counts slowly on Rani's bricks. Factories that need many hands. Training. Roads in the villages. A bank account for each one. || Labour-intensive industry · skills · rural infrastructure · financial inclusion
+Mythili counts the steps slowly on Rani's bricks: labour-intensive factories, skill training, rural roads, and a bank account for every family. || Labour-intensive industry · skills · rural infrastructure · financial inclusion
 Guaranteed work in the villages in the lean months. Money that goes straight into the account. And loans for women's groups, now up to twenty lakh rupees without security. || Guaranteed rural work · DIRECT BENEFIT TRANSFER · self-help groups: up to Rs 20 LAKH without collateral
 For these women's groups there is a mission of its own, for the villages, the National Rural Livelihoods Mission. A group must have been active for six months, keeping its own books. || DAY-NRLM = Deendayal Antyodaya Yojana, NATIONAL RURAL LIVELIHOODS MISSION · groups of women · at least 6 months active
 You see that it is not only gifts. A gift helps today. Training helps when I am no longer there, says Anusuya. || Not only cash: skills and work
@@ -74,7 +74,7 @@ Dinesh once walked the whole way home, for nine days, with Rani on his shoulders
 In the first days the government gave a relief package of one point seven lakh crore rupees. Free grain, gas, and money for women with a Jan Dhan account. || PM GARIB KALYAN YOJANA, March 2020: Rs 1.70 lakh crore
 In May came the great package, Atmanirbhar Bharat, twenty lakh crore, about a tenth of our GDP. || ATMANIRBHAR BHARAT package, 12 May 2020: Rs 20 LAKH CRORE, about 10% of GDP
 Was it all money that was handed out? No. A large part were loans and help from RBI, so that the banks did not run dry. || Not only cash: also loans and RBI liquidity
-It stood on five pillars. Economy, infrastructure, system, people, demand. || 5 PILLARS: ECONOMY · INFRASTRUCTURE · SYSTEM · DEMOGRAPHY · DEMAND
+Atmanirbhar Bharat stood on five pillars: economy, infrastructure, system, people, and demand. || 5 PILLARS: ECONOMY · INFRASTRUCTURE · SYSTEM · DEMOGRAPHY · DEMAND
 And which work stood up again first? The fields never stopped. The factories came back after the first wave. || First back: AGRICULTURE · then MANUFACTURING
 Hotels, buses and trade needed longest, because there people sit close together. || Last: trade, hotels, transport
 A statement says that hotels and transport recovered fastest after the lockdown. True? || "Hotels and transport recovered fastest": true? || 6

@@ -38,16 +38,16 @@ Next in the queue, a grandmother wants forty thousand rupees for a loom, togethe
 Others, as a microfinance loan. And yes, she is also counted for the weaker sections. || Category: OTHERS · also counts as WEAKER SECTION
 ## Forty of what?
 Forty rupees of every hundred. But of which hundred? A bank's loans change every day. || 40% of WHAT?
-So RBI says, take the loans of the bank on the last day of the previous year, the thirty-first of March, and correct them a little. That is the adjusted net bank credit, the ANBC. || ANBC = ADJUSTED NET BANK CREDIT
+So RBI says, take the bank's net loans on the thirty-first of March of the previous year and make the required adjustments, that is called adjusted net bank credit, or ANBC. || ANBC = ADJUSTED NET BANK CREDIT
 Some banks lend little, but they sign many guarantees. For them there is a second figure. It turns all these promises into an amount of loans, and its long name is the credit equivalent of off-balance sheet exposures. || CEOBSE = CREDIT EQUIVALENT OF OFF-BALANCE SHEET EXPOSURE
-You work out both, and take the higher one. So nobody can make himself small. || ANBC or CEOBSE, WHICHEVER IS HIGHER
+You work out both numbers and take whichever is higher, so no bank can shrink its target by using guarantees instead of loans. || ANBC or CEOBSE, WHICHEVER IS HIGHER
 And always from the thirty-first of March that is behind us, not the one that is coming. A target must stand still while you run towards it. || As on 31 March of the PRECEDING year
 A small sum. On the last thirty-first of March our bank had an ANBC of ten thousand crore. The other figure was eight thousand. How much must go to the priority sector this year? || ANBC 10,000 crore · CEOBSE 8,000 crore · target 40% || 12
 Four thousand crore. Forty per cent of ten thousand, because ten thousand is the higher one. || 10000 × 40 % = 4,000 crore
 ## Our forty rupees
 Now let us see what happens inside the forty. Forty per cent, that is the target for every Indian commercial bank, and for a foreign bank with twenty or more branches. || 40%: domestic commercial banks · foreign banks with 20 or more branches
 But a clever bank could give all forty to exporters, and Ratan would stand outside again. So there are smaller targets inside. Eighteen of the hundred for agriculture. || AGRICULTURE: 18%
-And inside these eighteen, fourteen for farmers who are people and not companies. Non-corporate farmers. || inside it: NON-CORPORATE FARMERS 14%
+Inside that eighteen per cent, fourteen per cent must go to non-corporate farmers, meaning individual farmers, not companies. || inside it: NON-CORPORATE FARMERS 14%
 And inside the fourteen, ten for the small and marginal farmers, who have only a little land. || inside that: SMALL AND MARGINAL FARMERS 10%
 Think of three steel boxes that fit into each other. You never put them side by side. Eighteen, with fourteen in it, with ten in it. The bank gives eighteen in all, and not forty-two. || 18 ⊃ 14 ⊃ 10: never add them
 Then, seven and a half for micro enterprises, the smallest businesses. And twelve for the weaker sections. The twelve were ten in older books. || MICRO ENTERPRISES 7.5% · WEAKER SECTIONS 12% (old: 10%)
@@ -71,8 +71,8 @@ Yes, ten per cent, like an Indian bank. From twenty branches on, it is treated l
 A target on paper has not yet sown any field. So how does Anusuya find the farmers? She goes where they already meet, to their co-operative society and their producer company. || Agriculture: work with farmers' co-operatives, producer organisations, SHGs
 For small shops she has a loan that looks at the money going in and out each day, and not at a thick balance sheet that nobody there has. || MSME: loans based on cash flow · guarantee cover · bill discounting
 And for the poorest you need people who go to them. Somebody who explains a passbook. A simple account form. A local helper with a small machine, the business correspondent. || Weaker sections: financial literacy · simple KYC · SHGs · business correspondents
-The savings groups of the women, the self-help groups, have been linked with banks since nineteen ninety-two. NABARD began it. || SHG-BANK LINKAGE: NABARD, 1992
-What happens if a bank does not reach its target? It has to pay the missing money into a fund for villages, and gets only little interest on it. We will look at that closely in a later class. || Shortfall → money into funds such as RIDF, at low interest
+Alongside them, women's self-help groups have been linked with banks since nineteen ninety-two under a programme started by NABARD. || SHG-BANK LINKAGE: NABARD, 1992
+What happens if a bank does not reach its target? It has to put the shortfall into a rural development fund, where it earns very low interest. We will look at that closely in a later class. || Shortfall → money into funds such as RIDF, at low interest
 ## Jaisalmer, Maharani Gramin Bank
 Out of the green, into the sand. In Jaisalmer stands Maharani Gramin Bank, a regional rural bank. Kamla checks a yearly report there, and Altaf has written it. || Maharani Gramin Bank, Jaisalmer: a REGIONAL RURAL BANK
 He starts with the sentence, our target is sixty per cent. What must stand there? || "Our target is 60%" || 6

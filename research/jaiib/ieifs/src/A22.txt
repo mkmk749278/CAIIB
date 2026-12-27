@@ -23,10 +23,10 @@ When those fifteen years ended, it made a larger list, the Sustainable Developme
 What is new about it? The old list was mainly for poor countries. This one is for all, for America just as for India. || MDGs: mainly poor countries · SDGs: ALL countries
 You must know some of the seventeen by number. We walk through one day of Rani, the girl with the bricks. In the morning. Is there money in the house? One, no poverty. Is there something to eat? Two, no hunger. || 1 NO POVERTY · 2 ZERO HUNGER
 Is she healthy? Three. Then to school. Four. And there a girl counts as much as a boy. Five. || 3 HEALTH · 4 EDUCATION · 5 GENDER EQUALITY
-At noon she is thirsty. Clean water, six. By the way, what spoils the water in the ground most of all is sewage that nobody has cleaned. || 6 CLEAN WATER AND SANITATION · groundwater: untreated SEWAGE is a major cause
+At noon she is thirsty, so clean water is six. And remember this exam point: untreated sewage is the main thing that spoils our groundwater. || 6 CLEAN WATER AND SANITATION · groundwater: untreated SEWAGE is a major cause
 In the afternoon her father works. Clean energy for the machine, seven. Decent work, eight. The factory and the road, nine. || 7 CLEAN ENERGY · 8 DECENT WORK and growth · 9 INDUSTRY, innovation, infrastructure
 Ten, that the gap between rich and poor gets smaller. Eleven, a good town. Twelve, buy only what you need, and throw away less. || 10 REDUCED INEQUALITIES · 11 SUSTAINABLE CITIES · 12 RESPONSIBLE CONSUMPTION
-Now she looks out of the window. The sky, the river, the forest. Thirteen, fourteen, fifteen. || 13 CLIMATE ACTION · 14 LIFE BELOW WATER · 15 LIFE ON LAND
+Now she looks out of the window. Climate in the sky is thirteen, life in the water is fourteen, and life on land is fifteen. || 13 CLIMATE ACTION · 14 LIFE BELOW WATER · 15 LIFE ON LAND
 And in the evening she wants to sleep in peace. Sixteen, peace and justice. And because nobody can do all this alone, seventeen, partnerships. || 16 PEACE, JUSTICE · 17 PARTNERSHIPS
 If you cannot keep all of them, keep three. One is poverty, thirteen is climate, seventeen is partnership. These are asked most. || Most asked: 1 · 13 · 17
 Once there was a question about a competition for students, to replace plastic that is used only once. It belongs to twelve. || PLASTIC HACKATHON 2021: India free of single-use plastic → goal 12
@@ -52,7 +52,7 @@ If a country has saved more than it promised, it can sell the rest to another on
 And how much is needed for one and a half degrees? By twenty thirty, the world would have to cut its carbon output by almost half compared to twenty ten. || For 1.5°C: CO2 down 45% by 2030, against 2010
 After that came the meeting in Glasgow, in twenty twenty-one. The goal there was that in the middle of the century, nothing more is added to the blanket. || COP26, GLASGOW, 2021: net zero for the world by mid-century (2050) · protect people · finance · work together
 Net zero for the world by twenty fifty. India said for itself, by twenty seventy. || India: NET ZERO by 2070
-And in Glasgow, India and Britain also started the solar grid that you know from the bridge. Say the name once with me. One Sun, One World, One Grid. || OSOWOG = ONE SUN ONE WORLD ONE GRID · with the UK at COP26 · solar power across borders
+And in Glasgow, India and Britain also started the solar grid that you know from the bridge. It is called One Sun, One World, One Grid, or OSOWOG for short. || OSOWOG = ONE SUN ONE WORLD ONE GRID · with the UK at COP26 · solar power across borders
 A country made its Paris promise in twenty twenty. By when must it make a new one, and may it promise less? || A promise from 2020: when is the next? May it be weaker? || 8
 By twenty twenty-five, and it must be stronger. || Every 5 years · always stronger
 ## Money that looks at the smoke
@@ -61,8 +61,8 @@ But there are people who do not want to put their money into every company. They
 Nature is the E, environmental. People are the S, social. And the third one is G. What might the G stand for? || E = ENVIRONMENTAL · S = SOCIAL · G = ? || 6
 Governance. How a company is led, honestly or not. || G = GOVERNANCE
 ESG, then. In the exam, green and growth often appear as trick options. Neither of them is right. || ESG: NOT "green", NOT "growth"
-Whoever invests like this is called a socially responsible investor. || SOCIALLY RESPONSIBLE INVESTORS use ESG to choose
-A company that needs money for something clean can issue a green bond. It is a loan like any other, but the money may only be used for something green. || GREEN DEBT SECURITIES (SEBI): money only for green projects
+And anyone who picks companies using these ESG checks is called a socially responsible investor. || SOCIALLY RESPONSIBLE INVESTORS use ESG to choose
+A company that needs money for something clean can issue a green bond. Investors lend it money just like in a normal bond, but the company may spend that money only on green projects. || GREEN DEBT SECURITIES (SEBI): money only for green projects
 And green is not only sun and wind. Clean water belongs to it, waste, forest, farming that protects the soil, and protection against floods. || Renewable energy · WATER and WASTE · FORESTRY, land use, farming · ADAPTATION · biodiversity
 Mythili thinks about the new kiln. Half the coal, half the smoke. She writes in the margin, seven, and thirteen. Do you know why? || The new kiln: goals 7 and 13. Why? || 8
 Seven is clean energy, and thirteen is the climate. || 7 CLEAN ENERGY · 13 CLIMATE ACTION

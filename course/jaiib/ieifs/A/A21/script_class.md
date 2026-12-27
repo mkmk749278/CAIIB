@@ -32,7 +32,7 @@ N005 · Imran makes bicycles in Itarsi, and wants to sell them to a country in A
 
 > 1 C: "Duty: 10% for one country, 40% for another"
 
-N006 · So that such things do not happen, countries have agreed on rules. Since nineteen forty-eight there was an agreement for goods, GATT. It was a treaty, not a house.
+N006 · So that such things do not happen, countries have agreed on rules. Since nineteen forty-eight there was an agreement for goods called GATT. It was only a treaty on paper, not a permanent organisation with its own headquarters.
 
 > 1 C: "GATT, 1948: General Agreement on Tariffs and Trade"
 
@@ -52,7 +52,7 @@ N010 · If two countries have a dispute, there are judges to settle it. It also 
 
 > 1 C: "Settles DISPUTES · reviews trade POLICIES · helps DEVELOPING countries"
 
-N011 · Does it lend money? No. No loan, no rescue, no guarantee. You know who does that, the twin sisters in Washington.
+N011 · Does it lend money? No loans, no rescue funds, and no guarantees. That is the job of the twin sisters in Washington, the IMF and the World Bank.
 
 > 1 C: "It gives NO loans, no rescue, no guarantees"
 
@@ -68,7 +68,7 @@ N014 · There is also one for farming, one for the health of plants and animals,
 
 > 1 C: "AGRICULTURE · SPS (health of plants, animals, food) · textiles (Multi-Fibre) · India signed all"
 
-N015 · Every two years or so the ministers meet. One of these meetings was in Africa, in Nairobi, in twenty fifteen. It has come up in the exam.
+N015 · Every two years or so the ministers of all member countries meet. One meeting that has come up in the exam was held in Nairobi, in Africa, in twenty fifteen.
 
 > 1 C: "Tenth Ministerial Conference: NAIROBI, December 2015"
 
@@ -164,7 +164,7 @@ N037 · Who is not in it? Japan and China. Exam papers put them in the options v
 
 > 1 C: "NOT members: JAPAN, CHINA, Afghanistan"
 
-N038 · And far away, in South America, a few countries have a common market, Mercosur. The question is only, where is it?
+N038 · And far away, in South America, a few countries share a common market called Mercosur. For the exam, the main thing to remember is simply where it is.
 
 > 1 C: "MERCOSUR (1991): Argentina, Brazil, Paraguay, Uruguay · SOUTH AMERICA"
 
@@ -194,7 +194,7 @@ N044 · India looks more to the east for this. In nineteen ninety-two it was cal
 
 > 1 C: "LOOK EAST, 1992 → ACT EAST, November 2014"
 
-N045 · What else are the clubs talking about at the moment? You know most of it from Mr Upadhyay. Duties go up again. Firms look for a second country beside China.
+N045 · Besides trade strategy, what else are these global clubs talking about today? As you heard earlier, import duties are rising again, and companies are looking for a second country beside China to make their goods.
 
 > 1 C: "Today's issues: PROTECTIONISM · China plus one"
 
@@ -220,7 +220,7 @@ N050 · The first is a complaint about an unfair duty, and it is addressed to th
 
 > 1 C: "A complaint about a duty, addressed to the IMF: where should it go?" · H: 6 s
 
-N051 · To the WTO. In truth, his government has to send it.
+N051 · To the WTO. And in truth, a private exporter cannot go there directly, his country's government has to file the complaint.
 
 > 1 C: "WTO: member governments bring the case"
 

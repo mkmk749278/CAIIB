@@ -26,7 +26,7 @@ N004 · The three are the cash reserve ratio, CRR. The eighteen are the statutor
 
 > 1 C: "CASH RESERVE RATIO (CRR) 3% · STATUTORY LIQUIDITY RATIO (SLR) 18%"
 
-N005 · They look like twins, and the exam lives from that. So first each one alone, and then both side by side.
+N005 · They look like twins, and the exam loves to test the differences between them. So first each one alone, and then both side by side.
 
 > 1 C: "1. Of what? 2. CRR 3. SLR 4. Side by side"
 
@@ -82,7 +82,7 @@ N017 · And what is the use of it? If the Reserve Bank asks for more, banks can 
 
 > 1 C: "PURPOSE: controls LIQUIDITY and money supply · safety"
 
-N018 · In June twenty twenty-five the ratio was four per cent. Then it came down in four small steps, and since the end of November twenty twenty-five it is three.
+N018 · In June twenty twenty-five the ratio was four per cent. Then it was cut in four steps of a quarter per cent each, so since the end of November twenty twenty-five it stands at three per cent.
 
 > 1 C: "June 2025: 4% → 3.75 → 3.5 → 3.25 → 3% (29 Nov 2025)"
 
@@ -136,7 +136,7 @@ N030 · Three things count. Cash, gold, and government bonds that are not pledge
 
 > 1 C: "CASH · GOLD · unencumbered GOVERNMENT SECURITIES"
 
-N031 · Not pledged, the law calls it unencumbered. A bond that is with somebody else as security cannot help us in need.
+N031 · In law, a bond that is not pledged anywhere is called unencumbered. If it is already pledged as security, it cannot help us in an emergency.
 
 > 1 C: "UNENCUMBERED = not pledged"
 
@@ -198,7 +198,7 @@ N045 · In what form? Left only cash. Right cash, gold or bonds.
 
 > 1 C: "CASH only ↔ CASH, GOLD, SECURITIES"
 
-N046 · Does it earn? Left no. Right yes.
+N046 · Does it earn interest? On the left, CRR earns nothing; on the right, SLR does earn interest.
 
 > 1 C: "NO interest ↔ EARNS interest"
 
@@ -268,7 +268,7 @@ N062 · And on one single day at least?
 
 > 1 C: "One day: 90% of 150 = ?" · H: 12 s
 
-N063 · A hundred and thirty-five crore.
+N063 · Ninety per cent of a hundred and fifty crore, which is a hundred and thirty-five crore.
 
 > 1 C: "Rs 135 CRORE"
 

@@ -134,11 +134,11 @@ N029 · An economist called Thorstein Veblen described this. He called it conspi
 
 > 1 C: "THORSTEIN VEBLEN: CONSPICUOUS CONSUMPTION"
 
-N030 · And the third is a fear. Gold goes up today, and everybody thinks that it will go up even more tomorrow. So they run and buy.
+N030 · And the third is expectation of future prices. Gold goes up today, and everybody fears it will rise even more tomorrow, so they rush to buy more now.
 
 > 1 C: "EXPECTATION of a further rise: buy now"
 
-N031 · One more word, the snob effect. The lady sees that her neighbour has the same bag, and she does not like hers any more. The more people have it, the less she wants it.
+N031 · One related term to keep separate is the snob effect. Here the lady sees that her neighbour has the same bag and stops wanting it, the more people own it, the less she wants it.
 
 > 1 C: "SNOB EFFECT: demand falls because MANY others have it"
 
@@ -164,7 +164,7 @@ N036 · Now comes the point where most people lose marks. Guddi lowers her price
 
 > 1 C: "Own price changes → MOVEMENT ALONG the curve"
 
-N037 · Only one thing makes her walk on the line, the price of the mango itself. If it falls and more is sold, this is called extension. If it rises, contraction.
+N037 · Only one thing makes her walk on the line, the price of the mango itself. If the price falls and more is sold, this is called extension of demand. If the price rises and less is sold, it is called contraction.
 
 > 1 C: "Price down → EXTENSION · price up → CONTRACTION"
 
@@ -218,7 +218,7 @@ N049 · The answer is a number, the elasticity. You ask, by how many per cent di
 
 > 1 C: "PRICE ELASTICITY = % change in QUANTITY ÷ % change in PRICE"
 
-N050 · Yesterday the price went up by ten per cent, from a hundred to a hundred and ten. The quantity fell by twenty per cent, from fifty kilos to forty. Twenty by ten is two.
+N050 · Yesterday the price went up by ten per cent, from a hundred to a hundred and ten, and the quantity fell by twenty per cent, from fifty kilos to forty. For price elasticity we ignore the minus sign, so twenty divided by ten is two.
 
 > 1 C: "Price 100 → 110 = +10% · quantity 50 → 40 = −20% · 20 ÷ 10 = 2"
 
@@ -230,7 +230,7 @@ N052 · And salt? If salt doubles in price, you still put it into the dal. The q
 
 > 1 C: "Less than 1 = INELASTIC, e.g. salt"
 
-N053 · What does that mean for the cash in Guddi's box? When demand is elastic, lowering the price brings in more money; with inelastic salt, it works the other way round.
+N053 · What does that mean for the cash in Guddi's box? When demand is elastic, cutting the price sells so much more that total revenue rises; when demand is inelastic like salt, cutting the price only reduces total revenue.
 
 > 1 C: "ELASTIC: price down → total income UP · INELASTIC: price up → total income UP"
 

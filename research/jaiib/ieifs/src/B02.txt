@@ -40,15 +40,15 @@ This is a Giffen good. It is a cheap staple food for the very poor, and there is
 Shirts, a meal in a restaurant, these are never Giffen goods. || NOT Giffen: clothes, restaurant meals
 The second is vain. A handbag for three lakh rupees. If it cost three hundred, the lady would not want it. She buys the price, and not the bag. || VEBLEN GOOD: a luxury bought as a STATUS SYMBOL
 An economist called Thorstein Veblen described this. He called it conspicuous consumption, that means, buying so that others see it. || THORSTEIN VEBLEN: CONSPICUOUS CONSUMPTION
-And the third is a fear. Gold goes up today, and everybody thinks that it will go up even more tomorrow. So they run and buy. || EXPECTATION of a further rise: buy now
-One more word, the snob effect. The lady sees that her neighbour has the same bag, and she does not like hers any more. The more people have it, the less she wants it. || SNOB EFFECT: demand falls because MANY others have it
+And the third is expectation of future prices. Gold goes up today, and everybody fears it will rise even more tomorrow, so they rush to buy more now. || EXPECTATION of a further rise: buy now
+One related term to keep separate is the snob effect. Here the lady sees that her neighbour has the same bag and stops wanting it, the more people own it, the less she wants it. || SNOB EFFECT: demand falls because MANY others have it
 So Giffen is for the poor, and Veblen is for the rich. Both break the same law. Which law is that? || Giffen and Veblen break which law? || 6
 The law of demand. || LAW OF DEMAND
 A watch for nine lakh rupees sells better after its price was raised. Giffen or Veblen? || A Rs 9 lakh watch sells better at a higher price: Giffen or Veblen? || 6
 Veblen. People buy it to show it. || VEBLEN
 ## To walk on the line, or to move it
 Now comes the point where most people lose marks. Guddi lowers her price from sixty to forty, and sells more. She walks down on her own line. || Own price changes → MOVEMENT ALONG the curve
-Only one thing makes her walk on the line, the price of the mango itself. If it falls and more is sold, this is called extension. If it rises, contraction. || Price down → EXTENSION · price up → CONTRACTION
+Only one thing makes her walk on the line, the price of the mango itself. If the price falls and more is sold, this is called extension of demand. If the price rises and less is sold, it is called contraction. || Price down → EXTENSION · price up → CONTRACTION
 But then a doctor says on television that mangoes are good for the heart. The price is the same, and still she sells twice as much. The whole line has moved to the right. || Something ELSE changes → the whole curve SHIFTS
 What can move the line? Income first. If people earn more, they buy more fruit. || SHIFT: 1. INCOME
 Is it so with everything? No. The coarse rice of the poor family. If they earn more, they buy less of it, and take a better one. Such a thing is called inferior. || NORMAL good: income up → demand up · INFERIOR good: income up → demand DOWN
@@ -62,10 +62,10 @@ It falls. The line moves to the left. || Shifts LEFT
 ## How strongly do they react?
 Guddi asks a very sensible question. If I raise my price, how many customers will I lose? || How strongly do buyers react?
 The answer is a number, the elasticity. You ask, by how many per cent did the quantity change, and by how many per cent the price? And divide the first by the second. || PRICE ELASTICITY = % change in QUANTITY ÷ % change in PRICE
-Yesterday the price went up by ten per cent, from a hundred to a hundred and ten. The quantity fell by twenty per cent, from fifty kilos to forty. Twenty by ten is two. || Price 100 → 110 = +10% · quantity 50 → 40 = −20% · 20 ÷ 10 = 2
+Yesterday the price went up by ten per cent, from a hundred to a hundred and ten, and the quantity fell by twenty per cent, from fifty kilos to forty. For price elasticity we ignore the minus sign, so twenty divided by ten is two. || Price 100 → 110 = +10% · quantity 50 → 40 = −20% · 20 ÷ 10 = 2
 Two is more than one. The customers react strongly, the demand is elastic, like a rubber band. || More than 1 = ELASTIC (strong reaction)
 And salt? If salt doubles in price, you still put it into the dal. The quantity hardly moves. This is less than one, inelastic. || Less than 1 = INELASTIC, e.g. salt
-What does that mean for the cash in Guddi's box? When demand is elastic, lowering the price brings in more money; with inelastic salt, it works the other way round. || ELASTIC: price down → total income UP · INELASTIC: price up → total income UP
+What does that mean for the cash in Guddi's box? When demand is elastic, cutting the price sells so much more that total revenue rises; when demand is inelastic like salt, cutting the price only reduces total revenue. || ELASTIC: price down → total income UP · INELASTIC: price up → total income UP
 Now you. The price of umbrellas falls by ten per cent, and four per cent more are sold. How large is the elasticity, and what kind is it? || Price −10%, quantity +4%: elasticity? Which kind? || 12
 Four divided by ten is zero point four. Less than one, so it is inelastic. || 4 ÷ 10 = 0.4 → INELASTIC
 Price elasticity has two close cousins. First, income elasticity, where you use income instead of price: above zero means a normal good, and below zero means an inferior good. || INCOME ELASTICITY: positive = NORMAL · above 1 = luxury · negative = INFERIOR

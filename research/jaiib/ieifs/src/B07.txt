@@ -35,7 +35,7 @@ And the largest by far is manufactured products, what the factories make, at abo
 The wagon also has a new base year. It was twenty eleven to twelve. Since June twenty twenty-six it is twenty twenty-two to twenty-three. || WPI base: 2022-23, since June 2026 (old: 2011-12)
 This one comes out every month, too. || WPI: MONTHLY
 Alongside the new WPI, something new was also introduced: the Producer Price Index. It tracks what producers receive and what they pay for their materials, and there is even a separate index covering seven services. || PRODUCER PRICE INDEX (PPI), new in 2026: output · input · 7 services
-What the makers pay is measured with taxes and transport, because they really pay that. || INPUT PPI: at PURCHASER'S PRICE
+When measuring what producers pay for inputs, taxes and transport are included, because those are real costs they actually bear. || INPUT PPI: at PURCHASER'S PRICE
 What weighs most in the family's bag, and what weighs most in the wagon? || Heaviest in CPI? In WPI? || 9
 Food in the bag. Factory goods in the wagon. || CPI: FOOD · WPI: MANUFACTURED PRODUCTS
 Diesel for lorries jumps, and also steel, but bread and rent do not move. Which index feels it first? || Diesel and steel jump: which index first? || 7
@@ -43,11 +43,11 @@ The WPI. || WPI
 And who publishes the CPI? || Who publishes the CPI? || 6
 The National Statistical Office. || NSO, MoSPI
 ## No bag at all
-Both bags have a hole. No family buys a bridge, and no trader a tank. So a lot of what the country makes is in no bag. || What no bag shows: bridges, machines, government services
+Both bags still miss a lot. No family buys a bridge, and no trader buys a tank, so huge parts of what India produces never enter either bag. || What no bag shows: bridges, machines, government services
 The third way takes everything that India makes in a year. You count it twice. Once with this year's prices, that is the nominal GDP. || NOMINAL GDP: at this year's prices
 And once with the prices of the base year, as if nothing had become dearer. That is the real GDP. || REAL GDP: at base-year prices
 Now divide the first by the second, times a hundred. What comes out is only the price part. This is the GDP deflator. || GDP DEFLATOR = NOMINAL GDP ÷ REAL GDP × 100
-Nominal twelve hundred, real one thousand. Twelve hundred by one thousand times a hundred is a hundred and twenty. || 1,200 ÷ 1,000 × 100 = 120
+Suppose nominal GDP is twelve hundred and real GDP is one thousand. Divide twelve hundred by one thousand and multiply by a hundred, and you get one hundred and twenty. || 1,200 ÷ 1,000 × 100 = 120
 In the base year it was a hundred. So prices are twenty per cent higher than then. || 120 → prices 20% above the base year
 What we buy from abroad is not in it, because India did not make it. || Deflator: all DOMESTIC output, NO imports
 And because the GDP is counted every three months, this number comes every three months too, not every month. || DEFLATOR: QUARTERLY and yearly
@@ -61,7 +61,7 @@ The difference is six point six. Divide it by the old number, one hundred and ei
 Now try one alone. The index goes from two hundred to two hundred and ten. || Index 200 → 210
 What is the inflation? || Inflation? || 12
 Ten by two hundred, five per cent. || 5%
-The second kind goes backwards. In December the index was one hundred and eighty-nine. That was nought point one per cent less than in November. What was it in November? || December 189 = 0.1% LESS than November. November?
+The second kind goes backwards. In December the index was one hundred and eighty-nine. That was zero point one per cent less than in November. What was it in November? || December 189 = 0.1% LESS than November. November?
 Many students wrongly subtract from one hundred and eighty-nine, but remember, November was the larger number. Since December is zero point one per cent lower, December is ninety-nine point nine per cent of November. || 189 = 99.9% of November
 So divide one hundred and eighty-nine by zero point nine nine nine, and you get one hundred and eighty-nine point one nine. || 189 ÷ 0.999 = 189.19
 ## The number to defend

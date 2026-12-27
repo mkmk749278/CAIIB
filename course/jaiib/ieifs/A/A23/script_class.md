@@ -48,7 +48,7 @@ N009 · What does it mean, less for each rupee? If Bhuri Bai makes twice as many
 
 > 1 C: "INTENSITY = carbon per rupee of GDP: growth goes on, each rupee gets cleaner"
 
-N010 · In older books you find thirty-three to thirty-five per cent for this, and forty for clean power. That was the first promise, from twenty fifteen.
+N010 · In older books you may still see thirty-three to thirty-five per cent for cutting carbon per rupee, and forty per cent for clean power. Those were our older targets from twenty fifteen.
 
 > 1 C: "Old promise (2015): 33 to 35% intensity · 40% non-fossil capacity"
 
@@ -78,7 +78,7 @@ N016 · In twenty eighteen India had fifty-seven. The last time, it was seventy-
 
 > 1 C: "57 (2018) → 66 (2020-21) → 71 (2023-24)"
 
-N017 · Two offices with long names also come up in the paper. One is in the finance ministry, and it thinks about money for the climate. CCFU.
+N017 · Two offices with long names also come up in the paper. One is in the finance ministry, and it thinks about money for the climate, the Climate Change Finance Unit, or CCFU.
 
 > 1 C: "CCFU = CLIMATE CHANGE FINANCE UNIT, Ministry of Finance"
 
@@ -86,7 +86,7 @@ N018 · The other is at RBI. It asks what a flood does to a bank, if all its bor
 
 > 1 C: "SUSTAINABLE FINANCE GROUP (SFG): RBI, Department of Regulation, since May 2021"
 
-N019 · And by the way, we help one of these goals ourselves every morning when we open our branch. If a woman has an account and can save, she is less poor. That is goal one.
+N019 · And remember, our own branch work connects to these goals too. Every morning when we help a woman open a savings account, we support goal one, reducing poverty.
 
 > 1 C: "FINANCIAL INCLUSION → SDG 1, NO POVERTY"
 
@@ -192,7 +192,7 @@ N043 · There are two traps in it. If the paper gives you five years, take only 
 
 > 1 C: "Trap 1: only the LAST 3 years · Trap 2: a loss counts as MINUS"
 
-N044 · Now you. Profits of six, eight, nine, eleven and ten lakh rupees, in this order.
+N044 · Now you try one. Suppose from oldest year to latest, the profits are six, eight, nine, eleven, and ten lakh rupees.
 
 > 1 C: "Profits, 5 years: 6 · 8 · 9 · 11 · 10 lakh"
 
@@ -212,7 +212,7 @@ N048 · What do you get?
 
 > 1 C: "CSR = ?" · H: 20 s
 
-N049 · A hundred less a hundred is nothing, and three hundred is left. By three, a hundred. Two per cent, two lakh rupees.
+N049 · A hundred minus the loss of a hundred is zero, leaving three hundred lakh. Divided by three gives an average of a hundred lakh, and two per cent of that is two lakh rupees.
 
 > 1 C: "300 ÷ 3 = 100 lakh · 2% = Rs 2 LAKH"
 

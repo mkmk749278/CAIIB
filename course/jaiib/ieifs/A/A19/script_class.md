@@ -82,7 +82,7 @@ N017 · The older way was a line in rupees. How much does a person need so that 
 
 > 1 C: "POVERTY LINE, RANGARAJAN 2014: Rs 972 (rural) · Rs 1,407 (urban) a month per person"
 
-N018 · Before him it was Tendulkar, with lower figures. His line for the village was eight hundred and sixteen.
+N018 · Before Rangarajan, the Tendulkar committee used lower cut-offs, setting the rural poverty line at eight hundred and sixteen rupees a month.
 
 > 1 C: "TENDULKAR: Rs 816 (rural) · Rs 1,000 (urban)"
 
@@ -150,11 +150,11 @@ N033 · The more it sags, the more unequal. And because nobody can say how much 
 
 > 1 C: "GINI COEFFICIENT: measures INEQUALITY"
 
-N034 · Zero is, all have the same. One is, a single person has everything.
+N034 · A score of zero means everyone has the same share, while one means a single person owns everything.
 
 > 1 C: "0 = perfect equality · 1 = complete inequality"
 
-N035 · So a small Gini is a good one. For what people spend, it has gone down in India, in the villages and also in the towns.
+N035 · So a lower Gini number means more equality, and in India, the Gini based on spending has gone down in both villages and towns.
 
 > 1 C: "Consumption, 2023-24: rural 0.237 · urban 0.284 (both lower than a year before)"
 
@@ -222,7 +222,7 @@ N050 · Anusuya asks Mythili to say what she would do, if she were the governmen
 
 > 1 C: "What reduces poverty and unemployment?"
 
-N051 · Mythili counts slowly on Rani's bricks. Factories that need many hands. Training. Roads in the villages. A bank account for each one.
+N051 · Mythili counts the steps slowly on Rani's bricks: labour-intensive factories, skill training, rural roads, and a bank account for every family.
 
 > 1 C: "Labour-intensive industry · skills · rural infrastructure · financial inclusion"
 
@@ -264,7 +264,7 @@ N060 · Was it all money that was handed out? No. A large part were loans and he
 
 > 1 C: "Not only cash: also loans and RBI liquidity"
 
-N061 · It stood on five pillars. Economy, infrastructure, system, people, demand.
+N061 · Atmanirbhar Bharat stood on five pillars: economy, infrastructure, system, people, and demand.
 
 > 1 C: "5 PILLARS: ECONOMY · INFRASTRUCTURE · SYSTEM · DEMOGRAPHY · DEMAND"
 

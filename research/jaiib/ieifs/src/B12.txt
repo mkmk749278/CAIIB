@@ -72,9 +72,9 @@ Because few bills are traded here. || UNDERDEVELOPED BILL MARKET
 Imagine a leaf floating in the water between the lower and upper steps, it moves up and down, yet stays inside the corridor. || The leaf = the CALL RATE
 The leaf is the rate at which banks lend to each other for one night, without security. You know it from last time, the call rate. || CALL RATE: banks lend to each other overnight
 The Reserve Bank wants the leaf to swim near the middle step. That is why there is a floor and a ceiling. || Goal: call rate near the REPO RATE
-If prices rise too fast, the committee moves all three steps up. Loans become costlier, and people buy less. Such a policy is called hawkish, like the hawk. || Prices too high → rates UP: HAWKISH
+If prices rise too fast, the committee moves all three steps up so loans become costlier and people buy less. Such a tough, inflation-fighting stance is called hawkish. || Prices too high → rates UP: HAWKISH
 Sometimes it also raises the cash reserve ratio, or sells bonds. These are tools of monetary policy as well. || other tools: CASH RESERVE RATIO · OMO sales
-If business is weak and people lose work, it moves them down. This is dovish, like the dove. || Weak business → rates DOWN: DOVISH
+If business is weak and people are losing jobs, it moves the steps down to support growth. This softer stance is called dovish. || Weak business → rates DOWN: DOVISH
 And watch what does not belong here. Income tax is the government's tool. The interest on your savings account is made by your bank. Neither is a policy rate. || NOT policy rates: INCOME TAX · savings and deposit rates · MCLR
 Growth has been weak for half a year and people lose their jobs. Should the rates go up or down? || Weak growth, fewer jobs: rates up or down? || 8
 Down. || DOWN
@@ -91,7 +91,7 @@ The marginal standing facility. || MSF
 The bank's net demand and time liabilities are eight thousand crore. How far may she go there below her SLR? || NDTL Rs 8,000 crore: 2% = ? || 12
 A hundred and sixty crore. || 8,000 × 2% = Rs 160 CRORE
 Take your calculator: she borrows a hundred crore for one night at six point two five per cent a year. Divide by three sixty-five, what does one night cost, roughly? || Rs 100 crore × 6.25% ÷ 365 = ? || 20
-About one lakh seventy-one thousand rupees. || 100 crore × 6.25 ÷ 100 ÷ 365 = Rs 1,71,233
+Six point two five crore divided by three hundred and sixty-five is about one lakh seventy-one thousand rupees. || 100 crore × 6.25 ÷ 100 ÷ 365 = Rs 1,71,233
 ## Five questions, the way the paper asks them
 Sit down on the dry step. First. What is the repo rate now? || 1. Repo rate? || 6
 Six per cent. || 6.00%

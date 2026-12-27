@@ -168,7 +168,7 @@ N038 · It is called narrow money, because it counts only what is quickly at han
 
 > 1 C: "M1 = NARROW MONEY"
 
-N039 · Look closely, one word has changed. In M zero it was currency in circulation. Here it is currency with the public. The notes in our vault are missing now.
+N039 · Look closely, one word has changed. In M zero we used currency in circulation. In M one we use currency with the public, so the notes sitting inside our bank vault are left out.
 
 > 1 C: "M0: currency IN CIRCULATION (with vault cash) · M1: currency WITH THE PUBLIC (without it)"
 
@@ -262,7 +262,7 @@ N061 · Ten and eighteen and five is thirty-three. Thirty-three thousand crore.
 
 > 1 C: "M3 = Rs 33,000 crore"
 
-N062 · Now you, with the same figures. How large is narrow money, M one?
+N062 · Now you try narrow money, M one, using the same list: ten thousand crore with the public, ten thousand demand deposits, eighteen thousand all bank deposits, and five thousand other deposits with the Reserve Bank. How large is M one?
 
 > 1 C: "Same figures: M1?" · H: 20 s
 

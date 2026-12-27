@@ -31,11 +31,11 @@ From the Contingency Fund. || CONTINGENCY FUND
 Now the first question. Must it be given back? If I pay income tax, the government never gives it back to me, and it has sold nothing for it. This is a revenue receipt. || REVENUE RECEIPT: no debt, no asset sold
 The larger part is tax. Some taxes you pay on what you earn, income tax, and a company pays corporation tax. These are direct. || DIRECT: INCOME TAX · CORPORATION TAX
 Others are hidden in the price. GST, customs at the port, excise on petrol. These are indirect. || INDIRECT: GST · CUSTOMS · UNION EXCISE
-This year, individuals actually pay more than companies: income tax is fourteen point seven lakh crore, and corporation tax is twelve point three. || Budget 2026-27: income tax 14.66 lakh crore · corporation tax 12.31 · GST 10.19
+In this budget, individuals actually pay more than companies: income tax is fourteen point seven lakh crore, and corporation tax is twelve point three. || Budget 2026-27: income tax 14.66 lakh crore · corporation tax 12.31 · GST 10.19
 The Centre cannot keep all the tax it collects. Forty-one per cent of the shared tax pool goes to the States, as recommended by the Sixteenth Finance Commission. || STATES get 41% of the divisible pool · 16th FINANCE COMMISSION
 The rest of the revenue is not tax. Interest that the States pay on their loans, and the profit of the Reserve Bank and of the government's companies. And grants from abroad, and fees. || NON-TAX REVENUE: INTEREST · DIVIDENDS AND PROFITS · fees · external grants
 Among these the profits are the largest. || Dividends and profits 3.91 of 6.66 lakh crore
-The exam likes to put a stranger among them. Interest, dividends, customs, grants from abroad. Which one is not non-tax revenue? || Interest · dividends · customs · external grants: which is NOT non-tax revenue? || 9
+The exam likes to put a stranger among them. Interest, dividends, customs, grants from abroad. Which one of these is actually a tax, not non-tax revenue? || Interest · dividends · customs · external grants: which is NOT non-tax revenue? || 9
 Customs. It is a tax. || CUSTOMS = tax
 Now the other way round. Corporation tax, GST cess, excise, receipts of the Union Territories. Which is not a tax? || Corporation tax · GST cess · excise · receipts of Union Territories: which is NOT tax? || 9
 The receipts of the Union Territories. || UNION TERRITORIES' receipts
@@ -77,7 +77,7 @@ The Appropriation Bill. || APPROPRIATION BILL
 ## What is gone
 Before we practise, two old budget practices are now gone. Nathu's father sold tea at the station for forty years, and he still asks when the railway budget comes, because it does not come separately any more. || The old RAILWAY BUDGET
 From nineteen twenty-four the railway had its own budget. It was only a custom, no law asked for it. Since twenty seventeen it is one part of the big one. || Separate since 1924 (a convention) → MERGED from 2017-18
-Before, the railway asked Parliament with sixteen demands, and now with one. || Demands for Grants of Railways: 16 → 1
+Before the merger, the railways sent Parliament sixteen separate Demands for Grants; now they send just one. || Demands for Grants of Railways: 16 → 1
 And a second thing is gone. Expenditure used to be split into Plan and Non-Plan. || PLAN and NON-PLAN expenditure
 Plan was for schemes, and Non-Plan was for what runs anyway, salaries and pensions. That sounds clean, but look at a school. The building was Plan, and that was good. The teacher was Non-Plan, and so he was called a waste. || School building = Plan · teacher's salary = Non-Plan
 A committee under Dr Rangarajan said, stop this. From twenty seventeen to eighteen it was stopped. Now there is only revenue and capital. || Advised by the C. RANGARAJAN committee (2011) · ABOLISHED from 2017-18
@@ -99,7 +99,7 @@ Forty-one per cent. || 41%
 Second. No tax without a law. Which article? || 2. No tax without law: Article? || 6
 Two hundred and sixty-five. || 265
 Third. When was the railway budget merged? || 3. Railway Budget merged from? || 6
-From twenty seventeen to eighteen. || 2017-18
+From the twenty seventeen to eighteen budget. || 2017-18
 Fourth. Salaries, pensions, a new airport, normal running of an office. Which one is not revenue expenditure? || 4. Salaries · pensions · new airport · running an office: NOT revenue? || 8
 The new airport. || NEW AIRPORT = capital
 Fifth. Which two capital receipts are no debt? || 5. Two NON-DEBT capital receipts? || 8

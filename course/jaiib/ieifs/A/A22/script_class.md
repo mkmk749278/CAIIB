@@ -70,7 +70,7 @@ N014 · Is she healthy? Three. Then to school. Four. And there a girl counts as 
 
 > 1 C: "3 HEALTH · 4 EDUCATION · 5 GENDER EQUALITY"
 
-N015 · At noon she is thirsty. Clean water, six. By the way, what spoils the water in the ground most of all is sewage that nobody has cleaned.
+N015 · At noon she is thirsty, so clean water is six. And remember this exam point: untreated sewage is the main thing that spoils our groundwater.
 
 > 1 C: "6 CLEAN WATER AND SANITATION · groundwater: untreated SEWAGE is a major cause"
 
@@ -82,7 +82,7 @@ N017 · Ten, that the gap between rich and poor gets smaller. Eleven, a good tow
 
 > 1 C: "10 REDUCED INEQUALITIES · 11 SUSTAINABLE CITIES · 12 RESPONSIBLE CONSUMPTION"
 
-N018 · Now she looks out of the window. The sky, the river, the forest. Thirteen, fourteen, fifteen.
+N018 · Now she looks out of the window. Climate in the sky is thirteen, life in the water is fourteen, and life on land is fifteen.
 
 > 1 C: "13 CLIMATE ACTION · 14 LIFE BELOW WATER · 15 LIFE ON LAND"
 
@@ -182,7 +182,7 @@ N041 · Net zero for the world by twenty fifty. India said for itself, by twenty
 
 > 1 C: "India: NET ZERO by 2070"
 
-N042 · And in Glasgow, India and Britain also started the solar grid that you know from the bridge. Say the name once with me. One Sun, One World, One Grid.
+N042 · And in Glasgow, India and Britain also started the solar grid that you know from the bridge. It is called One Sun, One World, One Grid, or OSOWOG for short.
 
 > 1 C: "OSOWOG = ONE SUN ONE WORLD ONE GRID · with the UK at COP26 · solar power across borders"
 
@@ -216,11 +216,11 @@ N049 · ESG, then. In the exam, green and growth often appear as trick options. 
 
 > 1 C: "ESG: NOT "green", NOT "growth""
 
-N050 · Whoever invests like this is called a socially responsible investor.
+N050 · And anyone who picks companies using these ESG checks is called a socially responsible investor.
 
 > 1 C: "SOCIALLY RESPONSIBLE INVESTORS use ESG to choose"
 
-N051 · A company that needs money for something clean can issue a green bond. It is a loan like any other, but the money may only be used for something green.
+N051 · A company that needs money for something clean can issue a green bond. Investors lend it money just like in a normal bond, but the company may spend that money only on green projects.
 
 > 1 C: "GREEN DEBT SECURITIES (SEBI): money only for green projects"
 

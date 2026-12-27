@@ -82,7 +82,7 @@ N017 · Nine hundred. The pensions stay outside.
 
 > 1 C: "900"
 
-N018 · To move from that income figure to GDP at market price, you add back depreciation, the wear and tear of machines, and add taxes minus subsidies; going the other way, you reverse each step.
+N018 · That income total is still net and at factor cost. To turn it into GDP at market price, add back depreciation and indirect taxes, and subtract subsidies.
 
 > 1 C: "+ depreciation + net indirect taxes → GDP at market price"
 
@@ -232,7 +232,7 @@ N053 · In the new series, our real GDP grew by seven point nine per cent from J
 
 > 1 C: "Q2 of 2026-27: real GDP 81.39 lakh crore, +7.9% · nominal 89.84 lakh crore, +12.5%"
 
-N054 · At today's prices it grew by twelve and a half. So how much of it was only price? Between four and five per cent.
+N054 · At today's prices it grew by twelve and a half per cent. Subtract seven point nine from twelve point five, and roughly four point six per cent was just price rise.
 
 > 1 C: "The gap between them is the PRICE rise"
 
@@ -270,7 +270,7 @@ N062 · To compare countries, you must take care of the prices. A haircut in Ita
 
 > 1 C: "Comparing countries: PURCHASING POWER PARITY (PPP)"
 
-N063 · In one kind of past question you match two lists. So here are the three pairs. The machines and buildings that a country has put up are called fixed capital formation. Divided by the GDP, it tells you how much of the product goes into them.
+N063 · Beyond those uses, the exam often asks you to match three ratios with what they show. First, fixed capital formation, the machines and buildings a country adds, divided by GDP tells you how much of our total output goes into building for the future.
 
 > 1 C: "GFCF ÷ GDP = share of output that goes into fixed capital (GFCF = gross fixed capital formation)"
 
@@ -278,7 +278,7 @@ N064 · Savings divided by fixed capital formation tells you how far we pay for 
 
 > 1 C: "SAVINGS ÷ GFCF = how far our own savings pay for investment"
 
-N065 · And the operating surplus, meaning the profit and surplus left for owners, divided by value added shows the owner's share of the cake.
+N065 · And operating surplus, basically the rent, interest, and profit left after paying workers, divided by value added shows the owners' share of the cake.
 
 > 1 C: "OPERATING SURPLUS ÷ GVA = share of capital and owners"
 
@@ -346,7 +346,7 @@ N080 · The taxes must go off, and the subsidies come on.
 
 > 1 C: "− INDIRECT TAXES + SUBSIDIES"
 
-N081 · From GVA at basic prices, with taxes on products and without subsidies on products. What do I get?
+N081 · If you start with GVA at basic prices, add taxes on products, and subtract subsidies on products, what do you get?
 
 > 1 C: "GVA at basic prices + product taxes − product subsidies = ?" · H: 8 s
 
