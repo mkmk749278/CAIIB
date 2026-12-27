@@ -1,0 +1,107 @@
+# B12 · "Three steps down to the river" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: B6.1 (monetary policy rates: repo, reverse repo, SDF, MSF, Bank Rate, LAF corridor).
+- Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module B · May / June 2027 · rules as on 31 December 2026". Policy rates of 4 December 2026.
+- Story: the bathing steps of the Narmada near Itarsi: Mythili, Deshraj, Anusuya; Vikas. Case: Hasdeo Commercial Bank, Korba: Ishwari, Pramod.
+- Greeting / goodbye: fresh for B12.
+===
+## Opening
+Careful, the lowest step is wet. We have come to the river, because these stairs explain the four numbers better than any table. || JAIIB Indian Economy & Indian Financial System · Module B · May / June 2027 · Rules as on 31 December 2026
+Five point seven five, six, and six point two five twice. I asked which of them our bank paid last night, when it needed money. It was six point two five. || Needed money overnight → 6.25%
+And if it had had too much? Then it would have received five point seven five. The six in the middle is the rate that the committee decides. || Too much money → 5.75% · the committee decides 6.00%
+Today we go up and down these three steps. Then we ask why one number appears twice, and what they are all good for. || 1. Repo 2. The lower step 3. The upper step 4. Bank Rate 5. What is it all for?
+## The middle step, the repo rate
+A bank needs money for a few days. It goes to the Reserve Bank and gives government bonds as security. || Bank → RBI: government bonds as SECURITY
+The interest that it pays for this is the repo rate. Since the fourth of December twenty twenty-six it is six per cent. || REPO RATE: RBI lends to banks against government securities · 6.00%
+Repo is short for repurchase. The bank sells the bond and promises to buy it back. || REPO = REPURCHASE agreement
+The other direction is called reverse repo. Now the bank gives its spare money to the Reserve Bank, and receives a bond for it. || REVERSE REPO: RBI TAKES money from banks
+So always look from the side of the Reserve Bank. Repo puts money into the market. Reverse repo takes money out. || REPO → money IN · REVERSE REPO → money OUT
+There is a fixed reverse repo rate, three point three five per cent. It is very old, and nobody goes there any more. You will see at once why. || FIXED REVERSE REPO RATE: 3.35%, hardly used now
+All of this together is called the liquidity adjustment facility, L-A-F. Liquidity means money that is ready to use. It began in two thousand. || LIQUIDITY ADJUSTMENT FACILITY (LAF), since 2000
+Vikas saw a question. The Reserve Bank lends to banks against government bonds. Which rate is that? || RBI lends against government bonds: which rate? || 7
+The repo rate. || REPO RATE
+Does a repo put money into the market, or take it out? || Repo: money in or out? || 6
+In. || IN
+Is the reverse repo rate higher or lower than the repo rate? || Reverse repo: higher or lower than repo? || 7
+Lower. An option that says higher is false. || LOWER
+## The lower step
+Now one step down, but hold on to the wall. Our bank has money left over at night, and nobody wants it. || Money left over at night
+It may leave it with the Reserve Bank until morning, for five point seven five per cent. This is the standing deposit facility, S-D-F. || STANDING DEPOSIT FACILITY (SDF): 5.75%
+What does the bank get as security? Nothing at all. It is the Reserve Bank, that is security enough. This is the difference from the reverse repo. || NO COLLATERAL ↔ reverse repo: with collateral
+So nobody will lend to another bank for less than five point seven five. Why should they? The Reserve Bank always pays that. || Nobody lends for less → the FLOOR
+That is why we call it the floor. It has been the floor since April twenty twenty-two. Before, the fixed reverse repo was the floor, and now you know why nobody goes there. || FLOOR since April 2022: SDF (old: fixed reverse repo)
+And one small rule. Money in this deposit counts for the SLR, but never for the CRR. These two come tomorrow. || SDF money counts for SLR, NOT for CRR
+Which rate is the floor today? || Floor: which rate? || 6
+The standing deposit facility. || SDF, 5.75%
+Does the bank get government bonds as security there? || SDF: with collateral? || 6
+No, there is no collateral. || NO COLLATERAL
+## The upper step
+And now up. It is late, a big customer has taken his money away, and the bank has no spare bonds. || Late, short of money, no spare bonds
+Then there is one last door, the marginal standing facility, M-S-F. It lends for one night, for six point two five per cent. || MARGINAL STANDING FACILITY (MSF): 6.25%, OVERNIGHT
+It costs more, so that nobody comes for fun. We call this a penal rate. || More expensive: a PENAL RATE
+What does the bank give, if it has no spare bonds? It has bonds that it must keep by law. Here it may use a part of those. || Bonds kept by law (SLR) may be used
+How much? Two per cent of its deposits, roughly. Exactly, it is two per cent of its net demand and time liabilities. || Up to 2% of NET DEMAND AND TIME LIABILITIES
+In a normal repo that is not allowed. There you need extra bonds. || NORMAL REPO: only EXTRA bonds
+And nobody will pay another bank more than six point two five, because this door is always open. So this is the ceiling. || CEILING: MSF
+Between floor and ceiling is the corridor. It is half a per cent high, with the repo rate exactly in the middle. || CORRIDOR: 5.75 — 6.00 — 6.25 · width 0.50%
+Which rate is the ceiling of the corridor? || Ceiling: which rate? || 6
+The marginal standing facility. || MSF, 6.25%
+For how long does a bank borrow there? || MSF: for how long? || 6
+For one night. || OVERNIGHT
+How much of its S-L-R may a bank use there? || MSF: how much of the SLR? || 7
+Two per cent of its net demand and time liabilities. || 2% of NDTL
+If the repo rate goes to six and a half, where are floor and ceiling? || Repo 6.50: floor? ceiling? || 11
+Six point two five, and six point seven five. || 6.25 · 6.75
+## Why is one number there twice?
+The second six point two five is the Bank Rate. It is the oldest of them all. || BANK RATE: 6.25%
+In old times a trader had a bill. That is a paper on which a buyer promises to pay in three months. The bank bought it from him, and the Reserve Bank bought it from the bank. || Trader → bank → RBI: a BILL is REDISCOUNTED
+The rate at which the Reserve Bank buys such bills is the Bank Rate. It is in section forty-nine of the Reserve Bank of India Act. || BANK RATE: RBI buys or rediscounts bills · SECTION 49, RBI ACT
+But in India few such bills are traded. So as a tool the Bank Rate has almost no effect. That is a past question. || Weak tool: the BILL MARKET is UNDERDEVELOPED
+What is it used for today? As a measure for penalties. If a bank keeps too little cash with the Reserve Bank, its fine is counted from the Bank Rate. || Today: basis for PENALTIES
+And it is always as high as the marginal standing facility. So you never have to learn two numbers. || BANK RATE = MSF rate
+In which section do you find the Bank Rate? || Bank Rate: section? || 6
+Section forty-nine of the Reserve Bank of India Act. || SECTION 49, RBI ACT
+Why is it a weak tool in India? || Bank Rate: why weak? || 8
+Because few bills are traded here. || UNDERDEVELOPED BILL MARKET
+## What is it all for?
+Look at the leaf in the water. It moves up and down, but it stays between the two steps. || The leaf = the CALL RATE
+The leaf is the rate at which banks lend to each other for one night, without security. You know it from last time, the call rate. || CALL RATE: banks lend to each other overnight
+The Reserve Bank wants the leaf to swim near the middle step. That is why there is a floor and a ceiling. || Goal: call rate near the REPO RATE
+If prices rise too fast, the committee moves all three steps up. Loans become costlier, and people buy less. Such a policy is called hawkish, like the hawk. || Prices too high → rates UP: HAWKISH
+If business is weak and people lose work, it moves them down. This is dovish, like the dove. || Weak business → rates DOWN: DOVISH
+And watch what does not belong here. Income tax is the government's tool. The interest on your savings account is made by your bank. Neither is a policy rate. || NOT policy rates: INCOME TAX · savings and deposit rates · MCLR
+Growth has been weak for half a year and people lose their jobs. Should the rates go up or down? || Weak growth, fewer jobs: rates up or down? || 8
+Down. || DOWN
+Repo rate, Bank Rate, income tax. Which one is not a tool of monetary policy? || Repo · Bank Rate · income tax: NOT monetary policy? || 7
+Income tax. || INCOME TAX
+What do we call a policy that puts prices first and keeps rates high? || Prices first, high rates: called? || 6
+Hawkish. || HAWKISH
+## Korba, Hasdeo Commercial Bank
+Now let us test the steps in another branch, at ten in the evening. In Korba, Ishwari closes the books at Hasdeo Commercial Bank, and Pramod counts. || Hasdeo Commercial Bank, Korba
+Forty crore are left over, and no bank wants them. Where does she put them, and at what rate? || Rs 40 crore left over: where? rate? || 9
+Into the standing deposit facility, at five point seven five. || SDF, 5.75%
+The next night she is short, and has only the bonds that the law wants. Which window is open? || Short, no spare bonds: which window? || 8
+The marginal standing facility. || MSF
+The bank's net demand and time liabilities are eight thousand crore. How far may she go there below her S-L-R? || NDTL Rs 8,000 crore: 2% = ? || 12
+A hundred and sixty crore. || 8,000 × 2% = Rs 160 CRORE
+She borrows a hundred crore for one night. What does it cost, roughly, at six point two five per cent? || Rs 100 crore × 6.25% ÷ 365 = ? || 20
+About one lakh seventy-one thousand rupees. || 100 crore × 6.25 ÷ 100 ÷ 365 = Rs 1,71,233
+## Five questions, the way the paper asks them
+Sit down on the dry step. First. What is the repo rate now? || 1. Repo rate? || 6
+Six per cent. || 6.00%
+Second. Which two rates are the same? || 2. Which two are equal? || 7
+The marginal standing facility and the Bank Rate. || MSF = BANK RATE = 6.25%
+Third. What was the floor before April twenty twenty-two? || 3. Floor before April 2022? || 8
+The fixed reverse repo rate. || FIXED REVERSE REPO
+Fourth. Who offers the money in a reverse repo, the bank or the Reserve Bank? || 4. Reverse repo: who gives money? || 7
+The bank. || THE BANK
+Fifth. How wide is the corridor? || 5. Width of the corridor? || 6
+Half a per cent, a quarter on each side. || 0.50% (50 basis points)
+## From memory
+Look at the stairs once more, and then turn round. What is on the three steps, from below? || M: THE STAIRS: 5.75 SDF, floor, no collateral → 6.00 REPO, RBI lends against bonds → 6.25 MSF, ceiling, overnight, 2% of NDTL → BANK RATE 6.25, section 49, bills, penalties → CALL RATE swims in between → HAWKISH up · DOVISH down || 14
+The standing deposit facility, the repo rate, and the marginal standing facility. || 5.75 · 6.00 · 6.25
+And the Bank Rate? || Bank Rate? || 6
+As high as the upper step. || = MSF
+Now you have heard two short names all afternoon, C-R-R and S-L-R. Vikas asks, if a bank receives a hundred rupees from me, how many may it lend? || CRR and SLR: of Rs 100, how much may a bank lend?
+How many must lie at the Reserve Bank, and how many must be in bonds? Deshraj, your slippers are swimming away. || How much cash? How much in bonds?

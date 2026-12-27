@@ -1,0 +1,110 @@
+# B15 · "Fifty-three out, thirty-six in" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: B6.3, B6.4 (fiscal policy, budget articles, deficits, FRBM Act, Finance Commission).
+- Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module B · May / June 2027 · rules as on 31 December 2026". Union Budget 2026-27.
+- Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Case: Wagh River Commercial Bank, Nadiad: Heena, Mukesh.
+- Greeting / goodbye: fresh for B15.
+===
+## Opening
+Deshraj has brought his household book, and it is not for laughing. In November he earned fifty and spent fifty-eight, because his Gauri is getting married. || JAIIB Indian Economy & Indian Financial System · Module B · May / June 2027 · Rules as on 31 December 2026
+The government of India writes such a book too. This year it wants to spend fifty-three and a half lakh crore, and it earns thirty-six and a half. || BUDGET 2026-27: spends Rs 53.5 lakh crore · earns Rs 36.5 lakh crore
+The gap is called the fiscal deficit. That was my first question. And yes, there is a law that sets a limit. That was the second. || GAP = FISCAL DEFICIT · LAW = FRBM ACT, 2003
+We look at what the government can do with its purse, which articles of the Constitution stand guard, how the gap is measured, and what the law says. || 1. Fiscal policy 2. The Constitution 3. Three deficits 4. The FRBM Act
+## The government's purse
+What the Reserve Bank does with rates, the government does with taxes and spending. This is fiscal policy. || FISCAL POLICY: the GOVERNMENT, by TAXES and SPENDING (and borrowing)
+It wants growth, work for all, calm prices, and a fair share for the poor. || GOALS: GROWTH · EMPLOYMENT · STABLE PRICES · FAIR DISTRIBUTION
+Watching the stock market is not among them. That is the job of SEBI. || TRAP: regulating the STOCK MARKET is NOT a goal
+The man behind this idea is Keynes. An option says Pigou. That is false. || JOHN MAYNARD KEYNES (not Pigou)
+Suppose business is weak, and shops are empty. The government builds a road, or takes less tax. So people have money and buy. || WEAK BUSINESS → spend MORE, tax LESS
+This is an expansionary policy. In the picture from the river, the I-S line moves to the right. || EXPANSIONARY · IS line → RIGHT
+If everything is too hot and prices run, it does the opposite. It spends less or takes more tax. This is contractionary, and the line moves to the left. || PRICES TOO HIGH → spend LESS, tax MORE: CONTRACTIONARY · IS line ← LEFT
+Some things work without any new law. If you earn more, you pay a higher rate of tax. In a bad year you pay less. || PROGRESSIVE INCOME TAX: works by itself
+These are automatic stabilisers. They soften the ups and downs. || AUTOMATIC STABILISERS
+There are two kinds of tax. Income tax is direct. You pay it yourself, and you cannot pass it on. || DIRECT TAX: income tax, company tax · cannot be passed on
+GST is indirect. The shopkeeper pays it in, but it is in your price. || INDIRECT TAX: GST, customs · passed on to the buyer
+And since April twenty twenty-six there is a new income tax act, that of twenty twenty-five. || INCOME-TAX ACT, 2025: in force from 1 April 2026
+Is regulating the stock market a goal of fiscal policy? || Stock market: goal of fiscal policy? || 6
+No. || NO
+In a slowdown, should the government raise taxes or cut them? || Slowdown: taxes up or down? || 6
+Cut them. || CUT TAXES, SPEND MORE
+Which way does the I-S line move if the government spends more? || Government spends more: IS line? || 7
+To the right. || RIGHT
+Which economist founded this idea, Keynes or Pigou? || Keynes or Pigou? || 6
+Keynes. || KEYNES
+## What the Constitution says
+The government may not simply take or spend. The Constitution has a door for every step, with a number on it. || CONSTITUTION: articles
+No tax without a law. This is article two sixty-five. || ARTICLE 265: NO TAX without LAW
+The budget is laid before Parliament every year. The Constitution calls it the annual financial statement, article one twelve. || ARTICLE 112: ANNUAL FINANCIAL STATEMENT = the BUDGET
+A money bill is defined in article one ten. It begins only in the Lok Sabha, and the Rajya Sabha can keep it for fourteen days at most. || ARTICLE 110: MONEY BILL · only LOK SABHA · Rajya Sabha 14 days
+All income goes into one large pot, the Consolidated Fund of India. Nothing leaves it without Parliament. Article two sixty-six. || ARTICLE 266: CONSOLIDATED FUND
+For a flood or an earthquake there is a small second pot, the Contingency Fund. Article two sixty-seven. || ARTICLE 267: CONTINGENCY FUND, for sudden needs
+And a part of the taxes goes to the States. How much, is proposed every five years by the Finance Commission, article two eighty. || ARTICLE 280: FINANCE COMMISSION, every 5 years
+The sixteenth was led by Arvind Panagariya. The States get forty-one per cent, the same as before. || 16TH: ARVIND PANAGARIYA · 2026 to 2031 · STATES 41%
+Which article speaks of the budget? || Budget: article? || 6
+Article one twelve. || 112
+Who proposes how the taxes are shared with the States? || Taxes shared with the States: who proposes? || 7
+The Finance Commission. || FINANCE COMMISSION, article 280
+How much of the shared taxes do the States get? || States' share? || 6
+Forty-one per cent. || 41%
+## Three gaps
+Now Deshraj's book again. There is more than one way to measure a gap, and the exam wants three. || THREE DEFICITS
+The first looks only at daily life. Salaries, interest, subsidies on one side. Taxes and fees on the other. If daily life costs more than daily income, this is the revenue deficit. || REVENUE DEFICIT = revenue expenditure − revenue receipts
+It is the worst kind, for nothing remains from it. As if you borrowed for vegetables. || Borrowing for DAILY costs
+The second takes everything. All spending, minus all that comes in without borrowing. This is the fiscal deficit. || FISCAL DEFICIT = total expenditure − all receipts EXCEPT borrowing
+So it shows how much the government must borrow in this year. || = what must be BORROWED
+And the third asks, how much of this gap comes from old debts? Take the interest away, and you have the primary deficit. || PRIMARY DEFICIT = fiscal deficit − INTEREST payments
+This year the fiscal deficit is planned at four point three per cent of the GDP. || 2026-27: FISCAL DEFICIT 4.3% of GDP
+Which deficit shows how much must be borrowed in the year? || Shows the borrowing of the year: which deficit? || 7
+The fiscal deficit. || FISCAL DEFICIT
+And what do you take away to get the primary deficit? || Primary = fiscal minus? || 6
+The interest payments. || INTEREST PAYMENTS
+Does a loan count as a receipt when we work out the fiscal deficit? || Fiscal deficit: does borrowing count as a receipt? || 7
+No. || NO
+## The law about the gap
+Every government likes to spend. So in two thousand three Parliament tied its own hands. || FISCAL RESPONSIBILITY AND BUDGET MANAGEMENT ACT, 2003
+The Fiscal Responsibility and Budget Management Act, F-R-B-M. It has been asked more than thirty times. || FRBM ACT: passed AUGUST 2003 · in force 5 JULY 2004
+What does it want? That today's people do not leave their debts to their children. That the economy is stable for long. And that the Reserve Bank is not disturbed in its work. || GOALS: FAIRNESS between generations · long-term STABILITY · free hand for monetary policy
+In numbers, the fiscal deficit should come down to three per cent of the GDP. || TARGET: FISCAL DEFICIT 3% of GDP
+And the government must be open. With the budget it lays three papers on the table. || THREE STATEMENTS with the budget
+One about the coming years, the medium term fiscal policy. One about its plan, the fiscal policy strategy. And one about the whole economy, the macro-economic framework. || MEDIUM-TERM FISCAL POLICY · FISCAL POLICY STRATEGY · MACRO-ECONOMIC FRAMEWORK
+Later N K Singh led a committee that looked at the law again. It said three things. || N K SINGH COMMITTEE, 2017
+First, look not only at one year, but at the whole mountain of debt. Forty per cent of the GDP for the centre, sixty together with the States. || 1. DEBT: CENTRE 40% · CENTRE + STATES 60% of GDP
+Second, in a war or a disaster the government may go off the path, but only by half a per cent. This is the escape clause. || 2. ESCAPE CLAUSE: up to 0.5% of GDP
+And third, independent experts should watch it, a fiscal council. This one has not been set up until today. || 3. FISCAL COUNCIL: recommended, NOT created
+In twenty eighteen the debt goal and the escape clause came into the law. || 2018: debt goal and escape clause in the ACT
+And where are we? The centre's debt is planned at fifty-five point six per cent this year. So the goal of forty is still far away. || TODAY: centre's debt 55.6% of GDP
+Which fiscal deficit does the law want? || FRBM: fiscal deficit target? || 6
+Three per cent of the GDP. || 3% of GDP
+Which committee proposed a goal for the debt and an escape clause? || Debt goal, escape clause: which committee? || 7
+The N K Singh Committee. || N K SINGH
+How many statements come with the budget under this law? || FRBM: how many statements? || 6
+Three. || THREE
+## Nadiad, Wagh River Commercial Bank
+Now let us test it with a small invented country. In Nadiad, Heena and Mukesh at Wagh River Commercial Bank have written its budget on a blackboard, and you calculate with them. || Wagh River Commercial Bank, Nadiad
+The country spends a thousand crore. Taxes and fees bring seven hundred. It sells an old factory for fifty. How high is the fiscal deficit? || Spends 1,000 · taxes and fees 700 · sale 50: fiscal deficit = ? || 16
+Two hundred and fifty crore. || 1,000 − 700 − 50 = Rs 250 CRORE
+A hundred and fifty of the spending is interest. How high is the primary deficit? || Interest 150: primary deficit = ? || 11
+A hundred crore. || 250 − 150 = Rs 100 CRORE
+Eight hundred of the thousand are daily costs. How high is the revenue deficit? || Daily costs 800, taxes and fees 700: revenue deficit = ? || 12
+A hundred crore. || 800 − 700 = Rs 100 CRORE
+Its GDP is five thousand crore. What per cent is the fiscal deficit, and is that within three per cent? || 250 ÷ 5,000 = ? || 15
+Five per cent. That is too much. || 5% → above 3%
+## Five questions, the way the paper asks them
+Deshraj has closed his book, and he looks relieved. First. In which year was the F-R-B-M Act passed? || 1. FRBM Act: year? || 6
+Two thousand three. || 2003
+Second. Which tax can the shopkeeper pass on, income tax or GST? || 2. Can be passed on: income tax or GST? || 6
+GST. || GST
+Third. Openness of the budget is a weakness of the law. Is that true? || 3. "Transparency is a limitation of the FRBM Act": true? || 7
+No, it is one of its goals. || NOT TRUE
+Fourth. How far may the government leave the path in an emergency? || 4. Escape clause: how much? || 7
+Half a per cent of the GDP. || 0.5% of GDP
+Fifth. Who carries out fiscal policy, the Reserve Bank or the government? || 5. Fiscal policy: who? || 6
+The government. || THE GOVERNMENT
+## From memory
+The book goes back into the drawer, and the pencil too. What are the three deficits? || M: FISCAL POLICY: taxes + spending, Keynes → ARTICLES: 265 tax, 112 budget, 110 money bill, 266 and 267 funds, 280 Finance Commission (41%) → DEFICITS: revenue, fiscal, primary → FRBM 2003: 3% deficit, 3 statements → N K SINGH: debt 40 / 60, escape 0.5%, fiscal council || 14
+Revenue, for daily life. Fiscal, for everything. And primary, without the interest. || REVENUE · FISCAL · PRIMARY
+And what does the law say about the deficit? || FRBM: deficit? || 6
+Three per cent of the GDP. || 3% of GDP
+All day long we said, per cent of the GDP. But what is counted in the GDP? The truck that brings flour, yes. The baker, yes. || GDP: what is counted?
+And the roti that Deshraj's wife makes at home every morning? Is it in the GDP? Ask her tomorrow, Deshraj, and please ask politely. || Is a home-made roti in the GDP?
