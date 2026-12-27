@@ -90,7 +90,7 @@ N019 · The Asian Development Bank is the oldest. It has been in Manila since ni
 
 > 1 C: "ADB = ASIAN DEVELOPMENT BANK: 1966 · MANILA · 69 members"
 
-N020 · Next, a young one, which builds only roads, lines and pipes. The Asian Infrastructure Investment Bank, in Beijing, since twenty sixteen.
+N020 · Next is a younger bank that funds infrastructure like roads, power lines, and pipes. That is the Asian Infrastructure Investment Bank, in Beijing, since twenty sixteen.
 
 > 1 C: "AIIB = ASIAN INFRASTRUCTURE INVESTMENT BANK: 2016 · BEIJING · 111 members"
 
@@ -110,7 +110,7 @@ N024 · And the last is a bank that you can never enter with your own money. It 
 
 > 1 C: "BIS = BANK FOR INTERNATIONAL SETTLEMENTS: 1930 · BASEL · the bank of CENTRAL BANKS"
 
-N025 · Its rules you know by the name of the town. When we talk of Basel three, for the capital of banks, it is from there.
+N025 · You will hear its rules called by the name of this town. When bankers talk about Basel three, for the capital of banks, it comes from here.
 
 > 1 C: "Home of the BASEL rules for bank capital"
 
@@ -144,7 +144,7 @@ N032 · The S came later. At the first meeting, in Russia in two thousand and ni
 
 > 1 C: "First summit 2009, Yekaterinburg: 4 countries · South Africa invited 2010"
 
-N033 · Since then it has grown to eleven. Egypt, Iran and the Emirates are in it now, and Indonesia was the last. In twenty twenty-six India held the chair.
+N033 · Since then it has grown to eleven members, with newer additions like Egypt, Iran, the Emirates, and most recently Indonesia. In twenty twenty-six India held the chair.
 
 > 1 C: "11 full members (Indonesia joined January 2025) · chair in 2026: INDIA"
 
@@ -160,7 +160,7 @@ N036 · This is the Asian Clearing Union. Nine central banks. Our neighbours are
 
 > 1 C: "9 MEMBERS: India, Bangladesh, Bhutan, Nepal, Pakistan, Sri Lanka, Maldives, Myanmar, Iran"
 
-N037 · Who is not in it? Japan and China. In the options they stand there very often.
+N037 · Who is not in it? Japan and China. Exam papers put them in the options very often.
 
 > 1 C: "NOT members: JAPAN, CHINA, Afghanistan"
 
@@ -168,7 +168,7 @@ N038 · And far away, in South America, a few countries have a common market, Me
 
 > 1 C: "MERCOSUR (1991): Argentina, Brazil, Paraguay, Uruguay · SOUTH AMERICA"
 
-N039 · One that is no club for trade, but a watchman. If money comes from drugs or for terror, it makes the rules against it. FATF. Each time you ask a customer for his papers, you are working for it a little.
+N039 · Next is one body that is not a trade club, but a watchman. If dirty money comes from drugs or goes to terror, what banks call money laundering, it makes the rules against it. That is FATF. Each time you ask a customer for his papers, you are working for it a little.
 
 > 1 C: "FATF = FINANCIAL ACTION TASK FORCE, 1989: standards against MONEY LAUNDERING and terror finance"
 
@@ -182,7 +182,7 @@ N041 · Japan.
 
 ## Looking east
 
-N042 · Imran asks where he should sell his bicycles now. One country alone? If it closes the door, he has nothing.
+N042 · Now let us move from clubs to India's own trade strategy. Imran asks where he should sell his bicycles, to one country alone? If it closes the door, he has nothing.
 
 > 1 C: "One buyer only: dangerous"
 
@@ -296,7 +296,7 @@ N068 · FATF.
 
 ## From memory
 
-N069 · The prize goes to a girl from class seven. She knew all four cities. Do you still know them? Geneva, Manila, Shanghai and Basel. Who lives where?
+N069 · The prize goes to a girl from class seven. She knew all four cities. Do you still remember them? Geneva, Manila, Shanghai and Basel. Which institution is in each city?
 
 > 1 M: THE WORLD'S CLUBS → TRADE: WTO, Geneva, 1995, after GATT, no loans → BANKS: ADB Manila · AIIB Beijing · NDB Shanghai · BIS Basel → CLUBS: G20 + African Union · BRICS 11 · SAARC Kathmandu · ACU 9 (no Japan, China) · Mercosur → WATCHMAN: FATF → ACT EAST 2014 · H: 14 s
 

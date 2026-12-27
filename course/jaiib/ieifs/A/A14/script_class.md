@@ -22,13 +22,13 @@ N003 · Roads, rails and power have come to Itarsi. But do they help this child?
 
 > 1 C: "What does the child need? WATER · DOCTOR · SCHOOL · ROOF"
 
-N004 · You already know the name for these things, social infrastructure. Today we go through them one by one, with this family. And next to them an old teacher is waiting, who will correct us if we make a mistake.
+N004 · You already know the name for these things, social infrastructure, also called soft infrastructure. Today we go through them one by one, with this family. And next to them an old teacher is waiting, who will correct us if we make a mistake.
 
 > 1 C: "SOCIAL INFRASTRUCTURE"
 
 ## A thing for everybody
 
-N005 · First, let us see what kind of goods these are. Think of a street lamp. If you walk under it, your neighbour still has the same light. And nobody can forbid it to someone who has not paid.
+N005 · First, let us see what kind of goods these are. Think of a street lamp. If you walk under it, your neighbour still has the same light. And nobody can stop someone from using it just because they have not paid.
 
 > 1 C: "A street lamp: one more person takes nothing away, and nobody can be shut out"
 
@@ -124,7 +124,7 @@ N027 · Who gets it? The poorest forty per cent of all families.
 
 > 1 C: "For the poorest 40% of families"
 
-N028 · And since September twenty twenty-four, everybody who is seventy or older, rich or poor. Mrs D'Souza lifts a finger. I am seventy-two, she says, and I have a private insurance already.
+N028 · And since September twenty twenty-four, everybody who is seventy or older, rich or poor. Mrs D'Souza lifts a finger. I am seventy-two, she says, and I already have private health insurance.
 
 > 1 C: "And ALL citizens aged 70 AND ABOVE (since 11 September 2024)"
 
@@ -228,7 +228,7 @@ N052 · In the third stage families become smaller. And in the last one, few are
 
 > 1 C: "Stage 3: fewer births · Stage 4: few births, few deaths → DEMOGRAPHIC TRANSITION"
 
-N053 · Where is India? If each woman has two children and a little more, a people stays as large as it is. This figure is two point one, the replacement level. India's own number, the total fertility rate, is now at two.
+N053 · Where is India? If each woman has two children and a little more, a country's population stays at the same size. This figure is two point one, the replacement level. India's own number, the total fertility rate, is now at two.
 
 > 1 C: "TOTAL FERTILITY RATE: India 2.0 (NFHS-6, May 2026) · replacement level 2.1"
 
@@ -266,7 +266,7 @@ N061 · A family of six. The grandfather was in hospital for three lakh rupees, 
 
 > 1 C: "Family card Rs 5 lakh, Rs 3 lakh used: left?" · H: 9 s
 
-N062 · Two lakh. The five lakh are for the whole family together, and not for each person.
+N062 · Two lakh. The five lakh is for the whole family together, not for each person.
 
 > 1 C: "5 − 3 = Rs 2 lakh for the family"
 

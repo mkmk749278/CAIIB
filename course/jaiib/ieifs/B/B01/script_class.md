@@ -82,11 +82,11 @@ N017 · At the head sits the oldest, Adam Smith, a Scot. He looks at a purse. Ho
 
 > 1 C: "ADAM SMITH, 1776: WEALTH definition · "An Inquiry into the Nature and Causes of the WEALTH OF NATIONS""
 
-N018 · Next to him sits Alfred Marshall, more than a hundred years younger. He shakes his head. It is not about money, it is about people, and how they live well in their ordinary days.
+N018 · Next to him sits Alfred Marshall, more than a hundred years younger. He shakes his head. It is not about money, it is about people's welfare, and how they live well in their ordinary days.
 
 > 1 C: "ALFRED MARSHALL, 1890: WELFARE definition · "mankind in the ordinary business of life""
 
-N019 · Then Lionel Robbins, and he looks at the plate. It is about choosing, he says. Endless wishes, few means, and each of them can be used in different ways.
+N019 · Then Lionel Robbins, and he looks at the plate. It is about choosing, he says. Endless wishes, which he calls ends, and few means, each of which can be used in different ways.
 
 > 1 C: "LIONEL ROBBINS, 1932: SCARCITY definition · unlimited ENDS, scarce MEANS with alternative uses"
 
@@ -190,11 +190,11 @@ N043 · Adam Smith called it an invisible hand. The French have a phrase for a S
 
 > 1 C: "INVISIBLE HAND · LAISSEZ-FAIRE: no government interference"
 
-N044 · It is quick and full of ideas. But who has no money gets no plate.
+N044 · It is quick and full of ideas. But anyone who has no money gets no plate.
 
 > 1 C: "+ efficiency, new ideas · − inequality"
 
-N045 · The second. The State decides. It owns the factories and the fields, and an office makes a plan.
+N045 · The second is a command, or socialist, economy. Here the State decides. It owns the factories and the fields, and an office makes a plan.
 
 > 1 C: "COMMAND (socialist) economy: State ownership · central PLAN · social welfare"
 
@@ -240,7 +240,7 @@ N055 · For mobile phones there are three or four. When one lowers his price, th
 
 > 1 C: "OLIGOPOLY: a FEW sellers, each watches the others"
 
-N056 · And hair cutters? There are many, but each does it a little differently, and I always go to mine. This is monopolistic competition.
+N056 · And barbers? There are many, but each does it a little differently, and I always go to mine. This is monopolistic competition.
 
 > 1 C: "MONOPOLISTIC COMPETITION: many sellers, slightly DIFFERENT products, advertising"
 
@@ -254,7 +254,7 @@ N058 · An oligopoly.
 
 ## Nanded, Penganga Bank
 
-N059 · In Nanded a new officer has to write about a customer, and Vaishali asks him to use the right words. Osman is not sure about four of them. You are, by now.
+N059 · Now let us test these words on a branch case from Nanded. A new officer, Osman, has to write about a customer, and Vaishali asks him to use the right terms. He is not sure about four of them, but by now you are.
 
 > 1 C: "Penganga Bank, Nanded"
 

@@ -56,7 +56,7 @@ N011 · And because so many try to trick you here, listen to what is not on the 
 
 > 1 C: "NOT an engine: telecom"
 
-N012 · A paper gives you three, the bullet train, logistics and the railways, and asks which of them does not belong to GatiShakti. What is your answer?
+N012 · A paper gives you three, the bullet train, logistics and the railways, and asks which of them does not belong to GatiShakti, or if none of them is outside. What is your answer?
 
 > 1 C: "Bullet train · logistics · railways: which does NOT belong?" · H: 8 s
 
@@ -138,7 +138,7 @@ N030 · A protection against collisions. It brakes the train by itself.
 
 ## On the road
 
-N031 · Let us not forget Salma. Without her lorry the sack would still be in Kesla. India has the second longest road network in the world. Not the longest.
+N031 · Let us not forget Salma, because without her lorry the sack would still be sitting at Ratan's farm in Kesla. India has the second longest road network in the world, not the longest.
 
 > 1 C: "Road network: 2ND largest in the world"
 

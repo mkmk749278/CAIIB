@@ -10,9 +10,9 @@
 Will you hold the boy for a moment? His mother needs both hands for the form. We are at the account counter of Tawa Bank in Itarsi, and the child on your arm is coughing. || JAIIB Indian Economy & Indian Financial System · Module A · May / June 2027
 He is seven, and his father Nathu loaded our sack of soya into the train. They live in a hut behind the yard. There is no tap in it. || Nathu, Phulmati and their son
 Roads, rails and power have come to Itarsi. But do they help this child? That was my question. He needs something else. Clean water, a doctor, a school, a firm roof. || What does the child need? WATER · DOCTOR · SCHOOL · ROOF
-You already know the name for these things, social infrastructure. Today we go through them one by one, with this family. And next to them an old teacher is waiting, who will correct us if we make a mistake. || SOCIAL INFRASTRUCTURE
+You already know the name for these things, social infrastructure, also called soft infrastructure. Today we go through them one by one, with this family. And next to them an old teacher is waiting, who will correct us if we make a mistake. || SOCIAL INFRASTRUCTURE
 ## A thing for everybody
-First, let us see what kind of goods these are. Think of a street lamp. If you walk under it, your neighbour still has the same light. And nobody can forbid it to someone who has not paid. || A street lamp: one more person takes nothing away, and nobody can be shut out
+First, let us see what kind of goods these are. Think of a street lamp. If you walk under it, your neighbour still has the same light. And nobody can stop someone from using it just because they have not paid. || A street lamp: one more person takes nothing away, and nobody can be shut out
 Such a thing is a public good. Street lamps, the army, fresh air. || PUBLIC GOODS: defence · street lighting · fresh air
 A school is a little different. When all benches are taken, one more child finds no place. And a private school can shut its gate. || A school can be full, and it can shut its gate
 But a child who can read helps all of us later. So society wants many of them, and the State pays a large part. School and doctor stand in the middle, and are called quasi-public goods. Quasi means almost. || QUASI-PUBLIC (merit) goods: EDUCATION and HEALTH CARE
@@ -37,7 +37,7 @@ The boy coughs again. A doctor costs more than Nathu earns in a week, and a week
 This is the reason for Ayushman Bharat. It has several parts, and most mistakes happen because people take one for the other. So we give each part a picture. || AYUSHMAN BHARAT: several parts
 The first is a card, and the card pays the hospital. Five lakh rupees a year, for the whole family together. That is PM-JAY. || 1. PM-JAY = the CARD THAT PAYS: Rs 5 LAKH per FAMILY per YEAR, in hospital
 Who gets it? The poorest forty per cent of all families. || For the poorest 40% of families
-And since September twenty twenty-four, everybody who is seventy or older, rich or poor. Mrs D'Souza lifts a finger. I am seventy-two, she says, and I have a private insurance already. || And ALL citizens aged 70 AND ABOVE (since 11 September 2024)
+And since September twenty twenty-four, everybody who is seventy or older, rich or poor. Mrs D'Souza lifts a finger. I am seventy-two, she says, and I already have private health insurance. || And ALL citizens aged 70 AND ABOVE (since 11 September 2024)
 It makes no difference. From seventy on, nobody asks about income, and nobody asks about another insurance. || Even with private insurance: VAY VANDANA card
 The second part is a house, not a card. It is the small health centre near your home, where a nurse measures your blood pressure for nothing. The Ayushman Arogya Mandir. || 2. AYUSHMAN AROGYA MANDIR = the HEALTH CENTRE near you, free basic care · over 1.86 lakh
 In books you still find its old name, health and wellness centre. A past paper also asked how much the government gave for building one in a smaller town. Twenty lakh rupees. || Old name: Health and Wellness Centre · recalled figure for one centre: Rs 20 lakh
@@ -64,7 +64,7 @@ Phulmati has one child. Her mother had seven. That is not only her own story, it
 In earlier times many children were born, and many died. So the number of people stayed about the same. That is the first stage. || Stage 1: many births, many deaths
 Then came vaccines and clean water. Fewer died, but families still had many children, because nobody trusts such luck at once. The population shot up. || Stage 2: many births, FEWER deaths → the population explodes
 In the third stage families become smaller. And in the last one, few are born, few die, and it is calm again. This road is the demographic transition. || Stage 3: fewer births · Stage 4: few births, few deaths → DEMOGRAPHIC TRANSITION
-Where is India? If each woman has two children and a little more, a people stays as large as it is. This figure is two point one, the replacement level. India's own number, the total fertility rate, is now at two. || TOTAL FERTILITY RATE: India 2.0 (NFHS-6, May 2026) · replacement level 2.1
+Where is India? If each woman has two children and a little more, a country's population stays at the same size. This figure is two point one, the replacement level. India's own number, the total fertility rate, is now at two. || TOTAL FERTILITY RATE: India 2.0 (NFHS-6, May 2026) · replacement level 2.1
 A great help on this road was a vaccination drive with the name of the rainbow. Mission Indradhanush, since twenty fourteen. It looks for the children who were missed. || MISSION INDRADHANUSH: vaccines for children and pregnant women who were missed
 Banks also had an Indradhanush, a reform plan with seven points. If you see the word, first look if children or banks stand next to it. || The other Indradhanush: a reform plan for public sector banks
 In a country, death rates fall quickly, but birth rates are still high. What happens to its population? || Deaths fall, births stay high: what happens? || 6
@@ -74,7 +74,7 @@ In Rewa, in a school yard, Baghel Gramin Bank holds a camp. Nirmala answers ques
 A retired engineer is seventy-three and has a private insurance and a good pension. Does he get the health card? || Aged 73, a good pension, private insurance: the card? || 6
 Yes. From seventy on, it is for everybody. || Yes: 70 and above, regardless of income
 A family of six. The grandfather was in hospital for three lakh rupees, and now the mother falls ill in the same year. How much is left on the PM-JAY card? || Family card Rs 5 lakh, Rs 3 lakh used: left? || 9
-Two lakh. The five lakh are for the whole family together, and not for each person. || 5 − 3 = Rs 2 lakh for the family
+Two lakh. The five lakh is for the whole family together, not for each person. || 5 − 3 = Rs 2 lakh for the family
 A father has a daughter of twelve in the government school. Must he pay fees for her? || A girl of 12 in a government school: fees? || 6
 No. From six to fourteen it is free by law. || Free: Article 21A
 And a clerk of the town council needs a new drain for the rain water. Which mission can pay for it? || A rain water drain for the town: which mission? || 6

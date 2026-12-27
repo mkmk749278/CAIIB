@@ -19,15 +19,15 @@ But where is the line? For a company that is listed on the exchange it is ten pe
 And if the company is not on the exchange at all, like Zubeda's little company? Then every share is direct investment, even one per cent. For you cannot leave there quickly. || UNLISTED company: ANY share = FDI
 So Mr Lim's third is direct investment. That answers one of the two questions. || One third of an unlisted company = FDI
 A fund in London buys eight per cent of a listed cement company. A firm in Seoul buys four per cent of an unlisted toy maker. Which one is FDI? || 8% of a LISTED company · 4% of an UNLISTED one: which is FDI? || 10
-The four per cent. The toy maker is not listed, so any share counts. The eight per cent are portfolio. || 8% listed = FPI · 4% unlisted = FDI
+The four per cent. The toy maker is not listed, so any share counts. The eight per cent is portfolio. || 8% listed = FPI · 4% unlisted = FDI
 ## Hot money
 Do you know why the second guest worries RBI? Imagine that America raises its interest rates tonight. Tomorrow morning thousands of funds sell their Indian shares, and take the dollars home. || US interest rates rise → funds sell Indian shares
 Share prices fall, and the rupee falls as well. This money burns your fingers, it is so quick. So it is called hot money. || HOT MONEY: short term, can leave overnight · shares and rupee fall
 Mr Lim cannot do that. He cannot pack a third of a spice mill into his suitcase. || FDI is the most STABLE kind of foreign money
 So when a country is in trouble with its dollars, which foreign money is the safest one? Direct investment. || In a balance of payments crisis: FDI is the steadiest
 You will also read FII in the paper, foreign institutional investors. Those are the big funds, pension funds and hedge funds. SEBI has put them together with others under one name, and that is FPI. || FII (old name) → merged into FPI by SEBI · includes hedge funds
-There are true statements about them, that they buy on the market, that they are quick, that they bring much money. And one false one stands between them. They build factories and lead the company. No, they do not. || FALSE about FIIs: "long-term investment in factories, management control"
-And where does this money stand in the big account book? You remember the test, does something remain afterwards? For both of them, yes. So neither of them stands in the current account. || Both FDI and FPI: CAPITAL / FINANCIAL ACCOUNT, never the current account
+Remember what is true about FIIs: they buy on the stock market, they move quickly, and they bring large sums. What they do not do is build factories or run the company, watch out for that false option. || FALSE about FIIs: "long-term investment in factories, management control"
+And where does this money stand in the country's big account book? You remember the test: does something remain afterwards? For both of them, yes. So both go into the capital account, and neither stands in the current account. || Both FDI and FPI: CAPITAL / FINANCIAL ACCOUNT, never the current account
 A statement says, foreign institutional investors bring long money and want to run the company. What do you say? || "FIIs bring long-term money and want to run the company" || 6
 Wrong. This describes direct investment. || That is FDI. FII money is HOT MONEY
 ## Three ways to come in
@@ -64,11 +64,11 @@ Now the figures. Do not learn a table. Ask how sensitive a field is. A telephone
 Insurance was a long fight. It was twenty-six, then forty-nine, then seventy-four. Since a law of December twenty twenty-five it is a hundred. Many books still print seventy-four. || INSURANCE: 100% (Act of December 2025) · old: 26 → 49 → 74%
 Now the one that is asked most, your own trade. A private bank may belong to foreigners up to seventy-four per cent. || PRIVATE BANKS: 74% in all
 And here there are both doors in one. Up to forty-nine nobody asks. From there to seventy-four the guard does. || Up to 49%: AUTOMATIC · above 49% to 74%: GOVERNMENT route
-A bank that belongs to the State is much more careful. There it is only twenty. || PUBLIC SECTOR BANKS: 20%, government route
+A public sector bank, which belongs to the State, is much more careful. There it is only twenty per cent. || PUBLIC SECTOR BANKS: 20%, government route
 Small finance banks and payments banks are private banks, so for them it is seventy-four too. || SMALL FINANCE BANKS and PAYMENTS BANKS: 74%
 Defence also has seventy-four, but in another way. Up to seventy-four you go through the first door, and after that the guard asks, even up to a hundred. || DEFENCE: up to 74% AUTOMATIC · above 74%: GOVERNMENT route
 The same number, and two meanings. For a private bank seventy-four per cent is the end. For defence, the asking begins above seventy-four. || BANK: 74 = the END · DEFENCE: 74 = asking BEGINS
-With medicines it depends on whether it is new. A new factory, a hundred per cent, first door. An old one that everybody needs, first door only to seventy-four, and then the guard. || PHARMA: greenfield 100% automatic · brownfield 74% automatic, above that government route
+With medicines it depends on whether it is new. A new factory, a hundred per cent, first door. An existing medicine company, first door only up to seventy-four per cent, and then the guard. || PHARMA: greenfield 100% automatic · brownfield 74% automatic, above that government route
 Medical devices, a hundred, first door. And FM radio, forty-nine, because the voice in the radio is a sensitive matter. || MEDICAL DEVICES: 100% automatic · FM RADIO: 49%
 Someone writes, a hundred per cent in defence is allowed on the automatic route. What is wrong? || "Defence: 100% automatic"? || 7
 Only seventy-four per cent are automatic. For more, the government must agree. || 74% automatic, then government route
@@ -77,7 +77,7 @@ It is allowed, because sixty is less than seventy-four. But it is more than fort
 ## Not a share, but a loan
 Zubeda has listened to all this, and shakes her head. I do not want anybody who has a say in my mill, she says. Can he not simply lend me something? || Not a share: a loan from abroad
 She is right, that is possible for a company. It is called external commercial borrowing. She stays the owner, but she has to pay it back, with interest. || ECB = EXTERNAL COMMERCIAL BORROWING: a loan from a lender abroad
-There was a fixed limit for it, seven hundred and fifty million dollars a year. Since February twenty twenty-six there is a new rule. A billion dollars, or three times the company's net worth, whichever is more. || Old limit: USD 750 million a year · now (February 2026): USD 1 BILLION outstanding, or total borrowing up to 300% of net worth, whichever is HIGHER
+There was a fixed limit for it, seven hundred and fifty million dollars a year. Since February twenty twenty-six there is a new rule: a billion dollars, or three times the company's net worth, that is, the owners' own money in the business, whichever is more. || Old limit: USD 750 million a year · now (February 2026): USD 1 BILLION outstanding, or total borrowing up to 300% of net worth, whichever is HIGHER
 And the loan has to run for three years on average, at least. For quick money this door is not made. || Average maturity: at least 3 years as a rule
 What is the difference between a loan from abroad and direct investment, for Zubeda? || ECB or FDI: the difference for the owner? || 8
 The loan must be paid back, but she alone decides. A share is not paid back, but she has a partner. || ECB: a DEBT · FDI: a PARTNER

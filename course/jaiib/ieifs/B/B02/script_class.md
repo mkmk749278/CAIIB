@@ -238,7 +238,7 @@ N054 · Now you. The price of umbrellas falls by ten per cent, and four per cent
 
 > 1 C: "Price −10%, quantity +4%: elasticity? Which kind?" · H: 12 s
 
-N055 · Four by ten is nought point four. Less than one, so it is inelastic.
+N055 · Four divided by ten is zero point four. Less than one, so it is inelastic.
 
 > 1 C: "4 ÷ 10 = 0.4 → INELASTIC"
 
@@ -246,7 +246,7 @@ N056 · There are two sisters of this number. Instead of the price you can take 
 
 > 1 C: "INCOME ELASTICITY: positive = NORMAL · above 1 = luxury · negative = INFERIOR"
 
-N057 · Or you take the price of another thing. Tea gets dearer, and more coffee is sold. Plus, so they are substitutes. Petrol gets dearer, and fewer cars are sold. Minus, complements.
+N057 · Or you take the price of another good, which is called cross elasticity. Tea gets costlier, and more coffee is sold. Plus, so they are substitutes. Petrol gets costlier, and fewer cars are sold. Minus, so they are complements.
 
 > 1 C: "CROSS ELASTICITY: PLUS = substitutes · MINUS = complements"
 
@@ -254,7 +254,7 @@ N058 · Petrol goes up by ten per cent, and car sales fall by five per cent. Wha
 
 > 1 C: "Petrol +10%, cars −5%: cross elasticity?" · H: 12 s
 
-N059 · Minus nought point five. They are complements.
+N059 · Minus zero point five. They are complements.
 
 > 1 C: "−5 ÷ 10 = −0.5 → COMPLEMENTS"
 
@@ -298,7 +298,7 @@ N068 · Not to do it. Salt is inelastic. He would sell hardly any more, and earn
 
 ## Five questions, the way the paper asks them
 
-N069 · Guddi weighs out five kilos, and with each comes one question. First. What stands on the Y axis of a demand curve, price or quantity?
+N069 · Guddi weighs out five kilos, and with each comes one question. First. What goes on the Y axis of a demand curve, price or quantity?
 
 > 1 C: "1. The Y axis: price or quantity?" · H: 6 s
 
@@ -322,7 +322,7 @@ N074 · Veblen.
 
 > 1 C: "THORSTEIN VEBLEN"
 
-N075 · Fourth. A person buys fewer things at a higher price for two reasons. How are the two effects called?
+N075 · Fourth. A person buys fewer things at a higher price for two reasons. What are the two effects called?
 
 > 1 C: "4. The two effects?" · H: 7 s
 
@@ -356,7 +356,7 @@ N082 · Giffen is the cheap staple of the poor. Veblen is the luxury that is bou
 
 > 1 C: "GIFFEN: poor · VEBLEN: show"
 
-N083 · And how do you count the price elasticity?
+N083 · And how do you calculate the price elasticity?
 
 > 1 C: "Price elasticity?" · H: 8 s
 

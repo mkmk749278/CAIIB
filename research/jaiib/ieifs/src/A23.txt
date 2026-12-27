@@ -27,7 +27,7 @@ Now the first question from last time. NITI Aayog counts. It gives each State ma
 In twenty eighteen India had fifty-seven. The last time, it was seventy-one. || 57 (2018) → 66 (2020-21) → 71 (2023-24)
 Two offices with long names also come up in the paper. One is in the finance ministry, and it thinks about money for the climate. CCFU. || CCFU = CLIMATE CHANGE FINANCE UNIT, Ministry of Finance
 The other is at RBI. It asks what a flood does to a bank, if all its borrowers live by the river. The Sustainable Finance Group. || SUSTAINABLE FINANCE GROUP (SFG): RBI, Department of Regulation, since May 2021
-And one goal, by the way, is helped by ourselves each morning when we open. If a woman has an account and can save, she is less poor. Goal one. || FINANCIAL INCLUSION → SDG 1, NO POVERTY
+And by the way, we help one of these goals ourselves every morning when we open our branch. If a woman has an account and can save, she is less poor. That is goal one. || FINANCIAL INCLUSION → SDG 1, NO POVERTY
 Who publishes the index for the goals? RBI, the statistics ministry, or NITI Aayog? || RBI, statistics ministry, or NITI Aayog? || 6
 NITI Aayog. || NITI AAYOG
 ## Green money
@@ -37,11 +37,11 @@ Not for a coal power plant. And a hospital? That is a fine thing, but it is not 
 Can the bank first lend for a solar plant, and collect the green deposits for it afterwards? No. First the green money, then the green loan. || NOT allowed: finance first, raise green deposits later for the same project
 If a large company or the government needs money for this, it issues a green bond. The word means a promise in writing, and green says what the money is for. || GREEN BONDS: by companies, banks, governments · only for green projects
 In India they began in twenty fifteen. The government itself came later. It made its rules for them in twenty twenty-two. || First Indian green bonds: 2015 · SOVEREIGN GREEN BONDS framework: November 2022
-And since twenty twenty-three there is a market for carbon. Who smokes less than allowed for his tonne of steel gets a certificate, and can sell it to someone who smokes too much. || CARBON CREDIT TRADING SCHEME (2023): certificates, based on carbon per tonne made
+And since twenty twenty-three there is a carbon market. A factory that releases less carbon than allowed for each tonne of steel gets a certificate, and can sell it to a factory that releases too much. || CARBON CREDIT TRADING SCHEME (2023): certificates, based on carbon per tonne made
 A bank financed a wind park in March. In June it wants to collect green deposits for this same wind park. Is that allowed? || Loan in March, green deposits in June for the same project: allowed? || 7
 No. The deposits must come first. || NOT ALLOWED
 ## Must Mr Bakshi give?
-Now to the sign on the wall. Since the Companies Act of twenty thirteen, a large company must do something for society. India was one of the first countries to put that into a law. || CORPORATE SOCIAL RESPONSIBILITY (CSR): COMPANIES ACT 2013, SECTION 135
+Now to the sign on the wall. Under section one hundred and thirty-five of the Companies Act of twenty thirteen, a large company must do something for society. India was one of the first countries to put that into a law. || CORPORATE SOCIAL RESPONSIBILITY (CSR): COMPANIES ACT 2013, SECTION 135
 Who is large? There are three tests, and one is enough. If the company itself is worth five hundred crore. || ANY ONE of three: 1. NET WORTH Rs 500 CRORE or more
 Or if it sells for a thousand crore in a year. || 2. TURNOVER Rs 1,000 CRORE or more
 Or if it has a profit of five crore. This last one catches most of them. || 3. NET PROFIT Rs 5 CRORE or more
@@ -52,7 +52,7 @@ Bakshi Tiles sells for two hundred crore, is worth eighty crore, and made a prof
 Yes. The profit is more than five crore, and one test is enough. || YES: profit ≥ Rs 5 crore
 ## The sum
 Now we count. In the last three years Mr Bakshi made four crore, five crore, and six crore. || Profits: 4 · 5 · 6 crore
-Together that is fifteen crore. By three, five crore. And two per cent of it is ten lakh rupees. || 4 + 5 + 6 = 15 · 15 ÷ 3 = 5 crore · 2% = Rs 10 LAKH
+Together that is fifteen crore. Divided by three, that gives five crore. And two per cent of five crore is ten lakh rupees. || 4 + 5 + 6 = 15 · 15 ÷ 3 = 5 crore · 2% = Rs 10 LAKH
 So the kitchen has cost him ten lakh. And you see the order. Add, divide by three, times two per cent. || ADD → ÷ 3 → × 2%
 There are two traps in it. If the paper gives you five years, take only the last three. And if there was a loss in one year, it counts with a minus. || Trap 1: only the LAST 3 years · Trap 2: a loss counts as MINUS
 Now you. Profits of six, eight, nine, eleven and ten lakh rupees, in this order. || Profits, 5 years: 6 · 8 · 9 · 11 · 10 lakh
@@ -92,9 +92,9 @@ The plates are empty now, and before you wash them, five questions. First. Which
 Section one hundred and thirty-five. || SECTION 135
 Second. How many directors must be in the committee, and how many of them independent? || 2. CSR committee: directors, independent? || 7
 Three at least, and one of them independent. || 3 · 1
-Third. Green bonds came to India in twenty seventeen. Is it right? || 3. "Green bonds in India since 2017": right? || 6
+Third. Green bonds came to India in twenty seventeen. Is that right? || 3. "Green bonds in India since 2017": right? || 6
 No, in twenty fifteen. || 2015
-Fourth. By how much shall the carbon for each rupee go down until twenty thirty? || 4. Carbon intensity by 2030? || 6
+Fourth. By how much must the carbon for each rupee come down by twenty thirty? || 4. Carbon intensity by 2030? || 6
 By forty-five per cent. || 45%
 Fifth. A coal power plant, a solar park, a clean bus. For which of them may no green deposit be used? || 5. Coal plant · solar park · clean bus: NOT for green deposits? || 7
 For the coal power plant. || COAL POWER

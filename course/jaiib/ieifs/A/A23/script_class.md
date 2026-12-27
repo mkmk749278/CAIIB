@@ -86,7 +86,7 @@ N018 · The other is at RBI. It asks what a flood does to a bank, if all its bor
 
 > 1 C: "SUSTAINABLE FINANCE GROUP (SFG): RBI, Department of Regulation, since May 2021"
 
-N019 · And one goal, by the way, is helped by ourselves each morning when we open. If a woman has an account and can save, she is less poor. Goal one.
+N019 · And by the way, we help one of these goals ourselves every morning when we open our branch. If a woman has an account and can save, she is less poor. That is goal one.
 
 > 1 C: "FINANCIAL INCLUSION → SDG 1, NO POVERTY"
 
@@ -124,7 +124,7 @@ N027 · In India they began in twenty fifteen. The government itself came later.
 
 > 1 C: "First Indian green bonds: 2015 · SOVEREIGN GREEN BONDS framework: November 2022"
 
-N028 · And since twenty twenty-three there is a market for carbon. Who smokes less than allowed for his tonne of steel gets a certificate, and can sell it to someone who smokes too much.
+N028 · And since twenty twenty-three there is a carbon market. A factory that releases less carbon than allowed for each tonne of steel gets a certificate, and can sell it to a factory that releases too much.
 
 > 1 C: "CARBON CREDIT TRADING SCHEME (2023): certificates, based on carbon per tonne made"
 
@@ -138,7 +138,7 @@ N030 · No. The deposits must come first.
 
 ## Must Mr Bakshi give?
 
-N031 · Now to the sign on the wall. Since the Companies Act of twenty thirteen, a large company must do something for society. India was one of the first countries to put that into a law.
+N031 · Now to the sign on the wall. Under section one hundred and thirty-five of the Companies Act of twenty thirteen, a large company must do something for society. India was one of the first countries to put that into a law.
 
 > 1 C: "CORPORATE SOCIAL RESPONSIBILITY (CSR): COMPANIES ACT 2013, SECTION 135"
 
@@ -180,7 +180,7 @@ N040 · Now we count. In the last three years Mr Bakshi made four crore, five cr
 
 > 1 C: "Profits: 4 · 5 · 6 crore"
 
-N041 · Together that is fifteen crore. By three, five crore. And two per cent of it is ten lakh rupees.
+N041 · Together that is fifteen crore. Divided by three, that gives five crore. And two per cent of five crore is ten lakh rupees.
 
 > 1 C: "4 + 5 + 6 = 15 · 15 ÷ 3 = 5 crore · 2% = Rs 10 LAKH"
 
@@ -334,7 +334,7 @@ N077 · Three at least, and one of them independent.
 
 > 1 C: "3 · 1"
 
-N078 · Third. Green bonds came to India in twenty seventeen. Is it right?
+N078 · Third. Green bonds came to India in twenty seventeen. Is that right?
 
 > 1 C: "3. "Green bonds in India since 2017": right?" · H: 6 s
 
@@ -342,7 +342,7 @@ N079 · No, in twenty fifteen.
 
 > 1 C: "2015"
 
-N080 · Fourth. By how much shall the carbon for each rupee go down until twenty thirty?
+N080 · Fourth. By how much must the carbon for each rupee come down by twenty thirty?
 
 > 1 C: "4. Carbon intensity by 2030?" · H: 6 s
 

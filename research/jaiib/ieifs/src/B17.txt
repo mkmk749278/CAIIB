@@ -1,0 +1,119 @@
+# B17 · "Three ways to one number" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: B7.1 (three methods, nominal and real GDP, deflator, base year, per capita income), B7.2 (uses and limits of GDP).
+- Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module B · May / June 2027 · rules as on 31 December 2026".
+- Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customers: Guddi (fruit cart), Mr Ekka. Case: Kaveri Delta Bank, Kumbakonam: Selvam, Devaki.
+- Greeting / goodbye: fresh for B17.
+===
+## Opening
+I have brought three slips of paper from the mill road, and a loaf of bread. Please do not eat it yet, it is our lesson. || JAIIB Indian Economy & Indian Financial System · Module B · May / June 2027 · Rules as on 31 December 2026
+On the slips it says, wheat for three hundred, flour for seven hundred and fifty, bread for thirteen hundred. I asked you if the GDP is two thousand three hundred and fifty. || Wheat 300 · flour 750 · bread 1,300 · GDP = 2,350?
+No, it is thirteen hundred. The wheat is in the flour, and the flour is in the bread. If you add the slips, you have paid the farmer three times. || GDP = 1,300 · adding the bills = DOUBLE COUNTING
+And I asked for a second way to check it. There are even three ways, and they must all come to the same number. After that we take the price rise out of the GDP, and then we ask what the GDP cannot see. || 1. Three methods 2. Nominal and real 3. What GDP does not see
+## First way: what did each one add?
+Go from door to door. The farmer has bought nothing, so he has added three hundred. The mill has made seven hundred and fifty out of three hundred, so it has added four hundred and fifty. The baker has added five hundred and fifty. || Farmer 300 · mill 750 − 300 = 450 · baker 1,300 − 750 = 550
+Now add up these three. Thirteen hundred, the price of the bread. || 300 + 450 + 550 = 1,300
+This is the production method. It is also called the value added method, or the output method. || PRODUCTION METHOD = VALUE ADDED = OUTPUT method: sum of GVA of all sectors
+What you get for the whole country is the GVA at basic prices. Add the taxes on products, take away the subsidies on products, and there is the GDP at market prices. || GVA at basic prices + product taxes − product subsidies = GDP at MARKET PRICES
+In India this is the main way. The factories, the farms and the shops can be counted best like this. || India: PRODUCTION method is the primary one
+Cotton for four hundred becomes cloth for nine hundred, and the cloth becomes shirts for sixteen hundred. How much did the shirt maker add? || Cotton 400 → cloth 900 → shirts 1,600: added by the shirt maker? || 9
+Seven hundred. || 700
+## Second way: who earned it?
+The thirteen hundred did not vanish. Somebody has it in his pocket now. So go from pocket to pocket. || INCOME METHOD: who earned it?
+The workers have their wages, the owner of the house has the rent, the lender has the interest, and the baker has the profit. || WAGES + RENT + INTEREST + PROFIT
+And Guddi with her fruit cart? Is that a wage or a profit? Nobody can tell, not even she. It is called mixed income. || + MIXED INCOME of the self-employed
+Not every rupee that comes in is an income in this sense. A pension, a scholarship, a lottery win. Nobody has made anything for it this year. || OUT: transfer payments (pensions, scholarships) · lottery wins
+Take a village. Wages four hundred, rent one hundred and fifty, interest one hundred, profit two hundred and fifty. And the State has paid pensions of eighty. What is the income of the village by this method? || Wages 400 · rent 150 · interest 100 · profit 250 · pensions 80: income method? || 16
+Nine hundred. The pensions stay outside. || 900
+If you need the GDP at market price from it, you put back the wear, and the taxes less the subsidies. || + depreciation + net indirect taxes → GDP at market price
+## Third way: who spent it?
+And now stand at the shop door, and look who buys. || EXPENDITURE METHOD: who spent it?
+There are four of them. The families buy, and this is the letter C, for consumption. The firms buy machines and buildings, this is I, for investment. The government buys, G. || C = households · I = investment · G = government
+And the fourth is the foreigner who buys our mangoes. But we also buy his oil, and this was not made here, so it goes off. || X − M = exports minus imports
+C plus I plus G, plus exports less imports. More than a dozen past questions sit on this one line. || GDP = C + I + G + (X − M)
+Here is a sum from a past paper. Households one hundred, firms one hundred, government two hundred. Exports one hundred, imports one hundred. How large is the GDP? || C 100 · I 100 · G 200 · X 100 · M 100: GDP? || 14
+Four hundred. Exports and imports cancel each other. || 400 cr
+If the imports are larger, it becomes less than nothing, and you take it off. Try it. C twelve thousand, I five thousand, G four thousand five hundred. Exports two thousand, imports two thousand three hundred. || C 12,000 · I 5,000 · G 4,500 · X 2,000 · M 2,300
+How much is it? || GDP? || 20
+Twenty-one thousand five hundred, less three hundred. Twenty-one thousand two hundred. || 21,500 − 300 = 21,200
+Some buying is not in it at all. An old scooter, for example. It was counted in the year when it was new. Only the broker's fee of today counts. || OUT: SECOND-HAND goods (the broker's fee counts)
+Shares and bonds are not in it either. Money has changed hands, but nothing was made. || OUT: buying shares and bonds · intermediate goods · transfer payments
+Now one that catches people. Wages, rent, profit, government spending. Which of the four does not belong to the income method? || Wages · rent · profit · government spending: which is NOT in the income method? || 8
+Government spending. That belongs to the third way, the expenditure method. || GOVERNMENT SPENDING (G)
+## Did we make more, or did it only cost more?
+Guddi sold a hundred baskets last year for fifty rupees each. This year she again sells a hundred, for sixty each. Her till says six thousand instead of five. Is her business growing? || 100 baskets × 50 = 5,000 → 100 baskets × 60 = 6,000
+No. She carried the same baskets. Only the price has grown. || Same baskets, higher price
+If you count with the prices of this year, it is the nominal GDP. The price rise is in it. || NOMINAL GDP: at CURRENT prices, inflation inside
+If you count with the prices of one fixed year, it is the real GDP. There only the baskets count. || REAL GDP: at CONSTANT prices of the BASE YEAR
+Five hundred bags were made. In the base year a bag cost one hundred, and today it costs a hundred and twenty. What is the real GDP? || 500 bags · base price 100 · today 120: REAL GDP? || 12
+Five hundred times one hundred, fifty thousand. The nominal one is sixty thousand. || Real 50,000 · nominal 60,000
+Now divide the nominal by the real, and take it times a hundred. Sixty by fifty, that is a hundred and twenty. || 60,000 ÷ 50,000 × 100 = 120
+This number is the GDP deflator. It tells you that all prices together stand twenty per cent above the base year. || GDP DEFLATOR = NOMINAL ÷ REAL × 100 · also IMPLICIT PRICE DEFLATOR
+In the base year itself it is exactly a hundred. || Nominal = real → deflator 100
+And unlike the CPI, it has no fixed basket. It takes everything that is made in the country. What we import is not in it. || All goods MADE AT HOME · NO imports · no fixed basket
+Nominal GDP five thousand crore, real GDP four thousand. What is the deflator? || Nominal 5,000 · real 4,000: deflator? || 14
+A hundred and twenty-five. || 125
+And with six hundred and three hundred? || Nominal 600 · real 300? || 9
+Two hundred. Prices have doubled. || 200
+Is an imported phone in the deflator? || Imported phone in the deflator? || 6
+No. || NO
+## The new measuring year
+For real GDP you need a year to measure from, and this year has just been changed. For more than ten years it was twenty eleven to twelve. || OLD base year: 2011-12
+Since February twenty twenty-six it is twenty twenty-two to twenty-three. If an old answer key says twenty eleven, do not follow it. || NEW BASE YEAR: 2022-23 · released 27 February 2026 · the 8th revision
+Why change it at all? In twenty eleven nobody in Itarsi paid for tea with a phone. The economy looks different now, there are new prices, and there is better data, from GST for example. || Why? New structure, new prices, better data (GST, surveys of small firms and jobs)
+The people who count are the National Statistical Office, the NSO. It belongs to the statistics ministry. || NATIONAL STATISTICAL OFFICE (NSO), Ministry of Statistics (MoSPI)
+A committee under Professor Goldar helped with the new series. || Committee: Prof. B.N. GOLDAR
+In the new series, our real GDP grew by seven point nine per cent from July to September twenty twenty-six. || Q2 of 2026-27: real GDP 81.39 lakh crore, +7.9% · nominal 89.84 lakh crore, +12.5%
+At today's prices it grew by twelve and a half. So how much of it was only price? Between four and five per cent. || The gap between them is the PRICE rise
+Which office works out the GDP of India? || Who calculates India's GDP? || 6
+The National Statistical Office. || NSO
+And which is the base year now? || Base year now? || 6
+Twenty twenty-two to twenty-three. || 2022-23
+## What it is good for
+Divide the national income by the number of people, and you have the per capita income. It shows roughly how people live. || PER CAPITA INCOME = national income ÷ population
+But it is an average. If a crorepati walks into our branch, all of us are rich on average, and Guddi still pushes her cart. || Average hides INEQUALITY
+You can also see which part of the economy is growing, fields, factories or services. And you can measure a debt against the GDP. || Uses: growth · sectors · deficit and debt as % of GDP · inflation (deflator)
+To compare countries, you must take care of the prices. A haircut in Itarsi costs a hundred rupees, and in London two thousand. For that there is purchasing power parity. || Comparing countries: PURCHASING POWER PARITY (PPP)
+In one kind of past question you match two lists. So here are the three pairs. The machines and buildings that a country has put up are called fixed capital formation. Divided by the GDP, it tells you how much of the product goes into them. || GFCF ÷ GDP = share of output that goes into fixed capital (GFCF = gross fixed capital formation)
+Savings divided by the same thing tell you how far we pay for it from our own purse. || SAVINGS ÷ GFCF = how far our own savings pay for investment
+And the operating surplus, divided by the value added, is the owner's share of the cake. || OPERATING SURPLUS ÷ GVA = share of capital and owners
+What a country invests from its own savings, which of the three is that? || "How far do our own savings pay for investment?" which ratio? || 8
+Savings by fixed capital formation. || SAVINGS ÷ GFCF
+## What it does not see
+Deshraj's wife and her roti, you remember. Work at home is not in it. || NOT SEEN: unpaid work at home
+Money under the table is not in it either, and nor is anything against the law. || NOT SEEN: black money, illegal work
+It does not see who has much and who has little. || NOT SEEN: who gets how much
+And it does not see the river. If a factory poisons it, and we pay a crore to clean it, the GDP even goes up by this crore. || NOT SEEN: pollution (cleaning it even ADDS to GDP)
+So some people take the damage off. What is left is called Green GDP. || GREEN GDP = GDP − cost of damage to nature
+And the number is not final when it is printed. It is corrected later, sometimes twice. || Quarterly figures are REVISED later
+A country builds schools, and at the same time its rivers get dirty. Which of the two lifts the net national product in the long run? || Schools and training · dirty rivers: which lifts NNP? || 8
+The schools. People who have learned more also make more. || EDUCATION AND SKILLS
+## Kumbakonam, Kaveri Delta Bank
+In Kumbakonam, Devaki has to give a talk at the college tomorrow, and she is nervous. Selvam plays the audience. || Kaveri Delta Bank, Kumbakonam
+How many ways are there to measure the GDP, and what are they called? || How many methods? Names? || 8
+Three. Production, income, expenditure. || PRODUCTION · INCOME · EXPENDITURE
+You said, national income is GDP less depreciation, plus the taxes. A student raises his hand. What is wrong? || "National income = GDP − depreciation + NFIA + indirect taxes": what is wrong? || 10
+The taxes must go off, and the subsidies come on. || − INDIRECT TAXES + SUBSIDIES
+From GVA at basic prices, with taxes on products and without subsidies on products. What do I get? || GVA at basic prices + product taxes − product subsidies = ? || 8
+The GDP at market prices. || GDP AT MARKET PRICES
+Prices rise by eight per cent, and the real GDP stands still. What does the nominal GDP do? || Prices +8%, real GDP unchanged: nominal GDP? || 8
+It rises by about eight per cent, and nobody has more. || +8%, only price
+## Five questions, the way the paper asks them
+Now the bread. Whoever answers right may cut a slice. First. Wages, rent, interest, profit. Which method? || 1. Wages + rent + interest + profit = which method? || 6
+The income method. || INCOME METHOD
+Second. At which prices is the real GDP counted? || 2. Real GDP: at which prices? || 6
+At the prices of the base year. || CONSTANT, BASE-YEAR PRICES
+Third. What is the other name of the GDP deflator? || 3. Other name of the GDP deflator? || 7
+Implicit price deflator. || IMPLICIT PRICE DEFLATOR
+Fourth. You buy a second-hand car. Does the GDP rise by its price? || 4. Second-hand car: in GDP? || 6
+No. || NO
+Fifth. What do you divide the national income by, to get the per capita income? || 5. Per capita income = national income ÷ ? || 6
+By the population. || POPULATION
+## From memory
+One slice is left, and one page is empty. Write the three ways on it. What do you add up in each of them? || M: ONE NUMBER, THREE WAYS → MADE: sum of value added → EARNED: wages, rent, interest, profit, mixed income → SPENT: C + I + G + (X − M) → PRICE OUT: real = base year 2022-23 · deflator = nominal ÷ real × 100 → NOT SEEN: home work, black money, inequality, nature || 12
+Value added. Then wages, rent, interest and profit. Then C, I, G, and exports less imports. || VALUE ADDED · INCOMES · SPENDING
+And how do you find the deflator? || Deflator? || 7
+Nominal by real, times a hundred. || NOMINAL ÷ REAL × 100
+Now think of the budget. The government borrows the same number of rupees as last year, not one more. But the nominal GDP grows by twelve and a half per cent. Is the deficit, as a per cent of the GDP, then larger, the same, or smaller? || Same deficit in rupees, nominal GDP +12.5%: deficit as % of GDP?
+Bring your answer, and I bring the budget. It is heavy, so I may be late. || The budget

@@ -1,0 +1,111 @@
+# B19 · "How much is missing?" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: B8.4 (revenue, effective revenue, fiscal, net fiscal and primary deficit; deficit financing; ways and means advances).
+- Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module B · May / June 2027 · rules as on 31 December 2026".
+- Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customer: Kashibai. Case: Vaigai Bank, Dindigul: Kavya, Prakash.
+- Greeting / goodbye: fresh for B19.
+===
+## Opening
+Who has a red pen? Mine is empty, and today I need it. I want to strike out one single line on the first page of the budget. || JAIIB Indian Economy & Indian Financial System · Module B · May / June 2027 · Rules as on 31 December 2026
+In and out were the same, fifty-three point four seven lakh crore. And I asked you if there is no deficit. || In 53.47 = out 53.47 lakh crore
+Of course there is. Among the money that comes in, there are nearly seventeen lakh crore of loans. If I borrow from you until the first, my purse is also full. But I am not rich. || It balances only because 16.96 lakh crore is BORROWED
+Today we learn four deficits. They look alike, and they are easy to mix up. But each of them answers its own question. This is where the marks lie, more than a hundred past questions come from this one topic. || Four deficits, four questions
+## Does the daily life pay for itself?
+Start at home. Kashibai has her pension, and she buys rice and medicine. If the pension is not enough for the rice, she borrows for rice. That is the worst kind of loan, because on the next day nothing is left of it. || Borrowing for RICE
+With the government it is the same. Take the running costs, and take off the income from tax and other revenue. If something is missing, it is the revenue deficit. || REVENUE DEFICIT = REVENUE EXPENDITURE − REVENUE RECEIPTS
+Running costs forty-one point two five lakh crore, revenue thirty-five point three three. Nearly six lakh crore are missing. That is one and a half per cent of the GDP. || Budget 2026-27: 41.25 − 35.33 = 5.92 lakh crore = 1.5% of GDP
+Revenue expenditure nine thousand two hundred crore, revenue receipts eight thousand. What is the revenue deficit? || Revenue expenditure 9,200 · revenue receipts 8,000: revenue deficit? || 12
+Twelve hundred crore. || Rs 1,200 cr
+But wait, you remember the grant for the road. It stands in the running costs, although a road came out of it. That is not fair to the government. || Grants for roads sit in revenue expenditure
+So you take these grants off again. What is left is the effective revenue deficit. || EFFECTIVE REVENUE DEFICIT = REVENUE DEFICIT − GRANTS for creating capital assets
+It is in our budget since twenty eleven to twelve. || First used in Budget 2011-12
+Five point nine two lakh crore, less four point nine three. Only about one lakh crore is really borrowed for rice, nought point three per cent of the GDP. || 5.92 − 4.93 = about 1.0 lakh crore = 0.3% of GDP
+Revenue deficit eight hundred, grants for bridges three hundred. How much is the effective revenue deficit? || Revenue deficit 800 · grants for assets 300: effective? || 9
+Five hundred. || 500
+## How much must be borrowed?
+Second question, the most famous one. How much is missing altogether, if nobody lends us anything? This is the fiscal deficit. || FISCAL DEFICIT: how much must the government BORROW?
+Take all that is spent, running costs and bridges. Then take off all that comes in without a debt. || FISCAL DEFICIT = TOTAL EXPENDITURE − (REVENUE RECEIPTS + NON-DEBT CAPITAL RECEIPTS)
+What comes in without a debt? The revenue, the old loans that come back, and the shares that were sold. The borrowing stays out. || Receipts WITHOUT borrowings
+Now with the real numbers. Fifty-three point four seven go out. Thirty-five point three three come as revenue, and one point one eight as loans recovered and shares sold. || 53.47 − (35.33 + 1.18)
+Sixteen point nine six lakh crore are missing. And look, that is the line I have struck out. The fiscal deficit is exactly what must be borrowed. || = 16.96 lakh crore = THE BORROWINGS
+Nobody says it in crores. It is said as a part of the GDP. Four point three per cent. || Expressed as % OF GDP: 4.3%
+Now you. Total expenditure nine hundred, revenue receipts six hundred, loans recovered fifty. How large is the fiscal deficit? || Total expenditure 900 · revenue receipts 600 · loans recovered 50: fiscal deficit? || 14
+Two hundred and fifty. || 250
+Total expenditure one hundred, revenue fifty, nothing else. How much must be borrowed? || Total expenditure 100 · revenue 50: borrowing? || 9
+Fifty. One old question gave these two numbers, and then a fiscal deficit of seventy beside them. That does not fit together. But remember the rule. What must be borrowed is the fiscal deficit, never something else. || BORROWING = FISCAL DEFICIT, always
+Can the revenue deficit be larger than the fiscal deficit? Many papers write, it is always larger. This is wrong. || "Revenue deficit is ALWAYS larger than fiscal deficit" = WRONG
+In most years it is smaller, because it is only the rice, and in the fiscal deficit are the rice and the bridges. || Our budget: revenue deficit 1.5% · fiscal deficit 4.3%
+And a small sister. The government does not only borrow, it also lends, to the States for example. If you take off what it has lent on, you get the net fiscal deficit. || NET FISCAL DEFICIT = GROSS FISCAL DEFICIT − NET LENDING by the government
+From the gross to the net fiscal deficit. What do you take off? || Gross → net fiscal deficit: minus? || 6
+The net lending. || NET LENDING
+## Without the old burden
+Third question. A family has an old housing loan, taken by the grandfather. How do they live today, if you leave out the interest on the old loan? || And without the OLD burden?
+Take the fiscal deficit, and take off the interest. This is the primary deficit. No other question in this paper has come so often, close to fifty times. || PRIMARY DEFICIT = FISCAL DEFICIT − INTEREST PAYMENTS
+Sixteen point nine six, less fourteen point nought four. Two point nine two lakh crore are left, nought point seven per cent of the GDP. || 16.96 − 14.04 = 2.92 lakh crore = 0.7% of GDP
+Do you see what that means? Of nearly seventeen lakh crore that we borrow, fourteen go only to pay interest on old loans. || Most of the new loan pays OLD interest
+Never add the interest. You take it off. || MINUS interest, never plus
+Fiscal deficit twelve point five trillion, interest one point eight. The primary deficit? || Fiscal deficit 12.5 trillion · interest 1.8 trillion: primary deficit? || 11
+Ten point seven trillion. || 10.7 trillion
+Now the harder kind. The primary deficit is below zero. What does that tell you about the interest? || Primary deficit NEGATIVE: what does it mean? || 12
+The interest is larger than the whole fiscal deficit. Without the old loans there would even be something left over. The entity carries heavy interest. || INTEREST is larger than the fiscal deficit = heavy interest burden (primary surplus)
+And one more. The fiscal deficit goes from one hundred down to ninety. The primary deficit goes from forty up to fifty. What happened to the interest? || Fiscal deficit 100 → 90 · primary deficit 40 → 50: interest? || 16
+At first it was one hundred less forty, that is sixty. Then ninety less fifty, that is forty. The interest has fallen. || 100 − 40 = 60 → 90 − 50 = 40: interest FELL
+An old key says that it has risen. You have worked it out yourself, so trust your sum. || An old answer key says "rose": the sum shows it FELL
+Once they even asked it about a bank. What can bring a bank a primary deficit? More provisions for bad loans, because this is a cost that is not interest. || Asked about a bank: more PROVISIONS for bad loans → primary deficit
+## Where does the money come from?
+Something is missing, so it must come from somewhere. This is called deficit financing. || DEFICIT FINANCING: where the missing money comes from
+Mostly the government borrows in the market. It sells government securities, and treasury bills for the short time. || 1. MARKET: GOVERNMENT SECURITIES, TREASURY BILLS
+It takes the small savings of the people, from the post office. And a little it borrows abroad. || 2. SMALL SAVINGS · 3. EXTERNAL loans
+It can use up its cash that lies with the Reserve Bank. And the Reserve Bank itself can lend. || 4. CASH BALANCE with RBI · 5. borrowing from RBI
+If the Reserve Bank lends, new money comes into the country. This part has its own name, monetised deficit. || MONETISED DEFICIT = increase in net RBI credit to the government
+What it does not do, it does not go to a private firm and ask for a loan at the door. In the paper this is the wrong one among four. || NOT a method: borrowing directly from the private sector
+Market loans, cash with the Reserve Bank, a loan directly from a private company, foreign loans. Which is not a method? || Market · cash with RBI · directly from a private company · foreign loans: which is NOT a method? || 9
+Directly from a private company. || DIRECTLY FROM THE PRIVATE SECTOR
+## Until the tax comes in
+Taxes come in four times a year, in heaps. But salaries are due every month. So in some weeks the box is empty, though the year is good. || Tax comes in heaps, salaries every month
+For these weeks the Reserve Bank gives an advance. It is called ways and means advances. || WAYS AND MEANS ADVANCES (WMA): for TEMPORARY gaps
+It is a bridge, not a way to pay for the deficit. || NOT a source of deficit financing
+If the government needs still more than the limit, it is an overdraft. This may not last longer than ten working days in a row. || OVERDRAFT above the limit: at most 10 consecutive WORKING DAYS
+Before nineteen ninety-seven it was simpler, and more dangerous. The government wrote a paper, the ad hoc treasury bill, and the Reserve Bank had to give the money. || Until 1997: AD HOC TREASURY BILLS
+Since April nineteen ninety-seven this has stopped. With it went an old number, the budgetary deficit. It was the gap that was left even after the borrowing. || Ended 1 APRIL 1997 · with it the BUDGETARY DEFICIT
+So in old books you find this line. Fiscal deficit is the budget deficit plus the borrowings. || Old books: FISCAL DEFICIT = BUDGET DEFICIT + BORROWINGS
+How long may an overdraft last? || Overdraft: at most? || 6
+Ten working days in a row. || 10 WORKING DAYS
+## Is it so bad?
+A loan for a railway line can earn its own interest. But if the State borrows too much, three things happen, and one brings the next. || Too high a fiscal deficit
+It asks the same banks for money as Mr Bakshi does. So money gets dearer, and he does not build his second kiln. This is crowding out. || Higher interest → CROWDING OUT private investment
+And if the money comes from the Reserve Bank, prices rise. || Monetised → INFLATION
+And next year there is more interest to pay, so the deficit grows again. || More interest → larger deficit
+Therefore they now look at the whole mountain of debt too. For the Centre it is fifty-five point six per cent of the GDP, and it should go down. || CENTRE'S DEBT: 55.6% of GDP (budget 2026-27), falling
+The government borrows much, and firms get no cheap loans any more. What is this called? || Heavy government borrowing, firms get no cheap loans: name? || 6
+Crowding out. || CROWDING OUT
+## Dindigul, Vaigai Bank
+In Dindigul, Kavya has a class of trainees, and Prakash keeps the time. He is strict. || Vaigai Bank, Dindigul
+A State spends one thousand two hundred crore. Its revenue is nine hundred, and it has sold shares for forty. What is the fiscal deficit? || Total expenditure 1,200 · revenue 900 · shares sold 40: fiscal deficit? || 15
+Two hundred and sixty crore. || 260 cr
+It pays one hundred and ninety in interest. And the primary deficit? || Interest 190: primary deficit? || 9
+Seventy. || 70 cr
+Next year the two are two hundred and fifty, and ninety. How much interest is that, and has it risen? || Next year: fiscal 250 · primary 90: interest? Up or down? || 14
+One hundred and sixty. It has fallen. || 160, DOWN
+In June the salaries are due, and the tax comes only in July. What does the State use, a new bond or the advance of the Reserve Bank? || One month's gap: bond or WMA? || 8
+The ways and means advance. || WAYS AND MEANS ADVANCE
+## Five questions, the way the paper asks them
+Give me back the red pen, now you are the ones who strike out. First. Revenue deficit less grants for assets. What is it called? || 1. Revenue deficit − grants for capital assets = ? || 6
+Effective revenue deficit. || EFFECTIVE REVENUE DEFICIT
+Second. Which deficit shows the whole borrowing? || 2. Which deficit = total borrowing? || 6
+The fiscal deficit. || FISCAL DEFICIT
+Third. How do you get from there to the primary deficit? || 3. Fiscal → primary deficit? || 6
+Less the interest payments. || − INTEREST PAYMENTS
+Fourth. Somebody writes, in growing countries the fiscal deficit is by law always zero. True? || 4. "In emerging economies fiscal deficit is legally always zero": true? || 6
+No. || FALSE
+Fifth. The budgetary deficit was given up. In which year? || 5. Budgetary deficit given up in? || 7
+Nineteen ninety-seven. || 1997
+## From memory
+Write four lines on your page, one below the other, and beside each its question. Which are they? || M: HOW MUCH IS MISSING? → RICE: revenue deficit = revenue expenditure − revenue receipts → RICE WITHOUT ROADS: effective = − grants for assets → ALL: fiscal deficit = total expenditure − non-debt receipts = borrowing → WITHOUT OLD BURDEN: primary = − interest → FROM WHERE? market, small savings, abroad, cash, RBI → BRIDGE: ways and means advances || 14
+For daily life, the revenue deficit. Without the road grants, the effective one. For all borrowing, the fiscal deficit. And without old interest, the primary deficit. || REVENUE · EFFECTIVE REVENUE · FISCAL · PRIMARY
+From where does the money come? Name three. || Three sources? || 9
+The market, small savings, and loans from abroad, for example. || MARKET · SMALL SAVINGS · EXTERNAL
+With this the second module is done. You know now how the country earns, spends and borrows. || Module B: done
+And one thing you will have asked yourself. The government sells bonds for eleven lakh crore in one year. Who buys them? Where is this market, and who watches over it? || 11.73 lakh crore of bonds: who buys, where, and who watches?
+That is the next module, the financial system, and we ourselves are in it. Now go and sleep, the red pen stays with me. || Next: Module C, the Indian Financial System

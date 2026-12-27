@@ -126,7 +126,7 @@ N028 · And how much do the factories alone bring? Manufacturing is only one par
 
 > 1 C: "MANUFACTURING alone: about 16 to 17% · all industry: about 25 to 28%"
 
-N029 · The government wants to bring that up to twenty-five, with a programme called Make in India, and with a reward called the production linked incentive. A factory that produces more gets a part of the additional sales.
+N029 · The government wants to bring that up to twenty-five, with a programme called Make in India, and with a reward called the production linked incentive. A factory that produces more gets a cash reward from the government, equal to a percentage of its extra sales.
 
 > 1 C: "Target 25%: MAKE IN INDIA · Production Linked Incentive (PLI)"
 
@@ -210,7 +210,7 @@ N048 · In the middle. In India, industry never was the largest sector. The lead
 
 > 1 C: "Industry never led in India"
 
-N049 · This also explains what happened when the virus came. The fields did not stop for a lockdown, and many people who lost their work in the city went back to them. But hotels, shops, trains and cinemas, where people meet each other, fell the deepest and came back last.
+N049 · We saw this split clearly when the virus came. The fields did not stop for a lockdown, and many people who lost their work in the city went back to them. But hotels, shops, trains and cinemas, where people meet each other, fell the deepest and came back last.
 
 > 1 C: "COVID-19: farming held · hotels, trade, transport came back last"
 
@@ -232,7 +232,7 @@ N053 · Third. Many people work in farming, but services bring the money. That w
 
 > 1 C: "3. Jobs in farming, money from services"
 
-N054 · Fourth. The incomes are far apart. A flat in Mumbai and Halke's kitchen are seven hundred kilometres apart, and in income even further.
+N054 · Fourth. The incomes are far apart. A flat in Mumbai and Halke's kitchen are seven hundred kilometres apart, and the gap in income is even wider.
 
 > 1 C: "4. UNEQUAL INCOMES"
 
@@ -268,7 +268,7 @@ N062 · What else do you find in a country that is still developing? Low product
 
 > 1 C: "DEVELOPING: low income and productivity · fast population growth · many on the land · poverty, structural unemployment"
 
-N063 · Unemployment that is built into the way a country works is called structural. The skills of the people and the jobs of the time do not fit together.
+N063 · Unemployment that is built into the way a country works is called structural. The skills of the people and the jobs available today do not match.
 
 > 1 C: "STRUCTURAL UNEMPLOYMENT: skills and jobs do not match"
 
@@ -284,7 +284,7 @@ N066 · How poor is poor? For that the World Bank draws a line at three dollars 
 
 > 1 C: "EXTREME POVERTY: 3.00 dollars a day (old: 2.15) · India 5.3% (2022-23)"
 
-N067 · Can a country leave this group? It depends on many things at once. If prices run away, or the population grows faster than the output, everybody becomes poorer. If people save, and the country sells more abroad, it moves up. So if a paper gives you such a list and asks which one does not matter, the answer is, none of them.
+N067 · Can a developing country move up out of the lower-middle-income group? It depends on many things at once. If prices run away, or the population grows faster than the output, everybody becomes poorer. If people save, and the country sells more abroad, it moves up. So an exam question may give you such a list, and ask which one does not affect development. The answer is, none. All of them matter.
 
 > 1 C: "Inflation · population · trade balance · savings · government spending: ALL matter"
 
@@ -306,7 +306,7 @@ N071 · You can see them all in our hall this morning. A student at the counter,
 
 > 1 C: "The four pillars, in our own hall"
 
-N072 · People could also send in their own ideas for it, through a government website, MyGov.
+N072 · The government even invited citizens to send their own ideas for Viksit Bharat through its online portal, MyGov.
 
 > 1 C: "Citizens' ideas through MyGov"
 
@@ -348,7 +348,7 @@ N081 · No. Two of them are in disguised unemployment. If they left, the harvest
 
 > 1 C: "Two are in disguised unemployment"
 
-N082 · And the last note. India is rich, so the World Bank has it in the group upper middle income. Farida puts her pen down. Which group is right?
+N082 · And the last note. India is a huge economy, so the World Bank puts it in the upper-middle-income group. Farida puts her pen down. Which group is right?
 
 > 1 C: "Note 4: "upper-middle income"?" · H: 6 s
 

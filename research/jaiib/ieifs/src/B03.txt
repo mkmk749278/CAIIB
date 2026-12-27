@@ -13,7 +13,7 @@ Mythili from Tawa Bank has a customer here, Ratan. He has forty crates of tomato
 First his side, the supply. Then the meeting point, with a sum. And then we see what happens when a government sets the price, or puts a tax on it. || 1. Supply 2. Meeting point, with a sum 3. When the State sets a price
 ## Ratan's side
 The man calls eight rupees a kilo. Ratan does not lift his hand. At this price he does not even get back his diesel. At fifteen he sells ten crates, and at twenty-five he sells all of them. || Rs 8 → 0 crates · Rs 15 → 10 · Rs 25 → 40
-You see, it is just the other way round than with the buyers. The higher the price, the more is offered. This is the law of supply. || LAW OF SUPPLY: price up → quantity supplied UP, other things equal
+You see, it is the exact opposite of buyers. The higher the price, the more is offered. This is the law of supply. || LAW OF SUPPLY: price up → quantity supplied UP, other things equal
 A table of this is a supply schedule. And the line that you draw from it goes up, from the bottom left to the top right. || SUPPLY SCHEDULE: table · SUPPLY CURVE: slopes UP
 Why up? One kilo more costs him more. He has to hire people, and he must take the far field too. Only a better price makes that worth it. || Producing more costs more → needs a better price
 And do not mix up two things. He has forty crates on the cart. That is his stock. At fifteen rupees he offers ten of them, and that is his supply. || STOCK = what he has · SUPPLY = what he offers at a price
@@ -28,7 +28,7 @@ And if ten new farmers begin with tomatoes, there are simply more on the market.
 And the wishes of the buyers? They do not belong here. If people suddenly love tomatoes, that moves the other line, the demand. The paper puts this trap into almost every list. || TASTE of buyers → moves DEMAND, not supply
 New machines, higher wages, the taste of the customers, a new tax. Which of these has nothing to do with supply? || Machines · wages · customers' taste · tax: which does NOT affect supply? || 7
 The taste of the customers. || TASTE
-How strongly does he react? Count it as before, the change of the quantity by the change of the price. The price goes up by twenty per cent, and he offers thirty per cent more. || ELASTICITY OF SUPPLY = % quantity ÷ % price · price +20%, quantity +30%
+How strongly does he react? Calculate it as before: percentage change in quantity divided by percentage change in price. The price goes up by twenty per cent, and he offers thirty per cent more. || ELASTICITY OF SUPPLY = % quantity ÷ % price · price +20%, quantity +30%
 How much is that, and is it elastic? || Elasticity? || 9
 Thirty by twenty is one and a half. More than one, so elastic. || 30 ÷ 20 = 1.5 → ELASTIC
 Tomorrow morning he can hardly react, because the plants need three months. In a year he can plant a second field. So supply becomes more elastic with time. || LONG RUN: supply is more elastic than in the short run
@@ -39,7 +39,7 @@ He calls ten. Now all the buyers shout, and the farmers look at the sky. Too lit
 At eighteen it becomes quiet. Just as many crates are offered as are wanted. He knocks on the wood, sold. || Rs 18: offered = wanted
 This is the equilibrium price. There is nothing left over, and nothing is missing. So it is also called the market clearing price. || EQUILIBRIUM PRICE = MARKET CLEARING PRICE: quantity demanded = quantity supplied
 On paper it is the point where the two lines cross. || The point where the two curves CROSS
-A statement says, above the equilibrium price there is a shortage. Is it right? || "Above the equilibrium price there is a shortage": right? || 7
+A statement says that above the equilibrium price there is a shortage. Is that right? || "Above the equilibrium price there is a shortage": right? || 7
 No. Above it there is a surplus. The price is high, so many want to sell and few want to buy. || ABOVE → SURPLUS
 And how much shortage is there exactly at the equilibrium? || Shortage at the equilibrium? || 6
 None. And no surplus either. || Zero shortage, zero surplus
@@ -51,7 +51,7 @@ Now bring all prices to one side, and all plain numbers to the other. A hundred 
 Seventy-two by six is twelve. The price is twelve rupees. || 72 ÷ 6 = 12 → P = 12
 But watch out, what does the paper want? The quantity. So put twelve into one of the two sentences. Four times twelve is forty-eight, and a hundred less forty-eight is fifty-two. || Q = 100 − 48 = 52
 And test it with the other one. Twenty-eight plus twenty-four is fifty-two as well. Good. || Check: 28 + 24 = 52 ✓
-Twelve stands among the options too, and it waits for those who stop too early. || Trap: 12 is the PRICE, 52 the QUANTITY
+Twelve will also be in the options, waiting as a trap for those who stop too early. || Trap: 12 is the PRICE, 52 the QUANTITY
 Now you, and take paper. The buyers want eighty, less two times the price. The farmers offer twenty, plus the price. || DEMAND: Q = 80 − 2P · SUPPLY: Q = 20 + P
 What are the price and the quantity? || Price? Quantity? || 30
 Eighty less twenty is sixty. Three times the price is sixty, so the price is twenty. The quantity is twenty plus twenty, forty. || 60 = 3P → P = 20 · Q = 40
@@ -71,13 +71,13 @@ If the market price was fifteen, many want to buy at ten, but few want to bake. 
 And if the ceiling is at twenty, but the market price is fifteen? Then nothing happens. It is as if I forbade you to jump higher than the house. || Ceiling ABOVE equilibrium → no effect
 The other way is a floor. The State wants to protect the farmer, and says, nobody may pay less than this for wheat. || PRICE FLOOR: a legal MINIMUM price, e.g. a support price
 If it is above the market price, much is offered and little is bought. The sacks pile up, and the State has to buy them. || Floor ABOVE equilibrium → SURPLUS
-You read in the newspaper that rice is dearer because the government has limited its export. Is that so? If less goes abroad, more stays at home, and at home the price rather falls. Abroad it rises. || EXPORT LIMITS: more rice at home → home price tends to fall, world price rises
+Sometimes you read in the newspaper that rice is costlier because the government has limited its export. Is that true? If less goes abroad, more stays at home, so the price at home actually falls. Abroad it rises. || EXPORT LIMITS: more rice at home → home price tends to fall, world price rises
 And a tax? One rupee on each kilo. Who really bears it, the buyer or the farmer? The one who cannot get out of the way. || TAX: who bears it? The side that reacts LESS (the more INELASTIC side)
 Everybody needs salt, and so the buyer pays the tax on salt, although the shop sends it to the State. || Salt: buyers bear most of the tax
 A city orders that a room may cost at most five thousand a month, though the market price is eight thousand. What will come of it? || Rent ceiling Rs 5,000, market price Rs 8,000: result? || 7
 A shortage of rooms. || SHORTAGE
 ## Amravati, Wardha Bank
-At Wardha Bank in Amravati there is a loan file for a dal mill, and in it are four remarks about the market. Irfan has collected them, and Sulabha wants to know what each one does to the price. || Wardha Bank, Amravati: a dal mill
+Now let us apply these rules to a real bank file in Amravati. At Wardha Bank, there is a loan file for a dal mill with four market remarks that Irfan has collected, and Sulabha wants to know what each one does to the price. || Wardha Bank, Amravati: a dal mill
 Diesel has become dearer. Which line moves, and in which direction? || Diesel dearer: which curve, which way? || 8
 The supply, to the left. || SUPPLY · LEFT
 Three new mills are opening in the region. What will that do to the price of dal, if everything else stays the same? || Three new mills: the price of dal? || 7
