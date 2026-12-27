@@ -13,11 +13,11 @@ Which help is there for a business that begins with only an idea? That is where 
 We begin with them. Then we look at the old crafts, where the opposite is needed. And at the end we go to the one bank whose name appears everywhere in between. || New ideas · old crafts · SIDBI · Make in India
 ## Reva: Startup India
 Reva sells something that did not exist before, and if it works, it can grow to a thousand villages within a year. Such a young business with a new idea is a startup. || STARTUP: young, new idea, can grow fast
-For her there is Startup India, since January twenty sixteen. Its aim is not one loan. It wants a whole surrounding in which new ideas can grow and give work to many people. || STARTUP INDIA (16 January 2016): an ecosystem for innovation, growth and jobs
+For her there is Startup India, launched in January twenty sixteen. Its aim is not just one loan, it wants to build a whole ecosystem where new ideas can grow and create jobs. || STARTUP INDIA (16 January 2016): an ecosystem for innovation, growth and jobs
 Fewer forms, help from experienced people, help with taxes. And for that a government department must first recognise her as a startup. || Recognition by DPIIT (the department for industry)
 How long is a startup young? Ten years from the day it was founded. And its sales may not go above a hundred crore rupees in any year. || Up to 10 YEARS old · turnover up to Rs 100 CRORE
 What help does she get at each step? At the very beginning there is no product, only a trial. For that there is a seed fund. A seed, because nothing is growing yet. || Step 1, trial and first model: SEED FUND (Rs 945 crore)
-Later she needs large money to grow. Then the government uses a fund of funds. It does not give the money to Reva. It gives it to other funds, and they look for the good startups. || Step 2, growth: FUND OF FUNDS, Rs 10,000 crore, managed by SIDBI
+Later she needs much bigger funding to grow. Then the government uses a fund of funds. It does not give the money to Reva directly; it gives it to other funds, and they look for good startups. || Step 2, growth: FUND OF FUNDS, Rs 10,000 crore, managed by SIDBI
 That is a favourite place for a wrong statement. The fund of funds does not put its money directly into a startup. || Fund of Funds → funds registered with SEBI (AIFs) → startups. Never directly
 And if she wants a bank loan without security, there is a guarantee for startups too, up to twenty crore rupees. || Step 3, bank loan: CREDIT GUARANTEE for startups, up to Rs 20 crore (old: 10)
 A company with a clever machine for coconuts is twelve years old. It sells for only five crore a year. Can it be recognised as a startup? || 12 years old, sales Rs 5 crore: a startup? || 7
@@ -60,26 +60,26 @@ NMCP has the word competitiveness in it. It makes factories able to compete. And
 A testing laboratory that forty small foundries share. Which of the three has paid for it, ASPIRE, NMCP or MSE-CDP? || One laboratory for 40 foundries: which scheme? || 7
 MSE-CDP, because it is something common for a cluster. || MSE-CDP
 ## One bank, three doors
-Did you notice whose name has come up again and again? SIDBI, the bank for small industry. It gave the fund to the startups, and it stands behind the guarantee. And it has three things of its own. || SIDBI = SMALL INDUSTRIES DEVELOPMENT BANK OF INDIA
+Behind many of these schemes sits one institution: SIDBI, the bank for small industry. It runs the startup fund of funds, stands behind the credit guarantee, and also has three tools of its own. || SIDBI = SMALL INDUSTRIES DEVELOPMENT BANK OF INDIA
 The first is a portal, Udyami Mitra. Mitra is a friend. A small firm can look at loans from many banks there, compare them, and somebody helps with the papers. Past papers have asked for this portal more than forty times. || UDYAMI MITRA: SIDBI's portal · credit from many lenders + handholding
 Udyam and Udyami Mitra sound like brothers, but they are not. Udyam is the register, from the ministry. Udyami Mitra is the helper, from SIDBI, and it is optional. || UDYAM = register (ministry) · UDYAMI MITRA = help with loans (SIDBI), not compulsory
 The second is an app, GST Sahay. A micro firm sells goods and writes a bill with GST. The app sees the bill, and lends money against it, on the phone and without paper. || GST SAHAY: SIDBI's app · small loans against INVOICES · for MICRO enterprises
 It is like a tap. You open it when you need water, and not for the whole year. That is why they say, on tap. || "On tap": a small amount, whenever a bill needs it
 And the third has a friendly name, SMILE. SIDBI Make in India soft loan fund. Soft, because you pay back late and gently. || SMILE = SIDBI MAKE IN INDIA SOFT LOAN FUND for MSMEs
-Up to ten years, and in the first three years perhaps nothing at all. It begins with ten lakh for machines, and twenty-five lakh for everything else. || Up to 10 years, moratorium up to 36 months · from Rs 10 lakh (equipment) or Rs 25 lakh (others)
+You get up to ten years to repay, with a moratorium of up to three years. The minimum loan is ten lakh for machines, and twenty-five lakh for everything else. || Up to 10 years, moratorium up to 36 months · from Rs 10 lakh (equipment) or Rs 25 lakh (others)
 Why does a firm need this? A bank lends only if the owner also brings a part. If his part is too small, the soft loan fills the gap. || It fills the gap in the owner's own money (quasi-equity)
 But watch out for a trap. There is another SMILE, from another ministry, and it helps transgender persons and people who beg. The same name, and quite different people. || The other SMILE: Ministry of Social Justice: marginalised persons
 Three situations at the counter. A tailor wants to compare the offers of five banks. A shop wants money today against a bill with GST. A factory needs a gentle loan for ten years. Which of SIDBI's three does each of them need? || Compare banks · money against a bill · a gentle long loan || 12
 Udyami Mitra, GST Sahay and SMILE. || UDYAMI MITRA · GST SAHAY · SMILE
 ## The lion
 All these firms make something in this country, and that has a name and a picture too. A lion made of cog wheels. Make in India, from September twenty fourteen. || MAKE IN INDIA: 25 September 2014
-Its wish is that the world designs and builds its goods here. And the campaign rests on four things that are all new. || Aim: a global hub for design and manufacturing
+Its aim is that the world designs and builds its goods here. And the campaign rests on four pillars that are all new. || Aim: a global hub for design and manufacturing
 New processes, so that you do not need forty stamps to open a factory. New infrastructure, that means roads, ports and industrial areas. || 1. NEW PROCESSES (ease of doing business) · 2. NEW INFRASTRUCTURE
 New sectors, some that foreigners could not enter before. And a new mindset. The officer helps the businessman, and no longer sits on his file. || 3. NEW SECTORS · 4. NEW MINDSET: government as a helper
 The best known result is in your hand. Almost every phone that is used in India is now made in India. || 99.2% of the mobile phones used in India are made here
 You remember the production linked incentive, the reward for more production, with its fourteen sectors. Mobile phones are in it, medical devices, and cars. If a paper asks which of these three belong to it, take all of them. || PLI, 14 sectors: mobile phones, medical devices, automobiles: all three are in
 New processes, new sectors, new consumer, new mindset. One of them has been smuggled in. Which one? || Which is NOT a pillar of Make in India? || 7
-New consumer. In its place belongs new infrastructure. || NEW INFRASTRUCTURE, not "new consumer"
+New consumer. In its place should be new infrastructure. || NEW INFRASTRUCTURE, not "new consumer"
 ## Coimbatore, Kovai National Bank
 Far in the south, in Coimbatore, looms and pumps can be heard on every street. At Kovai National Bank Imtiaz has written answers for four customers. Valli wants you to look at them. || Kovai National Bank, Coimbatore
 A woman wants eighty lakh for her first cold store. Imtiaz writes, Startup India, because it is a start. Which scheme is right? || First cold store, a woman, Rs 80 lakh: which scheme? || 7

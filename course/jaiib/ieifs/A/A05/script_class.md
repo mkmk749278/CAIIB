@@ -104,11 +104,11 @@ N022 · Gauri's mother does it differently. She says, whoever brings flowers may
 
 > 1 C: "Gauri's mother makes offers"
 
-N023 · A country does that with taxes and cheap credit. It says where it wants to go, and makes it pleasant for private companies to go along. This is indicative planning.
+N023 · A country does that with taxes and cheap credit. It shows where it wants to go, and makes it attractive for private companies to join in. This is indicative planning.
 
 > 1 C: "INDICATIVE PLANNING: broad targets, and incentives for private firms"
 
-N024 · India was never as strict as the Soviet Union, but in the beginning the State held many things in its own hand. After the reforms of nineteen ninety-one it changed clearly to the second way. With the eighth plan, from nineteen ninety-two.
+N024 · India was never as strict as the Soviet Union, but in the beginning the government kept many sectors under its own control. After the reforms of nineteen ninety-one, it shifted clearly to indicative planning, starting with the eighth plan in nineteen ninety-two.
 
 > 1 C: "India: INDICATIVE planning from the 8TH PLAN (1992-97)"
 
@@ -138,7 +138,7 @@ N030 · India tried it only for a short time, from nineteen seventy-eight to eig
 
 > 1 C: "India: 1978-80 · idea of GUNNAR MYRDAL"
 
-N031 · And if the money becomes short in the middle? Then you save only the most important things. The priest and the food stay, the elephant goes. That is a core plan.
+N031 · And what if the money runs short midway? Then you keep only the most important things. The priest and the food stay, the elephant goes. That is a core plan.
 
 > 1 C: "CORE PLAN: when money is short, only the essential projects"
 
@@ -176,7 +176,7 @@ N039 · And when both are not enough, there is a third way, and it is the danger
 
 > 1 C: "DEFICIT FINANCING: borrowing from RBI · drawing down cash balances with RBI"
 
-N040 · What happens then? There is more money in the market, but not one shirt more to buy. So the shirt becomes dearer. That is why this way must stay small.
+N040 · What happens then? There is more money in the market, but not a single extra shirt to buy. So the shirt becomes costlier, which means inflation. That is why this route must stay small.
 
 > 1 C: "More money, no more goods → prices rise"
 
@@ -206,7 +206,7 @@ N046 · In two ways. One is written in the Constitution. The Finance Commission 
 
 > 1 C: "1. FINANCE COMMISSION: Article 280 of the Constitution · tax share and grants"
 
-N047 · The other way went through the Planning Commission. It gave the states extra money for the plan, and there you had to be on good terms. This commission did not stand in the Constitution at all.
+N047 · The other way went through the Planning Commission. It gave the states extra money for the plan, and there you had to be on good terms. This commission was not mentioned in the Constitution at all.
 
 > 1 C: "2. PLANNING COMMISSION: plan grants · NOT in the Constitution"
 
@@ -278,7 +278,7 @@ N063 · Wrong. It wants to make it easier to do business, and to make Indian fac
 
 ## Vellore, Palar Bank
 
-N064 · Let us leave the family alone now, and take the train south, to Vellore. At Palar Bank, Selvi and Yusuf are reading an old speech that is to go up on the wall. They have a red pencil.
+N064 · Let us leave Deshraj's family to their wedding plans now, and take the train south to Vellore to spot a few mistakes. At Palar Bank, Selvi and Yusuf are reading an old speech that is to go up on the wall, with a red pencil in hand.
 
 > 1 C: "Palar Bank, Vellore: a red pencil"
 

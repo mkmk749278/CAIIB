@@ -32,7 +32,7 @@ N005 · Reva sells something that did not exist before, and if it works, it can 
 
 > 1 C: "STARTUP: young, new idea, can grow fast"
 
-N006 · For her there is Startup India, since January twenty sixteen. Its aim is not one loan. It wants a whole surrounding in which new ideas can grow and give work to many people.
+N006 · For her there is Startup India, launched in January twenty sixteen. Its aim is not just one loan, it wants to build a whole ecosystem where new ideas can grow and create jobs.
 
 > 1 C: "STARTUP INDIA (16 January 2016): an ecosystem for innovation, growth and jobs"
 
@@ -48,7 +48,7 @@ N009 · What help does she get at each step? At the very beginning there is no p
 
 > 1 C: "Step 1, trial and first model: SEED FUND (Rs 945 crore)"
 
-N010 · Later she needs large money to grow. Then the government uses a fund of funds. It does not give the money to Reva. It gives it to other funds, and they look for the good startups.
+N010 · Later she needs much bigger funding to grow. Then the government uses a fund of funds. It does not give the money to Reva directly; it gives it to other funds, and they look for good startups.
 
 > 1 C: "Step 2, growth: FUND OF FUNDS, Rs 10,000 crore, managed by SIDBI"
 
@@ -212,7 +212,7 @@ N048 · MSE-CDP, because it is something common for a cluster.
 
 ## One bank, three doors
 
-N049 · Did you notice whose name has come up again and again? SIDBI, the bank for small industry. It gave the fund to the startups, and it stands behind the guarantee. And it has three things of its own.
+N049 · Behind many of these schemes sits one institution: SIDBI, the bank for small industry. It runs the startup fund of funds, stands behind the credit guarantee, and also has three tools of its own.
 
 > 1 C: "SIDBI = SMALL INDUSTRIES DEVELOPMENT BANK OF INDIA"
 
@@ -236,7 +236,7 @@ N054 · And the third has a friendly name, SMILE. SIDBI Make in India soft loan 
 
 > 1 C: "SMILE = SIDBI MAKE IN INDIA SOFT LOAN FUND for MSMEs"
 
-N055 · Up to ten years, and in the first three years perhaps nothing at all. It begins with ten lakh for machines, and twenty-five lakh for everything else.
+N055 · You get up to ten years to repay, with a moratorium of up to three years. The minimum loan is ten lakh for machines, and twenty-five lakh for everything else.
 
 > 1 C: "Up to 10 years, moratorium up to 36 months · from Rs 10 lakh (equipment) or Rs 25 lakh (others)"
 
@@ -262,7 +262,7 @@ N060 · All these firms make something in this country, and that has a name and 
 
 > 1 C: "MAKE IN INDIA: 25 September 2014"
 
-N061 · Its wish is that the world designs and builds its goods here. And the campaign rests on four things that are all new.
+N061 · Its aim is that the world designs and builds its goods here. And the campaign rests on four pillars that are all new.
 
 > 1 C: "Aim: a global hub for design and manufacturing"
 
@@ -286,7 +286,7 @@ N066 · New processes, new sectors, new consumer, new mindset. One of them has b
 
 > 1 C: "Which is NOT a pillar of Make in India?" · H: 7 s
 
-N067 · New consumer. In its place belongs new infrastructure.
+N067 · New consumer. In its place should be new infrastructure.
 
 > 1 C: "NEW INFRASTRUCTURE, not "new consumer""
 
