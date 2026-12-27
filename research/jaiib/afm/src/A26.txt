@@ -1,0 +1,115 @@
+# A26 · "The auditors come on Monday" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: A11.1 A11.2 A11.4 A11.6 (audit and its types, risk based internal audit, internal audit function, inspection).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · rules as on 31 December 2026". Banking Regulation Act, 1949, sections 30 and 35; RBI Internal Audit Directions, 2025.
+- Story: Porunai Bank, Tenkasi, Monday: Zakira, Thenmozhi, Isakki the peon, the auditor Mr Ganapathy. Case: Agasthiya Bank, Bonacaud: Lissy, Naushad.
+- Greeting / goodbye: fresh for A26.
+===
+## Opening
+Straighten the chairs, they are here. Four people with four bags, and Isakki brings five teas, because he counts himself. || JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026
+Thenmozhi asked who comes and what each one looks for. That is the question of the exam as well. It describes a check in one sentence, and you have to say its name. || one sentence → which AUDIT?
+We go around the table, from one to the next. Then you learn how the bank decides which branch is checked first, and what the Reserve Bank itself may do. || 1 KINDS of audit · 2 RISK BASED internal audit · 3 the RBI's own INSPECTION
+## Around the table
+An audit is a check by somebody who did not do the work himself. That is the whole idea. || AUDIT = a check by someone INDEPENDENT
+The first at the table is Mr Ganapathy. He comes from outside, a chartered accountant, once a year. A law demands it, and a law is also called a statute. || STATUTE = LAW → STATUTORY AUDIT: outside auditor, once a year
+He says whether the yearly accounts show a true and fair view. Next time we stay with him for a whole class. || → opinion: TRUE AND FAIR VIEW
+The second one is from our own head office. Her department checks how well the bank controls itself. Internal audit. || INTERNAL AUDIT: the bank's own independent department
+The third one is hardly a guest any more. He sits with us every day and checks transactions right after we have made them. Concurrent audit. Concurrent means, at the same time. || CONCURRENT AUDIT: along with the daily work
+And the fourth one has only a calculator with her. Did we charge the right interest? The locker rent, the commission, the fees? She looks for income that has leaked away. || REVENUE AUDIT = INCOME LEAKAGE AUDIT: interest · commission · locker rent · charges
+Which audit finds that locker rent was not collected for two years? || Locker rent not collected: found by which audit? || 7
+The revenue audit. || REVENUE AUDIT
+## The one nobody wants to see
+A fifth one is not here today, and Zakira is glad. The forensic auditor comes when there is a suspicion. || FORENSIC AUDIT: when FRAUD is suspected
+He does not ask whether the accounts are fair. He asks who took the money, how, and where it went. || who? how? where did the money go?
+And he collects it so carefully that a court can use it as evidence. This is the point that the paper always asks. || → EVIDENCE for a COURT
+One past question had four statements on him. He gathers evidence for a court. He only checks whether the sums are right. He finds out where a picture is false. He avoids naming the person who did it. || 1 evidence for a court · 2 only arithmetic · 3 finds a false picture, fraud · 4 avoids naming the person
+Which two are right? || Which TWO are right? || 10
+The first and the third. || 1 and 3
+Is finding fraud also the main purpose of the statutory audit, that yearly check of the accounts? || FRAUD detection = main purpose of the STATUTORY audit? || 7
+No. Its purpose is an opinion on the accounts. || NO
+## Two more for the list
+Computers need a check too. Who may enter the system, are the data right, does the bank go on when the power fails? That is the information systems audit, or IS audit. || INFORMATION SYSTEMS (IS) AUDIT: access · data · continuity
+It is planned by risk as well, like the internal audit that we come to in a moment. || risk based too
+The Institute of Chartered Accountants has a standard for internal audit where computers do the work. Older papers ask its number, fourteen. || ICAI: Standard on Internal Audit, SIA 14 = Internal Audit in an INFORMATION TECHNOLOGY environment
+Today it has been replaced by number five hundred and twenty, with the same title. || replaced by SIA 520
+And if a loan is big, somebody has to look again at the papers of the house or land behind it. The legal audit. From which amount on, do you think? || LEGAL AUDIT of title deeds: credit of Rs ? and above
+Five crore and above. And again and again, until the loan is paid back. || Rs 5 CRORE and above · repeated until fully REPAID
+A loan of seven crore on a hotel. Is one look at the title deeds enough? || Loan 7 crore: title deeds checked ONCE, enough? || 8
+No. They are checked again from time to time until it is repaid. || NO: PERIODIC legal audit
+## What can go wrong for an auditor
+Mr Ganapathy stirs his tea. Even a careful auditor can say, everything is fine, and be wrong. This danger has a name and a formula. || AUDIT RISK = a wrong opinion
+First, some businesses are difficult by nature. Dollars, big loans, a lot of cash. That is inherent risk. || INHERENT RISK: in the business itself
+Second, the bank's own controls may not catch a mistake. Control risk. || CONTROL RISK: the bank's controls miss it
+Third, the auditor may not find it either. Detection risk. || DETECTION RISK: the auditor misses it
+Multiply the three, and you have the audit risk. || AUDIT RISK = INHERENT × CONTROL × DETECTION
+Only one of the three is in the auditor's own hands. Which one? || Which one can the AUDITOR change? || 8
+Detection risk. If he looks at more, he misses less. || DETECTION RISK
+## Which branch first?
+Now to the lady from head office. She has nine hundred branches and forty people. In former times her people went to every branch and looked at every voucher. || earlier: every branch, every VOUCHER
+But where should you look first, at a quiet branch in a village, or where they deal in dollars and three officers have just left? || look first where the RISK is
+This is risk based internal audit. The more can go wrong, the sooner and the deeper the check. || RISK BASED INTERNAL AUDIT (RBIA)
+She asks two questions about each branch. How risky is the business? And how weak are the controls? Each answer is low, medium or high. || 1. INHERENT BUSINESS RISK: low · medium · high | 2. CONTROL RISK: low · medium · high
+Three answers here, three answers there. How many boxes does that make on her sheet? || 3 × 3 = ? boxes || 6
+Nine. The risk matrix with nine cells. || RISK MATRIX: 9 CELLS
+In the worst corner both are high. That is extremely high risk, and there she does not take samples. She checks every single transaction. || both HIGH = EXTREMELY HIGH RISK → 100% of transactions tested
+How often must the bank make this assessment? || RISK ASSESSMENT: how often? || 7
+At least once a year. || at least ANNUALLY
+The Board of the bank decides on the policy. The plan for the year it may leave to its Audit Committee. || BOARD: policy · ANNUAL AUDIT PLAN may go to the AUDIT COMMITTEE of the Board (ACB)
+What are the two sides of the nine boxes? || RBIA matrix: its two sides? || 9
+The risk in the business, and the risk in the controls. || INHERENT BUSINESS RISK · CONTROL RISK
+## Free from everybody
+The lady gets no bonus when our branch gives more loans. Why not, asks Thenmozhi. Because then she would like our loans too much. || pay NOT linked to the business she audits
+Her department does no daily work that it later has to check. It even checks the risk management department. || independent · no operating work · audits even RISK MANAGEMENT
+First the branch itself takes care. Then risk management. Then she. Three lines of defence, and she is the third. || 1st the business · 2nd RISK MANAGEMENT · 3rd INTERNAL AUDIT
+May the bank give this whole work to a firm outside? No. It may hire a specialist for something that it cannot do itself. But the report stays with its own people. || INTERNAL AUDIT cannot be OUTSOURCED · experts on contract allowed · report belongs to the bank's staff
+A retired officer of the bank can also help, for three years at most. || retired staff: maximum 3 YEARS
+At the top stands the head of internal audit, a senior executive. He or she stays for at least three years, if possible. || HEAD OF INTERNAL AUDIT: SENIOR EXECUTIVE · preferably at least 3 YEARS
+And for the staff, the Board sets a minimum time as well. || BOARD sets a minimum period for audit staff
+Now the point that they turn around in the exam. The head of internal audit may report to the managing director. Then the Audit Committee must meet this person alone, without the managing director. || reports to the MD & CEO → AUDIT COMMITTEE meets the head ALONE
+How often? || How often? || 6
+At least once in every quarter. || at least once a QUARTER
+An exam statement says, twice a year. Is it right? || "Twice a year": right? || 6
+Wrong. Four times. || WRONG: every quarter
+## The Reserve Bank at the door
+Isakki whispers, and what if the Reserve Bank comes? That is not an audit. That is an inspection. || INSPECTION ≠ AUDIT
+An audit asks, are the accounts true and fair, do the controls work? An inspection asks, do you keep to the rules, are your loans healthy? || AUDIT: true and fair, controls · INSPECTION: rules kept, quality of assets
+The right to do it stands in the Banking Regulation Act, section thirty-five. The Reserve Bank may inspect any bank at any time. And if the Central Government asks for it, it must. || SECTION 35: RBI MAY inspect at any time · MUST if the CENTRAL GOVERNMENT directs
+The bank gets a copy of the report. || bank gets a COPY of the report
+And if it turns out that a bank harms its depositors? Then the Central Government has two weapons. || affairs harm the DEPOSITORS → CENTRAL GOVERNMENT may:
+It can forbid the bank to take new deposits. And it can tell the Reserve Bank to go to court and have the bank closed, that is, wound up. || 1. PROHIBIT fresh deposits · 2. direct RBI to apply for WINDING UP
+What is section thirty-five about? || SECTION 35, Banking Regulation Act: about? || 7
+Inspection of banks. || INSPECTION
+Over all this supervision in the Reserve Bank sits a board of its own. The Board for Financial Supervision. The Governor chairs it, and it normally meets every month. || BOARD FOR FINANCIAL SUPERVISION (BFS): chaired by the GOVERNOR · meets monthly
+It was set up in November nineteen ninety-four, by regulations under section fifty-eight of the Reserve Bank of India Act. || November 1994 · regulations under SECTION 58, RBI ACT
+A statement says, by regulations of nineteen forty-nine. Is that right? || "Regulations of 1949": right? || 6
+Wrong. Nineteen ninety-four. || WRONG: 1994
+## Bonacaud, Agasthiya Bank
+Now let us test you between tea bushes and mist. At Agasthiya Bank in Bonacaud, Lissy opens the door for the guests, and Naushad guesses who they are. || Agasthiya Bank, Bonacaud
+The first says, I am here because sixteen gold loans have false names on them, and the police want papers. Who is it? || Gold loans with FALSE NAMES, evidence for the police: which audit? || 8
+The forensic auditor. || FORENSIC AUDIT
+The second says, last year your control was good and your business simple, so I come only for two days. Which audit is it? || "Low risk, so only two days": which audit? || 9
+Risk based internal audit. || RISK BASED INTERNAL AUDIT
+The third says, thirty accounts were charged nine per cent instead of ten. Which audit is he from? || Interest charged too LOW on 30 accounts: found by? || 7
+Revenue audit. || REVENUE AUDIT
+Is bank audit done only to see whether rules are kept? Naushad says yes. || "Bank audit is ONLY to check compliance": right? || 8
+No. It also looks at the truth of the accounts, at controls and at weak work. || NO: also true and fair view, controls, efficiency
+## Five questions, the way the paper asks them
+The teas are finished, the bags are opened. Five questions. First. What is the formula for audit risk? || 1. AUDIT RISK = ? || 9
+Inherent times control times detection risk. || INHERENT × CONTROL × DETECTION
+Second. What is the primary purpose of a forensic audit? || 2. FORENSIC AUDIT: purpose? || 8
+To investigate fraud and gather evidence for a court. || investigate FRAUD, EVIDENCE for a court
+Third. Whose duty is it to check whether accounting policies are followed, the bookkeeper's or the auditor's? || 3. Checks that ACCOUNTING POLICIES are followed: bookkeeper or AUDITOR? || 7
+The auditor's. || AUDITOR
+Fourth. May a bank outsource its internal audit? || 4. INTERNAL AUDIT: outsource it? || 6
+No. || NO
+Fifth. Who is the chairperson of the Board for Financial Supervision? || 5. BFS: chaired by? || 6
+The Governor of the Reserve Bank. || RBI GOVERNOR
+## From memory
+Collect the five cups with Isakki. For each cup, one kind of audit. Which ones do you remember? || M: STATUTORY (law, true and fair) · INTERNAL (own, by risk) · CONCURRENT (daily) · REVENUE (leakage) · FORENSIC (fraud, court) · IS (computers) · LEGAL (title deeds, 5 crore +) → AUDIT RISK = inherent × control × detection → RBIA: 9 cells, both high = 100%, yearly → no outsourcing, head 3 years, ACB alone each quarter → s. 35 INSPECTION → BFS 1994, Governor || 14
+Statutory, internal, concurrent, revenue, forensic. And for computers and title deeds, two more. || + IS AUDIT · LEGAL AUDIT
+When does internal audit test every transaction? || RBIA: when 100% testing? || 7
+When both risks are high. || EXTREMELY HIGH RISK
+Three of them have gone to the vault. Only Mr Ganapathy is still sitting there, and he has taken a paper out of his bag. || Mr Ganapathy stays
+It is a letter, and the Reserve Bank had to agree before he was allowed to come at all. || an appointment that needs the RBI's approval
+How does somebody become the auditor of a bank, asks Thenmozhi, and for how long? Pull up a chair, he says. || Who chooses him, and when must he leave?

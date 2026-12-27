@@ -22,7 +22,7 @@ N003 · Three must be in cash with the Reserve Bank, and eighteen in safe things
 
 > 1 C: "Rs 3: CRR · Rs 18: SLR"
 
-N004 · The three are the cash reserve ratio, C-R-R. The eighteen are the statutory liquidity ratio, S-L-R. Statutory means, the law wants it.
+N004 · The three are the cash reserve ratio, CRR. The eighteen are the statutory liquidity ratio, SLR. Statutory means, the law wants it.
 
 > 1 C: "CASH RESERVE RATIO (CRR) 3% · STATUTORY LIQUIDITY RATIO (SLR) 18%"
 
@@ -44,7 +44,7 @@ N008 · Fixed deposits come back on a fixed day. That is time.
 
 > 1 C: "TIME: fixed deposits"
 
-N009 · What it owes to other banks is taken out in part. That is why the word net stands in front.
+N009 · What a bank owes to other banks is netted off in part. That is why the word net stands in front.
 
 > 1 C: "NET: money between banks is adjusted"
 
@@ -62,7 +62,7 @@ N012 · On the deposits and other debts, the net demand and time liabilities.
 
 ## The three rupees
 
-N013 · This money is not here in the strong room. It is in our account with the Reserve Bank, in cash, and only in cash.
+N013 · First, let us take the cash reserve ratio, CRR. This money is not kept here in the strong room; it sits in our account with the Reserve Bank, in cash, and only in cash.
 
 > 1 C: "CRR: CASH, in the account with the RBI"
 
@@ -128,7 +128,7 @@ N028 · There is no limit.
 
 ## The eighteen rupees
 
-N029 · And now you may turn round. Do you see gold? A few packets. That could count. But most of it is something else.
+N029 · Now let us move to the second twin, the statutory liquidity ratio, SLR. Look inside, a few packets of gold can count, though most of it is kept in something else.
 
 > 1 C: "SLR: what counts?"
 
@@ -186,7 +186,7 @@ N042 · Twenty-four, Banking Regulation Act.
 
 ## Side by side
 
-N043 · Two shelves, one beside the other. Left C-R-R, right S-L-R. Let me go down once.
+N043 · Two shelves, one beside the other. Left CRR, right SLR. Let me go down once.
 
 > 1 C: "CRR ↔ SLR"
 
@@ -202,11 +202,11 @@ N046 · Does it earn? Left no. Right yes.
 
 > 1 C: "NO interest ↔ EARNS interest"
 
-N047 · Which act? Left the Reserve Bank of India Act, right the Banking Regulation Act.
+N047 · Which act? For CRR, the Reserve Bank of India Act for scheduled banks; for SLR, the Banking Regulation Act.
 
 > 1 C: "RBI ACT, 42 ↔ BANKING REGULATION ACT, 24"
 
-N048 · Limits? Left none. Right forty per cent.
+N048 · Statutory limits? For CRR, none; for SLR, an upper limit of forty per cent and no lower limit.
 
 > 1 C: "NO limit ↔ MAXIMUM 40%"
 
@@ -218,7 +218,7 @@ N050 · If both go up, banks can lend less, and prices calm down. If they go dow
 
 > 1 C: "RATIO UP → less lending · DOWN → more lending"
 
-N051 · S-L-R must be kept only in cash. Is that true?
+N051 · SLR must be kept only in cash. Is that true?
 
 > 1 C: ""SLR only in cash": true?" · H: 6 s
 
@@ -226,7 +226,7 @@ N052 · No, gold and government securities count too.
 
 > 1 C: "NOT TRUE"
 
-N053 · Banks earn interest on their C-R-R money. Is that true?
+N053 · Banks earn interest on their CRR money. Is that true?
 
 > 1 C: ""Banks earn interest on CRR": true?" · H: 6 s
 
@@ -242,7 +242,7 @@ N056 · The Reserve Bank.
 
 > 1 C: "RESERVE BANK"
 
-N057 · The Reserve Bank raises the C-R-R. Does lending go up or down?
+N057 · The Reserve Bank raises the CRR. Does lending go up or down?
 
 > 1 C: "CRR up: lending?" · H: 7 s
 
@@ -284,13 +284,13 @@ N066 · They have gold for twenty crore, cash for eighty, and free government bo
 
 > 1 C: "20 + 80 + 750 = ? needed: 900" · H: 16 s
 
-N067 · No. That is eight hundred and fifty. Fifty crore are missing.
+N067 · No. That adds up to eight hundred and fifty crore, so fifty crore is missing.
 
 > 1 C: "850 → Rs 50 CRORE short"
 
 ## Five questions, the way the paper asks them
 
-N068 · Deshraj closes the door again, so listen without looking. First. What does C-R-R stand for?
+N068 · Deshraj closes the door again, so listen without looking. First. What does CRR stand for?
 
 > 1 C: "1. CRR stands for?" · H: 6 s
 

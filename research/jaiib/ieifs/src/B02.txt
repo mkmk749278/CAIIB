@@ -25,7 +25,7 @@ And if you draw the table, you get a line. The price goes up the side, the quant
 The line runs down, from the top left to the bottom right. High price, little is sold. Low price, a lot is sold. || DEMAND CURVE: slopes DOWN from left to right
 That is the law of demand. If the price goes up, people buy less, as long as everything else stays as it is. || LAW OF DEMAND: price up → quantity demanded down, other things equal
 These last words matter. If Guddi raises her price on the day when a train with six hundred pilgrims stops, she sells more all the same. The law is not broken. Something else has changed. || "Other things equal" = CETERIS PARIBUS
-A student writes, a normal demand curve goes upwards. What do you think of it? || "A normal demand curve slopes upwards" || 6
+A student writes that a normal demand curve slopes upwards. Is that right or wrong? || "A normal demand curve slopes upwards" || 6
 Wrong, it goes down. || DOWNWARD
 ## Two reasons why we buy less
 Why do people buy less, when the price goes up? There are two reasons, and the paper wants both names. || Price up → less bought: two effects
@@ -54,7 +54,7 @@ What can move the line? Income first. If people earn more, they buy more fruit. 
 Is it so with everything? No. The coarse rice of the poor family. If they earn more, they buy less of it, and take a better one. Such a thing is called inferior. || NORMAL good: income up → demand up · INFERIOR good: income up → demand DOWN
 Second, the price of other things. If bananas get dearer, people come to Guddi. Bananas and mangoes replace each other, they are substitutes. || 2. RELATED GOODS · SUBSTITUTES: banana dearer → mango demand UP
 And if petrol gets dearer, fewer cars are sold, because they belong together. Those are complements. || COMPLEMENTS: petrol dearer → car demand DOWN
-Then taste, like after the doctor. The number of people. And what they expect for tomorrow. || 3. TASTE · 4. POPULATION · 5. EXPECTATIONS
+Next come changes in taste, like after the doctor's advice on television, the number of buyers, and what people expect prices to be tomorrow. || 3. TASTE · 4. POPULATION · 5. EXPECTATIONS
 Three things happen. Guddi lowers her price. A college opens beside her with two thousand students. And apples become dearer. Which of these does not move the line? || Own price falls · a college opens · apples dearer: which does NOT shift the curve? || 9
 Her own price. With this she only walks along the line. || OWN PRICE = movement along the curve
 A clerk is promoted and gets a higher salary. What happens to his demand for inferior rice? || Higher salary: demand for an inferior good? || 6
@@ -65,16 +65,16 @@ The answer is a number, the elasticity. You ask, by how many per cent did the qu
 Yesterday the price went up by ten per cent, from a hundred to a hundred and ten. The quantity fell by twenty per cent, from fifty kilos to forty. Twenty by ten is two. || Price 100 → 110 = +10% · quantity 50 → 40 = −20% · 20 ÷ 10 = 2
 Two is more than one. The customers react strongly, the demand is elastic, like a rubber band. || More than 1 = ELASTIC (strong reaction)
 And salt? If salt doubles in price, you still put it into the dal. The quantity hardly moves. This is less than one, inelastic. || Less than 1 = INELASTIC, e.g. salt
-What does that mean for the money in the box? If the demand is elastic, Guddi earns more when she lowers her price. With salt it is the other way round. || ELASTIC: price down → total income UP · INELASTIC: price up → total income UP
+What does that mean for the cash in Guddi's box? When demand is elastic, lowering the price brings in more money; with inelastic salt, it works the other way round. || ELASTIC: price down → total income UP · INELASTIC: price up → total income UP
 Now you. The price of umbrellas falls by ten per cent, and four per cent more are sold. How large is the elasticity, and what kind is it? || Price −10%, quantity +4%: elasticity? Which kind? || 12
 Four divided by ten is zero point four. Less than one, so it is inelastic. || 4 ÷ 10 = 0.4 → INELASTIC
-There are two sisters of this number. Instead of the price you can take the income. If it is above zero, the good is normal, and below zero it is inferior. || INCOME ELASTICITY: positive = NORMAL · above 1 = luxury · negative = INFERIOR
+Price elasticity has two close cousins. First, income elasticity, where you use income instead of price: above zero means a normal good, and below zero means an inferior good. || INCOME ELASTICITY: positive = NORMAL · above 1 = luxury · negative = INFERIOR
 Or you take the price of another good, which is called cross elasticity. Tea gets costlier, and more coffee is sold. Plus, so they are substitutes. Petrol gets costlier, and fewer cars are sold. Minus, so they are complements. || CROSS ELASTICITY: PLUS = substitutes · MINUS = complements
-Petrol goes up by ten per cent, and car sales fall by five per cent. What is the cross elasticity, and what are the two for each other? || Petrol +10%, cars −5%: cross elasticity? || 12
+Petrol goes up by ten per cent, and car sales fall by five per cent. What is the cross elasticity, and how are these two goods related? || Petrol +10%, cars −5%: cross elasticity? || 12
 Minus zero point five. They are complements. || −5 ÷ 10 = −0.5 → COMPLEMENTS
 ## Rourkela, Brahmani Bank
 To Rourkela now. Brahmani Bank is looking at the shop of a customer before it gives him a larger limit. Joseph has watched him for a week, and Swati wants to know what it means. || Brahmani Bank, Rourkela
-When the shop next door raised the price of coffee, our customer sold more tea. What are tea and coffee for each other? || Coffee dearer, more tea sold: they are ...? || 6
+When the shop next door raised the price of coffee, our customer sold more tea. How are tea and coffee related? || Coffee dearer, more tea sold: they are ...? || 6
 Substitutes. || SUBSTITUTES
 Since the steel plant pays more, he sells less of the cheapest millet. What kind of good is it? || Wages up, less cheap millet sold: which kind of good? || 6
 An inferior one. || INFERIOR

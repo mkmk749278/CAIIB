@@ -1,0 +1,134 @@
+# A22 · "Which side of the line" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: A7.1 to A7.3 (capital and revenue expenditure, capital and revenue receipts).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · rules as on 31 December 2026". AS 10, AS 26. Calculator: basic, 12 digits.
+- Story: Sankari's workshop, Kuttalam: Sankari, Marimuthu, Zakira, Thenmozhi. Case: Mukurthi Bank, Manjoor: Leela, Anwar.
+- Greeting / goodbye: fresh for A22.
+===
+## Opening
+Stand in the middle of the room, away from the walls, they are still wet. Marimuthu says the paint is an asset. Zakira says it is an expense. Both are quite sure. || JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026
+Thenmozhi draws a line on the floor with a piece of chalk. To the left, what goes into the balance sheet. To the right, what goes into the profit and loss account. || LEFT: Balance Sheet (asset) | RIGHT: Profit & Loss (expense)
+Every bill of this business has to fall on one side. Today you learn to throw it on the right side in five seconds, because the exam gives you a bill and nothing more. || every bill: LEFT or RIGHT?
+And at the end we do the same with money that comes in. || first money OUT, then money IN
+## The two sides
+On the left stands the new filling machine. It was bought once, it works for five years, and Sankari can fill more jars than before. || Filling machine: bought ONCE · works for YEARS · MORE jars
+This is capital expenditure. It buys something lasting, or it makes a lasting thing better. It goes into the balance sheet as an asset. || CAPITAL EXPENDITURE → ASSET in the BALANCE SHEET
+On the right stand the wages, the rent, the electricity. They come again every month, and after the month their use is over. || Wages · rent · electricity: AGAIN and AGAIN, used up in the year
+This is revenue expenditure. It keeps the business running, and it goes into the trading or the profit and loss account. || REVENUE EXPENDITURE → TRADING or PROFIT & LOSS
+So ask three questions. Does it bring something for more than one year? Does it make us able to do more than before? Is it a thing that does not come back every month? || 1. use for MORE than one year? 2. MORE capacity, longer life, lower cost? 3. NOT recurring?
+Yes means left. No means right. || YES → capital · NO → revenue
+Regular costs that come again and again. Are they a feature of capital expenditure? || Regular, recurring costs: a feature of CAPITAL expenditure? || 7
+No, of revenue expenditure. || NO: REVENUE
+And for how long does the benefit of revenue expenditure last? || Benefit of REVENUE expenditure: how long? || 7
+Not beyond the current year. || within ONE accounting year
+## Two things that do not decide
+Now the wall. It cost eight thousand. Marimuthu says, that is a lot of money, so it must be an asset. || "It cost a lot, so it is an asset"
+The amount does not decide. A hotel pays fifty lakh for electricity, and it is still an expense. And a chair for eight hundred can be an asset. || the AMOUNT alone does NOT decide
+And how you pay does not decide either. Cash, cheque, or on credit, it is all the same. || CASH or CREDIT does NOT decide
+So what does paint do? It keeps the wall as it was. Sankari does not fill one jar more because of it. || Paint KEEPS the wall as it was
+Even if it lasts three years? A factory paints and repairs its hall every three years for five lakh, and wants to show it as an asset. || Factory: painting and repairs every 3 years, Rs 5,00,000, as an ASSET?
+Is that correct? || Correct? || 9
+No. It only keeps the hall as it is. Revenue expenditure. || NO: it only MAINTAINS → REVENUE
+Zakira wins. The eight thousand go to the right of the line. || Paint Rs 8,000 → REVENUE
+## Everything until it is ready
+Now throw the bills of the filling machine. The price, ninety thousand. Left, of course. || Machine 90,000 → LEFT
+The lorry that brought it from Coimbatore. The men who fitted it. The oil for the first test. Marimuthu wants to throw them to the right, transport, wages, oil. || Transport · installation wages · testing: right?
+But without them the machine would not run. Everything that brings an asset to its place and makes it ready for use belongs to the asset. || everything until READY FOR USE → part of the ASSET
+You know this from the class on depreciation. So the freight on a new machine is capital expenditure. || FREIGHT on a new machine → CAPITAL
+Wages are paid for installing a machine. Which account do you debit? || Wages for INSTALLING a machine: debit which account? || 8
+The machinery account. || MACHINERY A/c, not Wages
+Now a sum. A machine costs forty thousand, testing one thousand, preparing the site five thousand. Moving the whole factory costs twenty thousand, and the opening of a new branch ten thousand. || Machine 40,000 · testing 1,000 · site 5,000 · moving the factory 20,000 · opening a branch 10,000
+What is the capital expenditure? || Capital expenditure? || 13
+Forty-six thousand. Moving and opening do not belong to the machine. || 40,000 + 1,000 + 5,000 = Rs 46,000
+Here is one that surprises people. A family inherits land, and somebody lives in the old hut on it. They pay that person to move out, and then they pull the hut down. || Paying someone to VACATE the land · DEMOLISHING an old hut
+Both make the land ready for use. So both are added to the cost of the land. || both → added to the cost of LAND (capital)
+## Before and after
+The same work can stand on two different sides. It depends on when you do it. || the same work, two sides: WHEN?
+Marimuthu buys an old lorry, second-hand, and it does not even start. He pays thirty thousand to put it in order. This happens before it can be used. || SECOND-HAND lorry, repaired BEFORE first use
+So it is part of the price of a working lorry. Capital. || → CAPITAL
+One year later he changes the brakes for four thousand. The lorry only stays what it was. || a year later: new brakes 4,000
+Which side? || Which side? || 6
+Revenue. || REVENUE
+A company buys a building for ten lakh and renovates it for fifty thousand, before it moves in. || Building 10,00,000 · renovation 50,000 BEFORE use
+Capital or revenue? || The Rs 50,000? || 8
+Capital. The building now stands at ten lakh fifty thousand. || CAPITAL → Rs 10,50,000
+A small part of a machine that cost twenty lakh is worn out, and a new one costs five thousand. || Machine 20 lakh · worn part replaced, Rs 5,000
+Which side? || Which side? || 7
+Revenue. The machine works as before, no more. || REVENUE
+But if you throw out the old machine and buy one that makes twice as many jars at half the cost, that is a new asset. Capital. || NEW machine, more output, lower cost → CAPITAL
+## The hard pairs
+Three pairs come again and again, so we lay them side by side. || Three PAIRS
+Lawyers. You buy land, and the lawyer writes the deed. That belongs to the land. But if a neighbour later claims your land, and the lawyer defends it, you only keep what you have. || LAWYER to BUY land → CAPITAL · to DEFEND your title → REVENUE
+Buildings. A second floor gives more room. Whitewash gives none. The law forces a cinema to build one more exit. It is new and it stays. || NEW FLOOR, EXTRA EXIT → CAPITAL · WHITEWASH → REVENUE
+Third pair, research and development. You met it last time. Research is always an expense. Development becomes an asset when all six conditions are met. || RESEARCH → REVENUE, always · DEVELOPMENT → CAPITAL if all 6 conditions are met
+A lawyer defends the title to a house that you have owned for years. Capital or revenue? || Lawyer DEFENDS an old title: capital or revenue? || 8
+Revenue. || REVENUE
+And designing software for five lakh, which a company will use for years? || Designing SOFTWARE, Rs 5 lakh, used for years? || 7
+Capital, as an intangible asset. || CAPITAL: intangible asset
+## A third group that has almost gone
+Older books have a third heap, between left and right. A huge advertising campaign, for example. The money is gone, but people will remember it for three years. || Older books: DEFERRED REVENUE EXPENDITURE
+They called it deferred revenue expenditure and put a part of it into each of the three years. || spread over some years
+The standard for intangible assets has closed this door. Advertising, training, starting a company, moving a business. All of that is an expense, at once. || AS 26: ADVERTISING · TRAINING · START-UP costs · RELOCATION → EXPENSE at once
+So a big advertising campaign for a new pickle. Which side? || Big ADVERTISING campaign: which side? || 7
+Revenue. || REVENUE (old books: deferred revenue)
+## Why the line matters
+Is this only a quarrel between clerks? Zakira wipes the chalk from her hands. For a bank it is one of the most important things in a balance sheet, she says. || Why does a BANK care?
+Suppose the owner puts repairs of two lakh on the left. Then the expense is missing on the right. What happens to the profit? || Repairs 2 lakh shown as an ASSET: profit? || 9
+It is too high, by two lakh. And the assets are too high as well. || PROFIT too high · ASSETS too high
+He looks richer than he is, to get a loan. In the paper this is called window dressing. || REVENUE treated as CAPITAL → WINDOW DRESSING
+And the other way round. He throws a machine to the right, as an expense. Then profit and assets are too low. A part of his wealth is hidden. || CAPITAL treated as REVENUE → profit and assets too LOW → SECRET RESERVE
+A computer is written off as office expense. Is the profit of the year too high or too low? || Computer as OFFICE EXPENSE: profit? || 8
+Too low. || TOO LOW
+## Money that comes in
+Now the same line for money that comes in. Sankari got a bank loan of two lakh. Is that income? || Bank LOAN 2,00,000 received: income?
+Of course not. She has to give it back. So it goes to the left, into the balance sheet, as a liability. || NO: must be repaid → LIABILITY
+This is a capital receipt. It creates a debt or capital, or it makes a fixed asset disappear. Loans, shares, debentures, and the money for an old machine. || CAPITAL RECEIPT: creates a LIABILITY or CAPITAL, or REDUCES a FIXED ASSET → loans · shares · debentures · sale of fixed assets
+And a grant of the government for buying a machine counts here too. || + government GRANT for a fixed asset
+A revenue receipt comes from the daily business, again and again. Sales, rent, interest, commission. And a bad debt that somebody pays after all. || REVENUE RECEIPT: SALES · RENT · INTEREST · COMMISSION · BAD DEBT RECOVERED → Trading or P&L
+It creates no debt, and it takes away no asset. || no liability, no asset reduced
+Why is money from debentures a capital receipt? || Money from DEBENTURES: why capital? || 9
+Because the company must pay it back. It creates a liability. || creates a LIABILITY to repay
+Sale of pickles, issue of shares, a term loan. Which one is not a capital receipt? || Sale of goods · issue of shares · term loan: NOT a capital receipt? || 7
+The sale of goods. || SALE OF GOODS
+One thing needs care. An old machine stands in the book at thirty thousand, and it is sold for thirty-six thousand. || Old machine: book value 30,000 · sold for 36,000
+The thirty-six thousand are the capital receipt. Only the gain goes into the profit and loss account. How much is it? || Capital receipt 36,000 · to P&L only the GAIN = ? || 8
+Six thousand. || Rs 6,000
+And interest on capital that an owner receives, is it capital because of its name? No. It comes every year, it is revenue income. || INTEREST ON CAPITAL received → REVENUE income
+## How much was added?
+One small sum from past papers fits here. You see the fixed assets at the beginning of the year, one lakh, and at the end, one lakh twenty thousand. The depreciation of the year was fifteen thousand. || Opening 1,00,000 · closing 1,20,000 · depreciation 15,000: ADDED in the year?
+Without buying anything, only eighty-five thousand would be left at the end. But there are one lakh twenty thousand. || Without purchase: 1,00,000 − 15,000 = 85,000
+So how much was bought? || Bought? || 9
+Thirty-five thousand. || 1,20,000 − 85,000 = Rs 35,000
+The rule is, closing minus opening, plus depreciation. || CLOSING − OPENING + DEPRECIATION
+## Manjoor, Mukurthi Bank
+Now let us test you, chalk in hand. At Mukurthi Bank in Manjoor, Leela and Anwar sort the bills of a vegetable cold store. || Mukurthi Bank, Manjoor
+A new cold room was added, so that twice as much fits in. || NEW cold room, twice the space
+Left or right? || Left or right? || 6
+Left, capital. || CAPITAL
+The monthly service of the cooling motor. || MONTHLY service of the motor
+Left or right? || Left or right? || 6
+Right, revenue. || REVENUE
+The owner sold an old weighing bridge and entered the full price as income. What does Anwar say? || Old weigh bridge sold, FULL price shown as income: right? || 9
+Wrong. The price is a capital receipt. Only the gain or loss goes to profit and loss. || NO: only GAIN or LOSS to P&L
+He also shows road repairs of three lakh as an asset. What does Leela do with his profit? || Repairs 3 lakh shown as ASSET: Leela's correction to the profit? || 9
+She takes three lakh off. || PROFIT − 3,00,000
+## Five questions, the way the paper asks them
+The paint is almost dry. Five questions, five throws. First. Freight on a new machine. Capital or revenue? || 1. FREIGHT on a new machine? || 6
+Capital. || CAPITAL
+Second. Wages for routine repairs? || 2. Wages for ROUTINE REPAIRS? || 6
+Revenue. || REVENUE
+Third. Legal fees for buying land? || 3. LEGAL FEES for BUYING land? || 6
+Capital. || CAPITAL
+Fourth. Which of these does not decide, the length of the benefit, or the way of payment? || 4. Does NOT decide: length of benefit, or way of PAYMENT? || 8
+The way of payment. || WAY OF PAYMENT
+Fifth. A bad debt is recovered. Which kind of receipt is it? || 5. BAD DEBT recovered: which receipt? || 7
+A revenue receipt. || REVENUE receipt
+## From memory
+Rub out the chalk line with your foot. Which three questions did you ask each bill? || M: more than 1 YEAR? more CAPACITY / life? NOT recurring? → CAPITAL (asset) · else REVENUE (P&L) → until READY = capital · maintain = revenue → pairs: lawyer buy / defend, floor / whitewash, development / research → advertising = expense → revenue as capital: profit too high → receipts: liability or asset sold = CAPITAL, daily business = REVENUE || 13
+Use for more than a year, more capacity or life, and does it come back every month? || YEARS · CAPACITY · RECURRING
+Money comes in and must be paid back. Which receipt? || Money in, must be PAID BACK: which receipt? || 6
+A capital receipt. || CAPITAL RECEIPT
+There is a knock on the open door. It is Mr Selvaraj, who has three hotels at the waterfalls. He wants pickles for sixty thousand, today. || Mr Selvaraj: pickles for Rs 60,000
+But he can pay only after the season, in three months. Sankari looks at Zakira. She needs the money now, for limes. || pays in THREE MONTHS · she needs money NOW
+Zakira takes a sheet of paper out of her bag. There is an old trick, she says. Bring him a chair. || A sheet of paper that solves both?

@@ -1,0 +1,116 @@
+# A24 · "The bill goes to the bank" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: A8.4 (entries for acceptance, honour, discounting, endorsement, collection, dishonour, retirement, renewal).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · rules as on 31 December 2026". General accounting practice; Negotiable Instruments Act, 1881. Calculator: basic, 12 digits.
+- Story: From Kuttalam to Porunai Bank, Tenkasi: Sankari, Mr Selvaraj, Ponnusamy, Zakira. Case: Parambikulam Commercial Bank, Anaimalai: Geetha, Salim.
+- Greeting / goodbye: fresh for A24.
+===
+## Opening
+Hold the envelope while Sankari locks her bicycle. In it lies the bill for sixty thousand, accepted by Mr Selvaraj, and we carry it into our own bank. || JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026
+What does she write in her book, and what does he write in his? Every step of this paper makes an entry, or makes none, and the exam loves the places where there is none. || each step: an ENTRY, or NONE
+We go along the life of the bill. It is born, it travels, it is paid, or it is not paid. You always look into two books, hers and his. || BORN → TRAVELS → PAID or NOT PAID · two books: DRAWER and DRAWEE
+## The bill is born
+Before the bill, Mr Selvaraj stood in her book as a debtor, with sixty thousand. Now she holds something better than his word. She holds his signature. || before: debtor SELVARAJ 60,000
+This is a new asset, bills receivable. So she debits bills receivable. And his page is empty now, so she credits Mr Selvaraj. || SANKARI (drawer): BILLS RECEIVABLE Dr 60,000 → To Selvaraj 60,000
+Now go to his side. He owed Sankari money. Now he owes on a paper. So he debits Sankari, and credits bills payable. || SELVARAJ (drawee): Sankari Dr 60,000 → To BILLS PAYABLE 60,000
+The same bill is an asset for her and a liability for him. || bills RECEIVABLE = asset · bills PAYABLE = liability
+P accepts a bill of five thousand, which Q has drawn on him. What is the entry in P's book? || P accepts Q's bill, 5,000: entry in P's books? || 12
+Debit Q, credit bills payable. || Q Dr 5,000 → To Bills Payable 5,000
+And in Q's book? || In Q's books? || 9
+Debit bills receivable, credit P. || Bills Receivable Dr 5,000 → To P 5,000
+## It stays in the drawer
+The simplest life first. Sankari keeps the bill at home until the due day, and Mr Selvaraj pays. || kept until the due day, PAID
+Money comes in, and the bill is gone. Debit cash or bank, credit bills receivable. || DRAWER: Cash / Bank Dr → To Bills Receivable
+He gives money, and his debt is gone. Debit bills payable, credit bank. || DRAWEE: Bills Payable Dr → To Cash / Bank
+When a bill is paid on time, we say that it is honoured, or met. || PAID = HONOURED = MET
+Is bills receivable debited on the day when the bill is met? || Bill MET on the due date: is Bills Receivable DEBITED? || 8
+No. It is credited, because the bill leaves. || NO: CREDITED
+## It is sold to the bank
+But Sankari needs limes today. So Ponnusamy takes the bill, and our bank discounts it. Three months, twelve per cent a year. || DISCOUNTED: Rs 60,000 · 3 months · 12% a year
+The charge is called discount. Sixty thousand, times twelve per cent, times three twelfths. || DISCOUNT = 60,000 × 12% × 3 ÷ 12
+How much is it? || Discount? || 10
+One thousand eight hundred. || Rs 1,800
+So fifty-eight thousand two hundred go to her account. The one thousand eight hundred are her cost. And the bill has left her. || net: 60,000 − 1,800 = 58,200
+So she debits bank fifty-eight thousand two hundred, debits discount one thousand eight hundred, and credits bills receivable with the full sixty thousand. || Bank Dr 58,200 · Discount Dr 1,800 → To Bills Receivable 60,000
+Now look into the other book. What does Mr Selvaraj write, when she sells the bill to the bank? || SELVARAJ's books, when she discounts: entry? || 9
+Nothing. He owes sixty thousand on the same day as before. || NO ENTRY: his debt is unchanged
+And the bank? The bill is now an asset of ours. It has a name of its own, bills purchased and discounted. Debit it with the full amount. || BANK: BILLS PURCHASED & DISCOUNTED Dr 60,000
+Credit Sankari's account with fifty-eight thousand two hundred, and credit discount received with one thousand eight hundred. It is income for us. || → To Sankari's account 58,200 → To DISCOUNT received 1,800
+Now you. A bill of two lakh, three months, twelve per cent. How much reaches the customer's account? || 2,00,000 · 3 months · 12%: net amount credited to the customer? || 13
+One lakh ninety-four thousand. || 2,00,000 − 6,000 = Rs 1,94,000
+A bill of ten thousand is discounted, and nine thousand eight hundred come in. What is the entry of the drawer? || Bill 10,000 · proceeds 9,800: drawer's entry? || 12
+Debit bank nine thousand eight hundred, debit discount two hundred, credit bills receivable ten thousand. || Bank Dr 9,800 · Discount Dr 200 → To Bills Receivable 10,000
+## It goes to a creditor, or only for collection
+There are two other journeys. She could have paid the salt merchant with it. She endorses the bill to him. || ENDORSED to a creditor
+Her debt to him becomes smaller, so debit the salt merchant. The bill has gone, so credit bills receivable. || Creditor Dr → To Bills Receivable
+And he, who receives it, debits bills receivable and credits Sankari. || ENDORSEE: Bills Receivable Dr → To Endorser
+Or she gives it to the bank only for collection. She gets no money yet, and the bill is still hers. She only writes that it is no longer in the house. || SENT FOR COLLECTION: still hers, no money yet
+Debit bills sent for collection, credit bills receivable. || BILLS SENT FOR COLLECTION Dr → To Bills Receivable
+When the bank has the money, debit bank, credit bills sent for collection. || money comes: Bank Dr → To Bills Sent for Collection
+A draws a bill of five thousand on B and endorses it to C. What is A's entry on that day? || A draws 5,000 on B, endorses to C: entry in A's books on endorsement? || 12
+Debit C, credit bills receivable. || C Dr 5,000 → To Bills Receivable 5,000
+And what does B write, the one who will pay? || B's books? || 6
+No entry. || NO ENTRY
+Keep this one sentence for the exam. Discounting, endorsing, collecting, all this is the business of the drawer. The drawee writes nothing. || DISCOUNT · ENDORSE · COLLECT → DRAWEE: no entry
+## He does not pay
+Three months later. The hotels were empty this season. Mr Selvaraj cannot pay, and the bill comes back. The notary has noted it, for one hundred rupees. || DISHONOURED · noting charges Rs 100
+What is he now, in Sankari's book? A debtor again. And he owes her a little more, the bill and the hundred. So one thing is always the same. Debit the drawee with both. || ALWAYS: DRAWEE Dr = bill + noting charges = 60,100
+Only the credit changes. Ask, where was the bill, and who has lost the money? || CREDIT: who has the bill, who lost the money?
+Was it in her own drawer? Then credit bills receivable sixty thousand, and cash one hundred, because she paid the notary. || kept: To Bills Receivable 60,000 → To Cash 100
+Had she sold it to the bank? Then the bank takes everything back from her account. Credit bank sixty thousand one hundred. || discounted: To BANK 60,100
+Had she given it to the salt merchant? Then she owes him again. Credit the salt merchant. || endorsed: To ENDORSEE 60,100
+And with collection, credit bills sent for collection with the bill, and the bank with the hundred. || for collection: To Bills Sent for Collection 60,000 → To Bank 100
+Mr Selvaraj writes the reverse of what he wrote at the beginning. Debit bills payable, debit noting charges, credit Sankari. || DRAWEE: Bills Payable Dr 60,000 · Noting Charges Dr 100 → To Sankari 60,100
+A bill was discounted with the bank and is dishonoured. In the drawer's book, whom do you credit? || Discounted bill, DISHONOURED: drawer credits? || 9
+The bank. || BANK
+You see the entry, debit the drawee, credit bills receivable. The bill was accepted long ago. What has happened? || Entry: DRAWEE Dr → To Bills Receivable. What happened? || 9
+The bill was dishonoured. || DISHONOUR
+## He asks for time
+Mr Selvaraj does not run away. He comes himself, with twenty thousand in cash, and asks for three more months. || RENEWAL: pays 20,000 now, the rest later
+So the old bill is cancelled. You write it like a dishonour, only without a notary. He is a debtor for sixty thousand. || 1. cancel the old bill: Selvaraj Dr 60,000
+He pays twenty thousand. Forty thousand are left. But time costs money. Twelve per cent on forty thousand, for three months. || 2. cash 20,000 → 40,000 left · 3. interest 12%, 3 months
+How much interest is that? || Interest? || 10
+One thousand two hundred. || 40,000 × 12% × 3 ÷ 12 = Rs 1,200
+It is income for Sankari. Debit Mr Selvaraj, credit interest. And then she draws the new bill. For how much? || Selvaraj Dr 1,200 → To INTEREST 1,200 · new bill for? || 9
+For forty-one thousand two hundred. || 40,000 + 1,200 = Rs 41,200
+Debit bills receivable, credit Mr Selvaraj, as on the first day. || Bills Receivable Dr 41,200 → To Selvaraj 41,200
+## He pays early
+Now turn the story round. The season was wonderful, and he pays the first bill two months before its time. The bill is retired. || RETIREMENT: paid 2 months EARLY
+For this, Sankari gives him a rebate, nine per cent a year. How much, on sixty thousand for two months? || Rebate 9% a year · 60,000 · 2 months? || 12
+Nine hundred. || 60,000 × 9% × 2 ÷ 12 = Rs 900
+So she gets fifty-nine thousand one hundred. The rebate is her cost. Debit bank, debit rebate, credit bills receivable. || DRAWER: Bank Dr 59,100 · REBATE Dr 900 → To Bills Receivable 60,000
+And for him it is a gain. Debit bills payable, credit bank, credit rebate. || DRAWEE: Bills Payable Dr 60,000 → To Bank 59,100 → To REBATE 900
+The rebate on a retired bill. Who has the income from it? || Rebate on retirement: INCOME for whom? || 7
+The drawee, who paid early. || the DRAWEE (acceptor)
+## Anaimalai, Parambikulam Commercial Bank
+Now let us test you with a cattle feed dealer. At Parambikulam Commercial Bank in Anaimalai, Geetha has the bills, and Salim writes the bank's side. || Parambikulam Commercial Bank, Anaimalai
+The dealer discounts a bill of eighty thousand for two months at nine per cent. What does Salim credit to the discount account? || 80,000 · 2 months · 9%: discount received? || 13
+One thousand two hundred. || 80,000 × 9% × 2 ÷ 12 = Rs 1,200
+And which account does he debit, with how much? || Bank DEBITS which account, how much? || 11
+Bills purchased and discounted, with eighty thousand. || BILLS PURCHASED & DISCOUNTED Dr 80,000
+The bill is dishonoured, and noting costs one hundred and fifty. With how much does the dealer debit his customer? || Dishonoured · noting 150: dealer debits the drawee with? || 8
+Eighty thousand one hundred and fifty. || Rs 80,150
+Another customer sent a bill only for collection. Is it in his book as money in the bank? || Sent for COLLECTION: already money in the bank? || 8
+No. Only when the bank has collected it. || NO: Bills Sent for Collection
+## Five questions, the way the paper asks them
+Ponnusamy stamps the bill, and you have the time of five stamps. First. The drawer endorses a bill of twenty thousand to Z. What does he debit? || 1. Bill 20,000 endorsed to Z: drawer DEBITS? || 8
+Z. || Z Dr 20,000 → To Bills Receivable
+Second. A bill is sent for collection. What is the entry? || 2. Sent for COLLECTION: entry? || 9
+Debit bills sent for collection, credit bills receivable. || Bills Sent for Collection Dr → To Bills Receivable
+Third. The drawee pays on the due day. What does he debit? || 3. Drawee PAYS: he debits? || 6
+Bills payable. || BILLS PAYABLE
+Fourth. The drawer discounts the bill. What is the entry of the drawee? || 4. Drawer discounts: DRAWEE's entry? || 6
+There is none. || NO ENTRY
+Fifth. When is bills receivable debited? || 5. BILLS RECEIVABLE is debited when? || 7
+When an accepted bill is received. || on RECEIPT of an accepted bill
+## From memory
+Put the envelope away, it is empty now. What are the first entries, in her book and in his? || M: ACCEPTED: drawer B/R Dr → drawee; drawee: drawer Dr → B/P → PAID: B/R Cr; B/P Dr → drawer alone: discount (Bank, Discount Dr) · endorse (creditor Dr) · collect (Sent for Collection Dr); drawee NO entry → DISHONOUR: drawee Dr bill + noting, Cr who lost → RENEWAL: + interest, new bill → RETIRED: rebate cost to drawer, income to drawee || 12
+She debits bills receivable, and he credits bills payable. || B/R Dr · B/P Cr
+When a bill is dishonoured, which account is always debited in the drawer's book? || DISHONOUR: always debited? || 7
+The drawee, with the noting charges. || the DRAWEE + noting charges
+And who gives the rebate, the drawer or the drawee? || Who GIVES the rebate? || 6
+The drawer. || DRAWER
+Sankari has her money and goes to buy limes. At the next counter, Marimuthu's friend Kabir has listened to everything, and his eyes shine. || Kabir the tailor has listened
+So I write a bill on Marimuthu, he signs, the bank pays, and nobody has to sell anything? Zakira puts her pen down very slowly. || a bill WITHOUT any sale?
+Take a seat, this may take a while. || A bill with nothing behind it?

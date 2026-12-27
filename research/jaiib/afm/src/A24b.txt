@@ -1,0 +1,108 @@
+# A24b · "A bill with nothing behind it" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: A8.5 and A8.6 (accommodation bills; bills receivable and bills payable books; rebate on bills discounted).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · rules as on 31 December 2026". Negotiable Instruments Act, 1881, section 43. Calculator: basic, 12 digits.
+- Story: Porunai Bank, Tenkasi: Kabir the tailor, Marimuthu, Zakira, Ponnusamy, Thenmozhi. Case: Pandiyar Bank, Pandalur: Rosamma, Ilyas.
+- Greeting / goodbye: fresh for A24b.
+===
+## Opening
+The seat next to Kabir is free. He has already drawn the bill on a paper napkin, ninety thousand rupees, on Marimuthu, for three months. || JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026
+But he has sewn nothing for him, and Marimuthu has bought nothing. The bill looks real, and there is no trade behind it. || no sale, no goods: only a signature
+Such bills exist, and the exam has asked about them for years. You learn what the law says, how two friends share the money, and why Zakira does not like it. After that Ponnusamy shows you the two books for bills, and one entry that every bank makes on the last day of the year. || 1 ACCOMMODATION bills · 2 BILL BOOKS · 3 REBATE on bills discounted
+## A favour between friends
+Kabir needs money for cloth before the festival. Marimuthu wants to help, but he has none either. So he gives him something else, his name. He accepts the bill. || Kabir needs money · Marimuthu lends his NAME
+Kabir takes the bill to a bank, which discounts it, and he has the money. Three months later he gives it to Marimuthu, and Marimuthu pays the bank. || discount → money for 3 months → Kabir gives it back → Marimuthu pays the bill
+To accommodate someone means to do him a favour. This is an accommodation bill. Drawn and accepted without consideration, that is, without anything given for it, only to raise money for a time. || ACCOMMODATION BILL: WITHOUT CONSIDERATION, only to raise short-term money
+It has two nicknames that the paper uses. Kite bill, because it flies on nothing but air. And wind bill. || = KITE BILL = WIND BILL
+What is missing behind an accommodation bill that every trade bill has? || Behind a trade bill, not behind this one: what? || 8
+A real sale of goods. || a real SALE
+A bill that two friends accept to help each other is called a mutual bill. Is this name right in the paper? || "MUTUAL BILL": right name? || 7
+No. Accommodation bill. || NO: ACCOMMODATION BILL
+## What the law says
+Now suppose the two friends quarrel. Can Kabir go to court and say, Marimuthu, you accepted, so pay me ninety thousand? || Can Kabir claim the money from Marimuthu?
+No. He gave him nothing for it. Between the two friends, the bill creates no duty to pay. || between the two friends: NO obligation
+But the bank gave real money for this bill. Does Marimuthu's favour help him against the bank? Not at all. The bank can take the full amount from him. || a HOLDER FOR VALUE (the bank) → can recover from every earlier party
+Marimuthu had to pay the bank out of his own pocket. Can he get it back from Kabir? Yes. Kabir had the money. || MARIMUTHU paid → can recover from KABIR
+And if Kabir himself pays the bill, can he ask Marimuthu for a share? || KABIR paid himself: can he recover from Marimuthu? || 9
+No. The one who got the favour cannot ask the one who gave it. || NO: the accommodated party cannot recover
+Marimuthu tells the bank, I never bought anything, so I do not pay. Is he right? || Marimuthu to the BANK: "I bought nothing, I do not pay." Right? || 8
+No. The bank gave value for the bill. || NO: holder for value
+## Sharing the money
+Often both friends need money. Then they share what the bank pays, and here comes a sum that you must be able to do. || both use the money → SHARE
+Ninety thousand, three months, twelve per cent. How much is the discount? || 90,000 · 3 months · 12%: discount? || 10
+Two thousand seven hundred. So eighty-seven thousand three hundred come in. || 90,000 × 12% × 3 ÷ 12 = 2,700 → net 87,300
+Kabir takes two thirds, Marimuthu one third. How much does Marimuthu get? || Kabir 2/3 · Marimuthu 1/3 of 87,300: Marimuthu gets? || 11
+Twenty-nine thousand one hundred. Kabir keeps fifty-eight thousand two hundred. || 29,100 · Kabir 58,200
+And the cost, the two thousand seven hundred, who carries it? Both, in the same proportion. || the DISCOUNT is shared in the SAME ratio
+So how much of the discount is Marimuthu's? || Marimuthu's share of 2,700? || 9
+Nine hundred. And Kabir's is one thousand eight hundred. || 900 · Kabir 1,800
+Three months go by. Marimuthu has to pay the whole ninety thousand to the bank, for he is the acceptor. So Kabir must bring him his part before that day. How much? || Before the due date, Kabir brings his part: how much? || 11
+Sixty thousand. Two thirds of ninety thousand, not of what the bank paid. || 90,000 × 2/3 = Rs 60,000 (of the FULL bill)
+Check it. Kabir had fifty-eight thousand two hundred and gives sixty thousand. The difference is one thousand eight hundred, his part of the cost. It fits. || 60,000 − 58,200 = 1,800 = his discount
+And the entries? Exactly those of a trade bill. Bills receivable, bills payable, discount. Nothing new. || ENTRIES: the SAME as for a trade bill
+The entries for accommodation bills are different from those for trade bills. True or false? || Different entries from a trade bill: true? || 7
+False. || FALSE: the same
+## Why Zakira says no
+So why does Zakira shake her head? Think what the bank sees. A bill with two good names. It believes that somewhere pickles were sold and will bring money. || the bank believes in a SALE that never was
+But nothing was sold. So no money will come by itself. Then the friends draw a new bill to pay the old one, and another to pay that. Each one is a little bigger, because of the discount. || no goods → no money → a NEW bill pays the OLD one → bigger each time
+One day a bank says no, and the whole kite falls down. That is why a banker asks for the invoice and the transport paper. || a banker asks for: INVOICE · TRANSPORT document
+Marimuthu pushes the napkin back. Kabir will ask for a small loan in the normal way. || Kabir applies for a small loan
+Which papers show a banker that a bill has a real sale behind it? || Real sale: which papers show it? || 9
+The invoice and the transport document. || INVOICE · TRANSPORT DOCUMENT
+## Two books for bills
+Now come over to Ponnusamy. Mr Selvaraj's bill is not the only one. Before a festival a trader may hold forty of them, and each has another due day. || forty bills, forty due dates
+So he keeps a book for the bills that he received. The bills receivable book. And another for the bills that he accepted. The bills payable book. || BILLS RECEIVABLE BOOK: bills received · BILLS PAYABLE BOOK: bills accepted
+You remember day books, like the sales book. These two work the same way. They are books of first entry, not ledger accounts. || SUBSIDIARY books = books of ORIGINAL ENTRY
+In the bills receivable book, each customer is credited on his own page at once. And at the month end, the total goes in one line to the debit of bills receivable. || B/R BOOK: each debtor Cr at once · periodic TOTAL → Dr of BILLS RECEIVABLE A/c
+In the bills payable book, each supplier is debited at once. Where does the total go? || B/P BOOK: each creditor Dr at once · TOTAL → ? || 9
+To the credit of bills payable. || → Cr of BILLS PAYABLE A/c
+What stands in the columns? The date, the names, the term, the due day with the days of grace, the amount. And a last column, what became of it. || COLUMNS: date · names · term · DUE DATE (with 3 days of grace) · amount · REMARKS: honoured, discounted, endorsed, dishonoured
+The due day is the most important one. Whoever forgets it does not present the bill in time. || forget the due date → bill not PRESENTED in time
+A buyer accepted your bill. In which of your two books do you write it? || Bill received from a BUYER: which book? || 6
+In the bills receivable book. || BILLS RECEIVABLE BOOK
+The total of the bills receivable book. Is it posted to the debit or to the credit of the bills receivable account? || B/R book TOTAL: debit or credit? || 7
+To the debit. || DEBIT
+## The last day of the year
+One thing is left, and it belongs only to banks. On the first of March, our bank discounted Sankari's bill. Three months, and we wrote one thousand eight hundred as income on that day. || Discounted 1 MARCH · 3 months · income Rs 1,800
+But our year ends on the thirty-first of March. Of these three months, how many belong to this year? || How many of the 3 months belong to this year? || 7
+Only one. || 1 (March) · next year: April, May
+So two thirds of the discount are not earned yet. How much is that? || Not yet earned: 2/3 of 1,800? || 8
+One thousand two hundred. || Rs 1,200
+We take it out of this year's income. Debit interest and discount, credit an account with a confusing name. Rebate on bills discounted. || INTEREST & DISCOUNT Dr 1,200 → To REBATE ON BILLS DISCOUNTED 1,200
+Do not mix it up with the rebate for a customer who pays early. This one is discount that we have already taken, but not yet earned. || ≠ rebate for early payment · = UNEARNED DISCOUNT
+You know such a case. Income received in advance. So where does it stand in the balance sheet, with the assets or with the liabilities? || REBATE ON BILLS DISCOUNTED: asset or liability? || 8
+With the liabilities. || LIABILITY: Schedule 5, Other Liabilities and Provisions
+And on the first of April, the entry is turned round, and the one thousand two hundred become income of the new year. || 1 April: Rebate on Bills Discounted Dr → To Interest & Discount
+A bank discounted a bill on the first of February for four months, and took two thousand. How much is unearned on the thirty-first of March? || 1 February · 4 months · discount 2,000: unearned on 31 March? || 12
+One thousand. Two of the four months are still to come. || 2,000 × 2 ÷ 4 = Rs 1,000
+## Pandalur, Pandiyar Bank
+Now let us test you far up in the hills. At Pandiyar Bank in Pandalur, Rosamma studies a bill, and Ilyas has a doubt. || Pandiyar Bank, Pandalur
+A timber dealer drew a bill on his brother-in-law, and there is no invoice. What does Rosamma suspect? || Bill on the brother-in-law, NO invoice: suspect? || 8
+An accommodation bill. || ACCOMMODATION BILL
+The two of them shared the proceeds equally. The bill was for forty thousand, and the discount one thousand. How much did each one get? || 40,000 · discount 1,000 · shared equally: each gets? || 11
+Nineteen thousand five hundred. || 39,000 ÷ 2 = Rs 19,500
+How much must the dealer bring to his brother-in-law, who has accepted, before the due day? || The drawer must bring to the acceptor? || 9
+Twenty thousand. Half of the full bill. || 40,000 ÷ 2 = Rs 20,000
+The brother-in-law refuses to pay the bank. It was only a favour, he says. Does this help him? || "It was only a favour": does it help against the BANK? || 7
+No. || NO: holder for value
+## Five questions, the way the paper asks them
+Kabir folds his napkin into a boat. Five questions. First. Two other names for an accommodation bill? || 1. ACCOMMODATION BILL: two other names? || 8
+Kite bill and wind bill. || KITE BILL · WIND BILL
+Second. In which proportion do the friends share the discount? || 2. Proceeds shared 2 : 1: how is the DISCOUNT shared? || 7
+In the same proportion as the money. || 2 : 1, the SAME
+Third. Are bill books ledger accounts, or books of original entry? || 3. BILL BOOKS: ledger, or original entry? || 7
+Books of original entry. || ORIGINAL ENTRY
+Fourth. What is rebate on bills discounted? || 4. REBATE ON BILLS DISCOUNTED = ? || 9
+Discount that was received, but not yet earned at the year end. || UNEARNED discount at the balance sheet date
+Fifth. The total of the bills payable book goes to which side of the bills payable account? || 5. B/P book total: which side of Bills Payable A/c? || 7
+To the credit side. || CREDIT
+## From memory
+Let the paper boat swim in your glass. What makes a bill an accommodation bill? || M: ACCOMMODATION = no consideration = KITE, WIND → between friends NO duty, holder for value YES → proceeds and DISCOUNT same ratio, each brings his part of the FULL bill → entries as trade bill → BILL BOOKS: B/R total Dr, B/P total Cr → REBATE ON BILLS DISCOUNTED: unearned, liability, turned round on day 1 || 10
+There is no sale behind it, only the wish for money. || NO CONSIDERATION
+Who can always recover from the acceptor? || Who can recover from the acceptor all the same? || 7
+A holder who gave value, such as the bank. || HOLDER FOR VALUE
+And what do we do on the thirty-first of March with discount for April and May? || Discount for next year's months: what do we do? || 9
+We take it out of the income and show it as a liability. || out of income → REBATE ON BILLS DISCOUNTED
+Thenmozhi has watched all this from behind the counter. Every shop has its books, she says. But I have never seen ours. Where are they? || Every shop has its books. Where are the BANK's?
+Ponnusamy gets up and opens a small door behind the counter that you never noticed. After you. || A door behind the counter: the back office

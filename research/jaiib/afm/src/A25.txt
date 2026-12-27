@@ -1,0 +1,120 @@
+# A25 · "The books of the bank itself" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: A9.1 to A9.3 (slip system, vouchers, contra entries, books of a bank, core banking, branch entries).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · rules as on 31 December 2026". Banking Regulation Act, 1949, section 29. Calculator: basic, 12 digits.
+- Story: Porunai Bank, Tenkasi, before opening time: Ponnusamy, Thenmozhi, Zakira. Case: Idamalai Bank, Vattavada: Annamma, Rafiq.
+- Greeting / goodbye: fresh for A25.
+===
+## Opening
+Lower your head, the door behind the counter is small. In the shelf lie leather books with dust on them, and next to them hums a computer. Both are the books of our bank. || JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026
+Thenmozhi has learnt journal, ledger, trial balance. Now Ponnusamy says something that upsets her. A bank turns this round. We go to the customer's account first. || a shop: JOURNAL → LEDGER → TRIAL BALANCE · a bank: turned round
+Why, how, and which slip is a debit and which a credit, you see in the next minutes. Then you close the cash of a whole day with your own calculator. || 1 SLIP SYSTEM · 2 VOUCHERS · 3 ENTRIES of a day
+## Slips instead of a journal
+Imagine our counter at eleven o'clock. Thirty people wait, and each one wants to see the right balance at once. If we first wrote a journal, the last one would go home at night. || 30 people, each wants the right balance NOW
+But every customer brings a paper anyway. A pay-in slip, a cheque, a withdrawal form. This paper is our first entry. || the customer's own slip = the first record
+From the slip we go straight to the account of the customer. And only at the end of the day, the totals of all slips go to the general ledger. || SLIP → CUSTOMER'S ACCOUNT at once → day's TOTALS → GENERAL LEDGER
+This is the slip system. You may also read slip posting, or voucher posting. || SLIP SYSTEM = VOUCHER POSTING, no separate journal
+Which account does a bank post first, the customer's account or the general ledger? || Posted FIRST in a bank: customer's account or general ledger? || 8
+The customer's account. || the CUSTOMER'S account
+In a shop, a trial balance is made every month or every year. A bank cannot wait so long, for the money belongs to other people. When do you think we make it? || TRIAL BALANCE in a bank: how often? || 8
+Every single day, at closing. || DAILY
+So a mistake is found on the same evening. And nobody makes an entry alone. One person enters, another one checks. Maker and checker. || error found the SAME day · MAKER + CHECKER
+An exam statement says, banks prepare the trial balance of the general ledger every week. Is it right? || "General ledger trial balance: WEEKLY": right? || 7
+No. Daily. || WRONG: DAILY
+## Which slip is which
+Each slip, called a voucher, has a side. Ask only one thing. What happens to the account of the customer? || VOUCHER: which side?
+He takes money out, so he has less with us. A withdrawal form, a cheque, a draft that we pay. These are debit vouchers. || DEBIT VOUCHERS: CHEQUE · WITHDRAWAL FORM · PAID DRAFT, PAY ORDER · DEBIT NOTE
+He brings money, so he has more with us. A pay-in slip. The tax form with which he pays. The application for a draft. These are credit vouchers. || CREDIT VOUCHERS: PAY-IN SLIP · CHALLAN · APPLICATION for a DRAFT
+A challan, that is such a payment form for taxes or fees. || CHALLAN = form for paying taxes or fees
+Mr Ram puts fifty thousand into his savings account. Which voucher is it? || Ram deposits 50,000: which voucher? || 7
+A credit voucher. || CREDIT voucher
+Interest is added to an account. Debit or credit voucher? || INTEREST added to his account: which voucher? || 7
+Credit. || CREDIT voucher
+And when somebody withdraws cash, which voucher is it? || CASH withdrawn: which voucher? || 6
+Debit voucher. || DEBIT voucher
+## One paper with two sides
+There is a third kind, and it is the favourite of the exam. Suppose we give a guarantee for a customer. No money moves today. But we may have to pay one day. || BANK GUARANTEE: no money moves today
+We must not forget it. So we write it on both sides at the same time, with the same amount. In case we have to pay, the customer owes it to us. That is one side. We owe it to somebody. That is the other. || the customer's liability to us = our liability to the other
+Such an entry is called a contra entry. Contra means, one against the other. They stand below the balance sheet, not in it, and they do not change its total. || CONTRA ENTRY: equal Dr and Cr · BELOW the balance sheet, totals unchanged
+The paper for it is a composite voucher. It has the debit and the credit in one. || COMPOSITE VOUCHER: Dr and Cr in ONE paper
+Three things are written like this. A letter of credit, a bank guarantee, and a bill that we only collect. || LETTER OF CREDIT · BANK GUARANTEE · BILLS FOR COLLECTION
+When the guarantee ends, both sides are taken out again. || at the end: REVERSED
+Cheque, pay-in slip, letter of credit. Which one is a composite voucher? || Cheque · pay-in slip · letter of credit: COMPOSITE voucher? || 8
+The letter of credit. || LETTER OF CREDIT
+Does a bank guarantee raise the total of the balance sheet on the day when we give it? || Guarantee given: BALANCE SHEET total higher? || 8
+No. It stands below, as a contra item. || NO
+## From leather to the computer
+Blow the dust off this one. In it Ponnusamy wrote every customer by hand. That was the first stage. || STAGE 1: MANUAL ledgers, bound books
+Then came machines that printed the ledger cards, and later a computer in each branch, on its own. The second stage. || STAGE 2: LEDGER POSTING MACHINES · branch computer = TOTAL BRANCH AUTOMATION
+And today all branches work in one common system, at the same moment. Core banking. || STAGE 3: CORE BANKING SOLUTION: all branches, one database, real time
+Now one click makes all the entries. The customer's account, the general ledger, the entry between branches. And at night the system closes the day. || one entry → customer + general ledger + inter-branch, at once · DAY END in the evening
+But the kinds of books stayed. The principal books are the cash book and the general ledger. All the detailed ones are subsidiary books, for savings, current accounts, deposits, loans, bills. || PRINCIPAL books: CASH BOOK · GENERAL LEDGER | SUBSIDIARY books: savings, current, deposit, loan ledgers, bills registers
+In the general ledger there is one line, savings deposits, with one amount. And all the savings accounts together must give exactly this amount. || total of all savings accounts = ONE line in the GENERAL LEDGER (control account)
+Name the two principal books of a bank. || The two PRINCIPAL books? || 8
+The cash book and the general ledger. || CASH BOOK · GENERAL LEDGER
+## The entries of a day
+It is nearly ten, and the grille goes up. For every entry, think from our side. The money of a customer is our debt. Cash is our property. || customer's deposit = our LIABILITY · cash, loans = our ASSET
+Somebody brings cash for his savings account. Debit cash, credit his account. If he takes cash, just the reverse. || DEPOSIT: Cash Dr → Customer · WITHDRAWAL: Customer Dr → Cash
+He sends money to another customer in our branch. Debit the sender, credit the receiver. || TRANSFER in the branch: Sender Dr → Receiver
+But if the receiver has his account in Madurai, our branch cannot credit him itself. It credits an account between the branches. And Madurai debits this account and credits the receiver. || other branch: Sender Dr → INTER-BRANCH A/c · MADURAI: INTER-BRANCH A/c Dr → Receiver
+Somebody buys a draft for forty thousand and pays forty thousand two hundred in cash. Two hundred are our commission. And the forty thousand, who will get them? || DEMAND DRAFT 40,000 + commission 200, in cash
+The person named in the draft. Until then it is our debt. The account is called drafts payable. || Cash Dr 40,200 → To DRAFTS PAYABLE 40,000 → To COMMISSION 200
+A draft is sold. Which account is credited with the amount of the draft? || Draft sold: its amount is credited to? || 8
+Drafts payable. || DRAFTS PAYABLE
+A customer gives us a cheque on another bank. We send it to the clearing. Debit clearing, credit the customer. But he can use the money only when it has really come. || CHEQUE on another bank: CLEARING Dr → Customer (usable after it is paid)
+A company pays back two lakh fifty thousand of its loan, from its current account. The loan is our asset, and it becomes smaller. What is the entry? || Loan repaid 2,50,000 from the current account: entry? || 11
+Debit the current account, credit the loan account. || Current A/c Dr 2,50,000 → To LOAN A/c 2,50,000
+## A deposit that ends too early
+One entry from past papers needs a minute. A customer has a fixed deposit of one lakh for one year. After six months he needs the money. || FIXED DEPOSIT 1,00,000 · closed after 6 months
+He gets less interest than was agreed. Let us say five per cent, after the penalty. For half a year that makes how much? || 5% a year for 6 months on 1,00,000? || 9
+Two thousand five hundred. || Rs 2,500
+So we debit the fixed deposit with one lakh, for this debt is over. We debit interest paid with two thousand five hundred, for that is our expense. And the customer's savings account is credited with? || Fixed Deposit Dr 1,00,000 · Interest Paid Dr 2,500 → To Customer ? || 8
+One lakh two thousand five hundred. || → To Customer 1,02,500
+And if we had already paid him too much interest, by one thousand? Then we take it back out of the deposit. Debit fixed deposit one lakh, credit interest one thousand, credit the customer ninety-nine thousand. || too much interest paid, 1,000: Fixed Deposit Dr 1,00,000 → To Interest Paid 1,000 → To Customer 99,000
+## Close the cash
+Four o'clock, the grille comes down. The box had two lakh fifty thousand in the morning. Take your calculator. || Opening cash 2,50,000
+Deposits in cash, one lakh eighty thousand. The draft, forty thousand two hundred. How much came in? || IN: 1,80,000 + 40,200 = ? || 9
+Two lakh twenty thousand two hundred. || 2,20,200
+A trader took out ninety-five thousand, and the electricity bill was five thousand two hundred. How much went out? || OUT: 95,000 + 5,200 = ? || 9
+One lakh two hundred. || 1,00,200
+So how much must be in the box now? || Closing cash? || 11
+Three lakh seventy thousand. || 2,50,000 + 2,20,200 − 1,00,200 = Rs 3,70,000
+Ponnusamy counts the notes and nods. If there were one note less, nobody would go home. || counted = book
+## Once a year
+And on the last day of the year, a law tells us how to close. Section twenty-nine of the Banking Regulation Act. Balance sheet and profit and loss account, in the forms of the Third Schedule. || BANKING REGULATION ACT, SECTION 29 · THIRD SCHEDULE
+Form A is the balance sheet, with schedules one to twelve. Form B is the profit and loss account, thirteen to sixteen. || FORM A: BALANCE SHEET, Schedules 1–12 · FORM B: PROFIT & LOSS, Schedules 13–16
+It has to be a true and fair view. If a bank borrows deposits for one night, only to look bigger on that day, that is window dressing, and it is punished. || TRUE AND FAIR VIEW · WINDOW DRESSING is penalised
+Which form is the balance sheet of a bank? || BALANCE SHEET of a bank: Form A or B? || 6
+Form A. || FORM A
+## Vattavada, Idamalai Bank
+Now let us test you in the mountains, where garlic is sold. At Idamalai Bank in Vattavada, Annamma sits at the cash, and Rafiq checks her. || Idamalai Bank, Vattavada
+A farmer hands in a cheque of his own and takes twelve thousand in cash. Which voucher is it? || Own cheque, 12,000 cash taken: which voucher? || 7
+A debit voucher. || DEBIT voucher
+Annamma pays a customer in Kochi, at another branch, from the farmer's account. Whom does she credit? || Farmer's account → customer of ANOTHER branch: she credits? || 9
+The inter-branch account. || INTER-BRANCH A/c
+Her cash was eighty thousand in the morning. Sixty-five thousand came in, and forty-eight thousand went out. How much is in the box? || 80,000 + 65,000 − 48,000 = ? || 11
+Ninety-seven thousand. || Rs 97,000
+The new clerk wants to write a journal entry for each deposit before he posts it. What does Rafiq tell him? || Journal first? || 8
+Post straight from the slip. That is the slip system. || NO: SLIP SYSTEM
+## Five questions, the way the paper asks them
+The light at the counter goes off, only the lamp here is still on. Five questions. First. Pay-in slip. Debit or credit voucher? || 1. PAY-IN SLIP? || 6
+Credit. || CREDIT
+Second. How often is the general ledger balanced in a bank? || 2. General ledger balanced how often? || 6
+Daily. || DAILY
+Third. Which item is written as a contra entry? Name one. || 3. One CONTRA item? || 8
+A letter of credit, a guarantee, or a bill for collection. || LETTER OF CREDIT · GUARANTEE · BILL FOR COLLECTION
+Fourth. A draft is sold for cash. What is debited? || 4. Draft sold for cash: DEBIT? || 6
+Cash. || CASH
+Fifth. In which section of the Banking Regulation Act do you find the yearly accounts? || 5. YEARLY ACCOUNTS: which section? || 7
+Section twenty-nine. || SECTION 29
+## From memory
+Put the leather book back, gently. How does the slip system run, from the paper to the general ledger? || M: SLIP → customer's account → totals → GENERAL LEDGER, balanced DAILY → vouchers: Dr (cheque, withdrawal) · Cr (pay-in, challan) · COMPOSITE (LC, guarantee, collection) = contra → manual → branch computer → CORE BANKING → principal: cash book, general ledger → inter-branch · drafts payable → s. 29, Form A, Form B || 12
+From the slip to the customer's account, and the totals of the day to the general ledger. || SLIP → CUSTOMER → TOTALS → GENERAL LEDGER
+Which kind of voucher has both sides in one paper? || Both sides in ONE paper? || 6
+The composite voucher. || COMPOSITE
+What do we owe when we have sold a draft? || Draft sold: we owe on which account? || 6
+Drafts payable. || DRAFTS PAYABLE
+Thenmozhi wants to switch off the lamp when she sees a printed list next to the computer. Entries between branches. One of them is from May, and nobody has answered it. || an entry between branches, from MAY, unanswered
+Money left Tenkasi seven months ago, she reads, and never arrived? || Where is the money?
+Leave the lamp on. || One lamp, one list

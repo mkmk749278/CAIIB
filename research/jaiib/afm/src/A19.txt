@@ -1,0 +1,125 @@
+# A19 · "Fifty thousand, three years later" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: A6.1 to A6.5 (depreciation: meaning, causes, need, factors, entries).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · rules as on 31 December 2026". AS 10; Companies Act, 2013, section 123 and Schedule II. Calculator: basic, 12 digits.
+- Story: Porunai Bank and the staff store, Tenkasi: Isakki, Ponnusamy, Thenmozhi, Zakira. Case: Aliyar Bank, Pollachi: Sumathi, Basheer.
+- Greeting / goodbye: fresh for A19.
+===
+## Opening
+Hold the cloth in both hands and wipe the big scale, it is full of rice dust. Isakki's question is still in the air. The book says fifty thousand, and nobody would pay that. || JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026
+So is the book wrong? Not wrong, but it is not finished. Every year a part of the scale should have become an expense, and nobody wrote it. || Weighing machine: Rs 50,000 in the book, three years old
+This part has a name, depreciation. It is one of the most asked words in this whole paper. || DEPRECIATION
+Today we answer five things. What it is, what causes it, why a business must write it, what you need to calculate it, and which entry goes into the book. || WHAT · CAUSES · WHY · THREE FIGURES · ENTRY
+## What it is
+Suppose the store bought the scale for fifty thousand and will use it for ten years. Is the whole fifty thousand an expense of the first year? || Rs 50,000 · used 10 years: expense of ONE year?
+That would be unfair. The scale helps to sell rice in every one of the ten years. So each year should carry its part of the cost. || Each year carries its PART of the cost
+This is depreciation. You spread the cost of a tangible asset over its useful life, by a fixed system. The books say, systematic allocation. || DEPRECIATION = systematic ALLOCATION of the depreciable amount over the USEFUL LIFE
+Allocation means sharing out. Notice what it is not. It does not tell you what the scale would bring in the market today. || NOT a valuation, NOT the market price
+And no money leaves the box. The money went out on the day when the scale was bought. So depreciation is a non-cash expense. || NON-CASH expense: no money goes out this year
+It makes the profit smaller and the book value smaller. But the cash stays where it is. || Profit ↓ · book value ↓ · cash: no change
+Wages, depreciation, interest, the electricity bill. Which one is a non-cash expense? || Wages paid · depreciation · interest paid · electricity paid: NON-CASH? || 7
+Depreciation. || DEPRECIATION
+Depreciation increases the cash profit of a business. True or false? || "Depreciation increases cash profit": true? || 7
+False. It does not touch the cash. || FALSE
+## Which things get it
+Thenmozhi walks through the store with her pencil. The scale, yes. The counter, the cupboard, the delivery van, yes. You can touch them, and they serve for years. || Machine · furniture · vehicle · building: YES
+Then the land behind the store, she says. And here you must stop her. Land is not used up. It has no end, so it gets no depreciation. || LAND: unlimited life → NO depreciation
+The building on it does. So if you buy both together, you separate the two prices first. || LAND + BUILDING: separate them; only the BUILDING
+There are rare exceptions, a quarry for example, where the stone is taken out and the land is really used up. || Exception: quarry, landfill site
+What about things that you cannot touch, like software or a patent? They lose value too, but the word changes. It is amortisation. || SOFTWARE, PATENT (intangible) → AMORTISATION
+And a mine or an oil well that is emptied year by year? That is depletion. || MINE, OIL WELL → DEPLETION
+Land, building, machine, vehicle. Which one is not depreciated? || Land · building · machine · vehicle: NOT depreciated? || 6
+Land. || LAND
+Which word do you use for a copyright? || COPYRIGHT: which word? || 6
+Amortisation. || AMORTISATION
+## What eats the value
+What makes the scale worth less? The first cause you can see. Use. The more rice goes over it, the sooner it is worn. || 1. USE
+But suppose it stands in a corner for a year. Does it lose nothing? It rusts all the same. Wear and tear goes on in an idle machine. || 2. WEAR AND TEAR, even when IDLE
+Third, something better comes. A digital scale arrives, and nobody wants the old one, although it works. This is obsolescence. || 3. OBSOLESCENCE: something better comes, or nobody needs it
+Fourth, the right to use it ends. A lease of ten years is over after ten years, even if the building looks new. The books call it the passing of time, or effluxion of time. || 4. LEGAL LIMIT, EFFLUXION OF TIME: a lease ends
+And is a fall in the market price a cause? This week scales are cheap, next month they are dear. That goes up and down, so it is not depreciation. || Market price up and down: NOT depreciation
+And when does it start? On the day of buying? A machine may lie in its box for two months. Depreciation starts when it is ready for use, in its place and in working order. || STARTS: when AVAILABLE FOR USE, not on the date of purchase
+And it does not stop only because the machine rests for some time. || Does NOT stop when idle
+A machine was bought in April, fitted and ready in June, and first used in August. When does depreciation start? || Bought April · ready June · first used August: starts? || 10
+In June, when it was ready. || JUNE: available for use
+## Why nobody may skip it
+A trader tells his bank, this year I skip the depreciation, business is slow. Zakira has heard this often. Why does she say no? || "This year I skip it"
+Without it, the profit is too high, because one cost of earning is missing. That is the first reason, the true profit. || 1. TRUE PROFIT: cost matched with income
+And the assets are shown too high in the balance sheet. That is the second, a true and fair picture. || 2. TRUE AND FAIR balance sheet
+Third. Because the profit is smaller, the owner takes less out. The money stays inside, and one day it helps to buy a new scale. || 3. Money stays in the business → REPLACEMENT
+And fourth, the law wants it. A company may not pay a dividend before it has provided for depreciation. || 4. LAW: no DIVIDEND before depreciation (Companies Act)
+Two excuses you will hear, and neither of them counts. The first, my building has become more valuable. Depreciate it all the same. || "The market value has gone up" → still depreciate
+The second, I repair it so well. Repairs keep a thing working, but they do not make it live for ever. || "I maintain it well" → still depreciate
+Which of these is a reason to calculate depreciation, to know the market value, or to spread the cost over the useful life? || Purpose: market value, or spreading the cost? || 8
+To spread the cost. || SPREAD the cost over the useful life
+## Three figures you need
+To calculate it, you need three figures, and the exam loves to add a fourth that is false. Here are the three. || Three figures
+First, the cost. That is more than the price on the bill. Add the duty, the transport, the fitting and the testing. Everything that brings the machine to its place, ready to work. || 1. COST = price + import duty + non-refundable tax + transport + installation + testing − trade discount
+What is not in it? A tax that you get back, such as input credit of GST. The training of the staff. The party on the opening day. || NOT in the cost: refundable GST · staff TRAINING · INAUGURATION
+Second, the useful life. For how many years do you expect to use it? || 2. USEFUL LIFE
+Third, what you will still get for it at the end, when you sell it as old iron. This is the residual value. Salvage value and scrap value mean the same. || 3. RESIDUAL value = SALVAGE = SCRAP value
+All three are partly estimates. Only the cost is a fact. || cost = fact · life and scrap = ESTIMATES
+Take the residual value from the cost, and you have the amount that must be spread. The depreciable amount. || COST − RESIDUAL VALUE = DEPRECIABLE AMOUNT
+A machine costs five lakh, it will bring fifty thousand at the end, and it lives ten years. What is the depreciable amount? || Cost 5,00,000 · residual 50,000 · life 10 years: depreciable amount? || 10
+Four lakh fifty thousand. || 5,00,000 − 50,000 = Rs 4,50,000
+Did you need the ten years for this? No. You need them only for the yearly part. || the life comes only with the yearly part
+Cost, useful life, salvage value, replacement price. Which one do you never use? || Cost · useful life · salvage value · replacement price: NEVER used? || 9
+The replacement price, what a new one would cost. The market value of today is not used either. || REPLACEMENT value, MARKET value: never
+## What the law says about lives
+Can a company simply claim that its machine lives a hundred years? The Companies Act has a table for this, Schedule Two. || COMPANIES ACT, 2013 → SCHEDULE II: useful lives
+A few of its numbers are worth keeping. A concrete building, sixty years. A factory building, thirty. General plant and machinery, fifteen. || RCC building 60 · FACTORY building 30 · general PLANT & MACHINERY 15
+Furniture, ten. A car, eight. Office equipment, five. || FURNITURE 10 · CAR 8 (6 if hired out) · OFFICE EQUIPMENT 5
+And computers, there you must look twice. Servers and networks, six years. But your own desktop or laptop, only three. || SERVERS, networks 6 · DESKTOP, LAPTOP 3
+The residual value normally should not be more than five per cent of the cost. A company that wants something different must explain it, with technical advice. || RESIDUAL value: not more than 5% of cost · other life or value → disclose and justify
+And if a factory runs two shifts, the machine wears out faster. For that time, depreciation goes up by fifty per cent. With three shifts, by one hundred per cent. || DOUBLE shift +50% · TRIPLE shift +100%
+A last point. An aircraft has engines, seats and a body, and they do not live equally long. So each big part gets its own depreciation. This is component accounting. || COMPONENT accounting: each significant part on its own
+And every year end, the company looks again at the life, the residual value and the method. If something changes, only the coming years change. The past is left alone. || REVIEW each year end · a change = change in ESTIMATE → only the FUTURE
+How many years does the table give to a laptop, and how many to a server? || LAPTOP? SERVER? || 9
+Three and six. || 3 · 6
+What is the usual upper limit for the residual value? || Residual value: usual limit? || 7
+Five per cent of the cost. || 5% of cost
+## The entry
+Now Ponnusamy opens the book, and there are two ways to write it. Say five thousand for this year. || This year: Rs 5,000. TWO ways
+Depreciation is an expense, so in both ways it is debited. Only the credit is different. || Depreciation A/c Dr, always
+The first way is direct. Credit the machine itself. Next year the machine page shows forty-five thousand. || WAY 1: Depreciation Dr 5,000 → To Machinery 5,000 → asset shown at 45,000 (book value)
+In the second way, you do not touch the machine page. It stays at fifty thousand. You credit a page of its own, the provision for depreciation, also called accumulated depreciation. || WAY 2: Depreciation Dr 5,000 → To PROVISION FOR DEPRECIATION (ACCUMULATED DEPRECIATION) 5,000
+Then the balance sheet shows both. Cost fifty thousand, less five thousand collected so far. The reader sees how old the machine is. || Balance sheet: cost 50,000 − accumulated 5,000 = 45,000
+In both ways the year ends with one more entry. Debit profit and loss, credit depreciation. || Year end: Profit & Loss Dr → To Depreciation
+With a provision account, at which value does the machine stand in its own account? || Way 2: the Machinery A/c shows which value? || 8
+At the original cost, until it is sold. || ORIGINAL COST
+What is credited in the first way? || Way 1: credit which account? || 7
+The machinery account, the asset itself. || the ASSET account
+And when the machine is sold one day? Compare the money that you get with the value in the book. More is a gain, less is a loss, and it goes to profit and loss. It is never sales, because the store does not trade in scales. || SOLD: money received − book value = GAIN or LOSS → P&L, NOT Sales
+The book shows eighteen thousand, and the buyer pays fifteen thousand. What is the result? || Book value 18,000 · sold for 15,000: result? || 8
+A loss of three thousand. || LOSS Rs 3,000
+## Pollachi, Aliyar Bank
+Now let us test you on a coconut oil mill. At Aliyar Bank in Pollachi, Sumathi reads its papers, and Basheer asks the owner. || Aliyar Bank, Pollachi
+The mill bought a press. Price eight lakh, transport twenty thousand, fitting thirty thousand, training of two workers ten thousand. What is the cost? || Price 8,00,000 · transport 20,000 · fitting 30,000 · training 10,000: COST? || 13
+Eight lakh fifty thousand. The training stays outside. || 8,00,000 + 20,000 + 30,000 = Rs 8,50,000
+The residual value is fifty thousand. What is the depreciable amount? || Residual 50,000: depreciable amount? || 8
+Eight lakh. || Rs 8,00,000
+The owner says, the press stood still for six months, so I took no depreciation. Is he right? || Idle for six months, no depreciation: right? || 8
+No. It goes on while the press is idle. || NO: continues when idle
+And he has put depreciation on the land of the mill as well. What does Basheer tell him? || Depreciation on the LAND too: correct? || 7
+Take it out. Land has no end. || NO: land is not depreciated
+## Five questions, the way the paper asks them
+The dust is off the scale, so step on it if you like. Five questions. First. What do you call the spreading of a tangible asset's cost over its useful life? || 1. Spreading a tangible asset's cost over its life: name? || 7
+Depreciation. || DEPRECIATION
+Second. Which three factors do you need? || 2. The THREE factors: which? || 9
+Cost, useful life and residual value. || COST · USEFUL LIFE · RESIDUAL VALUE
+Third. What is the entry for depreciation when there is a separate accumulated depreciation account? || 3. With an ACCUMULATED DEPRECIATION A/c: entry? || 10
+Debit depreciation, credit accumulated depreciation. || Depreciation Dr → To Accumulated Depreciation
+Fourth. From which day does depreciation run? || 4. From which day? || 7
+From the day the asset is available for use. || AVAILABLE FOR USE
+Fifth. May a company pay a dividend first and depreciate afterwards? || 5. Dividend first, depreciation later: allowed? || 7
+No. || NO
+## From memory
+Put the cloth away and close your eyes. Which four things eat the value of a machine? || M: ALLOCATION, not valuation, NON-CASH → not LAND · intangible = amortisation · mine = depletion → causes: use, wear, obsolescence, legal limit → why: profit, balance sheet, replacement, law → COST − RESIDUAL = depreciable ÷ life → Schedule II: 5%, plant 15, laptop 3 → entry: Dr Depreciation, Cr asset or provision || 12
+Use, wear and tear, obsolescence, and the end of the legal right. || USE · WEAR · OBSOLESCENCE · LEGAL LIMIT
+Does depreciation move any cash? || Any cash? || 6
+None. || NON-CASH
+What do you take away from the cost before you spread it? || Cost minus? || 6
+The residual value. || RESIDUAL VALUE
+Isakki steps down from the scale. Good, he says, a part every year. But how big is the part? The same every year, like his salary? Or big at first, and smaller later? || The same part every year, or big first and small later?
+Bring your calculator. Both ways are right, and both come in the exam. || How big is each year's part?

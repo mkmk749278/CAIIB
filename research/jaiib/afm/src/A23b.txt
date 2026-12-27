@@ -1,0 +1,112 @@
+# A23b · "On which day must he pay" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: A8.2 (days of grace, due date, holidays, day counts).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · rules as on 31 December 2026". Negotiable Instruments Act, 1881, sections 21 to 25.
+- Story: Sankari's workshop, Kuttalam: Marimuthu, Sankari, Zakira, Thenmozhi with a wall calendar. Case: Nirar Bank, Udumalaipettai: Tamilselvi, Haneef.
+- Greeting / goodbye: fresh for A23b.
+===
+## Opening
+Take the calendar down from the nail and lay it next to the bill. Marimuthu wants to collect the money three months from today, on the very day, and Zakira says that this is too early. || JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026
+The law gives the payer a few days more. And then there are Sundays, and Independence Day, and a February with twenty-eight days. || extra days · holidays · short months
+One question on this comes in nearly every exam. It is a gift, if you go through it in the same four steps each time. || FOUR steps, always the same
+## Which bills get extra days
+First you have to see whether the bill runs for some time at all. If it says, pay on demand, or at sight, or on presentment, he pays when you show it. || ON DEMAND = AT SIGHT = ON PRESENTMENT → pays at once
+Such a bill gets no extra days. And a cheque gets none either. || NO extra days
+If it says, three months after date, or sixty days after sight, it has a time to run. And then the law adds three days. || a bill or note with a TERM → + 3 DAYS
+These are the days of grace. So the bill matures on the third day after the day that is written in it. || DAYS OF GRACE: 3
+How many days of grace has a bill payable at sight? || Bill payable AT SIGHT: days of grace? || 7
+None. || NONE
+And a promissory note payable after two months? || PROMISSORY NOTE, 2 months: days of grace? || 6
+Three. || 3
+## From which day do you count?
+Second step. After date, and after sight. These two words decide where you begin. || AFTER DATE ↔ AFTER SIGHT
+After date is easy. You count from the date on the bill, the day when it was drawn. || AFTER DATE → from the date of DRAWING
+After sight means, after he has seen it and accepted it. So you count from the day of acceptance. || AFTER SIGHT → from the date of ACCEPTANCE
+And if he refuses to accept? Then from the day on which the notary recorded the refusal. || not accepted → from NOTING or PROTEST
+A bill is drawn on the first of June and accepted on the fifth. It is payable thirty days after sight. From which day do you count? || Drawn 1 June · accepted 5 June · 30 days AFTER SIGHT: count from? || 9
+From the fifth of June. || 5 JUNE: acceptance
+## Months
+Third step, the counting itself. If the bill speaks of months, you do not count days at all. You go to the same date in the later month. || MONTHS → the SAME DATE in the later month
+Drawn on the thirteenth of May, for one month. The thirteenth of June. Now add the three days. || 13 May + 1 month = 13 June → + 3 days
+So when is it due? || Due? || 8
+On the sixteenth of June. || 16 JUNE
+The next one. Drawn on the twelfth of January, three months. || 12 January · 3 months
+When is it due? || Due? || 9
+On the fifteenth of April. || 12 April + 3 = 15 APRIL
+Now comes a mean one. Drawn on the thirty-first of January, for one month. There is no thirty-first of February. || 31 January + 1 month = ?
+Then you take the last day of that month. The twenty-eighth of February. And three days more. || no such day → LAST day of the month: 28 February → + 3
+Which day is it, if the year is not a leap year? || Not a leap year: due? || 9
+The third of March. || 3 MARCH
+And in a leap year? The month ends on the twenty-ninth. Three days later it is again the third of March. || Leap year: 29 February + 3 = 3 MARCH
+## Days
+If the bill speaks of days, you have to count them one by one, and here most mistakes are made. || DAYS → count every day
+The day on which the bill was drawn does not count. You begin with the next day. || the DATE of the bill is NOT counted
+Take a bill of the twelfth of July, thirty days after date. July has thirty-one days. How many are left in July after the twelfth? || 12 July · 30 days · days left in July? || 9
+Nineteen. || 31 − 12 = 19
+Thirty minus nineteen. Eleven more in August. So the thirty days end on the eleventh of August. || 30 − 19 = 11 → 11 August
+And with the days of grace? || + 3 days of grace? || 6
+The fourteenth of August. || 14 AUGUST
+A longer one, step by step. The fifteenth of May, ninety days. In May, sixteen days are left. June has thirty. That makes forty-six. || 15 May · 90 days: May 16 + June 30 = 46
+July has thirty-one. Seventy-seven. How many do you still need in August? || + July 31 = 77 → still needed in August? || 9
+Thirteen. || 90 − 77 = 13 → 13 August
+Three days more, and it is due on? || + 3? || 7
+The sixteenth of August. || 16 AUGUST
+Do you see the trap? In between lies the fifteenth of August, a holiday. Does that matter? No. Only the due day itself counts, and that is the sixteenth. || 15 August lies BEFORE the due date → does not matter
+Ninety days and three months are not the same. How many days have May, June and July together, counted from the fifteenth to the fifteenth of August? Ninety-two. || 90 DAYS ≠ 3 MONTHS (15 May → 15 August = 92 days)
+So never change days into months. || never turn DAYS into MONTHS
+## When the day is a holiday
+The fourth step. You have the due day, and it is a Sunday or a public holiday. The bank is closed. Does he pay one day earlier, or one day later? || Due day = SUNDAY or PUBLIC HOLIDAY: earlier or later?
+Everybody guesses later. The law says earlier. On the business day before. || → the business day BEFORE
+Why? A Sunday does not come as a surprise. He knew it, so he can prepare. || a known holiday is no surprise
+But sometimes a holiday is declared suddenly, on the evening before, because of a flood, for example. Nobody could know that. Then it moves to the next business day. || SUDDEN, unforeseen holiday → the business day AFTER
+Now one from a past paper. Drawn on the twenty-third of November twenty twenty-four, two months. || 23 November 2024 · 2 months
+The twenty-third of January, and three days. That is the twenty-sixth of January, Republic Day. || 23 January + 3 = 26 January = REPUBLIC DAY
+On which day is it due? || Due? || 9
+On the twenty-fifth of January. || 25 JANUARY 2025
+A bill falls due on the fifteenth of August. Which day do you write? || Due on 15 AUGUST: which day? || 7
+The fourteenth. || 14 AUGUST
+And if the government declares a holiday the night before the due day, because of a storm? || Holiday declared the NIGHT BEFORE: which day? || 8
+The next business day. || the NEXT business day
+## Days, for the interest
+The due day also tells you for how many days the bank takes its charge. And for this there are two habits of counting. || How many DAYS of interest?
+In one habit, every month has thirty days and the year three hundred and sixty. It is easy to calculate. || 30 / 360: every month 30 days, year 360
+In the other you take the real days, and the year has three hundred and sixty-five. For bills in rupees in India, this is the usual one. || ACTUAL / 365: real days ÷ 365 → usual for RUPEE bills
+A bill of seventy-three thousand has twenty days to run, at ten per cent. Real days, over three hundred and sixty-five. || Rs 73,000 · 20 days · 10% · ÷ 365
+How much is the charge? || Charge? || 14
+Four hundred rupees. || 73,000 × 10% × 20 ÷ 365 = Rs 400
+And do not mix this up with the three days of grace. Those come from the law on bills, whatever way you count the interest. || 3 days of grace = the NEGOTIABLE INSTRUMENTS ACT, separate from the day count
+How many days has the year in the usual rupee count? || Usual count for RUPEE bills: days in the year? || 6
+Three hundred and sixty-five. || 365
+## Udumalaipettai, Nirar Bank
+Now let us test you with a pile of real bills. At Nirar Bank in Udumalaipettai, Tamilselvi reads, and Haneef has the calendar. || Nirar Bank, Udumalaipettai
+A bill of the tenth of March, two months after date. || 10 March · 2 months AFTER DATE
+When is it due? || Due? || 9
+On the thirteenth of May. || 10 May + 3 = 13 MAY
+The next, dated the thirty-first of August, one month. || 31 August · 1 month
+When? || Due? || 11
+On the third of October. September ends on the thirtieth. || 30 September + 3 = 3 OCTOBER
+The third says, twenty days after date, drawn on the twentieth of April. || 20 April · 20 days
+When is it due? || Due? || 13
+On the thirteenth of May. Ten days in April, ten in May, and three. || 10 + 10 → 10 May + 3 = 13 MAY
+The last one is due on a Sunday, the ninth. On which day does Haneef present it? || Due on SUNDAY the 9th: present on? || 8
+On Saturday the eighth, if that is a business day. || the business day BEFORE: Saturday 8th
+## Five questions, the way the paper asks them
+Marimuthu has a pencil behind his ear and wants to answer first. Be faster. First. What are the three extra days called? || 1. The three extra days: name? || 6
+Days of grace. || DAYS OF GRACE
+Second. From which date does a bill after sight run? || 2. AFTER SIGHT: from which date? || 7
+From the acceptance. || ACCEPTANCE
+Third. The due date is a known public holiday. When is the bill payable? || 3. Due on a KNOWN public holiday: payable? || 7
+On the business day before. || PRECEDING business day
+Fourth. Does a demand bill get days of grace? || 4. DEMAND bill: days of grace? || 6
+No. || NO
+Fifth. Drawn on the fifth of June, one month. When is it due? || 5. 5 June · 1 month: due? || 8
+On the eighth of July. || 5 July + 3 = 8 JULY
+## From memory
+Hang the calendar back on its nail. What are the four steps? || M: 1 TERM? demand / sight = 0, usance = + 3 → 2 FROM? after date = drawing, after sight = acceptance → 3 COUNT: months = same date or last day, days = without the first day → + 3 → 4 HOLIDAY: known = before, sudden = after → interest: actual / 365 || 12
+Does it run for a time, from which day, count and add three, and then the holiday. || TERM · START · COUNT + 3 · HOLIDAY
+Months or days, for which of them do you count day by day? || Count day by day for: MONTHS or DAYS? || 6
+Only for days. || DAYS
+Marimuthu writes the right date on his arm. And until then, he asks Sankari, does this paper simply lie in your drawer? || until the due day: in the drawer?
+No, she says. This afternoon I go to the bank with it. She wants to know what to write in her book on the way there and on the way back. || To the bank with it: what goes into the book?
+Put the bill between two books, so that it does not get a fold. || Which entries does a bill make?

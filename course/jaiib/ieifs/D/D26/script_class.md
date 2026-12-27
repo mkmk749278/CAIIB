@@ -86,7 +86,7 @@ N018 · On the first day.
 
 ## What fits, and what does the seller write?
 
-N019 · A tractor, a truck, a fridge, a television. That fits. Something you can touch, and that can be taken back.
+N019 · Now, what kinds of goods fit hire purchase? A tractor, a truck, a fridge, a television, tangible things you can touch and take back.
 
 > 1 C: "FITS: vehicles · machines · household goods"
 
@@ -124,7 +124,7 @@ N027 · Fifty thousand, at delivery.
 
 ## A law that was never used
 
-N028 · This is a strange story. In seventy-two Parliament made a law for hire purchase.
+N028 · Now let us look at the law, which has a strange story. In nineteen seventy-two, Parliament passed the Hire-Purchase Act.
 
 > 1 C: "HIRE-PURCHASE ACT, 1972"
 
@@ -174,11 +174,11 @@ N039 · End the contract and take the tractor back.
 
 ## Who sits at the table?
 
-N040 · If the dealer himself waits for the money, there are two. He is called the hire vendor, and Halke is the hirer.
+N040 · Now, who are the parties in hire purchase? If the dealer himself waits for the money, there are two parties: he is called the hire vendor, and Halke is the hirer.
 
 > 1 C: "TWO PARTIES: HIRE VENDOR (owner) + HIRER (user)"
 
-N041 · But Mr Tomar wants his money today. So a finance company buys the tractor from him, and gives it to Halke. Now there are three.
+N041 · But Mr Tomar wants his money today. So a finance company, the financier, buys the tractor from him and gives it to Halke. Now there are three parties.
 
 > 1 C: "THREE PARTIES: DEALER · FINANCIER · HIRER"
 
@@ -198,7 +198,7 @@ N045 · Finance companies of this kind have had many names. Today the Reserve Ba
 
 > 1 C: "Today: NBFC - INVESTMENT AND CREDIT COMPANY, since 2019"
 
-N046 · The old names of the trade you may still hear in the south. Sundaram Finance began in Chennai in fifty-four.
+N046 · You may still hear the older hire-purchase names in the south, Sundaram Finance began in Chennai in nineteen fifty-four.
 
 > 1 C: "SUNDARAM FINANCE, 1954 · hire purchase in India since the 1920s"
 

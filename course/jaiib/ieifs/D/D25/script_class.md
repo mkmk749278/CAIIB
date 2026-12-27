@@ -152,7 +152,7 @@ N034 · An operating lease.
 
 ## Three special kinds
 
-N035 · A factory owns a good machine, but it needs cash. It sells the machine to a leasing company, and leases it back on the same day.
+N035 · Now let us look at three special kinds of leases. First is sale and leaseback: a factory owns a good machine, needs cash, sells it to a leasing company, and leases it back on the same day.
 
 > 1 C: "SALE AND LEASEBACK"
 
@@ -160,7 +160,7 @@ N036 · The machine never moves. But now there is money in the account.
 
 > 1 C: "Machine stays, CASH comes in"
 
-N037 · The second one is for very expensive things, an aircraft or a ship. The lessor himself does not have enough money. So he borrows most of it.
+N037 · The second special type is a leveraged lease, used for very expensive assets like an aircraft or a ship. The lessor himself does not have enough money, so he borrows most of it.
 
 > 1 C: "LEVERAGED LEASE: the lessor BORROWS part of the price"
 
@@ -202,7 +202,7 @@ N046 · Sale and leaseback.
 
 ## Good and bad
 
-N047 · Dr Shabnam counts on her fingers. She needs no large sum on the first day. The cash stays for medicines and wages.
+N047 · Now, what are the advantages and disadvantages of leasing? Dr Shabnam counts on her fingers: she needs no large sum on the first day, so her cash stays free for medicines and wages.
 
 > 1 C: "GOOD: no large payment on the first day · cash is kept"
 
@@ -224,7 +224,7 @@ N051 · No ownership at the end.
 
 ## Tax and accounts
 
-N052 · A machine loses value every year. The tax law lets the owner count this loss as a cost. That is depreciation.
+N052 · Next, let us see how tax works in a lease. A machine loses value every year, and the tax law lets the owner count this loss as a cost, that is depreciation.
 
 > 1 C: "DEPRECIATION: the yearly loss of value, a cost for tax"
 
@@ -252,7 +252,7 @@ N058 · So its debt to equity ratio, that is debt divided by the owners' money, 
 
 > 1 C: "DEBT TO EQUITY = debt ÷ owners' money → B looks BETTER (lower)"
 
-N059 · The new standard for companies, India A S one sixteen, says, a lease is a debt too. So the right to use the machine goes into the books as an asset, and the future rents as a liability.
+N059 · The new accounting standard for companies, Ind AS one sixteen, says a lease is a debt too. So the right to use the machine goes into the books as an asset, and the future rents as a liability.
 
 > 1 C: "NEW: IND AS 116 → RIGHT-OF-USE ASSET + LEASE LIABILITY"
 
@@ -290,7 +290,7 @@ N067 · The one with the lease.
 
 ## Law and banks
 
-N068 · There is no special leasing act in India. A machine under lease is a thing that you were trusted with and must give back. The law calls it bailment.
+N068 · There is no special leasing act in India. A leased machine is treated as bailment under the Indian Contract Act, something you are trusted with and must return.
 
 > 1 C: "No leasing act: INDIAN CONTRACT ACT, 1872 → BAILMENT"
 

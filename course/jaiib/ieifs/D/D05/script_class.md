@@ -68,7 +68,7 @@ N014 · If both are the same, it costs just a hundred.
 
 > 1 C: "YTM = coupon rate → 100 (PAR)"
 
-N015 · And what does not change? The coupon, and the hundred at the end. Anyone who keeps the bond to the end gets all of it.
+N015 · And what does not change? The fixed yearly interest, called the coupon, and the hundred rupees paid back at the end, called the face value. Anyone who keeps the bond to the end gets all of it.
 
 > 1 C: "COUPON and FACE VALUE do not change"
 
@@ -118,7 +118,7 @@ N026 · Look at the numbers. All pay eight, and the market goes to nine. The bon
 
 > 1 C: "Coupon 8, yield 8% → 9%: 2 years 98.24 · 10 years 93.58 · 20 years 90.87"
 
-N027 · Each further year adds something, but less and less.
+N027 · Each extra year adds more price movement, but the extra swing gets smaller and smaller.
 
 > 1 C: "It grows, but by less and less"
 
@@ -150,7 +150,7 @@ N034 · The wrong sentence in the paper is nearly always the same. A longer bond
 
 > 1 C: "WRONG: "longer maturity, lower sensitivity""
 
-N035 · In your book the rules may have other numbers. So learn what they say, not the number.
+N035 · In your textbook, these theorems may be numbered in a different order, so learn what each rule says rather than its number.
 
 > 1 C: "Numbers differ from book to book"
 
@@ -170,242 +170,246 @@ N039 · Bond P. It is long, and it pays little.
 
 > 1 C: "P: LONG and LOW COUPON"
 
-N040 · And between five years with ten per cent, and six years with twelve, which is calmer?
+N040 · When both differ only a little, the time usually weighs more than the coupon.
+
+> 1 C: "Small differences: TIME weighs more than coupon"
+
+N041 · So between five years with ten per cent, and six years with twelve, which is calmer?
 
 > 1 C: "5 y at 10% or 6 y at 12%: more stable?" · H: 10 s
 
-N041 · The one with five years. The shorter time wins here against the larger coupon.
+N042 · The one with five years. The shorter time wins here against the larger coupon.
 
 > 1 C: "5 YEARS (time weighs more here)"
 
 ## Three kinds of yield
 
-N042 · What does a bond bring? Three people give you three answers.
+N043 · What does a bond bring? Three people give you three answers.
 
 > 1 C: "Coupon rate · current yield · YTM"
 
-N043 · The first one looks at the paper. Eight rupees on a hundred, eight per cent. That is the coupon rate.
+N044 · The first one looks at the paper. Eight rupees on a hundred, eight per cent. That is the coupon rate.
 
 > 1 C: "COUPON RATE = coupon ÷ FACE VALUE = 8 ÷ 100 = 8%"
 
-N044 · The second looks at what it costs. Eight rupees, but you paid only ninety-six. That is the current yield.
+N045 · The second looks at what it costs. Eight rupees, but you paid only ninety-six. That is the current yield.
 
 > 1 C: "CURRENT YIELD = coupon ÷ PRICE × 100"
 
-N045 · Eight divided by ninety-six, times a hundred. Eight point three three per cent.
+N046 · Eight divided by ninety-six, times a hundred. Eight point three three per cent.
 
 > 1 C: "8 ÷ 96 × 100 = 8.33%"
 
-N046 · The third looks to the end. You get the coupons, and also the four rupees that you paid less. That is the yield to maturity.
+N047 · The third person looks all the way to maturity, counting both the yearly coupons and the four-rupee gain you make because you bought it cheaper. That is the yield to maturity.
 
 > 1 C: "YIELD TO MATURITY: coupons + gain or loss up to the end"
 
-N047 · So for a cheap bond the three are like steps. Coupon lowest, current yield above it, yield to maturity on top.
+N048 · So for a cheap bond the three are like steps. Coupon lowest, current yield above it, yield to maturity on top.
 
 > 1 C: "DISCOUNT bond: coupon rate < current yield < YTM"
 
-N048 · A bond of a thousand rupees pays eighty a year and costs nine hundred and fifty. What is the coupon rate?
+N049 · A bond of a thousand rupees pays eighty a year and costs nine hundred and fifty. What is the coupon rate?
 
 > 1 C: "Face 1,000, coupon 80, price 950: coupon rate?" · H: 8 s
 
-N049 · Eight per cent.
+N050 · Eight per cent.
 
 > 1 C: "80 ÷ 1,000 = 8%"
 
-N050 · And the current yield?
+N051 · And the current yield?
 
 > 1 C: "Current yield?" · H: 14 s
 
-N051 · Eighty divided by nine hundred and fifty. Eight point four two per cent.
+N052 · Eighty divided by nine hundred and fifty. Eight point four two per cent.
 
 > 1 C: "80 ÷ 950 × 100 = 8.42%"
 
 ## How far does it swing?
 
-N052 · A trader wants to know in one number how nervous a bond is. The number is the duration.
+N053 · A trader wants to know in one number how nervous a bond is. The number is the duration.
 
 > 1 C: "DURATION = how sensitive a bond is"
 
-N053 · Macaulay asked, after how many years on average do I have my money back? That is a time, in years.
+N054 · Macaulay asked, after how many years on average do I have my money back? That is a time, in years.
 
 > 1 C: "MACAULAY DURATION: average time to get the money back, in YEARS"
 
-N054 · To make it a number for the price, one more small step is needed. Divide it by one plus the yield for each payment period. That is the modified duration.
+N055 · To make it a number for the price, one more small step is needed. Divide it by one plus the yield for each payment period. That is the modified duration.
 
 > 1 C: "MODIFIED DURATION = Macaulay ÷ (1 + YTM ÷ k), k = payments a year"
 
-N055 · Say Macaulay is five point two years. The yield is eight per cent, and it pays twice a year.
+N056 · Say Macaulay is five point two years. The yield is eight per cent, and it pays twice a year.
 
 > 1 C: "Macaulay 5.2 · YTM 8% · k = 2"
 
-N056 · Eight divided by two is four per cent. So divide five point two by one point zero four. It is five.
+N057 · Eight divided by two is four per cent, or zero point zero four, so add one and divide five point two by one point zero four, which gives five.
 
 > 1 C: "5.2 ÷ 1.04 = 5.0"
 
-N057 · And now it speaks. If interest rises by one per cent, the price falls by about five per cent.
+N058 · And now it speaks. If interest rises by one per cent, the price falls by about five per cent.
 
 > 1 C: "Yield +1% → price about −5%"
 
-N058 · If it rises by only half a per cent, it falls by about two and a half.
+N059 · If it rises by only half a per cent, it falls by about two and a half.
 
 > 1 C: "Yield +0.5% → about −2.5%"
 
-N059 · The slip is to take the first number, five point two, straight away.
+N060 · The slip is to take the first number, five point two, straight away.
 
 > 1 C: "SLIP: using Macaulay without dividing"
 
-N060 · A bond has a modified duration of six. Interest falls by one per cent. What does the price do?
+N061 · A bond has a modified duration of six. Interest falls by one per cent. What does the price do?
 
 > 1 C: "Modified duration 6, yield −1%: price?" · H: 9 s
 
-N061 · It rises by about six per cent.
+N062 · It rises by about six per cent.
 
 > 1 C: "ABOUT +6%"
 
 ## Counting the days
 
-N062 · One small thing is left. How many days has a month?
+N063 · Now one small market rule is left before we practise: how many days are there in a month?
 
 > 1 C: "How many days?"
 
-N063 · For the bond market every month has thirty days, and the year three hundred and sixty.
+N064 · For the bond market every month has thirty days, and the year three hundred and sixty.
 
 > 1 C: "DATED G-SECS: 30/360"
 
-N064 · For the treasury bill and the money market you count the real days, and the year has three hundred and sixty-five.
+N065 · For the treasury bill and the money market you count the real days, and the year has three hundred and sixty-five.
 
 > 1 C: "T-BILLS, money market: ACTUAL/365"
 
-N065 · Where do you need it? When you buy a bond between two interest days. The seller has held it for three months, and wants his interest for them. That is the accrued interest.
+N066 · Where do you need it? When you buy a bond between two interest days. The seller has held it for three months, and wants his interest for them. That is the accrued interest.
 
 > 1 C: "ACCRUED INTEREST: for the days since the last coupon"
 
-N066 · Eight per cent on a hundred for three months, that is ninety days. Eight times ninety, divided by three hundred and sixty. Two rupees.
+N067 · Eight per cent on a hundred for three months, that is ninety days. Eight times ninety, divided by three hundred and sixty. Two rupees.
 
 > 1 C: "8 × 90 ÷ 360 = Rs 2"
 
-N067 · Which count is used for a treasury bill?
+N068 · Which count is used for a treasury bill?
 
 > 1 C: "Treasury bill: 30/360 or actual/365?" · H: 7 s
 
-N068 · The real days, over three hundred and sixty-five.
+N069 · The real days, over three hundred and sixty-five.
 
 > 1 C: "ACTUAL/365"
 
-N069 · And for the interest on a government bond?
+N070 · And for the interest on a government bond?
 
 > 1 C: "Government bond: 30/360 or actual/365?" · H: 6 s
 
-N070 · Thirty days a month, three hundred and sixty a year.
+N071 · Thirty days a month, three hundred and sixty a year.
 
 > 1 C: "30/360"
 
 ## Ballari, Malprabha Vikas Bank
 
-N071 · Now you advise somebody. Shankar has just retired in Ballari, and at Malprabha Vikas Bank Deepa shows him three government bonds.
+N072 · Now you advise somebody. Shankar has just retired in Ballari, and at Malprabha Vikas Bank Deepa shows him three government bonds.
 
 > 1 C: "Malprabha Vikas Bank, Ballari"
 
-N072 · The first has twelve years and pays six and a half. The second has twelve years and pays nine. The third has three years and pays six and a half.
+N073 · The first has twelve years and pays six and a half. The second has twelve years and pays nine. The third has three years and pays six and a half.
 
 > 1 C: "A: 12 y, 6.5% · B: 12 y, 9% · C: 3 y, 6.5%"
 
-N073 · Shankar believes that interest will rise. Which one would hurt him most?
+N074 · Shankar believes that interest will rise. Which one would hurt him most?
 
 > 1 C: "Interest rises: falls most?" · H: 10 s
 
-N074 · The first, long and with a small coupon.
+N075 · The first, long and with a small coupon.
 
 > 1 C: "A"
 
-N075 · Which one is the calmest?
+N076 · Which one is the calmest?
 
 > 1 C: "Calmest?" · H: 7 s
 
-N076 · The third, it has only three years.
+N077 · The third, it has only three years.
 
 > 1 C: "C"
 
-N077 · The second costs a hundred and eight today. What is its current yield?
+N078 · The second costs a hundred and eight today. What is its current yield?
 
 > 1 C: "B: coupon 9, price 108: current yield?" · H: 14 s
 
-N078 · Nine divided by a hundred and eight. Eight point three three per cent.
+N079 · Nine divided by a hundred and eight. Eight point three three per cent.
 
 > 1 C: "9 ÷ 108 × 100 = 8.33%"
 
-N079 · And he asks, if I keep it to the end, how much do I get back, a hundred or a hundred and eight?
+N080 · And he asks, if I keep it to the end, how much do I get back, a hundred or a hundred and eight?
 
 > 1 C: "At maturity: 100 or 108?" · H: 7 s
 
-N080 · A hundred. The face value.
+N081 · A hundred. The face value.
 
 > 1 C: "Rs 100"
 
 ## Five questions, the way the paper asks them
 
-N081 · Sit down on the plank, all of you, but in the middle. First. How do bond prices and interest move?
+N082 · Sit down on the plank, all of you, but in the middle. First. How do bond prices and interest move?
 
 > 1 C: "1. Price and interest: how?" · H: 6 s
 
-N082 · In opposite directions.
+N083 · In opposite directions.
 
 > 1 C: "INVERSE"
 
-N083 · Second. Which bond reacts more, one with ten years or one with twenty?
+N084 · Second. Which bond reacts more, one with ten years or one with twenty?
 
 > 1 C: "2. 10 or 20 years: more sensitive?" · H: 6 s
 
-N084 · The one with twenty.
+N085 · The one with twenty.
 
 > 1 C: "20 YEARS"
 
-N085 · Third. The yield is higher than the coupon. Premium or discount?
+N086 · Third. The yield is higher than the coupon. Premium or discount?
 
 > 1 C: "3. YTM above coupon: premium or discount?" · H: 6 s
 
-N086 · Discount.
+N087 · Discount.
 
 > 1 C: "DISCOUNT"
 
-N087 · Fourth. Which type of bond is the most sensitive of all?
+N088 · Fourth. Which type of bond is the most sensitive of all?
 
 > 1 C: "4. Most sensitive bond?" · H: 7 s
 
-N088 · A long one with a low coupon, or with none.
+N089 · A long one with a low coupon, or with none.
 
 > 1 C: "LONG + LOW or ZERO COUPON"
 
-N089 · Fifth. A bond pays seven rupees and costs a hundred and five. What is the current yield?
+N090 · Fifth. A bond pays seven rupees and costs a hundred and five. What is the current yield?
 
 > 1 C: "5. Coupon 7, price 105: current yield?" · H: 12 s
 
-N090 · Six point six seven per cent.
+N091 · Six point six seven per cent.
 
 > 1 C: "7 ÷ 105 × 100 = 6.67%"
 
 ## From memory
 
-N091 · The plank can rest now. Which four rules did it show us?
+N092 · The plank can rest now. Which four rules did it show us?
 
 > 1 M: BOND = present value of all payments → SEE-SAW: yield up, price down · yield above coupon = discount → FOUR RULES: opposite · long swings more · low coupon swings more · gain larger than loss → YIELDS: coupon, current (÷ price), to maturity → DURATION: Macaulay ÷ (1 + y ÷ k) → DAYS: bonds 30/360, bills actual/365 · H: 16 s
 
-N092 · Price against interest. Long swings more. A low coupon swings more. And the gain is larger than the loss.
+N093 · Price against interest. Long swings more. A low coupon swings more. And the gain is larger than the loss.
 
 > 1 C: "OPPOSITE · LONG · LOW COUPON · CONVEXITY"
 
-N093 · How do you find the current yield?
+N094 · How do you find the current yield?
 
 > 1 C: "Current yield?" · H: 6 s
 
-N094 · The coupon divided by the price.
+N095 · The coupon divided by the price.
 
 > 1 C: "COUPON ÷ PRICE × 100"
 
-N095 · Mr Wadhwa has understood it. He laughs and says, then I keep mine to the end. But he does not want a broker.
+N096 · Mr Wadhwa has understood it. He laughs and says, then I keep mine to the end. But he does not want a broker.
 
 > 1 C: "No broker, no demat account?"
 
-N096 · Can an old man buy straight from the Reserve Bank? And who buys the bonds in a week when nobody wants them? Somebody must. Bring the stone back to the garden, and think about it.
+N097 · Can an old man buy straight from the Reserve Bank? And who buys the bonds in a week when nobody wants them? Somebody must. Bring the stone back to the garden, and think about it.
 
 > 1 C: "Buying directly from RBI? Who MUST buy?"

@@ -1,0 +1,107 @@
+# A21b · "The asset you cannot dust" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: A6.14 (intangible assets, AS 26, amortisation).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · rules as on 31 December 2026". AS 26; Schedule III of the Companies Act, 2013; Patents Act, 1970, section 53. Calculator: basic, 12 digits.
+- Story: Sankari's workshop, Kuttalam: Sankari, Marimuthu, Mr Rajan, Zakira, Arul. Case: Kabbinal Bank, Coonoor: Noor, Prakash.
+- Greeting / goodbye: fresh for A21b.
+===
+## Opening
+Turn the bill of Mr Rajan around so that Sankari can read it. Software for the counter, twenty thousand rupees. She has looked under the machine, and there is nothing. || JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026
+And yet she has paid for it, she owns the right to use it, and without it the machine does not count. So it is an asset, only without a body. || Paid, owned, useful, but NO BODY
+Such things are intangible assets. Today you learn which ones may enter the book, over how many years they leave it again, and why Sankari's own good name may not enter at all. || INTANGIBLE ASSETS: which may enter · how long · which may NOT
+## What it is
+There is an accounting standard only for this, AS Twenty-six. It gives a definition that the paper quotes word for word, so we take it apart. || AS 26: INTANGIBLE ASSETS
+Without physical substance. You cannot touch it. || WITHOUT PHYSICAL SUBSTANCE
+Identifiable. You can separate it from the rest and say, this here is it. This software, this patent. || IDENTIFIABLE
+And non-monetary. It is not money, and not a claim to money. || NON-MONETARY
+Here is the trap. A customer owes Sankari five thousand. You cannot touch this claim either. Is it an intangible asset? || Debtors Rs 5,000: also not touchable. Intangible asset? || 9
+No. It is a claim to money, a financial asset. || NO: monetary, a FINANCIAL asset
+What belongs here, then? Rights that somebody gave you. A patent, a copyright, a trademark. || PATENT · COPYRIGHT · TRADEMARK
+Also computer software, a licence or a franchise. And mining rights, that is, the right to dig. || SOFTWARE · LICENCE, FRANCHISE · MINING RIGHTS
+And goodwill, when you have bought it together with a business. || GOODWILL, when PURCHASED
+In the balance sheet of a company they stand among the non-current assets, beside the machines and buildings. The heading there is property, plant and equipment, and intangible assets. || NON-CURRENT ASSETS → Property, Plant & Equipment and INTANGIBLE ASSETS
+Under which head do mining rights and computer software come? || MINING RIGHTS, COMPUTER SOFTWARE: which head? || 8
+Intangible assets. || INTANGIBLE ASSETS
+With which accounting standard do you treat intangible assets? || Which AS? || 6
+AS Twenty-six. || AS 26
+## The good name
+Now Marimuthu gets excited. Our pickles are famous from here to Tirunelveli, he says. Let us write the name into the book, for five lakh. || "Our NAME is worth 5 lakh. Write it in!"
+What would you tell him? Nobody has bought this name. Its price is only his feeling. If everybody could write in his feeling, every balance sheet would be full of gold. || No purchase → no reliable COST
+So the standard says no. Goodwill, brands, customer lists that you have built up yourself never go into the book. || INTERNALLY GENERATED goodwill, brand, customer list, newspaper title → NOT recognised
+And if a big company buys Sankari's business and pays five lakh more for the name? Then the buyer has a cost, and the buyer writes goodwill into his book. || the BUYER of a business: goodwill is a real COST → recognised
+May Sankari show the brand that she has built herself as an asset? || Own brand, built up yourself: show as an asset? || 7
+No. || NO
+## Research, or development?
+Her cousin Arul knows a harder case. His cement company has a laboratory. Four people look for a cement that dries in the rain. || A laboratory: money spent on an IDEA
+At first they only search. Nobody knows whether it will ever work. This is research. Every rupee is an expense, at once. || RESEARCH phase → EXPENSE, always, at once
+One day it works, and now they build the first real product out of it. This is development. And here the money may become an asset. || DEVELOPMENT phase → may become an ASSET
+May, not must. They have to show six things. That it can be made. That they want to finish it. That they can use it or sell it. || 6 conditions: 1 technically POSSIBLE · 2 INTENTION to finish · 3 able to USE or SELL
+That it will bring money. That they have the means to finish it. And that they can measure what it cost. || 4 future BENEFITS · 5 enough RESOURCES · 6 cost MEASURABLE
+If one of the six is missing, it stays an expense. || one missing → EXPENSE
+And what was already written as an expense last year cannot come back as an asset. || past expense → never brought back
+The company spent thirty lakh on research and twenty lakh on development, and all six conditions are met for the development. How much becomes an asset? || Research 30 lakh · development 20 lakh, all 6 met: asset? || 11
+Twenty lakh. Research is always an expense. || Rs 20 lakh
+## Over how many years?
+Sankari's software is in the book now with twenty thousand. It does not rust. Does it stay there for ever? || Software 20,000: for ever?
+No. In a few years a new version comes, or the licence ends. So its cost is spread over the useful life, too. You know the word. Amortisation. || spread over the USEFUL LIFE = AMORTISATION
+How long is this life? You estimate it. But the standard gives you a limit to think about. It presumes that no intangible asset lives longer than ten years. || AS 26 presumes: NOT more than 10 YEARS
+Presumes, that is not a wall. If you have strong proof for a longer life, you may take it. The books say, a rebuttable presumption. To rebut means to disprove. || REBUTTABLE presumption: strong proof can change it
+Now the law gives some rights a life of their own. A patent in India lasts twenty years from the day of filing. || PATENT in India: 20 YEARS from the date of FILING
+But if in eight years everybody uses something better, the patent is worthless in the market. Then you take eight. The shorter of the two. || LEGAL life or ECONOMIC life → the SHORTER
+A software licence runs five years and cannot be renewed. The company thinks the program will be useful for eight. Over how many years does it amortise? || Licence 5 years, not renewable · useful 8 years: amortise over? || 10
+Five. After that it has no right to use it. || 5 YEARS
+And a program with a licence of six years, but after four years it will be out of date? || Licence 6 years · useful 4 years? || 7
+Four. || 4 YEARS
+## The sum
+So let us do it once in full, with a bank. It buys a program for twelve lakh. The installing and testing cost one lakh twenty thousand. And it trains its staff for eighty thousand. || Licence 12,00,000 · installing, testing 1,20,000 · TRAINING 80,000
+Which of the three does not belong to the cost? || NOT part of the cost? || 7
+The training. That is the same rule as with machines. || TRAINING → expense
+So the cost is thirteen lakh twenty thousand. The licence runs six years, but the program will be out of date in four. And the residual value? || 13,20,000 · 6 years legal, 4 years useful · RESIDUAL value?
+For machines you had a limit of five per cent. For intangible assets the standard says zero. Nobody buys old software from you. || RESIDUAL VALUE of an intangible: ZERO
+Only if somebody has promised to buy it, or there is a real market for it, you may take another figure. || unless a buyer is COMMITTED or an ACTIVE MARKET exists
+And the method? If you cannot say how the benefit is used up, take the straight line. || METHOD: pattern not clear → STRAIGHT LINE
+What is the amortisation of one year? || 13,20,000 ÷ ? = per year? || 12
+Three lakh thirty thousand. || 13,20,000 ÷ 4 = Rs 3,30,000
+It begins on the day the program is ready for use, not on the day of the bill. Just as with the machines. || STARTS when AVAILABLE FOR USE
+What residual value do you normally take for an intangible asset? || Normal residual value of an intangible? || 6
+Zero. || ZERO
+## Two words, two worlds
+Hold the two groups side by side for a moment. On one side what you can touch. Buildings, machines, furniture. AS Ten, depreciation, land left out. || TANGIBLE: AS 10 · DEPRECIATION · not land
+On the other side what you cannot touch. Patents, copyrights, software, goodwill. AS Twenty-six, amortisation. || INTANGIBLE: AS 26 · AMORTISATION
+Land, patent, copyright, machinery. Which two are intangible? || Land · patent · copyright · machinery: which TWO are intangible? || 8
+Patent and copyright. || PATENT, COPYRIGHT
+And on which of the four is neither depreciation nor amortisation charged? || Neither depreciation nor amortisation on? || 7
+On land. || LAND
+A copyright follows the same rule as a patent. The time of the law, or the time of real use, whichever is shorter, and normally not above ten years. || COPYRIGHT: shorter of legal and economic life, normally up to 10 years
+## Coonoor, Kabbinal Bank
+Now let us test you in a colder place. At Kabbinal Bank in Coonoor, Noor and Prakash read the balance sheet of a tea brand. || Kabbinal Bank, Coonoor
+The owner shows a customer list that he collected himself, worth three lakh. What does Noor do with it? || Own CUSTOMER LIST, 3 lakh, as an asset: accept? || 8
+She takes it out. Built up by himself, so not allowed. || NO: internally generated
+He bought a trademark for five lakh and wants to spread it over twenty-five years, without any proof. What does Prakash say? || Bought TRADEMARK 5,00,000 over 25 years, no proof: accept? || 9
+No. Without strong proof, not more than ten years. || NO: presumption of 10 YEARS
+Over ten years, how much is it in one year? || 5,00,000 over 10 years: per year? || 8
+Fifty thousand. || Rs 50,000
+He has also put the money that a customer owes him under intangible assets. Is that right? || DEBTORS under intangible assets: right? || 7
+No. That is a financial asset. || NO: monetary
+## Five questions, the way the paper asks them
+Mr Rajan is packing his bag, so five short ones. First. What is the word for spreading the cost of an intangible asset? || 1. Spreading the cost of an INTANGIBLE asset: word? || 6
+Amortisation. || AMORTISATION
+Second. Research expenses are carried as an asset. True or false? || 2. RESEARCH expense = asset: true? || 6
+False. They are an expense at once. || FALSE
+Third. What does AS Twenty-six presume about the longest useful life? || 3. AS 26: longest useful life presumed? || 7
+Ten years, unless you can prove more. || 10 YEARS, rebuttable
+Fourth. The term of a patent in India is? || 4. Term of a PATENT in India? || 7
+Twenty years from filing. || 20 YEARS from filing
+Fifth. Purchased goodwill and goodwill of your own making. Which one goes into the book? || 5. PURCHASED or SELF-MADE goodwill: which is recorded? || 7
+Only the purchased one. || PURCHASED
+## From memory
+Close the bill and tell it to Sankari in your own words. What is an intangible asset? || M: AS 26: IDENTIFIABLE, NON-MONETARY, NO BODY → software, patent, copyright, trademark, licence, mining rights, bought goodwill → own brand NO → research = expense, development = asset if 6 met → life: up to 10 years (rebuttable), shorter of legal and economic → residual ZERO → straight line if unclear || 11
+Something without a body that you can identify, and that is not money. || no physical substance · identifiable · non-monetary
+Which life do you take, the legal or the economic one? || LEGAL or ECONOMIC life? || 6
+The shorter one. || the SHORTER
+And what happens to her own good name? || Her own brand? || 6
+It stays out of the book. || NOT recorded
+She is content and pays Mr Rajan. Then she pulls out one more bill, from the painter. Eight thousand for painting the workshop. || One more bill: PAINTING the workshop, Rs 8,000
+The paint will last for years, she says. So is it an asset too, like the machine? Marimuthu says yes, Zakira says no. || Asset or expense? Marimuthu: YES · Zakira: NO
+Do not lean on the wall, it is still wet. || On which side of the line does a bill fall?

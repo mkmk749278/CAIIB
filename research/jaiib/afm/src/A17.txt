@@ -1,0 +1,122 @@
+# A17 · "Four ways to go wrong" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: A5.5 and A5.6 (kinds of errors, how to locate them).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · rules as on 31 December 2026". General accounting practice. Calculator: basic, 12 digits.
+- Story: Porunai Bank at night, Tenkasi: Ponnusamy, Thenmozhi, Zakira, Isakki; the staff store. Case: Nandalar Bank, Theni: Yamuna, Rafiq.
+- Greeting / goodbye: fresh for A17.
+===
+## Opening
+Your tea is hot, so hold the glass by the rim. The new counter of the staff store stands among rice and soap, and the trial balance has agreed all the same. || JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026
+Which kind of mistake was it? A counter is not something to sell. It is furniture, and it stays for years. Somebody broke a principle of accounting. || COUNTER in purchases, not in furniture → a PRINCIPLE is broken
+Ponnusamy takes a red pencil. If one mistake was sleeping here, he says, there are more. Tonight we go through the whole ledger. || How many more?
+You will meet four kinds of errors, and you will learn to name each one from a single sentence, because that is how the paper asks. Then you get his five steps for finding them. || FOUR kinds of errors → name them → FIVE steps to find them
+## Left out
+The first page is easy. A member paid one thousand rent for the little store room on the twenty-fifth of August. Nobody wrote it down. It came into the book on the second of September. || Rent Rs 1,000 received 25 August · not in the book until 2 September
+From August till September, nothing was in the books. This is an error of omission. Something was left out. || ERROR OF OMISSION: something was LEFT OUT
+And what should the entry have been? Cash comes in, debit cash. Rent is income, credit rent received. || Cash A/c Dr 1,000 → To Rent Received A/c 1,000
+It can be left out fully, neither debit nor credit. Then the trial balance agrees. || COMPLETE omission → trial balance AGREES
+Or only half of it is left out. The debit was written, and the credit was forgotten. This is a partial omission, and now the two sides differ. || PARTIAL omission → trial balance DIFFERS
+A bill for goods was never entered anywhere. Does the trial balance agree? || Bill never entered: agrees or differs? || 7
+It agrees. || AGREES: complete omission
+Cash was credited for electricity, but the electricity page is empty. Agrees or differs? || Cash credited, electricity NOT debited: agrees or differs? || 8
+It differs. One half is missing. || DIFFERS: partial omission
+## Done, but done wrongly
+The next group is the biggest. Nothing was left out here. Somebody did the work, but the hand or the eye made a slip. || Work done, but with a SLIP
+In the paper, this is an error of commission. To commit means to do. So in an omission nothing was done, and in a commission it was done wrongly. || OMISSION: not done · COMMISSION: done WRONGLY
+Look at what the red pencil finds. A purchase for five hundred and ninety was written as nine hundred and fifty. Two digits changed places. || 590 written as 950: a TRANSPOSITION → commission
+The sales book was added up wrongly, five hundred too much. In the exam, too much is overcast, and too little is undercast. || Total too high = OVERCAST · too low = UNDERCAST → commission
+Fifteen thousand of rice for Mr Arjun was posted to the page of Mr Arvind. || Arjun's 15,000 on ARVIND's page → commission
+And six thousand that came from Mr Kumaran stands on the wrong side of his own page. || Kumaran's 6,000 on the WRONG SIDE → commission
+Does an error of commission always disturb the trial balance? Be careful here, the paper likes this trap. || Always a difference? CAREFUL
+A wrong total or a wrong side touches one side only, so the two sides differ. But Arvind in place of Arjun is a debit for a debit. The list agrees. || wrong total, wrong side → DIFFERS · wrong PERSON, same side → AGREES
+And for Kumaran's six thousand you know the clue. The wrong side counts double. || Wrong side: difference = 2 × amount
+By how much does the trial balance differ because of Kumaran's page? || Rs 6,000 on the wrong side: difference? || 9
+By twelve thousand. || 2 × 6,000 = Rs 12,000
+An expense account was added up five hundred too low. What kind of error is it? || Expense undercast by 500: kind? || 7
+An error of commission. || COMMISSION
+Here is a finer one. Sales to Mr Mani for one hundred and twenty-three were posted on his page as three hundred and twenty-one. The sales account is right. Which account is wrong? || 123 posted as 321 on Mani's page only: which account is wrong? || 10
+Only Mani's account. It shows one hundred and ninety-eight too much. || only MANI's: 321 − 123 = Rs 198 too much
+## Two that cancel
+On the next two pages Ponnusamy laughs. The salary page is two hundred too high. And the sales page is two hundred too high as well. || Salaries +200 (Dr) · Sales +200 (Cr)
+One mistake is on the debit side, one on the credit side, and they are equally big. So the totals agree. Two mistakes hide each other. || Both sides +200 → totals AGREE
+These are compensating errors. One makes up for the other. || COMPENSATING ERRORS: one cancels the other
+Rent is one hundred too low, and purchases are one hundred too high. Both are debit accounts. Does the trial balance agree? || Rent −100 (Dr) · Purchases +100 (Dr): agrees? || 11
+Yes. Minus a hundred and plus a hundred, on the same side. || YES: −100 + 100 = 0
+What do you call such a pair? || Name? || 6
+Compensating errors. || COMPENSATING
+## A rule is broken
+Now to the last kind, the counter. Nobody slipped with the pen here. The clerk wrote exactly what he wanted to write. He only did not know the rule. || Not a slip of the pen: the RULE was not known
+Money for something that serves you for years is capital expenditure. Money that is used up within the year is revenue expenditure. When you mix up these two, you make an error of principle. || CAPITAL expenditure ↔ REVENUE expenditure mixed up → ERROR OF PRINCIPLE
+Wages are normally an expense of the year. But suppose you pay a man to set up a new machine, or to build a wall of your own house. These wages belong to the machine, or to the building. || Wages to INSTALL a machine, to BUILD → part of the ASSET
+Debit them to the wages account, and the principle is broken. || in WAGES A/c → ERROR OF PRINCIPLE
+In the same way, an old table is sold, and somebody credits sales. A store sells soap, not its own table. Principle again. || Old furniture sold → credited to SALES → PRINCIPLE
+A computer debited to office expenses. A big overhaul that gives a machine five more years, debited to repairs. Principle, both of them. || Computer in OFFICE EXPENSES · overhaul that adds years in REPAIRS → PRINCIPLE
+In all these cases a debit stands for a debit, so the trial balance agrees, always. || PRINCIPLE → trial balance always AGREES
+So how do you tell commission from principle? Ask one question. Is it only the wrong page of the same kind, or the wrong kind of account? || Same kind of account, wrong page → COMMISSION · wrong KIND of account → PRINCIPLE
+Arvind and Arjun are both customers. The same kind. But furniture and purchases are an asset and an expense. A different kind. || Arjun / Arvind: same kind · furniture / purchases: different kind
+Wages for building a store room are debited to wages. Which error? || Wages for a new building in WAGES A/c: which error? || 8
+An error of principle. || PRINCIPLE
+Rice sold to Rahim is debited to Rahman. Which error? || Rahim's rice on Rahman's page: which error? || 7
+Commission. || COMMISSION
+## Two families
+The exam also puts the four kinds into two families. A clerk can make three of them by carelessness. Omission, commission and compensating. These are clerical errors. || CLERICAL errors: OMISSION · COMMISSION · COMPENSATING
+The fourth stands alone. An error of principle is not clerical. || ERROR OF PRINCIPLE: NOT clerical
+You also hear of one-sided and two-sided errors. One-sided means that only one account is wrong, and the list differs. Two-sided means that two accounts are wrong or nothing was entered at all, and the list agrees. || ONE-SIDED: one account wrong → DIFFERS · TWO-SIDED → AGREES
+Which of the four is not a clerical error? || NOT a clerical error? || 6
+The error of principle. || PRINCIPLE
+## What happens to the profit
+Zakira wants more than a name. She wants to know what a mistake does to the profit. || What does it do to the PROFIT?
+In Sankari's old notebook, a salary of five hundred was debited to drawings. She took it for her own spending. || Salary Rs 500 debited to DRAWINGS
+So salaries are five hundred too low. A smaller expense means a bigger profit. The profit is five hundred too high. || Salaries −500 → PROFIT +500 (overstated)
+And drawings are five hundred too high. Drawings are taken away from the capital, so this line makes the capital five hundred too small. || Drawings +500 → reduce CAPITAL by 500
+The higher profit goes into the capital too, so at the end the total capital is again the same. But both lines are wrong, and the bank reads the profit. || End capital: +500 − 500 = same, but BOTH lines wrong
+Now one with returns, and you calculate. Sales returns of fifty thousand were posted as forty-eight thousand two hundred. How much is missing? || Sales returns 50,000 posted as 48,200: short by? || 9
+One thousand eight hundred. Returns make the sales smaller, so with too little of them the profit is too high. || −1,800 → PROFIT +1,800
+Purchases returns of forty-six thousand were posted as forty-seven thousand eight hundred. That is one thousand eight hundred too much. Purchases look smaller, so the profit is too high again. || Purchases returns 46,000 posted as 47,800: +1,800 → PROFIT +1,800
+By how much is the profit wrong in all? || Total effect on profit? || 10
+Three thousand six hundred too high. || 1,800 + 1,800 = Rs 3,600 OVERSTATED
+A computer for thirty thousand was debited to office expenses. Is the profit of this year too high or too low? || Computer in OFFICE EXPENSES: profit too high or too low? || 9
+Too low. The expenses are too big. || TOO LOW (understated)
+## Five steps to find them
+It is late, and Isakki asks whether they will now read every entry since April. Never, says Ponnusamy. That comes at the very end. First the short road. || Never start with every entry since April
+Step one. Add up the two columns of the trial balance once more. Often the slip sits right there. || 1. ADD the two columns AGAIN
+Step two. Look at the difference itself. Is there one ledger balance of exactly this amount that you forgot to copy? Compare with the list of last year. Is rent missing, is cash missing? || 2. A balance of EXACTLY this amount left out? COMPARE with LAST YEAR's list
+Step three. Halve the difference. Look for that amount on the wrong side. || 3. ÷ 2: an amount on the WRONG SIDE
+Step four. Divide it by nine. If it goes evenly, look for changed digits or a lost zero. || 4. ÷ 9: TRANSPOSITION or SLIDE
+Step five. Only now go back into the books. Check the balances of the accounts, the totals of the day books, and at last each posting. || 5. Ledger BALANCES → TOTALS of the day books → POSTINGS
+And one more hint. A round difference, like one hundred or one thousand, smells of a wrong addition. || ROUND difference (100, 1,000) → WRONG ADDITION
+The difference is exactly one thousand. Do you first suspect changed digits, or a wrong total? || Difference 1,000: digits or total? || 9
+A wrong total. One thousand does not divide by nine. || WRONG TOTAL: 1,000 ÷ 9 does not go
+The difference is seven hundred and forty. You see a balance for rent of three hundred and seventy. What do you suspect? || Difference 740 · rent 370: suspect? || 10
+The rent stands on the wrong side. || 740 ÷ 2 = 370 → WRONG SIDE
+## Theni, Nandalar Bank
+Now let us test you with four slips from another desk. At Nandalar Bank in Theni, Yamuna and Rafiq go through the books of a cardamom dealer. || Nandalar Bank, Theni
+The sales book shows fifty thousand, and the bills say five thousand. What kind of error is it? || Sales book 50,000, bill 5,000: kind? || 8
+Commission. A wrong amount was written. || COMMISSION
+Goods were bought, and the bill was found later behind the scales. It stands nowhere in the books. Kind? || Purchase entered nowhere: kind? || 6
+Omission. || OMISSION
+A new weighing machine was debited to purchases. Kind, and does the trial balance agree? || Weighing machine in PURCHASES: kind? agrees? || 10
+Principle, and it agrees. || PRINCIPLE · AGREES
+Now the list differs by fifty-four. No account was left out, and no balance of twenty-seven exists. Where does Yamuna look? || Difference 54 · no 27 anywhere: look for? || 11
+For changed digits. Fifty-four divided by nine is six. || 54 ÷ 9 = 6 → CHANGED DIGITS
+## Five questions, the way the paper asks them
+Isakki collects the glasses. Five questions for the way home. First. What is an error of principle? || 1. ERROR OF PRINCIPLE = ? || 10
+An entry against the rules of accounting, for example an asset treated as an expense. || an entry that breaks accounting PRINCIPLES, e.g. CAPITAL as REVENUE
+Second. One mistake hides the effect of another. What is this called? || 2. One mistake hides another: name? || 7
+A compensating error. || COMPENSATING ERROR
+Third. A sale to one customer is posted to another customer. Is this principle or commission? || 3. Sale to X posted to Y: principle or commission? || 8
+Commission. || COMMISSION
+Fourth. Errors of omission always affect the trial balance. True or false? || 4. Omission ALWAYS affects the trial balance: true? || 8
+False. A complete omission does not. || FALSE: only PARTIAL omission
+Fifth. An invoice for eight thousand five hundred was written as five thousand eight hundred. Clerical or principle? || 5. 8,500 written as 5,800: clerical or principle? || 8
+Clerical. It is an error of commission. || CLERICAL: commission
+## From memory
+Put the red pencil down. What are the four kinds? || M: CLERICAL: omission (complete agrees, partial differs) · commission (wrong total, side, amount, person) · compensating → NOT clerical: principle (capital ↔ revenue), always agrees → find: add again → left out? last year → ÷ 2 → ÷ 9 → books · round = total || 11
+Omission, commission, compensating and principle. || OMISSION · COMMISSION · COMPENSATING · PRINCIPLE
+Which one always leaves the trial balance in agreement, because the wrong kind of account was used? || Wrong KIND of account, always agrees? || 7
+The error of principle. || PRINCIPLE
+And after you added the list again and found no balance missing, what do you do with the difference? || Then what with the difference? || 9
+Divide it by two, then by nine. || ÷ 2, then ÷ 9
+Nine places in the ledger now carry a red mark. Thenmozhi picks up an eraser to clean the counter out of the purchases. Ponnusamy catches her hand in the air. || Thenmozhi reaches for an ERASER
+In twenty-six years, he says, nobody has rubbed out a figure in this book. And tonight nobody will. Take your umbrella, it has started to rain. || If you may not erase, how do you mend it?
