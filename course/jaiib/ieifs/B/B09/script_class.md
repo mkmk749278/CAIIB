@@ -74,7 +74,7 @@ N015 · The market for goods.
 
 > 1 C: "GOODS MARKET"
 
-N016 · Someone says, investment rises when the rate of interest rises. Is it so?
+N016 · Someone says that investment rises when the rate of interest rises. Is that true?
 
 > 1 C: ""Investment rises when the rate rises"" · H: 6 s
 
@@ -164,7 +164,7 @@ N036 · Hicks and Hansen.
 
 ## Who pushes which line?
 
-N037 · Now there are two people who can push. The one is the government, and the other one is the Reserve Bank. And each of them can push only one line.
+N037 · Now there are two players who can push these lines. One is the government, and the other is the Reserve Bank. And each of them can push only one line.
 
 > 1 C: "Government pushes IS · Reserve Bank pushes LM"
 
@@ -208,7 +208,7 @@ N047 · And when prices rise too fast, the Reserve Bank pulls the other way. It 
 
 > 1 C: "Against inflation: RBI SELLS government securities (OMO)"
 
-N048 · Or it lets the banks keep more in cash. That is the CRR, and it comes in a class of its own.
+N048 · Or it requires the banks to keep more in cash. That is the CRR, and it comes in a class of its own.
 
 > 1 C: "... or raises the CRR"
 
@@ -242,7 +242,7 @@ N055 · The IS line, to the left.
 
 ## Thanjavur, Cauvery National Bank
 
-N056 · In Thanjavur there is a blackboard in the meeting room, and nobody has wiped it since the last talk. Stephen reads the news, and Kaveri draws.
+N056 · Now let us test these shifts on a blackboard in Thanjavur, where Stephen reads out the news and Kaveri draws the curves.
 
 > 1 C: "Cauvery National Bank, Thanjavur"
 
@@ -274,13 +274,13 @@ N063 · A small factory owner in the back asks, both raise the rate, so what doe
 
 > 1 C: "Both raise the rate: what does it mean for private investment?" · H: 9 s
 
-N064 · Loans get dearer, so fewer will invest.
+N064 · Loans get costlier, so fewer businesses will invest.
 
 > 1 C: "LESS private investment"
 
 ## Five questions, the way the paper asks them
 
-N065 · A goods train goes through, with fifty-eight wagons. We need only five. First. What is on the upright axis of the graph?
+N065 · A goods train goes through, with fifty-eight wagons. We need only five. First. What is on the vertical axis of the graph?
 
 > 1 C: "1. Vertical axis?" · H: 6 s
 

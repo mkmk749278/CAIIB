@@ -64,7 +64,7 @@ N013 · It has many names, and the paper asks for them. Real theory, capital the
 
 > 1 C: "Other names: REAL · CAPITAL · SAVINGS-INVESTMENT · DEMAND AND SUPPLY theory"
 
-N014 · And three people stand behind it. Marshall, whom you know from the table with the four, then Pigou, and Irving Fisher.
+N014 · Three economists are known for this theory: Marshall, whom you know from the table with the four, then Pigou, and Irving Fisher.
 
 > 1 C: "ALFRED MARSHALL · A.C. PIGOU · IRVING FISHER"
 
@@ -148,7 +148,7 @@ N033 · The second is in case somebody falls ill. The precautionary motive.
 
 > 1 C: "2. PRECAUTIONARY motive: for the unexpected"
 
-N034 · These two grow with the income. Who earns more, spends more, and puts more aside for a bad day.
+N034 · These two grow with income. Anyone who earns more spends more, and puts more aside for a bad day.
 
 > 1 C: "1 and 2 depend on INCOME"
 
@@ -232,7 +232,7 @@ N053 · Let us say it is ten per cent there, but the market is at twelve. At twe
 
 > 1 C: "Equilibrium 10%, market 12%: too much cash"
 
-N054 · They buy bonds. The bonds get dearer, and with the seesaw the rate falls, down to ten.
+N054 · They buy bonds. Bond prices rise, and with the seesaw the rate falls back down to ten.
 
 > 1 C: "Buy bonds → bond price up → rate falls to 10%"
 
@@ -284,7 +284,7 @@ N065 · It rises, because more cash is wanted.
 
 ## Asansol, Damodar Mercantile Bank
 
-N066 · In Asansol, Shreya has to explain interest to some school children tomorrow. Tarun plays the cheeky boy in the last row.
+N066 · Now let us try four quick questions from Asansol, where Shreya has to explain interest to school children tomorrow, and Tarun plays the cheeky boy in the last row.
 
 > 1 C: "Damodar Mercantile Bank, Asansol"
 
@@ -312,7 +312,7 @@ N072 · They rise, because the rate falls.
 
 > 1 C: "UP"
 
-N073 · And if the rate is almost zero, and nothing helps any more, how do you call it?
+N073 · And if the rate is almost zero, and nothing helps any more, what do you call it?
 
 > 1 C: "Rate near zero, more money has no effect?" · H: 6 s
 
@@ -338,7 +338,7 @@ N078 · Marshall, Pigou and Fisher.
 
 > 1 C: "MARSHALL · PIGOU · FISHER"
 
-N079 · Third. What is interest for Keynes a reward for?
+N079 · Third. According to Keynes, what is interest a reward for?
 
 > 1 C: "3. Keynes: reward for ...?" · H: 6 s
 

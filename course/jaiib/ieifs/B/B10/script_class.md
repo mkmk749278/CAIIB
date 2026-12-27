@@ -32,7 +32,7 @@ N005 · It comes back. After a bad time there was always a good one, and after a
 
 > 1 C: "RECURRING, WAVE-LIKE"
 
-N006 · But it has no clock. This wheel here takes four minutes for one round. The one of a country may take three years, or eleven. No wave is like the one before.
+N006 · But it has no clock. This wheel here takes four minutes for one round. A country's cycle may take three years, or eleven. No wave is like the one before.
 
 > 1 C: "NOT PERIODIC: no fixed length"
 
@@ -48,7 +48,7 @@ N009 · But not all go equally high. If times are bad, you still buy salt. The n
 
 > 1 C: "Swings most: MACHINES and DURABLE goods · least: daily needs"
 
-N010 · And one more thing. Up it goes slowly, and down it goes fast.
+N010 · And one more thing. It goes up slowly, and comes down fast.
 
 > 1 C: "Down is often FASTER and sharper than up"
 
@@ -120,7 +120,7 @@ N026 · Then he lowers his price, buys no new machine, and sends people home.
 
 > 1 C: "Prices cut · less investment · jobs lost"
 
-N027 · As a rule of thumb one says recession when the GDP has shrunk for two quarters, one after the other.
+N027 · As a rule of thumb, economists call it a recession when GDP has shrunk for two consecutive quarters.
 
 > 1 C: "Rule of thumb: GDP falls for TWO QUARTERS in a row"
 
@@ -250,7 +250,7 @@ N057 · And do not confuse the two. The rate and the money belong to the central
 
 > 1 C: "MONETARY policy: RBI · FISCAL policy: government"
 
-N058 · And a bank? It makes its worst loans in the best years. In the boom everybody looks healthy, and one is not so strict.
+N058 · And what about a bank? It makes its worst loans in the best years. In a boom everybody looks healthy, so banks are not strict enough.
 
 > 1 C: "Bad loans are MADE in the boom ..."
 
@@ -276,7 +276,7 @@ N063 · False. That is monetary policy.
 
 ## Jagdalpur, Indravati Bank
 
-N064 · In Jagdalpur, Samuel goes through the files of three years. Lata wants to know what the next year will bring, and she lets him find it out himself.
+N064 · Now let us test this on a branch case from Jagdalpur, where Samuel is reviewing three years of files and Lata lets him figure out what the next year will bring.
 
 > 1 C: "Indravati Bank, Jagdalpur"
 
@@ -338,7 +338,7 @@ N078 · The boom.
 
 > 1 C: "BOOM"
 
-N079 · Fourth. Recurring, wave-like, touching only a few. Which one is not true for a business cycle?
+N079 · Fourth. Recurring, wave-like, touching only a few industries. Which one is not true for a business cycle?
 
 > 1 C: "4. Recurring · wave-like · touches only a few: which is NOT true?" · H: 7 s
 

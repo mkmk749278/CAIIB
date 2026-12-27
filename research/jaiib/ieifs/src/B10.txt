@@ -13,11 +13,11 @@ Because it is like this wheel. It goes up, it stops for a moment at the top, it 
 We look at what kind of wheel it is, then we ride through its phases, one by one. And at the end, what a bank and a government should do in each. || 1. What kind of wheel 2. The phases 3. The way back up 4. What to do
 ## What kind of wheel
 It comes back. After a bad time there was always a good one, and after a good one always a bad one. The books say, it is recurring, and it moves like a wave. || RECURRING, WAVE-LIKE
-But it has no clock. This wheel here takes four minutes for one round. The one of a country may take three years, or eleven. No wave is like the one before. || NOT PERIODIC: no fixed length
+But it has no clock. This wheel here takes four minutes for one round. A country's cycle may take three years, or eleven. No wave is like the one before. || NOT PERIODIC: no fixed length
 It takes everybody along. When Mr Bakshi has no work, his masons do not go to the cinema, and the cinema feels it too. This is called pervasive, it goes through everything. || PERVASIVE: the whole economy
 And nearly all go at the same time. Synchronic is the word. Often even across the borders. || SYNCHRONIC: all sectors together · often INTERNATIONAL
 But not all go equally high. If times are bad, you still buy salt. The new fridge can wait. And the machine that makes fridges can wait even longer. || Swings most: MACHINES and DURABLE goods · least: daily needs
-And one more thing. Up it goes slowly, and down it goes fast. || Down is often FASTER and sharper than up
+And one more thing. It goes up slowly, and comes down fast. || Down is often FASTER and sharper than up
 Someone says, a business cycle takes ten years, always. True or false? || "Always ten years" || 6
 False. It has no fixed length. || FALSE
 And someone else says, it touches only a few industries. True or false? || "Only a few industries" || 6
@@ -36,7 +36,7 @@ The expansion, up to the boom. || EXPANSION / BOOM
 And now your stomach feels it. We go down. This is the recession, or contraction. People buy less. || RECESSION = CONTRACTION: demand, output, profits fall
 Do you know where you see it first? In the shed. Mr Bakshi made a thousand boxes, and only six hundred were sold. Nobody planned this heap. The books call it unplanned inventory. || UNPLANNED INVENTORY piles up
 Then he lowers his price, buys no new machine, and sends people home. || Prices cut · less investment · jobs lost
-As a rule of thumb one says recession when the GDP has shrunk for two quarters, one after the other. || Rule of thumb: GDP falls for TWO QUARTERS in a row
+As a rule of thumb, economists call it a recession when GDP has shrunk for two consecutive quarters. || Rule of thumb: GDP falls for TWO QUARTERS in a row
 And if it goes on, and becomes deep and long, it is a depression. Hardly anybody buys. Many have no work. Prices are at their lowest. || DEPRESSION: deep and long · heavy unemployment · prices LOWEST
 The lowest point is called the trough. There the wheel turns up again. || TROUGH: the LOWEST turning point
 So a recession is a cold, and a depression is a long illness. || Recession: moderate · Depression: severe and long
@@ -70,14 +70,14 @@ What should the government do on this wheel? Always lean to the other side. || C
 In the boom, when it gets too hot, the Reserve Bank raises its rate, and the government spends less. || BOOM: raise rates, spend less
 In the recession the rate goes down, the government builds roads, and takes less tax. || RECESSION: cut rates, spend more, lower taxes
 And do not confuse the two. The rate and the money belong to the central bank, that is monetary policy. Spending and taxes belong to the government, that is fiscal policy. || MONETARY policy: RBI · FISCAL policy: government
-And a bank? It makes its worst loans in the best years. In the boom everybody looks healthy, and one is not so strict. || Bad loans are MADE in the boom ...
+And what about a bank? It makes its worst loans in the best years. In a boom everybody looks healthy, so banks are not strict enough. || Bad loans are MADE in the boom ...
 They turn bad in the recession, all at once. So a wise bank puts more capital aside while things go well. || ... and seen in the recession → build a CAPITAL BUFFER in good years
 In a recession somebody proposes higher taxes, so that the State has more. Is that wise? || Higher taxes in a recession? || 7
 No. People would buy even less. || NO: it makes the fall deeper
 Fiscal policy means that the central bank changes the money supply. True or false? || "Fiscal policy = central bank changes money supply" || 6
 False. That is monetary policy. || FALSE
 ## Jagdalpur, Indravati Bank
-In Jagdalpur, Samuel goes through the files of three years. Lata wants to know what the next year will bring, and she lets him find it out himself. || Indravati Bank, Jagdalpur
+Now let us test this on a branch case from Jagdalpur, where Samuel is reviewing three years of files and Lata lets him figure out what the next year will bring. || Indravati Bank, Jagdalpur
 Three years ago loans grew by thirty per cent, everybody had work, and wages were rising fast. Which phase was that? || Loans +30%, full employment, wages rising: phase? || 6
 The boom. || BOOM
 Now the GDP has fallen for two quarters. What do you call this? || GDP down for two quarters: name? || 6
@@ -93,7 +93,7 @@ Second. What follows immediately after the peak? || 2. After the peak? || 6
 The recession. || RECESSION
 Third. Which phase has full employment, and rising wages and prices? || 3. Full employment, rising wages and prices? || 6
 The boom. || BOOM
-Fourth. Recurring, wave-like, touching only a few. Which one is not true for a business cycle? || 4. Recurring · wave-like · touches only a few: which is NOT true? || 7
+Fourth. Recurring, wave-like, touching only a few industries. Which one is not true for a business cycle? || 4. Recurring · wave-like · touches only a few: which is NOT true? || 7
 That it touches only a few. || It is PERVASIVE
 Fifth. What is a V-shaped recovery? || 5. V-shaped recovery? || 8
 A sharp fall and a quick return to the old level. || SHARP FALL, QUICK REBOUND

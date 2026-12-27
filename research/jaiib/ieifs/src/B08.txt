@@ -21,7 +21,7 @@ So interest is the reward for waiting. For giving up something today. || CLASSIC
 And how much Mr Bakshi can pay depends on what one more machine brings him. The books call it the marginal productivity of capital. || He pays from the MARGINAL PRODUCTIVITY OF CAPITAL
 In this picture there is no money at all, only saving and machines. So they say that interest is something real. || CLASSICAL = REAL theory
 It has many names, and the paper asks for them. Real theory, capital theory, savings and investment theory, or demand and supply theory. || Other names: REAL · CAPITAL · SAVINGS-INVESTMENT · DEMAND AND SUPPLY theory
-And three people stand behind it. Marshall, whom you know from the table with the four, then Pigou, and Irving Fisher. || ALFRED MARSHALL · A.C. PIGOU · IRVING FISHER
+Three economists are known for this theory: Marshall, whom you know from the table with the four, then Pigou, and Irving Fisher. || ALFRED MARSHALL · A.C. PIGOU · IRVING FISHER
 The rate goes up from seven to nine per cent. What does the classical theory say, does Mr Bakshi invest more or less? || Rate 7% → 9%: investment up or down? || 6
 Less. || LESS
 In the classical theory, what is interest a reward for? || Classical: interest is the reward for ...? || 6
@@ -43,7 +43,7 @@ And interest is what you must pay people so that they give up this comfort. Not 
 For him interest is about money, and only about money. || KEYNES = purely MONETARY phenomenon
 Now open the tin. There are three small bundles in it. The first is for the milk, the bus and the electricity. This is the transactions motive. || 1. TRANSACTIONS motive: daily payments
 The second is in case somebody falls ill. The precautionary motive. || 2. PRECAUTIONARY motive: for the unexpected
-These two grow with the income. Who earns more, spends more, and puts more aside for a bad day. || 1 and 2 depend on INCOME
+These two grow with income. Anyone who earns more spends more, and puts more aside for a bad day. || 1 and 2 depend on INCOME
 The third bundle is for a chance. She waits for a better moment to buy something that brings interest. This is the speculative motive. || 3. SPECULATIVE motive: waiting for a better rate
 And this one hangs on the rate. If the rate is high, she says, now is the moment, and puts the money into bonds. If it is low, she keeps it in the tin and waits. || Speculative cash: rate HIGH → little cash · rate LOW → much cash
 Transaction, precaution, speculation, preference. Which one is not a motive of Keynes? || Transaction · precaution · speculation · preference: which is NOT a motive? || 7
@@ -65,7 +65,7 @@ Put it together. All the wish for cash is one line. It goes down, because at a h
 And the money itself? The central bank decides how much there is. So this line stands straight up like a post. || MONEY SUPPLY: fixed by the central bank, VERTICAL
 Where the line meets the post, there is the rate. || Rate of interest: MONEY DEMAND = MONEY SUPPLY
 Let us say it is ten per cent there, but the market is at twelve. At twelve people want little cash, so too much of it is lying about. What do they do? || Equilibrium 10%, market 12%: too much cash
-They buy bonds. The bonds get dearer, and with the seesaw the rate falls, down to ten. || Buy bonds → bond price up → rate falls to 10%
+They buy bonds. Bond prices rise, and with the seesaw the rate falls back down to ten. || Buy bonds → bond price up → rate falls to 10%
 At eight it is the reverse. Everybody wants cash, sells bonds, and the rate climbs. || Market 8%: cash is short → sell bonds → rate rises
 The rate lies below the equilibrium. Do people buy bonds, or sell them? || Rate below equilibrium: buy or sell bonds? || 7
 They sell them, to get cash. || SELL
@@ -79,21 +79,21 @@ But careful, the rate itself does not move this line. You only walk along it. ||
 The supply of money stays as it is, and incomes in the country rise. What happens to the rate of interest? || Money supply fixed, incomes rise: rate? || 8
 It rises, because more cash is wanted. || RATE RISES
 ## Asansol, Damodar Mercantile Bank
-In Asansol, Shreya has to explain interest to some school children tomorrow. Tarun plays the cheeky boy in the last row. || Damodar Mercantile Bank, Asansol
+Now let us try four quick questions from Asansol, where Shreya has to explain interest to school children tomorrow, and Tarun plays the cheeky boy in the last row. || Damodar Mercantile Bank, Asansol
 He asks, my uncle keeps five thousand at home for the hospital, in case. Which motive is that? || Rs 5,000 kept for illness: which motive? || 6
 The precautionary one. || PRECAUTIONARY
 Who said that interest is a matter of money only? || "Interest is purely monetary": who? || 6
 Keynes. || KEYNES
 The central bank puts more money into the market. What will happen to the price of my grandfather's bonds? || More money supply: old bond prices? || 8
 They rise, because the rate falls. || UP
-And if the rate is almost zero, and nothing helps any more, how do you call it? || Rate near zero, more money has no effect? || 6
+And if the rate is almost zero, and nothing helps any more, what do you call it? || Rate near zero, more money has no effect? || 6
 A liquidity trap. || LIQUIDITY TRAP
 ## Five questions, the way the paper asks them
 Your friend is still at the door. He will not go before he knows it all. First. What two things meet at the classical rate of interest? || 1. Classical: which two are equal? || 7
 Saving and investment. || SAVING = INVESTMENT
 Second. Which three names stand behind the classical theory? || 2. Who developed the classical theory? || 9
 Marshall, Pigou and Fisher. || MARSHALL · PIGOU · FISHER
-Third. What is interest for Keynes a reward for? || 3. Keynes: reward for ...? || 6
+Third. According to Keynes, what is interest a reward for? || 3. Keynes: reward for ...? || 6
 For parting with liquidity. || PARTING WITH LIQUIDITY
 Fourth. Higher interest rates. Does speculative cash grow or shrink? || 4. Rate up: speculative cash? || 6
 It shrinks. || LESS
