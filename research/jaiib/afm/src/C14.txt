@@ -1,0 +1,128 @@
+# C14 · "A loan in small papers" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: C4.1 to C4.5 (debt, debentures, bond terms, kinds of bonds, call, put and conversion).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module C · May / June 2027 · rules as on 31 December 2026". Companies Act 2013, section 71; for the rest general knowledge.
+- Story: Tenkasi and Chennai: Sankari, cousin Arul, aunt Valliammai, Zakira, Marimuthu. Case: Nallathangal Bank, Dharapuram: Thilaga, Nazir.
+- Greeting / goodbye: fresh for C14.
+===
+## Opening
+Two hundred crore rupees, cut into papers of a thousand each. Cousin Arul has brought one of them from Chennai, and it goes from hand to hand in Kuttalam. Aunt Valliammai smells at it. || one paper: Rs 1,000 · from Arul's cement company
+Is it like my shares, she asks? No, Aunty. With this paper you do not own the company. You lend it money. || not a SHARE · a LOAN to the company
+Today we read this paper together, line by line. Then I show you its brothers and sisters, because the exam has more than a dozen names for them. And at the end we look at who may end it early. || 1. the words on it · 2. the KINDS · 3. who may end it EARLY
+## Lender, not owner
+Whoever holds a share owns a part of the company. Whoever holds this paper is a creditor. The company owes him money. || SHARE = OWNER · BOND, DEBENTURE = CREDITOR
+So he gets interest, in good years and in bad ones, and his money back on a fixed day. And if the company closes, he is paid before the shareholders. || fixed INTEREST · repayment on a DATE · paid BEFORE shareholders
+For the company it has a nice side, too. Interest lowers the profit on which it pays tax. A dividend does not. || INTEREST is tax-deductible · DIVIDEND is not
+What is the paper called? The exam uses two words, bond and debenture. In the Companies Act a debenture is any paper by which a company shows a debt. Bonds are part of it. || COMPANIES ACT 2013: DEBENTURE includes BONDS, debenture stock, any instrument of DEBT
+It may be secured, by a charge on the company's things, or not secured. Both are debentures. || SECURED by a charge, or UNSECURED
+Short papers from the money market, like commercial paper, do not count as debentures. || not: COMMERCIAL PAPER and other money market papers
+May the holder vote in the meeting of the company? No. Debentures with voting rights are forbidden. || NO VOTING RIGHTS: section 71
+Aunt Valliammai holds a debenture of Arul's company. Is she an owner or a creditor? || DEBENTURE holder: OWNER or CREDITOR? || 6
+A creditor. || CREDITOR
+Can a company issue debentures that carry a vote? || DEBENTURES with VOTING rights: allowed? || 6
+No, never. || NO
+## Rules that protect her
+Because so many small people lend, the law takes care of them. Three rules, all from section seventy-one of the Companies Act. || COMPANIES ACT, section 71
+If the company offers debentures to the public, or to more than five hundred members, it must first appoint a debenture trustee. That is somebody who watches for all of them. || DEBENTURE TRUSTEE: before a PUBLIC offer, or to MORE than 500 members
+It must put a part of its profits aside for the day of repayment. The debenture redemption reserve, D-R-R. For nothing else may it be used. || DEBENTURE REDEMPTION RESERVE: from PROFITS, only to REDEEM debentures
+And if the debentures can later be turned into shares, the general meeting has to agree by a special resolution. That needs three quarters of the votes. || CONVERTIBLE into shares: SPECIAL RESOLUTION (75%)
+What if the company does not pay on the day? Then the holders go to the Tribunal, and it can order the payment at once. || NOT PAID → TRIBUNAL orders repayment
+Whoever does not obey this order can go to prison for up to three years, or pay a fine of two to five lakh rupees. || disobeyed: up to 3 YEARS prison, or Rs 2 to 5 LAKH fine, or both
+Debentures are offered to four hundred members, not to the public. Must there be a trustee? || 400 MEMBERS, no public offer: TRUSTEE needed? || 8
+No. Only above five hundred. || NO: > 500
+Which resolution is needed for convertible debentures, ordinary or special? || CONVERTIBLE debentures: which RESOLUTION? || 7
+Special. || SPECIAL
+## Reading the paper
+Now read the paper from the top. A thousand rupees. This is the face value, also called par value. It is the amount that comes back at the end. || FACE VALUE = PAR VALUE: Rs 1,000, repaid at MATURITY
+Eight per cent. This is the coupon rate. The interest that you receive again and again is called the coupon. || COUPON RATE 8% · COUPON = the periodic INTEREST
+It is counted on the face value, so eighty rupees a year. Always, no matter what the paper costs in the market. || COUPON = 8% × 1,000 = Rs 80 a year · on the FACE VALUE
+Why coupon? In old times small tickets hung on the paper. You cut one off with scissors, and got your interest for it. || in the past: tickets, cut off with scissors
+Then a date in twenty thirty. This is the maturity, the last day, when the loan ends. || MATURITY: the last date, the principal is repaid
+What is paid on this day is the redemption value. Mostly it is the face value. Sometimes the company promises a little more, a hundred and five for a hundred. || REDEMPTION VALUE: usually PAR, sometimes at a PREMIUM (105 for 100)
+Now to three words that students mix up. Coupon rate, current yield, yield to maturity. || COUPON RATE · CURRENT YIELD · YIELD TO MATURITY
+The coupon rate looks at the face value. The current yield looks at the price that you pay today. The yield to maturity looks at everything together, until the last day. We will calculate all of them next time. || on FACE VALUE · on MARKET PRICE · everything until MATURITY
+What do we call the interest that a bond pays every half-year? || periodic INTEREST on a bond = ? || 6
+Coupon. || COUPON
+The market price falls from one thousand to nine hundred. What happens to the coupon? || PRICE 1,000 → 900: the COUPON? || 7
+Nothing. It stays at eighty rupees. || UNCHANGED: Rs 80
+## Clean and dirty
+You buy such a paper between two interest days. The seller has held it for two months, and he wants his part of the interest. || bought BETWEEN two coupon dates
+That is fair. So you pay the price, and in addition the interest that has grown since the last coupon. It is called accrued interest. || ACCRUED INTEREST: since the last COUPON date
+The price without it is the clean price. The price with it is the dirty price. || CLEAN PRICE + ACCRUED INTEREST = DIRTY PRICE
+In the market you read the clean one. From your account goes the dirty one. || QUOTED: CLEAN · PAID: DIRTY
+A clean price of one thousand and twenty rupees, and fifteen rupees of accrued interest. What do you pay? || CLEAN Rs 1,020 · ACCRUED Rs 15: you pay? || 8
+One thousand and thirty-five. || DIRTY: Rs 1,035
+## The big family
+Now to the brothers and sisters. The simplest is the plain vanilla bond. A fixed coupon, a fixed end, and nothing else. Like vanilla ice, no nuts, no sauce. || PLAIN VANILLA: fixed COUPON, fixed MATURITY, no options
+If the interest moves with a benchmark, it is a floating rate bond. || FLOATING RATE bond: coupon follows a BENCHMARK
+If there is no interest at all, it is a zero coupon bond. You buy it cheap, for example for six hundred, and later get a thousand. The gain is hidden in the price. || ZERO COUPON: no interest · bought at a DISCOUNT, repaid at FACE VALUE
+If the discount is very large, it is also called a deep discount bond. || DEEP DISCOUNT bond: far below face value
+One that grows with prices is an inflation-indexed bond. || INFLATION-INDEXED: linked to PRICES
+And one that never ends is a perpetual bond. Banks issue such papers for their capital. || PERPETUAL: no MATURITY date (banks: AT1)
+Next, who stands behind it? If it is the government, you have the safest paper there is, the government bond, also called treasury bond or sovereign bond. || GOVERNMENT, TREASURY, SOVEREIGN bond: LOWEST risk
+The Reserve Bank has also issued bonds whose value goes with the price of gold, for the government. They are the sovereign gold bonds. || SOVEREIGN GOLD BOND: Government of India, issued by RBI, linked to GOLD
+On the other side stands the high yield bond, also called junk bond. Its rating is below investment grade, so it must pay more. || HIGH YIELD = JUNK bond: rated BELOW investment grade
+And a subordinated bond stands further back in the queue, if the company closes. || SUBORDINATED: paid after other debts
+Then, what secures it? A mortgage bond has land or buildings behind it. || MORTGAGE bond: secured on REAL ESTATE, physical assets
+A covered bond is issued by a bank, with a pool of good loans behind it. The loans stay in the bank's own books. So the holder can go to the bank, and to the pool. || COVERED bond: a POOL of assets, stays ON the bank's BALANCE SHEET · double claim
+That makes it different from asset-backed securities, where the loans leave the bank's books. || ASSET-BACKED securities: assets LEAVE the balance sheet · COVERED bond is not one of them
+And with a sinking fund bond the company must save for the repayment on the way. || SINKING FUND bond: issuer sets money aside regularly
+Last, whose name stands on it? Nobody's, on a bearer bond. Who holds it in his hand, gets the money. If it is stolen, bad luck. || BEARER bond: no OWNER'S NAME · whoever holds it
+On a registered bond the owner is written in a register. || REGISTERED bond: owner RECORDED
+Which bond pays no interest, and is sold below its face value? || no INTEREST, sold at a DISCOUNT: = ? || 7
+The zero coupon bond. || ZERO COUPON
+Which one carries the lowest risk? || LOWEST risk: which bond? || 6
+The government bond. || GOVERNMENT bond
+A bond has a rating below investment grade. What is it called? || rated BELOW investment grade: = ? || 7
+High yield bond, or junk bond. || HIGH YIELD
+Which bond has a pool of loans behind it, still in the books of the bank? || POOL of loans, still in the bank's books: = ? || 8
+Covered bond. || COVERED bond
+## Who may end it early?
+Arul turns the paper over. On the back there is a small sentence. The company may repay after three years, if it likes. || "may be repaid after 3 years"
+This is a call option, and the paper is a callable bond. The right belongs to the company, the issuer. || CALLABLE: the ISSUER may repay EARLY
+When will it use it? When interest rates have fallen. Then it pays back the expensive eight per cent, and borrows new money at six. || used when market rates FALL
+And Aunt Valliammai sits there with her thousand rupees, and gets only six per cent for them now. That is called reinvestment risk. || holder: REINVESTMENT RISK
+So she wants something for this danger. A callable bond is cheaper, and it pays a higher yield. || CALLABLE: lower PRICE, higher YIELD
+There is also the other way round. If the holder may give the paper back early, it is a puttable bond. || PUTTABLE: the INVESTOR may give it back EARLY
+She will do it when rates rise, because then she gets more somewhere else. She has the advantage, so she pays for it. The price is higher, the yield lower. || used when rates RISE · higher PRICE, lower YIELD
+As a sum. A straight bond minus the call gives the callable one. A straight bond plus the put gives the puttable one. || CALLABLE = STRAIGHT − CALL · PUTTABLE = STRAIGHT + PUT
+And the third right is to change the paper into shares, the convertible bond. It is a hybrid, half debt and half share. || CONVERTIBLE: HYBRID, may be changed into SHARES
+Mostly into equity shares. If the terms say so, also into preference shares. || into EQUITY, or PREFERENCE shares, as the terms say
+How many shares does she get? Face value divided by the conversion price. A thousand by fifty is twenty shares. || CONVERSION RATIO = FACE VALUE ÷ CONVERSION PRICE = 1,000 ÷ 50 = 20 shares
+Because she has this chance, the company can pay less interest on it. || CONVERTIBLE: lower COUPON
+Who has the right in a callable bond, the company or the investor? || CALLABLE: whose right? || 7
+The company, the issuer. || ISSUER
+And in a puttable bond? || PUTTABLE: whose right? || 6
+The investor. || INVESTOR
+Rates are falling. Which of the two will be used now, the call or the put? || rates FALL: CALL or PUT used? || 8
+The call. || CALL
+## Dharapuram, Nallathangal Bank
+Now let us test your eye with a new pile. In Dharapuram, at Nallathangal Bank, Thilaga pulls four papers out of an old tin trunk, and Nazir names them. || Nallathangal Bank, Dharapuram
+On the first there is no name, only small tickets at the edge. What is it? || no NAME · paper tickets: which bond? || 7
+A bearer bond. || BEARER bond
+The second is worth ten thousand in ten years, and pays nothing until then. What is it? || pays nothing for 10 years, then Rs 10,000: = ? || 7
+A zero coupon bond. || ZERO COUPON
+The third can be changed into forty shares. Its face value is two thousand. What is the conversion price? || FACE VALUE Rs 2,000 → 40 SHARES: CONVERSION PRICE? || 10
+Fifty rupees. || 2,000 ÷ 40 = Rs 50
+And on the fourth stands, the investor may return this bond after two years. What is the word? || the INVESTOR may return it: = ? || 7
+Puttable. || PUTTABLE
+## Five questions, the way the paper asks them
+Nazir closes the trunk, and you get five questions, the way the paper asks them. First. A standard bond with a fixed coupon and no options. Its name? || 1. fixed COUPON, no OPTIONS = ? || 6
+Plain vanilla bond. || PLAIN VANILLA
+Second. The amount repaid at maturity, what is it called? || 2. repaid at MATURITY = ? || 6
+Face value, or par value. || FACE VALUE
+Third. Which rights does a callable bond give the issuer? || 3. CALLABLE: the issuer may …? || 7
+To repay it before maturity. || repay EARLY
+Fourth. What do we call bonds that first pay interest, and can later become shares? || 4. INTEREST first, then SHARES: = ? || 7
+Convertible bonds. || CONVERTIBLE
+Fifth. Backed by a building or by land. Mortgage bond, or registered bond? || 5. backed by LAND, BUILDINGS: MORTGAGE or REGISTERED? || 7
+Mortgage bond. || MORTGAGE
+## From memory
+Hold the paper in your mind once more, front and back. || M: BOND, DEBENTURE = CREDITOR, no VOTE → FACE VALUE · COUPON · MATURITY → CLEAN + ACCRUED = DIRTY → KINDS: plain vanilla, floating, zero coupon, perpetual, government, high yield, covered, bearer → CALL: issuer, rates FALL ↔ PUT: investor, rates RISE → CONVERTIBLE: into shares
+From how many members on must there be a trustee? || TRUSTEE: more than ? members || 7
+From more than five hundred. || > 500
+Who gains from a call, and who from a put? || CALL: good for? PUT: good for? || 9
+The call is good for the company, the put for the investor. || ISSUER · INVESTOR
+Aunt Valliammai wants to buy the paper. Then she hears that in the market it costs only nine hundred and fifty rupees today. Is it broken, she asks? || FACE VALUE Rs 1,000 · MARKET PRICE Rs 950: why?
+No, Aunty, it is not broken. It is only that others pay ten per cent now, and this one pays eight. How the price comes out of that, we will see next time. || next: the VALUE of a bond

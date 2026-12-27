@@ -1,0 +1,113 @@
+# C10 · "Ten that is more than ten" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: C3.2 (compounding more than once a year, effective annual rate, rule of 72, difference between simple and compound interest).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module C · May / June 2027 · rules as on 31 December 2026". General knowledge; every sum solved in two ways, on a basic calculator.
+- Story: Tenkasi: Sankari, Ponnusamy, Thenmozhi, Isakki. Case: Pambar Commercial Bank, Aranthangi: Leelavathi, Aslam.
+- Greeting / goodbye: fresh for C10.
+===
+## Opening
+Sankari still holds the pen over the paper. Ten per cent, compounded every quarter. Ponnusamy has told her that it is more than ten, and now she wants to see it. || 10%, compounded QUARTERLY = more than 10%?
+So he takes a hundred rupees, and she takes the calculator. In two minutes both of them will have the answer. || with Rs 100
+Then we look at deposits that are counted twice or four times a year. We find a trick that tells you when money doubles. And at the end we compare simple and compound interest, because the paper likes the difference between them. || EFFECTIVE RATE · HALF-YEARLY, QUARTERLY · RULE OF 72 · DIFFERENCE
+## Four small steps
+Compound interest you know. The interest is added, and from then on it earns interest too. The only new thing is, how often in a year is it added? || how OFTEN is interest ADDED?
+Every quarter means four times a year. So the bank does not take ten per cent at a time, but a quarter of it, two and a half per cent. And it does that four times. || QUARTERLY: 10% ÷ 4 = 2.5% · 4 times
+That is one point zero two five, four times by itself. Ponnusamy types, and gets one point one zero three eight. || 1.025 × 1.025 × 1.025 × 1.025 = 1.1038
+So a hundred rupees become one hundred and ten rupees and thirty-eight paise. Sankari really pays ten point three eight per cent. || Rs 100 → Rs 110.38 → 10.38%
+The rule is short. Divide the rate, and multiply the periods. || RATE ÷ m · YEARS × m
+Every half-year, the rate by two and the periods times two. Every quarter, by four and times four. Every month, by twelve and times twelve. || HALF-YEARLY: 2 · QUARTERLY: 4 · MONTHLY: 12
+A deposit is compounded quarterly for one year. How many periods do you count, and what do you do with the rate? || QUARTERLY · 1 year: how many periods? the rate? || 9
+Four periods, and the rate is divided by four. || 4 periods · r ÷ 4
+As a formula, the amount is P times one plus r by four, to the power of four. The paper has asked for exactly this line. || AMOUNT = P × (1 + r/4)⁴ for 1 year
+## The effective rate
+The ten per cent on the paper is the nominal rate. The ten point three eight is the effective annual rate. It tells you what you really pay or earn in a year. || NOMINAL 10% → EFFECTIVE ANNUAL RATE 10.38%
+You find it like this. One plus the rate of one period, multiplied by itself for each period in the year. Then take away one. || EFFECTIVE ANNUAL RATE = (1 + r/m)ᵐ − 1
+Take eight per cent, every quarter. Two per cent four times. One point zero two, four times, is one point zero eight two four. So eight point two four per cent. || 8% quarterly: 1.02⁴ = 1.0824 → 8.24%
+If interest is added only once a year, is there any difference between the two rates? No. Then nominal and effective are the same. || compounded YEARLY: EFFECTIVE = NOMINAL
+And the more often it is added, the higher the effective rate. Every month twelve per cent becomes twelve point six eight. || 12% monthly: 1.01¹² → 12.68%
+That is why you should compare two loans only by the effective rate. || compare loans, deposits: only by the EFFECTIVE RATE
+Two deposits, both at eight per cent. One adds the interest every half-year, the other every month. Which one gives more? || 8% HALF-YEARLY or 8% MONTHLY: which gives more? || 8
+The one that adds it every month. || MONTHLY
+And when is the effective rate the same as the nominal rate? || EFFECTIVE = NOMINAL: when? || 7
+When interest is added only once a year. || compounded ONCE a year
+## Deposits, step by step
+Now some real deposits. Ten thousand rupees for one year, at twelve per cent, every quarter. Three per cent, four times. || Rs 10,000 · 12% quarterly · 1 year: 3% × 4 periods
+One point zero three, four times, is one point one two five five. So eleven thousand two hundred and fifty-five rupees. || 1.03⁴ = 1.12551 → Rs 11,255
+This one looks hard and is only long. Five thousand rupees for seven years, at nine per cent, every half-year. || Rs 5,000 · 9% HALF-YEARLY · 7 years
+Half of nine is four and a half per cent. Two times seven is fourteen periods. || 9% ÷ 2 = 4.5% · 7 × 2 = 14 periods
+Fourteen times one point zero four five? You can be clever. Do it seven times, and you have one point three six zero nine. Multiply this by itself, and all fourteen are done. || 1.045⁷ = 1.36086 → × itself = 1.85194
+One point eight five one nine times five thousand is nine thousand two hundred and sixty rupees, almost. || 5,000 × 1.85194 = Rs 9,259.72
+On many calculators you need not even type the number again. You press times once, and then the equals key again and again. Try it with yours before the exam. || calculator: 1.045 × then = = = … (test it on yours)
+And a real term deposit. Ten thousand rupees at eight and a half per cent, every quarter, for four years. How many periods, and at what rate? || Rs 10,000 · 8.5% QUARTERLY · 4 years: PERIODS? RATE? || 12
+Sixteen periods, at two point one two five per cent. || 16 periods · 8.5 ÷ 4 = 2.125%
+Now the amount comes easily. Multiply one point zero two one two five by itself four times over in pairs. By itself, then the answer by itself, then again, and once more. That is sixteen. || square 4 times: 2 → 4 → 8 → 16 periods
+It gives one point four. Ten thousand rupees become fourteen thousand, almost to the rupee. || 1.02125¹⁶ = 1.39995 → Rs 13,999.52
+You try a small one. Ten thousand rupees for one year at ten per cent, every half-year. What is the amount? || Rs 10,000 · 10% HALF-YEARLY · 1 year: AMOUNT? || 18
+Eleven thousand and twenty-five rupees. Five per cent, two times. || 1.05 × 1.05 = 1.1025 → Rs 11,025
+## When does it double?
+Isakki has listened the whole time, and he has one wish. He does not want formulas. He wants to know when his money becomes double. || when does money DOUBLE?
+For him there is the rule of seventy-two. Divide seventy-two by the rate, and you have the years. || RULE OF 72: YEARS to double = 72 ÷ RATE
+At nine per cent, seventy-two by nine, eight years. And if you check it with one point zero nine, eight times, you get one point nine nine. Almost two. || 72 ÷ 9 = 8 years · check: 1.09⁸ = 1.99
+It also works backwards. You want to double your money in six years. Seventy-two by six, so you need twelve per cent. || 72 ÷ 6 years = 12%
+It is only an estimate, and it is made for compound interest. || an ESTIMATE · only for COMPOUND interest
+At simple interest nothing speeds up. At ten per cent simple, you need ten full years to double. || SIMPLE interest: 100 ÷ RATE = years to double
+A customer gets eight per cent, compounded. After how many years has the money doubled, roughly? || 8% compound: DOUBLE after how many years? || 9
+After nine years. || 72 ÷ 8 = 9 years
+Does the rule of seventy-two work for simple interest? || RULE OF 72 for SIMPLE interest? || 6
+No, only for compound interest. || NO
+## The difference between the two
+Now the difference between compound and simple interest. Ten thousand rupees at ten per cent for two years. Simple gives two thousand, compound two thousand one hundred. A hundred more. || Rs 10,000 · 10% · 2 years: 2,100 − 2,000 = Rs 100
+Where does the hundred come from? The first year brought one thousand interest, and on this one thousand you got ten per cent once more. || 10% of the first year's Rs 1,000 = Rs 100
+So for two years there is a short way. Principal, times the rate, times the rate again. Ten thousand times zero point one times zero point one, a hundred. || 2 YEARS: DIFFERENCE = P × r²
+For three years it is principal times r squared, times three plus r. || 3 YEARS: DIFFERENCE = P × r² × (3 + r)
+With our ten thousand, that is a hundred times three point one, three hundred and ten. You saw this three hundred and ten in the last class. || 100 × 3.1 = Rs 310
+And in general, it is what compound interest gives, minus rate times years, all times the principal. || GENERAL: P × [(1 + r)ⁿ − 1 − n × r]
+Five thousand rupees at eight per cent for two years. How large is the difference between the two? || Rs 5,000 · 8% · 2 years: DIFFERENCE? || 15
+Thirty-two rupees. || 5,000 × 0.08 × 0.08 = Rs 32
+## Two hard ones from the paper
+Two sums have come up that make people nervous. The first one hides both the principal and the rate. || find P and R
+You know only this. Simple interest for four years is one thousand six hundred. So for one year it is four hundred. || SIMPLE, 4 years: 1,600 → 400 a year
+And the compound interest for two years is eight hundred and thirty-two. Simple would be eight hundred. So thirty-two is the interest on the first four hundred. || COMPOUND, 2 years: 832 − 800 = 32
+Thirty-two of four hundred is eight per cent. There is the rate. And four hundred is eight per cent of five thousand. There is the principal. || 32 ÷ 400 = 8% → 400 ÷ 0.08 = Rs 5,000
+In the paper there are four options. Then it is even easier. Take each option and ask, does it give four hundred a year? || in the paper: TEST the options: P × R = 400 a year?
+The second one. Somebody puts two lakh at six per cent simple interest for three years. How much must another person put at six per cent compound interest, to end with the same amount? || Rs 2,00,000 · 6% SIMPLE · 3 years = same amount by COMPOUND: P?
+First the simple side. Thirty-six thousand interest, so two lakh thirty-six thousand at the end. || 2,00,000 + 36,000 = Rs 2,36,000
+Then go back in time with compound interest, so divide. One point zero six, three times, is one point one nine one. || 1.06³ = 1.191016
+Two lakh thirty-six thousand divided by that is one lakh ninety-eight thousand one hundred and fifty rupees. || 2,36,000 ÷ 1.191016 = Rs 1,98,150
+Why is it less than two lakh? || why LESS than Rs 2,00,000? || 8
+Because compound interest works harder, so you need less money at the start. || COMPOUND grows faster
+And our town is back as well. It has twenty-four lakh people, and grows by seven per cent. What is the difference between the number in six years and the number four years ago? || 24 LAKH · 7%: 6 years LATER − 4 years AGO
+Later means multiply, six times. Thirty-six lakh one thousand seven hundred and fifty-three. || 24,00,000 × 1.07⁶ = 36,01,753
+Ago means divide, four times. Eighteen lakh thirty thousand nine hundred and forty-nine. || 24,00,000 ÷ 1.07⁴ = 18,30,949
+One minus the other is about seventeen lakh seventy-one thousand. || DIFFERENCE = 17,70,804
+If the paper asks only for the growth between the fifth and the sixth year, take the number of the fifth year, and five or seven per cent of it, whatever the rate is. || YEAR 6 − YEAR 5 = P₅ × r
+## Aranthangi, Pambar Commercial Bank
+Now let us test it in Aranthangi. At Pambar Commercial Bank, Leelavathi asks the questions today, and Aslam is only allowed to use his calculator. || Pambar Commercial Bank, Aranthangi
+A deposit at six per cent, compounded every half-year. What is the effective rate? || 6% HALF-YEARLY: EFFECTIVE RATE? || 15
+Six point zero nine per cent. Three per cent, two times. || 1.03 × 1.03 = 1.0609 → 6.09%
+Fifty thousand rupees go into this deposit for one year. How much comes back? || Rs 50,000 for 1 year: AMOUNT? || 12
+Fifty-three thousand and forty-five rupees. || 50,000 × 1.0609 = Rs 53,045
+At six per cent, how many years until the money has doubled? || 6%: DOUBLE after? || 9
+About twelve years. || 72 ÷ 6 = 12
+And one lakh rupees at six per cent for two years. How much more does compound interest give than simple interest? || Rs 1,00,000 · 6% · 2 years: DIFFERENCE? || 15
+Three hundred and sixty rupees. || 1,00,000 × 0.06 × 0.06 = Rs 360
+## Five questions, the way the paper asks them
+Aslam may put the calculator down. Five questions, the way the paper asks them. First. What is the effective annual rate, in one sentence? || 1. EFFECTIVE ANNUAL RATE = ? || 9
+The true rate for a year, after you have counted how often interest is added. || true yearly rate after compounding: (1 + r/m)ᵐ − 1
+Second. Interest is added every half-year for seven years. How many periods? || 2. HALF-YEARLY · 7 years: PERIODS? || 7
+Fourteen. || 14
+Third. Money shall double in six years. Which rate, by the rule of seventy-two? || 3. DOUBLE in 6 years: RATE? || 8
+Twelve per cent. || 12%
+Fourth. The difference between compound and simple interest for two years. What is the short formula? || 4. DIFFERENCE, 2 years: formula? || 9
+Principal times r squared. || P × r²
+Fifth. Quarterly instead of yearly, at the same nominal rate. Does the effective rate go up or down? || 5. QUARTERLY instead of YEARLY: EFFECTIVE RATE? || 7
+Up. || UP
+## From memory
+Sankari turns the paper over and writes it down for herself. Do it with her. || M: m times a year: RATE ÷ m, PERIODS × m → EFFECTIVE RATE = (1 + r/m)ᵐ − 1 → more often = HIGHER → RULE OF 72: YEARS = 72 ÷ RATE → DIFFERENCE 2 years = P × r², 3 years = P × r² × (3 + r)
+What do you divide, and what do you multiply, when interest is added every month? || MONTHLY: divide? multiply? || 9
+The rate by twelve, and the years times twelve. || RATE ÷ 12 · YEARS × 12
+Ten per cent every quarter, what was the effective rate? || 10% QUARTERLY = ? || 8
+Ten point three eight per cent. || 10.38%
+She signs. And under her name she finds one more line that she has not seen before. Floating rate, it says, reset every three months. || "FLOATING RATE, reset every 3 months"
+Floating? Like a boat on the river? Not a bad picture, Sankari. We will get into this boat next time. || next: FIXED and FLOATING

@@ -18,7 +18,7 @@ L={'1':[],'2':[]}; skip=[]
 D=lambda c:re.match(r'D(2[7-9]|3\d)',c)
 key=lambda j:(j[0]=='AFM', -int(j[2][1]), j[1], j[3])
 for p,c,r,l in sorted(jobs,key=key):
-    if r!=last[(p,c)] or (p=='IEIFS' and D(c)) or c in __import__('os').environ.get('SKIP','').split(): continue
+    if r!=last[(p,c)] or (p=='IEIFS' and D(c)) or (p=='IEIFS' and c in __import__('os').environ.get('SKIP','').split()): continue
     o='b' if l=='a' else 'a'; w=who(p,f'{c}_{r}{o}')
     g='1' if l=='a' else '2'
     if w==g: g='2' if g=='1' else '1'
