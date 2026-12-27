@@ -1,0 +1,150 @@
+<title>B09 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B09 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/B/B09/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + The pledge + Out of our hands for a day + The hypothecation + Jalgaon, Girna Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N059)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N059", "text": "Today there is brick dust on your shoes. We are not at the counter, we are out at Somappa's kiln behind Hosapete, with Keerthana and our clerk Thimmaiah, and it is hot in every direction. Forty thousand bricks lie in the yard. They are our security. But he sells some every day and burns new ones. So they must stay with him. You were asked which charge fits, if the goods stay with the borrower. Hypothecation. We come to it from the other side, because it is easiest to understand next to its elder brother. That is the pledge, and you know it from the bangles. What did Kashamma do? She gave us her gold, as security for a debt. The law says it like this. A pledge is the bailment, the handing over, of goods as security for a debt or a promise. That is Section one hundred and seventy-two of the Contract Act. So every pledge is a bailment. But not every bailment is a pledge. The watch at the watchmaker secures nothing. The one who gives is the pawnor. The one who receives is the pawnee. Two questions about the bangles. Who owns them? And who has them? She owns them, and we have them. But how do you put four hundred bags of cotton into a safe? You do not. There are three ways to take them without carrying one bag. One. He gives us the keys of the godown, and we put our own lock on it. Two. The goods lie with a warehouse keeper, and he says to us in writing, from today I hold them for you. This is called attornment. Three. He gives us the paper that stands for the goods, like the warehouse receipt. A borrower hands over the key of his cotton store, and not one bag moves. Is that a valid pledge? Yes. Now he does not pay. What may the bank do? It has two roads. It can go to court for the money, and keep the goods all the time. Or it can sell the goods, without going to court. But one thing must come first. Do you remember it from the bangles? A notice, and a reasonable time. You know it from the bangles. Section one hundred and seventy-six. There was a painter in Hampi who pledged three pictures with us. And he left an old carved cupboard here too, only to be kept safe. He did not pay. We sold the pictures after giving notice. Can we sell the cupboard too? No. He gave it to us for another purpose. It never was security. Sometimes the borrower needs the goods back for a short time. The cotton must be pressed, or a buyer wants to see it. If we hand it over, is our pledge gone? Not if he signs a paper first. I have these goods only in trust for the bank, and what I get for them belongs to the bank. That is a trust receipt. So when do we use it? When pledged goods, or papers for goods, leave our hands before the loan is paid. And now Somappa's bricks. He owns them. And he has them. We have only a paper. It is a charge on movable goods, both today's stock and tomorrow's. The bricks that he burns next month are in it too. Where is it written? Most people say, in the Contract Act, because the pledge is there. No. It is in the SARFAESI Act of two thousand and two, Section two, sub-section one, clause n. We meet this Act properly later. For now, remember it as the law that lets a bank take its security without going to court. Which goods is it for? For those that a man must use every day, or change every day. Stock, half-finished goods, machines, a car. Take a rice mill. The paddy in its open yard goes in and out all day. In a second godown there are old bags, and the key is with the bank. Which charge is on which? On the paddy, hypothecation. On the bags, a pledge. So for stock both are possible. Ask only, who has it? What if he does not pay? Then we first take the goods into our own hands. And from that moment our hypothecation works like a pledge. And the SARFAESI Act helps us with it. A common exam statement claims that SARFAESI cannot be used for hypothecated goods. That is false. Somappa's son Mailari asks, what if my father sells all the bricks tonight without telling anyone? Somappa looks at the sky. Then we can ask for the whole loan at once. We take what is left. And we can go to the police, because he has broken our trust. Now some practice. Jalgaon has bananas, gold and a very old cotton market. Tabassum at Girna Commercial Bank has four files on her chair, because the desk is full. Vasant makes pipes. Raw plastic, half-made pipes, finished pipes, all in his factory, and he works with them. Which charge does she take? Hypothecation. Hemlata has pledged cardamom in a warehouse. She has not paid. The clerk has a buyer, and he wants to sell this evening. May he? No. First the notice. Yusuf wants the pledged cardamom papers back for three days, to clear the goods. What must he sign? A trust receipt. And a new officer writes in his notes: in a pledge, the owner is the bank. What do you tell him? That the borrower stays the owner. The bank only has the goods. Five from the paper. One. In which Act is hypothecation defined? A: the Contract Act. B: the SARFAESI Act. C: the Transfer of Property Act. B. Two. The bailment of goods as security for a debt. What is it called? A pledge. Three. Gold loan, car loan, home loan. Which one is a pledge? The gold loan. Four. In a hypothecation, who has the goods in his hands? The borrower. Five. Name one way of delivery in which the goods do not move. The key, the word of the warehouse keeper, or the paper for the goods. Shake the dust off, and answer without looking. One. Pledge: which Section, and what are the two people called? One hundred and seventy-two, pawnor and pawnee. Second. What makes a hypothecation behave like a pledge? When the bank takes the goods into its hands. And the last. Which paper does the borrower sign, if he gets pledged goods back for some days? A trust receipt. Mailari has understood it better than his father. Our bricks are here, and they are promised to the bank. The aunt's bangles are there, and they are promised too. If you have it, it is a pledge. If I have it, it is the long word. One thing is still open from last time. He owes us money, and we happen to have his cheque in our hands. May we keep it? Think about it on the way back. Somappa gives each of you a brick to take home. It is hot, and it is hypothecated, so please bring it back."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

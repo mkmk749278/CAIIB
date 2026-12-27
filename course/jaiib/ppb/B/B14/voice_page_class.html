@@ -1,0 +1,150 @@
+<title>B14 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B14 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/B/B14/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + The promise + Which losses? + What may the bank ask for? + When nobody wrote it down + Where a bank uses it + Warora, Erai Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N064)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N064", "text": "Shantamma has turned her whole handbag over on the counter of Kadamba Bank in Hosapete. Keys, a comb, two mangoes, a temple ticket. You may help to look, but the thing is not there. She has lost the receipt of her fixed deposit. She needs a new one. But what if somebody has the old one, and comes with it next month? In the yard of the court you heard a man shout about a promise for his friend. You were asked: is a promise to pay for a friend the same as a promise to make good a loss? No. They are two different contracts. Today comes the second one, the promise to make good a loss. Shantamma will give us one in a minute. She writes: if you lose any money because of this lost receipt, I will pay it to you. That is a contract of indemnity. The Contract Act has it in Section one hundred and twenty-four. One person promises to save another from a loss, a loss that he himself or some other person causes. How many people are in it? Two. She, who promises, is the indemnifier. The bank, which is protected, is the indemnity holder. And one contract, between these two. Nobody else is needed. If the loss comes, she must pay. Not after somebody else has failed to pay. She is the first and the only one. We call that a primary liability. Shantamma signs the bond, and the bank gives her a new receipt. Who is the indemnifier? And how many people are in this contract? Shantamma. And two. Now look carefully at the words of the law. A loss that a person causes. So what about lightning? What about a flood? The Section does not speak of them. No human being has done that. And insurance? If a warehouse burns, the insurance company pays the loss, and not more. So judges treat fire and marine insurance as a kind of indemnity. But life insurance is different. What is a father worth? Nobody can measure that loss in money. The company pays an agreed sum. So it is not an indemnity. Two policies. One for a load of rice on a ship. One on the life of the captain. Which of them is not an indemnity? The one on his life. Suppose it happens. A stranger comes with the old receipt and sues us. We fight, with a lawyer, and it costs money. Section one hundred and twenty-five gives us three things. First, all the damages that the court makes us pay. Second, the costs of the lawyer and the court, if we were sensible about it. Third, if we settle with the stranger by compromise, the sum we paid for that compromise. But only if we kept to what was agreed with her, and did nothing against her clear orders. Now something that many people get wrong. Must the bank first take the money out of its own pocket, and then run after her? In old England it was like that. Our courts say no. As soon as it is certain that we must pay, she must step in. The judgment has a name that sounds like a song, Gajanan Moreshwar. The court has ordered the bank to pay the stranger one lakh. The bank has not paid yet. Can it ask Shantamma right away? Yes, it can. The liability is certain. Pampanna rides for a courier. His boss told him, bring that parcel to the blue house. It was the wrong house, and the owner of the parcel sued Pampanna. Nobody ever wrote an indemnity for him. Yet by law, a principal must pay for an agent who acted honestly on his instructions, the law implies this promise automatically. There is one more like that, and we need it in the next class. If I pay for a friend because I was his guarantor, he owes it to me. So some indemnities are written on a bond, and some are implied, there without a word. In our cupboard there is a whole folder of such bonds. Lost receipts. Lost demand drafts. For a draft up to five thousand rupees we do not even ask the other branch whether it was paid. The bond is enough. Then a man dies, and there is no nominee. Up to fifteen lakh the family signs a bond of indemnity, and nobody goes to court. And companies that send us banking instructions by email sign one too. Such a bond is a contract like any other. Free consent, competent persons, a lawful purpose, and something in return, consideration. And it needs a stamp. A child has lost his receipt. He is thirteen, and he signs the bond himself. Is it worth anything? No. He cannot make a contract. Now some practice, in Warora, among coal mines and cotton. Vaibhav at Erai Commercial Bank has a wall full of lost things. Zubeda lost a demand draft of four thousand rupees. What does he need from her, and must he first ask the other branch? An indemnity bond. And he need not ask. Mister Khobragade has insured his life for ten lakh. He calls that an indemnity. Is he right? No. Lalita gave the bank an indemnity. The bank was sued, and paid its lawyer eight thousand. She says, I pay the claim, but not your lawyer. What does Vaibhav tell her? That she must pay the lawyer's fees too, if the cost was reasonable. And a flood has washed away a customer's papers. Does Section one hundred and twenty-four, by its own words, speak of such a loss? No. It speaks of what people do. Five from the paper. One. How many parties are in a contract of indemnity? Two. Two. In which Section is it defined? One hundred and twenty-four. Three. What must a customer sign before he gets a duplicate receipt? An indemnity bond. Four. When does the liability of the indemnifier begin: when the loss is certain, or only when the other one has paid? When it is certain. Five. Is the liability of the indemnifier primary or secondary? Primary. As Shantamma puts her things back in her bag, let us quickly revise three things. One. Which three sums can the indemnity holder ask for? Damages, reasonable costs, and money paid for a compromise. Second. Which insurance is not an indemnity? Life insurance. And the last. For whom does the law imply an indemnity without a written bond? Name one. For an agent, or for a guarantor who has paid. On the way out Shantamma tells it to the guard. I promised them that my mistake will cost them nothing. Only they and I are in it. If a stranger comes, I pay him, and their lawyer. But for lightning, that paper was not made. And the man who shouted in the yard of the court? He never lost a receipt. He only wrote his name under his friend's loan. The friend has run away. Must the bank first look for the friend, or may it knock at his door today? At the gate she finds the old receipt, inside the book of prayers. Our clerk Thimmaiah has to lie down for a moment."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

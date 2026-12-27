@@ -14,7 +14,7 @@ No. One file, one debit, eighty credits. || ONE debit → 80 credits
 ## The old way
 This idea is thirty years old. It was called the electronic clearing service, E-C-S. || ELECTRONIC CLEARING SERVICE (ECS): bulk, repeated payments
 There were two directions. One pays many. The wages, the pensions, the dividends of a company. That was E-C-S credit. || ECS CREDIT: ONE → MANY: salary · pension · dividend
-And many pay one. The electricity, the instalments of a loan. That was E-C-S debit. || ECS DEBIT: MANY → ONE: bills · loan instalments
+And many pay one, such as electricity bills or loan instalments. That was E-C-S debit. || ECS DEBIT: MANY → ONE: bills · loan instalments
 But each region had its own office. And since January twenty twenty it has been closed. || Regional centres · DISCONTINUED in January 2020
 You still meet E-C-S in old exam questions: if a bank was late in settling, it had to pay a penalty of the RBI repo rate plus two per cent. || Late credit: REPO RATE + 2 % (asked 4 times)
 A telephone company collects the bills of two lakh customers on the fifth of each month. Which direction is that, credit or debit? || Phone company collects from 2 lakh customers → credit or debit? || 7
@@ -34,7 +34,7 @@ The mandate takes a short route: the collecting company's bank, called the spons
 N-P-C-I gives it a number, the unique mandate reference number. || 2. NPCI: UNIQUE MANDATE REFERENCE NUMBER (UMRN)
 And the customer's bank looks at it, and says yes or no. || 3. DESTINATION bank (of the customer) accepts or rejects
 Only then can money be taken from the account. || Then the debits begin
-And what if there is not enough in the account on that day? It is an offence, as with a bounced cheque. || No funds → PSS Act, section 25
+And what if there is not enough balance in the account on that day? It is an offence, just like a bounced cheque. || No funds → PSS Act, section 25
 Which of the two is called the sponsor bank, the finance company's bank, or the customer's bank? || Sponsor bank = whose bank? || 6
 The finance company's bank, because it collects. || The collecting company's bank
 ## Money from the government
@@ -73,7 +73,7 @@ And a bill to a company. The bill payment system. || One bill → BBPS
 A company pays dividends to nine thousand shareholders. A grandmother draws cash at the agent. A student pays the hostel's electricity. Which system fits each one? || Dividends to 9,000 · grandmother's cash · electricity bill → which systems? || 14
 NACH, AePS, and the bill payment system. || NACH · AePS · BBPS
 ## Porumamilla, Sagileru Commercial Bank
-Now some practice. More envelopes, in another place. In Porumamilla, Rajitha looks after the payments of companies, for Sagileru Commercial Bank. || Case: Sagileru Commercial Bank, Porumamilla · Rajitha
+Now let us practise with a fresh branch. In Porumamilla, Rajitha looks after company payments for Sagileru Commercial Bank. || Case: Sagileru Commercial Bank, Porumamilla · Rajitha
 A cement plant wants to pay two thousand workers from one account. Which service does she recommend today? || Q1. One account → 2,000 salaries, today? || 6
 NACH credit. || NACH Credit (old answer: ECS Credit)
 A wage was not credited, and came back three days too late. How much does the bank owe to the worker? || Q2. Three days beyond T + 1 → ? || 7

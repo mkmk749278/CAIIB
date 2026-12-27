@@ -1,0 +1,150 @@
+<title>B01c Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B01c voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/B/B01c/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Somebody buys the drawer + Two factors, two countries + The big brother with the French name + Money before the ship, and after it + When a company borrows from the market + When the rating is too low, and two newer loans + Kolhapur, Panchaganga Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N072)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N072", "text": "He has really brought the drawer. Not the bills, the whole wooden drawer. Rudresh puts it between the computer and the calendar of Kadamba Bank, and in Hosapete nobody finds that strange any more. Forty bills. The hotel pays each of them after ninety days. At the end of our last class you were asked, how can this baker turn them into money for flour today? He sells them. There are people who buy bills, and it is a trade of its own. So today we look at four ways to raise money that are not a normal bank loan. He sells bills. An exporter gets help before and after the ship leaves. A big company borrows from the market. And at the end come two loans that are quite new, one very large and one very small. Such a buyer is called a factor. He takes the forty bills, and he gives Rudresh about eighty rupees for every hundred, at once. Then he waits instead of Rudresh. After ninety days he collects from the hotel. And then he pays Rudresh the other twenty, minus his fee. He writes the reminders too, and he keeps the list of who owes what. The baker can go back to his oven. It is meant for short-term bills, usually three to six months. Now the one question that decides everything. What if the hotel goes bankrupt? Who loses? There are two answers, and the contract says which one. In the first, the factor comes back to Rudresh and says, give me my money back. That is with recourse. In the second the factor bears the loss, and Rudresh sleeps well. That is without recourse. Of course the factor takes a higher fee for that. Rudresh sells bills for five lakh, eighty per cent at once, without recourse. Then the hotel fails. How much did he get on the first day, and must he give it back? Four lakh, and he keeps it. One more exam point before we leave the bills. Factoring is fund based, because real money goes out. A guarantee is non-fund based, because there the bank only gives its word. And the eighty per cent? RBI has fixed no limit for it. It is simply the practice of the trade. Now what if the buyer is abroad? Meher sells granite tables to a shop in Hamburg, while her factor sits in Bengaluru. How can he know if a shop in Hamburg is honest? He asks a colleague there. So there are two factors who work together. The one in her country is the export factor. He gives her the money. The one in the country of the buyer is the import factor. He knows the shop, he carries the risk, and he collects. Meher wonders who will knock on the shop's door in Hamburg if it does not pay. Which of the two? The import factor. The factor is good for tables, but not for everything. A neighbour of hers builds whole sugar machines for Kenya. They pay him over five years. No factor buys that. For this there is forfaiting. It comes from a French word for giving something up. He gives up his claim, and nobody ever comes back to him. It is only for exports of big machines and other capital goods, and for a long time, from six months to five years or more. And he gets the whole sum at once, only the interest is taken off. Not eighty per cent. So how do you tell the two apart? Factoring is for a short time, about eighty per cent, with or without recourse. Forfaiting is for a long time, the full amount minus the interest, and always without recourse. Four years, machines for an export, no way back to the seller. Which of the two am I talking about? Forfaiting. All that begins when the goods are sold. But Meher needs money earlier. Before I have a table to sell, I must buy the stone, she says, and polish it, and pack it. For this time there is pre-shipment credit. The old name is packing credit. But it covers everything, from the stone to the box. And when the ship has left, the shop in Hamburg still takes two months to pay. The bank lends her the money for these two months too. That is post-shipment credit. And who helps, if the shop abroad never pays? For that, India has a government-owned company, the Export Credit Guarantee Corporation, ECGC. It insures the exporter, and it gives cover to the bank as well. Three sentences. A, ECGC insures exporters. B, it covers banks that lend to them. C, it fixes the interest for export loans. Which one is not its job? C. Setting the interest rate is the bank's job. So Rudresh sells his bills, and Meher comes to the bank. Now the third way. Some companies are so well known that they need neither a factor nor a bank. They borrow straight from the market. They sell a commercial paper. It says, in ninety days we pay you back. No house stands behind it as security, only the name. One commercial paper has a minimum value of five lakh rupees, and it is sold in multiples of five lakh, so ten, fifteen and so on. It runs for at least seven days and at most one year. Not every company may do it. It needs a credit rating from a rating agency. The best is A one, and it must have at least A three. And all its bank loans must be regular, with no default. Old books also ask for a net worth, the company's own capital and reserves, of four crore. The rules of twenty twenty-four have dropped that. A firm wants to sell commercial papers of three lakh each, for eighteen months. How many mistakes do you find? Two. Too small, and too long. So the market looks at one thing, the credit rating. And what if the rating is not good enough? Then the company comes back to a bank after all, and the bank can help. A housing company wants to borrow from investors by selling bonds, and its rating is a little too low. The bank promises to pay a part of the bond, if the company cannot. With this promise the credit rating goes up. This is partial credit enhancement. Who can get this help? Housing finance companies, and larger finance companies that take no deposits from the public. And only for their bonds, not for their other loans. That leaves the two new loans, and both have come to Rudresh's town. The hotel that owes him for the forty bills has a big plan. It does not want to buy a machine, it wants to buy another hotel company, and control it. A loan for that is called acquisition finance. Until recently, banks could not lend for it. Now they may, if the buyer is an Indian company that is not a finance company. That was the large one. The small one is on Rudresh's own phone. Last night, before he thought of his drawer, he took a digital loan through an app, in two minutes. This morning he regrets it. He is lucky. The lender must give him at least one day to change his mind. He pays back the principal, and the interest for the days he held it, with no penalty. It is called the cooling-off period. Now some practice. In Kolhapur, where it smells of leather and chilli, four customers of Panchaganga Commercial Bank need money, and Ketaki must find the right way for each. Dilip makes sandals. He has sold his bills to a factor, with recourse. The shoe shop fails. Who loses? Dilip does. Shabnam has an order from Dubai, and she must buy the leather now. Which credit does she need? Pre-shipment credit. Mr Oswal's company sells a commercial paper for five lakh, for ten days. Is it possible? Yes, as long as it has the required credit rating. And someone took a digital loan through an app yesterday and does not want it any more. What does Ketaki say to him? Pay the sum back, with the interest for one day. No penalty. Five from the paper. One. Which one is always without recourse? A: factoring. B: forfaiting. B. Two. How much does a factor usually pay at once? About eighty per cent. Three. In the system with two factors, who carries the risk of the foreign buyer? The import factor. Four. What is the smallest amount for a commercial paper? Five lakh rupees. Five. Is factoring fund based, or non-fund based? Fund based. The drawer is empty now, so let us check four things from memory. One. What is the minimum and maximum tenure of a commercial paper? Seven days, and one year. Second. What is the difference between with and without recourse? With it the seller loses, if the buyer does not pay. Without it the factor loses. Third. Name the credit before the ship leaves. Pre-shipment, or packing credit. And the last. Does ECGC insure exports, or does it fix the interest rate? Fix the interest. Rudresh sums it up for his wife on the phone. I sold the bills, eighty now and the rest later. If the hotel fails to pay, it is not my loss. For big export machines there is the brother with the French name, forfaiting, and he pays the whole amount, less the interest. The lady with the tables gets money for the stone before she has polished it. Now he has an oven loan, a flour limit and an empty drawer. But how did Gowri find out that three lakh was the right limit? Not two, and not five? How would you find it out? He forgets the drawer. For weeks it stays on the shelf, and our clerk Thimmaiah keeps his biscuits in it."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

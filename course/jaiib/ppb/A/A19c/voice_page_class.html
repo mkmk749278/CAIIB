@@ -1,0 +1,150 @@
+<title>A19c Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A19c voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/A/A19c/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Two lakh for twenty rupees + A pension for a flower seller + For those who are already old + What do we get for it? + Koppa, Sita Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N066)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N066", "text": "Smell that. Jasmine, and it is not even eight o'clock. Mallige has put her basket down in the doorway of Kadamba Bank in Hosapete, and you have to step over it. She has twenty rupees in her hand, and she asks the question that you took home. What can I get for that? In a tea shop two cups. At our counter two lakh rupees, if something bad happens to her. How is that possible? Because it is not our own business. It is the government that stands behind the counter here, and we only lend it our hands. It began in twenty fifteen with two insurances for people who had never had one. Their long names sound like brothers. So we ask of each only one thing: what must happen, before it pays? The first asks for an accident. Pradhan Mantri Suraksha Bima Yojana. Suraksha means safety. The scooter, the bus, a snake in the field. Twenty rupees a year. If she dies in an accident, or loses both eyes or both hands, two lakh is paid. If she loses one eye, one hand or one foot, one lakh. Who may join? From eighteen to seventy years, with an account in a bank or a post office. An old book says twelve rupees. And if she simply falls ill and dies? Then this one pays nothing. For that there is the second. Jeevan Jyoti. Jeevan is life. It does not ask why. Fever, heart, accident, all the same. Two lakh to the family. It costs more, because everybody dies one day. Four hundred and thirty-six rupees a year. The old papers say three hundred and thirty. And one may join only until fifty. In the first thirty days after joining it pays only for an accident. Otherwise people would come from the hospital bed. Both run from the first of June to the thirty-first of May, and the money is drawn from the account by itself. Three neighbours of Mallige have had both insurances for two years. Raju was run over by a lorry and died. Kittu died of a fever. And Bhima lost a foot in a machine. For which of them do both pay? Only for Raju. For Kittu it is the life insurance alone. And for Bhima the accident insurance alone, with one lakh. And when I am old, asks Mallige, and my knees do not want to go to the market any more? Subbarao has his pension from the bank. She has nobody. For her there is the Atal Pension Yojana. She pays a little every month, and from her sixtieth birthday it comes back, every month, as long as she lives. How much? She can choose. One thousand, two thousand, three, four, or five thousand rupees a month. The government guarantees it. More than five there is not. From eighteen years one can begin, and until forty. Why not later? Because she must pay for at least twenty years, and at sixty it begins. Sixty minus twenty is forty. Her brother Shivu is twenty-nine, he works for a big firm and pays income tax. I want that too, he says. Since October twenty twenty-two he may not. It is for those who pay no income tax. In a very old question you may read that the government pays something on top. It did so, for five years, for the ones who came first: half of what they paid, but at most one thousand rupees a year. That time is over. Who watches over it? Not RBI and not SEBI. There is a separate regulator for pensions, PFRDA, the Pension Fund Regulatory and Development Authority. It looks after the large National Pension System as well. Which of these can still join today? A cobbler of forty-two. A maid of twenty-five. A software man of thirty, who pays tax. Only the maid. Subbarao waits for his turn, and he does not like that everybody talks about poor people. And I, he says, I have thirty lakh from my flat? For him there is something that the post office sells, and we too: the Senior Citizens' Savings Scheme. It pays a good rate, and it pays every three months. How much may he put in? Exactly his thirty lakh. An old book says fifteen, that was before April twenty twenty-three. From sixty years one may come. Somebody who retired earlier may come from fifty-five, and a soldier from fifty. It runs for five years, and one may add three. Keerthana has filled in eleven forms this morning, and not one of them was for our bank. Who pays us for that, she asks? RBI does. Look at it from above. RBI is the banker of the government, of the Centre and of the States. That is in its Act. But RBI has no counter in Hosapete. So it takes other banks as its helpers. They are called agency banks. Not every bank may be one. If RBI has placed a bank under PCA, Prompt Corrective Action, because of weak financial health, it cannot take up new agency business. And the agency commission? For a physical tax receipt at our counter, forty rupees. For an electronic one, twelve rupees. And for each pension that we pay out, eighty rupees. For one pensioner not more than fourteen times a year. Twelve months, and two for arrears. The bank must ask for its wage in time, within sixty days after the quarter. And if it asks for too much, it pays a penalty, the Bank Rate and two per cent. Count the wage for one morning. Ten people paid their tax with paper, and twenty by computer. And five pensions were paid. How much can the bank claim? One thousand and forty rupees. Four hundred, two hundred and forty, and four hundred. That is what RBI pays us. And what may we take from Mallige herself, for our own services? The Board decides about our charges, but they must be reasonable, and not far away from what the work costs us. For small things there is a special protection. If she wants to send up to ten thousand rupees somewhere, or we collect less than ten thousand for her, we must do it for a small price. And nobody may tell her that she must first take a card, or buy anything else. Up into the coffee, to Koppa. At Sita Commercial Bank, Ganesh has the desk for the government's schemes. Fakruddin is fifty-six and drives a tractor. He wants both insurances. Which of them can he still join? The one for accidents, yes. For the life insurance he comes six years too late. Rohini is nineteen. She would like seven thousand rupees a month from the Atal pension. Can she have that? No. The most is five thousand. Colonel Machaiah retired from the army at fifty-two. The scheme for seniors begins at sixty, says Ganesh. Must the colonel wait? No. For soldiers it begins at fifty. A pensioner has had fifteen payments this year. For how many can Ganesh's bank ask its wage? For fourteen. Five short ones, as the paper asks them. One. Until which age can one join the Atal Pension Yojana? Until forty. Two. What kind of insurance is the Suraksha Bima Yojana? A: health. B: life. C: accident. C, accident. Three. What does it pay, if somebody loses one hand? One lakh rupees. Four. How much does the Jeevan Jyoti insurance cost today for one year? Four hundred and thirty-six rupees. Five. The smallest pension that Atal guarantees in a month? One thousand rupees. The basket is nearly empty. Tell me four things. One. For how many years must one pay at the least for the Atal pension? Twenty. Second. Who watches over pensions? PFRDA. Third. What is the most that a senior may put into his savings scheme? Thirty lakh rupees. And the last. Within how many days must an agency bank ask for its commission? Sixty, after the end of the quarter. Mallige sings it to herself, between the baskets. Twenty rupees for the lorry, four hundred and thirty-six for everything. From forty on it is too late for the pension, so I begin today. And the bank gets eighty rupees, when I am old, for giving me mine. Mallige's village is forty kilometres from here. There is no bank, there is only a grocer with a small machine on his counter. He puts her finger on it and gives her money. Who is this grocer, for us? Is that a bank? She lets one string of jasmine lie on Keerthana's computer. For the government, she says. Thimmaiah signs a receipt for it."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

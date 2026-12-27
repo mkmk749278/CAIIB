@@ -1,0 +1,150 @@
+<title>A05 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A05 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/A/A05/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening and Homework from A04 + Competency to Contract, Majority, and Executors + Minors, Special Customers, and Foreign Students (N001–N032)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N032", "text": "It is Thursday at Kadamba Bank in Hosapete, and school has a holiday. You can hear it: the hall is full of children. One of them comes straight to Keerthana. This is Meghna, thirteen years old, with her mother Asha. She wants a savings account of her own, and she wants an overdraft of two thousand rupees for books. You had time to think about it. What may Gowri give her? The account, yes. Since first July twenty twenty-five, a child of any age can have a savings account or a term deposit through a guardian. And the guardian may be the mother, even while the father is alive. And Meghna is over ten. From ten years a child may even open the account alone and run it alone. But no overdraft, says Gowri. The account of a minor may never go below zero. Why not, asks Meghna. I always give back what I borrow. Gowri believes her. But a loan is a contract, and the law asks first: who can make a contract at all? The Indian Contract Act of eighteen seventy-two answers in Section eleven. Three things. You are an adult. You are of sound mind. And no other law forbids you. Sound mind does not mean clever. Section twelve says it simply. At the time of signing, the person can understand the contract, and can judge whether it is good or bad for him. And when is one an adult? For that we need another Act, the Indian Majority Act of eighteen seventy-five. Eighteen years completed, for everybody. An old book gives twenty-one if a court has appointed a guardian. That rule was removed in nineteen ninety-nine. The name of this Act is a favourite in past exams. So what if some bank does lend money to Meghna? Her contract is void from the first day, as if it had never been written. The bank cannot recover the loan. And if she had pledged a gold chain for it, the bank could not keep the chain either. But a child must eat, says Asha. If a shopkeeper gives an orphan boy rice and clothes, does he lose his money? No, for such necessaries there is Section sixty-eight. He is paid out of the boy's property, if there is any. The boy himself never owes him anything. Now Meghna puts a cheque on the glass. Her uncle has sent it for her birthday, payable to bearer. Can we pay a child? We can. Section twenty-six of the Negotiable Instruments Act lets a minor pass on a cheque. It binds everybody else, but not her. So the bank has paid the right person, and it is safe. Two questions before we go on. Which Act says that we are adults at eighteen? And a boy of fourteen brings a bearer cheque. Is the bank safe if it pays him? The Indian Majority Act of eighteen seventy-five, not the Contract Act. And yes, the bank is safe. Now the form. Whose papers does Keerthana need, the girl's or the mother's? Ask yourself who will run the account. Meghna will run it alone, so we take Meghna's own KYC. Her little brother is six, and Asha will run his account. So for him we take Asha's KYC, and a proof of his age. Who is the guardian by law? For a Hindu child, the Hindu Minority and Guardianship Act of nineteen fifty-six says: the father, and after him the mother. You heard already that RBI is more generous. In a bank the mother can open the account at any time, as long as it stays in credit. And if the father runs a child's deposit, and he dies? Then the mother takes his place. If she is not alive either, it needs a guardian appointed by the court. Not the grandfather, not the uncle. The exam likes to offer you the grandfather. Meghna's cousin is fifteen. Can we two have one account together, she asks. Good idea, but no. Each of them can have an account alone. Two minors together in one account, that is not possible. And together with her mother? There the guardian runs the account, for the child. So the bank does not write, either or survivor, on it. That is for two adults. And a current account is not for a child at all. Only savings and term deposits. And in five years, on her eighteenth birthday? Then everything is taken fresh: new operating instructions, a new signature, a new photograph. And if a guardian has run the account until then, the young person also confirms the balance in writing. Meghna goes out with her passbook. An elderly man takes her chair, and he too has come for somebody else's money. Girish's uncle has died, and in his will he named Girish to settle his affairs. Such a person is an executor. What name do we write on the account? Not simply Girish. We write: Girish, Executor for the Estate of his uncle. Is that not too much for a passbook, asks Keerthana. Gowri says, suppose Girish has a loan with us and does not pay. If the account carries only his name, somebody may take his uncle's money for that loan. The long name protects it. And if the uncle had left no will? Then nobody was chosen, so the court chooses. That person is an administrator, and his paper is called Letters of Administration. The executor with a will gets a paper too, and that one is called Probate. And an ordinary grown-up, who comes for himself? From him we take what you know from our KYC classes: one officially valid document, a photograph, and PAN or Form sixty. Must an old customer introduce him, as in our grandfather's time? No. RBI does not allow a bank to ask for that. And if a husband and wife open one account together? Then both give full KYC and both sign. They also tell us how they are related, and who may operate it. If one of them is seventy, is her KYC lighter? No, age does not make it lighter. And may a joint holder be an NRI? Yes, he may. Around eleven, Keerthana has three forms on her table. A music teacher who cannot see. A pensioner who cannot leave his bed. And a trader whom the court has declared insolvent. We can refuse only one of these three. Which one? The insolvent trader. The law does not let him contract, and what he owns now belongs to an officer of the court. The other two, never. Nor may we refuse somebody because he is paralysed, or because his credit score is low. A savings account is not a loan. So Bharati, the music teacher, gets everything. A cheque book, an ATM card, net banking, a locker, a current account if she needs one. She must not be treated differently from anybody else. Venkatesh, the pensioner, needs money for medicine, but his hands do not obey him any more. He cannot sign, so a thumb or a toe impression will do. And if even that is not possible, any mark that he can make. But two independent witnesses must identify it. And one of them must be a responsible officer of the bank. Then there is old Hanumavva, who never learned to write. Her nephew can, and she wants him to operate the account for her. The bank takes one letter from her, an authorisation with an indemnity in it. That means, she makes it good if something goes wrong. Her thumb impression goes on it, and an independent witness signs beside it. To somebody who cannot read, banks usually do not give a cheque book, because others could misuse it. The same care is taken with a pardanashin woman. She lives behind the veil, so the officer cannot see who is signing. And if somebody is of unsound mind, so that he cannot understand a contract? Then only a guardian can act for him. Either the court appoints one, or, for some disabilities, a Local Level Committee under the National Trust Act of nineteen ninety-nine. That guardian may open the account and run it. But he may not name a nominee for it. The last one in this row is Daniel. He comes from Kenya, he will study engineering here, and he does not yet have an address in Hosapete. Must he wait? No. We open an account for him now, of the kind that people from abroad get. It is called NRO, Non-Resident Ordinary. But until his address is verified, there are two limits. He may receive up to one thousand U-S dollars from abroad, and take out up to fifty thousand rupees. Your turn. A paralysed man with a poor credit score wants a savings account. May the bank refuse? And a guardian from the Local Level Committee wants to name his own son as nominee. May he? No, and no. The man gets his account. And the guardian cannot name any nominee at all."}]}, {"file": "part_2.mp3", "section": "Current Account and Overdraft Discipline + Photographs and Digital KYC Capture + Legal Entity Identifier (LEI) + Five-Mark Case Study: Godavari Commercial Bank, Vijayawada + Five Past-Exam Style Questions + From Memory + Closing and Homework for A05b (N033–N087)", "turns": [{"speaker": "Teacher", "first": "N033", "last": "N087", "text": "So the whole morning had one question: may this person make a contract with us? After lunch comes a customer who certainly may, and still Gowri does not say yes at once. This is Sandeep. He looks after the money of a steel-rolling mill. Three banks have lent twenty crore rupees to the mill. And today he wants a current account with us, a bank that has lent only a little. You remember the two accounts. A trading firm cannot have a savings account, and neither can a political party or a municipal body. For them there is the current account: no interest, but as many withdrawals as they like. So what makes Gowri careful? Think like the three banks. They have lent the money, and they watch the mill's sales come into their accounts. If the sales suddenly go to a fourth bank, they see nothing any more. Therefore RBI decides who may keep the current account of a borrower. The new rules have been in force since first April twenty twenty-six. One account stays outside: a cash credit account has no restriction. The first question is, how much has he borrowed from all banks together? We count the money they gave him, and also the guarantees they signed for him. That sum is his exposure. Below ten crore rupees, any bank may open a current account or an overdraft account. In an old book you will find five crore. And you will find an escrow account that was compulsory from fifty crore. That one has been removed. From ten crore upwards it becomes strict. Then the bank must itself have lent at least ten per cent. Ten per cent of the total exposure, or ten per cent of the money part alone, without the guarantees. That part is called fund-based. One of the two is enough. But imagine a borrower with twenty small lenders. Nobody reaches ten per cent, or only one of them does. Where does he keep his account? With the two banks that have lent him the most. And a bank that does not qualify, can it do nothing for him? It can collect. It may open a collection account, where his customers pay in. But the money may not rest there. Within two working days it must go to his cash credit, current or overdraft account. Lending changes, so the bank must look again, at least once in every half-year. Suppose our share falls below the ten per cent mark. Then we inform the customer within one month. And within three months the account is closed, or turned into a collection account. Some accounts are free from all this: accounts under FEMA, accounts that a law or a regulator demands, and accounts of regulated financial companies. And one thing is forbidden to everybody. A current account cannot be used to route other people's money through. So now decide for Gowri. The mill has borrowed twenty crore rupees. Bank A has forty per cent of it, and we have five. May Bank A keep the current account? May we? Bank A may, with its forty per cent. We may not, because five is below ten. We can offer Sandeep a collection account, and pass the money on within two working days. Sandeep signs for the mill, so we need his face as well, like everybody's today. On paper it is easy. The bank takes a certified copy of the officially valid document, and a recent photograph. But today Gowri does it on her tablet. That is called digital KYC, and it is stricter. She takes the picture herself, live, against a white background. An old photograph held up to the camera is no good, and a video is no good either. Then the tablet writes on the picture where and when it was taken: the GPS position, the date and the time. It also writes who took it and for what, so the officer's code and the number of the application form. Other photographs have their own small rule. On a small account the customer signs his own photograph. Meghna will bring a new one at eighteen. And for a locker, the bank keeps passport photographs of everybody who hires it, and of everybody who is allowed to open it. One thing is still missing in Sandeep's file. A person has a face, but what does a company have? There may be five companies with almost the same name. So the whole world gives each of them one code, the Legal Entity Identifier, the LEI. It has twenty characters, letters and figures mixed. Anybody in the world can look it up in one open database. Twenty: this number has come up very often in past exams. Who gives it to a company in India? Many say RBI, and that is the trap. It is a company called LEIL, Legal Entity Identifier India Limited. It is accredited by the world body, GLEIF. When is it compulsory? There are two cases. The first is when a company pays. If the payment by RTGS or NEFT is fifty crore rupees or more, the LEI of the sender and the LEI of the receiver must both go with it. For a person like you and me, never. The second is when a company borrows. From five crore rupees of exposure, from all banks together, it needs an LEI. We count what the banks have given in money, and also guarantees. And we take the higher figure: the limit that was sanctioned, or the amount that is outstanding. It did not start with five crore. The biggest came first. Above twenty-five crore, by thirtieth April twenty twenty-three. Above ten crore, one year later. From five crore, again one year later, by thirtieth April twenty twenty-five. The dates are over now, but the first of them has been asked. And if Sandeep says, I will do it next year? Then no new loan, no renewal, and no higher limit. Is anybody exempt? Government departments are, of the Centre and of the States. But a public sector company is not exempt. It is a company like any other. Let us see. A public sector company has borrowed eight crore rupees. Its officer says, we belong to the government, we need no LEI. Is he right? And whom do we send him to? He is wrong. Only government departments are exempt, and eight crore is above five. He must get his twenty-character code from LEIL. Now come with me to Vijayawada, to Godavari Commercial Bank. Naveen has been an officer for three weeks, and today the manager is on leave. Sujatha brings her daughter Padma, who is twelve. Padma wants an account that she runs alone. And she wants another one together with her brother, who is fourteen. Then a neighbour brings a withdrawal form from Narasimha, a pensioner who has been in bed for a year. Where the signature should be, there is the print of a toe. And at noon, Kiran. He is the finance head of a company owned by the State. The company has borrowed thirty crore rupees, and twelve per cent of the money lent came from Naveen's bank. He wants a current account here. And an LEI, he says, is not for us. First Padma. Which of her two wishes can Naveen fulfil? The first. She is over ten, so she can run her own account. But not one with her brother, because both of them are minors. Now the form with the toe print. Naveen has never seen one, and he wants to send it back. What should he do instead? Accept it, if two independent witnesses identify it. And one of the two must be a responsible officer of the bank, so somebody has to go to Narasimha's house. And Kiran? He asks for one thing and refuses another. Can he have the current account? And can he go without the LEI? He can have the account, because twelve per cent is more than ten. But he needs the LEI. Thirty crore is far above five, and a company of the State is not a department. Five short ones now, as you may meet them in the paper. One. A man dies without a will. Whom does the court appoint: an executor or an administrator? And what is the paper called? An administrator, with Letters of Administration. Two. A tailor makes school uniforms for a boy without parents. The boy owns a small house. Can the tailor sue the boy, or does he have another way? He cannot hold the boy liable. He is paid out of the boy's property. Three. A student from abroad has an NRO account, and his address is not yet verified. How much may he receive, and how much may he withdraw? One thousand U-S dollars in, and fifty thousand rupees out. Four. A bank finds that it may no longer keep a borrower's current account. How long does it have to tell him, and how long to close it or to convert it? One month to tell him, and three months to finish it. Five. Which borrowers had to get their LEI first, and by which date? And from what amount must an RTGS payment of a company carry it? Those above twenty-five crore rupees, by thirtieth April twenty twenty-three. And a payment of fifty crore rupees or more. Put your pen down. Before we wrap up, four things from memory. From what age can a child run an account alone? Ten. And who is the guardian after the father, under the Hindu Minority and Guardianship Act? The mother. Now the borrower. Below which exposure may any bank keep his current account? And what share must a bank have above it? Ten crore rupees, and ten per cent. And the LEI: how many characters, and from what borrowing? Twenty characters, and five crore rupees. That was the whole day, and it had two questions. May this person make a contract? We asked it for Meghna, for Girish, for Bharati and for Daniel. And who has lent the money already? We asked that for the steel mill. The hall is empty at last. Then an old couple comes in with a fixed deposit receipt. It says: Former or Survivor. The wife wants to break it today, and her husband knows nothing about it. May she do it alone? Take that question home with you. And Meghna? She stands outside at the bus stop, and shows her passbook to everybody who wants to see it. And also to those who do not."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

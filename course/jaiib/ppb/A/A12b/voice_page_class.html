@@ -1,0 +1,150 @@
+<title>A12b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A12b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/A/A12b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + The wife from Norway + When the money wants to go home + What stays yours on the other side + Shares, from far away + Three words from the big markets + Moodbidri, Phalguni Commercial Bank (N001–N058)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N058", "text": "The screen on Keerthana's desk is already on, and Arvind has put on a tie, because today he is buying a house. Sit down beside his mother in Kadamba Bank, Hosapete. She has brought a clean handkerchief. May I buy a flat in Hosapete from here, he had asked. You had time for it. The answer is yes, and we need nobody's permission. But he cannot buy every kind of land or property. There are three things that he may not buy. A field where rice grows. A plantation, like coffee or coconut. And a farm house. Why these three? India does not want its fields to belong to people far away. And if his grandfather leaves him a rice field? Then it is his. He did not buy it, he inherited it. How does he pay for the flat? By wire from Germany, or from one of his three purses. Not with a bundle of euros in his mother's handbag, and not with travellers' cheques. Which of these can Arvind do without asking anybody? Buy a shop in the bazaar. Buy a coffee estate in Coorg. Or take over the paddy field that his uncle left him in his will. The shop and the paddy field. Only the coffee estate is closed to him. A second face comes into the picture. This is Rohit, his flatmate, and beside him his wife Ingrid. She is from Norway and has no Indian roots at all. Can both our names be on the papers of our house in Mysuru, asks Rohit. She can, together with him, and for one property. But the marriage must be registered, and it must have lasted for at least two years. Why two years? So that nobody marries on Monday to buy a villa on Tuesday. Ingrid laughs so loudly that the picture shakes. For citizens of eleven countries there is a stop sign. Most of them are our neighbours: Pakistan, Bangladesh, Sri Lanka, Nepal, China. Without permission of RBI they can neither buy nor sell a house here. But they may rent one, up to five years. You need not learn all eleven. These five are the ones to know first. Decide for two couples. Vikas lives in London, and he married Emma three months ago, properly registered. Sameer lives in Oslo and has been married to Karin for six years. Both couples want a flat in Pune together. Which wife's name can go on the papers? Karin. Emma must wait until two years are over. Now the second half of his question. If I sell the flat one day, says Arvind, does the money come to Germany? His mother looks at the floor. It depends on how it was paid. Suppose he paid with money from abroad. Then the price that he paid may go back there. But only for two flats or houses in his life. The rest, and everything that was born in India, goes through the narrow gate that you know from the NRO: one million U-S dollars in a financial year. One million, that is a number without a face. We give it one. Somebody has ten crore fifty lakh rupees in his NRO account and wants to send everything home. The dollar stands at ninety-three rupees. How much can go this year, without asking RBI? Think of one million times ninety-three. Nine crore thirty lakh. One crore twenty lakh must stay, until April or until RBI says yes. Count it the other way. Ten crore fifty lakh divided by ninety-three is a little more than one million one hundred twenty-nine thousand dollars. So it is over the gate. If that amount includes a lakh of interest, the rule stays the same. Put everything together, take off the tax, change it into dollars, and look at the gate. May he send it in pieces? In as many as he likes. But all of them through the same bank. Otherwise four banks would each let one million through. And may he put it first into his NRE purse, and then send it? He may. But when it goes into the NRE, it has already passed the gate, and it is counted. So put the four ways in a row. From the NRE and from the FCNR, everything, without a limit. From the NRO, one million. And Philomina, who lives here, has the two hundred and fifty thousand U-S dollars under the Liberalised Remittance Scheme, LRS. Your sum. Rents and old savings of a doctor in Texas have grown to eight crore rupees after tax. The dollar costs eighty rupees that day. Can she send all of it this year? Yes, to the last rupee. One million times eighty is exactly eight crore. Philomina has a question of her own. My small flat in Muscat, you said I may keep it. And the rent that comes from there every month? Also yours. What you earned out there, and what grows from it, you may keep there, spend there, or invest again. And the same mirror works for Arvind. The gold bonds and the plot that he had here before he left stay his, although he lives in Germany now. After the flat comes the next dream. Rohit wants to buy shares of Indian companies. There are again two ways, and again the question is only: can the money leave again? If he says, this money may stay in India for ever, then he is treated like you and me. No limit, any company, on the stock exchange or outside. The law calls it a domestic investment. But when he sells, the money goes into the NRO, always. Even if he had paid from his NRE. And if he wants to be able to take it out again? Then he is a foreign investor, and there are ceilings, so that nobody from outside buys a whole company in silence. One person must stay below ten per cent of a company. And all such persons together may have twenty-four per cent, not more. In old books you find five, and ten. And some doors are closed to everybody from abroad, whatever he wants to do with the money. A lottery, a casino, a chit fund. You remember the Nidhi company from the very first class, the one that lends only to its members. That door is closed too. And making cigarettes, and trading in land and farm houses. But building is not trading. A township, a road, a bridge, an office tower: that is allowed. A cousin of Rohit in Chicago has a list for his savings. A steel company. A chit fund in Chennai. A company that builds bridges. And a casino in Goa. How many of these may he put his money into? Two, the steel and the bridges. Gowri looks at the clock. There are three more words which come up now and then, and nobody in this hall will ever sell them. But you should be able to recognise them. A company in Pune wants investors in London, but they do not want to deal with an Indian stock exchange. So a bank abroad takes the Indian shares, and gives out its own papers for them, in dollars. These papers are Global Depository Receipts. And the bank abroad that issues them is the Overseas Depository Bank. The shares themselves lie with a custodian in India. The second word. A fund in New York does not want to register here at all. A registered investor buys the shares, and gives the fund only a promise: you get what these shares earn. That promise is a participatory note, a P-note. What stands behind it? A security that is listed on an Indian stock exchange. And who looked closely at these notes in two thousand and five, because nobody knew who was hiding there? The Lahiri Committee. The third one is a loan. An Indian company borrows from a bank abroad, an external commercial borrowing. The lender wants security, and the company offers its factory. As an authorised dealer bank in India, our bank may allow that. But the charge lives only as long as the loan. And if it comes to a sale, only somebody who lives in India may buy the factory. The lender gets money, not land. Something similar is possible with Arvind's own flat. If he is a director of a company abroad, and that company borrows there, our bank may take a mortgage on his flat here for that foreign lender. Catch the wrong one. A: a global depository receipt is issued by RBI. B: behind a participatory note stands a listed security. C: the factory in the loan can be sold only to a resident. Which one is wrong? A. It is issued by the depository bank abroad. We go to Moodbidri, where every second house was built with money from the Gulf. At Phalguni Commercial Bank, Nagesh has four files. Austin in Bahrain sold two flats in Mangaluru and sent the money abroad. He had bought both with money sent from Bahrain. Now he has sold a third one. He wants the same again. Can he? Not in the same way. Two is the end. The third goes through the gate of one million. Zeba in Doha has eleven crore rupees in her NRO account, after tax. The dollar is at one hundred rupees. She asks for all of it, half through Nagesh, and half through another bank. How many mistakes are in this plan? Two. One million times one hundred is only ten crore. And all pieces must go through one bank. The third file is a company share. Austin bought it from his NRE account, and said, this may stay in India. Now he has sold it, and he wants the money back in the NRE. Is that possible? No. It goes into the NRO. And Li Wei, a citizen of China, teaches at the college here. She wants a house on rent for three years. Must she ask RBI? No. Up to five years rent is free for everybody. To buy, she must ask."}]}, {"file": "part_2.mp3", "section": "Five questions, the way they come in the paper + From memory (N059–N076)", "turns": [{"speaker": "Teacher", "first": "N059", "last": "N076", "text": "Five short ones, as the paper asks them. One. What may an NRI not buy? A: a flat. B: a shop. C: a farm house. C, the farm house. Two. What is the largest sum that can go abroad from an NRO account in a financial year, without asking RBI? One million U-S dollars. Three. Which activity is closed to NRI investment? A: software. B: a Nidhi company. C: hotels. B, the Nidhi company. Four. With what is the Lahiri Committee connected? A: bank branches. B: participatory notes. C: farm loans. B, participatory notes. Five. Who issues Global Depository Receipts? The overseas depository bank. Switch off the screen, and give me four things. One. How long must a marriage last, before a foreign wife can buy together with her Indian husband? Two years. Second. Up to how much of a listed company may one NRI own, if he wants to take the money out again? Less than ten per cent. Third. How many flats bought with foreign money can he sell and take the money home? Two. And the last. From which two accounts can money go abroad without any limit? From the NRE and the FCNR. You can take it home as one sentence of Thimmaiah. For everything you want to own, the law asks two questions: may you buy it, and may the money leave again? Flats yes, fields no. What came from outside goes out, what was born here waits at the gate of one million. Iqbal, who sells the stone lamps, has waited for us. His Swedish buyer has paid, and he earns dollars every month now. Must I change them all into rupees, he asks? I need dollars again next month. In which account can a man who lives here keep dollars? Philomina has not used the handkerchief. She folds it, and she asks only one thing. Does the flat have a kitchen with a window?"}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

@@ -1,0 +1,150 @@
+<title>B26b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B26b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/B/B26b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + A small fund first + Six lakh for three years + How long may it take? + What we may not ask + The husband + Other groups, and more for one woman + Bhiwapur, Nand Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N076)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N076", "text": "This time the tamarind tree has come to us. Thirteen women sit on the floor of Kadamba Bank, because there are not enough chairs, and you are asked to hold a baby. Kariyamma's group wants a flour mill. The first small loan was long ago. You had to think how much they can get now, and for how long. And there was the other question, very quiet, from Yellamma. My husband owes you money. Does that spoil it for all? We come to it. Before the bank there was the mission, DAY NRLM. You remember what it put into the box? The revolving fund, twenty to thirty thousand rupees. Is it a gift to buy things? No. It should teach them. They lend it to each other, bring it back, and learn to handle money. And in doing so they build up a good name, before they come to a bank. Everything that the group owns together is called its corpus. The savings, the fund, the interest that it has earned. Keep that word. The bank will use it to work out the limit. What is the fund for: to buy a mill, or to lend it among themselves? To lend it among themselves. Now our side. Gowri could give them a small loan each year, with new papers each year. The mission advises against it. Open one cash credit for them for three years, and make it at least six lakh rupees. But if thirteen women can suddenly take out six lakh, that is dangerous. So the door opens a little more each year. That is the drawing power. In the first year, six times the corpus. Or one lakh fifty thousand, whichever is higher. In the second year, eight times the corpus. Or three lakh, whichever is higher. And in the third year at least six lakh, according to their plan. That plan is the micro credit plan. The group writes down who needs what. Let us do it. A group has a corpus of forty thousand rupees. It is the first year. How much can it draw? Six times forty thousand is two lakh forty thousand. That is more than one and a half lakh, so it is two lakh forty thousand. Now another one, also in its first year. Its corpus is only twenty thousand. How much can that one draw? Six times twenty thousand is only one lakh twenty thousand. So the floor counts, one lakh fifty thousand. Not every group wants a cash credit. Some take a term loan, one after the other. The mission calls them doses, like medicine. The first dose is paid back in two to three years. The second one in three to four years. The third in four to five. And from the fourth on, in five to seven years. You need to learn only one line. It begins at two to three, and each step adds a year. Only the last one is longer. A group takes its third loan. How many years may it have for it? Four to five. Thimmaiah has a good idea. They have eighty thousand in their savings account. Let us block that as security, then I will sleep better. He may not. For loans up to ten lakh there is no collateral, no margin, and also no lien on their savings. A lien would mean that we lock their savings. And it is just this money that they lend to each other. Above ten lakh, up to twenty, still no collateral. There the guarantee fund for micro units covers the bank. And they pay seven per cent on loans up to three lakh. You know that. A loan of two lakh for one year, how much interest is it? Fourteen thousand rupees. In older questions you may meet four per cent. At that time a group got three per cent back if it paid in time. And this subsidised interest rate applies only while the loan is repaid properly; if the loan turns bad, the government stops paying the interest difference. Now it becomes quiet. Yellamma's husband stands at the door. He took a loan for a motorcycle, and he stopped paying. Must the group send her away? No. What a husband or a son owes us must not stop the loan of the group. And if she herself owes us money? Then we ask why. If she could not pay, because the child was ill, we help. But somebody who could pay, and does not want to, gets nothing from us. That is a wilful defaulter. Thimmaiah wants to refuse a group. The reason is that the brother of one member has an unpaid tractor loan. Is that a good reason? No. Yellamma's husband clears his throat. Can we men not have a group too, four of us, for renting a field? They can, but it has another name. A joint liability group, a JLG. It has from four to ten people. There each one takes his own loan. But all stand for each other. If one does not pay, the others must. So do not mix them up. In a self help group they save first, and the group borrows. In a joint liability group they borrow at once, each for himself. Back to the self help groups for a moment. And many of them together? They form a cluster, in the village. Typically ten to twenty groups. In an old question the answer is ten. And if one woman wants more than the others, for her own shop? One in each group may get a MUDRA loan of up to one lakh. Six farmers without land want to borrow for vegetables, each one for himself, and stand for each other. Which group is that? A joint liability group. The baby has fallen asleep on your arm, so we go softly. In Bhiwapur, Prabhakar of Nand Commercial Bank has a file with a turmeric stain. Girijabai's group is in its second year. The corpus is fifty thousand rupees. How much is the drawing power? Four lakh. Eight times fifty thousand, and that is more than three lakh. It asks for a loan of nine lakh later. Prabhakar's colleague wants to mark a lien on its savings. Is he allowed to? No. Not up to ten lakh. Sarubai has a brother-in-law who is a wilful defaulter. She pays everything in time. Can her group get the loan? Yes. It is not Sarubai who owes the money. Another group takes its first term loan and wants seven years. Is that possible? No. The first one has two to three years. Five from the paper. One. How large is the revolving fund for one group today? Twenty to thirty thousand rupees. Two. For how many years is the cash credit limit sanctioned? For three. Three. What does a women's group pay on a loan up to three lakh? Seven per cent. Four. How many people are in a joint liability group? Four to ten. Five. Whom may the bank not finance: the wife of a defaulter, or a wilful defaulter? A wilful defaulter. The floor of the bank is empty again, and three things. One. The drawing power of the first year? Six times the corpus, at least one and a half lakh. Second. The years of the four doses? Two to three, three to four, four to five, five to seven. And the last. What may we not mark up to ten lakh? A lien on their savings. Kariyamma folds the papers. We have a limit for three years, she says, and it opens a little more every year. We need not leave our savings here. If one of us has a lazy husband, that is her trouble, not ours. But if one of us could pay, and does not want to, I will find her before the bank does. With this the second part of our course is complete, all about loans. Look back over the whole road. If a stranger asked you for a loan tomorrow, what are the first three things that you would want to know? You give the baby back. It has signed your shirt, says Thimmaiah. That counts as a thumb impression."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

@@ -1,0 +1,150 @@
+<title>B21b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B21b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/B/B21b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + One card for everything + Now we count + Five years + Old card, new card + Wani, Khuni Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N067)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N067", "text": "There is a pocket calculator on the counter of Kadamba Bank in Hosapete, and next to it a heap of paddy and one stick of sugarcane. Hanumesh, Nagappa's son, has put them there so that nobody forgets what we are counting. His father has three acres. Half of it carries paddy, the other half sugarcane. At the end of our last class you were asked how a bank finds out what such a field needs in a year. Not by asking Nagappa. He would say, as much as possible. There is a list, and we will calculate with it, for a card that every farmer can have. The Kisan Credit Card, KCC. In the old days, a farmer came for seed, then for manure, then for the harvest, and each time he brought the same papers. The card ends that. It is a cash credit. He draws when he needs money, and he pays in when he has some. What may he use it for? To grow the crop, and to store and sell it after the harvest. For his household. To repair his pump. And for the daily costs of his cows. And there is a second pocket in it, for buying a new pump or digging a well. That is a term loan, and it has an account of its own. The subsidised interest rate, with the Government's help, is only for the first pocket. Who can have such a card? Everybody who really farms. Owners, tenants, oral lessees, who rent land without a written paper, sharecroppers, and their self help groups or joint liability groups. Between a sharecropper and a trader, who is not eligible for this card? The trader. The card is only for those who farm. First we need the price of one acre, the scale of finance. Not Nagappa's price. In every district there is a committee that sets it, for each crop. It is called the District Level Technical Committee. This year it says: paddy eleven thousand for an acre, sugarcane twenty-two thousand. One and a half acres of each. Take out your own calculator too. What do the two cost together? Forty-nine thousand five hundred. But he must also eat, and bring the harvest home. For that we add ten per cent. And his pump breaks, and his fence falls. For the repair of such farm assets we add twenty per cent. Ten and twenty per cent of forty-nine thousand five hundred. How much is each, and what is the sum of all three? Four thousand nine hundred and fifty, and nine thousand nine hundred. All together sixty-four thousand three hundred and fifty. And if he insures his crop, the premium is added at the end. So this is the limit of the first year. Area times the price per acre, plus ten, plus twenty, plus insurance. This formula has been asked more than ten times. The trap is that some people take the twenty per cent from the wrong number. Both are taken from the cost of the crop. Everything gets costlier. So from the second year we add ten per cent each year, on the limit of the year before. Our clerk Keerthana works out the next two years on the calculator. Year two comes to seventy thousand seven hundred and eighty-five, and year three comes to seventy-seven thousand eight hundred and sixty-three. Now you try, with your own calculator. Take year three, seventy-seven thousand eight hundred and sixty-three, and add ten per cent. What is year four? Rounded off, eighty-five thousand six hundred and fifty. And in the fifth year it is ninety-four thousand two hundred and fifteen. Be careful with the number of steps. The first year has no increase. So for the fifth year we go up four times, and not five. Now Hanumesh wants a pump for fifty thousand. This term loan is put on top of the fifth year. The sum is the highest that this card can ever carry. It is called the maximum permissible limit. Ninety-four thousand two hundred and fifteen, and the pump. How much is it? One lakh forty-four thousand two hundred and fifteen. Suppose the fifth year of another farmer is one lakh, and he needs a term loan of fifty thousand. How much is his maximum? One lakh fifty thousand. Now three rules about the card itself. How long is it valid, how much security, and who gets a smaller one? Under today's rules, it is valid for five years, and the term loan inside it is too. But RBI has already printed new rules. For every card given or renewed from the first of January twenty twenty-seven, it is six years. Look at the date in the question. A loan of twenty twenty-six, five. A loan of twenty twenty-seven, six. The second rule, the security. Up to two lakh rupees there is no security, as for every farm loan. And up to three lakh under a tie-up arrangement, where a sugar mill or a dairy promises to pay us directly from his sale money. And the third. For a very small farmer, with a small piece of land, there is a flexible card. From ten to fifty thousand rupees, without asking what his land is worth. If he has a field and also cows, we add both needs. But the ten per cent for the household only once. He has only one stomach. Nagappa has one acre with crop costs of twenty thousand, and nothing else. No insurance. What is his limit in the first year? Twenty-six thousand. Now some practice with the same formula. In Wani, among cotton and coal, Minal of Khuni Commercial Bank must work out the limits of three farmers. Pandurang has one and a half hectares of paddy, at forty-three thousand each. And one hectare of bajra, at twenty-eight thousand. What does the crop cost? Ninety-two thousand five hundred. Now his first-year limit. Ninety-two thousand five hundred, plus ten per cent, plus twenty per cent, and one thousand for the insurance. What comes out? One lakh twenty-one thousand two hundred and fifty. Shabbir's limit was sixty-five thousand in the first year. What is it in the second? Seventy-one thousand five hundred. And four tenant farmers without land ownership papers come together as a group. Can Minal give them a card? She can. Five from the paper. One. Who fixes the price per acre? The District Level Technical Committee. Two. What percentage is added for repairs of farm assets? Twenty. Three. By how many per cent does the limit grow each year? Ten. Four. The maximum permissible limit is the limit of which year, plus the term loan? The fifth year. Five. What kind of credit is the short-term part: a cash credit, or a term loan? A cash credit. Put the calculator face down. Before we wrap up, three quick recap questions. One. The formula of the first year, in words? Area times the price per acre, plus ten per cent, plus twenty per cent, plus the insurance. Second. How many times do we add ten per cent to reach the fifth year? Four times. And the last one. How long is a card valid today, and from January twenty twenty-seven? Five years, and six years. Hanumesh has written it with chalk along the side of the sugarcane. My field, times their price. A tenth for our stomachs, a fifth for the pump. Every year a tenth more. And on top of the last one comes the new pump. That is all that this card can hold. He draws the first money for seed. And that night there is hail in the next village. If it had been our field, who would have paid Nagappa for his crop? Our clerk Thimmaiah chews on the sugarcane. Exhibit two, he says, is no longer available."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

@@ -1,0 +1,150 @@
+<title>A18b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A18b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/A/A18b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + The road that never sleeps + Star, ninety-nine, hash + The purse with a lid + When the government pays + Maddur, Shimsha Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N071)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N071", "text": "Look at that telephone. It has real buttons, it is ten years old, and its owner would not give it away for a new one. Say hello to Akkamma, who has just sat down in Kadamba Bank, Hosapete. Her granddaughter Bhoomika has one made of glass. On Sunday night at eleven she sent five hundred rupees to a friend. In two seconds it was there. You had to find out what this road is called. And you had a harder one. Can Akkamma do that as well, without any internet? She has pressed three buttons, and she looks at us as if we should hurry. For small and quick sums there was first a road called IMPS, Immediate Payment Service. It took money from one bank to another at once, by day and by night. You remember the bus and the taxi. This one is a motorbike. It is quick, it is cheap, and it does not carry very heavy things. Up to five lakh rupees each time. And if you order it by a text message or a call, only five thousand. Such a line is easier to break into. How does the motorbike find the other man? One could give the long account number. But there was a shorter way: his phone number, and a small secret name beside it. This code has seven digits: the Mobile Money Identifier, or MMID. It has been asked more than twenty times in past exams. Remember: seven digits, not five. Why must it be there at all? Because one phone can belong to three accounts. Each account gets its own seven digits. The first four say the bank, the last three say the account. And if something goes wrong, you give us a number for that payment. For IMPS and for UPI it has twelve digits. Put it beside the sixteen of NEFT and the twenty-two of RTGS. Bhoomika laughs. Nobody my age knows seven digits, she says, we have UPI. And that is right. It runs on the same rails, but instead of digits it uses a name, or a small square that you scan. All these roads for small money were built by one house, the National Payments Corporation of India, NPCI. Do the banks pay each other every time Bhoomika buys a tea? That would be far too much work. They add it all up ten times a day, and then only the difference travels by the taxi that you know. And since November twenty twenty-five the quarrels are kept apart. Payments that somebody disputes are settled in two rounds of their own. Place these numbers. Seven. Twelve. Sixteen. One is an MMID, one is the number of a NEFT payment, one belongs to a UPI payment. Which number belongs to which? Seven is the MMID, twelve is UPI, sixteen is NEFT. Now give me your phone, Akkamma. Gowri presses a star, a nine, another nine, and the hash. On the small grey screen something appears: send money, balance. That needs no internet. It works on every old telephone that can call. The technical name is USSD. And the number is always the same, star ninety-nine hash. So the answer to your question is yes. She can. May every bank simply begin with all this? If it only wants to show you your balance on the phone, it need not ask. But if money is going to move, RBI must first say yes. In older exam papers, the RBI office that grants this approval is called the Department of Payment and Settlement Systems. How much may a customer send in one day by mobile banking? There was a line once, fifty thousand rupees. RBI has taken it away. Now the Board of each bank decides. And the bank sends her a message each time. May it take fifteen rupees every quarter for that, no matter how many messages came? No. Only for those that it really sent. One road is not in Bhoomika's phone, although it has a similar name. NACH, which you met with the biscuits. It carries a thousand salaries at once, not one present for a friend. Tick off. The number star ninety-nine hash needs the internet. An MMID has five digits. RBI must approve, before a bank lets you pay by phone. Which of the three is true? The third. Bhoomika has something else in her phone, a small purse. She has put three hundred rupees into it, and she pays the canteen from it. She paid first, and she uses it later. So it is a prepaid instrument, a PPI. To open it, she gave only her name and phone number. Because very little is verified about her, it is a small wallet with strict limits. In one month she may put in ten thousand rupees. More than ten thousand may never lie in it. And more than ten thousand may not go out in a month. And in a whole year? Twelve months times ten thousand, one lakh twenty thousand. You can work it out, if you forget it. What may she do with it? Buy things. She may not take cash out of it, and she may not send it to a friend. There are two kinds of it. One can also be filled with cash. The other one only from a bank account, a credit card, or a real, checked purse. If she wants that, she shows her full papers. Then the purse becomes a real one, with up to two lakh inside. In June Bhoomika has put seven thousand rupees into the purse. Three thousand she has spent. Can she put in four thousand more, in the same month? No. The purse would hold only eight thousand, that would be fine. But she would have put in eleven thousand in one month. Akkamma has not come because of the phone. Every month the State pays her a pension. In my mother's time, she says, a man came with a bag, and in the bag there was less than on the paper. Today it goes straight into her account. Direct Benefit Transfer, DBT. Nobody stands in between. How does the government find the account of millions of people? By the Aadhaar number, which is tied to the account. Not by the PAN. Akkamma has no PAN. The road for it is a bridge, the Aadhaar Payment Bridge. It is a part of NACH: one pays, and thousands receive. At the beginning they tried it with one bank in each district. It did not work well. One bank cannot be in every village. So now it is many banks in a district, and one of them leads. In each village they have their own area, and it became part of the big plan to bring banks to everybody. In every district there is a committee for it, in which the district office and the banks sit together. And one thing is important for you, says Gowri to Akkamma. If you do not touch this account for three years, it will not fall asleep. You know why, you were there when Siddappa's account woke up. Listen to three sentences of a young officer. DBT needs the PAN in the account. It runs over the Aadhaar Payment Bridge. In each district only one bank does it. What must he learn again? The first and the last. Let us see if it holds in another branch. Down to Maddur, where the trains stop for the vadas. At Shimsha Commercial Bank, Darshan helps people with their telephones. Sundari has two accounts with him and one phone. She wants to get money by IMPS into the second one. How many MMIDs does she need? Two. Each account has its own. Joel wants to send six lakh rupees by IMPS to a builder, tonight. Can he do it in one go? Not in one piece. It ends at five lakh. Or he takes the taxi, RTGS. Nanjegowda has a small purse in his phone, opened with a name and a number. He would like two thousand rupees in cash from it. Can he have it? No. There is no cash from a small purse. And his bank charges him eighteen rupees every quarter for messages. In three months he got two. Is that fair? No. He pays only for two messages. Five short ones, as the paper asks them. One. How many digits does an MMID have? Seven. Two. Which number do you press for banking without internet? A: star one two one hash. B: star ninety-nine hash. B. Three. Which of these is not made for paying from a phone app? A: UPI. B: NACH. C: IMPS. B, NACH. Four. How much may lie in a small prepaid purse at the most? Ten thousand rupees. Five. With which plan did the direct payment of benefits begin? A: one district, one bank. B: one village, one bank. A. Put your telephone face down, and tell me four things. One. Who runs the road for salaries, the road for small sums, and the one with the square? NPCI. Second. How many times a day do the banks settle UPI among themselves, without the quarrels? Ten times. Third. How much can go into a small purse in a whole year? One lakh twenty thousand. And the last. With which number does the government find Akkamma's account? With Aadhaar. Akkamma will tell it at the well like this. My granddaughter scans a square, and I press star ninety-nine hash, and both of us are quick. The small purse is only for shopping. And the pension comes over a bridge, and nobody stands on the bridge and holds out his hand. Two men will come to us next. One has a gold chain, and he wants to hire a steel box for it. The other one has a lot of money and no time, and he asks, can you not buy the shares for me? Are both things the business of a bank? Akkamma pays Bhoomika back the ten rupees for the bus. With star ninety-nine hash. It takes her four minutes, and nobody in the hall dares to help her."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

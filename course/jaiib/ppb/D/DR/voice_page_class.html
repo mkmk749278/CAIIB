@@ -1,0 +1,150 @@
+<title>DR Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>DR voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/D/DR/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Words that sound alike + Two books + Great falls + When both hurt + Tips, brothers, and gifts + Every day + The open screen + The shutter (N001–N079)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N079", "text": "She has a new bag, new shoes, and she is much too early. Ashwini waits before the shutter of Kadamba Bank, her first Monday, and she is looking at you, because she thinks that you work here. And why not? You had a task that fits this morning. What makes a good banker, in one sentence? Mine is this one. Somebody who handles the money and the secrets of others as if they were watching, even when nobody is. Today you show her around the branch, and at each stop we repeat one part of the module. I ask, and you answer aloud. The first stop is the notebook in Ashwini's hand, for the basic words. What matters to me inside, what do I call that? And the rules between all of us? Values, and ethics. Is it enough to obey the law? No. Ethics goes further. A woman without shoes and a man in a white shirt stand in one queue. Which principle is that? Dignity. Security and freedom, honesty and hard work. Which pair is the goal, and which one the way? The first ones are terminal values, the others instrumental. What a group expects from its people. And what I hold to be true, without a proof? A norm, and a belief. Kohlberg. How many levels, and what does a person think of on the lowest? Three. On the lowest, a person thinks of punishment and of his own gain. Gandhi. The rich man is only looking after the money for all. What is that called? Trusteeship. It rests on selfless work and on non-possession. The second stop is the shelf behind Gowri. There are two books on it. One has principles, the other one rules with a punishment. Which one is which? The code of ethics, and the code of conduct. A brochure shows only the profit. What must the marketing people do? Write it again, with the dangers and the fees. And who headed SEBI's twenty seventeen committee on corporate governance? Uday Kotak. The third stop is the cupboard with the old newspapers. We looked at three big corporate and banking failures. First, where did Enron hide its debts? In special companies, outside its books. The Sarbanes-Oxley Act came after it. In the two thousand eight financial crisis, which loans triggered it? Subprime loans, to people who could not pay. And Satyam. Did it begin at the top, or at the bottom? At the top. The auditors failed as well. A clerk in a private bank discovers that two directors are stealing money. To whom should he write, and must he give his name? To the Reserve Bank, with his name. In a public sector bank to the Central Vigilance Commission. A bonus that was already paid must come back. Malus, or clawback? Clawback. The next stop is Gowri's desk, where the hard cases lie. Halamma's son is late with his loan. To help him is right, and to write the truth is right. What do we call such a case? A dilemma. And an envelope with money under the newspaper? That is a temptation. One side is simply wrong. Three ways to think. The greatest good for most people. The rule. And the third one? The care-based one. Treat others as you want to be treated. In the four-Ps ethical compass, who are the people? All who are affected. And before you decide, one last test. Imagine tomorrow morning. What would you see, and where? My own name in the newspaper. The sunlight test. Beside it stands the locked file cabinet, for everything that must not leave the bank. Somebody knows from a file that a firm will be sold, and buys its shares. What is that called, and which authority punishes it? Insider trading. SEBI. How high can the fine be? Twenty-five crore, or three times the profit, whichever is higher. Who owns the customer list if you leave for another bank? The bank's. It is the bank's proprietary data, so you cannot take it with you. Our manager Gowri gets a loan application from her own brother. Which two steps must she take? Disclosure, and recusal. She says it, and she stays out. Which accounting standard is about related parties? Eighteen. From what minimum number of employees must an office have an Internal Committee for workplace sexual harassment? Ten. A woman leads it. Now to the counter, where she will work every day. Ashwini asks what to do if the manager orders something wrong. What do you tell her? Only legal and ethical orders must be followed. Unrealistic targets, no fear of punishment, and a code of ethics that nobody knows. What are these three? The causes of bad behaviour. And if it has happened. Do we treat all lapses alike? No. We sort them by how serious they are. Where does an ordinary visitor first notice a bank's ethical culture? At the front desk. Polite, to everybody. The last stop is the server room. Whose data are on our screens? The customers'. The bank keeps the list, but the data belong to the customers. Without their consent nothing goes out. Which retired judge started the work on our data law? Justice Srikrishna. The Act came in twenty twenty-three. For how many years does a patent last, and from which day? Twenty, from the day of the filing. And the pattern of a sari, in which branch is that? Industrial property. Who in the bank needs lessons in ethics and in the safety of data? Everybody. It is half past five. Ashwini has filled eleven pages. She asks if it is hard. Gowri says, the money you learn in a year. The law you can look up. And the rest you already know when you walk in. You just must not forget it here. And you? You came in on a Monday, as a visitor, and you sat down next to Keerthana. Since then you have counted, judged, checked, and sometimes you were wrong. That was the best part. Before the paper, do one thing. Do not read everything again. Take the four revision classes, answer aloud, and revise only the parts where you went silent. Halamma has washed your cup, and she puts it on the shelf with the others. It has a place there now."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

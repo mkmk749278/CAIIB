@@ -1,6 +1,6 @@
 # D01 · "Who Says Not Yet: Compliance Policy, Programme, and Scope" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c2 (23 Dec 2026): past-question gaps filled, mind map added · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D01_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 9 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c2 (23 Dec 2026): past-question gaps filled, mind map added · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D01_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 9 / 9 / 9, fixed · second listen before recording, 27 Dec 2026, r8: 9 / 9 / 9 / 9, mended
 - Syllabus: D1.1 to D1.4 compliance function: policy, programme, scope. Facts with opened sources: `gemini_ABM_SCRIPT_D01_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Sileru Commercial Bank, Warangal: Raghuvir, Naveed, Sumathi.
@@ -154,7 +154,7 @@ N036 · The senior management writes it. The Board reviews it at least once a ye
 
 > 1 C: "Senior management · at least once a year"
 
-N036a · That blue file also has one rule for any overseas branch, say in London or Dubai. It has two rulers, the country where it stands and RBI. Where their rules differ, it follows the stricter one. Its people test the rules every quarter, and send a certificate to the head office. One paper asked by when, and the answer was within five days after the month ends.
+N036a · That blue file also has one rule for any overseas branch, say in London or Dubai. It has two rulers, the country where it stands and RBI. Where their rules differ, it follows the stricter one. Its people test the rules every quarter, and send a certificate to the head office. One past paper asked by when the certificate must reach the head office. The answer was within five days after the month ends.
 
 > 1 C: "Branch abroad: host + home rules, the stricter wins · policy review yearly · testing quarterly · certificate within 5 days of month-end (recalled answer)"
 

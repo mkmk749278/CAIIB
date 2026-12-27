@@ -1,0 +1,150 @@
+<title>B16c Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B16c voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/B/B16c/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + The small ones first + The big one + What can be wrong with it + By air, by road, by post + How long, and what then? + Digras, Arunavati Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N065)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N065", "text": "The envelope is here. It is thick and yellow, it comes from Basra, and it lies unopened on Keerthana's desk at Kadamba Bank in Hosapete. She has washed her hands. Come closer, but do not breathe on it. In it are Hassan's papers for two thousand boxes of dates. One of them is worth as much as all the boxes. You were asked which one. It is the bill of lading. And we take it out last, like the best sweet. On top lies a short paper, the bill of exchange. It says, pay so much. Who wrote that? The one who wants money, the seller. That is Hassan. The letter of credit calls him the beneficiary. In the exam, a wrong option will say that Siraj, the buyer, draws it. No. Then the commercial invoice. Two thousand boxes of dates, so much per box. It is from Hassan too. And in this one every word counts. The goods must be described exactly as in the letter. Then the packing list. It says what is in which box. Next, the certificate of origin. It says, these dates grew in Iraq. The customs office wants it. And if the ship sinks? There is a paper for that as well, the insurance policy. Who draws the bill of exchange under a letter of credit: the seller, or the buyer? The seller. And now the bill of lading. When the boxes were loaded on the ship, the shipping company signed it. It does three things at once. First, it is a receipt. We have got two thousand boxes. Second, it shows that there is a contract. We bring them to Mumbai. Third, and that is the secret of it. Whoever holds this paper in the right way, gets the boxes. It is a document of title. So Hassan can sell the dates while they are on the sea. He signs on the back and gives the paper away. Is it then a negotiable instrument, like a cheque? Not quite. The Negotiable Instruments Act lists only three such instruments. So people say it is nearly one, quasi-negotiable. Which three jobs does a bill of lading do? A receipt, the proof of a contract, and a title to the goods. Keerthana reads it slowly. Here it says, shipped on board, and a date. Good. Sometimes it says only, received for shipment. That means, the boxes are still lying at the port, not on the ship. For such a paper we do not pay. And is it clean? If the captain had written, forty boxes are wet, it would not be a clean bill of lading. Then she counts. There are three originals, and all three must be here. If one is missing, somebody else could go to the port with it. And one more kind. Somebody has rented a whole ship, and writes his own bill for it. That is a charter party bill of lading. We take it only if the letter allows it. Look at three. One says, received for shipment. One is a clean one, on board, all three originals. One is a set of three, and one is missing. Which one can Keerthana accept? Only the second. Flowers do not go by ship. They fly. Then there is an air waybill. It is a receipt and a contract. But it is not a document of title. Why not? The flowers are there before the paper. The airline gives them to the person whose name is written on it. And a small parcel goes by post. The post office gives a receipt, and it says only, we have taken your parcel. It is not a document of title, and it is not negotiable. And nobody sends two thousand boxes like that. It is for small things. Still we take it, if the letter allows the post. A bill of lading, an air waybill, a post parcel receipt. Which one gives a right to the goods? Only the bill of lading. How long may we take to check the papers? Five banking days, not more. We begin to count on the day after the papers have come. We look only at the papers, at their face. Not at the harbour, not at the dates. If something does not match, that is a discrepancy. We must say so within this time, and name every discrepancy at once. Then Siraj may still say, it does not matter, I will accept them. The papers came on a Monday, and no bank holiday is near. The bank is closed on Saturday and Sunday this week. By which day must we give our answer? By the next Monday. The days after the arrival count. One small rule of our own branch, before we leave the desk. Our blank letter of credit forms lie in the safe, like blank cheques. They are counted every day, and two of us sign. Now some practice, with another envelope. In Digras, at the lake, Bhavna works for Arunavati Commercial Bank, and she reads papers with a ruler. Mister Jaiswal's seller sent an invoice for red chillies. The letter says, dried red chillies. Can she just pay? No. The description does not match. Rehana has an air waybill in her hand. She wants to sell the goods in the air, by signing on the back. Does that work? No. It is not a document of title. Digras Pumps gets a bill of lading from a rented ship. The letter says nothing about it. Does Bhavna take it? No. And a small box of screws came by post, as the letter allows. The seller shows the post office receipt. Is that good enough? Yes. Five from the paper. One. Which of these is a document of title: the bill of lading, the air waybill, or the invoice? The bill of lading. Two. Under a letter of credit, who draws the bill of exchange? The beneficiary. Three. How many of the originals of a bill of lading must be handed in? All of them, the full set. Four. Which is wrong about a post parcel receipt: it is for small parcels, or it is negotiable? The second one. It is not negotiable. Five. How many banking days are there to check the papers? Five. Keerthana closes the envelope, and three things. One. The three jobs of a bill of lading? Receipt, contract, title. Second. What must the words on it say about the ship? Shipped on board. And the last. Why is an air waybill not a document of title? Because the goods go to the person who is named on it, not to the one who holds it. Siraj may take the bill now, because he has paid. He holds it with two hands and says to it: you are my two thousand boxes. You say that they are on the ship, that somebody brings them, and that they are mine. If I had let them fly, you would be only a receipt. And if you had one brother missing, nobody would believe you. Many people here sell to each other inside India, and nobody opens a letter of credit. They write a bill, wait ninety days, and need the money today. How could a bank help them? In the evening Siraj sends a photo from the port. Two thousand boxes, and no sand."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

@@ -1,0 +1,150 @@
+<title>B08 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B08 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/B/B08/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + What makes a contract + Somebody acts for you + Somebody keeps your thing + Malegaon, Mosam Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N063)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N063", "text": "Somebody is singing at the counter of Kadamba Bank in Hosapete, and he can hardly stand. He is drunk, at eleven in the morning. It is Somappa, who owns a brick kiln. He would like to sign a loan. He would like to sign anything. Sit down beside our clerk Thimmaiah, he is keeping the pen away from him. We will come to that in a moment. First your question from last time. Kashamma gave us her bangles, and suppose she never signed. Was there a contract? Yes, there was. She offered, we said yes, she gave the gold and we gave the money. The law does not ask for paper in such a case. The Indian Contract Act is from eighteen seventy-two, and it says it in one line. An agreement that the law will enforce is a contract. So every contract is an agreement. But not every agreement is a contract. If you promise me a cup of tea, no judge will help me. When does the law help? Section ten gives the list. First, one offers and the other accepts. Second, both agree of their own free will. No threat, no pressure, no lie, no mistake. We call that free consent. Third, both are competent to contract. That means at least eighteen years old, of sound mind, and with no law against them. Fourth, each side gives something in return. That is called consideration. We give money, and he pays interest. Fifth, the object must be lawful, that is, the aim must be allowed. A loan for smuggling is not a valid contract. Now the trap. The paper puts a sixth thing into this list: it must be written, and registered with the government. Is that so? No. Only where a special law asks for it, for land, for example. Somappa has stopped singing. Give me the form, he says, and writes his name, more or less. Suppose we took it. What is this loan worth in front of a judge? Nothing. It is void. At that moment he cannot understand what he signs, so his mind is not sound, as long as he is drunk. Some websites call it voidable, which means it is good until he objects. For the exam, mark it as void. And with a minor it is the same, void from the first day. But whoever supplied a minor with necessaries, like food or clothes, is paid out of the minor's own property. Is there a contract in which one side gives nothing? Yes, two that the exam loves. A father gives his daughter a field, out of love, in writing, and registered. And the second is agency, when somebody works for you as your agent. We come to it in a minute. So look at three contracts. A gift out of love, on registered paper. A sale of bricks. An agency. Which one definitely needs consideration? The sale of bricks. It is ordinary business. So what is this agency? Kashamma's brother goes to the market for her and sells her goats. What he agrees with the buyer counts for her. In the Contract Act agency begins in Section one hundred and eighty-two. He is the agent. She is the principal. And the buyer is the third person. Must she pay him for that? No. An agency is valid without any consideration. And where do you find an agent in our branch? Look at Keerthana at the counter. A customer gives her a cheque of another bank, and she collects the money for him. At this moment the bank is his agent. And the other way round. The young man with the small machine in the village works for us, our Business Correspondent. There the bank is the principal, and he is our agent. A recovery agent is our agent in the same way. Now something goes wrong. Kashamma tells her brother, sell the black goat too. He believes her, and sells it. But the black goat belonged to the neighbour. Who must bear the loss in the end? She must. He acted in good faith, on her word. So she pays him back what it costs him. That is Section two hundred and twenty-three. And for the normal case there is Section two hundred and twenty-two. Whatever a lawful act in his job costs the agent, the principal pays him back. Agency was about people who act for you. Now to things that somebody keeps for you. This contract is called bailment. Go back to the bangles in the safe. Whose are they now? Still hers. We only have them. If I give you a thing for a purpose, and you must give it back afterwards, that is a bailment. Section one hundred and forty-eight. She is the bailor, the one who gives. We are the bailee, the one who keeps. How carefully must we keep them? Like a sensible person keeps his own things of that kind. Not better, but also not worse. You meet it in three places. The watch at the watchmaker. A sealed box that a customer leaves with us, for safe custody. And every pledge. There is also a paper form of it. A farmer's onions lie in a warehouse, and he brings us the receipt. The receipt stands for the onions. If he pledges this paper, it is as if the onions lay in our safe. Thank God they do not. Banks must lend a part of their money to farmers and other groups, which is called priority sector lending. A loan against such a receipt counts for that too. If the receipt is negotiable, so that it can be passed on to a buyer, it counts up to ninety lakh rupees. If it is an ordinary receipt, up to sixty lakh. Three stories. I leave my scooter for repair. I sell you my scooter. I pledge my gold chain. Which one is not a bailment? The sale. It is not my scooter any more, and nobody gives it back. Now some practice with all three contracts. In Malegaon you hear the power looms day and night. Zubair at Mosam Commercial Bank has learned to talk a little louder. Pratibha and her cousin agreed about a loom on the telephone. Two thousand a month, for one year. Nothing is written. Is it a contract? Yes. Dilawar says, the bank collected my cheque and I paid no fee. So it was not my agent. Is he right? No. An agency needs no consideration. Mrs Shinde left a sealed box for safe custody. What is she in this contract, and what is the bank? She is the bailor, and the bank is the bailee. Zubair's colleague put this box under the tea kettle, and it got wet. Has he taken reasonable care? No. No sensible person keeps his own box there. Five from the paper. One. What do we call an agreement that the law enforces? A contract. Two. Which one is not needed for a valid contract: free consent, a lawful object, or registration? Registration. Three. In which Act do you find the agent and the principal? In the Indian Contract Act, eighteen seventy-two. Four. Two numbers. Which Section is bailment, and which one is agency? One hundred and forty-eight, and one hundred and eighty-two. Five. A sale, a pledge, or safe custody. Which one is not a bailment? The sale. Somappa is asleep on the bench, so speak softly. One. What are the five things a contract needs? Offer and acceptance, free consent, able parties, consideration, a lawful aim. Second. Which two contracts are valid without consideration? A registered gift out of love, and an agency. And the last. Who has to pay if an honest agent causes a loss to someone while following your order? I must, the principal. Kashamma has listened to all of it. So if I say yes and you say yes, we have a deal, more or less. If my brother sells for me, it is as if I had sold. And if you keep my bangles, they are still mine, and you had better keep them dry. Tomorrow Somappa will come back, sober, and he wants eight lakh. Our manager Gowri will put a whole heap of papers in front of him. One of them must have a stamp. When do we put it on: before he signs, or can it wait until next week? Thimmaiah puts a glass of buttermilk next to the sleeping man. And he puts the pen back into his own pocket."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

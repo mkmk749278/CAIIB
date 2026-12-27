@@ -1,0 +1,150 @@
+<title>B14b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B14b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/B/B14b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Three people in it + How deep is he in it? + And what did he get for it? + What must be right + Armori, Kathani Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N062)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N062", "text": "He is here again, the man who shouted in the yard of the court. His name is Gurunath, he sells paint, and he puts both hands on the counter of Kadamba Bank in Hosapete. You had better stay on our side of the glass. I only said that Prahlad is a good man, he says, and I wrote my name. Now Prahlad is gone, with six lakh. And you write letters to me? You had to think about that. Must we first look for Prahlad, or may we knock at Gurunath's door today? We may knock today. And he does not like it at all. What Gurunath signed is a contract of guarantee, under Section one hundred and twenty-six of the Indian Contract Act. If Prahlad does not pay, I pay. Count the people. The bank, which has lent. That is the creditor. Prahlad, for whose failure the promise was made. He is the principal debtor. And Gurunath, who gave the promise. He is the surety, or guarantor. So three. Shantamma with her lost receipt had only two in her paper, herself and us. And how many contracts? Also three. The loan between the bank and Prahlad. The guarantee between the bank and Gurunath. And one that nobody wrote down. If Gurunath pays for Prahlad, then Prahlad owes it to him. Put them beside each other. How many parties and how many contracts are there in an indemnity? And in a guarantee? Two and one in the indemnity. Three and three in the guarantee. Must it be written? In our country the law accepts even a spoken guarantee. But no bank in the world will take one. Gurunath takes a breath. Good, I am the second one. So first you must take his furniture, his scooter, his house. And if something is still missing, you come to me. No. Section one hundred and twenty-eight has one word for it: co-extensive. As deep as Prahlad is in it, so deep is Gurunath. From the day on which Prahlad did not pay, we may go to both, or to one of them, whichever we like. Even if there is a mortgage. But the exam also says, his liability is secondary. Is that not the opposite? No. Secondary means only that it wakes up when Prahlad fails. Before that he owes nothing. And then it is as large as Prahlad's. Not larger. If Prahlad owes six lakh with interest, Gurunath cannot owe seven. Unless the paper says something else. He could have written, up to two lakh only. Then it would be two. A borrower owes ten lakh and does not pay. His uncle has guaranteed all of it, and there is also a mortgage on a shop. The uncle says, sell the shop first. Must the bank do that? No. Then Gurunath has an idea, and you can see it in his face. A contract needs a consideration, he says, something for something. What did you give me? Not one cup of tea. So it is no contract. Clever. But the law has thought of it, Section one hundred and twenty-seven. It is enough if something was done for Prahlad. He got the loan. Money is not the only thing. Suppose Prahlad already owed us, and we wanted to sue him. Gurunath says, wait one year, and I will be his guarantor. We wait. That waiting is enough too. But if the loan is old, and we do nothing new for him, no new money, no waiting? Then a guarantee that somebody signs today hangs in the air. It is void. There is a sentence in the exam about this. It says, what the bank gave to the borrower does not count for the surety. True or false? False. It counts. Then try these two. A loan was paid out last year, and today, with nothing new, a cousin signs as a surety. And in another case the bank raises the limit today, and an aunt signs. Whose guarantee is good? The aunt's. It is still a contract. The surety must be an adult, of sound mind, and he must sign of his own free will. And we must not play a trick on him. If the bank knows that Prahlad has already failed twice, and says nothing, the guarantee is worth nothing. One strange case. The borrower is a boy of sixteen. His loan is void. Is the uncle, who signed for him, free? Not always. The courts can treat the uncle as if he himself had borrowed. The bank knew that the borrower's factory had closed. It said nothing, and the brother signed as surety. Can the bank hold him to it? No. The bank kept silent, and that has made it invalid. And you have heard now that a surety also has rights. He is not only a purse. That is the whole next class. Let us try all this at another branch, in Armori, where the forest begins. Swati at Kathani Commercial Bank keeps the guarantees in a green box. Mister Uikey guaranteed his nephew's loan of five lakh, but his paper says, up to three lakh. The nephew owes everything. What must he pay at the most? Three lakh. Noor says to Swati, my sister's instalments are all paid on time. But I am her surety, so what do I owe you today? Nothing. She has not failed. Ramdas wants the bank to wait six months before it sues him, and his brother signs a guarantee for that. The bank waits. Is there valid consideration? Yes, the waiting. And a trainee writes, the person whose failure is guaranteed is called the surety. What does Swati correct? She writes principal debtor. Five from the paper. One. How many parties does a contract of guarantee have? Three. Two. In which Section is the surety's liability called co-extensive? One hundred and twenty-eight. Three. Is a spoken guarantee valid under our law? Yes. Four. Which contract has a secondary liability: indemnity, or guarantee? Guarantee. Five. For whose benefit must something be done, so that the guarantee has consideration? For the borrower's benefit. Gurunath has sat down, and that is already something. One. The three people and what they are called? Creditor, principal debtor, surety. Second. What does co-extensive mean for the bank? That it may go to the surety at once, for as much as the borrower owes. And the last. How can a bank make its own guarantee invalid? By a lie, or by keeping silent about something important. He writes it on one of his own paint tins, with a small brush. I did not say that he is a good man. I said, if he does not pay, I do. All of it, unless I write a lower number. They need not look for him first. And that I got nothing for it is my own problem. So he pays the six lakh, slowly, over two years. And in our safe there is still a gold chain that Prahlad had pledged for the loan. Who gets that chain now, Prahlad or Gurunath? Keerthana offers him tea. He looks at the cup for a long time. Is that the consideration, he asks."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

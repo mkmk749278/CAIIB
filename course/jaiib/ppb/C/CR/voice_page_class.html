@@ -1,0 +1,150 @@
+<title>CR Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>CR voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/C/CR/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + The heart + The cables + The small room at the door + The cards + Buses, taxis, and one breath + New things + Thieves + Evening (N001–N096)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N096", "text": "Our clerk Thimmaiah has made a vow. For one whole day he will not touch a machine. It is ten past seven in the morning, he has just switched on his phone to see how late it is, and he has already lost. Last time you were asked which machines of a bank you used yesterday, without even noticing it. You paid for tea. You took money. You got a message. There were at least three. Today we walk through that day, and at each machine I ask you something. Old Pampapati comes along. He checks whether we cheat. Every one of these machines asks one big computer in the data centre. So we begin there, at core banking. What does CORE mean in core banking? Centralised Online Real-time Exchange. And before that, when each branch had its own server? Total Branch Automation. Which committee brought the first machines to the counter, and when? The first Rangarajan Committee, nineteen eighty-three. The power fails. Our UPS box under the stairs has two main parts. Which ones? The rectifier and the inverter. For servers you take the online kind, without any gap. Keerthana makes an entry. Who must look at it, before it counts? The checker. Never the same person. A new interest rate for the whole bank. Into which file does it go? The parameter file. A new address goes into the master file. A password proves who I am. What is that called, and what is the word for what I am allowed to do? Authentication, and authorisation. Her entry is checked. Now it must travel to the data centre, first inside the branch, and then across the country. What are the two networks called? LAN, and WAN. On that way it passes three network devices. One sends everything to every computer. One sends it only to the right computer. One finds the way to other networks. What are they called? Hub, switch, router. They live on the first, second and third layer. Which network shape, or topology, do most branches use? The star. And in which topology is every computer connected to every other one? In the mesh. It is the safest, and it costs the most. Which cable is not disturbed by electrical noise from motors? Optical fibre. What do we call the network where only RBI and the banks may come in? INFINET. Its hub is in Hyderabad. And SWIFT, the post office for banks in the whole world. Does it move money too? No. SWIFT carries only messages. Those cables also end at our front door, in the ATM. It has our name on it, but the machine belongs to a company. Is it a brown label ATM, or a white label ATM? Brown Label. A white one carries no bank's name, and a non-bank company owns it. How many free withdrawals do you have at your own bank's machines in a month? And at others in a metro? Five, and three. The ATM is out of cash for eleven hours in a month. What is the penalty? Ten thousand rupees. One machine only accepts cash, two hundred notes at a time, while the other also dispenses notes. What are the two machines called? Bulk Note Acceptor, and cash recycler. And in a shop you can take cash too. How much at once, and with which card is it not allowed? Two thousand rupees. And not with a credit card. Now look at what the customers put into these machines. Among debit, credit, prepaid, and charge cards, which one must be paid in full on the bill date? The charge card. What is the golden square, the chip, good for? It makes a new code each time, so nobody can copy it. Up to which sum can you tap without a PIN? Five thousand rupees. A small wallet, opened with basic details. What is the monthly limit, and what is the maximum balance? Ten thousand, both times. With full KYC, two lakh. Money is gone, and it was a stranger's fault. Within how many working days must you tell the bank, to lose nothing? Three. From January twenty twenty-seven it is five calendar days. A failed ATM withdrawal. Within how many days must the money be back? Within T plus five. After that one hundred rupees a day. A card pays the shop. But how does money go from one bank account to another? By a bus every half hour, by a taxi from two lakh, or in one breath, day and night, up to five lakh. What are the three called? NEFT, RTGS, and IMPS. Which two of them belong to RBI, and not to the NPCI? NEFT and RTGS. How many settlement rounds does UPI have in a day? Twelve. Its limit is one lakh a day, and five lakh for hospitals, fees, taxes and new shares. A voucher for one person and one purpose, that needs no bank account? e-RUPI. Pensions for eleven thousand people, in one file? NACH credit. And one foreign payment system that shows up in the exam: CHAPS belongs to which country? In the United Kingdom. All these ways move the money in our accounts. Now to the newer technologies, and first to digital money. The digital rupee. Whose liability is it, and does it earn interest? RBI's liability, and no interest. It is legal tender. Bitcoin is not. Siri, Alexa, and the voice of our bank. What are they? Chatbots, virtual assistants. They work with artificial intelligence. A notebook that all have, and that nobody can change? A blockchain. And where does the old data go? Into a data warehouse, clean and sorted. The process that brings it in is called ETL. What does it stand for? Extract, transform, load. Who carries Puttamma's data to another bank, and what does he need for it? The account aggregator, and her consent. So much data, and so much money on the move. Of course the thieves come too. An SMS wants your PIN. A voice on the phone wants your PIN. What are the two called? Smishing, and vishing. And if it is aimed at the chairman? Whaling. Ten thousand false visitors block the website. What is the attack called? A distributed denial of service attack. The bank guards three things in its data, C, I, A. What do the letters stand for? Confidentiality, integrity, availability. Who audits the I-T systems of the bank, and to whom does he report? The information systems auditor, to the Audit Committee of the Board. For a digital signature you need a key. Do you sign with the private one, or the public one? The private one. The public one checks it. Suppose the data centre burns. How long can our systems stay down, and how much data can we afford to lose? What are those two short terms? RTO, and RPO. And within how many hours must a bank report a cyber incident to RBI? Six. It is dark. Thimmaiah has counted. Twenty-three machines, and two of them he had never noticed. Pampapati has kept a list too, with a pencil. In my time, he says, there were three machines in this bank. The clock, the fan, and me. He has one last question. All that is so quick now, and so clever. If there is a mistake in it, and nobody has seen it, which machine tells you to be honest? Thimmaiah looks at his phone. It says, you have walked nine thousand steps. It does not say where to."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

@@ -1,6 +1,6 @@
 # C04b · "Reading from the Back: Auditor's Report, Standards, and Tax Audit" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C04b_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 9 / 8, fixed; r2: 9 / 9 / 9.5 / 9.5, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C04b_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 9 / 8, fixed; r2: 9 / 9 / 9.5 / 9.5, fixed · second listen before recording, 27 Dec 2026, r8: 9 / 8 / 9 / 9, mended
 - 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: C2.1, C2.2 (audit reports, accounting standards, legal position). Facts with opened sources: `gemini_ABM_SCRIPT_C04b_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
@@ -199,7 +199,7 @@ N046 · First, undisputed statutory arrears beyond six months signal acute cash-
 
 > 46 G: Answer — "1. Cash-flow stress (statutory arrears > 6 months) · 2. Short-term funds diverted to long-term asset"
 
-N046a · Now what about a borrower who is not a company, such as a trader or partnership firm, must their accounts be audited too? RBI wants the bank to insist on it when the loan is large. The number is in the bank's own policy, and in the papers it is working capital of twenty-five lakh and above.
+N046a · Now what about a borrower who is not a company, such as a trader or partnership firm, must their accounts be audited too? RBI wants the bank to insist on it when the loan is large. The cut-off is in each bank's own policy. In past papers it is working capital of twenty-five lakh rupees and above.
 
 > 1 C: "Borrower not a company: audited accounts for working capital of ₹25 lakh and above (bank policy, asked)"
 
@@ -297,7 +297,7 @@ N069 · Did last year's missed expense slip quietly into this year's profit? Acc
 
 > 69 C: "AS 5 — Net Profit/Loss, Prior Period Items & Policy Changes"
 
-N069a · Side note on three extra numbers that show up in matching questions: Accounting Standard sixteen covers interest on money borrowed for building something. Nineteen is about leases. And twenty is the profit for each share.
+N069a · Side note on three extra numbers that show up in matching questions: Accounting Standard sixteen is Borrowing Costs, the interest on money borrowed for building something. Nineteen is Leases. And twenty is Earnings Per Share, the profit for each share.
 
 > 1 C: "AS 16 Borrowing Costs · AS 19 Leases · AS 20 Earnings Per Share"
 
@@ -485,7 +485,7 @@ N113 · Do not mix it up with a Provision: charging thirty lakh rupees to profit
 
 N114 · Question three. Selvam's field visit uncovers that Bhavanisagar Spices bought packaging cartons worth eighty lakh rupees from a firm owned by Nandakumar's brother at twenty per cent above market price, yet nothing about that transaction appears in the Notes to Accounts. Which Accounting Standard was breached, and why does that matter to Gayathri?
 
-> 114 C: "Case Q3: ₹80L cartons bought from director's brother above market, omitted from Notes → which AS & why?" · H: 7 s
+> 114 C: "Case Q3: ₹80L cartons bought from director's brother above market, omitted from Notes → which AS & why?" · H: 10 s
 
 N115 · Accounting Standard eighteen, Related Party Disclosures, was breached — and Gayathri cares because inflated purchases from a director's relative can quietly siphon cash out of the company before the bank's loan is repaid.
 

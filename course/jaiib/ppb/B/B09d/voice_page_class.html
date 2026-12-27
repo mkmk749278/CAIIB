@@ -1,0 +1,150 @@
+<title>B09d Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B09d voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/B/B09d/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + The big book + When, and what for + The company's own book + When the paper itself must be registered + Telhara, Wan Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N058)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N058", "text": "Keerthana has the telephone at her ear and makes a sign to you: quiet. Another bank here in Hosapete is on the line. The manager says a gentleman with a brown folder is sitting across from him. Is it possible that you have the same one at Kadamba Bank? You thought about that on the way home. If somebody offers one house to two banks, how can the second one know? A telephone call is luck. There must be something better. There is. A big public book, in which every bank writes what it holds as security. It is called CERSAI. The long name is a mouthful: Central Registry of Securitisation Asset Reconstruction and Security Interest of India. You must recognise it, not sing it. Why was it made? Exactly because of such folders. One man, one house, five banks. The registry was set up under the SARFAESI Act, Section twenty, and it has worked since twenty eleven. It is a company of the government, but not for profit. That is a Section eight company. What is written in it? At first people think, only houses. No. Houses and land, goods and machines, and also things that you cannot touch, like book debts or a patent. And who writes into it? Banks, finance companies, housing finance companies, those who buy bad loans, and other secured lenders. Now the point that the exam likes: who is allowed to search CERSAI, only banks, or the general public too? Everybody. You pay a small fee and look. Raghavendra gave us his folder. Who must enter it, he or we? We must, the bank. How fast must we do that? In an older book you find thirty days. That limit was taken out in January twenty twenty. Today the law gives no last day. So can we wait? We can, but it would be foolish. Listen to what the entry gives us. From the day it is in the book, our loan is paid before all others. Before other lenders, and even before the taxes. But only from that day. Whoever sleeps for a month stands a month further back. Now think of a bank that took a mortgage in March and entered it in June. In April came a tax claim against the owner. Would you be calm, if you were that bank? No. Its place counts only from June. And then comes Mrs D'Souza. Her steel mill is a company, and it gives us its machines as security. Is CERSAI enough there? No. For companies there is a second book. It is kept by the Registrar of Companies, the ROC. You heard of it with the loan papers. The company has thirty days to report the charge there. Every charge, on anything it owns, in India or abroad. What is it good for? Whoever buys these machines later cannot say, I did not know. The law treats him as if he had read the book. That is called constructive notice. And when she has paid everything? Then she tells the registrar that too, again within thirty days. It is called the satisfaction of the charge. Which book is for whom? A baker gives his house. A company gives its machines. Tell me for each, one book or two? For the baker, CERSAI. For the company, both. Do not mix this up with the third office, the Sub-Registrar's office, where property deeds are registered. You know it: rights in land of a hundred rupees or more, within four months. Which papers must go there? The sale of a house. And a simple mortgage. Not the mortgage in which somebody only leaves his title deeds with the bank. A gift of a house, and there two witnesses sign as well. And a lease, if it runs from year to year, or for more than one year. For goods, like bricks or tyres, none of this counts. They have a law of their own, the Sale of Goods Act of nineteen thirty. Raghavendra wants to do four things. Rent out a room for eleven months. Give his sister a piece of land. Sell his old scooter. And leave his folder with a bank. Which one needs a registered paper? The gift of the land. Four people in another town need these books. In Telhara they grow cotton and bananas, near the river Wan. Shraddhanand at Wan Commercial Bank has two screens open today. Kokila wants to buy a small house, and she is not from a bank. She would like to know if there is a loan on it. May she search in CERSAI? She may, for a fee. Imran left his title deeds with the bank last week. A colleague says, it is Imran's job to enter this in CERSAI. Is it? No. The bank does it. Sagar Oil Limited gives its oil press as security on the third of August. Until when must the Registrar of Companies know it? Within thirty days, that is by the second of September. And the same company does not pay its taxes. The bank's entry in CERSAI is older than the claim. Who gets the money first? The bank. Five from the paper. One. Why was CERSAI set up? A: to fix interest rates. B: to stop several loans on one property. B. Two. Under which Act? The SARFAESI Act. Three. The old limit of thirty days for CERSAI: does it still stand in the law? No. It was taken out in twenty twenty. Four. A loan of a company is repaid. How many days are there to tell the registrar? Thirty. Five. Which Act is for the transfer of goods? The Sale of Goods Act. The telephone is quiet at last, so three things. One. What can be written in CERSAI: only land, or more? Land, goods, and also things that one cannot touch, like claims and patents. Second. What does the bank win by the entry? It is paid before others, even before the tax. And the last. Which charge goes into two books? That of a company. Raghavendra is a little red in the face. I only wanted to compare the rates, he says. So this is what he tells his sister. If I give my house to one bank, all others can read it. The bank writes it down, and quickly, because the first one in the book is the first one to be paid. A company is written down twice. And when you give me land, dear sister, it needs a registered paper. We have everything now: papers, stamp, charge, two books. And still, one morning, the money does not come. On which day does a good loan become a bad one? Gowri comes out of her cabin and looks at her brother for a long time. Eat your guavas alone, she says."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

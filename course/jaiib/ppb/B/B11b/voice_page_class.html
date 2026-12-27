@@ -1,0 +1,150 @@
+<title>B11b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B11b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/B/B11b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + First the security, then the cover + If the same names come again + How full is the tin? + Out of the books, not out of the mind + Wada, Vaitarna Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N060)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N060", "text": "Maruti has brought a sample. A coir mat lies in front of Gowri's door at Kadamba Bank in Hosapete, and on it is written, welcome. Wipe your shoes, please. He sells such mats to Europe. A buyer did not pay, and so he could not pay us. His loan of eight lakh is doubtful, on the first shelf. The security is worth three. And ECGC, the export insurer, covers seventy-five per cent of the rest. That was your sum for the way home. Did you try it? The secret is the order. Always the same three steps. Step one. Take away the security. Eight minus three is five. That is the unsecured part, the piece in the air. Step two. From this piece ECGC takes over seventy-five per cent. That is three lakh seventy-five thousand. So one lakh twenty-five thousand is left for us. Step three. Now the percentages. For the part that nobody covers, one hundred per cent, one lakh twenty-five thousand. And for the security of three lakh a quarter, seventy-five thousand. Together it is two lakh. Without ECGC it would have been five lakh seventy-five thousand. What ECGC will pay, we need not put aside. But only when the loan is doubtful. In the first box, substandard, we may not take it off. Siddappa has a small welding shop, and he has a cover too, from the credit guarantee fund for small businesses, CGTMSE. For the part that it guarantees, no provision is needed. He owes four lakh. The security is worth one and a half. The fund covers half of what is left. And he is on the second doubtful shelf, where security needs forty per cent. How much do we put aside? Take your time. Four minus one and a half is two and a half. Half of that is covered, so one lakh twenty-five thousand stays. For the security, forty per cent, sixty thousand. Together one lakh eighty-five thousand. And on the third shelf? Then the whole security counts too. One and a half, plus one lakh twenty-five thousand. A short one. The loan is ten lakh, the security eight, and ECGC will pay one lakh. How much hangs in the air at the end? One lakh. Sometimes a bank must hurry. There are directors who can pay and do not want to. RBI keeps a list of such people, the wilful defaulters. Suppose one of a company's directors is on that list more than once. Then even its healthy loan costs us five per cent. And if its loan goes bad, the first box is split into two halves. For six months nothing changes. From the sixth month to one year it jumps. With security from fifteen to twenty-five. Without security from twenty-five to forty. A company like that has a loan with full security, and it has been bad for eight months. What percentage do we put aside? Twenty-five. There is one more extra, and it is a kinder one. After a flood we may restructure a loan, that is, give the borrower new dates. For such a loan we put aside another five per cent. And a country can fall ill too. If a bank has lent much abroad, it also puts money aside for the country itself. That is the country risk. Countries have grades. For the safest ones, A one and A two, it is a quarter per cent. You remember the inspector and his ratios. There is a third one. Of all our bad loans, how much have we already covered from the tin? We divide what we have put aside by the gross NPA. That is the provision coverage ratio. A bank has bad loans of sixty crore, and thirty crore in the tin. What is the ratio? Fifty per cent. The higher, the calmer we sleep. RBI does not prescribe any minimum percentage for it. And it speaks only about bad loans. Not about the interest margin, not about the borrower's own money, not about old machines. At some point Gowri looks at a loan that is ten years old. The tin is full for it, one hundred per cent. Every year it stands in our books and looks ugly. She may take it out of the balance sheet. That is a technical write-off. Is the borrower free now? Many newspapers think so. No. We go on asking him, and his guarantor, and the court case goes on. To give him a present, that would be a waiver. Do not mix the two. And if we write off only a part, may we call the rest a good loan? No. The rest stays as bad as it was. In Wada the rice is white and thin, and the river Vaitarna is not far. Sonali at Vaitarna Commercial Bank has a hard Tuesday. Rauf exports baskets. He owes ten lakh, first shelf, the security is worth four, and ECGC covers half of the rest. How much must she put aside? Four lakh. Six is in the air, three is left for us, and a quarter of the four is one. Mister Vartak's loan is only substandard, and he has an ECGC cover too. Her clerk takes it off already. Is that right? No. Only from the doubtful stage onwards. Jyoti Spinning Limited owes a huge sum, fifteen thousand crore, on the second shelf. Security three thousand, ECGC three thousand. Leave out the zeros and think of fifteen, three and three. What comes out? Ten thousand two hundred crore. Nine thousand for the piece in the air, and twelve hundred for the security. And one written-off borrower writes to her: thank you for the present. What does she answer? That it was no waiver. He still owes the money. Five from the paper. One. What comes off first in a doubtful loan: the security, or the cover of ECGC? The security. Two. In which stage may the ECGC cover be taken off? Doubtful. Three. Provisions divided by gross NPA: what is that? The provision coverage ratio. Four. What does a technical write-off do: end the debt, or clean the balance sheet? It cleans the balance sheet. Five. An unsecured loan, bad for nine months, with a director who is on the list twice. What percentage? Forty. Step on the mat once more, and three things. One. The three steps of the sum, in order? Take off the security, take off the cover, then the per cents. Second. Which loan costs five per cent although it is healthy? The loan to a company whose director is twice on the list of wilful defaulters. And the last. Who still pays after a write-off? The borrower, and his guarantor. Maruti rolls up his papers and counts aloud. First what you hold. Then what others pay. What is left, you put into the tin, all of it. If I am on a bad list twice, the tin gets hungrier. And if you take me out of the book, I still meet you every month. We have talked long enough about loans that are dead or dying. A good doctor comes earlier. What could you see in Siddappa's account thirty days after he missed a payment? And who else should hear of it? Gowri steps over the mat. Too nice for shoes, she says, and hangs it on the wall."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

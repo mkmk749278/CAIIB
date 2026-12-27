@@ -1,0 +1,150 @@
+<title>A24b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A24b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/A/A24b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + What they should have told him already + P-I-O, and a little A before it + Writing the letter + How long may they let him wait? + Suryapet, Musi Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N065)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N065", "text": "You will need your reading glasses this morning. Ningappa's letter is lying on Keerthana's desk in Hosapete, one page, in very large handwriting, and there is a ten-rupee note on it. Where did the money for my road go? That is all he has written. It is enough. You wanted to know where he hands it in, what it costs, and how long they may take. We go with him, step by step. And because our bank also gets such letters, you must know it from the other side of the desk too. Really he should not need to write at all. The Act wants every office to show most things by itself. The lawyers say suo motu, of its own will. First it must keep its papers in order, with a list, so that every file can be found. And step by step it puts them on computers. Then there are seventeen things that it must publish. Who works here, who decides what, what the rules are, and whom to contact. For that it had a hundred and twenty days after the Act was made, and every year it must be updated. When it makes an important new rule for all, it must publish the relevant facts. And if it decides something about you alone, it must tell you why, and you need not write a letter for that. Look at our own board near the door. It has the name of an officer for information, and above him the name of the one to whom you can complain. This officer is called PIO. Public Information Officer. In an office of the Centre he is the CPIO, in a State the SPIO. Every administrative office must have one. For us that is the head office and the regional offices. But Ningappa does not want to travel to the head office. For him there is a second one nearby, in the smaller places. He is the assistant. So APIO means Assistant Public Information Officer. That was asked six times. What does the assistant do? He takes your letter and sends it on. He does not answer it himself. All of them had to be named within a hundred days. The papers in a hundred and twenty, the people in a hundred. Can the officer hide behind a colleague? Suppose he says, I asked him, but he did not send me the file. That does not help. Whoever was asked for help is then treated just like the PIO himself. The letter may be in English or Hindi, or in the language of the place. Kannada is all right. And if Ningappa could not write? Then the officer must write it down for him. It should not be longer than five hundred words. Still, they cannot reject it just because it is longer. Ten rupees go with it. Then every page of a copy costs two rupees. If he wants to sit there and read, the first hour is free. After that it is five rupees for every hour. And somebody who lives below the poverty line, and has a BPL card? He pays nothing at all. Not the ten rupees, and not the copies. Now add it up for Ningappa. The letter, forty pages, and three hours of reading. How much is it? One hundred rupees. Ten, and eighty, and ten for the two hours after the first. And his neighbour Fakira has a BPL card, and he wants the same. What does he pay? Nothing. And if he has sent it to the wrong office? The road belongs to the district, and he wrote to the State. Then they may not send it back to him. They must transfer it to the right office, within five days. This is where most of the exam questions come from, so let us go slowly. The normal time limit is thirty days. But if a life hangs on it, or if somebody has been locked up, nobody can wait for a month. Then it is forty-eight hours. If he gave his letter to the assistant, it needs time on the way. So five days more. What if the paper is about a third party? The building company, for example, has written on it, confidential. Then the company must be asked. The officer writes to it within five days, and it has ten days to answer. And altogether it may take forty days. And the longest time of all. You remember the secret services from the last class. Normally they need not answer. If it is about human rights, they must, and then the time is forty-five days. Let us lay them in a row, from short to long. Forty-eight hours. Thirty days. Thirty-five with the assistant. Forty with a third person. Forty-five for human rights. Now three letters. They arrive on the first of April. Ningappa's goes to the officer himself. Mahantesh gives his to the assistant. And Revamma's son has been in a police cell since last night. When must each of them have an answer? Ningappa by the first of May. Mahantesh by the sixth of May. And Revamma by the third of April. And if they simply say nothing? In the consumer commission silence meant, your complaint is admitted. Here it is the other way round. Silence means a refusal. But he gets something for it. If they are late, then they must give him the information free of cost. Now the other side of the desk, and you decide. We are in Suryapet. Naveen has become the APIO at Musi Commercial Bank, and he is a little proud of it. Anjamma's request came to him on the first of June. His chief says, we have time until the first of July. Is it right? No. Until the sixth. Five days more, because it came through him. Karim cannot write. He just says what he wants. Naveen sends him to a typist outside. Is that allowed? No. The officer must help him. Philomena wrote to the bank, but the paper lies with the State insurance company. Within how many days must it be transferred? In five days. And one letter was answered after fifty days, with a bill for sixty pages. Must the man pay? No. If the office is late, it is free. Give me five from the paper. One. What does APIO mean? Assistant Public Information Officer. Two. Somebody needs a paper from a hospital, and his life depends on it. How long may they take? Forty-eight hours. Three. How many days are added, if the request goes through the assistant? Five. Four. What is the fee for a request? A: ten rupees. B: fifty. C: a hundred. A. Five. Within how many days must a decision be given, if a third party has to be heard? Forty days. The letter is in the envelope. Four things from your head. One. How often must the seventeen things be renewed? Every year. Second. How many days for the papers, and how many for naming the officers, when the Act was new? A hundred and twenty for the papers, a hundred for the people. Third. What does silence mean here? A refusal. And the last. Who pays nothing at all? Somebody with a BPL card. And everybody, if the office is late. Mahantesh reads the envelope aloud to his father, like a poem. Ten rupees and two a page, and the first hour is free. Two days if it is about my life. Thirty days if I go straight to the officer, thirty-five through the assistant, forty if somebody else has to be asked. And if you are silent, I take it as a no. And what if the no comes, asks Ningappa? Whom do I tell? And does the officer who hides my road feel it in his own pocket? He licks the stamp himself. It tastes of glue and of justice, he says, and he laughs for the first time."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

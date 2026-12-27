@@ -1,0 +1,150 @@
+<title>A08b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A08b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/A/A08b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Who wants what from whom? + Two letters, not one + What was there at one o'clock + Whose account is it? + The other envelope (N001–N060)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N060", "text": "You were with us when the old man woke up his account. Come back to the same counter in Hosapete, because now it is one o'clock, and somebody comes in who has no account here at all. He wears a khaki coat, and he puts a folded paper with a round stamp on Keerthana's glass. He is a bailiff, a messenger of the court. The paper is about Govindappa, who repairs tractors on the highway. Stop his money, it says. And at three o'clock his son will come and pay in fifty thousand rupees, because he knows nothing. Do we stop that too? That was your question for the way home. Keep your answer for a moment. First we must understand the paper, because one wrong click here, says Thimmaiah, and we explain it to a judge. What does our bank have to do with it, asks Keerthana. Nothing, at first. Govindappa bought parts from a dealer in Hubballi, for two lakh rupees, and did not pay. The dealer went to court, and he won. Govindappa still does not pay. But the dealer knows that he has money in a bank. So the court writes to the one who holds the money. That is us. Such a paper is called a garnishee order. The strange word means only this: the third one, who holds the money. So the bank is the garnishee. The other two have names as well. Govindappa lost, so he must pay: he is the judgment debtor. The dealer won, so he may collect: he is the judgment creditor. And who can send us such an order? Only a civil court. Not an income tax officer, not a Debts Recovery Tribunal, and not another bank. This has come up again and again in past exams. The rule for it is in the Code of Civil Procedure of nineteen oh eight: Order twenty-one, Rule forty-six. The exam likes to turn the two numbers around. Twenty-one comes first. And which assets can be attached and which cannot? That is listed in Section sixty of the same Code. A workman's tools, for example, may not be taken. A bank balance may. Put the names in place. A carpenter owes money to a timber shop. The shop wins in court, and the court writes to the bank where the carpenter has his savings. Who is the garnishee? And who is the judgment creditor? The bank is the garnishee. The timber shop is the judgment creditor, because it won. On Keerthana's paper there are two words that she has never seen: Order Nisi. She takes the draft book, to send the money to the dealer. Thimmaiah puts his hand on the book. Nisi means unless. The court says: hold this money, unless you can tell us a good reason why not. So it is only the first letter. What do we do on the first letter? We stop the money, at once. We tell Govindappa. And we answer the court. We do not pay anybody. Perhaps we have a reason. Perhaps the money is not his, or he owes it to us. The judge listens to that. Then comes the second letter, the Order Absolute. Now it is final. And now we pay, and we pay into the court, not to the dealer. And if the first letter names no amount? Then we hold everything that is there, until the court tells us the sum. Once a clerk in this branch slept over such an order, says Thimmaiah, and a payment went out of the account by mistake. What do you do then? The bank makes good the loss from its own pocket, and makes sure that this never happens again. A dealer's lawyer stands at the counter with an Order Nisi for thirty thousand rupees. The amount is clear, he says, so give me a draft for it. What does he get? Nothing yet. The money is stopped, and it goes into the court only after the Order Absolute. Now look at the clock, says Gowri. Write down the minute when the bailiff came. Keerthana writes, one zero four. Why the minute? Because the order works like a photograph. It takes what is in the account at that moment, and nothing that comes later. So here is your answer. The son's fifty thousand at three o'clock is not in the picture. It stays free. There is one lakh twenty thousand in the account, and the order says two lakh. So all of it is stopped. May we keep back our minimum balance? No. The court comes before our small rules. And the other way round? If he had three lakh, and the order says two, we stop two. With the third one he may go on working. The picture shows only real money. This morning Govindappa gave us a cheque, and it is still on its way to the other bank. Is that his money? Not yet. So the order does not catch it. He also has an overdraft with us, up to five lakh, and he has not used it. That is not his money. It is only our promise to lend. The order does not catch it. But be careful with the word overdraft. Last week a customer paid him too early, and today this account has a credit balance. Then we owe him something, and that is caught. And money that he only holds for others? He is the treasurer of a temple. That account stays out. How far does such an order reach? If it goes to our Head Office, it reaches Mumbai, Chennai and Kolkata. But an Indian court ends where India ends. The branch in Singapore stays out. Your photograph, please. At eleven o'clock a customer has eighty thousand in savings, a cheque of fifteen thousand on its way, and an unused limit of one lakh. At noon somebody pays in ten thousand more. The order came at eleven, and it is for two lakh. How much do you stop? Eighty thousand, and nothing else. Keerthana types the name, and the computer shows more than one account. Which of them are his? Govindappa Tractor Works, that is one. He owns it alone. In law such a shop and its owner are one and the same person. So it is caught. Then one together with his brother Santosh, Either or Survivor. The order names Govindappa alone. Do we take half? No. We take nothing. The money belongs to both, and nobody has sued the brother. And he is a partner in a rice mill. The firm's money belongs to all partners, so his own debt does not touch it. But suppose the brothers bought the parts together, and the order names both. Then the joint account is caught. And the single account of each brother is caught too. Now the fixed deposit. It is eight lakh rupees. But last year we gave him a loan of five lakh on it, and the deposit is marked: this belongs to the bank first. Here we have a good reason to tell the court. Our right is older than the order. So we take our five lakh first. Suppose the order said six lakh. Eight minus five leaves three. Then the court can get three lakh, and not six. Exactly these figures have come up in past exams. You try it with other figures. A deposit of six lakh, a loan of two lakh on it. The order is for three lakh. How much is stopped? Three lakh. Four would be free, and the court wants only three. You always take the smaller one. Two orders on one day also happen. The first one comes in the morning, and it eats up everything. In the afternoon comes the second. Do we divide? No. The first is first. To the second court we write that nothing is left. Now one last case, where the customer has passed away. On the fifteenth the family tells us that a customer has died. On the seventeenth comes a garnishee order in his name. From the fifteenth it is no longer his account. So the order finds nothing. The bank pays the nominee, who takes it for the heirs. Three accounts, and the order names only Usman. A shop called Usman Cycles, which he owns alone. A savings account with his wife. And the account of a firm where he is one of three partners. Which one do you stop? Only the shop. All this time a second envelope has been lying there, brown, from the income tax office. It is about Rekha, who has a shop for clothes. Keerthana wants to do the same as before. Stop, says Thimmaiah. It looks the same, but it is a different animal. This one needs no court and no lawsuit. The tax law itself gives the officer the power. In the old Income Tax Act it was Section two hundred and twenty-six, and in the exam you will still meet that number. The paper is called an attachment order. And now comes the difference that the examiner loves to ask. The court takes a photograph. The tax office leaves the camera running. What is there today is caught, and what comes in tomorrow is caught too, until the tax is paid. So if it had been a tax paper at one o'clock, the fifty thousand at three o'clock would have been gone. We look at Rekha's account. She has one lakh rupees. She owes us ten thousand from an old loan, and we take that first. The tax office wants sixty-five thousand. What is left? One lakh minus ten is ninety. Minus sixty-five is twenty-five thousand. Now a cheque of hers for twenty thousand comes in. Can we pay it? The minimum balance did not stop the tax office. But it still counts for her own cheques. Ten thousand of her twenty-five thousand must stay. So only fifteen thousand is free, and the cheque goes back. Your sum. The balance is ninety thousand. The bank has an old claim of twenty thousand, and the tax order is for forty thousand. How much is left in the account? Thirty thousand. And who gets this one? Two papers reach a bank at ten o'clock, one from a civil court and one from the tax office. At four o'clock the salary comes into the account. Which paper catches the salary? The tax paper. For the court the photograph was already taken."}]}, {"file": "part_2.mp3", "section": "Stopped, but not dead + Gadag, Malaprabha Commercial Bank + Five questions, the way they come in the paper + From memory (N061–N091)", "turns": [{"speaker": "Teacher", "first": "N061", "last": "N091", "text": "Rekha has come in herself, and she has red eyes. So my savings bring nothing any more? They do, says Gowri. The account is stopped, but the interest goes on as always. And my deposit? It is for three years, and it matures next month. We will ask you for how long you want to renew it. If you do not answer, we renew it for the same time again, for three years. Will they come and open my locker? If a court or an officer with that power orders it, yes. But the bank does not obey every paper blindly. First it checks that the order is genuine and complete. And it tells you. She wipes her face. Nobody has shouted at me here, she says. That is also part of the rules, says Thimmaiah, even if nobody has written it down. Now test yourself, without Thimmaiah beside you. In Gadag, at Malaprabha Commercial Bank, Harish has four such papers on one morning. The first is about Shaheen, who prints wedding cards. She has five thousand rupees in the bank. At three minutes past ten comes an order for six thousand. At three minutes past one comes another one, for three thousand. What does Harish do? He holds the five thousand for the first order. To the second court he writes that nothing is left. The second is about Eknath. He has an overdraft account, and today it shows a credit balance of twenty thousand. And there is a cheque for five thousand, which we sent for collection yesterday. What is caught? The twenty thousand. The cheque is not money yet. The third names two people together, Vimala and her sister. They have a joint account with three lakh, and each has a small account of her own. How many accounts does Harish stop? All three. And the fourth is an old man with forty-five thousand rupees, who died. The family told us on Monday. On Wednesday comes a garnishee order for thirty thousand, and with it comes his nominee. Whom does Harish pay, and how much? The nominee, and the whole forty-five thousand. The order came too late. Five short ones, as the paper asks them. One. A garnishee order is issued under which rule? A: Order forty-six, Rule twenty-one. B: Order twenty-one, Rule forty-six. B. Order twenty-one, Rule forty-six, of the Code of Civil Procedure. Two. On which order must the bank stop payments and tell the customer? A: Order Absolute. B: Order Nisi. B, already on the Order Nisi. Three. A garnishee order comes at one thirty. The balance is one lakh fifty thousand. At three thirty twenty thousand are paid in. What is attached? One lakh fifty thousand. Four. An order without any amount arrives for a man with four lakh rupees. How much is stopped? All four lakh. Five. What is the purpose of an attachment order? A: to close the account. B: to keep the money from being taken out, so that a debt can be paid from it. B. Put your notes away, think of Govindappa, and tell me four things. One. In the court's language, what is he, and what is our bank? The judgment debtor, and the garnishee. Second. After the final order, to whom does the bank pay? Into the court. Third. An order names one brother. What happens to the account of both? Nothing. And the last. An order sent to Head Office: which branches does it not reach? Those outside India. Say it at home in one breath. A court order takes a photograph: only his own money, only what is there at that minute, and only after the bank has taken what it was owed before. First it is held, then it is paid into the court. A tax order leaves the camera on. Two things to think about until we sit here again. A customer brings you a torn five hundred rupee note, and another one that looks fake. Which one do you give back to him, and which one may never leave your hands? The bailiff drinks up his water and folds his bag. In every bank they are afraid of me, he says. Here they gave me a chair."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

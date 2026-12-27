@@ -1,0 +1,150 @@
+<title>B19 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B19 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/B/B19/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + The chalk circle + Who must give how much? + Inside the forty + Of what, exactly? + Balapur Road, Mun Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N065)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N065", "text": "Somebody has painted a large circle on the wall of the lunch room of Kadamba Bank in Hosapete, with chalk, and our manager Gowri stands before it like a teacher. Bring your lunch box and sit on the floor. Anasuya's daughter gets an education loan, and that counts as priority sector. A loan for her brother's wedding does not. At the end of our last class you were asked who decides that, and how much a bank must lend to such people. RBI decides it. And for a bank like ours it is forty rupees of every hundred that we lend. Gowri draws. Of every hundred rupees that people bring us, three must lie with RBI, without interest. That is the cash reserve ratio. Eighteen must lie in cash, gold, or government securities. That is the statutory liquidity ratio. The rest we can lend out. But not only to the borrowers we like best. If every bank chose freely, all the money would go to steel mills, and Nagappa with his two acres of onions would get nothing. So RBI says, a part must go to those who are easily forgotten. That is priority sector lending, PSL. There are eight groups. Farmers. Micro, small and medium enterprises. Exporters. Students. Small houses. Schools and hospitals, which are called social infrastructure. Solar and wind power, that is renewable energy. And others. Each group gets its own rules next time. Today we only look at the targets. These updated rules have been in force since the first of April twenty twenty-five. An onion farmer. A steel mill with a loan of nine hundred crore. A student. Who is not in the circle? The steel mill. Now the large numbers. A commercial bank, forty per cent. A foreign bank with twenty branches or more, the same. Small Finance Banks were made for small borrowers. So they must give more, sixty per cent. In books from before twenty twenty-six it is seventy-five. Urban Cooperative Banks, also sixty. And the Regional Rural Banks, which work right in the villages, seventy-five. That is the highest. With one small limit. For Regional Rural Banks, loans to medium enterprises, social infrastructure, and renewable energy together count only up to fifteen per cent. And a foreign bank with less than twenty branches? Forty too. But it may do most of it with export credit, up to thirty-two. The other eight must be something else. And Non-Banking Financial Companies, the NBFCs? They have no such target at all. Tell me three numbers. The commercial bank, the Small Finance Bank, the Regional Rural Bank? Forty, sixty, seventy-five. Could we fill the forty with students alone? No. Inside the circle Gowri draws smaller circles. Farmers must get eighteen. Of these, ten must go to the really small ones, the small and marginal farmers. Nagappa is one. And fourteen per cent to non-corporate farmers, farmers who are individuals, not companies. These three lie inside each other, like three bowls. Eighteen is the large one, in it is the fourteen, and in that the ten. Do not add them up. Then the smallest workshops, the micro enterprises, seven and a half. And last the weaker sections, twelve. Those are, for example, small farmers, artisans, scheduled castes and tribes, self help groups. The Small Finance Banks and the Urban Cooperative Banks have these same two, seven and a half and twelve. Only for a Regional Rural Bank the weaker sections sub-target is higher, fifteen per cent. Say these numbers once aloud, because they come in every paper. Agriculture, small farmers, micro, weaker sections? Eighteen, ten, seven and a half, twelve. And a foreign bank with fewer than twenty branches, say nineteen? It has none of these smaller circles. Forty per cent of what? Many people say, of all loans. It is a little more exact than that. The name is adjusted net bank credit, ANBC. You will calculate it in the next class. For today, think of it as the loans of the bank, with a few corrections. A bank also has promises like guarantees and letters of credit. These are its off-balance sheet exposures. If their loan-equivalent value, called the credit equivalent, is larger than the ANBC, we take that figure instead. So we have two figures, the ANBC and the credit equivalent. Which one is the base for the targets, the higher or the lower? The higher. Now with numbers. Our bank has an ANBC of one thousand crore. How much must go to the priority sector, how much to agriculture, and how much to micro enterprises? Four hundred, one hundred and eighty, and seventy-five crore. Now help somebody who is new to this. Vikas at Mun Commercial Bank on Balapur Road has two bank reports on his desk, because he once said that he likes numbers. He must check the targets. The first is an Urban Cooperative Bank with an ANBC of four thousand crore. Use a calculator for this one. How many crore is its whole target? Sixty per cent, that is two thousand four hundred crore. And of the same four thousand crore, how much must go to the weaker sections? Twelve per cent, four hundred and eighty crore. And of the four thousand crore, how much to micro enterprises? Seven and a half per cent, three hundred crore. The second one is a foreign bank with eleven branches. It has given thirty-two per cent as export credit, and nothing else. Has it met its priority sector target? No. At least eight per cent of something else is missing. Five from the paper. One. Which bank has the highest target: a commercial bank, a Small Finance Bank, or a Regional Rural Bank? The Regional Rural Bank. Two. What is the sub-target for small and marginal farmers: eight, ten, or twelve? Ten. Three. And for the weaker sections, in a commercial bank? Twelve. Four. What is the whole target of a Small Finance Bank today? Sixty per cent. Five. ANBC is eight hundred crore. How much must a commercial bank lend to agriculture? One hundred and forty-four crore. Wipe the chalk off your hands. Before we finish, three quick recap questions. One. Which eight groups are in the circle? Agriculture and small enterprises. Export and education. Housing and social infrastructure. Renewable energy, and others. Second. The three bowls of agriculture? Eighteen, fourteen, ten. And the last. For which banks is the weaker sections sub-target fifteen per cent? For the Regional Rural Banks. Anasuya has eaten with us, and she tells it to her daughter on the phone. They must give forty of every hundred to people like us. Eighteen of that hundred goes to farmers, and ten to those with a little land. So nobody does you a favour. You are in the circle. But what is this corrected number really? What goes in, and what comes out? And think of a lazy bank, which reaches only thirty-four instead of forty. Must it pay a fine? In the evening the chalk circle is still there. Somebody has drawn two eyes in it, and a moustache."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

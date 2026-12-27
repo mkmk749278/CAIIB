@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build the voice-pages + progress artifact into .cache/voice_artifact/.
 
-Usage: build.py <state.json> [abm|abfm|brbl [<folder that holds course/<paper>>]]
+Usage: build.py <state.json> [abm|abfm|brbl|ppb|rbwm [<folder that holds course/<paper>>]]
   a paper name builds that paper's private page (slugs in PLAYBOOK §9) into .cache/voice_artifact_<paper>/.
   state.json = the live tick state. ALWAYS take it from the live artifact first
   (read index.html of slug 8890be13-c503-4cdf-899c-2307549f769c and copy the JSON
@@ -16,6 +16,8 @@ R = os.path.dirname(os.path.dirname(os.path.dirname(H)))
 OUT = R + '/.cache/voice_artifact'
 MODS = {'abm': ('Statistics', 'Human Resource Management', 'Credit Management', 'Compliance and Governance'),
         'abfm': ('The Management Process', 'Advanced Financial Management', 'Valuation, Mergers and Acquisitions', 'Emerging Business Solutions'),
+        'ppb': ('General Banking Operations', 'Functions of Banks', 'Banking Technology', 'Ethics in Banks'),  # JAIIB Paper 2: course/jaiib/ppb
+        'rbwm': ('Retail Banking', 'Retail Products and Recovery', 'Support Services: Marketing', 'Wealth Management'),  # JAIIB Paper 4
         'brbl': ('Regulations and Compliance', 'Banking Laws, Part A', 'Banking Laws, Part B', 'Commercial and Other Laws')}
 PAPER = (sys.argv[2:3] or [''])[0]
 if PAPER and PAPER not in MODS:
@@ -23,7 +25,7 @@ if PAPER and PAPER not in MODS:
 COURSE = R + '/course/bfm'
 TITLE = 'BFM voice pages: Modules A, B, C and D'
 if PAPER:
-    OUT += '_' + PAPER; COURSE = (sys.argv[3] if len(sys.argv) > 3 else R) + '/course/' + PAPER; TITLE = PAPER.upper() + ' voice pages'
+    OUT += '_' + PAPER; COURSE = (sys.argv[3] if len(sys.argv) > 3 else R) + '/course/' + ('jaiib/' if PAPER in ('ppb', 'rbwm') else '') + PAPER; TITLE = ('JAIIB ' if PAPER in ('ppb', 'rbwm') else '') + PAPER.upper() + ' voice pages'
 WAIT = os.environ.get('WAIT', '').split()  # classes the owner should not record yet
 NAMES = {('abm', 'C01'): 'Credit: Importance, History, Principles'}
 SPECIAL = {'A/A1': 'A01', 'A/A9_incoterms': 'A07', '00_start': '00'}
@@ -74,7 +76,7 @@ def main():
     shutil.copy(H + '/officeros.webp', OUT + '/officeros.webp')
     app = open(H + '/app.js').read().replace('__LESSONS__', json.dumps([l[:3] for l in les])).replace('BFM voice pages: Modules A, B, C and D', TITLE)
     if PAPER:
-        app = app.replace('BFM voice pages and progress', PAPER.upper() + ' voice pages and progress')
+        app = app.replace('BFM voice pages and progress', TITLE + ' and progress')
         for a, b in (("fetch(id+'.json').then(function(r){return r.json()}).then(function(j){cache[id]=j;render()}",
                       "fetch(id[0]+'.json').then(function(r){return r.json()}).then(function(j){for(var q in j)cache[q]=j[q];render()}"),
                      ("var f=el('a','full','Open the full voice page ›');f.href=id+'.html';p.appendChild(f);", ''),

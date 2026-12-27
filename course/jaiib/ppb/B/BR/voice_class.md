@@ -1,0 +1,132 @@
+# Voice parts from `course/jaiib/ppb/B/BR/script_class.md`
+
+One teacher voice. Paste each part into ElevenLabs text to speech and generate it in one go;
+same voice and settings for every part.
+
+## part_1.mp3 · Opening + Before the first rupee + The money that turns + What does it cost him? + What we hold in our hand + Somebody stands beside him + The cough + The hospital + Boxes from far away + For whom the country wants us to lend + In the field + Small and poor + The candle (N001–N119) (1 turns, 8715 chars)
+
+**1. Teacher** (N001–N119)
+```
+It smells of cardamom again. Rudresh, the baker, has brought a cake with one candle on it, because his loan has a birthday today. Take the big piece, you were there from the first day. Before we cut it, we walk once through the whole life of a loan, from the first question to the last rupee. I ask, you answer aloud, and then I say it. You had a task. A stranger wants a loan. What are your first three questions? Mine are these. Who are you? What do you need it for? And from what will you pay it back? The security comes only after that. Now light the candle. Rudresh wants an oven for eight lakh. It works for ten years. Which kind of loan is that? A term loan. It is paid back out of his profit, in instalments. And for flour and sugar, that he uses up each month? Working capital, for example a cash credit. How much may a single customer get at the most, as a share of our tier one capital? Twenty per cent. A whole group, twenty-five. Our bank only promises to pay, and no money goes out. Is that fund based? No. Non-fund based. A guarantee, for example, or a letter of credit. Now the project. A ratio shows whether he can pay instalment and interest out of what he earns. What is it called? The debt service coverage ratio. One and a half to two is good. His projected turnover is two hundred lakh. He is small, so we use the Nayak Committee turnover method. How much does the bank give at the least? Forty lakh, twenty per cent. And he himself must bring five per cent, ten lakh. On the sales of last year, or of next year? Of next year. And up to which limit do we use it? Up to five crore rupees. For larger firms, we use Tandon. Current assets are one hundred, and other liabilities are twenty. How much does the second method give? Fifty-five. Seventy-five per cent of one hundred, less twenty. The stock in his shop is worth ten lakh, but he has not paid two of them yet. The margin is a quarter. What is the drawing power? Six lakh. Eight lakh is really his, and a quarter of that is kept aside as margin. Next, the price of a loan. A home loan at a floating rate, today. On what is it built: on our own costs, or on something outside, like the repo rate? On something outside. And before that, from twenty sixteen on? The MCLR. Before it the base rate, and before that BPLR. He pays late. We take a penal charge. May we add interest on it? No. It is never compounded. One page tells him all costs. What is it called, and how many working days does he have to think? The Key Facts Statement, at least three working days. Now the security. Gold lies in our safe. A car stands before his house. Which one is a pledge, which one a hypothecation? The gold is a pledge, the car is a hypothecation. And his land? A mortgage. The one with the title deeds is the equitable mortgage. Gold worth two lakh rupees. What percentage may we lend on it? Eighty-five per cent. Above two and a half lakh eighty, above five lakh seventy-five. A life insurance policy, or a bill that somebody owes him. How is it transferred to us? By assignment. For debts it is in the Transfer of Property Act. Where do we write down that this house belongs to our loan, so that nobody borrows on it twice? At CERSAI. A charge of a company also goes to the Registrar, within thirty days. Not only things can stand behind a loan, people can too. His uncle says, if he does not pay, I pay. How many people are in this contract, and how many in an indemnity? Three, and two. Must we first go to Rudresh? No. The uncle is liable just as far as he is. Co-extensive. How many years do we have before our loan documents become time-barred in court? Three. If he signs once more in time, it begins again. So far everybody was honest and quick. Now somebody pays late. Forty days. Which step is that? SMA one. Up to thirty days it is zero, up to sixty one, up to ninety two. And after more than ninety days? A non-performing asset, NPA. No more interest is booked, unless he really pays. For how long is it substandard? Up to twelve months. Then it is doubtful. A substandard loan of ten lakh, with good security. How much do we put aside? One and a half lakh, fifteen per cent. Without security it would be twenty-five. And one that has been doubtful for two years, fully secured. Which percentage? Forty. In the first year twenty-five, after the third one hundred. Gross bad loans are five crore, advances one hundred crore. What is the gross ratio? Five per cent. And if the cough does not go away, we turn to recovery laws and tribunals. He does not pay, and his shop is mortgaged to us. We recover without a court. Which Act, and how many days in the notice? The SARFAESI Act, sixty days. Not for farm land. And not below one lakh rupees. If he thinks that our action is wrong, where does he go, and within how many days? To the Debts Recovery Tribunal, within forty-five. And what about us? From what minimum amount can a bank go there? From twenty lakh rupees. A company cannot pay its dues. Which law applies, and from what minimum amount? The Insolvency and Bankruptcy Code. One crore. And small cases up to twenty lakh, with a cup of tea and no court fee. Where do they go? The Lok Adalat. What it says, is final. Back to healthy customers, and to trade. Siraj buys dates in Basra, which bank document makes two strangers trust each other? The letter of credit. The bank deals with papers, not with goods. He buys for three hundred and sixty lakh a year, and one letter runs for ninety days. What should his limit be? Ninety lakh. Four rounds in a year. A letter that gives money before the ship leaves, and also for storage. Red clause, or green clause? Green. A guarantee, or a letter of credit. Which one pays only if something goes wrong? The guarantee. Next, the loans that the country wants from us. Of our loans, how much must go to the priority sector? Forty per cent. Regional rural banks seventy-five, small finance banks sixty. And within it, for farming? Eighteen. Ten of these for small and marginal farmers. Forty per cent of what? Of the adjusted net bank credit. Or of the off-balance exposures, if they are higher. Net bank credit is nine hundred crore. The bank holds non-S-L-R bonds till maturity for one hundred, and has issued infrastructure bonds for fifty. What is the ANBC? Nine hundred and fifty crore. The first is added, the second is taken away. The farmer comes first there. Nagappa gets a Kisan Credit Card. His crop costs one lakh by the scale of finance. We add ten per cent for the house, and twenty for repairs. What is the limit in the first year, without the insurance? One lakh thirty thousand. And how much does it grow each year? By ten per cent. He insures his Kharif paddy crop. What percentage of the sum insured does he pay himself? Two per cent. For the winter crops, the rabi, one and a half, and for commercial crops five. If he pays back in time, what does his crop loan of three lakh cost him in a year? Four per cent. And after the farmer, the small firms and the poor households. Machines for twenty crore, sales of ninety crore. Micro, small or medium? Small. Up to twenty-five and one hundred. How many days may a buyer take at the most, before he pays a small firm? Forty-five. After that he pays three times the Bank Rate. On TReDS bills are sold. If the buyer fails, may the bank come back to the seller? No, never. For small collateral-free loans, the CGTMSE trust gives a guarantee. How much of the loss does it cover for a woman? Ninety per cent. In general seventy-five. MUDRA. What is the smallest category called, and what is its loan limit? Shishu, up to fifty thousand rupees. Which body leads the PMEGP in the whole country? The Khadi and Village Industries Commission. Women under a tamarind tree. How many may be in one group? Ten to twenty. In the hills five are enough. And how much comes into their revolving fund? Twenty to thirty thousand rupees. And finally, an NBFC, a finance company. Which three things can it not give you that a bank can? A savings account, its own cheques, and deposit insurance. Blow out the candle now. If any part of this loan journey felt unclear, go back and revise only that lesson. First ask, then count, then agree on the price. Hold something in the hand, write it down, and watch. And if it coughs, act early. Rudresh has paid his last instalment this morning. He gets his papers back, and a letter that he owes us nothing. He has framed it, next to the picture of the first oven. And then somebody asks something quite simple. All this, every rupee and every signature, where is it really? In the cupboard? In the computer? And if the power fails? The cake is gone. Our clerk Thimmaiah calls it a loss asset, fully written off.
+```
+
+## Line order (for the edit)
+- N001: It smells of cardamom again. Rudresh, the baker, has brought a cake wi
+- N002: Before we cut it, we walk once through the whole life of a loan, from 
+- N003: You had a task. A stranger wants a loan. What are your first three que
+- N004: Mine are these. Who are you? What do you need it for? And from what wi
+- N005: Now light the candle.
+- N006: Rudresh wants an oven for eight lakh. It works for ten years. Which ki
+- N007: A term loan. It is paid back out of his profit, in instalments.
+- N008: And for flour and sugar, that he uses up each month?
+- N009: Working capital, for example a cash credit.
+- N010: How much may a single customer get at the most, as a share of our tier
+- N011: Twenty per cent. A whole group, twenty-five.
+- N012: Our bank only promises to pay, and no money goes out. Is that fund bas
+- N013: No. Non-fund based. A guarantee, for example, or a letter of credit.
+- N014: Now the project. A ratio shows whether he can pay instalment and inter
+- N015: The debt service coverage ratio. One and a half to two is good.
+- N016: His projected turnover is two hundred lakh. He is small, so we use the
+- N017: Forty lakh, twenty per cent. And he himself must bring five per cent, 
+- N018: On the sales of last year, or of next year?
+- N019: Of next year.
+- N020: And up to which limit do we use it?
+- N021: Up to five crore rupees.
+- N022: For larger firms, we use Tandon. Current assets are one hundred, and o
+- N023: Fifty-five. Seventy-five per cent of one hundred, less twenty.
+- N024: The stock in his shop is worth ten lakh, but he has not paid two of th
+- N025: Six lakh. Eight lakh is really his, and a quarter of that is kept asid
+- N026: Next, the price of a loan. A home loan at a floating rate, today. On w
+- N027: On something outside.
+- N028: And before that, from twenty sixteen on?
+- N029: The MCLR. Before it the base rate, and before that BPLR.
+- N030: He pays late. We take a penal charge. May we add interest on it?
+- N031: No. It is never compounded.
+- N032: One page tells him all costs. What is it called, and how many working 
+- N033: The Key Facts Statement, at least three working days.
+- N034: Now the security. Gold lies in our safe. A car stands before his house
+- N035: The gold is a pledge, the car is a hypothecation.
+- N036: And his land?
+- N037: A mortgage. The one with the title deeds is the equitable mortgage.
+- N038: Gold worth two lakh rupees. What percentage may we lend on it?
+- N039: Eighty-five per cent. Above two and a half lakh eighty, above five lak
+- N040: A life insurance policy, or a bill that somebody owes him. How is it t
+- N041: By assignment. For debts it is in the Transfer of Property Act.
+- N042: Where do we write down that this house belongs to our loan, so that no
+- N043: At CERSAI. A charge of a company also goes to the Registrar, within th
+- N044: Not only things can stand behind a loan, people can too. His uncle say
+- N045: Three, and two.
+- N046: Must we first go to Rudresh?
+- N047: No. The uncle is liable just as far as he is. Co-extensive.
+- N048: How many years do we have before our loan documents become time-barred
+- N049: Three. If he signs once more in time, it begins again.
+- N050: So far everybody was honest and quick. Now somebody pays late. Forty d
+- N051: SMA one. Up to thirty days it is zero, up to sixty one, up to ninety t
+- N052: And after more than ninety days?
+- N053: A non-performing asset, NPA. No more interest is booked, unless he rea
+- N054: For how long is it substandard?
+- N055: Up to twelve months. Then it is doubtful.
+- N056: A substandard loan of ten lakh, with good security. How much do we put
+- N057: One and a half lakh, fifteen per cent. Without security it would be tw
+- N058: And one that has been doubtful for two years, fully secured. Which per
+- N059: Forty. In the first year twenty-five, after the third one hundred.
+- N060: Gross bad loans are five crore, advances one hundred crore. What is th
+- N061: Five per cent.
+- N062: And if the cough does not go away, we turn to recovery laws and tribun
+- N063: The SARFAESI Act, sixty days.
+- N064: Not for farm land. And not below one lakh rupees.
+- N065: If he thinks that our action is wrong, where does he go, and within ho
+- N066: To the Debts Recovery Tribunal, within forty-five.
+- N067: And what about us? From what minimum amount can a bank go there?
+- N068: From twenty lakh rupees.
+- N069: A company cannot pay its dues. Which law applies, and from what minimu
+- N070: The Insolvency and Bankruptcy Code. One crore.
+- N071: And small cases up to twenty lakh, with a cup of tea and no court fee.
+- N072: The Lok Adalat. What it says, is final.
+- N073: Back to healthy customers, and to trade. Siraj buys dates in Basra, wh
+- N074: The letter of credit. The bank deals with papers, not with goods.
+- N075: He buys for three hundred and sixty lakh a year, and one letter runs f
+- N076: Ninety lakh. Four rounds in a year.
+- N077: A letter that gives money before the ship leaves, and also for storage
+- N078: Green.
+- N079: A guarantee, or a letter of credit. Which one pays only if something g
+- N080: The guarantee.
+- N081: Next, the loans that the country wants from us. Of our loans, how much
+- N082: Forty per cent. Regional rural banks seventy-five, small finance banks
+- N083: And within it, for farming?
+- N084: Eighteen. Ten of these for small and marginal farmers.
+- N085: Forty per cent of what?
+- N086: Of the adjusted net bank credit. Or of the off-balance exposures, if t
+- N087: Net bank credit is nine hundred crore. The bank holds non-S-L-R bonds 
+- N088: Nine hundred and fifty crore. The first is added, the second is taken 
+- N089: The farmer comes first there. Nagappa gets a Kisan Credit Card. His cr
+- N090: One lakh thirty thousand.
+- N091: And how much does it grow each year?
+- N092: By ten per cent.
+- N093: He insures his Kharif paddy crop. What percentage of the sum insured d
+- N094: Two per cent. For the winter crops, the rabi, one and a half, and for 
+- N095: If he pays back in time, what does his crop loan of three lakh cost hi
+- N096: Four per cent.
+- N097: And after the farmer, the small firms and the poor households. Machine
+- N098: Small. Up to twenty-five and one hundred.
+- N099: How many days may a buyer take at the most, before he pays a small fir
+- N100: Forty-five. After that he pays three times the Bank Rate.
+- N101: On TReDS bills are sold. If the buyer fails, may the bank come back to
+- N102: No, never.
+- N103: For small collateral-free loans, the CGTMSE trust gives a guarantee. H
+- N104: Ninety per cent. In general seventy-five.
+- N105: MUDRA. What is the smallest category called, and what is its loan limi
+- N106: Shishu, up to fifty thousand rupees.
+- N107: Which body leads the PMEGP in the whole country?
+- N108: The Khadi and Village Industries Commission.
+- N109: Women under a tamarind tree. How many may be in one group?
+- N110: Ten to twenty. In the hills five are enough.
+- N111: And how much comes into their revolving fund?
+- N112: Twenty to thirty thousand rupees.
+- N113: And finally, an NBFC, a finance company. Which three things can it not
+- N114: A savings account, its own cheques, and deposit insurance.
+- N115: Blow out the candle now. If any part of this loan journey felt unclear
+- N116: First ask, then count, then agree on the price. Hold something in the 
+- N117: Rudresh has paid his last instalment this morning. He gets his papers 
+- N118: And then somebody asks something quite simple. All this, every rupee a
+- N119: The cake is gone. Our clerk Thimmaiah calls it a loss asset, fully wri

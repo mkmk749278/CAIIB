@@ -1,0 +1,150 @@
+<title>B26 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B26 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/B/B26/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + What is this group? + How many, and who + Five habits + The first loan from the bank + Why do banks like them? + Pulgaon, Bor Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N082)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N082", "text": "The new woman under the tamarind tree is called Yellamma, and she has not touched her tea. Keep your voice low, she is counting heads. Eleven, twelve, and with me, thirteen. Can we have this many members? That was one of the questions you took home. You may. And Kariyamma will tell you everything, because she has kept the notebook for nine years. Yellamma knows only the moneylender. He gives her one thousand, and she brings back one thousand two hundred after a month. Here it is different. Each of us puts fifty rupees into the box, every week. When one of us needs money, she borrows it from the box. That is a self help group, an SHG. A small group of poor people, who come together of their own will, save, and lend to each other. They know each other, from the well and from the field. So they need no papers. Everybody sees who works, and who drinks. Saving, lending, a small insurance, all in very small sums. The big word for it is micro-finance. It is more than only a small loan. Small loans alone are called micro-credit. And who may give them? Banks, small finance banks, NBFCs. But not a payments bank. You know why. It may not lend at all. What does such a group do first: does it borrow, or does it save? It saves. Let us count. Normally a group has from ten to twenty members. The paper has asked for this thirty-nine times, more than for anything else in this lesson. Why not thirty? Because above twenty the law wants a group to be registered, like a company. Up to twenty it can stay simply a group. And why not five? Usually it is too few. But in the hills, in a desert, or in far tribal villages five are enough. The same is true for a group with disabled persons. Must it be registered at all, asks Yellamma? I cannot read well. No. A group with a notebook is enough. It can open a savings account at our bank, registered or not. From each family only one woman may come in. Otherwise it is a family, and not a group. And they should all be poor, below the poverty line. But villages are not so simple. The wife of the barber has a little more, and she is everybody's friend. So you may let in some who are just above the line. Normally up to twenty per cent. In an exceptional case, up to thirty. But they may not hold the key. No office for them, not leader, not treasurer. A group has twenty members. How many of them may normally be from above the poverty line, and how many in an exceptional case? Four, and six. In a far village in the hills there are seven women, and the paper says, too few. Is that right? No. There five are enough. Now Kariyamma holds up her hand and counts on her fingers. Each finger is a habit. If one is missing, the hand cannot hold anything. The thumb. We meet regularly. Next, we save regularly. The middle one. We lend to each other regularly, the money should not sleep. The fourth. We pay back on time. And the little one. Our books are up to date. The National Rural Livelihoods Mission calls them the Panchasutras, the five threads. Meetings, savings, inter-loaning, repayment. Which finger did I leave out? The books, up to date. The box is small. One day somebody wants to buy a buffalo. Then the bank must come in. But when? Not at once. The group must have been active for six months at the least. Now be careful, here many go wrong. From which day do we count? Not from the day when they opened the account with us. We count from the first page of their notebook. And for a group that had stopped and has been revived, three months is enough. Then we look at the five fingers, and we give marks. NABARD has made a list for it. That is grading. And how much do we give? That depends on what they have saved. The ratio of savings to loan goes from one to one, up to one to four. So, up to four times what they have saved. If a group is old and good, the bank may give even more than four times. Kariyamma's group had saved thirty thousand rupees when it came to us for the first time. What is the maximum it could get under the normal limit? One lakh twenty thousand. And the interest? For this the bank decides itself. RBI does not fix it. A group has kept books since January. In May it opened an account with us. Now it is August. Can it have a loan? Yes. From January to August there are more than six months. The day of the account does not matter. Our clerk Thimmaiah was against it in the beginning. Loans without security, to people without land? Then he saw the figures of NABARD. Almost everybody pays back, close to one hundred per cent. Why? Because it is not the bank that asks. The neighbour asks, on the way to the well. And we have less work. One account, one loan, one visit, and twelve families are served. And they need not say that it is for a buffalo. It may be for a wedding, or for the school. Or to pay off the moneylender. Livelihood, household needs, and paying off old debt, meeting all three together is called total financial inclusion. It began small. In nineteen ninety-one, ninety-two, NABARD tried it with five hundred groups. This is the SHG Bank Linkage Programme. Today, out of every hundred such groups, about eighty-five are women-only groups. And for us, these loans count under priority sector, in whichever category their purpose fits. Yellamma wants to pay back the moneylender with a loan from the group. Is that allowed, or must it be a business? It is allowed. Now some practice. Another village tree, another notebook. In Pulgaon, Tanuja of Bor Commercial Bank has two groups before her desk, and one of them has brought its goat. Shantabai's group has twenty-three women, and they want to stay together without any papers. Can they? No. An unregistered group may have twenty at the most. Radhabai wants to come in with her daughter-in-law. They cook on one stove. What does Tanuja say? Only one of them. A third group had stopped meeting. For four months it has been active again. Tanuja's colleague says, six months. Is he right? No. For a revived group three months are enough. A group has saved forty-five thousand. What is the maximum it can get under the normal ratio? One lakh eighty thousand. Five from the paper. One. How many members does a self help group normally have? Ten to twenty. Two. Must such a group be registered as a cooperative, or may it stay unregistered? It may stay unregistered. Three. What is the normal ratio of savings to loan? One to one, up to one to four. Four. Which bank does not give micro-credit? A payments bank. Five. May a member from above the poverty line be the treasurer? No. The tea has gone cold, so let us quickly revise three things from memory. One. What are the five Panchasutras, your five fingers? Meet, save, lend to each other, pay back in time, keep the books. Second. After how many months does the first loan come, and how many for a revived group? Six, and three. And the last. Why do almost all of them pay back? Because the neighbours watch each other. Yellamma puts fifty rupees into the box, and says what she has understood. We are ten to twenty, one from each house. We save first. After six months with a good notebook the bank gives up to four times of that. And nobody asks for a paper about my hut. They ask Kariyamma about me. But this was only the first loan. The box is nine years old, and now they want a mill, together with the mission. How much can they get then, and for how long? And what if the husband of one of them owes us money? Yellamma drinks the cold tea in one go. It has been paid for, she says. By me too, now."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

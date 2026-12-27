@@ -1,0 +1,150 @@
+<title>A22 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A22 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/A/A22/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + An old law gets a new coat + Is Bhaskara a consumer? + A thing is defective, a service is deficient + Tricks of the trade + Six rights + Srikakulam, Vamsadhara Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N079)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N079", "text": "Bang. That was the sewing machine. Bhaskara has put it on the floor of Kadamba Bank in Hosapete, right in front of your feet. Bought on Monday, eighteen thousand rupees, and on Saturday it was dead. The seller laughed at him. You took his question home. Is there a law for people who buy something? There is. The Consumer Protection Act of twenty nineteen. And it is not only for sewing machines. It is for us too, because a bank also sells something. There was one before it, from nineteen eighty-six. A good law, but nobody had a telephone in his pocket then, and nobody bought shoes on it. The new one is Act number thirty-five of twenty nineteen. The President signed it on the ninth of August that year, and most of it has been in force since July twenty twenty. What is new in it? Five things, and every one of them is an answer to something that annoyed people. They buy on the internet: now it is covered. They were hurt by bad goods: now somebody is liable. They signed one-sided contracts with cruel small print: now an unfair contract can be thrown out. They had to travel to file a complaint: now there is e-filing, by computer. And anyone who wants to avoid a long fight can sit down with a third person and settle it. That is mediation. Besides these there is a new office that watches over all buyers together, the Central Consumer Protection Authority. We visit it next time. The Act covers all goods and all services, unless the government takes one out. And it does not push other laws away. It stands beside them. And where does it work? When it was written, Jammu and Kashmir was left out. That exception fell away in the same year, so today it is the whole of India. The paper once gave three sentences. A, it covers false advertising and product liability. B, it protects against unfair practices. C, it is only for things from a shop in the street, not for the internet. Which one is wrong? C. The internet is in. Now the most important word. The law protects a consumer. Who is that? Somebody who buys a thing, or hires a service, and pays for it. Paid already, half paid, or only promised. All of it counts. Someone who buys goods to sell them again is not a consumer. The seller of the machine was not one, when he bought fifty of them. Nor is someone who buys goods for a commercial business. A factory with forty machines is not a consumer. Then I am lost, says Bhaskara. I sew for money. Wait. What do you think, is he a consumer? He is. He sits at the machine himself. The law calls it earning a livelihood by self-employment. The law has kept a little door open for such people. And if he had ten workers, and he only counted the money? Then the door would be shut. What about somebody who did not pay at all? Listen to a story about a cake. Asha buys it and gives it to Bindu. Bindu eats it with her friend Celine, and Celine bites on a nail. Who may complain? All three of them. Asha paid. The others used it with her consent, and that is enough. And a guest slips on the wet floor of a restaurant. He came to eat, not to buy a floor. But he paid for a service, and a safe floor belongs to it. So he is a consumer too. Now somebody who paid nothing, and nobody paid for him. A patient in a free government hospital. For services free of charge the Act does not work. And also not for somebody whom you employ yourself. Your cook, your driver. That is a contract of personal service. And a bank? The Act names it. Banking and insurance, transport and telephone, all that is service. Two words look like twins, and the exam loves to change them. Defect and deficiency. A defect sits in a thing. The needle bends, the milk is thin, the cloth is two metres short. A deficiency sits in a service. The bank is late with your cheque, or it knows something and does not tell you. Sort these for me. A pressure cooker whose lid flies off. A bank that sent the draft three weeks late. An old tin of medicine without strength. What is wrong with each, a defect or a deficiency? Defect, deficiency, defect. The seller did something else, says Bhaskara. He wrote new on it. But under the paint there was an older name. That is an unfair trade practice. Somebody uses a lie or a trick, so that you buy. Old sold as new. A false copy with a famous name. A miracle cure without any test. There are quieter ones as well. He gives you no bill. Or he tells others what you told him in confidence. For a bank clerk that is a good reason to be silent. And then there is a second kind, the restrictive trade practice. Here nobody lies, but your hands are tied. You want the gas cooker, and you only get it if you also buy the lighter and the pan. Or somebody holds back his rice, so that the price goes up for all. How do you keep them apart? Unfair, he deceives you. Restrictive, he ties you. A clerk says, you get the home loan only if you buy this insurance from us. Which of the two is it? Restrictive. You are tied to something that you did not want. In RBI's Charter of Customer Rights you had five rights, one for each finger. The law for buyers has six. So we need the second hand. Follow Bhaskara through the shop. Before all else, the machine must not hurt him. That is safety. Then he looks at the label, and there must be the truth on it. The right to be informed. He goes to the next shop and compares. The right to choose, at competitive prices. Something is broken, and he opens his mouth. The right to be heard. Then he wants it made good. The right to seek redress. And if he knows all that, he has the last one already. The right to consumer awareness. Now the trap. Safety, choice, information, fair competition. Which of the four is not in the list? Fair competition. It sounds beautiful, but it is no consumer right in this Act. Down to the coast, to Srikakulam. Swathi at Vamsadhara Commercial Bank knows the Act better than her manager does. Appalaraju buys two hundred fans for his shop, and thirty of them do not turn. Is he a consumer? No. He wanted to sell them on. Noor bought a taxi, and he drives it himself. It is his only income. The engine was bad from the beginning. Is he one? Yes. He earns his livelihood by self-employment. Durga ordered a phone on the internet. The seller says, this law is for shops only. Is he right? No. And Swathi's own bank forgot to stop a cheque, although the customer had asked for it in time. Is it a defect or a deficiency? Deficiency. It was a service. Five from the paper, while he repairs the needle. One. Which older law went away when this one came? The Consumer Protection Act of nineteen eighty-six. Two. How many consumer rights does the Act name? Six. Three. Defect is used for: A, goods. B, services. Which one? A, goods. Four. Which of these is outside the Act? A: a paid bus ride. B: a free service. C: an online order. B, the free service. Five. The buyer gave the goods to his sister, and she uses them. May she complain? Yes. The needle is straight again, but the motor is still dead. So, four from your head. One. Which two kinds of buyers are not consumers? The one who buys to sell on, and the one who buys for a business. Second. And who is a consumer, although he earns money with the thing? Somebody who lives from his own work with it. Third. You get the cooker only together with the pan. What is it called? A restrictive trade practice. And the last. Say the six rights. Safety, information, choice, to be heard, redress, and awareness. Bhaskara packs his machine into the cloth again, and with every corner he says one line. I paid, so I am a consumer, and I live from my own hands. The thing has a defect, a bank would have a deficiency. Old sold as new is unfair. And I have six rights, one more than fingers. Now a question for you. This seller has sold the same bad machine to three hundred people, and each of them would have to fight alone. Is there somebody who can stop him for all three hundred at once? And where does Bhaskara himself go with his eighteen thousand? He lifts the machine onto his shoulder. It is heavier than yesterday, he says, but I am lighter."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

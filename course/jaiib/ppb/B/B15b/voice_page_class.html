@@ -1,0 +1,150 @@
+<title>B15b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B15b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/B/B15b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Who is who? + Two families + When the letter comes + Before we give our word + The machine that is paid in five years + Not the same as a letter of credit + Arvi, Dham Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N076)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N076", "text": "A cardboard bridge blocks the counter of Kadamba Bank in Hosapete, with a toy bus on it. Yamunappa built it himself. Lift it a little, please, so that Keerthana can see you. He wants to build the real one. The State says, we do not know you, bring us a promise from your bank. You were asked what we should write into it, and what never. We write a fixed sum and a last day. And we never write an open promise, without an end. Such a promise is a bank guarantee. There are three in it again. Yamunappa is the one for whom we promise. The State is the one who may ask for the money, the beneficiary. And who is the surety? Now it is the bank itself. So between the bank and Yamunappa it is like the surety and the borrower in the last class. If we pay, he owes us the money. To be sure, he signs that for us, in a counter-guarantee. On the day of the promise no rupee moves. That is why it is a non-fund based business. In a bank guarantee, who is the surety, who is the principal debtor, and who is the creditor? The bank, the customer, and the beneficiary. What does the State fear? That he takes the first money and runs. Or that he pulls back his offer, so it wants earnest money. All that is about money. So it is a financial guarantee. Or it fears that the bridge has cracks, or is never finished. That is about work. So it is a performance guarantee. In the paper there is often a list. Earnest money, customs duty, a tax that is still in dispute, instalments for a machine. All of them are about money, so they are financial. Only the shipping guarantee stands apart in that list. The ship was faster than the papers, and we promise the shipping company that the right papers will follow. And if the bridge has cracks, will Gowri come with a bucket of cement? No. In both families the bank does only one thing. It pays money. Three promises. That an offer is serious. That a pump works for two years. That the customs office gets its duty. Which one is a performance guarantee? The pump. A year later the State writes: the bridge is late, pay us. This is called invocation. Yamunappa runs in, red in the face. Do not pay, he says. The river was high, they are wrong. What does Gowri do? She pays. Without asking who is right. The law books say, without demur. Why so hard? Because our promise has nothing to do with the bridge. It is a contract of its own, between the bank and the State. If we began to discuss the river, nobody would ever trust the word of a bank again. Only one paper in the world can stop her. An order from a court. And courts give it rarely. If there is a clear, heavy fraud, or if somebody would suffer a harm that can never be repaired. Still she reads the letter carefully. Did the right person sign it? Is the date not over? Is the sum not higher than what we promised? A buyer calls his bank. Do not pay, the goods are bad. The seller's demand is in order and in time. What does the bank do? It pays. And afterwards? If he cannot give us the money at once, it becomes a loan. And you know from the borewells, it counts with his other loans, also for NPA. So we are as careful as with a loan. We look at him, and at his bridges. He puts some cash aside with us, the margin, and he pays a commission. The bank itself sets a limit for all its promises together. For small banks, like the cooperative and the Regional Rural Banks, RBI sets it: guarantees up to five per cent of their total assets, and unsecured guarantees up to one and a quarter per cent. And the promise counts in the limit for one customer. Loans and guarantees together, at most twenty per cent of the bank's best capital, tier one. A bank has one thousand crore of tier one. One customer has loans of one hundred and twenty crore, and guarantees of fifty. How much room is left for him? Thirty crore. The limit is two hundred, and one hundred and seventy are used. Today many guarantees are not on paper at all. They are electronic bank guarantees. They travel from computer to computer, and nobody can forge a stamp. Thimmaiah finds an old draft in a drawer. It says: we promise to pay the State, whatever is needed, at any time. Two things are missing in it. Which ones? The sum, and the last day. Sandhya has a printing press, and she wants a new machine from Germany, forty lakh. She can pay a quarter now, and the rest in five years, a part each year. The German maker says, gladly, but I do not know you. If your bank promises me every instalment, I send it. That is a deferred payment guarantee, a DPG. Deferred means later. It belongs to the financial family. And we look at her as if we had given her a term loan, because the danger is the same. How does it work in practice? The maker writes a bill for every instalment. She accepts each of them. And the bank signs beside her, that is co-acceptance. Whoever co-accepts a bill says, if she does not pay on the day, I do. So Gowri signs only for real goods, and she checks that they have really arrived. A firm imports a machine for four lakh dollars. Fifteen per cent now, ten when the papers come, and seventy-five in five equal parts, one each year. Which guarantee does the seller want? A deferred payment guarantee. And how many dollars is one yearly part? Sixty thousand. Yamunappa's cousin imports dates, and he always talks about his letter of credit. Is that the same thing? Listen to the difference. In a letter of credit the bank pays when all goes well. The goods are shipped, the papers are right, the bank pays. In a guarantee the bank pays when something goes wrong. If all goes well, the paper goes back into the drawer. And for the letter of credit the whole world has one rule book, the UCP six hundred. For our guarantee it is the Contract Act and RBI. A bank has given two papers. For one of them it hopes that it never has to pay. Which one is that? The guarantee. Now the same questions at another branch, in Arvi, among orange trees. At Dham Commercial Bank Girish has a stamp that is bigger than his hand. Mrs Raut supplies beds to a hospital. The hospital wants a promise that nothing on the beds breaks for three years. Which guarantee is it? A performance guarantee. Mustafa's guarantee ended on the thirtieth of June, and there is no other claim period in it. The demand comes on the ninth of July. Must Girish pay? No. It came too late. Sharma Tools shouts, the buyer is a liar, and I go to court tomorrow. Today there is no order. The demand is correct. What does Girish do today? He pays. And the bank paid twelve lakh for Sharma Tools, who has only four in his account. What is the rest? A loan of eight lakh. Five from the paper. One. What is the bank in a bank guarantee: surety, or creditor? Surety. Two. What alone can stop the bank from paying a correct demand? A court order. Three. A guarantee for earnest money: financial or performance? Financial. Four. For what does one use a deferred payment guarantee? For machines that are paid in instalments. Five. Which one pays only if somebody fails: the letter of credit, or the guarantee? The guarantee. Hold the toy bus while Yamunappa packs, and three things. One. What must be written in every bank guarantee? Two things. A sum, and a last day. Second. Why does the bank not ask who is right? Because its promise is a contract of its own. And the last. How do we look at somebody who wants a deferred payment guarantee? Like somebody who wants a term loan. Yamunappa explains it to his little son, with the bus in his hand. If my bridge falls down, the bank does not build. It pays. It pays at once, even if I shout. Then I owe the bank. So I had better build well. And the lady with the machine has five promises, one for each year. His cousin with the dates has heard the end of it. So my bank pays when the papers are right, he says. But what if the papers are right, and the boxes are full of sand? The cardboard bridge stays with us until Monday. Nobody may put a teacup on it. No performance guarantee, says Thimmaiah."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

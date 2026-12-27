@@ -1,0 +1,150 @@
+<title>C03 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C03 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/C/C03/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Two families + Three cables + Through the air + Who may speak, and when + Many on one line + Sengaon, Kayadhu Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N076)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N076", "text": "Hold on to the seat, the last six kilometres are not a road. The jeep of Kadamba Bank climbs over the hills, and behind the hills there is our smallest branch. One room, one officer, and a goat. No cable goes there. And yet Hemlatha, who works there alone, sees every account of the bank on her screen. You were asked how. Look up. On the roof there is a white dish, and it looks at the sky. There are only two families of transmission media, two ways for a signal to travel. In the first it is led along something that you can touch. A wire, a glass thread. Those are guided media. Medium only means the way on which a signal travels. In the second it flies free. Those are unguided media. A glass thread in the ground, and radio waves. Which one is unguided? The radio waves. Praveen has come with us, and he has three pieces of cable in his bag. You know the first one. Two copper wires, twisted around each other. It is the most common one in a LAN, because it is cheap. There are two kinds of it. The plain one is called unshielded, UTP. The other one wears a coat of metal foil, and is called shielded, STP. Why does it need a coat? Copper picks up everything around it. If a motor or a power line is close to it, the copper picks up their electrical noise, and the message is spoiled. This noise is called electromagnetic interference, EMI. The plain wire suffers most. The second one you know from the television. One thick wire in the middle, and a net of metal around it. Coaxial cable. It carries more than the twisted ones, and it is better protected. And in the third one there is no copper at all. It is a thread of glass, as thin as a hair, and light runs through it. Optical fibre. A tiny lamp at one end blinks, a million times faster than you can think. The other end sees it. And what does the motor do to it? Nothing. A motor cannot disturb light. It is immune. So it carries the most, it makes the fewest mistakes, and it is hard to tap. In the paper somebody says, optical fibre is disturbed by electromagnetic interference. That statement is false. The cable to the server runs beside the lift motor, and the data keeps getting corrupted. Which cable should they install: unshielded twisted pair, coaxial, or optical fibre? Optical fibre. Of the copper ones, which one carries more: twisted pair, or coaxial? Coaxial. But who digs for glass over these hills, for one room and a goat? So we go through the air. Radio waves are omnidirectional, they spread to all sides, like the light of a lamp. Everybody around can catch them. They carry the data on electromagnetic energy. Your mobile phone and your Wi-Fi at home work that way. Microwaves are different. They are also radio waves, but very short, and they go straight, like the light of a torch. From one tower to the next. Each tower must see the other one, with a clear line of sight. On the way the signal is made strong again, and sent on. And if there is no tower? Then up to a satellite, and down again. That is what Hemlatha's dish does. It is a Very Small Aperture Terminal, or VSAT, a small satellite dish station on the roof. In a wide area network, whenever there are links without a cable, they are mostly microwave links. The weather is its enemy. When a storm comes, Hemlatha drinks tea. And because anyone nearby could try to listen, the data is encrypted, converted into secret code. A torch or a lamp? The signal goes straight from tower to tower. Is it microwave, or an ordinary radio wave? Microwave. One older wireless word still comes in the exam. Long before there were apps, a simple phone could open a small page of the bank. That worked with WAP, the Wireless Application Protocol. By cable or through the air, a message can flow in three ways. Hemlatha shows us one of them. She has a walkie-talkie. She presses, she speaks, she says over. Only then can the other one speak. That is half-duplex. Two ways, but never both at once. The old hub is like that. The radio in the tea shop only talks, and nobody can answer it. That is simplex. And on the telephone both can talk at the same time, and in a quarrel both do. That is full-duplex. Where both ways are free, nothing can crash. So the switch has no collisions. Two people on a bridge that is so narrow that only one can go at a time. They wait for each other. Which of the three is that? Half-duplex. One more thing, before we go down again. How do many people share one line? A line costs a lot of money. So you do not leave it to one person. There is a box that puts many signals on one line together, and takes them apart at the other end. The multiplexer. It can give each one a small piece of time. Or each one gets its own frequency. On optical fibre, its own colour of light. Then there is the message switch. It takes a whole message, keeps it for a moment, and sends it on when the line is free. So with one line it can serve many desks. And if a bank wants a line only for itself, it rents one, a leased line. Most branches use Multi-Protocol Label Switching, or MPLS. Each data packet gets a small label, so the urgent payments of the bank go first. It keeps a message, and sends it on later. Is that the multiplexer, or the message switch? The message switch. Now some practice. On the other side of the country there are hills as well. In Sengaon, Bhimrao of Kayadhu Commercial Bank has a new branch, and the wrong cables. The cable runs beside the generator. The builder has pulled unshielded copper. Why does Bhimrao shake his head? Because of the noise. The generator disturbs it. Jayashri wants the best cable from the branch floor to the data room, and budget does not matter. Which cable should she choose? Optical fibre. Gulnaz runs the smallest branch, on an island in the reservoir. How does she get core banking? With a satellite dish, a VSAT. Between two towers a new building of twelve floors has come up. Since then the line is dead. Which kind of wave was that? Microwave. The towers must see each other. Five from the paper. One. Which medium is immune to electromagnetic interference? Optical fibre. Two. Is optical fibre a guided or an unguided medium? Guided. Three. In which direction do radio waves go? In all directions. Four. Both sides can send at the same time. What is that called? Full-duplex. Five. Which box puts many signals on one line? The multiplexer. The jeep is waiting to go back. Before we leave, three quick recap questions. One. The three cables, from the weakest to the best? Twisted pair, coaxial, optical fibre. Second. What does microwave need between two towers? A clear line of sight. And the last. Simplex, half-duplex, full-duplex. Which one is the walkie-talkie? Half-duplex. Hemlatha tells it to the goat, because nobody else is there. If they ever bring me a cable, I want the one with the light in it. No motor can disturb it. Until then I have my dish. It speaks to a satellite. And when it rains, we two have a holiday. There is one thing that she wants to know. All banks have such lines. Do they all have their own? Or is there one network where only banks may come in? The goat has eaten the end of Praveen's copper cable. It has not touched the glass."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

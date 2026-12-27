@@ -1,0 +1,150 @@
+<title>A02 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A02 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/A/A02/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Warm-up + Who is a customer, and when the tie ends + The main mirror: Debtor and Creditor + Trustee and Beneficiary: money for one purpose + Bailment and Pledge: boxes and goods + Principal and Agent: acting for the customer (N001–N049)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N049", "text": "Welcome back to Kadamba Bank in Hosapete. It is Tuesday morning, and Keerthana opens her second day at the counter with a fresh register. Before lunch, Raghavendra, a spice trader, visits Keerthana's window four times. He puts in fifty thousand rupees, buys a demand draft, leaves a closed brass box of papers for safe keeping, and asks us to pay his insurance premium monthly. Keerthana grins and tells Gowri, the customer is always our boss. Gowri laughs softly. For those four errands, she says, our bank just wore four different legal hats. What picks the hat? Not the size of the bank, not the customer's name, and not the rupee amount. Only the nature of the service the bank is giving at that moment. Keerthana asks a fair question: who even counts as a customer in law? Oddly enough, neither the Banking Regulation Act of nineteen forty-nine nor the RBI Act of nineteen thirty-four defines the word customer. So where do banks look? To RBI. RBI treats anyone who keeps an account or a business relationship with the bank, or even plans to open one, as a customer. Under RBI's Know Your Customer rules, anyone doing a financial transaction counts too, even for someone else. That includes a walk-in customer, who holds no account with us yet steps up to transact. And where does this relationship live? At the branch counter, from the moment an account opens or a transaction starts. A regional or zonal office supervises branches and clears big loans; it does not take daily cash or cheques from the public. The relationship can end too. Either side may close it with reasonable notice, or the job finishes. It also ends on death, unsound mind, or insolvency, meaning legal inability to pay debts. A court order freezing the balance, called a garnishee order, also stops operations on the account. So if an option claims the relationship can be ended only by the bank or only by the customer, rule it out. A traveller with no account at Kadamba Bank walks in and pays cash for a demand draft. Under RBI's Know Your Customer rules, is she a customer? Yes. She is a walk-in customer, because she is doing a financial transaction with the bank. Now look at Raghavendra's first errand, putting fifty thousand rupees into savings. Gowri lifts his passbook. Who has to pay whom back? Kadamba Bank has to pay Raghavendra back. That is the most asked tie in past exams. On a savings, current, or fixed deposit, the bank is the debtor, the one who owes, and the customer is the creditor, the one who is owed. A bank never chases Raghavendra down the market to return his cash. The customer must ask at the right branch during business hours. In return, the bank honours valid cheques when funds exist and keeps the account secret. The bank may lend that money freely. Because the customer decides when to withdraw, the legal time limit to go to court for a demand deposit runs from the day of demand, not the day of deposit. Raghavendra jokes, so I own a piece of your building now? Thimmaiah shakes his head. A depositor is an unsecured creditor, with no charge or mortgage over the bank's buildings or cash. Now flip the passbook. When we give Raghavendra a loan, a cash credit limit, or an overdraft, he owes us. So the bank is creditor, and the customer is debtor. Next, he buys a demand draft, a prepaid bank order to pay a spice farmer in another town. Until it is paid, the bank owes the buyer, so the bank is debtor and the buyer is creditor. Hold on, says Thimmaiah. Once the farmer, the payee, hands that draft to the bank for credit, the bank holds the money strictly to pay him. For the payee, the bank is trustee and the payee is beneficiary. A grocery shop owner takes a cash credit limit of three lakh rupees from Kadamba Bank. Who is the creditor and who is the debtor? The bank is the creditor and the shop owner is the debtor, because it is a credit facility that the customer must repay. What is a trustee, asks Keerthana? Someone holding another's money or property strictly for one purpose or person, never as their own. The person it is held for is the beneficiary. The law lets banks run trusts and manage a deceased person's estate, carrying out a will as executor or acting as trustee. In daily branch work, the trustee hat lands on our head in three common moments. One: cash or securities handed over for a specific job not yet done, like buying particular shares or a pending remittance. Two: valuables or papers forgotten by mistake at the counter. Three: when a customer relies completely on the bank's advice in a fiduciary tie of full trust. And in a family trust, if a grandparent puts property in trust for a child, the minor is the beneficiary and the grandparent who creates it is called the author. Why does trustee matter? Trust money cannot be mixed with bank cash, and the bank cannot hold it back for another debt, which is called a general lien, or use it to pay an old loan, which is called set-off. If the bank fails, the beneficiary gets preferential payment ahead of unsecured creditors. Gowri adds one more case. When a depositor or locker hirer dies, the bank pays the balance or opens the locker to the nominee or survivor. That nominee is not the owner, only a trustee for the legal heirs. A customer gives a bank two lakh rupees to buy shares of one company. After spending eighty thousand, the bank fails. What is the bank's role for the unused one lakh twenty thousand, and where does the customer stand? The bank holds the unused one lakh twenty thousand rupees as a trustee and the customer is the beneficiary. On bank failure, the customer gets preferential payment ahead of ordinary unsecured creditors. Now Keerthana lifts Raghavendra's third item, the closed brass box of property papers for safe keeping. This is a physical thing, not cash, says Gowri, so the Indian Contract Act of eighteen seventy-two steps in. Section one hundred and forty-eight of the Contract Act calls this bailment: delivering goods for a specific purpose, to be returned once done. The giver is the bailor; the holder is the bailee. So for safe custody of valuables or property papers, Raghavendra is bailor and Kadamba Bank is bailee. Because the box is held for one specific purpose, general lien does not apply, so the bank cannot hold it back for an unpaid loan. Keerthana asks how carefully she must guard that brass box. The law gives a plain test: as much care as a person of ordinary prudence takes of their own goods of similar bulk, quality, and value. And if the bank took that reasonable care and a sudden flood or earthquake still damaged the box, the bank is not liable. It pays only if its own negligence caused the loss. Wait, says Keerthana, and the bag that somebody forgets on our bench? Is that not bailment too? In past exams the answer for a forgotten thing is trustee and beneficiary. Some books call the finder a bailee, but go with trustee. Now what if goods are handed over not for safe keeping, but as security for a loan? That is a pledge: bailment of goods as security for a debt. Here the customer is the pawnor and the bank is the pawnee. Two more pairs, and a trick to remember them: the customer's name ends in o-r, the bank's in double e. If the borrower keeps the stock or the car, it is hypothecation: hypothecator and hypothecatee. If it is land or a house, it is a mortgage: mortgagor and mortgagee. A farmer hands over fifty bags of paddy to Kadamba Bank as security for a crop loan. What are the exact legal labels for the farmer and the bank? The farmer is the pawnor and the bank is the pawnee, because handing over goods as loan security is a pledge. That brings Keerthana to Raghavendra's fourth errand before lunch: paying his insurance premium every month through a standing instruction. Here the bank is neither lending money nor guarding a box; it is acting on his behalf. This section comes up again and again in past exams. Section one hundred and eighty-two of the Contract Act defines an agent as someone employed to act for or represent another. The person represented is the principal. Banks may act as agents for people and governments. Running standing instructions or collecting cheques makes us agent and the customer principal. The same holds when selling an insurance policy, clearing documents, or acting as attorney. Goods come by train, and the buyer must show a paper to collect them, the railway receipt. He signs it over to us and says, please collect my goods. Now the bank is the agent of the consignee, that is, of the buyer. We do not own the goods, and we do not keep them for the railway. The agent's main duty is to follow the principal's directions, or prevailing business custom if none were given, in the principal's best interest. Disobeying makes the bank liable for any loss. How does an agency end? When the principal cancels it, when the agent gives it up, when the job is done, or when either side dies or loses sound mind. One exception: an agency coupled with interest, where the agent has its own financial stake in the property. Because cancelling would harm that stake, the principal cannot revoke it unless an express contract allows cancellation. A borrower authorises Kadamba Bank to collect rent from his shop and adjust it against his overdue loan. Can he cancel this agency whenever he likes to stop the bank from recovering its dues? No. The bank has its own interest in that rent collection, so it is an agency coupled with interest and cannot be ended to the bank's harm without an express contract."}]}, {"file": "part_2.mp3", "section": "Safe Deposit Locker: Lessor and Lessee + Indemnity: saving the bank from loss + Mysuru, Cauvery Bank + Five questions, the way they come in the paper + From memory (N050–N090)", "turns": [{"speaker": "Teacher", "first": "N050", "last": "N090", "text": "After lunch, Savithramma, a retired school headmistress, walks past the counter toward the strongroom to rent a steel locker. Keerthana guesses, another bailee for safe custody? Thimmaiah stops her. In safe custody, Raghavendra hands us his box and we hold it as bailee. In a locker, Savithramma rents a locked steel cabin and we never know what is inside. Renting space for a fixed time against rent is a lease. So for a safe deposit locker, the bank is the lessor, or licensor, and the customer is the lessee, or licensee. Even though we do not know what Savithramma keeps inside, the bank still owes a clear duty of care to maintain the vault and cannot sign away all liability. So what if our own vault fails her? RBI names the cases: fire, building collapse, theft, robbery, or fraud by our own staff. For each of them the bank is liable up to one hundred times the yearly rent. And what if nature strikes? The bank is not liable for locker loss caused by natural calamities such as earthquake, flood, lightning, or thunderstorm, nor for loss caused solely by the customer's own negligence. Savithramma pays one thousand five hundred rupees a year for her locker. Think of two bad days. On one, a flood enters the vault, though the bank had done everything right. On the other, a fire breaks out in the branch. What does the bank pay her each time? For the flood, nothing, because nature did it and the bank was careful. For the fire, up to one hundred times the rent. That is one lakh fifty thousand rupees. Late in the afternoon, Raghavendra rushes back looking pale. He lost the four-thousand-rupee demand draft he bought in the morning and needs a duplicate today. Gowri says, we can issue it, provided you sign an indemnity bond. If that lost draft turns up and gets paid, the bank must be saved from loss. Under indemnity, one party promises to save the other from loss. Here the customer is indemnifier and the bank is indemnified. Do not mix indemnity up with a guarantee. An indemnity has only two parties, the indemnifier and the indemnified. A guarantee has three parties, because a third person promises to pay if the borrower fails. Must he wait till the other branch confirms that the lost draft was not paid? That confirmation is called non-payment advice, and it takes time. So for a small draft, up to five thousand rupees, RBI lets the bank give a duplicate at once, against his indemnity. Now let us step into another branch and put all these hats to work. Vani, a college lecturer in Mysuru, visits Cauvery Bank for five errands. First. Vani buys a life insurance policy through Cauvery Bank and also endorses a goods railway receipt to the bank so it can collect a parcel of books for her college. What is Cauvery Bank's legal role in both? Agent. In both selling an insurance policy and collecting goods under an endorsed railway receipt, the bank acts as agent, and for the railway receipt specifically as agent of the consignee. Second. Vani leaves a sealed packet of silver coins in safe custody at Cauvery Bank. An earthquake cracks the wall despite full care by the bank. Is Cauvery Bank liable, and what standard of care did it owe? Not liable for a natural calamity after taking reasonable care. As bailee, it owed the care a person of ordinary prudence takes of their own goods of similar bulk, quality, and value. Third. Vani rents a locker at Cauvery Bank for two thousand rupees a year. An employee of the bank steals her jewellery, and she says it was worth five lakh. How much is the bank bound to pay at most? Two lakh rupees. It is one hundred times the yearly rent, whatever she says was inside. One hundred times two thousand is two lakh. Fourth. Vani's father passes away leaving her as nominee on his fixed deposit, and Cauvery Bank pays the balance to her. Does Vani become the sole owner against her sister? No. A nominee who receives a deceased depositor's funds holds them only as a trustee for the legal heirs, never as the absolute owner. Fifth. Vani loses a three-thousand-rupee demand draft she bought for a college seminar. May Cauvery Bank issue a duplicate without waiting for non-payment advice, and who is the indemnifier? Yes, because three thousand rupees is within the five-thousand-rupee limit for issuing a duplicate on adequate indemnity. Vani is the indemnifier and Cauvery Bank is the indemnified. Five short questions now on points we have not tested yet. One. A silk weaver receives a demand draft payable to him and hands it to his bank for credit. What is the bank's relationship with the payee? Trustee and beneficiary. For the buyer of a demand draft, the bank is debtor; for the payee, it is trustee. Two. Which Act and which section define agent and principal? The Indian Contract Act of eighteen seventy-two, Section one hundred and eighty-two. If the Negotiable Instruments Act appears in the options too, do not pick it. Three. A bank's zonal office oversees fifty branches. Does that zonal office accept daily cash deposits from the general public? No. Regional and zonal offices supervise branches and handle administrative and credit work, not daily public counter transactions. Four. A depositor says his savings balance gives him a legal charge over the bank's building. Is he right? No. A depositor is an unsecured creditor and holds no security or charge over the bank's assets. Five. What decides which legal hat a bank wears for a transaction: the size of the bank, the rupee amount, or the nature of the service? The nature of the service. Now four things from memory. When a customer deposits cash in an account, who is the debtor? The bank. Next, a box is left with us for safe custody. What do we call the bank? The bailee. Third, in a safe deposit locker, who is the lessor and who is the lessee? The bank is the lessor and the customer is the lessee. And last: goods are handed over as security for a loan. What is the customer called? The pawnor. That is every hat a branch wears in a day. Debtor on deposits and creditor on loans. Trustee for specific jobs and nominees. Bailee for safe custody and pawnee for pledge. Agent for instructions. Lessor for lockers. And indemnified on a duplicate draft. One thought before tomorrow. A stranger brings four lakh rupees in cash in the morning, four lakh after lunch, and three lakh before closing, all for an unregistered trust. Is this just a deposit, or India's law against dirty money? Back in Hosapete, Keerthana closes her register. Inside the cover she has written every hat of the bank in her own hand, ready for the stranger who will step up to her glass tomorrow morning."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

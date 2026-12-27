@@ -1,0 +1,150 @@
+<title>A09 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A09 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/A/A09/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + What is still money? + The shiny one + Machines that count faster than we do + When the shutter comes down (N001–N055)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N055", "text": "It is market day in Hosapete, and today you sit inside the cash cabin of Kadamba Bank with Keerthana. The door locks behind you. It smells of paper and a little of onions. The onions belong to Husna. She sells vegetables by the lorry, and she empties a bag of notes on the counter. One note is torn and pasted together. And one is very new and very shiny. You had this question for the way home. Which of the two may Keerthana give back, and which one may never leave her hands? The torn one is no problem at all. But the shiny one stays here. Let us see why. First, what is a bank note at all? Who may print one? Only RBI. No State and no bank may do it. Husna says, two thousand was the biggest, and that one is gone. Now it is five hundred. But how high may RBI go, if it wants to? The law gives a limit of its own: ten thousand rupees. It is in Section twenty-four of the RBI Act, and the exam has asked for it. At the bottom of the bag there are some small coins. Twenty-five paise. Keerthana gives them back with a smile. Since the thirtieth of June twenty eleven, coins of twenty-five paise and less are not money any more. Now the notes. One has a telephone number on it, in blue ink. One has a tea stain. And on one somebody has printed: vote for our party. Which one must Keerthana refuse? Only the third. A political or a religious slogan kills a note. Ink and tea do not. But writing on notes is a bad habit, says Thimmaiah, and we do not help it. RBI wants clean notes in the hands of the people. So no writing, and no stapler. Nobody may put a pin through a bundle. This is called the Clean Note Policy. And the dirty notes, what do we do with them? We change them, free of charge. Husna's torn note has two pieces, and both belong to the same note. Nothing is missing. Such a note is only soiled, and we change it like a dirty one. How many? Up to twenty notes a day, and together not more than five thousand rupees, at once at the counter. If she brings more, we take them and give her a receipt. The money comes within seven days. But suppose a rat has eaten a corner, or half of it burned. Then a part is missing. Such a note is mutilated. How much is it still worth? Somebody must look at it and decide. For up to ten of them we normally do that here at the counter. And if I get nothing for it, asks Husna, can I go to court? No. Section twenty-eight of the RBI Act says it plainly. Nobody has a right to the value of a lost, stolen or damaged note. What RBI pays is a favour, by its refund rules. Husna's neighbour comes with three small bundles. Fifteen dirty notes of a hundred. Twelve dirty notes of five hundred. And six notes with a corner missing. Which bundle can Keerthana not settle at once? The twelve notes of five hundred. They are only twelve pieces, but they make six thousand rupees, and that is over five thousand. Now to the note that Keerthana has put aside. She rubs it, she holds it against the light. It is false. She wants to say, sorry, please take it back. Thimmaiah holds her hand. If it goes back into Husna's bag, it buys rice tomorrow. Then we have helped the man who printed it. The law sees it in the same way: a bank that lets a false note go is spreading it on purpose. So never back. And never into the fire either, because the police need it. Keerthana puts a stamp on it, counterfeit note, and keeps it. That is called impounding. Husna gets a receipt. She pushes it away. I sign nothing, I have done nothing. Then she does not sign. But the receipt is given to her all the same. And does she get five hundred rupees for it? No. A false note is worth nothing. Do we call the police now? Look at how many false notes there were in this one payment. For one, two, three or four we do not call at once. A special officer of the bank collects them, and sends them to the police once a month with a list. From five upwards, in one payment, it goes to the police immediately, for an FIR. One payment, not one month. The exam plays with that every time. At Head Office there is a cell that watches all this, the Forged Notes Vigilance Cell. It reports to RBI, to the crime bureau, and to the Financial Intelligence Unit that you know. That last report must be there by the fifteenth of the next month. You take over. A dairy pays in cash three times this month. Each time there were two false notes in it. A new clerk says, six false notes, I am calling the police today. Is he right? No. In no single payment were there five. It goes into the monthly list. And all six stay with the bank. Prema, from the cloth shop, has a full day's money, and she does not want to wait behind Husna. Outside there is a machine for that, says Gowri, and it never sleeps. You put a bundle in, it counts, it tests every note, and the money is in your account at once. This is a Bulk Note Acceptor, a BNA. The notes may be mixed. But not more than two hundred at a time. The paper likes to write three hundred. That is the trap. And if one of them is false? The machine is as strict as Keerthana. It keeps the note and gives no money for it. Did you have to ask RBI for the machine? No. It is not a branch. We may put it here at the door, or at the railway station, without any permission. RBI even helps to pay for it. In a city it pays half of the cost of putting it up. In small towns and villages it pays three quarters, because there people need it more. Then there is a cousin of it, the cash recycler. It takes your money, and it gives the same money to the next customer. Is that not dangerous, asks Prema? Only if nobody looks at the notes in between. So this is the rule for every bank. A note of one hundred rupees or more may go out again only after a machine has tested it. First, is it genuine? And then, is it still clean enough? One hundred and above, not five hundred. Then what about the ten rupee notes? Nobody makes false tens. Look for the fault. A bank in a small town puts up a Bulk Note Acceptor in front of the cinema. It asks nobody. It gets half of the cost from RBI. And the board says, two hundred notes at a time. What is not right? The half. In a small town it is three quarters. The rest is fine. Four o'clock. Keerthana counts her cash, and she counts it again. Two hundred rupees is missing. That is no crime, says Thimmaiah, but it must be written down today. We book it to a suspense account, and look for it. If nobody finds it, the cashier pays. And on another day there is too much? That is not a present for us. It goes to an account for money that belongs to somebody, sundry deposits. If a customer comes and we can prove it, he gets it back. The box goes to the strong room. It has one door, because every second door is a door for a thief. The key is not one key. Gowri has one, Thimmaiah has the other, and neither of them can go in alone. But if both keys are lost? There is a second pair. Does it lie in Gowri's cupboard? No. It lies in a closed cover in another branch nearby, and if we have none nearby, in another bank. And both sides write it in a register. A camera looks at the door, day and night. How long must we keep the pictures? At least one hundred and eighty days. If something was stolen, we keep them until the police case and the dispute are finished. Does Gowri sleep on all this money? No. What is too much goes tomorrow to a bigger branch, which has a currency chest. Many people think that this is only a very big vault. But the money in it does not belong to that branch. It belongs to RBI. The branch only looks after it. So if we take out one crore in the morning, nobody writes a cheque. Our balance with RBI becomes one crore smaller. If we bring money, it grows. Such a chest is guarded more strictly. Two keys again, alarms for burglars and for fire, and behind the door a steel grill. There is a panic button in the room where the guard rests. In November twenty twenty-six somebody was asked for inches. Fifteen inches for the gap at the guard, eighteen inches for the opening of the gate. These are inside rules of banks. Give them one look, and go on. And how does the money travel? In a van, with armed guards, with two officers, and insured. The box is chained and locked to a ring in the floor. If somebody runs away with the van, that is bad. If he runs away with the box alone, that is stupid. One last thing stands outside alone in the rain, the ATM. A thief does not need a hammer today. He needs a USB stick. So the USB ports are closed, and a password protects the computer when it starts. Only programs from an approved list may run in it, the white list. The software is always the newest. And at the card slot there is something that stops a thief from copying your card. And when the money is filled in, nobody counts notes in the street. The men take out the empty box, and push in a full one, which is locked. Three sentences from a report of our inspector. There were two hundred rupees too much in the cash, and the cashier put them into the tea box. The CCTV pictures of the vault were deleted after ninety days. And the second pair of keys lies in our branch in the next street. Which of them is all right? Only the keys. The two hundred belong in sundry deposits. And the pictures must stay for a hundred and eighty days."}]}, {"file": "part_2.mp3", "section": "Kalaburagi, Bhima Commercial Bank + Five questions, the way they come in the paper + From memory (N056–N083)", "turns": [{"speaker": "Teacher", "first": "N056", "last": "N083", "text": "Now you change your chair. In Kalaburagi, at Bhima Commercial Bank, Vishwanath sits at the cash counter, and Sumitra is his manager. Dastagir deals in pulses. He pays in one bundle, and in it are seven false notes of five hundred. He says, give them back, then I know whom I got them from. And I sign nothing. Question one. Does Vishwanath return the fake notes, and does he give Dastagir a receipt? Not back, never. And the receipt, yes, without a signature. Question two. Sumitra says, we send them with the list at the end of the month. Does that work? No. Five would be enough for the police today, and here there are seven. Question three. He also has eighteen dirty notes of two hundred. Must Vishwanath change them at the counter? Count first. Yes. Eighteen notes, that is below twenty. And three thousand six hundred rupees, that is below five thousand. Question four. One of his notes is burned, and more than half is missing. He says, it is my right to get my money. Is it? No. No right, only the refund rules. Five short ones, as the paper asks them. One. What is the highest value of a note that RBI may print by law? A: two thousand. B: five thousand. C: ten thousand. Ten thousand. Two. From which note upwards must a machine test the notes before they go out again? From one hundred. Three. Which is wrong about the Bulk Note Acceptor? A: the money is in the account at once. B: it needs the permission of RBI. C: it may stand outside the branch. B is wrong. No permission. Four. The cashier is short by five hundred at the end of the day. Which account do we debit? The suspense account. The sundry account is for too much. Five. To whom does the money in a currency chest belong? To RBI, not to the bank that keeps it. Lock the cabin, and tell me four things. One. What kills a note: a stain, a telephone number, or a slogan? A slogan. Second. How many damaged notes, with a part missing, do we normally judge at the counter? Up to ten. Third. By which day must the monthly report about false notes be with the Financial Intelligence Unit? By the fifteenth of the next month. And the last. How is the money box protected inside the van? It is chained and locked to something that does not move. If somebody at home asks what a cashier does all day, tell him this. She changes what is dirty, she keeps what is false, and she writes down what is missing. In the evening two people lock one door. And the really big money belongs to RBI. Something for the way home. A teacher wanted three thousand rupees from the ATM. Her account was charged, and no money came out. Eight days later it was back. Was that quick enough? And does the bank owe her something for the wait? Husna comes back at the last minute. She has found one more note in the onions. This one is good, says Keerthana. It only smells."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

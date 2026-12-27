@@ -1,0 +1,150 @@
+<title>B01b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B01b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/B/B01b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + The oven loan + The flour loan + When we lend only our name + A machine that is not yours + Alandi, Indrayani Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N076)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N076", "text": "There is flour on the loan file. Rudresh, the baker of Hosapete, was here before the bank opened, and he has drawn an oven on it with his finger. Sit down, but not on that chair. Kadamba Bank likes him, he passed the six questions. Now yours from home. The oven stays for ten years, and flour he needs every week. Is this one kind of loan, or are there two? Two. If you take the wrong one, the bakery can die of it, even with good bread. Let me show you why. The oven costs eight lakh, and it earns that money back slowly, bun by bun. Nobody can pay it back in a year. So he gets a term loan. Term means that it runs for a fixed time, and every month a part of it goes back. What is it used for? For things that stay. Land, a building, a machine. How long? Usually three to ten years, and for a big factory fifteen or more. And in the first months, while the oven is still in its box? Then he need not pay the instalments yet. This quiet time is called the moratorium. And where does the money for the instalments come from? From what is left over in the year. The profit, and also the depreciation, because that one is only a figure in the books, and no money leaves the bakery. His bakery made a profit of one lakh sixty thousand, and the depreciation was forty thousand. How much cash does he have in hand for the instalments? Two lakh rupees. When the last instalment is paid, the loan is over. He cannot draw from it again. For a second oven he needs a second loan. Now the flour. On Monday he buys it, on Tuesday it is bread, and on Saturday the hotel pays him. Then the whole cycle begins all over again. The money goes round like a wheel. For that he needs something that he can fill and empty as he likes. It is called working capital. We give him a limit, for example three lakh. He takes out for the flour, and he puts back when the hotel has paid. He pays interest only on what he is using. It is for one year. Then we look again if all is well, and we renew it. It comes as a cash credit, against his stock and his bills. Or as an overdraft on his current account. What would happen, if he bought the oven out of the flour limit? Think of the wheel. The wheel stands still. The three lakh are inside the oven, and on Monday there is no flour. So long things with long money, and short things with short money. Now sort them for me. A shop buys a delivery van. A mill buys cotton for the season. A doctor builds an operation room. Which of them need a term loan? The van and the operation room. The cotton is working capital. And a family that wants a car or a kitchen? It can have a car loan or a loan on its house. But a family cannot get working capital, because it does not run a business. There is a third word in the exam, the demand loan. The bank can ask for it back at any time. Cash credit and overdraft belong to it, and every short loan up to one year. Very big borrowers get only a part as a wheel. If all the banks together give one hundred and fifty crore or more for working capital, then sixty per cent of it must be a fixed loan component. A steel company has a working capital limit of two hundred crore. How much must be the loan component? One hundred and twenty crore. Now a lady with a helmet comes in. Sharanamma builds roads for the district. I need no money, she says, I need your signature. The district gives her the work only if somebody promises: if she runs away, we pay you. That is a bank guarantee. A shop in Hosapete orders cloth from somebody whom it has never met. We promise the seller his money, as soon as the papers are right. That is a letter of credit. Or a buyer accepts a bill, and we put our name beside his. That is co-acceptance. What do these three have in common? Look into our cash box, not one rupee has left it. We have lent our name. These are called non-fund based limits. The others, the term loan and the cash credit, the overdraft and the bill that we buy, those are fund based. There money really goes out. This question has come nine times. A letter of credit, a cash credit, a guarantee. Which of them is fund based? The cash credit. But a promise can become expensive. If Sharanamma does run away, we must pay at once, and we may not argue. So we check her exactly as if she wanted money. And with co-acceptance we look if there are really goods behind the bill, and if they have arrived. Some people write bills only to get money. Rudresh has one more idea. My cousin has a mixer, he says, and it does not belong to him. He pays rent for it. That is a lease. Somebody buys the machine and stays the owner. He is the lessor. The cousin uses it and pays for it every month. He is the lessee. So if you need a thing, and do not want to buy it, this is your word. Why do people like it? He needs no big money on the first day. He keeps his credit for other things. And if in two years there is a better mixer, the old one is not his problem. There are two sorts. In the first one he takes it for a short time and can give it back, and the owner repairs it. That is an operating lease. In the second one he keeps it for nearly its whole life, cannot cancel it early, and must repair it himself. That is a finance lease. And how does the cousin write it into his books? As an expense, like rent. Not as a machine of his own, and not as a loan. Who may claim the depreciation? The one to whom it belongs, the lessor. Big companies under the new accounting standard show it a little differently. In the exam it is still the rent. A hospital rents a scanner for eight years, it cannot give it back, and it pays for all repairs. What kind of lease is it? A finance lease. In Alandi, where the pilgrims start to walk, Tejaswini opens the counter for loans at Indrayani Commercial Bank. Namdev sells sweets to the pilgrims. He needs sugar and nuts for three weeks, twice a year. What do you give him? A working capital limit. Ruksana wants a cold room for her milk, for twelve lakh. Which loan is it, and from what does she pay it back? A term loan, from profit and depreciation. Baburao must give the railway a promise for his work. No money goes out. What is it called? A guarantee. Non-fund based. And one customer says, I lease my truck, so I write it in my books as my truck. Is he right? No. He writes the rent as a cost. Five from the paper, and please wipe off the flour. One. Which loan is for a machine? The term loan. Two. Up to how long does a short-term loan run? One year. Three. Name one facility in which no money goes out at the start. A guarantee, for instance, or a letter of credit. Four. Lease rent in the books of the user is: A, an asset. B, an expense. C, a loan. Which one? B. Five. Which one is renewed every year? The term loan or the cash credit? The cash credit. The oven is ordered. Now four from your head. One. From which two things is a term loan paid back? Net profit and depreciation. Second. What is the quiet time at the beginning called? Moratorium. Third. Who is the owner in a lease? The lessor. And the last. How much of a very large working capital limit must be a loan? Sixty per cent, from one hundred and fifty crore onwards. Rudresh says it over to himself while he brushes the file clean. The oven gets the long loan, a piece of it goes back each month. The flour gets the wheel, and once a year they look at it. The lady with the helmet gets only a signature. And my cousin's mixer belongs to somebody else. Now it is about the hotel. It pays him only after ninety days, and he has forty bills in a drawer. They are money, but he cannot buy flour with them. What could he do with a drawer full of bills? Sharanamma has put her helmet on again, inside the bank. Habit, she says, and she waves with the guarantee."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

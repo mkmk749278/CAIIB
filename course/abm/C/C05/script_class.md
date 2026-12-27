@@ -1,6 +1,6 @@
 # ABM Script — Financial Statements: Balance Sheet and Profit & Loss (r2)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, r8, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C05_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 8 / 9 / 9, fixed · second listen before recording, 27 Dec 2026, r9: 7 / 7.5 / 9 / 8.5, mended, heard again
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, r8, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C05_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 8 / 9 / 9, fixed · second listen before recording, 27 Dec 2026, r9: 7 / 7.5 / 9 / 8.5, mended, heard again · second listen before recording, 27 Dec 2026, r10: 8 / 9 / 9 / 9, mended
 - 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: C2.1 to C2.5 (reading the accounts). Facts with opened sources: `gemini_ABM_SCRIPT_C05_r2_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
@@ -435,7 +435,7 @@ N098c · Six hundred fifty lakh. Now all three lines are ready.
 
 > 1 B: "650"
 
-N099 · Below that, the board shows depreciation of fifty lakh, interest of forty lakh, and tax of thirty lakh.
+N099 · Net sales one thousand lakh, cost of goods sold six hundred fifty, and operating expenses one hundred forty. Below them come depreciation of fifty lakh, interest of forty lakh, and tax of thirty lakh.
 
 > 99 N: "Below EBITDA: Dep ₹50L · Int ₹40L · Tax ₹30L"
 
@@ -633,7 +633,7 @@ N145 · EBITDA, because depreciation and amortisation have not yet been subtract
 
 ## Closing Recall and Next Step
 
-N146 · Four things from your own memory: what do we strip out for TNW, what two lines shift for Adjusted NWC, what do we drop from EBITDA, and what do we add back to PAT for Cash Accruals?
+N146 · Four things from your own memory. First, what do we strip out for TNW? Second, which two lines shift for Adjusted NWC? Third, what do we drop from EBITDA? And fourth, what do we add back to PAT for Cash Accruals?
 
 > 146 N: "Recall 4 checks from memory · H: 32 s"
 

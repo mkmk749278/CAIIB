@@ -1,6 +1,6 @@
 # B11 · "Is This Rating Fair?" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c2.1 locked first 23 Dec 2026 · blind listening r1 7/7.5, r2 9/8.5, every point fixed · from Gemini r1. · second listen before recording, 27 Dec 2026, r7: 7 / 8.5 / 9 / 8.5, mended, heard again
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c2.1 locked first 23 Dec 2026 · blind listening r1 7/7.5, r2 9/8.5, every point fixed · from Gemini r1. · second listen before recording, 27 Dec 2026, r7: 7 / 8.5 / 9 / 8.5, mended, heard again · second listen before recording, 27 Dec 2026, r8: 7 / 8 / 9 / 8, mended, heard again
 
 - Plan: gemini_ABM_PLAN_B_r1.md §B11 + B_status.md + gemini_ABM_DEPTH_BD_r1.md Part 2 & Part 3. Course order: B10b → B11 → B12.
 
@@ -136,7 +136,7 @@ N025 · It stops a soft manager from marking everybody outstanding, but look at 
 
 > 1 B: "Catch: small strong team still has someone forced into bottom bucket" [F2]
 
-N026 · Right beside it sits a lookalike that officers often mix up with it: Forced Choice. People mix up Forced Distribution and Forced Choice all the time, so let us split them cleanly.
+N026 · Method four is a lookalike: Forced Choice. People mix up Forced Distribution and Forced Choice all the time, so let us split them cleanly.
 
 > 1 S: side-by-side split card "Forced Distribution" vs "Forced Choice" [F1] [F2]
 
@@ -196,9 +196,9 @@ N040 · Nirmala has four Key Result Areas, each scored out of a hundred, with we
 
 > 1 N: "Nirmala KRAs: CASA 30%×80 · Advances 40%×75 · NPA Recovery 20%×90 · Audit 10%×70"
 
-N041 · Compute Nirmala's weighted score out of a hundred on your basic calculator. Multiply each score by its percentage weight and add the four pieces together. The four are on the board. Pause the video if you need more time.
+N041 · Compute Nirmala's weighted score out of a hundred on your basic calculator. Multiply each score by its percentage weight and add the four pieces together. Here are the four pairs once more. Eighty at thirty per cent. Seventy-five at forty. Ninety at twenty. And seventy at ten. Pause the video if you need more time.
 
-> 1 C: "CASA 30 % × 80 · Advances 40 % × 75 · NPA recovery 20 % × 90 · Audit 10 % × 70 · write each answer, then add" · H: 15 s
+> 1 C: "CASA 30 % × 80 · Advances 40 % × 75 · NPA recovery 20 % × 90 · Audit 10 % × 70 · write each answer, then add" · H: 25 s
 
 N042 · Let us check every press. Eighty times thirty per cent gives twenty-four. Seventy-five times forty per cent gives thirty. Ninety times twenty per cent gives eighteen. Seventy times ten per cent gives seven. Add them up: twenty-four plus thirty is fifty-four, plus eighteen is seventy-two, plus seven is seventy-nine out of a hundred.
 
@@ -320,7 +320,7 @@ N070 · Thursday morning: Suhas compares notes with two neighbouring branch head
 
 > 1 S: Thursday card — split: Boss A marks everyone 90+ · Boss B marks everyone <70
 
-N071 · Together, these form our fifth error pair: consistently overstating performance to avoid friction is Leniency Error — also called positive leniency — while consistently marking everyone too harshly is Strictness Error — also called negative leniency. Both destroy fairness across branches when ratings feed into bank-wide promotions.
+N071 · Together, these two opposites are our fifth error. Consistently overstating performance to avoid friction is Leniency Error, also called positive leniency. Consistently marking everyone too harshly is Strictness Error, also called negative leniency. Both destroy fairness across branches when ratings feed into bank-wide promotions.
 
 > 1 M: Lens 5 "Leniency (too high) / Strictness (too low) Error" [F2] [F7]
 
@@ -372,7 +372,7 @@ N082 · Second, he describes the work instead of judging the person — staying 
 
 N083 · One more. A branch manager says, I do not need to talk to my staff during the year because we already hold a thorough annual appraisal every March. Why is that manager confusing Performance Appraisal with Performance Management?
 
-> 1 C: Check 5 "Annual March form only vs year-round coaching = ?" · H: 7 s
+> 1 C: Check 5 "Annual March form only vs year-round coaching = ?" · H: 10 s
 
 N084 · Because Performance Appraisal is only one periodic snapshot inside Performance Management. True Performance Management is continuous — combining goal alignment, ongoing coaching, timely feedback, and development throughout the year so the annual review holds no surprises.
 
@@ -426,7 +426,7 @@ N095 · Psychological Appraisal — it looks forward at future potential and mot
 
 N096 · Question five: Venu opened Lata's review by comparing her with Shobha and tying the conversation directly to her increment. Name the two principles of an effective review talk that Venu broke.
 
-> 1 C: "Case Q5: Name 2 review-talk principles Venu broke with Lata" · H: 7 s
+> 1 C: "Case Q5: Name 2 review-talk principles Venu broke with Lata" · H: 10 s
 
 N097 · First, never make peer comparisons — judge Lata against her own standards and observed behaviours, not against Shobha. Second, keep developmental review and counselling discussions separate from salary or punishment threats, because linking pay kills open dialogue. It would be easy to stop at blaming only Venu's tone and miss the bigger fault: peer comparison and pay linkage.
 

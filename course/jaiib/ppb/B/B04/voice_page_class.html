@@ -1,0 +1,150 @@
+<title>B04 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B04 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/B/B04/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + The part that is about him + Four benchmarks, one after the other + What is inside the M-C-L-R? + A price from outside + How the interest is counted + Rahuri, Mula Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N072)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N072", "text": "Somebody has told him. Rudresh the baker now knows that the steel mill pays eight and a half per cent at Kadamba Bank, and he pays ten. He is standing in Hosapete's quietest office, and it is not quiet any more. You had this question at home. Is it fair that two people pay two different rates at the same bank? It can be fair, if we can explain it. The price of a loan has two parts. The first part comes from outside, or from what our money costs us. The second part is about him. The first part is the benchmark. It is the same for all who have that kind of loan. The second part is the spread. We put it on top. The spread covers our work and our profit. And it covers the risk that he does not pay, the credit risk premium. The mill has the best credit rating in the country. The bakery is good, but one broken oven can hurt it. So on the same day the mill pays less on top. That is not a favour. It is the price of the risk. The benchmark is six per cent. The spread for him is four. What does he pay? Ten per cent. And on a loan of one lakh at eight per cent, how much simple interest is it in a year? Eight thousand rupees. The exam likes the history here, so let us walk through it quickly. In two thousand and three there was the BPLR, the Benchmark Prime Lending Rate. Each bank made its own, and nobody could see how. And the big companies got loans below it. Prime was the price for the small ones. So in July twenty ten came the base rate. That was a floor. Everybody could see how it was made, and below it almost nobody could lend. What was the difference between the two, in one sentence? Below the old one banks did lend, below the new one they could not. In April twenty sixteen the next one came. MCLR, the Marginal Cost of Funds based Lending Rate. The long name says what it is: what one more rupee costs the bank today. And since October twenty nineteen borrowers with home loans and shop loans, and small businesses, have a fourth one, from outside the bank. We come to it in a minute. Now back to the MCLR. It is calculated inside the bank. So we call it an internal benchmark. Four things go into it. The first is the big one, what new money costs us, deposits above all. The second is odd. Of every hundred rupees that we collect, some must lie at RBI, and RBI pays us nothing for them. That loss is counted too. It is called the negative carry on the cash reserve. The third is our operating costs, the salaries and the electricity. And the fourth is about time. If you take the money for longer, it costs more. That extra is the tenor premium. How many were there? In the paper they often say three. Which one do they forget? The tenor premium. Because of it, a bank has not one MCLR, but five. For one night, for one month, for three, for six, and for one year. It must publish them each month. Six months, one year, two years. Which of them is a bank not required to publish? Two years. It may, but it need not. And the customer's rate changes on fixed days, at least once a year. Now Rudresh's own loan. He is small, and his rate floats. For him the bank may not take its own rate. It must take one from outside, that everybody can read in the newspaper. This is the external benchmark. Mostly that is the repo rate, the rate at which RBI lends to the banks. A bank may also use the rate on the government's treasury bills, for three months or six months. Or another market rate published by FBIL, the company that publishes India's benchmark rates. The trap in the paper is a treasury bill of thirty-six months. Such a bill does not exist at all, they run up to three hundred and sixty-four days. How often must his interest rate be reset? At least once in three months. RBI lowers the repo by a quarter per cent in June. Rudresh pays ten now. What does he pay after the next reset? Nine point seven five. That is why this system is good for him. The news reaches him quickly. And for the mill? A big company may be on the internal one. Four customers. A home loan that floats. A small factory. A steel giant. A shop loan that floats. For which one may we still take our own MCLR? Only for the giant. Are there loans without any benchmark? A few. If you borrow against your own fixed deposit. If you work in the bank. And some schemes of the government, and some restructured old loans. What about a gold loan? No, that one is not exempt from a benchmark. It has been asked. So much for the rate itself. And how often do we charge the interest? Once a month. Only the farmer has another clock. His money comes with the harvest, so we count once a year or once for each crop. And if Rudresh breaks a condition of the loan, and sends no stock list for half a year? In the old days we made his interest two per cent higher, and then took interest on that too. That is not allowed now. Instead, we may levy a penal charge, a separate fee that stands alone. It is not interest, and no interest grows on it. His penal charge is five hundred rupees, and he pays it three months late. How much interest comes on top of the five hundred? None. Now some practice. We visit Rahuri, a sugar town, where it smells sweet from November on. Revati at Mula Commercial Bank has a poster of the repo rate over her desk. Sadashiv wants a home loan with a floating rate. Her clerk writes one-year MCLR plus spread. Is it right? No. It must be an external one. Zarina works in this bank and has a staff loan. Must it have a benchmark? No. Mr Bhosale grows onions. Revati wants to charge his interest every month. What do you say? Not for him. Once a year, or with the crop. And her clerk puts his penal charge into the loan, so that it earns interest as well. May he do that? No. It stays alone. Five from the paper. One. How many components does the MCLR have? Four. Two. Is it an internal or an external benchmark? Internal. Three. What do we call the part that comes on top of the benchmark? The spread. Four. How often must a rate with an external benchmark be reset? At least once in three months. Five. A: repo rate. B: three-month treasury bill. C: thirty-six-month treasury bill. Which one is not allowed? C. It is quiet again in that office. Four from memory. One. What is the right order, from the first to the last: base rate, external benchmark, prime rate, MCLR? Prime rate, base rate, MCLR, external benchmark. Second. Name the five periods for which a bank must publish its MCLR. One night, one month, three, six, and one year. Third. Which loans need no benchmark? One example is enough. On your own deposit, or for the staff. And the last. Which two things does the spread cover? The bank's own work and profit, and the customer's risk. Rudresh does the sum himself, on a paper bag. RBI's rate is six, that is the same for everybody like me. Four are for your work and for my risk. If RBI goes down, I go down within three months. And if I send my list late, I pay a fine, but no interest grows on it. He is content. But Mrs D'Souza calls, and she wants more. Eleven hundred crore, all from our bank. Our manager Gowri says no before she has finished. Why can a bank be too small for a customer? For his next visit Rudresh brings eight buns for Gowri's office. One and a half of them are for the steel mill, he says."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

@@ -1,6 +1,6 @@
 # C03b · "When the Reserve Bank Says Stop: Exposure Limits and Loans a Bank May Not Give" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C03b_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 8 / 9 / 9, fixed · second listen before recording, 27 Dec 2026, r8: 7.5 / 8 / 9.5 / 8.5, mended, heard again · second listen before recording, 27 Dec 2026, r9: 7 / 7.5 / 9.5 / 8.5, mended, heard again
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C03b_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 8 / 9 / 9, fixed · second listen before recording, 27 Dec 2026, r8: 7.5 / 8 / 9.5 / 8.5, mended, heard again · second listen before recording, 27 Dec 2026, r9: 7 / 7.5 / 9.5 / 8.5, mended, heard again · second listen before recording, 27 Dec 2026, r10: 8 / 8 / 9 / 9, mended
 - 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: C1.5 (exposure limits and bans). Facts with opened sources: `gemini_ABM_SCRIPT_C03b_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
@@ -141,7 +141,7 @@ N030 · Ignore the two hundred fifty crore rupees of Tier Two capital. Five hund
 
 > 1 C: "Answer: Single = ₹100 cr (500 × 20 %) · Group = ₹125 cr (500 × 25 %) · C Reference Card (not read in full): NBFC limits — Single non-gold NBFC 20% Tier 1; Gold-loan NBFC 7.5% capital funds (+5% if infra); NBFC group 25% Tier 1."
 
-N030a · What if the borrower is itself a finance company, an NBFC? For one NBFC, twenty per cent of Tier One. Old papers say fifteen; that has changed. For a group with NBFCs in it, twenty-five.
+N030a · What if the borrower is itself a finance company, an NBFC? For a single NBFC, the ceiling is twenty per cent of Tier One. Old papers say fifteen, but that has changed. For a group with NBFCs in it, the ceiling is twenty-five per cent.
 
 > 1 C: "Single NBFC: 20 % of Tier 1 (old 15 %) · Group with NBFCs: 25 % of Tier 1"
 
@@ -211,7 +211,7 @@ N042 · Take thirty per cent of forty crore rupees: forty multiplied by thirty p
 
 > 1 C: "Calc: 40 × 30 % = ₹12 cr vs 1000 × 30 % = ₹300 cr → Cap = ₹12 cr"
 
-N042a · And stockbrokers? They ask for guarantees. If the bank gives a guarantee for a stockbroker, half of it must be covered by collateral, and twenty-five per cent of the whole guarantee must be kept in cash.
+N042a · One more rule from the stock market. Stockbrokers often ask banks for guarantees. At least half of such a guarantee must be covered by collateral. And inside that half, twenty-five per cent of the whole guarantee must be kept in cash.
 
 > 1 C: "Guarantee for a stockbroker: 50 % collateral, of which 25 % (of the guarantee) in cash"
 

@@ -1,0 +1,150 @@
+<title>C07b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C07b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/C/C07b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + One name for the money + How much? + What happens at night + Four new things + Small money, no PIN + One square for all + Phillaur, Sutlej Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N080)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N080", "text": "Seven rupees. You have just paid seven rupees for a glass of tea, without a coin, without a word, and Bheemappa has not even looked up. A black and white square hangs on his boiler. Your bank is not his bank. And still a voice from a small box says, seven rupees received. You were asked how that works. Let us stay for a second glass. In past exams this has come more than seventy times. It is the Unified Payments Interface, UPI. The NPCI has made it. Unified means, one app for the accounts of all your banks. And from it to every other bank. Rasool, who drives an auto, says, but nobody has my account number. That is the beauty of it. You have a name instead. Rasool at some bank. It is the Virtual Payment Address, the VPA. Behind the name there is the account, but nobody sees it. And it goes in two directions. You send money. That is push. Or somebody asks you for it, and you say yes. That is pull. Only one thing must be clear, and it saves people their savings. To get money, one never types a PIN. Rasool sells his old phone. The buyer writes, type your PIN, then you get the money. What should Rasool do? Nothing. It is a fraud. Is UPI only between two accounts of the same bank? No. Between all banks that take part. How much can you send? On one day, usually up to one lakh rupees. For a few important things more is allowed. Tax. School fees. The hospital. Shares in a new issue, an IPO, and government bonds bought directly from RBI. There it is five lakh at one time. And how often? To other people, up to twenty times a day, but many banks stop at ten. In old question papers the answer is ten. Rasool must pay a hospital bill of three lakh fifty thousand. And his neighbour wants to lend three lakh fifty thousand to a friend. For whom does UPI work in one go? Only for the hospital. The seven rupees were with Bheemappa at once. But the two banks did not pay each other seven rupees at once. That would be crazy. They count, and settle among themselves in rounds, twelve times a day. Ten rounds for the payments, two for the disputes. In older books you see eight, or four. An old paper also asks how long the app waits for an answer. There it was one hundred and eighty seconds. All on the same day. So the paper calls it T plus zero. And if a UPI payment fails after the debit? It must come back by itself. To a friend by T plus one day, to a shop by T plus five. And the other way round? The app says paid, but in the evening the debit is not yet in his statement. Usually that is only a delay between the computers. A question offers T plus zero, T plus one, and T plus two for the settlement of UPI. Which one do you take? T plus zero. Later the NPCI improved it, and called it UPI two point zero. Four things came with it. The first. Bheemappa may now also pay from his overdraft, not only from what he has. The second. He books a hall today, and the money is only taken on the day of the feast. Until then it is blocked. That is a one-time mandate. The third. Before he pays the milk, he sees the bill in the app. Invoice in the inbox. And the fourth. For that, he points to his old QR code stand. In March someone pasted a fake QR code over it at night. For two days all his tea money went to a stranger. That is why there is the signed intent and QR. The app checks first if the square is genuine, and whose it is. Which of the four helps against a false sticker? The signed intent and QR. A man rents a car for next week. The money should be blocked now, and taken later. Which one is that? The one-time mandate. At six in the evening forty people stand here. If each of them typed a PIN, the tea would get cold. So there is UPI LITE. You put a little money into it, and pay without a PIN. Each payment must be below one thousand rupees. And not more than five thousand may be in it. In old books it is five hundred, and two thousand. And the app of the NPCI itself is called BHIM, Bharat Interface for Money. BHIM uses three-factor authentication: your registered phone, your app passcode, and your UPI PIN. Back to UPI LITE. You want to pay eight hundred and forty rupees from it. Do you need a PIN? No. Bheemappa's old boiler had four squares, one for each company. Today one is enough. Bharat QR is the square that all cards and UPI understand. RuPay, Visa, Mastercard and American Express made it together. It is made for people who pay shops. Person to merchant. And Bheemappa's mother, with her old phone? She can use USSD by dialling star nine nine hash, and remember, RBI regulates it, not TRAI, the telecom regulator. And since March twenty twenty-two there is something better for her, UPI one two three Pay. She calls, or gives a missed call, and pays. Up to ten thousand rupees. A shop has one QR code. Rasool pays on it with a Visa card, and his wife with UPI. Which QR code is that? Bharat QR. Finish your glass. In Phillaur, on the Grand Trunk Road, Simran of Sutlej Commercial Bank teaches a room full of truck drivers. Harjit wants to send ninety thousand to his brother by UPI, and after that thirty thousand more, on the same day. What happens? The second one is refused. One lakh is the limit for the day. Manpreet has lost fifty rupees at a tea stall. It failed, but it was debited. How long may the bank take? Five days. An old driver has a phone with buttons, and no internet. What does Simran show him? UPI one two three Pay, or star nine nine hash. Somebody asks, must I first register the receiver, with his account number? What does she say? No. The name, the number of his phone, or the square is enough. Five from the paper. One. What does VPA stand for? Virtual Payment Address. Two. How many settlement rounds has UPI on one day? Twelve. Three. What is the limit of UPI for a new share issue? Five lakh rupees. Four. Which app is from the NPCI itself? BHIM. Five. For which kind of payment was Bharat QR made? From a person to a merchant. The boiler is off, and three things. One. The four new things of two point zero? Overdraft, one-time mandate, invoice in the inbox, signed QR. Second. When do you need no PIN? In UPI LITE below one thousand rupees, and never for receiving. And the last. What stays hidden behind your name? The account number. Rasool repeats it at the traffic light, to a passenger who did not ask. One name, all banks. One lakh a day, but for a hospital five. In the evening the banks count it among themselves. And if somebody wants your PIN so that you get money, drive on. And yet all that is only a message about money in a bank. Bheemappa asks, could the money itself live in my phone, like a note in my pocket, without any bank in between? You leave ten rupees for the seven. Keep the change, you say. There is no change, says Bheemappa."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

@@ -1,0 +1,150 @@
+<title>B20 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B20 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/B/B20/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + The sheet with the house + The sheet with the field + The other sheets + The people at the edge + Akot, Bordi Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N063)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N063", "text": "Eight sheets of paper hang on a string across the hall of Kadamba Bank in Hosapete, like clothes on a line. Duck your head. They are the eight groups of the priority sector. Two of them, export and others, we leave alone today. Under each of the other six we put its number. Under one sheet a young couple is waiting already, the Doddamanis. You were asked about them. A housing loan of forty lakh, does it count as priority sector? And one of sixty? In Hosapete, neither. In Bengaluru the first one would. It depends on how many people live in the town. There are three kinds of towns. First, those with fifty lakh people or more. There a loan up to fifty lakh counts. Those with ten lakh people up to fifty. There it is forty-five. And the smaller ones, like ours. Thirty-five. Fifty, forty-five, thirty-five. This has come thirteen times. Those three are for the loan. There is a second limit, for the price of the house itself. Sixty-three lakh in the largest towns, fifty-seven in the middle ones, forty-four in the small ones. And what if somebody only borrows to repair his house? Then the priority sector limit is much smaller: fifteen, twelve, and ten lakh. And Keerthana, who wants to buy a flat with a loan from her own bank? Loans to the bank's own staff do not count at all. A town has twenty lakh people. The loan is forty-four lakh, and the flat costs fifty-five. Does it count? Yes. It is under forty-five, and under fifty-seven. If an older book shows only two kinds of towns, it is from before April twenty twenty-five. Leave its numbers alone. Next to the house hangs agriculture. Nagappa and his onions count, whatever he borrows for the field. And his cow, his fish pond, and his bees? They count too. We call them allied activities. But if a company grows onions, there is a limit of four crore rupees. In old books it is two. If he stores his onions in a warehouse and borrows on the receipt, you know the line from the bailment class. Ninety lakh on a negotiable receipt, sixty on another one, for twelve months. And somebody who builds the warehouse itself, or a cold store? That is agriculture infrastructure. There the line is one hundred crore, from all banks together. A company grows grapes and borrows three crore. Another company builds a cold store and borrows eighty crore. Do they count? Both do. Four sheets are left, and each of them has one or two numbers. We go slowly. The student is easy. Twenty-five lakh, here or abroad. In old books it is twenty. The next sheet is for micro, small and medium enterprises. If they are registered as such, every loan counts. Only for a start-up there is a line, fifty crore. Then social infrastructure, the basic facilities a town needs. For schools, drinking water, and toilets, the limit is eight crore per borrower. For a hospital it is twelve crore, but not in the largest cities. And the last sheet, renewable energy, solar and wind. Thirty-five crore for a plant. And ten lakh for a family that puts panels on its roof. And each loan hangs on one sheet only. You cannot count the farmer's solar pump twice toward the forty per cent total. Three borrowers. A school wants seven crore. A student wants thirty lakh. A family wants panels for eight lakh. Which one is over the line? The student. Twenty-five is his line. Now Sakamma comes in with a tower of baskets. She weaves them at home. For her Gowri has a red pencil. Because inside these eight sheets there are people who are weaker than the others. The bank must reach twelve per cent with them alone. Small and marginal farmers belong to them. Craftsmen, village and cottage industries, if the credit is not above two lakh. Scheduled castes and scheduled tribes. Self help groups. People who get a loan under certain government programmes. A single woman borrower, up to two lakh. In old books it is one. Only Urban Cooperative Banks are exempt from this limit. And people who are deep in debt with a moneylender. For a farmer there is no line. For others one lakh, to pay the moneylender off. Here is the trap. Do all small and medium enterprises belong to the weaker sections? No. They are priority sector, but they are not weak as a group. And the small farmer? Within the sub-targets, he hangs on two pegs. He counts for the ten per cent small-farmer sub-target and also for the twelve per cent weaker-sections sub-target. Now take the pencil yourself. In Akot, Mangesh at Bordi Commercial Bank has a pile of loans and must write yes or no on each. Mrs Gulhane buys a house for forty lakh. The town has two lakh people, and her loan is thirty-four. Yes or no? Yes. Saleem carves combs from wood. He borrows one lakh eighty thousand. Is he in the weaker sections? He is. Akot Agro Limited grows oranges and borrows six crore for it. Yes or no? No. The limit is four crore. And a colleague of Mangesh got a home loan of twenty lakh from the same bank. Does it count? It does not count. Five from the paper. One. Up to what amount does an education loan count? Twenty-five lakh. Two. A housing loan in a town of fifty lakh people or more counts up to what amount? Fifty lakh. Three. Which one is not in the weaker sections: self help groups, small farmers, or medium enterprises? Medium enterprises. Four. What is the limit for agriculture infrastructure? One hundred crore. Five. A loan to an individual woman counts up to which sum? Two lakh. Before we take the sheets down, let us quickly revise three things. One. What are the three housing loan limits for the three town sizes? Fifty, forty-five, thirty-five lakh. Second. A school, a hospital, a solar plant: how much for each? Eight, twelve, thirty-five crore. And the last. Whose housing loan never counts? The bank's own staff. Sakamma sells one basket to the Doddamanis, and tells them what she understood. If you borrow thirty-five here, you are on the sheet with the house. For forty you must move to the city. My baskets are on the sheet of the small workshops. And the red line under my name means that they must not forget me. Now think of our neighbour, a bank with only glass towers for customers. It finds no farmer at all, and in March it is far below forty. Another bank has far too many farmers. Could the one help the other, without giving away one single farmer? When it rains in through the window, the sheet with the word agriculture gets wet first. Of course, says Nagappa."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

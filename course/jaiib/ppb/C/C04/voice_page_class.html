@@ -1,0 +1,150 @@
+<title>C04 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C04 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/C/C04/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Banking without a counter + Who thought of it? + Three ways to be connected + Brown and white + The rules for the white ones + More colours + Barwani, Tapti Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N082)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N082", "text": "Half past nine at night, and the bank is closed. But a small room next to the door is full of light. In it stands the machine, and in front of it, on a plastic chair, sits Annappa, the watchman. He makes room for you. People come here at all hours, he says, and none of them asks whose machine it is. You were asked that. The board says Kadamba Bank. But on the back, where nobody looks, there is another name. By the end you will know why. Forty years ago there was only one way to your money, to come to the counter before two o'clock. Today there are many other ways. All of them together are called alternate delivery channels. The machine here. The app on the phone. The website. The small machine in a shop. And the telephone. With the telephone you can do more than most people think. Annappa's wife cannot read well. She calls, a voice answers, and she stops a lost cheque. She can also move money between her own accounts, get a new PIN, or ask for her interest certificate. There are even branches where a customer meets almost only machines, the Digital Banking Units. A bank that has done digital banking before needs no new permission from RBI for each of them. Behind all these ways stands the same thing. The core banking of the bank. So the balance is the same everywhere. Mother stops a cheque by telephone. Son looks at his balance on a website. Which of the two uses an alternate channel? Both. You know the man already. C. Rangarajan, with the machines on the counter. His committee also said that India should have such cash machines. ATM stands for Automated Teller Machine. A teller is the cashier at the bank counter. If it stands at the branch, it is an on-site one. If it stands at the station or in a hospital, it is off-site. Annappa has seen a lot in eleven years. The first machine here was silly, he says. It gave my cousin two thousand rupees, although he had only three hundred. That one was not connected to the database of the bank. It could not see any balance. So it had a fixed limit for everybody. It was an offline machine. Then came one that asks the core banking at once, before it pays. That is an online machine. And today a third thing is added. You can come with the card of any other bank. The machines of all banks are connected to one common switch. Those are networked ones. You have that switch already, from the lesson on SWIFT. The National Financial Switch. It was started by IDRBT, RBI's banking technology institute, in two thousand and four. Since December two thousand nine, it has been run by NPCI. And in Mallige's village the grocer has one that fits into his hand. It reads the finger of the customer, and the grocer gives the money out of his drawer. It is a micro ATM. A machine lets everybody draw five hundred rupees, and compares it only in the evening. Which kind is it? An offline one. A customer of Kadamba Bank draws money at the machine of another bank. Which kind makes that possible? A networked one. Now to the back of the machine. A bank has better things to do than to repair motors and pay rent for small rooms. So it lets a company do it. The company owns the machine, pays the rent, and repairs it. The bank is called the sponsor bank. It brings the cash, gives the connection, and puts its name on it. That is a Brown Label ATM. And now you know what stands in front of you. And then there is one on the highway, without the name of any bank. There is only the name of a company. It is the White Label ATM. It belongs to a company that is not a bank. It sets it up, owns it, and runs it. So look at the name first. A bank's name outside, a company's machine inside, that is brown. No bank's name at all, that is white. On a machine there is the sign of a large bank. The room, the machine and the repairs belong to a company from Chennai. Brown or white? Brown. In a Brown Label machine the motor is broken. Who must send the mechanic, the bank or the company? The company. The bank looks only after cash and name. RBI opened this door in twenty twelve. Can anybody set up such a White Label ATM? No. RBI must authorise it under the Payment and Settlement Systems Act of two thousand seven. And the company must maintain a net worth of at least one hundred crore rupees, at all times. Why did RBI want them at all? Because the banks put their machines where the money is, in the cities. The villages had none. So there is a rule for where they must be placed. For each machine in a city, two in small towns, and three in the villages. In older books you find three schemes for this, A, B and C. They do not exist any more. Which cards can you use there? Cards of any bank. But you cannot bring money to it. It takes no deposits. And the company may not ask the customer for a fee. It gets its money from his bank. And it may show advertisements on the screen. A company has ten machines in Mumbai. How many must it have in small towns, and how many in villages? Twenty, and thirty. Somebody says, White Label ATMs carry the name of a bank. Somebody else says, they belong to non-bank companies. Who is right? The second one. Annappa laughs. So there are brown and white ones. Are there green ones too? There are, but only in the question papers, almost never on the street. Yellow is for buying on the internet, e-commerce. That one is asked most. Green like a field, for farming. Orange for shares. And pink for women. Which colour is for e-commerce, and which one for farmers? Yellow, and green. Leave Annappa his tea, and try the rules yourself. In Barwani, not far from the river, Shivani of Tapti Commercial Bank wants a new machine, and everybody advises her. She wants the name of her bank on it, but no work with motors and rent. Which kind should she take? A Brown Label one. Badri has a company with a worth of eighty crore, and he wants to run machines under his own name. What is in his way? It is too little. He needs one hundred crore. Kalpana wants to put eight hundred rupees into a white machine at the petrol pump. Can she? No. It takes no deposits. A farmer comes with another bank's card to Shivani's machine. Through which network does it reach his account? Through the National Financial Switch. Five from the paper. One. Who owns and runs a White Label machine? A non-bank company that RBI has authorised. Two. Who looks after the cash in a Brown Label machine? The sponsor bank. Three. Under which Act are the white ones allowed? The Payment and Settlement Systems Act of two thousand seven. Four. What is a machine called that is not connected to the database, and pays up to a fixed limit? An offline one. Five. For what is a Yellow Label machine? For e-commerce. It is ten o'clock, and three things. One. Brown and white. What is the first thing you look at? At the name on it, whether it is a bank's. Second. City, small town, village. In which ratio must the white ones stand? One, to two, to three. And the last. Who runs the National Financial Switch today? The NPCI. Annappa sums it up for the next customer, who only wants his money. This one here is brown. The machine belongs to a company, the notes and the name belong to us. Out on the highway there is a white one, no bank at all. And both know your card, because one switch connects them. The customer draws five hundred. It is his sixth time this month. The machine asks him something, and he presses yes without reading. What did it ask him? Annappa has a note under his chair: machine empty, call our manager Gowri. He hopes that he will not need it."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>
