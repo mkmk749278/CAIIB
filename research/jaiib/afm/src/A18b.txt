@@ -48,6 +48,9 @@ Accrued interest is a claim. Asset or liability? || ACCRUED INTEREST: asset or l
 A current asset. || CURRENT ASSET
 And in the fourth case, money has come that you have not earned yet. A member has paid next year's locker rent in March. This is unearned income, or income received in advance. || 4. UNEARNED income = income received IN ADVANCE
 You still owe that member the use of the locker, so it is a liability, and you reduce this year's income. Debit rent received, credit rent received in advance. || Rent Received Dr → To Rent Received in Advance · LIABILITY
+In the books it counts as a person whom we owe something, a representative personal account. So it stands on the credit side, among the current liabilities. || REPRESENTATIVE PERSONAL account · CREDIT balance · CURRENT LIABILITY
+Two more entries of this kind you know already. The depreciation of the year, and a provision for debts that may never be paid. || also ADJUSTING entries: DEPRECIATION · PROVISION for DOUBTFUL DEBTS
+And something quite unexpected, like a flood, is shown on a line of its own in the profit and loss account. || UNEXPECTED items, e.g. FLOOD: shown SEPARATELY
 Four cases, four words. Which two are assets? || Outstanding · prepaid · accrued · in advance: which TWO are ASSETS? || 11
 Prepaid and accrued. || ASSETS: PREPAID expense, ACCRUED income
 And which two are liabilities? || Which two are LIABILITIES? || 7

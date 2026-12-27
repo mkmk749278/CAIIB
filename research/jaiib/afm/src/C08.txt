@@ -44,7 +44,7 @@ What if the company sells new shares in October? Their money has worked for only
 Two lakh shares at the beginning, fifty thousand more after six months. || 2,00,000 + 50,000 × 6/12
 How many do we count? || WEIGHTED AVERAGE = ? || 9
 Two lakh twenty-five thousand. The weighted average. || 2,25,000
-Suppose profit after tax, also called net income, is twenty lakh, and preference dividend is one lakh. Take a moment to divide nineteen lakh by two lakh twenty-five thousand. || 19,00,000 ÷ 2,25,000 = ? || 12
+Suppose profit after tax, also called net income, is twenty lakh, and preference dividend is one lakh. What do you get if you divide nineteen lakh by two lakh twenty-five thousand? || 19,00,000 ÷ 2,25,000 = ? || 12
 Eight rupees forty-four. || Rs 8.44
 ## Two companies side by side
 Now a question with two companies, and it looks terrible, but you can do it. Company A sells for thirty lakh and has fifteen lakh before interest and tax. || A: SALES 30 · EBIT 15 lakh

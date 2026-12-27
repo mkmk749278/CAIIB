@@ -1,0 +1,119 @@
+# D13 · "Ninety-five tonnes come out" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: D4.15 to D4.20 (process costing: flow, normal loss, abnormal loss and gain, equivalent units, inter-process profit).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module D · May / June 2027 · rules as on 31 December 2026". Cost accounting practice for process accounts; AS 2 and Ind AS 2 (no LIFO).
+- Story: Chennai: Arul's cement works, his plant manager; Kuttalam: Sankari, Marimuthu. Case: Bodi (Vaigaiyar Bank): Paavai, Anbu.
+- Greeting / goodbye: fresh for D13.
+===
+## Opening
+In Arul's cement works one hundred tonnes go into the mill, and ninety-five come out. Has somebody stolen five tonnes? || 100 TONNES in, 95 out: STOLEN?
+The plant manager laughs. No, that is dust and moisture, it happens every day. But last Tuesday it was only eighty-eight. And that is no longer funny. || DUST, MOISTURE: always · but 88?
+The whole art of this class lies in that. What was lost because it had to be, and what was lost because somebody slept? || had to be → NORMAL · need not → ABNORMAL
+We first look at how such a works counts at all. Then at the two losses, with the sums. And then at what is only half finished on the thirty-first of March. || PROCESS → LOSSES → HALF FINISHED
+## One stage after the other
+Limestone is crushed, then ground, then burned, then ground once more. What leaves one stage is the raw material for the next. || OUTPUT of one stage = INPUT of the next
+At the end every bag is like the other. Nobody can say, this bag was made for Mr Mani. That is process costing. || PROCESS COSTING: HOMOGENEOUS product, CONTINUOUS stages
+Fourteen past questions want the industries. Oil refining, chemicals, paper, sugar, cement, soap, paint, cloth. || OIL · CHEMICALS · PAPER · SUGAR · CEMENT · SOAP · TEXTILES
+And what does not belong here? A shop, a bus, a tailor who works by measure, a painter of pictures. || NOT: RETAIL · TRANSPORT · TAILOR · PAINTINGS
+Each stage has an account of its own. In it stand the material, the wages and the overheads of the stage, and from it comes an average cost per tonne. || each PROCESS: own ACCOUNT → average COST per UNIT
+Mostly the stages follow one after the other. That is sequential. Sometimes two run side by side and meet later, that is parallel. And sometimes one material is divided into different goods, that is selective. || SEQUENTIAL · PARALLEL · SELECTIVE
+Oil refinery, car maker, chemical works, fashion designer. Which two use process costing? || OIL REFINERY · CARS · CHEMICALS · FASHION: which 2? || 10
+The oil refinery and the chemical works. || OIL REFINERY · CHEMICALS
+What kind of products come out of a process, all alike or each different? || PRODUCTS: ALIKE or DIFFERENT? || 6
+All alike. || HOMOGENEOUS
+## The loss that belongs to it
+Petrol evaporates. Mangoes lose water in the sun. Nobody is to blame, and you know it before. That is the normal loss. || NORMAL LOSS: UNAVOIDABLE, EXPECTED · evaporation, shrinking
+Who pays for it? The good pieces. They carry the cost of the lost ones with them. || paid by the GOOD UNITS
+If the waste can still be sold, that money is taken off first. || minus SCRAP VALUE
+So the formula has two steps. From the cost take away the scrap value. And divide by the number that should come out. || COST per UNIT = (TOTAL COST − SCRAP of NORMAL LOSS) ÷ (INPUT − NORMAL LOSS)
+Now a sum from the paper. Ten thousand pieces go in, and the cost is five lakh rupees. Ten per cent are lost normally, and each lost piece brings twenty rupees as scrap. First, how many pieces are lost, and what does the scrap bring? || INPUT 10,000 · COST 5,00,000 · LOSS 10% · SCRAP Rs 20: LOST? SCRAP? || 15
+One thousand pieces, and twenty thousand rupees. || 1,000 × 20 = Rs 20,000
+Now the cost of one good piece. Four lakh eighty thousand, divided by nine thousand. || 4,80,000 ÷ 9,000 = ? || 13
+Fifty-three rupees and thirty-three paise. || Rs 53.33
+If the loss brings no money at all, like petrol in the air, only the number falls, and the cost stays. || no SCRAP VALUE: divide the FULL COST by fewer UNITS
+And in the account the normal loss is written only at its scrap value. Never at the full cost. || in the ACCOUNT: at SCRAP VALUE only
+Once more, a small one. Cost fifty thousand, one thousand pieces, ten per cent lost, five rupees of scrap each. What does a good piece cost? || 50,000 · 1,000 · LOSS 10% · SCRAP Rs 5: per UNIT? || 19
+Fifty-five rupees. || (50,000 − 500) ÷ 900 = Rs 55
+Evaporation, breakdown of a machine, carelessness. Which one is a normal loss? || EVAPORATION · BREAKDOWN · CARELESSNESS: NORMAL? || 8
+Evaporation. || EVAPORATION
+## The loss that need not have been
+Now that Tuesday. Of every hundred tonnes five may be lost, and twelve were lost. The seven too many are the abnormal loss. || EXPECTED 95 · CAME 88 → ABNORMAL LOSS 7
+Theft, a broken machine, a worker who fell asleep. That could have been avoided. || THEFT · BREAKDOWN · NEGLIGENCE
+And may the good tonnes pay for this as well? No. Otherwise the customers would pay for sleeping workers. || the GOOD units do NOT pay
+So these seven tonnes get the same cost as the good ones. And with this value they leave the process and go to the costing profit and loss account. || valued like GOOD UNITS, at NORMAL COST → COSTING PROFIT AND LOSS
+If the spoiled goods still bring scrap money, it is taken off there. || minus their SCRAP VALUE
+Take our small sum again. The good piece costs fifty-five, and nine hundred should come out. But only eight hundred and eighty come. What is the abnormal loss worth? || EXPECTED 900 · CAME 880 · Rs 55: ABNORMAL LOSS? || 14
+One thousand one hundred rupees. || 20 × 55 = Rs 1,100
+The scrap of these twenty brings five rupees each. How much goes to profit and loss in the end? || 1,100 − 20 × 5 = ? || 10
+One thousand. || Rs 1,000
+Now the opposite. One day nine hundred and ten come out, ten more than expected. That is an abnormal gain. || CAME 910 > 900: ABNORMAL GAIN
+It has the same value per piece, fifty-five. It is written on the left side of the process account, and then it goes to the profit. || at NORMAL COST · DEBIT the PROCESS ACCOUNT → PROFIT
+But a little must be taken off. Ten pieces less were lost, so there is also less scrap to sell. || minus the SCRAP not sold
+So how much is the gain in the end? || 10 × 55 − 10 × 5 = ? || 11
+Five hundred rupees. || Rs 500
+On which value is an abnormal loss counted, the scrap value or the cost of a good piece? || ABNORMAL LOSS at ? || 8
+The cost of a good piece. || NORMAL COST per UNIT
+And who bears the normal loss? || NORMAL LOSS: who pays? || 6
+The good pieces. || GOOD UNITS
+## Half finished on the thirty-first of March
+The mill does not stop because the year ends. On that evening there is always something inside that is neither raw nor finished. How do you count it? || 31 MARCH: WORK IN PROGRESS
+Two half cups of tea are as much tea as one full cup. With this thought it works. || 2 HALF cups = 1 FULL cup
+You turn half-finished pieces into finished ones. The number, times how far they are. These are the equivalent units. || EQUIVALENT UNITS = UNITS × DEGREE OF COMPLETION
+Two hundred bolts are three quarters finished. How many whole ones is that? || 200 × 75% = ? || 8
+One hundred and fifty. || 150 EQUIVALENT UNITS
+But careful. The material usually goes in at the beginning, all at once, and the work grows slowly. So you must count each of them for itself. || MATERIAL and LABOUR: SEPARATELY
+In a mixing hall stand one thousand pieces. The material is ninety per cent in, the work thirty per cent done. How many units is that for the material, and how many for the work? || 1,000: MATERIAL 90%, LABOUR 30%: EQUIVALENT? || 13
+Nine hundred for the material, and three hundred for the work. || 900 · 300
+And with five thousand pieces, all the material in, and sixty per cent of the work done? || 5,000: MATERIAL 100%, LABOUR 60%: ? || 11
+Five thousand, and three thousand. || 5,000 · 3,000
+Now a whole month. One thousand pieces were begun. Eight hundred are finished, and two hundred are left. In those the material is complete, but only half the work is done. || 1,000 begun · 800 DONE · 200 LEFT: MATERIAL 100%, WORK 50%
+The material cost forty thousand rupees, and the work twenty-seven thousand. How many units do you count for each? || UNITS for MATERIAL? for WORK? || 15
+One thousand for the material. Nine hundred for the work, eight hundred and a hundred. || MATERIAL 800 + 200 = 1,000 · WORK 800 + 100 = 900
+So one piece costs forty rupees of material, and thirty of work. What is the stock of half-finished pieces worth? || 40,000 ÷ 1,000 = 40 · 27,000 ÷ 900 = 30: STOCK = ? || 17
+Eleven thousand rupees. || 200 × 40 + 100 × 30 = Rs 11,000
+If something was already inside at the beginning of the month, there are two ways to count. You mix the old and the new costs, that is the weighted average. Or you finish the old ones first, that is first in, first out. || OPENING stock: WEIGHTED AVERAGE or FIFO
+The third way that you may remember, last in, first out, is not used here, and the standards do not allow it either. || LIFO: NOT used, not allowed by AS 2, Ind AS 2
+Which method is not used to value work in progress? || WORK IN PROGRESS: not by ? || 6
+Last in, first out. || LIFO
+Four hundred pieces, a quarter done. How many equivalent units? || 400 × 25% = ? || 7
+One hundred. || 100
+## Profit inside the house
+One last thing. Arul wants to know whether each hall is worth its money. So the mill sells to the kiln, not at cost, but with a small profit. || MILL → KILN: at COST + PROFIT
+This is called inter-process profit. It shows how good each hall is. || INTER-PROCESS PROFIT: each stage as a PROFIT CENTRE
+But is it earned? Not as long as the cement lies in the own store. You cannot get rich by selling to yourself. || not REALISED while the stock is still in the HOUSE
+So the account has three columns, total, cost and profit. And the profit that sits in the stock at the end of the year is taken out again. || 3 COLUMNS: TOTAL · COST · PROFIT → PROVISION for UNREALISED PROFIT
+The share is found like this. Profit column over total column, times the stock. || UNREALISED = PROFIT ÷ TOTAL × CLOSING STOCK
+In the last hall the total is two lakh, and forty thousand of it is profit. The stock there is worth fifty thousand. How much of it is unrealised profit? || 40,000 ÷ 2,00,000 × 50,000 = ? || 13
+Ten thousand rupees. || Rs 10,000
+In the balance sheet, does the stock stand at cost, or with this inner profit? || BALANCE SHEET: STOCK at ? || 7
+At cost. || COST
+## Bodi, Vaigaiyar Bank
+Now let us test you in Bodi, where it smells of cardamom in every street. At Vaigaiyar Bank, Anbu has the books of a soap factory, and Paavai brings the calculator. || Vaigaiyar Bank, Bodi
+Two thousand kilos go in, the cost is ninety-five thousand rupees, and five per cent are lost without any scrap value. What does a good kilo cost? || 2,000 KG · 95,000 · LOSS 5%, no SCRAP: per KG? || 16
+Fifty rupees. || 95,000 ÷ 1,900 = Rs 50
+But only one thousand eight hundred and sixty kilos came out. How much is the abnormal loss worth? || EXPECTED 1,900 · CAME 1,860: ABNORMAL LOSS? || 12
+Two thousand rupees. || 40 × 50 = Rs 2,000
+The clerk has added these two thousand to the price of the soap. Is that right? || ABNORMAL LOSS into the PRICE: right? || 8
+No. It goes to the costing profit and loss account. || NO → COSTING PROFIT AND LOSS
+And three hundred kilos stand in the cooling room, two thirds finished. How many units? || 300 × 2/3 = ? || 8
+Two hundred. || 200
+## Five questions, the way the paper asks them
+Anbu washes his hands with a sample, and we take five questions, the way the paper asks them. First. Paper, retail, handmade paintings. Which one uses process costing? || 1. PAPER · RETAIL · PAINTINGS: PROCESS COSTING? || 7
+Paper. || PAPER
+Second. What kind of loss is the evaporation of petrol? || 2. EVAPORATION of petrol: ? || 6
+A normal loss. || NORMAL LOSS
+Third. Where does the abnormal loss go in the end? || 3. ABNORMAL LOSS → ? || 7
+To the costing profit and loss account. || COSTING PROFIT AND LOSS
+Fourth. How do you find equivalent units? || 4. EQUIVALENT UNITS = ? || 8
+Units times degree of completion. || UNITS × % COMPLETE
+Fifth. More came out than expected. What is that? || 5. more than EXPECTED: ? || 6
+An abnormal gain. || ABNORMAL GAIN
+## From memory
+Go once through the mill, from the gate to the store. || M: SAME product, STAGES → NORMAL LOSS: good units pay, only scrap value → ABNORMAL LOSS: at normal cost → P&L · ABNORMAL GAIN → profit → HALF DONE: UNITS × %, material and work apart, no LIFO → INNER PROFIT: out of the stock
+Write the formula for the cost of a good piece in your head. What stands on top, and what below? || COST per UNIT = ? ÷ ? || 14
+On top, the cost minus the scrap value. Below, the input minus the normal loss. || (COST − SCRAP) ÷ (INPUT − NORMAL LOSS)
+Why must the good pieces not pay for an abnormal loss? || why not on GOOD UNITS? || 10
+Because it could have been avoided, and would only make them look expensive. || AVOIDABLE, not part of the COST
+From the sugar mill next to Bodi a dark, sweet stream runs into a tank. It is not sugar, and nobody planned it. And yet a lorry comes every week and pays for it. || SUGAR MILL: a dark, sweet STREAM: MOLASSES
+What does that cost, and what does the sugar cost then? || next: JOINT PRODUCTS, BY-PRODUCTS, SERVICES

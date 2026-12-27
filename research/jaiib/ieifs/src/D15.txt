@@ -76,10 +76,12 @@ Now there are two categories. Category one may do everything. || CATEGORY I: ALL
 Category two may do everything except one thing. It may not manage a share issue on the main board, that is the large market for the big companies. || CATEGORY II: all EXCEPT equity issues on the MAIN BOARD
 It may still manage a small company's issue on the S-M-E platform, or a bond issue. || Category II may: SME issues, debt issues
 How much capital do they need? Category one, a net worth of fifty crore. Category two, ten crore. || NET WORTH: Category I Rs 50 CRORE · Category II Rs 10 CRORE
+If they promise to buy unsold shares, they may promise at most twenty times their liquid net worth. || UNDERWRITING: at most 20 × LIQUID NET WORTH (Cat I Rs 12.5 crore · Cat II Rs 2.5 crore)
 A part of it must be readily available as liquid net worth, and it is a quarter in each category: twelve and a half crore, and two and a half crore. || LIQUID NET WORTH: Rs 12.5 CRORE · Rs 2.5 CRORE
 The old figure was five crore. Many books still print it. || OLD: Rs 5 crore
 Firms that already held a licence are given phased time to build up their capital, with the first milestone at the end of March twenty twenty-seven. || Existing firms: first step by 31 MARCH 2027
 They also need people. At least two with a professional degree, in finance, law, accounts or management. || At least 2 PROFESSIONALLY QUALIFIED people
+They keep their records for eight years, and answer a complaint within twenty-one days. And if they hold ten per cent of the votes in a company, it counts as related to them. || RECORDS: 8 YEARS · COMPLAINT: 21 DAYS · ASSOCIATE: 10% VOTING
 And the registration does not expire. It stays valid until SEBI suspends or cancels it. || REGISTRATION: PERMANENT, unless suspended or cancelled
 Some old questions speak of four categories. So here they are, once. || OLD RULES: 4 categories, until 1997
 Category one did everything, issue management too. Two could advise, underwrite and co-manage. Three could underwrite and advise. And four could only give advice, and needed no capital. || OLD: I = all · II = co-manager, underwriter, adviser · III = underwriter, adviser · IV = ADVISER only, NIL capital

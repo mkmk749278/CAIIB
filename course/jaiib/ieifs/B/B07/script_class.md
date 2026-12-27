@@ -1,6 +1,6 @@
 # B07 · "Two bags, two numbers" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 23 of 23 past questions · last two fresh listeners 9 / 9 / 9.5 / 9.5 and 8.5 / 8.5 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B3.5 (CPI, WPI, GDP deflator, weights, base years, the inflation target).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module B · May / June 2027 · rules as on 31 December 2026".
 - Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customers: Kashibai (pension), Badri (grain trader). Case: Tapti Commercial Bank, Bhusawal: Rohini, Farooq.

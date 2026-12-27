@@ -168,224 +168,236 @@ N038 · You still owe that member the use of the locker, so it is a liability, a
 
 > 1 C: "Rent Received Dr → To Rent Received in Advance · LIABILITY"
 
-N039 · Four cases, four words. Which two are assets?
+N039 · In the books it counts as a person whom we owe something, a representative personal account. So it stands on the credit side, among the current liabilities.
+
+> 1 C: "REPRESENTATIVE PERSONAL account · CREDIT balance · CURRENT LIABILITY"
+
+N040 · Two more entries of this kind you know already. The depreciation of the year, and a provision for debts that may never be paid.
+
+> 1 C: "also ADJUSTING entries: DEPRECIATION · PROVISION for DOUBTFUL DEBTS"
+
+N041 · And something quite unexpected, like a flood, is shown on a line of its own in the profit and loss account.
+
+> 1 C: "UNEXPECTED items, e.g. FLOOD: shown SEPARATELY"
+
+N042 · Four cases, four words. Which two are assets?
 
 > 1 C: "Outstanding · prepaid · accrued · in advance: which TWO are ASSETS?" · H: 11 s
 
-N040 · Prepaid and accrued.
+N043 · Prepaid and accrued.
 
 > 1 C: "ASSETS: PREPAID expense, ACCRUED income"
 
-N041 · And which two are liabilities?
+N044 · And which two are liabilities?
 
 > 1 C: "Which two are LIABILITIES?" · H: 7 s
 
-N042 · Outstanding expenses, and income received in advance.
+N045 · Outstanding expenses, and income received in advance.
 
 > 1 C: "LIABILITIES: OUTSTANDING expense, income IN ADVANCE"
 
 ## The stock at the end
 
-N043 · Before we move to closing the books, remember one figure that can spoil the profit here, and Zakira always checks it herself: the closing stock.
+N046 · Before we move to closing the books, remember one figure that can spoil the profit here, and Zakira always checks it herself: the closing stock.
 
 > 1 C: "CLOSING STOCK: one figure that moves the PROFIT"
 
-N044 · Because closing stock reduces the cost of goods sold, it stands on the credit side of the trading account. So if somebody counts five thousand too much, both gross profit and net profit jump five thousand too high.
+N047 · Because closing stock reduces the cost of goods sold, it stands on the credit side of the trading account. So if somebody counts five thousand too much, both gross profit and net profit jump five thousand too high.
 
 > 1 C: "Closing stock +5,000 → GROSS profit +5,000 → NET profit +5,000"
 
-N045 · You find it and correct it. What happens to the gross profit?
+N048 · You find it and correct it. What happens to the gross profit?
 
 > 1 C: "You correct the overstated stock: gross profit?" · H: 8 s
 
-N046 · It falls by the same amount.
+N049 · It falls by the same amount.
 
 > 1 C: "FALLS by the same amount"
 
 ## Closing: empty the incomes and the expenses
 
-N047 · Everything is in its year now. So the incomes and expenses have done their work, and they are emptied. These are the closing entries.
+N050 · Everything is in its year now. So the incomes and expenses have done their work, and they are emptied. These are the closing entries.
 
 > 1 C: "CLOSING ENTRIES"
 
-N048 · Each of them goes to the trading account, or to the profit and loss account. What is left there is the profit.
+N051 · Each of them goes to the trading account, or to the profit and loss account. What is left there is the profit.
 
 > 1 C: "All NOMINAL accounts → TRADING A/c and PROFIT & LOSS A/c"
 
-N049 · And cash, debtors, machines? You do not close them. You only balance them, and they walk on.
+N052 · And cash, debtors, machines? You do not close them. You only balance them, and they walk on.
 
 > 1 C: "REAL and PERSONAL accounts: balanced, carried forward, NOT closed"
 
-N050 · Which accounts are transferred to the profit and loss account at the end of the period?
+N053 · Which accounts are transferred to the profit and loss account at the end of the period?
 
 > 1 C: "Transferred to PROFIT & LOSS: which accounts?" · H: 8 s
 
-N051 · The nominal accounts, all incomes, gains, expenses and losses.
+N054 · The nominal accounts, all incomes, gains, expenses and losses.
 
 > 1 C: "NOMINAL: expenses, losses, incomes, gains"
 
 ## Opening: the first morning
 
-N052 · On the first of April, the new book is empty. The first entry carries the old balance sheet into it. This is the opening entry, and it goes into the journal proper.
+N055 · On the first of April, the new book is empty. The first entry carries the old balance sheet into it. This is the opening entry, and it goes into the journal proper.
 
 > 1 C: "OPENING ENTRY: day 1, in the JOURNAL PROPER"
 
-N053 · All assets are debited. All liabilities are credited, and the capital is credited.
+N056 · All assets are debited. All liabilities are credited, and the capital is credited.
 
 > 1 C: "All ASSETS Dr → To all LIABILITIES → To CAPITAL"
 
-N054 · Is last year's salary in the opening entry?
+N057 · Is last year's salary in the opening entry?
 
 > 1 C: "Last year's SALARY in the opening entry?" · H: 7 s
 
-N055 · No. It went into the profit and is finished.
+N058 · No. It went into the profit and is finished.
 
 > 1 C: "NO: nominal, already closed"
 
 ## The entry that runs backwards
 
-N056 · And now a small comfort for the clerk. On the thirty-first of March he wrote, debit salary, credit outstanding salary. In April he pays, and he must remember that this payment is for the old year.
+N059 · And now a small comfort for the clerk. On the thirty-first of March he wrote, debit salary, credit outstanding salary. In April he pays, and he must remember that this payment is for the old year.
 
 > 1 C: "April: remember that it belongs to the old year"
 
-N057 · On a busy day he forgets, and debits salary. Then March's salary is counted twice.
+N060 · On a busy day he forgets, and debits salary. Then March's salary is counted twice.
 
 > 1 C: "Forgets → counted TWICE"
 
-N058 · So on the first of April he may turn the old entry around. Debit outstanding salary, credit salary. This is a reversing entry.
+N061 · So on the first of April he may turn the old entry around. Debit outstanding salary, credit salary. This is a reversing entry.
 
 > 1 C: "REVERSING ENTRY, day 1: Outstanding Salary Dr → To Salary"
 
-N059 · Now the new salary account begins with a credit. When he pays and simply debits salary, the two cancel, and nothing is counted twice.
+N062 · Now the new salary account begins with a credit. When he pays and simply debits salary, the two cancel, and nothing is counted twice.
 
 > 1 C: "Salary: Cr on day 1 + Dr on payment → no double count"
 
-N060 · You are free to do it or not. And it reverses an adjusting entry, not a mistake.
+N063 · You are free to do it or not. And it reverses an adjusting entry, not a mistake.
 
 > 1 C: "OPTIONAL · reverses an ADJUSTING entry, NOT an error"
 
-N061 · On which day is a reversing entry made?
+N064 · On which day is a reversing entry made?
 
 > 1 C: "REVERSING entry: which day?" · H: 6 s
 
-N062 · On the first day of the new period.
+N065 · On the first day of the new period.
 
 > 1 C: "FIRST DAY of the new period"
 
-N063 · And is it compulsory?
+N066 · And is it compulsory?
 
 > 1 C: "Compulsory?" · H: 6 s
 
-N064 · No, it is optional.
+N067 · No, it is optional.
 
 > 1 C: "OPTIONAL"
 
 ## Batlagundu, Manjalar Bank
 
-N065 · Now let us test you with a banana trader. At Manjalar Bank in Batlagundu, Mumtaz reads his year-end papers, and Kathir helps.
+N068 · Now let us test you with a banana trader. At Manjalar Bank in Batlagundu, Mumtaz reads his year-end papers, and Kathir helps.
 
 > 1 C: "Manjalar Bank, Batlagundu"
 
-N066 · The trader paid a yearly insurance of twenty-four thousand on the first of October. His year ends in March. How much is prepaid?
+N069 · The trader paid a yearly insurance of twenty-four thousand on the first of October. His year ends in March. How much is prepaid?
 
 > 1 C: "Insurance 24,000 from 1 October · year ends 31 March: prepaid?" · H: 13 s
 
-N067 · Six months are left, so twelve thousand.
+N070 · Six months are left, so twelve thousand.
 
 > 1 C: "24,000 × 6 ÷ 12 = Rs 12,000"
 
-N068 · Where does Mumtaz look for it in the balance sheet?
+N071 · Where does Mumtaz look for it in the balance sheet?
 
 > 1 C: "In the balance sheet: where?" · H: 7 s
 
-N069 · Under the current assets.
+N072 · Under the current assets.
 
 > 1 C: "CURRENT ASSETS"
 
-N070 · Last year's repairs hide a new cold box for eight thousand. The old year is closed. What is the entry?
+N073 · Last year's repairs hide a new cold box for eight thousand. The old year is closed. What is the entry?
 
 > 1 C: "LAST year: cold box 8,000 in REPAIRS, books closed: entry?" · H: 13 s
 
-N071 · Debit the cold box, which is equipment, and credit profit and loss adjustment.
+N074 · Debit the cold box, which is equipment, and credit profit and loss adjustment.
 
 > 1 C: "Equipment Dr 8,000 → To P&L Adjustment 8,000"
 
-N072 · He has overstated his closing stock by twenty thousand. Is his true profit higher or lower than on the paper?
+N075 · He has overstated his closing stock by twenty thousand. Is his true profit higher or lower than on the paper?
 
 > 1 C: "Closing stock overstated by 20,000: true profit?" · H: 9 s
 
-N073 · Lower by twenty thousand.
+N076 · Lower by twenty thousand.
 
 > 1 C: "LOWER by Rs 20,000"
 
 ## Five questions, the way the paper asks them
 
-N074 · The first member is already knocking at the store. Five quick questions. First. Interest is due to you, but not yet received. What is the entry?
+N077 · The first member is already knocking at the store. Five quick questions. First. Interest is due to you, but not yet received. What is the entry?
 
 > 1 C: "1. Interest due, not received: entry?" · H: 10 s
 
-N075 · Debit accrued interest, credit interest income.
+N078 · Debit accrued interest, credit interest income.
 
 > 1 C: "Accrued Interest Dr → To Interest Income"
 
-N076 · Second. Outstanding, prepaid, accrued, received in advance. How many of them need an adjusting entry?
+N079 · Second. Outstanding, prepaid, accrued, received in advance. How many of them need an adjusting entry?
 
 > 1 C: "2. Outstanding · prepaid · accrued · in advance: how many need ADJUSTING entries?" · H: 8 s
 
-N077 · All four.
+N080 · All four.
 
 > 1 C: "ALL FOUR"
 
-N078 · Third. How does prepaid insurance appear in the balance sheet?
+N081 · Third. How does prepaid insurance appear in the balance sheet?
 
 > 1 C: "3. PREPAID insurance in the balance sheet?" · H: 7 s
 
-N079 · As a current asset.
+N082 · As a current asset.
 
 > 1 C: "CURRENT ASSET"
 
-N080 · Fourth. The final accounts are closed, and an old expense was wrong. Which account takes its place?
+N083 · Fourth. The final accounts are closed, and an old expense was wrong. Which account takes its place?
 
 > 1 C: "4. Final accounts closed, old EXPENSE wrong: which account stands in?" · H: 9 s
 
-N081 · The profit and loss adjustment account.
+N084 · The profit and loss adjustment account.
 
 > 1 C: "PROFIT & LOSS ADJUSTMENT A/c"
 
-N082 · Fifth. The balance of that account, where does it go in the end?
+N085 · Fifth. The balance of that account, where does it go in the end?
 
 > 1 C: "5. Its balance goes to?" · H: 7 s
 
-N083 · To the capital account.
+N086 · To the capital account.
 
 > 1 C: "CAPITAL"
 
 ## From memory
 
-N084 · Shut the old book of last year. Which two entries belong to the last day, and which two to the first?
+N087 · Shut the old book of last year. Which two entries belong to the last day, and which two to the first?
 
 > 1 M: late error → nominal = P&L ADJUSTMENT → capital → LAST DAY: adjusting (outstanding L, prepaid A, accrued A, in advance L) → closing (nominal → Trading, P&L) → FIRST DAY: opening (assets Dr, liabilities + capital Cr) → reversing (optional, turns an adjusting entry) · H: 13 s
 
-N085 · Adjusting and closing on the last, opening and reversing on the first.
+N088 · Adjusting and closing on the last, opening and reversing on the first.
 
 > 1 C: "LAST: ADJUSTING, CLOSING · FIRST: OPENING, REVERSING"
 
-N086 · What stands in for last year's wages?
+N089 · What stands in for last year's wages?
 
 > 1 C: "Stand-in for last year's wages?" · H: 7 s
 
-N087 · The profit and loss adjustment account.
+N090 · The profit and loss adjustment account.
 
 > 1 C: "P&L ADJUSTMENT"
 
-N088 · The new book is open, and Ponnusamy writes the first line of the year. Isakki looks at the weighing machine that caused all this.
+N091 · The new book is open, and Ponnusamy writes the first line of the year. Isakki looks at the weighing machine that caused all this.
 
 > 1 C: "The new year begins"
 
-N089 · It cost fifty thousand three years ago, he says. Nobody would give us half of that now. So why does the book still say fifty thousand?
+N092 · It cost fifty thousand three years ago, he says. Nobody would give us half of that now. So why does the book still say fifty thousand?
 
 > 1 C: "Rs 50,000 in the book, three years old: still true?"
 
-N090 · Good question, says Zakira, and hands you a cloth for the dusty scale.
+N093 · Good question, says Zakira, and hands you a cloth for the dusty scale.
 
 > 1 C: "What happens to a thing that loses value every year?"

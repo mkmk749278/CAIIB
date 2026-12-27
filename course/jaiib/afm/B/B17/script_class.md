@@ -66,7 +66,7 @@ N013 · No, unless somebody asks for it.
 
 ## Four times a year
 
-N014 · Porunai Bank has shares on the stock exchange. So there is a second listener, SEBI.
+N014 · Porunai Bank has shares on the stock exchange. So there is a second regulator watching, SEBI.
 
 > 1 C: "LISTED banks: SEBI rules"
 
@@ -82,7 +82,7 @@ N017 · For a quarter an auditor does not check everything. He only looks throug
 
 > 1 C: "quarter: LIMITED REVIEW · year: full AUDIT"
 
-N018 · And the bank shows its business in parts, treasury, companies, small customers. You know that from A-S seventeen.
+N018 · And the bank shows its business by segments, treasury, corporate, and retail customers, under Accounting Standard seventeen.
 
 > 1 C: "SEGMENT results (AS 17): treasury · corporate · retail · other"
 
@@ -120,7 +120,7 @@ N026 · No.
 
 > 1 C: "NO"
 
-N027 · One idea of it comes all the same, and soon. Today we put money aside when a loan has already gone bad. Incurred loss. The house has burnt, and then we buy a bucket.
+N027 · One key idea from Ind AS is coming soon, all the same. Today we put money aside when a loan has already gone bad. Incurred loss. The house has burnt, and then we buy a bucket.
 
 > 1 C: "today: INCURRED LOSS: after the default"
 
@@ -132,7 +132,7 @@ N029 · Three stages. A healthy loan, we count what may be lost in the next twel
 
 > 1 C: "STAGE 1: 12-month loss · STAGE 2 (risk clearly up) and STAGE 3 (bad): LIFETIME loss"
 
-N030 · The Reserve Bank has issued these rules in April twenty twenty-six. They hold from the first of April, twenty twenty-seven. Until then you calculate with fifteen, twenty-five, forty.
+N030 · The Reserve Bank issued these rules in April twenty twenty-six, and they apply from the first of April, twenty twenty-seven. Until then, banks still calculate provisions with the old fifteen, twenty-five, and forty per cent slabs.
 
 > 1 C: "RBI Directions of 27 April 2026, in force from 1 APRIL 2027 · until then the present rates"
 
@@ -174,7 +174,7 @@ N039 · How do we protect? One password is not enough, there must be a second pr
 
 > 1 C: "TWO-FACTOR / MULTI-FACTOR authentication · ENCRYPTION · digital certificates (PKI)"
 
-N040 · A firewall stands at the gate. Behind it there are two watchdogs. One only barks, that is detection. The other one bites, that is prevention.
+N040 · A firewall stands at the gate. Behind it sit two watchdogs: an intrusion detection system, which only barks and warns you, and an intrusion prevention system, which bites and blocks the attack.
 
 > 1 C: "FIREWALL · IDS = detects, ALERTS · IPS = BLOCKS"
 
@@ -198,7 +198,7 @@ N045 · The bank lets good hackers look for holes every six months, vulnerabilit
 
 > 1 C: "VULNERABILITY ASSESSMENT: every 6 MONTHS · PENETRATION TESTING: every 12 MONTHS"
 
-N046 · And there is a plan for the bad day. Detect, respond, recover, contain.
+N046 · And every bank has an incident response plan for a bad day: detect the breach, contain it, respond, and recover.
 
 > 1 C: "CYBER CRISIS MANAGEMENT PLAN: DETECTION · RESPONSE · RECOVERY · CONTAINMENT"
 
@@ -232,7 +232,7 @@ N053 · In India it cannot have a licence of its own. So behind every neo bank s
 
 > 1 C: "no separate digital-only LICENCE in India → works with a LICENSED bank"
 
-N054 · And how does the money travel? You need three names. NEFT goes in trains, every half hour, day and night. Forty-eight trains a day.
+N054 · And how does money travel electronically? You need three names. NEFT settles in half-hourly batches, like trains running day and night, forty-eight batches a day.
 
 > 1 C: "NEFT: 24 × 7, 48 half-hourly BATCHES, net settlement"
 
@@ -306,7 +306,7 @@ N071 · Right or wrong?
 
 > 1 C: "Right or wrong?" · H: 7 s
 
-N072 · Wrong. The bank still tells its strategy and its progress.
+N072 · Wrong. The bank must still disclose its strategy and progress.
 
 > 1 C: "WRONG: strategy and progress"
 
@@ -358,7 +358,7 @@ N083 · Shut the thick chapter, and look out at the rain.
 
 > 1 M: SHOW: PILLAR 3 (DF tables, no audit) → results: 45 days, limited review · 60 days, audited → Ind AS deferred, progress told → ECL from 1 April 2027, 3 stages → PROTECT: CIA · MFA · firewall, IDS alerts, IPS blocks · VA 6, PT 12 months → DOORS: omni-channel · neo bank · NEFT 48 · RTGS 2 lakh · IMPS 5 lakh
 
-N084 · Which two deadlines has a listed bank?
+N084 · What are the two result deadlines for a listed bank?
 
 > 1 C: "LISTED bank: two deadlines?" · H: 8 s
 

@@ -178,7 +178,7 @@ N040 · In the same way, an old table is sold, and somebody credits sales. A sto
 
 > 1 C: "Old furniture sold → credited to SALES → PRINCIPLE"
 
-N041 · A computer debited to office expenses. A big overhaul that gives a machine five more years, debited to repairs. Principle, both of them.
+N041 · If a computer is debited to office expenses, or a big overhaul that gives a machine five more years is debited to repairs, both are errors of principle.
 
 > 1 C: "Computer in OFFICE EXPENSES · overhaul that adds years in REPAIRS → PRINCIPLE"
 
@@ -220,7 +220,7 @@ N050 · The fourth stands alone. An error of principle is not clerical.
 
 > 1 C: "ERROR OF PRINCIPLE: NOT clerical"
 
-N051 · You also hear of one-sided and two-sided errors. One-sided means only one account is affected, so the trial balance differs. Two-sided means two accounts are affected, or nothing was entered at all, so it still agrees.
+N051 · You also hear of one-sided and two-sided errors. One-sided means only one account is affected, so the trial balance differs. Two-sided means two accounts are affected, or nothing was entered at all, so the trial balance still agrees.
 
 > 1 C: "ONE-SIDED: one account wrong → DIFFERS · TWO-SIDED → AGREES"
 
@@ -238,7 +238,7 @@ N054 · Zakira wants more than a name. She wants to know what a mistake does to 
 
 > 1 C: "What does it do to the PROFIT?"
 
-N055 · In Sankari's old notebook, a salary of five hundred was debited to drawings. She took it for her own spending.
+N055 · In Sankari's old notebook, a salary of five hundred was wrongly debited to drawings, which is the account for money an owner takes for personal spending.
 
 > 1 C: "Salary Rs 500 debited to DRAWINGS"
 
@@ -308,7 +308,7 @@ N071 · Step five. Only now go back into the books. Check the balances of the ac
 
 > 1 C: "5. Ledger BALANCES → TOTALS of the day books → POSTINGS"
 
-N072 · And one more hint. A round difference, like one hundred or one thousand, usually points to a totalling mistake.
+N072 · And one more hint. A clean round figure in the difference usually points to a totalling mistake.
 
 > 1 C: "ROUND difference (100, 1,000) → WRONG ADDITION"
 
@@ -350,7 +350,7 @@ N081 · Omission.
 
 > 1 C: "OMISSION"
 
-N082 · A new weighing machine was debited to purchases. Kind, and does the trial balance agree?
+N082 · A new weighing machine was debited to purchases. What kind of error is it, and does the trial balance agree?
 
 > 1 C: "Weighing machine in PURCHASES: kind? agrees?" · H: 10 s
 

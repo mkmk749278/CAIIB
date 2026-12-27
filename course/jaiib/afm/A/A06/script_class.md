@@ -28,7 +28,7 @@ N004 · Then we look at the van, at one share of the profit, at the cash box, an
 
 ## A-S eighteen: relatives
 
-N005 · This is A-S eighteen, related party disclosures: related parties are people or firms where one can control or steer the other. A parent company and its subsidiary, a director and his wife's firm.
+N005 · This is A-S eighteen, related party disclosures. Related parties are people or firms where one can control or steer the other, such as a parent company and its subsidiary, or a director and his wife's firm.
 
 > 1 C: "AS 18: RELATED PARTY DISCLOSURES"
 
@@ -108,11 +108,11 @@ N023 · Five rupees. This is earnings per share, or E-P-S.
 
 > 1 C: "EARNINGS PER SHARE (EPS) = 50,000 ÷ 10,000 = Rs 5"
 
-N024 · Two small things. First, pay the fixed dividend owed to priority preference shareholders, and take only the profit left for ordinary equity shareholders. If new shares came in mid-year, you take a time-weighted average based on how many months they existed.
+N024 · Two small things. First, pay the fixed dividend owed to preference shareholders, and take only the profit left for ordinary equity shareholders. If new shares were issued mid-year, you take a time-weighted average for the months they were in issue.
 
 > 1 C: "Profit AFTER preference dividend ÷ WEIGHTED AVERAGE number of equity shares"
 
-N025 · A company shows two such figures. The basic one, and the diluted one. Diluted means we calculate EPS as if everyone holding a right to become a shareholder later, such as through convertible loans or stock options, were already in.
+N025 · A company shows two such figures. The basic one, and the diluted one. Diluted EPS assumes that everyone who holds a right to become a shareholder later, through things like convertible loans or stock options, is already a shareholder.
 
 > 1 C: "BASIC EPS · DILUTED EPS: as if all possible new shares existed"
 
@@ -274,7 +274,7 @@ N063 · Thirty thousand. We compare with seventy, the higher one.
 
 > 1 C: "1,00,000 − 70,000 = Rs 30,000"
 
-N064 · Which standard has to do with deferred tax?
+N064 · Which standard deals with deferred tax?
 
 > 1 C: "Deferred tax: AS?" · H: 6 s
 
@@ -312,7 +312,7 @@ N072 · Financing.
 
 > 1 C: "FINANCING"
 
-N073 · And it rents a tanker for its whole life. Which lease?
+N073 · And it rents a tanker for its entire useful life. Which lease is that?
 
 > 1 C: "Tanker for its whole life: which lease?" · H: 6 s
 
@@ -330,7 +330,7 @@ N076 · Nineteen.
 
 > 1 C: "AS 19"
 
-N077 · Second. Somebody writes, related parties are A-S seventeen. What is right?
+N077 · Second. Somebody writes that related parties come under A-S seventeen. Which standard is actually right?
 
 > 1 C: "2. "Related parties: AS 17". Right is?" · H: 6 s
 

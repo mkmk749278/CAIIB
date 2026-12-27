@@ -1,6 +1,6 @@
 # A23b · "On which day must he pay" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 9 of 9 past questions · last two fresh listeners 9 / 9 / 9.5 / 9 and 8.5 / 9 / 9.5 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A8.2 (days of grace, due date, holidays, day counts).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · rules as on 31 December 2026". Negotiable Instruments Act, 1881, sections 21 to 25.
 - Story: Sankari's workshop, Kuttalam: Marimuthu, Sankari, Zakira, Thenmozhi with a wall calendar. Case: Nirar Bank, Udumalaipettai: Tamilselvi, Haneef.

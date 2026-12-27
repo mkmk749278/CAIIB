@@ -16,6 +16,7 @@ On the left stands the new filling machine. It was bought once, it works for fiv
 This is capital expenditure. It buys something lasting, or it makes a lasting thing better. It goes into the balance sheet as an asset. || CAPITAL EXPENDITURE → ASSET in the BALANCE SHEET
 On the right stand the wages, the rent, the electricity. They come again every month, and after the month their use is over. || Wages · rent · electricity: AGAIN and AGAIN, used up in the year
 This is revenue expenditure. It keeps the business running, and it goes into the trading or the profit and loss account. || REVENUE EXPENDITURE → TRADING or PROFIT & LOSS
+Such costs come again and again, and mostly they are small. || RECURRING · usually SMALL
 So ask three questions. Does it bring something for more than one year? Does it increase our capacity, letting us produce more than before? Is it a thing that does not come back every month? || 1. use for MORE than one year? 2. MORE capacity, longer life, lower cost? 3. NOT recurring?
 Yes means left. No means right. || YES → capital · NO → revenue
 Regular costs that come again and again. Are they a feature of capital expenditure? || Regular, recurring costs: a feature of CAPITAL expenditure? || 7
@@ -35,9 +36,11 @@ Zakira wins. The eight thousand rupees goes to the right of the line. || Paint R
 Now throw the bills of the filling machine. The price, ninety thousand. Left, of course. || Machine 90,000 → LEFT
 The lorry that brought it from Coimbatore. The men who fitted it. The oil for the first test. Marimuthu wants to throw them to the right, transport, wages, oil. || Transport · installation wages · testing: right?
 But without them the machine would not run. Everything that brings an asset to its place and makes it ready for use belongs to the asset. || everything until READY FOR USE → part of the ASSET
+A trade discount comes off the price, and so does GST that you get back. And if the machine is bought on credit, it goes into the journal, not into the purchases book. || minus TRADE DISCOUNT, minus REFUNDABLE GST · on CREDIT: JOURNAL PROPER · life by Schedule II: 15 years, continuous process 25
 You know this from the class on depreciation. So the freight on a new machine is capital expenditure. || FREIGHT on a new machine → CAPITAL
 Wages are paid for installing a machine. Which account do you debit? || Wages for INSTALLING a machine: debit which account? || 8
 The machinery account. || MACHINERY A/c, not Wages
+If you wrote it to wages, it would be an error of principle. || in WAGES: ERROR OF PRINCIPLE
 Now a sum. A machine costs forty thousand, testing one thousand, preparing the site five thousand. Moving the whole factory costs twenty thousand, and the opening of a new branch ten thousand. || Machine 40,000 · testing 1,000 · site 5,000 · moving the factory 20,000 · opening a branch 10,000
 What is the capital expenditure? || Capital expenditure? || 13
 Forty-six thousand. Moving and opening do not belong to the machine. || 40,000 + 1,000 + 5,000 = Rs 46,000
@@ -62,6 +65,8 @@ Three pairs come again and again, so we lay them side by side. || Three PAIRS
 Lawyers. You buy land, and the lawyer writes the deed. That belongs to the land. But if a neighbour later claims your land, and the lawyer defends it, you only keep what you have. || LAWYER to BUY land → CAPITAL · to DEFEND your title → REVENUE
 Buildings. A second floor gives more room. Whitewash gives none. The law forces a cinema to build one more exit. It is new and it stays. || NEW FLOOR, EXTRA EXIT → CAPITAL · WHITEWASH → REVENUE
 Third pair, research and development. You met it last time. Research is always an expense. Development becomes an asset when all six conditions are met. || RESEARCH → REVENUE, always · DEVELOPMENT → CAPITAL if all 6 conditions are met
+You remember them. It can be made, they want to finish it, and they can use it or sell it. It will bring money, they have the means, and the cost can be measured. || 6: POSSIBLE · INTENTION · USE or SELL · BENEFIT · MEANS · MEASURABLE COST
+And what was once an expense can never be turned into an asset later. || once EXPENSED, never an ASSET
 A lawyer defends the title to a house that you have owned for years. Capital or revenue? || Lawyer DEFENDS an old title: capital or revenue? || 8
 Revenue. || REVENUE
 And designing software for five lakh, which a company will use for years? || Designing SOFTWARE, Rs 5 lakh, used for years? || 7

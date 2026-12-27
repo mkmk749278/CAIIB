@@ -40,7 +40,7 @@ N007 · These two will never meet. The financial system brings her money to him.
 
 > 1 C: "FIRST TASK: savings → investment"
 
-N008 · And there is more. It gives the money to the man with the better plan. It spreads the risk over many. It lets people pay each other. And it finds a price for money.
+N008 · And there is more. It gives the money to the man with the better plan. It spreads the risk over many. It lets people pay each other. And it finds a price for money, like the rate of interest.
 
 > 1 C: "ALSO: ALLOCATES capital · spreads RISK · PAYMENTS · PRICE of money"
 
@@ -98,11 +98,11 @@ N021 · IRDAI for insurance. And PFRDA for pensions.
 
 > 1 C: "IRDAI: insurance · PFRDA: pensions"
 
-N022 · Some institutions do not collect public deposits at all: these are called non-intermediary institutions, development bodies that lend for long-term growth from their own or government funds.
+N022 · Some institutions do not collect public deposits at all. These are non-intermediary institutions, mostly development bodies that lend for long-term growth from their own or government funds.
 
 > 1 C: "NON-INTERMEDIARY INSTITUTIONS: finance development, NO public deposits"
 
-N023 · Alongside them sit non-bank financial intermediaries, finance companies, mutual funds, and funds that buy bad loans, which pool and channel money without being banks, and all of them are regulated.
+N023 · Alongside them sit non-bank financial intermediaries, such as finance companies, mutual funds, and funds that buy bad loans. They pool and channel money without being banks, and all of them are regulated.
 
 > 1 C: "NON-BANK, but REGULATED: NBFC · mutual fund · asset reconstruction company · infrastructure debt fund"
 
@@ -140,7 +140,7 @@ N031 · The formal system is all that has a licence and a regulator. Our bank, t
 
 > 1 C: "FORMAL: licence + REGULATOR"
 
-N032 · A question gives you four names. Chit fund, finance company, pension fund, mutual fund. Which is not a recognised financial institution? The chit fund.
+N032 · Suppose an exam question gives you four names: chit fund, finance company, pension fund, and mutual fund. The one that is not a recognised financial institution is the chit fund.
 
 > 1 C: "CHIT FUND: NOT a recognised financial institution"
 
@@ -202,7 +202,7 @@ N046 · The second drawer, from fifty-one to the middle of the eighties. The gov
 
 > 1 C: "PHASE 2: 1951 to mid-1980s, the GOVERNMENT leads"
 
-N047 · State Bank in fifty-five. Life insurance corporation, LIC, in fifty-six. Fourteen banks become government banks in sixty-nine, and six more in eighty.
+N047 · State Bank in fifty-five. Life insurance corporation, LIC, in fifty-six. Fourteen banks became government banks in nineteen sixty-nine, and six more in nineteen eighty.
 
 > 1 C: "1955 SBI · 1956 LIC · 1969 and 1980 NATIONALISATION"
 

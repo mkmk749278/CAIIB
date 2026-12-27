@@ -1,6 +1,6 @@
 # A22 · "The smoke over the yard" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 18 of 18 past questions · last two fresh listeners 8.5 / 9 / 9 / 9 and 8.5 / 8 / 9 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: A10.1, A10.2 (sustainable development, SDGs, climate agreements, OSOWOG, ESG, green debt).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module A · May / June 2027 · as on 31 December 2026".
 - Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customer: Bhuri Bai (brick kiln owner). Case: Malaprabha Bank, Hubballi: Nikhat, Prakash Rao.

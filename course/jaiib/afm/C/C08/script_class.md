@@ -152,7 +152,7 @@ N034 · Two lakh twenty-five thousand. The weighted average.
 
 > 1 C: "2,25,000"
 
-N035 · Suppose profit after tax, also called net income, is twenty lakh, and preference dividend is one lakh. Take a moment to divide nineteen lakh by two lakh twenty-five thousand.
+N035 · Suppose profit after tax, also called net income, is twenty lakh, and preference dividend is one lakh. What do you get if you divide nineteen lakh by two lakh twenty-five thousand?
 
 > 1 C: "19,00,000 ÷ 2,25,000 = ?" · H: 12 s
 

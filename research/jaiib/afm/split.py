@@ -1,3 +1,4 @@
+raise SystemExit('Do not run: course_plan.csv has been edited by hand since (28 Dec 2026).')  # NEVER RUN again
 #!/usr/bin/env python3
 """split.py: writes course_plan.csv (98 classes) and plan_split.csv (ids of the oversized sub-topics, each given to one class by its words). Run again after new questions or facts."""
 import collections, csv, re
@@ -86,7 +87,8 @@ D04|Deductions: 80C and its family, and their new numbers|D1.2 D1.3 D1.4
 D05|TDS and TCS|D1.5
 D06|Returns, refunds and recovery|D1.6 D1.7
 D07|Direct and indirect tax, and how GST began|D2.1 D2.2
-D08|GST at work: registration, credit, reverse charge, returns|D2.2
+D08|GST at work: registration, invoice, credit, returns|D2.2
+D08b|GST and the bank: exempt income, reverse charge, half credit, penalties|D2.2
 D09|Cost, management and financial accounting|D3.1 D3.2 D3.3 D3.9 D3.10 D3.11 D3.12 D3.13 D3.14
 D10|Kinds of cost, cost centres and methods|D3.4 D3.5 D3.6 D3.7 D3.8
 D11|Unit, job and batch costing|D4.1 D4.2 D4.3 D4.4 D4.5
@@ -121,7 +123,7 @@ S = {
  'C3.2': [('C10', r'case|difference between|doubl|treble|triple|rule of|quarterly|half-?yearly|semi|monthly|effective|years? will|find the (rate|time|principal)|continuous'), ('C09', '')],
  'D1.1': [('D03', r'deferred|timing diff|permanent diff|AS 22|Ind AS 12|advance tax|section 40[38]|compan(y|ies)|115BAA|LLP|Limited Liability Partn|provisioning|section 200|corporat|machinery'),
           ('D02', r'slab|rebate|regime|standard deduction|salar|HRA|compute|calculat|156|surcharge|exemption limit|section 19\(1\)|total income'), ('D01', '')],
- 'D2.2': [('D08', r'registration|threshold|input tax|ITC|reverse|RCM|return|GSTR|composition|penalt|interest|time of supply|place of supply|invoice|zero-rated|bank|deposits|supply'), ('D07', '')]}
+ 'D2.2': [('D08b', r'reverse|RCM|bank|deposits, loans|penalt|imprison|lease|e-?commerce|TCS|TDS|2\.5 lakh|two lakh and fifty'), ('D08', r'registration|threshold|input tax|ITC|reverse|RCM|return|GSTR|composition|penalt|interest|time of supply|place of supply|invoice|zero-rated|bank|deposits|supply'), ('D07', '')]}
 F, Q = rd('facts/facts_all.csv'), rd('recalls/answers.csv'); out = []
 for s, rules in S.items():
     for r, i, t in [(r, 'fid', 'point') for r in F] + [(r, 'qid', 'question') for r in Q]:

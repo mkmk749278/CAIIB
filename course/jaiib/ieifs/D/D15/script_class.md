@@ -276,172 +276,180 @@ N064 · How much capital do they need? Category one, a net worth of fifty crore.
 
 > 1 C: "NET WORTH: Category I Rs 50 CRORE · Category II Rs 10 CRORE"
 
-N065 · A part of it must be readily available as liquid net worth, and it is a quarter in each category: twelve and a half crore, and two and a half crore.
+N065 · If they promise to buy unsold shares, they may promise at most twenty times their liquid net worth.
+
+> 1 C: "UNDERWRITING: at most 20 × LIQUID NET WORTH (Cat I Rs 12.5 crore · Cat II Rs 2.5 crore)"
+
+N066 · A part of it must be readily available as liquid net worth, and it is a quarter in each category: twelve and a half crore, and two and a half crore.
 
 > 1 C: "LIQUID NET WORTH: Rs 12.5 CRORE · Rs 2.5 CRORE"
 
-N066 · The old figure was five crore. Many books still print it.
+N067 · The old figure was five crore. Many books still print it.
 
 > 1 C: "OLD: Rs 5 crore"
 
-N067 · Firms that already held a licence are given phased time to build up their capital, with the first milestone at the end of March twenty twenty-seven.
+N068 · Firms that already held a licence are given phased time to build up their capital, with the first milestone at the end of March twenty twenty-seven.
 
 > 1 C: "Existing firms: first step by 31 MARCH 2027"
 
-N068 · They also need people. At least two with a professional degree, in finance, law, accounts or management.
+N069 · They also need people. At least two with a professional degree, in finance, law, accounts or management.
 
 > 1 C: "At least 2 PROFESSIONALLY QUALIFIED people"
 
-N069 · And the registration does not expire. It stays valid until SEBI suspends or cancels it.
+N070 · They keep their records for eight years, and answer a complaint within twenty-one days. And if they hold ten per cent of the votes in a company, it counts as related to them.
+
+> 1 C: "RECORDS: 8 YEARS · COMPLAINT: 21 DAYS · ASSOCIATE: 10% VOTING"
+
+N071 · And the registration does not expire. It stays valid until SEBI suspends or cancels it.
 
 > 1 C: "REGISTRATION: PERMANENT, unless suspended or cancelled"
 
-N070 · Some old questions speak of four categories. So here they are, once.
+N072 · Some old questions speak of four categories. So here they are, once.
 
 > 1 C: "OLD RULES: 4 categories, until 1997"
 
-N071 · Category one did everything, issue management too. Two could advise, underwrite and co-manage. Three could underwrite and advise. And four could only give advice, and needed no capital.
+N073 · Category one did everything, issue management too. Two could advise, underwrite and co-manage. Three could underwrite and advise. And four could only give advice, and needed no capital.
 
 > 1 C: "OLD: I = all · II = co-manager, underwriter, adviser · III = underwriter, adviser · IV = ADVISER only, NIL capital"
 
-N072 · Two, three and four were abolished in nineteen ninety-seven, leaving only category one, until SEBI brought in the new two-category system in January twenty twenty-six. So if a question asks about today, the answer is two categories.
+N074 · Two, three and four were abolished in nineteen ninety-seven, leaving only category one, until SEBI brought in the new two-category system in January twenty twenty-six. So if a question asks about today, the answer is two categories.
 
 > 1 C: "TODAY: only CATEGORY I and CATEGORY II"
 
-N073 · How much net worth does category one need today?
+N075 · How much net worth does category one need today?
 
 > 1 C: "Category I: net worth today?" · H: 6 s
 
-N074 · Fifty crore.
+N076 · Fifty crore.
 
 > 1 C: "Rs 50 CRORE"
 
-N075 · A firm has category two. May it manage a large share issue on the main board?
+N077 · A firm has category two. May it manage a large share issue on the main board?
 
 > 1 C: "Category II: main-board share issue?" · H: 7 s
 
-N076 · No, only category one may.
+N078 · No, only category one may.
 
 > 1 C: "NO: CATEGORY I"
 
-N077 · In the old system, which category was only allowed to give advice?
+N079 · In the old system, which category was only allowed to give advice?
 
 > 1 C: "OLD: advice only?" · H: 7 s
 
-N078 · Category four.
+N080 · Category four.
 
 > 1 C: "CATEGORY IV"
 
-N079 · After how many years does the registration end?
+N081 · After how many years does the registration end?
 
 > 1 C: "Registration ends after?" · H: 6 s
 
-N080 · It does not. It is permanent.
+N082 · It does not. It is permanent.
 
 > 1 C: "PERMANENT"
 
 ## Trichy, Kollidam Commercial Bank
 
-N081 · Now let us test this on another company that wants the public's money. In Trichy, Nandini looks after the accounts of a textile machine maker. She comes to Senthil at Kollidam Commercial Bank with a letter.
+N083 · Now let us test this on another company that wants the public's money. In Trichy, Nandini looks after the accounts of a textile machine maker. She comes to Senthil at Kollidam Commercial Bank with a letter.
 
 > 1 C: "Kollidam Commercial Bank, Trichy"
 
-N082 · Her company wants to list on the main board. A firm called Delta offers to manage it, and it has category two. Is that enough?
+N084 · Her company wants to list on the main board. A firm called Delta offers to manage it, and it has category two. Is that enough?
 
 > 1 C: "Main-board share issue, category II: enough?" · H: 9 s
 
-N083 · No. For the main board it must be category one.
+N085 · No. For the main board it must be category one.
 
 > 1 C: "NO: CATEGORY I"
 
-N084 · Delta wants to move up to category one, and has a net worth of eighteen crore. How much is missing?
+N086 · Delta wants to move up to category one, and has a net worth of eighteen crore. How much is missing?
 
 > 1 C: "Net worth 18 crore: missing for Category I?" · H: 9 s
 
-N085 · Thirty-two crore.
+N087 · Thirty-two crore.
 
 > 1 C: "50 − 18 = Rs 32 CRORE"
 
-N086 · Of the eighteen crore, four crore is liquid. Is this enough for category two, where it is now?
+N088 · Of the eighteen crore, four crore is liquid. Is this enough for category two, where it is now?
 
 > 1 C: "Liquid 4 crore: enough for Category II?" · H: 9 s
 
-N087 · Yes, there two and a half are enough.
+N089 · Yes, there two and a half are enough.
 
 > 1 C: "2.5 crore needed: YES"
 
-N088 · And whom does Nandini ask whether Delta is really registered?
+N090 · And whom does Nandini ask whether Delta is really registered?
 
 > 1 C: "Is Delta registered? Ask whom?" · H: 7 s
 
-N089 · SEBI.
+N091 · SEBI.
 
 > 1 C: "SEBI"
 
 ## Five questions, the way the paper asks them
 
-N090 · The paint is dry now, so sit down. First. What is fee-based, a commercial bank or a merchant bank?
+N092 · The paint is dry now, so sit down. First. What is fee-based, a commercial bank or a merchant bank?
 
 > 1 C: "1. Fee-based: which bank?" · H: 6 s
 
-N091 · A merchant bank.
+N093 · A merchant bank.
 
 > 1 C: "MERCHANT BANK"
 
-N092 · Second. Which foreign bank started merchant banking in India?
+N094 · Second. Which foreign bank started merchant banking in India?
 
 > 1 C: "2. First in India?" · H: 6 s
 
-N093 · Grindlays.
+N095 · Grindlays.
 
 > 1 C: "NATIONAL AND GRINDLAYS BANK, 1967"
 
-N094 · Third. Which category manages a share issue on the main board?
+N096 · Third. Which category manages a share issue on the main board?
 
 > 1 C: "3. Main-board share issue?" · H: 6 s
 
-N095 · Category one.
+N097 · Category one.
 
 > 1 C: "CATEGORY I"
 
-N096 · Fourth. How much liquid net worth does category one need?
+N098 · Fourth. How much liquid net worth does category one need?
 
 > 1 C: "4. Category I: liquid net worth?" · H: 7 s
 
-N097 · Twelve and a half crore.
+N099 · Twelve and a half crore.
 
 > 1 C: "Rs 12.5 CRORE"
 
-N098 · Fifth. Savings banker, category one, category two. Which one is not a kind of merchant banker?
+N100 · Fifth. Savings banker, category one, category two. Which one is not a kind of merchant banker?
 
 > 1 C: "5. Savings banker · Category I · Category II: NOT a merchant banker?" · H: 7 s
 
-N099 · Savings banker.
+N101 · Savings banker.
 
 > 1 C: "SAVINGS BANKER"
 
 ## From memory
 
-N100 · Look at the wall, not at your notes. How do commercial banks and merchant banks differ?
+N102 · Look at the wall, not at your notes. How do commercial banks and merchant banks differ?
 
 > 1 M: MERCHANT BANK: issue management, underwriting, advice, FEES, SEBI ↔ COMMERCIAL: deposits, loans, INTEREST, RBI, CRR and SLR → HISTORY: Italy, London, Glass-Steagall 1933, repeal 1999 → INDIA: Grindlays 1967, Citibank 1970, SBI 1972, SEBI 1992 → TODAY: Category I 50 crore, liquid 12.5 · Category II 10 crore, liquid 2.5, no main board · permanent · H: 14 s
 
-N101 · We take deposits, earn interest, and are under the Reserve Bank. They earn fees and are under SEBI.
+N103 · We take deposits, earn interest, and are under the Reserve Bank. They earn fees and are under SEBI.
 
 > 1 C: "DEPOSITS, INTEREST, RBI ↔ FEES, SEBI"
 
-N102 · And the two new numbers for net worth?
+N104 · And the two new numbers for net worth?
 
 > 1 C: "Net worth: I and II?" · H: 7 s
 
-N103 · Fifty crore and ten crore.
+N105 · Fifty crore and ten crore.
 
 > 1 C: "Rs 50 CRORE · Rs 10 CRORE"
 
-N104 · Nisar has found one, category one, with twelve and a half crore of liquid net worth.
+N106 · Nisar has found one, category one, with twelve and a half crore of liquid net worth.
 
 > 1 C: "Liquid net worth: 12.5 crore"
 
-N105 · How much may this firm promise to buy, if the public does not come? And may it manage the shares of its own sister company? Nisar, your sleeve is still green.
+N107 · How much may this firm promise to buy, if the public does not come? And may it manage the shares of its own sister company? Nisar, your sleeve is still green.
 
 > 1 C: "How much may it underwrite? Its own sister's issue?"
