@@ -13,7 +13,7 @@ On the wall behind Deshraj hangs a chart that answers this question. The trouble
 So first we make a new chart. After that we look at why the whole country cares about people like Phool Singh, and what was done for them in the year of the lockdown. || The new limits · why MSMEs matter · Atmanirbhar Bharat
 ## Two questions for every business
 There is a law about small business, from two thousand and six. It is called the MSMED Act, and it knows three sizes. Micro, small and medium. || MSMED ACT, 2006: MICRO · SMALL · MEDIUM enterprises
-To find the size, you ask the owner two questions. What did your machines cost? And how much do you sell in a year? || 1. INVESTMENT in plant and machinery or equipment · 2. annual TURNOVER
+To find the size, you ask the owner two questions. What did your plant and machinery cost? I will simply say machines. And how much do you sell in a year? || 1. INVESTMENT in plant and machinery or equipment · 2. annual TURNOVER
 Investment and turnover. Turnover is simply all sales of the year added together. || TURNOVER = total sales in a year
 It does not matter if he makes something or offers a service. A dal mill, a laundry and a software firm all get the same two questions. || Same limits for MANUFACTURING and SERVICES
 Now the limits. Micro is the smallest. Machines up to two and a half crore, and sales up to ten crore. || MICRO: investment up to Rs 2.5 crore · turnover up to Rs 10 crore
@@ -50,7 +50,7 @@ One to five, on both charts. || 100 : 500 = 1 : 5
 Mr Khandelwal has been listening. He buys grain by the lorry and sells it by the sack. He has no machine, only a weighing scale. Am I also an MSME, he asks. || Mr Khandelwal: a grain wholesaler
 For a long time the answer was no, and later it changed. Since July twenty twenty-one, shops and wholesalers count as MSMEs. But only for one purpose. || RETAIL and WHOLESALE TRADE: MSME since 2 July 2021 ...
 Only for priority sector lending. His loan can get the green slip. The other help for MSMEs, such as subsidies, is not meant for him. || ... ONLY for PRIORITY SECTOR LENDING
-A cloth shop asks for a government subsidy for MSMEs, because the bank has given it a priority loan. Is that enough? || A priority loan. So also the MSME subsidies? || 6
+A cloth shop has a priority loan from us. Now it also wants a government subsidy for small businesses. Does it get one? || A priority loan. So also the MSME subsidies? || 6
 No. A trader is an MSME for the priority sector only. || Only for PSL
 ## Why everybody wants them
 Phool Singh has calmed down. Small is not an insult, says Anusuya. Think of who gives work in this town. Not one large factory, but two hundred small ones. || Who gives work in this town?
@@ -61,13 +61,13 @@ And many of them work for the large factories. A car has thousands of parts, and
 They also earn dollars for the country. Almost half of what India exports comes from them, carpets, leather, medicines, parts. || EXPORTS: 48.58% from MSMEs (Economic Survey 2025-26)
 Some of them make things that we would otherwise buy from abroad. That is called import substitution. || IMPORT SUBSTITUTION: made here instead of bought abroad
 And many owners are the first in their family to have a business at all, women, or people from families that never had land. || First-generation owners, women, SC / ST entrepreneurs
-All these points come up in past exams, usually with one that has been turned around. For example, small firms bring the economic power into a few hands. What do you say to that? || "MSMEs concentrate economic power in a few hands"? || 6
+All these points come up in past exams, usually with one that has been turned around. For example, small firms concentrate economic power in a few hands. What do you say to that? || "MSMEs concentrate economic power in a few hands"? || 6
 The opposite is true. Many small owners mean that power and money are spread among many people. || Wrong: they SPREAD wealth and power
 And do they need much capital? No. Do they give few jobs? No. Just look at Sarla's kitchen again. || Little capital, many jobs
 How large is all this together? Almost a third of the country's GDP, and a little more than a third of everything that factories make. || GDP: 31.1% · manufacturing output: 35.4% (Economic Survey 2025-26) · 9.16 crore registered units (August 2026)
 ## What makes their life hard
 Then why does Phool Singh look so tired? Ask him, and he tells you about money that comes too late. A large buyer takes his dal in March and pays in September. || Problem 1: DELAYED PAYMENTS
-And until then he needs a loan. But the bank wants papers and security, and a small owner often has neither. So he borrows outside, and dearly. || Problem 2: hard to get FORMAL CREDIT at a fair price
+And until then he needs a loan. But the bank wants papers and security, and a small owner often has neither. So he borrows from a moneylender, at three per cent a month. || Problem 2: hard to get FORMAL CREDIT at a fair price
 His machines are old, so his dal costs more than that of the large mill. And he is too small to buy cheaply in bulk. || Problem 3: old technology · Problem 4: no ECONOMIES OF SCALE
 And many are not registered anywhere. For the government and for the bank they do not exist. || Problem 5: INFORMAL, not registered
 In one of these points a bank can help at once. For a micro or small business it may not ask for security, if the loan is twenty lakh rupees or less. || Loans up to Rs 20 LAKH to micro and small enterprises: NO COLLATERAL
@@ -75,13 +75,13 @@ It was ten lakh before. The other ways to help, guarantees, a register, a place 
 Sarla wants eighteen lakh rupees for a larger kitchen. A young officer asks her for the papers of her house as security. May he? || Sarla: Rs 18 lakh. May the bank ask for her house? || 6
 No. Up to twenty lakh, the bank may not take security from a small business. || No collateral up to Rs 20 lakh
 ## The spring of twenty twenty
-In March twenty twenty all of them had to close within one night. Phool Singh still paid his four workers, from his own pocket, until the pocket was empty. || March 2020: everything closes
+A small business has no savings for a bad month. And then came a bad year. In March twenty twenty all of them had to close within one night. Phool Singh still paid his four workers, from his own pocket, until the pocket was empty. || March 2020: everything closes
 In May the government answered with a large programme. Atmanirbhar Bharat. It means a self-reliant India. || May 2020: ATMANIRBHAR BHARAT = self-reliant India
 Twenty lakh crore rupees, almost a tenth of the whole GDP. But this was not all money from the budget. A large part of it was money that RBI made available for lending. || Rs 20 LAKH CRORE, almost 10% of GDP · includes RBI's liquidity measures
 The Prime Minister said that it stands on five pillars. The first three are a strong economy, good infrastructure, and a system that works with modern technology. || 5 PILLARS: ECONOMY · INFRASTRUCTURE · SYSTEM ...
 The other two are about people. Our young population, called vibrant demography. And demand, because these people also buy things. || ... VIBRANT DEMOGRAPHY · DEMAND
-And it wanted to change four things that all begin with the same letter. Land, labour, liquidity and laws. Liquidity simply means ready money. || 4 REFORM AREAS, the four Ls: LAND · LABOUR · LIQUIDITY · LAWS
-For small firms there was also something new, a fund that does not lend. It buys a share in the business. If the business does well, the fund earns with it, and if not, nobody has to pay back. || SELF-RELIANT INDIA (SRI) FUND: EQUITY for MSMEs, not a loan
+And it promised reforms in four things that all begin with the letter L. Land, labour, liquidity and laws. Liquidity simply means ready money. || 4 REFORM AREAS, the four Ls: LAND · LABOUR · LIQUIDITY · LAWS
+For small firms there was also something new, the Self Reliant India Fund. It does not lend. It buys a share in the business. If the business does well, the fund earns with it, and if not, nobody has to pay back. || SELF-RELIANT INDIA (SRI) FUND: EQUITY for MSMEs, not a loan
 Fifty thousand crore rupees in all. The government gave ten thousand, and private funds bring the rest. || Rs 50,000 crore = Rs 10,000 crore government + Rs 40,000 crore through private funds
 A paper mixes the two lists. Economy, liquidity, demand, system. Which of the four is not one of the five pillars? || Economy · liquidity · demand · system: which is NOT a pillar? || 8
 Liquidity. That is one of the four Ls. || LIQUIDITY = one of the 4 Ls
@@ -96,11 +96,11 @@ Micro. Without the exports he has eight crore, and that is below ten. || 12 − 
 And the last one is a medicine shop. Nilofer writes, no MSME, because he only sells. For the priority sector, is that right? || A medicine shop, for PSL: MSME or not? || 6
 No. For priority lending, traders do count. || Retail trade = MSME for PSL
 ## Five questions, the way the paper asks them
-And here is how the paper itself asks it. First. A micro enterprise. How high may the turnover be? || 1. Micro: turnover limit? || 5
+And here is how the paper itself asks it. First. A micro enterprise. How high may the turnover be? || 1. Micro: turnover limit? || 6
 Ten crore rupees. If you had five in your mind, that was the old chart. || Rs 10 CRORE
-Second. Which law defines micro, small and medium enterprises? || 2. Which law? || 5
+Second. Which law defines micro, small and medium enterprises? || 2. Which law? || 6
 The MSMED Act of two thousand and six. || MSMED ACT, 2006
-Third. In which year did the present limits begin, and by what were the old investment limits multiplied? || 3. Since when, and times how much? || 8
+Third. In which year did the present limits begin, and how many times larger are the limits for machines than before? || 3. Since when, and times how much? || 8
 Twenty twenty-five, and by two and a half. || 1 April 2025 · investment × 2.5
 Fourth. Export earnings, few jobs, little capital, import substitution. Which of these does not describe the MSMEs? || 4. Which does NOT describe MSMEs? || 7
 Few jobs. They give more work than anyone except farming. || "Few jobs" is wrong
@@ -109,9 +109,9 @@ Land, labour, liquidity and laws. || LAND · LABOUR · LIQUIDITY · LAWS
 ## From memory
 Now hang up the new chart without looking. Micro, small, medium. Say the limit for the machines each time. || M: MSME → TWO TESTS: investment · turnover → MICRO 2.5 / 10 → SMALL 25 / 100 → MEDIUM 125 / 500 (crore, since 1 April 2025) → cross one = move up · exports out → TRADERS: only for PSL → WHY: jobs, little capital, exports, balance → HARD: late payment, credit → 2020: ATMANIRBHAR, 5 pillars, 4 Ls, SRI Fund || 12
 Two and a half, twenty-five, and a hundred and twenty-five crore. || Rs 2.5 · 25 · 125 crore
-What do we call a small firm that makes parts for a large factory? || A supplier of parts to a large factory? || 5
+What do we call a small firm that makes parts for a large factory? || A supplier of parts to a large factory? || 6
 An ancillary unit. || ANCILLARY UNIT
-And the fund of twenty twenty for small firms, does it lend, or does it buy a share? || SRI Fund: lends, or buys a share? || 5
+And the fund of twenty twenty for small firms, does it lend, or does it buy a share? || SRI Fund: lends, or buys a share? || 6
 It buys a share. || EQUITY
 Something for the way home. Phool Singh sold dal to a large hotel in March, and it is still not paid. Which ways are there to get his money, without waiting and without a quarrel? || How can he get his money before the buyer pays?
 He takes a photograph of the new chart, and puts his finger on the word medium. Next year, he says. || Next year, says Phool Singh

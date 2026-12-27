@@ -32,7 +32,7 @@ N005 · There is a law about small business, from two thousand and six. It is ca
 
 > 1 C: "MSMED ACT, 2006: MICRO · SMALL · MEDIUM enterprises"
 
-N006 · To find the size, you ask the owner two questions. What did your machines cost? And how much do you sell in a year?
+N006 · To find the size, you ask the owner two questions. What did your plant and machinery cost? I will simply say machines. And how much do you sell in a year?
 
 > 1 C: "1. INVESTMENT in plant and machinery or equipment · 2. annual TURNOVER"
 
@@ -174,7 +174,7 @@ N039 · Only for priority sector lending. His loan can get the green slip. The o
 
 > 1 C: "... ONLY for PRIORITY SECTOR LENDING"
 
-N040 · A cloth shop asks for a government subsidy for MSMEs, because the bank has given it a priority loan. Is that enough?
+N040 · A cloth shop has a priority loan from us. Now it also wants a government subsidy for small businesses. Does it get one?
 
 > 1 C: "A priority loan. So also the MSME subsidies?" · H: 6 s
 
@@ -216,7 +216,7 @@ N049 · And many owners are the first in their family to have a business at all,
 
 > 1 C: "First-generation owners, women, SC / ST entrepreneurs"
 
-N050 · All these points come up in past exams, usually with one that has been turned around. For example, small firms bring the economic power into a few hands. What do you say to that?
+N050 · All these points come up in past exams, usually with one that has been turned around. For example, small firms concentrate economic power in a few hands. What do you say to that?
 
 > 1 C: ""MSMEs concentrate economic power in a few hands"?" · H: 6 s
 
@@ -238,7 +238,7 @@ N054 · Then why does Phool Singh look so tired? Ask him, and he tells you about
 
 > 1 C: "Problem 1: DELAYED PAYMENTS"
 
-N055 · And until then he needs a loan. But the bank wants papers and security, and a small owner often has neither. So he borrows outside, and dearly.
+N055 · And until then he needs a loan. But the bank wants papers and security, and a small owner often has neither. So he borrows from a moneylender, at three per cent a month.
 
 > 1 C: "Problem 2: hard to get FORMAL CREDIT at a fair price"
 
@@ -268,7 +268,7 @@ N061 · No. Up to twenty lakh, the bank may not take security from a small busin
 
 ## The spring of twenty twenty
 
-N062 · In March twenty twenty all of them had to close within one night. Phool Singh still paid his four workers, from his own pocket, until the pocket was empty.
+N062 · A small business has no savings for a bad month. And then came a bad year. In March twenty twenty all of them had to close within one night. Phool Singh still paid his four workers, from his own pocket, until the pocket was empty.
 
 > 1 C: "March 2020: everything closes"
 
@@ -288,11 +288,11 @@ N066 · The other two are about people. Our young population, called vibrant dem
 
 > 1 C: "... VIBRANT DEMOGRAPHY · DEMAND"
 
-N067 · And it wanted to change four things that all begin with the same letter. Land, labour, liquidity and laws. Liquidity simply means ready money.
+N067 · And it promised reforms in four things that all begin with the letter L. Land, labour, liquidity and laws. Liquidity simply means ready money.
 
 > 1 C: "4 REFORM AREAS, the four Ls: LAND · LABOUR · LIQUIDITY · LAWS"
 
-N068 · For small firms there was also something new, a fund that does not lend. It buys a share in the business. If the business does well, the fund earns with it, and if not, nobody has to pay back.
+N068 · For small firms there was also something new, the Self Reliant India Fund. It does not lend. It buys a share in the business. If the business does well, the fund earns with it, and if not, nobody has to pay back.
 
 > 1 C: "SELF-RELIANT INDIA (SRI) FUND: EQUITY for MSMEs, not a loan"
 
@@ -350,7 +350,7 @@ N080 · No. For priority lending, traders do count.
 
 N081 · And here is how the paper itself asks it. First. A micro enterprise. How high may the turnover be?
 
-> 1 C: "1. Micro: turnover limit?" · H: 5 s
+> 1 C: "1. Micro: turnover limit?" · H: 6 s
 
 N082 · Ten crore rupees. If you had five in your mind, that was the old chart.
 
@@ -358,13 +358,13 @@ N082 · Ten crore rupees. If you had five in your mind, that was the old chart.
 
 N083 · Second. Which law defines micro, small and medium enterprises?
 
-> 1 C: "2. Which law?" · H: 5 s
+> 1 C: "2. Which law?" · H: 6 s
 
 N084 · The MSMED Act of two thousand and six.
 
 > 1 C: "MSMED ACT, 2006"
 
-N085 · Third. In which year did the present limits begin, and by what were the old investment limits multiplied?
+N085 · Third. In which year did the present limits begin, and how many times larger are the limits for machines than before?
 
 > 1 C: "3. Since when, and times how much?" · H: 8 s
 
@@ -400,7 +400,7 @@ N092 · Two and a half, twenty-five, and a hundred and twenty-five crore.
 
 N093 · What do we call a small firm that makes parts for a large factory?
 
-> 1 C: "A supplier of parts to a large factory?" · H: 5 s
+> 1 C: "A supplier of parts to a large factory?" · H: 6 s
 
 N094 · An ancillary unit.
 
@@ -408,7 +408,7 @@ N094 · An ancillary unit.
 
 N095 · And the fund of twenty twenty for small firms, does it lend, or does it buy a share?
 
-> 1 C: "SRI Fund: lends, or buys a share?" · H: 5 s
+> 1 C: "SRI Fund: lends, or buys a share?" · H: 6 s
 
 N096 · It buys a share.
 

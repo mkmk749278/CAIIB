@@ -18,7 +18,7 @@ N002 · Four people had their hands on this milk before it reaches our glass. A 
 
 > 1 C: "Cow · dairy · shop · scientist"
 
-N003 · Mythili has the first three. The cow is primary, the dairy is secondary, the shop is tertiary. But the scientist does not fit anywhere, she says. He neither grows, nor makes, nor sells.
+N003 · Mythili has the first three. The cow is primary, the dairy is secondary, the shop is tertiary. But the scientist does not fit anywhere, she says. A scientist grows nothing, makes nothing in a factory, and sells nothing.
 
 > 1 C: "Primary · secondary · tertiary · and the scientist?"
 
@@ -44,7 +44,7 @@ N008 · What do we get from this floor? Our food, and the income of most village
 
 > 1 C: "Food · village incomes · raw material"
 
-N009 · Last year India harvested more than thirty-five crore tonnes of foodgrains. If you see a much longer figure in lakh tonnes, it is the same harvest.
+N009 · Last year India harvested more than thirty-five crore tonnes of foodgrains. In some tables the same harvest is written as three thousand five hundred lakh tonnes.
 
 > 1 C: "Foodgrains 2024-25: 3,577.3 lakh tonnes = 357.73 million tonnes"
 
@@ -120,7 +120,7 @@ N026 · Eight industries count so much that they are watched separately. Think o
 
 > 1 C: "EIGHT CORE INDUSTRIES: steel · cement · electricity"
 
-N027 · What the engines need. Coal, crude oil, natural gas, and the refinery, which turns crude oil into petrol and diesel.
+N027 · What the engines need. Coal, crude oil, natural gas, and refinery products, that means petrol and diesel.
 
 > 1 C: "coal · crude oil · natural gas · refinery products"
 
@@ -136,13 +136,13 @@ N030 · Many people would say electricity, because everybody needs it. It is onl
 
 > 1 C: "Electricity: second (19.85%)"
 
-N031 · To bring more factories to India, the government pays a reward. You produce more than before, and you get a percentage of the additional sales. Fourteen kinds of industry can have it, from medicines to mobile phones.
+N031 · To bring more factories to India, the government has the production linked incentive scheme. You produce more than before, and you get a percentage of the additional sales. Fourteen kinds of industry can have it, from medicines to mobile phones.
 
 > 1 C: "PLI = PRODUCTION LINKED INCENTIVE: 14 sectors · Rs 1.97 lakh crore · since 2020"
 
 N032 · First produce, then the reward. So a company that has built a beautiful factory and sold nothing gets what?
 
-> 1 C: "A beautiful factory, no sales: what does it get?" · H: 5 s
+> 1 C: "A beautiful factory, no sales: what does it get?" · H: 6 s
 
 N033 · Nothing. The reward follows the additional sales, not the building.
 
@@ -166,7 +166,7 @@ N037 · And in which sector is a bank? Ten candidates have reported exactly this
 
 > 1 C: "BANKING = TERTIARY sector"
 
-N038 · We are the largest floor of the house, by output. And the calmest one too. A bad monsoon hurts the farmer, and a strike hurts the factory, but people still phone, travel and go to the doctor.
+N038 · Services together are the largest floor of the house, by output. And the calmest one too. A bad monsoon hurts the farmer, and a strike hurts the factory, but people still phone, travel and go to the doctor.
 
 > 1 C: "Largest share of output, and the steadiest growth: 7 to 8% a year"
 
@@ -186,7 +186,7 @@ N042 · Keep the two figures apart. Fourteen sectors for things that are made in
 
 > 1 C: "14 = PLI, goods · 12 = champion sectors, services"
 
-N043 · And one short name that has come up. IDSA, the Indian Direct Selling Association. Direct selling means that somebody sells you a pressure cooker at your own door, without a shop. The association is a club of such companies, and it sets rules for its own members.
+N043 · Not every service needs an office or a shop. Has somebody ever rung your bell and sold your mother a pressure cooker? This is direct selling. The companies that do it have a club, the Indian Direct Selling Association, IDSA, and it has come up in the exam. It sets rules for its own members.
 
 > 1 C: "IDSA = INDIAN DIRECT SELLING ASSOCIATION: self-regulatory body of direct sellers"
 
@@ -218,7 +218,7 @@ N049 · Research costs money for years before it earns any. So there is now a go
 
 N050 · Tell me about two people at the telephone company. One repairs the line to your house. The other studies ten crore calls, to find out why they break off. Which of the two is quaternary?
 
-> 1 C: "Repairs the line, or studies ten crore calls?" · H: 6 s
+> 1 C: "Repairs the line, or studies ten crore calls?" · H: 8 s
 
 N051 · The second one. The first one provides an ordinary service, and the second one works on knowledge.
 
@@ -268,7 +268,7 @@ N061 · And a head of research, who decides what a whole institute will work on?
 
 ## And how many people on each floor?
 
-N062 · Mythili wants to know how many people live in this house at all. For that there is a survey, in which the government asks families all over India about their work.
+N062 · Now we know the floors. But how many Indians really work on them? For that the government asks families all over the country, in the Periodic Labour Force Survey.
 
 > 1 C: "PLFS = PERIODIC LABOUR FORCE SURVEY"
 
@@ -312,7 +312,7 @@ N071 · In the secondary sector. New or old, it supplies electricity.
 
 N072 · A hospital with forty beds. He has written quinary, because doctors are so important. What is it really?
 
-> 1 C: "A hospital: quinary? Where does it belong?" · H: 5 s
+> 1 C: "A hospital: quinary? Where does it belong?" · H: 6 s
 
 N073 · Tertiary. Health is a service. Important is not the same as deciding for the whole country.
 
@@ -328,7 +328,7 @@ N075 · Quaternary. They do not touch the soil. They work on data.
 
 N076 · And under everything he has written, all figures about industry from RBI. Which office should he have named for the index of industrial production?
 
-> 1 C: "The IIP: from which office?" · H: 5 s
+> 1 C: "The IIP: from which office?" · H: 6 s
 
 N077 · The National Statistical Office.
 
@@ -338,7 +338,7 @@ N077 · The National Statistical Office.
 
 N078 · Now five short ones, without a story. First. Fishing, transport, communication, cement. Which one is primary?
 
-> 1 C: "1. Fishing · transport · communication · cement: primary?" · H: 5 s
+> 1 C: "1. Fishing · transport · communication · cement: primary?" · H: 6 s
 
 N079 · Fishing.
 
@@ -346,7 +346,7 @@ N079 · Fishing.
 
 N080 · Second. Which sector is known as the knowledge sector?
 
-> 1 C: "2. The knowledge sector?" · H: 5 s
+> 1 C: "2. The knowledge sector?" · H: 6 s
 
 N081 · The quaternary sector. If you wanted to say quinary, go back to the question, finds out or decides.
 
@@ -354,7 +354,7 @@ N081 · The quaternary sector. If you wanted to say quinary, go back to the ques
 
 N082 · Third. The quaternary and the quinary sector are both part of a larger one. Which one?
 
-> 1 C: "3. Part of which larger sector?" · H: 5 s
+> 1 C: "3. Part of which larger sector?" · H: 6 s
 
 N083 · The tertiary sector, services.
 
@@ -406,6 +406,6 @@ N094 · One question for the road. The scientists gave this milk a colour. When 
 
 > 1 C: "Milk = the WHITE revolution. And wheat?"
 
-N095 · The boy from the dairy wants his glass back. He says it is the only thing in this house that he can carry home.
+N095 · The boy from the dairy wants his glass back. Somebody has already washed it.
 
 > 1 C: "The empty glass"

@@ -14,7 +14,7 @@ N001 · Six files lie in a row on the floor of Tawa Bank in Itarsi, because the 
 
 > 1 C: "JAIIB Indian Economy & Indian Financial System · Module A · May / June 2027 · rules as on 31 December 2026"
 
-N002 · All six want the green slip. All six are standing in front of the right door, a farmer, a student, a family, a doctor. But Anusuya has a ruler in her hand today.
+N002 · All six want the green slip. All six are standing in front of the right door, two from farming, a student, a family, a doctor, and a company with solar panels. But Anusuya has a ruler in her hand today.
 
 > 1 C: "The right door is not enough"
 
@@ -22,13 +22,13 @@ N003 · Because each door also has a height. If the loan is too tall, it does no
 
 > 1 C: "Each category has a LIMIT"
 
-N004 · The bank may still give such a loan. It only does not count as priority. So today you learn five heights, and what a bank does when at the end of the year too few loans have gone through.
+N004 · The bank may still give such a loan. It only does not count as priority. So today you learn the limit for each kind of loan, and what a bank does when at the end of the year too few loans have gone through.
 
 > 1 C: "Above the limit: a normal loan, not priority"
 
 ## Two files from the field
 
-N005 · We begin with the question that I left you with. Ratan wants to build a shed for his harvest. And Nisar, his neighbour, buys three tractors and rents them out to others. Is that still agriculture?
+N005 · The first two files answer the question that I left you with. Ratan wants to build a shed for his harvest. And Nisar, his neighbour, buys three tractors and rents them out to others. Is that still agriculture?
 
 > 1 C: "A shed for the harvest · tractors for rent"
 
@@ -176,13 +176,13 @@ N039 · Yes, up to thirty-five crore, also for public purposes such as street li
 
 > 1 C: "Yes: up to Rs 35 crore"
 
-N040 · Let us put all heights on one card, because you will want to look at it again.
+N040 · All limits are now on one card. Pause here and copy it, twenty-five lakh for education, fifty, forty-five and thirty-five for houses, eight and twelve crore for schools and hospitals, thirty-five crore for clean power.
 
 > 1 C: "EDUCATION 25 lakh · HOUSING 50 / 45 / 35 lakh (cost 63 / 57 / 44) · SCHOOLS, WATER 8 crore · HEALTH 12 crore · RENEWABLE 35 crore, household 10 lakh"
 
 ## Buying what you do not have
 
-N041 · It is March. Anusuya adds up all green slips, and the bank is short. A few crore are missing to forty per cent, and only nine days are left.
+N041 · It is March. Anusuya adds up all green slips, and the bank is short. It is still a few crore short of its forty per cent target, and only nine days are left.
 
 > 1 C: "March, and the target is not reached"
 
@@ -216,7 +216,7 @@ N048 · And they are like milk. They all go bad on the same day, the thirty-firs
 
 N049 · A paper says, a bank buys these certificates to reach its capital adequacy, or to reach its priority target. Which one?
 
-> 1 C: "For capital adequacy, or for the PSL target?" · H: 5 s
+> 1 C: "For capital adequacy, or for the PSL target?" · H: 6 s
 
 N050 · For the priority sector target. With capital it has nothing to do.
 
@@ -236,7 +236,7 @@ N053 · Suppose nobody sells. Then comes the part that no bank likes. The missin
 
 > 1 C: "Still short? The missing amount goes into a fund"
 
-N054 · Its name is Rural Infrastructure Development Fund, RIDF. RBI can also name other funds, with the housing bank or with SIDBI.
+N054 · Its name is Rural Infrastructure Development Fund, RIDF. RBI can also name other funds, with the National Housing Bank or with SIDBI.
 
 > 1 C: "RIDF = RURAL INFRASTRUCTURE DEVELOPMENT FUND, with NABARD · or other funds (NHB, SIDBI, MUDRA)"
 
@@ -244,7 +244,7 @@ N055 · The bank gets interest on it, but very little. RBI has an official rate,
 
 > 1 C: "Interest = BANK RATE minus a cut"
 
-N056 · Less than five points missing, two are taken off. From five to under ten, three. Ten or more, four.
+N056 · If the bank is short by less than five percentage points, two are taken off the Bank Rate. From five to under ten, three. Ten or more, four.
 
 > 1 C: "Short by under 5 points: −2 · 5 to under 10: −3 · 10 or more: −4 (percentage points)"
 
@@ -264,7 +264,7 @@ N060 · And if the total is reached, but only one smaller target is missed, for 
 
 > 1 C: "Only a SUB-TARGET missed: Bank Rate −2"
 
-N061 · RBI also remembers it. If such a bank asks for a permission later, its failure lies on the table.
+N061 · RBI also remembers it. If such a bank wants an approval from RBI later, the missed target is held against it.
 
 > 1 C: "RBI also looks at it when it gives approvals"
 
@@ -310,7 +310,7 @@ N070 · Four pieces of twenty-five lakh.
 
 N071 · Five short ones from the paper. First. The highest education loan that still counts as priority?
 
-> 1 C: "1. Education: the limit?" · H: 5 s
+> 1 C: "1. Education: the limit?" · H: 6 s
 
 N072 · Twenty-five lakh rupees. Twenty was yesterday.
 
@@ -318,7 +318,7 @@ N072 · Twenty-five lakh rupees. Twenty was yesterday.
 
 N073 · Second. A hospital in a small town, under the rules for social infrastructure. The highest loan for one borrower?
 
-> 1 C: "2. Health care in a small town: the limit?" · H: 5 s
+> 1 C: "2. Health care in a small town: the limit?" · H: 6 s
 
 N074 · Twelve crore rupees.
 
@@ -326,7 +326,7 @@ N074 · Twelve crore rupees.
 
 N075 · Third. A family wants solar panels at home. The highest amount?
 
-> 1 C: "3. Solar at home: the limit?" · H: 5 s
+> 1 C: "3. Solar at home: the limit?" · H: 6 s
 
 N076 · Ten lakh rupees.
 
@@ -334,7 +334,7 @@ N076 · Ten lakh rupees.
 
 N077 · Fourth. Which statement about the certificates is wrong? They are traded on e-Kuber. There are four kinds. The buyer takes over the risk of the loans.
 
-> 1 C: "4. PSLC: which statement is wrong?" · H: 7 s
+> 1 C: "4. PSLC: which statement is wrong?" · H: 8 s
 
 N078 · The last. The risk stays with the seller.
 

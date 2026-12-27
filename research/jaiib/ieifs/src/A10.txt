@@ -19,7 +19,7 @@ In old books you read Udyog Aadhaar. That was the register before twenty twenty.
 Guddi with the fruit cart has no tax number at all. Which of the two doors is hers? || Guddi has no tax papers: which one? || 6
 The Udyam Assist Platform, because hers is an informal micro enterprise. || UDYAM ASSIST PLATFORM
 ## Mehrunnisa's second machine
-Now she is on the list, and we can talk about the money. She needs sixty lakh rupees. We already know that up to twenty lakh a bank may not ask a small business for security. But she needs more than that. || Rs 60 lakh: more than the Rs 20 lakh rule
+Guddi is on the list now. Back to Mehrunnisa, who has been waiting politely with her plastic boxes. She needs sixty lakh rupees for a second machine. We already know that up to twenty lakh a bank may not ask a small business for security. But she needs more than that. || Rs 60 lakh: more than the Rs 20 lakh rule
 So the bank worries. What if she cannot pay? Here somebody steps in and says, if she does not pay, I will pay you most of it. That is a guarantee. || A GUARANTEE: if she cannot pay, somebody else pays the bank
 The one who says it is a trust, set up by the government and by SIDBI, the bank for small industry. Its name is long, so everybody says CGTMSE. || CGTMSE = CREDIT GUARANTEE FUND TRUST FOR MICRO AND SMALL ENTERPRISES
 Look at the last three letters, because they answer an exam question. M, S, E. Micro and small enterprises. Medium is missing, and that is not a mistake. Medium enterprises are outside. || Only MICRO and SMALL. MEDIUM enterprises are NOT covered
@@ -34,17 +34,17 @@ A guarantee also saved Mehrunnisa once before. In twenty twenty, during the lock
 It could do that, because the government promised to pay if she could not. This is the emergency credit line guarantee scheme, ECLGS. || ECLGS = EMERGENCY CREDIT LINE GUARANTEE SCHEME (2020)
 The name tells you when it is used. Not on ordinary days, but when something hits everybody at the same time. || For an emergency that hits everybody
 Many books say that it ended in twenty twenty-three. But in May twenty twenty-six it came back, as version five. It runs until March twenty twenty-seven. || ECLGS 5.0: May 2026 to 31 March 2027, or until Rs 2.55 lakh crore of guarantees
-And now two figures. For small and medium enterprises the government covers everything, a hundred per cent. For other businesses, such as an airline, ninety. || Cover: 100% for MSMEs · 90% for non-MSMEs, including airlines · no guarantee fee
-So the bank has no risk at all with Mehrunnisa there. For which kind of borrower does it still carry a small part? || Who is covered only 90%? || 6
+And now two figures. For micro, small and medium enterprises the government covers everything, a hundred per cent. For other businesses, such as an airline, ninety. || Cover: 100% for MSMEs · 90% for non-MSMEs, including airlines · no guarantee fee
+A small airline and a bakery both need such a loan. With which of the two does the bank still carry a small part of the risk? || Who is covered only 90%? || 6
 For the ones that are not MSMEs. Ninety is covered, and ten stay with the bank. || Non-MSME borrowers
 ## Phool Singh's unpaid bill
 Phool Singh has no wish for a new loan. The money is already his. A large hotel company owes him eight lakh rupees for dal, and it will pay in five months. || Rs 8 lakh, but only in five months
 The question that I left you with was, how can he have it now? He can sell the bill. || He can SELL THE BILL
 Imagine you win a prize that is paid next Diwali. A friend gives you the money today, but a little less, and then at Diwali he takes the whole prize. This is called discounting. || DISCOUNTING: less money, but today
-For bills of small firms there is a platform on the internet for it, controlled by RBI. Its name is TReDS. || TReDS = TRADE RECEIVABLES DISCOUNTING SYSTEM
+For bills of small firms there is a platform on the internet for it, controlled by RBI. It is called the Trade Receivables Discounting System, in short TReDS. || TReDS = TRADE RECEIVABLES DISCOUNTING SYSTEM
 A receivable is money that somebody owes you. Phool Singh puts his bill on the platform. The hotel says, yes, that is correct. Then several banks make offers, and he takes the best one. || Seller uploads the bill → buyer accepts → financiers bid → money within days
 And if the hotel does not pay in five months? That is the best part. The bank cannot come back to Phool Singh. It is a sale, and his part is finished. We say, without recourse. || WITHOUT RECOURSE: the bank cannot come back to the seller
-It is no loan for a machine, by the way. No bill, no TReDS. || Only for unpaid bills, not for machines
+But it is not a loan for buying a machine. No bill, no TReDS. || Only for unpaid bills, not for machines
 A tailor sold uniforms to a large factory, and sold the bill on TReDS. The factory goes bankrupt. Must the tailor pay the bank back? || The buyer goes bankrupt: does the seller pay back? || 6
 No. It was without recourse, so the loss stays with the one who bought the bill. || No: WITHOUT RECOURSE
 ## Guddi and her cart
@@ -53,7 +53,7 @@ For people like her there is PM SVANidhi. It is for street vendors in towns, and
 It works like stairs. The first loan is fifteen thousand rupees. If she pays it back, she may have twenty-five thousand. And after that, fifty thousand. || Rs 15,000 → Rs 25,000 → Rs 50,000
 No security, and a part of the interest comes back to her. If she takes payments by phone, she even gets a small reward. || No collateral · interest subsidy · cashback for digital payments
 In older books the stairs are ten, twenty and fifty thousand. Only the first two have changed. || Old: Rs 10,000 → 20,000 → 50,000
-She has paid back her first loan, right on time. How much can she have now? || First loan repaid: how much is the next? || 5
+She has paid back her first loan, right on time. How much can she have now? || First loan repaid: how much is the next? || 6
 Twenty-five thousand rupees. || Rs 25,000
 ## Badri's chisels
 The carpenter is called Badri. His father and grandfather made doors with the same chisels. For people who work with their hands and learned it at home, there is PM Vishwakarma. || PM VISHWAKARMA: traditional artisans and craftspeople
@@ -70,7 +70,7 @@ What about someone who is no vendor and no artisan? The boy who opens a tyre rep
 For them there is Mudra. It is a loan without security for very small businesses, outside farming. || PM MUDRA YOJANA: very small businesses outside farming, no collateral
 And here the names are children growing up. Shishu is the baby, up to fifty thousand. Kishore is the boy, up to five lakh. Tarun is the young man, up to ten. || SHISHU up to Rs 50,000 · KISHORE up to Rs 5 lakh · TARUN up to Rs 10 lakh
 Since twenty twenty-four he may grow a little more. Tarun Plus goes up to twenty lakh. But only for someone who has already paid back a Tarun loan. || TARUN PLUS: up to Rs 20 LAKH, only after a Tarun loan is repaid
-And one more, for those who start something completely new, and who need not only a loan but a gift with it. The PMEGP. A part of the project is paid by the government as a subsidy. || PMEGP: a NEW unit, loan with a subsidy
+And one more, for those who start something completely new, and who need help on top of the loan. The Prime Minister's Employment Generation Programme, PMEGP. The government pays a part of the project as a subsidy. || PMEGP: a NEW unit, loan with a subsidy
 The whole project may cost fifty lakh if you make something, and twenty lakh if you offer a service. Both figures are twice what stands in an old book. || PMEGP: project up to Rs 50 LAKH (manufacturing) · Rs 20 LAKH (services) · old: 25 and 10
 Someone who has never had a loan wants fifteen lakh under Mudra. Is that possible? || Rs 15 lakh from Mudra, first loan of his life? || 7
 No. Above ten lakh is Tarun Plus, and for that he must first have paid back a Tarun loan. || No: Tarun Plus needs a repaid Tarun loan
@@ -78,20 +78,20 @@ No. Above ten lakh is Tarun Plus, and for that he must first have paid back a Ta
 In Ludhiana, in the north, it is foggy, and the queue at Satluj Commercial Bank is just as long. Jaspreet serves the customers, and Wahid is new and stands beside her. Help him. || Satluj Commercial Bank, Ludhiana
 A small knitting firm wants eighteen lakh rupees. Wahid asks for the papers of the house. May he do that? || Small enterprise, Rs 18 lakh: collateral? || 6
 No. Up to twenty lakh he may not take any security. || Up to Rs 20 lakh: no collateral
-A transport company that is not an MSME comes with ECLGS. How much of the loan is covered? || ECLGS 5.0, not an MSME: the cover? || 5
+A transport company that is not an MSME comes with ECLGS. How much of the loan is covered? || ECLGS 5.0, not an MSME: the cover? || 6
 Ninety per cent. || 90%
 A barber wants new scissors and a better chair. Wahid thinks of Mudra. That would work, but which scheme was made for him? || A barber: which scheme was made for him? || 6
 PM Vishwakarma. Barbers are among the eighteen trades. || PM VISHWAKARMA
 And a woman sells noodles from a cart. She has just paid back her second loan. What comes next? || Street vendor, second loan repaid: next? || 6
 The third, fifty thousand rupees. || Rs 50,000
 ## Five questions, the way the paper asks them
-Then the usual five, as they come in the paper. First. Which size of enterprise cannot get cover from CGTMSE? || 1. Not covered by CGTMSE? || 5
+Then the usual five, as they come in the paper. First. Which size of enterprise cannot get cover from CGTMSE? || 1. Not covered by CGTMSE? || 6
 Medium enterprises. || MEDIUM enterprises
-Second. Up to which amount can the loan be, for that guarantee? One crore, two, five or ten? || 2. CGTMSE limit: 1, 2, 5 or 10 crore? || 5
+Second. Up to which amount can the loan be, for that guarantee? One crore, two, five or ten? || 2. CGTMSE limit: 1, 2, 5 or 10 crore? || 6
 Ten crore. || Rs 10 CRORE
-Third. What did Udyam Registration replace? || 3. Udyam replaced ...? || 5
+Third. What did Udyam Registration replace? || 3. Udyam replaced ...? || 6
 Udyog Aadhaar. || UDYOG AADHAAR
-Fourth. PM Vishwakarma. It has eighteen trades. It gives up to three lakh. The borrower pays eight per cent. Which one is wrong? || 4. PM Vishwakarma: which is wrong? || 7
+Fourth. PM Vishwakarma. It has eighteen trades. It gives up to three lakh. The borrower pays eight per cent. Which one is wrong? || 4. PM Vishwakarma: which is wrong? || 8
 The last. He pays five, and eight is the government's part. || Borrower 5% · Government 8%
 Fifth. Four names from Mudra. Tarun, Shishu, Tarun Plus, Kishore. What is the order, the smallest loan first? || 5. Smallest first? || 10
 Shishu, Kishore, Tarun, Tarun Plus. || SHISHU → KISHORE → TARUN → TARUN PLUS
