@@ -230,7 +230,7 @@ N053 · IRDAI started it on the sixteenth of September, twenty thirteen.
 
 > 1 C: "Launched by IRDAI: 16 SEPTEMBER 2013"
 
-N054 · In it every person has one account, the e-insurance account, e-I-A. One for each person, for life, health, motor, pension, for everything together.
+N054 · In it every person has one account, the e-insurance account. One account for each person, and all policies lie in it together, from life to the motorbike.
 
 > 1 C: "E-INSURANCE ACCOUNT (eIA): ONE per person, for ALL policies"
 

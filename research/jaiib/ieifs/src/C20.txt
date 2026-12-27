@@ -64,7 +64,7 @@ A thousand crore. || Rs 1,000 CRORE
 Now the seven papers. One has a hole already where the name was. || 7 papers, one damaged
 You know that shares lie in a demat account and not in a drawer. The same exists for policies. The house that keeps them is an insurance repository. || INSURANCE REPOSITORY: keeps policies in ELECTRONIC form
 IRDAI started it on the sixteenth of September, twenty thirteen. || Launched by IRDAI: 16 SEPTEMBER 2013
-In it every person has one account, the e-insurance account, e-I-A. One for each person, for life, health, motor, pension, for everything together. || E-INSURANCE ACCOUNT (eIA): ONE per person, for ALL policies
+In it every person has one account, the e-insurance account. One account for each person, and all policies lie in it together, from life to the motorbike. || E-INSURANCE ACCOUNT (eIA): ONE per person, for ALL policies
 It has its own number, a login and a password, and it costs nothing. || Own number · login · FREE
 You can open it even if you have no policy yet. And old papers can be changed into electronic ones. || Even WITHOUT a policy · old paper policies can be converted
 You may name an authorised representative, who can look into the account when you are dead. But this person does not get the money. The money goes to the nominee. || AUTHORISED REPRESENTATIVE: may see the account, does NOT get the money → NOMINEE
