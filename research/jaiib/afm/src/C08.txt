@@ -8,7 +8,7 @@
 ===
 ## Opening
 How much for my share? Arul hears this question once a year, when the shareholders of his cement company sit in a hall and wait for the snacks. || JAIIB Accounting & Financial Management for Bankers · Module C · May / June 2027 · Rules as on 31 December 2026
-They are ninety crore small pieces of one company. Nobody has a feeling for four hundred and fifty crore. But everybody has a feeling for five rupees. || Rs 450 crore ÷ 90 crore shares = Rs 5
+The company is divided into ninety crore small shares. Nobody can easily picture four hundred and fifty crore, but everybody immediately understands five rupees. || Rs 450 crore ÷ 90 crore shares = Rs 5
 So today everything is counted per share. What the share earns, what it costs, and what you get in your hand. || per SHARE: 1 EARNS · 2 COSTS · 3 PAYS
 ## What one share earns
 The company's profit after tax is five hundred crore. But before the ordinary shareholders, somebody else gets a part. Who? || PROFIT AFTER TAX 500 crore: who comes FIRST? || 7
@@ -16,7 +16,7 @@ People like Aunt Valliammai, with preference shares. || PREFERENCE DIVIDEND
 They get fifty crore. So four hundred and fifty are left for the ordinary shares. || 500 − 50 = 450 crore
 Divide by the ninety crore shares. How much? || 450 ÷ 90 = ? || 7
 Five rupees. Earnings per share, EPS. || EPS = (PROFIT AFTER TAX − PREFERENCE DIVIDEND) ÷ number of EQUITY SHARES
-If you forget the aunt, you get five point five six, and it stands among the options. || without the preference dividend: 5.56 ✗
+If you forget the aunt's preference dividend, you get five point five six, and that trap answer will be sitting right there among the options. || without the preference dividend: 5.56 ✗
 What do you take away from the profit after tax? || EPS: PROFIT AFTER TAX minus ? || 6
 The preference dividend. || PREFERENCE DIVIDEND
 Profit after tax twelve lakh, preference dividend two lakh, five lakh equity shares. What are the earnings per share? || 12,00,000 − 2,00,000 · 5,00,000 shares: EPS? || 10

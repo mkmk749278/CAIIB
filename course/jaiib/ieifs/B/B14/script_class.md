@@ -28,7 +28,7 @@ N004 · We follow this road from the Reserve Bank to the brothers. Then we look 
 
 ## From the repo rate to your loan
 
-N005 · The way of a rate from the Reserve Bank into your pocket is called transmission.
+N005 · How a rate change travels from the Reserve Bank into your pocket is called transmission.
 
 > 1 C: "TRANSMISSION: policy rate → bank rates → you"
 
@@ -44,7 +44,7 @@ N008 · New floating loans to people and to small firms must be of this kind. An
 
 > 1 C: "NEW floating RETAIL and MSME loans · reset at least every 3 MONTHS"
 
-N009 · So Vikas feels it soon, upwards and downwards.
+N009 · So Vikas feels the change soon, whether rates go up or down.
 
 > 1 C: "Fast, UP and DOWN"
 
@@ -142,7 +142,7 @@ N032 · Without the word reverse it brings money in. Variable rate repo.
 
 > 1 C: "VARIABLE RATE REPO (VRR): money IN"
 
-N033 · And then the time of two thousand four. So many dollars came into India that the rupees they turned into were too many.
+N033 · Then came two thousand four. So many dollars poured into India that converting them created too much rupee cash in the market.
 
 > 1 C: "2004: too many dollars came in"
 
@@ -216,7 +216,7 @@ N050 · Growth had been above nine per cent a year. It fell to six point seven.
 
 > 1 C: "GROWTH: 9.4% → 6.7% in 2008-09"
 
-N051 · So the Reserve Bank turned round, and opened everything. In a few months the repo rate went from nine to four point seven five.
+N051 · So the Reserve Bank reversed course and eased liquidity. In a few months the repo rate went from nine to four point seven five.
 
 > 1 C: "REPO RATE: 9% → 4.75%"
 
@@ -228,7 +228,7 @@ N053 · It bought back the special bonds of two thousand four, so that locked mo
 
 > 1 C: "MSS unwound → money IN"
 
-N054 · It sold dollars, so that the rupee did not fall too fast. And it gave sixteen thousand crore to SIDBI, to the housing bank and to EXIM Bank.
+N054 · It sold dollars, so that the rupee did not fall too fast. And it gave sixteen thousand crore to SIDBI, the National Housing Bank, and EXIM Bank.
 
 > 1 C: "Sold DOLLARS · Rs 16,000 CRORE for SIDBI, NHB, EXIM BANK"
 

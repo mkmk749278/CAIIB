@@ -94,7 +94,7 @@ N020 · Second is Section forty-five I B, which covers the safe liquid part of t
 
 > 1 C: "Section 45-IB: LIQUID ASSETS"
 
-N021 · Forty-five I C, the savings of the company itself. Each year, before the owners get a dividend, twenty per cent of the net profit goes into a reserve fund.
+N021 · Third is Section forty-five I C, which deals with the savings of the company itself. Each year, before the owners get a dividend, twenty per cent of the net profit goes into a reserve fund.
 
 > 1 C: "Section 45-IC: RESERVE FUND, at least 20% of NET PROFIT, before any dividend"
 
@@ -184,7 +184,7 @@ N042 · Paying for the shares that they buy. Forbidden too.
 
 > 1 C: "NO finance for their INVESTMENT in shares"
 
-N043 · And we may not take over trade bills that they have already bought at a discount, except when a maker of lorries or scooters has sold to his dealer.
+N043 · And banks may not take over trade bills that finance companies have already discounted, except when a maker of lorries or scooters has sold to its dealer.
 
 > 1 C: "NO rediscounting of their bills, except maker-to-dealer bills for VEHICLES"
 
@@ -248,7 +248,7 @@ N057 · And if the company still refuses to listen, first she complains to the c
 
 > 1 C: "1. Complain to the NBFC · 30 DAYS → 2. RBI OMBUDSMAN"
 
-N058 · She has ninety days for this step.
+N058 · Once the company says no, or thirty days pass with no reply, she has ninety days to take this step.
 
 > 1 C: "within 90 DAYS after that"
 
@@ -256,7 +256,7 @@ N059 · The scheme is new since July twenty twenty-six.
 
 > 1 C: "RESERVE BANK - INTEGRATED OMBUDSMAN SCHEME, 2026, from 1 July 2026"
 
-N060 · It holds for companies that take deposits, and for those with customers and at least a hundred crore of assets.
+N060 · It covers companies that take deposits, and also non-deposit companies that deal directly with customers and have at least a hundred crore of assets.
 
 > 1 C: "NBFCs covered: DEPOSIT-TAKING, or with customers and assets of Rs 100 CRORE and more"
 

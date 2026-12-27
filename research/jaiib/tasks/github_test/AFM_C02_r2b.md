@@ -154,13 +154,13 @@ Then came a formula. The market moves by one, and how much does my share move? T
 
 The return that I may expect is the safe rate, plus beta times what the market pays above the safe rate. The capital asset pricing model.
 
-Let us do it once. The safe rate is seven, the market brings twelve, beta is one point two. What may you expect? (pause 12 seconds)
+Let us try one together. The risk-free rate is seven per cent, the market returns twelve per cent, and beta is one point two. What return may you expect? (pause 12 seconds)
 
 Thirteen per cent. Twelve minus seven is five, times one point two is six, plus seven.
 
 And which risk does this model pay you for? Only the systematic one. For the other one you could have protected yourself.
 
-The third theory says, prices already know the news. The efficient market. If they know only the old prices, it is weak. If they know everything that is public, semi-strong. And with the secrets too, strong.
+The third theory is the efficient market hypothesis: share prices already reflect all news. If they reflect only past prices, it is weak form; if all public news, semi-strong; and if inside secrets too, strong form.
 
 And two gentlemen called Modigliani and Miller said, a cake does not grow if you cut it differently. In a perfect world without tax it does not matter for the value of a firm how much of it is borrowed.
 

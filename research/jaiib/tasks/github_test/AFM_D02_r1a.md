@@ -42,7 +42,7 @@ Nothing at all. And today you will see why, step by step, with the calculator.
 
 We need four things for it. What is taken off first. The steps of the rates. The rebate at the end. And the choice between a new and an old way of paying.
 
-There are two ways, and we call them regimes. The new one is the normal one. If you say nothing, you are in it.
+There are two ways, and we call them regimes. The new one is the default regime. If you say nothing, you are automatically in it.
 
 It has low rates, but hardly anything may be taken off.
 
@@ -72,7 +72,7 @@ Up to four lakh you pay nothing. For everybody, young or old.
 
 From four to eight lakh, five per cent. From eight to twelve, ten. From twelve to sixteen, fifteen.
 
-And so on, always five more. Twenty, twenty-five, and above twenty-four lakh thirty per cent.
+Sixteen to twenty lakh, twenty per cent. Twenty to twenty-four, twenty-five. And above twenty-four lakh, thirty per cent.
 
 Many are afraid of the next step. If I get more pay, they say, then I pay ten per cent on everything. No. The ten per cent is only for the money that lies on that step.
 
@@ -128,7 +128,7 @@ Now you. A taxable income of thirteen lakh, in the new regime. What must be paid
 
 Seventy-eight thousand. Twenty, forty and fifteen thousand make seventy-five thousand. And four per cent of it is three thousand.
 
-What is the cess counted on? (pause 6 seconds)
+What is the cess calculated on? (pause 6 seconds)
 
 On the tax.
 
@@ -184,7 +184,7 @@ Now let us test you in Vilathikulam, where the chillies are drying on the road. 
 
 A doctor gets a salary of seven lakh from the hospital, and nothing else. New regime. How much tax? (pause 11 seconds)
 
-None. Six lakh twenty-five thousand are taxable, and the rebate takes the tax away.
+None. Six lakh twenty-five thousand is taxable, and the rebate wipes out the tax.
 
 A teacher has a taxable income of five lakh, in the old regime. Rebate? (pause 9 seconds)
 

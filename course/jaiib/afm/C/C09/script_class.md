@@ -40,7 +40,7 @@ N007 · The interest itself never earns any interest. That is the basic assumpti
 
 > 1 C: "assumption: interest earns NO interest"
 
-N008 · So Sankari's four lakh at ten per cent cost forty thousand rupees a year. In the first year, in the second, in the third, always the same.
+N008 · So Sankari's four lakh at ten per cent costs forty thousand rupees a year. In the first year, in the second, and in the third, it is always the same.
 
 > 1 C: "Rs 4,00,000 × 10% = Rs 40,000 EVERY year"
 
@@ -290,7 +290,7 @@ N067 · One question is still open. Ponnusamy keeps his savings at eight per cen
 
 > 1 C: "savings at 8% … and the price of rice?"
 
-N068 · The eight per cent is the nominal rate. It is the rate as it stands on the paper, before you look at rising prices.
+N068 · The eight per cent is the nominal rate. It is the rate printed on paper, before you account for inflation, rising prices.
 
 > 1 C: "NOMINAL RATE: the stated rate, BEFORE inflation"
 

@@ -1,0 +1,429 @@
+# D19 · "Two right answers to one month" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: D6.8 to D6.10 (absorption costing, difference from marginal costing, income measurement under both).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module D · May / June 2027 · rules as on 31 December 2026". AS 2 and Ind AS 2 on the cost of inventories (production overheads included, selling and administration excluded).
+- Story: Kuttalam: Sankari, Mr Ganapathy, Marimuthu, Thenmozhi. Case: Tiruttani (Noyil Bank): Anbu, Panchavarnam.
+- Greeting / goodbye: fresh for D19.
+
+---
+
+## Opening
+
+N001 · Six hundred jars made, five hundred sold, one hundred on the shelf. Sankari says, I earned four thousand rupees. Mr Ganapathy says, five thousand.
+
+> 1 C: "600 MADE · 500 SOLD: Rs 4,000 or Rs 5,000?"
+
+N002 · Nobody has made a mistake. And nobody has stolen a thousand rupees. They are standing on the shelf.
+
+> 1 C: "the Rs 1,000 stand on the SHELF"
+
+N003 · Today you learn to see them there. First the auditor's way of counting, then both ways side by side, and then a formula that turns one profit into the other in ten seconds.
+
+> 1 C: "ABSORPTION → SIDE BY SIDE → FORMULA for the DIFFERENCE"
+
+## The rent goes into the jar
+
+N004 · Sankari counted like this. A jar costs thirty rupees, mangoes and work. And the rent of six thousand is written off in full this month.
+
+> 1 C: "SANKARI: JAR = 30 · RENT 6,000 written off now"
+
+N005 · Mr Ganapathy counts differently. Without the workshop there would be no jar. So a share of the rent belongs in every one of them.
+
+> 1 C: "AUDITOR: RENT belongs INTO the JAR"
+
+N006 · Six thousand rupees, six hundred jars. How much rent is in each?
+
+> 1 C: "6,000 ÷ 600 = ?" · H: 7 s
+
+N007 · Ten rupees. So for him a jar costs forty.
+
+> 1 C: "30 + 10 = Rs 40"
+
+N008 · The jar has absorbed its share of the fixed cost, as bread absorbs milk. That is absorption costing, also called full costing.
+
+> 1 C: "ABSORPTION COSTING = FULL COSTING"
+
+N009 · All costs of making go into the product, the variable and the fixed ones.
+
+> 1 C: "PRODUCT COST: VARIABLE + FIXED MANUFACTURING COST"
+
+N010 · All costs of making, please. Not the salesman, and not the office. Those belong to the month, here too.
+
+> 1 C: "SELLING, ADMINISTRATION: NOT in the STOCK"
+
+N011 · Which costing puts the variable and the fixed production costs into the product?
+
+> 1 C: "VARIABLE + FIXED into the PRODUCT: ?" · H: 7 s
+
+N012 · Absorption costing.
+
+> 1 C: "ABSORPTION COSTING"
+
+N013 · Does the salesman's commission go into the value of the stock?
+
+> 1 C: "COMMISSION in the STOCK?" · H: 6 s
+
+N014 · No.
+
+> 1 C: "NO"
+
+## Two sums from the paper
+
+N015 · A factory makes twenty thousand lamps a year. Material and direct work are forty-five rupees a lamp. The variable overheads are seventy-five thousand in all, and the fixed ones two lakh twenty thousand.
+
+> 1 C: "20,000 LAMPS · DIRECT 45 · VARIABLE OVERHEADS 75,000 · FIXED 2,20,000"
+
+N016 · The trap is that the first number is per lamp, and the other two are for the whole year. So divide those first. How much is fixed cost per lamp, and how much variable?
+
+> 1 C: "PER LAMP: FIXED? VARIABLE?" · H: 17 s
+
+N017 · Eleven rupees, and three rupees seventy-five.
+
+> 1 C: "11.00 · 3.75"
+
+N018 · And the whole lamp?
+
+> 1 C: "45 + 3.75 + 11 = ?" · H: 8 s
+
+N019 · Fifty-nine rupees seventy-five.
+
+> 1 C: "Rs 59.75"
+
+N020 · Now the hard one. It has been asked nine times. The variable cost is two hundred rupees, and the total cost two hundred and eighty. The fixed cost is forty lakh, and the margin of safety twenty per cent.
+
+> 1 C: "VARIABLE 200 · TOTAL 280 · FIXED 40,00,000 · SAFETY 20%"
+
+N021 · You look for the units and the price. It takes three small steps. How much fixed cost is in one piece, and how many pieces are that?
+
+> 1 C: "1. FIXED per UNIT? → UNITS?" · H: 16 s
+
+N022 · Eighty rupees. So fifty thousand pieces.
+
+> 1 C: "280 − 200 = 80 → 40,00,000 ÷ 80 = 50,000"
+
+N023 · Second. With twenty per cent safety, where is the break-even point?
+
+> 1 C: "2. BREAK-EVEN = 80% of 50,000 = ?" · H: 10 s
+
+N024 · At forty thousand pieces.
+
+> 1 C: "40,000"
+
+N025 · And there the contribution must pay the whole forty lakh. How much is that for each piece?
+
+> 1 C: "3. 40,00,000 ÷ 40,000 = ?" · H: 10 s
+
+N026 · One hundred rupees. So the price is three hundred.
+
+> 1 C: "CONTRIBUTION 100 → PRICE 200 + 100 = Rs 300"
+
+N027 · Do not take two hundred and eighty plus something. The way goes over the break-even point.
+
+> 1 C: "via BREAK-EVEN, not via FULL COST"
+
+N028 · Sometimes only a profit on the cost is given. Full cost one hundred and fifty, and a profit of twenty per cent on it. The price?
+
+> 1 C: "FULL COST 150 + 20% on COST = ?" · H: 9 s
+
+N029 · One hundred and eighty.
+
+> 1 C: "Rs 180"
+
+N030 · And if the paper says twenty per cent on the selling price, you divide by point eight.
+
+> 1 C: "20% on the PRICE: COST ÷ 0.8"
+
+## A rate that is fixed before
+
+N031 · Mr Ganapathy does not wait until the end of the month. He fixes the ten rupees in advance, from the budget and the normal number of jars.
+
+> 1 C: "FIXED RATE = BUDGETED FIXED COST ÷ NORMAL CAPACITY"
+
+N032 · So if she makes only five hundred and fifty jars, how much rent have they absorbed?
+
+> 1 C: "550 × 10 = ?" · H: 7 s
+
+N033 · Five thousand five hundred.
+
+> 1 C: "Rs 5,500"
+
+N034 · But six thousand were paid. Five hundred rupees have found no jar. That is under-absorption.
+
+> 1 C: "6,000 − 5,500 = 500 UNDER-ABSORBED"
+
+N035 · If she makes more than six hundred, it is over-absorption. In both cases the difference is put right in the profit and loss account.
+
+> 1 C: "more than 600: OVER-ABSORBED · adjusted in PROFIT AND LOSS"
+
+N036 · With marginal costing there is no such thing. The rent is never put into the jars.
+
+> 1 C: "MARGINAL: no UNDER- or OVER-ABSORPTION"
+
+N037 · Ten thousand rupees were absorbed, and nine thousand spent. Under or over?
+
+> 1 C: "ABSORBED 10,000 · SPENT 9,000: ?" · H: 7 s
+
+N038 · Over-absorption.
+
+> 1 C: "OVER-ABSORBED by 1,000"
+
+## Side by side
+
+N039 · Now put the two next to each other. For what is the paper asking? Mostly for five differences.
+
+> 1 C: "5 DIFFERENCES"
+
+N040 · The fixed cost of production. In marginal costing it belongs to the month, in absorption costing to the product.
+
+> 1 C: "1. FIXED PRODUCTION COST: PERIOD ↔ PRODUCT"
+
+N041 · The stock. Without the fixed part it is worth less, with it more.
+
+> 1 C: "2. STOCK: LOWER ↔ HIGHER"
+
+N042 · The word that stands in the middle. Here the contribution, there the gross profit.
+
+> 1 C: "3. CONTRIBUTION ↔ GROSS PROFIT"
+
+N043 · The purpose. One is for decisions in the house and for break-even, the other for the published accounts.
+
+> 1 C: "4. DECISIONS, BREAK-EVEN ↔ PUBLISHED ACCOUNTS, AS 2, Ind AS 2"
+
+N044 · And the last one, under- and over-absorption, exists only on one side.
+
+> 1 C: "5. UNDER-, OVER-ABSORPTION: only ABSORPTION COSTING"
+
+N045 · But one thing is common to both. The fixed cost is paid in both, the question is only when.
+
+> 1 C: "BOTH deduct FIXED COST: only the TIME differs"
+
+N046 · Now a pair of sentences. First, absorption costing takes the fixed production cost into the product. Second, that is why you need it for the break-even point. Are they right?
+
+> 1 C: "1. FIXED cost INTO the PRODUCT · 2. so needed for BREAK-EVEN: ?" · H: 13 s
+
+N047 · The first is right, the second is wrong. For the break-even point you need marginal costing.
+
+> 1 C: "1 TRUE · 2 FALSE"
+
+N048 · Which of the two do the accounting standards demand for the stock?
+
+> 1 C: "AS 2, Ind AS 2: which COSTING?" · H: 6 s
+
+N049 · Absorption costing.
+
+> 1 C: "ABSORPTION"
+
+N050 · In which of the two is the stock valued lower?
+
+> 1 C: "lower STOCK VALUE: ?" · H: 6 s
+
+N051 · In marginal costing.
+
+> 1 C: "MARGINAL"
+
+N052 · And which one is used for cost-volume-profit analysis?
+
+> 1 C: "CVP ANALYSIS: ?" · H: 6 s
+
+N053 · Marginal costing.
+
+> 1 C: "MARGINAL"
+
+## Where the thousand rupees went
+
+N054 · Now both months in full. Five hundred jars at fifty rupees are twenty-five thousand of sales, for both.
+
+> 1 C: "SALES 25,000"
+
+N055 · Sankari takes off fifteen thousand for the jars sold, and the whole rent of six thousand. Four thousand.
+
+> 1 C: "MARGINAL: 25,000 − 500 × 30 − 6,000 = 4,000"
+
+N056 · Mr Ganapathy takes off five hundred jars at forty rupees. How much is left for him?
+
+> 1 C: "ABSORPTION: 25,000 − 500 × 40 = ?" · H: 11 s
+
+N057 · Five thousand.
+
+> 1 C: "Rs 5,000"
+
+N058 · Because one hundred jars are still on the shelf, each with ten rupees of rent inside. This part of the rent waits there for the next month.
+
+> 1 C: "100 JARS × Rs 10 = Rs 1,000 of RENT wait on the SHELF"
+
+N059 · Do you see the formula? How much the stock has grown, times the fixed cost in one piece.
+
+> 1 C: "DIFFERENCE = (CLOSING − OPENING STOCK) × FIXED COST per UNIT"
+
+N060 · So one more. Ten thousand pieces made, eight thousand sold, and fixed production costs of ten lakh. By how much is the profit higher with absorption costing?
+
+> 1 C: "MADE 10,000 · SOLD 8,000 · FIXED 10,00,000: DIFFERENCE?" · H: 15 s
+
+N061 · Two lakh rupees.
+
+> 1 C: "2,000 × 100 = Rs 2,00,000"
+
+N062 · And the stock in the books? It is higher by the same two lakh.
+
+> 1 C: "STOCK also higher by Rs 2,00,000"
+
+N063 · Now with something on the shelf from the beginning. Opening stock five hundred, closing stock eight hundred, fixed cost ten rupees a piece. The difference?
+
+> 1 C: "OPENING 500 · CLOSING 800 · Rs 10: DIFFERENCE?" · H: 12 s
+
+N064 · Three thousand rupees. Only the three hundred additional ones count.
+
+> 1 C: "(800 − 500) × 10 = Rs 3,000"
+
+## Up, down, or the same
+
+N065 · So the rule is simple. If you make more than you sell, the stock grows, and absorption costing shows the higher profit.
+
+> 1 C: "MADE > SOLD: ABSORPTION profit HIGHER"
+
+N066 · Next month Sankari makes five hundred and sells six hundred. The shelf becomes empty. Which way shows the higher profit now?
+
+> 1 C: "MADE < SOLD: higher PROFIT in ?" · H: 9 s
+
+N067 · Marginal costing. Now the old rent comes off the shelf and burdens the auditor's profit.
+
+> 1 C: "MARGINAL profit HIGHER"
+
+N068 · And if she makes just as many as she sells?
+
+> 1 C: "MADE = SOLD: ?" · H: 6 s
+
+N069 · Then both are equal.
+
+> 1 C: "SAME PROFIT"
+
+N070 · Over the whole life of the workshop both are equal too. At some time every jar is sold.
+
+> 1 C: "whole LIFE: SAME PROFIT"
+
+N071 · A bank officer should remember this when he reads a factory's accounts. A nice profit and a warehouse that grows and grows.
+
+> 1 C: "PROFIT ↑ and STOCK ↑ together: look closely"
+
+N072 · Perhaps nobody wants the goods, and only the rent is hidden in them.
+
+> 1 C: "FIXED COST hidden in UNSOLD STOCK"
+
+N073 · Closing stock is the same as opening stock. Which profit is higher?
+
+> 1 C: "CLOSING = OPENING: ?" · H: 7 s
+
+N074 · Neither. They are equal.
+
+> 1 C: "EQUAL"
+
+## Tiruttani, Noyil Bank
+
+N075 · Now let us test you in Tiruttani, below the hill temple. At Noyil Bank, Anbu reads the accounts of a maker of steel cups, and Panchavarnam asks from the other side of the desk.
+
+> 1 C: "Noyil Bank, Tiruttani"
+
+N076 · He has made five thousand cups. The variable cost of one is sixty rupees, and his fixed production costs are one lakh. The full cost of a cup?
+
+> 1 C: "5,000 CUPS · VARIABLE 60 · FIXED 1,00,000: FULL COST?" · H: 13 s
+
+N077 · Eighty rupees.
+
+> 1 C: "60 + 20 = Rs 80"
+
+N078 · He has sold four thousand, and began with an empty store. What is the closing stock worth in the balance sheet?
+
+> 1 C: "1,000 CUPS × ?" · H: 10 s
+
+N079 · Eighty thousand rupees.
+
+> 1 C: "1,000 × 80 = Rs 80,000"
+
+N080 · With marginal costing his profit would be fifty thousand. How much does he show with absorption costing?
+
+> 1 C: "50,000 + 1,000 × 20 = ?" · H: 12 s
+
+N081 · Seventy thousand rupees.
+
+> 1 C: "Rs 70,000"
+
+N082 · He wants to spend all of it. What does Anbu tell him?
+
+> 1 C: "spend 70,000?" · H: 10 s
+
+N083 · That twenty thousand of it still stand in the store, and are not in his pocket.
+
+> 1 C: "20,000 = FIXED COST in UNSOLD CUPS"
+
+## Five questions, the way the paper asks them
+
+N084 · Panchavarnam lets a steel cup ring, and we take five questions, the way the paper asks them. First. Which costs go into the stock in absorption costing?
+
+> 1 C: "1. STOCK in ABSORPTION COSTING: which COSTS?" · H: 9 s
+
+N085 · All production costs, variable and fixed.
+
+> 1 C: "VARIABLE + FIXED PRODUCTION"
+
+N086 · Second. When is the profit higher in absorption costing?
+
+> 1 C: "2. ABSORPTION profit HIGHER when ?" · H: 9 s
+
+N087 · When production exceeds sales.
+
+> 1 C: "PRODUCTION > SALES"
+
+N088 · Third. Which costing shows a contribution?
+
+> 1 C: "3. CONTRIBUTION: which COSTING?" · H: 6 s
+
+N089 · Marginal costing.
+
+> 1 C: "MARGINAL"
+
+N090 · Fourth. Ten thousand radios, eighty rupees of direct cost each, eighty thousand variable and two lakh fixed overheads. The cost of one?
+
+> 1 C: "4. 10,000 RADIOS · 80 · 80,000 · 2,00,000: per UNIT?" · H: 16 s
+
+N091 · One hundred and eight rupees.
+
+> 1 C: "80 + 8 + 20 = Rs 108"
+
+N092 · Fifth. Absorption costing is used for the break-even point. Right or wrong?
+
+> 1 C: "5. BREAK-EVEN by ABSORPTION: ?" · H: 7 s
+
+N093 · Wrong.
+
+> 1 C: "WRONG: MARGINAL"
+
+## From memory
+
+N094 · The hundred jars on the shelf, that is the whole picture.
+
+> 1 M: ABSORPTION: FIXED production cost IN the jar → stock HIGHER, for the AUDITOR · MARGINAL: FIXED cost in the MONTH → stock LOWER, for DECISIONS → DIFFERENCE = STOCK CHANGE × FIXED COST per UNIT → MADE = SOLD: same
+
+N095 · How do you turn one profit into the other?
+
+> 1 C: "DIFFERENCE = ? × ?" · H: 12 s
+
+N096 · Change of stock times fixed cost of one piece.
+
+> 1 C: "(CLOSING − OPENING) × FIXED per UNIT"
+
+N097 · Which one is higher when the shelf becomes fuller, and which one when it becomes empty?
+
+> 1 C: "FULLER: ? · EMPTIER: ?" · H: 11 s
+
+N098 · Fuller, absorption. Emptier, marginal.
+
+> 1 C: "ABSORPTION · MARGINAL"
+
+N099 · Sankari has taken the thousand rupees off the shelf by selling the jars. But she does not want to be surprised in this way again.
+
+> 1 C: "no more SURPRISES"
+
+N100 · She takes a large sheet, writes twelve months across the top, and asks, what will come in, and when?
+
+> 1 C: "12 MONTHS on one SHEET → next: BUDGETS"

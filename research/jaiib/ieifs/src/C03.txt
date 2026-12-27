@@ -29,13 +29,13 @@ Padmanabhan's. || PADMANABHAN
 Now let us trace the reforms in order from nineteen ninety-two. They began with rules for honest books, what counts as income, what is a bad loan, setting aside money for losses called provisioning, and capital, together called prudential norms. || FROM 1992: PRUDENTIAL NORMS = income recognition · asset classification · provisions · capital
 In ninety-three come the special courts for bank debts, the debt recovery tribunals. || 1993: DEBT RECOVERY TRIBUNALS
 In the same years new private banks opened. HDFC Bank, ICICI Bank, and the one that is called Axis today. That is a reform by competition. || NEW PRIVATE BANKS: HDFC · ICICI · AXIS → a COMPETITIVE reform
-From two thousand on there is an office that remembers who pays his loans. CIBIL. || 2000: CIBIL, credit information
-In two thousand two the SARFAESI Act. A bank can take the security of a bad borrower without going to court. || 2002: SARFAESI ACT, security WITHOUT a court
-The legal groundwork on bundling loans into tradable securities, called securitisation, and seizing collateral was prepared by the T R Andhyarujina Committee, after the second Narasimham Committee asked for such a law. || ANDHYARUJINA COMMITTEE: legal side of it
+From two thousand onwards, banks got a credit bureau called CIBIL, which keeps track of who pays their loans. || 2000: CIBIL, credit information
+In two thousand two came the SARFAESI Act, which lets a bank take the security of a bad borrower without going to court. || 2002: SARFAESI ACT, security WITHOUT a court
+The legal groundwork, on seizing collateral and on bundling loans into tradable securities, called securitisation, was prepared by the T R Andhyarujina Committee, after the second Narasimham Committee asked for such a law. || ANDHYARUJINA COMMITTEE: legal side of it
 Since March two thousand four a loan is bad if nothing is paid for ninety days. Before it was a hundred and eighty. || MARCH 2004: bad loan after 90 DAYS (old: 180)
 And the machines come. One central computer system linking all branches, called core banking. In two thousand four RTGS for large payments, a year later NEFT for small ones. || CORE BANKING · RTGS 2004 · NEFT 2005
-What none of these reforms wanted was less competition. An option that says fewer market forces is false. || TRAP: "reduce market forces" is WRONG
-And the Insolvency and Bankruptcy Code came later, in twenty sixteen, covering companies as well, not just individuals. || INSOLVENCY AND BANKRUPTCY CODE, 2016: companies too, not only individuals
+Remember one exam trap across all these reforms: none of them wanted less competition, so an option that says fewer market forces is always false. || TRAP: "reduce market forces" is WRONG
+And for resolving failing borrowers, the Insolvency and Bankruptcy Code came later, in twenty sixteen, covering companies as well, not just individuals. || INSOLVENCY AND BANKRUPTCY CODE, 2016: companies too, not only individuals
 After how many days without payment is a loan bad since two thousand four? || Bad loan after how many days? || 6
 Ninety. || 90
 Which act lets a bank take the security without a court? || Security without a court: which act? || 7

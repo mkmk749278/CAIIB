@@ -124,7 +124,7 @@ N027 · But there is a border. The instalment must at least cover the interest o
 
 > 1 C: "INSTALMENT must cover the month's INTEREST"
 
-N028 · Such a growing loan is called negative amortisation. When a bank makes a loan longer, it must see to it that this does not happen.
+N028 · Such a growing loan is called negative amortisation. When a bank extends a loan's tenure, it must make sure this does not happen.
 
 > 1 C: "NEGATIVE AMORTISATION: the loan GROWS while you pay · not allowed to happen"
 
@@ -132,7 +132,7 @@ N029 · May she change from the boat to the stone, from floating to fixed? A ban
 
 > 1 C: "SWITCH to FIXED at a reset: the bank MAY offer it (board policy)"
 
-N030 · In a book from twenty twenty-three you find that it must offer it. This has been changed. Today the word is may.
+N030 · A twenty twenty-three book may say the bank must offer this option, but that rule has changed, today the word is may.
 
 > 1 C: "2023: "shall offer" → now: "MAY offer""
 
@@ -244,7 +244,7 @@ N056 · And the bank must credit this interest every quarter, or more often, eve
 
 > 1 C: "credited QUARTERLY or more often · also on FROZEN accounts"
 
-N057 · Cash credit and overdraft are counted in the same way, only that here the customer pays.
+N057 · Cash credit and overdraft interest is calculated the same way, except that here the customer pays.
 
 > 1 C: "same method: CASH CREDIT, OVERDRAFT"
 

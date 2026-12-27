@@ -142,7 +142,7 @@ N032 · A finance lease.
 
 > 1 C: "FINANCE LEASE"
 
-N033 · An Indian firm lends servers to a firm in Singapore for eight months, and repairs them itself. Which kind?
+N033 · An Indian firm leases servers to a firm in Singapore for eight months, and repairs them itself. Which kind?
 
 > 1 C: "Servers, 8 months, owner repairs: which lease?" · H: 8 s
 
@@ -228,7 +228,7 @@ N052 · Next, let us see how tax works in a lease. A machine loses value every y
 
 > 1 C: "DEPRECIATION: the yearly loss of value, a cost for tax"
 
-N053 · In a lease the lessor counts it, because he owns it.
+N053 · In a lease the lessor claims depreciation, because he owns the machine.
 
 > 1 C: "LEASE: the LESSOR claims depreciation"
 
@@ -240,7 +240,7 @@ N055 · Now the accounts, and here an old answer and a new one live side by side
 
 > 1 C: "Accounts: OLD rule and NEW rule"
 
-N056 · Two firms need the same machine. One borrows and buys. The other rents it by an operating lease.
+N056 · Two firms need the same machine. Firm A borrows and buys it, while Firm B rents it by an operating lease.
 
 > 1 C: "Firm A borrows · Firm B leases"
 
@@ -256,7 +256,7 @@ N059 · The new accounting standard for companies, Ind AS one sixteen, says a le
 
 > 1 C: "NEW: IND AS 116 → RIGHT-OF-USE ASSET + LEASE LIABILITY"
 
-N060 · Then the ratio goes up. Only short leases, up to twelve months, and small things stay outside.
+N060 · Then the ratio goes up. Only short leases, up to twelve months, and low-value items stay outside.
 
 > 1 C: "Ratio goes UP · outside: leases up to 12 MONTHS, low value"
 
@@ -290,7 +290,7 @@ N067 · The one with the lease.
 
 ## Law and banks
 
-N068 · There is no special leasing act in India. A leased machine is treated as bailment under the Indian Contract Act, something you are trusted with and must return.
+N068 · Now for the law behind a lease. There is no special leasing act in India. A leased machine is treated as bailment under the Indian Contract Act, something you are trusted with and must return.
 
 > 1 C: "No leasing act: INDIAN CONTRACT ACT, 1872 → BAILMENT"
 
@@ -302,7 +302,7 @@ N070 · A bank may lease machines too. The Reserve Bank treats this like a loan,
 
 > 1 C: "BANK leasing = treated like LOANS AND ADVANCES"
 
-N071 · And a bank may lend money to a leasing company. But it may not lease a machine to one.
+N071 · And a bank may lend money to a leasing company, but it may not lease a machine to a leasing company.
 
 > 1 C: "Bank → leasing company: LOAN yes · LEASE of equipment NO"
 

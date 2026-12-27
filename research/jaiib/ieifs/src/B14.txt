@@ -12,11 +12,11 @@ Both have a house loan from us. The rate of the Reserve Bank went up on the same
 The answer is one line in the contract. Vikas's loan is tied to the repo rate. Naveen's is tied to a rate that our bank calculates itself. || VIKAS: tied to the REPO RATE · NAVEEN: tied to the bank's OWN rate
 We follow this road from the Reserve Bank to the brothers. Then we look at the big tools that move not the price of money, but the amount. And at the end, a storm in which all of them were used at once. || 1. From the repo rate to your loan 2. Tools for the AMOUNT of money 3. The crisis of 2008
 ## From the repo rate to your loan
-The way of a rate from the Reserve Bank into your pocket is called transmission. || TRANSMISSION: policy rate → bank rates → you
+How a rate change travels from the Reserve Bank into your pocket is called transmission. || TRANSMISSION: policy rate → bank rates → you
 Vikas has the new kind. His rate is measured by something outside the bank, so it is called the external benchmark lending rate, E-B-L-R. || EXTERNAL BENCHMARK LENDING RATE (EBLR)
 Outside means, the bank cannot change it. It may be the repo rate, or the yield of treasury bills of three or six months. || BENCHMARK: REPO RATE · 3-month or 6-month TREASURY BILL yield · another FBIL rate
 New floating loans to people and to small firms must be of this kind. And the rate is adjusted at least every three months. || NEW floating RETAIL and MSME loans · reset at least every 3 MONTHS
-So Vikas feels it soon, upwards and downwards. || Fast, UP and DOWN
+So Vikas feels the change soon, whether rates go up or down. || Fast, UP and DOWN
 Naveen's loan is older. His rate comes from inside the bank, the marginal cost of funds based lending rate, M-C-L-R, which replaced the base rate in April twenty sixteen. || MARGINAL COST OF FUNDS BASED LENDING RATE (MCLR), since April 2016
 Marginal means the next rupee. What would we pay today for new deposits? || MARGINAL = the cost of the NEXT rupee
 It has four parts. The first is that cost of new money. || 1. MARGINAL COST OF FUNDS
@@ -41,7 +41,7 @@ Such an open market operation is for the long term. For just a few days, the Res
 Because the banks themselves offer the rate, it is variable. This is the variable rate reverse repo auction, V-R-R-R. It takes money out. || VARIABLE RATE REVERSE REPO (VRRR): banks BID · money OUT
 Most of them run for seven days, and they can run from one night to fourteen days. || mostly 7 DAYS · overnight to 14 days
 Without the word reverse it brings money in. Variable rate repo. || VARIABLE RATE REPO (VRR): money IN
-And then the time of two thousand four. So many dollars came into India that the rupees they turned into were too many. || 2004: too many dollars came in
+Then came two thousand four. So many dollars poured into India that converting them created too much rupee cash in the market. || 2004: too many dollars came in
 The government sold special bonds, and locked the money away. It could not be spent. That is the market stabilisation scheme, M-S-S. || MARKET STABILISATION SCHEME (MSS), 2004: absorbs EXCESS money for long
 A trap. The government does not use this money for its budget. || TRAP: NOT for the government's deficit
 All these tools hit everybody at once. We call them quantitative. The rates and the two ratios belong here too. || QUANTITATIVE: rates · CRR · SLR · OMO · MSS → for EVERYBODY
@@ -60,10 +60,10 @@ Then a large bank collapsed in New York, Lehman Brothers. And within weeks no ba
 Did our banks lose much on American paper? No, almost nothing. They had very little of it. || DIRECT effect on Indian banks: very small
 But it came in by the back door. Foreigners took their money home. Our exporters lost orders. Credit from abroad became scarce. || INDIRECT: money leaves · exports fall · less credit from abroad
 Growth had been above nine per cent a year. It fell to six point seven. || GROWTH: 9.4% → 6.7% in 2008-09
-So the Reserve Bank turned round, and opened everything. In a few months the repo rate went from nine to four point seven five. || REPO RATE: 9% → 4.75%
+So the Reserve Bank reversed course and eased liquidity. In a few months the repo rate went from nine to four point seven five. || REPO RATE: 9% → 4.75%
 The cash reserve ratio went from nine to five, and the statutory liquidity ratio went from twenty-five to twenty-four. || CRR: 9% → 5% · SLR: 25% → 24%
 It bought back the special bonds of two thousand four, so that locked money came out again. || MSS unwound → money IN
-It sold dollars, so that the rupee did not fall too fast. And it gave sixteen thousand crore to SIDBI, to the housing bank and to EXIM Bank. || Sold DOLLARS · Rs 16,000 CRORE for SIDBI, NHB, EXIM BANK
+It sold dollars, so that the rupee did not fall too fast. And it gave sixteen thousand crore to SIDBI, the National Housing Bank, and EXIM Bank. || Sold DOLLARS · Rs 16,000 CRORE for SIDBI, NHB, EXIM BANK
 When business was better, in early twenty ten, it slowly closed the doors again. || EXIT: from early 2010
 What did the Reserve Bank do before September two thousand eight, raise rates or cut them? || Before September 2008: rates up or down? || 8
 Raise them, against inflation. || UP

@@ -64,7 +64,7 @@ N013 · Say them while you walk. Capital, reserves, deposits, borrowings, other.
 
 > 1 C: "1 CAPITAL · 2 RESERVES · 3 DEPOSITS · 4 BORROWINGS · 5 OTHER"
 
-N014 · Which number has deposits?
+N014 · Which schedule number is for deposits?
 
 > 1 C: "DEPOSITS: Schedule?" · H: 6 s
 
@@ -80,7 +80,7 @@ N017 · Four.
 
 > 1 C: "4"
 
-N018 · Current deposits thirteen point six five lakh, savings seventeen point two, fixed eight point seven five. What stands in schedule three?
+N018 · Current deposits are thirteen point six five lakh, savings are seventeen point two lakh, and fixed deposits are eight point seven five lakh. What is the total in schedule three?
 
 > 1 C: "current 13.65 + savings 17.20 + fixed 8.75 lakh = ?" · H: 11 s
 
@@ -180,7 +180,7 @@ N041 · No. So it does not belong to ten, but to eleven. And the law gives us se
 
 > 1 C: "NON-BANKING ASSET → 11. OTHER ASSETS · sell within 7 YEARS"
 
-N042 · Fourth, the open account between our branches. It can lean to either side. If we owe in the end, it is a liability. If we get, it is an asset.
+N042 · Fourth is inter-office adjustments, the open account between our branches. It can lean to either side: if we owe in the end, it is a liability; if we are to receive, it is an asset.
 
 > 1 C: "INTER-OFFICE ADJUSTMENTS: only the NET figure"
 
@@ -218,7 +218,7 @@ N050 · This is a contingent liability. It is written under the balance sheet, a
 
 > 1 C: "12. CONTINGENT LIABILITIES: a FOOTNOTE, never added to the total"
 
-N051 · What stands there? Guarantees, claims that we do not accept, forward contracts in foreign money.
+N051 · What goes in there? Guarantees, claims that we do not accept, and forward contracts in foreign exchange.
 
 > 1 C: "GUARANTEES · CLAIMS not acknowledged as debts · FORWARD EXCHANGE CONTRACTS"
 
@@ -252,7 +252,7 @@ N058 · Four more numbers belong to the profit and loss account. They come next 
 
 > 1 C: "13 to 16: PROFIT AND LOSS (Form B)"
 
-N059 · And two are only text. Seventeen, by which rules did we count? The significant accounting policies.
+N059 · And two are only text. Seventeen explains which accounting rules we followed: the significant accounting policies.
 
 > 1 C: "17. SIGNIFICANT ACCOUNTING POLICIES"
 

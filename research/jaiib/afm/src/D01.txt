@@ -37,7 +37,7 @@ An individual, like Sankari. Even a child counts. || 1. INDIVIDUAL, a MINOR too
 The Hindu undivided family. Its members who have a right in the family property by birth are the coparceners, and the one who manages it is the Karta. || 2. HINDU UNDIVIDED FAMILY, HUF: COPARCENERS · head = KARTA
 A company, and a firm. A limited liability partnership counts as a firm here. || 3. COMPANY · 4. FIRM, LLP too
 Then people who join in order to earn something together. If only human beings are in it, it is a body of individuals. If a company may be in it too, it is an association of persons. || 5. ASSOCIATION OF PERSONS (AOP): companies too · BODY OF INDIVIDUALS (BOI): only human beings
-A local authority, such as the municipality. And everything else that the law treats like a person, for example a temple with its own property. || 6. LOCAL AUTHORITY · 7. ARTIFICIAL JURIDICAL PERSON
+A local authority, such as the municipality. And an artificial juridical person, meaning everything else that the law treats like a person, for example a temple with its own property. || 6. LOCAL AUTHORITY · 7. ARTIFICIAL JURIDICAL PERSON
 But Sankari's workshop itself is not one of the seven. She alone owns it. So the tax looks straight at her. || SOLE PROPRIETORSHIP: not a person → taxed as the INDIVIDUAL
 Two brothers and a company build a road together. Association or body? || 2 brothers + a COMPANY: AOP or BOI? || 8
 Association of persons. || AOP
@@ -61,7 +61,7 @@ The second is house property. That is the rent. And if somebody lives in his own
 For your own house up to two lakh a year, if it is finished within five years, and the lender certifies it. That is in the old way of paying tax, which many still choose. || own house: up to Rs 2 LAKH, old regime · otherwise Rs 30,000
 The third is business or profession. The jars of Sankari, and the fees of a doctor or of a freelancer. || 3. PROFITS AND GAINS OF BUSINESS OR PROFESSION
 The fourth is capital gains. You sell shares, a fund or a plot for more than you paid. || 4. CAPITAL GAINS: sale of shares, funds, property
-And the fifth is for everything that fits nowhere else. Interest on a savings account or a fixed deposit, for example. || 5. OTHER SOURCES: bank interest
+And the fifth is income from other sources, for everything that fits nowhere else. Interest on a savings account or a fixed deposit, for example. || 5. OTHER SOURCES: bank interest
 A doctor gets a salary from a hospital, and has a clinic of her own in the evening. In which boxes does her money go? This has been asked twelve times. || DOCTOR: hospital SALARY + own CLINIC: which HEADS? || 11
 Into two. The salary into salaries, and the clinic into business or profession. || SALARIES + BUSINESS OR PROFESSION
 Where does the pension go? || PENSION: which head? || 6
@@ -72,14 +72,14 @@ Other sources. || OTHER SOURCES
 We stay one minute longer with the fourth jar, because it has its own rates. The question is, how long did you hold it? || CAPITAL GAINS: how LONG held?
 Listed shares and share funds become long-term after twelve months. Land, houses and unlisted shares after twenty-four. || LONG TERM: listed shares, equity funds 12 MONTHS · property, unlisted shares 24 MONTHS
 The rate on a long-term gain is twelve and a half per cent. Without indexation, which means the old price is not adjusted for inflation. || LONG-TERM GAIN: 12.5%, no INDEXATION
-With listed shares, the first one lakh twenty-five thousand rupees of gain in a year are free. || LISTED SHARES: first Rs 1.25 LAKH a year free, section 198 (old: 112A) · others: section 197 (old: 112)
+With listed shares, the first one lakh twenty-five thousand rupees of gain in a year is tax-free. || LISTED SHARES: first Rs 1.25 LAKH a year free, section 198 (old: 112A) · others: section 197 (old: 112)
 Old papers say ten per cent above one lakh, and twenty per cent with indexation. That is over. || OLD: 10% above Rs 1 lakh · 20% with indexation
 Arul has gained two lakh twenty-five thousand on listed shares, after three years. How much of it is taxed, and at what rate? || LISTED SHARES, 3 years: GAIN Rs 2,25,000: taxed? rate? || 14
 One lakh, at twelve and a half per cent. That is twelve thousand five hundred. || 2,25,000 − 1,25,000 = 1,00,000 × 12.5% = Rs 12,500
 ## What nobody taxes
 Some money does not go into any jar. It is called exempt income. In the old law it all stood in section ten, and this section has been asked again and again. || EXEMPT INCOME: not counted at all · old: SECTION 10 · now SCHEDULES II to VI
 The best known is farm income. Then the share that a partner gets from the profit of his firm, because the firm has paid already. || AGRICULTURAL INCOME · PARTNER'S SHARE of the firm's profit
-The interest on a public provident fund. Gratuity up to its limits. The money from a life insurance when it ends, under conditions. And the travel allowance for a journey home on leave. || PPF INTEREST · GRATUITY within limits · LIFE INSURANCE maturity, old 10(10D) · LEAVE TRAVEL CONCESSION
+The interest on a public provident fund. Gratuity up to its limits. The maturity amount from a life insurance policy, subject to conditions. And the travel allowance for a journey home on leave. || PPF INTEREST · GRATUITY within limits · LIFE INSURANCE maturity, old 10(10D) · LEAVE TRAVEL CONCESSION
 Careful, there is a difference between exempt and deduction. Exempt is never counted. A deduction is counted first, and then taken off. || EXEMPT ≠ DEDUCTION
 The premium for a life insurance is a deduction. The money that comes out of it can be exempt. || PREMIUM paid: DEDUCTION · MONEY received: EXEMPT
 Interest on the savings account is not exempt. It is counted, and in the old way of paying tax up to ten thousand rupees is taken off again. For people over sixty, up to fifty thousand, with fixed deposits as well. || SAVINGS INTEREST: taxable · deduction Rs 10,000, SENIOR CITIZENS Rs 50,000, section 153 (old: 80TTA, 80TTB)
@@ -91,7 +91,7 @@ Which old section was for exempt income? || EXEMPT INCOME: old SECTION ? || 6
 Section ten. || SECTION 10
 ## The number with ten characters
 Last, the long number in the letter. That is the PAN, the permanent account number. Ten characters, letters and digits. || PAN = PERMANENT ACCOUNT NUMBER: 10 characters, section 262 (old: 139A)
-It stays with you all your life, also if you move. And it must be linked with your Aadhaar. || for LIFE · linked with AADHAAR
+It stays with you all your life, even if you move. And it must be linked with your Aadhaar. || for LIFE · linked with AADHAAR
 Whoever must have one and does not, can be fined ten thousand rupees. || PENALTY: Rs 10,000
 Does one need a new PAN after moving to another town? || moved to another TOWN: new PAN? || 6
 No. || NO
@@ -112,7 +112,7 @@ Second. Who has the right to a tax on income other than farm income, and by whic
 The Union, by entry eighty-two. || UNION LIST, ENTRY 82
 Third. Is a sole proprietorship a person of its own for the tax? || 3. SOLE PROPRIETORSHIP: a PERSON? || 7
 No. The owner is taxed. || NO: the INDIVIDUAL
-Fourth. Which year does the tax law know today? || 4. today's YEAR = ? || 6
+Fourth. Which year does the tax law use today? || 4. today's YEAR = ? || 6
 The tax year. || TAX YEAR
 Fifth. How many days in one year make you a resident? || 5. RESIDENT: how many DAYS? || 6
 One hundred and eighty-two. || 182

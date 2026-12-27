@@ -15,7 +15,7 @@ Whoever holds a share owns a part of the company. Whoever holds this paper is a 
 So he gets interest, in good years and in bad ones, and his money back on a fixed day. And if the company closes, he is paid before the shareholders. || fixed INTEREST · repayment on a DATE · paid BEFORE shareholders
 For the company it has a nice side, too. Interest lowers the profit on which it pays tax. A dividend does not. || INTEREST is tax-deductible · DIVIDEND is not
 What is the paper called? The exam uses two words, bond and debenture. In the Companies Act a debenture is any paper by which a company shows a debt. Bonds are part of it. || COMPANIES ACT 2013: DEBENTURE includes BONDS, debenture stock, any instrument of DEBT
-It may be secured, by a charge on the company's things, or not secured. Both are debentures. || SECURED by a charge, or UNSECURED
+It may be secured by a charge on the company's assets, or unsecured. Both are debentures. || SECURED by a charge, or UNSECURED
 Short papers from the money market, like commercial paper, do not count as debentures. || not: COMMERCIAL PAPER and other money market papers
 May the holder vote in the meeting of the company? No. Debentures with voting rights are forbidden. || NO VOTING RIGHTS: section 71
 Aunt Valliammai holds a debenture of Arul's company. Is she an owner or a creditor? || DEBENTURE holder: OWNER or CREDITOR? || 6
@@ -68,7 +68,7 @@ Then, what secures it? A mortgage bond has land or buildings behind it. || MORTG
 A covered bond is issued by a bank, with a pool of good loans behind it. The loans stay in the bank's own books. So the holder can go to the bank, and to the pool. || COVERED bond: a POOL of assets, stays ON the bank's BALANCE SHEET · double claim
 That makes it different from asset-backed securities, where the loans leave the bank's books. || ASSET-BACKED securities: assets LEAVE the balance sheet · COVERED bond is not one of them
 And with a sinking fund bond the company must save for the repayment on the way. || SINKING FUND bond: issuer sets money aside regularly
-Last, whose name stands on it? Nobody's, on a bearer bond. Who holds it in his hand, gets the money. If it is stolen, bad luck. || BEARER bond: no OWNER'S NAME · whoever holds it
+Last, whose name is printed on it? Nobody's, on a bearer bond. Whoever holds it in hand gets the money, so if it is stolen, it is bad luck. || BEARER bond: no OWNER'S NAME · whoever holds it
 On a registered bond, the owner's name is recorded in a register. || REGISTERED bond: owner RECORDED
 Which bond pays no interest, and is sold below its face value? || no INTEREST, sold at a DISCOUNT: = ? || 7
 The zero coupon bond. || ZERO COUPON
@@ -86,7 +86,7 @@ And Aunt Valliammai sits there with her thousand rupees, and gets only six per c
 So she wants something for this danger. A callable bond is cheaper, and it pays a higher yield. || CALLABLE: lower PRICE, higher YIELD
 There is also the other way round. If the holder may give the paper back early, it is a puttable bond. || PUTTABLE: the INVESTOR may give it back EARLY
 She will do it when rates rise, because then she gets more somewhere else. She has the advantage, so she pays for it. The price is higher, the yield lower. || used when rates RISE · higher PRICE, lower YIELD
-As a sum. A straight bond minus the call gives the callable one. A straight bond plus the put gives the puttable one. || CALLABLE = STRAIGHT − CALL · PUTTABLE = STRAIGHT + PUT
+As a formula: the value of a callable bond is a straight bond minus the call option, and a puttable bond is a straight bond plus the put option. || CALLABLE = STRAIGHT − CALL · PUTTABLE = STRAIGHT + PUT
 And the third right is to change the paper into shares, the convertible bond. It is a hybrid, half debt and half share. || CONVERTIBLE: HYBRID, may be changed into SHARES
 Mostly into equity shares. If the terms say so, also into preference shares. || into EQUITY, or PREFERENCE shares, as the terms say
 How many shares does she get? Face value divided by the conversion price. A thousand by fifty is twenty shares. || CONVERSION RATIO = FACE VALUE ÷ CONVERSION PRICE = 1,000 ÷ 50 = 20 shares
@@ -120,7 +120,7 @@ Fifth. Backed by a building or by land. Mortgage bond, or registered bond? || 5.
 Mortgage bond. || MORTGAGE
 ## From memory
 Hold the paper in your mind once more, front and back. || M: BOND, DEBENTURE = CREDITOR, no VOTE → FACE VALUE · COUPON · MATURITY → CLEAN + ACCRUED = DIRTY → KINDS: plain vanilla, floating, zero coupon, perpetual, government, high yield, covered, bearer → CALL: issuer, rates FALL ↔ PUT: investor, rates RISE → CONVERTIBLE: into shares
-From how many members on must there be a trustee? || TRUSTEE: more than ? members || 7
+Above how many members must a company appoint a debenture trustee? || TRUSTEE: more than ? members || 7
 From more than five hundred. || > 500
 Who gains from a call, and who from a put? || CALL: good for? PUT: good for? || 9
 The call is good for the company, the put for the investor. || ISSUER · INVESTOR

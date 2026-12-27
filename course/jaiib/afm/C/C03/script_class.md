@@ -212,7 +212,7 @@ N048 · Second, the old prices. A factory from nineteen ninety stands in the boo
 
 > 1 C: "HISTORICAL COST: ignores INFLATION: old assets look too productive"
 
-N049 · Third, the rules of counting. One firm values its stock first in, first out. The other one takes an average. Can you compare their ratios?
+N049 · Third, different accounting policies. One firm values its stock first in, first out, while the other takes an average. Can you compare their ratios?
 
 > 1 C: "firm A: FIFO · firm B: weighted AVERAGE: comparable?" · H: 7 s
 
@@ -300,7 +300,7 @@ N069 · Liquidity.
 
 > 1 C: "LIQUIDITY"
 
-N070 · Mill A writes off its machines in equal parts, mill B on the reduced balance. Renuka compares their profit ratios without a word.
+N070 · Mill A depreciates its machines in equal parts, and mill B uses the reducing balance method. Renuka compares their profit ratios without checking.
 
 > 1 C: "straight line ↔ written down value"
 

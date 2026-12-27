@@ -1,0 +1,127 @@
+# D21 · "With what do we pay in July?" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: D7.4, D7.7, D7.8 (functional budgets, production, cash and master budget, zero based, performance and programme budgeting).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module D · May / June 2027 · rules as on 31 December 2026". ICMAI and CIMA terminology on budgets; zero-based budgeting after Peter Pyhrr.
+- Story: Kuttalam and Tenkasi: Sankari, Marimuthu, Esakkiammal, Zakira, Thenmozhi, Ponnusamy. Case: Radhapuram (Thamirai Bank): Jothi, Sulaiman.
+- Greeting / goodbye: fresh for D21.
+===
+## Opening
+The year ends with a fine profit, and in July there is no money in the box. Can both be true? || YEAR: PROFIT · JULY: NO MONEY: both TRUE?
+Yes, and it breaks more firms than bad goods do. Profit is counted when you sell. Money is there only when somebody pays. || PROFIT ≠ CASH
+So Sankari needs more than one sheet. We build them one after the other. How much to sell, how much to make, how much money to have. || SALES → PRODUCTION → CASH → MASTER
+And then we meet three other ways of thinking about a budget, and one of them has been asked more than thirty times. || + ZERO BASED · PERFORMANCE · PROGRAMME
+## Where do you begin?
+You begin with what holds you back. With Sankari these are the customers. She could make a thousand jars, but nobody would buy them. || PRINCIPAL BUDGET FACTOR: what LIMITS you
+So the sales budget comes first. With most firms it is so. || mostly SALES BUDGET FIRST
+Only where a machine or a material is scarce, you begin there. || unless a MACHINE or MATERIAL is SCARCE
+From the sales follows what is made, from that the material and the hours, and then the costs and the money. || SALES → PRODUCTION → MATERIAL, LABOUR → OVERHEADS → CASH
+Each of these sheets belongs to one function of the firm. So they are called functional budgets. || FUNCTIONAL BUDGETS: one per FUNCTION
+A budget for a new machine or a building is one of them too, the capital expenditure budget. || also: CAPITAL EXPENDITURE BUDGET, for FIXED ASSETS
+And at the end all of them are put together in one. A planned profit and loss account and a planned balance sheet. This is the master budget. || MASTER BUDGET = BUDGETED PROFIT AND LOSS + BUDGETED BALANCE SHEET
+Which budget brings all the others together? || brings ALL together: ? || 6
+The master budget. || MASTER BUDGET
+To which kind does the capital budget belong? || CAPITAL BUDGET: which KIND? || 7
+To the functional budgets. || FUNCTIONAL
+## How much to make
+In June she wants to sell six hundred jars. Eighty are still on the shelf from May. And at the end of June one hundred shall be there for July. || JUNE: SELL 600 · OPENING 80 · CLOSING wanted 100
+How many must she make? || MAKE = ? || 13
+Six hundred and twenty. || 600 + 100 − 80 = 620
+So the rule. Sales, plus the stock you want at the end, minus the stock you already have. || PRODUCTION = SALES + CLOSING STOCK − OPENING STOCK
+It is counted in pieces, not in rupees. What it costs stands in the production cost budget. || PRODUCTION BUDGET: in UNITS · its COST: PRODUCTION COST BUDGET
+It also says which quality is wanted, and later you check with it whether the target was reached. || sets QUANTITY, QUALITY → then VARIANCES
+With the material it goes in the same way. What you need, plus the wanted closing stock, minus the opening stock. || PURCHASES = NEED + CLOSING − OPENING
+Sales five thousand, opening stock four hundred, closing stock six hundred. How many pieces must be produced? || SALES 5,000 · OPENING 400 · CLOSING 600: PRODUCE? || 12
+Five thousand two hundred. || 5,000 + 600 − 400 = 5,200
+In what is the production budget mainly expressed, in units or in rupees? || PRODUCTION BUDGET: UNITS or RUPEES? || 6
+In units. || UNITS
+## The box in July
+Now the sheet for the money, the cash budget. What is in the box, what comes in, what goes out, what remains. || CASH BUDGET: OPENING + RECEIPTS − PAYMENTS = CLOSING
+Only what really passes over the counter counts. A sale on credit does not come in this month, but the payment for an old one does. || only REAL MONEY: when it is RECEIVED, when it is PAID
+And depreciation? Does anybody hand over money for it? || DEPRECIATION in the CASH BUDGET? || 7
+No. So it stays outside. Also provisions, and goodwill that is written off. || NOT in it: DEPRECIATION · PROVISIONS · WRITE-OFFS
+Now April. In the box are twenty thousand rupees. Cash sales bring fifty thousand, and customers from March pay forty thousand. How much is there in all? || 20,000 + 50,000 + 40,000 = ? || 11
+One lakh ten thousand. || Rs 1,10,000
+Purchases of thirty-five thousand, wages of twenty-five, and overheads of twenty thousand go out. But five thousand of the overheads are depreciation. How much is really paid? || PURCHASES 35,000 · WAGES 25,000 · OVERHEADS 20,000, incl. DEPRECIATION 5,000: PAID? || 16
+Seventy-five thousand. || 35,000 + 25,000 + 15,000 = Rs 75,000
+So what remains at the end of April? || 1,10,000 − 75,000 = ? || 8
+Thirty-five thousand rupees. || CLOSING CASH: Rs 35,000
+For May this is the opening balance, and so it goes from month to month until July. || CLOSING of APRIL = OPENING of MAY
+And now Sankari sees it four months before. In July thirty thousand rupees will be missing. || JULY: − Rs 30,000, seen in MARCH
+She goes to Zakira in good time, and not on the last day. This is what the sheet is for. || → LOAN arranged EARLY
+And if too much lies in the box, she puts it away for a while. || SURPLUS: INVEST for a short time
+A town prepares a cash budget for its waste lorries. Lorry purchase, wages, diesel, depreciation. What does not belong in it? || LORRY · WAGES · DIESEL · DEPRECIATION: NOT in the CASH BUDGET? || 10
+The depreciation. || DEPRECIATION
+Why do you make a cash budget? || CASH BUDGET: WHY? || 9
+To see in advance when money is short and when there is too much. || SHORTAGE, SURPLUS seen in ADVANCE
+## Four ways to sort them
+The paper likes to ask on what basis budgets are divided. There are four. || 4 BASES
+By scope, functional or master. By capacity, fixed or flexible. || 1. SCOPE: FUNCTIONAL, MASTER · 2. CAPACITY: FIXED, FLEXIBLE
+By time, short or long. And by conditions, basic or current. || 3. PERIOD: SHORT, LONG · 4. CONDITIONS: BASIC, CURRENT
+Only the last pair is new. A basic budget stays unchanged for a long time. A current budget is made for a short time, for the conditions of today. || BASIC: LONG, UNCHANGED · CURRENT: SHORT, TODAY'S CONDITIONS
+Which of the two is better for control? || for CONTROL: BASIC or CURRENT? || 7
+The current one. || CURRENT
+And the four steps of the work. You prepare it, you have it approved, you carry it out, and you compare. || 1. PREPARE · 2. APPROVE · 3. EXECUTE · 4. COMPARE
+What comes directly before the execution? || before EXECUTION: ? || 6
+The approval. || APPROVAL
+## From zero
+Now the favourite of the examiners. In many offices next year's budget is easy to make. You take last year's and add five per cent. || LAST YEAR + 5%: INCREMENTAL BUDGETING
+Ponnusamy knows an office that has paid for ink ribbons for years, and the typewriters went long ago. || INK RIBBONS, no TYPEWRITERS
+Nobody ever asked. And this is where zero-based budgeting begins. Every expense must be justified again, as if there had been no last year. || ZERO-BASED BUDGETING, ZBB: every EXPENSE JUSTIFIED from ZERO
+It was developed by Peter Pyhrr, in nineteen sixty-nine, at Texas Instruments in America. || PETER PYHRR · 1969 · TEXAS INSTRUMENTS
+Does zero mean that everybody gets nothing? || ZERO = no MONEY? || 6
+No. You only start your reasons at zero. || NO: the REASONS start at ZERO
+It has four steps. You divide the work into units about which one can decide. || 1. DECISION UNITS
+For each one you write a package. What it costs, what it gives, and what would happen with less or more. || 2. DECISION PACKAGES: MINIMUM · CURRENT · HIGHER level
+Then you rank these packages. And from the top down they get money, until it is used up. || 3. RANK · 4. ALLOCATE until the MONEY is used up
+It suits best where nobody sees the use directly. Training, advertising, research, public offices. || best for TRAINING, ADVERTISING, RESEARCH, GOVERNMENT
+For the mangoes she does not need it. There the standard card is enough. And as it means much paper, one does not do it everywhere every year. || much PAPERWORK · not for DIRECT MATERIAL
+There is also the priority-based budget. There scarce money goes first to what matters most. || PRIORITY-BASED, "PREMIUM" BUDGET: MONEY to TOP PRIORITIES
+A public company has raised its budgets by five per cent each year. Now all heads must justify everything anew, without looking at the past. Which method is that? || no look at the PAST, all JUSTIFIED: ? || 9
+Zero-based budgeting. || ZERO-BASED BUDGETING
+What are the four steps, in the right order? || 4 STEPS of ZBB = ? || 11
+Units, packages, ranking, allocation. || UNITS → PACKAGES → RANK → ALLOCATE
+## What did we get for it?
+A town has spent two crore rupees on water. Is that good? You cannot say. You only know what went out. || WATER: Rs 2 CRORE: GOOD?
+Performance budgeting asks for more. What did we get for it? How many homes with clean water, and what did one cost? || PERFORMANCE BUDGETING: MONEY ↔ measurable OUTPUT, COST per UNIT
+So it is built on the aim of the spending, not only on the list of expenses. || based on the OBJECTIVE of the EXPENDITURE
+It does not forget the money, it ties it to the result. || links MONEY and RESULT
+And programme budgeting looks further. It takes a large programme, for example health in the villages, and puts all the expenses for it together, whichever department they come from. || PROGRAMME BUDGETING, PPBS: by PROGRAMME, across DEPARTMENTS
+You read in it what is being carried out, what it costs, and what is expected from it. || shows: WHAT is carried out · its COST · expected RESULTS
+But not what is left undone. That has been asked five times. || NOT: what is NOT carried out
+Both are at home in government, in public companies, and in charities, where profit is not the measure. || GOVERNMENT · PUBLIC SECTOR · NON-PROFIT
+The head of a town wants better water for the people. Which method do you recommend? || better WATER for a TOWN: which METHOD? || 8
+Performance budgeting. || PERFORMANCE BUDGETING
+And if expenses are sorted by large programmes, not by departments? || by PROGRAMMES, not DEPARTMENTS: ? || 6
+Programme budgeting. || PROGRAMME BUDGETING
+## Radhapuram, Thamirai Bank
+Now let us test you in Radhapuram, near the southern sea. At Thamirai Bank, Sulaiman dries fish and wants a loan for the rainy months, and Jothi asks for his sheets. || Thamirai Bank, Radhapuram
+He wants to sell two thousand packets, has three hundred, and wants to keep two hundred. How many must he produce? || SELL 2,000 · OPENING 300 · CLOSING 200: PRODUCE? || 12
+One thousand nine hundred. || 2,000 + 200 − 300 = 1,900
+He has fifteen thousand rupees, receives sixty thousand, and pays eighty-two thousand. The end of the month? || 15,000 + 60,000 − 82,000 = ? || 11
+Seven thousand rupees short. || − Rs 7,000
+In his eighty-two thousand stand four thousand for the wear of his boat. What do you do with them? || incl. WEAR of the BOAT 4,000: ? || 10
+Take them out, that is depreciation. So only three thousand are missing. || DEPRECIATION out → − Rs 3,000
+He asks for fifty thousand. What does Jothi say to him? || asks for 50,000: ? || 9
+That his own sheet shows a need of three thousand for this month, and she looks at the next months with him first. || NEED per his SHEET: 3,000 · check the next MONTHS
+## Five questions, the way the paper asks them
+It smells of salt and sun in the branch, and we take five questions, the way the paper asks them. First. Which budget looks like a balance sheet and a profit and loss account? || 1. BALANCE SHEET + PROFIT AND LOSS: which BUDGET? || 8
+The master budget. || MASTER BUDGET
+Second. Who developed zero-based budgeting? || 2. ZERO-BASED BUDGETING: WHO? || 6
+Peter Pyhrr. || PETER PYHRR
+Third. The capital expenditure budget is a kind of which budget? || 3. CAPITAL EXPENDITURE BUDGET: a ? BUDGET || 7
+A functional budget. || FUNCTIONAL
+Fourth. What is not in a cash budget? || 4. NOT in a CASH BUDGET: ? || 7
+Depreciation and other items without cash. || NON-CASH ITEMS
+Fifth. On what is performance budgeting based? || 5. PERFORMANCE BUDGETING based on ? || 9
+On the objective of the expenditure and its measurable result. || OBJECTIVE, OUTPUT
+## From memory
+All the sheets lie side by side on Sankari's floor. || M: LIMIT first, mostly SALES → PRODUCTION = SALES + CLOSING − OPENING → CASH: only real MONEY → MASTER: P&L + BALANCE SHEET → ZERO BASED: UNITS, PACKAGES, RANK, ALLOCATE → PERFORMANCE: RESULT per RUPEE · PROGRAMME: across DEPARTMENTS
+How do you find the number of pieces to produce? || PRODUCTION = ? || 11
+Sales plus closing stock minus opening stock. || SALES + CLOSING − OPENING
+And how do zero-based and incremental budgeting differ? || ZERO-BASED ↔ INCREMENTAL: ? || 12
+Incremental takes last year and adds something. Zero-based justifies everything anew. || LAST YEAR + % ↔ from ZERO
+Here our last sheet ends. When we began, Thenmozhi could not tell a debit from a credit, and Sankari kept her money in a biscuit tin. || from the FIRST class to HERE
+Now Thenmozhi reads a balance sheet, and Sankari knows what a jar costs, where her profit begins, and when the box will be empty. || BALANCE SHEET · COST · BREAK-EVEN · CASH
+And you can do it too. Take past questions now, a calculator and a quiet hour, and when a sum does not work, come back to the class that belongs to it. || PRACTISE: PAST QUESTIONS + CALCULATOR
+Ponnusamy, who never praises anybody, has written something under her last page. It balances. || "IT BALANCES." · good luck in the EXAM

@@ -8,7 +8,7 @@
 ===
 ## Opening
 The first tea of the day is late, because there is no milk. Everybody at Tawa Bank in Itarsi is standing at the window, looking for the boy from the dairy. You may as well sit down and wait with us. || JAIIB Indian Economy & Indian Financial System · Module A · May / June 2027
-Four people had their hands on this milk before it reaches our glass. A farmer's cow, a dairy, a shop, and a scientist who found a vaccine for the cow. In which sector is each of them, I asked you. || Cow · dairy · shop · scientist
+Four hands touched this milk before it reached our glass: a farmer with his cow, a dairy, a shop, and a scientist who found a vaccine for the cow. Which sector does each one belong to? || Cow · dairy · shop · scientist
 Mythili has the first three. The cow is primary, the dairy is secondary, the shop is tertiary. But the scientist does not fit anywhere, she says. A scientist grows nothing, makes nothing in a factory, and sells nothing. || Primary · secondary · tertiary · and the scientist?
 For him there is a floor above services. And there is one more above that. Today we climb the whole house, from the field to the roof. || From the field to the roof: FIVE sectors
 ## On the ground
@@ -38,7 +38,7 @@ Who works it out? Not RBI, though many people tick that. The National Statistica
 Eight industries count so much that they are watched separately. Think of what a building site needs before the first brick. Steel, cement and electricity. || EIGHT CORE INDUSTRIES: steel · cement · electricity
 What the engines need. Coal, crude oil, natural gas, and refinery products, that means petrol and diesel. || coal · crude oil · natural gas · refinery products
 And one for the farmer. Fertiliser. That makes eight. || and fertilisers = 8
-Together these eight are about forty per cent of the whole index. The heaviest of them is the refinery, and the lightest is fertiliser. || The eight = 40.27% of the IIP · heaviest: refinery products (28.04%) · lightest: fertilisers (2.63%)
+Together these eight make up about forty per cent of the whole index. Refinery products carry the highest weight, and fertiliser carries the lowest. || The eight = 40.27% of the IIP · heaviest: refinery products (28.04%) · lightest: fertilisers (2.63%)
 Many people would say electricity, because everybody needs it. It is only the second. || Electricity: second (19.85%)
 To bring more factories to India, the government has the production linked incentive scheme. You produce more than before, and you get a percentage of the additional sales. Fourteen kinds of industry can have it, from medicines to mobile phones. || PLI = PRODUCTION LINKED INCENTIVE: 14 sectors · Rs 1.97 lakh crore · since 2020
 First produce, then the reward. So a company that has built a beautiful factory and sold nothing gets what? || A beautiful factory, no sales: what does it get? || 6
@@ -50,10 +50,10 @@ What do we find on this floor? People who carry, sell or host. People who handle
 And in which sector is a bank? Ten candidates have reported exactly this question. Finance, so services. Tertiary. || BANKING = TERTIARY sector
 Services together are the largest floor of the house, by output. And the calmest one too. A bad monsoon hurts the farmer, and a strike hurts the factory, but people still phone, travel and go to the doctor. || Largest share of output, and the steadiest growth: 7 to 8% a year
 The collar here is white. || WHITE COLLAR: tertiary
-Our services also sell abroad, for more than four hundred billion dollars in one year. Almost half of that is computers and telecommunication. || Services exports 2025-26: 421.3 billion dollars · telecom, computer and information services 49%
+India also exports services worth more than four hundred billion dollars in one year. Almost half of that is computers and telecommunication. || Services exports 2025-26: 421.3 billion dollars · telecom, computer and information services 49%
 For that the government has picked twelve services to be helped first. They are called champion services sectors. Computers, tourism, and patients who come here from abroad for treatment, are three of them. || 12 CHAMPION SERVICES SECTORS: IT · tourism · medical value travel · and nine more
 Keep the two figures apart. Fourteen sectors for things that are made in a factory. Twelve for services. || 14 = PLI, goods · 12 = champion sectors, services
-Before we leave the services floor, there is one more type of service that does not even need a shop. Has somebody ever rung your bell and sold your mother a pressure cooker? That is direct selling. The companies that do it have a club, the Indian Direct Selling Association, IDSA, and it has come up in the exam. It sets rules for its own members. || IDSA = INDIAN DIRECT SELLING ASSOCIATION: self-regulatory body of direct sellers
+Before we leave the services floor, there is one more type of service that does not even need a shop. Has somebody ever rung your bell and sold your mother a pressure cooker? That is direct selling. The companies that do it have an industry body, the Indian Direct Selling Association, IDSA, which sets rules for its own members and has come up in the exam. || IDSA = INDIAN DIRECT SELLING ASSOCIATION: self-regulatory body of direct sellers
 The law about it draws one line. You may earn by selling cookers. You may not earn just by bringing in new members. That is a pyramid scheme, and it is forbidden. || Consumer Protection (Direct Selling) Rules, 2021: PYRAMID and money circulation schemes prohibited
 ## The floor of the thinkers
 Now the scientist. Her name is Doctor Shabnam, she keeps her account with us, and the vaccine for Halke's cow comes from her laboratory. || Dr Shabnam: a vaccine for Halke's cow
@@ -99,7 +99,7 @@ Second. Which sector is known as the knowledge sector? || 2. The knowledge secto
 The quaternary sector. If you wanted to say quinary, go back to the question, finds out or decides. || QUATERNARY
 Third. The quaternary and the quinary sector are both part of a larger one. Which one? || 3. Part of which larger sector? || 6
 The tertiary sector, services. || TERTIARY
-Fourth. Four people and four collars. A miner, a welder, a bank clerk, a cabinet minister. Which colour has each of them? || 4. Miner · welder · bank clerk · minister: the collars? || 12
+Fourth. Four people and four collars. A miner, a welder, a bank clerk, and a cabinet minister. What is the collar colour for each of them? || 4. Miner · welder · bank clerk · minister: the collars? || 12
 Red, blue, white and gold. || RED · BLUE · WHITE · GOLD
 Fifth. Which statement is wrong? Refinery products have the highest weight among the core industries. Fertilisers have the lowest. The eight core industries make up the whole index. || 5. Which statement is wrong? || 8
 The last. They are only about forty per cent of it. || Only 40.27% of the IIP

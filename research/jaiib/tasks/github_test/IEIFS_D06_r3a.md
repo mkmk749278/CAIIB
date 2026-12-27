@@ -56,7 +56,7 @@ Who regulates them? The Reserve Bank, not SEBI.
 
 There are two kinds. Some are companies of their own, the standalone primary dealers. By law they are non-banking finance companies, and under RBI's size-and-risk grouping called the layer rules, they always sit in the middle layer.
 
-And some are a department in a bank.
+The second kind operates as a dedicated department inside a bank.
 
 A company of its own needs a net owned fund of a hundred and fifty crore. If it does other business too, such as company bonds, it needs two hundred and fifty.
 
@@ -92,11 +92,11 @@ It is a club of banks, dealers, insurers and public institutions. It started on 
 
 It prepares standard contract formats and market practices that members agree to follow. But it is not a government body, and it cannot punish by law.
 
-Two questions about dates. FIMMDA is older than FEMA, the foreign exchange act, by one year.
+Two exam comparisons on dates: FIMMDA is older than FEMA, the foreign exchange act, by one year.
 
 And FEDAI, which sounds similar, is the association for foreign exchange dealers, and it is forty years older than FIMMDA.
 
-Earlier it also published the daily rates of the market. For the main ones this is done today by another company, FBIL, Financial Benchmarks India. FIMMDA still publishes the extra margin, the credit spread, on company bonds.
+Earlier it also published the daily rates of the market. Today, the main benchmark rates are published by another company, FBIL, Financial Benchmarks India. FIMMDA still publishes the extra margin, the credit spread, on company bonds.
 
 Is FIMMDA a regulator by law, like SEBI? (pause 6 seconds)
 
@@ -184,7 +184,7 @@ How much? Up to a hundred and fifty per cent of its net owned fund as on last Ma
 
 But it may never give such a loan itself. It may take, and not give.
 
-And who may take deposits from you and me? Certain companies under the Companies Act, and finance companies with a special permission. Not a dealer.
+And what about deposits from you and me? Only certain companies under the Companies Act, and finance companies with special permission, may take them, never a primary dealer.
 
 A dealer has a net owned fund of eight hundred crore. How much may it borrow from companies? (pause 14 seconds)
 

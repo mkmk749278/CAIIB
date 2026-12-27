@@ -62,7 +62,7 @@ And five is the drawer for the rest, other liabilities and provisions. Drafts th
 
 Say them while you walk. Capital, reserves, deposits, borrowings, other.
 
-Which number has deposits? (pause 6 seconds)
+Which schedule number is for deposits? (pause 6 seconds)
 
 Three.
 
@@ -70,7 +70,7 @@ And borrowings? (pause 6 seconds)
 
 Four.
 
-Current deposits thirteen point six five lakh, savings seventeen point two, fixed eight point seven five. What stands in schedule three? (pause 11 seconds)
+Current deposits are thirteen point six five lakh, savings are seventeen point two lakh, and fixed deposits are eight point seven five lakh. What is the total in schedule three? (pause 11 seconds)
 
 Thirty-nine lakh sixty thousand.
 
@@ -118,7 +118,7 @@ Third, a rice mill that we took over from a borrower who did not pay. It is a bu
 
 No. So it does not belong to ten, but to eleven. And the law gives us seven years at most to sell it.
 
-Fourth, the open account between our branches. It can lean to either side. If we owe in the end, it is a liability. If we get, it is an asset.
+Fourth is inter-office adjustments, the open account between our branches. It can lean to either side: if we owe in the end, it is a liability; if we are to receive, it is an asset.
 
 Net credit, schedule five. Net debit, schedule eleven. Never both.
 
@@ -136,7 +136,7 @@ We gave a guarantee for a contractor. If he does his work, we never pay a rupee.
 
 This is a contingent liability. It is written under the balance sheet, and it is not added to the total.
 
-What stands there? Guarantees, claims that we do not accept, forward contracts in foreign money.
+What goes in there? Guarantees, claims that we do not accept, and forward contracts in foreign exchange.
 
 And acceptances and endorsements, for example under a letter of credit.
 
@@ -152,7 +152,7 @@ Twelve.
 
 Four more numbers belong to the profit and loss account. They come next time.
 
-And two are only text. Seventeen, by which rules did we count? The significant accounting policies.
+And two are only text. Seventeen explains which accounting rules we followed: the significant accounting policies.
 
 Eighteen, notes to accounts. This is where a careful reader begins.
 

@@ -18,7 +18,7 @@ N002 · She has a good question, and she asks it well. By how much will my paper
 
 > 1 C: "by HOW MUCH? why does another bond fall MORE?"
 
-N003 · There are five sentences about this, and the exam loves them. Then we count how long you wait for your money on average. And with this one number you can say what happens to the price.
+N003 · There are five bond theorems about this, and the exam loves them. Then we calculate how long you wait for your money on average, and with that one number you can predict what happens to the price.
 
 > 1 C: "FIVE THEOREMS → DURATION → CHANGE in PRICE"
 
@@ -136,7 +136,7 @@ N030 · No. Eighty rupees come after one year, and eighty after two. Only the la
 
 > 1 C: "Rs 80 · Rs 80 · Rs 1,080 → on AVERAGE less than 3 years"
 
-N031 · This average is the duration. It was thought out by a man called Macaulay, so we say Macaulay duration. It is counted in years.
+N031 · This average is the duration. It was introduced by a man called Macaulay, so we say Macaulay duration, and it is measured in years.
 
 > 1 C: "MACAULAY DURATION = weighted AVERAGE TIME to get the money, in YEARS"
 
@@ -144,7 +144,7 @@ N032 · And it is a fair average. A payment that is worth more today counts more
 
 > 1 C: "weights: PRESENT VALUE of each payment"
 
-N033 · We have the present values from last time. Seventy-three, sixty-six, and eight hundred and eleven.
+N033 · For her three-year bond at ten per cent yield, the present values of the three payments are seventy-three, sixty-six, and eight hundred and eleven.
 
 > 1 C: "PRESENT VALUES: 72.73 · 66.12 · 811.42 = 950.26"
 
@@ -306,7 +306,7 @@ N071 · But this way of counting makes a small mistake, because it takes the cur
 
 > 1 C: "DURATION = straight line · the real price is a CURVE"
 
-N072 · The bend is on the side of the holder. For large moves dealers therefore add the convexity.
+N072 · That curve works in favour of the bondholder, so for large rate moves, dealers add a convexity adjustment.
 
 > 1 C: "large moves: + CONVEXITY"
 
@@ -338,7 +338,7 @@ N079 · Long, with a low coupon. Best of all, a long zero coupon bond.
 
 > 1 C: "LONG · LOW coupon → largest GAIN"
 
-N080 · And there is one more use of duration. If you keep a bond exactly as long as its duration, a change in rates hardly hurts you. What you lose on the price, you win back on the coupons that you invest again.
+N080 · And there is one more use of duration, called immunization. If you hold a bond exactly as long as its duration, a change in rates hardly hurts you, because what you lose on the price, you win back by reinvesting the coupons.
 
 > 1 C: "hold for the DURATION: price risk and reinvestment risk cancel = IMMUNISED"
 

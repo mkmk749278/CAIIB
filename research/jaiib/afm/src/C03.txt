@@ -60,7 +60,7 @@ On the thirtieth of March a trader pays back half of what he owes. On the second
 On the thirty-first his balance sheet looked wonderful. This is window dressing. || WINDOW DRESSING: the accounts made pretty for ONE day
 It is a limitation of ratios, and it is asked a lot. Against it you look at averages, and at what happened in April. || check: AVERAGES · cash flow · April
 Second, the old prices. A factory from nineteen ninety stands in the books for almost nothing. So its sales look huge compared to the small book value of the factory. || HISTORICAL COST: ignores INFLATION: old assets look too productive
-Third, the rules of counting. One firm values its stock first in, first out. The other one takes an average. Can you compare their ratios? || firm A: FIFO · firm B: weighted AVERAGE: comparable? || 7
+Third, different accounting policies. One firm values its stock first in, first out, while the other takes an average. Can you compare their ratios? || firm A: FIFO · firm B: weighted AVERAGE: comparable? || 7
 Not fairly. || NOT meaningful
 So what must two firms have in common, before you compare them? || essential condition for a fair COMPARISON? || 8
 The same accounting policies. || SAME ACCOUNTING POLICIES
@@ -83,7 +83,7 @@ Now let us test you between two rivers and a temple tank. At Uppanar Bank in Sir
 A rice mill wants cash for three months, for paddy. Haneef calculates only the debt-equity ratio. || cash for 3 MONTHS · only DEBT-EQUITY checked
 Which group did he forget? || which GROUP is missing? || 7
 Liquidity. || LIQUIDITY
-Mill A writes off its machines in equal parts, mill B on the reduced balance. Renuka compares their profit ratios without a word. || straight line ↔ written down value
+Mill A depreciates its machines in equal parts, and mill B uses the reducing balance method. Renuka compares their profit ratios without checking. || straight line ↔ written down value
 Is it fair? || Fair? || 6
 No. The accounting policies differ. || NO: different POLICIES
 A shop has a net profit of three lakh and sales of sixty lakh. How many per cent? || net profit 3 lakh · sales 60 lakh = ? || 9

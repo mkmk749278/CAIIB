@@ -40,7 +40,7 @@ N007 · So out of every rupee, forty paise is still left. This is also called th
 
 > 1 C: "= SALES MARGIN = MARGIN ON SALES"
 
-N008 · But a trader often says, I add so much to the cost. That is the markup, and it has another bottom. Six divided by nine, sixty-seven per cent.
+N008 · But a trader often says, I add so much on top of my cost. That is called markup, and it uses cost as the denominator instead of sales. Six divided by nine, sixty-seven per cent.
 
 > 1 C: "MARKUP ON COST = 6 ÷ 9 = 67% · bottom: COST"
 
@@ -98,7 +98,7 @@ N021 · No, bad. It is the costs.
 
 > 1 C: "BAD: LOWER is better"
 
-N022 · Interest does not belong to the operating ratio, and a loss from an old machine that was sold does not either.
+N022 · Interest is left out of the operating ratio, and so is a one-time loss from selling an old machine, because neither is a regular running cost.
 
 > 1 C: "without INTEREST, without LOSS on sale of assets"
 
@@ -182,7 +182,7 @@ N041 · In Sankari's business there are five lakh of her own and four lakh of ou
 
 > 1 C: "CAPITAL EMPLOYED = EQUITY 5 + LONG-TERM DEBT 4 = 9,00,000"
 
-N042 · You can find it from the other side too. All assets twelve lakh, minus the short debts of three lakh.
+N042 · You can also find capital employed from the assets side of the balance sheet: total assets of twelve lakh minus current liabilities, the short-term debts of three lakh.
 
 > 1 C: "= TOTAL ASSETS 12 − CURRENT LIABILITIES 3 = 9"
 
@@ -230,7 +230,7 @@ N053 · Which financial statements do you need for it?
 
 > 1 C: "RETURN ON INVESTMENT: which statements?" · H: 7 s
 
-N054 · Both. The profit from one, the capital from the other.
+N054 · Both statements: the profit comes from the profit and loss account, and the capital employed comes from the balance sheet.
 
 > 1 C: "PROFIT AND LOSS + BALANCE SHEET"
 

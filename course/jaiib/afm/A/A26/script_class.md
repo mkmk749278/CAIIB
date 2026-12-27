@@ -104,7 +104,7 @@ N022 · For internal audit in a computerised setting, the Institute of Chartered
 
 > 1 C: "ICAI: Standard on Internal Audit, SIA 14 = Internal Audit in an INFORMATION TECHNOLOGY environment"
 
-N023 · Today it has been replaced by number five hundred and twenty, with the same title.
+N023 · Today it has been replaced by standard number five hundred and twenty, still on internal audit in a computerised setting.
 
 > 1 C: "replaced by SIA 520"
 
@@ -192,7 +192,7 @@ N043 · At least once a year.
 
 > 1 C: "at least ANNUALLY"
 
-N044 · The Board of the bank decides on the policy. The plan for the year it may leave to its Audit Committee.
+N044 · The Board of the bank decides on the policy. It may leave the yearly plan to its Audit Committee.
 
 > 1 C: "BOARD: policy · ANNUAL AUDIT PLAN may go to the AUDIT COMMITTEE of the Board (ACB)"
 

@@ -13,7 +13,7 @@ All of them together are parts of one great machine, the financial system. || TH
 Today we see what this machine does, what it is made of, who stands outside it, and how it grew in India in four steps. || 1. What it does 2. Its parts 3. Formal and informal 4. Four phases
 ## What does it do?
 Munni Bai sells bangles. In a good month she has five hundred rupees left. She is a saver. || SURPLUS: has money left → SAVER
-At the other end of the road a man wants to build a cold store, and he has not enough. || DEFICIT: needs money → INVESTOR
+At the other end of the road a man wants to build a cold store, and he does not have enough money. || DEFICIT: needs money → INVESTOR
 These two will never meet. The financial system brings her money to him. That is its first task. || FIRST TASK: savings → investment
 And there is more. It gives the money to the man with the better plan. It spreads the risk over many. It lets people pay each other. And it finds a price for money, like the rate of interest. || ALSO: ALLOCATES capital · spreads RISK · PAYMENTS · PRICE of money
 Now, how does money go from savers to companies? In Germany and Japan mostly through banks. In America and Britain mostly through the share and bond markets. || BANK-BASED: GERMANY, JAPAN · MARKET-BASED: USA, UK
@@ -39,7 +39,7 @@ SEBI. || SEBI
 ## Who stays outside?
 And now to the neem tree. Seth Kanhaiya lends quickly, he asks for no form, and he knows every family. But nobody watches over him. || UNDER THE TREE: quick, no papers, no regulator
 That is the informal system. Moneylenders, old family bankers, and chit funds, where neighbours put money together every month. || INFORMAL: MONEYLENDERS · INDIGENOUS BANKERS · CHIT FUNDS
-It is cheap to run, and it has no fixed structure. Often its interest is terrible. || Low cost to run · no fixed structure · often high interest
+It is cheap to run, and it has no fixed structure. Often the interest it charges is very high. || Low cost to run · no fixed structure · often high interest
 The formal system is all that has a licence and a regulator. Our bank, the insurer, the pension fund. || FORMAL: licence + REGULATOR
 Suppose an exam question gives you four names: chit fund, finance company, pension fund, and mutual fund. The one that is not a recognised financial institution is the chit fund. || CHIT FUND: NOT a recognised financial institution
 How do you bring Munni Bai from the tree to the counter? With an account that needs no balance. That was the Jan Dhan plan, in August twenty fourteen. || PRADHAN MANTRI JAN DHAN YOJANA: 28 August 2014, ZERO BALANCE
@@ -58,7 +58,7 @@ Yet three big foundations were laid in it: the Imperial Bank in nineteen twenty-
 Since that act no company may do banking without a licence from the Reserve Bank. || No banking without an RBI LICENCE
 The second drawer, from fifty-one to the middle of the eighties. The government takes the lead. || PHASE 2: 1951 to mid-1980s, the GOVERNMENT leads
 State Bank in fifty-five. Life insurance corporation, LIC, in fifty-six. Fourteen banks became government banks in nineteen sixty-nine, and six more in nineteen eighty. || 1955 SBI · 1956 LIC · 1969 and 1980 NATIONALISATION
-And the banks for development come up, ICICI, IDBI, EXIM Bank, NABARD. || DEVELOPMENT BANKS: ICICI · IDBI · EXIM BANK · NABARD
+And the development banks come up: ICICI, IDBI, EXIM Bank, and NABARD. || DEVELOPMENT BANKS: ICICI · IDBI · EXIM BANK · NABARD
 The third drawer opens with the crisis of ninety-one, and the doors open up. SEBI becomes strong, the National Stock Exchange comes, and new private banks. || PHASE 3: after 1991, REFORMS · SEBI · NSE · private banks
 Banks may fix their own interest rates. And they must keep capital for their risks. || Free interest rates · CAPITAL rules
 The fourth drawer begins with the world crisis of two thousand eight. Now the word is safety. More capital, a joint council of regulators that watches over the whole system, and then UPI in your hand. || PHASE 4: after 2008, SAFETY and DIGITAL · Basel III · FSDC · UPI

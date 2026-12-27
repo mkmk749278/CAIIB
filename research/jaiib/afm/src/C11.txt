@@ -37,9 +37,9 @@ Once in three months. || every 3 MONTHS
 ## When the water rises
 The boat can also rise. If the rate goes up, Sankari has to pay more. Either her instalment gets bigger, or she pays for more months. || rate UP → bigger INSTALMENT or more MONTHS
 But there is a border. The instalment must at least cover the interest of the month. Otherwise the loan balance would actually grow, even though she pays every month. || INSTALMENT must cover the month's INTEREST
-Such a growing loan is called negative amortisation. When a bank makes a loan longer, it must see to it that this does not happen. || NEGATIVE AMORTISATION: the loan GROWS while you pay · not allowed to happen
+Such a growing loan is called negative amortisation. When a bank extends a loan's tenure, it must make sure this does not happen. || NEGATIVE AMORTISATION: the loan GROWS while you pay · not allowed to happen
 May she change from the boat to the stone, from floating to fixed? A bank may offer this choice at a reset, if its board has a policy for it. || SWITCH to FIXED at a reset: the bank MAY offer it (board policy)
-In a book from twenty twenty-three you find that it must offer it. This has been changed. Today the word is may. || 2023: "shall offer" → now: "MAY offer"
+A twenty twenty-three book may say the bank must offer this option, but that rule has changed, today the word is may. || 2023: "shall offer" → now: "MAY offer"
 A loan has an interest of nine thousand rupees this month, and the instalment is only eight thousand. What do we call that? || INTEREST 9,000 · INSTALMENT 8,000: what is it? || 9
 Negative amortisation. The loan grows by a thousand rupees. || NEGATIVE AMORTISATION: + 1,000
 ## First or last
@@ -68,7 +68,7 @@ Four per cent of it is thirty-two thousand. Divided by three hundred and sixty-f
 In the old days the bank took the lowest balance between the tenth and the last day of the month. Isakki would have got interest for twenty thousand only. This rule ended in twenty ten. || old rule: LOWEST balance from the 10th to the end ✗ (ended 2010)
 Today it is always the daily product. Up to one lakh rupees a bank must pay the same rate to everybody. Above that it may pay different rates. || SAVINGS: DAILY PRODUCT · up to Rs 1 LAKH: UNIFORM rate · above: may DIFFER
 And the bank must credit this interest every quarter, or more often, even if the account is frozen. || credited QUARTERLY or more often · also on FROZEN accounts
-Cash credit and overdraft are counted in the same way, only that here the customer pays. || same method: CASH CREDIT, OVERDRAFT
+Cash credit and overdraft interest is calculated the same way, except that here the customer pays. || same method: CASH CREDIT, OVERDRAFT
 Now you. An overdraft stands at fifty thousand for twelve days, and at thirty thousand for eighteen days. What is the sum of the products? || 50,000 × 12 days · 30,000 × 18 days: SUM of PRODUCTS? || 20
 Eleven lakh forty thousand. Six lakh and five lakh forty thousand. || 6,00,000 + 5,40,000 = 11,40,000
 And the interest at nine per cent? || at 9%: INTEREST? || 18

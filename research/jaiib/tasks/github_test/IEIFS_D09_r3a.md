@@ -58,7 +58,7 @@ More than twenty past questions want them in the right order. BSE, Calcutta, the
 
 All of them are regulated by SEBI.
 
-There are three laws, one for contracts, one for SEBI, one for depositories. A bill wants to make a single code out of them, but it is not yet a law.
+There are three laws behind this market, one for securities contracts, one for SEBI, and one for depositories. A bill wants to make a single code out of them, but it is not yet a law.
 
 An exchange is called an auction market. Everybody calls a price, and the best ones find each other.
 
@@ -76,7 +76,7 @@ Calcutta.
 
 You buy today. The share is yours on the next working day, and the seller has his money. This is T plus one.
 
-For the five hundred largest companies you can also choose the same day, T plus zero. You can, you need not.
+For the five hundred largest companies you can also choose the same day, T plus zero. You can use it if you want, but it is optional.
 
 Earlier, settlement took two working days.
 
@@ -110,7 +110,7 @@ It works at three steps. When the index has moved by ten, by fifteen, or by twen
 
 The index means Sensex or Nifty, whichever gets there first.
 
-At twenty per cent it is over for this day. Everybody goes home.
+At ten and fifteen per cent, trading pauses briefly; at twenty per cent, it is over for the day and everybody goes home.
 
 And here is the trap. It does not work only when prices fall. It works also when they rise.
 
@@ -164,7 +164,7 @@ Just as an anchor steadies a ship, an anchor investor gives other investors conf
 
 When you buy or sell a share on the exchange, a small tax is charged, the securities transaction tax. It is a direct tax.
 
-The spot price is the price for delivery now.
+Another basic term is the spot price, which is simply the price for immediate delivery today.
 
 A share costs a hundred in Mumbai and a hundred and two elsewhere at the same second. Somebody buys here and sells there. This is arbitrage, a gain without risk, and it brings the prices together.
 

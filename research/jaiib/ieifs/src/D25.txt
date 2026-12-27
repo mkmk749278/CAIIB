@@ -41,7 +41,7 @@ Who carries the risk that the machine becomes old-fashioned, in an operating lea
 The lessor. || LESSOR
 A lease cannot be cancelled, and the user repairs everything. Which kind is it? || Not cancellable, user repairs: which lease? || 7
 A finance lease. || FINANCE LEASE
-An Indian firm lends servers to a firm in Singapore for eight months, and repairs them itself. Which kind? || Servers, 8 months, owner repairs: which lease? || 8
+An Indian firm leases servers to a firm in Singapore for eight months, and repairs them itself. Which kind? || Servers, 8 months, owner repairs: which lease? || 8
 An operating lease. || OPERATING LEASE
 ## Three special kinds
 Now let us look at three special kinds of leases. First is sale and leaseback: a factory owns a good machine, needs cash, sells it to a leasing company, and leases it back on the same day. || SALE AND LEASEBACK
@@ -64,14 +64,14 @@ Which one is a disadvantage of leasing, a large first payment, or no ownership a
 No ownership at the end. || NO OWNERSHIP
 ## Tax and accounts
 Next, let us see how tax works in a lease. A machine loses value every year, and the tax law lets the owner count this loss as a cost, that is depreciation. || DEPRECIATION: the yearly loss of value, a cost for tax
-In a lease the lessor counts it, because he owns it. || LEASE: the LESSOR claims depreciation
+In a lease the lessor claims depreciation, because he owns the machine. || LEASE: the LESSOR claims depreciation
 Dr Shabnam does not. She counts the whole rent as her cost. || The LESSEE deducts the RENTALS
 Now the accounts, and here an old answer and a new one live side by side. Listen closely, for it is asked often. || Accounts: OLD rule and NEW rule
-Two firms need the same machine. One borrows and buys. The other rents it by an operating lease. || Firm A borrows · Firm B leases
+Two firms need the same machine. Firm A borrows and buys it, while Firm B rents it by an operating lease. || Firm A borrows · Firm B leases
 Firm A now has a debt in its books. In the old way, firm B has nothing in its books, only the rent. || OLD: A shows DEBT · B shows NO debt
 So its debt to equity ratio, that is debt divided by the owners' money, looks better. This is the answer in the past questions. || DEBT TO EQUITY = debt ÷ owners' money → B looks BETTER (lower)
 The new accounting standard for companies, Ind AS one sixteen, says a lease is a debt too. So the right to use the machine goes into the books as an asset, and the future rents as a liability. || NEW: IND AS 116 → RIGHT-OF-USE ASSET + LEASE LIABILITY
-Then the ratio goes up. Only short leases, up to twelve months, and small things stay outside. || Ratio goes UP · outside: leases up to 12 MONTHS, low value
+Then the ratio goes up. Only short leases, up to twelve months, and low-value items stay outside. || Ratio goes UP · outside: leases up to 12 MONTHS, low value
 So read the question. If it says, the lease is capitalised, or brought into the books, the ratio rises. If it stays outside, the firm with the lease looks better. || IN the books → ratio UP · OUTSIDE → ratio lower
 Who claims depreciation in a lease? || Lease: who claims depreciation? || 6
 The lessor. || LESSOR
@@ -80,10 +80,10 @@ Up. || UP
 One firm borrows and one has a lease outside its books. Which one shows the lower ratio? || Borrower or lease outside the books: lower ratio? || 8
 The one with the lease. || THE LEASE
 ## Law and banks
-There is no special leasing act in India. A leased machine is treated as bailment under the Indian Contract Act, something you are trusted with and must return. || No leasing act: INDIAN CONTRACT ACT, 1872 → BAILMENT
+Now for the law behind a lease. There is no special leasing act in India. A leased machine is treated as bailment under the Indian Contract Act, something you are trusted with and must return. || No leasing act: INDIAN CONTRACT ACT, 1872 → BAILMENT
 For land and houses it is another law, the Transfer of Property Act. || LAND and HOUSES: TRANSFER OF PROPERTY ACT, 1882
 A bank may lease machines too. The Reserve Bank treats this like a loan, with the same rules for bad debts. || BANK leasing = treated like LOANS AND ADVANCES
-And a bank may lend money to a leasing company. But it may not lease a machine to one. || Bank → leasing company: LOAN yes · LEASE of equipment NO
+And a bank may lend money to a leasing company, but it may not lease a machine to a leasing company. || Bank → leasing company: LOAN yes · LEASE of equipment NO
 Which law governs the lease of a machine? || Lease of a machine: which law? || 7
 The Indian Contract Act. || INDIAN CONTRACT ACT
 May a bank lease equipment to a leasing company? || Bank leases equipment to a leasing company: allowed? || 6

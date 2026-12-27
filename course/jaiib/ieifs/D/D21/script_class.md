@@ -118,11 +118,11 @@ N026 · And for the next four years the forfaiter takes one paper after the othe
 
 > 1 C: "5. On each due date: the AVALISING BANK pays the holder"
 
-N027 · Or he does not wait. He can sell the papers to somebody else. There is a real market for them.
+N027 · Or he does not wait; he can sell the papers to somebody else in the secondary market.
 
 > 1 C: "SECONDARY MARKET: the papers can be SOLD on"
 
-N028 · So who is part of it? The exporter and her bank, the buyer and his bank, and the forfaiter. Five.
+N028 · So who is part of it? The exporter and her bank that handles the export papers, the buyer and his bank, and the forfaiter, five in all.
 
 > 1 C: "5 PARTIES: EXPORTER · her BANK · IMPORTER · his BANK · FORFAITER"
 
@@ -172,7 +172,7 @@ N039 · And the third is a small fee for the paperwork.
 
 > 1 C: "3. DOCUMENTATION FEE"
 
-N040 · She may send these charges abroad in advance, in one sum or every month. The bank approves it.
+N040 · When the forfaiter is abroad, she may send these charges in advance, in one sum or every month, with her bank's approval.
 
 > 1 C: "Charges may be paid in advance, in ONE SUM or MONTHLY"
 
@@ -210,7 +210,7 @@ N048 · Forty-five lakh.
 
 ## Why does she do it?
 
-N049 · Now, why does an exporter like forfaiting? Now, why does an exporter like forfaiting? First, a sale on credit becomes a sale for cash.
+N049 · Now, why does an exporter like forfaiting? First, a sale on credit becomes a sale for cash.
 
 > 1 C: "CREDIT SALE → CASH SALE"
 
@@ -218,7 +218,7 @@ N050 · Second, she no longer carries the risk of a bad customer, a war, or a fa
 
 > 1 C: "No COMMERCIAL, POLITICAL or CURRENCY risk"
 
-N051 · Third, the claim is no longer in her books. So her own bank can lend her more.
+N051 · Third, the claim is no longer on her balance sheet, so her own bank can lend her more.
 
 > 1 C: "OFF her BALANCE SHEET → more room to borrow"
 

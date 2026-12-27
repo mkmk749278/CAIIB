@@ -14,7 +14,7 @@ N001 · How much for my share? Arul hears this question once a year, when the sh
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module C · May / June 2027 · Rules as on 31 December 2026"
 
-N002 · They are ninety crore small pieces of one company. Nobody has a feeling for four hundred and fifty crore. But everybody has a feeling for five rupees.
+N002 · The company is divided into ninety crore small shares. Nobody can easily picture four hundred and fifty crore, but everybody immediately understands five rupees.
 
 > 1 C: "Rs 450 crore ÷ 90 crore shares = Rs 5"
 
@@ -44,7 +44,7 @@ N008 · Five rupees. Earnings per share, EPS.
 
 > 1 C: "EPS = (PROFIT AFTER TAX − PREFERENCE DIVIDEND) ÷ number of EQUITY SHARES"
 
-N009 · If you forget the aunt, you get five point five six, and it stands among the options.
+N009 · If you forget the aunt's preference dividend, you get five point five six, and that trap answer will be sitting right there among the options.
 
 > 1 C: "without the preference dividend: 5.56 ✗"
 

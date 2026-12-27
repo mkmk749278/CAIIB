@@ -76,7 +76,7 @@ First is Section forty-five I A, which says no company can start without a certi
 
 Second is Section forty-five I B, which covers the safe liquid part of the deposits we just talked about.
 
-Forty-five I C, the savings of the company itself. Each year, before the owners get a dividend, twenty per cent of the net profit goes into a reserve fund.
+Third is Section forty-five I C, which deals with the savings of the company itself. Each year, before the owners get a dividend, twenty per cent of the net profit goes into a reserve fund.
 
 Exam options often try to trap you with ten per cent, so remember twenty. If the company takes something out of this fund, it must tell the Reserve Bank within twenty-one days.
 
@@ -120,7 +120,7 @@ Taking shares and debentures as security from them. Forbidden.
 
 Paying for the shares that they buy. Forbidden too.
 
-And we may not take over trade bills that they have already bought at a discount, except when a maker of lorries or scooters has sold to his dealer.
+And banks may not take over trade bills that finance companies have already discounted, except when a maker of lorries or scooters has sold to its dealer.
 
 On the other hand, if a finance company giving solar loans sees rising bad loans, a safer way to work with a bank, and a common exam answer, is co-lending, where both lend together to share the risk.
 
@@ -150,11 +150,11 @@ Six days late, five thousand each. Thirty thousand rupees.
 
 And if the company still refuses to listen, first she complains to the company itself, and if it does not answer in thirty days or says no, she can go to the Reserve Bank's ombudsman free of cost.
 
-She has ninety days for this step.
+Once the company says no, or thirty days pass with no reply, she has ninety days to take this step.
 
 The scheme is new since July twenty twenty-six.
 
-It holds for companies that take deposits, and for those with customers and at least a hundred crore of assets.
+It covers companies that take deposits, and also non-deposit companies that deal directly with customers and have at least a hundred crore of assets.
 
 It does not cover housing finance companies, core investment companies that only hold group shares, or the two infrastructure finance companies.
 

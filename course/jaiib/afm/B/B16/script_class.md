@@ -24,7 +24,7 @@ N003 · And then comes one line without a schedule number, called provisions and
 
 ## Thirteen to sixteen
 
-N004 · What does a bank live from? Interest. Thirteen, interest earned. On loans, on bills, on bonds, on money at other banks.
+N004 · What does a bank earn most from? Interest. Thirteen, interest earned. On loans, on bills, on bonds, on money at other banks.
 
 > 1 C: "13. INTEREST EARNED: advances and bills · investments · RBI and inter-bank balances · others"
 
@@ -94,7 +94,7 @@ N020 · Two hundred and eighty lakh.
 
 > 1 C: "Rs 280 LAKH"
 
-N021 · From last year another fifty have come over. How much is there to be divided?
+N021 · From last year, another fifty lakh has carried over. How much is available in total?
 
 > 1 C: "+ brought forward 50 = ?" · H: 6 s
 
@@ -140,7 +140,7 @@ N031 · No. It is income received too early. So we take it out of this year's in
 
 > 1 C: "REBATE ON BILLS DISCOUNTED = UNEXPIRED DISCOUNT"
 
-N032 · It is a liability, for we owe the trader thirty days. Schedule five. And from interest earned it is deducted.
+N032 · Because it is income received in advance, we show it as a liability under schedule five, other liabilities and provisions, and deduct it from interest earned.
 
 > 1 C: "Dr INTEREST AND DISCOUNT (less in 13) · Cr REBATE ON BILLS DISCOUNTED (in 5)"
 
@@ -168,7 +168,7 @@ N038 · What is the total income?
 
 > 1 C: "TOTAL INCOME = ?" · H: 14 s
 
-N039 · One lakh thirty-three thousand. The two thousand do not belong to this year.
+N039 · One lakh thirty-three thousand. The two thousand does not belong to this year.
 
 > 1 C: "1,00,000 + 20,000 − 2,000 + 10,000 + 5,000 = Rs 1,33,000"
 
@@ -186,7 +186,7 @@ N042 · Until then we write its interest as income, even if it has not been paid
 
 > 1 C: "STANDARD: interest on ACCRUAL basis"
 
-N043 · From then on only what really comes in counts, cash. And what we had already written, but never got, we take back. Even if the government has guaranteed the loan.
+N043 · From then on only what really comes in counts, cash. And any interest we already booked, but never received, we reverse. Even if the government has guaranteed the loan.
 
 > 1 C: "NPA: only on CASH basis · unpaid interest already booked: REVERSED · also with a GOVERNMENT guarantee"
 
@@ -236,7 +236,7 @@ N054 · The bare part, one hundred per cent, at once.
 
 > 1 C: "UNSECURED part: 100%"
 
-N055 · And the covered part gets worse with age. In the first year twenty-five per cent, up to three years forty, and after that one hundred.
+N055 · And on the secured part, the provision rises with how long it stays doubtful: twenty-five per cent in the first year as doubtful, forty per cent from one to three years, and one hundred per cent after three years.
 
 > 1 C: "SECURED part: up to 1 year 25% · 1 to 3 years 40% · more than 3 years 100%"
 

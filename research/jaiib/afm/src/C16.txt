@@ -9,7 +9,7 @@
 ## Opening
 Aunt Valliammai sleeps badly since she owns a bond. Each morning she asks the milkman whether interest rates have gone up. || rates UP → her bond?
 She has a good question, and she asks it well. By how much will my paper fall, she wants to know, and why does Arul's other paper fall more than mine? || by HOW MUCH? why does another bond fall MORE?
-There are five sentences about this, and the exam loves them. Then we count how long you wait for your money on average. And with this one number you can say what happens to the price. || FIVE THEOREMS → DURATION → CHANGE in PRICE
+There are five bond theorems about this, and the exam loves them. Then we calculate how long you wait for your money on average, and with that one number you can predict what happens to the price. || FIVE THEOREMS → DURATION → CHANGE in PRICE
 ## The seesaw
 Ponnusamy lays a wooden plank over a stone. On one end he puts the yield, on the other the price. When one goes up, the other goes down. || SEESAW: YIELD ↔ PRICE
 That is the first sentence. The price of a bond moves against the yield. Inversely, says the paper, and it has asked this ten times. || THEOREM 1: PRICE and YIELD move INVERSELY
@@ -40,9 +40,9 @@ Below the face value. The bond now trades at a discount. || below PAR: DISCOUNT
 ## The average wait
 Now to Valliammai's wait. Her paper runs three years. But does she wait three years for all her money? || 3 YEARS for ALL the money?
 No. Eighty rupees come after one year, and eighty after two. Only the large rest comes at the end. So on average she waits a bit less than three years. || Rs 80 · Rs 80 · Rs 1,080 → on AVERAGE less than 3 years
-This average is the duration. It was thought out by a man called Macaulay, so we say Macaulay duration. It is counted in years. || MACAULAY DURATION = weighted AVERAGE TIME to get the money, in YEARS
+This average is the duration. It was introduced by a man called Macaulay, so we say Macaulay duration, and it is measured in years. || MACAULAY DURATION = weighted AVERAGE TIME to get the money, in YEARS
 And it is a fair average. A payment that is worth more today counts more. || weights: PRESENT VALUE of each payment
-We have the present values from last time. Seventy-three, sixty-six, and eight hundred and eleven. || PRESENT VALUES: 72.73 · 66.12 · 811.42 = 950.26
+For her three-year bond at ten per cent yield, the present values of the three payments are seventy-three, sixty-six, and eight hundred and eleven. || PRESENT VALUES: 72.73 · 66.12 · 811.42 = 950.26
 Take each one times its year. One times seventy-three, two times sixty-six, three times eight hundred and eleven. Added up, two thousand six hundred and thirty-nine. || 1 × 72.73 + 2 × 66.12 + 3 × 811.42 = 2,639.22
 Divide it by the price, nine hundred and fifty. Two point seven eight years. || ÷ 950.26 = 2.78 YEARS
 So the formula is short. The sum of time multiplied by present value, divided by the price. || DURATION = Σ (TIME × PRESENT VALUE) ÷ PRICE
@@ -84,7 +84,7 @@ Dealers count in smaller steps, in basis points. One basis point is one hundredt
 How many rupees does a bond move for one basis point? This is the price value of a basis point. Modified duration, times price, times zero point zero zero zero one. || PRICE VALUE OF A BASIS POINT (PVBP) = MODIFIED DURATION × PRICE × 0.0001
 For Valliammai's one paper twenty-four paise. || 2.5249 × 950.26 × 0.0001 = Rs 0.24
 But this way of counting makes a small mistake, because it takes the curve for a straight line. When rates rise, the price falls a little less than you calculated. When they fall, it rises a little more. || DURATION = straight line · the real price is a CURVE
-The bend is on the side of the holder. For large moves dealers therefore add the convexity. || large moves: + CONVEXITY
+That curve works in favour of the bondholder, so for large rate moves, dealers add a convexity adjustment. || large moves: + CONVEXITY
 The paper has two more words for all this. How much the price moves when the yield moves, that is the price volatility, or the interest rate risk. || PRICE VOLATILITY = INTEREST RATE RISK
 And the interest rate elasticity. The change of the price in per cent, divided by the change of the yield in per cent. || INTEREST RATE ELASTICITY = % change in PRICE ÷ % change in YIELD
 Because the two run against each other, it always has a minus sign. The longer the duration, the greater the elasticity. || always NEGATIVE · longer DURATION → larger ELASTICITY
@@ -92,7 +92,7 @@ The price moves by four per cent, and the yield by two per cent. How large is th
 Two. || 4 ÷ 2 = 2
 You expect rates to fall, and you want to gain as much as possible. Which bond do you buy, long or short, with a high or a low coupon? || RATES will FALL: LONG or SHORT? HIGH or LOW coupon? || 9
 Long, with a low coupon. Best of all, a long zero coupon bond. || LONG · LOW coupon → largest GAIN
-And there is one more use of duration. If you keep a bond exactly as long as its duration, a change in rates hardly hurts you. What you lose on the price, you win back on the coupons that you invest again. || hold for the DURATION: price risk and reinvestment risk cancel = IMMUNISED
+And there is one more use of duration, called immunization. If you hold a bond exactly as long as its duration, a change in rates hardly hurts you, because what you lose on the price, you win back by reinvesting the coupons. || hold for the DURATION: price risk and reinvestment risk cancel = IMMUNISED
 ## Kallakurichi, Manimuktha Bank
 Now let us test it in Kallakurichi. At Manimuktha Bank, Malarvizhi writes numbers on the blackboard in the training room, and Kasim stands there with chalk on his nose. || Manimuktha Bank, Kallakurichi
 A bond for two years. The present values are eighty-two for the first year, and nine hundred and eighteen for the second. Together a thousand. What is the duration? || PV: 82 (year 1) · 918 (year 2) · PRICE 1,000: DURATION? || 20

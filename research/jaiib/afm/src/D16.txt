@@ -1,0 +1,125 @@
+# D16 · "Sixty-four rupees too much" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: D5.6 and D5.7 (material, labour and overhead variances, their causes and their accounting).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module D · May / June 2027 · rules as on 31 December 2026". Variance formulas as in cost accounting practice (ICMAI, CIMA terminology).
+- Story: Kuttalam: Sankari, Marimuthu, Esakkiammal, Thenmozhi. Case: Melur (Mayura Bank): Sekar, Gunaseeli.
+- Greeting / goodbye: fresh for D16.
+===
+## Opening
+One hundred jars, and sixty-four rupees too much for the mangoes. Marimuthu says, I bought cheaply, it was not me. Esakkiammal says, I peeled as always. || Rs 64 TOO MUCH: who was it?
+Both are looking at Sankari. And she takes neither side. She takes the pencil. || she CALCULATES
+You will see that the sixty-four rupees are made of two parts, one good and one bad. We do that for the material first, then for the work, and at the end for the rent. || MATERIAL → LABOUR → OVERHEADS
+## One rule for all
+Every sum today has the same shape. What it should have cost, minus what it did cost. || VARIANCE = STANDARD − ACTUAL
+If the result is above zero, you have saved. That is favourable. If it is below zero, you have spent too much. That is adverse. || + FAVOURABLE, F · − ADVERSE, A
+And there is a trap before you even begin. The standard must be for the number of pieces that you really made, not for the number that was planned. || STANDARD for the ACTUAL OUTPUT, not for the PLAN
+She planned one hundred and twenty jars and made one hundred. So one hundred counts. || MADE 100 → STANDARD for 100
+The standard is five hundred, the real cost is five hundred and forty. Favourable or adverse? || STANDARD 500 · ACTUAL 540: ? || 7
+Adverse, by forty. || 40 ADVERSE
+## The mangoes
+On the card stand forty kilos for one hundred jars, at fifty rupees. In reality she used forty-three kilos, and paid forty-eight rupees a kilo. || STANDARD: 40 KG × 50 · ACTUAL: 43 KG × 48
+The whole first. It should have been two thousand, and it was two thousand and sixty-four. || 2,000 − 2,064 = − 64: MATERIAL COST VARIANCE
+Now the first part, the price. She paid two rupees less for each kilo. For how many kilos? For all that she really bought. || PRICE VARIANCE = (STANDARD PRICE − ACTUAL PRICE) × ACTUAL QUANTITY
+So how much is that? || (50 − 48) × 43 = ? || 11
+Eighty-six rupees, and it is favourable. || + 86 F: MARIMUTHU was right
+The second part is the quantity. Three kilos too much. At what price do you count them? At the price on the card, because the buyer has nothing to do with it. || USAGE VARIANCE = (STANDARD QUANTITY − ACTUAL QUANTITY) × STANDARD PRICE
+How much is that? || (40 − 43) × 50 = ? || 11
+One hundred and fifty rupees, adverse. || − 150 A
+And now put both together. Eighty-six minus one hundred and fifty. || 86 − 150 = − 64 ✓
+There they are again, the sixty-four rupees. So the check always works. Price plus usage gives the whole. || PRICE + USAGE = COST VARIANCE
+Keep this in your head. The price difference goes with the actual quantity. The quantity difference goes with the standard price. || PRICE × ACTUAL quantity · QUANTITY × STANDARD price
+A sum from the paper. The standard price is twenty rupees, the actual price eighteen, and one hundred and twenty pieces were bought. What is the price variance? || STANDARD 20 · ACTUAL 18 · 120 PIECES: PRICE VARIANCE? || 12
+Two hundred and forty, favourable. || 2 × 120 = 240 F
+Eighty kilos should have been enough, ninety were used, and the standard price is thirty. The usage variance? || STANDARD 80 KG · USED 90 · PRICE 30: USAGE VARIANCE? || 12
+Three hundred, adverse. || − 10 × 30 = 300 A
+## Why?
+A number is not yet a reason. Why does a material cost more than it should? || CAUSES of a MATERIAL VARIANCE
+Three groups. Another price. Another quantity. Or something unusual, theft, fire, breakage. || PRICE · QUANTITY · THEFT, FIRE, DAMAGE
+And why is too much used? Because the goods were bad. Because somebody worked carelessly. Or because a knife was blunt and a machine wrongly set. || TOO MUCH USED: bad MATERIAL · poor WORK · poor TOOLS, MACHINES
+In the paper all three stand there, and then the answer is, all of the above. || often: ALL OF THE ABOVE
+With Sankari it was the first one. The cheap mangoes were small, with much peel and little fruit. So the two parts belonged together. || CHEAP mangoes → more PEEL: connected
+Now a sentence that sounds right and is not. The usage variance shows directly how much was wasted. || "USAGE VARIANCE = WASTE" ✗
+No. It shows the difference in quantity, in money. Where that comes from, waste, bad goods or another mixture, you still have to find out. || it shows the QUANTITY difference, not its CAUSE
+Theft from the store. Can it be a reason for a material cost variance? || THEFT: cause of a MATERIAL VARIANCE? || 6
+Yes. || YES
+Does the usage variance measure only the waste? || USAGE VARIANCE = only WASTE? || 6
+No. || NO
+## A mixture
+In a spice mixture there are two powders. If somebody takes more of the expensive one, the jar costs more although the weight is right. || 2 POWDERS: wrong MIXTURE
+So with mixtures the usage variance is divided once more. In mix and yield. || USAGE = MIX + YIELD
+Three parts red powder at twenty rupees, two parts yellow at ten. One hundred kilos were used in all. How much red and how much yellow should have been in it? || RED : YELLOW = 3 : 2, 100 KG: ? || 11
+Sixty red and forty yellow. This is called the revised standard quantity. || REVISED STANDARD QUANTITY: 60 · 40
+But seventy and thirty were taken. So ten kilos of the expensive one too much, and ten of the cheap one too little. || ACTUAL 70 · 30
+What does this wrong mixture cost? || (60 − 70) × 20 + (40 − 30) × 10 = ? || 15
+One hundred rupees, adverse. || − 200 + 100 = 100 A: MIX VARIANCE
+And the yield? From one hundred kilos eighty should come out, and only seventy-eight came. One kilo of finished mixture has a standard cost of twenty rupees. || YIELD: EXPECTED 80 · CAME 78 · Rs 20 per KG
+So the yield variance is? || (78 − 80) × 20 = ? || 9
+Forty rupees, adverse. || 40 A: YIELD VARIANCE
+Which two parts does the usage variance have in a mixture? || USAGE = ? + ? || 7
+Mix and yield. || MIX + YIELD
+## The work
+With the work it goes in just the same way, only the names change. The price is called the rate, and the quantity is the time. || LABOUR: PRICE → RATE · QUANTITY → HOURS
+One hundred jars should take twenty hours, at fifty rupees. In fact twenty-two hours were paid, at forty-seven. || STANDARD 20 HOURS × 50 · ACTUAL 22 × 47
+The whole. One thousand minus one thousand and thirty-four. Thirty-four rupees, adverse. || 1,000 − 1,034 = 34 A: LABOUR COST VARIANCE
+Now the rate. Three rupees less an hour, for all hours paid. How much? || RATE VARIANCE = (50 − 47) × 22 = ? || 11
+Sixty-six, favourable. || + 66 F
+And the time. Two hours too long, at the rate on the card. How much? || EFFICIENCY VARIANCE = (20 − 22) × 50 = ? || 11
+One hundred, adverse. || − 100 A
+Sixty-six minus one hundred gives minus thirty-four. It fits again. || 66 − 100 = − 34 ✓
+But Esakkiammal protests. For one of these hours there was no electricity, and we sat in the dark. || 1 HOUR: NO POWER
+She is right. This hour is taken out. It is the idle time variance, and it is always adverse. || IDLE TIME VARIANCE = IDLE HOURS × STANDARD RATE: always ADVERSE
+So fifty rupees are idle time. And how much is left for her efficiency? || (20 − 21) × 50 = ? || 10
+Only fifty, adverse. || 50 A
+Because for the efficiency you count only the hours in which she really worked. For the rate you count all that were paid. || EFFICIENCY: hours WORKED · RATE: hours PAID
+A power cut. Which variance does it cause? || POWER CUT: which VARIANCE? || 6
+The idle time variance. || IDLE TIME
+Fifty hours were the standard, forty-six were worked, the standard rate is sixty. The efficiency variance? || STANDARD 50 HOURS · WORKED 46 · RATE 60: ? || 11
+Two hundred and forty, favourable. || 4 × 60 = 240 F
+## The rent
+Now the overheads. For the variable ones it is as before, one part for the spending, and one for the time. || VARIABLE OVERHEADS: EXPENDITURE + EFFICIENCY
+The fixed ones are different. The rent is the same, whether she makes many jars or few. But every jar has been given a share of it. || FIXED OVERHEADS: RENT is the same, each JAR carries a SHARE
+She planned six thousand rupees for six hundred jars. So ten rupees a jar. || PLAN 6,000 ÷ 600 = Rs 10 per JAR
+In fact she spent six thousand three hundred, and made only five hundred and sixty jars. || SPENT 6,300 · MADE 560
+First the spending. The plan minus what was spent. How much? || EXPENDITURE VARIANCE = 6,000 − 6,300 = ? || 9
+Three hundred, adverse. || 300 A
+Then the number. Five hundred and sixty jars have carried only five thousand six hundred. So how much of the planned rent has nobody carried? || VOLUME VARIANCE = 5,600 − 6,000 = ? || 11
+Four hundred, adverse. || 400 A
+Together seven hundred. This second part, the volume variance, exists only with fixed overheads. || TOTAL 700 A · VOLUME VARIANCE: only FIXED overheads
+The volume can be missed for three reasons. People worked slowly, the machines were not used fully, or there were too few working days. || VOLUME = EFFICIENCY + CAPACITY + CALENDAR
+With which overheads is there a volume variance? || VOLUME VARIANCE: which OVERHEADS? || 6
+With the fixed ones. || FIXED
+## What happens to them in the books
+Small differences, and those that come from something unusual, go straight to the costing profit and loss account. The good ones on the credit side, the bad ones on the debit side. || small or ABNORMAL → COSTING PROFIT AND LOSS · F: CREDIT · A: DEBIT
+But if the standard itself was wrong and the difference is large, it is shared out over what is sold and what is still in stock. || WRONG STANDARD, large → shared over WORK IN PROGRESS, STOCK, COST OF GOODS SOLD
+An adverse variance. On which side of the costing profit and loss account? || ADVERSE: DEBIT or CREDIT? || 6
+On the debit side. || DEBIT
+## Melur, Mayura Bank
+Now let us test you in Melur, where they cut granite. At Mayura Bank, Sekar has a maker of floor tiles before him, and Gunaseeli does not let him off a single step. || Mayura Bank, Melur
+For the tiles he made, five hundred kilos should have been enough, at ten rupees. He used five hundred and ten, at nine rupees. How much is the price variance? || STANDARD 500 KG × 10 · ACTUAL 510 × 9: PRICE? || 13
+Five hundred and ten, favourable. || 1 × 510 = 510 F
+And the usage variance? || (500 − 510) × 10 = ? || 10
+One hundred, adverse. || 100 A
+So what is the material cost variance in all? || 510 − 100 = ? || 8
+Four hundred and ten, favourable. || 410 F
+His workers were paid for two hundred hours, and ten of them the saw stood still. The standard rate is fifty. The idle time variance? || IDLE 10 HOURS × 50 = ? || 9
+Five hundred, adverse. || 500 A
+## Five questions, the way the paper asks them
+Gunaseeli blows the granite dust from the file, and we take five questions, the way the paper asks them. First. With which quantity do you multiply the price difference? || 1. PRICE difference × ? QUANTITY || 7
+With the actual quantity. || ACTUAL
+Second. Bad material, careless work, a blunt saw. Which of them can cause an adverse usage variance? || 2. BAD MATERIAL · CARELESS WORK · BLUNT SAW: ? || 8
+All of them. || ALL
+Third. Standard hours minus hours worked, times standard rate. Which variance? || 3. (STANDARD − WORKED HOURS) × STANDARD RATE = ? || 9
+The labour efficiency variance. || LABOUR EFFICIENCY VARIANCE
+Fourth. Which labour variance is always adverse? || 4. always ADVERSE: ? || 6
+Idle time. || IDLE TIME
+Fifth. Actual cost below standard cost. What do you call that? || 5. ACTUAL < STANDARD: ? || 6
+Favourable. || FAVOURABLE
+## From memory
+Two mango boxes and a clock, more you do not need. || M: STANDARD − ACTUAL: + F, − A → MATERIAL: PRICE × actual quantity + QUANTITY × standard price → LABOUR: RATE × paid + HOURS × standard rate, IDLE always A → FIXED: SPENDING + VOLUME → MIXTURE: MIX + YIELD
+Give the two parts of the material variance. How is each one calculated? || MATERIAL: 2 PARTS = ? || 15
+Price difference times actual quantity. Quantity difference times standard price. || (SP − AP) × AQ · (SQ − AQ) × SP
+What are the three parts of the labour variance? || LABOUR: 3 PARTS = ? || 9
+Rate, efficiency, and idle time. || RATE · EFFICIENCY · IDLE TIME
+Marimuthu now buys the larger mangoes again, and there is peace at the table. Then the phone rings. The hotel wants one hundred more jars, but it will pay only thirty-five rupees. || 100 more JARS at Rs 35, COST Rs 40
+Our jar costs forty, says Marimuthu, so we lose. Sankari is silent for a while. Do we really? || a LOSS? → next: MARGINAL COST

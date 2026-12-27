@@ -36,7 +36,7 @@ N006 · At the end every bag is like the other. Nobody can say, this bag was mad
 
 > 1 C: "PROCESS COSTING: HOMOGENEOUS product, CONTINUOUS stages"
 
-N007 · Fourteen past questions want the industries. Oil refining, chemicals, paper, sugar, cement, soap, paint, cloth.
+N007 · Fourteen past questions want the industries. Oil refining and chemicals above all, then paper, sugar, cement and soap.
 
 > 1 C: "OIL · CHEMICALS · PAPER · SUGAR · CEMENT · SOAP · TEXTILES"
 
@@ -94,7 +94,7 @@ N020 · One thousand pieces, and twenty thousand rupees.
 
 > 1 C: "1,000 × 20 = Rs 20,000"
 
-N021 · Now the cost of one good piece. Four lakh eighty thousand, divided by nine thousand.
+N021 · Now the cost of one good piece. What is four lakh eighty thousand, divided by nine thousand?
 
 > 1 C: "4,80,000 ÷ 9,000 = ?" · H: 13 s
 

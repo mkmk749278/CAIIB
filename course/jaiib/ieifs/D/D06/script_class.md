@@ -52,7 +52,7 @@ N010 · There are two kinds. Some are companies of their own, the standalone pri
 
 > 1 C: "STANDALONE PRIMARY DEALER (SPD) = NBFC, always MIDDLE LAYER"
 
-N011 · And some are a department in a bank.
+N011 · The second kind operates as a dedicated department inside a bank.
 
 > 1 C: "BANK primary dealer: a DEPARTMENT of a bank"
 
@@ -126,7 +126,7 @@ N028 · It prepares standard contract formats and market practices that members 
 
 > 1 C: "Voluntary, SELF-REGULATORY · NOT a statutory regulator"
 
-N029 · Two questions about dates. FIMMDA is older than FEMA, the foreign exchange act, by one year.
+N029 · Two exam comparisons on dates: FIMMDA is older than FEMA, the foreign exchange act, by one year.
 
 > 1 C: "FIMMDA 1998 → FEMA 1999"
 
@@ -134,7 +134,7 @@ N030 · And FEDAI, which sounds similar, is the association for foreign exchange
 
 > 1 C: "FEDAI: foreign exchange, 1958"
 
-N031 · Earlier it also published the daily rates of the market. For the main ones this is done today by another company, FBIL, Financial Benchmarks India. FIMMDA still publishes the extra margin, the credit spread, on company bonds.
+N031 · Earlier it also published the daily rates of the market. Today, the main benchmark rates are published by another company, FBIL, Financial Benchmarks India. FIMMDA still publishes the extra margin, the credit spread, on company bonds.
 
 > 1 C: "Benchmarks (MIBOR, G-Sec yields): now FBIL · corporate bond spreads: FIMMDA"
 
@@ -316,7 +316,7 @@ N074 · But it may never give such a loan itself. It may take, and not give.
 
 > 1 C: "SPD may NOT LEND in ICDs"
 
-N075 · And who may take deposits from you and me? Certain companies under the Companies Act, and finance companies with a special permission. Not a dealer.
+N075 · And what about deposits from you and me? Only certain companies under the Companies Act, and finance companies with special permission, may take them, never a primary dealer.
 
 > 1 C: "Deposits from the PUBLIC: eligible companies (Companies Act, 2013), deposit-taking NBFCs"
 

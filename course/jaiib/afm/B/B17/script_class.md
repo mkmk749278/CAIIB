@@ -36,11 +36,11 @@ N006 · So the thick chapter is pillar three. It has fixed tables, and each has 
 
 > 1 C: "PILLAR 3: tables DF-1 to …"
 
-N007 · The first says who belongs to the group. The second shows whether the capital is enough. The third tells about credit risk.
+N007 · DF one says who belongs to the group. DF two shows whether the capital is enough. DF three tells about credit risk.
 
 > 1 C: "DF-1 SCOPE of application · DF-2 CAPITAL ADEQUACY · DF-3 CREDIT RISK"
 
-N008 · And eleven to fifteen speak of the capital in detail, and of what the top managers earn.
+N008 · And DF eleven to fifteen speak of the capital in detail, and of what the top managers earn.
 
 > 1 C: "DF-11 to DF-15: CAPITAL instruments, REMUNERATION"
 
@@ -128,7 +128,7 @@ N028 · The new way asks on the first day, how much could we lose here? Expected
 
 > 1 C: "new: EXPECTED CREDIT LOSS (ECL): before the default"
 
-N029 · Three stages. A healthy loan, we count what may be lost in the next twelve months. If the risk has clearly grown, or if it has gone bad, what may be lost until its end.
+N029 · There are three stages. In stage one, a healthy loan, we count what may be lost in the next twelve months. In stage two, if the risk has clearly grown, or in stage three, if it has gone bad, we count what may be lost until its end.
 
 > 1 C: "STAGE 1: 12-month loss · STAGE 2 (risk clearly up) and STAGE 3 (bad): LIFETIME loss"
 
@@ -194,7 +194,7 @@ N044 · A committee of the board meets at least every quarter, the IT strategy c
 
 > 1 C: "IT STRATEGY COMMITTEE of the BOARD: at least QUARTERLY"
 
-N045 · The bank lets good hackers look for holes every six months, vulnerability assessment. And once a year they must really try to break in, penetration testing.
+N045 · Every six months the bank lets good hackers look for holes, called vulnerability assessment. And once a year they must really try to break in, called penetration testing.
 
 > 1 C: "VULNERABILITY ASSESSMENT: every 6 MONTHS · PENETRATION TESTING: every 12 MONTHS"
 
@@ -220,7 +220,7 @@ N050 · Muthammal starts a loan form on her nephew's phone, and finishes it here
 
 > 1 C: "OMNI-CHANNEL: all channels JOINED, one view of the customer"
 
-N051 · And a bank with no door at all, only an app?
+N051 · And what do we call a bank with no branch door at all, only an app? Take a guess.
 
 > 1 C: "only an APP, no branch: called?" · H: 6 s
 

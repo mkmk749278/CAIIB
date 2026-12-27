@@ -38,7 +38,7 @@ C08 narration, exactly as spoken (pauses marked in brackets; the voice does not 
 
 How much for my share? Arul hears this question once a year, when the shareholders of his cement company sit in a hall and wait for the snacks.
 
-They are ninety crore small pieces of one company. Nobody has a feeling for four hundred and fifty crore. But everybody has a feeling for five rupees.
+The company is divided into ninety crore small shares. Nobody can easily picture four hundred and fifty crore, but everybody immediately understands five rupees.
 
 So today everything is counted per share. What the share earns, what it costs, and what you get in your hand.
 
@@ -52,7 +52,7 @@ Divide by the ninety crore shares. How much? (pause 7 seconds)
 
 Five rupees. Earnings per share, EPS.
 
-If you forget the aunt, you get five point five six, and it stands among the options.
+If you forget the aunt's preference dividend, you get five point five six, and that trap answer will be sitting right there among the options.
 
 What do you take away from the profit after tax? (pause 6 seconds)
 

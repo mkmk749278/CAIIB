@@ -90,11 +90,11 @@ The boat can also rise. If the rate goes up, Sankari has to pay more. Either her
 
 But there is a border. The instalment must at least cover the interest of the month. Otherwise the loan balance would actually grow, even though she pays every month.
 
-Such a growing loan is called negative amortisation. When a bank makes a loan longer, it must see to it that this does not happen.
+Such a growing loan is called negative amortisation. When a bank extends a loan's tenure, it must make sure this does not happen.
 
 May she change from the boat to the stone, from floating to fixed? A bank may offer this choice at a reset, if its board has a policy for it.
 
-In a book from twenty twenty-three you find that it must offer it. This has been changed. Today the word is may.
+A twenty twenty-three book may say the bank must offer this option, but that rule has changed, today the word is may.
 
 A loan has an interest of nine thousand rupees this month, and the instalment is only eight thousand. What do we call that? (pause 9 seconds)
 
@@ -148,7 +148,7 @@ Today it is always the daily product. Up to one lakh rupees a bank must pay the 
 
 And the bank must credit this interest every quarter, or more often, even if the account is frozen.
 
-Cash credit and overdraft are counted in the same way, only that here the customer pays.
+Cash credit and overdraft interest is calculated the same way, except that here the customer pays.
 
 Now you. An overdraft stands at fifty thousand for twelve days, and at thirty thousand for eighteen days. What is the sum of the products? (pause 20 seconds)
 

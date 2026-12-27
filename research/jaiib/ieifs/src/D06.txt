@@ -18,7 +18,7 @@ The first duty. At each auction the dealer promises to take a part, even if nobo
 The second duty. After the auction it always names two prices, one for buying and one for selling. So everybody can come and go. That is a market maker. || DUTY 2: two-way prices, MARKET MAKER
 Who regulates them? The Reserve Bank, not SEBI. || REGULATOR: RBI, not SEBI
 There are two kinds. Some are companies of their own, the standalone primary dealers. By law they are non-banking finance companies, and under RBI's size-and-risk grouping called the layer rules, they always sit in the middle layer. || STANDALONE PRIMARY DEALER (SPD) = NBFC, always MIDDLE LAYER
-And some are a department in a bank. || BANK primary dealer: a DEPARTMENT of a bank
+The second kind operates as a dedicated department inside a bank. || BANK primary dealer: a DEPARTMENT of a bank
 A company of its own needs a net owned fund of a hundred and fifty crore. If it does other business too, such as company bonds, it needs two hundred and fifty. || SPD: net owned fund Rs 150 CRORE (core) · Rs 250 CRORE (with other business)
 Its capital must be at least fifteen per cent of its risk-weighted assets, that is, its holdings adjusted for how risky they are. || Capital ratio (CRAR): 15%
 And at least half of all that it invests must be in government bonds, on every single day. || At least 50% of investments in GOVERNMENT SECURITIES, at any time
@@ -37,9 +37,9 @@ Now, when two bond traders in Mumbai say, we do it as always, somebody must have
 For bonds, for the money market and for derivatives it is FIMMDA, the Fixed Income Money Market and Derivatives Association of India. || FIMMDA = FIXED INCOME MONEY MARKET AND DERIVATIVES ASSOCIATION OF INDIA
 It is a club of banks, dealers, insurers and public institutions. It started on the third of June, nineteen ninety-eight. || Since 3 JUNE 1998 · banks, primary dealers, insurers, financial institutions
 It prepares standard contract formats and market practices that members agree to follow. But it is not a government body, and it cannot punish by law. || Voluntary, SELF-REGULATORY · NOT a statutory regulator
-Two questions about dates. FIMMDA is older than FEMA, the foreign exchange act, by one year. || FIMMDA 1998 → FEMA 1999
+Two exam comparisons on dates: FIMMDA is older than FEMA, the foreign exchange act, by one year. || FIMMDA 1998 → FEMA 1999
 And FEDAI, which sounds similar, is the association for foreign exchange dealers, and it is forty years older than FIMMDA. || FEDAI: foreign exchange, 1958
-Earlier it also published the daily rates of the market. For the main ones this is done today by another company, FBIL, Financial Benchmarks India. FIMMDA still publishes the extra margin, the credit spread, on company bonds. || Benchmarks (MIBOR, G-Sec yields): now FBIL · corporate bond spreads: FIMMDA
+Earlier it also published the daily rates of the market. Today, the main benchmark rates are published by another company, FBIL, Financial Benchmarks India. FIMMDA still publishes the extra margin, the credit spread, on company bonds. || Benchmarks (MIBOR, G-Sec yields): now FBIL · corporate bond spreads: FIMMDA
 Is FIMMDA a regulator by law, like SEBI? || FIMMDA: regulator by law? || 6
 No, it is an association. || NO: SELF-REGULATORY ASSOCIATION
 Which one is older, FIMMDA or FEMA? || Older: FIMMDA or FEMA? || 6
@@ -86,7 +86,7 @@ It is quick, but you must trust each other. || Rests on TRUST
 A primary dealer may take such money, for at least seven days. || SPD may BORROW: at least 7 DAYS
 How much? Up to a hundred and fifty per cent of its net owned fund as on last March. || Up to 150% of NET OWNED FUND (last March)
 But it may never give such a loan itself. It may take, and not give. || SPD may NOT LEND in ICDs
-And who may take deposits from you and me? Certain companies under the Companies Act, and finance companies with a special permission. Not a dealer. || Deposits from the PUBLIC: eligible companies (Companies Act, 2013), deposit-taking NBFCs
+And what about deposits from you and me? Only certain companies under the Companies Act, and finance companies with special permission, may take them, never a primary dealer. || Deposits from the PUBLIC: eligible companies (Companies Act, 2013), deposit-taking NBFCs
 A dealer has a net owned fund of eight hundred crore. How much may it borrow from companies? || Own funds 800 crore: ICD up to? || 14
 A hundred and fifty per cent, one thousand two hundred crore. || 150% × 800 = Rs 1,200 CRORE
 May it lend to another company in this way? || SPD lends by ICD? || 6

@@ -1,0 +1,118 @@
+# D20 · "Twelve months on one sheet" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: D7.1 to D7.3, D7.5, D7.6 (budget, budgetary control, budget manual, fixed and flexible budgets, advantages, limits, installing the system).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module D · May / June 2027 · rules as on 31 December 2026". ICMAI and CIMA terminology on budgets and budgetary control.
+- Story: Kuttalam and Tenkasi: Sankari, Marimuthu, Esakkiammal, Zakira, Thenmozhi. Case: Nanguneri (Mayura Bank): Ezhumalai, Paavai.
+- Greeting / goodbye: fresh for D20.
+===
+## Opening
+Twelve columns on a large sheet, from April to March. Sankari writes, in June six hundred jars. Marimuthu asks, how do you know? || APRIL … MARCH · JUNE: 600 JARS: how do you KNOW?
+I do not know it, she says. I want it. || not KNOW: WANT
+And with this answer she has already explained the difference between a forecast and a budget. Today you learn what a budget is, who makes it, and why one that never changes can be unfair. || WHAT → WHO → FIXED or FLEXIBLE → GOOD and BAD
+## Wishing is not guessing
+The weather man says, it will probably rain. He does not have to do anything about it. That is a forecast. || FORECAST: what will PROBABLY happen
+A budget says, this is where we want to go. It is a plan in numbers, made and approved before the time begins. || BUDGET: PLAN in NUMBERS, APPROVED before the PERIOD
+And afterwards somebody is asked whether it was reached. Nobody asks the weather man that. || BUDGET: a TARGET, somebody ANSWERS for it
+A forecast is changed whenever the news changes. A budget usually stays for its period. || FORECAST: updated any time · BUDGET: for the PERIOD
+Is a budget written only in rupees? || BUDGET: only RUPEES? || 6
+No. Also in jars, hours and kilos. In money and in quantities. || MONEY + QUANTITIES
+Making it is called budgeting. But the sheet alone on the wall is of no use. || BUDGETING: making the BUDGET
+You have to compare every month what was planned and what came. And then do something. This is budgetary control. || BUDGETARY CONTROL: COMPARE ACTUAL with BUDGET → ACT
+What does a budget do for a firm? Four things. It makes you think ahead. It brings the departments together. It tells everyone what is wanted. And it measures. || PLANNING · COORDINATION · COMMUNICATION · CONTROL
+What will probably happen. Is that a budget or a forecast? || what will PROBABLY happen: ? || 6
+A forecast. || FORECAST
+And comparing the real figures with the plan, again and again? || ACTUAL ↔ PLAN, continuously: ? || 7
+Budgetary control. || BUDGETARY CONTROL
+## Who makes it?
+With Sankari one sheet is enough. In Arul's works two hundred people take part, and there it needs order. || SMALL: 1 SHEET · LARGE: ORDER
+First every department, shop or branch gets a budget of its own, and one person who answers for it. That is a budget centre. || BUDGET CENTRE: own BUDGET + 1 RESPONSIBLE person
+Do not mix it up with the cost centre. There costs are only collected. Here somebody is held to a target. || COST CENTRE: COLLECTS costs ↔ BUDGET CENTRE: has a TARGET
+The heads of the departments write their own budgets, because they know their work best. A committee brings them together, and a budget officer keeps the dates. || DEPARTMENT HEADS write · BUDGET COMMITTEE coordinates · BUDGET OFFICER runs it
+And how it all goes is written down in a book. Who does what, by which day, on which form. This is the budget manual. || BUDGET MANUAL: WHO, WHEN, on which FORM
+In it lies also the organisation chart. It shows which person is responsible for which task. || ORGANISATION CHART: who is RESPONSIBLE for what
+Now a pair that sounds alike. The manual holds the rules. The master budget holds the numbers. || BUDGET MANUAL: RULES ↔ MASTER BUDGET: NUMBERS
+You will meet the master budget in the next class. || MASTER BUDGET → next class
+Which document shows the persons who are responsible for the tasks in a budget? || PERSONS RESPONSIBLE for the TASKS: which DOCUMENT? || 8
+The organisation chart. || ORGANISATION CHART
+And the book with forms and dates? || FORMS, DATES, DUTIES: ? || 6
+The budget manual. || BUDGET MANUAL
+## A plan that is not fair
+Sankari had planned six hundred jars for June, and eighteen thousand rupees for mangoes and work. She made four hundred, and spent thirteen thousand. || PLAN: 600 JARS, Rs 18,000 · ACTUAL: 400 JARS, Rs 13,000
+Marimuthu is happy. We have saved five thousand rupees, he says. || "5,000 SAVED"?
+Have they? How much should four hundred jars have cost, at thirty rupees each? || 400 × 30 = ? || 10
+Twelve thousand. So they did not save anything. They spent one thousand too much. || 12,000 ↔ 13,000: 1,000 TOO MUCH
+The mistake lies in the plan. It was made for one single number of jars, and it does not move. That is a fixed budget, also called a static one. || FIXED, STATIC BUDGET: for ONE level of ACTIVITY
+A flexible budget moves with the number that was really made. || FLEXIBLE BUDGET: adjusts to the ACTUAL ACTIVITY
+In some books it is called a variable, or a floating budget. And also a budget according to the capacity. || = VARIABLE, FLOATING BUDGET · by CAPACITY
+To make one you must know how each cost behaves. The fixed ones stay. The variable ones grow with the number. The mixed ones are cut in two. || FIXED: same · VARIABLE: × UNITS · SEMI-VARIABLE: SPLIT
+When is a fixed budget good enough? If the work is always the same, for example in an office. || FIXED BUDGET: ok for STABLE work, OFFICE
+Which budget changes when the output changes? || changes with OUTPUT: ? || 6
+The flexible budget. || FLEXIBLE BUDGET
+And for how many levels of work is a fixed budget made? || FIXED BUDGET: how many LEVELS? || 6
+For one. || ONE
+## Now flex one yourself
+A workshop runs at eighty per cent, with eight thousand pieces. The material costs eighty thousand. The electricity costs twenty-six thousand, and ten thousand of that is fixed. The rent is forty thousand. || 80%: 8,000 UNITS · MATERIAL 80,000 · POWER 26,000 (10,000 FIXED) · RENT 40,000
+Next month it shall run at one hundred per cent. That is ten thousand pieces. First the material. How much is it now? || 100%: 10,000 UNITS · MATERIAL? || 11
+One lakh. Ten rupees for each piece. || Rs 1,00,000
+The electricity. Sixteen thousand of it were variable, two rupees a piece. How much is the bill now? || POWER: 10,000 + 10,000 × 2 = ? || 12
+Thirty thousand. || Rs 30,000
+And the rent? || RENT? || 6
+It stays at forty thousand. || Rs 40,000
+Together that is one lakh seventy thousand. || TOTAL: Rs 1,70,000
+Whoever simply multiplies the old total by one hundred over eighty gets one lakh eighty-two thousand five hundred. That is the trap, because the rent grew with it. || 1,46,000 × 100 ÷ 80 = 1,82,500 ✗
+But sales do grow in proportion. At sixty per cent of capacity a firm sells for forty-five thousand rupees. How much at seventy per cent? || SALES at 60% = 45,000 · at 70% = ? || 12
+Fifty-two thousand five hundred. Divide by sixty, then times seventy. || 45,000 ÷ 60 × 70 = Rs 52,500
+Rent of twenty thousand at half capacity. How much is it at full capacity? || RENT 20,000 at 50% → at 100%? || 7
+Twenty thousand. || Rs 20,000
+## What it gives, and what it costs
+Zakira has seen both, firms with a budget and firms without. What does she like about it? || GOOD
+They think before they spend. Sales and production talk to each other. Everybody knows for what he answers. || LOOK AHEAD · COORDINATION · RESPONSIBILITY
+And they see early in which month the money will run short. || CASH shortage seen EARLY
+Large differences catch the eye, and the small ones can be left alone. || MANAGEMENT BY EXCEPTION
+And if the people from the shop floor help to write it, they stand behind it. That is participative budgeting, from below upwards. || PARTICIPATIVE, BOTTOM-UP: people SUPPORT it
+Only take care that nobody builds himself a cushion. Whoever says he can sell four hundred, and knows that it will be six hundred. That is budgetary slack. || BUDGETARY SLACK: low TARGETS, padded COSTS
+Now an exam trap. Four advantages are named, and one of them is no advantage. That all power comes together at the top. || "CENTRALISATION OF AUTHORITY": NOT an advantage
+A good budget does the opposite. It gives the responsibility downwards. || it DELEGATES
+And the weak side? It stands on estimates, and prices can run away. It costs time and money. Departments quarrel. || LIMITS: ESTIMATES · COST, TIME · FRICTION
+And in March all of them run and spend the rest, so that next year nothing is cut. || "USE IT or LOSE IT": spending in MARCH
+Better planning, clear responsibility, centralisation of authority. Which one is no advantage of a budget? || PLANNING · RESPONSIBILITY · CENTRALISATION: NOT an advantage? || 9
+Centralisation of authority. || CENTRALISATION
+## Before you begin
+If a customer wants to introduce such a system, what must be there first? || BEFORE it starts
+The chief must want it himself. Otherwise the sheets end in a drawer. || SUPPORT of the TOP MANAGEMENT
+Then the chart with the responsibilities, the committee and the officer, a clean set of accounts, and the manual. || ORGANISATION CHART · COMMITTEE + OFFICER · good ACCOUNTS · MANUAL
+And one must know what holds the whole firm back. With most it is the sales, with some a machine or a material. || PRINCIPAL BUDGET FACTOR: SALES, MACHINE or MATERIAL
+Finally the period. Mostly a year, cut into months or quarters. || BUDGET PERIOD: 1 YEAR, in MONTHS, QUARTERS
+Or a rolling budget. When one quarter is over, a new one is added at the other end. So you always look a whole year ahead. || ROLLING, CONTINUOUS BUDGET: 1 QUARTER ends, 1 is ADDED
+A budget which always has the next twelve months before it. What is it called? || always 12 MONTHS ahead: ? || 7
+A rolling budget. || ROLLING BUDGET
+## Nanguneri, Mayura Bank
+Now let us test you in Nanguneri, where wind mills turn over the dry land. At Mayura Bank, Paavai is looking at a maker of wooden doors, and Ezhumalai has questions about his plan. || Mayura Bank, Nanguneri
+He planned one hundred doors, with two lakh for wood. He made seventy, and the wood cost one lakh forty-five thousand. Has he saved? || PLAN: 100 DOORS, WOOD 2,00,000 · ACTUAL: 70, 1,45,000: SAVED? || 16
+No. Seventy doors should have cost one lakh forty thousand. He spent five thousand too much. || 70 × 2,000 = 1,40,000: 5,000 TOO MUCH
+Which kind of budget did you use for that? || which BUDGET? || 6
+A flexible one. || FLEXIBLE
+His rent is thirty thousand. How much of it do you write into the plan for seventy doors? || RENT for 70 DOORS? || 7
+The whole thirty thousand. || Rs 30,000, FIXED
+And who is responsible for the wood? He says, all of us. What is missing? || "ALL OF US": what is MISSING? || 9
+A budget centre with one responsible person. || BUDGET CENTRE, 1 PERSON
+## Five questions, the way the paper asks them
+Ezhumalai knocks on the wood of the desk for luck, and we take five questions, the way the paper asks them. First. How is a budget usually expressed? || 1. BUDGET expressed in ? || 8
+In money and in physical units. || MONEY + PHYSICAL UNITS
+Second. What is a budget centre? || 2. BUDGET CENTRE = ? || 9
+A section with its own budget and a responsible person. || SECTION, own BUDGET, RESPONSIBLE person
+Third. Which budget is prepared according to the capacity of a unit? || 3. by CAPACITY: which BUDGET? || 7
+A flexible budget. || FLEXIBLE
+Fourth. The comparison of actual and budgeted performance. What is that called? || 4. ACTUAL ↔ BUDGETED: ? || 7
+Budgetary control. || BUDGETARY CONTROL
+Fifth. Sales are sixty thousand at fifty per cent of capacity. How much at eighty per cent? || 5. SALES 60,000 at 50% → at 80%? || 11
+Ninety-six thousand rupees. || 60,000 ÷ 50 × 80 = Rs 96,000
+## From memory
+The large sheet hangs before you. || M: BUDGET: WANT ↔ FORECAST: GUESS → CONTROL: compare, act → BUDGET CENTRE, MANUAL, CHART → FIXED: 1 level · FLEXIBLE: moves with OUTPUT, rent stays → + planning, clear duties · − estimates, March spending → ROLLING: 12 months ahead
+In what does a budget differ from a forecast? || BUDGET ↔ FORECAST: ? || 12
+A budget is a target that somebody answers for. A forecast is only what will probably happen. || TARGET ↔ PROBABLE EVENT
+How do you make a flexible budget from three kinds of costs? || FLEX: FIXED? VARIABLE? MIXED? || 13
+Fixed stays, variable grows with the number, mixed is cut in two. || SAME · × UNITS · SPLIT
+On Sankari's sheet everything looks good, for the whole year a fine profit. Then Marimuthu puts his finger on July. || YEAR: a PROFIT · but JULY?
+In July we have to buy mangoes for the whole year, and the hotel pays in September. With what do we pay? || JULY: with WHAT do we PAY? → next: CASH BUDGET
