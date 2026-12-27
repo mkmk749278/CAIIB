@@ -1,0 +1,106 @@
+# C01 · "What shall I paint on the board?" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: C1.1 (forms of business organisation).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module C · May / June 2027 · rules as on 31 December 2026". Companies Act, 2013; Indian Partnership Act, 1932; Limited Liability Partnership Act, 2008; co-operative societies law.
+- Story: Kuttalam and Porunai Bank, Tenkasi: Sankari, Marimuthu, Zakira, Thenmozhi, a sign painter. Case: Sigur Bank, Masinagudi: Rosamma, Akbar.
+- Greeting / goodbye: fresh for C01.
+===
+## Opening
+What shall I paint on the board, madam? The sign painter stands in the yard with a wet brush, and Sankari does not know the answer. || JAIIB Accounting & Financial Management for Bankers · Module C · May / June 2027 · Rules as on 31 December 2026
+A shop in Chennai has ordered ten times as many jars. For that she needs money, people, perhaps partners. And so it matters for the first time, what is she? A person, a firm, a company? || SANKARI's order: 10 times as large → which FORM of business?
+For a bank this is the first question on every loan form. Who owes us the money, and how far can we reach? || the bank asks: WHO owes, and HOW FAR?
+The painter has seven boards with him. We look at them one by one, and each time we ask three things. How many people? Who pays the debts? And is the business a person of its own before the law? || each form: 1 how MANY? 2 who PAYS the debts? 3 a separate LEGAL PERSON?
+## The board of one
+Sankari Pickles. That is what hangs here today. One owner, no partner. A sole proprietorship, also called a sole trader. || 1. SOLE PROPRIETORSHIP (sole trader)
+The shop and she are one person. If the shop cannot pay, her house and her gold must pay. Unlimited liability. || no separate LEGAL PERSON · liability UNLIMITED
+A trick of the paper is a list with a sole banker in it. Does this form of business exist? || "SOLE BANKER": a form of business? || 6
+No. A sole trader does, a sole banker does not. || NO: SOLE TRADER exists, SOLE BANKER does not
+Next to it is the family's board. A Hindu undivided family can run a business too. Nobody signs a contract for it, you are born into it. Hindu law governs it. || 2. HINDU UNDIVIDED FAMILY (HUF): by HINDU LAW, not by contract
+The oldest leads it, the karta. He answers with everything that he has. The others, the coparceners, only with their share in the family business. || KARTA: UNLIMITED liability · COPARCENERS: limited to their SHARE
+In the family business, whose own house is in danger? || HUF debts: whose PRIVATE property? || 6
+The house of the karta. || the KARTA's
+## The board of two
+Sankari and Brother, reads Marimuthu, and he likes it. A partnership. || 3. PARTNERSHIP: Act of 1932
+The act says, persons have agreed to share the profits of a business, and it is run by all, or by one of them for all. || AGREED to SHARE PROFITS of a business carried on by ALL, or any of them ACTING FOR ALL
+Remember the last three words, acting for all. That is the real test of a partner. A manager may get a part of the profit too, and he is still no partner. || the true test: MUTUAL AGENCY, not only a share of profit
+And the debts? Each partner owes them together with the others, and each one owes them alone. Jointly and severally. || liability: JOINT and SEVERAL, UNLIMITED
+So the bank can take the whole amount from one single partner. Marimuthu puts the board down again. || the bank may claim ALL from ONE partner
+At most fifty people may be partners. In the act you find one hundred, but the rule has fixed fifty. || maximum: 50 partners (Rule 10; the Act's ceiling: 100)
+Who registers such a firm? Not a ministry in Delhi. The registrar of firms of the state. || registered with: REGISTRAR OF FIRMS (STATE Government)
+Can a bank take the whole debt of the firm from one partner? || one partner: liable for the WHOLE debt? || 6
+Yes. Jointly and severally. || YES: JOINT and SEVERAL
+And how many partners may there be at most? || PARTNERSHIP: maximum? || 6
+Fifty. || 50
+## The board that ends in LLP
+Then somebody had a good idea. Why not a partnership, in which nobody loses his house? Limited liability partnership. || 4. LIMITED LIABILITY PARTNERSHIP (LLP): Act of 2008
+It is a person of its own, a body corporate. If a partner dies or leaves, it lives on. Perpetual succession. || BODY CORPORATE · separate LEGAL PERSON · PERPETUAL SUCCESSION
+At least two partners, and no upper limit. || minimum 2 partners · NO maximum
+Two of them are designated, they answer to the law. Both are human beings, and at least one lives in India. || 2 DESIGNATED PARTNERS, individuals, 1 RESIDENT in India
+Resident means here, one hundred and twenty days in the financial year. The old number was one hundred and eighty-two. || resident = at least 120 DAYS in the financial year (old: 182)
+What if one partner goes and only one is left? For six months nothing happens. After that he pays himself for the new debts, if he knows that he is alone. || only ONE partner left for more than 6 MONTHS → personally liable for debts after that
+And the registration? This time it is the registrar of the central ministry, corporate affairs. || registered with: REGISTRAR under the MINISTRY OF CORPORATE AFFAIRS
+A firm, and an LLP. Who registers the firm, who the LLP? || PARTNERSHIP FIRM ↔ LLP: registered with? || 9
+The firm, the registrar of firms of the state. The LLP, the registrar under the Ministry of Corporate Affairs. || FIRM → REGISTRAR OF FIRMS (state) · LLP → REGISTRAR, MCA
+How many partners may an LLP have at most? || LLP: maximum? || 6
+There is no limit. || NO LIMIT
+## The boards that end in Limited
+Now the painter needs more paint, for the names get longer. A company. It is always a person of its own, and the owners lose only what their shares cost. || 5. COMPANY: separate LEGAL PERSON · liability LIMITED to the shares
+A private company needs two members, and may have two hundred. It does not sell its shares to the public, and one cannot sell them on freely. || PRIVATE: 2 to 200 members · share transfer RESTRICTED · no offer to the PUBLIC
+A public company needs seven, and has no limit. || PUBLIC: minimum 7 · NO maximum
+And beware. If a public company owns a private one, the law treats the small one as public too. || subsidiary of a PUBLIC company = deemed PUBLIC
+Can Sankari have a company all by herself? || a company with ONE member? || 6
+Yes. A one person company. In law it is a private company. || 6. ONE PERSON COMPANY (OPC) = a PRIVATE company
+Somebody must stand ready if she dies, so she names a person in writing, a nominee, and that person agrees. || NOMINEE with written consent
+Isn't that the same as her shop today? No. Her shop is Sankari herself. The one person company is somebody else, even if she alone owns it. || OPC ≠ SOLE PROPRIETORSHIP: the OPC is a separate legal person
+How many members does a public company need at least? || PUBLIC COMPANY: minimum members? || 6
+Seven. || 7
+And a private one, at most? || PRIVATE COMPANY: maximum members? || 6
+Two hundred. || 200
+## The board of the many
+The last board is for the women who peel the garlic. They could found a cooperative society. || 7. CO-OPERATIVE SOCIETY
+Ten adults at least. They do not work for the highest profit, but for each other. || at least 10 ADULTS · for MUTUAL BENEFIT
+In a company, who has more shares has more votes. Here every head has one vote, rich or poor. || ONE MEMBER, ONE VOTE
+Once it is registered, it is a legal person, and the liability is limited. || registered: separate LEGAL PERSON · limited liability
+A member owns half of the capital of the society. How many votes does she have? || member with HALF the capital: how many votes? || 6
+One. || 1
+Now put the seven boards in two rows. Which three are not persons of their own? || which THREE have NO separate legal personality? || 10
+The sole proprietorship, the family business and the partnership firm. || SOLE PROPRIETORSHIP · HUF · PARTNERSHIP FIRM
+## When does a business live long?
+Sankari listens, and then she asks something that is on no board. Which of them lives longest? || which business LASTS?
+That does not depend on the name. Her money has a price, the interest of the bank, and what she herself wants for her savings. Cost of capital. || COST OF CAPITAL: the price of all the money in the business
+If the business earns more than this price, it lives. If it earns less, it eats itself up, slowly, even if there is a profit on paper. || survives in the long run: RETURN > COST OF CAPITAL
+The money costs twelve per cent, and the business earns ten. Can it last? || cost 12% · return 10%: can it LAST? || 7
+No. Not in the long run. || NO
+## Masinagudi, Sigur Bank
+Now let us test you at the edge of the forest, where an elephant sometimes blocks the road. At Sigur Bank in Masinagudi, Rosamma checks loan forms, and Akbar reads them out. || Sigur Bank, Masinagudi
+A homestay belongs to three brothers in partnership. Two have gone abroad. The loan is not paid. || PARTNERSHIP of 3 brothers · 2 abroad · loan not paid
+How much may the bank ask of the third brother? || from the 3rd brother: how much? || 7
+The whole loan. || ALL
+Sixty friends want to found a partnership for a resort. || 60 friends, PARTNERSHIP
+Can they? || Allowed? || 7
+No. Fifty is the limit. They can take an LLP. || NO: maximum 50 → LLP
+A guide has a one person company, and it goes bankrupt. Is his own house in danger? || OPC bankrupt: the owner's HOUSE? || 7
+No. The company is a person of its own. || NO: separate legal person
+Honey collectors found a society with eight adults. || CO-OPERATIVE with 8 adults
+Enough? || Enough? || 6
+No. At least ten. || NO: 10
+## Five questions, the way the paper asks them
+The paint is drying, and we use the time. First. Which one is not a form of business, a firm, an LLP, a sole banker, a private company? || 1. Firm · LLP · SOLE BANKER · private company: which is NOT a form? || 7
+The sole banker. || SOLE BANKER
+Second. Who manages the business of a Hindu undivided family? || 2. HUF: who MANAGES it? || 6
+The karta. || KARTA
+Third. With whom is an LLP registered? || 3. LLP: registered with? || 7
+With the registrar under the Ministry of Corporate Affairs. || REGISTRAR, MINISTRY OF CORPORATE AFFAIRS
+Fourth. How does a cooperative society vote? || 4. CO-OPERATIVE: voting? || 6
+One member, one vote. || ONE MEMBER, ONE VOTE
+Fifth. When can a business last in the long run? || 5. A business LASTS when? || 7
+When its return is higher than its cost of capital. || RETURN > COST OF CAPITAL
+## From memory
+Look at the seven boards once more, with half-closed eyes. || M: NOT separate persons: SOLE TRADER · HUF (karta unlimited) · PARTNERSHIP (max 50, joint and several, state registrar) → SEPARATE persons: LLP (min 2, no max, 120 days, MCA) · PRIVATE 2 to 200 · PUBLIC from 7 · OPC (nominee) · CO-OPERATIVE (10 adults, one vote each) → lasts: return > cost of capital
+Partnership at most, private company at most, public company at least, cooperative at least. What are the four numbers? || PARTNERSHIP max · PRIVATE max · PUBLIC min · CO-OPERATIVE min? || 13
+Fifty, two hundred, seven, ten. || 50 · 200 · 7 · 10
+And what is the real test of a partnership? || true test of a PARTNERSHIP? || 7
+That each one acts for all. Mutual agency. || MUTUAL AGENCY
+Leave the old board, says Sankari at last. First I want to know whether this order is worth it. || first: is the ORDER worth it?
+The painter shrugs and washes his brush. That, says Zakira, is a question of four decisions. || next: the FOUR DECISIONS of finance

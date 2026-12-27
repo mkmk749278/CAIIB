@@ -202,200 +202,216 @@ N045 · The map is made of layers from satellites, like glass plates on top of e
 
 > 1 C: "GIS map, built by BISAG-N"
 
-N046 · And who keeps the sixteen together? Not the road ministry, and not NITI Aayog. It is the department for industry, the same one that recognises startups. DPIIT.
+N046 · Gati Shakti began in October twenty twenty-one, and seven engines pull it. Roads, railways, airports and ports are four. Then mass transport, waterways, and the storehouses of logistics.
+
+> 1 C: "PM GATI SHAKTI: 13 OCTOBER 2021 · 7 ENGINES: ROADS · RAILWAYS · AIRPORTS · PORTS · MASS TRANSPORT · WATERWAYS · LOGISTICS"
+
+N047 · And who keeps the sixteen together? Not the road ministry, and not NITI Aayog. It is the department for industry, the same one that recognises startups. DPIIT.
 
 > 1 C: "Coordinated by DPIIT, Ministry of Commerce and Industry"
 
-N047 · A colleague says, GatiShakti is a programme of the road ministry for new highways. Which two mistakes has he made?
+N048 · A colleague says, GatiShakti is a programme of the road ministry for new highways. Which two mistakes has he made?
 
 > 1 C: ""The road ministry's programme for highways": two mistakes?" · H: 9 s
 
-N048 · It is coordinated by DPIIT. And it is not only for highways, it is a common plan of sixteen ministries.
+N049 · It is coordinated by DPIIT. And it is not only for highways, it is a common plan of sixteen ministries.
 
 > 1 C: "DPIIT · 16 ministries, all kinds of infrastructure"
 
 ## The tower
 
-N049 · Next, the tower with the red lamp. Many people here are afraid of it. They say, it sends out rays.
+N050 · Next, the tower with the red lamp. Many people here are afraid of it. They say, it sends out rays.
 
 > 1 C: "Is the tower dangerous?"
 
-N050 · For them the telecom department has a website. You type in your place, and you see each tower, and if its radiation is within the limit. Tarang Sanchar. Tarang is a wave.
+N051 · For them the telecom department has a website. You type in your place, and you see each tower, and if its radiation is within the limit. Tarang Sanchar. Tarang is a wave.
 
 > 1 C: "TARANG SANCHAR: portal of the DEPARTMENT OF TELECOMMUNICATIONS · towers and EMF radiation"
 
-N051 · In this field there are three more things to know. Foreigners may own a telephone company completely, without asking the government first.
+N052 · In this field there are three more things to know. Foreigners may own a telephone company completely, without asking the government first.
 
 > 1 C: "Telecom: 100% FOREIGN DIRECT INVESTMENT, automatic route"
 
-N052 · There is PM-WANI, public wireless internet from small shops. And there is BharatNet, a glass fibre cable to the village councils.
+N053 · There is PM-WANI, public wireless internet from small shops. And there is BharatNet, a glass fibre cable to the village councils.
 
 > 1 C: "PM-WANI: public Wi-Fi · BHARATNET (earlier NOFN): optical fibre to gram panchayats"
 
-N053 · To the villages, note that. A wrong option says, to the large cities.
+N054 · On these lines run your UPI payments and your mobile bank. Without the cable there is no digital bank in the village.
+
+> 1 C: "telecom → UPI, MOBILE BANKING, e-KYC"
+
+N055 · And factories that build telephone equipment in India get a reward from the state, the PLI scheme.
+
+> 1 C: "PLI scheme for TELECOM"
+
+N056 · To the villages, note that. A wrong option says, to the large cities.
 
 > 1 C: "BharatNet is for VILLAGES, not for metros"
 
-N054 · You live next to a new tower and want to know its radiation. Which portal do you open?
+N057 · You live next to a new tower and want to know its radiation. Which portal do you open?
 
 > 1 C: "The radiation of a tower: which portal?" · H: 6 s
 
-N055 · Tarang Sanchar.
+N058 · Tarang Sanchar.
 
 > 1 C: "TARANG SANCHAR"
 
 ## Where the wires begin
 
-N056 · Last, the wires. Follow them with your eyes, and somewhere at the end you find a power plant. The coal that burns there was made by nature. It is primary energy, and so are oil, gas, sun and wind.
+N059 · Last, the wires. Follow them with your eyes, and somewhere at the end you find a power plant. The coal that burns there was made by nature. It is primary energy, and so are oil, gas, sun and wind.
 
 > 1 C: "PRIMARY ENERGY: coal · oil · gas · sun · wind · water"
 
-N057 · But electricity does not lie in the ground anywhere. You must make it out of something else. So it is secondary energy.
+N060 · But electricity does not lie in the ground anywhere. You must make it out of something else. So it is secondary energy.
 
 > 1 C: "SECONDARY ENERGY: electricity · petrol · hydrogen"
 
-N058 · Coal is gone when it is burnt. The sun comes back tomorrow, so it is renewable. In this field India has become large. In sun power it is third in the world, and in all renewable energy together it is third as well.
+N061 · Coal is gone when it is burnt. The sun comes back tomorrow, so it is renewable. In this field India has become large. In sun power it is third in the world, and in all renewable energy together it is third as well.
 
 > 1 C: "RENEWABLE capacity, India: 3rd in all · 3rd in SOLAR"
 
-N059 · In wind it is fourth. That makes a good trap, because three, three and three would be so easy.
+N062 · In wind it is fourth. That makes a good trap, because three, three and three would be so easy.
 
 > 1 C: "WIND: 4th · old books: solar 5th, all renewables 4th"
 
-N060 · By twenty thirty, five hundred gigawatt are to come from sources that need no coal and no oil. And by twenty seventy, India wants to put no more harmful gas into the air than nature can take out again. That is called net zero.
+N063 · By twenty thirty, five hundred gigawatt are to come from sources that need no coal and no oil. And by twenty seventy, India wants to put no more harmful gas into the air than nature can take out again. That is called net zero.
 
 > 1 C: "500 GW non-fossil by 2030 · NET ZERO by 2070"
 
-N061 · But the sun has one fault. It goes down. While it is dark here, it is noon somewhere else. So why not connect all countries with one cable, and send the sunlight around the world?
+N064 · But the sun has one fault. It goes down. While it is dark here, it is noon somewhere else. So why not connect all countries with one cable, and send the sunlight around the world?
 
 > 1 C: "When it is dark here, it is day somewhere else"
 
-N062 · India proposed that, at the first meeting of the solar alliance. One Sun, One World, One Grid. A grid is a network of power lines.
+N065 · India proposed that, at the first meeting of the solar alliance. One Sun, One World, One Grid. A grid is a network of power lines.
 
 > 1 C: "OSOWOG = ONE SUN ONE WORLD ONE GRID · International Solar Alliance"
 
-N063 · And small things count too. Pannalal has his panels on the roof now. The programme is called PM Surya Ghar. It wants to reach one crore homes, with up to three hundred units a month for free.
+N066 · That was in twenty eighteen. Later Britain joined the idea, with its own plan for green grids.
+
+> 1 C: "proposed 2018 · joined with the UK's GREEN GRIDS INITIATIVE"
+
+N067 · And small things count too. Pannalal has his panels on the roof now. The programme is called PM Surya Ghar. It wants to reach one crore homes, with up to three hundred units a month for free.
 
 > 1 C: "PM SURYA GHAR: 1 crore homes · up to 300 units free a month · subsidy Rs 30,000 to 78,000"
 
-N064 · One statement says that India is third in wind. Another says that electricity is a primary energy. What do you make of the two?
+N068 · One statement says that India is third in wind. Another says that electricity is a primary energy. What do you make of the two?
 
 > 1 C: ""India is 3rd in wind" · "electricity is primary energy"" · H: 9 s
 
-N065 · Both are wrong. In wind India is fourth, and electricity is secondary energy.
+N069 · Both are wrong. In wind India is fourth, and electricity is secondary energy.
 
 > 1 C: "Wind: 4th · electricity: SECONDARY"
 
 ## Jabalpur, Narmada Valley Bank
 
-N066 · Along the river to Jabalpur. At Narmada Valley Bank three files are waiting for Usha, and Salim has sorted them. You have been on the bridge, so you may judge.
+N070 · Along the river to Jabalpur. At Narmada Valley Bank three files are waiting for Usha, and Salim has sorted them. You have been on the bridge, so you may judge.
 
 > 1 C: "Narmada Valley Bank, Jabalpur"
 
-N067 · A chain of hospitals wants two hundred new beds. Salim writes, hard infrastructure, because it is all concrete. What is it?
+N071 · A chain of hospitals wants two hundred new beds. Salim writes, hard infrastructure, because it is all concrete. What is it?
 
 > 1 C: "200 hospital beds: hard infrastructure?" · H: 6 s
 
-N068 · Social infrastructure, the soft kind. It is about what it gives, and not about the concrete.
+N072 · Social infrastructure, the soft kind. It is about what it gives, and not about the concrete.
 
 > 1 C: "SOFT (social)"
 
-N069 · A pension fund wants to put money into a toll road that has been running for ten years. Salim writes, not allowed. Is he right?
+N073 · A pension fund wants to put money into a toll road that has been running for ten years. Salim writes, not allowed. Is he right?
 
 > 1 C: "A pension fund and a toll road: not allowed?" · H: 6 s
 
-N070 · No. It is allowed, and wanted. Its money is long, and so is the road.
+N074 · No. It is allowed, and wanted. Its money is long, and so is the road.
 
 > 1 C: "Allowed and encouraged"
 
-N071 · And this same road, is it greenfield or brownfield?
+N075 · And this same road, is it greenfield or brownfield?
 
 > 1 C: "A road in use for ten years?" · H: 6 s
 
-N072 · Brownfield.
+N076 · Brownfield.
 
 > 1 C: "BROWNFIELD"
 
-N073 · The last one. The toll is so low that the company gets a fixed amount from the government each year. Which model is that?
+N077 · The last one. The toll is so low that the company gets a fixed amount from the government each year. Which model is that?
 
 > 1 C: "A fixed amount each year from the government: which model?" · H: 6 s
 
-N074 · The hybrid annuity model.
+N078 · The hybrid annuity model.
 
 > 1 C: "HAM"
 
 ## Five questions, the way the paper asks them
 
-N075 · Five for you, as the paper prints them. First. Heavy investment at the start, a long gestation period, economies of scale, externalities. Which of these belong to infrastructure?
+N079 · Five for you, as the paper prints them. First. Heavy investment at the start, a long gestation period, economies of scale, externalities. Which of these belong to infrastructure?
 
 > 1 C: "1. Which are traits of infrastructure?" · H: 8 s
 
-N076 · All four.
+N080 · All four.
 
 > 1 C: "ALL FOUR"
 
-N077 · Second. Irrigation, telecommunication, railways, manufacturing. Which one is not infrastructure?
+N081 · Second. Irrigation, telecommunication, railways, manufacturing. Which one is not infrastructure?
 
 > 1 C: "2. Which is NOT infrastructure?" · H: 6 s
 
-N078 · Manufacturing.
+N082 · Manufacturing.
 
 > 1 C: "MANUFACTURING"
 
-N079 · Third. How many ministries did PM GatiShakti bring together at its launch, and which department coordinates it?
+N083 · Third. How many ministries did PM GatiShakti bring together at its launch, and which department coordinates it?
 
 > 1 C: "3. GatiShakti: how many ministries, which coordinator?" · H: 8 s
 
-N080 · Sixteen, and DPIIT.
+N084 · Sixteen, and DPIIT.
 
 > 1 C: "16 · DPIIT"
 
-N081 · Fourth. What is India's place in the world in solar power?
+N085 · Fourth. What is India's place in the world in solar power?
 
 > 1 C: "4. Solar power: India's rank?" · H: 6 s
 
-N082 · Third. If you had fifth, that was some years ago.
+N086 · Third. If you had fifth, that was some years ago.
 
 > 1 C: "3rd (old: 5th)"
 
-N083 · Fifth. What is the purpose of One Sun, One World, One Grid?
+N087 · Fifth. What is the purpose of One Sun, One World, One Grid?
 
 > 1 C: "5. The purpose of OSOWOG?" · H: 7 s
 
-N084 · To connect the solar power of many countries across their borders.
+N088 · To connect the solar power of many countries across their borders.
 
 > 1 C: "Cross-border solar grid"
 
 ## From memory
 
-N085 · Go up on the bridge once more in your mind, and turn around slowly. Which things do you see that are hard, and which one is soft?
+N089 · Go up on the bridge once more in your mind, and turn around slowly. Which things do you see that are hard, and which one is soft?
 
 > 1 M: THE BRIDGE → HARD: transport, power, telecom, irrigation · SOFT: health, education · GREEN → TRAITS: much money, long wait, scale, spillover → WHO PAYS: budget, NaBFID, pension funds, PPP (BOT, HAM) → GREENFIELD / BROWNFIELD · NIP builds, NMP earns → GATISHAKTI: 2021, 16 ministries, DPIIT → ENERGY: solar 3rd, wind 4th, 500 GW 2030, net zero 2070 · H: 10 s
 
-N086 · Rails, road, wires and tower are hard. The hospital is soft.
+N090 · Rails, road, wires and tower are hard. The hospital is soft.
 
 > 1 C: "Hard: rails, road, wires, tower · Soft: hospital"
 
-N087 · What does gestation period mean?
+N091 · What does gestation period mean?
 
 > 1 C: "Gestation period?" · H: 6 s
 
-N088 · The time until a project begins to earn.
+N092 · The time until a project begins to earn.
 
 > 1 C: "The wait until it earns"
 
-N089 · And what does the State do in monetisation, sell the road?
+N093 · And what does the State do in monetisation, sell the road?
 
 > 1 C: "Monetisation: does the State sell the road?" · H: 6 s
 
-N090 · No. It gives away the income of some years, and keeps the road.
+N094 · No. It gives away the income of some years, and keeps the road.
 
 > 1 C: "It keeps the road"
 
-N091 · Listen, there is a train coming in, a long one, with containers. They have come from a harbour, and they will go on by lorry. GatiShakti has seven engines that must pull together. How many of them can you count from this bridge?
+N095 · Listen, there is a train coming in, a long one, with containers. They have come from a harbour, and they will go on by lorry. GatiShakti has seven engines that must pull together. How many of them can you count from this bridge?
 
 > 1 C: "Seven engines of GatiShakti: how many can you see from here?"
 
-N092 · And now forty-two steps down. Deshraj says, going down is infrastructure too.
+N096 · And now forty-two steps down. Deshraj says, going down is infrastructure too.
 
 > 1 C: "Forty-two steps down"

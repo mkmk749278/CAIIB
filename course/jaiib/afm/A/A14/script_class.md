@@ -204,7 +204,7 @@ N046 · Who makes it? Not the bank. The one who has the account.
 
 > 1 C: "Made by the ACCOUNT HOLDER, not by the bank"
 
-N047 · It is not an account, and no debit or credit entry is passed in it. It is simply a statement prepared as on a particular date.
+N047 · It is not an account, not part of the double-entry books, and no debit or credit entry is passed in it. It is simply a statement prepared as on a particular date.
 
 > 1 C: "NOT part of double entry: a memorandum, on ONE date"
 
@@ -212,7 +212,7 @@ N048 · And there is one question you ask at each line: what did the other book 
 
 > 1 C: "For each item: what did the OTHER book do? HIGHER → ADD · LOWER → SUBTRACT"
 
-N049 · Is it required by law? No. But whoever does without it lives dangerously.
+N049 · Is it required by law? No, but skipping it puts your money and controls at real risk.
 
 > 1 C: "NOT required by law"
 
@@ -246,7 +246,7 @@ N056 · No.
 
 ## Kovilpatti, Suruliyar Commercial Bank
 
-N057 · Now let us test your eye with a new pair of books. In Kovilpatti, a maker of peanut sweets has sent both to Suruliyar Commercial Bank. Antony names an item, and Malar says which book is higher.
+N057 · Now let us practice with another business. A peanut-sweets maker in Kovilpatti has brought his books to Suruliyar Commercial Bank, where Antony reads each item and you answer which book is higher along with Malar.
 
 > 1 C: "Suruliyar Commercial Bank, Kovilpatti"
 
@@ -296,7 +296,7 @@ N068 · Its mirror image.
 
 > 1 C: "MIRROR IMAGE"
 
-N069 · Second. Finds differences, helps against fraud, is required by law for each firm. Which one is wrong about reconciliation?
+N069 · Second. It finds differences, it helps prevent fraud, and it is required by law for every firm. Which one is wrong about reconciliation?
 
 > 1 C: "2. Finds differences · helps against fraud · required by law: WRONG?" · H: 9 s
 

@@ -90,258 +90,282 @@ N019 · For her small stall it may do. For a company it is forbidden.
 
 > 1 C: "COMPANY: NOT allowed"
 
-N020 · Does double entry have any limitations? Yes, two. It needs trained people and more books. And it does not find every mistake.
+N020 · How does she find her profit then? She compares her capital at the end with her capital at the beginning, in a statement of affairs.
+
+> 1 C: "SINGLE ENTRY: profit = closing capital − opening capital, from a STATEMENT OF AFFAIRS"
+
+N021 · Does double entry have any limitations? Yes, two. It needs trained people and more books. And it does not find every mistake.
 
 > 1 C: "DOUBLE ENTRY, weak points: more COST and work · does NOT find every error"
 
-N021 · If a deal is forgotten completely, both pans are empty, and the scale hangs straight.
+N022 · If the same wrong amount stands on both sides, or if a machine is written as repairs, both sides are equal all the same.
+
+> 1 C: "NOT found: same wrong amount on both sides · ERRORS OF PRINCIPLE · COMPENSATING errors"
+
+N023 · If a deal is forgotten completely, both pans are empty, and the scale hangs straight.
 
 > 1 C: "A deal FORGOTTEN on both sides: still balances"
 
-N022 · Which accounts does single entry leave out, the personal ones, or those for things and costs?
+N024 · Which accounts does single entry leave out, the personal ones, or those for things and costs?
 
 > 1 C: "Single entry leaves out?" · H: 8 s
 
-N023 · Those for things and costs.
+N025 · Those for things and costs.
 
 > 1 C: "THINGS (real) and COSTS (nominal)"
 
-N024 · Can you make a trial balance from it?
+N026 · Can you make a trial balance from it?
 
 > 1 C: "Trial balance from single entry?" · H: 6 s
 
-N025 · No.
+N027 · No.
 
 > 1 C: "NO"
 
 ## When may I write a gain?
 
-N026 · Now the ideas about the right moment. Muthammal bought tomatoes at twenty rupees a kilo. She hears that tomorrow they will cost forty. May she write the gain today?
+N028 · Now the ideas about the right moment. Muthammal bought tomatoes at twenty rupees a kilo. She hears that tomorrow they will cost forty. May she write the gain today?
 
 > 1 C: "Bought at 20, tomorrow perhaps 40: a gain today?"
 
-N027 · No, only when she has sold them. But if she hears that they will rot, she writes the loss at once. That is prudence, also called conservatism.
+N029 · No, only when she has sold them. But if she hears that they will rot, she writes the loss at once. That is prudence, also called conservatism.
 
 > 1 C: "PRUDENCE (CONSERVATISM): NO gain before it is REAL · losses AT ONCE"
 
-N028 · The exam gives you cases of this again and again. Stock at the lower of cost and market. Money set aside for customers who may not pay. A reserve for bad days.
+N030 · The exam gives you cases of this again and again. Stock at the lower of cost and market. Money set aside for customers who may not pay. A reserve for bad days.
 
 > 1 C: "STOCK at the lower of cost and NRV · PROVISION for doubtful debts · CONTINGENCY reserve"
 
-N029 · And if partners hold a joint life insurance policy, it is shown at its lower surrender value, what they would get today, rather than the full insured sum.
+N031 · And if partners hold a joint life insurance policy, it is shown at its lower surrender value, what they would get today, rather than the full insured sum.
 
 > 1 C: "JOINT LIFE POLICY at SURRENDER VALUE"
 
-N030 · A loss is likely, but we do not know the exact amount. Do we wait? No, we take the best reasonable estimate.
+N032 · A loss is likely, but we do not know the exact amount. Do we wait? No, we take the best reasonable estimate.
 
 > 1 C: "Amount not sure: BEST ESTIMATE"
 
-N031 · But careful does not mean secret. She may not hide profits on purpose.
+N033 · But careful does not mean secret. She may not hide profits on purpose.
 
 > 1 C: "NO SECRET RESERVES"
 
-N032 · Stock at the lower value, money for doubtful customers, writing a gain that is not yet there. Which one breaks the rule of prudence?
+N034 · Stock at the lower value, money for doubtful customers, writing a gain that is not yet there. Which one breaks the rule of prudence?
 
 > 1 C: "Lower value · doubtful debts · unrealised gain: which BREAKS prudence?" · H: 9 s
 
-N033 · Writing a gain that is not yet there.
+N035 · Writing a gain that is not yet there.
 
 > 1 C: "UNREALISED GAIN"
 
 ## When does the sale count?
 
-N034 · A hotel owner is taking brinjal on trial. If my cook does not like them, he says, I will bring them back within two days. Is it a sale now?
+N036 · A hotel owner is taking brinjal on trial. If my cook does not like them, he says, I will bring them back within two days. Is it a sale now?
 
 > 1 C: "Goods ON APPROVAL"
 
-N035 · Not yet. It is a sale when he says yes, or when the two days are over.
+N037 · Not yet. It is a sale when he says yes, or when the two days are over.
 
 > 1 C: "SALE ON APPROVAL: when ACCEPTED, or when the RETURN TIME is over"
 
-N036 · The idea is called realisation. The work must be done, or nearly done, before the income counts.
+N038 · The idea is called realisation. The work must be done, or nearly done, before the income counts.
 
 > 1 C: "REALISATION: the earning process is COMPLETE or nearly complete"
 
-N037 · From this come a few cases. Sankari puts ten jars into a friend's shop, and he sells them for her. This is consignment. It counts only when he has sold them.
+N039 · And if a customer pays in advance, the money is a liability, until she has delivered.
+
+> 1 C: "ADVANCE from a customer = LIABILITY"
+
+N040 · From this come a few cases. Sankari puts ten jars into a friend's shop, and he sells them for her. This is consignment. It counts only when he has sold them.
 
 > 1 C: "CONSIGNMENT: when the agent has SOLD to a third person"
 
-N038 · Goods sold on cash on delivery count as revenue only when the cash is collected.
+N041 · Goods sold on cash on delivery count as revenue only when the cash is collected.
 
 > 1 C: "CASH ON DELIVERY: when the CASH is received"
 
-N039 · A software firm gets the money for five years in advance. It writes one fifth each year, as it does the work.
+N042 · A software firm gets the money for five years in advance. It writes one fifth each year, as it does the work.
 
 > 1 C: "5-YEAR SERVICE, paid in advance: 1/5 each year, as the work is done"
 
-N040 · And if a customer goes bankrupt after the sale? Then you do not take the sale back. You make a provision for the loss.
+N043 · And if a customer goes bankrupt after the sale? Then you do not take the sale back. You make a provision for the loss.
 
 > 1 C: "DOUBT AFTER the sale: keep the revenue, make a PROVISION"
 
-N041 · Goods for five lakh go out, with thirty days to return them. When is it revenue?
+N044 · Goods for five lakh go out, with thirty days to return them. When is it revenue?
 
 > 1 C: "Rs 5 lakh, 30 days' right of return: revenue when?" · H: 9 s
 
-N042 · When the thirty days are over, or when he accepts them earlier.
+N045 · When the thirty days are over, or when he accepts them earlier.
 
 > 1 C: "on ACCEPTANCE, or after the 30 DAYS"
 
-N043 · Ten jars lie in a friend's shop on consignment. He has sold four. How many count?
+N046 · Ten jars lie in a friend's shop on consignment. He has sold four. How many count?
 
 > 1 C: "10 on consignment, 4 sold: how many count?" · H: 7 s
 
-N044 · Four.
+N047 · Four.
 
 > 1 C: "4"
 
 ## Cash or promise?
 
-N045 · The last question of the morning. In December Ponnusamy's nephew repaired a computer. He was paid in January. In which month did he earn the money?
+N048 · The last question of the morning. In December Ponnusamy's nephew repaired a computer. He was paid in January. In which month did he earn the money?
 
 > 1 C: "Work in DECEMBER, cash in JANUARY"
 
-N046 · In December. He had the right to the money then. This is accrual.
+N049 · In December. He had the right to the money then. This is accrual.
 
 > 1 C: "ACCRUAL: December, when the RIGHT to the money arises"
 
-N047 · On the cash basis it would be January, when the money came.
+N050 · On the cash basis it would be January, when the money came.
 
 > 1 C: "CASH BASIS: January, when the money COMES"
 
-N048 · On the cash basis there is nothing prepaid and nothing outstanding.
+N051 · On the cash basis there is nothing prepaid and nothing outstanding.
 
 > 1 C: "CASH BASIS: no prepaid, no outstanding items"
 
-N049 · Some doctors mix both. Income when the cash comes, costs when they are owed. This is hybrid, and a company may not do it.
+N052 · With accrual there is. Salary that is due and not yet paid, debit salary, credit outstanding salary. Income that is earned and not yet received, debit accrued income, credit income.
+
+> 1 C: "arrears: Dr SALARY, Cr OUTSTANDING SALARY · Dr ACCRUED INCOME, Cr INCOME"
+
+N053 · So the cost of a year meets the income of the same year. That is the matching concept.
+
+> 1 C: "MATCHING CONCEPT"
+
+N054 · Some doctors mix both. Income when the cash comes, costs when they are owed. This is hybrid, and a company may not do it.
 
 > 1 C: "HYBRID: income on cash, expenses on accrual · NOT for companies"
 
-N050 · Now something for us bankers. On a good loan we count the interest day by day. On a bad loan, an N-P-A, we count it only when the money is really there.
+N055 · Now something for us bankers. On a good loan we count the interest day by day. On a bad loan, an N-P-A, we count it only when the money is really there.
 
 > 1 C: "BANK: good loan = ACCRUAL · NPA = only when RECEIVED"
 
-N051 · And one statement never follows accrual, because it is about cash itself. You know its name, it is the cash flow statement.
+N056 · And what we had counted already, but never received, we take back.
+
+> 1 C: "NPA: unpaid interest already booked = REVERSED"
+
+N057 · And one statement never follows accrual, because it is about cash itself. You know its name, it is the cash flow statement.
 
 > 1 C: "CASH FLOW STATEMENT: NOT on accrual"
 
-N052 · Work done in March, money comes in May. In which month does accrual write the income?
+N058 · Work done in March, money comes in May. In which month does accrual write the income?
 
 > 1 C: "Work in March, money in May: accrual?" · H: 6 s
 
-N053 · In March.
+N059 · In March.
 
 > 1 C: "MARCH"
 
-N054 · How does a bank count the interest on a bad loan?
+N060 · How does a bank count the interest on a bad loan?
 
 > 1 C: "Interest on an NPA: counted when?" · H: 6 s
 
-N055 · Only when it is received.
+N061 · Only when it is received.
 
 > 1 C: "when RECEIVED"
 
 ## Ambasamudram, Karumeniyar Commercial Bank
 
-N056 · Now let us test all this at the river. In Ambasamudram, Yacob at Karumeniyar Commercial Bank reads the books of a furniture maker, and Hema asks.
+N062 · Now let us test all this at the river. In Ambasamudram, Yacob at Karumeniyar Commercial Bank reads the books of a furniture maker, and Hema asks.
 
 > 1 C: "Karumeniyar Commercial Bank, Ambasamudram"
 
-N057 · He bought wood for thirty thousand on credit. Which two things rose?
+N063 · He bought wood for thirty thousand on credit. Which two things rose?
 
 > 1 C: "Wood on credit Rs 30,000: which two rise?" · H: 8 s
 
-N058 · The assets and the liabilities.
+N064 · The assets and the liabilities.
 
 > 1 C: "ASSETS · LIABILITIES"
 
-N059 · He writes a gain, because his teak costs more now. Right?
+N065 · He writes a gain, because his teak costs more now. Right?
 
 > 1 C: "Teak now costs more, he writes a gain: right?" · H: 6 s
 
-N060 · No, he has not sold it.
+N066 · No, he has not sold it.
 
 > 1 C: "NO: PRUDENCE"
 
-N061 · A school has paid sixty thousand for a repair service of three years. How much is income in the first year?
+N067 · A school has paid sixty thousand for a repair service of three years. How much is income in the first year?
 
 > 1 C: "Rs 60,000 for 3 years of service: income in year 1?" · H: 10 s
 
-N062 · Twenty thousand.
+N068 · Twenty thousand.
 
 > 1 C: "Rs 20,000"
 
-N063 · He owns goods and tools worth nine lakh, and his own capital is four lakh. How much does he owe others?
+N069 · He owns goods and tools worth nine lakh, and his own capital is four lakh. How much does he owe others?
 
 > 1 C: "Assets 9 lakh · capital 4 lakh: liabilities?" · H: 9 s
 
-N064 · Five lakh.
+N070 · Five lakh.
 
 > 1 C: "Rs 5 LAKH"
 
 ## Five questions, the way the paper asks them
 
-N065 · Muthammal has a short break, so let us run through five quick questions. First. Every transaction has two equal sides, a debit and a credit of the same size. Under which concept?
+N071 · Muthammal has a short break, so let us run through five quick questions. First. Every transaction has two equal sides, a debit and a credit of the same size. Under which concept?
 
 > 1 C: "1. Every debit has an equal credit: which concept?" · H: 7 s
 
-N066 · Dual aspect.
+N072 · Dual aspect.
 
 > 1 C: "DUAL ASPECT"
 
-N067 · Second. Which statement is not made on the accrual basis? Balance sheet, profit and loss account, or cash flow statement?
+N073 · Second. Which statement is not made on the accrual basis? Balance sheet, profit and loss account, or cash flow statement?
 
 > 1 C: "2. NOT on accrual: balance sheet · profit and loss · cash flow?" · H: 8 s
 
-N068 · The cash flow statement.
+N074 · The cash flow statement.
 
 > 1 C: "CASH FLOW STATEMENT"
 
-N069 · Third. Which concept asks whether the money is really earned, so whether the work is done?
+N075 · Third. Which concept asks whether the money is really earned, so whether the work is done?
 
 > 1 C: "3. "Is the earning process complete?" Which concept?" · H: 7 s
 
-N070 · Realisation.
+N076 · Realisation.
 
 > 1 C: "REALISATION"
 
-N071 · Fourth. We make a provision for doubtful debts. Which convention requires this?
+N077 · Fourth. We make a provision for doubtful debts. Which convention requires this?
 
 > 1 C: "4. Provision for doubtful debts: which convention?" · H: 7 s
 
-N072 · Conservatism, or prudence.
+N078 · Conservatism, or prudence.
 
 > 1 C: "CONSERVATISM (PRUDENCE)"
 
-N073 · Fifth. Which idea separates the cash that has come from the right to get it?
+N079 · Fifth. Which idea separates the cash that has come from the right to get it?
 
 > 1 C: "5. Cash received ↔ right to receive: which concept?" · H: 8 s
 
-N074 · Accrual.
+N080 · Accrual.
 
 > 1 C: "ACCRUAL"
 
 ## From memory
 
-N075 · Picture the two pans of the scale once more. What goes on the left side, and what goes on the right side?
+N081 · Picture the two pans of the scale once more. What goes on the left side, and what goes on the right side?
 
 > 1 M: ASSETS = LIABILITIES + CAPITAL · every deal two sides → SINGLE ENTRY: no trial balance → PRUDENCE: losses now, gains when real → REALISATION: approval, consignment, cash on delivery, service by year → ACCRUAL: right to the money · CASH: money itself · NPA on cash · H: 13 s
 
-N076 · Left the assets. Right the liabilities and the capital.
+N082 · Left the assets. Right the liabilities and the capital.
 
 > 1 C: "ASSETS = LIABILITIES + CAPITAL"
 
-N077 · A gain and a loss are both only possible. Which one do you write today?
+N083 · A gain and a loss are both only possible. Which one do you write today?
 
 > 1 C: "Possible gain, possible loss: which one today?" · H: 8 s
 
-N078 · The loss.
+N084 · The loss.
 
 > 1 C: "the LOSS"
 
-N079 · On the way back Thenmozhi carries the brinjal. Now I know that there are two sides, she says. But on which one do I write the brinjal?
+N085 · On the way back Thenmozhi carries the brinjal. Now I know that there are two sides, she says. But on which one do I write the brinjal?
 
 > 1 C: "Which side? DEBIT or CREDIT?"
 
-N080 · For that you must first know what kind of thing you have in your hand. A person, a thing, or a cost. Put the bag on the shady side of the bench.
+N086 · For that you must first know what kind of thing you have in your hand. A person, a thing, or a cost. Put the bag on the shady side of the bench.
 
 > 1 C: "PERSON, THING or COST? next"

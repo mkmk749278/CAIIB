@@ -212,212 +212,216 @@ N048 · Some of them make things that we would otherwise buy from abroad. That i
 
 > 1 C: "IMPORT SUBSTITUTION: made here instead of bought abroad"
 
-N049 · And many owners are the first in their family to have a business at all, women, or people from families that never had land.
+N049 · And because so many of them compete, they keep prices low, at home and in the world market.
+
+> 1 C: "+ COMPETITIVENESS, domestic and global"
+
+N050 · And many owners are the first in their family to have a business at all, women, or people from families that never had land.
 
 > 1 C: "First-generation owners, women, SC / ST entrepreneurs"
 
-N050 · All these points come up in past exams, usually with one that has been turned around. For example, small firms concentrate economic power in a few hands. What do you say to that?
+N051 · All these points come up in past exams, usually with one that has been turned around. For example, small firms concentrate economic power in a few hands. What do you say to that?
 
 > 1 C: ""MSMEs concentrate economic power in a few hands"?" · H: 6 s
 
-N051 · The opposite is true. Many small owners mean that power and money are spread among many people.
+N052 · The opposite is true. Many small owners mean that power and money are spread among many people.
 
 > 1 C: "Wrong: they SPREAD wealth and power"
 
-N052 · And do they need much capital? No. Do they give few jobs? No. Just look at Sarla's kitchen again.
+N053 · And do they need much capital? No. Do they give few jobs? No. Just look at Sarla's kitchen again.
 
 > 1 C: "Little capital, many jobs"
 
-N053 · How large is all this together? Almost a third of the country's GDP, and a little more than a third of everything that factories make.
+N054 · How large is all this together? Almost a third of the country's GDP, and a little more than a third of everything that factories make.
 
 > 1 C: "GDP: 31.1% · manufacturing output: 35.4% (Economic Survey 2025-26) · 9.16 crore registered units (August 2026)"
 
 ## What makes their life hard
 
-N054 · Then why does Phool Singh look so tired? Ask him, and he tells you about money that comes too late. A large buyer takes his dal in March and pays in September.
+N055 · Then why does Phool Singh look so tired? Ask him, and he tells you about money that comes too late. A large buyer takes his dal in March and pays in September.
 
 > 1 C: "Problem 1: DELAYED PAYMENTS"
 
-N055 · And until then he needs a loan. But the bank wants papers and security, and a small owner often has neither. So he borrows from a moneylender, at three per cent a month.
+N056 · And until then he needs a loan. But the bank wants papers and security, and a small owner often has neither. So he borrows from a moneylender, at three per cent a month.
 
 > 1 C: "Problem 2: hard to get FORMAL CREDIT at a fair price"
 
-N056 · His machines are old, so his dal costs more than that of the large mill. And he is too small to buy cheaply in bulk.
+N057 · His machines are old, so his dal costs more than that of the large mill. And he is too small to buy cheaply in bulk.
 
 > 1 C: "Problem 3: old technology · Problem 4: no ECONOMIES OF SCALE"
 
-N057 · And many are not registered anywhere. For the government and for the bank they do not exist.
+N058 · And many are not registered anywhere. For the government and for the bank they do not exist.
 
 > 1 C: "Problem 5: INFORMAL, not registered"
 
-N058 · On one of these problems a bank can help right away. For a micro or small business, a bank cannot ask for collateral security if the loan is twenty lakh rupees or less.
+N059 · On one of these problems a bank can help right away. For a micro or small business, a bank cannot ask for collateral security if the loan is twenty lakh rupees or less.
 
 > 1 C: "Loans up to Rs 20 LAKH to micro and small enterprises: NO COLLATERAL"
 
-N059 · It was ten lakh before. The other ways to help, guarantees, a register, a place to sell unpaid bills, come in our next class.
+N060 · It was ten lakh before. The other ways to help, guarantees, a register, a place to sell unpaid bills, come in our next class.
 
 > 1 C: "Old limit: Rs 10 lakh"
 
-N060 · Sarla wants eighteen lakh rupees for a larger kitchen. A young officer asks her for the papers of her house as security. May he?
+N061 · Sarla wants eighteen lakh rupees for a larger kitchen. A young officer asks her for the papers of her house as security. May he?
 
 > 1 C: "Sarla: Rs 18 lakh. May the bank ask for her house?" · H: 6 s
 
-N061 · No. Up to twenty lakh, the bank may not take security from a small business.
+N062 · No. Up to twenty lakh, the bank may not take security from a small business.
 
 > 1 C: "No collateral up to Rs 20 lakh"
 
 ## The spring of twenty twenty
 
-N062 · A small business has no savings for a bad month. And then came a bad year. In March twenty twenty all of them had to close within one night. Phool Singh still paid his four workers, from his own pocket, until the pocket was empty.
+N063 · A small business has no savings for a bad month. And then came a bad year. In March twenty twenty all of them had to close within one night. Phool Singh still paid his four workers, from his own pocket, until the pocket was empty.
 
 > 1 C: "March 2020: everything closes"
 
-N063 · In May the government answered with a large programme. Atmanirbhar Bharat. It means a self-reliant India.
+N064 · In May the government answered with a large programme. Atmanirbhar Bharat. It means a self-reliant India.
 
 > 1 C: "May 2020: ATMANIRBHAR BHARAT = self-reliant India"
 
-N064 · Twenty lakh crore rupees, almost a tenth of the whole GDP. But this was not all money from the budget. A large part of it was money that RBI made available for lending.
+N065 · Twenty lakh crore rupees, almost a tenth of the whole GDP. But this was not all money from the budget. A large part of it was money that RBI made available for lending.
 
 > 1 C: "Rs 20 LAKH CRORE, almost 10% of GDP · includes RBI's liquidity measures"
 
-N065 · The Prime Minister said that it stands on five pillars. The first three are a strong economy, good infrastructure, and a system that works with modern technology.
+N066 · The Prime Minister said that it stands on five pillars. The first three are a strong economy, good infrastructure, and a system that works with modern technology.
 
 > 1 C: "5 PILLARS: ECONOMY · INFRASTRUCTURE · SYSTEM ..."
 
-N066 · The other two are about people. Our young population, called vibrant demography. And demand, because these people also buy things.
+N067 · The other two are about people. Our young population, called vibrant demography. And demand, because these people also buy things.
 
 > 1 C: "... VIBRANT DEMOGRAPHY · DEMAND"
 
-N067 · And it promised reforms in four things that all begin with the letter L. Land, labour, liquidity and laws. Liquidity simply means ready money.
+N068 · And it promised reforms in four things that all begin with the letter L. Land, labour, liquidity and laws. Liquidity simply means ready money.
 
 > 1 C: "4 REFORM AREAS, the four Ls: LAND · LABOUR · LIQUIDITY · LAWS"
 
-N068 · For small firms there was also something new, the Self Reliant India Fund. It does not lend. It buys a share in the business. If the business does well, the fund earns with it, and if not, nobody has to pay back.
+N069 · For small firms there was also something new, the Self Reliant India Fund. It does not lend. It buys a share in the business. If the business does well, the fund earns with it, and if not, nobody has to pay back.
 
 > 1 C: "SELF-RELIANT INDIA (SRI) FUND: EQUITY for MSMEs, not a loan"
 
-N069 · Fifty thousand crore rupees in all. The government gave ten thousand, and private funds bring the rest.
+N070 · Fifty thousand crore rupees in all. The government gave ten thousand, and private funds bring the rest.
 
 > 1 C: "Rs 50,000 crore = Rs 10,000 crore government + Rs 40,000 crore through private funds"
 
-N070 · A paper mixes the two lists. Economy, liquidity, demand, system. Which of the four is not one of the five pillars?
+N071 · A paper mixes the two lists. Economy, liquidity, demand, system. Which of the four is not one of the five pillars?
 
 > 1 C: "Economy · liquidity · demand · system: which is NOT a pillar?" · H: 8 s
 
-N071 · Liquidity. That is one of the four Ls.
+N072 · Liquidity. That is one of the four Ls.
 
 > 1 C: "LIQUIDITY = one of the 4 Ls"
 
 ## Ahmednagar, Pravara Bank
 
-N072 · Now let's test the new chart with four customers. Take it with you to Ahmednagar, in Maharashtra, where at Pravara Bank Nilofer has sorted four files and Digambar asks you to check them.
+N073 · Now let's test the new chart with four customers. Take it with you to Ahmednagar, in Maharashtra, where at Pravara Bank Nilofer has sorted four files and Digambar asks you to check them.
 
 > 1 C: "Pravara Bank, Ahmednagar: four customers"
 
-N073 · A maker of plastic chairs. Machines for two crore, sales of nine crore. She writes, small. What is right?
+N074 · A maker of plastic chairs. Machines for two crore, sales of nine crore. She writes, small. What is right?
 
 > 1 C: "Machines Rs 2 crore · sales Rs 9 crore" · H: 8 s
 
-N074 · Micro. Under the old chart it would have been small.
+N075 · Micro. Under the old chart it would have been small.
 
 > 1 C: "2 ≤ 2.5 · 9 ≤ 10 → MICRO"
 
-N075 · A company that repairs lifts. Machines for thirty crore, sales of eighty crore. Which size is it?
+N076 · A company that repairs lifts. Machines for thirty crore, sales of eighty crore. Which size is it?
 
 > 1 C: "Machines Rs 30 crore · sales Rs 80 crore" · H: 8 s
 
-N076 · Medium. The sales would fit into small, but the machines are above twenty-five crore.
+N077 · Medium. The sales would fit into small, but the machines are above twenty-five crore.
 
 > 1 C: "30 > 25 → MEDIUM"
 
-N077 · A weaver with machines for one crore. He sells cloth for twelve crore, and four crore of this goes to Dubai. Which size is he?
+N078 · A weaver with machines for one crore. He sells cloth for twelve crore, and four crore of this goes to Dubai. Which size is he?
 
 > 1 C: "Machines 1 crore · sales 12 crore, of which exports 4 crore" · H: 12 s
 
-N078 · Micro. Without the exports he has eight crore, and that is below ten.
+N079 · Micro. Without the exports he has eight crore, and that is below ten.
 
 > 1 C: "12 − 4 = 8 ≤ 10 → MICRO"
 
-N079 · And the last one is a medicine shop. Nilofer writes, no MSME, because he only sells. For the priority sector, is that right?
+N080 · And the last one is a medicine shop. Nilofer writes, no MSME, because he only sells. For the priority sector, is that right?
 
 > 1 C: "A medicine shop, for PSL: MSME or not?" · H: 6 s
 
-N080 · No. For priority lending, traders do count.
+N081 · No. For priority lending, traders do count.
 
 > 1 C: "Retail trade = MSME for PSL"
 
 ## Five questions, the way the paper asks them
 
-N081 · And here is how the paper itself asks it. First. A micro enterprise. How high may the turnover be?
+N082 · And here is how the paper itself asks it. First. A micro enterprise. How high may the turnover be?
 
 > 1 C: "1. Micro: turnover limit?" · H: 6 s
 
-N082 · Ten crore rupees. If you had five in your mind, that was the old chart.
+N083 · Ten crore rupees. If you had five in your mind, that was the old chart.
 
 > 1 C: "Rs 10 CRORE"
 
-N083 · Second. Which law defines micro, small and medium enterprises?
+N084 · Second. Which law defines micro, small and medium enterprises?
 
 > 1 C: "2. Which law?" · H: 6 s
 
-N084 · The MSMED Act of two thousand and six.
+N085 · The MSMED Act of two thousand and six.
 
 > 1 C: "MSMED ACT, 2006"
 
-N085 · Third. In which year did the present limits begin, and how many times larger are the limits for machines than before?
+N086 · Third. In which year did the present limits begin, and how many times larger are the limits for machines than before?
 
 > 1 C: "3. Since when, and times how much?" · H: 8 s
 
-N086 · Twenty twenty-five, and by two and a half.
+N087 · Twenty twenty-five, and by two and a half.
 
 > 1 C: "1 April 2025 · investment × 2.5"
 
-N087 · Fourth. Export earnings, few jobs, little capital, import substitution. Which of these does not describe the MSMEs?
+N088 · Fourth. Export earnings, few jobs, little capital, import substitution. Which of these does not describe the MSMEs?
 
 > 1 C: "4. Which does NOT describe MSMEs?" · H: 7 s
 
-N088 · Few jobs. They give more work than anyone except farming.
+N089 · Few jobs. They give more work than anyone except farming.
 
 > 1 C: ""Few jobs" is wrong"
 
-N089 · Fifth. What are the four Ls of Atmanirbhar Bharat from twenty twenty?
+N090 · Fifth. What are the four Ls of Atmanirbhar Bharat from twenty twenty?
 
 > 1 C: "5. The four Ls?" · H: 9 s
 
-N090 · Land, labour, liquidity and laws.
+N091 · Land, labour, liquidity and laws.
 
 > 1 C: "LAND · LABOUR · LIQUIDITY · LAWS"
 
 ## From memory
 
-N091 · Now hang up the new chart without looking. Micro, small, medium. Say the limit for the machines each time.
+N092 · Now hang up the new chart without looking. Micro, small, medium. Say the limit for the machines each time.
 
 > 1 M: MSME → TWO TESTS: investment · turnover → MICRO 2.5 / 10 → SMALL 25 / 100 → MEDIUM 125 / 500 (crore, since 1 April 2025) → cross one = move up · exports out → TRADERS: only for PSL → WHY: jobs, little capital, exports, balance → HARD: late payment, credit → 2020: ATMANIRBHAR, 5 pillars, 4 Ls, SRI Fund · H: 12 s
 
-N092 · Two and a half, twenty-five, and a hundred and twenty-five crore.
+N093 · Two and a half, twenty-five, and a hundred and twenty-five crore.
 
 > 1 C: "Rs 2.5 · 25 · 125 crore"
 
-N093 · What do we call a small firm that makes parts for a large factory?
+N094 · What do we call a small firm that makes parts for a large factory?
 
 > 1 C: "A supplier of parts to a large factory?" · H: 6 s
 
-N094 · An ancillary unit.
+N095 · An ancillary unit.
 
 > 1 C: "ANCILLARY UNIT"
 
-N095 · And the fund of twenty twenty for small firms, does it lend, or does it buy a share?
+N096 · And the fund of twenty twenty for small firms, does it lend, or does it buy a share?
 
 > 1 C: "SRI Fund: lends, or buys a share?" · H: 6 s
 
-N096 · It buys a share.
+N097 · It buys a share.
 
 > 1 C: "EQUITY"
 
-N097 · Something for the way home. Phool Singh sold dal to a large hotel in March, and it is still not paid. Which ways are there to get his money, without waiting and without a quarrel?
+N098 · Something for the way home. Phool Singh sold dal to a large hotel in March, and it is still not paid. Which ways are there to get his money, without waiting and without a quarrel?
 
 > 1 C: "How can he get his money before the buyer pays?"
 
-N098 · He takes a photograph of the new chart, and puts his finger on the word medium. Next year, he says.
+N099 · He takes a photograph of the new chart, and puts his finger on the word medium. Next year, he says.
 
 > 1 C: "Next year, says Phool Singh"

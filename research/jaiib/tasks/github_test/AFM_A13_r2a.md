@@ -50,7 +50,7 @@ That is why you need no other page for cash in the ledger.
 
 There are three sizes. With one column, it has only cash.
 
-With two, cash and bank. Or cash and discount.
+A double-column cash book has two columns: usually cash and bank, or cash and discount.
 
 With three, cash, bank and discount. A column for purchases does not exist in it.
 
@@ -72,7 +72,7 @@ Now let us count. In the morning there were five thousand rupees. During the day
 
 She paid eighteen thousand for goods and wages, and four thousand for a new stove.
 
-Thirty minus twenty-two. So eight thousand must be in the tin.
+That is thirty thousand in, minus twenty-two thousand out, so eight thousand must be in the tin.
 
 Esakkiammal counts, and it is right. The stove is an asset, not an expense, but cash still went out.
 
@@ -100,7 +100,7 @@ It is the same if she takes money out of the bank for the shop.
 
 But if she takes it out for a saree? Then the money never reaches the tin. That is drawings, and it is not contra.
 
-What is an entry called that touches cash and bank at the same time? (pause 6 seconds)
+What is an entry called when money moves between cash and bank in the same book? (pause 6 seconds)
 
 A contra entry.
 
@@ -150,7 +150,7 @@ The owner paid his son's college fees by a cheque from the shop. Contra? (pause 
 
 No, drawings.
 
-And shells that were broken go back to the seller. In which book do they stand? (pause 8 seconds)
+And just to revise last class, shells that were broken go back to the seller. In which book do they stand? (pause 8 seconds)
 
 In the purchases return book.
 
@@ -180,7 +180,7 @@ You write in it day by day, and it has the balance as well.
 
 And what makes an entry a contra entry? (pause 8 seconds)
 
-When cash and bank both move in one deal.
+When money moves between the cash box and the bank account in the same transaction.
 
 Sankari wants to learn more. Tomorrow it will rain, and nobody will come to buy, she says. Bring your journal, and I tell you every deal of this month.
 

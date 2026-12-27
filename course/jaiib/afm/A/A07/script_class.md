@@ -120,11 +120,11 @@ N026 · One hundred and nine.
 
 ## The old numbers: one, seven, sixteen, twenty-one, thirty-eight
 
-N027 · Now that we can read the numbers, we take the older group. Ind A-S one tells how financial statements are presented. It asks for the accrual basis, with one exception, the cash flow.
+N027 · Now that we can read the numbers, we take the older group. Ind A-S one tells how financial statements are presented. It asks for the accrual basis, recording items when earned or owed, with one exception, the cash flow statement.
 
 > 1 C: "Ind AS 1: PRESENTATION OF FINANCIAL STATEMENTS · accrual, EXCEPT cash flow information"
 
-N028 · Ind A-S two is stock, and there LIFO is forbidden as well.
+N028 · Ind A-S two is stock, and there LIFO, meaning last in first out, is forbidden as well.
 
 > 1 C: "Ind AS 2: INVENTORIES · FIFO, weighted average · no LIFO"
 
@@ -136,7 +136,7 @@ N030 · And interest or dividend that it receives goes into investing.
 
 > 1 C: "INTEREST and DIVIDEND RECEIVED = INVESTING"
 
-N031 · Ind A-S sixteen is property, plant and equipment, with depreciation. You see, not ten.
+N031 · Ind A-S sixteen is property, plant and equipment, with depreciation. Notice the number is sixteen, not ten like in A-S.
 
 > 1 C: "Ind AS 16: PROPERTY, PLANT AND EQUIPMENT, depreciation (AS 10)"
 
@@ -182,7 +182,7 @@ N041 · It is dark outside now, and Arul has a small lamp. He writes the numbers
 
 > 1 C: "Eight numbers above 100"
 
-N042 · One hundred and three, business combinations. One hundred and eight, operating segments.
+N042 · First, one hundred and three is for business combinations. Next, one hundred and eight is for operating segments.
 
 > 1 C: "Ind AS 103: BUSINESS COMBINATIONS · Ind AS 108: OPERATING SEGMENTS"
 
@@ -218,7 +218,7 @@ N050 · Stage two, yes, the risk has grown a lot. Now you count for the whole li
 
 > 1 C: "STAGE 2: yes → loss over the WHOLE LIFE"
 
-N051 · Stage three, the loan is already damaged. The whole life again.
+N051 · Stage three, the loan is already damaged, so you count the loss for the whole life again.
 
 > 1 C: "STAGE 3: credit-impaired → WHOLE LIFE"
 

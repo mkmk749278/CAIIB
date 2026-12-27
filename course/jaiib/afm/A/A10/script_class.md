@@ -44,7 +44,7 @@ N008 · So the saree is not a cost. It is a drawing.
 
 > 1 C: "Private use = DRAWINGS"
 
-N009 · Second is the money measurement concept. Her new workshop stands beside the temple and everybody admires the place, yet we write only what the land cost, honour and beauty cannot be written in rupees.
+N009 · Second is the money measurement concept. Her new workshop stands beside the temple and everybody admires the place, yet we write only what the land cost. Honour and beauty cannot be written in rupees.
 
 > 1 C: "MONEY MEASUREMENT: only what can be put in MONEY"
 
@@ -52,7 +52,7 @@ N010 · For the same reason her clever helper is not in the balance sheet.
 
 > 1 C: "Staff, skill, loyalty, prestige: NOT recorded"
 
-N011 · Third. She bought the land for three lakh. The neighbour says, it is worth five. We write three. This is the cost concept.
+N011 · Third, the cost concept. She bought the land for three lakh, and even if the neighbour says it is worth five, we still write three.
 
 > 1 C: "COST CONCEPT: the price PAID, plus the cost to make it ready"
 
@@ -160,7 +160,7 @@ N036 · There is no fixed amount for it. Four hundred is nothing for a mill, but
 
 > 1 C: "No fixed amount: depends on the size"
 
-N037 · And there is one more, substance over form. Look at what really happens, not only at the paper. In a finance lease the paper says rent, but in truth it is a purchase.
+N037 · Alongside those four, there is one more useful idea called substance over form. Look at what really happens, not only at the paper. In a finance lease the paper says rent, but in truth it is a purchase.
 
 > 1 C: "SUBSTANCE OVER FORM: the reality, not only the paper"
 
@@ -214,7 +214,7 @@ N049 · What belongs to her in the end is called the net worth. All assets minus
 
 > 1 C: "NET WORTH = TOTAL ASSETS − OUTSIDE LIABILITIES"
 
-N050 · And now the going concern. We think that this workshop will go on, and nobody wants to close it. That is why we may write the floor at its cost, a little less each year.
+N050 · And now the going concern. We assume that this workshop will go on, and nobody plans to close it. That is why we may write the floor at its cost, a little less each year.
 
 > 1 C: "GOING CONCERN: goes on for the FORESEEABLE future → COST minus depreciation"
 
@@ -322,7 +322,7 @@ N075 · False. It is assets minus debts.
 
 > 1 C: "FALSE: ASSETS − OUTSIDE LIABILITIES"
 
-N076 · Fifth. A firm changes its depreciation method and shows the effect clearly. Which convention applies here?
+N076 · Fifth. A firm uses the same depreciation method every year, and when it changes, it shows the effect clearly. Which convention applies here?
 
 > 1 C: "5. New depreciation method, effect shown: which convention?" · H: 8 s
 

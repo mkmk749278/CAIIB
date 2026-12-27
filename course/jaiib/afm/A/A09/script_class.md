@@ -144,224 +144,232 @@ N032 · What if you find several strangers, and each pays something else? If the
 
 > 1 C: "6 or MORE comparables: range from the 35th to the 65th PERCENTILE"
 
-N033 · If there are fewer, you take the average, and a small difference is forgiven. One per cent in wholesale trade, three per cent otherwise.
+N033 · If her price lies outside this range, the tax officer takes the middle one, the median.
+
+> 1 C: "outside the range → MEDIAN"
+
+N034 · If there are fewer, you take the average, and a small difference is forgiven. One per cent in wholesale trade, three per cent otherwise.
 
 > 1 C: "FEWER: average · tolerance 1% wholesale, 3% others"
 
-N034 · Cost, plus a normal profit. Which method?
+N035 · Cost, plus a normal profit. Which method?
 
 > 1 C: "Cost + normal profit: which method?" · H: 6 s
 
-N035 · Cost plus.
+N036 · Cost plus.
 
 > 1 C: "COST PLUS"
 
-N036 · C-U-P, resale price, cost plus. What do all three try to find?
+N037 · C-U-P, resale price, cost plus. What do all three try to find?
 
 > 1 C: "CUP · resale price · cost plus: they find?" · H: 7 s
 
-N037 · The arm's length price.
+N038 · The arm's length price.
 
 > 1 C: "ARM'S LENGTH PRICE"
 
-N038 · How many methods does the law name?
+N039 · How many methods does the law name?
 
 > 1 C: "How many methods?" · H: 6 s
 
-N039 · Six.
+N040 · Six.
 
 > 1 C: "SIX"
 
 ## Papers, fines, and an agreement
 
-N040 · Kabir is getting nervous. What must I write down? Nirmala counts on her fingers.
+N041 · Kabir is getting nervous. What must I write down? Nirmala counts on her fingers.
 
 > 1 C: "What the law wants on paper"
 
-N041 · He must keep papers that show how he found the price. If the office asks, he has ten days, and thirty more if he applies.
+N042 · He must keep papers that show how he found the price. If the office asks, he has ten days, and thirty more if he applies.
 
 > 1 C: "DOCUMENTS: within 10 DAYS of the notice, + 30 days on request"
 
-N042 · And he needs a report from a chartered accountant.
+N043 · And he needs a report from a chartered accountant.
 
 > 1 C: "REPORT of a CHARTERED ACCOUNTANT"
 
-N043 · If the papers are missing, the penalty is two per cent of the value of the deals.
+N044 · If the papers are missing, the penalty is two per cent of the value of the deals.
 
 > 1 C: "No documents: 2% of the value of the transactions"
 
-N044 · If the accountant's report is late, there is now a fee of fifty thousand, and then one lakh. It used to be a fixed penalty of one lakh.
+N045 · If the accountant's report is late, there is now a fee of fifty thousand, and then one lakh. It used to be a fixed penalty of one lakh.
 
 > 1 C: "Late report: FEE Rs 50,000, then Rs 1,00,000 (old: penalty Rs 1,00,000)"
 
-N045 · Large companies do not like to wait for a quarrel. They agree with the tax office beforehand how the price will be calculated. This is an advance pricing agreement.
+N046 · Large companies do not like to wait for a quarrel. They agree with the tax office beforehand how the price will be calculated. This is an advance pricing agreement.
 
 > 1 C: "ADVANCE PRICING AGREEMENT (APA): method agreed BEFORE"
 
-N046 · It is valid for up to five years, and it can also reach back four years.
+N047 · It is valid for up to five years, and it can also reach back four years.
 
 > 1 C: "up to 5 YEARS ahead · ROLLBACK 4 years"
 
-N047 · And there is one more door that the law has closed. The parent company does not send goods but a giant loan, and takes the profit out as interest. So this interest counts as a cost only up to thirty per cent of E-B-I-T-D-A, which is profit before interest, tax, depreciation and amortisation. Banks and insurers are left out of this rule.
+N048 · There are three kinds. With India alone, unilateral. With one more country, bilateral. With several, multilateral.
+
+> 1 C: "APA: UNILATERAL · BILATERAL · MULTILATERAL"
+
+N049 · And there is one more door that the law has closed. The parent company does not send goods but a giant loan, and takes the profit out as interest. So this interest counts as a cost only up to thirty per cent of E-B-I-T-D-A, which is profit before interest, tax, depreciation and amortisation. Banks and insurers are left out of this rule.
 
 > 1 C: "INTEREST to the group: only up to 30% of EBITDA · NOT for banks and insurers"
 
-N048 · E-B-I-T-D-A is the profit before interest, tax, depreciation and amortisation.
+N050 · E-B-I-T-D-A is the profit before interest, tax, depreciation and amortisation.
 
 > 1 C: "EBITDA: earnings before INTEREST, TAX, DEPRECIATION, AMORTISATION"
 
-N049 · What is the maximum number of future years an advance pricing agreement can cover?
+N051 · What is the maximum number of future years an advance pricing agreement can cover?
 
 > 1 C: "APA: years ahead, at most?" · H: 6 s
 
-N050 · Five.
+N052 · Five.
 
 > 1 C: "5 YEARS"
 
-N051 · If transfer pricing documents are missing, what is the penalty?
+N053 · If transfer pricing documents are missing, what is the penalty?
 
 > 1 C: "No documents: penalty?" · H: 6 s
 
-N052 · Two per cent of the value of the deals.
+N054 · Two per cent of the value of the deals.
 
 > 1 C: "2%"
 
 ## Transfer prices inside a bank
 
-N053 · Now to our own house, because a bank has a transfer price too. Tenkasi collects deposits, Chennai gives loans. So Tenkasi passes its money to Chennai and gets a price for it.
+N055 · Now to our own house, because a bank has a transfer price too. Tenkasi collects deposits, Chennai gives loans. So Tenkasi passes its money to Chennai and gets a price for it.
 
 > 1 C: "BRANCH with deposits → BRANCH with loans, at an internal price"
 
-N054 · If this price goes up, Tenkasi looks better and Chennai looks worse. And the whole bank? Nothing changes. What one gets, the other pays.
+N056 · If this price goes up, Tenkasi looks better and Chennai looks worse. And the whole bank? Nothing changes. What one gets, the other pays.
 
 > 1 C: "Changes the profit of each BRANCH · NOT the profit of the whole BANK"
 
-N055 · If the price is taken from the market, and then the cost for bad loans and for service is taken off, this is the adjusted market price method.
+N057 · If the price is taken from the market, and then the cost for bad loans and for service is taken off, this is the adjusted market price method.
 
 > 1 C: "ADJUSTED MARKET PRICE METHOD: market price − bad debts − servicing cost"
 
-N056 · The internal price rises by half a per cent. Does the profit of the whole bank rise?
+N058 · The internal price rises by half a per cent. Does the profit of the whole bank rise?
 
 > 1 C: "Internal price up: profit of the whole bank?" · H: 7 s
 
-N057 · No, it stays the same.
+N059 · No, it stays the same.
 
 > 1 C: "NO CHANGE"
 
-N058 · Bad debts are taken off the market price. Which method is this?
+N060 · Bad debts are taken off the market price. Which method is this?
 
 > 1 C: "Market price − bad debts: which method?" · H: 7 s
 
-N059 · The adjusted market price method.
+N061 · The adjusted market price method.
 
 > 1 C: "ADJUSTED MARKET PRICE"
 
 ## Sivakasi, Veppar Commercial Bank
 
-N060 · Now let us test all this on a company with a foreign parent. In Sivakasi, Samuel at Veppar Commercial Bank reads the file of a printing press that belongs to a German group, and Lalitha has questions.
+N062 · Now let us test all this on a company with a foreign parent. In Sivakasi, Samuel at Veppar Commercial Bank reads the file of a printing press that belongs to a German group, and Lalitha has questions.
 
 > 1 C: "Veppar Commercial Bank, Sivakasi · press with a German parent"
 
-N061 · It sells calendars to its parent at forty rupees. Strangers pay sixty. Which price does the tax office take?
+N063 · It sells calendars to its parent at forty rupees. Strangers pay sixty. Which price does the tax office take?
 
 > 1 C: "Parent pays 40, strangers 60: tax on?" · H: 7 s
 
-N062 · Sixty.
+N064 · Sixty.
 
 > 1 C: "Rs 60"
 
-N063 · Which method did we use, if we looked at what strangers pay?
+N065 · Which method did we use, if we looked at what strangers pay?
 
 > 1 C: "What strangers pay: which method?" · H: 6 s
 
-N064 · The comparable uncontrolled price.
+N066 · The comparable uncontrolled price.
 
 > 1 C: "CUP"
 
-N065 · Special calendars are made only for the parent, and nobody else buys them. They cost fifty, and a normal profit is twenty per cent. What is the price by cost plus?
+N067 · Special calendars are made only for the parent, and nobody else buys them. They cost fifty, and a normal profit is twenty per cent. What is the price by cost plus?
 
 > 1 C: "Cost 50 + 20%: price?" · H: 10 s
 
-N066 · Sixty.
+N068 · Sixty.
 
 > 1 C: "50 + 10 = Rs 60"
 
-N067 · And the press wants certainty for the coming years. What can it ask for?
+N069 · And the press wants certainty for the coming years. What can it ask for?
 
 > 1 C: "Peace for years: what to ask for?" · H: 7 s
 
-N068 · An advance pricing agreement.
+N070 · An advance pricing agreement.
 
 > 1 C: "ADVANCE PRICING AGREEMENT"
 
 ## Five questions, the way the paper asks them
 
-N069 · The tea is strong, so everybody is awake for five questions. First. Goods move from one group company to another, and a price is recorded. What do we call this?
+N071 · The tea is strong, so everybody is awake for five questions. First. Goods move from one group company to another, and a price is recorded. What do we call this?
 
 > 1 C: "1. Price for goods between group companies: called?" · H: 7 s
 
-N070 · Transfer pricing.
+N072 · Transfer pricing.
 
 > 1 C: "TRANSFER PRICING"
 
-N071 · Second. At what percentage of voting power do two firms become associated enterprises?
+N073 · Second. At what percentage of voting power do two firms become associated enterprises?
 
 > 1 C: "2. Associated: votes?" · H: 6 s
 
-N072 · Twenty-six.
+N074 · Twenty-six.
 
 > 1 C: "26%"
 
-N073 · Third. Special deals inside India. Above which amount in a year does the rule count?
+N075 · Third. Special deals inside India. Above which amount in a year does the rule count?
 
 > 1 C: "3. Domestic deals: above?" · H: 6 s
 
-N074 · Twenty crore.
+N076 · Twenty crore.
 
 > 1 C: "Rs 20 CRORE"
 
-N075 · Fourth. There are five methods for the arm's length price. True or false?
+N077 · Fourth. There are five methods for the arm's length price. True or false?
 
 > 1 C: "4. "Five methods": true or false?" · H: 6 s
 
-N076 · False, six.
+N078 · False, six.
 
 > 1 C: "FALSE: SIX"
 
-N077 · Fifth. Which businesses are left out of the thirty per cent rule for interest?
+N079 · Fifth. Which businesses are left out of the thirty per cent rule for interest?
 
 > 1 C: "5. 30% interest rule: not for?" · H: 6 s
 
-N078 · Banks and insurance companies.
+N080 · Banks and insurance companies.
 
 > 1 C: "BANKS · INSURERS"
 
 ## From memory
 
-N079 · Empty your cups, and hold them away from you with a straight arm. What is the name for this price, and why?
+N081 · Empty your cups, and hold them away from you with a straight arm. What is the name for this price, and why?
 
 > 1 M: TRANSFER PRICE inside a group → ARM'S LENGTH = strangers → ASSOCIATED: votes 26, loan 51, guarantee 10 → 6 METHODS: CUP, resale, cost plus · profit split, net margin, other → papers 10 + 30 days · 2% · APA 5 years, back 4 · interest 30% EBITDA → BANK: branches change, whole does not · H: 13 s
 
-N080 · Arm's length price, because you treat him like a stranger.
+N082 · Arm's length price, because you treat him like a stranger.
 
 > 1 C: "ARM'S LENGTH: like a STRANGER"
 
-N081 · Which are the three traditional methods?
+N083 · Which are the three traditional methods?
 
 > 1 C: "Three traditional methods?" · H: 11 s
 
-N082 · Comparable uncontrolled price, resale price, cost plus.
+N084 · Comparable uncontrolled price, resale price, cost plus.
 
 > 1 C: "CUP · RESALE PRICE · COST PLUS"
 
-N083 · Kabir will phone his brother tonight. And from tomorrow the coat costs three thousand, for everybody.
+N085 · Kabir will phone his brother tonight. And from tomorrow the coat costs three thousand, for everybody.
 
 > 1 C: "Same price for everybody"
 
-N084 · On the way home Thenmozhi says, I now know many rules. But why do we write a building at its old price at all? Why do we write only money?
+N086 · On the way home Thenmozhi says, I now know many rules. But why do we write a building at its old price at all? Why do we write only money?
 
 > 1 C: "WHY do we write it like this?"
 
-N085 · There must be some ideas under all these rules, like the floor under a house. Take a last look at the coat, it suits you.
+N087 · There must be some ideas under all these rules, like the floor under a house. Take a last look at the coat, it suits you.
 
 > 1 C: "Next: the ideas under all the rules"

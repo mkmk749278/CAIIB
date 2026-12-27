@@ -162,254 +162,262 @@ N036 · But he must keep to the limit of the field, and the company must report 
 
 > 1 C: "Report the issue of shares to RBI within 30 DAYS (Form FC-GPR)"
 
-N037 · Thirty days. Sixty and ninety also stand in the paper, but only as traps.
+N037 · This form has a name that you may see among the options, FC-GPR.
+
+> 1 C: "Form FC-GPR"
+
+N038 · Thirty days. Sixty and ninety also stand in the paper, but only as traps.
 
 > 1 C: "Not 60, not 90"
 
-N038 · There are investors who must always ask the government, in whatever sector. Someone from Pakistan, for example. And for him defence, space and atomic energy stay closed.
+N039 · There are investors who must always ask the government, in whatever sector. Someone from Pakistan, for example. And for him defence, space and atomic energy stay closed.
 
 > 1 C: "Investor from PAKISTAN: GOVERNMENT ROUTE only · not in defence, space, atomic energy"
 
-N039 · A company received money through the automatic route, and issued the shares on the first of June. Until when must it report, and did it have to ask before?
+N040 · A company received money through the automatic route, and issued the shares on the first of June. Until when must it report, and did it have to ask before?
 
 > 1 C: "Shares issued on 1 June, automatic route: report until when? Permission before?" · H: 9 s
 
-N040 · Within thirty days, so by the first of July. And it did not have to ask.
+N041 · Within thirty days, so by the first of July. And it did not have to ask.
 
 > 1 C: "30 days · no prior approval"
 
 ## Closed for everybody
 
-N041 · Some doors have no handle at all. Nobody from abroad may go in, not even with permission.
+N042 · Some doors have no handle at all. Nobody from abroad may go in, not even with permission.
 
 > 1 C: "PROHIBITED: neither route"
 
-N042 · Think of games of luck first. Lotteries, betting, casinos.
+N043 · Think of games of luck first. Lotteries, betting, casinos.
 
 > 1 C: "LOTTERY · GAMBLING, BETTING, CASINOS"
 
-N043 · Then of small savings clubs, where neighbours put their money together. Chit funds and Nidhi companies.
+N044 · Then of small savings clubs, where neighbours put their money together. Chit funds and Nidhi companies.
 
 > 1 C: "CHIT FUNDS · NIDHI COMPANIES"
 
-N044 · And of land. Nobody shall come from outside, buy fields and flats, and wait until they are dearer.
+N045 · And of land. Nobody shall come from outside, buy fields and flats, and wait until they are dearer.
 
 > 1 C: "REAL ESTATE BUSINESS · trading in transferable development rights (TDRs) · also tobacco products"
 
-N045 · Luck, neighbours, land. That is enough for the exam.
+N046 · Trading in building rights is closed too.
+
+> 1 C: "also closed: trading in TRANSFERABLE DEVELOPMENT RIGHTS (TDR)"
+
+N047 · Luck, neighbours, land. That is enough for the exam.
 
 > 1 C: "LUCK · NEIGHBOURS · LAND"
 
-N046 · Telecom, chit fund, medical devices. Into which one can no foreigner put money?
+N048 · Telecom, chit fund, medical devices. Into which one can no foreigner put money?
 
 > 1 C: "Telecom · chit fund · medical devices: which is closed?" · H: 7 s
 
-N047 · The chit fund.
+N049 · The chit fund.
 
 > 1 C: "CHIT FUND: prohibited"
 
 ## The limits
 
-N048 · Now the figures. Do not learn a table. Ask how sensitive a field is. A telephone company? Not very much any more. So everything is free, a hundred per cent, first door.
+N050 · Now the figures. Do not learn a table. Ask how sensitive a field is. A telephone company? Not very much any more. So everything is free, a hundred per cent, first door.
 
 > 1 C: "TELECOM: 100%, AUTOMATIC (old: 49%, then government route)"
 
-N049 · Insurance was a long fight. It was twenty-six, then forty-nine, then seventy-four. Since a law of December twenty twenty-five it is a hundred. Many books still print seventy-four.
+N051 · Insurance was a long fight. It was twenty-six, then forty-nine, then seventy-four. Since a law of December twenty twenty-five it is a hundred. Many books still print seventy-four.
 
 > 1 C: "INSURANCE: 100% (Act of December 2025) · old: 26 → 49 → 74%"
 
-N050 · Now the one that is asked most, your own trade. A private bank may belong to foreigners up to seventy-four per cent.
+N052 · Now the one that is asked most, your own trade. A private bank may belong to foreigners up to seventy-four per cent.
 
 > 1 C: "PRIVATE BANKS: 74% in all"
 
-N051 · And here there are both doors in one. Up to forty-nine nobody asks. From there to seventy-four the guard does.
+N053 · And here there are both doors in one. Up to forty-nine nobody asks. From there to seventy-four the guard does.
 
 > 1 C: "Up to 49%: AUTOMATIC · above 49% to 74%: GOVERNMENT route"
 
-N052 · A public sector bank, which belongs to the State, is much more careful. There it is only twenty per cent.
+N054 · A public sector bank, which belongs to the State, is much more careful. There it is only twenty per cent.
 
 > 1 C: "PUBLIC SECTOR BANKS: 20%, government route"
 
-N053 · Small finance banks and payments banks are private banks, so for them it is seventy-four too.
+N055 · Small finance banks and payments banks are private banks, so for them it is seventy-four too.
 
 > 1 C: "SMALL FINANCE BANKS and PAYMENTS BANKS: 74%"
 
-N054 · Defence also has seventy-four, but in another way. Up to seventy-four you go through the first door, and after that the guard asks, even up to a hundred.
+N056 · Defence also has seventy-four, but in another way. Up to seventy-four you go through the first door, and after that the guard asks, even up to a hundred.
 
 > 1 C: "DEFENCE: up to 74% AUTOMATIC · above 74%: GOVERNMENT route"
 
-N055 · The same number, and two meanings. For a private bank seventy-four per cent is the end. For defence, the asking begins above seventy-four.
+N057 · The same number, and two meanings. For a private bank seventy-four per cent is the end. For defence, the asking begins above seventy-four.
 
 > 1 C: "BANK: 74 = the END · DEFENCE: 74 = asking BEGINS"
 
-N056 · With medicines it depends on whether it is new. A new factory, a hundred per cent, first door. An existing medicine company, first door only up to seventy-four per cent, and then the guard.
+N058 · With medicines it depends on whether it is new. A new factory, a hundred per cent, first door. An existing medicine company, first door only up to seventy-four per cent, and then the guard.
 
 > 1 C: "PHARMA: greenfield 100% automatic · brownfield 74% automatic, above that government route"
 
-N057 · Medical devices, a hundred, first door. And FM radio, forty-nine, because the voice in the radio is a sensitive matter.
+N059 · Medical devices, a hundred, first door. And FM radio, forty-nine, because the voice in the radio is a sensitive matter.
 
 > 1 C: "MEDICAL DEVICES: 100% automatic · FM RADIO: 49%"
 
-N058 · Someone writes, a hundred per cent in defence is allowed on the automatic route. What is wrong?
+N060 · Someone writes, a hundred per cent in defence is allowed on the automatic route. What is wrong?
 
 > 1 C: ""Defence: 100% automatic"?" · H: 7 s
 
-N059 · Only seventy-four per cent are automatic. For more, the government must agree.
+N061 · Only seventy-four per cent are automatic. For more, the government must agree.
 
 > 1 C: "74% automatic, then government route"
 
-N060 · A foreign bank owns forty-five per cent of an Indian private bank, and wants to go up to sixty. Is that allowed, and through which door?
+N062 · A foreign bank owns forty-five per cent of an Indian private bank, and wants to go up to sixty. Is that allowed, and through which door?
 
 > 1 C: "From 45% to 60% of a private bank: allowed? Which route?" · H: 9 s
 
-N061 · It is allowed, because sixty is less than seventy-four. But it is more than forty-nine, so the government must agree.
+N063 · It is allowed, because sixty is less than seventy-four. But it is more than forty-nine, so the government must agree.
 
 > 1 C: "Allowed · GOVERNMENT ROUTE"
 
 ## Not a share, but a loan
 
-N062 · Zubeda has listened to all this, and shakes her head. I do not want anybody who has a say in my mill, she says. Can he not simply lend me something?
+N064 · Zubeda has listened to all this, and shakes her head. I do not want anybody who has a say in my mill, she says. Can he not simply lend me something?
 
 > 1 C: "Not a share: a loan from abroad"
 
-N063 · She is right, that is possible for a company. It is called external commercial borrowing. She stays the owner, but she has to pay it back, with interest.
+N065 · She is right, that is possible for a company. It is called external commercial borrowing. She stays the owner, but she has to pay it back, with interest.
 
 > 1 C: "ECB = EXTERNAL COMMERCIAL BORROWING: a loan from a lender abroad"
 
-N064 · There was a fixed limit for it, seven hundred and fifty million dollars a year. Since February twenty twenty-six there is a new rule: a billion dollars, or three times the company's net worth, that is, the owners' own money in the business, whichever is more.
+N066 · There was a fixed limit for it, seven hundred and fifty million dollars a year. Since February twenty twenty-six there is a new rule: a billion dollars, or three times the company's net worth, that is, the owners' own money in the business, whichever is more.
 
 > 1 C: "Old limit: USD 750 million a year · now (February 2026): USD 1 BILLION outstanding, or total borrowing up to 300% of net worth, whichever is HIGHER"
 
-N065 · And the loan has to run for three years on average, at least. For quick money this door is not made.
+N067 · And the loan has to run for three years on average, at least. For quick money this door is not made.
 
 > 1 C: "Average maturity: at least 3 years as a rule"
 
-N066 · What is the difference between a loan from abroad and direct investment, for Zubeda?
+N068 · What is the difference between a loan from abroad and direct investment, for Zubeda?
 
 > 1 C: "ECB or FDI: the difference for the owner?" · H: 8 s
 
-N067 · The loan must be paid back, but she alone decides. A share is not paid back, but she has a partner.
+N069 · The loan must be paid back, but she alone decides. A share is not paid back, but she has a partner.
 
 > 1 C: "ECB: a DEBT · FDI: a PARTNER"
 
 ## Mangaluru, Netravati Bank
 
-N068 · By the sea, in Mangaluru, Netravati Bank has four foreign visitors in one week. Shobha looks after them, and Wilson, who is new, has given each a label. Peel off the wrong ones.
+N070 · By the sea, in Mangaluru, Netravati Bank has four foreign visitors in one week. Shobha looks after them, and Wilson, who is new, has given each a label. Peel off the wrong ones.
 
 > 1 C: "Netravati Bank, Mangaluru"
 
-N069 · A fund from Norway buys six per cent of a listed cashew company. On the label stands FDI. Is it?
+N071 · A fund from Norway buys six per cent of a listed cashew company. On the label stands FDI. Is it?
 
 > 1 C: "6% of a LISTED company: FDI?" · H: 7 s
 
-N070 · No, it is less than ten per cent. Portfolio.
+N072 · No, it is less than ten per cent. Portfolio.
 
 > 1 C: "FPI"
 
-N071 · A firm from Vietnam builds a new fish factory on empty land. On the label stands brownfield.
+N073 · A firm from Vietnam builds a new fish factory on empty land. On the label stands brownfield.
 
 > 1 C: "A new factory on empty land"
 
-N072 · What must be on it?
+N074 · What must be on it?
 
 > 1 C: "Which kind?" · H: 6 s
 
-N073 · Greenfield.
+N075 · Greenfield.
 
 > 1 C: "GREENFIELD"
 
-N074 · A man wants to put money into a casino on a ship, and Wilson wrote, ask the government. Will that help?
+N076 · A man wants to put money into a casino on a ship, and Wilson wrote, ask the government. Will that help?
 
 > 1 C: "A casino, "government route"?" · H: 6 s
 
-N075 · No. Gambling is closed, whomever you ask.
+N077 · No. Gambling is closed, whomever you ask.
 
 > 1 C: "PROHIBITED"
 
-N076 · And an insurer from France wants to own its Indian company alone. On the label stands, not possible, only seventy-four.
+N078 · And an insurer from France wants to own its Indian company alone. On the label stands, not possible, only seventy-four.
 
 > 1 C: "An insurer: "only 74%""
 
-N077 · Is this still so?
+N079 · Is this still so?
 
 > 1 C: "Is it still so?" · H: 6 s
 
-N078 · No. Since the new law it is a hundred per cent.
+N080 · No. Since the new law it is a hundred per cent.
 
 > 1 C: "100%"
 
 ## Five questions, the way the paper asks them
 
-N079 · Five more, and Mr Lim will answer the first one himself, if he can stop sneezing. First. What is the highest foreign share in a private bank?
+N081 · Five more, and Mr Lim will answer the first one himself, if he can stop sneezing. First. What is the highest foreign share in a private bank?
 
 > 1 C: "1. Foreign share in a private bank, highest?" · H: 6 s
 
-N080 · Seventy-four per cent.
+N082 · Seventy-four per cent.
 
 > 1 C: "74%"
 
-N081 · Second. A foreign parent sets up a new subsidiary from scratch. Which kind is it?
+N083 · Second. A foreign parent sets up a new subsidiary from scratch. Which kind is it?
 
 > 1 C: "2. A new subsidiary from scratch?" · H: 6 s
 
-N082 · Greenfield.
+N084 · Greenfield.
 
 > 1 C: "GREENFIELD"
 
-N083 · Third. FII money has another name. What is it?
+N085 · Third. FII money has another name. What is it?
 
 > 1 C: "3. FII money is also called?" · H: 6 s
 
-N084 · Hot money.
+N086 · Hot money.
 
 > 1 C: "HOT MONEY"
 
-N085 · Fourth. What is the foreign limit in telecom, and through which route?
+N087 · Fourth. What is the foreign limit in telecom, and through which route?
 
 > 1 C: "4. Telecom: limit and route?" · H: 6 s
 
-N086 · A hundred per cent, automatic.
+N088 · A hundred per cent, automatic.
 
 > 1 C: "100% AUTOMATIC"
 
-N087 · Fifth. An advantage of buying an existing bank, compared with founding a new one? What would you say?
+N089 · Fifth. An advantage of buying an existing bank, compared with founding a new one? What would you say?
 
 > 1 C: "5. Buying an existing bank: the advantage?" · H: 7 s
 
-N088 · You are in the market at once, with branches and customers.
+N090 · You are in the market at once, with branches and customers.
 
 > 1 C: "FASTER ENTRY"
 
 ## From memory
 
-N089 · Mr Lim is outside now, and breathes. Go through it once more with him. Where is the line between the guest who stays and the one who looks in?
+N091 · Mr Lim is outside now, and breathes. Go through it once more with him. Where is the line between the guest who stays and the one who looks in?
 
 > 1 M: FOREIGN MONEY → FDI: 10% or more, any share if unlisted, stays → FPI / FII: under 10%, hot money → WAYS: greenfield · brownfield · joint venture → DOORS: automatic (report in 30 days) · government → CLOSED: luck, neighbours, land → LIMITS: telecom, insurance 100 · private bank 74 (49 auto) · PSB 20 · defence 74 auto · FM 49 → ECB: a loan · H: 9 s
 
-N090 · At ten per cent for a listed company. In an unlisted one, any share is direct.
+N092 · At ten per cent for a listed company. In an unlisted one, any share is direct.
 
 > 1 C: "10% · any share if unlisted"
 
-N091 · What does seventy-four mean for a private bank, and what does it mean for defence?
+N093 · What does seventy-four mean for a private bank, and what does it mean for defence?
 
 > 1 C: "74: private bank? defence?" · H: 10 s
 
-N092 · For the bank it is the most that is allowed. For defence, it is where the government must be asked.
+N094 · For the bank it is the most that is allowed. For defence, it is where the government must be asked.
 
 > 1 C: "Bank: the ceiling · Defence: end of the automatic route"
 
-N093 · And three things that are closed for all?
+N095 · And three things that are closed for all?
 
 > 1 C: "Closed: name three?" · H: 8 s
 
-N094 · Lottery and gambling, chit funds and Nidhis, and real estate business.
+N096 · Lottery and gambling, chit funds and Nidhis, and real estate business.
 
 > 1 C: "LUCK · NEIGHBOURS · LAND"
 
-N095 · Mr Lim has made a sum on a slip of paper. With his machines the mill will make ten per cent more next year, and all Itarsi will be richer. Zubeda looks out at the street, where a girl of nine is carrying bricks. Will she be better off too? Is a town that earns more always a town that lives better?
+N097 · Mr Lim has made a sum on a slip of paper. With his machines the mill will make ten per cent more next year, and all Itarsi will be richer. Zubeda looks out at the street, where a girl of nine is carrying bricks. Will she be better off too? Is a town that earns more always a town that lives better?
 
 > 1 C: "The mill earns more. Does the girl with the bricks live better?"
 
-N096 · Zubeda has not signed yet. She has given him a bag of turmeric to take home, tied up twice.
+N098 · Zubeda has not signed yet. She has given him a bag of turmeric to take home, tied up twice.
 
 > 1 C: "A bag for Singapore, tied twice"

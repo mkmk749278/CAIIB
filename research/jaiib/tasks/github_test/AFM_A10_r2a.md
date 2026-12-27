@@ -52,11 +52,11 @@ No. Sankari is one person, and her business is another one, at least in the book
 
 So the saree is not a cost. It is a drawing.
 
-Second is the money measurement concept. Her new workshop stands beside the temple and everybody admires the place, yet we write only what the land cost, honour and beauty cannot be written in rupees.
+Second is the money measurement concept. Her new workshop stands beside the temple and everybody admires the place, yet we write only what the land cost. Honour and beauty cannot be written in rupees.
 
 For the same reason her clever helper is not in the balance sheet.
 
-Third. She bought the land for three lakh. The neighbour says, it is worth five. We write three. This is the cost concept.
+Third, the cost concept. She bought the land for three lakh, and even if the neighbour says it is worth five, we still write three.
 
 A gain that is only in the air does not count. And we write only what has already happened, with a bill as proof.
 
@@ -108,7 +108,7 @@ The fourth is materiality. A wall clock for four hundred rupees will hang here f
 
 There is no fixed amount for it. Four hundred is nothing for a mill, but much for a tea stall.
 
-And there is one more, substance over form. Look at what really happens, not only at the paper. In a finance lease the paper says rent, but in truth it is a purchase.
+Alongside those four, there is one more useful idea called substance over form. Look at what really happens, not only at the paper. In a finance lease the paper says rent, but in truth it is a purchase.
 
 So now two groups of three that the exam likes to mix. The assumptions are going concern, consistency, accrual.
 
@@ -134,7 +134,7 @@ The profit belongs to her too, so it is also added on the liability side. And dr
 
 What belongs to her in the end is called the net worth. All assets minus all debts to others.
 
-And now the going concern. We think that this workshop will go on, and nobody wants to close it. That is why we may write the floor at its cost, a little less each year.
+And now the going concern. We assume that this workshop will go on, and nobody plans to close it. That is why we may write the floor at its cost, a little less each year.
 
 If she had to close next month, this floor would be worth nothing. Nobody can carry it away. Then other values count.
 
@@ -186,7 +186,7 @@ Fourth. Net worth is the total of all buildings and machines. True or false? (pa
 
 False. It is assets minus debts.
 
-Fifth. A firm changes its depreciation method and shows the effect clearly. Which convention applies here? (pause 8 seconds)
+Fifth. A firm uses the same depreciation method every year, and when it changes, it shows the effect clearly. Which convention applies here? (pause 8 seconds)
 
 Consistency.
 

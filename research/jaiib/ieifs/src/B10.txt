@@ -24,6 +24,7 @@ And someone else says, it touches only a few industries. True or false? || "Only
 False. It is pervasive. || FALSE
 ## Up
 We are at the bottom, and now it jerks. It goes up, slowly. This is the recovery. The first orders come in, somebody is hired again, people dare to buy shoes. || RECOVERY: output, jobs, income and loans begin to rise, prices still calm
+The bank feels it as well. People ask for loans again, and fewer loans go bad. || RECOVERY: bank CREDIT up, new NPAs down
 Now it goes faster. That is the expansion. More work, more pay, more spending, and because of that even more work. The banks lend gladly. || EXPANSION: output, jobs, profits and credit grow
 And near the top comes the boom. Everybody works, the machines run day and night. There are not enough masons, so wages rise, and prices with them. || BOOM: full employment, full capacity, wages and prices UP
 People want more than can be made. And everybody is cheerful, and thinks that it will go on for ever. || Demand is more than the economy can supply · great optimism

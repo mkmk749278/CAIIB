@@ -21,6 +21,7 @@ It does not matter whether the money comes over the counter or by an app. If it 
 In India this grew in three steps: first the co-operatives and rural branches, then in the nineties the self-help groups, and after two thousand came companies set up specifically for microfinance. || 1. CO-OPERATIVES, social banking → 2. SHGs in the 1990s → 3. Companies, then apps
 Those companies are the NBFC-MFI, the non-banking finance companies for microfinance. They work for profit. || NBFC-MFI = finance company for microfinance, FOR PROFIT
 Beside them there are trusts, societies, co-operatives, and Section eight companies under company law, all of which work not for profit. || TRUSTS · SOCIETIES · SECTION 8 COMPANIES · CO-OPERATIVES: not for profit
+And many banks do not go to the village themselves. They send a business correspondent. || also: banks with BUSINESS CORRESPONDENTS
 In twenty ten there was trouble with these firms. A committee under Mr Malegam looked into it, and since the end of twenty eleven they have rules of their own. || MALEGAM COMMITTEE (January 2011) → NBFC-MFI rules from 2 December 2011
 Those rules we take in the next class. || Rules in detail: next class
 Which of these four works for profit, a trust, a society, a section eight company, or an NBFC-MFI? || Trust · society · Section 8 company · NBFC-MFI: for profit? || 7
@@ -47,6 +48,7 @@ In model two an NGO, or a government office, builds the group. But the bank lend
 Most groups in India are of this second kind. || MODEL II = the most common
 In model three the bank gives the money to the NGO, and the NGO lends it to the group. || MODEL III: BANK → NGO → group: the NGO is the go-between
 And if a bank has lent to a group, NABARD can give it the full amount as refinance. A hundred per cent, not ninety. || NABARD REFINANCE: 100%
+A loan to a group counts as priority sector lending, under the weaker sections. || SHG loans = PRIORITY SECTOR, WEAKER SECTIONS
 Our women were brought together by a teacher from an NGO, and the loan would come from us. Which model is it? || NGO built the group, the bank lends: which model? || 7
 Model two. || MODEL II
 In which model does the NGO itself lend to the group? || The NGO lends to the group: model? || 6

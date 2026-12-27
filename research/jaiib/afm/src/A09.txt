@@ -42,6 +42,7 @@ In the fourth, both share the whole profit according to the work each one did. P
 In the fifth you compare the net margin with that of strangers. It has a long name, the transactional net margin method. || 5. TRANSACTIONAL NET MARGIN METHOD (TNMM)
 And the sixth is any other method that the rules allow. So there are six and not five. || 6. ANY OTHER prescribed method → SIX, not five
 What if you find several strangers, and each pays something else? If there are six or more comparable prices, you arrange them in order and take the middle range, from the thirty-fifth to the sixty-fifth percentile. || 6 or MORE comparables: range from the 35th to the 65th PERCENTILE
+If her price lies outside this range, the tax officer takes the middle one, the median. || outside the range → MEDIAN
 If there are fewer, you take the average, and a small difference is forgiven. One per cent in wholesale trade, three per cent otherwise. || FEWER: average · tolerance 1% wholesale, 3% others
 Cost, plus a normal profit. Which method? || Cost + normal profit: which method? || 6
 Cost plus. || COST PLUS
@@ -57,6 +58,7 @@ If the papers are missing, the penalty is two per cent of the value of the deals
 If the accountant's report is late, there is now a fee of fifty thousand, and then one lakh. It used to be a fixed penalty of one lakh. || Late report: FEE Rs 50,000, then Rs 1,00,000 (old: penalty Rs 1,00,000)
 Large companies do not like to wait for a quarrel. They agree with the tax office beforehand how the price will be calculated. This is an advance pricing agreement. || ADVANCE PRICING AGREEMENT (APA): method agreed BEFORE
 It is valid for up to five years, and it can also reach back four years. || up to 5 YEARS ahead · ROLLBACK 4 years
+There are three kinds. With India alone, unilateral. With one more country, bilateral. With several, multilateral. || APA: UNILATERAL · BILATERAL · MULTILATERAL
 And there is one more door that the law has closed. The parent company does not send goods but a giant loan, and takes the profit out as interest. So this interest counts as a cost only up to thirty per cent of E-B-I-T-D-A, which is profit before interest, tax, depreciation and amortisation. Banks and insurers are left out of this rule. || INTEREST to the group: only up to 30% of EBITDA · NOT for banks and insurers
 E-B-I-T-D-A is the profit before interest, tax, depreciation and amortisation. || EBITDA: earnings before INTEREST, TAX, DEPRECIATION, AMORTISATION
 What is the maximum number of future years an advance pricing agreement can cover? || APA: years ahead, at most? || 6

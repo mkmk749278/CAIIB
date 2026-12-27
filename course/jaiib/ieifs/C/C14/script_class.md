@@ -136,290 +136,302 @@ N030 · It has its own law from twenty twenty-one. The President signed in March
 
 > 1 C: "NaBFID ACT, 2021 · signed 28 March · in force 19 APRIL 2021"
 
-N031 · It sits in Mumbai. It is the fifth all India financial institution, and the Reserve Bank regulates it.
+N031 · Such a house is called a development financial institution.
+
+> 1 C: "DEVELOPMENT FINANCIAL INSTITUTION (DFI)"
+
+N032 · It sits in Mumbai. It is the fifth all India financial institution, and the Reserve Bank regulates it.
 
 > 1 C: "Head office: MUMBAI · 5th AIFI · regulated by RBI"
 
-N032 · In the government it belongs to the Ministry of Finance, not to the ministry for roads.
+N033 · In the government it belongs to the Ministry of Finance, not to the ministry for roads.
 
 > 1 C: "Ministry of FINANCE"
 
-N033 · Why was it built? Because nobody in India could lend enough money for such a long time.
+N034 · Why was it built? Because nobody in India could lend enough money for such a long time.
 
 > 1 C: "Problem: too little LONG-TERM money for infrastructure"
 
-N034 · It has two tasks, and the exam loves to take one away. The financial task is to lend, to invest, and to bring other investors in.
+N035 · It has two tasks, and the exam loves to take one away. The financial task is to lend, to invest, and to bring other investors in.
 
 > 1 C: "1. FINANCIAL: lend, invest, attract investors"
 
-N035 · The development task is to help a real market to grow, where bonds and loans for bridges are bought and sold.
+N036 · The development task is to help a real market to grow, where bonds and loans for bridges are bought and sold.
 
 > 1 C: "2. DEVELOPMENTAL: a deep market for bonds, loans and derivatives"
 
-N036 · Someone says, it has only the development task. That is wrong, it has both.
+N037 · Derivatives on them belong to it too.
+
+> 1 C: "market for BONDS, LOANS and DERIVATIVES"
+
+N038 · Someone says, it has only the development task. That is wrong, it has both.
 
 > 1 C: ""Only developmental": WRONG"
 
-N037 · And it may help a private bridge as well as one of the government. The project may even lie partly outside India.
+N039 · And it may help a private bridge as well as one of the government. The project may even lie partly outside India.
 
 > 1 C: "Government AND private projects · wholly or partly in India"
 
-N038 · Can you open a savings account there? No. It takes no deposits from the public.
+N040 · Can you open a savings account there? No. It takes no deposits from the public.
 
 > 1 C: "NO deposits from the public"
 
-N039 · Does NaBFID lend only for government projects?
+N041 · Does NaBFID lend only for government projects?
 
 > 1 C: "Only government projects?" · H: 6 s
 
-N040 · No, for private ones too.
+N042 · No, for private ones too.
 
 > 1 C: "NO: private too"
 
-N041 · Who regulates it, the Reserve Bank or SEBI?
+N043 · Who regulates it, the Reserve Bank or SEBI?
 
 > 1 C: "Regulator: RBI or SEBI?" · H: 6 s
 
-N042 · The Reserve Bank.
+N044 · The Reserve Bank.
 
 > 1 C: "RBI"
 
 ## Its money
 
-N043 · Three numbers, and they are mixed up in the options. Think of a tank.
+N045 · Three numbers, and they are mixed up in the options. Think of a tank.
 
 > 1 C: "Think of a water tank"
 
-N044 · How large may the tank be? One lakh crore. That is the authorised capital, the most that it may ever have in shares.
+N046 · How large may the tank be? One lakh crore. That is the authorised capital, the most that it may ever have in shares.
 
 > 1 C: "AUTHORISED CAPITAL: Rs 1,00,000 CRORE"
 
-N045 · How much water did the government pour in at the start? Twenty thousand crore, for shares.
+N047 · How much water did the government pour in at the start? Twenty thousand crore, for shares.
 
 > 1 C: "GOVERNMENT'S SHARES: Rs 20,000 CRORE"
 
-N046 · And one bucket was a present. Five thousand crore, for which the government got no shares.
+N048 · And one bucket was a present. Five thousand crore, for which the government got no shares.
 
 > 1 C: "GRANT: Rs 5,000 CRORE, no shares"
 
-N047 · The government helps in one more way. When NaBFID borrows from the World Bank, or from a foreign fund, the government may give a guarantee.
+N049 · The government helps in one more way. When NaBFID borrows from the World Bank, or from a foreign fund, the government may give a guarantee.
 
 > 1 C: "Government GUARANTEE for foreign borrowing"
 
-N048 · For this it takes a small fee, at most zero point one per cent. That is one rupee in a thousand.
+N050 · For this it takes a small fee, at most zero point one per cent. That is one rupee in a thousand.
 
 > 1 C: "Guarantee fee: at most 0.1%"
 
-N049 · The government may also cover any loss NaBFID faces if the dollar becomes costlier.
+N051 · The government may also cover any loss NaBFID faces if the dollar becomes costlier.
 
 > 1 C: "+ may reimburse the cost of hedging against currency moves"
 
-N050 · What has it done with this money? By December twenty twenty-five it had agreed to loans of about three lakh crore, and had paid out a little more than one.
+N052 · What has it done with this money? By December twenty twenty-five it had agreed to loans of about three lakh crore, and had paid out a little more than one.
 
 > 1 C: "By December 2025: approved about Rs 3.03 lakh crore · paid out about Rs 1.09 lakh crore"
 
-N051 · Twenty thousand crore, five thousand crore, one lakh crore. Which one is the authorised capital?
+N053 · Twenty thousand crore, five thousand crore, one lakh crore. Which one is the authorised capital?
 
 > 1 C: "20,000 · 5,000 · 1,00,000 crore: authorised capital?" · H: 7 s
 
-N052 · One lakh crore.
+N054 · One lakh crore.
 
 > 1 C: "Rs 1 LAKH CRORE"
 
-N053 · And what was the five thousand, shares or a grant?
+N055 · And what was the five thousand, shares or a grant?
 
 > 1 C: "Rs 5,000 crore: shares or grant?" · H: 6 s
 
-N054 · A grant.
+N056 · A grant.
 
 > 1 C: "GRANT"
 
 ## Who may own it
 
-N055 · At the start the government had every share, a hundred per cent.
+N057 · At the start the government had every share, a hundred per cent.
 
 > 1 C: "At the start: GOVERNMENT 100%"
 
-N056 · It may sell some. But it must always keep at least twenty-six per cent.
+N058 · It may sell some. But it must always keep at least twenty-six per cent.
 
 > 1 C: "Always at least 26%"
 
-N057 · In a government company it is fifty-one, so your hand goes to fifty-one by itself. Here it is twenty-six.
+N059 · In a government company it is fifty-one, so your hand goes to fifty-one by itself. Here it is twenty-six.
 
 > 1 C: "NOT 51%"
 
-N058 · Who can buy the others? Large and patient ones. The World Bank and such, state funds of other countries, pension funds, insurers, banks.
+N060 · Who can buy the others? Large and patient ones. The World Bank and such, state funds of other countries, pension funds, insurers, banks.
 
 > 1 C: "May hold shares: MULTILATERAL INSTITUTIONS · SOVEREIGN WEALTH FUNDS · PENSION FUNDS · INSURERS · BANKS"
 
-N059 · And you and I? No. A private person cannot buy its shares.
+N061 · And you and I? No. A private person cannot buy its shares.
 
 > 1 C: "NOT individuals"
 
-N060 · How much must the government keep at least?
+N062 · How much must the government keep at least?
 
 > 1 C: "Government's lowest share?" · H: 6 s
 
-N061 · Twenty-six per cent.
+N063 · Twenty-six per cent.
 
 > 1 C: "26%"
 
-N062 · A pension fund, a foreign state fund, a dentist from Bhopal. Who may not buy shares?
+N064 · A pension fund, a foreign state fund, a dentist from Bhopal. Who may not buy shares?
 
 > 1 C: "Pension fund · sovereign wealth fund · a dentist: who may NOT hold shares?" · H: 7 s
 
-N063 · The dentist.
+N065 · The dentist.
 
 > 1 C: "INDIVIDUALS"
 
 ## Who sits at the table
 
-N064 · The board is asked surprisingly often, so go round the table once. At the head sits the chairperson. The government chooses that person, after asking the Reserve Bank.
+N066 · The board is asked surprisingly often, so go round the table once. At the head sits the chairperson. The government chooses that person, after asking the Reserve Bank.
 
 > 1 C: "CHAIRPERSON: by the GOVERNMENT, after consulting RBI"
 
-N065 · Next to them are two officers of the government.
+N067 · Next to them are two officers of the government.
 
 > 1 C: "2 directors from the GOVERNMENT"
 
-N066 · The managing director does the daily work. This one is appointed by the board, and so are up to three deputies.
+N068 · The managing director does the daily work. This one is appointed by the board, and so are up to three deputies.
 
 > 1 C: "MANAGING DIRECTOR + up to 3 deputies: by the BOARD"
 
-N067 · The shareholders may choose up to three directors.
+N069 · The shareholders may choose up to three directors.
 
 > 1 C: "Up to 3 elected by SHAREHOLDERS"
 
-N068 · And then the independent directors, who have no business with the house. Remember at most three for them.
+N070 · But only those who hold ten per cent or more.
+
+> 1 C: "shareholders with 10% or more"
+
+N071 · And then the independent directors, who have no business with the house. Remember at most three for them.
 
 > 1 C: "INDEPENDENT DIRECTORS: up to 3"
 
-N069 · Who appoints these independent ones? Many say the government. No, the board does it, after a small committee has suggested the names.
+N072 · Who appoints these independent ones? Many say the government. No, the board does it, after a small committee has suggested the names.
 
 > 1 C: "Appointed by the BOARD, on advice of its Nomination and Remuneration Committee"
 
-N070 · One more governance point: regular banking laws do not apply to NaBFID automatically, only the specific provisions that the government notifies for it.
+N073 · One more governance point: regular banking laws do not apply to NaBFID automatically, only the specific provisions that the government notifies for it.
 
 > 1 C: "Banking Regulation Act, RBI Act: as far as the GOVERNMENT NOTIFIES"
 
-N071 · How many independent directors may there be?
+N074 · How many independent directors may there be?
 
 > 1 C: "Independent directors: at most?" · H: 6 s
 
-N072 · Three.
+N075 · Three.
 
 > 1 C: "3"
 
-N073 · And who appoints them?
+N076 · And who appoints them?
 
 > 1 C: "Appointed by?" · H: 6 s
 
-N074 · The board.
+N077 · The board.
 
 > 1 C: "The BOARD"
 
 ## Bhandara, Kanhan Commercial Bank
 
-N075 · Far from the noise, in Bhandara, a solar power firm has a plan for eighteen years. At Kanhan Commercial Bank Shirin reads it aloud, and Raghav stops her four times.
+N078 · Far from the noise, in Bhandara, a solar power firm has a plan for eighteen years. At Kanhan Commercial Bank Shirin reads it aloud, and Raghav stops her four times.
 
 > 1 C: "Kanhan Commercial Bank, Bhandara: solar plant, 18 years"
 
-N076 · We have mostly deposits for one year. What do we call the danger, if we lend for eighteen?
+N079 · We have mostly deposits for one year. What do we call the danger, if we lend for eighteen?
 
 > 1 C: "Deposits 1 year, loan 18 years: the danger?" · H: 7 s
 
-N077 · Asset-liability mismatch.
+N080 · Asset-liability mismatch.
 
 > 1 C: "ASSET-LIABILITY MISMATCH"
 
-N078 · The firm is private. Can it still go to NaBFID?
+N081 · The firm is private. Can it still go to NaBFID?
 
 > 1 C: "Private firm: may NaBFID lend?" · H: 6 s
 
-N079 · Yes.
+N082 · Yes.
 
 > 1 C: "YES"
 
-N080 · Raghav is pleased, and wants to buy ten shares of NaBFID for his son. Will he get them?
+N083 · Raghav is pleased, and wants to buy ten shares of NaBFID for his son. Will he get them?
 
 > 1 C: "Ten shares for his son?" · H: 6 s
 
-N081 · No. They are not for private persons.
+N084 · No. They are not for private persons.
 
 > 1 C: "NO: not for individuals"
 
-N082 · And in five years the plant runs, and our loan should go to someone else, so that we can lend again. Which fund takes over such loans?
+N085 · And in five years the plant runs, and our loan should go to someone else, so that we can lend again. Which fund takes over such loans?
 
 > 1 C: "Plant is ready: who takes over the bank's loan?" · H: 8 s
 
-N083 · An infrastructure debt fund.
+N086 · An infrastructure debt fund.
 
 > 1 C: "INFRASTRUCTURE DEBT FUND"
 
 ## Five questions, the way the paper asks them
 
-N084 · Back at the bridge, the workers have a tea break, so let us do five quick revision questions while it is quiet. First. In which year was NaBFID set up?
+N087 · Back at the bridge, the workers have a tea break, so let us do five quick revision questions while it is quiet. First. In which year was NaBFID set up?
 
 > 1 C: "1. NaBFID: year?" · H: 6 s
 
-N085 · In twenty twenty-one.
+N088 · In twenty twenty-one.
 
 > 1 C: "2021"
 
-N086 · Second. Which statement is wrong? It has both tasks. It takes public deposits. The Reserve Bank regulates it.
+N089 · Second. Which statement is wrong? It has both tasks. It takes public deposits. The Reserve Bank regulates it.
 
 > 1 C: "2. Both tasks · takes public deposits · regulated by RBI: which is WRONG?" · H: 8 s
 
-N087 · It takes public deposits.
+N090 · It takes public deposits.
 
 > 1 C: "Takes public deposits: WRONG"
 
-N088 · Third. A foreign fund lends to it, and the government guarantees. How high may the fee be?
+N091 · Third. A foreign fund lends to it, and the government guarantees. How high may the fee be?
 
 > 1 C: "3. Guarantee fee: at most?" · H: 6 s
 
-N089 · Zero point one per cent.
+N092 · Zero point one per cent.
 
 > 1 C: "0.1%"
 
-N090 · Fourth. Who chooses the chairperson, and whom must they ask first?
+N093 · Fourth. Who chooses the chairperson, and whom must they ask first?
 
 > 1 C: "4. Chairperson: chosen by? After asking?" · H: 7 s
 
-N091 · The government, after asking the Reserve Bank.
+N094 · The government, after asking the Reserve Bank.
 
 > 1 C: "GOVERNMENT, after consulting RBI"
 
-N092 · Fifth. NIIF or NaBFID, which one is older?
+N095 · Fifth. NIIF or NaBFID, which one is older?
 
 > 1 C: "5. Older: NIIF or NaBFID?" · H: 6 s
 
-N093 · NIIF, from twenty fifteen.
+N096 · NIIF, from twenty fifteen.
 
 > 1 C: "NIIF, 2015"
 
 ## From memory
 
-N094 · They are hitting again, so think while you walk to the bank with me. What are the three amounts of money in the tank, and what is each one?
+N097 · They are hitting again, so think while you walk to the bank with me. What are the three amounts of money in the tank, and what is each one?
 
 > 1 M: LONG MONEY FOR INFRASTRUCTURE → Government budget, banks, funds → Helpers: NIIF 2015 · InvIT (ready assets) · IDF (takes over loans) · GIFT City → NaBFID 2021, Mumbai, 5th AIFI, RBI → tasks: financial + developmental → money: 1 lakh crore authorised, 20,000 shares, 5,000 grant, fee 0.1% → owners: government 26% at least, no individuals → board: chairperson by government, MD and independents (3) by board · H: 14 s
 
-N095 · One lakh crore authorised, twenty thousand crore for shares, five thousand crore as a grant.
+N098 · One lakh crore authorised, twenty thousand crore for shares, five thousand crore as a grant.
 
 > 1 C: "1,00,000 · 20,000 · 5,000 crore"
 
-N096 · And the lowest share that the government may have?
+N099 · And the lowest share that the government may have?
 
 > 1 C: "Lowest share?" · H: 6 s
 
-N097 · Twenty-six per cent.
+N100 · Twenty-six per cent.
 
 > 1 C: "26%"
 
-N098 · Under the bridge fourteen women wash milk cans. They want a loan too. Not for eleven years, only for four buffaloes. They have no land, no gold, and no paper with a stamp.
+N101 · Under the bridge fourteen women wash milk cans. They want a loan too. Not for eleven years, only for four buffaloes. They have no land, no gold, and no paper with a stamp.
 
 > 1 C: "14 women, 4 buffaloes, no land, no gold"
 
-N099 · What have they got that a bank can trust? Look at them for a moment before you answer. We go down to them next time.
+N102 · What have they got that a bank can trust? Look at them for a moment before you answer. We go down to them next time.
 
 > 1 C: "What can the bank trust?"

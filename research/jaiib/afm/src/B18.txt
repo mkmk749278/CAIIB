@@ -1,0 +1,113 @@
+# B18 · "When the screen goes dark" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: B7.1 to B7.8 (computerised accounting; core banking).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · rules as on 31 December 2026". RBI IT Governance Directions, 2023 (recovery drills); the rest is general knowledge of systems.
+- Story: Porunai Bank, Tenkasi: Ponnusamy, Thenmozhi, Zakira, Isakki. Case: Vettar Bank, Nannilam: Hemalatha, Sikandar.
+- Greeting / goodbye: fresh for B18.
+===
+## Opening
+Hold the candle higher, Thenmozhi, he cannot see his lines. Ponnusamy writes three slips by hand while the current is off, and he enjoys every one of them. || JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · Rules as on 31 December 2026
+Is the balance gone when the screen is dark? No. It does not live in this room. Where it lives, you will know in a few minutes. || the BALANCE does not live in the branch
+First we compare the pencil with the machine. Then we look inside the machine, a few words that the paper asks. And then we travel to the place where all balances of the bank live. || 1 PENCIL and MACHINE 2 the WORDS 3 the SOFTWARE 4 how banks got computers 5 CORE BANKING
+## Pencil and machine
+Watch his hand. He writes the entry. Then he takes it over into one page, and into the other page. Three times the same figure. || MANUAL: entry → posted by hand, each side
+The machine wants it once. You type the voucher, and the account, the ledger and the trial balance change in the same second. || COMPUTER: SINGLE-POINT ENTRY: one voucher updates ALL books
+But the rules are the same. A debit is a debit, in pencil or in light. || same DOUBLE-ENTRY principles
+The machine's work has four steps. Put in, store, process, report. || INPUT → STORE → PROCESS → REPORT
+What does it do better? It is quick. It never adds wrongly. It can take a million entries as calmly as ten. And the reports are there at once. || + SPEED · ACCURACY in arithmetic · RELIABLE · SCALABLE · instant REPORTS, trial balance any time
+It also needs no cupboard full of ledgers. A copy lies safely in another place. || + little PAPER · BACKUP · role-based access
+And what does it do worse? Look around you. No current, no work. || − depends on POWER, hardware
+It is expensive at the beginning, the staff must be trained, and thieves can come through the line. || − high INITIAL COST · TRAINING · CYBER attacks
+Does one posting in a computer system have to be typed twice, for debit and for credit? || computer: type both postings SEPARATELY? || 6
+No. One voucher, once. || NO: SINGLE entry point
+A list says, speed, fewer errors, reports at once, and fraud is completely impossible. Which one is not true? || Speed · fewer errors · instant reports · NO FRAUD at all: which is NOT an advantage? || 8
+That fraud is impossible. || "complete elimination of fraud" ✗
+## Rubbish in, rubbish out
+Isakki asks, can this machine make a mistake? It adds rightly. But suppose Thenmozhi types the electricity bill into the account for furniture. || electricity bill → posted to FURNITURE
+Debit and credit are equal. No red light comes on. The balance sheet is wrong all the same. || debit = credit → NO warning
+This is a logical error. The machine believes what you tell it. || LOGICAL ERROR: wrong code, wrong sign, wrong formula
+People who work with computers say, garbage in, garbage out. || GIGO: GARBAGE IN, GARBAGE OUT
+So we need helpers. One types, another one checks and lets it pass. Maker and checker. || MAKER-CHECKER: two persons
+And the machine writes a diary. Who changed what, when, and what stood there before. This diary is called the audit trail. || AUDIT TRAIL: user · time · OLD value · NEW value
+Somebody has changed an amount at eleven at night. Where do you see who it was? || who CHANGED an entry at 11 pm? || 6
+In the audit trail. || AUDIT TRAIL
+A wrong account code. Which kind of error is it? || WRONG ACCOUNT CODE: which error? || 6
+A logical error. || LOGICAL ERROR
+## A few words from inside
+There are three kinds of computers. One measures things that flow, like heat or pressure. Think of an old thermometer. Analog. || ANALOG: continuous quantities: temperature, pressure, voltage · science, engineering
+One counts in zeros and ones. That is ours, digital. And one can do both, hybrid. || DIGITAL: 0 and 1: ACCOUNTING, banking · HYBRID: both
+Which kind of computer keeps accounts? || ACCOUNTING: which computer? || 6
+A digital one. || DIGITAL
+Two hundred, the seventh of May, Muthammal. These are data, raw facts. If I sort them, and you see who is late, that is information. || DATA: raw facts → INFORMATION: processed, useful
+Data live in a database, and a program looks after them, the database management system. || DATABASE · DBMS
+If it stores them in tables that are linked with each other, it is relational. A row is one customer. A column is one property, for example the account number. || RDBMS: TABLES · ROW = record · COLUMN = attribute · linked by KEYS · language SQL
+And every account has a number that tells where it belongs, assets, income, expenses. The list of all these numbers is the chart of accounts. || CHART OF ACCOUNTS: codes for asset, liability, equity, income, expense
+A summary of customers who pay late. Is that data or information? || list of LATE PAYERS, sorted: data or information? || 6
+Information. || INFORMATION
+## Which program does Sankari buy?
+Sankari wants a program for her pickles. In the shop there are three kinds, as with clothes. || accounting SOFTWARE: three kinds
+From the rack, ready to use. Cheap, quick, and it does not fit everywhere. || READY-TO-USE: low cost, quick, rigid
+From the rack, but the tailor changes it. Customised. || CUSTOMISED: a standard package, CHANGED for you
+And sewn for her alone, from the first thread. Tailor-made. Expensive, and it takes long. That is for the very large. || TAILOR-MADE: built from nothing, costly, exact fit
+Such a program does more than ledgers. It keeps the stock and the wages, reconciles the bank, and prepares GST and the tax that is deducted at source. || + STOCK · PAYROLL · BANK RECONCILIATION · GST · TDS
+A standard package was changed for a hospital. Is it customised or tailor-made? || standard package, CHANGED: customised or tailor-made? || 7
+Customised. || CUSTOMISED
+## How the machine came to us
+Ponnusamy was there when it came. In nineteen eighty-three a committee sat down under Doctor Rangarajan, and it planned the first machines for the banks. || RANGARAJAN COMMITTEE, 1983-84: first plan for computers in banks
+In eighty-eight there was a second one, under the same man, for the plan of the nineties. || 2nd RANGARAJAN COMMITTEE, 1988: plan for 1990 to 1994
+First there was one machine at one counter, it only posted the ledger. ALPM, advanced ledger posting machine. || 1. ALPM: ADVANCED LEDGER POSTING MACHINE
+Then the whole branch had computers, but only this branch. Total branch automation. || 2. TOTAL BRANCH AUTOMATION (TBA)
+Muthammal could take her money here, and nowhere else. And then all branches were tied together. Core banking. || 3. CORE BANKING SOLUTION (CBS) → 4. digital banking
+Core banking, ledger posting machine, branch automation. Which came first? || CBS · ALPM · TBA: which came FIRST? || 7
+The ledger posting machine. || ALPM
+## Where the balances live
+Now to our question. In a cool hall, far from here, stand the machines of the whole bank. The data centre. There Muthammal's balance lives, only there. || central DATA CENTRE: the master accounts live ONLY there
+Our screens are windows. Core stands for centralised online real-time environment. || CORE = CENTRALISED ONLINE REAL-TIME ENVIRONMENT
+So she can go to any branch, or to a cash machine in Delhi at midnight. She is a customer of the bank, not of the branch. || ANYWHERE, ANYTIME banking
+And how do we reach the hall? The screens in this room are tied together by a small net, LAN, local area network. || LAN: inside ONE branch or building
+All branches together with the hall hang in a wide one, WAN. And one for a single city is called MAN. || WAN: branches ↔ data centre, across the country · MAN: one CITY
+A branch in Tenkasi and the data centre in Mumbai. Which net? || Tenkasi ↔ Mumbai: LAN, MAN or WAN? || 6
+WAN, wide area network. || WAN
+In the hall many programs run on UNIX, some of them in a very old language, COBOL. It is older than Ponnusamy's service, and just as reliable. || UNIX / Linux, mainframe · COBOL · RDBMS
+A payment is posted at once, real time. But some work waits for the night, for all accounts together. Interest, for example. || REAL TIME: customer transactions ↔ BATCH: grouped work
+The night work is called end of day. And in the morning the date is changed, beginning of day. || EOD: END OF DAY: interest accrual, balancing · BOD: BEGINNING OF DAY
+Between the systems the data should run through without a human hand. Straight through processing. || STP: STRAIGHT THROUGH PROCESSING: no manual touch
+The bank has some inner accounts too, for open items. Suspense, inter-office, and the pointing account, where each item waits until its partner arrives. || OFFICE accounts: SUSPENSE · INTER-OFFICE · POINTING (item matched with item)
+A question asks which of them always needs a reference number to be opened on the screen. The answer that students report is, none of them. || recalled answer: none of these needs one fixed reference number for access
+Interest for all savings accounts, real time or batch? || interest on ALL savings accounts: real time or batch? || 6
+Batch, at the end of the day. || BATCH, EOD
+And if the hall itself goes dark? There is a second hall, in another city. At least every half year the bank must practise the move, for a full working day. || DISASTER RECOVERY site: DRILL at least every HALF-YEAR
+How long may it take until we work again? That is recovery time. How much data may be lost? That is recovery point, and it should be almost nothing. || RTO: TIME until we work again · RPO: DATA that may be lost, near ZERO
+## Nannilam, Vettar Bank
+Now let us test you in a town with two temples and one generator. At Vettar Bank in Nannilam, Hemalatha looks at the screens, and Sikandar learns. || Vettar Bank, Nannilam
+The line to the data centre is cut. Sikandar looks for the balances on the computer of the branch. Will he find them? || line cut: balances on the BRANCH computer? || 7
+No. They live only in the data centre. || NO: only in the DATA CENTRE
+A salesman promises that with core banking the bank can charge a fee for each click, and that this is its real benefit. Is it? || "benefit of CBS: a FEE for every transaction": right? || 7
+No. The benefit is banking anywhere, at once, with less work. || ✗ not a benefit
+Sikandar types a loan, and he wants to approve it himself. Which rule says no? || types AND approves: which rule is broken? || 6
+Maker and checker. || MAKER-CHECKER
+The last recovery drill was fourteen months ago. || last RECOVERY DRILL 14 months ago
+Is that in order? || In order? || 6
+No. Every half year. || NO: HALF-YEARLY
+## Five questions, the way the paper asks them
+Leave the candle burning, the current will need another minute. First. What does core stand for in core banking? || 1. CORE = ? || 9
+Centralised online real-time environment. || CENTRALISED ONLINE REAL-TIME ENVIRONMENT
+Second. Which computer measures temperature and pressure? || 2. Temperature, pressure: which computer? || 6
+An analog one. || ANALOG
+Third. Name one disadvantage of accounts on a computer. || 3. Computerised accounting: one DISADVANTAGE?
+Which one comes to your mind? || one is enough || 7
+High cost at the beginning, or the danger of attacks, or no work without power. || INITIAL COST · CYBER risk · POWER
+Fourth. Garbage in, what comes out? || 4. GIGO: garbage in → ? || 6
+Garbage. || GARBAGE OUT
+Fifth. Which committee planned the first computers in Indian banks? || 5. First plan for BANK COMPUTERS: which committee? || 6
+The Rangarajan Committee. || RANGARAJAN COMMITTEE, 1983-84
+## From memory
+Blow out the candle, and think of the dark hall far away. || M: ONE ENTRY updates all books → same double entry → quick, but power, cost, attacks · GIGO, logical errors → MAKER-CHECKER, AUDIT TRAIL → ANALOG / DIGITAL / HYBRID → READY · CUSTOMISED · TAILOR-MADE → RANGARAJAN 1983, 1988 → ALPM → TBA → CBS → LAN, WAN → real time, EOD batch → drill half-yearly
+What were the three stations from one machine to core banking? || ALPM → ? → ? || 9
+The ledger posting machine, total branch automation, core banking. || ALPM · TOTAL BRANCH AUTOMATION · CORE BANKING
+What does an audit trail tell you? || AUDIT TRAIL: what does it show? || 8
+Who changed something, when, and what stood there before. || WHO · WHEN · OLD and NEW value
+The light comes back. On all screens the same picture, and Muthammal's balance is there, to the last paisa. || the balance is still there
+Ponnusamy puts his pencil away. Now you can read accounts and write them, he says. That was the past. Tomorrow it is about the future. || accounts = the PAST · finance = the FUTURE
+For Sankari sits at the door with a letter from Chennai. Somebody wants ten times as many jars. Shall she dare it, and with whose money? || next: MODULE C: FINANCIAL MANAGEMENT

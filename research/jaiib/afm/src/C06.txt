@@ -1,0 +1,104 @@
+# C06 · "How long does a jar stand there?" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: C2.5 (turnover of stock, debtors, creditors, fixed assets, total assets, working capital).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module C · May / June 2027 · rules as on 31 December 2026". General knowledge; every sum solved in two ways, on a basic calculator; year of 360 days unless the question says 365.
+- Story: Kuttalam and Tenkasi: Sankari, Esakkiammal, Thenmozhi, Zakira. Case: Malattar Bank, Kadaladi: Regina, Faizal.
+- Greeting / goodbye: fresh for C06.
+===
+## Opening
+Esakkiammal pulls a jar from the back row and blows the dust off. Lemon, she reads, made in March. It is December. || JAIIB Accounting & Financial Management for Bankers · Module C · May / June 2027 · Rules as on 31 December 2026
+This jar has cost garlic, oil, salt and work in March, and it has not brought a rupee since then. Money that stands still. || STOCK = money that stands still
+Today we measure speed. How quickly does stock become a sale, a sale become cash, and when do we have to pay ourselves? Three speeds, and one way to count them all. || SPEED: 1 STOCK · 2 DEBTORS · 3 CREDITORS → turnover in TIMES, period in DAYS
+## The jar
+We want to know how many times in the year the shed was sold empty. Take what the sold goods have cost. Nine lakh. || COST OF GOODS SOLD: 9,00,000
+And how much stock is there usually? In April it was one lakh twenty thousand, now one lakh eighty thousand. The middle of it? || opening 1,20,000 · closing 1,80,000: AVERAGE? || 9
+One lakh fifty thousand. || (1,20,000 + 1,80,000) ÷ 2 = 1,50,000
+Now divide the nine lakh by it. || 9,00,000 ÷ 1,50,000
+How many times? || STOCK TURNOVER = ? || 8
+Six times. || 6 times
+This is the inventory turnover, or stock turnover ratio. It tells whether the stock is used well. || INVENTORY (STOCK) TURNOVER = COST OF GOODS SOLD ÷ AVERAGE INVENTORY
+Why cost, and not sales? Because the stock is in the books at cost. We compare like with like. || COST with COST
+And six times a year means, how many days does a jar stand there? The year has three hundred and sixty. || 360 ÷ 6 = ? || 8
+Sixty days. || HOLDING PERIOD = 360 ÷ TURNOVER = 60 days
+What is the denominator of the stock turnover ratio? || STOCK TURNOVER: the DENOMINATOR? || 6
+The average inventory. || AVERAGE INVENTORY
+Stock at the beginning fifty thousand, at the end sixty thousand. The goods sold have cost two lakh twenty thousand. || 50,000 · 60,000 · cost 2,20,000
+The turnover? || STOCK TURNOVER? || 12
+Four times. || 2,20,000 ÷ 55,000 = 4 times
+Now backwards. Four times, and a cost of eight lakh. How large is the average stock? || TURNOVER 4 · COST 8,00,000: AVERAGE STOCK? || 9
+Two lakh. || Rs 2,00,000
+## When they hide the cost
+The examiner likes to hide the cost. He gives you sales of fifteen lakh and a gross profit of twenty per cent. || SALES 15,00,000 · GROSS PROFIT 20% · stock 1,20,000 → 1,80,000
+A gross profit of twenty per cent means, the cost is eighty per cent. How much is that? || COST = 80% of 15,00,000 = ? || 9
+Twelve lakh. || Rs 12,00,000
+And with the average stock of one lakh fifty thousand? || 12,00,000 ÷ 1,50,000 = ? || 8
+Eight times. || 8 times
+Who divides the sales instead, gets ten, and ten stands among the options. || SALES ÷ stock = 10: the TRAP
+## The hotels
+The jar is sold. But the hotels write it down and pay later. How quickly does the money come? || DEBTORS: customers who owe us
+Only credit sales count here, for who pays at once is no debtor. Twelve lakh. || NET CREDIT SALES: 12,00,000 (no cash sales, no returns)
+And below, what the hotels usually owe. Two lakh on average. If they have signed bills, add those too. || AVERAGE DEBTORS + BILLS RECEIVABLE: 2,00,000
+Twelve divided by two? || DEBTORS TURNOVER = 12 ÷ 2 = ? || 6
+Six times. || 6 times
+And in days, three hundred and sixty divided by six, sixty days. This is the average collection period. Some call it debtors velocity. || AVERAGE COLLECTION PERIOD = 360 ÷ 6 = 60 days (debt collection period, debtors velocity)
+Is a high turnover of debtors good or bad? || HIGH debtors turnover: good or bad? || 6
+Good. The money comes quickly. || GOOD: fast collection
+If it becomes slower from year to year, what does the owner do? She looks at who pays late, and she gives less credit. || slower → check LATE payers, tighten CREDIT
+Now the full sum, as the paper sets it. Sales twenty lakh, cash sales five lakh. Debtors at first two lakh forty thousand, at last three lakh sixty thousand. || SALES 20,00,000 · CASH 5,00,000 · debtors 2,40,000 → 3,60,000
+Credit sales, fifteen lakh. And the average of the debtors? || AVERAGE DEBTORS = ? || 8
+Three lakh. || Rs 3,00,000
+So five times. How many days? || 360 ÷ 5 = ? || 8
+Seventy-two. || 72 days
+And if the question says three hundred and sixty-five, then seventy-three. Always look which year they want. || 365 days → 73
+Credit sales one lakh twenty thousand, debtors twenty thousand, bills receivable ten thousand. The debtors turnover? || CREDIT SALES 1,20,000 · DEBTORS 20,000 · BILLS 10,000: TURNOVER? || 11
+Four times. The bills belong to it. || 1,20,000 ÷ 30,000 = 4 times
+Four times a year, how many months do they need? || 12 ÷ 4 = ? || 6
+Three months. || 3 months
+## The garlic dealer
+Now from the other side. How long do we let the dealer wait? Purchases on credit, seven lakh twenty thousand. We owe him one lakh twenty thousand on average. || CREDIT PURCHASES 7,20,000 · AVERAGE CREDITORS 1,20,000
+How many times? || CREDITORS TURNOVER = ? || 9
+Six times, sixty days. || 6 times · AVERAGE PAYMENT PERIOD = 60 days
+And now put the three speeds in one line. A jar stands sixty days, the hotel pays after sixty more. That is one hundred and twenty days. But the dealer waits only sixty. || STOCK 60 + DEBTORS 60 = 120 days · CREDITORS 60 days
+So for how many days must somebody else bridge the gap? || the GAP: how many days? || 9
+Sixty. And this somebody is the bank. || 60 days = WORKING CAPITAL loan
+## The large wheels
+You can ask the whole business the same question. Sankari's sales are fifteen lakh. || SALES 15,00,000
+Her shed and machine are worth six lakh. Fifteen divided by six? || FIXED ASSETS TURNOVER = 15 ÷ 6 = ? || 8
+Two point five. Each rupee in the machine makes two and a half rupees of sales. || 2.5 times
+All her assets are twelve lakh. Fifteen divided by twelve? || TOTAL ASSETS TURNOVER = 15 ÷ 12 = ? || 8
+One point two five. || 1.25 times
+And her working capital is three lakh. Fifteen divided by three is five times. || WORKING CAPITAL TURNOVER = SALES ÷ NET WORKING CAPITAL = 5 times
+Here you use sales on top, for sales are the work of all assets together. Only the stock wants the cost. || SALES on top · STOCK: COST on top
+Which figure is on top for the working capital turnover? || WORKING CAPITAL TURNOVER: on top? || 6
+The net sales. || NET SALES
+## Kadaladi, Malattar Bank
+Now let us test you at the coast of the salt pans. At Malattar Bank in Kadaladi, Regina looks at a salt trader, and Faizal calculates. || Malattar Bank, Kadaladi
+Gross sales twenty-eight lakh fifty thousand. Cash sales three lakh fifty thousand, returns one lakh. The net credit sales? || 28,50,000 − 3,50,000 − 1,00,000 = ? || 11
+Twenty-four lakh. || Rs 24,00,000
+Debtors and bills were two lakh twenty thousand at first and three lakh at last. The average? || 2,20,000 · 3,00,000: AVERAGE? || 9
+Two lakh sixty thousand. || Rs 2,60,000
+And the turnover? || 24,00,000 ÷ 2,60,000 = ? || 11
+Nine point two three times. || 9.23 times
+A second trader. Credit sales ten lakh, average debtors one lakh sixty thousand, a year of three hundred and sixty-five days. || CREDIT SALES 10,00,000 · DEBTORS 1,60,000 · 365 days
+How many days does he wait for his money? || COLLECTION PERIOD? || 14
+Fifty-eight point four. Ten lakh by one lakh sixty thousand is six point two five. || 365 ÷ 6.25 = 58.4 days
+## Five questions, the way the paper asks them
+Put the dusty jar on the table, it shall watch you. First. Which ratio shows whether the stock is used well? || 1. Is the STOCK used well: which ratio? || 6
+The stock turnover ratio. || INVENTORY TURNOVER
+Second. What is on top in the debtors turnover? || 2. DEBTORS TURNOVER: the NUMERATOR? || 6
+Net credit sales. || NET CREDIT SALES
+Third. Debtors turnover six times. The collection period in a year of three hundred and sixty days? || 3. TURNOVER 6 · 360 days: COLLECTION PERIOD? || 7
+Sixty days. || 60 days
+Fourth. Goods sold at a cost of two lakh, average stock fifty thousand. The turnover? || 4. COST 2,00,000 · STOCK 50,000: TURNOVER? || 7
+Four times. || 4 times
+Fifth. Credit sales thirty-six lakh, debtors three lakh. How many days? || 5. CREDIT SALES 36,00,000 · DEBTORS 3,00,000 · 360 days: DAYS? || 11
+Thirty. Twelve times a year. || 12 times → 30 days
+## From memory
+Say it while Esakkiammal carries the jars out. || M: STOCK = COST ÷ average stock → 360 ÷ times = DAYS → DEBTORS = CREDIT SALES ÷ (debtors + bills) → collection period → CREDITORS = CREDIT PURCHASES ÷ creditors → stock days + debtor days − creditor days = the gap → FIXED, TOTAL ASSETS, WORKING CAPITAL: SALES on top
+What stands on top in each of the three, stock, debtors, creditors? || on TOP: STOCK? DEBTORS? CREDITORS? || 13
+The cost of goods sold, the credit sales, the credit purchases. || COST OF GOODS SOLD · CREDIT SALES · CREDIT PURCHASES
+And how do you turn times into days? || TIMES → DAYS? || 7
+Three hundred and sixty, or three hundred and sixty-five, divided by the times. || 360 (or 365) ÷ TIMES
+The lemon jar goes back to the kitchen, for the family. It has earned nothing, says Sankari. || earned NOTHING
+And the others, asks Zakira, do they earn enough? Bring me the profit and loss account. || next: PROFITABILITY

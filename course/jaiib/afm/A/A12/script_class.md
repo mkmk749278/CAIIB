@@ -102,7 +102,7 @@ N022 · And when a customer brings jars back, she gives him a credit note.
 
 > 1 C: "CREDIT NOTE: to the CUSTOMER, for goods he brings BACK"
 
-N023 · And a bank has many ledgers for its customers, so there is one above them all, the general ledger. It has a control account for each of them, and also the profit and loss, and all assets and debts.
+N023 · Back to the ledgers for a moment. A bank has many ledgers for its customers, so it keeps one master book above them all, the general ledger. It holds a control account for each customer ledger, and also the profit and loss, and all assets and debts.
 
 > 1 C: "GENERAL LEDGER: CONTROL accounts of all personal ledgers + profit and loss + assets and liabilities"
 
@@ -128,11 +128,11 @@ N028 · Now to the cupboards. Isakki opens the first one. On the door it says, p
 
 > 1 C: "PERSONAL ACCOUNTS"
 
-N029 · Here are real people, Ram, Fathima, Joseph. They are natural persons.
+N029 · Inside are real people like Ram, Fathima and Joseph. We call them natural persons.
 
 > 1 C: "NATURAL persons: Ram, Fathima"
 
-N030 · Here are companies, clubs, banks. They are persons for the law, artificial persons. So the account that you have with a bank is a personal account, and so is a loan from it.
+N030 · Next to them are companies, clubs and banks. For the law they are persons too, artificial persons. So the account that you have with a bank is a personal account, and so is a loan from it.
 
 > 1 C: "ARTIFICIAL persons: company, BANK, bank LOAN"
 
@@ -148,7 +148,7 @@ N033 · Because it stands for a man, the landlord who still waits for his money.
 
 > 1 C: "REPRESENTATIVE personal account: a PERSON stands behind it"
 
-N034 · Salary still to be paid, insurance paid in advance, rent that somebody still owes you, commission that came too early. All of them.
+N034 · Salary still to be paid, insurance paid in advance, rent that somebody still owes you, and commission received in advance. All of these belong here.
 
 > 1 C: "OUTSTANDING · PREPAID · RECEIVABLE · RECEIVED IN ADVANCE = PERSONAL"
 
@@ -236,140 +236,144 @@ N054 · These two accounts are nominal themselves.
 
 > 1 C: "TRADING, PROFIT AND LOSS ACCOUNT = NOMINAL"
 
-N055 · The other two cupboards stay full. Personal and real accounts are carried forward into the balance sheet and into the next year.
+N055 · But money that comes from the owners is never income. Sometimes a company sells a new share of ten rupees for fifteen. The extra five is called a premium. It is a capital receipt, and goes into the reserves.
+
+> 1 C: "SHARE PREMIUM = CAPITAL RECEIPT → RESERVES, not income"
+
+N056 · The other two cupboards stay full. Personal and real accounts are carried forward into the balance sheet and into the next year.
 
 > 1 C: "PERSONAL and REAL → BALANCE SHEET, carried forward"
 
-N056 · There is also another way to sort, the modern one. It has five boxes. Assets, liabilities, capital, income, expenses.
+N057 · Besides these three cupboards there is a modern way to sort accounts, into five boxes. They are assets, liabilities, capital, income and expenses.
 
 > 1 C: "MODERN: 5 kinds: ASSETS · LIABILITIES · CAPITAL · REVENUE · EXPENSES"
 
-N057 · Salary, salary outstanding. Which kind is each one?
+N058 · Salary, salary outstanding. Which kind is each one?
 
 > 1 C: "Salary · salary outstanding: which kinds?" · H: 9 s
 
-N058 · Salary is nominal. Salary outstanding is personal.
+N059 · Salary is nominal. Salary outstanding is personal.
 
 > 1 C: "NOMINAL · PERSONAL"
 
-N059 · Personal, real, nominal, notional. Which one does not exist?
+N060 · Personal, real, nominal, notional. Which one does not exist?
 
 > 1 C: "Personal · real · nominal · notional: which does NOT exist?" · H: 7 s
 
-N060 · Notional.
+N061 · Notional.
 
 > 1 C: "NOTIONAL"
 
-N061 · Which two kinds go into the balance sheet?
+N062 · Which two kinds go into the balance sheet?
 
 > 1 C: "Into the balance sheet: which two?" · H: 7 s
 
-N062 · Personal and real.
+N063 · Personal and real.
 
 > 1 C: "PERSONAL · REAL"
 
 ## Tirunelveli, Ramanadhi Commercial Bank
 
-N063 · Now let us test this with a full pile. In Tirunelveli, a halwa maker has brought his papers in a sweet box to Ramanadhi Commercial Bank. Nagoor holds up a slip, and Deepa names the cupboard.
+N064 · Now let us test this with a full pile. In Tirunelveli, a halwa maker has brought his papers in a sweet box to Ramanadhi Commercial Bank. Nagoor holds up a slip, and Deepa names the cupboard.
 
 > 1 C: "Ramanadhi Commercial Bank, Tirunelveli"
 
-N064 · Rent paid, a machine bought, money given to a supplier. Which three kinds?
+N065 · Rent, a machine, and a supplier. Which three kinds of account?
 
 > 1 C: "Rent paid · machine · supplier paid: which kinds?" · H: 12 s
 
-N065 · Nominal, real, personal.
+N066 · Nominal, real, personal.
 
 > 1 C: "NOMINAL · REAL · PERSONAL"
 
-N066 · The bank has rented his front room for an A-T-M, and has not paid yet. Rent receivable, fifty thousand. Which kind?
+N067 · The bank has rented his front room for an A-T-M, and has not paid yet. Rent receivable, fifty thousand. Which kind?
 
 > 1 C: "Rent receivable Rs 50,000: which kind?" · H: 8 s
 
-N067 · Personal. The bank owes it to him.
+N068 · Personal. The bank owes it to him.
 
 > 1 C: "PERSONAL"
 
-N068 · Carriage, rent outstanding, salary outstanding. Which one is different?
+N069 · Carriage, rent outstanding, salary outstanding. Which one is different?
 
 > 1 C: "Carriage · rent outstanding · salary outstanding: odd one out?" · H: 8 s
 
-N069 · Carriage. It is nominal, the others are personal.
+N070 · Carriage. It is nominal, the others are personal.
 
 > 1 C: "CARRIAGE: NOMINAL"
 
-N070 · He sent bad sugar back to the mill. Which note goes with it?
+N071 · He sent bad sugar back to the mill. Which note goes with it?
 
 > 1 C: "Sugar sent back: which note?" · H: 6 s
 
-N071 · A debit note.
+N072 · A debit note.
 
 > 1 C: "DEBIT NOTE"
 
 ## Five questions, the way the paper asks them
 
-N072 · Isakki sneezes, because of the dust, so five quick questions and then out. First. Which purchases are recorded in the purchases book?
+N073 · Isakki sneezes, because of the dust, so five quick questions and then out. First. Which purchases are recorded in the purchases book?
 
 > 1 C: "1. Purchases book: which purchases?" · H: 8 s
 
-N073 · Goods bought on credit.
+N074 · Goods bought on credit.
 
 > 1 C: "GOODS on CREDIT"
 
-N074 · Second. Interest, capital, Ram, rent outstanding. Which one is not personal?
+N075 · Second. Interest, capital, Ram, rent outstanding. Which one is not personal?
 
 > 1 C: "2. Interest · capital · Ram · rent outstanding: NOT personal?" · H: 8 s
 
-N075 · Interest.
+N076 · Interest.
 
 > 1 C: "INTEREST: nominal"
 
-N076 · Third. In which ledger are the control accounts kept?
+N077 · Third. In which ledger are the control accounts kept?
 
 > 1 C: "3. Control accounts: which ledger?" · H: 6 s
 
-N077 · In the general ledger.
+N078 · In the general ledger.
 
 > 1 C: "GENERAL LEDGER"
 
-N078 · Fourth. Stock of goods. Which kind of account?
+N079 · Fourth. Stock of goods. Which kind of account?
 
 > 1 C: "4. Stock: which kind?" · H: 6 s
 
-N079 · Real.
+N080 · Real.
 
 > 1 C: "REAL"
 
-N080 · Fifth. A company gets more for its new shares than their face value, a premium. Is this the income of the year?
+N081 · Fifth. A company gets more for its new shares than their face value, a premium. Is this the income of the year?
 
 > 1 C: "5. Share premium: revenue income?" · H: 7 s
 
-N081 · No. It is a capital receipt, and it goes into the reserves.
+N082 · No. It is a capital receipt, and it goes into the reserves.
 
 > 1 C: "NO: CAPITAL RECEIPT"
 
 ## From memory
 
-N082 · The lamp goes out, so picture it in your head. What is written on the three cupboard doors?
+N083 · The lamp goes out, so picture it in your head. What is written on the three cupboard doors?
 
 > 1 M: PAPER → JOURNAL → LEDGER (posting) → TRIAL BALANCE → ADJUST → STATEMENTS → PERSONAL: natural, artificial (bank), representative (outstanding, prepaid) → REAL: cash, machine, stock, goodwill, patent → NOMINAL: costs, incomes, closed every year → DEBIT NOTE to supplier · CREDIT NOTE to customer · H: 12 s
 
-N083 · Persons, things, and costs with incomes.
+N084 · Persons, things, and costs with incomes.
 
 > 1 C: "PERSONAL · REAL · NOMINAL"
 
-N084 · Cash and bank. Which one is a thing, and which one a person?
+N085 · Cash and bank. Which one is a thing, and which one a person?
 
 > 1 C: "Cash · bank: thing or person?" · H: 7 s
 
-N085 · Cash is a thing, bank is a person.
+N086 · Cash is a thing, bank is a person.
 
 > 1 C: "CASH REAL · BANK PERSONAL"
 
-N086 · Now for each cupboard there is one short rule. It tells you left or right, and you will never need another one.
+N087 · Now for each cupboard there is one short rule. It tells you left or right, and you will never need another one.
 
 > 1 C: "One RULE for each cupboard"
 
-N087 · We learn the three rules under the waterfall at Kuttalam, because there you can see what comes in and what goes out. Bring a towel.
+N088 · We learn the three rules under the waterfall at Kuttalam, because there you can see what comes in and what goes out. Bring a towel.
 
 > 1 C: "The three golden rules: next"

@@ -196,7 +196,7 @@ N044 · A company has twenty per cent or more of the votes in another. It has a 
 
 > 1 C: "SIGNIFICANT INFLUENCE, usually 20% or more → ASSOCIATE → AS 23"
 
-N045 · And it is shown in one line, by the equity method.
+N045 · And instead of adding every item, it is shown in one single line as the investor's share, called the equity method.
 
 > 1 C: "shown by the EQUITY METHOD"
 
@@ -246,19 +246,19 @@ N056 · First, A-S seventeen, segment reporting: a large firm shows its results 
 
 > 1 C: "AS 17, SEGMENT REPORTING: by business and by region"
 
-N057 · Twenty-two. The tax office counts the profit in one way, and the books in another. Some differences go away again with time. The tax on them is called deferred tax.
+N057 · Next, A-S twenty-two. The tax office counts the profit in one way, and the books in another. Some differences go away again with time, so the tax delayed or adjusted to a later year is called deferred tax.
 
 > 1 C: "AS 22, TAXES ON INCOME: TIMING differences → DEFERRED TAX"
 
-N058 · Twenty-four. A part of the business is being closed or sold. The reader must see this part separately.
+N058 · Next, A-S twenty-four, discontinuing operations. When a part of the business is being closed or sold, the reader must see this part separately.
 
 > 1 C: "AS 24, DISCONTINUING OPERATIONS: the closing part is shown separately"
 
-N059 · Twenty-five. The report in between, for example every quarter. Who must give one is said by the law or by the market regulator, not by this standard.
+N059 · Then A-S twenty-five, interim financial reporting. That means a report in between the annual ones, for example every quarter. Who must give one is said by the law or by the market regulator, not by this standard.
 
 > 1 C: "AS 25, INTERIM REPORTING: what it must contain · WHO must publish: law or SEBI"
 
-N060 · Twenty-eight. The machine stands in the books at one lakh, but it is really worth only seventy thousand. This is called impairment.
+N060 · Finally, A-S twenty-eight, impairment of assets. Suppose a machine stands in the books at one lakh, but it is really worth only seventy thousand. That drop in value is called impairment.
 
 > 1 C: "AS 28, IMPAIRMENT: book value > RECOVERABLE amount"
 

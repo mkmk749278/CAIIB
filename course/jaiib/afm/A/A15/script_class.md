@@ -60,7 +60,7 @@ N012 · Fifty-one thousand.
 
 > 1 C: "40,000 + 12,000 − 1,000 = Rs 51,000"
 
-N013 · And a longer one, in thousands. Cash book one hundred and twenty-five. Issued and not presented, eighteen. Deposited and not collected, twenty-two. Bank charges two, interest credited by the bank three. What does the passbook show?
+N013 · And a longer one. Cash book one hundred and twenty-five thousand. Issued and not presented, eighteen thousand. Deposited and not collected, twenty-two thousand. Bank charges two thousand, interest credited by the bank three thousand. What does the passbook show?
 
 > 1 C: "125 · issued 18 · deposited 22 · charges 2 · interest 3 (thousands): passbook?" · H: 22 s
 
@@ -70,7 +70,7 @@ N014 · One hundred and twenty-two thousand.
 
 ## From our book to hers
 
-N015 · Now turn round. We start with the passbook, and the other book is the cash book. The question is the same, only the answer turns round.
+N015 · Now let us reverse direction. We start with the passbook, so the other book is the cash book. The question stays the same, only the answer flips.
 
 > 1 C: "START: PASSBOOK → the OTHER book is now the CASH BOOK"
 
@@ -156,7 +156,7 @@ N035 · One lakh twenty-three thousand six hundred.
 
 > 1 C: "−123.6 → overdraft Rs 1,23,600"
 
-N036 · And once in the other direction. The passbook shows an overdraft of ten thousand. A cheque of two thousand was issued and not presented. What does the cash book show?
+N036 · Now try one in the other direction, starting with the passbook. The passbook shows an overdraft of ten thousand, so think minus ten. A cheque of two thousand was issued and not presented. What does the cash book show?
 
 > 1 C: "Passbook overdraft 10,000 · issued 2,000: cash book?" · H: 14 s
 
@@ -182,7 +182,7 @@ N041 · Because if a cheque appears in March's cash book and only clears in Apri
 
 > 1 C: "DIFFERENT months: the COMMON items go into the statement of 31 MARCH"
 
-N042 · And look at the first line. If the balances at the beginning already differ, an old cheque from last month is still in it.
+N042 · Also check the opening balances at the top of both pages. If they already differ, it means an old cheque from last month is still pending.
 
 > 1 C: "Opening balances differ: an OLD cheque from last month"
 
@@ -314,7 +314,7 @@ N072 · In the cash book.
 
 ## From memory
 
-N073 · Turn the calculator over. You start with the cash book. What do you do with a cheque that was issued, and with one that was deposited?
+N073 · Put the calculator down now. You start with the cash book. What do you do with a cheque that was issued, and with one that was deposited?
 
 > 1 M: OTHER book higher → ADD · lower → SUBTRACT → from CASH BOOK: issued +, deposited −, charges −, interest + → from PASSBOOK: all turned round → OVERDRAFT: minus sign, same rule → pages: same month UNTICKED, different months COMMON → ADJUSTED CASH BOOK → balance sheet · H: 14 s
 

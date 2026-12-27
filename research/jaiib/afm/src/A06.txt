@@ -56,7 +56,7 @@ The rice is coming, so let us build a big family of firms, like the people on th
 A company controls another one. Then parent and subsidiary make one common statement, as if they were one. That is A-S twenty-one. || CONTROL → SUBSIDIARY → AS 21, CONSOLIDATED statements
 What they sell to each other is taken out, or it would be counted twice. || Sales INSIDE the group are ELIMINATED
 A company has twenty per cent or more of the votes in another. It has a say, but it cannot command. That is an associate, A-S twenty-three. || SIGNIFICANT INFLUENCE, usually 20% or more → ASSOCIATE → AS 23
-And it is shown in one line, by the equity method. || shown by the EQUITY METHOD
+And instead of adding every item, it is shown in one single line as the investor's share, called the equity method. || shown by the EQUITY METHOD
 Two companies run a third one together. That is a joint venture, A-S twenty-seven. Each takes its own share of every item. || JOINT CONTROL → JOINT VENTURE → AS 27, PROPORTIONATE consolidation
 It has three forms. They share operations, they share assets, or they share a company. || JOINTLY CONTROLLED: OPERATIONS · ASSETS · ENTITIES
 And if two firms become one, that is A-S fourteen, amalgamation. There are two ways. || AS 14: AMALGAMATION, 2 methods
@@ -69,10 +69,10 @@ Pooling of interests. || POOLING OF INTERESTS
 ## Five short ones
 Before the payasam comes, five more, and for each one just one idea. || One idea each
 First, A-S seventeen, segment reporting: a large firm shows its results separately for each business segment, pickles here and papad there. || AS 17, SEGMENT REPORTING: by business and by region
-Twenty-two. The tax office counts the profit in one way, and the books in another. Some differences go away again with time. The tax on them is called deferred tax. || AS 22, TAXES ON INCOME: TIMING differences → DEFERRED TAX
-Twenty-four. A part of the business is being closed or sold. The reader must see this part separately. || AS 24, DISCONTINUING OPERATIONS: the closing part is shown separately
-Twenty-five. The report in between, for example every quarter. Who must give one is said by the law or by the market regulator, not by this standard. || AS 25, INTERIM REPORTING: what it must contain · WHO must publish: law or SEBI
-Twenty-eight. The machine stands in the books at one lakh, but it is really worth only seventy thousand. This is called impairment. || AS 28, IMPAIRMENT: book value > RECOVERABLE amount
+Next, A-S twenty-two. The tax office counts the profit in one way, and the books in another. Some differences go away again with time, so the tax delayed or adjusted to a later year is called deferred tax. || AS 22, TAXES ON INCOME: TIMING differences → DEFERRED TAX
+Next, A-S twenty-four, discontinuing operations. When a part of the business is being closed or sold, the reader must see this part separately. || AS 24, DISCONTINUING OPERATIONS: the closing part is shown separately
+Then A-S twenty-five, interim financial reporting. That means a report in between the annual ones, for example every quarter. Who must give one is said by the law or by the market regulator, not by this standard. || AS 25, INTERIM REPORTING: what it must contain · WHO must publish: law or SEBI
+Finally, A-S twenty-eight, impairment of assets. Suppose a machine stands in the books at one lakh, but it is really worth only seventy thousand. That drop in value is called impairment. || AS 28, IMPAIRMENT: book value > RECOVERABLE amount
 And what is it really worth? You look at two figures, what you get if you sell it, and what it still earns for you. You take the higher one. || RECOVERABLE AMOUNT = HIGHER of net selling price and VALUE IN USE
 In the books one lakh. If sold, sixty thousand. In use, seventy thousand. How big is the loss? || Book 1,00,000 · sale 60,000 · in use 70,000: impairment loss? || 14
 Thirty thousand. We compare with seventy, the higher one. || 1,00,000 − 70,000 = Rs 30,000

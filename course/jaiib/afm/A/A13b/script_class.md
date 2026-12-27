@@ -36,320 +36,340 @@ N006 · Below that you write in a few words what happened. This is the narration
 
 > 1 C: "NARRATION: a short explanation in brackets, "Being …""
 
-N007 · Beside it is the number of the page in the ledger, the folio.
+N007 · It stands only in the journal, not in the ledger. If there are several debits or credits in one entry, we call it a compound entry.
+
+> 1 C: "NARRATION: only in the JOURNAL · several debits or credits: COMPOUND ENTRY"
+
+N008 · Beside it is the number of the page in the ledger, the folio.
 
 > 1 C: "LEDGER FOLIO (L.F.): page number in the ledger"
 
-N008 · The journal goes by date, so it is chronological. The ledger goes by account, so it is analytical. In the exam someone will turn this round.
+N009 · The journal goes by date, so it is chronological. The ledger goes by account, so it is analytical. In the exam someone will turn this round.
 
 > 1 C: "JOURNAL: by DATE ↔ LEDGER: by ACCOUNT (final entry)"
 
-N009 · And at the end of the month you find the difference between the two sides of each account. If the left is larger, you write the balance on the right, so that both are equal. This is balancing.
+N010 · And at the end of the month you find the difference between the two sides of each account. If the left is larger, you write the balance on the right, so that both are equal. This is balancing.
 
 > 1 C: "BALANCING: debit larger → "By balance c/d" on the CREDIT side"
 
-N010 · We say, record in the journal, and post in the ledger.
+N011 · We say, record in the journal, and post in the ledger.
 
 > 1 C: "RECORDED in the journal · POSTED in the ledger"
 
-N011 · What is the short explanation below an entry called?
+N012 · So the way of an entry is, the bill, the journal, the ledger, the trial balance, the final accounts. The ledger is the principal book.
+
+> 1 C: "SOURCE DOCUMENT → JOURNAL → LEDGER (principal book) → TRIAL BALANCE → FINAL ACCOUNTS"
+
+N013 · What is the short explanation below an entry called?
 
 > 1 C: "Short explanation below an entry: called?" · H: 6 s
 
-N012 · Narration.
+N014 · Narration.
 
 > 1 C: "NARRATION"
 
-N013 · Which of the two books goes by date?
+N015 · Which of the two books goes by date?
 
 > 1 C: "By date: which book?" · H: 6 s
 
-N014 · The journal.
+N016 · The journal.
 
 > 1 C: "JOURNAL"
 
 ## Buying and selling
 
-N015 · Now let us start with the everyday deals. On the first, says Sankari, I bought limes for two thousand in cash. Write it. What is debited, what is credited?
+N017 · Now let us start with the everyday deals. On the first, says Sankari, I bought limes for two thousand in cash. Write it. What is debited, what is credited?
 
 > 1 C: "1. Limes for Rs 2,000 cash: Dr? Cr?" · H: 12 s
 
-N016 · Purchases is debited, cash is credited.
+N018 · Purchases is debited, cash is credited.
 
 > 1 C: "PURCHASES Dr 2,000 · To CASH 2,000"
 
-N017 · We use the purchases account for goods or raw materials meant for making and selling, not the item name limes.
+N019 · We use the purchases account for goods or raw materials meant for making and selling, not the item name limes.
 
 > 1 C: "Goods for resale = PURCHASES"
 
-N018 · On the second, oil from Ram for three thousand, on credit. What is debited, what is credited?
+N020 · On the second, oil from Ram for three thousand, on credit. What is debited, what is credited?
 
 > 1 C: "2. Oil from Ram, Rs 3,000, credit: Dr? Cr?" · H: 11 s
 
-N019 · Purchases is debited, Ram is credited. He gives.
+N021 · Purchases is debited, Ram is credited. He gives.
 
 > 1 C: "PURCHASES Dr 3,000 · To RAM 3,000"
 
-N020 · On the third, I sold jars to Mr Mani for four thousand. That is all she says, no word about cash. So it was on credit. What do you write?
+N022 · On the third, I sold jars to Mr Mani for four thousand. That is all she says, no word about cash. So it was on credit. What do you write?
 
 > 1 C: "3. Jars sold to Mani, Rs 4,000: Dr? Cr?" · H: 11 s
 
-N021 · Mani is debited, sales is credited.
+N023 · Mani is debited, sales is credited.
 
 > 1 C: "MANI Dr 4,000 · To SALES 4,000"
 
-N022 · If a name is said and no word about cash, it is credit.
+N024 · If a name is said and no word about cash, it is credit.
 
 > 1 C: "NAME, no "cash" = CREDIT sale"
 
-N023 · On the fourth Mani brings two jars back, two hundred rupees. And now?
+N025 · On the fourth Mani brings two jars back, two hundred rupees. And now?
 
 > 1 C: "4. Mani returns jars, Rs 200: Dr? Cr?" · H: 10 s
 
-N024 · Sales return is debited, Mani is credited.
+N026 · Sales return is debited, Mani is credited.
 
 > 1 C: "SALES RETURN Dr 200 · To MANI 200"
 
-N025 · And then he sends a cheque for the rest. What is debited, and what is credited?
+N027 · And Mani receives a credit note.
+
+> 1 C: "CREDIT NOTE to the customer"
+
+N028 · And then he sends a cheque for the rest. What is debited, and what is credited?
 
 > 1 C: "5. Mani's cheque Rs 3,800: Dr? Cr?" · H: 10 s
 
-N026 · Bank is debited, Mani is credited.
+N029 · Bank is debited, Mani is credited.
 
 > 1 C: "BANK Dr 3,800 · To MANI 3,800"
 
 ## The costs
 
-N027 · Now costs. On the tenth she paid the helper ten thousand, and five thousand for an advertisement, both in cash. We can write this as one entry.
+N030 · Now costs. On the tenth she paid the helper ten thousand, and five thousand for an advertisement, both in cash. We can write this as one entry.
 
 > 1 C: "Salary 10,000 + advertisement 5,000, cash"
 
-N028 · Two debits, one credit. This is a compound entry.
+N031 · Two debits, one credit. This is a compound entry.
 
 > 1 C: "COMPOUND ENTRY: SALARY Dr 10,000 · ADVERTISEMENT Dr 5,000 · To CASH 15,000"
 
-N029 · The paper for it, with several debits or credits, is a composite voucher.
+N032 · The paper for it, with several debits or credits, is a composite voucher.
 
 > 1 C: "COMPOSITE VOUCHER: several debits or credits"
 
-N030 · On the thirty-first of March the rent of March, six thousand, is not paid yet. Think of the landlord who waits. What do you write?
+N033 · On the thirty-first of March the rent of March, six thousand, is not paid yet. Think of the landlord who waits. What do you write?
 
 > 1 C: "6. Rent of March Rs 6,000 not paid: Dr? Cr?" · H: 13 s
 
-N031 · Rent is debited, outstanding rent is credited.
+N034 · Rent is debited, outstanding rent is credited.
 
 > 1 C: "RENT Dr 6,000 · To OUTSTANDING RENT 6,000"
 
-N032 · And the other way round. On the twenty-eighth of March she already paid the shed's rent for April, one thousand. At the year end it must leave this year's costs. What do you write?
+N035 · And the other way round. On the twenty-eighth of March she already paid the shed's rent for April, one thousand. At the year end it must leave this year's costs. What do you write?
 
 > 1 C: "7. April's rent paid on 28 March, Rs 1,000, at year end: Dr? Cr?" · H: 13 s
 
-N033 · Prepaid rent is debited, rent is credited.
+N036 · Prepaid rent is debited, rent is credited.
 
 > 1 C: "PREPAID RENT Dr 1,000 · To RENT 1,000"
 
-N034 · Then she puts another twenty thousand of her own into the business. What is credited?
+N037 · At the end of the year all costs are carried into the profit and loss account. That is a closing entry.
+
+> 1 C: "CLOSING ENTRY: PROFIT AND LOSS Dr, expenses Cr"
+
+N038 · Then she puts another twenty thousand of her own into the business. What is credited?
 
 > 1 C: "8. Owner brings Rs 20,000: Cr?" · H: 7 s
 
-N035 · Capital. Cash is debited.
+N039 · Capital. Cash is debited.
 
 > 1 C: "CASH Dr 20,000 · To CAPITAL 20,000"
 
 ## Discounts
 
-N036 · The rain gets louder, so I speak up. Now two discounts, and they are not the same.
+N040 · The rain gets louder, so I speak up. Now two discounts, and they are not the same.
 
 > 1 C: "TWO discounts"
 
-N037 · When you buy a hundred jars, the seller takes ten per cent off on the bill. That is trade discount. It is taken off before anything is written, so it is not recorded in any book.
+N041 · When you buy a hundred jars, the seller takes ten per cent off on the bill. That is trade discount. It is taken off before anything is written, so it is not recorded in any book.
 
 > 1 C: "TRADE DISCOUNT: off on the invoice · NOT in the books"
 
-N038 · If you then pay quickly, he takes off a little more. That is cash discount, and it is written.
+N042 · If you then pay quickly, he takes off a little more. That is cash discount, and it is written.
 
 > 1 C: "CASH DISCOUNT: for quick payment · IN the books"
 
-N039 · Goods for three thousand, trade discount ten per cent. That leaves two thousand seven hundred, and that is what we write.
+N043 · Goods for three thousand, trade discount ten per cent. That leaves two thousand seven hundred, and that is what we write.
 
 > 1 C: "3,000 − 10% = Rs 2,700 → written in the books"
 
-N040 · Then five per cent cash discount on it. That is one hundred and thirty-five. She pays two thousand five hundred and sixty-five.
+N044 · Then five per cent cash discount on it. That is one hundred and thirty-five. She pays two thousand five hundred and sixty-five.
 
 > 1 C: "5% of 2,700 = 135 → pays Rs 2,565"
 
-N041 · Now you. A customer owes one lakh. He pays at once and gets one per cent off. How much cash comes, and what are the three lines?
+N045 · Now you. A customer owes one lakh. He pays at once and gets one per cent off. How much cash comes, and what are the three lines?
 
 > 1 C: "Owes Rs 1,00,000 · 1% cash discount: the entry?" · H: 16 s
 
-N042 · Cash ninety-nine thousand and discount allowed one thousand are debited. The customer is credited with one lakh.
+N046 · Cash ninety-nine thousand and discount allowed one thousand are debited. The customer is credited with one lakh.
 
 > 1 C: "CASH Dr 99,000 · DISCOUNT ALLOWED Dr 1,000 · To CUSTOMER 1,00,000"
 
-N043 · And if the seller gives us a cash discount, it is income. So discount received is on the right side.
+N047 · And if the seller gives us a cash discount, it is income. So discount received is on the right side.
 
 > 1 C: "DISCOUNT RECEIVED: CREDIT"
 
-N044 · Trade discount. Is there an entry for it?
+N048 · Trade discount. Is there an entry for it?
 
 > 1 C: "Trade discount: an entry?" · H: 6 s
 
-N045 · No.
+N049 · No.
 
 > 1 C: "NO"
 
 ## Bad customers and new things
 
-N046 · One name makes Sankari sad. Madhav owed her five thousand, and he is bankrupt. She gets only half. What do you write?
+N050 · One name makes Sankari sad. Madhav owed her five thousand, and he is bankrupt. She gets only half. What do you write?
 
 > 1 C: "Madhav owes 5,000, half comes: the entry?" · H: 15 s
 
-N047 · Cash two thousand five hundred and bad debts two thousand five hundred are debited. Madhav is credited with five thousand.
+N051 · Cash two thousand five hundred and bad debts two thousand five hundred are debited. Madhav is credited with five thousand.
 
 > 1 C: "CASH Dr 2,500 · BAD DEBTS Dr 2,500 · To MADHAV 5,000"
 
-N048 · A year later he suddenly brings five hundred. His account is long closed, so we do not touch it; we debit cash and credit bad debts recovered, which is a small gain.
+N052 · A year later he suddenly brings five hundred. His account is long closed, so we do not touch it; we debit cash and credit bad debts recovered, which is a small gain.
 
 > 1 C: "BAD DEBT RECOVERED: CASH Dr 500 · To BAD DEBTS RECOVERED 500"
 
-N049 · Now a new cupboard. It cost two lakh. She paid fifty thousand in cash, eighty thousand by cheque, and for the rest she signed a bill. The man who set it up took twenty thousand.
+N053 · Now a new cupboard. It cost two lakh. She paid fifty thousand in cash, eighty thousand by cheque, and for the rest she signed a bill. The man who set it up took twenty thousand.
 
 > 1 C: "Furniture 2,00,000 · cash 50,000 · cheque 80,000 · rest by bill · setting up 20,000"
 
-N050 · Remember, everything that makes it ready counts. By what amount is furniture debited?
+N054 · Remember, everything that makes it ready counts. By what amount is furniture debited?
 
 > 1 C: "Furniture is debited with?" · H: 12 s
 
-N051 · Two lakh twenty thousand. How she paid does not matter for this.
+N055 · Two lakh twenty thousand. How she paid does not matter for this.
 
 > 1 C: "2,00,000 + 20,000 = Rs 2,20,000"
 
-N052 · A cupboard bought on credit does not go into the purchases book, because she does not trade in cupboards. It goes into the journal proper.
+N056 · A cupboard bought on credit does not go into the purchases book, because she does not trade in cupboards. It goes into the journal proper.
 
 > 1 C: "Asset on CREDIT: JOURNAL PROPER, not the purchases book"
 
-N053 · The journal proper is the place for everything that has no book of its own. Opening, closing, corrections.
+N057 · The journal proper is the place for everything that has no book of its own. Opening, closing, corrections.
 
 > 1 C: "JOURNAL PROPER: opening, closing, adjusting, correcting entries"
 
-N054 · A new year begins with an opening entry. She has assets of seventy-five thousand, a loan of twenty, and owes ten to suppliers. How much is her capital in it?
+N058 · A new year begins with an opening entry. She has assets of seventy-five thousand, a loan of twenty, and owes ten to suppliers. How much is her capital in it?
 
 > 1 C: "Assets 75,000 · loan 20,000 · suppliers 10,000: capital?" · H: 14 s
 
-N055 · Forty-five thousand.
+N059 · Forty-five thousand.
 
 > 1 C: "75,000 − 30,000 = Rs 45,000"
 
-N056 · Raw material on credit from a mill, two lakh. Which book?
+N060 · Raw material on credit from a mill, two lakh. Which book?
 
 > 1 C: "Raw material on credit: which book?" · H: 7 s
 
-N057 · The purchases book.
+N061 · The purchases book.
 
 > 1 C: "PURCHASES BOOK"
 
 ## Thoothukudi, Nambiyar Commercial Bank
 
-N058 · Now let us test your hand with other people's deals. In Thoothukudi, Hussain at Nambiyar Commercial Bank reads out the month of a salt trader, and Reena writes.
+N062 · Now let us test your hand with other people's deals. In Thoothukudi, Hussain at Nambiyar Commercial Bank reads out the month of a salt trader, and Reena writes.
 
 > 1 C: "Nambiyar Commercial Bank, Thoothukudi"
 
-N059 · Salaries forty thousand, rent fifteen, electricity five, all in cash. How much is credited, and to which account?
+N063 · Salaries forty thousand, rent fifteen, electricity five, all in cash. How much is credited, and to which account?
 
 > 1 C: "40,000 + 15,000 + 5,000 cash: Cr?" · H: 12 s
 
-N060 · Sixty thousand, to cash.
+N064 · Sixty thousand, to cash.
 
 > 1 C: "CASH Cr Rs 60,000"
 
-N061 · Rent paid by cheque. What is debited, and what is credited?
+N065 · Rent paid by cheque. What is debited, and what is credited?
 
 > 1 C: "Rent by cheque: Dr? Cr?" · H: 9 s
 
-N062 · Rent is debited, bank is credited.
+N066 · Rent is debited, bank is credited.
 
 > 1 C: "RENT Dr · To BANK"
 
-N063 · Goods for twenty-five thousand came from Arul on credit. Who is credited?
+N067 · Goods for twenty-five thousand came from Arul on credit. Who is credited?
 
 > 1 C: "Goods from Arul on credit: Cr?" · H: 7 s
 
-N064 · Arul.
+N068 · Arul.
 
 > 1 C: "ARUL Rs 25,000"
 
-N065 · A scale for three lakh sixty thousand, installation twenty-four thousand, paid partly in cash, partly by cheque, partly by bill. How much is debited to equipment?
+N069 · A scale for three lakh sixty thousand, installation twenty-four thousand, paid partly in cash, partly by cheque, partly by bill. How much is debited to equipment?
 
 > 1 C: "Scale 3,60,000 + installation 24,000: Dr?" · H: 11 s
 
-N066 · Three lakh eighty-four thousand.
+N070 · Three lakh eighty-four thousand.
 
 > 1 C: "Rs 3,84,000"
 
+N071 · If she gives an old machine in exchange as a part of the price, that is only another way of paying. The cost stays the same.
+
+> 1 C: "OLD machine in exchange = part of the PAYMENT, not less cost"
+
 ## Five questions, the way the paper asks them
 
-N067 · Rest your hand, and answer five quick questions out loud. First. In a ledger, are deals recorded or posted?
+N072 · Rest your hand, and answer five quick questions out loud. First. In a ledger, are deals recorded or posted?
 
 > 1 C: "1. Ledger: recorded or posted?" · H: 6 s
 
-N068 · Posted.
+N073 · Posted.
 
 > 1 C: "POSTED"
 
-N069 · Second. Commission comes in cash. Which account is debited?
+N074 · Second. Commission comes in cash. Which account is debited?
 
 > 1 C: "2. Commission received in cash: Dr?" · H: 7 s
 
-N070 · Cash.
+N075 · Cash.
 
 > 1 C: "CASH"
 
-N071 · Third. The journal is analytical and the ledger is by date. True or false?
+N076 · Third. The journal is analytical and the ledger is by date. True or false?
 
 > 1 C: "3. "Journal by account, ledger by date": true or false?" · H: 7 s
 
-N072 · False, it is the other way round.
+N077 · False, it is the other way round.
 
 > 1 C: "FALSE"
 
-N073 · Fourth. Goods are sold to Mr Prakash, and nothing else is said. Which account is debited?
+N078 · Fourth. Goods are sold to Mr Prakash, and nothing else is said. Which account is debited?
 
 > 1 C: "4. Goods sold to Mr Prakash: Dr?" · H: 7 s
 
-N074 · Prakash.
+N079 · Prakash.
 
 > 1 C: "PRAKASH"
 
-N075 · Fifth. A crossed cheque comes from a customer. What is debited, cash or bank?
+N080 · Fifth. A crossed cheque comes from a customer. What is debited, cash or bank?
 
 > 1 C: "5. Crossed cheque: cash or bank Dr?" · H: 6 s
 
-N076 · Bank.
+N081 · Bank.
 
 > 1 C: "BANK"
 
 ## From memory
 
-N077 · Turn your sheet over and look at the rain. Which two discounts are there, and which one is written?
+N082 · Turn your sheet over and look at the rain. Which two discounts are there, and which one is written?
 
 > 1 M: ENTRY: date · Dr · To Cr · narration → credit sale: customer Dr, sales Cr → outstanding: expense Dr, outstanding Cr → prepaid: prepaid Dr, expense Cr → TRADE discount no entry · CASH discount yes → BAD DEBT: cash Dr, bad debts Dr, customer Cr → ASSET with installation · JOURNAL PROPER · H: 13 s
 
-N078 · Trade discount and cash discount. Only the cash discount is written.
+N083 · Trade discount and cash discount. Only the cash discount is written.
 
 > 1 C: "CASH DISCOUNT only"
 
-N079 · An expense of this year has not been paid yet. Which two accounts are affected?
+N084 · An expense of this year has not been paid yet. Which two accounts are affected?
 
 > 1 C: "Cost not yet paid: Dr? Cr?" · H: 9 s
 
-N080 · The cost is debited, the outstanding cost is credited.
+N085 · The cost is debited, the outstanding cost is credited.
 
 > 1 C: "EXPENSE Dr · To OUTSTANDING EXPENSE"
 
-N081 · Sankari looks at our pages and nods. Then she pulls a passbook out of the drawer. By my book I have fifty thousand in the bank, she says. By your book it is fifty-nine.
+N086 · Sankari looks at our pages and nods. Then she pulls a passbook out of the drawer. By my book I have fifty thousand in the bank, she says. By your book it is fifty-nine.
 
 > 1 C: "Her book: Rs 50,000 · our passbook: about Rs 59,000"
 
-N082 · Who is wrong? Perhaps nobody. Hang your umbrella by the door, it is dripping on the prepaid rent.
+N087 · Who is wrong? Perhaps nobody. Hang your umbrella by the door, it is dripping on the prepaid rent.
 
 > 1 C: "Two books, two numbers: who is wrong?"

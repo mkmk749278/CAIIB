@@ -64,390 +64,398 @@ N013 · Beside them there are trusts, societies, co-operatives, and Section eigh
 
 > 1 C: "TRUSTS · SOCIETIES · SECTION 8 COMPANIES · CO-OPERATIVES: not for profit"
 
-N014 · In twenty ten there was trouble with these firms. A committee under Mr Malegam looked into it, and since the end of twenty eleven they have rules of their own.
+N014 · And many banks do not go to the village themselves. They send a business correspondent.
+
+> 1 C: "also: banks with BUSINESS CORRESPONDENTS"
+
+N015 · In twenty ten there was trouble with these firms. A committee under Mr Malegam looked into it, and since the end of twenty eleven they have rules of their own.
 
 > 1 C: "MALEGAM COMMITTEE (January 2011) → NBFC-MFI rules from 2 December 2011"
 
-N015 · Those rules we take in the next class.
+N016 · Those rules we take in the next class.
 
 > 1 C: "Rules in detail: next class"
 
-N016 · Which of these four works for profit, a trust, a society, a section eight company, or an NBFC-MFI?
+N017 · Which of these four works for profit, a trust, a society, a section eight company, or an NBFC-MFI?
 
 > 1 C: "Trust · society · Section 8 company · NBFC-MFI: for profit?" · H: 7 s
 
-N017 · The NBFC-MFI.
+N018 · The NBFC-MFI.
 
 > 1 C: "NBFC-MFI"
 
-N018 · Small insurance, small savings, a loan to a steel firm. What is not microfinance?
+N019 · Small insurance, small savings, a loan to a steel firm. What is not microfinance?
 
 > 1 C: "Small insurance · small savings · loan to a steel firm: NOT microfinance?" · H: 7 s
 
-N019 · The loan to the steel firm.
+N020 · The loan to the steel firm.
 
 > 1 C: "LARGE COMPANY"
 
 ## The professor from Bangladesh
 
-N020 · The idea is famous through one man. Professor Muhammad Yunus in Bangladesh gave tiny loans to women who made bamboo stools.
+N021 · The idea is famous through one man. Professor Muhammad Yunus in Bangladesh gave tiny loans to women who made bamboo stools.
 
 > 1 C: "PROFESSOR MUHAMMAD YUNUS, Bangladesh"
 
-N021 · Every one of them paid back. Out of this he made the Grameen Bank, and people call him the father of microfinance.
+N022 · Every one of them paid back. Out of this he made the Grameen Bank, and people call him the father of microfinance.
 
 > 1 C: "GRAMEEN BANK · "FATHER OF MICROFINANCE""
 
-N022 · His groups are small. Five people, nearly always women, and they choose each other.
+N023 · His groups are small. Five people, nearly always women, and they choose each other.
 
 > 1 C: "GRAMEEN GROUP: 5 members, mostly women, who CHOOSE each other"
 
-N023 · And they do not all get money on the same day. First two get it. The others watch, and only when those two pay well, the next ones have their turn.
+N024 · And they do not all get money on the same day. First two get it. The others watch, and only when those two pay well, the next ones have their turn.
 
 > 1 C: "Loans ONE AFTER ANOTHER (staggered), not all at once"
 
-N024 · Every week they meet and save a little. If one does not pay, the others are ashamed, and they help her.
+N025 · Every week they meet and save a little. If one does not pay, the others are ashamed, and they help her.
 
 > 1 C: "Weekly meetings · small savings · the group stands behind each one"
 
-N025 · This is called social collateral. The security is not a field, it is what the neighbours think of you.
+N026 · This is called social collateral. The security is not a field, it is what the neighbours think of you.
 
 > 1 C: "SOCIAL COLLATERAL"
 
-N026 · Who is the father of microfinance?
+N027 · Who is the father of microfinance?
 
 > 1 C: "Father of microfinance?" · H: 6 s
 
-N027 · Muhammad Yunus.
+N028 · Muhammad Yunus.
 
 > 1 C: "MUHAMMAD YUNUS"
 
-N028 · How many people make a Grameen group?
+N029 · How many people make a Grameen group?
 
 > 1 C: "Grameen group: how many?" · H: 6 s
 
-N029 · Five.
+N030 · Five.
 
 > 1 C: "5"
 
 ## The Indian way
 
-N030 · India went its own way. Our women had begun to save in larger groups. In February nineteen ninety-two NABARD asked the banks to try something, to give a loan to the whole group.
+N031 · India went its own way. Our women had begun to save in larger groups. In February nineteen ninety-two NABARD asked the banks to try something, to give a loan to the whole group.
 
 > 1 C: "NABARD, FEBRUARY 1992: SHG-BANK LINKAGE PROGRAMME"
 
-N031 · Five hundred groups were the aim. After one year there were two hundred and twenty-five, after two years six hundred and twenty.
+N032 · Five hundred groups were the aim. After one year there were two hundred and twenty-five, after two years six hundred and twenty.
 
 > 1 C: "Pilot aim: 500 SHGs · March 1993: 225 · March 1994: 620"
 
-N032 · There are three models, and the question is always, what does the voluntary organisation do, the NGO?
+N033 · There are three models, and the question is always, what does the voluntary organisation do, the NGO?
 
 > 1 C: "3 MODELS: what does the NGO do?"
 
-N033 · In model one the bank does everything. It builds the group and it lends to it. There is no NGO.
+N034 · In model one the bank does everything. It builds the group and it lends to it. There is no NGO.
 
 > 1 C: "MODEL I: BANK builds the group + BANK lends"
 
-N034 · In model two an NGO, or a government office, builds the group. But the bank lends directly to it.
+N035 · In model two an NGO, or a government office, builds the group. But the bank lends directly to it.
 
 > 1 C: "MODEL II: NGO or GOVERNMENT builds the group + BANK lends"
 
-N035 · Most groups in India are of this second kind.
+N036 · Most groups in India are of this second kind.
 
 > 1 C: "MODEL II = the most common"
 
-N036 · In model three the bank gives the money to the NGO, and the NGO lends it to the group.
+N037 · In model three the bank gives the money to the NGO, and the NGO lends it to the group.
 
 > 1 C: "MODEL III: BANK → NGO → group: the NGO is the go-between"
 
-N037 · And if a bank has lent to a group, NABARD can give it the full amount as refinance. A hundred per cent, not ninety.
+N038 · And if a bank has lent to a group, NABARD can give it the full amount as refinance. A hundred per cent, not ninety.
 
 > 1 C: "NABARD REFINANCE: 100%"
 
-N038 · Our women were brought together by a teacher from an NGO, and the loan would come from us. Which model is it?
+N039 · A loan to a group counts as priority sector lending, under the weaker sections.
+
+> 1 C: "SHG loans = PRIORITY SECTOR, WEAKER SECTIONS"
+
+N040 · Our women were brought together by a teacher from an NGO, and the loan would come from us. Which model is it?
 
 > 1 C: "NGO built the group, the bank lends: which model?" · H: 7 s
 
-N039 · Model two.
+N041 · Model two.
 
 > 1 C: "MODEL II"
 
-N040 · In which model does the NGO itself lend to the group?
+N042 · In which model does the NGO itself lend to the group?
 
 > 1 C: "The NGO lends to the group: model?" · H: 6 s
 
-N041 · In model three.
+N043 · In model three.
 
 > 1 C: "MODEL III"
 
 ## The self-help group
 
-N042 · Now we count. How many sit on this mat? Fourteen. A self-help group, SHG, has normally ten to twenty members.
+N044 · Now we count. How many sit on this mat? Fourteen. A self-help group, SHG, has normally ten to twenty members.
 
 > 1 C: "SELF-HELP GROUP (SHG): 10 to 20 members"
 
-N043 · More than twenty would have to be registered. Up to twenty it can stay as it is.
+N045 · More than twenty would have to be registered. Up to twenty it can stay as it is.
 
 > 1 C: "Up to 20: no registration needed"
 
-N044 · And in the hills, in far tribal villages, or for people with disabilities? There you will not easily find ten. So five are enough.
+N046 · And in the hills, in far tribal villages, or for people with disabilities? There you will not easily find ten. So five are enough.
 
 > 1 C: "Hills, remote tribal areas, persons with disabilities: at least 5"
 
-N045 · Its first aim is to learn saving. The loan comes later.
+N047 · Its first aim is to learn saving. The loan comes later.
 
 > 1 C: "First aim: the SAVINGS HABIT"
 
-N046 · Many of these groups belong to a government programme, the National Rural Livelihoods Mission, NRLM. The money comes from Delhi and from the State together.
+N048 · Many of these groups belong to a government programme, the National Rural Livelihoods Mission, NRLM. The money comes from Delhi and from the State together.
 
 > 1 C: "DAY-NRLM: NATIONAL RURAL LIVELIHOODS MISSION, Centre + State"
 
-N047 · In a normal State the share is sixty to forty. In the north-eastern and Himalayan States, Delhi pays ninety and the State ten. In a union territory Delhi pays all.
+N049 · In a normal State the share is sixty to forty. In the north-eastern and Himalayan States, Delhi pays ninety and the State ten. In a union territory Delhi pays all.
 
 > 1 C: "CENTRE : STATE = 60 : 40 · north-east and Himalaya 90 : 10 · union territories 100%"
 
-N048 · A good group keeps five rules. They are called Panchasutra, five threads.
+N050 · A good group keeps five rules. They are called Panchasutra, five threads.
 
 > 1 C: "PANCHASUTRA: 5 rules"
 
-N049 · They meet regularly, and they save regularly. They lend to each other regularly. They repay in time, and they keep their books up to date.
+N051 · They meet regularly, and they save regularly. They lend to each other regularly. They repay in time, and they keep their books up to date.
 
 > 1 C: "1. MEET 2. SAVE 3. LEND TO EACH OTHER 4. REPAY IN TIME 5. BOOKS UP TO DATE"
 
-N050 · Security is not among the five. If you see it in the list, that is the wrong one.
+N052 · Security is not among the five. If you see it in the list, that is the wrong one.
 
 > 1 C: "NOT among them: collateral"
 
-N051 · How many members may a normal group have?
+N053 · How many members may a normal group have?
 
 > 1 C: "SHG: normal size?" · H: 6 s
 
-N052 · Ten to twenty.
+N054 · Ten to twenty.
 
 > 1 C: "10 to 20"
 
-N053 · And how few are enough in a far village in the hills?
+N055 · And how few are enough in a far village in the hills?
 
 > 1 C: "Hills, remote area: at least?" · H: 6 s
 
-N054 · Five.
+N056 · Five.
 
 > 1 C: "5"
 
-N055 · Regular meetings, savings, security, good books. Which one is not a thread of the Panchasutra?
+N057 · Regular meetings, savings, security, good books. Which one is not a thread of the Panchasutra?
 
 > 1 C: "Meetings · savings · collateral · good books: NOT Panchasutra?" · H: 7 s
 
-N056 · Security.
+N058 · Security.
 
 > 1 C: "COLLATERAL"
 
 ## At the counter with the group
 
-N057 · On Thursday they came to open the account. Mythili had put fourteen forms on the table. Anusuya took eleven away.
+N059 · On Thursday they came to open the account. Mythili had put fourteen forms on the table. Anusuya took eleven away.
 
 > 1 C: "14 forms?"
 
-N058 · For a savings account it is enough to check those who will act for the group, the president, the secretary, the treasurer. Not every member.
+N060 · For a savings account it is enough to check those who will act for the group, the president, the secretary, the treasurer. Not every member.
 
 > 1 C: "Savings account: KYC only of the OFFICE BEARERS"
 
-N059 · What do they bring? Their own identity papers, and a paper on which the group decides to open the account and who may sign.
+N061 · What do they bring? Their own identity papers, and a paper on which the group decides to open the account and who may sign.
 
 > 1 C: "Papers of the office bearers + RESOLUTION of the group"
 
-N060 · Only when the loan comes, every member is checked.
+N062 · Only when the loan comes, every member is checked.
 
 > 1 C: "At the LOAN: every member"
 
-N061 · And when may the loan come? The group must have worked for six months. You read that in its own book, not on the date when the account was opened.
+N063 · And when may the loan come? The group must have worked for six months. You read that in its own book, not on the date when the account was opened.
 
 > 1 C: "LOAN after 6 MONTHS of active life, BY ITS OWN BOOKS, not from the account's date"
 
-N062 · This is a real exam trap. Parvati's group opened its account only last week, yet it can get a loan today because its own register shows eight months of activity.
+N064 · This is a real exam trap. Parvati's group opened its account only last week, yet it can get a loan today because its own register shows eight months of activity.
 
 > 1 C: "Account: 1 week · book: 8 months → YES"
 
-N063 · For a loan up to ten lakh rupees you take nothing. No security, no margin, and you may not lock their savings.
+N065 · For a loan up to ten lakh rupees you take nothing. No security, no margin, and you may not lock their savings.
 
 > 1 C: "Up to Rs 10 LAKH: NO collateral · NO margin · NO lien on savings"
 
-N064 · A margin is the part that the borrower must bring herself.
+N066 · A margin is the part that the borrower must bring herself.
 
 > 1 C: "MARGIN = the borrower's own part"
 
-N065 · Between ten and twenty lakh there is still no security. But you may ask for a margin, at most ten per cent, and only on the part above ten.
+N067 · Between ten and twenty lakh there is still no security. But you may ask for a margin, at most ten per cent, and only on the part above ten.
 
 > 1 C: "Rs 10 to 20 LAKH: no collateral · margin up to 10%, only on the part ABOVE 10 lakh"
 
-N066 · A group takes sixteen lakh. The part above ten is six lakh, and ten per cent of it is sixty thousand.
+N068 · A group takes sixteen lakh. The part above ten is six lakh, and ten per cent of it is sixty thousand.
 
 > 1 C: "16 lakh − 10 lakh = 6 lakh · 10% = Rs 60,000"
 
-N067 · Fifteen members open a savings account. How many must be checked at least, all, or only the office bearers?
+N069 · Fifteen members open a savings account. How many must be checked at least, all, or only the office bearers?
 
 > 1 C: "Savings account of 15 members: check whom?" · H: 7 s
 
-N068 · Only the office bearers.
+N070 · Only the office bearers.
 
 > 1 C: "OFFICE BEARERS"
 
-N069 · A group takes a loan of thirteen lakh. How high may the margin be at most?
+N071 · A group takes a loan of thirteen lakh. How high may the margin be at most?
 
 > 1 C: "Loan 13 lakh: highest margin?" · H: 14 s
 
-N070 · Three lakh is above ten, and ten per cent of three lakh is thirty thousand.
+N072 · Three lakh is above ten, and ten per cent of three lakh is thirty thousand.
 
 > 1 C: "10% × 3 lakh = Rs 30,000"
 
 ## Six men without land
 
-N071 · Behind the mat six men have waited. They farm on land that belongs to others, and one has asked, are we a self-help group too?
+N073 · Behind the mat six men have waited. They farm on land that belongs to others, and one has asked, are we a self-help group too?
 
 > 1 C: "6 tenant farmers"
 
-N072 · No. They do not want to save together. They only want a loan, and each one will stand for the others. That is a joint liability group, JLG.
+N074 · No. They do not want to save together. They only want a loan, and each one will stand for the others. That is a joint liability group, JLG.
 
 > 1 C: "JOINT LIABILITY GROUP (JLG): each one is liable for all"
 
-N073 · It has four to ten members. It need not keep savings with the bank. The loan depends on what they need for the field.
+N075 · It has four to ten members. It need not keep savings with the bank. The loan depends on what they need for the field.
 
 > 1 C: "JLG: 4 to 10 members · NO savings needed · loan by need"
 
-N074 · NABARD started this in two thousand six, for farmers on other people's land and for very small businesses.
+N076 · NABARD started this in two thousand six, for farmers on other people's land and for very small businesses.
 
 > 1 C: "NABARD, 2006: TENANT FARMERS, SHARECROPPERS, small business"
 
-N075 · The bank may lend to the group, or to each one, and all of them guarantee.
+N077 · The bank may lend to the group, or to each one, and all of them guarantee.
 
 > 1 C: "Loan to the group or to each member, MUTUAL GUARANTEE"
 
-N076 · Can both live together? Yes. If four women of the box want to open a dairy, they can form a joint liability group, and get a second loan beside that of the big group.
+N078 · Can both live together? Yes. If four women of the box want to open a dairy, they can form a joint liability group, and get a second loan beside that of the big group.
 
 > 1 C: "JLG INSIDE an SHG: allowed, extra loan"
 
-N077 · Keep them apart by one question. Does the group save first? Then it is a self-help group.
+N079 · Keep them apart by one question. Does the group save first? Then it is a self-help group.
 
 > 1 C: "SAVES FIRST = SHG · BORROWS ONLY = JLG"
 
-N078 · How many members may a joint liability group have?
+N080 · How many members may a joint liability group have?
 
 > 1 C: "JLG: size?" · H: 6 s
 
-N079 · Four to ten.
+N081 · Four to ten.
 
 > 1 C: "4 to 10"
 
-N080 · Seven tenants have no savings with us. May we refuse the loan for this reason?
+N082 · Seven tenants have no savings with us. May we refuse the loan for this reason?
 
 > 1 C: "No savings: refuse the JLG?" · H: 6 s
 
-N081 · No. They need none.
+N083 · No. They need none.
 
 > 1 C: "NO"
 
 ## Hinganghat, Wana Gramin Bank
 
-N082 · Now let us test these rules with a quick branch case. Among the cotton fields of Hinganghat, at Wana Gramin Bank, two groups come in on the same morning; Charu has the pen, and Moreshwar has the rule book.
+N084 · Now let us test these rules with a quick branch case. Among the cotton fields of Hinganghat, at Wana Gramin Bank, two groups come in on the same morning; Charu has the pen, and Moreshwar has the rule book.
 
 > 1 C: "Wana Gramin Bank, Hinganghat"
 
-N083 · Savitri's group has twelve women. The account is four months old, but the book shows nine months of work. Are they ready for a loan?
+N085 · Savitri's group has twelve women. The account is four months old, but the book shows nine months of work. Are they ready for a loan?
 
 > 1 C: "Account 4 months · book 9 months: ready for a loan?" · H: 8 s
 
-N084 · Yes. The book counts, and it needs six months.
+N086 · Yes. The book counts, and it needs six months.
 
 > 1 C: "YES: 6 months by the BOOKS"
 
-N085 · They want eighteen lakh. Moreshwar writes a margin of one lakh eighty thousand. What is right?
+N087 · They want eighteen lakh. Moreshwar writes a margin of one lakh eighty thousand. What is right?
 
 > 1 C: "Loan 18 lakh, margin 1,80,000: right?" · H: 14 s
 
-N086 · Eighty thousand at most. Only the eight lakh above ten count.
+N088 · Eighty thousand at most. Only the eight lakh above ten count.
 
 > 1 C: "10% × 8 lakh = Rs 80,000"
 
-N087 · Then Charu wants to lock their savings as security. May she?
+N089 · Then Charu wants to lock their savings as security. May she?
 
 > 1 C: "Lock their savings?" · H: 6 s
 
-N088 · No.
+N090 · No.
 
 > 1 C: "NO"
 
-N089 · The second group is five men who grow chillies on rented land, and they save nothing. What kind of group is this?
+N091 · The second group is five men who grow chillies on rented land, and they save nothing. What kind of group is this?
 
 > 1 C: "5 tenant farmers, no savings: which group?" · H: 7 s
 
-N090 · A joint liability group.
+N092 · A joint liability group.
 
 > 1 C: "JLG"
 
 ## Five questions, the way the paper asks them
 
-N091 · The box is locked again, and all three keys are safely put away. Now it is your turn. First. In which year did NABARD start with linking groups to banks?
+N093 · The box is locked again, and all three keys are safely put away. Now it is your turn. First. In which year did NABARD start with linking groups to banks?
 
 > 1 C: "1. SHG-Bank Linkage: year?" · H: 6 s
 
-N092 · In nineteen ninety-two.
+N094 · In nineteen ninety-two.
 
 > 1 C: "1992"
 
-N093 · Second. In a Grameen group, do all five get the loan on the first day?
+N095 · Second. In a Grameen group, do all five get the loan on the first day?
 
 > 1 C: "2. Grameen: all five loans on day one?" · H: 6 s
 
-N094 · No, one after the other.
+N096 · No, one after the other.
 
 > 1 C: "NO: staggered"
 
-N095 · Third. How much refinance can a bank get from NABARD for a loan to a self-help group?
+N097 · Third. How much refinance can a bank get from NABARD for a loan to a self-help group?
 
 > 1 C: "3. NABARD refinance for SHG loans?" · H: 6 s
 
-N096 · A hundred per cent.
+N098 · A hundred per cent.
 
 > 1 C: "100%"
 
-N097 · Fourth. In Assam, how do Delhi and the State share the cost of the programme?
+N099 · Fourth. In Assam, how do Delhi and the State share the cost of the programme?
 
 > 1 C: "4. Assam: Centre and State share?" · H: 7 s
 
-N098 · Ninety to ten.
+N100 · Ninety to ten.
 
 > 1 C: "90 : 10"
 
-N099 · Fifth. Which committee recommended the special rules for microfinance companies?
+N101 · Fifth. Which committee recommended the special rules for microfinance companies?
 
 > 1 C: "5. Rules for NBFC-MFIs: which committee?" · H: 6 s
 
-N100 · The Malegam committee.
+N102 · The Malegam committee.
 
 > 1 C: "MALEGAM COMMITTEE"
 
 ## From memory
 
-N101 · Put your shoes on, but slowly. Which are the two kinds of groups, how large are they, and what is the difference?
+N103 · Put your shoes on, but slowly. Which are the two kinds of groups, how large are they, and what is the difference?
 
 > 1 M: MICROFINANCE → no collateral, low income, savings + insurance + pension too → GRAMEEN: Yunus, 5 members, one after another → SHG: NABARD 1992, 10 to 20 (hills 5), Model II most common, 5 rules, loan after 6 months by the books, no collateral to 20 lakh → JLG: 2006, 4 to 10, no savings, tenant farmers · H: 14 s
 
-N102 · The self-help group has ten to twenty members and saves first. The joint liability group has four to ten, and only borrows.
+N104 · The self-help group has ten to twenty members and saves first. The joint liability group has four to ten, and only borrows.
 
 > 1 C: "SHG 10 to 20, SAVES · JLG 4 to 10, BORROWS"
 
-N103 · And the five threads?
+N105 · And the five threads?
 
 > 1 C: "Panchasutra?" · H: 10 s
 
-N104 · Meet, save, lend to each other, repay in time, and keep the books.
+N106 · Meet, save, lend to each other, repay in time, and keep the books.
 
 > 1 C: "MEET · SAVE · LEND · REPAY · BOOKS"
 
-N105 · Parvati Bai says one thing about her sister in the next village. She has loans from four companies, and four men come on four days.
+N107 · Parvati Bai says one thing about her sister in the next village. She has loans from four companies, and four men come on four days.
 
 > 1 C: "Her sister: 4 companies, 4 loans"
 
-N106 · How much of her income may they take from her in a month, all four together? And who stops the fifth one? Find a number, even a wrong one. Then we will see.
+N108 · How much of her income may they take from her in a month, all four together? And who stops the fifth one? Find a number, even a wrong one. Then we will see.
 
 > 1 C: "How much may all of them take in a month?"

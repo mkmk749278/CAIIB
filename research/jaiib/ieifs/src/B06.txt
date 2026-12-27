@@ -64,6 +64,7 @@ The monsoon fails, and the harvest is small. Did people suddenly get more money?
 No. There is less supply, so it comes from the cost side. || NO: supply shock, COST-PUSH
 ## What can you do against it?
 Now, how do we cure inflation? If too much money is chasing goods, you make money scarcer: the Reserve Bank raises its interest rate, loans get costlier, and people buy less. || Against DEMAND-PULL: higher interest rates, less credit
+Its target is four per cent, with two up and two down. If it misses that for three quarters in a row, it has to explain itself to the government in writing. || TARGET: CPI 4% ± 2% · missed for 3 quarters in a row → REPORT to the government
 The government can help by spending less, or by taking more tax. || ... and less government spending
 But against costly diesel, a higher interest rate is poor medicine. It does not produce a single extra litre. There it helps to cut fuel taxes, import more, or release buffer stocks, the government's stored reserves of food and essentials. || Against COST-PUSH: cut taxes on goods, import, release stocks
 And against the rotting onions there are only cold stores and good roads. || Against STRUCTURAL: storage, roads
