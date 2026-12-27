@@ -36,7 +36,7 @@ N006 · When countries depend on each other like the parts of this pen, we call 
 
 > 1 C: "GLOBALISATION: countries grow together and depend on each other"
 
-N007 · Four things cross the border. First goods and services, the soya and the software. Second, money. A Japanese firm builds a factory here.
+N007 · Four things cross the border. First goods and services, the soya and the software. Second, money, or capital. A Japanese firm builds a factory here.
 
 > 1 C: "1. TRADE in goods and services · 2. CAPITAL"
 
@@ -124,7 +124,7 @@ N027 · Now comes a list from the exam, and one word does not fit. Social develo
 
 > 1 C: "Social development · environment · inclusion · privatisation"
 
-N028 · Which of them is no part of fair globalisation?
+N028 · Which of them is not part of fair globalisation?
 
 > 1 C: "Which is NOT part of it?" · H: 7 s
 
@@ -166,7 +166,7 @@ N037 · Or you need a licence. Or a foreign firm sells below its own cost, and t
 
 > 1 C: "LICENCES · ANTI-DUMPING DUTY · local content rules"
 
-N038 · And then the finest wall of all, a standard. This is what hit Mr Upadhyay. Nobody says, no soya from India. They only say, no soya from a chimney like yours.
+N038 · And then the cleverest wall of all, a standard. This is what hit Mr Upadhyay. Nobody says, no soya from India. They only say, no soya from a chimney like yours.
 
 > 1 C: "TECHNICAL and environmental STANDARDS: NON-TARIFF BARRIERS"
 
@@ -174,7 +174,7 @@ N039 · In every exam there is something on this. Usually they ask which one is 
 
 > 1 C: "GST: the same for Indian and foreign goods"
 
-N040 · No. It treats both alike, so it is no protection. And an agreement for free trade is the very opposite of a wall.
+N040 · No. It treats both alike, so it is not protectionism. And an agreement for free trade is the very opposite of a wall.
 
 > 1 C: "NOT protectionist: GST · FREE TRADE AGREEMENT"
 
@@ -220,7 +220,7 @@ N050 · So ask, is it all over after the payment, or does something remain, a pr
 
 > 1 C: "Finished → current · something remains → capital"
 
-N051 · India usually buys more from the world than it sells. So the current account is short. And the money that investors bring in fills the hole. If that is not enough, the reserves at RBI become smaller.
+N051 · India usually buys more from the world than it sells. So the current account is short, what books call a current account deficit. And the money that investors bring in fills the hole. If that is not enough, the reserves at RBI become smaller.
 
 > 1 C: "CURRENT ACCOUNT DEFICIT: filled by capital inflows, or by the RESERVES"
 

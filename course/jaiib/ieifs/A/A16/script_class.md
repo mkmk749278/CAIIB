@@ -40,7 +40,7 @@ N007 · An economist, Jagdish Bhagwati, has described this illness, and the exam
 
 > 1 C: "JAGDISH BHAGWATI: three weaknesses before 1991"
 
-N008 · The first is the weaver's fault. Too much control. An office decides who may make what, and how much.
+N008 · The first is the problem the weaver faced. Too much control. An office decides who may make what, and how much.
 
 > 1 C: "1. Too much BUREAUCRATIC CONTROL"
 
@@ -74,7 +74,7 @@ N015 · A man can live with an illness for a long time. Then he catches a fever 
 
 > 1 C: "1990-91: the crisis"
 
-N016 · There was war at the Gulf, and oil became expensive. The government had spent more than it had for years, and had borrowed the difference, also abroad. Prices rose.
+N016 · There was war in the Gulf, and oil became expensive. The government had spent more than it had for years, and had borrowed the difference, also abroad. Prices rose.
 
 > 1 C: "Oil price up · high FISCAL DEFICIT · foreign DEBT · INFLATION"
 
@@ -170,7 +170,7 @@ N038 · And which part of the economy grew most from all this? Many had hoped, t
 
 > 1 C: "Growth after 1991: led by SERVICES, not by manufacturing"
 
-N039 · The government owns a firm that makes shoes, and that is no strategic field. What happens to it under the new policy?
+N039 · The government owns a firm that makes shoes, and that is not a strategic sector. What happens to it under the new policy?
 
 > 1 C: "A State shoe factory: what does the 2021 policy say?" · H: 7 s
 
@@ -192,7 +192,7 @@ N043 · A committee was asked to change this. It was led by Narasimham, a former
 
 > 1 C: "NARASIMHAM COMMITTEE I (1991) · II (1998)"
 
-N044 · The first one took off the chains. Less CRR, less SLR. Banks may set their interest rates themselves. New private banks may open.
+N044 · The first one, in nineteen ninety-one, took off the chains. Less CRR, less SLR. Banks may set their interest rates themselves. New private banks may open.
 
 > 1 C: "COMMITTEE I, 1991, financial system: SLR and CRR down · free interest rates · new private and foreign banks"
 
@@ -242,7 +242,7 @@ N055 · And how does it judge a bank? With marks, like in school. Is there enoug
 
 > 1 C: "CAMELS: Capital · Asset quality · Management · Earnings · Liquidity · Systems and controls"
 
-N056 · These are steps of supervision. A Lok Adalat, where a bank and a borrower settle a small case, is none. That is a way to get money back, not a way to watch banks.
+N056 · These are steps of supervision. A Lok Adalat, where a bank and a borrower settle a small case, is not one. That is a way to get money back, not a way to watch banks.
 
 > 1 C: "LOK ADALAT = recovery, NOT supervision"
 

@@ -1,0 +1,117 @@
+# D01 · "The market without a roof" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: D1.1 to D1.5 (financial markets: meaning, evolution, kinds, functions, price discovery).
+- Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026".
+- Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customer: Badri (grain trader). Case: Alniya Commercial Bank, Kota: Aarti, Rajendra.
+- Greeting / goodbye: fresh for D01.
+===
+## Opening
+Watch your feet, there is soya everywhere. At six in the morning the grain market is loudest, so come under this roof, where I can hear myself. || JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026
+At the mill I asked where banks meet at night, when one has too much money till tomorrow and the other too little. || Too much here, too little there: where do they meet?
+They meet in a market too. Only it has no roof, no lamp and no soya. It is a line between two screens, and it is called the money market. || THE MONEY MARKET: no building, only a network
+Here you see people calling prices, so today we use the grain market to understand all the others. What a market of money is, which kinds there are, what it is good for, and how a price is born. || 1. What it is 2. How it grew 3. The kinds 4. What it is good for 5. How a price is found
+## What a financial market is
+Badri has two hundred sacks and needs money. The oil mill has money and needs sacks. The market brings them together. || Someone HAS · someone NEEDS
+Now put paper in place of the sacks. Somebody has saved money, and somebody needs it for a factory. What goes from hand to hand is a share, a bond, a deposit, or dollars. || SAVERS (surplus) ↔ BORROWERS (deficit): shares, bonds, deposits, currency
+Every place or network where such things are made and traded is a financial market. || FINANCIAL MARKET: where financial assets are created and exchanged
+You need a buyer, a seller, a thing and a price. You do not need a building. || NEEDED: buyer, seller, asset, price · NOT needed: a PHYSICAL PLACE
+Who comes there? Those who want money, companies, banks, and also the government, which is the largest borrower of all. || ISSUERS: companies, banks, GOVERNMENT
+Those who give money, families, funds, insurers, and investors from abroad. || INVESTORS: households, mutual funds, insurers, pension funds, foreign investors
+And between them the brokers, and above them the watchmen from the last classes. || INTERMEDIARIES: brokers, dealers · REGULATORS: RBI, SEBI, IRDAI, PFRDA
+Buyer, seller, price, building. What can be missing? || Buyer · seller · price · building: NOT needed? || 6
+The building. || PHYSICAL PLACE
+## Before and after ninety-one
+Before nineteen ninety-one it was hardly a market. The government said what a loan costs. The banks had to buy its bonds. || Before 1991: fixed interest rates, banks FORCED to buy government bonds
+Even the price of a new share was fixed by an office, the Controller of Capital Issues. || CONTROLLER OF CAPITAL ISSUES (CCI) fixed the price of new shares
+Then this office was closed. SEBI got its law in January ninety-two. || CCI abolished · SEBI ACT, 30 January 1992
+The shouting on the floor became a screen. The paper share became an entry in an account. || SCREEN-BASED TRADING · DEMATERIALISATION
+And the government stopped printing money for itself by short papers without a limit, the ad hoc treasury bills. Since April ninety-seven it gets only small advances for a few weeks, the ways and means advances. || AD HOC TREASURY BILLS ended → WAYS AND MEANS ADVANCES, April 1997
+Another step came in twenty eighteen. For short loans against bonds there was a system called CBLO. In its place came TREPS, and the clearing corporation CCIL runs it. || 2018: CBLO → TREPS (TRI-PARTY REPO), run by CCIL
+How it works, you hear in the next class. || TREPS: next class
+What came in place of the ad hoc treasury bills? || Ad hoc treasury bills → ? || 7
+Ways and means advances. || WAYS AND MEANS ADVANCES
+Which office fixed the price of new shares before SEBI? || Price of new shares before SEBI: fixed by? || 7
+The Controller of Capital Issues. || CONTROLLER OF CAPITAL ISSUES
+## Short and long
+Here vegetables are on the left and grain on the right. What spoils soon, and what keeps for long. Money is sorted in the same way, by time. || Sorted by TIME
+Up to one year it is the money market. The Reserve Bank watches it. || MONEY MARKET: up to 1 YEAR · RBI
+Over one year it is the capital market, shares and long bonds. There it is mainly SEBI. || CAPITAL MARKET: over 1 YEAR, shares and bonds · SEBI
+On the left side lie these papers. Treasury bills, by which the government borrows for ninety-one, a hundred and eighty-two, or three hundred and sixty-four days. || TREASURY BILLS: Government of India, 91 · 182 · 364 days, no interest coupon, sold below face value
+Commercial paper is the short promise of a strong company, without security. And the certificate of deposit is the short paper of a bank. || COMMERCIAL PAPER (CP): company, UNSECURED · CERTIFICATE OF DEPOSIT (CD): bank
+Then there is call money, from one bank to the other for a single night, without security. || CALL MONEY: 1 day, bank to bank, UNSECURED
+And the loan against bonds for a few days, the repo. || REPO: against securities
+On the right side lie shares, long company bonds, and the long papers of the States, which are called State development loans. || CAPITAL MARKET: shares · corporate bonds · dated government securities · STATE DEVELOPMENT LOANS (SDL)
+What lies on the left can be sold quickly and is rather safe. It is not for building a factory. || MONEY MARKET: highly LIQUID, low risk · NOT for long-term capital
+Your own fixed deposit is not there at all. You cannot sell it to anybody. || An ordinary BANK DEPOSIT: not a money market instrument
+Commercial paper, treasury bill, State development loan. Which one does not belong to the money market? || Commercial paper · treasury bill · State development loan: NOT money market? || 8
+The State development loan. || SDL: long-term
+Up to how long does money run in the money market? || Money market: up to? || 6
+Up to one year. || 1 YEAR
+Quick to sell, long-term, very risky. Which word fits the money market? || Liquid · long-term · very risky: which fits? || 7
+Quick to sell, liquid. || HIGHLY LIQUID
+## New and used, hall and handshake
+There is a second way to sort. Does the paper come fresh from the company, or from another investor? || NEW or USED?
+If it is new, the company gets the money. That is the primary market, for example an IPO. || PRIMARY MARKET: new issue, the COMPANY gets the money (IPO)
+If it is used, one investor sells to another. The company gets nothing. That is the secondary market, the stock exchange. || SECONDARY MARKET: investor to investor, the company gets NOTHING
+Without the second nobody would like the first. You buy more gladly when you know that you can sell again. || Secondary market gives LIQUIDITY
+And a third way. On the exchange everything is standard, same size, same day, and a house in the middle guarantees. || EXCHANGE-TRADED: standard contracts, central counterparty
+Over the counter, OTC, two people agree by themselves, and it is made to measure. || OVER THE COUNTER (OTC): two parties, made to measure
+Many think that this is without rules. No. In India such trades must be reported on platforms of their own. || OTC ≠ unregulated: reported on NDS-CALL, CROMS, F-TRAC
+Beside these there are markets for foreign currency, for derivatives, for insurance and for pensions. || Also: FOREX · DERIVATIVES · INSURANCE · PENSION markets
+Rukhmini buys shares on the exchange from somebody in Pune. Does the company get her money? || Shares bought on the exchange: does the company get money? || 7
+No. It was the secondary market. || NO: SECONDARY MARKET
+## What it is all good for
+Ask Badri why he comes here, and not to the mill directly. He gives you four reasons in a minute. || Why come to the market?
+Here is always somebody who buys. He can sell whenever he wants. That is liquidity. || 1. LIQUIDITY
+He need not run from mill to mill. It saves time and money. || 2. LOWER SEARCH AND TRANSACTION COST
+He learns what soya is worth today. || 3. PRICE DISCOVERY
+And his sacks go where they are needed. With money it is the same, savings go into factories. || 4. SAVINGS → INVESTMENT
+A money market can do two things more. It can pass on a risk to somebody who wants to carry it. || 5. RISK TRANSFER
+And when the Reserve Bank changes its rate, the market carries this into every loan. || 6. TRANSMITS the Reserve Bank's policy rate
+Good firms get money easily, weak firms must pay more. So the money goes to the better ones. || Better firms: cheaper money
+What does it not give? A guarantee. No market promises you a fixed gain. || NOT a function: GUARANTEED RETURN
+And who is always there to buy and to sell, even on a quiet day? The market maker. He names two prices all the time, one at which he buys, one at which he sells. || MARKET MAKER: always quotes a BUY and a SELL price (for example primary dealers)
+Liquidity, fixed return, price discovery. Which one can a market not promise? || Liquidity · fixed return · price discovery: NOT a function? || 7
+A fixed return. || GUARANTEED RETURN
+What do we call a dealer who always names a buying and a selling price? || Always quotes two prices: who? || 6
+A market maker. || MARKET MAKER
+## How a price is born
+Listen now, they are selling Badri's sacks. Four thousand five hundred. Four thousand six hundred. Fifty. Nobody goes higher, and it is done. || 4,500 → 4,600 → 4,650
+Nobody has ordered this price. Many people have looked at the beans, at the sky and at yesterday's price, and out of this it came. That is price discovery. || PRICE DISCOVERY: the price comes from buyers and sellers and all they KNOW
+On what does it depend? On supply and demand, on the news, on how much risk people like, and on how wildly prices jump. || DEPENDS ON: supply and demand · information · attitude to risk · volatility · the market's rules
+It works well only if many are there, if everybody sees the prices, and if it costs little. With three buyers it does not work. || NEEDS: many participants, OPEN prices, low cost
+For money there is such an auction every Wednesday. The Reserve Bank sells the treasury bills of the government. || Every WEDNESDAY: auction of TREASURY BILLS
+Their rate is almost without risk. So all the other short papers look at it, and add a little for their own risk. || T-bill rate = base for commercial paper, certificates of deposit
+On which day are treasury bills sold? || Treasury bills: auction on? || 6
+On Wednesday. || WEDNESDAY
+The government fixes a price by order. Is this price discovery? || Price by order: price discovery? || 6
+No. || NO: ADMINISTERED PRICE
+## Kota, Alniya Commercial Bank
+Now a money case, from Kota. The owner of a coaching school has twenty-five lakh left over for six months. At Alniya Commercial Bank Aarti advises him, and Rajendra tests her. || Alniya Commercial Bank, Kota: 25 lakh, 6 months
+Which of the two markets fits his six months? || 6 months: money market or capital market? || 6
+The money market. || MONEY MARKET
+He has heard of a five-year bond. Is that a paper of this market as well? || 5-year bond: money market? || 6
+No, of the capital market. || CAPITAL MARKET
+A new company offers its first shares, and he buys ten. Which market is it, primary or secondary? || First shares from the company: which market? || 7
+Primary. The money goes to the company. || PRIMARY MARKET
+And he asks, is a trade over the counter without any rules? What does Aarti say? || OTC: without rules? || 7
+No, it must be reported and it is regulated. || REPORTED and REGULATED
+## Five questions, the way the paper asks them
+Buy yourself some guavas, and answer with your mouth full. First. By what time do we divide money market and capital market? || 1. Dividing line: money and capital market? || 6
+By one year. || 1 YEAR
+Second. Which system stands today where CBLO was? || 2. CBLO → today? || 6
+TREPS, the tri-party repo. || TREPS
+Third. An old investor sells to a new one. Which market is this? || 3. Investor sells to investor: which market? || 6
+The secondary market. || SECONDARY MARKET
+Fourth. Who mainly regulates the money market? || 4. Money market: regulator? || 6
+The Reserve Bank. || RBI
+Fifth. Call money, commercial paper, a company's share. What is not money market? || 5. Call money · commercial paper · share: NOT money market? || 7
+The share. || SHARE
+## From memory
+Shut your eyes and listen to the market. Which four things did Badri get from it? || M: MARKET, no building needed → GREW: controller gone, SEBI 1992, screens, T-bills ad hoc ended 1997, TREPS 2018 → KINDS: money up to 1 year (RBI), capital over 1 year (SEBI) · primary and secondary · exchange and OTC → GOOD FOR: liquidity, low cost, price, savings to investment, risk, policy → PRICE: many buyers, open information, T-bill Wednesday || 14
+A buyer at any time, less running, a price, and his goods where they are needed. || LIQUIDITY · LOW COST · PRICE DISCOVERY · SAVINGS TO INVESTMENT
+And which papers belong to the short side? || Money market papers? || 10
+Treasury bills, commercial paper, certificates of deposit, call money and repo. || T-BILLS · CP · CD · CALL MONEY · REPO
+My phone rings, it is our head office. Tonight we are fifty crore short, only until tomorrow. A bank in Bhopal has it, but it asks two things. || Tonight: 50 crore short, one night
+For how many nights, and do you give me something in the hand for it? What would you answer? Take a guava with you. || How many nights? With security or without?

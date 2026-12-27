@@ -15,7 +15,7 @@ He will tell it in this order. How India was ill. What the first medicine was, a
 In nineteen eighty-nine a weaver came to me, says Mr Wadhwa. He wanted a loan for one more loom. I had the money. But he was not allowed to have the loom. || One more loom? Only with a government licence
 He needed a permit for that from Delhi, and it took him two years. People called this the Licence Raj, the rule of the permits. || LICENCE RAJ
 An economist, Jagdish Bhagwati, has described this illness, and the exam asks for him again and again. He found three faults. || JAGDISH BHAGWATI: three weaknesses before 1991
-The first is the weaver's fault. Too much control. An office decides who may make what, and how much. || 1. Too much BUREAUCRATIC CONTROL
+The first is the problem the weaver faced. Too much control. An office decides who may make what, and how much. || 1. Too much BUREAUCRATIC CONTROL
 The second is the closed door. India kept foreign goods out, and foreign money too, and wanted to make everything itself. || 2. INWARD-LOOKING trade and foreign investment policy
 And the third is the State's own firms. There were very many of them, in every field, and most of them earned hardly anything. || 3. INEFFICIENT PUBLIC SECTOR enterprises
 If you want to remember them, think of the weaver. His permit, the closed door, and the State's own weaving mill next door that makes a loss each year. || The permit · the closed door · the State mill with losses
@@ -24,7 +24,7 @@ A paper gives you four. Strict controls, closed trade, weak public firms, and a 
 The small population. || Not his: SMALL POPULATION
 ## Two weeks of dollars
 A man can live with an illness for a long time. Then he catches a fever as well. The fever came in nineteen ninety. || 1990-91: the crisis
-There was war at the Gulf, and oil became expensive. The government had spent more than it had for years, and had borrowed the difference, also abroad. Prices rose. || Oil price up · high FISCAL DEFICIT · foreign DEBT · INFLATION
+There was war in the Gulf, and oil became expensive. The government had spent more than it had for years, and had borrowed the difference, also abroad. Prices rose. || Oil price up · high FISCAL DEFICIT · foreign DEBT · INFLATION
 By the summer there were dollars left for about two weeks of imports. Two weeks, for a country of eight hundred million people. || BALANCE OF PAYMENTS CRISIS: reserves for about 2 weeks of imports
 Then India sent gold abroad, in aeroplanes, as a pledge. Mr Wadhwa looks at his stick. My wife cried when she read it, he says. For us, you know, gold goes out of the house only at the very end. || Gold was pledged abroad
 So the reason for the reform was not that industry did so well. That is one of the wrong statements that they like to put in. || WRONG: "because of high and stable industrial growth"
@@ -49,13 +49,13 @@ If it sells so much that somebody else decides afterwards, that is privatisation
 Today there is a rule for that, since twenty twenty-one. In four important fields the State keeps only a few firms, a bare minimum. Atomic energy, space and defence are one of them, and banks and insurance another. || NEW PSE POLICY, 2021: STRATEGIC sectors → only a BARE MINIMUM · 1. atomic energy, space, defence · 2. transport, telecom · 3. power, petroleum, coal, minerals · 4. banking, insurance, finance
 In all other fields the State wants to get out. The firms are sold, or closed. || NON-STRATEGIC sectors → privatised or closed
 And which part of the economy grew most from all this? Many had hoped, the factories. It was the services, software and telephones and banks. || Growth after 1991: led by SERVICES, not by manufacturing
-The government owns a firm that makes shoes, and that is no strategic field. What happens to it under the new policy? || A State shoe factory: what does the 2021 policy say? || 7
+The government owns a firm that makes shoes, and that is not a strategic sector. What happens to it under the new policy? || A State shoe factory: what does the 2021 policy say? || 7
 It is sold, and if nobody wants it, it is closed. || Privatised, or closed
 ## The register itself
 Now Mr Wadhwa opens the register, and shows us a page. Of every hundred rupees that people brought me, he says, more than half did not belong to me. || Of Rs 100 of deposits, more than half was locked
 Some of it had to lie at RBI. That is CRR. And a very large part had to go into government paper. That is SLR. From the rest I made my loans, and the interest for them was written in a letter from RBI. || CRR: cash with RBI · SLR: government securities · interest rates fixed by RBI
 A committee was asked to change this. It was led by Narasimham, a former governor of RBI. There were two committees with his name, and you must keep them apart. || NARASIMHAM COMMITTEE I (1991) · II (1998)
-The first one took off the chains. Less CRR, less SLR. Banks may set their interest rates themselves. New private banks may open. || COMMITTEE I, 1991, financial system: SLR and CRR down · free interest rates · new private and foreign banks
+The first one, in nineteen ninety-one, took off the chains. Less CRR, less SLR. Banks may set their interest rates themselves. New private banks may open. || COMMITTEE I, 1991, financial system: SLR and CRR down · free interest rates · new private and foreign banks
 But it also held up a mirror to the banks. Until then a bank could show interest as income although nobody had paid it. That ended. A bad loan must be called bad. || ... and honest books: income recognition, asset classification, provisions · capital of 8%
 You know the call centre where Vikas works. It was built with a loan from one of the new private banks, and those exist because of this report. || New private banks from the mid-1990s
 The second one came seven years later. The chains were off, and now the banks had to become strong. || COMMITTEE II, 1998, banking sector: make the banks STRONG
@@ -68,7 +68,7 @@ That was the first one. The second came in nineteen ninety-eight, and made the b
 ## Someone must watch
 When you take the chains off, somebody must watch. So in nineteen ninety-four the Board for Financial Supervision was set up inside RBI, only to watch over banks. || BOARD FOR FINANCIAL SUPERVISION (BFS): November 1994, within RBI
 And how does it judge a bank? With marks, like in school. Is there enough capital? How good are the assets, and how good is the management? Then its earnings, its liquidity, and its systems. The first letters give a word that nobody forgets, CAMELS. || CAMELS: Capital · Asset quality · Management · Earnings · Liquidity · Systems and controls
-These are steps of supervision. A Lok Adalat, where a bank and a borrower settle a small case, is none. That is a way to get money back, not a way to watch banks. || LOK ADALAT = recovery, NOT supervision
+These are steps of supervision. A Lok Adalat, where a bank and a borrower settle a small case, is not one. That is a way to get money back, not a way to watch banks. || LOK ADALAT = recovery, NOT supervision
 The money that came from abroad needed new rules too. The price of the rupee had been fixed by RBI. From March nineteen ninety-two there were two prices for a year, an official one and one from the market. || LERMS, March 1992: two exchange rates
 A year later there was only one, made by the market. And from nineteen ninety-four rupees could be changed freely for all current payments. || 1993: one market rate · 1994: CURRENT ACCOUNT CONVERTIBILITY
 And if you invest in shares, there is somebody who watches as well. SEBI got its own law in nineteen ninety-two. || SEBI ACT, 1992
