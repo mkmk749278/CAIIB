@@ -48,7 +48,7 @@ N009 · What does the house do all day? It looks after the agreements, and count
 
 > 1 C: "Looks after trade AGREEMENTS · forum for NEGOTIATIONS"
 
-N010 · If two quarrel, there are judges. It checks each country's trade rules from time to time. And it trains the officers of poorer countries.
+N010 · If two countries have a dispute, there are judges to settle it. It also reviews each country's trade rules from time to time, and trains officers from poorer countries.
 
 > 1 C: "Settles DISPUTES · reviews trade POLICIES · helps DEVELOPING countries"
 
@@ -98,7 +98,7 @@ N021 · The third belongs to the club called BRICS. New Development Bank. It is 
 
 > 1 C: "NDB = NEW DEVELOPMENT BANK (BRICS): 2015 · SHANGHAI"
 
-N022 · Its first president was an Indian banker, Kamath. The contract was signed in Fortaleza in Brazil, and that is the trap. Signed in Brazil, at home in Shanghai.
+N022 · Its first president was an Indian banker, Kamath. The agreement was signed in Fortaleza in Brazil, and that is the trap. Signed in Brazil, headquartered in Shanghai.
 
 > 1 C: "Signed: Fortaleza, 2014 · first president: K.V. KAMATH · office in GIFT City"
 
@@ -106,7 +106,7 @@ N023 · You need not be in the club to join this bank. Bangladesh is in it, for 
 
 > 1 C: "Members beyond BRICS: Bangladesh, UAE, Egypt, Algeria, Uzbekistan"
 
-N024 · And the last is a bank that you can never enter with your own money. It is a bank for central banks, the BIS, in Basel in Switzerland.
+N024 · And the last is a bank that you can never enter with your own money. It is a bank for central banks, the BIS, or Bank for International Settlements, in Basel in Switzerland.
 
 > 1 C: "BIS = BANK FOR INTERNATIONAL SETTLEMENTS: 1930 · BASEL · the bank of CENTRAL BANKS"
 
@@ -168,7 +168,7 @@ N038 · And far away, in South America, a few countries have a common market, Me
 
 > 1 C: "MERCOSUR (1991): Argentina, Brazil, Paraguay, Uruguay · SOUTH AMERICA"
 
-N039 · Next is one body that is not a trade club, but a watchman. If dirty money comes from drugs or goes to terror, what banks call money laundering, it makes the rules against it. That is FATF. Each time you ask a customer for his papers, you are working for it a little.
+N039 · Next is one body that is not a trade club, but a watchman against dirty money from drugs or terror, what banks call money laundering. It is FATF, the Financial Action Task Force, which makes the global rules against it. Each time you ask a customer for his papers, you are working for it a little.
 
 > 1 C: "FATF = FINANCIAL ACTION TASK FORCE, 1989: standards against MONEY LAUNDERING and terror finance"
 
@@ -228,7 +228,7 @@ N052 · The second is about a loan of the New Development Bank, and the address 
 
 > 1 C: "New Development Bank, Fortaleza?" · H: 6 s
 
-N053 · Its seat is in Shanghai. In Fortaleza it was only signed.
+N053 · Its headquarters is in Shanghai. The agreement was only signed in Fortaleza.
 
 > 1 C: "SHANGHAI"
 
@@ -262,7 +262,7 @@ N060 · GATT.
 
 > 1 C: "GATT"
 
-N061 · Second. The WTO settles disputes, reviews trade policies, and rescues countries without foreign money. Which one is false?
+N061 · Second. The WTO settles disputes, reviews trade policies, and rescues countries that run out of foreign exchange. Which one is false?
 
 > 1 C: "2. Settles disputes · reviews policies · rescues countries without foreign money: which is FALSE?" · H: 8 s
 

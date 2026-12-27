@@ -17,7 +17,7 @@ So that such things do not happen, countries have agreed on rules. Since ninetee
 For eight years they talked about something better. This was the Uruguay Round. And on the first of January nineteen ninety-five the house opened, the WTO. || WTO: 1 JANUARY 1995, after the Uruguay Round (1986-94) · it replaced GATT · GENEVA
 India was in it from the first day. Today there are a hundred and sixty-six members, and almost all of the world's trade is done by them. || India: FOUNDING MEMBER · 166 members (old: 164) · 98% of world trade
 What does the house do all day? It looks after the agreements, and countries come to talk about new ones. || Looks after trade AGREEMENTS · forum for NEGOTIATIONS
-If two quarrel, there are judges. It checks each country's trade rules from time to time. And it trains the officers of poorer countries. || Settles DISPUTES · reviews trade POLICIES · helps DEVELOPING countries
+If two countries have a dispute, there are judges to settle it. It also reviews each country's trade rules from time to time, and trains officers from poorer countries. || Settles DISPUTES · reviews trade POLICIES · helps DEVELOPING countries
 Does it lend money? No. No loan, no rescue, no guarantee. You know who does that, the twin sisters in Washington. || It gives NO loans, no rescue, no guarantees
 The agreements have names, and you need four of them. GATT is for goods. GATS has an S at the end, so it is for services. || GATT = goods · GATS = SERVICES
 TRIPS is about ideas, patents and brands. And TRIMS is about conditions for investors. || TRIPS = INTELLECTUAL PROPERTY · TRIMS = INVESTMENT measures
@@ -30,9 +30,9 @@ Gauri has the next flags in her hand, and four names of banks. They all sound al
 The Asian Development Bank is the oldest. It has been in Manila since nineteen sixty-six, and it wants to make Asia less poor. India helped to found it. || ADB = ASIAN DEVELOPMENT BANK: 1966 · MANILA · 69 members
 Next is a younger bank that funds infrastructure like roads, power lines, and pipes. That is the Asian Infrastructure Investment Bank, in Beijing, since twenty sixteen. || AIIB = ASIAN INFRASTRUCTURE INVESTMENT BANK: 2016 · BEIJING · 111 members
 The third belongs to the club called BRICS. New Development Bank. It is also in China, but in another city, Shanghai. || NDB = NEW DEVELOPMENT BANK (BRICS): 2015 · SHANGHAI
-Its first president was an Indian banker, Kamath. The contract was signed in Fortaleza in Brazil, and that is the trap. Signed in Brazil, at home in Shanghai. || Signed: Fortaleza, 2014 · first president: K.V. KAMATH · office in GIFT City
+Its first president was an Indian banker, Kamath. The agreement was signed in Fortaleza in Brazil, and that is the trap. Signed in Brazil, headquartered in Shanghai. || Signed: Fortaleza, 2014 · first president: K.V. KAMATH · office in GIFT City
 You need not be in the club to join this bank. Bangladesh is in it, for example. || Members beyond BRICS: Bangladesh, UAE, Egypt, Algeria, Uzbekistan
-And the last is a bank that you can never enter with your own money. It is a bank for central banks, the BIS, in Basel in Switzerland. || BIS = BANK FOR INTERNATIONAL SETTLEMENTS: 1930 · BASEL · the bank of CENTRAL BANKS
+And the last is a bank that you can never enter with your own money. It is a bank for central banks, the BIS, or Bank for International Settlements, in Basel in Switzerland. || BIS = BANK FOR INTERNATIONAL SETTLEMENTS: 1930 · BASEL · the bank of CENTRAL BANKS
 You will hear its rules called by the name of this town. When bankers talk about Basel three, for the capital of banks, it comes from here. || Home of the BASEL rules for bank capital
 Manila, Beijing, Shanghai, Basel. Which bank sits in each? || Manila · Beijing · Shanghai · Basel: which bank? || 14
 Asian Development Bank. Asian Infrastructure Investment Bank. New Development Bank. And BIS. || ADB · AIIB · NDB · BIS
@@ -48,7 +48,7 @@ And there is a small, practical one, and it matters to a bank. Imagine nine neig
 This is the Asian Clearing Union. Nine central banks. Our neighbours are in it, and Iran and Myanmar as well. || 9 MEMBERS: India, Bangladesh, Bhutan, Nepal, Pakistan, Sri Lanka, Maldives, Myanmar, Iran
 Who is not in it? Japan and China. Exam papers put them in the options very often. || NOT members: JAPAN, CHINA, Afghanistan
 And far away, in South America, a few countries have a common market, Mercosur. The question is only, where is it? || MERCOSUR (1991): Argentina, Brazil, Paraguay, Uruguay · SOUTH AMERICA
-Next is one body that is not a trade club, but a watchman. If dirty money comes from drugs or goes to terror, what banks call money laundering, it makes the rules against it. That is FATF. Each time you ask a customer for his papers, you are working for it a little. || FATF = FINANCIAL ACTION TASK FORCE, 1989: standards against MONEY LAUNDERING and terror finance
+Next is one body that is not a trade club, but a watchman against dirty money from drugs or terror, what banks call money laundering. It is FATF, the Financial Action Task Force, which makes the global rules against it. Each time you ask a customer for his papers, you are working for it a little. || FATF = FINANCIAL ACTION TASK FORCE, 1989: standards against MONEY LAUNDERING and terror finance
 Nepal, Japan, Iran, Bhutan. Which of them is not in the Asian Clearing Union? || Nepal · Japan · Iran · Bhutan: which is NOT in the ACU? || 6
 Japan. || JAPAN
 ## Looking east
@@ -64,7 +64,7 @@ Before the quiz begins, there is a call from Ratlam. Savita at Mahi Bank has a c
 The first is a complaint about an unfair duty, and it is addressed to the IMF. Where should it go? || A complaint about a duty, addressed to the IMF: where should it go? || 6
 To the WTO. In truth, his government has to send it. || WTO: member governments bring the case
 The second is about a loan of the New Development Bank, and the address is Fortaleza. What is wrong? || New Development Bank, Fortaleza? || 6
-Its seat is in Shanghai. In Fortaleza it was only signed. || SHANGHAI
+Its headquarters is in Shanghai. The agreement was only signed in Fortaleza. || SHANGHAI
 In the third, a payment to Japan is to go through the Asian Clearing Union. || A payment to Japan through the ACU
 Does that work? || Possible? || 6
 No. Japan is not in it. || Japan is not a member
@@ -73,7 +73,7 @@ Eleven. || 11
 ## Five questions, the way the paper asks them
 The hall is full, the flags are hanging, and Gauri has the microphone. First. What did the WTO replace in nineteen ninety-five? || 1. The WTO replaced? || 6
 GATT. || GATT
-Second. The WTO settles disputes, reviews trade policies, and rescues countries without foreign money. Which one is false? || 2. Settles disputes · reviews policies · rescues countries without foreign money: which is FALSE? || 8
+Second. The WTO settles disputes, reviews trade policies, and rescues countries that run out of foreign exchange. Which one is false? || 2. Settles disputes · reviews policies · rescues countries without foreign money: which is FALSE? || 8
 That it rescues countries. That is the work of the IMF. || Rescue = IMF
 Third. How many central banks are in the Asian Clearing Union? || 3. Members of the ACU? || 6
 Nine. || 9

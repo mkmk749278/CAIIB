@@ -58,7 +58,7 @@ N011 · The WTO. It came fifty years later.
 
 ## The doctors
 
-N012 · Now into the left house, to the doctors, the IMF. A patient comes in. He cannot pay his imports any more, his money falls each day.
+N012 · Now into the left house, to the doctors, the IMF. A patient comes in. He cannot pay for his imports any more, and his currency loses value each day.
 
 > 1 C: "IMF = INTERNATIONAL MONETARY FUND"
 
@@ -70,7 +70,7 @@ N014 · But a good doctor also comes when nobody is ill. Every year the Fund loo
 
 > 1 C: "SURVEILLANCE: checks every member's economy"
 
-N015 · And it cares that countries keep order with their exchange rates. So balance of payments, exchange rates, stability. That is its trade.
+N015 · And it makes sure countries keep their exchange rates orderly. So balance of payments, exchange rates, stability, that is its job.
 
 > 1 C: "STABILITY · EXCHANGE RATES · BALANCE OF PAYMENTS"
 
@@ -88,7 +88,7 @@ N018 · The one without dollars. The other one goes next door, to the World Bank
 
 ## A coin that nobody has seen
 
-N019 · In one letter there was once a riddle. In our house they have a money, wrote the cook, that nobody has ever held in his hand. What is it?
+N019 · In one letter there was once a riddle. In our house they have a kind of money, wrote the cook, that nobody has ever held in his hand. What is it?
 
 > 1 C: "A money that nobody has ever held"
 
@@ -252,7 +252,7 @@ N057 · The IMF does not belong there. ICSID is missing.
 
 > 1 C: "NOT: IMF · missing: ICSID"
 
-N058 · On it stands, the rupee is two per cent of the SDR basket. What must he paint over it?
+N058 · The poster says the rupee is two per cent of the SDR basket. What must he paint over it?
 
 > 1 C: ""The rupee: 2% of the SDR basket"?" · H: 6 s
 
@@ -260,7 +260,7 @@ N059 · That the rupee is not in the basket.
 
 > 1 C: "Not in the basket"
 
-N060 · On it stands, the basket is checked every year. How often is it?
+N060 · Next it says the basket is checked every year. How often is it actually checked?
 
 > 1 C: ""The basket is checked every year"?" · H: 6 s
 
