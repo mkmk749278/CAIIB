@@ -33,7 +33,7 @@ These three stay for four years, and then never again. Why never again? So that 
 And the finance minister? He does not sit there. Nor does his secretary. || NOT members: Finance Minister, Finance Secretary
 How many sit at the table, if you leave out the chairperson? || Members without the Chairperson? || 6
 Five. || 5
-The governor, the finance secretary, a deputy governor. Who of them has no chair here? || Governor · Finance Secretary · Deputy Governor: who is NOT a member? || 6
+The governor, the finance secretary, a deputy governor. Which of them has no seat here? || Governor · Finance Secretary · Deputy Governor: who is NOT a member? || 6
 The finance secretary. || FINANCE SECRETARY
 ## How they vote
 At least four times a year they must meet. In fact they do it six times, every second month. || Law: at least 4 meetings a year · practice: 6, every two months
@@ -42,7 +42,7 @@ Four of them must be there, or the meeting does not count. And one of the four m
 Now they vote. Three say, raise it. Three say, leave it. And then? || 3 against 3?
 Then the governor votes a second time. It is called the casting vote. || TIE → the GOVERNOR has a second, CASTING vote
 And what the majority decides, the Reserve Bank must do. Even if the governor himself was against it. || The decision is BINDING on RBI
-There is one more rule, and I like it. Seven days before they decide, and seven days after, they must keep quiet. No interview, not a word at a wedding. || SILENT PERIOD: 7 days before the decision to 7 days after the announcement
+There is one more rule, and I like it. Seven days before they decide, and seven days after, they observe a silent period. No interview, not a word at a wedding. || SILENT PERIOD: 7 days before the decision to 7 days after the announcement
 Because one word from them could move crores in the market. || Why? Their words move markets
 Two weeks after the meeting everybody can read who voted for what. || Minutes: on the 14th day
 At a meeting there are five members, and neither the governor nor the deputy governor has come. May they decide? || 5 present, no Governor, no Deputy Governor: may they decide? || 8
@@ -54,20 +54,20 @@ Now to the television again. The repo rate is what a bank pays when it borrows f
 Before that it was five and a half. So they raised it by fifty basis points. A basis point is a hundredth of a per cent. || +50 BASIS POINTS · 100 basis points = 1 percentage point
 Why did they raise it? They expect that prices will rise by more than five per cent this year. That is in the band, but it is near the edge. || RBI's forecast for 2026-27: inflation 5.3%, growth 7.5%
 So you see the first rule again. Growth is good, and so they could take care of the prices. || Growth good → they act on prices
-Old notes will show you other rates. In the exam it counts what was valid on the last day of December. || Exam: rates as on 31 DECEMBER 2026
-From five and a half to six per cent. How many basis points are that? || 5.50% → 6.00%: basis points? || 7
+Old notes will show you other rates. In the exam, whatever rate was valid on the last day of December is what counts. || Exam: rates as on 31 DECEMBER 2026
+From five and a half to six per cent. How many basis points is that? || 5.50% → 6.00%: basis points? || 7
 Fifty. || 50
 ## From the table to the market
 But a vote is only a word. How does it reach a bank in Itarsi? For this there is a number that the Reserve Bank watches every single day. || From the vote to the market
 In the evening one bank has too much money, and another one has too little. So they lend it to each other, for one night. That is the call market. || CALL MONEY: banks lend to each other for one night
 The average price for that is the weighted average call rate. The Reserve Bank wants it to stay close to the repo rate. || WEIGHTED AVERAGE CALL RATE (WACR) = OPERATING TARGET
-So keep three things apart. The aim is stable prices. The target is four per cent. And what they steer every day is the call rate. || AIM: stable prices · TARGET: 4% CPI · DAILY: call rate near the repo rate
+So keep three things apart. The aim is stable prices. The target is four per cent. And the operating target they steer every day is the call rate. || AIM: stable prices · TARGET: 4% CPI · DAILY: call rate near the repo rate
 How do they hold it there? They have put a floor under it, and a ceiling over it. At the floor the Reserve Bank takes any money, and at the ceiling it gives it. || FLOOR: SDF · CEILING: MSF · the repo rate in the MIDDLE
 This is the next class. Today it is enough that you know the call rate is between them, like a ball in a room. || Details: next class
 What is the operating target of monetary policy, the CPI or the call rate? || Operating target? || 6
 The weighted average call rate. || WACR
 ## Sasaram, Kaimur Bank
-In Sasaram, Alok has written a poster for the banking hall, about how the rate is made. Farida stands in front of it with a pen. || Kaimur Bank, Sasaram
+Now let us check four quick facts on a banking-hall poster in Sasaram, where Alok has written how the rate is set and Farida stands in front of it with a pen. || Kaimur Bank, Sasaram
 He has written, the committee has seven members. Does she strike it out? || "7 members": right? || 6
 Yes. There are six. || WRONG: 6
 Then, the members from outside can be appointed again. Right or wrong? || "External members can be re-appointed": right? || 6

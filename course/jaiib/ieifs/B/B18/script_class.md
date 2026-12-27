@@ -40,7 +40,7 @@ N007 · It is presented on the first of February. This date alone has come up in
 
 > 1 C: "Presented on 1 FEBRUARY, since 2017"
 
-N008 · Before twenty seventeen it was the last working day of February. Then the money year began in April, and nothing was passed yet. Now there are two months for it, and the work can start on the first of April.
+N008 · Before twenty seventeen it was the last working day of February. Then the financial year began in April, and nothing was passed yet. Now there are two months for it, and the work can start on the first of April.
 
 > 1 C: "Before: last working day of February"
 
@@ -100,7 +100,7 @@ N021 · Others are hidden in the price. GST, customs at the port, excise on petr
 
 > 1 C: "INDIRECT: GST · CUSTOMS · UNION EXCISE"
 
-N022 · This year, for the first time I look at it with my own eyes, we people pay more than the companies. Income tax fourteen point seven lakh crore, corporation tax twelve point three.
+N022 · This year, individuals actually pay more than companies: income tax is fourteen point seven lakh crore, and corporation tax is twelve point three.
 
 > 1 C: "Budget 2026-27: income tax 14.66 lakh crore · corporation tax 12.31 · GST 10.19"
 
@@ -220,7 +220,7 @@ N050 · So they add these grants to the capital expenditure, and call it effecti
 
 > 1 C: "EFFECTIVE CAPITAL EXPENDITURE = CAPITAL EXPENDITURE + GRANTS for creating capital assets"
 
-N051 · Twelve point two lakh crore, and four point nine in grants. How much is it together?
+N051 · Twelve point two lakh crore in capital spending, and four point nine lakh crore in grants. How much is that together, roughly?
 
 > 1 C: "12.22 + 4.93 = ?" · H: 12 s
 
@@ -302,7 +302,7 @@ N069 · Revenue and capital.
 
 ## Vidisha, Narmada Union Bank
 
-N070 · In Vidisha the officers make a small budget of their own for practice. Raghav has the numbers, and Sunita sorts them.
+N070 · Now let us try a quick practice budget in Vidisha, where Raghav has the numbers and Sunita sorts them.
 
 > 1 C: "Narmada Union Bank, Vidisha"
 
@@ -330,7 +330,7 @@ N076 · On revenue expenditure.
 
 > 1 C: "REVENUE EXPENDITURE"
 
-N077 · Can Raghav now take the six hundred for the highway? What must Parliament pass before?
+N077 · Can Raghav now spend the six hundred crore for the highway? What must Parliament pass before that?
 
 > 1 C: "Before 600 cr leaves the Fund?" · H: 7 s
 
@@ -372,7 +372,7 @@ N086 · The new airport.
 
 > 1 C: "NEW AIRPORT = capital"
 
-N087 · Fifth. Name the two capital receipts that are no debt.
+N087 · Fifth. Which two capital receipts are no debt?
 
 > 1 C: "5. Two NON-DEBT capital receipts?" · H: 8 s
 

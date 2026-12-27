@@ -48,7 +48,7 @@ N009 · Twelve hundred crore.
 
 > 1 C: "Rs 1,200 cr"
 
-N010 · But wait, you remember the grant for the road. It stands in the running costs, although a road came out of it. That is not fair to the government.
+N010 · But wait, you remember the grant for the road. It is counted under running costs, even though a road came out of it. That is not fair to the government.
 
 > 1 C: "Grants for roads sit in revenue expenditure"
 
@@ -60,7 +60,7 @@ N012 · It is in our budget since twenty eleven to twelve.
 
 > 1 C: "First used in Budget 2011-12"
 
-N013 · Five point nine two lakh crore, less four point nine three. Only about one lakh crore is really borrowed for rice, nought point three per cent of the GDP.
+N013 · Five point nine two lakh crore, minus four point nine three. Only about one lakh crore is really borrowed for rice, zero point three per cent of the GDP.
 
 > 1 C: "5.92 − 4.93 = about 1.0 lakh crore = 0.3% of GDP"
 
@@ -144,7 +144,7 @@ N032 · Take the fiscal deficit, and take off the interest. This is the primary 
 
 > 1 C: "PRIMARY DEFICIT = FISCAL DEFICIT − INTEREST PAYMENTS"
 
-N033 · Sixteen point nine six, less fourteen point nought four. Two point nine two lakh crore are left, nought point seven per cent of the GDP.
+N033 · Sixteen point nine six, minus fourteen point zero four. Two point nine two lakh crore are left, zero point seven per cent of the GDP.
 
 > 1 C: "16.96 − 14.04 = 2.92 lakh crore = 0.7% of GDP"
 
@@ -266,7 +266,7 @@ N061 · A loan for a railway line can earn its own interest. But if the State bo
 
 > 1 C: "Too high a fiscal deficit"
 
-N062 · It asks the same banks for money as Mr Bakshi does. So money gets dearer, and he does not build his second kiln. This is crowding out.
+N062 · It asks the same banks for money as Mr Bakshi does. So loans get costlier, and he does not build his second kiln. This is crowding out.
 
 > 1 C: "Higher interest → CROWDING OUT private investment"
 
@@ -312,7 +312,7 @@ N072 · Seventy.
 
 > 1 C: "70 cr"
 
-N073 · Next year the two are two hundred and fifty, and ninety. How much interest is that, and has it risen?
+N073 · Next year, the fiscal deficit is two hundred and fifty and the primary deficit is ninety. How much interest is that, and has it risen from one hundred and ninety?
 
 > 1 C: "Next year: fiscal 250 · primary 90: interest? Up or down?" · H: 14 s
 
@@ -354,7 +354,7 @@ N082 · Less the interest payments.
 
 > 1 C: "− INTEREST PAYMENTS"
 
-N083 · Fourth. Somebody writes, in growing countries the fiscal deficit is by law always zero. True?
+N083 · Fourth. Somebody writes that in growing countries the fiscal deficit is by law always zero. Is that true?
 
 > 1 C: "4. "In emerging economies fiscal deficit is legally always zero": true?" · H: 6 s
 
@@ -380,7 +380,7 @@ N088 · For daily life, the revenue deficit. Without the road grants, the effect
 
 > 1 C: "REVENUE · EFFECTIVE REVENUE · FISCAL · PRIMARY"
 
-N089 · From where does the money come? Name three.
+N089 · From where does the money come? Which three can you name?
 
 > 1 C: "Three sources?" · H: 9 s
 

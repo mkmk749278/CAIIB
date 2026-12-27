@@ -110,7 +110,7 @@ N024 · Five.
 
 > 1 C: "5"
 
-N025 · The governor, the finance secretary, a deputy governor. Who of them has no chair here?
+N025 · The governor, the finance secretary, a deputy governor. Which of them has no seat here?
 
 > 1 C: "Governor · Finance Secretary · Deputy Governor: who is NOT a member?" · H: 6 s
 
@@ -144,7 +144,7 @@ N032 · And what the majority decides, the Reserve Bank must do. Even if the gov
 
 > 1 C: "The decision is BINDING on RBI"
 
-N033 · There is one more rule, and I like it. Seven days before they decide, and seven days after, they must keep quiet. No interview, not a word at a wedding.
+N033 · There is one more rule, and I like it. Seven days before they decide, and seven days after, they observe a silent period. No interview, not a word at a wedding.
 
 > 1 C: "SILENT PERIOD: 7 days before the decision to 7 days after the announcement"
 
@@ -190,11 +190,11 @@ N043 · So you see the first rule again. Growth is good, and so they could take 
 
 > 1 C: "Growth good → they act on prices"
 
-N044 · Old notes will show you other rates. In the exam it counts what was valid on the last day of December.
+N044 · Old notes will show you other rates. In the exam, whatever rate was valid on the last day of December is what counts.
 
 > 1 C: "Exam: rates as on 31 DECEMBER 2026"
 
-N045 · From five and a half to six per cent. How many basis points are that?
+N045 · From five and a half to six per cent. How many basis points is that?
 
 > 1 C: "5.50% → 6.00%: basis points?" · H: 7 s
 
@@ -216,7 +216,7 @@ N049 · The average price for that is the weighted average call rate. The Reserv
 
 > 1 C: "WEIGHTED AVERAGE CALL RATE (WACR) = OPERATING TARGET"
 
-N050 · So keep three things apart. The aim is stable prices. The target is four per cent. And what they steer every day is the call rate.
+N050 · So keep three things apart. The aim is stable prices. The target is four per cent. And the operating target they steer every day is the call rate.
 
 > 1 C: "AIM: stable prices · TARGET: 4% CPI · DAILY: call rate near the repo rate"
 
@@ -238,7 +238,7 @@ N054 · The weighted average call rate.
 
 ## Sasaram, Kaimur Bank
 
-N055 · In Sasaram, Alok has written a poster for the banking hall, about how the rate is made. Farida stands in front of it with a pen.
+N055 · Now let us check four quick facts on a banking-hall poster in Sasaram, where Alok has written how the rate is set and Farida stands in front of it with a pen.
 
 > 1 C: "Kaimur Bank, Sasaram"
 

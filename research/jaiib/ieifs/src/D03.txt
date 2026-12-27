@@ -37,7 +37,7 @@ It shows seven point one four. So the yield is seven point one four per cent a y
 Two slips are common. Some divide by a hundred, and some take three hundred and sixty days. || SLIPS: dividing by 100 · using 360 days
 Now you. A bill of a hundred and eighty-two days costs ninety-six rupees and fifty paise. What is the gain, and by what do you divide it? || Price 96.50, 182 days: gain? divide by? || 14
 The gain is three rupees fifty, and you divide by ninety-six fifty. || 3.50 ÷ 96.50
-And then for the year? Try it on your calculator. || × 365 ÷ 182 × 100 = ? || 20
+And now with your calculator. What does it bring for a whole year? || × 365 ÷ 182 × 100 = ? || 20
 Seven point two seven per cent. || YIELD = 7.27% a year
 ## The bank's paper
 The second paper is from a bank. The certificate of deposit, C-D. It is like a fixed deposit that you can sell to somebody else. || CERTIFICATE OF DEPOSIT (CD): a deposit that can be SOLD (negotiable), UNSECURED

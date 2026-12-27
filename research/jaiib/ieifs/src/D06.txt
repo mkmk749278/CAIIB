@@ -1,0 +1,121 @@
+# D06 · "Somebody must buy" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: D3.4 to D3.8 (primary dealers, FIMMDA, Retail Direct, corporate bonds, green bonds, inter-corporate deposits).
+- Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026". The Voluntary Retention Route: withdrawn on 4 December 2026 (RBI/2026-27/325), taught as the old rule.
+- Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya; customer Mr Wadhwa. Case: Barak Valley Bank, Silchar: Ananya, Dipankar.
+- Greeting / goodbye: fresh for D06.
+===
+## Opening
+Slowly, he types with one finger. Mr Wadhwa has taken my chair, my glasses and my tea, and he is opening an account at the Reserve Bank of India. || JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026
+Yes, at the Reserve Bank itself. An old man can buy there without a broker, and it costs him nothing. || Buying directly from RBI: possible and free
+That was one half of my question. The other half was, who buys in a week when nobody wants the bonds? There are firms that have promised to. They are the primary dealers. || Who MUST buy? PRIMARY DEALERS
+We begin with them, and then Mr Wadhwa shows us his account. After that come the bonds of companies, green bonds, and loans from one company to another. || 1. Primary dealers 2. FIMMDA 3. Retail Direct 4. Company bonds, green bonds 5. Company deposits
+## The firms that have promised
+Think of a village doctor. He has to come when he is called, also at night. For this he has some rights that others do not have. || A duty and some rights
+The primary dealer is such a doctor for government bonds. The Reserve Bank brought this system in nineteen ninety-five. || PRIMARY DEALERS (PDs): since 1995, by RBI
+The first duty. At each auction the dealer promises to take a part, even if nobody else bids. That is underwriting. || DUTY 1: UNDERWRITE the auctions
+The second duty. After the auction it always names two prices, one for buying and one for selling. So everybody can come and go. That is a market maker. || DUTY 2: two-way prices, MARKET MAKER
+Who watches them? The Reserve Bank, not SEBI. || REGULATOR: RBI, not SEBI
+There are two kinds. Some are companies of their own, the standalone primary dealers. By law they are finance companies, and they always sit in the middle layer. || STANDALONE PRIMARY DEALER (SPD) = NBFC, always MIDDLE LAYER
+And some are a department in a bank. || BANK primary dealer: a DEPARTMENT of a bank
+A company of its own needs a hundred and fifty crore of own funds. If it does other business too, such as company bonds, it needs two hundred and fifty. || SPD: net owned fund Rs 150 CRORE (core) · Rs 250 CRORE (with other business)
+Its capital must be fifteen per cent of its risks. || Capital ratio (CRAR): 15%
+And at least half of all that it invests must be in government bonds, on every single day. || At least 50% of investments in GOVERNMENT SECURITIES, at any time
+A bank needs more. A thousand crore of own funds, a capital ratio of nine per cent, net bad loans under three per cent, and three years of profit. || BANK: net owned fund Rs 1,000 CRORE · CRAR 9% · net NPA under 3% · profit for 3 YEARS
+The last yes comes from a department with a long name, the Internal Debt Management Department of the Reserve Bank. || Final permission: INTERNAL DEBT MANAGEMENT DEPARTMENT (IDMD), RBI
+What may such a dealer not do? Take deposits from the public. || NOT allowed: PUBLIC DEPOSITS
+You remember how much it may borrow in call money, two hundred and twenty-five per cent of its own funds. || Call and notice money: up to 225% of net owned fund
+Since which year do we have primary dealers? || Primary dealers since? || 6
+Since nineteen ninety-five. || 1995
+How much own money does a standalone dealer need, if it does only the core business? || SPD, core business only: own funds? || 7
+A hundred and fifty crore. || Rs 150 CRORE
+Who regulates them, the Reserve Bank or SEBI? || Regulator: RBI or SEBI? || 6
+The Reserve Bank. || RBI
+## The club of the traders
+If two traders in Mumbai say, we do it as always, somebody must have written down what that means. || Who writes the customs of the market?
+For bonds, for the money market and for derivatives it is FIMMDA, the Fixed Income Money Market and Derivatives Association of India. || FIMMDA = FIXED INCOME MONEY MARKET AND DERIVATIVES ASSOCIATION OF INDIA
+It is a club of banks, dealers, insurers and public institutions. It started on the third of June, nineteen ninety-eight. || Since 3 JUNE 1998 · banks, primary dealers, insurers, financial institutions
+It makes standard papers and good habits. But it is no office of the State, it cannot punish by law. || Voluntary, SELF-REGULATORY · NOT a statutory regulator
+Two questions about dates. FIMMDA is older than FEMA, the foreign exchange act, by one year. || FIMMDA 1998 → FEMA 1999
+And FEDAI, which sounds alike, is the club for foreign exchange, and forty years older. || FEDAI: foreign exchange, 1958
+Earlier it also published the daily rates of the market. For the main ones this is done today by another company, FBIL. FIMMDA still gives the extra for company bonds. || Benchmarks (MIBOR, G-Sec yields): now FBIL · corporate bond spreads: FIMMDA
+Is FIMMDA a regulator by law, like SEBI? || FIMMDA: regulator by law? || 6
+No, it is an association. || NO: SELF-REGULATORY ASSOCIATION
+Which one is older, FIMMDA or FEMA? || Older: FIMMDA or FEMA? || 6
+FIMMDA. || FIMMDA, 1998
+## Mr Wadhwa's account
+He is through. Look at the screen. RBI Retail Direct, since twenty twenty-one. || RBI RETAIL DIRECT SCHEME, 2021
+What he has now is a Retail Direct Gilt account. Gilt is an old word for government bonds. || RETAIL DIRECT GILT (RDG) ACCOUNT, directly with RBI
+What did he need? A savings account in India, his PAN, a proof of who he is, a mobile number and an email. || NEEDED: rupee SAVINGS ACCOUNT, PAN, identity proof, mobile, email
+What did he not need? No broker, and no demat account. || NOT needed: broker, demat account
+It costs nothing to open it, and nothing to keep it. || FEE: ZERO
+He can hold it alone or with his wife, and he can name two people who get it after him. || Single or JOINT · up to 2 NOMINEES
+Who may open one? Only people of flesh and blood. An Indian abroad may, too. A company may not. || INDIVIDUALS, also eligible NRIs · NO companies
+And there are four things on the shelf. Treasury bills, bonds of the centre, bonds of the States, and sovereign gold bonds. || BUY: T-BILLS · DATED G-SECS · STATE SECURITIES · SOVEREIGN GOLD BONDS
+Not the bonds of a company, even if it is the best one in the country. || NOT corporate bonds
+New ones he orders at the auction, without naming a price. The Reserve Bank takes his order. Old ones he buys on NDS-OM. || AUCTION: non-competitive bid, taken by RBI · old bonds: NDS-OM
+What does the Reserve Bank take each year for the account? || Yearly fee? || 6
+Nothing. || ZERO
+Mr Bakshi wants to open one for his tile company. Can he? || For a company? || 6
+No, only for himself. || ONLY INDIVIDUALS
+Treasury bill, gold bond, company bond. Which one can Mr Wadhwa not buy there? || T-bill · gold bond · company bond: NOT there? || 7
+The company bond. || CORPORATE BOND
+## Bonds from companies
+A company can borrow from a bank. But it can also write a bond, and an insurer or a pension fund buys it. That is a corporate bond, or a debenture. || CORPORATE BOND / DEBENTURE: long-term loan straight from investors
+It must pay more than the government, because it can fail. This extra is the credit spread. || Yield = government yield + CREDIT SPREAD
+So both move together. If the government must pay more, the company must pay more too. || Government and corporate yields: POSITIVE correlation
+And if two traders deal in such a bond, they must report it to the exchange within fifteen minutes. || Trades reported within 15 MINUTES, to stock exchanges
+May a primary dealer buy them? Yes, with two fences. The bond must have a rating. || PRIMARY DEALER: only RATED bonds
+And of this part of its money at most ten per cent may be in bonds that are not listed. || UNLISTED: up to 10% of its non-government bonds
+Foreign funds buy here as well. For them there was a door for the patient ones, the voluntary retention route. They promised to stay for three years, and some limits did not count for them. || VOLUNTARY RETENTION ROUTE (VRR): long-term foreign money, at least 3 YEARS, fewer limits
+In December twenty twenty-six the Reserve Bank closed this door for new money. Who is inside may stay to the end of the promise. || WITHDRAWN on 4 DECEMBER 2026 · old commitments run on
+If your paper asks about it, look at the options. The aim was long and steady money, not quick money. || Aim: LONG-TERM, stable money
+And one bond has a colour. A green bond brings money only for clean things, sun, wind, trains, water. || GREEN BOND: money ONLY for climate-friendly projects
+The Government of India writes them too, the sovereign green bonds. The rules for them were approved on the ninth of November, twenty twenty-two. || SOVEREIGN GREEN BONDS: framework of 9 NOVEMBER 2022
+The money must be kept apart, and one must be able to show what was built with it. || Use of the money: ring-fenced and reported
+What makes a bond green, its low rate, or what is done with the money? || Green bond: low rate or use of the money? || 7
+What is done with the money. || USE OF PROCEEDS
+Is a primary dealer allowed to buy a company bond without a rating? || SPD: unrated company bond? || 6
+No. || NO
+The government's yield goes up. What does the yield of company bonds do, up or down? || Government yield up: corporate yield? || 6
+Up as well. || UP
+## From one company to another
+The last one is quite simple. One company has money for a few months, another needs it. It lends without a bank and without security. || INTER-CORPORATE DEPOSIT (ICD): company to company, UNSECURED, short
+It is quick, but you must trust each other. || Rests on TRUST
+A primary dealer may take such money, for at least seven days. || SPD may BORROW: at least 7 DAYS
+How much? A hundred and fifty per cent of its own funds, those of last March. || Up to 150% of NET OWNED FUND (last March)
+But it may never give such a loan itself. It may take, and not give. || SPD may NOT LEND in ICDs
+And who may take deposits from you and me? Certain companies under the Companies Act, and finance companies with a special permission. Not a dealer. || Deposits from the PUBLIC: eligible companies (Companies Act, 2013), deposit-taking NBFCs
+A dealer has own funds of eight hundred crore. How much may it borrow from companies? || Own funds 800 crore: ICD up to? || 14
+A hundred and fifty per cent, one thousand two hundred crore. || 150% × 800 = Rs 1,200 CRORE
+May it lend to another company in this way? || SPD lends by ICD? || 6
+No. || NO
+## Silchar, Barak Valley Bank
+In Silchar it rains on the tea. A retired doctor wants to know everything at once, and at Barak Valley Bank Ananya sorts his questions. Dipankar reads the balance sheet of a dealer beside her. || Barak Valley Bank, Silchar
+The doctor asks, can I buy the bond of a tea company in my new account at the Reserve Bank? || Retail Direct: bond of a tea company? || 7
+No. Only government papers and gold bonds. || NO
+And how many people can he name to get it after him? || Nominees: up to? || 6
+Two. || 2
+Dipankar's dealer has own funds of three hundred crore. How much may it borrow from companies? || Own funds 300 crore: ICD up to? || 12
+Four hundred and fifty crore. || 150% × 300 = Rs 450 CRORE
+It has a hundred crore in bonds that are not from the government. How much of this may be unlisted? || Non-government bonds 100 crore: unlisted up to? || 9
+Ten crore. || 10% = Rs 10 CRORE
+## Five questions, the way the paper asks them
+While Mr Wadhwa looks for his password, five more. First. Which two duties has a primary dealer? || 1. Primary dealer: two duties? || 9
+To underwrite the auctions, and to name two prices all the time. || UNDERWRITER · MARKET MAKER
+Second. How much own money does a bank need to become one? || 2. Bank as primary dealer: own funds? || 7
+A thousand crore. || Rs 1,000 CRORE
+Third. In which year was FIMMDA founded? || 3. FIMMDA: year? || 6
+In nineteen ninety-eight. || 1998
+Fourth. For how many days at least may a dealer borrow from a company? || 4. ICD for a dealer: at least? || 6
+For seven days. || 7 DAYS
+Fifth. Which layer of finance companies does a standalone dealer belong to? || 5. SPD: which layer? || 6
+To the middle layer. || MIDDLE LAYER
+## From memory
+Give me my tea back, and tell me about Mr Wadhwa's account. Who may open it, what does it cost, what is on the shelf? || M: WHO MUST BUY → PRIMARY DEALERS 1995: 150 and 250 crore, bank 1,000, 15%, half in G-Secs, middle layer → FIMMDA 1998: association, not regulator → RETAIL DIRECT 2021: individuals, free, 2 nominees, T-bills, G-Secs, States, gold bonds → COMPANY BONDS: spread, 15 minutes, green 2022, old route closed → DEPOSITS: 150%, 7 days, dealer never lends || 14
+Any person. Nothing. Treasury bills, bonds of the centre and of the States, and gold bonds. || INDIVIDUALS · FREE · 4 KINDS
+And how much can a dealer borrow from companies? || SPD: ICD limit? || 6
+A hundred and fifty per cent of its own funds. || 150% of NET OWNED FUND
+All these papers have one thing in common, somebody must pay back. Nisar listens at the door with oil on his hands. His workshop shall become a factory. || Every bond must be paid back
+And he asks, is there also money that I never have to pay back? There is. But what does he give away for it? Ask Nisar that, and wipe the chair before you go. || Money that is never paid back: what is the price?

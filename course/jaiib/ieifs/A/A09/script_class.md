@@ -28,7 +28,7 @@ N004 · So first we make a new chart. After that we look at why the whole countr
 
 ## Two questions for every business
 
-N005 · There is a law about small business, from two thousand and six. It is called the MSMED Act, and it knows three sizes. Micro, small and medium.
+N005 · There is a law about small business, from two thousand and six. It is called the MSMED Act, and it defines three sizes: micro, small and medium.
 
 > 1 C: "MSMED ACT, 2006: MICRO · SMALL · MEDIUM enterprises"
 
@@ -64,7 +64,7 @@ N013 · Look at one pair at a time, and you see something else. Sales are always
 
 > 1 C: "Investment : turnover = 1 : 4 in every size"
 
-N014 · These limits hold since the first of April, twenty twenty-five.
+N014 · These limits have been in effect since the first of April, twenty twenty-five.
 
 > 1 C: "In force since 1 APRIL 2025"
 
@@ -86,7 +86,7 @@ N018 · That was easy, because both answers pointed the same way. But his cousin
 
 > 1 C: "Machines Rs 2 crore · sales Rs 15 crore?"
 
-N019 · Here is the rule. If you cross only one of the two limits, you already move up. It is like a bus with a height bar and a weight limit. It must pass both.
+N019 · Here is the rule. If you cross even one of the two limits, you move up to the next size. It is like a bus with a height bar and a weight limit. It must pass both.
 
 > 1 C: "Cross EITHER limit → the next higher category"
 
@@ -148,7 +148,7 @@ N033 · Now a question that asks for no amount at all. The highest turnover of m
 
 > 1 C: "Turnover limit, micro : small = ?" · H: 8 s
 
-N034 · One to ten. Ten crore and a hundred crore. And the pretty thing is, on the old chart it was also one to ten.
+N034 · One to ten. Ten crore and a hundred crore. And the neat part is, on the old chart it was also one to ten.
 
 > 1 C: "10 : 100 = 1 : 10 (old: 5 : 50 = 1 : 10)"
 
@@ -250,7 +250,7 @@ N057 · And many are not registered anywhere. For the government and for the ban
 
 > 1 C: "Problem 5: INFORMAL, not registered"
 
-N058 · In one of these points a bank can help at once. For a micro or small business it may not ask for security, if the loan is twenty lakh rupees or less.
+N058 · On one of these problems a bank can help right away. For a micro or small business, a bank cannot ask for collateral security if the loan is twenty lakh rupees or less.
 
 > 1 C: "Loans up to Rs 20 LAKH to micro and small enterprises: NO COLLATERAL"
 
@@ -310,7 +310,7 @@ N071 · Liquidity. That is one of the four Ls.
 
 ## Ahmednagar, Pravara Bank
 
-N072 · Now take the new chart with you to Ahmednagar, in Maharashtra. At Pravara Bank, Nilofer has sorted four customers, and Digambar asks you to check them.
+N072 · Now let's test the new chart with four customers. Take it with you to Ahmednagar, in Maharashtra, where at Pravara Bank Nilofer has sorted four files and Digambar asks you to check them.
 
 > 1 C: "Pravara Bank, Ahmednagar: four customers"
 
@@ -380,7 +380,7 @@ N088 · Few jobs. They give more work than anyone except farming.
 
 > 1 C: ""Few jobs" is wrong"
 
-N089 · Fifth. What are the four Ls of twenty twenty?
+N089 · Fifth. What are the four Ls of Atmanirbhar Bharat from twenty twenty?
 
 > 1 C: "5. The four Ls?" · H: 9 s
 

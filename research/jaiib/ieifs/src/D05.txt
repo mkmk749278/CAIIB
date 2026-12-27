@@ -1,0 +1,113 @@
+# D05 · "Why a hundred became ninety-six" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: D3.2 (bond valuation, yields, bond theorems, duration, day count).
+- Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026".
+- Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya; customer Mr Wadhwa. Case: Malprabha Vikas Bank, Ballari: Deepa, Shankar.
+- Greeting / goodbye: fresh for D05.
+===
+## Opening
+Hold this end of the plank, please. Deshraj has put it across a stone, so that we have a see-saw in the yard. || JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026
+Mr Wadhwa is still angry. His neighbour paid a hundred for a bond, and now it is worth ninety-six, although the government pays every rupee. || Paid 100 · today 96 · the government still pays
+Here is the reason. The bond brings eight rupees a year. But new bonds bring nine now. Who would still pay a hundred for eight? || OLD bond: 8 a year · NEW bonds: 9 a year
+Nobody. So the old one must become cheaper, until it is just as good as a new one. The see-saw shows it. Interest goes up on this side, and the price goes down on that one. || INTEREST UP → PRICE DOWN
+Today we look at this plank very closely, because the exam sits on it again and again. || 1. Price and interest 2. Four rules 3. Three yields 4. Duration 5. Counting days
+## The see-saw
+A bond is a debt paper with fixed payments. So we also call it a fixed income security, or a debt instrument. || BOND = FIXED INCOME SECURITY = DEBT INSTRUMENT
+What is it worth today? All that it will still pay you, each payment calculated back to today, and then added up. || PRICE = PRESENT VALUE of all coupons + face value
+The rate with which you calculate back is what the market wants today. It is called the yield to maturity, Y-T-M. || Discounted at the YIELD TO MATURITY (YTM)
+Let us take one with only one year left. It pays eight rupees and the hundred. A hundred and eight in all. || 1 year left: pays 108
+The market wants nine per cent. So divide a hundred and eight by one point zero nine. || 108 ÷ 1.09
+It gives ninety-nine rupees and eight paise. Less than a hundred. || = Rs 99.08
+That is called a discount. It happens always when the market wants more than the bond pays. || YTM above the coupon rate → DISCOUNT, below 100
+And if the market wants only seven? Then you divide by one point zero seven, and it is a hundred rupees and ninety-three paise. That is a premium. || 108 ÷ 1.07 = 100.93 · YTM below the coupon rate → PREMIUM, above 100
+If both are the same, it costs just a hundred. || YTM = coupon rate → 100 (PAR)
+And what does not change? The coupon, and the hundred at the end. Who keeps the bond to the end loses nothing of it. || COUPON and FACE VALUE do not change
+So when the Reserve Bank lowers its rate to help the economy, what do the prices of old bonds do? || RBI lowers rates: old bonds' prices? || 7
+They rise. || PRICES RISE
+A bond pays eight and a quarter per cent, and the market now wants eight and three quarters. Is its price above a hundred or below? || Coupon 8.25%, market 8.75%: above or below 100? || 8
+Below. || BELOW 100: DISCOUNT
+And its face value, does it change? || Face value: changes? || 6
+No. || NO
+## Four rules on one plank
+Now four rules. The books call them the bond theorems, and the name behind them is Malkiel. || FOUR BOND THEOREMS (Malkiel)
+You have the first already. Price and interest go in opposite directions. || 1. PRICE and YIELD move in OPPOSITE directions
+For the second go to the end of the plank. There it swings far. Close to the stone it hardly moves. || Far from the stone: large swing
+The distance from the stone is time. A long bond swings more than a short one. || 2. LONGER MATURITY → LARGER price change
+Look at the numbers. All pay eight, and the market goes to nine. The bond with two years falls to ninety-eight. The one with ten years to ninety-four, and the one with twenty to ninety-one. || Coupon 8, yield 8% → 9%: 2 years 98.24 · 10 years 93.58 · 20 years 90.87
+Each further year adds something, but less and less. || It grows, but by less and less
+For the third rule, look at the coupon. A bond that pays a lot each year gives you much of your money back early. It is calm. || HIGH coupon: money comes back early → calm
+A bond with a small coupon makes you wait for the end. It is nervous. || 3. LOWER COUPON → LARGER price change
+And the most nervous is the one that pays nothing on the way, the zero coupon bond. || Most sensitive: LONG + LOW COUPON (or ZERO COUPON)
+The fourth rule surprises many. Interest falls by one per cent, and the price of our ten-year bond rises by seven rupees. || Yield 8% → 7%: 100 → 107.02 (+7.02)
+Interest rises by one per cent, and it falls by only six rupees forty. || Yield 8% → 9%: 100 → 93.58 (−6.42)
+So the way up is longer than the way down. This is called convexity. || 4. GAIN from a fall in yield > LOSS from an equal rise = CONVEXITY
+The wrong sentence in the paper is nearly always the same. A longer bond is less sensitive. No, it is more sensitive. || WRONG: "longer maturity, lower sensitivity"
+In your book the rules may have other numbers. So learn what they say, not the number. || Numbers differ from book to book
+Two bonds with five years. One pays seven, the other ten. Which one reacts more? || Same maturity: 7% or 10%: more sensitive? || 7
+The one that pays seven. || LOWER COUPON: 7%
+Bond P has fifteen years and six per cent. Bond Q has fifteen years and ten per cent. Bond R has five years and six per cent. Interest rises. Which one falls most? || P: 15 y, 6% · Q: 15 y, 10% · R: 5 y, 6%: falls most? || 12
+Bond P. It is long, and it pays little. || P: LONG and LOW COUPON
+And between five years with ten per cent, and six years with twelve, which is calmer? || 5 y at 10% or 6 y at 12%: more stable? || 10
+The one with five years. The shorter time wins here against the larger coupon. || 5 YEARS (time weighs more here)
+## Three kinds of yield
+What does a bond bring? Three people give you three answers. || Coupon rate · current yield · YTM
+The first one looks at the paper. Eight rupees on a hundred, eight per cent. That is the coupon rate. || COUPON RATE = coupon ÷ FACE VALUE = 8 ÷ 100 = 8%
+The second looks at what it costs. Eight rupees, but you paid only ninety-six. That is the current yield. || CURRENT YIELD = coupon ÷ PRICE × 100
+Eight divided by ninety-six, times a hundred. Eight point three three per cent. || 8 ÷ 96 × 100 = 8.33%
+The third looks to the end. You get the coupons, and also the four rupees that you paid less. That is the yield to maturity. || YIELD TO MATURITY: coupons + gain or loss up to the end
+So for a cheap bond the three stand like steps. Coupon lowest, current yield above it, yield to maturity on top. || DISCOUNT bond: coupon rate < current yield < YTM
+A bond of a thousand rupees pays eighty a year and costs nine hundred and fifty. What is the coupon rate? || Face 1,000, coupon 80, price 950: coupon rate? || 8
+Eight per cent. || 80 ÷ 1,000 = 8%
+And the current yield? || Current yield? || 14
+Eighty divided by nine hundred and fifty. Eight point four two per cent. || 80 ÷ 950 × 100 = 8.42%
+## How far does it swing?
+A trader wants to know in one number how nervous a bond is. The number is the duration. || DURATION = how sensitive a bond is
+Macaulay asked, after how many years on average do I have my money back? That is a time, in years. || MACAULAY DURATION: average time to get the money back, in YEARS
+To make it a number for the price, one more small step is needed. Divide it by one plus the yield for each payment period. That is the modified duration. || MODIFIED DURATION = Macaulay ÷ (1 + YTM ÷ k), k = payments a year
+Say Macaulay is five point two years. The yield is eight per cent, and it pays twice a year. || Macaulay 5.2 · YTM 8% · k = 2
+Eight divided by two is four per cent. So divide five point two by one point zero four. It is five. || 5.2 ÷ 1.04 = 5.0
+And now it speaks. If interest rises by one per cent, the price falls by about five per cent. || Yield +1% → price about −5%
+If it rises by only half a per cent, it falls by about two and a half. || Yield +0.5% → about −2.5%
+The slip is to take the first number, five point two, straight away. || SLIP: using Macaulay without dividing
+A bond has a modified duration of six. Interest falls by one per cent. What does the price do? || Modified duration 6, yield −1%: price? || 9
+It rises by about six per cent. || ABOUT +6%
+## Counting the days
+One small thing is left. How many days has a month? || How many days?
+For the bond market every month has thirty days, and the year three hundred and sixty. || DATED G-SECS: 30/360
+For the treasury bill and the money market you count the real days, and the year has three hundred and sixty-five. || T-BILLS, money market: ACTUAL/365
+Where do you need it? When you buy a bond between two interest days. The seller has held it for three months, and wants his interest for them. That is the accrued interest. || ACCRUED INTEREST: for the days since the last coupon
+Eight per cent on a hundred for three months, that is ninety days. Eight times ninety, divided by three hundred and sixty. Two rupees. || 8 × 90 ÷ 360 = Rs 2
+Which count is used for a treasury bill? || Treasury bill: 30/360 or actual/365? || 7
+The real days, over three hundred and sixty-five. || ACTUAL/365
+And for the interest on a government bond? || Government bond: 30/360 or actual/365? || 6
+Thirty days a month, three hundred and sixty a year. || 30/360
+## Ballari, Malprabha Vikas Bank
+Now you advise somebody. Shankar has just retired in Ballari, and at Malprabha Vikas Bank Deepa shows him three government bonds. || Malprabha Vikas Bank, Ballari
+The first has twelve years and pays six and a half. The second has twelve years and pays nine. The third has three years and pays six and a half. || A: 12 y, 6.5% · B: 12 y, 9% · C: 3 y, 6.5%
+Shankar believes that interest will rise. Which one would hurt him most? || Interest rises: falls most? || 10
+The first, long and with a small coupon. || A
+Which one is the calmest? || Calmest? || 7
+The third, it has only three years. || C
+The second costs a hundred and eight today. What is its current yield? || B: coupon 9, price 108: current yield? || 14
+Nine divided by a hundred and eight. Eight point three three per cent. || 9 ÷ 108 × 100 = 8.33%
+And he asks, if I keep it to the end, how much do I get back, a hundred or a hundred and eight? || At maturity: 100 or 108? || 7
+A hundred. The face value. || Rs 100
+## Five questions, the way the paper asks them
+Sit down on the plank, all of you, but in the middle. First. How do bond prices and interest move? || 1. Price and interest: how? || 6
+In opposite directions. || INVERSE
+Second. Which bond reacts more, one with ten years or one with twenty? || 2. 10 or 20 years: more sensitive? || 6
+The one with twenty. || 20 YEARS
+Third. The yield is higher than the coupon. Premium or discount? || 3. YTM above coupon: premium or discount? || 6
+Discount. || DISCOUNT
+Fourth. Which type of bond is the most sensitive of all? || 4. Most sensitive bond? || 7
+A long one with a low coupon, or with none. || LONG + LOW or ZERO COUPON
+Fifth. A bond pays seven rupees and costs a hundred and five. What is the current yield? || 5. Coupon 7, price 105: current yield? || 12
+Six point six seven per cent. || 7 ÷ 105 × 100 = 6.67%
+## From memory
+The plank can rest now. Which four rules did it show us? || M: BOND = present value of all payments → SEE-SAW: yield up, price down · yield above coupon = discount → FOUR RULES: opposite · long swings more · low coupon swings more · gain larger than loss → YIELDS: coupon, current (÷ price), to maturity → DURATION: Macaulay ÷ (1 + y ÷ k) → DAYS: bonds 30/360, bills actual/365 || 16
+Price against interest. Long swings more. A low coupon swings more. And the gain is larger than the loss. || OPPOSITE · LONG · LOW COUPON · CONVEXITY
+How do you find the current yield? || Current yield? || 6
+The coupon divided by the price. || COUPON ÷ PRICE × 100
+Mr Wadhwa has understood it. He laughs and says, then I keep mine to the end. But he does not want a broker. || No broker, no demat account?
+Can an old man buy straight from the Reserve Bank? And who buys the bonds in a week when nobody wants them? Somebody must. Bring the stone back to the garden, and think about it. || Buying directly from RBI? Who MUST buy?

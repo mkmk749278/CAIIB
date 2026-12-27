@@ -15,7 +15,7 @@ And I asked for a second way to check it. There are even three ways, and they mu
 Go from door to door. The farmer has bought nothing, so he has added three hundred. The mill has made seven hundred and fifty out of three hundred, so it has added four hundred and fifty. The baker has added five hundred and fifty. || Farmer 300 · mill 750 − 300 = 450 · baker 1,300 − 750 = 550
 Now add up these three. Thirteen hundred, the price of the bread. || 300 + 450 + 550 = 1,300
 This is the production method. It is also called the value added method, or the output method. || PRODUCTION METHOD = VALUE ADDED = OUTPUT method: sum of GVA of all sectors
-What you get for the whole country is the GVA at basic prices. Add the taxes on products, take away the subsidies on products, and there is the GDP at market prices. || GVA at basic prices + product taxes − product subsidies = GDP at MARKET PRICES
+When you add up the value added for the whole country, you get Gross Value Added, or GVA, at basic prices. Add the taxes on products and subtract the subsidies on products, and you get the GDP at market prices. || GVA at basic prices + product taxes − product subsidies = GDP at MARKET PRICES
 In India this is the main way. The factories, the farms and the shops can be counted best like this. || India: PRODUCTION method is the primary one
 Cotton for four hundred becomes cloth for nine hundred, and the cloth becomes shirts for sixteen hundred. How much did the shirt maker add? || Cotton 400 → cloth 900 → shirts 1,600: added by the shirt maker? || 9
 Seven hundred. || 700
@@ -26,15 +26,15 @@ And Guddi with her fruit cart? Is that a wage or a profit? Nobody can tell, not 
 Not every rupee that comes in is an income in this sense. A pension, a scholarship, a lottery win. Nobody has made anything for it this year. || OUT: transfer payments (pensions, scholarships) · lottery wins
 Take a village. Wages four hundred, rent one hundred and fifty, interest one hundred, profit two hundred and fifty. And the State has paid pensions of eighty. What is the income of the village by this method? || Wages 400 · rent 150 · interest 100 · profit 250 · pensions 80: income method? || 16
 Nine hundred. The pensions stay outside. || 900
-If you need the GDP at market price from it, you put back the wear, and the taxes less the subsidies. || + depreciation + net indirect taxes → GDP at market price
+To move from that income figure to GDP at market price, you add back the wear and tear of machines, and you add taxes minus subsidies. || + depreciation + net indirect taxes → GDP at market price
 ## Third way: who spent it?
 And now stand at the shop door, and look who buys. || EXPENDITURE METHOD: who spent it?
 There are four of them. The families buy, and this is the letter C, for consumption. The firms buy machines and buildings, this is I, for investment. The government buys, G. || C = households · I = investment · G = government
-And the fourth is the foreigner who buys our mangoes. But we also buy his oil, and this was not made here, so it goes off. || X − M = exports minus imports
+And the fourth is the foreigner who buys our mangoes. But we also buy his oil, and since it was not made here, we subtract it. || X − M = exports minus imports
 C plus I plus G, plus exports less imports. More than a dozen past questions sit on this one line. || GDP = C + I + G + (X − M)
 Here is a sum from a past paper. Households one hundred, firms one hundred, government two hundred. Exports one hundred, imports one hundred. How large is the GDP? || C 100 · I 100 · G 200 · X 100 · M 100: GDP? || 14
 Four hundred. Exports and imports cancel each other. || 400 cr
-If the imports are larger, it becomes less than nothing, and you take it off. Try it. C twelve thousand, I five thousand, G four thousand five hundred. Exports two thousand, imports two thousand three hundred. || C 12,000 · I 5,000 · G 4,500 · X 2,000 · M 2,300
+If imports are larger than exports, that part becomes negative, so you subtract it from the total. Try it. C twelve thousand, I five thousand, G four thousand five hundred. Exports two thousand, imports two thousand three hundred. || C 12,000 · I 5,000 · G 4,500 · X 2,000 · M 2,300
 How much is it? || GDP? || 20
 Twenty-one thousand five hundred, less three hundred. Twenty-one thousand two hundred. || 21,500 − 300 = 21,200
 Some buying is not in it at all. An old scooter, for example. It was counted in the year when it was new. Only the broker's fee of today counts. || OUT: SECOND-HAND goods (the broker's fee counts)
@@ -48,10 +48,10 @@ If you count with the prices of this year, it is the nominal GDP. The price rise
 If you count with the prices of one fixed year, it is the real GDP. There only the baskets count. || REAL GDP: at CONSTANT prices of the BASE YEAR
 Five hundred bags were made. In the base year a bag cost one hundred, and today it costs a hundred and twenty. What is the real GDP? || 500 bags · base price 100 · today 120: REAL GDP? || 12
 Five hundred times one hundred, fifty thousand. The nominal one is sixty thousand. || Real 50,000 · nominal 60,000
-Now divide the nominal by the real, and take it times a hundred. Sixty by fifty, that is a hundred and twenty. || 60,000 ÷ 50,000 × 100 = 120
+Now divide the nominal GDP by the real GDP, and multiply by a hundred. Sixty by fifty, that is a hundred and twenty. || 60,000 ÷ 50,000 × 100 = 120
 This number is the GDP deflator. It tells you that all prices together stand twenty per cent above the base year. || GDP DEFLATOR = NOMINAL ÷ REAL × 100 · also IMPLICIT PRICE DEFLATOR
 In the base year itself it is exactly a hundred. || Nominal = real → deflator 100
-And unlike the CPI, it has no fixed basket. It takes everything that is made in the country. What we import is not in it. || All goods MADE AT HOME · NO imports · no fixed basket
+And unlike the Consumer Price Index, or CPI, it has no fixed basket of items. It covers everything made in the country, and what we import is not in it. || All goods MADE AT HOME · NO imports · no fixed basket
 Nominal GDP five thousand crore, real GDP four thousand. What is the deflator? || Nominal 5,000 · real 4,000: deflator? || 14
 A hundred and twenty-five. || 125
 And with six hundred and three hundred? || Nominal 600 · real 300? || 9
@@ -76,12 +76,12 @@ But it is an average. If a crorepati walks into our branch, all of us are rich o
 You can also see which part of the economy is growing, fields, factories or services. And you can measure a debt against the GDP. || Uses: growth · sectors · deficit and debt as % of GDP · inflation (deflator)
 To compare countries, you must take care of the prices. A haircut in Itarsi costs a hundred rupees, and in London two thousand. For that there is purchasing power parity. || Comparing countries: PURCHASING POWER PARITY (PPP)
 In one kind of past question you match two lists. So here are the three pairs. The machines and buildings that a country has put up are called fixed capital formation. Divided by the GDP, it tells you how much of the product goes into them. || GFCF ÷ GDP = share of output that goes into fixed capital (GFCF = gross fixed capital formation)
-Savings divided by the same thing tell you how far we pay for it from our own purse. || SAVINGS ÷ GFCF = how far our own savings pay for investment
+Savings divided by fixed capital formation tells you how far we pay for those machines and buildings from our own purse. || SAVINGS ÷ GFCF = how far our own savings pay for investment
 And the operating surplus, divided by the value added, is the owner's share of the cake. || OPERATING SURPLUS ÷ GVA = share of capital and owners
 What a country invests from its own savings, which of the three is that? || "How far do our own savings pay for investment?" which ratio? || 8
 Savings by fixed capital formation. || SAVINGS ÷ GFCF
 ## What it does not see
-Deshraj's wife and her roti, you remember. Work at home is not in it. || NOT SEEN: unpaid work at home
+Now, what can GDP not see? Think of Deshraj's wife making roti at home, unpaid work at home is not counted in GDP. || NOT SEEN: unpaid work at home
 Money under the table is not in it either, and nor is anything against the law. || NOT SEEN: black money, illegal work
 It does not see who has much and who has little. || NOT SEEN: who gets how much
 And it does not see the river. If a factory poisons it, and we pay a crore to clean it, the GDP even goes up by this crore. || NOT SEEN: pollution (cleaning it even ADDS to GDP)

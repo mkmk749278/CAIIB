@@ -15,7 +15,7 @@ If you can ask these two, you can sort the whole budget. || Two questions sort t
 Look for the word budget in the Constitution. You will not find it. It says, annual financial statement. || BUDGET = ANNUAL FINANCIAL STATEMENT
 That is Article one hundred and twelve. The government must show Parliament each year what it expects to get, and what it wants to spend. || ARTICLE 112
 It is presented on the first of February. This date alone has come up in past papers more than twenty times. || Presented on 1 FEBRUARY, since 2017
-Before twenty seventeen it was the last working day of February. Then the money year began in April, and nothing was passed yet. Now there are two months for it, and the work can start on the first of April. || Before: last working day of February
+Before twenty seventeen it was the last working day of February. Then the financial year began in April, and nothing was passed yet. Now there are two months for it, and the work can start on the first of April. || Before: last working day of February
 In which article do you find the annual financial statement? || Annual Financial Statement: Article? || 6
 One hundred and twelve. || 112
 And on which date is it presented? || Budget date? || 6
@@ -31,7 +31,7 @@ From the Contingency Fund. || CONTINGENCY FUND
 Now the first question. Must it be given back? If I pay income tax, the government never gives it back to me, and it has sold nothing for it. This is a revenue receipt. || REVENUE RECEIPT: no debt, no asset sold
 The larger part is tax. Some taxes you pay on what you earn, income tax, and a company pays corporation tax. These are direct. || DIRECT: INCOME TAX · CORPORATION TAX
 Others are hidden in the price. GST, customs at the port, excise on petrol. These are indirect. || INDIRECT: GST · CUSTOMS · UNION EXCISE
-This year, for the first time I look at it with my own eyes, we people pay more than the companies. Income tax fourteen point seven lakh crore, corporation tax twelve point three. || Budget 2026-27: income tax 14.66 lakh crore · corporation tax 12.31 · GST 10.19
+This year, individuals actually pay more than companies: income tax is fourteen point seven lakh crore, and corporation tax is twelve point three. || Budget 2026-27: income tax 14.66 lakh crore · corporation tax 12.31 · GST 10.19
 The Centre may not keep all of it. Forty-one per cent of the common pool goes to the States. So says the Sixteenth Finance Commission. || STATES get 41% of the divisible pool · 16th FINANCE COMMISSION
 The rest of the revenue is not tax. Interest that the States pay on their loans, and the profit of the Reserve Bank and of the government's companies. And grants from abroad, and fees. || NON-TAX REVENUE: INTEREST · DIVIDENDS AND PROFITS · fees · external grants
 Among these the profits are the largest. || Dividends and profits 3.91 of 6.66 lakh crore
@@ -62,7 +62,7 @@ Paying back an old loan is also capital, because the debt gets smaller. And a lo
 Put them together. Forty-one lakh crore is revenue, and twelve lakh crore is capital. In all fifty-three lakh crore, about thirteen and a half per cent of the GDP. || Budget 2026-27: revenue 41.25 + capital 12.22 = 53.47 lakh crore, 13.6% of GDP
 Now something fine. The Centre gives a State a grant to build a road. For the Centre the money is gone, so it is revenue. But the road stands there. || GRANT to a State for a ROAD: revenue in the books, but an asset exists
 So they add these grants to the capital expenditure, and call it effective capital expenditure. || EFFECTIVE CAPITAL EXPENDITURE = CAPITAL EXPENDITURE + GRANTS for creating capital assets
-Twelve point two lakh crore, and four point nine in grants. How much is it together? || 12.22 + 4.93 = ? || 12
+Twelve point two lakh crore in capital spending, and four point nine lakh crore in grants. How much is that together, roughly? || 12.22 + 4.93 = ? || 12
 Seventeen point one five lakh crore. || 17.15 lakh crore
 Paying interest, and paying back the loan. Which one is revenue? || Interest paid · loan repaid: which is REVENUE expenditure? || 7
 The interest. || INTEREST
@@ -84,14 +84,14 @@ A committee under Dr Rangarajan said, stop this. From twenty seventeen to eighte
 What took the place of Plan and Non-Plan? || Instead of Plan / Non-Plan? || 7
 Revenue and capital. || REVENUE and CAPITAL
 ## Vidisha, Narmada Union Bank
-In Vidisha the officers make a small budget of their own for practice. Raghav has the numbers, and Sunita sorts them. || Narmada Union Bank, Vidisha
+Now let us try a quick practice budget in Vidisha, where Raghav has the numbers and Sunita sorts them. || Narmada Union Bank, Vidisha
 Six hundred crore for a highway. One hundred and eighty as a grant to a State, for its roads. How large is the effective capital expenditure? || Highway 600 · road grant to a State 180: effective capital expenditure? || 14
 Seven hundred and eighty. || 780 cr
 Loans that came back, ninety. Shares sold, one hundred and ten. How much is non-debt capital receipt? || Loans recovered 90 · shares sold 110: non-debt capital receipts? || 9
 Two hundred crore. || 200 cr
 Two hundred and fifty crore of interest. On which pile does Sunita put it? || Interest paid 250: which pile? || 6
 On revenue expenditure. || REVENUE EXPENDITURE
-Can Raghav now take the six hundred for the highway? What must Parliament pass before? || Before 600 cr leaves the Fund? || 7
+Can Raghav now spend the six hundred crore for the highway? What must Parliament pass before that? || Before 600 cr leaves the Fund? || 7
 The Appropriation Bill. || APPROPRIATION BILL
 ## Five questions, the way the paper asks them
 Put the pile on the floor, we need the table. First. Which part of the tax pool do the States get? || 1. States' share of the divisible pool? || 6
@@ -102,7 +102,7 @@ Third. When was the railway budget merged? || 3. Railway Budget merged from? || 
 From twenty seventeen to eighteen. || 2017-18
 Fourth. Salaries, pensions, a new airport, normal running of an office. Which one is not revenue expenditure? || 4. Salaries · pensions · new airport · running an office: NOT revenue? || 8
 The new airport. || NEW AIRPORT = capital
-Fifth. Name the two capital receipts that are no debt. || 5. Two NON-DEBT capital receipts? || 8
+Fifth. Which two capital receipts are no debt? || 5. Two NON-DEBT capital receipts? || 8
 Loans that come back, and disinvestment. || RECOVERY OF LOANS · DISINVESTMENT
 ## From memory
 Take a clean page, and draw a purse with two openings. What do you write at each of them? || M: THE PURSE · Article 112 · 1 February → IN, nothing to give back: tax + non-tax = REVENUE → IN, debt or asset gone: borrowing, loans recovered, disinvestment = CAPITAL → OUT, nothing stays: salary, interest = REVENUE → OUT, asset stays or debt falls: CAPITAL · + grants = effective → LAW: Demands, Appropriation Bill, Finance Bill || 12

@@ -18,7 +18,7 @@ N002 · All the banks we have met stand under this one bank. It gives them their
 
 > 1 C: "Who owns RBI? Who runs it? Who may order it?"
 
-N003 · The government owns it. A board runs it. And yes, there is one who may give it an order, but he must first ask somebody.
+N003 · The government owns it, and a board runs it. And yes, the government can give it an order, but it must first consult someone.
 
 > 1 C: "OWNER: Government of India · RUN BY: the Central Board"
 
@@ -74,7 +74,7 @@ N015 · On the first of April, nineteen thirty-five.
 
 ## The two laws
 
-N016 · The law of nineteen thirty-four is about the Reserve Bank itself. In its first version it had five chapters. Others were put in between later. At the end there are two lists, called schedules.
+N016 · The law of nineteen thirty-four is about the Reserve Bank itself. In its original version it had five chapters, and more chapters were added in between later. At the end there are two lists, called schedules.
 
 > 1 C: "RBI ACT: 5 original chapters (later ones inserted) + 2 SCHEDULES"
 
@@ -86,7 +86,7 @@ N018 · Section three is its birth certificate. There shall be a bank, it says, 
 
 > 1 C: "SECTION 3: RBI is established"
 
-N019 · And the other banks? Until then they stood in the companies law, like a cloth mill. The Indian Companies Act of nineteen thirteen had a small part for them.
+N019 · And what about the other banks? Until then they were covered under the companies law, just like a cloth mill. The Indian Companies Act of nineteen thirteen had a small part for them.
 
 > 1 C: "Banks before 1949: INDIAN COMPANIES ACT, 1913 (Part XA, since 1936)"
 
@@ -128,7 +128,7 @@ N028 · Five crore rupees. That is less than some houses in Mumbai cost.
 
 > 1 C: "CAPITAL OF RBI: Rs 5 CRORE (Section 4)"
 
-N029 · It was a great sum in nineteen thirty-five, and nobody has changed it since. Close to thirty past questions ask for it, so keep it.
+N029 · It was a huge sum in nineteen thirty-five, and nobody has changed it since. Close to thirty past questions ask for it, so remember this number.
 
 > 1 C: "Unchanged since 1935"
 
@@ -190,7 +190,7 @@ N043 · Five, four, ten and two. That makes twenty-one.
 
 > 1 C: "5 + 4 + 10 + 2 = 21"
 
-N044 · How long may they stay? The governor and his deputies for not more than five years at a time, and they can be appointed again.
+N044 · How long can they stay? The governor and his deputies can hold office for not more than five years at a time, and they can be appointed again.
 
 > 1 C: "GOVERNOR and DEPUTY GOVERNORS: up to 5 YEARS"
 
@@ -236,7 +236,7 @@ N054 · The board must meet at least six times a year. And there must be at leas
 
 > 1 C: "MEETINGS (Section 13): at least 6 A YEAR, at least 1 in each QUARTER"
 
-N055 · Do you remember the other table, with six chairs? That was the MPC, and there it was four times a year. So board six, MPC four.
+N055 · Do you remember the other table with six chairs? That was the Monetary Policy Committee, or MPC, which meets four times a year. So the board meets six times, and the MPC meets four.
 
 > 1 C: "CENTRAL BOARD: 6 · MPC: 4"
 
