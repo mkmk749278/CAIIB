@@ -14,10 +14,10 @@ Both are under one regulator, PFRDA. So we take first Savitri Bai, and then the 
 ## Savitri Bai's pension
 From sixty on she gets a fixed sum every month as long as she lives. She chooses it herself. One, two, three, four or five thousand rupees. || FROM 60: Rs 1,000 · 2,000 · 3,000 · 4,000 · 5,000 a month
 Not five hundred and not ten thousand. These two stand in wrong options. || WRONG options: Rs 500 · Rs 10,000
-The government guarantees it. The scheme is made for people without an employer, for tea sellers, drivers and maids. || GUARANTEED by the government · for the UNORGANISED sector
+The government guarantees it. The scheme is built for the unorganised sector, people without a formal employer, like tea sellers, drivers, and domestic helpers. || GUARANTEED by the government · for the UNORGANISED sector
 Who may join? A citizen from eighteen to forty with a savings account. But not if he pays income tax. That holds since October twenty twenty-two. || 18 to 40 · savings account · NOT an income-tax payer (since 1 October 2022)
 You pay until sixty. So everybody pays for at least twenty years. || Pay until 60 → at least 20 YEARS
-Who starts at eighteen pays forty-two rupees a month for the smallest pension, and two hundred and ten for the largest. || START AT 18: Rs 42 (for 1,000) to Rs 210 (for 5,000) a month
+Someone who starts at eighteen pays forty-two rupees a month for the smallest pension, and two hundred and ten for the largest. || START AT 18: Rs 42 (for 1,000) to Rs 210 (for 5,000) a month
 Who starts at forty pays much more, two hundred and ninety-one up to one thousand four hundred and fifty-four. || START AT 40: Rs 291 to Rs 1,454 a month
 You see why one should not wait. || Early start = small payment
 The bank takes the money from the account by itself, every month, every three months, or every six. || AUTO-DEBIT: monthly · quarterly · half-yearly
@@ -30,7 +30,7 @@ One thousand, and five thousand rupees a month. || Rs 1,000 · Rs 5,000
 Can an income-tax payer join today? || Income-tax payer: allowed? || 6
 No. || NO
 ## Three tricky cases
-The first is asked again and again. An Indian of forty-five lives in London. Can he join? No. But why? Not because of London. || Age 45, London: NO, because of AGE
+Now, three common exam traps on Atal Pension Yojana. The first is asked again and again: an Indian of forty-five lives in London, can he join? No, and not because of London. || Age 45, London: NO, because of AGE
 An Indian abroad may join, if he is not above forty and has an account here. || NRI, 18 to 40, account in India: ALLOWED
 If he gives up his citizenship, the account is closed. || No longer an Indian citizen: account CLOSED
 Second. A husband and a wife. May they have one account together? No. Each has his own, and each has only one. || COUPLE: two separate accounts · one per person · NO joint account
@@ -43,10 +43,10 @@ No. || NO
 She starts at twenty-eight. For how many years does she pay? || Starts at 28: pays for? || 8
 Thirty-two. || 60 − 28 = 32 YEARS
 ## The doctor's pension
-Dr Shabnam, you have more choice, but nobody guarantees you the sum. It depends on the market. || NATIONAL PENSION SYSTEM: depends on the MARKET
+Now let us move to the National Pension System, N-P-S. Dr Shabnam, you get more choice here, though nobody guarantees the pension, it depends on the market. || NATIONAL PENSION SYSTEM: depends on the MARKET
 You may join from eighteen to seventy. The old books say sixty-five. || JOIN: 18 to 70 (old: 65)
 Indians abroad may join too, and overseas citizens. But no Hindu undivided family. || NRI and OVERSEAS CITIZENS of India: allowed · HINDU UNDIVIDED FAMILY: not allowed
-You get a number for life, the permanent retirement account number, PRAN. It has twelve digits, just like Lakhan's. || PERMANENT RETIREMENT ACCOUNT NUMBER (PRAN): 12 DIGITS
+You get a twelve-digit number for life, the permanent retirement account number, PRAN, just like the twelve-digit U-A-N in provident fund. || PERMANENT RETIREMENT ACCOUNT NUMBER (PRAN): 12 DIGITS
 So remember, PRAN belongs to the pension system, and U-A-N to the provident fund. || PRAN → NPS, PFRDA ↔ UAN → EPF, EPFO
 Who keeps the records? The central recordkeeping agencies. There are three, Protean, KFin and CAMS. || CENTRAL RECORDKEEPING AGENCIES: PROTEAN (formerly NSDL e-Gov) · KFINTECH · CAMS
 And then there are two drawers. Tier one is the real pension account. It is a must, and it stays shut till sixty. || TIER 1: compulsory · for old age · closed until 60
@@ -57,7 +57,7 @@ Which tier is voluntary? || Voluntary: which tier? || 6
 Tier two. || TIER 2
 In which tier is the money shut in until sixty? || Closed until 60: which tier? || 6
 Tier one. || TIER 1
-How many digits has a PRAN? || PRAN: digits? || 6
+How many digits does a PRAN have? || PRAN: digits? || 6
 Twelve. || 12
 Which scheme does it belong to? || PRAN: which scheme? || 6
 The National Pension System. || NPS
@@ -65,10 +65,10 @@ The National Pension System. || NPS
 What does the doctor get at sixty? Here the rules changed in December twenty twenty-five, and old books are wrong. || AT 60: new rules since DECEMBER 2025
 She is not a government officer. So she may take up to eighty per cent at once. At least twenty per cent must buy an annuity, a monthly pension. || NOT government: up to 80% cash · at least 20% ANNUITY
 For government staff the old split holds, sixty and forty. || GOVERNMENT staff: up to 60% cash · at least 40% ANNUITY
-In older questions you find sixty and forty for everybody. And of the cash, sixty per cent of the whole pot is free of tax. || OLD: 60 : 40 for all · TAX-FREE: 60% of the pot
+In older questions you will still see sixty and forty for everybody. And on tax, out of the lump sum you withdraw, up to sixty per cent of the total corpus is tax-free. || OLD: 60 : 40 for all · TAX-FREE: 60% of the pot
 If the pot is small, up to eight lakh, she may take everything. Before it was five. || Pot up to Rs 8 LAKH: take ALL (old: Rs 5 lakh)
 And children? For them there is N-P-S Vatsalya. The parents pay at least two hundred and fifty rupees a year. || NPS VATSALYA: under 18 · at least Rs 250 a YEAR, run by a guardian
-A teacher at a private school retires. How much must go into an annuity at least? || Private teacher at 60: annuity at least? || 8
+A teacher at a private school retires. At least what share of his pot must go into an annuity? || Private teacher at 60: annuity at least? || 8
 Twenty per cent. || 20%
 And a government officer? || Government officer: annuity at least? || 6
 Forty per cent. || 40%
@@ -80,7 +80,7 @@ A driver of forty-one wants the guaranteed pension. What does Roopa say? || Driv
 Too late. But the National Pension System is open to him. || NO: over 40 → NPS up to 70
 A girl of eighteen wants five thousand rupees a month later. How much does she pay now? || Age 18, pension Rs 5,000: pays? || 8
 Two hundred and ten rupees a month. || Rs 210
-An engineer from a private company has fifty lakh at sixty. How much can he take in cash at most? || Private, Rs 50 lakh × 80% = ? || 11
+An engineer from a private company has fifty lakh at sixty. At most, how much can he take in cash? || Private, Rs 50 lakh × 80% = ? || 11
 Forty lakh. || Rs 40 LAKH
 A tea picker missed payments of one hundred rupees by five months. How much extra does she pay? || Rs 100 late by 5 months: extra? || 9
 Five rupees. || Rs 5

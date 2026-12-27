@@ -14,7 +14,7 @@ N001 · No dinner, says Arul. That money lies in a box with five keys, and none 
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · Rules as on 31 December 2026"
 
-N002 · Ten rupees are printed on the share, two hundred are paid. What is above the face value is called the premium.
+N002 · Ten rupees is printed on the share, and two hundred is paid. What is above the face value is called the premium.
 
 > 1 C: "price 200 − face value 10 = PREMIUM 190"
 
@@ -110,7 +110,7 @@ N024 · Not her real sweat, but her knowledge. For directors and employees only.
 
 > 1 C: "for DIRECTORS and EMPLOYEES: at a discount, or for KNOW-HOW, intellectual property, value addition"
 
-N025 · Because the others give something away here, more than half of the votes is not enough. It takes a special resolution, three quarters.
+N025 · Because existing shareholders are giving up a part of their ownership here, more than half of the votes is not enough. It takes a special resolution, three quarters.
 
 > 1 C: "SPECIAL RESOLUTION (75%)"
 
@@ -164,7 +164,7 @@ N037 · Out of which reserves? Three are allowed. Free reserves, securities prem
 
 > 1 C: "SECTION 63: FREE RESERVES · SECURITIES PREMIUM · CAPITAL REDEMPTION RESERVE"
 
-N038 · And one is strictly forbidden. Suppose the company's land has become more valuable, and it writes this into the books. Can it give out shares from that?
+N038 · And one is strictly forbidden. Suppose the company's land has become more valuable, and it writes this paper gain into a revaluation reserve. Can it give out shares from that?
 
 > 1 C: "land valued higher → REVALUATION RESERVE: bonus shares?" · H: 7 s
 
@@ -266,7 +266,7 @@ N061 · The shareholders, by special resolution.
 
 ## And the dividend?
 
-N062 · If the premium cannot pay it, what does? Profits, this year's or older ones. But depreciation has to be deducted first, and old losses as well.
+N062 · Now, coming back to dividend: if the securities premium cannot pay a dividend, what can? Profits, this year's or older ones, after deducting depreciation and old losses first.
 
 > 1 C: "DIVIDEND (section 123): from PROFITS, after DEPRECIATION and past LOSSES"
 
@@ -308,11 +308,11 @@ N071 · It gave three bonus shares for every five. Before, the capital was twent
 
 > 1 C: "capital 20 lakh · bonus 3 : 5: new capital?" · H: 13 s
 
-N072 · Thirty-two lakh. Twelve lakh were added.
+N072 · Thirty-two lakh. Twelve lakh was added.
 
 > 1 C: "20 × 3 ÷ 5 = 12 → Rs 32 LAKH"
 
-N073 · Anwar wants to take a dividend out of the securities premium. Leela?
+N073 · Anwar wants to pay a dividend out of the securities premium. What does Leela say?
 
 > 1 C: "DIVIDEND from securities premium?" · H: 6 s
 

@@ -17,7 +17,7 @@ Nobody knows whose hand it will be. But out of ten thousand hands the company kn
 It takes only pure risks. A fire brings a loss or it brings nothing. It never brings a profit. || PURE RISK: loss or no loss → insurable
 Betting, or buying shares in the hope of a gain, is a speculative risk. That cannot be insured. || SPECULATIVE RISK: loss or PROFIT → not insurable
 Who regulates the companies? The Insurance Regulatory and Development Authority of India, IRDAI. || REGULATOR: INSURANCE REGULATORY AND DEVELOPMENT AUTHORITY OF INDIA (IRDAI), Act of 1999
-A committee under Malhotra had asked for it in ninety-three, and also for private companies. || MALHOTRA COMMITTEE, 1993
+The Malhotra Committee had recommended it in nineteen ninety-three, along with opening insurance to private companies. || MALHOTRA COMMITTEE, 1993
 Can the risk of losing money on shares be insured? || Loss on shares: insurable? || 6
 No, that is a speculative risk. || SPECULATIVE → NO
 Which committee wanted insurance to be opened to private companies? || Opened insurance: which committee? || 6
@@ -48,8 +48,8 @@ At the start. || AT INCEPTION
 Stock is worth fifty lakh and insured for forty. Everything burns. What does the company pay? || Worth 50 lakh · insured 40 lakh · all lost
 The lower one, always. The loss is fifty, the cover is forty, so forty lakh. || LOWER of loss and sum insured = Rs 40 LAKH
 Now only a part burns, twenty lakh. Many people still say, twenty. But he insured only four fifths of his stock. || Loss only Rs 20 lakh · insured 40 ÷ 50 = 80%
-So he gets only four fifths of the loss. Twenty lakh times zero point eight is sixteen lakh. || 20 × 0.8 = Rs 16 LAKH
-This is the average clause. Who insures too little carries a part himself. || AVERAGE CLAUSE: loss × insured ÷ value
+So he gets only four fifths of the loss, loss times sum insured, divided by the value. Twenty lakh times zero point eight is sixteen lakh. || 20 × 0.8 = Rs 16 LAKH
+This is the average clause. Anyone who under-insures has to bear a part of the loss himself. || AVERAGE CLAUSE: loss × insured ÷ value
 And one for life. Asif takes a policy of five lakh with twenty premiums, and after twelve he cannot pay any more. || Rs 5 lakh · 12 of 20 premiums paid
 He keeps twelve twentieths of it. That is three lakh, the paid-up value. || PAID-UP VALUE = 5 lakh × 12 ÷ 20 = Rs 3 LAKH
 A restaurant is worth ten lakh and insured for eight. The fire costs six lakh. What is paid? || Worth 10 · insured 8 · loss 6: paid? || 16
@@ -61,11 +61,11 @@ There are three businesses, life, general, and health. || LIFE · GENERAL · HEA
 One company may not do life and general together. || One insurer: NOT life and general together
 In life, the simplest is the term plan. It pays only if he dies. If he lives, he gets nothing back, and so it is cheap. || TERM PLAN: only on DEATH, cheap
 The endowment policy pays in both cases. If he dies, or if he reaches the last day. It is protection and saving in one. || ENDOWMENT: on death OR at maturity = protection + saving
-A money-back policy pays pieces on the way. And a whole life policy runs as long as he lives. || MONEY-BACK: in pieces · WHOLE LIFE
+A money-back policy pays back small parts of the amount at regular intervals. And a whole life policy runs as long as he lives. || MONEY-BACK: in pieces · WHOLE LIFE
 In a unit linked plan, ULIP, a part goes to the market like in a fund. The money is locked for five years. || UNIT LINKED INSURANCE PLAN (ULIP): insurance + market · locked 5 YEARS
-General is everything that you can damage. Fire, sea, travel, crops, cars. || GENERAL: fire · marine · motor · travel · crop · liability
+General insurance covers property and other non-life risks, fire, marine, travel, crops, and cars. || GENERAL: fire · marine · motor · travel · crop · liability
 For a car, one part is a must by law. The harm that you do to others, third party. || MOTOR: THIRD-PARTY cover is compulsory
-Health pays for the hospital. And what you pay for it lowers your income tax. That was section eighty-D, and now it is section one hundred and twenty-six, under the old tax system. || HEALTH: hospital costs · tax deduction: section 80D → section 126 of the 2025 Act (old tax regime)
+Health pays for the hospital. And what you pay for it lowers your income tax. That was section eighty-D, and now it is section one hundred and twenty-six, under the old tax regime. || HEALTH: hospital costs · tax deduction: section 80D → section 126 of the 2025 Act (old tax regime)
 And who insures the insurers? That is reinsurance. In India it is GIC Re. || REINSURANCE: insurer of insurers = GIC Re
 Which policy pays on death and also at maturity? || Pays on death AND at maturity: which? || 6
 An endowment policy. || ENDOWMENT
@@ -75,7 +75,7 @@ For how many years is the money locked in a ULIP? || ULIP: locked? || 6
 Five. || 5 YEARS
 ## Groups and small policies
 Asif's trade union wants to insure all its members at once. Then there is one single policy for all. The master policy. || GROUP INSURANCE: one MASTER POLICY for all
-It is cheaper for each. But nobody may found a group only to get insurance. || Cheaper · the group must exist for ANOTHER purpose
+It is cheaper for each member. But nobody is allowed to form a group just to get insurance. || Cheaper · the group must exist for ANOTHER purpose
 Banks do it as well. The borrowers are insured together, and if one dies, the company pays the loan. || GROUP CREDIT LIFE: pays the loan on death
 And for poor families there is microinsurance, up to two lakh. The old limit was fifty thousand. || MICRO-INSURANCE: up to Rs 2 LAKH (old: Rs 50,000)
 Self-help groups and voluntary bodies sell it, close to the people. || sold by SELF-HELP GROUPS, NGOs, MICROFINANCE
@@ -85,7 +85,7 @@ A master policy. || MASTER POLICY
 Up to what sum does microinsurance go? || Micro-insurance: up to? || 6
 Two lakh. || Rs 2 LAKH
 ## Roha, Kundalika Commercial Bank
-Now let us test the principles with four claims. In Roha, Altaf reads them out at Kundalika Commercial Bank, and Vaishali names the principle. || Kundalika Commercial Bank, Roha
+Now let us test what we just learnt with four quick cases. In Roha, Altaf reads them out at Kundalika Commercial Bank, and Vaishali answers them. || Kundalika Commercial Bank, Roha
 A warehouse kept chemicals that burn easily, and told nobody. Which principle did it break? || Dangerous chemicals hidden: which principle? || 7
 Utmost good faith. || UTMOST GOOD FAITH
 A man wants to insure his neighbour's cow. What is missing? || Neighbour's cow: what is missing? || 6

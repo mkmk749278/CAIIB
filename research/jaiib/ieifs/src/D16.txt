@@ -13,7 +13,7 @@ It may promise twenty times as much, two hundred and fifty crore. And no, not fo
 Today it is all about what she may do, what she must never do, and how she must behave. Three numbers will stay with you. Twenty times, eight years, twenty-one days. || 1. What she may do 2. What she must not do 3. How much she may promise 4. Books and complaints 5. Conduct
 ## What a merchant banker may do
 On her wall hangs the certificate. It is from SEBI, under the Merchant Bankers Regulations of nineteen ninety-two. || SEBI (MERCHANT BANKERS) REGULATIONS, 1992, amended from 3 JANUARY 2026
-It has no last day. It is valid until SEBI suspends or cancels it. In the old times it had to be renewed. || VALID until suspended or cancelled · OLD: renewed every few years
+It has no expiry date. It stays valid until SEBI suspends or cancels it. Earlier, it had to be renewed. || VALID until suspended or cancelled · OLD: renewed every few years
 What may she do with it? First of all, manage issues. A first public issue, a rights issue, a placement with institutions. || ISSUES: public issue, rights issue, QUALIFIED INSTITUTIONS PLACEMENT (QIP)
 Then all the large moves of a company. It buys another company, it buys back its own shares, or it leaves the exchange. || TAKEOVER · BUY-BACK · DELISTING
 She may underwrite, place papers privately, and give advice. || UNDERWRITING · PRIVATE PLACEMENT · ADVICE
@@ -27,7 +27,7 @@ SEBI. || SEBI
 Do merchant banks mainly help with equity or with loans? || Mainly equity or loans? || 6
 With equity. || EQUITY finance
 ## What she must never do
-Nisar asks, why does it take so long? Can you not give it to some office that writes quickly? || Give the work outside?
+Nisar asks, why does it take so long? Can you not outsource it to an outside agency that writes faster? || Give the work outside?
 Ms Farida shakes her head. Two things she must do herself. She must check the company, and she must write the offer document. || NEVER OUTSOURCE: DUE DILIGENCE · OFFER DOCUMENTS
 To check the company, that is due diligence. She has read every contract, counted the machines, and visited the workshop twice. || DUE DILIGENCE: checks whether everything is true
 Before she underwrites, she looks at three things. Can the project work? Is the place right? And what do the rules of the government say? || Before underwriting: PROJECT FEASIBILITY · LOCATION · GOVERNMENT RULES and policy
@@ -55,11 +55,11 @@ How much of a small company's issue must the merchant banker take himself? || SM
 At least fifteen per cent. || 15%
 ## Books, complaints and one officer
 Now let us look at her compliance rules. How long must she keep her books and papers? Eight financial years, though old textbooks still say five. || RECORDS: 8 FINANCIAL YEARS (old: 5)
-And if an investor complains, he must be helped within twenty-one days. Before it was a month. || COMPLAINT: within 21 CALENDAR DAYS (old: 30 days)
+And if an investor complains, the complaint must be resolved within twenty-one days. Earlier, it was a month. || COMPLAINT: within 21 CALENDAR DAYS (old: 30 days)
 Every firm must have a compliance officer. That is a person who sees that the rules are kept. || COMPLIANCE OFFICER: compulsory
 And twice a year she sends SEBI her unaudited half-yearly financial results, even before the auditor has checked them. || HALF-YEARLY UNAUDITED results to SEBI
 You may find a sentence that says, only once a year and audited. This is wrong. || TRAP: "only yearly, audited"
-One old number belongs to debentures. A trustee is somebody who watches for the lenders. The old rule said, he is needed if the debenture runs longer than eighteen months. || DEBENTURE TRUSTEE · OLD: if longer than 18 MONTHS
+One old number belongs to debentures. A trustee is someone who protects the interests of the debenture holders. The old rule said a trustee was needed only if the debenture ran longer than eighteen months. || DEBENTURE TRUSTEE · OLD: if longer than 18 MONTHS
 Today every public issue of debentures needs one, for any time. || TODAY: every PUBLIC issue of debentures
 For how many financial years does she keep the books? || Books kept for? || 6
 Eight. || 8 FINANCIAL YEARS
@@ -102,7 +102,7 @@ Managing a rights issue. || RIGHTS ISSUE
 ## From memory
 Shoes on again, and while you tie them, no notes. Which three numbers did I promise you? || M: SEBI REGULATIONS 1992, new from 3 January 2026 → MAY: issues, takeovers, buy-back, underwriting, advice, market making → NEVER: outsource due diligence, own issue, associate (10%), unregistered partner → UNDERWRITE: 20 times liquid net worth · SME 15% → 8 years books, 21 days complaints, compliance officer, half-yearly results → CODE: Schedule III, investor first, no insider trading || 14
 Twenty times, eight years, twenty-one days. || 20 TIMES · 8 YEARS · 21 DAYS
-And what may she never give to somebody else? || Never outsource? || 8
+And which two duties may she never outsource to someone else? || Never outsource? || 8
 The due diligence and the offer documents. || DUE DILIGENCE · OFFER DOCUMENTS
 So Nisar gets his money. But he has a new worry. The oil for his machines is priced in dollars, and its price jumps every week. || Prices that jump every week
 Is there a paper that lives only from the price of something else? Which law defines it, and why does one always win what the other loses? Thank you, Ms Farida, it is a beautiful carpet. || A paper that lives from another price?

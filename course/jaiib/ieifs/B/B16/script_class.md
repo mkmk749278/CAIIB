@@ -208,7 +208,7 @@ N047 · Indirect taxes one hundred and fifty, out. Seventeen hundred and fifty. 
 
 > 1 C: "− taxes 150 + subsidies 50 = 1,800 cr"
 
-N048 · Now it is your turn, on paper. GDP at market price fifteen thousand. Depreciation twelve hundred.
+N048 · Now it is your turn, on paper if you have it, or step by step in your head. GDP at market price fifteen thousand crore. Depreciation twelve hundred crore.
 
 > 1 C: "GDP at MP 15,000 · depreciation 1,200"
 
@@ -234,7 +234,7 @@ N053 · If the exam question also gives you exports and imports, simply ignore t
 
 ## Down to your own purse
 
-N054 · National income is not yet in your purse. A company keeps a part of its profit, and it pays its own tax. That never reaches you.
+N054 · Now let us take one last step from the nation down to your own pocket, because national income is not yet in your purse. A company keeps a part of its profit, and it pays its own tax. That never reaches you.
 
 > 1 C: "− profit kept by companies − corporation tax"
 
@@ -280,7 +280,7 @@ N064 · In the GNP. She is one of ours, but she earns outside.
 
 > 1 C: "GNP"
 
-N065 · GDP is one thousand billion, taxes are five, subsidies are three, and depreciation is only zero point zero five. What is the net domestic product at factor cost?
+N065 · GDP is one thousand billion, indirect taxes are five billion, subsidies are three billion, and depreciation is only zero point zero five billion. What is the net domestic product at factor cost?
 
 > 1 C: "GDP 1,000 · depreciation 0.05 · taxes 5 · subsidies 3: NDP at factor cost?" · H: 25 s
 
@@ -330,7 +330,7 @@ N076 · You add them.
 
 > 1 C: "ADD"
 
-N077 · Fourth. GDP twenty-two, from abroad three, depreciation two point four, all in trillions. How much is the NNP?
+N077 · Fourth. GDP twenty-two, net income from abroad plus three, depreciation two point four, all in trillions. How much is the NNP?
 
 > 1 C: "4. GDP 22 · NFIA 3 · depreciation 2.4: NNP?" · H: 15 s
 
@@ -348,7 +348,7 @@ N080 · Disposable income.
 
 ## From memory
 
-N081 · Wipe your fingers, and look at your page. Which three questions stand behind all these letters?
+N081 · Wipe your fingers, and think back over what we built. Which three questions stand behind all these letters?
 
 > 1 M: THREE QUESTIONS → WEAR? gross − depreciation = net → WHERE? domestic + income from abroad = national → TAX? market price − indirect taxes + subsidies = factor cost → ALL THREE: NATIONAL INCOME = NNP at factor cost → PURSE: − company profit and tax + pensions = personal income · − income tax = disposable · H: 12 s
 

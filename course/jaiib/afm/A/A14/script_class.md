@@ -124,7 +124,7 @@ N027 · We took charges of two hundred. We paid her electricity bill of one thou
 
 > 1 C: "BANK CHARGES · STANDING INSTRUCTION (bill, rent, instalment) → passbook LOWER"
 
-N028 · And a cheque came back unpaid, so we took the money away from her account again. For us that is a debit.
+N028 · And if a cheque we had already credited comes back unpaid, we take the money back out of her account. For us, that is a debit.
 
 > 1 C: "DISHONOURED cheque: the bank DEBITS her account → passbook LOWER"
 
@@ -196,7 +196,7 @@ N044 · Yes, a cheque of twelve thousand.
 
 ## The statement, and why we need it
 
-N045 · Sankari has drunk her water, and she smiles again. Now we write it all on one sheet, on which each reason stands with its amount. This is the bank reconciliation statement.
+N045 · Sankari has drunk her water, and she smiles again. Now we list all of these on one sheet, with each reason and its amount side by side. This is the bank reconciliation statement.
 
 > 1 C: "BANK RECONCILIATION STATEMENT (BRS)"
 
@@ -208,7 +208,7 @@ N047 · It is not an account, not part of the double-entry books, and no debit o
 
 > 1 C: "NOT part of double entry: a memorandum, on ONE date"
 
-N048 · And there is one question you ask at each line: what did the other book do? If the other book is higher than the one you started from, add; if it is lower, subtract.
+N048 · When you solve sums, there is just one question you ask at each line: what did the other book do? If the other book is higher than the one you started from, add; if it is lower, subtract.
 
 > 1 C: "For each item: what did the OTHER book do? HIGHER → ADD · LOWER → SUBTRACT"
 
@@ -220,7 +220,7 @@ N050 · It shows the true money in the bank. It shows a cheque that has been stu
 
 > 1 C: "TRUE bank balance · STUCK cheques · cheque valid 3 MONTHS"
 
-N051 · It finds the mistakes of both sides early, and you can ask the bank to give wrong charges back.
+N051 · It catches mistakes on both sides early, so you can ask the bank to refund any wrong charges.
 
 > 1 C: "finds ERRORS early"
 
@@ -246,7 +246,7 @@ N056 · No.
 
 ## Kovilpatti, Suruliyar Commercial Bank
 
-N057 · Now let us practice with another business. A peanut-sweets maker in Kovilpatti has brought his books to Suruliyar Commercial Bank, where Antony reads each item and you answer which book is higher along with Malar.
+N057 · Now let us practice with another business. A peanut-sweets maker in Kovilpatti has brought his books to Suruliyar Commercial Bank. Antony will read each item, and you and Malar say which book is higher.
 
 > 1 C: "Suruliyar Commercial Bank, Kovilpatti"
 

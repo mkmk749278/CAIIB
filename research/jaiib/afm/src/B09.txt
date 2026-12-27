@@ -8,7 +8,7 @@
 ===
 ## Opening
 No dinner, says Arul. That money lies in a box with five keys, and none of them opens the dining room. || JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · Rules as on 31 December 2026
-Ten rupees are printed on the share, two hundred are paid. What is above the face value is called the premium. || price 200 − face value 10 = PREMIUM 190
+Ten rupees is printed on the share, and two hundred is paid. What is above the face value is called the premium. || price 200 − face value 10 = PREMIUM 190
 We open the box first. Then come five kinds of shares that are given out in a special way. Bonus, rights, sweat, options, and at last the other way round, when a company buys its own shares. || 1 PREMIUM, five uses 2 DISCOUNT 3 BONUS 4 RIGHTS 5 SWEAT EQUITY and ESOP 6 BUY-BACK
 In the bank of past questions this is one of the thickest pages. So please copy the numbers. || many past questions here
 ## The box with five keys
@@ -33,7 +33,7 @@ So what is the largest discount allowed on new shares? || maximum discount on ne
 Zero. || ZERO
 There is one famous exception. Imagine an engineer who gives the company her invention, and gets shares for it, cheaply or for no money. Sweat equity. || exception: SWEAT EQUITY (section 54)
 Not her real sweat, but her knowledge. For directors and employees only. || for DIRECTORS and EMPLOYEES: at a discount, or for KNOW-HOW, intellectual property, value addition
-Because the others give something away here, more than half of the votes is not enough. It takes a special resolution, three quarters. || SPECIAL RESOLUTION (75%)
+Because existing shareholders are giving up a part of their ownership here, more than half of the votes is not enough. It takes a special resolution, three quarters. || SPECIAL RESOLUTION (75%)
 And she cannot sell these shares for three years. || may not be sold for 3 YEARS
 Its little sister is the option. The company tells its people, in three years you may buy a share for one hundred, whatever it costs then. || ESOP: EMPLOYEE STOCK OPTION: a right to buy at a FUTURE DATE at a price FIXED TODAY
 You may. You do not have to. If the price is eighty, what do you do? || Option at 100 · market 80: buy? || 7
@@ -47,7 +47,7 @@ In the books, reserves become capital. One goes down, the other goes up, and tog
 On Sankari's slate. One lakh shares of ten rupees, one new for every two old. How many new ones? || 1,00,000 shares of Rs 10 · bonus 1 : 2: new shares? || 9
 Fifty thousand. Five lakh rupees leave the reserves, and the capital is fifteen lakh now. || 50,000 → Rs 5 lakh · capital 10 → Rs 15 LAKH
 Out of which reserves? Three are allowed. Free reserves, securities premium, and the capital redemption reserve. || SECTION 63: FREE RESERVES · SECURITIES PREMIUM · CAPITAL REDEMPTION RESERVE
-And one is strictly forbidden. Suppose the company's land has become more valuable, and it writes this into the books. Can it give out shares from that? || land valued higher → REVALUATION RESERVE: bonus shares? || 7
+And one is strictly forbidden. Suppose the company's land has become more valuable, and it writes this paper gain into a revaluation reserve. Can it give out shares from that? || land valued higher → REVALUATION RESERVE: bonus shares? || 7
 No. It is only a value on paper. || ✗ REVALUATION RESERVE
 There are more conditions. The articles must allow it. The company must have paid its fixed deposits, its debentures and its workers on time. || ARTICLES · no DEFAULT on deposits, debt or staff dues · shareholders' approval
 And a company that has no money for a dividend cannot say, take bonus shares for it. || ✗ in place of DIVIDEND
@@ -74,7 +74,7 @@ Seventy lakh, a quarter of it. Seventeen lakh fifty thousand. || 25% × 70 = Rs 
 And who must agree to a buy-back of eighteen per cent? || Buy-back of 18%: who approves? || 7
 The shareholders, by special resolution. || SPECIAL RESOLUTION
 ## And the dividend?
-If the premium cannot pay it, what does? Profits, this year's or older ones. But depreciation has to be deducted first, and old losses as well. || DIVIDEND (section 123): from PROFITS, after DEPRECIATION and past LOSSES
+Now, coming back to dividend: if the securities premium cannot pay a dividend, what can? Profits, this year's or older ones, after deducting depreciation and old losses first. || DIVIDEND (section 123): from PROFITS, after DEPRECIATION and past LOSSES
 Older profits often lie in the general reserve. That is a free reserve. || GENERAL RESERVE = a FREE reserve ✓
 Capital reserve, securities premium, revaluation reserve, general reserve. From which one can a dividend come? || Capital · premium · revaluation · GENERAL: dividend from which? || 8
 The general reserve. || GENERAL RESERVE
@@ -85,8 +85,8 @@ Now let us test you with a pottery company that has grown. At Vashishta Bank in 
 Its kiln master got shares for a secret glaze. No money was paid. What are they? || shares for a secret GLAZE: called? || 7
 Sweat equity. || SWEAT EQUITY
 It gave three bonus shares for every five. Before, the capital was twenty lakh. What is it now? || capital 20 lakh · bonus 3 : 5: new capital? || 13
-Thirty-two lakh. Twelve lakh were added. || 20 × 3 ÷ 5 = 12 → Rs 32 LAKH
-Anwar wants to take a dividend out of the securities premium. Leela? || DIVIDEND from securities premium? || 6
+Thirty-two lakh. Twelve lakh was added. || 20 × 3 ÷ 5 = 12 → Rs 32 LAKH
+Anwar wants to pay a dividend out of the securities premium. What does Leela say? || DIVIDEND from securities premium? || 6
 Not allowed. || NOT ALLOWED
 Two shares at ninety, one new one at sixty. The price after the rights issue? || 2 at 90 · 1 new at 60: price after? || 13
 Eighty rupees. Two hundred and forty, divided by three. || 240 ÷ 3 = Rs 80

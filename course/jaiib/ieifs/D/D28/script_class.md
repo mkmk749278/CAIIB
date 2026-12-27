@@ -82,7 +82,7 @@ N017 · It visits the factory and talks to the management.
 
 > 1 C: "4. SITE VISIT and MANAGEMENT MEETING"
 
-N018 · It works everything through, and writes a report for the rating committee.
+N018 · The analyst team studies everything thoroughly and writes a report for the rating committee.
 
 > 1 C: "5. ANALYSIS · 6. REPORT to the RATING COMMITTEE"
 
@@ -156,7 +156,7 @@ N035 · For debts of up to one year there is a shorter ladder. A one is the best
 
 > 1 C: "SHORT-TERM, up to 1 year: A1 · A2 · A3 · A4 · D"
 
-N036 · So A one is no long-term letter. And here there is only plus, never minus.
+N036 · So A one is not a long-term rating. And on this short-term scale, you only get a plus, never a minus.
 
 > 1 C: "A1 = SHORT-TERM only · only "+""
 
@@ -210,7 +210,7 @@ N048 · Moderate risk of default.
 
 ## Where is it going?
 
-N049 · A letter is a photo. But where does the person in the photo walk to? For that there are two more words.
+N049 · A rating is like a photograph of today. To show where the company is heading next, agencies use two more terms.
 
 > 1 C: "OUTLOOK ↔ WATCH"
 
@@ -248,7 +248,7 @@ N057 · The outlook.
 
 ## Rules and fees
 
-N058 · SEBI wants that an agency is strong and clean. It needs a net worth of twenty-five crore. Old books say five.
+N058 · SEBI requires every rating agency to be strong and clean. It needs a net worth of twenty-five crore, though old books still say five.
 
 > 1 C: "NET WORTH: Rs 25 CRORE (old: Rs 5 crore)"
 
@@ -272,7 +272,7 @@ N063 · First a fee that depends on the size of the issue. Then every year a sma
 
 > 1 C: "INITIAL FEE (by issue size) + yearly SURVEILLANCE FEE"
 
-N064 · You feel the danger at once. Who pays, wants good letters. So the people who rate may not talk about money with him.
+N064 · You can see the danger at once. Whoever pays naturally wants a good rating. So the analysts who rate the bond are not allowed to discuss fees with the company.
 
 > 1 C: "DANGER: conflict of interest → analysts may NOT discuss FEES"
 
@@ -314,7 +314,7 @@ N073 · A cement company, triple B minus. May he buy?
 
 > 1 C: "BBB−: allowed?" · H: 7 s
 
-N074 · Yes, just so.
+N074 · Yes, it just makes the cut.
 
 > 1 C: "YES: still investment grade"
 

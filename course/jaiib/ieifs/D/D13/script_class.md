@@ -18,7 +18,7 @@ N002 · First Halke. His dollars come in three months, and he wants to fix the p
 
 > 1 C: "Halke: a FORWARD fixes the price today"
 
-N003 · It is no gift. The price contains the difference between the interest in India and the interest in America. So his dollar price depends on interest rates.
+N003 · The bank is not guessing this price. It simply reflects the difference between interest rates in India and interest rates in America. So his dollar price depends on interest rates.
 
 > 1 C: "FORWARD PRICE = spot + INTEREST DIFFERENCE"
 
@@ -132,7 +132,7 @@ N029 · Ways and Means Advances.
 
 ## What is good about it?
 
-N030 · Now, what are the benefits of linked markets? Now, what are the benefits of linked markets? First, the Reserve Bank turns one tap, and water comes out in every room. Its rate reaches loans and bonds quickly. This is called transmission.
+N030 · Now, what are the benefits of linked markets? First, the Reserve Bank turns one tap, and water comes out in every room. Its rate reaches loans and bonds quickly. This is called transmission.
 
 > 1 C: "BETTER MONETARY TRANSMISSION"
 
@@ -140,7 +140,7 @@ N031 · Second, savings find the best use. A teacher in Kochi can pay for a fact
 
 > 1 C: "SAVINGS go to the best use · LOWER cost of capital"
 
-N032 · Third, prices are fairer, because many people look at them and every piece of news is in them quickly.
+N032 · Third, prices are fairer, called better price discovery, because many people look at them and every piece of news enters quickly.
 
 > 1 C: "Better PRICE DISCOVERY, more LIQUIDITY"
 
@@ -174,7 +174,7 @@ N039 · If the rooms have open doors, smoke moves too. A crisis in one country r
 
 > 1 C: "CONTAGION: a crisis spreads"
 
-N040 · Prices jump more, because money comes in fast and goes out fast. The rupee feels this first.
+N040 · Prices jump more, higher volatility, because money comes in fast and goes out fast, and the rupee feels this first.
 
 > 1 C: "VOLATILITY of prices, exchange rate, capital flows"
 
@@ -278,7 +278,7 @@ N064 · The third is between countries. First a region, like the euro countries,
 
 > 1 C: "3. REGIONAL and GLOBAL: between countries"
 
-N065 · How do you measure it between countries? With an old rule. If money can move freely, you should earn the same everywhere after the change of currency.
+N065 · How do you measure integration between countries? With an old rule: if money can move freely, you should earn the same return everywhere after converting the currency.
 
 > 1 C: "PARITY: equal return after changing the currency"
 
@@ -286,15 +286,15 @@ N066 · If you fix the exchange rate with a forward, it is covered interest pari
 
 > 1 C: "COVERED INTEREST PARITY: WITH a forward"
 
-N067 · If you do not fix it and simply trust your forecast, it is uncovered.
+N067 · If you do not fix the rate and simply rely on your forecast, that is called uncovered interest parity.
 
 > 1 C: "UNCOVERED INTEREST PARITY: WITHOUT a forward, expected rate"
 
-N068 · And if it holds even after inflation is taken out, it is real interest parity.
+N068 · And if equal returns across countries hold even after inflation is taken out, that is real interest parity.
 
 > 1 C: "REAL INTEREST PARITY: after inflation"
 
-N069 · Two economists, Feldstein and Horioka, found something strange. Countries that save a lot also invest a lot at home. So money does not travel across borders as freely as we think.
+N069 · Yet real-world data shows integration has limits: two economists, Feldstein and Horioka, found that countries which save a lot also invest a lot at home, so money does not travel across borders as freely as we think.
 
 > 1 C: "FELDSTEIN-HORIOKA: domestic SAVING and INVESTMENT move together"
 
@@ -400,7 +400,7 @@ N093 · One minute more, with eyes closed. What links the markets, and what come
 
 > 1 M: LINKED MARKETS: money, debt, credit, equity, forex → LINKS: participants, benchmarks, arbitrage, payment systems → DRIVERS: deregulation, technology, investors → BENEFITS: transmission, cheaper capital, price discovery → COSTS: contagion, volatility, impossible trinity 2 of 3 → DIFFERENT: laws, taxes, costs → LEVELS: horizontal, vertical, global; covered parity uses a forward · H: 14 s
 
-N094 · The same participants, the same benchmarks, arbitrage and payment systems. It brings faster transmission, and it also brings contagion.
+N094 · The same participants, the same benchmarks, money chasing higher returns, and shared payment systems. It brings faster transmission, and it also brings contagion.
 
 > 1 C: "LINKS → TRANSMISSION and CONTAGION"
 

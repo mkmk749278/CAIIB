@@ -67,6 +67,7 @@ The balance method. || BALANCE method
 ## What it proves, and what it hides
 Suppose both sides agree. Is every entry right? Thenmozhi says yes. Ponnusamy smiles and closes his pen. || Both sides agree → every entry right?
 Take a bill that nobody ever entered. No debit, and no credit. Both sides are short by the same amount, and the list agrees. This is a complete omission. || Bill never entered: no Dr, no Cr → STILL AGREES (complete omission)
+Whoever finds it writes the missing entry now, in the journal. || correction: write the MISSING ENTRY in the JOURNAL
 Or a cupboard was bought, and somebody debited purchases in place of furniture. The amount stands on the debit side, only on the wrong page. The list agrees. This breaks a principle. || Cupboard in PURCHASES, not FURNITURE → STILL AGREES (error of principle)
 Or two mistakes of equal size cancel each other. One side too much by a hundred here, too little by a hundred there. The paper calls them compensating errors. || Two mistakes cancel → STILL AGREES (compensating errors)
 Or the amount went to the wrong person's account, but on the right side. It still agrees, even though it is a posting error. || Wrong PERSON, right side → STILL AGREES

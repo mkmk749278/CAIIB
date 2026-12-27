@@ -28,7 +28,7 @@ N004 · Today we cover the law behind it, the yearly limit for each person, what
 
 ## From FERA to FEMA
 
-N005 · When India became free, dollars were so rare that every one was counted. In nineteen forty-seven came a law to guard them, the Foreign Exchange Regulation Act.
+N005 · When India became free, dollars were so rare that every one was counted. In nineteen forty-seven came a law to guard them, the Foreign Exchange Regulation Act, or FERA.
 
 > 1 C: "FERA, 1947: to CONSERVE scarce foreign exchange"
 
@@ -102,7 +102,7 @@ N022 · Capital account payments are the other way round. They are restricted, u
 
 > 1 C: "CAPITAL: RESTRICTED unless permitted"
 
-N023 · Mr Bakshi imports a kiln from Italy and pays through his bank, for example using a bank payment promise called a letter of credit. That is a current account payment.
+N023 · Mr Bakshi imports a kiln from Italy and pays through his bank, for example using a bank payment promise called a letter of credit; because it is trade in goods rather than an asset held abroad, that is a current account payment.
 
 > 1 C: "IMPORT of goods: current account · pay by LETTER OF CREDIT through an authorised bank"
 
@@ -206,7 +206,7 @@ N047 · Who investigates such a case? The Directorate of Enforcement, the ED.
 
 > 1 C: "INVESTIGATES: DIRECTORATE OF ENFORCEMENT (ED), section 36"
 
-N048 · The case is then decided by an officer who is called the adjudicating authority.
+N048 · The case is then heard and decided by an officer called the adjudicating authority.
 
 > 1 C: "DECIDES: ADJUDICATING AUTHORITY"
 
@@ -268,7 +268,7 @@ N062 · He can choose the settlement day: cash for today, tom for tomorrow, spot
 
 > 1 C: "CASH · TOM · SPOT · FORWARD up to 13 MONTHS"
 
-N063 · What he cannot get there is a future. Futures are only on an exchange.
+N063 · What he cannot get there is a currency future, standardised contracts like futures are traded only on a stock exchange.
 
 > 1 C: "NOT available: FUTURES"
 
@@ -276,7 +276,7 @@ N064 · One single deal may be up to five million dollars.
 
 > 1 C: "One deal: up to USD 5 MILLION"
 
-N065 · But there is no limit on how many deals he makes in a day. The options often invent one.
+N065 · But there is no limit on how many deals he makes in a day, even though exam options often invent one to trick you.
 
 > 1 C: "NO limit on the NUMBER of deals a day"
 

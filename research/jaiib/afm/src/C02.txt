@@ -9,7 +9,7 @@
 ## Opening
 Sit down, Sankari, and put the letter from Chennai on the table. Ten times as many jars. Before you say yes, you have to decide four things. || JAIIB Accounting & Financial Management for Bankers · Module C · May / June 2027 · Rules as on 31 December 2026
 Buy a machine or not? Whose money? What do you do with the profit? And is there enough cash in the drawer until Chennai pays? || INVEST · FINANCE · DIVIDEND · LIQUIDITY
-Every firm in the world has these four, the pickle workshop and the cement company. In the large one a chief financial officer sits on them, with a treasurer for the money and a controller for the accounts. || large firm: CHIEF FINANCIAL OFFICER (CFO) → TREASURER (money) · CONTROLLER (accounts)
+Every firm in the world has these four, the pickle workshop and the cement company. In a large company, a chief financial officer oversees all four, with a treasurer for the money and a controller for the accounts. || large firm: CHIEF FINANCIAL OFFICER (CFO) → TREASURER (money) · CONTROLLER (accounts)
 ## The four decisions
 First the machine. It costs five lakh and works for eight years. Which assets do we buy? This is the investment decision. || 1. INVESTMENT decision: which assets, which projects?
 For long-term things it has a name of its own, capital budgeting. || long-term assets = CAPITAL BUDGETING
@@ -36,9 +36,9 @@ And I can give you a higher profit this year, says Arul. Do not repair the boile
 Marimuthu is silent. That is the weakness of profit. It looks at a short time, it does not see the risk, and it does not ask when the money comes. || weakness: SHORT term · ignores RISK · ignores TIMING
 So the better aim is wealth. What is the whole business worth, with all the money that it will still bring in? For a company you can read it in the price of the share. || aim 2: WEALTH MAXIMISATION = present value of future cash flows = SHARE PRICE
 It looks far, it counts the risk, and it counts the time. || LONG term · RISK · TIME VALUE
-If the paper asks for the aims of financial management, you name both. If it asks for the better one, which? || the BETTER aim? || 7
+If the paper asks for the aims of financial management, you name both. If it asks for the better one, which one do you pick? || the BETTER aim? || 7
 Wealth maximisation. || WEALTH MAXIMISATION
-And what belongs to a finance manager's work? Good use of the money, sound investments, the right capital structure, and the returns to the authorities on time. || FINANCE MANAGER: use of funds · sound investment · capital structure · regulatory returns on time
+And what belongs to a finance manager's work? Good use of the money, sound investments, the right capital structure, and filing statutory returns with the authorities on time. || FINANCE MANAGER: use of funds · sound investment · capital structure · regulatory returns on time
 Is it also his work that everybody comes to the factory each morning? || high ATTENDANCE of workers: a function of finance? || 6
 No. || NO: HR
 ## Three rules of the trade
@@ -48,7 +48,7 @@ The second. Count only what changes because of your decision. || rule 2: INCREME
 Sankari has already paid eight thousand for a study of the market. Must she count it, when she decides about the machine? || Rs 8,000 already spent on a STUDY: count it? || 8
 No. It is gone, whatever she does. A sunk cost. || NO: SUNK COST
 But if she could rent out the shed where the machine will stand, she loses that rent. This she must count. Opportunity cost. || lost RENT of the shed: COUNT: OPPORTUNITY COST
-The third. Profit is an opinion, cash is a fact. You cannot pay the garlic with depreciation. || rule 3: CASH FLOW, not accounting profit
+The third. Profit is an opinion, cash is a fact. You cannot pay for the garlic with depreciation. || rule 3: CASH FLOW, not accounting profit
 But depreciation makes the tax smaller, and so it saves cash after all. || DEPRECIATION: no cash out, but it SAVES TAX
 Which one is worth more, a thousand rupees today or a thousand in one year? || Rs 1,000 TODAY or in 1 YEAR: worth more? || 6
 Today's. || TODAY
@@ -69,7 +69,7 @@ What hits everybody, inflation, interest rates, a recession, is systematic risk.
 Against the first one there is a simple medicine. Do not put everything into one jar. Diversification. || DIVERSIFICATION removes UNSYSTEMATIC risk
 Does it help against the second one too? || diversification against SYSTEMATIC risk? || 6
 No. || NO
-Four clever people have built theories out of this, and the paper asks who said what. Markowitz said, mix things that do not all fall at the same time, and your risk sinks. Portfolio theory. || MARKOWITZ: MODERN PORTFOLIO THEORY: mix assets with LOW CORRELATION
+Four famous theories grew out of this, and the paper asks what each one says. Markowitz said, mix things that do not all fall at the same time, and your risk comes down. Portfolio theory. || MARKOWITZ: MODERN PORTFOLIO THEORY: mix assets with LOW CORRELATION
 Then came a formula. The market moves by one, and how much does my share move? This number is called beta. || BETA: how strongly a share moves with the market (systematic risk)
 The return that I may expect is the safe rate, plus beta times what the market pays above the safe rate. The capital asset pricing model. || CAPM: RISK-FREE + BETA × (MARKET − RISK-FREE)
 Let us do it once. The safe rate is seven, the market brings twelve, beta is one point two. What may you expect? || risk-free 7% · market 12% · beta 1.2: expected return? || 12
@@ -83,7 +83,7 @@ The semi-strong form. || SEMI-STRONG
 Now let us test you at a harbour, where the boats come in at five. At Valliyar Bank in Colachel, Mercy talks with fishermen, and Ansar writes. || Valliyar Bank, Colachel
 A boat owner wants to buy an ice machine for ten years with a loan for six months. || ICE MACHINE for 10 years · loan for 6 MONTHS
 Is that sensible? || Sensible? || 7
-No. A long-lived thing needs long money. || NO: long asset ← long money
+No. A long-term asset needs long-term money. || NO: long asset ← long money
 He owns five boats in five harbours, so a storm in Colachel does not ruin him. What is this called? || 5 boats in 5 harbours: called? || 6
 Diversification. || DIVERSIFICATION
 But diesel becomes more expensive for all boats in India. Which kind of risk is it? || DIESEL price up for everybody: which risk? || 6

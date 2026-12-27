@@ -26,7 +26,7 @@ Business risk. || BUSINESS RISK
 It starts when Nisar asks for it and signs an agreement. || 1. REQUEST and AGREEMENT
 The agency chooses a team, and the team collects papers. || 2. TEAM · 3. INFORMATION
 It visits the factory and talks to the management. || 4. SITE VISIT and MANAGEMENT MEETING
-It works everything through, and writes a report for the rating committee. || 5. ANALYSIS · 6. REPORT to the RATING COMMITTEE
+The analyst team studies everything thoroughly and writes a report for the rating committee. || 5. ANALYSIS · 6. REPORT to the RATING COMMITTEE
 And only this committee gives the letters. Not the man who visited him, and never the man who sold him the contract. || 7. The RATING COMMITTEE decides, nobody else
 Then Nisar is told. If he has new facts, he may ask them to look again. || 8. Told to the company, which may APPEAL
 And then it is published, and the watching begins. || 9. PUBLISHED + SURVEILLANCE
@@ -45,7 +45,7 @@ And D means default. He has not paid. || D: DEFAULT
 So there are three broad grades. Investment, non-investment, and default. || 3 GRADES: INVESTMENT (AAA to BBB) · NON-INVESTMENT (BB to C) · DEFAULT (D)
 A plus or a minus shows a little higher or lower on the same rung. || + and −: small steps, from AA to C
 For debts of up to one year there is a shorter ladder. A one is the best, then two, three, four, and D. || SHORT-TERM, up to 1 year: A1 · A2 · A3 · A4 · D
-So A one is no long-term letter. And here there is only plus, never minus. || A1 = SHORT-TERM only · only "+"
+So A one is not a long-term rating. And on this short-term scale, you only get a plus, never a minus. || A1 = SHORT-TERM only · only "+"
 Two endings in brackets. S-O is for structured finance, where many loans were tied into one packet. || (SO): STRUCTURED finance
 And C-E means that somebody else guarantees the payment. || (CE): CREDIT ENHANCEMENT, a guarantee from outside
 Which is the lowest letter of investment grade? || Lowest investment grade? || 6
@@ -59,7 +59,7 @@ Double A. || AA
 Moderate safety, or moderate risk of default. Which one is double B? || BB: moderate safety, or moderate risk of default? || 7
 Moderate risk of default. || MODERATE RISK
 ## Where is it going?
-A letter is a photo. But where does the person in the photo walk to? For that there are two more words. || OUTLOOK ↔ WATCH
+A rating is like a photograph of today. To show where the company is heading next, agencies use two more terms. || OUTLOOK ↔ WATCH
 The outlook looks one or two years ahead. Positive, stable or negative. || RATING OUTLOOK: 1 to 2 years · POSITIVE · STABLE · NEGATIVE
 It does not promise a change. It shows only the direction. || A direction, NOT a promise
 The watch is a bell. Something has just happened, a merger or a court order, and within about ninety days they will decide. || RATING WATCH: an EVENT · decision in about 90 days
@@ -69,13 +69,13 @@ Watch. || RATING WATCH
 Which one looks one or two years ahead? || 1 to 2 years ahead: which? || 6
 The outlook. || OUTLOOK
 ## Rules and fees
-SEBI wants that an agency is strong and clean. It needs a net worth of twenty-five crore. Old books say five. || NET WORTH: Rs 25 CRORE (old: Rs 5 crore)
+SEBI requires every rating agency to be strong and clean. It needs a net worth of twenty-five crore, though old books still say five. || NET WORTH: Rs 25 CRORE (old: Rs 5 crore)
 The promoter, that is the founder behind it, must hold at least twenty-six per cent. || PROMOTER: at least 26%
 And an agency cannot simply take a rating away while the bond is still running. || NO withdrawal while the bond is outstanding
 The records are kept for five years after the bond is repaid. || RECORDS: 5 YEARS after maturity
 And who pays for all this? Not Mr Lakhera. Nisar pays, the company that is rated. || ISSUER PAYS
 First a fee that depends on the size of the issue. Then every year a smaller one for watching. || INITIAL FEE (by issue size) + yearly SURVEILLANCE FEE
-You feel the danger at once. Who pays, wants good letters. So the people who rate may not talk about money with him. || DANGER: conflict of interest → analysts may NOT discuss FEES
+You can see the danger at once. Whoever pays naturally wants a good rating. So the analysts who rate the bond are not allowed to discuss fees with the company. || DANGER: conflict of interest → analysts may NOT discuss FEES
 And the agency must show on its website how many of its good letters later defaulted. || Must publish DEFAULT RATES and fees
 How much net worth does an agency need? || Agency: net worth? || 6
 Twenty-five crore. || Rs 25 CRORE
@@ -86,7 +86,7 @@ No. || NO
 ## Chandrapur, Pranhita Commercial Bank
 Now let us read four real looking lines. In Chandrapur, Mangala has a list of bonds at Pranhita Commercial Bank, and Sudhir may buy only investment grade. || Pranhita Commercial Bank, Chandrapur · only investment grade
 A cement company, triple B minus. May he buy? || BBB−: allowed? || 7
-Yes, just so. || YES: still investment grade
+Yes, it just makes the cut. || YES: still investment grade
 A sugar mill, double B plus. May he? || BB+: allowed? || 6
 No. || NO
 A power company earns ninety crore of cash and must pay sixty this year. What is its debt service coverage ratio? || 90 ÷ 60 = ? || 10

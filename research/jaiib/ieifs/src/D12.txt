@@ -12,7 +12,7 @@ The university in Leeds wants forty thousand dollars for her son's fees. I asked
 She may. She does not have to ask the Reserve Bank, only her own bank. And for the price there is now a screen that shows her what the market pays. || YES · through her bank · price: FX-RETAIL
 Today we cover the law behind it, the yearly limit for each person, what happens when somebody breaks the law, and that screen. || 1. FEMA 2. Two accounts 3. The limit, LRS 4. When the law is broken 5. FX-Retail
 ## From FERA to FEMA
-When India became free, dollars were so rare that every one was counted. In nineteen forty-seven came a law to guard them, the Foreign Exchange Regulation Act. || FERA, 1947: to CONSERVE scarce foreign exchange
+When India became free, dollars were so rare that every one was counted. In nineteen forty-seven came a law to guard them, the Foreign Exchange Regulation Act, or FERA. || FERA, 1947: to CONSERVE scarce foreign exchange
 In seventy-three it became even stricter. Anyone who broke it was treated as a criminal. || FERA, 1973: strict, CRIMINAL law
 Then the country opened up. The new law is the Foreign Exchange Management Act of nineteen ninety-nine, FEMA. It has been in force since the first of June, two thousand. || FEMA = FOREIGN EXCHANGE MANAGEMENT ACT, 1999 · in force 1 JUNE 2000
 One word changed in the name, regulation became management. And the aim changed too. It wants to make trade easy. || REGULATION → MANAGEMENT: to FACILITATE trade and payments
@@ -31,7 +31,7 @@ The law says it like this. A capital account transaction changes what you own or
 And everything else is current. || CURRENT: everything else, section 2(j)
 Now the rule that is asked. Current account payments are free, unless something is forbidden. || CURRENT: FREE unless restricted, section 5
 Capital account payments are the other way round. They are restricted, unless they are allowed. || CAPITAL: RESTRICTED unless permitted
-Mr Bakshi imports a kiln from Italy and pays through his bank, for example using a bank payment promise called a letter of credit. That is a current account payment. || IMPORT of goods: current account · pay by LETTER OF CREDIT through an authorised bank
+Mr Bakshi imports a kiln from Italy and pays through his bank, for example using a bank payment promise called a letter of credit; because it is trade in goods rather than an asset held abroad, that is a current account payment. || IMPORT of goods: current account · pay by LETTER OF CREDIT through an authorised bank
 A tourist pays for a hotel in Rome. Current or capital? || Hotel in Rome: current or capital? || 6
 Current. || CURRENT
 A man in Itarsi buys shares of an American company. Current or capital? || US shares: current or capital? || 6
@@ -58,7 +58,7 @@ If the amount is known, the penalty is up to three times that amount. || Up to 3
 If the amount cannot be counted, it is up to two lakh rupees. || Amount not known: up to Rs 2 LAKH
 And if he goes on breaking it, up to five thousand rupees more for every day. || Continuing: up to Rs 5,000 a DAY
 Who investigates such a case? The Directorate of Enforcement, the ED. || INVESTIGATES: DIRECTORATE OF ENFORCEMENT (ED), section 36
-The case is then decided by an officer who is called the adjudicating authority. || DECIDES: ADJUDICATING AUTHORITY
+The case is then heard and decided by an officer called the adjudicating authority. || DECIDES: ADJUDICATING AUTHORITY
 If you do not agree, you can appeal. If a junior officer decides the case, your appeal goes to the Special Director for appeals. || APPEAL 1: SPECIAL DIRECTOR (APPEALS), section 17
 Above that is the Appellate Tribunal. It hears appeals against the Special Director, and also against the senior officers directly. || APPEAL 2: APPELLATE TRIBUNAL
 So the ladder has three steps. The officer, the Special Director, the tribunal. || ADJUDICATING AUTHORITY → SPECIAL DIRECTOR → TRIBUNAL
@@ -74,9 +74,9 @@ Since August twenty nineteen there is a platform for them, FX-Retail. || FX-RETA
 The Clearing Corporation of India, CCIL, runs it. More than fifty past questions are about this platform. || Run by CCIL, CLEARING CORPORATION OF INDIA
 The customer sees the market price of the dollar in rupees and can place an order himself. He needs no licence, but his bank must approve him first. || Any BANK CUSTOMER · approval by his RELATIONSHIP BANK · no licence needed
 He can choose the settlement day: cash for today, tom for tomorrow, spot for two working days later, and also a forward for up to thirteen months. || CASH · TOM · SPOT · FORWARD up to 13 MONTHS
-What he cannot get there is a future. Futures are only on an exchange. || NOT available: FUTURES
+What he cannot get there is a currency future, standardised contracts like futures are traded only on a stock exchange. || NOT available: FUTURES
 One single deal may be up to five million dollars. || One deal: up to USD 5 MILLION
-But there is no limit on how many deals he makes in a day. The options often invent one. || NO limit on the NUMBER of deals a day
+But there is no limit on how many deals he makes in a day, even though exam options often invent one to trick you. || NO limit on the NUMBER of deals a day
 And the charge? Nothing up to fifty thousand dollars a day. Above that, it is a tiny fee of zero point zero zero zero four per cent. || CHARGE: ZERO up to USD 50,000 a day · above: 0.0004%
 Since October twenty twenty-five it is also connected with the Bharat Connect payment network, so people can reach it from a payment app. || Linked with BHARAT CONNECT, October 2025
 Dr Bhavna buys forty thousand dollars there today. What does the platform charge her? || 40,000 dollars on FX-Retail: charge? || 7

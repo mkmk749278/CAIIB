@@ -8,13 +8,13 @@
 ===
 ## Opening
 Move the bench a little, a branch of the neem is loose. So, Nagma, open your purse. || JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026
-Four hundred and thirty-six rupees, and twenty rupees. Together four hundred and fifty-six for one year, and four are left over. || Rs 436 + Rs 20 = Rs 456 a year
+Four hundred and thirty-six rupees, and twenty rupees. Together four hundred and fifty-six for one year, leaving four rupees out of four hundred and sixty. || Rs 436 + Rs 20 = Rs 456 a year
 For that Asif gets a life cover and an accident cover, two lakh each. || LIFE cover Rs 2 lakh · ACCIDENT cover Rs 2 lakh
 These two schemes bring more questions than all the rest of insurance. So we learn them so well that nobody can trick us. Then come two other schemes, the bank as a seller, and the ombudsman. || 1. The life scheme 2. The accident scheme 3. Health and crops 4. The bank as seller 5. The ombudsman
 ## The life scheme
 Its name is Pradhan Mantri Jeevan Jyoti Bima Yojana. Jeevan is life. || PRADHAN MANTRI JEEVAN JYOTI BIMA YOJANA (PMJJBY)
 It pays two lakh when the member dies. From illness, from old age, from an accident, the cause does not matter. || Rs 2 LAKH on death from ANY cause
-It costs four hundred and thirty-six rupees a year, and the bank takes them from the account. Before it was three hundred and thirty. || PREMIUM: Rs 436 a year, auto-debit (old: Rs 330)
+It costs four hundred and thirty-six rupees a year, and the bank debits it automatically from the account. Before it was three hundred and thirty. || PREMIUM: Rs 436 a year, auto-debit (old: Rs 330)
 You can join from eighteen to fifty. If you are in, you can stay until fifty-five. || JOIN: 18 to 50 · STAY: up to 55
 The year runs from the first of June to the thirty-first of May. || YEAR: 1 JUNE to 31 MAY
 There is a small wait. In the first thirty days it does not pay, except for an accident. || First 30 DAYS: only accidental death (old: 45 days)
@@ -34,7 +34,7 @@ It pays two lakh if an accident kills him, or if he can never work again. That i
 If he loses one hand, or one eye, that is a permanent partial disability. Then it pays one lakh. || Rs 1 LAKH: permanent PARTIAL disability
 You can join from eighteen to seventy. || AGE: 18 to 70
 Suicide is not covered here. Murder is. || SUICIDE: not covered · MURDER: covered
-Both schemes began on the ninth of May twenty fifteen. And both need an account at a bank or a post office. || BOTH: since 9 MAY 2015 · bank or post office ACCOUNT
+Both schemes began on the ninth of May twenty fifteen, and in both the year starts on the first of June. And both need an account at a bank or a post office. || BOTH: since 9 MAY 2015 · bank or post office ACCOUNT
 Even an Indian abroad may join, if he has his account here. || NRI with an account in India: allowed
 And what is it worth to remember side by side? Life, fifty, four thirty-six. Accident, seventy, twenty. || LIFE: 50 · Rs 436 ↔ ACCIDENT: 70 · Rs 20
 What does the accident scheme pay if somebody loses one eye? || PMSBY: loss of one eye? || 7
@@ -46,7 +46,7 @@ Twenty rupees. || Rs 20
 A man of sixty wants to join. Which of the two can he take? || Age 60: which scheme? || 7
 The accident scheme only. || PMSBY only
 ## Health and crops
-Nagma's mother is seventy-two. For her there is Ayushman Bharat, P-M JAY. The hospital costs nothing, up to five lakh for a family in a year. || AYUSHMAN BHARAT, PRADHAN MANTRI JAN AROGYA YOJANA (PM-JAY): Rs 5 LAKH per FAMILY per year
+Now let us look at two other government insurance schemes. Nagma's mother is seventy-two. For her there is Ayushman Bharat, P-M JAY. The hospital costs nothing, up to five lakh for a family in a year. || AYUSHMAN BHARAT, PRADHAN MANTRI JAN AROGYA YOJANA (PM-JAY): Rs 5 LAKH per FAMILY per year
 It is for poor families, and for everybody from seventy on. Old illnesses are covered from the first day. || Poor families + everyone aged 70 and above
 And for the fields there is Pradhan Mantri Fasal Bima Yojana. The farmer pays only a small part. || PRADHAN MANTRI FASAL BIMA YOJANA (PMFBY): crop insurance
 For crops of the rainy season, kharif, two per cent of the sum insured. For winter crops, rabi, one and a half. For fruit, vegetables and commercial crops, five. || KHARIF 2% · RABI 1.5% · COMMERCIAL and HORTICULTURE 5%
@@ -56,16 +56,16 @@ Five lakh. || Rs 5 LAKH
 How much does a farmer pay at most for a rabi crop? || PMFBY, rabi: at most? || 6
 One and a half per cent. || 1.5%
 ## The bank as a seller
-Our bank stands here with a table and sells policies of an insurance company. This is bancassurance. || BANCASSURANCE: a bank sells the policies of an insurer
-The word and the idea come from France, from the eighties. || Origin: FRANCE, 1980s
+Now let us look at the bank as an insurance seller. Our bank stands here with a table and sells policies of an insurance company. This is bancassurance. || BANCASSURANCE: a bank sells the policies of an insurer
+The word and the idea come from France, from the nineteen eighties. || Origin: FRANCE, 1980s
 The bank only sells. It gets a fee, and it carries no risk. || CORPORATE AGENT: fee, NO risk
-And it must not press anybody. No loan may depend on a policy. Buying is voluntary, and that must stand in every advertisement. || VOLUNTARY · NO linking with a loan
+And it must not press anybody. No loan may depend on a policy. Buying is voluntary, and that must be stated in every advertisement. || VOLUNTARY · NO linking with a loan
 And our own staff may not take a gift from the insurance company. No money, no trip to Goa. || STAFF: no cash or gifts from the insurer
 If a bank wants its own insurance company, it needs a net worth of one thousand crore. And after paying for it, five hundred must still be there. || OWN INSURANCE COMPANY: net worth Rs 1,000 CRORE · at least Rs 500 crore left after investing
 Between the bank and this company there must be arm's length. They deal like two strangers, at fair prices. || ARM'S LENGTH: deal like strangers, at fair terms
 From which country does bancassurance come? || Bancassurance: from which country? || 6
 From France. || FRANCE
-Which net worth does a bank need for its own insurance company? || Own insurance company: net worth? || 7
+What net worth does a bank need for its own insurance company? || Own insurance company: net worth? || 7
 One thousand crore. || Rs 1,000 CRORE
 Your loan is passed if you buy this policy. May the bank say that? || "Loan only with this policy": allowed? || 6
 No. || NO
@@ -100,7 +100,7 @@ The queue is short now, so five quick ones. First. Under the accident scheme, a 
 False, it is one lakh. || FALSE: Rs 1 LAKH
 Second. On which date do both schemes start their year? || 2. Year starts on? || 6
 On the first of June. || 1 JUNE
-Third. How long has the ombudsman for an award? || 3. Award within? || 6
+Third. How long does the ombudsman have to pass an award? || 3. Award within? || 6
 Three months. || 3 MONTHS
 Fourth. What is it called when a bank sells insurance for a company? || 4. Bank sells insurance: called? || 6
 Bancassurance. || BANCASSURANCE

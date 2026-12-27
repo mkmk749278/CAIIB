@@ -18,7 +18,7 @@ N002 · Buy a machine or not? Whose money? What do you do with the profit? And i
 
 > 1 C: "INVEST · FINANCE · DIVIDEND · LIQUIDITY"
 
-N003 · Every firm in the world has these four, the pickle workshop and the cement company. In the large one a chief financial officer sits on them, with a treasurer for the money and a controller for the accounts.
+N003 · Every firm in the world has these four, the pickle workshop and the cement company. In a large company, a chief financial officer oversees all four, with a treasurer for the money and a controller for the accounts.
 
 > 1 C: "large firm: CHIEF FINANCIAL OFFICER (CFO) → TREASURER (money) · CONTROLLER (accounts)"
 
@@ -120,7 +120,7 @@ N026 · It looks far, it counts the risk, and it counts the time.
 
 > 1 C: "LONG term · RISK · TIME VALUE"
 
-N027 · If the paper asks for the aims of financial management, you name both. If it asks for the better one, which?
+N027 · If the paper asks for the aims of financial management, you name both. If it asks for the better one, which one do you pick?
 
 > 1 C: "the BETTER aim?" · H: 7 s
 
@@ -128,7 +128,7 @@ N028 · Wealth maximisation.
 
 > 1 C: "WEALTH MAXIMISATION"
 
-N029 · And what belongs to a finance manager's work? Good use of the money, sound investments, the right capital structure, and the returns to the authorities on time.
+N029 · And what belongs to a finance manager's work? Good use of the money, sound investments, the right capital structure, and filing statutory returns with the authorities on time.
 
 > 1 C: "FINANCE MANAGER: use of funds · sound investment · capital structure · regulatory returns on time"
 
@@ -166,7 +166,7 @@ N037 · But if she could rent out the shed where the machine will stand, she los
 
 > 1 C: "lost RENT of the shed: COUNT: OPPORTUNITY COST"
 
-N038 · The third. Profit is an opinion, cash is a fact. You cannot pay the garlic with depreciation.
+N038 · The third. Profit is an opinion, cash is a fact. You cannot pay for the garlic with depreciation.
 
 > 1 C: "rule 3: CASH FLOW, not accounting profit"
 
@@ -246,7 +246,7 @@ N056 · No.
 
 > 1 C: "NO"
 
-N057 · Four clever people have built theories out of this, and the paper asks who said what. Markowitz said, mix things that do not all fall at the same time, and your risk sinks. Portfolio theory.
+N057 · Four famous theories grew out of this, and the paper asks what each one says. Markowitz said, mix things that do not all fall at the same time, and your risk comes down. Portfolio theory.
 
 > 1 C: "MARKOWITZ: MODERN PORTFOLIO THEORY: mix assets with LOW CORRELATION"
 
@@ -300,7 +300,7 @@ N069 · Is that sensible?
 
 > 1 C: "Sensible?" · H: 7 s
 
-N070 · No. A long-lived thing needs long money.
+N070 · No. A long-term asset needs long-term money.
 
 > 1 C: "NO: long asset ← long money"
 

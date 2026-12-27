@@ -18,7 +18,7 @@ N002 · It is nine in the evening. Sankari sold a lot, and she does not know any
 
 > 1 C: "Cash, cheques, tickets: all in one tin"
 
-N003 · We give her one book tonight, the cash book. I said that it is two books at the same time, and you will see why. Then we see one deal that stands on both sides of it. And at the end we put the small money into a tin of its own.
+N003 · We give her one book tonight, the cash book. It works as two books at the same time, and you will see why. Then we see one deal that stands on both sides of it. And at the end we put the small money into a tin of its own.
 
 > 1 C: "1. CASH BOOK 2. CONTRA ENTRY 3. PETTY CASH"
 
@@ -44,7 +44,7 @@ N008 · A double-column cash book has two columns: usually cash and bank, or cas
 
 > 1 C: "DOUBLE column: CASH + BANK (or CASH + DISCOUNT)"
 
-N009 · With three, cash, bank and discount. A column for purchases does not exist in it.
+N009 · With three, cash, bank and discount. There is never a column for purchases in a cash book.
 
 > 1 C: "TRIPLE column: CASH + BANK + DISCOUNT · NO purchase column"
 
@@ -124,7 +124,7 @@ N027 · The two cheques have crossed lines on them. Such a cheque can only go th
 
 > 1 C: "CROSSED CHEQUE received → BANK column, receipts side"
 
-N028 · Tomorrow morning Sankari takes six thousand from the tin and brings it to us. Now look what happens in her book. The cash goes out, the bank gets more.
+N028 · Tomorrow morning Sankari takes six thousand from the tin and brings it to us. Now look what happens in her book. Cash goes out of the tin, and the bank balance goes up.
 
 > 1 C: "Rs 6,000 from the tin to the bank: cash OUT, bank IN"
 
@@ -248,7 +248,7 @@ N057 · No, drawings.
 
 > 1 C: "NO: DRAWINGS"
 
-N058 · And just to revise last class, shells that were broken go back to the seller. In which book do they stand?
+N058 · And just to revise last class, shells that were broken go back to the seller. Which book do they go into?
 
 > 1 C: "Goods returned to the seller: which book?" · H: 8 s
 
@@ -316,7 +316,7 @@ N073 · When money moves between the cash box and the bank account in the same t
 
 > 1 C: "CASH and BANK both move"
 
-N074 · Sankari wants to learn more. Tomorrow it will rain, and nobody will come to buy, she says. Bring your journal, and I tell you every deal of this month.
+N074 · Sankari wants to learn more. Tomorrow it will rain, and nobody will come to buy, she says. Bring your journal, and I will tell you every deal of this month.
 
 > 1 C: "Tomorrow: every deal of the month, one by one"
 

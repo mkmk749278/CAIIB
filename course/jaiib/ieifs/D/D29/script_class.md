@@ -56,7 +56,7 @@ N011 · That is not bad. The machine simply knows nothing about him.
 
 > 1 C: "Not bad, only unknown"
 
-N012 · From which number to which goes the score?
+N012 · What is the range of the credit score?
 
 > 1 C: "Score: from … to …?" · H: 6 s
 
@@ -82,7 +82,7 @@ N017 · Whether he paid in time.
 
 ## Who keeps it?
 
-N018 · In ninety-nine a group under Siddiqui said, banks must tell each other who does not pay.
+N018 · In nineteen ninety-nine, a working group under Siddiqui said banks must share information on borrowers who default.
 
 > 1 C: "SIDDIQUI WORKING GROUP, 1999"
 
@@ -98,7 +98,7 @@ N021 · Learn these four, for more than forty past questions ask which name does
 
 > 1 C: "Asked again and again: which one is NOT among them?"
 
-N022 · ICRA does not belong, it rates bonds. CRISIL and CARE neither. And SEBI is a regulator.
+N022 · ICRA does not belong because it rates bonds, and neither do CRISIL or CARE. SEBI is a regulator.
 
 > 1 C: "NOT: ICRA · CRISIL · CARE (rating agencies) · SEBI (regulator)"
 
@@ -206,7 +206,7 @@ N047 · And there it is. A card fee that he never owed, and beside it the word, 
 
 > 1 C: "Entry: "SETTLED""
 
-N048 · Settled means, he could not pay, and the bank gave up a part. That hurts for years. But he had only a quarrel about the bill. That must be written as disputed.
+N048 · Settled means, he could not pay, and the bank gave up a part. That hurts for years. But he only had a disagreement over the bill. That must be marked as disputed.
 
 > 1 C: "SETTLED: bank gave up a part · DISPUTED: a quarrel about the bill"
 
@@ -264,7 +264,7 @@ N061 · For the rating Nisar pays. For the score Asif pays nothing.
 
 > 1 C: "ISSUER PAYS ↔ borrower pays nothing"
 
-N062 · And the rating hangs on every wall. The score is secret between him and those who lend.
+N062 · And the rating is public for everyone to see. The score is confidential between him and the lenders.
 
 > 1 C: "PUBLIC ↔ CONFIDENTIAL"
 

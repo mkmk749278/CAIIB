@@ -32,7 +32,7 @@ N005 · On her wall hangs the certificate. It is from SEBI, under the Merchant B
 
 > 1 C: "SEBI (MERCHANT BANKERS) REGULATIONS, 1992, amended from 3 JANUARY 2026"
 
-N006 · It has no last day. It is valid until SEBI suspends or cancels it. In the old times it had to be renewed.
+N006 · It has no expiry date. It stays valid until SEBI suspends or cancels it. Earlier, it had to be renewed.
 
 > 1 C: "VALID until suspended or cancelled · OLD: renewed every few years"
 
@@ -86,7 +86,7 @@ N018 · With equity.
 
 ## What she must never do
 
-N019 · Nisar asks, why does it take so long? Can you not give it to some office that writes quickly?
+N019 · Nisar asks, why does it take so long? Can you not outsource it to an outside agency that writes faster?
 
 > 1 C: "Give the work outside?"
 
@@ -194,7 +194,7 @@ N044 · Now let us look at her compliance rules. How long must she keep her book
 
 > 1 C: "RECORDS: 8 FINANCIAL YEARS (old: 5)"
 
-N045 · And if an investor complains, he must be helped within twenty-one days. Before it was a month.
+N045 · And if an investor complains, the complaint must be resolved within twenty-one days. Earlier, it was a month.
 
 > 1 C: "COMPLAINT: within 21 CALENDAR DAYS (old: 30 days)"
 
@@ -210,7 +210,7 @@ N048 · You may find a sentence that says, only once a year and audited. This is
 
 > 1 C: "TRAP: "only yearly, audited""
 
-N049 · One old number belongs to debentures. A trustee is somebody who watches for the lenders. The old rule said, he is needed if the debenture runs longer than eighteen months.
+N049 · One old number belongs to debentures. A trustee is someone who protects the interests of the debenture holders. The old rule said a trustee was needed only if the debenture ran longer than eighteen months.
 
 > 1 C: "DEBENTURE TRUSTEE · OLD: if longer than 18 MONTHS"
 
@@ -374,7 +374,7 @@ N087 · Twenty times, eight years, twenty-one days.
 
 > 1 C: "20 TIMES · 8 YEARS · 21 DAYS"
 
-N088 · And what may she never give to somebody else?
+N088 · And which two duties may she never outsource to someone else?
 
 > 1 C: "Never outsource?" · H: 8 s
 

@@ -214,11 +214,11 @@ N049 · We must keep a part of our deposits with the Reserve Bank and in bonds. 
 
 > 1 C: "CRR, SLR: only COMMERCIAL banks"
 
-N050 · And our danger is that a loan is not repaid. Their danger is a false word in a prospectus.
+N050 · And our main risk is that a loan is not repaid. Their main risk is a false statement in a prospectus.
 
 > 1 C: "Risk: BAD LOANS ↔ bad DUE DILIGENCE, lost name"
 
-N051 · In short, we are asset-oriented, and they are management-oriented.
+N051 · In short, exam books say we are asset-oriented, focused on loans, while they are management-oriented, focused on managing issues and advice.
 
 > 1 C: "ASSET-ORIENTED ↔ MANAGEMENT-ORIENTED"
 
@@ -276,7 +276,7 @@ N064 · How much capital do they need? Category one, a net worth of fifty crore.
 
 > 1 C: "NET WORTH: Category I Rs 50 CRORE · Category II Rs 10 CRORE"
 
-N065 · A part of it must be quickly at hand. This is the liquid net worth, and it is a quarter each time. Twelve and a half crore, and two and a half.
+N065 · A part of it must be readily available as liquid net worth, and it is a quarter in each category: twelve and a half crore, and two and a half crore.
 
 > 1 C: "LIQUID NET WORTH: Rs 12.5 CRORE · Rs 2.5 CRORE"
 
@@ -292,7 +292,7 @@ N068 · They also need people. At least two with a professional degree, in finan
 
 > 1 C: "At least 2 PROFESSIONALLY QUALIFIED people"
 
-N069 · And the registration does not run out. It stays until SEBI suspends or cancels it.
+N069 · And the registration does not expire. It stays valid until SEBI suspends or cancels it.
 
 > 1 C: "REGISTRATION: PERMANENT, unless suspended or cancelled"
 
@@ -362,7 +362,7 @@ N085 · Thirty-two crore.
 
 > 1 C: "50 − 18 = Rs 32 CRORE"
 
-N086 · Of the eighteen, four crore are liquid. Is this enough for category two, where it is now?
+N086 · Of the eighteen crore, four crore is liquid. Is this enough for category two, where it is now?
 
 > 1 C: "Liquid 4 crore: enough for Category II?" · H: 9 s
 

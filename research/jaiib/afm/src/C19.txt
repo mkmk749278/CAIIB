@@ -1,0 +1,138 @@
+# C19 · "Own money and borrowed money" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: C6.1 to C6.9 (capital structure, leverage, factors, Net Income, Net Operating Income, Traditional and MM approaches, taxes).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module C · May / June 2027 · rules as on 31 December 2026". General knowledge of financial management; every sum solved in two ways, on a basic calculator.
+- Story: Tenkasi and Kuttalam: Zakira, Sankari, Arul, Marimuthu, aunt Valliammai, Thenmozhi, Ponnusamy. Case: Ambuliyar Bank, Peravurani: Muthuselvi, Ilango.
+- Greeting / goodbye: fresh for C19.
+===
+## Opening
+How much of your business is your own money, Zakira asked, and how much is borrowed? Sankari comes back with a sheet. Six lakh is her own, and four lakh is from the bank. || SANKARI: OWN 6 LAKH · BORROWED 4 LAKH
+Her aunt says, pay the bank back as fast as you can, debt is a sin. Her cousin Arul says, borrow more, it makes you rich. And both have a point. || AUNT: no debt · ARUL: more debt
+Today we find out what borrowed money does to a business. First to the profit, and then to the value of the whole firm. || 1. WORDS · 2. LEVERAGE · 3. WHAT DECIDES · 4. THREE THEORIES · 5. TAX
+## The mix has a name
+A business needs money that stays for a long time. Shares, profits that were kept, preference shares, and long loans. The mix of these is the capital structure. || CAPITAL STRUCTURE = the mix of LONG-TERM funds: equity, reserves, preference shares, long-term debt
+What the firm owes for a short time, to the lime seller for example, is not part of it. || trade creditors, overdraft: NOT in capital structure
+If you count these short debts as well, you get everything that finances the firm. That is the financial structure. || FINANCIAL STRUCTURE = ALL funds, short-term too · minus CURRENT LIABILITIES = CAPITAL STRUCTURE
+Money can come from inside, that is kept profit. Or from outside, from new shares, debentures, a bank, or a supplier who waits. || INTERNAL: retained earnings · EXTERNAL: shares, debentures, loans, trade credit, factoring
+And which mix is the best one? The one at which the money costs the least on average, and the firm is worth the most. || OPTIMAL = lowest average COST OF CAPITAL, highest VALUE of the firm
+Sankari owes her lime seller twenty thousand, payable in a month. Does it belong to her capital structure? || LIME SELLER, 1 month: in CAPITAL STRUCTURE? || 8
+No. Only to the financial structure. || NO · only FINANCIAL STRUCTURE
+And what do we call the mix of long-term debt and equity in one word pair? || mix of long-term DEBT and EQUITY = ? || 7
+Capital structure. || CAPITAL STRUCTURE
+## A lever
+With a long iron bar you can lift a stone that you could never lift by hand. This is a lever. In a firm, fixed costs work like a lever. || LEVERAGE: a small push, a big effect
+There are two kinds of fixed costs. Rent and salaries come from the work itself. They make the operating leverage. || fixed OPERATING costs → OPERATING LEVERAGE → business risk
+And interest comes from borrowing. It makes the financial leverage. || fixed INTEREST → FINANCIAL LEVERAGE → financial risk
+Arul has the sheet of a small tile factory with him. Sales ten lakh, variable costs six lakh. What is left is four lakh, the contribution. || SALES 10 lakh − VARIABLE 6 lakh = CONTRIBUTION 4 lakh
+Take off fixed costs of two lakh. Two lakh is left. This is the profit before interest and tax, EBIT. || − FIXED 2 lakh = EBIT 2 lakh (earnings before interest and tax)
+Take off fifty thousand of interest. One and a half lakh. That is the profit before tax, EBT. || − INTEREST 0.5 lakh = EBT 1.5 lakh (earnings before tax)
+Now three divisions. Contribution by EBIT is the operating leverage. Four by two is two. || OPERATING = CONTRIBUTION ÷ EBIT = 4 ÷ 2 = 2
+EBIT by EBT is the financial leverage. Two by one and a half is one point three three. || FINANCIAL = EBIT ÷ EBT = 2 ÷ 1.5 = 1.33
+Both together are the combined leverage. You multiply them, never add. Two times one point three three is two point six seven. || COMBINED = OPERATING × FINANCIAL = 2.67 = CONTRIBUTION ÷ EBT
+What does this number tell you? If the sales rise by ten per cent, the profit before tax rises by almost twenty-seven. || SALES +10% → EBT +26.7%
+And if the sales fall by ten per cent? Then the profit falls by almost twenty-seven. A lever works in both directions. || SALES −10% → EBT −26.7%
+Contribution six lakh, EBIT three lakh, EBT two lakh. How large is the operating leverage? || CONTRIBUTION 6 · EBIT 3 · EBT 2: OPERATING? || 10
+Two. || 6 ÷ 3 = 2
+And the combined one? || COMBINED? || 9
+Three. || 6 ÷ 2 = 3
+## When borrowing pays
+Now back to Sankari and her loan. Suppose each hundred rupees in her business earns twenty. The bank takes only ten for a hundred. || business earns 20% · bank takes 10%
+The other ten stay with her. She earns on money that is not even hers. This is called trading on equity. || TRADING ON EQUITY = borrow below what you earn → more for the OWNER
+But one bad season comes, and the business earns only six per cent. The bank still wants its ten. Now she pays the rest from her own pocket. || business earns 6% → the bank still takes 10% → the owner LOSES
+A firm with a lot of debt compared with its own money is called highly geared, or highly leveraged. Good years are better there, and bad years are worse. || HIGHLY GEARED = high DEBT to EQUITY → gains AND losses larger
+Little debt means low leverage. It is a quiet life, with less risk, but also without the extra gain. || LOW debt = LOW financial leverage, low risk
+A company earns twenty per cent on its investments. It borrows ten crore at eleven per cent, buys back some of its shares, and the earnings per share rise. What is this called? || earns 20% · borrows at 11% · EPS rises: = ? || 10
+Trading on equity. || TRADING ON EQUITY
+And what is a highly geared firm? || HIGHLY GEARED = ? || 7
+One with a lot of debt compared with its equity. || high DEBT to EQUITY
+## What decides about the mix
+So how much debt may a firm carry? Some reasons lie inside the firm. Does the money come in steadily? Does it have land that it can pledge? Do the owners want to stay in control? || INSIDE: steady cash, growth, assets to pledge, CONTROL, profit, flexibility
+And some lie outside. The interest rate, the tax, the mood of the market, and the rating. || OUTSIDE: INTEREST RATES, TAX, market, credit RATING, rules
+A firm with high rent and salaries already has one lever. It should be careful with a second one. || high OPERATING leverage → keep FINANCIAL leverage low
+The banker looks at two numbers here. How many times does the profit cover the interest? And does the cash cover interest and instalments together? || INTEREST COVERAGE = EBIT ÷ INTEREST · DSCR = DEBT SERVICE COVERAGE RATIO
+A question asks what influences the capital structure. The demand for the product, the cost of debt, and taxes. The key said, only the last two. They act directly on the financing. || DEMAND · COST OF DEBT · TAX → key: COST OF DEBT and TAX
+## Does the mix change the value?
+Now we come to the part that students fear, and it is only one question. If a firm takes more debt, does the whole firm become more valuable? || does more DEBT change the VALUE of the firm?
+Four letters first. K d is the cost of debt. K e is the cost of equity, that is what shareholders expect. And K o is the average of all, the overall cost of capital. || Kd = cost of DEBT · Ke = cost of EQUITY · Ko = OVERALL cost
+Debt is cheaper than equity. The bank is satisfied with ten per cent. The shareholder carries more risk, so he wants perhaps twenty. || Kd < Ke
+And one sum you need for every theory. The value of the firm is the value of its shares plus its debt. || V = S + D · value of FIRM = SHARES + DEBT
+## The first answer, yes, always
+David Durand said, let us think it through. Suppose the shareholders stay calm, however much you borrow. K e does not move, and K d does not move. || NET INCOME APPROACH, DAVID DURAND: Kd constant, Ke constant
+Then each rupee of cheap debt pulls the average down. And the firm becomes more and more valuable. This is the Net Income approach. || more DEBT → Ko FALLS → VALUE RISES · best: as much debt as possible
+Let us see it with a company from an old paper. It earns four crore a year, and has only shares. They expect twenty per cent. So it is worth twenty crore. || EBIT 4 crore ÷ 20% = V 20 CRORE
+Now it takes eight crore of debt at ten per cent, and buys back shares for it. Interest is eighty lakh. For the shareholders three crore twenty lakh are left. || DEBT 8 crore at 10% → INTEREST 0.8 → left 3.2 CRORE
+They still expect only twenty per cent. So the shares are worth sixteen crore. || S = 3.2 ÷ 20% = 16 CRORE
+Plus eight crore of debt. The firm is worth twenty-four crore, four crore more than before. || V = 16 + 8 = 24 CRORE
+And the average cost is four by twenty-four, sixteen point six seven per cent. It was twenty. || Ko = 4 ÷ 24 = 16.67%
+In the Net Income approach, a firm takes more debt. What happens to the overall cost of capital? || NET INCOME: more DEBT → Ko = ? || 8
+It falls. || FALLS
+And which two costs stay the same in it? || which two are CONSTANT? || 8
+The cost of debt and the cost of equity. || Kd and Ke
+## The second answer, no, never
+Then the same Durand showed the opposite picture. Shareholders are not blind. When debt grows, their risk grows, and they ask for more. || NET OPERATING INCOME APPROACH, DAVID DURAND
+Exactly so much more, that the gain from the cheap debt is eaten up. So the average stays the same. This is the Net Operating Income approach. || Ko constant, Kd constant · Ke RISES · VALUE stays the same
+So which mix is the best? None. Each is as good as the other. || no optimal structure
+A firm earns two lakh before interest, and the overall cost is ten per cent. So it is worth twenty lakh, with debt or without. || V = EBIT ÷ Ko = 2 lakh ÷ 10% = 20 LAKH
+Five lakh is debt, at eight per cent. Then the shares are worth fifteen lakh, and one lakh sixty thousand is left for them. || S = 20 − 5 = 15 LAKH · left: 2,00,000 − 40,000 = 1,60,000
+That is ten point six seven per cent. A little more than the ten from before, because these shareholders carry more risk. || Ke = 1,60,000 ÷ 15,00,000 = 10.67%
+A firm earns six crore, and the overall cost is twelve per cent. What is it worth in this approach? || NET OPERATING INCOME: EBIT 6 crore, Ko 12%: V = ? || 14
+Fifty crore. || 6 ÷ 0.12 = Rs 50 CRORE
+And after it takes twenty crore of debt? || + DEBT 20 crore: V = ? || 8
+Still fifty crore. || Rs 50 CRORE
+## The third answer, up to a point
+Most bankers would say, both are too simple. A little debt helps, and too much is a danger. That is the Traditional approach, and the name with it is Ezra Solomon. || TRADITIONAL APPROACH, EZRA SOLOMON
+It has three steps. At first the shareholders hardly notice the debt, and the average cost falls. || 1. moderate debt: Ko FALLS
+Then comes a best zone. The average is at its lowest, and the value at its highest. || 2. OPTIMUM: Ko LOWEST, value HIGHEST
+And if the firm goes on borrowing, the bank and the shareholders become nervous. Both ask for more, and the average climbs. || 3. too much debt: Kd and Ke rise → Ko RISES
+Draw this line with your finger. Down, flat, and up again, like a saucer. If a question speaks of a U shape, this is the one. || Ko = U SHAPE → TRADITIONAL APPROACH
+There is a statement with a reason in the paper. More debt lowers the overall cost up to a point. Reason, debt is cheaper, also because of tax. Both are right, and the reason explains it. || ASSERTION and REASON: BOTH correct, R explains A
+Sankari's aunt was right about too much debt. And Arul was right about a little. || a little helps, too much hurts
+In which approach does the overall cost first fall and then rise? || Ko falls, then rises: which approach? || 7
+In the Traditional approach. || TRADITIONAL
+## What they all take for granted
+These theories only work in a very simple world. There is only debt and equity, and nothing else. No preference shares. || ASSUMED: only DEBT and EQUITY
+There is no tax. All profit is paid out as dividend. The profit does not grow, the assets do not change, and the business risk stays the same. || no TAX · 100% PAYOUT · constant EBIT · fixed ASSETS · same BUSINESS RISK
+Which of these is not an assumption? No taxes, full payout, or the existence of preference shares? || NOT assumed: no tax, full payout, PREFERENCE SHARES? || 9
+Preference shares. They do not occur there. || PREFERENCE SHARES
+## And with tax?
+Two professors looked at the question again, Modigliani and Miller. In the paper they are just M M. || MM = MODIGLIANI and MILLER
+In a world without tax, they said, debt changes nothing. Two equal firms are worth the same. If one were more expensive, people would sell it and buy the other. || MM, NO TAX: value with debt = value without debt · ARBITRAGE
+But there is tax. Interest may be deducted before tax, and a dividend may not. So debt saves tax. This is the tax shield. || INTEREST is tax-deductible = TAX SHIELD · DIVIDEND is not
+At a tax of thirty per cent, a loan at ten per cent really costs only seven. || real cost = Kd × (1 − TAX) = 10 × 0.70 = 7%
+And the firm with debt is worth more. The extra is the tax rate, times the debt. || MM WITH TAX: V (with debt) = V (without) + TAX RATE × DEBT
+A firm is worth seventy lakh without debt. It takes twenty lakh of debt, and the tax is thirty per cent. So plus six lakh, seventy-six lakh. || 70 + 30% × 20 = 70 + 6 = 76 LAKH
+Then why does nobody work only with debt? Because at some point the fear of failure costs more than the tax saves. That balance is the trade-off theory. || TRADE-OFF THEORY: TAX SHIELD against the cost of DISTRESS
+What is the tax advantage of debt? || TAX ADVANTAGE of debt? || 8
+The interest is deducted before tax. || INTEREST is TAX-DEDUCTIBLE
+A firm is worth one crore without debt. It borrows forty lakh, and the tax rate is twenty-five per cent. What is it worth by M M with tax? || V 100 lakh · DEBT 40 lakh · TAX 25%: V = ? || 15
+One crore ten lakh. || 100 + 10 = 110 LAKH
+## Peravurani, Ambuliyar Bank
+Now let us test you with the coconut oil mill of Peravurani. At Ambuliyar Bank, Muthuselvi has its papers, and her colleague Ilango has oil on his cuffs. || Ambuliyar Bank, Peravurani · coconut oil mill
+The contribution is ten lakh, EBIT is five lakh, and the interest one lakh. How large is the financial leverage? || CONTRIBUTION 10 · EBIT 5 · INTEREST 1: FINANCIAL leverage? || 14
+One point two five. EBT is four lakh, and five by four is one point two five. || 5 ÷ 4 = 1.25
+And the combined leverage? || COMBINED leverage? || 12
+Two point five. || 10 ÷ 4 = 2.5
+The sales fall by ten per cent. By how much does the profit before tax fall? || SALES −10% → EBT ? || 9
+By twenty-five per cent. || −25%
+The mill earns eight per cent on its money, and the new loan costs eleven. Would you borrow to make the owners richer? || earns 8% · loan 11%: does it pay? || 8
+No. The owners would pay the difference. || NO
+## Five questions, the way the paper asks them
+Ilango washes his hands, and here are five questions, the way the paper asks them. First. Capital structure plus current liabilities. What do you get? || 1. CAPITAL STRUCTURE + CURRENT LIABILITIES = ? || 7
+The financial structure. || FINANCIAL STRUCTURE
+Second. Operating leverage three, financial leverage two. The combined leverage? || 2. OPERATING 3 · FINANCIAL 2: COMBINED? || 8
+Six. || 3 × 2 = 6
+Third. In which approach does the cost of equity rise, while the overall cost stays the same? || 3. Ke RISES, Ko CONSTANT: which approach? || 8
+In the Net Operating Income approach. || NET OPERATING INCOME
+Fourth. Who stands behind the Net Income approach? || 4. NET INCOME APPROACH: who? || 7
+David Durand. || DAVID DURAND
+Fifth. A loan at twelve per cent, and a tax rate of twenty-five per cent. What does the loan cost after tax? || 5. LOAN 12% · TAX 25%: cost after tax? || 10
+Nine per cent. || 12 × 0.75 = 9%
+## From memory
+Sankari puts her sheet away, and you put yours away too. || M: CAPITAL STRUCTURE = long-term mix → OPERATING = contribution ÷ EBIT · FINANCIAL = EBIT ÷ EBT · COMBINED = × → TRADING ON EQUITY → NET INCOME: Ko falls · NET OPERATING INCOME: Ko constant · TRADITIONAL: U shape → MM with tax: + tax rate × debt
+Three answers to one question. Does more debt make the firm more valuable? Say them once. || NET INCOME · NET OPERATING INCOME · TRADITIONAL = ? || 12
+Always. Never. And up to a point. || ALWAYS · NEVER · UP TO A POINT
+And what do you do with the two levers to get the combined one? || COMBINED leverage = ? || 6
+Multiply them. || OPERATING × FINANCIAL
+On her way out Sankari stops at the door. The bank's money costs me ten per cent, she says. But my own six lakh, that costs me nothing, does it? || is OWN MONEY free?
+Ponnusamy closes his eyes for a moment. That, he says, is the most expensive mistake in business. || next: the COST of each kind of money

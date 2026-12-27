@@ -36,7 +36,7 @@ N006 · On that day he brings the dollars and gets eighty-four sixty, whatever t
 
 > 1 C: "FORWARD: price fixed TODAY, exchange LATER, BOTH are bound"
 
-N007 · It is customised between him and the bank, tailor-made for any amount and any date.
+N007 · It is customised directly between him and the bank, over the counter, not on an exchange, tailor-made for any amount and any date.
 
 > 1 C: "OVER THE COUNTER · any AMOUNT, any DATE"
 
@@ -52,7 +52,7 @@ N010 · How long may it run? As long as the business behind it. The hedge must n
 
 > 1 C: "HEDGE: not LARGER and not LONGER than the real exposure"
 
-N011 · And the papers? Up to five million dollars in all, a customer need not show the bills. The limit was changed in October twenty twenty-six.
+N011 · What about submitting trade documents? Up to five million dollars in all, a customer need not show the bills. The limit was changed in October twenty twenty-six.
 
 > 1 C: "Without showing papers: up to USD 5 MILLION in all (since October 2026)"
 
@@ -168,7 +168,7 @@ N038 · So nobody can hide a big loss until the end. And the clearing corporatio
 
 > 1 C: "CLEARING CORPORATION guarantees: hardly any default risk"
 
-N039 · Currency futures run for twelve months at most, and only for the seven pairs that you know.
+N039 · Currency futures run for twelve months at most, and only for seven permitted currency pairs.
 
 > 1 C: "CURRENCY FUTURES: up to 12 MONTHS · 7 PAIRS · settled in RUPEES"
 
@@ -226,7 +226,7 @@ N052 · It is like booking a hall for a wedding. You pay a deposit. If you find 
 
 > 1 C: "You pay a PREMIUM · you MAY, you need not"
 
-N053 · There are two. A call is the right to buy. A put is the right to sell.
+N053 · There are two types of options. A call is the right to buy. A put is the right to sell.
 
 > 1 C: "CALL = right to BUY · PUT = right to SELL"
 
@@ -324,7 +324,7 @@ N076 · Times a hundred is twenty-five thousand rupees.
 
 > 1 C: "250 × 100 = Rs 25,000"
 
-N077 · And a word for the newspaper. All contracts that are still open, not closed and not expired, are the open interest.
+N077 · One last term from the futures and options market: all contracts that are still open, not closed and not expired, are called open interest.
 
 > 1 C: "OPEN INTEREST: contracts still OPEN"
 
@@ -374,7 +374,7 @@ N088 · Six by twelve.
 
 > 1 C: "6 × 12"
 
-N089 · A shareholder has a put with a strike of nine hundred. He paid forty for it, for a hundred shares. On the last day the share is at eight hundred and ten. How much does he gain in all?
+N089 · A shareholder has a put with a strike of nine hundred. He paid a premium of forty rupees per share, for a hundred shares. On the last day the share is at eight hundred and ten. How much does he gain in all?
 
 > 1 C: "PUT: strike 900 · share 810 · premium 40 · 100 shares: gain?" · H: 20 s
 

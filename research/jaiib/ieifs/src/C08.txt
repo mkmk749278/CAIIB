@@ -51,7 +51,7 @@ Ratan asks, do I have a right to a new one? The answer is a little hard. By the 
 But the Reserve Bank gives it back as a matter of grace, by its own rules. It depends on how much of the note is still there. || Paid as a MATTER OF GRACE, under the refund rules
 The goat has left more than two thirds. So we lay it flat, we measure it, and Ratan gets his money. || Ratan's note: measured, and paid
 Does a customer have a legal right to a new note for a burnt one? || Burnt note: a legal RIGHT to payment? || 6
-No. It is a grace. || NO, only grace
+No. It is only a matter of grace. || NO, only grace
 ## Who takes it away again?
 You remember the evening in November twenty sixteen. From midnight on, the old five hundred and thousand rupee notes were no longer money. || 8 NOVEMBER 2016
 Who can do that? Not the Reserve Bank alone. Its board recommends it, and the Central Government declares it in the Gazette. || SECTION 26(2): the CENTRAL GOVERNMENT declares it, on the RECOMMENDATION of RBI's Central Board
@@ -65,17 +65,17 @@ The box is empty, so let us quickly run through a few everyday branch rules from
 First the door itself. Next month there is a fair, and we want to stand there with a table for ten days. Must we ask the Reserve Bank? || A table at the fair for 10 days?
 No. A bank needs no prior permission for a temporary counter in the same town, if it stays for not more than one month. || TEMPORARY OFFICE up to 1 MONTH, same town: NO PERMISSION needed
 But an extension counter, for example in a college, is something else. It stays, and so it counts as a full banking outlet. || EXTENSION COUNTER = an independent BANKING OUTLET
-Then, whom do we serve? A branch looks first at its own streets and the villages just around it. That is its primary territory. What lies behind is the secondary one. || PRIMARY territory: the branch's area and its immediate surroundings · SECONDARY: beyond
+Then, whom do we serve? A branch looks first at its own streets and the villages just around it. That is its primary territory. The wider area beyond that is its secondary territory. || PRIMARY territory: the branch's area and its immediate surroundings · SECONDARY: beyond
 Next is capital adequacy: for every hundred rupees of risky loans, global rules ask for eight rupees of capital, while India asks for nine. || CAPITAL (CRAR): world 8% · INDIA 9%
 On top comes a cushion of two and a half. So eleven and a half in all. || + CAPITAL CONSERVATION BUFFER 2.5% = 11.5%
-Of the nine, seven must be of the good kind, called Tier one, and in it five and a half of the best, the shares. || TIER 1: 7% · COMMON EQUITY TIER 1 (CET1): 5.5%
+Out of that nine per cent, seven per cent must be core capital called Tier one, and within Tier one, five and a half per cent must be pure equity shares. || TIER 1: 7% · COMMON EQUITY TIER 1 (CET1): 5.5%
 Then, not all eggs in one basket. One borrower may get at most a fifth of the bank's Tier one capital, and a group that belongs together a quarter. || LARGE EXPOSURES: one borrower 20% · connected group 25% of TIER 1 CAPITAL
 Then a loan on which nothing has come in for ninety days. It is a non-performing asset. || NPA: overdue more than 90 DAYS
 Next is priority sector lending, loans to farmers, small firms, and weaker sections: forty per cent for commercial banks, sixty for small finance banks, and seventy-five for regional rural banks. || PRIORITY SECTOR: 40% · Small Finance Banks 60% · RRBs 75%
 Buying shares in another company is limited too. Thirty per cent of that company, or thirty per cent of our own capital and reserves, whichever is less. || SHARES in a company: 30% of its capital or 30% of ours, the LESSER
 How does the Reserve Bank see if banks reach everybody? It counts, once a year in July. The number is called the Financial Inclusion Index, and it goes from zero to a hundred. || FINANCIAL INCLUSION INDEX (FI-Index): RBI, every July, 0 to 100, no base year
 And who sits on our own board? At least fifty-one per cent of the directors must have learned something that a bank needs, law, farming, accounts. || BANK'S BOARD: at least 51% with special knowledge or experience
-A director who does not work there the whole day may stay for eight years in a row, and in a co-operative bank for ten. || Non-executive directors: 8 YEARS · co-operative banks 10
+A non-executive director, who is not a whole-time employee, may serve for eight years in a row, and in a co-operative bank for ten. || Non-executive directors: 8 YEARS · co-operative banks 10
 And one final rule Ratan can use right away: for nomination on his account, he may now name up to four people to receive his money after him. || NOMINEES: up to 4 (since 2025)
 We have a Tier one capital of a thousand crore. How much may one borrower get? || Tier 1 capital 1,000 crore: one borrower at most? || 10
 Two hundred crore. || 200 CRORE
@@ -86,7 +86,7 @@ In Morena it is a wild week. Four people come to Manoj, and each wants something
 A bus conductor brings two thousand five hundred rupees in five rupee coins, for his account. Does Manoj take them? || Rs 2,500 in coins, for the account? || 6
 Yes, all of them. || YES
 A woman has burnt a note in the oven, and says, the law gives me a new one. Is that right? || "The law gives me a new note": right? || 6
-No. She may get it, but only as a grace. || NO, grace
+No. She may get a new note, but only as a matter of grace. || NO, grace
 Head office wants a counter at the Gwalior fair for twenty days, and the bank already has a branch there. Must it ask the Reserve Bank first? || Fair counter, same city, 20 days: permission? || 7
 No, because the temporary counter is in the same town for less than one month. || NO
 And a steel firm wants five hundred crore. The bank's Tier one capital is two thousand. Is that allowed? || Tier 1 capital 2,000 · loan 500 to one firm: allowed? || 12

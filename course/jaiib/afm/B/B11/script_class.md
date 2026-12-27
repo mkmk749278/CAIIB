@@ -32,7 +32,7 @@ N005 · It lays them before the shareholders at every annual general meeting.
 
 > 1 C: "laid at every ANNUAL GENERAL MEETING (AGM): section 129(2)"
 
-N006 · And until when? The meeting must be held within six months after the year has ended. So for March, by the end of September.
+N006 · And by when? The meeting must be held within six months after the year has ended. So for March, by the end of September.
 
 > 1 C: "AGM within 6 MONTHS of the year end: 31 March → 30 SEPTEMBER"
 
@@ -108,7 +108,7 @@ N023 · But the size decides. If its total income is below one hundred crore, it
 
 > 1 C: "TOTAL INCOME below Rs 100 CRORE: HUNDREDS · THOUSANDS · LAKHS · MILLIONS"
 
-N024 · From one hundred crore on, it may use lakhs, millions or crores.
+N024 · From one hundred crore onwards, it may use lakhs, millions or crores.
 
 > 1 C: "Rs 100 crore and more: LAKHS · MILLIONS · CRORES"
 
@@ -168,7 +168,7 @@ N037 · Associates and joint ventures count here as well.
 
 > 1 C: "also for ASSOCIATES and JOINT VENTURES"
 
-N038 · The two sections stand close together, so keep them apart. Subsection three is the family. Subsection five is the broken rule.
+N038 · Both rules sit in section one hundred and twenty-nine, so keep the subsections apart. Subsection three is the family. Subsection five is the broken rule.
 
 > 1 C: "129(3) = GROUP · 129(5) = DEVIATION"
 
@@ -252,11 +252,11 @@ N057 · One hundred and three is buying a business. Only one method is left, the
 
 > 1 C: "Ind AS 103: BUSINESS COMBINATIONS: ACQUISITION method · goodwill: yearly IMPAIRMENT test"
 
-N058 · In the old A-S fourteen there were two, pooling of interests and purchase, and goodwill went away within five years.
+N058 · In the old A-S fourteen there were two, pooling of interests and purchase, and goodwill was written off within five years.
 
 > 1 C: "AS 14: POOLING OF INTERESTS or PURCHASE · goodwill amortised ≤ 5 years"
 
-N059 · Sixteen is property, plant and equipment, like the new A-S ten. A plane is written off in parts, the engine for itself, the seats for themselves.
+N059 · Sixteen is property, plant and equipment, like the new A-S ten. A plane is written off in parts, the engine separately, the seats separately.
 
 > 1 C: "Ind AS 16 (≈ AS 10): COMPONENT accounting · COST or REVALUATION model"
 
@@ -264,7 +264,7 @@ N060 · And every year the company looks again at useful life and method.
 
 > 1 C: "useful life, residual value, method: REVIEWED every year"
 
-N061 · Forty is investment property, a house held for rent. In India only at cost, and the fair value is told in the notes.
+N061 · Forty is investment property, a house held for rent. In India it is kept only at cost, and the fair value is disclosed in the notes.
 
 > 1 C: "Ind AS 40: INVESTMENT PROPERTY: COST model only, fair value in notes"
 

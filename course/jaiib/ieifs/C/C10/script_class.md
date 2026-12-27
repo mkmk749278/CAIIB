@@ -14,7 +14,7 @@ N001 · Careful, there is a rat behind the sacks. We are inside the warehouse, a
 
 > 1 C: "JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · Rules as on 31 December 2026"
 
-N002 · Badri stands at the gate and already makes plans for us. Keep the house, he says, fill it with soya, and sell when the price is high. You are rich people.
+N002 · Badri stands at the gate and already makes plans for us. Keep the warehouse, he says, fill it with soya, and sell when the price is high. You are rich people.
 
 > 1 C: ""Keep it, buy soya, sell it when the price is high""
 
@@ -60,7 +60,7 @@ N012 · Now, who is outside? The small farm credit society in the village, calle
 
 > 1 C: "SECTION 3: NOT for PACS (PRIMARY AGRICULTURAL CREDIT SOCIETIES) and long-term farm credit co-operatives"
 
-N013 · But a co-operative bank is inside, and so is the branch of a foreign bank. In a list of statements, somebody will say they are free. They are not.
+N013 · But a co-operative bank is inside, and so is the branch of a foreign bank. In a list of statements, somebody will say they are exempt from the act. They are not.
 
 > 1 C: "CO-OPERATIVE BANKS and FOREIGN BANKS in India: covered"
 
@@ -98,7 +98,7 @@ N021 · Only if goods were the security for a loan, we may sell them, to get our
 
 > 1 C: "Exception: selling the SECURITY for a loan"
 
-N022 · And the second no is for the warehouse. Any property we do not need for our own use, we may keep for seven years at most.
+N022 · And the second no is for the warehouse, under section nine. Any property we do not need for our own use, we may keep for seven years at most.
 
 > 1 C: "SECTION 9: land and buildings not for own use: at most 7 YEARS"
 
@@ -136,7 +136,7 @@ N030 · You already heard the next rule in our last class. At least fifty-one pe
 
 > 1 C: "SECTION 10A: at least 51% with special knowledge or experience"
 
-N031 · And an ordinary director goes after eight years in a row.
+N031 · And an ordinary director can serve for at most eight years in a row.
 
 > 1 C: "DIRECTORS: at most 8 YEARS in a row (co-operative banks 10)"
 
@@ -292,7 +292,7 @@ N067 · Forty per cent.
 
 ## Who gets it after me?
 
-N068 · Before we practise, here is one counter rule updated in November twenty twenty-five: under the banking law, a customer may now name up to four nominees to receive their money.
+N068 · Before we practise, here is one counter rule updated in November twenty twenty-five: instead of just one nominee, a customer may now name up to four nominees to receive their money.
 
 > 1 C: "NOMINATION: up to FOUR persons, since 1 November 2025 (old: one)"
 

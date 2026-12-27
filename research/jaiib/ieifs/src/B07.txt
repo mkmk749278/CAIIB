@@ -16,10 +16,12 @@ Careful with old notes. In twenty twenty-six both bags were packed again, and ne
 The shopping bag is the Consumer Price Index, the CPI. It asks what a family pays in the shop. || CPI = CONSUMER PRICE INDEX: what households pay, RETAIL prices
 And a family does not buy only things. It pays rent too, the bus, the doctor and the barber. So goods and services are both in it. || CPI: GOODS and SERVICES
 Who packs it? An office that asks thousands of families what they spend their money on. It is the National Statistical Office, in the Ministry of Statistics. || Compiled by NSO: NATIONAL STATISTICAL OFFICE, Ministry of Statistics (MoSPI)
+The same office also publishes the index of industrial production each month, and the GDP. || NSO: CPI monthly · INDUSTRIAL PRODUCTION monthly · GDP quarterly
 If families spend a lot on food, food weighs a lot in the bag. That is what a weight means. || WEIGHT = share of family spending
 Every bag needs a year to compare with, and this year is set at a hundred. It is called the base year. Until the beginning of twenty twenty-six it was twenty twelve. || BASE YEAR = 100 · old CPI base: 2012
 In fourteen years life changes. In twenty twelve nobody paid for streaming films. So since February twenty twenty-six the base is the year twenty twenty-four. || NEW: base 2024 = 100, since 12 February 2026
 The bag has become bigger too. Three hundred and fifty-eight things are in it now, and fifty of them are services. || 358 items: 308 goods + 50 services (old: 299)
+They are sorted into twelve groups, and the weights come from the household survey of twenty twenty-three to twenty-four. || 12 divisions · weights: HOUSEHOLD CONSUMPTION SURVEY 2023-24
 And food has become lighter. Before, it was nearly forty-six per cent of the bag, now it is about thirty-seven. Why? When people earn more, they do not eat twice as much. They spend it on other things. || FOOD & BEVERAGES: about 36.75% (old: about 45.86%)
 The number comes out every month. || CPI: MONTHLY
 Older question papers still say twenty twelve. If both years appear in the options, which one do you choose? || Base year of the CPI today? || 6
@@ -32,9 +34,11 @@ You can remember it by the person. The family is counted by the statistical offi
 There are only goods in the wagon, no haircuts. And the price is the one at the factory gate, without taxes and without transport. It is called the basic price. || WPI: goods only · BASIC PRICE, without net taxes, trade and transport margins
 And in the wagon there are three heaps. The smallest is fuel and power, about fourteen per cent. Then primary articles, what comes from the fields and the mines, at about twenty-three per cent. || FUEL & POWER 14.11% · PRIMARY ARTICLES 22.76%
 And the largest by far is manufactured products, what the factories make, at about sixty-three per cent. || MANUFACTURED PRODUCTS 63.13%: the highest weight (old: 64.23%)
+There is also a food index of the wagon. It takes the food out of two heaps and shows it alone. || WPI FOOD INDEX: food articles + food products
 The wagon also has a new base year. It was twenty eleven to twelve. Since June twenty twenty-six it is twenty twenty-two to twenty-three. || WPI base: 2022-23, since June 2026 (old: 2011-12)
 This one comes out every month, too. || WPI: MONTHLY
 Alongside the new WPI, something new was also introduced: the Producer Price Index. It tracks what producers receive and what they pay for their materials, and there is even a separate index covering seven services. || PRODUCER PRICE INDEX (PPI), new in 2026: output · input · 7 services
+So there are three of them. The output index at the basic price, the input index at the purchaser's price, and the one for services. || OUTPUT PPI: basic price · INPUT PPI: PURCHASER'S PRICE · SERVICE PPI: 7 services
 When measuring what producers pay for inputs, taxes and transport are included, because those are real costs they actually bear. || INPUT PPI: at PURCHASER'S PRICE
 What weighs most in the family's bag, and what weighs most in the wagon? || Heaviest in CPI? In WPI? || 9
 Food in the bag. Factory goods in the wagon. || CPI: FOOD · WPI: MANUFACTURED PRODUCTS

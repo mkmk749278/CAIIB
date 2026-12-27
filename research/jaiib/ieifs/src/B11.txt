@@ -17,6 +17,7 @@ The law says what it is for. To keep prices stable, and at the same time not to 
 The order matters. Prices first. A doctor also brings down the fever first, and then he thinks of the holidays. || First prices, then growth
 Taxes do not belong to it. How much income tax you pay is decided by the government, and that is fiscal policy. || NOT monetary policy: tax rates, government spending
 And what counts as stable prices? The target is four per cent CPI inflation, with two per cent above and two per cent below. || TARGET: CPI inflation 4% ± 2%
+This way of working is called flexible inflation targeting. Flexible, because growth is not forgotten. || FLEXIBLE INFLATION TARGETING: 4% ± 2%
 Who set it? Not the Reserve Bank. It would be strange if a student wrote his own exam. The central government sets it every five years, after talking to the Reserve Bank. || Set by the CENTRAL GOVERNMENT, in consultation with RBI, once in FIVE years · Section 45ZA
 The government gives the target, and the Reserve Bank must reach it. If it misses the band for three quarters in a row, it must write a formal report to the government explaining why. || Government sets · RBI must deliver · 3 quarters outside → report
 Who decides the inflation target, the government or the Reserve Bank? || Who decides the inflation target? || 6
@@ -25,6 +26,7 @@ Keeping prices stable, keeping growth in mind, and lowering income tax, which on
 The lower income tax. || INCOME TAX = fiscal policy
 ## The six chairs
 Until twenty sixteen the governor could decide alone. That was a heavy load for one pair of shoulders. Then the law was changed, and there came a committee. || Until 2016: the Governor alone
+It stands in section forty-five Z B of the Reserve Bank of India Act. || MPC: RBI ACT, 1934, section 45ZB
 It is called the Monetary Policy Committee, the MPC. The government set it up by a notice in the Gazette, on the twenty-ninth of September, twenty sixteen. || MONETARY POLICY COMMITTEE (MPC) · Section 45ZB, RBI Act · first set up 29 September 2016 by the CENTRAL GOVERNMENT
 Three of the six come from the Reserve Bank. The governor chairs the committee automatically by virtue of his office, ex-officio chairperson. || 3 from RBI: 1. GOVERNOR = Chairperson (ex officio)
 Beside him sits the deputy governor who looks after monetary policy. And one more officer, whom the board of the Reserve Bank names. || 2. DEPUTY GOVERNOR in charge of monetary policy · 3. one RBI OFFICER named by the Central Board
@@ -53,6 +55,8 @@ Four times a year. || AT LEAST 4
 Now to the television again. The repo rate is what a bank pays when it borrows from the Reserve Bank for a short time. It is now six per cent. || REPO RATE: 6.00% since 4 December 2026
 Before that it was five and a half. So they raised it by fifty basis points. A basis point is a hundredth of a per cent. || +50 BASIS POINTS · 100 basis points = 1 percentage point
 Why did they raise it? They expect that prices will rise by more than five per cent this year. That is in the band, but it is near the edge. || RBI's forecast for 2026-27: inflation 5.3%, growth 7.5%
+Such a policy, with higher rates and less money, is called contractionary, or hawkish. Interest goes up, firms invest less, and incomes grow more slowly. || CONTRACTIONARY, HAWKISH: INTEREST ↑ · INVESTMENT ↓ · INCOME ↓ · cools PRICES
+And if growth is weak for two quarters and people lose their jobs? Then they do the opposite, and lower the rate. That is expansionary, or dovish. || slow growth, unemployment → LOWER the REPO RATE = EXPANSIONARY, DOVISH
 So you see the first rule again: because growth is holding up well, they could focus on keeping prices in check. || Growth good → they act on prices
 Old notes will show you different rates. For your May exam, whatever rate was valid on the last day of the previous December is what counts. || Exam: rates as on 31 DECEMBER 2026
 From five and a half to six per cent. How many basis points is that? || 5.50% → 6.00%: basis points? || 7
@@ -63,6 +67,9 @@ In the evening one bank has too much money, and another one has too little. So t
 The average price for that is the weighted average call rate. The Reserve Bank wants it to stay close to the repo rate. || WEIGHTED AVERAGE CALL RATE (WACR) = OPERATING TARGET
 So keep three things apart. The aim is stable prices. The target is four per cent. And the operating target they steer every day is the call rate. || AIM: stable prices · TARGET: 4% CPI · DAILY: call rate near the repo rate
 How do they hold the call rate there? They have put a floor under it and a ceiling over it. At the floor the Reserve Bank absorbs extra money from banks, and at the ceiling it lends money to them. || FLOOR: SDF · CEILING: MSF · the repo rate in the MIDDLE
+The floor is the standing deposit facility, SDF. The ceiling is the marginal standing facility, MSF. Between them lies the corridor. || SDF = floor · REPO in the middle · MSF = ceiling · LAF CORRIDOR
+Besides the rates there are other tools. The cash reserve ratio, the liquidity ratio, and buying or selling government securities. Selling takes money out, and buying puts money in. || QUANTITATIVE: CRR, SLR, OPEN MARKET: SELL = money out, BUY = money in
+All these work on the whole amount of money. Others steer only certain loans, for example a higher margin for loans against shares. || QUALITATIVE, selective: margins, credit limits, moral suasion
 This is the next class. Today it is enough that you know the call rate is between them, like a ball in a room. || Details: next class
 What is the operating target of monetary policy, the CPI or the call rate? || Operating target? || 6
 The weighted average call rate. || WACR

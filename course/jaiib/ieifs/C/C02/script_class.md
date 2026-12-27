@@ -124,7 +124,7 @@ N027 · Eight per cent is not enough any more. Nine by two thousand, and ten by 
 
 > 1 C: "CAPITAL: 9% by 2000 · 10% by 2002"
 
-N028 · Bad loans should go to companies that do only this. Out of that came the asset reconstruction companies, and the SARFAESI Act of two thousand two.
+N028 · Bad loans should go to companies that do only this. Out of that came the asset reconstruction companies, and the SARFAESI Act of two thousand two, which helps banks recover security from bad loans faster.
 
 > 1 C: "ASSET RECONSTRUCTION COMPANIES → SARFAESI ACT, 2002"
 
@@ -148,7 +148,7 @@ N033 · This too was not done. The law wants at least fifty-one per cent even to
 
 > 1 C: "Not done: the law keeps 51%"
 
-N034 · From the same period came the Liquidity Adjustment Facility, with repo and reverse repo, which started in June two thousand.
+N034 · And in that same reform wave, to manage daily cash in the banking system, the Liquidity Adjustment Facility with repo and reverse repo started in June two thousand.
 
 > 1 C: "LIQUIDITY ADJUSTMENT FACILITY: June 2000"
 
@@ -240,11 +240,11 @@ N055 · Padmanabhan in ninety-five looked at how banks are inspected. We meet hi
 
 > 1 C: "PADMANABHAN, 1995: BANK SUPERVISION"
 
-N056 · Khan in ninety-eight asked how banks and development banks could become one, universal banks.
+N056 · The Khan committee in ninety-eight looked at how regular banks and development banks could merge into all-in-one universal banks.
 
 > 1 C: "KHAN, 1998: BANKS + DEVELOPMENT BANKS → universal banking"
 
-N057 · Malhotra is insurance, and Bhatt is venture capital.
+N057 · And two more names to remember: the Malhotra committee looked at insurance, and the Bhatt committee looked at venture capital.
 
 > 1 C: "MALHOTRA: INSURANCE · BHATT: VENTURE CAPITAL"
 
@@ -266,7 +266,7 @@ N061 · Padmanabhan.
 
 ## And how is the patient today?
 
-N062 · Did the doctor help? Of twenty-seven government banks there are twelve today.
+N062 · Now coming back to Narasimham's prescriptions, did the doctor help? Of twenty-seven government banks there are twelve today.
 
 > 1 C: "PUBLIC SECTOR BANKS: 27 → 12"
 

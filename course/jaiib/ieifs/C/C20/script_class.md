@@ -94,7 +94,7 @@ N020 · A wrong sentence comes back every year. A broker may represent only one 
 
 > 1 C: "WRONG: "a broker represents only one insurer""
 
-N021 · Another one says, brokers need no licence, or may not even have one. Wrong again. They have rules of their own, and these are not the rules for corporate agents.
+N021 · Another wrong statement claims that brokers do not need a licence at all. They have rules of their own, and these are not the rules for corporate agents.
 
 > 1 C: "Brokers: LICENSED, under their OWN regulations, not those for corporate agents"
 
@@ -110,11 +110,11 @@ N024 · And the TPA, the third party administrator, settles the bill between the
 
 > 1 C: "TPA = THIRD PARTY ADMINISTRATOR: health claims"
 
-N025 · All these are intermediaries by law, and since February twenty twenty-six there are two more. The managing general agent, who does the whole work for an insurer, and the insurance repository, which we need for our wet papers.
+N025 · All these are intermediaries by law, and since February twenty twenty-six there are two more. The managing general agent, who handles core insurance work on behalf of an insurer, and the insurance repository, which we need for our wet papers.
 
 > 1 C: "NEW since 5 February 2026: MANAGING GENERAL AGENTS · INSURANCE REPOSITORIES"
 
-N026 · Until now they had to renew the licence every three years. Now they register once.
+N026 · Until now insurance intermediaries had to renew their licence every three years; now they register once.
 
 > 1 C: "ONE-TIME REGISTRATION (old: renewal every 3 years)"
 
@@ -168,7 +168,7 @@ N038 · What are the benefits? The insurer can take larger risks, its losses are
 
 > 1 C: "Larger capacity · steadier results · disasters SPREAD"
 
-N039 · What does it not bring? The risk does not disappear. In the options you read, it removes all risk, and that is false.
+N039 · What does it not bring? The risk does not disappear. Exam options often claim that reinsurance removes all risk, and that is false.
 
 > 1 C: "FALSE: "it eliminates all risk""
 
@@ -250,7 +250,7 @@ N058 · And the repository only stores policies. It does not sell policies, and 
 
 > 1 C: "A repository does NOT sell or issue policies"
 
-N059 · Five of them got permission at the start. The names of the two share depositories are behind the first two, then come Stock Holding, Karvy and CAMS.
+N059 · Five of them got permission at the start. The two share depositories back the first two insurance repositories, followed by Stock Holding, Karvy and CAMS.
 
 > 1 C: "5: NSDL's NDML · CDSL's CENTRAL INSURANCE REPOSITORY · SHCIL PROJECTS · KARVY · CAMS"
 

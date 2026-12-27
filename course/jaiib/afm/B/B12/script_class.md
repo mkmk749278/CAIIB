@@ -70,7 +70,7 @@ N014 · And one more thing never comes in. The company buys a machine and pays w
 
 ## Three buckets
 
-N015 · First bucket. What does she live from? Customers pay, she pays for limes, wages, rent. Operating activities.
+N015 · First bucket. What is her daily business? Customers pay, she pays for limes, wages, rent. Operating activities.
 
 > 1 C: "1. OPERATING: the main REVENUE-producing activities"
 
@@ -152,7 +152,7 @@ N034 · Loans to customers, deposits, and bonds that the dealer buys and sells e
 
 > 1 C: "BANK: loans, deposits, TRADING securities → OPERATING"
 
-N035 · And the dividend that is paid out? It goes to the owners. In a company and in a bank it is the same.
+N035 · And the dividend that is paid out? It goes to the owners, so in both a company and a bank it is financing.
 
 > 1 C: "DIVIDEND PAID: always FINANCING, bank or not"
 
@@ -218,7 +218,7 @@ N050 · There are fewer jars on the shelf, fifteen thousand less. So she turned 
 
 > 1 C: "STOCK down 15,000: + 15,000"
 
-N051 · And her suppliers wait for ten thousand more. She kept that money for the moment. Plus or minus?
+N051 · And she owes her suppliers ten thousand more than last year. Plus or minus?
 
 > 1 C: "CREDITORS up 10,000: plus or minus?" · H: 7 s
 
@@ -242,13 +242,13 @@ N056 · If you ever forget the signs, one sentence helps. More money in stock an
 
 > 1 C: "current ASSET up = cash DOWN · current LIABILITY up = cash UP"
 
-N057 · In the end the three buckets together must explain the change of cash from last year to this year. If they do not, look for a mistake.
+N057 · In the end, the three buckets together must explain the change in cash from last year to this year. If they do not, look for a mistake.
 
 > 1 C: "OPERATING + INVESTING + FINANCING = change in cash = reconciled with the BALANCE SHEET"
 
 ## Who need not make it?
 
-N058 · All companies have to, says the law, but four kinds are let off.
+N058 · All companies must prepare a cash flow statement, says the law, except four kinds that are exempt.
 
 > 1 C: "CASH FLOW STATEMENT: all companies except …"
 

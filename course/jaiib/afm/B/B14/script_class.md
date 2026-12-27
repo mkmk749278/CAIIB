@@ -66,7 +66,7 @@ N013 · And in which form? You remember, schedule three of the Companies Act is 
 
 > 1 C: "THIRD SCHEDULE of the BR Act: FORM A = balance sheet · FORM B = profit and loss"
 
-N014 · The words sound almost the same. Schedule three, companies. Third schedule, banks.
+N014 · The words sound almost the same: Schedule three is for companies, and the Third Schedule is for banks, with Form A for the balance sheet and Form B for profit and loss.
 
 > 1 C: "SCHEDULE III (Companies Act) ≠ THIRD SCHEDULE (BR Act)"
 
@@ -82,7 +82,7 @@ N017 · Section thirty, the audit. Any qualified auditor may do it, but may the 
 
 > 1 C: "SECTION 30: AUDIT · auditor chosen by the bank alone?"
 
-N018 · No. The Reserve Bank has to approve him before.
+N018 · No. The Reserve Bank has to give prior approval.
 
 > 1 C: "prior RBI APPROVAL of the auditor"
 
@@ -128,7 +128,7 @@ N028 · The second gate is section seventeen. A part of the profit has to go int
 
 > 1 C: "SECTION 17: transfer to the RESERVE FUND first"
 
-N029 · How large is it? In the act stands twenty per cent. But the Reserve Bank wants more from the commercial banks, twenty-five per cent.
+N029 · How large is it? The Act states twenty per cent. But the Reserve Bank requires commercial banks to transfer twenty-five per cent.
 
 > 1 C: "Act: not less than 20% · RBI for COMMERCIAL BANKS: 25% of net profit"
 
@@ -228,7 +228,7 @@ N052 · The thick one is the general ledger. It does not know Muthammal. It know
 
 > 1 C: "GENERAL LEDGER: control accounts: only TOTALS"
 
-N053 · It is a principal book of the bank, together with the cash book.
+N053 · It holds the control accounts for all the subsidiary ledgers, and together with the cash book it is a principal book of the bank.
 
 > 1 C: "PRINCIPAL BOOKS: GENERAL LEDGER · CASH BOOK (cash scroll)"
 
@@ -286,7 +286,7 @@ N066 · Ten. Until the thirtieth of June.
 
 > 1 C: "10 days: 30 JUNE"
 
-N067 · Net profit forty crore. The chairman says, section seventeen, so eight crore are enough.
+N067 · Net profit is forty crore. The chairman says, section seventeen, so eight crore is enough.
 
 > 1 C: "net profit 40 crore: 8 crore to the reserve?"
 
@@ -362,7 +362,7 @@ N084 · Lights out in the hall, only the lamp over the ledger.
 
 > 1 M: BANKING = deposits from the public to lend / invest → 29 write (Form A, Form B) · 30 audit · 31 send: 3 copies, 3 months · newspaper 6 months → 15: write off first · 17: reserve 20%, RBI 25% → 24(3): 20 days · 44A: majority + 2/3 → VOUCHER → SUBSIDIARY LEDGER → DAY BOOK → GENERAL LEDGER → daily TRIAL BALANCE
 
-N085 · Say the way of a slip. Which three stations come after the voucher?
+N085 · Trace the path of a slip. Which three stations come after the voucher?
 
 > 1 C: "VOUCHER → ? → ? → ?" · H: 11 s
 

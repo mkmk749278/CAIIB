@@ -37,13 +37,13 @@ Four. || FOUR
 Seven years later the patient walks again. But next door, in East Asia, whole banking systems have collapsed. So he comes back. || 1998: after the crisis in EAST ASIA
 Now the committee has another name, the Committee on Banking Sector Reforms. || 1998: COMMITTEE ON BANKING SECTOR REFORMS = NARASIMHAM II
 Eight per cent is not enough any more. Nine by two thousand, and ten by two thousand two. || CAPITAL: 9% by 2000 · 10% by 2002
-Bad loans should go to companies that do only this. Out of that came the asset reconstruction companies, and the SARFAESI Act of two thousand two. || ASSET RECONSTRUCTION COMPANIES → SARFAESI ACT, 2002
+Bad loans should go to companies that do only this. Out of that came the asset reconstruction companies, and the SARFAESI Act of two thousand two, which helps banks recover security from bad loans faster. || ASSET RECONSTRUCTION COMPANIES → SARFAESI ACT, 2002
 No tricks with old loans. Some banks gave a sick borrower a new loan, only so that he could pay the old one. That is evergreening. It must stop. || Stop EVERGREENING: a new loan to hide a bad one
 Strong banks should merge with strong banks. Not a strong one with a weak one. || MERGE STRONG with STRONG
 And the weak ones? They should lend little, and put new money only into safe things like government bonds. This is narrow banking, and it is asked. || NARROW BANKING: weak banks invest only in SAFE, short-term assets
 And the government should own less. Only thirty-three per cent of its banks. || GOVERNMENT'S SHARE → 33%
 This too was not done. The law wants at least fifty-one per cent even today. || Not done: the law keeps 51%
-From the same period came the Liquidity Adjustment Facility, with repo and reverse repo, which started in June two thousand. || LIQUIDITY ADJUSTMENT FACILITY: June 2000
+And in that same reform wave, to manage daily cash in the banking system, the Liquidity Adjustment Facility with repo and reverse repo started in June two thousand. || LIQUIDITY ADJUSTMENT FACILITY: June 2000
 How much capital did he want at the second visit, at the end? || 1998: capital, finally? || 7
 Ten per cent. || 10% by 2002
 What does narrow banking mean? || Narrow banking? || 9
@@ -67,14 +67,14 @@ The first. || 1991
 In match-the-following exam questions, Narasimham often appears alongside five other committee names, and each has one clear subject. || MATCH: name ↔ subject
 Chakravarty in eighty-five looked at the money system, that is at monetary policy. || CHAKRAVARTY, 1985: MONETARY SYSTEM
 Padmanabhan in ninety-five looked at how banks are inspected. We meet him next time. || PADMANABHAN, 1995: BANK SUPERVISION
-Khan in ninety-eight asked how banks and development banks could become one, universal banks. || KHAN, 1998: BANKS + DEVELOPMENT BANKS → universal banking
-Malhotra is insurance, and Bhatt is venture capital. || MALHOTRA: INSURANCE · BHATT: VENTURE CAPITAL
+The Khan committee in ninety-eight looked at how regular banks and development banks could merge into all-in-one universal banks. || KHAN, 1998: BANKS + DEVELOPMENT BANKS → universal banking
+And two more names to remember: the Malhotra committee looked at insurance, and the Bhatt committee looked at venture capital. || MALHOTRA: INSURANCE · BHATT: VENTURE CAPITAL
 Which committee looked at the monetary system? || Monetary system: committee? || 6
 Chakravarty. || CHAKRAVARTY
 And which at bank inspection? || Bank supervision: committee? || 6
 Padmanabhan. || PADMANABHAN
 ## And how is the patient today?
-Did the doctor help? Of twenty-seven government banks there are twelve today. || PUBLIC SECTOR BANKS: 27 → 12
+Now coming back to Narasimham's prescriptions, did the doctor help? Of twenty-seven government banks there are twelve today. || PUBLIC SECTOR BANKS: 27 → 12
 And three banks are named domestic systemically important banks, so large the country cannot let them fall: State Bank, HDFC Bank, and ICICI Bank. || DOMESTIC SYSTEMICALLY IMPORTANT: SBI · HDFC BANK · ICICI BANK
 So they must keep some more capital than the others. State Bank zero point eight per cent more. HDFC Bank zero point four, and ICICI Bank zero point two. || EXTRA CAPITAL: SBI 0.80% · HDFC 0.40% · ICICI 0.20%
 Which three banks are too important to fall? || Systemically important: which three? || 8

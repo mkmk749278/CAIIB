@@ -1,0 +1,131 @@
+# C20 · "What each rupee costs" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: C6.10 to C6.12 (cost of debt, preference shares, equity, retained earnings; CAPM, Gordon model, earnings yield).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module C · May / June 2027 · rules as on 31 December 2026". General knowledge of financial management; every sum solved in two ways, on a basic calculator.
+- Story: Tenkasi and Kuttalam: Ponnusamy, Sankari, aunt Valliammai, Arul, Thenmozhi, Isakki. Case: Tirumani Bank, Sattur: Subbulakshmi, Ezhil.
+- Greeting / goodbye: fresh for C20.
+===
+## Opening
+My own money costs me nothing, says Sankari. So Ponnusamy asks her a question. If you had put your six lakh into a deposit, what would it bring you? || OWN 6 LAKH: free?
+She thinks, and becomes quiet. Forty thousand a year, perhaps. That is what she gives up. So her own money has a price too. || what you GIVE UP is a cost = OPPORTUNITY COST
+Today we work out what each kind of money costs. Debt, preference shares, and equity. At the end comes the formula that the paper asks for more often than any other in this chapter, CAPM. || 1. DEBT · 2. PREFERENCE SHARES · 3. EQUITY: Gordon, earnings, CAPM
+## The cheapest money
+We begin with debt, because it is the cheapest. The lender gets a fixed interest, and he is paid first. He sleeps well, so he asks for little. || DEBT: paid first, fixed interest → LOW risk → CHEAP
+And the government helps too. Interest is deducted before tax. So we always count the cost of debt after tax. || INTEREST lowers the TAX → count it AFTER TAX
+Arul's company sells bonds of a hundred rupees, with ten rupees of interest a year. They are never paid back. Such a bond is called irredeemable. || BOND 100 · INTEREST 10 · never repaid = IRREDEEMABLE
+But selling bonds costs money, for the printing, the agents, and a small discount. Of a hundred rupees only ninety-five reach the company. These are the net proceeds. || NET PROCEEDS = what really comes in = Rs 95
+The tax is thirty per cent. Ten rupees of interest cost after tax only seven. || INTEREST after tax: 10 × 0.70 = Rs 7
+And now divide by what came in, not by what is printed on the paper. Seven by ninety-five is seven point three seven per cent. || 7 ÷ 95 = 7.37%
+As a formula. Interest times one minus the tax rate, divided by the net proceeds. || Kd = INTEREST × (1 − TAX) ÷ NET PROCEEDS
+Now you. Interest twelve rupees, tax twenty-five per cent, and ninety rupees came in. What does this bond cost? || INTEREST 12 · TAX 25% · NET PROCEEDS 90: Kd = ? || 16
+Ten per cent. Nine by ninety. || 12 × 0.75 = 9 · 9 ÷ 90 = 10%
+## If it is paid back one day
+Most bonds are paid back. Then there is a second cost. You received ninety-six, but you must give back a hundred. || REDEEMABLE: received 96, repay 100
+These four rupees you spread over the years. The bond runs for four years, so one rupee a year. || 4 ÷ 4 years = Rs 1 a year
+Interest after tax seven, plus one, is eight rupees a year. || 7 + 1 = Rs 8 a year
+Now divide by the average of what came in and what goes out. Ninety-six and a hundred, on average ninety-eight. || AVERAGE: (100 + 96) ÷ 2 = 98
+Eight by ninety-eight, that is eight point one six per cent. || 8 ÷ 98 = 8.16%
+The formula looks long, but it only says this. Interest after tax, plus the yearly part of the loss, by the average. || Kd = [INTEREST × (1 − TAX) + (REPAID − RECEIVED) ÷ YEARS] ÷ AVERAGE
+Be careful with one thing. The tax belongs only to the interest, not to those four rupees. Unless the question says so. || tax only on the INTEREST
+You receive ninety-five and give back a hundred and five after five years. How much is it for each year? || received 95 · repay 105 · 5 YEARS: a year? || 10
+Two rupees. || 10 ÷ 5 = Rs 2
+## In the middle
+Now let us look at preference shares. The holder gets a fixed dividend, and he gets it before the ordinary shareholders. || PREFERENCE SHARE: fixed DIVIDEND, before equity
+But it is a dividend. It is paid from the profit after tax. So there is no tax shield here, and you never multiply by one minus tax. || paid AFTER tax → NO TAX SHIELD → never × (1 − TAX)
+This is one of the mistakes that cost the most marks in this chapter. So say it once aloud, no tax with preference shares. || trap: tax on PREFERENCE DIVIDEND
+A share of a hundred, a dividend of twelve, and ninety-six came in. Twelve by ninety-six is twelve and a half per cent. || Kp = DIVIDEND ÷ NET PROCEEDS = 12 ÷ 96 = 12.5%
+If it is paid back, you do as with the bond. Received ninety-six, repaid a hundred and four, in four years. That is two rupees a year. || received 96 · repay 104 · 4 years → Rs 2 a year
+Twelve plus two is fourteen, by the average of a hundred. Fourteen per cent. || (12 + 2) ÷ 100 = 14%
+There is also a rule of bankers for these shares. If they must be paid back within twelve years, we count them as debt. If later, or never, as equity. || PREFERENCE SHARES repaid WITHIN 12 YEARS → DEBT · later or never → EQUITY
+A preference share is redeemed after eight years. For the ratio of debt to equity, what is it? || redeemed after 8 YEARS: DEBT or EQUITY? || 8
+Debt. || DEBT
+Preference dividend fifteen rupees, tax thirty per cent, received a hundred. What is the cost? || DIVIDEND 15 · TAX 30% · received 100: Kp = ? || 11
+Fifteen per cent. The tax rate was only there to catch you. || 15 ÷ 100 = 15%
+## The most expensive money
+And now equity. Nobody promises anything to the shareholder. If the business fails, he is paid last, and often there is nothing left. || EQUITY: paid LAST, no promise → HIGHEST risk → HIGHEST cost
+That is why he asks for the most. Equity is the most expensive money of all, and it has no tax shield either. || DEBT < PREFERENCE < EQUITY
+Among a term loan, a bond, a preference share and an equity share, which one costs the most? || TERM LOAN · BOND · PREFERENCE · EQUITY: highest cost? || 7
+Equity. || EQUITY
+But how do we find the number, if nobody has promised one? We look at what shareholders expect. For this there are several ways. || Ke = what shareholders EXPECT
+## Way one, dividend and growth
+The first way is Gordon's model. The shareholder gets a dividend, and he hopes that it grows. || GORDON, DIVIDEND GROWTH MODEL
+So divide the dividend of next year by today's price, and add the growth. || Ke = D1 ÷ P0 + g · D1 = NEXT year's dividend, P0 = price today, g = growth
+Next year's dividend is five rupees, the price fifty, the growth four per cent. Ten plus four is fourteen per cent. || 5 ÷ 50 + 4% = 10% + 4% = 14%
+The trap is the small word next. If the question gives you the dividend that was just paid, you must first let it grow by one year. || given D0, just paid → D1 = D0 × (1 + g)
+Ten rupees were just paid, and the growth is five per cent. So next year ten rupees fifty. The price is a hundred and five. Ten plus five, fifteen per cent. || 10 × 1.05 = 10.50 · 10.50 ÷ 105 = 10% + 5% = 15%
+And if the dividend is given in per cent, it is per cent of the face value, not of the price. Twelve per cent of a face value of ten rupees is one rupee twenty. || DIVIDEND 12% of FACE VALUE 10 = Rs 1.20
+The price was ninety-eight, and the growth four per cent. So the answer was only five point two two per cent. || 1.20 ÷ 98 + 4% = 1.22% + 4% = 5.22%
+You can turn the formula round, and ask for the price. Dividend by the difference between cost and growth. || P0 = D1 ÷ (Ke − g)
+Dividend next year eight rupees, required return fourteen per cent, growth six. What is the share worth? || D1 = 8 · Ke 14% · g 6%: PRICE? || 15
+A hundred rupees. Eight, divided by eight per cent. || 8 ÷ 0.08 = Rs 100
+Dividend next year six rupees, price sixty, growth five per cent. What does equity cost? || D1 = 6 · P0 = 60 · g 5%: Ke = ? || 13
+Fifteen per cent. || 10% + 5% = 15%
+## Way two, the earnings
+The second way is short. You take the earnings per share of next year, and divide by the price. This is the earnings yield. || EARNINGS YIELD: Ke = EPS ÷ PRICE
+Earnings ten rupees, price a hundred and fifty. What is the cost of equity? || EPS 10 · PRICE 150: Ke = ? || 11
+Six point six seven per cent. || 10 ÷ 150 = 6.67%
+There is one more way for a company with bonds. Take the return on its own bonds, and add a few per cent for the risk. || BOND YIELD + RISK PREMIUM
+## Way three, CAPM
+And now to the queen of this chapter. Capital Asset Pricing Model, CAPM. It has come up again and again, mostly as a sum with three numbers. || CAPM = CAPITAL ASSET PRICING MODEL
+Think of the bus to Kuttalam. You can sit inside. That is safe, and nobody pays you anything extra for it. || the SAFE seat = RISK-FREE RATE
+The safe seat in finance is a Treasury Bill of the government. Its return is the risk-free rate, R f. || Rf = RISK-FREE RATE, Treasury Bills, G-Secs
+Now you go to the share market, with all its bumps. The whole market brings you R m. What it brings above the safe seat is the reward for the bumps. || Rm = return of the MARKET · Rm − Rf = MARKET RISK PREMIUM
+And then there is the back seat, over the wheel. There you jump more than all the others. How much more, that is beta. || BETA = how strongly a share moves with the market
+Beta one means, the share moves like the market. Above one, it jumps more. Below one, it is calmer. And the safe seat has a beta of zero. || MARKET: beta 1 · more: above 1 · calmer: below 1 · RISK-FREE: 0
+Beta measures only the risk of the whole market. Nobody can escape it, not even with many different shares. We call it systematic risk. || BETA = SYSTEMATIC RISK, cannot be diversified away
+So the formula is easy to say. The safe return, plus beta times the reward for the bumps. || Ke = Rf + BETA × (Rm − Rf)
+Safe six per cent, market twelve, beta one point five. Twelve minus six is six. Times one point five is nine. Plus six is fifteen per cent. || 6 + 1.5 × (12 − 6) = 6 + 9 = 15%
+On the basic calculator do the bracket first. Twelve minus six, times one point five, plus six. Then it is right by itself. || keys: 12 − 6 × 1.5 + 6 =
+Your turn. Safe seven per cent, market thirteen, beta one point four. What does equity cost? || Rf 7% · Rm 13% · BETA 1.4: Ke = ? || 16
+Fifteen point four per cent. || 7 + 1.4 × 6 = 7 + 8.4 = 15.4%
+And one with a half. Safe five and a half per cent, market thirteen and a half, beta one point two five. What does equity cost? || Rf 5.5% · Rm 13.5% · BETA 1.25: Ke = ? || 17
+Fifteen and a half per cent. || 5.5 + 1.25 × 8 = 5.5 + 10 = 15.5%
+Safe twelve per cent, market sixteen, beta one point zero five. What does equity cost? || Rf 12% · Rm 16% · BETA 1.05: Ke = ? || 16
+Sixteen point two per cent. || 12 + 1.05 × 4 = 16.2%
+Now read slowly. If a question says, the market risk premium is eight per cent, then the subtraction is already done. Do not take off the safe rate again. || "MARKET RISK PREMIUM 8%" → already Rm − Rf → do NOT subtract again
+Safe six per cent, market risk premium eight per cent, beta one. What is it? || Rf 6% · RISK PREMIUM 8% · BETA 1: Ke = ? || 12
+Fourteen per cent. || 6 + 1 × 8 = 14%
+And it can be turned round, to find beta. Cost of equity sixteen, safe six, market fourteen. Ten above safe for the share, eight for the market. || BETA = (Ke − Rf) ÷ (Rm − Rf) = 10 ÷ 8 = 1.25
+## Is the share cheap?
+With CAPM you can also judge a price. It tells you what a share should bring for its risk. Compare this with what it really brings. || CAPM = what it SHOULD bring · compare with what it BRINGS
+Safe five per cent, market twelve, beta one point two five. It should bring thirteen point seven five. || should: 5 + 1.25 × 7 = 13.75%
+It brings sixteen. That is more than you may ask for. So the share is too cheap, underpriced, and you buy. || brings 16% > 13.75% → UNDERPRICED → buy
+If it brings less than it should, it is too expensive. Overpriced. Many turn this round under stress. More return, lower price. || brings LESS → OVERPRICED → sell · trap: they are not reversed
+A share should bring twelve per cent and brings ten. Underpriced or overpriced? || should 12% · brings 10%: = ? || 9
+Overpriced. || OVERPRICED
+## The money that was kept
+One kind of money is left, the profit that a firm keeps. Sankari thought that it is free. Now you know better. || RETAINED EARNINGS = kept profit
+It belongs to the shareholders. They could have had it as a dividend. So it costs about the same as equity. || cost of RETAINED EARNINGS ≈ cost of EQUITY, never zero
+Only a little less, because you need no agents, no printing, and no advertisement for it. New shares have these issue costs. They are called flotation costs. || NEW shares: + FLOTATION COST → a little more expensive than RETAINED EARNINGS
+What do retained earnings cost? Zero, or as much as equity without the issue costs? || RETAINED EARNINGS: zero, or like EQUITY? || 7
+Like equity. || like EQUITY, without FLOTATION COST
+## Sattur, Tirumani Bank
+Now let us test you with a match factory in Sattur. At Tirumani Bank, Subbulakshmi reads the file, and Ezhil is not allowed to light the lamp. || Tirumani Bank, Sattur · match factory
+Its bonds pay ten rupees on a hundred, a hundred rupees came in, and the tax is thirty per cent. What does the debt cost after tax? || INTEREST 10 · received 100 · TAX 30%: Kd = ? || 11
+Seven per cent. || 10 × 0.70 ÷ 100 = 7%
+Its preference shares pay eleven rupees, and a hundred came in. What do they cost after tax? || PREFERENCE DIVIDEND 11 · received 100: Kp = ? || 9
+Eleven per cent. No tax here. || 11%
+For equity it uses CAPM. Safe six and a half per cent, market twelve and a half, beta one point five. What does equity cost? || Rf 6.5% · Rm 12.5% · BETA 1.5: Ke = ? || 16
+Fifteen and a half per cent. || 6.5 + 1.5 × 6 = 15.5%
+Ezhil says, the kept profits cost nothing, so let us count them as zero. What do you tell him? || RETAINED EARNINGS = 0? || 8
+They cost about as much as equity. || NO: like EQUITY
+## Five questions, the way the paper asks them
+Subbulakshmi opens a window, and you get five questions, the way the paper asks them. First. Which source has no tax shield, a bond or a preference share? || 1. NO TAX SHIELD: BOND or PREFERENCE SHARE? || 7
+The preference share. || PREFERENCE SHARE
+Second. What does beta measure? || 2. BETA measures ? || 7
+The systematic risk, the risk of the whole market. || SYSTEMATIC RISK
+Third. Safe nine per cent, market twelve, beta one. The cost of equity? || 3. Rf 9% · Rm 12% · BETA 1: Ke = ? || 10
+Twelve per cent. || 9 + 1 × 3 = 12%
+Fourth. Next year's dividend four rupees, price eighty, growth seven per cent. What does equity cost? || 4. D1 = 4 · P0 = 80 · g 7%: Ke = ? || 13
+Twelve per cent. || 5% + 7% = 12%
+Fifth. Which one does not belong to the cost of equity? Gordon, CAPM, earnings yield, or the interest tax shield? || 5. NOT for EQUITY: GORDON, CAPM, EARNINGS YIELD, TAX SHIELD? || 9
+The tax shield. It belongs to debt. || INTEREST TAX SHIELD
+## From memory
+Look away from the slate now. || M: DEBT: interest × (1 − tax) ÷ net proceeds → PREFERENCE: dividend ÷ net proceeds, no tax → EQUITY: GORDON D1 ÷ P0 + g · EARNINGS EPS ÷ price · CAPM Rf + beta × (Rm − Rf) → brings more than it should: UNDERPRICED → RETAINED EARNINGS: never free
+Say the formula of CAPM once aloud. || CAPM = ? || 9
+The risk-free rate, plus beta, times market return minus risk-free rate. || Rf + BETA × (Rm − Rf)
+And Gordon's? || GORDON = ? || 8
+Next year's dividend by the price, plus growth. || D1 ÷ P0 + g
+Sankari writes a price beside her own six lakh for the first time. Fifteen per cent. And beside the bank's four lakh, ten. || OWN 6 lakh at 15% · BANK 4 lakh at 10%
+So what does all my money together cost, she asks? The middle, twelve and a half? Ponnusamy shakes his head. Not quite. || next: the WEIGHTED AVERAGE

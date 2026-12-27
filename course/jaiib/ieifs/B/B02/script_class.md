@@ -36,7 +36,7 @@ N006 · And that it becomes smaller each time is a law, the law of diminishing m
 
 > 1 C: "LAW OF DIMINISHING MARGINAL UTILITY: each further unit adds LESS"
 
-N007 · But careful. The joy in all still grows, only more slowly. After two mangoes you are happier than after one. Not until the extra joy is zero does the total stop growing.
+N007 · Be careful here. Your total satisfaction still keeps growing, just more slowly, after two mangoes you are happier than after one, and total utility stops growing only when the extra satisfaction hits zero.
 
 > 1 C: "TOTAL utility still rises, more and more slowly, until marginal utility = 0"
 
@@ -184,7 +184,7 @@ N041 · Second, the price of other things. If bananas get dearer, people come to
 
 > 1 C: "2. RELATED GOODS · SUBSTITUTES: banana dearer → mango demand UP"
 
-N042 · And if petrol gets dearer, fewer cars are sold, because they belong together. Those are complements.
+N042 · And if petrol gets costlier, fewer cars are sold, because they are used together. Those are complements.
 
 > 1 C: "COMPLEMENTS: petrol dearer → car demand DOWN"
 
@@ -260,7 +260,7 @@ N059 · Minus zero point five. They are complements.
 
 ## Rourkela, Brahmani Bank
 
-N060 · To Rourkela now. Brahmani Bank is looking at the shop of a customer before it gives him a larger limit. Joseph has watched him for a week, and Swati wants to know what it means.
+N060 · Now let us step away from Guddi's cart for a quick practice case in Rourkela, where Brahmani Bank is reviewing a shopkeeper's business before raising his limit, Joseph has watched the shop for a week, and Swati wants to know what it means.
 
 > 1 C: "Brahmani Bank, Rourkela"
 

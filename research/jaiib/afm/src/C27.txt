@@ -1,0 +1,122 @@
+# C27 · "A price that hangs on another price" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: C10.1 to C10.3 (derivatives, participants, futures, cost of carry).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module C · May / June 2027 · rules as on 31 December 2026". Reserve Bank of India Act 1934, section 45U(a) (definition of a derivative); for the rest general knowledge of financial markets. Prices are our own examples.
+- Story: Kuttalam: aunt Valliammai, Arul, Sankari, Isakki, Ponnusamy. Case: Nagavathi Bank, Palacode: Kavinila, Haroon.
+- Greeting / goodbye: fresh for C27.
+===
+## Opening
+Isakki and the tea seller have made a bet. If a kilo of mangoes costs more than eighty rupees in May, Isakki gets a free tea every day. If it costs less, he must sweep the stall. || a BET on the mango price in MAY
+Look closely. Nobody buys a mango here. And yet Isakki now runs to the market every morning and looks at the price. || no mango is bought, but the PRICE matters
+The value of his paper hangs on another price. That is what a derivative is, and it is the whole secret. || DERIVATIVE: its value hangs on ANOTHER price
+We look at what it is good for, at three kinds of people who trade in it, and then at the futures, with a sum that is settled every evening. || 1. WHAT it is · 2. WHO trades · 3. FUTURES or FORWARD · 4. the PRICE of a future
+## Derived from something
+The word derivative comes from derive. Its value is derived from something else, the underlying. That can be a share, a currency, an interest rate, gold or wheat. || UNDERLYING: share, currency, INTEREST RATE, index, commodity, credit
+The Reserve Bank of India Act has its own definition, in section forty-five U. An instrument that is settled on a future date, and whose value comes from changes in interest rates, exchange rates, credit ratings or prices of securities. || RBI ACT, 1934, section 45U: settled in the FUTURE, value from INTEREST, EXCHANGE RATE, CREDIT, PRICES
+You put in little or no money at the start. So a small movement can bring a large gain, or a large loss. We call this high leverage. || little money at the START = HIGH LEVERAGE
+There are four big families. Forwards, futures, options and swaps. || FORWARDS · FUTURES · OPTIONS · SWAPS
+What decides the value of a derivative? || value of a DERIVATIVE comes from ? || 7
+The price of its underlying. || the UNDERLYING
+## What is it good for?
+First, it moves a risk from one who fears it to one who is ready to carry it. This is hedging. || 1. RISK TRANSFER = HEDGING
+Careful, the risk does not disappear from the world. It only moves to another house. || risk is MOVED, not destroyed
+Second, everybody can see what the market expects for next March. We call it price discovery. || 2. PRICE DISCOVERY: what the market EXPECTS
+Third, more people trade, so buying and selling the thing itself becomes easier too. || 3. LIQUIDITY, lower costs
+But simple it is not. Prices and contracts here are more difficult than in the normal market. || NOT simple: pricing is COMPLEX
+Why do banks use forwards and other derivatives in the first place? || BANKS use DERIVATIVES mainly for ? || 8
+For hedging. || HEDGING
+High leverage, price discovery, simple pricing, regulated by the Reserve Bank. Which one does not fit derivatives? || HIGH LEVERAGE, PRICE DISCOVERY, SIMPLE PRICING, RBI regulated: which is wrong? || 9
+Simple pricing. || SIMPLE PRICING
+One more question about risk in banking. Jumping interest rates, exchange rates that swing, and strict supervision. Which of these does not raise the risk? || does NOT raise RISK: interest swings, currency swings, STRICT REGULATION? || 9
+Strict supervision. It lowers it. || STRICT REGULATION
+## Two market places
+Now let us see where people trade in it. You can make a contract between two, as Sankari did with her bank. Over the counter. || OVER THE COUNTER, OTC: between TWO
+Amount and day are as you like them. But if the other one fails, you stand there alone. || TAILOR-MADE · COUNTERPARTY RISK
+Or you go to an exchange. There all contracts are the same, like bricks. || EXCHANGE: STANDARDISED contracts
+And between buyer and seller stands a clearing house. It buys from the one and sells to the other. So nobody has to know the other. || CLEARING HOUSE between both → very little COUNTERPARTY RISK
+Forwards and swaps are over the counter. Futures are on an exchange. Options exist in both places. || OTC: FORWARDS, SWAPS · EXCHANGE: FUTURES · both: OPTIONS
+Swaps, futures, forwards. Which two are traded over the counter? || OTC: which two of SWAPS, FUTURES, FORWARDS? || 8
+Swaps and forwards. || SWAPS · FORWARDS
+A statement says, forwards are standardised and traded on an exchange. Right or wrong? || FORWARDS: STANDARDISED, on an EXCHANGE: right? || 7
+Wrong. That is the future. || WRONG: that is a FUTURE
+And another one. In India every derivative must end with a real delivery. Right or wrong? || every DERIVATIVE must be DELIVERED: right? || 7
+Wrong. Many are settled only in cash. || WRONG: many are CASH-SETTLED
+## Three people at the tea stall
+Now let us look at three people. The first one is Arul's company. It must pay for coal in dollars in March, and it is afraid that the dollar becomes expensive. || HEDGER: has a risk and wants to get RID of it
+So it fixes the price today. That is a hedger. An exporter does the same the other way round. He sells his dollars forward. || IMPORTER buys dollars forward · EXPORTER sells dollars forward
+The second one has no coal and no dollars. He believes that the dollar will rise, and bets on it. He is a speculator. || SPECULATOR: takes a risk on purpose, for a GAIN
+Many scold him. But without him the hedger would find nobody who takes the risk off his hands. || he takes the other side → LIQUIDITY
+The third one believes nothing. He sees that the same thing costs more in one place than in the other. So he buys here and sells there at the same moment. || ARBITRAGEUR: buys low, sells high, at the SAME time, without risk
+A farmer sells his wheat in January for a price in April, because he fears a fall. Which of the three is he? || FARMER fixes the price: = ? || 7
+A hedger. || HEDGER
+Somebody buys gold in Mumbai and sells it at once at a higher price in Chennai. Which of the three is he? || buys and sells at the SAME time: = ? || 7
+An arbitrageur. || ARBITRAGEUR
+And who takes an open risk on purpose? || takes RISK on purpose: = ? || 6
+The speculator. || SPECULATOR
+## The future
+Now to the future itself. It is a contract on an exchange to buy or sell a fixed amount of something, on a fixed day, at a price that is agreed today. || FUTURE: exchange, fixed AMOUNT, fixed DAY, price agreed TODAY
+It binds both, like the forward. But the exchange wants to be sure that everybody can pay. || BINDING on both
+So at the start each one puts down a deposit, the initial margin. || INITIAL MARGIN = deposit at the start
+And every evening there is a settlement. Whoever lost today pays today, and whoever won gets it today. This is called mark to market. || MARK TO MARKET, MTM: settled EVERY DAY
+If the deposit falls below a certain line, the maintenance margin, he must fill it up again. || MAINTENANCE MARGIN = the lowest line → top up
+Let us go along for two days. You buy a future on a thousand dollars at eighty-five. || BUY 1,000 dollars at 85.00
+On the first evening it stands at eighty-five forty. Forty paise times a thousand. Four hundred rupees come to you. || DAY 1: 85.40 → + 0.40 × 1,000 = + Rs 400
+On the second evening it is eighty-five ten. What happens, and how much is it? || DAY 2: 85.10 → ? || 14
+You pay three hundred rupees. We count from yesterday's price, not from the first one. || 85.10 − 85.40 = −0.30 × 1,000 = − Rs 300
+Both days together, plus a hundred. And that is exactly the ten paise by which the price is above eighty-five. || + 400 − 300 = + Rs 100 = 0.10 × 1,000
+Must you take a thousand dollars home in the end? Hardly anybody does. Before the last day you sell what you bought, and you are out. || CLOSE OUT: the opposite trade before the last day
+You have sold a future. How do you get out of it before the last day? || SOLD a future: how do you CLOSE it? || 7
+You buy the same one. || BUY it back
+## Future or forward?
+This comparison has come up nine times. So put the two next to each other. || FORWARD | FUTURE
+The forward is made between two, to measure. The future is made on an exchange, in standard size. || OTC, TAILOR-MADE | EXCHANGE, STANDARD
+The forward is settled once, at the end. The future every evening. || settled at MATURITY | settled DAILY
+With a forward, the other one can fail. With a future, the clearing house stands in between. || high COUNTERPARTY RISK | CLEARING HOUSE, very low
+A forward needs no margin. A future needs one from the first day. || no margin by rule | INITIAL MARGIN
+Which one of them would Sankari choose, for five thousand dollars on the fourteenth of March exactly? || SANKARI: 5,000 dollars, 14 MARCH: which? || 9
+The forward. The exchange has only fixed sizes and fixed days. || FORWARD
+Daily settlement, clearing house, standard size. Which of the two is this? || DAILY settlement, CLEARING HOUSE, STANDARD: = ? || 7
+The future. || FUTURE
+An exporter has sold ten thousand dollars forward at eighty-three. On the day the market stands at eighty-seven. How many rupees does he get? || FORWARD: 10,000 dollars at 83 · market 87: gets ? || 12
+Eight lakh thirty thousand. He is bound. || 10,000 × 83 = Rs 8,30,000
+## What must a future cost?
+How much may a future on gold cost? Think as a trader. You could also buy the gold today and keep it until March. || buy TODAY and KEEP it?
+Then you pay today's price, plus the interest for your money, plus the store. || SPOT + INTEREST + STORAGE
+And if the thing brings you something in the meantime, like the dividend of a share, you take that off. || − INCOME
+This is the cost of carry. The future costs the spot price, plus what it costs to carry it, minus what it brings. || COST OF CARRY: FUTURE = SPOT + CARRYING COST − INCOME
+Spot a hundred rupees, interest for the time two, store one, no income. A hundred and three. || 100 + 2 + 1 − 0 = Rs 103
+The fees of the broker and the taxes on the trade do not belong to this theoretical price. || NOT part: BROKERAGE, transaction TAXES
+Spot four hundred, interest twelve, dividend five. What should the future cost? || SPOT 400 · INTEREST 12 · DIVIDEND 5: FUTURE = ? || 11
+Four hundred and seven. || 400 + 12 − 5 = 407
+Spot price, interest, brokerage, income. Which of these is not part of the price of a future? || NOT part: SPOT, INTEREST, BROKERAGE, INCOME? || 8
+The brokerage. || BROKERAGE
+## Palacode, Nagavathi Bank
+Now let us test you with tomatoes in Palacode. At Nagavathi Bank, Haroon has a crate under his desk, and Kavinila asks him one thing after the other. || Nagavathi Bank, Palacode
+A ketchup factory needs tomatoes in June, and it is afraid of a high price. It fixes the price today. Hedger or speculator? || KETCHUP FACTORY fixes the price: = ? || 7
+A hedger. || HEDGER
+It makes a contract for exactly forty tonnes, with one trader, without an exchange. What kind of contract is it? || 40 TONNES, with one trader, no exchange: = ? || 8
+A forward. || FORWARD
+Haroon has bought a future on a hundred shares at two hundred. In the evening it stands at one hundred and ninety-six. What does he pay or get? || FUTURE: 100 SHARES at 200 → 196: ? || 12
+He pays four hundred rupees. || −4 × 100 = − Rs 400
+His deposit was two thousand, and the lowest line is eighteen hundred. Must he pay something in? || MARGIN 2,000 − 400 · lowest line 1,800: pay in? || 11
+Yes. Only sixteen hundred are left. || 1,600 < 1,800 → TOP UP
+## Five questions, the way the paper asks them
+Haroon wipes tomato juice from the slip, and you get five questions, the way the paper asks them. First. In which act does the definition of a derivative for the Reserve Bank stand? || 1. DERIVATIVE defined in which ACT? || 8
+In the Reserve Bank of India Act, section forty-five U. || RBI ACT, 1934, section 45U
+Second. How often is a future settled? || 2. FUTURE: settled how often? || 6
+Every day. || DAILY, mark to market
+Third. Do derivatives remove the risk from the world? || 3. RISK: removed or transferred? || 7
+No. They transfer it. || TRANSFERRED
+Fourth. Who earns without risk from two different prices? || 4. two PRICES, no risk: who? || 7
+The arbitrageur. || ARBITRAGEUR
+Fifth. In a forward, who can walk away, the buyer, the seller, or nobody? || 5. FORWARD: who may walk away? || 7
+Nobody. || NOBODY
+## From memory
+Think of the tea stall in May. || M: DERIVATIVE: value from the UNDERLYING, RBI Act 45U → HEDGER gives risk away · SPECULATOR takes it · ARBITRAGEUR two prices → FORWARD: OTC, tailor-made, at the end · FUTURE: exchange, standard, daily, margin → PRICE = SPOT + carrying cost − income
+Forward or future. Name the four differences once. || FORWARD or FUTURE: 4 differences = ? || 16
+Place, size, day of settlement, and the risk that the other side fails. || PLACE · SIZE · SETTLEMENT · COUNTERPARTY RISK
+And how do you work out the price of a future? || FUTURE = ? || 9
+Spot, plus carrying cost, minus income. || SPOT + CARRYING COST − INCOME
+In the evening Isakki sits at the stall and is not happy. If mangoes become cheap, I must sweep, he says. I want only the good half of the bet. || only the GOOD half?
+Arul smiles. That exists. But it costs something, right at the start. || next: OPTIONS and SWAPS

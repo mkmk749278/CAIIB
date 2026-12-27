@@ -32,11 +32,11 @@ N005 · The foreign exchange market is the largest market in the world. In one d
 
 > 1 C: "LARGEST financial market: 9.6 TRILLION DOLLARS a day (April 2025)"
 
-N006 · Three years before it was seven and a half.
+N006 · Just three years earlier, that daily figure was seven and a half trillion.
 
 > 1 C: "Old: 7.5 trillion (2022)"
 
-N007 · It has no hall. It is a net of banks and screens, over the counter. Some of it also runs on exchanges, for example currency futures.
+N007 · It has no hall. It is a network of banks and screens trading over the counter. Some of it also runs on exchanges, for example currency futures.
 
 > 1 C: "Mostly OVER THE COUNTER (OTC) · a part on exchanges"
 
@@ -60,7 +60,7 @@ N012 · Most of it happens in four places. London first, then America, Singapore
 
 > 1 C: "75% in 4 places: UNITED KINGDOM · USA · SINGAPORE · HONG KONG"
 
-N013 · And nobody writes a bill for the service. The bank earns by the small gap between its two prices.
+N013 · And nobody writes a bill for this service. The bank earns from the small gap between its buying price and its selling price.
 
 > 1 C: "No separate charge: the bank earns on the GAP between two prices"
 
@@ -238,7 +238,7 @@ N055 · Now, who are the players in this market? On top sits the Reserve Bank, w
 
 > 1 C: "RBI · AUTHORISED DEALERS CATEGORY I: banks"
 
-N056 · category two covers smaller dealers, such as some co-operative banks and money changers, while primary dealers hold a limited category three licence. And for currency futures, the exchanges and their clearing houses are allowed too.
+N056 · Category two covers smaller dealers, such as some co-operative banks and money changers. Category three is a limited licence held by primary dealers. And for currency futures, the exchanges and their clearing houses are allowed too.
 
 > 1 C: "PRIMARY DEALERS: category III · exchanges, clearing corporations: currency derivatives"
 
@@ -288,7 +288,7 @@ N067 · The banks made it themselves, it is not a government body. It writes the
 
 > 1 C: "SELF-REGULATORY: uniform RULES for forex business"
 
-N068 · It also trains the staff of banks, and it helps when two members quarrel.
+N068 · It also trains bank staff, and helps settle disputes between two members.
 
 > 1 C: "TRAINS bank staff · helps to settle disputes · speaks for members with RBI"
 
@@ -300,11 +300,11 @@ N070 · Brokers are not members. FEDAI only gives them a certificate, it accredi
 
 > 1 C: "BROKERS: ACCREDITED, NOT members"
 
-N071 · It does not make the price of the dollar. And one daily number that it gave before comes from FBIL since April twenty twenty-six.
+N071 · It does not make the price of the dollar. And the daily rate that FEDAI used to publish earlier now comes from FBIL since April twenty twenty-six.
 
 > 1 C: "Rate for the banks' overnight position: FBIL since 6 APRIL 2026 (old: FEDAI)"
 
-N072 · Now the order of birth. The Indian Banks' Association in forty-six, then FEDAI, then FIMMDA in ninety-eight, and FBIL the youngest.
+N072 · Now keep the order in which they were founded straight: the Indian Banks' Association in forty-six, then FEDAI, then FIMMDA in ninety-eight, and FBIL the youngest.
 
 > 1 C: "ORDER: IBA 1946 → FEDAI 1958 → FIMMDA 1998 → FBIL 2014"
 
@@ -326,7 +326,7 @@ N076 · The Indian Banks' Association.
 
 ## Ujjain, Kalisindh Mercantile Bank
 
-N077 · A cloth mill in Ujjain exports for the first time. At Kalisindh Mercantile Bank Tarun has their order, and Lakshmi listens in.
+N077 · Now let us test this at a branch. A cloth mill in Ujjain exports for the first time, and at Kalisindh Mercantile Bank, Tarun has their order while Lakshmi listens in.
 
 > 1 C: "Kalisindh Mercantile Bank, Ujjain"
 

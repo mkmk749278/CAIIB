@@ -98,7 +98,7 @@ N021 · Forty-five I C, the savings of the company itself. Each year, before the
 
 > 1 C: "Section 45-IC: RESERVE FUND, at least 20% of NET PROFIT, before any dividend"
 
-N022 · The options say ten. If the company takes something out of this fund, it must tell the Reserve Bank within twenty-one days.
+N022 · Exam options often try to trap you with ten per cent, so remember twenty. If the company takes something out of this fund, it must tell the Reserve Bank within twenty-one days.
 
 > 1 C: "NOT 10% · use of the fund: report in 21 DAYS"
 
@@ -114,7 +114,7 @@ N025 · From this take away old losses, and things that are only on paper, like 
 
 > 1 C: "− accumulated losses − deferred expenses − intangible assets"
 
-N026 · Then look at what the company has lent to its own sisters and to other finance companies. What is more than ten per cent of the owned fund is deducted as well.
+N026 · Then look at what the company has lent to its sister companies and to other finance companies. What is more than ten per cent of the owned fund is deducted as well.
 
 > 1 C: "− money in GROUP COMPANIES and other NBFCs above 10% of owned fund = NET OWNED FUND"
 
@@ -172,7 +172,7 @@ N039 · But one limit stays. A bank may not put too much of its capital into one
 
 > 1 C: "EXPOSURE LIMITS to one borrower or group: still there"
 
-N040 · What we may not do, is asked nine times. A bridge loan. That is money until other money comes, until their bonds are sold. Forbidden.
+N040 · What a bank is not allowed to do has been asked nine times in past exams. First, a bridge loan, money given until other funds arrive, such as until their bonds are sold, is forbidden.
 
 > 1 C: "NO BRIDGE LOANS"
 
@@ -184,11 +184,11 @@ N042 · Paying for the shares that they buy. Forbidden too.
 
 > 1 C: "NO finance for their INVESTMENT in shares"
 
-N043 · And we may not take over bills that they have discounted, except when a maker of lorries or scooters has sold to his dealer.
+N043 · And we may not take over trade bills that they have already bought at a discount, except when a maker of lorries or scooters has sold to his dealer.
 
 > 1 C: "NO rediscounting of their bills, except maker-to-dealer bills for VEHICLES"
 
-N044 · So if a finance company giving solar loans sees rising bad loans, the safer exam answer is co-lending, meaning it lends together with a bank to share the risk.
+N044 · On the other hand, if a finance company giving solar loans sees rising bad loans, a safer way to work with a bank, and a common exam answer, is co-lending, where both lend together to share the risk.
 
 > 1 C: "Rising defaults → CO-LENDING with a bank, share the risk"
 
@@ -306,7 +306,7 @@ N071 · The peer to peer platform and the account aggregator stay in the base la
 
 > 1 C: "BASE: + P2P, ACCOUNT AGGREGATOR"
 
-N072 · In the middle layer live also the housing finance companies, the core investment companies, and the two for roads and power, even if they are small.
+N072 · The middle layer also holds housing finance companies, core investment companies, and the two infrastructure finance NBFCs, IFC and IDF, even if they are small.
 
 > 1 C: "MIDDLE: + HOUSING FINANCE, CORE INVESTMENT, INFRASTRUCTURE companies, any size"
 

@@ -21,8 +21,10 @@ No. It has grown. If people live better, we do not know yet. || That is GROWTH o
 ## How to measure a good life
 Then what do we measure, if not only money? The United Nations takes three things. How long do people live? How long do they go to school? And what do they earn? || Three questions: how long, how learned, how much
 Together this is the Human Development Index. Life, school, income. || HUMAN DEVELOPMENT INDEX (HDI): LIFE EXPECTANCY · EDUCATION · INCOME per head (GNI, PPP)
+The income in it is the gross national income per person, compared at equal prices. || HDI income: GNI PER CAPITA at PURCHASING POWER PARITY
 In India we also have a measure for the opposite, the Multidimensional Poverty Index. And it does not ask for your salary at all. It asks, what are you lacking? || NATIONAL MULTIDIMENSIONAL POVERTY INDEX (MPI), NITI Aayog
 There are three fields again. Health, education, and how one lives, with water, a toilet, a cooking stove, power. In all there are twelve points. || HEALTH · EDUCATION · STANDARD OF LIVING · equal weight · 12 indicators
+For India, NITI Aayog brings out this index. || NATIONAL MPI: by NITI AAYOG · 3 fields, 12 indicators
 Each thing that is missing gives points. If a family has a third of all the points or more, it counts as poor. || Poor = a score of ONE THIRD (33.33%) or more
 In twenty sixteen it was one Indian in four. Five years later it was about one in seven. || 24.85% (2015-16) → 14.96% (2019-21)
 The older way was a line in rupees. How much does a person need so that he gets enough to eat? One expert, Rangarajan, said in twenty fourteen, nine hundred and seventy-two rupees a month in the village, and fourteen hundred and seven in town. || POVERTY LINE, RANGARAJAN 2014: Rs 972 (rural) · Rs 1,407 (urban) a month per person
@@ -38,6 +40,7 @@ Then there is the participation rate. Of a hundred grown people, how many work o
 Those who do not even look are not in it. A student, or a grandmother. || Not counted: people who do not look for work
 You met a hidden kind of unemployment in the first classes. Five brothers on a field that needs three. Two are there, but the harvest would be the same without them. || DISGUISED UNEMPLOYMENT: mostly in AGRICULTURE
 And there is a new worry. The economy grows, and yet there are hardly more jobs, because a machine does the work. This is jobless growth. || JOBLESS GROWTH: GDP rises, jobs hardly do · capital-intensive technology
+You see it in the labour force survey of the statistics ministry. The output climbs, and the number of jobs hardly follows. || PERIODIC LABOUR FORCE SURVEY, statistics ministry · output up, jobs flat
 A woman worked for one hour on Tuesday, and not at all on the other six days. How does the weekly count see her? || One hour on Tuesday, nothing else: weekly status? || 6
 As employed. || EMPLOYED
 ## How unequal are we?
@@ -58,14 +61,18 @@ For the town, it means more people on the same land. How many people live on one
 Fifteen lakh people in a district of three thousand square kilometres. How many live on one square kilometre? || 15,00,000 people · 3,000 sq km: density? || 10
 Five hundred. || 15,00,000 ÷ 3,000 = 500 per sq km
 Until lately, somebody who went away lost his cheap grain, because the ration card belonged to the shop at home. Now there is One Nation, One Ration Card, and it works everywhere. Dinesh shows his card in Itarsi, and gets his rice. || ONE NATION ONE RATION CARD (2019): the same card in any State
+It began in twenty nineteen. || ONE NATION, ONE RATION CARD: 2019
 He need not give back his card at home, or ask for a new one. || No new card needed
 And for people like him, without a contract and without a pension fund, there is a register, e-Shram. Each one gets a number. || e-SHRAM (August 2021): national database of UNORGANISED workers · more than 31 crore
+It was opened in August twenty twenty-one, and more than thirty-one crore workers are in it. || E-SHRAM: August 2021 · over 31 CRORE workers
 Someone who has a provident fund from his firm does not belong in it. It is meant for the others. || NOT for workers with EPFO
 ## What helps?
 Anusuya asks Mythili to say what she would do, if she were the government for one day. || What reduces poverty and unemployment?
 Mythili counts the steps slowly on Rani's bricks: labour-intensive factories, skill training, rural roads, and a bank account for every family. || Labour-intensive industry · skills · rural infrastructure · financial inclusion
 Guaranteed work in the villages in the lean months. Money that goes straight into the account. And loans for women's groups, now up to twenty lakh rupees without security. || Guaranteed rural work · DIRECT BENEFIT TRANSFER · self-help groups: up to Rs 20 LAKH without collateral
 For these women's groups there is a mission of its own, for the villages, the National Rural Livelihoods Mission. A group must have been active for six months, keeping its own books. || DAY-NRLM = Deendayal Antyodaya Yojana, NATIONAL RURAL LIVELIHOODS MISSION · groups of women · at least 6 months active
+Its full name begins with Deendayal Antyodaya Yojana. It came in twenty eleven, out of an older scheme for self-employment in the villages. || DAY-NRLM = DEENDAYAL ANTYODAYA YOJANA, National Rural Livelihoods Mission · 2011, from SGSY
+And the free grain for the poorest and the priority households has its own name too, Pradhan Mantri Garib Kalyan Anna Yojana. || PMGKAY: free grain for ANTYODAYA and PRIORITY households
 You see that it is not only gifts. A gift helps today. Training helps when I am no longer there, says Anusuya. || Not only cash: skills and work
 Four troubles stand in the paper. Poverty, growth without jobs, inequality, and migration that strains the towns. Which of them are challenges for India? || Poverty · jobless growth · inequality · migration: which are India's challenges? || 7
 All four. || ALL FOUR

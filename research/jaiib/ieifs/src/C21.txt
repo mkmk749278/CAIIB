@@ -17,7 +17,8 @@ SEBI regulates shares, and also the mutual funds. It has had its own law since n
 IRDAI regulates insurance, by the law of ninety-nine. || IRDAI: insurance · 1999
 PFRDA regulates pensions. It began in two thousand three, and got its law in twenty thirteen. || PFRDA: pensions · 2003, law 2013
 These four in the order of their birth are a favourite question. Bank, shares, insurance, pension. || ORDER: RBI → SEBI → IRDAI → PFRDA
-There are two smaller ones too. IBBI is for firms that cannot pay any more, and IFSCA is for GIFT City. || IBBI: insolvency · IFSCA: international centres (GIFT City)
+Each has its own board, and the sizes are asked too. SEBI nine, IRDAI ten, PFRDA seven, and the Reserve Bank at most twenty-one. || BOARD MEMBERS: SEBI 9 · IRDAI 10 · PFRDA 7 · RBI up to 21
+There are two smaller regulators too: IBBI handles firms that cannot pay their debts, and IFSCA regulates GIFT City, India's international financial hub. || IBBI: insolvency · IFSCA: international centres (GIFT City)
 RERA is for flats and builders. It appears in the options, but it does not regulate money. || RERA: real estate, NOT a financial regulator
 Below the big table there is a smaller one that meets more often, the sub-committee. There the Governor of the Reserve Bank sits at the head. || FSDC SUB-COMMITTEE · Chair: RBI GOVERNOR
 It looks at the stability of the whole system, it helps the regulators to work together, and it cares for financial literacy and inclusion. || Stability · coordination · FINANCIAL LITERACY · INCLUSION
@@ -30,13 +31,17 @@ Who regulates mutual funds? || Mutual funds: regulator? || 6
 SEBI. || SEBI
 ## The oldest one
 The idea of the Reserve Bank came from a commission in nineteen twenty-six, the Hilton Young Commission. || HILTON YOUNG COMMISSION, 1926 → RBI
+At first it belonged to private shareholders. On the first of January, nineteen forty-nine, it was nationalised. || NATIONALISED: 1 JANUARY 1949
 What is it there for? The first lines of its law say it. To issue notes, to keep reserves, and to keep prices stable, while keeping growth in mind. || AIM: PRICE STABILITY first, with GROWTH in mind
 The order matters: price stability first, growth second. In the exam, a common trap option flips this order. || NOT: growth first
 At its top is the Central Board. The Governor and up to four Deputy Governors. || CENTRAL BOARD: GOVERNOR + up to 4 DEPUTY GOVERNORS
+The government appoints the Governor, under section eight of the Act. || GOVERNOR: appointed by the CENTRAL GOVERNMENT, RBI Act section 8
 Then four directors from the four Local Boards, ten more from the government, and up to two government officers. Together at most twenty-one. || + 4 from LOCAL BOARDS + 10 nominated + 2 officials = up to 21
 The Governor is Sanjay Malhotra, number twenty-six, since the eleventh of December, twenty twenty-four. || GOVERNOR: SANJAY MALHOTRA, 26th, since 11 December 2024
+His term is three years. || TERM: 3 YEARS
 The rate of interest is decided by a smaller group, the Monetary Policy Committee. Six people, three from the Reserve Bank, and three from outside, chosen by the government. || MONETARY POLICY COMMITTEE (MPC): 3 from RBI + 3 chosen by the GOVERNMENT = 6
 The Governor is in the chair, and they decide on the repo rate. || Chair: GOVERNOR · decides the POLICY REPO RATE
+At least four must be there. And if it is three against three, the Governor votes once more. || QUORUM 4 · 3 : 3 → CASTING VOTE of the Governor
 And what does it not do? Taxes and spending, that is fiscal policy, and it belongs to the government. Foreign trade policy as well. || NOT RBI: FISCAL POLICY · FOREIGN TRADE POLICY · mutual funds
 How many Deputy Governors may there be at most? || Deputy Governors: at most? || 6
 Four. || 4
@@ -46,13 +51,16 @@ Issuing notes, watching finance companies, fixing taxes. What is not the work of
 Fixing taxes. || TAXES = FISCAL POLICY
 ## A bank for the banks
 Our bank also has an account, and it is with the Reserve Bank. So it is the banker of the banks, and of the government. || BANKER TO BANKS · BANKER TO THE GOVERNMENT
-A part of our deposits lies there as cash reserve, CRR. Since December twenty twenty-five, it is calculated in two halves: from the first to the fifteenth of a month, and from the sixteenth to the end. || CASH RESERVE RATIO (CRR): average over 1st to 15th, 16th to month-end
+It also manages the debt of the government, and sells its bonds. || DEBT MANAGER of the government · sections 20 to 21A
+A part of our deposits lies there as cash reserve, CRR. Since December twenty twenty-five, banks calculate it in two fixed halves each month: from the first to the fifteenth, and from the sixteenth to the end. || CASH RESERVE RATIO (CRR): average over 1st to 15th, 16th to month-end
+You find that in section forty-two of the Reserve Bank Act. || CRR: RBI ACT, section 42
 Now imagine that a healthy bank has no cash one evening, and nobody lends to it. The Reserve Bank gives it a loan against security. It is the lender of last resort. || LENDER OF LAST RESORT, section 18: short loan to a SOUND bank, against security
 Not for a bank that is already broken. || NOT to rescue an insolvent bank
 And its computer has a name, e-Kuber, after the god of treasure. All accounts and auctions run there. || e-KUBER: RBI's CORE BANKING SYSTEM
 It also watches how money travels, by cheque and by wire, under the Payment and Settlement Systems Act of two thousand seven. If one bank there does not pay, others could fall with it. That is systemic risk. || PAYMENT AND SETTLEMENT SYSTEMS ACT, 2007 → against SYSTEMIC RISK
 One such road you use every month. NACH takes instalments and pays salaries for many people at once. NPCI runs it, and the Reserve Bank watches. || NACH = NATIONAL AUTOMATED CLEARING HOUSE: instalments, salaries · run by NPCI · overseen by RBI
 And inside the Reserve Bank there is a board that looks at how the banks are supervised, since ninety-four, the Board for Financial Supervision. || BOARD FOR FINANCIAL SUPERVISION (BFS), 1994
+The way it looks is called risk-based supervision. Officers go into the bank, on site, and they read its reports from afar, off site. Both together. || RISK-BASED SUPERVISION = ON-SITE + OFF-SITE
 What is the name of the Reserve Bank's computer system? || RBI's core banking system? || 6
 e-Kuber. || e-KUBER
 A sound bank needs cash for one night, and the Reserve Bank lends. What do we call this role? || Cash for a sound bank, when nobody lends: role? || 7
@@ -62,7 +70,8 @@ NPCI. || NPCI
 ## Jamna Bai's pink note
 There is a knock. Jamna Bai has found a note of two thousand in an old blouse, and she is afraid that it is worth nothing. || Rs 2,000 note
 Only the Reserve Bank may issue notes. One note is different, the one rupee note. That comes from the government, and all coins too. || NOTES: RBI · Rs 1 NOTE and all COINS: GOVERNMENT
-A trap says that the Reserve Bank makes the ten rupee coins. It only brings them to the people. || Rs 10 coin: minted by the GOVERNMENT, not RBI
+This is section twenty-two. || NOTES: RBI ACT, section 22
+A common exam trap says that the Reserve Bank issues ten rupee coins, when in fact it only distributes them for the government. || Rs 10 coin: minted by the GOVERNMENT, not RBI
 By value the notes of the Reserve Bank are about ninety-eight per cent, and coins and one rupee notes the rest. || RBI notes about 98% · coins and Rs 1 notes about 2%
 In May twenty twenty-three it took the two thousand rupee note back. This was done under the Clean Note Policy. || Rs 2,000 notes withdrawn, May 2023: CLEAN NOTE POLICY
 It was not like twenty sixteen. The note is still legal tender. || Still LEGAL TENDER, not demonetised
@@ -79,8 +88,12 @@ Every depositor is insured up to five lakh rupees in one bank. This is done by D
 Interest is counted in. And if you have money in three branches of the same bank, it is added together. || PRINCIPAL + INTEREST · all branches of ONE bank added together
 Four lakh here and three lakh in Bhopal, in the same bank, make seven lakh in total, and only five lakh is insured. || 4 + 3 = 7 lakh in one bank → insured 5 LAKH
 In two different banks, each part would be insured for itself. || Two BANKS: each insured separately
-DICGC is one of five such subsidiaries of the Reserve Bank. The second prints notes, that is the Note Mudran company. || RBI's 5 SUBSIDIARIES: DICGC · BRBNMPL (prints notes)
-ReBIT looks after its computers and their safety, IFTAS after the networks of the banks, and the Innovation Hub after new ideas. || ReBIT (IT, cyber safety) · IFTAS (networks) · RBI INNOVATION HUB
+And if a bank does not answer her complaint within thirty days? Then there is the ombudsman of the Reserve Bank. || COMPLAINT not solved in 30 DAYS → RBI OMBUDSMAN
+Since July twenty twenty-six he can award up to thirty lakh rupees for a loss, and three lakh for the trouble. Before, it was twenty lakh, and one lakh. || SCHEME 2026: Rs 30 LAKH + Rs 3 LAKH (old: 20 + 1)
+DICGC is one of five wholly owned subsidiaries of the Reserve Bank; the second is the Note Mudran company, which prints currency notes. || RBI's 5 SUBSIDIARIES: DICGC · BRBNMPL (prints notes)
+The other three are ReBIT for cyber safety and computers, IFTAS for banking networks, and the Innovation Hub for new financial technology. || ReBIT (IT, cyber safety) · IFTAS (networks) · RBI INNOVATION HUB
+Two names no longer belong here, NABARD and the National Housing Bank. The government owns them now. || NOT subsidiaries today: NABARD, NHB
+And one centre teaches people about money, the National Centre for Financial Education. The Reserve Bank founded it together with the other regulators. || NCFE: promoted by RBI, SEBI, IRDAI, PFRDA
 Dr Bhavna has three lakh in Itarsi and four lakh in Indore, in the same bank. How much is insured? || Same bank: 3 lakh + 4 lakh: insured? || 9
 Five lakh. || Rs 5 LAKH
 And how many subsidiaries has the Reserve Bank? || RBI's subsidiaries? || 6

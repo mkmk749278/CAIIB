@@ -9,7 +9,7 @@
 ## Opening
 Leave the shutter half down, please. We have twenty minutes before the first customer, and I want the whole branch to hear this. || JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026
 First Halke. His dollars come in three months, and he wants to fix the price today. Yes, he can. It is called a forward, and the bank tells him today how many rupees he will get. || Halke: a FORWARD fixes the price today
-It is no gift. The price contains the difference between the interest in India and the interest in America. So his dollar price depends on interest rates. || FORWARD PRICE = spot + INTEREST DIFFERENCE
+The bank is not guessing this price. It simply reflects the difference between interest rates in India and interest rates in America. So his dollar price depends on interest rates. || FORWARD PRICE = spot + INTEREST DIFFERENCE
 And this is our whole class. No market is alone. On the fourth of December the Reserve Bank raised one rate, and before lunch four prices had moved in this branch. || One rate, FOUR prices
 Let us see how the markets are linked, what linked them, what is good about it, what is dangerous, and why they are still not all the same. || 1. The links 2. What built them 3. Benefits 4. Dangers 5. Still different 6. How far?
 ## What does linked mean?
@@ -39,9 +39,9 @@ The external benchmark rate. || EBLR
 What replaced the automatic treasury bills in nineteen ninety-seven? || Ad hoc T-bills replaced by? || 8
 Ways and Means Advances. || WAYS AND MEANS ADVANCES
 ## What is good about it?
-Now, what are the benefits of linked markets? Now, what are the benefits of linked markets? First, the Reserve Bank turns one tap, and water comes out in every room. Its rate reaches loans and bonds quickly. This is called transmission. || BETTER MONETARY TRANSMISSION
+Now, what are the benefits of linked markets? First, the Reserve Bank turns one tap, and water comes out in every room. Its rate reaches loans and bonds quickly. This is called transmission. || BETTER MONETARY TRANSMISSION
 Second, savings find the best use. A teacher in Kochi can pay for a factory in Gujarat. That makes loans cheaper. || SAVINGS go to the best use · LOWER cost of capital
-Third, prices are fairer, because many people look at them and every piece of news is in them quickly. || Better PRICE DISCOVERY, more LIQUIDITY
+Third, prices are fairer, called better price discovery, because many people look at them and every piece of news enters quickly. || Better PRICE DISCOVERY, more LIQUIDITY
 And fourth, you can spread your risk over many places. || DIVERSIFICATION of risk
 But careful. Spread does not mean gone. Linked markets do not remove risk, they pass it on. || TRAP: risk is spread, not removed
 Do linked markets help the Reserve Bank, or do they weaken its policy? || Linked markets: help transmission or weaken it? || 7
@@ -50,7 +50,7 @@ More trade between countries. Is that a benefit or a cost of linked markets? || 
 A benefit. || BENEFIT
 ## And what is dangerous?
 If the rooms have open doors, smoke moves too. A crisis in one country reaches the others quickly. This is contagion. || CONTAGION: a crisis spreads
-Prices jump more, because money comes in fast and goes out fast. The rupee feels this first. || VOLATILITY of prices, exchange rate, capital flows
+Prices jump more, higher volatility, because money comes in fast and goes out fast, and the rupee feels this first. || VOLATILITY of prices, exchange rate, capital flows
 And a central bank loses a little of its freedom. This idea is called the impossible trinity. || IMPOSSIBLE TRINITY
 Think of three wishes: a fixed exchange rate, free movement of capital, and an independent monetary policy, an interest rate we choose ourselves. A country can have only two of them. || Only 2 of 3: FIXED EXCHANGE RATE · FREE CAPITAL MOVEMENT · INDEPENDENT MONETARY POLICY
 Take an example. The rate is fixed, and money may move freely. If we make interest lower than America, everybody takes the money out, and the fixed rate breaks. || Fixed rate + free capital → own interest rate impossible
@@ -77,11 +77,11 @@ Taxes, laws, costs, or limits on capital. || TAXES · LAWS · COSTS · CAPITAL C
 Market integration happens at three levels. The first is one market linked across many places, for instance, call money costing the same in Mumbai and Kolkata. This is horizontal integration. || 1. HORIZONTAL: SAME market, different places
 The second is between different markets in one country, for example call money and bonds. This is vertical. || 2. VERTICAL: DIFFERENT markets in one country
 The third is between countries. First a region, like the euro countries, and then the whole world. || 3. REGIONAL and GLOBAL: between countries
-How do you measure it between countries? With an old rule. If money can move freely, you should earn the same everywhere after the change of currency. || PARITY: equal return after changing the currency
+How do you measure integration between countries? With an old rule: if money can move freely, you should earn the same return everywhere after converting the currency. || PARITY: equal return after changing the currency
 If you fix the exchange rate with a forward, it is covered interest parity. This is what sits inside Halke's price. || COVERED INTEREST PARITY: WITH a forward
-If you do not fix it and simply trust your forecast, it is uncovered. || UNCOVERED INTEREST PARITY: WITHOUT a forward, expected rate
-And if it holds even after inflation is taken out, it is real interest parity. || REAL INTEREST PARITY: after inflation
-Two economists, Feldstein and Horioka, found something strange. Countries that save a lot also invest a lot at home. So money does not travel across borders as freely as we think. || FELDSTEIN-HORIOKA: domestic SAVING and INVESTMENT move together
+If you do not fix the rate and simply rely on your forecast, that is called uncovered interest parity. || UNCOVERED INTEREST PARITY: WITHOUT a forward, expected rate
+And if equal returns across countries hold even after inflation is taken out, that is real interest parity. || REAL INTEREST PARITY: after inflation
+Yet real-world data shows integration has limits: two economists, Feldstein and Horioka, found that countries which save a lot also invest a lot at home, so money does not travel across borders as freely as we think. || FELDSTEIN-HORIOKA: domestic SAVING and INVESTMENT move together
 Call money in Mumbai and Kolkata has the same price. Horizontal or vertical? || Same market, two cities: horizontal or vertical? || 7
 Horizontal. || HORIZONTAL
 Which parity uses a forward contract? || Parity with a forward contract? || 6
@@ -109,7 +109,7 @@ Fifth. Which rule looks at the whole system, microprudential or macroprudential?
 Macroprudential. || MACROPRUDENTIAL
 ## From memory
 One minute more, with eyes closed. What links the markets, and what comes with it? || M: LINKED MARKETS: money, debt, credit, equity, forex → LINKS: participants, benchmarks, arbitrage, payment systems → DRIVERS: deregulation, technology, investors → BENEFITS: transmission, cheaper capital, price discovery → COSTS: contagion, volatility, impossible trinity 2 of 3 → DIFFERENT: laws, taxes, costs → LEVELS: horizontal, vertical, global; covered parity uses a forward || 14
-The same participants, the same benchmarks, arbitrage and payment systems. It brings faster transmission, and it also brings contagion. || LINKS → TRANSMISSION and CONTAGION
+The same participants, the same benchmarks, money chasing higher returns, and shared payment systems. It brings faster transmission, and it also brings contagion. || LINKS → TRANSMISSION and CONTAGION
 And what can a country never have all at once? || Impossible trinity: all three? || 9
 A fixed exchange rate, free capital, and its own interest rate. || FIXED RATE · FREE CAPITAL · OWN POLICY
 Badri has a new buyer for his wheat, a mill in Dhaka. The bill is in dollars. || Wheat to Dhaka, in dollars

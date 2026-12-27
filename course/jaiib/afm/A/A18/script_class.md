@@ -52,7 +52,7 @@ N010 · That is the whole art. What should be, what is, and then the difference 
 
 > 1 C: "SHOULD BE → IS → MEND the difference"
 
-N011 · Try it with a bigger one. Five thousand was paid for setting up a machine, and it was debited to wages. What is the entry that mends it?
+N011 · Try it with a bigger one. Five thousand was paid for setting up a machine, and it was debited to wages. What is the rectifying entry?
 
 > 1 C: "Rs 5,000 for installing a machine, debited to WAGES: mend it?" · H: 13 s
 
@@ -266,7 +266,7 @@ N061 · Debit Ashok and Sons nine thousand, credit suspense nine thousand.
 
 ## Suspense, four quick ones
 
-N062 · Let us do the ones that come again and again. The sales book was overcast by two thousand. Sales have too much credit, so debit them.
+N062 · Let us do the ones that come again and again. The sales book was overcast by two thousand. Sales have too much credit, so debit sales and credit suspense for two thousand.
 
 > 1 C: "Sales overcast 2,000 → Sales Dr 2,000 → To Suspense"
 
@@ -348,7 +348,7 @@ N081 · Only the discount. The other two left the list in agreement.
 
 > 1 C: "only the DISCOUNT: one side missing"
 
-N082 · So debit discount allowed, credit suspense, two thousand four hundred. How much is still in suspense?
+N082 · So debit discount allowed, credit suspense, two thousand four hundred. From the nine thousand six hundred debit balance, how much is still in suspense?
 
 > 1 C: "Discount Allowed Dr 2,400 → To Suspense · left in suspense?" · H: 9 s
 
@@ -358,7 +358,7 @@ N083 · Seven thousand two hundred, debit. More mistakes are still waiting.
 
 ## Where it stands
 
-N084 · If the year ends and the account is still open, it must stand somewhere. A debit balance goes to the assets, a credit balance to the liabilities.
+N084 · If the year ends and the suspense account is still open, it must be shown in the balance sheet. A debit balance goes to the assets, a credit balance to the liabilities.
 
 > 1 C: "Still open at year end: Dr → ASSETS side · Cr → LIABILITIES side"
 
@@ -400,7 +400,7 @@ N093 · Debit purchases, credit suspense.
 
 > 1 C: "Purchases Dr 800 → To Suspense 800"
 
-N094 · The wages for a new drilling machine, nine hundred, are in the wages account. Entry?
+N094 · The wages for a new drilling machine, nine hundred, are in the wages account. What is the rectifying entry?
 
 > 1 C: "Wages for installing a machine 900 in WAGES: entry?" · H: 10 s
 

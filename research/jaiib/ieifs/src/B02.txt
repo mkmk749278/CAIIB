@@ -14,7 +14,7 @@ This small feeling in your stomach carries the whole class. From it we get the l
 ## Less and less joy
 The joy that one more piece gives you is called marginal utility. Marginal means, one more. || MARGINAL UTILITY = extra satisfaction from ONE MORE unit
 And that it becomes smaller each time is a law, the law of diminishing marginal utility. || LAW OF DIMINISHING MARGINAL UTILITY: each further unit adds LESS
-But careful. The joy in all still grows, only more slowly. After two mangoes you are happier than after one. Not until the extra joy is zero does the total stop growing. || TOTAL utility still rises, more and more slowly, until marginal utility = 0
+Be careful here. Your total satisfaction still keeps growing, just more slowly, after two mangoes you are happier than after one, and total utility stops growing only when the extra satisfaction hits zero. || TOTAL utility still rises, more and more slowly, until marginal utility = 0
 After the third mango the extra joy is zero. After the fourth you feel ill. What has happened to the total joy with the fourth one? || Extra joy of the 4th mango is below zero: what happens to the total? || 7
 It goes down. || TOTAL utility falls
 ## Guddi's list
@@ -53,7 +53,7 @@ But then a doctor says on television that mangoes are good for the heart. The pr
 What can move the line? Income first. If people earn more, they buy more fruit. || SHIFT: 1. INCOME
 Is it so with everything? No. The coarse rice of the poor family. If they earn more, they buy less of it, and take a better one. Such a thing is called inferior. || NORMAL good: income up → demand up · INFERIOR good: income up → demand DOWN
 Second, the price of other things. If bananas get dearer, people come to Guddi. Bananas and mangoes replace each other, they are substitutes. || 2. RELATED GOODS · SUBSTITUTES: banana dearer → mango demand UP
-And if petrol gets dearer, fewer cars are sold, because they belong together. Those are complements. || COMPLEMENTS: petrol dearer → car demand DOWN
+And if petrol gets costlier, fewer cars are sold, because they are used together. Those are complements. || COMPLEMENTS: petrol dearer → car demand DOWN
 Next come changes in taste, like after the doctor's advice on television, the number of buyers, and what people expect prices to be tomorrow. || 3. TASTE · 4. POPULATION · 5. EXPECTATIONS
 Three things happen. Guddi lowers her price. A college opens beside her with two thousand students. And apples become dearer. Which of these does not move the line? || Own price falls · a college opens · apples dearer: which does NOT shift the curve? || 9
 Her own price. With this she only walks along the line. || OWN PRICE = movement along the curve
@@ -73,7 +73,7 @@ Or you take the price of another good, which is called cross elasticity. Tea get
 Petrol goes up by ten per cent, and car sales fall by five per cent. What is the cross elasticity, and how are these two goods related? || Petrol +10%, cars −5%: cross elasticity? || 12
 Minus zero point five. They are complements. || −5 ÷ 10 = −0.5 → COMPLEMENTS
 ## Rourkela, Brahmani Bank
-To Rourkela now. Brahmani Bank is looking at the shop of a customer before it gives him a larger limit. Joseph has watched him for a week, and Swati wants to know what it means. || Brahmani Bank, Rourkela
+Now let us step away from Guddi's cart for a quick practice case in Rourkela, where Brahmani Bank is reviewing a shopkeeper's business before raising his limit, Joseph has watched the shop for a week, and Swati wants to know what it means. || Brahmani Bank, Rourkela
 When the shop next door raised the price of coffee, our customer sold more tea. How are tea and coffee related? || Coffee dearer, more tea sold: they are ...? || 6
 Substitutes. || SUBSTITUTES
 Since the steel plant pays more, he sells less of the cheapest millet. What kind of good is it? || Wages up, less cheap millet sold: which kind of good? || 6

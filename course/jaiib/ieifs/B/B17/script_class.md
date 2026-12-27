@@ -82,7 +82,7 @@ N017 · Nine hundred. The pensions stay outside.
 
 > 1 C: "900"
 
-N018 · That income total is still net and at factor cost. To turn it into GDP at market price, add back depreciation and indirect taxes, and subtract subsidies.
+N018 · That income total is still net and at factor cost, which is domestic income; to turn it into GDP at market price, add back depreciation and indirect taxes, and subtract subsidies.
 
 > 1 C: "+ depreciation + net indirect taxes → GDP at market price"
 
@@ -224,7 +224,7 @@ N051 · The people who count are the National Statistical Office, the NSO. It be
 
 > 1 C: "NATIONAL STATISTICAL OFFICE (NSO), Ministry of Statistics (MoSPI)"
 
-N052 · A committee under Professor Goldar helped with the new series.
+N052 · An expert committee under Professor Goldar helped design this new base-year series.
 
 > 1 C: "Committee: Prof. B.N. GOLDAR"
 
@@ -270,7 +270,7 @@ N062 · To compare countries, you must take care of the prices. A haircut in Ita
 
 > 1 C: "Comparing countries: PURCHASING POWER PARITY (PPP)"
 
-N063 · Beyond those uses, the exam often asks you to match three ratios with what they show. First, fixed capital formation, the machines and buildings a country adds, divided by GDP tells you how much of our total output goes into building for the future.
+N063 · Beyond those everyday uses, the exam often tests three GDP ratios that measure investment, savings, and owners' income. First, fixed capital formation, the machines and buildings a country adds, divided by GDP tells you how much of our total output goes into building for the future.
 
 > 1 C: "GFCF ÷ GDP = share of output that goes into fixed capital (GFCF = gross fixed capital formation)"
 
@@ -312,11 +312,11 @@ N072 · So some people take the damage off. What is left is called Green GDP.
 
 > 1 C: "GREEN GDP = GDP − cost of damage to nature"
 
-N073 · And the number is not final when it is printed. It is corrected later, sometimes twice.
+N073 · One last limit to remember: the GDP number is not final when first printed, because it is revised later, sometimes twice.
 
 > 1 C: "Quarterly figures are REVISED later"
 
-N074 · A country builds schools, and at the same time its rivers get dirty. Which of the two lifts the net national product in the long run?
+N074 · Thinking of what lasts beyond a single year's GDP, suppose a country builds schools while its rivers get dirty. Which of the two lifts the net national product in the long run?
 
 > 1 C: "Schools and training · dirty rivers: which lifts NNP?" · H: 8 s
 

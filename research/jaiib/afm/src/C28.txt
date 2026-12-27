@@ -1,0 +1,136 @@
+# C28 · "The right to say no" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: C10.4 to C10.6 (forward rate agreements, swaps, credit default swaps, options, caps and floors).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module C · May / June 2027 · rules as on 31 December 2026". Reserve Bank of India Act 1934, section 45U(a); RBI Rupee Interest Rate Derivatives Directions 2025 (in force 1 March 2026); for the rest general knowledge of financial markets. Rates and prices are our own examples.
+- Story: Kuttalam and Tenkasi: Isakki, Arul, Sankari, aunt Valliammai, Zakira, Ponnusamy, Thenmozhi. Case: Thoppaiyar Bank, Mecheri: Tamilselvi, Stephen.
+- Greeting / goodbye: fresh for C28.
+===
+## Opening
+Isakki wants only the good half of a bet. If the mangoes become expensive, he wants to win. If they become cheap, he wants to go home. || win if the price RISES, go home if it FALLS
+Arul says, that is possible. You pay the tea seller ten rupees today. For that you may buy mangoes in May at eighty. You may, but you need not. || pay 10 today → the RIGHT to buy at 80
+This is an option. It is the largest part of today's class. Before it we take two contracts for interest, which banks use every day. || 1. FRA: one interest rate · 2. SWAP: many · 3. OPTION: the right to say no
+## One interest rate, fixed today
+Arul's company needs one crore in three months, for three months. It is afraid that the interest will rise by then. || 1 CRORE needed in 3 MONTHS, for 3 MONTHS
+So it agrees on the rate today. Eight per cent. This contract is a forward rate agreement, FRA. || FRA = FORWARD RATE AGREEMENT: fixes an INTEREST RATE for later
+It is written like this. Three by six. It begins after three months, and ends after six. || 3 × 6 FRA: starts in month 3, ends in month 6 = 3 MONTHS
+Many read a six-month loan into it. Wrong. Six minus three is three. || trap: not 6 months · 6 − 3 = 3
+And now something strange. Nobody lends the crore. It is only there to calculate with. We call it the notional principal. || NOTIONAL PRINCIPAL: only for the sum, never paid
+Only the difference in interest is paid. If the market stands at nine on that day, the company gets one per cent, from the seller. || MARKET 9% > AGREED 8% → SELLER pays BUYER
+So who buys an FRA? Whoever fears that rates rise, a borrower. And whoever fears a fall sells it, a lender. || BUYER = borrower, fears a RISE · SELLER = lender, fears a FALL
+How much is it? One per cent of a crore is one lakh, for a year. For three months it is twenty-five thousand. || 1% × 1,00,00,000 × 90 ÷ 360 = Rs 25,000
+But this is paid at the start of the three months, not at the end. So bring it down to that day. || paid at the START → discount it
+Divide by one, plus nine per cent for a quarter of a year. That is one point zero two two five. || 25,000 ÷ 1.0225 = Rs 24,449.88
+A two by five FRA. How many months does it cover? || 2 × 5 FRA: how many MONTHS? || 7
+Three. || 5 − 2 = 3 MONTHS
+The agreed rate is seven, and the market stands at six. Who pays whom? || AGREED 7% · MARKET 6%: who PAYS? || 9
+The buyer pays the seller. || BUYER pays SELLER
+## Changing interest for years
+An FRA is for one time. But a loan runs for years. For that there is the swap. || SWAP = an exchange of PAYMENTS over many dates
+Take two firms. The first one has a loan with a floating rate, and sleeps badly. The second one has a fixed rate, and believes that rates will fall. || FIRM 1: FLOATING rate · FIRM 2: FIXED rate
+They change their interest payments. The first now pays fixed, and the second pays floating. The loans themselves stay where they are. || INTEREST RATE SWAP, IRS: FIXED against FLOATING
+Again there is only a notional principal. It is never exchanged. Both are in the same currency, and only the difference is paid. || same CURRENCY · PRINCIPAL not exchanged · only the net DIFFERENCE
+Fixed against floating is the simplest form. It is called plain vanilla, like the simplest ice cream. || PLAIN VANILLA = fixed for floating, same currency
+The floating rate needs a base that nobody can bend, for example MIBOR, the rate between banks in Mumbai. || benchmark: OBJECTIVE and transparent, such as MIBOR
+Let us calculate one half-year. Ten crore, fixed eight per cent, floating nine. The firm that pays fixed gets one per cent, for half a year. || 10 CRORE · FIXED 8% · FLOATING 9% · half a year
+That is five lakh. || 1% × 10,00,00,000 ÷ 2 = Rs 5,00,000
+Swaps are allowed in India, and the Reserve Bank regulates them. It sets no upper limit on the amount. || allowed in INDIA, regulated by RBI · no cap on NOTIONAL PRINCIPAL
+Small users may only hedge with them. Larger companies may do more, if they have a net worth of five hundred crore, or a turnover of a thousand. || RETAIL users: only HEDGING · others: net worth Rs 500 CRORE or turnover Rs 1,000 CRORE
+What do the two parties exchange in an interest rate swap? || INTEREST RATE SWAP: exchange of ? || 7
+Interest payments. || INTEREST PAYMENTS
+And the principal? || and the PRINCIPAL? || 6
+It is not exchanged. || NOT exchanged
+## Two currencies, and a debt that fails
+A currency swap is different. There, one side owes dollars and the other side rupees. || CURRENCY SWAP: two CURRENCIES
+Here the principal really moves. They exchange it at the start, and give it back at the end. In between they pay each other's interest. || PRINCIPAL exchanged at the START and back at the END + INTEREST
+So this is the point that the paper wants. Same currency, no principal. Two currencies, with principal. || IRS: no principal · CURRENCY SWAP: with PRINCIPAL
+And one contract has the name swap, but it is more like an insurance. The credit default swap, CDS. || CDS = CREDIT DEFAULT SWAP
+A bank holds the bond of a company and is afraid that it will fail. It pays a premium each quarter to somebody else. || PROTECTION BUYER pays a PREMIUM regularly
+If the company fails, the other one pays for the loss. If not, he keeps the premiums. || PROTECTION SELLER pays only if a CREDIT EVENT happens
+The bank keeps its bond. Only the danger has moved. || the BOND stays · the CREDIT RISK moves
+In which swap is the principal exchanged? || PRINCIPAL exchanged: which SWAP? || 7
+In the currency swap. || CURRENCY SWAP
+A contract that pays when a borrower defaults. What is it called? || pays on DEFAULT: = ? || 7
+Credit default swap. || CREDIT DEFAULT SWAP
+Are swaps traded on an exchange, or over the counter? || SWAPS: EXCHANGE or OTC? || 6
+Over the counter. || OTC
+## The right to say no
+Now back to Isakki. His ten rupees have bought a right, and no duty. That is the difference between an option and everything that we had so far. || OPTION: BUYER has the RIGHT, not the OBLIGATION
+What he pays for it is the premium. The price at which he may buy, eighty, is the strike price, or exercise price. || PREMIUM = 10 · STRIKE PRICE, EXERCISE PRICE = 80
+There are two kinds. The right to buy is a call. The right to sell is a put. || CALL = right to BUY · PUT = right to SELL
+How do you remember it? You call a thing to you. And you put it away. || CALL it to you · PUT it away
+In May mangoes cost a hundred. Isakki buys at eighty. He is twenty ahead, minus his ten. Ten rupees gain. || PRICE 100: 100 − 80 − 10 = + 10
+Or they cost sixty. Then he says, no, thank you. He has lost his ten rupees, and not one more. || PRICE 60: he says NO → loses only 10
+So the buyer can lose at most the premium. But with a call, his gain has no upper limit. || BUYER: loss at most the PREMIUM · CALL: gain unlimited
+And the tea seller? He has taken ten rupees, and now he must do what Isakki wants. He has no choice. || SELLER, WRITER: gets the PREMIUM, has the OBLIGATION
+He can win only ten, but he can lose a lot. || SELLER: gain at most the PREMIUM · loss can be LARGE
+A call has a strike of two hundred, and the premium was eight. The price is two hundred and thirty. What is the gain? || CALL · STRIKE 200 · PREMIUM 8 · PRICE 230: gain? || 13
+Twenty-two. || 230 − 200 − 8 = 22
+And at a price of one hundred and ninety? || PRICE 190: ? || 9
+A loss of eight. The premium is gone. || − 8
+## Who takes which one?
+Sankari gets dollars in three months. She fears that the dollar falls. Which right does she need, to buy or to sell? || EXPORTER gets DOLLARS, fears a FALL: CALL or PUT? || 8
+The right to sell. A put. || PUT
+And Arul's company needs dollars for coal. It fears a rise. So it buys a call. || IMPORTER needs DOLLARS, fears a RISE → CALL
+Then there are four positions, and the paper loves their names. Long means bought, and short means sold. || LONG = bought · SHORT = sold
+Long call, the right to buy. Long put, the right to sell. || LONG CALL: right to BUY · LONG PUT: right to SELL
+And now carefully, a short put. You sold somebody the right to sell to you. So you must buy, if he wants. || SHORT PUT: OBLIGATION to BUY
+And a short call? Then you must deliver. || SHORT CALL: OBLIGATION to SELL
+What does a short put mean? || SHORT PUT = ? || 9
+You received a premium, and you must buy if the other one wants to sell. || PREMIUM received, must BUY if exercised
+## In the money
+An option can be worth something today, or nothing. For this there are three expressions, and they are not hard. || MONEYNESS
+If you would gain by using it now, it is in the money. If you would lose, it is out of the money. And if it makes no difference, at the money. || IN THE MONEY, ITM · OUT OF THE MONEY, OTM · AT THE MONEY, ATM
+For a call that means, the price is above the strike. For a put, the price is below it. || CALL, ITM: PRICE > STRIKE · PUT, ITM: PRICE < STRIKE
+What you would gain now is the intrinsic value. It can be zero, but never below. || INTRINSIC VALUE: never NEGATIVE
+The premium is mostly higher than that, because there is still time in which something can happen. This is the time value. || PREMIUM = INTRINSIC VALUE + TIME VALUE
+A call with a strike of eighty, and a price of ninety-two. The premium is fifteen. Intrinsic value twelve, time value three. || 92 − 80 = 12 · 15 − 12 = 3
+A put has a strike of fifty, and the price is forty-four. Is it in or out of the money? || PUT · STRIKE 50 · PRICE 44: ITM or OTM? || 9
+In the money. You could sell at fifty what costs only forty-four. || IN THE MONEY by 6
+A call has a strike of a hundred, and the price is ninety. What is its intrinsic value? || CALL · STRIKE 100 · PRICE 90: INTRINSIC VALUE? || 9
+Zero. Never minus ten. || 0
+And when may you use an option? A European one only on the last day. An American one on any business day until then. It has nothing to do with the place. || EUROPEAN: only on the LAST DAY · AMERICAN: ANY DAY until then
+Which option may be used only on the last day? || only on the LAST DAY: = ? || 6
+The European one. || EUROPEAN
+## Options on interest
+Now let us bring both parts of the class together. There are options on interest rates too. || INTEREST RATE OPTIONS
+A borrower with a floating rate buys a cap. That is a ceiling. If the rate climbs above it, the seller pays the difference. || CAP = ceiling · for the BORROWER, fears a RISE
+A lender buys a floor. If the rate falls below it, he gets the difference. || FLOOR = lowest rate · for the LENDER, fears a FALL
+And if a borrower buys a cap and sells a floor at the same time, he moves between two walls. This is a collar. || COLLAR = buy a CAP + sell a FLOOR
+They do not stand in the balance sheet as a loan. And the buyer again risks only his premium. || OFF BALANCE SHEET · limited loss for the BUYER
+The rate climbs from seven to eleven per cent, and the cap is at nine. How much does the seller pay? || RATE 11% · CAP 9%: seller pays? || 8
+Two per cent. || 11 − 9 = 2%
+Whoever fears falling rates, does he buy a cap or a floor? || fears FALLING rates: CAP or FLOOR? || 7
+A floor. || FLOOR
+There is one more name that you should have heard, the butterfly. It is made of four options with three strike prices. || BUTTERFLY SPREAD: 4 options, 3 STRIKES
+You buy one below, sell two in the middle, and buy one above. The most comes out if the price stays in the middle. || BUY 1 low · SELL 2 middle · BUY 1 high → best if PRICE = MIDDLE strike
+Gain and loss are both limited. || limited GAIN, limited LOSS
+## Mecheri, Thoppaiyar Bank
+Now let us test you in Mecheri, where the sheep market is. At Thoppaiyar Bank, Stephen has written four customers on the board, and Tamilselvi hides the answers with her hand. || Thoppaiyar Bank, Mecheri
+A leather exporter gets dollars in June. He wants to be safe if the dollar falls, but win if it rises. Forward or put? || EXPORTER: safe if it FALLS, win if it RISES: FORWARD or PUT? || 10
+A put. With a forward he would be bound. || PUT
+A mill has a floating loan and wants a fixed rate for five years. What does it need? || FLOATING → FIXED for 5 YEARS: = ? || 8
+An interest rate swap. || INTEREST RATE SWAP
+A trader has sold a call with a strike of seventy, for a premium of four. The price stands at eighty-five. How much does he lose? || SOLD CALL · STRIKE 70 · PREMIUM 4 · PRICE 85: loss? || 14
+Eleven. || 85 − 70 = 15 − 4 = 11
+A bank holds a bond, and wants to pass on the danger of a default, but keep the bond. What does it need? || keep the BOND, pass on the DEFAULT risk: = ? || 8
+A credit default swap. || CREDIT DEFAULT SWAP
+## Five questions, the way the paper asks them
+A sheep looks in through the door, and we have five questions, the way the paper asks them. First. Which contract gives the buyer a right, but no duty? || 1. RIGHT, no OBLIGATION: = ? || 6
+An option. || OPTION
+Second. In a three by six FRA, is the principal paid? || 2. FRA: PRINCIPAL paid? || 6
+No, only the difference. || NO
+Third. What can the buyer of an option lose at most? || 3. option BUYER: loses at most ? || 7
+The premium. || PREMIUM
+Fourth. Fixed against floating, in the same currency. What is this swap called? || 4. FIXED for FLOATING, same currency = ? || 8
+A plain vanilla interest rate swap. || PLAIN VANILLA IRS
+Fifth. A call. The price is above the strike. In or out of the money? || 5. CALL, PRICE > STRIKE: ITM or OTM? || 7
+In the money. || IN THE MONEY
+## From memory
+Think of two hands. One calls a thing, and the other puts it away. || M: FRA: one rate, only the difference → SWAP: IRS no principal · CURRENCY SWAP with principal · CDS insurance → OPTION: right, no duty · CALL buy · PUT sell · BUYER loses at most the PREMIUM → ITM: call above, put below → CAP for borrowers · FLOOR for lenders
+Forward, future, option. Which one lets you say no? || which one lets you say NO? || 6
+Only the option, and only to its buyer. || OPTION, the BUYER
+And of what two parts is a premium made? || PREMIUM = ? + ? || 8
+Intrinsic value, and time value. || INTRINSIC VALUE + TIME VALUE
+Isakki pays his ten rupees, and sleeps well until May. With this, the part on money and markets is complete. || end of MODULE C
+On Monday a man with a tape measure comes into Sankari's yard. He does not ask about prices of the market. He asks, what does one jar cost you? Really cost? She does not know. || next module: what does ONE JAR cost?

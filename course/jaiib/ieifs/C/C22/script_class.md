@@ -122,7 +122,7 @@ N027 · And from there to the Supreme Court, within sixty days.
 
 > 1 C: "APPEAL 2: SUPREME COURT, 60 DAYS"
 
-N028 · The higher the court, the longer the time. So forty-five first, then sixty.
+N028 · Remember it simply: the higher the court, the longer the appeal window, forty-five days first, then sixty.
 
 > 1 C: "45 → 60"
 
@@ -172,7 +172,7 @@ N039 · What is their tenure? Five years, or until they turn sixty-five, whichev
 
 > 1 C: "TERM: 5 YEARS or up to age 65, whichever is earlier"
 
-N040 · Before February twenty twenty-six it was different. The full-time members had to go at sixty-two. Now the age is the same for all who work there full time.
+N040 · Before February twenty twenty-six it was different. The full-time members had to go at sixty-two. Now the age of sixty-five is the same for both the chairperson and all full-time members.
 
 > 1 C: "Old: whole-time members up to 62 · new since 5 February 2026: 65"
 
@@ -234,7 +234,7 @@ N054 · It regulates the National Pension System, NPS, and the Atal Pension Yoja
 
 > 1 C: "NATIONAL PENSION SYSTEM (NPS) · ATAL PENSION YOJANA (APY)"
 
-N055 · It is also there for NPS Vatsalya, the account for a child, and for the Unified Pension Scheme for government staff, since twenty twenty-five.
+N055 · PFRDA also regulates NPS Vatsalya, a pension account for children, and the Unified Pension Scheme for government staff, since twenty twenty-five.
 
 > 1 C: "NPS VATSALYA (children) · UNIFIED PENSION SCHEME (UPS), 2025"
 
@@ -250,7 +250,7 @@ N058 · Somebody must write down that it is hers. That is the central recordkeep
 
 > 1 C: "CENTRAL RECORDKEEPING AGENCY (CRA): keeps the records"
 
-N059 · The pension fund invests it, and the trustee bank moves the money.
+N059 · Then the pension fund invests the money, while the trustee bank handles the cash flows.
 
 > 1 C: "PENSION FUND: invests · TRUSTEE BANK: moves the money"
 
@@ -284,7 +284,7 @@ N066 · The Ministry of Finance.
 
 ## Nellore, Pennar Commercial Bank
 
-N067 · Lavanya is alone at the counter of Pennar Commercial Bank in Nellore, when a young engineer comes with a list. Srinivas listens from the back and helps only once.
+N067 · Lavanya is at the counter of Pennar Commercial Bank in Nellore, with Srinivas listening from the back, when a young engineer comes in with a list.
 
 > 1 C: "Pennar Commercial Bank, Nellore"
 

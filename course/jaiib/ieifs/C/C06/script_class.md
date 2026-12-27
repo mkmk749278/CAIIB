@@ -22,7 +22,7 @@ N003 · And Saroj's bank belongs to its customers, because it is a co-operative 
 
 > 1 C: "SAROJ: CO-OPERATIVE BANK · members own it"
 
-N004 · Between the two there is a third one, which lends mostly to small people. The small finance bank. Three banks, three rules, and at the end three strange words.
+N004 · Between the two there is a third one, which lends mostly to small borrowers. The small finance bank. Three banks, three rules, and at the end three strange words.
 
 > 1 C: "1. Payments bank 2. Small finance bank 3. Co-operative bank 4. Strange words"
 
@@ -160,7 +160,7 @@ N036 · A co-operative bank is a society of people who help one another. Saroj h
 
 > 1 C: "CO-OPERATIVE BANK: members · ONE MEMBER, ONE VOTE"
 
-N037 · There are two families. In the city the urban co-operative banks. They know their quarter, the small shops and the savers.
+N037 · There are two families. In the city the urban co-operative banks. They know their neighbourhood, the small shops and the savers.
 
 > 1 C: "URBAN CO-OPERATIVE BANKS: small borrowers, local"
 
@@ -196,7 +196,7 @@ N045 · Also, a director on a co-operative bank's board may now serve for ten ye
 
 > 1 C: "DIRECTORS: up to 10 YEARS (old: 8)"
 
-N046 · And one surprise. Of all kinds of bank in India this is the most numerous. More than a thousand four hundred in the cities alone.
+N046 · And one surprise. Of all kinds of banks in India, this is the most numerous. More than a thousand four hundred in the cities alone.
 
 > 1 C: "MOST NUMEROUS: co-operative banks, more than 1,400 urban ones"
 
@@ -212,7 +212,7 @@ N049 · The Reserve Bank.
 
 > 1 C: "RBI"
 
-N050 · How many steps has the short-term staircase in the village?
+N050 · How many steps does the short-term staircase in the village have?
 
 > 1 C: "Short loans in the village: how many steps?" · H: 6 s
 
@@ -334,7 +334,7 @@ N078 · The State co-operative bank.
 
 > 1 C: "STATE CO-OPERATIVE BANK"
 
-N079 · Fifth. How many votes has a member of a co-operative bank?
+N079 · Fifth. How many votes does a member of a co-operative bank have?
 
 > 1 C: "5. Member: how many votes?" · H: 6 s
 

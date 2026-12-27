@@ -18,7 +18,7 @@ N002 · An inspector marks a bank in the same way, by six letters. CAMELS, like 
 
 > 1 C: "CAMELS: six marks for a bank · PADMANABHAN, 1995"
 
-N003 · And I asked what the banks really swallowed between ninety-two and two thousand eight. Almost everything, one spoon after the other.
+N003 · Last time I asked how much of the reform medicine the banks really swallowed between ninety-two and two thousand eight. Almost all of it, one step after another.
 
 > 1 C: "1992 to 2008: the reforms, step by step"
 
@@ -90,7 +90,7 @@ N019 · In ninety-three come the special courts for bank debts, the debt recover
 
 > 1 C: "1993: DEBT RECOVERY TRIBUNALS"
 
-N020 · In the same years new private banks open. HDFC Bank, ICICI Bank, and the one that is called Axis today. That is a reform by competition.
+N020 · In the same years new private banks opened. HDFC Bank, ICICI Bank, and the one that is called Axis today. That is a reform by competition.
 
 > 1 C: "NEW PRIVATE BANKS: HDFC · ICICI · AXIS → a COMPETITIVE reform"
 
@@ -110,7 +110,7 @@ N024 · Since March two thousand four a loan is bad if nothing is paid for ninet
 
 > 1 C: "MARCH 2004: bad loan after 90 DAYS (old: 180)"
 
-N025 · And the machines come. One computer for all branches, core banking. In two thousand four RTGS for large payments, a year later NEFT for small ones.
+N025 · And the machines come. One central computer system linking all branches, called core banking. In two thousand four RTGS for large payments, a year later NEFT for small ones.
 
 > 1 C: "CORE BANKING · RTGS 2004 · NEFT 2005"
 
@@ -260,7 +260,7 @@ N060 · C.
 
 > 1 C: "C, CAPITAL ADEQUACY"
 
-N061 · Two clerks can release a payment without a second check. Which letter is weak?
+N061 · A single clerk can release a payment without a second check. Which letter is weak?
 
 > 1 C: "No second check: which letter?" · H: 8 s
 
@@ -310,7 +310,7 @@ N072 · Systems and controls.
 
 > 1 C: "SYSTEMS AND CONTROLS"
 
-N073 · Fourth. What did Nayak want for the government's part in banks?
+N073 · Fourth. What did Nayak want for the government's stake in public banks?
 
 > 1 C: "4. Nayak: government's part?" · H: 7 s
 

@@ -30,8 +30,8 @@ Section three is its birth certificate. There shall be a bank, it says, and it s
 And what about the other banks? Until then they were covered under the companies law, just like a cloth mill. The Indian Companies Act of nineteen thirteen had a small part for them. || Banks before 1949: INDIAN COMPANIES ACT, 1913 (Part XA, since 1936)
 That was not enough. When a cloth mill fails, its owners lose. When a bank fails, a whole town loses. || Not enough for banks
 So in March nineteen forty-nine they got their own law. At first it was called the Banking Companies Act, and since nineteen sixty-six it has been the Banking Regulation Act. || BANKING REGULATION ACT, 1949 · in force 16 March 1949 · old name: Banking Companies Act (until 1 March 1966)
-In twenty twenty-five, Parliament updated both of these laws, along with the laws governing public sector banks like State Bank of India, through one single amendment act. || BANKING LAWS (AMENDMENT) ACT, 2025: 19 changes in 5 laws
-Which law stood over the banks before nineteen forty-nine? || Law for banks before 1949? || 8
+In twenty twenty-five, Parliament updated both of these laws, along with public sector bank laws like the State Bank of India Act, through the Banking Laws Amendment Act. || BANKING LAWS (AMENDMENT) ACT, 2025: 19 changes in 5 laws
+Which law governed the banks before nineteen forty-nine? || Law for banks before 1949? || 8
 The Indian Companies Act of nineteen thirteen. || INDIAN COMPANIES ACT, 1913
 Which section sets up the Reserve Bank? || RBI is set up by Section? || 6
 Section three. || 3
@@ -62,13 +62,13 @@ How many deputy governors may there be? || Deputy Governors: at most? || 6
 Four. || 4
 And how many people come from the local boards? || From the Local Boards? || 6
 Four, one from each. || 4
-A governor, a deputy governor, an executive governor. Which of them does not exist on the board? || Governor · Deputy Governor · "Executive Governor": who is NOT a member? || 7
+A governor, a deputy governor, an executive director. Which of them has no seat on the board? || Governor · Deputy Governor · "Executive Governor": who is NOT a member? || 7
 The executive governor. || "EXECUTIVE GOVERNOR"
 ## How the board works
 The board must meet at least six times a year. And there must be at least one meeting in each quarter, so that nobody puts all six into winter. || MEETINGS (Section 13): at least 6 A YEAR, at least 1 in each QUARTER
 Do you remember the other table with six chairs? That was the Monetary Policy Committee, or MPC, which meets four times a year. So the board meets six times, and the MPC meets four. || CENTRAL BOARD: 6 · MPC: 4
 The governor takes the chair. If the votes are equal, he votes a second time. You know that already from the other table. || TIE: the Governor's second, CASTING vote
-At that other table one of the deputy governors sits too, but he never leads it. The chair is always for the governor. || Deputy Governor: member of the MPC, never its chairperson
+On the Monetary Policy Committee too, one deputy governor sits beside the governor, but the governor always holds the chair. || Deputy Governor: member of the MPC, never its chairperson
 How often must the Central Board meet in a year? || Central Board meetings? || 6
 At least six times. || AT LEAST 6
 ## Who may give it an order?
@@ -87,7 +87,7 @@ She has written, capital five crore, and it pays income tax like any company. Wh
 The tax. The Reserve Bank pays no income tax. || NO INCOME TAX: Section 48
 Then, governor, four deputies, four from the local boards, ten directors, one government officer. Bikram counts twenty. Where is the mistake? || 1 + 4 + 4 + 10 + 1 = 20: what is wrong? || 10
 There are two government officers, so twenty-one. || 2 officials → 21
-Then, the governor is appointed for more than ten years. || "Governor's term: more than 10 years"
+Then, she has written that the governor is appointed for ten years. || "Governor's term: more than 10 years"
 What is the correct limit? || Right? || 6
 Not more than five. || UP TO 5 YEARS
 And at the bottom, the Central Government can never give directions to the Reserve Bank. Is it so? || "Government can never give directions": right? || 7

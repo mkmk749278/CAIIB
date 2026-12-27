@@ -90,7 +90,7 @@ N019 · Lorries, two-wheelers, gold loans, small shops. It helps people who come
 
 > 1 C: "For small firms, vehicles, gold, first borrowers: COMPLEMENTS the banks"
 
-N020 · But it has fewer things to offer than a bank.
+N020 · Still, because it cannot take demand deposits or issue cheques, it has fewer services to offer than a bank.
 
 > 1 C: "Narrower range of products than a bank"
 
@@ -140,7 +140,7 @@ N031 · It is not a crime. Finance companies, money market funds, hedge funds, a
 
 > 1 C: "NBFCs · money market funds · hedge funds · securitisation: not illegal, but RISKY for the whole system"
 
-N032 · And the opposite of risky lending is narrow banking, where funds are put only into very safe assets such as government bonds.
+N032 · Exam papers also pair shadow banking with its opposite, narrow banking, where funds are put only into very safe assets such as government bonds.
 
 > 1 C: "NARROW BANKING: only very safe assets, like government securities"
 
@@ -274,7 +274,7 @@ N063 · The factor needs half and half. Half of the assets and half of the incom
 
 > 1 C: "NBFC-FACTOR: 50% of assets + 50% of income from factoring"
 
-N064 · The infrastructure finance company needs more: three quarters of its assets must be infrastructure loans like roads and power, and it needs three hundred crore of its own net owned funds.
+N064 · The infrastructure finance company needs more: three quarters of its assets must be infrastructure loans like roads and power, and it needs three hundred crore of its own money, called net owned funds.
 
 > 1 C: "INFRASTRUCTURE FINANCE COMPANY (NBFC-IFC): at least 75% in infrastructure · NOF Rs 300 CRORE"
 
@@ -290,11 +290,11 @@ N067 · Earlier it needed a parent, a sponsor, and if this was a bank, it could 
 
 > 1 C: "SPONSOR: no longer needed since August 2023 · old: bank 30% to 49%"
 
-N068 · And the microfinance company you know from Sukhwati's kitchen.
+N068 · And the microfinance company, which gives small loans to low-income families, you already know from Sukhwati's kitchen.
 
 > 1 C: "NBFC-MFI: small loans to poor households"
 
-N069 · Then there is the core investment company. It holds shares of its own group, at least ninety per cent.
+N069 · Then there is the core investment company, which puts at least ninety per cent of its assets into shares and securities of its own group.
 
 > 1 C: "CORE INVESTMENT COMPANY (CIC): 90% in its own GROUP"
 

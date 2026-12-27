@@ -68,7 +68,7 @@ N014 · There is also one for farming, one for the health of plants and animals,
 
 > 1 C: "AGRICULTURE · SPS (health of plants, animals, food) · textiles (Multi-Fibre) · India signed all"
 
-N015 · Every two years or so the ministers of all member countries meet. One meeting that has come up in the exam was held in Nairobi, in Africa, in twenty fifteen.
+N015 · Every two years or so, trade ministers from all member countries hold a big meeting. One meeting that has come up in the exam was held in Nairobi, in Africa, in twenty fifteen.
 
 > 1 C: "Tenth Ministerial Conference: NAIROBI, December 2015"
 
@@ -98,7 +98,7 @@ N021 · The third belongs to the club called BRICS. New Development Bank. It is 
 
 > 1 C: "NDB = NEW DEVELOPMENT BANK (BRICS): 2015 · SHANGHAI"
 
-N022 · Its first president was an Indian banker, Kamath. The agreement was signed in Fortaleza in Brazil, and that is the trap. Signed in Brazil, headquartered in Shanghai.
+N022 · Its first president was an Indian banker named Kamath. The agreement was signed in Fortaleza in Brazil, and that is the trap. Signed in Brazil, headquartered in Shanghai.
 
 > 1 C: "Signed: Fortaleza, 2014 · first president: K.V. KAMATH · office in GIFT City"
 
@@ -148,7 +148,7 @@ N033 · Since then it has grown to eleven members, with newer additions like Egy
 
 > 1 C: "11 full members (Indonesia joined January 2025) · chair in 2026: INDIA"
 
-N034 · The club of our neighbours is SAARC. It was founded in Dhaka in nineteen eighty-five, but its office is in Kathmandu.
+N034 · The regional club of our South Asian neighbours is SAARC. It was founded in Dhaka in nineteen eighty-five, but its office is in Kathmandu.
 
 > 1 C: "SAARC: founded DHAKA, 8 December 1985 · office KATHMANDU · 8 members"
 
@@ -156,7 +156,7 @@ N035 · And there is a small, practical one, and it matters to a bank. Imagine n
 
 > 1 C: "ASIAN CLEARING UNION (ACU): central banks settle only the NET amount"
 
-N036 · This is the Asian Clearing Union. Nine central banks. Our neighbours are in it, and Iran and Myanmar as well.
+N036 · This is the Asian Clearing Union. Nine central banks. India and most of our South Asian neighbours are in it, along with Iran and Myanmar.
 
 > 1 C: "9 MEMBERS: India, Bangladesh, Bhutan, Nepal, Pakistan, Sri Lanka, Maldives, Myanmar, Iran"
 
@@ -194,11 +194,11 @@ N044 · India looks more to the east for this. In nineteen ninety-two it was cal
 
 > 1 C: "LOOK EAST, 1992 → ACT EAST, November 2014"
 
-N045 · Besides trade strategy, what else are these global clubs talking about today? As you heard earlier, import duties are rising again, and companies are looking for a second country beside China to make their goods.
+N045 · When these global clubs meet today, three big worries keep coming up on their table. As you heard earlier, import duties are rising again, and companies are looking for a second country beside China to make their goods.
 
 > 1 C: "Today's issues: PROTECTIONISM · China plus one"
 
-N046 · Poor countries can hardly pay their debts. And the interest rates of the large ones go up and down, and all others feel it.
+N046 · Poor countries can hardly pay their debts. And when major economies move their interest rates up or down, every other country feels the shock.
 
 > 1 C: "DEBT of poor countries · changing INTEREST RATES"
 

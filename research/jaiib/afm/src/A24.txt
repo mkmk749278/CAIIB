@@ -31,7 +31,7 @@ But Sankari needs limes today. So Ponnusamy takes the bill, and our bank discoun
 The charge is called discount. Sixty thousand, times twelve per cent, times three twelfths. || DISCOUNT = 60,000 × 12% × 3 ÷ 12
 How much is it? || Discount? || 10
 One thousand eight hundred. || Rs 1,800
-So fifty-eight thousand two hundred go to her account. The one thousand eight hundred are her cost. And the bill has left her. || net: 60,000 − 1,800 = 58,200
+So fifty-eight thousand two hundred goes to her account. The one thousand eight hundred is her cost. And the bill has left her. || net: 60,000 − 1,800 = 58,200
 So she debits bank fifty-eight thousand two hundred, debits discount one thousand eight hundred, and credits bills receivable with the full sixty thousand. || Bank Dr 58,200 · Discount Dr 1,800 → To Bills Receivable 60,000
 Now look into the other book. What does Mr Selvaraj write, when she sells the bill to the bank? || SELVARAJ's books, when she discounts: entry? || 9
 Nothing. He owes sixty thousand on the same day as before. || NO ENTRY: his debt is unchanged
@@ -39,13 +39,13 @@ And the bank? The bill is now an asset of ours. It has a name of its own, bills 
 Credit Sankari's account with fifty-eight thousand two hundred, and credit discount received with one thousand eight hundred. It is income for us. || → To Sankari's account 58,200 → To DISCOUNT received 1,800
 Now you. A bill of two lakh, three months, twelve per cent. How much reaches the customer's account? || 2,00,000 · 3 months · 12%: net amount credited to the customer? || 13
 One lakh ninety-four thousand. || 2,00,000 − 6,000 = Rs 1,94,000
-A bill of ten thousand is discounted, and nine thousand eight hundred come in. What is the entry of the drawer? || Bill 10,000 · proceeds 9,800: drawer's entry? || 12
+A bill of ten thousand is discounted, and nine thousand eight hundred comes in. What entry does the drawer pass? || Bill 10,000 · proceeds 9,800: drawer's entry? || 12
 Debit bank nine thousand eight hundred, debit discount two hundred, credit bills receivable ten thousand. || Bank Dr 9,800 · Discount Dr 200 → To Bills Receivable 10,000
 ## It goes to a creditor, or only for collection
 There are two other journeys. She could have paid the salt merchant with it. She endorses the bill to him. || ENDORSED to a creditor
 Her debt to him becomes smaller, so debit the salt merchant. The bill has gone, so credit bills receivable. || Creditor Dr → To Bills Receivable
 And he, who receives it, debits bills receivable and credits Sankari. || ENDORSEE: Bills Receivable Dr → To Endorser
-Or she gives it to the bank only for collection. She gets no money yet, and the bill is still hers. She only writes that it is no longer in the house. || SENT FOR COLLECTION: still hers, no money yet
+Or she gives it to the bank only for collection. She gets no money yet, and the bill is still hers. She only records that the bill is no longer with her. || SENT FOR COLLECTION: still hers, no money yet
 Debit bills sent for collection, credit bills receivable. || BILLS SENT FOR COLLECTION Dr → To Bills Receivable
 When the bank has the money, debit bank, credit bills sent for collection. || money comes: Bank Dr → To Bills Sent for Collection
 A draws a bill of five thousand on B and endorses it to C. What is A's entry on that day? || A draws 5,000 on B, endorses to C: entry in A's books on endorsement? || 12
@@ -57,9 +57,9 @@ Keep this one sentence for the exam. Discounting, endorsing, collecting, all thi
 Three months later. The hotels were empty this season. Mr Selvaraj cannot pay, and the bill comes back. The notary has noted it, for one hundred rupees. || DISHONOURED · noting charges Rs 100
 What is he now, in Sankari's book? A debtor again. And he owes her a little more, the bill and the hundred. So one thing is always the same. Debit the drawee with both. || ALWAYS: DRAWEE Dr = bill + noting charges = 60,100
 Only the credit changes. Ask, where was the bill, and who has lost the money? || CREDIT: who has the bill, who lost the money?
-Was it in her own drawer? Then credit bills receivable sixty thousand, and cash one hundred, because she paid the notary. || kept: To Bills Receivable 60,000 → To Cash 100
+Did she still hold it herself? Then credit bills receivable sixty thousand, and cash one hundred, because she paid the notary. || kept: To Bills Receivable 60,000 → To Cash 100
 Had she sold it to the bank? Then the bank takes everything back from her account. Credit bank sixty thousand one hundred. || discounted: To BANK 60,100
-Had she given it to the salt merchant? Then she owes him again. Credit the salt merchant. || endorsed: To ENDORSEE 60,100
+Had she given it to the salt merchant? Then she owes him again. Credit the salt merchant with sixty thousand one hundred. || endorsed: To ENDORSEE 60,100
 And if it was sent for collection, credit bills sent for collection for the bill, and credit the bank for the hundred rupees it paid on her behalf. || for collection: To Bills Sent for Collection 60,000 → To Bank 100
 Mr Selvaraj writes the reverse of what he wrote at the beginning. Debit bills payable, debit noting charges, credit Sankari. || DRAWEE: Bills Payable Dr 60,000 · Noting Charges Dr 100 → To Sankari 60,100
 A bill was discounted with the bank and is dishonoured. In the drawer's book, whom do you credit? || Discounted bill, DISHONOURED: drawer credits? || 9

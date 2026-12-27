@@ -29,12 +29,12 @@ Take the agent first. An agent sells for one life insurer and represents the com
 A broker is the other way round. A broker works for the customer, looks at many insurers, and brings the best offer. || BROKER: represents the CUSTOMER, deals with MANY insurers
 And who pays the broker? The insurer does, by commission. The customer pays no fee. || The customer pays NO fee to the broker
 A wrong sentence comes back every year. A broker may represent only one company. No, that is the agent. || WRONG: "a broker represents only one insurer"
-Another one says, brokers need no licence, or may not even have one. Wrong again. They have rules of their own, and these are not the rules for corporate agents. || Brokers: LICENSED, under their OWN regulations, not those for corporate agents
+Another wrong statement claims that brokers do not need a licence at all. They have rules of their own, and these are not the rules for corporate agents. || Brokers: LICENSED, under their OWN regulations, not those for corporate agents
 A corporate agent is a firm that sells insurance beside its real work. Our bank is one. || CORPORATE AGENT: a firm such as a bank
 Then there are the ones who come after the damage. The surveyor looks at the burnt shop and says how large the loss is. || SURVEYOR and LOSS ASSESSOR
 And the TPA, the third party administrator, settles the bill between the hospital and the insurer. || TPA = THIRD PARTY ADMINISTRATOR: health claims
-All these are intermediaries by law, and since February twenty twenty-six there are two more. The managing general agent, who does the whole work for an insurer, and the insurance repository, which we need for our wet papers. || NEW since 5 February 2026: MANAGING GENERAL AGENTS · INSURANCE REPOSITORIES
-Until now they had to renew the licence every three years. Now they register once. || ONE-TIME REGISTRATION (old: renewal every 3 years)
+All these are intermediaries by law, and since February twenty twenty-six there are two more. The managing general agent, who handles core insurance work on behalf of an insurer, and the insurance repository, which we need for our wet papers. || NEW since 5 February 2026: MANAGING GENERAL AGENTS · INSURANCE REPOSITORIES
+Until now insurance intermediaries had to renew their licence every three years; now they register once. || ONE-TIME REGISTRATION (old: renewal every 3 years)
 If a broker and an insurer quarrel, they go to IRDAI. || Dispute insurer against intermediary: IRDAI
 And you remember, foreigners may own all of a broker's firm. || FDI in intermediaries: 100%
 Who may bring offers from five insurers, the agent or the broker? || Offers from 5 insurers: agent or broker? || 6
@@ -48,7 +48,7 @@ Think of the flood in the south. One night, and forty thousand houses under wate
 It would collapse. So it passes on a part of the risk beforehand to another insurer. This is reinsurance, insurance for insurers. || REINSURANCE = INSURANCE FOR INSURERS
 The first insurer keeps a part, and passes on the rest with a part of the premium. It is called the ceding insurer. || CEDING INSURER → REINSURER: part of the risk + part of the premium
 What are the benefits? The insurer can take larger risks, its losses are more even, and a disaster is spread over many shoulders. || Larger capacity · steadier results · disasters SPREAD
-What does it not bring? The risk does not disappear. In the options you read, it removes all risk, and that is false. || FALSE: "it eliminates all risk"
+What does it not bring? The risk does not disappear. Exam options often claim that reinsurance removes all risk, and that is false. || FALSE: "it eliminates all risk"
 There are two ways to do it. By a treaty for a whole class of policies, or one by one for a single large risk. That second way is called facultative. || TREATY: a whole class · FACULTATIVE: one single risk
 Do not mix it with co-insurance. There, several insurers share one policy, side by side, and the customer sees them all. || CO-INSURANCE: several insurers share ONE policy
 India has one national reinsurer, GIC, now called GIC Re. Every general insurer must pass a part to it. || NATIONAL REINSURER: GENERAL INSURANCE CORPORATION OF INDIA (GIC Re) · OBLIGATORY CESSION
@@ -69,7 +69,7 @@ It has its own number, a login and a password, and it costs nothing. || Own numb
 You can open it even if you have no policy yet. And old papers can be changed into electronic ones. || Even WITHOUT a policy · old paper policies can be converted
 You may name an authorised representative who can access the account after your death. But this person does not receive the claim money, the money goes to the nominee. || AUTHORISED REPRESENTATIVE: may see the account, does NOT get the money → NOMINEE
 And the repository only stores policies. It does not sell policies, and it does not issue them. || A repository does NOT sell or issue policies
-Five of them got permission at the start. The names of the two share depositories are behind the first two, then come Stock Holding, Karvy and CAMS. || 5: NSDL's NDML · CDSL's CENTRAL INSURANCE REPOSITORY · SHCIL PROJECTS · KARVY · CAMS
+Five of them got permission at the start. The two share depositories back the first two insurance repositories, followed by Stock Holding, Karvy and CAMS. || 5: NSDL's NDML · CDSL's CENTRAL INSURANCE REPOSITORY · SHCIL PROJECTS · KARVY · CAMS
 If you buy a policy on an insurer's website, this account must be made for you within fifteen days. || Policy bought online: account within 15 DAYS
 How many e-insurance accounts may Rafiq have? || E-insurance accounts per person? || 6
 One. || ONE

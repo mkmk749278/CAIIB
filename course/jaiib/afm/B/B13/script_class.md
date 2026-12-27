@@ -106,7 +106,7 @@ N023 · More current liabilities.
 
 > 1 C: "CURRENT LIABILITIES up"
 
-N024 · And here the cinema appears. Short money belongs into short things, limes, seed, stock. Long money belongs into long things.
+N024 · And here the cinema appears. Short-term money belongs in short-term needs, limes, seed, stock. Long-term money belongs in long-term assets.
 
 > 1 C: "SHORT sources → SHORT uses · LONG sources → LONG uses"
 
@@ -152,11 +152,11 @@ N034 · One lakh thirty thousand. Twenty thousand more.
 
 > 1 C: "Rs 1,30,000 → + Rs 20,000"
 
-N035 · Where do these twenty thousand go on the sheet, to the sources or to the uses?
+N035 · Where does this twenty thousand go on the sheet, to the sources or to the uses?
 
 > 1 C: "WC UP by 20,000: source or use?" · H: 8 s
 
-N036 · To the uses. The money is bound in the shop.
+N036 · To the uses. The money is tied up in the shop.
 
 > 1 C: "INCREASE in WC = APPLICATION · decrease = SOURCE"
 
@@ -166,7 +166,7 @@ N037 · The second question is, how much did the business itself bring? Again we
 
 > 1 C: "FUNDS FROM OPERATIONS"
 
-N038 · Profit one lakh forty thousand. In it four things were deducted that left no money.
+N038 · Profit one lakh forty thousand. In it, four non-cash items were deducted where no actual money left the business.
 
 > 1 C: "NET PROFIT 1,40,000"
 
@@ -182,7 +182,7 @@ N041 · How much did the business bring?
 
 > 1 C: "1,40,000 + 75,000 − 25,000 = ?" · H: 12 s
 
-N042 · One lakh ninety thousand.
+N042 · One lakh ninety thousand. This is called funds from operations.
 
 > 1 C: "Rs 1,90,000"
 

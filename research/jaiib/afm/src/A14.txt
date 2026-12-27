@@ -37,7 +37,7 @@ The cash book. || CASH BOOK
 ## Second reason: the bank knew it first
 The second kind of reason is that we did something, and Sankari does not know it yet. || CAUSE 2: the BANK knew it first
 We took charges of two hundred. We paid her electricity bill of one thousand, because she once told us to do it every month. That is a standing instruction. || BANK CHARGES · STANDING INSTRUCTION (bill, rent, instalment) → passbook LOWER
-And a cheque came back unpaid, so we took the money away from her account again. For us that is a debit. || DISHONOURED cheque: the bank DEBITS her account → passbook LOWER
+And if a cheque we had already credited comes back unpaid, we take the money back out of her account. For us, that is a debit. || DISHONOURED cheque: the bank DEBITS her account → passbook LOWER
 But there are pleasant things too. Interest from us. A dividend that we collected. And a tourist from Pune sent money straight to her account. || INTEREST · DIVIDEND collected · DIRECT transfer by a customer → passbook HIGHER
 She has not recorded any of these yet, because she sees them only when she checks her passbook. || She learns it only from the PASSBOOK
 Here it is not enough to wait. She must write them into her own book. || She must ENTER them in her cash book
@@ -56,20 +56,20 @@ The cash book. || CASH BOOK
 The cash book says fifty-five thousand and the passbook sixty-seven. Can a cheque that was issued and not presented be the reason? || Cash book 55,000 · passbook 67,000: a cheque issued, not presented? || 10
 Yes, a cheque of twelve thousand. || YES: Rs 12,000
 ## The statement, and why we need it
-Sankari has drunk her water, and she smiles again. Now we write it all on one sheet, on which each reason stands with its amount. This is the bank reconciliation statement. || BANK RECONCILIATION STATEMENT (BRS)
+Sankari has drunk her water, and she smiles again. Now we list all of these on one sheet, with each reason and its amount side by side. This is the bank reconciliation statement. || BANK RECONCILIATION STATEMENT (BRS)
 Who makes it? Not the bank. The one who has the account. || Made by the ACCOUNT HOLDER, not by the bank
 It is not an account, not part of the double-entry books, and no debit or credit entry is passed in it. It is simply a statement prepared as on a particular date. || NOT part of double entry: a memorandum, on ONE date
-And there is one question you ask at each line: what did the other book do? If the other book is higher than the one you started from, add; if it is lower, subtract. || For each item: what did the OTHER book do? HIGHER → ADD · LOWER → SUBTRACT
+When you solve sums, there is just one question you ask at each line: what did the other book do? If the other book is higher than the one you started from, add; if it is lower, subtract. || For each item: what did the OTHER book do? HIGHER → ADD · LOWER → SUBTRACT
 Is it required by law? No, but skipping it puts your money and controls at real risk. || NOT required by law
 It shows the true money in the bank. It shows a cheque that has been stuck for weeks, and a cheque in India is good for only three months. || TRUE bank balance · STUCK cheques · cheque valid 3 MONTHS
-It finds the mistakes of both sides early, and you can ask the bank to give wrong charges back. || finds ERRORS early
+It catches mistakes on both sides early, so you can ask the bank to refund any wrong charges. || finds ERRORS early
 And it keeps people honest. A cashier who puts a deposit into his own pocket is found out at the next statement. || prevents FRAUD · control over the staff
 Who prepares the bank reconciliation statement? || BRS: prepared by? || 6
 The account holder. || ACCOUNT HOLDER
 Is it a part of the double entry books? || BRS: part of double entry? || 6
 No. || NO
 ## Kovilpatti, Suruliyar Commercial Bank
-Now let us practice with another business. A peanut-sweets maker in Kovilpatti has brought his books to Suruliyar Commercial Bank, where Antony reads each item and you answer which book is higher along with Malar. || Suruliyar Commercial Bank, Kovilpatti
+Now let us practice with another business. A peanut-sweets maker in Kovilpatti has brought his books to Suruliyar Commercial Bank. Antony will read each item, and you and Malar say which book is higher. || Suruliyar Commercial Bank, Kovilpatti
 His son's fees of four thousand were paid by the bank on a standing instruction. || Fees paid by standing instruction: higher is?
 Which book is higher? || cash book or passbook? || 6
 The cash book. || CASH BOOK

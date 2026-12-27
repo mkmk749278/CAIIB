@@ -26,7 +26,7 @@ And Guddi with her fruit cart? Is that a wage or a profit? Nobody can tell, not 
 Not every rupee that comes in is an income in this sense. A pension, a scholarship, a lottery win. Nobody has made anything for it this year. || OUT: transfer payments (pensions, scholarships) · lottery wins
 Take a village. Wages four hundred, rent one hundred and fifty, interest one hundred, profit two hundred and fifty. And the State has paid pensions of eighty. What is the income of the village by this method? || Wages 400 · rent 150 · interest 100 · profit 250 · pensions 80: income method? || 16
 Nine hundred. The pensions stay outside. || 900
-That income total is still net and at factor cost. To turn it into GDP at market price, add back depreciation and indirect taxes, and subtract subsidies. || + depreciation + net indirect taxes → GDP at market price
+That income total is still net and at factor cost, which is domestic income; to turn it into GDP at market price, add back depreciation and indirect taxes, and subtract subsidies. || + depreciation + net indirect taxes → GDP at market price
 ## Third way: who spent it?
 And now stand at the shop door, and look who buys. || EXPENDITURE METHOD: who spent it?
 There are four of them. The families buy, and this is the letter C, for consumption. The firms buy machines and buildings, this is I, for investment. The government buys, G. || C = households · I = investment · G = government
@@ -63,7 +63,7 @@ For real GDP you need a year to measure from, and this year has just been change
 Since February twenty twenty-six it is twenty twenty-two to twenty-three. If an old answer key says twenty eleven, do not follow it. || NEW BASE YEAR: 2022-23 · released 27 February 2026 · the 8th revision
 Why change it at all? In twenty eleven nobody in Itarsi paid for tea with a phone. The economy looks different now, there are new prices, and there is better data, from GST for example. || Why? New structure, new prices, better data (GST, surveys of small firms and jobs)
 The people who count are the National Statistical Office, the NSO. It belongs to the statistics ministry. || NATIONAL STATISTICAL OFFICE (NSO), Ministry of Statistics (MoSPI)
-A committee under Professor Goldar helped with the new series. || Committee: Prof. B.N. GOLDAR
+An expert committee under Professor Goldar helped design this new base-year series. || Committee: Prof. B.N. GOLDAR
 In the new series, our real GDP grew by seven point nine per cent from July to September twenty twenty-six. || Q2 of 2026-27: real GDP 81.39 lakh crore, +7.9% · nominal 89.84 lakh crore, +12.5%
 At today's prices it grew by twelve and a half per cent. Subtract seven point nine from twelve point five, and roughly four point six per cent was just price rise. || The gap between them is the PRICE rise
 Which office works out the GDP of India? || Who calculates India's GDP? || 6
@@ -75,7 +75,7 @@ Now, how do we use these GDP numbers in practice? First, divide national income 
 But it is an average. If a crorepati walks into our branch, all of us are rich on average, and Guddi still pushes her cart. || Average hides INEQUALITY
 You can also see which part of the economy is growing, fields, factories or services. And you can measure a debt against the GDP. || Uses: growth · sectors · deficit and debt as % of GDP · inflation (deflator)
 To compare countries, you must take care of the prices. A haircut in Itarsi costs a hundred rupees, and in London two thousand. For that there is purchasing power parity. || Comparing countries: PURCHASING POWER PARITY (PPP)
-Beyond those uses, the exam often asks you to match three ratios with what they show. First, fixed capital formation, the machines and buildings a country adds, divided by GDP tells you how much of our total output goes into building for the future. || GFCF ÷ GDP = share of output that goes into fixed capital (GFCF = gross fixed capital formation)
+Beyond those everyday uses, the exam often tests three GDP ratios that measure investment, savings, and owners' income. First, fixed capital formation, the machines and buildings a country adds, divided by GDP tells you how much of our total output goes into building for the future. || GFCF ÷ GDP = share of output that goes into fixed capital (GFCF = gross fixed capital formation)
 Savings divided by fixed capital formation tells you how far we pay for those machines and buildings from our own purse. || SAVINGS ÷ GFCF = how far our own savings pay for investment
 And operating surplus, basically the rent, interest, and profit left after paying workers, divided by value added shows the owners' share of the cake. || OPERATING SURPLUS ÷ GVA = share of capital and owners
 What a country invests from its own savings, which of the three is that? || "How far do our own savings pay for investment?" which ratio? || 8
@@ -86,8 +86,8 @@ Money under the table is not in it either, and nor is anything against the law. 
 It does not see who has much and who has little. || NOT SEEN: who gets how much
 And it does not see the river. If a factory poisons it, and we pay a crore to clean it, the GDP even goes up by this crore. || NOT SEEN: pollution (cleaning it even ADDS to GDP)
 So some people take the damage off. What is left is called Green GDP. || GREEN GDP = GDP − cost of damage to nature
-And the number is not final when it is printed. It is corrected later, sometimes twice. || Quarterly figures are REVISED later
-A country builds schools, and at the same time its rivers get dirty. Which of the two lifts the net national product in the long run? || Schools and training · dirty rivers: which lifts NNP? || 8
+One last limit to remember: the GDP number is not final when first printed, because it is revised later, sometimes twice. || Quarterly figures are REVISED later
+Thinking of what lasts beyond a single year's GDP, suppose a country builds schools while its rivers get dirty. Which of the two lifts the net national product in the long run? || Schools and training · dirty rivers: which lifts NNP? || 8
 The schools. People who have learned more also make more. || EDUCATION AND SKILLS
 ## Kumbakonam, Kaveri Delta Bank
 Now let us test these ideas with four quick questions: in Kumbakonam, Devaki has to give a talk at a college tomorrow, and Selvam plays the audience to help her practise. || Kaveri Delta Bank, Kumbakonam

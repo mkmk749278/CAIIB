@@ -22,11 +22,11 @@ Above all it may not trade in goods. It may sell rice only if a borrower has ple
 Three sections stand in a row, and they are a small story. First you write the accounts, then somebody checks them, then you send them away. || 29 WRITE → 30 CHECK → 31 SEND
 Section twenty-nine. Every bank makes a balance sheet and a profit and loss account for the year that ends on the thirty-first of March. || SECTION 29: BALANCE SHEET and PROFIT AND LOSS, as on 31 MARCH
 And in which form? You remember, schedule three of the Companies Act is not for us. We have the third schedule of our own act. || THIRD SCHEDULE of the BR Act: FORM A = balance sheet · FORM B = profit and loss
-The words sound almost the same. Schedule three, companies. Third schedule, banks. || SCHEDULE III (Companies Act) ≠ THIRD SCHEDULE (BR Act)
+The words sound almost the same: Schedule three is for companies, and the Third Schedule is for banks, with Form A for the balance sheet and Form B for profit and loss. || SCHEDULE III (Companies Act) ≠ THIRD SCHEDULE (BR Act)
 What is form B? || FORM B? || 6
 The profit and loss account. || PROFIT AND LOSS ACCOUNT
 Section thirty, the audit. Any qualified auditor may do it, but may the bank choose him alone? || SECTION 30: AUDIT · auditor chosen by the bank alone?
-No. The Reserve Bank has to approve him before. || prior RBI APPROVAL of the auditor
+No. The Reserve Bank has to give prior approval. || prior RBI APPROVAL of the auditor
 Section thirty-one. Three copies go to the Reserve Bank, within three months after the year has ended. || SECTION 31: 3 COPIES to the RBI within 3 MONTHS
 Three and three, that is easy. The Reserve Bank may add three months more, if it wants. || RBI may extend by up to 3 MONTHS
 And the public? It reads the accounts in a newspaper, within six months. || NEWSPAPER: within 6 MONTHS (Rule 15)
@@ -38,7 +38,7 @@ Section thirty. || SECTION 30
 The year was good, and the shareholders want a dividend. Two gates stand on the way. || two gates before a DIVIDEND
 The first gate is section fifteen. If the bank still carries old costs in its books as if they were an asset, for example the cost of being founded, they must all be written off first. || SECTION 15: all CAPITALISED EXPENSES written off first
 The second gate is section seventeen. A part of the profit has to go into a reserve fund, before anybody gets a rupee. || SECTION 17: transfer to the RESERVE FUND first
-How large is it? In the act stands twenty per cent. But the Reserve Bank wants more from the commercial banks, twenty-five per cent. || Act: not less than 20% · RBI for COMMERCIAL BANKS: 25% of net profit
+How large is it? The Act states twenty per cent. But the Reserve Bank requires commercial banks to transfer twenty-five per cent. || Act: not less than 20% · RBI for COMMERCIAL BANKS: 25% of net profit
 So read the question. If it says, under section seventeen, take twenty. If it is a sum about a bank today, take twenty-five. || "under section 17" → 20% · a sum today → 25%
 Net profit eighty crore. How much goes into the statutory reserve? || NET PROFIT 80 crore: STATUTORY RESERVE today? || 9
 Twenty crore. || 25% × 80 = Rs 20 CRORE
@@ -64,7 +64,7 @@ A composite voucher. || COMPOSITE VOUCHER
 Now it is half past five, and Ponnusamy pulls out the thick book. Muthammal's account stands in a thin one. || subsidiary ↔ general
 The thin ones are the subsidiary ledgers. One for savings, one for current accounts, for deposits, for loans, for bills, for clearing. Every customer has a page. || SUBSIDIARY LEDGERS: savings · current · term deposits · loans · bills · clearing · inter-branch
 The thick one is the general ledger. It does not know Muthammal. It knows only, savings accounts, all together, so many lakh. || GENERAL LEDGER: control accounts: only TOTALS
-It is a principal book of the bank, together with the cash book. || PRINCIPAL BOOKS: GENERAL LEDGER · CASH BOOK (cash scroll)
+It holds the control accounts for all the subsidiary ledgers, and together with the cash book it is a principal book of the bank. || PRINCIPAL BOOKS: GENERAL LEDGER · CASH BOOK (cash scroll)
 And between them there is a messenger, the day book. It adds up all slips of the day, for each head, and carries only the totals over. || DAY BOOK: the day's TOTALS per head
 So the way is slip, customer's ledger and cash scroll, day book, general ledger. || VOUCHER → SUBSIDIARY LEDGER / CASH SCROLL → DAY BOOK → GENERAL LEDGER
 Savings ledger, bills ledger, general ledger, loan ledger. Which one is not a subsidiary book? || Savings · bills · GENERAL · loans: which is NOT subsidiary? || 7
@@ -79,7 +79,7 @@ One word from the outside, before the case. A bank also has people who watch tha
 Now let us test you in a town of tapioca mills. At Swetanadhi Bank in Attur it is also evening, Parvathi closes, and Jaffer learns. || Swetanadhi Bank, Attur
 The accounts of the year are audited. It is the twentieth of June. How many days are left for the Reserve Bank? || year end 31 March · today 20 June: days left for the 3 copies? || 9
 Ten. Until the thirtieth of June. || 10 days: 30 JUNE
-Net profit forty crore. The chairman says, section seventeen, so eight crore are enough. || net profit 40 crore: 8 crore to the reserve?
+Net profit is forty crore. The chairman says, section seventeen, so eight crore is enough. || net profit 40 crore: 8 crore to the reserve?
 What does Parvathi answer? || Enough? || 9
 No. The Reserve Bank wants twenty-five per cent, ten crore. || Rs 10 CRORE
 A mill has not paid. The bank sells its pledged tapioca. Is that forbidden trading? || selling PLEDGED goods of a defaulter: allowed? || 7
@@ -99,7 +99,7 @@ Fifth. Under section seventeen itself, how much of the profit goes to the reserv
 Twenty per cent. || 20%
 ## From memory
 Lights out in the hall, only the lamp over the ledger. || M: BANKING = deposits from the public to lend / invest → 29 write (Form A, Form B) · 30 audit · 31 send: 3 copies, 3 months · newspaper 6 months → 15: write off first · 17: reserve 20%, RBI 25% → 24(3): 20 days · 44A: majority + 2/3 → VOUCHER → SUBSIDIARY LEDGER → DAY BOOK → GENERAL LEDGER → daily TRIAL BALANCE
-Say the way of a slip. Which three stations come after the voucher? || VOUCHER → ? → ? → ? || 11
+Trace the path of a slip. Which three stations come after the voucher? || VOUCHER → ? → ? → ? || 11
 The subsidiary ledger, the day book, the general ledger. || SUBSIDIARY LEDGER · DAY BOOK · GENERAL LEDGER
 And what stands behind twenty-nine, thirty and thirty-one? || Sections 29 · 30 · 31? || 9
 Prepare, audit, send. || PREPARE · AUDIT · SEND
