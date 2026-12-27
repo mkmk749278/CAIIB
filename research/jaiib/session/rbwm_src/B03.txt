@@ -91,7 +91,7 @@ Now five quick questions, the way the exam asks them. One. Which of these is an 
 The credit card. || Credit card
 Two. What is the shortest time for a term deposit in India? || 2. Shortest domestic term deposit? || 5
 Seven days. || 7 days
-Three. From which amount is a deposit a bulk deposit? || 3. Bulk deposit from? || 5
+Three. What is the smallest amount for a bulk deposit? || 3. Bulk deposit from? || 5
 From three crore. || Rs 3 crore
 Four. Which two accounts are demand deposits? || 4. Demand deposits? || 6
 Current and savings. || Current · savings

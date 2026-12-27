@@ -1,6 +1,6 @@
 # B18 · "The day after the fifth" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.2 LOCKED (26 Dec 2026)** · 9 of 9 past questions · last two fresh listeners 8 / 8.5 / 8.5 / 8.5 and 8 / 8 / 9 / 8 (clarity, flow, exam, keep watching)
+- Status: **c1.2 LOCKED (27 Dec 2026)** · 9 of 9 past questions · last two fresh listeners 8 / 8 / 9 / 8 and 9 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B10.1 to B10.3 (repayment, default, rescheduling, early signs).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Farida (vegetable seller), her son Junaid. Case: Pampa Commercial Bank, Koratagere: Spoorthi, Mr Silva.
@@ -310,7 +310,7 @@ N071 · Interest.
 
 ## From memory
 
-N072 · The cauliflower is still on the desk, so let us check three things from memory. One. What can the bank change in a new plan?
+N072 · The cauliflower is still on the desk, so let us check three things from memory. One. The bank gives a troubled loan a new plan. What can it change?
 
 > 1 C: "Memory 1: rescheduling changes?" · H: 7 s
 

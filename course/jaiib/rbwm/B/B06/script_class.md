@@ -1,6 +1,6 @@
 # B06 · "The biscuit tin at home" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.2 LOCKED (26 Dec 2026)** · 25 of 25 past questions · last two fresh listeners 9 / 8 / 9 / 9 and 8 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
+- Status: **c1.2 LOCKED (27 Dec 2026)** · 25 of 25 past questions · last two fresh listeners 8 / 9 / 9 / 9 and 9.5 / 9.5 / 9.5 / 9.5 (clarity, flow, exam, keep watching)
 - Syllabus: B4.11, B4.12, B4.14 to B4.16 (savings account: features, opening, interest, basic and small accounts).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Yellamma (cleans houses, keeps her money in a tin). Case: Manimala Commercial Bank, Mallappally: Shanthi, Mr Thomas.
@@ -220,11 +220,11 @@ N050 · And from abroad nothing may come into it.
 
 > 1 C: "FOREIGN remittance ✗"
 
-N051 · It lives for twelve months. If in this time she shows us that she has applied for a proper document, it lives for another twelve.
+N051 · It is valid for twelve months. If in this time she shows us that she has applied for a proper document, it is valid for another twelve.
 
 > 1 C: "Valid 12 MONTHS + 12 MORE with proof that she applied for an OVD"
 
-N052 · Always count from the day of opening. This is a favourite. An account was opened in March twenty twenty-four. In February she showed that she had applied, and after that nothing more came. Until when does it live?
+N052 · Always count from the day of opening. This is a favourite. An account was opened in March twenty twenty-four. In February she showed that she had applied, and after that nothing more came. How long does it stay valid?
 
 > 1 C: "Opened March 2024, proof of application February 2025 → lives until?" · H: 12 s
 

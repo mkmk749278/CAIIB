@@ -1,6 +1,6 @@
 # A07 · "How Wide Is the Wobble: Standard Deviation, Variance, and Coefficient of Variation" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r5, then r7, every point fixed · before that: c1.3 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A07_r1.md`), corrected by Claude; every sum checked · blind listening r1, r2: 7 / 7 / 9 / 7.5, fixed; r3: 9 / 9 / 9.5 / 9 · second listen before recording, 27 Dec 2026, r8: 7 / 7 / 9 / 8, mended, heard again · 27 Dec 2026, r9: 7 / 8 / 9 / 9, mended, heard again
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r5, then r7, every point fixed · before that: c1.3 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A07_r1.md`), corrected by Claude; every sum checked · blind listening r1, r2: 7 / 7 / 9 / 7.5, fixed; r3: 9 / 9 / 9.5 / 9 · second listen before recording, 27 Dec 2026, r8: 7 / 7 / 9 / 8, mended, heard again · 27 Dec 2026, r9: 7 / 8 / 9 / 9, mended, heard again · second listen before recording, 27 Dec 2026, r10: 7 / 7 / 9 / 8, mended, heard again
 - Syllabus: A3.10. Facts with opened sources: `gemini_ABM_SCRIPT_A07_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Vedavati Bank, Kadapa: Prakash, Meenakshi, Arvind, Jyoti.
@@ -80,7 +80,7 @@ N017 · If instead those five days are a sample taken to estimate a whole year's
 
 > 1 B: "Sample: s² = 160 ÷ (5 − 1) = 40 · s = √40 = 6.32 alerts"
 
-N018 · Why do we divide a sample by n minus one instead of n? Because sample figures sit slightly closer to their own sample mean than to the true population mean, so dividing by n would slightly understate true spread; dividing by n minus one corrects that downward bias.
+N018 · Why do we divide a sample by n minus one instead of n? Because sample figures sit slightly closer to their own sample mean than to the true population mean, so dividing by n would make the spread look a little too small. Dividing by n minus one puts that right.
 
 > 1 N: "Dividing sample SS by n − 1 corrects slight understatement of true population spread"
 
@@ -88,7 +88,7 @@ N019 · Let us check our sum of squares of one hundred sixty by a second, indepe
 
 > 1 C: shortcut card "Shortcut: Σ(x − x̄)² = Σx² − n × x̄ × x̄"
 
-N020 · Square each raw number by pressing multiply and the number again. Square each of the five figures — fourteen, eighteen, twenty-two, twenty-six, and thirty — and add the five squares; the total comes to two thousand five hundred eighty.
+N020 · Square the five raw figures, not the gaps. Fourteen squared is one hundred ninety-six. Eighteen squared, three hundred twenty-four. Twenty-two squared, four hundred eighty-four. Twenty-six squared, six hundred seventy-six. And thirty squared, nine hundred. Add the five, and the total is two thousand five hundred eighty.
 
 > 1 B: "Σx² = 196 + 324 + 484 + 676 + 900 = 2,580"
 
@@ -112,9 +112,9 @@ N025 · Remember it like this: a population divides by N, a sample divides by n 
 
 > 1 C: hook card 2 "Population divides by N; sample divides by n minus one"
 
-N026 · Your turn at the basic calculator. Five days of cheque-clearing delays at a rural counter are six, eight, ten, twelve, and fourteen minutes. Compute the arithmetic mean, the population standard deviation, and the sample standard deviation — remember to square each gap by pressing multiply and the gap again. Stop the video and take the time you need.
+N026 · Your turn at the basic calculator. Five days of cheque-clearing delays at a rural counter are six, eight, ten, twelve, and fourteen minutes. Compute the arithmetic mean, the population standard deviation, and the sample standard deviation. Stop the video and take the time you need.
 
-> 1 C: Learner Sum L1 "5 days: 6, 8, 10, 12, 14 → Find Mean, Population SD (σ), and Sample SD (s)" · H: 15 s
+> 1 C: Learner Sum L1 "5 days: 6, 8, 10, 12, 14 → Find Mean, Population SD (σ), and Sample SD (s)" · H: 35 s
 
 N027 · Let us check your steps. The five values add up to fifty. Divide by five, and the mean is ten. The gaps from ten are four and two on each side, and one zero. Square them. That gives sixteen twice and four twice. Forty in total. Population variance is forty divided by five, which is eight, and its square root is two point eight three minutes. Sample variance is forty divided by four, which is ten, and its square root is three point one six minutes.
 
@@ -146,7 +146,7 @@ N033 · Step two: find each midpoint's gap from twenty-five. Row one: ten minus 
 
 > 1 B: "Gaps (m − 25): −15, −5, +5, +15"
 
-N034 · Step three: square each gap by pressing multiply and the number again, then multiply by that row's frequency f. Row one: fifteen times fifteen equals two hundred twenty-five, times frequency two equals four hundred fifty. Row two: five times five equals twenty-five, times frequency three equals seventy-five. Row three: five times five equals twenty-five, times frequency three equals seventy-five. Row four: fifteen times fifteen equals two hundred twenty-five, times frequency two equals four hundred fifty.
+N034 · Step three: square each gap, then multiply by that row's frequency f. Row one: fifteen times fifteen equals two hundred twenty-five, times frequency two equals four hundred fifty. Row two: five times five equals twenty-five, times frequency three equals seventy-five. Row three: five times five equals twenty-five, times frequency three equals seventy-five. Row four: fifteen times fifteen equals two hundred twenty-five, times frequency two equals four hundred fifty.
 
 > 1 B: "f·(m−25)²: 2×225=450 · 3×25=75 · 3×25=75 · 2×225=450"
 
@@ -154,7 +154,7 @@ N035 · Step four: add the four weighted squares: four hundred fifty plus sevent
 
 > 1 G: "Σf·(m−25)² = 1,050 · σ² = 1,050 ÷ 10 = 105 · σ = √105 = 10.25 hours ✓"
 
-N036 · Let us verify one thousand fifty using the grouped shortcut: sum of f times m squared, minus N times mean squared. Take the first row: ten times ten is one hundred, times its frequency two is two hundred. Do the same for the other three rows — squaring twenty, thirty, and forty and multiplying each by its frequency — and all four rows add up to seven thousand three hundred.
+N036 · Let us verify one thousand fifty using the grouped shortcut: sum of f times m squared, minus N times mean squared. Take the first row: ten times ten is one hundred, times its frequency two is two hundred. The second row gives four hundred times three, one thousand two hundred. The third gives nine hundred times three, two thousand seven hundred. The fourth gives one thousand six hundred times two, three thousand two hundred. Add the four rows, and you have seven thousand three hundred.
 
 > 1 B: "Shortcut check: Σ(f·m²) = 200 + 1,200 + 2,700 + 3,200 = 7,300"
 
@@ -168,7 +168,7 @@ N038 · Watch out for one common slip on grouped tables: never forget to multipl
 
 N039 · Your turn on a clean three-row grouped table on the board. Value ten has frequency two, value twenty has frequency six, and value thirty has frequency two. Compute the population standard deviation on your basic calculator. Stop the video and take the time you need.
 
-> 1 C: Learner Sum L2 table "x: 10, 20, 30 | f: 2, 6, 2 → Find Population SD (σ)" · H: 15 s
+> 1 C: Learner Sum L2 table "x: 10, 20, 30 | f: 2, 6, 2 → Find Population SD (σ)" · H: 35 s
 
 N040 · Let us check row by row. Total frequency N is ten. The mean is two hundred divided by ten, which is twenty. The gaps from twenty are minus ten, zero, and plus ten. Now square each gap and multiply by its frequency. Row one: one hundred times two is two hundred. Row two is zero. Row three is two hundred again. The sum is four hundred. Divide by ten to get variance forty. Press square root, and the population standard deviation is six point three two.
 
@@ -220,9 +220,53 @@ N051 · Let us check. Drop the minus four completely because subtracting a const
 
 > 1 G: "Var(Y) = (5 × 5) × 7 = 25 × 7 = 175 · SD(Y) = √175 = 13.23 ✓"
 
+N051a · So a flat addition does nothing to the spread, and a multiplier stretches it. There is one more way to change it, and the exam likes it. The Regional Office merges two groups into one. What happens to the spread? It has two parts now: the spread inside each group, and the distance between the two groups.
+
+
+> 1 S: two small clouds of dots, arrows inside each "within the group", one long arrow between them "between the groups"
+
+N051b · So each group contributes two parts: its own variance, plus the square of the gap between its mean and the combined mean. Average those, then take the square root. Pause the video and try it with two teams of ten clerks each. Team one clears four files an hour on average, team two eight, and both have a standard deviation of three. What is the standard deviation of all twenty together?
+
+
+> 1 C: "variance inside + distance² , then √" · "10 clerks, mean 4, SD 3 · 10 clerks, mean 8, SD 3 · together SD = ?" · H: 35 s
+
+N051c · Since both teams have the same size, the combined mean is six. Inside each team, the variance is three squared, which is nine. Between each team and the combined mean, the gap is two, and two squared is four. Add nine and four to get thirteen, and take the square root: three point six one.
+
+
+> 1 B: calculator "within 9 + between 4 = 13 · √13 = 3.61"
+
+N051d · The common mistake is to answer three, because both teams have three. The teams are different from each other, so together the spread is bigger.
+
+
+> 1 N: "SD 3 and 3 → together 3 ✗ · 3.61 ✓"
+
+N051p · If the two groups are not equal in size, the bigger one counts for more. So we multiply each group's figure by its count, add them up, and divide by the total count, before we take the square root. Forty loans average ten lakh with a standard deviation of three, and sixty loans average fifteen lakh with a standard deviation of four. Go slowly with me, and write each result down. First the combined mean. Forty times ten is four hundred. Sixty times fifteen is nine hundred. Their sum divided by one hundred is thirteen.
+
+> 1 B: "Group 1: n 40, mean 10, SD 3 · Group 2: n 60, mean 15, SD 4 · combined mean = 1300 ÷ 100 = 13"
+
+N051q · Now one figure for each group: its own variance, plus the square of its distance from thirteen. Take the forty loans first. Their variance is nine. Their mean of ten is three away from thirteen, and three squared is nine again. That makes eighteen. Write eighteen beside the forty loans. Then the sixty loans. Their variance is sixteen. Their mean of fifteen is two away, and two squared is four. That makes twenty. Write twenty beside the sixty loans.
+
+> 1 B: "Group 1: 3² + (10 − 13)² = 9 + 9 = 18 · Group 2: 4² + (15 − 13)² = 16 + 4 = 20"
+
+N051r · Now you have two lines on your paper: forty loans with eighteen, and sixty loans with twenty. Multiply each line. Forty times eighteen is seven hundred twenty. Sixty times twenty is one thousand two hundred. Add the two, and you have one thousand nine hundred twenty. Divide by all one hundred loans: nineteen point two. That is the combined variance. Press the square root once, and the combined standard deviation is four point three eight.
+
+> 1 B: "Combined variance = (40 × 18 + 60 × 20) ÷ 100 = 19.2 · SD = √19.2 = 4.38"
+
+N051s · The two parts have names, and one paper asked them. The spread inside each group is the within-group variation. The distance between the group averages and the combined average is the between-group variation.
+
+> 1 C: "Within-group = spread inside each group · Between-group = distance of group means from the combined mean"
+
+N051t · So far we asked how much the single figures wobble. But if you take a sample, its mean can wobble too. That wobble is called the standard error, and past papers like to place it beside the standard deviation. The formula is short: standard deviation divided by the square root of the number of values. Try it, and pause the video if you need to. The variance is one point zero six, and there are forty values. What are the standard deviation and the standard error?
+
+> 1 B: "SE = SD ÷ √n · variance 1.06 · n = 40 → SD = ? SE = ?" · H: 22 s
+
+N051u · The root of one point zero six is one point zero three. The root of forty is six point three two. Divide, and you have zero point one six. Many divide by forty itself. That is the mistake to avoid.
+
+> 1 B: "SD = √1.06 = 1.03 · √40 = 6.32 · SE = 1.03 ÷ 6.32 = 0.16 · not ÷ 40"
+
 ## Part 4: Coefficient of Variation — Comparing Steadiness Across Different Averages
 
-N052 · Now Alka turns back to Kalpana's opening question on the Lucknow desk. Lucknow averages forty lakh with a standard deviation of six lakh. Kanpur averages eighty lakh with a standard deviation of eight lakh. At first glance, six lakh is smaller than eight lakh — so is Lucknow steadier?
+N052 · Now we have every tool to measure spread, and Alka can turn back to Kalpana's opening question on the Lucknow desk. Lucknow averages forty lakh with a standard deviation of six lakh. Kanpur averages eighty lakh with a standard deviation of eight lakh. At first glance, six lakh is smaller than eight lakh — so is Lucknow steadier?
 
 > 1 S: CV Consistency Gauge — Lucknow (Mean ₹40L, SD ₹6L) vs Kanpur (Mean ₹80L, SD ₹8L)
 
@@ -278,50 +322,6 @@ N064 · Let us check your calculator. Nine divided by fifteen equals zero point 
 
 > 1 G: "Mean = (9 ÷ 15) × 100 = 0.60 × 100 = ₹60L ✓"
 
-N051a · Kalpana has her answer. Before we practise at another bank, one more spread sum that comes up in the exam. Suppose the Regional Office merges two groups of loans into one. What happens to the spread? It has two parts now: the spread inside each group, and the distance between the two groups.
-
-
-> 1 S: two small clouds of dots, arrows inside each "within the group", one long arrow between them "between the groups"
-
-N051b · So each group contributes two parts: its own variance, plus the square of the gap between its mean and the combined mean. Average those, then take the square root. Pause the video and try it with two teams of ten clerks each. Team one clears four files an hour on average, team two eight, and both have a standard deviation of three. What is the standard deviation of all twenty together?
-
-
-> 1 C: "variance inside + distance² , then √" · "10 clerks, mean 4, SD 3 · 10 clerks, mean 8, SD 3 · together SD = ?" · H: 35 s
-
-N051c · Since both teams have the same size, the combined mean is six. Inside each team, the variance is three squared, which is nine. Between each team and the combined mean, the gap is two, and two squared is four. Add nine and four to get thirteen, and take the square root: three point six one.
-
-
-> 1 B: calculator "within 9 + between 4 = 13 · √13 = 3.61"
-
-N051d · The slip is to answer three, because both teams have three. The teams are different from each other, so together the spread is bigger.
-
-
-> 1 N: "SD 3 and 3 → together 3 ✗ · 3.61 ✓"
-
-N051p · If the two groups are not equal in size, the bigger one counts for more. So we multiply each group's figure by its count, add them up, and divide by the total count, before we take the square root. Forty loans average ten lakh with a standard deviation of three, and sixty loans average fifteen lakh with a standard deviation of four. First find the combined mean. Forty times ten is four hundred. Sixty times fifteen is nine hundred. Their sum divided by one hundred is thirteen.
-
-> 1 B: "Group 1: n 40, mean 10, SD 3 · Group 2: n 60, mean 15, SD 4 · combined mean = 1300 ÷ 100 = 13"
-
-N051q · Now each group has two parts: its own variance, and the square of its distance from thirteen. Group one has a mean of ten, so it is three away from thirteen. Its variance is nine. Three squared is another nine. Together eighteen. Group two has a mean of fifteen, so it is two away. Its variance is sixteen. Two squared is four. Together twenty.
-
-> 1 B: "Group 1: 3² + (10 − 13)² = 9 + 9 = 18 · Group 2: 4² + (15 − 13)² = 16 + 4 = 20"
-
-N051r · Forty times eighteen is seven hundred twenty. Sixty times twenty is one thousand two hundred. Together one thousand nine hundred twenty, divided by one hundred: nineteen point two. The square root is four point three eight.
-
-> 1 B: "Combined variance = (40 × 18 + 60 × 20) ÷ 100 = 19.2 · SD = √19.2 = 4.38"
-
-N051s · The two parts have names, and one paper asked them. The spread inside each group is the within-group variation. The distance between the group averages and the combined average is the between-group variation.
-
-> 1 C: "Within-group = spread inside each group · Between-group = distance of group means from the combined mean"
-
-N064a · Past papers often place a cousin beside the standard deviation: the standard error. It measures how much a sample mean wobbles, and it gets its own class later. For now, just learn its short formula: standard deviation divided by the square root of the number of values. Try it, and pause the video if you need to. The variance is one point zero six, and there are forty values. What are the standard deviation and the standard error?
-
-> 1 B: "SE = SD ÷ √n · variance 1.06 · n = 40 → SD = ? SE = ?" · H: 15 s
-
-N064b · The root of one point zero six is one point zero three. The root of forty is six point three two. Divide, and you have zero point one six. Many divide by forty itself. That is the slip.
-
-> 1 B: "SD = √1.06 = 1.03 · √40 = 6.32 · SE = 1.03 ÷ 6.32 = 0.16 · not ÷ 40"
-
 ## Case Study: Vedavati Bank, Kadapa
 
 N065 · Now let us put every tool to work at another bank. At Vedavati Bank's Kadapa branch, Branch Manager Prakash sits down with his officers, Meenakshi, Arvind and Jyoti, for a five-question quarterly risk and consistency review.
@@ -346,7 +346,7 @@ N069 · Variance is already the square of standard deviation, so press fifty-fou
 
 N070 · Question three comes from Arvind's teller desk. Over four days, the teller queue counts were ten, fourteen, eighteen, and twenty-two customers. Compute both the population standard deviation and the sample standard deviation. Stop the video and take the time you need.
 
-> 1 C: Case Q3 "4 days: 10, 14, 18, 22 → Find Population SD (σ) and Sample SD (s)" · H: 15 s
+> 1 C: Case Q3 "4 days: 10, 14, 18, 22 → Find Population SD (σ) and Sample SD (s)" · H: 35 s
 
 N071 · The four values add up to sixty-four. Divide by four, and the mean is sixteen. The gaps from sixteen are six and two on each side. Square them: thirty-six and four, then four and thirty-six. That is eighty in total. Population variance is eighty divided by four, which is twenty, and its square root is four point four seven. Sample variance is eighty divided by three, which is twenty-six point six seven, and its square root is five point one six.
 
@@ -392,11 +392,11 @@ N086 · Because the mean stands below the line, and nothing can be divided by ze
 
 ## Close
 
-N087 · Before we close the Lucknow desk: four main tools carried this lesson, apart from the two short exam extras on combined spread and standard error. Say the four main names from memory first.
+N087 · Before we close the Lucknow desk: four main tools carried this lesson. Say their names from memory first.
 
 > 1 S: 4-branch Mind Map with "SD & CV" at centre · H: 12 s
 
-N088 · First, ungrouped variance and standard deviation — using N for a population and n minus one for a sample, squaring each gap by pressing multiply and the number again. Second, grouped table standard deviation weighting every squared gap by its frequency f. Third, zero spread for identical values plus the origin-and-scale rules. Fourth, Coefficient of Variation to compare relative consistency across different averages and back-solve missing means.
+N088 · First, ungrouped variance and standard deviation — dividing by N for a population and by n minus one for a sample. Second, grouped table standard deviation weighting every squared gap by its frequency f. Third, zero spread for identical values plus the origin-and-scale rules. Fourth, Coefficient of Variation to compare relative consistency across different averages and back-solve missing means.
 
 > 1 M: reveal 4 nodes "Ungrouped SD & Variance" · "Grouped Table SD" · "Zero SD, Shift & Scale" · "Coefficient of Variation"
 

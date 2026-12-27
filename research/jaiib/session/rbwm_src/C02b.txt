@@ -39,7 +39,7 @@ Farhan lives in Tumakuru and works in Bengaluru. This month he used other banks'
 Two. Five were free, together. || 7 − 5 = 2 · 2 × Rs 23 = Rs 46 + tax
 And if the machine is empty, or the line is down? Then this visit does not count. || Failed (no cash, technical, wrong PIN): NOT counted, no charge
 ## How much?
-At another bank's machine, not more than ten thousand at a time. || OTHER bank's ATM: Rs 10,000 per withdrawal
+At another bank's machine, you can draw not more than ten thousand at a time. || OTHER bank's ATM: Rs 10,000 per withdrawal
 And between the two banks, an interchange fee is paid. RBI does not fix it any more; the ATM network does. || INTERCHANGE FEE: set by the ATM NETWORK (old: Rs 17 / Rs 6 by RBI)
 A question from the paper, who decides today what one bank pays the other for it? || Interchange fee: fixed today by? || 5
 The network. || ATM network

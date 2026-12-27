@@ -15,8 +15,8 @@ For a smaller gold loan, we lend a higher share of the value; for a larger loan,
 A small man with a magnifying glass comes, the gold valuer. Then the bangles lie in our safe, until she has paid. So it is a pledge. || GOLD LOAN: security = PLEDGE of gold or silver ORNAMENTS
 How much we lend depends on the size of the loan. For needs of the household there are three steps. || LOAN TO VALUE in THREE steps (consumption loans)
 Up to two and a half lakh, eighty-five per cent of the value. || Loan up to Rs 2.5 LAKH: 85 %
-Above that, up to five lakh, eighty. || Above Rs 2.5 up to 5 LAKH: 80 %
-And above five lakh, seventy-five. || Above Rs 5 LAKH: 75 %
+Above that, up to five lakh, eighty per cent. || Above Rs 2.5 up to 5 LAKH: 80 %
+And above five lakh, seventy-five per cent. || Above Rs 5 LAKH: 75 %
 Old books have only one number for all, seventy-five. || Old: 75 % for all
 Her bangles are worth two lakh. How much can she get at the most? || 85 % of Rs 2 lakh = ? || 12
 One lakh seventy thousand. || Rs 1,70,000
@@ -30,17 +30,17 @@ Mr Kulkarni has been listening. He is retired, and he is a careful man. I have g
 It is in sovereign gold bonds. The government owes him so many grams of gold, on paper. || SOVEREIGN GOLD BOND (SGB): the government owes grams of gold
 On these he can get a loan as well. But we must put our mark on them, so that he does not sell them meanwhile. A lien. || Loan against SGB: LIEN must be marked
 Where? In the books where the bond is kept. The law for it is the Government Securities Act. || Under the GOVERNMENT SECURITIES ACT, 2006
-If we did not sell him the bond ourselves, it is done by the office that received his application, or by the public debt office of RBI. || Marked by the RECEIVING OFFICE or RBI's PUBLIC DEBT OFFICE
+If we did not sell him the bond ourselves, the lien is marked by the office that received his application, or by the public debt office of RBI. || Marked by the RECEIVING OFFICE or RBI's PUBLIC DEBT OFFICE
 Can we simply write our lien onto his printed certificate? || Lien only on the certificate → enough? || 5
 No. It must be in the official register. || In the register
 ## A loan on shares
 And my shares, asks Mr Kulkarni? Rahmath likes gold better. A bangle does not lose ten per cent on a Monday morning. || Shares: prices jump
 That is why we lend less on them. At most sixty per cent of the value for listed shares. || LISTED SHARES: at most 60 % of the value
-And one person can get up to one crore in all, on such papers. || Up to Rs 1 CRORE per person
-In old books it is quite different. Twenty lakh on shares in the Demat account, and ten lakh on printed ones. || Old: DEMAT shares Rs 20 LAKH, margin 25 % · PHYSICAL shares Rs 10 LAKH, margin 50 %
+And one person can borrow up to one crore in all against shares. || Up to Rs 1 CRORE per person
+In old books it is quite different. Twenty lakh on shares in a Demat account, that means electronic ones, and ten lakh on shares printed on paper. || Old: DEMAT shares Rs 20 LAKH, margin 25 % · PHYSICAL shares Rs 10 LAKH, margin 50 %
 And if he wants to buy new shares, when a company sells them for the first time? That is an I-P-O. For it, up to twenty-five lakh. || For an IPO (new shares): up to Rs 25 LAKH per person (old: Rs 10 lakh)
 He must pay at least a quarter himself. || At least 25 % own cash (old: 50 %)
-The same holds for people who buy shares of their own company, by a staff plan, the E-S-O-P. || ESOP (employees' shares): also up to Rs 25 LAKH (old: Rs 20 lakh)
+Both rules, the twenty-five lakh and the quarter, also hold for people who buy shares of their own company, by a staff plan, the E-S-O-P. || ESOP (employees' shares): also up to Rs 25 LAKH (old: Rs 20 lakh)
 But the bank may not lend to its own staff to buy its own shares. || Bank's own shares for its own staff ✗
 Mr Kulkarni has listed shares worth ten lakh. What is the largest loan on them? || 60 % of Rs 10 lakh = ? || 10
 Six lakh. || Rs 6 lakh
@@ -51,15 +51,15 @@ At twelve a shopkeeper comes. I do not want a loan, he says. I want money that c
 For him there are two closely related options. The overdraft, where he may draw more than he has in the current account, up to a limit. || OVERDRAFT (OD): draw below zero in a current account, up to a limit
 And the cash credit, usually against his goods. The more goods there are in the shop, the more he may draw. || CASH CREDIT (CC): limit against stock and money due from customers
 In both, he pays interest only on what he really uses, and only for those days. || INTEREST only on the amount USED, for the days used
-For cash credit, no bank is barred no matter how large the borrower's total loans are. For an overdraft or a current account, however, the ten crore rule applies, restricting which banks can open it when exposure crosses that mark. || CC: no restriction · OD, current account: the Rs 10 crore rule
+One question remains. If a customer already has big loans at other banks, may we still open an account for him? For a cash credit, yes, always. For a current account or an overdraft, look at the total of his loans at all banks. From ten crore upwards, only a bank with at least a tenth of that total may open one. This is the ten crore rule. || CC: no restriction · OD, current account: the Rs 10 crore rule
 And on a cash credit or overdraft loan account, he gets no debit card. || Debit card on CC or loan accounts ✗
 Except for the Jan Dhan account and the Kisan Credit Card for farmers. || Exceptions: PMJDY overdraft · KISAN CREDIT CARD
 His limit is three lakh. He uses one lakh for ten days, and then nothing. On how much does he pay interest? || Limit 3 lakh, uses 1 lakh for 10 days → interest on? || 7
 On one lakh, for ten days. || Rs 1 lakh, 10 days
 ## The small shelf
-A few more are on this shelf. A loan for a fridge, the consumer durable loan. || CONSUMER DURABLE loan
-A loan on a life insurance policy, as long as it has built up a surrender value, the cash value you get if you close it early. || Loan against a LIFE INSURANCE policy
-And for old people who have a house, but no money. The bank pays them each month, and one day the house pays it back. The reverse mortgage. We have a class of its own for it. || REVERSE MORTGAGE for senior citizens (own class later)
+The shopkeeper leaves, and three smaller loans are left that the exam also likes to name. The first is for things like a fridge, the consumer durable loan. || CONSUMER DURABLE loan
+The second is a loan on a life insurance policy, as long as it has built up a surrender value, the cash value you get if you close it early. || Loan against a LIFE INSURANCE policy
+And the third is for old people who have a house, but no money. The bank pays them each month, and one day the house pays it back. The reverse mortgage. We have a class of its own for it. || REVERSE MORTGAGE for senior citizens (own class later)
 So which loan should Chethan, our sales officer, offer to each customer? He asks two simple questions: is there any security behind it, and for how long is the money needed? || Which loan? 1. Is there a SECURITY? 2. For HOW LONG?
 Long, with a house, home loan. Some years, with a car, car loan. Short, with gold, gold loan. || House: long · car: some years · gold: short
 Short and with nothing in the hand, then a personal loan. It costs the most, so it comes last. || Nothing behind it → PERSONAL loan, last choice, highest rate
@@ -69,8 +69,8 @@ The gold loan. It is cheaper. || Gold loan
 Now some practice. Another scale, another valuer. In Sathankulam, Peter works at the gold counter of Karumeni Commercial Bank. || Case: Karumeni Commercial Bank, Sathankulam · Peter
 A woman brings a chain worth five lakh. She wants four lakh. Is that possible? || Q1. Gold worth 5 lakh, wants 4 lakh → ? || 14
 Yes, exactly. The loan is between two and a half and five lakh, so eighty per cent. || 80 % of 5 lakh = 4 lakh
-A man has printed shares in a drawer, and a clerk says, on these we can lend up to ten lakh. From which rule is that? || Q2. "Physical shares: Rs 10 lakh, 50 %" → which rule? || 6
-From the old one. || Old rule
+A man has printed shares in a drawer, and a clerk says, on these we can lend up to ten lakh. Is that today's rule, or the old one? || Q2. "Physical shares: Rs 10 lakh, 50 %" → which rule? || 6
+The old one. || Old rule
 Mrs Fathima, the manager, wants to look at the gold price only once, on the day of the loan. What does the rule ask? || Q3. Gold price only on day one → ? || 7
 The ratio must hold during the whole loan. || Throughout the tenor
 And a baker wants money for flour, more in December, less in June. Which facility do you give him? || Q4. More in December, less in June → ? || 6

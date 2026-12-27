@@ -1,6 +1,6 @@
 # D01b · "Who may touch the money" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Business models, fees, what a bank may do itself, private banking, family office, asset management: allocation strategic and tactical, diversification, rebalancing, measuring; second part of the plan of D01
+- Status: **c1.2 LOCKED (27 Dec 2026)** · 10 of 10 past questions · last two fresh listeners 8 / 8 / 9 / 8 and 9 / 9 / 9.5 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D1.2, D1.4, D1.11, D1.15 to D1.17 (models, asset management, private banking).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Vanajakshi, Mr Hegde (adviser of a daughter company of the bank). Case: Champaka Commercial Bank, Cheepurupalli: Sudheer, Mrs Almeida.
@@ -186,7 +186,7 @@ N042 · The opposite would be concentrated management, putting all the money int
 
 > 1 C: "NOT followed: CONCENTRATED management (asked)"
 
-N043 · For this summer he lowers the gold from ten per cent to seven. Is this strategic, or tactical?
+N043 · For this summer he lowers the share of gold from ten per cent to seven. Is this strategic, or tactical?
 
 > 1 C: "Gold 10 % → 7 % for this summer → which?" · H: 5 s
 
@@ -294,7 +294,7 @@ N067 · Concentration risk.
 
 ## Five questions, the way they come in the paper
 
-N068 · Let us take five questions of the kind that comes in the paper. One. Short-term moves to carry out the strategy. What is this kind of management called?
+N068 · Now for five questions like the ones in the paper. One. Short-term moves to carry out the strategy. What is this kind of management called?
 
 > 1 C: "1. Ways and tools to execute the strategy → ?" · H: 7 s
 

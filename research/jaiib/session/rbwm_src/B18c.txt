@@ -38,9 +38,9 @@ Fifty thousand. N-P-A, substandard, without security. || 25 % = Rs 50,000
 In the doubtful room you must first cut the debt in two. || DOUBTFUL: split the debt
 One piece is covered by the security. The other one hangs in the air. || SECURED part · UNSECURED part
 For the part that hangs in the air, the unsecured part, the bank puts aside all of it. A hundred per cent, in every stage. || UNSECURED part: 100 %, always
-What is covered, step by step. In the first year, twenty-five. || SECURED part, D1: 25 %
-In the second and third, forty. || D2: 40 %
-After that, a hundred. || D3: 100 %
+What is covered goes up step by step. In the first year, twenty-five per cent. || SECURED part, D1: 25 %
+In the second and third year, forty per cent. || D2: 40 %
+After that, a hundred per cent. || D3: 100 %
 Twenty-five, forty, a hundred. || 25 · 40 · 100
 And the last room, loss? Everything. || LOSS: 100 %, or write off
 How much for the covered part of a loan that has been doubtful for two years? || Secured part, doubtful for 2 years → ? || 6
