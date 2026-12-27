@@ -94,7 +94,7 @@ N020 · First the long way, so that you believe the short one. The first payment
 
 > 1 C: "year 1: 3 years of interest · year 2: 2 · year 3: 1 · year 4: NOTHING"
 
-N021 · Six thousand two hundred and ninety-nine, five thousand eight hundred and thirty-two, five thousand four hundred, and five thousand. Together about twenty-two thousand five hundred and thirty-one rupees.
+N021 · The first grows to six thousand two hundred and ninety-nine, the second to five thousand eight hundred and thirty-two, the third to five thousand four hundred, and the fourth stays five thousand. Together, about twenty-two thousand five hundred and thirty-one rupees.
 
 > 1 C: "6,298.56 + 5,832 + 5,400 + 5,000 = Rs 22,530.56"
 
@@ -110,7 +110,7 @@ N024 · And times five thousand, you are at the same amount.
 
 > 1 C: "step 3: × 5,000 = Rs 22,530.56"
 
-N025 · So remember, multiply up, minus one, divided by the rate, times the payment.
+N025 · So remember the order: compound one plus the rate, minus one, divided by the rate, times the payment.
 
 > 1 C: "FUTURE VALUE = C × [(1 + r)ⁿ − 1] ÷ r"
 
@@ -118,7 +118,7 @@ N026 · The number in the middle, four point five, is the future value factor of
 
 > 1 C: "FACTOR (FVIFA) > number of payments"
 
-N027 · Many papers give you exactly this sum with two lakh rupees at the end of every year, for ten years, at nine per cent. One point zero nine, ten times, is two point three six seven four.
+N027 · Many papers give you exactly this sum with two lakh rupees at the end of every year, for ten years, at nine per cent. One point zero nine, multiplied by itself ten times, is two point three six seven four.
 
 > 1 C: "Rs 2,00,000 a year · 10 years · 9%: 1.09¹⁰ = 2.367364"
 
@@ -186,7 +186,7 @@ N042 · What should she ask for, if the bank pays ten per cent? Not thirty thous
 
 > 1 C: "at 10%: less than Rs 30,000"
 
-N043 · Three steps again. One divided by one point three three one is zero point seven five one three.
+N043 · Three steps again. For three years at ten per cent, one point one cubed is one point three three one, and one divided by it is zero point seven five one three.
 
 > 1 C: "step 1: 1 ÷ 1.10³ = 0.751315"
 
@@ -332,7 +332,7 @@ N077 · Multiply by one plus the rate.
 
 > 1 C: "× (1 + r)"
 
-N078 · Fourth. Four words. Sinking fund, loan instalment, present value of rent, accounting rate of return. Which one has nothing to do with annuities?
+N078 · Fourth. Four items: sinking fund, loan instalment, present value of rent, and accounting rate of return. Which one has nothing to do with annuities?
 
 > 1 C: "4. NOT annuity: SINKING FUND · INSTALMENT · RENT · ACCOUNTING RATE OF RETURN?" · H: 10 s
 

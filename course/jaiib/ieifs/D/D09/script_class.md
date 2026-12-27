@@ -56,7 +56,7 @@ N011 · All of them are regulated by SEBI.
 
 > 1 C: "REGULATOR: SEBI"
 
-N012 · There are three laws, one for contracts, one for SEBI, one for depositories. A bill wants to make a single code out of them, but it is not yet a law.
+N012 · There are three laws behind this market, one for securities contracts, one for SEBI, and one for depositories. A bill wants to make a single code out of them, but it is not yet a law.
 
 > 1 C: "SCRA 1956 · SEBI ACT 1992 · DEPOSITORIES ACT 1996 · Securities Markets Code: only a BILL"
 
@@ -94,7 +94,7 @@ N020 · You buy today. The share is yours on the next working day, and the selle
 
 > 1 C: "SETTLEMENT: T+1, next WORKING day"
 
-N021 · For the five hundred largest companies you can also choose the same day, T plus zero. You can, you need not.
+N021 · For the five hundred largest companies you can also choose the same day, T plus zero. You can use it if you want, but it is optional.
 
 > 1 C: "T+0: OPTIONAL, top 500 companies"
 
@@ -164,7 +164,7 @@ N037 · The index means Sensex or Nifty, whichever gets there first.
 
 > 1 C: "SENSEX or NIFTY, whichever first"
 
-N038 · At twenty per cent it is over for this day. Everybody goes home.
+N038 · At ten and fifteen per cent, trading pauses briefly; at twenty per cent, it is over for the day and everybody goes home.
 
 > 1 C: "20%: market closed for the REST OF THE DAY"
 
@@ -276,7 +276,7 @@ N064 · When you buy or sell a share on the exchange, a small tax is charged, th
 
 > 1 C: "SECURITIES TRANSACTION TAX (STT): DIRECT tax on trades on an exchange"
 
-N065 · The spot price is the price for delivery now.
+N065 · Another basic term is the spot price, which is simply the price for immediate delivery today.
 
 > 1 C: "SPOT PRICE: price for immediate delivery"
 

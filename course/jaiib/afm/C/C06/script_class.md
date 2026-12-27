@@ -156,7 +156,7 @@ N035 · If it becomes slower from year to year, what does the owner do? She look
 
 > 1 C: "slower → check LATE payers, tighten CREDIT"
 
-N036 · Now the full sum, as the paper sets it. Sales twenty lakh, cash sales five lakh. Debtors at first two lakh forty thousand, at last three lakh sixty thousand.
+N036 · Now the full sum, as the paper sets it. Sales are twenty lakh, cash sales are five lakh, opening debtors are two lakh forty thousand, and closing debtors are three lakh sixty thousand.
 
 > 1 C: "SALES 20,00,000 · CASH 5,00,000 · debtors 2,40,000 → 3,60,000"
 
@@ -198,7 +198,7 @@ N045 · Three months.
 
 ## The garlic dealer
 
-N046 · Now from the other side. How long do we let the dealer wait? Purchases on credit, seven lakh twenty thousand. We owe him one lakh twenty thousand on average.
+N046 · Now from the other side, the creditors turnover ratio: how long do we make the dealer wait? Credit purchases are seven lakh twenty thousand, and we owe him one lakh twenty thousand on average.
 
 > 1 C: "CREDIT PURCHASES 7,20,000 · AVERAGE CREDITORS 1,20,000"
 

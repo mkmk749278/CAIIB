@@ -45,7 +45,7 @@ And in days, three hundred and sixty divided by six, sixty days. This is the ave
 Is a high turnover of debtors good or bad? || HIGH debtors turnover: good or bad? || 6
 Good. The money comes quickly. || GOOD: fast collection
 If it becomes slower from year to year, what does the owner do? She looks at who pays late, and she gives less credit. || slower → check LATE payers, tighten CREDIT
-Now the full sum, as the paper sets it. Sales twenty lakh, cash sales five lakh. Debtors at first two lakh forty thousand, at last three lakh sixty thousand. || SALES 20,00,000 · CASH 5,00,000 · debtors 2,40,000 → 3,60,000
+Now the full sum, as the paper sets it. Sales are twenty lakh, cash sales are five lakh, opening debtors are two lakh forty thousand, and closing debtors are three lakh sixty thousand. || SALES 20,00,000 · CASH 5,00,000 · debtors 2,40,000 → 3,60,000
 Credit sales, fifteen lakh. And the average of the debtors? || AVERAGE DEBTORS = ? || 8
 Three lakh. || Rs 3,00,000
 So five times. How many days? || 360 ÷ 5 = ? || 8
@@ -56,7 +56,7 @@ Four times. The bills belong to it. || 1,20,000 ÷ 30,000 = 4 times
 Four times a year, how many months do they need? || 12 ÷ 4 = ? || 6
 Three months. || 3 months
 ## The garlic dealer
-Now from the other side. How long do we let the dealer wait? Purchases on credit, seven lakh twenty thousand. We owe him one lakh twenty thousand on average. || CREDIT PURCHASES 7,20,000 · AVERAGE CREDITORS 1,20,000
+Now from the other side, the creditors turnover ratio: how long do we make the dealer wait? Credit purchases are seven lakh twenty thousand, and we owe him one lakh twenty thousand on average. || CREDIT PURCHASES 7,20,000 · AVERAGE CREDITORS 1,20,000
 How many times? || CREDITORS TURNOVER = ? || 9
 Six times, sixty days. || 6 times · AVERAGE PAYMENT PERIOD = 60 days
 And now put the three speeds in one line. A jar stands sixty days, the hotel pays after sixty more. That is one hundred and twenty days. But the dealer waits only sixty. || STOCK 60 + DEBTORS 60 = 120 days · CREDITORS 60 days

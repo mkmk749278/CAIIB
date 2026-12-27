@@ -140,7 +140,7 @@ N031 · A zero coupon bond is even easier. No coupons, no annuity. You only brin
 
 > 1 C: "ZERO COUPON: only FACE VALUE ÷ (1 + r)ⁿ"
 
-N032 · Ten thousand rupees in five years, at eight per cent. One point zero eight, five times, is one point four six nine.
+N032 · Ten thousand rupees in five years, at eight per cent. One point zero eight, multiplied by itself five times, is one point four six nine.
 
 > 1 C: "Rs 10,000 · 5 years · 8%: 1.08⁵ = 1.469328"
 
@@ -244,7 +244,7 @@ N056 · With our paper you know it already. At ten per cent we got nine hundred 
 
 > 1 C: "at 10% → Rs 950.26 → YTM = 10%"
 
-N057 · It believes three things. You keep the bond until the end. The company pays. And you invest each coupon again, at the same rate.
+N057 · It assumes three things: you hold the bond until maturity, the company pays on time, and you reinvest every coupon at the same rate.
 
 > 1 C: "assumes: held to MATURITY · no DEFAULT · coupons REINVESTED at the YTM"
 
@@ -256,7 +256,7 @@ N059 · But if you do not know the rate, you would have to try and try. For the 
 
 > 1 C: "without trying: a SHORT FORMULA"
 
-N060 · On top, the coupon, and the gain per year. Below, the middle of face value and price.
+N060 · On top, the annual coupon plus the gain per year. Below, the average of face value and market price.
 
 > 1 C: "YTM ≈ [COUPON + (FACE VALUE − PRICE) ÷ YEARS] ÷ [(FACE VALUE + PRICE) ÷ 2]"
 
@@ -268,7 +268,7 @@ N062 · Eighty plus sixteen is ninety-six. The middle of a thousand and nine hun
 
 > 1 C: "96 ÷ 960 = 10%"
 
-N063 · Some books take another number below. Six tenths of the price, and four tenths of the face value. If the paper gives you this formula, use it.
+N063 · Some books use another denominator: zero point six times the price plus zero point four times the face value. If the paper gives you this formula, use it.
 
 > 1 C: "other books: ÷ (0.6 × PRICE + 0.4 × FACE VALUE)"
 
@@ -340,7 +340,7 @@ N079 · The factors are one point seven three five five and zero point eight two
 
 > 1 C: "factors 1.7355 and 0.8264: VALUE?" · H: 25 s
 
-N080 · Nine hundred and eighty-three rupees. A hundred and fifty-six for the coupons, and eight hundred and twenty-six for the face value.
+N080 · About nine hundred and eighty-three rupees: roughly a hundred and fifty-six point two for the coupons, and eight hundred and twenty-six point four for the face value.
 
 > 1 C: "156.20 + 826.40 = Rs 982.60"
 

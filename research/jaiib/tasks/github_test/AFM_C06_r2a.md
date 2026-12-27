@@ -106,7 +106,7 @@ Good. The money comes quickly.
 
 If it becomes slower from year to year, what does the owner do? She looks at who pays late, and she gives less credit.
 
-Now the full sum, as the paper sets it. Sales twenty lakh, cash sales five lakh. Debtors at first two lakh forty thousand, at last three lakh sixty thousand.
+Now the full sum, as the paper sets it. Sales are twenty lakh, cash sales are five lakh, opening debtors are two lakh forty thousand, and closing debtors are three lakh sixty thousand.
 
 Credit sales, fifteen lakh. And the average of the debtors? (pause 8 seconds)
 
@@ -126,7 +126,7 @@ Four times a year, how many months do they need? (pause 6 seconds)
 
 Three months.
 
-Now from the other side. How long do we let the dealer wait? Purchases on credit, seven lakh twenty thousand. We owe him one lakh twenty thousand on average.
+Now from the other side, the creditors turnover ratio: how long do we make the dealer wait? Credit purchases are seven lakh twenty thousand, and we owe him one lakh twenty thousand on average.
 
 How many times? (pause 9 seconds)
 

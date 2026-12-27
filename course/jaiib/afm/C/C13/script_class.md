@@ -84,7 +84,7 @@ N018 · Thirty-six instalments, and the rate is divided by twelve.
 
 > 1 C: "n = 36 · r = 9.5% ÷ 12"
 
-N019 · Fifty thousand rupees for a bike, for one year at six per cent. That is half a per cent a month. The power is one point zero six one seven. What is the instalment?
+N019 · Take your calculator. Fifty thousand rupees for a bike, for one year at six per cent, which is half a per cent a month. The power is one point zero six one seven. What is the instalment?
 
 > 1 C: "Rs 50,000 · 0.5% a month · 12 months · 1.005¹² = 1.061678: EMI?" · H: 30 s
 
@@ -132,11 +132,11 @@ N029 · In the first month she owes one lakh. One per cent of it is a thousand r
 
 > 1 C: "MONTH 1: INTEREST = 1% of 1,00,000 = Rs 1,000"
 
-N030 · The rest of the instalment, seven thousand eight hundred and eighty-five, goes into the loan. So she now owes ninety-two thousand one hundred and fifteen.
+N030 · The rest of the instalment, seven thousand eight hundred and eighty-five rupees, pays back the principal. So she now owes ninety-two thousand one hundred and fifteen.
 
 > 1 C: "PRINCIPAL = 7,885 → BALANCE Rs 92,115"
 
-N031 · In the second month the interest is counted on this smaller amount. Nine hundred and twenty-one rupees. So seven thousand nine hundred and sixty-four go into the loan.
+N031 · In the second month, interest is calculated on this smaller balance, nine hundred and twenty-one rupees, so seven thousand nine hundred and sixty-four rupees pay back the principal.
 
 > 1 C: "MONTH 2: INTEREST Rs 921 · PRINCIPAL Rs 7,964"
 
@@ -266,7 +266,7 @@ N061 · Balloon payment.
 
 > 1 C: "BALLOON"
 
-N062 · And whoever must pay such a big amount one day can save for it. You know how, with the sinking fund. For five lakh in four years at ten per cent, it was one lakh seven thousand seven hundred and thirty-five a year.
+N062 · And whoever faces such a big payment one day can build a sinking fund for it, for example, to collect five lakh in four years at ten per cent takes one lakh seven thousand seven hundred and thirty-five rupees a year.
 
 > 1 C: "SINKING FUND: DEPOSIT = TARGET × r ÷ [(1 + r)ⁿ − 1] = Rs 1,07,735"
 

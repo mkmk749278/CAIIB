@@ -94,15 +94,15 @@ N020 · In the same years new private banks opened. HDFC Bank, ICICI Bank, and t
 
 > 1 C: "NEW PRIVATE BANKS: HDFC · ICICI · AXIS → a COMPETITIVE reform"
 
-N021 · From two thousand on there is an office that remembers who pays his loans. CIBIL.
+N021 · From two thousand onwards, banks got a credit bureau called CIBIL, which keeps track of who pays their loans.
 
 > 1 C: "2000: CIBIL, credit information"
 
-N022 · In two thousand two the SARFAESI Act. A bank can take the security of a bad borrower without going to court.
+N022 · In two thousand two came the SARFAESI Act, which lets a bank take the security of a bad borrower without going to court.
 
 > 1 C: "2002: SARFAESI ACT, security WITHOUT a court"
 
-N023 · The legal groundwork on bundling loans into tradable securities, called securitisation, and seizing collateral was prepared by the T R Andhyarujina Committee, after the second Narasimham Committee asked for such a law.
+N023 · The legal groundwork, on seizing collateral and on bundling loans into tradable securities, called securitisation, was prepared by the T R Andhyarujina Committee, after the second Narasimham Committee asked for such a law.
 
 > 1 C: "ANDHYARUJINA COMMITTEE: legal side of it"
 
@@ -114,11 +114,11 @@ N025 · And the machines come. One central computer system linking all branches,
 
 > 1 C: "CORE BANKING · RTGS 2004 · NEFT 2005"
 
-N026 · What none of these reforms wanted was less competition. An option that says fewer market forces is false.
+N026 · Remember one exam trap across all these reforms: none of them wanted less competition, so an option that says fewer market forces is always false.
 
 > 1 C: "TRAP: "reduce market forces" is WRONG"
 
-N027 · And the Insolvency and Bankruptcy Code came later, in twenty sixteen, covering companies as well, not just individuals.
+N027 · And for resolving failing borrowers, the Insolvency and Bankruptcy Code came later, in twenty sixteen, covering companies as well, not just individuals.
 
 > 1 C: "INSOLVENCY AND BANKRUPTCY CODE, 2016: companies too, not only individuals"
 

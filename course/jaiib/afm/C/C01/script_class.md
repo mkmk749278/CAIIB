@@ -124,11 +124,11 @@ N027 · Two of them are designated, they answer to the law. Both are human being
 
 > 1 C: "2 DESIGNATED PARTNERS, individuals, 1 RESIDENT in India"
 
-N028 · Resident means here, one hundred and twenty days in the financial year. The old number was one hundred and eighty-two.
+N028 · Here, resident means staying in India for at least one hundred and twenty days in the financial year. The old number was one hundred and eighty-two.
 
 > 1 C: "resident = at least 120 DAYS in the financial year (old: 182)"
 
-N029 · What if one partner goes and only one is left? For six months nothing happens. After six months, if he knows he is the only partner left, he becomes personally liable for any new debts the LLP takes on.
+N029 · What if one partner leaves and only one is left? For six months nothing happens. After six months, if he knows he is the only partner left, he becomes personally liable for any new debts the LLP takes on.
 
 > 1 C: "only ONE partner left for more than 6 MONTHS → personally liable for debts after that"
 
@@ -204,7 +204,7 @@ N046 · Two hundred.
 
 ## The board of the many
 
-N047 · The last board is for the women who peel the garlic. They could found a cooperative society.
+N047 · The last board is for the women who peel the garlic. They could form a cooperative society.
 
 > 1 C: "7. CO-OPERATIVE SOCIETY"
 
@@ -212,7 +212,7 @@ N048 · Ten adults at least. They do not work for the highest profit, but for ea
 
 > 1 C: "at least 10 ADULTS · for MUTUAL BENEFIT"
 
-N049 · In a company, who has more shares has more votes. Here every head has one vote, rich or poor.
+N049 · In a company, whoever holds more shares gets more votes. Here, every member gets one vote, rich or poor.
 
 > 1 C: "ONE MEMBER, ONE VOTE"
 

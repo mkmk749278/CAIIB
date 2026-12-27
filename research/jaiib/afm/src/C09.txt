@@ -15,7 +15,7 @@ All you need today is a basic calculator, the one that is allowed in the exam. |
 ## Always on the first amount
 Simple interest is counted only on the amount that was lent at the beginning. That amount is called the principal. || SIMPLE INTEREST: only on the original PRINCIPAL
 The interest itself never earns any interest. That is the basic assumption, and the paper asks for it in these words. || assumption: interest earns NO interest
-So Sankari's four lakh at ten per cent cost forty thousand rupees a year. In the first year, in the second, in the third, always the same. || Rs 4,00,000 × 10% = Rs 40,000 EVERY year
+So Sankari's four lakh at ten per cent costs forty thousand rupees a year. In the first year, in the second, and in the third, it is always the same. || Rs 4,00,000 × 10% = Rs 40,000 EVERY year
 The formula is principal, times rate, times time in years, divided by a hundred. || SIMPLE INTEREST = P × R × T ÷ 100
 For three years, four lakh times ten times three, divided by a hundred. One lakh twenty thousand. || 4,00,000 × 10 × 3 ÷ 100 = Rs 1,20,000
 Add the principal, and you have the amount to be paid back, five lakh twenty thousand. || AMOUNT = P + INTEREST = Rs 5,20,000
@@ -80,7 +80,7 @@ Which one is always smaller, if the rate is above zero, the present value or the
 The present value. || PRESENT VALUE
 ## What is left after prices
 One question is still open. Ponnusamy keeps his savings at eight per cent. He is proud of it. Then he buys a sack of rice. || savings at 8% … and the price of rice?
-The eight per cent is the nominal rate. It is the rate as it stands on the paper, before you look at rising prices. || NOMINAL RATE: the stated rate, BEFORE inflation
+The eight per cent is the nominal rate. It is the rate printed on paper, before you account for inflation, rising prices. || NOMINAL RATE: the stated rate, BEFORE inflation
 If prices rise by five per cent in the same year, only about three per cent is really left. That is the real rate. || REAL RATE ≈ NOMINAL − INFLATION = 8 − 5 = 3%
 Remember that the word nominal has one more use in banking: it also does not show how often interest is compounded within a year, which we will cover in the next class. || NOMINAL also ignores: how OFTEN it is compounded
 A paper asks, which rate is stated before inflation is considered, nominal or real? || stated BEFORE inflation: NOMINAL or REAL? || 7

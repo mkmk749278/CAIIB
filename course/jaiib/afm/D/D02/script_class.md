@@ -24,7 +24,7 @@ N003 · We need four things for it. What is taken off first. The steps of the ra
 
 ## Two ways of paying
 
-N004 · There are two ways, and we call them regimes. The new one is the normal one. If you say nothing, you are in it.
+N004 · There are two ways, and we call them regimes. The new one is the default regime. If you say nothing, you are automatically in it.
 
 > 1 C: "NEW REGIME = DEFAULT, section 202(1) (old: 115BAC)"
 
@@ -88,7 +88,7 @@ N018 · From four to eight lakh, five per cent. From eight to twelve, ten. From 
 
 > 1 C: "4 to 8: 5% · 8 to 12: 10% · 12 to 16: 15%"
 
-N019 · And so on, always five more. Twenty, twenty-five, and above twenty-four lakh thirty per cent.
+N019 · Sixteen to twenty lakh, twenty per cent. Twenty to twenty-four, twenty-five. And above twenty-four lakh, thirty per cent.
 
 > 1 C: "16 to 20: 20% · 20 to 24: 25% · above 24: 30%"
 
@@ -204,7 +204,7 @@ N046 · Seventy-eight thousand. Twenty, forty and fifteen thousand make seventy-
 
 > 1 C: "75,000 + 3,000 = Rs 78,000"
 
-N047 · What is the cess counted on?
+N047 · What is the cess calculated on?
 
 > 1 C: "CESS 4% of ?" · H: 6 s
 
@@ -322,7 +322,7 @@ N074 · A doctor gets a salary of seven lakh from the hospital, and nothing else
 
 > 1 C: "DOCTOR: SALARY Rs 7 LAKH, NEW regime: TAX?" · H: 11 s
 
-N075 · None. Six lakh twenty-five thousand are taxable, and the rebate takes the tax away.
+N075 · None. Six lakh twenty-five thousand is taxable, and the rebate wipes out the tax.
 
 > 1 C: "6,25,000 → 11,250 − REBATE = 0"
 

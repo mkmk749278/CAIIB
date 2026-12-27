@@ -90,7 +90,7 @@ A company, and a firm. A limited liability partnership counts as a firm here.
 
 Then people who join in order to earn something together. If only human beings are in it, it is a body of individuals. If a company may be in it too, it is an association of persons.
 
-A local authority, such as the municipality. And everything else that the law treats like a person, for example a temple with its own property.
+A local authority, such as the municipality. And an artificial juridical person, meaning everything else that the law treats like a person, for example a temple with its own property.
 
 But Sankari's workshop itself is not one of the seven. She alone owns it. So the tax looks straight at her.
 
@@ -134,7 +134,7 @@ The third is business or profession. The jars of Sankari, and the fees of a doct
 
 The fourth is capital gains. You sell shares, a fund or a plot for more than you paid.
 
-And the fifth is for everything that fits nowhere else. Interest on a savings account or a fixed deposit, for example.
+And the fifth is income from other sources, for everything that fits nowhere else. Interest on a savings account or a fixed deposit, for example.
 
 A doctor gets a salary from a hospital, and has a clinic of her own in the evening. In which boxes does her money go? This has been asked twelve times. (pause 11 seconds)
 
@@ -154,7 +154,7 @@ Listed shares and share funds become long-term after twelve months. Land, houses
 
 The rate on a long-term gain is twelve and a half per cent. Without indexation, which means the old price is not adjusted for inflation.
 
-With listed shares, the first one lakh twenty-five thousand rupees of gain in a year are free.
+With listed shares, the first one lakh twenty-five thousand rupees of gain in a year is tax-free.
 
 Old papers say ten per cent above one lakh, and twenty per cent with indexation. That is over.
 
@@ -166,7 +166,7 @@ Some money does not go into any jar. It is called exempt income. In the old law 
 
 The best known is farm income. Then the share that a partner gets from the profit of his firm, because the firm has paid already.
 
-The interest on a public provident fund. Gratuity up to its limits. The money from a life insurance when it ends, under conditions. And the travel allowance for a journey home on leave.
+The interest on a public provident fund. Gratuity up to its limits. The maturity amount from a life insurance policy, subject to conditions. And the travel allowance for a journey home on leave.
 
 Careful, there is a difference between exempt and deduction. Exempt is never counted. A deduction is counted first, and then taken off.
 
@@ -188,7 +188,7 @@ Section ten.
 
 Last, the long number in the letter. That is the PAN, the permanent account number. Ten characters, letters and digits.
 
-It stays with you all your life, also if you move. And it must be linked with your Aadhaar.
+It stays with you all your life, even if you move. And it must be linked with your Aadhaar.
 
 Whoever must have one and does not, can be fined ten thousand rupees.
 
@@ -226,7 +226,7 @@ Third. Is a sole proprietorship a person of its own for the tax? (pause 7 second
 
 No. The owner is taxed.
 
-Fourth. Which year does the tax law know today? (pause 6 seconds)
+Fourth. Which year does the tax law use today? (pause 6 seconds)
 
 The tax year.
 

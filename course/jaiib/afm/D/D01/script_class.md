@@ -124,7 +124,7 @@ N027 · Then people who join in order to earn something together. If only human 
 
 > 1 C: "5. ASSOCIATION OF PERSONS (AOP): companies too · BODY OF INDIVIDUALS (BOI): only human beings"
 
-N028 · A local authority, such as the municipality. And everything else that the law treats like a person, for example a temple with its own property.
+N028 · A local authority, such as the municipality. And an artificial juridical person, meaning everything else that the law treats like a person, for example a temple with its own property.
 
 > 1 C: "6. LOCAL AUTHORITY · 7. ARTIFICIAL JURIDICAL PERSON"
 
@@ -216,7 +216,7 @@ N049 · The fourth is capital gains. You sell shares, a fund or a plot for more 
 
 > 1 C: "4. CAPITAL GAINS: sale of shares, funds, property"
 
-N050 · And the fifth is for everything that fits nowhere else. Interest on a savings account or a fixed deposit, for example.
+N050 · And the fifth is income from other sources, for everything that fits nowhere else. Interest on a savings account or a fixed deposit, for example.
 
 > 1 C: "5. OTHER SOURCES: bank interest"
 
@@ -258,7 +258,7 @@ N059 · The rate on a long-term gain is twelve and a half per cent. Without inde
 
 > 1 C: "LONG-TERM GAIN: 12.5%, no INDEXATION"
 
-N060 · With listed shares, the first one lakh twenty-five thousand rupees of gain in a year are free.
+N060 · With listed shares, the first one lakh twenty-five thousand rupees of gain in a year is tax-free.
 
 > 1 C: "LISTED SHARES: first Rs 1.25 LAKH a year free, section 198 (old: 112A) · others: section 197 (old: 112)"
 
@@ -284,7 +284,7 @@ N065 · The best known is farm income. Then the share that a partner gets from t
 
 > 1 C: "AGRICULTURAL INCOME · PARTNER'S SHARE of the firm's profit"
 
-N066 · The interest on a public provident fund. Gratuity up to its limits. The money from a life insurance when it ends, under conditions. And the travel allowance for a journey home on leave.
+N066 · The interest on a public provident fund. Gratuity up to its limits. The maturity amount from a life insurance policy, subject to conditions. And the travel allowance for a journey home on leave.
 
 > 1 C: "PPF INTEREST · GRATUITY within limits · LIFE INSURANCE maturity, old 10(10D) · LEAVE TRAVEL CONCESSION"
 
@@ -330,7 +330,7 @@ N076 · Last, the long number in the letter. That is the PAN, the permanent acco
 
 > 1 C: "PAN = PERMANENT ACCOUNT NUMBER: 10 characters, section 262 (old: 139A)"
 
-N077 · It stays with you all your life, also if you move. And it must be linked with your Aadhaar.
+N077 · It stays with you all your life, even if you move. And it must be linked with your Aadhaar.
 
 > 1 C: "for LIFE · linked with AADHAAR"
 
@@ -410,7 +410,7 @@ N095 · No. The owner is taxed.
 
 > 1 C: "NO: the INDIVIDUAL"
 
-N096 · Fourth. Which year does the tax law know today?
+N096 · Fourth. Which year does the tax law use today?
 
 > 1 C: "4. today's YEAR = ?" · H: 6 s
 

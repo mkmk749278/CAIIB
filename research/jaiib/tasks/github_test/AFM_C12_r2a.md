@@ -76,7 +76,7 @@ Back to the tin that is now a bank account. Sankari pays at the end of each year
 
 First the long way, so that you believe the short one. The first payment lies there for three years, the second for two, the third for one. And the last one? It comes on the last day, and earns nothing.
 
-Six thousand two hundred and ninety-nine, five thousand eight hundred and thirty-two, five thousand four hundred, and five thousand. Together about twenty-two thousand five hundred and thirty-one rupees.
+The first grows to six thousand two hundred and ninety-nine, the second to five thousand eight hundred and thirty-two, the third to five thousand four hundred, and the fourth stays five thousand. Together, about twenty-two thousand five hundred and thirty-one rupees.
 
 Now the short way, in three steps. One point zero eight raised to the power of four is one point three six zero five.
 
@@ -84,11 +84,11 @@ Take away one, zero point three six zero five. Divide by the rate, zero point ze
 
 And times five thousand, you are at the same amount.
 
-So remember, multiply up, minus one, divided by the rate, times the payment.
+So remember the order: compound one plus the rate, minus one, divided by the rate, times the payment.
 
 The number in the middle, four point five, is the future value factor of an annuity. It is always larger than the number of years.
 
-Many papers give you exactly this sum with two lakh rupees at the end of every year, for ten years, at nine per cent. One point zero nine, ten times, is two point three six seven four.
+Many papers give you exactly this sum with two lakh rupees at the end of every year, for ten years, at nine per cent. One point zero nine, multiplied by itself ten times, is two point three six seven four.
 
 Minus one, by zero point zero nine, fifteen point one nine three. Times two lakh, about thirty lakh thirty-nine thousand rupees.
 
@@ -120,7 +120,7 @@ Now to the other direction, present value. Aunt Valliammai may choose. A tenant 
 
 What should she ask for, if the bank pays ten per cent? Not thirty thousand, because she would have the money earlier.
 
-Three steps again. One divided by one point three three one is zero point seven five one three.
+Three steps again. For three years at ten per cent, one point one cubed is one point three three one, and one divided by it is zero point seven five one three.
 
 One minus this number, zero point two four eight seven. Divided by zero point one, two point four eight seven.
 
@@ -190,7 +190,7 @@ Third. How do you get from an ordinary annuity to an annuity due? (pause 7 secon
 
 Multiply by one plus the rate.
 
-Fourth. Four words. Sinking fund, loan instalment, present value of rent, accounting rate of return. Which one has nothing to do with annuities? (pause 10 seconds)
+Fourth. Four items: sinking fund, loan instalment, present value of rent, and accounting rate of return. Which one has nothing to do with annuities? (pause 10 seconds)
 
 The accounting rate of return. It works with profits from the books, and does not care when the money comes.
 

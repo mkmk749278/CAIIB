@@ -50,7 +50,7 @@ Simple interest is counted only on the amount that was lent at the beginning. Th
 
 The interest itself never earns any interest. That is the basic assumption, and the paper asks for it in these words.
 
-So Sankari's four lakh at ten per cent cost forty thousand rupees a year. In the first year, in the second, in the third, always the same.
+So Sankari's four lakh at ten per cent costs forty thousand rupees a year. In the first year, in the second, and in the third, it is always the same.
 
 The formula is principal, times rate, times time in years, divided by a hundred.
 
@@ -170,7 +170,7 @@ The present value.
 
 One question is still open. Ponnusamy keeps his savings at eight per cent. He is proud of it. Then he buys a sack of rice.
 
-The eight per cent is the nominal rate. It is the rate as it stands on the paper, before you look at rising prices.
+The eight per cent is the nominal rate. It is the rate printed on paper, before you account for inflation, rising prices.
 
 If prices rise by five per cent in the same year, only about three per cent is really left. That is the real rate.
 

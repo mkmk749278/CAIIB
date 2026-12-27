@@ -40,7 +40,7 @@ N007 · What is the paper called? The exam uses two words, bond and debenture. I
 
 > 1 C: "COMPANIES ACT 2013: DEBENTURE includes BONDS, debenture stock, any instrument of DEBT"
 
-N008 · It may be secured, by a charge on the company's things, or not secured. Both are debentures.
+N008 · It may be secured by a charge on the company's assets, or unsecured. Both are debentures.
 
 > 1 C: "SECURED by a charge, or UNSECURED"
 
@@ -244,7 +244,7 @@ N056 · And with a sinking fund bond the company must save for the repayment on 
 
 > 1 C: "SINKING FUND bond: issuer sets money aside regularly"
 
-N057 · Last, whose name stands on it? Nobody's, on a bearer bond. Who holds it in his hand, gets the money. If it is stolen, bad luck.
+N057 · Last, whose name is printed on it? Nobody's, on a bearer bond. Whoever holds it in hand gets the money, so if it is stolen, it is bad luck.
 
 > 1 C: "BEARER bond: no OWNER'S NAME · whoever holds it"
 
@@ -314,7 +314,7 @@ N073 · She will do it when rates rise, because then she gets more somewhere els
 
 > 1 C: "used when rates RISE · higher PRICE, lower YIELD"
 
-N074 · As a sum. A straight bond minus the call gives the callable one. A straight bond plus the put gives the puttable one.
+N074 · As a formula: the value of a callable bond is a straight bond minus the call option, and a puttable bond is a straight bond plus the put option.
 
 > 1 C: "CALLABLE = STRAIGHT − CALL · PUTTABLE = STRAIGHT + PUT"
 
@@ -444,7 +444,7 @@ N104 · Hold the paper in your mind once more, front and back.
 
 > 1 M: BOND, DEBENTURE = CREDITOR, no VOTE → FACE VALUE · COUPON · MATURITY → CLEAN + ACCRUED = DIRTY → KINDS: plain vanilla, floating, zero coupon, perpetual, government, high yield, covered, bearer → CALL: issuer, rates FALL ↔ PUT: investor, rates RISE → CONVERTIBLE: into shares
 
-N105 · From how many members on must there be a trustee?
+N105 · Above how many members must a company appoint a debenture trustee?
 
 > 1 C: "TRUSTEE: more than ? members" · H: 7 s
 

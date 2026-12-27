@@ -29,13 +29,13 @@ Fifty thousand rupees. || 3,000 ÷ 0.06 = Rs 50,000
 ## What it grows to
 Back to the tin that is now a bank account. Sankari pays at the end of each year, so it is an ordinary annuity. || Rs 5,000 at the END of each year · 8% · 4 years
 First the long way, so that you believe the short one. The first payment lies there for three years, the second for two, the third for one. And the last one? It comes on the last day, and earns nothing. || year 1: 3 years of interest · year 2: 2 · year 3: 1 · year 4: NOTHING
-Six thousand two hundred and ninety-nine, five thousand eight hundred and thirty-two, five thousand four hundred, and five thousand. Together about twenty-two thousand five hundred and thirty-one rupees. || 6,298.56 + 5,832 + 5,400 + 5,000 = Rs 22,530.56
+The first grows to six thousand two hundred and ninety-nine, the second to five thousand eight hundred and thirty-two, the third to five thousand four hundred, and the fourth stays five thousand. Together, about twenty-two thousand five hundred and thirty-one rupees. || 6,298.56 + 5,832 + 5,400 + 5,000 = Rs 22,530.56
 Now the short way, in three steps. One point zero eight raised to the power of four is one point three six zero five. || step 1: 1.08⁴ = 1.360489
 Take away one, zero point three six zero five. Divide by the rate, zero point zero eight. That gives four point five zero six. || step 2: (1.360489 − 1) ÷ 0.08 = 4.506112
 And times five thousand, you are at the same amount. || step 3: × 5,000 = Rs 22,530.56
-So remember, multiply up, minus one, divided by the rate, times the payment. || FUTURE VALUE = C × [(1 + r)ⁿ − 1] ÷ r
+So remember the order: compound one plus the rate, minus one, divided by the rate, times the payment. || FUTURE VALUE = C × [(1 + r)ⁿ − 1] ÷ r
 The number in the middle, four point five, is the future value factor of an annuity. It is always larger than the number of years. || FACTOR (FVIFA) > number of payments
-Many papers give you exactly this sum with two lakh rupees at the end of every year, for ten years, at nine per cent. One point zero nine, ten times, is two point three six seven four. || Rs 2,00,000 a year · 10 years · 9%: 1.09¹⁰ = 2.367364
+Many papers give you exactly this sum with two lakh rupees at the end of every year, for ten years, at nine per cent. One point zero nine, multiplied by itself ten times, is two point three six seven four. || Rs 2,00,000 a year · 10 years · 9%: 1.09¹⁰ = 2.367364
 Minus one, by zero point zero nine, fifteen point one nine three. Times two lakh, about thirty lakh thirty-nine thousand rupees. || (2.367364 − 1) ÷ 0.09 = 15.19293 × 2,00,000 = Rs 30,38,586
 The same deposits at ten per cent would grow to about thirty-one lakh eighty-seven thousand. || at 10%: 15.937425 × 2,00,000 = Rs 31,87,485
 Now you, a short one. Twenty thousand rupees at the end of each year, for three years, at ten per cent. What is there in the end? || Rs 20,000 at the END of the year · 3 years · 10%? || 25
@@ -53,7 +53,7 @@ To collect a certain sum by a certain day, with equal deposits. || a TARGET sum 
 ## What it is worth today
 Now to the other direction, present value. Aunt Valliammai may choose. A tenant will give her ten thousand rupees at the end of each year, for three years. Or he gives her one amount today. || Rs 10,000 at the END of each year · 3 years, or one amount TODAY?
 What should she ask for, if the bank pays ten per cent? Not thirty thousand, because she would have the money earlier. || at 10%: less than Rs 30,000
-Three steps again. One divided by one point three three one is zero point seven five one three. || step 1: 1 ÷ 1.10³ = 0.751315
+Three steps again. For three years at ten per cent, one point one cubed is one point three three one, and one divided by it is zero point seven five one three. || step 1: 1 ÷ 1.10³ = 0.751315
 One minus this number, zero point two four eight seven. Divided by zero point one, two point four eight seven. || step 2: (1 − 0.751315) ÷ 0.10 = 2.486852
 Times ten thousand, twenty-four thousand eight hundred and sixty-nine rupees. That is a fair amount for today. || step 3: × 10,000 = Rs 24,868.52
 This factor, two point four eight seven, is the present value factor of an annuity. It is always smaller than the number of years. || PRESENT VALUE = C × [1 − 1 ÷ (1 + r)ⁿ] ÷ r · FACTOR (PVIFA) < number of payments
@@ -91,7 +91,7 @@ Second. In an ordinary annuity, when are the payments made? || 2. ORDINARY ANNUI
 At the end of each period. || END of the period
 Third. How do you get from an ordinary annuity to an annuity due? || 3. ORDINARY → DUE: × ? || 7
 Multiply by one plus the rate. || × (1 + r)
-Fourth. Four words. Sinking fund, loan instalment, present value of rent, accounting rate of return. Which one has nothing to do with annuities? || 4. NOT annuity: SINKING FUND · INSTALMENT · RENT · ACCOUNTING RATE OF RETURN? || 10
+Fourth. Four items: sinking fund, loan instalment, present value of rent, and accounting rate of return. Which one has nothing to do with annuities? || 4. NOT annuity: SINKING FUND · INSTALMENT · RENT · ACCOUNTING RATE OF RETURN? || 10
 The accounting rate of return. It works with profits from the books, and does not care when the money comes. || ACCOUNTING RATE OF RETURN: no time value
 Fifth. The present value factor for five years is given as five point six. Can that be right? || 5. PRESENT VALUE FACTOR, 5 years = 5.6? || 8
 No. It must be smaller than five. || NO: < 5

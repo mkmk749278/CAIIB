@@ -90,9 +90,9 @@ At least two partners, and no upper limit.
 
 Two of them are designated, they answer to the law. Both are human beings, and at least one lives in India.
 
-Resident means here, one hundred and twenty days in the financial year. The old number was one hundred and eighty-two.
+Here, resident means staying in India for at least one hundred and twenty days in the financial year. The old number was one hundred and eighty-two.
 
-What if one partner goes and only one is left? For six months nothing happens. After six months, if he knows he is the only partner left, he becomes personally liable for any new debts the LLP takes on.
+What if one partner leaves and only one is left? For six months nothing happens. After six months, if he knows he is the only partner left, he becomes personally liable for any new debts the LLP takes on.
 
 And the registration? This time it is the registrar of the central ministry, corporate affairs.
 
@@ -128,11 +128,11 @@ And a private one, at most? (pause 6 seconds)
 
 Two hundred.
 
-The last board is for the women who peel the garlic. They could found a cooperative society.
+The last board is for the women who peel the garlic. They could form a cooperative society.
 
 Ten adults at least. They do not work for the highest profit, but for each other.
 
-In a company, who has more shares has more votes. Here every head has one vote, rich or poor.
+In a company, whoever holds more shares gets more votes. Here, every member gets one vote, rich or poor.
 
 Once it is registered, it is a legal person, and the liability is limited.
 

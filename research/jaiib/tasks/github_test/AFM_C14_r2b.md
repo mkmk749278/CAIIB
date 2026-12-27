@@ -50,7 +50,7 @@ For the company it has a nice side, too. Interest lowers the profit on which it 
 
 What is the paper called? The exam uses two words, bond and debenture. In the Companies Act a debenture is any paper by which a company shows a debt. Bonds are part of it.
 
-It may be secured, by a charge on the company's things, or not secured. Both are debentures.
+It may be secured by a charge on the company's assets, or unsecured. Both are debentures.
 
 Short papers from the money market, like commercial paper, do not count as debentures.
 
@@ -148,7 +148,7 @@ That makes it different from asset-backed securities, where the loans leave the 
 
 And with a sinking fund bond the company must save for the repayment on the way.
 
-Last, whose name stands on it? Nobody's, on a bearer bond. Who holds it in his hand, gets the money. If it is stolen, bad luck.
+Last, whose name is printed on it? Nobody's, on a bearer bond. Whoever holds it in hand gets the money, so if it is stolen, it is bad luck.
 
 On a registered bond, the owner's name is recorded in a register.
 
@@ -182,7 +182,7 @@ There is also the other way round. If the holder may give the paper back early, 
 
 She will do it when rates rise, because then she gets more somewhere else. She has the advantage, so she pays for it. The price is higher, the yield lower.
 
-As a sum. A straight bond minus the call gives the callable one. A straight bond plus the put gives the puttable one.
+As a formula: the value of a callable bond is a straight bond minus the call option, and a puttable bond is a straight bond plus the put option.
 
 And the third right is to change the paper into shares, the convertible bond. It is a hybrid, half debt and half share.
 
@@ -244,7 +244,7 @@ Mortgage bond.
 
 Hold the paper in your mind once more, front and back.
 
-From how many members on must there be a trustee? (pause 7 seconds)
+Above how many members must a company appoint a debenture trustee? (pause 7 seconds)
 
 From more than five hundred.
 

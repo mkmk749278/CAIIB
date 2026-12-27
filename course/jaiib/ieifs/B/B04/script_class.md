@@ -44,7 +44,7 @@ N008 · Third, it stores value. You earn today, and you buy in March. A tomato d
 
 > 1 C: "3. STORE OF VALUE"
 
-N009 · And with it you can also promise to pay later, as in every loan.
+N009 · Fourth, you can use it to promise to pay later, just like in every loan.
 
 > 1 C: "4. STANDARD OF DEFERRED PAYMENT"
 
@@ -118,7 +118,7 @@ N026 · Beyond that a shopkeeper may say no.
 
 > 1 C: "Above the limit: he may refuse"
 
-N027 · And can a note die? Yes. We had that with the big notes in twenty sixteen. The Reserve Bank's board recommends it, but the central government decides, and puts it in the Gazette.
+N027 · And can a note die? Yes. We had that with the big notes in twenty sixteen. The Reserve Bank's board recommends it, but the central government decides and publishes the order in the official Gazette.
 
 > 1 C: "To end legal tender: CENTRAL GOVERNMENT, on the recommendation of the RBI CENTRAL BOARD, by Gazette notification · Section 26(2), RBI Act"
 
@@ -144,7 +144,7 @@ N032 · How much money is there? For that you must say what you count. We go in 
 
 > 1 C: "How much money is there?"
 
-N033 · In the middle is the money that the Reserve Bank itself has made. All notes and coins, wherever they are, in your purse or in our vault.
+N033 · In the middle is the money that the Reserve Bank itself has made: all notes and coins, wherever they are, in your purse or in our vault, which we call currency in circulation.
 
 > 1 C: "CURRENCY IN CIRCULATION: with the public AND in bank vaults"
 
@@ -280,7 +280,7 @@ N065 · First, money enters when banks give credit to the government; second, wh
 
 > 1 C: "M3 SOURCES: 1. net bank credit to the GOVERNMENT + 2. bank credit to the COMMERCIAL SECTOR"
 
-N066 · It came when dollars were bought, and paid for in rupees. And the government's coins are money too.
+N066 · Third, money enters as foreign assets when dollars are bought and paid for in rupees. And the government's coins are money too.
 
 > 1 C: "+ 3. net FOREIGN ASSETS of banks + 4. government's CURRENCY liabilities (coins)"
 
@@ -304,7 +304,7 @@ N071 · There are also three circles named with an L, for liquidity. L one match
 
 > 1 C: "LIQUIDITY AGGREGATES: L1 = NM3 (broad money of residents) + post office savings banks (no NSC)"
 
-N072 · Specifically, L two adds the term money of big financial institutions, and L three adds the public deposits of finance companies.
+N072 · L two adds the longer-term funds of big financial institutions, and L three adds the public deposits of finance companies.
 
 > 1 C: "L2 = L1 + term money of financial institutions · L3 = L2 + public deposits of NBFCs"
 
@@ -318,7 +318,7 @@ N074 · The non-monetary liabilities.
 
 ## Tezpur, Brahmaputra Mercantile Bank
 
-N075 · In Tezpur there is trouble at the counter, and it is only nine in the morning. Hafiz calls Nirmali, and she comes with her tea.
+N075 · Now let us step into another branch, in Tezpur, where there is trouble at the counter at nine in the morning. Hafiz calls Nirmali, and she comes with her tea.
 
 > 1 C: "Brahmaputra Mercantile Bank, Tezpur"
 

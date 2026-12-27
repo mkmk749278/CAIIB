@@ -1,0 +1,122 @@
+# D18 · "The three hundredth jar" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: D6.4 (break-even point: units, rupees, chart, assumptions, uses, what moves it).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module D · May / June 2027 · rules as on 31 December 2026". Cost accounting practice, marginal costing.
+- Story: Kuttalam: Sankari, Marimuthu, Esakkiammal, Thenmozhi, Ponnusamy. Case: Aravakurichi (Sankaraparani Bank): Chithra, Sulaiman.
+- Greeting / goodbye: fresh for D18.
+===
+## Opening
+On the first of the month Sankari has not sold a single jar, and she already owes six thousand rupees for the rent. || 1st of the MONTH: 0 JARS, − Rs 6,000
+With each jar twenty rupees come in to pay it. Esakkiammal makes a stroke on the wall for every jar. || each JAR: + Rs 20
+At which stroke does Sankari begin to earn something for herself? || at which STROKE does PROFIT begin?
+More than twenty past questions want just this point, and most of them are small sums. So we learn two formulas, practise them until they sit, and then we see what moves the point. || BREAK-EVEN: 2 FORMULAS → PRACTICE → what MOVES it
+## The point in the middle
+Six thousand rupees of rent, twenty rupees from each jar. How many jars? || 6,000 ÷ 20 = ? || 9
+Three hundred. || 300 JARS
+At the three hundredth jar the rent is paid. She has gained nothing, and she has lost nothing. This is the break-even point. || BREAK-EVEN POINT: NO PROFIT, NO LOSS
+There the sales are as large as all the costs together, the fixed and the variable ones. || TOTAL SALES = TOTAL COST, FIXED + VARIABLE
+And said in the other way, there the contribution is as large as the fixed cost. || CONTRIBUTION = FIXED COST
+So the first formula is what we have just done. || BREAK-EVEN in UNITS = FIXED COST ÷ CONTRIBUTION per UNIT
+Not divided by the price. The fifty rupees do not all belong to the rent, thirty of them go for mangoes and work. || not ÷ PRICE ✗
+And every jar after that is worth twenty rupees of profit to her. If she sells three hundred and one, how much has she earned? || 301 JARS: PROFIT? || 8
+Twenty rupees. || Rs 20
+At break-even, how large is the profit? || at BREAK-EVEN: PROFIT = ? || 6
+Zero. || 0
+And the contribution there is equal to what? || CONTRIBUTION = ? || 6
+To the fixed cost. || FIXED COST
+## The same point in rupees
+The bank does not want to hear about jars. It wants rupees. Three hundred jars at fifty rupees, how much is that? || 300 × 50 = ? || 8
+Fifteen thousand rupees. || Rs 15,000
+Now the second formula. If you know the P/V ratio, you do not need the jars at all. || BREAK-EVEN in RUPEES = FIXED COST ÷ P/V RATIO
+Her ratio was forty per cent. Six thousand, divided by point four. How much? || 6,000 ÷ 0.4 = ? || 10
+Fifteen thousand. The same. || Rs 15,000 ✓
+On your small calculator you can divide by forty, and then multiply by one hundred. || KEYS: 6000 ÷ 40 × 100 = 15000
+Then first look at what is asked. Units, or rupees. In the paper both numbers often stand among the answers. || UNITS or RUPEES? both stand in the OPTIONS
+Fixed cost eighty thousand, P/V ratio forty per cent. The break-even sales? || FIXED 80,000 · P/V 40%: SALES? || 11
+Two lakh rupees. || 80,000 ÷ 0.4 = Rs 2,00,000
+## Practice until it sits
+Now six sums, one after the other, as they have come in past papers. Take the calculator. || 6 SUMS from the paper
+A pen sells at twenty rupees and costs ten. The fixed cost is one lakh. How many pens? || PRICE 20 · VARIABLE 10 · FIXED 1,00,000: UNITS? || 11
+Ten thousand. || 1,00,000 ÷ 10 = 10,000
+Price two hundred, variable cost one hundred and twenty, fixed cost one lakh sixty thousand. How many? || PRICE 200 · VARIABLE 120 · FIXED 1,60,000: UNITS? || 14
+Two thousand. || 1,60,000 ÷ 80 = 2,000
+Now with the ratio. Price one hundred, ratio eighty per cent, fixed cost two lakh. How many pieces? || PRICE 100 · P/V 80% · FIXED 2,00,000: UNITS? || 14
+Two thousand five hundred. Eighty per cent of one hundred is eighty, and that is the contribution. || CONTRIBUTION 100 × 80% = 80 → 2,00,000 ÷ 80 = 2,500
+Price sixty, variable cost forty, fixed cost two lakh. This time, how much are the sales in rupees? || PRICE 60 · VARIABLE 40 · FIXED 2,00,000: how many RUPEES? || 17
+Six lakh rupees. Ten thousand pieces, times sixty. || 2,00,000 ÷ 20 = 10,000 × 60 = Rs 6,00,000
+Do it here by way of the pieces. The ratio would be thirty-three point three three, and then you only get a crooked number. || crooked RATIO: go via the UNITS
+Now one with four costs. Factory overheads ten thousand and selling overheads fifteen thousand, both fixed. For each piece fifteen rupees for making and five for selling. The price is twenty-five. || FIXED 10,000 + 15,000 · VARIABLE 15 + 5 · PRICE 25
+First add what belongs together. How many pieces are it then? || UNITS? || 16
+Five thousand. Twenty-five thousand, divided by five. || 25,000 ÷ 5 = 5,000
+And the sixth. An app costs forty thousand to build. Each download brings five rupees and costs two. How many downloads? || FIXED 40,000 · PRICE 5 · VARIABLE 2: DOWNLOADS? || 14
+Thirteen thousand three hundred and thirty-three, and a little more. To cover everything you need one more, thirteen thousand three hundred and thirty-four. || 40,000 ÷ 3 = 13,333.33 → full cover: 13,334 · options often 13,333
+## Backwards
+The paper also turns the sum round. You know the break-even sales and the ratio, and you look for the fixed cost. || backwards: FIXED COST?
+Break-even sales of two lakh fifty thousand, ratio forty per cent. The fixed cost? || FIXED COST = 2,50,000 × 40% = ? || 11
+One lakh rupees. || Rs 1,00,000
+And if the firm already earns something? Sales four lakh, ratio forty per cent, profit sixty thousand. || SALES 4,00,000 · P/V 40% · PROFIT 60,000
+The contribution is one lakh sixty thousand. So how much of it is fixed cost? || 1,60,000 − 60,000 = ? || 9
+One lakh rupees. || FIXED COST = SALES × P/V − PROFIT = Rs 1,00,000
+And if you want a certain profit, you treat it like one more rent. Fixed cost plus wanted profit, divided by the ratio. || TARGET PROFIT: (FIXED COST + PROFIT) ÷ P/V
+Sankari wants two thousand rupees a month for herself. Six and two are eight thousand. How many jars? || (6,000 + 2,000) ÷ 20 = ? || 10
+Four hundred. || 400 JARS
+## Two lines that cross
+Thenmozhi draws it on a page. Below, the number of jars. On the left, the rupees. || BREAK-EVEN CHART: JARS → · RUPEES ↑
+One line starts at zero and climbs steeply. These are the sales. || SALES LINE: from 0
+The other starts at six thousand, because the rent is there from the beginning, and climbs more gently. That is the total cost. || TOTAL COST LINE: from 6,000
+At three hundred jars they cross. On the left of it is loss, on the right profit. || they CROSS at 300 · left LOSS, right PROFIT
+And look at the opening between the two lines. This is the angle of incidence. || ANGLE OF INCIDENCE: between the 2 LINES
+If it is wide, the profit grows fast after the crossing. A wide angle is good. || WIDE ANGLE = high P/V RATIO = fast PROFIT
+A large or a small angle of incidence, which one is better? || LARGE or SMALL ANGLE: better? || 6
+A large one. || LARGE
+What does the chart show at the point where the lines cross? || CROSSING POINT = ? || 6
+The break-even point, no profit and no loss. || BREAK-EVEN
+## What moves the point
+Now the landlord wants more. What happens to the three hundred? || RENT ↑: BREAK-EVEN? || 6
+It goes up. She needs more jars. || FIXED COST ↑ → BREAK-EVEN ↑
+The mangoes become more expensive? || VARIABLE COST ↑: ? || 6
+It goes up too, because each jar now leaves less. || VARIABLE COST ↑ → BREAK-EVEN ↑
+And if she can raise the price? || PRICE ↑: ? || 6
+Then it goes down. That is good. || PRICE ↑ → BREAK-EVEN ↓
+And what does not move it at all? The number of jars that she really sells. And the price of the company's share on the stock exchange. || NO effect: ACTUAL SALES · SHARE PRICE
+That second one has been asked four times. A maker of school bags sees no change in his break-even point. What has changed? The market price of the share. || SCHOOL BAGS, no change: MARKET PRICE of the SHARE
+Here are three statements. A higher cost raises the point. It does not depend on how much you sell. A higher profit brings it down. Which one is wrong? || 1. COST ↑ → HIGHER · 2. not from SALES · 3. PROFIT ↑ → LOWER: WRONG? || 14
+The third. The profit at that point is always zero, and it moves nothing. || 3 is WRONG
+## What we have silently assumed
+Ponnusamy has listened and shakes his head. In real life it is not so smooth. || real life is not so SMOOTH
+He is right. We have assumed that every cost is either fixed or variable. || costs: FIXED or VARIABLE
+That the price and the cost per piece do not change. That the mixture of products stays the same. And that everything that is made is also sold. || PRICE, UNIT COST constant · SAME MIX · MADE = SOLD
+Still it helps very much. For the price, for the plan of the year, for a bonus to the staff. || USES: PRICING · PROFIT PLANNING · INCENTIVES
+And for us in the bank. If a customer reaches the point only when he sells nine tenths of all he can make, a small bad month is enough, and he cannot pay the instalment. || CREDIT APPRAISAL: can he reach it and still PAY?
+To which branch of accounting does all this belong? || BREAK-EVEN: which ACCOUNTING? || 6
+To cost and management accounting. || COST and MANAGEMENT ACCOUNTING
+## Aravakurichi, Sankaraparani Bank
+Now let us test you in Aravakurichi, among the drumstick trees. At Sankaraparani Bank, Sulaiman wants a loan for a small mill for leaf powder, and Chithra opens her pad. || Sankaraparani Bank, Aravakurichi
+The fixed costs are ninety thousand rupees a year. A packet sells for eighty, and its variable cost is fifty. How many packets must he sell? || FIXED 90,000 · PRICE 80 · VARIABLE 50: UNITS? || 14
+Three thousand. || 90,000 ÷ 30 = 3,000
+And in rupees? || 3,000 × 80 = ? || 8
+Two lakh forty thousand. || Rs 2,40,000
+He wants to live on it too, and needs a profit of sixty thousand. How many packets then? || (90,000 + 60,000) ÷ 30 = ? || 11
+Five thousand. || 5,000
+The mill can grind four thousand packets a year. What do you say to him? || CAPACITY 4,000: ? || 10
+He covers his costs, but he does not reach the profit he needs. The plan must be changed first. || over BREAK-EVEN, under his TARGET
+## Five questions, the way the paper asks them
+Sulaiman puts a drumstick on her desk as a present, she gives it back, and we take five questions, the way the paper asks them. First. What is the break-even point? || 1. BREAK-EVEN POINT = ? || 9
+Where total revenue equals total cost. || TOTAL REVENUE = TOTAL COST
+Second. Price fifty, variable cost thirty, fixed cost six lakh. How many units? || 2. PRICE 50 · VARIABLE 30 · FIXED 6,00,000: ? || 13
+Thirty thousand. || 6,00,000 ÷ 20 = 30,000
+Third. What is the formula for the break-even sales in rupees? || 3. BREAK-EVEN in RUPEES = ? || 9
+Fixed cost over P/V ratio. || FIXED COST ÷ P/V RATIO
+Fourth. The selling price rises. What happens to the break-even point? || 4. PRICE ↑: ? || 7
+It falls. || BREAK-EVEN ↓
+Fifth. Ratio thirty per cent, price fifty, fixed cost sixty thousand. How many units? || 5. P/V 30% · PRICE 50 · FIXED 60,000: ? || 14
+Four thousand. || 60,000 ÷ 15 = 4,000
+## From memory
+The wall with the strokes is full. || M: FIXED COST ÷ CONTRIBUTION per unit = UNITS · FIXED COST ÷ P/V = RUPEES → TARGET: + PROFIT on top → CHART: lines cross, WIDE ANGLE good → UP with COST, DOWN with PRICE, NO effect: SALES, SHARE PRICE
+The two formulas, in units and in rupees. How do they go? || BREAK-EVEN: UNITS = ? · RUPEES = ? || 14
+Fixed cost by contribution per unit. And fixed cost by P/V ratio. || F ÷ C per UNIT · F ÷ P/V
+Which three things move the point? || what MOVES it: 3? || 10
+Fixed cost, variable cost per piece, and price. || FIXED COST · VARIABLE COST · PRICE
+This month there were five hundred strokes on the wall. Marimuthu wants to celebrate. But Sankari asks something else. || 500 JARS SOLD
+How many of these jars could I lose before it hurts? || how many can I LOSE? → next: MARGIN OF SAFETY

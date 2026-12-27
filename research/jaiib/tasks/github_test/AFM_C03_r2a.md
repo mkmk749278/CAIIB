@@ -132,7 +132,7 @@ It is a limitation of ratios, and it is asked a lot. Against it you look at aver
 
 Second, the old prices. A factory from nineteen ninety stands in the books for almost nothing. So its sales look huge compared to the small book value of the factory.
 
-Third, the rules of counting. One firm values its stock first in, first out. The other one takes an average. Can you compare their ratios? (pause 7 seconds)
+Third, different accounting policies. One firm values its stock first in, first out, while the other takes an average. Can you compare their ratios? (pause 7 seconds)
 
 Not fairly.
 
@@ -174,7 +174,7 @@ Which group did he forget? (pause 7 seconds)
 
 Liquidity.
 
-Mill A writes off its machines in equal parts, mill B on the reduced balance. Renuka compares their profit ratios without a word.
+Mill A depreciates its machines in equal parts, and mill B uses the reducing balance method. Renuka compares their profit ratios without checking.
 
 Is it fair? (pause 6 seconds)
 

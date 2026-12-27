@@ -38,7 +38,7 @@ A03 narration, exactly as spoken (pauses marked in brackets; the voice does not 
 
 The first tea of the day is late, because there is no milk. Everybody at Tawa Bank in Itarsi is standing at the window, looking for the boy from the dairy. You may as well sit down and wait with us.
 
-Four people had their hands on this milk before it reaches our glass. A farmer's cow, a dairy, a shop, and a scientist who found a vaccine for the cow. In which sector is each of them, I asked you.
+Four hands touched this milk before it reached our glass: a farmer with his cow, a dairy, a shop, and a scientist who found a vaccine for the cow. Which sector does each one belong to?
 
 Mythili has the first three. The cow is primary, the dairy is secondary, the shop is tertiary. But the scientist does not fit anywhere, she says. A scientist grows nothing, makes nothing in a factory, and sells nothing.
 
@@ -92,7 +92,7 @@ What the engines need. Coal, crude oil, natural gas, and refinery products, that
 
 And one for the farmer. Fertiliser. That makes eight.
 
-Together these eight are about forty per cent of the whole index. The heaviest of them is the refinery, and the lightest is fertiliser.
+Together these eight make up about forty per cent of the whole index. Refinery products carry the highest weight, and fertiliser carries the lowest.
 
 Many people would say electricity, because everybody needs it. It is only the second.
 
@@ -114,13 +114,13 @@ Services together are the largest floor of the house, by output. And the calmest
 
 The collar here is white.
 
-Our services also sell abroad, for more than four hundred billion dollars in one year. Almost half of that is computers and telecommunication.
+India also exports services worth more than four hundred billion dollars in one year. Almost half of that is computers and telecommunication.
 
 For that the government has picked twelve services to be helped first. They are called champion services sectors. Computers, tourism, and patients who come here from abroad for treatment, are three of them.
 
 Keep the two figures apart. Fourteen sectors for things that are made in a factory. Twelve for services.
 
-Before we leave the services floor, there is one more type of service that does not even need a shop. Has somebody ever rung your bell and sold your mother a pressure cooker? That is direct selling. The companies that do it have a club, the Indian Direct Selling Association, IDSA, and it has come up in the exam. It sets rules for its own members.
+Before we leave the services floor, there is one more type of service that does not even need a shop. Has somebody ever rung your bell and sold your mother a pressure cooker? That is direct selling. The companies that do it have an industry body, the Indian Direct Selling Association, IDSA, which sets rules for its own members and has come up in the exam.
 
 The law about it draws one line. You may earn by selling cookers. You may not earn just by bringing in new members. That is a pyramid scheme, and it is forbidden.
 
@@ -202,7 +202,7 @@ Third. The quaternary and the quinary sector are both part of a larger one. Whic
 
 The tertiary sector, services.
 
-Fourth. Four people and four collars. A miner, a welder, a bank clerk, a cabinet minister. Which colour has each of them? (pause 12 seconds)
+Fourth. Four people and four collars. A miner, a welder, a bank clerk, and a cabinet minister. What is the collar colour for each of them? (pause 12 seconds)
 
 Red, blue, white and gold.
 

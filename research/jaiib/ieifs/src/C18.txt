@@ -29,7 +29,7 @@ No, not more often than monthly. || NO: MONTHLY at the most
 Our Reserve Bank Act has a chapter only for these companies, Chapter three B. Three sections of it are asked by number. || RBI ACT, CHAPTER III-B
 First is Section forty-five I A, which says no company can start without a certificate and the minimum net owned fund. || Section 45-IA: CERTIFICATE OF REGISTRATION + minimum NET OWNED FUND
 Second is Section forty-five I B, which covers the safe liquid part of the deposits we just talked about. || Section 45-IB: LIQUID ASSETS
-Forty-five I C, the savings of the company itself. Each year, before the owners get a dividend, twenty per cent of the net profit goes into a reserve fund. || Section 45-IC: RESERVE FUND, at least 20% of NET PROFIT, before any dividend
+Third is Section forty-five I C, which deals with the savings of the company itself. Each year, before the owners get a dividend, twenty per cent of the net profit goes into a reserve fund. || Section 45-IC: RESERVE FUND, at least 20% of NET PROFIT, before any dividend
 Exam options often try to trap you with ten per cent, so remember twenty. If the company takes something out of this fund, it must tell the Reserve Bank within twenty-one days. || NOT 10% · use of the fund: report in 21 DAYS
 And if a company breaks the rules? The Reserve Bank can forbid it to take any deposit, and to sell anything it owns. || Breaks the rules → RBI can stop DEPOSITS and the SALE of its assets
 Now net owned fund. We need to know how to count it. Take the shares that the owners have paid, and the free reserves. || OWNED FUND = paid-up equity + free reserves
@@ -52,7 +52,7 @@ But one limit stays. A bank may not put too much of its capital into one borrowe
 What a bank is not allowed to do has been asked nine times in past exams. First, a bridge loan, money given until other funds arrive, such as until their bonds are sold, is forbidden. || NO BRIDGE LOANS
 Taking shares and debentures as security from them. Forbidden. || NO loans against SHARES and DEBENTURES
 Paying for the shares that they buy. Forbidden too. || NO finance for their INVESTMENT in shares
-And we may not take over trade bills that they have already bought at a discount, except when a maker of lorries or scooters has sold to his dealer. || NO rediscounting of their bills, except maker-to-dealer bills for VEHICLES
+And banks may not take over trade bills that finance companies have already discounted, except when a maker of lorries or scooters has sold to its dealer. || NO rediscounting of their bills, except maker-to-dealer bills for VEHICLES
 On the other hand, if a finance company giving solar loans sees rising bad loans, a safer way to work with a bank, and a common exam answer, is co-lending, where both lend together to share the risk. || Rising defaults → CO-LENDING with a bank, share the risk
 A finance company wants five crore until its bonds are sold next month. May we lend? || 5 crore until its bonds are sold: may we? || 7
 No. It is a bridge loan. || NO: BRIDGE LOAN
@@ -69,9 +69,9 @@ Salma has paid the last instalment. The papers come after thirty-six days. How m
 Six days late, five thousand each. Thirty thousand rupees. || 6 × 5,000 = Rs 30,000
 ## When they do not listen
 And if the company still refuses to listen, first she complains to the company itself, and if it does not answer in thirty days or says no, she can go to the Reserve Bank's ombudsman free of cost. || 1. Complain to the NBFC · 30 DAYS → 2. RBI OMBUDSMAN
-She has ninety days for this step. || within 90 DAYS after that
+Once the company says no, or thirty days pass with no reply, she has ninety days to take this step. || within 90 DAYS after that
 The scheme is new since July twenty twenty-six. || RESERVE BANK - INTEGRATED OMBUDSMAN SCHEME, 2026, from 1 July 2026
-It holds for companies that take deposits, and for those with customers and at least a hundred crore of assets. || NBFCs covered: DEPOSIT-TAKING, or with customers and assets of Rs 100 CRORE and more
+It covers companies that take deposits, and also non-deposit companies that deal directly with customers and have at least a hundred crore of assets. || NBFCs covered: DEPOSIT-TAKING, or with customers and assets of Rs 100 CRORE and more
 It does not cover housing finance companies, core investment companies that only hold group shares, or the two infrastructure finance companies. || NOT covered: HOUSING FINANCE · CORE INVESTMENT · INFRASTRUCTURE FINANCE and DEBT FUND · primary dealers
 How much can the ombudsman give? Up to thirty lakh rupees for the loss, and up to three lakh for trouble and worry. || UP TO Rs 30 LAKH for loss + UP TO Rs 3 LAKH for harassment
 Older books say twenty lakh and one lakh. || Old (2021): 20 lakh and 1 lakh

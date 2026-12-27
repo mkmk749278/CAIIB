@@ -32,7 +32,7 @@ N005 · Munni Bai sells bangles. In a good month she has five hundred rupees lef
 
 > 1 C: "SURPLUS: has money left → SAVER"
 
-N006 · At the other end of the road a man wants to build a cold store, and he has not enough.
+N006 · At the other end of the road a man wants to build a cold store, and he does not have enough money.
 
 > 1 C: "DEFICIT: needs money → INVESTOR"
 
@@ -132,7 +132,7 @@ N029 · That is the informal system. Moneylenders, old family bankers, and chit 
 
 > 1 C: "INFORMAL: MONEYLENDERS · INDIGENOUS BANKERS · CHIT FUNDS"
 
-N030 · It is cheap to run, and it has no fixed structure. Often its interest is terrible.
+N030 · It is cheap to run, and it has no fixed structure. Often the interest it charges is very high.
 
 > 1 C: "Low cost to run · no fixed structure · often high interest"
 
@@ -206,7 +206,7 @@ N047 · State Bank in fifty-five. Life insurance corporation, LIC, in fifty-six.
 
 > 1 C: "1955 SBI · 1956 LIC · 1969 and 1980 NATIONALISATION"
 
-N048 · And the banks for development come up, ICICI, IDBI, EXIM Bank, NABARD.
+N048 · And the development banks come up: ICICI, IDBI, EXIM Bank, and NABARD.
 
 > 1 C: "DEVELOPMENT BANKS: ICICI · IDBI · EXIM BANK · NABARD"
 

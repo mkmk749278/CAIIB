@@ -41,7 +41,7 @@ Nine hundred and eighteen. It must be below the face value. || DISCOUNT → Rs 9
 When do you buy? If your intrinsic value is higher than the price in the market, the bond is cheap. Then you buy. || INTRINSIC VALUE > MARKET PRICE → BUY
 ## Zero and half-years
 A zero coupon bond is even easier. No coupons, no annuity. You only bring back the face value. || ZERO COUPON: only FACE VALUE ÷ (1 + r)ⁿ
-Ten thousand rupees in five years, at eight per cent. One point zero eight, five times, is one point four six nine. || Rs 10,000 · 5 years · 8%: 1.08⁵ = 1.469328
+Ten thousand rupees in five years, at eight per cent. One point zero eight, multiplied by itself five times, is one point four six nine. || Rs 10,000 · 5 years · 8%: 1.08⁵ = 1.469328
 Ten thousand divided by this is six thousand eight hundred and six rupees. || 10,000 ÷ 1.469328 = Rs 6,805.83
 And most bonds in India pay twice a year. Then you change three things. Half the coupon, half the rate, twice as many periods. || HALF-YEARLY: COUPON ÷ 2 · RATE ÷ 2 · PERIODS × 2
 A thousand rupees, eight per cent, two years, and the market wants ten. That means forty rupees, four times, at five per cent. || Rs 1,000 · 8% · 2 years · 10% → Rs 40 × 4 periods at 5%
@@ -68,13 +68,13 @@ But the quick answer forgets something. In three years Valliammai gets a thousan
 The yield to maturity counts everything. Each coupon, the gain at the end, and the time. || YIELD TO MATURITY (YTM): coupons + gain or loss + TIME
 Exactly said, it is the one rate at which all future payments, brought back to today, give the market price. It is the internal rate of return of the bond. || YTM = the rate at which PRESENT VALUE = MARKET PRICE = INTERNAL RATE OF RETURN
 With our paper you know it already. At ten per cent we got nine hundred and fifty. So the yield to maturity is ten. || at 10% → Rs 950.26 → YTM = 10%
-It believes three things. You keep the bond until the end. The company pays. And you invest each coupon again, at the same rate. || assumes: held to MATURITY · no DEFAULT · coupons REINVESTED at the YTM
+It assumes three things: you hold the bond until maturity, the company pays on time, and you reinvest every coupon at the same rate. || assumes: held to MATURITY · no DEFAULT · coupons REINVESTED at the YTM
 Because of this last point, it works with compound interest, not with simple interest. That has been asked, too. || COMPOUND interest, even if the market rate stays the same
 But if you do not know the rate, you would have to try and try. For the exam there is a short formula. || without trying: a SHORT FORMULA
-On top, the coupon, and the gain per year. Below, the middle of face value and price. || YTM ≈ [COUPON + (FACE VALUE − PRICE) ÷ YEARS] ÷ [(FACE VALUE + PRICE) ÷ 2]
+On top, the annual coupon plus the gain per year. Below, the average of face value and market price. || YTM ≈ [COUPON + (FACE VALUE − PRICE) ÷ YEARS] ÷ [(FACE VALUE + PRICE) ÷ 2]
 Take a coupon of eighty, face value a thousand, price nine hundred and twenty, five years. The gain is eighty, so sixteen a year. || COUPON 80 · 1,000 · 920 · 5 years: gain 80 ÷ 5 = 16
 Eighty plus sixteen is ninety-six. The middle of a thousand and nine hundred and twenty is nine hundred and sixty. Ninety-six by nine hundred and sixty, ten per cent. || 96 ÷ 960 = 10%
-Some books take another number below. Six tenths of the price, and four tenths of the face value. If the paper gives you this formula, use it. || other books: ÷ (0.6 × PRICE + 0.4 × FACE VALUE)
+Some books use another denominator: zero point six times the price plus zero point four times the face value. If the paper gives you this formula, use it. || other books: ÷ (0.6 × PRICE + 0.4 × FACE VALUE)
 Now you. A coupon of ninety, face value a thousand, price nine hundred and forty, and three years to go. What is the yield to maturity, by the short formula? || COUPON 90 · 1,000 · price 940 · 3 years: YTM? || 30
 Eleven point three per cent. Ninety and twenty make a hundred and ten, and the middle is nine hundred and seventy. || (90 + 20) ÷ 970 = 11.34%
 A bond costs exactly its face value, and the coupon is nine per cent. What is the yield to maturity? || PRICE = FACE VALUE · COUPON 9%: YTM? || 8
@@ -93,7 +93,7 @@ Now let us test it in Rasipuram. At Thirumanimuthar Bank, Banu has four bonds of
 A bond of a thousand rupees pays nine per cent, for two years. The market wants ten. Is it worth more or less than a thousand? || Rs 1,000 · 9% · 2 years · market 10%: more or less? || 8
 Less. It pays under the market. || DISCOUNT
 The factors are one point seven three five five and zero point eight two six four. How much is it worth exactly? || factors 1.7355 and 0.8264: VALUE? || 25
-Nine hundred and eighty-three rupees. A hundred and fifty-six for the coupons, and eight hundred and twenty-six for the face value. || 156.20 + 826.40 = Rs 982.60
+About nine hundred and eighty-three rupees: roughly a hundred and fifty-six point two for the coupons, and eight hundred and twenty-six point four for the face value. || 156.20 + 826.40 = Rs 982.60
 The second one has a face value of a thousand and a coupon of eight per cent. It costs eight hundred. What is the current yield? || Rs 1,000 · 8% · price Rs 800: CURRENT YIELD? || 12
 Ten per cent. || 80 ÷ 800 = 10%
 And a zero coupon bond pays one thousand two hundred and ten rupees in two years. At ten per cent, what is it worth today? || ZERO COUPON: Rs 1,210 in 2 years · 10%? || 15

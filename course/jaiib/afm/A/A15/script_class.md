@@ -178,7 +178,7 @@ N040 · But read the heading. Perhaps the cash book is for March and the passboo
 
 > 1 C: "DIFFERENT months: cash book MARCH, passbook APRIL"
 
-N041 · If a cheque appears in March's cash book and only clears in April's passbook, it was still on its way on the thirty-first of March. So in that case, the common items are the ones that count.
+N041 · If a cheque appears in March's cash book and only clears in April's passbook, it was still on its way on the thirty-first of March. So in that case, the common items are the ones that go into the reconciliation statement.
 
 > 1 C: "DIFFERENT months: the COMMON items go into the statement of 31 MARCH"
 
@@ -186,7 +186,7 @@ N042 · Also check the opening balances at the top of both pages. If they alread
 
 > 1 C: "Opening balances differ: an OLD cheque from last month"
 
-N043 · Both pages are for March. Which items count, the ticked or the unticked ones?
+N043 · Both pages are for March. Which items go into the reconciliation statement, the ticked or the unticked ones?
 
 > 1 C: "Same month: ticked or unticked?" · H: 7 s
 
@@ -204,7 +204,7 @@ N046 · Sankari first writes into her own book what she did not know. That is th
 
 > 1 C: "ADJUSTED CASH BOOK"
 
-N047 · Fifty thousand, plus the tourist's six thousand two hundred, minus charges, minus the electricity. Fifty-five thousand.
+N047 · Fifty thousand, plus the tourist's six thousand two hundred, minus charges of two hundred, minus electricity of one thousand. Fifty-five thousand.
 
 > 1 C: "50,000 + 6,200 − 200 − 1,000 = Rs 55,000"
 
@@ -254,7 +254,7 @@ N058 · Fifty-one thousand five hundred.
 
 > 1 C: "50,000 + 10,000 − 8,000 − 500 = Rs 51,500"
 
-N059 · The clerk has written thirty thousand. He did not know a fee of five hundred, and cheques for five thousand are not presented. What is his adjusted cash book balance?
+N059 · The clerk's cash book shows thirty thousand. He did not know about a fee of five hundred, and cheques for five thousand are not presented. What is his adjusted cash book balance?
 
 > 1 C: "Cash book 30,000 · fee 500 · issued 5,000: ADJUSTED cash book?" · H: 15 s
 
@@ -326,7 +326,7 @@ N075 · And if you start with the passbook?
 
 > 1 C: "From the passbook?" · H: 8 s
 
-N076 · The other way round.
+N076 · The other way round: issued, take away; deposited, add.
 
 > 1 C: "TURNED ROUND"
 

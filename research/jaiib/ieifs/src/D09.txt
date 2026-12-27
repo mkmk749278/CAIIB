@@ -19,7 +19,7 @@ Two years later the National Stock Exchange, NSE. || NSE (NATIONAL STOCK EXCHANG
 And in Gujarat's GIFT City, India's international financial hub, there are two more exchanges; the first one there was India INX, and it belongs to BSE. || GIFT CITY: INDIA INX (promoted by BSE), the FIRST international exchange · NSE IX
 More than twenty past questions want them in the right order. BSE, Calcutta, the one over the counter, NSE, and GIFT City at the end. || ORDER: BSE 1875 → CALCUTTA 1908 → OTCEI 1990 → NSE 1992 → GIFT CITY 2016, 2017
 All of them are regulated by SEBI. || REGULATOR: SEBI
-There are three laws, one for contracts, one for SEBI, one for depositories. A bill wants to make a single code out of them, but it is not yet a law. || SCRA 1956 · SEBI ACT 1992 · DEPOSITORIES ACT 1996 · Securities Markets Code: only a BILL
+There are three laws behind this market, one for securities contracts, one for SEBI, and one for depositories. A bill wants to make a single code out of them, but it is not yet a law. || SCRA 1956 · SEBI ACT 1992 · DEPOSITORIES ACT 1996 · Securities Markets Code: only a BILL
 An exchange is called an auction market. Everybody calls a price, and the best ones find each other. || AUCTION MARKET: buy and sell orders are matched
 Which one is the oldest in Asia? || Oldest exchange in Asia? || 6
 BSE. || BSE, 1875
@@ -29,7 +29,7 @@ Which came first, NSE or the Calcutta exchange? || Earlier: NSE or Calcutta? || 
 Calcutta. || CALCUTTA, 1908
 ## The clock and the account
 You buy today. The share is yours on the next working day, and the seller has his money. This is T plus one. || SETTLEMENT: T+1, next WORKING day
-For the five hundred largest companies you can also choose the same day, T plus zero. You can, you need not. || T+0: OPTIONAL, top 500 companies
+For the five hundred largest companies you can also choose the same day, T plus zero. You can use it if you want, but it is optional. || T+0: OPTIONAL, top 500 companies
 Earlier, settlement took two working days. || Old: T+2
 And where does the share lie? Not in a cupboard. It is an entry in a demat account, at one of two depositories. || DEMAT ACCOUNT at a DEPOSITORY
 The older one is NSDL, National Securities Depository Limited, started in nineteen ninety-six. It was promoted by IDBI, UTI and NSE. || NSDL, 1996: promoted by IDBI, UTI and NSE
@@ -47,7 +47,7 @@ Now for that panic switch. One morning there is bad news, and everybody rushes t
 People need a break, to drink water and think. So the whole market is stopped. This is the market-wide circuit breaker. || MARKET-WIDE CIRCUIT BREAKER: trading stops everywhere
 It works at three steps. When the index has moved by ten, by fifteen, or by twenty per cent. || STEPS: 10% · 15% · 20%
 The index means Sensex or Nifty, whichever gets there first. || SENSEX or NIFTY, whichever first
-At twenty per cent it is over for this day. Everybody goes home. || 20%: market closed for the REST OF THE DAY
+At ten and fifteen per cent, trading pauses briefly; at twenty per cent, it is over for the day and everybody goes home. || 20%: market closed for the REST OF THE DAY
 And here is the trap. It does not work only when prices fall. It works also when they rise. || Works in BOTH directions, up and down
 Fifteen, twenty, twenty-five. Is this the right list of steps? || Steps 15, 20, 25: right? || 6
 No. Ten, fifteen, twenty. || 10 · 15 · 20
@@ -76,7 +76,7 @@ You had the green shoe in the last class. Up to fifteen per cent of extra shares
 A new word is the anchor investor. It is a large institution that buys one working day before the public offer opens. || ANCHOR INVESTOR: a qualified institution, buys 1 WORKING DAY BEFORE the issue opens
 Just as an anchor steadies a ship, an anchor investor gives other investors confidence. It must take at least ten crore, or two crore in an issue of a small company. || At least Rs 10 CRORE · small-company issue: Rs 2 CRORE
 When you buy or sell a share on the exchange, a small tax is charged, the securities transaction tax. It is a direct tax. || SECURITIES TRANSACTION TAX (STT): DIRECT tax on trades on an exchange
-The spot price is the price for delivery now. || SPOT PRICE: price for immediate delivery
+Another basic term is the spot price, which is simply the price for immediate delivery today. || SPOT PRICE: price for immediate delivery
 A share costs a hundred in Mumbai and a hundred and two elsewhere at the same second. Somebody buys here and sells there. This is arbitrage, a gain without risk, and it brings the prices together. || ARBITRAGE: buy and sell at the same time in two markets, no risk, prices come TOGETHER
 A speculator is different. He takes a risk and hopes. || SPECULATION: takes a RISK
 Another term you will hear often is large-cap, which means the hundred largest listed companies; their prices usually move more calmly than small ones. || LARGE-CAP: top 100 by market value, steadier

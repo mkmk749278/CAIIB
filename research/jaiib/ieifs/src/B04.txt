@@ -16,7 +16,7 @@ Imagine Itarsi without money. A barber wants rice. He must find a farmer who has
 With money he cuts anybody's hair, and buys his rice from somebody else. So money is a means to exchange things. That is its first work. || 1. MEDIUM OF EXCHANGE
 Second, it measures. A goat, a shirt, a bus ticket, we can compare them all because each has a price. || 2. UNIT OF ACCOUNT = measure of value
 Third, it stores value. You earn today, and you buy in March. A tomato does not last so long. || 3. STORE OF VALUE
-And with it you can also promise to pay later, as in every loan. || 4. STANDARD OF DEFERRED PAYMENT
+Fourth, you can use it to promise to pay later, just like in every loan. || 4. STANDARD OF DEFERRED PAYMENT
 And what does it not do? It does not produce anything by itself. Money lying in a cupboard bakes no bread. || NOT a function: raising production directly
 Long ago money was worth something by itself, a silver coin for example. That is commodity money. || COMMODITY MONEY: gold and silver coins, worth something themselves
 Our note is paper that cost a few rupees to print. It is money because the law says so. This is called fiat money. || FIAT MONEY: no value of its own, money by order of the State
@@ -35,14 +35,14 @@ Now Pannalal comes in, with a bag. The temple box was opened, and he wants to pa
 Must everybody take them? The law draws a line on coins as legal tender. Coins of one rupee and more must be accepted up to a thousand rupees in one payment. || Coins of Re 1 and above: legal tender up to Rs 1,000 in one payment (Coinage Act, 2011)
 And the small fifty paise coin only up to ten rupees. That is twenty coins. || 50 paise: up to Rs 10 = 20 coins
 Beyond that a shopkeeper may say no. || Above the limit: he may refuse
-And can a note die? Yes. We had that with the big notes in twenty sixteen. The Reserve Bank's board recommends it, but the central government decides, and puts it in the Gazette. || To end legal tender: CENTRAL GOVERNMENT, on the recommendation of the RBI CENTRAL BOARD, by Gazette notification · Section 26(2), RBI Act
+And can a note die? Yes. We had that with the big notes in twenty sixteen. The Reserve Bank's board recommends it, but the central government decides and publishes the order in the official Gazette. || To end legal tender: CENTRAL GOVERNMENT, on the recommendation of the RBI CENTRAL BOARD, by Gazette notification · Section 26(2), RBI Act
 Somebody wants to pay a tailor fifteen hundred rupees, all in five rupee coins. Must the tailor take them? || Rs 1,500 in Rs 5 coins: must he accept? || 8
 Not all. Up to a thousand he must, in one payment. || Only up to Rs 1,000
 And who can take away the legal force of a note series, the Reserve Bank alone, or the central government? || Who can end legal tender? || 7
 The central government. || CENTRAL GOVERNMENT
 ## Counting it, from the inside out
 How much money is there? For that you must say what you count. We go in circles, from small to large. || How much money is there?
-In the middle is the money that the Reserve Bank itself has made. All notes and coins, wherever they are, in your purse or in our vault. || CURRENCY IN CIRCULATION: with the public AND in bank vaults
+In the middle is the money that the Reserve Bank itself has made: all notes and coins, wherever they are, in your purse or in our vault, which we call currency in circulation. || CURRENCY IN CIRCULATION: with the public AND in bank vaults
 And the money that the banks keep in their accounts at the Reserve Bank. And a few small other deposits there. || + BANKERS' DEPOSITS with RBI + OTHER DEPOSITS with RBI
 This is M zero, reserve money. It is called base money too, or high-powered money. || M0 = RESERVE MONEY = BASE MONEY = HIGH-POWERED MONEY
 Now the next circle. It asks, what can people spend at once? The notes in your purse, yes. And the money in your savings or current account that you can take out any day. || M1: what can people spend AT ONCE?
@@ -77,17 +77,17 @@ Ten thousand with the public, ten thousand demand deposits, and five thousand ot
 ## Where does it come from?
 You can look at the same money from the other side, too. So far we asked who holds it. Now we ask how it came into the world. || Same money, other side: its SOURCES
 First, money enters when banks give credit to the government; second, when they give credit to shops and factories. || M3 SOURCES: 1. net bank credit to the GOVERNMENT + 2. bank credit to the COMMERCIAL SECTOR
-It came when dollars were bought, and paid for in rupees. And the government's coins are money too. || + 3. net FOREIGN ASSETS of banks + 4. government's CURRENCY liabilities (coins)
+Third, money enters as foreign assets when dollars are bought and paid for in rupees. And the government's coins are money too. || + 3. net FOREIGN ASSETS of banks + 4. government's CURRENCY liabilities (coins)
 And one thing is subtracted: non-monetary liabilities, which is the part of what banks owe that is not money, like their capital and reserves. || − 5. net NON-MONETARY LIABILITIES
 Four with a plus, one with a minus. In the exam, trick options often flip that last minus into a plus. || 1 + 2 + 3 + 4 − 5
 For M zero it is the same, only that the Reserve Bank stands there instead of all banks. || M0 sources: the same idea, with RBI's own credit and foreign assets
 And how often do we get these numbers? M zero every week, and M three every second week. || M0: WEEKLY · M3: FORTNIGHTLY
 There are also three circles named with an L, for liquidity. L one matches M four by covering the post office, while L two and L three reach out to financial institutions and finance companies. || LIQUIDITY AGGREGATES: L1 = NM3 (broad money of residents) + post office savings banks (no NSC)
-Specifically, L two adds the term money of big financial institutions, and L three adds the public deposits of finance companies. || L2 = L1 + term money of financial institutions · L3 = L2 + public deposits of NBFCs
+L two adds the longer-term funds of big financial institutions, and L three adds the public deposits of finance companies. || L2 = L1 + term money of financial institutions · L3 = L2 + public deposits of NBFCs
 Credit to the government, credit to business, foreign assets, non-monetary liabilities. Which of them do you subtract? || Which source item is SUBTRACTED? || 9
 The non-monetary liabilities. || NET NON-MONETARY LIABILITIES
 ## Tezpur, Brahmaputra Mercantile Bank
-In Tezpur there is trouble at the counter, and it is only nine in the morning. Hafiz calls Nirmali, and she comes with her tea. || Brahmaputra Mercantile Bank, Tezpur
+Now let us step into another branch, in Tezpur, where there is trouble at the counter at nine in the morning. Hafiz calls Nirmali, and she comes with her tea. || Brahmaputra Mercantile Bank, Tezpur
 A man wants to buy a form for twenty-five rupees, and puts fifty coins of fifty paise on the counter. Must it be accepted as legal tender? || Rs 25 in 50-paise coins: legal tender? || 8
 Only up to ten rupees. || No: limit Rs 10
 Hafiz fills in the return for the Reserve Bank. A deposit that another bank keeps with them, does it go into M three? || Deposit of another bank: in M3? || 7

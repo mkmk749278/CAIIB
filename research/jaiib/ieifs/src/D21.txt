@@ -35,8 +35,8 @@ Now comes the important step. The buyer's own bank signs on this paper that it w
 Without it no forfaiter would buy. He does not know the railway in Kenya. He knows the bank. || No aval, no forfaiting
 Then the signals are sent. Ms Shrivas signs the papers over to the forfaiter, writes without recourse, and gets her money. || 4. Goods sent → papers ENDORSED "without recourse" → CASH
 And for the next four years the forfaiter takes one paper after the other to the bank in Kenya and is paid. || 5. On each due date: the AVALISING BANK pays the holder
-Or he does not wait. He can sell the papers to somebody else. There is a real market for them. || SECONDARY MARKET: the papers can be SOLD on
-So who is part of it? The exporter and her bank, the buyer and his bank, and the forfaiter. Five. || 5 PARTIES: EXPORTER · her BANK · IMPORTER · his BANK · FORFAITER
+Or he does not wait; he can sell the papers to somebody else in the secondary market. || SECONDARY MARKET: the papers can be SOLD on
+So who is part of it? The exporter and her bank that handles the export papers, the buyer and his bank, and the forfaiter, five in all. || 5 PARTIES: EXPORTER · her BANK · IMPORTER · his BANK · FORFAITER
 What is the guarantee of the buyer's bank on the bill called? || The bank's guarantee on the bill: called? || 6
 Aval. || AVAL
 Who gives the aval, the exporter's bank or the importer's bank? || Aval: whose bank? || 6
@@ -49,7 +49,7 @@ The first is the discount, the interest for all the years. It is fixed. || 1. DI
 Fixed is good for her. She knows the cost today, and can put it into her price for Kenya. || Known today → goes into the export price
 The second is the commitment fee. The forfaiter says, I will buy, and then he waits until the signals are ready. For this waiting he is paid. || 2. COMMITMENT FEE: from the promise until the papers are bought
 And the third is a small fee for the paperwork. || 3. DOCUMENTATION FEE
-She may send these charges abroad in advance, in one sum or every month. The bank approves it. || Charges may be paid in advance, in ONE SUM or MONTHLY
+When the forfaiter is abroad, she may send these charges in advance, in one sum or every month, with her bank's approval. || Charges may be paid in advance, in ONE SUM or MONTHLY
 Let us calculate roughly for one paper. One crore, due in two years, at eight per cent. || 1 paper: Rs 1 crore · 2 years · 8% straight discount
 Eight per cent for two years is sixteen per cent. So sixteen lakh is deducted, and she gets eighty-four lakh now. || 1 crore × 8% × 2 = 16 lakh → she gets Rs 84 LAKH
 Which fee is paid for the time between the promise and the purchase? || Between promise and purchase: which fee? || 7
@@ -59,9 +59,9 @@ Fixed. || FIXED
 One paper of fifty lakh, one year, ten per cent. How much does the exporter get? || Rs 50 lakh · 1 year · 10% discount: she gets? || 12
 Forty-five lakh. || 50 − 5 = Rs 45 LAKH
 ## Why does she do it?
-Now, why does an exporter like forfaiting? Now, why does an exporter like forfaiting? First, a sale on credit becomes a sale for cash. || CREDIT SALE → CASH SALE
+Now, why does an exporter like forfaiting? First, a sale on credit becomes a sale for cash. || CREDIT SALE → CASH SALE
 Second, she no longer carries the risk of a bad customer, a war, or a falling currency. All three risks move off her shoulders. || No COMMERCIAL, POLITICAL or CURRENCY risk
-Third, the claim is no longer in her books. So her own bank can lend her more. || OFF her BALANCE SHEET → more room to borrow
+Third, the claim is no longer on her balance sheet, so her own bank can lend her more. || OFF her BALANCE SHEET → more room to borrow
 And fourth, she can offer four years of credit to Kenya. A competitor who wants cash loses the order. || Can offer LONG CREDIT to the buyer
 Who carries the danger of a war in the buyer's country after forfaiting, she or the forfaiter? || War in the buyer's country: whose risk? || 6
 The forfaiter. || FORFAITER

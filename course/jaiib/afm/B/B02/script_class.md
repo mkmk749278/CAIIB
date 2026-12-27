@@ -28,7 +28,7 @@ N004 · The starting point is the trial balance. You know it, a list of all bala
 
 > 1 C: "TRIAL BALANCE: a LIST of all balances, not an account"
 
-N005 · On the debit side stand assets, expenses, losses, purchases, and what customers returned. And drawings.
+N005 · On the debit side stand assets, expenses, losses, purchases, what customers returned, called return inward, and drawings.
 
 > 1 C: "DEBIT: assets · expenses · losses · purchases · SALES RETURNS (return inward) · DRAWINGS"
 
@@ -104,7 +104,7 @@ N022 · Debit prepaid insurance, credit insurance. So in the insurance account, 
 
 > 1 C: "PREPAID Insurance Dr 9,000 → To Insurance 9,000"
 
-N023 · Old rules call it a personal account, because it stands for a person who owes us something.
+N023 · Traditional accounting rules call it a personal account, because it stands for a person who owes us something.
 
 > 1 C: "PREPAID EXPENSE = (representative) PERSONAL account"
 
@@ -166,7 +166,7 @@ N037 · But she bought limes in October at forty rupees a kilo, and in March at 
 
 > 1 C: "October Rs 40 · March Rs 50: which ones are LEFT?"
 
-N038 · The usual thought is, the old ones went first. First in, first out. So the new, dear ones are left.
+N038 · The usual thought is, the old ones went first. First in, first out, or FIFO. So the new, costlier ones are left.
 
 > 1 C: "FIFO = FIRST IN, FIRST OUT: old ones sold first, stock at the LATEST prices"
 
@@ -236,7 +236,7 @@ N054 · Now the profit and loss account. In the trial balance there were already
 
 > 1 C: "bad debts in the trial balance 4,000 · OLD provision 6,000"
 
-N055 · Bad debts, four and five thousand. New provision, ten thousand. And last year's old provision already reduces the burden, so subtract it.
+N055 · Add the old bad debts of four thousand, the further bad debts of five thousand, and the new provision of ten thousand. Then subtract last year's old provision of six thousand, because it already reduces the burden.
 
 > 1 C: "4,000 + 5,000 + 10,000 − 6,000"
 

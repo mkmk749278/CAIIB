@@ -50,7 +50,7 @@ Divided by the sales, forty per cent.
 
 So out of every rupee, forty paise is still left. This is also called the sales margin.
 
-But a trader often says, I add so much to the cost. That is the markup, and it has another bottom. Six divided by nine, sixty-seven per cent.
+But a trader often says, I add so much on top of my cost. That is called markup, and it uses cost as the denominator instead of sales. Six divided by nine, sixty-seven per cent.
 
 The same six lakh, forty per cent of sales, sixty-seven per cent of cost. Which one does the gross profit ratio use? (pause 6 seconds)
 
@@ -78,7 +78,7 @@ Together always one hundred. And now think, is a high operating ratio good? (pau
 
 No, bad. It is the costs.
 
-Interest does not belong to the operating ratio, and a loss from an old machine that was sold does not either.
+Interest is left out of the operating ratio, and so is a one-time loss from selling an old machine, because neither is a regular running cost.
 
 And sometimes they ask only for the operating expense ratio. That is without the cost of goods. Three lakh sixty thousand divided by fifteen lakh.
 
@@ -118,7 +118,7 @@ Arul has listened all the time. Ten per cent of sales, he says, is nice. But I d
 
 In Sankari's business there are five lakh of her own and four lakh of ours for the long term. Capital employed, nine lakh.
 
-You can find it from the other side too. All assets twelve lakh, minus the short debts of three lakh.
+You can also find capital employed from the assets side of the balance sheet: total assets of twelve lakh minus current liabilities, the short-term debts of three lakh.
 
 This money belongs to two people, her and us. So we take the profit before the interest, two lakh forty thousand.
 
@@ -142,7 +142,7 @@ Fifteen per cent.
 
 Which financial statements do you need for it? (pause 7 seconds)
 
-Both. The profit from one, the capital from the other.
+Both statements: the profit comes from the profit and loss account, and the capital employed comes from the balance sheet.
 
 A company called DuPont once asked, why is our return on equity good, and why is it bad in another year? And it took the ratio apart into three.
 

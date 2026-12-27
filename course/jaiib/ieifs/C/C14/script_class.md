@@ -1,6 +1,6 @@
 # C14 · "A bridge over the Narmada" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 LOCKED (27 Dec 2026)** · 27 of 27 past questions · last two fresh listeners 8 / 8 / 9 / 8 and 8 / 8 / 9 / 8 (clarity, flow, exam, keep watching)
+- Status: draft for the listeners
 - Syllabus: C4.14, C9.2 to C9.4 (infrastructure finance, NIIF, InvITs, infrastructure debt funds, GIFT City, NaBFID).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · rules as on 31 December 2026".
 - Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customer: Mr Solanki (bridge contractor). Case: Kanhan Commercial Bank, Bhandara: Raghav, Shirin.

@@ -32,7 +32,7 @@ No. Its purpose is an opinion on the accounts. || NO
 Computers need a check too. Who may enter the system, are the data right, does the bank go on when the power fails? That is the information systems audit, or IS audit. || INFORMATION SYSTEMS (IS) AUDIT: access · data · continuity
 It is planned by risk as well, like the internal audit that we come to in a moment. || risk based too
 For internal audit in a computerised setting, the Institute of Chartered Accountants has a specific standard. Older exam papers call it standard fourteen. || ICAI: Standard on Internal Audit, SIA 14 = Internal Audit in an INFORMATION TECHNOLOGY environment
-Today it has been replaced by number five hundred and twenty, with the same title. || replaced by SIA 520
+Today it has been replaced by standard number five hundred and twenty, still on internal audit in a computerised setting. || replaced by SIA 520
 And if a loan is big, somebody has to look again at the papers of the house or land behind it. The legal audit. From what loan amount onwards does that apply, do you think? || LEGAL AUDIT of title deeds: credit of Rs ? and above
 Five crore and above. And again and again, until the loan is paid back. || Rs 5 CRORE and above · repeated until fully REPAID
 A loan of seven crore on a hotel. Is one look at the title deeds enough? || Loan 7 crore: title deeds checked ONCE, enough? || 8
@@ -55,7 +55,7 @@ Nine. The risk matrix with nine cells. || RISK MATRIX: 9 CELLS
 In the worst corner both are high. That is extremely high risk, and there she does not take samples. She checks every single transaction. || both HIGH = EXTREMELY HIGH RISK → 100% of transactions tested
 How often must the bank make this assessment? || RISK ASSESSMENT: how often? || 7
 At least once a year. || at least ANNUALLY
-The Board of the bank decides on the policy. The plan for the year it may leave to its Audit Committee. || BOARD: policy · ANNUAL AUDIT PLAN may go to the AUDIT COMMITTEE of the Board (ACB)
+The Board of the bank decides on the policy. It may leave the yearly plan to its Audit Committee. || BOARD: policy · ANNUAL AUDIT PLAN may go to the AUDIT COMMITTEE of the Board (ACB)
 What are the two sides of the nine boxes? || RBIA matrix: its two sides? || 9
 The risk in the business, and the risk in the controls. || INHERENT BUSINESS RISK · CONTROL RISK
 ## Free from everybody

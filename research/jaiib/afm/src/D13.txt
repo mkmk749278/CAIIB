@@ -14,7 +14,7 @@ We first look at how such a works counts at all. Then at the two losses, with th
 ## One stage after the other
 Limestone is crushed, then ground, then burned, then ground once more. What leaves one stage is the raw material for the next. || OUTPUT of one stage = INPUT of the next
 At the end every bag is like the other. Nobody can say, this bag was made for Mr Mani. That is process costing. || PROCESS COSTING: HOMOGENEOUS product, CONTINUOUS stages
-Fourteen past questions want the industries. Oil refining, chemicals, paper, sugar, cement, soap, paint, cloth. || OIL · CHEMICALS · PAPER · SUGAR · CEMENT · SOAP · TEXTILES
+Fourteen past questions want the industries. Oil refining and chemicals above all, then paper, sugar, cement and soap. || OIL · CHEMICALS · PAPER · SUGAR · CEMENT · SOAP · TEXTILES
 And what does not belong here? A shop, a bus, a tailor who works by measure, a painter of pictures. || NOT: RETAIL · TRANSPORT · TAILOR · PAINTINGS
 Each stage has an account of its own. In it stand the material, the wages and the overheads of the stage, and from it comes an average cost per tonne. || each PROCESS: own ACCOUNT → average COST per UNIT
 Mostly the stages follow one after the other. That is sequential. Sometimes two run side by side and meet later, that is parallel. And sometimes one material is divided into different goods, that is selective. || SEQUENTIAL · PARALLEL · SELECTIVE
@@ -29,7 +29,7 @@ If the waste can still be sold, that money is taken off first. || minus SCRAP VA
 So the formula has two steps. From the cost take away the scrap value. And divide by the number that should come out. || COST per UNIT = (TOTAL COST − SCRAP of NORMAL LOSS) ÷ (INPUT − NORMAL LOSS)
 Now a sum from the paper. Ten thousand pieces go in, and the cost is five lakh rupees. Ten per cent are lost normally, and each lost piece brings twenty rupees as scrap. First, how many pieces are lost, and what does the scrap bring? || INPUT 10,000 · COST 5,00,000 · LOSS 10% · SCRAP Rs 20: LOST? SCRAP? || 15
 One thousand pieces, and twenty thousand rupees. || 1,000 × 20 = Rs 20,000
-Now the cost of one good piece. Four lakh eighty thousand, divided by nine thousand. || 4,80,000 ÷ 9,000 = ? || 13
+Now the cost of one good piece. What is four lakh eighty thousand, divided by nine thousand? || 4,80,000 ÷ 9,000 = ? || 13
 Fifty-three rupees and thirty-three paise. || Rs 53.33
 If the loss brings no money at all, like petrol in the air, only the number falls, and the cost stays. || no SCRAP VALUE: divide the FULL COST by fewer UNITS
 And in the account the normal loss is written only at its scrap value. Never at the full cost. || in the ACCOUNT: at SCRAP VALUE only

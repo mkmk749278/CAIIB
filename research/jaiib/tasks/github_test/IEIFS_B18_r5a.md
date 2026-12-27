@@ -78,7 +78,7 @@ The larger part is tax. Some taxes you pay on what you earn, income tax, and a c
 
 Others are hidden in the price. GST, customs at the port, excise on petrol. These are indirect.
 
-In this budget, individuals actually pay more than companies: income tax is fourteen point seven lakh crore, and corporation tax is twelve point three.
+In this budget, individuals actually pay more than companies: income tax is fourteen point seven lakh crore, and corporation tax is twelve point three lakh crore.
 
 The Centre cannot keep all the tax it collects. Forty-one per cent of the shared tax pool goes to the States, as recommended by the Sixteenth Finance Commission.
 
@@ -90,11 +90,11 @@ The exam likes to put a stranger among them. Interest, dividends, customs, grant
 
 Customs. It is a tax.
 
-Now try it the other way round: corporation tax, GST cess, excise, and non-tax receipts of the Union Territories, which one is not a tax? (pause 9 seconds)
+Now try it the other way round: corporation tax, GST cess, excise, and receipts of the Union Territories from fees and charges. Which one is not a tax? (pause 9 seconds)
 
 The receipts of the Union Territories.
 
-One quick exam point you should know: GST compensation is paid to cover GST revenue loss, is it counted as an income for the Centre or for the States? (pause 6 seconds)
+One quick exam point before we close taxes: GST compensation is paid to cover GST revenue loss. Is that counted as income for the Centre, or for the States? (pause 6 seconds)
 
 For the States, not for the Centre.
 
@@ -128,7 +128,7 @@ Salaries, pensions, subsidies, and above all interest. Interest alone is fourtee
 
 If it builds a bridge, the bridge stays. That is capital expenditure.
 
-Paying back an old loan is also capital, because the debt gets smaller. And a loan to a State is, because the State now owes us something.
+Paying back an old loan is also capital expenditure, because the debt gets smaller. Giving a loan to a State is capital too, because the State now owes us that money.
 
 Put them together. Forty-one lakh crore is revenue, and twelve lakh crore is capital. In all fifty-three lakh crore, about thirteen and a half per cent of the GDP.
 
@@ -138,7 +138,7 @@ So they add these grants to the capital expenditure, and call it effective capit
 
 With rounded figures of twelve point two lakh crore in capital spending and four point nine lakh crore in grants, how much is that together, roughly? (pause 12 seconds)
 
-Roughly seventeen point one lakh crore, and with the exact unrounded figures, seventeen point one five lakh crore.
+Roughly seventeen point one lakh crore, or seventeen point one five lakh crore if you use the exact figures.
 
 Paying interest, and paying back the loan. Which one is revenue? (pause 7 seconds)
 
@@ -168,7 +168,7 @@ And a second thing is gone. Expenditure used to be split into Plan and Non-Plan.
 
 Plan was for schemes, and Non-Plan was for what runs anyway, salaries and pensions. That sounds clean, but look at a school. The building was Plan, and that was good. The teacher was Non-Plan, and so he was called a waste.
 
-A committee under Dr Rangarajan said, stop this. From twenty seventeen to eighteen it was stopped. Now there is only revenue and capital.
+A committee under Dr Rangarajan advised stopping this split, and it was ended from the twenty seventeen to eighteen budget.
 
 What took the place of Plan and Non-Plan? (pause 7 seconds)
 

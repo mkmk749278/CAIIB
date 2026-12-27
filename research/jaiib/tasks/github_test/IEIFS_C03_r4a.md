@@ -76,19 +76,19 @@ In ninety-three come the special courts for bank debts, the debt recovery tribun
 
 In the same years new private banks opened. HDFC Bank, ICICI Bank, and the one that is called Axis today. That is a reform by competition.
 
-From two thousand on there is an office that remembers who pays his loans. CIBIL.
+From two thousand onwards, banks got a credit bureau called CIBIL, which keeps track of who pays their loans.
 
-In two thousand two the SARFAESI Act. A bank can take the security of a bad borrower without going to court.
+In two thousand two came the SARFAESI Act, which lets a bank take the security of a bad borrower without going to court.
 
-The legal groundwork on bundling loans into tradable securities, called securitisation, and seizing collateral was prepared by the T R Andhyarujina Committee, after the second Narasimham Committee asked for such a law.
+The legal groundwork, on seizing collateral and on bundling loans into tradable securities, called securitisation, was prepared by the T R Andhyarujina Committee, after the second Narasimham Committee asked for such a law.
 
 Since March two thousand four a loan is bad if nothing is paid for ninety days. Before it was a hundred and eighty.
 
 And the machines come. One central computer system linking all branches, called core banking. In two thousand four RTGS for large payments, a year later NEFT for small ones.
 
-What none of these reforms wanted was less competition. An option that says fewer market forces is false.
+Remember one exam trap across all these reforms: none of them wanted less competition, so an option that says fewer market forces is always false.
 
-And the Insolvency and Bankruptcy Code came later, in twenty sixteen, covering companies as well, not just individuals.
+And for resolving failing borrowers, the Insolvency and Bankruptcy Code came later, in twenty sixteen, covering companies as well, not just individuals.
 
 After how many days without payment is a loan bad since two thousand four? (pause 6 seconds)
 

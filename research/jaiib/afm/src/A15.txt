@@ -51,14 +51,14 @@ An overdraft of twelve thousand. She has already taken the cheque off. || −10,
 Now, some exam questions do not list the reasons for you. Instead, they give you a printed page of the cash book and a page of the passbook, and you have to spot the differences yourself. || Extracts of BOTH books
 If both pages are for March, you tick every item that appears in both. What is left without a tick is the reason for the difference. || SAME month: tick the common items → the UNTICKED ones go into the statement
 But read the heading. Perhaps the cash book is for March and the passbook is for April. || DIFFERENT months: cash book MARCH, passbook APRIL
-If a cheque appears in March's cash book and only clears in April's passbook, it was still on its way on the thirty-first of March. So in that case, the common items are the ones that count. || DIFFERENT months: the COMMON items go into the statement of 31 MARCH
+If a cheque appears in March's cash book and only clears in April's passbook, it was still on its way on the thirty-first of March. So in that case, the common items are the ones that go into the reconciliation statement. || DIFFERENT months: the COMMON items go into the statement of 31 MARCH
 Also check the opening balances at the top of both pages. If they already differ, it means an old cheque from last month is still pending. || Opening balances differ: an OLD cheque from last month
-Both pages are for March. Which items count, the ticked or the unticked ones? || Same month: ticked or unticked? || 7
+Both pages are for March. Which items go into the reconciliation statement, the ticked or the unticked ones? || Same month: ticked or unticked? || 7
 The unticked ones. || UNTICKED
 ## First mend your own book
 One last thing before the shutter closes. For the balance sheet, which figure is right, fifty or fifty-nine? Neither. || For the BALANCE SHEET: 50,000 or 59,000? NEITHER
 Sankari first writes into her own book what she did not know. That is the adjusted cash book. || ADJUSTED CASH BOOK
-Fifty thousand, plus the tourist's six thousand two hundred, minus charges, minus the electricity. Fifty-five thousand. || 50,000 + 6,200 − 200 − 1,000 = Rs 55,000
+Fifty thousand, plus the tourist's six thousand two hundred, minus charges of two hundred, minus electricity of one thousand. Fifty-five thousand. || 50,000 + 6,200 − 200 − 1,000 = Rs 55,000
 This is the figure in her balance sheet, cash at bank. || BALANCE SHEET, cash at bank: Rs 55,000
 Into this adjusted book go the things that the bank knew first, and her own mistakes. || IN: bank-first items + her OWN errors
 What stays outside? Cheques on their way, in both directions, and mistakes of the bank. They stand only in the statement. || OUT: cheques ISSUED, not presented · DEPOSITED, not collected · BANK's errors
@@ -71,7 +71,7 @@ The cheque that is not presented. || NOT PRESENTED
 Now let us test you alone with a new firm. In Villupuram, Joseph at Varahanadhi Commercial Bank has the books of a groundnut trader, and Kalpana wants the figures. || Varahanadhi Commercial Bank, Villupuram
 Cash book fifty thousand. Issued and not presented, ten thousand. Deposited and not collected, eight thousand. Charges five hundred. What does the passbook show? || 50,000 · issued 10,000 · deposited 8,000 · charges 500: passbook? || 20
 Fifty-one thousand five hundred. || 50,000 + 10,000 − 8,000 − 500 = Rs 51,500
-The clerk has written thirty thousand. He did not know a fee of five hundred, and cheques for five thousand are not presented. What is his adjusted cash book balance? || Cash book 30,000 · fee 500 · issued 5,000: ADJUSTED cash book? || 15
+The clerk's cash book shows thirty thousand. He did not know about a fee of five hundred, and cheques for five thousand are not presented. What is his adjusted cash book balance? || Cash book 30,000 · fee 500 · issued 5,000: ADJUSTED cash book? || 15
 Twenty-nine thousand five hundred. The cheques stay outside. || 30,000 − 500 = Rs 29,500
 And what does the passbook show then? || and the passbook? || 11
 Thirty-four thousand five hundred. || 29,500 + 5,000 = Rs 34,500
@@ -90,7 +90,7 @@ In the cash book. || in the CASH BOOK
 Put the calculator down now. You start with the cash book. What do you do with a cheque issued and not presented, and with one deposited and not collected? || M: OTHER book higher → ADD · lower → SUBTRACT → from CASH BOOK: issued +, deposited −, charges −, interest + → from PASSBOOK: all turned round → OVERDRAFT: minus sign, same rule → pages: same month UNTICKED, different months COMMON → ADJUSTED CASH BOOK → balance sheet || 14
 Issued, add. Deposited, take away. || ISSUED + · DEPOSITED −
 And if you start with the passbook? || From the passbook? || 8
-The other way round. || TURNED ROUND
+The other way round: issued, take away; deposited, add. || TURNED ROUND
 Sankari puts both books into her bag, side by side. Now they are friends, she says. Zakira pulls the shutter down, and the last lamp goes on over Ponnusamy's table. || Both books agree
 He still has a big ledger open. All pages are added up, but the two sides differ by ninety rupees, and he will not go home. || Ponnusamy's ledger: the two sides differ by Rs 90
 What does such a list prove, and what does it hide from you? Switch the fan off when you go. || The trial balance: next

@@ -88,9 +88,9 @@ Then the signals are sent. Ms Shrivas signs the papers over to the forfaiter, wr
 
 And for the next four years the forfaiter takes one paper after the other to the bank in Kenya and is paid.
 
-Or he does not wait. He can sell the papers to somebody else. There is a real market for them.
+Or he does not wait; he can sell the papers to somebody else in the secondary market.
 
-So who is part of it? The exporter and her bank, the buyer and his bank, and the forfaiter. Five.
+So who is part of it? The exporter and her bank that handles the export papers, the buyer and his bank, and the forfaiter, five in all.
 
 What is the guarantee of the buyer's bank on the bill called? (pause 6 seconds)
 
@@ -114,7 +114,7 @@ The second is the commitment fee. The forfaiter says, I will buy, and then he wa
 
 And the third is a small fee for the paperwork.
 
-She may send these charges abroad in advance, in one sum or every month. The bank approves it.
+When the forfaiter is abroad, she may send these charges in advance, in one sum or every month, with her bank's approval.
 
 Let us calculate roughly for one paper. One crore, due in two years, at eight per cent.
 
@@ -132,11 +132,11 @@ One paper of fifty lakh, one year, ten per cent. How much does the exporter get?
 
 Forty-five lakh.
 
-Now, why does an exporter like forfaiting? Now, why does an exporter like forfaiting? First, a sale on credit becomes a sale for cash.
+Now, why does an exporter like forfaiting? First, a sale on credit becomes a sale for cash.
 
 Second, she no longer carries the risk of a bad customer, a war, or a falling currency. All three risks move off her shoulders.
 
-Third, the claim is no longer in her books. So her own bank can lend her more.
+Third, the claim is no longer on her balance sheet, so her own bank can lend her more.
 
 And fourth, she can offer four years of credit to Kenya. A competitor who wants cash loses the order.
 

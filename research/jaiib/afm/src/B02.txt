@@ -12,7 +12,7 @@ The electricity of March is missing. The insurance is there, but half of it is f
 Before we make the final accounts, we repair such things. They are called adjustments. In the exam you get a list of them under the trial balance, and each one goes to two places. || ADJUSTMENTS: each goes to TWO places
 ## From the trial balance
 The starting point is the trial balance. You know it, a list of all balances, debits in one column, credits in the other. || TRIAL BALANCE: a LIST of all balances, not an account
-On the debit side stand assets, expenses, losses, purchases, and what customers returned. And drawings. || DEBIT: assets · expenses · losses · purchases · SALES RETURNS (return inward) · DRAWINGS
+On the debit side stand assets, expenses, losses, purchases, what customers returned, called return inward, and drawings. || DEBIT: assets · expenses · losses · purchases · SALES RETURNS (return inward) · DRAWINGS
 On the credit side, liabilities, capital, income, sales, and what we sent back to suppliers. And provisions. || CREDIT: liabilities · capital · income · sales · PURCHASE RETURNS (return outward) · PROVISIONS
 A small test. Return inward. Which side? || RETURN INWARD: which side? || 7
 The debit side. Goods come back from the customer, so it is the reverse of a sale. || DEBIT
@@ -32,7 +32,7 @@ Second paper. Insurance for the car, twelve thousand for a year, paid on the fir
 Nine. January, February and March belong to this year. || 9 months
 So only three thousand are this year's expense. Nine thousand are prepaid. Take them out of the expense, and show them as an asset. || PREPAID 9,000: − EXPENSE · ASSET
 Debit prepaid insurance, credit insurance. So in the insurance account, the prepaid part stands on the credit side. || PREPAID Insurance Dr 9,000 → To Insurance 9,000
-Old rules call it a personal account, because it stands for a person who owes us something. || PREPAID EXPENSE = (representative) PERSONAL account
+Traditional accounting rules call it a personal account, because it stands for a person who owes us something. || PREPAID EXPENSE = (representative) PERSONAL account
 Third paper. A cousin rents a corner of her yard. The rent for March, one thousand, has not come yet. She has earned it all the same. || ACCRUED income (rent receivable): + INCOME · ASSET
 Debit accrued rent, credit rent. || Accrued Income Dr → To Income
 Fourth paper. A hotel has already paid two thousand for April. She has the money, but not earned it. || Income received IN ADVANCE (unearned): − INCOME · ?
@@ -48,7 +48,7 @@ Now to the store. On the last evening Thenmozhi counts limes, oil and full jars.
 Its cost has already gone into the purchases. But it was not used up. So it comes back out. Credit the trading account, and show it as an asset. || CLOSING STOCK: Cr TRADING A/c · ASSET
 At which value? You remember, the lower one of cost and net realisable value, that is, what it still brings when sold. || value: LOWER of COST and NET REALISABLE VALUE
 But she bought limes in October at forty rupees a kilo, and in March at fifty. Which of them are still there? || October Rs 40 · March Rs 50: which ones are LEFT?
-The usual thought is, the old ones went first. First in, first out. So the new, dear ones are left. || FIFO = FIRST IN, FIRST OUT: old ones sold first, stock at the LATEST prices
+The usual thought is, the old ones went first. First in, first out, or FIFO. So the new, costlier ones are left. || FIFO = FIRST IN, FIRST OUT: old ones sold first, stock at the LATEST prices
 Or you mix them. All costs together, divided by all kilos. The weighted average. || WEIGHTED AVERAGE COST: total cost ÷ total quantity
 A third way says, the last ones went first. Last in, first out. This is not allowed in India. || LIFO = LAST IN, FIRST OUT ✗ not allowed (AS 2, Ind AS 2)
 Now think. Prices rise all year. Which way gives the higher closing stock, first in first out, or last in first out? || prices RISE: higher closing stock with FIFO or LIFO? || 10
@@ -66,7 +66,7 @@ Of two lakh. Take away the lost ones first. || of 2,00,000: FIRST deduct further
 So the provision is ten thousand. And how much stands in the balance sheet for debtors? || Debtors in the BALANCE SHEET? || 8
 One lakh ninety thousand. || 2,00,000 − 10,000 = Rs 1,90,000
 Now the profit and loss account. In the trial balance there were already four thousand of bad debts, and an old provision of six thousand from last year. || bad debts in the trial balance 4,000 · OLD provision 6,000
-Bad debts, four and five thousand. New provision, ten thousand. And last year's old provision already reduces the burden, so subtract it. || 4,000 + 5,000 + 10,000 − 6,000
+Add the old bad debts of four thousand, the further bad debts of five thousand, and the new provision of ten thousand. Then subtract last year's old provision of six thousand, because it already reduces the burden. || 4,000 + 5,000 + 10,000 − 6,000
 How much is the charge? || Charge to P&L? || 11
 Thirteen thousand. || Rs 13,000
 And if the closed hotel pays after all, two years later? Then it is income. Debit cash, credit bad debts recovered. Not the hotel, it has no page any more. || BAD DEBT RECOVERED: Cash Dr → To BAD DEBTS RECOVERED (never the debtor) → income in P&L

@@ -14,8 +14,8 @@ Today is about showing and hiding. What a bank must show to the market. And what
 Think of three pillars that carry a roof. The first is capital, enough money of its own. The second is the supervisor, who looks at each bank. || PILLAR 1: CAPITAL · PILLAR 2: SUPERVISION
 And the third is the market itself. If a bank has to publish its risks, the depositors and investors can judge it. Market discipline. || PILLAR 3: DISCLOSURE = MARKET DISCIPLINE
 So the thick chapter is pillar three. It has fixed tables, and each has a number. DF, disclosure form. || PILLAR 3: tables DF-1 to …
-The first says who belongs to the group. The second shows whether the capital is enough. The third tells about credit risk. || DF-1 SCOPE of application · DF-2 CAPITAL ADEQUACY · DF-3 CREDIT RISK
-And eleven to fifteen speak of the capital in detail, and of what the top managers earn. || DF-11 to DF-15: CAPITAL instruments, REMUNERATION
+DF one says who belongs to the group. DF two shows whether the capital is enough. DF three tells about credit risk. || DF-1 SCOPE of application · DF-2 CAPITAL ADEQUACY · DF-3 CREDIT RISK
+And DF eleven to fifteen speak of the capital in detail, and of what the top managers earn. || DF-11 to DF-15: CAPITAL instruments, REMUNERATION
 Which pillar is this whole chapter? || DISCLOSURE: which pillar of Basel? || 6
 The third. || PILLAR 3
 Where is this rule written today? For years it was a circular from twenty thirteen. Since November twenty twenty-five it is part of the directions on capital adequacy. || today: CAPITAL ADEQUACY DIRECTIONS, 28 November 2025, Annex III (old: circular of 2013)
@@ -38,7 +38,7 @@ Is Ind A-S in force for a commercial bank today? || Ind AS in force for commerci
 No. || NO
 One key idea from Ind AS is coming soon, all the same. Today we put money aside when a loan has already gone bad. Incurred loss. The house has burnt, and then we buy a bucket. || today: INCURRED LOSS: after the default
 The new way asks on the first day, how much could we lose here? Expected credit loss. || new: EXPECTED CREDIT LOSS (ECL): before the default
-Three stages. A healthy loan, we count what may be lost in the next twelve months. If the risk has clearly grown, or if it has gone bad, what may be lost until its end. || STAGE 1: 12-month loss · STAGE 2 (risk clearly up) and STAGE 3 (bad): LIFETIME loss
+There are three stages. In stage one, a healthy loan, we count what may be lost in the next twelve months. In stage two, if the risk has clearly grown, or in stage three, if it has gone bad, we count what may be lost until its end. || STAGE 1: 12-month loss · STAGE 2 (risk clearly up) and STAGE 3 (bad): LIFETIME loss
 The Reserve Bank issued these rules in April twenty twenty-six, and they apply from the first of April, twenty twenty-seven. Until then, banks still calculate provisions with the old fifteen, twenty-five, and forty per cent slabs. || RBI Directions of 27 April 2026, in force from 1 APRIL 2027 · until then the present rates
 A loan is still paid on time, but the borrower's biggest customer is bankrupt, and his risk has clearly grown. Which stage would it be? || paid on time, but RISK clearly UP: which stage? || 8
 Stage two. || STAGE 2
@@ -55,14 +55,14 @@ And the cheapest protection of all? You leave your desk for two minutes. What do
 Lock it. A screen saver with a password. || SCREEN SAVER with PASSWORD
 The Reserve Bank has written down how a bank must govern its technology. Issued in November twenty twenty-three, in force since the first of April, twenty twenty-four. || RBI IT GOVERNANCE DIRECTIONS: issued 7 Nov 2023, in force 1 APRIL 2024
 A committee of the board meets at least every quarter, the IT strategy committee. || IT STRATEGY COMMITTEE of the BOARD: at least QUARTERLY
-The bank lets good hackers look for holes every six months, vulnerability assessment. And once a year they must really try to break in, penetration testing. || VULNERABILITY ASSESSMENT: every 6 MONTHS · PENETRATION TESTING: every 12 MONTHS
+Every six months the bank lets good hackers look for holes, called vulnerability assessment. And once a year they must really try to break in, called penetration testing. || VULNERABILITY ASSESSMENT: every 6 MONTHS · PENETRATION TESTING: every 12 MONTHS
 And every bank has an incident response plan for a bad day: detect the breach, contain it, respond, and recover. || CYBER CRISIS MANAGEMENT PLAN: DETECTION · RESPONSE · RECOVERY · CONTAINMENT
 Penetration testing, how often at least? || PENETRATION TESTING: how often? || 6
 Once in twelve months. || 12 MONTHS
 ## The digital doors
 At last the customer. She comes through five doors now, branch, cash machine, computer, telephone, app. If each door knows nothing of the other, that is multi-channel. || MULTI-CHANNEL: many doors, each for itself
 Muthammal starts a loan form on her nephew's phone, and finishes it here at the counter, and we see everything. That is omni-channel. || OMNI-CHANNEL: all channels JOINED, one view of the customer
-And a bank with no door at all, only an app? || only an APP, no branch: called? || 6
+And what do we call a bank with no branch door at all, only an app? Take a guess. || only an APP, no branch: called? || 6
 A neo bank. || NEO BANK
 In India it cannot have a licence of its own. So behind every neo bank stands a real bank with a licence. || no separate digital-only LICENCE in India → works with a LICENSED bank
 And how does money travel electronically? You need three names. NEFT settles in half-hourly batches, like trains running day and night, forty-eight batches a day. || NEFT: 24 × 7, 48 half-hourly BATCHES, net settlement

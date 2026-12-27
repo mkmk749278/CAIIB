@@ -14,7 +14,7 @@ N001 · The first tea of the day is late, because there is no milk. Everybody at
 
 > 1 C: "JAIIB Indian Economy & Indian Financial System · Module A · May / June 2027"
 
-N002 · Four people had their hands on this milk before it reaches our glass. A farmer's cow, a dairy, a shop, and a scientist who found a vaccine for the cow. In which sector is each of them, I asked you.
+N002 · Four hands touched this milk before it reached our glass: a farmer with his cow, a dairy, a shop, and a scientist who found a vaccine for the cow. Which sector does each one belong to?
 
 > 1 C: "Cow · dairy · shop · scientist"
 
@@ -128,7 +128,7 @@ N028 · And one for the farmer. Fertiliser. That makes eight.
 
 > 1 C: "and fertilisers = 8"
 
-N029 · Together these eight are about forty per cent of the whole index. The heaviest of them is the refinery, and the lightest is fertiliser.
+N029 · Together these eight make up about forty per cent of the whole index. Refinery products carry the highest weight, and fertiliser carries the lowest.
 
 > 1 C: "The eight = 40.27% of the IIP · heaviest: refinery products (28.04%) · lightest: fertilisers (2.63%)"
 
@@ -174,7 +174,7 @@ N039 · The collar here is white.
 
 > 1 C: "WHITE COLLAR: tertiary"
 
-N040 · Our services also sell abroad, for more than four hundred billion dollars in one year. Almost half of that is computers and telecommunication.
+N040 · India also exports services worth more than four hundred billion dollars in one year. Almost half of that is computers and telecommunication.
 
 > 1 C: "Services exports 2025-26: 421.3 billion dollars · telecom, computer and information services 49%"
 
@@ -186,7 +186,7 @@ N042 · Keep the two figures apart. Fourteen sectors for things that are made in
 
 > 1 C: "14 = PLI, goods · 12 = champion sectors, services"
 
-N043 · Before we leave the services floor, there is one more type of service that does not even need a shop. Has somebody ever rung your bell and sold your mother a pressure cooker? That is direct selling. The companies that do it have a club, the Indian Direct Selling Association, IDSA, and it has come up in the exam. It sets rules for its own members.
+N043 · Before we leave the services floor, there is one more type of service that does not even need a shop. Has somebody ever rung your bell and sold your mother a pressure cooker? That is direct selling. The companies that do it have an industry body, the Indian Direct Selling Association, IDSA, which sets rules for its own members and has come up in the exam.
 
 > 1 C: "IDSA = INDIAN DIRECT SELLING ASSOCIATION: self-regulatory body of direct sellers"
 
@@ -360,7 +360,7 @@ N083 · The tertiary sector, services.
 
 > 1 C: "TERTIARY"
 
-N084 · Fourth. Four people and four collars. A miner, a welder, a bank clerk, a cabinet minister. Which colour has each of them?
+N084 · Fourth. Four people and four collars. A miner, a welder, a bank clerk, and a cabinet minister. What is the collar colour for each of them?
 
 > 1 C: "4. Miner · welder · bank clerk · minister: the collars?" · H: 12 s
 

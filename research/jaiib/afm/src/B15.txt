@@ -21,11 +21,11 @@ No. She can take it any time now, so it is a demand deposit. || → DEMAND DEPOS
 If we need money ourselves, from the Reserve Bank or from another bank, that is four. Borrowings. || 4. BORROWINGS: from RBI, other banks, institutions
 And five is the drawer for the rest, other liabilities and provisions. Drafts that we have issued and nobody has cashed, interest that we owe. || 5. OTHER LIABILITIES AND PROVISIONS: bills payable (drafts, pay orders) · interest accrued · provisions for standard assets
 Say them while you walk. Capital, reserves, deposits, borrowings, other. || 1 CAPITAL · 2 RESERVES · 3 DEPOSITS · 4 BORROWINGS · 5 OTHER
-Which number has deposits? || DEPOSITS: Schedule? || 6
+Which schedule number is for deposits? || DEPOSITS: Schedule? || 6
 Three. || 3
 And borrowings? || BORROWINGS: Schedule? || 6
 Four. || 4
-Current deposits thirteen point six five lakh, savings seventeen point two, fixed eight point seven five. What stands in schedule three? || current 13.65 + savings 17.20 + fixed 8.75 lakh = ? || 11
+Current deposits are thirteen point six five lakh, savings are seventeen point two lakh, and fixed deposits are eight point seven five lakh. What is the total in schedule three? || current 13.65 + savings 17.20 + fixed 8.75 lakh = ? || 11
 Thirty-nine lakh sixty thousand. || Rs 39.60 LAKH
 ## Six to eleven, what we have
 Now turn to the back. The order is simple. What is cash comes first, what is hard to sell comes last. The order of liquidity. || order of LIQUIDITY
@@ -51,7 +51,7 @@ Thenmozhi got a festival advance, without interest. Is this nine as well? || FES
 No. Eleven, other assets. || NO INTEREST → 11. OTHER ASSETS
 Third, a rice mill that we took over from a borrower who did not pay. It is a building. But do we work in it? || BUILDING taken over from a defaulter
 No. So it does not belong to ten, but to eleven. And the law gives us seven years at most to sell it. || NON-BANKING ASSET → 11. OTHER ASSETS · sell within 7 YEARS
-Fourth, the open account between our branches. It can lean to either side. If we owe in the end, it is a liability. If we get, it is an asset. || INTER-OFFICE ADJUSTMENTS: only the NET figure
+Fourth is inter-office adjustments, the open account between our branches. It can lean to either side: if we owe in the end, it is a liability; if we are to receive, it is an asset. || INTER-OFFICE ADJUSTMENTS: only the NET figure
 Net credit, schedule five. Net debit, schedule eleven. Never both. || net CREDIT → 5 · net DEBIT → 11
 Inter-office adjustments, net debit. Which schedule? || INTER-OFFICE, net DEBIT: Schedule? || 6
 Eleven. || 11
@@ -61,7 +61,7 @@ Eleven too. || 11
 At the end of the corridor there is a door that is painted on the wall. Behind it there is nothing, yet. || Schedule 12
 We gave a guarantee for a contractor. If he does his work, we never pay a rupee. If not, we pay it all. || a GUARANTEE: perhaps we pay, perhaps not
 This is a contingent liability. It is written under the balance sheet, and it is not added to the total. || 12. CONTINGENT LIABILITIES: a FOOTNOTE, never added to the total
-What stands there? Guarantees, claims that we do not accept, forward contracts in foreign money. || GUARANTEES · CLAIMS not acknowledged as debts · FORWARD EXCHANGE CONTRACTS
+What goes in there? Guarantees, claims that we do not accept, and forward contracts in foreign exchange. || GUARANTEES · CLAIMS not acknowledged as debts · FORWARD EXCHANGE CONTRACTS
 And acceptances and endorsements, for example under a letter of credit. || ACCEPTANCES, ENDORSEMENTS and other obligations
 Now think carefully. We have discounted a bill for a trader. Is it a contingent liability? || BILL DISCOUNTED by us: contingent liability? || 7
 No. It is a loan, schedule nine. || NO: 9. ADVANCES
@@ -70,7 +70,7 @@ Which schedule has acceptances and endorsements? || ACCEPTANCES, ENDORSEMENTS: S
 Twelve. || 12
 ## Behind the twelve
 Four more numbers belong to the profit and loss account. They come next time. || 13 to 16: PROFIT AND LOSS (Form B)
-And two are only text. Seventeen, by which rules did we count? The significant accounting policies. || 17. SIGNIFICANT ACCOUNTING POLICIES
+And two are only text. Seventeen explains which accounting rules we followed: the significant accounting policies. || 17. SIGNIFICANT ACCOUNTING POLICIES
 Eighteen, notes to accounts. This is where a careful reader begins. || 18. NOTES TO ACCOUNTS
 How strong is the capital? How are the investments divided? How many loans are bad, and how did they grow or shrink? || CAPITAL ratio (CRAR) · INVESTMENTS · GROSS and NET NPA, movement
 Did the Reserve Bank find more bad loans than the bank had told? If the difference is large, it must be written here. Divergence. || DIVERGENCE: RBI's NPA figure > the bank's own

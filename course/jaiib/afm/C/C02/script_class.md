@@ -258,7 +258,7 @@ N059 · The return that I may expect is the safe rate, plus beta times what the 
 
 > 1 C: "CAPM: RISK-FREE + BETA × (MARKET − RISK-FREE)"
 
-N060 · Let us do it once. The safe rate is seven, the market brings twelve, beta is one point two. What may you expect?
+N060 · Let us try one together. The risk-free rate is seven per cent, the market returns twelve per cent, and beta is one point two. What return may you expect?
 
 > 1 C: "risk-free 7% · market 12% · beta 1.2: expected return?" · H: 12 s
 
@@ -270,7 +270,7 @@ N062 · And which risk does this model pay you for? Only the systematic one. For
 
 > 1 C: "CAPM pays only for SYSTEMATIC risk"
 
-N063 · The third theory says, prices already know the news. The efficient market. If they know only the old prices, it is weak. If they know everything that is public, semi-strong. And with the secrets too, strong.
+N063 · The third theory is the efficient market hypothesis: share prices already reflect all news. If they reflect only past prices, it is weak form; if all public news, semi-strong; and if inside secrets too, strong form.
 
 > 1 C: "EFFICIENT MARKET HYPOTHESIS: WEAK: past prices · SEMI-STRONG: all PUBLIC information · STRONG: public and PRIVATE"
 
