@@ -1,6 +1,6 @@
 # ABM · D14 · Banking and Cyber Frauds
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c2 (23 Dec 2026): past-question gaps filled, mind map added · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D14_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 9 / 9 / 9, fixed; r2: 7 / 8 / 7 / 8, fixed; r3: 9 / 9 / 9 / 9
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c2 (23 Dec 2026): past-question gaps filled, mind map added · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D14_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 9 / 9 / 9, fixed; r2: 7 / 8 / 7 / 8, fixed; r3: 9 / 9 / 9 / 9 · second listen before recording, 27 Dec 2026, r7: 8.5 / 8 / 9 / 8.5, mended
 - 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: D7.4 banking and cyber frauds: attacks on people, on the way and on machines; what bank and customer do. Facts with opened sources: `gemini_ABM_SCRIPT_D14_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
@@ -119,7 +119,7 @@ N023 · Others want your card, but not in your pocket. They fix a small reader o
 
 > 1 C: "Skimming: device on the ATM or card machine copies the card + camera for the PIN"
 
-N024 · And at the airport there is a free charging point. You plug in your phone, and with the current comes a thief. A funny name, juice jacking.
+N024 · And at the airport there is a free charging point. You plug in your phone, and along with the power a thief comes in through the cable. It has a funny name, juice jacking.
 
 > 1 C: "Juice jacking: tampered public USB charging port"
 
@@ -149,7 +149,7 @@ N028b · And sometimes you only open a bad web page, you click on nothing, and i
 
 > 1 C: "Drive-by download: visiting the page is enough"
 
-N029 · Now back to our list. The second one breaks nothing. It only watches, and writes down every key that you press. Spyware.
+N029 · Now the next one on our list. It breaks nothing. It only watches, and writes down every key that you press. Spyware.
 
 > 1 C: "Spyware: watches secretly · keylogger"
 
@@ -161,7 +161,7 @@ N031 · What helps against ransomware? Copies of all your data, kept somewhere e
 
 > 1 C: "Helps: separate, tested backups · timely patches · Never: click a link in an unsolicited email"
 
-N032 · And the last guest is the quiet one. He gets into the network of the bank, and stays for months. Nobody hears him. He takes a little every day. Advanced Persistent Threat, APT.
+N032 · And the last threat is the quiet one. He gets into the network of the bank, and stays for months. Nobody hears him. He takes a little every day. Advanced Persistent Threat, APT.
 
 > 1 C: "APT, Advanced Persistent Threat: hidden, patient, long-term"
 
@@ -195,11 +195,11 @@ N039 · No, and no. It is the same idea as in compliance. Who guards must not se
 
 > 1 C: "CISO: no business targets · no direct reporting to the head of IT"
 
-N040 · The bank also attacks itself. Every six months it looks for holes in its most important systems, this is the vulnerability assessment. And once a year friendly hackers really try to get in, this is the penetration test.
+N040 · The bank also tests its own walls by attacking itself. Every six months it looks for holes in its most important systems, this is the vulnerability assessment. And once a year friendly hackers really try to get in, this is the penetration test.
 
 > 1 C: "Critical systems: vulnerability assessment every 6 months · penetration test every 12 months"
 
-N041 · And if it still happens, one night, at two? Then a very short clock runs. Within six hours RBI must know it, on the platform DAKSH. The national computer emergency team, CERT-In, must be told as well.
+N041 · And if it still happens, one night, at two? Then a very short clock runs. Within six hours the bank must report it to RBI, on the platform DAKSH. The national computer emergency team, CERT-In, must be told as well.
 
 > 1 C: "Cyber incident: report to RBI on DAKSH within 6 hours of detection · notify CERT-In"
 
@@ -207,7 +207,7 @@ N041c · For CERT-In the clock is also six hours. And it wants one more thing. T
 
 > 1 C: "CERT-In: report within 6 hours · logs kept 180 days, in India"
 
-N041a · Sometimes a question comes from the other side, from the bank that wants to start a new loan app. Which risks come with it? People who do not pay back, that is credit risk. A system that fails, or a hacker, that is operational risk.
+N041a · The exam sometimes asks about the bank's own plans too. Say the bank wants to start a new loan app. Which risks come with it? People who do not pay back, that is credit risk. A system that fails, or a hacker, that is operational risk.
 
 > 1 C: "New loan app: credit · operational and cyber · liquidity · market · strategic · fraud"
 

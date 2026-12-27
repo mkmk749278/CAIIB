@@ -1,6 +1,6 @@
 # C31 · "Who Is Paid First? Liquidation, Section 53 and the Pre-Pack" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C31_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 9 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C31_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 9 / 9 / 9, fixed · second listen before recording, 27 Dec 2026, r7: 9 / 8.5 / 9.5 / 9.5, mended
 - Syllabus: C8.6 liquidation, Section 53 order of payment, pre-packaged insolvency. Facts with opened sources: `gemini_ABM_SCRIPT_C31_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Adan Commercial Bank, Karanja: Medha, Dagdu; Karanja Cotton Mills, Shilpa Garments.
@@ -40,11 +40,11 @@ N011 · He has one hundred eighty days to sell everything, and the tribunal may 
 
 > 1 C: "180 days + up to 90"
 
-N010 · One thing he can never touch: the provident fund, the pension and the gratuity of the workers. That money is outside.
+N010 · One thing he can never touch: the provident fund, the pension and the gratuity of the workers. That money stays outside the liquidation pool.
 
 > 1 C: "Provident fund, pension, gratuity: outside the sale money"
 
-N012 · Now a very important date for us, the banks. Suppose our loan has a mortgage on one machine hall. We have a choice. We can give it up and stand in the common line. Or we can sell that hall ourselves, outside.
+N012 · Now a very important deadline for us, the banks. Suppose our loan has a mortgage on one machine hall. We have a choice. We can give it up and stand in the common line. Or we can sell that hall ourselves, outside.
 
 > 1 C: "Secured bank's choice: give up the security and join the line · or sell it itself, outside"
 
@@ -62,7 +62,7 @@ N015 · No. After fourteen days, that right is gone.
 
 ## The line, one person after another
 
-N016 · Now the money. Section fifty-three puts everybody in one line, with eight places, from a to h. The next place gets something only when the place before it is fully paid.
+N016 · Now let us see how the money is shared. Section fifty-three puts everybody in one line, with eight places, from a to h. The next place gets something only when the place before it is fully paid.
 
 > 1 C: "Section 53: eight places, a to h"
 
@@ -110,7 +110,7 @@ N029 · Is he right?
 
 > 1 C: "Is he right?" · H: 5 s
 
-N030 · No. The new law says it clearly. A charge that comes only from a law does not help him. Two years of tax stay at e, and everything older goes to f.
+N030 · No. The new law says it clearly. A charge that comes only from a law does not make him a secured creditor. Two years of tax stay at e, and everything older goes to f.
 
 > 1 C: "No: government dues stay at e (2 years) and f (older), charge or no charge (new)"
 
@@ -192,7 +192,7 @@ N048 · The idea is simple. The owner and the banks agree on a plan first, and o
 
 > 1 C: "Agree first, then go to the tribunal"
 
-N049 · It is only for MSMEs, the micro, small and medium ones. The default must be at least ten lakh rupees. And the company must not have used this way, or finished an insolvency case, in the last three years.
+N049 · It is only for MSMEs, the micro, small and medium enterprises. The default must be at least ten lakh rupees. And the company must not have used this way, or finished an insolvency case, in the last three years.
 
 > 1 C: "MSME corporate debtors only · default ₹10 lakh or more · no pre-pack / completed insolvency process in the last 3 years · eligible under Section 29A"
 
@@ -200,7 +200,7 @@ N050 · The members pass a special resolution. And lenders with fifty-one per ce
 
 > 1 C: "Special resolution + 51 % (by value) of unrelated financial creditors (earlier 66 %)"
 
-N051 · All must be over in one hundred twenty days: ninety for the committee, and thirty for the tribunal. There is no extension.
+N051 · The whole process must finish in one hundred twenty days: ninety for the committee, and thirty for the tribunal. There is no extension.
 
 > 1 C: "120 days = 90 + 30, no extension"
 

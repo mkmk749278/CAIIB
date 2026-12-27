@@ -1,6 +1,6 @@
 # C22 · "Credit Risk: Where It Comes From and What Softens It" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C22_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 8 / 9 / 9, fixed; r2: 9 / 9 / 9 / 9 · second listen before recording, 27 Dec 2026, r8: 8 / 7.5 / 9.5 / 8.5, mended, heard again
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C22_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 8 / 9 / 9, fixed; r2: 9 / 9 / 9 / 9 · second listen before recording, 27 Dec 2026, r8: 8 / 7.5 / 9.5 / 8.5, mended, heard again · 27 Dec 2026, r9: 9 / 9 / 9 / 9, mended
 - Syllabus: C7.1–C7.3 credit risk: sources, measurement, mitigation. Facts with opened sources: `gemini_ABM_SCRIPT_C22_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Aghanashini Commercial Bank, Kumta: Ganapati, Samina, Vidya.
@@ -142,7 +142,7 @@ N035 · How much will we lose? This is the Loss Given Default, LGD. If the bank 
 
 > 1 C: "LGD (Loss Given Default) = 100% − Recovery Rate"
 
-N035a · And nobody knows this number before. The bank may get less than it hoped, or much later. Exam papers call that recovery risk. For a single loan they list four: default, a wider spread, a downgrade, and recovery.
+N035a · And nobody knows this number before. The bank may get less than it hoped, or much later. Exam papers call that recovery risk. And they sometimes split the credit risk of a single loan into four: default, a wider spread, a rating downgrade, and recovery.
 
 > 1 C: "Transaction risk: default · spread · downgrade · recovery (how much comes back, and when)"
 
@@ -252,7 +252,7 @@ N061a · A case has come on this. A company sells abroad and takes an export gua
 
 > 1 C: "Export guarantee, main purpose? profit · market share · tax · risk" · H: 8 s
 
-N061b · Less risk. If the buyer abroad does not pay, the loss is covered. Before the bank claims, it sits down with the exporter, and together they first talk to the buyer. And sometimes the agency itself puts more money into its reserves. That is simply to be ready in case many buyers fail.
+N061b · Less risk. If the buyer abroad does not pay, the loss is covered. Two quick exam details on export guarantees. Before the bank claims, it sits down with the exporter, and together they first talk to the buyer. And sometimes the agency itself puts more money into its reserves. That is simply to be ready in case many buyers fail.
 
 > 1 C: "Purpose: reduce export risk · buyer delays: bank and exporter negotiate first, then claim · stricter provisions = ready for defaults"
 
@@ -335,7 +335,7 @@ N074c · Four point five crore.
 
 > 1 G: "₹4.5 crore"
 
-N074d · Who can get this help? Companies and project vehicles, municipal corporations, and finance companies, NBFCs, which take no deposits and have assets of one thousand crore or more.
+N074d · Who can get this help? Companies and special-purpose vehicles for projects, municipal corporations, and finance companies, NBFCs, which take no deposits and have assets of one thousand crore or more.
 
 
 > 1 C: "PCE for: companies / SPVs · municipal corporations · non-deposit NBFCs, assets ≥ ₹1,000 cr"
@@ -378,11 +378,11 @@ N083 · And then the limits on one name. You met them in the class on what a ban
 
 > 1 S: Vaishali drawing a stepped ladder of percentage caps on the whiteboard
 
-N084 · Both stand on Tier One capital, not on the total capital.
+N084 · Both stand on Tier One capital, not on the total capital: twenty per cent for one borrower, twenty-five for a group.
 
 > 1 C: "LEF Base: Eligible Capital Base = Effective Tier 1 Capital (NOT Tier 1 + Tier 2)"
 
-N084a · One more threshold to remember: RBI calls an exposure a large exposure once it reaches ten per cent of Tier One capital. So ten is the definition. Twenty and twenty-five are the ceilings.
+N084a · One more threshold to remember: RBI calls an exposure a large exposure once it reaches ten per cent of Tier One capital. So ten is only the definition. Twenty and twenty-five are the ceilings.
 
 
 > 1 C: "10% of Tier 1 = 'large exposure' · 20% single, 25% group = ceilings"

@@ -46,13 +46,13 @@ Lokesh is an owner. A very small one.
 
 Why do people invest at all? They give up some spending today, to have more later.
 
-So what is not an aim of investing? To spend more today. The paper has asked this.
+So what is not an aim of investing? Spending more today. Past exams have actually asked this.
 
 The basic aim is the highest return for the lowest risk.
 
 Before you buy anything, look at four things. The return, the risk, the safety, and the liquidity, that is, how quickly you can turn it into money.
 
-Also think about the time and the tax, although the textbook does not count them among the basic elements.
+In real life, you also think about time and tax, though for the exam only those four count as the basic elements.
 
 In past papers, two words were put among these four to confuse you. One is hedging, which means protecting yourself against a loss, a tool and not an element. The other is taxability. Neither of them is one of the four.
 
@@ -88,7 +88,7 @@ The more the returns move up and down, the higher the risk. We measure this tota
 
 Let us calculate one. In four years a share earned eight, twelve, sixteen and four per cent. The average is ten.
 
-The distances from ten are two, two, six and six. We square each one. That gives four, four, thirty-six and thirty-six, together eighty.
+The distances from ten are two, two, six and six. We square each one so plus and minus do not cancel out. That gives four, four, thirty-six and thirty-six, together eighty.
 
 Eighty divided by four years is twenty. And the square root of twenty is about four and a half. So the standard deviation is about four and a half per cent.
 
@@ -114,7 +114,7 @@ At the next desk, Vanajakshi has listened to all this. She says, I do not want t
 
 It has five steps. First, he writes down her goals and how much risk she can take. This paper is the investment policy statement.
 
-Second, he decides the asset allocation.
+Second, he decides the asset allocation, meaning how much goes into shares, bonds, or deposits.
 
 Third, he analyses and selects the shares and bonds.
 
@@ -136,7 +136,7 @@ Bottom-up.
 
 And who are his clients? Individuals like Vanajakshi, but also institutions like pension funds and insurance companies.
 
-So if an exam option says only institutions or only individuals, mark it wrong. And what does he charge? Usually one to two per cent a year of the money he manages.
+So if an exam option says only institutions or only individuals, mark it wrong. Now, how much does an investment manager charge? Usually one to two per cent a year of the money he manages.
 
 How does he know what suits which client? He puts each investor into one of three groups.
 

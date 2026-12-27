@@ -1,6 +1,6 @@
 # D13 · "One lakh in ten years" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Time value of money: why, simple interest, compound interest, future value, present value, how long, rules of 72, 115 and 144 with traps, return on investment; first part of the plan of D13
+- Status: **c1.2 LOCKED (27 Dec 2026)** · 66 of 66 past questions of its syllabus points (shared points read in the sister classes too) · last two fresh listeners 8.5 / 8 / 9 / 8.5 and 8 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D7.1, D7.2 (time value of money).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager), Lokesh (cashier); Purushottam, his grandson Vihaan (9). Case: Manneru Commercial Bank, Kandukur: Revathi, Mr Fernandes Rao.
@@ -96,7 +96,7 @@ N020 · On the calculator, you take the one lakh and multiply it by one point ze
 
 > 1 C: "FUTURE VALUE = P × (1 + r) to the power n · here P × 1.08 × 1.08 × 1.08"
 
-N021 · You multiply once for each year. That is the whole formula.
+N021 · You multiply by one plus the rate once for each year. That is the whole formula.
 
 > 1 C: "Once for each year"
 
@@ -226,7 +226,7 @@ N051 · Now look at a case that has been asked eight times in the exam. A man ha
 
 > 1 C: "Loan Rs 25,000 at 8 % · fund Rs 10,000 at 5 % · 15 years"
 
-N052 · First the loan. At eight per cent, money becomes three times as much in about fourteen and a half years. So how large is the loan after fifteen years, roughly?
+N052 · First the loan. By the rule of a hundred and fifteen, at eight per cent money becomes three times as much in about fourteen and a half years. So how large is the loan after fifteen years, roughly?
 
 > 1 C: "115 ÷ 8 = 14.4 years → loan after 15 years, about?" · H: 10 s
 
@@ -234,7 +234,7 @@ N053 · A little more than seventy-five thousand rupees.
 
 > 1 C: "Slightly above Rs 75,000"
 
-N054 · Now the fund. At five per cent, money doubles in about fourteen and a half years. How much is in the fund after fifteen years, roughly?
+N054 · Now the fund. By the rule of seventy-two, at five per cent money doubles in about fourteen and a half years. How much is in the fund after fifteen years, roughly?
 
 > 1 C: "72 ÷ 5 = 14.4 years → fund, about?" · H: 8 s
 
@@ -244,7 +244,7 @@ N055 · A little more than twenty thousand rupees.
 
 ## House or fund?
 
-N056 · But which of two choices is better? For that there is one last measure, the return on investment. It is the gain, as a percentage of the money that was put in.
+N056 · To compare two investment choices directly, there is one last measure: the return on investment. It is the gain, written as a percentage of the money put in.
 
 > 1 C: "RETURN ON INVESTMENT = gain ÷ cost × 100"
 
@@ -294,7 +294,7 @@ N067 · In eight years.
 
 > 1 C: "8 years"
 
-N068 · And Mr Fernandes Rao, the manager, says that over three years, simple interest and compound interest give the same amount. Is that right?
+N068 · Finally, the branch manager, Mr Fernandes Rao, says that over three years, simple interest and compound interest give the same amount. Is that right?
 
 > 1 C: "Q4. Simple = compound over 3 years?" · H: 5 s
 

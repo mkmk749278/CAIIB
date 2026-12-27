@@ -1,6 +1,6 @@
 # D04b · "The Manager's Brother" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Second part of D04 (conflict of interest, related parties, fairness at work, harassment, HR ethics)
+- Status: **c1.6 LOCKED (27 Dec 2026)** · 8 of 8 past questions · last two fresh listeners 8 / 8 / 9 / 9 and 8 / 8 / 9 / 8 (clarity, flow, exam, keep watching)
 - Syllabus: D3.5 to D3.11 (discrimination, harassment, conflict of interest, related party, HR ethics, representation, leaders).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module D · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri (manager); Gowri's brother. Case: Manimuthar Commercial Bank, Ambasamudram: Thilakam, Ganga, Vetri.
@@ -36,7 +36,7 @@ N006 · Is it already something bad? No. It is not her fault that he is her brot
 
 > 1 C: "Not wrong in itself · must be DISCLOSED"
 
-N007 · The paper has a sentence about it, a conflict of interest always ends badly for the bank. That is wrong. If you disclose it, no harm is done.
+N007 · In the exam, you may see a statement that a conflict of interest always ends badly for the bank. That is wrong. If you disclose it, no harm is done.
 
 > 1 C: ""Always harms the bank" ✗"
 
@@ -60,7 +60,7 @@ N012 · Between whom can it happen? Between the bank and a customer. Between two
 
 > 1 C: "Bank ↔ client · client ↔ client · employee ↔ employee · employee ↔ client"
 
-N013 · And a bank can do much to prevent it. It writes a list of such interests, and it does not give one person two jobs that watch each other.
+N013 · And a bank can do much to prevent it. It keeps a register of such interests, and it does not give one person two roles where one is meant to check the other.
 
 > 1 C: "Bank's tools: identify, register, disclose, SEPARATE duties"
 
@@ -100,7 +100,7 @@ N021 · A manager has a brother, a director has a nephew. And a company? It too 
 
 > 1 C: "RELATED PARTIES"
 
-N022 · The parent company, its subsidiaries, and the sister companies. The directors, the top managers, and their families. All of them are related parties.
+N022 · The parent company that owns it, its subsidiaries that it controls, and its sister companies in the same group. The directors, the top managers, and their families. All of them are related parties.
 
 > 1 C: "Holding, subsidiary, associate, joint venture · directors, KEY MANAGERIAL PERSONNEL, their relatives"
 
@@ -112,7 +112,7 @@ N024 · There is one exception. The Board need not vote if the deal is in the or
 
 > 1 C: "Exception: ORDINARY business AND ARM'S LENGTH price"
 
-N025 · That second condition is called arm's length. You keep the other one as far away as a stranger.
+N025 · That second condition is called arm's length, meaning you deal with the related party on the same terms as a stranger.
 
 > 1 C: "ARM'S LENGTH = as with a stranger"
 
@@ -218,7 +218,7 @@ N049 · No. It must be a woman.
 
 ## A face for the bank
 
-N050 · Whether a bank is fair inside, the customer soon feels it at the counter. Look at Halamma. She cleans our branch, and she is mopping at the door. An old man asks her the way to the pension desk. She puts down her bucket, and she goes with him.
+N050 · When a bank is fair to its own staff, the customer soon feels that attitude at the counter too. Look at Halamma. She cleans our branch, and she is mopping at the door. An old man asks her the way to the pension desk. She puts down her bucket, and she goes with him.
 
 > 1 C: "Halamma helps an old man"
 
@@ -352,7 +352,7 @@ N081 · In the evening her brother calls. They have refused it, he says, those p
 
 > 1 M: centre "D04b: two interests, one person" · "Conflict of interest: not wrong, but disclose + recuse · bank, clients, employees" · "Vendor: merit, disclosure" · "Related parties: s. 188 Board, except ordinary + arm's length · AS 18" · "Code on Wages 2019: equal pay · direct, indirect" · "POSH 2013: Internal Committee from 10, woman chair, half women, 3 months, 90 days" · "Every employee an ambassador · tone at the top"
 
-N082 · On Friday the trainee is late for the fourth time. He sells mobile covers from his bag, during office hours. He is friendly, and he reaches all his targets.
+N082 · On Friday the trainee is late for the fourth time. He sells mobile covers from his bag, during office hours. He is friendly, and he reaches all his targets. What would you do with him? Think about it for next time.
 
 > 1 C: "Homework: good targets, but private business in office hours → is that all right?"
 

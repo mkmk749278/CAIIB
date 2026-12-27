@@ -16,7 +16,7 @@ In the first, the manager decides alone. He buys and sells, and he informs her a
 In the second, he must ask her each time. He suggests, she says yes, and then he does it. This is called non-discretionary. || 2. NON-DISCRETIONARY: he suggests, the CLIENT decides, he carries it out (asked 9 times)
 And in the third, he only gives advice. She decides, and she buys the shares herself. This is called advisory. || 3. ADVISORY: he only advises, the client decides AND acts
 Vanajakshi looks into her folder. The contract says, discretionary. So he was allowed to sell. || Hers: discretionary → he may
-Now a case from the paper. The contract is non-discretionary. The customer is on a ship for two weeks, and nobody can reach her. Prices are crashing. What must the manager do? || Non-discretionary · client unreachable for 2 weeks · prices crash → manager? || 9
+Now here is a case from a past exam. The contract is non-discretionary. The customer is on a ship for two weeks, and nobody can reach her. Prices are crashing. What must the manager do? || Non-discretionary · client unreachable for 2 weeks · prices crash → manager? || 9
 He must wait. Without her instruction he may not sell, even if it hurts. || WAIT for the client's instruction
 In which contract does the manager have the most freedom? || Freest hand: which contract? || 5
 In the discretionary contract. || Discretionary
@@ -34,7 +34,7 @@ And his duty is fiduciary. That means, he must always act in her interest, never
 He may not borrow for her, neither money nor shares. || NO BORROWING of money or securities for the client
 He must keep each client's money and shares separate from those of the others, and from his own. || Each client's money and shares SEPARATE
 In a discretionary contract, he may invest only in listed securities, the ones that are traded on an exchange. || DISCRETIONARY: only LISTED or traded securities
-In the other two contracts, up to a quarter of the money may go into unlisted ones. || Non-discretionary, advisory: up to 25 % UNLISTED
+In the other two contracts, up to a quarter, or twenty-five per cent, of the money may go into unlisted ones. || Non-discretionary, advisory: up to 25 % UNLISTED
 And at least every three months he must send her a report. It also shows the commission that he paid to the distributor, the person who brought her to him. || REPORT at least every 3 MONTHS, with distributor's commission
 Prices are low, so Mr Hegde would like to borrow ten lakh and buy more shares for her. May he do it? || Borrow Rs 10 lakh for the client → allowed? || 5
 No. || No
@@ -59,15 +59,15 @@ Shalini can start with a few hundred rupees. Her mother needs fifty lakh. || Fun
 The mutual fund is the same for all its investors. The portfolio is made for one client. || Fund: same for all · PMS: made to MEASURE
 For example, a client can say, I do not want shares of any cigarette company. In a mutual fund you cannot ask for that. || "No tobacco": possible in PMS
 Some clients go further, and want only companies that are good for nature and for people. That is a portfolio by social values, or E-S-G, for environmental, social and governance. || ESG = Environmental · Social · Governance: portfolio by social values
-Is portfolio management always better? No, the fees are higher, the money sits in fewer shares, and because the shares are in her own name, she pays tax on the profit of every sale. || BAD sides: high entry · higher FEES · concentrated · tax at each sale · paperwork
+So compared to a mutual fund, is portfolio management always better? No, the fees are higher, the money sits in fewer shares, and because the shares are in her own name, she pays tax on the profit of every sale. || BAD sides: high entry · higher FEES · concentrated · tax at each sale · paperwork
 In a mutual fund, who owns the shares: Shalini, or the fund? || Fund's shares: whose name? || 5
 The fund. Shalini owns only the units. || The fund
 Another client says, no coal mines, and no company that treats its workers badly. What is such a portfolio called? || No coal, fair to workers → which portfolio? || 6
 An E-S-G portfolio, built on social values. || Portfolio by ESG / social values
 ## And the bank?
-May Bhadra Bank offer this service itself? Only through a company of its group, and with the prior approval of RBI. || BANK: only through a GROUP company, with RBI's prior approval
+Now, what about our own bank? May Bhadra Bank offer this service itself? Only through a company of its group, and with the prior approval of RBI. || BANK: only through a GROUP company, with RBI's prior approval
 And even through a bank's group company, nobody may promise a fixed return. || No guaranteed return
-And one last SEBI rule. For very large investors, the ones with ten crore rupees or more, many of these limits are relaxed. SEBI trusts them to look after themselves. || LARGE VALUE accredited investor: from Rs 10 CRORE, fewer limits
+And one last SEBI rule on these client limits. For very large investors, the ones with ten crore rupees or more, many of SEBI's usual limits are relaxed. SEBI trusts them to look after themselves. || LARGE VALUE accredited investor: from Rs 10 CRORE, fewer limits
 ## Mannanur, Kinnera Commercial Bank
 Now some practice. In Mannanur, Ruchitha of Kinnera Commercial Bank has four questions about portfolio management on her desk. || Case: Kinnera Commercial Bank, Mannanur · Ruchitha
 A contractor has seventy-five lakh, and he does not want a phone call before every trade. Which contract suits him? || Q1. Rs 75 lakh, no calls wanted → which kind? || 5

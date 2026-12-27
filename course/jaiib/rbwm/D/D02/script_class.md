@@ -148,13 +148,13 @@ N033 · No. The minimum is one crore.
 
 > 1 C: "No: Rs 1 crore"
 
-N034 · Aside from A-I-Fs, there is also a newer product between a regular mutual fund and portfolio management. It is the specialised investment fund, S-I-F, and it starts at ten lakh.
+N034 · Aside from A-I-Fs, there is also a newer middle-ground option between a regular mutual fund and portfolio management, called the specialised investment fund, S-I-F, which starts at ten lakh.
 
 > 1 C: "SPECIALISED INVESTMENT FUND (SIF): from Rs 10 LAKH · between mutual fund and PMS"
 
 ## Gold on paper
 
-N035 · Then buy gold, says her brother. But she has enough bangles. Is there gold that needs no locker?
+N035 · Back at the counter, Purushottam tells Vanajakshi, then buy gold. But she already has enough bangles. Is there gold that needs no locker?
 
 > 1 C: "Gold that needs no locker"
 
@@ -178,7 +178,7 @@ N040 · It runs for eight years. After the fifth year you can leave early, on th
 
 > 1 C: "8 YEARS · exit after the 5th YEAR, on interest dates"
 
-N041 · At the end you get the price of gold at that time. It is the average price of the last three business days, for the purest gold.
+N041 · At the end, you get the market price of the purest gold, taken as the average of the last three business days.
 
 > 1 C: "Paid at the average price of 999 gold over the last 3 BUSINESS DAYS (IBJA)"
 

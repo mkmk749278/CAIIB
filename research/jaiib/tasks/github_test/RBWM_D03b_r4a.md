@@ -150,11 +150,11 @@ There is the real estate investment trust, R-E-I-T, called a reet. It owns build
 
 Do not mix it up with a real estate fund. The trust owns the buildings itself, and shares the rent. The fund usually only buys shares of property companies.
 
-Even small investors can join, with little money.
+Unlike buying a whole building, even small investors can join with a modest amount.
 
 It is regulated by SEBI, not by RBI.
 
-Such a trust needs at least two hundred investors, and it must collect at least fifty crore rupees. And at least eighty per cent of its money must be in finished buildings that earn rent.
+To qualify, such a trust needs at least two hundred investors, and it must collect at least fifty crore rupees. Also, at least eighty per cent of its money must be in finished buildings that earn rent.
 
 Who regulates such a trust, RBI or SEBI? (pause 5 seconds)
 
@@ -206,7 +206,7 @@ For somebody who needs a regular income, like a retired person. And the last one
 
 The entry load.
 
-Shalini has filled in the form, for the fifth of each month. Then she takes back one ten-rupee note, for a balloon.
+Shalini has filled in her S-I-P form, for the fifth of each month. Then she takes back one ten-rupee note, for a balloon.
 
 If your money grows by eight per cent a year, asks Mr Hegde, in how many years will it double? You can do that in your head.
 

@@ -102,7 +102,7 @@ Marketing research has a question, a beginning, and an end.
 
 For example, how have the buying habits of people changed? The paper has asked this, and the answer is marketing research.
 
-Some specialist market research agencies do only this kind of work. O-R-G, MARG and I-M-R-B are the names that past exams have asked for.
+Some specialist market research agencies do only this kind of work. O-R-G, MARG and I-M-R-B are the names that past exams have asked about.
 
 The Central Statistical Office is not one of them. It is an office of the government.
 
@@ -136,9 +136,9 @@ A poster for car loans hung in twelve towns, and in four of them nobody came. Wh
 
 Promotion.
 
-The paper sees it as one of three systems that support decisions in a bank. The other two are the management information system and the computer information system.
+In the exam, a marketing information system is treated as one of three systems that support decisions in a bank, along with the management information system and the computer information system.
 
-When is such information good? It must be timely, accurate, relevant, complete, and easy to read.
+Now, for any of these systems to help managers, when is the information actually good? It must be timely, accurate, relevant, complete, and easy to read.
 
 The system also has disadvantages. It costs a lot to set up.
 

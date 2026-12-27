@@ -14,13 +14,13 @@ Say yes? Then people will talk. Say no? Then she is unjust to him. Both are wron
 Gowri is sitting on two chairs today. On one, she is his sister. On the other, she is the manager. And the two chairs want different things. || Sister ↔ manager
 That is a conflict of interest. What is good for me or my family stands against what is good for the bank or the customer. || CONFLICT OF INTEREST: PERSONAL interest ↔ DUTY to bank or customer
 Is it already something bad? No. It is not her fault that he is her brother. Only hiding it is wrong. || Not wrong in itself · must be DISCLOSED
-The paper has a sentence about it, a conflict of interest always ends badly for the bank. That is wrong. If you disclose it, no harm is done. || "Always harms the bank" ✗
+In the exam, you may see a statement that a conflict of interest always ends badly for the bank. That is wrong. If you disclose it, no harm is done. || "Always harms the bank" ✗
 So what does she do? Two things. She writes to the head office, this is my brother. Disclosure. || 1. DISCLOSE the relationship
 And then she stands up, and does not touch the file any more. Somebody else decides. That is recusal. || 2. RECUSE: take no part in the decision
 A manager says openly, that is my nephew, and then he signs the loan. Is that enough? || Discloses, but signs himself → enough? || 5
 No. He must also stay out of the decision. || Disclose AND recuse
 Between whom can it happen? Between the bank and a customer. Between two customers, if we advise both. Between two employees. And between an employee and a customer. || Bank ↔ client · client ↔ client · employee ↔ employee · employee ↔ client
-And a bank can do much to prevent it. It writes a list of such interests, and it does not give one person two jobs that watch each other. || Bank's tools: identify, register, disclose, SEPARATE duties
+And a bank can do much to prevent it. It keeps a register of such interests, and it does not give one person two roles where one is meant to check the other. || Bank's tools: identify, register, disclose, SEPARATE duties
 The one who watches over the risks may not also be the head of sales. That would be two hats. || Chief Risk Officer: no second post (no DUAL HATTING)
 ## The nephew with the computers
 A loan is not the only place where this happens. The next case from the paper is about a purchase. A director wants the bank to buy computers from a certain firm. There are better ones, and cheaper ones. || Director pushes one supplier
@@ -31,10 +31,10 @@ The nephew has the best offer, really. May the bank buy from him? || Nephew's of
 Yes. If it was compared fairly, and the uncle did not vote. || Allowed, with disclosure and recusal
 ## Family of a company
 A manager has a brother, a director has a nephew. And a company? It too has relatives, so to speak, and for them there is a law. || RELATED PARTIES
-The parent company, its subsidiaries, and the sister companies. The directors, the top managers, and their families. All of them are related parties. || Holding, subsidiary, associate, joint venture · directors, KEY MANAGERIAL PERSONNEL, their relatives
+The parent company that owns it, its subsidiaries that it controls, and its sister companies in the same group. The directors, the top managers, and their families. All of them are related parties. || Holding, subsidiary, associate, joint venture · directors, KEY MANAGERIAL PERSONNEL, their relatives
 If a company sells something to one of them, its Board must agree to it. || Companies Act 2013, s. 188: BOARD approval
 There is one exception. The Board need not vote if the deal is in the ordinary course of business, and at the same price as for a stranger. Both must be true. || Exception: ORDINARY business AND ARM'S LENGTH price
-That second condition is called arm's length. You keep the other one as far away as a stranger. || ARM'S LENGTH = as with a stranger
+That second condition is called arm's length, meaning you deal with the related party on the same terms as a stranger. || ARM'S LENGTH = as with a stranger
 And everybody must be able to read about such deals in the accounts. The accounting standard for that is Accounting Standard eighteen, or A-S eighteen. || AS 18 = RELATED PARTY DISCLOSURES
 Large companies follow the newer Indian Accounting Standards, called Ind A-S. For them it is Ind A-S twenty-four. || Ind AS 24
 A company sells flour to its director's wife, on a normal day, at the normal price. Must the Board vote on it? || Normal business, normal price, director's wife → Board vote? || 6
@@ -62,7 +62,7 @@ Until the second of August. || 3 months
 A bank wants to make its oldest director, a man, the head of that committee. Can he head it? || Chairman of the committee: a man? || 4
 No. It must be a woman. || Woman Presiding Officer
 ## A face for the bank
-Whether a bank is fair inside, the customer soon feels it at the counter. Look at Halamma. She cleans our branch, and she is mopping at the door. An old man asks her the way to the pension desk. She puts down her bucket, and she goes with him. || Halamma helps an old man
+When a bank is fair to its own staff, the customer soon feels that attitude at the counter too. Look at Halamma. She cleans our branch, and she is mopping at the door. An old man asks her the way to the pension desk. She puts down her bucket, and she goes with him. || Halamma helps an old man
 At this moment she is the bank. Everybody who wears our bank's logo is our ambassador. || Every employee = AMBASSADOR of the bank's ethics
 So you do not make promises that you cannot keep, like a clerk saying a loan will surely be approved when he has no idea. || No promises without authority
 For the seniors it counts twice. The staff copy what their seniors do, not what they say. || Leaders: TONE AT THE TOP, and in the middle
@@ -97,5 +97,5 @@ Disclosure and recusal. She says it, and she stays out. Second. When does the Bo
 If it is ordinary business, and the price is as for a stranger. And the last. Who leads the Internal Committee? || Memory 3: Internal Committee led by? || 4
 A senior woman. || Woman Presiding Officer
 In the evening her brother calls. They have refused it, he says, those people in Ballari. The mill had too little of its own money. Are you angry? No, he says. If you had done it, everybody in town would have known why. || M: centre "D04b: two interests, one person" · "Conflict of interest: not wrong, but disclose + recuse · bank, clients, employees" · "Vendor: merit, disclosure" · "Related parties: s. 188 Board, except ordinary + arm's length · AS 18" · "Code on Wages 2019: equal pay · direct, indirect" · "POSH 2013: Internal Committee from 10, woman chair, half women, 3 months, 90 days" · "Every employee an ambassador · tone at the top"
-On Friday the trainee is late for the fourth time. He sells mobile covers from his bag, during office hours. He is friendly, and he reaches all his targets. || Homework: good targets, but private business in office hours → is that all right?
+On Friday the trainee is late for the fourth time. He sells mobile covers from his bag, during office hours. He is friendly, and he reaches all his targets. What would you do with him? Think about it for next time. || Homework: good targets, but private business in office hours → is that all right?
 The rice mill is still for sale, by the way. Our clerk Thimmaiah asks if he counts as a stranger. || Next: work ethics

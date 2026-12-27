@@ -1,6 +1,6 @@
 # D02 · "The Chief Compliance Officer: Independence by Rule" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c2 (23 Dec 2026): past-question gaps filled, mind map added · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D02_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 9 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c2 (23 Dec 2026): past-question gaps filled, mind map added · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D02_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 9 / 9 / 9, fixed · second listen before recording, 27 Dec 2026, r7: 8.5 / 8.5 / 9.5 / 9, mended
 - Syllabus: D1.5 Chief Compliance Officer. Facts with opened sources: `gemini_ABM_SCRIPT_D02_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Barak Commercial Bank, Dibrugarh: Niharika, Ashutosh, Debasis (opening: Kosi Commercial Bank: Birendra, Lokanath).
@@ -60,7 +60,7 @@ N012s · The CEO has limits too. In a private bank nobody can be CEO after the a
 
 > 1 C: "Private bank MD & CEO: up to age 70 · at most 15 years · promoter or major shareholder 12 · then a gap of 3 years"
 
-N013 · Keep those CEO limits aside, and come back to the compliance officer: there must be no vigilance case waiting against him, and nothing adverse from RBI.
+N013 · Now keep those CEO numbers in a separate box, and come back to the Chief Compliance Officer: there must be no vigilance case pending against him, and nothing adverse from RBI.
 
 > 1 C: "No pending vigilance case or adverse RBI observation"
 
@@ -84,7 +84,7 @@ N018 · Lokanath cannot use this door. He comes straight from loans.
 
 > 1 C: "Lokanath: straight from loans → no"
 
-N020 · Now his experience. To be CCO, one must know banking, and one must also have done some checking work.
+N020 · Now his experience. To be CCO, one must know banking, and one must also have done some control work.
 
 > 1 C: "Know banking + know control work"
 
@@ -142,7 +142,7 @@ N045 · One bank did it like this. After twenty-two months the Managing Director
 
 > 1 C: "Moved after 22 months by the MD · RBI told afterwards · Mistakes?" · H: 9 s
 
-N046 · Two, at least. He needed the Board's approval first. And RBI should have known before, not on Monday.
+N046 · Two, at least. He needed the Board's approval first. And RBI should have been told before, not on Monday.
 
 > 1 C: "1. No prior approval of the Board · 2. RBI told after, not before"
 
@@ -150,7 +150,7 @@ N032 · Next, the rank. If the CCO is a junior officer, the general managers wil
 
 > 1 C: "Rank matters"
 
-N033 · So he must be a senior executive, best a General Manager. And not lower than two levels below the Managing Director.
+N033 · So he must be a senior executive, preferably a General Manager. And not lower than two levels below the Managing Director.
 
 > 1 C: "Senior executive, preferably General Manager · not below two levels from the MD & CEO"
 
@@ -218,7 +218,7 @@ N065 · So he has a safe chair. What does he do in it the whole year?
 
 > 1 C: "The CCO's year"
 
-N067 · At least once a year he looks at the whole bank and asks where a rule could be broken. From that he makes a plan, what to check first. The Audit Committee approves this plan, and Zubin's people get a copy.
+N067 · At least once a year he looks at the whole bank and asks where a rule could be broken. From that he makes a plan, what to check first. The Audit Committee approves this plan, and Zubin's internal audit team gets a copy.
 
 > 1 C: "Compliance risk assessment: at least once a year → activity plan → approved by the ACB, shared with Internal Audit"
 
@@ -248,7 +248,7 @@ N076 · No. Then he must meet the Chief General Manager in that quarter.
 
 ## A new letter from RBI
 
-N076a · At the end of twenty twenty-six a new letter came from RBI, and Sunanda read it two times. It is from the twenty-second of December. But it begins to work only on the first of April, twenty twenty-seven.
+N076a · At the end of twenty twenty-six a new letter came from RBI, and Sunanda read it two times. It is from the twenty-second of December. But it takes effect only on the first of April, twenty twenty-seven.
 
 > 1 C: "RBI, 22 December 2026 · in force from 1 April 2027"
 
@@ -264,7 +264,7 @@ N076d · And the prior letter to RBI now gets a fixed timeline. It must go at le
 
 > 1 C: "Intimation: at least 5 working days before · D-SIBs: RBI's prior approval"
 
-N076e · May a bank give the compliance work to a big law firm? The new letter says no, for all three. The firm may help with one special question. The responsibility stays inside the house.
+N076e · May a bank give the compliance work to a big law firm? The new letter says no, for all three. The firm may help with one special question. The responsibility stays with the bank.
 
 > 1 C: "Control functions cannot be outsourced · Experts may assist"
 

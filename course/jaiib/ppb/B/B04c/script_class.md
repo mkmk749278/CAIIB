@@ -1,6 +1,6 @@
 # B04c · "After the Signature" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Third part of B04 (key facts, papers, drawing power again, review, CRILC, accounts, closure)
+- Status: **c1.6 LOCKED (27 Dec 2026)** · 15 of 15 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8 / 8 / 8 / 8 (clarity, flow, exam, keep watching)
 - Syllabus: B3.3–B3.6 (monitoring, terms, process, accounting).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Rohini (furniture maker), Veeranna (has repaid his loan). Case: Panzara Commercial Bank, Sakri: Mayuri, Dilawar, Sushila, Mr Patil.
@@ -72,7 +72,7 @@ N015 · No. We pay you, and we want your bill.
 
 > 1 C: "Pay the dealer · keep the invoice"
 
-N016 · The machine is hers now. Each month she pays the bank the same sum, a part interest and a part loan. That is the equated monthly instalment, E-M-I.
+N016 · The machine is hers now. Each month she pays the bank the same fixed amount, part interest and part of the loan itself. That is the equated monthly instalment, E-M-I.
 
 > 1 C: "EQUATED MONTHLY INSTALMENT (EMI): interest + principal"
 
@@ -124,7 +124,7 @@ N027 · The next check is a different one, and it does not look at the customer,
 
 > 1 C: "LOAN REVIEW MECHANISM (LRM): independent check after sanction · compliance, documents, early warning"
 
-N028 · That is our own check. But RBI also wants to see the big loans. So we add up all that a borrower has from us, his loans, and the guarantees where we promised to pay for him. That sum is our exposure. From five crore on, we report his name every month to RBI's central register for large credits. It is called CRILC.
+N028 · That is our own check. But RBI also wants to see the big loans. So we add up all that a borrower has from us, his loans, and the guarantees where we promised to pay for him. That sum is our exposure. When that exposure is five crore or more, we report his name every month to RBI's central register for large credits. It is called CRILC.
 
 > 1 C: "CRILC (Central Repository of Information on Large Credits): exposure Rs 5 CRORE +, MONTHLY"
 
@@ -154,11 +154,11 @@ N034 · For a healthy loan we may count the interest as income before it has bee
 
 > 1 C: "STANDARD loan: interest on ACCRUAL · bad loan: only on RECEIPT"
 
-N035 · Even for healthy loans we put a little money aside, a provision. Where do we show it? A bank's balance sheet has numbered lists, called Schedules. The loans stay in their own list at the full amount, and the provision stands separately, in Schedule five for other liabilities and provisions.
+N035 · Even for healthy loans we keep a little money aside as a safety buffer, called a provision. Where do we show it? A bank's balance sheet has numbered lists, called Schedules. The loans stay in their own list at the full amount, and the provision stands separately, in Schedule five for other liabilities and provisions.
 
 > 1 C: "Provision on standard assets: SCHEDULE 5 · NOT netted from advances"
 
-N036 · And if a borrower pays late, we take a penal charge. A penal charge is not interest. So in the profit and loss account it cannot stand with the interest.
+N036 · And if a borrower pays late, we take a penal charge. A penal charge is not interest. So in the profit and loss account it has its own place.
 
 > 1 C: "Penal charges, fees: SCHEDULE 14, Other Income"
 
@@ -184,11 +184,11 @@ N041 · No. We return them ourselves, with a no-dues letter. It says that he owe
 
 > 1 C: "Bank returns the originals + NO-OBJECTION letter · no court order"
 
-N042 · Only if we have another open claim against him, we can keep them for it. And then we must tell him so, in writing, with all the details.
+N042 · Only if he still owes us money on another loan can we hold on to those papers. And then we must tell him so, in writing, with all the details.
 
 > 1 C: "Exception: a legitimate lien, with written notice"
 
-N043 · Gowri takes them out of the old safe, the one with the dent in its door. He reads his father's name on the first page, and he says nothing for a while.
+N043 · Gowri takes them out of the old safe, the one with the dent in its door. Veeranna reads his father's name on the first page, and says nothing for a while.
 
 > 1 C: "Papers in the owner's hand"
 

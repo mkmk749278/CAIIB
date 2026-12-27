@@ -134,7 +134,7 @@ N029 · Thirty thousand.
 
 ## For the first house
 
-N030 · In the past there were two extra deductions for people who bought their first house. New loans do not get them any more, but the paper still asks about them.
+N030 · In the past there were two extra deductions for people who bought their first house. New loans do not get them any more, but the exam still asks about them.
 
 > 1 C: "First-time buyers: extra"
 
@@ -204,7 +204,7 @@ N046 · Now we subtract the interest, and say it is four lakh. That is more than
 
 > 1 C: "− 4.00 interest = loss of Rs 1.34 lakh"
 
-N047 · You can set off this loss against your other income, like your salary, by up to two lakh a year, and carry the rest forward for eight years.
+N047 · You can set off this loss against your other income, like your salary, by up to two lakh a year, and carry any leftover loss forward to reduce tax in future years, for up to eight years.
 
 > 1 C: "Loss: up to Rs 2 LAKH against other income · rest: 8 years"
 
@@ -310,7 +310,7 @@ N071 · In Canada it is midnight now. Before we finish, let us check three thing
 
 > 1 C: "Memory 1: not ready in 5 years → limit?" · H: 6 s
 
-N072 · Thirty thousand. Two. When a house is rented out, how many per cent can be deducted for repairs without receipts?
+N072 · Thirty thousand. Two. When a house is rented out, what percentage can be deducted for repairs without receipts?
 
 > 1 C: "Memory 2: let-out: standard deduction?" · H: 5 s
 

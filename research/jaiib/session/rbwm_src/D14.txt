@@ -64,9 +64,9 @@ How large can her loan be? || 8,106.80 × 0.6446 ÷ 0.016446 = ? || 26
 About three lakh seventeen thousand seven hundred rupees. || Rs 3,17,745
 If the interest rate rises, and she pays the same instalment, can she borrow more or less? || Higher rate, same EMI → loan more or less? || 5
 Less. || Less
-That same reverse formula also tells us how much somebody still owes, we simply take n as the number of months left. || OUTSTANDING balance = instalment × (F − 1) ÷ (r × F), with n = months LEFT (asked: 60 of 240 paid)
+That same reverse formula also tells us how much somebody still owes, because the remaining loan is what the leftover instalments pay off; we simply take n as the number of months left. || OUTSTANDING balance = instalment × (F − 1) ÷ (r × F), with n = months LEFT (asked: 60 of 240 paid)
 ## If the rate changes
-Purushottam has a floating rate. That means, the bank may change it during the loan, up or down. What happens if it rises? || Floating rate rises
+Now suppose Purushottam has a floating rate, which means the bank may change the rate up or down during the loan. What happens if it rises? || Floating rate rises
 Then he has a choice. A higher instalment, a longer time, or a bit of both. For the new instalment we use the same formula again. But P is now what he still owes, r is the new rate, and n is only the months that are left. || Borrower's CHOICE: higher EMI · longer TERM · both
 But the time cannot be stretched so far that the instalment does not even cover the interest. Then the debt would grow, and that is not allowed. || NO negative amortisation: EMI must cover the interest
 Now look at one more stage in a home loan: while the house is still being built, the bank pays out only part of the loan. So he pays only the interest on that part. This is called pre-E-M-I interest. || PRE-EMI INTEREST: only interest, on the part paid out
@@ -76,13 +76,13 @@ When he pays only this pre-E-M-I interest, does his debt become smaller? || Pre-
 No. He has not paid back any principal. || No
 ## Karempudi, Naguleru Commercial Bank
 Now some practice. In Karempudi, Sushma of Naguleru Commercial Bank has a loan for a shoemaker. It is one lakh rupees, at ten per cent, for one year. || Case: Naguleru Commercial Bank, Karempudi · Sushma · loan Rs 1 lakh, 10 %, 12 months
-His instalment is eight thousand seven hundred and ninety-two rupees. How much of the first one is interest? || Q1. EMI 8,792 · interest in month 1 = 1,00,000 × 10 % ÷ 12 = ? || 10
+His instalment is eight thousand seven hundred and ninety-two rupees. How much of the first instalment is interest? || Q1. EMI 8,792 · interest in month 1 = 1,00,000 × 10 % ÷ 12 = ? || 10
 Eight hundred and thirty-three rupees. || Rs 833
 And how much of the first instalment is principal? || Q2. 8,792 − 833 = ? || 10
 Seven thousand nine hundred and fifty-nine. || Rs 7,959
 He pays twelve such instalments. How much interest does he pay in the whole year? || Q3. 8,792 × 12 − 1,00,000 = ? || 18
 Five thousand five hundred and four. || Rs 5,504
-And Mr D'Costa Rao, the manager, puts ten per cent into the formula for r. What is wrong with that? || Q4. r = 10 % in the EMI formula → ? || 6
+Finally, the branch manager, Mr D'Costa Rao, puts ten per cent into the formula for r. What is wrong with that? || Q4. r = 10 % in the EMI formula → ? || 6
 That is the rate for a year. He must use the rate for one month. || Rate per month: 10 ÷ 12
 ## Five questions, the way they come in the paper
 Five questions from past papers now. One. What does n stand for in the E-M-I formula? || 1. n = ? || 5

@@ -1,6 +1,6 @@
 # D11 · "Three Small Finance Companies, One Big Layer: NBFC Scale-Based Regulation" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r5, every point fixed · before that: c2 (23 Dec 2026): past-question gaps filled, mind map added · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D11_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8 / 8, fixed; r2: 8 / 7.5 / 8.5 / 8.5, fixed; r3: 9 / 9 / 9 / 9
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r5, every point fixed · before that: c2 (23 Dec 2026): past-question gaps filled, mind map added · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D11_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8 / 8, fixed; r2: 8 / 7.5 / 8.5 / 8.5, fixed; r3: 9 / 9 / 9 / 9 · second listen before recording, 27 Dec 2026, r6: 8.5 / 8.5 / 9.5 / 9, mended
 - 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: D2.1, D2.3 finance companies: scale based regulation, layers, group test, 50-50 test, NOF, limits. Facts with opened sources: `gemini_ABM_SCRIPT_D11_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
@@ -93,7 +93,7 @@ N013 · Others can never live on the ground floor, for example housing finance a
 
 > 1 C: "Never Base: deposit-taking · Housing Finance · Infrastructure Finance · Core Investment | Always Middle: Primary Dealers, Infrastructure Debt Funds"
 
-N013a · Two more that you will always meet on the first floor are the primary dealers, who deal in Government bonds, and the infrastructure debt funds. And two more live downstairs for ever, the holding company that only holds the shares of a bank's group, and the company that takes no public money and has no customers, even if it is above one thousand crore.
+N013a · Two more that you will always meet on the first floor are the primary dealers, who deal in Government bonds, and the infrastructure debt funds. And two more live downstairs for ever. One is the Non-Operative Financial Holding Company, which only holds the shares of a bank's group. The other is the company that takes no public money and has no customers, even if it is above one thousand crore.
 
 > 1 C: "Always Middle: SPD · IDF-NBFC · all deposit takers // Always Base: P2P · AA · NOFHC · Type I (no public funds, no customers)"
 
@@ -177,7 +177,7 @@ N040 · Many old companies started with much less than ten crore. They have time
 
 > 1 C: "Existing ICC / MFI / Factor: ₹10 crore by 31 March 2027, else no registration"
 
-N041 · And RBI wants to know who stands behind the company, beginning with the country of the owners. There is a list of countries that do too little against dirty money. New investors from there must stay below twenty per cent of the votes, all of them together. And at the Board's table, on every floor, at least one director must have worked in a bank or a finance company before.
+N041 · And RBI wants to know who stands behind the company, beginning with the country of the owners. There is an international list, the FATF list, of countries that do too little against dirty money. New investors from there must stay below twenty per cent of the votes, all of them together. And at the Board's table, on every floor, at least one director must have worked in a bank or a finance company before.
 
 > 1 C: "New investors from FATF non-compliant countries: together below 20 % of voting power"
 
@@ -225,7 +225,7 @@ N057 · Capital first. A bank needs nine per cent plus a buffer. A finance compa
 
 > 1 C: "Middle Layer and above: CRAR 15 % · Tier 1 10 %"
 
-N058 · In the Upper Layer, at least nine per cent must be pure share capital and reserves, CET One. And on the ground floor? There RBI only says, do not borrow more than seven times your own money.
+N058 · In the Upper Layer, at least nine per cent must be pure share capital and reserves, CET One. And on the ground floor? There RBI gives only a leverage limit: do not borrow more than seven times your own money.
 
 > 1 C: "Upper Layer: CET1 9 % · Base Layer: leverage not more than 7"
 
@@ -237,7 +237,7 @@ N058b · And a microfinance company, which gives very small loans to poor famili
 
 > 1 C: "NBFC-MFI: at least 60 % of total assets (net of intangible assets) in microfinance loans · old: 75 %"
 
-N058c · When does a loan become bad on the ground floor? For years it could be late for one hundred and eighty days. Since the end of March twenty twenty-six it is ninety days on every floor, the same as in a bank.
+N058c · One more number before the second rule. When does a loan become bad on the ground floor? For years it could be late for one hundred and eighty days. Since the end of March twenty twenty-six it is ninety days on every floor, the same as in a bank.
 
 > 1 C: "NPA in the Base Layer: 180 → 150 (Mar 2024) → 120 (Mar 2025) → more than 90 days (31 March 2026)"
 
@@ -249,13 +249,13 @@ N061 · In the Upper Layer it is tighter. Twenty per cent for one borrower, twen
 
 > 1 C: "Upper: single 20 % (Board: up to 25 %) · group 25 %"
 
-N061a · In the Middle Layer two cases get a little more room. If the loan is for infrastructure, five per cent more for one borrower and ten for a group. And a company that lives only from infrastructure starts higher, thirty and fifty.
+N061a · In the Middle Layer two cases get a little more room. If the loan is for infrastructure, five per cent more for one borrower and ten for a group. And an infrastructure finance company starts even higher, thirty per cent for one borrower and fifty for a group.
 
 > 1 C: "Middle Layer: infra loan +5 / +10 · IFC: 30 % / 50 %"
 
 N061b · Now try a quick sum without options. A normal finance company in the Middle Layer has eight hundred crore of Tier One. How much may it lend to one borrower, and how much if the extra part is for a road project?
 
-> 1 C: "Tier 1 ₹800 crore · one borrower = ? · with infrastructure = ?" · H: 12 s
+> 1 C: "Tier 1 ₹800 crore · one borrower = ? · with infrastructure = ?" · H: 16 s
 
 N061c · A quarter of eight hundred is two hundred crore. With five per cent more it is thirty per cent, so two hundred and forty.
 
@@ -279,7 +279,7 @@ N064 · Twenty-five, and twenty.
 
 ## Kannur, the Chaliyar Group
 
-N066 · Tenzin has understood the house. Have you? By the sea in Kannur, the Chaliyar Group has three finance companies. A loan company with six hundred and forty crore, a factoring company with three hundred and ninety, and an account aggregator with thirty.
+N066 · Tenzin has understood the house. Have you? Let us test all of this on a fresh case. By the sea in Kannur, the Chaliyar Group has three finance companies. A loan company with six hundred and forty crore, a factoring company with three hundred and ninety, and an account aggregator with thirty.
 
 > 1 C: "Chaliyar Group, Kannur: loans ₹640 crore · factoring ₹390 crore · account aggregator ₹30 crore"
 

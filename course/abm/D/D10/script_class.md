@@ -1,6 +1,6 @@
 # D10 · "The Unsigned Letter on the Desk: Whistle-Blowers, the PIDPI Resolution, and Vigil Mechanisms" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c2 (23 Dec 2026): past-question gaps filled, mind map added · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D10_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8 / 8, fixed; r2: 9 / 9 / 9 / 9
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c2 (23 Dec 2026): past-question gaps filled, mind map added · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D10_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8 / 8, fixed; r2: 9 / 9 / 9 / 9 · second listen before recording, 27 Dec 2026, r7: 9 / 9 / 9.5 / 9.5, mended
 - 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: D5.4, D5.5 whistle-blowing: PIDPI, RBI Protected Disclosure Scheme, vigil mechanism, whistle-blower policy. Facts with opened sources: `gemini_ABM_SCRIPT_D10_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
@@ -77,7 +77,7 @@ N024 · No. No name, no action, even with the best proof. This has come up in pa
 
 > 1 C: "Still no action"
 
-N024a · But read the question slowly. Some banks have their own telephone line inside the house, and there you may call without a name. That is the bank's own policy. In the Government's resolution and in RBI's scheme, the name must be there.
+N024a · But read the question slowly. Some banks have their own internal helpline, and there you may call without giving your name. That is the bank's own policy. In the Government's resolution and in RBI's scheme, the name must be there.
 
 > 1 C: "Bank's own internal line: may accept no name · PIDPI and RBI's scheme: name needed"
 
@@ -87,15 +87,15 @@ N025 · So you must give your name. But your boss must not see it.
 
 > 1 C: "Name yes, seen no"
 
-N027 · With a closed envelope. On the outside you write, Complaint under the Public Interest Disclosure. Your own name is not on the outside, and the post office will still accept it.
+N027 · You do it with a closed envelope. On the outside you write, Complaint under the Public Interest Disclosure. Your own name is not on the outside, and the post office will still accept it.
 
 > 1 C: "Closed envelope · to the Secretary, CVC · 'Complaint under the Public Interest Disclosure' · no sender's name outside"
 
-N030 · Your name is inside, at the beginning, at the end, or on a separate page. And in the text you write nothing that shows who you are. Not, I sit next to the manager.
+N030 · Your name is inside, at the beginning, at the end, or on a separate page. And in the text you write nothing that shows who you are. For example, do not write, I sit next to the manager.
 
 > 1 C: "Name and address inside or on a separate sheet · no clue in the text"
 
-N033 · Then you wait. You get no receipt. That is not rude, it protects you. If a letter from the CVC arrived at your branch, everybody would know who has written.
+N033 · Then you wait, and you will not get a receipt. That is not rude, it protects you. If a letter from the CVC arrived at your branch, everybody would know who has written.
 
 > 1 C: "No acknowledgement: to protect you"
 
@@ -179,7 +179,7 @@ N070 · In exceptional cases you may go straight to the chairperson of that comm
 
 > 1 C: "Direct access to the chairperson · disclosed on the website and in the Board's report"
 
-N070a · For listed companies SEBI says the same in its own rules, in Regulation twenty-two. And the finance companies? From the Middle Layer upwards, RBI wants a whistle-blower system for directors and staff.
+N070a · For listed companies SEBI says the same in its own rules, in Regulation twenty-two. And the finance companies, the NBFCs? From the Middle Layer upwards, RBI wants a whistle-blower system for directors and staff.
 
 > 1 C: "Listed: SEBI LODR reg. 22 · NBFC Middle and Upper Layer: RBI"
 

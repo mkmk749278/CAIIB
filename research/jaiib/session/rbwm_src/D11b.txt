@@ -40,7 +40,7 @@ There is one more case with that same thirty-thousand limit: if you take a loan 
 A man takes a loan to repair his roof, and he pays two lakh ten thousand of interest. How much can he deduct? || Repair loan, interest Rs 2.10 lakh → deduction? || 8
 Thirty thousand. || Rs 30,000
 ## For the first house
-In the past there were two extra deductions for people who bought their first house. New loans do not get them any more, but the paper still asks about them. || First-time buyers: extra
+In the past there were two extra deductions for people who bought their first house. New loans do not get them any more, but the exam still asks about them. || First-time buyers: extra
 The first was section eighty double E, now section one hundred and thirty. It gave an extra fifty thousand rupees of interest. || OLD 80EE → NEW 130: extra Rs 50,000 INTEREST
 It was only for loans from the financial year twenty sixteen to seventeen. || Loan sanctioned 1 April 2016 to 31 March 2017
 The loan could be at most thirty-five lakh, and the house at most fifty lakh. || LOAN up to Rs 35 LAKH · HOUSE up to Rs 50 LAKH (asked 7 times)
@@ -58,7 +58,7 @@ Let us calculate one. The rent is four lakh, and the municipal tax is twenty tho
 How much is thirty per cent of three lakh eighty thousand? || 30 % of 3.80 lakh = ? || 13
 One lakh fourteen thousand. So two lakh sixty-six thousand remain. || 3.80 − 1.14 = Rs 2.66 lakh
 Now we subtract the interest, and say it is four lakh. That is more than what remains. So on paper there is a loss of one lakh thirty-four thousand. || − 4.00 interest = loss of Rs 1.34 lakh
-You can set off this loss against your other income, like your salary, by up to two lakh a year, and carry the rest forward for eight years. || Loss: up to Rs 2 LAKH against other income · rest: 8 years
+You can set off this loss against your other income, like your salary, by up to two lakh a year, and carry any leftover loss forward to reduce tax in future years, for up to eight years. || Loss: up to Rs 2 LAKH against other income · rest: 8 years
 Even if the owner is a non-resident who rents out a flat in India, these same deductions apply. || NON-RESIDENT with rent in India: same deductions
 All of this is for houses in which people live. || Only RESIDENTIAL houses
 Three loans. One is for a flat to live in, one is for repairs, and one is for a shop. Which of them gets no home loan deduction? || Own flat · repair · shop → no home loan deduction for? || 6
@@ -86,7 +86,7 @@ Five. To save tax with a joint home loan, you must be a borrower, and what else?
 An owner of the house. || Co-owner
 ## From memory
 In Canada it is midnight now. Before we finish, let us check three things from memory. One. If a house is not complete within five years, what does the limit of two lakh become? || Memory 1: not ready in 5 years → limit? || 6
-Thirty thousand. Two. When a house is rented out, how many per cent can be deducted for repairs without receipts? || Memory 2: let-out: standard deduction? || 5
+Thirty thousand. Two. When a house is rented out, what percentage can be deducted for repairs without receipts? || Memory 2: let-out: standard deduction? || 5
 Thirty per cent. And the last one. For section eighty double E, what was the highest loan, and the highest price of the house? || Memory 3: 80EE: loan · house? || 8
 A loan of thirty-five lakh, and a house of fifty lakh. || Rs 35 lakh · Rs 50 lakh
 So we both save tax, says Karthik from the phone. Then the balcony is mine. No, says Purushottam. || M: centre "D11b: home loan and tax (old regime)" · "Interest 24(b) → 22: 2 lakh" · "Principal 80C → 123" · "Joint owners: each" · "Before completion: 5 parts · late or repair: 30,000" · "80EE → 130: 50,000 · 80EEA → 131: 1.5 lakh" · "Let out: 30 %, all interest"

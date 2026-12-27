@@ -23,14 +23,14 @@ Debit. Many pay one. || Debit
 What took its place? The National Automated Clearing House, NACH. It is one office for the whole country, run by N-P-C-I. || NATIONAL AUTOMATED CLEARING HOUSE (NACH): run by NPCI, one national platform
 It has the same two directions. Wages for eighty people, NACH credit. Instalments from eighty people, NACH debit. || NACH CREDIT · NACH DEBIT
 Companies may use it, banks, and the government as well. || Users: companies · banks · GOVERNMENT
-Since August twenty twenty-one it works on every day, also on Sundays. Before, no salary came on a holiday. || EVERY day since 1 AUGUST 2021
+Since August twenty twenty-one, it works every day, including Sundays. Before that, no salary came on a holiday. || EVERY day since 1 AUGUST 2021
 If the first of August is a Sunday, do the workers get their wages by NACH? || Payday on a Sunday → NACH credit? || 5
 Yes. || Yes, all days
 If a NACH payment fails to reach the receiver, the money must be reversed within one day after the transaction day; after that, the bank pays a hundred rupees a day as compensation. || Not credited → back within T + 1 · then Rs 100 a DAY
 ## The permission
 Now the other direction. Can a finance company simply take the instalment out of my account? || May a company simply take money?
 No. You must have allowed it, once, in writing or in the app. This permission is called a mandate. || MANDATE: the customer's permission for debits
-The mandate takes a short route: the collecting company's bank sends it off, and that bank is called the sponsor bank. || 1. SPONSOR bank (of the company) sends it
+The mandate takes a short route: the collecting company's bank, called the sponsor bank, sends it to N-P-C-I. || 1. SPONSOR bank (of the company) sends it
 N-P-C-I gives it a number, the unique mandate reference number. || 2. NPCI: UNIQUE MANDATE REFERENCE NUMBER (UMRN)
 And the customer's bank looks at it, and says yes or no. || 3. DESTINATION bank (of the customer) accepts or rejects
 Only then can money be taken from the account. || Then the debits begin
@@ -62,7 +62,7 @@ In an app, on the web, or at an agent, with cash if he likes. And he gets a rece
 Above it stands a subsidiary of N-P-C-I, called N-P-C-I Bharat Bill Pay, for bills alone. || Run by NPCI BHARAT BILLPAY LTD (NBBL), subsidiary of NPCI
 It settles the payments between all the banks and billers, and it guarantees that the money arrives. || Central unit: CLEARING and GUARANTEED SETTLEMENT
 Below it are the operating units, banks and others, who bring in the customers and the companies. || OPERATING UNITS (BBPOUs): banks and non-banks
-They no longer need separate permission from RBI, though any operating unit that is not a bank must keep customers' money in a separate account meant only for this. || Banks, payment aggregators: no separate RBI authorisation · non-banks: ESCROW account
+They no longer need separate permission from RBI, though any non-bank operating unit must keep customers' money in a separate dedicated account. || Banks, payment aggregators: no separate RBI authorisation · non-banks: ESCROW account
 He has paid the electricity bill through one bank, and the electricity company has its account with another. Who makes sure that the money gets there? || Two different units: who guarantees settlement? || 7
 The central unit, N-P-C-I Bharat Bill Pay. || NBBL
 ## Which one for what?
@@ -70,7 +70,7 @@ Three long names to keep apart. They become easy if you ask who pays whom. || Wh
 One pays many, or many pay one, again and again. NACH. || Repeated, in bulk → NACH
 Somebody draws cash with a finger instead of a card. AePS. || Finger, village → AePS
 And a bill to a company. The bill payment system. || One bill → BBPS
-A company pays dividends to nine thousand shareholders. A grandmother draws cash at the agent. A student pays the hostel's electricity. Which names? || Dividends to 9,000 · grandmother's cash · electricity bill → which systems? || 14
+A company pays dividends to nine thousand shareholders. A grandmother draws cash at the agent. A student pays the hostel's electricity. Which system fits each one? || Dividends to 9,000 · grandmother's cash · electricity bill → which systems? || 14
 NACH, AePS, and the bill payment system. || NACH · AePS · BBPS
 ## Porumamilla, Sagileru Commercial Bank
 Now some practice. More envelopes, in another place. In Porumamilla, Rajitha looks after the payments of companies, for Sagileru Commercial Bank. || Case: Sagileru Commercial Bank, Porumamilla · Rajitha
@@ -81,7 +81,7 @@ Three hundred rupees. || 3 × Rs 100
 Mr Abraham, the manager, wants to debit a customer's instalments without a mandate, because he knows him well. What does she say? || Q3. Debit without a mandate → ? || 5
 No. Without permission, nothing. || Mandate needed
 And a village agent was ill for four months. What must happen before he works again? || Q4. Agent idle for 4 months → ? || 7
-His papers must be checked again. || Fresh KYC by the acquiring bank
+His K-Y-C papers must be checked again. || Fresh KYC by the acquiring bank
 ## Five questions, the way they come in the paper
 Let us take five questions of the kind that comes in the paper. One. Who runs NACH? || 1. NACH run by? || 5
 N-P-C-I. || NPCI

@@ -33,14 +33,14 @@ A lorry costs twenty-five lakh, its scrap value is one lakh, and its life is eig
 Ten lakh. Twenty-five minus fifteen. || 25 − 15 = Rs 10 lakh
 If there is no scrap value, the book value reaches zero at the end. || No scrap: book value reaches ZERO (10 % a year → 10 years)
 ## The slide
-The second is the written down value method. Here the percentage is the same every year, but it is taken from the value that is left. || 2. WRITTEN DOWN VALUE (WDV): same PERCENTAGE of what is LEFT (asked 28 times)
+The second is the written down value method. Here we do not subtract scrap value first; the percentage stays the same every year, taken from the value that is left. || 2. WRITTEN DOWN VALUE (WDV): same PERCENTAGE of what is LEFT (asked 28 times)
 So the depreciation is high at first, and then it becomes smaller every year. || Amount falls every year · book value falls
-A building is worth forty lakh, and the rate is twenty per cent. In the first year it loses eight lakh, and thirty-two lakh are left. || 40 lakh · 20 % · year 1: − 8 → 32
+A building is worth forty lakh, and the rate is twenty per cent. In the first year it loses eight lakh, and thirty-two lakh is left. || 40 lakh · 20 % · year 1: − 8 → 32
 In the second year it loses twenty per cent of thirty-two lakh. How much is that, and how much is left? || Year 2: 20 % of 32 = ? · left? || 14
 Six lakh forty thousand. And twenty-five lakh sixty thousand are left. || 6.40 · left 25.60 lakh
 In the third year it loses five lakh twelve thousand, and twenty lakh forty-eight thousand are left. || Year 3: − 5.12 → Rs 20.48 lakh
 There is a quicker way on the calculator: if twenty per cent goes each year, eighty per cent stays, so just multiply forty lakh by zero point eight, three times. || QUICK: × 0.8 for each year: 40 × 0.8 × 0.8 × 0.8 = 20.48
-Now you. One lakh rupees, a rate of ten per cent, and three years. What is the written down value? || 1,00,000 × 0.9 × 0.9 × 0.9 = ? || 11
+Now you try that shortcut: one lakh rupees, a rate of ten per cent, and three years. What is the written down value? || 1,00,000 × 0.9 × 0.9 × 0.9 = ? || 11
 Seventy-two thousand nine hundred. || Rs 72,900
 Sixty lakh rupees, a rate of twenty-five per cent, and three years. What is the written down value here? || 60 lakh × 0.75 × 0.75 × 0.75 = ? || 22
 Twenty-five lakh thirty-one thousand, rounded to the nearest thousand. || Rs 25,31,250
@@ -86,7 +86,7 @@ Now use the written down value method on the same press's full cost, without sub
 Nine lakh sixty thousand. || Rs 9.60 lakh
 The owner wants to have twelve lakh for a new press. The sinking fund factor is zero point one. How much must he put in every year? || Q3. 12,00,000 × 0.1 = ? || 8
 One lakh twenty thousand. || Rs 1,20,000
-And Mr Colaco, the manager, says, he can pay for the monthly oil of the machine from the sinking fund. Is that right? || Q4. Monthly running cost from the sinking fund? || 6
+Finally, the branch manager, Mr Colaco, says the owner can pay for the monthly oil of the machine from the sinking fund. Is that right? || Q4. Monthly running cost from the sinking fund? || 6
 No. The fund is only for the new press. || No: only for replacement
 ## Five questions, the way they come in the paper
 Five questions from past papers now. One. In which method is the depreciation the same amount every year? || 1. Same amount every year? || 5

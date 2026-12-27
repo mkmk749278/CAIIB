@@ -1,6 +1,6 @@
 # D05 · Who does what: from the Board to the branch
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c2 (23 Dec 2026): past-question gaps filled, mind map added · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D05_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 8 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c2 (23 Dec 2026): past-question gaps filled, mind map added · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D05_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 8 / 9 / 9, fixed · second listen before recording, 27 Dec 2026, r7: 8.5 / 9 / 9.5 / 9, mended
 - 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: D3.1, D3.2, D3.4, D3.5 organisation of compliance: Board, senior management, Head Office, departments, field, overseas. Facts with opened sources: `gemini_ABM_SCRIPT_D05_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
@@ -57,7 +57,7 @@ N013d · Next, who may sit here? At least fifty-one per cent of the directors mu
 
 > 1 C: "BR Act s. 10A: at least 51 % of directors with special knowledge"
 
-N013e · Some of them must also be strangers to the owners. They are the independent directors. How many? If a chairperson who does no daily work leads the Board, one third. If the boss himself is in that chair, or somebody close to the owners, then half.
+N013e · Some of them must also be strangers to the owners. They are the independent directors. How many? If the chairperson is non-executive, and does no daily work, one third. If an executive chairperson is in that chair, or somebody close to the owners, then half.
 
 > 1 C: "Independent directors (SEBI, listed bank): one third if the chair is non-executive · half if executive, or a promoter"
 
@@ -87,7 +87,7 @@ N013j · In the morning he would say yes to a loan. In the afternoon he would ha
 
 > 1 C: "Nobody audits his own decision"
 
-N013k · It meets at least once in every quarter. Three members must be there, and of those in the room, two out of three must be independent. One of them must really understand accounts.
+N013k · It meets at least once in every quarter. At least three members must be there, and at least two-thirds of those in the room must be independent. One of them must really understand accounts.
 
 > 1 C: "ACB: every quarter · quorum 3 · two thirds of those present independent · one accounts expert"
 
@@ -95,7 +95,7 @@ N013l · SEBI says it for listed companies in its own words. Never more than one
 
 > 1 C: "SEBI: at most 120 days between two audit committee meetings"
 
-N013m · And the Managing Director himself? Can the Board of a private bank choose him, and he starts on Monday? No. RBI must agree first, when he comes, when he is chosen again, and also when he is sent away. In a public sector bank the Government appoints him.
+N013m · And the Managing Director himself? Can the Board of a private bank choose him, and he starts on Monday? No. RBI must approve first, for his appointment, for his reappointment, and also for his removal. In a public sector bank the Government appoints him.
 
 > 1 C: "Private bank's MD & CEO: RBI's prior approval (BR Act s. 35B) · appointment, reappointment, removal"
 
@@ -167,7 +167,7 @@ N034 · B.
 
 > 1 C: "Bonus B"
 
-N034s · Be careful with the date here. From the first of April, twenty twenty-seven, this door closes too. RBI's new letter says the pay of these people must not hang on the bank's profit at all.
+N034s · Be careful with the date here. From the first of April, twenty twenty-seven, this door closes too. RBI's new rule says the pay of these people must not depend on the bank's profit at all.
 
 > 1 C: "From 1 April 2027: pay of control functions not linked to any business area or to the bank's financial performance (RBI, 22 Dec 2026)"
 
@@ -203,7 +203,7 @@ N045 · The one in loan sales. That is where somebody might want her to be quiet
 
 ## And now down to the branch
 
-N050 · We are on the ground floor. How does Sunanda know what happens here? In many banks the branch sends a certificate, we have followed the rules, and here is where we have not. The regional office collects them and sends them to her department.
+N050 · Now the lift reaches the ground floor, the branch. How does Sunanda know what happens here? In many banks the branch sends a compliance certificate. It says which rules were followed, and lists the gaps. The regional office collects them and sends them to her department.
 
 > 1 C: "Branch → regional office → Head Office Compliance Department"
 

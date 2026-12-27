@@ -1,6 +1,6 @@
 # C30 · "Day One to Day Three Hundred Thirty: The Insolvency Process" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C30_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8.5 / 9 / 9.5 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C30_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8.5 / 9 / 9.5 / 9, fixed · second listen before recording, 27 Dec 2026, r7: 8.5 / 8 / 9.5 / 9, mended
 - Syllabus: C8.6 corporate insolvency resolution process: filing, moratorium, CoC, votes, timeline, plan. Facts with opened sources: `gemini_ABM_SCRIPT_C30_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Kayadhu Commercial Bank, Hingoli: Rupali, Umakant; Asna Oil Mills.
@@ -40,7 +40,7 @@ N011 · Second, somebody who sold goods or services and was not paid. For exampl
 
 > 1 C: "Operational creditor (Section 9): unpaid goods or services"
 
-N012 · He cannot go straight. First he sends a demand notice, and the company gets ten days to answer. It can pay, or it can show that there was already a dispute. He must also give his figures to the Information Utility. That is new.
+N012 · He cannot go straight. First he sends a demand notice, and the company gets ten days to answer. It can pay, or it can show that there was already a dispute. He must also give his debt details to the Information Utility, the official record of debts and defaults. That is new.
 
 > 1 C: "1. Demand notice: 10 days to pay or show a dispute · 2. Information to the Information Utility (new) · 3. Then file"
 
@@ -48,7 +48,7 @@ N013 · Third, the company itself. Its members pass a special resolution, and it
 
 > 1 C: "The company itself (Section 10): special resolution"
 
-N014 · But it cannot choose its own professional any more. The tribunal asks the regulator, IBBI, for a name.
+N014 · But it cannot choose its own professional any more. The tribunal asks the regulator, the Insolvency and Bankruptcy Board of India, or IBBI, for a name.
 
 > 1 C: "Company files → professional recommended by IBBI (new)"
 
@@ -108,7 +108,7 @@ N029 · The professional now gives a notice in the newspapers and calls everybod
 
 > 1 C: "Public announcement → claims checked → Committee of Creditors (CoC)"
 
-N029a · This has a clock. The notice must come within three days of his appointment. And the last date to send a claim is the fourteenth day, also counted from his appointment.
+N029a · There are strict time limits for this. The notice must come within three days of his appointment. And the last date to send a claim is the fourteenth day, also counted from his appointment.
 
 
 > 1 S: line from "appointed" to "3 days: notice" to "14 days: last date for claims" [CIRP Regulations, reg. 6]
@@ -182,7 +182,7 @@ N047 · It needs sixty-six, so the plan passes.
 
 > 1 C: "70 % ≥ 66 % → passes"
 
-N048 · Now you. In another company there are three banks. Bank A has fifty crore, Bank B has twenty-five, and Bank C has forty-five.
+N048 · Now you try one. In another company there are three banks. Bank A has fifty crore, Bank B has twenty-five, and Bank C has forty-five.
 
 > 1 C: "A ₹50 crore · B ₹25 crore · C ₹45 crore"
 
@@ -248,7 +248,7 @@ N068 · Ninety more days bring us to twenty-sixth February twenty twenty-seven. 
 
 ## The plan, and the bank that said no
 
-N070 · Now the buyers. A buyer gives a plan: how he will run the mill, and how much he will pay to whom.
+N070 · Now let us look at the buyers. A buyer gives a plan: how he will run the mill, and how much he will pay to whom.
 
 > 1 C: "Resolution plan"
 
@@ -371,9 +371,9 @@ N099 · Twenty per cent of fifty-five is eleven crore rupees. That is more than 
 
 ## Closing recall
 
-N113 · Now from memory. What are the three voting numbers, and what is each for? What are the three numbers of days? When does the window for taking the case back close? And what is the minimum for a bank that voted no?
+N113 · Now from memory. What are the three voting numbers, and what is each for? What are the three time limits in days? When does the window for taking the case back close? And what is the minimum for a bank that voted no?
 
-> 1 C: "1. Three voting numbers? · 2. Three numbers of days? · 3. Withdrawal: until when? · 4. The bank that voted no?" · H: 25 s
+> 1 C: "1. Three voting numbers? · 2. Three numbers of days? · 3. Withdrawal: until when? · 4. The bank that voted no?" · H: 30 s
 
 N113a · Fifty-one for ordinary matters, sixty-six for big ones, ninety to withdraw. One hundred eighty days, ninety more, and never beyond three hundred thirty. The window closes with the first invitation for plans. And the bank that said no gets at least the lower of the two amounts.
 > 1 C: "51 / 66 / 90 · 180 + 90, limit 330 · before the first invitation · the lower amount"

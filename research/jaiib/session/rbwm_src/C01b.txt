@@ -11,7 +11,7 @@ Chethan of Bhadra Bank has written a list on a paper napkin, and a drop of tea h
 What did you find? Same tea, same price, and still nineteen in the queue. || Homework: what else is different?
 You may have three or four. Together we shall find all seven. || Seven things
 ## The first four
-The first P is the product. What do you get here? The tea. And if you like, with ginger in it. || 1. PRODUCT: what is offered
+In marketing, these seven things are called the seven Ps. The first P is the product. What do you get here? The tea. And if you like, with ginger in it. || 1. PRODUCT: what is offered
 What does it cost? Price. || 2. PRICE
 Where do I get it? Right beside the bus stop. Place. || 3. PLACE: where and how one gets it
 And how do I hear of it? Govinda shouts. Promotion. || 4. PROMOTION: how people hear of it
@@ -19,7 +19,7 @@ Four words, all with P. For soap and biscuits they are enough. || The 4 Ps: PROD
 Promotion, place, people, price. Which one does not belong to the first four Ps? || Promotion · place · people · price → not one of the 4? || 7
 People. That comes in a moment. || People
 ## In the bank
-Now let us apply this to a bank. The product is the account, the loan, and the card, with all their features. And the policies that we sell for others. || PRODUCT: deposits, loans, cards, third-party insurance and funds
+Now let us apply this to a bank. The product is the account, the loan, and the card, with all their features. And the insurance policies we sell for other companies. || PRODUCT: deposits, loans, cards, third-party insurance and funds
 Inside each product there is a core, the thing that people really come for. In a savings account it is that the money is safe. The passbook and the card are built around it. || CORE of a savings account: money kept safe
 Now a question from a past exam. A cake of soap, with paper, plastic and print around it. What is the core product? || Soap · paper · plastic · printed cover → core product? || 6
 The soap itself. The rest is only a wrapping. || CORE PRODUCT: the soap itself
@@ -45,10 +45,10 @@ Why does it matter? Because the service itself is invisible. The customer wants 
 So four and three, that is seven. || 4 + 3 = 7 Ps: PEOPLE · PROCESS · PHYSICAL EVIDENCE added
 A loan takes nineteen days because the file passes through six hands. Which P has a problem? || 19 days, six hands → which P? || 5
 Process. || Process
-And the ceiling of the branch is dripping, on the customers. Which P is that? || Dripping ceiling → which P? || 5
+And what if the ceiling of the branch is leaking right onto the customers? Which P is that? || Dripping ceiling → which P? || 5
 Physical evidence. || Physical evidence
 Which of the seven matters most, when somebody stands in front of you? The people. || Most emphasised in delivery: PEOPLE
-In the options you will meet strange Ps, such as presence, priority, participants. They do not belong here. || NOT among the 7: Presence · Priority · Participants
+In exam questions, you will often see strange Ps in the options, such as presence, priority, and participants. They do not belong here. || NOT among the 7: Presence · Priority · Participants
 ## Why a service is different
 Why does a service need these three more? Because a service has some traits that a cake of soap does not have. || Five traits of a service
 The first trait. Soap you can pick up and smell in the shop. A service, good advice for example, you cannot touch. We say, it is intangible. || 1. INTANGIBLE: no physical form
@@ -62,7 +62,7 @@ No. It is perishable. || Perishability
 Now let us go back to one P that needs a closer look, the price. How does a bank arrive at the price of a loan? Shakuntala counts milk, sugar and gas. || How is a price made?
 The bank counts what its own funds cost, then its staff and other running costs, and then the risk that somebody does not pay back. || COST OF FUNDS + OPERATING COST + RISK
 Then it looks at what other banks are charging. || + COMPETITORS
-And whether people run away if the price goes up. || + how SENSITIVE the customer is
+The bank also checks whether customers will leave if the price goes up. || + how SENSITIVE the customer is
 And which of these decides most? In a past exam the answer was the risk, on the advice of the bank's risk management team. || Main driver (asked): RISK PROFILING, advised by the RISK MANAGEMENT team
 A customer who has five products with the same bank may get a better price. This is relationship pricing. || RELATIONSHIP PRICING: better price for the whole relationship
 And whatever it costs, it must be stated openly. || TRANSPARENT: rates and charges shown openly
@@ -91,9 +91,9 @@ Five. Is presence one of the seven? || 5. "Presence" one of the 7? || 5
 No. || No
 ## From memory
 The napkin has dried. Before we finish, let us check three things from memory. One. The first four Ps? || Memory 1: the 4 Ps? || 9
-Product, price, place, promotion. Two. What does it mean that a service is inseparable? || Memory 2: inseparable? || 7
+Product, price, place, promotion. Two. What do we mean when we say a service is inseparable? || Memory 2: inseparable? || 7
 It is made and used at the same moment. And the last one. Which P has lost its walls? || Memory 3: P without walls? || 5
 Place. || Place
-Yes, seven things. But Chethan has added an eighth, quite small, at the bottom. She laughs. || M: centre "C01b: the seven Ps" · "Product (core), price (interest, fees), place (no walls), promotion" · "People, process, physical evidence" · "Service: intangible, inseparable, variable, perishable, trust" · "Price: cost, work, risk, others" · "Not: presence, priority"
+Yes, seven things. But Chethan has added an eighth note, quite small, at the bottom. Shakuntala laughs. || M: centre "C01b: the seven Ps" · "Product (core), price (interest, fees), place (no walls), promotion" · "People, process, physical evidence" · "Service: intangible, inseparable, variable, perishable, trust" · "Price: cost, work, risk, others" · "Not: presence, priority"
 And how does our own branch look? Is there a ramp at the door, and how big must the notice board be? || Homework: our own branch: a ramp? how big is the notice board?
 Govinda, by the way, has bought a sponge this morning. || Next: the branch

@@ -48,7 +48,7 @@ Govinda has tea, and wants to get rid of it. That is selling. It begins with the
 
 Shakuntala looks at who stands in front of her, and then she makes the tea. That is marketing. It begins with the customer's need.
 
-And she makes a profit from it, that is part of marketing too: finding what people need, satisfying it, and earning a profit.
+And she makes a profit from it. That is part of marketing too: finding what people need, satisfying it, and earning a profit.
 
 Marketing is not just advertising, and it is not simply cutting costs either.
 
@@ -138,11 +138,11 @@ Positioning.
 
 The third stage, implementation, is about people and their skills, how they work together by one plan, who decides, what is rewarded, and the culture of the bank.
 
-And the fourth stage, control, you know already. A branch compares its new accounts with its target. Which of the four stages is that? (pause 5 seconds)
+And in the fourth stage, the bank checks whether its plan worked. Now suppose a branch compares its new accounts with its target. Which of the four stages is that? (pause 5 seconds)
 
 Control.
 
-If you want to sell more, there are four ways. The first is more of the same product to the same customers. That is market penetration.
+Now, when a bank wants to grow its sales, there are four ways. The first is selling more of the same product to the same customers. That is market penetration.
 
 The second is a new product for the same customers. That is product development.
 
@@ -150,13 +150,13 @@ The third is the same product for new customers. That is market development.
 
 And the fourth is a new product for new customers, the boldest one. That is diversification.
 
-In a case from the paper, a bank wants to sell its credit cards to more people than now, to groups that have none yet.
+In a case from the paper, a bank wants to sell its credit cards to more people, reaching groups that have none yet.
 
 It has the card already, and only the people are new. Which of the four ways is it? (pause 7 seconds)
 
 Market development.
 
-The textbook also gives a nine-letter marketing checklist spelled P-R-O-P-A-G-A-T-E, propagate. P, R and O stand for product, risk, and opportunity.
+Before we practise, note one nine-letter marketing checklist from the textbook, spelled P-R-O-P-A-G-A-T-E, propagate. P, R and O stand for product, risk, and opportunity.
 
 Then come people, appetite and geography. And the last three are attributes, training and education.
 

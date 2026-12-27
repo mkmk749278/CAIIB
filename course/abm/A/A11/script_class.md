@@ -1,6 +1,6 @@
 # A11 · "Ten Loans in a Row, or Three Outages a Day? Binomial and Poisson Distributions" · CLASS EDITION (r2, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A11_r1.md`), corrected by Claude; every sum checked · blind listening r1: 7 / 8 / 9 / 8.5, fixed; r2: 9 / 8.5 / 9 / 8.5 · second listen before recording, 27 Dec 2026, r9: 7 / 8 / 9.5 / 8.5, mended, heard again
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A11_r1.md`), corrected by Claude; every sum checked · blind listening r1: 7 / 8 / 9 / 8.5, fixed; r2: 9 / 8.5 / 9 / 8.5 · second listen before recording, 27 Dec 2026, r9: 7 / 8 / 9.5 / 8.5, mended, heard again · 27 Dec 2026, r10: 8 / 8 / 9 / 9, mended
 - Syllabus: A6.6 and A6.7. Facts with opened sources: `gemini_ABM_SCRIPT_A11_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Mahakoshal Bank, Jabalpur: Sudhakar, Nidhi, Arjun.
@@ -370,12 +370,12 @@ N087a · Before we wrap up Poisson, watch out for one unusual past-paper twist w
 
 > 1 B: "λ = 100 · P(X = 100) = ?" · 2 N: "100! → calculator error"
 
-N087b · When the count asked equals a large average lambda, use a quick exam shortcut: one divided by the square root of two times pi times lambda.
+N087b · When the count asked equals a large average lambda, the bell curve gives a quick exam shortcut: one divided by the square root of two times pi times lambda.
 
 
 > 1 C: "large λ: P(X = λ) ≈ 1 ÷ √(2 × π × λ)"
 
-N087c · Two times three point one four one six, times a hundred, is six hundred and twenty-eight point three two. Its square root is twenty-five point zero seven. One divided by that is about zero point zero four.
+N087c · Take pi as three point one four one six. Two times pi, times a hundred, is six hundred and twenty-eight point three two. Its square root is twenty-five point zero seven. One divided by that is about zero point zero four.
 
 
 > 1 B: "2 × 3.1416 × 100 = 628.32 → √ = 25.07 → 1 ÷ 25.07 = 0.0399"
@@ -385,7 +385,7 @@ N087d · So even the most likely number has only a four per cent chance. In the 
 
 > 1 N: "past option: 0.0398 · choose the nearest"
 
-N087e · And how far can the crowd go on a normal day? For a large lambda, you can also approximate the spread with the bell curve, which we will study in full next class. The standard deviation is the square root of lambda, which is ten, and under the bell curve ninety-five per cent of days lie within roughly two standard deviations — one point nine six times ten, or about twenty visitors on either side — from around eighty to one hundred twenty visitors.
+N087e · And how far can the crowd swing on a normal day? For a large lambda, we can also estimate the spread with the bell curve, which we will study in full next class. The standard deviation is the square root of lambda, which is ten, and under the bell curve ninety-five per cent of days lie within roughly two standard deviations — one point nine six times ten, or about twenty visitors on either side — from around eighty to one hundred twenty visitors.
 
 > 1 B: "95 % range for large λ: λ ± 1.96 × √λ = 100 ± 19.6 → 80.4 to 119.6"
 
@@ -395,7 +395,7 @@ N088 · Past exams also ask how the Binomial and Poisson curves are shaped, star
 
 > 1 C: "Shape Card: Binomial vs Poisson Skewness & Kurtosis"
 
-N089 · For a Binomial distribution, skewness is q minus p divided by the square root of n p q — so whenever p equals zero point five, skewness is zero and the curve is perfectly symmetrical. Its kurtosis, written beta-two, starts from the bell-curve benchmark of three and adds a fraction: one minus six p q on top, divided by n p q at the bottom.
+N089 · For a Binomial distribution, skewness is q minus p divided by the square root of n p q — so whenever p equals zero point five, skewness is zero and the curve is perfectly symmetrical. Its kurtosis, written beta-two, is three plus a fraction: one minus six p q on top, and n p q at the bottom.
 
 > 1 B: "Binomial: Skewness = (q − p) ÷ √(npq) | Kurtosis β₂ = 3 + (1 − 6pq) ÷ (npq)"
 
@@ -457,7 +457,7 @@ N102 · It decreases: Poisson skewness is one divided by the square root of lamb
 
 N103 · Let us finish with five fast exam-style questions. Question one: in which distribution is Variance strictly smaller than the Mean, and in which distribution does Variance equal the Mean?
 
-> 1 B: "Exam Round Q1: Var < Mean vs Var = Mean" · H: 5 s
+> 1 B: "Exam Round Q1: Var < Mean vs Var = Mean" · H: 8 s
 
 N104 · Variance is strictly smaller than Mean in the Binomial distribution, and Variance equals Mean in the Poisson distribution.
 
@@ -465,7 +465,7 @@ N104 · Variance is strictly smaller than Mean in the Binomial distribution, and
 
 N105 · Question two: in the Poisson probability formula, what does the letter e represent, and what is its approximate numerical value?
 
-> 1 B: "Exam Round Q2: Meaning & value of e" · H: 5 s
+> 1 B: "Exam Round Q2: Meaning & value of e" · H: 8 s
 
 N106 · It is a mathematical constant approximately equal to two point seven one eight—never an error term.
 
@@ -505,7 +505,7 @@ N114 · Binomial needs fixed n independent yes-or-no trials with Variance smalle
 
 > 1 M: centre "Binomial and Poisson" · "Binomial BINS Conditions: Binary two outcomes; Independent trials; Fixed count n; Same probability p, q=1-p" · "Binomial Probability: P(r) = nCr pʳ qⁿ⁻ʳ; At least one = 1 - P(0); At most one includes P(0) (trap)" · "Binomial Spread and Mode: Mean = np, Variance = npq; Variance always below mean; Reverse q = Variance / Mean; Mode m=(n+1)p, integer bimodal (trap)" · "Poisson Distribution: Rare events in fixed window; Mean = Variance = lambda; SD = root(lambda), e = 2.718; P(x) = e to the power -lambda lambdaˣ / x!" · "Poisson Scaling and Bridge: Scale lambda before computing probability; Large n, small p: lambda = np; Recurrence: P(x) = P(x-1) lambda/x" · "Skewness and Kurtosis: Binomial skew = (q-p)/root(npq); Binomial kurtosis = 3 + (1-6pq)/npq; Poisson skew = 1/root(lambda); Poisson kurtosis = 3 + 1/lambda"
 
-N115 · Watch two slips: picking four point five as the Binomial mode for eight trials at half probability, and forgetting P of zero inside an at-most Poisson sum.
+N115 · Watch two common slips: picking four point five as the Binomial mode when n is eight and p is zero point five, and forgetting P of zero inside an at-most Poisson sum.
 
 > 1 C: "Near-miss watch: Floor non-integer mode (4.5 → 4) | Always include P(0)"
 

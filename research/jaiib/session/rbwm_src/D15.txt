@@ -24,7 +24,7 @@ We divide the net yearly rent by this rate, that means multiplying by one hundre
 What is the value of the shop? || 3,00,000 ÷ 0.06 = ? || 16
 Fifty lakh. || Rs 50 lakh
 We can also ask the other way round. How much rent do I get each year, as a percentage of the price? This is the gross rental yield. || GROSS RENTAL YIELD = yearly rent ÷ price × 100
-A plot costs forty-five lakh, and the house on it thirty-five lakh. The rent is forty-eight thousand rupees a month. || Plot 45 + building 35 = 80 lakh · rent Rs 48,000 a month
+A plot costs forty-five lakh, and the house on it costs thirty-five lakh. The rent is forty-eight thousand rupees a month. || Plot 45 + building 35 = 80 lakh · rent Rs 48,000 a month
 For a whole year, the rent is five lakh seventy-six thousand. Adding the plot and the house gives eighty lakh in all, so what is the gross rental yield on eighty lakh? || 5,76,000 ÷ 80,00,000 = ? || 18
 Seven point two per cent. || 7.2 %
 If the owner wanted nine per cent, this house does not give him enough. || Wanted 9 % → too little
@@ -68,7 +68,7 @@ For the mall. Forty crore is still below the limit. || The MALL (Rs 50 crore or 
 ## What a buyer should see
 The bank is protected now. But who protects a buyer like Purushottam from a pretty brochure? The real estate law, RERA, the Real Estate Regulation and Development Act. || For the BUYER
 The builder must show him the approved plans, and the dates when each stage will be ready. || RERA: builder shows sanctioned plans, stages, dates
-And every three months the builder must update the web page of the authority. How many flats are sold, and how far is the building? || Web page of the authority, updated every QUARTER
+And every three months the builder must update the authority's web page, showing how many flats are sold and how far the construction has progressed. || Web page of the authority, updated every QUARTER
 Before we practise, two quick exam facts from abroad. The textbook compares our protection for home buyers with two foreign rules. In England and Wales, a seller once had to prepare a folder with all the papers of the house, called the home information pack. || HOME INFORMATION PACK (HIP): England and Wales, seller's papers, stopped in 2010
 And in the United States, the Consumer Financial Protection Bureau supervises the people who arrange home loans. || USA: CONSUMER FINANCIAL PROTECTION BUREAU (CFPB) regulates mortgage brokers
 In which country did sellers need a home information pack? || Home Information Pack: which country? || 5
@@ -81,7 +81,7 @@ In the second report, the valuer is the brother of the seller. What should she d
 She must ask an independent valuer. || Not independent: another valuer
 A deep plot has two belts of five hundred square feet each. At the front, one square foot costs six thousand rupees. What is the plot worth? || Q3. 2 belts of 500 sq ft, front Rs 6,000 → ? || 22
 Fifty lakh. Thirty lakh for the first belt, and twenty lakh for the second. || 30 lakh + 20 lakh
-And Mrs Rego Pinto, the manager, says, land loses two per cent of its value every year. Is that right? || Q4. Land loses 2 % a year? || 5
+Finally, the branch manager, Mrs Rego Pinto, says land loses two per cent of its value every year. Is that right? || Q4. Land loses 2 % a year? || 5
 No. Only a building loses value with age. || No: land does not depreciate
 ## Five questions, the way they come in the paper
 Let us take five questions of the kind that comes in the paper. One. What are the three methods of valuing a property? || 1. Three methods? || 9

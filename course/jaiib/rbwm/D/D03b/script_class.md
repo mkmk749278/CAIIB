@@ -254,7 +254,7 @@ N057 · Do not mix it up with a real estate fund. The trust owns the buildings i
 
 > 1 C: "REIT: owns buildings, pays out rent · REAL ESTATE FUND: buys shares of property companies"
 
-N058 · Even small investors can join, with little money.
+N058 · Unlike buying a whole building, even small investors can join with a modest amount.
 
 > 1 C: "For SMALL investors, too (asked)"
 
@@ -262,7 +262,7 @@ N059 · It is regulated by SEBI, not by RBI.
 
 > 1 C: "Regulator: SEBI"
 
-N060 · Such a trust needs at least two hundred investors, and it must collect at least fifty crore rupees. And at least eighty per cent of its money must be in finished buildings that earn rent.
+N060 · To qualify, such a trust needs at least two hundred investors, and it must collect at least fifty crore rupees. Also, at least eighty per cent of its money must be in finished buildings that earn rent.
 
 > 1 C: "At least 200 investors · Rs 50 CRORE · 80 % in completed, rent-earning property"
 
@@ -372,7 +372,7 @@ N085 · The entry load.
 
 > 1 C: "Entry load"
 
-N086 · Shalini has filled in the form, for the fifth of each month. Then she takes back one ten-rupee note, for a balloon.
+N086 · Shalini has filled in her S-I-P form, for the fifth of each month. Then she takes back one ten-rupee note, for a balloon.
 
 > 1 M: centre "D03b: mutual funds" · "One pot, spread risk, no guarantee" · "NAV = (assets − debts) ÷ units" · "Open: any day · close-ended: exchange · interval" · "Equity, debt, hybrid, money market, sector, index, ELSS 3 years" · "SIP in, SWP out" · "REIT: SEBI, rent"
 

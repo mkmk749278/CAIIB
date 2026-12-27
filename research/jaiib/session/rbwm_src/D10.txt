@@ -35,7 +35,7 @@ A father wants to open a joint demat account with his son of eleven. Can he? || 
 No. The account must be in the son's name alone, and the father operates it as guardian. || No: son alone, father operates
 ## Managing portfolios
 Now somebody has many shares, and no time to look after them. He wants the bank to do it for him. That is portfolio management. The bank itself may not do it, only a company of its group. || PORTFOLIO MANAGEMENT: only a GROUP company, with RBI approval
-Three small rules are asked. First, the money must be taken for at least one year. || Money for at least 1 YEAR
+Three small rules often come up in the exam. First, the money must be taken for at least one year. || Money for at least 1 YEAR
 Second, it may not be lent out in the call money market, where banks borrow from each other for a day. || NOT into call money, not lent to companies
 And third, if a client's money lies unused, it counts as a borrowing of the bank. So the bank must keep a cash reserve with RBI on it. || Unused client money = borrowing → CRR and SLR
 ## Selling a bill
@@ -47,7 +47,7 @@ The buyer, who has to pay, is the debtor. And the third is the factor. || DEBTOR
 But what if the buyer does not pay? In factoring with recourse, the factor takes the money back from Sudeep. || WITH RECOURSE: buyer fails → SELLER pays back
 In factoring without recourse, the factor bears the loss. || WITHOUT RECOURSE: the FACTOR bears it
 And in limited recourse, the two share it as they have agreed. || LIMITED RECOURSE: in between
-A past exam question offered factoring with collateral security. There is no such type. || NOT a type: "with collateral security" (asked)
+A past exam question listed factoring with collateral security as one of the options. There is no such type. || NOT a type: "with collateral security" (asked)
 For a bank, factoring counts as a loan. But a loan to whom? || Counts as a LOAN of the bank
 With recourse, it is a loan to the seller. Without recourse, it is a loan to the buyer. || Exposure: with recourse → SELLER · without → BUYER
 Each sale of bills is registered with CERSAI, the central registry, so that nobody sells the same bills twice. || Registered with CERSAI
@@ -62,11 +62,11 @@ The first is leasing. The bank buys a machine, and a company uses it and pays fo
 The second is work for the Government. The bank sells government bonds to the public. || Retail sale of GOVERNMENT SECURITIES
 It also collects taxes and pays pensions. RBI appoints it as an agency bank for that, and pays it a commission. || GOVERNMENT BUSINESS as AGENCY BANK of RBI: commission
 The bank must send its claim for this commission to RBI within sixty days after the end of the quarter. || Claim within 60 DAYS after the quarter (old: 90)
-If it has claimed too much, it pays penal interest, two per cent above the Bank Rate. || Wrong claim: BANK RATE + 2 %
+If it has claimed too much, it pays penal interest, two per cent above RBI's Bank Rate. || Wrong claim: BANK RATE + 2 %
 The third is a pension fund, but only through a subsidiary. For that its net worth must be at least five hundred crore, not a thousand crore as in insurance. It must have made a profit for three years, and its net bad loans may be at most three per cent. || PENSION FUND through a subsidiary: net worth Rs 500 CRORE · net NPA at most 3 %
-And the fourth is gold. A bank can take it as a deposit. The Gold Monetisation Scheme began in twenty fifteen, to use the gold that lies idle in cupboards, and to import less. || GOLD MONETISATION SCHEME, 2015: use idle household gold, fewer imports
+And the fourth para-banking service is gold deposits. A bank can take gold as a deposit. The Gold Monetisation Scheme began in twenty fifteen, to use the gold that lies idle in cupboards, and to import less. || GOLD MONETISATION SCHEME, 2015: use idle household gold, fewer imports
 The medium-term and long-term gold deposits ended in March twenty twenty-five. A bank may still offer the short-term gold deposits of up to three years. || Medium and long term: ENDED 26 March 2025 · short term (1 to 3 years): bank's choice
-One word is left for all of them. Banks, mutual funds and insurers all stand between savers and borrowers. They are called financial intermediaries. || FINANCIAL INTERMEDIARIES: banks, NBFCs, mutual funds, insurers, pension funds
+Before we practise, there is one umbrella term to remember. Banks, mutual funds, and insurers all stand between savers and borrowers. They are called financial intermediaries. || FINANCIAL INTERMEDIARIES: banks, NBFCs, mutual funds, insurers, pension funds
 RBI and SEBI are not intermediaries. They are regulators. || NOT intermediaries: RBI, SEBI, IRDAI (regulators)
 An insurance company, a bank, a mutual fund, IRDAI. Which one is not a financial intermediary? || Insurer · bank · mutual fund · IRDAI → not an intermediary? || 6
 IRDAI. It watches over the insurers. || IRDAI (regulator)

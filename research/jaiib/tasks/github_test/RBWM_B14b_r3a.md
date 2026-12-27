@@ -64,7 +64,7 @@ It has the same two directions. Wages for eighty people, NACH credit. Instalment
 
 Companies may use it, banks, and the government as well.
 
-Since August twenty twenty-one it works on every day, also on Sundays. Before, no salary came on a holiday.
+Since August twenty twenty-one, it works every day, including Sundays. Before that, no salary came on a holiday.
 
 If the first of August is a Sunday, do the workers get their wages by NACH? (pause 5 seconds)
 
@@ -76,7 +76,7 @@ Now the other direction. Can a finance company simply take the instalment out of
 
 No. You must have allowed it, once, in writing or in the app. This permission is called a mandate.
 
-The mandate takes a short route: the collecting company's bank sends it off, and that bank is called the sponsor bank.
+The mandate takes a short route: the collecting company's bank, called the sponsor bank, sends it to N-P-C-I.
 
 N-P-C-I gives it a number, the unique mandate reference number.
 
@@ -134,7 +134,7 @@ It settles the payments between all the banks and billers, and it guarantees tha
 
 Below it are the operating units, banks and others, who bring in the customers and the companies.
 
-They no longer need separate permission from RBI, though any operating unit that is not a bank must keep customers' money in a separate account meant only for this.
+They no longer need separate permission from RBI, though any non-bank operating unit must keep customers' money in a separate dedicated account.
 
 He has paid the electricity bill through one bank, and the electricity company has its account with another. Who makes sure that the money gets there? (pause 7 seconds)
 
@@ -148,7 +148,7 @@ Somebody draws cash with a finger instead of a card. AePS.
 
 And a bill to a company. The bill payment system.
 
-A company pays dividends to nine thousand shareholders. A grandmother draws cash at the agent. A student pays the hostel's electricity. Which names? (pause 14 seconds)
+A company pays dividends to nine thousand shareholders. A grandmother draws cash at the agent. A student pays the hostel's electricity. Which system fits each one? (pause 14 seconds)
 
 NACH, AePS, and the bill payment system.
 
@@ -168,7 +168,7 @@ No. Without permission, nothing.
 
 And a village agent was ill for four months. What must happen before he works again? (pause 7 seconds)
 
-His papers must be checked again.
+His K-Y-C papers must be checked again.
 
 Let us take five questions of the kind that comes in the paper. One. Who runs NACH? (pause 5 seconds)
 

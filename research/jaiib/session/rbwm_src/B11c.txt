@@ -27,8 +27,8 @@ May the bank let it through and take a fee for it? Only if she has agreed to tha
 In the app there must be a switch for it, on or off. || Switch in the app: ON / OFF
 And the bank may not raise the limit by itself either, however kind it wants to be. || Raising the LIMIT: only with consent
 Interest and fees, by the way, do not count when we ask if she is over the limit. || Interest and fees do not count for the limit
-And every charge must be disclosed on the first day, later, the bank cannot add a new fee without her consent. || NO CHARGE that was not told at the start and agreed
-There is one exception, taxes of the government. || Exception: government TAXES
+And every charge must be disclosed on the first day. Later, the bank cannot add a new fee without her consent. || NO CHARGE that was not told at the start and agreed
+There is just one exception: government taxes. || Exception: government TAXES
 Which fee can the bank waive, if it likes? The yearly fee. || Can be WAIVED: joining and YEARLY fee
 Many banks waive it if you spend enough in a year or are a valued customer, though no bank can waive the government tax. || e.g. for high spending, premium customers · TAX (GST) ✗ cannot be waived
 Vasanthi spends fifty-nine thousand five hundred. Then interest of nine hundred is added. Is she over her limit of sixty thousand, so that the bank may charge her for it? || 59,500 + 900 interest, limit 60,000 → over-limit fee? || 8
@@ -43,7 +43,7 @@ The seven working days of a customer ended on the tenth. He owes nothing. His ca
 Two thousand rupees. Four days, and here every day of the calendar counts, also a Sunday. || 4 × Rs 500 = Rs 2,000 (calendar days)
 ## The strict brother
 Now let us look at three special types of cards. At noon an old gentleman takes out a card that looks like all the others, but mine is strict, he says. || A strict card
-It is a charge card, so each month he must pay the full bill, there is no minimum-due option, and nothing can be carried over. || CHARGE CARD: FULL payment on the due date · NO minimum · NO carry-over
+It is a charge card, so each month he must pay the full bill. There is no minimum-due option, and nothing can be carried over. || CHARGE CARD: FULL payment on the due date · NO minimum · NO carry-over
 So there is no interest either. If he is late, he pays a late fee. || No revolving interest · late: LATE FEE
 Usually it has no fixed limit printed on it. || Usually no pre-set limit
 Diners Club was one, you remember. Firms like such cards for their travelling staff. || First: DINERS CLUB, 1950 · personal and CORPORATE charge cards
@@ -51,13 +51,13 @@ The rules for selling and closing are the same as for credit cards. || Same RBI 
 A bill of thirty thousand. With a credit card, somebody pays two thousand, and that is allowed. With a charge card? || Bill Rs 30,000: pays Rs 2,000 with a charge card → allowed? || 6
 No. He must pay all thirty thousand. || Full amount
 ## A card without plastic
-Vasanthi shows her father something. In her app there is a virtual card, a card with no plastic. It has a number, a date, and a secret code, but no plastic. || VIRTUAL CARD: number, expiry date, CVV, NO plastic
+Vasanthi shows her father something. In her app there is a virtual card, which exists only on the screen. It has a number, a date, and a secret code, but no plastic. || VIRTUAL CARD: number, expiry date, CVV, NO plastic
 It is only for buying on the internet. She can say, only for eight hundred rupees, and only today. || For ONLINE use · own limit · short life, even one use only
 If a thief gets the number tomorrow, it is worth nothing. || Safer: can be blocked at once
-Can she hold it to the machine in Imran's shop? || Virtual card at a shop's machine? || 5
+Can she hold it to the card machine in Imran's shop? || Virtual card at a shop's machine? || 5
 No, that is not what it is for. It is for the internet. || Online / card-not-present
 ## A card with a safety net
-At two o'clock, Sanjana walks in, she is nineteen, with no income and no credit history, so no bank will give her a regular card. || Sanjana, 19: no income, no history
+At two o'clock, Sanjana walks in. She is nineteen, with no income and no credit history, so no bank will give her a regular card. || Sanjana, 19: no income, no history
 But she has forty thousand in a fixed deposit, from her grandmother. Then there is a way. || Fixed deposit Rs 40,000
 A card against the deposit. We put our mark on it, a lien, and give her a limit of seventy-five to ninety per cent. || CARD AGAINST A FIXED DEPOSIT: LIEN on the deposit · limit 75 to 90 %
 Now it is a secured card. If she does not pay, we have the deposit. || SECURED credit card

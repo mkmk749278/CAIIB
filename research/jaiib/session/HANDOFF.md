@@ -3,10 +3,8 @@
 Read this first, then `research/jaiib/STATUS.md` (long history), `tasks/SCRIPT_RULES.md`, `tasks/BEFORE_AFTER.md`, PLAYBOOK §4c. The truth about a class is the Status line of its `script_class.md`.
 
 ## Where we are
-- **PPB: 144 of 147 locked.** Left: B01c (needs r6b), B04c (r5a passed at 9 / 9 / 9 / 9, needs r5b), D04b (r5a passed at 8 / 8 / 9 / 9, needs r5b). All past questions read, nothing missing.
-- **RBWM: every class is written, every past question read, 80 of 107 locked (27 Dec, 8:00 AM IST).** 14 more need one good listen, the rest two (D07b, D15, D15b mended, round r3); `go.sh` prints the list. Reworked today and at round r3: B06c, B07, B15b, B15c, B17, B21.
-- **Mended 26 Dec, 11:15 PM IST:** C01b and D01b, new listens r4a and r4b (r3a of D01b and r3b of C01b were already out with the old words: they do not count).
-- **B19b and C02** passed twice, but the first listener heard a text that is now only 0.94 and 0.92 like today's: one more listen each, no rework.
+- **PPB: all 147 locked (27 Dec, 9:00 AM IST).** All past questions read, nothing missing. Next: voice pages, then the owner records.
+- **RBWM: every class is written, every past question read, 89 of 107 locked (27 Dec, 9:00 AM IST).** 17 more need one good listen from a Gemini other than Gemini 2 (D01b was heard twice by Gemini 2: r5a is for another one), B13 needs two; `go.sh` prints the list.
 - Eight locked classes (B03, B06, B08, B09b, B09c, B18, B18c, C02b) were locked by the rule, and got the last light edits of the listeners afterwards, so their first listen now stands at 0.93 to 0.94. A third listen is good to have when the Geminis are free, not needed before recording.
 - **IE & IFS and AFM: no scripts yet.** Waiting for reading jobs: IE & IFS caption batches 22 and 24, AFM batches 6 to 28 (Drive `_gemini/paused_jaiib/`, state `wait` in `tasks/queue/queue.tsv`). They hold recalled questions, so they go through Drive only. They stay parked until the listening is done. Then: `make_new.py`, close the bank, plans, scripts.
 

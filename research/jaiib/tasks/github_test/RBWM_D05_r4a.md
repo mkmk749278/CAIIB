@@ -52,7 +52,7 @@ And in the third, he only gives advice. She decides, and she buys the shares her
 
 Vanajakshi looks into her folder. The contract says, discretionary. So he was allowed to sell.
 
-Now a case from the paper. The contract is non-discretionary. The customer is on a ship for two weeks, and nobody can reach her. Prices are crashing. What must the manager do? (pause 9 seconds)
+Now here is a case from a past exam. The contract is non-discretionary. The customer is on a ship for two weeks, and nobody can reach her. Prices are crashing. What must the manager do? (pause 9 seconds)
 
 He must wait. Without her instruction he may not sell, even if it hurts.
 
@@ -84,7 +84,7 @@ He must keep each client's money and shares separate from those of the others, a
 
 In a discretionary contract, he may invest only in listed securities, the ones that are traded on an exchange.
 
-In the other two contracts, up to a quarter of the money may go into unlisted ones.
+In the other two contracts, up to a quarter, or twenty-five per cent, of the money may go into unlisted ones.
 
 And at least every three months he must send her a report. It also shows the commission that he paid to the distributor, the person who brought her to him.
 
@@ -130,7 +130,7 @@ For example, a client can say, I do not want shares of any cigarette company. In
 
 Some clients go further, and want only companies that are good for nature and for people. That is a portfolio by social values, or E-S-G, for environmental, social and governance.
 
-Is portfolio management always better? No, the fees are higher, the money sits in fewer shares, and because the shares are in her own name, she pays tax on the profit of every sale.
+So compared to a mutual fund, is portfolio management always better? No, the fees are higher, the money sits in fewer shares, and because the shares are in her own name, she pays tax on the profit of every sale.
 
 In a mutual fund, who owns the shares: Shalini, or the fund? (pause 5 seconds)
 
@@ -140,11 +140,11 @@ Another client says, no coal mines, and no company that treats its workers badly
 
 An E-S-G portfolio, built on social values.
 
-May Bhadra Bank offer this service itself? Only through a company of its group, and with the prior approval of RBI.
+Now, what about our own bank? May Bhadra Bank offer this service itself? Only through a company of its group, and with the prior approval of RBI.
 
 And even through a bank's group company, nobody may promise a fixed return.
 
-And one last SEBI rule. For very large investors, the ones with ten crore rupees or more, many of these limits are relaxed. SEBI trusts them to look after themselves.
+And one last SEBI rule on these client limits. For very large investors, the ones with ten crore rupees or more, many of SEBI's usual limits are relaxed. SEBI trusts them to look after themselves.
 
 Now some practice. In Mannanur, Ruchitha of Kinnera Commercial Bank has four questions about portfolio management on her desk.
 
