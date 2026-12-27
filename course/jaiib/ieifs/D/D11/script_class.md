@@ -86,7 +86,7 @@ N018 · Britain has SONIA, the Sterling Overnight Index Average. The letter S is
 
 > 1 C: "UNITED KINGDOM: SONIA = STERLING OVERNIGHT INDEX AVERAGE"
 
-N019 · The euro countries have the euro short-term rate, and the European Central Bank publishes it.
+N019 · The euro countries have the euro short-term rate, called ESTR, and the European Central Bank publishes it.
 
 > 1 C: "EURO AREA: €STR = EURO SHORT-TERM RATE, by the EUROPEAN CENTRAL BANK"
 
@@ -94,7 +94,7 @@ N020 · Switzerland has SARON, the Swiss Average Rate Overnight.
 
 > 1 C: "SWITZERLAND: SARON = SWISS AVERAGE RATE OVERNIGHT"
 
-N021 · And Japan has TONAR. T for Tokyo.
+N021 · And Japan has TONAR, the Tokyo Overnight Average Rate, T for Tokyo.
 
 > 1 C: "JAPAN: TONAR (Tokyo)"
 
@@ -106,7 +106,7 @@ N023 · And between these two there is one difference. The Swiss rate comes only
 
 > 1 C: "SARON: secured AND only between BANKS"
 
-N024 · Now a trap that made me laugh. The options once contained SOFIA. This is a city, and no interest rate.
+N024 · Now a trap that made me laugh. The exam options once included SOFIA. That is a city, not an interest rate.
 
 > 1 C: "SOFIA: NOT a reference rate"
 
@@ -160,7 +160,7 @@ N036 · And who publishes these numbers? Financial Benchmarks India, FBIL. You m
 
 > 1 C: "FBIL = FINANCIAL BENCHMARKS INDIA PRIVATE LIMITED"
 
-N037 · It publishes the overnight rate of our own money market too, MIBOR, and the yields of government bonds and treasury bills.
+N037 · It also publishes MIBOR, the Mumbai Interbank Outright Rate for our overnight money market, along with the yields of government bonds and treasury bills.
 
 > 1 C: "FBIL also: MIBOR, G-Sec yields, T-bill yields"
 
@@ -186,7 +186,7 @@ N042 · FBIL.
 
 ## How strong is the dollar?
 
-N043 · On the news they say, the dollar index rose today. What is that?
+N043 · Now let us move to our next global benchmark. On the news they often say the dollar index rose today. What is that?
 
 > 1 C: "US DOLLAR INDEX (USDX)"
 
@@ -264,7 +264,7 @@ N061 · It can be bought and sold in New York like any American share.
 
 > 1 C: "Traded on US exchanges (NYSE, NASDAQ) or over the counter"
 
-N062 · There are levels. At level one it is only traded over the counter, and the company gets no new money. At level three it is listed, and the company does raise new money.
+N062 · There are three levels. Level one trades over the counter with no new money, level two is listed on an exchange with no new money, and at level three it is listed and the company raises new money.
 
 > 1 C: "LEVEL I: over the counter, NO new money · LEVEL III: listed, raises NEW money"
 

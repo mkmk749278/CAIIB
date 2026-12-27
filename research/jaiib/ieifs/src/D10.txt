@@ -18,7 +18,7 @@ It has no hall. It is a net of banks and screens, over the counter. Some of it a
 And it is open for twenty-four hours, five days a week. When Sydney gets tired, Tokyo works, then Singapore, London and New York. || 24 HOURS, 5 DAYS: Sydney → Tokyo → Singapore → London → New York
 You cannot buy one currency alone. You always give another one for it. So they come in pairs. || Always in PAIRS
 In nearly nine of ten deals the dollar is on one side. || DOLLAR on one side: about 89%
-And the thing that is traded most is not the plain purchase. It is the swap, four trillion a day. || MOST TRADED: FX SWAPS, 4 trillion a day (42%)
+And the thing that is traded most is not a plain purchase, but a forex swap, exchanging two currencies now and reversing the deal later, worth four trillion dollars a day. || MOST TRADED: FX SWAPS, 4 trillion a day (42%)
 Most of it happens in four places. London first, then America, Singapore and Hong Kong. || 75% in 4 places: UNITED KINGDOM · USA · SINGAPORE · HONG KONG
 And nobody writes a bill for the service. The bank earns by the small gap between its two prices. || No separate charge: the bank earns on the GAP between two prices
 Which is the largest financial market of all, shares or foreign exchange? || Largest market: shares or foreign exchange? || 6
@@ -29,7 +29,7 @@ In which city is most of it traded, London or New York? || Most trading: London 
 London. || LONDON (United Kingdom)
 ## How India came into it
 For many years the government simply said what a dollar costs. First tied to the pound and gold, later to a basket of currencies. || FIXED RATE: after 1947 · 1975: BASKET of currencies
-Then came the crisis of ninety-one. And in March ninety-two India tried a thing with two prices. || MARCH 1992: TWO rates
+Then came the crisis of nineteen ninety-one. And in March nineteen ninety-two, India tried a dual exchange rate system with two prices. || MARCH 1992: TWO rates
 An exporter had to give forty per cent of his dollars at the low official rate. For the other sixty he got the market price. || 40% at the OFFICIAL rate · 60% at the MARKET rate
 This was LERMS, the Liberalised Exchange Rate Management System. || LERMS = LIBERALISED EXCHANGE RATE MANAGEMENT SYSTEM
 It lived for only one year. Since March ninety-three there is one price, and the market makes it. || MARCH 1993: ONE, market-determined rate
@@ -65,8 +65,8 @@ Eighty-five twenty-three. The bank sells. || OFFER: 85.23
 One dollar is seventy-five rupees. How much is one rupee in dollars? || 1 dollar = 75 rupees: 1 rupee = ? || 12
 One divided by seventy-five, zero point zero one three three. || 1 ÷ 75 = 0.0133
 ## Who sits in this market?
-On top the Reserve Bank, which keeps our reserves. Then the banks with a licence, the authorised dealers of the first category. || RBI · AUTHORISED DEALERS CATEGORY I: banks
-The primary dealers also have a small licence, category three. And for currency futures the exchanges and their clearing houses are allowed too. || PRIMARY DEALERS: category III · exchanges, clearing corporations: currency derivatives
+Now, who are the players in this market? On top sits the Reserve Bank, which keeps our reserves. Next come the licensed banks, called authorised dealers of the first category. || RBI · AUTHORISED DEALERS CATEGORY I: banks
+category two covers smaller dealers, such as some co-operative banks and money changers, while primary dealers hold a limited category three licence. And for currency futures, the exchanges and their clearing houses are allowed too. || PRIMARY DEALERS: category III · exchanges, clearing corporations: currency derivatives
 Brokers bring two banks together. They do not trade for themselves. || BROKERS: only bring parties together
 And then the customers. Halke, who sells soya cake. Dr Bhavna, whose son studies in Leeds. Funds from abroad. || Exporters, importers, students, investors
 A large firm may do more than a small one. It counts as non-retail if its net worth is five hundred crore, or its turnover a thousand crore. || NON-RETAIL USER: net worth Rs 500 CRORE OR turnover Rs 1,000 CRORE
@@ -76,7 +76,7 @@ Yes, the turnover is enough. || YES
 Does a broker keep dollars of his own to sell? || Broker: sells own dollars? || 6
 No, he only brings the two sides together. || NO
 ## The club of the dealers
-You remember FIMMDA, the club for bonds. For foreign exchange there is an older one, FEDAI. || FEDAI = FOREIGN EXCHANGE DEALERS' ASSOCIATION OF INDIA
+You remember FIMMDA, the club for bonds. For foreign exchange there is an older one, FEDAI, the Foreign Exchange Dealers' Association of India. || FEDAI = FOREIGN EXCHANGE DEALERS' ASSOCIATION OF INDIA
 It was founded in nineteen fifty-eight. || Since 1958
 The banks made it themselves, it is not a government body. It writes the rules by which banks deal with each other and with customers. || SELF-REGULATORY: uniform RULES for forex business
 It also trains the staff of banks, and it helps when two members quarrel. || TRAINS bank staff · helps to settle disputes · speaks for members with RBI

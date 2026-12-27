@@ -13,8 +13,8 @@ Exactly so. It is blocked. It leaves the account only when she really gets the s
 The other half was Nisar. He earned four crore last year, may he go to the public? No, not on the normal road. We begin with him. || 1. Who may go public 2. Who gets how much 3. The helpers 4. ASBA 5. The large ones only: QIP 6. Debentures
 ## Three, fifteen, one
 SEBI does not want a tailor with a good story to collect money from ten thousand teachers. So it asks for three numbers. || SEBI rules: ICDR Regulations
-The first. Things that one can touch, land, machines, stock, worth at least three crore, in each of the last three years. || NET TANGIBLE ASSETS: at least Rs 3 CRORE in each of 3 years
-The second. A profit from the real work of fifteen crore, on average over three years. || AVERAGE OPERATING PROFIT: at least Rs 15 CRORE over 3 years
+The first. Net tangible assets, meaning things you can touch like land, machines, and stock, worth at least three crore, in each of the last three years. || NET TANGIBLE ASSETS: at least Rs 3 CRORE in each of 3 years
+The second. An operating profit, that is profit from the real business, of fifteen crore on average over three years. || AVERAGE OPERATING PROFIT: at least Rs 15 CRORE over 3 years
 The third. A net worth of one crore in each of the three years. || NET WORTH: at least Rs 1 CRORE in each of 3 years
 Three, fifteen, one. That is assets, profit, net worth. || 3 · 15 · 1
 There is a small rule in the first one. Not more than half of these assets may be cash and the like. || At most 50% of these assets in MONETARY form (not for a pure offer for sale)
@@ -26,7 +26,7 @@ What must the average operating profit be on the normal road? || Average operati
 Fifteen crore. || Rs 15 CRORE
 And the net worth? || Net worth? || 6
 One crore. || Rs 1 CRORE
-For how long is the promoter's twenty per cent locked? || Promoter's 20%: locked for? || 7
+Normally, for how long is the promoter's twenty per cent locked? || Promoter's 20%: locked for? || 7
 Eighteen months. || 18 MONTHS
 ## Who gets how much?
 Now the shares are shared out. There are three groups. Small people up to two lakh, the retail investors. Rich people and firms over that. And the large institutions. || RETAIL (RII) · NON-INSTITUTIONAL (NII) · INSTITUTIONS (QIB)
@@ -52,7 +52,7 @@ Soft underwriting comes later, when the price is known, and it is a smaller risk
 And after that, who looks whether Nisar really builds a hall, and does not buy a car? || Who checks the use of the money?
 If the new money is over a hundred crore, a monitoring agency must do it. It is a rating agency registered with SEBI. Earlier it was a bank. || FRESH ISSUE over Rs 100 CRORE → MONITORING AGENCY = CREDIT RATING AGENCY (old: banks, Rs 500 crore)
 Only the new money counts. If old owners sell their shares at the same time, this is an offer for sale, and it does not count. || OFFER FOR SALE: old owners sell, NOT counted
-And where do the shares lie in the end? In a depository. You never talk to it yourself, but to its agent, for example our bank. || DEPOSITORY (NSDL, CDSL) = PRINCIPAL · DEPOSITORY PARTICIPANT = AGENT
+And where do the shares lie in the end? In a depository. You never talk to it yourself, but to its agent, called a depository participant, for example our bank. || DEPOSITORY (NSDL, CDSL) = PRINCIPAL · DEPOSITORY PARTICIPANT = AGENT
 An issue has ninety crore of new shares, and thirty crore of old shares that owners sell. Is a monitoring agency needed? || 90 new + 30 offer for sale: monitoring agency? || 12
 No. Only the ninety count. || NO: 90 < 100
 Who leads the whole issue? || Leads the issue? || 6
@@ -65,9 +65,9 @@ Now it is ASBA, Application Supported by Blocked Amount. || ASBA = APPLICATION S
 Her bank blocks the money, but it stays in her account and even earns interest. || Money stays in the account, BLOCKED, and earns interest
 A bank that may do this is a self-certified syndicate bank. || SELF-CERTIFIED SYNDICATE BANK (SCSB)
 If she gets half of the shares, half is taken, and the rest is free again. || Only the part for shares received is DEBITED
-There is no other way any more. All orders in a public issue run by ASBA. No cheque and no draft. || COMPULSORY for all public issues · no cheque, no draft
+ASBA is now mandatory for every public issue. All applications go through ASBA, with no cheque and no draft. || COMPULSORY for all public issues · no cheque, no draft
 And up to five lakh rupees a person must use UPI for it. Before twenty twenty-two UPI stopped at two lakh. || INDIVIDUALS up to Rs 5 LAKH: by UPI (old limit: Rs 2 lakh)
-Do not mix this with the group. She is a retail investor only up to two lakh. By UPI she may order up to five. || RETAIL: 2 lakh · UPI: 5 lakh
+Do not mix this with the investor category. She is a retail investor only up to two lakh, though by UPI she may apply up to five lakh. || RETAIL: 2 lakh · UPI: 5 lakh
 And if they free the money too late? Then they must pay her fifteen per cent interest a year. || LATE unblocking: interest 15% a year
 Where is Rukhmini's money until she gets the shares? || Until allotment: where is the money? || 6
 In her own account, blocked. || BLOCKED in her account

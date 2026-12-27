@@ -15,7 +15,7 @@ Today we see how such shares come into the world. There are six ways, and one re
 ## Where shares are born
 The market for long money is the capital market, for more than one year. In it there are shares and also long bonds. || CAPITAL MARKET: over 1 YEAR · shares AND long-term debt
 It has two rooms. In the first room new papers are born, and the money goes to the company. That is the primary market, or new issue market. || PRIMARY MARKET = NEW ISSUE MARKET: money goes to the COMPANY → capital formation
-In the second room old papers change hands. There the company gets nothing, but the owner can get out again. || SECONDARY MARKET: between investors → LIQUIDITY
+In the second room old papers change hands. That is the secondary market. There the company gets nothing, but the owner can sell and get out again. || SECONDARY MARKET: between investors → LIQUIDITY
 If Nisar sells new shares and builds a hall with the money, it was the first room. || New hall built → PRIMARY
 Two years later his uncle sells his shares to a teacher. That is the second room. || Uncle sells to a teacher → SECONDARY
 In which of the two rooms does a country get new factories? || Capital formation: which market? || 6
@@ -29,9 +29,9 @@ Second way. A company is on the exchange already, and needs more money from ever
 So one word decides. Listed or not listed. || UNLISTED → IPO · LISTED → FPO
 In an IPO a small investor may ask for shares up to two lakh rupees. Then he is a retail individual investor. || RETAIL INDIVIDUAL INVESTOR: up to Rs 2 LAKH
 Anyone who asks for more is in another group, the non-institutional investors. || Over Rs 2 lakh: NON-INSTITUTIONAL INVESTOR
-And the smallest piece costs between ten and fifteen thousand rupees. || Smallest application: Rs 10,000 to 15,000
+You cannot buy just one share; the smallest bundle, called a lot, costs between ten and fifteen thousand rupees. || Smallest application: Rs 10,000 to 15,000
 Every issue must stay open for at least three working days, and not more than ten. || Open 3 to 10 WORKING DAYS
-And ninety per cent must be ordered, or all the money goes back. || MINIMUM SUBSCRIPTION: 90%
+And at least ninety per cent of the issue must be subscribed, or all the money goes back. || MINIMUM SUBSCRIPTION: 90%
 A steel company has been listed for many years, and offers new shares to everybody. IPO or FPO? || Listed, offers to the public: IPO or FPO? || 7
 FPO. || FPO
 Up to how much may a retail investor apply in an IPO? || Retail investor: up to? || 6
@@ -45,7 +45,7 @@ Who counts as an owner? Whoever is in the register on one fixed day, the record 
 Fourth way. The company has saved profits for years. It gives its owners new shares as a present. That is a bonus issue. || BONUS ISSUE: to existing shareholders, FREE
 But is it really a present? The cake is cut into more pieces, but it does not become larger. || More shares, the same company
 And no new money comes in. The company only moves its own savings into its capital. || NO new money: reserves become capital
-It may use three pots for this. The free reserves, the securities premium, and the capital redemption reserve. || FROM: FREE RESERVES · SECURITIES PREMIUM · CAPITAL REDEMPTION RESERVE
+It may use three reserve accounts for this: free reserves, the securities premium account, and the capital redemption reserve. || FROM: FREE RESERVES · SECURITIES PREMIUM · CAPITAL REDEMPTION RESERVE
 So rights you pay for, a bonus is free. The examiner likes to change the two. || RIGHTS = pay · BONUS = free
 The cousin has two hundred shares, and gets one new share for every four, for money. What kind of issue is it, and how many can he buy? || 200 shares, 1 for 4, against payment: which issue? how many? || 12
 A rights issue, and fifty shares. || RIGHTS ISSUE · 200 ÷ 4 = 50
@@ -103,7 +103,7 @@ The secondary market. || SECONDARY MARKET
 ## From memory
 There is still chalk. Write the six ways on the wall. Which are they? || M: CAPITAL MARKET over 1 year → PRIMARY: new, money to the company · SECONDARY: old, liquidity → PUBLIC: IPO (unlisted), FPO (listed) → OWNERS: rights (pay), bonus (free, 3 reserves) → A FEW: preferential → BOTH: composite → RED BOOK: no final price, cap 105 to 120%, 3 days before → 90%, 3 to 10 days, 2 lakh || 16
 IPO, FPO, rights, bonus, preferential, composite. || IPO · FPO · RIGHTS · BONUS · PREFERENTIAL · COMPOSITE
-And the one thing that the red book leaves open? || RHP leaves open? || 6
+And what does the red book leave open? || RHP leaves open? || 6
 The final price, or the number of shares. || FINAL PRICE / QUANTITY
 Nisar puts the chalk down and asks, may I do it next month? He has earned four crore last year. || Profit 4 crore last year: may he do an IPO?
 SEBI has three numbers for him. And his customers ask, when I order a share, does my money leave my account at once? What do you think? Mind your head at the shutter. || Which numbers? And where is the investor's money?

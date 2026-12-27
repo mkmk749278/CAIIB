@@ -32,11 +32,11 @@ N005 · SEBI does not want a tailor with a good story to collect money from ten 
 
 > 1 C: "SEBI rules: ICDR Regulations"
 
-N006 · The first. Things that one can touch, land, machines, stock, worth at least three crore, in each of the last three years.
+N006 · The first. Net tangible assets, meaning things you can touch like land, machines, and stock, worth at least three crore, in each of the last three years.
 
 > 1 C: "NET TANGIBLE ASSETS: at least Rs 3 CRORE in each of 3 years"
 
-N007 · The second. A profit from the real work of fifteen crore, on average over three years.
+N007 · The second. An operating profit, that is profit from the real business, of fifteen crore on average over three years.
 
 > 1 C: "AVERAGE OPERATING PROFIT: at least Rs 15 CRORE over 3 years"
 
@@ -84,7 +84,7 @@ N018 · One crore.
 
 > 1 C: "Rs 1 CRORE"
 
-N019 · For how long is the promoter's twenty per cent locked?
+N019 · Normally, for how long is the promoter's twenty per cent locked?
 
 > 1 C: "Promoter's 20%: locked for?" · H: 7 s
 
@@ -184,7 +184,7 @@ N042 · Only the new money counts. If old owners sell their shares at the same t
 
 > 1 C: "OFFER FOR SALE: old owners sell, NOT counted"
 
-N043 · And where do the shares lie in the end? In a depository. You never talk to it yourself, but to its agent, for example our bank.
+N043 · And where do the shares lie in the end? In a depository. You never talk to it yourself, but to its agent, called a depository participant, for example our bank.
 
 > 1 C: "DEPOSITORY (NSDL, CDSL) = PRINCIPAL · DEPOSITORY PARTICIPANT = AGENT"
 
@@ -234,7 +234,7 @@ N054 · If she gets half of the shares, half is taken, and the rest is free agai
 
 > 1 C: "Only the part for shares received is DEBITED"
 
-N055 · There is no other way any more. All orders in a public issue run by ASBA. No cheque and no draft.
+N055 · ASBA is now mandatory for every public issue. All applications go through ASBA, with no cheque and no draft.
 
 > 1 C: "COMPULSORY for all public issues · no cheque, no draft"
 
@@ -242,7 +242,7 @@ N056 · And up to five lakh rupees a person must use UPI for it. Before twenty t
 
 > 1 C: "INDIVIDUALS up to Rs 5 LAKH: by UPI (old limit: Rs 2 lakh)"
 
-N057 · Do not mix this with the group. She is a retail investor only up to two lakh. By UPI she may order up to five.
+N057 · Do not mix this with the investor category. She is a retail investor only up to two lakh, though by UPI she may apply up to five lakh.
 
 > 1 C: "RETAIL: 2 lakh · UPI: 5 lakh"
 

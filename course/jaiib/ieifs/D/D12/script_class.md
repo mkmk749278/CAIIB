@@ -210,7 +210,7 @@ N048 · The case is then decided by an officer who is called the adjudicating au
 
 > 1 C: "DECIDES: ADJUDICATING AUTHORITY"
 
-N049 · If you do not agree, you can appeal. When a junior officer decided, you go to the Special Director for appeals.
+N049 · If you do not agree, you can appeal. If a junior officer decides the case, your appeal goes to the Special Director for appeals.
 
 > 1 C: "APPEAL 1: SPECIAL DIRECTOR (APPEALS), section 17"
 
@@ -248,7 +248,7 @@ N057 · To the Appellate Tribunal.
 
 ## The screen with the real price
 
-N058 · In the past, a small customer never knew the real price of a dollar. The bank named one, and he paid it.
+N058 · Now for Dr Bhavna's last question: how does she get a fair price? In the past, a small customer never knew the real market price of a dollar. The bank named one, and he paid it.
 
 > 1 C: "Small customers did not see the market price"
 
@@ -280,7 +280,7 @@ N065 · But there is no limit on how many deals he makes in a day. The options o
 
 > 1 C: "NO limit on the NUMBER of deals a day"
 
-N066 · And the charge? Nothing up to fifty thousand dollars a day. Above this it is a tiny charge, four ten-thousandths of one per cent.
+N066 · And the charge? Nothing up to fifty thousand dollars a day. Above that, it is a tiny fee of zero point zero zero zero four per cent.
 
 > 1 C: "CHARGE: ZERO up to USD 50,000 a day · above: 0.0004%"
 
@@ -402,7 +402,7 @@ N094 · Current account payments are free unless they are restricted. Capital ac
 
 > 1 C: "CURRENT: FREE · CAPITAL: RESTRICTED"
 
-N095 · And what are the three numbers of FX-Retail?
+N095 · And on FX-Retail, what are the single-deal limit, the daily free limit, and the longest forward period?
 
 > 1 C: "FX-Retail: three numbers?" · H: 9 s
 
