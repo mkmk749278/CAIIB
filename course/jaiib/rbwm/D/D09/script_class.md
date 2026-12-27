@@ -1,6 +1,6 @@
 # D09 · "Not our own" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Para-banking: selling funds and insurance of others: fee without risk, forms, cash limit, disclosures, fund sizes, NISM certificate, insurance with and without risk, suitability, claims, family floater, home insurance; first part of the plan of D09
+- Status: **c1.2 LOCKED (27 Dec 2026)** · 37 of 37 past questions of its syllabus points (shared points read in the sister classes too) · last two fresh listeners 8 / 8 / 9 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D4.1 to D4.3, D4.5 (third-party products; funds; insurance; cross-selling).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Purushottam, Jayamma (62) and her sister. Case: Upputeru Commercial Bank, Bhimadole: Lokeshwari, Mr Pais Prabhu.
@@ -112,7 +112,7 @@ N024 · And it must keep the customers' units separate from its own investments.
 
 > 1 C: "Customers' units SEPARATE from the bank's"
 
-N025 · The bank earns a commission for as long as the customer stays invested. There is no entry load, that is, no upfront buying fee, because that has been abolished.
+N025 · The bank earns a commission for as long as the customer stays invested. There is no entry load, no upfront buying fee, because it has been abolished.
 
 > 1 C: "Income: trail COMMISSION · NOT an entry load (abolished)"
 
@@ -150,7 +150,7 @@ N033 · One more fund name to know before we move on: a fund that buys shares, b
 
 ## Selling insurance
 
-N034 · Insurance works in a similar way. The bank may sell insurance itself, for a fee, as a corporate agent or as a broker. An agent works for the insurers, a broker works for the customer. To act as a broker, the bank needs three things. Its board must approve a written policy. The insurance authority must give a licence. And it must keep a fixed deposit with another bank.
+N034 · Insurance works in a similar way. The bank may sell insurance itself, for a fee, as a corporate agent or as a broker. An agent works for the insurers, a broker works for the customer. To act as a broker, the bank needs three things: a board-approved written policy, a licence from the insurance authority, and a fixed deposit kept with another bank.
 
 > 1 C: "As CORPORATE AGENT or BROKER, for a fee: allowed in the bank"
 
@@ -218,7 +218,7 @@ N049 · Apart from health cover, banks also sell insurance for a house. It pays 
 
 ## When it is needed
 
-N050 · Coming back to life insurance, when somebody with a life policy dies, the insurer must pay within fifteen days after it has all the papers.
+N050 · Now for life insurance: when a policyholder dies, the insurer must pay the claim within fifteen days after receiving all the papers.
 
 > 1 C: "LIFE CLAIM: within 15 DAYS of all papers"
 

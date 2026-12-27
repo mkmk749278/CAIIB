@@ -586,6 +586,7 @@ seen_RBWM_B13_r1b
 seen_RBWM_B13_r2a
 seen_RBWM_B13_r2b
 seen_RBWM_B13_r3a
+seen_RBWM_B13_r3b
 seen_RBWM_B13b_r1a
 seen_RBWM_B13b_r1b
 seen_RBWM_B13b_r2b
@@ -780,6 +781,7 @@ seen_RBWM_D08b_r2b
 seen_RBWM_D09_r2a
 seen_RBWM_D09_r2b
 seen_RBWM_D09_r3a
+seen_RBWM_D09_r3b
 seen_RBWM_D09b_r2a
 seen_RBWM_D09b_r2b
 seen_RBWM_D10_r2a

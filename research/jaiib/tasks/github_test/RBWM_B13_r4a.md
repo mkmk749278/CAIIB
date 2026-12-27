@@ -126,7 +126,7 @@ Someone puts exactly fifty thousand rupees in notes on the counter, for a draft.
 
 Not in cash. Only below fifty thousand.
 
-And the cheque? Earlier, it travelled in a bag through half of India. Now only its picture travels, under the cheque truncation system.
+Now what about a cheque? Earlier, it travelled in a bag through half of India. Now only its picture travels, under the cheque truncation system.
 
 The paper stays where it was handed in. By law, this picture is as good as the cheque.
 
@@ -158,7 +158,7 @@ What disappears after your report is our loss.
 
 And if the fault was neither yours nor the bank's, a breach somewhere on the road, you have three working days to report it and bear nothing.
 
-From the fourth to the seventh day, you bear a part, up to a limit. And after seven days, the policy of the bank's board decides.
+From the fourth to the seventh working day, you bear a part, up to a limit. And after seven working days, the policy of the bank's board decides.
 
 And while we look into it, the money comes back to your account, within ten working days.
 

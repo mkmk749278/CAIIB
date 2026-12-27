@@ -34,7 +34,7 @@ Now let us look at mutual funds. Before a bank staff member like Chethan may sel
 He sends the customer's form to the mutual fund, or to its registrar, the company that keeps the fund's records. || Form → to the FUND or its registrar (RTA)
 Because the bank is only a distributor, it may not buy units back from one customer and sell them to the next. || Bank may NOT buy back units and resell them
 And it must keep the customers' units separate from its own investments. || Customers' units SEPARATE from the bank's
-The bank earns a commission for as long as the customer stays invested. There is no entry load, that is, no upfront buying fee, because that has been abolished. || Income: trail COMMISSION · NOT an entry load (abolished)
+The bank earns a commission for as long as the customer stays invested. There is no entry load, no upfront buying fee, because it has been abolished. || Income: trail COMMISSION · NOT an entry load (abolished)
 If the bank wants to run a mutual fund of its own, it needs a separate group company for that. || Running a fund (with risk): only through a GROUP company
 Equity funds are also sorted by the size of the companies that they buy. Please learn these three numbers. || Fund by size of company
 The hundred largest listed companies are large cap. || LARGE CAP: rank 1 to 100 (at least 80 % of the fund)
@@ -44,7 +44,7 @@ A company has rank one hundred and eighty by size. Is it large cap, mid cap or s
 Mid cap. || Mid cap
 One more fund name to know before we move on: a fund that buys shares, bonds and gold together is called a hybrid or multi-asset fund. || Shares + bonds + gold → HYBRID / MULTI-ASSET fund
 ## Selling insurance
-Insurance works in a similar way. The bank may sell insurance itself, for a fee, as a corporate agent or as a broker. An agent works for the insurers, a broker works for the customer. To act as a broker, the bank needs three things. Its board must approve a written policy. The insurance authority must give a licence. And it must keep a fixed deposit with another bank. || As CORPORATE AGENT or BROKER, for a fee: allowed in the bank
+Insurance works in a similar way. The bank may sell insurance itself, for a fee, as a corporate agent or as a broker. An agent works for the insurers, a broker works for the customer. To act as a broker, the bank needs three things: a board-approved written policy, a licence from the insurance authority, and a fixed deposit kept with another bank. || As CORPORATE AGENT or BROKER, for a fee: allowed in the bank
 But if it wants to be the insurer and bear the risk, it needs a subsidiary or a joint venture. And its own net worth must be at least one thousand crore rupees. || With RISK: only subsidiary or joint venture · bank's NET WORTH at least Rs 1,000 CRORE
 After putting money into that company, it must still have five hundred crore left. || after investing: at least Rs 500 CRORE
 Its net bad loans may be at most three per cent, and it must have made a profit for three years. || Net NPA at most 3 % · profit in 3 years
@@ -62,7 +62,7 @@ A husband and wife, both thirty, have one child. Which one suits them, a family 
 A floater. || Family floater
 Apart from health cover, banks also sell insurance for a house. It pays what it costs to build the house again. The land is not insured, because land cannot burn. || HOME insurance: cost of REBUILDING · LAND is not insured
 ## When it is needed
-Coming back to life insurance, when somebody with a life policy dies, the insurer must pay within fifteen days after it has all the papers. || LIFE CLAIM: within 15 DAYS of all papers
+Now for life insurance: when a policyholder dies, the insurer must pay the claim within fifteen days after receiving all the papers. || LIFE CLAIM: within 15 DAYS of all papers
 If it has to investigate the case, it has forty-five days. || with inquiry: 45 DAYS
 If it pays late, it must also pay interest at two per cent above the RBI's Bank Rate. || Late: interest at BANK RATE + 2 %
 The papers of a widow were complete on the first of the month, and there is nothing to investigate. By which day must the insurer pay? || Papers complete on the 1st, no inquiry → paid by? || 6
