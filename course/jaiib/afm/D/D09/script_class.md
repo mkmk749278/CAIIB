@@ -1,6 +1,6 @@
 # D09 · "What does one jar really cost?" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 25 of 25 past questions · last two fresh listeners 8 / 9 / 8 / 8 and 7 / 7 / 8 / 8 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D3.1 to D3.3, D3.9 to D3.14 (cost, management and financial accounting: how they grew, what they are for, how they differ; financial management; linear programming).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module D · May / June 2027 · rules as on 31 December 2026". Companies Act, 2013, section 148; Cost and Works Accountants Act, 1959; terminology of the Institute of Cost Accountants of India (ICMAI).
 - Story: Kuttalam and Tenkasi: Sankari, Marimuthu, Thenmozhi, Ponnusamy, Arul. Case: Sangagiri (Walayar Bank): Vadivu, Barkath.
@@ -82,7 +82,7 @@ N017 · And cost accountancy is the roof over all of it. Here also belong contro
 
 > 1 C: "COST ACCOUNTANCY: widest: + CONTROL, BUDGETS, COST AUDIT"
 
-N018 · So its three jobs are, find the cost, show it, and keep it in hand.
+N018 · So its three jobs are to find the cost, present it, and keep it under control.
 
 > 1 C: "FIND · PRESENT · CONTROL"
 
@@ -102,7 +102,7 @@ N022 · A small difference that is often asked. Cost control keeps the cost insi
 
 > 1 C: "COST CONTROL: within the LIMIT · COST REDUCTION: down for GOOD, same QUALITY"
 
-N023 · Marimuthu finds a glass maker who sells the same jar for two rupees less, for ever. Control or reduction?
+N023 · Marimuthu finds a glass maker who sells the same jar for two rupees less permanently. Control or reduction?
 
 > 1 C: "same JAR, Rs 2 less, for good: CONTROL or REDUCTION?" · H: 8 s
 
@@ -274,11 +274,11 @@ N063 · Now the comparison, and with it nine past questions. Cost accounting aga
 
 > 1 C: "COST ↔ FINANCIAL ACCOUNTING"
 
-N064 · For whom? The one for managers inside, the other for people outside.
+N064 · For whom? Cost accounting is for managers inside, financial accounting for people outside.
 
 > 1 C: "INSIDE ↔ OUTSIDE"
 
-N065 · How often? The one all the time, the other every quarter and every year.
+N065 · How often? Cost accounting runs all the time, financial accounting every quarter and every year.
 
 > 1 C: "CONTINUOUS ↔ PERIODIC"
 

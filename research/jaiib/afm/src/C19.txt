@@ -60,7 +60,7 @@ And one sum you need for every theory. The value of the firm is the value of its
 ## The first answer, yes, always
 David Durand said, let us think it through. Suppose the shareholders stay calm, however much you borrow. K e does not move, and K d does not move. || NET INCOME APPROACH, DAVID DURAND: Kd constant, Ke constant
 Then each rupee of cheap debt pulls the average down. And the firm becomes more and more valuable. This is the Net Income approach. || more DEBT → Ko FALLS → VALUE RISES · best: as much debt as possible
-Let us see it with a company from an old paper. It earns four crore a year, and has only shares. They expect twenty per cent. So it is worth twenty crore. || EBIT 4 crore ÷ 20% = V 20 CRORE
+Let us see it with a company from an old paper. It earns four crore a year, and has only shares. Shareholders expect twenty per cent, so divide four crore by twenty per cent, and the firm is worth twenty crore. || EBIT 4 crore ÷ 20% = V 20 CRORE
 Now it takes eight crore of debt at ten per cent, and uses it to buy back shares. Interest is eighty lakh. For the shareholders, three crore twenty lakh is left. || DEBT 8 crore at 10% → INTEREST 0.8 → left 3.2 CRORE
 They still expect only twenty per cent. So the shares are worth sixteen crore. || S = 3.2 ÷ 20% = 16 CRORE
 Plus eight crore of debt. The firm is worth twenty-four crore, four crore more than before. || V = 16 + 8 = 24 CRORE
@@ -74,8 +74,8 @@ Then the same Durand showed the opposite picture. Shareholders are not blind. Wh
 Exactly so much more, that the gain from the cheap debt is eaten up. So the average stays the same. This is the Net Operating Income approach. || Ko constant, Kd constant · Ke RISES · VALUE stays the same
 So which mix is the best? None. Each is as good as the other. || no optimal structure
 A firm earns two lakh before interest, and the overall cost is ten per cent. So it is worth twenty lakh, with debt or without. || V = EBIT ÷ Ko = 2 lakh ÷ 10% = 20 LAKH
-Five lakh is debt, at eight per cent. Then the shares are worth fifteen lakh, and one lakh sixty thousand is left for them. || S = 20 − 5 = 15 LAKH · left: 2,00,000 − 40,000 = 1,60,000
-That is ten point six seven per cent. A little more than the ten from before, because these shareholders carry more risk. || Ke = 1,60,000 ÷ 15,00,000 = 10.67%
+Five lakh is debt at eight per cent, so interest is forty thousand. That leaves one lakh sixty thousand for shareholders, whose shares are worth fifteen lakh. || S = 20 − 5 = 15 LAKH · left: 2,00,000 − 40,000 = 1,60,000
+One lakh sixty thousand divided by fifteen lakh is ten point six seven per cent, slightly higher than the ten per cent before, because shareholders now carry more risk. || Ke = 1,60,000 ÷ 15,00,000 = 10.67%
 A firm earns six crore, and the overall cost is twelve per cent. What is it worth in this approach? || NET OPERATING INCOME: EBIT 6 crore, Ko 12%: V = ? || 14
 Fifty crore. || 6 ÷ 0.12 = Rs 50 CRORE
 And after it takes twenty crore of debt? || + DEBT 20 crore: V = ? || 8
@@ -92,9 +92,9 @@ In which approach does the overall cost first fall and then rise? || Ko falls, t
 In the Traditional approach. || TRADITIONAL
 ## What they all take for granted
 These theories only work in a very simple world. There is only debt and equity, and nothing else. No preference shares. || ASSUMED: only DEBT and EQUITY
-There is no tax. All profit is paid out as dividend. The profit does not grow, the assets do not change, and the business risk stays the same. || no TAX · 100% PAYOUT · constant EBIT · fixed ASSETS · same BUSINESS RISK
+In the basic models, there is no tax. All profit is paid out as dividend, the profit does not grow, the assets do not change, and the business risk stays the same. || no TAX · 100% PAYOUT · constant EBIT · fixed ASSETS · same BUSINESS RISK
 Which of these is not an assumption? No taxes, full payout, or the existence of preference shares? || NOT assumed: no tax, full payout, PREFERENCE SHARES? || 9
-Preference shares. They do not occur there. || PREFERENCE SHARES
+Preference shares. These basic theories assume there are none. || PREFERENCE SHARES
 ## And with tax?
 Two professors looked at the question again, Modigliani and Miller. In the paper they are just M M. || MM = MODIGLIANI and MILLER
 In a world without tax, they said, debt changes nothing. Two equal firms are worth the same. If one were more expensive, people would sell it and buy the other. || MM, NO TAX: value with debt = value without debt · ARBITRAGE
@@ -130,7 +130,7 @@ Fifth. A loan at twelve per cent, and a tax rate of twenty-five per cent. What d
 Nine per cent. || 12 × 0.75 = 9%
 ## From memory
 Sankari puts her sheet away, and you put yours away too. || M: CAPITAL STRUCTURE = long-term mix → OPERATING = contribution ÷ EBIT · FINANCIAL = EBIT ÷ EBT · COMBINED = × → TRADING ON EQUITY → NET INCOME: Ko falls · NET OPERATING INCOME: Ko constant · TRADITIONAL: U shape → MM with tax: + tax rate × debt
-Three answers to one question. Does more debt make the firm more valuable? Say them once. || NET INCOME · NET OPERATING INCOME · TRADITIONAL = ? || 12
+Three answers to one question. Does more debt make the firm more valuable? Recall all three. || NET INCOME · NET OPERATING INCOME · TRADITIONAL = ? || 12
 Always. Never. And up to a point. || ALWAYS · NEVER · UP TO A POINT
 And what do you do with the two levers to get the combined one? || COMBINED leverage = ? || 6
 Multiply them. || OPERATING × FINANCIAL

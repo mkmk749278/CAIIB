@@ -60,7 +60,7 @@ N012 · Is standard costing a report about the past?
 
 > 1 C: "STANDARD COSTING = history?" · H: 7 s
 
-N013 · No. The costs are fixed before.
+N013 · No. Standard costs are fixed before the work begins.
 
 > 1 C: "NO: PREDETERMINED"
 
@@ -74,7 +74,7 @@ N015 · Management by exception.
 
 ## Where it helps, and where not
 
-N016 · It gives you a yardstick. It shows who can do something about a loss. It makes it easier to value the stock, and faster to name a price.
+N016 · 
 
 > 1 C: "+ YARDSTICK · RESPONSIBILITY · STOCK VALUE · QUOTES"
 
@@ -240,7 +240,7 @@ N055 · Forty rupees.
 
 ## Seven steps
 
-N056 · And how does the whole thing run through the year? The paper gives you seven steps in disorder. So let us walk them once.
+N056 · And how does standard costing run through the year? The paper often gives you the seven steps jumbled up, so let us walk through them in order.
 
 > 1 C: "7 STEPS"
 
@@ -308,7 +308,7 @@ N071 · Functional benchmarking.
 
 ## Who must hear it?
 
-N072 · Something went wrong. Who gets the news? The one who can do something about it.
+N072 · Now, when a variance shows up, who should receive the report? Always the person who can act on it.
 
 > 1 C: "REPORT → the one who can ACT"
 
@@ -332,7 +332,7 @@ N077 · So the good news in one line caused the bad news in the next.
 
 > 1 C: "variances are CONNECTED"
 
-N078 · Who can do something about the price, the buyer or the worker at the table?
+N078 · Who can control the purchase price, the buyer or the production department?
 
 > 1 C: "PRICE: BUYER or WORKER?" · H: 6 s
 

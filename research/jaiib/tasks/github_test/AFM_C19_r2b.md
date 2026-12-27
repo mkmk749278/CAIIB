@@ -8,7 +8,7 @@ The students watch a video, so a picture is on the screen while the voice speaks
 **Part 2: the fixes.** For each fault that matters, one line edit: `OLD: "<the exact sentence>"` then `NEW: "<better sentence>"` and one line why. Simple Indian English, words a teacher would say. Never change a fact, a name, a year, a count or a pause. A new line must not say, or hint at, the answer to a later question. Always give the five weakest lines, also when the scores are high: a report without any OLD / NEW edit is not counted.
 **Part 3: the pauses.** For every "(pause N seconds)": is the answer already given in the lines before it, or is the pause too short to think? List only the faults.
 
-Save your answer as `research/jaiib/tasks/github_test/answers/AFM_C19_r2b.md` on the branch `gemini/listen-2`.
+Save your answer as `research/jaiib/tasks/github_test/answers/AFM_C19_r2b.md` on the branch `gemini/listen-1`.
 
 ---
 
@@ -130,7 +130,7 @@ David Durand said, let us think it through. Suppose the shareholders stay calm, 
 
 Then each rupee of cheap debt pulls the average down. And the firm becomes more and more valuable. This is the Net Income approach.
 
-Let us see it with a company from an old paper. It earns four crore a year, and has only shares. They expect twenty per cent. So it is worth twenty crore.
+Let us see it with a company from an old paper. It earns four crore a year, and has only shares. Shareholders expect twenty per cent, so divide four crore by twenty per cent, and the firm is worth twenty crore.
 
 Now it takes eight crore of debt at ten per cent, and uses it to buy back shares. Interest is eighty lakh. For the shareholders, three crore twenty lakh is left.
 
@@ -156,9 +156,9 @@ So which mix is the best? None. Each is as good as the other.
 
 A firm earns two lakh before interest, and the overall cost is ten per cent. So it is worth twenty lakh, with debt or without.
 
-Five lakh is debt, at eight per cent. Then the shares are worth fifteen lakh, and one lakh sixty thousand is left for them.
+Five lakh is debt at eight per cent, so interest is forty thousand. That leaves one lakh sixty thousand for shareholders, whose shares are worth fifteen lakh.
 
-That is ten point six seven per cent. A little more than the ten from before, because these shareholders carry more risk.
+One lakh sixty thousand divided by fifteen lakh is ten point six seven per cent, slightly higher than the ten per cent before, because shareholders now carry more risk.
 
 A firm earns six crore, and the overall cost is twelve per cent. What is it worth in this approach? (pause 14 seconds)
 
@@ -188,11 +188,11 @@ In the Traditional approach.
 
 These theories only work in a very simple world. There is only debt and equity, and nothing else. No preference shares.
 
-There is no tax. All profit is paid out as dividend. The profit does not grow, the assets do not change, and the business risk stays the same.
+In the basic models, there is no tax. All profit is paid out as dividend, the profit does not grow, the assets do not change, and the business risk stays the same.
 
 Which of these is not an assumption? No taxes, full payout, or the existence of preference shares? (pause 9 seconds)
 
-Preference shares. They do not occur there.
+Preference shares. These basic theories assume there are none.
 
 Two professors looked at the question again, Modigliani and Miller. In the paper they are just M M.
 
@@ -256,7 +256,7 @@ Nine per cent.
 
 Sankari puts her sheet away, and you put yours away too.
 
-Three answers to one question. Does more debt make the firm more valuable? Say them once. (pause 12 seconds)
+Three answers to one question. Does more debt make the firm more valuable? Recall all three. (pause 12 seconds)
 
 Always. Never. And up to a point.
 

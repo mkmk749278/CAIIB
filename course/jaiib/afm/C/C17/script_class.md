@@ -1,6 +1,6 @@
 # C17 · "Two prices for one dollar" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 29 of 29 past questions · last two fresh listeners 7 / 8 / 9 / 8 and 8 / 8 / 9 / 8.5 and 8 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C5.1 to C5.4 (foreign exchange, settlement dates, FEMA, direct and indirect quotes, cross rates, exchange margin).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module C · May / June 2027 · rules as on 31 December 2026". FEMA 1999, sections 2, 3, 5, 6, 10 and 13; FBIL and RBI market timings; for the rest general knowledge. Exchange rates are our own examples.
 - Story: Tenkasi and Kuttalam: Sankari, Herr Vogel, Zakira, Ponnusamy, Thenmozhi. Case: Pamban Bank, Rameswaram: Sebastian, Sundari.
@@ -272,200 +272,204 @@ N062 · One is the reciprocal of the other. One divided by eighty-four is zero p
 
 > 1 C: "1 ÷ 84 = 0.0119 dollar per rupee"
 
-N063 · With two prices you must also swap their places, because dividing by the larger number gives the smaller rate, the new bid comes from the old ask.
+N063 · So if you turn rupees into dollars, you divide, and you use the rate at which the bank sells.
+
+> 1 C: "RUPEES → DOLLARS: ÷ the bank's SELLING rate"
+
+N064 · With two prices you must also swap their places, because dividing by the larger number gives the smaller rate, the new bid comes from the old ask.
 
 > 1 C: "INDIRECT BID = 1 ÷ DIRECT ASK · INDIRECT ASK = 1 ÷ DIRECT BID"
 
-N064 · And the rule turns round as well. With an indirect quote the bank buys high, and sells low.
+N065 · And the rule turns round as well. With an indirect quote the bank buys high, and sells low.
 
 > 1 C: "INDIRECT: BUY HIGH, SELL LOW"
 
-N065 · One rupee is zero point zero one two dollars. Direct or indirect, for us in India?
+N066 · One rupee is zero point zero one two dollars. Direct or indirect, for us in India?
 
 > 1 C: "Rs 1 = 0.012 DOLLAR: DIRECT or INDIRECT?" · H: 8 s
 
-N066 · Indirect.
+N067 · Indirect.
 
 > 1 C: "INDIRECT"
 
-N067 · And whoever says, one dollar is eighty-two rupees forty, gives which quote?
+N068 · And whoever says, one dollar is eighty-two rupees forty, gives which quote?
 
 > 1 C: "1 DOLLAR = Rs 82.40: = ?" · H: 6 s
 
-N068 · A direct one.
+N069 · A direct one.
 
 > 1 C: "DIRECT"
 
 ## From euro to rupee
 
-N069 · Now Herr Vogel writes again. Can he also pay in euros? On our screen there is no price for the euro today.
+N070 · Now Herr Vogel writes again. Can he also pay in euros? On our screen there is no price for the euro today.
 
 > 1 C: "EURO: no price on the screen"
 
-N070 · But there are two others. One euro is one point one seven one five dollars. And one dollar is ninety-four rupees ninety-two, in this example.
+N071 · But there are two others. One euro is one point one seven one five dollars. And one dollar is ninety-four rupees ninety-two, in this example.
 
 > 1 C: "1 EUR = 1.1715 USD · 1 USD = Rs 94.92"
 
-N071 · So go over the dollar, like over a bridge. Multiply. One point one seven one five, times ninety-four point nine two. A hundred and eleven rupees twenty.
+N072 · So go over the dollar, like over a bridge. Multiply. One point one seven one five, times ninety-four point nine two. A hundred and eleven rupees twenty.
 
 > 1 C: "EUR → USD → INR: 1.1715 × 94.92 = Rs 111.20"
 
-N072 · This is a cross rate. A price that nobody quotes, and that you work out through a third currency. The method is called the chain rule.
+N073 · This is a cross rate. A price that nobody quotes, and that you work out through a third currency. The method is called the chain rule.
 
 > 1 C: "CROSS RATE: through a third currency, mostly the DOLLAR = CHAIN RULE"
 
-N073 · With two prices each, you multiply bid with bid, and ask with ask. Never crosswise.
+N074 · With two prices each, you multiply bid with bid, and ask with ask. Never crosswise.
 
 > 1 C: "BID × BID · ASK × ASK"
 
-N074 · The euro at one point zero eight, to one point zero eight five dollars. The dollar at eighty-four, to eighty-four twenty. So the euro costs ninety rupees seventy-two, to ninety-one rupees thirty-six.
+N075 · The euro at one point zero eight, to one point zero eight five dollars. The dollar at eighty-four, to eighty-four twenty. So the euro costs ninety rupees seventy-two, to ninety-one rupees thirty-six.
 
 > 1 C: "1.08 × 84.00 = 90.72 · 1.085 × 84.20 = 91.36"
 
-N075 · Your turn. One dollar is eighty-two rupees, and one euro is one point two dollars. How many rupees is one euro?
+N076 · Your turn. One dollar is eighty-two rupees, and one euro is one point two dollars. How many rupees is one euro?
 
 > 1 C: "1 USD = Rs 82 · 1 EUR = 1.2 USD: 1 EUR = ?" · H: 15 s
 
-N076 · Ninety-eight rupees forty.
+N077 · Ninety-eight rupees forty.
 
 > 1 C: "1.2 × 82 = Rs 98.40"
 
-N077 · An exporter has a bill for a lakh of euros. The euro is at zero point nine nine two seven dollars, and Mumbai gives two prices for the dollar. Do you take the lower or the higher one?
+N078 · An exporter has a bill for a lakh of euros. The euro is at zero point nine nine two seven dollars, and Mumbai gives two prices for the dollar. Do you take the lower or the higher one?
 
 > 1 C: "EXPORTER, 1,00,000 EUR · 0.9927 · Mumbai: BID or ASK?" · H: 9 s
 
-N078 · The lower one, the bid, because the bank buys. In that past exam question, multiplying zero point nine nine two seven by the lower rate of seventy-eight point eight four five gave about seventy-eight lakh twenty-seven thousand rupees.
+N079 · The lower one, the bid, because the bank buys. In that past exam question, multiplying zero point nine nine two seven by the lower rate of seventy-eight point eight four five gave about seventy-eight lakh twenty-seven thousand rupees.
 
 > 1 C: "0.9927 × 78.845 = 78.2694 → about Rs 78,26,940"
 
 ## Money without risk?
 
-N079 · There are people who look at such prices all day and search for a mistake. If the euro is cheaper by the direct way than over the dollar, they buy here and sell there, in the same second.
+N080 · There are people who look at such prices all day and search for a mistake. If the euro is cheaper by the direct way than over the dollar, they buy here and sell there, in the same second.
 
 > 1 C: "the same thing at two PRICES → buy low, sell high"
 
-N080 · This is arbitrage. A profit without risk, from a difference in prices. With three currencies it is called triangular arbitrage.
+N081 · This is arbitrage. A profit without risk, from a difference in prices. With three currencies it is called triangular arbitrage.
 
 > 1 C: "ARBITRAGE = riskless profit from a price difference · TRIANGULAR: three currencies"
 
-N081 · Because so many people do it, the difference disappears within seconds.
+N082 · Because so many people do it, the difference disappears within seconds.
 
 > 1 C: "the difference soon DISAPPEARS"
 
-N082 · Somebody borrows at five per cent in one country, and invests at nine in another. How large is the gain, before the exchange rate moves?
+N083 · Somebody borrows at five per cent in one country, and invests at nine in another. How large is the gain, before the exchange rate moves?
 
 > 1 C: "BORROW 5% · INVEST 9%: rough gain?" · H: 8 s
 
-N083 · Four per cent.
+N084 · Four per cent.
 
 > 1 C: "9 − 5 = 4%"
 
 ## Rameswaram, Pamban Bank
 
-N084 · Now let us test it by the sea. At Pamban Bank in Rameswaram, Sundari sits at the counter for foreign money, and Sebastian calls out the rate. Ninety, to ninety point five zero.
+N085 · Now let us test it by the sea. At Pamban Bank in Rameswaram, Sundari sits at the counter for foreign money, and Sebastian calls out the rate. Ninety, to ninety point five zero.
 
 > 1 C: "Pamban Bank, Rameswaram · 90.00 / 90.50"
 
-N085 · A fish exporter brings two thousand dollars. How many rupees does he get?
+N086 · A fish exporter brings two thousand dollars. How many rupees does he get?
 
 > 1 C: "EXPORTER brings 2,000 dollars: gets?" · H: 14 s
 
-N086 · One lakh eighty thousand.
+N087 · One lakh eighty thousand.
 
 > 1 C: "2,000 × 90.00 = Rs 1,80,000"
 
-N087 · A father needs two thousand dollars for his daughter's college. What does he pay?
+N088 · A father needs two thousand dollars for his daughter's college. What does he pay?
 
 > 1 C: "FATHER needs 2,000 dollars: pays?" · H: 14 s
 
-N088 · One lakh eighty-one thousand.
+N089 · One lakh eighty-one thousand.
 
 > 1 C: "2,000 × 90.50 = Rs 1,81,000"
 
-N089 · The deal is on Thursday. Friday is a working day, and Saturday and Sunday are bank holidays. On which day is spot?
+N090 · The deal is on Thursday. Friday is a working day, and Saturday and Sunday are bank holidays. On which day is spot?
 
 > 1 C: "deal THURSDAY: SPOT = ?" · H: 10 s
 
-N090 · On Monday. Friday is the first working day, and Monday the second.
+N091 · On Monday. Friday is the first working day, and Monday the second.
 
 > 1 C: "MONDAY"
 
-N091 · A pilgrim from Singapore asks for a rate, and Sundari has only the one for the dollar. What must she work out?
+N092 · A pilgrim from Singapore asks for a rate, and Sundari has only the one for the dollar. What must she work out?
 
 > 1 C: "no direct price: she works out a ?" · H: 7 s
 
-N092 · A cross rate.
+N093 · A cross rate.
 
 > 1 C: "CROSS RATE"
 
 ## Five questions, the way the paper asks them
 
-N093 · A wave has splashed over the wall, and Sebastian dries the slips. Meanwhile, five questions, the way the paper asks them. First. TOM. After how many working days is it settled?
+N094 · A wave has splashed over the wall, and Sebastian dries the slips. Meanwhile, five questions, the way the paper asks them. First. TOM. After how many working days is it settled?
 
 > 1 C: "1. TOM: settled after ?" · H: 6 s
 
-N094 · After one.
+N095 · After one.
 
 > 1 C: "T + 1"
 
-N095 · Second. What does LERMS stand for?
+N096 · Second. What does LERMS stand for?
 
 > 1 C: "2. LERMS = ?" · H: 9 s
 
-N096 · Liberalised Exchange Rate Management System.
+N097 · Liberalised Exchange Rate Management System.
 
 > 1 C: "LIBERALISED EXCHANGE RATE MANAGEMENT SYSTEM"
 
-N097 · Third. The price of one unit of foreign money in home money. What is this quote called?
+N098 · Third. The price of one unit of foreign money in home money. What is this quote called?
 
 > 1 C: "3. home currency for 1 foreign unit = ?" · H: 7 s
 
-N098 · A direct quote.
+N099 · A direct quote.
 
 > 1 C: "DIRECT"
 
-N099 · Fourth. Buy low, sell high. For which kind of quote does it hold?
+N100 · Fourth. Buy low, sell high. For which kind of quote does it hold?
 
 > 1 C: "4. BUY LOW, SELL HIGH: which quote?" · H: 7 s
 
-N100 · For the direct quote.
+N101 · For the direct quote.
 
 > 1 C: "DIRECT"
 
-N101 · Fifth. Our account in dollars with a bank in New York?
+N102 · Fifth. Our account in dollars with a bank in New York?
 
 > 1 C: "5. OUR account ABROAD = ?" · H: 6 s
 
-N102 · Nostro.
+N103 · Nostro.
 
 > 1 C: "NOSTRO"
 
 ## From memory
 
-N103 · Look at the counter once more, and at the two prices.
+N104 · Look at the counter once more, and at the two prices.
 
 > 1 M: MARKET sets the rate (LERMS 1992 → 1993) → CASH T+0 · TOM T+1 · SPOT T+2 · FORWARD later → NOSTRO ours, VOSTRO yours, LORO theirs → FEMA 1999: 3 times, Rs 2 lakh → BID: bank buys · ASK: bank sells → BUYING − margin, SELLING + margin → CROSS RATE: over the dollar
 
-N104 · Sankari brings dollars. Which price does she get, the lower or the higher?
+N105 · Sankari brings dollars. Which price does she get, the lower or the higher?
 
 > 1 C: "customer BRINGS dollars: which price?" · H: 7 s
 
-N105 · The lower one, because the bank buys.
+N106 · The lower one, because the bank buys.
 
 > 1 C: "BID"
 
-N106 · And what does the bank do with its margin when it sells?
+N107 · And what does the bank do with its margin when it sells?
 
 > 1 C: "bank SELLS: MARGIN?" · H: 6 s
 
-N107 · It adds it.
+N108 · It adds it.
 
 > 1 C: "+"
 
-N108 · Sankari smiles. Four lakh twenty thousand rupees. Then Ponnusamy reads the letter to the end, and takes off his glasses. Herr Vogel will pay, but only in three months.
+N109 · Sankari smiles. Four lakh twenty thousand rupees. Then Ponnusamy reads the letter to the end, and takes off his glasses. Herr Vogel will pay, but only in three months.
 
 > 1 C: "payment only in 3 MONTHS"
 
-N109 · And what will a dollar cost in three months, she asks? Nobody knows. But the bank can promise you a price today.
+N110 · And what will a dollar cost in three months, she asks? Nobody knows. But the bank can promise you a price today.
 
 > 1 C: "next: the FORWARD RATE"

@@ -176,7 +176,7 @@ N040 · Eighty-four, times one point zero seven, divided by one point zero four.
 
 > 1 C: "84 × 1.07 ÷ 1.04 = Rs 86.42"
 
-N041 · You may ask, which rate goes on top? The one of the money in which you count the price. We count in rupees, so the rupee stands on top.
+N041 · You may ask, which interest rate goes on top? Always the currency in which the price is quoted. Since we quote in rupees, the rupee rate goes on top.
 
 > 1 C: "on TOP: the rate of the RUPEE"
 
@@ -222,7 +222,7 @@ N051 · One point five times three times ninety is four hundred and five. Divide
 
 > 1 C: "405 ÷ 36,000 = 0.01125"
 
-N052 · On the calculator type them in this order. All three with times, and at the end by thirty-six thousand.
+N052 · On your calculator, multiply all three numbers together first, and at the end divide by thirty-six thousand.
 
 > 1 C: "keys: 1.5 × 3 × 90 ÷ 36000"
 
@@ -282,7 +282,7 @@ N065 · Rupee interest nine per cent, dollar five, spot eighty-two. The fair pri
 
 > 1 C: "fair: 82 × 1.09 ÷ 1.05 = Rs 85.12 · offered Rs 86"
 
-N066 · So somebody borrows eighty-two rupees, and must give back eighty-nine thirty-eight after a year.
+N066 · So somebody borrows eighty-two rupees at nine per cent, and must repay eighty-nine rupees thirty-eight after a year.
 
 > 1 C: "1. BORROW Rs 82 at 9% → repay Rs 89.38"
 
@@ -290,7 +290,7 @@ N067 · He changes them into one dollar and puts it into a deposit. After a year
 
 > 1 C: "2. CHANGE into 1 dollar · 3. DEPOSIT at 5% → 1.05 dollars"
 
-N068 · And on the first day he has already sold these dollars forward at eighty-six. He gets ninety thirty.
+N068 · And on the first day he has already sold that one dollar five cents forward at eighty-six, so he gets ninety rupees thirty.
 
 > 1 C: "4. SOLD FORWARD at 86 → 1.05 × 86 = Rs 90.30"
 
@@ -302,7 +302,7 @@ N070 · Do that with ten million dollars, and the price will not stay wrong for 
 
 > 1 C: "the deals push the price back to PARITY"
 
-N071 · The forward rate is above the fair price. In which money do you borrow, in rupees or in dollars?
+N071 · The forward rate is above the fair price. In which currency do you borrow, in rupees or in dollars?
 
 > 1 C: "FORWARD too HIGH: borrow RUPEES or DOLLARS?" · H: 9 s
 
@@ -356,7 +356,7 @@ N083 · No. The contract binds him.
 
 > 1 C: "NO"
 
-N084 · What is the annualised premium of thirty paise on ninety rupees, in per cent per year?
+N084 · For this two-month contract, what is the annualised premium of thirty paise on ninety rupees, in per cent per year?
 
 > 1 C: "0.30 on 90 for 2 MONTHS: per cent a YEAR?" · H: 18 s
 

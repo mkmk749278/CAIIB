@@ -14,6 +14,7 @@ This one question is the whole class. We first divide the cost, then we meet the
 ## The cost of one more
 On Sankari's cost card, each jar takes twenty rupees of mango, ten of work, and ten of rent. If she makes one more jar, she needs more mangoes and more work, while the rent stays the same. || 20 MANGO + 10 WORK + 10 RENT
 So one more jar costs thirty rupees. That is the marginal cost. The cost of one additional piece. || MARGINAL COST = cost of ONE MORE UNIT = VARIABLE COST = Rs 30
+We take the selling price of a piece as fixed as well. || ASSUMED: SELLING PRICE per unit constant
 Direct material, direct labour, direct expenses, and the variable overheads. All that grows with the number. || DIRECT MATERIAL + LABOUR + EXPENSES + VARIABLE OVERHEADS
 Now the hotel. Thirty-five come in, and thirty go out. What remains from each jar? || 35 − 30 = ? || 8
 Five rupees. With one hundred jars, five hundred. || Rs 5 × 100 = Rs 500 MORE
