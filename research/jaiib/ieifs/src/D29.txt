@@ -1,0 +1,108 @@
+# D29 · "Six hundred and ten" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: D12.13 to D12.18 (credit scoring, credit information companies, reporting, score, rating and score compared).
+- Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026". CICRA, 2005; RBI (Commercial Banks – Credit Information Reporting) Directions, 2025, updated 1 July 2026.
+- Story: Asif's workshop (brake parts), Itarsi: Mythili, Deshraj, Anusuya; Asif. Case: Ulhas Commercial Bank, Kalyan: Smita, Parvez.
+- Greeting / goodbye: fresh for D29.
+===
+## Opening
+Asif, put the hammer down for half an hour, we want to talk about your six hundred and ten. || JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026
+The number goes from three hundred to nine hundred. It is kept by a credit information company. And once a year he may see it for nothing. Those were my questions. || SCORE: 300 to 900 · kept by a CREDIT INFORMATION COMPANY · FREE once a year
+From seven hundred and fifty on, banks are pleased. With six ten they say no, or they want more interest. || 750 and more: GOOD
+Today we look at how the number is made, who keeps it, what a bank must report, and what Asif can do if it is wrong. Then we put score and rating side by side. || 1. How it is made 2. Four companies 3. What banks report 4. If it is wrong 5. Score or rating
+## How is it made?
+Nobody has sat with Asif. A program reads his past, and counts. This is credit scoring. || CREDIT SCORING: a number from past credit behaviour
+It wants to answer one question. How likely is it that he pays the next loan? || PURPOSE: will this person repay?
+Five things go in. Did he pay in time? This weighs most. || 1. PAYMENT HISTORY (most important)
+How much of his limit does he use? If the card allows one lakh and he always uses ninety-five thousand, that looks like need. || 2. CREDIT UTILISATION
+How long has he had loans? Which kinds? And how often has he asked for new ones lately? || 3. LENGTH of history · 4. MIX of loans · 5. RECENT ENQUIRIES
+If a person never had a loan, there is no number. The report shows minus one, or no history. || −1 or NH = NO HISTORY
+That is not bad. The machine simply knows nothing about him. || Not bad, only unknown
+From which number to which goes the score? || Score: from … to …? || 6
+From three hundred to nine hundred. || 300 to 900
+A hundred to nine hundred, says an option. True? || "100 to 900": true? || 6
+False. || FALSE
+Which of the five things weighs most? || Most important factor? || 6
+Whether he paid in time. || PAYMENT HISTORY
+## Who keeps it?
+In ninety-nine a group under Siddiqui said, banks must tell each other who does not pay. || SIDDIQUI WORKING GROUP, 1999
+So in two thousand CIBIL was founded, the first in India. Today its name is TransUnion CIBIL. || CIBIL, 2000 → TRANSUNION CIBIL, India's FIRST
+There are four now. TransUnion CIBIL, Equifax, Experian and CRIF High Mark. || FOUR: TRANSUNION CIBIL · EQUIFAX · EXPERIAN · CRIF HIGH MARK
+Learn these four, for more than forty past questions ask which name does not belong. || Asked again and again: which one is NOT among them?
+ICRA does not belong, it rates bonds. CRISIL and CARE neither. And SEBI is a regulator. || NOT: ICRA · CRISIL · CARE (rating agencies) · SEBI (regulator)
+They are called credit information companies. The Reserve Bank registers them, under a law of two thousand five. || CREDIT INFORMATION COMPANIES: registered by RBI · CREDIT INFORMATION COMPANIES (REGULATION) ACT, 2005
+And they keep reports on people and on companies, both. || Reports on INDIVIDUALS and COMPANIES
+Equifax, ICRA, Experian. Which one is not a credit information company? || Equifax · ICRA · Experian: NOT a credit information company? || 7
+ICRA. || ICRA
+Who registers them, SEBI or the Reserve Bank? || Registered by? || 6
+The Reserve Bank. || RBI
+On whose advice was CIBIL founded? || CIBIL: which committee? || 6
+Siddiqui's. || SIDDIQUI, 1999
+## What must a bank do?
+At first a bank was a member of one company, and another bank of another. So each knew only half. || OLD: each bank with one company → half a picture
+In twenty fourteen a committee under Aditya Puri said, every lender must be a member of all of them. || ADITYA PURI COMMITTEE, 2014: member of ALL FOUR
+Banks, finance companies, housing companies, co-operative banks. All. || Every credit institution
+And it must be cheap. At most ten thousand rupees to join each company, and five thousand every year. || FEES per company: joining up to Rs 10,000 · yearly up to Rs 5,000
+The data goes in one form, the same for all. The uniform credit reporting format, U-C-R-F. The Reserve Bank prescribes it. || UNIFORM CREDIT REPORTING FORMAT (UCRF), prescribed by RBI
+There are three. One for people, two for firms, three for microfinance. || FORM 1: consumer · FORM 2: commercial · FORM 3: microfinance
+And how often? Since July twenty twenty-six every week. On the ninth, the sixteenth, the twenty-third, and the last day of the month. || SINCE JULY 2026: WEEKLY (9th, 16th, 23rd, last day)
+Must the bank ask Asif whether it may report him? No. The law allows it already. || Customer's consent: NOT needed, the ACT allows it
+Which committee wanted every lender to join all four companies? || Join ALL companies: which committee? || 7
+Aditya Puri's. || ADITYA PURI
+How much may joining cost, and how much each year? || Joining fee? yearly fee? || 8
+Ten thousand, and five thousand rupees. || Rs 10,000 · Rs 5,000
+What does U-C-R-F stand for? || UCRF? || 8
+Uniform credit reporting format. || UNIFORM CREDIT REPORTING FORMAT
+## What can Asif do?
+First, look. Each of the four must give him one full report every year for nothing. || FREE FULL CREDIT REPORT: once a calendar year from EACH company
+Looking at your own number does not make it worse. || Your own check does NOT lower the score
+And there it is. A card fee that he never owed, and beside it the word, settled. || Entry: "SETTLED"
+Settled means, he could not pay, and the bank gave up a part. That hurts for years. But he had only a quarrel about the bill. That must be written as disputed. || SETTLED: bank gave up a part · DISPUTED: a quarrel about the bill
+So he writes to the bank. It has twenty-one days, and the company nine more. || CORRECTION: bank 21 DAYS + company 9 DAYS = 30 DAYS
+After thirty days without an answer he gets a hundred rupees for every further day. || Later than 30 days: Rs 100 A DAY to the customer
+How often can he see his report for nothing? || Free report: how often? || 6
+Once a year from each company. || ONCE A YEAR
+In how many days must a mistake be corrected? || Correction within? || 6
+Thirty. || 30 DAYS
+What does he get for each day of delay? || Each day of delay? || 6
+A hundred rupees. || Rs 100
+## Score or rating?
+Nisar has letters, Asif has a number. Two brothers, and the exam loves to mix them. || NISAR: letters ↔ ASIF: number
+The rating is for bonds and companies. The score is mostly for people and small firms. || BONDS, COMPANIES ↔ PEOPLE, small firms
+The rating comes from an agency under SEBI. The score from a company under the Reserve Bank. || RATING AGENCY, SEBI ↔ CREDIT INFORMATION COMPANY, RBI
+The rating is made by people who look forward. The score by a program that looks back. || People, looking AHEAD ↔ program, looking BACK
+For the rating Nisar pays. For the score Asif pays nothing. || ISSUER PAYS ↔ borrower pays nothing
+And the rating hangs on every wall. The score is secret between him and those who lend. || PUBLIC ↔ CONFIDENTIAL
+Which one is public, the rating or the score? || Public: rating or score? || 6
+The rating. || RATING
+Letters from triple A to D. Rating or score? || AAA to D: which? || 6
+Rating. || RATING
+## Kalyan, Ulhas Commercial Bank
+Now let us test it at a loan desk. In Kalyan, Smita has four files at Ulhas Commercial Bank, and Parvez opens the first. || Ulhas Commercial Bank, Kalyan
+The report of a young nurse shows minus one. Is she a bad borrower? || Report shows −1: bad borrower? || 7
+No, she has no history. || NO HISTORY
+A shopkeeper paid a loan, but his report from another company does not show it. The lender was not a member there. Which committee ended that? || Loan missing, lender was not a member: which committee ended this? || 9
+Aditya Puri's. || ADITYA PURI
+A customer complained about a mistake on the first of the month. It was corrected after forty-two days. How much does he get? || 42 days − 30 = 12 × Rs 100 = ? || 14
+Twelve hundred rupees. || Rs 1,200
+The bank joins all four companies and pays the highest fees. What does it cost to join? || 4 × Rs 10,000 = ? || 9
+Forty thousand rupees. || Rs 40,000
+## Five questions, the way the paper asks them
+Asif has picked up his phone, and he writes down the answers. First. What is the range of a CIBIL score? || 1. CIBIL score: range? || 6
+Three hundred to nine hundred. || 300 to 900
+Second. Which was the first credit information company in India? || 2. First one in India? || 6
+CIBIL. || CIBIL
+Third. Under which law are they registered? || 3. Which law? || 7
+The Credit Information Companies Act of two thousand five. || CICRA, 2005
+Fourth. Which form is for firms, one, two or three? || 4. UCRF form for firms? || 6
+Form two. || FORM 2
+Fifth. May a telephone company use such data too? || 5. Telephone company: may it have access? || 6
+Yes, as a permitted user. || YES
+## From memory
+Hammer or no hammer, now without paper. Which four companies keep the scores? || M: SCORE 300 to 900, 750 good · paid in time, limit used, length, mix, enquiries → SIDDIQUI 1999 → CIBIL 2000 → FOUR: CIBIL, Equifax, Experian, CRIF (RBI, Act of 2005) → ADITYA PURI 2014: join all; 10,000 and 5,000 → UCRF, weekly → 30 DAYS, Rs 100 → SCORE ↔ RATING || 14
+TransUnion CIBIL, Equifax, Experian, and CRIF High Mark. || CIBIL · EQUIFAX · EXPERIAN · CRIF
+And who regulates them, and who regulates the rating agencies? || Score companies? rating agencies? || 7
+The Reserve Bank, and SEBI. || RBI ↔ SEBI
+On the way out Asif asks, I can put aside five hundred rupees a month, no more. Can I have a little of many shares with that? || Rs 500 a month: a little of many shares?
+You can. But who buys them for you, and who takes care that nobody runs off with the money? Mind the oil on the floor. || Who invests it? Who guards the money?

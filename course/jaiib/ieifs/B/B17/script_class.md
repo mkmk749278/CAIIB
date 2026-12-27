@@ -82,7 +82,7 @@ N017 · Nine hundred. The pensions stay outside.
 
 > 1 C: "900"
 
-N018 · To move from that income figure to GDP at market price, you add back the wear and tear of machines, and you add taxes minus subsidies.
+N018 · To move from that income figure to GDP at market price, you add back depreciation, the wear and tear of machines, and add taxes minus subsidies; going the other way, you reverse each step.
 
 > 1 C: "+ depreciation + net indirect taxes → GDP at market price"
 
@@ -170,7 +170,7 @@ N038 · Now divide the nominal GDP by the real GDP, and multiply by a hundred. S
 
 > 1 C: "60,000 ÷ 50,000 × 100 = 120"
 
-N039 · This number is the GDP deflator. It tells you that all prices together stand twenty per cent above the base year.
+N039 · This number is the GDP deflator, also called the implicit price deflator. It tells you that all prices together are twenty per cent above the base year.
 
 > 1 C: "GDP DEFLATOR = NOMINAL ÷ REAL × 100 · also IMPLICIT PRICE DEFLATOR"
 
@@ -254,7 +254,7 @@ N058 · Twenty twenty-two to twenty-three.
 
 ## What it is good for
 
-N059 · Divide the national income by the number of people, and you have the per capita income. It shows roughly how people live.
+N059 · Now, how do we use these GDP numbers in practice? First, divide national income by the number of people, and you get per capita income, which shows roughly how people live.
 
 > 1 C: "PER CAPITA INCOME = national income ÷ population"
 
@@ -278,7 +278,7 @@ N064 · Savings divided by fixed capital formation tells you how far we pay for 
 
 > 1 C: "SAVINGS ÷ GFCF = how far our own savings pay for investment"
 
-N065 · And the operating surplus, divided by the value added, is the owner's share of the cake.
+N065 · And the operating surplus, meaning the profit and surplus left for owners, divided by value added shows the owner's share of the cake.
 
 > 1 C: "OPERATING SURPLUS ÷ GVA = share of capital and owners"
 
@@ -326,7 +326,7 @@ N075 · The schools. People who have learned more also make more.
 
 ## Kumbakonam, Kaveri Delta Bank
 
-N076 · In Kumbakonam, Devaki has to give a talk at the college tomorrow, and she is nervous. Selvam plays the audience.
+N076 · Now let us test these ideas with four quick questions: in Kumbakonam, Devaki has to give a talk at a college tomorrow, and Selvam plays the audience to help her practise.
 
 > 1 C: "Kaveri Delta Bank, Kumbakonam"
 
