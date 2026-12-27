@@ -1,0 +1,118 @@
+# D10 · "The market that never sleeps" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: D5.1 to D5.4, D5.6 (foreign exchange market, evolution, settlement, quotes, participants, FEDAI).
+- Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026".
+- Story: Tawa Bank, Bhopal and Itarsi: Mythili, Anusuya, dealer Tarini; customer Halke (soya cake). Case: Kalisindh Mercantile Bank, Ujjain: Tarun, Lakshmi.
+- Greeting / goodbye: fresh for D10.
+===
+## Opening
+It is ten to six in the morning, and Tarini has already had two coffees. Sydney is awake, she says, so I am awake. || JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026
+Halke sold soya cake to Spain, for forty thousand dollars. He asked who changes them, and who fixes the price. || 40,000 dollars → rupees: where, whose price?
+The answer to the first is, a bank that has a licence for it. And to the second, nobody. Buyers and sellers do, day and night, all over the world. || A licensed bank · the MARKET makes the price
+We sit beside her for an hour, and look at this market. How large it is, how India came into it, how you read a price, who is in it, and who writes its customs. || 1. The market 2. India's road 3. Dates and prices 4. Who is in it 5. FEDAI
+## Larger than all others
+The foreign exchange market is the largest market in the world. In one day nine point six trillion dollars change hands. || LARGEST financial market: 9.6 TRILLION DOLLARS a day (April 2025)
+Three years before it was seven and a half. || Old: 7.5 trillion (2022)
+It has no hall. It is a net of banks and screens, over the counter. Some of it also runs on exchanges, for example currency futures. || Mostly OVER THE COUNTER (OTC) · a part on exchanges
+And it is open for twenty-four hours, five days a week. When Sydney gets tired, Tokyo works, then Singapore, London and New York. || 24 HOURS, 5 DAYS: Sydney → Tokyo → Singapore → London → New York
+You cannot buy one currency alone. You always give another one for it. So they come in pairs. || Always in PAIRS
+In nearly nine of ten deals the dollar is on one side. || DOLLAR on one side: about 89%
+And the thing that is traded most is not the plain purchase. It is the swap, four trillion a day. || MOST TRADED: FX SWAPS, 4 trillion a day (42%)
+Most of it happens in four places. London first, then America, Singapore and Hong Kong. || 75% in 4 places: UNITED KINGDOM · USA · SINGAPORE · HONG KONG
+And nobody writes a bill for the service. The bank earns by the small gap between its two prices. || No separate charge: the bank earns on the GAP between two prices
+Which is the largest financial market of all, shares or foreign exchange? || Largest market: shares or foreign exchange? || 6
+Foreign exchange. || FOREX
+What is traded most in it, spot or swaps? || Most traded: spot or swaps? || 6
+Swaps. || FX SWAPS
+In which city is most of it traded, London or New York? || Most trading: London or New York? || 6
+London. || LONDON (United Kingdom)
+## How India came into it
+For many years the government simply said what a dollar costs. First tied to the pound and gold, later to a basket of currencies. || FIXED RATE: after 1947 · 1975: BASKET of currencies
+Then came the crisis of ninety-one. And in March ninety-two India tried a thing with two prices. || MARCH 1992: TWO rates
+An exporter had to give forty per cent of his dollars at the low price of the State. For the other sixty he got the market price. || 40% at the OFFICIAL rate · 60% at the MARKET rate
+This was LERMS, the Liberalised Exchange Rate Management System. || LERMS = LIBERALISED EXCHANGE RATE MANAGEMENT SYSTEM
+It lived for only one year. Since March ninety-three there is one price, and the market makes it. || MARCH 1993: ONE, market-determined rate
+But the Reserve Bank does look on. When the rupee jumps too wildly, it buys or sells dollars. It does not hold a fixed price. That is a managed float. || MANAGED FLOAT: RBI only calms excessive VOLATILITY, no fixed target
+If it buys dollars, it pays with rupees, and suddenly there is too much money. So it sells bonds and takes the rupees back. This is sterilisation. || STERILISATION: removes the extra rupees by selling bonds
+In August ninety-four every rupee for trade and travel could be changed freely. That is current account convertibility. || AUGUST 1994: full CURRENT ACCOUNT CONVERTIBILITY
+For investments it is still limited. Twice a committee made a plan for that, both times led by Tarapore. || CAPITAL ACCOUNT: only partly · TARAPORE COMMITTEE, 1997 and 2006
+And the law changed too. FERA from seventy-three treated you like a thief. FEMA, since June two thousand, wants to make trade easy, and asks for a fine and not for prison. || FERA 1973 (criminal) → FEMA 1999, in force 1 JUNE 2000 (civil penalties)
+Halke sells ten thousand dollars under LERMS. How many of them must go at the official price? || LERMS, 10,000 dollars: at the official rate? || 9
+Four thousand. || 40% = 4,000
+In which month and year did the one market rate come? || One market rate: since? || 7
+In March nineteen ninety-three. || MARCH 1993
+What do we call it when the Reserve Bank takes the extra rupees away again? || Removing the extra rupees: called? || 7
+Sterilisation. || STERILISATION
+## Four dates and two prices
+When you agree on a price, the money does not move at once. The normal way is two working days later. This is spot. || SPOT: T+2, 2 WORKING days later
+If it moves today, it is called cash, or ready. If it moves tomorrow, it is called tom. || CASH / READY: T+0 · TOM: T+1
+And everything after the spot day is a forward. || FORWARD: after the SPOT date
+Do not mix it with shares. A share needs one day, a dollar two. || Shares T+1 · forex spot T+2
+Now look at Tarini's screen. Eighty-four rupees ten, and next to it eighty-four twelve. || 84.10 / 84.12
+Two prices, always from the view of the bank. The first is the bid, there the bank buys dollars. The second is the offer, there it sells. || BID 84.10: bank BUYS dollars · OFFER 84.12: bank SELLS
+So Halke, who brings dollars, gets the first one. The lower one. || Exporter gets the BID
+Forty thousand dollars at eighty-four ten. That is thirty-three lakh sixty-four thousand rupees. || 40,000 × 84.10 = Rs 33,64,000
+How is this price written? One dollar is so many rupees. The foreign money is fixed, and our money moves. This is a direct quote, and India uses it. || DIRECT QUOTE: 1 unit of FOREIGN currency = so many rupees
+And the other way round? One rupee is so many dollars. This is the indirect quote. You get it if you divide one by the price. || INDIRECT QUOTE: 1 ÷ rate
+One divided by eighty. A rupee is one and a quarter American cents. || 1 ÷ 80 = 0.0125 dollar
+A spot deal is made on a Monday. When does the money move? || Spot deal on Monday: settled on? || 7
+On Wednesday. || WEDNESDAY, T+2
+And one that is made on a Thursday? || Spot deal on Thursday? || 8
+On Monday. Saturday and Sunday do not count. || MONDAY
+An importer needs dollars. The screen says eighty-five twenty and eighty-five twenty-three. Which price does she pay? || Importer buys dollars: 85.20 / 85.23: pays? || 9
+Eighty-five twenty-three. The bank sells. || OFFER: 85.23
+One dollar is seventy-five rupees. How much is one rupee in dollars? || 1 dollar = 75 rupees: 1 rupee = ? || 12
+One divided by seventy-five, nought point nought one three three. || 1 ÷ 75 = 0.0133
+## Who sits in this market?
+On top the Reserve Bank, which keeps our reserves. Then the banks with a licence, the authorised dealers of the first category. || RBI · AUTHORISED DEALERS CATEGORY I: banks
+The primary dealers also have a small licence, category three. And for currency futures the exchanges and their clearing houses are allowed too. || PRIMARY DEALERS: category III · exchanges, clearing corporations: currency derivatives
+Brokers bring two banks together. They do not trade for themselves. || BROKERS: only bring parties together
+And then the customers. Halke, who sells soya cake. Dr Bhavna, whose son studies in Leeds. Funds from abroad. || Exporters, importers, students, investors
+A large firm may do more than a small one. It counts as non-retail if its net worth is five hundred crore, or its turnover a thousand crore. || NON-RETAIL USER: net worth Rs 500 CRORE OR turnover Rs 1,000 CRORE
+The word is or. One of the two is enough. || OR, not AND
+A firm has a net worth of four hundred crore and a turnover of one thousand two hundred crore. Is it non-retail? || Net worth 400 crore, turnover 1,200 crore: non-retail? || 9
+Yes, the turnover is enough. || YES
+Does a broker keep dollars of his own to sell? || Broker: sells own dollars? || 6
+No, he only brings the two sides together. || NO
+## The club of the dealers
+You remember FIMMDA, the club for bonds. For foreign exchange there is an older one, FEDAI. || FEDAI = FOREIGN EXCHANGE DEALERS' ASSOCIATION OF INDIA
+It was founded in nineteen fifty-eight. || Since 1958
+The banks made it themselves, it is not an office of the State. It writes the rules by which banks deal with each other and with customers. || SELF-REGULATORY: uniform RULES for forex business
+It also trains the staff of banks, and it helps when two members quarrel. || TRAINS bank staff · helps to settle disputes · speaks for members with RBI
+Members are the banks that have a licence, public, private and foreign ones, and co-operative banks too. || MEMBERS: public, private, foreign and CO-OPERATIVE banks with a licence
+Brokers are not members. FEDAI only gives them a certificate, it accredits them. || BROKERS: ACCREDITED, NOT members
+It does not make the price of the dollar. And one daily number that it gave before comes from FBIL since April twenty twenty-six. || Rate for the banks' overnight position: FBIL since 6 APRIL 2026 (old: FEDAI)
+Now the order of birth. The Indian Banks' Association in forty-six, then FEDAI, then FIMMDA in ninety-eight, and FBIL the youngest. || ORDER: IBA 1946 → FEDAI 1958 → FIMMDA 1998 → FBIL 2014
+Public bank, foreign bank, broker. Who cannot be a member of FEDAI? || Public bank · foreign bank · broker: NOT a member? || 7
+The broker. || BROKER
+Which one is the oldest, FEDAI, FIMMDA or the Indian Banks' Association? || Oldest: FEDAI, FIMMDA or IBA? || 7
+The Indian Banks' Association. || IBA, 1946
+## Ujjain, Kalisindh Mercantile Bank
+A cloth mill in Ujjain exports for the first time. At Kalisindh Mercantile Bank Tarun has their order, and Lakshmi listens in. || Kalisindh Mercantile Bank, Ujjain
+The mill brings twenty thousand dollars. The screen says eighty-four thirty and eighty-four thirty-three. Which price does it get? || 84.30 / 84.33: exporter gets? || 9
+Eighty-four thirty. The bank buys. || BID: 84.30
+The deal is made on a Friday, for spot. When does the money come? || Spot deal on Friday: settled on? || 8
+On Tuesday, two working days later. || TUESDAY
+The mill has a net worth of four hundred and twenty crore, and a turnover of nine hundred. Is it non-retail? || Net worth 420, turnover 900: non-retail? || 9
+No, neither of the two is reached. || NO
+And who wrote the rules that Tarun follows here? || Rules for forex business: written by? || 6
+FEDAI. || FEDAI
+## Five questions, the way the paper asks them
+London opens in ten minutes, so be quick. First. How many hours a day is this market open? || 1. Forex market: hours a day? || 6
+Twenty-four. || 24 HOURS, 5 days a week
+Second. In which year did LERMS begin? || 2. LERMS: year? || 6
+In nineteen ninety-two. || MARCH 1992
+Third. A deal is made today, and the money moves tomorrow. What is it called? || 3. Money moves tomorrow: called? || 6
+Tom. || TOM, T+1
+Fourth. Which quote does India use, direct or indirect? || 4. India: direct or indirect quote? || 6
+Direct. || DIRECT
+Fifth. In which year was FEDAI founded? || 5. FEDAI: year? || 6
+In nineteen fifty-eight. || 1958
+## From memory
+Before the phones start, look away from the screens. How did India go from the fixed price to the market? || M: FOREX: 9.6 trillion a day, 24 hours, OTC, dollar 89%, swaps → INDIA: fixed → LERMS 1992 (40 and 60) → one rate 1993 → current account 1994 → FEMA 2000 → DATES: cash T+0, tom T+1, spot T+2, forward → PRICES: bid = bank buys, offer = bank sells, direct quote → WHO: RBI, authorised dealers, brokers → FEDAI 1958, brokers accredited || 14
+From a fixed price, over two prices in ninety-two, to one market price in ninety-three. || FIXED → LERMS 1992 → MARKET 1993
+And when does spot settle? || Spot? || 6
+Two working days later. || T+2
+There, London calls. A bank wants to lend dollars for three months, and Tarini writes S-O-F-R plus a little. || 3 months, dollars: SOFR + ...
+Ten years ago she would have written LIBOR. It is gone. Why does a number die that the whole world used? Bring your own cup next time. || LIBOR is gone. Why?

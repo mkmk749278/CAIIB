@@ -27,7 +27,7 @@ Not in one go. It comes in three equal parts of two thousand, straight into the 
 His cousin has ten acres, and he is also a clerk in a government office. He gets nothing. The scheme leaves out those who already have a safe income, a government job for example, or an income on which they pay tax. || NOT for: government and PSU employees · income-tax payers · holders of constitutional posts
 In July twenty twenty-six the government decided to continue it for five more years. || Continued 2026-27 to 2030-31 · outlay Rs 3.15 lakh crore
 Now a neighbour, Gomti Bai. She owns three acres, but last year she sold a shop and paid income tax. Can she have the six thousand? || Three acres, and she paid income tax: yes or no? || 6
-No. Whoever pays income tax is outside, even with land. || Income-tax payer = excluded
+No. Anyone who pays income tax is not eligible, even if they own land. || Income-tax payer = excluded
 ## A box of colours
 The tractor stops, and Halke tells us about his grandfather. In the sixties the village ate wheat that came by ship from America. In a bad year they waited for the ship. || The 1960s: wheat from America, by ship
 Then came new seeds. The plants were short and strong, and they carried more grain, if you gave them water and fertiliser. High-yielding varieties. Within a few years the ships were no longer needed. || GREEN REVOLUTION: high-yielding seeds + fertiliser + irrigation · wheat and rice
@@ -38,10 +38,10 @@ Milk we know already. Its name was Operation Flood, and its father was Doctor Ve
 Then somebody found that a revolution needs a colour, and from there it never stopped. Most of them you can simply see. The sea is blue, so blue is fish. Mustard flowers are yellow, so yellow is oilseeds. || BLUE: fish · YELLOW: oilseeds
 An egg shines like silver, so silver is eggs and poultry. And a potato is round, so there is even a round revolution. || SILVER: eggs and poultry · ROUND: potato
 Honey is golden, and so is a ripe mango. The golden revolution is fruit, honey and the rest of horticulture. Its years were nineteen ninety-one to two thousand and three, and its father is Nirpakh Tutej. || GOLDEN: horticulture and honey · 1991 to 2003 · NIRPAKH TUTEJ
-A prawn is pink, and so is an onion. The pink revolution also takes in medicines and the meat trade, that is, the processing. The name that papers want with it is Durgesh Patel. || PINK: onions, prawns, medicines, meat and poultry · DURGESH PATEL
+A prawn is pink, and so is an onion. The pink revolution also covers medicines and meat processing, and the name that exams link with it is Durgesh Patel. || PINK: onions, prawns, medicines, meat and poultry · DURGESH PATEL
 Grey, like cement dust, is fertiliser. Red is meat and tomatoes. So if the paper says only meat, it is red, and prawns and onions are pink. Black, of course, is petroleum. || GREY: fertilisers · RED: meat and tomatoes · BLACK: petroleum
 And brown is leather and cocoa. The coffee that tribal farmers grow in the hills near Visakhapatnam is counted here too. || BROWN: leather, cocoa, non-conventional energy
-Now the only real trick in this box. If the word fibre stands behind the colour, it is a different thing. Golden fibre is jute, and silver fibre is cotton. || GOLDEN FIBRE = JUTE · SILVER FIBRE = COTTON
+Now the only real trick in this box. If the word fibre comes after the colour, it is a different crop altogether. Golden fibre is jute, and silver fibre is cotton. || GOLDEN FIBRE = JUTE · SILVER FIBRE = COTTON
 Rukhmini is standing at the roadside and waves. She has forty boxes of bees and a small orchard. Which colour is she? || Bees and an orchard: which colour? || 6
 Golden. || GOLDEN revolution
 Her brother in Bengal has a mill for jute bags, and he says he is golden as well. What does he have to add? || A jute mill: "golden" too? || 6
@@ -55,7 +55,7 @@ So a bank helps with special loans for farming that saves water and earns more. 
 On the way back we stop at the workshop. Vikas is twenty-three. Two years ago he repaired petrol scooters. Now he opens batteries, and he has a queue at the door. || Vikas: from petrol scooters to batteries
 What kind of business is that? It is young. It grows fast. There is something new in it every month, and people want to put money into it. We call that a sunrise sector. || SUNRISE SECTOR: young · fast growth · much innovation · investors interested
 Like the sun at six in the morning. It is not high yet, but everybody can see where it is going. || Not high yet, but rising
-If there is a sunrise, there must also be a sunset. The petrol workshop next door has the same tools as thirty years ago. Every month a customer less. That is a sunset sector. || SUNSET SECTOR: old technology · falling demand · fewer jobs
+If there is a sunrise, there must also be a sunset. The petrol workshop next door still uses the same tools as thirty years ago, and loses customers every month. That is a sunset sector. || SUNSET SECTOR: old technology · falling demand · fewer jobs
 Which industries does India count among the rising ones? Electric vehicles and solar power. Chips for computers. Artificial intelligence, space and drones. Payments by phone. || EVs · renewable energy · semiconductors · AI · space · drones · fintech
 Some papers have a longer list, with medicines, healthcare and food processing. That is also accepted. || Also in some lists: pharma · healthcare · electronics · food processing
 What is never on it is simple traditional farming. Farming is important, it feeds us all. But it is not young. || NOT sunrise: traditional agriculture
@@ -73,13 +73,13 @@ The government's own money, which is less than twenty thousand crore, and the in
 ## Two helpers in one workshop
 Now back into the workshop of Vikas, because we also want to know how people work there. He has two helpers. One of them, Lakhan, sits at a table and writes bills. The other, Sonu, comes when there is work, and is paid in the evening. || Lakhan and Sonu
 Lakhan used to work in a large factory. He had a letter with his working hours, a salary on the first of the month, paid leave, and money put aside for his old age. That is the organised sector, or the formal one. || ORGANISED (formal): registered · fixed terms · regular wages · provident fund, insurance, gratuity, paid leave
-Sonu has nothing of that. If he is ill, he earns nothing. No paper says that he works here at all. That is the unorganised sector, the informal one. || UNORGANISED (informal): not registered · no job security · no fixed hours · little social security
+Sonu has none of those benefits. If he falls ill, he earns nothing, and no paper even shows that he works here. That is the unorganised sector, or the informal sector. || UNORGANISED (informal): not registered · no job security · no fixed hours · little social security
 Most working Indians are like Sonu. The man on the scaffold, the woman who cleans three houses, the vegetable seller, the tailor in his doorway. || Most workers: construction · domestic work · street vendors · tiny workshops
 Many people think that organised means government, and unorganised means private. That is wrong. A large private software company is organised, and so is a registered private school. It depends on the registration and the terms of work, and not on the owner. || PRIVATE is not the same as UNORGANISED
 And those who drive for an app, or bring your dinner? The new labour laws give them a name for the first time. Gig and platform workers. || GIG and PLATFORM workers: named in the labour codes
 How can the government help a man like Sonu, if no list has his name? In twenty twenty-one it opened such a list, the e-Shram portal. Shram means labour. || E-SHRAM portal: 26 August 2021 · Ministry of Labour and Employment
 He enters his own details, nobody has to sign for him, and he gets a number for life. More than thirty-one crore people have done it. || Self-declaration → UNIVERSAL ACCOUNT NUMBER · over 31.48 crore registered (26 January 2026)
-Through the same portal he now reaches fourteen central schemes, for example insurance, and the ration card that works in every state. || One-stop solution: 14 central schemes
+Through the same portal he can now access fourteen central schemes, such as insurance and a ration card that works in every state. || One-stop solution: 14 central schemes
 Four people. A nurse in a registered private hospital, a mason who is paid by the day, a cook in three households, and a clerk of a private bank. Which two are in the organised sector? || Nurse · mason · cook · bank clerk: which two are organised? || 9
 The nurse and the clerk. Both have a private employer, and both are organised. || Nurse, bank clerk = organised
 ## Satna, Vindhya Bank
@@ -104,7 +104,7 @@ Agriculture. || AGRICULTURE
 Fifth. I give you three names. Kurien, Tutej, Patel. Which revolution belongs to each of them? || 5. Kurien · Tutej · Patel: which revolution? || 12
 Kurien to the white one, milk. Tutej to the golden one, fruit and honey. Patel to the pink one, prawns and onions. || Kurien = WHITE · Tutej = GOLDEN · Patel = PINK
 ## From memory
-The tractor is home again. Now drive the road once more with closed eyes. Halke's phone made a small noise. How much money was it, and after how many months will it make that noise again? || M: ONE ROAD, OLD AND NEW → SEASONS: kharif (rice, cotton) · rabi (wheat, mustard) · zaid (melon) → PM-KISAN: 3 × 2,000 = 6,000 → COLOURS: green, white, blue, yellow, silver, golden, pink, grey, brown, evergreen · "fibre": jute, cotton → SUNRISE and sunset · hydrogen 5 million tonnes by 2030 → WORK: organised and unorganised · e-Shram || 8
+The tractor is home again. Now retrace the road once more from memory. Halke's phone made a small noise. How much money was it, and after how many months will it make that noise again? || M: ONE ROAD, OLD AND NEW → SEASONS: kharif (rice, cotton) · rabi (wheat, mustard) · zaid (melon) → PM-KISAN: 3 × 2,000 = 6,000 → COLOURS: green, white, blue, yellow, silver, golden, pink, grey, brown, evergreen · "fibre": jute, cotton → SUNRISE and sunset · hydrogen 5 million tonnes by 2030 → WORK: organised and unorganised · e-Shram || 8
 Two thousand rupees. And there are three parts in a year, so after four months. || Rs 2,000 · every 4 months
 Which crop would you find in a wet field in August? || August, a field full of water: which crop? || 6
 Rice, the great kharif crop. || RICE = kharif
