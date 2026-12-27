@@ -1,0 +1,96 @@
+# B05 · "How one rupee becomes five" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: B3.2 (money multiplier, credit creation, velocity of money, with sums).
+- Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module B · May / June 2027".
+- Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customers: Salma (lorries), Mr Bakshi (tiles). Case: Bhadar Bank, Rajkot: Falguni, Jignesh.
+- Greeting / goodbye: fresh for B05.
+===
+## Opening
+Somebody has made money here, and it was not the printing press. I will show you who did it, and you will be surprised, because it was a woman with a ledger, in Itarsi, before lunch. || JAIIB Indian Economy & Indian Financial System · Module B · May / June 2027
+You remember the riddle. Forty-five lakh crore of base money, and more than two hundred lakh crore of broad money. Only the Reserve Bank may print, so who made the rest? || Base money 45, broad money over 200: who made the rest?
+The banks did. Not with paper, but with loans. || The BANKS, by lending
+Today we watch one deposit on its way through Itarsi. From this we get the money multiplier. Then we ask how fast money runs, and that is the velocity. || 1. How loans make money 2. The multiplier 3. Velocity 4. Sums
+## One deposit goes for a walk
+Salma, who owns the lorries, brings a thousand rupees in cash, and puts it into her account. Mythili writes it down. || Salma deposits Rs 1,000
+A bank does not leave this money lying there. It must keep a part, let us say ten per cent. That is a hundred. The remaining nine hundred may be lent. || Keep 10% = Rs 100 (reserve) · lend Rs 900
+Mr Bakshi needs nine hundred for tiles. He borrows the money, and pays the tile dealer. || Loan Rs 900 → the tile dealer is paid
+And what does the dealer do? He brings the nine hundred to his bank. || The dealer deposits Rs 900
+Now stop and count. Salma still has a thousand in her account. The dealer has nine hundred in his. That is nineteen hundred, and there was only one thousand in cash. || Deposits now: 1,000 + 900 = 1,900 · cash: still 1,000
+Nobody has printed anything. The loan has made the nine hundred. This is called credit creation. || CREDIT CREATION: loans make new deposits
+And it goes on. The dealer's bank keeps ninety, and lends eight hundred and ten. That money lands in a third account. || 1,000 → 900 → 810 → 729 → ...
+Each step is smaller than the one before, and in the end it is almost nothing. How much will it be, all together? || All together?
+You need not add it up. Divide one by the part that is kept back. Ten per cent is nought point one, and one by nought point one is ten. || 1 ÷ 0.10 = 10
+So a thousand can become ten thousand in deposits. || Rs 1,000 → up to Rs 10,000 of deposits
+Which part of a deposit makes no new loan, the part that is kept, or the part that is lent? || Which part creates no new money? || 6
+The part that is kept. So the more a bank must keep, the less new money comes. || More reserve → less new money
+## The multiplier
+This number, ten in our story, is the simple deposit multiplier. One, divided by the reserve ratio. || SIMPLE DEPOSIT MULTIPLIER = 1 ÷ RESERVE RATIO
+In real life it is always smaller. Some people keep their notes at home in a tin, and that part does not go for a walk. And some banks keep more than they must. || In real life less: cash kept at home, extra reserves
+So for a whole country we do it differently. We look at what came out in the end. We take the broad money, and divide it by the base money. || MONEY MULTIPLIER = BROAD MONEY ÷ RESERVE MONEY = M3 ÷ M0
+Base money is forty lakh crore, broad money two hundred and twenty. Two hundred and twenty by forty is five and a half. || M3 220 ÷ M0 40 = 5.5
+In words, each rupee of the Reserve Bank has become five and a half rupees. || Each rupee of base money → Rs 5.50 of broad money
+Which two do you need? The small one in the middle and the big one, M zero and M three. Not M one. || M3 and M0. Not M1.
+Two people worked this out, Milton Friedman and Anna Schwartz, both from America. Not Keynes, and not Robbins. || MILTON FRIEDMAN and ANNA SCHWARTZ
+What changes the number? The reserve ratio that the Reserve Bank orders. What the banks keep on top of it. And how much cash the people like to hold. || It depends on: CRR · EXCESS RESERVES · CASH-DEPOSIT RATIO
+Each of these three works in the same way. If it rises, the multiplier falls. || Any of them UP → multiplier DOWN
+Banks must also put a part of their money into government bonds. It is called SLR, and it has its own class later. It is not in this formula. || SLR securities: NOT in the formula
+Base money is a thousand crore, broad money five thousand crore. How large is the multiplier? || M0 = 1,000 cr · M3 = 5,000 cr: multiplier? || 9
+Five. || 5,000 ÷ 1,000 = 5
+In a year of fear, people take their money out of the bank and keep it at home. What happens to the multiplier? || People hold more cash at home: multiplier? || 8
+It falls. Money in a tin cannot be lent. || FALLS
+## When the ratio is cut
+Now the question that has come twice. The reserve ratio is lowered from fifteen per cent to ten. What happens to the money? || Reserve ratio 15% → 10%
+Banks keep less, so they can lend more. The money supply grows. || Less kept → more lent → MONEY SUPPLY UP
+And in figures. One by nought point one five is six point six seven. One by nought point one is ten. || 1 ÷ 0.15 = 6.67 · 1 ÷ 0.10 = 10
+So with a hundred crore of reserves, the most that the banks can make was about six hundred and sixty-seven crore. Now it is a thousand crore. || Rs 100 cr: 666.67 cr → 1,000 cr
+Now you. The ratio goes from twelve per cent to eight. How large was the multiplier before, and how large is it now? || 12% → 8%: multiplier before? After? || 20
+One by nought point one two is eight point three three. One by nought point nought eight is twelve and a half. || 8.33 → 12.5
+On your exam calculator you type one, divide, point one two, equals. || Keys: 1 ÷ .12 = 8.33 · 1 ÷ .08 = 12.5
+And if the ratio is four per cent, and nobody keeps cash at home? || Ratio 4%: multiplier? || 12
+Twenty-five. || 1 ÷ 0.04 = 25
+## How fast does it run?
+Deshraj takes one hundred rupee note, and makes a small cross on it with a pencil. Then he buys tea leaves with it. || One marked note
+The tea seller pays the milkman with it. The milkman buys rope. By evening the note has bought things for three hundred rupees, and it is still only one note. || 1 note, 3 purchases: Rs 300 of business with Rs 100
+How often a rupee changes hands in a year, that is the velocity of money. || VELOCITY OF MONEY: how often one unit of money buys goods and services in a year
+For the whole country you cannot make crosses. So you calculate. You take the value of all that the country has made and sold in the year, and divide it by the money. || VELOCITY = NOMINAL GDP ÷ MONEY SUPPLY (M3)
+GDP three hundred lakh crore, money two hundred lakh crore. Three hundred by two hundred is one and a half. Each rupee was used one and a half times. || 300 ÷ 200 = 1.5 times a year
+A man called Fisher wrote it as an equation. Money times its speed is the same as prices times goods. || IRVING FISHER: M × V = P × Y
+On the left is what was paid. On the right is what was bought. Those must be the same, because each purchase has two sides. || Paid = bought
+Think of the year when everything was closed. The money was there, but nobody spent it. The velocity fell, and so did the business of the country. || V falls, M the same → nominal GDP falls
+Which number goes on top, the money or the GDP? || Velocity: what stands on TOP? || 6
+The GDP. || GDP ÷ MONEY
+And do not mix up the two. The multiplier asks how much money grew out of one rupee. The velocity asks how often it ran. || MULTIPLIER: how MUCH money · VELOCITY: how OFTEN it is used
+The multiplier has M three on top, and here it is at the bottom. || M3 ÷ M0 · GDP ÷ M3
+Broad money divided by reserve money. Is this the multiplier or the velocity? || Broad money ÷ reserve money = ? || 6
+The multiplier. || MULTIPLIER
+## Rajkot, Bhadar Bank
+In Rajkot, Falguni is preparing a talk for new officers, with one small invented country. Jignesh plays the student. He has a calculator, and so do you. || Bhadar Bank, Rajkot: an invented country
+Reserve money thirty lakh crore, broad money one hundred and sixty-five lakh crore. What is the multiplier? || M0 = 30 · M3 = 165: multiplier? || 14
+One hundred and sixty-five by thirty is five and a half. || 5.5
+The GDP is two hundred and ninety-seven lakh crore. How large is the velocity? || GDP = 297 · M3 = 165: velocity? || 16
+Two hundred and ninety-seven by one hundred and sixty-five is one point eight. || 1.8 times a year
+The reserve ratio is cut from ten per cent to five. What does the simple multiplier become? || Ratio 10% → 5%: simple multiplier? || 12
+It goes from ten to twenty. || 10 → 20
+And the velocity falls to one and a half, while the money stays at one hundred and sixty-five. How large is the GDP now? || V = 1.5, M3 = 165: GDP? || 18
+One hundred and sixty-five times one and a half is two hundred and forty-seven point five lakh crore. || 247.5 lakh crore
+## Five questions, the way the paper asks them
+The marked note has come back to Deshraj, with a tea stain. For each hand that it went through, one question. First. How is the money multiplier defined? || 1. Money multiplier = ? || 7
+Broad money divided by reserve money. || M3 ÷ M0
+Second. Who developed it? || 2. Who developed it? || 6
+Friedman and Schwartz. || MILTON FRIEDMAN · ANNA SCHWARTZ
+Third. The reserve ratio goes up. What happens to the money supply? || 3. Reserve ratio up: money supply? || 6
+It falls. || FALLS
+Fourth. How do we call the number of times that a rupee is used in a year? || 4. How often a rupee is used in a year? || 6
+The velocity of money. || VELOCITY
+Fifth. Cash kept by the people, extra reserves, SLR bonds. Which one does not touch the multiplier? || 5. Cash held · extra reserves · SLR bonds: which does NOT affect the multiplier? || 8
+The SLR bonds. || SLR SECURITIES
+## From memory
+Follow the thousand rupees once more, from Salma to the tile dealer. Why does the money become more? || M: A DEPOSIT GOES FOR A WALK → keep a part, lend the rest → loan = new deposit → SIMPLE: 1 ÷ reserve ratio → COUNTRY: M3 ÷ M0 (Friedman, Schwartz) → DOWN if: CRR, extra reserves, cash at home rise → SPEED: GDP ÷ M3 · M × V = P × Y || 12
+Because each loan lands in another account, and is a new deposit there. || LOAN → NEW DEPOSIT
+Which two formulas have we had? || Multiplier? Velocity? || 10
+Broad money by reserve money, and GDP by broad money. || M3 ÷ M0 · GDP ÷ M3
+And when the reserve ratio is lowered, what then? || Ratio lowered? || 6
+The multiplier rises, and there is more money. || MORE MONEY
+More money, and it runs faster. That sounds wonderful. But the trains bring no more wheat than before, and the cows give no more milk. What happens at Guddi's cart, when everybody has more notes in the hand, and the fruit is the same? || More money, the same fruit: what happens at Guddi's cart?
+If a note with a small cross ever comes into your hands, greet Deshraj. || A small pencil cross

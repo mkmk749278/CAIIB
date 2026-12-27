@@ -1,0 +1,104 @@
+# B02 · "The second mango" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: B2.1 to B2.3 (demand: schedule, law, curve, exceptions, what shifts it, elasticities).
+- Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module B · May / June 2027".
+- Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customer: Guddi (fruit cart). Case: Brahmani Bank, Rourkela: Swati, Joseph Kullu.
+- Greeting / goodbye: fresh for B02.
+===
+## Opening
+You have mango on your chin. Never mind, Guddi has seen worse. Her cart is standing under the bridge at Itarsi, and it is the first week in which the mangoes are really sweet. || JAIIB Indian Economy & Indian Financial System · Module B · May / June 2027
+The first kilo you took for sixty rupees. For the second you would pay forty. And the third you would not want at all. It was the same fruit, and I asked you why. || 1st kilo: Rs 60 · 2nd: Rs 40 · 3rd: no, thank you
+Because you are full. The first mango is a feast, the second is nice, the third is only a mango. || Each further mango gives less joy
+This small feeling in your stomach carries the whole class. From it we get the law of demand, its three famous exceptions, and the sums. Mythili from Tawa Bank writes down what Guddi sells. || The feeling → the law → the exceptions → what moves demand → the sums
+## Less and less joy
+The joy that one more piece gives you is called marginal utility. Marginal means, one more. || MARGINAL UTILITY = extra satisfaction from ONE MORE unit
+And that it becomes smaller each time is a law, the law of diminishing marginal utility. || LAW OF DIMINISHING MARGINAL UTILITY: each further unit adds LESS
+But careful. The joy in all still grows, only more slowly. After two mangoes you are happier than after one. Not until the extra joy is zero does the total stop growing. || TOTAL utility still rises, more and more slowly, until marginal utility = 0
+After the third mango the extra joy is zero. After the fourth you feel ill. What has happened to the total joy with the fourth one? || Extra joy of the 4th mango is below zero: what happens to the total? || 7
+It goes down. || TOTAL utility falls
+## Guddi's list
+Now look at Mythili's list. At eighty rupees a kilo Guddi sells ten kilos a day. At sixty she sells twenty, and at forty she sells thirty-five. || Price Rs 80 → 10 kg · Rs 60 → 20 kg · Rs 40 → 35 kg
+Such a table is called a demand schedule. It says how much people want to buy, and can pay for, at each price. || DEMAND SCHEDULE: a table of price and quantity demanded
+If you add up what all families in Itarsi want at each price, it is the demand of the whole market. || MARKET demand = sum of all buyers at each price
+And if you draw the table, you get a line. The price goes up the side, the quantity goes along the bottom. || GRAPH: PRICE on the vertical (Y) axis · QUANTITY on the horizontal (X) axis
+The line runs down, from the top left to the bottom right. High price, little is sold. Low price, a lot is sold. || DEMAND CURVE: slopes DOWN from left to right
+That is the law of demand. If the price goes up, people buy less, as long as everything else stays as it is. || LAW OF DEMAND: price up → quantity demanded down, other things equal
+These last words matter. If Guddi raises her price on the day when a train with six hundred pilgrims stops, she sells more all the same. The law is not broken. Something else has changed. || "Other things equal" = CETERIS PARIBUS
+A student writes, a normal demand curve goes upwards. What do you think of it? || "A normal demand curve slopes upwards" || 6
+Wrong, it goes down. || DOWNWARD
+## Two reasons why we buy less
+Why do people buy less, when the price goes up? There are two reasons, and the paper wants both names. || Price up → less bought: two effects
+Mangoes get dearer, so you look at the bananas beside them. You take something else. This is the substitution effect. || 1. SUBSTITUTION EFFECT: we switch to something cheaper
+And the second is quieter. Your salary is the same, but it is worth less now, because you get fewer things for it. As if you had become a little poorer. This is the income effect. || 2. INCOME EFFECT: the same money buys less
+Petrol goes up. Ravi takes the bus to work instead of his scooter. Which effect is it? || Petrol dearer → bus instead of scooter: which effect? || 6
+The substitution effect. || SUBSTITUTION
+## Three who break the law
+Now the exceptions, and nearly fifty past questions are about them. In three cases people buy more when the price goes up. || EXCEPTIONS: price up → MORE is bought
+The first is sad. A poor family lives on coarse rice, and now and then there are vegetables. The rice gets dearer. After buying it there is no money left for vegetables. So what do they eat? Even more rice. || A very poor family: rice dearer → no money for vegetables → MORE rice
+This is a Giffen good. It is a cheap staple food for the very poor, and there is nothing cheaper to replace it. || GIFFEN GOOD: a cheap staple, no close substitute · the income effect wins
+Shirts, a meal in a restaurant, these are never Giffen goods. || NOT Giffen: clothes, restaurant meals
+The second is vain. A handbag for three lakh rupees. If it cost three hundred, the lady would not want it. She buys the price, and not the bag. || VEBLEN GOOD: a luxury bought as a STATUS SYMBOL
+An economist called Thorstein Veblen described this. He called it conspicuous consumption, that means, buying so that others see it. || THORSTEIN VEBLEN: CONSPICUOUS CONSUMPTION
+And the third is a fear. Gold goes up today, and everybody thinks that it will go up even more tomorrow. So they run and buy. || EXPECTATION of a further rise: buy now
+One more word, the snob effect. The lady sees that her neighbour has the same bag, and she does not like hers any more. The more people have it, the less she wants it. || SNOB EFFECT: demand falls because MANY others have it
+So Giffen is for the poor, and Veblen is for the rich. Both break the same law. Which law is that? || Giffen and Veblen break which law? || 6
+The law of demand. || LAW OF DEMAND
+A watch for nine lakh rupees sells better after its price was raised. Giffen or Veblen? || A Rs 9 lakh watch sells better at a higher price: Giffen or Veblen? || 6
+Veblen. People buy it to show it. || VEBLEN
+## To walk on the line, or to move it
+Now comes the point where most people lose marks. Guddi lowers her price from sixty to forty, and sells more. She walks down on her own line. || Own price changes → MOVEMENT ALONG the curve
+Only one thing makes her walk on the line, the price of the mango itself. If it falls and more is sold, this is called extension. If it rises, contraction. || Price down → EXTENSION · price up → CONTRACTION
+But then a doctor says on television that mangoes are good for the heart. The price is the same, and still she sells twice as much. The whole line has moved to the right. || Something ELSE changes → the whole curve SHIFTS
+What can move the line? Income first. If people earn more, they buy more fruit. || SHIFT: 1. INCOME
+Is it so with everything? No. The coarse rice of the poor family. If they earn more, they buy less of it, and take a better one. Such a thing is called inferior. || NORMAL good: income up → demand up · INFERIOR good: income up → demand DOWN
+Second, the price of other things. If bananas get dearer, people come to Guddi. Bananas and mangoes replace each other, they are substitutes. || 2. RELATED GOODS · SUBSTITUTES: banana dearer → mango demand UP
+And if petrol gets dearer, fewer cars are sold, because they belong together. Those are complements. || COMPLEMENTS: petrol dearer → car demand DOWN
+Then taste, like after the doctor. The number of people. And what they expect for tomorrow. || 3. TASTE · 4. POPULATION · 5. EXPECTATIONS
+Three things happen. Guddi lowers her price. A college opens beside her with two thousand students. And apples become dearer. Which of these does not move the line? || Own price falls · a college opens · apples dearer: which does NOT shift the curve? || 9
+Her own price. With this she only walks along the line. || OWN PRICE = movement along the curve
+A clerk is promoted and gets a higher salary. What happens to his demand for inferior rice? || Higher salary: demand for an inferior good? || 6
+It falls. The line moves to the left. || Shifts LEFT
+## How strongly do they react?
+Guddi asks a very sensible question. If I raise my price, how many customers will I lose? || How strongly do buyers react?
+The answer is a number, the elasticity. You ask, by how many per cent did the quantity change, and by how many per cent the price? And divide the first by the second. || PRICE ELASTICITY = % change in QUANTITY ÷ % change in PRICE
+Yesterday the price went up by ten per cent, from a hundred to a hundred and ten. The quantity fell by twenty per cent, from fifty kilos to forty. Twenty by ten is two. || Price 100 → 110 = +10% · quantity 50 → 40 = −20% · 20 ÷ 10 = 2
+Two is more than one. The customers react strongly, the demand is elastic, like a rubber band. || More than 1 = ELASTIC (strong reaction)
+And salt? If salt doubles in price, you still put it into the dal. The quantity hardly moves. This is less than one, inelastic. || Less than 1 = INELASTIC, e.g. salt
+What does that mean for the money in the box? If the demand is elastic, Guddi earns more when she lowers her price. With salt it is the other way round. || ELASTIC: price down → total income UP · INELASTIC: price up → total income UP
+Now you. The price of umbrellas falls by ten per cent, and four per cent more are sold. How large is the elasticity, and what kind is it? || Price −10%, quantity +4%: elasticity? Which kind? || 12
+Four by ten is nought point four. Less than one, so it is inelastic. || 4 ÷ 10 = 0.4 → INELASTIC
+There are two sisters of this number. Instead of the price you can take the income. If it is above zero, the good is normal, and below zero it is inferior. || INCOME ELASTICITY: positive = NORMAL · above 1 = luxury · negative = INFERIOR
+Or you take the price of another thing. Tea gets dearer, and more coffee is sold. Plus, so they are substitutes. Petrol gets dearer, and fewer cars are sold. Minus, complements. || CROSS ELASTICITY: PLUS = substitutes · MINUS = complements
+Petrol goes up by ten per cent, and car sales fall by five per cent. What is the cross elasticity, and what are the two for each other? || Petrol +10%, cars −5%: cross elasticity? || 12
+Minus nought point five. They are complements. || −5 ÷ 10 = −0.5 → COMPLEMENTS
+## Rourkela, Brahmani Bank
+To Rourkela now. Brahmani Bank is looking at the shop of a customer before it gives him a larger limit. Joseph has watched him for a week, and Swati wants to know what it means. || Brahmani Bank, Rourkela
+When the shop next door raised the price of coffee, our customer sold more tea. What are tea and coffee for each other? || Coffee dearer, more tea sold: they are ...? || 6
+Substitutes. || SUBSTITUTES
+Since the steel plant pays more, he sells less of the cheapest millet. What kind of good is it? || Wages up, less cheap millet sold: which kind of good? || 6
+An inferior one. || INFERIOR
+He lowered the price of umbrellas, and sold a few more. Did the line move, or did he walk along it? || Own price down, more sold: shift or movement? || 6
+He walked along it. || MOVEMENT along the curve
+And he wants to sell salt more cheaply, to earn more. What does Swati advise? || Cheaper salt, to earn more: good idea? || 8
+Not to do it. Salt is inelastic. He would sell hardly any more, and earn less. || INELASTIC: a lower price means less income
+## Five questions, the way the paper asks them
+Guddi weighs out five kilos, and with each comes one question. First. What stands on the Y axis of a demand curve, price or quantity? || 1. The Y axis: price or quantity? || 6
+The price. || PRICE
+Second. What does a demand schedule show? || 2. A demand schedule shows? || 7
+How much is wanted at each price. || QUANTITY demanded at each PRICE
+Third. Who spoke of conspicuous consumption? || 3. Conspicuous consumption: who? || 6
+Veblen. || THORSTEIN VEBLEN
+Fourth. A person buys fewer things at a higher price for two reasons. How are the two effects called? || 4. The two effects? || 7
+Substitution effect and income effect. || SUBSTITUTION · INCOME
+Fifth. Income goes up, taste changes, the price of the good itself falls. Which of these is only a movement along the curve? || 5. Income up · taste changes · own price falls: which is only a MOVEMENT? || 7
+The good's own price. || OWN PRICE
+## From memory
+The basket is almost empty. Say it with the mango. Why is the second one worth less, and what does the line look like that comes from it? || M: THE SECOND MANGO → less joy each time → DEMAND: schedule, curve goes down · price on Y → WHY: substitution + income effect → EXCEPTIONS: Giffen (poor) · Veblen (show) · expectations → MOVE on the line: own price · SHIFT: income, related goods, taste, population, expectations → ELASTICITY: % quantity ÷ % price || 12
+Each further one gives less joy. So people buy more only at a lower price, and the line goes down. || DIMINISHING UTILITY → DOWNWARD curve
+Who is Giffen, and who is Veblen? || Giffen? Veblen? || 8
+Giffen is the cheap staple of the poor. Veblen is the luxury that is bought for show. || GIFFEN: poor · VEBLEN: show
+And how do you count the price elasticity? || Price elasticity? || 8
+Per cent of the quantity, divided by per cent of the price. || % quantity ÷ % price
+So far we have looked only at the buyers. But when mangoes cost more, somebody else gets busy at four in the morning. What do the farmers do when the price goes up? And at which price do the two sides meet in the end? || Price up: what do the FARMERS do? Where do both sides meet?
+Guddi gives you the last mango for nothing. You know what it is worth to you now. || The last mango

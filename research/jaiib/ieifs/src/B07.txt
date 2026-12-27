@@ -1,0 +1,107 @@
+# B07 · "Two bags, two numbers" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: B3.5 (CPI, WPI, GDP deflator, weights, base years, the inflation target).
+- Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module B · May / June 2027 · rules as on 31 December 2026".
+- Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customers: Kashibai (pension), Badri (grain trader). Case: Tapti Commercial Bank, Bhusawal: Rohini, Farooq.
+- Greeting / goodbye: fresh for B07.
+===
+## Opening
+It rained in the night, and Guddi has wiped her slate. Sixty again. Good for us. But in the newspaper on the tea table there is another number, and it is the one that moves the whole country. || JAIIB Indian Economy & Indian Financial System · Module B · May / June 2027 · Rules as on 31 December 2026
+Prices rise by so many per cent, it says. For whom? Kashibai buys rice and medicine, Badri buys wheat by the wagon. Whose bag was weighed there, and who has packed it? || Whose bag? Who packs it?
+There are two bags. One is a shopping bag, and the other one is a wagon. And there is a third measure that has no bag at all. || 1. The shopping bag: CPI 2. The wagon: WPI 3. No bag: GDP DEFLATOR
+At the end we look at the number that the Reserve Bank must defend. || 4. The target
+Careful with old notes. In twenty twenty-six both bags were packed again, and nearly every figure in them has changed. || 2026: new base years for both
+## The shopping bag
+The shopping bag is the Consumer Price Index, the CPI. It asks what a family pays in the shop. || CPI = CONSUMER PRICE INDEX: what households pay, RETAIL prices
+And a family does not buy only things. It pays rent too, the bus, the doctor and the barber. So goods and services are both in it. || CPI: GOODS and SERVICES
+Who packs it? An office that asks thousands of families what they spend their money on. It is the National Statistical Office, in the Ministry of Statistics. || Compiled by NSO: NATIONAL STATISTICAL OFFICE, Ministry of Statistics (MoSPI)
+If families spend a lot on food, food weighs a lot in the bag. That is what a weight means. || WEIGHT = share of family spending
+Every bag needs a year to compare with, and this year is set at a hundred. It is called the base year. Until the beginning of twenty twenty-six it was twenty twelve. || BASE YEAR = 100 · old CPI base: 2012
+In fourteen years life changes. In twenty twelve nobody paid for streaming films. So since February twenty twenty-six the base is the year twenty twenty-four. || NEW: base 2024 = 100, since 12 February 2026
+The bag has become bigger too. Three hundred and fifty-eight things are in it now, and fifty of them are services. || 358 items: 308 goods + 50 services (old: 299)
+And food has become lighter. Before, it was nearly forty-six per cent of the bag, now it is about thirty-seven. Why? When people earn more, they do not eat twice as much. They spend it on other things. || FOOD & BEVERAGES: about 36.75% (old: about 45.86%)
+The number comes out every month. || CPI: MONTHLY
+Older question papers still say twenty twelve. If both years stand in the options, which one do you take? || Base year of the CPI today? || 6
+Twenty twenty-four. || 2024
+And there is a trap with a third year, twenty sixteen. That belongs to a smaller sister, the index for industrial workers. The Labour Bureau makes it, and wages are adjusted by it. || CPI-IW (industrial workers): base 2016 · LABOUR BUREAU
+## The wagon
+Now to Badri. He buys no bus ticket, he buys a wagon of wheat, and steel wire by the ton. What the big traders pay is in the Wholesale Price Index, the WPI. || WPI = WHOLESALE PRICE INDEX: prices in bulk trade
+This one is not made by the statisticians. It comes from the Office of the Economic Adviser, in the Ministry of Commerce and Industry. || Compiled by OFFICE OF ECONOMIC ADVISER, Ministry of Commerce and Industry
+You can remember it by the person. The family is counted by the statistical office, and the trader by the trade ministry. || Family → statistics ministry · trader → commerce ministry
+There are only goods in the wagon, no haircuts. And the price is the one at the factory gate, without taxes and without transport. It is called the basic price. || WPI: goods only · BASIC PRICE, without net taxes, trade and transport margins
+And in the wagon there are three heaps. The smallest is fuel and power, about fourteen per cent. Then what comes from the fields and the mines, about twenty-three. || FUEL & POWER 14.11% · PRIMARY ARTICLES 22.76%
+And the largest by far is what the factories make, about sixty-three. || MANUFACTURED PRODUCTS 63.13%: the highest weight (old: 64.23%)
+The wagon also has a new base year. It was twenty eleven to twelve. Since June twenty twenty-six it is twenty twenty-two to twenty-three. || WPI base: 2022-23, since June 2026 (old: 2011-12)
+This one comes out every month, too. || WPI: MONTHLY
+Together with it, something new was born, the Producer Price Index. It follows what the makers get, and what they pay for their materials. There is even one for seven services. || PRODUCER PRICE INDEX (PPI), new in 2026: output · input · 7 services
+What the makers pay is measured with taxes and transport, because they really pay that. || INPUT PPI: at PURCHASER'S PRICE
+What weighs most in the family's bag, and what weighs most in the wagon? || Heaviest in CPI? In WPI? || 9
+Food in the bag. Factory goods in the wagon. || CPI: FOOD · WPI: MANUFACTURED PRODUCTS
+Diesel for lorries jumps, and also steel, but bread and rent do not move. Which index feels it first? || Diesel and steel jump: which index first? || 7
+The WPI. || WPI
+And who publishes the CPI? || Who publishes the CPI? || 6
+The National Statistical Office. || NSO, MoSPI
+## No bag at all
+Both bags have a hole. No family buys a bridge, and no trader a tank. So a lot of what the country makes is in no bag. || What no bag shows: bridges, machines, government services
+The third way takes everything that India makes in a year. You count it twice. Once with this year's prices, that is the nominal GDP. || NOMINAL GDP: at this year's prices
+And once with the prices of the base year, as if nothing had become dearer. That is the real GDP. || REAL GDP: at base-year prices
+Now divide the first by the second, times a hundred. What comes out is only the price part. This is the GDP deflator. || GDP DEFLATOR = NOMINAL GDP ÷ REAL GDP × 100
+Nominal twelve hundred, real one thousand. Twelve hundred by one thousand times a hundred is a hundred and twenty. || 1,200 ÷ 1,000 × 100 = 120
+In the base year it was a hundred. So prices are twenty per cent higher than then. || 120 → prices 20% above the base year
+What we buy from abroad is not in it, because India did not make it. || Deflator: all DOMESTIC output, NO imports
+And because the GDP is counted every three months, this number comes every three months too, not every month. || DEFLATOR: QUARTERLY and yearly
+The deflator stands at one hundred and ten. What does this tell you? || Deflator 110: meaning? || 7
+Prices are ten per cent higher than in the base year. || +10% since the base year
+Nominal GDP six hundred, real GDP three hundred. How large is the deflator? || Nominal 600, real 300: deflator? || 9
+Two hundred. || 200
+## Three small sums
+At the end of one year the CPI stood at one hundred and eighteen. A year later it was one hundred and twenty-four point six. How high was inflation? || CPI 118 → 124.6
+The difference is six point six. Divide it by the old number, by one hundred and eighteen. That is nought point nought five five nine, so about five point six per cent. || 6.6 ÷ 118 = 0.0559 → 5.59%
+Now try one alone. The index goes from two hundred to two hundred and ten. || Index 200 → 210
+What is the inflation? || Inflation? || 12
+Ten by two hundred, five per cent. || 5%
+The second kind goes backwards. In December the index was one hundred and eighty-nine. That was nought point one per cent less than in November. What was it in November? || December 189 = 0.1% LESS than November. November?
+Many take a little from one hundred and eighty-nine. But November was the larger one. December is ninety-nine point nine per cent of November. || 189 = 99.9% of November
+So divide by nought point nine nine nine. One hundred and eighty-nine point one nine. || 189 ÷ 0.999 = 189.19
+## The number to defend
+Which of the three does the Reserve Bank look at? It has chosen the family's bag, the CPI, in twenty fourteen. || RBI uses the CPI (headline), adopted in 2014
+Why not the wagon? Because people buy bread, and not wagons, and because the wagon has no services. || Families pay retail prices, and services too
+And how much may prices rise? The aim is four per cent. Two above and two below are allowed. So everything between two and six is all right. || TARGET: CPI 4%, tolerance ±2% → 2% to 6%
+The central government sets this for five years, after talking to the Reserve Bank. In March twenty twenty-six it said the same again, up to March twenty thirty-one. || Set by the CENTRAL GOVERNMENT for 5 years: 1 April 2026 to 31 March 2031 (before: 2021 to 2026)
+And what if it goes wrong? One bad month is not enough. If the average is outside for three quarters, one after the other, the Reserve Bank has failed. || FAILURE: average outside 2% to 6% for THREE quarters in a row
+Then it must write a letter to the government. Why it happened, what it will do, and by when it will be in order. || RBI's written REPORT to the Central Government: reasons, remedies, time (Section 45ZN)
+Inflation is at six and a half per cent for two months, and then at five. Has the Reserve Bank failed? || 6.5% for two months, then 5%: failed? || 8
+No. It takes three quarters, not two months. || NO
+What is the highest inflation that is still allowed? || Upper limit? || 6
+Six per cent. || 6%
+## Bhusawal, Tapti Commercial Bank
+In Bhusawal, Rohini reads the note that Farooq has written for the head office. She has a red pencil behind her ear, and the note is short. || Tapti Commercial Bank, Bhusawal
+He writes, the wholesale index is published by the National Statistical Office. Does she need the red pencil? || "WPI is published by the NSO": right? || 7
+Yes. It is the Office of the Economic Adviser. || WRONG: OFFICE OF ECONOMIC ADVISER
+Nominal GDP nine hundred and ninety, real GDP eight hundred and twenty-five. He writes, the deflator is one hundred and twenty. Is it right? || 990 ÷ 825 × 100 = 120? || 14
+Yes. || RIGHT
+The CPI went from one hundred and four to one hundred and nine point two. How much inflation is that? || CPI 104 → 109.2: inflation? || 14
+Five point two by one hundred and four is five per cent. || 5%
+And is that inside the band? || Inside the band? || 6
+Yes, five is between two and six. || YES: 2% to 6%
+## Five questions, the way the paper asks them
+Badri's wagon is being unloaded. Five sacks, five questions. First. Which index does the Reserve Bank use for its policy? || 1. RBI's inflation measure? || 6
+The CPI. || CPI (headline)
+Second. How often is the WPI published? || 2. WPI: how often? || 6
+Monthly. || MONTHLY
+Third. Which group has the highest weight in the WPI? || 3. Highest weight in the WPI? || 6
+Manufactured products. || MANUFACTURED PRODUCTS
+Fourth. What is the formula of the GDP deflator? || 4. GDP deflator = ? || 7
+Nominal by real, times a hundred. || NOMINAL ÷ REAL × 100
+Fifth. What is the target up to twenty thirty-one? || 5. Inflation target up to 2031? || 6
+Four per cent, plus or minus two. || 4% ± 2%
+## From memory
+Put the two bags side by side on the table. Who packs which one, and what is inside? || M: TWO BAGS → CPI: family, NSO, goods + services, base 2024, food heaviest → WPI: trader, Economic Adviser, goods only, base 2022-23, factory goods heaviest → NO BAG: deflator = nominal ÷ real × 100, quarterly, no imports → TARGET: CPI 4% ± 2%, to March 2031 · 3 quarters outside = report || 12
+The family's bag, by the statistical office, with goods and services. The trader's wagon, by the Economic Adviser, with goods only. || CPI: NSO · WPI: ECONOMIC ADVISER
+Which are the two new base years? || New base years: CPI? WPI? || 8
+Twenty twenty-four, and twenty twenty-two to twenty-three. || 2024 · 2022-23
+And when must the Reserve Bank write its letter? || When must RBI report to the government? || 7
+After three quarters in a row outside the band. || 3 QUARTERS outside
+Now a question about you. You have ten thousand rupees, and a friend asks you to lend them to him for a year. You will ask for something extra, won't you? But what exactly is he paying you for? For the waiting, or for something else? || You lend Rs 10,000 for a year and ask for interest. What is it paid FOR?
+Kashibai is folding her newspaper. She says that her own index is the price of tea, and that it has gone up again. || Kashibai's index: tea

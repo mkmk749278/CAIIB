@@ -1,0 +1,110 @@
+# B08 · "What are you paying me for?" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: B4.1 to B4.6 (classical theory of interest, Keynes' liquidity preference, money demand, equilibrium and its shifts).
+- Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module B · May / June 2027".
+- Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customers: Mr Wadhwa (factory), Kashibai (pension). Case: Damodar Mercantile Bank, Asansol: Shreya, Tarun.
+- Greeting / goodbye: fresh for B08.
+===
+## Opening
+A friend is at the door, he is a little embarrassed. He needs ten thousand rupees for a year. You will help him, of course. But you would like eleven thousand back. || JAIIB Indian Economy & Indian Financial System · Module B · May / June 2027
+He looks at you and asks, what is the extra thousand for? That was my question to you, too. || Rs 10,000 lent, Rs 11,000 back: what is the Rs 1,000 FOR?
+You could say, for a year I cannot buy the scooter that I wanted. I am waiting. Or you could say, for a year I have no cash in the house, and that makes me nervous. || "For the WAITING" or "for giving up my CASH"?
+These two answers are the two great theories of interest. The first is the classical one, and the second is from Keynes. We take one after the other, and then we see how the rate moves. || 1. Classical: waiting 2. Keynes: giving up cash 3. How the rate moves
+## For the waiting
+In front of Mythili sits Mr Wadhwa, who wants a new machine. Behind him sits Kashibai, who has put something aside. || Mr Wadhwa wants a machine · Kashibai saves
+The old economists say, everything about interest is in these two chairs. She saves, and he invests. || SAVING and INVESTMENT
+Kashibai saves more if the rate is higher, because then the waiting pays. So the line of saving goes up. || SAVING: higher rate → more saving (slopes UP)
+Mr Wadhwa borrows less if the rate is higher, because then fewer machines are worth it. So the line of investment goes down. || INVESTMENT: higher rate → less investment (slopes DOWN)
+Where the two lines cross, there is the rate of interest. It is like the tomato market, only that savings are sold here. || Rate of interest: where SAVING = INVESTMENT
+So interest is the reward for waiting. For giving up something today. || CLASSICAL: interest = reward for WAITING (abstinence)
+And how much Mr Wadhwa can pay depends on what one more machine brings him. The books call it the marginal productivity of capital. || He pays from the MARGINAL PRODUCTIVITY OF CAPITAL
+In this picture there is no money at all, only saving and machines. So they say that interest is something real. || CLASSICAL = REAL theory
+It has many names, and the paper asks for them. Real theory, capital theory, savings and investment theory, or demand and supply theory. || Other names: REAL · CAPITAL · SAVINGS-INVESTMENT · DEMAND AND SUPPLY theory
+And three people stand behind it. Marshall, whom you know from the table with the four, then Pigou, and Irving Fisher. || ALFRED MARSHALL · A.C. PIGOU · IRVING FISHER
+The rate goes up from seven to nine per cent. What does the classical theory say, does Mr Wadhwa invest more or less? || Rate 7% → 9%: investment up or down? || 6
+Less. || LESS
+In the classical theory, what is interest a reward for? || Classical: interest is the reward for ...? || 6
+For waiting. || WAITING
+## What was wrong with it
+The old theory leans on one thing, that everybody who wants work has work. Full employment. If something goes wrong, wages and prices move a little, and all is in order again. || Assumption: FULL EMPLOYMENT, wages and prices adjust
+They had a sentence for it. Whatever is produced, finds its buyer, because those who made it earn money with it. || SAY'S LAW: supply creates its own demand
+Then came the nineteen thirties. In America every fourth worker was without work, for years. The factories were there, and the workers too, and nothing went by itself. || The 1930s: mass unemployment that did not cure itself
+John Maynard Keynes looked at it, and wrote his General Theory. His first point was exactly this. Full employment is not the normal case. || KEYNES, 1936: full employment is NOT normal
+His second point is cleverer. How much Kashibai saves does not depend on the rate alone. It depends mostly on her income. And that changes when Mr Wadhwa builds or does not build. || Saving depends on INCOME, and income depends on investment
+So you cannot say where the line of saving lies until you know the income. The theory gives no clear answer. It is indeterminate, he said. || Classical theory is INDETERMINATE
+And third, it forgets that people like to have cash. || It ignores the wish to hold CASH
+Which assumption of the classical theory was attacked the most? || Most criticised assumption? || 6
+Full employment. || FULL EMPLOYMENT
+## For giving up the cash
+Now Keynes makes his own. Kashibai has four thousand rupees in a rice tin. She could put them in the bank and get interest for it. Why does she not do it? || Rs 4,000 in the rice tin. Why?
+Because she wants to hold it in her hand. This wish to have money ready is called liquidity preference. || LIQUIDITY PREFERENCE: the wish to hold ready money
+And interest is what you must pay people so that they give up this comfort. Not a reward for waiting, but a reward for parting with cash. || KEYNES: interest = reward for PARTING WITH LIQUIDITY
+For him interest is about money, and only about money. || KEYNES = purely MONETARY phenomenon
+Now open the tin. There are three small bundles in it. The first is for the milk, the bus and the electricity. This is the transactions motive. || 1. TRANSACTIONS motive: daily payments
+The second is in case somebody falls ill. The precautionary motive. || 2. PRECAUTIONARY motive: for the unexpected
+These two grow with the income. Who earns more, spends more, and puts more aside for a bad day. || 1 and 2 depend on INCOME
+The third bundle is for a chance. She waits for a better moment to buy something that brings interest. This is the speculative motive. || 3. SPECULATIVE motive: waiting for a better rate
+And this one hangs on the rate. If the rate is high, she says, now is the moment, and puts the money into bonds. If it is low, she keeps it in the tin and waits. || Speculative cash: rate HIGH → little cash · rate LOW → much cash
+Transaction, precaution, speculation, preference. Which one is not a motive of Keynes? || Transaction · precaution · speculation · preference: which is NOT a motive? || 7
+Preference. || PREFERENCE
+Mr Wadhwa keeps cash because he thinks that interest rates will soon go up. Which motive is it? || Cash kept because rates may rise: which motive? || 7
+The speculative one. || SPECULATIVE
+## The seesaw
+Why is a low rate a reason to wait? For that you need a seesaw, and it comes in every banking exam. || Bond prices and interest rates: a seesaw
+You buy a bond for a thousand rupees that pays eighty a year. That is eight per cent. || Bond Rs 1,000, pays Rs 80 = 8%
+Next month new bonds pay a hundred. Who will now give you a thousand for your old one? Nobody. You must sell it for less. || New bonds pay Rs 100 → the old one is worth LESS
+So if rates go up, the price of old bonds goes down. And the other way round. || RATE UP → BOND PRICE DOWN · RATE DOWN → BOND PRICE UP
+If the rate is very low already, it can only go up. Then bonds would lose, so everybody waits with cash. || Very low rate → people expect bond prices to fall → hold cash
+And now a strange thing can happen. The central bank gives out more and more money, and all of it goes into the tins. The rate does not move any more. This is the liquidity trap. || LIQUIDITY TRAP: at a very low rate all new money is just held
+In the trap the central bank is helpless. The government must spend by itself. || In the trap: MONETARY policy fails, FISCAL policy works
+Interest rates fall. What happens to the price of your old bond? || Rates fall: price of an old bond? || 6
+It rises. || RISES
+## How the rate is found
+Put it together. All the wish for cash is one line. It goes down, because at a high rate cash is expensive to hold. You lose the interest. || MONEY DEMAND curve: slopes DOWN
+And the money itself? The central bank decides how much there is. So this line stands straight up like a post. || MONEY SUPPLY: fixed by the central bank, VERTICAL
+Where the line meets the post, there is the rate. || Rate of interest: MONEY DEMAND = MONEY SUPPLY
+Let us say it is ten per cent there, but the market is at twelve. At twelve people want little cash, so too much of it is lying about. What do they do? || Equilibrium 10%, market 12%: too much cash
+They buy bonds. The bonds get dearer, and with the seesaw the rate falls, down to ten. || Buy bonds → bond price up → rate falls to 10%
+At eight it is the reverse. Everybody wants cash, sells bonds, and the rate climbs. || Market 8%: cash is short → sell bonds → rate rises
+The rate lies below the equilibrium. Do people buy bonds, or sell them? || Rate below equilibrium: buy or sell bonds? || 7
+They sell them, to get cash. || SELL
+## What moves it
+If the central bank puts more money into the market, the post moves to the right. The rate falls. || MORE MONEY SUPPLY → rate FALLS
+Then Mr Wadhwa thinks, now the machine pays. He invests, people get work, and more is made in the country. || Rate down → investment up → demand up → output UP
+And if the wish for cash grows? When incomes or prices rise, people need more in the tin. The line moves to the right, and the rate goes up. || Higher income or prices → more money demand → rate UP
+In a panic too. Everybody wants cash today. || Fear, uncertainty → money demand UP → rate UP
+And one thing moves it to the left. Since everybody pays by phone, the tin can be smaller. || UPI, cards, ATMs → less cash needed → money demand DOWN
+But careful, the rate itself does not move this line. You only walk along it. || Change in the RATE = movement ALONG the curve
+The supply of money stays as it is, and incomes in the country rise. What happens to the rate of interest? || Money supply fixed, incomes rise: rate? || 8
+It rises, because more cash is wanted. || RATE RISES
+## Asansol, Damodar Mercantile Bank
+In Asansol, Shreya has to explain interest to some school children tomorrow. Tarun plays the cheeky boy in the last row. || Damodar Mercantile Bank, Asansol
+He asks, my uncle keeps five thousand at home for the hospital, in case. Which motive is that? || Rs 5,000 kept for illness: which motive? || 6
+The precautionary one. || PRECAUTIONARY
+Who said that interest is a matter of money only? || "Interest is purely monetary": who? || 6
+Keynes. || KEYNES
+The central bank puts more money into the market. What will happen to the price of my grandfather's bonds? || More money supply: old bond prices? || 8
+They rise, because the rate falls. || UP
+And if the rate is almost zero, and nothing helps any more, how do you call it? || Rate near zero, more money has no effect? || 6
+A liquidity trap. || LIQUIDITY TRAP
+## Five questions, the way the paper asks them
+Your friend is still at the door. He will not go before he knows it all. First. What two things meet at the classical rate of interest? || 1. Classical: which two are equal? || 7
+Saving and investment. || SAVING = INVESTMENT
+Second. Which three names stand behind the classical theory? || 2. Who developed the classical theory? || 9
+Marshall, Pigou and Fisher. || MARSHALL · PIGOU · FISHER
+Third. What is interest for Keynes a reward for? || 3. Keynes: reward for ...? || 6
+For parting with liquidity. || PARTING WITH LIQUIDITY
+Fourth. Higher interest rates. Does speculative cash grow or shrink? || 4. Rate up: speculative cash? || 6
+It shrinks. || LESS
+Fifth. In the liquidity trap, which policy still works, that of the central bank or that of the government? || 5. Liquidity trap: which policy works? || 7
+That of the government. || FISCAL POLICY
+## From memory
+Look at the two chairs and the rice tin. What does each of them say about interest? || M: WHAT FOR? → CLASSICAL (Marshall, Pigou, Fisher): waiting · saving = investment · real · full employment → KEYNES 1936: giving up cash · money demand = money supply · monetary → THE TIN: transactions, precaution (income), speculation (rate) → SEESAW: rate up, bond down → TRAP: rate very low, money useless → MOVES: more money, rate falls · more income, rate rises || 12
+The chairs say, it is for waiting. The tin says, it is for giving up the cash. || CHAIRS: classical · TIN: Keynes
+Which three bundles are in the tin? || Three motives? || 8
+For daily payments, for a bad day, and for a chance. || TRANSACTIONS · PRECAUTION · SPECULATION
+And how does the seesaw go? || Seesaw? || 6
+If the rate goes up, the bond goes down. || RATE UP, BOND DOWN
+The friend is thinking. He says, both have forgotten something. The saving depends on the income, and the cash in the tin also depends on the income. So you must know the income first, and nobody tells me that. Is he right? And could you find both at once, the rate and the income? || Saving needs INCOME, cash needs INCOME. Can we find the rate AND the income together?
+Give him the ten thousand. He has earned them with this question. || Rs 10,000 for a good question

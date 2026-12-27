@@ -384,10 +384,10 @@ N089 · NITI Aayog.
 
 > 1 C: "NITI AAYOG"
 
-N090 · With this the first module is over. We have followed a sack to Dubai, stood on a bridge, and opened a register of nineteen ninety-one. Next we go down to something smaller, to one family and one shop. Why does a woman in the market buy the second mango for less than the first?
+N090 · With this the first module is over. We have followed a sack to Dubai, stood on a bridge, and opened a register of nineteen ninety-one. Now look into the pot. One plate of rice is left, and five children are still hungry. Who shall get it, and who decides that? Think about it, because with this one question a whole science begins.
 
-> 1 C: "Module B: why is the second mango worth less than the first?"
+> 1 C: "Module B: one plate, five hungry children. Who gets it, and who decides?"
 
-N091 · Usha Devi has kept one plate back. It is for you. Sit down with the children, there is room at the end of the row.
+N091 · Usha Devi looks at you, because you are the one with the spoon.
 
-> 1 C: "One plate is left"
+> 1 C: "You have the spoon"
