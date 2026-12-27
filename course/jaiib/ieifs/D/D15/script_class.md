@@ -56,7 +56,7 @@ N011 · In America he is called an investment bank. In London the old names were
 
 > 1 C: "USA: INVESTMENT BANK · UK: ACCEPTING HOUSE, ISSUING HOUSE"
 
-N012 · One thing he does not promise, that the share price goes up afterwards.
+N012 · One thing a merchant banker never promises is that the share price will go up after listing.
 
 > 1 C: "Does NOT guarantee the share price"
 
@@ -102,7 +102,7 @@ N022 · Then came the great crash in America in nineteen twenty-nine. People had
 
 > 1 C: "CRASH OF 1929"
 
-N023 · So a law built a wall between the two kinds of banks. It is the Glass-Steagall Act of nineteen thirty-three.
+N023 · So a law built a wall between commercial banks that take deposits and investment banks that deal in shares: it was the Glass-Steagall Act of nineteen thirty-three.
 
 > 1 C: "GLASS-STEAGALL ACT, 1933: commercial and investment banks SEPARATED"
 
@@ -284,7 +284,7 @@ N066 · The old figure was five crore. Many books still print it.
 
 > 1 C: "OLD: Rs 5 crore"
 
-N067 · And firms that already had the licence get time to grow. For the first step, until the end of March twenty twenty-seven.
+N067 · Firms that already held a licence are given phased time to build up their capital, with the first milestone at the end of March twenty twenty-seven.
 
 > 1 C: "Existing firms: first step by 31 MARCH 2027"
 

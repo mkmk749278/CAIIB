@@ -15,7 +15,7 @@ Let us see how the markets are linked, what linked them, what is good about it, 
 ## What does linked mean?
 Which four prices moved? Banks borrowed from each other at a higher rate. Bonds fell. Nisar's loan became costlier. And Rukhmini's share went down a little. || CALL MONEY · BONDS · LOANS · SHARES
 This is what interconnectedness means. The markets for money, bonds, loans, shares and foreign exchange are linked, so what happens in one is soon felt in the others. || INTERCONNECTEDNESS: money, debt, credit, equity and forex markets move each other
-Four things link them. The same banks and funds work in all of them. They use the same benchmark rates. Money moves to wherever it earns more. And they share the same payment systems. || LINKS: same PARTICIPANTS · same BENCHMARKS · ARBITRAGE · same PAYMENT SYSTEMS
+Four things link them: the same banks and funds work in all of them, they use the same benchmark rates, money moves to wherever it earns more, which is called arbitrage, and they share the same payment systems. || LINKS: same PARTICIPANTS · same BENCHMARKS · ARBITRAGE · same PAYMENT SYSTEMS
 Where does it begin? In the overnight money market, where the Reserve Bank sets its rate. From there it moves outwards. || START: OVERNIGHT MONEY MARKET, RBI's policy rate
 One of these links is asked again and again, bonds and shares. When bond yields rise, share prices usually fall. || BOND YIELDS UP → SHARE PRICES usually DOWN: INVERSE relation
 Why? A safe bond now pays more, so people want fewer shares. And the future profits of a company are worth less today when the interest rate is higher. || Safe bonds pay more · future profits are worth less today
@@ -67,14 +67,14 @@ Contagion. || CONTAGION
 If everything is linked, why is a loan in Tokyo so much cheaper than one in Itarsi? Because markets are still different. The exam calls this heterogeneity. || HETEROGENEITY: markets remain DIFFERENT
 Countries have different laws, taxes and accounting rules. And people do not like risk equally. || Different LAWS, TAXES, ACCOUNTING, RISK APPETITE
 Moving money costs something, not everybody has the same information, and some countries limit how much may leave. || TRANSACTION COSTS · unequal INFORMATION · CAPITAL CONTROLS
-In India you see it too. Government bonds are traded all day. Company bonds are often not traded for weeks. || INDIA: G-Secs LIQUID · corporate bonds less liquid
+In India you see it too: government bonds are traded all day, so they are more liquid, while company bonds are often not traded for weeks. || INDIA: G-Secs LIQUID · corporate bonds less liquid
 And a village moneylender lives in a different world. || Informal rural credit: hardly linked
 Which market in India is more liquid, government bonds or company bonds? || More liquid: G-Secs or company bonds? || 6
 Government bonds. || GOVERNMENT SECURITIES
 Name one reason why prices in two countries do not become equal. || One reason why prices stay different? || 8
 Taxes, laws, costs, or limits on capital. || TAXES · LAWS · COSTS · CAPITAL CONTROLS
 ## How far does it go?
-Market integration happens at three levels. The first is one market linked across many places, for instance, call money costing the same in Mumbai and Kolkata. This is horizontal integration. || 1. HORIZONTAL: SAME market, different places
+Even with these differences, markets still tie together at three levels. The first is one market linked across many places, for instance, call money costing the same in Mumbai and Kolkata, which is horizontal integration. || 1. HORIZONTAL: SAME market, different places
 The second is between different markets in one country, for example call money and bonds. This is vertical. || 2. VERTICAL: DIFFERENT markets in one country
 The third is between countries. First a region, like the euro countries, and then the whole world. || 3. REGIONAL and GLOBAL: between countries
 How do you measure integration between countries? With an old rule: if money can move freely, you should earn the same return everywhere after converting the currency. || PARITY: equal return after changing the currency

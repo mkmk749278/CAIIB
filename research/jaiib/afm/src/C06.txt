@@ -9,10 +9,10 @@
 ## Opening
 Esakkiammal pulls a jar from the back row and blows the dust off. Lemon, she reads, made in March. It is December. || JAIIB Accounting & Financial Management for Bankers · Module C · May / June 2027 · Rules as on 31 December 2026
 This jar has cost garlic, oil, salt and work in March, and it has not brought a rupee since then. Money that stands still. || STOCK = money that stands still
-Today we measure speed. How quickly does stock become a sale, a sale become cash, and when do we have to pay ourselves? Three speeds, and one way to count them all. || SPEED: 1 STOCK · 2 DEBTORS · 3 CREDITORS → turnover in TIMES, period in DAYS
+Today we measure speed. How quickly does stock become a sale, a sale become cash, and how soon do we have to pay our suppliers? Three speeds, and one way to count them all. || SPEED: 1 STOCK · 2 DEBTORS · 3 CREDITORS → turnover in TIMES, period in DAYS
 ## The jar
 We want to know how many times in the year the shed was sold empty. Take what the sold goods have cost. Nine lakh. || COST OF GOODS SOLD: 9,00,000
-And how much stock is there usually? In April it was one lakh twenty thousand, now one lakh eighty thousand. The middle of it? || opening 1,20,000 · closing 1,80,000: AVERAGE? || 9
+And how much stock is there usually? In April it was one lakh twenty thousand, and now one lakh eighty thousand. What is the average? || opening 1,20,000 · closing 1,80,000: AVERAGE? || 9
 One lakh fifty thousand. || (1,20,000 + 1,80,000) ÷ 2 = 1,50,000
 Now divide the nine lakh by it. || 9,00,000 ÷ 1,50,000
 How many times? || STOCK TURNOVER = ? || 8
@@ -34,10 +34,10 @@ A gross profit of twenty per cent means, the cost is eighty per cent. How much i
 Twelve lakh. || Rs 12,00,000
 And with the average stock of one lakh fifty thousand? || 12,00,000 ÷ 1,50,000 = ? || 8
 Eight times. || 8 times
-Who divides the sales instead, gets ten, and ten stands among the options. || SALES ÷ stock = 10: the TRAP
+Anyone who divides sales instead gets ten, and ten will be waiting among the options. || SALES ÷ stock = 10: the TRAP
 ## The hotels
 The jar is sold. But the hotels write it down and pay later. How quickly does the money come? || DEBTORS: customers who owe us
-Only credit sales count here, for who pays at once is no debtor. Twelve lakh. || NET CREDIT SALES: 12,00,000 (no cash sales, no returns)
+Only credit sales count here, because someone who pays cash at once is not a debtor. Twelve lakh. || NET CREDIT SALES: 12,00,000 (no cash sales, no returns)
 And below, what the hotels usually owe. Two lakh on average. If they have signed bills, add those too. || AVERAGE DEBTORS + BILLS RECEIVABLE: 2,00,000
 Twelve divided by two? || DEBTORS TURNOVER = 12 ÷ 2 = ? || 6
 Six times. || 6 times
@@ -69,7 +69,7 @@ Two point five. Each rupee in the machine makes two and a half rupees of sales. 
 All her assets are twelve lakh. Fifteen divided by twelve? || TOTAL ASSETS TURNOVER = 15 ÷ 12 = ? || 8
 One point two five. || 1.25 times
 And her working capital is three lakh. Fifteen divided by three is five times. || WORKING CAPITAL TURNOVER = SALES ÷ NET WORKING CAPITAL = 5 times
-Here you use sales on top, for sales are the work of all assets together. Only the stock wants the cost. || SALES on top · STOCK: COST on top
+Here you use sales on top, because sales come from all assets working together. Only stock turnover uses cost. || SALES on top · STOCK: COST on top
 Which figure is on top for the working capital turnover? || WORKING CAPITAL TURNOVER: on top? || 6
 The net sales. || NET SALES
 ## Kadaladi, Malattar Bank
@@ -92,7 +92,7 @@ Third. Debtors turnover six times. The collection period in a year of three hund
 Sixty days. || 60 days
 Fourth. Goods sold at a cost of two lakh, average stock fifty thousand. The turnover? || 4. COST 2,00,000 · STOCK 50,000: TURNOVER? || 7
 Four times. || 4 times
-Fifth. Credit sales thirty-six lakh, debtors three lakh. How many days? || 5. CREDIT SALES 36,00,000 · DEBTORS 3,00,000 · 360 days: DAYS? || 11
+Fifth. Credit sales thirty-six lakh, debtors three lakh. Taking a year of three hundred and sixty days, how many days? || 5. CREDIT SALES 36,00,000 · DEBTORS 3,00,000 · 360 days: DAYS? || 11
 Thirty. Twelve times a year. || 12 times → 30 days
 ## From memory
 Say it while Esakkiammal carries the jars out. || M: STOCK = COST ÷ average stock → 360 ÷ times = DAYS → DEBTORS = CREDIT SALES ÷ (debtors + bills) → collection period → CREDITORS = CREDIT PURCHASES ÷ creditors → stock days + debtor days − creditor days = the gap → FIXED, TOTAL ASSETS, WORKING CAPITAL: SALES on top

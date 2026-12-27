@@ -494,6 +494,6 @@ N116 · Isakki pays his ten rupees, and sleeps well until May. With this, the pa
 
 > 1 C: "end of MODULE C"
 
-N117 · On Monday a man with a tape measure comes into Sankari's yard. He does not ask about prices of the market. He asks, what does one jar cost you? Really cost? She does not know.
+N117 · On Monday there is a letter in Sankari's box, with a lion emblem and a long number on it. Income-tax department. Aunt Valliammai reads one word of it, and asks, what is a tax year?
 
-> 1 C: "next module: what does ONE JAR cost?"
+> 1 C: "next module: TAX, and then COSTS"

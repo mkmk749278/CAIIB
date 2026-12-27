@@ -210,7 +210,7 @@ N048 · The Canadian dollar has nine. The Swedish krona and the Swiss franc have
 
 > 1 C: "CANADIAN DOLLAR 9.1% · SWEDISH KRONA 4.2% · SWISS FRANC 3.6%"
 
-N049 · Remember the order with their places. Europe, Japan, Britain, Canada, Sweden, Switzerland.
+N049 · Remember the order from biggest to smallest: Europe, Japan, Britain, Canada, Sweden, Switzerland.
 
 > 1 C: "ORDER: EUR → JPY → GBP → CAD → SEK → CHF"
 
@@ -272,7 +272,7 @@ N063 · If the same is done for the rest of the world, it is a global depository
 
 > 1 C: "GLOBAL DEPOSITORY RECEIPT (GDR): outside the USA, LONDON or LUXEMBOURG"
 
-N064 · And turn it round. A foreign company wants money from Indian investors. Then it is an Indian depository receipt, I-D-R.
+N064 · Now flip it the other way round: when a foreign company wants money from Indian investors, it issues an Indian depository receipt, I-D-R.
 
 > 1 C: "INDIAN DEPOSITORY RECEIPT (IDR): a FOREIGN company raises money in INDIA"
 

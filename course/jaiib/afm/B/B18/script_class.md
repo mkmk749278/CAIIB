@@ -48,11 +48,11 @@ N009 · It also needs no cupboard full of ledgers. A copy lies safely in another
 
 > 1 C: "+ little PAPER · BACKUP · role-based access"
 
-N010 · And what does it do worse? Look around you. No current, no work.
+N010 · And what are its drawbacks? Look around you. No current, no work.
 
 > 1 C: "− depends on POWER, hardware"
 
-N011 · It is expensive at the beginning, the staff must be trained, and thieves can come through the line.
+N011 · It costs a lot to set up at the beginning, the staff must be trained, and there is always the risk of cyberattacks and online fraud.
 
 > 1 C: "− high INITIAL COST · TRAINING · CYBER attacks"
 
@@ -74,7 +74,7 @@ N015 · That fraud is impossible.
 
 ## Rubbish in, rubbish out
 
-N016 · Isakki asks, can this machine make a mistake? It adds rightly. But suppose Thenmozhi types the electricity bill into the account for furniture.
+N016 · Isakki asks, can this machine make a mistake? It adds accurately. But suppose Thenmozhi types the electricity bill into the account for furniture.
 
 > 1 C: "electricity bill → posted to FURNITURE"
 
@@ -136,7 +136,7 @@ N030 · Two hundred, the seventh of May, Muthammal. These are data, raw facts. I
 
 > 1 C: "DATA: raw facts → INFORMATION: processed, useful"
 
-N031 · Data live in a database, and a program looks after them, the database management system.
+N031 · All this data is stored in a database, and the software that manages it is called a database management system.
 
 > 1 C: "DATABASE · DBMS"
 
@@ -234,7 +234,7 @@ N053 · And how do we reach the hall? The screens in this room are tied together
 
 > 1 C: "LAN: inside ONE branch or building"
 
-N054 · All branches together with the hall hang in a wide one, WAN. And one for a single city is called MAN.
+N054 · All branches connect to the data centre through a wide area network, or WAN, while a network covering a single city is a metropolitan area network, or MAN.
 
 > 1 C: "WAN: branches ↔ data centre, across the country · MAN: one CITY"
 
@@ -250,7 +250,7 @@ N057 · In the hall many programs run on UNIX, some of them in a very old langua
 
 > 1 C: "UNIX / Linux, mainframe · COBOL · RDBMS"
 
-N058 · A payment is posted at once, real time. But some work waits for the night, for all accounts together. Interest, for example.
+N058 · A payment is posted at once, in real time. But some work waits for the night and runs in one group, called batch processing, for all accounts together, such as interest.
 
 > 1 C: "REAL TIME: customer transactions ↔ BATCH: grouped work"
 
@@ -262,11 +262,11 @@ N060 · Between the systems the data should run through without a human hand. St
 
 > 1 C: "STP: STRAIGHT THROUGH PROCESSING: no manual touch"
 
-N061 · The bank has some inner accounts too, for open items. Suspense, inter-office, and the pointing account, where each item waits until its partner arrives.
+N061 · The bank also keeps internal accounts for temporary or open items, such as suspense, inter-office, and pointing accounts, where each entry waits until its matching entry arrives.
 
 > 1 C: "OFFICE accounts: SUSPENSE · INTER-OFFICE · POINTING (item matched with item)"
 
-N062 · A question asks which of them always needs a reference number to be opened on the screen. The answer that students report is, none of them.
+N062 · In the exam, if a question asks which of these internal accounts always needs a reference number before you can open it on screen, the answer is none of them.
 
 > 1 C: "recalled answer: none of these needs one fixed reference number for access"
 

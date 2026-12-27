@@ -146,7 +146,7 @@ N032 · Now to the staircase in front of the house. It has five steps, and each 
 
 > 1 C: "five steps DOWN"
 
-N033 · The top step. When the company is born, one number is written into its birth paper, the memorandum. This is the most that it may ever issue in shares. Authorised capital.
+N033 · The top step. When the company is born, one number is written into its birth paper, the memorandum of association. This is the most that it may ever issue in shares. Authorised capital.
 
 > 1 C: "1. AUTHORISED CAPITAL (nominal, registered): the maximum, in the MEMORANDUM"
 
@@ -166,7 +166,7 @@ N037 · The third. People want only five lakh of them. The subscribed capital.
 
 > 1 C: "3. SUBSCRIBED CAPITAL: taken: 5 lakh"
 
-N038 · The fourth. A share costs ten rupees, but the company asks for only seven at first. So on five lakh it has called three lakh fifty thousand.
+N038 · The fourth. A share costs ten rupees, but the company asks for only seven at first. So on five lakh it has called three lakh fifty thousand. This is the called-up capital.
 
 > 1 C: "4. CALLED-UP CAPITAL: asked for: 7 of 10 → 3,50,000"
 
@@ -182,7 +182,7 @@ N041 · Three lakh forty thousand.
 
 > 1 C: "3,50,000 − 10,000 = Rs 3,40,000"
 
-N042 · Only this last step stands as share capital in the balance sheet.
+N042 · This last step is the paid-up capital, and only this stands as share capital in the balance sheet.
 
 > 1 C: "PAID-UP CAPITAL → BALANCE SHEET"
 

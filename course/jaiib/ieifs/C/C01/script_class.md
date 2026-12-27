@@ -86,7 +86,7 @@ N018 · Instruments are the papers. A share, a bond, a deposit.
 
 > 1 C: "INSTRUMENTS: share · bond · deposit"
 
-N019 · And services are the help around it. Somebody pays, somebody advises, somebody guarantees.
+N019 · And services are the support around it: moving payments, giving financial advice, and standing as a guarantor.
 
 > 1 C: "SERVICES: payment · advice · guarantee"
 
@@ -98,11 +98,11 @@ N021 · IRDAI for insurance. And PFRDA for pensions.
 
 > 1 C: "IRDAI: insurance · PFRDA: pensions"
 
-N022 · Among institutions, there is one special group called non-intermediary institutions, development bodies that lend for long-term growth without taking deposits from the public.
+N022 · Some institutions do not collect public deposits at all: these are called non-intermediary institutions, development bodies that lend for long-term growth from their own or government funds.
 
 > 1 C: "NON-INTERMEDIARY INSTITUTIONS: finance development, NO public deposits"
 
-N023 · Alongside them sit non-bank financial intermediaries, finance companies, mutual funds, and funds that buy bad loans, which are not banks, yet all of them are regulated.
+N023 · Alongside them sit non-bank financial intermediaries, finance companies, mutual funds, and funds that buy bad loans, which pool and channel money without being banks, and all of them are regulated.
 
 > 1 C: "NON-BANK, but REGULATED: NBFC · mutual fund · asset reconstruction company · infrastructure debt fund"
 
@@ -210,7 +210,7 @@ N048 · And the banks for development come up, ICICI, IDBI, EXIM Bank, NABARD.
 
 > 1 C: "DEVELOPMENT BANKS: ICICI · IDBI · EXIM BANK · NABARD"
 
-N049 · The third drawer opens with the crisis of ninety-one. The doors go up. SEBI becomes strong, the National Stock Exchange comes, and new private banks.
+N049 · The third drawer opens with the crisis of ninety-one, and the doors open up. SEBI becomes strong, the National Stock Exchange comes, and new private banks.
 
 > 1 C: "PHASE 3: after 1991, REFORMS · SEBI · NSE · private banks"
 
@@ -218,7 +218,7 @@ N050 · Banks may fix their own interest rates. And they must keep capital for t
 
 > 1 C: "Free interest rates · CAPITAL rules"
 
-N051 · The fourth drawer begins with the world crisis of two thousand eight. Now the word is safety. More capital, a council that watches over all, and then UPI in your hand.
+N051 · The fourth drawer begins with the world crisis of two thousand eight. Now the word is safety. More capital, a joint council of regulators that watches over the whole system, and then UPI in your hand.
 
 > 1 C: "PHASE 4: after 2008, SAFETY and DIGITAL · Basel III · FSDC · UPI"
 

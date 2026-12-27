@@ -60,7 +60,7 @@ N012 · Two point five.
 
 > 1 C: "2.5 : 1"
 
-N013 · Another question gives you a stock as well. Assets one lakh fifty thousand, liabilities seventy-five thousand, inventory thirty-five thousand. The current ratio?
+N013 · Another question gives you the stock figure as well. Current assets one lakh fifty thousand, current liabilities seventy-five thousand, inventory thirty-five thousand. The current ratio?
 
 > 1 C: "1,50,000 · 75,000 · inventory 35,000: CURRENT ratio?" · H: 9 s
 
@@ -98,7 +98,7 @@ N021 · And here one to one is enough. For each rupee of debt one rupee that com
 
 > 1 C: "norm 1 : 1"
 
-N022 · What is another name of the acid test ratio?
+N022 · What is another name for the acid test ratio?
 
 > 1 C: "ACID TEST ratio: another name?" · H: 6 s
 
@@ -130,7 +130,7 @@ N029 · One to one.
 
 > 1 C: "90,000 ÷ 90,000 = 1 : 1"
 
-N030 · With no stock at all, two lakh and eighty thousand. What is the quick ratio?
+N030 · With no stock at all, current assets are two lakh, and current liabilities are eighty thousand. What is the quick ratio?
 
 > 1 C: "assets 2,00,000 · liabilities 80,000 · NO stock: QUICK?" · H: 9 s
 
@@ -148,7 +148,7 @@ N033 · Too much stock. The shed is full, and the drawer is empty.
 
 > 1 C: "STOCK piled up"
 
-N034 · A question from the paper. Last year three and two, this year three and one. The current assets have not changed. What has grown?
+N034 · A question from the paper. Last year the current ratio was three and the quick ratio was two; this year they are three and one. The current assets have not changed. What has grown?
 
 > 1 C: "CURRENT 3 → 3 · QUICK 2 → 1: what has GROWN?" · H: 9 s
 
@@ -174,7 +174,7 @@ N039 · Now the trick that solves half of all the sums. Take the current ratio a
 
 > 1 C: "CURRENT − QUICK = ?" · H: 7 s
 
-N040 · Only the stock. So the gap, times the liabilities, gives you the stock.
+N040 · Only the stock, when there are no prepaid expenses. So the gap, times the current liabilities, gives you the stock.
 
 > 1 C: "(CURRENT − QUICK) × CURRENT LIABILITIES = STOCK"
 
@@ -264,7 +264,7 @@ N061 · Five thousand. The assets are twenty thousand.
 
 > 1 C: "20,000 − 15,000 = Rs 5,000"
 
-N062 · If you type one point three three, you get four thousand nine hundred and fifty. Take the option that lies next to it.
+N062 · If you type one point three three, you get four thousand nine hundred and fifty. Pick the option closest to it.
 
 > 1 C: "with 1.33: 4,950 → choose the nearest option"
 
@@ -282,7 +282,7 @@ N065 · Sell a machine that you do not need. Leave the profit in the business.
 
 > 1 C: "sell idle FIXED ASSETS · RETAIN profit"
 
-N066 · And there is a third way that surprises people. Pay a debt.
+N066 · And there is another way that surprises people. Pay a short-term debt.
 
 > 1 C: "pay off CREDITORS?"
 
@@ -290,7 +290,7 @@ N067 · Say she has two lakh of assets and one lakh of debts, two to one. She pa
 
 > 1 C: "2,00,000 : 1,00,000 = 2 → pays 50,000"
 
-N068 · Now one lakh fifty thousand stand against fifty thousand. What is the ratio?
+N068 · Now one lakh fifty thousand stands against fifty thousand. What is the ratio?
 
 > 1 C: "1,50,000 ÷ 50,000 = ?" · H: 8 s
 

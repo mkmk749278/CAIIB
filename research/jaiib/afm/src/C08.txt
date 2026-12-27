@@ -29,7 +29,7 @@ Twelve rupees. || Rs 12
 And it is not one lakh shares. Only the equity shares count. || NOT ÷ 1,00,000
 ## When they start higher up
 Some questions begin with the profit before interest and tax. Then you walk down the stairs. Interest, tax, preference dividend. || EBIT → − INTEREST → − TAX → − PREFERENCE DIVIDEND
-Five lakh. A loan of one lakh at twenty per cent. || EBIT 5,00,000 · LOAN 1,00,000 at 20%
+Suppose profit before interest and tax is five lakh, and the company has a loan of one lakh at twenty per cent interest. || EBIT 5,00,000 · LOAN 1,00,000 at 20%
 What is left after the interest? || 5,00,000 − 20,000 = ? || 7
 Four lakh eighty thousand. || 4,80,000
 The tax is twenty per cent. After tax? || − 20% tax = ? || 9
@@ -44,7 +44,7 @@ What if the company sells new shares in October? Their money has worked for only
 Two lakh shares at the beginning, fifty thousand more after six months. || 2,00,000 + 50,000 × 6/12
 How many do we count? || WEIGHTED AVERAGE = ? || 9
 Two lakh twenty-five thousand. The weighted average. || 2,25,000
-Net income twenty lakh, preference dividend one lakh. Nineteen lakh divided by that? || 19,00,000 ÷ 2,25,000 = ? || 12
+Suppose profit after tax, also called net income, is twenty lakh, and preference dividend is one lakh. Take a moment to divide nineteen lakh by two lakh twenty-five thousand. || 19,00,000 ÷ 2,25,000 = ? || 12
 Eight rupees forty-four. || Rs 8.44
 ## Two companies side by side
 Now a question with two companies, and it looks terrible, but you can do it. Company A sells for thirty lakh and has fifteen lakh before interest and tax. || A: SALES 30 · EBIT 15 lakh
@@ -52,7 +52,7 @@ Company B sells for twenty lakh and has twelve lakh. Which one has the better op
 B. Sixty per cent against fifty. || B: 60% · A: 50%
 Now per share. A pays forty-five thousand interest, thirty-five per cent tax, and fifty-five thousand to the preference shares. It has two lakh shares. || A: 15,00,000 − 45,000 = 14,55,000 → − 35% = 9,45,750 → − 55,000 = 8,90,750 ÷ 2,00,000
 That gives four rupees forty-five. || A: EPS Rs 4.45
-B comes out at three rupees thirteen on the same way. So which one is better for the shareholder? || B: EPS Rs 3.13 → better per SHARE? || 7
+Working through the same steps, company B comes out at three rupees thirteen per share. So which one is better for the shareholder? || B: EPS Rs 3.13 → better per SHARE? || 7
 A. || A
 You see, one ratio praises B, the other one praises A. Therefore always read which one they ask for. || read WHICH ratio is asked
 ## What the market pays
@@ -77,7 +77,7 @@ And the rest, sixty per cent, is the retention ratio. Together always one hundre
 The man in the hall asks something else. I have paid eighty rupees, and I get two. || DIVIDEND 2 · PRICE 80
 How many per cent is that? || DIVIDEND YIELD = 2 ÷ 80 = ? || 8
 Two point five per cent. The dividend yield. || 2.5%
-Below stands the market price, and not the ten rupees that are printed on the share. || ÷ MARKET PRICE, not FACE VALUE
+In the denominator you always use the market price, not the ten-rupee face value printed on the share. || ÷ MARKET PRICE, not FACE VALUE
 Dividend six rupees, price one hundred and fifty. The yield? || 6 ÷ 150 = ? || 8
 Four per cent. || 4%
 ## Free shares?
@@ -85,7 +85,7 @@ Then the chairman announces, for each share you get two more, free. Bonus shares
 Has the company received any money? No. It has only moved something from the reserves into the share capital. || RESERVES → SHARE CAPITAL · no cash
 So the equity is as large as before, and the debts too. What happens to the debt-equity ratio? || BONUS 2 : 1: DEBT-EQUITY RATIO? || 8
 Nothing. It stays the same. || UNCHANGED
-But the earnings must now be shared among three times as many shares. So they fall. || EPS: falls, more shares
+The company's total profit is unchanged, but it must now be shared among three times as many shares, so earnings per share falls. || EPS: falls, more shares
 ## Vandavasi, Cheyyar Bank
 Now let us test you in the town of the mat weavers. At Cheyyar Bank in Vandavasi, Shobana advises savers, and Iliyas reads the newspaper with the share prices. || Cheyyar Bank, Vandavasi
 A company, profit after tax six lakh, ten per cent preference shares of ten lakh, two lakh fifty thousand equity shares. || PAT 6,00,000 · 10% on 10,00,000 · 2,50,000 shares

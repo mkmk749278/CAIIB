@@ -19,7 +19,7 @@ He also promises to buy what the public does not buy. This is underwriting. || U
 And he advises when companies buy each other, merge, or take their own shares back. || ADVICE: mergers, takeovers, buy-backs
 What does he earn? Not interest. He earns fees. || Income: FEES, not interest
 In America he is called an investment bank. In London the old names were accepting house and issuing house. || USA: INVESTMENT BANK · UK: ACCEPTING HOUSE, ISSUING HOUSE
-One thing he does not promise, that the share price goes up afterwards. || Does NOT guarantee the share price
+One thing a merchant banker never promises is that the share price will go up after listing. || Does NOT guarantee the share price
 Which institution helps a company to sell shares to the public, for a fee? || Helps to issue shares, for a fee? || 6
 A merchant bank. || MERCHANT BANK
 Does it earn mainly from interest or from fees? || Merchant bank: interest or fees? || 6
@@ -31,7 +31,7 @@ Hundreds of years ago in Italy and France rich merchants had more money than goo
 In London in the eighteenth and nineteenth centuries this became a real profession. They put their good name on other people's bills. When they accepted a bill, everybody trusted it. So they were accepting houses. || LONDON: ACCEPTING HOUSES guaranteed trade bills
 They also sold bonds for kings and railways, and were called issuing houses. || ISSUING HOUSES sold bonds
 Then came the great crash in America in nineteen twenty-nine. People had lost their savings, because banks had speculated with them. || CRASH OF 1929
-So a law built a wall between the two kinds of banks. It is the Glass-Steagall Act of nineteen thirty-three. || GLASS-STEAGALL ACT, 1933: commercial and investment banks SEPARATED
+So a law built a wall between commercial banks that take deposits and investment banks that deal in shares: it was the Glass-Steagall Act of nineteen thirty-three. || GLASS-STEAGALL ACT, 1933: commercial and investment banks SEPARATED
 The wall stood for sixty-six years. In nineteen ninety-nine another law pulled it down, the Gramm-Leach-Bliley Act. || GRAMM-LEACH-BLILEY ACT, 1999: wall REMOVED
 Which law separated the two kinds of banks, Glass-Steagall or Gramm-Leach-Bliley? || Separated the banks: which Act? || 7
 Glass-Steagall, in nineteen thirty-three. || GLASS-STEAGALL, 1933
@@ -78,7 +78,7 @@ It may still manage a small company's issue on the S-M-E platform, or a bond iss
 How much capital do they need? Category one, a net worth of fifty crore. Category two, ten crore. || NET WORTH: Category I Rs 50 CRORE · Category II Rs 10 CRORE
 A part of it must be readily available as liquid net worth, and it is a quarter in each category: twelve and a half crore, and two and a half crore. || LIQUID NET WORTH: Rs 12.5 CRORE · Rs 2.5 CRORE
 The old figure was five crore. Many books still print it. || OLD: Rs 5 crore
-And firms that already had the licence get time to grow. For the first step, until the end of March twenty twenty-seven. || Existing firms: first step by 31 MARCH 2027
+Firms that already held a licence are given phased time to build up their capital, with the first milestone at the end of March twenty twenty-seven. || Existing firms: first step by 31 MARCH 2027
 They also need people. At least two with a professional degree, in finance, law, accounts or management. || At least 2 PROFESSIONALLY QUALIFIED people
 And the registration does not expire. It stays valid until SEBI suspends or cancels it. || REGISTRATION: PERMANENT, unless suspended or cancelled
 Some old questions speak of four categories. So here they are, once. || OLD RULES: 4 categories, until 1997

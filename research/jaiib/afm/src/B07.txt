@@ -43,16 +43,16 @@ A road company and a pickle company issue preference shares. For how many years 
 Thirty and twenty. || 30 · 20
 ## The staircase
 Now to the staircase in front of the house. It has five steps, and each lower one can never be higher than the one above. || five steps DOWN
-The top step. When the company is born, one number is written into its birth paper, the memorandum. This is the most that it may ever issue in shares. Authorised capital. || 1. AUTHORISED CAPITAL (nominal, registered): the maximum, in the MEMORANDUM
+The top step. When the company is born, one number is written into its birth paper, the memorandum of association. This is the most that it may ever issue in shares. Authorised capital. || 1. AUTHORISED CAPITAL (nominal, registered): the maximum, in the MEMORANDUM
 Say they write ten lakh. Does the company have ten lakh now? || Authorised 10 lakh: does it HAVE 10 lakh? || 6
 No. It has a permission, not a rupee. So never add it into the balance sheet. || NO: only a ceiling
 The second step. They offer shares for six lakh. The issued capital. || 2. ISSUED CAPITAL: offered: 6 lakh
 The third. People want only five lakh of them. The subscribed capital. || 3. SUBSCRIBED CAPITAL: taken: 5 lakh
-The fourth. A share costs ten rupees, but the company asks for only seven at first. So on five lakh it has called three lakh fifty thousand. || 4. CALLED-UP CAPITAL: asked for: 7 of 10 → 3,50,000
+The fourth. A share costs ten rupees, but the company asks for only seven at first. So on five lakh it has called three lakh fifty thousand. This is the called-up capital. || 4. CALLED-UP CAPITAL: asked for: 7 of 10 → 3,50,000
 And the fifth step is what is actually paid. If the aunt's neighbour has not yet paid ten thousand that was called up, that unpaid amount is called calls in arrears. || calls in ARREARS 10,000
 So how much is really paid? || 5. PAID-UP CAPITAL = ? || 9
 Three lakh forty thousand. || 3,50,000 − 10,000 = Rs 3,40,000
-Only this last step stands as share capital in the balance sheet. || PAID-UP CAPITAL → BALANCE SHEET
+This last step is the paid-up capital, and only this stands as share capital in the balance sheet. || PAID-UP CAPITAL → BALANCE SHEET
 What people have not paid is taken off. It is not shown as an asset. || calls in arrears: DEDUCTED, not an asset
 An exam list has authorised, issued, subscribed and scheduled capital. Which one does not exist? || Authorised · issued · subscribed · SCHEDULED: which does not exist? || 7
 Scheduled capital. || SCHEDULED CAPITAL

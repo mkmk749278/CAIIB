@@ -60,7 +60,7 @@ N012 · And what does a high ratio tell you?
 
 > 1 C: "a HIGH debt-equity ratio means?" · H: 7 s
 
-N013 · Much borrowed money, and more risk.
+N013 · Heavy borrowing, and higher risk.
 
 > 1 C: "HIGH LEVERAGE, higher financial RISK"
 
@@ -94,7 +94,7 @@ N020 · And see what happens here. Half is borrowed, half is her own. So debt to
 
 > 1 C: "DEBT-EQUITY 1 : 1 = DEBT RATIO 50%"
 
-N021 · The bank likes a third one, and it has an ugly name. T-O-L by T-N-W. All that you owe to others, divided by the tangible net worth.
+N021 · The bank likes a third one, and it has an ugly name. T-O-L by T-N-W, Total Outside Liabilities divided by Tangible Net Worth, meaning all that you owe to others divided by tangible net worth.
 
 > 1 C: "TOL / TNW = TOTAL OUTSIDE LIABILITIES ÷ TANGIBLE NET WORTH"
 
@@ -166,7 +166,7 @@ N037 · Down.
 
 ## Long things, long money
 
-N038 · One more picture from the same page. Sankari's shed and machine, six lakh. Her long money is five plus four, nine lakh.
+N038 · One more ratio from the same balance sheet: the fixed assets to long-term funds ratio. Sankari's shed and machine are six lakh, and her long-term funds are five plus four, nine lakh.
 
 > 1 C: "FIXED ASSETS 6 · LONG-TERM FUNDS 5 + 4 = 9 lakh"
 
@@ -204,7 +204,7 @@ N046 · Negative.
 
 ## Can she carry it?
 
-N047 · Now the second question. How much there is, that we know. But how heavy is it in a year?
+N047 · Now for the second question. We know how much debt she has, but how heavy is the yearly repayment?
 
 > 1 C: "each YEAR: interest and instalment"
 
@@ -224,7 +224,7 @@ N051 · Interest coverage. Take the profit before interest and tax, never the on
 
 > 1 C: "INTEREST COVERAGE = EBIT ÷ INTEREST · not PAT"
 
-N052 · But we also want the loan itself back. Seventy thousand a year. For this there is the ratio that a term lender loves best.
+N052 · But we also want the loan principal itself back, seventy thousand a year. For this there is the ratio that a term lender loves best.
 
 > 1 C: "+ PRINCIPAL 70,000 a year"
 
@@ -248,7 +248,7 @@ N057 · Two. She has two rupees for each one that is due.
 
 > 1 C: "DSCR = 2.0"
 
-N058 · Under one, the money does not reach. Just over one is thin. Banks usually like to see one and a quarter to one and a half, or more.
+N058 · Below one, the cash is not enough. Just over one is thin. Banks usually like to see one and a quarter to one and a half, or more.
 
 > 1 C: "below 1: NOT enough · banks usually want 1.25 to 1.5 and more"
 
@@ -280,11 +280,11 @@ N065 · Two point four. Seven point two divided by three.
 
 > 1 C: "7.2 ÷ 3.0 = 2.4"
 
-N066 · Sometimes they give you the profit before interest and tax. Then take the tax off and add the depreciation.
+N066 · Sometimes they give you the profit before interest and tax. Since interest is already inside it, just take the tax off and add the depreciation.
 
 > 1 C: "given EBIT: EBIT − TAX + DEPRECIATION"
 
-N067 · Twelve lakh, minus three lakh tax, plus two lakh depreciation. The instalments of a year are seven lakh.
+N067 · Twelve lakh, minus three lakh tax, plus two lakh depreciation. The total debt service for the year is seven lakh.
 
 > 1 C: "12 − 3 + 2 = 11 lakh · yearly EMIs 7 lakh"
 
@@ -296,7 +296,7 @@ N069 · One point five seven.
 
 > 1 C: "1.57"
 
-N070 · And if the question gives nothing but five lakh and four lakh, then divide just those. One point two five.
+N070 · And if the question simply gives cash available of five lakh and total debt service of four lakh, then divide just those. One point two five.
 
 > 1 C: "only EBIT 5,00,000 and repayment 4,00,000 → 1.25: satisfactory"
 

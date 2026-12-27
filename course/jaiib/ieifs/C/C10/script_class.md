@@ -48,7 +48,7 @@ N009 · Therefore he may not write bank over his gate either. The word belongs t
 
 > 1 C: "SECTION 7: nobody else may use BANK, BANKER, BANKING in the name"
 
-N010 · And the other way round, a bank must have the word in its name.
+N010 · And in the same way, every bank must have the word bank in its name.
 
 > 1 C: "A banking company MUST use one of these words"
 
@@ -82,7 +82,7 @@ N017 · Section five b.
 
 ## What may it do?
 
-N018 · Section six lists what else a bank may do, besides taking deposits and lending. It may borrow money. It may lend with security or without.
+N018 · Section six lists what else a bank may do, besides taking deposits and lending. It may borrow money, and it may lend with or without security.
 
 > 1 C: "SECTION 6: other permitted business"
 
@@ -178,7 +178,7 @@ N040 · No matter how many shares one owner holds, their voting power is capped 
 
 > 1 C: "SECTION 12: VOTING RIGHTS at most 26% (old: 10%)"
 
-N041 · And when may they have a dividend? First, all the old starting expenses, like the cost of setting up the bank, must be written off the books.
+N041 · And when may they have a dividend? First, all the old starting expenses, like the cost of setting up the bank, must be fully cleared off the accounts.
 
 > 1 C: "SECTION 15: NO DIVIDEND until capitalised expenses are written off"
 
@@ -236,7 +236,7 @@ N054 · Thirty per cent of two hundred is sixty, and of five hundred it is one h
 
 > 1 C: "60 or 150 → 60 CRORE"
 
-N055 · Then section twenty, against friends. We may not lend against our own shares. And we may not give a loan without security to a director, or to a firm of his.
+N055 · Then section twenty stops risky favours. We may not lend against our own shares, and we may not give an unsecured loan to a director or to a firm linked to them.
 
 > 1 C: "SECTION 20: NO loan against our OWN SHARES · NO UNSECURED loan to DIRECTORS or their firms"
 
@@ -296,7 +296,7 @@ N068 · Before we practise, here is one counter rule updated in November twenty 
 
 > 1 C: "NOMINATION: up to FOUR persons, since 1 November 2025 (old: one)"
 
-N069 · For a deposit you can say, all at once, each with his part. Half to the wife, and a quarter to each child. It must make a hundred.
+N069 · For a deposit, you can name them together with fixed shares, half to the wife, and a quarter to each child, as long as the shares add up to a hundred per cent.
 
 > 1 C: "DEPOSITS: SIMULTANEOUS (shares add up to 100%) or SUCCESSIVE"
 

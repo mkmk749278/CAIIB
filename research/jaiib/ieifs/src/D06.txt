@@ -12,7 +12,7 @@ Yes, at the Reserve Bank itself. An old man can buy there without a broker, and 
 That was one half of my question. The other half was, who buys in a week when nobody wants the bonds? There are firms that have promised to. They are the primary dealers. || Who MUST buy? PRIMARY DEALERS
 We begin with them, and then Mr Wadhwa shows us his account. After that come the bonds of companies, green bonds, and loans from one company to another. || 1. Primary dealers 2. FIMMDA 3. Retail Direct 4. Company bonds, green bonds 5. Company deposits
 ## The firms that have promised
-Think of a village doctor. He has to come when he is called, also at night. For this he has some rights that others do not have. || A duty and some rights
+Think of a village doctor. He has to come whenever he is called, even at night. For this he has some rights that others do not have. || A duty and some rights
 The primary dealer is such a doctor for government bonds. The Reserve Bank brought this system in nineteen ninety-five. || PRIMARY DEALERS (PDs): since 1995, by RBI
 The first duty. At each auction the dealer promises to take a part, even if nobody else bids. That is underwriting. || DUTY 1: UNDERWRITE the auctions
 The second duty. After the auction it always names two prices, one for buying and one for selling. So everybody can come and go. That is a market maker. || DUTY 2: two-way prices, MARKET MAKER
@@ -33,7 +33,7 @@ A hundred and fifty crore. || Rs 150 CRORE
 Who regulates them, the Reserve Bank or SEBI? || Regulator: RBI or SEBI? || 6
 The Reserve Bank. || RBI
 ## The club of the traders
-If two traders in Mumbai say, we do it as always, somebody must have written down what that means. || Who writes the customs of the market?
+Now, when two bond traders in Mumbai say, we do it as always, somebody must have written down what that means. || Who writes the customs of the market?
 For bonds, for the money market and for derivatives it is FIMMDA, the Fixed Income Money Market and Derivatives Association of India. || FIMMDA = FIXED INCOME MONEY MARKET AND DERIVATIVES ASSOCIATION OF INDIA
 It is a club of banks, dealers, insurers and public institutions. It started on the third of June, nineteen ninety-eight. || Since 3 JUNE 1998 · banks, primary dealers, insurers, financial institutions
 It prepares standard contract formats and market practices that members agree to follow. But it is not a government body, and it cannot punish by law. || Voluntary, SELF-REGULATORY · NOT a statutory regulator
@@ -72,8 +72,8 @@ Foreign funds buy here as well. For long-term foreign investors, there was a spe
 In December twenty twenty-six the Reserve Bank closed this door for new money. Those who are already inside may stay until their promise ends. || WITHDRAWN on 4 DECEMBER 2026 · old commitments run on
 If your paper asks about it, look at the options. The aim was long and steady money, not quick money. || Aim: LONG-TERM, stable money
 And one bond has a colour. A green bond brings money only for clean things, sun, wind, trains, water. || GREEN BOND: money ONLY for climate-friendly projects
-The Government of India writes them too, the sovereign green bonds. The rules for them were approved on the ninth of November, twenty twenty-two. || SOVEREIGN GREEN BONDS: framework of 9 NOVEMBER 2022
-The money must be kept apart, and one must be able to show what was built with it. || Use of the money: ring-fenced and reported
+The Government of India issues them too, called sovereign green bonds. The rules for them were approved on the ninth of November, twenty twenty-two. || SOVEREIGN GREEN BONDS: framework of 9 NOVEMBER 2022
+The money must be kept in a separate account, and the issuer must be able to show what was built with it. || Use of the money: ring-fenced and reported
 What makes a bond green, its low rate, or what is done with the money? || Green bond: low rate or use of the money? || 7
 What is done with the money. || USE OF PROCEEDS
 Is a primary dealer allowed to buy a company bond without a rating? || SPD: unrated company bond? || 6

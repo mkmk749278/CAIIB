@@ -36,7 +36,7 @@ N006 · Divided by the sales, forty per cent.
 
 > 1 C: "GROSS PROFIT RATIO = GROSS PROFIT ÷ NET SALES × 100 = 40%"
 
-N007 · So of the rupee forty paise are still there. This is also called the sales margin.
+N007 · So out of every rupee, forty paise is still left. This is also called the sales margin.
 
 > 1 C: "= SALES MARGIN = MARGIN ON SALES"
 
@@ -136,7 +136,7 @@ N030 · And per rupee of sales?
 
 > 1 C: "NET PROFIT RATIO = 1,50,000 ÷ 15,00,000 = ?" · H: 8 s
 
-N031 · Ten per cent. Ten paise of the coin belong to Sankari.
+N031 · Ten per cent. Ten paise of the coin belongs to Sankari.
 
 > 1 C: "10%"
 
@@ -214,7 +214,7 @@ N049 · Why is thirty more than twenty-six? Because our money costs her less tha
 
 > 1 C: "borrowed money costs LESS than 26.67% → more for the OWNER"
 
-N050 · That is good leverage. If the business earned only ten, the loan would eat her own part.
+N050 · Our loan costs fifteen per cent, and the business earns more than twenty-six, that is good leverage. If the business earned only ten, the loan would eat into her own return.
 
 > 1 C: "return ABOVE the cost of debt: ROE rises · BELOW: ROE falls"
 
@@ -226,7 +226,7 @@ N052 · Fifteen per cent.
 
 > 1 C: "15%"
 
-N053 · Which papers do you need for it?
+N053 · Which financial statements do you need for it?
 
 > 1 C: "RETURN ON INVESTMENT: which statements?" · H: 7 s
 
@@ -244,11 +244,11 @@ N056 · First the margin. How much of each rupee stays? Ten per cent.
 
 > 1 C: "1. NET PROFIT MARGIN = PAT ÷ SALES = 10%"
 
-N057 · Second the speed. How much does each rupee of assets sell? One point two five.
+N057 · Second, the speed, called asset turnover: how much does each rupee of assets sell? One point two five.
 
 > 1 C: "2. ASSET TURNOVER = SALES ÷ TOTAL ASSETS = 1.25"
 
-N058 · Third the borrowed part. How many assets stand on each rupee of her own? Twelve divided by five, two point four.
+N058 · Third, the borrowed part, called the equity multiplier: how many rupees of assets stand on each rupee of her own? Twelve divided by five, two point four.
 
 > 1 C: "3. EQUITY MULTIPLIER = TOTAL ASSETS ÷ EQUITY = 2.4"
 

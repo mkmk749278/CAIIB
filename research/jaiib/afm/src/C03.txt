@@ -35,7 +35,7 @@ Can she carry her debts for years? Solvency, also called leverage. Debt to equit
 How fast does she turn her goods into money? Activity, or turnover. || 3. ACTIVITY (TURNOVER, EFFICIENCY)
 Here you find the turnover of stock, of debtors, of creditors, of fixed assets and of total assets. || INVENTORY · DEBTORS · CREDITORS · FIXED ASSETS · TOTAL ASSETS turnover
 Does she earn? Profitability. Gross profit, net profit, the operating ratio, the return on capital and on equity. || 4. PROFITABILITY: GROSS, NET PROFIT · OPERATING RATIO · RETURN ON CAPITAL EMPLOYED · RETURN ON EQUITY
-And the fifth one is only for shares on the exchange. What does the market say? || 5. MARKET (VALUATION): earnings per share · price-earnings · dividend yield · payout
+And the fifth group is market value ratios, only for shares on the exchange: what does the market say? || 5. MARKET (VALUATION): earnings per share · price-earnings · dividend yield · payout
 Now the paper turns this into a game, find the stranger. Debt-equity, interest coverage, quick ratio, debt to total assets. Which one is not a solvency ratio? || Debt-equity · interest coverage · QUICK · debt to total assets: NOT solvency? || 9
 The quick ratio. It is liquidity. || QUICK RATIO = LIQUIDITY
 Stock turnover, debtors turnover, debt-equity. Which one is not an activity ratio? || Stock turnover · debtors turnover · DEBT-EQUITY: NOT activity? || 7
@@ -48,18 +48,18 @@ Profitability. || PROFITABILITY
 Ponnusamy looks over his glasses. In my time we smelled a bad firm, he says. A ratio is a nose that everybody can use. || uses of ratios
 It makes a long account short. It shows which way the firm is going, over five years. || SIMPLIFY accounts · show the TREND
 It lets you compare a small shop with a large one. It helps you to plan. And it warns early. || COMPARE firms · PLAN and forecast · EARLY WARNING
-But it shows only the fever, not the illness. Why does the ratio sink? For that you have to go to the shop. || shows SYMPTOMS, not CAUSES
+But it shows only the fever, not the illness.  || shows SYMPTOMS, not CAUSES
 The Reserve Bank uses them too. If a bank lends to a real estate trust, a REIT, its board must have fixed which debt service coverage it wants to see. || lending to REITs / InvITs: BOARD-APPROVED policy with DSCR benchmark
 The Reserve Bank does not give one number for everybody. || RBI prescribes NO single DSCR number
 And for large projects the bank keeps an electronic record, with debt-equity and coverage. If they change, it must be corrected within fifteen days. || PROJECT FINANCE: electronic database: D/E, DSCR · changes within 15 DAYS
-One more thing for the exporters. The bank calculates a highest amount of working capital, but a genuine export order may go above it. || EXPORT credit: additional need met even ABOVE the calculated maximum (MPBF)
-A change in a large project's figures, within how many days into the record? || PROJECT data changed: update within? || 6
+One more thing for the exporters. The bank fixes a maximum limit for working capital, but a genuine export order may go above it. || EXPORT credit: additional need met even ABOVE the calculated maximum (MPBF)
+If a large project's figures change, within how many days must they be updated in the record? || PROJECT data changed: update within? || 6
 Fifteen days. || 15 DAYS
 ## When they lie
 On the thirtieth of March a trader pays back half of what he owes. On the second of April he borrows it all again. || paid on 30 March · borrowed again on 2 April
 On the thirty-first his balance sheet looked wonderful. This is window dressing. || WINDOW DRESSING: the accounts made pretty for ONE day
 It is a limitation of ratios, and it is asked a lot. Against it you look at averages, and at what happened in April. || check: AVERAGES · cash flow · April
-Second, the old prices. A factory from nineteen ninety stands in the books for almost nothing. So its sales look huge for so little factory. || HISTORICAL COST: ignores INFLATION: old assets look too productive
+Second, the old prices. A factory from nineteen ninety stands in the books for almost nothing. So its sales look huge compared to the small book value of the factory. || HISTORICAL COST: ignores INFLATION: old assets look too productive
 Third, the rules of counting. One firm values its stock first in, first out. The other one takes an average. Can you compare their ratios? || firm A: FIFO · firm B: weighted AVERAGE: comparable? || 7
 Not fairly. || NOT meaningful
 So what must two firms have in common, before you compare them? || essential condition for a fair COMPARISON? || 8
@@ -68,7 +68,7 @@ And fourth, no ratio tells you that the owner drinks, or that everybody loves th
 Window dressing, comparing two firms, comparing two years. Which one is a limitation? || WINDOW DRESSING · inter-firm comparison · intra-firm comparison: which is a LIMITATION? || 7
 Window dressing. The other two are uses. || WINDOW DRESSING
 ## Who looks where?
-Everybody who reads the accounts has another worry, and so another ratio. || each READER, another RATIO
+Every reader of the accounts has a different concern, and so looks at a different ratio. || each READER, another RATIO
 The garlic dealer gives thirty days. He only wants to know, can she pay soon? Liquidity. || SUPPLIER, short-term lender → LIQUIDITY
 We give her money for the stock, a working capital loan. Which ratio do we look at first? || WORKING CAPITAL loan: which ratio first? || 7
 The current ratio. || CURRENT RATIO

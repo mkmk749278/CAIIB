@@ -116,7 +116,7 @@ N025 · Does she earn? Profitability. Gross profit, net profit, the operating ra
 
 > 1 C: "4. PROFITABILITY: GROSS, NET PROFIT · OPERATING RATIO · RETURN ON CAPITAL EMPLOYED · RETURN ON EQUITY"
 
-N026 · And the fifth one is only for shares on the exchange. What does the market say?
+N026 · And the fifth group is market value ratios, only for shares on the exchange: what does the market say?
 
 > 1 C: "5. MARKET (VALUATION): earnings per share · price-earnings · dividend yield · payout"
 
@@ -166,7 +166,7 @@ N037 · It lets you compare a small shop with a large one. It helps you to plan.
 
 > 1 C: "COMPARE firms · PLAN and forecast · EARLY WARNING"
 
-N038 · But it shows only the fever, not the illness. Why does the ratio sink? For that you have to go to the shop.
+N038 · But it shows only the fever, not the illness.
 
 > 1 C: "shows SYMPTOMS, not CAUSES"
 
@@ -182,11 +182,11 @@ N041 · And for large projects the bank keeps an electronic record, with debt-eq
 
 > 1 C: "PROJECT FINANCE: electronic database: D/E, DSCR · changes within 15 DAYS"
 
-N042 · One more thing for the exporters. The bank calculates a highest amount of working capital, but a genuine export order may go above it.
+N042 · One more thing for the exporters. The bank fixes a maximum limit for working capital, but a genuine export order may go above it.
 
 > 1 C: "EXPORT credit: additional need met even ABOVE the calculated maximum (MPBF)"
 
-N043 · A change in a large project's figures, within how many days into the record?
+N043 · If a large project's figures change, within how many days must they be updated in the record?
 
 > 1 C: "PROJECT data changed: update within?" · H: 6 s
 
@@ -208,7 +208,7 @@ N047 · It is a limitation of ratios, and it is asked a lot. Against it you look
 
 > 1 C: "check: AVERAGES · cash flow · April"
 
-N048 · Second, the old prices. A factory from nineteen ninety stands in the books for almost nothing. So its sales look huge for so little factory.
+N048 · Second, the old prices. A factory from nineteen ninety stands in the books for almost nothing. So its sales look huge compared to the small book value of the factory.
 
 > 1 C: "HISTORICAL COST: ignores INFLATION: old assets look too productive"
 
@@ -242,7 +242,7 @@ N055 · Window dressing. The other two are uses.
 
 ## Who looks where?
 
-N056 · Everybody who reads the accounts has another worry, and so another ratio.
+N056 · Every reader of the accounts has a different concern, and so looks at a different ratio.
 
 > 1 C: "each READER, another RATIO"
 

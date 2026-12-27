@@ -19,6 +19,7 @@ And if it succeeds, he sells his shares later for many times the price. That is 
 He also gives something that no bank gives. Advice, contacts, and a seat on the board. || + ADVICE · CONTACTS · a seat on the BOARD
 But he does not run the company. Meghna and Farhan do that every day. || Does NOT run the daily business
 In India such funds belong to the alternative investment funds, category one. SEBI makes the rules for them, under a new set of regulations since twenty twelve. || INDIA: ALTERNATIVE INVESTMENT FUND, CATEGORY I · SEBI, 2012
+Such a fund needs at least twenty crore, and each investor at least one crore. And three quarters of the money must go into unlisted shares, or papers that become shares. || FUND: at least Rs 20 CRORE · INVESTOR: Rs 1 CRORE · 75% in UNLISTED EQUITY or equity-linked
 Angel funds are in the same category. An angel is a rich person who helps a very young company with his own money. || ANGEL FUNDS: also Category I
 An investor takes twenty-five per cent of a young company, and opens doors for it. What kind of finance is this? || 25% share + contacts: which finance? || 7
 Venture capital. || VENTURE CAPITAL
@@ -32,6 +33,7 @@ Ten past questions ask for this name. Venture capital in India begins with Bhatt
 Three years later IFCI founded the Risk Capital Foundation. || 1975: RISK CAPITAL FOUNDATION, by IFCI
 IDBI followed with a fund in nineteen eighty-six. || 1986: IDBI fund
 And in nineteen eighty-eight, ICICI and UTI founded T-D-I-C-I, the Technology Development and Information Company of India. Today it is called ICICI Venture. || 1988: TDICI, by ICICI and UTI → today ICICI VENTURE
+In the same year IFCI turned its old foundation into a company, R-C-T-C, the Risk Capital and Technology Finance Corporation. || 1988: RCTC, RISK CAPITAL AND TECHNOLOGY FINANCE CORPORATION, by IFCI
 In the same year, the government issued its first venture capital guidelines. || 1988: first government guidelines
 Then in two thousand, the Chandrasekhar Committee said one regulator should oversee all of them, and that should be SEBI. || CHANDRASEKHAR COMMITTEE, 2000: SEBI as the one regulator
 Since twenty sixteen there is Startup India, and SIDBI manages a fund that gives money to other funds. || STARTUP INDIA, 2016 · FUND OF FUNDS managed by SIDBI
@@ -67,6 +69,8 @@ Later comes the expansion. More sales need more stock and more people. That is t
 Then a large factory, before the company goes to the public. This is called mezzanine, like the floor between two floors. || 5. MEZZANINE: large expansion, before the public issue
 And the last months before the public issue are covered by bridge finance. || 6. BRIDGE: the last months before the IPO
 There is also a special case. When the existing managers of a firm buy it themselves, that is a management buyout. When managers from outside buy it, that is a management buy-in. || MANAGEMENT BUYOUT: own managers · BUY-IN: managers from outside
+And if a firm in trouble gets fresh money to become healthy again, it is turnaround finance. || TURNAROUND finance: a firm in trouble
+In the newspapers you read other names for the rounds, series A, series B, series C. They mean the same steps, one after the other. || SERIES A, B, C = funding rounds
 In which stage is the risk the highest? || Highest risk: which stage? || 6
 In the seed stage. || SEED
 Which finance covers the last months before a public issue? || Last months before an IPO: which finance? || 7
@@ -81,8 +85,10 @@ Second is screening, which is a quick first look. Is it our sector, is it our si
 Third, a thorough check. The numbers, the law, the technology and the market. You know the name, due diligence. || 3. DUE DILIGENCE: finance, law, technology, market
 What counts most? That it can grow large, that the idea is new and protected, that many need it, and that the people are good. Not the profits of the past, there are none. || LOOKS AT: SCALABILITY · INNOVATION · MARKET · TEAM, not past profits
 Fourth, they agree on the price and on the rights, and write it in a term sheet. || 4. STRUCTURING and VALUATION: TERM SHEET
+Then follows the shareholders' agreement. In it stands, for example, that the fund gets its money back first if the firm is sold or closed. And that small and large owners sell together. || SHAREHOLDERS' AGREEMENT: LIQUIDATION PREFERENCE · TAG-ALONG, DRAG-ALONG
 One right investors commonly ask for is the anti-dilution clause, so if new shares are sold cheaper later, the first investor does not suffer. || ANTI-DILUTION: protection if later shares are CHEAPER
 And fifth, the fund stays beside them. It looks at the numbers every month, helps, and one day it leaves. || 5. MONITORING, help, and later EXIT
+There are three usual ways out. A public issue, a sale to a larger firm, or the founders buy the shares back. || EXIT: IPO · SALE to a larger firm, M&A · BUYBACK
 How do most deals reach a venture fund? || Most deals come through? || 6
 By referral, that is by recommendation. || REFERRAL
 What matters more to the fund, past profits or how large it can grow? || More important: past profits or growth? || 6

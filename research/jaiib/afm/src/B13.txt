@@ -47,7 +47,7 @@ One lakh thirty thousand. Twenty thousand more. || Rs 1,30,000 → + Rs 20,000
 Where does this twenty thousand go on the sheet, to the sources or to the uses? || WC UP by 20,000: source or use? || 8
 To the uses. The money is tied up in the shop. || INCREASE in WC = APPLICATION · decrease = SOURCE
 ## Second sum, funds from operations
-The second question is, how much did the business itself bring? Again we repair the profit. || FUNDS FROM OPERATIONS
+The second part asks how much the business itself brought in, this is called funds from operations. We start with net profit and adjust it. || FUNDS FROM OPERATIONS
 Profit one lakh forty thousand. In it, four non-cash items were deducted where no actual money left the business. || NET PROFIT 1,40,000
 Depreciation thirty-five thousand. Goodwill written off, twelve. Loss on a machine, eight. And twenty that were only put into the reserve. All four come back. || + 35,000 + 12,000 + 8,000 + 20,000 (transfer to reserve) = + 75,000
 And two things came in that have nothing to do with the business. A gain on an investment, fifteen, and a dividend, ten. They go out. || − 15,000 gain on investment − 10,000 dividend received = − 25,000
@@ -55,11 +55,11 @@ How much did the business bring? || 1,40,000 + 75,000 − 25,000 = ? || 12
 One lakh ninety thousand. This is called funds from operations. || Rs 1,90,000
 In this repair, what about stock and customers? Do we touch them here, as in the cash flow? || STOCK and DEBTORS: adjusted here? || 7
 No. They are already in the working capital. || NO: they are inside the WORKING CAPITAL
-Now everything together. A trader buys a machine for two lakh and sells the old one for fifty thousand. He brings in one lakh, and he pays back sixty thousand of a term loan. || machine − 2,00,000 · old one + 50,000 · capital + 1,00,000 · term loan − 60,000
+Now everything together. A trader buys a machine for two lakh and sells the old one for fifty thousand. He brings in one lakh of new capital, and he pays back sixty thousand of a term loan. || machine − 2,00,000 · old one + 50,000 · capital + 1,00,000 · term loan − 60,000
 Sources one lakh fifty. Uses two lakh sixty. How much did he take out of the working capital? || sources 1,50,000 · uses 2,60,000: working capital? || 12
 One lakh ten thousand. It went down, and this decrease stands with the sources. || WC DOWN by Rs 1,10,000 = a SOURCE
 ## Yellow or white?
-Now lay the two sheets side by side, Ponnusamy's yellow one and the white one of last time. || FUNDS FLOW ↔ CASH FLOW
+Now lay the two sheets side by side, Ponnusamy's yellow funds flow statement and the white cash flow statement. || FUNDS FLOW ↔ CASH FLOW
 The yellow one looks at the working capital, the white one at cash. || NET WORKING CAPITAL ↔ CASH and equivalents
 The yellow one thinks in years, will the money be long enough? The white one thinks in weeks, can they pay? || MEDIUM / LONG-TERM planning ↔ SHORT-TERM liquidity
 The yellow one needs the schedule of working capital. The white one does not. || needs the WC SCHEDULE ↔ does not
@@ -69,7 +69,7 @@ Can one go up while the other goes down? Watch. A trader has fifty thousand in c
 He sells on credit for one lakh. The goods cost him seventy thousand, paid in cash. And his old customers bring the forty. || sells 1,00,000 on CREDIT · pays 70,000 cash for goods · collects 40,000
 Cash now, fifty plus forty minus seventy? || CASH = 50 + 40 − 70 thousand = ? || 9
 Twenty thousand. It fell by thirty. || Rs 20,000 (− 30,000)
-But customers now owe him one lakh. So the working capital is twenty plus one hundred minus thirty, ninety thousand. It grew by thirty. || WC = 20 + 100 − 30 = Rs 90,000 (+ 30,000)
+But customers now owe him one lakh. So the working capital is twenty thousand plus one lakh minus thirty thousand, which is ninety thousand. It grew by thirty thousand. || WC = 20 + 100 − 30 = Rs 90,000 (+ 30,000)
 So a firm can look healthy on yellow paper and still miss its instalment. || WC up, CASH down: may still DEFAULT
 Profit rises by ten per cent every year, and cash flow is negative every year. Is that a good sign for a lender? || PROFIT + 10% a year, CASH FLOW negative for years: good? || 8
 No. It is a warning. The profit sits in customers and stock. || WARNING: profit trapped in DEBTORS and STOCK

@@ -136,244 +136,260 @@ N030 · So what counts today? The Contract Act, just like for a lease. Until the
 
 > 1 C: "Until the end: BAILMENT, INDIAN CONTRACT ACT, 1872 · Halke = BAILEE"
 
-N031 · Only when he buys, it becomes a sale, under the Sale of Goods Act.
+N031 · That is the act of eighteen seventy-two. And when he has paid the last instalment and buys it, the Sale of Goods Act of nineteen thirty counts.
+
+> 1 C: "CONTRACT ACT, 1872 → after the last instalment: SALE OF GOODS ACT, 1930"
+
+N032 · Only when he buys, it becomes a sale, under the Sale of Goods Act.
 
 > 1 C: "At the end: SALE, SALE OF GOODS ACT, 1930"
 
-N032 · From this follows what he may not do. He may not sell the tractor, and he may not pledge it. How could he, it is not his.
+N033 · From this follows what he may not do. He may not sell the tractor, and he may not pledge it. How could he, it is not his.
 
 > 1 C: "May NOT sell, pledge or mortgage it"
 
-N033 · And if he does not pay, the owner may end the contract and take the tractor back. But decently, no shouting at the door.
+N034 · And if he does not pay, the owner may end the contract and take the tractor back. But decently, no shouting at the door.
 
 > 1 C: "DEFAULT: owner may end the contract and REPOSSESS (fair practices code)"
 
-N034 · Is the Hire-Purchase Act of seventy-two in force today?
+N035 · Is the Hire-Purchase Act of seventy-two in force today?
 
 > 1 C: "Hire-Purchase Act, 1972: in force?" · H: 6 s
 
-N035 · No, it was repealed in two thousand five.
+N036 · No, it was repealed in two thousand five.
 
 > 1 C: "NO: REPEALED 2005"
 
-N036 · What kind of contract is hire purchase until the last instalment?
+N037 · What kind of contract is hire purchase until the last instalment?
 
 > 1 C: "Until the last instalment: which kind of contract?" · H: 7 s
 
-N037 · A contract of bailment.
+N038 · A contract of bailment.
 
 > 1 C: "BAILMENT"
 
-N038 · Halke stops paying. What may the owner do?
+N039 · Halke stops paying. What may the owner do?
 
 > 1 C: "Default: what may the owner do?" · H: 6 s
 
-N039 · End the contract and take the tractor back.
+N040 · End the contract and take the tractor back.
 
 > 1 C: "REPOSSESS"
 
 ## Who sits at the table?
 
-N040 · Now, who are the parties in hire purchase? If the dealer himself waits for the money, there are two parties: he is called the hire vendor, and Halke is the hirer.
+N041 · Now, who are the parties in hire purchase? If the dealer himself waits for the money, there are two parties: he is called the hire vendor, and Halke is the hirer.
 
 > 1 C: "TWO PARTIES: HIRE VENDOR (owner) + HIRER (user)"
 
-N041 · But Mr Tomar wants his money today. So a finance company, the financier, buys the tractor from him and gives it to Halke. Now there are three parties.
+N042 · But Mr Tomar wants his money today. So a finance company, the financier, buys the tractor from him and gives it to Halke. Now there are three parties.
 
 > 1 C: "THREE PARTIES: DEALER · FINANCIER · HIRER"
 
-N042 · Who is the owner now? Not Mr Tomar any more. The finance company.
+N043 · Who is the owner now? Not Mr Tomar any more. The finance company.
 
 > 1 C: "OWNER: the FINANCIER"
 
-N043 · Often there is a fourth, somebody who promises to pay if Halke does not. He is the guarantor, and he is liable for the same sum.
+N044 · Often there is a fourth, somebody who promises to pay if Halke does not. He is the guarantor, and he is liable for the same sum.
 
 > 1 C: "GUARANTOR: liable for the SAME amount (Contract Act, section 128)"
 
-N044 · And who repairs the tractor and insures it? Always Halke.
+N045 · And who repairs the tractor and insures it? Always Halke.
 
 > 1 C: "REPAIRS and INSURANCE: the HIRER"
 
-N045 · Finance companies of this kind have had many names. Today the Reserve Bank calls them investment and credit companies.
+N046 · Finance companies of this kind have had many names. Today the Reserve Bank calls them investment and credit companies.
 
 > 1 C: "Today: NBFC - INVESTMENT AND CREDIT COMPANY, since 2019"
 
-N046 · You may still hear some older hire-purchase names in the south. For example, Sundaram Finance began in Chennai in nineteen fifty-four.
+N047 · You may still hear some older hire-purchase names in the south. For example, Sundaram Finance began in Chennai in nineteen fifty-four.
 
 > 1 C: "SUNDARAM FINANCE, 1954 · hire purchase in India since the 1920s"
 
-N047 · In a contract with three parties, who owns the tractor before the last instalment?
+N048 · In a contract with three parties, who owns the tractor before the last instalment?
 
 > 1 C: "Three parties: who is the owner?" · H: 7 s
 
-N048 · The financier.
+N049 · The financier.
 
 > 1 C: "FINANCIER"
 
-N049 · Who pays for repairs in hire purchase?
+N050 · Who pays for repairs in hire purchase?
 
 > 1 C: "Repairs: who pays?" · H: 6 s
 
-N050 · The hirer.
+N051 · The hirer.
 
 > 1 C: "HIRER"
 
 ## Lease and hire purchase, side by side
 
-N051 · Now let us compare lease and hire purchase side by side. This comparison has been asked more than twenty times.
+N052 · Now let us compare lease and hire purchase side by side. This comparison has been asked more than twenty times.
 
 > 1 C: "LEASE ↔ HIRE PURCHASE"
 
-N052 · First, whose is it in the end? In a lease it stays with the lessor. In hire purchase it goes to the user.
+N053 · First, whose is it in the end? In a lease it stays with the lessor. In hire purchase it goes to the user.
 
 > 1 C: "1. OWNERSHIP: lease → LESSOR · hire purchase → HIRER at the end"
 
-N053 · Second, depreciation. In a lease the lessor counts it. In hire purchase the hirer.
+N054 · Second, depreciation. In a lease the lessor counts it. In hire purchase the hirer.
 
 > 1 C: "2. DEPRECIATION: LESSOR ↔ HIRER"
 
-N054 · Third, what may the user count as a cost? In a lease the whole rent. In hire purchase only the interest.
+N055 · Third, what may the user count as a cost? In a lease the whole rent. In hire purchase only the interest.
 
 > 1 C: "3. COST for tax: whole RENT ↔ only the INTEREST"
 
-N055 · Fourth, the first day. A lease usually wants nothing. Hire purchase wants a down payment.
+N056 · Fourth, the first day. A lease usually wants nothing. Hire purchase wants a down payment.
 
 > 1 C: "4. DOWN PAYMENT: usually none ↔ 15 to 25%"
 
-N056 · And fifth, repairs. In an operating lease the lessor does them. In hire purchase the hirer.
+N057 · And fifth, repairs. In an operating lease the lessor does them. In hire purchase the hirer.
 
 > 1 C: "5. REPAIRS: lessor (operating lease) ↔ HIRER"
 
-N057 · So an airline that wants new aircraft every few years takes a lease. One that wants to keep them for their full working life can take hire purchase.
+N058 · An operating lease is short, and can be ended early. A finance lease is long, cannot be ended, and pays for the whole thing.
+
+> 1 C: "OPERATING: short, CANCELLABLE · FINANCE: long, NON-CANCELLABLE, full payout"
+
+N059 · And in the books? Today a lease also stands in the balance sheet of the user, as a right to use and as a debt. So it no longer hides anything.
+
+> 1 C: "Ind AS 116: RIGHT-OF-USE ASSET + LEASE LIABILITY"
+
+N060 · So an airline that wants new aircraft every few years takes a lease. One that wants to keep them for their full working life can take hire purchase.
 
 > 1 C: "Wants to CHANGE often → LEASE · wants to KEEP → HIRE PURCHASE"
 
-N058 · Who claims depreciation in hire purchase?
+N061 · With the lease, the risk that the aircraft becomes old and worth little stays with the lessor, who often sits in another country.
+
+> 1 C: "RESIDUAL VALUE and OBSOLESCENCE risk: LESSOR · CROSS-BORDER lease"
+
+N062 · Who claims depreciation in hire purchase?
 
 > 1 C: "Hire purchase: depreciation?" · H: 6 s
 
-N059 · The hirer.
+N063 · The hirer.
 
 > 1 C: "HIRER"
 
-N060 · In a lease, may the user count the whole rent as a cost?
+N064 · In a lease, may the user count the whole rent as a cost?
 
 > 1 C: "Lease: whole rent as a cost?" · H: 6 s
 
-N061 · Yes.
+N065 · Yes.
 
 > 1 C: "YES"
 
-N062 · And in hire purchase, the whole instalment?
+N066 · And in hire purchase, the whole instalment?
 
 > 1 C: "Hire purchase: whole instalment as a cost?" · H: 7 s
 
-N063 · No, only the interest in it.
+N067 · No, only the interest in it.
 
 > 1 C: "ONLY the INTEREST"
 
 ## Shivamogga, Tunga Commercial Bank
 
-N064 · Now let us test this on a bigger machine. In Shivamogga, Nagesh has bought an earth mover for twenty lakh on hire purchase, and Prema at Tunga Commercial Bank reads his papers.
+N068 · Now let us test this on a bigger machine. In Shivamogga, Nagesh has bought an earth mover for twenty lakh on hire purchase, and Prema at Tunga Commercial Bank reads his papers.
 
 > 1 C: "Tunga Commercial Bank, Shivamogga"
 
-N065 · He paid twenty per cent on the first day. How much was that?
+N069 · He paid twenty per cent on the first day. How much was that?
 
 > 1 C: "20% of Rs 20 lakh = ?" · H: 9 s
 
-N066 · Four lakh.
+N070 · Four lakh.
 
 > 1 C: "20 × 20% = Rs 4 LAKH"
 
-N067 · Sixteen lakh is left, in thirty-two equal parts without the interest. How much is one part?
+N071 · Sixteen lakh is left, in thirty-two equal parts without the interest. How much is one part?
 
 > 1 C: "Rs 16 lakh ÷ 32 = ?" · H: 11 s
 
-N068 · Fifty thousand.
+N072 · Fifty thousand.
 
 > 1 C: "Rs 50,000 + interest"
 
-N069 · Half of it is paid. Nagesh wants to pledge the machine to the bank for another loan. May he?
+N073 · Half of it is paid. Nagesh wants to pledge the machine to the bank for another loan. May he?
 
 > 1 C: "Half paid: may he PLEDGE the machine?" · H: 7 s
 
-N070 · No, he is only a bailee.
+N074 · No, he is only a bailee.
 
 > 1 C: "NO: a BAILEE"
 
-N071 · His brother signed as guarantor. If Nagesh stops paying, can the brother say, ask for half only?
+N075 · His brother signed as guarantor. If Nagesh stops paying, can the brother say, ask for half only?
 
 > 1 C: "Guarantor: liable only for half?" · H: 7 s
 
-N072 · No, he is liable for the full amount.
+N076 · No, he is liable for the full amount.
 
 > 1 C: "NO: the FULL amount"
 
 ## Five questions, the way the paper asks them
 
-N073 · Halke has found the horn, so I will speak louder. First. What passes to the hirer on the first day?
+N077 · Halke has found the horn, so I will speak louder. First. What passes to the hirer on the first day?
 
 > 1 C: "1. First day: what passes?" · H: 6 s
 
-N074 · Possession.
+N078 · Possession.
 
 > 1 C: "POSSESSION"
 
-N075 · Second. Which two parts are in every instalment?
+N079 · Second. Which two parts are in every instalment?
 
 > 1 C: "2. Two parts of an instalment?" · H: 6 s
 
-N076 · Price and interest.
+N080 · Price and interest.
 
 > 1 C: "PRICE + INTEREST"
 
-N077 · Third. A very large first payment is a must in hire purchase. Is that true?
+N081 · Third. A very large first payment is a must in hire purchase. Is that true?
 
 > 1 C: "3. "A very large first payment is a must": true?" · H: 7 s
 
-N078 · No. Fifteen to twenty-five per cent is usual.
+N082 · No. Fifteen to twenty-five per cent is usual.
 
 > 1 C: "NOT TRUE"
 
-N079 · Fourth. In which year was the Hire-Purchase Act repealed?
+N083 · Fourth. In which year was the Hire-Purchase Act repealed?
 
 > 1 C: "4. Act repealed: year?" · H: 6 s
 
-N080 · Two thousand five.
+N084 · Two thousand five.
 
 > 1 C: "2005"
 
-N081 · Fifth. Ownership stays with the financing company for ever. Is this a lease or hire purchase?
+N085 · Fifth. Ownership stays with the financing company for ever. Is this a lease or hire purchase?
 
 > 1 C: "5. Ownership never passes: which one?" · H: 6 s
 
-N082 · A lease.
+N086 · A lease.
 
 > 1 C: "LEASE"
 
 ## From memory
 
-N083 · Hold on to the side, the road is bad here, and think. In which three points do a lease and hire purchase differ?
+N087 · Hold on to the side, the road is bad here, and think. In which three points do a lease and hire purchase differ?
 
 > 1 M: HIRE PURCHASE: possession at once, ownership with the last instalment, instalment = price + interest → LAW: 1972 Act never in force, repealed 2005 → bailment, then sale → PARTIES: vendor or financier, hirer, guarantor → LEASE ↔ HIRE PURCHASE: ownership, depreciation, cost, down payment, repairs · H: 15 s
 
-N084 · Whose it is in the end, who counts the depreciation, and what the user may count as a cost.
+N088 · Whose it is in the end, who counts the depreciation, and what the user may count as a cost.
 
 > 1 C: "OWNERSHIP · DEPRECIATION · COST FOR TAX"
 
-N085 · And when does the tractor become Halke's?
+N089 · And when does the tractor become Halke's?
 
 > 1 C: "Halke is the owner: when?" · H: 6 s
 
-N086 · With the last instalment.
+N090 · With the last instalment.
 
 > 1 C: "LAST INSTALMENT"
 
-N087 · Mr Tomar's finance company has looked at a number on its screen before it said yes. Seven hundred and forty, it says beside Halke's name.
+N091 · Mr Tomar's finance company has looked at a number on its screen before it said yes. Seven hundred and forty, it says beside Halke's name.
 
 > 1 C: "Halke: 740"
 
-N088 · Where does this number come from? Is it a rating or a score, and who may give it? Deshraj, take the horn away from him, please.
+N092 · Where does this number come from? Is it a rating or a score, and who may give it? Deshraj, take the horn away from him, please.
 
 > 1 C: "A RATING or a SCORE? Who gives it?"

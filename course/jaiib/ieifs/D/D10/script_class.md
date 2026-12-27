@@ -172,7 +172,7 @@ N039 · Do not mix it with shares. A share needs one day, a dollar two.
 
 > 1 C: "Shares T+1 · forex spot T+2"
 
-N040 · Now look at Tarini's screen. Eighty-four rupees ten, and next to it eighty-four twelve.
+N040 · Now look at Tarini's screen: eighty-four rupees ten paise, and next to it eighty-four rupees twelve paise.
 
 > 1 C: "84.10 / 84.12"
 
@@ -250,7 +250,7 @@ N058 · And then the customers. Halke, who sells soya cake. Dr Bhavna, whose son
 
 > 1 C: "Exporters, importers, students, investors"
 
-N059 · A large firm may do more than a small one. It counts as non-retail if its net worth is five hundred crore, or its turnover a thousand crore.
+N059 · A large firm is allowed to use more forex contracts than a small one, and it counts as non-retail if its net worth is five hundred crore, or its turnover a thousand crore.
 
 > 1 C: "NON-RETAIL USER: net worth Rs 500 CRORE OR turnover Rs 1,000 CRORE"
 

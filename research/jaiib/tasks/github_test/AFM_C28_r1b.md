@@ -268,4 +268,4 @@ Intrinsic value, and time value.
 
 Isakki pays his ten rupees, and sleeps well until May. With this, the part on money and markets is complete.
 
-On Monday a man with a tape measure comes into Sankari's yard. He does not ask about prices of the market. He asks, what does one jar cost you? Really cost? She does not know.
+On Monday there is a letter in Sankari's box, with a lion emblem and a long number on it. Income-tax department. Aunt Valliammai reads one word of it, and asks, what is a tax year?

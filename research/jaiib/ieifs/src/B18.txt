@@ -37,11 +37,11 @@ The rest of the revenue is not tax. Interest that the States pay on their loans,
 Among these the profits are the largest. || Dividends and profits 3.91 of 6.66 lakh crore
 The exam likes to put a stranger among them. Interest, dividends, customs, grants from abroad. Which one of these is actually a tax, not non-tax revenue? || Interest · dividends · customs · external grants: which is NOT non-tax revenue? || 9
 Customs. It is a tax. || CUSTOMS = tax
-Now the other way round. Corporation tax, GST cess, excise, receipts of the Union Territories. Which is not a tax? || Corporation tax · GST cess · excise · receipts of Union Territories: which is NOT tax? || 9
+Now try it the other way round: corporation tax, GST cess, excise, and non-tax receipts of the Union Territories, which one is not a tax? || Corporation tax · GST cess · excise · receipts of Union Territories: which is NOT tax? || 9
 The receipts of the Union Territories. || UNION TERRITORIES' receipts
-One quick exam check on GST compensation, paid to cover GST revenue loss: is it counted as an income for the Centre or for the States? || GST COMPENSATION: whose income? || 6
+One quick exam point you should know: GST compensation is paid to cover GST revenue loss, is it counted as an income for the Centre or for the States? || GST COMPENSATION: whose income? || 6
 For the States, not for the Centre. || STATES, not the Centre
-Before we move on from taxes, remember one key constitutional rule: the government cannot collect any tax without a law, which is Article two hundred and sixty-five. || No tax without law: ARTICLE 265
+One constitutional rule closes our tax section: under Article two hundred and sixty-five, the government cannot collect any tax without the authority of a law. || No tax without law: ARTICLE 265
 ## Money that comes in: capital
 And if it must be given back, or if something was sold for it? Then it is a capital receipt. || CAPITAL RECEIPT: creates a debt, or an asset leaves
 The largest is borrowing. The government gets it today, and must pay it back tomorrow. || BORROWINGS: must be repaid = DEBT receipt
@@ -51,7 +51,7 @@ Loans recovered five hundred crore, shares sold three hundred crore, borrowed at
 All four together, three thousand five hundred crore. || 3,500 cr
 And how much of it is not debt? || Of it, NON-DEBT? || 8
 Eight hundred. || 800 cr
-In our budget, borrowing is the largest single receipt line overall at nearly seventeen lakh crore, while among taxes, income tax is the largest. || Largest single source: BORROWINGS 16.96 lakh crore · largest TAX: income tax
+To keep the two biggest receipt lines clear, borrowing is the largest single receipt overall at nearly seventeen lakh crore, while among taxes, income tax is the largest. || Largest single source: BORROWINGS 16.96 lakh crore · largest TAX: income tax
 A State pays interest on its loan. Revenue or capital? || Interest from a State: revenue or capital? || 7
 Revenue. But if it pays back the loan itself, it is capital. || Interest = REVENUE · the loan itself = CAPITAL
 ## Money that goes out
@@ -63,7 +63,7 @@ Put them together. Forty-one lakh crore is revenue, and twelve lakh crore is cap
 Now look at one subtle case. The Centre gives a State a grant to build a road. For the Centre the money is gone, so it counts as revenue expenditure, yet the road stands there. || GRANT to a State for a ROAD: revenue in the books, but an asset exists
 So they add these grants to the capital expenditure, and call it effective capital expenditure. || EFFECTIVE CAPITAL EXPENDITURE = CAPITAL EXPENDITURE + GRANTS for creating capital assets
 With rounded figures of twelve point two lakh crore in capital spending and four point nine lakh crore in grants, how much is that together, roughly? || 12.22 + 4.93 = ? || 12
-Seventeen point one five lakh crore. || 17.15 lakh crore
+Roughly seventeen point one lakh crore, and with the exact unrounded figures, seventeen point one five lakh crore. || 17.15 lakh crore
 Paying interest, and paying back the loan. Which one is revenue? || Interest paid · loan repaid: which is REVENUE expenditure? || 7
 The interest. || INTEREST
 ## How it becomes law

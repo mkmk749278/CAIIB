@@ -14,7 +14,7 @@ N001 · That ladder has nine rungs, I have counted them, and please nobody climb
 
 > 1 C: "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026"
 
-N002 · Is there something above double A plus? Yes, one step, triple A. And from double B on Mr Lakhera should keep away.
+N002 · Is there something above double A plus? Yes, one step, triple A. And from double B downwards, a careful investor like Mr Lakhera should keep away.
 
 > 1 C: "Above AA+: AAA · from BB on: keep away"
 
@@ -70,7 +70,7 @@ N014 · Business risk.
 
 ## Step by step
 
-N015 · It starts when Nisar asks for it and signs an agreement.
+N015 · Next, how does the rating process actually work? It starts when Nisar asks for it and signs an agreement.
 
 > 1 C: "1. REQUEST and AGREEMENT"
 

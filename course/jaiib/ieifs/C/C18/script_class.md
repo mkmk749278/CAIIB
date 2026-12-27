@@ -130,7 +130,7 @@ N029 · Two crore for a company that only brings lenders and borrowers together 
 
 > 1 C: "Rs 2 CRORE: P2P (peer-to-peer lending) · ACCOUNT AGGREGATOR"
 
-N030 · And three hundred crore for the two infrastructure finance NBFCs, IFC and IDF, that fund roads and power.
+N030 · And three hundred crore for the two infrastructure finance NBFCs, the Infrastructure Finance Company or IFC, and the Infrastructure Debt Fund or IDF, that fund roads and power.
 
 > 1 C: "Rs 300 CRORE: INFRASTRUCTURE FINANCE COMPANY, INFRASTRUCTURE DEBT FUND"
 
@@ -230,7 +230,7 @@ N053 · And they may call her between eight in the morning and seven in the even
 
 > 1 C: "CALLS: 8 A.M. to 7 P.M. · microfinance 9 to 6"
 
-N054 · Such a code should make the business open and fair, and the customers content.
+N054 · All of these rules form the Fair Practices Code, which is meant to keep the business open and fair and keep customers satisfied.
 
 > 1 C: "AIMS: fairness, openness, satisfied customers"
 
@@ -244,7 +244,7 @@ N056 · Six days late, five thousand each. Thirty thousand rupees.
 
 ## When they do not listen
 
-N057 · First she complains to the company itself. If it does not answer in thirty days, or says no, she can go to the Reserve Bank's ombudsman, and this costs nothing.
+N057 · And if the company still refuses to listen, first she complains to the company itself, and if it does not answer in thirty days or says no, she can go to the Reserve Bank's ombudsman free of cost.
 
 > 1 C: "1. Complain to the NBFC · 30 DAYS → 2. RBI OMBUDSMAN"
 

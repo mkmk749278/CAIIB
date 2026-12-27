@@ -44,7 +44,7 @@ That was one half of my question. The other half was, who buys in a week when no
 
 We begin with them, and then Mr Wadhwa shows us his account. After that come the bonds of companies, green bonds, and loans from one company to another.
 
-Think of a village doctor. He has to come when he is called, also at night. For this he has some rights that others do not have.
+Think of a village doctor. He has to come whenever he is called, even at night. For this he has some rights that others do not have.
 
 The primary dealer is such a doctor for government bonds. The Reserve Bank brought this system in nineteen ninety-five.
 
@@ -84,7 +84,7 @@ Who regulates them, the Reserve Bank or SEBI? (pause 6 seconds)
 
 The Reserve Bank.
 
-If two traders in Mumbai say, we do it as always, somebody must have written down what that means.
+Now, when two bond traders in Mumbai say, we do it as always, somebody must have written down what that means.
 
 For bonds, for the money market and for derivatives it is FIMMDA, the Fixed Income Money Market and Derivatives Association of India.
 
@@ -158,9 +158,9 @@ If your paper asks about it, look at the options. The aim was long and steady mo
 
 And one bond has a colour. A green bond brings money only for clean things, sun, wind, trains, water.
 
-The Government of India writes them too, the sovereign green bonds. The rules for them were approved on the ninth of November, twenty twenty-two.
+The Government of India issues them too, called sovereign green bonds. The rules for them were approved on the ninth of November, twenty twenty-two.
 
-The money must be kept apart, and one must be able to show what was built with it.
+The money must be kept in a separate account, and the issuer must be able to show what was built with it.
 
 What makes a bond green, its low rate, or what is done with the money? (pause 7 seconds)
 

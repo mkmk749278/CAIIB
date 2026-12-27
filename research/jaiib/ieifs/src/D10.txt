@@ -49,7 +49,7 @@ When you agree on a price, the money does not move at once. The normal way is tw
 If it moves today, it is called cash, or ready. If it moves tomorrow, it is called tom. || CASH / READY: T+0 · TOM: T+1
 And everything after the spot day is a forward. || FORWARD: after the SPOT date
 Do not mix it with shares. A share needs one day, a dollar two. || Shares T+1 · forex spot T+2
-Now look at Tarini's screen. Eighty-four rupees ten, and next to it eighty-four twelve. || 84.10 / 84.12
+Now look at Tarini's screen: eighty-four rupees ten paise, and next to it eighty-four rupees twelve paise. || 84.10 / 84.12
 Two prices, always from the view of the bank. The first is the bid, there the bank buys dollars. The second is the offer, there it sells. || BID 84.10: bank BUYS dollars · OFFER 84.12: bank SELLS
 So Halke, who brings dollars, gets the first one. The lower one. || Exporter gets the BID
 Forty thousand dollars at eighty-four ten. That is thirty-three lakh sixty-four thousand rupees. || 40,000 × 84.10 = Rs 33,64,000
@@ -69,7 +69,7 @@ Now, who are the players in this market? On top sits the Reserve Bank, which kee
 Category two covers smaller dealers, such as some co-operative banks and money changers. Category three is a limited licence held by primary dealers. And for currency futures, the exchanges and their clearing houses are allowed too. || PRIMARY DEALERS: category III · exchanges, clearing corporations: currency derivatives
 Brokers bring two banks together. They do not trade for themselves. || BROKERS: only bring parties together
 And then the customers. Halke, who sells soya cake. Dr Bhavna, whose son studies in Leeds. Funds from abroad. || Exporters, importers, students, investors
-A large firm may do more than a small one. It counts as non-retail if its net worth is five hundred crore, or its turnover a thousand crore. || NON-RETAIL USER: net worth Rs 500 CRORE OR turnover Rs 1,000 CRORE
+A large firm is allowed to use more forex contracts than a small one, and it counts as non-retail if its net worth is five hundred crore, or its turnover a thousand crore. || NON-RETAIL USER: net worth Rs 500 CRORE OR turnover Rs 1,000 CRORE
 The word is or. One of the two is enough. || OR, not AND
 A firm has a net worth of four hundred crore and a turnover of one thousand two hundred crore. Is it non-retail? || Net worth 400 crore, turnover 1,200 crore: non-retail? || 9
 Yes, the turnover is enough. || YES

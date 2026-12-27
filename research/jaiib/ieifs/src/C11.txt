@@ -16,6 +16,7 @@ What does the Reserve Bank ask before it gives one? The first question is the mo
 Then, are you doing nothing that harms them? Are the people at the top honest? || 2. Affairs NOT HARMFUL to depositors · 3. MANAGEMENT of good character
 Do you have enough capital, and can you earn enough? And is the bank good for the public? || 4. ADEQUATE CAPITAL and earning prospects · 5. PUBLIC INTEREST
 And when can it be taken away? If the bank stops banking in India. Or if it breaks a condition of the licence. Or if one of those first questions can no longer be answered with yes. || CANCELLED, if it STOPS banking in India · BREAKS a condition · no longer MEETS the licensing conditions
+Those are the questions about its capital, its management and the good of its depositors. This is subsection four of section twenty-two. || SECTION 22(4): 1. stops business · 2. breaks a condition · 3. no longer meets the LICENSING conditions
 Is a year with a loss a reason? By itself, no. The paper likes to put it among the reasons. || A loss in one year alone: NOT a ground
 A bank also needs permission for each new branch. And for moving a branch to another town. If it only shifts across the street within the same town, it does not need permission. || SECTION 23: permission for a NEW BRANCH, or moving it to ANOTHER town
 Stopping the business, breaking a condition, a smaller profit than last year. For which one is the licence not cancelled? || Stops business · breaks a condition · smaller profit: which is NOT a ground? || 9
@@ -25,6 +26,7 @@ That the depositors can be paid in full. || DEPOSITORS CAN BE PAID IN FULL
 ## The accounts that nobody touches
 Mr Raghuvanshi has found my three books. One belonged to a railway guard, and for eleven years nobody has made a single entry in it. || Untouched for 11 years
 After ten years an account counts as unclaimed. Each year, within thirty days after the end of December, we must send the Reserve Bank a list of them. || SECTION 26: UNCLAIMED after 10 YEARS · RETURN within 30 DAYS after the year ends
+And the money goes into a fund of the Reserve Bank for the education of depositors. || SECTION 26A: DEAF, Depositor Education and Awareness Fund
 And the money itself does not stay with us. It goes into a fund at the Reserve Bank, the Depositor Education and Awareness Fund. || SECTION 26A: money goes to the DEPOSITOR EDUCATION AND AWARENESS FUND (DEA Fund)
 Is it lost for the family? No. If the guard's daughter comes with her papers, we pay her, and get it back from the fund. || The family can still CLAIM it
 After how many years is an account unclaimed? || Unclaimed after? || 6

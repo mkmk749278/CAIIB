@@ -36,7 +36,7 @@ Be blunt. Praise only what truly works. Do not rewrite the whole lesson.
 
 D09 narration, exactly as spoken (pauses marked in brackets; the voice does not say them):
 
-Wait, do not switch off the television, Rukhmini's company is on it. That small green number at the bottom, that is her.
+Wait, do not switch off the television, Rukhmini's company is on it. That small green number at the bottom is her company's share price.
 
 She bought ten more on Friday, and asked whether they were hers on the same evening. No. They came on Monday, the next working day.
 
@@ -78,7 +78,7 @@ You buy today. The share is yours on the next working day, and the seller has hi
 
 For the five hundred largest companies you can also choose the same day, T plus zero. You can, you need not.
 
-Before, it took two days.
+Earlier, settlement took two working days.
 
 And where does the share lie? Not in a cupboard. It is an entry in a demat account, at one of two depositories.
 
@@ -128,9 +128,9 @@ If the company is closed, you are the last one to get something.
 
 Then the preference share. It has a fixed dividend, and it is paid before the equity shares. But normally it has no vote.
 
-There is one exception, and it is asked. If it has got no dividend for two years, it may vote on everything.
+There is one exception, and it is asked. If no dividend is paid for two years, the preference shareholder may vote on everything.
 
-Some of them collect. What was not paid this year must be paid later. These are cumulative.
+In some preference shares, unpaid dividends add up, so what was not paid this year must be paid later; these are cumulative.
 
 The debenture you know. A lender, not an owner.
 
@@ -160,7 +160,7 @@ You had the green shoe in the last class. Up to fifteen per cent of extra shares
 
 A new word is the anchor investor. It is a large institution that buys one working day before the public offer opens.
 
-As an anchor holds a ship, it gives others courage. It must take at least ten crore, or two crore in an issue of a small company.
+Just as an anchor steadies a ship, an anchor investor gives other investors confidence. It must take at least ten crore, or two crore in an issue of a small company.
 
 When you buy or sell a share on the exchange, a small tax is charged, the securities transaction tax. It is a direct tax.
 
@@ -228,7 +228,7 @@ Fifth. What do we call a gain without risk from two prices at the same time? (pa
 
 Arbitrage.
 
-Now the sound off, and only you. In which order did the exchanges come? (pause 14 seconds)
+Now mute the television, and let us see what you remember. In which order did the exchanges come? (pause 14 seconds)
 
 BSE, Calcutta, the Over the Counter Exchange, NSE, GIFT City.
 

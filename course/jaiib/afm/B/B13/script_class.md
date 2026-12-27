@@ -162,7 +162,7 @@ N036 · To the uses. The money is tied up in the shop.
 
 ## Second sum, funds from operations
 
-N037 · The second question is, how much did the business itself bring? Again we repair the profit.
+N037 · The second part asks how much the business itself brought in, this is called funds from operations. We start with net profit and adjust it.
 
 > 1 C: "FUNDS FROM OPERATIONS"
 
@@ -194,7 +194,7 @@ N044 · No. They are already in the working capital.
 
 > 1 C: "NO: they are inside the WORKING CAPITAL"
 
-N045 · Now everything together. A trader buys a machine for two lakh and sells the old one for fifty thousand. He brings in one lakh, and he pays back sixty thousand of a term loan.
+N045 · Now everything together. A trader buys a machine for two lakh and sells the old one for fifty thousand. He brings in one lakh of new capital, and he pays back sixty thousand of a term loan.
 
 > 1 C: "machine − 2,00,000 · old one + 50,000 · capital + 1,00,000 · term loan − 60,000"
 
@@ -208,7 +208,7 @@ N047 · One lakh ten thousand. It went down, and this decrease stands with the s
 
 ## Yellow or white?
 
-N048 · Now lay the two sheets side by side, Ponnusamy's yellow one and the white one of last time.
+N048 · Now lay the two sheets side by side, Ponnusamy's yellow funds flow statement and the white cash flow statement.
 
 > 1 C: "FUNDS FLOW ↔ CASH FLOW"
 
@@ -248,7 +248,7 @@ N057 · Twenty thousand. It fell by thirty.
 
 > 1 C: "Rs 20,000 (− 30,000)"
 
-N058 · But customers now owe him one lakh. So the working capital is twenty plus one hundred minus thirty, ninety thousand. It grew by thirty.
+N058 · But customers now owe him one lakh. So the working capital is twenty thousand plus one lakh minus thirty thousand, which is ninety thousand. It grew by thirty thousand.
 
 > 1 C: "WC = 20 + 100 − 30 = Rs 90,000 (+ 30,000)"
 
