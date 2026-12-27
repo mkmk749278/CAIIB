@@ -1,6 +1,6 @@
 # A14 · "A hut without a tap" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 11 of 11 past questions · last two fresh listeners 7 / 8 / 8 / 9 and 8 / 8 / 9 / 9 and 8 / 7 / 8 / 8 and 8 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A5.8 to A5.12 (social infrastructure: water, sanitation, housing, towns; health; education; family welfare).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module A · May / June 2027 · figures as on 31 December 2026".
 - Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customers: Nathu (loader), his wife Phulmati and son Sonu; Mrs D'Souza (retired teacher, 72). Case: Baghel Gramin Bank, Rewa: Nirmala, Akbar.

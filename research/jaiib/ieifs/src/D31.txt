@@ -29,6 +29,7 @@ Now two that look alike. A multi cap fund needs at least a quarter in each, larg
 A flexi cap fund mixes as it likes. It only needs sixty-five per cent in shares. || FLEXI CAP: any mix, at least 65% in shares
 In an old question the multi cap still has sixty-five. That was so until twenty twenty. || OLD: multi cap 65%, until 2020
 And one share fund saves tax under the old tax system. The equity linked savings scheme, E-L-S-S. The money is locked for three years. || EQUITY LINKED SAVINGS SCHEME (ELSS): tax saving · locked for 3 YEARS
+At least eighty per cent of it is in shares. || ELSS: at least 80% in shares
 As a rule, a fund counts as a share fund if it has at least sixty-five per cent in shares. || EQUITY FUND: at least 65% in shares
 Company number one hundred and twenty. Large, mid or small? || Company no. 120: large, mid or small? || 6
 Mid cap. || MID CAP
@@ -70,6 +71,7 @@ A hybrid fund. || HYBRID
 Now to the ten rupees. When a fund is born, it sells its first units at ten rupees. This is the new fund offer, N-F-O. || NEW FUND OFFER (NFO): first units, usually Rs 10
 It may be open for fifteen days at most, and for at least three working days. || OPEN: at least 3 working days, at most 15 DAYS
 There is a minimum subscription amount it must collect; if too little comes in, everybody gets their money back. || THRESHOLD: minimum sum to collect, otherwise REFUND
+And who may put money in? People, companies, trusts, but not a partnership firm that is not registered. || NOT: an UNREGISTERED PARTNERSHIP FIRM
 After that an open-ended fund opens for daily business, within five working days. || Open-ended: daily business within 5 working days of allotment
 Two key documents come with every new fund offer: the detailed scheme information document, and a shorter summary called the key information memorandum. || SCHEME INFORMATION DOCUMENT · KEY INFORMATION MEMORANDUM
 They are filed with SEBI. But SEBI does not say that the fund is good. || Filed with SEBI, NOT approved by SEBI

@@ -31,6 +31,7 @@ The one without dollars. The other one goes next door, to the World Bank. || No 
 In one letter there was once a riddle. In our house they have a kind of money, wrote the cook, that nobody has ever held in his hand. What is it? || A money that nobody has ever held
 It is called Special Drawing Rights, SDR. The IMF created it, so that countries have one more reserve besides dollars and gold. || SDR = SPECIAL DRAWING RIGHTS: a RESERVE ASSET created by the IMF
 Is it a currency? No. You cannot buy a cup of tea with it. Only governments and central banks can hold it. || NOT a currency · not for the public
+The Fund also keeps its own accounts in it. || UNIT OF ACCOUNT of the IMF
 It is more like a voucher. If India needs dollars, it can hand in some of its SDR to another country, and get real dollars for it. || A potential claim on the currencies of other MEMBERS
 And a claim against whom? Not against the IMF. Against the other members, who give the real money. Exam questions often hide a trap right in this line. || NOT a claim on the IMF
 What is it worth? For that they fill a basket with five real currencies. Dollar, euro, the Chinese renminbi, yen and pound. || SDR BASKET: 5 currencies · dollar 43.38 · euro 29.31 · renminbi 12.28 · yen 7.59 · pound 7.44 %
@@ -52,6 +53,7 @@ The right house has grown. There are three more rooms today, and all five togeth
 In the first room no government is served, only private firms. It gives them loans, and buys shares. The IFC. || IFC = International Finance Corporation: PRIVATE SECTOR
 A wrong option once said that IFC is a subsidiary of RBI. You can smile and cross that out. || NOT a subsidiary of RBI
 In the second room there is insurance. Suppose a firm wants to build in a country where the government might fall tomorrow or seize the factory. MIGA insures against this political risk. || MIGA = Multilateral Investment GUARANTEE Agency: insures POLITICAL risk
+It also advises governments on how to attract investors. || + ADVICE to governments on attracting FDI
 It gives no loan at all, MIGA stands for Multilateral Investment Guarantee Agency, where the G stands for guarantee. || G = GUARANTEE, not a loan · it encourages FDI into developing countries
 And in the third room people quarrel. An investor says, your country has cheated me. The country says no. A judge in between listens to both. That is ICSID. || ICSID: settles DISPUTES between investors and countries
 And now comes the question that everybody must know. Of these five India is in four. In one it is not. Which one might that be? || India is a member of FOUR of the five

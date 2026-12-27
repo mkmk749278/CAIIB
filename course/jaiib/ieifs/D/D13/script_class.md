@@ -1,6 +1,6 @@
 # D13 · "One announcement, four prices" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 5 of 5 past questions · last two fresh listeners 8 / 8 / 8 / 8 and 7 / 7.5 / 9 / 8.5 and 8 / 8 / 9 / 9 and 7 / 7.5 / 8 / 7.5 (clarity, flow, exam, keep watching)
 - Syllabus: D6.1 to D6.6, D6.8 (interconnectedness of markets: drivers, benefits, heterogeneity, Indian markets, levels, costs).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026".
 - Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya; customers Halke, Rukhmini, Nisar. Case: Sahyadri Mercantile Bank, Nashik: Raghav, Meenakshi.

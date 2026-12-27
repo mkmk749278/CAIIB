@@ -1,6 +1,6 @@
 # D33 · "What if the hand is gone?" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 26 of 26 past questions · last two fresh listeners 7.5 / 8 / 9 / 8.5 and 8 / 8 / 9 / 9 and 9 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D14.1 to D14.6 (insurance: idea, principles, kinds, segments, group, micro).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026". Insurance Act, 1938; IRDA Act, 1999; IRDAI (Insurance Products) Regulations, 2024.
 - Story: chemist's bench opposite Asif's workshop, Itarsi: Mythili, Deshraj, Anusuya; Asif, his wife Nagma. Case: Kundalika Commercial Bank, Roha: Vaishali, Altaf.
