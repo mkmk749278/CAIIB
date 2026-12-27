@@ -17,6 +17,7 @@ In seventy-three it became even stricter. Anyone who broke it was treated as a c
 Then the country opened up. The new law is the Foreign Exchange Management Act of nineteen ninety-nine, FEMA. It has been in force since the first of June, two thousand. || FEMA = FOREIGN EXCHANGE MANAGEMENT ACT, 1999 · in force 1 JUNE 2000
 One word changed in the name, regulation became management. And the aim changed too. It wants to make trade easy. || REGULATION → MANAGEMENT: to FACILITATE trade and payments
 The Reserve Bank looks after it. It also decides who may deal in foreign money. Such a bank or firm is called an authorised person. || Administered by RBI · RBI licenses AUTHORISED PERSONS, section 10
+Bank guarantees that go with foreign direct investment are its business too. || also: BANK GUARANTEES for FDI
 Which law came first, FERA or FEMA? || Earlier: FERA or FEMA? || 6
 FERA. || FERA
 Who gives a bank the licence to deal in dollars, SEBI or the Reserve Bank? || Licence for foreign exchange: SEBI or RBI? || 6
@@ -73,6 +74,7 @@ Now for Dr Bhavna's last question: how does she get a fair price? In the past, a
 Since August twenty nineteen there is a platform for them, FX-Retail. || FX-RETAIL, since 5 AUGUST 2019
 The Clearing Corporation of India, CCIL, runs it. More than fifty past questions are about this platform. || Run by CCIL, CLEARING CORPORATION OF INDIA
 The customer sees the market price of the dollar in rupees and can place an order himself. He needs no licence, but his bank must approve him first. || Any BANK CUSTOMER · approval by his RELATIONSHIP BANK · no licence needed
+For the bank it is good as well. It does not have to hold the dollars itself and bear the risk of the price. || less WAREHOUSING RISK for the bank
 He can choose the settlement day: cash for today, tom for tomorrow, spot for two working days later, and also a forward for up to thirteen months. || CASH · TOM · SPOT · FORWARD up to 13 MONTHS
 What he cannot get there is a currency future, standardised contracts like futures are traded only on a stock exchange. || NOT available: FUTURES
 One single deal may be up to five million dollars. || One deal: up to USD 5 MILLION

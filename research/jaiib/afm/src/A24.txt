@@ -23,6 +23,7 @@ Debit bills receivable, credit P. || Bills Receivable Dr 5,000 → To P 5,000
 The simplest life first. Sankari keeps the bill at home until the due day, and Mr Selvaraj pays. || kept until the due day, PAID
 Money comes in, and the bill is gone. Debit cash or bank, credit bills receivable. || DRAWER: Cash / Bank Dr → To Bills Receivable
 He gives money, and his debt is gone. Debit bills payable, credit bank. || DRAWEE: Bills Payable Dr → To Cash / Bank
+This entry stays the same if the bill has meanwhile gone to a bank or to somebody else. || same entry if the bill was DISCOUNTED or ENDORSED
 When a bill is paid on time, we say that it is honoured, or met. || PAID = HONOURED = MET
 Is bills receivable debited on the day when the bill is met? || Bill MET on the due date: is Bills Receivable DEBITED? || 8
 No. It is credited, because the bill leaves. || NO: CREDITED
@@ -47,6 +48,7 @@ Her debt to him becomes smaller, so debit the salt merchant. The bill has gone, 
 And he, who receives it, debits bills receivable and credits Sankari. || ENDORSEE: Bills Receivable Dr → To Endorser
 Or she gives it to the bank only for collection. She gets no money yet, and the bill is still hers. She only records that the bill is no longer with her. || SENT FOR COLLECTION: still hers, no money yet
 Debit bills sent for collection, credit bills receivable. || BILLS SENT FOR COLLECTION Dr → To Bills Receivable
+The bank writes it down too, but only as a note, because the bill does not belong to it. Two entries against each other, outside the balance sheet. || BANK: CONTRA entry, OFF BALANCE SHEET, footnote to SCHEDULE 12
 When the bank has the money, debit bank, credit bills sent for collection. || money comes: Bank Dr → To Bills Sent for Collection
 A draws a bill of five thousand on B and endorses it to C. What is A's entry on that day? || A draws 5,000 on B, endorses to C: entry in A's books on endorsement? || 12
 Debit C, credit bills receivable. || C Dr 5,000 → To Bills Receivable 5,000
@@ -104,6 +106,7 @@ Fourth. If the drawer discounts the bill with the bank, what entry does the draw
 There is none. || NO ENTRY
 Fifth. When is bills receivable debited? || 5. BILLS RECEIVABLE is debited when? || 7
 When an accepted bill is received. || on RECEIPT of an accepted bill
+So this account normally has a debit balance and is a current asset. Bills payable has a credit balance and is a current liability. || BILLS RECEIVABLE: DEBIT, CURRENT ASSET · BILLS PAYABLE: CREDIT, CURRENT LIABILITY
 ## From memory
 Put the envelope away, it is empty now. What are the first entries, in her book and in his? || M: ACCEPTED: drawer B/R Dr → drawee; drawee: drawer Dr → B/P → PAID: B/R Cr; B/P Dr → drawer alone: discount (Bank, Discount Dr) · endorse (creditor Dr) · collect (Sent for Collection Dr); drawee NO entry → DISHONOUR: drawee Dr bill + noting, Cr who lost → RENEWAL: + interest, new bill → RETIRED: rebate cost to drawer, income to drawee || 12
 She debits bills receivable, and he credits bills payable. || B/R Dr · B/P Cr

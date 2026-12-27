@@ -100,7 +100,7 @@ N021 · Others are hidden in the price. GST, customs at the port, excise on petr
 
 > 1 C: "INDIRECT: GST · CUSTOMS · UNION EXCISE"
 
-N022 · In this budget, individuals actually pay more than companies: income tax is fourteen point seven lakh crore, and corporation tax is twelve point three.
+N022 · In this budget, individuals actually pay more than companies: income tax is fourteen point seven lakh crore, and corporation tax is twelve point three lakh crore.
 
 > 1 C: "Budget 2026-27: income tax 14.66 lakh crore · corporation tax 12.31 · GST 10.19"
 
@@ -124,7 +124,7 @@ N027 · Customs. It is a tax.
 
 > 1 C: "CUSTOMS = tax"
 
-N028 · Now try it the other way round: corporation tax, GST cess, excise, and non-tax receipts of the Union Territories, which one is not a tax?
+N028 · Now try it the other way round: corporation tax, GST cess, excise, and receipts of the Union Territories from fees and charges. Which one is not a tax?
 
 > 1 C: "Corporation tax · GST cess · excise · receipts of Union Territories: which is NOT tax?" · H: 9 s
 
@@ -132,7 +132,7 @@ N029 · The receipts of the Union Territories.
 
 > 1 C: "UNION TERRITORIES' receipts"
 
-N030 · One quick exam point you should know: GST compensation is paid to cover GST revenue loss, is it counted as an income for the Centre or for the States?
+N030 · One quick exam point before we close taxes: GST compensation is paid to cover GST revenue loss. Is that counted as income for the Centre, or for the States?
 
 > 1 C: "GST COMPENSATION: whose income?" · H: 6 s
 
@@ -204,7 +204,7 @@ N046 · If it builds a bridge, the bridge stays. That is capital expenditure.
 
 > 1 C: "CAPITAL EXPENDITURE: creates an asset or reduces a debt"
 
-N047 · Paying back an old loan is also capital, because the debt gets smaller. And a loan to a State is, because the State now owes us something.
+N047 · Paying back an old loan is also capital expenditure, because the debt gets smaller. Giving a loan to a State is capital too, because the State now owes us that money.
 
 > 1 C: "Also: REPAYING a loan · LENDING to States"
 
@@ -224,7 +224,7 @@ N051 · With rounded figures of twelve point two lakh crore in capital spending 
 
 > 1 C: "12.22 + 4.93 = ?" · H: 12 s
 
-N052 · Roughly seventeen point one lakh crore, and with the exact unrounded figures, seventeen point one five lakh crore.
+N052 · Roughly seventeen point one lakh crore, or seventeen point one five lakh crore if you use the exact figures.
 
 > 1 C: "17.15 lakh crore"
 
@@ -288,7 +288,7 @@ N066 · Plan was for schemes, and Non-Plan was for what runs anyway, salaries an
 
 > 1 C: "School building = Plan · teacher's salary = Non-Plan"
 
-N067 · A committee under Dr Rangarajan said, stop this. From twenty seventeen to eighteen it was stopped. Now there is only revenue and capital.
+N067 · A committee under Dr Rangarajan advised stopping this split, and it was ended from the twenty seventeen to eighteen budget.
 
 > 1 C: "Advised by the C. RANGARAJAN committee (2011) · ABOLISHED from 2017-18"
 

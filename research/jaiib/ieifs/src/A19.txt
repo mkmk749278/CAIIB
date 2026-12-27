@@ -21,6 +21,7 @@ No. It has grown. If people live better, we do not know yet. || That is GROWTH o
 ## How to measure a good life
 Then what do we measure, if not only money? The United Nations takes three things. How long do people live? How long do they go to school? And what do they earn? || Three questions: how long, how learned, how much
 Together this is the Human Development Index. Life, school, income. || HUMAN DEVELOPMENT INDEX (HDI): LIFE EXPECTANCY · EDUCATION · INCOME per head (GNI, PPP)
+And what kind of country is ours? A mixed economy with a low to middle income per head, many young people, and services as the largest part. || INDIA: MIXED ECONOMY · LOWER-MIDDLE INCOME · YOUNG · SERVICES-LED
 The income in it is the gross national income per person, compared at equal prices. || HDI income: GNI PER CAPITA at PURCHASING POWER PARITY
 In India we also have a measure for the opposite, the Multidimensional Poverty Index. And it does not ask for your salary at all. It asks, what are you lacking? || NATIONAL MULTIDIMENSIONAL POVERTY INDEX (MPI), NITI Aayog
 There are three fields again. Health, education, and how one lives, with water, a toilet, a cooking stove, power. In all there are twelve points. || HEALTH · EDUCATION · STANDARD OF LIVING · equal weight · 12 indicators

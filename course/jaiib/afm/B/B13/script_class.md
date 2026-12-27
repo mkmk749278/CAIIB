@@ -1,6 +1,6 @@
 # B13 · "The cinema on yellow paper" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 8 of 8 past questions · last two fresh listeners 8 / 9 / 9 / 9 and 8.5 / 9 / 9.5 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B5.2 and B5.4 (funds flow statement; funds flow against cash flow).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · rules as on 31 December 2026". Funds flow: management practice, not required by the Companies Act; AS 3 for the comparison.
 - Story: Porunai Bank, Tenkasi: Ponnusamy, Thenmozhi, Zakira. Case: Pachaimalai Bank, Thuraiyur: Glory, Hameed.

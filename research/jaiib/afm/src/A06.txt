@@ -12,7 +12,7 @@ Marimuthu sells her the limes, and Aunt Valliammai leases out her van to her. La
 Perhaps the price is fair. But we want to know that they are related. There is a standard exactly for this, and we start with it. || The bank wants to KNOW that they are related
 Then we look at the van, at one share of the profit, at the cash box, and at firms that belong together. Everything on this mat, and nothing is deep. For most of these standards the exam asks for the name and one idea. || RELATED PARTIES · LEASES · PER SHARE · CASH FLOW · GROUPS · the rest: ONE idea each
 ## A-S eighteen: relatives
-This is A-S eighteen, related party disclosures: related parties are people or firms where one can control or steer the other. A parent company and its subsidiary, a director and his wife's firm. || AS 18: RELATED PARTY DISCLOSURES
+This is A-S eighteen, related party disclosures. Related parties are people or firms where one can control or steer the other, such as a parent company and its subsidiary, or a director and his wife's firm. || AS 18: RELATED PARTY DISCLOSURES
 If they buy and sell to each other, the company tells it in the notes. || TRANSACTIONS with related parties: disclose
 Now here is where many students go wrong. What if one controls the other, but they had no transactions with each other this year? The name and relationship must still be disclosed. || CONTROL exists: NAME and RELATIONSHIP are disclosed EVEN WITHOUT any transaction
 And this rule applies both to one company's own accounts and to the whole group's accounts. || for SEPARATE and CONSOLIDATED statements
@@ -33,8 +33,8 @@ Operating lease. || OPERATING LEASE
 ## A-S twenty: one share
 Now suppose Sankari turns her business into a company with ten thousand shares and earns fifty thousand rupees for her shareholders. That brings us to A-S twenty, earnings per share. How much falls on one share? || Profit Rs 50,000 · 10,000 equity shares
 Five rupees. This is earnings per share, or E-P-S. || EARNINGS PER SHARE (EPS) = 50,000 ÷ 10,000 = Rs 5
-Two small things. First, pay the fixed dividend owed to priority preference shareholders, and take only the profit left for ordinary equity shareholders. If new shares came in mid-year, you take a time-weighted average based on how many months they existed. || Profit AFTER preference dividend ÷ WEIGHTED AVERAGE number of equity shares
-A company shows two such figures. The basic one, and the diluted one. Diluted means we calculate EPS as if everyone holding a right to become a shareholder later, such as through convertible loans or stock options, were already in. || BASIC EPS · DILUTED EPS: as if all possible new shares existed
+Two small things. First, pay the fixed dividend owed to preference shareholders, and take only the profit left for ordinary equity shareholders. If new shares were issued mid-year, you take a time-weighted average for the months they were in issue. || Profit AFTER preference dividend ÷ WEIGHTED AVERAGE number of equity shares
+A company shows two such figures. The basic one, and the diluted one. Diluted EPS assumes that everyone who holds a right to become a shareholder later, through things like convertible loans or stock options, is already a shareholder. || BASIC EPS · DILUTED EPS: as if all possible new shares existed
 More shares, the same profit, so diluted is usually smaller. || DILUTED is usually LOWER
 A company earns nine lakh and pays one lakh to preference shareholders. It has two lakh equity shares. What is the earnings per share? || Profit 9 lakh · preference dividend 1 lakh · 2 lakh shares: EPS? || 14
 Eight lakh by two lakh. Four rupees. || 8 ÷ 2 = Rs 4
@@ -76,7 +76,7 @@ Finally, A-S twenty-eight, impairment of assets. Suppose a machine stands in the
 And what is it really worth? You compare two figures: what you would get if you sold it today, and the total money it can still earn over its remaining use. You take whichever is higher. || RECOVERABLE AMOUNT = HIGHER of net selling price and VALUE IN USE
 In the books one lakh. If sold, sixty thousand. In use, seventy thousand. How big is the loss? || Book 1,00,000 · sale 60,000 · in use 70,000: impairment loss? || 14
 Thirty thousand. We compare with seventy, the higher one. || 1,00,000 − 70,000 = Rs 30,000
-Which standard has to do with deferred tax? || Deferred tax: AS? || 6
+Which standard deals with deferred tax? || Deferred tax: AS? || 6
 Twenty-two. || AS 22
 ## Virudhunagar, Mottai Commercial Bank
 Now let us test the family on real papers. In Virudhunagar, Rahim at Mottai Commercial Bank has the report of an oil mill group, and Gomathi asks him. || Mottai Commercial Bank, Virudhunagar
@@ -86,12 +86,12 @@ It sold oil for two crore to this transport firm. What happens to these two cror
 They are taken out. || ELIMINATED
 It paid back a term loan of fifty lakh. Which drawer of the cash flow statement? || Term loan repaid: which part of the cash flow? || 6
 Financing. || FINANCING
-And it rents a tanker for its whole life. Which lease? || Tanker for its whole life: which lease? || 6
+And it rents a tanker for its entire useful life. Which lease is that? || Tanker for its whole life: which lease? || 6
 A finance lease. || FINANCE LEASE
 ## Five questions, the way the paper asks them
 Everybody has eaten, so nobody runs away. Five questions. First. Which standard deals with leases? || 1. Leases: AS? || 6
 Nineteen. || AS 19
-Second. Somebody writes, related parties are A-S seventeen. What is right? || 2. "Related parties: AS 17". Right is? || 6
+Second. Somebody writes that related parties come under A-S seventeen. Which standard is actually right? || 2. "Related parties: AS 17". Right is? || 6
 A-S eighteen. Seventeen is segment reporting. || AS 18
 Third. In which part does a pickle maker show the money from his customers? || 3. Money from customers: which part? || 6
 Operating. || OPERATING

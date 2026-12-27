@@ -51,7 +51,7 @@ Money for something that serves you for years is capital expenditure. Money that
 Wages are normally an expense of the year. But suppose you pay a man to set up a new machine, or to build a wall of your own house. These wages belong to the machine, or to the building. || Wages to INSTALL a machine, to BUILD → part of the ASSET
 Debit them to the wages account, and the principle is broken. || in WAGES A/c → ERROR OF PRINCIPLE
 In the same way, an old table is sold, and somebody credits sales. A store sells soap, not its own table. Principle again. || Old furniture sold → credited to SALES → PRINCIPLE
-A computer debited to office expenses. A big overhaul that gives a machine five more years, debited to repairs. Principle, both of them. || Computer in OFFICE EXPENSES · overhaul that adds years in REPAIRS → PRINCIPLE
+If a computer is debited to office expenses, or a big overhaul that gives a machine five more years is debited to repairs, both are errors of principle. || Computer in OFFICE EXPENSES · overhaul that adds years in REPAIRS → PRINCIPLE
 In all these cases a debit stands for a debit, so the trial balance agrees, always. || PRINCIPLE → trial balance always AGREES
 So how do you tell commission from principle? Ask one question. Is it only the wrong page of the same kind, or the wrong kind of account? || Same kind of account, wrong page → COMMISSION · wrong KIND of account → PRINCIPLE
 Arvind and Arjun are both customers. The same kind. But furniture and purchases are an asset and an expense. A different kind. || Arjun / Arvind: same kind · furniture / purchases: different kind
@@ -62,12 +62,12 @@ Commission. || COMMISSION
 ## Two families
 The exam also puts the four kinds into two families. A clerk can make three of them by carelessness. Omission, commission and compensating. These are clerical errors. || CLERICAL errors: OMISSION · COMMISSION · COMPENSATING
 The fourth stands alone. An error of principle is not clerical. || ERROR OF PRINCIPLE: NOT clerical
-You also hear of one-sided and two-sided errors. One-sided means only one account is affected, so the trial balance differs. Two-sided means two accounts are affected, or nothing was entered at all, so it still agrees. || ONE-SIDED: one account wrong → DIFFERS · TWO-SIDED → AGREES
+You also hear of one-sided and two-sided errors. One-sided means only one account is affected, so the trial balance differs. Two-sided means two accounts are affected, or nothing was entered at all, so the trial balance still agrees. || ONE-SIDED: one account wrong → DIFFERS · TWO-SIDED → AGREES
 Which of the four is not a clerical error? || NOT a clerical error? || 6
 The error of principle. || PRINCIPLE
 ## What happens to the profit
 Zakira wants more than a name. She wants to know what a mistake does to the profit. || What does it do to the PROFIT?
-In Sankari's old notebook, a salary of five hundred was debited to drawings. She took it for her own spending. || Salary Rs 500 debited to DRAWINGS
+In Sankari's old notebook, a salary of five hundred was wrongly debited to drawings, which is the account for money an owner takes for personal spending. || Salary Rs 500 debited to DRAWINGS
 So salaries are five hundred too low. A smaller expense means a bigger profit. The profit is five hundred too high. || Salaries −500 → PROFIT +500 (overstated)
 And drawings are five hundred too high. Drawings are taken away from the capital, so this line makes the capital five hundred too small. || Drawings +500 → reduce CAPITAL by 500
 Because that higher profit gets added back to capital, total capital ends up unchanged, yet both profit and drawings are wrong, and the bank looks closely at the profit figure. || End capital: +500 − 500 = same, but BOTH lines wrong
@@ -85,7 +85,7 @@ Step two. Look at the difference itself. Is there one ledger balance of exactly 
 Step three. Halve the difference. Look for that amount on the wrong side. || 3. ÷ 2: an amount on the WRONG SIDE
 Step four. Divide it by nine. If it goes evenly, look for changed digits or a lost zero. || 4. ÷ 9: TRANSPOSITION or SLIDE
 Step five. Only now go back into the books. Check the balances of the accounts, the totals of the day books such as the sales and purchases books, and at last each posting. || 5. Ledger BALANCES → TOTALS of the day books → POSTINGS
-And one more hint. A round difference, like one hundred or one thousand, usually points to a totalling mistake. || ROUND difference (100, 1,000) → WRONG ADDITION
+And one more hint. A clean round figure in the difference usually points to a totalling mistake. || ROUND difference (100, 1,000) → WRONG ADDITION
 The difference is exactly one thousand. Do you first suspect changed digits, or a wrong total? || Difference 1,000: digits or total? || 9
 A wrong total. One thousand does not divide by nine. || WRONG TOTAL: 1,000 ÷ 9 does not go
 The difference is seven hundred and forty. You see a balance for rent of three hundred and seventy. What do you suspect? || Difference 740 · rent 370: suspect? || 10
@@ -96,7 +96,7 @@ The sales book shows fifty thousand, and the bills say five thousand. What kind 
 Commission. A wrong amount was written. || COMMISSION
 Goods were bought, and the bill was found later behind the scales, never entered in the books. Which kind of error is this? || Purchase entered nowhere: kind? || 6
 Omission. || OMISSION
-A new weighing machine was debited to purchases. Kind, and does the trial balance agree? || Weighing machine in PURCHASES: kind? agrees? || 10
+A new weighing machine was debited to purchases. What kind of error is it, and does the trial balance agree? || Weighing machine in PURCHASES: kind? agrees? || 10
 Principle, and it agrees. || PRINCIPLE · AGREES
 Now the list differs by fifty-four. No account was left out, and no balance of twenty-seven exists. Where does Yamuna look? || Difference 54 · no 27 anywhere: look for? || 11
 For changed digits. Fifty-four divided by nine is six. || 54 ÷ 9 = 6 → CHANGED DIGITS

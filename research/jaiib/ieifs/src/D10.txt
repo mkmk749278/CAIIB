@@ -15,6 +15,7 @@ We sit beside her for an hour, and look at this market. How large it is, how Ind
 The foreign exchange market is the largest market in the world. In one day nine point six trillion dollars change hands. || LARGEST financial market: 9.6 TRILLION DOLLARS a day (April 2025)
 Just three years earlier, that daily figure was seven and a half trillion. || Old: 7.5 trillion (2022)
 It has no hall. It is a network of banks and screens trading over the counter. Some of it also runs on exchanges, for example currency futures. || Mostly OVER THE COUNTER (OTC) · a part on exchanges
+Three words describe it. Liquid, because there is always a buyer. Prompt, because it goes by screen. And available day and night, from Monday to Friday. || LIQUIDITY · PROMPTNESS · AVAILABILITY, 24 hours, 5 days
 And it is open for twenty-four hours, five days a week. When Sydney gets tired, Tokyo works, then Singapore, London and New York. || 24 HOURS, 5 DAYS: Sydney → Tokyo → Singapore → London → New York
 You cannot buy one currency alone. You always give another one for it. So they come in pairs. || Always in PAIRS
 In nearly nine of ten deals the dollar is on one side. || DOLLAR on one side: about 89%
@@ -31,6 +32,7 @@ London. || LONDON (United Kingdom)
 For many years the government simply said what a dollar costs. First tied to the pound and gold, later to a basket of currencies. || FIXED RATE: after 1947 · 1975: BASKET of currencies
 Then came the crisis of nineteen ninety-one. And in March nineteen ninety-two, India tried a dual exchange rate system with two prices. || MARCH 1992: TWO rates
 An exporter had to give forty per cent of his dollars at the low official rate. For the other sixty he got the market price. || 40% at the OFFICIAL rate · 60% at the MARKET rate
+In March ninety-three the two rates became one. And in August ninety-four the rupee was free for trade and travel, as Article eight of the Monetary Fund asks. || MARCH 1993: UNIFIED RATE · AUGUST 1994: CURRENT ACCOUNT CONVERTIBILITY, IMF ARTICLE VIII
 This was LERMS, the Liberalised Exchange Rate Management System. || LERMS = LIBERALISED EXCHANGE RATE MANAGEMENT SYSTEM
 It lived for only one year. Since March ninety-three there is one price, and the market makes it. || MARCH 1993: ONE, market-determined rate
 But the Reserve Bank does look on. When the rupee jumps too wildly, it buys or sells dollars. It does not hold a fixed price. That is a managed float. || MANAGED FLOAT: RBI only calms excessive VOLATILITY, no fixed target
@@ -56,6 +58,8 @@ Forty thousand dollars at eighty-four ten. That is thirty-three lakh sixty-four 
 How is this price written? One dollar is so many rupees. The foreign money is fixed, and our money moves. This is a direct quote, and India uses it. || DIRECT QUOTE: 1 unit of FOREIGN currency = so many rupees
 And the other way round? One rupee is so many dollars. This is the indirect quote. You get it if you divide one by the price. || INDIRECT QUOTE: 1 ÷ rate
 One divided by eighty. A rupee is one and a quarter American cents. || 1 ÷ 80 = 0.0125 dollar
+Two more small sums. The dollar is at eighty-four today, and for three months sixty paise are added. So the forward rate is eighty-four sixty. || FORWARD = SPOT 84.00 + PREMIUM 0.60 = 84.60
+And if one euro is one dollar ten, then a euro costs eighty-four times one point one, ninety-two rupees forty. That is a cross rate. || CROSS RATE: 84.00 × 1.10 = Rs 92.40
 A spot deal is made on a Monday. When does the money move? || Spot deal on Monday: settled on? || 7
 On Wednesday. || WEDNESDAY, T+2
 And one that is made on a Thursday? || Spot deal on Thursday? || 8
@@ -66,6 +70,8 @@ One dollar is seventy-five rupees. How much is one rupee in dollars? || 1 dollar
 One divided by seventy-five, zero point zero one three three. || 1 ÷ 75 = 0.0133
 ## Who sits in this market?
 Now, who are the players in this market? On top sits the Reserve Bank, which keeps our reserves. Next come the licensed banks, called authorised dealers of the first category. || RBI · AUTHORISED DEALERS CATEGORY I: banks
+These reserves have four parts. Foreign currency, gold, the special drawing rights, and our position in the Monetary Fund. || RESERVES: FOREIGN CURRENCY ASSETS · GOLD · SDR · RESERVE TRANCHE in the IMF
+Brokers, companies, and the funds of foreign states take part as well. And currency contracts on the exchanges are regulated by SEBI together with the Reserve Bank. || BROKERS · CORPORATES · SOVEREIGN FUNDS · exchange-traded: SEBI + RBI
 Category two covers smaller dealers, such as some co-operative banks and money changers. Category three is a limited licence held by primary dealers. And for currency futures, the exchanges and their clearing houses are allowed too. || PRIMARY DEALERS: category III · exchanges, clearing corporations: currency derivatives
 Brokers bring two banks together. They do not trade for themselves. || BROKERS: only bring parties together
 And then the customers. Halke, who sells soya cake. Dr Bhavna, whose son studies in Leeds. Funds from abroad. || Exporters, importers, students, investors
@@ -78,6 +84,7 @@ No, he only brings the two sides together. || NO
 ## The club of the dealers
 You remember FIMMDA, the club for bonds. For foreign exchange there is an older one, FEDAI, the Foreign Exchange Dealers' Association of India. || FEDAI = FOREIGN EXCHANGE DEALERS' ASSOCIATION OF INDIA
 It was founded in nineteen fifty-eight. || Since 1958
+In law it is a company without profit, under section twenty-five of the old Companies Act. Its rulebook is now in the tenth edition. || SECTION 25, Companies Act 1956 · FEDAI RULES, 10th EDITION
 The banks made it themselves, it is not a government body. It writes the rules by which banks deal with each other and with customers. || SELF-REGULATORY: uniform RULES for forex business
 It also trains bank staff, and helps settle disputes between two members. || TRAINS bank staff · helps to settle disputes · speaks for members with RBI
 Members are the banks that have a licence, public, private and foreign ones, and co-operative banks too. || MEMBERS: public, private, foreign and CO-OPERATIVE banks with a licence

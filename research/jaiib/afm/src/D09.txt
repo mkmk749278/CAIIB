@@ -1,0 +1,121 @@
+# D09 · "What does one jar really cost?" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: D3.1 to D3.3, D3.9 to D3.14 (cost, management and financial accounting: how they grew, what they are for, how they differ; financial management; linear programming).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module D · May / June 2027 · rules as on 31 December 2026". Companies Act, 2013, section 148; Cost and Works Accountants Act, 1959; terminology of the Institute of Cost Accountants of India (ICMAI).
+- Story: Kuttalam and Tenkasi: Sankari, Marimuthu, Thenmozhi, Ponnusamy, Arul. Case: Sangagiri (Walayar Bank): Vadivu, Barkath.
+- Greeting / goodbye: fresh for D09.
+===
+## Opening
+Sankari has books that are in perfect order. Mr Ganapathy signs them every year. The profit is there, down to the last rupee. And yet she cannot say what one jar costs her. || PROFIT of the YEAR: known · COST of ONE JAR: ?
+How can that be? The books answer another question. They look back at the whole year, and not at the single jar. || the BOOKS see the YEAR, not the JAR
+From today we look into the workshop. First, why somebody invented a second kind of accounting, and then a third. Then what each of them is for, and how you keep them apart. And at the end a neighbour who only thinks of money. || FINANCIAL → COST → MANAGEMENT ACCOUNTING → FINANCIAL MANAGEMENT
+## Why the first one was not enough
+The first kind you have learned for weeks. Financial accounting. It records what has happened, in money, and makes the profit and loss account and the balance sheet from it. || FINANCIAL ACCOUNTING: records the PAST, in MONEY
+For whom? For people outside the firm. Owners, banks, the tax office, the authorities. || for OUTSIDERS: shareholders, lenders, regulators, tax office
+And a company must have it. The Companies Act orders it, the standards give the form, and an auditor checks it. || COMPULSORY for companies · STANDARDS · AUDIT
+But look at what it cannot do. It does not tell you which product earns and which one loses. It tells you too late. And it does not tell you what the thing should have cost. || no PRODUCT-WISE profit · only AFTERWARDS · no BENCHMARK
+As long as people made things by hand at home, nobody missed that. Then came the factories of the Industrial Revolution, and suddenly it mattered. || INDUSTRIAL REVOLUTION → FACTORIES → COST ACCOUNTING
+Which kind of accounting is a company obliged to have? || COMPULSORY for a COMPANY: ? || 7
+Financial accounting. || FINANCIAL ACCOUNTING
+Is it made for people inside the firm, or outside? || made for: INSIDE or OUTSIDE? || 6
+Outside. || OUTSIDE
+## Cost, costing, cost accounting
+Now the second one. And here four words sound nearly the same. The paper lives on that. || 4 WORDS that sound alike
+Cost is simply the money that something takes. || COST: the MONEY spent
+Costing is the work of finding it out. The technique and the process. || COSTING: the TECHNIQUE of finding the cost
+Cost accounting is the whole system of books for it. You record, you sort, you share out, and you add up. || COST ACCOUNTING: the SYSTEM: record, classify, allocate
+And cost accountancy is the roof over all of it. Here also belong controlling the costs, budgets and the cost audit. || COST ACCOUNTANCY: widest: + CONTROL, BUDGETS, COST AUDIT
+So its three jobs are, find the cost, show it, and keep it in hand. || FIND · PRESENT · CONTROL
+What for? To know the cost of one piece. To set a price. To see what each product earns. To value the stock. And to decide, for example, whether you make a thing yourself or buy it. || UNIT COST · PRICE · PROFIT per product · STOCK VALUE · MAKE or BUY
+The first aim of all, and the paper asks for exactly this one, is finding out the cost. || PRIMARY AIM: ASCERTAINMENT of COST
+And what is not its aim? To satisfy the law and the accounting standards. That is the work of the first kind. || NOT its aim: statutory reporting, GAAP
+A small difference that is often asked. Cost control keeps the cost inside a limit that was set before. Cost reduction pushes it down for good, without making the product worse. || COST CONTROL: within the LIMIT · COST REDUCTION: down for GOOD, same QUALITY
+Marimuthu finds a glass maker who sells the same jar for two rupees less, for ever. Control or reduction? || same JAR, Rs 2 less, for good: CONTROL or REDUCTION? || 8
+Reduction. || COST REDUCTION
+What do you call the technique of finding out the cost? || TECHNIQUE of finding the cost = ? || 6
+Costing. || COSTING
+Which of the four words is the widest? || WIDEST word: ? || 7
+Cost accountancy. || COST ACCOUNTANCY
+## Must anybody do it?
+For most firms this is voluntary. Sankari may do it, and nobody forces her. || mostly VOLUNTARY
+But for certain industries the government can order that a company keeps cost records, and even that a cost auditor checks them. It is in section one hundred and forty-eight of the Companies Act. || SECTION 148, Companies Act 2013: COST RECORDS, COST AUDIT for notified industries
+The profession has had its own law since nineteen fifty-nine, and an institute of its own, I-C-M-A-I, the cost accountants. || COST AND WORKS ACCOUNTANTS ACT, 1959 → ICMAI
+How did the subject grow? First you only recorded what had been spent. Then you set a target beforehand. Then you looked at the extra cost of one more piece. And in the end you planned the cost before the product even existed. || HISTORICAL → STANDARD COSTING, BUDGETS → MARGINAL COSTING → STRATEGIC: ABC, TARGET COSTING, KAIZEN
+Which section can force a company to a cost audit? || COST AUDIT: SECTION? || 7
+Section one hundred and forty-eight. || SECTION 148
+## The third kind
+Now Sankari knows what a jar costs. And then? Should she buy a second machine, take the order from Dubai, or give up the lemon pickle? || MACHINE? · DUBAI? · LEMON PICKLE?
+For that somebody must take all the numbers, from both kinds of books, and make something of them on which a manager can decide. This is management accounting. || MANAGEMENT ACCOUNTING: numbers for DECISIONS
+It looks forward, and not back. It takes one product or one branch, whatever is asked. And it comes when it is needed, today if necessary. || FORWARD · by PRODUCT, BRANCH, REGION · whenever NEEDED
+It is not bound to any standard, no law asks for it, and no auditor checks it. There is only one test. Does it help? || no LAW · no GAAP · no AUDIT · test: USEFUL?
+And it does not count only rupees. How many customers came back, how many jars broke? That belongs to it as well. || also NON-MONEY: customers, defects, time · BALANCED SCORECARD
+What is it there for? To help the managers plan, to control, to bring the departments together, and to judge how well somebody has worked. || AIMS: PLAN · CONTROL · COORDINATE · EVALUATE · DECIDE
+But it does not decide itself. It puts the choices on the table, and a human being decides. || it INFORMS, the MANAGER decides
+It is the youngest of the three. The name became known in nineteen fifty. || name popular since 1950
+Which kind uses financial planning and forecasts as its daily tool? || FINANCIAL PLANNING, FORECASTS: which branch? || 8
+Management accounting. || MANAGEMENT ACCOUNTING
+Reporting to the shareholders as the law wants it, planning, control. Which one is not its aim? || STATUTORY REPORTING · PLANNING · CONTROL: not its aim? || 8
+The reporting to the shareholders. || STATUTORY REPORTING
+## Its toolbox
+You know many of its tools already, and the others come in the next classes. Four you must be able to match. || TOOLS: match 4
+Budgetary control compares the plan with what really happened. || BUDGETARY CONTROL: BUDGET ↔ ACTUAL
+Standard costing compares the cost that a thing should have with the cost that it had. || STANDARD COSTING: STANDARD COST ↔ ACTUAL COST
+Marginal costing asks how cost, volume and profit hang together. || MARGINAL COSTING: COST, VOLUME, PROFIT
+And responsibility accounting asks who is answerable for which number. || RESPONSIBILITY ACCOUNTING: WHO answers for it
+Then there is one tool from mathematics, and the paper asks for it again and again. Linear programming. || LINEAR PROGRAMMING, LP
+Sankari has only forty hours of the machine, and only eighty kilos of oil. Mango pickle needs much oil, lemon pickle needs much time. How many of each should she make? || 40 HOURS, 80 KG OIL: how many MANGO, how many LEMON?
+For that you use linear programming. It shares out things that are scarce, so that the profit is highest or the cost is lowest. || LP: share SCARCE things → highest PROFIT or lowest COST
+It is a mathematical tool, and with two products you can even draw it. || MATHEMATICAL, GRAPHICAL technique
+If only one thing is scarce, you do not need it. Then you take the product that earns most per kilo or per hour. || only ONE scarce thing: rank by CONTRIBUTION per unit of it
+Linear programming, a tool of what kind? || LP: which KIND of tool? || 7
+A mathematical one. || MATHEMATICAL
+Comparing the budget with the real numbers, what is it called? || BUDGET ↔ ACTUAL: ? || 6
+Budgetary control. || BUDGETARY CONTROL
+## Keeping the three apart
+Now the comparison, and with it nine past questions. Cost accounting against financial accounting. || COST ↔ FINANCIAL ACCOUNTING
+For whom? The one for managers inside, the other for people outside. || INSIDE ↔ OUTSIDE
+How often? The one all the time, the other every quarter and every year. || CONTINUOUS ↔ PERIODIC
+About what? The one about the single product, the other about the whole firm. || PRODUCT ↔ WHOLE FIRM
+And must it be? The one mostly not, the other always. || mostly VOLUNTARY ↔ COMPULSORY
+So the two may even show different profits, for example because interest received is not in the cost books at all. Then somebody must explain the difference, in a reconciliation. || DIFFERENT PROFIT → RECONCILIATION
+If the firm keeps only one set of books for both, there is nothing to explain. This is an integrated system. || INTEGRATED system: ONE set of books, no reconciliation
+And the third to the second? Cost accounting delivers the numbers, and management accounting uses them. It is the wider of the two. || COST ACCOUNTING feeds → MANAGEMENT ACCOUNTING, wider
+Which one is wider, cost accounting or management accounting? || WIDER: COST or MANAGEMENT ACCOUNTING? || 6
+Management accounting. || MANAGEMENT ACCOUNTING
+## The neighbour
+And in Arul's company there is one more office on the same floor. There sits the finance manager. He asks, where do we get the money, where do we put it, and how much do we give to the shareholders? || FINANCIAL MANAGEMENT: RAISE funds · INVEST · DIVIDEND · WORKING CAPITAL
+You know his goal from an earlier module, to make the owners richer over the long run. Not merely the profit of one year. || GOAL: WEALTH maximisation, not PROFIT
+He thinks in cash flows and in the cost of capital. The management accountant next door thinks in costs, budgets and performance. || FINANCE: CASH FLOW, COST OF CAPITAL ↔ MANAGEMENT ACCOUNTING: COST, BUDGET, PERFORMANCE
+But every morning they need each other. No plan for the money without a cash budget. || they OVERLAP: CASH BUDGET
+Whether to take a loan or to sell new shares. Whose question is that? || LOAN or SHARES: whose question? || 7
+The finance manager's. || FINANCIAL MANAGEMENT
+## Sangagiri, Walayar Bank
+Now let us test you in Sangagiri, below the old fort, where the lorries are repaired. At Walayar Bank, a maker of wooden furniture asks for a loan, and Vadivu and Barkath look at his papers. || Walayar Bank, Sangagiri
+He shows the audited balance sheet. From which accounting does it come? || AUDITED BALANCE SHEET: from ? || 7
+From financial accounting. || FINANCIAL ACCOUNTING
+Then a page with the cost of one chair, wood, wages, varnish. And this? || COST of ONE CHAIR: from ? || 7
+Cost accounting. || COST ACCOUNTING
+And a plan for next year, with three possible prices and what each would bring. Which accounting is that? || PLAN with 3 PRICES: from ? || 8
+Management accounting. || MANAGEMENT ACCOUNTING
+His rivals are cheaper. Vadivu wants him to use thinner wood. Barkath wants him to waste less and to talk to his supplier. Who advises better? || THINNER WOOD or LESS WASTE? || 9
+Barkath. The cost must fall, and the quality must stay. || cut WASTE, NEGOTIATE, keep QUALITY
+## Five questions, the way the paper asks them
+The furniture maker drinks his tea, and we take five questions, the way the paper asks them. First. What is the primary aim of cost accounting? || 1. COST ACCOUNTING: primary AIM? || 7
+Finding out the cost. || ASCERTAINMENT of COST
+Second. Which accounting is not bound by law or by standards? || 2. no LAW, no STANDARD: ? || 7
+Management accounting. || MANAGEMENT ACCOUNTING
+Third. Which institute belongs to the cost accountants? || 3. COST ACCOUNTANTS: INSTITUTE? || 7
+I-C-M-A-I. || ICMAI
+Fourth. What does linear programming share out? || 4. LP shares out: ? || 7
+Scarce resources. || SCARCE RESOURCES
+Fifth. Which accounting uses correlation, regression and graphs? || 5. CORRELATION, REGRESSION: which? || 7
+Management accounting. || MANAGEMENT ACCOUNTING
+## From memory
+Three books lie on Sankari's table. || M: FINANCIAL: past, outside, compulsory → COST: one unit, inside, section 148 → MANAGEMENT: future, decisions, no rules → TOOLS: BUDGET · STANDARD · MARGINAL · RESPONSIBILITY · LP → FINANCIAL MANAGEMENT: raise, invest, dividend
+Say each of the three in one short sentence. What does it do, and for whom? || FINANCIAL = ? · COST = ? · MANAGEMENT = ? || 16
+Financial looks back, for outsiders. Cost finds the cost of one unit, for the firm. Management helps to decide. || BACK, OUTSIDE · UNIT, INSIDE · DECIDE
+What is the difference between cost and costing? || COST ↔ COSTING? || 9
+Cost is the money spent. Costing is the work of finding it out. || MONEY ↔ TECHNIQUE
+Now Sankari takes a jar, turns it round, and begins to count. The mangoes, the oil, the glass. And Esakkiammal's wages. But the lamp over the table? And the rent? || the LAMP? the RENT?
+Some of it you can see in the jar, and some of it you cannot. || next: DIRECT and INDIRECT cost

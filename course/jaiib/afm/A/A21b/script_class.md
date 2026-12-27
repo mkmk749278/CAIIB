@@ -1,6 +1,6 @@
 # A21b · "The asset you cannot dust" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 14 of 14 past questions · last two fresh listeners 8.5 / 8.5 / 9.5 / 9 and 8.5 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A6.14 (intangible assets, AS 26, amortisation).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · rules as on 31 December 2026". AS 26; Schedule III of the Companies Act, 2013; Patents Act, 1970, section 53. Calculator: basic, 12 digits.
 - Story: Sankari's workshop, Kuttalam: Sankari, Marimuthu, Mr Rajan, Zakira, Arul. Case: Kabbinal Bank, Coonoor: Noor, Prakash.

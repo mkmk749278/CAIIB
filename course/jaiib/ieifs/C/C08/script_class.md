@@ -236,7 +236,7 @@ N053 · Next is capital adequacy: for every hundred rupees of risky loans, globa
 
 > 1 C: "CAPITAL (CRAR): world 8% · INDIA 9%"
 
-N054 · On top comes a cushion of two and a half. So eleven and a half in all.
+N054 · On top of that nine per cent comes a cushion of two and a half per cent, making eleven and a half per cent in all.
 
 > 1 C: "+ CAPITAL CONSERVATION BUFFER 2.5% = 11.5%"
 
@@ -248,7 +248,7 @@ N056 · Next, do not put all eggs in one basket. A single borrower can get at mo
 
 > 1 C: "LARGE EXPOSURES: one borrower 20% · connected group 25% of TIER 1 CAPITAL"
 
-N057 · Then a loan on which nothing has come in for ninety days. It is a non-performing asset.
+N057 · And if nothing comes in on a loan for ninety days, we classify it as a non-performing asset.
 
 > 1 C: "NPA: overdue more than 90 DAYS"
 
@@ -256,7 +256,7 @@ N058 · Next is priority sector lending, loans to farmers, small firms, and weak
 
 > 1 C: "PRIORITY SECTOR: 40% · Small Finance Banks 60% · RRBs 75%"
 
-N059 · Buying shares in another company is limited too. Thirty per cent of that company, or thirty per cent of our own capital and reserves, whichever is less.
+N059 · A bank's investment in another company's shares is capped too: at thirty per cent of that company, or thirty per cent of our own capital and reserves, whichever is less.
 
 > 1 C: "SHARES in a company: 30% of its capital or 30% of ours, the LESSER"
 

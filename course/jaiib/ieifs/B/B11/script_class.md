@@ -1,6 +1,6 @@
 # B11 · "Six people at one table" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 26 of 26 past questions · last two fresh listeners 9.5 / 9.5 / 9.5 / 9.5 and 9 / 8.5 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B6.1 (monetary policy: objective, inflation target, Monetary Policy Committee, operating target).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module B · May / June 2027 · rules as on 31 December 2026".
 - Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customer: Vikas (borrower). Case: Kaimur Bank, Sasaram: Farida, Alok.

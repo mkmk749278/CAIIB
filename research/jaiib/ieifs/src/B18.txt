@@ -31,15 +31,15 @@ From the Contingency Fund. || CONTINGENCY FUND
 Now the first question. Must it be given back? If I pay income tax, the government never gives it back to me, and it has sold nothing for it. This is a revenue receipt. || REVENUE RECEIPT: no debt, no asset sold
 The larger part is tax. Some taxes you pay on what you earn, income tax, and a company pays corporation tax. These are direct. || DIRECT: INCOME TAX · CORPORATION TAX
 Others are hidden in the price. GST, customs at the port, excise on petrol. These are indirect. || INDIRECT: GST · CUSTOMS · UNION EXCISE
-In this budget, individuals actually pay more than companies: income tax is fourteen point seven lakh crore, and corporation tax is twelve point three. || Budget 2026-27: income tax 14.66 lakh crore · corporation tax 12.31 · GST 10.19
+In this budget, individuals actually pay more than companies: income tax is fourteen point seven lakh crore, and corporation tax is twelve point three lakh crore. || Budget 2026-27: income tax 14.66 lakh crore · corporation tax 12.31 · GST 10.19
 The Centre cannot keep all the tax it collects. Forty-one per cent of the shared tax pool goes to the States, as recommended by the Sixteenth Finance Commission. || STATES get 41% of the divisible pool · 16th FINANCE COMMISSION
 The rest of the revenue is not tax. Interest that the States pay on their loans, and the profit of the Reserve Bank and of the government's companies. And grants from abroad, and fees. || NON-TAX REVENUE: INTEREST · DIVIDENDS AND PROFITS · fees · external grants
 Among these the profits are the largest. || Dividends and profits 3.91 of 6.66 lakh crore
 The exam likes to put a stranger among them. Interest, dividends, customs, grants from abroad. Which one of these is actually a tax, not non-tax revenue? || Interest · dividends · customs · external grants: which is NOT non-tax revenue? || 9
 Customs. It is a tax. || CUSTOMS = tax
-Now try it the other way round: corporation tax, GST cess, excise, and non-tax receipts of the Union Territories, which one is not a tax? || Corporation tax · GST cess · excise · receipts of Union Territories: which is NOT tax? || 9
+Now try it the other way round: corporation tax, GST cess, excise, and receipts of the Union Territories from fees and charges. Which one is not a tax? || Corporation tax · GST cess · excise · receipts of Union Territories: which is NOT tax? || 9
 The receipts of the Union Territories. || UNION TERRITORIES' receipts
-One quick exam point you should know: GST compensation is paid to cover GST revenue loss, is it counted as an income for the Centre or for the States? || GST COMPENSATION: whose income? || 6
+One quick exam point before we close taxes: GST compensation is paid to cover GST revenue loss. Is that counted as income for the Centre, or for the States? || GST COMPENSATION: whose income? || 6
 For the States, not for the Centre. || STATES, not the Centre
 One constitutional rule closes our tax section: under Article two hundred and sixty-five, the government cannot collect any tax without the authority of a law. || No tax without law: ARTICLE 265
 ## Money that comes in: capital
@@ -58,12 +58,12 @@ Revenue. But if it pays back the loan itself, it is capital. || Interest = REVEN
 Second question. Does something stay behind? If the government pays a salary, the month is over and the money is gone. That is revenue expenditure. || REVENUE EXPENDITURE: no asset, no debt reduced
 Salaries, pensions, subsidies, and above all interest. Interest alone is fourteen lakh crore, the largest item of all. || Salaries · pensions · subsidies · INTEREST 14.04 lakh crore (largest)
 If it builds a bridge, the bridge stays. That is capital expenditure. || CAPITAL EXPENDITURE: creates an asset or reduces a debt
-Paying back an old loan is also capital, because the debt gets smaller. And a loan to a State is, because the State now owes us something. || Also: REPAYING a loan · LENDING to States
+Paying back an old loan is also capital expenditure, because the debt gets smaller. Giving a loan to a State is capital too, because the State now owes us that money. || Also: REPAYING a loan · LENDING to States
 Put them together. Forty-one lakh crore is revenue, and twelve lakh crore is capital. In all fifty-three lakh crore, about thirteen and a half per cent of the GDP. || Budget 2026-27: revenue 41.25 + capital 12.22 = 53.47 lakh crore, 13.6% of GDP
 Now look at one subtle case. The Centre gives a State a grant to build a road. For the Centre the money is gone, so it counts as revenue expenditure, yet the road stands there. || GRANT to a State for a ROAD: revenue in the books, but an asset exists
 So they add these grants to the capital expenditure, and call it effective capital expenditure. || EFFECTIVE CAPITAL EXPENDITURE = CAPITAL EXPENDITURE + GRANTS for creating capital assets
 With rounded figures of twelve point two lakh crore in capital spending and four point nine lakh crore in grants, how much is that together, roughly? || 12.22 + 4.93 = ? || 12
-Roughly seventeen point one lakh crore, and with the exact unrounded figures, seventeen point one five lakh crore. || 17.15 lakh crore
+Roughly seventeen point one lakh crore, or seventeen point one five lakh crore if you use the exact figures. || 17.15 lakh crore
 Paying interest, and paying back the loan. Which one is revenue? || Interest paid · loan repaid: which is REVENUE expenditure? || 7
 The interest. || INTEREST
 ## How it becomes law
@@ -80,7 +80,7 @@ From nineteen twenty-four the railway had its own budget. It was only a custom, 
 Before the merger, the railways sent Parliament sixteen separate Demands for Grants; now they send just one. || Demands for Grants of Railways: 16 → 1
 And a second thing is gone. Expenditure used to be split into Plan and Non-Plan. || PLAN and NON-PLAN expenditure
 Plan was for schemes, and Non-Plan was for what runs anyway, salaries and pensions. That sounds clean, but look at a school. The building was Plan, and that was good. The teacher was Non-Plan, and so he was called a waste. || School building = Plan · teacher's salary = Non-Plan
-A committee under Dr Rangarajan said, stop this. From twenty seventeen to eighteen it was stopped. Now there is only revenue and capital. || Advised by the C. RANGARAJAN committee (2011) · ABOLISHED from 2017-18
+A committee under Dr Rangarajan advised stopping this split, and it was ended from the twenty seventeen to eighteen budget. || Advised by the C. RANGARAJAN committee (2011) · ABOLISHED from 2017-18
 What took the place of Plan and Non-Plan? || Instead of Plan / Non-Plan? || 7
 Revenue and capital. || REVENUE and CAPITAL
 ## Vidisha, Narmada Union Bank

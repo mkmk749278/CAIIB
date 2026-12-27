@@ -1,0 +1,112 @@
+# D08 · "Sankari gets her part back" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: D2.2 (registration, composition, time and place of supply, input tax credit, zero-rated supply, returns).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module D · May / June 2027 · rules as on 31 December 2026". CGST Act, 2017, sections 2(6), 8, 10, 12, 13, 16, 22, 24, 37, 39, 44, 49, 50; IGST Act, 2017; CGST Rules, rule 80; Notification 10/2017-Integrated Tax.
+- Story: Kuttalam and Tenkasi: Sankari, Marimuthu, Thenmozhi, Kabir, auditor Mr Ganapathy. Case: Meykarungulam (Kovilur Bank): Pandiyan, Kathija.
+- Greeting / goodbye: fresh for D08.
+===
+## Opening
+Every month Sankari pays GST to the State. But she pays only a small part of what stands on her bills. Is that allowed? || SANKARI pays only a PART: allowed?
+It is, and this is the clever thing about this tax. Today she shows you her own month, from the jars she buys to the pickle she sells. || one MONTH in Sankari's workshop
+First, who must take part at all. Then when the tax falls due, and how the part comes back. And at the end the returns with their dates. || REGISTER → WHEN → CREDIT → RETURNS
+## Who must register
+Small sellers are left in peace. Whoever sells only goods, and only inside the State, must register above forty lakh of turnover a year. || only GOODS: above Rs 40 LAKH
+Whoever sells services, or goods and services together, already above twenty lakh. || SERVICES or MIXED: above Rs 20 LAKH
+In some States, mostly in the hills, both lines are lower. Twenty for goods, and ten for services. Fourteen past questions asked for these four numbers. || SPECIAL CATEGORY STATES: 20 · 10 LAKH
+What counts as turnover? Everything you sell in the whole of India under one PAN. Also things free of tax, and exports. || AGGREGATE TURNOVER: all INDIA, one PAN, TAXABLE + EXEMPT + EXPORTS
+But the GST itself is not counted. And neither is what you buy with reverse charge, a word for the next class. || without GST, without REVERSE CHARGE purchases
+And selling into another State? For goods, registration is then normally needed from the first rupee. For services the twenty lakh stay. || to another STATE: GOODS from the first rupee · SERVICES still 20 LAKH
+A consultant in Delhi advises firms in three States and earns eighteen lakh. Must he register? || CONSULTANT, other STATES, Rs 18 LAKH: REGISTER? || 9
+No. He is below twenty lakh. || NO: under Rs 20 LAKH
+Kabir sells only cloth, here in the State, for thirty-five lakh. Must he? || only GOODS, Rs 35 LAKH: REGISTER? || 7
+No. || NO: under Rs 40 LAKH
+A maker of toys in Himachal, a hill State, sells for five lakh. Must he? || HIMACHAL, Rs 5 LAKH: REGISTER? || 7
+No. That is below every line. || NO
+## The simple way
+For smaller businesses there is a simple way, the composition scheme. A small fixed rate on the turnover, and little paper. || COMPOSITION SCHEME: small FLAT RATE
+It is open up to a turnover of one crore fifty lakh for goods. In some of the special States up to seventy-five lakh. || up to Rs 1.5 CRORE · some special States Rs 75 LAKH
+They pay once in a quarter, and send one return a year. || PAY every QUARTER · one RETURN a year
+But there is a price for it. They may not write GST on the bill, and they get nothing back. || no GST on the BILL · no INPUT TAX CREDIT
+That is why their bill is called a bill of supply, and not a tax invoice. || BILL OF SUPPLY, not TAX INVOICE
+Who may pay GST every quarter, the composition dealer or a large factory? || pays QUARTERLY: ? || 7
+The composition dealer. || COMPOSITION DEALER
+May he write eighteen per cent on his bill? || COMPOSITION: GST on the BILL? || 6
+No. || NO
+## When does it fall due?
+Now we need a date. For goods it is the date of the invoice. If the invoice comes late, it is the day on which the goods had to leave with one. || GOODS: INVOICE DATE, or the LAST DAY for the invoice, whichever is EARLIER
+The payment does not matter for goods. Not even an advance. || PAYMENT, ADVANCE: do not count for GOODS
+From the paper. The goods are delivered on the sixteenth of July. The invoice is written on the eighteenth, and the money comes on the twenty-eighth. Which day counts? || DELIVERY 16 JULY · INVOICE 18 · PAID 28: which DAY? || 12
+The sixteenth. The invoice should have been there by then. || 16 JULY
+For services it is a little different. There the money counts as well. Invoice or payment, whichever comes first. || SERVICES: INVOICE or PAYMENT, the EARLIER
+And if the invoice for a service comes too late, the day counts on which the work was done. || INVOICE too late: the day of the SERVICE
+Does an advance bring forward the tax for goods, or for services? || ADVANCE counts for: GOODS or SERVICES? || 8
+For services. || SERVICES
+## The part that comes back
+Now Sankari's month. For jars, labels and transport she has paid ten thousand rupees of GST. On her sales she has collected eighteen thousand. || paid on PURCHASES 10,000 · collected on SALES 18,000
+How much does she send to the State? || pays: ? || 9
+Eight thousand. Eighteen minus ten. || 18,000 − 10,000 = Rs 8,000
+The ten thousand that she may subtract is called input tax credit. I-T-C. || INPUT TAX CREDIT, ITC
+So nobody pays a tax on a tax any more. Everybody pays only for what they have added. And the whole tax stays with the last buyer, the aunt. || no CASCADING: only the last BUYER bears it
+But for this credit she needs four things. A proper invoice. The goods must have arrived. The supplier must really have paid his tax. And she herself must have sent in her return. || 1. TAX INVOICE · 2. RECEIVED · 3. TAX PAID by the supplier · 4. RETURN filed
+And a fifth rule comes later. She must pay the supplier within one hundred and eighty days. If not, the credit is taken back, with interest. || PAY the SUPPLIER within 180 DAYS, or ITC goes back + INTEREST
+There is an order as well. The credit from IGST must be used up first, and only then the two others. || use IGST credit FIRST
+And what if she sends her pickle to Dubai? Exports are zero-rated. She takes no tax from the buyer, and still gets back what she paid herself. || EXPORT: ZERO-RATED: no tax + ITC REFUNDED
+That is more than exempt. If something is exempt, there is no tax either, but the credit is lost. || EXEMPT: no tax, NO ITC
+A shop has collected fifty thousand of GST and paid thirty-five thousand on its purchases. What remains to be paid? || collected 50,000 · paid 35,000: remains ? || 8
+Fifteen thousand. || Rs 15,000
+Within how many days must the supplier be paid? || pay the SUPPLIER within ? || 7
+One hundred and eighty. || 180 DAYS
+Zero-rated or exempt, in which case does the seller keep the credit? || ZERO-RATED or EXEMPT: ITC stays? || 8
+Zero-rated. || ZERO-RATED
+## Two things in one box
+At Deepavali Sankari sells a gift box, with pickle, a steel spoon and a candle. One price. Which rate? || GIFT BOX: one PRICE, several GOODS
+If the things naturally belong together, it is a composite supply. For example a machine together with its transport and its insurance. Then the rate of the main thing counts. || COMPOSITE SUPPLY: naturally BUNDLED → rate of the PRINCIPAL supply
+But pickle, spoon and candle do not belong together. This is a mixed supply, and the highest of the rates counts for the whole box. || MIXED SUPPLY → the HIGHEST rate
+A cupboard is sold with delivery to the house. Composite or mixed? || CUPBOARD + DELIVERY: ? || 8
+Composite. || COMPOSITE
+## The returns
+Every month two letters go to the State. The first is called G-S-T-R one. In it stands every sale, with each invoice, and also the later corrections. || GSTR-1: OUTWARD SUPPLIES: INVOICES, DEBIT and CREDIT NOTES
+It is due on the eleventh of the next month. || GSTR-1: 11th of the next MONTH
+The second is G-S-T-R three B. It is the summary, and with it the money is paid. That is due on the twentieth. || GSTR-3B: SUMMARY + PAYMENT: 20th
+Whoever has a turnover up to five crore may choose to send both only once a quarter. The first then on the thirteenth. In older papers the line stood at one and a half crore. || up to Rs 5 CRORE: QUARTERLY, GSTR-1 on the 13th (QRMP) · old Rs 1.5 CRORE
+And between these two there are two sheets that you only read. Two A changes every day while suppliers send their bills. Two B is a picture taken once a month, and from it you take your credit. || GSTR-2A: changes daily · GSTR-2B: fixed, monthly, for ITC · only to READ
+For the whole year there is G-S-T-R nine, until the thirty-first of December. || GSTR-9: ANNUAL RETURN, 31 DECEMBER
+And our composition dealer? He pays on a form C-M-P eight, by the eighteenth after the quarter. His yearly return is G-S-T-R four, by the thirtieth of April. || COMPOSITION: CMP-08, 18th after the QUARTER · GSTR-4, 30 APRIL
+And if you pay late? Then it costs interest, eighteen per cent a year. Seventeen past questions wanted this one number. || LATE PAYMENT: INTEREST 18% a YEAR, section 50
+Careful, a year, and not a month. And whoever only sends the return late pays a late fee for every day. That is something else. || LATE RETURN: LATE FEE per DAY, section 47
+Now a sum of dates. An invoice for goods is dated the sixteenth of June. The goods arrive only in July. By which day must the GST be paid? || INVOICE 16 JUNE, goods in JULY: PAY by ? || 12
+By the twentieth of July. The invoice is from June, so it belongs to June. || JUNE → 20 JULY
+In which return do you report your sales? || SALES in ? || 6
+In G-S-T-R one. || GSTR-1
+With which one do you pay? || PAY with ? || 6
+With G-S-T-R three B. || GSTR-3B
+## Meykarungulam, Kovilur Bank
+Now let us test you in Meykarungulam, a small place between palm trees. At Kovilur Bank, Pandiyan is looking at three loan files, and Kathija wants to know whether their GST papers can be right. || Kovilur Bank, Meykarungulam
+A beauty parlour earns twenty-four lakh a year, and is not registered. Is that right? || PARLOUR, SERVICES, Rs 24 LAKH, not REGISTERED: right? || 9
+No. For services the line is twenty lakh. || NO: above Rs 20 LAKH
+A grocer sells for one crore twenty lakh. May he use the composition scheme? || GROCER Rs 1.20 CRORE: COMPOSITION? || 8
+Yes. It is open up to one crore fifty lakh. || YES: up to Rs 1.5 CRORE
+A trader paid his tax of one lakh a full year too late. How much interest? || TAX Rs 1,00,000, 1 YEAR late: INTEREST? || 9
+Eighteen thousand rupees. || 18% = Rs 18,000
+Goods left on the tenth of August, the invoice is from the twelfth, and the agreement from the fifth. Which day counts? || AGREEMENT 5 · DISPATCH 10 · INVOICE 12 AUGUST: ? || 11
+The tenth. || 10 AUGUST
+## Five questions, the way the paper asks them
+Pandiyan stamps the files, and we take five questions, the way the paper asks them. First. The registration limit for services? || 1. SERVICES: LIMIT? || 6
+Twenty lakh. || Rs 20 LAKH
+Second. The interest for a late payment of GST? || 2. LATE GST: INTEREST? || 6
+Eighteen per cent a year. || 18% a YEAR
+Third. Which statement is only for reading, and stays fixed for the month? || 3. FIXED, monthly, only to READ: ? || 8
+G-S-T-R two B. || GSTR-2B
+Fourth. When is the annual return due? || 4. GSTR-9: DATE? || 6
+On the thirty-first of December. || 31 DECEMBER
+Fifth. Two or more things that belong together by nature. What is this supply called? || 5. naturally BUNDLED: ? || 7
+A composite supply. || COMPOSITE SUPPLY
+## From memory
+Walk through Sankari's month once more. || M: REGISTER: goods 40, services 20 lakh → COMPOSITION up to 1.5 crore, no credit → WHEN: invoice date, for services payment too → CREDIT: SALES − PURCHASES, supplier in 180 days → GSTR-1 on the 11th → GSTR-3B on the 20th → GSTR-9 31 December → LATE: 18% a year
+What does she need for the credit? || for ITC = ? || 12
+The invoice, the goods, the tax paid by the supplier, and her own return. || INVOICE · RECEIVED · TAX PAID · RETURN
+Name the two monthly returns with their days. || 2 RETURNS = ? || 10
+G-S-T-R one on the eleventh. G-S-T-R three B on the twentieth. || GSTR-1: 11th · GSTR-3B: 20th
+Thenmozhi has listened to all this with big eyes. We are a business too, she says. So why is there no GST on the interest of a loan? || is there GST on LOAN INTEREST?
+And who pays when the seller has never heard of GST? || next: GST and the BANK

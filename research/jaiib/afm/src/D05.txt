@@ -1,0 +1,116 @@
+# D05 · "Ten per cent gone" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: D1.5 (tax deducted at source, tax collected at source, TAN).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module D · May / June 2027 · rules as on 31 December 2026". Income-tax Act, 2025, sections 392, 393 and 394 as amended by the Finance Act, 2026; Income-tax Rules, 2026 (Form 121, Form 140); rates for tax year 2026-27. Old sections 192 to 194, 194A, 194-IA, 194N, 206C on the cards.
+- Story: Tenkasi: aunt Valliammai, Zakira, Thenmozhi, Ponnusamy, Sankari, Isakki. Case: Kowsika Bank, Sulur: Rajathi, Musthafa.
+- Greeting / goodbye: fresh for D05.
+===
+## Opening
+The aunt stands at the counter with her deposit slip and wants an answer. Ten per cent of the interest is missing. Who took it, and where is it now? || 10% MISSING: who took it, where is it?
+We took it, Zakira says honestly. And today it lies with the government, under your name, aunt. || the BANK took it → GOVERNMENT, on HER PAN
+Today you learn this work, which many of you will do yourselves at the counter. First the tax that the payer keeps back. And then its brother, the tax that a seller collects. || TDS, tax DEDUCTED at source → TCS, tax COLLECTED at source
+## Whose job it is
+The idea is simple. Tax is easiest to get where the money flows. So whoever pays out keeps a part of it back and sends it to the government. || TDS: at the moment of PAYMENT
+Who does the work, the one who pays or the one who receives? Always the payer. He calculates, he deducts, and he deposits. || PAYER = DEDUCTOR: calculates, deducts, deposits
+And the one who receives loses nothing. In the return the amount is counted for him, and if it was too much, he gets it back. || RECEIVER = DEDUCTEE: gets CREDIT, or a REFUND
+For this work the payer needs a number of his own, the TAN. It has ten characters, like the PAN. || TAN: TAX DEDUCTION AND COLLECTION ACCOUNT NUMBER, 10 characters
+The PAN says who the taxpayer is. The TAN says who collects for the State. || PAN: who PAYS tax · TAN: who DEDUCTS or COLLECTS
+If a school pays its teachers, who needs the TAN for it? || SCHOOL pays TEACHERS: who needs a TAN? || 8
+The school. || the SCHOOL
+Who gets the credit for the tax that was deducted? || CREDIT for: ? || 7
+The one who received the money. || the RECEIVER
+## Salary
+Let us begin with Zakira's own salary. It stands in section three hundred and ninety-two. In old papers one hundred and ninety-two. || SALARY: SECTION 392 (old: 192)
+There is no fixed rate here. The bank estimates her tax for the whole year and spreads it over the months. The law calls it the average rate. || at the AVERAGE RATE on the estimated INCOME
+And when? In the month in which the salary is paid. || at the time of PAYMENT
+Nearly everything else stands today in a single section, three hundred and ninety-three. In the old law these were dozens of sections. || all OTHER payments: SECTION 393
+What does an employer use for the salary, a flat ten per cent or the average rate? || SALARY: flat 10% or AVERAGE RATE? || 7
+The average rate. || AVERAGE RATE
+## Interest at our counter
+Now the aunt. On a fixed deposit the bank deducts ten per cent, but only once the interest of the year has crossed a line. || FD INTEREST: 10%, above a LINE
+For most people the line is fifty thousand rupees a year. For people of sixty and above it is one lakh. || BANK, CO-OPERATIVE BANK, POST OFFICE: Rs 50,000 · SENIOR: Rs 1,00,000
+Old papers have forty and fifty thousand. That changed in April twenty twenty-five. || OLD: 40,000 · senior 50,000, until 31 March 2025
+And now the trap in which very many fall. If the line is crossed, the tax is taken from the whole interest, not only from the part above. || above the line: 10% of the WHOLE INTEREST
+A clerk of thirty gets fifty-five thousand of interest on his deposit. How much does the bank keep? || AGE 30, FD INTEREST 55,000: TDS? || 11
+Five thousand five hundred. Ten per cent of all fifty-five thousand. || 55,000 × 10% = Rs 5,500, not 500
+And our aunt this year, with one lakh twenty-five thousand? || AGE 70, FD INTEREST 1,25,000: TDS? || 10
+Twelve thousand five hundred. || Rs 12,500
+And whoever gives no PAN? Then it becomes twenty per cent. || no PAN, or PAN not working: 20%
+And what about the savings account? There the bank never deducts anything, however large the interest is. || SAVINGS ACCOUNT interest: NO TDS at all
+But careful, it is not tax-free. The customer must still write it in the return. || still TAXABLE
+If a company or a private person pays the interest, and not a bank, the line is lower. Ten thousand rupees. || INTEREST from OTHERS: line Rs 10,000
+And if somebody's total income is so small that no tax is due? Then a form is enough, and the bank deducts nothing. || no TAX due: a DECLARATION
+In the old law there were two of them, fifteen G, and fifteen H for the elderly. Today it is one form for all, number one hundred and twenty-one. || OLD: FORM 15G, 15H (senior) → now FORM 121
+Interest of ninety thousand for a man of sixty-five. TDS? || AGE 65, FD INTEREST 90,000: TDS? || 8
+None. His line is one lakh. || NO: line Rs 1,00,000
+Somebody has thirty thousand rupees of savings interest. TDS? || SAVINGS INTEREST 30,000: TDS? || 7
+None. But it is taxable. || NO, but TAXABLE
+## Other payments
+There are five more payments that the paper likes. For each of them you need the line and the rate. || 5 more: LINE + RATE
+Rent. Up to fifty thousand rupees a month nothing happens. Above that it is ten per cent for a building if a firm pays, and two per cent if an ordinary person pays. || RENT: above Rs 50,000 a MONTH · BUILDING 10% (business) · 2% (ordinary person)
+For rented machines it is two per cent. || RENT of MACHINES: 2%
+Contractors, for example the man who paints your bank. One per cent if he works alone, two per cent if it is a company. || CONTRACTOR: 1% INDIVIDUAL, HUF · 2% others
+But only if a bill is above thirty thousand, or all the bills of the year are above one lakh. || single > Rs 30,000 or year > Rs 1,00,000
+Land and houses. If the price is fifty lakh or more, the buyer keeps back one per cent. If the stamp value is higher than the price, you take that one. || PROPERTY from Rs 50 LAKH: 1% of the PRICE or STAMP VALUE, whichever is HIGHER
+And this buyer needs no TAN. He does it perhaps once in his life, so his PAN is enough. Old papers call it section one hundred and ninety-four I-A. || no TAN needed: PAN is enough (old: 194-IA)
+Cash at the counter. If somebody takes out more than one crore in cash in a year, the bank keeps two per cent of the part above. For a co-operative society the line is three crore. || CASH WITHDRAWAL: 2% above Rs 1 CRORE · CO-OPERATIVE SOCIETY Rs 3 CRORE (old: 194N)
+And dividends. Above ten thousand rupees the company deducts ten per cent. It used to be five thousand. || DIVIDEND: 10% above Rs 10,000 (old: 5,000)
+Sankari buys a plot. The price is sixty lakh, and the stamp value sixty-two lakh. How much does she keep back? || PRICE 60 LAKH, STAMP VALUE 62 LAKH: TDS? || 13
+Sixty-two thousand rupees. One per cent of the higher number. || 1% × 62,00,000 = Rs 62,000
+A lonely painter sends one bill for forty thousand. How much do we keep? || PAINTER, one BILL 40,000: TDS? || 9
+Four hundred rupees. || 1% = Rs 400
+Which payer needs no TAN, the employer or the buyer of a house? || no TAN: EMPLOYER or HOUSE BUYER? || 7
+The buyer of a house. || HOUSE BUYER
+## The seller who collects
+Now the brother. Here it is not the payer who keeps something back. The seller asks for a little more than the price, and sends that to the government. || TCS: the SELLER COLLECTS it on top of the PRICE
+Why only with some goods? These are trades in which a lot was sold without a trace. Scrap, alcohol, timber, tendu leaves, coal, and iron ore. || SCRAP · LIQUOR · TIMBER · TENDU LEAVES · COAL, LIGNITE, IRON ORE
+All of it stands in section three hundred and ninety-four. In the old law it was section two hundred and six C. || SECTION 394 (old: 206C)
+And since April twenty twenty-six the rate is easy. For all these goods it is two per cent. Scrap used to have one, and tendu leaves five. || since 1 APRIL 2026: 2% (old: scrap, liquor, coal 1% · tendu leaves 5%)
+A car above ten lakh rupees has one per cent, and that on the whole price. || MOTOR VEHICLE above Rs 10 LAKH: 1%
+A tour package to a foreign country, two per cent. || OVERSEAS TOUR PACKAGE: 2%
+And money sent abroad, above ten lakh in a year. For studies and medical treatment two per cent, for everything else twenty. || MONEY SENT ABROAD, above Rs 10 LAKH: 2% studies, medical · 20% other
+Some buyers are free from it. The Central government and the States, government companies, and embassies. || FREE: GOVERNMENTS, PUBLIC SECTOR COMPANIES, EMBASSIES
+Also a factory that needs the goods for its own production and signs a declaration for it. || and a MANUFACTURER, with a DECLARATION
+Once there was also a tax on every large sale of goods, above fifty lakh. It was struck out in April twenty twenty-five. || OLD: GOODS above Rs 50 LAKH, 206C(1H), 0.1%: gone since 1 April 2025
+And whoever forgets to collect pays one per cent interest for every month. || NOT COLLECTED: 1% INTEREST a MONTH
+A car dealer sells a car for twelve lakh. How much does he collect? || CAR Rs 12 LAKH: TCS? || 9
+Twelve thousand rupees. || 1% = Rs 12,000
+An embassy buys scrap wood. TCS? || EMBASSY buys TIMBER: TCS? || 6
+None. || NO
+Who sends the money to the government in TCS, the buyer or the seller? || TCS: who deposits? || 6
+The seller. || the SELLER
+## Four times a year
+Whoever deducts must also report it, every three months. For April to June the last day is the thirty-first of July. || QUARTERLY TDS RETURN: April to June → 31 JULY
+The form for salaries has a new number too, one hundred and forty. Older papers write twenty-four Q for salaries, and twenty-six Q for the rest. || FORM 140 family (old: 24Q SALARY, 26Q others)
+Until when must the return for April to June be sent? || Q1 RETURN: last DATE? || 7
+Until the thirty-first of July. || 31 JULY
+## Sulur, Kowsika Bank
+Now let us test you in Sulur, near the airfield. At Kowsika Bank, Musthafa has the TDS list on his desk, and Rajathi checks him, line by line. || Kowsika Bank, Sulur
+A shopkeeper of forty-five has sixty thousand of deposit interest, and his PAN is with the bank. TDS? || AGE 45, FD INTEREST 60,000, PAN given: TDS? || 9
+Six thousand. || Rs 6,000
+The same shopkeeper, but without a PAN? || no PAN: ? || 8
+Twelve thousand. || 20% = Rs 12,000
+The bank pays thirty-five thousand rupees of rent a month. TDS? || RENT 35,000 a MONTH: TDS? || 7
+None. The line is fifty thousand. || NO: line Rs 50,000 a month
+A trader takes one crore ten lakh in cash in a year. How much does the bank keep back? || CASH Rs 1.10 CRORE: TDS? || 12
+Twenty thousand. Two per cent of the ten lakh above the line. || 2% × 10,00,000 = Rs 20,000
+## Five questions, the way the paper asks them
+Rajathi signs the list, and we take five questions, the way the paper asks them. First. From which bank interest is TDS deducted for a senior citizen? || 1. SENIOR CITIZEN, BANK INTEREST: above ? || 7
+Above one lakh rupees. || Rs 1,00,000
+Second. Who is responsible for deducting the tax? || 2. TDS: whose DUTY? || 6
+The payer. || PAYER, DEDUCTOR
+Third. Which goods have TCS, wheat or scrap? || 3. TCS: WHEAT or SCRAP? || 6
+Scrap. || SCRAP
+Fourth. The rate of TDS without a PAN? || 4. no PAN: RATE? || 6
+Twenty per cent. || 20%
+Fifth. Under which head is a dividend taxed? || 5. DIVIDEND: which HEAD? || 7
+Income from other sources. || INCOME FROM OTHER SOURCES
+## From memory
+The slip lies on the counter again, and the aunt nods already. || M: TDS: PAYER keeps back → SALARY 392, average rate → FD 10% above 50,000, senior 1 lakh, on ALL → RENT 50,000 a month · PROPERTY 50 lakh, 1% · CASH 1 crore, 2% → no PAN 20% → TCS: SELLER collects, 394: scrap, liquor, timber 2% · car 1%
+What is the difference between TDS and TCS? || TDS ↔ TCS = ? || 12
+In TDS the payer keeps a part back. In TCS the seller collects it on top. || PAYER keeps back · SELLER collects
+How much must the bank take from an interest above the line, from all of it or from the excess? || ABOVE THE LINE: 10% of ? || 8
+From all of it. || the WHOLE INTEREST
+And how do I get my twelve thousand back if I owe no tax, asks the aunt? || how does she get it BACK?
+You must tell the government, aunt. On a form that it reads. || next: the INCOME TAX RETURN

@@ -1,0 +1,105 @@
+# D07 · "Eighteen per cent on a mixer" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: D2.1 D2.2 (direct and indirect taxes; how GST began; its parts, rates, the Council; what is outside).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module D · May / June 2027 · rules as on 31 December 2026". Constitution of India, Article 279A; CGST Act, 2017, section 9; IGST Act, 2017; rates of the 56th GST Council from 22 September 2025; Wealth-tax Act, 1957 (abolished).
+- Story: Tenkasi and Kuttalam: aunt Valliammai, Thenmozhi, Ponnusamy, Sankari, Isakki. Case: Kundadam (Peranai Bank): Meenatchi, Edison.
+- Greeting / goodbye: fresh for D07.
+===
+## Opening
+Aunt Valliammai lays the bill for her new mixer on the counter. Four thousand rupees, and seven hundred and twenty on top. I paid my income tax in July, she says. Who wants this now? || MIXER Rs 4,000 + Rs 720
+Thenmozhi looks at the bill. There stand two lines, C-G-S-T and S-G-S-T, three hundred and sixty rupees each. || CGST 360 + SGST 360
+At the end of this class you can read every line of that bill. We begin with the two families of taxes. Then we see how one tax took the place of many. And then its four names, its rates, and the people who decide them. || DIRECT, INDIRECT → GST → 4 NAMES → RATES → COUNCIL
+## Two families
+You need two words for this. Impact and incidence. The impact is on the one who must hand the tax to the State. The incidence is on the one whose purse becomes lighter in the end. || IMPACT: who must PAY it to the State · INCIDENCE: who BEARS it
+With the income tax it is the same person. The aunt owes it, and the aunt pays it. She cannot pass it on to anybody. That is a direct tax. || DIRECT TAX: impact and incidence on the SAME person
+Income tax and corporate tax belong here. || INCOME TAX · CORPORATE TAX
+With the mixer it is different. The shop hands the money to the State, but the aunt has paid it, within the price. That is an indirect tax. || INDIRECT TAX: the seller hands it over, the CONSUMER bears it
+Here belong GST, the old value added tax, and the customs duty at the border. || GST · VAT · CUSTOMS DUTY
+There is a third direct tax that you meet only in the exam, the wealth tax. One per cent on certain wealth above thirty lakh. It was abolished from April twenty sixteen. || WEALTH TAX: DIRECT, 1% above Rs 30 LAKH, ABOLISHED from 1 April 2016
+It brought in too little for so much work. But if you are asked for its kind, it is still direct. || abolished, but its KIND: DIRECT
+GST, customs duty, wealth tax. Which one is direct? || GST · CUSTOMS · WEALTH TAX: which is DIRECT? || 7
+The wealth tax. || WEALTH TAX
+And who bears the GST in the end? || GST: who BEARS it? || 6
+The last consumer. || the FINAL CONSUMER
+## Which of them is fairer?
+Isakki buys the same mixer as Arul, and both pay seven hundred and twenty rupees. For Arul that is nothing. For Isakki it is a whole day of work. || same TAX, different PURSE
+That is why the indirect tax is called regressive. It weighs more on small incomes. || INDIRECT: REGRESSIVE
+The income tax works the other way round. The rate rises with the income. That is called progressive. || DIRECT: PROGRESSIVE
+And yet the books praise the indirect tax for one thing, and the paper asks for it. It makes spending more expensive, so people save more. And from savings come new factories. || INDIRECT: discourages CONSUMPTION, encourages SAVING
+So which of the two families is called more growth-oriented? || more GROWTH-ORIENTED: ? || 8
+The indirect one. || INDIRECT TAX
+Is the income tax progressive or regressive? || INCOME TAX: ? || 6
+Progressive. || PROGRESSIVE
+## One tax in place of many
+Ponnusamy remembers the old days well. Excise duty in the factory, service tax on the bill of the hotel, value added tax in the State, and one more tax at the border between two States. || BEFORE: EXCISE · SERVICE TAX · VAT · CENTRAL SALES TAX
+And each was charged on a price in which the earlier one was already hidden. A tax on a tax. In the books this is cascading. || CASCADING: TAX on TAX
+On the first of July twenty seventeen all of these went into one, the goods and services tax. GST. || GST from 1 JULY 2017
+Only Jammu and Kashmir came a week later, on the eighth of July. || JAMMU AND KASHMIR: 8 JULY 2017
+Not on the seventh. That is the day on which the bill was passed there. || 7 July = BILL passed, not the start
+The idea that the Centre and the States tax the same thing side by side is called dual GST. We took it from Canada. || DUAL GST: model from CANADA
+And the most important sentence. GST is a destination-based tax. The money goes to the State where the thing is used, not to the State where it is made. || DESTINATION-BASED: goes to the CONSUMING STATE
+The old tax between States did the opposite, and stayed with the State that produced. || old CST: ORIGIN-BASED
+Sankari's pickle is made in Tamil Nadu and eaten in Kerala. Which State gets the State's part? || made in TAMIL NADU, eaten in KERALA: whose TAX? || 8
+Kerala. || KERALA: destination
+Which of these is no longer charged today, central GST, integrated GST, or service tax? || CGST · IGST · SERVICE TAX: which is gone? || 7
+The service tax. || SERVICE TAX
+## Four names
+Now back to the bill. Buyer and seller are both in Tamil Nadu. Then two of them share the tax, half and half. || same STATE: two HALVES
+CGST for the Centre, and SGST for the State. || CGST: CENTRAL · SGST: STATE
+If you are in a Union Territory without a parliament of its own, for example in Lakshadweep, the State's half is called UTGST. || UTGST: UNION TERRITORY without a legislature
+And if the thing crosses the border of a State? Then there is only one line on the bill, the integrated one, IGST. The Centre collects it, and passes the State's share on to the State that uses the thing. || another STATE, or IMPORT: IGST, INTEGRATED
+So the rate stays the same. Eighteen is either nine and nine, or eighteen at once. || 18% = 9% + 9% or 18%
+A phone maker sells phones for five lakh to a customer in another State. Which tax, and how much, at eighteen per cent? || PHONES Rs 5 LAKH, other STATE, 18%: which? how much? || 12
+IGST, ninety thousand rupees. || IGST: 5,00,000 × 18% = Rs 90,000
+A firm in Maharashtra writes CGST and SGST on both of its bills, one to Pune and one to Gujarat. Which bill is wrong? || MAHARASHTRA → PUNE · → GUJARAT: which bill is WRONG? || 9
+The one to Gujarat. It needs IGST. || GUJARAT: IGST
+## Two rates and one more
+How high is the tax? Until September twenty twenty-five there were four rates, five, twelve, eighteen, and twenty-eight. || OLD: 5 · 12 · 18 · 28%
+Since the twenty-second of September twenty twenty-five it has been simpler. The merit rate of five per cent for things that everybody needs. And the standard rate of eighteen per cent for nearly everything else. || since 22 SEPTEMBER 2025: MERIT 5% · STANDARD 18%
+And a special rate of forty per cent, for luxury and for things that harm people. || SPECIAL: 40% luxury, harmful goods
+Tobacco and pan masala did not change on that day. They were left for a later date. || not on that day: PAN MASALA, TOBACCO goods
+Bank charges, for a transfer or for a loan file, have the standard rate. || BANK CHARGES: 18%
+Which two rates have disappeared? || GONE: ? || 8
+Twelve and twenty-eight. || 12% · 28%
+## Who decides, and what stays outside
+Who decides all this? Not the Centre alone, and not a State alone. There is a council for it, the GST Council. || GST COUNCIL
+It stands in the Constitution, in Article two hundred and seventy-nine A. At its head sits the Union Finance Minister. || ARTICLE 279A · HEAD: UNION FINANCE MINISTER
+With them a minister of state from Delhi, and one minister from each State. || + MINISTER of STATE · one from each STATE · 33 members
+They vote, but the votes do not weigh the same. The Centre has one third. All States together have two thirds. || CENTRE 1/3 · STATES 2/3
+And a decision needs three quarters of the weight. So neither side can push anything through alone. || DECISION: at least 3/4 of the weighted votes
+A few things have stayed outside. Alcohol for drinking is outside for good. || OUTSIDE for good: ALCOHOLIC LIQUOR for drinking
+Five oil products are outside for now, until the Council names a day. Crude oil, diesel, petrol, natural gas, and aircraft fuel. || OUTSIDE until notified: CRUDE · DIESEL · PETROL · NATURAL GAS · AVIATION FUEL
+Can the States pass a decision without the Centre? || only the STATES: enough? || 8
+No. They have two thirds, and three quarters are needed. || NO: 2/3 < 3/4
+Petrol, packaged food, alcohol. Which one is under GST? || PETROL · PACKAGED FOOD · ALCOHOL: which has GST? || 7
+The packaged food. || PACKAGED FOOD
+## Kundadam, Peranai Bank
+Now let us test you in Kundadam, where the wind turbines stand between the goats. At Peranai Bank, Edison has a pile of bills, and Meenatchi holds one after the other against the light. || Peranai Bank, Kundadam
+A pump for ten thousand rupees, sold within Tamil Nadu, at eighteen per cent. Which lines are on the bill? || PUMP Rs 10,000, same STATE, 18%: ? || 11
+CGST nine hundred and SGST nine hundred. || CGST 900 + SGST 900
+A machine that came from Germany by ship. Which GST? || IMPORT: which GST? || 7
+IGST. || IGST
+A clerk says that GST is a direct tax, because the shop pays it itself. Is that right? || the SHOP pays, so DIRECT? || 8
+No. The consumer bears it, so it is indirect. || NO: INDIRECT
+And V-T GST, does that exist? || VTGST? || 6
+No. There are only four names. || NO: CGST, SGST, UTGST, IGST
+## Five questions, the way the paper asks them
+Meenatchi ties the bills together, and we take five questions, the way the paper asks them. First. When did GST begin? || 1. GST: START? || 6
+On the first of July twenty seventeen. || 1 JULY 2017
+Second. From which country is the dual model? || 2. DUAL GST from ? || 6
+From Canada. || CANADA
+Third. Which article is behind the GST Council? || 3. GST COUNCIL: ARTICLE? || 6
+Article two hundred and seventy-nine A. || ARTICLE 279A
+Fourth. Origin or destination, what is GST based on? || 4. ORIGIN or DESTINATION? || 6
+Destination. || DESTINATION
+Fifth. What do you call a tax whose impact and incidence are on the same person? || 5. IMPACT = INCIDENCE: ? || 7
+A direct tax. || DIRECT TAX
+## From memory
+Take the aunt's bill in your hand once more, in your thoughts. || M: DIRECT: same person, progressive → INDIRECT: consumer bears, regressive → GST 1 July 2017, destination, from Canada → CGST + SGST or UTGST · IGST across the border → 5% · 18% · 40% → COUNCIL 279A: 1/3, 2/3, 3/4 → OUTSIDE: liquor, 5 oil products
+Which four names does GST have, and when do you use IGST? || 4 NAMES = ? · IGST when? || 11
+Central, State, Union Territory, and integrated. IGST between two States, and on imports. || CGST · SGST · UTGST · IGST: other State, import
+How are the votes in the Council divided, and how many are needed? || VOTES = ? || 10
+One third, two thirds, and three quarters for a decision. || 1/3 · 2/3 · 3/4
+Now I understand it, says the aunt. But if every shop in the chain writes this tax on the bill, do I not pay it five times over? || every shop in the CHAIN: 5 times?
+No, says Sankari, and she should know. She gets her part back, every month. || next: HOW GST WORKS in a business
