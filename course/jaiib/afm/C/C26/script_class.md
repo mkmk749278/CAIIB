@@ -74,7 +74,7 @@ N015 · How much may a company lend like this? There is a ceiling in section one
 
 > 1 C: "COMPANIES ACT, section 186: ceiling · above it → SPECIAL RESOLUTION"
 
-N016 · The ceiling is sixty per cent of capital, free reserves and premium together. Or all of the free reserves and premium. Whichever is higher.
+N016 · The ceiling is sixty per cent of paid-up capital, free reserves and securities premium together. Or all of the free reserves and securities premium. Whichever is higher.
 
 > 1 C: "60% of (CAPITAL + FREE RESERVES + PREMIUM) or 100% of (FREE RESERVES + PREMIUM), the HIGHER"
 
@@ -282,7 +282,7 @@ N064 · The factor.
 
 ## The same, for exports
 
-N065 · If Herr Vogel wanted to pay only in two years, something else would be needed. A bank buys his promise with all its risk, and Sankari gets her money today. Forfaiting.
+N065 · If an overseas buyer like Herr Vogel wanted two years to pay for an export order, something else would be needed. A bank buys his promise with all its risk, and Sankari gets her money today. That is forfaiting.
 
 > 1 C: "FORFAITING: EXPORT receivables, medium and long term"
 
@@ -312,7 +312,7 @@ N071 · Forfaiting.
 
 ## A market for bills
 
-N072 · Small firms often wait very long for their money, above all from large companies. For them there is a market place on the internet, TReDS.
+N072 · Small firms often wait very long for their money, above all from large companies. For them there is an online platform called TReDS, the Trade Receivables Discounting System.
 
 > 1 C: "TREDS = TRADE RECEIVABLES DISCOUNTING SYSTEM"
 
@@ -426,7 +426,7 @@ N098 · What are the four facts about the commercial paper, amount, time, rating
 
 > 1 C: "CP: AMOUNT · TIME · RATING · SECURITY = ?" · H: 13 s
 
-N099 · Five lakh. Seven days to one year. A three. And none.
+N099 · Five lakh rupees, seven days to one year, A three rating, and unsecured.
 
 > 1 C: "Rs 5 LAKH · 7 DAYS to 1 YEAR · A3 · UNSECURED"
 

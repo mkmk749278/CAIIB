@@ -134,7 +134,7 @@ Thirty per cent. That is Sankari's return on equity, or ROE.
 
 Why is thirty more than twenty-six? Because our money costs her less than it earns for her. The difference goes to her.
 
-Our loan costs fifteen per cent, and the business earns more than twenty-six, that is good leverage. If the business earned only ten, the loan would eat into her own return.
+Our loan costs fifteen per cent, and the business earns more than twenty-six; using borrowed money to lift her own return like this is good leverage. If the business earned only ten, the loan would eat into her own return.
 
 Ten lakh put into a project, and one lakh fifty thousand of profit. The return on investment? (pause 8 seconds)
 
@@ -162,7 +162,7 @@ Margin five per cent, turnover two, multiplier two. The return on equity? (pause
 
 Twenty per cent.
 
-Now let us test you between cardamom and waterfalls. At Perinjankutty Bank in Adimali, Lissy reads the accounts of two spice shops, and Nazar has the calculator.
+Now let us test these ratios on a real branch case between cardamom and waterfalls. At Perinjankutty Bank in Adimali, Lissy reads the accounts of two spice shops, and Nazar has the calculator.
 
 Shop one, sales eight lakh, cost six lakh. The gross profit ratio? (pause 8 seconds)
 

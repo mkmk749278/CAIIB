@@ -8,11 +8,11 @@
 ===
 ## Opening
 No, it is only a cough, Mythili's, and the doctor is late. So we hold our class in his waiting room, and it even fits. || JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · Rules as on 31 December 2026
-I asked who wrote the plan for the banks twice. M Narasimham. He had been governor of the Reserve Bank. In ninety-one he examined the banks like a doctor. And in ninety-eight he came for the second visit. || M NARASIMHAM: 1991 and 1998
+Who wrote the reform plan for Indian banks not once, but twice? M Narasimham, a former governor of the Reserve Bank. In ninety-one he examined the banks like a doctor. And in ninety-eight he came for the second visit. || M NARASIMHAM: 1991 and 1998
 The first time he wanted to set the banks free and make them healthy. The second time he wanted to make them strong. || 1991: FREE and healthy · 1998: STRONG
 More than sixty past questions come from here, so today we take only this. The first visit, the second visit, what became of it, and the most common mix-ups. || 1. First visit 2. Second visit 3. The mix-ups 4. Who else?
 ## Why was a doctor needed?
-In ninety-one the banks were ill. Of a hundred rupees, more than half was locked away by the government and the Reserve Bank. || 1991: more than HALF of deposits locked in CRR and SLR
+In nineteen ninety-one Indian banks were ill. Out of every hundred rupees in deposits, more than half was locked away by the government and the Reserve Bank. || 1991: more than HALF of deposits locked in CRR and SLR
 Whom they lent to, and at what rate, others decided. And nobody wrote in the books how many loans were already dead. || Rates and customers fixed from outside · bad loans HIDDEN
 ## The first visit, ninety-one
 His committee was called the Committee on the Financial System. || 1991: COMMITTEE ON THE FINANCIAL SYSTEM = NARASIMHAM I
@@ -40,11 +40,11 @@ Eight per cent is not enough any more. Nine by two thousand, and ten by two thou
 Bad loans should go to companies that do only this. Out of that came the asset reconstruction companies, and the SARFAESI Act of two thousand two, which helps banks recover security from bad loans faster. || ASSET RECONSTRUCTION COMPANIES → SARFAESI ACT, 2002
 No tricks with old loans. Some banks gave a sick borrower a new loan, only so that he could pay the old one. That is evergreening. It must stop. || Stop EVERGREENING: a new loan to hide a bad one
 Strong banks should merge with strong banks. Not a strong one with a weak one. || MERGE STRONG with STRONG
-And government bonds are not without risk either. So a bank should keep two and a half per cent of capital against their price as well. || MARKET RISK on GOVERNMENT BONDS: 2.5% weight
+And government bonds are not without risk either, because their market prices can fall when interest rates change. So a bank should keep two and a half per cent of capital against their price risk as well. || MARKET RISK on GOVERNMENT BONDS: 2.5% weight
 And the weak ones? They should lend little, and put new money only into safe things like government bonds. This is narrow banking, and it is asked. || NARROW BANKING: weak banks invest only in SAFE, short-term assets
 And the government should own less. Only thirty-three per cent of its banks. || GOVERNMENT'S SHARE → 33%
 This too was not done. The law wants at least fifty-one per cent even today. || Not done: the law keeps 51%
-And in that same reform wave, to manage daily cash in the banking system, the Liquidity Adjustment Facility with repo and reverse repo started in June two thousand. || LIQUIDITY ADJUSTMENT FACILITY: June 2000
+And in that same reform wave, to help RBI manage daily cash in the banking system, the Liquidity Adjustment Facility, using repo and reverse repo, started in June two thousand. || LIQUIDITY ADJUSTMENT FACILITY: June 2000
 How much capital did he want at the second visit, at the end? || 1998: capital, finally? || 7
 Ten per cent. || 10% by 2002
 What does narrow banking mean? || Narrow banking? || 9
@@ -75,13 +75,13 @@ Chakravarty. || CHAKRAVARTY
 And which at bank inspection? || Bank supervision: committee? || 6
 Padmanabhan. || PADMANABHAN
 ## And how is the patient today?
-Now coming back to Narasimham's prescriptions, did the doctor help? Of twenty-seven government banks there are twelve today. || PUBLIC SECTOR BANKS: 27 → 12
+Now coming back to Narasimham's prescriptions, did the doctor help? Following his merger vision, out of twenty-seven government banks there are twelve left today. || PUBLIC SECTOR BANKS: 27 → 12
 And three banks are named domestic systemically important banks, so large the country cannot let them fall: State Bank, HDFC Bank, and ICICI Bank. || DOMESTIC SYSTEMICALLY IMPORTANT: SBI · HDFC BANK · ICICI BANK
 So they must keep some more capital than the others. State Bank zero point eight per cent more. HDFC Bank zero point four, and ICICI Bank zero point two. || EXTRA CAPITAL: SBI 0.80% · HDFC 0.40% · ICICI 0.20%
 Which three banks are too important to fall? || Systemically important: which three? || 8
 State Bank, HDFC Bank and ICICI Bank. || SBI · HDFC · ICICI
 ## Jalpaiguri, Teesta Mercantile Bank
-Now let us test this with some old newspaper cuttings. In Jalpaiguri, Pritha reads them out at Teesta Mercantile Bank, and Dorji says the year. You are Dorji. || Teesta Mercantile Bank, Jalpaiguri
+Now let us step out of the waiting room for a quick drill with some old newspaper cuttings at Teesta Mercantile Bank in Jalpaiguri, where Pritha reads them out and Dorji calls the year. You are Dorji. || Teesta Mercantile Bank, Jalpaiguri
 Banks shall hold eight per cent capital. Which report? || "8% capital": 1991 or 1998? || 6
 Ninety-one. || 1991
 Weak banks shall buy only safe bonds. Which report? || "Weak banks: only safe bonds": which? || 6

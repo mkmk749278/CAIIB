@@ -9,7 +9,7 @@
 ## Opening
 Your calculator, please, and one deep breath. Sankari sits across from you and folds her hands. She has made pickles for twelve months and wants to know what is left. || JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · Rules as on 31 December 2026
 You have already sorted out the terms. Now come the numbers. The exam gives a sum like this in nearly every paper, and nearly all of them are built from only three lines. || THREE lines are enough
-Goods sold, what did they cost? What did we earn on them? What is left after everything else? || 1 COST OF GOODS SOLD · 2 GROSS PROFIT · 3 NET PROFIT
+First, what did the goods sold cost us? Second, what gross profit did we earn on them? Third, what net profit is left after everything else? || 1 COST OF GOODS SOLD · 2 GROSS PROFIT · 3 NET PROFIT
 ## The cost of what was sold
 Think of her store. On the morning of the first of April, she has pickles and limes worth eighty thousand. During the year she buys goods worth five lakh twenty thousand. || opening stock 80,000 · purchases 5,20,000
 She sent back rotten limes for twenty thousand. And the lorry that brought everything cost fifteen thousand. || purchase returns 20,000 · carriage inward 15,000
@@ -38,9 +38,9 @@ One lakh thirty thousand five hundred. || Rs 1,30,500
 On the other side, sales of one lakh forty-five thousand and closing stock of twenty-five thousand. That makes one lakh seventy thousand. || sales 1,45,000 + closing 25,000 = 1,70,000
 And the gross profit? || Gross profit? || 8
 Thirty-nine thousand five hundred. || 1,70,000 − 1,30,500 = Rs 39,500
-You see, it is the same whether you make the cost first, or put both sides of the trading account next to each other. || two ways, one answer
+You see, you get the same gross profit whether you calculate the cost of goods sold first, or place both sides of the trading account side by side. || two ways, one answer
 ## Net profit
-Back to Sankari. Two lakh fifty thousand on the goods. But there is the office, the telephone, the parcels to customers. One lakh forty thousand of indirect expenses. || indirect expenses 1,40,000
+Back to Sankari. She made two lakh fifty thousand in gross profit on the goods, but she also has the office, the telephone, and parcels to customers, one lakh forty thousand of indirect expenses. || indirect expenses 1,40,000
 And the cousin paid her rent, twenty-five thousand. || rent received 25,000
 What did she really earn? || NET PROFIT? || 11
 One lakh thirty-five thousand. || 2,50,000 + 25,000 − 1,40,000 = Rs 1,35,000
@@ -49,10 +49,10 @@ Gross profit, plus other income, minus indirect expenses. || NET PROFIT = GROSS 
 A bigger one. Sales five lakh, cost of goods two lakh fifty thousand, running expenses one lakh twenty thousand, interest ten thousand, other income eight thousand. || Sales 5,00,000 · COGS 2,50,000 · operating expenses 1,20,000 · interest 10,000 · other income 8,000
 Net profit? || NET PROFIT? || 16
 One lakh twenty-eight thousand. || 2,50,000 − 1,20,000 − 10,000 + 8,000 = Rs 1,28,000
-And this one catches people. Bought for fifty thousand, sold for sixty thousand, expenses ten thousand. Gross profit, ten thousand. And net profit? || Bought 50,000 · sold 60,000 · expenses 10,000: net profit? || 9
+Now watch a classic exam trap: goods bought for fifty thousand, sold for sixty thousand, and indirect expenses of ten thousand. Gross profit is ten thousand, so what is the net profit? || Bought 50,000 · sold 60,000 · expenses 10,000: net profit? || 9
 Nothing. Zero. || Rs 0
 If tax is given, take it off at the end. And only from the profit after all expenses, never before. || profit after TAX: tax last
-Gross profit four lakh, dividend income one lakh. Expenses of the office eighty thousand, depreciation one lakh, interest twenty thousand. || Gross profit 4,00,000 + dividend income 1,00,000 − office 80,000 − depreciation 1,00,000 − interest 20,000
+Gross profit four lakh, dividend income one lakh. Office expenses are eighty thousand, depreciation is one lakh, and interest is twenty thousand. || Gross profit 4,00,000 + dividend income 1,00,000 − office 80,000 − depreciation 1,00,000 − interest 20,000
 What is the profit before tax? || Before tax? || 13
 Three lakh. || Rs 3,00,000
 Tax at twenty-five per cent makes seventy-five thousand. And after tax? || Tax 25%: after tax? || 9
@@ -68,7 +68,7 @@ Six lakh. || Rs 6,00,000
 And if it says, on sales? Eight thousand pieces at six rupees cost forty-eight thousand. The gross profit is twenty-five per cent on sales. || COGS 48,000 · gross profit 25% ON SALES
 Now sales are one hundred, so the cost is seventy-five. What are the sales? || 48,000 ÷ 75 × 100 = ? || 13
 Sixty-four thousand. And the gross profit is sixteen thousand. || Sales Rs 64,000 · gross profit Rs 16,000
-One line that turns one into the other. A profit of one fifth on sales. If sales are five, profit one, then the cost is four. || 1/5 ON SALES: sales 5 · profit 1 · cost 4
+Here is a quick shortcut to convert one into the other: take a profit of one fifth on sales. If sales are five and profit is one, then the cost is four. || 1/5 ON SALES: sales 5 · profit 1 · cost 4
 So on cost, what fraction is it? || … on COST? || 8
 One quarter. || 1/4 on COST
 ## Backwards

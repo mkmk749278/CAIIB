@@ -214,7 +214,7 @@ N049 · Why is thirty more than twenty-six? Because our money costs her less tha
 
 > 1 C: "borrowed money costs LESS than 26.67% → more for the OWNER"
 
-N050 · Our loan costs fifteen per cent, and the business earns more than twenty-six, that is good leverage. If the business earned only ten, the loan would eat into her own return.
+N050 · Our loan costs fifteen per cent, and the business earns more than twenty-six; using borrowed money to lift her own return like this is good leverage. If the business earned only ten, the loan would eat into her own return.
 
 > 1 C: "return ABOVE the cost of debt: ROE rises · BELOW: ROE falls"
 
@@ -274,7 +274,7 @@ N063 · Twenty per cent.
 
 ## Adimali, Perinjankutty Bank
 
-N064 · Now let us test you between cardamom and waterfalls. At Perinjankutty Bank in Adimali, Lissy reads the accounts of two spice shops, and Nazar has the calculator.
+N064 · Now let us test these ratios on a real branch case between cardamom and waterfalls. At Perinjankutty Bank in Adimali, Lissy reads the accounts of two spice shops, and Nazar has the calculator.
 
 > 1 C: "Perinjankutty Bank, Adimali"
 

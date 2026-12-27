@@ -1,6 +1,6 @@
 # A23 · "An order, a promise, a cheque" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 26 of 26 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 9 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A8.1 and A8.3 (promissory note, bill of exchange, cheque; parties; endorsement, noting, protest; terms).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · rules as on 31 December 2026". Negotiable Instruments Act, 1881; Indian Stamp Act, 1899.
 - Story: Sankari's workshop, Kuttalam: Sankari, Mr Selvaraj, Zakira, Marimuthu, Thenmozhi. Case: Sholayar Bank, Valparai: Vimala, Karim.
@@ -32,7 +32,7 @@ N005 · The debtor writes, and he promises. This is a promissory note.
 
 > 1 C: "PROMISSORY NOTE: written by the DEBTOR"
 
-N006 · How many people are in it? The one who makes it and has to pay, called the maker. And the one who gets the money, the payee. Two.
+N006 · How many parties are in it? Two: the one who makes it and has to pay, called the maker, and the one who gets the money, called the payee.
 
 > 1 C: "2 parties: MAKER (pays) · PAYEE (gets the money)"
 
@@ -154,7 +154,7 @@ N034 · These three have a common name. Negotiable instruments. The word means t
 
 > 1 C: "NEGOTIABLE INSTRUMENTS: pass on the paper = pass on the right"
 
-N035 · The Act of eighteen eighty-one names exactly three: promissory note, bill of exchange, and cheque. Each can be payable to a named person, called order, or to whoever holds it, called bearer.
+N035 · The Negotiable Instruments Act of eighteen eighty-one names exactly three: promissory note, bill of exchange, and cheque. Each can be payable to a named person, called order, or to whoever holds it, called bearer.
 
 > 1 C: "NEGOTIABLE INSTRUMENTS ACT, 1881: NOTE · BILL · CHEQUE"
 
@@ -174,7 +174,7 @@ N039 · The fixed deposit receipt.
 
 > 1 C: "FIXED DEPOSIT RECEIPT"
 
-N040 · Before we leave cheques, remember one cheque-like paper from the exam, a traveller's cheque: a bank sells it for a fixed amount before a journey, and you sign it once when you buy it and once more in front of the person who pays you.
+N040 · One more cheque-like paper often asked in the exam is a traveller's cheque: a bank sells it for a fixed amount before a journey, and you sign it once when you buy it and once more in front of the person who pays you.
 
 > 1 C: "TRAVELLER'S CHEQUE: prepaid, fixed amount, TWO signatures: when bought, when cashed"
 
@@ -286,7 +286,7 @@ N065 · Renewal.
 
 ## When he says no
 
-N066 · And if he simply does not pay? Then the bill is dishonoured. This can happen on two days.
+N066 · And if he simply does not pay? Then the bill is dishonoured. This can happen at two stages.
 
 > 1 C: "DISHONOUR: two moments"
 
@@ -314,7 +314,7 @@ N072 · A foreign bill must be protested, if the law of the place where it was d
 
 > 1 C: "FOREIGN: compulsory if the law of the place of drawing requires it"
 
-N073 · Is protest compulsory for a bill between Kuttalam and Tenkasi?
+N073 · Is protest compulsory for a bill between two Indian towns, Kuttalam and Tenkasi?
 
 > 1 C: "Inland bill: protest compulsory?" · H: 7 s
 

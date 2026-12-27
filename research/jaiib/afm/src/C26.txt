@@ -24,7 +24,7 @@ It is quick, with little paperwork. The interest rate is negotiated directly, an
 But it is unsecured. So it costs more than a commercial paper. || UNSECURED → a higher RATE
 There are three kinds. Call deposits, which can be called back with one day's notice. Three months, the most common. And six months. || CALL (1 day's notice) · 3 MONTHS, most common · 6 MONTHS
 How much may a company lend like this? There is a ceiling in section one hundred and eighty-six. Above it, the shareholders must agree by a special resolution. || COMPANIES ACT, section 186: ceiling · above it → SPECIAL RESOLUTION
-The ceiling is sixty per cent of capital, free reserves and premium together. Or all of the free reserves and premium. Whichever is higher. || 60% of (CAPITAL + FREE RESERVES + PREMIUM) or 100% of (FREE RESERVES + PREMIUM), the HIGHER
+The ceiling is sixty per cent of paid-up capital, free reserves and securities premium together. Or all of the free reserves and securities premium. Whichever is higher. || 60% of (CAPITAL + FREE RESERVES + PREMIUM) or 100% of (FREE RESERVES + PREMIUM), the HIGHER
 Simple to get, flexible rate, unstructured market, secured. Which of these is wrong for an inter-corporate deposit? || ICD: SIMPLE, FLEXIBLE rate, UNSTRUCTURED, SECURED: which is wrong? || 9
 Secured. It is unsecured. || "SECURED" is wrong
 ## Two more sources
@@ -79,7 +79,7 @@ With trade receivables, that is, unpaid bills. || TRADE RECEIVABLES
 In factoring without recourse, who bears the loss if the debtor does not pay? || WITHOUT RECOURSE: loss with ? || 7
 The factor. || FACTOR
 ## The same, for exports
-If Herr Vogel wanted to pay only in two years, something else would be needed. A bank buys his promise with all its risk, and Sankari gets her money today. Forfaiting. || FORFAITING: EXPORT receivables, medium and long term
+If an overseas buyer like Herr Vogel wanted two years to pay for an export order, something else would be needed. A bank buys his promise with all its risk, and Sankari gets her money today. That is forfaiting. || FORFAITING: EXPORT receivables, medium and long term
 It is only for exports, it is always without recourse, and it runs from about half a year to five years or more. || only EXPORTS · always WITHOUT RECOURSE · 180 DAYS to 5 YEARS and more
 The bill is paid in full, less the discount, not only eighty per cent. || 100%, less DISCOUNT
 A bill of exchange or a promissory note is needed, and mostly the bank of the buyer stands behind it. || BILL OF EXCHANGE or PROMISSORY NOTE, backed by the importer's bank
@@ -87,7 +87,7 @@ So compare. Factoring is short, and forfaiting is long. || FACTORING: 30 to 180 
 Similar to factoring, but only for exports, with bills of exchange or promissory notes. What is it? || like FACTORING, only EXPORTS = ? || 7
 Forfaiting. || FORFAITING
 ## A market for bills
-Small firms often wait very long for their money, above all from large companies. For them there is a market place on the internet, TReDS. || TREDS = TRADE RECEIVABLES DISCOUNTING SYSTEM
+Small firms often wait very long for their money, above all from large companies. For them there is an online platform called TReDS, the Trade Receivables Discounting System. || TREDS = TRADE RECEIVABLES DISCOUNTING SYSTEM
 The small firm puts its bill there. The large buyer confirms it. And then several banks bid for it, and the cheapest one wins. || MSME uploads the bill → BUYER accepts → FINANCIERS bid
 The Reserve Bank gives the licence for it, under the Payment and Settlement Systems Act of two thousand and seven. || authorised by RBI · PAYMENT AND SETTLEMENT SYSTEMS ACT, 2007
 Only micro, small and medium enterprises can sell there. And if the buyer fails, nobody comes back to them. || SELLERS: only MSMEs · WITHOUT RECOURSE to the seller
@@ -117,7 +117,7 @@ No. A hundred crore is needed. || NO: 100 CRORE
 ## From memory
 Six ways, and you walk through them once more. || M: PUBLIC DEPOSIT: 6 to 36 months → ICD: company to company, unsecured → RIGHTS DEBENTURES: own shareholders → COMMERCIAL PAPER: 5 lakh, 7 days to 1 year, A3, unsecured → FACTORING: 80%, collects · FORFAITING: exports, 100%, no recourse → TREDS: MSMEs
 What are the four facts about the commercial paper, amount, time, rating and security? || CP: AMOUNT · TIME · RATING · SECURITY = ? || 13
-Five lakh. Seven days to one year. A three. And none. || Rs 5 LAKH · 7 DAYS to 1 YEAR · A3 · UNSECURED
+Five lakh rupees, seven days to one year, A three rating, and unsecured. || Rs 5 LAKH · 7 DAYS to 1 YEAR · A3 · UNSECURED
 And factoring or forfaiting, which one is always without recourse? || always WITHOUT RECOURSE: which? || 7
 Forfaiting. || FORFAITING
 The aunt gives Arul his photo back. And you sit there all day and buy paper, she asks? Not only paper, says Arul. Also the price of the dollar for next March, because we buy our coal abroad. || the PRICE of next March?

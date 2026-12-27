@@ -18,7 +18,7 @@ N002 · You have already sorted out the terms. Now come the numbers. The exam gi
 
 > 1 C: "THREE lines are enough"
 
-N003 · Goods sold, what did they cost? What did we earn on them? What is left after everything else?
+N003 · First, what did the goods sold cost us? Second, what gross profit did we earn on them? Third, what net profit is left after everything else?
 
 > 1 C: "1 COST OF GOODS SOLD · 2 GROSS PROFIT · 3 NET PROFIT"
 
@@ -130,13 +130,13 @@ N029 · Thirty-nine thousand five hundred.
 
 > 1 C: "1,70,000 − 1,30,500 = Rs 39,500"
 
-N030 · You see, it is the same whether you make the cost first, or put both sides of the trading account next to each other.
+N030 · You see, you get the same gross profit whether you calculate the cost of goods sold first, or place both sides of the trading account side by side.
 
 > 1 C: "two ways, one answer"
 
 ## Net profit
 
-N031 · Back to Sankari. Two lakh fifty thousand on the goods. But there is the office, the telephone, the parcels to customers. One lakh forty thousand of indirect expenses.
+N031 · Back to Sankari. She made two lakh fifty thousand in gross profit on the goods, but she also has the office, the telephone, and parcels to customers, one lakh forty thousand of indirect expenses.
 
 > 1 C: "indirect expenses 1,40,000"
 
@@ -172,7 +172,7 @@ N039 · One lakh twenty-eight thousand.
 
 > 1 C: "2,50,000 − 1,20,000 − 10,000 + 8,000 = Rs 1,28,000"
 
-N040 · And this one catches people. Bought for fifty thousand, sold for sixty thousand, expenses ten thousand. Gross profit, ten thousand. And net profit?
+N040 · Now watch a classic exam trap: goods bought for fifty thousand, sold for sixty thousand, and indirect expenses of ten thousand. Gross profit is ten thousand, so what is the net profit?
 
 > 1 C: "Bought 50,000 · sold 60,000 · expenses 10,000: net profit?" · H: 9 s
 
@@ -184,7 +184,7 @@ N042 · If tax is given, take it off at the end. And only from the profit after 
 
 > 1 C: "profit after TAX: tax last"
 
-N043 · Gross profit four lakh, dividend income one lakh. Expenses of the office eighty thousand, depreciation one lakh, interest twenty thousand.
+N043 · Gross profit four lakh, dividend income one lakh. Office expenses are eighty thousand, depreciation is one lakh, and interest is twenty thousand.
 
 > 1 C: "Gross profit 4,00,000 + dividend income 1,00,000 − office 80,000 − depreciation 1,00,000 − interest 20,000"
 
@@ -246,7 +246,7 @@ N057 · Sixty-four thousand. And the gross profit is sixteen thousand.
 
 > 1 C: "Sales Rs 64,000 · gross profit Rs 16,000"
 
-N058 · One line that turns one into the other. A profit of one fifth on sales. If sales are five, profit one, then the cost is four.
+N058 · Here is a quick shortcut to convert one into the other: take a profit of one fifth on sales. If sales are five and profit is one, then the cost is four.
 
 > 1 C: "1/5 ON SALES: sales 5 · profit 1 · cost 4"
 

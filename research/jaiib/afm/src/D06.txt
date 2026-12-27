@@ -24,13 +24,14 @@ Thenmozhi's colleague has a salary and has sold a plot. Which one? || SALARY + P
 Form two. || ITR-2
 And Arul's cement company? || CEMENT COMPANY: which FORM? || 6
 Form six. || ITR-6
-What decides about the form, the source of income or the gender? || FORM depends on ? || 6
+What decides which form you use, the source of income or the gender? || FORM depends on ? || 6
 The source of income. || SOURCE of INCOME
 ## On paper, or not at all
 Must everybody send it through the internet? Nearly everybody. Only people of eighty and above may still write on paper, with form one or form four. || PAPER RETURN: only AGE 80+, ITR-1 or ITR-4
+A company always files online. || COMPANIES: always E-FILING
 And there is a group that need not file at all. Seventy-five or older, only a pension and interest, and both in the same bank. || NO RETURN: AGE 75+, only PENSION + INTEREST, in the SAME BANK
 They must also live in India, so be resident. || RESIDENT senior citizens only
-Then the bank calculates the tax, deducts it, and it is done. The old papers call it one hundred and ninety-four P. || the BANK deducts the tax (old: 194P)
+Then the bank calculates the tax, deducts it, and it is done. The old papers call it section one hundred and ninety-four P. || the BANK deducts the tax (old: 194P)
 If the interest comes from a second bank, the relief is gone. || two BANKS: must FILE
 A man of seventy-eight has his pension in one bank and his deposits in another. Must he file? || AGE 78, PENSION bank A, FD bank B: FILE? || 9
 Yes. || YES
@@ -61,7 +62,7 @@ Where is an S-T-R sent, to the income-tax department or to the Financial Intelli
 To the Financial Intelligence Unit. || FIU-IND
 ## Money that comes back
 Now suppose Aunt Valliammai's return is in, and she is waiting for her twelve thousand rupee refund. When is the tax office allowed to hold that refund back? || REFUND: when is it HELD BACK?
-First, if she still owes tax from an earlier year. The office may set the one against the other. But it must tell her in writing before. || OLD TAX due: SET-OFF, only after WRITTEN INTIMATION, section 438 (old: 245)
+First, if she still owes tax from an earlier year. The office may set the one against the other. But it must tell her in writing first. || OLD TAX due: SET-OFF, only after WRITTEN INTIMATION, section 438 (old: 245)
 Second, if her case is still being examined. Then it can wait for up to sixty days after the examination. For that the officer needs reasons in writing, and the consent of the Commissioner. || CASE open: WITHHOLD up to 60 DAYS · REASONS in writing + approval of the PRINCIPAL COMMISSIONER or COMMISSIONER
 Third, if the PAN is inoperative, for example because it was never linked to Aadhaar. Then there is no refund, and no interest for waiting either. || PAN INOPERATIVE: no REFUND, no INTEREST
 What must the office do before it uses a refund for an old debt? || SET-OFF: what first? || 8
@@ -70,7 +71,7 @@ Tell the taxpayer in writing. || WRITTEN INTIMATION
 And if somebody owes tax and simply does not pay? Then the Tax Recovery Officer comes. || TAX not paid: TAX RECOVERY OFFICER
 He draws up a statement of what is owed. It is form one hundred and fifty-three. || RECOVERY STATEMENT: FORM 153 (old: 57)
 With it he may sell movable property like vehicles or gold, sell immovable property like land and houses, or appoint a receiver who manages the property and collects its income. || 1. MOVABLE property · 2. IMMOVABLE property · 3. a RECEIVER who manages it
-In the old law there was a fourth way, prison. That was struck out by the Finance Act of twenty twenty-six. || OLD 4th: ARREST and PRISON: omitted from 1 April 2026
+In the old law there was a fourth way, arrest and prison. That was struck out by the Finance Act of twenty twenty-six. || OLD 4th: ARREST and PRISON: omitted from 1 April 2026
 Careful with old answer keys then. Today it is three ways, not four. || section 413 (old: 222): 3 WAYS
 Selling the car, selling the house, arrest. Which one is no longer possible for old tax? || CAR · HOUSE · ARREST: which is gone? || 8
 Arrest. || ARREST

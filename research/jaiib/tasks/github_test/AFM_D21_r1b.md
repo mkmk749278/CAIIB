@@ -8,7 +8,7 @@ The students watch a video, so a picture is on the screen while the voice speaks
 **Part 2: the fixes.** For each fault that matters, one line edit: `OLD: "<the exact sentence>"` then `NEW: "<better sentence>"` and one line why. Simple Indian English, words a teacher would say. Never change a fact, a name, a year, a count or a pause. A new line must not say, or hint at, the answer to a later question. Always give the five weakest lines, also when the scores are high: a report without any OLD / NEW edit is not counted.
 **Part 3: the pauses.** For every "(pause N seconds)": is the answer already given in the lines before it, or is the pause too short to think? List only the faults.
 
-Save your answer as `research/jaiib/tasks/github_test/answers/AFM_D21_r1b.md` on the branch `gemini/listen-2`.
+Save your answer as `research/jaiib/tasks/github_test/answers/AFM_D21_r1b.md` on the branch `gemini/listen-1`.
 
 ---
 
@@ -76,7 +76,7 @@ So the rule. Sales, plus the stock you want at the end, minus the stock you alre
 
 It is counted in pieces, not in rupees. What it costs stands in the production cost budget.
 
-It also says which quality is wanted, and later you check with it whether the target was reached.
+The production budget also notes the quality expected, and later you check against it whether the output target was reached.
 
 With the material it goes in the same way. What you need, plus the wanted closing stock, minus the opening stock.
 
@@ -142,7 +142,7 @@ What comes directly before the execution? (pause 6 seconds)
 
 The approval.
 
-Now the favourite of the examiners. In many offices next year's budget is easy to make. You take last year's and add five per cent.
+Now the favourite of the examiners. In many offices next year's budget is easy to make, you just take last year's figures and add five per cent, which is called incremental budgeting.
 
 Ponnusamy knows an office that has paid for ink ribbons for years, and the typewriters went long ago.
 
@@ -156,7 +156,7 @@ Does zero mean that everybody gets nothing? (pause 6 seconds)
 
 No. You only start your reasons at zero.
 
-It has four steps. You divide the work into units about which one can decide.
+It has four steps. First, you divide the work into small parts about which management can decide, called decision units.
 
 For each one you write a package. What it costs, what it gives, and what would happen with less or more.
 
@@ -164,7 +164,7 @@ Then you rank these packages. And from the top down they get money, until it is 
 
 It suits best where nobody sees the use directly. Training, advertising, research, public offices.
 
-For the mangoes she does not need it. There the standard card is enough. And as it means much paper, one does not do it everywhere every year.
+For routine items like mangoes she does not need it, a standard cost card is enough there. And because zero-based budgeting involves so much paperwork, firms do not do it everywhere every year.
 
 There is also the priority-based budget. There scarce money goes first to what matters most.
 
@@ -200,7 +200,7 @@ And if expenses are sorted by large programmes, not by departments? (pause 6 sec
 
 Programme budgeting.
 
-Now let us test you in Radhapuram, near the southern sea. At Melagiri Bank, Sulaiman dries fish and wants a loan for the rainy months, and Jothi asks for his sheets.
+Now let us step out of Sankari's workshop for one final drill at Melagiri Bank in Radhapuram, near the southern sea, where Sulaiman dries fish, wants a loan for the rainy months, and Jothi checks his budget sheets.
 
 He wants to sell two thousand packets, has three hundred, and wants to keep two hundred. How many must he produce? (pause 12 seconds)
 

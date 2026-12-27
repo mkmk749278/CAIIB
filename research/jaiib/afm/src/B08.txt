@@ -11,7 +11,7 @@ Move closer, please, for Arul speaks quietly when he is proud. His cement compan
 You asked what they did with the money. We make it small, so that it fits on Sankari's slate. One thousand shares, ten rupees each. || 1,000 shares of Rs 10
 First you see how the money comes in, in three parts. Then what happens if there are too many buyers. And then the sad part, when somebody stops paying. Every year the paper asks for that entry. || 1 money in THREE parts · 2 TOO MANY buyers · 3 someone STOPS paying: FORFEITURE
 ## Whom may you ask?
-If a company asks everybody in the country, that is a public issue. It must publish a long paper about itself, the prospectus. || PUBLIC ISSUE → PROSPECTUS
+If a company asks everybody in the country, that is a public issue. It must publish a formal offer document about itself, called the prospectus. || PUBLIC ISSUE → PROSPECTUS
 If it asks only a few chosen people, that is a private placement. Then it writes them an offer letter, and it may not advertise. || PRIVATE PLACEMENT → OFFER LETTER, NO advertisement
 And suppose hardly anybody wants the shares. May the company keep the little money and start? || PUBLIC ISSUE: too few buyers: may it start? || 8
 No. For a public issue at least ninety per cent must be taken. This is called minimum subscription. || MINIMUM SUBSCRIPTION: 90% of the public offer
@@ -39,8 +39,8 @@ Now the company has two options. It can allot full shares to half the applicants
 Or everybody gets half of what he wanted. In proportion. The paper calls it pro-rata. || way 2: PRO-RATA: everybody in proportion
 Aunt Valliammai applied for forty shares. How many does she get? || applied 40 · offered 1,000 · applied in all 2,000: gets? || 9
 Twenty. Forty times one thousand, divided by two thousand. || 40 × 1,000 ÷ 2,000 = 20
-And her extra money is not refunded yet. It is adjusted towards the next part, the allotment money. || EXCESS → adjusted against ALLOTMENT
-For all together we have five thousand too much. The allotment needs three rupees on a thousand shares, three thousand. What goes back? || excess 5,000 · allotment due 3,000: refund? || 10
+And her extra money is not refunded right away. Instead, it is adjusted towards the next part, the allotment money. || EXCESS → adjusted against ALLOTMENT
+In total, we have five thousand rupees extra from applications. Allotment needs three rupees on a thousand shares, three thousand. So how much must be refunded? || excess 5,000 · allotment due 3,000: refund? || 10
 Two thousand. || 5,000 − 3,000 = Rs 2,000 refund
 ## Too early, too late
 Some people pay before they are asked. Marimuthu does it, he hates letters. He pays the final call half a year early. || paid BEFORE the call
@@ -53,12 +53,12 @@ Calls in advance. || CALLS IN ADVANCE
 ## Somebody stops paying
 There was a man in Chennai, says Arul, a hundred shares. He paid five and three. Eight rupees. The last two never came. || 100 shares of Rs 10 · paid 5 + 3 = 8 · final call 2 UNPAID
 How long do you wait? The company writes to him first. He gets at least fourteen days, and the letter must say that he will lose the shares. || NOTICE: at least 14 DAYS, warning of forfeiture
-If the articles allow it, the board may then take the shares away. It keeps what he has paid. This is forfeiture. || FORFEITURE: if the ARTICLES allow, after notice, by the BOARD
+If the company's Articles of Association allow it, the board may then cancel the shares and keep what he has paid. This is forfeiture. || FORFEITURE: if the ARTICLES allow, after notice, by the BOARD
 Slate, please, Sankari. We want to undo his part of the capital. So which account do we debit? || FORFEITURE: which account is DEBITED? || 8
 Share capital. By the amount that was called up. Here that is ten rupees on a hundred shares, one thousand. || Dr SHARE CAPITAL A/c 1,000 (CALLED-UP amount)
 Two hundred he still owed. That debt is wiped out, so we credit calls in arrears. || Cr CALLS IN ARREARS A/c 200
 And the eight hundred that he paid is ours now. We credit forfeited shares. || Cr FORFEITED SHARES A/c 800 (paid so far)
-If the share had a premium and he had paid it, that premium stays where it is, and does not come in here. Only a premium that he has not paid is taken back, by a debit to securities premium. || PREMIUM received: stays in SECURITIES PREMIUM · premium UNPAID: SECURITIES PREMIUM Dr
+If the share was issued above face value, at a premium, and he already paid that premium, it stays where it is and does not come in here. Only an unpaid premium is cancelled, by a debit to securities premium. || PREMIUM received: stays in SECURITIES PREMIUM · premium UNPAID: SECURITIES PREMIUM Dr
 Say it once in one breath. Debit share capital, credit calls in arrears, credit forfeited shares. || Dr SHARE CAPITAL · Cr CALLS IN ARREARS · Cr FORFEITED SHARES
 Here is where the exam sets its trap. A share of ten rupees, only seven are called so far, two of them unpaid. By how much per share do you debit share capital? || Face 10 · CALLED UP 7 · unpaid 2: debit share capital per share? || 10
 Seven. Never by the face value, always by what was called up. || Rs 7: CALLED-UP, not the face value
@@ -77,8 +77,8 @@ One step more, and most students fall here. Suppose he sells only fifty of the h
 Take only what belongs to these fifty. Forfeited on them, fifty times eight, four hundred. Missing, fifty times one, fifty. || forfeited on 50 shares: 400 · discount: 50
 So how much? || CAPITAL RESERVE = ? || 9
 Three hundred and fifty. || 400 − 50 = Rs 350
-And the other four hundred stays in forfeited shares until those are sold too. In the balance sheet it is added to the share capital. || other 50 shares: Rs 400 stays in FORFEITED SHARES, added to share capital
-Before we practise, remember one related term about reserves: if a reserve is not just kept in the books, and its money is invested in special outside investments, it is called a fund. || RESERVE + earmarked INVESTMENTS outside the business = a FUND
+And the other four hundred stays in the forfeited shares account until those remaining fifty shares are sold too. In the balance sheet it is added to the share capital. || other 50 shares: Rs 400 stays in FORFEITED SHARES, added to share capital
+Since we just mentioned capital reserve, note one quick exam distinction: if a reserve is not just kept in the books, and its money is invested in special outside investments, it is called a fund. || RESERVE + earmarked INVESTMENTS outside the business = a FUND
 ## Panruti, Gadilam Bank
 Now let us test you with a company that packs jackfruit chips. At Gadilam Bank in Panruti, Hema reads the numbers, and Rafi writes the entries. || Gadilam Bank, Panruti
 Two hundred shares of twenty rupees. The holder paid five on application, and he did not pay eight on allotment. The shares are forfeited. || 200 shares of Rs 20 · application 5 paid · allotment 8 unpaid
@@ -86,7 +86,7 @@ What stands in forfeited shares? || FORFEITED SHARES A/c = ? || 10
 One thousand. Two hundred times five. || 200 × 5 = Rs 1,000
 And by how much is share capital debited? || Dr SHARE CAPITAL = ? || 11
 By two thousand six hundred. Thirteen rupees were called up. || 200 × 13 = Rs 2,600
-Twenty other shares, seven rupees called up, five paid, forfeited. Fifteen of them are sold again as seven paid-up, for eight rupees. || 20 shares · called 7 · paid 5 · 15 reissued as Rs 7 paid-up for Rs 8
+Twenty other shares, with seven rupees called up and five paid, are forfeited. Fifteen of them are sold again as seven rupees paid-up, for eight rupees each. || 20 shares · called 7 · paid 5 · 15 reissued as Rs 7 paid-up for Rs 8
 Is anything missing on the reissue? || missing? || 7
 No. He actually pays one rupee more. So the entire five rupees on fifteen shares is a gain. || no discount: all of 15 × 5
 How much goes to capital reserve? || CAPITAL RESERVE = ? || 9
@@ -94,7 +94,7 @@ Seventy-five rupees. || Rs 75
 Rafi writes calls in arrears on the asset side. What does Hema say? || CALLS IN ARREARS as an asset? || 7
 No, it is deducted from the capital. || DEDUCTED from share capital
 ## Five questions, the way the paper asks them
-Leave the slate as it is, you may look at it. First. What is over-subscription? || 1. OVER-SUBSCRIPTION? || 7
+Keep those numbers in mind for a quick five-question revision. First. What is over-subscription? || 1. OVER-SUBSCRIPTION? || 7
 More shares are applied for than are offered. || APPLIED > OFFERED
 Second. When shares are forfeited, which account is debited? || 2. FORFEITURE: DEBIT? || 6
 Share capital. || SHARE CAPITAL

@@ -69,14 +69,14 @@ Two point five. Each rupee in the machine makes two and a half rupees of sales. 
 Next, total assets turnover: all her assets are twelve lakh. Fifteen divided by twelve? || TOTAL ASSETS TURNOVER = 15 ÷ 12 = ? || 8
 One point two five. || 1.25 times
 And her working capital, the day-to-day money tied up in running the business, is three lakh. Fifteen divided by three is five times, which is the working capital turnover. || WORKING CAPITAL TURNOVER = SALES ÷ NET WORKING CAPITAL = 5 times
-Here you use sales on top, because sales come from all assets working together. Only stock turnover uses cost. || SALES on top · STOCK: COST on top
+Here you use net sales, sales after taking out returns, on top, because sales come from all assets working together. Only stock turnover uses cost. || SALES on top · STOCK: COST on top
 Which figure is on top for the working capital turnover? || WORKING CAPITAL TURNOVER: on top? || 6
 The net sales. || NET SALES
 ## Kadaladi, Malattar Bank
-Now let us test you at the coast of the salt pans. At Malattar Bank in Kadaladi, Regina looks at a salt trader, and Faizal calculates. || Malattar Bank, Kadaladi
+Now let us test these ratios on a real branch case at the coast of the salt pans. At Malattar Bank in Kadaladi, Regina looks at a salt trader, and Faizal calculates. || Malattar Bank, Kadaladi
 Gross sales twenty-eight lakh fifty thousand. Cash sales three lakh fifty thousand, returns one lakh. The net credit sales? || 28,50,000 − 3,50,000 − 1,00,000 = ? || 11
 Twenty-four lakh. || Rs 24,00,000
-Debtors and bills were two lakh twenty thousand at first and three lakh at last. The average? || 2,20,000 · 3,00,000: AVERAGE? || 9
+Debtors and bills were two lakh twenty thousand at the start of the year and three lakh at the end. The average? || 2,20,000 · 3,00,000: AVERAGE? || 9
 Two lakh sixty thousand. || Rs 2,60,000
 And the turnover? || 24,00,000 ÷ 2,60,000 = ? || 11
 Nine point two three times. || 9.23 times

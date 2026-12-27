@@ -44,7 +44,7 @@ What if the company sells new shares in October? Their money has worked for only
 Two lakh shares at the beginning, fifty thousand more after six months. || 2,00,000 + 50,000 × 6/12
 How many do we count? || WEIGHTED AVERAGE = ? || 9
 Two lakh twenty-five thousand. The weighted average. || 2,25,000
-Suppose profit after tax, also called net income, is twenty lakh, and preference dividend is one lakh. What do you get if you divide nineteen lakh by two lakh twenty-five thousand? || 19,00,000 ÷ 2,25,000 = ? || 12
+Keep your calculator handy here: suppose profit after tax, also called net income, is twenty lakh, and preference dividend is one lakh. What do you get if you divide nineteen lakh by two lakh twenty-five thousand? || 19,00,000 ÷ 2,25,000 = ? || 12
 Eight rupees forty-four. || Rs 8.44
 ## Two companies side by side
 Now a question with two companies, and it looks terrible, but you can do it. Company A sells for thirty lakh and has fifteen lakh before interest and tax. || A: SALES 30 · EBIT 15 lakh
@@ -59,6 +59,7 @@ You see, one ratio praises B, the other one praises A. Therefore always read whi
 In the hall somebody shouts, it earns five rupees, and I have paid eighty. Is that too much? || PRICE Rs 80 · EPS Rs 5
 Divide. How many times the earnings has he paid? || 80 ÷ 5 = ? || 7
 Sixteen times. The price-earnings ratio. || PRICE-EARNINGS RATIO (P/E) = MARKET PRICE ÷ EPS = 16
+Turn it round, earnings divided by price, and you have the earnings yield. || EARNINGS YIELD = EPS ÷ PRICE = 1 ÷ (P/E)
 If nothing changes, he waits sixteen years for the share to earn back its price. People pay so much only if they believe that it will grow. || a HIGH P/E: hope of GROWTH
 Or earnings are very low just this year. Then the ratio is high too, and that is not good news. || … or the EPS is very LOW this year
 Turn the ratio over, earnings divided by price, and you have the earnings yield. || EARNINGS YIELD = EPS ÷ PRICE, the P/E turned over
@@ -83,12 +84,12 @@ Dividend six rupees, price one hundred and fifty. The yield? || 6 ÷ 150 = ? || 
 Four per cent. || 4%
 ## Free shares?
 Then the chairman announces, for each share you get two more, free. Bonus shares, two for one. The hall claps. || BONUS SHARES 2 : 1
-Has the company received any money? No. It has only moved something from the reserves into the share capital. || RESERVES → SHARE CAPITAL · no cash
+Has the company received any new money? No. It has only moved past profits from its reserves into share capital. || RESERVES → SHARE CAPITAL · no cash
 So the equity is as large as before, and the debts too. What happens to the debt-equity ratio? || BONUS 2 : 1: DEBT-EQUITY RATIO? || 8
 Nothing. It stays the same. || UNCHANGED
 The company's total profit is unchanged, but it must now be shared among three times as many shares, so earnings per share falls. || EPS: falls, more shares
 ## Vandavasi, Cheyyar Bank
-Now let us test you in the town of the mat weavers. At Cheyyar Bank in Vandavasi, Shobana advises savers, and Iliyas reads the newspaper with the share prices. || Cheyyar Bank, Vandavasi
+Now let us test these ratios at a branch in the town of the mat weavers. At Cheyyar Bank in Vandavasi, Shobana advises savers, and Iliyas reads the newspaper with the share prices. || Cheyyar Bank, Vandavasi
 Here is a company with a profit after tax of six lakh, ten per cent preference shares of ten lakh, and two lakh fifty thousand equity shares. || PAT 6,00,000 · 10% on 10,00,000 · 2,50,000 shares
 The earnings per share? || EPS? || 12
 Two rupees. || 5,00,000 ÷ 2,50,000 = Rs 2

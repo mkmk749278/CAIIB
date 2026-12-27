@@ -19,7 +19,7 @@ There are four big families. Forwards, futures, options and swaps. || FORWARDS �
 What decides the value of a derivative? || value of a DERIVATIVE comes from ? || 7
 The price of its underlying. || the UNDERLYING
 ## What is it good for?
-First, it moves a risk from one who fears it to one who is ready to carry it. This is hedging. || 1. RISK TRANSFER = HEDGING
+Now, why do people use derivatives? First, they move risk from someone who wants to avoid it to someone willing to carry it. This is hedging. || 1. RISK TRANSFER = HEDGING
 Careful, the risk does not disappear from the world. It only moves to another house. || risk is MOVED, not destroyed
 Second, everybody can see what the market expects for next March. We call it price discovery. || 2. PRICE DISCOVERY: what the market EXPECTS
 Third, more people trade, so buying and selling the thing itself becomes easier too. || 3. LIQUIDITY, lower costs
@@ -72,7 +72,7 @@ You buy the same one. || BUY it back
 This comparison has come up nine times. So put the two next to each other. || FORWARD | FUTURE
 The forward is tailor-made between two parties. The future is traded on an exchange, in a standard size. || OTC, TAILOR-MADE | EXCHANGE, STANDARD
 The forward is settled once, at the end. The future every evening. || settled at MATURITY | settled DAILY
-With a forward, the other one can fail. With a future, the clearing house stands in between. || high COUNTERPARTY RISK | CLEARING HOUSE, very low
+With a forward, the other party can default. With a future, the clearing house stands in between. || high COUNTERPARTY RISK | CLEARING HOUSE, very low
 A forward needs no margin. A future needs one from the first day. || no margin by rule | INITIAL MARGIN
 Which one of them would Sankari choose, for five thousand dollars on the fourteenth of March exactly? || SANKARI: 5,000 dollars, 14 MARCH: which? || 9
 The forward. The exchange has only fixed sizes and fixed days. || FORWARD
@@ -81,11 +81,11 @@ The future. || FUTURE
 An exporter has sold ten thousand dollars forward at eighty-three. On the day the market stands at eighty-seven. How many rupees does he get? || FORWARD: 10,000 dollars at 83 · market 87: gets ? || 12
 Eight lakh thirty thousand. He is bound. || 10,000 × 83 = Rs 8,30,000
 ## What must a future cost?
-How much may a future on gold cost? Think as a trader. You could also buy the gold today and keep it until March. || buy TODAY and KEEP it?
+Now let us see how a future is priced. How much should a future on gold cost? Think as a trader: you could also buy the gold today and hold it until March. || buy TODAY and KEEP it?
 Then you pay today's price, plus the interest on your money, plus the storage cost. || SPOT + INTEREST + STORAGE
 And if the thing brings you something in the meantime, like the dividend of a share, you take that off. || − INCOME
 This is the cost of carry. The future costs the spot price, plus what it costs to carry it, minus what it brings. || COST OF CARRY: FUTURE = SPOT + CARRYING COST − INCOME
-Spot a hundred rupees, interest for the time two, store one, no income. A hundred and three. || 100 + 2 + 1 − 0 = Rs 103
+Suppose the spot price is a hundred rupees, interest for that period is two rupees, storage costs one rupee, and there is no income. That gives a hundred and three rupees. || 100 + 2 + 1 − 0 = Rs 103
 The fees of the broker and the taxes on the trade do not belong to this theoretical price. || NOT part: BROKERAGE, transaction TAXES
 Spot four hundred, interest twelve, dividend five. What should the future cost? || SPOT 400 · INTEREST 12 · DIVIDEND 5: FUTURE = ? || 11
 Four hundred and seven. || 400 + 12 − 5 = 407
@@ -114,7 +114,7 @@ Fifth. In a forward, who can walk away, the buyer, the seller, or nobody? || 5. 
 Nobody. || NOBODY
 ## From memory
 Think of the tea stall in May. || M: DERIVATIVE: value from the UNDERLYING, RBI Act 45U → HEDGER gives risk away · SPECULATOR takes it · ARBITRAGEUR two prices → FORWARD: OTC, tailor-made, at the end · FUTURE: exchange, standard, daily, margin → PRICE = SPOT + carrying cost − income
-Forward or future. Name the four differences once. || FORWARD or FUTURE: 4 differences = ? || 16
+Forward versus future. Can you recall the four main differences? || FORWARD or FUTURE: 4 differences = ? || 16
 Place, size, day of settlement, and the risk that the other side fails. || PLACE · SIZE · SETTLEMENT · COUNTERPARTY RISK
 And how do you work out the price of a future? || FUTURE = ? || 9
 Spot, plus carrying cost, minus income. || SPOT + CARRYING COST − INCOME

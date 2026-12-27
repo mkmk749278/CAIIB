@@ -1,6 +1,6 @@
 # C08 · "How much for my share?" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 17 of 17 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8.5 / 8.5 / 9.5 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C2.5 (earnings per share, price-earnings ratio, dividend yield, payout, bonus shares).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module C · May / June 2027 · rules as on 31 December 2026". General knowledge; every sum solved in two ways, on a basic calculator.
 - Story: Tenkasi and Chennai: cousin Arul, Sankari, Marimuthu, aunt Valliammai, Thenmozhi. Case: Cheyyar Bank, Vandavasi: Shobana, Iliyas.
@@ -152,7 +152,7 @@ N034 · Two lakh twenty-five thousand. The weighted average.
 
 > 1 C: "2,25,000"
 
-N035 · Suppose profit after tax, also called net income, is twenty lakh, and preference dividend is one lakh. What do you get if you divide nineteen lakh by two lakh twenty-five thousand?
+N035 · Keep your calculator handy here: suppose profit after tax, also called net income, is twenty lakh, and preference dividend is one lakh. What do you get if you divide nineteen lakh by two lakh twenty-five thousand?
 
 > 1 C: "19,00,000 ÷ 2,25,000 = ?" · H: 12 s
 
@@ -208,232 +208,236 @@ N047 · Sixteen times. The price-earnings ratio.
 
 > 1 C: "PRICE-EARNINGS RATIO (P/E) = MARKET PRICE ÷ EPS = 16"
 
-N048 · If nothing changes, he waits sixteen years for the share to earn back its price. People pay so much only if they believe that it will grow.
+N048 · Turn it round, earnings divided by price, and you have the earnings yield.
+
+> 1 C: "EARNINGS YIELD = EPS ÷ PRICE = 1 ÷ (P/E)"
+
+N049 · If nothing changes, he waits sixteen years for the share to earn back its price. People pay so much only if they believe that it will grow.
 
 > 1 C: "a HIGH P/E: hope of GROWTH"
 
-N049 · Or earnings are very low just this year. Then the ratio is high too, and that is not good news.
+N050 · Or earnings are very low just this year. Then the ratio is high too, and that is not good news.
 
 > 1 C: "… or the EPS is very LOW this year"
 
-N050 · Turn the ratio over, earnings divided by price, and you have the earnings yield.
+N051 · Turn the ratio over, earnings divided by price, and you have the earnings yield.
 
 > 1 C: "EARNINGS YIELD = EPS ÷ PRICE, the P/E turned over"
 
-N051 · Price seventy, earnings eight. The ratio?
+N052 · Price seventy, earnings eight. The ratio?
 
 > 1 C: "70 ÷ 8 = ?" · H: 8 s
 
-N052 · Eight point seven five.
+N053 · Eight point seven five.
 
 > 1 C: "8.75 times"
 
-N053 · Now let us work backwards. The ratio is fifteen, and the earnings are twenty rupees. What does the share cost?
+N054 · Now let us work backwards. The ratio is fifteen, and the earnings are twenty rupees. What does the share cost?
 
 > 1 C: "P/E 15 · EPS Rs 20: PRICE?" · H: 8 s
 
-N054 · Three hundred rupees.
+N055 · Three hundred rupees.
 
 > 1 C: "15 × 20 = Rs 300"
 
-N055 · Ratio fifteen, earnings twelve?
+N056 · Ratio fifteen, earnings twelve?
 
 > 1 C: "P/E 15 · EPS Rs 12: PRICE?" · H: 7 s
 
-N056 · One hundred and eighty.
+N057 · One hundred and eighty.
 
 > 1 C: "Rs 180"
 
-N057 · Which two figures do you need for the price-earnings ratio?
+N058 · Which two figures do you need for the price-earnings ratio?
 
 > 1 C: "P/E: which TWO figures?" · H: 7 s
 
-N058 · The market price and the earnings per share.
+N059 · The market price and the earnings per share.
 
 > 1 C: "MARKET PRICE · EPS"
 
 ## What you get in your hand
 
-N059 · The share has earned five rupees. The company pays out two, and it keeps three for a new kiln.
+N060 · The share has earned five rupees. The company pays out two, and it keeps three for a new kiln.
 
 > 1 C: "EPS 5 = DIVIDEND 2 + RETAINED 3"
 
-N060 · What per cent of the earnings goes out?
+N061 · What per cent of the earnings goes out?
 
 > 1 C: "DIVIDEND PAYOUT RATIO = 2 ÷ 5 = ?" · H: 7 s
 
-N061 · Forty per cent. The payout ratio.
+N062 · Forty per cent. The payout ratio.
 
 > 1 C: "40%"
 
-N062 · And the rest, sixty per cent, is the retention ratio. Together always one hundred.
+N063 · And the rest, sixty per cent, is the retention ratio. Together always one hundred.
 
 > 1 C: "RETENTION RATIO = 60% · together 100%"
 
-N063 · The man in the hall asks something else. I have paid eighty rupees, and I get two.
+N064 · The man in the hall asks something else. I have paid eighty rupees, and I get two.
 
 > 1 C: "DIVIDEND 2 · PRICE 80"
 
-N064 · What percentage is that?
+N065 · What percentage is that?
 
 > 1 C: "DIVIDEND YIELD = 2 ÷ 80 = ?" · H: 8 s
 
-N065 · Two point five per cent. The dividend yield.
+N066 · Two point five per cent. The dividend yield.
 
 > 1 C: "2.5%"
 
-N066 · In the denominator you always use the market price, not the ten-rupee face value printed on the share.
+N067 · In the denominator you always use the market price, not the ten-rupee face value printed on the share.
 
 > 1 C: "÷ MARKET PRICE, not FACE VALUE"
 
-N067 · Dividend six rupees, price one hundred and fifty. The yield?
+N068 · Dividend six rupees, price one hundred and fifty. The yield?
 
 > 1 C: "6 ÷ 150 = ?" · H: 8 s
 
-N068 · Four per cent.
+N069 · Four per cent.
 
 > 1 C: "4%"
 
 ## Free shares?
 
-N069 · Then the chairman announces, for each share you get two more, free. Bonus shares, two for one. The hall claps.
+N070 · Then the chairman announces, for each share you get two more, free. Bonus shares, two for one. The hall claps.
 
 > 1 C: "BONUS SHARES 2 : 1"
 
-N070 · Has the company received any money? No. It has only moved something from the reserves into the share capital.
+N071 · Has the company received any new money? No. It has only moved past profits from its reserves into share capital.
 
 > 1 C: "RESERVES → SHARE CAPITAL · no cash"
 
-N071 · So the equity is as large as before, and the debts too. What happens to the debt-equity ratio?
+N072 · So the equity is as large as before, and the debts too. What happens to the debt-equity ratio?
 
 > 1 C: "BONUS 2 : 1: DEBT-EQUITY RATIO?" · H: 8 s
 
-N072 · Nothing. It stays the same.
+N073 · Nothing. It stays the same.
 
 > 1 C: "UNCHANGED"
 
-N073 · The company's total profit is unchanged, but it must now be shared among three times as many shares, so earnings per share falls.
+N074 · The company's total profit is unchanged, but it must now be shared among three times as many shares, so earnings per share falls.
 
 > 1 C: "EPS: falls, more shares"
 
 ## Vandavasi, Cheyyar Bank
 
-N074 · Now let us test you in the town of the mat weavers. At Cheyyar Bank in Vandavasi, Shobana advises savers, and Iliyas reads the newspaper with the share prices.
+N075 · Now let us test these ratios at a branch in the town of the mat weavers. At Cheyyar Bank in Vandavasi, Shobana advises savers, and Iliyas reads the newspaper with the share prices.
 
 > 1 C: "Cheyyar Bank, Vandavasi"
 
-N075 · Here is a company with a profit after tax of six lakh, ten per cent preference shares of ten lakh, and two lakh fifty thousand equity shares.
+N076 · Here is a company with a profit after tax of six lakh, ten per cent preference shares of ten lakh, and two lakh fifty thousand equity shares.
 
 > 1 C: "PAT 6,00,000 · 10% on 10,00,000 · 2,50,000 shares"
 
-N076 · The earnings per share?
+N077 · The earnings per share?
 
 > 1 C: "EPS?" · H: 12 s
 
-N077 · Two rupees.
+N078 · Two rupees.
 
 > 1 C: "5,00,000 ÷ 2,50,000 = Rs 2"
 
-N078 · The share costs thirty rupees. The price-earnings ratio?
+N079 · The share costs thirty rupees. The price-earnings ratio?
 
 > 1 C: "PRICE Rs 30: P/E?" · H: 7 s
 
-N079 · Fifteen.
+N080 · Fifteen.
 
 > 1 C: "15"
 
-N080 · It pays one rupee fifty. The payout?
+N081 · It pays one rupee fifty. The payout?
 
 > 1 C: "DIVIDEND Rs 1.50: PAYOUT?" · H: 9 s
 
-N081 · Seventy-five per cent.
+N082 · Seventy-five per cent.
 
 > 1 C: "1.50 ÷ 2 = 75%"
 
-N082 · And the yield?
+N083 · And the yield?
 
 > 1 C: "DIVIDEND YIELD = 1.50 ÷ 30 = ?" · H: 9 s
 
-N083 · Five per cent.
+N084 · Five per cent.
 
 > 1 C: "5%"
 
-N084 · Iliyas divides the dividend by the face value of ten rupees and gets fifteen per cent. What is his mistake?
+N085 · Iliyas divides the dividend by the face value of ten rupees and gets fifteen per cent. What is his mistake?
 
 > 1 C: "1.50 ÷ 10 = 15%: the MISTAKE?" · H: 7 s
 
-N085 · He must take the market price.
+N086 · He must take the market price.
 
 > 1 C: "MARKET PRICE"
 
 ## Five questions, the way the paper asks them
 
-N086 · The snacks have come, so let us do five quick questions before they get cold. First. The formula of earnings per share?
+N087 · The snacks have come, so let us do five quick questions before they get cold. First. The formula of earnings per share?
 
 > 1 C: "1. EPS = ?" · H: 9 s
 
-N087 · Profit after tax minus preference dividend, divided by the equity shares.
+N088 · Profit after tax minus preference dividend, divided by the equity shares.
 
 > 1 C: "(PAT − PREFERENCE DIVIDEND) ÷ EQUITY SHARES"
 
-N088 · Second. Price fifty, earnings five. The price-earnings ratio?
+N089 · Second. Price fifty, earnings five. The price-earnings ratio?
 
 > 1 C: "2. PRICE 50 · EPS 5: P/E?" · H: 6 s
 
-N089 · Ten.
+N090 · Ten.
 
 > 1 C: "10"
 
-N090 · Third. What do you divide the dividend by to get the yield?
+N091 · Third. What do you divide the dividend by to get the yield?
 
 > 1 C: "3. DIVIDEND YIELD = DIVIDEND ÷ ?" · H: 6 s
 
-N091 · By the market price.
+N092 · By the market price.
 
 > 1 C: "MARKET PRICE"
 
-N092 · Fourth. Bonus shares, two for one. The debt-equity ratio?
+N093 · Fourth. Bonus shares, two for one. The debt-equity ratio?
 
 > 1 C: "4. BONUS 2 : 1: DEBT-EQUITY?" · H: 6 s
 
-N093 · Unchanged.
+N094 · Unchanged.
 
 > 1 C: "UNCHANGED"
 
-N094 · Fifth. The retention ratio is seventy per cent. The payout?
+N095 · Fifth. The retention ratio is seventy per cent. The payout?
 
 > 1 C: "5. RETENTION 70%: PAYOUT?" · H: 6 s
 
-N095 · Thirty per cent.
+N096 · Thirty per cent.
 
 > 1 C: "30%"
 
 ## From memory
 
-N096 · Hold your plate still and think of the four ratios we just learnt.
+N097 · Hold your plate still and think of the four ratios we just learnt.
 
 > 1 M: EPS = (PAT − preference dividend) ÷ weighted EQUITY SHARES → P/E = PRICE ÷ EPS → PRICE = P/E × EPS → PAYOUT = DIVIDEND ÷ EPS, + RETENTION = 100 → YIELD = DIVIDEND ÷ MARKET PRICE → BONUS: debt-equity unchanged
 
-N097 · Which two ratios use the market price?
+N098 · Which two ratios use the market price?
 
 > 1 C: "with the MARKET PRICE: which two?" · H: 9 s
 
-N098 · The price-earnings ratio and the dividend yield.
+N099 · The price-earnings ratio and the dividend yield.
 
 > 1 C: "P/E · DIVIDEND YIELD"
 
-N099 · And which two use the earnings per share?
+N100 · And which two use the earnings per share?
 
 > 1 C: "with the EPS: which two?" · H: 9 s
 
-N100 · Price-earnings and payout.
+N101 · Price-earnings and payout.
 
 > 1 C: "P/E · PAYOUT"
 
-N101 · Meanwhile, in Tenkasi, Sankari has got her answer. Her loan is approved, four lakh, at ten per cent.
+N102 · Meanwhile, in Tenkasi, Sankari has got her answer. Her loan is approved, four lakh, at ten per cent.
 
 > 1 C: "LOAN approved: Rs 4,00,000 at 10%"
 
-N102 · Ten per cent of what, she asks, and how often? Zakira smiles. That, Sankari, is worth a lesson of its own.
+N103 · Ten per cent of what, she asks, and how often? Zakira smiles. That, Sankari, is worth a lesson of its own.
 
 > 1 C: "next: SIMPLE and COMPOUND interest"

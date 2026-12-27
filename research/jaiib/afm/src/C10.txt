@@ -13,9 +13,9 @@ Then we look at deposits that are counted twice or four times a year. We find a 
 ## Four small steps
 Compound interest you know. The interest is added, and from then on it earns interest too. The only new thing is, how often in a year is it added? || how OFTEN is interest ADDED?
 Every quarter means four times a year. So the bank does not take ten per cent at a time, but a quarter of it, two and a half per cent. And it does that four times. || QUARTERLY: 10% ÷ 4 = 2.5% · 4 times
-That is one point zero two five, four times by itself. Ponnusamy types, and gets one point one zero three eight. || 1.025 × 1.025 × 1.025 × 1.025 = 1.1038
+That is one point zero two five raised to the power of four. Ponnusamy types it in, and gets one point one zero three eight. || 1.025 × 1.025 × 1.025 × 1.025 = 1.1038
 So a hundred rupees becomes one hundred and ten rupees and thirty-eight paise. Sankari really pays ten point three eight per cent. || Rs 100 → Rs 110.38 → 10.38%
-The rule is short. Divide the rate, and multiply the periods. || RATE ÷ m · YEARS × m
+The rule is short. Divide the rate, and multiply the years. || RATE ÷ m · YEARS × m
 Every half-year, the rate by two and the periods times two. Every quarter, by four and times four. Every month, by twelve and times twelve. || HALF-YEARLY: 2 · QUARTERLY: 4 · MONTHLY: 12
 A deposit is compounded quarterly for one year. How many periods do you count, and what do you do with the rate? || QUARTERLY · 1 year: how many periods? the rate? || 9
 Four periods, and the rate is divided by four. || 4 periods · r ÷ 4
@@ -60,9 +60,9 @@ No, only for compound interest. || NO
 Now the difference between compound and simple interest. Ten thousand rupees at ten per cent for two years. Simple gives two thousand, compound two thousand one hundred. A hundred more. || Rs 10,000 · 10% · 2 years: 2,100 − 2,000 = Rs 100
 Where does the hundred come from? The first year brought one thousand interest, and on this one thousand you got ten per cent once more. || 10% of the first year's Rs 1,000 = Rs 100
 So for two years there is a short way. Principal, times the rate, times the rate again. Ten thousand times zero point one times zero point one, a hundred. || 2 YEARS: DIFFERENCE = P × r²
-For three years it is principal times r squared, times three plus r. || 3 YEARS: DIFFERENCE = P × r² × (3 + r)
+For three years it is principal times r squared, multiplied by three plus r in brackets. || 3 YEARS: DIFFERENCE = P × r² × (3 + r)
 With our ten thousand, that is a hundred times three point one, three hundred and ten. You saw this three hundred and ten in the last class. || 100 × 3.1 = Rs 310
-And in general, take one plus r to the power of n minus one, then subtract rate times years, and finally multiply by the principal. || GENERAL: P × [(1 + r)ⁿ − 1 − n × r]
+And in general, take one plus r raised to the power of n, then minus one, then subtract rate times years, and finally multiply by the principal. || GENERAL: P × [(1 + r)ⁿ − 1 − n × r]
 Five thousand rupees at eight per cent for two years. How large is the difference between the two? || Rs 5,000 · 8% · 2 years: DIFFERENCE? || 15
 Thirty-two rupees. || 5,000 × 0.08 × 0.08 = Rs 32
 ## Two hard ones from the paper
@@ -78,8 +78,8 @@ Two lakh thirty-six thousand divided by that is one lakh ninety-eight thousand o
 Why is it less than two lakh? || why LESS than Rs 2,00,000? || 8
 Because compound interest works harder, so you need less money at the start. || COMPOUND grows faster
 One more tricky exam sum brings back our town from the last class: it has twenty-four lakh people, and grows by seven per cent. What is the difference between the number in six years and the number four years ago? || 24 LAKH · 7%: 6 years LATER − 4 years AGO
-Later means multiply, six times. Thirty-six lakh one thousand seven hundred and fifty-three. || 24,00,000 × 1.07⁶ = 36,01,753
-Ago means divide, four times. Eighteen lakh thirty thousand nine hundred and forty-nine. || 24,00,000 ÷ 1.07⁴ = 18,30,949
+Six years later means you multiply twenty-four lakh by one point zero seven, six times. That gives thirty-six lakh one thousand seven hundred and fifty-three. || 24,00,000 × 1.07⁶ = 36,01,753
+Four years ago means you divide twenty-four lakh by one point zero seven, four times. That gives eighteen lakh thirty thousand nine hundred and forty-nine. || 24,00,000 ÷ 1.07⁴ = 18,30,949
 One minus the other is about seventeen lakh seventy-one thousand. || DIFFERENCE = 17,70,804
 If the paper asks only for the growth between the fifth and the sixth year, take the fifth year's population and simply calculate the given percentage rate on it. || YEAR 6 − YEAR 5 = P₅ × r
 ## Aranthangi, Pambar Commercial Bank

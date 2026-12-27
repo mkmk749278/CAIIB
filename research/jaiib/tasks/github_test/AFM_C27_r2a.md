@@ -56,7 +56,7 @@ What decides the value of a derivative? (pause 7 seconds)
 
 The price of its underlying.
 
-First, it moves a risk from one who fears it to one who is ready to carry it. This is hedging.
+Now, why do people use derivatives? First, they move risk from someone who wants to avoid it to someone willing to carry it. This is hedging.
 
 Careful, the risk does not disappear from the world. It only moves to another house.
 
@@ -154,7 +154,7 @@ The forward is tailor-made between two parties. The future is traded on an excha
 
 The forward is settled once, at the end. The future every evening.
 
-With a forward, the other one can fail. With a future, the clearing house stands in between.
+With a forward, the other party can default. With a future, the clearing house stands in between.
 
 A forward needs no margin. A future needs one from the first day.
 
@@ -170,7 +170,7 @@ An exporter has sold ten thousand dollars forward at eighty-three. On the day th
 
 Eight lakh thirty thousand. He is bound.
 
-How much may a future on gold cost? Think as a trader. You could also buy the gold today and keep it until March.
+Now let us see how a future is priced. How much should a future on gold cost? Think as a trader: you could also buy the gold today and hold it until March.
 
 Then you pay today's price, plus the interest on your money, plus the storage cost.
 
@@ -178,7 +178,7 @@ And if the thing brings you something in the meantime, like the dividend of a sh
 
 This is the cost of carry. The future costs the spot price, plus what it costs to carry it, minus what it brings.
 
-Spot a hundred rupees, interest for the time two, store one, no income. A hundred and three.
+Suppose the spot price is a hundred rupees, interest for that period is two rupees, storage costs one rupee, and there is no income. That gives a hundred and three rupees.
 
 The fees of the broker and the taxes on the trade do not belong to this theoretical price.
 
@@ -230,7 +230,7 @@ Nobody.
 
 Think of the tea stall in May.
 
-Forward or future. Name the four differences once. (pause 16 seconds)
+Forward versus future. Can you recall the four main differences? (pause 16 seconds)
 
 Place, size, day of settlement, and the risk that the other side fails.
 

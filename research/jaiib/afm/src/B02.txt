@@ -32,11 +32,11 @@ Second paper. Insurance for the car, twelve thousand for a year, paid on the fir
 Nine. January, February and March belong to this year. || 9 months
 So only three thousand is this year's expense. Nine thousand is prepaid. Deduct it from the expense, and show it as an asset. || PREPAID 9,000: − EXPENSE · ASSET
 Debit prepaid insurance, credit insurance. So in the insurance account, the prepaid part stands on the credit side. || PREPAID Insurance Dr 9,000 → To Insurance 9,000
-Traditional accounting rules call it a personal account, because it stands for a person who owes us something. || PREPAID EXPENSE = (representative) PERSONAL account
+Traditional accounting rules classify prepaid expenses as a representative personal account, because it stands for a person who owes us a service. || PREPAID EXPENSE = (representative) PERSONAL account
 Third paper. A cousin rents a corner of her yard. The rent for March, one thousand, has not come yet. She has earned it all the same. || ACCRUED income (rent receivable): + INCOME · ASSET
 Debit accrued rent, credit rent. || Accrued Income Dr → To Income
-Fourth paper. A hotel has already paid two thousand for April. She has the money, but not earned it. || Income received IN ADVANCE (unearned): − INCOME · ?
-It comes out of the income. And on which side of the balance sheet does it stand? || … on which side of the BALANCE SHEET? || 8
+Fourth paper. A hotel has already paid two thousand for April. She has the money, but has not earned it yet, this is income received in advance. || Income received IN ADVANCE (unearned): − INCOME · ?
+We deduct it from this year's income. And on which side of the balance sheet does it stand? || … on which side of the BALANCE SHEET? || 8
 With the liabilities. She still owes pickles for it. || LIABILITY
 A simple test for all four. Do I still have to get something? Asset. Do I still have to give something? Liability. || still to GET → ASSET · still to GIVE → LIABILITY
 Accrued interest on a deposit. Asset or liability for the person who saves? || ACCRUED INTEREST on my deposit: for me? || 7
@@ -52,13 +52,13 @@ The usual thought is, the old ones went first. First in, first out, or FIFO. So 
 Or you mix them. All costs together, divided by all kilos. The weighted average. || WEIGHTED AVERAGE COST: total cost ÷ total quantity
 A third way says, the last ones went first. Last in, first out. This is not allowed in India. || LIFO = LAST IN, FIRST OUT ✗ not allowed (AS 2, Ind AS 2)
 Now think. Prices rise all year. Which way gives the higher closing stock, first in first out, or last in first out? || prices RISE: higher closing stock with FIFO or LIFO? || 10
-First in, first out. The dear ones are left. || FIFO
+First in, first out. The costlier ones are left in stock. || FIFO
 May a company use last in, first out? || Company using LIFO: allowed? || 6
 No. || NO
 And why does the counting matter so much? If she forgets limes for eight thousand seven hundred, her costs look higher than they were. What happens to the profit? || closing stock too LOW by 8,700: PROFIT? || 10
 It is too low, by eight thousand seven hundred. || PROFIT too LOW by 8,700
 ## Customers who will not pay
-A last pile. Her debtors owe her two lakh five thousand. One hotel has closed for good and owes five thousand of it. This money is gone. || Debtors 2,05,000 · hotel closed: 5,000 is LOST
+Now for the last adjustment: bad debts. Her debtors owe her two lakh five thousand, and one hotel that owes five thousand has closed for good. This money is gone. || Debtors 2,05,000 · hotel closed: 5,000 is LOST
 This is a further bad debt. Add it to the bad debts in the profit and loss account, and take it off the debtors. || FURTHER BAD DEBTS: + bad debts in P&L · − DEBTORS
 Two lakh is left. From experience, five per cent of this amount will not be recovered. She sets that aside. || PROVISION for DOUBTFUL DEBTS 5%
 Five per cent of which amount, of two lakh five thousand or of two lakh? || 5% of which amount? || 8
@@ -78,7 +78,7 @@ Bad debts stand inside his trial balance. Does Nizar take them off the debtors a
 No. Because it is already inside the trial balance, it was already deducted from debtors earlier. || NO: only P&L
 A tenant paid the rent for April and May already in March. Where does it go? || Rent for April, May received in March: where? || 9
 Out of the income, and to the liabilities. || − INCOME · LIABILITY (income in advance)
-One more exam favourite before we finish: commission after charging commission. Suppose he pays his manager ten per cent of the profit left after that commission, and profit before commission is two lakh twenty thousand. || Profit 2,20,000 before commission · 10% of the profit AFTER commission
+Before our quick revision, here is one more exam-favourite adjustment: manager's commission after charging commission. Suppose the dealer pays his manager ten per cent of the profit left after that commission, and profit before commission is two lakh twenty thousand. || Profit 2,20,000 before commission · 10% of the profit AFTER commission
 So the profit after it is one hundred parts, the commission ten, together one hundred and ten. How much is the commission? || 2,20,000 × 10 ÷ 110 = ? || 12
 Twenty thousand. || Rs 20,000 (10% of 2,00,000)
 ## Five questions, the way the paper asks them

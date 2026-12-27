@@ -23,16 +23,16 @@ The one on the credit card. || CREDIT CARD
 A bank branch in Tenkasi charges a fee to a customer in Kerala. Is that a supply within the State, or across the border? || BRANCH in TENKASI, CUSTOMER in KERALA
 What counts is the address of the customer in the books of the bank. Not the place of the branch. || PLACE OF SUPPLY: CUSTOMER'S ADDRESS in the bank's records
 So here it is Kerala, and IGST stands on the bill. || KERALA → IGST
-Only if the bank has no address of him, the place of the branch counts. || no ADDRESS: the BRANCH
+Only if the bank has no address on record for him, the place of the branch counts. || no ADDRESS: the BRANCH
 The customer's address in the books is in Chennai, and the branch is in Madurai. Both are in Tamil Nadu. Which tax? || CHENNAI and MADURAI: which TAX? || 9
 CGST and SGST. || CGST + SGST
 ## The buyer pays the tax
-Now turn the thing round. Normally the seller collects the tax and sends it. This is the forward charge. || FORWARD CHARGE: the SUPPLIER pays
+Now let us flip the rule around. Normally the seller collects the tax and sends it. This is the forward charge. || FORWARD CHARGE: the SUPPLIER pays
 But a cotton farmer knows nothing of invoices and returns. So for some goods and services, the law says the buyer must pay the tax, this is called reverse charge. || REVERSE CHARGE MECHANISM, RCM: the BUYER pays
 Raw cotton from a farmer is such a case. Silk yarn, and lottery tickets from a State are others. || RAW COTTON · SILK YARN · LOTTERY from the State
 It is the same with a service that you buy from a foreign firm that is not registered here. The Indian firm pays the tax. || SERVICE from ABROAD: the INDIAN buyer pays IGST
 And here is the point that the paper likes. This tax must be paid in cash. You may not set your credit against it. || pay in CASH, never with ITC
-Not in banknotes, of course. It means money from the electronic cash ledger. || ELECTRONIC CASH LEDGER
+Not in banknotes, of course. It means paying from your online cash balance on the GST portal, called the electronic cash ledger. || ELECTRONIC CASH LEDGER
 An Indian mill buys advice from a firm in London. Who pays the GST? || ADVICE from LONDON: who pays GST? || 8
 The Indian mill. || the INDIAN MILL, reverse charge
 May it use its credit for that? || with ITC? || 6
@@ -52,7 +52,7 @@ Thirty-six thousand. || Rs 36,000
 Which part of the credit is lost with this option? || LOST: ? || 6
 Half. || 50%
 ## A lease
-One more banking case: leasing versus hire purchase. A machine that is only rented out is a service, and GST applies on each rental payment. || OPERATING LEASE, RENT: supply of SERVICES, GST on the RENTALS
+Before we leave bank transactions, look at one more case: leasing versus hire purchase. A machine that is only rented out is a service, and GST applies on each rental payment. || OPERATING LEASE, RENT: supply of SERVICES, GST on the RENTALS
 The same applies to a shop or an office that is rented out. || LEASE of LAND, BUILDING: SERVICE
 But a flat that a person rents to live in is free. || RESIDENTIAL flat for own living: EXEMPT
 But if the machine will belong to the user after the last payment, as in hire purchase, it is a sale of goods. || title passes at the END: HIRE PURCHASE: supply of GOODS
@@ -74,7 +74,7 @@ And now the unpleasant part. Somebody has paid too little. Was it a mistake, or 
 For a mistake the penalty is ten per cent of the tax, but at least ten thousand rupees. || no FRAUD: 10% of the TAX or Rs 10,000, whichever is HIGHER
 And whoever only pays late pays the interest that you know from the last class, eighteen per cent a year, on the part that he owes in cash. || LATE PAYMENT of GST: INTEREST 18% a year on the net cash tax, section 50
 For fraud it is the whole tax once again. || FRAUD: 100% of the TAX
-And with really large sums there is prison. Above one crore up to one year. Above two crore up to three. Above five crore up to five years. || PRISON: > 1 CRORE: 1 YEAR · > 2: 3 YEARS · > 5: 5 YEARS
+And when the tax evaded is very large, there is prison. Above one crore, up to one year. Above two crore, up to three. Above five crore, up to five years. || PRISON: > 1 CRORE: 1 YEAR · > 2: 3 YEARS · > 5: 5 YEARS
 And for a breach that no other rule names, up to twenty-five thousand rupees. || no special rule: up to Rs 25,000
 An honest shop has paid sixty thousand too little. How much penalty? || MISTAKE, TAX 60,000: PENALTY? || 11
 Ten thousand rupees. Ten per cent would only be six thousand. || 6,000 < Rs 10,000

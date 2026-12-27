@@ -18,11 +18,11 @@ N002 · Yes, at the Reserve Bank itself. An old man can buy there without a brok
 
 > 1 C: "Buying directly from RBI: possible and free"
 
-N003 · That was one half of my question. The other half was, who buys in a week when nobody wants the bonds? There are firms that have promised to. They are the primary dealers.
+N003 · That answers how an ordinary person buys government bonds directly. The other big question is, who buys in a week when nobody else wants the bonds? Certain firms have promised to, they are the primary dealers.
 
 > 1 C: "Who MUST buy? PRIMARY DEALERS"
 
-N004 · We begin with them, and then Mr Wadhwa shows us his account. After that come the bonds of companies, green bonds, and loans from one company to another.
+N004 · We begin with primary dealers and their market association FIMMDA, then Mr Wadhwa shows us his account, and after that come corporate bonds, green bonds, and loans from one company to another.
 
 > 1 C: "1. Primary dealers 2. FIMMDA 3. Retail Direct 4. Company bonds, green bonds 5. Company deposits"
 
@@ -68,7 +68,7 @@ N014 · And at least half of all that it invests must be in government bonds, on
 
 > 1 C: "At least 50% of investments in GOVERNMENT SECURITIES, at any time"
 
-N015 · A bank needs more. A net owned fund of a thousand crore, a capital ratio of nine per cent, net bad loans under three per cent, and three years of profit.
+N015 · A bank wanting to run a primary dealer department needs stricter numbers: a net owned fund of a thousand crore, a capital ratio of at least nine per cent, net bad loans under three per cent, and three years of profit.
 
 > 1 C: "BANK: net owned fund Rs 1,000 CRORE · CRAR 9% · net NPA under 3% · profit for 3 YEARS"
 
@@ -84,7 +84,7 @@ N018 · What may such a dealer not do? Take deposits from the public.
 
 > 1 C: "NOT allowed: PUBLIC DEPOSITS"
 
-N019 · You remember how much it may borrow in call money, two hundred and twenty-five per cent of its net owned fund.
+N019 · And one number to keep handy: a primary dealer may borrow in the call money market up to two hundred and twenty-five per cent of its net owned fund.
 
 > 1 C: "Call and notice money: up to 225% of net owned fund"
 
@@ -138,7 +138,7 @@ N031 · And FEDAI, which sounds similar, is the association for foreign exchange
 
 > 1 C: "FEDAI: foreign exchange, 1958"
 
-N032 · Earlier it also published the daily rates of the market. Today, the main benchmark rates are published by another company, FBIL, Financial Benchmarks India. FIMMDA still publishes the extra margin, the credit spread, on company bonds.
+N032 · Earlier FIMMDA also published daily market rates, whereas today the main benchmark rates are published by FBIL, Financial Benchmarks India, while FIMMDA still publishes the extra margin, the credit spread, on company bonds.
 
 > 1 C: "Benchmarks (MIBOR, G-Sec yields): now FBIL · corporate bond spreads: FIMMDA"
 
@@ -342,7 +342,7 @@ N080 · No.
 
 ## Silchar, Barak Valley Bank
 
-N081 · Now let us test these rules with a quick branch case. In Silchar it rains on the tea, and at Barak Valley Bank Ananya sorts a retired doctor's questions while Dipankar reads the balance sheet of a primary dealer beside her.
+N081 · Now let us leave Mr Wadhwa typing for a minute and test these rules at Barak Valley Bank in rainy Silchar, where Ananya sorts a retired doctor's questions while Dipankar checks a primary dealer's balance sheet beside her.
 
 > 1 C: "Barak Valley Bank, Silchar"
 

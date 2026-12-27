@@ -25,7 +25,7 @@ The lessor. || LESSOR
 Stella has a small till. If she buys, she must bring a margin from her own pocket. In a lease she brings nothing at the start, that is hundred per cent financing. || 100% FINANCING, no margin money
 So her money stays free for cloth and thread, and her limit at the bank too. || WORKING CAPITAL and credit limits stay free
 And sewing machines grow old quickly. In three years there is a better one. Then she gives this one back. || protection against OBSOLESCENCE
-There is also a reason with tax. Somebody who makes no profit cannot use the depreciation. The owner can, and gives a part of the advantage back through a lower rent. || TAX: the LESSOR claims depreciation → lower RENT
+There is also a tax advantage. Depreciation cuts taxable profit, so someone with no profit cannot use it. The profitable owner can, and passes part of that saving back as a lower rent. || TAX: the LESSOR claims depreciation → lower RENT
 But do not believe that a lease is always cheap. Often it costs more than a loan. || not always CHEAPER than a loan
 A lessee need not bring money of his own for the machine. What do we call this advantage? || no margin money = ? % FINANCING || 7
 Hundred per cent financing. || 100% FINANCING
@@ -62,7 +62,7 @@ Three. || 3
 A statement says, in a dry lease the lessor runs the machine and insures it. Right or wrong? || DRY LEASE: lessor operates and insures: right? || 7
 Wrong. That is a wet lease. || WRONG: that is WET
 ## What stands in the contract
-Now let us read Stella's sheet. Who the two are. Which machines exactly, with their numbers. How long, and how much rent. || PARTIES · ASSET with serial numbers · TERM · RENT
+Now let us see what is written in Stella's lease agreement: who the two parties are, the exact machines with their numbers, how long the lease runs, and how much rent she pays. || PARTIES · ASSET with serial numbers · TERM · RENT
 Who repairs, who insures, who pays the tax. Whether she may pass them on. || MAINTENANCE, INSURANCE, TAXES, SUB-LEASING
 And what happens in the end. Return them, go on renting, or buy them. || at the END: RETURN · RENEW · PURCHASE
 Many lease contracts have two parts: a primary period in which the asset's cost is recovered, and then a secondary period with a much smaller rent. || PRIMARY period · SECONDARY period
@@ -86,13 +86,13 @@ With a finance lease, the lessee writes the machine into his own books as an ass
 At which amount? At the fair value, or at the present value of the rents, whichever is lower. || at the LOWER of FAIR VALUE and PRESENT VALUE of minimum lease payments
 The lessor then has no machine in his books, only a claim to money. || LESSOR: a RECEIVABLE
 With an operating lease it is simple. The lessee only books the rent, and the machine stays in the books of the lessor. || AS 19, OPERATING LEASE: LESSEE only RENT · asset with the LESSOR
-Large and listed companies follow Ind AS one hundred and sixteen. For the lessee, it knows no two kinds any more. || IND AS 116: one model for the LESSEE
+Large and listed companies follow Ind AS one hundred and sixteen. For the lessee, it removes the split between finance and operating leases. || IND AS 116: one model for the LESSEE
 He always books a right-of-use asset and a lease liability on the balance sheet, and charges depreciation and interest in the profit statement instead of rent. || RIGHT-OF-USE ASSET, ROU + LEASE LIABILITY
 There are two exceptions. Leases of up to twelve months, and things of low value. || EXCEPT: up to 12 MONTHS · LOW VALUE
 Only the lessor still divides them into finance and operating. || LESSOR: still FINANCE and OPERATING
 Under Ind AS one hundred and sixteen, a lessee's profit statement shows two costs in place of the rent. Which ones? || IND AS 116, LESSEE: rent becomes ? + ? || 10
 Depreciation, and interest. || DEPRECIATION + INTEREST
-In a finance lease, in whose books does the machine stand? || FINANCE LEASE: ASSET in the books of ? || 7
+In a finance lease, whose balance sheet shows the machine as an asset? || FINANCE LEASE: ASSET in the books of ? || 7
 In those of the lessee. || LESSEE
 And who claims the depreciation for income tax? || INCOME TAX: DEPRECIATION claimed by ? || 7
 The lessor. || LESSOR
@@ -105,8 +105,8 @@ Which rate do we use? A lease is as firm as a debt. So we take what debt costs a
 A loan costs ten per cent, and the tax is thirty per cent. So seven per cent. || 10 × 0.70 = 7%
 First way, lease. Sixty thousand of rent, at the end of each of two years. After tax that is forty-two thousand. || LEASE: 60,000 × 0.70 = Rs 42,000 a year
 At seven per cent for two years, the present value annuity factor is one point eight zero eight; forty-two thousand times that gives seventy-five thousand nine hundred and thirty-six. || 0.9346 + 0.8734 = 1.8080 × 42,000 = Rs 75,936
-Second way, buy. One lakh goes out. But fifty thousand of depreciation a year saves fifteen thousand in tax each year. || BUY: 1,00,000 · DEPRECIATION 50,000 × 30% = 15,000 saved a year
-In today's money, twenty-seven thousand one hundred and twenty is saved. So buying costs him seventy-two thousand eight hundred and eighty. || 15,000 × 1.808 = 27,120 → 1,00,000 − 27,120 = Rs 72,880
+Second way, buy. One lakh goes out today. Over two years, depreciation is fifty thousand a year, which at thirty per cent tax saves fifteen thousand every year. || BUY: 1,00,000 · DEPRECIATION 50,000 × 30% = 15,000 saved a year
+Multiply fifteen thousand by the same one point eight zero eight factor, and you save twenty-seven thousand one hundred and twenty in today's money. So buying costs seventy-two thousand eight hundred and eighty. || 15,000 × 1.808 = 27,120 → 1,00,000 − 27,120 = Rs 72,880
 Seventy-five thousand nine hundred and thirty-six for the lease, seventy-two thousand eight hundred and eighty for buying. What do you advise? || LEASE 75,936 · BUY 72,880: which? || 8
 Buy. It is about three thousand cheaper. || BUY: 3,056 less
 If the thing is still worth something at the end, that speaks for buying as well. The lessee gives it back, and gets nothing. || SALVAGE VALUE → a plus for BUYING

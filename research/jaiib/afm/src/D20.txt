@@ -55,12 +55,12 @@ For one. || ONE
 A workshop runs at eighty per cent, with eight thousand pieces. The material costs eighty thousand. The electricity costs twenty-six thousand, and ten thousand of that is fixed. The rent is forty thousand. || 80%: 8,000 UNITS · MATERIAL 80,000 · POWER 26,000 (10,000 FIXED) · RENT 40,000
 Next month it shall run at one hundred per cent. That is ten thousand pieces. First the material. How much is it now? || 100%: 10,000 UNITS · MATERIAL? || 11
 One lakh. Ten rupees for each piece. || Rs 1,00,000
-The electricity. Sixteen thousand of it were variable, two rupees a piece. How much is the bill now? || POWER: 10,000 + 10,000 × 2 = ? || 12
+Now the electricity, remember ten thousand was fixed, and sixteen thousand was variable, which is two rupees a piece. How much is the full bill at ten thousand pieces now? || POWER: 10,000 + 10,000 × 2 = ? || 12
 Thirty thousand. || Rs 30,000
 And the rent? || RENT? || 6
 It stays at forty thousand. || Rs 40,000
 Together that is one lakh seventy thousand. || TOTAL: Rs 1,70,000
-Whoever simply multiplies the old total by one hundred over eighty gets one lakh eighty-two thousand five hundred. That is the trap, because the rent grew with it. || 1,46,000 × 100 ÷ 80 = 1,82,500 ✗
+Whoever simply multiplies the old total of one lakh forty-six thousand by one hundred over eighty gets one lakh eighty-two thousand five hundred. That is the trap, because fixed costs like rent and fixed electricity wrongly grow with it. || 1,46,000 × 100 ÷ 80 = 1,82,500 ✗
 But sales do grow in proportion. At sixty per cent of capacity a firm sells for forty-five thousand rupees. How much at seventy per cent? || SALES at 60% = 45,000 · at 70% = ? || 12
 Fifty-two thousand five hundred. Divide by sixty, then times seventy. || 45,000 ÷ 60 × 70 = Rs 52,500
 Rent of twenty thousand at half capacity. How much is it at full capacity? || RENT 20,000 at 50% → at 100%? || 7
@@ -75,11 +75,11 @@ Only take care that nobody builds himself a cushion. Whoever says he can sell fo
 Now an exam trap. Four advantages are named, and one of them is no advantage. That all power comes together at the top. || "CENTRALISATION OF AUTHORITY": NOT an advantage
 A good budget does the opposite. It gives the responsibility downwards. || it DELEGATES
 And the weak side? It stands on estimates, and prices can run away. It costs time and money. Departments quarrel. || LIMITS: ESTIMATES · COST, TIME · FRICTION
-And in March all of them run and spend the rest, so that next year nothing is cut. || "USE IT or LOSE IT": spending in MARCH
+And every March, departments rush to spend whatever money is left in their budget, just so next year's amount is not cut. || "USE IT or LOSE IT": spending in MARCH
 Better planning, clear responsibility, centralisation of authority. Which one is no advantage of a budget? || PLANNING · RESPONSIBILITY · CENTRALISATION: NOT an advantage? || 9
 Centralisation of authority. || CENTRALISATION
 ## Before you begin
-If a customer wants to introduce such a system, what must be there first? || BEFORE it starts
+Now suppose one of our bank's business customers wants to set up a budgeting system from scratch, what must be in place first? || BEFORE it starts
 The chief must want it himself. Otherwise the sheets end in a drawer. || SUPPORT of the TOP MANAGEMENT
 Then the chart with the responsibilities, the committee and the officer, a clean set of accounts, and the manual. || ORGANISATION CHART · COMMITTEE + OFFICER · good ACCOUNTS · MANUAL
 And one must know what holds the whole firm back. With most it is the sales, with some a machine or a material. || PRINCIPAL BUDGET FACTOR: SALES, MACHINE or MATERIAL
@@ -89,7 +89,7 @@ Or a rolling budget. When one quarter is over, a new one is added at the other e
 A budget which always has the next twelve months before it. What is it called? || always 12 MONTHS ahead: ? || 7
 A rolling budget. || ROLLING BUDGET
 ## Nanguneri, Alagar Bank
-Now let us test you in Nanguneri, where wind mills turn over the dry land. At Alagar Bank, Paavai is looking at a maker of wooden doors, and Ezhumalai has questions about his plan. || Alagar Bank, Nanguneri
+Now let us step out of Sankari's workshop for a quick drill at Alagar Bank in Nanguneri, where windmills turn over the dry land, Paavai is looking at a wooden-door maker's plan, and Ezhumalai asks the questions. || Alagar Bank, Nanguneri
 He planned one hundred doors, with two lakh for wood. He made seventy, and the wood cost one lakh forty-five thousand. Has he saved? || PLAN: 100 DOORS, WOOD 2,00,000 · ACTUAL: 70, 1,45,000: SAVED? || 16
 No. Seventy doors should have cost one lakh forty thousand. He spent five thousand too much. || 70 × 2,000 = 1,40,000: 5,000 TOO MUCH
 Which kind of budget did you use for that? || which BUDGET? || 6

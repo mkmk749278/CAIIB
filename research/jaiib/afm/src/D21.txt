@@ -29,7 +29,7 @@ How many must she make? || MAKE = ? || 13
 Six hundred and twenty. || 600 + 100 − 80 = 620
 So the rule. Sales, plus the stock you want at the end, minus the stock you already have. || PRODUCTION = SALES + CLOSING STOCK − OPENING STOCK
 It is counted in pieces, not in rupees. What it costs stands in the production cost budget. || PRODUCTION BUDGET: in UNITS · its COST: PRODUCTION COST BUDGET
-It also says which quality is wanted, and later you check with it whether the target was reached. || sets QUANTITY, QUALITY → then VARIANCES
+The production budget also notes the quality expected, and later you check against it whether the output target was reached. || sets QUANTITY, QUALITY → then VARIANCES
 With the material it goes in the same way. What you need, plus the wanted closing stock, minus the opening stock. || PURCHASES = NEED + CLOSING − OPENING
 Sales five thousand, opening stock four hundred, closing stock six hundred. How many pieces must be produced? || SALES 5,000 · OPENING 400 · CLOSING 600: PRODUCE? || 12
 Five thousand two hundred. || 5,000 + 600 − 400 = 5,200
@@ -65,18 +65,18 @@ And the four steps of the work. You prepare it, you have it approved, you carry 
 What comes directly before the execution? || before EXECUTION: ? || 6
 The approval. || APPROVAL
 ## From zero
-Now the favourite of the examiners. In many offices next year's budget is easy to make. You take last year's and add five per cent. || LAST YEAR + 5%: INCREMENTAL BUDGETING
+Now the favourite of the examiners. In many offices next year's budget is easy to make, you just take last year's figures and add five per cent, which is called incremental budgeting. || LAST YEAR + 5%: INCREMENTAL BUDGETING
 Ponnusamy knows an office that has paid for ink ribbons for years, and the typewriters went long ago. || INK RIBBONS, no TYPEWRITERS
 Nobody ever asked. And this is where zero-based budgeting begins. Every expense must be justified again, as if there had been no last year. || ZERO-BASED BUDGETING, ZBB: every EXPENSE JUSTIFIED from ZERO
 Some papers call it the premium budget. || other name: PREMIUM BUDGET
 It was developed by Peter Pyhrr, in nineteen sixty-nine, at Texas Instruments in America. || PETER PYHRR · 1969 · TEXAS INSTRUMENTS
 Does zero mean that everybody gets nothing? || ZERO = no MONEY? || 6
 No. You only start your reasons at zero. || NO: the REASONS start at ZERO
-It has four steps. You divide the work into units about which one can decide. || 1. DECISION UNITS
+It has four steps. First, you divide the work into small parts about which management can decide, called decision units. || 1. DECISION UNITS
 For each one you write a package. What it costs, what it gives, and what would happen with less or more. || 2. DECISION PACKAGES: MINIMUM · CURRENT · HIGHER level
 Then you rank these packages. And from the top down they get money, until it is used up. || 3. RANK · 4. ALLOCATE until the MONEY is used up
 It suits best where nobody sees the use directly. Training, advertising, research, public offices. || best for TRAINING, ADVERTISING, RESEARCH, GOVERNMENT
-For the mangoes she does not need it. There the standard card is enough. And as it means much paper, one does not do it everywhere every year. || much PAPERWORK · not for DIRECT MATERIAL
+For routine items like mangoes she does not need it, a standard cost card is enough there. And because zero-based budgeting involves so much paperwork, firms do not do it everywhere every year. || much PAPERWORK · not for DIRECT MATERIAL
 There is also the priority-based budget. There scarce money goes first to what matters most. || PRIORITY-BASED, "PREMIUM" BUDGET: MONEY to TOP PRIORITIES
 A public company has raised its budgets by five per cent each year. Now all heads must justify everything anew, without looking at the past. Which method is that? || no look at the PAST, all JUSTIFIED: ? || 9
 Zero-based budgeting. || ZERO-BASED BUDGETING
@@ -96,7 +96,7 @@ Performance budgeting. || PERFORMANCE BUDGETING
 And if expenses are sorted by large programmes, not by departments? || by PROGRAMMES, not DEPARTMENTS: ? || 6
 Programme budgeting. || PROGRAMME BUDGETING
 ## Radhapuram, Melagiri Bank
-Now let us test you in Radhapuram, near the southern sea. At Melagiri Bank, Sulaiman dries fish and wants a loan for the rainy months, and Jothi asks for his sheets. || Melagiri Bank, Radhapuram
+Now let us step out of Sankari's workshop for one final drill at Melagiri Bank in Radhapuram, near the southern sea, where Sulaiman dries fish, wants a loan for the rainy months, and Jothi checks his budget sheets. || Melagiri Bank, Radhapuram
 He wants to sell two thousand packets, has three hundred, and wants to keep two hundred. How many must he produce? || SELL 2,000 · OPENING 300 · CLOSING 200: PRODUCE? || 12
 One thousand nine hundred. || 2,000 + 200 − 300 = 1,900
 He has fifteen thousand rupees, receives sixty thousand, and pays eighty-two thousand. The end of the month? || 15,000 + 60,000 − 82,000 = ? || 11

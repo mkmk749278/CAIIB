@@ -168,7 +168,7 @@ N038 · Fifty thousand. Five lakh rupees leave the reserves, and the capital is 
 
 > 1 C: "50,000 → Rs 5 lakh · capital 10 → Rs 15 LAKH"
 
-N039 · Out of which reserves? Three are allowed. Free reserves, securities premium, and the capital redemption reserve.
+N039 · Out of which reserves? Three are allowed: free reserves, securities premium, and the capital redemption reserve, the reserve set aside when shares are redeemed or bought back.
 
 > 1 C: "SECTION 63: FREE RESERVES · SECURITIES PREMIUM · CAPITAL REDEMPTION RESERVE"
 
@@ -282,7 +282,7 @@ N065 · Older profits often lie in the general reserve. That is a free reserve.
 
 > 1 C: "GENERAL RESERVE = a FREE reserve ✓"
 
-N066 · It can also pay for a buy-back or for bonus shares. Only one thing it cannot do, bring in money for new shares.
+N066 · It can also pay for a buy-back or for bonus shares. Only one thing it cannot do: bring fresh cash into the company when used for bonus shares.
 
 > 1 C: "GENERAL RESERVE: dividend, BUY-BACK, BONUS · not an issue of NEW shares for cash"
 
@@ -298,7 +298,7 @@ N069 · The general reserve.
 
 > 1 C: "GENERAL RESERVE"
 
-N070 · And one thing from last time, now that you know the premium. A share of ten is sold at twelve, and the holder has paid eight, two of them premium. His share is forfeited. How much goes to forfeited shares?
+N070 · One last check on the securities premium box, linking back to forfeiture: a share of ten is sold at twelve, and the holder paid eight, two of them premium, before forfeiting. How much goes to forfeited shares?
 
 > 1 C: "face 10 + premium 2 · paid 8, of which 2 premium · FORFEITED SHARES?" · H: 11 s
 
@@ -308,7 +308,7 @@ N071 · Six. The premium that came in stays in its box.
 
 ## Virudhachalam, Vashishta Bank
 
-N072 · Now let us test you with a pottery company that has grown. At Vashishta Bank in Virudhachalam, Leela asks for its last three years, and Anwar explains them.
+N072 · Now let us test these share rules at a branch with a pottery company that has grown. At Vashishta Bank in Virudhachalam, Leela asks for its last three years, and Anwar explains them.
 
 > 1 C: "Vashishta Bank, Virudhachalam"
 
@@ -346,7 +346,7 @@ N080 · Eighty rupees. Two hundred and forty, divided by three.
 
 ## Five questions, the way the paper asks them
 
-N081 · The box is closed again. First. How many uses does the law allow for the securities premium?
+N081 · The box is closed again, so let us do five quick questions. First. How many uses does the law allow for the securities premium?
 
 > 1 C: "1. SECURITIES PREMIUM: how many uses?" · H: 6 s
 

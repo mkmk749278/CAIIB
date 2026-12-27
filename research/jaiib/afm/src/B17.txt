@@ -80,7 +80,7 @@ Now let us test you where the canals run full. At Vennar Bank in Mannargudi, Kal
 The bank is listed. The June quarter has ended. Kalpana wants to send the results on the twentieth of August. || quarter ends 30 June · results on 20 August: in time?
 In time? || In time? || 8
 No. Forty-five days end on the fourteenth of August. || NO: 14 AUGUST
-Yasin tests the holes in the mobile app once a year. Enough? || customer app, VULNERABILITY ASSESSMENT once a year: enough? || 8
+Yasin runs a vulnerability assessment to look for holes in the mobile app once a year. Enough? || customer app, VULNERABILITY ASSESSMENT once a year: enough? || 8
 No. Every six months. || NO: every 6 MONTHS
 A man telephones, he is from the head office, and wants the code from the customer's phone. What is this called? || a false CALL asking for the code: called? || 6
 Vishing. || VISHING
@@ -88,7 +88,7 @@ Kalpana writes, we need not say anything about Ind A-S, for it is put off. || "I
 Right or wrong? || Right or wrong? || 7
 Wrong. The bank must still disclose its strategy and progress. || WRONG: strategy and progress
 ## Five questions, the way the paper asks them
-The wind has died down, so you can hear every word. First. What is pillar three about? || 1. PILLAR 3 = ? || 6
+The wind has died down, so let us do five quick questions. First. What is pillar three about? || 1. PILLAR 3 = ? || 6
 Disclosure. || DISCLOSURE, market discipline
 Second. Within how many days are quarterly results due? || 2. QUARTERLY RESULTS of a listed bank: within? || 6
 Forty-five. || 45 DAYS

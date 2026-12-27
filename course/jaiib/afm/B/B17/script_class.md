@@ -290,7 +290,7 @@ N067 · No. Forty-five days end on the fourteenth of August.
 
 > 1 C: "NO: 14 AUGUST"
 
-N068 · Yasin tests the holes in the mobile app once a year. Enough?
+N068 · Yasin runs a vulnerability assessment to look for holes in the mobile app once a year. Enough?
 
 > 1 C: "customer app, VULNERABILITY ASSESSMENT once a year: enough?" · H: 8 s
 
@@ -320,7 +320,7 @@ N074 · Wrong. The bank must still disclose its strategy and progress.
 
 ## Five questions, the way the paper asks them
 
-N075 · The wind has died down, so you can hear every word. First. What is pillar three about?
+N075 · The wind has died down, so let us do five quick questions. First. What is pillar three about?
 
 > 1 C: "1. PILLAR 3 = ?" · H: 6 s
 

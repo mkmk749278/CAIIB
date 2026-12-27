@@ -74,7 +74,7 @@ N015 · Here is one from the paper. Equity forty per cent, at fifteen. Preferenc
 
 > 1 C: "EQUITY 40% at 15 · PREFERENCE 20% at 10 · DEBT 40% at 8 before tax · TAX 30%"
 
-N016 · First the debt. Eight times zero point seven is five point six.
+N016 · First the debt. With thirty per cent tax, you keep seventy per cent of the cost, so eight times zero point seven is five point six.
 
 > 1 C: "8 × 0.70 = 5.6%"
 
@@ -178,7 +178,7 @@ N040 · The average climbs to thirteen point three five. Because the expensive p
 
 > 1 C: "1.60 + 0.50 + 11.25 = 13.35%"
 
-N041 · Mind the reserves here. In the books you add them to the share capital. In the market price they are already inside, so never count them twice.
+N041 · Mind the reserves here, the past profits kept in the business. In book value you add them to share capital, but in the market price they are already built in, so never count them twice.
 
 > 1 C: "RESERVES: book → add to share capital · market → already in the PRICE"
 
@@ -200,7 +200,7 @@ N045 · And three things it has in its own hands. Its capital structure, its div
 
 > 1 C: "INTERNAL: CAPITAL STRUCTURE policy, DIVIDEND policy, INVESTMENT policy"
 
-N046 · If the government raises the tax rate, what happens to the cost of debt after tax? It falls, because the shield grows.
+N046 · If the government raises the tax rate, what happens to the cost of debt after tax? It falls, because interest saves you tax, and that tax shield grows.
 
 > 1 C: "TAX RATE rises → Kd after tax FALLS → WACC falls"
 
@@ -260,7 +260,7 @@ N059 · Now picture two lines on one sheet. The first plots the return of each p
 
 > 1 C: "INVESTMENT OPPORTUNITY SCHEDULE: projects by return, FALLING"
 
-N060 · On the second one stands the cost of the next rupee. It climbs.
+N060 · The second line shows the cost of each new rupee of capital, and it climbs.
 
 > 1 C: "WMCC: cost of the next rupee, RISING"
 
@@ -268,7 +268,7 @@ N061 · Where they cross, you stop. Up to there each project brings more than it
 
 > 1 C: "they CROSS = OPTIMAL CAPITAL BUDGET"
 
-N062 · One project brings fourteen per cent, the next thirteen, and the last twelve. The money costs eleven point six at first, and then twelve point two. Does the last one get through?
+N062 · One project brings fourteen per cent, the next thirteen, and the last twelve. Money costs eleven point six per cent for the first two, and twelve point two per cent for the last one. Does the last one get through?
 
 > 1 C: "14% · 13% · 12% · the next rupee costs 12.2%: the LAST one?" · H: 11 s
 
@@ -316,11 +316,11 @@ N072 · So less money comes in, and each rupee that does come in costs more.
 
 > 1 C: "lower NET PROCEEDS → HIGHER cost"
 
-N073 · Next year's dividend is ten rupees, the price a hundred, the growth five per cent. Without issue costs that would be fifteen.
+N073 · Cost of equity is next year's dividend divided by the share price, plus growth. Here, ten divided by a hundred is ten per cent, plus five per cent growth gives fifteen per cent.
 
 > 1 C: "D1 10 · P0 100 · g 5% → 15%"
 
-N074 · But five per cent goes to the agents. Only ninety-five rupees comes in. Ten divided by ninety-five, plus five, is fifteen point five three per cent.
+N074 · But five per cent goes to the agents, so only ninety-five rupees comes in. Ten divided by ninety-five is ten point five three per cent, and adding five per cent growth gives fifteen point five three per cent.
 
 > 1 C: "10 ÷ (100 × 0.95) + 5% = 10.53 + 5 = 15.53%"
 

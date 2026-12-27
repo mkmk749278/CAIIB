@@ -1,6 +1,6 @@
 # B08 · "Forty thousand hands" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 22 of 22 past questions · last two fresh listeners 8 / 8 / 9 / 9 and 8 / 8 / 9 / 8 (clarity, flow, exam, keep watching)
 - Syllabus: B3.4 and B3.5 (issue of shares; over-subscription; forfeiture and reissue).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · rules as on 31 December 2026". Companies Act, 2013; Table F, regulations 28 to 34; SEBI (ICDR) Regulations, 2018.
 - Story: Sankari's yard, Kuttalam: Arul, Sankari, aunt Valliammai, Thenmozhi, Marimuthu. Case: Gadilam Bank, Panruti: Hema, Rafi.
@@ -24,7 +24,7 @@ N003 · First you see how the money comes in, in three parts. Then what happens 
 
 ## Whom may you ask?
 
-N004 · If a company asks everybody in the country, that is a public issue. It must publish a long paper about itself, the prospectus.
+N004 · If a company asks everybody in the country, that is a public issue. It must publish a formal offer document about itself, called the prospectus.
 
 > 1 C: "PUBLIC ISSUE → PROSPECTUS"
 
@@ -132,11 +132,11 @@ N029 · Twenty. Forty times one thousand, divided by two thousand.
 
 > 1 C: "40 × 1,000 ÷ 2,000 = 20"
 
-N030 · And her extra money is not refunded yet. It is adjusted towards the next part, the allotment money.
+N030 · And her extra money is not refunded right away. Instead, it is adjusted towards the next part, the allotment money.
 
 > 1 C: "EXCESS → adjusted against ALLOTMENT"
 
-N031 · For all together we have five thousand too much. The allotment needs three rupees on a thousand shares, three thousand. What goes back?
+N031 · In total, we have five thousand rupees extra from applications. Allotment needs three rupees on a thousand shares, three thousand. So how much must be refunded?
 
 > 1 C: "excess 5,000 · allotment due 3,000: refund?" · H: 10 s
 
@@ -184,7 +184,7 @@ N041 · How long do you wait? The company writes to him first. He gets at least 
 
 > 1 C: "NOTICE: at least 14 DAYS, warning of forfeiture"
 
-N042 · If the articles allow it, the board may then take the shares away. It keeps what he has paid. This is forfeiture.
+N042 · If the company's Articles of Association allow it, the board may then cancel the shares and keep what he has paid. This is forfeiture.
 
 > 1 C: "FORFEITURE: if the ARTICLES allow, after notice, by the BOARD"
 
@@ -204,7 +204,7 @@ N046 · And the eight hundred that he paid is ours now. We credit forfeited shar
 
 > 1 C: "Cr FORFEITED SHARES A/c 800 (paid so far)"
 
-N047 · If the share had a premium and he had paid it, that premium stays where it is, and does not come in here. Only a premium that he has not paid is taken back, by a debit to securities premium.
+N047 · If the share was issued above face value, at a premium, and he already paid that premium, it stays where it is and does not come in here. Only an unpaid premium is cancelled, by a debit to securities premium.
 
 > 1 C: "PREMIUM received: stays in SECURITIES PREMIUM · premium UNPAID: SECURITIES PREMIUM Dr"
 
@@ -278,11 +278,11 @@ N064 · Three hundred and fifty.
 
 > 1 C: "400 − 50 = Rs 350"
 
-N065 · And the other four hundred stays in forfeited shares until those are sold too. In the balance sheet it is added to the share capital.
+N065 · And the other four hundred stays in the forfeited shares account until those remaining fifty shares are sold too. In the balance sheet it is added to the share capital.
 
 > 1 C: "other 50 shares: Rs 400 stays in FORFEITED SHARES, added to share capital"
 
-N066 · Before we practise, remember one related term about reserves: if a reserve is not just kept in the books, and its money is invested in special outside investments, it is called a fund.
+N066 · Since we just mentioned capital reserve, note one quick exam distinction: if a reserve is not just kept in the books, and its money is invested in special outside investments, it is called a fund.
 
 > 1 C: "RESERVE + earmarked INVESTMENTS outside the business = a FUND"
 
@@ -312,7 +312,7 @@ N072 · By two thousand six hundred. Thirteen rupees were called up.
 
 > 1 C: "200 × 13 = Rs 2,600"
 
-N073 · Twenty other shares, seven rupees called up, five paid, forfeited. Fifteen of them are sold again as seven paid-up, for eight rupees.
+N073 · Twenty other shares, with seven rupees called up and five paid, are forfeited. Fifteen of them are sold again as seven rupees paid-up, for eight rupees each.
 
 > 1 C: "20 shares · called 7 · paid 5 · 15 reissued as Rs 7 paid-up for Rs 8"
 
@@ -342,7 +342,7 @@ N079 · No, it is deducted from the capital.
 
 ## Five questions, the way the paper asks them
 
-N080 · Leave the slate as it is, you may look at it. First. What is over-subscription?
+N080 · Keep those numbers in mind for a quick five-question revision. First. What is over-subscription?
 
 > 1 C: "1. OVER-SUBSCRIPTION?" · H: 7 s
 

@@ -1,6 +1,6 @@
 # C10 · "Ten that is more than ten" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 16 of 16 past questions · last two fresh listeners 8 / 8 / 9 / 9 and 9 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C3.2 (compounding more than once a year, effective annual rate, rule of 72, difference between simple and compound interest).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module C · May / June 2027 · rules as on 31 December 2026". General knowledge; every sum solved in two ways, on a basic calculator.
 - Story: Tenkasi: Sankari, Ponnusamy, Thenmozhi, Isakki. Case: Pambar Commercial Bank, Aranthangi: Leelavathi, Aslam.
@@ -32,7 +32,7 @@ N005 · Every quarter means four times a year. So the bank does not take ten per
 
 > 1 C: "QUARTERLY: 10% ÷ 4 = 2.5% · 4 times"
 
-N006 · That is one point zero two five, four times by itself. Ponnusamy types, and gets one point one zero three eight.
+N006 · That is one point zero two five raised to the power of four. Ponnusamy types it in, and gets one point one zero three eight.
 
 > 1 C: "1.025 × 1.025 × 1.025 × 1.025 = 1.1038"
 
@@ -40,7 +40,7 @@ N007 · So a hundred rupees becomes one hundred and ten rupees and thirty-eight 
 
 > 1 C: "Rs 100 → Rs 110.38 → 10.38%"
 
-N008 · The rule is short. Divide the rate, and multiply the periods.
+N008 · The rule is short. Divide the rate, and multiply the years.
 
 > 1 C: "RATE ÷ m · YEARS × m"
 
@@ -212,7 +212,7 @@ N048 · So for two years there is a short way. Principal, times the rate, times 
 
 > 1 C: "2 YEARS: DIFFERENCE = P × r²"
 
-N049 · For three years it is principal times r squared, times three plus r.
+N049 · For three years it is principal times r squared, multiplied by three plus r in brackets.
 
 > 1 C: "3 YEARS: DIFFERENCE = P × r² × (3 + r)"
 
@@ -220,7 +220,7 @@ N050 · With our ten thousand, that is a hundred times three point one, three hu
 
 > 1 C: "100 × 3.1 = Rs 310"
 
-N051 · And in general, take one plus r to the power of n minus one, then subtract rate times years, and finally multiply by the principal.
+N051 · And in general, take one plus r raised to the power of n, then minus one, then subtract rate times years, and finally multiply by the principal.
 
 > 1 C: "GENERAL: P × [(1 + r)ⁿ − 1 − n × r]"
 
@@ -282,11 +282,11 @@ N065 · One more tricky exam sum brings back our town from the last class: it ha
 
 > 1 C: "24 LAKH · 7%: 6 years LATER − 4 years AGO"
 
-N066 · Later means multiply, six times. Thirty-six lakh one thousand seven hundred and fifty-three.
+N066 · Six years later means you multiply twenty-four lakh by one point zero seven, six times. That gives thirty-six lakh one thousand seven hundred and fifty-three.
 
 > 1 C: "24,00,000 × 1.07⁶ = 36,01,753"
 
-N067 · Ago means divide, four times. Eighteen lakh thirty thousand nine hundred and forty-nine.
+N067 · Four years ago means you divide twenty-four lakh by one point zero seven, four times. That gives eighteen lakh thirty thousand nine hundred and forty-nine.
 
 > 1 C: "24,00,000 ÷ 1.07⁴ = 18,30,949"
 

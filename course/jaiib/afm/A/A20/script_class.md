@@ -18,7 +18,7 @@ N002 · How big is each year's part of its cost? There are two answers. Equal pa
 
 > 1 C: "EQUAL parts, or SMALLER each year?"
 
-N003 · These two methods bring more sums to the exam than any others in this chapter. You will do both with the same machine, and then turn them backwards.
+N003 · Keep your basic calculator handy, because these two methods bring more sums to the exam than any others in this chapter. You will do both with the same machine, and then turn them backwards.
 
 > 1 C: "STRAIGHT LINE · WRITTEN DOWN VALUE: the same machine, twice"
 
@@ -290,7 +290,7 @@ N067 · Thirty-four thousand three hundred.
 
 > 1 C: "1,00,000 × 0.7 × 0.7 × 0.7 = Rs 34,300"
 
-N068 · And five years go just as fast: press twenty thousand, times zero point eight, five times, at twenty per cent. After five years, you get six thousand five hundred and fifty-three rupees and sixty paise.
+N068 · And five years at twenty per cent go just as fast: press twenty thousand, times zero point eight, five times. After five years, you get six thousand five hundred and fifty-three rupees and sixty paise.
 
 > 1 C: "20,000 × 0.8 five times = Rs 6,553.60"
 
@@ -336,7 +336,7 @@ N078 · Two lakh eighty-nine thousand.
 
 > 1 C: "4,00,000 × 0.85 × 0.85 = Rs 2,89,000"
 
-N079 · One last type on the reducing balance method: a motor car cost fifty-eight thousand, and accumulated depreciation so far is eleven thousand six hundred. The rate is twenty per cent.
+N079 · One last type on the reducing balance method: a motor car cost fifty-eight thousand, and its accumulated depreciation, the total charged so far, is eleven thousand six hundred. The rate is twenty per cent.
 
 > 1 C: "Car 58,000 · accumulated depreciation 11,600 · 20%"
 
@@ -380,7 +380,7 @@ N088 · The written down value method.
 
 ## Mettupalayam, Siruvani Bank
 
-N089 · Now let us test you at a place where the hills begin. At Siruvani Bank in Mettupalayam, Deepa checks a tea packer's sums, and Yakub reads them out.
+N089 · Now let us test both methods at a branch where the hills begin. At Siruvani Bank in Mettupalayam, Deepa checks a tea packer's sums, and Yakub reads them out.
 
 > 1 C: "Siruvani Bank, Mettupalayam"
 
@@ -418,7 +418,7 @@ N097 · No. It never reaches zero.
 
 ## Five questions, the way the paper asks them
 
-N098 · Marimuthu brings lemon water, so be quick. First. Which method gives the same amount every year?
+N098 · Marimuthu brings lemon water, so let us do five quick questions. First. Which method gives the same amount every year?
 
 > 1 C: "1. SAME amount every year: which method?" · H: 6 s
 

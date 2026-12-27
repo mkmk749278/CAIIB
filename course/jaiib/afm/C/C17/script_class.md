@@ -146,7 +146,7 @@ N032 · For everyday current account payments, like a bill for goods, you may as
 
 > 1 C: "CURRENT ACCOUNT: allowed · restrictions by the CENTRAL GOVERNMENT, consulting RBI"
 
-N033 · For loans and bonds across the border, the Reserve Bank lays down what is allowed, and asks the government.
+N033 · For capital account transactions, like loans and bonds across the border, the Reserve Bank lays down what is allowed, in consultation with the central government.
 
 > 1 C: "CAPITAL ACCOUNT, debt: RBI, consulting the GOVERNMENT"
 
@@ -162,7 +162,7 @@ N036 · The banks that deal in foreign exchange have also had their own associat
 
 > 1 C: "FEDAI, 1958 = FOREIGN EXCHANGE DEALERS' ASSOCIATION OF INDIA · self-regulatory"
 
-N037 · Two clock times complete this. Banks trade the dollar against the rupee from nine in the morning until half past three. And at about one o'clock the company FBIL publishes the reference rate of the day.
+N037 · Two clock times complete this. Banks trade the dollar against the rupee from nine in the morning until half past three. And at about one o'clock, FBIL, Financial Benchmarks India Limited, publishes the reference rate of the day.
 
 > 1 C: "OTC market: 9:00 AM to 3:30 PM · FBIL REFERENCE RATE: about 1:00 PM (earlier 1:30)"
 
@@ -234,7 +234,7 @@ N053 · Take a margin of zero point one per cent. For buying, eighty-four rupees
 
 > 1 C: "BUYING: 84.00 × 0.999 = Rs 83.916"
 
-N054 · For selling, let us say the margin is zero point one five per cent. Eighty-four rupees twenty paise, plus twelve point six paise.
+N054 · For selling, let us say the margin is zero point one five per cent. Eighty-four rupees twenty paise plus twelve point six paise gives eighty-four point three two six rupees.
 
 > 1 C: "SELLING: 84.20 × 1.0015 = Rs 84.3263"
 
@@ -334,7 +334,7 @@ N077 · An exporter has a bill for a lakh of euros. The euro is at zero point ni
 
 > 1 C: "EXPORTER, 1,00,000 EUR · 0.9927 · Mumbai: BID or ASK?" · H: 9 s
 
-N078 · The lower one, the bid, because the bank buys. In the paper it was seventy-eight point eight four five, and that made about seventy-eight lakh twenty-seven thousand rupees.
+N078 · The lower one, the bid, because the bank buys. In that past exam question, multiplying zero point nine nine two seven by the lower rate of seventy-eight point eight four five gave about seventy-eight lakh twenty-seven thousand rupees.
 
 > 1 C: "0.9927 × 78.845 = 78.2694 → about Rs 78,26,940"
 
@@ -382,7 +382,7 @@ N088 · One lakh eighty-one thousand.
 
 > 1 C: "2,000 × 90.50 = Rs 1,81,000"
 
-N089 · The deal is on Thursday. Friday is a working day, and the weekend is free. On which day is spot?
+N089 · The deal is on Thursday. Friday is a working day, and Saturday and Sunday are bank holidays. On which day is spot?
 
 > 1 C: "deal THURSDAY: SPOT = ?" · H: 10 s
 

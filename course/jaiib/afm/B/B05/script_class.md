@@ -1,6 +1,6 @@
 # B05 · "What a company changes" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 37 of 37 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8 / 7 / 8 / 8 and 8 / 8 / 8 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B3.1 and B3.2 (kinds of companies; partnership, LLP and company).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · rules as on 31 December 2026". Companies Act, 2013; Indian Partnership Act, 1932; LLP Act, 2008.
 - Story: Porunai Bank, Tenkasi: Marimuthu, Sankari, Zakira, cousin Arul on a visit. Case: Kabani Commercial Bank, Pulpally: Mariyam, Biju.
@@ -36,7 +36,7 @@ N006 · By one for all, that is the dangerous part. If Marimuthu orders ten tons
 
 > 1 C: "each partner acts for ALL"
 
-N007 · And with everything she has. Each partner is liable for all debts of the firm, together with the others and also alone.
+N007 · And with everything she has, meaning unlimited liability: each partner is liable for all debts of the firm, jointly with the others and also individually.
 
 > 1 C: "liability: UNLIMITED, JOINT AND SEVERAL"
 
@@ -64,7 +64,7 @@ N013 · And if they have written nothing? Then the law helps. Profits are shared
 
 > 1 C: "deed SILENT: profits EQUAL · no salary · no interest on capital"
 
-N014 · That is the Indian Partnership Act of nineteen thirty-two. And the law for the other one, the LLP, is from two thousand eight.
+N014 · All of these partnership rules come from the Indian Partnership Act of nineteen thirty-two, while the limited liability partnership we will see next has its own law from two thousand eight.
 
 > 1 C: "INDIAN PARTNERSHIP ACT, 1932 · LLP ACT, 2008"
 
@@ -120,7 +120,7 @@ N026 · It can own a house, sign a contract, go to court. In its own name.
 
 > 1 C: "owns, signs, sues in its OWN name"
 
-N027 · Only a citizen it is not, so it cannot vote.
+N027 · However, a company is not a citizen, so it cannot vote.
 
 > 1 C: "a person, but not a CITIZEN"
 
@@ -162,7 +162,7 @@ N036 · Now the kinds. The exam sorts them in four ways, and it always asks, on 
 
 > 1 C: "KINDS: on what BASIS?"
 
-N037 · First, by birth, how did it come into the world? The oldest way was a letter from a king or a queen. A royal charter.
+N037 · First, on the basis of incorporation, or how the company came into the world. The oldest way was a letter from a king or a queen, a royal charter.
 
 > 1 C: "1. by INCORPORATION: a) CHARTERED: by ROYAL CHARTER"
 
@@ -246,156 +246,160 @@ N056 · A private company keeps its door half closed. Three things stand in its 
 
 > 1 C: "PRIVATE: 1. RESTRICTS transfer of shares 2. LIMITS members to 200 3. NO invitation to the PUBLIC"
 
-N057 · Limited means, from two to two hundred members, and workers who hold shares are not counted.
+N057 · Limited means from two to two hundred members, and employees who hold shares are not counted in that limit.
 
 > 1 C: "PRIVATE: 2 to 200 members, EMPLOYEE members not counted"
 
-N058 · Every company that is not private is public. As simple as that.
+N058 · And its name ends with the words Private Limited.
+
+> 1 C: "name ends: PRIVATE LIMITED"
+
+N059 · Every company that is not private is public. As simple as that.
 
 > 1 C: "PUBLIC = a company that is NOT private"
 
-N059 · It needs at least seven members, and there is no highest number.
+N060 · It needs at least seven members, and there is no highest number.
 
 > 1 C: "PUBLIC: at least 7, no maximum"
 
-N060 · But if a private company is the subsidiary of a public one, it counts as public as well.
+N061 · But if a private company is the subsidiary of a public one, it counts as public as well.
 
 > 1 C: "subsidiary of a PUBLIC company → treated as PUBLIC"
 
-N061 · And since twenty thirteen one person alone can have a company. One person company, O-P-C. It is a kind of private company.
+N062 · And since twenty thirteen one person alone can have a company. One person company, O-P-C. It is a kind of private company.
 
 > 1 C: "ONE PERSON COMPANY (OPC): 1 member, a kind of PRIVATE company"
 
-N062 · But who takes over, when this one person dies? That is why a second name must be written down from the beginning. The nominee, who has agreed in writing.
+N063 · But who takes over, when this one person dies? That is why a second name must be written down from the beginning. The nominee, who has agreed in writing.
 
 > 1 C: "+ 1 NOMINEE, with written consent, named in the MEMORANDUM"
 
-N063 · Outside those four ways, remember two extra special types. A company that serves a good purpose and shares out no profit is a section eight company. And one that sleeps, made for a future project, or doing no business for two years, is a dormant company.
+N064 · Outside those four ways, remember two extra special types. A company set up for a charitable or non-profit purpose that distributes no profit is a section eight company. And an inactive company, made for a future project or doing no business for two years, is a dormant company.
 
 > 1 C: "SECTION 8: not for profit · DORMANT: future project, or no business for 2 years"
 
-N064 · Can you sell your shares in a private company freely to anybody?
+N065 · Can you sell your shares in a private company freely to anybody?
 
 > 1 C: "PRIVATE company: shares freely transferable?" · H: 7 s
 
-N065 · No.
+N066 · No.
 
 > 1 C: "NO: RESTRICTED"
 
 ## Pulpally, Kabani Commercial Bank
 
-N066 · Now let us test you with pepper farmers. At Kabani Commercial Bank in Pulpally, Mariyam has four applications, and Biju must say what they are.
+N067 · Now let us test you with pepper farmers. At Kabani Commercial Bank in Pulpally, Mariyam has four applications, and Biju must say what they are.
 
 > 1 C: "Kabani Commercial Bank, Pulpally"
 
-N067 · A widow alone has a company, and her sister stands in the papers as nominee.
+N068 · A widow alone has a company, and her sister stands in the papers as nominee.
 
 > 1 C: "1 member + 1 nominee"
 
-N068 · What is it?
+N069 · What is it?
 
 > 1 C: "What is it?" · H: 7 s
 
-N069 · A one person company.
+N070 · A one person company.
 
 > 1 C: "ONE PERSON COMPANY"
 
-N070 · Four brothers share the profit of a rice mill. Nothing is registered, and one of them has run away with the cash. Whom can the bank ask for the whole debt?
+N071 · Four brothers share the profit of a rice mill. Nothing is registered, and one of them has run away with the cash. Whom can the bank ask for the whole debt?
 
 > 1 C: "4 partners, one ran away: who owes the bank?" · H: 9 s
 
-N071 · Each of the other three, for all of it.
+N072 · Each of the other three, for all of it.
 
 > 1 C: "each partner, JOINTLY AND SEVERALLY"
 
-N072 · A power company, fifty-four per cent held by the State, registered under the Companies Act.
+N073 · A power company, fifty-four per cent held by the State, registered under the Companies Act.
 
 > 1 C: "54% held by the State, registered under the Companies Act"
 
-N073 · Statutory or government company?
+N074 · Statutory or government company?
 
 > 1 C: "STATUTORY or GOVERNMENT company?" · H: 8 s
 
-N074 · A government company.
+N075 · A government company.
 
 > 1 C: "GOVERNMENT COMPANY"
 
-N075 · Biju writes, a partnership firm can have ten partners at most. What does Mariyam correct?
+N076 · Biju writes, a partnership firm can have ten partners at most. What does Mariyam correct?
 
 > 1 C: ""Partnership: maximum 10": right?" · H: 7 s
 
-N076 · Fifty.
+N077 · Fifty.
 
 > 1 C: "50"
 
 ## Five questions, the way the paper asks them
 
-N077 · Arul turns the glasses up again and pours. First. What do you call a company that is made by a special act?
+N078 · Arul turns the glasses up again and pours. First. What do you call a company that is made by a special act?
 
 > 1 C: "1. Made by a SPECIAL ACT: which company?" · H: 6 s
 
-N078 · Statutory.
+N079 · Statutory.
 
 > 1 C: "STATUTORY"
 
-N079 · Second. What is a company, in the eyes of the law?
+N080 · Second. What is a company, in the eyes of the law?
 
 > 1 C: "2. A company as a PERSON is?" · H: 7 s
 
-N080 · An artificial legal person.
+N081 · An artificial legal person.
 
 > 1 C: "ARTIFICIAL LEGAL PERSON"
 
-N081 · Third. The liability of a partner in an ordinary firm?
+N082 · Third. The liability of a partner in an ordinary firm?
 
 > 1 C: "3. PARTNER's liability in a firm?" · H: 6 s
 
-N082 · Unlimited.
+N083 · Unlimited.
 
 > 1 C: "UNLIMITED"
 
-N083 · Fourth. A company holds sixty per cent of the votes in another. What is the other one?
+N084 · Fourth. A company holds sixty per cent of the votes in another. What is the other one?
 
 > 1 C: "4. 60% of its votes held by another company: it is a?" · H: 7 s
 
-N084 · A subsidiary.
+N085 · A subsidiary.
 
 > 1 C: "SUBSIDIARY"
 
-N085 · Fifth. Which kind of company needs no yearly audit?
+N086 · Fifth. Which kind of company needs no yearly audit?
 
 > 1 C: "5. Which COMPANY needs no audit?" · H: 7 s
 
-N086 · None. Every company needs it.
+N087 · None. Every company needs it.
 
 > 1 C: "NONE"
 
 ## From memory
 
-N087 · Drink, and look at the four glasses. In which two do you risk your house?
+N088 · Drink, and look at the four glasses. In which two do you risk your house?
 
 > 1 M: ALONE, PARTNERSHIP (2 to 50, 1932, no entity, UNLIMITED) ↔ LLP (2008), COMPANY (2013): own person, LIMITED, lives on → by birth: CHARTERED · STATUTORY · REGISTERED → by liability: shares · guarantee · unlimited → by control: HOLDING / SUBSIDIARY > 50%, GOVERNMENT 51% → by members: PUBLIC · PRIVATE · OPC + nominee · H: 11 s
 
-N088 · Alone, and in a partnership.
+N089 · Alone, and in a partnership.
 
 > 1 C: "ALONE · PARTNERSHIP"
 
-N089 · Name the three ways a company can be born.
+N090 · Name the three ways a company can be born.
 
 > 1 C: "Three ways of INCORPORATION?" · H: 8 s
 
-N090 · By charter, by a special act, by registration.
+N091 · By charter, by a special act, by registration.
 
 > 1 C: "CHARTERED · STATUTORY · REGISTERED"
 
-N091 · Marimuthu bangs the table. A private company, then. How many must we be? How many directors? And how much money must be in it on the first day?
+N092 · Marimuthu bangs the table. A private company, then. How many must we be? How many directors? And how much money must be in it on the first day?
 
 > 1 C: "How many MEMBERS? DIRECTORS? how much CAPITAL?"
 
-N092 · Three numbers, says Arul, and each has a trap in it.
+N093 · Three numbers, says Arul, and each has a trap in it.
 
 > 1 C: "three numbers, three traps"
 
-N093 · Take the wet glasses off my papers, please.
+N094 · Take the wet glasses off my papers, please.
 
 > 1 C: "Private company: how many, at least?"

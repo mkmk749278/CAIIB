@@ -142,7 +142,7 @@ N031 · No.
 
 ## Three rules of the trade
 
-N032 · Before you calculate anything, three rules. The first one your grandmother knew. A rupee today is worth more than a rupee next year.
+N032 · Before Sankari calculates whether the machine is worth it, she needs three basic rules of finance. The first one your grandmother knew: a rupee today is worth more than a rupee next year.
 
 > 1 C: "rule 1: TIME VALUE OF MONEY"
 
@@ -330,7 +330,7 @@ N076 · Right. Five times zero point eight is four, plus six.
 
 ## Five questions, the way the paper asks them
 
-N077 · Sankari has folded the letter very small. First. Which four decisions does financial management take?
+N077 · Sankari has folded the letter very small, so let us do five quick questions. First. Which four decisions does financial management take?
 
 > 1 C: "1. The FOUR decisions?" · H: 9 s
 

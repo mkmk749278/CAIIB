@@ -54,7 +54,7 @@ N010 · The price of its underlying.
 
 ## What is it good for?
 
-N011 · First, it moves a risk from one who fears it to one who is ready to carry it. This is hedging.
+N011 · Now, why do people use derivatives? First, they move risk from someone who wants to avoid it to someone willing to carry it. This is hedging.
 
 > 1 C: "1. RISK TRANSFER = HEDGING"
 
@@ -258,7 +258,7 @@ N059 · The forward is settled once, at the end. The future every evening.
 
 > 1 C: "settled at MATURITY | settled DAILY"
 
-N060 · With a forward, the other one can fail. With a future, the clearing house stands in between.
+N060 · With a forward, the other party can default. With a future, the clearing house stands in between.
 
 > 1 C: "high COUNTERPARTY RISK | CLEARING HOUSE, very low"
 
@@ -292,7 +292,7 @@ N067 · Eight lakh thirty thousand. He is bound.
 
 ## What must a future cost?
 
-N068 · How much may a future on gold cost? Think as a trader. You could also buy the gold today and keep it until March.
+N068 · Now let us see how a future is priced. How much should a future on gold cost? Think as a trader: you could also buy the gold today and hold it until March.
 
 > 1 C: "buy TODAY and KEEP it?"
 
@@ -308,7 +308,7 @@ N071 · This is the cost of carry. The future costs the spot price, plus what it
 
 > 1 C: "COST OF CARRY: FUTURE = SPOT + CARRYING COST − INCOME"
 
-N072 · Spot a hundred rupees, interest for the time two, store one, no income. A hundred and three.
+N072 · Suppose the spot price is a hundred rupees, interest for that period is two rupees, storage costs one rupee, and there is no income. That gives a hundred and three rupees.
 
 > 1 C: "100 + 2 + 1 − 0 = Rs 103"
 
@@ -418,7 +418,7 @@ N097 · Think of the tea stall in May.
 
 > 1 M: DERIVATIVE: value from the UNDERLYING, RBI Act 45U → HEDGER gives risk away · SPECULATOR takes it · ARBITRAGEUR two prices → FORWARD: OTC, tailor-made, at the end · FUTURE: exchange, standard, daily, margin → PRICE = SPOT + carrying cost − income
 
-N098 · Forward or future. Name the four differences once.
+N098 · Forward versus future. Can you recall the four main differences?
 
 > 1 C: "FORWARD or FUTURE: 4 differences = ?" · H: 16 s
 
