@@ -25,7 +25,7 @@ In the first, people were glad if there was any bank at all. That is the product
 In the second, the bank made the passbook more beautiful. That is the product orientation. || 2. PRODUCT: better features
 In the third, it went from door to door. That is the selling orientation. || 3. SELLING: push it
 In the fourth, it asked, what do you need? That is the marketing orientation. || 4. MARKETING: what is needed?
-And in the fifth, it thinks of the customer's whole life, and of the town in which he lives. That is the relationship, or societal, orientation. || 5. RELATIONSHIP, SOCIETAL: long term, ethical
+And in the fifth, it thinks of the customer's whole life, and of the society he lives in. That is the relationship, or societal, orientation. || 5. RELATIONSHIP, SOCIETAL: long term, ethical
 A bank writes on its wall, ask us what you need. Which of the five orientations is that? || "Ask us what you need" → which age? || 6
 The fourth, marketing. || Marketing
 ## Three legs
@@ -51,7 +51,7 @@ And the fourth is control. Has it worked? || 4. CONTROL
 Analysis, planning, implementation, control. || Look · plan · do · check
 In the analysis you need a tool with four boxes. Two of them look inside the bank, strengths and weaknesses. || Inside: STRENGTHS · WEAKNESSES
 And two look outside, opportunities and threats. || Outside: OPPORTUNITIES · THREATS
-The four first letters make its name, SWOT. || SWOT analysis: part of ANALYSIS
+The first letters of those four words make its name, SWOT. || SWOT analysis: part of ANALYSIS
 A new college is being built next door. In which box does Chethan write that? || New college next door → which box? || 5
 In opportunities. || Opportunity
 ## For whom?

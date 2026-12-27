@@ -1,6 +1,6 @@
 # A05 · "When One Giant Loan Spoils the Average: Median, Quartiles, and Mode" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A05_r1.md`), corrected by Claude; every sum checked · blind listening r1 7/7/8/7, every point fixed, r2 asked · second listen before recording, 27 Dec 2026, r9: 7 / 8.5 / 9 / 8.5, mended, heard again · 27 Dec 2026, r10: 7 / 9 / 9 / 8, mended, heard again
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A05_r1.md`), corrected by Claude; every sum checked · blind listening r1 7/7/8/7, every point fixed, r2 asked · second listen before recording, 27 Dec 2026, r9: 7 / 8.5 / 9 / 8.5, mended, heard again · 27 Dec 2026, r10: 7 / 9 / 9 / 8, mended, heard again · second listen before recording, 27 Dec 2026, r11: 8 / 9 / 9 / 8, mended
 - Syllabus: A3.5, A3.6. Facts with opened sources: `gemini_ABM_SCRIPT_A05_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Chambal Bank, Kota: Sangeeta, Pankaj, Manish.
@@ -30,7 +30,7 @@ N005 · Remember that single corporate trust account in our very first class tha
 
 > 5 G: Link arrow from ₹4 crore bungalow loan to the inflated ₹56L mean
 
-N006 · By the end of this class, you will be able to find the typical value of any raw or grouped banking table using the median, the quartiles, and the mode, even when one frequency is missing from the table, and estimate a missing average from the other two.
+N006 · By the end of this class, you will be able to find the median, the quartiles and the mode of any raw or grouped banking table, even when one frequency is missing. You will also estimate a missing average from the other two.
 
 > 6 M: Lesson compass — "Median · Quartiles · Mode · Missing Frequency · Empirical Estimate"
 
@@ -86,7 +86,7 @@ N018 · Never pick the middle number before sorting: exam papers print the figur
 
 N019 · Let us check that right now with four unsorted loan amounts in lakh rupees: thirty-two, fourteen, twenty-six, and twenty. What is the median?
 
-> 19 B: "Unsorted: 32, 14, 26, 20 → Find Median" · H: 12 s
+> 19 B: "Unsorted: 32, 14, 26, 20 → Find Median" · H: 16 s
 
 N020 · Sort them first — fourteen, twenty, twenty-six, thirty-two; average the two middle figures twenty and twenty-six to get twenty-three lakh rupees. Keep this line in mind: sort first, cut the centre, ignore the giant at the gate.
 
@@ -255,11 +255,11 @@ N056 · Notice how the neighbour after the peak is twenty while the neighbour be
 
 > 56 G: Pull arrow from midpoint 25 slightly right toward heavier f2 = 20 bar
 
-N057 · The grouped mode formula captures that pull: lower boundary of the modal class, plus the fraction f-one minus f-zero, divided by two times f-one minus f-zero minus f-two, multiplied by the class width.
+N057 · The grouped mode formula captures that pull: start at the lower boundary of the modal class, and add a fraction of the class width. On top of the fraction stands f-one minus f-zero. At the bottom stands two times f-one, minus f-zero, minus f-two.
 
 > 57 C: "Mode = L + [(f1 − f0) ÷ (2f1 − f0 − f2)] × h"
 
-N058 · Two quiet textbook conditions belong right beside this formula: the class intervals must be of equal width and written in exclusive form — and just like the median, the mode ignores extreme outliers and can still be found even when the first or last bracket is open-ended.
+N058 · Keep two quiet textbook rules beside this formula. The class intervals must have equal width, and they must be in exclusive form. And just like the median, the mode ignores extreme outliers, and it still works when the first or last bracket is open-ended.
 
 > 58 N: "Grouped mode needs equal, exclusive classes · Unaffected by outliers or open-ended ends"
 
@@ -295,7 +295,7 @@ N066 · That means our fraction equals zero point six. On top we have f-one minu
 
 > 66 B: "(f1 − 12) ÷ (2f1 − 28) = 0.6"
 
-N067 · Now write a short equation. On the left, f-one minus twelve. On the right, zero point six times the bracket, two f-one minus twenty-eight. Then open the bracket: zero point six times two f-one is one point two f-one, and zero point six times twenty-eight is sixteen point eight, giving one point two f-one minus sixteen point eight.
+N067 · Take your pen for one short equation. On the left, f-one minus twelve. On the right, zero point six times the bracket, two f-one minus twenty-eight. Then open the bracket: zero point six times two f-one is one point two f-one, and zero point six times twenty-eight is sixteen point eight, giving one point two f-one minus sixteen point eight.
 
 > 67 B: "f1 − 12 = 1.2 f1 − 16.8"
 
@@ -427,7 +427,7 @@ N098 · Question four: Manish pulls a separate moderately skewed retail desk in 
 
 > 98 B: "Q4: Mean = 32L · Median = 29L → Estimate Mode" · H: 15 s
 
-N099 · Mode equals three times twenty-nine minus two times thirty-two: eighty-seven minus sixty-four gives twenty-three lakh rupees. Watch out for thirty-eight lakh, which happens if you accidentally swap mean and median, or minus thirty-eight lakh if you swap the weights into two median minus three mean.
+N099 · Mode equals three times twenty-nine minus two times thirty-two: eighty-seven minus sixty-four gives twenty-three lakh rupees. Watch out for two traps. Swap mean and median, and you get thirty-eight lakh. Swap the weights into two median minus three mean, and you get minus thirty-eight lakh.
 
 > 99 C: "Q4 Ans: 3(29) − 2(32) = 87 − 64 = ₹23L"
 

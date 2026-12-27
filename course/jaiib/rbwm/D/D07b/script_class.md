@@ -18,11 +18,11 @@ N002 · What can you deduct in the old regime, and is there a list? That was the
 
 > 1 C: "Homework: what may one take off in the old regime?"
 
-N003 · There is a clear list, and each deduction carries two section numbers, one from the old Income Tax Act and one from the new Act.
+N003 · There is a clear list, and each deduction carries two section numbers, one from the old Income Tax Act and one from the new Act. The Act is the law book.
 
 > 1 C: "Yes: each with an OLD and a NEW section number"
 
-N004 · But all of it is only for the old tax regime. Please do not forget this for a moment.
+N004 · A regime is something else. It is the way of paying tax that you choose, old or new, and the new Act still has both. All of this list is only for the old regime. Please do not forget this for a moment.
 
 > 1 C: "ALL of this: OLD REGIME only"
 
@@ -72,7 +72,7 @@ N015 · No. It is inside the same one and a half lakh.
 
 > 1 C: "No: within Rs 1.5 lakh"
 
-N016 · One more point about the unit-linked plan. The money at maturity is tax-free only if the yearly premium is not more than two and a half lakh.
+N016 · One more point about the unit-linked plan. You may pay a higher premium than you can deduct. But the money you get at the end, at maturity, is tax-free only if the yearly premium is not more than two and a half lakh.
 
 > 1 C: "ULIP maturity tax-free only if yearly premium ≤ Rs 2.5 LAKH (from February 2021)"
 
@@ -168,11 +168,11 @@ N037 · Seventy thousand.
 
 ## Interest from the bank
 
-N038 · And the last deductions are for the interest that people earn on a bank account.
+N038 · The last two deductions on the list are for the interest that you earn in your bank.
 
 > 1 C: "Bank interest"
 
-N039 · Section eighty T-T-A is for the interest on a savings account. You can deduct up to ten thousand rupees.
+N039 · Section eighty T-T-A is for people below sixty, and for the interest on a savings account. They can deduct up to ten thousand rupees.
 
 > 1 C: "OLD 80TTA: SAVINGS account interest: Rs 10,000"
 
@@ -202,19 +202,19 @@ N045 · Nothing. Below sixty, only the interest from a savings account counts.
 
 ## When somebody dies
 
-N046 · The receipts are sorted. Only one paper is left, the deed of the house. Vanajakshi asks in a low voice, and when I die, will my daughter pay tax on this house?
+N046 · That was the list, and the receipts are sorted. Only one paper is left, the deed of the house, and it brings a new question. Vanajakshi asks in a low voice, and when I die, will my daughter pay tax on this house?
 
 > 1 C: "Tax and the will"
 
-N047 · When a house passes to somebody by a will or as a gift, there is no capital gains tax on that day. Nothing was sold.
+N047 · When a house passes to somebody by a will or as a gift, there is no capital gains tax on that day. That is the tax on the profit from a sale, and nothing was sold.
 
 > 1 C: "Property passing by WILL or GIFT: NO capital gains tax then"
 
-N048 · Only if Shalini sells it later, the gain is taxed. And when calculating that gain, the years her mother owned the house are counted as well.
+N048 · Only if Shalini sells it later, the gain is taxed. And when calculating that gain, the years her mother owned the house are counted as well, because the tax depends on how long a house was owned.
 
 > 1 C: "On later sale: the previous owner's YEARS are added"
 
-N049 · A will can also take care of somebody who cannot take care of himself. A father who worries about a disabled son can create a trust in his will, only for him.
+N049 · A will can also take care of somebody who cannot take care of himself. A father worries about a disabled son. In his will he can create a trust, only for him. In a trust, somebody looks after the money for another person.
 
 > 1 C: "TRUST made by WILL, only for a DEPENDENT relative"
 
