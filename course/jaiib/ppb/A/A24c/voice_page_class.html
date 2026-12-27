@@ -1,0 +1,150 @@
+<title>A24c Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A24c voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/A/A24c/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + One chair higher + Up to the Commission + Who sits up there? + His own pocket + Stronger than the old secrets + Medak, Manjeera Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N069)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N069", "text": "Seven weeks have gone, and nothing. No letter, no road. Ningappa sits on the bench in Hosapete and looks at his hands, and Mahantesh is so angry that he cannot sit. You know what this silence means. It is a no. And you had two questions for today. Whom does he tell? And does the officer feel it in his own pocket? He does feel it. Two hundred and fifty rupees for every day. But before that there are two steps, and they must come in the right order. Mahantesh wants to go to Delhi at once. No. The first step is in the same office. There sits somebody who is senior to the officer. On the notice board he is called the First Appellate Authority. Ningappa writes to him. For that he has thirty days. The First Appellate Authority must also decide within thirty days. If he needs more, he can take up to forty-five. But then he must write down why. Forty-five altogether. Not thirty and then forty-five. That is a trap. In the meeting the officer says, let the farmer prove that I had to give him the paper. Is that right? No. The one who says no must prove that his no was right. If the higher officer also says no, or if he says nothing, then the big door opens. The Information Commission. In matters of the Centre it is the Central one, CIC. In matters of a State the State Commission. Our bank belongs to the Centre, but the road to the State. How long does he have for this? Ninety days. The second step is longer, because people must travel and think. Thirty for the first, ninety for the second. If he comes too late with a good reason, they may still hear him. Ningappa's thirty days for the answer ended on the first of May. Until when can he write to the higher officer? And suppose that this one says no on the tenth of June, and the letter arrives that day. Until when can he go to the Commission? Until the thirty-first of May. And until the eighth of September. What this Commission says must be done. It is not advice. It can order that the paper is given. It can order that he gets compensation for his loss. The office pays that, not the officer. And one can complain to it directly, if there is no officer at all, or if they do not even take the letter, or want a crazy fee. Then it can call people like a civil court, and hear them on oath. Who are these people? At the head of the Central Commission is the Chief Information Commissioner, and beside him there are at most ten others. The President appoints them. But he does not search for them himself. Three people propose them. The Prime Minister, he is in the chair. The leader of the opposition in the Lok Sabha. And one minister whom the Prime Minister chooses. Listen to a wrong answer. The Prime Minister, the leader of the opposition, and the Chief Justice of India. Who does not belong there? The Chief Justice. He has no seat in it. In a State you only change the names. The Governor appoints. The Chief Minister is in the chair, with the opposition leader and one of his ministers. And for how long do they sit there? In old books five years. An amendment of twenty nineteen gave this to the government in Delhi, and it made a rule. Three years. The Central Government decides that also for the States. And at sixty-five everybody must retire. The chief in Delhi gets two and a half lakh rupees in a month. The others get two lakh and twenty-five thousand, and so does the chief in a State. And how can such a Commissioner be removed? Only the President can, and only after the Supreme Court has looked into it. In a State the Governor does it, but it is again the Supreme Court that looks. Not the High Court, and that is so even for a Commissioner of a State. Now let us look at the officer who neglected the request. When does he pay a penalty? If he refused to accept the application, or delayed it without a valid reason. Or if he lied. Or if he burnt the paper so that nobody finds it. It is two hundred and fifty rupees for each day. But there is a ceiling, twenty-five thousand. And it is his own money, not that of the office. First they must hear him, of course. Two officers were late without any reason. One of them forty days, the other one a hundred and thirty. What does each of them pay? Ten thousand the first one. And the second one twenty-five thousand, because there the ceiling is. A hundred days, that is a good number to keep. After the hundredth day the penalty does not grow any more. And if he does it again and again? Then the Commission writes to his chief, please punish him. It cannot dismiss him itself. But whoever gave a paper honestly, and it was a mistake, need not be afraid. For what is done in good faith nobody can take him to court. There is an old law from the time of the British, the Official Secrets Act. An officer says, I would like to, but that law forbids it. Which one is stronger? This one. If the two disagree, the Right to Information wins. And against an order under this Act you cannot go to the civil court in your town. You must take the way of the two appeals. Now you open the letters. We go to Medak, under the big church. At Manjeera Commercial Bank Haritha opens the letters about appeals. Yadagiri got a no from the information officer yesterday, and he writes to the Central Commission today. Is this the right way? No. First to the higher officer in the bank. Shabana had the answer of the higher officer sixty days ago. Is she too late for the second appeal? No, she has ninety days. Mr Rao was the officer. He was twelve days late, and he had no reason. What does he pay? Three thousand rupees. And he says, the bank will pay that for me. Will it? No, dear Mr Rao. It is yours. Now five quick exam questions on this Act. One. Within how many days must a second appeal be made? Ninety. Two. Who appoints the Chief Information Commissioner? The President. Three. What is the highest penalty for an officer? A: ten thousand. B: twenty-five thousand. C: fifty thousand. B. Four. How long is the term of a commissioner now? Three years. Five. Who must prove that a refusal was right? The information officer. Mahantesh has sat down at last. And you, tell me four things. One. Who sits in the committee that proposes the commissioners in Delhi? The Prime Minister, the opposition leader of the Lok Sabha, and one minister. Second. How much time has the higher officer, with all his reasons? Forty-five days in all. Third. After how many days does the penalty stop growing? After a hundred. And the last. Which old law must give way? The Official Secrets Act. Then a boy runs in with an envelope. Eleven pages, and on the last one a signature under a road that nobody has built. Ningappa reads it slowly to the end. First I ask the officer. Then his chief, in thirty days. Then the Commission, in ninety. And who was silent pays two hundred and fifty for each day, up to twenty-five thousand. We have walked a long way together since Keerthana's first Monday. In the next class we go back through all of it, from the first deposit to this road. Before that, a small task. What is a bank? Try to say it in one sentence, before you sleep. In the evening the phone rings. It is Ningappa. There is a yellow machine in our field, he shouts, and it is making a road."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

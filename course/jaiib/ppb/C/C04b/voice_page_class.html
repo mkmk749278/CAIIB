@@ -1,0 +1,150 @@
+<title>C04b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C04b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/C/C04b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Five of his own + What does not count + The empty machine + What else can it do? + No paper, no card + What the banks pay each other + Mahidpur, Shipra Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N077)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N077", "text": "A bus driver called Murugesh stands before our counter, and he has a small paper in his fist. You may read it. Twenty-three rupees and tax. For what, he asks, for my own money? He was the man of last night, five hundred rupees, the sixth time in one month. You were asked what the machine wanted from him. It asked if he agrees to a charge. Let us count with him, because it is his right to know how it is counted. At our own bank's ATMs he gets five free transactions each month without a charge. And here he made his first mistake. He thought that only taking money counts. But he looked at his balance twice. That counts too. At the machine of another bank it depends on the city. In a metro, three turns. In all other places, five. Why fewer in the metro? Because there is one of our own around the next corner. And he may not add them. If he uses the machines of other banks in Bengaluru and in Hosapete in the same month, it is not three plus five. Five is the end, both together. And from the machine of another bank he can take at most ten thousand rupees at one time. After the free turns the bank may take up to twenty-three rupees and the tax. In old papers it is twenty-one. In one month Murugesh used other banks' ATMs four times in Chennai, and never anywhere else. For how many transactions may he be charged? For one. Three were free. Then Murugesh says, but one time it gave me nothing. It said, no cash. Has that been counted? It must not. If the machine is empty, or the line is dead, that is our fault, and not a turn. The same if he types the wrong PIN. It does not count as a transaction and costs nothing. Our manager Gowri looks again. Of his six turns, one had failed. So he had only five, and he gets his twenty-three rupees back. You see, says Murugesh, it is always good to complain. A woman typed a wrong PIN, then the right one, and drew money. How many turns is that? One. While they are speaking, Annappa comes in. The note from under his chair is in his hand. The machine has been empty since seven in the morning. Gowri turns pale. For RBI counts the hours. If one machine is without cash for more than ten hours in a month, all together, the bank pays. Ten thousand rupees, for each machine. Flat, whether it was eleven hours or forty. And for a White Label ATM on the highway? Its company has no cash of its own, a bank brings it. So the bank that brings the cash pays, and may ask the company for it. Each month the bank sends RBI a list with the hours. Two machines of one bank. One was empty for nine hours in June. The other one for fourteen. How much does the bank pay? Ten thousand rupees, only for the second one. Murugesh waits for the van with the cash, and he plays on the screen. What are all these buttons for? He knows only one. You can order a cheque book there. Pay the electricity bill. Send money. Pay an insurance premium. Even open a fixed deposit. Some machines sell tickets, or give out more than one currency. And for us it is a small shop window. It shows what the bank sells. What it cannot do is to judge if you are good for a loan. It cannot give you a new overdraft limit. For that somebody must look at your papers. Some things you can do even at the machine of another bank. The National Financial Switch carries them. You bring cash to another bank's machine, and it lands in your account. That is interoperable cash deposit. You send money from card to card. You link your Aadhaar number. You ask for a statement. But you cannot get a PAN card from an ATM. In the paper they like to hide that among the others. Bill, cheque book, new overdraft. Which one does the machine not do? The new overdraft. Murugesh's wife has a new card, but no secret number. In earlier times it came by post, on paper, and the paper got lost. Today she makes it herself, at the machine or on the telephone, with a code on her mobile. That is a Green PIN. Green, because no paper is needed. And she can even leave the card at home. She presses UPI on the screen, and a square pattern appears, a QR code. She scans it with her phone, types her UPI PIN, and the money comes. This is interoperable cardless cash withdrawal. It works at the machines of all banks that take part, and no thief can copy a card that is not there. The limits are the same as with a card. A man has left his card at home, but he has his phone. How does he get his cash at a machine? He scans the code on the screen with his UPI app. One last question, from Thimmaiah. If a customer of ours goes to another bank's machine, why do they give him money at all? Because we pay for it. His bank pays the owner of the machine a small sum. This is called interchange. Today it is nineteen rupees for a financial transaction like drawing cash, and seven rupees for a non-financial one like checking the balance. In older papers it is seventeen and six. RBI does not fix it any more. The network does. Murugesh's bank pays seven rupees to another bank. What had he done at the machine? He had only looked at his balance. In another town another customer stands there with such a slip in the hand. In Mahidpur, Vinita at Shipra Commercial Bank must explain it. Heena lives in this small town. This month she used other banks' ATMs five times. Must she pay for the fifth? No. In a non-metro place five are free. Mukesh wants to draw fifteen thousand in one go at another bank's machine. What happens? It refuses. Ten thousand is the most at one time. The machine at the bus stand was empty on Sunday for twelve hours. Vinita says, it was a holiday. Does that help? No. The hours count, the penalty is ten thousand rupees. Heena asks the machine for a loan for her shop. Which button is for that? None. Five from the paper. One. How many free transactions does a savings customer get at his own bank's ATMs? Five. Two. And at other banks' machines in a metro? Three. Three. The highest charge after that, without tax? Twenty-three rupees. Four. After how many hours without cash in a month does the penalty come? After more than ten. Five. What is a PIN called that one makes without paper? A Green PIN. The van with the cash has come, and three things. One. What is never counted as a turn? What failed through our fault, or through a wrong PIN. Second. What does an empty machine cost, and for how long must it have been empty? Ten thousand rupees, after more than ten hours in a month. And the last. Who gets the interchange? The owner of the machine. Murugesh has it straight now. Five times at home, five times at the others, but in the big city only three. Looking also counts. If it gives me nothing, it counts nothing. And if I forget my card, I take my phone. He says it aloud, like the stops of his bus. But he has a bag with him, with the fares of the whole day. Coins, tens, twenties. Can he put them into a machine too? Annappa turns his note around and writes on the back: full. He puts it under the chair again."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

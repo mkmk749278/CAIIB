@@ -3,8 +3,8 @@
 Read this first, then `research/jaiib/STATUS.md` (long history), `tasks/SCRIPT_RULES.md`, `tasks/BEFORE_AFTER.md`, PLAYBOOK §4c. The truth about a class is the Status line of its `script_class.md`.
 
 ## Where we are
-- **PPB: all 147 locked (27 Dec, 9:00 AM IST).** All past questions read, nothing missing. Next: voice pages, then the owner records.
-- **RBWM: every class is written, every past question read, 89 of 107 locked (27 Dec, 9:00 AM IST).** 17 more need one good listen from a Gemini other than Gemini 2 (D01b was heard twice by Gemini 2: r5a is for another one), B13 needs two; `go.sh` prints the list.
+- **PPB: all 147 locked (27 Dec, 9:00 AM IST).** All past questions read, nothing missing. Voice page (private): https://claude.ai/artifact/1N72bP3gUoF5EuGi2cbiud (rebuild: PLAYBOOK §9, "voice page"). Next: the owner records into Drive `JAIIB/PPB/<ID>/voice/part_N.mp3`.
+- **RBWM: every class is written, every past question read, 91 of 107 locked (27 Dec, 9:00 AM IST).** 15 more need one good listen from a Gemini other than Gemini 2 (D01b was heard twice by Gemini 2: r5a is for another one), B13 needs two; `go.sh` prints the list.
 - Eight locked classes (B03, B06, B08, B09b, B09c, B18, B18c, C02b) were locked by the rule, and got the last light edits of the listeners afterwards, so their first listen now stands at 0.93 to 0.94. A third listen is good to have when the Geminis are free, not needed before recording.
 - **IE & IFS and AFM: no scripts yet.** Waiting for reading jobs: IE & IFS caption batches 22 and 24, AFM batches 6 to 28 (Drive `_gemini/paused_jaiib/`, state `wait` in `tasks/queue/queue.tsv`). They hold recalled questions, so they go through Drive only. They stay parked until the listening is done. Then: `make_new.py`, close the bank, plans, scripts.
 

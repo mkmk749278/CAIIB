@@ -1,6 +1,6 @@
 # C08 · "The Ratios a Banker Looks At" · CLASS EDITION (c1, rewritten for the ear, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c2.1 locked first 23 Dec 2026 · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C08_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8 / 7.5, rewritten in plain words; r2: 8 / 9 / 9 / 9, fixed · second listen before recording, 27 Dec 2026, r8: 7 / 8.5 / 9.5 / 9, mended, heard again
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c2.1 locked first 23 Dec 2026 · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C08_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8 / 7.5, rewritten in plain words; r2: 8 / 9 / 9 / 9, fixed · second listen before recording, 27 Dec 2026, r8: 7 / 8.5 / 9.5 / 9, mended, heard again · second listen before recording, 27 Dec 2026, r9: 9 / 9 / 9 / 9, mended
 - Syllabus: C2.4, C2.5 (ratio analysis, DuPont). Facts with opened sources: `gemini_ABM_SCRIPT_C08_r2_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Sina Commercial Bank, Barshi: Rukmini, Meghana; Siddheshwar Gears.
@@ -437,7 +437,7 @@ N093 · The DSCR. It has only eighty-five paise for every rupee it must pay the 
 
 ## Closing Recall & Homework
 
-N094 · Without your notes now. Which goes out of quick assets, stock or debtors? Is one point three three a law? What do we put on top in the DSCR? And what are the three parts of DuPont?
+N094 · Four quick checks, without your notes. First, which goes out of quick assets, stock or debtors? Second, is one point three three a law? Third, what goes on top in the DSCR? And fourth, what are the three parts of DuPont?
 
 > 1 C: "1. Which goes out of quick assets? · 2. Is 1.33 a law? · 3. DSCR: what is on top? · 4. Three parts of DuPont?" · H: 30 s
 

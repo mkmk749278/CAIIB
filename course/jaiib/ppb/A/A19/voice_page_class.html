@@ -1,0 +1,150 @@
+<title>A19 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A19 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/A/A19/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Who may have a key? + Two keys, one door + If something happens + When a box stays silent + When the tenant dies + A box without steel + Hagaribommanahalli, Hagari Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N072)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N072", "text": "Mind your head. The door is low, the light is yellow, and behind it, in the back of Kadamba Bank in Hosapete, stand two hundred small steel doors. Maruthi, the goldsmith, wants one of them for a chain that belonged to his grandmother. His friend wants us to buy shares for him. You were asked if both are the business of a bank. The steel box is, and today we stay with it. The shares are the next class. First, what do we do for him? We do not take his chain. We do not even want to know what he puts in. We only rent him a small room of steel. So in law we are like the owner of a house, and he is like the tenant. The words for it are lessor and lessee. That is different from the sealed packet which somebody gives us to keep, the safe custody. That one we have taken into our own hands, so there we are the bailee. A tenant signs a contract. So who cannot have a locker? Behind Maruthi stands his son Prajwal, fifteen years old, and he has some old coins. He cannot. You know why, from Meghna: a minor cannot enter into a contract. This exact point has been asked eight times in past exams. And who can? Almost everybody else. One person or two together, a firm, a company, a trust. Also somebody who cannot read. What do we ask Maruthi for? The contract with a stamp on it, and the rent, once a year, before the year begins. Some people pay for one year and are never seen again. So the bank may ask for a fixed deposit at the start. It covers three years of rent, and what it costs to break the door open. But not from him. He has been a good customer for twenty years. From a long-standing customer like him, or from somebody who already has a locker, the bank cannot demand this fixed deposit. Four people want a locker. A trust. A girl of sixteen. A husband and wife together. And a woman who cannot read. Whom do we send home? The girl. Now they go in together, Thimmaiah and Maruthi. The door has two locks. Thimmaiah turns his key first. That is the master key. Then Maruthi turns his own. Then Thimmaiah goes out. He does not look. And before the evening Maruthi gets a message on his phone: your locker was opened today at eleven. Why this message? If it was not he who opened it, he should know it today, and not in five years. A camera looks at the people who go in and out. How long are the pictures kept? You have heard the number in the vault: one hundred and eighty days. And if the branch moves to another street? We cannot simply carry two hundred boxes away. We write to everybody two months before, and we put it into two newspapers. Maruthi scratches his ear. And if one night somebody makes a hole in your wall, he asks? Then the bank pays, but with an upper limit. One hundred times the annual rent. Keep that number, a hundred times. For which cases? Think of everything that a bank should have prevented. A fire, a thief, a robber. A roof that falls down. Our own clerk with a copy of the key. And for which not? Think of everything for which nobody can be blamed. An earthquake, a flood, lightning. These are acts of God. And if he puts a bottle of acid into the box, and it eats the chain? That is his own fault, and his alone. Can he buy insurance for the chain here at the counter? No. We may not sell him one, because then we would have to know what is inside. His rent is ten thousand rupees a year. A clerk steals the chain, and it was worth fifteen lakh. What does the bank pay? Ten lakh. The rent counts, and not the chain. And one that was really asked. A river comes over the town, and the branch stands under water for seven days. The gold in one box is gone. In another town, robbers come through the roof. In which of the two does the bank pay? Only for the robbers. And what if a customer never comes back? There are boxes here that nobody has touched for years. May Gowri open them? Two reasons allow it. The first you know. No rent for three years in a row. The second one surprises. The rent comes punctually every year, but nobody has opened the box for seven years, and nobody can find the man. Three for the rent, seven for the silence. First come the letters and the newspapers. Then the box is drilled open. But not by one person in a quiet hour. An officer of the bank is there, and two independent witnesses, and a camera runs. Look at two boxes. In box seventeen the rent has been missing for two years. In box ninety the rent is always paid, but for eight years nobody has come, and all letters come back. Which one may be opened? Number ninety. For number seventeen it is one year too early. Sushila has listened, and now she asks what her husband did not dare to ask. If something happens to you, how do I get in? If you both hire it, Either or Survivor, it is easy. You bring the death certificate, and you open the box. No court, no lawyer. And if it is his alone, he should name somebody today. Remember Harini and Manoj? For a locker, you can name up to four nominees, but only one after the other, not all at once. And he can cancel the name on any day, or put in another one. When the nominee comes with all papers, we have fifteen days. After that every day costs the bank five thousand rupees. Do not confuse this with a delayed deposit claim, where the bank pays the Bank Rate plus four per cent. A widow brought all papers on the first of March. She got the box on the twenty-sixth. What does the bank owe her? Count only the days after the first fifteen. Fifty thousand rupees. Fifteen days would have ended on the sixteenth, so it was ten days late. Prajwal is still a little offended that he gets no box. Then take this one, says our colleague Keerthana, and shows him her phone. In there are my driving licence and my school certificates. It is called DigiLocker. If a policeman asks for the licence, she shows it on her phone, and it is as valid as the original paper. The bank can also accept it for KYC. May a boy of fifteen have that one? He may. For papers in a phone you do not need a lease. Now the same rules, with other people. In Hagaribommanahalli, at Hagari Commercial Bank, Rekhamma has the master key. Mr and Mrs Srivastava have a locker together, and two sons. We want both sons as nominees, they say, side by side. Is that allowed? Both sons, yes, but not side by side. The elder first, and the younger if the elder is no longer alive. In the monsoon lightning hits the branch, and a box melts. They ask for money. Must the bank pay? No. Lightning is an act of God. Kaleem has had an account here for eighteen years without one mistake. Rekhamma asks him for a fixed deposit, before he gets a locker. May she? No, she may not. He gets his box, and she lets him go first with his key. It will not turn. Why not? Because hers must turn first. Five short ones, as the paper asks them. One. Who cannot hire a locker? A: a trust. B: a minor. C: a firm. B, a minor. Two. Up to what amount does a bank answer, if its own clerk steals from a locker? One hundred times the yearly rent. Three. For which one does it not pay at all? A: fire. B: robbery. C: earthquake. C, the earthquake. Four. The bank and the customer, what are they to each other with a locker? A: debtor and creditor. B: lessor and lessee. B. Five. After how many years of silence may a box be opened, although the rent is paid? Seven. Come out of the yellow light, and tell me four things. One. How many years of rent may the deposit at the start cover? Three, and the cost of breaking it open. Second. Who must be there, when a box is drilled open? An officer, two independent witnesses, and a camera. Third. By when must the message about an opened box go out? Before the end of the same day. And the last. The nominee has waited too long for the box. How much for each day? Five thousand rupees. At home Maruthi says it like this. The room is theirs, and the chain is mine. Their key goes first, and mine second. For thieves they pay up to a hundred rents, and for the lightning nothing. And if I am silent for seven years, they come and look for me. Now to the friend with the shares. Take my sixty lakh, he says, and make more of it. You promise me ten per cent, and I need not think any more. What is wrong with this sentence? Maruthi puts the chain into the box. Sushila takes it out again and hangs it around her neck. For the box, she says, we will find something else."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

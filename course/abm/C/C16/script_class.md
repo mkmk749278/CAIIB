@@ -1,6 +1,6 @@
 # C16 · "Fine Return on Paper, Empty Hand in Year Two: Project Appraisal — DSCR, Payback, NPV, IRR, and Break-Even" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C16_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 8 / 9 / 9, fixed · second listen before recording, 27 Dec 2026, r8: 7 / 8 / 10 / 9, mended, heard again
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C16_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 8 / 9 / 9, fixed · second listen before recording, 27 Dec 2026, r8: 7 / 8 / 10 / 9, mended, heard again · second listen before recording, 27 Dec 2026, r9: 9 / 9 / 9 / 9, mended
 - Syllabus: C4.2 to C4.4 (project appraisal sums). Facts with opened sources: `gemini_ABM_SCRIPT_C16_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Tamiraparani Commercial Bank, Tirunelveli: Murugan, Kayal; Nellai Spice Mills Private Limited, Arumugam.
@@ -265,7 +265,7 @@ N052 · Press divided by one point one zero a third time for Year Three — zero
 
 > 52 N: "÷ 1.10 = 0.7513 (Yr3) → ÷ 1.10 = 0.6830 (Yr4)"
 
-N053 · Now multiply each year's Sarang Pumps inflow on the board by its factor: Year One gives forty-two point seven three lakh, and Year Two gives twenty-five point six two lakh.
+N053 · The inflows of Sarang Pumps are forty-seven, thirty-one, fifty-six and sixty-one lakh. Now multiply each one by the factor of its year. Year One gives forty-two point seven three lakh, and Year Two gives twenty-five point six two lakh.
 
 > 53 N: "PV1: 47 × 0.9091 = ₹42.73L | PV2: 31 × 0.8264 = ₹25.62L"
 
@@ -581,9 +581,9 @@ N120a · One last use of break-even, and a paper had exactly this as a gap to fi
 
 ## Closing Recall and Next Step
 
-N121 · Four things from memory. Where does the interest go in DSCR? Why does the worst year matter more than the average? When do NPV and IRR say yes? And which is better, a lower or a higher break-even point?
+N121 · Four things from memory. First, where does the interest go in DSCR? Second, why does the worst year matter more than the average? Third, when do NPV and IRR say yes? And fourth, which is better, a lower or a higher break-even point?
 
-> 121 N: "Recall 4 core rules from memory · H: 15 s"
+> 121 N: "Recall 4 core rules from memory · H: 24 s"
 
 N122 · Check yourself: interest sits in both numerator and denominator of DSCR; every single year must stay above one; accept when NPV is positive and IRR beats cost of capital; and a lower break-even point is better, because it leaves a wider Margin of Safety.
 

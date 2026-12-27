@@ -1,0 +1,150 @@
+<title>A19b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A19b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/A/A19b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Who may manage it? + The guard of the shares + A company goes to the public + Who gets the shares? + Shikaripura, Kumudvathi Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N070)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N070", "text": "A man in a white suit asks for coffee without sugar, and he gets it with sugar. That is how the morning begins at Kadamba Bank in Hosapete. Sit down beside him, he has a problem that most of us would like to have. Mr Ballal has sold his hotel. Take my sixty lakh, he says, make more of it, and promise me ten per cent. You were asked what is wrong with that. One word is wrong: promise. Somebody takes your money, buys shares and bonds with it in your name, and watches over them. That is portfolio management. The portfolio is simply everything that you own of such papers. How does one put such a basket together? Not by one question, how much do I win? But by three. How much can I win, how much can I lose, and how fast do I get my money back? Nobody can answer these questions by a machine at the door. For rich customers somebody sits down with them, face to face. The bank calls it wealth management. May our branch do it for him? Until March twenty twenty-six a bank could do it in one of its own departments. Now it cannot. A sister company of the bank may do it, and RBI must have said yes. So Gowri writes down an address for Mr Ballal. And what may he expect there? No promise. All the risk is his. If the shares fall, they fall for him. A manager who promises ten per cent breaks the rule. But a good one looks at three things for him: the return, the risk, and the liquidity, that is how fast he can have his money back. Why so strict? If a bank promises, and the market falls, whose money pays for it? That of Akkamma and of Siddappa, who never bought a share. He must also bring time. For less than one year they do not take the money. And until it is invested, it lies somewhere. It may not be used to help the bank with its own work, to lend it on, or to put it into the call market. Mr Ballal has written down four sentences of an adviser in the street. We guarantee nine per cent. You carry the risk. You can come for six months. The money lies for some weeks in the call market. Which one can he believe? Only the second. RBI looks after the bank. But who looks after those who play with shares? Another guard, SEBI, the Securities and Exchange Board of India. SEBI asks two things of a portfolio manager. He must be worth something himself, at least five crore rupees. And he may not take small people. Whoever comes with less than fifty lakh is sent away. Why send them away? Because this is a sport for people who can lose. A bank officer with four lakh should buy a mutual fund. Mr Ballal has sixty. So he qualifies. What does it cost? They may not take a fee in advance, before anything is done. If they buy a mutual fund for him, it must be the direct kind, without a hidden present for them inside. They must write him a report at least every three months. And if he complains, they have twenty-one days. Who comes in? Dr Anupama with forty lakh. A cotton merchant with seventy lakh. And a manager who has three crore of his own and wants to open such a business. Only the merchant. The doctor has too little, and the manager too. Mrs Devanand has heard the word shares, and she puts down her biscuits. I need forty crore for a new factory, she says. I would like to sell shares of my firm to the people. Do you do that? That is another trade, and it has an old name, merchant banking. It has nothing to do with merchants, and little with a bank. When a company sells shares to everybody for the first time, that is an IPO. Somebody must lead her through it. That is the merchant banker. What does he do for her? He writes the big book for the investors, in which all is told, good and bad. It is called the prospectus. He finds the right price. For that he asks the investors, how much would you pay? He writes their answers in a book, and so it is called book building. And he can promise her something, as a business of its own: if nobody wants the shares, we buy them. That is underwriting. Yes, you met underwriting earlier with the biscuits. It did not belong in that basket, but it belongs right here. May he do everything? He may not be the broker on the stock exchange, nor make the market there. And the most important work, to check if all is true, he may not give to somebody else. Here too, SEBI sets the rules. Since January twenty twenty-six, merchant bankers have two categories. Category One may do all, also bring a large company to the big exchange. For that it must be worth fifty crore. Category Two is worth ten crore, and it may do the rest, but not the shares on the main board. In old books there is only one kind for all this, with five crore. And how much underwriting can he promise? There is a limit: twenty times his liquid funds on hand. A merchant banker has eight crore at hand quickly. He has already promised to take shares for one hundred and forty crore. Can he promise thirty more? No. Twenty times eight is one hundred and sixty. He may take twenty more, not thirty. What about our bank? It can do underwriting either through its own department or through a subsidiary company, so the rule here is softer than it is for Mr Ballal's portfolio. Now the people order Mrs Devanand's shares, and there are too many orders. Who gets how many? SEBI has cut the cake before. There are three kinds of buyers. Small people like us. Rich people who buy much. And the big institutions, the funds and insurers. The small ones get at least thirty-five per cent. The rich ones at least fifteen. And the big ones not more than fifty. Together it makes one hundred. For a company that has not made a profit yet, it is turned around. There the big ones must take at least seventy-five, because they understand the danger better. Tunga Biscuits is healthy, and it sells one crore shares. How many of them are kept for small buyers at the least? Thirty-five lakh. Let somebody else decide now. Off to Shikaripura. Kumudvathi Commercial Bank has a new officer, Lokesh, and he has read a book about shares. Dr Zubeida has eighty lakh. Lokesh says, our branch has a small desk for portfolios, give it to me. It is the summer of twenty twenty-six. May the bank do that? No. That desk had to close in March. Only a sister company may do it. He adds, you get eight per cent for sure. May he promise that? No. There is no sure return in a portfolio. Harivardhan makes tractors, and he wants to go to the main board of the stock exchange. A merchant banker of Category Two offers his help. Is he the right one? No. For that it needs Category One. And the merchant banker says, the checking of your books we give to a small office in the next street, they are cheap. Is that allowed? No. That is his core work, and he must do it himself. Five short ones, as the paper asks them. One. Who helps companies to raise money through public issues? A: credit bureaus. B: merchant bankers. B, merchant bankers. Two. What must be looked at in a good portfolio? A: only return. B: return and risk. C: return, risk and liquidity. C, all three. Three. Who gives the licence to a merchant banker? A: RBI. B: SEBI. SEBI. Four. In a book-built issue of a healthy company, how much may the big institutions get at the most? Fifty per cent. Five. How are the services of wealth management mostly given? A: by the machine. B: by telephone. C: face to face. C, face to face. Drink your coffee, and give me four things. One. Who carries the risk in portfolio management? The customer. Second. With how much money must he come at least? Fifty lakh. Third. If shares find no buyer, who takes them, and what is that called? The one who has promised it, by underwriting. And the last. What must a merchant banker of Category One be worth? Fifty crore rupees. Mr Ballal repeats it over his second cup. Nobody may promise me anything. A sister of the bank can do it, for one year at least, from fifty lakh, at my own risk. And for Mrs Devanand there is a man who writes the big book, finds the price, and takes what is left over. Next time nobody wears a white suit. Akkamma's neighbour sells flowers, she is thirty-four, and she has no pension at all. She has twenty rupees in her hand and asks, what can I get for that? Mr Ballal gets a third coffee, and this time it is without sugar. He tastes it, and he puts two spoons in."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

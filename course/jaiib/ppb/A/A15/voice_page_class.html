@@ -1,0 +1,150 @@
+<title>A15 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A15 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/A/A15/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Reading a cheque + If you say no to a good cheque + If you say yes to a false hand + A false name on the back + Somebody has worked on it + Nipani, Hiranyakeshi Commercial Bank + Five questions, the way they come in the paper (N001–N068)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N068", "text": "You may sit on the high chair today. It is the one in the cheque corner of Kadamba Bank in Hosapete, and from there you decide over other people's money, two hundred times a day. The first cheque is the one that Keerthana left for you. The money is there, and so are the two lines. But the signature of Mr Kulkarni looks thinner than last year. Pay it or not? Whatever you do can be wrong. If you pay a false cheque, the bank loses the money. If you refuse a good one, the bank pays for the damage. So what do we look at, and in which order? Begin with the face. What is written there, and what did the writer obviously want? The law calls that the apparent tenor. We do what the paper says, and we do not guess. The date first. A cheque is good for three months. This one is of the first of August. Until when can we pay it? Until the first of November. After that it has grown stale, like bread, and goes back. An old book says six months. The same three months are for a draft and a pay order. And if the date is next Friday? Then it is too early, and you do not pay it today. Now the language. This one is written in Kannada, the next one half in English and half in Hindi. Keerthana hesitates. Both are fine. Hindi, English, or the language of the region, also mixed. The amount. Words and figures should say the same. If they do not, the words win. And now look closely, because here clever people work. On the third cheque the name Ramesh has been scratched out, and somebody has written Suresh over it. Beside it stands a full signature. Is that enough? In your father's time it was. Today a machine reads a picture of the cheque, and it cannot ask anybody. So nothing may be changed on a cheque any more, no name, no amount. Only the date may be corrected. For large cheques we have another pair of eyes. The customer tells us before: I have written a cheque, this number, this name, this amount. If it does not agree, the machine rings a bell. It is called Positive Pay. He may use it from fifty thousand rupees. And from five lakh on, the bank may demand it from him. Three cheques on the high chair. One is of the tenth of January, and today is the twentieth of April. One is in Telugu. On one the amount was corrected and signed. Which one do you pay? The one in Telugu. The first is stale, and the third has been changed. The one in Telugu is all right. So must you pay it? You must. That is the first duty of a bank, and it is in Section thirty-one of the Negotiable Instruments Act. Three things must be so. The money is there. The money is free, that means nobody has a hand on it. And the cheque is written as it should be. When is money there, but not free? You met that with Govindappa. A court order or a tax order lies on it. Or the bank itself holds it for an old loan. Last year a colleague confused two accounts, and he sent a good cheque back. The cheque was for Basavaraj's cotton. The seller laughed at him before the whole market. Who must pay for that? The bank. It must make good to Basavaraj the loss and the damage. And the seller? He stood there without his money. Can he also go against our bank? No. We have a contract with our customer only. This point has come up again and again. Now somebody has died. Mr Rao wrote a cheque on Monday and died on Tuesday, and we know it. We do not pay it any more. He cannot stand behind his signature any more. And the director of a company, who signed on Monday and died on Tuesday? You had that with Srinivas. We pay. The company did not die. Who may complain, and against whom? Our bank wrongly sends back a cheque that Zoya wrote for her landlord. The landlord throws her out. Whom must our bank pay, the landlord or Zoya? Zoya. So back to the thin signature. Suppose you pay, and it was not Mr Kulkarni's. May you take the money out of his account? Think what a cheque is. A customer orders: pay. If he did not sign, there was no order. The paper is nothing. So the bank paid its own money, and not his. It does not help that the forgery was a work of art. And it does not help that you were careful. No Section protects the bank here. A company in Hubballi had this. The accountant stole a leaf from the drawer of his director, signed it himself, and took the money. The bank had to give it back to the company. Is there any way out? One. If the customer knew of it and was silent, or if by his own behaviour he made us believe that all was well. And if two must sign, and only one of the two is false? You answered that at the joint account. All of it is worth nothing. In a firm it is the same. So today you do not pay the thin one at once. You call Mr Kulkarni. He laughs. I had my hand in plaster, he says. It was me. Now turn the next cheque around. It is an order cheque, pay Rudresh or order. On the back stands Rudresh, and then the name of the man at the glass. But the Rudresh on the back is false. A thief wrote it. How should you know the signature of Rudresh? He is not even your customer. The law sees that, and here it is kind. If the endorsement looks right, and you paid properly, the bank is free. This is Section eighty-five. So hold the two apart for the rest of your life. The signature on the front is your customer's, and you must know it. The signature on the back is a stranger's, and you need not. And who is meant by the protection? Section eighty-five helps the paying bank, that is the drawee. Not the writer, and not the one who signed on the back. For a bearer cheque it is even simpler. Nitin is twelve. His father got a bearer cheque, wrote on its back, pay my son Nitin, and sent him to us. The boy has no account. Do you pay him? You do. Once a bearer, always a bearer. What somebody writes on the back later does not change it. You pay the one who brings it. You ask the boy for his signature and his address on the back. That he is a child does not matter for a payment. You learned it with Meghna. Our own drafts have the same shelter, in a Section with a letter, eighty-five A. But all this holds only under one condition. You must have paid in due course, honestly, and with care. At midnight, to a man who is sweating and cannot even tell you his name? Then no Section will help you. For crossed cheques it is the same. If you obeyed the two lines, you are safe. If you paid cash over them, you pay twice, this time to the true owner. Two forgeries on one morning. On the cheque of Mr Kulkarni his own signature is false. On the cheque of Basavaraj the signature is good, but the name of the payee on the back is false. You paid both with all care. Which one does the bank lose? The one of Mr Kulkarni. At the other Section eighty-five holds the umbrella. And the changed cheque, the one with Suresh over Ramesh? If the name, the amount, the date, or the crossing is changed without consent, that is a material alteration, Section eighty-seven. The paper becomes void against all who did not agree to it. If you can see it, you send it back. But sometimes the work is so clean that nobody can see it, no matter how long he looks. Eight thousand has become eighty thousand, and the paper is smooth. Then Section eighty-nine protects the bank that paid what was written there, in due course. Only then. If a careful eye could have seen the ink, the shelter is gone. And there it is again, the same thought as in the whole class. The law does not ask, was it right? It asks, were you careful? Now a chair without a cushion. In Nipani, at Hiranyakeshi Commercial Bank, Lakshman is on the cheque desk for the first day. Fatima has written a cheque for tobacco, sixty thousand rupees. She has eighty thousand in the account, but the tax office has put an order of fifty thousand on it this morning. Question one. The money is there. Must Lakshman pay? No. Only thirty thousand are free. Question two. Bosco runs a firm with a partner. Both must sign. Bosco's signature is good, the partner's is false. Lakshman paid. Can he take at least half from the firm? Not one rupee. Question three. A bearer cheque has on its back: pay only to Mary. A man brings it. Nothing about him looks suspicious, and he gives his name and address. May Lakshman pay the man? He may. Once a bearer, always a bearer. Question four. On another cheque the payee's name was changed, and under the small blue lamp on every counter you can see it. Lakshman did not switch the lamp on, and he paid. Does the law protect him? No. The change could be seen. Five short ones, as the paper asks them. One. Whom does Section eighty-five protect? A: the endorser. B: the drawer. C: the drawee. C, the drawee, that is the paying bank. Two. A bank sends back a good cheque by mistake. Which Section speaks of the damage? Section thirty-one. Three. What may be corrected on a cheque today? A: the amount. B: the date. C: the name. B, only the date. Four. The amount above which the bank may insist on Positive Pay. Is it fifty thousand, or five lakh? Five lakh. From fifty thousand it is an offer. Five. The managing director of a company has died since he signed. Do we pay? Yes."}]}, {"file": "part_2.mp3", "section": "From memory (N069–N076)", "turns": [{"speaker": "Teacher", "first": "N069", "last": "N076", "text": "Climb down from the high chair, and tell me four things. One. What does the word stale mean on a cheque? Older than three months. Second. The money is there, but it is not free. Name one reason. A court order, a tax order, or the bank's own lien. Third. Under Section eighty-nine a bank is safe, if the change on the cheque was... what? Not visible. And the last. Which signature on a cheque must a banker always know, the one on the front or the one on the back? The one on the front, that of his customer. If they ask you at home what you decided all day, say it in three lines. A good cheque with free money must be paid. A false signature on the front is our loss, always. A false signature on the back, or a trick that nobody can see, is not our loss, if we were careful. One cheque is left in the tray. Everything is right with it, the date, the signature, the name. Only the money is missing. For whom does that become a crime? And how many days does the man have, before he must fear the judge? Mr Kulkarni sends us a photograph of his plaster. All the workers of the mill have signed it. Those signatures, says Thimmaiah, I would not honour."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

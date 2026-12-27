@@ -1,0 +1,141 @@
+# Voice parts from `course/jaiib/ppb/A/AR/script_class.md`
+
+One teacher voice. Paste each part into ElevenLabs text to speech and generate it in one go;
+same voice and settings for every part.
+
+## part_1.mp3 · Opening + Nine o'clock: who is what + Ten o'clock: show me your papers + Eleven o'clock: whose name is on the board + Twelve o'clock: money that sleeps + One o'clock: lunch, and a fake note + Two o'clock: paper that is worth money + Three o'clock: from far away + Four o'clock: send it quickly + Five minutes to five: the angry ones + The shutter comes down (N001–N128) (1 turns, 9788 chars)
+
+**1. Teacher** (N001–N128)
+```
+Nine o'clock, and the shutter goes up with its usual scream. Today you do not sit next to Keerthana. Today she sits next to you, and you answer. One whole day at the counter of Kadamba Bank. Everybody whom you have met in this module comes in once more, and each one asks something. I pause for a few seconds, you answer aloud, and then I confirm it. You had one small task. What is a bank, in one sentence? Mine goes like this. A bank takes deposits from the public, to be paid back when they ask, and uses them for lending or investment. Good. Turn the board on the door to open. The first one is Savithramma, she pays in her pension. From now on, who is the debtor, and who is the creditor? The bank is the debtor. She is the creditor. If she takes a loan, the roles reverse. A traveller leaves a sealed box for safe keeping. What are we now? The bailee. He is the bailor. But if he rents a locker, it is something else. Which pair of words then? Lessor and lessee, the landlord and the tenant. We collect a cheque for a customer. In that moment we are his what? His agent. He is the principal. Section one hundred and eighty-two. And somebody gives us money only to buy shares with it tomorrow. Until then? We are a trustee. No lien, no set-off on that money. Ten o'clock, the papers. A young man wants to open an account. He has a passport, a voter card, and a PAN card. Which one is not an officially valid document? The PAN card. It is asked for, but it proves no address. And one who has no such document at all? He gets a small account. What is the maximum balance allowed in it? Fifty thousand rupees. One lakh may come in during a year, and ten thousand go out in a month. A company comes. Behind it there are people. Above what percentage of the shares must we know the owner by name? Above ten per cent. His KYC papers must go into the central KYC register. Within how many days? Ten days. Now dirty money. It has three steps, in which order? Placement, layering, integration. The first one is the easiest to see. Somebody brings twelve lakh in cash. Which report, and to whom? A cash transaction report, to the FIU, by the fifteenth of the next month. And if it is only two lakh, but it looks suspicious? Which report, and how fast? A suspicious transaction report, within seven working days, and not a word to the customer. Eleven o'clock. Meghna is eleven, too, and she wants to run her account alone. May she? Yes, from age ten on. But the account may never go into a negative balance. And under which law is a person grown up at eighteen? The Indian Majority Act of eighteen seventy-five. Two sisters have an account, either or survivor. One dies. To whom do we pay? To the other one. A firm with three partners. How many partners can a firm have at the most? Fifty. And each one stands for all debts. One of them says, stop all payments. Is one enough? And how many must agree to open it again? One is enough to stop it. All must agree to release it. A Hindu undivided family. How does it come into being, and who signs for it? By birth, not by a contract. The Karta signs, the eldest adult member, a daughter too. A company brings two documents. Which one is its constitution, and which one sets out its house rules? The Memorandum of Association is the constitution, the Articles are the house rules. And how many people at least does it take to start a public company? Seven. A private one, two. Twelve o'clock. An old passbook, nobody has touched the account for more than two years. What do we call it? Inoperative. To wake it up costs nothing. And after ten years? It goes to the Depositor Education and Awareness Fund of RBI. The customer can still ask for it. How many people may one name as nominees today? Four. In a deposit side by side or one after the other, in a locker only one after the other. Is the nominee the owner of the money? No. He holds it for the heirs, like a trustee. A paper from the court lies on the desk. In it we are called the garnishee. What does the first order do, the order nisi? It freezes the balance. Only the second one, the absolute, says pay. A cheque comes in one hour later. Does the order hold for this money too? No. Only what was there when it came. Only the order from the income tax office also takes what comes in later. One o'clock. The fan turns, the tiffins are open, and Keerthana finds three fake notes in one bundle. Must she call the police? No. Up to four go into the monthly list. From five on there is an FIR. Does the customer get them back? Never. He gets a receipt. Now to our own rights. A man owes us for a loan, and he has bonds with us in safe custody. May we keep these bonds back for the loan? No. On other goods that came to us in the course of business we have a general lien, Section one hundred and seventy-one. But not on safe custody. And a borrower writes, I will not mortgage my land to anybody else. What is this called? A negative lien. It is only a promise. Somebody signs for another person. His paper is stamped, and it counts outside the bank too. Is it a mandate, or a power of attorney? A power of attorney. Two o'clock, cheques, notes and bills. A piece of paper says, I promise to pay. Another one says, pay to Rudresh. Which one is the promissory note, which one the bill? The first is the promissory note, with two people in it. The second is a bill of exchange, with three. A cheque is dated the first of August. Until when is it good? Until the first of November, three months. Words say five thousand, figures say fifty thousand. What counts? The words. We send back a good cheque by mistake. Whom do we pay for the damage? Our customer, the drawer. Section thirty-one. The signature on the front is forged. Or the endorsement on the back is forged. For which one does the law protect us? For the endorsement, Section eighty-five. A forged signature of our own customer is always our loss. And the bank that collects? Which section protects it? One hundred and thirty-one. If the cheque was crossed, for a customer, in good faith, and without negligence. A cheque bounces. How many days for the notice, and then how many to pay? Thirty for the notice, fifteen for the payment. After that one month for the complaint. The paper no longer travels, only its picture. Who keeps the paper, and for how long? The bank that collects, for ten years. And a lost demand draft. Within how many days must we give a new one? Fourteen days. Up to five thousand rupees the indemnity alone is enough. Three o'clock, the ones from far away. Joseph works in Dubai. He has rent from a house here, and a salary from there. Into which two accounts? The rent goes into NRO, the salary into NRE. He worries that the rupee might fall. Which account keeps his dollars as dollars? FCNR. Only fixed deposits, from one to five years. From the NRO account, how much may go out in a year? One million dollars, after tax. And a resident of India who sends money abroad, how much may he send in a year? Two lakh fifty thousand dollars. An exporter keeps his dollars in an account here. Which one, and does it earn interest? EEFC. No interest, and the balance must be converted by the end of the next month. And which law stands behind all that? FEMA of nineteen ninety-nine. It is a civil law. The old FERA was a criminal one. Four o'clock, and everybody wants to send money. Three lakh to Pune, at once. RTGS. What is its smallest amount? Two lakh. Each payment is settled on its own. And in how many batches does NEFT run each day? In forty-eight. The reference numbers. Sixteen, twenty-two, twelve. Which one belongs to RTGS? Twenty-two. Sixteen is NEFT, and twelve is IMPS. For IMPS you may use the mobile number and the MMID. How many digits does the MMID have? Seven. And two short ones before five. Down in the vault, a fire destroys a locker, and it was the bank's fault. How much must the bank pay at the most? One hundred times the rent of a year. For an earthquake, nothing. Mallige pays twenty rupees a year for one insurance, and four hundred and thirty-six for another. Which one pays only for an accident? The one for twenty. Five minutes to five, the angry ones. Subbarao has complained, and the bank has not answered. After how many days may he go to the RBI Ombudsman? After thirty days. And from then on he has ninety days to write to the Ombudsman. How much can the Ombudsman give him for his loss at the most? Thirty lakh rupees. In old books it is twenty. And three lakh for the trouble. Another customer goes to the consumer court instead. What he bought cost forty lakh. Which commission must he go to? The District Commission. It goes up to fifty lakh. The State up to two crore, and the National one above that. And within how many years must he come? Two. Ningappa wants to know why his road was never built. Which Act, and how many days has the officer? The Right to Information Act of two thousand five. Thirty days. And if the officer simply does not answer, what is the penalty? Two hundred and fifty rupees a day, up to twenty-five thousand. Five o'clock. Now turn round once and look at the hall. If you were weak at one hour of the day, go back only to that hour. Nine, who is what. Ten, the papers. Eleven, whose account. Twelve, money that sleeps. One, notes and lien. Two, cheques. Three, those from abroad. Four, sending. And before five, complaints. Keerthana gives you the key of the drawer. You have earned it, she says. All day long you have taken in, and guarded, and given back. But a man is still standing outside, although the shutter is almost down. He smells of cardamom. He does not want to bring anything. He wants something from us. What would you ask him first? Tomorrow, says Thimmaiah to him, and locks up. Tomorrow we sit on the other side of the desk.
+```
+
+## Line order (for the edit)
+- N001: Nine o'clock, and the shutter goes up with its usual scream. Today you
+- N002: One whole day at the counter of Kadamba Bank. Everybody whom you have 
+- N003: You had one small task. What is a bank, in one sentence?
+- N004: Mine goes like this. A bank takes deposits from the public, to be paid
+- N005: Good. Turn the board on the door to open.
+- N006: The first one is Savithramma, she pays in her pension. From now on, wh
+- N007: The bank is the debtor. She is the creditor. If she takes a loan, the 
+- N008: A traveller leaves a sealed box for safe keeping. What are we now?
+- N009: The bailee. He is the bailor.
+- N010: But if he rents a locker, it is something else. Which pair of words th
+- N011: Lessor and lessee, the landlord and the tenant.
+- N012: We collect a cheque for a customer. In that moment we are his what?
+- N013: His agent. He is the principal. Section one hundred and eighty-two.
+- N014: And somebody gives us money only to buy shares with it tomorrow. Until
+- N015: We are a trustee. No lien, no set-off on that money.
+- N016: Ten o'clock, the papers. A young man wants to open an account. He has 
+- N017: The PAN card. It is asked for, but it proves no address.
+- N018: And one who has no such document at all? He gets a small account. What
+- N019: Fifty thousand rupees. One lakh may come in during a year, and ten tho
+- N020: A company comes. Behind it there are people. Above what percentage of 
+- N021: Above ten per cent.
+- N022: His KYC papers must go into the central KYC register. Within how many 
+- N023: Ten days.
+- N024: Now dirty money. It has three steps, in which order?
+- N025: Placement, layering, integration. The first one is the easiest to see.
+- N026: Somebody brings twelve lakh in cash. Which report, and to whom?
+- N027: A cash transaction report, to the FIU, by the fifteenth of the next mo
+- N028: And if it is only two lakh, but it looks suspicious? Which report, and
+- N029: A suspicious transaction report, within seven working days, and not a 
+- N030: Eleven o'clock. Meghna is eleven, too, and she wants to run her accoun
+- N031: Yes, from age ten on. But the account may never go into a negative bal
+- N032: And under which law is a person grown up at eighteen?
+- N033: The Indian Majority Act of eighteen seventy-five.
+- N034: Two sisters have an account, either or survivor. One dies. To whom do 
+- N035: To the other one.
+- N036: A firm with three partners. How many partners can a firm have at the m
+- N037: Fifty. And each one stands for all debts.
+- N038: One of them says, stop all payments. Is one enough? And how many must 
+- N039: One is enough to stop it. All must agree to release it.
+- N040: A Hindu undivided family. How does it come into being, and who signs f
+- N041: By birth, not by a contract. The Karta signs, the eldest adult member,
+- N042: A company brings two documents. Which one is its constitution, and whi
+- N043: The Memorandum of Association is the constitution, the Articles are th
+- N044: And how many people at least does it take to start a public company?
+- N045: Seven. A private one, two.
+- N046: Twelve o'clock. An old passbook, nobody has touched the account for mo
+- N047: Inoperative. To wake it up costs nothing.
+- N048: And after ten years?
+- N049: It goes to the Depositor Education and Awareness Fund of RBI. The cust
+- N050: How many people may one name as nominees today?
+- N051: Four. In a deposit side by side or one after the other, in a locker on
+- N052: Is the nominee the owner of the money?
+- N053: No. He holds it for the heirs, like a trustee.
+- N054: A paper from the court lies on the desk. In it we are called the garni
+- N055: It freezes the balance. Only the second one, the absolute, says pay.
+- N056: A cheque comes in one hour later. Does the order hold for this money t
+- N057: No. Only what was there when it came.
+- N058: Only the order from the income tax office also takes what comes in lat
+- N059: One o'clock. The fan turns, the tiffins are open, and Keerthana finds 
+- N060: No. Up to four go into the monthly list. From five on there is an FIR.
+- N061: Does the customer get them back?
+- N062: Never. He gets a receipt.
+- N063: Now to our own rights. A man owes us for a loan, and he has bonds with
+- N064: No. On other goods that came to us in the course of business we have a
+- N065: And a borrower writes, I will not mortgage my land to anybody else. Wh
+- N066: A negative lien. It is only a promise.
+- N067: Somebody signs for another person. His paper is stamped, and it counts
+- N068: A power of attorney.
+- N069: Two o'clock, cheques, notes and bills. A piece of paper says, I promis
+- N070: The first is the promissory note, with two people in it. The second is
+- N071: A cheque is dated the first of August. Until when is it good?
+- N072: Until the first of November, three months.
+- N073: Words say five thousand, figures say fifty thousand. What counts?
+- N074: The words.
+- N075: We send back a good cheque by mistake. Whom do we pay for the damage?
+- N076: Our customer, the drawer. Section thirty-one.
+- N077: The signature on the front is forged. Or the endorsement on the back i
+- N078: For the endorsement, Section eighty-five. A forged signature of our ow
+- N079: And the bank that collects? Which section protects it?
+- N080: One hundred and thirty-one. If the cheque was crossed, for a customer,
+- N081: A cheque bounces. How many days for the notice, and then how many to p
+- N082: Thirty for the notice, fifteen for the payment. After that one month f
+- N083: The paper no longer travels, only its picture. Who keeps the paper, an
+- N084: The bank that collects, for ten years.
+- N085: And a lost demand draft. Within how many days must we give a new one?
+- N086: Fourteen days. Up to five thousand rupees the indemnity alone is enoug
+- N087: Three o'clock, the ones from far away. Joseph works in Dubai. He has r
+- N088: The rent goes into NRO, the salary into NRE.
+- N089: He worries that the rupee might fall. Which account keeps his dollars 
+- N090: FCNR. Only fixed deposits, from one to five years.
+- N091: From the NRO account, how much may go out in a year?
+- N092: One million dollars, after tax.
+- N093: And a resident of India who sends money abroad, how much may he send i
+- N094: Two lakh fifty thousand dollars.
+- N095: An exporter keeps his dollars in an account here. Which one, and does 
+- N096: EEFC. No interest, and the balance must be converted by the end of the
+- N097: And which law stands behind all that?
+- N098: FEMA of nineteen ninety-nine. It is a civil law. The old FERA was a cr
+- N099: Four o'clock, and everybody wants to send money. Three lakh to Pune, a
+- N100: Two lakh. Each payment is settled on its own.
+- N101: And in how many batches does NEFT run each day?
+- N102: In forty-eight.
+- N103: The reference numbers. Sixteen, twenty-two, twelve. Which one belongs 
+- N104: Twenty-two. Sixteen is NEFT, and twelve is IMPS.
+- N105: For IMPS you may use the mobile number and the MMID. How many digits d
+- N106: Seven.
+- N107: And two short ones before five. Down in the vault, a fire destroys a l
+- N108: One hundred times the rent of a year. For an earthquake, nothing.
+- N109: Mallige pays twenty rupees a year for one insurance, and four hundred 
+- N110: The one for twenty.
+- N111: Five minutes to five, the angry ones. Subbarao has complained, and the
+- N112: After thirty days. And from then on he has ninety days to write to the
+- N113: How much can the Ombudsman give him for his loss at the most?
+- N114: Thirty lakh rupees. In old books it is twenty. And three lakh for the 
+- N115: Another customer goes to the consumer court instead. What he bought co
+- N116: The District Commission. It goes up to fifty lakh. The State up to two
+- N117: And within how many years must he come?
+- N118: Two.
+- N119: Ningappa wants to know why his road was never built. Which Act, and ho
+- N120: The Right to Information Act of two thousand five. Thirty days.
+- N121: And if the officer simply does not answer, what is the penalty?
+- N122: Two hundred and fifty rupees a day, up to twenty-five thousand.
+- N123: Five o'clock. Now turn round once and look at the hall. If you were we
+- N124: Nine, who is what. Ten, the papers. Eleven, whose account. Twelve, mon
+- N125: One, notes and lien. Two, cheques. Three, those from abroad. Four, sen
+- N126: Keerthana gives you the key of the drawer. You have earned it, she say
+- N127: But a man is still standing outside, although the shutter is almost do
+- N128: Tomorrow, says Thimmaiah to him, and locks up. Tomorrow we sit on the 

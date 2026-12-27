@@ -1,0 +1,150 @@
+<title>D03 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D03 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/D/D03/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + The few things that stay + Where to, and by which way + What we do here + What one holds to be true + Right and wrong + One hat, not two + Pala, Meenachil Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N088)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N088", "text": "The biscuits are gone again. There were nine in the tin at noon, now there are five, and four people swear that they have not been near it. You have crumbs on your sleeve, by the way. It is only a tin of biscuits. But at the same desk one says at once, that was me. And another one looks out of the window. You had to think what makes them so different. It is what they carry inside. Four things, and we take them out one by one. Halamma cleans our bank. Last year she found a gold ring under a chair, and brought it to Gowri before she had put down her broom. Why, asked Keerthana? She could not even say it. My mother was like that. You know the word already, values. Now look at them more closely. We get them early. From the family, from school, from the people around us. There are only a few of them, and they stay. We have hundreds of opinions, and we change them like shirts. And they work like a ruler inside us. With it we measure what is good and worth wishing for. They steer us every day: how we decide, how we settle a quarrel, what drives us, how we see other people. And no two people carry quite the same ones, because no two grew up in the same home. So in one office they can clash. Those that you do not give up at any price, we call core values. They hold also when nobody is looking. A person can have them, a whole community, or a bank. A man says, I used to like tea, now I like coffee. Has one of his values changed? No. That is only taste. Gowri asks Halamma, what do you wish for most? That my daughter is safe, and that people treat her justly. Those are goals of a whole life. Such values are called terminal values. The last stop of the train is the terminus. And how do you get there? By being honest, and by working. That is the way. Those are instrumental values. An instrument is a tool. Freedom, and honesty. Which one is the goal, and which one the tool? Freedom is the terminal one, honesty is the instrumental one. If a bank wants to be led by values, three things are needed. First find them. Then share them with everybody. And then act by them, every day. To write down punishments is not one of the three. Find them, tell them, punish. Which one does not belong to the three? Punish. The third is to act by them. In Ballari, where our cashier Gurubasava comes from, nobody waits in a queue. Here everybody does. Nobody has ever told him. He just noticed it. Those are norms. What a group expects from its people. Some are written, in the service rules. Most are not. And they are not the same everywhere. What is good manners in one office, is rude in the next. Sometimes a whole office has a bad one. Here everybody signs the cash book without counting. One man thinks, one should always count. And in his office nobody counts. Which one is his value, and which one is the norm? To count is his value. Not to count is the norm of the office. Thimmaiah is quite sure that Gurubasava has eaten the biscuits. People from Ballari are like that, he says. Does he have any proof? No. He simply holds it to be true. That is a belief. A belief says, how the world is. A value says, what is good. And beliefs sit deep. They are a part of us, and you do not change them quickly. How we feel about somebody, comes mostly from them. Before he has even opened his mouth. So they are dangerous in a bank as well. All customers cheat a little. Everybody bends the rules before March. Somebody who believes that soon does it himself. Honesty is good. People from the hills are honest. Which sentence is a belief? The second one. At four o'clock Keerthana's little nephew comes, he is five. Did you eat biscuits? No, he says. And then, because you get punished for it. Then his sister, she is twelve. I did not, because then you would all think badly of me. And Halamma. I would not take any, even if the tin were mine to guard and nobody ever knew. It is not mine. All three do the same. But they have three quite different reasons. The sense of right and wrong is called morals. They come from conscience, and from care for others. And a man called Lawrence Kohlberg asked himself, how does it grow? He found three levels, each one with two stages. On the lowest level one thinks of punishment and of reward. That is the nephew. On the middle one, of what the others think, and of the law. That is the sister. And on the highest level people follow a principle that they have understood for themselves. That is Halamma. This is called the theory of moral judgement. It does not look at what somebody does, but why. A driver stops at a red light at midnight, only because there is a camera. On which level is he? On the lowest one. And a clerk refuses a bribe, because, he says, it would be unjust to all the others. On which level is he? On the highest one. At five Gurubasava comes to the desk. It was me, he says. I did not have lunch. And I was ashamed, because I talk about honesty here all day. There are people who have two hats. At home they are honest, and in the office they say, that is only business. But our personal ethics, what we hold to be right for ourselves, must go with us through the door of the bank. And who is to blame, if the chief says, do it? Then he is, and I am too. That is responsibility. What I decide and do is mine, before my conscience, before the law, and before myself. A clerk signs a false paper, and says, my manager told me to. Is he free of blame? No. And one question behind all this. What is the purpose of life, for whom do we do all that? In the beginning you think of yourself. Then of the family, then of society, and in the end of something bigger than all of us. The first step is always oneself. Now you judge other people. Take a biscuit with you, a paid one. In Pala, among rubber trees, Mercy of Meenachil Commercial Bank has a new team, and each one of them is different. Thankachan says, I do not take gifts, because the last one who did it, was thrown out. On which level is he? On the first one, punishment. In this branch everybody leaves at four on Saturdays, although the rule says five. What is that? A norm, an unwritten one. Sulekha says, young customers never pay back. Value, or belief? A belief. And a false one too. And her head office has found five values and printed them. Nobody lives by them. Which step is missing? To act by them. Five from the paper. One. How many levels does Kohlberg's theory have? Three. Two. Security, freedom. Are those terminal, or instrumental values? Terminal ones. Three. What we hold to be true, even without proof. What is that? A belief. Four. Are values many and changing, or few and lasting? Few and lasting. Five. Where does the purpose of life begin: with society, or with oneself? With oneself. The tin is full again, and three things. One. Value, norm, belief. What does each of them say? A value says what is good, a norm what you do here, a belief what is true. Second. The three levels of Kohlberg? Punishment, the opinion of others, one's own principle. And the last. Who is responsible, if the chief gave the order? I am, too. Halamma has listened while she wiped the floor. I do not know any of these words, she says. But the boy came by himself, and he said it. For that he may have one of mine. But not everything is as easy as a biscuit. Halamma's son cannot pay his loan this month. If we report it, he loses his job. If we do not report it, we lie. Both hurt. Thimmaiah says sorry to Gurubasava, and to the whole of Ballari."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

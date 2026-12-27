@@ -1,0 +1,150 @@
+<title>C04c Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C04c voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/C/C04c/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + A machine that takes + A machine that takes and gives + The small machine in the shop + What the shop pays + When it goes wrong + Ganj Basoda, Betwa Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N082)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N082", "text": "It rattles when he walks. Murugesh, the bus driver, has a bag for Kadamba Bank, and you help him to lift it. In it are the fares of one whole day, small notes and large ones, all mixed. There are eleven people before him in the queue. He asks if a machine could take it. One can, for the notes. The coins he must still bring to Keerthana at the counter. Next to the cash machine stands another one with a wide mouth. Thimmaiah calls it the hungry one. It is a Bulk Note Acceptor, a BNA. You put a whole bunch of notes into it, mixed as they are. It counts them, sorts them, and checks if any note is false. And at the same moment the money is in the account. But its mouth is not endless. It takes two hundred notes at one time. Does the bank need a special permission from RBI for such a machine? No. For a time RBI even paid a part of the price. In a city half of it, in a small town or a village three quarters. And can it give money too? No. It only eats. Murugesh has four hundred and fifty notes. How often must he feed it? Three times. In Ballari, at the main branch, he has seen another one. A woman put notes in, and the next man took notes out. Was it the same money? It was. That is a cash recycler. It takes in, and it gives out again what it has taken in. So the van with the cash need not come so often. But it does not give out everything. It looks at each note. The good ones it gives to the next man. The dirty, the torn and the doubtful ones it keeps in a separate box. You can put money in with your card. Or without it, only with the account number. But without a card usually not more than twenty thousand rupees a day. Two machines. One takes notes and never gives any. The other one does both. What are the two called? Bulk Note Acceptor, and cash recycler. A brochure says, our Bulk Note Acceptor pays out three hundred notes in one bundle. How many mistakes are in it? Two. It does not pay out at all, and it takes only two hundred. On his way home Murugesh stops at Savitri's sweet shop. He puts his card on a small machine, it says beep, and he has his laddus. That machine is a point of sale terminal. The point of sale is simply the place where somebody buys. For small amounts he only holds the card to it. Up to five thousand rupees he needs no PIN. And if he has no card with him? Then he scans the QR code with his phone. Now he says to her, you have cash and I have none. Can you give me some, and take it from my card? He thinks that this is a joke. But she nods. A shop may do that. He need not even buy anything. Up to two thousand rupees at one time, and ten thousand in a month. In villages and in cities alike. In older papers it is one thousand for the big cities. She may take a small fee for it, not more than one per cent. With which card? With a debit card, or with UPI. Never with a credit card. Because that is not his own money, it is money that he borrows. Murugesh takes two thousand rupees from Savitri. What is the most that she may charge? Twenty rupees. A tourist wants cash from the shop with his credit card. Is that allowed? No. Savitri has a question for Keerthana, who has come for sweets too. When a customer pays with a card, I do not get the full amount. Who takes the rest? The bank that gave her the machine. It is the merchant discount rate, the MDR. So the shop pays it, and not the customer. For debit cards there is a ceiling, and it depends on the size of the shop. The line is a turnover of twenty lakh rupees a year. Below it, at most point four per cent, and never more than two hundred rupees. Above it, at most point nine per cent, and never more than one thousand. If the customer scans a QR code and pays with the debit card, the ceiling is a little lower in both cases. And for a RuPay debit card and for UPI it is nothing at all. Savitri sells for fifteen lakh a year. Somebody buys sweets for one thousand rupees with a debit card, not RuPay. How much may the bank take from her at the most? Four rupees. And if the same man pays by UPI? Nothing. The machine says, payment failed. But Murugesh's phone says, one hundred and twenty rupees debited. He looks at the laddus. It must come back by itself. The bank has five days for that, counted after the day of the payment. And if it takes longer, it must pay him one hundred rupees for each further day. You will hear more about that soon. The money comes back after eight days instead of five. How much does the bank owe him on top? Three hundred rupees. In a wheat town by a railway crossing, Ujjwala of Betwa Commercial Bank looks after cash machines and card terminals. Help her. A temple brings bags of small notes each Monday. It only wants to deposit. Which machine is enough? A Bulk Note Acceptor. At the station she wants one machine for both, because the van comes late. Which one? A cash recycler. Mukesh, the grocer, gives a customer three thousand rupees at once from his card machine. Was that right? No. Two thousand is the limit. Heena has a big shop, sixty lakh a year. She sells a fridge for forty thousand rupees on a debit card, not RuPay. How much may be taken from her at the most? Three hundred and sixty rupees. Five from the paper. One. How many notes does a Bulk Note Acceptor take at one time? Two hundred. Two. How much cash can one take at a shop in one month? Ten thousand rupees. Three. With which card can one not take cash at a shop? With a credit card. Four. Who pays the merchant discount rate? The merchant, that is the shop. Five. Which machine takes cash in and also gives it out? The cash recycler. The bag is empty, and three things. One. What does a recycler do with a torn note? It keeps it aside, and does not give it out. Second. Cash at a shop. How much at once, and how much in a month? Two thousand, and ten thousand. And the last. For which two ways of paying does the shop pay nothing? RuPay debit card, and UPI. Savitri explains it to her daughter behind the counter. The big machine at the bank eats two hundred notes. The clever one also gives. From us people may take two thousand, if they have a debit card. And when they pay with a card, the bank takes a little from us, but with UPI nothing. So smile when they take out the phone. Murugesh looks at the card in his hand. It has a small golden square, a stripe on the back, and sixteen numbers. What is all that good for? There is one laddu left, and three hands go for it. Contactless, says Savitri, and takes it herself."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

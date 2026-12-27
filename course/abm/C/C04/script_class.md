@@ -1,6 +1,6 @@
 # ABM C04 (r2) — Financial Statements, Accounting Concepts, Conventions, and Stock Valuation
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C04_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8 / 8, fixed; r2: 8 / 8.5 / 9 / 8.5, fixed · second listen before recording, 27 Dec 2026, r7: 7.5 / 8 / 9 / 8.5, mended, heard again
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C04_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8 / 8, fixed; r2: 8 / 8.5 / 9 / 8.5, fixed · second listen before recording, 27 Dec 2026, r7: 7.5 / 8 / 9 / 8.5, mended, heard again · second listen before recording, 27 Dec 2026, r8: 9 / 9 / 9 / 9, mended
 - 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: C2.1 (financial statements, concepts, conventions, stock). Facts with opened sources: `gemini_ABM_SCRIPT_C04_r2_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
@@ -569,7 +569,7 @@ N133 · Only when the finished product made from it will sell below its cost.
 
 ## Closing Recall and Homework
 
-N134 · Close your notes for a moment. How many parts does a full set of accounts have? What are the two limits for a Small Company? Which three assumptions are fundamental? And at what value do we take closing stock?
+N134 · Close your notes for a moment. Four quick ones from memory, so count them on your fingers. First, how many parts does a full set of accounts have? Second, what are the two limits for a Small Company? Third, which three assumptions are fundamental? And fourth, at what value do we take closing stock?
 
 > 1 N: "Full set: how many parts? · Small Company: two limits? · AS 1: three assumptions? · Stock: at what value?" · H: 36 s
 

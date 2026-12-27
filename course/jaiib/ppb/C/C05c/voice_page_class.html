@@ -1,0 +1,150 @@
+<title>C05c Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C05c voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/C/C05c/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Whose fault was it? + Three days, seven days + What the bank must do now + Nobody stole anything + Nagda, Chambal Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N076)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N076", "text": "You have never seen our manager Gowri run. Now she runs. Vidya's card must be blocked, before the next message comes, and you hold the telephone while she types. Four thousand rupees, at a shop in Surat. Vidya was here, with cake on her chin. You were asked who must bear the loss. It depends on two things only. Whose fault was it? And how fast did she tell us? The word for it is liability. It means, who has to bear the loss. There are three possible culprits. The first is the bank itself. Somebody in the bank was careless, or even took part in the fraud. Then the customer pays nothing at all. Even if she tells us late, or never. The second is the customer. A friendly voice called and asked for the OTP, and she shared it. Then she bears the loss, but only until she tells us. What is stolen after her call, the bank must bear. And the third is somebody outside, a third party. A shop was robbed, a network was broken. Neither she nor the bank did anything wrong. This is a third-party breach. Here the clock decides. And this is Vidya's case. Shekharappa told his code to a stranger. Three thousand were gone. He called us, and an hour later two thousand more were gone. How much must he bear? Three thousand. The rest is ours. A clerk of the bank copied a customer's card. The customer noticed it only after four months. What does he pay? Nothing. So the clock. If she tells us within three working days, she loses nothing. These are the working days of her branch, and the day on which the message came is not counted. If she comes on the fourth, fifth, sixth or seventh, she must bear a part, but there is a ceiling. How high it is depends on her account. For the simplest account of all, the Basic Savings Bank Deposit Account, or BSBDA, it is five thousand rupees. The paper has asked for that eight times. For an ordinary savings account it is ten thousand. The same for wallets, and for credit cards with a limit up to five lakh. And for the big ones, current accounts and cards with a higher limit, twenty-five thousand. But if the loss was smaller than that, only the loss counts. And after the seventh day? Then there is no number in the rule. The Board of the bank has decided it, in its policy. Basappa has a basic account. Nine thousand were stolen by strangers, and he tells us on the fifth working day. How much does he bear? Five thousand. And a woman with an ordinary savings account has lost six thousand, and comes on the sixth working day. How much does she bear? Six thousand. The ceiling is ten, but the loss is smaller. And Vidya called after four minutes. What does she bear? Nothing. Shekharappa asks, and when does the child get her money back? When you have caught the thief? No. We must put it into her account within ten working days, long before the case is solved. And we count the interest as if it had never been away. Then we look into it. We have ninety days for that, not more. From January twenty twenty-seven these rules change. The three and seven working days become five calendar days. And a complaint inside India must be closed in forty-five days. If your question gives a date, look at it. The rule of December twenty twenty-six. The bank says, we give the money back when the police have finished. Is that right? No. Within ten working days. At the next desk stands Murugesh, the bus driver. The machine has debited two thousand from his account, but no note came out. No thief, no fault, only a dead line. That is another rule, for failed transactions. Here nobody asks who was to blame. The only question is how long it takes. The day of the payment is called T. From there we count calendar days, Sundays too. For an ATM it must be back within T plus five. It is the same for the card machine in a shop, and for a purchase on the internet. But if you send money to a person, it goes faster. T plus one. Why? In a shop somebody must first look, did he take the goods or not? Between two people there are no goods. So with UPI look at whom he paid. A friend, one day. A shop, five days. And if it is later than that? One hundred rupees for each extra day of delay. Must he write a letter for it? No. The bank must pay by itself. Murugesh's two thousand came back on the ninth day, T plus nine. How much compensation must the bank pay him? Four hundred rupees. Two payments by UPI failed on the same day. One was to his brother, the other one to a chemist. By when must each be back? The one to the brother in one day, the one to the chemist in five. Now some practice. The telephone rings in another branch. In Nagda, Mohit of Chambal Commercial Bank has three people on the line and a calendar on the wall. Champa read out her code to a man who said that he was from the bank. Eight thousand rupees is gone, and she calls after ten minutes. Who bears the loss? She does. It was her own mistake. Raziya has a savings account. An online shopping site was breached, and twenty thousand rupees is missing. She reports it on the fourth working day. What is the maximum she bears? Ten thousand. A payment in a shop failed on the first of March. By which day must the money be back? By the sixth of March. It came on the sixth. Mohit's manager still wants to pay one hundred rupees anyway. Must he? No. It was in time. Five from the paper. One. Third-party fraud, reported within three working days. What is the customer's liability? Zero. Two. A basic account, told between the fourth and the seventh working day. The highest liability? Five thousand rupees. Three. Within how many days must a failed cash withdrawal be put right? Within T plus five days. Four. How much does the bank pay for each day of delay? One hundred rupees. Five. For three days, or for seven days. Are those working days, or calendar days? Working days. Gowri sits down, so let us quickly check three things from memory. One. The three culprits? The bank, the customer, somebody outside. Second. The three ceilings between the fourth and the seventh day? Five thousand, ten thousand, twenty-five thousand. And the last. UPI to a friend, UPI to a shop. How many days? One, and five. Shekharappa writes on the blackboard of the library what everybody in town should know. If you were careless, it is your loss, until you call. If a stranger did it, call within three days, and you lose nothing. If only a machine failed, wait five days, and after that you get one hundred rupees a day. So the telephone is your best lock. Vidya has her four thousand back, on paper at least. Then she takes out a cheque from her uncle in Mysuru. And this here, she asks, must it travel by train? The rest of the cake has survived everything. Nobody has claimed it, says our clerk Thimmaiah, and calls it a third-party breach."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

@@ -7,7 +7,7 @@
 - Greeting / goodbye: fresh for C02c.
 ===
 ## Opening
-In Zubeida's village there is a cash machine between the flour mill and the temple, painted orange. No bank has its name on it. A goat has lain down in its shade, and Chethan of Bhadra Bank climbs over it with care. You had better wait until it gets up. || JAIIB Retail Banking & Wealth Management · Module C · May / June 2027
+In Zubeida's village there is a cash machine between the flour mill and the temple, painted orange. No bank has its name on it. A goat is lying in its shade, and Chethan of Bhadra Bank climbs over it with care. You had better wait until it gets up. || JAIIB Retail Banking & Wealth Management · Module C · May / June 2027
 Whose machine is this? That was the question you took home from our last class. || Homework: an ATM without a bank's name: whose is it?
 It does not belong to a bank. It belongs to a company that is not a bank, but has permission from RBI. || A NON-BANK company, authorised by RBI
 ## White
@@ -34,7 +34,7 @@ And there is a brown label A-T-M, too. This one looks almost like a bank's own m
 The name of the bank is on it, but the machine belongs to somebody else. || BANK's name on it · machine OWNED by a service provider
 The service provider buys the machine and looks after it. The sponsor bank brings the cash and the network. || Provider: machine, upkeep · SPONSOR BANK: CASH and NETWORK
 So the bank gets a machine without having to buy one. || Bank saves the investment
-So, white label means the machine carries the name of the company that is not a bank. Brown label means it carries the bank's name, though somebody else owns it. || White = no bank · brown = bank's name, rented machine
+In short, white label means the machine carries the non-bank company's name. Brown label means it carries the bank's name, though somebody else owns it. || White = no bank · brown = bank's name, rented machine
 A machine bears the name of a bank. The bank fills it with cash, but another company has bought it. Is it white label or brown label? || Bank's name, bank's cash, someone else's machine → colour? || 6
 Brown label. || Brown label
 ## The box in the shop
@@ -75,7 +75,7 @@ No, a credit card is not on the list. || Not on the list
 And Mr Baptist, the manager, wants ten machines without buying any. What does she suggest? || Q4. 10 ATMs without buying them → ? || 7
 Brown label A-T-Ms. || Brown label ATMs
 ## Five questions, the way they come in the paper
-Let us take five questions of the kind that comes in the paper. One. Who owns a white label A-T-M? || 1. White label ATM: owner? || 5
+Now let's try five exam-style questions. One. Who owns a white label A-T-M? || 1. White label ATM: owner? || 5
 A company that is not a bank. || Non-bank entity
 Two. In what ratio must they be spread over big cities, small towns and villages? || 2. Ratio metro : semi-urban : rural? || 6
 One to two to three. || 1 : 2 : 3

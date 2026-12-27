@@ -1,0 +1,150 @@
+<title>B03b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B03b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/B/B03b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Twenty-five, five and twenty + With a little growth + What if his own money does not fit? + The man who sells once a year + Deglur, Manar Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N068)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N068", "text": "There is a queue at Kadamba Bank in Hosapete, right out to the sugarcane juice man. Fourteen small shops, and each of them wants its limit renewed before Diwali. You take the left side, Keerthana takes the right. She could count the days for each shop, how long the goods lie on the shelf and how long the bills stay unpaid. She would still be sitting here at Holi. So somebody found a rule that needs one figure only. At home you had to think where the fifth of the sales comes from. Think of a shop whose money goes round four times a year. Then at any moment a quarter of the year's sales, twenty-five per cent, is tied up in the business. The owner carries five per cent of the sales himself. The rest is twenty per cent, a fifth of the sales, and that is ours. A committee wrote this down, and Nayak was its chairman. So it is called the Nayak method, or the turnover method. Turnover means sales. In the paper they often write Tandon there. That is the wrong name for this one. It is for micro and small businesses, with limits of up to five crore rupees. And we do not take last year's sales. We take what he will sell next year, if we believe him. Let us work out Rudresh's limit. He expects to sell for one crore sixty lakh. What does he need in all? Forty lakh. From his own pocket he brings five per cent of the sales. How much is that? Eight lakh. And from us come thirty-two. Look at the forty now. His eight is a fifth of it, ours is four fifths. So if the paper says eighty per cent of the need, or twenty per cent of the sales, it is the same money. The trap is to give the whole twenty-five. A shop sells for one crore. How much extra would the bank then lend by mistake? Five lakh. That is the part of the owner. The next lady is honest. Last year I sold for one crore twenty, she says, and this year it will be fifteen per cent more. What will she sell? One crore thirty-eight lakh. Now her own part, five per cent. How much is that? Six lakh ninety thousand. And from us twenty-seven lakh sixty thousand. Watch the words when they say, sales will be one hundred and twenty-five per cent of this year. That is not one hundred and twenty-five more. This year's sales are three crore twenty lakh. Next year's will be one hundred and twenty-five per cent of that. The rule sets a minimum. So how much do we give at the least? Eighty lakh. The sales are four crore, and a fifth of that is ours. Rudresh should bring eight lakh of his own money. Keerthana looks into his balance sheet, and he has only six in the business. Can he have the full thirty-two from us? Only if he brings the rest. How much is missing? Two lakh. He sells his old scooter and leaves a little of the profit in the bakery. Now the other way. Suppose he had twelve lakh of his own in it. The need is still forty. How much do we give then? Twenty-eight. We never give more than what is missing. A small unit needs working capital of three crore. Which method would you take? Counting the days, the sales, or something for giants? The sales. It is under five crore. And now somebody for whom the rule does not work. Mallikarjun makes jaggery. From November to February his furnace burns day and night. In June there is no smoke at all. A quarter of his yearly sales is far too little in January, and in June it is far too much. What would you ask him for? A list, month by month. What will come in, and what will go out? This is the cash budget. In November forty lakh come in, and fifty-five go out. How much is missing? Fifteen. In December forty-five come in and sixty-five go out. That is twenty more. So how deep is the hole at the end of December? Thirty-five lakh. In January the sales begin. Eighty come in, fifty go out. The hole shrinks to five. How big must his limit be? Thirty-five lakh, for the worst month. The peak decides, not the last month. Who else is like him? Sugar mills and tea gardens. Builders too, and software firms, because they are paid in big lumps, and not day by day. Why not count the days for him, as in the operating cycle method? Because that needs a business that is the same all year. Three customers. A tea garden. A small firm that makes electric fans, with sales of two crore. A builder of bridges. Who gets the rule with the sales? The fans. The other two bring a cash budget. Now some practice. Our road goes east, to Deglur. Prajakta from Manar Commercial Bank has a very small office and a very large fan. Gangadhar sells cloth. He expects three crore. What is his own part? Fifteen lakh. Shaista makes soap, and she expects five crore. How much is the limit at the least? One crore. Yeshwant has a sugar mill. His gaps are twenty, fifty, seventy, and then thirty lakh. What is his limit? Seventy lakh. And for a turnover of eight crore her chief writes a limit of two crore. What did he do wrong? He gave the whole twenty-five per cent. Ours is one crore sixty. Five from the paper, and the queue is getting shorter. One. What part of the sales does the bank give under this method? Twenty per cent. Two. And what part of the sales is the whole need? Twenty-five per cent. Three. Which committee gave us this rule? The Nayak Committee. Four. Up to which limit is it used? Five crore rupees. Five. Which method for a tea garden? The cash budget. The juice man has sold out. Four from your head. One. Which sales do we take, last year's or next year's? Next year's. Second. The owner has more than five per cent in it. What happens to our part? It gets smaller. Third. In a cash budget, which month decides? The one with the deepest gap. And the last. Twenty per cent of the sales. How much of the need is that? Eighty per cent. Rudresh explains it to the man behind him in the queue. Take what you will sell next year. A quarter of it is tied up in the business. You bring five, they bring twenty. But if you sell only in winter, bring a list, and they look for your worst month. The last in the line is not a shop at all. It is a steel mill, with current assets of eighty crore. Neither rule fits. How do you decide the limit for a giant? Mallikarjun leaves a lump of jaggery on the counter. By evening it has become much smaller, and nobody has seen anything."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

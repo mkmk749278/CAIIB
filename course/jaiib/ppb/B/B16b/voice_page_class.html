@@ -1,0 +1,150 @@
+<title>B16b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B16b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/B/B16b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Red and green + When does the money come? + Can one take it back? + For people in the middle + The one that fills up again, and the one that sleeps + Babhulgaon, Bembla Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N066)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N066", "text": "There is an old folder on the floor of Kadamba Bank in Hosapete, and Thimmaiah is on his knees in front of it. Mind your feet. It holds letters of credit of forty years, and one of them has a line in red ink. Siraj stands beside him with his phone. Hassan in Basra needs money before he ships the dates. And he asked for a letter with a red line. You had to guess what that is. The red line said: give this exporter some money in advance, before he ships the goods. That is a red clause letter of credit. Why would we do that? Because Hassan must buy boxes and pay the pickers. The bank in Basra gives him the money, and we answer for it. And then Thimmaiah finds one with a green line. It does the same, and one thing more. The dates may lie in a warehouse at the port, and the rent for that is paid too. So red is money before the shipment. Green is money before the shipment, plus storage at the port. This pair has come more than fifteen times. Both together have one name, because the money comes before the shipment. They are anticipatory letters of credit. An exporter needs an advance, and he must also pay for a store at the harbour. Red, or green? Green. And which of the two gives money before the shipment? Both. Now some pairs. The first is about time. Some letters say, the papers are right, here is the money, at once. That is a sight letter of credit. With another kind the papers are right too, but the money comes only after sixty days. That is a usance letter of credit. With a sight letter Siraj gets the papers against his money. With a usance letter he gets them against his signature on a bill, that is, against acceptance. A bill was accepted on the tenth of March, sixty days after sight. When is it due? March has twenty-one days left. On the ninth of May. Twenty-one in March, thirty in April, and nine in May. If it is a bill inside India, you add the three days of grace, that you know. The second pair. Could we write to Hassan tomorrow, sorry, the letter is not good any more? With an old revocable letter one could. Under today's rule book, the UCP six hundred, every letter is irrevocable, even if the word is not in it. To change it or to stop it, all must agree. We, the confirming bank if there is one, and Hassan. The third pair you know already. If a second bank adds its promise, the letter is confirmed. If not, it is unconfirmed. And the fourth. Some letters name one bank where Hassan must take his papers. That is a restricted letter. If no bank is named, it is an unrestricted letter, and he may go to any bank that is willing. A letter does not say at all if it can be revoked. Is it revocable or irrevocable? And it names no bank for the papers. Who may take them? Irrevocable. And any bank that is willing. Meher exports granite tables. She has a letter of credit from Italy. But she does not cut the stone herself, she buys it from a quarry. There are two ways to help her. In the first the letter itself allows that she passes it on. Then a part of it goes to the quarry. That is a transferable letter of credit. But only if the word transferable is in it. And only once. The quarry cannot pass it on to a third man. So a letter of credit is not like a cheque, that goes from hand to hand. The exam puts that sentence before you, and it is false. In the second way her letter from Italy stays as it is. She lays it before us, and says, on the strength of this, please open a new one for the quarry. Two letters, back to back, like two people leaning against each other. A trader has an export letter. He does not transfer it. He gives it to his bank as security, and the bank opens another one for his supplier. Which kind is the second one? Back-to-back. Siraj buys every month, the same boxes, from the same man. Must we write twelve letters? No. One is enough, if it fills up again after each payment. That is a revolving letter of credit. And the last one is different from all the others. It is called a standby letter of credit, but it works like a guarantee. Nobody uses it as long as all goes well. Only if Siraj does not do what he promised, the other side takes it out of the drawer. Banks take it, for instance, when they lend gold to a jeweller whom they do not know. Give each a name. It fills up again. It wakes up only if somebody fails. It may be passed on once. Revolving. Standby. Transferable. Now other people with other letters. We are in Babhulgaon, on the river Bembla, and Chetan at Bembla Commercial Bank has tidied his folder by colour. Mrs Lokhande exports mangoes. Her letter allows her an advance for picking them, and nothing for a store. Which colour does she have? Red. Imtiyaz imports lamps. He writes to Chetan, please cancel my letter, I do not need the lamps. The seller does not agree. Can Chetan cancel it? No. Without the seller he cannot. Rao Textiles got a transferable letter, and gave it to a weaver. The weaver wants to pass it on to his dyer. May he? No. Only once. And a letter says, payment ninety days after sight. Which pair does that belong to, and what is it called? The pair of sight and usance, and it is a usance letter. Five from the paper. One. Which letter pays for storage at the port too? The green clause. Two. A letter that pays at once against the right papers: sight, or usance? Sight. Three. Which letter works like a guarantee? The standby. Four. How many times can a transferable letter be transferred? Once. Five. Under UCP six hundred, what is every letter of credit, if nothing is said: revocable or irrevocable? Irrevocable. Help Thimmaiah up from the floor, and three things. One. Red and green: what is the difference? Both give money before the shipment. Green also pays for the storage. Second. Two ways to help a trader who buys from somebody else? A transferable letter, or a back-to-back one. And the last. Which letter would you give to somebody who buys the same thing every month? A revolving one. Siraj writes it to Hassan, and Hassan sends back a thumbs up. You get the red one, so buy your boxes. If you need a warehouse at the port, ask for the green one. Nobody can take the letter back without you. The papers bring you the money on the same day, because I signed for sight. And next year we make one that fills up by itself. But which papers must Hassan bring? One of them is worth as much as all the dates together. Whoever holds it can go to the port and take them. Which one is it? The folder goes back on the shelf. The red ink is still red, says Thimmaiah. The man who wrote it is my uncle."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

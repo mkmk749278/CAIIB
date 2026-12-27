@@ -1,0 +1,150 @@
+<title>C08 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C08 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/C/C08/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Who owes you the money? + How it behaves + The coin that nobody owes you + Sorting the names + A sandbox for new ideas + What technology has changed for us + Sujanpur, Beas Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N080)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N080", "text": "Our clerk Thimmaiah has laid a ten-rupee note next to his telephone, and he looks from one to the other as if he waited for them to shake hands. Do not laugh. The question is a good one. Bheemappa, the tea seller, asked it. Could the money itself live in the phone, like a note in the pocket, without a bank in between? It can. And its picture on the screen even shows a ten-rupee note. But first we must see why UPI is not that. If you have one hundred rupees in our bank, who owes them to you? Our bank. If it broke down, you would have to queue. And the note on the table? The Governor has signed it, he promises to pay. That is a debt of the Reserve Bank. Now make that note out of numbers instead of paper. The same promise, by the same Reserve Bank. That is the digital rupee. Everywhere in the world such money is called Central Bank Digital Currency, CBDC. So it is real money. By law it counts as money for every payment. It is legal tender. One digital rupee is always one paper rupee. You can change it back at any time. Will it chase away our notes? No. It stands next to them. You pay a shop by UPI, and another shop with the digital rupee. In which of the two does money move from one bank account to another? In UPI. The digital rupee goes from wallet to wallet. If it is like a note, it must behave like a note. Does a note in your pocket earn interest? No. So the digital rupee earns none either. And a note does not tell anybody where you spent it. With small sums the digital one tells nobody either, it is anonymous. With large sums it can be traced. It comes in denominations, from fifty paise up to two thousand rupees. And there are two kinds of it. The one for you and me is the retail one. It works with tokens, like coins. The other one is for banks among themselves, when they settle government bonds. The wholesale one. It works with accounts. Both are still being tried out, that is called a pilot. The large one came first, on the first of November twenty twenty-two. The small one followed one month later, on the first of December. Four sentences. It is issued by RBI. It earns three per cent interest. It takes the place of cash. It makes payments safer. Which two are wrong? That it earns interest, and that it takes the place of cash. Then Lingaraju comes in, the tailor, and he is proud. I have digital money too, he says. Bitcoin. My nephew bought it for me. Our manager Gowri asks him the question of today. Who owes it to you? He thinks for a long time. Nobody, he says at last. That is the whole difference. Bitcoin has no central bank, no company, no state behind it. It began in two thousand and nine. Somebody who calls himself Satoshi Nakamoto invented it. Nobody knows who that is. There can never be more than twenty-one million of them. In our country it is not legal tender. A shop may say no to it, and most of them do. But is it forbidden? RBI once told the banks to keep away from it. The Supreme Court struck that down in March twenty twenty. So a bank cannot use that old RBI circular as a reason to refuse service any more. Even so, the bank must still carry out strict checks on such a customer. Bitcoin and the digital rupee. In which one does someone promise to pay you? The digital rupee. In the paper you get a row of names, and you must sort them. So let us sort. Which ones have a central bank behind them? Our digital rupee. The Sand Dollar of the Bahamas. The eNaira of Nigeria. And China has one too. And which ones have none? Bitcoin, Ethereum, Ripple, Litecoin. In between there are some that are tied to a real currency. One coin, one dollar. Those are stablecoins. And the gold coins in your nephew's game? They count only inside the game. All of them together are digital currency. But only some of them are cryptocurrency, and only a few are from a central bank. Sand Dollar, Ripple, eNaira, Litecoin. Which two are not issued by a central bank? Ripple and Litecoin. Lingaraju's nephew has another plan. An app that lends money to tailors by looking at their stitches. May he simply begin with real people? There is a place for that. The regulatory sandbox. A sandbox is a small playground for children. You may try things, but there is a fence around it. RBI looks on, and only a few customers take part. If it goes wrong, nobody loses much. He needs a company with a net worth of at least ten lakh rupees. In older books it is twenty-five. And one round of tests should be over within nine months. Anyone who is sent home may come back with the same idea only after six months. His company has a net worth of fourteen lakh. In an old book he reads twenty-five. May he apply today? Yes. Today ten lakh is enough. So money itself has gone digital, and with it the whole bank has changed. Gowri looks around in our own room. When I began, she says, there were nineteen of us, and people waited for an hour. Cheap internet and the phone have changed that. A payment at the counter costs the bank a lot, one in the phone almost nothing. But it also brings a new worry, and the paper asks for it. If two banks become one, and their computers do not understand each other, it takes years. So nobody can say any more that computers are only an extra for a bank. Two banks merge. One runs a core banking software called Finacle, and the other runs a different one. What is the biggest problem: the branches, or the computer systems? The systems. Now some practice. Take your ten rupees with you, and come to Sujanpur, on the river. There Rajni at Beas Commercial Bank has a wallet on her phone that some people do not believe in. Baldev, a shopkeeper, says, this digital rupee is only a voucher, I need not take it. What does she answer? It is legal tender, like a note. Surinder keeps forty thousand digital rupees in his phone, and he waits for the interest. How much will he get? Nothing. He asks for a loan, and he offers his bitcoin as money that everybody must accept. Is it? No. It is not legal tender. And a young company that was sent home from the sandbox in June, wants to try again in September. What does the rule say? Too early. It must wait for six months. Five from the paper. One. Who issues the digital rupee? The Reserve Bank of India. Two. Does the retail kind work with tokens, or with accounts? With tokens. Three. Which country has the Sand Dollar? The Bahamas. Four. Under what name was bitcoin invented? Satoshi Nakamoto. Five. Which pilot came first: the wholesale one, or the retail one? The wholesale one, on the first of November twenty twenty-two. The note goes back into the purse, so let us quickly check three things from memory. One. Which question separates the digital rupee from bitcoin? Who owes it to you? Second. Small payments and large ones. What does the digital rupee do with your name? Small ones stay anonymous, and large ones can be traced. And the last one. What is a regulatory sandbox used for? To try a new idea with a few real customers, under the eyes of RBI. Lingaraju says it to his nephew on the phone, and quite loudly. Yours has nobody behind it. Theirs has the Reserve Bank behind it, and it is worth a rupee, today and tomorrow. It brings no interest, and it does not replace the notes. But if somebody asks who will pay me, I have an answer. The nephew does not answer. A friendly voice does, that says, please press one. Is that a man? Thimmaiah has found out what the two have in common, his note and his phone. Neither of them, he says, ever stays with me."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

@@ -1,0 +1,150 @@
+<title>C01 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C01 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/C/C01/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + A book as heavy as a child + Four steps + Why the screens are still on + One heart for all branches + What it can do, and what it cannot + Samudrapur, Kolar Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N084)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N084", "text": "There was a bang in the street, and now you cannot see your own hands. The transformer has burnt, all of Hosapete is dark, and in Kadamba Bank one hears only the fan running down. But look, the screens are still on. How is that? And if they too went off, would the money of our customers be gone? No. It is not in this room at all. How it moved out of this room, that is our story. On the bench sits Pampapati. He was a clerk here until nineteen ninety-two, and he comes for the cool air. In my time, he says, the power could go off as it liked. Each customer had a page in a thick book, the ledger. I wrote every rupee by hand, and in the evening it never agreed. We looked for eleven rupees until nine o'clock. And if Basappa wanted money in Ballari? Then he had to come here. He was a customer of this book, not of the bank. So why did banks bring in computers? For faster service. For books that agree. For better figures for the head office, so that they can decide well. And for more work done in a day. One reason was never on the list. To send people away. Which one is not an aim of computerisation in a bank: better service, fewer staff, or quicker reports? Fewer staff. It did not come in one night. It began around nineteen eighty. Then RBI asked a man to plan it, C. Rangarajan. Two committees were formed under him. The first was in nineteen eighty-three. It said, put machines on the counters. And let machines read the cheques in the big cities. The second was in nineteen eighty-eight. It said, now the whole branch, and then connect the branches with each other. Pampapati remembers the first machine. It stood on one counter and knew only its own customers. It was called the Advanced Ledger Posting Machine. Then came a bigger one in the back room, the mini-computer. In the evening it worked through the whole pile of the day. Then one computer for the whole branch, and all counters were connected to it by a cable. That was Total Branch Automation. But still, the data stayed inside these four walls. If you went to Ballari, nobody knew you. And then the fourth step. All branches on one great computer, far away. That is core banking. From that day on Basappa was a customer of the bank. In a branch all four counters share one server in the back room. A customer from the next town cannot draw money there. Which step is that? Total Branch Automation. Which committee wanted the machines on the counters, the first of eighty-three, or the second of eighty-eight? Eighty-three, the first one. It is still dark outside. So who feeds the computers now? There is a grey box under the stairs, and it hums. It is the UPS, the uninterruptible power supply. When the current goes away, it gives current from its batteries. A computer that is cut off in the middle of a payment can spoil the payment. And it does more. Our voltage fluctuates, sometimes too high, sometimes too low. The box keeps it steady. Two main parts work in it, and the paper asks for them. One charges the battery, the rectifier. It turns the current from the wall into battery current. The other one turns it back, for the computer. That is the inverter. There are three kinds. The simple one sleeps, and wakes up when the power fails. That takes the blink of an eye. It is the offline UPS. The second kind also corrects small jumps by itself. It is called line-interactive. And the best one never sleeps. All current always goes through it, so there is no gap at all. That is the online UPS. For servers you take this one. A bank wants a box for the computer that serves all its branches. Not one moment may be lost. Which kind? The online one. Which part turns the battery's current back for the computer? The inverter. The power is back, everybody says ah, and Keerthana types on. Where does it go, what she types? Into another city, to our data centre. Core is not only a nice word. The letters stand for Centralised Online Real-time Exchange. Centralised, all in one place. Online, always connected. Real-time, at this very second. Think of a hotel. In front there is the waiter, that is her screen. She asks and she gets, but she cooks nothing. Behind him is the kitchen. There are the rules. May he draw so much? Is the cheque stopped? And behind the kitchen is the store room, with all accounts in it. That is the database. So three rooms, or three tiers. And no account is kept in the branch any more, so the branch needs no big server of its own. And if the data centre burns down? There is a second one, in another part of the country, with a copy of everything. It must not stand where the same earthquake reaches it. Keerthana's screen is broken. Are Basappa's figures lost? In which of the three rooms are they? They are safe, in the store room, the database. What did we gain from it? Basappa can draw his money in Delhi, and at midnight, round the clock. He has one number for all his accounts, the customer number. So we see him once, and not five times. The interest is calculated by itself at night. A new kind of deposit can be started in one evening, in all branches. The branch need not make copies in the evening, or long lists for the head office. All that is done in the centre. And because everything is in one store room, the bank can look through it for patterns. That is called data mining. Now a sentence that sounds good, but is too narrow. Core banking connects branches so that they can share customer data. It does far more. You can do your business in every branch. And here is a second exam trap statement: that core banking's primary aim is to increase profit. No. Its first aim is service, one place, all day. Who makes such software? Three names are enough. Finacle, BaNCS, written with a C and an S at the end, and Flexcube. And what is not a part of core banking? In the paper they hide it among the real parts. Accounts, loans, remittances, the general ledger, all that is core banking. The office e-mail is not. Finacle, Flexcube, Adobe. Which one is not core banking software? Adobe. It makes programs for pictures and PDF files. Of these three, which one does core banking not do: pay out a loan, sort the e-mails, or calculate the interest? Sort the e-mails. In another town the power stays on, but the questions are the same. In Samudrapur, Meenal at Kolar Commercial Bank must explain her work to a school class. A boy asks, if thieves carry away this computer, do they have my father's money? What does Meenal say? No. The accounts are in the data centre. Dinkar, her peon, says that the bank keeps the second data centre in the next street, because it is handy. Can that be right? No. The same earthquake would take both. A teacher, Ranjana, thinks that every branch must have its own big server. Is she right? No. That was in the time of Total Branch Automation. And a girl asks what the humming box does. In one sentence? It gives steady power when the electricity fails, so that no payment is spoiled. Five from the paper. One. When was the first Rangarajan Committee formed? In nineteen eighty-three. Two. What does CORE stand for? Centralised Online Real-time Exchange. Three. What are the two main parts inside a UPS? The rectifier and the inverter. Four. In core banking, whose customer is Basappa: the branch's, or the bank's? The bank's. Five. Core banking gives service round the clock. And, its first aim is profit. Which of the two is wrong? That its first aim is profit. The fan turns again, and three things. One. The four steps, starting from the first machine? The posting machine on the counter, the mini-computer, the whole branch, and core banking. Second. The three rooms of the hotel? Waiter, kitchen, store room. That is screen, rules, and database. And the last. Which UPS has no gap? The online one. Pampapati stands up slowly. So my book is now in another city, he says, and once more in a third one. The girl in front only asks. The rules sit in the middle. And you have a box under the stairs, so that she can go on asking when it is dark. We had candles. But one thing he does not believe. If she types a wrong number, one zero too many, who notices it? I had a head clerk for that. He takes his umbrella, although it is not raining. For the transformer, he says."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

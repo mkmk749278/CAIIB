@@ -1,0 +1,150 @@
+<title>B09b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B09b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/B/B09b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + To keep what you have + To count one against the other + Which debt first? + To hand over a claim + Who comes first? + Amalner, Bori Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N062)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N062", "text": "You came at the right moment. At Kadamba Bank in Hosapete two men are holding the same cheque, one at each end. Neither of them pulls, because it could tear. One is our clerk Thimmaiah. The other is Irfan, who sells tyres. He brought us the cheque last week, to collect it. Now he wants it back. But his loan was due yesterday, and he has not paid. May we keep the cheque? That was your question. We may. And the right that lets us do it has a short name. Lien. A lien is the right to keep a thing that is already in my hands, until I am paid. A tailor has it too. No money, no trousers. But the tailor may keep only these trousers for this bill. A bank may do more. It has a general lien. It may keep whatever came to it in its work as a banker, for everything that he owes. That is Section one hundred and seventy-one of the Contract Act. And nobody has to sign for it. The law gives it to us. Judges have gone further. They call the banker's lien an implied pledge. So after a notice we may even turn the cheque or the bond into money. And when does it not work? When he gave us the thing for a special purpose, or we have agreed on something else. The box in safe custody. What lies in his locker. Money that he only holds for others. Irfan owes us money. We have three things of his. A cheque that we are collecting. A sealed box in safe custody. And share papers that he forgot after we collected the dividend. On which ones do we have a lien? On the cheque, and usually on the shares. Not on the box. Now a different case. He owes us forty thousand on the loan. And in his savings account there are fifty-five thousand. Must we send him a letter and wait? No. We may adjust the one against the other. Then he owes nothing, and fifteen thousand is left. This is the right of set-off. With a lien we keep a thing. With a set-off we adjust money against money. That is the whole difference. There are conditions. The debt must be due today, and the sum must be certain. And both accounts must belong to the same person in the same role. So his own loan against the account of his wife? No. Against an account that he holds as a guardian? No. Irfan's loan is due next March. Today he has money in savings. Can we adjust it right now? No. The debt is not due yet. Then he does come with money, twenty thousand. And he has two loans with us, an old one for the shop and a new one for the van. Which of them becomes smaller? This question is called the appropriation of payments. First, he decides. If he says, for the van, then it is for the van. Second, if he says nothing, we decide. We may even choose a time-barred debt, one that is too old to take to court. And third, if nobody says anything, the oldest debt goes first. In banking, this is called Clayton's rule. Irfan puts the money down and says, take it, any loan you like. Who chooses now? We do. Now Irfan shows us his notebook. A bus company owes him three lakh for tyres. Give me a loan on that, he says. Can you put it in a safe? Can he keep it in the yard? No. It is not a thing. It is only a right to get money. Such a right is an actionable claim. And you know from the life policy how such a right is given to somebody else. By assignment. He is the assignor, we are the assignee. The law for it is not the Contract Act. It is the Transfer of Property Act, Section one hundred and thirty. This has come ten times in past exam papers. For the life policy there is a law of its own beside it, the Insurance Act, Section thirty-eight. There it can be written on the policy itself, or on a separate paper. What is needed? One paper, signed by him. From that moment the claim is ours. Must the bus company be told before? A common exam trap says yes, and that is wrong. The assignment is good without any notice. But it is wise to tell them. Otherwise they pay Irfan in good faith, and we are left looking at an empty notebook. And one more trap. He can assign what he is to receive. He cannot assign what he owes. Three things are offered as security. The bills that a hospital must pay him. His delivery van. Forty tyres behind our lock. Which one goes by assignment? The bills. The van is hypothecated, and the tyres are pledged. Mrs Pushpalatha has a National Savings Certificate from the post office, pledged with us. Now she has died, and her loan is open. Her nephew comes. I am the nominee, he says, so it is mine. Who is first? We are. The pledge was registered at the post office. He gets what is left after us, and even that he only takes for the heirs. Now some practice. We go to Amalner, an old mill town on the river Bori. Gulab works at Bori Commercial Bank, and he likes clear cases. Rubina left her jewels in a sealed box for the time of her journey. Her loan is overdue. Can Gulab keep the box? No, not under a lien. It is there for one purpose only. Bhikaji has a savings account with thirty thousand. His loan instalment of twelve thousand was due on Monday. What right helps Gulab, and how much is left? Set-off. Eighteen thousand is left. Nalini assigned her book debts in writing. Nobody told the hospital, and the hospital paid her. Was the assignment void? No, it was good. But the hospital has paid correctly too. So write that letter the next time. A man has three loans. He pays something, says nothing, and the bank says nothing either. Which loan is reduced? The oldest. Five from the paper. One. Which Act governs the assignment of a debt? A: the SARFAESI Act. B: the Transfer of Property Act. C: the Sale of Goods Act. B. Two. Section one hundred and seventy-one gives the bank which right? The general lien. Three. A credit balance is used up against a debt that is due. What is it called? Set-off. Four. A payment is divided among several debts of one debtor. What is that called? Appropriation. Five. Match them. Gold loan, car loan, home loan, life policy. Which charge does each one have? Pledge, hypothecation, mortgage, assignment. Irfan has let go of the cheque, so let us do a quick three-question recap. One. What does a lien hold, and what does a set-off adjust? A lien holds things and papers, and a set-off adjusts money against money. Second. Who chooses the debt first, who second, and what comes third? The debtor, the creditor, then the oldest debt. And the last. Is a notice needed to make an assignment valid? No. A signed paper is enough. Before he goes, Irfan repeats it slowly. The bank may keep what it already has. It may count my money against my debt. When I pay, I say for which loan. Unpaid bills I can sign over. But my box is my box. Of the four charges only one is left, and it is the heaviest. Our manager Gowri's brother wants a loan on his house. But he wants to go on living in it. And he says, take the papers of the house, that will be enough. Is it? Irfan drives off. On his van it says, tyres for every road. Thimmaiah notes the number, because the van is hypothecated too."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

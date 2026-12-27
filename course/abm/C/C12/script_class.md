@@ -1,6 +1,6 @@
 # C12 · "Software Firms, the Loan System, and Other Working Capital Questions" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C12_r1.md`), corrected by Claude; sums and rules checked · software yardstick taught as the earlier RBI circular (Loans and Advances master circular 2.3.17), not in the 2025 Directions; blind listening r1: 8 / 8 / 9 / 9 · second listen before recording, 27 Dec 2026, r8: 7 / 7.5 / 9 / 8.5, mended, heard again
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C12_r1.md`), corrected by Claude; sums and rules checked · software yardstick taught as the earlier RBI circular (Loans and Advances master circular 2.3.17), not in the 2025 Directions; blind listening r1: 8 / 8 / 9 / 9 · second listen before recording, 27 Dec 2026, r8: 7 / 7.5 / 9 / 8.5, mended, heard again · second listen before recording, 27 Dec 2026, r9: 9 / 9 / 9 / 9, mended
 - Syllabus: C3.5 (software, loan system, CP). Facts with opened sources: `gemini_ABM_SCRIPT_C12_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Indrayani Commercial Bank, Solapur: Aarti, Milind; Vidyut Cables Limited.
@@ -251,7 +251,7 @@ N051 · Four safeguards stand beside A three. A Scheduled Commercial Bank must a
 
 > 1 C: "CP Safeguards: Scheduled Bank IPA · No grace period · No underwriting / co-acceptance / call-put options · Buyback only after 7 days" [F9]
 
-N051a · Keep four last operational limits on Commercial Paper ready for the exam: all individuals together may take at most twenty five per cent of an issue. The deal must be settled within four working days. And the company can buy its paper back only after seven days, with the same offer to all investors.
+N051a · Keep three last limits on Commercial Paper ready for the exam. First, all individuals together may take at most twenty-five per cent of an issue. Second, the deal must be settled within four working days. Third, the company can buy its paper back only after seven days, with the same offer to all investors.
 
 
 > 1 C: "Individuals and HUFs: up to 25 % of an issue · settlement within T + 4 · buyback only after 7 days"
@@ -301,7 +301,7 @@ N060 · The common slip is to treat Indrayani Bank as exempt because its own sli
 
 N061 · Question two: Indrayani Bank's share is one hundred crore rupees, including ten crore rupees of export credit and ten crore rupees of inland bills limit. What is the eligible base after exclusions, and what is the minimum Working Capital Loan required from Indrayani Bank?
 
-> 1 B: "Case Q2: Share ₹100 cr − Export ₹10 cr − Inland bills ₹10 cr → Eligible base & Min WCL?" · H: 10 s
+> 1 B: "Case Q2: Share ₹100 cr − Export ₹10 cr − Inland bills ₹10 cr → Eligible base & Min WCL?" · H: 15 s
 
 N062 · Subtract ten and ten from one hundred to get an eligible base of eighty crore rupees. Multiply eighty by sixty and press the per cent key, and you get forty-eight crore rupees as the minimum Working Capital Loan.
 

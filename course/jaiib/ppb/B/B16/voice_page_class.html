@@ -1,0 +1,150 @@
+<title>B16 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B16 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/B/B16/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + The promise between two strangers + Who is who + Papers, not dates + One rule book for the world + How large a letter does he need? + Karanja, Adan Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N070)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N070", "text": "Try one. Siraj has opened a box of dates on the counter of Kadamba Bank in Hosapete, and he goes from chair to chair with it. They are from Basra, and they are very sweet. He wants two thousand such boxes. Hassan in Basra sells them. But the two have never met. Hassan says, first the money, then the ship. Siraj says, first the ship, then the money. So nothing moves. A bank can go between them. You had a question with that: the papers are right, but the boxes are full of sand. Does the bank pay? It pays. That sounds terrible, and in ten minutes you will see why nobody can do it differently. Siraj goes to us, his bank. We write to Hassan: send the boxes, and bring the papers that we list here. If they are right, we pay you. This letter is a letter of credit, an LC. Now look what has changed for Hassan. He need not trust Siraj any more. He trusts a bank. And after the ship has left, he need not wait either. He takes his papers to a bank in Basra, and gets his money there. On the day of the promise we pay nothing. So it belongs to the same family as the bridge builder's guarantee. For whom do we do that? For a customer who has a loan account with us. For others only in a few cases, for example if he puts the whole sum in cash beside it. Who gains from the letter of credit most, if the buyer turns out to be a cheat: the seller, or the buyer? The seller. Let us give everybody a name. Siraj asks for the letter. He is the applicant. RBI also calls him the obligor. We write it. We are the issuing bank. Hassan will get the money. He is the beneficiary. But Hassan has never seen our stamp. How does he know that the letter is real? A bank in Basra checks it and hands it over to him. That is the advising bank. Does the advising bank promise him any money? No. It only says, this letter is genuine. Hassan is careful. I do not know India, he says, I want a promise from my own bank too. If a bank in Basra adds its own promise, it is the confirming bank. Then the bank that takes his papers, checks them, and gives him the money. That is the negotiating bank. And it wants its money back from us, sometimes through a third bank, where we keep an account. That is the reimbursing bank. One bank says only, the letter is genuine. Another one says, I promise too. What are the two called? Advising, and confirming. And on whose request is a letter of credit opened? At the request of the buyer, the applicant. So, the sand. The boxes arrive, Siraj opens one, and it is full of sand. The papers were perfect. Why do we pay? Because we are bankers, not date traders. We cannot fly to Basra and open boxes. We can read papers. If each paper is right, we must pay. But then right means exactly right. If the letter says two thousand boxes, and the paper says two thousand cartons, Keerthana calls Gowri. So these two always go together. We pay only if the papers fit. And if they fit, we do not ask anything else. And the sand? For that Siraj must go after Hassan himself, by their contract. If the papers arrive and Siraj has no money, does Hassan suffer? No. We promised, not Siraj. We pay the whole sum of the papers, up to the sum of the letter. And then it becomes a loan for Siraj, and counts with his others. A bank in Basra has paid Hassan. Siraj is bankrupt. Who must give that bank its money back? We, the issuing bank. How can a bank in Basra and a bank in Hosapete understand each other? They have one book. It is made by the International Chamber of Commerce, and it is called UCP six hundred, the Uniform Customs and Practice for Documentary Credits. It has thirty-nine articles, and it has been in force since the first of July two thousand and seven. For papers that come by computer there is a small extra book, the e-U-C-P. In past exams this book has come eight times. So say it once for me. Which rules are for letters of credit? UCP six hundred. Siraj does not buy once. He buys for three hundred and sixty lakh a year, always on letters of credit. How large must his limit be? From the day of the order until the ship leaves it is thirty days. Then he has sixty days to pay. So one letter lives for ninety days. How often does that go into a year of three hundred and sixty days? Four times. So he needs a quarter of his yearly purchases at one time, ninety lakh. A cycle mill buys for two hundred and forty lakh a year. Its letters live for sixty days. How large is the limit? Forty lakh. Six rounds in a year. One small number more. Another bank may buy the papers that we have promised to pay. How much capital must it keep aside for that? It need not look at Siraj, it looks at us, a bank. So the risk weight is only twenty per cent. See how it goes at another desk. In Karanja, where they press cotton, Neelam at Adan Commercial Bank has five papers from Shanghai. Mister Thakare imports toys. They are broken. The papers are perfect. He says, stop the money. What does she do? She pays. Zulfikar's papers say, forty-nine machines. The letter says, fifty. Must she pay? No. They do not fit. A bank in Shanghai has only passed on Neelam's letter to the seller. Now the seller wants money from it. Must it pay? No. It only said that the letter is genuine. A mill buys for one hundred and eighty lakh a year, with one hundred and twenty days for each letter. Which limit does she write down? Sixty lakh. Five from the paper. One. In a letter of credit, with what does a bank deal: goods, or documents? Documents. Two. Which bank tells the seller that the letter is genuine? The advising bank. Three. Since which year has UCP six hundred been in force? Two thousand and seven. Four. The buyer cannot pay. Who pays the seller? The issuing bank. Five. Bills bought under a letter of credit. Which risk weight: twenty, fifty, or seventy-five per cent? Twenty. Wipe your sticky fingers, and three things. One. Four names: who asks, who writes, who gets the money, who only passes it on? Applicant, issuing bank, beneficiary, advising bank. Second. Why does the bank pay for sand? Because it deals with papers, and they were right. And the last. How do you find the limit? Yearly purchases, divided by how often the letter goes round in a year. Siraj sends Hassan a voice message, and we may all listen. My bank promises you the money, not I. Another bank near you will tell you that the letter is real. Bring exact papers. And if you send me sand, my friend, the bank will pay you, and then I will come to Basra. Hassan answers in the night. He needs money before the harvest, to buy the boxes. And he asks, can I have a letter with a red line in it? What could that be? Keerthana has eaten eleven dates. They were a sample, she says. Strictly in accordance with the documents."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

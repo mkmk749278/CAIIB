@@ -1,0 +1,150 @@
+<title>B13b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B13b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/B/B13b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + The people's court + Too old for any court + Longer clocks and shorter ones + Parseoni, Pench Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N059)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N059", "text": "It is Sunday, and still we are at work. In the yard of the court in Hosapete there are plastic chairs, a banner and a big pot of tea. Take two chairs, one for you and one for our clerk Thimmaiah's knee. Eranna, an old potter, owes Kadamba Bank four lakh. He would give three today, if we stop writing letters. You were asked for a place where both sides can make peace. You are sitting in it. This is a Lok Adalat, a people's court. Here nobody wins. Both give a little. Who puts up the chairs? The legal services authorities, in the State, in the district, and down to the taluk. There is a law for it, the Legal Services Authorities Act of nineteen eighty-seven. Does Eranna's case have to be in court already? No. It may lie there for years, or it may never have started. Both can come here. For a bank there is an upper limit. Up to twenty lakh rupees. In very old notes you will find five. And there is something that may never come here, a serious crime. The law has crimes that the two sides can settle between them, compoundable offences, and crimes that they cannot. Only the first kind may come. So Eranna and our manager Gowri talk, and a retired judge pours tea. They meet at three lakh twenty thousand. The judge writes it down, and both sign. This paper is the award. What is this paper worth? As much as the decree of a civil court. What do you think, tomorrow, if Eranna's nephew tells him he should have paid less, can he appeal? No. Not in any court. It is final for both. There is also a Lok Adalat that does not go home on Sunday evening. The permanent one, for buses, post, water, power, and other public services. Three papers lie on the table. A bank loan of fifteen lakh that is not yet in court. A murder. And a bank loan of thirty lakh. What can be settled here? Only the loan of fifteen lakh. Suma, his granddaughter, studies law in Dharwad. She asks something quite clever. My grandfather's note is from twenty twenty-two. Could the bank have sued him at all? You know this clock from the loan papers. It is the limitation period, and for an ordinary loan it runs three years. What would you guess, if the bank comes after four years and Eranna says nothing about it in court, does the judge have to spot it himself? He must. He has to dismiss it, even if nobody says a word. But the clock can be turned back to zero, in two ways. In both he must act before the time is over. First, he writes and signs: I still owe this money. That is an acknowledgement of debt. Second, he makes a part payment, and it is recorded in his own handwriting or signed by him. So how was it with Eranna? In twenty twenty-four he paid ten thousand and signed for it. So his three years began again. A note of the first of May twenty twenty-three. He signs an acknowledgement on the first of April twenty twenty-six. Until when can the bank sue? Until the first of April twenty twenty-nine. It counts from the day of the signature, not from the end of the old time. If a house is mortgaged, the clock is slower. To have the house sold, twelve years. And to take the house permanently instead of selling it, that is foreclosure, thirty years. Three, twelve, thirty. Which is for the house that we want to sell, which for a simple note, and which for foreclosure? Twelve, three, thirty. Suppose someone has lost his case and wants to appeal. To the High Court he has ninety days. To any other court thirty. And two that you have met before. A customer who goes to the consumer commission has two years. And one who goes to RBI's Ombudsman has ninety days after the bank's answer, or after its thirty days are over. In old notes it is one year. Which one is the longest of these: consumer commission, Ombudsman, or an appeal to the High Court? The consumer commission, with two years. Now some practice. We are in Parseoni, at the edge of the tiger forest. Lokesh at Pench Commercial Bank has never seen a tiger, only files. Rabia made peace with the bank in a Lok Adalat for two lakh. A month later she finds that too much. Where can she appeal? Nowhere. Mister Wankhede owes twenty-six lakh. He would like to go to the Lok Adalat. What does Lokesh tell him? That is too high. The limit is twenty lakh. Tekchand's note is dated the second of January twenty twenty-three. He has signed nothing since. Today is the tenth of February twenty twenty-six. Can the bank still sue? No. Three years ended in January. But his shop is mortgaged for the same loan. Is that lost as well? No. For the shop the bank has twelve years. Five from the paper. One. What is the highest bank claim that a Lok Adalat may settle? Twenty lakh. Two. Which is false? A: it takes cases before they go to court. B: one can appeal to the High Court. Which one? B is false. Three. How many years does a bank have to ask for foreclosure? Thirty. Four. How many days do you have for an appeal to the High Court? Ninety. Five. A borrower signs an acknowledgement after four years. Does the clock start again? No. It came too late. The tea pot is empty, so let us quickly check three things from memory. One. What is an award of the Lok Adalat equal to? To the decree of a civil court. Second. How can a borrower start the clock again? Two ways. He signs a written acknowledgement that he owes it, or makes a part payment recorded in writing, both before the time expires. And the last. Three numbers: a note, a mortgaged house, foreclosure? Three, twelve, and thirty years. Suma explains it to her grandfather, and he nods at each point. Here we shake hands, and nobody can undo it. If you had waited three years without a signature, they could do nothing with the note. But you are honest, you signed. And they could still have gone after our house for twelve years. At the next table somebody shouts. I only said that my friend is a good man, and now I must pay for him? What did he sign? And is a promise to pay for a friend the same as a promise to make good a loss? Eranna gives the judge a small clay cup. For your tea, he says. It is worth more than it looks, but please do not write that down."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

@@ -1,0 +1,150 @@
+<title>A06b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A06b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/A/A06b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Warm-up + Companies: Birth, Kinds, and Who Owns Them + The Two Booklets, Starting Business, and Operating the Account (N001–N032)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N032", "text": "Welcome back to Kadamba Bank in Hosapete. The other two trustees have come too, as Gowri asked, so today there are not enough chairs at Keerthana's desk. Srinivas packs spices, and he has a new company with a new letterhead. Meenakshi looks after a temple and its school, and she carries a green deed. And Hanumantha is the secretary of the weavers' cooperative society. Keerthana reaches for the partnership form. Gowri holds her wrist. None of the three is a partnership, she says. A company, a trust and a society were each born in another way. So ask each of them three things. Show me that you exist. Show me what you are allowed to do. And who may sign? Srinivas is quick. He lays a stamped paper from the Registrar of Companies on the glass. Born last month, he says. Thimmaiah nods. That is the Certificate of Incorporation. It is the final, conclusive proof that the company exists. Why does a company need a birth certificate, asks Keerthana. Because in law it is a person of its own. You remember the LLP, it was the same there. Srinivas may die, and his company lives on. That is perpetual succession. On the letterhead is the word Limited. What is limited, asks Keerthana, its life? Thimmaiah laughs. No. What the owners can lose, if it fails. And there are three ways to answer that. In most companies an owner can lose only the part of his shares that he has not paid yet. That is limited by shares. In some he has promised a fixed sum for the day the company closes. That is limited by guarantee. And in an unlimited company he can lose everything. Srinivas has heard of a fourth one, limited by liability insurance. Gowri shakes her head. The law knows no such company. But the exam does, as a wrong option. Srinivas has four owners on his list. Is that too many, he asks, or too few? That depends on which company you want. You can build one for yourself alone, one for a closed circle, or one for the whole town. Alone, says Srinivas, that is my sister. She sells pickles, and she wants no partner. Then she needs a One Person Company, an OPC. It is a private company with one member. She must be an Indian citizen, but she may live in Dubai. But a company does not die, says Keerthana, and its only owner can. Exactly. So she must write one more name into the company's charter, and that person must agree in writing. This is the nominee. If something happens to her, he becomes the member. And if she wants investors one day, must she wait two years? No, says Gowri. She may change it into a private or a public company at any time. The two years, and the old limits on its size, ended in twenty twenty-one. You yourself chose the closed circle, the private limited company. It has at least two members and at most two hundred. Your workers who hold shares are not counted, and two people who hold a share together are counted as one. An old book says fifty. That was before twenty thirteen. A closed circle does not shout in the market. So a private company may not invite the public to buy its shares. You see it in the name: it ends with Private Limited. And if I want to sell shares to all of Hosapete? Then you need a public limited company. It begins with seven members, and there is no upper limit. Its name ends with Limited alone. These numbers have come up often in past exams. Srinivas has one worry. A big public company wants to buy most of my shares. Do we stay private? On your letterhead, perhaps. In law, no. A company under a public company is treated as public itself. It is called a deemed public company. Now you. A small dairy company has forty members, and nobody may sell a share to an outsider. A listed food giant buys sixty per cent of it. The manager says, nothing has changed, we are private. Is he right? He is wrong. Its new parent is a public company, so the law treats the dairy as public too. Outside the window a lorry of the sugar mill goes by. The State owns half of that mill, says Srinivas, so that is a Government company. Half is not enough, says Gowri. With fifty per cent you can still lose the vote. It must be at least fifty-one per cent of the paid-up share capital, the money that the owners have really paid in for their shares. The Centre may hold it, or a State, or several of them together. And a company under a Government company is one too. Try a quick sum. A power company has ten crore rupees of paid-up share capital. The Central Government holds two point six crore, and a State Government holds two point five crore. Is it a Government company? Yes. Two point six plus two point five is five point one crore. Divide by ten and multiply by one hundred: fifty-one per cent. The other way: fifty-one per cent of ten crore is five point one crore, right on the line. Birth is clear. Now the second question: what may this company do? Srinivas has two thick booklets for that. Why two, asks Keerthana. One is for the world outside, says Gowri. The other is for the people inside. The one for the world is the Memorandum of Association, the MOA. It has six clauses. Who are you? That is the name. Where do you live? The State of the registered office. And what will you do? The objects. Then the money. How much can the owners lose, that is liability. How big is it, that is share capital. And at the end the founders sign for their first shares, that is subscription. In your sister's company the nominee stands here too. The names of managers do not. A banker opens the objects clause first. Srinivas packs spices. Suppose he borrows from us to run a cinema, and the objects say nothing about a cinema. Then the loan is outside the company's powers. Lawyers say ultra vires. It is void, and we may never see the money again. This has come up often in past exams. The booklet for the people inside is the Articles of Association, the AOA. How are meetings held? How much may the directors borrow? If they go over that limit, but stay inside the memorandum, it can be healed. The shareholders may approve it afterwards. Two companies want a loan. The first one stores potatoes, its objects say only cold storage, and it wants to build a petrol pump. The second stays with its potatoes, but its directors borrow more than the articles allow. Which of the two can the shareholders still save? Only the second. That was a mistake against the articles. The petrol pump is outside the memorandum. It is ultra vires and void, and nobody can approve it afterwards. So Srinivas is born, and he sells what he promised to sell. Then give me the loan today, he says. One thing first, says Gowri. Have your founders really paid for their shares? The directors must declare that to the Registrar, in Form INC twenty A. They have one hundred and eighty days for it, from the birth of the company. And until it is filed, the company may not start its business, and it may not borrow. He has the receipt with him. Good. Now Keerthana collects the papers of the company: the certificate, the memorandum, the articles, and its PAN. And who holds the pen? A company has no hand. So the Board of Directors meets and writes down who may open the account, who signs, and up to what amount. That is the Board Resolution. If somebody acts under a power of attorney, we take that too. Behind the paper there are people, and we want to see them. We do the KYC of everybody who signs. And of the beneficial owner: anybody who holds more than ten per cent of the company, or of its profits. My brother and I will sign every cheque together, says Srinivas. And if somebody copies my brother's signature? You know this rule from the joint account. One of the two is forged, so the whole cheque is worth nothing. And if he signs a cheque on Monday and dies on Tuesday? In the dal mill we had to stop the account. Here we do not. The company lives, and the cheque was good when he signed it. We pay it, unless the company stops it. Srinivas has one more plan. His cousin has a partnership firm. Can my company become a partner there? Yes, if your memorandum allows it. An officer signs for it under a Board Resolution. But be careful. Your company is then liable for the debts of the firm like every other partner, jointly and severally."}]}, {"file": "part_2.mp3", "section": "Meenakshi's Trust, and Hanumantha's Society + Ballari, Tungabhadra Bank + Five questions, the way they come in the paper + From memory (N033–N071)", "turns": [{"speaker": "Teacher", "first": "N033", "last": "N071", "text": "He gives his chair to Meenakshi, and she unfolds the green deed. In your company, says Gowri to Srinivas, the money works for the owners. Here nobody may take it home. Somebody once gave the land, the settlor. Three trustees look after it. And it belongs to those for whom it was given, the beneficiaries: the temple and the school. How does a trust show that it exists? With its registration certificate and the trust deed. And we take its PAN. If it has none, Form sixty. Then the people again. The trustees, and any beneficial owner with an interest of ten per cent or more. It was fifteen, till March twenty twenty-three. And we write down all names: the settlor, the trustees, the beneficiaries, and the protector, if somebody was named to watch over the trustees. My two colleagues travel a lot, says Meenakshi. May I sign alone? We look into the deed, says Thimmaiah. What the deed says, we do. If it says nothing, all three sign. And none of them may hand over the job to another person, unless the deed allows it. The school collects fees, so she wants a current account. Keerthana stops. A schoolboy asked me for one last week, and I had to say no. That was a minor, says Gowri. He gets a savings account or a fixed deposit, and no overdraft. A trust may have a current account. We also need two classrooms, says Meenakshi. Can we give you the temple land as security? Only if the deed clearly says that you may. And only for the work of the trust, and all of you together. Now Keerthana whispers. One of these trustees has not paid his car loan for three months. And the trust has so much money with us. Never, whispers Gowri. The money is not his. He only looks after it. You remember the word set-off. It must be the same person on both sides. Here the loan is his own, and the account is the trust's. Even if he becomes insolvent, so that he cannot pay his debts at all, nobody may touch the temple's money. This has come up often in past exams. We are all over seventy, says Meenakshi. If we go, and the deed names nobody after us, does the trust die? No. The court appoints new trustees. A quick test. Another trust, another town. Its treasurer took a gold loan for his daughter's wedding, and now he is insolvent. The trust wants to draw its own money for school benches. The clerk says, first the treasurer must pay. Is the clerk right? No. The gold loan is the treasurer's own trouble. The trust draws its money and buys the benches. Hanumantha has waited patiently, and his turn is short. His weavers are not a company and not a trust. They are a cooperative society, registered under the Cooperative Societies Act. So once more the three questions. Show me that you exist: the registration certificate. What may you do? That is in the bye-laws, the society's own rulebook. And who signs? A resolution of the managing committee says it. And of course the PAN or Form sixty, and the KYC of those who sign. Three folders, and each time it was the same three questions. Your turn. In Ballari, at Tungabhadra Bank, Deepa has five visitors in one morning. Answer before she does. First, Kiran. His company got its certificate twenty days ago. He asks for a loan for his stock, and he says, for that form about the shares I still have a hundred and sixty days. He counts correctly. So may Deepa give him the loan? Not yet. He may take his time for the form. But until it is filed, the company may not borrow. Second, two directors who sign together. One signed a cheque on Monday and died on Tuesday. And today there is another cheque, on which his signature was copied by somebody. What does Deepa do with the first cheque, and what with the second? The first is good, because the company lives on. The second is worth nothing, because one signature is forged. Third, Anitha. She wants a company alone. Which name must she find, besides her own? And after eight months an investor comes. Is that too early to become a private company? A nominee, who has agreed in writing. And it is not too early. She may change at any time. Fourth, a trustee, Ramesh. He wants to give the warehouse of the trust as security for a loan. Which paper does Deepa ask for, and what must it state? The trust deed. It must clearly allow a mortgage, and the loan must be for the work of the trust. And the fifth is Padma, from a dairy society. She has brought the society's PAN. Which three papers of the society does Deepa still need? The registration certificate, the bye-laws, and the resolution of the managing committee. Now five short ones, as the paper asks them. One. Which paper is the conclusive proof that a company exists? The Certificate of Incorporation, from the Registrar of Companies. Two. Which of these is not a kind of company? Limited by shares. Limited by guarantee. Unlimited. Limited by liability insurance. The last one. No law knows it. Three. May a company become a partner in a partnership firm, and which document must permit it? Yes, if its memorandum allows it. And then it is liable for the debts of the firm like any other partner. Four. Between a minor and a trust, who is allowed to open a Current Account? The trust. A minor may not have a current account. Five. What is the Beneficial Owner threshold for a company, and what is it for a trust? In a company, more than ten per cent. In a trust, ten per cent or more. So a person with exactly ten counts in the trust, and not in the company. Put the pen down. Four things from memory. One. How many members: in a One Person Company, in a private company, and in a public company? One. Two to two hundred. And seven, without an upper limit. Second, how much must the government hold, so that it is a Government company? At least fifty-one per cent. Third, how many clauses does the memorandum have, and what happens to a loan outside its objects? Six. And the loan is void. The last: the deed says nothing about it. May a trustee send somebody else to do his job? No. Only if the deed allows it. If a friend asks you tomorrow, begin with the three questions. Does it exist, what may it do, and who signs? A company answers with its certificate, its memorandum and its Board. A trust answers with its deed. A society answers with its bye-laws and its committee. And what belongs to a trust never pays the debts of a trustee. Something to think about on the way home. A retired officer of our own bank, sixty-two years old, brings five lakh rupees for a fixed deposit. Staff get extra interest, and senior citizens get extra interest. Does he get both? And the municipal corporation wants a savings account. May it have one? Hanumantha is the last to go. He leaves a small piece of woven cloth on Keerthana's desk, and the glass looks much friendlier with it."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

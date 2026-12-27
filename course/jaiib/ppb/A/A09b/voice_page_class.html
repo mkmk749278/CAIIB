@@ -1,0 +1,150 @@
+<title>A09b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A09b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/A/A09b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Who watches the service? + The card and the thief + Paper that must be right + Everybody is a customer (N001–N056)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N056", "text": "There are flowers on the counter of Kadamba Bank in Hosapete, and tea for everybody. Once a month the branch invites some of its customers, and today you are invited too. Nirmala, the teacher, does not want tea. She wants to talk about the ATM. It took three thousand rupees from my account and gave me nothing. After eight days the money was back. Is that a service? You had this question for the way home. The bank has five days, counted after the day of the withdrawal. We say T plus five, and T is the day itself. And we needed eight. So for each day too late the bank owes her one hundred rupees. Three days, three hundred rupees. Must I write an application, asks Nirmala? No, says Gowri. The bank must pay it without being asked. It should have been in your account already, and I am sorry. Then she stops for a moment. Sorry is a beginning, she says to Keerthana, but what comes after it? You say what went wrong. You say, it was our fault. You explain why. You put it right. And you see that it does not happen again. Five things after one small word, and the exam has asked for them. Then Vasudha speaks. She is seventy-four, a retired headmistress, and she sits in this round every month. Who is above you, she asks Gowri, when you forget your promises? There are three levels, like in your school. We here are the lowest. This tea round is the Branch Level Committee. It must have customers in it, also old ones, and it meets at least once a month. Above us is the Standing Committee. There sit the big departments, and also people from outside. At its head is the managing director, or an executive director. And at the top it is the Board itself, with a committee of its own. Twice a year, every six months, a long report on service must lie on the Board's table. So Vasudha looks at the board near the door. When must a branch be open at all? For business with the public at least four hours on a weekday. On a Saturday at least two. And if I only want my passbook printed? For everything without cash the counter stays open longer, until one hour before the staff go home. In a small village a bank may have one working day without the public. How small is small? Up to ten thousand people. And that day must lie between two working days, so that no village stands before a closed door for two days. Last week, says Vasudha, a boy at your counter told me to throw my cheque into the box there. Gowri puts her cup down. Never. The box is there for those who like it. Anyone who wants a stamp on the slip gets it at the counter, always. And the passbook, or a statement every month, is free for every person with a savings account. Look at the wall, says Thimmaiah proudly. Our notice board: two feet by two feet, not smaller. In the Hindi States it must speak two languages, everywhere else three. Our own branch in Kampli is a small place of eight thousand people. It opens for the public from ten to one on Tuesday, and it holds its tea round every three months. Two things are wrong. Which ones? From ten to one is only three hours, and it must be four. And the tea round must come every month. Nirmala is not finished. How often may I use the machine without paying? At our own machines five times a month. And looking at your balance counts too. At the machine of another bank it depends on the place. In a big metro city three times. In Hosapete five times. And if the machine is broken, does that count? No. And after that? Then we may take up to twenty-three rupees each time, plus tax. An old book says twenty-one. That was before May twenty twenty-five. Her sister lives in Bengaluru, a metro. In one month she went seven times to the machine of her own bank, and four times to the machine of another one. How many times must she pay? Three times. Two too many at her own bank, and one too many at the other. Now everybody talks about thieves. You remember Kumaraswamy, who told us within three days, and lost nothing. What happens to somebody who comes on the fifth day? Then he shares the loss, but only up to a limit. For the zero balance account, the BSBD, the limit is five thousand rupees. For an ordinary savings account ten thousand. The same for a credit card with a limit up to five lakh. And for the big ones, a card above five lakh or the current account of a company, twenty-five thousand. And if it was the bank's own fault? Then he loses nothing, even if he comes after a year. The bank puts the money back in ten working days, and it must finish the whole matter in ninety days. You know that from first January twenty twenty-seven these periods get shorter. Count for Nirmala. Forty thousand rupees are gone from her savings account, a third person did it, and she comes on the sixth working day. What can she lose at the most? And what if it had been six thousand rupees? Ten thousand of the forty. And of the six thousand all six, because the limit is higher than her loss. The tea is cold, and the round is over. But one lady stays. Farhana has a bakery, and she needs a demand draft for an oven, twenty-five thousand rupees. Keerthana writes it, good for three months, and Gowri draws two lines across it. From twenty thousand rupees upwards every draft must be crossed account payee. If somebody steals it, he cannot take cash for it. And I have lost a small one, says Farhana, four thousand rupees. For a draft up to five thousand we do not first ask the other branch if it was paid. You sign an indemnity, and you get a new one. How long do I wait? At most two weeks. If we need longer, we pay you interest as on a fixed deposit. A customer's cheque to her comes back unpaid. When must we give it to her? Within twenty-four hours. And if both accounts are with us, at once. Now she asks for a loan, for a bigger oven. And here Gowri takes a page that did not exist when Subbarao worked here. It is called the Key Facts Statement. One page, and it tells her what the loan really costs. Why a page for that? Because people signed for ten per cent, and then came a fee, and another fee. Now it is simple. A fee that is not on the page may not be taken, unless she agrees to it. It is a must for every new term loan to a person or a small business, since first October twenty twenty-four. Only the credit card has none. And she need not sign today. She may take the page home, and the offer stays good for at least three working days. And if we raise our charges one day? You know the rule already: thirty days before, and she may leave without cost. Two lost papers. A tailor has lost a draft of three thousand rupees, and a farmer one of thirty thousand. Both sign an indemnity today, and both want a new draft at once. For whom must Keerthana first ask if the old one was paid? For the farmer. The easy way ends at five thousand. Vasudha has waited at the door with two friends. This is Jagadish. He makes wooden toys and employs nine people, and he cannot see. He wants a cheque book. A young clerk whispers, is that allowed? Gowri answers so loudly that all can hear it. He gets everything that you get. A cheque book, also to pay others. The card, net banking, a locker, a loan, a credit card. And the machine outside talks to him, and it has raised dots on its keys. Every ATM must have that. For somebody in a wheelchair there must be a ramp, at the branch and at the ATM. If it really cannot be built, the reason is written down and hung up there, for all to read. Inside there is one counter where old people and disabled people come first. And Vasudha wants to know, must I climb your steps for my cheque book? No. Ask for it in any way you like. Twenty-five leaves a year are free, and nobody may ask you to come here for them. If you are over seventy, or if you are disabled or very weak, the bank must even come to your house. It brings cash, it fetches cash, it takes your cheque and your life certificate. Then the second friend, Saroja. She has had a stroke. She lies in bed, and her hands do not move. How does she get her own money? You met Venkatesh once, he had the same trouble. A mark with the toe, or any mark that she can make. Two independent witnesses see it, and one of them is a responsible officer of the bank. The young clerk writes four sentences in his notebook. A, a blind man may have a cheque book. B, a bedridden woman needs two witnesses, both from her family. C, doorstep banking starts above seventy. D, ramps are for branches and also for ATMs. Which one must he cross out? B. The witnesses must be independent, and one of them comes from the bank."}]}, {"file": "part_2.mp3", "section": "The steel box and a letter in Hindi + Ramanagara, Arkavathi Commercial Bank + Five questions, the way they come in the paper + From memory (N057–N093)", "turns": [{"speaker": "Teacher", "first": "N057", "last": "N093", "text": "The last man today is Mohan. He has a locker here, and he has seen a film about bank robbers. If they come to you, what do I get? Thimmaiah asks him, what do you pay us in a year? Two thousand rupees. Then the bank pays you up to one hundred times that, two lakh. Is it the same if the roof falls down, or if our own clerk steals? Yes, the same. And for an earthquake or a flood? No. Nobody can be blamed for that, and also not if the fault was only yours. And if I forget to pay the rent? For one year nothing dramatic happens. After three years in a row we may break the box open. But first we look for you: by letter, by email, by SMS, and at the end with a notice in two newspapers. And if he dies, the bank has its fifteen days again. For a locker a late bank pays more than for a deposit: five thousand rupees for every day. Before he goes, Mohan puts a letter on the desk, and it is in Hindi. Must we answer it in Hindi, asks Keerthana? For central government offices and their banks there are three regions, A, B and C, and in many things they have different targets. Here there is no difference. A letter that comes in Hindi is answered in Hindi. All of them, in every region. One hundred per cent. Count for the next locker. It costs three thousand five hundred rupees a year. A clerk of the bank has emptied it, and there was gold for nine lakh inside. How much does the bank pay at the most? Three lakh fifty thousand. The gold is worth more, but the rent decides. Now a town with rocks and silk. In Ramanagara, at Arkavathi Commercial Bank, Prashanth is alone at the service desk. Sunitha comes first. The machine kept two thousand rupees, and she got them back after eleven days. How much does the bank owe her? Six days too late, so six hundred rupees, without any application. Then George. He is sixty-eight, he walks well, and he wants the bank to come to his house every week. And his wife, who is sixty-five, sits in a wheelchair since an accident. For whom must the bank do it? For the wife. For George not yet, he is healthy and below seventy. Malathi brings a paper. My loan was given last week, she says, and now you take a fee for the file. It is not on my Key Facts Statement. May Prashanth take it? No. Not without her clear yes. And the last one is a draft. A customer asks for thirty thousand rupees, and says, do not cross it, my supplier has no account. Can Prashanth do that? No. From twenty thousand it is always crossed account payee. Five short ones, as the paper asks them. One. How often must a detailed report on customer service come before the Board? A: every month. B: every six months. C: every year. B, every six months. Two. Who sits at the head of the Standing Committee? A: a customer. B: the managing director or an executive director. C: the branch manager. B. Three. Which of these is not offered to senior citizens? A: a priority counter. B: doorstep banking above seventy. C: free insurance for what lies in their locker. C. Nobody gets that. Four. In Region B, how many letters that came in Hindi must be answered in Hindi? Fifty per cent, sixty, or all? All, one hundred per cent. Five. A cheque from another bank comes back unpaid. Within how many hours must it be on its way to our customer? Twenty-four. Leave the tea cups, and give me four things. One. How long must a branch be open for the public on a weekday, and how long on a Saturday? Four hours, and two. Second. What may the bank take after the free visits to the ATM, at the most? Twenty-three rupees and tax. Third. For how long is a demand draft good? Three months. And the last. After how many years without rent may a locker be opened? Three years in a row. If you want to keep one picture of it, take the tea round. Nirmala gets her hundred rupees a day without asking. Farhana knows every fee before she signs. Jagadish gets the same cheque book as you, Saroja signs with her toe, and nobody must beg for a stamp on a slip. One more thing before you go. Somashekar runs two lorries, and he goes to Chennai for three weeks. He gives his brother a sheet from a school book: my brother may sign my cheques. No stamp, no lawyer. Is that enough for us? And what does the paper become worth on the day Somashekar dies? Vasudha is the last to leave. The tea was good, she says, but please, next month a little less sugar and a little more ramp."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

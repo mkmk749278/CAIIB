@@ -1,0 +1,150 @@
+<title>A20b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A20b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/A/A20b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Who was left outside? + A plan with five lights + The account that costs nothing + She must also know how to use it + A school for people without work + Dandeli, Kali Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N073)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N073", "text": "The early bus from Devalapura has just come in, and Parvathi is standing in front of Kadamba Bank. She has been standing there for ten minutes. She does not dare to push the door. Mallige pushes it for her. This is my cousin, she says, and she wants an account, and she is afraid of you. Keerthana comes out from behind the glass. You had her in your homework. Her first account, or a third car loan for a businessman. Which one is financial inclusion? Parvathi's account. The businessman has been inside for years. To include means to let somebody in who was standing outside the door. The exam has a favourite trick with this word. All four answers sound like good banking. One gets a fixed deposit, another a loan, a firm a current account. You only need to ask, was this person already with a bank? If yes, then it is business, and nothing wrong with it. But it is not inclusion. Try it. A fixed deposit for an old customer. An account for a housewife in a village, who never had one. A new account for a firm. Which one is it? The housewife. And who gains from it? Parvathi, because she can save safely, and one day borrow from us and not from the moneylender. But the bank too. A thousand small savers bring deposits, and later they bring loans. So it is good for both sides, and for the whole country. If an answer says it helps only the poor, then it is wrong. Not everybody believed that it could be done. In twenty thirteen RBI asked a committee to look at it, for small businesses and for poor households. Its chairman was Doctor Nachiket Mor. Keep his name. From his report came the idea of the Payments Bank, which we met long ago. Today there is a plan for the whole country. It is called the National Strategy for Financial Inclusion. The new one runs from twenty twenty-five to twenty thirty. It has five aims, and somebody gave them a beautiful name. Panch-Jyoti. Panch is five, and jyoti is light. And below them there are forty-seven things to do. And how do we know whether it works? RBI puts one number on it every year, like marks in school. It is called the Financial Inclusion Index. Zero would mean that everybody stands outside, and a hundred that all are inside. For March twenty twenty-six the country has seventy marks. A year before it was sixty-seven. So it goes up. What do you say, when somebody offers you sixty-seven and seventy together in one question? First I look at the year. Parvathi has sat down now, at the very edge of the chair. How much must I bring, she asks? Nothing. You know this account from our shelf of deposits. The basic one, the Basic Savings Bank Deposit account, BSBD. No minimum. She can put in as often as she likes, and as much. Taking out is free four times in a month at least, and the ATM counts there. If she pays with her phone, that does not count. May she open another one like this next week, in the bank across the street? No, one for each person, over all banks. So Keerthana lets her sign that she has no other. And one more protection. If a thief gets at her account through somebody else's fault, and she tells us within three working days, her liability is zero. From the fourth to the seventh day, for this kind of account, it is five thousand at the most. In twenty fourteen the government made a great campaign out of this account. Every house should have one. Pradhan Mantri Jan Dhan Yojana. Jan Dhan, the money of the people. And it hung some presents on it. The first is a RuPay card, and in the card there is an insurance against accidents. Two lakh rupees. Careful with that number. Anyone who opened the account up to the twenty-eighth of August twenty eighteen has only one lakh. The second present is a small loan for bad days. She may overdraw by up to ten thousand rupees, if she is eligible. In old books it is five. So Mallige's brother-in-law opened his in twenty sixteen, and Parvathi opens hers today. What does the card insure for each? For him one lakh, for her two. Parvathi holds the card like a hot plate. And what do I do with it? You see, the account alone is not enough. Teaching people about money is called financial literacy. The country has a strategy for that too, for financial education. It works with five words that begin with C. What you teach is the content. The one who teaches needs capacity. The village helps, that is community. Then communication. And at the end all must work together, collaboration. In the districts there are centres for it, Financial Literacy Centres. They go into the villages, hold camps, and it costs nothing. And once a year RBI observes Financial Literacy Week. In February twenty twenty-six the theme was KYC, your first step to safe banking. Now I have an account, says Parvathi, but what do I put in? She can sew a little. Gowri has listened from her door. She writes a word on a paper, with five letters. RSETI. A Rural Self Employment Training Institute. A school where a young woman from a village learns tailoring, or to repair phones, and then she starts her own small business. The idea was born in Karnataka, from a temple trust and Canara Bank together. That first institute was called RUDSETI, the Rural Development and Self Employment Training Institute. The government liked it, and made it for all of India. Which ministry stands behind it? Not finance. It is the Ministry of Rural Development. That one comes again and again. There is one in every district, and the lead bank of the district runs it. The lead bank is the bank that leads the others there. For the building the government gives money once, up to one crore. In a year such a school should run thirty to forty courses. And of every ten pupils at least seven must come from poor village families, from BPL families. BPL means below the poverty line. The district office writes a paper for them. And when Parvathi is finished, she gets a certificate. With that she can come to any bank for a loan. Now count with me. In our district the school has taken two hundred pupils this year, and one hundred and thirty of them are from BPL families. Is that enough? No. Seventy per cent of two hundred is one hundred and forty. Ten are missing. We take the road into the forest, to Dandeli. Ashwin from Kali Commercial Bank has put his table under a tree. Beena would like a basic account. She has one already in a bank in Hubballi, but this one here is nearer. May she? She has to close the other one first. Mohan has a Jan Dhan account since last year. He needs fifteen thousand for a pump, as overdraft. Can he get it? So much is not possible. Ten thousand, if he is eligible. Zubeda is unemployed. She wants to learn how to make baskets that one can sell. Ashwin says, write to the Finance Ministry. Is that the right door? Wrong door. She goes to the RSETI of her district. And Ashwin's chief is happy, because three rich customers have opened a second account each. That is our financial inclusion for this month, he writes. Is he right? They had banks before. So it is not. Five for the way home. One. Which committee looked at financial services for small businesses and low-income households? Nachiket Mor. Two. A: finance. B: rural development. C: labour. Under which ministry do the RSETIs work? B. Three. How many action points are there in the new strategy for inclusion? Forty-seven. Four, about the basic account. A: only one for each person. B: deposits up to one lakh a year. C: three withdrawals a month. What is right? Only A. The one-lakh annual credit cap applies to a Small Account opened without full KYC documents. Five. Up to what amount can a Jan Dhan holder overdraw? Ten thousand rupees. Close your notes for a minute. One. What does Panch-Jyoti stand for? Five aims of the strategy for inclusion. Second. How many out of a hundred pupils must be poor and from a village? Seventy at least. Third. Which day in twenty eighteen divides the one lakh from the two lakh? The twenty-eighth of August. And the last. What are the five words with C? Content, capacity, community, communication and collaboration. Parvathi tells it all to her cousin, much too loud. I was outside, and now I am in. It costs me nothing, and four times a month I can fetch my money. The card pays two lakh if a lorry hits me. And on Monday I go to school, to learn sewing. She has one question more, and it is a good one. If you make a mistake with my money, whom can I tell? And if you do not listen? Think about it. Is there somebody above the bank who would listen to a girl from Devalapura, and what would it cost her? This time she opens the door by herself. She even holds it open for the postman."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

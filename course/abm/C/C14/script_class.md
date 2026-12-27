@@ -1,6 +1,6 @@
 # C14 · "A Written Promise Instead of Cash: Bank Guarantees and Letters of Credit" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r5, then r7, r8, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C14_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 9 / 9 / 9, fixed · second listen before recording, 27 Dec 2026, r9: 8 / 7 / 9 / 8, mended, heard again
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r5, then r7, r8, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C14_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 9 / 9 / 9, fixed · second listen before recording, 27 Dec 2026, r9: 8 / 7 / 9 / 8, mended, heard again · second listen before recording, 27 Dec 2026, r10: 8 / 8 / 9 / 9, mended
 - Syllabus: C3.8 (non-fund limits: LC and guarantee). Facts with opened sources: `gemini_ABM_SCRIPT_C14_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Bhavani Commercial Bank, Salem: Natarajan, Thenmozhi; Shevaroy Yarn Mills Private Limited, Karthikeyan.
@@ -399,7 +399,7 @@ N079b · What about margin on an ordinary guarantee — does RBI fix a minimum? 
 
 > 1 C: "Margin on guarantees: bank's Board policy · RBI fixes it only for stockbrokers (50 % / 100 %) · '110 %' = recalled answer, bank policy"
 
-N079c · One more sum belongs to this chapter. How much steel should a factory order each time? Order often, and every order costs money. Order a lot, and storing it costs money. The best size in between is the Economic Order Quantity. The formula is two, times the yearly demand, times the cost of one order, divided by the cost of keeping one unit for a year. Then take the square root.
+N079c · One more sum goes with that LC limit. How big should each order of steel be, and so each LC? Order often, and every order costs money. Order a lot, and storing it costs money. The best size in between is the Economic Order Quantity. The formula is two, times the yearly demand, times the cost of one order, divided by the cost of keeping one unit for a year. Then take the square root.
 
 
 > 1 C: "EOQ = √(2 × yearly demand × cost per order ÷ yearly holding cost per unit)"
@@ -508,7 +508,7 @@ N088 · Branch Manager Natarajan and Credit Officer Thenmozhi are reviewing an i
 
 > 1 C: "C: Salem Case Board — Shevaroy Yarn Mills Pvt Ltd · Annual yarn on LC: ₹360L · EOQ (each LC): ₹30L · Total cycle (lead + transit + usance): 90 days (3 months)"
 
-N089 · All the figures stand on the board. The mill buys three hundred sixty lakh rupees of cotton yarn on LC every year, and its Economic Order Quantity — the fixed size of each individual order and LC — is thirty lakh rupees.
+N089 · Keep three simple figures in mind. The mill buys three hundred sixty lakh rupees of cotton yarn on LC every year, and its Economic Order Quantity — the fixed size of each individual order and LC — is thirty lakh rupees.
 
 > 1 C: "G: Highlight ₹360L annual LC · ₹30L EOQ"
 

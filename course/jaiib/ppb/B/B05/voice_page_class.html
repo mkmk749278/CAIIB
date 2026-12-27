@@ -1,0 +1,150 @@
+<title>B05 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B05 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/B/B05/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Eight in the morning, seven in the evening + Fair from the first day + The other man: the selling agent + The thick book in the cupboard + Jamner, Waghur Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N066)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N066", "text": "Our manager Gowri has locked the glass door of Kadamba Bank in Hosapete, and that never happens during office hours. She wants everybody at one table for ten minutes. There is a chair for you, next to the water jug. Last night a man rang the bell of our customer Doddappa. It was a quarter to eleven. He said he came from us. Doddappa's children were crying. Before this class, you were asked whether a recovery agent is allowed to do that. Never, says Gowri, and she is not loud when she says it. A bank can ask for its money, and it can also send someone to collect it. But that person must follow strict timings. Not before eight in the morning, and not after seven in the evening. This holds for calls as well as for visits. In some old books you will read seven to seven, which is wrong. How do you remember it? Think of a shop in our street that opens at eight and closes at seven. An agent calls at half past seven in the morning, and another one at half past six in the evening. Who is in the wrong? The early one. And what may he say? He may tell him what he owes. He may ask when he can pay. That is all. He may not shout, and he may not touch anybody. He may not tell the neighbours. He may not call the brother, or the boss, or friends. And he may not ring without saying who he is. Now the point that Gowri writes on the board in red. It was not our clerk who rang there. It was a firm that we pay. So whose fault is it? Ours. The bank answers for everything that its agent does. We cannot say, that was another company. Our clerk Thimmaiah has to go there this afternoon, with an apology, and in daylight. RBI's rules on fairness begin long before anyone misses a payment, right from the very first loan form. This is the Fair Practices Code for lenders. Think of a customer like Rohini applying for her loan, and see what the code guarantees her. The form showed every fee, and how much of that fee she would get back if we refused the loan. She got an acknowledgement for her application, and on it a date by which she will hear from us. If we refuse, she gets the main reasons in writing. For how big a loan? For every loan, including a credit card. In old books it was only for the small ones. And if we change something later, a fee or a rate? Then we must tell her in advance, and it applies only from that future date, never for the past. On the tenth of June we write to her that the yearly fee goes up on the first of July. Can we also take the higher fee for May? No. That would apply the change to the past, which is not allowed. Suppose another bank offers her a better deal and wants to take over her loan. It asks us if we agree. We may not sit on that letter for months. In twenty-one days we must say yes, or say what we have against it. And what if a fee was not on her key facts page, the summary sheet of all loan charges? We cannot charge it at all unless she clearly agrees. Three things: the form with all costs, the slip for the application, the written reasons. Which of them does the code ask for? All of them. One question from the paper goes with this. What is not fair lending? Lending for wild speculation or harmful activities. Charging a lower rate than another bank is fair, and lending to all kinds of customers is fair too. The recovery agent comes at the end of a loan. There is another agent, who comes at the very beginning. He does not collect money, he sells. He calls you at lunch and says, congratulations, a loan for you. He is the direct selling agent, the DSA. You say, no, thank you. How long do you think he must wait before calling you with that same offer again? Three months. He too may call only at decent hours, and he must respect it if your number is on the do-not-call list. So many rules, and all of them must be remembered. How does a new clerk know all this? Not from Thimmaiah's stories. In Gowri's cupboard is a thick book, the operating manual for loans. The Board or the top management has approved it. It turns the big rules of RBI and of the bank into small steps, one after the other. In it you find who may sign for how much, and what must be checked. And also when we visit a borrower, and what happens when somebody does not pay. The most important step in it needs two people. One types the limit into the computer. Another one looks at the sanction letter and says, yes, that is right. Only then does it work. The two are called maker and checker. Keerthana types fifty lakh, and the letter says five. Who must see it? The checker, the second one. For a business loan like cash credit, the manual says the borrower must submit a stock list by the tenth of the next month so the bank can enter the new drawing power, the limit they can actually withdraw, into the computer. And who decides when a loan has gone bad? No clerk decides that by guesswork. The computer marks it using a written rule. Now some practice, up north in Jamner, where bananas grow behind every wall. Pournima has just become the head of the branch at Waghur Commercial Bank. An agent has called Ashok's mother, because Ashok himself did not pick up. May he do that? No. The family must be left alone. Shameem asked for a loan of sixty thousand. The clerk tells her at the counter, sorry, no. Is that enough? No. She must have the reasons in writing. Another bank asked on the first of March to take over Mr Lele's loan. It is the thirtieth, and nobody has answered. Is Pournima late? Yes. The twenty-one days are over. And one clerk typed a limit and released it himself, because his colleague was at lunch. What do you say? That it must be two people, a maker and a checker. Five from the paper. One. Until what time in the evening may an agent call? Seven. Two. Who answers for what a recovery agent does? The bank. Three. In how many days must a bank answer when another one wants to take over a loan? Twenty-one. Four. Change of a fee. A: only from a future date. B: also for the past. Which one is allowed? A. Five. A selling agent heard no. When may he offer the same thing again? After three months. Before Gowri unlocks the door for the first customer, let us revise four quick points. One. Say the two times of the clock. Eight in the morning and seven in the evening. Second. For which loans must the reasons for a no be in writing? For all of them. Third. What do we call it when one types and another one checks? Maker and checker. And the last. Name two things that a recovery agent may never do. Threaten somebody, for example, or tell the neighbours. Call the family is right too. Thimmaiah practises on the stairs what he will say to Doddappa. We are sorry. From now on nobody comes before eight or after seven. Nobody shouts, and nobody talks to your neighbours. What that man did, we did. And if we ever change something on your loan, you hear it before, not after. At the door a girl with a letter almost runs into him. She has a place at a college in Pune, and her father drives a bus. Can she get a loan without a house, without gold, and without one rupee of her own? In the evening Doddappa's children have made a drawing. There is a bank on it, and in front of it a very small man with a very big umbrella."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

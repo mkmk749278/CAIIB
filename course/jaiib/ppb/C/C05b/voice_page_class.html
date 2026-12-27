@@ -1,0 +1,150 @@
+<title>C05b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C05b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/C/C05b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Money that is paid in first + The small wallet + The big wallet + The bank in a window + Two proofs + Nathdwara, Banas Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N075)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N075", "text": "Vidya has cake on her chin, and you get a piece too, whether you want one or not. It is her brother's birthday, and she has come to Kadamba Bank with the rest of it and with a card. It has five thousand rupees on it, a gift from Grandfather, and it was issued by a company that is not a bank. At the end of our last class you were asked whether that is allowed. It is. But there are limits, because anybody who keeps other people's money is watched. Her brother's card and the wallet on her phone are the same thing. Somebody puts money in first, and spends it later. RBI calls that a prepaid payment instrument, a PPI. A bank may issue it, or a company that RBI has allowed. The gift card is the simplest one. At most ten thousand rupees may be on it. It is filled once, and then never again. And you cannot get cash for it. But you may give it to somebody else, that is what it is for. A father buys a gift card for eight thousand rupees and gives it to his son. The son buys shoes with it. Is that allowed? Yes. An uncle wants to give one with twenty thousand. That is too much for one card. Now Vidya's own wallet. When she opened it, she gave only her mobile number and a few details. She thought that this was enough. For a small wallet it is. It is called a small PPI. She may put in ten thousand rupees in a month, and one lakh twenty thousand in a financial year. And there may never be more than ten thousand in it. She can buy with it, but she cannot send it to a friend. In the exam paper, one option says twenty thousand a month, and two lakh forty thousand a year. That is double the limit, and it is wrong. And it does not run for ever. Within twenty-four months she must show her full KYC papers. If she does not do it, nothing more can be put in. In June she has put in seven thousand rupees already. How much more can she put in this month? Three thousand. Is it true that only banks may issue such small wallets? No. Other companies may too. And the twenty-four months of the small one? Do not wait for them, says our manager Gowri, show your papers now. With them your small wallet becomes a full-K-Y-C one. Two lakh rupees may be in it, at any time. In old books it is one lakh. And now she can also transfer money and withdraw cash. Put the three side by side. Gift ten thousand, once. Small, ten thousand, again and again. Full, two lakh. Three people have these balances. Nine thousand in a small wallet. Fifteen thousand in a small wallet. One lakh sixty thousand in a full one. Which one is not allowed? The fifteen thousand in the small one. Now let us move from wallets to banking on a computer or phone. Shekharappa is eighty, and he has no wallet. He sits at the library computer, and there, in the browser, the window for websites, he checks his pension. That is internet banking. If Vidya does the same in the app on her phone, it is mobile banking. It also works with a short code on a basic phone, or by SMS. Both have two modes, like two rooms. In the first one, view only, you may just look. The balance, a statement. In the second one, transaction mode, you can also make payments, send money or pay a bill. No customer can be forced into it. He must clearly agree in writing before the bank activates it for him. The bank's website does even more. It informs, it advises, it sells, it shows what the bank does for the town. One thing it does not do. It does not bring back bad loans. For that you need people, and sometimes a tribunal. Shekharappa only wants to see if the pension has come. He is afraid of clicking something wrong. Which of the two modes is enough for him? The first one, view only. Balance, transfer, recovery of a bad loan. Which one do you not find on the website of a bank? The recovery. In that second mode real money leaves the account. So here one password is not enough. Vidya wants to send three hundred rupees, and the bank asks her for a second proof. For a payment there must be two-factor authentication, two proofs of two different kinds: something you know, something you have, or something that you are. And if no card is swiped or tapped at a machine, one of the two must be dynamic. It is made fresh, for this payment only. An SMS code is one example. But it is not the only one any more. You can also approve this one payment with your fingerprint on the phone. And at the library computer? Who knows if a hidden programme is recording every key pressed on that public keyboard. So the bank shows letters on the screen, and he clicks them with the mouse. That is the virtual keyboard. And if he falls asleep in front of it, the bank logs him out by itself after a few minutes. That is the session timeout. Vidya types her password, and after that her PIN. Are those two proofs of two kinds? No. She knows both. It is only one kind, twice. Now some practice. Finish your cake, we have to travel. In Nathdwara, where pilgrims pay with phones, Gurpreet of Banas Commercial Bank has four customers with the same kind of questions. Champalal sells flowers. He has a small wallet for twenty-five months, and suddenly nothing can be put in. Why? Because he has not given his full KYC papers within twenty-four months. Sundari wants to send two thousand rupees from her small wallet to her sister. Can she? No. It is only for buying. A company wants to give each worker a gift card with twelve thousand for the festival. What does Gurpreet say? That is two thousand rupees over the ten-thousand-rupee limit. A colleague has activated internet banking for forty customers as a surprise. Was that allowed? No. Each of them must have agreed first. Five from the paper. One. How much may be loaded into a small PPI in one month? Ten thousand rupees. Two. And in one financial year? One lakh twenty thousand. Three. What is the highest balance in a full-K-Y-C one? Two lakh rupees. Four. Can a gift card be loaded again? No. Five. A bank in the browser, a bank in the app. Which one is internet banking? The one in the browser. Only crumbs are left. Before we wrap up, three quick recap questions. One. Three kinds of prepaid money, and their limits? Gift, ten thousand. Small, ten thousand. Full, two lakh. Second. What is not on a bank's website? The recovery of bad loans. And the last. How many proofs does a payment need? Two, of two kinds. Vidya writes it on the back of the birthday card. This here can be filled only once. My wallet takes ten thousand a month, until I bring my papers. Grandfather looks at his pension in the browser, and may only look. And if I send something, I must prove twice that it is me. Then her phone buzzes. Four thousand rupees debited, at a shop in Surat. She has never been to Surat. Nobody eats now. Gowri has already picked up the phone."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

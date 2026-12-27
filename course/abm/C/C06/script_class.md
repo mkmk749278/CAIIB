@@ -1,6 +1,6 @@
 # ABM C06 (r2) — Cash Flow and Funds Flow Statements: Where Did the Cash Go?
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c2.1 locked first 23 Dec 2026 · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C06_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7.5 / 8.5 / 8, rewritten in plain words; r2: 9 / 9 / 9 / 9 · second listen before recording, 27 Dec 2026, r8: 8.5 / 7.5 / 9 / 8.5, mended, heard again
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c2.1 locked first 23 Dec 2026 · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C06_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7.5 / 8.5 / 8, rewritten in plain words; r2: 9 / 9 / 9 / 9 · second listen before recording, 27 Dec 2026, r8: 8.5 / 7.5 / 9 / 8.5, mended, heard again · second listen before recording, 27 Dec 2026, r9: 9 / 8 / 9 / 9, mended
 - 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: C2.3 (cash flow and funds flow). Facts with opened sources: `gemini_ABM_SCRIPT_C06_r2_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
@@ -338,7 +338,7 @@ N080 · One question to take home. All this is about last year. But the loan is 
 
 > 1 C: "HOMEWORK: 'Historical statements tell you what happened last year — how do bankers rearrange statements and test a borrower's future financial projections?'"
 
-N080a · Before we wrap up completely, stay with me for one extra minute on two quick cash-management points that exams often add to this chapter. A company pays a dividend of ten thousand rupees, and it rises by ten per cent every year. How much flows out in the first year after that, and in the second?
+N080a · Before we close our notes, let us cover two quick cash-management points that exams often attach to this chapter. A company pays a dividend of ten thousand rupees, and it rises by ten per cent every year. How much flows out in the first year after that, and in the second?
 
 > 1 B: "Dividend 10,000 · +10 % a year → year 1 = ? · year 2 = ?" · H: 10 s
 

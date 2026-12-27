@@ -1,6 +1,6 @@
 # B14b · "Eighty envelopes" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Bulk payments: ECS (history), NACH credit and debit, mandates, Aadhaar bridge; AePS at the village agent; bill payment system; second part of the plan of B14
+- Status: **c1.2 LOCKED (27 Dec 2026)** · 10 of 10 past questions of its syllabus points (shared points read in the sister classes too) · last two fresh listeners 8.5 / 8 / 9 / 8.5 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B7.4 to B7.7 (ECS; NACH; AePS; BBPS).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Gurumurthy (builder), Lakshman (bank agent in a village), Honnamma. Case: Sagileru Commercial Bank, Porumamilla: Rajitha, Mr Abraham.
@@ -36,7 +36,7 @@ N006 · There were two directions. One pays many. The wages, the pensions, the d
 
 > 1 C: "ECS CREDIT: ONE → MANY: salary · pension · dividend"
 
-N007 · And many pay one. The electricity, the instalments of a loan. That was E-C-S debit.
+N007 · And many pay one, such as electricity bills or loan instalments. That was E-C-S debit.
 
 > 1 C: "ECS DEBIT: MANY → ONE: bills · loan instalments"
 
@@ -112,7 +112,7 @@ N024 · Only then can money be taken from the account.
 
 > 1 C: "Then the debits begin"
 
-N025 · And what if there is not enough in the account on that day? It is an offence, as with a bounced cheque.
+N025 · And what if there is not enough balance in the account on that day? It is an offence, just like a bounced cheque.
 
 > 1 C: "No funds → PSS Act, section 25"
 
@@ -258,7 +258,7 @@ N058 · NACH, AePS, and the bill payment system.
 
 ## Porumamilla, Sagileru Commercial Bank
 
-N059 · Now some practice. More envelopes, in another place. In Porumamilla, Rajitha looks after the payments of companies, for Sagileru Commercial Bank.
+N059 · Now let us practise with a fresh branch. In Porumamilla, Rajitha looks after company payments for Sagileru Commercial Bank.
 
 > 1 C: "Case: Sagileru Commercial Bank, Porumamilla · Rajitha"
 

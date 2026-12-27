@@ -1,0 +1,150 @@
+<title>A13 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A13 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/A/A13/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + The exporter's account + For the one who came home + The small account in between + Two accounts for special trades + An account on the other side + Kumta, Aghanashini Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N073)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N073", "text": "There is a lamp of green stone on the counter of Kadamba Bank in Hosapete, and it is lit. Iqbal has brought it for you to see what his Swedish buyer pays for. Every month eight thousand dollars come from Sweden. And every month he needs three thousand dollars for diamond saws from Italy. If I change everything into rupees and then buy dollars again, says Iqbal, I pay you twice. Can I not simply keep them? You had that question for the way home. He can. A man who lives in India may keep dollars in an Indian bank, if he earned them. But the account has a strange clock in it, and we will hear it tick. The name is long, and it says everything: Exchange Earners' Foreign Currency account. EEFC. It is for somebody who lives here and earns foreign money. Not only for merchants. The professor who gave a lecture in Singapore may have one. The consultant, the company director who gets a fee from abroad. How much of his earnings may go in? Half? In old books, yes. Today all of it, one hundred per cent. What counts as earned? The price of his lamps. An advance that the buyer sends before the lamps leave. And what comes in from counter-trade, when a man swaps goods for goods with a buyer abroad, and dollars are paid on top. But not a loan from abroad, and not money that somebody invests with him. He has not earned that. And there is one trap. A buyer did not pay, and the export insurance, ECGC, paid him instead. But it paid in rupees. Can rupees go into a dollar account? No. What interest do I get, asks Iqbal, and rubs his hands. None. This is a current account, and it earns nothing. Can you give me a loan on it? No loan, and no guarantee either. And now the clock. RBI does not want him to sit on his dollars and wait for the rate to go up. What comes in during December must be used by the end of January. What is left is changed into rupees. So the saws from Italy he pays directly from it. That is what the account is for. And if he once takes out rupees, he cannot put them back again. On the tenth of March Iqbal gets eight thousand dollars. On the second of April he pays three thousand to Italy. On which day must we change the rest, and how much is it? Five thousand dollars, by the thirtieth of April. And what may he not pay from it? The forbidden list is still forbidden. Not even his own dollars may go into a lottery. Philomina sits under the green lamp. I also have dollars, she says. The clock ticks for me too? For her it does not. She has another account, and she heard its name when she came home. Resident Foreign Currency, RFC. Who may have it? Somebody who has lived abroad, for at least one year without a break, and has now come back for good. What may go in? The dollars from her old deposits here, the NRE and the FCNR. The pension from the hospital in Muscat. The rent of the flat there. And with this money she is free. She can send it abroad, spend it there, invest it there, and nobody asks. It may be a savings account or a fixed deposit, and then it earns interest. No clock, no end of the month. Look at the two side by side. Iqbal lives here and earns dollars. Philomina lived there and brought them. For him no interest, and the clock. For her interest, and no clock. And what about you and me? Vasanth is a professor at the college. He was in Kathmandu and in Rome, and he has nine hundred dollars left over. And an old student in Boston sent him two hundred as a present. He neither exports, nor did he ever live abroad. For him there is a third account, with a small word behind it: Resident Foreign Currency, Domestic. RFC, and in brackets a D. It takes what is left from a journey, a gift from abroad, a fee for a small service. Interest? No. Clock? Yes, the same one as for Iqbal. By the last day of the next month it becomes rupees. You can hear it in the names. The letter D makes it small. Three people, three accounts. A software girl in Hosapete gets a monthly fee from a firm in Texas. A driver has come home from Kuwait for good after six years, with an FCNR deposit. A teacher has four hundred euros left from her holiday. Who gets the account with interest? Only the driver. His is the RFC. The girl has an EEFC, the teacher an RFC with a D. Mr Mehta is on his way to the ruins of Hampi, and he wanted to see the lamp. He comes from Surat, and he sells diamonds. Do you have the account for us, he asks. There is one, the Diamond Dollar Account. Diamonds are bought in dollars and sold in dollars, sometimes three times in a week. So the trade got a purse of its own. Not every jeweller gets it. He must know the business, with a record of at least two years. And we look at his turnover of the last three years. On average it must be three crore rupees a year, or more. He may have several of them, at different banks. But not more than five. Into it go his dollars from exports, and also from selling diamonds here for dollars. And the dollar loan with which he bought the stones. Out of it he buys new ones. Interest? By now you know the answer. None. It is a current account. The other special trade is on the sea. There are offices in Mangaluru and Mumbai that find sailors for foreign ships and look after them. The ship belongs to somebody in Greece, and he sends dollars for the crew. Such an office may keep the dollars in an account of its own. Only what the owner of the ship sends may go in. Only the cost for ship and crew may go out. No interest, no loan on it. And it lives only as long as the contract with the Greek lives. The exam has asked about a clerk in such an office. May he keep a foreign currency account? Yes, on one condition: the office must work for ship owners abroad and get its dollars from them. A crew office that works only inside India has no dollars, and so no such account. Say yes or no, three times. May a diamond firm have six Diamond Dollar Accounts? Does such an account earn interest? May it be filled with dollars from a sale of diamonds inside India? No, no, and yes. So much for dollar accounts in India. Vasanth asks about the other direction, an account abroad. When I was a student in Rome, I had an account there, he says. Was that allowed? It was. For studies abroad, or for anything else under the LRS that you learned, a resident may open an account in a foreign bank. And when a student comes home, he need not close it in a panic. It simply counts as an account under the LRS from then on. You need not even fly for it. Such an account can also be opened in GIFT City. That is in Gujarat, but for foreign money it is treated like abroad. Iqbal will show his lamps at a fair in Milan. For two weeks he may keep an account there. But when the fair is over, the money must be home within one month. An exporter may also let his buyers pay into a bank account abroad. That money must come home by the end of the next month. If the account is in GIFT City, he has three months. Off to the coast, to Kumta, where the shrimps go to Japan. At Aghanashini Commercial Bank, Sarala has two customers in the waiting room. Bhaskar exports shrimps. On the fifth of June he received twenty thousand dollars. He writes a list of wishes. First wish: please pay me four per cent on it. And second: give me a loan of ten lakh against it. Does he get either of them? Neither. No interest and no loan. Third wish: leave the dollars there until the rate is better, perhaps in autumn. How long can Sarala wait? Until the thirty-first of July. Joseph comes back from Dubai after nine years. He has an NRE account here. I want to keep foreign money, he says, and I want to send some to my daughter in Australia whenever I like. Which account is right for him? The RFC. His NRE money can go straight into it. And his brother, who was in Dubai only for a holiday of three weeks, says, open the same one for me. Can he have it? No. He never lived abroad. For his left-over dirhams there is the small one with the D. Five short ones, as the paper asks them. One. How much of his export earnings may a man put into an EEFC account? A: fifty per cent. B: seventy per cent. C: one hundred per cent. One hundred. Two. Which account may earn interest? A: EEFC. B: RFC. C: the Diamond Dollar Account. B, the RFC. Three. Which of these may not go into an EEFC account? A: a fee for a lecture abroad. B: an insurance claim that was paid in rupees. B. It is rupees. Four. How many Diamond Dollar Accounts may one firm have at the most? At most five of them. Five. A crew agency has a dollar account. Who may send money into it? A: anybody abroad. B: only the foreign owner whom it works for. B. Blow out the lamp, and tell me four things. One. The dollars that Iqbal earned in August: until when may they stay dollars? Until the thirtieth of September. Second. For how long must somebody have lived abroad, before he can have an RFC account? At least one year without a break. Third. How large must the average yearly turnover of a diamond firm be? Three crore rupees. And the last. A fair in Milan is over. How quickly must the money come home? Within one month. Tell it to Iqbal's wife like this. Anyone who earns dollars may keep them, but not sleep on them: next month they are rupees. Someone who has come home after years brings his dollars with him, and they may rest and grow. And someone who has only a few left from a holiday gets the small account with the D. Two letters lie on Gowri's desk for next time. A rich man in Hosapete wants to buy an island. And the temple school of Meenakshi has been promised a gift of ten thousand dollars, by a church in Ohio. May he buy it? And may the school simply take it? Iqbal leaves the lamp here. For the customers, he says. Thimmaiah has already found the switch."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

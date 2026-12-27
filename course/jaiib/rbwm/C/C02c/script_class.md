@@ -1,6 +1,6 @@
 # C02c · "A machine without a name" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · White label and brown label ATMs; point of sale, cash at the shop, tampering, failed payments; enrolling a merchant; third part of the plan of C02
+- Status: **c1.2 LOCKED (27 Dec 2026)** · 15 of 15 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C2.3, C2.4 (white label ATM; point of sale).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module C · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Zubeida (tailor), Mylarappa (grocer in her village). Case: Barapole Commercial Bank, Gonikoppal: Muthamma, Mr Baptist.
@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · In Zubeida's village there is a cash machine between the flour mill and the temple, painted orange. No bank has its name on it. A goat has lain down in its shade, and Chethan of Bhadra Bank climbs over it with care. You had better wait until it gets up.
+N001 · In Zubeida's village there is a cash machine between the flour mill and the temple, painted orange. No bank has its name on it. A goat is lying in its shade, and Chethan of Bhadra Bank climbs over it with care. You had better wait until it gets up.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module C · May / June 2027"
 
@@ -112,7 +112,7 @@ N024 · So the bank gets a machine without having to buy one.
 
 > 1 C: "Bank saves the investment"
 
-N025 · So, white label means the machine carries the name of the company that is not a bank. Brown label means it carries the bank's name, though somebody else owns it.
+N025 · In short, white label means the machine carries the non-bank company's name. Brown label means it carries the bank's name, though somebody else owns it.
 
 > 1 C: "White = no bank · brown = bank's name, rented machine"
 
@@ -266,7 +266,7 @@ N060 · Brown label A-T-Ms.
 
 ## Five questions, the way they come in the paper
 
-N061 · Let us take five questions of the kind that comes in the paper. One. Who owns a white label A-T-M?
+N061 · Now let's try five exam-style questions. One. Who owns a white label A-T-M?
 
 > 1 C: "1. White label ATM: owner?" · H: 5 s
 

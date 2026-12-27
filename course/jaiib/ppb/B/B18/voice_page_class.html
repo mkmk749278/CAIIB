@@ -1,0 +1,150 @@
+<title>B18 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B18 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/B/B18/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + What is it, and what is it not? + Who may give one? + The people around the card + When the bank behaves badly + Barshitakli, Katepurna Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N067)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N067", "text": "Velu has put on his good shirt. He is twenty-two, he bends steel for umbrellas, and he has never sat in a cabin of Kadamba Bank in Hosapete. Come in after him and close the door. He holds a shiny letter. A credit card, free for life. You had to think about what he should read first. Not the big letters. The small ones, about interest. The card may be free. The money on it is not, if he pays late. With his debit card Velu spends money that he has. With a credit card he spends money that he does not have yet. The bank lends it to him, up to a limit. Once a month comes a bill, the statement. He has three ways to answer it. Pay all of it, and it costs no interest. Pay a small part, the minimum, and let the rest run on. Then the interest begins. Or cut a large purchase into equal parts, one each month. So if a sentence in the paper says that a credit card has no instalments, or that an unpaid balance costs nothing, it is false. There is a cousin that looks just the same, the charge card. There nothing may run on. The whole bill must be paid each month. One man pays a tenth of his bill and lets the rest wait. Another one must pay all, he has no choice. Who has the credit card, and who the charge card? The first one has a credit card. The second one a charge card. And at the ATM? He can take cash with a credit card, but this is the most expensive cash in town. The interest runs from the first day, and there is a fee on top. And not the whole limit. Mostly between twenty and forty per cent of it. Velu buys shoes on the third of the month and pays the whole bill in time. And he takes cash on the third. Where does he pay interest? Only on the cash. May every bank issue such cards? A commercial bank may, if it has a net worth of one hundred crore rupees or more, and its own Board says yes. If it wants to found a company of its own only for cards, it must ask RBI before. A Regional Rural Bank may do it together with its sponsor bank, or with another one. And a finance company, an NBFC? Only with the permission of RBI. One hundred crore alone is not enough. This has come more than ten times. A bank with one hundred and fifty crore, and a finance company with one hundred and fifty crore. Who must ask RBI before the first card? The finance company. Mrs Pai has a hotel. She takes cards at her desk. She is a merchant. But who gave her the small machine, and who brings her the money in the evening? Her bank. In this business it is called the merchant acquirer. Velu's bank, that gave him the card, is the issuer. And between the two runs the network, with a name like RuPay or Visa. On Velu's letter there is a second name, a petrol company. So the bank and a business firm made this card together. It is a co-branded card. What does the petrol company get out of it? Velu will fill his tank there, because he gets points. More customers, more sales, and they stay. And what may it do? Only sell and advertise. It may not decide who gets a card. And it may not look into what Velu buys. The bank and an airline make a card together. The airline wants a list of everything that its customers buy with it. May it have that? No. And if Velu wants a second card for his mother? That is an add-on card. She spends, and he pays. Then a neighbour told him a story. A card came by post. She had not asked for it. A month later there was a bill. That is forbidden. The bank must take the charges back. And as a punishment it pays her twice that amount. They took four hundred rupees from her. How much must the bank pay as penalty, after it has given back the four hundred? Eight hundred. And if Velu does not want his card any more? He pays what is open, and the bank closes it within seven working days. If it is too slow, every day costs the bank five hundred rupees, and he gets them. If he forgets the date, is he a bad payer on the next morning? No. Only when he is more than three days late may the bank take a late fee, or tell the credit bureau. And the late fee is charged only on the unpaid balance, not on the whole bill. A card that has slept, that is, has been inactive, for more than a year makes RBI nervous. The bank writes to the owner. If he does not answer in thirty days, it closes the card. And if somebody has not used it for a year, but asks for a higher limit? Does that count as use? No. A question is not a purchase. Now you are the one who answers. In Barshitakli Omprakash of Katepurna Commercial Bank has the card desk, because he is the only one with patience. Rina paid her bill two days late. She finds a late fee on it. Is that right? No. Not before the fourth day. Mister Sapkal asked on Monday, close my card, and he owes nothing. After twelve working days it is still open. Does the bank owe him something? Yes, five hundred rupees for each day of the delay. Fatima took five thousand in cash with her card, and paid it back after ten days. She says, I was before the date of the bill, so I owe no interest. What does he tell her? For cash the interest runs from the first day. And a finance company next door, worth two hundred crore, wants to start with cards on Monday. What is missing? The approval of RBI. Five from the paper. One. What net worth must a bank have to issue credit cards? One hundred crore. Two. A bank and an oil company issue a card together. What kind is it? A co-branded card. Three. Who is the merchant acquirer: the shop, or the shop's bank? Its bank. Four. On which card may nothing run on to the next month? The charge card. Five. How many times the charges must a bank pay for a card that nobody asked for? Twice. Put the shiny letter upside down, and three things. One. Three ways to pay a credit card bill? All of it, the minimum, or in equal parts. Second. What may the partner of a co-branded card do? Only market it. And the last. Three time limits: to close a card, to be called late, to be called asleep? Seven working days, more than three days, and more than one year. Velu tells it to his mother on the phone, half in Tamil. It is not my money, it is theirs for a month. If I pay all, it costs nothing. Cash I never take with it. If they send me something that I did not ask for, they pay double. And the petrol people only paint their name on it. His mother has only one question. When will you buy a house, she says, and find a wife? He has saved three lakh. The house in his street costs twenty-three. Would a bank give him the other twenty? Velu signs nothing today. He folds the letter into a small umbrella and gives it to Keerthana."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

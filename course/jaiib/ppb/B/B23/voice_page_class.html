@@ -1,0 +1,150 @@
+<title>B23 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B23 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/B/B23/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Why there is a law for her + Two measures, not one + What the old question papers say + When the two figures do not agree + What counts, and what does not + One man, two signboards + A certificate that costs nothing + Umarkhed, Dudhana Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N078)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N078", "text": "It smells of mustard oil and green mangoes here, and you should not lean on the wall. We are in Nagaveni's shed, behind her house, between eleven blue drums. She started out selling pickles in a women's group. She has two helpers now and a machine that closes the jars. You were asked whether she is still a poor household, or already an enterprise. She is an enterprise. And it is not the bank that decides how big she is. A law does. Count the sheds like this one between here and Ballari. They give work to a very large number of people, close to their homes, and big factories buy their parts from them. But they are weak in two ways. Banks hesitate to lend to them, and big buyers pay them late. So in two thousand six Parliament made a law for them, the Micro, Small and Medium Enterprises Development Act. We just call it the MSMED Act. To be protected by it, you must first know if you belong to it. So let us measure Nagaveni. Keerthana has brought a tape measure as a joke. Our manager Gowri takes out a pencil. We need two figures. What are your machines worth, that is the investment. And how much do you sell in a year, that is the turnover. Both are looked at together. That is called the composite criterion. Up to two and a half crore in machines, and up to ten crore in sales: that is a micro enterprise. Nagaveni laughs. My machine cost forty thousand. Then you are micro, says Gowri, and with a lot of room to grow. The next size is ten times as big. Up to twenty-five crore in machines, and up to one hundred crore in sales. That is small. And the third size. Up to one hundred and twenty-five crore in machines, and up to five hundred crore in sales. That is medium. Look for a pattern, so that you need to learn only three numbers. Two and a half, twenty-five, one hundred and twenty-five. The sales are always four times the machines. Hanumanthappa makes steel cupboards. His machines are worth six crore, and he sells for sixty crore a year. What is he? He is small. Both figures are above micro, and both fit into small. Now what about a man who repairs phones, asks Keerthana. He makes nothing. The same limits. A factory and a service are measured in the same way. These figures are new. They came on the first of April twenty twenty-five. Many question banks still carry the limits of twenty twenty. For micro, one crore and five crore. For small, ten and fifty. For medium, fifty and two hundred and fifty. So read the question for a year. If it says twenty twenty, or before the revision, give the old pair. If it says nothing, give today's pair. A question says, revised limits, small enterprise, highest turnover. What do you answer? One hundred crore. The fifty is the old one. Our clerk Thimmaiah has found a problem. My cousin has few machines, but his sales are huge. Which figure counts? The higher one. Crossing even one of the two limits moves you up. Your cousin has machines for twenty-five crore. That is still small, exactly at the edge. But he sells for one hundred and fifty crore. So he is medium. A mill has machines for ten crore, and it sells for two hundred and fifty crore. What is it? Medium. The machines would be small, but the sales are far above one hundred crore. Hanumanthappa owns the land under his workshop. It is worth more than all his machines. Does it count? No. Neither the land, nor the building, nor the chairs in the office. And what he spends on pollution-control equipment or worker safety is left out too. Nobody should look bigger because he is careful. But his press is eight years old, says Keerthana. Do we take the price of that time? No. We take what it is worth in the books today, after depreciation. That is the written down value. And where do we find it? In his income tax return, as on the thirty-first of March. And if the workshop is new, and there is no return yet? Then he takes the price on the bills, without GST. Now the sales. Here is a gift for everybody who sells abroad. What goes out of the country is not counted. He should not lose his place because the world likes his cupboards. Let us do it once. A unit has machines for two crore. It sells for fourteen crore, and two crore of that go abroad. Fourteen minus two is twelve. Machines, micro. Sales, twelve crore, above ten. So it is small. Now you. Machines for ten crore. Sales of one hundred and forty crore, and fifty of them abroad. What size is it? One hundred and forty minus fifty is ninety. That is below one hundred, so it is small. If the exports had been counted, it would have been medium. Hanumanthappa has a second workshop in his own name. He makes gates there. Can he say, I am two small men? No. Both have the same P-A-N, his. Everything under one P-A-N is one enterprise. The machines are added, and the sales are added. Now a lady with two bakeries under one P-A-N. In the first there are machines for one and a half crore, in the second for one crore forty lakh. The sales are low. What is she? Two crore ninety lakh together. That is above two and a half, so she is small, not micro. How do I prove this to a bank, asks Nagaveni? Thimmaiah takes her phone. There is a website, the Udyam portal. You register there yourself. It costs nothing, no papers are asked for, and it is based on self-declaration. At the end comes the Udyam Registration Certificate. With that a bank may count your loan as a loan to an MSME in the priority sector. And what about the tea seller without GST and without papers? For very small, informal ones there is a second door, the Udyam Assist Platform. A bank or another agency helps them through it. His certificate counts as much as hers. We treat him as a micro enterprise. And a man who only buys and sells, a shop, a wholesaler? He may register too, but for one thing only, the priority sector. The other benefits of the law are not for him. Nagaveni looks at her drums. And if I grow, do I lose everything on the next morning? No. Anyone who moves up keeps the old benefits for three more years, except those on tax. A tea seller without any papers, and a wholesaler of rice with a GST number. Which of the two goes through the Udyam Assist Platform? The tea seller. The wholesaler registers on the normal portal. Let us see if it holds in another branch. In Umarkhed, between cotton and soybean, Sanjay of Dudhana Commercial Bank has four files and a slow fan. Mrs Rathod runs a dal mill. Her machines stand at two crore in the tax return. She sells for nine crore, all of it in India. What size is it? Micro. Two is below two and a half, and nine is below ten. Her land is worth five crore. She asks if that makes her small. What does Sanjay say? No. Land is not counted. Kamble Pumps has machines for thirty crore, and sells for eighty crore. Sanjay's colleague says, small, because of the sales. Is that right? No. Thirty is above twenty-five. One line crossed is enough, so it is medium. Faizal exports carpets. Machines for one crore, sales of thirteen crore, and four of them abroad. What size is he? Nine crore is left. So he is micro. Five from the paper. One. In which year was the MSMED Act passed? Two thousand six. Two. What are the two limits of a medium enterprise today? One hundred and twenty-five crore, and five hundred crore. Three. What were the two limits of a micro enterprise under the rule of twenty twenty? One crore, and five crore. Four. At which value do we take the machines: the purchase price, or the written down value? The written down value. Five. A unit moves from small to medium. For how many years does it keep its non-tax benefits? Three. The lid is on the last drum, so let us quickly revise three things. One. The three limits for machines? Two and a half, twenty-five, one hundred and twenty-five crore. Second. How do you get the sales from them? Multiply by four. And the last one: what is deducted from the sales before we measure? The exports. Nagaveni writes it on the wall with chalk, above the drums. My machine and my sales, both are looked at. If one of them grows over the line, I move up. My land does not count, and what I send abroad does not count. My second shop does. And the paper from the website is free. Then she shows us a bill. Four hundred jars, sent to a big shop in Ballari ten weeks ago. They have eaten the pickle, and they have not paid. May they take as long as they like? We go home with three jars. Gowri's is already open before we reach the bus."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

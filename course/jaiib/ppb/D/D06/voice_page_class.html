@@ -1,0 +1,150 @@
+<title>D06 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D06 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/D/D06/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Those who hold the keys + Whose data are they? + The law about our data + A thing that you cannot touch + How long? + When the machine decides + Kangeyam, Amaravathi Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N087)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N087", "text": "Nobody is in the server room, and yet somebody is talking. It is only the machines. You stand next to Vinayaka, and he shows you the screen that he saw yesterday. It is still open. Four thousand names, with numbers and balances. You were asked whose duty it is to protect them. The technician's? The manager's? Everybody's. And this is our last large question in this course. Praveen, our technician, comes in and turns red. He had only gone out for a tea. People like him can see everything. More than Gowri, more than the chairman. So they need the strictest conscience of all. In the paper somebody says, the I-T staff only have to look after cables and programmes. That is wrong. They must also know how cyber attackers operate today, and warn the rest of the staff. And another one says, only the technicians need lessons in ethics. That is wrong too. Everybody touches the data, so everybody is trained, and not once, but regularly. What do we tell them in such a lesson? Who the attackers are, how they work, and what we can do against it. And the three pillars you already know. Confidentiality, the data stay secret. Integrity, they stay correct. And availability, they are there when we need them. Three people touch customer data: the programmer, the cashier, and the guard at the scanner. Which of them needs data-security training? All three. Gowri shuts the screen with her own hand. Whom do these names belong to, she asks Vinayaka? To the bank, he says. No. We have only borrowed them, so that we can work. They belong to the four thousand. So we must do two things. Look after them. And give them to nobody, unless the customer has said yes. Suppose a refrigerator company offers us money for that customer list. In the paper it is written, a bank may sell it, if it brings profit. Never. And if data leak out, the damage is large, for the customer, and for our name. Simple habits help prevent leaks: a long password, a screen that locks itself, and giving each person access only to what they need. The bank wants to give its list to its own insurance company. No customer was asked. Is that allowed? No. Not without a yes. In our country there is a law about it now, but the road was long. In twenty seventeen the government asked a retired judge, B. N. Srikrishna. How should we protect data here? He had been a judge of the Supreme Court. One year later he gave his report, and a draft of a law. Out of that, after many years, came the Digital Personal Data Protection Act of twenty twenty-three. The rules for it came in November twenty twenty-five. Its main duties begin in May twenty twenty-seven. Until then, the older law holds, Section forty-three A of the Information Technology Act of two thousand. A company that is careless with such data must pay compensation. In the new Act the fines are large. For not guarding the data, up to two hundred and fifty crore rupees. And for not reporting a data breach, up to two hundred crore. And each person has rights. To have a mistake put right. And to have the data deleted. A bank had weak security safeguards, and customer data was stolen. And it told nobody. For which of the two is the higher fine? For the weak safeguards, two hundred and fifty crore. Who led the committee of twenty seventeen? Justice Srikrishna. So customer data belong to the customer. But a computer also holds another kind of thing with an owner: ideas. That is the next part of ethics in technology. Praveen's nephew has made a programme that spots fake notes. He is proud, and he is afraid. Somebody may copy it, he says. What he has made cannot be touched. It is intangible, a creation of the mind. And yet it belongs to him. That is intellectual property. It has two branches. One is industrial property, for the things of industry. The other is copyright, for books, songs and films. Take industrial property first. An invention gets a patent, if it is new, and not obvious, and useful for industry. The name and the logo of a firm. That is the trademark. The shape of a bottle, the pattern of a sari. That is the industrial design. And the name of a place that stands for a thing. Darjeeling for tea. The geographical indication. All those four are industrial property. In the paper, they especially test you on the last two. Now the second branch, copyright. It protects the way in which something is said, and not the idea. Computer software belongs under copyright too. A song, the name of a biscuit, a new pump. Which rights do they need? Copyright, trademark, patent. In which branch is the pattern of a Kanchipuram sari: industrial property, or copyright? Industrial property. Now, how long does each right last? One of these numbers, the one for the patent, has been asked sixteen times. A patent lasts for twenty years. And we count from the day on which the application was filed, not from the day on which the patent was granted. A trademark lasts for ten, and you may renew it again and again. An industrial design lasts ten years, and can be renewed once for five more years. And a book, the whole life of the writer, and sixty years after that. And then there is the trade secret, which you simply tell nobody. How our bank judges a loan. That has no end, as long as it stays a secret. A pump was filed for a patent in twenty ten, and it was granted in twenty thirteen. Until which year is it protected? Until twenty thirty. And we ourselves? On our bank computers, there must be no pirated software. An honest bank pays for its software. So far we spoke of data and of ideas. The last area of ethics in technology is decisions, when a machine makes them. Suppose a bank's computer system says, no loan for this street, and nobody knows why. Can we say, the computer has decided it? No. Somebody built it, and somebody lets it run. So it must be fair, we must be able to explain it, and a person must be able to correct it. It must also be open to all. When a bank moves everything to an app, the customer without a smartphone must still be served at the counter. And it must be honest. Suppose an app hides the button no so well that everybody presses yes. Is that real consent? No. It is a trick, and it is called a dark pattern. Now some practice. Lock the screen before you go. In Kangeyam, Ponni has just joined the I-T department of Amaravathi Commercial Bank. Velan from sales wants the numbers of all rich customers for a car dealer. It is for a good price, he says. What does she answer? No. The customers have not agreed. Sundaram has downloaded, for free, a pirated copy of a software that costs forty thousand. It works very well. What is wrong with it? It is theft. It breaks the copyright. Her brother drew a new handle for a bucket. Only the shape is new. It works like every other handle. Which right does he need? An industrial design. And the head office plans one ethics lesson a year, only for the I-T department. What does she propose? To train all employees, and regularly. Five from the paper. One. For how many years is a patent protected? Twenty, from the filing. Two. Under which branch are geographical indications? Industrial property. Three. May a bank give data to others without the customer's consent? No. Four. Is intellectual property something you can touch? No, it is intangible. Five. Which law on personal data was passed in twenty twenty-three? The Digital Personal Data Protection Act. The screen is dark now, so let us quickly check three things from memory. One. How long do they last, patent, trademark, design? Twenty years. Ten, again and again. Ten and five. Second. Who needs ethics training? Everybody. And the last one. Who does the data belong to? The customer. Vinayaka has put a small paper on the server, written by hand. Four thousand people sleep in here. Please shut the door quietly. Gowri reads it, and she leaves it there. And with that the road is at its end. You came in as a visitor, and you have counted money, judged loans, looked into machines, and into people. If a new officer asks you tomorrow what makes a good banker, what do you say? Halamma turns off the light. The machines go on talking."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

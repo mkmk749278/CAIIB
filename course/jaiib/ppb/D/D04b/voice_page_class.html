@@ -1,0 +1,150 @@
+<title>D04b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D04b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/D/D04b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Two chairs at once + The nephew with the computers + Family of a company + Fair among ourselves + When somebody goes too far + A face for the bank + Ambasamudram, Manimuthar Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N083)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N083", "text": "Our manager Gowri has not signed anything for an hour. On the desk lies an application, one crore twenty lakh for a rice mill, and all the papers are in order. You read the name, and you understand. It is her brother. At the end of our last class you were asked what to do if your own family wants a loan. Say yes? Then people will talk. Say no? Then she is unjust to him. Both are wrong. Gowri is sitting on two chairs today. On one, she is his sister. On the other, she is the manager. And the two chairs want different things. That is a conflict of interest. What is good for me or my family stands against what is good for the bank or the customer. Is it already something bad? No. It is not her fault that he is her brother. Only hiding it is wrong. In the exam, you may see a statement that a conflict of interest always ends badly for the bank. That is wrong. If you disclose it, no harm is done. So what does she do? Two things. She writes to the head office, this is my brother. Disclosure. And then she stands up, and does not touch the file any more. Somebody else decides. That is recusal. A manager says openly, that is my nephew, and then he signs the loan. Is that enough? No. He must also stay out of the decision. Between whom can it happen? Between the bank and a customer. Between two customers, if we advise both. Between two employees. And between an employee and a customer. And a bank can do much to prevent it. It keeps a register of such interests, and it does not give one person two roles where one is meant to check the other. The one who watches over the risks may not also be the head of sales. That would be two hats. A loan is not the only place where this happens. The next case from the paper is about a purchase. A director wants the bank to buy computers from a certain firm. There are better ones, and cheaper ones. Then it turns out, the firm belongs to his nephew. What is right? The bank compares all offers in the same way, by price, quality and service. And the director declares that the firm belongs to his nephew, and leaves the room when they decide. The nephew has the best offer, really. May the bank buy from him? Yes. If it was compared fairly, and the uncle did not vote. A manager has a brother, a director has a nephew. And a company? It too has relatives, so to speak, and for them there is a law. The parent company that owns it, its subsidiaries that it controls, and its sister companies in the same group. The directors, the top managers, and their families. All of them are related parties. If a company sells something to one of them, its Board must agree to it. There is one exception. The Board need not vote if the deal is in the ordinary course of business, and at the same price as for a stranger. Both must be true. That second condition is called arm's length, meaning you deal with the related party on the same terms as a stranger. And everybody must be able to read about such deals in the accounts. The accounting standard for that is Accounting Standard eighteen, or A-S eighteen. Large companies follow the newer Indian Accounting Standards, called Ind A-S. For them it is Ind A-S twenty-four. A company sells flour to its director's wife, on a normal day, at the normal price. Must the Board vote on it? No. In the older series, the A-S, which number is about related parties? Number eighteen. So far we were fair to customers and to outsiders. A bank must be fair to its own people too. After lunch there is a quarrel in the staff room. Two new guards do the same work. The man gets eighteen thousand, the woman sixteen. Why, asks Keerthana? Because it was always like that. Unequal pay for the same work, only because she is a woman, is forbidden. It is in the Code on Wages of twenty nineteen. And the same holds when people are chosen for a job. That is open, or direct, discrimination. There is a quieter one, called indirect discrimination, a rule that sounds the same for all, but hits only some. All meetings are at eight in the evening. Nobody says a word about mothers. But mothers are the ones who can never come. A notice says, only unmarried women need apply. Direct, or indirect? Direct. And now the most serious kind of unfairness at work, sexual harassment. A senior man makes remarks about the clothes of a trainee, again and again. He says, but I did not touch her. That does not matter. Words are enough, if they are not welcome. Each office with ten people or more must have an Internal Committee. A senior woman leads it, and at least half of its members are women. She can complain there within three months. And the committee must finish its inquiry within ninety days. Within ten days after finishing the inquiry, its report must be on the employer's desk. It happened on the second of May. Until when can she complain? Until the second of August. A bank wants to make its oldest director, a man, the head of that committee. Can he head it? No. It must be a woman. When a bank is fair to its own staff, the customer soon feels that attitude at the counter too. Look at Halamma. She cleans our branch, and she is mopping at the door. An old man asks her the way to the pension desk. She puts down her bucket, and she goes with him. At this moment she is the bank. Everybody who wears our bank's logo is our ambassador. So you do not make promises that you cannot keep, like a clerk saying a loan will surely be approved when he has no idea. For the seniors it counts twice. The staff copy what their seniors do, not what they say. And a fair bank looks after its people, from the first day to the last one. How they are chosen, how they are judged, how they leave. And one word about the bonus of the seniors. If the top people get all of it at once, they may take risks for a quick profit. So in private banks a large part of their bonus is paid later, over at least three years. A salesman brings the most new accounts, and he lies while doing it. The manager gives him the first prize. What do the others learn? That lying pays. Leave the application on the desk, others will decide on it. Now some practice. In Ambasamudram, below the waterfalls, Thilakam of Manimuthar Commercial Bank has a hard day before her. Her husband has a printing shop, and he wants to print the calendars of the bank. What does she do first? She tells the bank who he is. Ganga has heard remarks from her manager for weeks. Her office has fourteen people. Where can she go? To the Internal Committee. Vetri says, we have no women in the cash department, because the bags are heavy. Nobody has ever asked a woman. What is that? Discrimination. And the bank has rented a hall from the firm of its own director, at a price far above all others, and nobody asked the Board. Which two rules were broken? The price must be at arm's length, like for a stranger, and the Board must agree. Five from the paper. One. What do you do first in a conflict of interest? You disclose it. Two. Does it always harm the bank? No. Three. What is accounting standard eighteen about? About related party disclosures. Four. Can a conflict of interest also arise between two employees? Yes. Five. What is the minimum number of employees for an office to need an Internal Committee? Ten. The desk is empty now, so let us close with three quick questions. One. The two words for the manager and the brother? Disclosure and recusal. She says it, and she stays out. Second. When does the Board not have to vote on a deal with a related party? If it is ordinary business, and the price is as for a stranger. And the last. Who leads the Internal Committee? A senior woman. In the evening her brother calls. They have refused it, he says, those people in Ballari. The mill had too little of its own money. Are you angry? No, he says. If you had done it, everybody in town would have known why. On Friday the trainee is late for the fourth time. He sells mobile covers from his bag, during office hours. He is friendly, and he reaches all his targets. What would you do with him? Think about it for next time. The rice mill is still for sale, by the way. Our clerk Thimmaiah asks if he counts as a stranger."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

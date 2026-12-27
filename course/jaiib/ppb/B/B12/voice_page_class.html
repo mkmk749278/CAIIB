@@ -1,0 +1,150 @@
+<title>B12 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B12 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/B/B12/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Three steps + A machine that does not forget + The big book for big loans + He could pay, but he will not + When the bank itself coughs + Ramtek, Kanhan Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N065)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N065", "text": "Siddappa coughs. He sits in front of you at Kadamba Bank in Hosapete, welding dust in his throat, and Thimmaiah pushes a glass of water over to him. Did you see a doctor? It is only a cough, he says. His instalment coughs too. It was due a month ago. You were asked which signs come before the ninetieth day, and who must be told. Nobody should wait until a loan is dead. So RBI has put three steps before it. On the first step a term loan is late by up to thirty days. That is a Special Mention Account, SMA zero. On the second it is more than thirty, up to sixty. SMA one. And on the third, more than sixty, up to ninety. SMA two. After that comes the NPA. A cash credit or an overdraft has only two of these steps. There is no SMA zero for it. Why? An account that goes up and down may be a little above the line for a few days, and nobody need be afraid. Siddappa is late by forty-five days with his term loan. On which step is he? One. And another man is seventy-five days late. On which step is he? Two. Now a date, because the exam has asked for it. A man should have paid on the first of April, and he pays nothing. What is he on the twenty-fifth of June? SMA two. And five days later, on the thirtieth of June in the evening, he is an NPA, if you count as RBI does. Who does all this counting? Not Keerthana with a pencil. A computer must do it, every evening, for every loan, however small. Can somebody change the result by hand? In rare cases. But then the machine writes down who did it, and it keeps that for three years. And once a year an auditor looks into the machine itself. Mrs D'Souza's steel mill borrows from five banks. If she is late at one of them, the other four would like to know it. So RBI has made a common book for large loans, in twenty fourteen. It is called CRILC. Large means five crore rupees or more, from one bank or from all together, money and guarantees added. In the paper you may also read fifty million. That is the same. Each bank writes the steps of SMA into it. The big report goes out once a month, within fifteen days after the month is over. And if a large borrower misses a payment, we do not wait for the month. That report goes out every week, on Friday evening. Only the urban cooperative banks have more time for theirs. They write every three months, within thirty days. Two numbers, please. From which amount is a borrower in this book? And how often does the main report go out? Five crore. And once a month. Siddappa is late because his customers are late. That happens. But there is another kind of man. He has the money, and he does not pay. Or he took our money for a machine and bought a flat. That is a wilful defaulter. From what amount does this name apply? From twenty-five lakh rupees. And how long may a bank think about it? Six months, after the loan has become an NPA. Now there is a second list, and the two are mixed up on purpose in the paper. The large defaulter. There it begins at one crore. And we have sued him, or his loan is already doubtful or lost. Where do these lists go? To the credit information companies, like CIBIL. There are four of them, and every bank must be a member. Not only banks. Finance companies, housing finance companies, card companies, and those who buy bad loans. All who lend. One man has thirty lakh with us, and he spent the loan on a wedding hall. Another one has two crore, honest, and our case is in court. Who is on which list? The first is a wilful defaulter. The second is a large defaulter. And if a whole bank has too many such loans? Then RBI puts the bank to bed. This is called prompt corrective action. It may not open branches or pay a dividend, until it is well again. RBI looks at three things there. Is there enough capital? How many bad loans are left after the provisions, the net NPA? And how much has the bank lent and invested compared with its own capital? That is the leverage. In old books the third one is the profit. That was changed in twenty twenty-two. Which one does not belong here: the net NPA, the capital, or the rate of provisions? The rate of provisions. Let us try the rules at another branch, up in Ramtek, with the white temples on the hill. At Kanhan Commercial Bank Pradnya listens for coughs. Moin has an overdraft. For twenty days he has been above his limit. Her trainee writes, SMA zero. Is that right? No. An overdraft has no zero. Mrs Bawankar's car loan is sixty-three days late. And hers? SMA two. Vidarbha Tiles has four crore from this bank, and guarantees of two crore. Does it go into the big book? Yes. Together it is six. And the company has missed a payment on Tuesday. By when does that go out? On Friday. Five from the paper. One. SMA two is: A, up to thirty days. B, thirty-one to sixty. C, sixty-one to ninety. Which one is right? C. Two. From which amount is somebody a wilful defaulter? Twenty-five lakh. Three. Who set up CRILC? RBI. Four. The third measure of prompt corrective action: profit or leverage? Leverage. Five. Which account has no SMA zero? A cash credit, or an overdraft. Take a sip of water, and three things. One. The three steps, in days? Up to thirty, up to sixty, up to ninety. Second. Which two reports go into CRILC, and when? The main one every month, and the one about missed payments every Friday. And the last. The large defaulter: from which amount? One crore. Siddappa puts it in his own language. Thirty days, a cough. Sixty, a fever. Ninety, the hospital. If I am big, all banks read about it on Friday. And if I can pay and hide the money, my name is on a list that nobody loses. We could sue him now. But he is honest, and he has orders for next year. What else could Gowri do for him, before anybody calls a lawyer? He empties the glass, coughs once more, and Thimmaiah writes a doctor's name on a deposit slip."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

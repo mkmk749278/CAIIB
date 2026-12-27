@@ -1,0 +1,150 @@
+<title>A17b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A17b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ppb/A/A17b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Where the money hides + Three things that the bank does + Who gains? + What can go wrong + Bhalki, Karanja Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N069)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N069", "text": "You can smell it before you see it. There are biscuits on every desk of Kadamba Bank in Hosapete, and one of them is yours. Mrs Devanand has brought them. She makes them, and she sells them in two hundred towns. In the evening two hundred shops pay, and in the morning I know nothing, she says. You had that on your way home. Who can tell her how much she has? We can. A bank can do much more for a company than keep its money. It can fetch it, send it, and count it. This whole basket is called Cash Management Services, CMS. First, why does she not know it? Let us follow one payment. A shop in Bidar gives a cheque to her salesman. He sends it to her by post. She takes it to the bank. The bank collects it. All these days the shop thinks it has paid, and she thinks she has nothing. The money is on the way. This time on the way is called float. There are two kinds of it, and one of them she loves. The money that comes to her should come fast. That is the collection float, and it should be small. And the cheque that she has sent to the flour mill is still on its way too. As long as it travels, the money lies in her account. That is the disbursement float. What did she do until today? She had ninety lakh lying in two hundred small accounts, and at the same time she paid interest for a loan of eighty lakh at our counter. You need not have studied commerce to see that this hurts. With one good purse she would hardly need the loan. Whose float is it? A dealer in Hubballi has posted a cheque to her. She has posted one to the sugar factory. Which of the two would she like to be slower? Her own. So what do we offer her? Three things, and they follow the money. It must come in, it must go out, and in between it must lie in the right place. Coming in. Our man fetches the cash and the cheques from the shops, in Bidar, in Gadag, wherever she likes. Nobody posts anything. Every shop gets its own virtual account number, one that exists only on paper. When somebody pays into number seventeen, she knows at once, that was Bidar. And from shops that pay the same sum every month, the machine draws it by itself. For that there is one rail for all banks, NACH. The National Automated Clearing House. NACH works in both directions. It can draw from a thousand people, like instalments. And it can pay to a thousand people, like salaries. That is the second thing, going out. She gives us one list. We pay five hundred suppliers, all the wages, and her taxes. And where somebody wants paper, she can write cheques that every branch of ours pays as if it were her own. They are payable at par. The third thing is the most beautiful one. Every evening the money from all the two hundred small accounts flows into one big one. In the small ones the balance stands at zero. And there is a second way, in which not one rupee moves. Her daughter's firm has a forty lakh surplus, and her own has a thirty lakh overdraft. The bank simply looks at both together, and calculates interest as if there were a net surplus of ten lakh. So in the first way, called physical pooling or sweeping, the money travels. In the second way, called notional pooling, only the calculation travels. A shoe company has three accounts. One and a half lakh in the first, fifty thousand in the second, and in the third an overdraft of one lakh. The bank uses notional pooling. On what sum does it count interest, and how much money has moved? On a net surplus of one lakh. And nothing has moved. Mrs Devanand puts down her cup. What do I gain from it, in one sentence? You borrow less, says Gowri. And the rest follows. The money is there sooner. Fewer slips of paper, fewer mistakes. And every morning at nine a list lies on your desk, with every town on it. A company with sister companies in other countries feels it even more. What one has too much, another can use, and nobody goes to a bank for a loan. So the people who look after the money of the company can even earn something with it. But listen to one trap. Does good cash management mean that more money lies ready in the drawer? No, less. Money should not lie idle. And what does the bank gain from it? Not much interest. But it earns a fee for every service. And something of her money always lies in her current account with us, and for that we pay nothing. Does every bank do it? She has asked three others before us. What did you look at, asks Thimmaiah. Whether it works reliably every day, she says. How many towns you cover. How good your daily reports are. And what it costs. Which one does not belong in the basket? Fetching cash from shops. Paying five hundred salaries. Buying the shares that nobody wants when a company goes to the stock exchange. The shares. Underwriting them is merchant banking, another counter. Now Gowri becomes serious. All this did not always exist. In Thimmaiah's youth it was a boy on a bicycle with cheques. Then came the computer that knows all branches, then the pictures of cheques, and today the machine of the factory talks directly with ours. And with it come new worries. The van with the cash can be robbed. That is the old one. Sometimes we give her the money before the cheque of the shop has been paid. It is a service, and she likes it. But if the cheque bounces, who has lent money without wanting to? We have. There is also fraud. A false payment order in her name, or a hacker who breaks into the payment system. A payment comes without a name, and nobody knows from which shop it is. Then somebody sits there and searches. And one that surprises. Since money flies day and night in seconds, float has become small. Is that good for the banks? For the customer, yes. The banks lose a little, because the money does not lie with them on the way any more. In such a business there is much cash. So we look twice at who it comes from, you remember our two weeks with KYC. Her salesman says, your bank gave us the money on Monday for a cheque that bounced on Wednesday, so what? Which danger has the bank carried from Monday to Wednesday? The danger of a lender. Credit risk. Now try it yourself, up north, in Bhalki. At Karanja Commercial Bank, Sagar has a visit from a group with three firms. Nirmal Pumps has a surplus of twenty lakh. Nirmal Motors has an overdraft of fifteen lakh and pays interest on it. Nirmal Service has a surplus of five lakh. Question one. If all three were one purse, how much would lie in it? Ten lakh. And nobody would pay for a loan. Question two. The lawyers of the group say, no money may move from one firm to another. Which kind of pooling is still possible? The notional one. Question three. They want to pay nine hundred pensions on the first of every month. On which rail? NACH. Question four. The director asks, we will have much more money lying idle then. Is that an advantage? No. The aim is that as little as possible lies idle. Five short ones, as the paper asks them. One. What is the main gain of CMS for a company? A: tax is lower. B: working capital is used better, and less must be borrowed. B. Two. Which one is not part of it? A: collection of cheques. B: underwriting of shares. C: payment of dividends. B, underwriting. Three. Money is really moved from many accounts into one. What is that called? Physical pooling, or sweeping. Four. What does a company look at, when it chooses its bank for this? A: only the price. B: reliability, network, lists, and price. B, all of it. Five. For which payments was NACH made? A: one very large payment. B: many payments that come again and again. B. Take a last biscuit, and tell me four things. One. What are the three parts of the basket? Collecting, paying, and keeping the money in the right place. Second. What do we call the time that money spends on its way? Float. Third. What does the bank earn on this business, if it is not interest? Fees, and cheap money in the current account. And the last. How does she know at once which shop has paid? Every shop has its own virtual account number. Mrs Devanand puts it on one page for her husband. The bank fetches what comes, pays what goes, and pours the rest into one pot at night. In the morning I see everything. So we borrow less, and I sleep better. For that it takes a fee, and it deserves it. For next time a small riddle for your thumb. You send five hundred rupees to a friend on Sunday night at eleven. You send two lakh fifty thousand to a car dealer on Monday morning. And a factory sends three crore. Would all three use the same road? The plate is empty, and nobody knows how that happened. The float of biscuits, says Thimmaiah, is very short in this branch."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>
