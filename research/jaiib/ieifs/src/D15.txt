@@ -1,0 +1,122 @@
+# D15 · "The banker without a cash counter" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: D7.1 to D7.5 (merchant banking: meaning, history, India, difference from commercial banks, registration and capital).
+- Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026". SEBI's new rules for merchant bankers have been in force since 3 January 2026.
+- Story: Tawa Bank, Itarsi and Nisar's new factory: Mythili, Deshraj, Anusuya; customer Nisar. Case: Kollidam Commercial Bank, Trichy: Senthil, Nandini.
+- Greeting / goodbye: fresh for D15.
+===
+## Opening
+Mind the wet paint. Nisar has painted his name on the wall himself, and he is so proud that he leans on it. || JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026
+He wants a hundred and twenty crore from the public. I asked you whether Tawa Bank may simply write his prospectus and sell his shares. || Nisar: public issue of 120 crore
+It may not. For that you need a merchant banker, and a merchant banker needs a registration from SEBI. || NO: a MERCHANT BANKER, registered with SEBI
+Who are these people? They have no cash counter and no passbook, but more than a hundred past questions. Let us get to know them. || 1. What they do 2. Where they came from 3. In India 4. Two kinds of bank 5. The new licence
+## What does a merchant banker do?
+Deshraj asks, is he a merchant or a banker? Today he is really neither. || MERCHANT BANKER: neither shop nor savings bank
+A merchant banker manages issues. He helps a company to bring shares or bonds to the public, from the first paper to the listing. || Main work: ISSUE MANAGEMENT
+He checks the company, writes the offer document, helps to fix the price, and sees that every rule is followed. || Checks the company · offer document · price · rules
+He also promises to buy what the public does not buy. This is underwriting. || UNDERWRITING: buys what is left
+And he advises when companies buy each other, merge, or take their own shares back. || ADVICE: mergers, takeovers, buy-backs
+What does he earn? Not interest. He earns fees. || Income: FEES, not interest
+In America he is called an investment bank. In London the old names were accepting house and issuing house. || USA: INVESTMENT BANK · UK: ACCEPTING HOUSE, ISSUING HOUSE
+One thing he does not promise, that the share price goes up afterwards. || Does NOT guarantee the share price
+Which institution helps a company to sell shares to the public, for a fee? || Helps to issue shares, for a fee? || 6
+A merchant bank. || MERCHANT BANK
+Does it earn mainly from interest or from fees? || Merchant bank: interest or fees? || 6
+From fees. || FEES
+What is an investment bank called in India? || US: investment bank · India: ? || 6
+A merchant bank. || MERCHANT BANK
+## Where they came from
+Hundreds of years ago in Italy and France rich merchants had more money than goods. They began to finance the trade of others. || Origin: medieval ITALY and FRANCE
+In London in the eighteenth and nineteenth centuries this became a real profession. They put their good name on other people's bills. When they accepted a bill, everybody trusted it. So they were accepting houses. || LONDON: ACCEPTING HOUSES guaranteed trade bills
+They also sold bonds for kings and railways, and were called issuing houses. || ISSUING HOUSES sold bonds
+Then came the great crash in America in nineteen twenty-nine. People had lost their savings, because banks had speculated with them. || CRASH OF 1929
+So a law built a wall between the two kinds of banks. It is the Glass-Steagall Act of nineteen thirty-three. || GLASS-STEAGALL ACT, 1933: commercial and investment banks SEPARATED
+The wall stood for sixty-six years. In nineteen ninety-nine another law pulled it down, the Gramm-Leach-Bliley Act. || GRAMM-LEACH-BLILEY ACT, 1999: wall REMOVED
+Which law separated the two kinds of banks, Glass-Steagall or Gramm-Leach-Bliley? || Separated the banks: which Act? || 7
+Glass-Steagall, in nineteen thirty-three. || GLASS-STEAGALL, 1933
+What did an accepting house accept, deposits or bills? || Accepting house accepted? || 6
+Bills of exchange, from trade. || BILLS OF EXCHANGE
+## How it began in India
+In India a foreign bank began. It was the National and Grindlays Bank, in nineteen sixty-seven. || 1967: NATIONAL AND GRINDLAYS BANK, the FIRST in India
+Three years later Citibank followed. || 1970: CITIBANK
+And the first Indian bank was the State Bank of India, in seventy-two. || 1972: STATE BANK OF INDIA, first INDIAN bank
+Here the options like to play. The first in India was Grindlays. The first Indian bank was the State Bank. || TRAP: first in India = GRINDLAYS · first INDIAN bank = SBI
+The State Bank later put this work into a company of its own, S-B-I Capital Markets, in eighty-six. || 1986: SBI CAPITAL MARKETS
+A commission in seventy-two had said that other Indian banks should do it too. ICICI followed in seventy-three. || BANKING COMMISSION, 1972 · ICICI, 1973
+At that time a government office decided on the price of every new share. It was the Controller of Capital Issues. || Before 1992: CONTROLLER OF CAPITAL ISSUES fixed prices
+In nineteen ninety-two SEBI took over, and wrote the first rules for merchant bankers. Since then the company sets its price, and must tell everything about itself. || 1992: SEBI (MERCHANT BANKERS) REGULATIONS · DISCLOSURE instead of fixed price
+In which year did Grindlays begin with merchant banking in India? || Grindlays: year? || 6
+In nineteen sixty-seven. || 1967
+Which was the first Indian bank to do it? || First INDIAN bank? || 6
+The State Bank of India. || SBI, 1972
+Who controlled the price of new shares before SEBI? || Before SEBI: price fixed by? || 7
+The Controller of Capital Issues. || CONTROLLER OF CAPITAL ISSUES
+## Two kinds of bank
+Now put our own bank beside it. Exam papers love this comparison. They give you five sentences, and you must say which bank each one is about. || COMMERCIAL BANK or MERCHANT BANK?
+We take deposits from everybody, and we give loans. A merchant bank takes no deposits from the public. || COMMERCIAL: DEPOSITS and LOANS · MERCHANT: NO public deposits
+We are watched by the Reserve Bank. They are watched by SEBI. || COMMERCIAL: RBI · MERCHANT: SEBI
+We earn interest. They earn fees. The books say fund-based and fee-based. || FUND-BASED ↔ FEE-BASED
+We have to do with debt. They bring companies mostly shares, that is equity, and sometimes bonds too. || DEBT ↔ mainly EQUITY
+Our customers are Jamna Bai and Nisar. Theirs are companies, funds and governments. || EVERYBODY ↔ COMPANIES, institutions
+We must keep a part of our deposits with the Reserve Bank and in bonds. They have no deposits, so no C-R-R and no S-L-R. || CRR, SLR: only COMMERCIAL banks
+And our danger is that a loan is not repaid. Their danger is a false word in a prospectus. || Risk: BAD LOANS ↔ bad DUE DILIGENCE, lost name
+In short, we are asset-oriented, and they are management-oriented. || ASSET-ORIENTED ↔ MANAGEMENT-ORIENTED
+Now you. Somebody gives a personal loan for a wedding. Which kind of bank? || Personal loan: which bank? || 6
+A commercial bank. || COMMERCIAL
+Somebody arranges a merger of two cement companies. || Arranges a merger: which bank? || 6
+A merchant bank. || MERCHANT
+Somebody must keep a cash reserve ratio. || Keeps CRR: which bank? || 6
+A commercial bank. || COMMERCIAL
+Who is the regulator of merchant banks, the Reserve Bank or SEBI? || Merchant banks: RBI or SEBI? || 6
+SEBI. || SEBI
+## The new licence
+For many years the licence was cheap. Then SEBI looked again, and since the third of January twenty twenty-six there are new rules. || NEW RULES since 3 JANUARY 2026
+Now there are two categories. Category one may do everything. || CATEGORY I: ALL permitted activities
+Category two may do everything except one thing. It may not manage a share issue on the main board, that is the large market for the big companies. || CATEGORY II: all EXCEPT equity issues on the MAIN BOARD
+A small company on the S-M-E platform, or a bond issue, that it may do. || Category II may: SME issues, debt issues
+How much capital do they need? Category one, a net worth of fifty crore. Category two, ten crore. || NET WORTH: Category I Rs 50 CRORE · Category II Rs 10 CRORE
+A part of it must be quickly at hand. This is the liquid net worth, and it is a quarter each time. Twelve and a half crore, and two and a half. || LIQUID NET WORTH: Rs 12.5 CRORE · Rs 2.5 CRORE
+The old figure was five crore. Many books still print it. || OLD: Rs 5 crore
+And firms that already had the licence get time to grow. For the first step, until the end of March twenty twenty-seven. || Existing firms: first step by 31 MARCH 2027
+They also need people. At least two with a professional degree, in finance, law, accounts or management. || At least 2 PROFESSIONALLY QUALIFIED people
+And the registration does not run out. It stays until SEBI suspends or cancels it. || REGISTRATION: PERMANENT, unless suspended or cancelled
+Some old questions speak of four categories. So here they are, once. || OLD RULES: 4 categories, until 1997
+Category one did everything, issue management too. Two could advise, underwrite and co-manage. Three could underwrite and advise. And four could only give advice, and needed no capital. || OLD: I = all · II = co-manager, underwriter, adviser · III = underwriter, adviser · IV = ADVISER only, NIL capital
+Two, three and four were abolished in nineteen ninety-seven. If a question says today, the answer is two categories. || TODAY: only CATEGORY I and CATEGORY II
+How much net worth does category one need today? || Category I: net worth today? || 6
+Fifty crore. || Rs 50 CRORE
+A firm has category two. May it manage a large share issue on the main board? || Category II: main-board share issue? || 7
+No, only category one may. || NO: CATEGORY I
+In the old system, which category was only allowed to give advice? || OLD: advice only? || 7
+Category four. || CATEGORY IV
+After how many years does the registration end? || Registration ends after? || 6
+It does not. It is permanent. || PERMANENT
+## Trichy, Kollidam Commercial Bank
+Now let us test this on another company that wants the public's money. In Trichy, Nandini looks after the accounts of a textile machine maker. She comes to Senthil at Kollidam Commercial Bank with a letter. || Kollidam Commercial Bank, Trichy
+Her company wants to list on the main board. A firm called Delta offers to manage it, and it has category two. Is that enough? || Main-board share issue, category II: enough? || 9
+No. For the main board it must be category one. || NO: CATEGORY I
+Delta wants to move up to category one, and has a net worth of eighteen crore. How much is missing? || Net worth 18 crore: missing for Category I? || 9
+Thirty-two crore. || 50 − 18 = Rs 32 CRORE
+Of the eighteen, four crore are liquid. Is this enough for category two, where it is now? || Liquid 4 crore: enough for Category II? || 9
+Yes, there two and a half are enough. || 2.5 crore needed: YES
+And whom does Nandini ask whether Delta is really registered? || Is Delta registered? Ask whom? || 7
+SEBI. || SEBI
+## Five questions, the way the paper asks them
+The paint is dry now, so sit down. First. What is fee-based, a commercial bank or a merchant bank? || 1. Fee-based: which bank? || 6
+A merchant bank. || MERCHANT BANK
+Second. Which foreign bank started merchant banking in India? || 2. First in India? || 6
+Grindlays. || NATIONAL AND GRINDLAYS BANK, 1967
+Third. Which category manages a share issue on the main board? || 3. Main-board share issue? || 6
+Category one. || CATEGORY I
+Fourth. How much liquid net worth does category one need? || 4. Category I: liquid net worth? || 7
+Twelve and a half crore. || Rs 12.5 CRORE
+Fifth. Savings banker, category one, category two. Which one is not a kind of merchant banker? || 5. Savings banker · Category I · Category II: NOT a merchant banker? || 7
+Savings banker. || SAVINGS BANKER
+## From memory
+Look at the wall, not at your notes. In what do the two kinds of bank differ? || M: MERCHANT BANK: issue management, underwriting, advice, FEES, SEBI ↔ COMMERCIAL: deposits, loans, INTEREST, RBI, CRR and SLR → HISTORY: Italy, London, Glass-Steagall 1933, repeal 1999 → INDIA: Grindlays 1967, Citibank 1970, SBI 1972, SEBI 1992 → TODAY: Category I 50 crore, liquid 12.5 · Category II 10 crore, liquid 2.5, no main board · permanent || 14
+We take deposits, earn interest, and are under the Reserve Bank. They earn fees and are under SEBI. || DEPOSITS, INTEREST, RBI ↔ FEES, SEBI
+And the two new numbers for net worth? || Net worth: I and II? || 7
+Fifty crore and ten crore. || Rs 50 CRORE · Rs 10 CRORE
+Nisar has found one, category one, with twelve and a half crore of liquid net worth. || Liquid net worth: 12.5 crore
+How much may this firm promise to buy, if the public does not come? And may it manage the shares of its own sister company? Nisar, your sleeve is still green. || How much may it underwrite? Its own sister's issue?
