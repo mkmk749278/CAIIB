@@ -40,7 +40,7 @@ Nine hundred. And Kabir's is one thousand eight hundred. || 900 · Kabir 1,800
 Three months go by. Marimuthu has to pay the whole ninety thousand to the bank, for he is the acceptor. So Kabir must bring him his part before that day. How much? || Before the due date, Kabir brings his part: how much? || 11
 Sixty thousand. Two thirds of ninety thousand, not of what the bank paid. || 90,000 × 2/3 = Rs 60,000 (of the FULL bill)
 Check it. Kabir had fifty-eight thousand two hundred and gives sixty thousand. The difference is one thousand eight hundred, his part of the cost. It fits. || 60,000 − 58,200 = 1,800 = his discount
-And what about the accounting entries? They are the exact same as a trade bill, using bills receivable, bills payable, and discount accounts. || ENTRIES: the SAME as for a trade bill
+And what about the accounting entries? They are exactly the same as for a trade bill, using bills receivable, bills payable, and discount accounts. || ENTRIES: the SAME as for a trade bill
 The entries for accommodation bills are different from those for trade bills. True or false? || Different entries from a trade bill: true? || 7
 False. || FALSE: the same
 ## Why Zakira says no
