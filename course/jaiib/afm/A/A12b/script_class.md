@@ -90,7 +90,7 @@ N019 · Which rule belongs to the cash account?
 
 > 1 C: "Cash account: which rule?" · H: 7 s
 
-N020 · The same one, because cash is a thing.
+N020 · The real account rule, debit what comes in, credit what goes out, because cash is a thing.
 
 > 1 C: "REAL: comes in, goes out"
 
@@ -146,7 +146,7 @@ N032 · Cash is debited, rent is credited.
 
 ## The modern way
 
-N033 · Ponnusamy learnt it with three rules. In your computer there are five boxes, and the rule there is only, does it grow or shrink?
+N033 · Ponnusamy learnt it with the three traditional rules. Under the modern approach there are five boxes, and the rule is simply whether the account grows or shrinks.
 
 > 1 C: "MODERN way: does it GROW or SHRINK?"
 
@@ -166,7 +166,7 @@ N037 · A debtor has a debit balance, and a creditor a credit balance. The words
 
 > 1 C: "DEBTOR: debit balance · CREDITOR: credit balance"
 
-N038 · And at the end of the year the profit goes to the owner. The profit and loss account is debited, and the capital is credited.
+N038 · And at the end of the year the profit goes to the owner. To move that profit out of the profit and loss account and into the owner's capital, the profit and loss account is debited and capital is credited.
 
 > 1 C: "PROFIT to the owner: PROFIT AND LOSS Dr · CAPITAL Cr"
 
@@ -196,7 +196,7 @@ N044 · Debited.
 
 ## Why is it the other way round in the bank?
 
-N045 · Now Isakki, our peon, asks something that every customer asks. Sir, I put in ten thousand, and in my passbook it says credit. But cash came in. Shouldn't it be debit?
+N045 · Now Isakki from our branch asks something that every customer asks. Sir, I put in ten thousand, and in my passbook it says credit. But cash came in. Shouldn't it be debit?
 
 > 1 C: "Rs 10,000 deposited, the passbook says CREDIT. Why?"
 
@@ -246,7 +246,7 @@ N056 · He sells goods to a hotel on credit. Who is debited?
 
 > 1 C: "Goods sold to a hotel on credit: debit?" · H: 7 s
 
-N057 · The hotel, for it receives.
+N057 · The hotel, because it is the receiver.
 
 > 1 C: "the HOTEL"
 
@@ -268,7 +268,7 @@ N061 · Electricity is debited, cash is credited.
 
 ## Five questions, the way the paper asks them
 
-N062 · The sun is warm on the rock, and we do five quick ones. First. On which side of an account does a debit stand?
+N062 · The sun is warm on the rock, and we do five quick ones. First. On which side of an account is a debit written?
 
 > 1 C: "1. Debit: which side?" · H: 6 s
 
@@ -292,7 +292,7 @@ N067 · Debit all expenses and losses, credit all incomes and gains.
 
 > 1 C: "NOMINAL rule"
 
-N068 · Fourth. A debt gets smaller. Debit or credit?
+N068 · Fourth. A liability decreases. Debit or credit?
 
 > 1 C: "4. A liability falls: debit or credit?" · H: 6 s
 
@@ -310,7 +310,7 @@ N071 · Because the owner gives. The business owes it to him.
 
 ## From memory
 
-N072 · Put your feet in the water and look at nobody. What are the three rules?
+N072 · Put your feet in the water and close your eyes. What are the three rules?
 
 > 1 M: PERSONAL: receiver Dr, giver Cr → REAL: comes in Dr, goes out Cr → NOMINAL: expenses, losses Dr · incomes, gains Cr → MODERN: assets, expenses grow Dr · liabilities, capital, income grow Cr → BANK's book: customer's deposit = CREDIT · H: 16 s
 

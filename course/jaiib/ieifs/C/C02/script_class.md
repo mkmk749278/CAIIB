@@ -58,11 +58,11 @@ N011 · Fourth, honest books. Say which loans are bad, and keep money aside for 
 
 > 1 C: "HONEST BOOKS: income recognition, asset classification, provisions"
 
-N012 · Fifth, a cushion. Banks need capital of eight per cent.
+N012 · Fifth, a capital cushion: banks must hold capital equal to eight per cent of their risky loans.
 
 > 1 C: "CAPITAL: 8%"
 
-N013 · Sixth, for the bad loans, a fund that takes them over, and special courts that work faster.
+N013 · Sixth, for bad loans, an asset reconstruction fund to take them over, and faster special courts called debt recovery tribunals.
 
 > 1 C: "ASSET RECONSTRUCTION FUND · special tribunals → DEBT RECOVERY TRIBUNALS (1993)"
 
@@ -74,7 +74,7 @@ N015 · Eighth, one master is enough. Until then the finance ministry and the Re
 
 > 1 C: "End DUAL CONTROL"
 
-N016 · And last, four floors of banks. On top three or four that work in the whole world. Then eight to ten for the whole country. Below them local banks, and at the bottom rural banks.
+N016 · And last, a four-tier structure of banks: on top, three or four international banks; then eight to ten national banks; below them local banks; and at the bottom, rural banks.
 
 > 1 C: "FOUR TIERS: 3 to 4 international · 8 to 10 national · LOCAL · RURAL"
 
@@ -148,7 +148,7 @@ N033 · This too was not done. The law wants at least fifty-one per cent even to
 
 > 1 C: "Not done: the law keeps 51%"
 
-N034 · From the same time comes the facility with repo and reverse repo. It started in June two thousand.
+N034 · From the same period came the Liquidity Adjustment Facility, with repo and reverse repo, which started in June two thousand.
 
 > 1 C: "LIQUIDITY ADJUSTMENT FACILITY: June 2000"
 
@@ -228,7 +228,7 @@ N052 · The first.
 
 ## Who else examined the banks?
 
-N053 · In the table for matching there are always some other names. Each has only one subject.
+N053 · In match-the-following exam questions, Narasimham often appears alongside five other committee names, and each has one clear subject.
 
 > 1 C: "MATCH: name ↔ subject"
 
@@ -270,7 +270,7 @@ N062 · Did the doctor help? Of twenty-seven government banks there are twelve t
 
 > 1 C: "PUBLIC SECTOR BANKS: 27 → 12"
 
-N063 · And three banks are so large that the country cannot let them fall. State Bank, HDFC Bank and ICICI Bank.
+N063 · And three banks are named domestic systemically important banks, so large the country cannot let them fall: State Bank, HDFC Bank, and ICICI Bank.
 
 > 1 C: "DOMESTIC SYSTEMICALLY IMPORTANT: SBI · HDFC BANK · ICICI BANK"
 

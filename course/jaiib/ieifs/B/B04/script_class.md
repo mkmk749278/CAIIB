@@ -68,7 +68,7 @@ N014 · A credit card is none of these. With it you do not pay with your money, 
 
 > 1 C: "CREDIT CARD = a loan, NOT money"
 
-N015 · A thing measures value, a thing stores value, a thing directly raises the output of a factory. Which of these three is not the work of money?
+N015 · Measuring value, storing value, or directly raising the output of a factory. Which of these three is not a function of money?
 
 > 1 C: "Measures value · stores value · directly raises output: which is NOT a function?" · H: 8 s
 
@@ -196,7 +196,7 @@ N045 · But without the National Savings Certificates.
 
 > 1 C: "WITHOUT National Savings Certificates (NSC)"
 
-N046 · So the odd ones are the banks, one and three. The even ones carry the post office on top.
+N046 · So remember it like this: the odd numbers, M one and M three, are only banks, while the even numbers, M two and M four, add the post office on top.
 
 > 1 C: "1 and 3 = banks · 2 and 4 = plus the POST OFFICE"
 
@@ -276,7 +276,7 @@ N064 · You can look at the same money from the other side, too. So far we asked
 
 > 1 C: "Same money, other side: its SOURCES"
 
-N065 · It came when a bank gave credit. To the government. To shops and factories.
+N065 · First, money enters when banks give credit to the government; second, when they give credit to shops and factories.
 
 > 1 C: "M3 SOURCES: 1. net bank credit to the GOVERNMENT + 2. bank credit to the COMMERCIAL SECTOR"
 
@@ -300,7 +300,7 @@ N070 · And how often do we get these numbers? M zero every week, and M three ev
 
 > 1 C: "M0: WEEKLY · M3: FORTNIGHTLY"
 
-N071 · There are also three circles named with an L, for liquidity. The first matches M four, going over the post office, and the next two reach the finance companies.
+N071 · There are also three circles named with an L, for liquidity. L one matches M four by covering the post office, while L two and L three reach out to financial institutions and finance companies.
 
 > 1 C: "LIQUIDITY AGGREGATES: L1 = NM3 (broad money of residents) + post office savings banks (no NSC)"
 
@@ -346,7 +346,7 @@ N081 · M one falls by two lakh. M three stays the same, because both kinds are 
 
 > 1 C: "M1 DOWN · M3 UNCHANGED"
 
-N082 · And the customer asks which highest note is not printed today, though the law allows it. What does Nirmali say?
+N082 · And the customer asks what is the highest denomination note allowed by law, even though it is not printed today. What does Nirmali say?
 
 > 1 C: "The highest note allowed by law?" · H: 6 s
 

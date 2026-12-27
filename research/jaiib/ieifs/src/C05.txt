@@ -16,7 +16,7 @@ Two things make a bank a bank. It takes deposits, and it gives loans. These are 
 Deposits on demand, that is savings and current accounts. And deposits for a time, fixed and recurring. || DEMAND: savings, current · TIME: fixed, recurring
 Loans come as a term loan, as cash credit, as an overdraft, or by discounting a bill. || LOANS: term loan · cash credit · overdraft · bill discounting
 Everything else is secondary. It sends money, collects cheques, gives guarantees, rents lockers, and sells insurance. || SECONDARY: transfers · collection · guarantees · lockers · insurance
-And by lending it creates new deposits. You remember the chain from the thousand rupees of Salma. || By lending, banks CREATE CREDIT
+And by lending, a bank creates new deposits, each loan spent comes back into the banking system as someone else's deposit. || By lending, banks CREATE CREDIT
 Around it there are helpers that are asked by name. IMPS, the immediate payment service. It works day and night, up to five lakh rupees at once. || IMPS = IMMEDIATE PAYMENT SERVICE: 24 × 7, up to Rs 5 LAKH, by NPCI
 Then NACH, the national automated clearing house. If ten thousand instalments or salaries go out on one day, that is NACH. It replaced the old electronic clearing. || NACH = NATIONAL AUTOMATED CLEARING HOUSE: BULK payments (EMI, SIP, salary) · replaced ECS
 The cash machine over there has no bank's name on it. It belongs to a company that is not a bank. This is a white label ATM. The first was Indicash, by Tata. || WHITE LABEL ATM: owned by a NON-BANK · first: INDICASH (Tata)
@@ -28,14 +28,14 @@ A company that is not a bank. || A NON-BANK
 Which system pays thousands of salaries and instalments at once? || Bulk salaries, instalments: which system? || 6
 NACH. || NACH
 ## Two boxes
-Now sort the boards. The question is only this. Is the bank in the list at the back of the Reserve Bank of India Act? || SECOND SCHEDULE of the RBI ACT, 1934
+Now let us sort the boards into two boxes. The question is simple: is the bank listed in the second schedule of the Reserve Bank of India Act? || SECOND SCHEDULE of the RBI ACT, 1934
 If yes, it is a scheduled bank. If no, a non-scheduled bank. || IN the list → SCHEDULED · NOT in it → NON-SCHEDULED
 To come in, it needs paid-up capital and reserves of five lakh rupees, and the Reserve Bank must be satisfied that its depositors are safe. That is section forty-two. || SECTION 42(6): Rs 5 LAKH capital and reserves + depositors safe
 Five lakh, that is a number from ninety years ago. It is still the right answer. || Rs 5 LAKH: old, but STILL the law
 But if you want to open a new large bank today, a universal bank, you need one thousand crore. Until December it was five hundred. || NEW UNIVERSAL BANK: Rs 1,000 CRORE (old: Rs 500 crore), since 3 December 2026
 So read the question. In the list, five lakh. A new licence, a thousand crore. || LIST → 5 LAKH · LICENCE → 1,000 CRORE
 A scheduled bank keeps its cash reserve under section forty-two. A non-scheduled one under section eighteen of the Banking Regulation Act. || CASH RESERVE: section 42 RBI ACT ↔ section 18 BANKING REGULATION ACT
-And the minimum capital of any banking company is in section eleven. || MINIMUM CAPITAL of a banking company: SECTION 11, BANKING REGULATION ACT
+And the minimum capital requirement for any banking company is laid down in section eleven of the Banking Regulation Act. || MINIMUM CAPITAL of a banking company: SECTION 11, BANKING REGULATION ACT
 How much capital and reserves does a bank need to come into the second schedule? || Second Schedule: capital and reserves? || 7
 Five lakh rupees. || Rs 5 LAKH
 And for a new universal bank? || New universal bank: capital? || 6
@@ -66,7 +66,7 @@ Two. || TWO
 Scheduled or non-scheduled? || Local area bank: scheduled? || 6
 Non-scheduled. || NON-SCHEDULED
 ## The bank with the tractor
-And here is our village bank. Its law is of seventy-six. || REGIONAL RURAL BANKS ACT, 1976
+And now our village bank, the regional rural bank, created under the Regional Rural Banks Act of nineteen seventy-six. || REGIONAL RURAL BANKS ACT, 1976
 The central government opens it, if a large bank asks for it and stands behind it. That large bank is the sponsor bank. || Opened by the CENTRAL GOVERNMENT at the request of a SPONSOR BANK
 Now the three owners again. Think of a family that buys a cow. The centre pays half. The sponsor, who does the work, pays thirty-five. And the State pays the small rest, fifteen. || CENTRE 50 · SPONSOR 35 · STATE 15
 The exam swaps the last two. The larger one is the bank's. || TRAP: SPONSOR BANK 35, STATE 15, not the other way
@@ -86,7 +86,7 @@ The issued capital of such a bank is two hundred crore. How much did the sponsor
 Seventy crore. || 200 × 35% = Rs 70 CRORE
 It says, a local area bank keeps its cash reserve under section forty-two. Right? || Local area bank under section 42: right? || 8
 No, section eighteen of the Banking Regulation Act. || NO: SECTION 18
-And, one thousand crore are needed to come into the second schedule. Right? || "Rs 1,000 crore for the Second Schedule": right? || 8
+And, one thousand crore is needed to come into the second schedule. Right? || "Rs 1,000 crore for the Second Schedule": right? || 8
 No, five lakh. The thousand crore are for a new universal bank. || NO: Rs 5 LAKH
 ## Five questions, the way the paper asks them
 The bus is on the bridge, so be quick. First. What does IMPS stand for? || 1. IMPS? || 6

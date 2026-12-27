@@ -20,11 +20,11 @@ Now, his prescriptions. First, give the banks their money back. The liquidity ra
 Second, let the banks fix their own interest rates. || FREE INTEREST RATES
 Third, less lending by order. The share for the priority sectors should fall to ten per cent. This one the government did not accept. || PRIORITY SECTOR → 10%: NOT ACCEPTED
 Fourth, honest books. Say which loans are bad, and keep money aside for them. || HONEST BOOKS: income recognition, asset classification, provisions
-Fifth, a cushion. Banks need capital of eight per cent. || CAPITAL: 8%
-Sixth, for the bad loans, a fund that takes them over, and special courts that work faster. || ASSET RECONSTRUCTION FUND · special tribunals → DEBT RECOVERY TRIBUNALS (1993)
+Fifth, a capital cushion: banks must hold capital equal to eight per cent of their risky loans. || CAPITAL: 8%
+Sixth, for bad loans, an asset reconstruction fund to take them over, and faster special courts called debt recovery tribunals. || ASSET RECONSTRUCTION FUND · special tribunals → DEBT RECOVERY TRIBUNALS (1993)
 Seventh, let new private banks and foreign banks in. And a bank should open a branch without asking for a licence each time. || NEW PRIVATE and FOREIGN BANKS · NO branch licensing
 Eighth, one master is enough. Until then the finance ministry and the Reserve Bank both gave orders. || End DUAL CONTROL
-And last, four floors of banks. On top three or four that work in the whole world. Then eight to ten for the whole country. Below them local banks, and at the bottom rural banks. || FOUR TIERS: 3 to 4 international · 8 to 10 national · LOCAL · RURAL
+And last, a four-tier structure of banks: on top, three or four international banks; then eight to ten national banks; below them local banks; and at the bottom, rural banks. || FOUR TIERS: 3 to 4 international · 8 to 10 national · LOCAL · RURAL
 How much capital did he want at the first visit? || 1991: capital? || 6
 Eight per cent. || 8%
 To what level should the statutory liquidity ratio fall? || 1991: SLR to? || 6
@@ -43,7 +43,7 @@ Strong banks should merge with strong banks. Not a strong one with a weak one. |
 And the weak ones? They should lend little, and put new money only into safe things like government bonds. This is narrow banking, and it is asked. || NARROW BANKING: weak banks invest only in SAFE, short-term assets
 And the government should own less. Only thirty-three per cent of its banks. || GOVERNMENT'S SHARE → 33%
 This too was not done. The law wants at least fifty-one per cent even today. || Not done: the law keeps 51%
-From the same time comes the facility with repo and reverse repo. It started in June two thousand. || LIQUIDITY ADJUSTMENT FACILITY: June 2000
+From the same period came the Liquidity Adjustment Facility, with repo and reverse repo, which started in June two thousand. || LIQUIDITY ADJUSTMENT FACILITY: June 2000
 How much capital did he want at the second visit, at the end? || 1998: capital, finally? || 7
 Ten per cent. || 10% by 2002
 What does narrow banking mean? || Narrow banking? || 9
@@ -64,7 +64,7 @@ The first. || 1991
 Debt recovery tribunals. First or second? || Debt Recovery Tribunals: 1991 or 1998? || 6
 The first. || 1991
 ## Who else examined the banks?
-In the table for matching there are always some other names. Each has only one subject. || MATCH: name ↔ subject
+In match-the-following exam questions, Narasimham often appears alongside five other committee names, and each has one clear subject. || MATCH: name ↔ subject
 Chakravarty in eighty-five looked at the money system, that is at monetary policy. || CHAKRAVARTY, 1985: MONETARY SYSTEM
 Padmanabhan in ninety-five looked at how banks are inspected. We meet him next time. || PADMANABHAN, 1995: BANK SUPERVISION
 Khan in ninety-eight asked how banks and development banks could become one, universal banks. || KHAN, 1998: BANKS + DEVELOPMENT BANKS → universal banking
@@ -75,7 +75,7 @@ And which at bank inspection? || Bank supervision: committee? || 6
 Padmanabhan. || PADMANABHAN
 ## And how is the patient today?
 Did the doctor help? Of twenty-seven government banks there are twelve today. || PUBLIC SECTOR BANKS: 27 → 12
-And three banks are so large that the country cannot let them fall. State Bank, HDFC Bank and ICICI Bank. || DOMESTIC SYSTEMICALLY IMPORTANT: SBI · HDFC BANK · ICICI BANK
+And three banks are named domestic systemically important banks, so large the country cannot let them fall: State Bank, HDFC Bank, and ICICI Bank. || DOMESTIC SYSTEMICALLY IMPORTANT: SBI · HDFC BANK · ICICI BANK
 So they must keep some more capital than the others. State Bank zero point eight per cent more. HDFC Bank zero point four, and ICICI Bank zero point two. || EXTRA CAPITAL: SBI 0.80% · HDFC 0.40% · ICICI 0.20%
 Which three banks are too important to fall? || Systemically important: which three? || 8
 State Bank, HDFC Bank and ICICI Bank. || SBI · HDFC · ICICI

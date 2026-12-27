@@ -60,7 +60,7 @@ N012 · The arm's length price.
 
 > 1 C: "ARM'S LENGTH PRICE"
 
-N013 · An Indian company sells to its foreign mother company. What is the lowest price that the law accepts?
+N013 · An Indian company sells to its foreign parent company. What is the lowest price that the law accepts?
 
 > 1 C: "To the foreign parent: lowest accepted price?" · H: 8 s
 
@@ -98,7 +98,7 @@ N021 · Yes, twenty-six is enough.
 
 > 1 C: "YES"
 
-N022 · From how many per cent of the borrowings does a guarantee make them associated?
+N022 · At what percentage of the borrowings does a guarantee make two firms associated?
 
 > 1 C: "Guarantee: from what %?" · H: 6 s
 
@@ -140,7 +140,7 @@ N031 · And the sixth is any other method that the rules allow. So there are six
 
 > 1 C: "6. ANY OTHER prescribed method → SIX, not five"
 
-N032 · What if you find several strangers, and each pays something else? If there are six or more, you take the middle range, from the thirty-fifth to the sixty-fifth per cent of the row.
+N032 · What if you find several strangers, and each pays something else? If there are six or more comparable prices, you arrange them in order and take the middle range, from the thirty-fifth to the sixty-fifth percentile.
 
 > 1 C: "6 or MORE comparables: range from the 35th to the 65th PERCENTILE"
 
@@ -202,7 +202,7 @@ N046 · It is valid for up to five years, and it can also reach back four years.
 
 > 1 C: "up to 5 YEARS ahead · ROLLBACK 4 years"
 
-N047 · And there is one more door that the law has closed. The mother company does not send goods but a giant loan, and takes the profit out as interest. So this interest counts as a cost only up to thirty per cent of the earnings. Banks and insurers are left out of this rule.
+N047 · And there is one more door that the law has closed. The parent company does not send goods but a giant loan, and takes the profit out as interest. So this interest counts as a cost only up to thirty per cent of E-B-I-T-D-A, which is profit before interest, tax, depreciation and amortisation. Banks and insurers are left out of this rule.
 
 > 1 C: "INTEREST to the group: only up to 30% of EBITDA · NOT for banks and insurers"
 
@@ -210,7 +210,7 @@ N048 · E-B-I-T-D-A is the profit before interest, tax, depreciation and amortis
 
 > 1 C: "EBITDA: earnings before INTEREST, TAX, DEPRECIATION, AMORTISATION"
 
-N049 · For how many years ahead is an advance pricing agreement valid at most?
+N049 · What is the maximum number of future years an advance pricing agreement can cover?
 
 > 1 C: "APA: years ahead, at most?" · H: 6 s
 
@@ -218,7 +218,7 @@ N050 · Five.
 
 > 1 C: "5 YEARS"
 
-N051 · Missing documents. How high is the penalty?
+N051 · If transfer pricing documents are missing, what is the penalty?
 
 > 1 C: "No documents: penalty?" · H: 6 s
 
@@ -286,7 +286,7 @@ N066 · Sixty.
 
 > 1 C: "50 + 10 = Rs 60"
 
-N067 · And the press wants peace for the next years. What can it ask for?
+N067 · And the press wants certainty for the coming years. What can it ask for?
 
 > 1 C: "Peace for years: what to ask for?" · H: 7 s
 
@@ -304,7 +304,7 @@ N070 · Transfer pricing.
 
 > 1 C: "TRANSFER PRICING"
 
-N071 · Second. From how many per cent of the votes are two firms associated?
+N071 · Second. At what percentage of voting power do two firms become associated enterprises?
 
 > 1 C: "2. Associated: votes?" · H: 6 s
 

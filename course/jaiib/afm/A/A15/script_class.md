@@ -60,7 +60,7 @@ N012 · Fifty-one thousand.
 
 > 1 C: "40,000 + 12,000 − 1,000 = Rs 51,000"
 
-N013 · And a longer one, in thousands. Cash book one hundred and twenty-five. Issued and not presented, eighteen. Deposited and not collected, twenty-two. Charges two, interest three. What does the passbook show?
+N013 · And a longer one, in thousands. Cash book one hundred and twenty-five. Issued and not presented, eighteen. Deposited and not collected, twenty-two. Bank charges two, interest credited by the bank three. What does the passbook show?
 
 > 1 C: "125 · issued 18 · deposited 22 · charges 2 · interest 3 (thousands): passbook?" · H: 22 s
 
@@ -98,7 +98,7 @@ N021 · Eleven thousand three hundred.
 
 > 1 C: "9,650 − 3,750 + 5,400 = Rs 11,300"
 
-N022 · Sometimes the paper gives you both balances and asks for the cheque. Cash book twenty thousand, passbook twenty-eight thousand, and nothing else differs. How large are the cheques that were not presented?
+N022 · Sometimes the paper gives you both balances and asks for the cheque. Cash book twenty thousand, passbook twenty-eight thousand, and nothing else differs. What is the amount of the cheques that were not presented?
 
 > 1 C: "Cash book 20,000 · passbook 28,000: cheques not presented?" · H: 11 s
 
@@ -116,7 +116,7 @@ N025 · Add. The cash book does not know the charges, so it is higher.
 
 ## With an overdraft
 
-N026 · So far there was money. Now Ponnusamy's advice for an overdraft. Write a minus sign before it, and change nothing else.
+N026 · So far we worked with a positive balance. Now here is Ponnusamy's simple trick for an overdraft: put a minus sign before the starting balance, and change none of the rules.
 
 > 1 C: "OVERDRAFT: write it with a MINUS, keep the SAME rule"
 
@@ -136,7 +136,7 @@ N030 · The passbook shows an overdraft of eighteen thousand. If you add five to
 
 > 1 C: "PASSBOOK: overdraft Rs 18,000 · TRAP: 20 + 5"
 
-N031 · On your calculator there is no trouble with it. Type five, minus three, minus twenty. It shows minus eighteen.
+N031 · On a simple calculator that does not take a minus sign first, just type the positive number first: five, minus three, minus twenty. It shows minus eighteen.
 
 > 1 C: "KEYS (thousands): 5 − 3 − 20 = −18"
 
@@ -148,7 +148,7 @@ N033 · Minus two hundred and ten, plus thirty-three, minus ten. An overdraft of
 
 > 1 C: "−210 + 33 − 10 = −187 → overdraft Rs 1,87,000"
 
-N034 · A bigger one. Overdraft in the cash book, eighty thousand. Deposited and not collected, forty-five. Issued and not presented, seven. The bank paid an instalment of five, and took charges of six hundred rupees. What is the overdraft in the passbook?
+N034 · A bigger one. Overdraft in the cash book, eighty thousand. Deposited and not collected, forty-five thousand. Issued and not presented, seven thousand. The bank paid an instalment of five thousand, and took charges of six hundred rupees. What is the overdraft in the passbook?
 
 > 1 C: "−80 − 45 + 7 − 5 − 0.6 (thousands): overdraft?" · H: 28 s
 
@@ -166,11 +166,11 @@ N037 · An overdraft of twelve thousand. She has already taken the cheque off.
 
 ## Two pages, and what to tick
 
-N038 · Some questions do not name the items. They print a page of each book, and you must find them.
+N038 · Now, some exam questions do not list the reasons for you. Instead, they give you a printed page of the cash book and a page of the passbook, and you have to spot the differences yourself.
 
 > 1 C: "Extracts of BOTH books"
 
-N039 · If both pages are for March, you tick what stands in both. What is left without a tick is the reason for the difference.
+N039 · If both pages are for March, you tick every item that appears in both. What is left without a tick is the reason for the difference.
 
 > 1 C: "SAME month: tick the common items → the UNTICKED ones go into the statement"
 
@@ -178,7 +178,7 @@ N040 · But read the heading. Perhaps the cash book is for March and the passboo
 
 > 1 C: "DIFFERENT months: cash book MARCH, passbook APRIL"
 
-N041 · Then a cheque that stands in both was on its way on the thirty-first of March. So now the common ones count.
+N041 · Because if a cheque appears in March's cash book and only clears in April's passbook, it was still on its way on the thirty-first of March. So now the common items are the ones that count.
 
 > 1 C: "DIFFERENT months: the COMMON items go into the statement of 31 MARCH"
 
@@ -304,7 +304,7 @@ N070 · One lakh eighty-seven thousand.
 
 > 1 C: "−230 + 43 = −187 → Rs 1,87,000"
 
-N071 · Fifth. Must her own mistake be mended in the cash book or only named in the statement?
+N071 · Fifth. Should her own mistake be corrected in the cash book, or only shown in the reconciliation statement?
 
 > 1 C: "5. Own error: in the cash book, or only in the statement?" · H: 8 s
 

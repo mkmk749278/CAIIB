@@ -58,15 +58,15 @@ Third, less lending by order. The share for the priority sectors should fall to 
 
 Fourth, honest books. Say which loans are bad, and keep money aside for them.
 
-Fifth, a cushion. Banks need capital of eight per cent.
+Fifth, a capital cushion: banks must hold capital equal to eight per cent of their risky loans.
 
-Sixth, for the bad loans, a fund that takes them over, and special courts that work faster.
+Sixth, for bad loans, an asset reconstruction fund to take them over, and faster special courts called debt recovery tribunals.
 
 Seventh, let new private banks and foreign banks in. And a bank should open a branch without asking for a licence each time.
 
 Eighth, one master is enough. Until then the finance ministry and the Reserve Bank both gave orders.
 
-And last, four floors of banks. On top three or four that work in the whole world. Then eight to ten for the whole country. Below them local banks, and at the bottom rural banks.
+And last, a four-tier structure of banks: on top, three or four international banks; then eight to ten national banks; below them local banks; and at the bottom, rural banks.
 
 How much capital did he want at the first visit? (pause 6 seconds)
 
@@ -102,7 +102,7 @@ And the government should own less. Only thirty-three per cent of its banks.
 
 This too was not done. The law wants at least fifty-one per cent even today.
 
-From the same time comes the facility with repo and reverse repo. It started in June two thousand.
+From the same period came the Liquidity Adjustment Facility, with repo and reverse repo, which started in June two thousand.
 
 How much capital did he want at the second visit, at the end? (pause 7 seconds)
 
@@ -140,7 +140,7 @@ Debt recovery tribunals. First or second? (pause 6 seconds)
 
 The first.
 
-In the table for matching there are always some other names. Each has only one subject.
+In match-the-following exam questions, Narasimham often appears alongside five other committee names, and each has one clear subject.
 
 Chakravarty in eighty-five looked at the money system, that is at monetary policy.
 
@@ -160,7 +160,7 @@ Padmanabhan.
 
 Did the doctor help? Of twenty-seven government banks there are twelve today.
 
-And three banks are so large that the country cannot let them fall. State Bank, HDFC Bank and ICICI Bank.
+And three banks are named domestic systemically important banks, so large the country cannot let them fall: State Bank, HDFC Bank, and ICICI Bank.
 
 So they must keep some more capital than the others. State Bank zero point eight per cent more. HDFC Bank zero point four, and ICICI Bank zero point two.
 

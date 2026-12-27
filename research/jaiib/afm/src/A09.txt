@@ -20,7 +20,7 @@ For Kabir's coat it is three thousand. So he must pay tax as if Yusuf had paid t
 It counts for deals across the border. It can also count inside India, if such special deals come to more than twenty crore in a year. || INTERNATIONAL transactions · SPECIFIED DOMESTIC transactions above Rs 20 CRORE a year (old figure: Rs 5 crore)
 What is the price between two strangers called? || Price between unrelated parties: called? || 7
 The arm's length price. || ARM'S LENGTH PRICE
-An Indian company sells to its foreign mother company. What is the lowest price that the law accepts? || To the foreign parent: lowest accepted price? || 8
+An Indian company sells to its foreign parent company. What is the lowest price that the law accepts? || To the foreign parent: lowest accepted price? || 8
 The arm's length price. || ARM'S LENGTH PRICE
 ## When are two firms relatives?
 Kabir and Yusuf are brothers. But when are two companies relatives? The law calls them associated enterprises. Nirmala gives us three figures. || ASSOCIATED ENTERPRISES
@@ -30,7 +30,7 @@ Or it guarantees at least ten per cent of all the other's borrowings. || GUARANT
 Twenty-six votes, fifty-one loan, ten guarantee. || VOTES 26 · LOAN 51 · GUARANTEE 10
 A company has thirty per cent of the votes in another one. Are they associated? || 30% of the votes: associated? || 6
 Yes, twenty-six is enough. || YES
-From how many per cent of the borrowings does a guarantee make them associated? || Guarantee: from what %? || 6
+At what percentage of the borrowings does a guarantee make two firms associated? || Guarantee: from what %? || 6
 From ten. || 10%
 ## Six ways to find the price
 Good, they are relatives. How do you find out what strangers would pay? The law names six methods, and you take the one that fits best. || Six methods · the MOST APPROPRIATE one
@@ -41,7 +41,7 @@ These three are the old, traditional ones. The next two look at the profit inste
 In the fourth, both share the whole profit according to the work each one did. Profit split. || 4. PROFIT SPLIT METHOD
 In the fifth you compare the net margin with that of strangers. It has a long name, the transactional net margin method. || 5. TRANSACTIONAL NET MARGIN METHOD (TNMM)
 And the sixth is any other method that the rules allow. So there are six and not five. || 6. ANY OTHER prescribed method → SIX, not five
-What if you find several strangers, and each pays something else? If there are six or more, you take the middle range, from the thirty-fifth to the sixty-fifth per cent of the row. || 6 or MORE comparables: range from the 35th to the 65th PERCENTILE
+What if you find several strangers, and each pays something else? If there are six or more comparable prices, you arrange them in order and take the middle range, from the thirty-fifth to the sixty-fifth percentile. || 6 or MORE comparables: range from the 35th to the 65th PERCENTILE
 If there are fewer, you take the average, and a small difference is forgiven. One per cent in wholesale trade, three per cent otherwise. || FEWER: average · tolerance 1% wholesale, 3% others
 Cost, plus a normal profit. Which method? || Cost + normal profit: which method? || 6
 Cost plus. || COST PLUS
@@ -57,11 +57,11 @@ If the papers are missing, the penalty is two per cent of the value of the deals
 If the accountant's report is late, there is now a fee of fifty thousand, and then one lakh. It used to be a fixed penalty of one lakh. || Late report: FEE Rs 50,000, then Rs 1,00,000 (old: penalty Rs 1,00,000)
 Large companies do not like to wait for a quarrel. They agree with the tax office beforehand how the price will be calculated. This is an advance pricing agreement. || ADVANCE PRICING AGREEMENT (APA): method agreed BEFORE
 It is valid for up to five years, and it can also reach back four years. || up to 5 YEARS ahead · ROLLBACK 4 years
-And there is one more door that the law has closed. The mother company does not send goods but a giant loan, and takes the profit out as interest. So this interest counts as a cost only up to thirty per cent of the earnings. Banks and insurers are left out of this rule. || INTEREST to the group: only up to 30% of EBITDA · NOT for banks and insurers
+And there is one more door that the law has closed. The parent company does not send goods but a giant loan, and takes the profit out as interest. So this interest counts as a cost only up to thirty per cent of E-B-I-T-D-A, which is profit before interest, tax, depreciation and amortisation. Banks and insurers are left out of this rule. || INTEREST to the group: only up to 30% of EBITDA · NOT for banks and insurers
 E-B-I-T-D-A is the profit before interest, tax, depreciation and amortisation. || EBITDA: earnings before INTEREST, TAX, DEPRECIATION, AMORTISATION
-For how many years ahead is an advance pricing agreement valid at most? || APA: years ahead, at most? || 6
+What is the maximum number of future years an advance pricing agreement can cover? || APA: years ahead, at most? || 6
 Five. || 5 YEARS
-Missing documents. How high is the penalty? || No documents: penalty? || 6
+If transfer pricing documents are missing, what is the penalty? || No documents: penalty? || 6
 Two per cent of the value of the deals. || 2%
 ## Transfer prices inside a bank
 Now to our own house, because a bank has a transfer price too. Tenkasi collects deposits, Chennai gives loans. So Tenkasi passes its money to Chennai and gets a price for it. || BRANCH with deposits → BRANCH with loans, at an internal price
@@ -79,12 +79,12 @@ Which method did we use, if we looked at what strangers pay? || What strangers p
 The comparable uncontrolled price. || CUP
 Special calendars are made only for the parent, and nobody else buys them. They cost fifty, and a normal profit is twenty per cent. What is the price by cost plus? || Cost 50 + 20%: price? || 10
 Sixty. || 50 + 10 = Rs 60
-And the press wants peace for the next years. What can it ask for? || Peace for years: what to ask for? || 7
+And the press wants certainty for the coming years. What can it ask for? || Peace for years: what to ask for? || 7
 An advance pricing agreement. || ADVANCE PRICING AGREEMENT
 ## Five questions, the way the paper asks them
 The tea is strong, so everybody is awake for five questions. First. Goods move from one group company to another, and a price is recorded. What do we call this? || 1. Price for goods between group companies: called? || 7
 Transfer pricing. || TRANSFER PRICING
-Second. From how many per cent of the votes are two firms associated? || 2. Associated: votes? || 6
+Second. At what percentage of voting power do two firms become associated enterprises? || 2. Associated: votes? || 6
 Twenty-six. || 26%
 Third. Special deals inside India. Above which amount in a year does the rule count? || 3. Domestic deals: above? || 6
 Twenty crore. || Rs 20 CRORE

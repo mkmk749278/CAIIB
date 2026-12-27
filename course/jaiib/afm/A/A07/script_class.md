@@ -22,7 +22,7 @@ N003 · He says, small companies use A-S, the big ones use Ind A-S. That means I
 
 > 1 C: "AS: smaller companies ↔ INDIAN ACCOUNTING STANDARDS (Ind AS): large companies"
 
-N004 · Three stops tonight. Who must use them, and since when? Why are the numbers so strange? And which five or six does the exam really ask?
+N004 · Three stops tonight. Who must use them, and since when?
 
 > 1 C: "1. WHO and WHEN 2. The NUMBERS 3. The ones the exam asks"
 
@@ -40,7 +40,7 @@ N007 · The first step was in April twenty sixteen. All companies with a net wor
 
 > 1 C: "PHASE 1: 1 APRIL 2016 · net worth Rs 500 CRORE or more, listed OR unlisted"
 
-N008 · The second step was one year later. Now all other listed companies, however small. And unlisted ones from two hundred and fifty crore.
+N008 · The second step was on the first of April, twenty seventeen: all other listed companies, however small, and unlisted ones from two hundred and fifty crore, and once a company moves to Ind A-S, it can never go back to A-S even if its net worth falls.
 
 > 1 C: "PHASE 2: 1 APRIL 2017 · ALL other listed + unlisted from Rs 250 CRORE"
 
@@ -160,7 +160,7 @@ N036 · Under financing.
 
 > 1 C: "FINANCING"
 
-N037 · What is the money of the main economic surroundings called?
+N037 · What is the currency of a company's primary economic environment called?
 
 > 1 C: "Money of the main economic surroundings: called?" · H: 7 s
 
@@ -186,7 +186,7 @@ N042 · One hundred and three, business combinations. One hundred and eight, ope
 
 > 1 C: "Ind AS 103: BUSINESS COMBINATIONS · Ind AS 108: OPERATING SEGMENTS"
 
-N043 · There the company shows the parts as its own top manager looks at them. A part counts if it makes ten per cent.
+N043 · There the company shows the parts as its own top manager looks at them. A segment counts if it makes up at least ten per cent of total revenue, profit, or assets.
 
 > 1 C: "108: as the CHIEF OPERATING DECISION MAKER sees them · 10% test"
 
@@ -194,7 +194,7 @@ N044 · One hundred and seven and one hundred and nine are a pair. Both are abou
 
 > 1 C: "107 and 109: FINANCIAL INSTRUMENTS"
 
-N045 · One hundred and seven says what you must tell about them. How important they are for you, and which risks they bring.
+N045 · Ind A-S one hundred and seven says what you must disclose about them, how important they are to you, and what risks they bring.
 
 > 1 C: "Ind AS 107: DISCLOSURES · their SIGNIFICANCE + nature and extent of RISKS"
 
@@ -222,7 +222,7 @@ N051 · Stage three, the loan is already damaged. The whole life again.
 
 > 1 C: "STAGE 3: credit-impaired → WHOLE LIFE"
 
-N052 · The next one is one hundred and twelve, for interests in other entities. Here a company tells about its subsidiaries, partners and associates.
+N052 · The next one is one hundred and twelve, for interests in other entities, meaning ownership stakes, not loan interest, where a company discloses its subsidiaries, joint ventures, and associates.
 
 > 1 C: "Ind AS 112: DISCLOSURE OF INTERESTS IN OTHER ENTITIES"
 
@@ -242,7 +242,7 @@ N056 · You remember the two kinds, finance lease and operating lease. For the u
 
 > 1 C: "USER: ONE model · RIGHT-OF-USE ASSET + LEASE LIABILITY"
 
-N057 · Only the owner, who gives the van, still knows both kinds.
+N057 · Only the lessor, the owner who gives the van, still keeps both kinds of leases.
 
 > 1 C: "OWNER (lessor): still finance and operating lease"
 
@@ -318,7 +318,7 @@ N074 · No, never.
 
 ## Five questions, the way the paper asks them
 
-N075 · Back on the bus, please, all of you. Five questions while the driver looks for his glasses. First. Where is the expected credit loss written?
+N075 · Back on the bus, please, all of you. Five questions while the driver looks for his glasses. First. Which Ind A-S deals with expected credit loss?
 
 > 1 C: "1. Expected credit loss: Ind AS?" · H: 6 s
 

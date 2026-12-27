@@ -14,7 +14,7 @@ N001 · Move up a little on the mat, more people are coming. This is Sunday lunc
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026"
 
-N002 · Marimuthu sells her the limes. Aunt Valliammai lets her the van. And last time he asked us a good question. Can the bank trust a price between brother and sister?
+N002 · Marimuthu sells her the limes. Aunt Valliammai leases out her van to her. And last time he asked us a good question. Can the bank trust a price between brother and sister?
 
 > 1 C: "Limes from the brother · van from the aunt"
 
@@ -28,7 +28,7 @@ N004 · Then we look at the van, at one share of the profit, at the cash box, an
 
 ## A-S eighteen: relatives
 
-N005 · Related parties are people or firms where one can steer the other. A parent company and its subsidiary, a director and his wife's firm.
+N005 · This is A-S eighteen, related party disclosures: related parties are people or firms where one can control or steer the other. A parent company and its subsidiary, a director and his wife's firm.
 
 > 1 C: "AS 18: RELATED PARTY DISCLOSURES"
 
@@ -36,7 +36,7 @@ N006 · If they buy and sell to each other, the company tells it in the notes.
 
 > 1 C: "TRANSACTIONS with related parties: disclose"
 
-N007 · Now the point where many go wrong. What if one controls the other, but this year they did not buy anything from each other? The name and the relation must be told all the same.
+N007 · Now here is where many students go wrong. What if one controls the other, but they had no transactions with each other this year? The name and relationship must still be disclosed.
 
 > 1 C: "CONTROL exists: NAME and RELATIONSHIP are disclosed EVEN WITHOUT any transaction"
 
@@ -52,7 +52,7 @@ N010 · Related party disclosures.
 
 > 1 C: "RELATED PARTY DISCLOSURES"
 
-N011 · A mother company sold nothing to its subsidiary this year. Must the relation be told?
+N011 · A parent company sold nothing to its subsidiary this year. Must the relation still be disclosed?
 
 > 1 C: "Control, but no transactions: disclose?" · H: 7 s
 
@@ -62,7 +62,7 @@ N012 · Yes.
 
 ## A-S nineteen: the van
 
-N013 · From the brother we go to the aunt. She lets the van to Sankari for five years. The van is new, and it lasts about six years.
+N013 · From the brother we go to the aunt. Under A-S nineteen on leases, she gives the van to Sankari on a five-year lease. The van is new, and it lasts about six years.
 
 > 1 C: "Van: lease for 5 years, life about 6 years"
 
@@ -100,19 +100,19 @@ N021 · Operating lease.
 
 ## A-S twenty: one share
 
-N022 · Suppose Sankari had a company with ten thousand shares, and it earned fifty thousand rupees for the shareholders. How much falls on one share?
+N022 · Now suppose Sankari turns her business into a company with ten thousand shares, earning fifty thousand rupees for shareholders, that brings us to A-S twenty, earnings per share. How much falls on one share?
 
 > 1 C: "Profit Rs 50,000 · 10,000 equity shares"
 
-N023 · Five rupees. This is earnings per share, E-P-S.
+N023 · Five rupees. This is earnings per share, or E-P-S.
 
 > 1 C: "EARNINGS PER SHARE (EPS) = 50,000 ÷ 10,000 = Rs 5"
 
-N024 · Two small things. You take only the profit that belongs to the ordinary shareholders, so after the preference dividend. And if new shares came in the middle of the year, you take a weighted average.
+N024 · Two small things. You take only the profit left for ordinary equity shareholders after paying the fixed preference dividend, and if new shares came in mid-year, you average them based on how long they were in place.
 
 > 1 C: "Profit AFTER preference dividend ÷ WEIGHTED AVERAGE number of equity shares"
 
-N025 · A company shows two such figures. The basic one, and the diluted one. Diluted means, as if all who may still become shareholders were already in.
+N025 · A company shows two such figures. The basic one, and the diluted one. Diluted means we calculate EPS as if everyone holding a right to become a shareholder later, such as through convertible loans or stock options, were already in.
 
 > 1 C: "BASIC EPS · DILUTED EPS: as if all possible new shares existed"
 
@@ -216,7 +216,7 @@ N049 · If it is a true merger, all figures are carried over as they stand. That
 
 > 1 C: "MERGER → POOLING OF INTERESTS: existing book values"
 
-N050 · If one buys the other, it is the purchase method, and the values may be set anew.
+N050 · If one buys the other, it is the purchase method, and the assets and liabilities may be revalued.
 
 > 1 C: "PURCHASE → PURCHASE METHOD: fair values possible"
 
@@ -242,7 +242,7 @@ N055 · Before the payasam comes, five more, and for each one just one idea.
 
 > 1 C: "One idea each"
 
-N056 · Seventeen. A large firm shows its results for each segment, pickles here, papad there.
+N056 · First, A-S seventeen, segment reporting: a large firm shows its results separately for each business segment, pickles here and papad there.
 
 > 1 C: "AS 17, SEGMENT REPORTING: by business and by region"
 
@@ -330,11 +330,11 @@ N076 · Nineteen.
 
 > 1 C: "AS 19"
 
-N077 · Second. Somebody writes, related parties are A-S fifteen. What is right?
+N077 · Second. Somebody writes, related parties are A-S seventeen. What is right?
 
-> 1 C: "2. "Related parties: AS 15". Right is?" · H: 6 s
+> 1 C: "2. "Related parties: AS 17". Right is?" · H: 6 s
 
-N078 · A-S eighteen. Fifteen is employee benefits.
+N078 · A-S eighteen. Seventeen is segment reporting.
 
 > 1 C: "AS 18"
 

@@ -3,7 +3,7 @@
 - Status: draft for the listeners
 - Syllabus: D12.1 to D12.6 (credit rating: meaning, agencies, history, features, importance, benefits).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026". SEBI (Credit Rating Agencies) Regulations, 1999.
-- Story: railway platform poster in Itarsi: Mythili, Deshraj, Anusuya; retired teacher Mr Lakhera. Case: Suvarnamukhi Commercial Bank, Tirupati is not used; case Manjira Commercial Bank, Sangareddy: Swapna, Kareem.
+- Story: railway platform poster in Itarsi: Mythili, Deshraj, Anusuya; retired teacher Mr Lakhera. Case: Manjira Commercial Bank, Sangareddy: Swapna, Kareem.
 - Greeting / goodbye: fresh for D27.
 
 ---
@@ -136,7 +136,7 @@ N030 · With SEBI.
 
 ## How did it begin?
 
-N031 · In America people bought railway bonds, and nobody knew which railway would go bankrupt. In nineteen nine John Moody printed a book with letters.
+N031 · Now, how did credit rating begin? In America, people bought railway bonds without knowing which railway might fail, so in nineteen oh nine John Moody printed a book with letter ratings.
 
 > 1 C: "1909: JOHN MOODY rates RAILWAY bonds, USA"
 
@@ -148,7 +148,7 @@ N033 · So ICICI and UTI founded CRISIL, our first.
 
 > 1 C: "CRISIL, 1987: ICICI + UTI, India's FIRST"
 
-N034 · Then ICRA in ninety-one, founded by IFCI. And CARE in ninety-three, founded by IDBI.
+N034 · Then came ICRA in nineteen ninety-one, founded by IFCI, and CARE in nineteen ninety-three, founded by IDBI.
 
 > 1 C: "ICRA, 1991: IFCI · CARE, 1993: IDBI"
 
@@ -182,7 +182,7 @@ N041 · Vaghul's.
 
 ## A rating lives
 
-N042 · Double A plus today does not mean double A plus for ever. The agency watches the bond until the last day. This is surveillance.
+N042 · Next, what happens after a rating is given? Double A plus today does not stay double A plus for ever, the agency watches the bond until repayment, and this is called surveillance.
 
 > 1 C: "SURVEILLANCE: until the bond is repaid"
 
@@ -198,7 +198,7 @@ N045 · And suppose the company does not like its letters. May it hide them? No.
 
 > 1 C: "The rating is PUBLISHED, even if the company does not accept it"
 
-N046 · Otherwise companies would go from shop to shop until somebody gives them nice letters.
+N046 · Otherwise companies would do rating shopping, going from agency to agency until somebody gives them nice letters.
 
 > 1 C: "Prevents RATING SHOPPING"
 
@@ -220,7 +220,7 @@ N050 · Until it is repaid.
 
 ## For whom is it good?
 
-N051 · For Mr Lakhera, first of all. He cannot read a balance sheet of two hundred pages. He can read three letters.
+N051 · Now, who benefits from credit ratings? First, investors like Mr Lakhera, he cannot read a two-hundred-page balance sheet, yet he can read three letters.
 
 > 1 C: "INVESTOR: easy to read · saves research · compares"
 
@@ -228,7 +228,7 @@ N052 · For the company. Good letters mean lower interest, and buyers who have n
 
 > 1 C: "COMPANY: LOWER interest · more buyers · good name"
 
-N053 · And for banks. For a loan to a well rated company, a bank must keep less capital.
+N053 · And for banks, a good rating lowers the risk weight of the loan, so the bank has to keep less capital.
 
 > 1 C: "BANK: rating decides the RISK WEIGHT → capital"
 

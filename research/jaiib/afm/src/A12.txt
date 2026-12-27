@@ -27,8 +27,8 @@ Some deals happen a hundred times a day, and so they get books of their own. We 
 The purchases book is only for goods bought on credit. If you pay cash, it goes into the cash book. || PURCHASES BOOK: only GOODS bought on CREDIT
 The sales book is the same for goods sold on credit. || SALES BOOK: only GOODS sold on CREDIT
 Goods that go back have books too, the purchases return book and the sales return book. || PURCHASES RETURN BOOK: goods sent back · SALES RETURN BOOK: goods that come back
-A van bought on credit goes into none of them, because she does not trade in vans. || Van on credit: NOT in the purchases book
-Four papers get mixed up. When a customer pays, you give a receipt. || RECEIPT: customer has paid
+A van bought on credit goes into none of these books because she does not trade in vans; it is recorded in the journal proper. || Van on credit: NOT in the purchases book
+Three papers often get mixed up. When a customer pays, you give a receipt. || RECEIPT: customer has paid
 When she sends bad limes back to the seller, she sends a debit note with them. He now has to give her something. || DEBIT NOTE: to the SUPPLIER, for goods you send BACK
 And when a customer brings jars back, she gives him a credit note. || CREDIT NOTE: to the CUSTOMER, for goods he brings BACK
 And a bank has many ledgers for its customers, so there is one above them all, the general ledger. It has a control account for each of them, and also the profit and loss, and all assets and debts. || GENERAL LEDGER: CONTROL accounts of all personal ledgers + profit and loss + assets and liabilities
@@ -45,7 +45,7 @@ Now the drawer that causes the most mistakes. It says, outstanding rent. Rent is
 Because it stands for a man, the landlord who still waits for his money. So it is a representative personal account. || REPRESENTATIVE personal account: a PERSON stands behind it
 Salary still to be paid, insurance paid in advance, rent that somebody still owes you, commission that came too early. All of them. || OUTSTANDING · PREPAID · RECEIVABLE · RECEIVED IN ADVANCE = PERSONAL
 Listen for these small words. Outstanding, prepaid, accrued, in advance. If you hear one, it is personal. || Small words: outstanding, prepaid, accrued, in advance → PERSONAL
-People who owe us money are debtors. People to whom we owe money are creditors. Both are here, and bills too that we will be paid. || DEBTOR: owes US · CREDITOR: WE owe · BILLS RECEIVABLE: personal
+People who owe us money are debtors. People to whom we owe money are creditors. Both are here, along with bills receivable and bills payable. || DEBTOR: owes US · CREDITOR: WE owe · BILLS RECEIVABLE: personal
 Prepaid insurance. Which kind of account? || Prepaid insurance: which kind? || 7
 Representative personal account. || REPRESENTATIVE PERSONAL
 A loan from the bank. Which kind? || Loan from a bank: which kind? || 6
@@ -63,10 +63,10 @@ Which of these is not real? Furniture, cash, bank, patent? || NOT real: furnitur
 Bank. || BANK
 ## The third cupboard: costs and incomes
 The third cupboard is almost empty, and there is a reason for it. Here are costs, losses, incomes and gains. They are called nominal accounts. || NOMINAL ACCOUNTS: EXPENSES, LOSSES, INCOMES, GAINS
-Salary, rent, carriage, interest, depreciation, bad debts, commission. || SALARY · RENT · CARRIAGE · INTEREST · DEPRECIATION · BAD DEBTS · COMMISSION
+Salary, rent, and carriage, which means transport cost. Interest, depreciation, bad debts and commission too. || SALARY · RENT · CARRIAGE · INTEREST · DEPRECIATION · BAD DEBTS · COMMISSION
 At the end of the year they are emptied into the trading account and the profit and loss account, and next year they begin at zero. || Year end: CLOSED into TRADING and PROFIT AND LOSS → start again at zero
 These two accounts are nominal themselves. || TRADING, PROFIT AND LOSS ACCOUNT = NOMINAL
-The other two cupboards stay full. People and things go over into the balance sheet and into the next year. || PERSONAL and REAL → BALANCE SHEET, carried forward
+The other two cupboards stay full. Personal and real accounts are carried forward into the balance sheet and into the next year. || PERSONAL and REAL → BALANCE SHEET, carried forward
 There is also another way to sort, the modern one. It has five boxes. Assets, liabilities, capital, income, expenses. || MODERN: 5 kinds: ASSETS · LIABILITIES · CAPITAL · REVENUE · EXPENSES
 Salary, salary outstanding. Which kind is each one? || Salary · salary outstanding: which kinds? || 9
 Salary is nominal. Salary outstanding is personal. || NOMINAL · PERSONAL
@@ -78,25 +78,25 @@ Personal and real. || PERSONAL · REAL
 Now let us test this with a full pile. In Tirunelveli, a halwa maker has brought his papers in a sweet box to Ramanadhi Commercial Bank. Nagoor holds up a slip, and Deepa names the cupboard. || Ramanadhi Commercial Bank, Tirunelveli
 Rent paid, a machine bought, money given to a supplier. Which three kinds? || Rent paid · machine · supplier paid: which kinds? || 12
 Nominal, real, personal. || NOMINAL · REAL · PERSONAL
-The bank has rented his front room for a cash machine, and has not paid yet. Rent receivable, fifty thousand. Which kind? || Rent receivable Rs 50,000: which kind? || 8
+The bank has rented his front room for an A-T-M, and has not paid yet. Rent receivable, fifty thousand. Which kind? || Rent receivable Rs 50,000: which kind? || 8
 Personal. The bank owes it to him. || PERSONAL
 Carriage, rent outstanding, salary outstanding. Which one is different? || Carriage · rent outstanding · salary outstanding: odd one out? || 8
 Carriage. It is nominal, the others are personal. || CARRIAGE: NOMINAL
 He sent bad sugar back to the mill. Which note goes with it? || Sugar sent back: which note? || 6
 A debit note. || DEBIT NOTE
 ## Five questions, the way the paper asks them
-Isakki sneezes, because of the dust, so five quick questions and then out. First. Which purchases stand in the purchases book? || 1. Purchases book: which purchases? || 8
+Isakki sneezes, because of the dust, so five quick questions and then out. First. Which purchases are recorded in the purchases book? || 1. Purchases book: which purchases? || 8
 Goods bought on credit. || GOODS on CREDIT
 Second. Interest, capital, Ram, rent outstanding. Which one is not personal? || 2. Interest · capital · Ram · rent outstanding: NOT personal? || 8
 Interest. || INTEREST: nominal
-Third. In which ledger do the control accounts stand? || 3. Control accounts: which ledger? || 6
+Third. In which ledger are the control accounts kept? || 3. Control accounts: which ledger? || 6
 In the general ledger. || GENERAL LEDGER
 Fourth. Stock of goods. Which kind of account? || 4. Stock: which kind? || 6
 Real. || REAL
 Fifth. A company gets more for its new shares than their face value, a premium. Is this the income of the year? || 5. Share premium: revenue income? || 7
 No. It is a capital receipt, and it goes into the reserves. || NO: CAPITAL RECEIPT
 ## From memory
-The lamp goes out, so do it in your head. What stands on the three doors? || M: PAPER → JOURNAL → LEDGER (posting) → TRIAL BALANCE → ADJUST → STATEMENTS → PERSONAL: natural, artificial (bank), representative (outstanding, prepaid) → REAL: cash, machine, stock, goodwill, patent → NOMINAL: costs, incomes, closed every year → DEBIT NOTE to supplier · CREDIT NOTE to customer || 12
+The lamp goes out, so picture it in your head. What is written on the three cupboard doors? || M: PAPER → JOURNAL → LEDGER (posting) → TRIAL BALANCE → ADJUST → STATEMENTS → PERSONAL: natural, artificial (bank), representative (outstanding, prepaid) → REAL: cash, machine, stock, goodwill, patent → NOMINAL: costs, incomes, closed every year → DEBIT NOTE to supplier · CREDIT NOTE to customer || 12
 Persons, things, and costs with incomes. || PERSONAL · REAL · NOMINAL
 Cash and bank. Which one is a thing, and which one a person? || Cash · bank: thing or person? || 7
 Cash is a thing, bank is a person. || CASH REAL · BANK PERSONAL

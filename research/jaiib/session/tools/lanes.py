@@ -22,6 +22,7 @@ for p,c,r,l in sorted(jobs,key=key):
     g='1' if l=='a' else '2'
     if w==g: g='2' if g=='1' else '1'
     L[g].append(f'{p}_{c}_{r}{l}')
+for i,x in enumerate(sorted((a for a in sys.argv[1:] if 'COVER' in a),reverse=True)): L['12'[i%2]].insert(0,x)
 for g in L: print(g,len(L[g]),*L[g])
 if 'go' in sys.argv:
     import subprocess

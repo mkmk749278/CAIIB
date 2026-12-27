@@ -44,7 +44,7 @@ N008 · So the saree is not a cost. It is a drawing.
 
 > 1 C: "Private use = DRAWINGS"
 
-N009 · Second. Her new workshop stands beside the temple, and everybody admires the place. We write only what the land cost. Honour and beauty cannot be written in rupees.
+N009 · Second is the money measurement concept. Her new workshop stands beside the temple and everybody admires the place, yet we write only what the land cost, honour and beauty cannot be written in rupees.
 
 > 1 C: "MONEY MEASUREMENT: only what can be put in MONEY"
 
@@ -94,7 +94,7 @@ N020 · Drawings.
 
 ## When you report: time and matching
 
-N021 · The year is over, and now we want to know what came out. For this we need other ideas. A business does not stop by itself, so we cut its life into equal pieces, usually twelve months.
+N021 · The year is over, and now we want to know what came out. For this we need other ideas. A business does not stop by itself, so under the accounting period concept we cut its life into equal pieces, usually twelve months.
 
 > 1 C: "ACCOUNTING PERIOD: life cut into equal pieces, usually 12 MONTHS"
 
@@ -206,7 +206,7 @@ N047 · Sankari puts one lakh into her business. For the business this is money 
 
 > 1 C: "Owner's CAPITAL = LIABILITY of the business · owner = a CREDITOR"
 
-N048 · The profit belongs to her too, so it is also on that side. And drawings make it smaller.
+N048 · The profit belongs to her too, so it is also added on the liability side. And drawings make it smaller.
 
 > 1 C: "PROFIT increases capital · DRAWINGS reduce it"
 
@@ -222,7 +222,7 @@ N051 · If she had to close next month, this floor would be worth nothing. Nobod
 
 > 1 C: "Closing down → SALE values, and it must be DISCLOSED"
 
-N052 · Does it mean that the business makes a profit? No. A firm can lose money for three years and still be a going concern, if the lenders stay.
+N052 · Does it mean that the business makes a profit? No. A firm can lose money for three years and still be a going concern if the lenders stay, and because it is a default assumption, a company has to disclose it only when it is no longer a going concern.
 
 > 1 C: "Losses for some years: can STILL be a going concern"
 
@@ -322,7 +322,7 @@ N075 · False. It is assets minus debts.
 
 > 1 C: "FALSE: ASSETS − OUTSIDE LIABILITIES"
 
-N076 · Fifth. A firm changes its depreciation method and shows the effect clearly. Which convention was touched?
+N076 · Fifth. A firm changes its depreciation method and shows the effect clearly. Which convention applies here?
 
 > 1 C: "5. New depreciation method, effect shown: which convention?" · H: 8 s
 
@@ -332,7 +332,7 @@ N077 · Consistency.
 
 ## From memory
 
-N078 · Step back from the wet cement and close your eyes. Which four stones do you need for writing?
+N078 · Step back from the wet cement and close your eyes. Which four concepts do you need at the recording stage?
 
 > 1 M: WRITE: entity · money · cost · dual aspect → REPORT: period · matching · realisation · accrual → HABITS: consistency · prudence · full disclosure · materiality · substance over form → 3 ASSUMPTIONS: going concern, consistency, accrual → CAPITAL = liability · NET WORTH = assets − debts · H: 14 s
 

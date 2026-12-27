@@ -64,7 +64,7 @@ And then there is something that is almost money. You cannot pay the barber with
 
 A credit card is none of these. With it you do not pay with your money, you borrow somebody else's.
 
-A thing measures value, a thing stores value, a thing directly raises the output of a factory. Which of these three is not the work of money? (pause 8 seconds)
+Measuring value, storing value, or directly raising the output of a factory. Which of these three is not a function of money? (pause 8 seconds)
 
 The output of the factory.
 
@@ -126,7 +126,7 @@ And if you add all post office deposits to M three, you have M four.
 
 But without the National Savings Certificates.
 
-So the odd ones are the banks, one and three. The even ones carry the post office on top.
+So remember it like this: the odd numbers, M one and M three, are only banks, while the even numbers, M two and M four, add the post office on top.
 
 One more thing is left out everywhere. If our bank keeps a deposit with another bank, this is not counted. Money between banks belongs to no customer.
 
@@ -164,7 +164,7 @@ Ten thousand with the public, ten thousand demand deposits, and five thousand ot
 
 You can look at the same money from the other side, too. So far we asked who holds it. Now we ask how it came into the world.
 
-It came when a bank gave credit. To the government. To shops and factories.
+First, money enters when banks give credit to the government; second, when they give credit to shops and factories.
 
 It came when dollars were bought, and paid for in rupees. And the government's coins are money too.
 
@@ -176,7 +176,7 @@ For M zero it is the same, only that the Reserve Bank stands there instead of al
 
 And how often do we get these numbers? M zero every week, and M three every second week.
 
-There are also three circles named with an L, for liquidity. The first matches M four, going over the post office, and the next two reach the finance companies.
+There are also three circles named with an L, for liquidity. L one matches M four by covering the post office, while L two and L three reach out to financial institutions and finance companies.
 
 The second one adds the term money of big financial institutions, and the third one the public deposits of finance companies.
 
@@ -198,7 +198,7 @@ A customer moves two lakh rupees from the savings account to a fixed deposit. Wh
 
 M one falls by two lakh. M three stays the same, because both kinds are in it.
 
-And the customer asks which highest note is not printed today, though the law allows it. What does Nirmali say? (pause 6 seconds)
+And the customer asks what is the highest denomination note allowed by law, even though it is not printed today. What does Nirmali say? (pause 6 seconds)
 
 Ten thousand rupees.
 

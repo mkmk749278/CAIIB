@@ -10,12 +10,12 @@
 Have you all found your seats? Then put your bags under the bench, because this bus stops only at midnight. Thenmozhi and Ponnusamy are going to a training in Chennai, and we go with them. || JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026
 In front of us sits Arul, the cousin who told us about Ind A-S one hundred and sixteen. He keeps the books of a big cement company. || Arul: accounts of a large listed company
 He says, small companies use A-S, the big ones use Ind A-S. That means Indian Accounting Standards, and the numbers go up to over one hundred. || AS: smaller companies ↔ INDIAN ACCOUNTING STANDARDS (Ind AS): large companies
-Three stops tonight. Who must use them, and since when? Why are the numbers so strange? And which five or six does the exam really ask? || 1. WHO and WHEN 2. The NUMBERS 3. The ones the exam asks
+Three stops tonight. Who must use them, and since when? || 1. WHO and WHEN 2. The NUMBERS 3. The ones the exam asks
 ## Who and since when
 Arul begins. In the whole world, companies use one set of rules, the international one. India did not copy it word for word. We took it, and changed what did not fit us. This is called convergence. || CONVERGENCE with the international standards (IFRS), NOT a word-for-word copy
 It came in two steps, and the exam loves the figures. A company is measured by its net worth, that is, what belongs to the shareholders. || Measured by NET WORTH
 The first step was in April twenty sixteen. All companies with a net worth of five hundred crore or more, whether they are on the exchange or not. || PHASE 1: 1 APRIL 2016 · net worth Rs 500 CRORE or more, listed OR unlisted
-The second step was one year later. Now all other listed companies, however small. And unlisted ones from two hundred and fifty crore. || PHASE 2: 1 APRIL 2017 · ALL other listed + unlisted from Rs 250 CRORE
+The second step was on the first of April, twenty seventeen: all other listed companies, however small, and unlisted ones from two hundred and fifty crore, and once a company moves to Ind A-S, it can never go back to A-S even if its net worth falls. || PHASE 2: 1 APRIL 2017 · ALL other listed + unlisted from Rs 250 CRORE
 And with each of them its family. The holding company, the subsidiaries, associates and joint ventures. || plus HOLDING, SUBSIDIARY, ASSOCIATE, JOINT VENTURE
 Finance companies, the N-B-F-Cs, followed in twenty eighteen and twenty nineteen, with the same two figures. || NBFCs: 1 April 2018 (Rs 500 crore) · 1 April 2019 (listed, or Rs 250 crore)
 And the banks? The Reserve Bank has put it off until further notice, because the Banking Regulation Act must be changed first. || BANKS: DEFERRED by RBI till further notice
@@ -46,28 +46,28 @@ That is the money of the place in which the company really lives and works. For 
 And Ind A-S thirty-eight is intangible assets. In the exam somebody will write A-S thirty-eight. There is none, the list of A-S ends at twenty-nine. || Ind AS 38: INTANGIBLE ASSETS (AS 26) · "AS 38" does not exist
 Under Ind A-S, where does a cement company show the interest that it pays? || Ind AS 7: interest paid, cement company? || 7
 Under financing. || FINANCING
-What is the money of the main economic surroundings called? || Money of the main economic surroundings: called? || 7
+What is the currency of a company's primary economic environment called? || Money of the main economic surroundings: called? || 7
 Functional currency. || FUNCTIONAL CURRENCY
 Which Ind A-S deals with the presentation of financial statements? || Presentation of statements: Ind AS? || 6
 Ind A-S one. || Ind AS 1
 ## The new numbers, above one hundred
 It is dark outside now, and Arul has a small lamp. He writes the numbers above one hundred, and we need eight of them. || Eight numbers above 100
 One hundred and three, business combinations. One hundred and eight, operating segments. || Ind AS 103: BUSINESS COMBINATIONS · Ind AS 108: OPERATING SEGMENTS
-There the company shows the parts as its own top manager looks at them. A part counts if it makes ten per cent. || 108: as the CHIEF OPERATING DECISION MAKER sees them · 10% test
+There the company shows the parts as its own top manager looks at them. A segment counts if it makes up at least ten per cent of total revenue, profit, or assets. || 108: as the CHIEF OPERATING DECISION MAKER sees them · 10% test
 One hundred and seven and one hundred and nine are a pair. Both are about financial instruments, so loans, bonds, shares. || 107 and 109: FINANCIAL INSTRUMENTS
-One hundred and seven says what you must tell about them. How important they are for you, and which risks they bring. || Ind AS 107: DISCLOSURES · their SIGNIFICANCE + nature and extent of RISKS
+Ind A-S one hundred and seven says what you must disclose about them, how important they are to you, and what risks they bring. || Ind AS 107: DISCLOSURES · their SIGNIFICANCE + nature and extent of RISKS
 One hundred and nine says how you value them, and how you set money aside for bad loans. This is the expected credit loss. || Ind AS 109: valuation + EXPECTED CREDIT LOSS (ECL)
 You do not wait until the borrower stops paying. You ask from the first day, how much might I lose? || ECL looks AHEAD
 There are three stages, and only one question decides. Has the credit risk grown a lot since the loan was given? || Question: SIGNIFICANT INCREASE IN CREDIT RISK since the start?
 Stage one, no. Then you count the loss that may come in the next twelve months. || STAGE 1: no → loss of the next 12 MONTHS
 Stage two, yes, the risk has grown a lot. Now you count for the whole life of the loan. || STAGE 2: yes → loss over the WHOLE LIFE
 Stage three, the loan is already damaged. The whole life again. || STAGE 3: credit-impaired → WHOLE LIFE
-The next one is one hundred and twelve, for interests in other entities. Here a company tells about its subsidiaries, partners and associates. || Ind AS 112: DISCLOSURE OF INTERESTS IN OTHER ENTITIES
+The next one is one hundred and twelve, for interests in other entities, meaning ownership stakes, not loan interest, where a company discloses its subsidiaries, joint ventures, and associates. || Ind AS 112: DISCLOSURE OF INTERESTS IN OTHER ENTITIES
 One hundred and thirteen is fair value measurement. The price you would get if you sold the thing today in the market, so an exit price. || Ind AS 113: FAIR VALUE MEASUREMENT · EXIT PRICE
 One hundred and fifteen is revenue from contracts with customers. It came in place of Ind A-S eighteen. || Ind AS 115: REVENUE FROM CONTRACTS WITH CUSTOMERS (replaced Ind AS 18)
 And one hundred and sixteen, leases, for aunt Valliammai's van. || Ind AS 116: LEASES
 You remember the two kinds, finance lease and operating lease. For the user this difference is gone. Every longer lease comes into his books, as a right to use the van and as a debt. || USER: ONE model · RIGHT-OF-USE ASSET + LEASE LIABILITY
-Only the owner, who gives the van, still knows both kinds. || OWNER (lessor): still finance and operating lease
+Only the lessor, the owner who gives the van, still keeps both kinds of leases. || OWNER (lessor): still finance and operating lease
 On which question do the three stages of expected credit loss depend? || ECL stages depend on? || 9
 Has the credit risk grown a lot since the start? || SIGNIFICANT INCREASE IN CREDIT RISK
 In stage one, the loss of which period is counted? || Stage 1: loss of which period? || 7
@@ -87,7 +87,7 @@ One hundred and three. || Ind AS 103
 Its net worth has now fallen to two hundred crore. Can it go back to A-S? || Net worth fell to Rs 200 crore: back to AS? || 6
 No, never. || NO WAY BACK
 ## Five questions, the way the paper asks them
-Back on the bus, please, all of you. Five questions while the driver looks for his glasses. First. Where is the expected credit loss written? || 1. Expected credit loss: Ind AS? || 6
+Back on the bus, please, all of you. Five questions while the driver looks for his glasses. First. Which Ind A-S deals with expected credit loss? || 1. Expected credit loss: Ind AS? || 6
 Ind A-S one hundred and nine. || Ind AS 109
 Second. One hundred and nine financial instruments, one hundred and thirteen fair value, three business combinations, one hundred and sixteen leases. Which pair is wrong? || 2. 109 · 113 · 3 business combinations · 116: which is wrong? || 10
 Business combinations. It is one hundred and three. || Ind AS 103, not 3

@@ -40,21 +40,21 @@ No, there is no collateral. || NO COLLATERAL
 And now up. It is late, a big customer has taken his money away, and the bank has no spare bonds. || Late, short of money, no spare bonds
 Then there is one last door, the marginal standing facility, M-S-F. It lends for one night, for six point two five per cent. || MARGINAL STANDING FACILITY (MSF): 6.25%, OVERNIGHT
 It costs more, so that nobody comes for fun. We call this a penal rate. || More expensive: a PENAL RATE
-What does the bank give, if it has no spare bonds? It has bonds that it must keep by law. Here it may use a part of those. || Bonds kept by law (SLR) may be used
+What does the bank give if it has no spare bonds? It may dip into a part of the mandatory government bonds it holds for its SLR. || Bonds kept by law (SLR) may be used
 How much? Two per cent of its deposits, roughly. Exactly, it is two per cent of its net demand and time liabilities. || Up to 2% of NET DEMAND AND TIME LIABILITIES
 In a normal repo that is not allowed. There you need extra bonds. || NORMAL REPO: only EXTRA bonds
 And nobody will pay another bank more than six point two five, because this door is always open. So this is the ceiling. || CEILING: MSF
-Between floor and ceiling is the corridor. It is half a per cent high, with the repo rate exactly in the middle. || CORRIDOR: 5.75 — 6.00 — 6.25 · width 0.50%
+Between floor and ceiling is the corridor, half a per cent wide, with a quarter per cent below and a quarter per cent above the repo rate. || CORRIDOR: 5.75 — 6.00 — 6.25 · width 0.50%
 Which rate is the ceiling of the corridor? || Ceiling: which rate? || 6
 The marginal standing facility. || MSF, 6.25%
 For how long does a bank borrow there? || MSF: for how long? || 6
 For one night. || OVERNIGHT
-How much of its S-L-R may a bank use there? || MSF: how much of the SLR? || 7
+How much of its SLR may a bank use there? || MSF: how much of the SLR? || 7
 Two per cent of its net demand and time liabilities. || 2% of NDTL
 If the repo rate goes to six and a half, where are floor and ceiling? || Repo 6.50: floor? ceiling? || 11
 Six point two five, and six point seven five. || 6.25 · 6.75
 ## Why is one number there twice?
-The second six point two five is the Bank Rate. It is the oldest of them all. || BANK RATE: 6.25%
+Now, why did six point two five appear twice? The second six point two five is the Bank Rate, the oldest rate of them all. || BANK RATE: 6.25%
 In old times a trader had a bill. That is a paper on which a buyer promises to pay in three months. The bank bought it from him, and the Reserve Bank bought it from the bank. || Trader → bank → RBI: a BILL is REDISCOUNTED
 The rate at which the Reserve Bank buys such bills is the Bank Rate. It is in section forty-nine of the Reserve Bank of India Act. || BANK RATE: RBI buys or rediscounts bills · SECTION 49, RBI ACT
 But in India few such bills are traded. So as a tool the Bank Rate has almost no effect. That is a past question. || Weak tool: the BILL MARKET is UNDERDEVELOPED
@@ -65,7 +65,7 @@ Section forty-nine of the Reserve Bank of India Act. || SECTION 49, RBI ACT
 Why is it a weak tool in India? || Bank Rate: why weak? || 8
 Because few bills are traded here. || UNDERDEVELOPED BILL MARKET
 ## What is it all for?
-Look at the leaf in the water. It moves up and down, but it stays between the two steps. || The leaf = the CALL RATE
+Imagine a leaf floating in the water between the lower and upper steps, it moves up and down, yet stays inside the corridor. || The leaf = the CALL RATE
 The leaf is the rate at which banks lend to each other for one night, without security. You know it from last time, the call rate. || CALL RATE: banks lend to each other overnight
 The Reserve Bank wants the leaf to swim near the middle step. That is why there is a floor and a ceiling. || Goal: call rate near the REPO RATE
 If prices rise too fast, the committee moves all three steps up. Loans become costlier, and people buy less. Such a policy is called hawkish, like the hawk. || Prices too high → rates UP: HAWKISH
@@ -79,13 +79,13 @@ What do we call a policy that puts prices first and keeps rates high? || Prices 
 Hawkish. || HAWKISH
 ## Korba, Hasdeo Commercial Bank
 Now let us test the steps in another branch, at ten in the evening. In Korba, Ishwari closes the books at Hasdeo Commercial Bank, and Pramod counts. || Hasdeo Commercial Bank, Korba
-Forty crore are left over, and no bank wants them. Where does she put them, and at what rate? || Rs 40 crore left over: where? rate? || 9
+Forty crore is left over, and no bank wants it. Where does she put it, and at what rate? || Rs 40 crore left over: where? rate? || 9
 Into the standing deposit facility, at five point seven five. || SDF, 5.75%
 The next night she is short, and has only the bonds that the law wants. Which window is open? || Short, no spare bonds: which window? || 8
 The marginal standing facility. || MSF
-The bank's net demand and time liabilities are eight thousand crore. How far may she go there below her S-L-R? || NDTL Rs 8,000 crore: 2% = ? || 12
+The bank's net demand and time liabilities are eight thousand crore. How far may she go there below her SLR? || NDTL Rs 8,000 crore: 2% = ? || 12
 A hundred and sixty crore. || 8,000 × 2% = Rs 160 CRORE
-She borrows a hundred crore for one night. What does it cost, roughly, at six point two five per cent? || Rs 100 crore × 6.25% ÷ 365 = ? || 20
+Take your calculator: she borrows a hundred crore for one night at six point two five per cent a year. Divide by three sixty-five, what does one night cost, roughly? || Rs 100 crore × 6.25% ÷ 365 = ? || 20
 About one lakh seventy-one thousand rupees. || 100 crore × 6.25 ÷ 100 ÷ 365 = Rs 1,71,233
 ## Five questions, the way the paper asks them
 Sit down on the dry step. First. What is the repo rate now? || 1. Repo rate? || 6
@@ -103,5 +103,5 @@ Look at the stairs once more, and then turn round. What is on the three steps, f
 The standing deposit facility, the repo rate, and the marginal standing facility. || 5.75 · 6.00 · 6.25
 And the Bank Rate? || Bank Rate? || 6
 As high as the upper step. || = MSF
-Now you have heard two short names all afternoon, C-R-R and S-L-R. Vikas asks, if a bank receives a hundred rupees from me, how many may it lend? || CRR and SLR: of Rs 100, how much may a bank lend?
+Now you have heard two short names all afternoon, CRR and SLR. Vikas asks, if a bank receives a hundred rupees from me, how many may it lend? || CRR and SLR: of Rs 100, how much may a bank lend?
 How many must lie at the Reserve Bank, and how many must be in bonds? Deshraj, your slippers are swimming away. || How much cash? How much in bonds?

@@ -40,7 +40,7 @@ N007 · Beside it is the number of the page in the ledger, the folio.
 
 > 1 C: "LEDGER FOLIO (L.F.): page number in the ledger"
 
-N008 · The journal goes by date. The ledger goes by account. In the exam someone will turn this round.
+N008 · The journal goes by date, so it is chronological. The ledger goes by account, so it is analytical. In the exam someone will turn this round.
 
 > 1 C: "JOURNAL: by DATE ↔ LEDGER: by ACCOUNT (final entry)"
 
@@ -78,7 +78,7 @@ N016 · Purchases is debited, cash is credited.
 
 > 1 C: "PURCHASES Dr 2,000 · To CASH 2,000"
 
-N017 · We say purchases for goods that she sells again, not limes.
+N017 · We use the purchases account for goods or raw materials meant for making and selling, not the item name limes.
 
 > 1 C: "Goods for resale = PURCHASES"
 
@@ -110,7 +110,7 @@ N024 · Sales return is debited, Mani is credited.
 
 > 1 C: "SALES RETURN Dr 200 · To MANI 200"
 
-N025 · And then he sends a cheque for the rest. Where does it go?
+N025 · And then he sends a cheque for the rest. What is debited, and what is credited?
 
 > 1 C: "5. Mani's cheque Rs 3,800: Dr? Cr?" · H: 10 s
 
@@ -162,7 +162,7 @@ N036 · The rain gets louder, so I speak up. Now two discounts, and they are not
 
 > 1 C: "TWO discounts"
 
-N037 · When you buy a hundred jars, the seller takes ten per cent off on the bill. That is trade discount. It is taken off before anything is written, so it stands in no book.
+N037 · When you buy a hundred jars, the seller takes ten per cent off on the bill. That is trade discount. It is taken off before anything is written, so it is not recorded in any book.
 
 > 1 C: "TRADE DISCOUNT: off on the invoice · NOT in the books"
 
@@ -208,7 +208,7 @@ N047 · Cash two thousand five hundred and bad debts two thousand five hundred a
 
 > 1 C: "CASH Dr 2,500 · BAD DEBTS Dr 2,500 · To MADHAV 5,000"
 
-N048 · A year later he suddenly brings five hundred. His account is long closed, so we do not touch it. This is a small gain.
+N048 · A year later he suddenly brings five hundred. His account is long closed, so we do not touch it; we debit cash and credit bad debts recovered, which is a small gain.
 
 > 1 C: "BAD DEBT RECOVERED: CASH Dr 500 · To BAD DEBTS RECOVERED 500"
 
@@ -216,7 +216,7 @@ N049 · Now a new cupboard. It cost two lakh. She paid fifty thousand in cash, e
 
 > 1 C: "Furniture 2,00,000 · cash 50,000 · cheque 80,000 · rest by bill · setting up 20,000"
 
-N050 · Remember, everything that makes it ready counts. With which amount is furniture debited?
+N050 · Remember, everything that makes it ready counts. By what amount is furniture debited?
 
 > 1 C: "Furniture is debited with?" · H: 12 s
 
@@ -288,7 +288,7 @@ N066 · Three lakh eighty-four thousand.
 
 ## Five questions, the way the paper asks them
 
-N067 · Rest your hand, and answer five with your mouth only. First. In a ledger, are deals recorded or posted?
+N067 · Rest your hand, and answer five quick questions out loud. First. In a ledger, are deals recorded or posted?
 
 > 1 C: "1. Ledger: recorded or posted?" · H: 6 s
 
@@ -338,7 +338,7 @@ N078 · Trade discount and cash discount. Only the cash discount is written.
 
 > 1 C: "CASH DISCOUNT only"
 
-N079 · A cost of this year is not paid yet. What are the two accounts?
+N079 · An expense of this year has not been paid yet. Which two accounts are affected?
 
 > 1 C: "Cost not yet paid: Dr? Cr?" · H: 9 s
 

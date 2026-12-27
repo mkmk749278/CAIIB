@@ -40,7 +40,7 @@ N007 · If one company goes bankrupt, he hardly feels it, for there are forty-ni
 
 > 1 C: "DIVERSIFICATION: risk spread over many"
 
-N008 · And a person who has learned it does the choosing.
+N008 · And a trained professional manager does the choosing.
 
 > 1 C: "PROFESSIONAL management"
 
@@ -90,7 +90,7 @@ N019 · The fund itself is a trust, under the Indian Trusts Act. And who holds t
 
 > 1 C: "THE FUND = a TRUST (Indian Trusts Act, 1882) · 2. TRUSTEES: hold the assets for the unit holders"
 
-N020 · The third is the cook. She buys, she decides, and she counts every evening. The asset management company, A-M-C.
+N020 · The third is the cook, the asset management company, A-M-C. She buys, decides, and calculates the value of a unit every evening.
 
 > 1 C: "3. ASSET MANAGEMENT COMPANY (AMC): invests, calculates the value"
 
@@ -140,7 +140,7 @@ N031 · The custodian.
 
 ## How did it come to India?
 
-N032 · In sixty-three Parliament founded the Unit Trust of India, UTI. A year later came its first fund, Unit Scheme sixty-four.
+N032 · Now let us see how mutual funds grew in India. In nineteen sixty-three, Parliament founded the Unit Trust of India, UTI, and a year later came its first fund, Unit Scheme sixty-four.
 
 > 1 C: "1963: UNIT TRUST OF INDIA · 1964: UNIT SCHEME 64, the first"
 
@@ -182,7 +182,7 @@ N041 · Kothari Pioneer.
 
 ## Who watches?
 
-N042 · SEBI regulates mutual funds. Not the Reserve Bank.
+N042 · Next, who watches over mutual funds? SEBI regulates them, not the Reserve Bank.
 
 > 1 C: "REGULATOR: SEBI"
 
@@ -198,7 +198,7 @@ N045 · So, who regulates? SEBI. Who fosters and develops? AMFI.
 
 > 1 C: "REGULATES → SEBI · DEVELOPS → AMFI"
 
-N046 · Whoever wants to sell funds needs a number from AMFI, the A-R-N.
+N046 · Whoever wants to sell mutual funds must hold an AMFI Registration Number, called an A-R-N.
 
 > 1 C: "SELLERS need an AMFI REGISTRATION NUMBER (ARN)"
 
@@ -244,7 +244,7 @@ N056 · It may not buy units back from one customer and give them to another. An
 
 > 1 C: "NOT buy back units · must say: the bank is NOT liable"
 
-N057 · If a bank wants to have its own fund with risk, it needs a separate company for it.
+N057 · If a bank wants to run its own mutual fund, it cannot do so inside a bank department; it must set up a separate subsidiary or a joint venture.
 
 > 1 C: "OWN fund: only through a SUBSIDIARY or JOINT VENTURE"
 

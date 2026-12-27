@@ -22,7 +22,7 @@ A close-ended fund. || CLOSE-ENDED
 Which kind must be listed on the exchange? || Must be listed: which kind? || 6
 The close-ended one. || CLOSE-ENDED
 ## The first tray, shares
-All companies on the exchange are put in one long row, the largest first. || Companies in a row by MARKET VALUE
+Now let us go along the five trays. Tray one is equity funds, all companies on the exchange are put in one long row, the largest first. || Companies in a row by MARKET VALUE
 Numbers one to a hundred are large cap. A hundred and one to two hundred and fifty are mid cap. All after that are small cap. || LARGE CAP 1 to 100 · MID CAP 101 to 250 · SMALL CAP from 251
 A large cap fund must put at least eighty per cent into the first hundred. || LARGE CAP FUND: at least 80% in large companies
 Now two that look alike. A multi cap fund needs at least a quarter in each, large, mid and small. So it has at least seventy-five per cent in shares. || MULTI CAP: 25% + 25% + 25% = at least 75% in shares
@@ -39,11 +39,11 @@ Multi cap. || MULTI CAP
 For how many years is the money locked in the E-L-S-S? || ELSS: locked for? || 6
 Three. || 3 YEARS
 ## The second tray, bonds
-Here are sixteen kinds, and the exam wants four. || DEBT FUNDS: 16 kinds
+Tray two is debt funds, which invest in bonds. SEBI lists sixteen kinds, and the exam asks about three of them. || DEBT FUNDS: 16 kinds
 A liquid fund takes only paper that runs out within ninety-one days. For money that you need next month. || LIQUID FUND: papers up to 91 DAYS
 A gilt fund buys government bonds, at least eighty per cent. No borrower can fail there, but the price may move. || GILT FUND: at least 80% GOVERNMENT SECURITIES
 A floater fund has at least sixty-five per cent in bonds whose interest rate moves with the market. || FLOATER FUND: at least 65% in FLOATING RATE paper
-And a rule for all of them. Not more than twenty per cent of the money into one branch of industry. || ONE SECTOR: at most 20% of the fund
+And one rule for all debt funds: not more than twenty per cent of the money may go into any one sector. || ONE SECTOR: at most 20% of the fund
 How are they taxed? The gain is added to your income, and you pay your normal rate. The old rule with twenty per cent and indexation is gone for what you buy since April twenty twenty-three. || TAX on debt funds: YOUR SLAB RATE (old: 20% with indexation, bought before April 2023)
 Which fund buys mainly government bonds? || Mainly government bonds: which fund? || 6
 A gilt fund. || GILT
@@ -55,7 +55,7 @@ How much of a debt fund may go into one sector? || One sector: at most? || 6
 Twenty per cent. || 20%
 ## The other three trays
 The third tray is mixed, like a plate with sweet and salty. Shares and bonds together, a hybrid fund. || HYBRID: shares + bonds
-The fourth is for one goal. For old age, or for the children. || SOLUTION-ORIENTED: RETIREMENT · CHILDREN
+The fourth tray is solution-oriented funds, built for one goal like retirement or children's education. || SOLUTION-ORIENTED: RETIREMENT · CHILDREN
 And the fifth is called others, but it is asked most. An index fund simply buys what is in an index, for example all fifty companies of the Nifty. || INDEX FUND: copies an INDEX, at least 95%
 Nobody has to choose there, so it is cheap. || PASSIVE → low cost
 A fund of funds does not buy shares. It buys units of another fund, at least ninety-five per cent. || FUND OF FUNDS: buys OTHER FUNDS, at least 95%
@@ -69,7 +69,7 @@ A hybrid fund. || HYBRID
 ## The new fund
 Now to the ten rupees. When a fund is born, it sells its first units at ten rupees. This is the new fund offer, N-F-O. || NEW FUND OFFER (NFO): first units, usually Rs 10
 It may be open for fifteen days at most, and for at least three working days. || OPEN: at least 3 working days, at most 15 DAYS
-There is a smallest sum that it must collect. If too little comes, everybody gets his money back. || THRESHOLD: minimum sum to collect, otherwise REFUND
+There is a minimum subscription amount it must collect; if too little comes in, everybody gets their money back. || THRESHOLD: minimum sum to collect, otherwise REFUND
 After that an open-ended fund opens for daily business, within five working days. || Open-ended: daily business within 5 working days of allotment
 There are papers with it. The scheme information document, and a short one, the key information memorandum. || SCHEME INFORMATION DOCUMENT · KEY INFORMATION MEMORANDUM
 They are filed with SEBI. But SEBI does not say that the fund is good. || Filed with SEBI, NOT approved by SEBI

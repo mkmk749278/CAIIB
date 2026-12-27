@@ -90,7 +90,7 @@ N019 · Thirty minus twenty-two. So eight thousand must be in the tin.
 
 > 1 C: "30,000 − 22,000 = Rs 8,000"
 
-N020 · Esakkiammal counts, and it is right. The stove is an asset and no cost, but the cash is gone all the same.
+N020 · Esakkiammal counts, and it is right. The stove is an asset, not an expense, but cash still went out.
 
 > 1 C: "Stove = asset, but the CASH has gone"
 
@@ -102,11 +102,11 @@ N022 · With the bank it is different. The bank may let you go below zero, and t
 
 > 1 C: "BANK column: can be CREDIT = OVERDRAFT"
 
-N023 · Karan starts with sixty thousand in cash. He buys a machine for twelve, and goods for ten. He receives eight. He pays Amit ten, and then five for salaries and rent. How much is left, in thousands?
+N023 · Karan starts with sixty thousand in cash, and receives eight thousand more. He pays twelve for a machine, ten for goods, ten to Amit, and five for salaries and rent. How much is left, in thousands?
 
 > 1 C: "60 − 12 − 10 + 8 − 10 − 5 (thousands): cash left?" · H: 20 s
 
-N024 · Sixty and eight are sixty-eight. Out go thirty-seven. Thirty-one thousand are left.
+N024 · Sixty and eight are sixty-eight. Out go thirty-seven. Thirty-one thousand is left.
 
 > 1 C: "68 − 37 = Rs 31,000"
 
@@ -132,7 +132,7 @@ N029 · Both are in the same book, one on the left and one on the right. This is
 
 > 1 C: "CONTRA ENTRY: BOTH cash and bank columns, marked C"
 
-N030 · You post it nowhere else, because both sides are already here.
+N030 · You do not post it anywhere else, because both sides are already recorded here.
 
 > 1 C: "NO further posting"
 
@@ -198,7 +198,7 @@ N045 · The book can be simple, with one column for everything. Or it has a colu
 
 > 1 C: "SIMPLE book: one column ↔ COLUMNAR (ANALYTICAL) book: one column for each kind"
 
-N046 · When Sankari fills the tin, petty cash is debited, and cash is credited. What is left in it is an asset, with a debit balance.
+N046 · When Sankari fills the tin, petty cash is debited, and cash is credited. What is left in it is a current asset, with a debit balance.
 
 > 1 C: "PETTY CASH Dr, CASH Cr · balance = CURRENT ASSET, debit"
 
@@ -232,7 +232,7 @@ N053 · Eighty thousand.
 
 > 1 C: "Rs 80,000"
 
-N054 · Goods sold on credit for twenty thousand. Do they stand in the cash book?
+N054 · Goods sold on credit for twenty thousand. Do they go into the cash book?
 
 > 1 C: "Credit sale Rs 20,000: in the cash book?" · H: 7 s
 
@@ -266,7 +266,7 @@ N061 · Debit.
 
 > 1 C: "DEBIT"
 
-N062 · Second. Cash, bank, discount, purchases. Which one is no column of a cash book?
+N062 · Second. Cash, bank, discount, purchases. Which one is not a column of a cash book?
 
 > 1 C: "2. NOT a column: cash · bank · discount · purchases?" · H: 7 s
 

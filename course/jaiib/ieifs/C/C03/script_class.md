@@ -82,7 +82,7 @@ N017 · Padmanabhan's.
 
 ## One spoon after the other
 
-N018 · In ninety-two it begins with rules for honest books. What is income, what is a bad loan, how much is kept aside, and how much capital. These are the prudential norms.
+N018 · Now let us trace the reforms in order from nineteen ninety-two. They began with rules for honest books, what counts as income, what is a bad loan, provisioning, and capital, called prudential norms.
 
 > 1 C: "FROM 1992: PRUDENTIAL NORMS = income recognition · asset classification · provisions · capital"
 
@@ -102,7 +102,7 @@ N022 · In two thousand two the SARFAESI Act. A bank can take the security of a 
 
 > 1 C: "2002: SARFAESI ACT, security WITHOUT a court"
 
-N023 · A lawyer had prepared that, T R Andhyarujina. The second Narasimham Committee had asked for such a law.
+N023 · The legal groundwork on securitisation and taking security was prepared by the T R Andhyarujina Committee, after the second Narasimham Committee asked for such a law.
 
 > 1 C: "ANDHYARUJINA COMMITTEE: legal side of it"
 
@@ -118,7 +118,7 @@ N026 · What none of these reforms wanted was less competition. An option that s
 
 > 1 C: "TRAP: "reduce market forces" is WRONG"
 
-N027 · And the insolvency code? It came only in twenty sixteen. It is for companies too, not only for private people.
+N027 · And the Insolvency and Bankruptcy Code came later, in twenty sixteen, covering companies as well, not just individuals.
 
 > 1 C: "INSOLVENCY AND BANKRUPTCY CODE, 2016: companies too, not only individuals"
 
@@ -156,7 +156,7 @@ N035 · The tribunals, in ninety-three.
 
 ## Two more names
 
-N036 · In January twenty fourteen the Reserve Bank asked P J Nayak, why are the boards of banks so weak?
+N036 · Next, two committees you will see in past papers. First, in January twenty fourteen, the Reserve Bank asked P J Nayak why public bank boards were so weak.
 
 > 1 C: "P J NAYAK, 2014: GOVERNANCE of bank BOARDS"
 
@@ -172,7 +172,7 @@ N039 · And the chairman and the chief executive should be two different people.
 
 > 1 C: "CHAIRMAN and CHIEF EXECUTIVE: two people"
 
-N040 · The other is Raj Krishna, and he does not belong to banks at all. He gave our slow growth its name, the Hindu rate of growth, about three and a half per cent.
+N040 · One more name that often pops up in this module is economist Raj Krishna, not a banker, but famous for naming India's slow three-and-a-half per cent growth the Hindu rate of growth.
 
 > 1 C: "RAJ KRISHNA: "HINDU RATE OF GROWTH", about 3.5%"
 
@@ -202,7 +202,7 @@ N046 · The reform goes on, but now it comes from the telephone. Two words look 
 
 > 1 C: "FINTECH ↔ TECHFIN"
 
-N047 · Fintech is a firm that was born for finance and uses technology for it. An app that brings lenders and borrowers together, for example.
+N047 · Fintech is a firm born for finance that uses technology, for example, a peer-to-peer lending app that connects lenders and borrowers directly.
 
 > 1 C: "FINTECH: starts with FINANCE · peer-to-peer lending"
 

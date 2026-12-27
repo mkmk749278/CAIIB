@@ -28,7 +28,7 @@ Both rise by two thousand. || BOTH + Rs 2,000
 Muthammal laughs. I write only my cash and who owes me money, she says. That is called single entry. || SINGLE ENTRY: only the CASH BOOK and PERSONAL accounts
 It is cheap and quick. But her costs, her scale and her cart stand nowhere. So she cannot make a trial balance, and she cannot check whether her sums are right. || No machines, no expenses → NO TRIAL BALANCE, no check
 For her small stall it may do. For a company it is forbidden. || COMPANY: NOT allowed
-Has double entry any weak points? Yes, two. It needs trained people and more books. And it does not find every mistake. || DOUBLE ENTRY, weak points: more COST and work · does NOT find every error
+Does double entry have any limitations? Yes, two. It needs trained people and more books. And it does not find every mistake. || DOUBLE ENTRY, weak points: more COST and work · does NOT find every error
 If a deal is forgotten completely, both pans are empty, and the scale hangs straight. || A deal FORGOTTEN on both sides: still balances
 Which accounts does single entry leave out, the personal ones, or those for things and costs? || Single entry leaves out? || 8
 Those for things and costs. || THINGS (real) and COSTS (nominal)
@@ -38,17 +38,17 @@ No. || NO
 Now the ideas about the right moment. Muthammal bought tomatoes at twenty rupees a kilo. She hears that tomorrow they will cost forty. May she write the gain today? || Bought at 20, tomorrow perhaps 40: a gain today?
 No, only when she has sold them. But if she hears that they will rot, she writes the loss at once. That is prudence, also called conservatism. || PRUDENCE (CONSERVATISM): NO gain before it is REAL · losses AT ONCE
 The exam gives you cases of this again and again. Stock at the lower of cost and market. Money set aside for customers who may not pay. A reserve for bad days. || STOCK at the lower of cost and NRV · PROVISION for doubtful debts · CONTINGENCY reserve
-And if partners have a life insurance together, it stands at the surrender value, so what they would get today. || JOINT LIFE POLICY at SURRENDER VALUE
-A loss is likely, but we do not know the exact amount. Do we wait? No, we take the best guess. || Amount not sure: BEST ESTIMATE
+And if partners hold a joint life insurance policy, it is shown at its lower surrender value, what they would get today, rather than the full insured sum. || JOINT LIFE POLICY at SURRENDER VALUE
+A loss is likely, but we do not know the exact amount. Do we wait? No, we take the best reasonable estimate. || Amount not sure: BEST ESTIMATE
 But careful does not mean secret. She may not hide profits on purpose. || NO SECRET RESERVES
 Stock at the lower value, money for doubtful customers, writing a gain that is not yet there. Which one breaks the rule of prudence? || Lower value · doubtful debts · unrealised gain: which BREAKS prudence? || 9
 Writing a gain that is not yet there. || UNREALISED GAIN
 ## When does the sale count?
-A hotel owner is taking brinjal on trial. If my cook does not like them, he says, I bring them back within two days. Is it a sale now? || Goods ON APPROVAL
+A hotel owner is taking brinjal on trial. If my cook does not like them, he says, I will bring them back within two days. Is it a sale now? || Goods ON APPROVAL
 Not yet. It is a sale when he says yes, or when the two days are over. || SALE ON APPROVAL: when ACCEPTED, or when the RETURN TIME is over
 The idea is called realisation. The work must be done, or nearly done, before the income counts. || REALISATION: the earning process is COMPLETE or nearly complete
 From this come a few cases. Sankari puts ten jars into a friend's shop, and he sells them for her. This is consignment. It counts only when he has sold them. || CONSIGNMENT: when the agent has SOLD to a third person
-Goods that are paid at the door count when the cash is there. || CASH ON DELIVERY: when the CASH is received
+Goods sold on cash on delivery count as revenue only when the cash is collected. || CASH ON DELIVERY: when the CASH is received
 A software firm gets the money for five years in advance. It writes one fifth each year, as it does the work. || 5-YEAR SERVICE, paid in advance: 1/5 each year, as the work is done
 And if a customer goes bankrupt after the sale? Then you do not take the sale back. You make a provision for the loss. || DOUBT AFTER the sale: keep the revenue, make a PROVISION
 Goods for five lakh go out, with thirty days to return them. When is it revenue? || Rs 5 lakh, 30 days' right of return: revenue when? || 9
@@ -75,21 +75,21 @@ He writes a gain, because his teak costs more now. Right? || Teak now costs more
 No, he has not sold it. || NO: PRUDENCE
 A school has paid sixty thousand for a repair service of three years. How much is income in the first year? || Rs 60,000 for 3 years of service: income in year 1? || 10
 Twenty thousand. || Rs 20,000
-He owns goods and tools for nine lakh, and his own capital is four lakh. How much does he owe others? || Assets 9 lakh · capital 4 lakh: liabilities? || 9
+He owns goods and tools worth nine lakh, and his own capital is four lakh. How much does he owe others? || Assets 9 lakh · capital 4 lakh: liabilities? || 9
 Five lakh. || Rs 5 LAKH
 ## Five questions, the way the paper asks them
-Muthammal has a break, so she plays with us. Five questions. First. Every debit has a credit of the same size. Under which concept? || 1. Every debit has an equal credit: which concept? || 7
+Muthammal has a short break, so let us run through five quick questions. First. Every transaction has two equal sides, a debit and a credit of the same size. Under which concept? || 1. Every debit has an equal credit: which concept? || 7
 Dual aspect. || DUAL ASPECT
 Second. Which statement is not made on the accrual basis? Balance sheet, profit and loss account, or cash flow statement? || 2. NOT on accrual: balance sheet · profit and loss · cash flow? || 8
 The cash flow statement. || CASH FLOW STATEMENT
 Third. Which concept asks whether the money is really earned, so whether the work is done? || 3. "Is the earning process complete?" Which concept? || 7
 Realisation. || REALISATION
-Fourth. We make a provision for doubtful customers. Which convention tells us to? || 4. Provision for doubtful debts: which convention? || 7
+Fourth. We make a provision for doubtful debts. Which convention requires this? || 4. Provision for doubtful debts: which convention? || 7
 Conservatism, or prudence. || CONSERVATISM (PRUDENCE)
 Fifth. Which idea separates the cash that has come from the right to get it? || 5. Cash received ↔ right to receive: which concept? || 8
 Accrual. || ACCRUAL
 ## From memory
-Look at the two pans once more. What lies left, and what lies right? || M: ASSETS = LIABILITIES + CAPITAL · every deal two sides → SINGLE ENTRY: no trial balance → PRUDENCE: losses now, gains when real → REALISATION: approval, consignment, cash on delivery, service by year → ACCRUAL: right to the money · CASH: money itself · NPA on cash || 13
+Picture the two pans of the scale once more. What goes on the left side, and what goes on the right side? || M: ASSETS = LIABILITIES + CAPITAL · every deal two sides → SINGLE ENTRY: no trial balance → PRUDENCE: losses now, gains when real → REALISATION: approval, consignment, cash on delivery, service by year → ACCRUAL: right to the money · CASH: money itself · NPA on cash || 13
 Left the assets. Right the liabilities and the capital. || ASSETS = LIABILITIES + CAPITAL
 A gain and a loss are both only possible. Which one do you write today? || Possible gain, possible loss: which one today? || 8
 The loss. || the LOSS
