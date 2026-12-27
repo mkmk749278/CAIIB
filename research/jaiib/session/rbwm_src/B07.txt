@@ -24,7 +24,7 @@ And the longest? For that, RBI has no rule. The banks usually stop at ten years.
 Both have been asked again and again. Seven days, ten years. || 7 days · 10 years: asked often
 Siddappa's two lakh is a normal deposit. For very large ones, a bank may offer a rate of its own. They are called bulk deposits, and they begin at three crore rupees in one deposit. || BULK deposit: Rs 3 CRORE and above in one deposit
 And there is a similar option for people who do not know the exact withdrawal date. They say, I will tell you one banking day before. That is a notice deposit. || NOTICE deposit: at least ONE full banking day's notice
-A cousin working in Muscat wants to join in. With foreign earnings from there, in an N-R-E, Non-Resident External, deposit, he must keep the money for at least one year. || NRE term deposit: at least 1 YEAR · free of Indian income tax · may go back abroad
+Now suppose a cousin of Siddappa, who works in Muscat, wants to join in. With foreign earnings from there, in an N-R-E, Non-Resident External, deposit, he must keep the money for at least one year. || NRE term deposit: at least 1 YEAR · free of Indian income tax · may go back abroad
 For his Indian income, like rent from Davanagere, he can use an N-R-O, Non-Resident Ordinary, deposit, where seven days is enough. || NRO: 7 DAYS · Indian income · interest is taxed
 And if he wants to keep it in dollars, there is the Foreign Currency Non-Resident deposit, F-C-N-R. At least one year, and at most five. || FCNR(B): deposit kept in FOREIGN CURRENCY · 1 to 5 YEARS
 Three deposits. Four days, eight months in N-R-E, nine years at home. Which of them are possible? || 4 days · NRE 8 months · domestic 9 years: which are possible? || 9
@@ -38,7 +38,7 @@ But it must be linked to an external benchmark that everybody can see outside th
 So with the floating deposit it is the rate that is special. With the next one it is the use of the money. It is called the green deposit. The bank may use this money only for things that are good for the climate, like solar power, wind energy, and clean transport. || GREEN DEPOSIT (RBI, April 2023): only for renewable energy, energy saving, clean transport ...
 An independent third party checks if that is true. || Checked by a THIRD PARTY
 Regional rural banks and payments banks are not allowed to offer green deposits. || Not for RRBs, local area banks, payments banks
-Now back to the floating rate for one check. A bank says, our floating deposit follows the internal base rate that we set ourselves. Is that allowed? || Floating deposit linked to the bank's own rate → allowed? || 6
+Before we see how interest grows, one check on the floating rate. A bank says, our floating deposit follows the internal base rate that we set ourselves. Is that allowed? || Floating deposit linked to the bank's own rate → allowed? || 6
 No. The benchmark must come from outside. || External benchmark only
 ## Interest on interest
 Do you want the interest every three months, or should it stay in, asks Rahmath? Stay in, says Siddappa. Then it earns interest too. || CUMULATIVE deposit: interest stays in and earns again
@@ -68,8 +68,8 @@ Three thousand rupees. She has paid in forty-eight thousand, and gets fifty-one 
 ## Two in one
 Nayana is settled. But her uncle has one worry left. If my tractor breaks down tomorrow, I need money at once. Then take the two in one account, says Chethan, our sales officer. || 2-IN-1 ACCOUNT = savings + fixed deposit linked
 You set a line, let us say twenty-five thousand. Whatever is above it moves automatically into a fixed deposit, in steps of a thousand, called auto sweep, or sweep-out. || AUTO SWEEP-OUT: above the line → fixed deposit, in multiples of Rs 1,000
-And if you need more than there is in the account, some of the deposit comes back by itself. || REVERSE SWEEP: comes back when needed
-Usually, the most recent fixed deposit is broken first, so the older ones can keep earning interest undisturbed. || Often LIFO: last in, first out
+And if you need more than there is in the account, some of the deposit comes back by itself. That is the reverse sweep, or sweep-in. || REVERSE SWEEP: comes back when needed
+Usually, the most recent fixed deposit is broken first. That is last in, first out, so the older ones can keep earning interest undisturbed. || Often LIFO: last in, first out
 The line is twenty-five thousand. One evening there are thirty-one thousand five hundred in the account. How much moves into the deposit, in full thousands? || Line 25,000 · balance 31,500 · multiples of 1,000 → swept? || 12
 Six thousand. The five hundred stay. || Rs 6,000
 ## Adoor, Pallikal Commercial Bank

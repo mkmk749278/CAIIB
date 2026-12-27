@@ -9,8 +9,8 @@
 ## Opening
 Vanajakshi has kept every receipt since nineteen eighty-eight, with a clip for each year. She lays the last bundle on the table in Bhadra Bank, and Mr Srinivas takes off his glasses, out of respect. Good morning. If you find a clip on the floor, it belongs to her. || JAIIB Retail Banking & Wealth Management · Module D · May / June 2027
 What can you deduct in the old regime, and is there a list? That was the question at the end of our last class. || Homework: what may one take off in the old regime?
-There is a clear list, and each deduction carries two section numbers, one from the old Income Tax Act and one from the new Act. || Yes: each with an OLD and a NEW section number
-But all of it is only for the old tax regime. Please do not forget this for a moment. || ALL of this: OLD REGIME only
+There is a clear list, and each deduction carries two section numbers, one from the old Income Tax Act and one from the new Act. The Act is the law book. || Yes: each with an OLD and a NEW section number
+A regime is something else. It is the way of paying tax that you choose, old or new, and the new Act still has both. All of this list is only for the old regime. Please do not forget this for a moment. || ALL of this: OLD REGIME only
 ## The famous one
 The most famous one is section eighty C. In the new Act it is section one hundred and twenty-three. || OLD 80C → NEW SECTION 123
 You can deduct up to one and a half lakh a year, for everything in this section together. || Up to Rs 1.5 LAKH a year, ALL TOGETHER
@@ -23,7 +23,7 @@ Shalini pays ninety thousand into the provident fund, and one lakh into an Equit
 One and a half lakh. That is the limit. || Rs 1.50 lakh (limit)
 Does a unit-linked plan have a separate limit of one lakh? || ULIP: own limit of Rs 1 lakh? || 5
 No. It is inside the same one and a half lakh. || No: within Rs 1.5 lakh
-One more point about the unit-linked plan. The money at maturity is tax-free only if the yearly premium is not more than two and a half lakh. || ULIP maturity tax-free only if yearly premium ≤ Rs 2.5 LAKH (from February 2021)
+One more point about the unit-linked plan. You may pay a higher premium than you can deduct. But the money you get at the end, at maturity, is tax-free only if the yearly premium is not more than two and a half lakh. || ULIP maturity tax-free only if yearly premium ≤ Rs 2.5 LAKH (from February 2021)
 ## Two old friends
 Two of these savings are often asked by themselves, so let us look at them more closely. || Two savings accounts
 The first is the Public Provident Fund, P-P-F. You can put in five hundred rupees to one and a half lakh a year, and it runs for fifteen years. || PUBLIC PROVIDENT FUND (PPF): Rs 500 to 1.5 LAKH a year · 15 YEARS
@@ -49,8 +49,8 @@ But only the interest, not the principal. || Interest only, NOT the principal
 A son repays his education loan. This year he pays sixty thousand of principal, and seventy thousand of interest. How much can he deduct? || Principal 60,000 · interest 70,000 → deduction? || 7
 Seventy thousand. || Rs 70,000
 ## Interest from the bank
-And the last deductions are for the interest that people earn on a bank account. || Bank interest
-Section eighty T-T-A is for the interest on a savings account. You can deduct up to ten thousand rupees. || OLD 80TTA: SAVINGS account interest: Rs 10,000
+The last two deductions on the list are for the interest that you earn in your bank. || Bank interest
+Section eighty T-T-A is for people below sixty, and for the interest on a savings account. They can deduct up to ten thousand rupees. || OLD 80TTA: SAVINGS account interest: Rs 10,000
 Section eighty T-T-B is for senior citizens. They can deduct up to fifty thousand, and for them the interest on fixed deposits counts too. || OLD 80TTB: SENIOR citizens: Rs 50,000, also FIXED and RECURRING deposits
 In the new Act both are in section one hundred and fifty-three. || Both → NEW SECTION 153
 Vanajakshi is a senior citizen. She has forty-four thousand of interest from fixed deposits, and three thousand from her savings account. How much can she deduct? || Aged 61: deposits 44,000 + savings 3,000 → ? || 8
@@ -58,10 +58,10 @@ All of it. Forty-seven thousand. || Rs 47,000
 Shalini is thirty-four, and she has nine thousand of interest from a fixed deposit. How much can she deduct? || Aged 34: fixed deposit interest 9,000 → ? || 6
 Nothing. Below sixty, only the interest from a savings account counts. || Nil: only savings interest
 ## When somebody dies
-The receipts are sorted. Only one paper is left, the deed of the house. Vanajakshi asks in a low voice, and when I die, will my daughter pay tax on this house? || Tax and the will
-When a house passes to somebody by a will or as a gift, there is no capital gains tax on that day. Nothing was sold. || Property passing by WILL or GIFT: NO capital gains tax then
-Only if Shalini sells it later, the gain is taxed. And when calculating that gain, the years her mother owned the house are counted as well. || On later sale: the previous owner's YEARS are added
-A will can also take care of somebody who cannot take care of himself. A father who worries about a disabled son can create a trust in his will, only for him. || TRUST made by WILL, only for a DEPENDENT relative
+That was the list, and the receipts are sorted. Only one paper is left, the deed of the house, and it brings a new question. Vanajakshi asks in a low voice, and when I die, will my daughter pay tax on this house? || Tax and the will
+When a house passes to somebody by a will or as a gift, there is no capital gains tax on that day. That is the tax on the profit from a sale, and nothing was sold. || Property passing by WILL or GIFT: NO capital gains tax then
+Only if Shalini sells it later, the gain is taxed. And when calculating that gain, the years her mother owned the house are counted as well, because the tax depends on how long a house was owned. || On later sale: the previous owner's YEARS are added
+A will can also take care of somebody who cannot take care of himself. A father worries about a disabled son. In his will he can create a trust, only for him. In a trust, somebody looks after the money for another person. || TRUST made by WILL, only for a DEPENDENT relative
 The income of such a trust is taxed at the normal slab rates, and not at the maximum rate, the highest one there is. Past exam papers have tested this exact point. || → taxed at NORMAL SLAB rates, not the maximum rate (asked)
 A will works only after death, and can be changed until then. A trust can also begin during a person's life. || WILL: after death, can be changed · TRUST: can start in life
 Now back to inheriting a house. Suppose a daughter inherits a house in March, and sells it in October. Which of the two brings capital gains tax? || Inherits in March · sells in October → tax on which? || 6

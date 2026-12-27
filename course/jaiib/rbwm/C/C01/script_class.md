@@ -1,6 +1,6 @@
 # C01 · "Two tea stalls" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · What marketing is, selling against marketing, five orientations, three dimensions, customer and consumer, the four stages, SWOT, segmentation, market development; first part of the plan of C01
+- Status: **c1.2 LOCKED (27 Dec 2026)** · 22 of 22 past questions of its syllabus points (shared points read in the sister classes too) · last two fresh listeners 8 / 8 / 9 / 8 and 8 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C1.1 (marketing in retail banking).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module C · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); two tea stalls, Govinda and Shakuntala. Case: Samudravalli Commercial Bank, Hunsur: Deeksha, Mr Pais.
@@ -78,7 +78,7 @@ N016 · In the fourth, it asked, what do you need? That is the marketing orienta
 
 > 1 C: "4. MARKETING: what is needed?"
 
-N017 · And in the fifth, it thinks of the customer's whole life, and of the town in which he lives. That is the relationship, or societal, orientation.
+N017 · And in the fifth, it thinks of the customer's whole life, and of the society he lives in. That is the relationship, or societal, orientation.
 
 > 1 C: "5. RELATIONSHIP, SOCIETAL: long term, ethical"
 
@@ -176,7 +176,7 @@ N039 · And two look outside, opportunities and threats.
 
 > 1 C: "Outside: OPPORTUNITIES · THREATS"
 
-N040 · The four first letters make its name, SWOT.
+N040 · The first letters of those four words make its name, SWOT.
 
 > 1 C: "SWOT analysis: part of ANALYSIS"
 

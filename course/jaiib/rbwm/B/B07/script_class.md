@@ -1,6 +1,6 @@
 # B07 · "Money that stays" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Term deposits: kinds, shortest and longest time, who fixes the rate, compounding, floating and green deposits, deposits of people abroad, recurring deposit with a sum, 2-in-1 account; part of the plan of B07
+- Status: **c1.2 LOCKED (27 Dec 2026)** · 16 of 16 past questions of its syllabus points (shared points read in the sister classes too) · last two fresh listeners 8 / 8 / 9 / 9 and 9 / 8.5 / 9.5 / 9.5 (clarity, flow, exam, keep watching)
 - Syllabus: B4.18, B4.19, B4.21, B4.22, B4.30, B4.31 (time deposits, interest, 2-in-1 account, recurring deposit).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Siddappa (coconut farmer), his niece Nayana. Case: Pallikal Commercial Bank, Adoor: Deepthi, Mr Mohan.
@@ -74,7 +74,7 @@ N015 · And there is a similar option for people who do not know the exact withd
 
 > 1 C: "NOTICE deposit: at least ONE full banking day's notice"
 
-N016 · A cousin working in Muscat wants to join in. With foreign earnings from there, in an N-R-E, Non-Resident External, deposit, he must keep the money for at least one year.
+N016 · Now suppose a cousin of Siddappa, who works in Muscat, wants to join in. With foreign earnings from there, in an N-R-E, Non-Resident External, deposit, he must keep the money for at least one year.
 
 > 1 C: "NRE term deposit: at least 1 YEAR · free of Indian income tax · may go back abroad"
 
@@ -128,7 +128,7 @@ N028 · Regional rural banks and payments banks are not allowed to offer green d
 
 > 1 C: "Not for RRBs, local area banks, payments banks"
 
-N029 · Now back to the floating rate for one check. A bank says, our floating deposit follows the internal base rate that we set ourselves. Is that allowed?
+N029 · Before we see how interest grows, one check on the floating rate. A bank says, our floating deposit follows the internal base rate that we set ourselves. Is that allowed?
 
 > 1 C: "Floating deposit linked to the bank's own rate → allowed?" · H: 6 s
 
@@ -242,11 +242,11 @@ N055 · You set a line, let us say twenty-five thousand. Whatever is above it mo
 
 > 1 C: "AUTO SWEEP-OUT: above the line → fixed deposit, in multiples of Rs 1,000"
 
-N056 · And if you need more than there is in the account, some of the deposit comes back by itself.
+N056 · And if you need more than there is in the account, some of the deposit comes back by itself. That is the reverse sweep, or sweep-in.
 
 > 1 C: "REVERSE SWEEP: comes back when needed"
 
-N057 · Usually, the most recent fixed deposit is broken first, so the older ones can keep earning interest undisturbed.
+N057 · Usually, the most recent fixed deposit is broken first. That is last in, first out, so the older ones can keep earning interest undisturbed.
 
 > 1 C: "Often LIFO: last in, first out"
 

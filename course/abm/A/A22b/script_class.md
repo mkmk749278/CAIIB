@@ -1,6 +1,6 @@
 # A22b · "Table by Table to the Best Mix: The Simplex Method" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A22b_r1.md`), corrected by Claude; every sum checked · blind listening r1: 7.5 / 9 / 9.5 / 8.5, fixed; r2: 8.5 / 9 / 9 / 9 · second listen before recording, 27 Dec 2026, r9: 7.5 / 9 / 9.5 / 9, mended, heard again · 27 Dec 2026, r10: 7 / 9 / 9 / 8, mended, heard again
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A22b_r1.md`), corrected by Claude; every sum checked · blind listening r1: 7.5 / 9 / 9.5 / 8.5, fixed; r2: 8.5 / 9 / 9 / 9 · second listen before recording, 27 Dec 2026, r9: 7.5 / 9 / 9.5 / 9, mended, heard again · 27 Dec 2026, r10: 7 / 9 / 9 / 8, mended, heard again · second listen before recording, 27 Dec 2026, r11: 7 / 9 / 9 / 8, mended, heard again
 - Syllabus: A8.2. Facts with opened sources: `gemini_ABM_SCRIPT_A22b_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Nagavali Bank, Srikakulam: Srinivas, Kavitha, Ramesh.
@@ -50,7 +50,7 @@ N010 · One question here: how much profit does a slack variable earn in the obj
 
 > 1 G: "Red callout: Slack variables ALWAYS carry profit coefficient 0 in Z!"
 
-N011 · One quick contrast for theory questions: less than or equal to adds a slack variable for unused hours; greater than or equal to subtracts a surplus variable for the extra above a floor and adds an artificial placeholder variable; and an exact equals constraint adds an artificial variable.
+N011 · One quick contrast for theory questions. Less than or equal to adds a slack variable, for unused hours. Greater than or equal to does two things. It subtracts a surplus variable, for the extra above a floor, and it adds an artificial variable, a placeholder. And an exact equals only adds an artificial variable.
 
 > 1 C: "Mini-card: <= adds slack | >= subtracts surplus + adds artificial | = adds artificial."
 
@@ -123,7 +123,7 @@ N027 · First, replace row S one with our new X row by dividing every single num
 
 > 1 B: "Divide each cell by 2."
 
-N028 · Two divided by two is one. One divided by two is zero point five. One divided by two is zero point five. Zero divided by two is zero. And right hand side one hundred divided by two is fifty.
+N028 · Under X, two divided by two is one. Under Y, one divided by two is zero point five. Under S one, zero point five again. Under S two, zero stays zero. And on the right hand side, one hundred divided by two is fifty.
 
 > 1 B: "New x-row: [1, 0.5, 0.5, 0 | 50]."
 
@@ -171,7 +171,7 @@ N039 · Build the new Y row by dividing every entry of row S two by one point fi
 
 > 1 B: "New y-row: [0, 1, -1/3, 2/3 | 40]."
 
-N040 · Now update row X: subtract zero point five times the new Y row from old row X. The right hand side: fifty minus half of forty, thirty. Under S one, the new Y row has minus one third, and subtracting a minus means adding. So zero point five plus half of one third, which is two thirds. Under S two: zero minus half of two thirds, which is minus one third.
+N040 · Now update row X: subtract zero point five times the new Y row from old row X. The right hand side: fifty minus half of forty, thirty. Under S one, the new Y row has minus one third, and subtracting a minus means adding. Zero point five is one half. Half of one third is one sixth. And one half plus one sixth is two thirds. Under S two: zero minus half of two thirds, which is minus one third.
 
 > 1 B: "New x-row RHS: 50 - (0.5 × 40) = 50 - 20 = 30. Full new x-row: [1, 0, 2/3, -1/3 | 30]."
 
@@ -207,7 +207,7 @@ N048 · Check it on your calculator: twenty times one hundred credit hours is tw
 
 > 1 G: "Green tick on 3,100 duality match."
 
-N048a · This cross-check has a name, duality. Every problem has a partner problem. If the first one looks for the most profit, the partner looks for the least cost. Each of our hour limits gets a shadow-price variable in the partner problem, and our profit figures become its limits. And both give the same final figure.
+N048a · This cross-check has a name, duality. Every problem has a partner problem, called the dual. If the first one looks for the most profit, the partner looks for the least cost. Each of our hour limits gets a shadow-price variable in the partner problem, and our profit figures become its limits. And both give the same final figure.
 
 
 > 1 C: "Duality: max profit ↔ min cost · limits ↔ variables · same final value"
@@ -218,7 +218,7 @@ N049 · Now your turn to practice the two remaining table skills: first, computi
 
 N050 · Jot down these two rows carefully as I read them. The columns are X one and X two, then S one and S two, then the right hand side. Our new pivot row for X one reads one and zero point five. Then zero point two five and zero. And at the end twenty. The old row S two reads three and five. Then zero and one. And at the end ninety. Compute the new S two row, and pause the video if you want a little extra time.
 
-> 1 B: "Old s2: [3, 5, 0, 1 | 90] minus 3 × New pivot [1, 0.5, 0.25, 0 | 20]" · H: 25 s
+> 1 B: "Old s2: [3, 5, 0, 1 | 90] minus 3 × New pivot [1, 0.5, 0.25, 0 | 20]" · H: 32 s
 
 N051 · Let us check each cell calmly. Multiply the new pivot row by three first: three, one point five, zero point seven five, zero, and sixty.
 
@@ -236,7 +236,7 @@ N054 · Let us check. First, every Z minus C entry is zero or positive so the ta
 
 > 1 B: "Solution: Optimal (all >= 0) | Z = 1,000 + 450 = 1,450 (₹14.50 lakh) | Shadow price s1 = ₹12k."
 
-N054a · A finished table can also carry a special message. Past exams test three of them.
+N054a · Before we go to a full bank case, one more thing about a finished table. It can carry a special message, and past exams test three of them.
 
 
 > 1 C: "Three messages in the final table"
