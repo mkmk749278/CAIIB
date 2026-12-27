@@ -1,0 +1,31 @@
+Listener: Gemini 2 · Model: not known
+
+IEIFS-0903 | COVERED | "The wrong sentence in the paper is nearly always the same. A longer bond is less sensitive. No, it is more sensitive."
+IEIFS-0904 | COVERED | "Price against interest. Long swings more. A low coupon swings more. And the gain is larger than the loss."
+IEIFS-0905 | COVERED | "In your textbook, these theorems may be numbered in a different order, so learn what each rule says rather than its number."
+IEIFS-0906 | COVERED | "So the way up is longer than the way down. This is called convexity."
+IEIFS-0907 | COVERED | "Divide it by one plus the yield for each payment period. That is the modified duration."
+IEIFS-0908 | COVERED | "That is called a discount. It happens always when the market wants more than the bond pays."
+IEIFS-1944 | COVERED | "A bond pays eight and a quarter per cent, and the market now wants eight and three quarters."
+IEIFS-1945 | COVERED | "The wrong sentence in the paper is nearly always the same. A longer bond is less sensitive. No, it is more sensitive."
+IEIFS-1946 | COVERED | "Bond P. It is long, and it pays little."
+IEIFS-1947 | COVERED | "The one with five years. The shorter time wins here against the larger coupon."
+IEIFS-1948 | COVERED | "A bond with a small coupon makes you wait for the end. It is nervous."
+IEIFS-1949 | COVERED | "So when the Reserve Bank lowers its rate to help the economy, what do the prices of old bonds do?"
+IEIFS-1950 | COVERED | "Eighty divided by nine hundred and fifty. Eight point four two per cent."
+IEIFS-1951 | COVERED | "You have the first already. Price and interest go in opposite directions."
+IEIFS-1952 | COVERED | "A long one with a low coupon, or with none."
+IEIFS-1025 | COVERED | "It is from SEBI, under the Merchant Bankers Regulations of nineteen ninety-two."
+IEIFS-1026 | COVERED | "It has no last day. It is valid until SEBI suspends or cancels it."
+IEIFS-1028 | COVERED | "First of all, manage issues. A first public issue, a rights issue, a placement with institutions."
+IEIFS-1029 | COVERED | "Before she underwrites, she looks at three things. Can the project work? Is the place right? And what do the rules of the government say?"
+IEIFS-1030 | COVERED | "First of all, manage issues. A first public issue, a rights issue, a placement with institutions."
+IEIFS-1031 | COVERED | "What if she also does work that SEBI does not regulate? Then it must be in a separate unit, with its own people and books."
+IEIFS-2039 | PART | "It has no last day. It is valid until SEBI suspends or cancels it." | Category I label and minimum total net worth (Rs 50 crore / old Rs 5 crore) not stated
+IEIFS-2040 | PART | "In an issue of four hundred crore, five per cent is twenty crore. So the smaller one counted, twenty-five lakh." | Category I vs Category III eligibility not mentioned
+IEIFS-2041 | COVERED | "Personal loan, buy-back, underwriting. Which one does a merchant bank not do?"
+IEIFS-2042 | COVERED | "Do merchant banks mainly help with equity or with loans?"
+IEIFS-2043 | COVERED | "The lead manager had to underwrite at least five per cent, or twenty-five lakh, whichever was less."
+IEIFS-2045 | COVERED | "The old rule said, he is needed if the debenture runs longer than eighteen months."
+IEIFS-2046 | COVERED | "And twice a year she sends SEBI her unaudited half-yearly financial results, even before the auditor has checked them."
+TOTAL 28
