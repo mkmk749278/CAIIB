@@ -1,6 +1,6 @@
 # D21 · "Signals for Kenya" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 10 of 10 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 7 / 7 / 8 / 8 and 9 / 8 / 9 / 9 and 7 / 8 / 8 / 8 (clarity, flow, exam, keep watching)
 - Syllabus: D9.9 to D9.13 (forfaiting: meaning, process, cost, benefits, comparison with factoring).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026".
 - Story: signal works near Itarsi: Mythili, Anusuya, Deshraj; Asif and Ms Shrivas (owner of the signal works). Case: Munneru Commercial Bank, Vijayawada: Suresh, Lalitha.

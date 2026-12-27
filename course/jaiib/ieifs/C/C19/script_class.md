@@ -122,7 +122,7 @@ N027 · Older question papers have seventy-four as the answer. If a hundred is t
 
 > 1 C: "Old answer: 74%"
 
-N028 · Middlemen like insurance brokers and corporate agents got this earlier: for these insurance intermediaries, one hundred per cent foreign ownership has been allowed since twenty nineteen under the automatic route, without prior government approval.
+N028 · Middlemen like insurance brokers, surveyors and corporate agents got this earlier: for these insurance intermediaries, one hundred per cent foreign ownership has been allowed since twenty nineteen under the automatic route, without prior government approval.
 
 > 1 C: "INTERMEDIARIES (brokers, surveyors): 100%, AUTOMATIC ROUTE, since 2019"
 

@@ -1,6 +1,6 @@
 # D17 · "Rice that nobody had harvested" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 20 of 20 past questions · last two fresh listeners 7.5 / 7.5 / 9 / 9 and 9 / 9 / 9 / 9 and 8 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D8.1 to D8.8 (derivatives: meaning, evolution, size, underlyings, OTC and exchange, participants, functions, types).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026".
 - Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya; customers Badri (wheat), Halke, Nisar. Case: Goutami River Bank, Kakinada: Srinivas, Hema.
