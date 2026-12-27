@@ -1,0 +1,150 @@
+<title>D04 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D04 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/rbwm/D/D04/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Why at all? + What did it bring? + How much does it swing? + Somebody who does it for you + Three sorts of people + Tekkali, Gomukhi Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N083)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N083", "text": "Lokesh, the cashier of Bhadra Bank, has a share. Just one. It hangs in a frame above his bed, and he bought it with his first salary, for a thousand rupees. Today he has brought it along to show it to Mr Hegde. Hold it up to the light, and you can see the watermark. Last time you were asked, what is the difference between a lender and an owner? A lender gets his interest, whether the company does well or badly. An owner is promised nothing, but he shares in the profit. Lokesh is an owner. A very small one. Why do people invest at all? They give up some spending today, to have more later. So what is not an aim of investing? Spending more today. Past exams have actually asked this. The basic aim is the highest return for the lowest risk. Before you buy anything, look at four things. The return, the risk, the safety, and the liquidity, that is, how quickly you can turn it into money. In real life, you also think about time and tax, though for the exam only those four count as the basic elements. In past papers, two words were put among these four to confuse you. One is hedging, which means protecting yourself against a loss, a tool and not an element. The other is taxability. Neither of them is one of the four. And never believe anybody who promises the highest return together with full safety. You cannot have both. Return, risk, liquidity, hedging. Which one is not an element of an investment? Hedging. Investments come in two groups. Real assets are things that you can touch, like land and gold. Financial assets are claims, like shares, bonds and deposits. And somebody who buys in the morning and sells at noon is not investing. That is speculation. What return did Lokesh get from his share? He paid a thousand rupees. Today the price is one thousand one hundred and twenty. And he received forty rupees as a dividend. Take the gain in price, add the dividend, and divide by the price that he paid. What is his return, in per cent? Sixteen per cent. That was Lokesh's own return. Now, how much is the whole company worth? Multiply the market price of one share by the total number of shares, that is called market capitalisation. Do not use the face value, the amount printed on the share. A company has ten lakh shares, and the market price is two hundred and fifty rupees. What is its market capitalisation? Twenty-five crore. Now to the risk. Two people both earned ten per cent a year on average. One had nine, ten and eleven. The other had minus thirty, ten and plus fifty. The more the returns move up and down, the higher the risk. We measure this total risk by the standard deviation. Let us calculate one. In four years a share earned eight, twelve, sixteen and four per cent. The average is ten. The distances from ten are two, two, six and six. We square each one so plus and minus do not cancel out. That gives four, four, thirty-six and thirty-six, together eighty. Eighty divided by four years is twenty. And the square root of twenty is about four and a half. So the standard deviation is about four and a half per cent. On your exam calculator, just type twenty and press the square root key to get it. This total risk has two parts. The first is systematic risk, which hits all companies. A war, or a rise in interest rates. You cannot avoid it by diversification, and it is measured by beta, which shows how strongly a share moves with the market. The second is unsystematic risk, which hits only one company. Its factory burns down, for example. This risk you can reduce, if you own shares of many companies. The head of a company is arrested, and its share falls by half. Is this systematic, or unsystematic risk? Unsystematic risk. It hits only this company. And was the return worth the risk? The Sharpe ratio tells you. Take the return, minus the risk-free rate, what a safe government bond pays, and divide it by the standard deviation. If you divide by beta instead, measuring return against systematic risk alone, you get the Treynor ratio. A fund earned fourteen per cent, and the risk-free rate is six. The standard deviation is ten. What is the Sharpe ratio? Zero point eight. At the next desk, Vanajakshi has listened to all this. She says, I do not want to do such sums every evening. Then a professional can handle it for her, and that is investment management. It has five steps. First, he writes down her goals and how much risk she can take. This document is called the investment policy statement. Second, he decides the asset allocation, meaning how much goes into shares, bonds, or deposits. Third, he analyses and selects the shares and bonds. Fourth, he builds the portfolio. And fifth, he monitors it, and rebalances when needed. In the third step there are two ways to choose. Top-down starts with the economy of the country, then the industry, then the company. Bottom-up starts with a good company. There are also two styles. An active manager tries to beat the market. A passive manager only copies an index, and that costs less. A manager says, first I look for good companies, and nothing else interests me. Is that top-down, or bottom-up? Bottom-up. And who are his clients? Individuals like Vanajakshi, but also institutions like pension funds and insurance companies. So if an exam option says only institutions or only individuals, mark it wrong. Now, how much does an investment manager charge? Usually one to two per cent a year of the money he manages. How does he know what suits which client? He puts each investor into one of three groups. A conservative investor does not want to lose money. He gets mostly bonds and deposits. A moderate investor takes a mix of safe bonds and growth shares. And an aggressive investor can wait for many years, and can live with big losses for a while on the way. He gets mostly shares. Vanajakshi is sixty-one, and above all she wants to sleep well. To which of the three groups does she belong? She is a conservative investor. Now some practice. In Tekkali, a salt merchant has four questions for Sampath of Gomukhi Commercial Bank. He bought a share for five hundred rupees, and sold it for five hundred and forty. He also got ten rupees of dividend. What is his return, in per cent? Ten per cent. RBI raises interest rates, and all shares fall. Would diversification have protected him? No. That is systematic risk. Somebody promises him twenty per cent, without any risk. Can that be true? No. A high return always comes with risk. And Mrs Tellis, the manager, calculates the market capitalisation with the face value of ten rupees. What should she use instead? The market price of the share. Now for five questions of the kind that come in the paper. One. What is the basic aim of investing? The highest return for the lowest risk. Two. How do you calculate market capitalisation? Market price, multiplied by the number of shares. Three. What measures the total risk of an investment? The standard deviation. Four. Is higher spending today an aim of investing? No. Five. Which style only copies an index, active or passive? The passive one. Lokesh wraps his framed share up again. Before we finish, let us check three things from memory. One. Which risk can you reduce by diversification? Unsystematic risk. Two. In the Treynor ratio, what do we divide by? By beta. And the last one. What does an investment manager write down first? The goals and the risk of his client, in the investment policy statement. And would you sell it, asks Mr Hegde. Lokesh shakes his head. Then everybody would see the nail in the wall. But how did this share come into the world? Who helped the company to sell its shares for the first time? He carries it home on his bicycle, under his shirt."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

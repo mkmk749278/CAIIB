@@ -1,6 +1,6 @@
 # D10 · "Shares without paper" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Depository and participant, demat and remat, minor, no minimum balance, pledge; factoring with and without recourse, TReDS again; leasing, government business, pension fund and gold schemes, intermediaries; whole plan of D10
+- Status: **c1.2 LOCKED (27 Dec 2026)** · 18 of 18 past questions of its syllabus points (shared points read in the sister classes too) · last two fresh listeners 9 / 8 / 9 / 9 and 8 / 8 / 9 / 8 (clarity, flow, exam, keep watching)
 - Syllabus: D4.6 to D4.9 (depository services; portfolio services by banks; factoring; other para-banking).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager), Lokesh (cashier); Purushottam, Sudeep (tin boxes, Girija's brother). Case: Errupalem Commercial Bank, Wyra: Navya, Mr Lewis.
@@ -112,11 +112,11 @@ N024 · No. The account must be in the son's name alone, and the father operates
 
 ## Managing portfolios
 
-N025 · Now somebody has many shares, and no time to look after them. He wants the bank to do it for him. That is portfolio management. The bank itself may not do it, only a group company, with the approval of RBI.
+N025 · Now somebody has many shares, and no time to look after them. He wants the bank to do it for him. That is portfolio management. The bank itself may not do it directly, only a separate company in its group, with the approval of RBI.
 
 > 1 C: "PORTFOLIO MANAGEMENT: only a GROUP company, with RBI approval"
 
-N026 · Three small rules often come up in the exam. First, the money must be taken for at least one year.
+N026 · Three small rules often come up in the exam. First, the client's money must be taken for at least one year.
 
 > 1 C: "Money for at least 1 YEAR"
 
@@ -162,7 +162,7 @@ N036 · And in limited recourse, the two share it as they have agreed.
 
 > 1 C: "LIMITED RECOURSE: in between"
 
-N037 · A past exam question listed factoring with collateral security as one of the options. There is no such type.
+N037 · Watch out for a trick here. A past exam question listed factoring with collateral security as one of the options, and there is no such type.
 
 > 1 C: "NOT a type: "with collateral security" (asked)"
 
@@ -200,7 +200,7 @@ N045 · One last point on factoring: a bank can also invest in a factoring compa
 
 ## Other things beside
 
-N046 · Shares, bills, and there is more to come. But what is the main work of our bank? It takes money from savers and gives it to borrowers, so it stands in the middle. Mutual funds and insurers do the same. All of them are called financial intermediaries.
+N046 · So the bank helps with shares and with bills, and there is more to come. But first a step back. What is the main work of our bank? It takes money from savers and gives it to borrowers, so it stands in the middle. Mutual funds and insurers do the same. All of them are called financial intermediaries.
 
 > 1 C: "FINANCIAL INTERMEDIARIES: banks, NBFCs, mutual funds, insurers, pension funds"
 
@@ -220,7 +220,7 @@ N050 · But a bank can also do more than stand in the middle. The extra services
 
 > 1 M: "PARA-BANKING: 1 leasing · 2 work for the Government · 3 pension fund · 4 gold" · H: Other para-banking s
 
-N051 · So first the machine. In leasing, the bank buys it, and a company uses it and pays for the use. For the bank, that counts as a loan.
+N051 · So first the machine. In leasing, the bank buys the machine, and a company uses it and pays rent for it. For the bank, that counts as a loan.
 
 > 1 C: "EQUIPMENT LEASING, hire purchase: treated as LOANS"
 
@@ -236,11 +236,11 @@ N054 · The bank must send its claim for this commission to RBI within sixty day
 
 > 1 C: "Claim within 60 DAYS after the quarter (old: 90)"
 
-N055 · If it has claimed too much, it pays penal interest, two per cent above RBI's Bank Rate.
+N055 · If it has claimed too much, it pays penal interest, two per cent above the Bank Rate, that is RBI's own lending rate.
 
 > 1 C: "Wrong claim: BANK RATE + 2 %"
 
-N056 · The third is the pension. A bank may run a pension fund, but only through a subsidiary, a company of its own. And the bank must pass three tests. Its net worth, its own money, is at least five hundred crore. For insurance it was a thousand, remember. It has made a profit for three years. And its net bad loans are at most three per cent.
+N056 · The third is a pension fund, and this is not the pension the bank pays out for the Government. A bank may run one, but only through a subsidiary, a company of its own. And the bank must pass three tests. The first is its own money, the net worth. It must be at least five hundred crore. For insurance it was a thousand. The second is a profit for three years. And the third is net bad loans of at most three per cent.
 
 > 1 C: "PENSION FUND through a subsidiary: net worth Rs 500 CRORE · net NPA at most 3 %"
 
@@ -316,13 +316,13 @@ N073 · Yes, as the sole holder, and the guardian operates it.
 
 > 1 C: "Yes: sole holder, guardian operates"
 
-N074 · Four. In factoring without recourse, who bears the loss if the buyer does not pay?
+N074 · Four. The bank buys a machine and leases it to a company. What does that count as for the bank?
 
-> 1 C: "4. Without recourse: loss?" · H: 5 s
+> 1 C: "4. Leasing counts as?" · H: 5 s
 
-N075 · The factor.
+N075 · As a loan.
 
-> 1 C: "Factor"
+> 1 C: "LOAN"
 
 N076 · Five. A bank wants to run a pension fund through a subsidiary. How much net worth does it need?
 

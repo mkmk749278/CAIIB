@@ -1,0 +1,150 @@
+<title>B11b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B11b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/rbwm/B/B11b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + The month of a card + Two amounts on one bill + From the day of the shoes + The sum that comes in the paper + Cash from the wall + Too late + Natham, Sirumalai Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N096)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N096", "text": "Vasanthi has put her bill on the desk of Bhadra Bank, and she has turned it over, with the numbers down. Next to it is the bill of her flatmate Deepika, and it lies open. Let us begin with the brave one. Both of them have spent a lot. Deepika has paid the full bill, and Vasanthi only a part. You went home from our last class with a question, what does the rest cost her, and from which day on? From an earlier day than she believes. A card has its own month. With both of them it ends on the tenth. On that day the bill is made. It is called the billing date. Then the bank gives them time to pay. Here, twenty days, until the thirtieth. The due date. RBI wants the customer to have at least two weeks after the bill, before any interest begins. Now see how clever Deepika is. She buys a mixer on the eleventh of June. When does it come onto a bill? Only on the tenth of July. And she pays on the thirtieth of July. So she has had almost fifty days for nothing. This is the interest-free period. Vasanthi bought on the ninth of June. One day before the bill. How many days does she have until the thirtieth of June? Twenty-one. So the interest-free period usually runs from twenty to fifty days, depending on the day you buy. And if the tenth does not suit somebody, because his salary comes on the first? Then the bank must let him move the billing date, at least once. A man wants the longest possible time without interest. Billing date is the fifth. Should he buy on the fourth or on the sixth? On the sixth. Then it only comes onto the next bill. On the bill are two numbers. A large one and a small one. The large one is all that she owes. Whoever pays this by the due date, pays no interest at all. The small one is the minimum amount due. Usually five per cent of the bill. But with a small bill, five per cent would be too little. So there is a floor, often two hundred and fifty rupees. The higher of the two. Vasanthi's bill is forty thousand. What is the smallest amount that she must pay? Two thousand. And Lokesh, our cashier, has a bill of three thousand. Five per cent of it would be a hundred and fifty. What must he pay at least? Two hundred and fifty. The higher one. In a question they add the limit of the card, two lakh. Do not touch it. The minimum is taken from the bill. And what does the minimum do for her? She is not in default. But the interest on the rest begins to run. On each bill there must be a warning, if you only pay the minimum, it will take years. And the minimum must at least cover the interest. Otherwise the debt would grow although she pays. Someone pays only the minimum amount each month. He believes that it costs him nothing. What is wrong? Interest runs on all the rest. Vasanthi says, all right, I pay interest from the thirtieth on. No, says Rahmath from the loan desk, softly. From the day of the shoes. If you do not pay everything by the due date, the free days are gone. All of them, also those behind you. Interest, or the finance charge, is counted from the day of the purchase. And the new things that she buys now have no free days either, until all has been paid. But only on what is still open. The part that she has paid is taken off. How high is this interest, what the bill calls the finance charge? Three per cent a month. That sounds small. Multiply it by twelve. How much is it for a year? Thirty-six per cent a year. More than any other loan in this bank. And if each month's interest is added, and earns interest itself, it becomes even more. Almost forty-three. The first one is the simple yearly rate, and the second is the effective rate. By today's rule of RBI, the APR must show even more, the rate with all fees. A bank takes three and a half per cent a month. What is that as a simple yearly rate? Forty-two per cent. Now slowly, with a pencil. Interest for some days is the amount, times the yearly rate, times the days, by three hundred and sixty-five. Take thirty-six thousand five hundred rupees, at thirty-six per cent. For a whole year, that is thirteen thousand one hundred and forty. How much for one day? Thirty-six rupees. Every day. Now the story. Somebody bought for this amount on the ninth of June. Bill on the tenth, due on the thirtieth. He paid all of it on the fourth of July. Four days too late. For how many days does he pay interest? Not four. Twenty-five. From the ninth of June to the fourth of July. And at thirty-six rupees a day? Nine hundred rupees. For four days of forgetting. Now the twin of this question. Same card. He buys on the eighteenth of July, and pays everything on the eighteenth of August. How much interest? None. The bill comes on the tenth of August, and the due date is the thirtieth. He was in time. So before you calculate, look for the due date. One more, a short one. A bill of twenty thousand, a minimum of one thousand is paid. How much is left? Nineteen thousand. And three per cent on it for the next month? Five hundred and seventy. So on the next bill there are nineteen thousand five hundred and seventy. In some old answers, the interest is taken on the full twenty thousand. RBI says, only on what is still unpaid. On Vasanthi's bill there is another line. Two thousand rupees in cash, from the machine, with the credit card. That was the most expensive thing she could do. For cash, there are no free days. Not one. The interest begins on the same day. And there is a fee on top. It depends on how much, and for how long. Not on how often. Two sisters draw four thousand each for ten days. One goes once, the other goes four times for a thousand, on the same day. Who pays more interest? Both the same. And if she pays nothing at all? She gets a three-day grace period when nothing can happen. After more than three days, the bank may take a late fee, and report her to the credit bureau. The fee is calculated on what is still open after the due date, not on the whole bill. She had a bill of forty thousand, paid thirty-five, and forgot five. On which amount may the late fee be taken? On five thousand. A bill has been unpaid for twenty days. Which two things may the bank do now? Take a late fee, and report it to the bureau. Now some practice. Two more bills, one open, one closed. In Natham, Prabha explains card bills for Sirumalai Commercial Bank. A baker owes sixty thousand. The minimum is five per cent. How much is it? Three thousand. He pays just that. From which day does the interest on the rest run? From the day when he bought the things. At thirty-six per cent, how much is it for ten days on the seventy-three thousand of another customer? For one day, it would be seventy-two rupees. Seven hundred and twenty. Mr Joshua, the manager, says, tell him that cash with the card is free until the due date. Is that right? No. Interest from the first day. Five from the paper. One. How long is the interest-free period, usually? Twenty to fifty days. Two. If you do not pay in full by the due date, what is lost? The interest-free period. Three. After how many days may a card be reported as overdue? After more than three. Four. How is the finance charge calculated, once a month or for each day? For each day, on the balance. Five. A purchase of five hundred rupees, floor two hundred and fifty. What is the minimum amount due? Two hundred and fifty. Both bills lie open now, so let us check three things from memory. One. Two per cent a month. How much is it in a year, simply? Twenty-four. Two. At least how many times must the bank let you change your billing date? Once. And the last one. On what is the minimum amount calculated, on the bill or on the limit? On the bill. Vasanthi pays everything, from her savings. Then she draws a small shoe on the calendar in the kitchen, at the thirtieth. Deepika draws a mixer beside it. By post comes a new card for Vasanthi's father. He never asked for it. And there is a bill of five hundred rupees with it. What must the bank do? Rahmath looks at Vasanthi's feet. Good shoes, she says. They were a little more expensive than you thought."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

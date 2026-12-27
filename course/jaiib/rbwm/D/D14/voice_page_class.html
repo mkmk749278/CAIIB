@@ -1,0 +1,150 @@
+<title>D14 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D14 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/rbwm/D/D14/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Why always the same? + The formula + Let us do it + What does it all cost? + From the instalment to the loan + If the rate changes + Karempudi, Naguleru Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N087)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N087", "text": "Twenty-five thousand three hundred and thirty-five. Purushottam has written this number on his palm with a ballpoint pen, so that he does not forget it. A hundred and twenty times, says Rahmath of Bhadra Bank. He looks at his other hand. Good day, he has just begun to calculate. His loan is twenty lakh, at nine per cent, for ten years. How much of the first instalment is interest? That was the question at the end of our last class. The rate is nine per cent a year. How much is that for one month? Zero point seven five per cent. And zero point seven five per cent of twenty lakh is fifteen thousand rupees. So of his twenty-five thousand three hundred and thirty-five rupees, fifteen thousand is only interest. He swallows. There would be another way. He could pay back the same part of the loan every month, plus the interest. But then the first months would be the most expensive. So the bank calculates one amount that stays the same every month. This is the equated monthly instalment, the EMI. In the beginning, most of it is interest. Towards the end, most of it is principal. The instalment is twenty-five thousand three hundred and thirty-five, and fifteen thousand of it is interest. How much of the principal does he pay back in the first month? Ten thousand three hundred and thirty-five. So now he owes nineteen lakh eighty-nine thousand six hundred and sixty-five. In the second month, will the interest be higher or lower than fifteen thousand? Lower. It is fourteen thousand nine hundred and twenty-two, because he owes a little less. If you write this down month by month, you get a table of the whole repayment. It is called the amortisation table. And how does the bank find the instalment? With a formula that has been asked sixty-two times. We need three things. P is the loan amount. The letter r is the interest rate for one month. And n is the number of months. And we need one helper, F. That is one plus r, multiplied n times. The paper usually gives you this number. Now the formula. P, multiplied by r, multiplied by F, and all that divided by F minus one. There are two traps. First, the rate must be for one month. Twelve per cent a year is one per cent a month, so r is zero point zero one. Second, n must be in months, so ten years is a hundred and twenty months. A loan runs for two years, at six per cent a year. What are r and n? The rate r is zero point zero zero five, and n is twenty-four. Let us calculate one together. The loan is one lakh rupees, at twelve per cent, for one year. The paper gives us F, one point one two six eight. First the upper part. One lakh, multiplied by zero point zero one, multiplied by F. That is about one thousand one hundred and twenty-seven. Then the lower part. F minus one, that is zero point one two six eight. Now divide the upper part by the lower part. What is the instalment? Eight thousand eight hundred and eighty-five rupees. If you need time, pause the video at such sums. On your calculator, do the lower part first, and store it in the memory. Then do the upper part, and divide it by the memory. Another loan has the same rate and the same time, but it is ten lakh rupees. You do not have to start again. What is the instalment, roughly? Ten times as much, about eighty-eight thousand eight hundred and fifty rupees. And for a loan of one lakh twenty thousand, with the same rate and time, what is the instalment? Ten thousand six hundred and sixty-two. Now a car loan. Seven lakh fifty thousand rupees, at nine per cent, for five years. F is one point five six five seven. The monthly rate is zero point zero zero seven five. What is the instalment? Fifteen thousand five hundred and sixty-nine. And how much interest will Purushottam pay in all these years? This is easy. Add up all the instalments, and subtract the loan. Twenty-five thousand three hundred and thirty-five, multiplied by a hundred and twenty, is about thirty lakh forty thousand. The loan was twenty lakh. So how much interest does he pay in total? About ten lakh forty thousand. That is half as much as the loan itself. A case from the paper. A man asked for thirty lakh, but the bank sanctioned only twenty-five lakh. The rate is twelve per cent, and he pays for two hundred and forty months. Which loan amount do we use for the instalment, thirty lakh or twenty-five lakh? Twenty-five lakh, the sanctioned amount. The instalment is about twenty-seven thousand five hundred and thirty rupees. Multiply it by two hundred and forty, and subtract the loan. How much interest does he pay in twenty years? About forty-one lakh rupees. That is far more than the loan. And after five years of paying, he still owes almost twenty-three lakh, because the first instalments are mostly interest. Sometimes the exam turns the question around: a woman knows how much she can pay every month, and asks how large a loan she can get. Then we flip the formula around: take the instalment, multiply by F minus one, and divide by r times F. She can pay eight thousand one hundred and seven rupees a month, for fifty months. The rate is one per cent a month, and F is one point six four four six. How large can her loan be? About three lakh seventeen thousand seven hundred rupees. If the interest rate rises, and she pays the same instalment, can she borrow more or less? Less. That same reverse formula also tells us how much somebody still owes, because the remaining loan is what the leftover instalments pay off; we simply take n as the number of months left. Now suppose Purushottam has a floating rate, which means the bank may change the rate up or down during the loan. What happens if it rises? Then he has a choice. A higher instalment, a longer time, or a bit of both. For the new instalment we use the same formula again. But P is now what he still owes, r is the new rate, and n is only the months that are left. But the time cannot be stretched so far that the instalment does not even cover the interest. Then the debt would grow, and that is not allowed. Now look at one more stage in a home loan: while the house is still being built, the bank pays out only part of the loan. So he pays only the interest on that part. This is called pre-E-M-I interest. Eight lakh of his loan has been paid out at nine per cent a year. How much interest does he pay for one month? Six thousand rupees. When he pays only this pre-E-M-I interest, does his debt become smaller? No. He has not paid back any principal. Now some practice. In Karempudi, Sushma of Naguleru Commercial Bank has a loan for a shoemaker. It is one lakh rupees, at ten per cent, for one year. His instalment is eight thousand seven hundred and ninety-two rupees. How much of the first instalment is interest? Eight hundred and thirty-three rupees. And how much of the first instalment is principal? Seven thousand nine hundred and fifty-nine. He pays twelve such instalments. How much interest does he pay in the whole year? Five thousand five hundred and four. Finally, the branch manager, Mr D'Costa Rao, puts ten per cent into the formula for r. What is wrong with that? That is the rate for a year. He must use the rate for one month. Five questions from past papers now. One. What does n stand for in the EMI formula? The number of months. Two. Which part of the instalment becomes smaller every month, the interest or the principal? The interest. Three. While the house is under construction, what does the borrower pay? Pre-E-M-I interest, on the amount that has been paid out. Four. How do you calculate the total interest on a loan? The instalment, multiplied by the number of months, minus the loan. Five. If the loan runs longer, does the instalment become higher or lower? Lower. But the total interest becomes higher. The ink is still on his palm. Before we finish, let us check three things from memory. One. The rate is twelve per cent a year. What is r in the formula? Zero point zero one. Two. When a floating rate rises, which three choices does the borrower have? A higher instalment, a longer time, or both. And the last one. What is the EMI formula? P multiplied by r multiplied by F, divided by F minus one. In ten years, says Purushottam, I shall be seventy-seven, and then the balcony is mine. He washes only the other hand. But is the flat worth the price that he pays? How does a valuer find that out? On the soap there is a blue stripe now."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

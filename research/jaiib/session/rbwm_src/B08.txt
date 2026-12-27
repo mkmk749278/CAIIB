@@ -14,14 +14,14 @@ The same three numbers hang on the wall of the bank. Shobha points at them and a
 A house worth forty lakh. We never give the whole price. A part must come from them. || Never the full price
 Our part, in per cent of the value, is the loan to value ratio, L-T-V. Their part is the margin. || LOAN TO VALUE (LTV) = loan ÷ value × 100 · MARGIN = the customer's own part
 If the loan is up to thirty lakh, we may give ninety per cent. So their margin is at least ten. || Loan up to Rs 30 LAKH: LTV up to 90 % → margin 10 %
-Above thirty and up to seventy-five lakh, eighty per cent. Margin twenty. || Above Rs 30 up to 75 LAKH: 80 % → margin 20 %
+Above thirty and up to seventy-five lakh, we may give eighty per cent, so the margin is twenty. || Above Rs 30 up to 75 LAKH: 80 % → margin 20 %
 And above seventy-five lakh, seventy-five per cent, margin twenty-five. The exam has asked that step twelve times. || Above Rs 75 LAKH: 75 % → margin 25 % (asked 12 times)
 Now Basavanna's house, forty lakh. Ninety per cent of it would be thirty-six lakh. But that is more than thirty lakh, so the first step is closed to him, and he comes under the second one. How much can he get at the most? || 80 % of Rs 40 lakh = ? || 12
 Thirty-two lakh. And eight lakh from him. Shobha takes her hand from the price. || Loan 32 · margin 8 (lakh)
 Now the other way round. Someone wants twelve lakh for a house of sixteen lakh. What is the loan to value ratio? || 12 ÷ 16 % = ? || 14
 Seventy-five per cent. || LTV = 75 %
 A flat costs one crore, and the buyer wants the largest loan he can get. What is it, and how much must the buyer bring? || Flat Rs 1 crore → loan? margin? || 14
-Seventy-five lakh from the bank, and twenty-five lakh from him. || 75 lakh + 25 lakh
+Seventy-five lakh from the bank, and twenty-five lakh from him. Eighty per cent would already cross seventy-five lakh, so he falls into the last step. || 75 lakh + 25 lakh
 ## What counts as the price?
 With a house, there are costs on top. The stamp duty, the registration, the lawyer. Basavanna would like to have these in the loan too. || STAMP DUTY · REGISTRATION · documents
 No, says Rahmath. They do not belong to the value. If we have to sell the house one day, nobody pays us for the stamp. || NOT part of the value for the LTV
@@ -51,7 +51,7 @@ A loan of ten lakh, and it is seventy per cent of the value. What is its risk we
 Thirty-five per cent. So it only counts like three and a half lakh. These are called risk weighted assets. || RISK WEIGHTED ASSETS = 10 × 35 % = Rs 3.5 lakh
 And a loan of twenty lakh, at eighty-eight per cent of the value. How large are the risk weighted assets? || Rs 20 lakh, LTV 88 % → RWA? || 14
 Fifty per cent of twenty, ten lakh. || 20 × 50 % = Rs 10 lakh
-So the risk weight tells us how much capital the bank needs. But what is this risk? That the man may not pay us back. This is called credit risk, and it can also hit a good loan one day. So for every good loan, the bank takes a little out of its profit and keeps it aside. This is the provision for standard assets. || STANDARD ASSET PROVISION: a little for every good loan
+So the risk weight tells us how much capital the bank needs. But what is this risk? That the man may not pay us back. This is called credit risk, and it can also hit a good loan one day. So on top of the capital, for every good loan, the bank takes a little out of its profit and keeps it aside. This is the provision for standard assets. || STANDARD ASSET PROVISION: a little for every good loan
 For a home loan it is a quarter of one per cent. || HOME LOAN of a person: 0.25 %
 For a builder it is more, because he builds to sell. If he builds flats, three quarters of a per cent. The exam calls this commercial real estate, residential housing. If he builds shops and offices, one per cent. That is plain commercial real estate. || Builder of homes (CRE-RH): 0.75 % · COMMERCIAL REAL ESTATE: 1 %
 From April twenty twenty-seven, banks calculate such provisions in a new way. For this exam, these numbers are right. || From 1 April 2027: new method (issued, coming)
@@ -63,14 +63,14 @@ Credit risk. || Credit risk
 Poornima, our manager, looks at the drawing with the eleven windows. This loan also helps us with our target, she says. Every bank must give a fixed share of its loans to certain needs of the country, farming, small business, small houses. That share is called the priority sector. || PRIORITY SECTOR target
 So small home loans count for the target. How small, that depends on the town, and there are three sizes. || Home loans count, up to a limit by size of town
 In a big city, with fifty lakh people or more, the loan may be up to fifty lakh, and the house may cost up to sixty-three lakh. || Town of 50 LAKH people and more: loan up to Rs 50 LAKH, house up to Rs 63 LAKH
-In a middle one, with ten to fifty lakh people, the loan may be up to forty-five lakh, and the house up to fifty-seven lakh. || 10 to 50 lakh people: Rs 45 LAKH / Rs 57 LAKH
+In a middle-sized city, with ten to fifty lakh people, the loan may be up to forty-five lakh, and the house up to fifty-seven lakh. || 10 to 50 lakh people: Rs 45 LAKH / Rs 57 LAKH
 And in a smaller town, the loan may be up to thirty-five lakh, and the house up to forty-four lakh. || Below 10 lakh people: Rs 35 LAKH / Rs 44 LAKH
 Davanagere has less than ten lakh people. The loan is thirty-two lakh, the house costs forty. Does it count? || Loan 32 · house 40 · town below 10 lakh people → priority sector? || 9
 Yes. Both are within the limits. || Yes: ≤ 35 and ≤ 44
-One exception. A home loan to our own staff does not count for the target. || Loans to the bank's own employees ✗
+But remember one exception. A home loan to our own staff does not count for the priority sector target. || Loans to the bank's own employees ✗
 ## Nedumangad, Karamana Commercial Bank
 Now some practice. Another drawing, with fewer windows. In Nedumangad, Lekha calculates for Karamana Commercial Bank. || Case: Karamana Commercial Bank, Nedumangad · Lekha
-A house costs sixty lakh. Under the middle slab, how large can the loan be? || Q1. 80 % of Rs 60 lakh = ? || 13
+A house costs sixty lakh. Under the middle L-T-V slab, how large can the loan be? || Q1. 80 % of Rs 60 lakh = ? || 13
 Forty-eight lakh. || Rs 48 lakh
 The buyer wants the stamp duty of four lakh in the loan as well. What does she say? || Q2. Stamp duty of Rs 4 lakh → ? || 6
 No. The house costs more than ten lakh, so it is not part of the value. || Excluded

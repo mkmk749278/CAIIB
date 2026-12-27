@@ -1,0 +1,150 @@
+<title>B02b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B02b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/rbwm/B/B02b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Is it really new? + Seven steps + And after the launch? + If you leave out a step + Why is it so hard? + The mini chief + The paper with the signature of the board + Taliparamba, Valapattanam Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N091)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N091", "text": "Chethan is standing in front of the mirror in the staff room of Bhadra Bank and talking to himself. In ten minutes he must speak with head office. Come in and be his audience. You have invented a product too, haven't you? And whom would you ask first if it is any good? His idea is called First Salary. An account for people who have just got their first job, with a small loan for a suit and a scooter. On the screen appears Mr Iyengar. At head office, he looks after all the savings products. Good morning, he says. Tell me, whom have you asked? Nobody has asked for it, says Chethan, that is what is new. Mr Iyengar smiles. New is a big word. There are four kinds of it. The first is something that never existed in the world before. The first ATM was like that. Very rare. The second. Others have it, but we do not. If our bank sold gold bonds for the first time, it would be a new line for us. The third. We already have such things, and add one more. A savings account for one more group of people. And the fourth. An old product with a new coat. A better rate, a new name, another target. Chethan is quiet for a moment. Our bank has nine savings accounts already. So which kind is his? The third, an addition to an existing line. And why do we need new ones at all? Because people live differently, because a phone can do more each year, and because RBI changes a rule. And because the bank opposite does not sleep. And our old products die. From the idea to the counter, there are seven steps. This has been asked fourteen times, mostly for the order. Let us go down the road with First Salary. Step one is idea generation, getting the idea itself. It can come from a customer, a clerk, or a rival, and we collect as many as we can. Mr Iyengar has two hundred of them in a drawer. Step two, he throws most of them away. Too expensive, not allowed, or nobody wants it. That is screening, like a sieve. First Salary stays in the sieve. Step three is concept development and testing: we describe the idea on one page and show it to thirty young people to ask if they would take it. Step four is marketing strategy and business analysis, we work out who will buy it, how we will reach them, what it will cost, and what it will earn. Up to here, nothing has been built. We have only talked and counted, and that is cheap. Step five is product development: we actually build it, the I-T team makes the screens, the lawyers draft the forms, and the risk department signs off. Step six is test marketing: we try it out in three branches only for two months, so if something breaks, it breaks small. And step seven, the whole country. Posters, training for the staff, all branches. That is commercialisation. Now you. A bank has asked customers about an idea and was satisfied with the answers. What is the next step, before the computer people begin to work? The marketing strategy and the business analysis. First count, then build. And if it runs in three branches on trial, what comes after that? Commercialisation. One short sentence for the order. Find it, sieve it, describe it, count it, build it, try it, sell it. Are we finished then, asks Chethan? No, then the real work begins. After some months we do a post-launch review and look back. We look at how many have taken it, if we earn on it, if they repay, and what they complain about. And then we improve the rate or the features. Three months after the launch, one in five of the small suit loans is overdue. Which review would show us this? The post-launch review. Once, says Mr Iyengar, we were in a hurry. We had an investment product, and we asked nobody. Four crore for development. Then we counted the buyers. Eleven. One of them was my mother. What kind of risk was that? No borrower failed, so it was not credit risk. No price in the market fell, so it was not market risk. No machine broke down either, so it was not operational risk. We simply made a wrong decision about our business. That is business risk. A bank starts a card for students without any research, and loses a crore, because no student wants it. Another bank loses a crore, because students do not pay their card bills. Which is business risk, and which is credit risk? The first is business risk, the second is credit risk. Chethan asks, can we protect the name, so that nobody copies it? Mr Iyengar shakes his head. A machine can get a patent. A bank product usually cannot. In a few weeks the others have it too. So the lead of the first one is short. And there are other hurdles on the road: old bank software that resists anything new, strict rules, high costs, and the bank capital that every loan requires. Some hurdles lie inside our own bank. Every department works on its own, without talking to the others. The staff at the counter do not know the new product. The customers do not either. And there is a danger with a strange name. Suppose First Salary only takes customers away from our own Youth Account. Then we have eaten ourselves. That is cannibalisation. A bank brings out a new deposit. Ten thousand customers take it. And nine thousand of them have closed their old deposit in the same bank. What has happened here? Cannibalisation. And what do you do all day, asks Chethan, when no one invents anything? He is curious now. It is a good question. I am the product manager, says Mr Iyengar. For my savings accounts, I am like a small managing director. I look after the price, the features, the place in the market. If anything is wrong, my phone rings. Everything from the birth of a product to its end. That is product management, and its first duty is to develop the product. What decides the price? What the money costs us, what risk we take, what the others charge. And one more thing. The savers bring us money for one year, and the home loan runs for twenty. The bank must fit the two together. That is called asset liability management, ALM. It is a key driver of the price. And sometimes I must also be cruel. We had nine savings accounts. No clerk could explain the difference. Now we have four. That is called pruning, as with a tree. Who decides on the price of the home loan, on its features, and on the day when it is taken off the shelf: the branch manager, or the product manager? The product manager. Before you go, says Mr Iyengar, read this. It is thin, but nothing goes past it. The product policy. The board of the bank has approved it. It tells us how products are designed, priced, sold, checked, and taken away. This policy lays down who a product is suitable for, how much risk we can bear, and that all charges must be open. And why? So that nobody sells a twenty year policy to a man of eighty. That is mis-selling. A committee must also say yes to each new product, the new product approval committee. For the concept of this policy, the textbook counts three things. Where the product stands in the market, that is positioning. How it is made, manufacturing. And the development of new ones. Marketing is not one of them. That was a question. Who approves the product policy: RBI, the product manager, or the board of the bank? The board. Now some practice. A new idea, a new town. In Taliparamba, Sreeja has an idea for Valapattanam Commercial Bank, a loan for solar roofs. She has written it on one page and shown it to forty house owners. Which step was that? Concept development and testing. Mr Koshy, her chief, is thrilled. Start in all four hundred branches on Monday, he says. Which two steps does he want to jump over, after the counting? The product development, and the test in a few branches. It works in the end. But most of the customers had asked for the bank's own home improvement loan before, and now they take the cheaper solar loan. What is that called? Cannibalisation. And after six weeks the bank next door has the same loan. Could Sreeja have taken a patent on it? Usually not. Let us take five questions of the kind that comes in the paper. One. Which step comes right after idea generation? Idea screening. Two. What is the primary duty of product management? Product development. Three. Which risk is it if a product fails for want of market research? Business risk. Four. Positioning, manufacturing, marketing, new product development. Which one is not in the concept of the product policy? Product marketing. Five. What is a key driver of the price of bank products, asset liability management or the colour of the brochure? Asset liability management. The screen is dark again, so let us check three things from memory. One. Tell me the seven steps with the short sentence. Find, and then? Find, sieve, describe, count, build, try, sell. Two. In which of these steps does the bank work with a few branches only? In test marketing. And the last one. What do we call taking old variants off the shelf? Pruning. In the evening an email comes from Mr Iyengar. Idea two hundred and one, it says, is in the drawer. Chethan prints it out and shows it to Rahmath. She says, that is a drawer, not a counter. But she is smiling. For the way home, a walk through your own purse or phone. How many products of a bank do you have? Which of them bring the bank a deposit, which are a loan, and which bring only a fee? Chethan combs his hair once more in front of the mirror. For the next idea, he says."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

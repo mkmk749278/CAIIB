@@ -1,6 +1,6 @@
 # B08 · "A roof over eleven people" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Home loans: loan to value with sums, stamp duty, risk weight, provision, priority sector, how large a loan the income can carry; part of the plan of B08
+- Status: **c1.2 LOCKED (27 Dec 2026)** · 17 of 17 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B5.1 (home loans).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Basavanna and Shobha (want to buy a house). Case: Karamana Commercial Bank, Nedumangad: Lekha, Mr Philip.
@@ -36,7 +36,7 @@ N006 · If the loan is up to thirty lakh, we may give ninety per cent. So their 
 
 > 1 C: "Loan up to Rs 30 LAKH: LTV up to 90 % → margin 10 %"
 
-N007 · Above thirty and up to seventy-five lakh, eighty per cent. Margin twenty.
+N007 · Above thirty and up to seventy-five lakh, we may give eighty per cent, so the margin is twenty.
 
 > 1 C: "Above Rs 30 up to 75 LAKH: 80 % → margin 20 %"
 
@@ -64,7 +64,7 @@ N013 · A flat costs one crore, and the buyer wants the largest loan he can get.
 
 > 1 C: "Flat Rs 1 crore → loan? margin?" · H: 14 s
 
-N014 · Seventy-five lakh from the bank, and twenty-five lakh from him.
+N014 · Seventy-five lakh from the bank, and twenty-five lakh from him. Eighty per cent would already cross seventy-five lakh, so he falls into the last step.
 
 > 1 C: "75 lakh + 25 lakh"
 
@@ -178,7 +178,7 @@ N040 · Fifty per cent of twenty, ten lakh.
 
 > 1 C: "20 × 50 % = Rs 10 lakh"
 
-N041 · So the risk weight tells us how much capital the bank needs. But what is this risk? That the man may not pay us back. This is called credit risk, and it can also hit a good loan one day. So for every good loan, the bank takes a little out of its profit and keeps it aside. This is the provision for standard assets.
+N041 · So the risk weight tells us how much capital the bank needs. But what is this risk? That the man may not pay us back. This is called credit risk, and it can also hit a good loan one day. So on top of the capital, for every good loan, the bank takes a little out of its profit and keeps it aside. This is the provision for standard assets.
 
 > 1 C: "STANDARD ASSET PROVISION: a little for every good loan"
 
@@ -224,7 +224,7 @@ N051 · In a big city, with fifty lakh people or more, the loan may be up to fif
 
 > 1 C: "Town of 50 LAKH people and more: loan up to Rs 50 LAKH, house up to Rs 63 LAKH"
 
-N052 · In a middle one, with ten to fifty lakh people, the loan may be up to forty-five lakh, and the house up to fifty-seven lakh.
+N052 · In a middle-sized city, with ten to fifty lakh people, the loan may be up to forty-five lakh, and the house up to fifty-seven lakh.
 
 > 1 C: "10 to 50 lakh people: Rs 45 LAKH / Rs 57 LAKH"
 
@@ -240,7 +240,7 @@ N055 · Yes. Both are within the limits.
 
 > 1 C: "Yes: ≤ 35 and ≤ 44"
 
-N056 · One exception. A home loan to our own staff does not count for the target.
+N056 · But remember one exception. A home loan to our own staff does not count for the priority sector target.
 
 > 1 C: "Loans to the bank's own employees ✗"
 
@@ -250,7 +250,7 @@ N057 · Now some practice. Another drawing, with fewer windows. In Nedumangad, L
 
 > 1 C: "Case: Karamana Commercial Bank, Nedumangad · Lekha"
 
-N058 · A house costs sixty lakh. Under the middle slab, how large can the loan be?
+N058 · A house costs sixty lakh. Under the middle L-T-V slab, how large can the loan be?
 
 > 1 C: "Q1. 80 % of Rs 60 lakh = ?" · H: 13 s
 

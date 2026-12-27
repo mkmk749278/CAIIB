@@ -1,0 +1,150 @@
+<title>B03c Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B03c voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/rbwm/B/B03c/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + The steel box + All, nothing, or between? + When nobody comes any more + Other services for a fee + Things that others have made + Honest selling + Manjeri, Kadalundi Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N085)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N085", "text": "Two old sisters are at the door of Bhadra Bank before it opens, and one of them has a small key on a red ribbon around her neck. Let us go down to the strong room with them. Mind your head. Gangamma and Saroja want to rent a locker. But first they ask what you had to think about. If thieves break it open, what do we get? Chethan, our sales officer, begins, all of it. Rahmath, who has the other key, begins, nothing. Both are wrong. A locker is a space that we rent out. What is in it, we do not know, and we do not want to know. We sign an agreement, with a stamp, and the sisters take home a signed copy. May we ask them for a fixed deposit, as security? Yes, but not more than three years' rent, plus the cost of breaking the lock. From somebody who already has a locker, or whose account runs well, we may not demand even that. Each time somebody opens the locker, a message goes to the phone before the end of the day. If Saroja reads it and was not here, she will call at once. The CCTV camera at the door keeps its recordings for at least a hundred and eighty days. And if the branch moves to another street, we tell the customers two months before, and we also put a notice in two newspapers. Gangamma has had a savings account with us for nineteen years, without a single problem. Chethan asks her for a fixed deposit of one lakh, or no locker. May he? No. Now the answer. If there is a fire, or a theft, or a robbery, or if the building falls down, the bank must pay. The bank must also pay if one of its own employees commits fraud. But not the value of the gold, because nobody knows it. It is a hundred times the yearly rent. The sisters pay three thousand a year. How much would they get after a theft? Three lakh rupees. And if there is an earthquake, or a flood, or lightning? Then the bank does not pay, provided it had taken good care of the room. It also does not pay if the customer himself left the box open. A river comes over its banks and fills the strong room. A week later, a clerk steals a chain from another locker. For which of the two does the bank pay? For the clerk. The flood is an act of nature. In the corner is a locker with dust on it. No rent for a long time. When may we break it open? If the rent has not been paid for three years in a row. And only after letters, messages, and a notice in two newspapers. Saroja asks something harder. We are two. We will write, open only together, with both signatures. What if I die? Whom did you name as your nominee, asks Rahmath? A nominee is the person who may receive it after a death. My son, she says. Then your sister and your son open it, both together. Not the son alone. That is what most people mark, and it is wrong. And if there is no nominee? Then the sister, together with your heirs. And how long may the bank take after a death? Fifteen days, from the day all papers are there. After that, each day costs us five thousand rupees. Three brothers have a locker, and all must sign. One dies. His wife is the nominee. Who may open it now? The two brothers and the wife, together. The sisters have their key, and we go up again to the counter. For the locker they pay us a fee. We do many other things for people that also bring us a fee, and not interest. We send money, by NEFT, RTGS or UPI. We pay your electricity bill. We open a Demat account, where shares are kept as entries in a computer. And we work for the government. We collect taxes, and we run its savings schemes, the public provident fund and the one for girls, Sukanya Samriddhi. Another everyday fee-based service is cash withdrawal at a shop's card machine, you can even get cash from the grocer. He puts your debit card into his machine and gives you the notes. At most two thousand rupees at a time, and ten thousand a month. It is the same in a city and in a village. He may take a charge for it, one per cent at the most. Now sort three things. A locker, a guarantee, where the bank only promises to pay for a customer, and an overdraft, where he takes out more than he has in his account. Which of them brings us interest? The overdraft. The other two bring a fee. A fee also comes from products that are not ours at all, insurance and mutual funds. Another company makes them, and we only sell them. Chethan likes these best, because there is a prize for selling. Poornima, our manager, has seen that look on his face. Before you sell one of them, she says, listen to me. Such business beside the real banking is called para-banking. Selling insurance through a bank is bancassurance. Managing somebody's investments is portfolio management. And keeping shares in the computer, those are depository services. A current account and a mortgage loan are not para-banking. They are banking itself. Poornima has two sets of rules for him. The first is about what the bank itself may do. Some things a bank may not do in its own house at all. It cannot be an insurance company, a mutual fund, or a stock broker. If it wants to do that, it must set up a separate company for it. Why? If the insurance loses money, the savers' deposits must not be touched. But we may sell what others have made. We are only the agent. We take a fee, and we bear no risk. That is agency business. There is something even lighter. We only give the customer a name and a brochure, and he goes there himself. That is a referral. And for insurance, referral is not allowed. We must be a proper agent there. A bank wants to put up a brochure of an insurance company and get money for each customer who goes there by himself. It has no agency. Is this allowed? No. For insurance there is no referral business. The second set is about how Chethan sells, and it has three rules. First, you may offer, you may never force. Saying no insurance, no loan is strictly forbidden. The customer decides freely. The second. With a mutual fund, never say, it will certainly grow. The risk is the customer's alone, and the bank guarantees nothing. The third. The insurance company sends you a watch because you have sold so much. Send it back. And what suits whom? A pure term insurance, that only pays on death, suits almost everybody. For all other policies, you must check first whether they suit the customer. At the end of the year, the bank has to disclose in its annual report how much it earned from these sales. For insurance it must show two years, the current year and the previous year. An officer says to a borrower, your home loan is sanctioned, and the policy for it is already in the envelope, you only have to sign. What is wrong? He was not asked. Buying insurance must be voluntary. Now some practice. The next strong room is in Manjeri. There Shihab carries the bank's key, at Kadalundi Commercial Bank. A fire breaks out in the strong room. A customer paid two thousand five hundred a year, and he had gold worth nine lakh in it. How much must the bank pay at the most? Two lakh fifty thousand. A hundred times the rent. A widow has all papers together on the first of June. The bank opens the locker for her on the twentieth. For how many days must it pay? For four days. Until the sixteenth it was in time. Mrs Kurien, the manager, wants the bank itself to run a mutual fund, in the room next to the cash. What does the rule say? Not in the bank itself. Only through a separate company. And an insurance company offers Shihab a trip to Goa for thirty policies. May he go? No. No incentive from the insurer, not even as a gift. Let us take five questions of the kind that comes in the paper. One. A joint locker, both must sign, there is a nominee. One of the two dies. Who gets access? The survivor and the nominee, together. Two. Bancassurance, mortgage loan, depository services. Which one is not para-banking? The mortgage loan. Three. For how many days must the CCTV recordings of the locker room be kept? At least a hundred and eighty. Four. How much cash can you draw at a shop in one go? Two thousand rupees. Five. In agency business, does the bank bear the risk of the product, or not? Not the bank. It only gets a fee. The strong room is locked. Before we finish, let us check three things from memory. One. After how many years without rent may a locker be broken open? Three years in a row. Two. An insurance company may not give money or gifts to one group. Which group is it? The staff of the bank. And the last one. An earthquake destroys the lockers. What does the bank pay? Nothing. Upstairs Saroja takes the ribbon off and hangs the key around her sister's neck. You go down first tomorrow, she says. The stairs are steep. For next time, a question about you. If a bank wants to know tomorrow whether you are a good borrower, whom can it ask? And what would they say about you? Chethan writes a polite letter to an insurance company. A watch is lying beside it, still in its box."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

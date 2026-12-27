@@ -1,0 +1,150 @@
+<title>D11b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D11b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/rbwm/D/D11b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Two halves + Two people + While it is being built + For the first house + If he rents it out + Sankhavaram, Talperu Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N077)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N077", "text": "Karthik is sitting on Rahmath's desk in Bhadra Bank, leaning against a stapler. That is, his face is, on a video call. In Canada it is half past eleven at night, and he is wearing a woollen cap. Say hello to him. He can see you, but only your chin. If two people take a loan together, who saves how much tax? We closed our last class with this question. Each of them saves tax separately. But remember, all of this is only for the old tax regime. Look at one instalment. A part of it is interest, and the other part pays back the principal. For tax, each part has a section of its own. First, the interest part. There is an old Income Tax Act and a new one, and the papers still ask the old numbers. So learn the old one first. For interest it is section twenty-four B. In the new Act it is section twenty-two. For the house you live in yourself, you can deduct up to two lakh rupees of interest a year. Now the principal. It belongs to section eighty C, now one hundred and twenty-three, together with your other savings, up to one and a half lakh. Stamp duty and registration charges also go into eighty C. This year Purushottam pays two lakh forty thousand of interest, and one lakh ten thousand of principal. How much of each can he deduct? Two lakh of the interest, and the full one lakh ten thousand of the principal. In the old Act, which section is for the interest on a home loan? Twenty-four B. And with two people? If both have taken the loan, and both own the house, each of them can deduct two lakh of interest and one and a half lakh of principal. But each one only for his own share, and for what he really pays. And if somebody only signs the loan, but does not own the house? Then he can deduct nothing. A husband and wife own a house, half each. The interest is five lakh a year, and they share it equally. How much can both of them deduct together? Four lakh. Each of them pays two and a half, and can deduct two. A father signs the loan as a co-borrower, so that his daughter gets it. The flat belongs only to her. How much can the father deduct? Nothing. He is not an owner. What about a house that is not finished yet? As long as it is under construction, you cannot deduct the interest. You add this interest up. When the house is complete, you deduct it in five equal parts, over five years. But together with the interest of the year itself, it can never be more than two lakh a year. Before the house was complete, a family had paid three lakh of interest. How much of it can they deduct in each of the five years? Sixty thousand rupees. And what if the builder is slow? To keep the full two lakh, the house must be complete within five years, counted from the end of the financial year of the loan. A loan of August twenty twenty-six counts from March twenty twenty-seven. If it is not, the limit of two lakh falls to only thirty thousand a year. There is one more case with that same thirty-thousand limit: if you take a loan only for repairs, the interest limit is also thirty thousand a year. A man takes a loan to repair his roof, and he pays two lakh ten thousand of interest. How much can he deduct? Thirty thousand. In the past there were two extra deductions for people who bought their first house. New loans do not get them any more, but the exam still asks about them. The first was section eighty double E, now section one hundred and thirty. It gave an extra fifty thousand rupees of interest. It was only for loans from the financial year twenty sixteen to seventeen. The loan could be at most thirty-five lakh, and the house at most fifty lakh. And the buyer could not own any other house on that day. The second was section eighty double E A, now one hundred and thirty-one. It gave an extra one and a half lakh of interest. It was for loans from April twenty nineteen to March twenty twenty-two, and for a house of up to forty-five lakh. So somebody who takes a loan today gets neither of the two. Was section eighty double E for the interest, or for the principal? For the interest. So far the owner lived in his house. If he rents it out, the calculation is different. We start with the rent. We subtract the municipal tax. From the rest we subtract thirty per cent for repairs, and no receipts are needed. And then we subtract all the interest. Here there is no limit of two lakh. Let us calculate one. The rent is four lakh, and the municipal tax is twenty thousand. Three lakh eighty thousand remain. How much is thirty per cent of three lakh eighty thousand? One lakh fourteen thousand. So two lakh sixty-six thousand remain. Now we subtract the interest, and say it is four lakh. That is more than what remains. So on paper there is a loss of one lakh thirty-four thousand. You can set off this loss against your other income, like your salary, by up to two lakh a year, and carry any leftover loss forward to reduce tax in future years, for up to eight years. Even if the owner is a non-resident who rents out a flat in India, these same deductions apply. All of this is only for residential houses, the ones people live in. Three loans. One is for a flat to live in, one is for repairs, and one is for a shop. Which of them gets no home loan deduction? The shop. Commercial property gets none of it. Now some practice. In Sankhavaram, Bhargavi of Talperu Commercial Bank helps families with their home loan tax. All of them are in the old regime. Two sisters took a loan together, and both own the house. The interest is three lakh sixty thousand, and each pays half. How much can they deduct together? All of it. Each of them pays one lakh eighty thousand, and that is below two lakh. A house was complete only after seven years. The interest this year is two lakh. How much of it can be deducted? Only thirty thousand rupees. A young woman takes her first home loan in twenty twenty-six. Does she get the extra fifty thousand under eighty double E? No. That was only for loans of twenty sixteen to seventeen. And Mr Machado, the manager, says, the extra fifty thousand for first-time buyers was in section twenty-four. Is that right? No. It was in section eighty double E. And now five short ones, as they come in the exam. One. For the house in which you live, how much interest can you deduct in a year at most? Two lakh. Two. In which section of the old Act is the principal of a home loan deducted? Eighty C. Three. How much extra interest did section eighty double E allow? Fifty thousand. Four. The interest from the time of construction is deducted later. In how many equal parts? In five. Five. To save tax with a joint home loan, you must be a borrower, and what else? An owner of the house. In Canada it is midnight now. Before we finish, let us check three things from memory. One. If a house is not complete within five years, what does the limit of two lakh become? Thirty thousand. Two. When a house is rented out, what percentage can be deducted for repairs without receipts? Thirty per cent. And the last one. For section eighty double E, what was the highest loan, and the highest price of the house? A loan of thirty-five lakh, and a house of fifty lakh. So we both save tax, says Karthik from the phone. Then the balcony is mine. No, says Purushottam. Now the loan is approved. What must Purushottam hand over to the bank as security for it? Rahmath puts Karthik gently face up. He has fallen asleep."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

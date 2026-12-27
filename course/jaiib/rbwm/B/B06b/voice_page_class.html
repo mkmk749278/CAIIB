@@ -1,0 +1,150 @@
+<title>B06b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B06b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/rbwm/B/B06b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + The child at the counter + On her eighteenth birthday + Venkatesh does not need a witness + Akkavva puts her thumb + Mallesh signs in his own way + One more box in the form + Konni, Achankovil Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N079)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N079", "text": "A girl with two plaits is sitting on the high chair at Bhadra Bank, and her feet do not reach the floor. She says, I would like to speak with the manager. Please do not laugh, she is serious. This is Roopa, eleven years old. She has won three thousand rupees in a drawing competition. Her mother cleans houses, and has just got her first account here. Can a child of eleven have an account that she runs by herself? That was the question at the end of our last class. Yes, she can. And this has been asked again and again, so we take it slowly. Anybody below eighteen is a minor. Small children cannot do anything alone in a bank. For them, a guardian opens the account and runs it. The guardian is usually the father. But the mother can do it as well, even if the father is alive. And from ten years on, a child may do it alone. Roopa is eleven. So she can open it and run it herself. How much may be in it, and how much she may draw, the bank decides. It looks at the risk. RBI brought in this rule in July twenty twenty-five. May she have a debit card, or a cheque book, or the app? If the bank finds it suitable, yes. But one thing never. Her account may never go below zero, whether she runs it or her mother. A boy of eight, and a girl of twelve. Which of them can come alone, and for whom must the mother come? The girl can come alone. For the boy, the mother comes. And of these four, deposit, withdrawal, overdraft, and internet banking, which is never possible for a minor? The overdraft. One day Roopa will be eighteen. Then the account changes. We ask her for a new signature, a new photograph, and fresh instructions on how she wants to run it. If her mother ran the account until then, she must stop now. And Roopa confirms the balance. Rahmath says, I have photographs of customers at the age of nine. With beards they look different. A mother has run the account for her son. Yesterday he turned eighteen. May she still draw money today with her signature? No. From now on he does it himself. At eleven the music teacher comes in, Venkatesh. He is blind. He would like a cheque book and the app. Chethan has the form ready, and he has already called for a witness. Why a witness, asks Venkatesh? Good question. A blind man is not a man who cannot read. He has read more books than all of us, with his fingers. So he gets everything: a cheque book, including third-party cheques, plus the ATM, the app, the locker, loans, and cards. Refusing would be discrimination. The Chief Commissioner for Persons with Disabilities ordered it, and RBI made it a rule for all banks. He needs no witness from outside. Only when he draws cash, a second person from the bank stands beside, so that everybody can be sure. And at a talking ATM, a voice guides him, and he feels the Braille keys. There is also a dedicated counter for him so he does not have to wait in line. A clerk says, for blind customers we have only the savings account, and cheques only for drawing cash themselves. How much of that is right? Nothing. All services, and also third-party cheques. Behind him stands Akkavva. She sees very well, but she never went to school. She puts her thumb print instead of a signature. We need her photograph, and she comes herself when she draws cash. Does she get a cheque book like Venkatesh? Usually not, because anybody could fill in a cheque that she cannot read. The bank decides this by its own policy. If she takes a loan, somebody must explain the paper to her. And there must be a witness who does not belong to our bank. Why not one of us? Because if there is a quarrel later, he would be on our side. Venkatesh and Akkavva both take a small loan. For whom is an outside witness necessary? For Akkavva. Shortly after twelve a man comes in, and Chethan does not know where to look. He has lost both his hands in the mill. Look at my face, says Mallesh, and give me the form. He puts it on the floor, takes off his sandal, and dips his big toe into the ink. That is a valid signature. Any mark counts, if his body has touched the paper. The Supreme Court has explained it like that, long ago. Two independent witnesses must know him and confirm it. One of them must be an officer of the bank. It is the same with old and sick people who cannot sign any more. And if somebody can come neither with hand nor foot? Then the bank sends somebody to the bedside. The rule is the same. An old man in hospital can only put his thumb. Two nurses who know him will sign as witnesses. Is that enough? No. One of the two must be an officer of the bank. In the afternoon Chethan looks for a pen. In front of him stands Kaveri, in a green sari, and the form has two boxes, man and woman. Neither is right for me, she says. Rahmath brings the new form. It has three. The Supreme Court has recognised the third gender, and RBI says, all forms must show it. Not only in the form for an account, but in every form where the bank asks for it. May a bank leave the third box out, if nobody in the town has asked for it? No. It must be there. Now some practice. Another high chair, in the forest town of Konni. There Bindu works for Achankovil Commercial Bank. A boy of ten wants to run his account alone, and also wants a debit card. What may Bindu do? Both, if her bank's policy allows the card. Because of a school trip he wants to draw two hundred more than he has. What does she say? No. A minor's account may not be overdrawn. Mr Rajan, the manager, wants a witness each time a blind lawyer opens the app at the counter. What is wrong? He needs none. Being blind does not mean being unable to read. A wood worker without hands signs with a pen in his mouth. Is this valid? Yes. He is in contact with the paper through the pen. Two witnesses confirm it. Five from the paper. One. From which age on may a minor run an account alone? From ten. Two. A minor's account, and an overdraft. Is it allowed with the guardian's consent? No, never. Three. May third-party cheques be given to a blind customer? Yes. Four. A loan to somebody who cannot read. May the bank's own clerk be the witness? No. Five. A customer has lost both hands. With what can he sign? With his toe, or any other mark. The high chair is empty, so let us check three things from memory. One. What does a bank need when a child turns eighteen? A new signature, a new photograph, and new instructions. Two. Can the mother be the guardian if the father is alive? Yes. And the last one. How many witnesses are needed for a toe print? Two. Roopa has got her passbook. She has drawn a small elephant on the cover. The manager says, that is actually not allowed. And then she asks if she could have one too. Now the older question is due, the account that has been sleeping for eleven years. Where is that money? Next time we wake it up. In the evening, there is ink on the floor, and the print of a big toe. Lokesh, our cashier, does not wipe it off."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

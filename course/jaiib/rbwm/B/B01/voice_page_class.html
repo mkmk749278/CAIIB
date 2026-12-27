@@ -1,0 +1,150 @@
+<title>B01 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B01 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/rbwm/B/B01/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + The ladder + What if something happens? + The house is full of people + Everybody should see it + What is it all for? + Five rungs, once more + Sullia, Payaswini Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N086)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N086", "text": "On the desk of Rahmath at Bhadra Bank in Davanagere lies one customer file, as thick as a brick. It belongs to a man who once sold bus tickets. Untie the string with me, please. You thought about the last thing that you bought. Did you need it, or did you want it? Chethan, our young sales officer, says, a phone. And then he is not so sure. The old one still worked. In this file, says Rahmath, there are forty years of needs and wants. And no two of them are alike. An American, Abraham Maslow, thought about this question. What do people want, and in which order? He found an order that is quite simple. A hungry man does not dream of a medal. First comes food, then safety, and much later the medal. So he drew a pyramid with five levels. When one level is more or less satisfied, the next one wakes up. Now watch how the file climbs this pyramid. The first page is from nineteen eighty-six. Ranganath is twenty-one, and he has a room, a job on the bus, and nothing else. Food, water, sleep, a roof. What the body needs. That is the lowest level, the physiological needs. And what did he need from the bank? A simple savings account, so that his wages were in a safe place, and he could pay the rent. The textbook puts two more things here. A small personal accident cover, because he lived from the work of his hands. And a housing loan, because a roof is a basic need. Which of these belongs to the lowest level: a luxury car, a core savings account, or a pension plan? The core savings account. Page two is from nineteen ninety. He has a daughter. For the first time he asks, what if something happens to me? That is the second level, safety and security. No longer, do I eat today, but, will we be all right next year? Rahmath reads aloud. Recurring deposit, a hundred rupees a month. That means, he put in the same amount every month. Life insurance, the kind that pays money back at the end. It is called an endowment policy. And later, when he began to pay income tax, a deposit that saves tax. Tax planning belongs to safety too. It has been asked again and again, because people put it somewhere at the top. Lockers and health insurance are also mostly counted here. A company gives its workers health insurance and a pension for later. Which level of need does it serve? Safety and security. The workers no longer have to be afraid of illness and old age. In nineteen ninety-six the file gets fat. He has bought a bus on credit, his brothers live with him, his sister marries. Now he wants to belong, to a family, to friends, to a street. That is the third level, the social needs. The other name is belonging. What does the bank sell to a man who wants to live like the others around him? Loans. A television, a car, a wedding. The home loan is here once more, the house for the whole family. You saw the housing loan at the bottom as well. The table of the textbook has it in both places. His sister-in-law is a doctor, and took a loan to open her clinic. A loan for professional development, that is this level too. Then things that you give to the family, a small gold coin. And health policies for the whole family. Here the books are not of one mind. This table puts them under social needs, others under safety. Look at the options before you decide. And mutual funds, including investing a small fixed sum every month through a systematic investment plan, or SIP. A young woman moves to a new city, joins a club and takes a car loan, so that she can go on trips with her friends. Which level? Social needs, belonging. Two thousand and eight. Four buses. His shirt is ironed, and at weddings he gets a chair in the front row. Now he wants to be respected. That is the fourth level, esteem. The words for it are prestige, status and recognition. What do we find in the file? A second house. A loan to make the first one more beautiful. The names are home improvement loan and home decor loan. A premium credit card, black and heavy, for the lounge at the airport. And a luxury car, the one that everybody turns around for. A special term deposit, at a rate that is not on the board. And now something that nobody expects here. Term insurance. It pays only if he dies, and otherwise not a rupee comes back. Chethan says, that is safety, clearly. I would think so too. But the table of the textbook has it under esteem, and the questions follow the table. So keep the two policies apart. The one that pays money back, endowment, is safety. The pure cover, term insurance, is esteem. A bank clerk has a good salary and a permanent post. But nobody ever notices his work, and he longs for a promotion. Which level is he on? Esteem. The lower three are satisfied. And which of these is on that level: a home decor loan, a recurring deposit, or an ordinary personal loan? The home decor loan. The last page is from this year. Ranganath is sixty-one, and his son drives the buses now. He sat here for an hour, says Rahmath, and he did not ask once about interest. He wants to open a library in the village where he was born. He wants to do what is really in him. This is the top of the pyramid, self-actualisation. The banks put the products of the later years here. Pension plans, and what we call retirement solutions. The senior citizens' term deposit, and the loan for pensioners. And for the rich, planning who gets what later, estate planning, and a trust for a good cause. Mind the two deposits. The special term deposit is on level four, the senior citizens' term deposit on level five. A retired teacher puts money into a pension plan, because she wants to teach poor children for free. Is this safety, or self-actualisation? Self-actualisation. She is not afraid of the future. She has a dream. Rahmath ties up the file. The five levels from the bottom up. Physiological, safety, social, esteem, self-actualisation. In exam options you will often see distractor terms that do not belong, such as urgent needs or intellectual needs, neither is among Maslow's five. Chethan has a question. So must I climb this pyramid with every customer, step by step? No, says Poornima, our manager. You must listen first to see which level he is on today. If you offer a black card to a man who is afraid for his job, he will not listen to you. A mother of two says, if my husband falls ill, we cannot pay for anything. Would you offer her a home decor loan, or a health policy? The health policy. She speaks of safety. Now some practice. Another file, another life. In Sullia, Mary sits opposite a thirty-year-old engineer, for Payaswini Commercial Bank. He has just moved here, and needs an account for rent and groceries. Which level is that? Physiological needs. Then he asks for a recurring deposit, in case his company closes. And this? Safety. Mr Rai, her manager, puts this man's tax-saving deposit under self-actualisation. What should he have written? Safety. Tax planning belongs there. Next year he becomes head of his team, and wants to beautify his flat with a loan, so that his guests are impressed. Which level? Esteem. And one day he may start his own school for robots, his old dream. Which level would that be? Self-actualisation. Five from the paper. One. Which need is at the base of the pyramid? The physiological needs. Two. Social, esteem, intellectual, safety. Which of them is not one of Maslow's needs? Intellectual. Three. Under which need does the textbook put term insurance? Under esteem. Four. Loans for the professional development of doctors and lawyers. Which need? Social. Five. Senior citizens' term deposit. Esteem, or self-actualisation? Self-actualisation. The string is tied, so let us check three things from memory. One. Which three words describe esteem? Prestige, status, recognition. Two. The policy that pays money back at the end, what is it called, and which level is it on? Endowment, and it is safety. And the last one. Which level comes directly after safety? Social needs. At noon Ranganath himself comes in. He wants a loan of two lakh for bookshelves. Rahmath asks, for how many books? He thinks, and then he says, for the first one. And for you, a small task. Think of the last time you were angry in a shop or in an office. What exactly made you angry? Was it the thing itself, or the way they treated you? Chethan puts his new phone into the drawer. Until lunch, he says."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

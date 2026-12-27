@@ -1,0 +1,150 @@
+<title>C02c Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C02c voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/rbwm/C/C02c/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + White + What it can do + Brown + The box in the shop + A strange sticker + Who may have one? + Gonikoppal, Barapole Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N077)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N077", "text": "In Zubeida's village there is a cash machine between the flour mill and the temple, painted orange. No bank has its name on it. A goat is lying in its shade, and Chethan of Bhadra Bank climbs over it with care. You had better wait until it gets up. Whose machine is this? That was the question you took home from our last class. It does not belong to a bank. It belongs to a company that is not a bank, but has permission from RBI. Such a machine is called a white label ATM. White, because it is not painted in the colours of any bank. A non-bank company sets it up, owns it, and operates it. All three. This has been asked nineteen times. One exam option says, it is owned by a non-bank company and run by a bank. That is wrong. Why does RBI allow this? Because banks like to put their machines where there are many already, in the cities. Nobody thought of the flour mill. So there is a rule for where the company must put its machines. For every one in a big city, two in a small town, and three in a village. A company sets up a hundred machines in cities. How many must it set up in villages, at least? Three hundred. And the company must be financially strong, it must maintain a net worth of at least a hundred crore rupees at all times. The first one was called Indicash. It opened in June twenty thirteen, in a small place near Thane, and belonged to a Tata group company. For Zubeida, it works just like another bank's ATM. Her visits count among her free monthly transactions. The company may not charge her anything itself. It earns its income from advertisements and from the interchange fee, a small per-transaction fee that her bank pays it. She can take money out, with a card or without one. She can also put money in, and pay her bills. There is only one thing it cannot sell: mobile recharge vouchers. And if her money is debited but no cash comes out, the usual failed-transaction rule holds: her bank must reverse it within five days, or pay her a hundred rupees a day in compensation. An old man at the flour mill asks, may this company charge me ten rupees directly? No, it may not. If a bank ties up with the company, the bank's name may appear there too, but the company's name must be bigger. And there is a brown label ATM, too. This one looks almost like a bank's own machine. The name of the bank is on it, but the machine belongs to somebody else. The service provider buys the machine and looks after it. The sponsor bank brings the cash and the network. So the bank gets a machine without having to buy one. In short, white label means the machine carries the non-bank company's name. Brown label means it carries the bank's name, though somebody else owns it. A machine bears the name of a bank. The bank fills it with cash, but another company has bought it. Is it white label or brown label? Brown label. Mylarappa has a grocer's shop next to the machine. On his table lies a small card machine, called a point of sale terminal, POS. You pay with it. But you can also get cash there, and many people do not know that. You can get up to two thousand rupees each time, and up to ten thousand in a month. The limit is the same everywhere, in the city and in the village. Older questions have one thousand for the cities, and two thousand for the villages. That was the old rule. Which modes will work? A debit card, a full-K-Y-C prepaid wallet, one where your identity check is complete, and UPI. A credit card is not on this list. And the shop may charge one per cent at the most. Do you have to buy something for it? No. But if you do, the receipt must show the cash separately. Zubeida has already withdrawn two thousand rupees here four times this month. How much more can she get? Two thousand. And what may Mylarappa ask for it, at the most? Twenty rupees, one per cent. On his card machine there is a new sticker, right down in the corner. Mylarappa has not put it there. Do not ignore it. Somebody may have tampered with the machine so that it copies the cards. That is called skimming. He should stop using it, and call the bank at once. And if a payment fails after money is debited? Five days, then a hundred rupees a day. Always the same rule. A waiter finds a thin strip of plastic over the card slot of his machine. What should he do? Stop using it, and tell the bank. Before a merchant gets such a machine, or starts accepting online payments, the bank checks who he is. This is compulsory. It is the same customer check, KYC, as for an account. Why? Because a thief could open a shop which sells nothing, and collect stolen money there. A new lamp shop wants to accept online payments. What must the bank or payment provider do first? It must check who the merchant is, by KYC. Now some practice. In Gonikoppal, Muthamma of Barapole Commercial Bank answers questions at the coffee market. A coffee picker says, there is no bank's name on this machine. Is it a fraud? No. It is a white label ATM. A grocer wants to give a customer three thousand in cash through his card machine. Is that allowed? No. The limit is two thousand each time. Someone wants to draw cash there with his credit card. Is that allowed? No, a credit card is not on the list. And Mr Baptist, the manager, wants ten machines without buying any. What does she suggest? Brown label ATMs. Now let's try five exam-style questions. One. Who owns a white label ATM? A company that is not a bank. Two. In what ratio must they be spread over big cities, small towns and villages? One to two to three. Three. How much cash can you get at a shop, each time and in a month? Two thousand each time, and ten thousand in a month. Four. What was the name of the first white label ATM? Indicash. Five. What must a merchant pass before he gets a card machine? KYC, the customer check. The goat has got up. Before we finish, let us check three things from memory. One. Who brings the cash for a brown label ATM? The sponsor bank. Two. How much net worth must a white label company have? A hundred crore. And the last one. How much may the shop charge for giving cash? One per cent at most. Mylarappa scratches off the sticker. It was from his granddaughter, a small blue fish. He calls the bank all the same. And at night Zubeida gets a message, your account is blocked, press here. She presses. Who bears the loss? Think about it until our next class. The goat now lies in front of the flour mill. There it is even cooler."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

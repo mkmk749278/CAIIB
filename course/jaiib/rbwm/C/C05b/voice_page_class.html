@@ -1,0 +1,150 @@
+<title>C05b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C05b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/rbwm/C/C05b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Four stages + Four pillars + Step by step + The great store + What such a program can do + Why it often fails + What does it bring? + Yelamanchili, Varaha Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N088)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N088", "text": "There are two Rahmaths in the computer. Both live in Davanagere, both were born in May. One has a savings account and the other a locker. Rahmath of Bhadra Bank looks at the screen and says, that is me, twice. Hello, whichever of you that may be. Our last class left you with a question, where does a bank with four million customers begin? It begins here, by finding out who is who. Before we send anybody a birthday card, we must know that there is only one of her. Sowmya from the head office is building our new CRM system. She draws four circles on the board, in a row. These are the four stages. The first stage is identify. Who is this customer, across all our accounts? The second is differentiate. What kind of customer is she, and what does she need? The third is interact. We talk to her, in the branch, on the phone, in the app. And only at the end comes customise. We make an offer that fits her. Identify, differentiate, interact, customise. The order is what the paper asks. What happens if a bank skips the first stage? Then Rahmath gets the same letter twice, for a loan that she does not want. A bank sends tailor-made offers to all its customers, but many of them are in its lists two or three times. Which stage did it skip? The first one, identify. The stages tell us what to do. To carry them out, the system stands on four pillars. The first is strategy, the goal that we want to reach. The second is people. They must be trained, and they must want it. The third is process, the way work flows from a customer's first request to the final resolution. And the fourth is technology. Technology comes last in this list, and that is no accident. A bank buys the best CRM software in the world. But nobody trained the clerks, so they still write on slips of paper. Which pillar is weak here? People. Now, how does Sowmya bring this system into the bank? In seven steps. First she writes down the aims, and whether they are worth the cost. Second, she builds a team from all departments. Third, she cleans the data and designs the processes. Only then, in the fourth step, does she choose the technology. Fifth, she tries it out in a few branches. That is the pilot. Sixth, she rolls it out to all branches, with training. And seventh, she measures the results, and improves the system. One part of the third step is asked by name, the information processes. She studies how customer information flows through the bank today, brings it into the new system, and restructures it. Which one comes first, the pilot in a few branches, or choosing the technology? Choosing the technology. What is the backbone of the whole system? Not the screen. It is the customer database behind it, clean, and with each customer in it only once. A large store of this kind is called a data warehouse. It collects data from all the systems of the bank, and it also keeps the old data. And data mining searches this store for patterns. For example, it finds that customers whose salary suddenly stops leave us after four months. So the bank calls the next one in time, sees whether that helps, and learns from it. This is a continuous learning cycle. The warehouse keeps the data, the mining finds the patterns. A computer discovers that customers who buy a car often take a gold loan a year later. Is that data warehousing, or data mining? Data mining. And what can such a system do for the staff every day? Four things. It sends out offers by itself. That is marketing automation. It helps the sales team plan their daily visits and follow-ups. That is sales force automation. It helps the people on the phone. When you call, your page is already open in front of them. That is contact centre automation. And it can show an offer or a branch near the place where you are, if you allow it. Those are geolocation services. Remember all four, because in an earlier exam question, every single one of them was marked as a valid CRM function. The system also gives small signals, called triggers. A deposit matures on Friday. A salary has doubled. An instalment is late for the first time. You ring up the bank, and the person already knows your name and your last complaint. Which of the four functions is that? Contact centre automation. All that sounds wonderful. But Sowmya has seen three such systems fail. Why did they fail? The most common reason is that the top management did not support it. The second is that everybody treated it as just an I-T department project. The third is that the staff did not accept it. The fourth is dirty data, with wrong and double entries. And the fifth is that nobody asked the customers for their consent. Their data belongs to them. The head of a bank says, let the I-T department do it, and goes to lunch. Which two of these mistakes does he make? No support from the top, and treating it as an I-T project. And if the system works, who gains from it? The bank sells more to the same customers, its costs fall, fewer customers leave, and it sees early who may not pay. It also sees how much profit each customer brings. And the customer gets quicker answers, and does not have to tell her story three times. Why do banks start with CRM in the first place? Because competition is strong, profit margins are thin, bad loans have grown, and banks want to use their staff better. Watch out for one common exam trap: better regulatory compliance, meaning following RBI rules, is not a direct benefit of CRM. Higher fee income, lower costs, regulatory compliance, profit per customer. Which one is not a direct benefit? Regulatory compliance. Now some practice. In Yelamanchili, Akshay of Varaha Commercial Bank has to prepare the new CRM system. He finds Mr Venkata Rao in the lists four times, spelt in four ways. What must he do first? Clean the data, and make one record out of the four. Mrs Menezes, the manager, wants to start in all ninety branches tomorrow. What does he suggest instead? A pilot in a few branches. The system tells him that a customer's deposit matures on Friday. What should he do with this trigger? Call the customer before she takes the money to another bank. And she asks, how can we measure whether the system works? Can you name one measure? How many customers stay with us, for example, or the net promoter score. Let us take five questions of the kind that comes in the paper. One. What are the four stages, in the right order? Identify, differentiate, interact, customise. Two. What is the backbone of CRM? A clean customer database. Three. What is the search for patterns in data called? Data mining. Four. What are the four pillars of CRM? Strategy, people, process, technology. Five. What is the first step when a bank introduces CRM? It sets the aims. One of the two Rahmath records has now been deleted. Before we finish, let us check three things from memory. One. What does the data warehouse do, and what does data mining do? The warehouse keeps the data, and mining finds the patterns. Two. What is the most common reason why CRM fails? No support from the top. And the last one. Which stage comes just before interact? Differentiate. Which one of me did you delete, asks Rahmath. The one with the locker, says Chethan. She goes to look whether her locker is still there. But what if a customer complains, and the bank does not answer at all? Where can he go, and what does it cost him? It is still there. But the key now fits in only one of the two names."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

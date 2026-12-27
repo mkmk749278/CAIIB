@@ -1,0 +1,150 @@
+<title>C05 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C05 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/rbwm/C/C05/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + The notebook + Why keep someone? + Three layers + A path with four stations + What is a customer worth? + Would you recommend us? + Tuni, Tandava Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N080)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N080", "text": "The notebook of Basheer Ahmed the tailor has a page for every customer. Chest, waist, shoulder, left arm a little shorter. Married in March. Does not like brown. Chethan of Bhadra Bank is having his first suit made, and reads his own page upside down. There is another stool, do sit. Last time you were asked, how do you keep a customer for twenty years? Basheer puts his hand on the notebook. With this, he says. A bank has a notebook like this too. Only, it is too big for any table. It is called customer relationship management, CRM. Many people think that CRM is just a software programme. It is not. The software is only the paper of the notebook. CRM is a business strategy. It brings together people, processes, and technology. And its aim? To build long and profitable relationships. The bank wins customers, keeps them, and sells them more of what they need. Earlier the bank saw only accounts. A savings account here, a loan there, and nobody noticed that both belonged to the same person. Now it sees the person, from all sides. This is called the single view, or the three hundred and sixty degree view, of the customer. A clerk has to open five different systems just to see everything that one customer holds with the bank. What is missing in this bank? The single view of the customer. Why does a bank take so much trouble? Basheer says, a new customer costs me a week of talking. An old one costs me a cup of tea. In a bank it is the same. Retaining a customer is much cheaper than acquiring a new one. And a customer who stays long takes more products, and brings his cousin along. There is a second reason. Any other bank can copy our interest rate overnight. But it cannot copy our notebook. Which one costs a bank more, winning a new customer or keeping an old one? Winning a new one. This big notebook has three layers. The first one does the daily work. It sends messages, plans visits, and notes down calls. That is operational CRM. One part of it focuses on campaigns and promotions, for example sending an e-mail to eligible customers with a pre-approved loan. That part is called marketing CRM. The second layer thinks. It searches the data, a process called data mining, and asks who will soon need a loan, and who may leave us. That is analytical CRM. And the third layer shares. The branch, the call centre and the app all see the same information. That is collaborative CRM. Operational works, analytical thinks, collaborative shares. A bank studies what customers do in the app, in the branch and at the ATM, to find out who may need a personal loan. Which of the three layers is that? Analytical CRM. With such a notebook the bank can follow a customer through his whole life with us. This customer life cycle has four stages. The first is acquisition. We win him. The second is growth. He takes a second product, and a third. The third is retention. We keep him. And the fourth is decline. He starts to leave, and we try to win him back. In the growth stage there are two words that the paper likes to mix up. Basheer sells you a suit, and then he offers a shirt that goes with it. A different product. That is cross-selling. Or you ask for the simple cloth, and he offers you the finer one. The same product, only a higher version. That is up-selling. A customer with a simple credit card is offered a gold card. A customer with a savings account is offered life insurance. Which one is cross-selling, and which one is up-selling? The insurance is cross-selling, the gold card is up-selling. How much is such a customer worth? Basheer does not count one suit. He counts two suits a year, for twenty years. In a bank this is called the customer lifetime value. We take the profit that he brings each year, multiply it by the number of years, and subtract what it costs to win him and to serve him. A customer brings a profit of four thousand rupees a year, for twelve years. Winning and serving him costs eight thousand in all. What is his lifetime value? Forty thousand rupees. And how close is a customer to us? There are two measures. The breadth of a relationship is the number of products that he has with us. The depth is how much of his money he keeps with us, and how often he deals with us. Beyond numbers, some parts of a relationship cannot be counted, such as trust and whether we truly listen to the customer. A woman has six products of the bank, but there is little money in each of them. What is large here, the breadth or the depth? The breadth. There is also a way to measure whether customers like us, with just one question. Would you recommend us to a friend? The customer gives a number from zero to ten. Nine and ten are the promoters. They praise us to others. Seven and eight are the passives. They are satisfied, but they say nothing. And those who give zero to six are the detractors, unhappy customers who may speak badly of us. The net promoter score is the percentage of promoters, minus the percentage of detractors. The passives are left out. We ask a hundred people. Fifty-two are promoters, thirty are passives, and eighteen are detractors. What is the net promoter score? Plus thirty-four. The score can lie anywhere between minus a hundred and plus a hundred. Before we practise, remember one more exam difference: satisfaction can come from a single good visit, whereas loyalty is built over many good visits. Now some practice. In Tuni, Keerthana of Tandava Commercial Bank looks after customers of all kinds. A teacher has been with the bank for ten years. The bank sends her a birthday greeting and some reward points. What is the aim of that? Retention. The bank wants to keep her. A man bought gold for two lakh in one day. The system says, this may be a wedding, offer him a travel loan. What is this kind of selling called? Cross-selling, and at the right moment. Mr Dsilva, the manager, says, we have bought the software, so now we have CRM. Is he right? No. CRM also needs a strategy, trained people, and good processes. She asks a hundred customers. Forty are promoters, and forty-five are detractors. What is the net promoter score? Minus five. Five questions from past papers now. One. What is the long-term aim of CRM? Profitable, long-term relationships. Two. Which layer uses data mining? Analytical CRM. Three. In which stage of the life cycle does cross-selling happen? In the growth stage. Four. Which two scores belong to the promoters? Nine and ten. Five. Does CRM try to maximise the response time to a customer? No. It tries to minimise it. Chethan has been measured. Before we finish, let us check three things from memory. One. CRM is a strategy that brings together which three things? People, processes, technology. Two. What is up-selling? Offering a higher version of the same product. And the last one. Which customers are left out of the net promoter score? The passives, with seven and eight. Basheer writes on the page, left leg, one centimetre. Nobody has ever told me that, says Chethan. But how does a bank with four million customers build such a notebook? Where does it begin? The suit will be ready in nine days. Not brown."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

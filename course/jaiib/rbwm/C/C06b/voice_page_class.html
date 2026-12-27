@@ -1,0 +1,150 @@
+<title>C06b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C06b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/rbwm/C/C06b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Six letters + Two promises + Marks for banks + The end + Five rights + The department + The other door + Araku, Gosthani Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N081)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N081", "text": "Behind the filing cabinet in Bhadra Bank there was a frame, with its face to the wall. Lokesh wipes off the dust with his sleeve. Our commitment to you, it says, and a date, two thousand and six. Good day. Would you hold the other end? It is heavy. You went home from our last class with a question, what has become of the board that watched over this promise? It no longer exists. But the paper still asks about it, so let us get to know it quickly. Venkoba, the old head cashier, remembers. In those days RBI set up a committee to see how banks treat ordinary people. Its head was S. S. Tarapore, a former deputy governor of RBI. The committee said, somebody must write down what a customer can expect from a bank, and then check whether the banks do it. So in February two thousand six a new body was founded, the Banking Codes and Standards Board of India, BCSBI. It was not a government authority, and not a court. It was an independent society. And its code was voluntary. The banks joined because they wanted to. A customer writes to this board, please order my bank to pay my money back. Could the board do that? No. Single complaints were the work of the ombudsman. The board wrote two codes. The first is the one in our frame, the Code of Bank's Commitment to Customers. The governor of RBI, Dr Y. V. Reddy, released it on the first of July two thousand six. The second one came two years later, for micro and small enterprises. For whom was the second code, large companies or small ones? Micro and small enterprises. A code is only paper if nobody checks it. So the board visited branches, and it even sent people who pretended to be customers. Then it gave each bank a rating. There were four grades: high, above average, average, and below average. An old question asks, which grade is seventy-five out of a hundred? The answer was above average. Below sixty was below average, from sixty to just under seventy-five was average, from seventy-five to eighty-five was above average, and more than that was high. Another old question asks for the points of the five parts. Customer centricity had the most, thirty. That is, whether the bank puts the customer first. Next came transparency with twenty-two points, information with twenty, grievance redressal with fifteen, and customer feedback with thirteen. Today, that rating no longer exists. If an exam option says the board rates banks, remember it is talking about the past. Which was the best of the four grades? High. In January twenty nineteen RBI agreed to close the board. It had done its work, and RBI could do the rest itself. Then came the pandemic, and the final resolution was passed only in September twenty twenty-one. Who looks after its work now? A department of RBI, the Consumer Education and Protection Department. Together with the Indian Banks' Association it also takes care of the two codes. Which department of RBI is in charge of these matters today? The Consumer Education and Protection Department. Since then, that voluntary promise has grown into something stronger: formal customer rights. RBI has written down five of them, in the Charter of Customer Rights. The first is the right to fair treatment. Nobody may be discriminated against because of religion, sex, age or illness. The second is the right to transparency, and to fair and honest dealing. The bank must tell the truth, in words that you understand. The third is the right to suitability. The bank must sell you only what suits you. The fourth is the right to privacy. Your data stays with the bank. And the fifth is the right to grievance redress and compensation. If something goes wrong, the bank listens, puts it right, and compensates you. Each bank needs a policy for these rights, approved by its board. The right to privacy is asked most. What you write in the account opening form may not be used to sell you other products. Somebody sells a risky twenty-year fund to a man of eighty. Which right has been broken? The right to suitability. And a clerk tells a neighbour how much money Eknath has in his account. Which right is that? The right to privacy. Now let us take a closer look at RBI's Consumer Education and Protection Department. It began in two thousand six as the Customer Service Department. It has had its present name since twenty fourteen. It supervises the offices of the ombudsman, twenty-four of them. And it runs the website where you file a complaint, the Complaint Management System. It started in June twenty nineteen. But it does not decide individual complaints itself. This is a favourite question. The ombudsman, the consumer commission, the Consumer Education and Protection Department. Which one does not decide individual complaints? The department. And if a customer is not happy with the ombudsman? Banking is a service, so he can also go to the consumer commission, under the Consumer Protection Act of twenty nineteen. There are three levels. The district commission takes cases up to fifty lakh rupees. The state commission, from there up to two crore. And the national commission, everything above two crore. In old books you will find one crore and ten crore as the limits. A case is about eighty lakh rupees. Which commission takes it? The state commission. Now some practice. In Araku, Likhitha of Gosthani Commercial Bank also has an old frame on the wall, and visitors ask her about it. A student asks, does this board still rate the banks? No. It has been dissolved. He asks, which committee recommended that it should be founded? The Tarapore committee. Mr Quadros, the manager, wants to use the phone numbers from the account opening forms to sell insurance. Is that allowed? No. It is against the right to privacy. And a customer wants to claim thirty lakh from the bank as a consumer. To which commission does she send him? To the district commission. And now five short exam-style questions to lock this in. One. What kind of body was BCSBI? An independent society with a voluntary code. Two. How many rights are there in the Charter of Customer Rights? Five. Three. Who released the first code? Governor Y V Reddy. Four. Which department of RBI looks after the matters of BCSBI today? The Consumer Education and Protection Department. Five. For whom were the two codes? One for customers, one for micro and small enterprises. The frame is clean. Before we finish, let us check three things from memory. One. What are the five customer rights? Fair treatment, transparency, suitability, privacy, and grievance redress. Two. What were the four grades, from the top? High, above average, average, below average. And the last one. Up to what amount can you go to the district commission? Up to fifty lakh rupees. Venkoba reads the first line aloud. We did mean it, he says. Then he looks for a nail. So the bank keeps its promise. But how does it know what customers want, and what other banks are doing? Who tells it? Now it hangs beside the clock, a little crooked."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

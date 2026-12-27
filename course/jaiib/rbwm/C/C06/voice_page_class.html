@@ -1,0 +1,150 @@
+<title>C06 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C06 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/rbwm/C/C06/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + First the bank + The judge in the house + One for the whole country + Thirty and ninety + How much? + What he will not take + He decides + Peddapuram, Pampanadi Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N081)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N081", "text": "Eknath has drawn a calendar on the back of an invoice, and he has crossed off thirty days on it, each with a red cross. He puts it on Poornima's desk in Bhadra Bank, and says, today is the thirty-first. Good morning. Let us stand beside him, because he is right. He paid seventy-five thousand to a supplier for spare parts. The money left us, and never arrived there. And we had not answered him. When we parted last time, you were asked, where can such a customer go, and what does it cost him? He can go to the RBI Ombudsman. And it costs him nothing. But he had to come to us first. That is the rule. Whoever complains must first give his own bank a chance. The bank has thirty days. For some payments, RBI, NPCI or the card network allows a longer time. Then that longer time counts. In this time the bank must correct the mistake, and pay for the damage if there is any. The paper once said that every complaint must be solved in twenty-four hours. That is wrong. A woman complained to her bank this morning, and this evening she wants to write to the ombudsman. May she? No. She must first give the bank thirty days. Now, what if the bank wants to say no? Then it may not decide alone. It must first ask its own internal ombudsman. The internal ombudsman is a senior person inside the bank, but independent of it. If the bank wants to reject a complaint, or accept only a part of it, the complaint must go to him automatically, within twenty days. Which banks need an internal ombudsman? Commercial banks with ten or more banking outlets. And the customer does not write to him. The bank itself sends him the case. The bank wants to pay back only half of a fee, and refuse the rest. Must the internal ombudsman see this case? Yes. If that does not help either, the customer goes outside, to the scheme of RBI. It is called the Reserve Bank Integrated Ombudsman Scheme. Why integrated? Because earlier there were three separate schemes. One for banks from two thousand six, one for finance companies from twenty eighteen, and one for digital transactions from twenty nineteen. In twenty twenty-one they became one. One nation, one ombudsman. And since the first of July twenty twenty-six there is a new version, with better limits. For your exam, this is the one that counts. It is free, and you can complain from any place in India. Eknath can complain online, by e-mail, or by post. E-mails and letters go to one centre in Chandigarh, the Centralised Receipt and Processing Centre. There is also a phone number, but it is only for guidance. You cannot file a complaint there. Banks, insurance, digital transactions. Which one of these did not have one of the three old schemes? Insurance. Now the time limits. First, the thirty days for the bank. After that you have ninety days to go to the ombudsman. Old books say one year. That was the rule until June twenty twenty-six. So remember, thirty days to wait, ninety days to file. Eknath complained on the first of March, and the bank was silent until the thirty-first. Until about when can he go to the ombudsman? Until about the end of June, ninety days later. How big may the dispute be? There is no limit on the amount. But there is a limit on the compensation that the ombudsman can award. For a financial loss, up to thirty lakh rupees. And for lost time, expenses, harassment and mental anguish, up to three lakh more. Under the old scheme it was twenty lakh and one lakh. Today it is thirty and three. A man could not sleep for weeks because of the bank, and he claims four lakh for this mental anguish. How much can the ombudsman award him at most? Three lakh. Which complaints does the ombudsman accept? The bank must have failed in its service. The scheme calls it deficiency in service. And which ones does he refuse? First, a frivolous complaint, one that is only meant to annoy the bank. Second, one that was never sent to the bank first. Third, one that is already before a court, or has been decided there. Fourth, a complaint like, why did you not give me the loan? That is a commercial decision of the bank. And fifth, a dispute between an employee and his own bank. But if the police are investigating the same matter, the ombudsman can still take it. A shop owner complains because the bank refused him a loan. A pensioner complains because her pension came twelve days late. Whose complaint does the ombudsman accept? The pensioner's. What does he do with it? First he tries for a settlement between the two sides. Only if that fails, he decides, and his decision is called an award. The bank is represented before the ombudsman by its principal nodal officer, the senior official designated for ombudsman cases. And if the customer is not satisfied with the decision, he can appeal within thirty days. With a good reason, he gets thirty days more. The appeal goes to the appellate authority. That is the executive director of RBI who is in charge of the Consumer Education and Protection Department. The bank may appeal too, but with one exception. If it lost because it did not send its papers in time, it may not appeal. A bank ignored three letters from the ombudsman, and it lost the case. Now it wants to appeal. May it? No. It did not send its papers in time. Now some practice. In Peddapuram, Sahasra of Pampanadi Commercial Bank has four complaints in her folder. A customer complained twelve days ago, and now he threatens to go to the ombudsman. Can he go there today? Not yet. The bank has thirty days. Mr Moraes, the manager, wants to reject a complaint himself, without asking anybody. Whom has he forgotten? The internal ombudsman. Five months after his bank rejected his complaint, a customer wants to take it to the ombudsman. Can he still file it? No. He had only ninety days. And a man claims fifty lakh for a loss, and the ombudsman believes him. How much can he be awarded for it at most? Thirty lakh. Now five quick questions, the way the exam asks them. One. How many days must a customer wait after complaining to the bank? Thirty days. Two. What fee does the ombudsman charge? Nothing. Three. Who is the appellate authority? The executive director of RBI in charge of consumer education and protection. Four. After the bank's thirty days, within how many days can he go to the ombudsman? Ninety. Five. In which city is the centre that receives letters and e-mails? In Chandigarh. Poornima is already on the phone tracing Eknath's payment. Before we finish, let us check three things from memory. One. What are the two limits, for the loss and for the mental anguish? Thirty lakh and three lakh. Two. Within how many days must a rejected complaint go to the internal ombudsman? Twenty. And the last one. Which complaint does the ombudsman refuse? Can you name one kind? One that is already before a court, for example. After eleven minutes the money has been found, sitting in Hubballi, in a suspense account for entries that nobody understands. Long before this scheme, the banks once gave themselves a promise. A board with six letters watched over it. What has become of that board? Eknath tears up his calendar. Then he picks up the pieces, and puts them in his pocket."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

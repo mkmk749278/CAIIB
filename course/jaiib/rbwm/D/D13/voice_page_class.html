@@ -1,0 +1,150 @@
+<title>D13 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D13 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/rbwm/D/D13/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Why now is better + Forwards, simply + Forwards, with interest on interest + Backwards + How long? + Three quick numbers + House or fund? + Kandukur, Manneru Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N086)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N086", "text": "Vihaan is nine years old, and at the counter of Bhadra Bank he has two offers. In his grandfather's left hand is a bar of chocolate for now. In the right hand is a promise, also one bar, but in a year. He does not think for long. Good morning. You would not either. If you get one lakh rupees in ten years, what is it worth today? Last time we left this question open. It is worth less than one lakh. Vihaan knew this at once. Why is that so? First, because prices rise every year. Second, because money that I have today can earn something in the meantime. And third, because a promise can fail. Who knows whether his grandfather will still remember it? So a rupee today is worth more than a rupee tomorrow. This is called the time value of money. A thousand rupees today, or a thousand rupees in three years. Which one is worth more? The thousand rupees today. Let us calculate this, first forwards in time. A man lends one lakh rupees at eight per cent for three years. With simple interest, he gets eight per cent every year on the one lakh, and only on that. How much simple interest is that in three years? Twenty-four thousand rupees. Now a large one from the paper. Fifty lakh rupees at fifteen per cent simple interest, for three years. How much must be paid back in all? Seventy-two lakh fifty thousand rupees. But banks usually work with compound interest. After the first year the interest is added to the money, and then it earns interest too. After one year, one lakh becomes one lakh eight thousand. In the second year all of this earns eight per cent. After two years it is one lakh sixteen thousand six hundred and forty. And after three years it is one lakh twenty-five thousand nine hundred and seventy-one. That is almost two thousand more than with simple interest. On the calculator, you take the one lakh and multiply it by one point zero eight, that is one plus eight per cent, three times. The result is the future value. You multiply by one plus the rate once for each year. That is the whole formula. Now you. Ten thousand rupees at ten per cent compound interest, for three years. So multiply by one point one, three times. What is the future value? Thirteen thousand three hundred and ten. And one thousand rupees for two years at ten per cent, what is the future value? One thousand two hundred and ten. One point one, multiplied three times, is one point three three one. Such a number is called the future value factor. Now backwards in time. How much is a future amount worth today? This is the present value. To go forwards, we multiply. To go backwards, we divide. Somebody will get one lakh twenty-one thousand rupees in two years. The rate is ten per cent. What is it worth today? One lakh. Divide by one point one, and then once more by one point one. This step back is called discounting. And now the question from last time. One lakh rupees in ten years, at eight per cent. Divide by one point zero eight, ten times. It is worth forty-six thousand three hundred and nineteen rupees today. Not even half. If the interest rate were higher, would the present value be higher or lower? Lower. The more the money could have earned, the less the promise is worth today. In the paper you do not always have to divide ten times. Often it gives you the factor. For example, eighty thousand rupees in five years, at twelve per cent. The factor is one point seven six two three. Take your calculator, and divide by this factor. What is the present value? Forty-five thousand three hundred and ninety-five rupees. Sometimes the paper asks for the time. One lakh has become one lakh six thousand, at six per cent. How many years did it take? One year. And how long until it is one lakh sixty thousand? You multiply by one point zero six, again and again. After eight years you are almost there. To find in how many years money doubles, use the rule of seventy-two, just divide seventy-two by the interest rate. It works best for rates between six and twelve per cent. In the same way, divide a hundred and fifteen by the rate to see when money becomes three times, and divide a hundred and forty-four by the rate for four times. All three rules show the power of compound interest. At twelve per cent, in how many years does money double? In six years. At eleven and a half per cent, in how many years does it become three times as much? In ten years. An amount doubles every six years. In how many years is it eight times as much? In eighteen years. Two, four, eight, that is three doublings. Now look at a case that has been asked eight times in the exam. A man has a loan of twenty-five thousand rupees at eight per cent, and ten thousand rupees in a fund at five per cent. He leaves both for fifteen years. First the loan. By the rule of a hundred and fifteen, at eight per cent money becomes three times as much in about fourteen and a half years. So how large is the loan after fifteen years, roughly? A little more than seventy-five thousand rupees. Now the fund. By the rule of seventy-two, at five per cent money doubles in about fourteen and a half years. How much is in the fund after fifteen years, roughly? A little more than twenty thousand rupees. To compare two investment choices directly, there is one last measure: the return on investment. It is the gain, written as a percentage of the money put in. Purushottam can sell a plot today for fifty-seven and a half lakh, or in a year for seventy lakh. If he waits, what percentage does he gain? Use your calculator. Almost twenty-two per cent. If a mutual fund brings only eight per cent, it is better for him to wait. Now some practice. In Kandukur, Revathi of Manneru Commercial Bank calculates with a groundnut trader. He deposits two lakh rupees at ten per cent compound interest, for two years. How much will he have at the end? Two lakh forty-two thousand rupees. He will get one lakh thirty-three thousand one hundred rupees in three years. The rate is ten per cent. What is it worth today? One lakh rupees. At nine per cent, in how many years does his money double? In eight years. Finally, the branch manager, Mr Fernandes Rao, says that over three years, simple interest and compound interest give the same amount. Is that right? No. Compound interest gives more. And now five short ones, as they come in the exam. One. We go back from a future value to today's value. What is this called? Discounting. Two. Which rule tells you when money becomes three times as much? The rule of a hundred and fifteen. Three. Interest is paid on the earlier interest as well. What is this called? Compound interest. Four. If the number of years increases, does the present value rise or fall? It falls. Five. Money has doubled in ten years. What was the interest rate, roughly? Seven point two per cent. The chocolate is gone. Before we finish, let us check three things from memory. One. Why is a rupee today worth more than a rupee tomorrow? Can you give two reasons? Prices rise, and money can earn in the meantime. Two. To find the future value we multiply. And what do we do to find the present value? We divide. And the last one. If money has become eight times as much, how many times has it doubled? Three times. In a year, says Vihaan with his mouth full, I shall come back for the other one. He has written the date on the counter. And what if the bank adds the interest every quarter, and not once a year? Is there more money at the end? Our cashier Lokesh cleans the counter. He leaves the date."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

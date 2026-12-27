@@ -1,0 +1,150 @@
+<title>D12b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D12b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/rbwm/D/D12b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + The register + At the registrar's + How thieves do it + Paying out + The last instalment + Anandapuram, Rajulagedda Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N079)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N079", "text": "In Bhadra Bank this morning, two people are holding the title deed of the same house. One is Rahmath, who has kept it in our safe since last year. The other is a friendly gentleman in a cream-coloured suit, who would like a loan on it. Good morning. Please stay near the door, and look as if nothing is wrong. How can a bank find out that a house is already mortgaged? You took this question with you from our last class. In the past, often it could not. Today it looks into a central register, and that takes a minute. The register is called CERSAI. The full name is long. It is the Central Registry of Securitisation, Asset Reconstruction and Security Interest of India. It was set up under the SARFAESI Act of two thousand two, and it is a government company. What is recorded there? All mortgages, also the equitable ones. It also records hypothecated machines and stock, meaning movable goods given as loan security, unpaid bills sold to a factor, which is a company that buys bills, and flats that are still under construction. And what is the purpose? Nobody should get several loans on the same property. A bank that has not registered its security there cannot use SARFAESI to take over and sell the property without going to court. And a bank that has registered it comes before all other creditors, even before the tax office. Is there a time limit? Earlier it was thirty days, and then there was a late fee. Since January twenty twenty there is no time limit and no late fee. But it is best to do it on the same day, because the priority counts only from the day of registration. The fee is fifty rupees for loans up to five lakh, and a hundred rupees above that. The gentleman in the cream suit wants eight lakh on this house. Into which register does Rahmath look first? Into CERSAI. And there it is, Bhadra Bank, since last year. Under which Act was this register set up? The SARFAESI Act. There is also a much older register, the office of the sub-registrar. There the deeds themselves are registered. Every deed about land or a house worth a hundred rupees or more must be registered there. It must be done within four months from the day on which it was signed. If there was a good reason for the delay, there are four more months. But then the fine can be up to ten times the fee. Only a will has no such time limit. A deed was signed on the tenth of January. Until which date can it be registered without a fine? Until the tenth of May. And there is a third place to register if the borrower is a company: if a company mortgages its own property, the bank's claim, called a charge, must also be registered with the Registrar of Companies, within thirty days. But if a director mortgages his private house for the company's loan, it does not go to the Registrar of Companies. It is not the company's house. The wife of a director gives her own plot as security for the company's loan. Must this be registered with the Registrar of Companies? No. The plot does not belong to the company. All these registers help the bank against fraud. And the gentleman in the suit has become a little pale. How did he do it? He had a copy of the deed made, on genuine old stamp paper. Forged title deeds are the first kind of home loan fraud. Other people bring false salary slips. Or the valuer writes double the real value, and gets a share for it. Or the borrower does not even exist. How does a bank protect itself? It checks the chain of owners for the last thirteen to thirty years. It gets an encumbrance certificate from the sub-registrar. It shows whether there is already a loan or another claim on the house. It also compares the deed with the certified copy at the sub-registrar's office, checks the tax receipts, and visits the house. Which certificate shows whether there is already a loan or another claim on a house? The encumbrance certificate. And if the bank actually finds a fraud, it must report it to RBI within fourteen days, whatever the amount is. And the law protects the home buyer from fraud too. Once the builder has signed an agreement to sell a flat, he may not mortgage this flat any more. Now back to an honest customer. Purushottam's flat is still under construction. Does the builder get the whole loan now? No. The bank pays in stages, as the building grows. A part when the ground floor is ready, and a part when the roof is on. RBI does not allow the bank to pay the full amount in advance for a building that is not finished. At each stage, an architect of the bank checks whether the building follows the plan. Once the loan is running, the borrower gets a statement every three months. It shows the interest, the principal, and the instalments that are left. A builder says, give me ninety per cent of the loan now, then I can build faster. May the bank do that? No. It pays only in stages. And one day the whole loan is paid back. Then the bank must return the original deeds within thirty days. If it is late, it must pay the borrower five thousand rupees for each day. If it has lost the deeds, it must get certified copies, and pay for them. For that it gets thirty days more. A man paid his last instalment on the first of March. He gets his deeds only on the tenth of April. How much must the bank pay him? Fifty thousand rupees. The thirty days ended on the thirty-first of March, so the bank was ten days late. Along with returning the deeds, the bank must also remove its entry from CERSAI. Now some practice. In Anandapuram, Vaishnavi of Rajulagedda Commercial Bank gets four questions at her counter. A deed was signed seven months ago, and it was never registered. There was a good reason for the delay. Can it still be registered? Yes, but with a fine. A company has mortgaged its own warehouse. Within how many days must this be registered with the Registrar of Companies? Within thirty days. Her bank forgot to register a mortgage in CERSAI, and now it wants to use SARFAESI. Can it? Not before it has registered the mortgage. Finally, her branch manager, Mr Sequeira Pinto, says a fraud below one lakh does not have to be reported to RBI. Is that right? No. Every fraud must be reported. Five questions from past papers now. One. The name CERSAI begins with two words. What are they? Central registry. Two. Within how many months must a mortgage deed be registered with the sub-registrar? Within four months. Three. If the bank returns the deeds late, how much must it pay for each day? Five thousand rupees. Four. For late registration of a deed with the sub-registrar, how high can the fine be? Up to ten times the fee. Five. Within how many days must a bank report a fraud to RBI? Within fourteen days. The gentleman is waiting for the police now. Before we finish, let us check three things from memory. One. What does the CERSAI register prevent? That somebody gets several loans on the same property. Two. After the last instalment, within how many days must the deeds go back? Within thirty days. And the last one. How does a bank pay out a loan for a house under construction? In stages. In the gentleman's suitcase there were eleven more deeds, and one of them was that of the town hall. Next we want to calculate Purushottam's instalment. But for that we must first know one thing. If somebody gets one lakh rupees in ten years, what is it worth today? Purushottam's own deed, by the way, was genuine. He has counted the pages again."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

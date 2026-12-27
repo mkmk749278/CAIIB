@@ -1,0 +1,150 @@
+<title>B20b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B20b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/rbwm/B/B20b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Four fences + If several banks lend + Who comes first? + Someone who buys bad loans + The bad bank + Navalgund, Bennihalla Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N077)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N077", "text": "The paddy stands up to the knee, and is so green that it hurts the eyes. Siddamma walks ahead on the narrow bank between two fields, Rahmath and Chethan of Bhadra Bank come behind, with their shoes in their hands. Mind the crab, and good morning. This field stands as security for a loan. Our last class left you with a question, whether SARFAESI helps here. No. Agricultural land is completely outside this law. Why? A farmer who loses his field loses his work and his food. This law has four fences. Behind each one, the bank must go another way. The field, that was the first. The second. Very small loans. Up to one lakh, it does not work. The third one is fair. If somebody has paid back almost everything, the bank cannot take his house for the small rest. Almost all means, less than twenty per cent is left. And the fourth, you know. Loans without a security. Now watch the third one closely, exam options often flip it around. What counts is what is still due, not what has been paid. A loan with interest was twenty lakh. Three lakh are still due. May the bank use SARFAESI? No. That is fifteen per cent. And if five lakh are due? Yes. Twenty-five per cent. So before you begin, ask four things. Is it NPA? Is it more than one lakh? Is a fifth or more still due? And the security, is it anything but farm land? A large mill has loans from five banks. One of them wants to sell the mill, the others do not. Then they vote. Not by heads, but by money. Sixty per cent must agree. In older books you find seventy-five. Two banks have lent fifty-five crore out of a hundred, and want to act. Is that enough? No. It takes sixty. The house is sold. The bank wants its money. And the tax office comes and says, he owes us too. Who gets it first? The bank, if it was quick beforehand. If it had its security entered in the central register. CERSAI, you know it from the house loans. Then it comes before all other debts, and also before taxes. A bank forgot to register the mortgage. Can it rely on this right to be first? No. On the way back Chethan asks, what if we do not have the time or energy to chase it? Then we can sell the bad loan. There are companies that buy only this. Asset reconstruction companies, A-R-C. They buy it cheap, for example at forty for a hundred, and try to make more out of it. And because they have bought the security as well, they may use SARFAESI like a bank. The bank that sells is called, in this law, the originator. Usually it does not get all of it in cash. It gets a part in cash, and for the rest a paper. The security receipt. The paper says, if something comes in, you will get your share. So that the company really makes an effort, it must keep some of these papers itself. Fifteen per cent of what the sellers hold, or two and a half per cent of all of them. Whichever is more. The selling banks hold sixty crore of the papers, out of a hundred in all. What does the company have to hold at least? Nine crore. Fifteen per cent of sixty is nine, and the other is only two and a half. And for very large bad loans, there is one special company. The newspapers call it the bad bank. The national asset reconstruction company, N-A-R-C-L. More than half of it belongs to the public banks. Fifty-one per cent at least. It takes old bad loans from five hundred crore upwards. It pays fifteen per cent in cash, and eighty-five per cent in security receipts. And behind the papers stands the government, with up to thirty thousand six hundred crore, for five years. It buys. But who does the work? A sister. The India debt resolution company, IDRCL. In the sister the public banks have at most forty-nine per cent. So one company buys the loans, and the other works on them. In the first, the public sector banks hold fifty-one per cent. In the second, at most forty-nine. And what does an ordinary bank get out of it? The bad loan is off the bank's books, less provision is needed, and capital is freed up for new loans. Bhadra Bank sells a loan of eight hundred crore to the bad bank, for three hundred. How much of that comes in cash? Forty-five crore. And who takes care of the loan from then on? IDRCL. Now some practice. In Navalgund, Aishwarya of Bennihalla Commercial Bank must say of four loans, SARFAESI or not. A shop, eleven lakh due out of twenty. Yes or no? Yes. A field of chillies, six lakh due out of seven. What about this one? No. Farm land. A small shed, ninety thousand due. And this? No. It is not above one lakh. A house, one lakh fifty thousand due out of fifteen lakh. And Mr Mascarenhas, the manager, already has the padlock in his hand. May he go? No. Ten per cent. He has paid almost everything. Five from the paper. One. From what loan amount does SARFAESI apply? Above one lakh. Two. What share of the lenders must agree? Sixty per cent in value. Three. How much of N-A-R-C-L belongs to public banks, at least? Fifty-one per cent. Four. Who manages the loans that N-A-R-C-L has bought? IDRCL. Five. Which land is outside this law? Farm land. Our feet are dry again, so let us check three things from memory. One. What share must still be due? A fifth. Two. In what two forms does an A-R-C usually pay for a bad loan? In cash and security receipts. And the last one. What makes the bank first in the queue, before the taxes? The entry with CERSAI. Siddamma has paid, by the way. Late, and in small notes, after the harvest. That is why the paddy is still hers. The telephone rings. The regional office wants to know by noon how many of our loans are more than thirty days late. How can we find that out? Chethan has got his shoes back on, on the wrong feet."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

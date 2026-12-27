@@ -1,0 +1,150 @@
+<title>B08c Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B08c voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/rbwm/B/B08c/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + A roof for everybody + Four ways into the house + In which group is he? + How much does the government pay? + The old scheme still asks questions + Who lends, who watches? + Courtallam, Chittar Commercial Bank + Five questions, the way they come in the paper + From memory (N001–N089)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N089", "text": "Iqbal drives the car of Bhadra Bank. He knows every house in Davanagere, and none of them is his. Today he is not sitting in front of the steering wheel, but in front of the loan desk, and he does not know what to do with his cap. He earns two and a half lakh a year. A house for such a man? With help of the government, perhaps. Our last class left you with a question, how much of the interest it pays. We shall calculate it, together with him. The scheme is called Pradhan Mantri Awas Yojana, PMAY. Awas is a dwelling. The scheme has two parts, one for the village and one for the city. The village one is called Gramin. Its goal is a pucca house, that is, one with solid walls and a solid roof, and with the basic things inside. For the years until twenty twenty-nine, two crore more houses are planned. In old questions the target year was twenty twenty-two, and later twenty twenty-four, before it was extended. And the city one? It began in twenty fifteen. Since September twenty twenty-four there is a second round, called PMAY Urban two point zero, for five years. One crore more families shall get a house. A family in a village lives under a tin roof with walls of mud. Which of the two sisters is for them, and what does she give? Gramin, for building a pucca house. In the city there are four ways. Iqbal can build on his own piece of land, with help. Or he buys a cheap flat that a State or a builder has built for the scheme. Or he only rents, at a small rent. Or he takes a loan from a bank, and the government pays a part of the interest. For us, this is the most important one. The first three are paid by the Centre and the State together. The interest subsidy is paid by the Centre alone. Iqbal has no land. He would like to buy a small flat with a loan. Which of the four is it? The interest subsidy scheme. How much help you get depends on how much your family earns in a year. There are three groups. Up to three lakh, the economically weaker section, EWS. From three to six lakh, the low income group, LIG. This one was asked eight times. From six to nine lakh, the middle income group, MIG. Three, six, nine. That is easy to remember. In the old scheme, the middle was larger. It had two parts, up to twelve and up to eighteen lakh. That is over. Iqbal earns two and a half lakh, and Noorjahan, his wife, sews for one lakh. In which group is the family? Three and a half lakh together. The low income group. And who is the family? Husband, wife, and children who are not married. None of them may own a pucca house anywhere in India. Iqbal's married brother in Mumbai has a flat. Does that spoil it for him? No. The brother is another family. Now the heart of it. The loan may be up to twenty-five lakh. The house may be worth up to thirty-five lakh. And inside, between the walls, not larger than a hundred and twenty square metres. This is the carpet area, where a carpet could lie. For the first eight lakh of this loan, the government pays four per cent of interest. Not for ever, for twelve years at the most. All together, that can be a hundred and eighty thousand rupees. It does not come at once. In five parts, one each year, into his loan account. And only as long as he keeps paying, and more than half of the loan is still unpaid. Iqbal takes a loan of ten lakh. On how much of it does the government pay a part of the interest? On the first eight lakh. If the whole help is a hundred and eighty thousand, in five equal parts, how much comes each year? Thirty-six thousand rupees. Iqbal does not say anything for a while. That is my school fee for both girls, he says. A family finds a flat for thirty-eight lakh, and needs only a loan of fifteen. Do they get the subsidy? No. The flat is too expensive. Thirty-five lakh is the limit. Many past questions come from the first round. It was called the credit linked subsidy scheme, CLSS. It is closed. There the subsidy ran for twenty years, not for twelve. The help was different too. For the two weaker groups six and a half per cent, on the first six lakh. For the lower middle group four per cent on nine lakh, and for the upper one three per cent on twelve. And the size of the house was different for each group. Thirty square metres for the weakest, sixty for the low income group. A hundred and sixty and two hundred for the two middle ones. So when you read CLSS, take the old numbers. When you read two point zero, the new ones. In a question about CLSS they ask for the largest house of the weakest group. Thirty, sixty, or a hundred and twenty square metres? Thirty. And by the scheme of today? A hundred and twenty, for all. Where can he get such a loan? Not only at a big bank or a housing company. Also from regional rural banks, small finance banks, and co-operative banks. In one exam question, an option says only big banks and housing finance companies can give it, and that is wrong. And who brings the money of the government to the lenders? The nodal agencies, mainly the National Housing Bank and HUDCO, the Housing and Urban Development Corporation. The National Housing Bank belongs to the government. It does not lend to Iqbal. It lends to those who lend to him. That is refinance. Can Iqbal go to the National Housing Bank and ask for his ten lakh? No. It only lends to banks and housing companies. Now some practice. Another cap, another desk, near the waterfall of Courtallam. Selvam works for Chittar Commercial Bank. A family earns seven lakh a year. In which group is it? In the middle income group. They want a loan of twenty-eight lakh, for a flat of thirty-four. Do they get the interest subsidy? No. The loan may be twenty-five lakh at the most. A widow gets the subsidy. After three years, she has paid back more than half of her loan. What happens to the next part? It does not come. More than half must still be open. And Mrs Rosy, the manager, says, the Centre and the State share this interest subsidy. Is that right? No. The Centre pays it alone. Five from the paper. One. What does a family of the low income group earn a year? More than three, and up to six lakh. Two. For how many years is the subsidy paid in the scheme of today? For up to twelve. Three. How high is the interest subsidy, in per cent? Four per cent. Four. What is the aim of the Gramin scheme? Pucca houses with basic amenities, in villages. Five. When did the second round for cities begin? In September twenty twenty-four. The cap is back on his head, so let us check three things from memory. One. Who belongs to the family in this scheme? Husband, wife, and unmarried children. Two. How large may the flat be today? A hundred and twenty square metres. And the last one. In how many yearly parts does the help come? In five. In the evening Iqbal drives Poornima home. At a corner he slows down. A small flat, second floor, with green shutters. That one, he says. She looks for a long time, and says, the light must be good there in the morning. Next we go shopping with the bank's money. A car, a course at college, a wedding. For which of them do we want to see the thing itself, before we pay? On the back seat lies the cap of Iqbal's younger girl. She has drawn a window on it."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>
