@@ -31,10 +31,10 @@ You can have more than one. But you need a PAN, and the bank must do the K-Y-C c
 Can a minor have one? Yes, but only as the sole holder, not together with somebody else. || MINOR: YES, only as SOLE holder (asked 5 times)
 The guardian operates the account until the child is eighteen. || Run by the GUARDIAN until 18
 And you can also pledge your shares to get a loan. || Shares can be PLEDGED for a loan
-A father wants to open a joint demat account with his son of eleven. Can he? || Joint demat account: father + son of 11 → ? || 6
+A father wants to open a demat account in two names, his own and his son's. The boy is eleven. Can he? || Joint demat account: father + son of 11 → ? || 6
 No. The account must be in the son's name alone, and the father operates it as guardian. || No: son alone, father operates
 ## Managing portfolios
-Now somebody has many shares, and no time to look after them. He wants the bank to do it for him. That is portfolio management. The bank itself may not do it, only a company of its group. || PORTFOLIO MANAGEMENT: only a GROUP company, with RBI approval
+Now somebody has many shares, and no time to look after them. He wants the bank to do it for him. That is portfolio management. The bank itself may not do it, only a group company, with the approval of RBI. || PORTFOLIO MANAGEMENT: only a GROUP company, with RBI approval
 Three small rules often come up in the exam. First, the money must be taken for at least one year. || Money for at least 1 YEAR
 Second, it may not be lent out in the call money market, where banks borrow from each other for a day. || NOT into call money, not lent to companies
 And third, if a client's money lies unused, it counts as a borrowing of the bank. So the bank must keep a cash reserve with RBI on it. || Unused client money = borrowing → CRR and SLR
@@ -57,21 +57,21 @@ On TReDS, a small seller, a large buyer and the financiers meet. What is the big
 Quick money, and without recourse. || Quick finance, without recourse
 One last point on factoring: a bank can also invest in a factoring company, up to ten per cent of its own capital and reserves. || Bank's investment in a factoring company: at most 10 % of capital and reserves
 ## Other things beside
-When a bank does more than taking deposits and giving loans, this is called para-banking. Four such services are left, and we take them one at a time. || M: "PARA-BANKING: 1 leasing · 2 work for the Government · 3 pension fund · 4 gold" || Other para-banking
-The first is leasing. The bank buys a machine, and a company uses it and pays for the use. For the bank, that counts as a loan. || EQUIPMENT LEASING, hire purchase: treated as LOANS
-The second is work for the Government. The bank sells government bonds to the public. || Retail sale of GOVERNMENT SECURITIES
+Now look at our bank for a moment. It takes money from savers and gives it to borrowers, so it stands in the middle. Mutual funds and insurers do the same. All of them are called financial intermediaries. || FINANCIAL INTERMEDIARIES: banks, NBFCs, mutual funds, insurers, pension funds
+But the ones who only make the rules and watch, like RBI and SEBI, are not in the middle. They are regulators. || NOT intermediaries: RBI, SEBI, IRDAI (regulators)
+An insurance company, a bank, a mutual fund, IRDAI. Which one is not a financial intermediary? || Insurer · bank · mutual fund · IRDAI → not an intermediary? || 6
+IRDAI. It watches over the insurers. || IRDAI (regulator)
+But a bank can also do more than stand in the middle. The extra services are called para-banking. You know two of them already, portfolio management and factoring. Four are left, a machine, the Government, a pension and gold. || M: "PARA-BANKING: 1 leasing · 2 work for the Government · 3 pension fund · 4 gold" || Other para-banking
+So first the machine. In leasing, the bank buys it, and a company uses it and pays for the use. For the bank, that counts as a loan. || EQUIPMENT LEASING, hire purchase: treated as LOANS
+Next, the Government. The bank works for it too. It sells government bonds to the public. || Retail sale of GOVERNMENT SECURITIES
 It also collects taxes and pays pensions. RBI appoints it as an agency bank for that, and pays it a commission. || GOVERNMENT BUSINESS as AGENCY BANK of RBI: commission
 The bank must send its claim for this commission to RBI within sixty days after the end of the quarter. || Claim within 60 DAYS after the quarter (old: 90)
 If it has claimed too much, it pays penal interest, two per cent above RBI's Bank Rate. || Wrong claim: BANK RATE + 2 %
-The third is a pension fund, but only through a subsidiary. For that its net worth must be at least five hundred crore, not a thousand crore as in insurance. It must have made a profit for three years, and its net bad loans may be at most three per cent. || PENSION FUND through a subsidiary: net worth Rs 500 CRORE · net NPA at most 3 %
-And the fourth para-banking service is gold deposits. A bank can take gold as a deposit. The Gold Monetisation Scheme began in twenty fifteen, to use the gold that lies idle in cupboards, and to import less. || GOLD MONETISATION SCHEME, 2015: use idle household gold, fewer imports
+The third is the pension. A bank may run a pension fund, but only through a subsidiary. For that, the bank's own net worth must be at least five hundred crore, not a thousand crore as in insurance. It must have made a profit for three years, and its net bad loans may be at most three per cent. || PENSION FUND through a subsidiary: net worth Rs 500 CRORE · net NPA at most 3 %
+And the last one is gold. A bank can take gold as a deposit, just like money. That is the Gold Monetisation Scheme of twenty fifteen. Gold that lies idle in cupboards is used, and the country imports less. || GOLD MONETISATION SCHEME, 2015: use idle household gold, fewer imports
 The medium-term and long-term gold deposits ended in March twenty twenty-five. A bank may still offer the short-term gold deposits of up to three years. || Medium and long term: ENDED 26 March 2025 · short term (1 to 3 years): bank's choice
-Before we practise, there is one umbrella term to remember. Banks, mutual funds, and insurers all stand between savers and borrowers. They are called financial intermediaries. || FINANCIAL INTERMEDIARIES: banks, NBFCs, mutual funds, insurers, pension funds
-RBI and SEBI are not intermediaries. They are regulators. || NOT intermediaries: RBI, SEBI, IRDAI (regulators)
-An insurance company, a bank, a mutual fund, IRDAI. Which one is not a financial intermediary? || Insurer · bank · mutual fund · IRDAI → not an intermediary? || 6
-IRDAI. It watches over the insurers. || IRDAI (regulator)
 ## Wyra, Errupalem Commercial Bank
-Now some practice. In Wyra, Navya of Errupalem Commercial Bank answers questions about services beside banking. || Case: Errupalem Commercial Bank, Wyra · Navya
+Now some practice. In Wyra, Navya of Errupalem Commercial Bank answers questions at the counter all day. || Case: Errupalem Commercial Bank, Wyra · Navya
 A teacher has an empty demat account, and she is afraid of a fine for low balance. Is there one? || Q1. Empty demat account → fine for minimum balance? || 5
 No. A demat account has no minimum balance. || No minimum balance
 A weaver sold his bills to a factor, with recourse. The shop that bought his cloth has not paid. Who bears the loss? || Q2. With recourse, buyer has not paid → ? || 7

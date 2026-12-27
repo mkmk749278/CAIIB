@@ -1,6 +1,6 @@
 # D03b · "Two thousand a month" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Mutual funds: NAV, open and close-ended, interval, kinds (equity, debt, hybrid, money market, sector, index, ELSS), SIP and SWP, loads, expense ratio, cut-off, tax on dividends, REITs, bank as agent; second part of the plan of D03
+- Status: **c1.2 LOCKED (27 Dec 2026)** · 28 of 28 past questions · last two fresh listeners 9 / 8 / 9 / 9 and 9 / 9 / 9.5 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D1.8, D1.9 (mutual funds; real estate).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Shalini, Vanajakshi, Mr Hegde. Case: Mahendratanaya Commercial Bank, Mandasa: Tarun, Mrs Pires.
@@ -78,7 +78,7 @@ N016 · A hundred and sixty units.
 
 > 1 C: "160 units"
 
-N017 · And there is a cut-off time to get the price of the same day. For most funds it is three in the afternoon. For the very short-term ones, half past one.
+N017 · And there is a cut-off time to get the price of the same day. For most funds it is three in the afternoon. For the very short-term ones, the liquid funds, it is half past one.
 
 > 1 C: "Cut-off: 3 PM · liquid, overnight funds (buying): 1.30 PM"
 
@@ -100,7 +100,7 @@ N021 · And if she needs money before that? She can sell her units to somebody e
 
 > 1 C: "Out earlier: sell on the STOCK EXCHANGE, at market price"
 
-N022 · There is also a third kind, the interval fund. It opens only at fixed times.
+N022 · There is also a third kind, the interval fund. You can buy and sell its units with the fund only at fixed times.
 
 > 1 C: "INTERVAL FUND: opens at fixed times"
 
@@ -114,7 +114,7 @@ N024 · An open-ended fund.
 
 ## What is in the pot?
 
-N025 · The next question is, what does the fund buy? An equity fund buys shares. It moves the most, and it needs a long time.
+N025 · The next question is, what does the fund buy? An equity fund buys shares. Its price rises and falls the most, so it needs a long time.
 
 > 1 C: "EQUITY fund: shares, long time"
 
@@ -346,7 +346,7 @@ N079 · Net asset value.
 
 > 1 C: "NAV"
 
-N080 · Five. Which fund simply copies an index?
+N080 · Five. Which low-cost fund simply copies the Nifty?
 
 > 1 C: "5. Copies an index?" · H: 5 s
 

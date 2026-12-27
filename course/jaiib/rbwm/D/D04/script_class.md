@@ -1,6 +1,6 @@
 # D04 · "Lender or owner" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Investment: aims, elements, real and financial, against speculation; return and risk with sums, two kinds of risk, risk ratios, market capitalisation; investment management: steps, active and passive, clients, fees; first part of the plan of D04
+- Status: **c1.2 LOCKED (27 Dec 2026)** · 17 of 17 past questions · last two fresh listeners 9 / 8 / 9 / 9 and 9 / 9 / 9.5 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D2.1 to D2.4 (investment, investment management).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager), Lokesh (cashier); Vanajakshi, Mr Hegde. Case: Gomukhi Commercial Bank, Tekkali: Sampath, Mrs Tellis.
@@ -170,7 +170,7 @@ N038 · At the next desk, Vanajakshi has listened to all this. She says, I do no
 
 > 1 C: "INVESTMENT MANAGEMENT: a professional looks after the investments"
 
-N039 · It has five steps. First, he writes down her goals and how much risk she can take. This paper is the investment policy statement.
+N039 · It has five steps. First, he writes down her goals and how much risk she can take. This document is called the investment policy statement.
 
 > 1 C: "1. Goals, risk, time, tax → INVESTMENT POLICY STATEMENT"
 
@@ -236,7 +236,7 @@ N054 · A moderate investor takes a mix of safe bonds and growth shares.
 
 > 1 C: "MODERATE: mix"
 
-N055 · And an aggressive investor can wait for many years, and can bear big losses on the way. He gets mostly shares.
+N055 · And an aggressive investor can wait for many years, and can live with big losses for a while on the way. He gets mostly shares.
 
 > 1 C: "AGGRESSIVE: mostly shares, long time"
 
@@ -288,7 +288,7 @@ N066 · The market price of the share.
 
 ## Five questions, the way they come in the paper
 
-N067 · Let us take five questions of the kind that comes in the paper. One. What is the basic aim of investing?
+N067 · Now for five questions of the kind that come in the paper. One. What is the basic aim of investing?
 
 > 1 C: "1. Basic aim of investment?" · H: 6 s
 

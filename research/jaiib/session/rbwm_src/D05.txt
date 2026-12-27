@@ -26,7 +26,7 @@ The shares are in her own name, in her own demat account. || Securities in HER O
 And the risk is hers too. The manager promises no return. In fact, he is not allowed to promise one. || At the client's RISK · NO guaranteed return
 And it is not for everybody. SEBI has fixed the minimum investment at fifty lakh rupees for each client. || Minimum: Rs 50 LAKH per client (asked 10 times; old: 25)
 SEBI is also the regulator that watches over these managers. || Regulator: SEBI (Portfolio Managers) Regulations, 2020
-A teacher has thirty lakh rupees, and he would like to join such a service. Can he? || Rs 30 lakh → PMS? || 5
+A teacher has thirty lakh rupees, and he would like a portfolio manager for it. Can he? || Rs 30 lakh → PMS? || 5
 No. The minimum is fifty lakh. || No: Rs 50 lakh
 ## What SEBI wants of him
 SEBI does not let just anybody manage such money. The manager must have a net worth of at least five crore rupees, at all times. || Manager's NET WORTH: at least Rs 5 CRORE (old: 2)
@@ -65,9 +65,9 @@ The fund. Shalini owns only the units. || The fund
 Another client says, no coal mines, and no company that treats its workers badly. What is such a portfolio called? || No coal, fair to workers → which portfolio? || 6
 An E-S-G portfolio, built on social values. || Portfolio by ESG / social values
 ## And the bank?
-Now, what about our own bank? May Bhadra Bank offer this service itself? Only through a company of its group, and with the prior approval of RBI. || BANK: only through a GROUP company, with RBI's prior approval
+Now, what about our own bank? May Bhadra Bank offer this service itself? Only through a group company, and with the prior approval of RBI. || BANK: only through a GROUP company, with RBI's prior approval
 And even through a bank's group company, nobody may promise a fixed return. || No guaranteed return
-And one last SEBI rule on these client limits. For very large investors, the ones with ten crore rupees or more, many of SEBI's usual limits are relaxed. SEBI trusts them to look after themselves. || LARGE VALUE accredited investor: from Rs 10 CRORE, fewer limits
+And one last SEBI rule on these client limits. For very large investors, the ones who invest ten crore rupees or more, many of SEBI's usual limits are relaxed. SEBI trusts them to look after themselves. || LARGE VALUE accredited investor: from Rs 10 CRORE, fewer limits
 ## Mannanur, Kinnera Commercial Bank
 Now some practice. In Mannanur, Ruchitha of Kinnera Commercial Bank has four questions about portfolio management on her desk. || Case: Kinnera Commercial Bank, Mannanur · Ruchitha
 A contractor has seventy-five lakh, and he does not want a phone call before every trade. Which contract suits him? || Q1. Rs 75 lakh, no calls wanted → which kind? || 5

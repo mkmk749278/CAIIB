@@ -1,6 +1,6 @@
 # C07 · "What the flower woman knows" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Marketing information system: meaning, five functions, four parts, results and happenings, research, models, qualities, uses, limits; last class of Module C
+- Status: **c1.2 LOCKED (27 Dec 2026)** · 16 of 16 past questions · last two fresh listeners 9 / 8.5 / 9 / 9 and 8 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C6.1 to C6.11 (marketing information systems).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module C · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Gangamma (sells flowers at the market gate). Case: Vegavathi Commercial Bank, Salur: Rohith, Mrs Coutinho.
@@ -180,7 +180,7 @@ N040 · Some models forecast what will happen. Others answer a what-if question,
 
 > 1 C: "FORECASTING · WHAT-IF (simulation)"
 
-N041 · Others look for the best way to divide the money, or the best place for a new branch. That is optimisation.
+N041 · Others look for the best way to divide the budget, or the best place for a new branch. That is optimisation.
 
 > 1 C: "OPTIMISATION: budget, where to open a branch"
 
@@ -282,7 +282,7 @@ N064 · Marketing intelligence.
 
 > 1 C: "Marketing intelligence"
 
-N065 · The third is a survey among cashew farmers, made only for this harvest. And which part is this?
+N065 · The third is a survey among cashew farmers, done only for this harvest. And which part is this?
 
 > 1 C: "Q3. Survey of cashew farmers → ?" · H: 5 s
 
@@ -300,7 +300,7 @@ N068 · What other banks do, and what changes in the market.
 
 ## Five questions, the way they come in the paper
 
-N069 · Let us take five questions of the kind that comes in the paper. One. What are the four parts of a marketing information system?
+N069 · Now let us try five questions like the ones in the paper. One. What are the four parts of a marketing information system?
 
 > 1 C: "1. Four parts of an MKIS?" · H: 11 s
 

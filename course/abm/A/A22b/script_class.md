@@ -1,6 +1,6 @@
 # A22b · "Table by Table to the Best Mix: The Simplex Method" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A22b_r1.md`), corrected by Claude; every sum checked · blind listening r1: 7.5 / 9 / 9.5 / 8.5, fixed; r2: 8.5 / 9 / 9 / 9 · second listen before recording, 27 Dec 2026, r9: 7.5 / 9 / 9.5 / 9, mended, heard again · 27 Dec 2026, r10: 7 / 9 / 9 / 8, mended, heard again · second listen before recording, 27 Dec 2026, r11: 7 / 9 / 9 / 8, mended, heard again
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A22b_r1.md`), corrected by Claude; every sum checked · blind listening r1: 7.5 / 9 / 9.5 / 8.5, fixed; r2: 8.5 / 9 / 9 / 9 · second listen before recording, 27 Dec 2026, r9: 7.5 / 9 / 9.5 / 9, mended, heard again · 27 Dec 2026, r10: 7 / 9 / 9 / 8, mended, heard again · second listen before recording, 27 Dec 2026, r11: 7 / 9 / 9 / 8, mended, heard again · second listen before recording, 27 Dec 2026, r12: 8 / 8.5 / 9.5 / 8.5, passed and mended
 - Syllabus: A8.2. Facts with opened sources: `gemini_ABM_SCRIPT_A22b_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Nagavali Bank, Srikakulam: Srinivas, Kavitha, Ramesh.
@@ -34,7 +34,7 @@ N006 · Remember the numbers: housing loans X earn fifty thousand rupees each, M
 
 > 1 C: "Keep recap card compact on top strip."
 
-N007 · Step one is standard form: turn every less than or equal to wall into an exact equals equation by adding a slack variable.
+N007 · Step one is standard form: turn every less than or equal to constraint into an exact equation by adding a slack variable.
 
 > 1 C: "Step 1 card: Standard Form with Slack Variables."
 
@@ -241,7 +241,7 @@ N054a · Before we go to a full bank case, one more thing about a finished table
 
 > 1 C: "Three messages in the final table"
 
-N054b · One. An artificial variable is still in the basis, with a value above zero. Then the limits fight each other, and there is no feasible answer.
+N054b · One. An artificial variable is still in the basis, with a value above zero. Then the limits fight each other. There is no feasible answer, and the problem is called infeasible.
 
 
 > 1 C: "Artificial variable still there → infeasible"

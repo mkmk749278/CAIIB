@@ -9,7 +9,7 @@
 ## Opening
 Shalini has brought two fixed deposit receipts to Bhadra Bank. Both are for one lakh, and both say eight per cent. But one of them pays more at the end than the other. Somebody has miscalculated, she says. Come in, and look over her shoulder. Nobody has miscalculated. || JAIIB Retail Banking & Wealth Management · Module D · May / June 2027
 If the bank adds interest every quarter instead of once a year, do you get more money at the end? That was the question we left open in the last class. || Homework: interest every quarter instead of every year: more or less?
-Yes, there is more. The interest is added earlier, so it starts to earn earlier. || More: interest starts earning earlier
+Yes, there is more. The interest is added earlier, so it starts to earn interest earlier. || More: interest starts earning earlier
 ## Four steps instead of one
 Take eight per cent a year. If the interest is added every quarter, it is two per cent each time, but four times a year. || 8 % a year → 2 % each quarter, 4 times
 So we take one lakh, and multiply it by one point zero two, four times. || 1,00,000 × 1.02 × 1.02 × 1.02 × 1.02

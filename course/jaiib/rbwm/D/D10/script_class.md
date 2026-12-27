@@ -102,7 +102,7 @@ N022 · And you can also pledge your shares to get a loan.
 
 > 1 C: "Shares can be PLEDGED for a loan"
 
-N023 · A father wants to open a joint demat account with his son of eleven. Can he?
+N023 · A father wants to open a demat account in two names, his own and his son's. The boy is eleven. Can he?
 
 > 1 C: "Joint demat account: father + son of 11 → ?" · H: 6 s
 
@@ -112,7 +112,7 @@ N024 · No. The account must be in the son's name alone, and the father operates
 
 ## Managing portfolios
 
-N025 · Now somebody has many shares, and no time to look after them. He wants the bank to do it for him. That is portfolio management. The bank itself may not do it, only a company of its group.
+N025 · Now somebody has many shares, and no time to look after them. He wants the bank to do it for him. That is portfolio management. The bank itself may not do it, only a group company, with the approval of RBI.
 
 > 1 C: "PORTFOLIO MANAGEMENT: only a GROUP company, with RBI approval"
 
@@ -200,61 +200,61 @@ N045 · One last point on factoring: a bank can also invest in a factoring compa
 
 ## Other things beside
 
-N046 · When a bank does more than taking deposits and giving loans, this is called para-banking. Four such services are left, and we take them one at a time.
-
-> 1 M: "PARA-BANKING: 1 leasing · 2 work for the Government · 3 pension fund · 4 gold" · H: Other para-banking s
-
-N047 · The first is leasing. The bank buys a machine, and a company uses it and pays for the use. For the bank, that counts as a loan.
-
-> 1 C: "EQUIPMENT LEASING, hire purchase: treated as LOANS"
-
-N048 · The second is work for the Government. The bank sells government bonds to the public.
-
-> 1 C: "Retail sale of GOVERNMENT SECURITIES"
-
-N049 · It also collects taxes and pays pensions. RBI appoints it as an agency bank for that, and pays it a commission.
-
-> 1 C: "GOVERNMENT BUSINESS as AGENCY BANK of RBI: commission"
-
-N050 · The bank must send its claim for this commission to RBI within sixty days after the end of the quarter.
-
-> 1 C: "Claim within 60 DAYS after the quarter (old: 90)"
-
-N051 · If it has claimed too much, it pays penal interest, two per cent above RBI's Bank Rate.
-
-> 1 C: "Wrong claim: BANK RATE + 2 %"
-
-N052 · The third is a pension fund, but only through a subsidiary. For that its net worth must be at least five hundred crore, not a thousand crore as in insurance. It must have made a profit for three years, and its net bad loans may be at most three per cent.
-
-> 1 C: "PENSION FUND through a subsidiary: net worth Rs 500 CRORE · net NPA at most 3 %"
-
-N053 · And the fourth para-banking service is gold deposits. A bank can take gold as a deposit. The Gold Monetisation Scheme began in twenty fifteen, to use the gold that lies idle in cupboards, and to import less.
-
-> 1 C: "GOLD MONETISATION SCHEME, 2015: use idle household gold, fewer imports"
-
-N054 · The medium-term and long-term gold deposits ended in March twenty twenty-five. A bank may still offer the short-term gold deposits of up to three years.
-
-> 1 C: "Medium and long term: ENDED 26 March 2025 · short term (1 to 3 years): bank's choice"
-
-N055 · Before we practise, there is one umbrella term to remember. Banks, mutual funds, and insurers all stand between savers and borrowers. They are called financial intermediaries.
+N046 · Now look at our bank for a moment. It takes money from savers and gives it to borrowers, so it stands in the middle. Mutual funds and insurers do the same. All of them are called financial intermediaries.
 
 > 1 C: "FINANCIAL INTERMEDIARIES: banks, NBFCs, mutual funds, insurers, pension funds"
 
-N056 · RBI and SEBI are not intermediaries. They are regulators.
+N047 · But the ones who only make the rules and watch, like RBI and SEBI, are not in the middle. They are regulators.
 
 > 1 C: "NOT intermediaries: RBI, SEBI, IRDAI (regulators)"
 
-N057 · An insurance company, a bank, a mutual fund, IRDAI. Which one is not a financial intermediary?
+N048 · An insurance company, a bank, a mutual fund, IRDAI. Which one is not a financial intermediary?
 
 > 1 C: "Insurer · bank · mutual fund · IRDAI → not an intermediary?" · H: 6 s
 
-N058 · IRDAI. It watches over the insurers.
+N049 · IRDAI. It watches over the insurers.
 
 > 1 C: "IRDAI (regulator)"
 
+N050 · But a bank can also do more than stand in the middle. The extra services are called para-banking. You know two of them already, portfolio management and factoring. Four are left, a machine, the Government, a pension and gold.
+
+> 1 M: "PARA-BANKING: 1 leasing · 2 work for the Government · 3 pension fund · 4 gold" · H: Other para-banking s
+
+N051 · So first the machine. In leasing, the bank buys it, and a company uses it and pays for the use. For the bank, that counts as a loan.
+
+> 1 C: "EQUIPMENT LEASING, hire purchase: treated as LOANS"
+
+N052 · Next, the Government. The bank works for it too. It sells government bonds to the public.
+
+> 1 C: "Retail sale of GOVERNMENT SECURITIES"
+
+N053 · It also collects taxes and pays pensions. RBI appoints it as an agency bank for that, and pays it a commission.
+
+> 1 C: "GOVERNMENT BUSINESS as AGENCY BANK of RBI: commission"
+
+N054 · The bank must send its claim for this commission to RBI within sixty days after the end of the quarter.
+
+> 1 C: "Claim within 60 DAYS after the quarter (old: 90)"
+
+N055 · If it has claimed too much, it pays penal interest, two per cent above RBI's Bank Rate.
+
+> 1 C: "Wrong claim: BANK RATE + 2 %"
+
+N056 · The third is the pension. A bank may run a pension fund, but only through a subsidiary. For that, the bank's own net worth must be at least five hundred crore, not a thousand crore as in insurance. It must have made a profit for three years, and its net bad loans may be at most three per cent.
+
+> 1 C: "PENSION FUND through a subsidiary: net worth Rs 500 CRORE · net NPA at most 3 %"
+
+N057 · And the last one is gold. A bank can take gold as a deposit, just like money. That is the Gold Monetisation Scheme of twenty fifteen. Gold that lies idle in cupboards is used, and the country imports less.
+
+> 1 C: "GOLD MONETISATION SCHEME, 2015: use idle household gold, fewer imports"
+
+N058 · The medium-term and long-term gold deposits ended in March twenty twenty-five. A bank may still offer the short-term gold deposits of up to three years.
+
+> 1 C: "Medium and long term: ENDED 26 March 2025 · short term (1 to 3 years): bank's choice"
+
 ## Wyra, Errupalem Commercial Bank
 
-N059 · Now some practice. In Wyra, Navya of Errupalem Commercial Bank answers questions about services beside banking.
+N059 · Now some practice. In Wyra, Navya of Errupalem Commercial Bank answers questions at the counter all day.
 
 > 1 C: "Case: Errupalem Commercial Bank, Wyra · Navya"
 

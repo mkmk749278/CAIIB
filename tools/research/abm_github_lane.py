@@ -5,7 +5,7 @@ abm_github_lane.py pull                    copies new answers from gemini/abm-li
 import re, subprocess, sys
 from pathlib import Path
 R = Path(__file__).resolve().parents[2]; D = R / 'research/abm/tasks/github'; I = R / 'research/abm/inbox'
-LANES = '2'  # the Geminis with a GitHub connection that are free for ABM (27 Dec 2026: only 1 and 2 are connected; 1 works in Drive)
+LANES = '12'  # the Geminis with a GitHub connection (27 Dec 2026: only 1 and 2)
 def last(c):
     n = [(int(re.search(r'_r(\d+)', f.name)[1]), f) for f in I.glob(f'gemini_ABM_LISTEN_{c}_r*.md')]
     m = re.search(r'Gemini (\d)', max(n)[1].read_text()[:300]) if n else None

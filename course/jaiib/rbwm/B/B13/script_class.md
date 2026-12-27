@@ -1,6 +1,6 @@
 # B13 · "The roads of money" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Law and watcher of payment systems, NPCI, the codes (IFSC, MICR, SWIFT, MMID, LEI, RRN), demand draft, cheque truncation, launch years, who bears the loss; part of the plan of B13
+- Status: **c1.2 LOCKED (27 Dec 2026)** · 57 of 57 past questions of its syllabus points (shared points read in the sister classes too) · last two fresh listeners 9 / 9 / 9 / 9 and 9 / 9 / 9.5 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B7.1 (electronic payment systems).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027". Fraud rules in force till 31 Dec 2026; new ones from 1 Jan 2027 named.
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager), Lokesh (cashier); Mallanna (sends money to his son in Pune). Case: Upparu Commercial Bank, Vempalli: Hasini, Mr Reddy.
@@ -146,7 +146,7 @@ N032 · People who send money by phone use a shorter code, of seven digits. It i
 
 > 1 C: "MOBILE MONEY IDENTIFIER (MMID): 7 DIGITS, with the mobile number, for IMPS"
 
-N033 · Each payment by U-P-I or IMPS also gets a twelve-digit reference number. If something goes wrong, we need just that.
+N033 · Each payment by U-P-I or IMPS also gets a twelve-digit reference number. If something goes wrong, that is the number we need to trace it.
 
 > 1 C: "Each UPI / IMPS payment: 12-digit REFERENCE NUMBER (RRN)"
 
@@ -158,7 +158,7 @@ N035 · For payments of fifty crore rupees and above, both the sender and the re
 
 > 1 C: "For payments of Rs 50 CRORE and more by NEFT / RTGS, NOT for individuals"
 
-N036 · Mallanna's cousin says, a payment to his son is lost. Which number do you ask him for?
+N036 · Mallanna's cousin says a U-P-I payment to his son is lost. Which number do you ask him for?
 
 > 1 C: "UPI payment lost → which number?" · H: 6 s
 
@@ -192,7 +192,7 @@ N043 · From fifty thousand onwards, the money must come through a bank account.
 
 > 1 C: "Rs 50,000 and above: account or cheque"
 
-N044 · Someone puts exactly fifty thousand rupees in notes on the counter, for a draft. What does Lokesh say?
+N044 · Someone puts exactly fifty thousand rupees in cash on the counter, for a draft. What does Lokesh say?
 
 > 1 C: "Rs 50,000 in notes for a draft → ?" · H: 5 s
 
@@ -264,7 +264,7 @@ N060 · What disappears after your report is our loss.
 
 > 1 C: "After reporting: the bank"
 
-N061 · And if the fault was neither yours nor the bank's, a breach somewhere on the road, you have three working days to report it and bear nothing.
+N061 · And if the fault was neither yours nor the bank's, a breach at a third party, somewhere in the system, you have three working days to report it and bear nothing.
 
 > 1 C: "3. THIRD PARTY's fault: reported within 3 WORKING DAYS → ZERO"
 

@@ -20,7 +20,7 @@ And a flat in a building with ninety flats, where four similar ones were sold th
 The sales comparison method. || Sales comparison
 ## What it brings in
 The third method needs a calculation. A shop brings in three lakh rupees a year, after all costs. In this street, owners expect a return of six per cent. || Net rent Rs 3 lakh a year · expected return 6 %
-We divide the net yearly rent by this rate, that means multiplying by one hundred and dividing by the percentage number. It is called the capitalisation rate. || VALUE = net yearly rent ÷ rate (CAPITALISATION rate)
+This rate is called the capitalisation rate. We divide the net yearly rent by it, that means multiplying by one hundred and dividing by the percentage number. || VALUE = net yearly rent ÷ rate (CAPITALISATION rate)
 What is the value of the shop? || 3,00,000 ÷ 0.06 = ? || 16
 Fifty lakh. || Rs 50 lakh
 We can also ask the other way round. How much rent do I get each year, as a percentage of the price? This is the gross rental yield. || GROSS RENTAL YIELD = yearly rent ÷ price × 100
@@ -68,7 +68,7 @@ For the mall. Forty crore is still below the limit. || The MALL (Rs 50 crore or 
 ## What a buyer should see
 The bank is protected now. But who protects a buyer like Purushottam from a pretty brochure? The real estate law, RERA, the Real Estate Regulation and Development Act. || For the BUYER
 The builder must show him the approved plans, and the dates when each stage will be ready. || RERA: builder shows sanctioned plans, stages, dates
-And every three months the builder must update the authority's web page, showing how many flats are sold and how far the construction has progressed. || Web page of the authority, updated every QUARTER
+And every three months the builder must update the RERA website, showing how many flats are sold and how far the construction has progressed. || Web page of the authority, updated every QUARTER
 Before we practise, two quick exam facts from abroad. The textbook compares our protection for home buyers with two foreign rules. In England and Wales, a seller once had to prepare a folder with all the papers of the house, called the home information pack. || HOME INFORMATION PACK (HIP): England and Wales, seller's papers, stopped in 2010
 And in the United States, the Consumer Financial Protection Bureau supervises the people who arrange home loans. || USA: CONSUMER FINANCIAL PROTECTION BUREAU (CFPB) regulates mortgage brokers
 In which country did sellers need a home information pack? || Home Information Pack: which country? || 5
@@ -84,7 +84,7 @@ Fifty lakh. Thirty lakh for the first belt, and twenty lakh for the second. || 3
 Finally, the branch manager, Mrs Rego Pinto, says land loses two per cent of its value every year. Is that right? || Q4. Land loses 2 % a year? || 5
 No. Only a building loses value with age. || No: land does not depreciate
 ## Five questions, the way they come in the paper
-Let us take five questions of the kind that comes in the paper. One. What are the three methods of valuing a property? || 1. Three methods? || 9
+Now let us take five questions, the way the paper asks them. One. What are the three methods of valuing a property? || 1. Three methods? || 9
 The cost method, the sales comparison method, and the income method. || Cost · sales comparison · income
 Two. Which method looks at the frontage and the depth of a plot? || 2. Frontage and depth: which method? || 5
 The belting method. || Belting method

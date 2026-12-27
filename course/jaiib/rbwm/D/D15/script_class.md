@@ -1,6 +1,6 @@
 # D15 · "The man with the long tape" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Valuing property: three methods, rent and yield, land does not wear out, belting, floor space, farm land, business as a whole, valuers and their rules, papers for a buyer; first part of the plan of D15
+- Status: **c1.2 LOCKED (27 Dec 2026)** · 15 of 15 past questions of its syllabus points (shared points read in the sister classes too) · last two fresh listeners 9 / 8.5 / 9.5 / 9 and 9 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D7.1, D8.1, D8.2 (valuation of property; information for buyers).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Purushottam, Mr Anantha (valuer). Case: Kandaleru Commercial Bank, Rapur: Aparna, Mrs Rego Pinto.
@@ -58,7 +58,7 @@ N011 · The third method needs a calculation. A shop brings in three lakh rupees
 
 > 1 C: "Net rent Rs 3 lakh a year · expected return 6 %"
 
-N012 · We divide the net yearly rent by this rate, that means multiplying by one hundred and dividing by the percentage number. It is called the capitalisation rate.
+N012 · This rate is called the capitalisation rate. We divide the net yearly rent by it, that means multiplying by one hundred and dividing by the percentage number.
 
 > 1 C: "VALUE = net yearly rent ÷ rate (CAPITALISATION rate)"
 
@@ -240,7 +240,7 @@ N054 · The builder must show him the approved plans, and the dates when each st
 
 > 1 C: "RERA: builder shows sanctioned plans, stages, dates"
 
-N055 · And every three months the builder must update the authority's web page, showing how many flats are sold and how far the construction has progressed.
+N055 · And every three months the builder must update the RERA website, showing how many flats are sold and how far the construction has progressed.
 
 > 1 C: "Web page of the authority, updated every QUARTER"
 
@@ -300,7 +300,7 @@ N068 · No. Only a building loses value with age.
 
 ## Five questions, the way they come in the paper
 
-N069 · Let us take five questions of the kind that comes in the paper. One. What are the three methods of valuing a property?
+N069 · Now let us take five questions, the way the paper asks them. One. What are the three methods of valuing a property?
 
 > 1 C: "1. Three methods?" · H: 9 s
 

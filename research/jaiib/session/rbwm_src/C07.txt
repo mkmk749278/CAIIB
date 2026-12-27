@@ -52,7 +52,7 @@ Marketing research. || Marketing research
 ## Reckoning ahead
 The fourth part, decision support, is used the least because it works with mathematical and computer models, and many managers do not trust them. || Least used part: models ("black box")
 Some models forecast what will happen. Others answer a what-if question, and that is called simulation. || FORECASTING · WHAT-IF (simulation)
-Others look for the best way to divide the money, or the best place for a new branch. That is optimisation. || OPTIMISATION: budget, where to open a branch
+Others look for the best way to divide the budget, or the best place for a new branch. That is optimisation. || OPTIMISATION: budget, where to open a branch
 And others give each customer a score, for example how likely he is to leave us. || SCORING: credit, likely to leave
 If we pay a quarter per cent less on savings, how much money will leave the bank? Which kind of model answers this? || ¼ % less on savings → how much leaves? Which model? || 7
 A what-if model, a simulation. || What-if / simulation model
@@ -79,12 +79,12 @@ The first is a list of all complaints of last month. Which part? || Q1. Last mon
 Internal records. || Internal records
 The second is a newspaper cutting about a new rule of RBI. Which part is that? || Q2. News of an RBI rule → which part? || 5
 Marketing intelligence. || Marketing intelligence
-The third is a survey among cashew farmers, made only for this harvest. And which part is this? || Q3. Survey of cashew farmers → ? || 5
+The third is a survey among cashew farmers, done only for this harvest. And which part is this? || Q3. Survey of cashew farmers → ? || 5
 Marketing research. || Marketing research
 And Mrs Coutinho, the manager, says, our own figures are enough for us. What will she fail to see? || Q4. Only own figures → what is missed? || 7
 What other banks do, and what changes in the market. || Rivals, market, rules
 ## Five questions, the way they come in the paper
-Let us take five questions of the kind that comes in the paper. One. What are the four parts of a marketing information system? || 1. Four parts of an MKIS? || 11
+Now let us try five questions like the ones in the paper. One. What are the four parts of a marketing information system? || 1. Four parts of an MKIS? || 11
 Internal records, marketing intelligence, marketing research, and decision support. || Internal records · intelligence · research · decision support
 Two. Which part tells us about happenings outside the bank? || 2. External happenings: which part? || 5
 Marketing intelligence. || Marketing intelligence
