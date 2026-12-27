@@ -9,7 +9,7 @@
 ## Opening
 The aunt stands at the counter with her deposit slip and wants an answer. Ten per cent of the interest is missing. Who took it, and where is it now? || 10% MISSING: who took it, where is it?
 We took it, Zakira says honestly. And today it lies with the government, under your name, aunt. || the BANK took it → GOVERNMENT, on HER PAN
-Today you learn this work, which many of you will do yourselves at the counter. First the tax that the payer keeps back. And then its brother, the tax that a seller collects. || TDS, tax DEDUCTED at source → TCS, tax COLLECTED at source
+Today you learn this work, which many of you will do yourselves at the counter. First, Tax Deducted at Source, or TDS. That is the tax that the payer keeps back. And then its brother, Tax Collected at Source, or TCS. That is the tax that a seller collects. || TDS, tax DEDUCTED at source → TCS, tax COLLECTED at source
 ## Whose job it is
 The idea is simple. Tax is easiest to get where the money flows. So whoever pays out keeps a part of it back and sends it to the government. || TDS: at the moment of PAYMENT
 Who does the work, the one who pays or the one who receives? Always the payer. He calculates, he deducts, and he deposits. || PAYER = DEDUCTOR: calculates, deducts, deposits
@@ -21,7 +21,7 @@ The school. || the SCHOOL
 Who gets the credit for the tax that was deducted? || CREDIT for: ? || 7
 The one who received the money. || the RECEIVER
 ## Salary
-Let us begin with Zakira's own salary. It stands in section three hundred and ninety-two. In old papers one hundred and ninety-two. || SALARY: SECTION 392 (old: 192)
+Let us begin with Zakira's own salary. It comes under section three hundred and ninety-two. In old papers, one hundred and ninety-two. || SALARY: SECTION 392 (old: 192)
 There is no fixed rate here. The bank estimates her tax for the whole year and spreads it over the months. The law calls it the average rate. || at the AVERAGE RATE on the estimated INCOME
 And when? In the month in which the salary is paid. || at the time of PAYMENT
 Nearly everything else stands today in a single section, three hundred and ninety-three. In the old law these were dozens of sections. || all OTHER payments: SECTION 393
@@ -48,17 +48,17 @@ Somebody has thirty thousand rupees of savings interest. TDS? || SAVINGS INTERES
 None. But it is taxable. || NO, but TAXABLE
 ## Other payments
 There are five more payments that the paper likes. For each of them you need the line and the rate. || 5 more: LINE + RATE
-Rent. Up to fifty thousand rupees a month nothing happens. Above that it is ten per cent for a building if a firm pays, and two per cent if an ordinary person pays. || RENT: above Rs 50,000 a MONTH · BUILDING 10% (business) · 2% (ordinary person)
+Rent. Up to fifty thousand rupees a month, no TDS is deducted. Above that it is ten per cent for a building if a firm pays, and two per cent if an ordinary person pays. || RENT: above Rs 50,000 a MONTH · BUILDING 10% (business) · 2% (ordinary person)
 For rented machines it is two per cent. || RENT of MACHINES: 2%
 Contractors, for example the man who paints your bank. One per cent if he works alone, two per cent if it is a company. || CONTRACTOR: 1% INDIVIDUAL, HUF · 2% others
 But only if a bill is above thirty thousand, or all the bills of the year are above one lakh. || single > Rs 30,000 or year > Rs 1,00,000
 Land and houses. If the price is fifty lakh or more, the buyer keeps back one per cent. If the stamp value is higher than the price, you take that one. || PROPERTY from Rs 50 LAKH: 1% of the PRICE or STAMP VALUE, whichever is HIGHER
 And this buyer needs no TAN. He does it perhaps once in his life, so his PAN is enough. Old papers call it section one hundred and ninety-four I-A. || no TAN needed: PAN is enough (old: 194-IA)
 Cash at the counter. If somebody takes out more than one crore in cash in a year, the bank keeps two per cent of the part above. For a co-operative society the line is three crore. || CASH WITHDRAWAL: 2% above Rs 1 CRORE · CO-OPERATIVE SOCIETY Rs 3 CRORE (old: 194N)
-And dividends. Above ten thousand rupees the company deducts ten per cent. It used to be five thousand. || DIVIDEND: 10% above Rs 10,000 (old: 5,000)
+And dividends, which are taxed under income from other sources. Above ten thousand rupees the company deducts ten per cent. It used to be five thousand. || DIVIDEND: 10% above Rs 10,000 (old: 5,000)
 Sankari buys a plot. The price is sixty lakh, and the stamp value sixty-two lakh. How much does she keep back? || PRICE 60 LAKH, STAMP VALUE 62 LAKH: TDS? || 13
 Sixty-two thousand rupees. One per cent of the higher number. || 1% × 62,00,000 = Rs 62,000
-A lonely painter sends one bill for forty thousand. How much do we keep? || PAINTER, one BILL 40,000: TDS? || 9
+An individual painter working on his own sends one bill for forty thousand. How much do we keep? || PAINTER, one BILL 40,000: TDS? || 9
 Four hundred rupees. || 1% = Rs 400
 Which payer needs no TAN, the employer or the buyer of a house? || no TAN: EMPLOYER or HOUSE BUYER? || 7
 The buyer of a house. || HOUSE BUYER
@@ -81,9 +81,9 @@ None. || NO
 Who sends the money to the government in TCS, the buyer or the seller? || TCS: who deposits? || 6
 The seller. || the SELLER
 ## Four times a year
-Whoever deducts must also report it, every three months. For April to June the last day is the thirty-first of July. || QUARTERLY TDS RETURN: April to June → 31 JULY
+Now for reporting. Whoever deducts TDS must also file a return every three months. For April to June, the last date is the thirty-first of July. || QUARTERLY TDS RETURN: April to June → 31 JULY
 The form for salaries has a new number too, one hundred and forty. Older papers write twenty-four Q for salaries, and twenty-six Q for the rest. || FORM 140 family (old: 24Q SALARY, 26Q others)
-Until when must the return for April to June be sent? || Q1 RETURN: last DATE? || 7
+By what date must the return for April to June be sent? || Q1 RETURN: last DATE? || 7
 Until the thirty-first of July. || 31 JULY
 ## Sulur, Kowsika Bank
 Now let us test you in Sulur, near the airfield. At Kowsika Bank, Musthafa has the TDS list on his desk, and Rajathi checks him, line by line. || Kowsika Bank, Sulur

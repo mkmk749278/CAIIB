@@ -48,7 +48,7 @@ N009 · And how much does she pay in September?
 
 > 1 C: "by SEPTEMBER 45%: pays now ?" · H: 14 s
 
-N010 · Twelve thousand. Forty-five per cent is eighteen thousand, and six are paid already.
+N010 · Twelve thousand. Forty-five per cent is eighteen thousand, and six thousand is already paid.
 
 > 1 C: "18,000 − 6,000 = Rs 12,000"
 
@@ -60,7 +60,7 @@ N012 · But if the aunt opened a shop, she would have to pay in advance too.
 
 > 1 C: "with a BUSINESS: must pay"
 
-N013 · Whoever pays too late or too little pays interest. For the first two dates there is a little mercy, twelve and thirty-six per cent are enough to be left alone.
+N013 · Whoever pays too late or too little pays interest. For the first two dates there is a small relief: no interest is charged if you have paid at least twelve per cent by June and thirty-six per cent by September.
 
 > 1 C: "late or short: INTEREST · enough for safety: JUNE 12%, SEPTEMBER 36%"
 
@@ -94,7 +94,7 @@ N020 · Ten thousand rupees.
 
 ## Firms
 
-N021 · Now let us look at people who are not human beings. If Sankari and her brother found a partnership, the firm pays itself.
+N021 · Now let us look at taxpayers who are not individuals. If Sankari and her brother start a partnership, the firm pays tax on its own.
 
 > 1 C: "FIRM: pays its OWN tax"
 
@@ -106,7 +106,7 @@ N023 · A limited liability partnership is taxed in the same way. In the options
 
 > 1 C: "LLP = treated as a FIRM: 30%"
 
-N024 · Above one crore of income a surcharge of twelve per cent is added. And the cess of four per cent always.
+N024 · Above one crore of income, a surcharge of twelve per cent is added on the tax. And the cess of four per cent is always added on top.
 
 > 1 C: "+ SURCHARGE 12% above Rs 1 CRORE · + CESS 4%"
 
@@ -144,7 +144,7 @@ N032 · An Indian company normally pays thirty per cent. If its turnover was not
 
 > 1 C: "DOMESTIC COMPANY: 30% · turnover up to Rs 400 CRORE: 25%"
 
-N033 · But it can choose a lower rate, twenty-two per cent. For that it gives up most of its special benefits.
+N033 · But under section two hundred, called one hundred and fifteen B-A-A in older papers, it can choose a lower rate of twenty-two per cent, giving up most of its special benefits.
 
 > 1 C: "OPTION: 22%, section 200 (old: 115BAA)"
 
@@ -260,7 +260,7 @@ N060 · The same with farm income. It is in the profit, and it is never taxed.
 
 > 1 C: "AGRICULTURAL INCOME: permanent too"
 
-N061 · The rule stands in accounting standard twenty-two. It looks at the profit and loss account, and speaks of timing differences.
+N061 · This rule is given in accounting standard twenty-two. It looks at the profit and loss account and calls them timing differences.
 
 > 1 C: "AS 22: PROFIT AND LOSS approach, TIMING differences"
 
@@ -272,7 +272,7 @@ N063 · With our machine, nine lakh in the books, and seven lakh fifty thousand 
 
 > 1 C: "9,00,000 − 7,50,000 = 1,50,000: same result"
 
-N064 · And in the balance sheet such an item always stands among the non-current ones, even if it reverses within a year.
+N064 · And in the balance sheet, deferred tax is always shown as non-current, even if it reverses within a year.
 
 > 1 C: "Ind AS 1: always NON-CURRENT"
 

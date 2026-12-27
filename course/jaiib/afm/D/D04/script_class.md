@@ -62,7 +62,7 @@ N012 · The largest heap is the savings. In the old law eighty C, today section 
 
 > 1 C: "SAVINGS: 80C → now SECTION 123, SCHEDULE XV"
 
-N013 · What is in it? The premium for a life insurance. The provident fund, the one of the employer and the public one. National savings certificates.
+N013 · What is in it? Life insurance premium. Employee provident fund and public provident fund. National savings certificates.
 
 > 1 C: "LIFE INSURANCE premium · EPF, PPF · NSC"
 
@@ -78,7 +78,7 @@ N016 · For all of it together there is one limit, one lakh fifty thousand rupee
 
 > 1 C: "LIMIT for ALL together: Rs 1,50,000"
 
-N017 · The pension plan of an insurance company belongs to it as well, and the normal payment into the National Pension System. All under the same roof.
+N017 · An insurance company's pension plan, old eighty C-C-C, belongs to it as well, and the normal payment into the National Pension System, old eighty C-C-D one. All under the same roof.
 
 > 1 C: "80C + 80CCC + 80CCD(1) = together Rs 1,50,000 (old: 80CCE)"
 
@@ -158,7 +158,7 @@ N035 · None.
 
 ## Studies, gifts, and a first house
 
-N036 · Now an education loan. Here it is the interest that is taken off, and there is no highest amount.
+N036 · Now an education loan, old section eighty E. Here it is the interest that is taken off, and there is no highest amount.
 
 > 1 C: "EDUCATION LOAN: 80E → now SECTION 129 · only the INTEREST, NO LIMIT"
 
@@ -174,11 +174,11 @@ N039 · Depending on the institution the whole gift counts, or half of it.
 
 > 1 C: "100% or 50%"
 
-N040 · And in cash at most two thousand rupees. Whoever gives more than that must pay it by bank.
+N040 · And in cash, at most two thousand rupees. If you give more than two thousand in cash, no deduction is allowed, you must pay it through a bank.
 
 > 1 C: "CASH: at most Rs 2,000"
 
-N041 · Then there was a small gift for first-time house buyers, another fifty thousand of interest. But only for loans that were given between April twenty sixteen and March twenty seventeen.
+N041 · There was also an extra deduction for first-time house buyers, another fifty thousand rupees of home loan interest. But only for loans that were given between April twenty sixteen and March twenty seventeen.
 
 > 1 C: "FIRST HOUSE: 80EE → now 130 · Rs 50,000 extra INTEREST · LOAN from 1 April 2016 to 31 March 2017"
 
@@ -216,7 +216,7 @@ N049 · School books do not count, and neither do guides, newspapers and diaries
 
 > 1 C: "not: TEXTBOOKS, GUIDES, JOURNALS, NEWSPAPERS"
 
-N050 · And if he gets his royalty by the copy, only up to fifteen per cent of the value of the books sold is looked at.
+N050 · And if he gets his royalty per copy, only up to fifteen per cent of the value of the books sold counts for the deduction.
 
 > 1 C: "ROYALTY counted up to 15% of the BOOKS SOLD, unless a LUMP SUM"
 
@@ -304,7 +304,7 @@ N070 · Whether he really had costs does not matter.
 
 > 1 C: "no matter how much he SPENT"
 
-N071 · But do not mix it up. This is for the person himself. If somebody looks after a disabled son or mother, that is another section, the old eighty D-D.
+N071 · But do not mix it up. This section, the old eighty U, is for the person himself. If somebody looks after a disabled son or mother, that is another section, the old eighty D-D.
 
 > 1 C: "80U: the PERSON HIMSELF · 80DD: a disabled DEPENDANT"
 

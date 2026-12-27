@@ -11,7 +11,7 @@ Esakkiammal pulls a jar from the back row and blows the dust off. Lemon, she rea
 This jar has cost garlic, oil, salt and work in March, and it has not brought a rupee since then. Money that stands still. || STOCK = money that stands still
 Today we measure speed. How quickly does stock become a sale, a sale become cash, and how soon do we have to pay our suppliers? Three speeds, and one way to count them all. || SPEED: 1 STOCK · 2 DEBTORS · 3 CREDITORS → turnover in TIMES, period in DAYS
 ## The jar
-We want to know how many times in the year the shed was sold empty. Take what the sold goods have cost. Nine lakh. || COST OF GOODS SOLD: 9,00,000
+We want to know how many times in a year the whole stock in the shed is sold and replaced. Take what the sold goods have cost. Nine lakh. || COST OF GOODS SOLD: 9,00,000
 And how much stock is there usually? In April it was one lakh twenty thousand, and now one lakh eighty thousand. What is the average? || opening 1,20,000 · closing 1,80,000: AVERAGE? || 9
 One lakh fifty thousand. || (1,20,000 + 1,80,000) ÷ 2 = 1,50,000
 Now divide the nine lakh by it. || 9,00,000 ÷ 1,50,000
@@ -48,7 +48,7 @@ If it becomes slower from year to year, what does the owner do? She looks at who
 Now the full sum, as the paper sets it. Sales are twenty lakh, cash sales are five lakh, opening debtors are two lakh forty thousand, and closing debtors are three lakh sixty thousand. || SALES 20,00,000 · CASH 5,00,000 · debtors 2,40,000 → 3,60,000
 Credit sales, fifteen lakh. And the average of the debtors? || AVERAGE DEBTORS = ? || 8
 Three lakh. || Rs 3,00,000
-So five times. How many days? || 360 ÷ 5 = ? || 8
+So five times a year. Taking a year of three hundred and sixty days, how many days is that? || 360 ÷ 5 = ? || 8
 Seventy-two. || 72 days
 And if the question says three hundred and sixty-five, then seventy-three. Always look which year they want. || 365 days → 73
 Credit sales one lakh twenty thousand, debtors twenty thousand, bills receivable ten thousand. The debtors turnover? || CREDIT SALES 1,20,000 · DEBTORS 20,000 · BILLS 10,000: TURNOVER? || 11
@@ -64,7 +64,7 @@ So for how many days must somebody else bridge the gap? || the GAP: how many day
 Sixty. And this somebody is the bank. || 60 days = WORKING CAPITAL loan
 ## The large wheels
 You can ask the whole business the same question. Sankari's sales are fifteen lakh. || SALES 15,00,000
-Her shed and machine are worth six lakh. Fifteen divided by six? || FIXED ASSETS TURNOVER = 15 ÷ 6 = ? || 8
+For the fixed assets turnover ratio, her shed and machine are worth six lakh. Fifteen divided by six? || FIXED ASSETS TURNOVER = 15 ÷ 6 = ? || 8
 Two point five. Each rupee in the machine makes two and a half rupees of sales. || 2.5 times
 All her assets are twelve lakh. Fifteen divided by twelve? || TOTAL ASSETS TURNOVER = 15 ÷ 12 = ? || 8
 One point two five. || 1.25 times

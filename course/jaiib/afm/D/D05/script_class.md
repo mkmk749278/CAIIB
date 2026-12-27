@@ -18,7 +18,7 @@ N002 · We took it, Zakira says honestly. And today it lies with the government,
 
 > 1 C: "the BANK took it → GOVERNMENT, on HER PAN"
 
-N003 · Today you learn this work, which many of you will do yourselves at the counter. First the tax that the payer keeps back. And then its brother, the tax that a seller collects.
+N003 · Today you learn this work, which many of you will do yourselves at the counter. First, Tax Deducted at Source, or TDS. That is the tax that the payer keeps back. And then its brother, Tax Collected at Source, or TCS. That is the tax that a seller collects.
 
 > 1 C: "TDS, tax DEDUCTED at source → TCS, tax COLLECTED at source"
 
@@ -62,7 +62,7 @@ N012 · The one who received the money.
 
 ## Salary
 
-N013 · Let us begin with Zakira's own salary. It stands in section three hundred and ninety-two. In old papers one hundred and ninety-two.
+N013 · Let us begin with Zakira's own salary. It comes under section three hundred and ninety-two. In old papers, one hundred and ninety-two.
 
 > 1 C: "SALARY: SECTION 392 (old: 192)"
 
@@ -166,7 +166,7 @@ N037 · There are five more payments that the paper likes. For each of them you 
 
 > 1 C: "5 more: LINE + RATE"
 
-N038 · Rent. Up to fifty thousand rupees a month nothing happens. Above that it is ten per cent for a building if a firm pays, and two per cent if an ordinary person pays.
+N038 · Rent. Up to fifty thousand rupees a month, no TDS is deducted. Above that it is ten per cent for a building if a firm pays, and two per cent if an ordinary person pays.
 
 > 1 C: "RENT: above Rs 50,000 a MONTH · BUILDING 10% (business) · 2% (ordinary person)"
 
@@ -194,7 +194,7 @@ N044 · Cash at the counter. If somebody takes out more than one crore in cash i
 
 > 1 C: "CASH WITHDRAWAL: 2% above Rs 1 CRORE · CO-OPERATIVE SOCIETY Rs 3 CRORE (old: 194N)"
 
-N045 · And dividends. Above ten thousand rupees the company deducts ten per cent. It used to be five thousand.
+N045 · And dividends, which are taxed under income from other sources. Above ten thousand rupees the company deducts ten per cent. It used to be five thousand.
 
 > 1 C: "DIVIDEND: 10% above Rs 10,000 (old: 5,000)"
 
@@ -206,7 +206,7 @@ N047 · Sixty-two thousand rupees. One per cent of the higher number.
 
 > 1 C: "1% × 62,00,000 = Rs 62,000"
 
-N048 · A lonely painter sends one bill for forty thousand. How much do we keep?
+N048 · An individual painter working on his own sends one bill for forty thousand. How much do we keep?
 
 > 1 C: "PAINTER, one BILL 40,000: TDS?" · H: 9 s
 
@@ -294,7 +294,7 @@ N068 · The seller.
 
 ## Four times a year
 
-N069 · Whoever deducts must also report it, every three months. For April to June the last day is the thirty-first of July.
+N069 · Now for reporting. Whoever deducts TDS must also file a return every three months. For April to June, the last date is the thirty-first of July.
 
 > 1 C: "QUARTERLY TDS RETURN: April to June → 31 JULY"
 
@@ -302,7 +302,7 @@ N070 · The form for salaries has a new number too, one hundred and forty. Older
 
 > 1 C: "FORM 140 family (old: 24Q SALARY, 26Q others)"
 
-N071 · Until when must the return for April to June be sent?
+N071 · By what date must the return for April to June be sent?
 
 > 1 C: "Q1 RETURN: last DATE?" · H: 7 s
 

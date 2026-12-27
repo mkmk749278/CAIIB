@@ -18,7 +18,7 @@ N002 · It is, and this is the clever thing about this tax. Today she shows you 
 
 > 1 C: "one MONTH in Sankari's workshop"
 
-N003 · First, who must take part at all. Then when the tax falls due, and how the part comes back. And at the end the returns with their dates.
+N003 · First, who must register for GST. Then when the tax falls due, and how you get your tax credit back. And at the end, the returns and their due dates.
 
 > 1 C: "REGISTER → WHEN → CREDIT → RETURNS"
 
@@ -112,7 +112,7 @@ N024 · No.
 
 ## When does it fall due?
 
-N025 · Now we need a date. For goods it is the date of the invoice. If the invoice comes late, it is the day on which the goods had to leave with one.
+N025 · Now, when does the tax fall due, the time of supply? For goods, it is the date of the invoice. If the invoice is late, it is the date on which the goods were dispatched.
 
 > 1 C: "GOODS: INVOICE DATE, or the LAST DAY for the invoice, whichever is EARLIER"
 
@@ -234,7 +234,7 @@ N053 · Composite.
 
 ## The returns
 
-N054 · Every month two letters go to the State. The first is called G-S-T-R one. In it stands every sale, with each invoice, and also the later corrections.
+N054 · Every month two returns go to the government. The first is called G-S-T-R one. It lists every sale, invoice by invoice, along with any later corrections.
 
 > 1 C: "GSTR-1: OUTWARD SUPPLIES: INVOICES, DEBIT and CREDIT NOTES"
 
@@ -250,7 +250,7 @@ N057 · Whoever has a turnover up to five crore may choose to send both only onc
 
 > 1 C: "up to Rs 5 CRORE: QUARTERLY, GSTR-1 on the 13th (QRMP) · old Rs 1.5 CRORE"
 
-N058 · And between these two there are two sheets that you only read. Two A changes every day while suppliers send their bills. Two B is a picture taken once a month, and from it you take your credit.
+N058 · And between these two are two read-only statements. G-S-T-R two A changes every day as suppliers file their bills. G-S-T-R two B is a fixed monthly snapshot, and from it you take your credit.
 
 > 1 C: "GSTR-2A: changes daily · GSTR-2B: fixed, monthly, for ITC · only to READ"
 
@@ -388,7 +388,7 @@ N090 · The invoice, the goods, the tax paid by the supplier, and her own return
 
 > 1 C: "INVOICE · RECEIVED · TAX PAID · RETURN"
 
-N091 · Name the two monthly returns with their days.
+N091 · What are the two monthly returns called, and on which days are they due?
 
 > 1 C: "2 RETURNS = ?" · H: 10 s
 

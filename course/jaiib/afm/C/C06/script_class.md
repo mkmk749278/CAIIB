@@ -24,7 +24,7 @@ N003 · Today we measure speed. How quickly does stock become a sale, a sale bec
 
 ## The jar
 
-N004 · We want to know how many times in the year the shed was sold empty. Take what the sold goods have cost. Nine lakh.
+N004 · We want to know how many times in a year the whole stock in the shed is sold and replaced. Take what the sold goods have cost. Nine lakh.
 
 > 1 C: "COST OF GOODS SOLD: 9,00,000"
 
@@ -168,7 +168,7 @@ N038 · Three lakh.
 
 > 1 C: "Rs 3,00,000"
 
-N039 · So five times. How many days?
+N039 · So five times a year. Taking a year of three hundred and sixty days, how many days is that?
 
 > 1 C: "360 ÷ 5 = ?" · H: 8 s
 
@@ -228,7 +228,7 @@ N052 · You can ask the whole business the same question. Sankari's sales are fi
 
 > 1 C: "SALES 15,00,000"
 
-N053 · Her shed and machine are worth six lakh. Fifteen divided by six?
+N053 · For the fixed assets turnover ratio, her shed and machine are worth six lakh. Fifteen divided by six?
 
 > 1 C: "FIXED ASSETS TURNOVER = 15 ÷ 6 = ?" · H: 8 s
 

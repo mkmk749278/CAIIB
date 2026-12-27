@@ -9,7 +9,7 @@
 ## Opening
 Every month Sankari pays GST to the State. But she pays only a small part of what stands on her bills. Is that allowed? || SANKARI pays only a PART: allowed?
 It is, and this is the clever thing about this tax. Today she shows you her own month, from the jars she buys to the pickle she sells. || one MONTH in Sankari's workshop
-First, who must take part at all. Then when the tax falls due, and how the part comes back. And at the end the returns with their dates. || REGISTER → WHEN → CREDIT → RETURNS
+First, who must register for GST. Then when the tax falls due, and how you get your tax credit back. And at the end, the returns and their due dates. || REGISTER → WHEN → CREDIT → RETURNS
 ## Who must register
 Small sellers are left in peace. Whoever sells only goods, and only inside the State, must register above forty lakh of turnover a year. || only GOODS: above Rs 40 LAKH
 Whoever sells services, or goods and services together, already above twenty lakh. || SERVICES or MIXED: above Rs 20 LAKH
@@ -34,7 +34,7 @@ The composition dealer. || COMPOSITION DEALER
 May he write eighteen per cent on his bill? || COMPOSITION: GST on the BILL? || 6
 No. || NO
 ## When does it fall due?
-Now we need a date. For goods it is the date of the invoice. If the invoice comes late, it is the day on which the goods had to leave with one. || GOODS: INVOICE DATE, or the LAST DAY for the invoice, whichever is EARLIER
+Now, when does the tax fall due, the time of supply? For goods, it is the date of the invoice. If the invoice is late, it is the date on which the goods were dispatched. || GOODS: INVOICE DATE, or the LAST DAY for the invoice, whichever is EARLIER
 The payment does not matter for goods. Not even an advance. || PAYMENT, ADVANCE: do not count for GOODS
 From the paper. The goods are delivered on the sixteenth of July. The invoice is written on the eighteenth, and the money comes on the twenty-eighth. Which day counts? || DELIVERY 16 JULY · INVOICE 18 · PAID 28: which DAY? || 12
 The sixteenth. The invoice should have been there by then. || 16 JULY
@@ -66,11 +66,11 @@ But pickle, spoon and candle do not belong together. This is a mixed supply, and
 A cupboard is sold with delivery to the house. Composite or mixed? || CUPBOARD + DELIVERY: ? || 8
 Composite. || COMPOSITE
 ## The returns
-Every month two letters go to the State. The first is called G-S-T-R one. In it stands every sale, with each invoice, and also the later corrections. || GSTR-1: OUTWARD SUPPLIES: INVOICES, DEBIT and CREDIT NOTES
+Every month two returns go to the government. The first is called G-S-T-R one. It lists every sale, invoice by invoice, along with any later corrections. || GSTR-1: OUTWARD SUPPLIES: INVOICES, DEBIT and CREDIT NOTES
 It is due on the eleventh of the next month. || GSTR-1: 11th of the next MONTH
 The second is G-S-T-R three B. It is the summary, and with it the money is paid. That is due on the twentieth. || GSTR-3B: SUMMARY + PAYMENT: 20th
 Whoever has a turnover up to five crore may choose to send both only once a quarter. The first then on the thirteenth. In older papers the line stood at one and a half crore. || up to Rs 5 CRORE: QUARTERLY, GSTR-1 on the 13th (QRMP) · old Rs 1.5 CRORE
-And between these two there are two sheets that you only read. Two A changes every day while suppliers send their bills. Two B is a picture taken once a month, and from it you take your credit. || GSTR-2A: changes daily · GSTR-2B: fixed, monthly, for ITC · only to READ
+And between these two are two read-only statements. G-S-T-R two A changes every day as suppliers file their bills. G-S-T-R two B is a fixed monthly snapshot, and from it you take your credit. || GSTR-2A: changes daily · GSTR-2B: fixed, monthly, for ITC · only to READ
 For the whole year there is G-S-T-R nine, until the thirty-first of December. || GSTR-9: ANNUAL RETURN, 31 DECEMBER
 And our composition dealer? He pays on a form C-M-P eight, by the eighteenth after the quarter. His yearly return is G-S-T-R four, by the thirtieth of April. || COMPOSITION: CMP-08, 18th after the QUARTER · GSTR-4, 30 APRIL
 And if you pay late? Then it costs interest, eighteen per cent a year. Seventeen past questions wanted this one number. || LATE PAYMENT: INTEREST 18% a YEAR, section 50
@@ -106,7 +106,7 @@ A composite supply. || COMPOSITE SUPPLY
 Walk through Sankari's month once more. || M: REGISTER: goods 40, services 20 lakh → COMPOSITION up to 1.5 crore, no credit → WHEN: invoice date, for services payment too → CREDIT: SALES − PURCHASES, supplier in 180 days → GSTR-1 on the 11th → GSTR-3B on the 20th → GSTR-9 31 December → LATE: 18% a year
 What does she need for the credit? || for ITC = ? || 12
 The invoice, the goods, the tax paid by the supplier, and her own return. || INVOICE · RECEIVED · TAX PAID · RETURN
-Name the two monthly returns with their days. || 2 RETURNS = ? || 10
+What are the two monthly returns called, and on which days are they due? || 2 RETURNS = ? || 10
 G-S-T-R one on the eleventh. G-S-T-R three B on the twentieth. || GSTR-1: 11th · GSTR-3B: 20th
 Thenmozhi has listened to all this with big eyes. We are a business too, she says. So why is there no GST on the interest of a loan? || is there GST on LOAN INTEREST?
 And who pays when the seller has never heard of GST? || next: GST and the BANK

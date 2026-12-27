@@ -58,7 +58,7 @@ Divided by nine lakh? || 2,40,000 ÷ 9,00,000 = ? || 10
 Twenty-six point six seven per cent. Return on capital employed, or return on investment. || RETURN ON CAPITAL EMPLOYED (ROCE) = RETURN ON INVESTMENT (ROI) = EBIT ÷ CAPITAL EMPLOYED = 26.67%
 And only for Sankari? Then we take what is left after us and after the tax, and only her five lakh. || RETURN ON EQUITY (ROE) = PAT ÷ EQUITY
 One lakh fifty thousand divided by five lakh? || 1,50,000 ÷ 5,00,000 = ? || 8
-Thirty per cent. || 30%
+Thirty per cent. That is Sankari's return on equity, or ROE. || 30%
 Why is thirty more than twenty-six? Because our money costs her less than it earns for her. The difference goes to her. || borrowed money costs LESS than 26.67% → more for the OWNER
 Our loan costs fifteen per cent, and the business earns more than twenty-six, that is good leverage. If the business earned only ten, the loan would eat into her own return. || return ABOVE the cost of debt: ROE rises · BELOW: ROE falls
 Ten lakh put into a project, and one lakh fifty thousand of profit. The return on investment? || PROFIT 1,50,000 ÷ INVESTMENT 10,00,000 = ? || 8
@@ -68,7 +68,7 @@ Both statements: the profit comes from the profit and loss account, and the capi
 ## Three small levers
 A company called DuPont once asked, why is our return on equity good, and why is it bad in another year? And it took the ratio apart into three. || DUPONT: ROE = 3 levers
 First the margin. How much of each rupee stays? Ten per cent. || 1. NET PROFIT MARGIN = PAT ÷ SALES = 10%
-Second, the speed, called asset turnover: how much does each rupee of assets sell? One point two five. || 2. ASSET TURNOVER = SALES ÷ TOTAL ASSETS = 1.25
+Second, the speed, called asset turnover: how much does each rupee of assets sell? Fifteen lakh divided by twelve lakh, one point two five. || 2. ASSET TURNOVER = SALES ÷ TOTAL ASSETS = 1.25
 Third, the borrowed part, called the equity multiplier: how many rupees of assets stand on each rupee of her own? Twelve divided by five, two point four. || 3. EQUITY MULTIPLIER = TOTAL ASSETS ÷ EQUITY = 2.4
 Ten per cent, times one point two five, times two point four. How much is it? || 10% × 1.25 × 2.4 = ? || 11
 Thirty per cent, the same as before. || 30% ✓
@@ -83,10 +83,10 @@ Its operating expenses are one lakh twenty thousand. The operating profit ratio?
 Ten per cent. || 80,000 ÷ 8,00,000 = 10%
 And the operating ratio, without calculating? || OPERATING RATIO? || 6
 Ninety. || 90%
-Shop two has a profit after tax of sixty thousand, equity of four lakh. Nazar divides by all assets. What should stand below for the return on equity? || ROE: 60,000 ÷ ? || 7
+Shop two has a profit after tax of sixty thousand and equity of four lakh. Nazar divides by total assets. What should be in the denominator for return on equity? || ROE: 60,000 ÷ ? || 7
 The equity. || EQUITY: 60,000 ÷ 4,00,000 = 15%
 ## Five questions, the way the paper asks them
-The coin still lies there, whoever answers all five may keep it. First. What is the denominator of the net profit ratio? || 1. NET PROFIT RATIO: the DENOMINATOR? || 6
+Back at Marimuthu's table, the coin still lies there, and whoever answers all five may keep it. First. What is the denominator of the net profit ratio? || 1. NET PROFIT RATIO: the DENOMINATOR? || 6
 Net sales. || NET SALES
 Second. Operating ratio seventy-eight per cent. The operating profit ratio? || 2. OPERATING RATIO 78%: OPERATING PROFIT RATIO? || 7
 Twenty-two. || 22%

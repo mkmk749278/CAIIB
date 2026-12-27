@@ -50,7 +50,7 @@ A private company needs two members, and may have two hundred. It does not sell 
 A public company needs seven, and has no limit. || PUBLIC: minimum 7 · NO maximum
 And beware. If a public company owns a private one, the law treats the small one as public too. || subsidiary of a PUBLIC company = deemed PUBLIC
 Now, what if Sankari wants a company all by herself without a second member? Can the law allow that? || a company with ONE member? || 6
-Yes. A one person company. In law it is a private company. || 6. ONE PERSON COMPANY (OPC) = a PRIVATE company
+Yes, a one person company, which sits on the same private-company board because in law it is a private company. || 6. ONE PERSON COMPANY (OPC) = a PRIVATE company
 Somebody must stand ready if she dies, so she names a person in writing, a nominee, and that person agrees. || NOMINEE with written consent
 Isn't that the same as her shop today? No. Her shop is Sankari herself. The one person company is somebody else, even if she alone owns it. || OPC ≠ SOLE PROPRIETORSHIP: the OPC is a separate legal person
 How many members does a public company need at least? || PUBLIC COMPANY: minimum members? || 6
@@ -67,7 +67,7 @@ One. || 1
 Now put the seven boards in two rows. Which three are not persons of their own? || which THREE have NO separate legal personality? || 10
 The sole proprietorship, the family business and the partnership firm. || SOLE PROPRIETORSHIP · HUF · PARTNERSHIP FIRM
 ## When does a business live long?
-Sankari listens, and then she asks something that is on no board. Which of them lives longest? || which business LASTS?
+Now that all seven legal forms are clear, Sankari asks one practical finance question that decides survival for any of them: which business actually lasts the longest? || which business LASTS?
 That does not depend on the name. Her money has a price, the interest of the bank, and what she herself wants for her savings. Cost of capital. || COST OF CAPITAL: the price of all the money in the business
 If the business earns more than this price, it lives. If it earns less, it eats itself up, slowly, even if there is a profit on paper. || survives in the long run: RETURN > COST OF CAPITAL
 The money costs twelve per cent, and the business earns ten. Can it last? || cost 12% · return 10%: can it LAST? || 7
@@ -77,7 +77,7 @@ Now let us test you at the edge of the forest, where an elephant sometimes block
 A homestay belongs to three brothers in partnership. Two have gone abroad. The loan is not paid. || PARTNERSHIP of 3 brothers · 2 abroad · loan not paid
 How much may the bank ask of the third brother? || from the 3rd brother: how much? || 7
 The whole loan. || ALL
-Sixty friends want to found a partnership for a resort. || 60 friends, PARTNERSHIP
+Sixty friends want to start a partnership firm for a resort. || 60 friends, PARTNERSHIP
 Can they? || Allowed? || 7
 No. Fifty is the limit. They can take an LLP. || NO: maximum 50 → LLP
 A guide has a one person company, and it goes bankrupt. Is his own house in danger? || OPC bankrupt: the owner's HOUSE? || 7

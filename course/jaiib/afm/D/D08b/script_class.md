@@ -58,7 +58,7 @@ N011 · The one on the credit card.
 
 ## Where was the service given?
 
-N012 · A bank branch in Tenkasi sends its fee to a customer in Kerala. Is that a sale within the State, or across the border?
+N012 · A bank branch in Tenkasi charges a fee to a customer in Kerala. Is that a supply within the State, or across the border?
 
 > 1 C: "BRANCH in TENKASI, CUSTOMER in KERALA"
 
@@ -88,7 +88,7 @@ N018 · Now turn the thing round. Normally the seller collects the tax and sends
 
 > 1 C: "FORWARD CHARGE: the SUPPLIER pays"
 
-N019 · But a cotton farmer knows nothing of invoices and returns. So the law says for some goods that the buyer must do it.
+N019 · But a cotton farmer knows nothing of invoices and returns. So for some goods and services, the law says the buyer must pay the tax, this is called reverse charge.
 
 > 1 C: "REVERSE CHARGE MECHANISM, RCM: the BUYER pays"
 
@@ -180,11 +180,11 @@ N040 · Half.
 
 ## A lease
 
-N041 · One more bank case. A machine that is only rented out is a service. The tax falls on each rent.
+N041 · One more banking case: leasing versus hire purchase. A machine that is only rented out is a service, and GST applies on each rental payment.
 
 > 1 C: "OPERATING LEASE, RENT: supply of SERVICES, GST on the RENTALS"
 
-N042 · The same with a shop or an office that is let.
+N042 · The same applies to a shop or an office that is rented out.
 
 > 1 C: "LEASE of LAND, BUILDING: SERVICE"
 
@@ -214,7 +214,7 @@ N048 · Two per cent in all. One for the Centre, and one for the State.
 
 > 1 C: "2% = 1% CGST + 1% SGST"
 
-N049 · And the TCS is collected by the large online market places. They keep it back from the sellers on their platform.
+N049 · And TCS is collected by large online marketplaces, called e-commerce operators. They keep it back from the sellers on their platform.
 
 > 1 C: "GST TCS: E-COMMERCE OPERATORS"
 
@@ -282,7 +282,7 @@ N064 · Sixty thousand.
 
 ## Annur, Walajah Bank
 
-N065 · Now let us test you in Annur, north of Coimbatore. At Walajah Bank the auditor is in the house, and Udayar and Rosalind answer in turns.
+N065 · Now let us test you in Annur, north of Coimbatore. At Walajah Bank the auditor is visiting the branch, and Udayar and Rosalind answer in turns.
 
 > 1 C: "Walajah Bank, Annur"
 

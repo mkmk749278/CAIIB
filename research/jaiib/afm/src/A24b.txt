@@ -13,7 +13,7 @@ Such bills exist, and the exam has asked about them for years. You learn what th
 ## A favour between friends
 Kabir needs money for cloth before the festival. Marimuthu wants to help, but he has none either. So he gives him something else, his name. He accepts the bill. || Kabir needs money · Marimuthu lends his NAME
 Kabir takes the bill to a bank, which discounts it, and he has the money. Three months later he gives it to Marimuthu, and Marimuthu pays the bank. || discount → money for 3 months → Kabir gives it back → Marimuthu pays the bill
-To accommodate someone means to do him a favour. This is an accommodation bill. Drawn and accepted without consideration, that is, without anything given for it, only to raise money for a time. || ACCOMMODATION BILL: WITHOUT CONSIDERATION, only to raise short-term money
+To accommodate someone means to do him a favour. This is an accommodation bill. It is drawn and accepted without consideration, meaning nothing was sold or given for it, purely to raise money for a short time. || ACCOMMODATION BILL: WITHOUT CONSIDERATION, only to raise short-term money
 It has two nicknames that the paper uses. Kite bill, because it flies on nothing but air. And wind bill. || = KITE BILL = WIND BILL
 What is missing behind an accommodation bill that every trade bill has? || Behind a trade bill, not behind this one: what? || 8
 A real sale of goods. || a real SALE
@@ -44,7 +44,7 @@ And what about the accounting entries? They are exactly the same as for a trade 
 The entries for accommodation bills are different from those for trade bills. True or false? || Different entries from a trade bill: true? || 7
 False. || FALSE: the same
 ## Why Zakira says no
-So why does Zakira shake her head? Think what the bank sees. A bill with two good names. It believes that somewhere pickles were sold and will bring money. || the bank believes in a SALE that never was
+So why does Zakira shake her head? Think what the bank sees. A bill with two good names. It believes that real cloth or other goods were sold and will bring in money. || the bank believes in a SALE that never was
 But nothing was sold. So no money will come by itself. Then the friends draw a new bill to pay the old one, and another to pay that. Each one is a little bigger, because of the discount. || no goods → no money → a NEW bill pays the OLD one → bigger each time
 One day a bank says no, and the whole kite falls down. That is why a banker asks for the invoice and the transport paper. || a banker asks for: INVOICE · TRANSPORT document
 Marimuthu pushes the napkin back. Kabir will ask for a small loan in the normal way. || Kabir applies for a small loan
@@ -54,7 +54,7 @@ The invoice and the transport document. || INVOICE · TRANSPORT DOCUMENT
 That covers accommodation bills. Next, imagine a trader who holds forty real or favour bills before a festival, each with a different due day, and needs a neat way to track them. || forty bills, forty due dates
 So he keeps a book for the bills that he received. The bills receivable book. And another for the bills that he accepted. The bills payable book. || BILLS RECEIVABLE BOOK: bills received · BILLS PAYABLE BOOK: bills accepted
 You remember day books, like the sales book. These two work the same way. They are books of first entry, not ledger accounts. || SUBSIDIARY books = books of ORIGINAL ENTRY
-In the bills receivable book, each customer's account is credited individually right away. Then at the month end, the total goes in one line to the debit of the bills receivable account. || B/R BOOK: each debtor Cr at once · periodic TOTAL → Dr of BILLS RECEIVABLE A/c
+In the bills receivable book, each customer's account is credited individually right away because his dues are now covered by a bill, and at the month end the total goes in one line to the debit of the bills receivable account. || B/R BOOK: each debtor Cr at once · periodic TOTAL → Dr of BILLS RECEIVABLE A/c
 In the bills payable book, each supplier is debited at once. Where does the total go? || B/P BOOK: each creditor Dr at once · TOTAL → ? || 9
 To the credit of bills payable. || → Cr of BILLS PAYABLE A/c
 What goes into the columns? The date, the names, the term, the due date with days of grace, the amount, and a final remarks column showing what happened to it. || COLUMNS: date · names · term · DUE DATE (with 3 days of grace) · amount · REMARKS: honoured, discounted, endorsed, dishonoured
@@ -69,7 +69,7 @@ But our year ends on the thirty-first of March. Of these three months, how many 
 Only one. || 1 (March) · next year: April, May
 So two thirds of the discount are not earned yet. How much is that? || Not yet earned: 2/3 of 1,800? || 8
 One thousand two hundred. || Rs 1,200
-We take it out of this year's income. Debit interest and discount, credit an account with a confusing name. Rebate on bills discounted. || INTEREST & DISCOUNT Dr 1,200 → To REBATE ON BILLS DISCOUNTED 1,200
+We reduce this year's income by debiting interest and discount, and we credit an account with a confusing name called rebate on bills discounted. || INTEREST & DISCOUNT Dr 1,200 → To REBATE ON BILLS DISCOUNTED 1,200
 Do not mix it up with the rebate for a customer who pays early. This one is discount that we have already taken, but not yet earned. || ≠ rebate for early payment · = UNEARNED DISCOUNT
 You know such a case. Income received in advance. So where does it stand in the balance sheet, with the assets or with the liabilities? || REBATE ON BILLS DISCOUNTED: asset or liability? || 8
 With the liabilities. || LIABILITY: Schedule 5, Other Liabilities and Provisions
