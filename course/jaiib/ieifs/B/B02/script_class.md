@@ -78,7 +78,7 @@ N016 · These last words matter. If Guddi raises her price on the day when a tra
 
 > 1 C: ""Other things equal" = CETERIS PARIBUS"
 
-N017 · A student writes, a normal demand curve goes upwards. What do you think of it?
+N017 · A student writes that a normal demand curve slopes upwards. Is that right or wrong?
 
 > 1 C: ""A normal demand curve slopes upwards"" · H: 6 s
 
@@ -188,7 +188,7 @@ N042 · And if petrol gets dearer, fewer cars are sold, because they belong toge
 
 > 1 C: "COMPLEMENTS: petrol dearer → car demand DOWN"
 
-N043 · Then taste, like after the doctor. The number of people. And what they expect for tomorrow.
+N043 · Next come changes in taste, like after the doctor's advice on television, the number of buyers, and what people expect prices to be tomorrow.
 
 > 1 C: "3. TASTE · 4. POPULATION · 5. EXPECTATIONS"
 
@@ -230,7 +230,7 @@ N052 · And salt? If salt doubles in price, you still put it into the dal. The q
 
 > 1 C: "Less than 1 = INELASTIC, e.g. salt"
 
-N053 · What does that mean for the money in the box? If the demand is elastic, Guddi earns more when she lowers her price. With salt it is the other way round.
+N053 · What does that mean for the cash in Guddi's box? When demand is elastic, lowering the price brings in more money; with inelastic salt, it works the other way round.
 
 > 1 C: "ELASTIC: price down → total income UP · INELASTIC: price up → total income UP"
 
@@ -242,7 +242,7 @@ N055 · Four divided by ten is zero point four. Less than one, so it is inelasti
 
 > 1 C: "4 ÷ 10 = 0.4 → INELASTIC"
 
-N056 · There are two sisters of this number. Instead of the price you can take the income. If it is above zero, the good is normal, and below zero it is inferior.
+N056 · Price elasticity has two close cousins. First, income elasticity, where you use income instead of price: above zero means a normal good, and below zero means an inferior good.
 
 > 1 C: "INCOME ELASTICITY: positive = NORMAL · above 1 = luxury · negative = INFERIOR"
 
@@ -250,7 +250,7 @@ N057 · Or you take the price of another good, which is called cross elasticity.
 
 > 1 C: "CROSS ELASTICITY: PLUS = substitutes · MINUS = complements"
 
-N058 · Petrol goes up by ten per cent, and car sales fall by five per cent. What is the cross elasticity, and what are the two for each other?
+N058 · Petrol goes up by ten per cent, and car sales fall by five per cent. What is the cross elasticity, and how are these two goods related?
 
 > 1 C: "Petrol +10%, cars −5%: cross elasticity?" · H: 12 s
 
@@ -264,7 +264,7 @@ N060 · To Rourkela now. Brahmani Bank is looking at the shop of a customer befo
 
 > 1 C: "Brahmani Bank, Rourkela"
 
-N061 · When the shop next door raised the price of coffee, our customer sold more tea. What are tea and coffee for each other?
+N061 · When the shop next door raised the price of coffee, our customer sold more tea. How are tea and coffee related?
 
 > 1 C: "Coffee dearer, more tea sold: they are ...?" · H: 6 s
 

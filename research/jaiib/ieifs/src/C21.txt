@@ -10,7 +10,7 @@
 Can you see me? The lights went out in the whole street at once, in the bank, at the broker's, everywhere. Deshraj has found one candle. || JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · Rules as on 31 December 2026
 That is just what I asked you last time. Four boards, four watchmen, and a storm that hits all together. Who calls them to one table? || Who brings the regulators together?
 It is the Financial Stability and Development Council, FSDC, and at the head of the table sits the finance minister. || FSDC = FINANCIAL STABILITY AND DEVELOPMENT COUNCIL · Chair: FINANCE MINISTER
-Tonight we go round this table by candlelight. First all the watchmen, and then the oldest one, the Reserve Bank, a little closer. || 1. The regulators 2. The Reserve Bank: board and tasks 3. Notes 4. Your deposit 5. Its daughters
+Tonight we go round this table by candlelight. First all the watchmen, and then the oldest one, the Reserve Bank, a little closer. || 1. The regulators 2. The Reserve Bank: board and tasks 3. Notes 4. Your deposit 5. Its subsidiaries
 ## Round the table
 The Reserve Bank watches banks, finance companies and the money market. It began on the first of April, nineteen thirty-five. || RBI: banks, NBFCs, money market · since 1 APRIL 1935
 SEBI watches shares, and also the mutual funds. It has had its own law since ninety-two. || SEBI: securities, MUTUAL FUNDS · 1988, law 1992
@@ -31,7 +31,7 @@ SEBI. || SEBI
 ## The oldest one
 The idea of the Reserve Bank came from a commission in nineteen twenty-six, the Hilton Young Commission. || HILTON YOUNG COMMISSION, 1926 → RBI
 What is it there for? The first lines of its law say it. To issue notes, to keep reserves, and to keep prices stable, while keeping growth in mind. || AIM: PRICE STABILITY first, with GROWTH in mind
-The order matters. Prices first, growth second. An option turns it round. || NOT: growth first
+The order matters: price stability first, growth second. In the exam, a common trap option flips this order. || NOT: growth first
 At its top is the Central Board. The Governor and up to four Deputy Governors. || CENTRAL BOARD: GOVERNOR + up to 4 DEPUTY GOVERNORS
 Then four directors from the four Local Boards, ten more from the government, and up to two government officers. Together at most twenty-one. || + 4 from LOCAL BOARDS + 10 nominated + 2 officials = up to 21
 The Governor is Sanjay Malhotra, number twenty-six, since the eleventh of December, twenty twenty-four. || GOVERNOR: SANJAY MALHOTRA, 26th, since 11 December 2024
@@ -46,7 +46,7 @@ Issuing notes, watching finance companies, fixing taxes. What is not the work of
 Fixing taxes. || TAXES = FISCAL POLICY
 ## A bank for the banks
 Our bank also has an account, and it is with the Reserve Bank. So it is the banker of the banks, and of the government. || BANKER TO BANKS · BANKER TO THE GOVERNMENT
-A part of our deposits lies there as cash reserve, CRR. Since December twenty twenty-five it is reckoned from the first to the fifteenth of a month, and from the sixteenth to the end. || CASH RESERVE RATIO (CRR): average over 1st to 15th, 16th to month-end
+A part of our deposits lies there as cash reserve, CRR. Since December twenty twenty-five, it is calculated in two halves: from the first to the fifteenth of a month, and from the sixteenth to the end. || CASH RESERVE RATIO (CRR): average over 1st to 15th, 16th to month-end
 Now imagine that a healthy bank has no cash one evening, and nobody lends to it. The Reserve Bank gives it a loan against security. It is the lender of last resort. || LENDER OF LAST RESORT, section 18: short loan to a SOUND bank, against security
 Not for a bank that is already broken. || NOT to rescue an insolvent bank
 And its computer has a name, e-Kuber, after the god of treasure. All accounts and auctions run there. || e-KUBER: RBI's CORE BANKING SYSTEM
@@ -75,18 +75,18 @@ Who issues the one rupee note? || Rs 1 note: issued by? || 6
 The government. || GOVERNMENT OF INDIA
 ## Is my money safe?
 Now that she sits here, she asks the older question. And if your bank breaks? || If the bank fails?
-Every depositor is insured up to five lakh rupees in one bank. It is done by a daughter of the Reserve Bank, DICGC. || DICGC: DEPOSIT INSURANCE up to Rs 5 LAKH per depositor per bank
+Every depositor is insured up to five lakh rupees in one bank. This is done by DICGC, a company that belongs fully to the Reserve Bank, a wholly owned subsidiary. || DICGC: DEPOSIT INSURANCE up to Rs 5 LAKH per depositor per bank
 Interest is counted in. And if you have money in three branches of the same bank, it is added together. || PRINCIPAL + INTEREST · all branches of ONE bank added together
-Four lakh here and three lakh in Bhopal, in the same bank, make seven. Insured are five. || 4 + 3 = 7 lakh in one bank → insured 5 LAKH
+Four lakh here and three lakh in Bhopal, in the same bank, make seven lakh in total, and only five lakh is insured. || 4 + 3 = 7 lakh in one bank → insured 5 LAKH
 In two different banks, each part would be insured for itself. || Two BANKS: each insured separately
-DICGC is one of five daughters of the Reserve Bank. The second prints notes, that is the Note Mudran company. || RBI's 5 SUBSIDIARIES: DICGC · BRBNMPL (prints notes)
+DICGC is one of five such subsidiaries of the Reserve Bank. The second prints notes, that is the Note Mudran company. || RBI's 5 SUBSIDIARIES: DICGC · BRBNMPL (prints notes)
 ReBIT looks after its computers and their safety, IFTAS after the networks of the banks, and the Innovation Hub after new ideas. || ReBIT (IT, cyber safety) · IFTAS (networks) · RBI INNOVATION HUB
 Dr Bhavna has three lakh in Itarsi and four lakh in Indore, in the same bank. How much is insured? || Same bank: 3 lakh + 4 lakh: insured? || 9
 Five lakh. || Rs 5 LAKH
-And how many daughters has the Reserve Bank? || RBI's subsidiaries? || 6
+And how many subsidiaries has the Reserve Bank? || RBI's subsidiaries? || 6
 Five. || 5
 ## Bargarh, Hirakud Commercial Bank
-In Bargarh the light is on, and a rice miller stands at the counter of Hirakud Commercial Bank. Sujata answers, and Debasis looks it up. || Hirakud Commercial Bank, Bargarh
+Now let us test these rules with a quick branch case. In Bargarh, the light is on and a rice miller stands at the counter of Hirakud Commercial Bank; Sujata answers him, and Debasis checks the rules. || Hirakud Commercial Bank, Bargarh
 He puts down twelve notes of two thousand, and wants to change them all at once at an office of the Reserve Bank. Is this possible? || 12 notes of Rs 2,000 at once? || 9
 No. It is twenty-four thousand, and the limit is twenty. || 24,000 > Rs 20,000 → NO
 Are these notes still legal tender? || Still legal tender? || 6
@@ -96,7 +96,7 @@ Five lakh here, and two lakh there. Seven lakh. || 5 + 2 = Rs 7 LAKH
 Which report tells him twice a year how healthy the banks are? || Twice a year, health of the system: report? || 7
 The Financial Stability Report. || FINANCIAL STABILITY REPORT
 ## Five questions, the way the paper asks them
-The candle is half gone, so five more. First. On which day did the Reserve Bank begin? || 1. RBI began on? || 6
+Back by our candle, it is half gone, so let us do five quick revision questions. First. On which day did the Reserve Bank begin? || 1. RBI began on? || 6
 On the first of April, nineteen thirty-five. || 1 APRIL 1935
 Second. Which commission had asked for it? || 2. RBI: which commission? || 6
 The Hilton Young Commission. || HILTON YOUNG COMMISSION

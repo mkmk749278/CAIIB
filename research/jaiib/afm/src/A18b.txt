@@ -1,0 +1,109 @@
+# A18b · "The last day and the first" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: A5.9 and A5.10 (errors found after the final accounts; adjusting, closing, opening and reversing entries).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · rules as on 31 December 2026". General accounting practice; prior-period errors under Ind AS 8 are met in the company classes. Calculator: basic, 12 digits.
+- Story: Porunai Bank, the morning after, Tenkasi: Thenmozhi, Ponnusamy, Zakira, Isakki; the staff store. Case: Manjalar Bank, Batlagundu: Mumtaz, Kathir.
+- Greeting / goodbye: fresh for A18b.
+===
+## Opening
+The street is still wet, and the first bus of the morning has brought all of us back. Sit down, and dry your shoes under the fan. || JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026
+Isakki has brought the old book, from last year. Five thousand for setting up the rice weighing machine is in wages. And last year's wages are closed. || LAST YEAR: machine installation Rs 5,000 in WAGES · books CLOSED
+What do you do with an account that no longer exists? You use a stand-in. || Account gone → a STAND-IN
+Today you learn that, and then the four entries around the turn of the year. Adjusting, closing, opening, and one that runs backwards. || 1 late errors · 2 ADJUSTING · 3 CLOSING · 4 OPENING · 5 REVERSING
+## An error in a closed year
+Which accounts die at the end of the year? The incomes and the expenses. They go into the profit, and on the first of April they start again from zero. || Year end: INCOMES and EXPENSES (nominal) → closed → ZERO
+And which ones live on? The machine, the debtors, the suppliers, the bank, and suspense too. Their balances walk over into the new year. || Assets, liabilities, persons, SUSPENSE → carried forward
+So if you mend an old error, a machine you still call by its name. But wages of last year you cannot credit any more. If you credit wages now, you make this year's wages wrong. || Machinery: own name · last year's Wages: NOT this year's Wages
+In its place you take the profit and loss adjustment account. It stands in for every income and every expense of a closed year. || PROFIT & LOSS ADJUSTMENT A/c = stand-in for all NOMINAL accounts of a closed year
+So for Isakki's machine, debit machinery, credit profit and loss adjustment, five thousand. || Machinery Dr 5,000 → To P&L Adjustment 5,000
+Does it make sense? Last year's expenses were five thousand too high, so last year's profit was five thousand too low. Now you give it back. || Last year's profit was 5,000 too LOW → now given back
+The sales account of last year was overcast by ten thousand, and the difference is waiting in suspense. Which account do you debit? || LAST year's Sales overcast 10,000: DEBIT which account? || 11
+Profit and loss adjustment, and you credit suspense. || P&L Adjustment Dr 10,000 → To Suspense 10,000
+At the end this stand-in is emptied as well. Its balance goes to the capital of the owner. Never to this year's trading account. || Balance of P&L Adjustment → CAPITAL (never this year's Trading A/c)
+Last year, a sale to Rahim was debited to Rahman. Do you need the profit and loss adjustment account? || LAST year: Rahim's sale debited to RAHMAN: P&L Adjustment? || 11
+No. Both are persons, and they live on. Debit Rahim, credit Rahman. || NO: Rahim Dr → To Rahman
+## Three times, three roads
+Now put the whole of the mending together. It depends on when you find the error. || WHEN is it found?
+Before the trial balance. One side wrong, a note on the page. Two sides wrong, an entry. || 1. BEFORE the trial balance: one-sided → NOTE · two-sided → entry
+After the trial balance, but the year is still open. One side wrong, an entry with suspense. || 2. AFTER it, year OPEN: one-sided → with SUSPENSE
+After the final accounts. Every income and expense is replaced by profit and loss adjustment. || 3. AFTER the final accounts: nominal accounts → P&L ADJUSTMENT
+Is machinery replaced by the stand-in at the third stage? || Stage 3: is MACHINERY replaced? || 7
+No. It keeps its own name. || NO: only NOMINAL accounts
+## Adjusting: what belongs to this year
+The store closes its own year this week. Before you can see the profit, some things have to be put into the right year. This is the work of the adjusting entries. || ADJUSTING ENTRIES: at the end of the period, before the final accounts
+You remember the two ideas from the early classes. Accrual, count it when it happens, not when it is paid. And matching, every income with its own expenses. || ACCRUAL + MATCHING
+There are four cases, and all four come in the exam. In the first, you have used something and not paid for it. || FOUR cases
+The room of the store costs ten thousand for March, and the owner has not come for the money. Rent is an expense of this year. Debit rent. And you owe it, so credit outstanding rent. || 1. OUTSTANDING expense: Rent Dr 10,000 → To Outstanding Rent 10,000
+It lands in two places. The rent makes the profit smaller, and outstanding rent is a current liability in the balance sheet. || PROFIT & LOSS: expense · BALANCE SHEET: CURRENT LIABILITY
+March salary is paid in April. What is the entry on the thirty-first of March? || MARCH salary, paid in APRIL: entry on 31 March? || 11
+Debit salary, credit outstanding salary. In April, debit outstanding salary, credit cash. || 31 March: Salary Dr → To Outstanding Salary · April: Outstanding Salary Dr → To Cash
+The second case is the opposite. You paid too early. The insurance of the store costs twelve thousand for a whole year, and it was paid on the first of January. || Insurance 12,000, paid 1 January for 12 months
+Up to March, three months are used. Nine months belong to the next year. || Used 3 months · next year 9 months
+How much is that in rupees? || 12,000 × 9 ÷ 12 = ? || 9
+Nine thousand. This is a prepaid expense, also called unexpired. It is not used up yet, so it is a current asset. || PREPAID (unexpired) Rs 9,000 → CURRENT ASSET
+So debit prepaid insurance, credit insurance. The expense goes down to the three months that are really used. || 2. PREPAID: Prepaid Insurance Dr 9,000 → To Insurance 9,000
+In the third case, the income is earned, but the money has not come. Interest on a deposit is due, eight hundred. Debit accrued interest, credit interest income. || 3. ACCRUED income: Accrued Interest Dr 800 → To Interest Income 800
+Accrued interest is a claim. Asset or liability? || ACCRUED INTEREST: asset or liability? || 6
+A current asset. || CURRENT ASSET
+And in the fourth case, money has come that you have not earned yet. A member has paid next year's locker rent in March. This is unearned income, or income received in advance. || 4. UNEARNED income = income received IN ADVANCE
+You still owe that member something, the use of the locker. So it is a liability. Debit rent received, credit rent received in advance. || Rent Received Dr → To Rent Received in Advance · LIABILITY
+Four cases, four words. Which two are assets? || Outstanding · prepaid · accrued · in advance: which TWO are ASSETS? || 11
+Prepaid and accrued. || ASSETS: PREPAID expense, ACCRUED income
+And which two are liabilities? || Which two are LIABILITIES? || 7
+Outstanding expenses, and income received in advance. || LIABILITIES: OUTSTANDING expense, income IN ADVANCE
+## The stock at the end
+One figure can spoil everything here, and Zakira always checks it herself. The closing stock. || CLOSING STOCK: one figure that moves the PROFIT
+It stands on the credit side of the trading account. If somebody counts five thousand too much, the gross profit is five thousand too high, and the net profit too. || Closing stock +5,000 → GROSS profit +5,000 → NET profit +5,000
+You find it and correct it. What happens to the gross profit? || You correct the overstated stock: gross profit? || 8
+It falls by the same amount. || FALLS by the same amount
+## Closing: empty the incomes and the expenses
+Everything is in its year now. So the incomes and expenses have done their work, and they are emptied. These are the closing entries. || CLOSING ENTRIES
+Each of them goes to the trading account, or to the profit and loss account. What is left there is the profit. || All NOMINAL accounts → TRADING A/c and PROFIT & LOSS A/c
+And cash, debtors, machines? You do not close them. You only balance them, and they walk on. || REAL and PERSONAL accounts: balanced, carried forward, NOT closed
+Which accounts are transferred to the profit and loss account at the end of the period? || Transferred to PROFIT & LOSS: which accounts? || 8
+The nominal accounts, all incomes, gains, expenses and losses. || NOMINAL: expenses, losses, incomes, gains
+## Opening: the first morning
+On the first of April, the new book is empty. The first entry carries the old balance sheet into it. This is the opening entry, and it goes into the journal proper. || OPENING ENTRY: day 1, in the JOURNAL PROPER
+All assets are debited. All liabilities are credited, and the capital is credited. || All ASSETS Dr → To all LIABILITIES → To CAPITAL
+Is last year's salary in the opening entry? || Last year's SALARY in the opening entry? || 7
+No. It went into the profit and is finished. || NO: nominal, already closed
+## The entry that runs backwards
+And now a small comfort for the clerk. On the thirty-first of March he wrote, debit salary, credit outstanding salary. In April he pays, and he must remember that this payment is for the old year. || April: remember that it belongs to the old year
+On a busy day he forgets, and debits salary. Then March's salary is counted twice. || Forgets → counted TWICE
+So on the first of April he may turn the old entry around. Debit outstanding salary, credit salary. This is a reversing entry. || REVERSING ENTRY, day 1: Outstanding Salary Dr → To Salary
+Now the new salary account begins with a credit. When he pays and simply debits salary, the two cancel, and nothing is counted twice. || Salary: Cr on day 1 + Dr on payment → no double count
+You are free to do it or not. And it reverses an adjusting entry, not a mistake. || OPTIONAL · reverses an ADJUSTING entry, NOT an error
+On which day is a reversing entry made? || REVERSING entry: which day? || 6
+On the first day of the new period. || FIRST DAY of the new period
+And is it compulsory? || Compulsory? || 6
+No, it is optional. || OPTIONAL
+## Batlagundu, Manjalar Bank
+Now let us test you with a banana trader. At Manjalar Bank in Batlagundu, Mumtaz reads his year-end papers, and Kathir helps. || Manjalar Bank, Batlagundu
+The trader paid a yearly insurance of twenty-four thousand on the first of October. His year ends in March. How much is prepaid? || Insurance 24,000 from 1 October · year ends 31 March: prepaid? || 13
+Six months are left, so twelve thousand. || 24,000 × 6 ÷ 12 = Rs 12,000
+Where does Mumtaz look for it in the balance sheet? || In the balance sheet: where? || 7
+Under the current assets. || CURRENT ASSETS
+Last year's repairs hide a new cold box for eight thousand. The old year is closed. What is the entry? || LAST year: cold box 8,000 in REPAIRS, books closed: entry? || 13
+Debit the cold box, which is equipment, and credit profit and loss adjustment. || Equipment Dr 8,000 → To P&L Adjustment 8,000
+He has overstated his closing stock by twenty thousand. Is his true profit higher or lower than on the paper? || Closing stock overstated by 20,000: true profit? || 9
+Lower by twenty thousand. || LOWER by Rs 20,000
+## Five questions, the way the paper asks them
+The first member is already knocking at the store. Five quick questions. First. Interest is due to you, but not yet received. What is the entry? || 1. Interest due, not received: entry? || 10
+Debit accrued interest, credit interest income. || Accrued Interest Dr → To Interest Income
+Second. Outstanding, prepaid, accrued, received in advance. How many of them need an adjusting entry? || 2. Outstanding · prepaid · accrued · in advance: how many need ADJUSTING entries? || 8
+All four. || ALL FOUR
+Third. How does prepaid insurance appear in the balance sheet? || 3. PREPAID insurance in the balance sheet? || 7
+As a current asset. || CURRENT ASSET
+Fourth. The final accounts are closed, and an old expense was wrong. Which account takes its place? || 4. Final accounts closed, old EXPENSE wrong: which account stands in? || 9
+The profit and loss adjustment account. || PROFIT & LOSS ADJUSTMENT A/c
+Fifth. The balance of that account, where does it go in the end? || 5. Its balance goes to? || 7
+To the capital account. || CAPITAL
+## From memory
+Shut the old book of last year. Which two entries belong to the last day, and which two to the first? || M: late error → nominal = P&L ADJUSTMENT → capital → LAST DAY: adjusting (outstanding L, prepaid A, accrued A, in advance L) → closing (nominal → Trading, P&L) → FIRST DAY: opening (assets Dr, liabilities + capital Cr) → reversing (optional, turns an adjusting entry) || 13
+Adjusting and closing on the last, opening and reversing on the first. || LAST: ADJUSTING, CLOSING · FIRST: OPENING, REVERSING
+What stands in for last year's wages? || Stand-in for last year's wages? || 7
+The profit and loss adjustment account. || P&L ADJUSTMENT
+The new book is open, and Ponnusamy writes the first line of the year. Isakki looks at the weighing machine that caused all this. || The new year begins
+It cost fifty thousand three years ago, he says. Nobody would give us half of that now. So why does the book still say fifty thousand? || Rs 50,000 in the book, three years old: still true?
+Good question, says Zakira, and hands you a cloth for the dusty scale. || What happens to a thing that loses value every year?

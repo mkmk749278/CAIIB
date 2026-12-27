@@ -1,0 +1,123 @@
+# A21 · "It counts bottles" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: A6.11 to A6.13 (units of production, sum of the years' digits, sinking fund).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · rules as on 31 December 2026". AS 10; textbook methods. Calculator: basic, 12 digits.
+- Story: Sankari's workshop, Kuttalam: Sankari, Marimuthu, the salesman Mr Rajan, Thenmozhi, Ponnusamy. Case: Moyar Bank, Kotagiri: Fathima, Suresh.
+- Greeting / goodbye: fresh for A21.
+===
+## Opening
+Keep your chair, the man with the counter in his hand is already inside. His name is Mr Rajan, and he sells labelling machines that count every bottle. || JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026
+How do you depreciate a machine by the things it makes, and not by the years? Today you get that answer, and two more methods with it. || UNITS of production · SUM OF THE YEARS' DIGITS · SINKING FUND
+The first two are sums that come in almost every exam. The third is more of an idea, and it answers a question that Sankari has had for a long time. Where will the money for the next machine come from? || two SUMS + one IDEA
+## By the bottle
+Mr Rajan's machine costs one lakh. At the end it brings ten thousand as scrap. And in its whole life it can label fifty thousand bottles. || Cost 1,00,000 · salvage 10,000 · total 50,000 bottles
+As always, take the scrap away first. Ninety thousand must be spread. But this time not over years. Over bottles. || 1,00,000 − 10,000 = 90,000 → over 50,000 BOTTLES
+Ninety thousand divided by fifty thousand. One rupee and eighty paise for each bottle. || 90,000 ÷ 50,000 = Rs 1.80 per bottle
+In the first year Sankari labels six thousand five hundred bottles. || Year 1: 6,500 bottles
+So what is the depreciation of the first year? || Depreciation of year 1? || 10
+Eleven thousand seven hundred. || 6,500 × 1.80 = Rs 11,700
+This is the units of production method. You find the part for one unit, and you multiply it by the units of the year. || UNITS OF PRODUCTION: (COST − RESIDUAL) ÷ TOTAL UNITS × units of the YEAR
+And if the machine stands still a whole year and makes nothing? || Output ZERO: depreciation?
+Then there is no depreciation in this method. You remember that an idle machine normally goes on losing value. This method is the exception. || zero output → ZERO depreciation (the exception)
+In place of bottles you may also count the hours that the machine runs. The rest is the same. || or MACHINE HOURS in place of units
+Where does this fit? Where use wears a thing out, and not time. Factory machines, the engine of an aircraft, a mine. || FITS: factory machines · aircraft engines · mines
+Does it fit an office building? || OFFICE BUILDING: does it fit? || 6
+No. A building gets old with time. || NO
+Now you, with a bigger one. Twelve lakh, residual value two lakh, capacity one lakh units. In the fourth year it makes eighteen thousand units. || 12,00,000 · residual 2,00,000 · 1,00,000 units · year 4: 18,000 units
+What is the depreciation of the fourth year? || Year 4? || 13
+One lakh eighty thousand. Ten rupees a unit, and the years before do not matter. || 10,00,000 ÷ 1,00,000 = Rs 10 × 18,000 = Rs 1,80,000
+A bolt machine costs one lakh, scrap ten thousand, capacity ten lakh bolts. In the first year it makes four lakh bolts. || 1,00,000 · scrap 10,000 · 10,00,000 bolts · year 1: 4,00,000
+How much is the depreciation? Watch the zeros. || Year 1? || 14
+Thirty-six thousand. Nine paise a bolt. || 90,000 ÷ 10,00,000 = 0.09 × 4,00,000 = Rs 36,000
+The paper may give you the useful life too, say ten years. Do you use it here? || Useful life given as well: use it? || 7
+No. Only the units count. || NO
+## Five plus four plus three
+The second method sounds strange, until you have seen it once. Marimuthu holds five lemons in his hand for a machine that will live five years. || Life: 5 YEARS
+How many years are still ahead at the beginning of the first year? Five. In the second year, four. Then three, two, one. || Years AHEAD: 5 · 4 · 3 · 2 · 1
+Add these numbers. Five plus four plus three plus two plus one is fifteen. So the cost is cut into fifteen slices. || 5 + 4 + 3 + 2 + 1 = 15 SLICES
+The first year takes five slices, the second four, the third three, and the last year only one. || Year 1: 5/15 · year 2: 4/15 · year 3: 3/15 · year 4: 2/15 · year 5: 1/15
+That is the whole method, and its name now makes sense. Sum of the years' digits. || SUM OF THE YEARS' DIGITS (SYD)
+A machine for one lakh sixty thousand, residual value ten thousand, five years. One lakh fifty thousand must be spread. || 1,60,000 − 10,000 = 1,50,000
+One slice is one lakh fifty thousand divided by fifteen. Ten thousand. So the first year costs fifty thousand. || 1,50,000 ÷ 15 = 10,000 per slice → year 1: 5 slices = 50,000
+And the second year? || Year 2? || 8
+Forty thousand. || 4 slices = Rs 40,000
+You see that much comes at the beginning and less later. In this it is like written down value. The books call it an accelerated method. || ACCELERATED: high first, then less (like WDV)
+But there is a difference. After fifteen slices nothing is left over. The book stands exactly at the residual value, as with the straight line. || ends exactly at the RESIDUAL VALUE (like straight line)
+A quick way to find the sum. The life, times the life plus one, divided by two. For five, five times six is thirty, and half of it is fifteen. || SUM = n × (n + 1) ÷ 2 → 5 × 6 ÷ 2 = 15
+What is the sum for a life of ten years? || Life 10 years: sum? || 9
+Fifty-five. || 10 × 11 ÷ 2 = 55
+## The trap in the third year
+Now watch where most marks are lost. A vehicle for five lakh, no residual value, eight years. The question asks for the third year. || 5,00,000 · nil · 8 years · THIRD year?
+The sum is eight times nine, divided by two. Thirty-six. || 8 × 9 ÷ 2 = 36
+And now many write three divided by thirty-six. Wrong. You need the years that are still ahead, not the number of the year. || WRONG: 3/36 → use the years still AHEAD
+At the beginning of the third year, two years are over. So how many are ahead? || Start of year 3 of 8: years ahead? || 8
+Six. || 8 − 2 = 6
+Six divided by thirty-six, times five lakh. That is a sixth. Eighty-three thousand three hundred and thirty-three. || 6 ÷ 36 × 5,00,000 = Rs 83,333.33
+A machine for three lakh, no scrap, five years. What is the depreciation of the third year? || 3,00,000 · nil · 5 years: year 3? || 13
+Sixty thousand. Three years are ahead, three out of fifteen. || 3/15 × 3,00,000 = Rs 60,000
+A laptop, one lakh twenty thousand, salvage twelve thousand, five years. What is the second year's depreciation? || 1,20,000 · salvage 12,000 · 5 years: year 2? || 15
+Twenty-eight thousand eight hundred. || 1,08,000 × 4/15 = Rs 28,800
+And one that looks frightening. A building for ten lakh, residual value one lakh, twenty years. The fifth year. || 10,00,000 · residual 1,00,000 · 20 years · FIFTH year
+The sum is twenty times twenty-one, divided by two, two hundred and ten. How many years are ahead at the beginning of the fifth? || 20 × 21 ÷ 2 = 210 · years ahead at the start of year 5? || 9
+Sixteen. Four are over. || 20 − 4 = 16
+So nine lakh times sixteen, divided by two hundred and ten. Sixty-eight thousand five hundred and seventy-one. || 9,00,000 × 16 ÷ 210 = Rs 68,571.43
+Sometimes they ask what is gone in all after three years. Then you add the slices. For ten years, ten plus nine plus eight, twenty-seven out of fifty-five. || Total after 3 of 10 years: (10 + 9 + 8)/55 = 27/55
+If one lakh ten thousand is to be spread, how much is gone after three years? || 1,10,000 to spread: total after 3 years? || 12
+Fifty-four thousand. One slice is two thousand. || 1,10,000 ÷ 55 = 2,000 × 27 = Rs 54,000
+## Where will the next machine come from?
+Now to Sankari's own question. I write depreciation every year, she says. So after five years there is one lakh in a box somewhere, and I buy the new machine? || Depreciation written → money in a box?
+No. Depreciation keeps the profit down, so less is taken out. But the money is not in a box. It has long become lemons, jars and salt. || NO: the money is INSIDE the business, not in a box
+If you want it ready on the day, you must put it aside. That is the sinking fund method, also called the depreciation fund method. || SINKING FUND (DEPRECIATION FUND) method
+Each year you charge the same amount to the profit. And the same amount in real money you invest outside the business, in safe securities that earn interest. || each year: equal charge to PROFIT + equal CASH invested OUTSIDE, at compound interest
+The interest is not spent. It goes back into the fund and is invested again. So the money grows by itself. || INTEREST → back into the FUND, not into profit and loss
+Sankari wants one lakh in three years, and the securities bring ten per cent. A table tells her how much to put in each year. Thirty thousand two hundred and eleven rupees and fifty paise. || Goal 1,00,000 in 3 years at 10% → Rs 30,211.50 a year (from the TABLE)
+Three times that is only about ninety thousand six hundred. Who pays the rest? The interest. || 3 × 30,211.50 = 90,634.50 · the rest = INTEREST
+Let us see how it grows. After the first year, thirty thousand two hundred and eleven. || End of year 1: 30,211.50
+In the second year it earns three thousand and twenty-one, and she adds the same amount again. Sixty-three thousand four hundred and forty-four. || + 3,021.15 + 30,211.50 = 63,444.15
+In the third year it earns six thousand three hundred and forty-four, and the last amount comes. One lakh. || + 6,344.42 + 30,211.50 = 1,00,000 (about)
+And now a trap. Does she buy new securities at the end of the last year? || LAST year: buy securities again?
+No. She sells all of them on that day and buys the machine. So in the last year nothing is invested. || LAST year: NO investment; SELL all → buy the new asset
+The interest of a sinking fund goes to the profit and loss account. True or false? || Interest of the fund → profit and loss: true? || 7
+False. It goes to the fund. || FALSE: to the SINKING FUND account
+Investments that are tied to one purpose like this have a name in the paper. Earmarked investments. || EARMARKED investments: held for ONE purpose
+## Not only for machines
+A sinking fund also serves for debts. Suppose a company has borrowed on debentures and must pay back everything on one day. || also to REPAY a debt on one day (debentures)
+A loan that is paid back in one single sum at the end is a bullet repayment. The rider comes once, with everything. || BULLET repayment: the whole principal in ONE sum at the end
+And if you pay small instalments and then a big rest at the end, that is a balloon repayment. || BALLOON repayment: small instalments + a BIG last one
+For both, a sinking fund makes the last day easy. || SINKING FUND prepares for that day
+And if the paper wants the formula? You pay C every year, the rate is r, and there are n years. One plus r, to the power n, minus one, divided by r, times C. || A = C × [(1 + r)ⁿ − 1] ÷ r
+In words, it is what equal yearly payments grow to with compound interest. You meet it again in module B. || = future value of equal yearly payments (Module B)
+Unexpected expenses, a bonus for the staff, repayment of a debt. For which of these is a sinking fund? || Unexpected expenses · staff bonus · repaying a DEBT: sinking fund for which? || 8
+The repayment of a debt, or a new asset. || DEBT repayment or asset REPLACEMENT
+## Kotagiri, Moyar Bank
+Now let us test you in the hills. At Moyar Bank in Kotagiri, Fathima and Suresh look at a carrot washing machine. || Moyar Bank, Kotagiri
+It costs five lakh, residual value fifty thousand, and it can wash one lakh sacks. This year it washed ten thousand. What is the depreciation by units? || 5,00,000 · residual 50,000 · 1,00,000 sacks · this year 10,000: depreciation? || 13
+Forty-five thousand. || 4.50 × 10,000 = Rs 45,000
+Suresh wants the sum of the digits for another one. Ten thousand, salvage one thousand, four years. The second year? || SYD: 10,000 · salvage 1,000 · 4 years: year 2? || 14
+Two thousand seven hundred. Three out of ten. || 9,000 × 3/10 = Rs 2,700
+The farmer has a sinking fund of two years, and this is the last. Should he buy more securities? || Last year of the fund: buy more securities? || 7
+No. He sells them. || NO: SELL
+Which method lets him carry nothing in a year when the machine never ran? || Machine never ran, depreciation NIL: which method? || 8
+Units of production. || UNITS OF PRODUCTION
+## Five questions, the way the paper asks them
+Mr Rajan has sold his machine and is writing the bill. Five questions until he is ready. First. How do you find the depreciation per unit? || 1. Depreciation PER UNIT: how? || 9
+Cost minus residual value, divided by the total units. || (COST − RESIDUAL) ÷ TOTAL UNITS
+Second. The life is four years. What is the sum of the digits? || 2. Life 4 years: sum of the digits? || 7
+Ten. || 4 × 5 ÷ 2 = 10
+Third. In which year is the depreciation highest under the sum of the digits? || 3. SYD: highest in which year? || 6
+In the first. || YEAR 1
+Fourth. How is a sinking fund built up? || 4. A SINKING FUND: built up how? || 9
+By equal yearly amounts that are invested and earn compound interest. || equal periodic amounts, invested at COMPOUND INTEREST
+Fifth. Machine value three thousand, three years, no scrap, sum of the digits. What comes in the first year? || 5. 3,000 · 3 years · SYD: year 1? || 10
+One thousand five hundred. Three slices out of six. || 3/6 × 3,000 = Rs 1,500
+## From memory
+Peel your lemon and think. In the units method, what do you divide by? || M: UNITS: ÷ total units × this year's units, zero output = zero → SYD: sum n(n+1)/2, years AHEAD ÷ sum, accelerated, ends at residual → SINKING FUND: equal charge + equal cash OUTSIDE, interest back to fund, last year no purchase → bullet, balloon || 8
+By the total units, not by years. || TOTAL UNITS
+In the sum of the digits, which number stands on top for the third year of eight? || SYD, year 3 of 8: number on top? || 8
+Six, the years still ahead. || 6
+Where does the interest of a sinking fund go? || Interest of the fund goes where? || 6
+Back into the fund. || THE FUND
+Mr Rajan hands over the bill. Machine, one lakh. And below it, software for the counter, twenty thousand. || Bill: machine 1,00,000 · SOFTWARE 20,000
+Sankari turns the paper round. Where is this software, she asks? I see no second box. How can I write down something that I cannot even dust? || An asset that nobody can touch?
+Give her a lemon, and we will tell her. || Assets without a body: next

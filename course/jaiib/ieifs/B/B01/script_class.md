@@ -22,7 +22,7 @@ N003 · There is too little for everybody, so you have to choose. This is the wh
 
 > 1 C: "Too little for all → we must CHOOSE"
 
-N004 · Mythili has studied plants and has never opened a book on economics. So this class needs no knowledge at all. We go from the plate to the definitions, then to the small and the large view, and at the end to the kinds of economy.
+N004 · Mythili studied plants and has never opened a book on economics, so this class expects no prior background in the subject at all. We go from the plate to the definitions, then to the small and the large view, and at the end to the kinds of economy.
 
 > 1 C: "1. Scarcity 2. Four definitions 3. Micro and macro 4. Kinds of economy 5. Kinds of market"
 
@@ -164,7 +164,7 @@ N037 · And here is a small thing that belongs to the ant. Who gets paid for wha
 
 > 1 C: "FACTORS: LAND → RENT · LABOUR → WAGES"
 
-N038 · The one who gives the capital gets interest. And the one who dares it all gets the profit.
+N038 · The person who puts in the capital gets interest, and the person who takes the business risk gets the profit.
 
 > 1 C: "CAPITAL → INTEREST · ENTREPRENEUR → PROFIT"
 
@@ -182,7 +182,7 @@ N041 · Back to the spoon. Who decides in a whole country what is made, how, and
 
 > 1 C: "Who holds the spoon in a country?"
 
-N042 · The first. Nobody. Each one owns what he owns, and does what brings him a profit. The price decides.
+N042 · The first answer is nobody in particular: people own their property and make whatever brings them a profit, so market price decides.
 
 > 1 C: "MARKET (capitalist) economy: private ownership · prices · PROFIT"
 
@@ -210,7 +210,7 @@ N048 · India. Tawa Bank is private, the State Bank belongs to the government, a
 
 > 1 C: "INDIA = MIXED economy"
 
-N049 · You may also read fair economy in the paper. It means that wealth is shared out justly.
+N049 · Beside these three types, you may also see the phrase fair economy in the exam paper, which simply means wealth is shared out justly.
 
 > 1 C: "FAIR economy: just sharing of wealth and income"
 
@@ -228,7 +228,7 @@ N052 · And one last thing. Go through the market of Itarsi, and count the selle
 
 > 1 C: "Count the sellers"
 
-N053 · In the wheat market there are a hundred farmers, and the wheat is the same everywhere. If one asks for a rupee more, nobody comes. This is perfect competition. He must take the price as it is.
+N053 · In the wheat market there are a hundred farmers, and the wheat is the same everywhere. If one farmer asks for a rupee more, nobody buys from him, so he must accept the market price as it is. This is perfect competition.
 
 > 1 C: "PERFECT COMPETITION: many sellers, same product, free entry · seller is a PRICE TAKER"
 
@@ -240,7 +240,7 @@ N055 · For mobile phones there are three or four. When one lowers his price, th
 
 > 1 C: "OLIGOPOLY: a FEW sellers, each watches the others"
 
-N056 · And barbers? There are many, but each does it a little differently, and I always go to mine. This is monopolistic competition.
+N056 · And what about barbers? There are many in town, yet each cuts hair a little differently so I always go back to mine. This is monopolistic competition.
 
 > 1 C: "MONOPOLISTIC COMPETITION: many sellers, slightly DIFFERENT products, advertising"
 

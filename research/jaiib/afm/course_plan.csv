@@ -18,14 +18,20 @@ A14,Why the cash book and the pass book do not agree,A4.1 A4.2 A4.3 A4.4 A4.5 A4
 A15,"Bank reconciliation: the sums, both ways",A4.6 A4.8 A4.9
 A16,The trial balance: what it proves and what it hides,A5.1 A5.2 A5.3 A5.4
 A17,"Errors: four kinds, and how to find them",A5.5 A5.6
-A18,"Mending errors, the suspense account, and closing the books",A5.7 A5.8 A5.9 A5.10
-A19,Why things lose value: depreciation,A6.1 A6.2 A6.3 A6.4 A6.5 A6.6 A6.9 A6.10
+A18,Mending errors and the suspense account,A5.7 A5.8
+A18b,"Closing the books: late errors, adjusting, closing, opening and reversing entries",A5.9 A5.10
+A19,Why things lose value: depreciation,A6.1 A6.2 A6.3 A6.4 A6.5
 A20,Straight line and written down value: the sums,A6.7 A6.8
-A21,"Units, sum of the digits, sinking fund and amortisation",A6.11 A6.12 A6.13 A6.14
+A20b,Which method suits which asset,A6.6 A6.9 A6.10
+A21,"Units, sum of the digits and the sinking fund",A6.11 A6.12 A6.13
+A21b,Intangible assets and amortisation,A6.14
 A22,Capital or revenue: which side of the line,A7.1 A7.2 A7.3
-A23,"Bills, notes and cheques: who draws, who pays, when",A8.1 A8.2 A8.3
-A24,"Bills in the books: discount, dishonour, renewal, accommodation",A8.4 A8.5 A8.6
-A25,"How a bank keeps its books, and the back office",A9.1 A9.2 A9.3 A10.1 A10.2 A10.3
+A23,"Bills, notes and cheques: who draws, who pays",A8.1 A8.3
+A23b,When a bill falls due,A8.2
+A24,"A bill in the books: discount, endorsement, dishonour, renewal",A8.4
+A24b,"Accommodation bills, bill books and the rebate at the year end",A8.5 A8.6
+A25,"The bank's own books: slips, vouchers, cash",A9.1 A9.2 A9.3
+A25b,"The back office: reconciliation, Nostro and entries between branches",A10.1 A10.2 A10.3
 A26,"Why banks are audited: internal, inspection and risk based",A11.1 A11.2 A11.4 A11.6
 A26b,Concurrent audit and statutory audit,A11.3 A11.5
 B01,"Assets equal liabilities plus capital, with the sums",B1.1 B1.2

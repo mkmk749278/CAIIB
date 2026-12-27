@@ -44,9 +44,9 @@ A finance lease. || FINANCE LEASE
 An Indian firm lends servers to a firm in Singapore for eight months, and repairs them itself. Which kind? || Servers, 8 months, owner repairs: which lease? || 8
 An operating lease. || OPERATING LEASE
 ## Three special kinds
-A factory owns a good machine, but it needs cash. It sells the machine to a leasing company, and leases it back on the same day. || SALE AND LEASEBACK
+Now let us look at three special kinds of leases. First is sale and leaseback: a factory owns a good machine, needs cash, sells it to a leasing company, and leases it back on the same day. || SALE AND LEASEBACK
 The machine never moves. But now there is money in the account. || Machine stays, CASH comes in
-The second one is for very expensive things, an aircraft or a ship. The lessor himself does not have enough money. So he borrows most of it. || LEVERAGED LEASE: the lessor BORROWS part of the price
+The second special type is a leveraged lease, used for very expensive assets like an aircraft or a ship. The lessor himself does not have enough money, so he borrows most of it. || LEVERAGED LEASE: the lessor BORROWS part of the price
 He puts in about twenty per cent, and a lender gives eighty. So there are three parties, lessor, lender and lessee. || About 20% lessor + 80% LENDER → THREE PARTIES
 And if the lessor and the lessee live in different countries, it is a cross-border lease. || CROSS-BORDER LEASE: two countries
 Our airlines use many aircraft like this, both by operating and by finance lease. || AIRLINES: operating AND finance leases
@@ -57,20 +57,20 @@ Three. || THREE
 You sell your own machine and rent it from the buyer. What is it called? || Sell it and rent it back: called? || 6
 Sale and leaseback. || SALE AND LEASEBACK
 ## Good and bad
-Dr Shabnam counts on her fingers. She needs no large sum on the first day. The cash stays for medicines and wages. || GOOD: no large payment on the first day · cash is kept
+Now, what are the advantages and disadvantages of leasing? Dr Shabnam counts on her fingers: she needs no large sum on the first day, so her cash stays free for medicines and wages. || GOOD: no large payment on the first day · cash is kept
 And in an operating lease she always gets a modern machine. || GOOD: always a modern machine (operating lease)
 But at the end she owns nothing. Over the years she pays more than with a bank loan. And she may not change the machine, or give it to somebody else. || BAD: owns nothing at the end · costs more than a loan · no changes, no sub-lease
 Which one is a disadvantage of leasing, a large first payment, or no ownership at the end? || Disadvantage: large first payment, or no ownership? || 7
 No ownership at the end. || NO OWNERSHIP
 ## Tax and accounts
-A machine loses value every year. The tax law lets the owner count this loss as a cost. That is depreciation. || DEPRECIATION: the yearly loss of value, a cost for tax
+Next, let us see how tax works in a lease. A machine loses value every year, and the tax law lets the owner count this loss as a cost, that is depreciation. || DEPRECIATION: the yearly loss of value, a cost for tax
 In a lease the lessor counts it, because he owns it. || LEASE: the LESSOR claims depreciation
 Dr Shabnam does not. She counts the whole rent as her cost. || The LESSEE deducts the RENTALS
 Now the accounts, and here an old answer and a new one live side by side. Listen closely, for it is asked often. || Accounts: OLD rule and NEW rule
 Two firms need the same machine. One borrows and buys. The other rents it by an operating lease. || Firm A borrows · Firm B leases
 Firm A now has a debt in its books. In the old way, firm B has nothing in its books, only the rent. || OLD: A shows DEBT · B shows NO debt
 So its debt to equity ratio, that is debt divided by the owners' money, looks better. This is the answer in the past questions. || DEBT TO EQUITY = debt ÷ owners' money → B looks BETTER (lower)
-The new standard for companies, India A S one sixteen, says, a lease is a debt too. So the right to use the machine goes into the books as an asset, and the future rents as a liability. || NEW: IND AS 116 → RIGHT-OF-USE ASSET + LEASE LIABILITY
+The new accounting standard for companies, Ind AS one sixteen, says a lease is a debt too. So the right to use the machine goes into the books as an asset, and the future rents as a liability. || NEW: IND AS 116 → RIGHT-OF-USE ASSET + LEASE LIABILITY
 Then the ratio goes up. Only short leases, up to twelve months, and small things stay outside. || Ratio goes UP · outside: leases up to 12 MONTHS, low value
 So read the question. If it says, the lease is capitalised, or brought into the books, the ratio rises. If it stays outside, the firm with the lease looks better. || IN the books → ratio UP · OUTSIDE → ratio lower
 Who claims depreciation in a lease? || Lease: who claims depreciation? || 6
@@ -80,7 +80,7 @@ Up. || UP
 One firm borrows and one has a lease outside its books. Which one shows the lower ratio? || Borrower or lease outside the books: lower ratio? || 8
 The one with the lease. || THE LEASE
 ## Law and banks
-There is no special leasing act in India. A machine under lease is a thing that you were trusted with and must give back. The law calls it bailment. || No leasing act: INDIAN CONTRACT ACT, 1872 → BAILMENT
+There is no special leasing act in India. A leased machine is treated as bailment under the Indian Contract Act, something you are trusted with and must return. || No leasing act: INDIAN CONTRACT ACT, 1872 → BAILMENT
 For land and houses it is another law, the Transfer of Property Act. || LAND and HOUSES: TRANSFER OF PROPERTY ACT, 1882
 A bank may lease machines too. The Reserve Bank treats this like a loan, with the same rules for bad debts. || BANK leasing = treated like LOANS AND ADVANCES
 And a bank may lend money to a leasing company. But it may not lease a machine to one. || Bank → leasing company: LOAN yes · LEASE of equipment NO

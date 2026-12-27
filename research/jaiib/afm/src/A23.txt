@@ -1,0 +1,121 @@
+# A23 · "An order, a promise, a cheque" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: A8.1 and A8.3 (promissory note, bill of exchange, cheque; parties; endorsement, noting, protest; terms).
+- Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · rules as on 31 December 2026". Negotiable Instruments Act, 1881; Indian Stamp Act, 1899.
+- Story: Sankari's workshop, Kuttalam: Sankari, Mr Selvaraj, Zakira, Marimuthu, Thenmozhi. Case: Sholayar Bank, Valparai: Vimala, Karim.
+- Greeting / goodbye: fresh for A23.
+===
+## Opening
+The chair is there, Mr Selvaraj sits down, and Zakira lays an empty sheet between him and Sankari. He wants to pay later, she wants money now. || JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026
+One written line can solve this. If he signs it, his debt becomes a paper that Sankari can sell to our bank this afternoon. || a debt that you can SELL
+There are three such papers in the law, and the exam compares them all the time. You learn who writes each one, who has to pay, and what happens when he does not. || PROMISSORY NOTE · BILL OF EXCHANGE · CHEQUE
+## A promise
+The simplest way would be this. Mr Selvaraj takes the pen himself and writes, I promise to pay Sankari sixty thousand rupees. And he signs. || "I promise to pay Sankari Rs 60,000." Signed: Selvaraj
+The debtor writes, and he promises. This is a promissory note. || PROMISSORY NOTE: written by the DEBTOR
+How many people are in it? The one who makes it and has to pay, called the maker. And the one who gets the money, the payee. Two. || 2 parties: MAKER (pays) · PAYEE (gets the money)
+The promise must have no condition. I will pay when the season was good, that is no promissory note. || UNCONDITIONAL promise · in WRITING · SIGNED · a CERTAIN sum
+And one paper is left out by the law, although it carries a promise. The bank note in your pocket. || NOT a promissory note under this Act: BANK NOTES, CURRENCY NOTES
+Who writes a promissory note, the one who owes the money, or the one who gets it? || Who WRITES a promissory note? || 7
+The one who owes, the debtor. || the DEBTOR (maker)
+## An order
+But Mr Selvaraj does not like to write. So Zakira turns it around. Sankari writes, and she gives him an order. Pay sixty thousand rupees, three months from today. || "Pay Rs 60,000 three months after date." Signed: Sankari
+The creditor writes, and orders the debtor to pay. This is a bill of exchange. || BILL OF EXCHANGE: written by the CREDITOR, an UNCONDITIONAL ORDER
+Now there are three roles. Sankari draws the bill. She is the drawer. || DRAWER: makes the bill (seller, creditor)
+Mr Selvaraj is told to pay. He is the drawee. || DRAWEE: is ordered to pay (buyer, debtor)
+And the third is the one who gets the money, the payee. That can be Sankari herself, or somebody whom she names. || PAYEE: gets the money (the drawer or a third person)
+But stop. If I write an order to you on a piece of paper, do you owe me anything? No. Not yet. || An order alone: does he owe?
+Mr Selvaraj has to say yes. He writes accepted across the bill and signs. From this moment he is bound. This is the acceptance, and now he is called the acceptor. || ACCEPTANCE: he signs → drawee becomes ACCEPTOR → LIABLE
+When does a bill of exchange bind the drawee? || When is the DRAWEE bound? || 8
+When he accepts it. || on ACCEPTANCE
+Think who has signed the promissory note. Does it need an acceptance? || PROMISSORY NOTE: acceptance needed? || 8
+No. The debtor has signed it himself. || NO: the debtor is the maker
+On the day of payment, the first to pay is the acceptor. With a note, it is the maker. The law calls this the primary liability. || PRIMARY LIABILITY: ACCEPTOR of a bill · MAKER of a note
+## An order to a bank
+Now take a cheque out of your drawer and read it with these new eyes. Pay to somebody, so many rupees. Is that a promise or an order? || CHEQUE: "Pay …": promise or order? || 7
+An order. So a cheque is also a bill of exchange, but a special one. || an ORDER → a cheque IS a bill of exchange
+Special in two ways. The one who is told to pay is always a bank. And it has to pay at once, on demand. || drawn on a specified BANKER · payable ON DEMAND
+So a cheque needs no acceptance. And it needs no stamp. || no ACCEPTANCE · no STAMP
+A bill that runs for some time, and a promissory note, do need a stamp. || STAMP needed: usance BILL, PROMISSORY NOTE
+Usance is an old word for the time that a bill runs. Three months, ninety days. || USANCE = the time a bill runs
+The law gives such a bill some extra days on top. How many, that is the next class. A cheque has none. || extra days: usance bill YES, cheque NO
+Every cheque is a bill of exchange. Is every bill of exchange a cheque? || Every bill of exchange = a cheque? || 7
+No. A bill can be drawn on anybody. || NO
+What does a usance bill have that a cheque never has? || BILL has, CHEQUE has not: what? || 10
+An acceptance, a stamp and extra days. || ACCEPTANCE · STAMP · DAYS OF GRACE
+## Who belongs to the club
+These three have a common name. Negotiable instruments. The word means that you can pass them on, and with the paper goes the right to the money. || NEGOTIABLE INSTRUMENTS: pass on the paper = pass on the right
+The Act of eighteen eighty-one names exactly three. Promissory note, bill of exchange and cheque, payable to order or to bearer. || NEGOTIABLE INSTRUMENTS ACT, 1881: NOTE · BILL · CHEQUE
+Section four is the note, section five the bill, section six the cheque. || s. 4 note · s. 5 bill · s. 6 cheque
+A fixed deposit receipt, a share certificate. They are worth money too, but this law does not count them here. || NOT: FIXED DEPOSIT RECEIPT · SHARE CERTIFICATE
+Promissory note, cheque, fixed deposit receipt, bill of exchange. Which one is not a negotiable instrument? || Note · cheque · fixed deposit receipt · bill: which is NOT? || 8
+The fixed deposit receipt. || FIXED DEPOSIT RECEIPT
+You may also meet the traveller's cheque. A bank sells it for a fixed amount before a journey. You sign it once when you buy it, and once more in front of the person who pays you. || TRAVELLER'S CHEQUE: prepaid, fixed amount, TWO signatures: when bought, when cashed
+## Real trade or not, here or abroad
+Sankari has really sold pickles. So her bill is a trade bill. If two friends draw a bill without any sale, only to get money, it is an accommodation bill. You will meet it soon, with its dangers. || TRADE BILL: real sale · ACCOMMODATION BILL: no sale, only to raise money
+Our traders used such papers long before the English law came. They are called hundis. || HUNDI: old Indian credit paper
+And the paper knows two homes. If a bill is drawn in India, and it is payable in India or drawn on a person who lives in India, it is an inland bill. || INLAND: drawn in INDIA + payable in India or drawn on a person resident in India
+All others are foreign bills. || all others: FOREIGN
+A bill is drawn in Madurai on a trader who lives in Kochi, payable in Colombo. Inland or foreign? || Drawn in Madurai · on a resident of Kochi · payable in Colombo: inland or foreign? || 11
+Inland. It is drawn in India, on a person who lives in India. || INLAND
+## Passing it on
+Sankari owes the salt merchant some money. Can she pay him with this bill? Yes. She signs on the back and gives it to him. || pay your own creditor with the bill?
+This signature is an endorsement. The person who signs is the endorser, the one who receives it the endorsee. || ENDORSEMENT · ENDORSER → ENDORSEE
+On the back is usual. The front is allowed too, or a slip that is attached, if there is no more space. || back, face, or an attached slip (ALLONGE)
+If she writes only her name, everybody who holds the paper can ask for the money. That is an endorsement in blank. || only the NAME → IN BLANK → payable to BEARER
+If she writes, pay to the salt merchant, and signs, it is an endorsement in full. || name + "pay to …" → IN FULL
+What does a signature on the back of a cheque show, when it is given to another person? || Signature on the BACK, given to another: what is it? || 8
+An endorsement. || ENDORSEMENT
+A word on cheques again, since the paper mixes them in. Two parallel lines across the face, and the money goes only through a bank. That is a general crossing. || TWO LINES → GENERAL CROSSING → pay only through a bank
+With the name of a bank across it, it is a special crossing, and then not even the lines are necessary. || NAME of a BANK → SPECIAL CROSSING (lines not necessary)
+## Four words of the trade
+Back to our bill of sixty thousand. Four things can happen to it before or on the last day, and each has its own word. || Four words
+Sankari sells it to the bank today and gets the money, less a charge. Discounting. || 1. DISCOUNTING: sold to a bank before the due date
+Or she only gives it to the bank, which asks for the money on the due day. Collection. || 2. COLLECTION: the bank only collects on the due date
+Mr Selvaraj has a good season and pays early. This is the retirement of the bill. And for the early payment he gets a small reduction, a rebate. || 3. RETIREMENT: paid BEFORE the due date → REBATE
+Or the season is bad, and he asks for more time. The old bill is cancelled, and a new one is drawn, with interest. Renewal. || 4. RENEWAL: old bill cancelled, NEW bill with interest
+He pays before the due date. What is the reduction called? || Paid early: what is the reduction called? || 7
+Rebate. || REBATE
+He cannot pay and asks for a new bill in place of the old one. What is this called? || New bill in place of the old: name? || 7
+Renewal. || RENEWAL
+## When he says no
+And if he simply does not pay? Then the bill is dishonoured. This can happen on two days. || DISHONOUR: two moments
+On the first day, when he refuses to accept. Dishonour by non-acceptance. Or on the last day, when he has accepted but does not pay. Dishonour by non-payment. || by NON-ACCEPTANCE (at the start) · by NON-PAYMENT (at maturity)
+Now Sankari needs a proof. She goes to a notary public. He presents the bill once more, and writes on it the date, the reason and his fee. This is called noting. || NOTING: NOTARY PUBLIC records the dishonour on the bill
+The holder pays the fee first. But who must bear it in the end? || Noting charges: who bears them in the end? || 9
+The one who did not pay, the acceptor. || the defaulting ACCEPTOR
+If she wants a formal certificate from the notary, that is a protest. For inland bills it is optional. || PROTEST = formal CERTIFICATE · INLAND: optional
+A foreign bill must be protested, if the law of the place where it was drawn asks for it. || FOREIGN: compulsory if the law of the place of drawing requires it
+Is protest compulsory for a bill between Kuttalam and Tenkasi? || Inland bill: protest compulsory? || 7
+No. || NO: optional
+## Valparai, Sholayar Bank
+Now let us test you behind another counter. At Sholayar Bank in Valparai, Vimala holds a bill, and Karim asks the questions. || Sholayar Bank, Valparai
+A tea seller, Mrs Annapurani, sold tea on credit and drew the bill on a shop owner, Mr David. Who is the drawer? || Annapurani SOLD tea to David and drew the bill: DRAWER? || 8
+Annapurani, the seller. || ANNAPURANI
+David has not signed yet. Can the bank ask him for the money? || David has NOT accepted: is he liable on the bill? || 8
+No. Without acceptance he is not bound by the bill. || NO
+Karim says, it is an unconditional promise by David. What is wrong in this sentence? || "An unconditional PROMISE by David": what is wrong? || 10
+It is an order, and it comes from Annapurani. || an ORDER by the DRAWER
+On the due day David does not pay. What do you say of the bill? || David does not pay on the due date: the bill is? || 7
+It is dishonoured, by non-payment. || DISHONOURED by NON-PAYMENT
+## Five questions, the way the paper asks them
+Mr Selvaraj looks at his watch, so quickly now. First. How many parties are in a promissory note, and how many in a bill? || 1. PARTIES: note? bill? || 7
+Two and three. || 2 · 3
+Second. On whom is a cheque always drawn? || 2. A cheque is always drawn on? || 6
+On a bank. || a specified BANKER
+Third. A bill of exchange needs no stamp, says one statement. Is this right for a usance bill? || 3. "A usance bill needs NO stamp": right? || 7
+No. It needs a stamp. || WRONG
+Fourth. In which form must a promissory note be, spoken or written? || 4. PROMISSORY NOTE: spoken or written? || 6
+Written. || in WRITING
+Fifth. The bank buys a bill before its due date for less than its value. What is this called? || 5. Bank buys a bill before the due date for less: name? || 7
+Discounting. || DISCOUNTING
+## From memory
+Let him sign, and meanwhile you repeat. A note, a bill, a cheque. Who writes each of them? || M: NOTE = promise by DEBTOR, 2 parties → BILL = order by CREDITOR, 3 parties, ACCEPTANCE binds → CHEQUE = order to a BANK, on demand, no stamp → endorsement blank / full → discount · collection · retirement + rebate · renewal → dishonour → noting → protest || 12
+The debtor writes the note, the creditor the bill, and the account holder the cheque. || NOTE: debtor · BILL: creditor · CHEQUE: customer of the bank
+What makes the drawee liable? || What makes the DRAWEE liable? || 6
+His acceptance. || ACCEPTANCE
+And who writes down that a bill was not paid? || Who records a dishonour? || 6
+A notary public. || NOTARY PUBLIC
+Mr Selvaraj has signed. Accepted, it says across the bill, and below it stands today's date. Marimuthu counts on his fingers. || ACCEPTED: Selvaraj
+Three months, he says, so I go to him on that very day. Not quite, says Zakira. If you go on that day, he may send you home, and he would be right. || Three months later, and still too early?
+Keep the bill flat, the ink is wet. || On which day exactly must he pay?

@@ -27,7 +27,7 @@ With the last instalment, when he uses his option to buy. || LAST INSTALMENT + O
 In an instalment sale, when does the thing become yours? || Instalment sale: yours when? || 6
 On the first day. || FIRST DAY
 ## What fits, and what does the seller write?
-A tractor, a truck, a fridge, a television. That fits. Something you can touch, and that can be taken back. || FITS: vehicles · machines · household goods
+Now, what kinds of goods fit hire purchase? A tractor, a truck, a fridge, a television, tangible things you can touch and take back. || FITS: vehicles · machines · household goods
 A copyright, a patent, the good name of a shop, these cannot be taken back. So they do not fit. || DOES NOT FIT: COPYRIGHT · PATENT · GOODWILL
 And one question about the seller's books. A shop sells a television for fifty thousand, ten thousand at once and the rest in twelve instalments. || TV: cash price Rs 50,000 · down payment 10,000 · 12 instalments
 When does the shop write down the sale? At once, the full cash price, fifty thousand. || SALE: full CASH PRICE at DELIVERY = Rs 50,000
@@ -37,7 +37,7 @@ A patent. || PATENT
 The shop writes down the sale of the television. How much, and when? || TV, cash price 50,000: how much, when? || 9
 Fifty thousand, at delivery. || Rs 50,000 at DELIVERY
 ## A law that was never used
-This is a strange story. In seventy-two Parliament made a law for hire purchase. || HIRE-PURCHASE ACT, 1972
+Now let us look at the law, which has a strange story. In nineteen seventy-two, Parliament passed the Hire-Purchase Act. || HIRE-PURCHASE ACT, 1972
 And then it was never switched on. For thirty-three years it was only paper, until Parliament repealed it in two thousand five. || NEVER in force → REPEALED in 2005
 So what counts today? The Contract Act, just like for a lease. Until the end Halke is somebody who keeps another man's thing. He is a bailee. || Until the end: BAILMENT, INDIAN CONTRACT ACT, 1872 · Halke = BAILEE
 Only when he buys, it becomes a sale, under the Sale of Goods Act. || At the end: SALE, SALE OF GOODS ACT, 1930
@@ -50,13 +50,13 @@ A contract of bailment. || BAILMENT
 Halke stops paying. What may the owner do? || Default: what may the owner do? || 6
 End the contract and take the tractor back. || REPOSSESS
 ## Who sits at the table?
-If the dealer himself waits for the money, there are two. He is called the hire vendor, and Halke is the hirer. || TWO PARTIES: HIRE VENDOR (owner) + HIRER (user)
-But Mr Tomar wants his money today. So a finance company buys the tractor from him, and gives it to Halke. Now there are three. || THREE PARTIES: DEALER · FINANCIER · HIRER
+Now, who are the parties in hire purchase? If the dealer himself waits for the money, there are two parties: he is called the hire vendor, and Halke is the hirer. || TWO PARTIES: HIRE VENDOR (owner) + HIRER (user)
+But Mr Tomar wants his money today. So a finance company, the financier, buys the tractor from him and gives it to Halke. Now there are three parties. || THREE PARTIES: DEALER · FINANCIER · HIRER
 Who is the owner now? Not Mr Tomar any more. The finance company. || OWNER: the FINANCIER
 Often there is a fourth, somebody who promises to pay if Halke does not. He is the guarantor, and he is liable for the same sum. || GUARANTOR: liable for the SAME amount (Contract Act, section 128)
 And who repairs the tractor and insures it? Always Halke. || REPAIRS and INSURANCE: the HIRER
 Finance companies of this kind have had many names. Today the Reserve Bank calls them investment and credit companies. || Today: NBFC - INVESTMENT AND CREDIT COMPANY, since 2019
-The old names of the trade you may still hear in the south. Sundaram Finance began in Chennai in fifty-four. || SUNDARAM FINANCE, 1954 · hire purchase in India since the 1920s
+You may still hear the older hire-purchase names in the south, Sundaram Finance began in Chennai in nineteen fifty-four. || SUNDARAM FINANCE, 1954 · hire purchase in India since the 1920s
 In a contract with three parties, who owns the tractor before the last instalment? || Three parties: who is the owner? || 7
 The financier. || FINANCIER
 Who pays for repairs in hire purchase? || Repairs: who pays? || 6

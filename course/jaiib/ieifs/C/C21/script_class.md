@@ -24,7 +24,7 @@ N003 · It is the Financial Stability and Development Council, FSDC, and at the 
 
 N004 · Tonight we go round this table by candlelight. First all the watchmen, and then the oldest one, the Reserve Bank, a little closer.
 
-> 1 C: "1. The regulators 2. The Reserve Bank: board and tasks 3. Notes 4. Your deposit 5. Its daughters"
+> 1 C: "1. The regulators 2. The Reserve Bank: board and tasks 3. Notes 4. Your deposit 5. Its subsidiaries"
 
 ## Round the table
 
@@ -102,7 +102,7 @@ N022 · What is it there for? The first lines of its law say it. To issue notes,
 
 > 1 C: "AIM: PRICE STABILITY first, with GROWTH in mind"
 
-N023 · The order matters. Prices first, growth second. An option turns it round.
+N023 · The order matters: price stability first, growth second. In the exam, a common trap option flips this order.
 
 > 1 C: "NOT: growth first"
 
@@ -160,7 +160,7 @@ N036 · Our bank also has an account, and it is with the Reserve Bank. So it is 
 
 > 1 C: "BANKER TO BANKS · BANKER TO THE GOVERNMENT"
 
-N037 · A part of our deposits lies there as cash reserve, CRR. Since December twenty twenty-five it is reckoned from the first to the fifteenth of a month, and from the sixteenth to the end.
+N037 · A part of our deposits lies there as cash reserve, CRR. Since December twenty twenty-five, it is calculated in two halves: from the first to the fifteenth of a month, and from the sixteenth to the end.
 
 > 1 C: "CASH RESERVE RATIO (CRR): average over 1st to 15th, 16th to month-end"
 
@@ -272,7 +272,7 @@ N063 · Now that she sits here, she asks the older question. And if your bank br
 
 > 1 C: "If the bank fails?"
 
-N064 · Every depositor is insured up to five lakh rupees in one bank. It is done by a daughter of the Reserve Bank, DICGC.
+N064 · Every depositor is insured up to five lakh rupees in one bank. This is done by DICGC, a company that belongs fully to the Reserve Bank, a wholly owned subsidiary.
 
 > 1 C: "DICGC: DEPOSIT INSURANCE up to Rs 5 LAKH per depositor per bank"
 
@@ -280,7 +280,7 @@ N065 · Interest is counted in. And if you have money in three branches of the s
 
 > 1 C: "PRINCIPAL + INTEREST · all branches of ONE bank added together"
 
-N066 · Four lakh here and three lakh in Bhopal, in the same bank, make seven. Insured are five.
+N066 · Four lakh here and three lakh in Bhopal, in the same bank, make seven lakh in total, and only five lakh is insured.
 
 > 1 C: "4 + 3 = 7 lakh in one bank → insured 5 LAKH"
 
@@ -288,7 +288,7 @@ N067 · In two different banks, each part would be insured for itself.
 
 > 1 C: "Two BANKS: each insured separately"
 
-N068 · DICGC is one of five daughters of the Reserve Bank. The second prints notes, that is the Note Mudran company.
+N068 · DICGC is one of five such subsidiaries of the Reserve Bank. The second prints notes, that is the Note Mudran company.
 
 > 1 C: "RBI's 5 SUBSIDIARIES: DICGC · BRBNMPL (prints notes)"
 
@@ -304,7 +304,7 @@ N071 · Five lakh.
 
 > 1 C: "Rs 5 LAKH"
 
-N072 · And how many daughters has the Reserve Bank?
+N072 · And how many subsidiaries has the Reserve Bank?
 
 > 1 C: "RBI's subsidiaries?" · H: 6 s
 
@@ -314,7 +314,7 @@ N073 · Five.
 
 ## Bargarh, Hirakud Commercial Bank
 
-N074 · In Bargarh the light is on, and a rice miller stands at the counter of Hirakud Commercial Bank. Sujata answers, and Debasis looks it up.
+N074 · Now let us test these rules with a quick branch case. In Bargarh, the light is on and a rice miller stands at the counter of Hirakud Commercial Bank; Sujata answers him, and Debasis checks the rules.
 
 > 1 C: "Hirakud Commercial Bank, Bargarh"
 
@@ -352,7 +352,7 @@ N082 · The Financial Stability Report.
 
 ## Five questions, the way the paper asks them
 
-N083 · The candle is half gone, so five more. First. On which day did the Reserve Bank begin?
+N083 · Back by our candle, it is half gone, so let us do five quick revision questions. First. On which day did the Reserve Bank begin?
 
 > 1 C: "1. RBI began on?" · H: 6 s
 

@@ -22,7 +22,7 @@ It gives ninety-nine rupees and eight paise. Less than a hundred. || = Rs 99.08
 That is called a discount. It happens always when the market wants more than the bond pays. || YTM above the coupon rate → DISCOUNT, below 100
 And if the market wants only seven? Then you divide by one point zero seven, and it is a hundred rupees and ninety-three paise. That is a premium. || 108 ÷ 1.07 = 100.93 · YTM below the coupon rate → PREMIUM, above 100
 If both are the same, it costs just a hundred. || YTM = coupon rate → 100 (PAR)
-And what does not change? The coupon, and the hundred at the end. Anyone who keeps the bond to the end gets all of it. || COUPON and FACE VALUE do not change
+And what does not change? The fixed yearly interest, called the coupon, and the hundred rupees paid back at the end, called the face value. Anyone who keeps the bond to the end gets all of it. || COUPON and FACE VALUE do not change
 So when the Reserve Bank lowers its rate to help the economy, what do the prices of old bonds do? || RBI lowers rates: old bonds' prices? || 7
 They rise. || PRICES RISE
 A bond pays eight and a quarter per cent, and the market now wants eight and three quarters. Is its price above a hundred or below? || Coupon 8.25%, market 8.75%: above or below 100? || 8
@@ -35,7 +35,7 @@ You have the first already. Price and interest go in opposite directions. || 1. 
 For the second go to the end of the plank. There it swings far. Close to the stone it hardly moves. || Far from the stone: large swing
 The distance from the stone is time. A long bond swings more than a short one. || 2. LONGER MATURITY → LARGER price change
 Look at the numbers. All pay eight, and the market goes to nine. The bond with two years falls to ninety-eight. The one with ten years to ninety-four, and the one with twenty to ninety-one. || Coupon 8, yield 8% → 9%: 2 years 98.24 · 10 years 93.58 · 20 years 90.87
-Each further year adds something, but less and less. || It grows, but by less and less
+Each extra year adds more price movement, but the extra swing gets smaller and smaller. || It grows, but by less and less
 For the third rule, look at the coupon. A bond that pays a lot each year gives you much of your money back early. It is calm. || HIGH coupon: money comes back early → calm
 A bond with a small coupon makes you wait for the end. It is nervous. || 3. LOWER COUPON → LARGER price change
 And the most nervous is the one that pays nothing on the way, the zero coupon bond. || Most sensitive: LONG + LOW COUPON (or ZERO COUPON)
@@ -43,19 +43,20 @@ The fourth rule surprises many. Interest falls by one per cent, and the price of
 Interest rises by one per cent, and it falls by only six rupees forty. || Yield 8% → 9%: 100 → 93.58 (−6.42)
 So the way up is longer than the way down. This is called convexity. || 4. GAIN from a fall in yield > LOSS from an equal rise = CONVEXITY
 The wrong sentence in the paper is nearly always the same. A longer bond is less sensitive. No, it is more sensitive. || WRONG: "longer maturity, lower sensitivity"
-In your book the rules may have other numbers. So learn what they say, not the number. || Numbers differ from book to book
+In your textbook, these theorems may be numbered in a different order, so learn what each rule says rather than its number. || Numbers differ from book to book
 Two bonds with five years. One pays seven, the other ten. Which one reacts more? || Same maturity: 7% or 10%: more sensitive? || 7
 The one that pays seven. || LOWER COUPON: 7%
 Bond P has fifteen years and six per cent. Bond Q has fifteen years and ten per cent. Bond R has five years and six per cent. Interest rises. Which one falls most? || P: 15 y, 6% · Q: 15 y, 10% · R: 5 y, 6%: falls most? || 12
 Bond P. It is long, and it pays little. || P: LONG and LOW COUPON
-And between five years with ten per cent, and six years with twelve, which is calmer? || 5 y at 10% or 6 y at 12%: more stable? || 10
+When both differ only a little, the time usually weighs more than the coupon. || Small differences: TIME weighs more than coupon
+So between five years with ten per cent, and six years with twelve, which is calmer? || 5 y at 10% or 6 y at 12%: more stable? || 10
 The one with five years. The shorter time wins here against the larger coupon. || 5 YEARS (time weighs more here)
 ## Three kinds of yield
 What does a bond bring? Three people give you three answers. || Coupon rate · current yield · YTM
 The first one looks at the paper. Eight rupees on a hundred, eight per cent. That is the coupon rate. || COUPON RATE = coupon ÷ FACE VALUE = 8 ÷ 100 = 8%
 The second looks at what it costs. Eight rupees, but you paid only ninety-six. That is the current yield. || CURRENT YIELD = coupon ÷ PRICE × 100
 Eight divided by ninety-six, times a hundred. Eight point three three per cent. || 8 ÷ 96 × 100 = 8.33%
-The third looks to the end. You get the coupons, and also the four rupees that you paid less. That is the yield to maturity. || YIELD TO MATURITY: coupons + gain or loss up to the end
+The third person looks all the way to maturity, counting both the yearly coupons and the four-rupee gain you make because you bought it cheaper. That is the yield to maturity. || YIELD TO MATURITY: coupons + gain or loss up to the end
 So for a cheap bond the three are like steps. Coupon lowest, current yield above it, yield to maturity on top. || DISCOUNT bond: coupon rate < current yield < YTM
 A bond of a thousand rupees pays eighty a year and costs nine hundred and fifty. What is the coupon rate? || Face 1,000, coupon 80, price 950: coupon rate? || 8
 Eight per cent. || 80 ÷ 1,000 = 8%
@@ -66,14 +67,14 @@ A trader wants to know in one number how nervous a bond is. The number is the du
 Macaulay asked, after how many years on average do I have my money back? That is a time, in years. || MACAULAY DURATION: average time to get the money back, in YEARS
 To make it a number for the price, one more small step is needed. Divide it by one plus the yield for each payment period. That is the modified duration. || MODIFIED DURATION = Macaulay ÷ (1 + YTM ÷ k), k = payments a year
 Say Macaulay is five point two years. The yield is eight per cent, and it pays twice a year. || Macaulay 5.2 · YTM 8% · k = 2
-Eight divided by two is four per cent. So divide five point two by one point zero four. It is five. || 5.2 ÷ 1.04 = 5.0
+Eight divided by two is four per cent, or zero point zero four, so add one and divide five point two by one point zero four, which gives five. || 5.2 ÷ 1.04 = 5.0
 And now it speaks. If interest rises by one per cent, the price falls by about five per cent. || Yield +1% → price about −5%
 If it rises by only half a per cent, it falls by about two and a half. || Yield +0.5% → about −2.5%
 The slip is to take the first number, five point two, straight away. || SLIP: using Macaulay without dividing
 A bond has a modified duration of six. Interest falls by one per cent. What does the price do? || Modified duration 6, yield −1%: price? || 9
 It rises by about six per cent. || ABOUT +6%
 ## Counting the days
-One small thing is left. How many days has a month? || How many days?
+Now one small market rule is left before we practise: how many days are there in a month? || How many days?
 For the bond market every month has thirty days, and the year three hundred and sixty. || DATED G-SECS: 30/360
 For the treasury bill and the money market you count the real days, and the year has three hundred and sixty-five. || T-BILLS, money market: ACTUAL/365
 Where do you need it? When you buy a bond between two interest days. The seller has held it for three months, and wants his interest for them. That is the accrued interest. || ACCRUED INTEREST: for the days since the last coupon

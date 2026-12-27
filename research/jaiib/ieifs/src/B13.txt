@@ -10,18 +10,18 @@
 Turn round, all of you, while Deshraj opens the strong room. Vikas is allowed to look, because he asked the right question. || JAIIB Indian Economy & Indian Financial System · Module B · May / June 2027 · Rules as on 31 December 2026
 A bank gets a hundred rupees from him. How many may it lend? Seventy-nine. || Of Rs 100: may lend Rs 79
 Three must be in cash with the Reserve Bank, and eighteen in safe things that can be sold quickly. || Rs 3: CRR · Rs 18: SLR
-The three are the cash reserve ratio, C-R-R. The eighteen are the statutory liquidity ratio, S-L-R. Statutory means, the law wants it. || CASH RESERVE RATIO (CRR) 3% · STATUTORY LIQUIDITY RATIO (SLR) 18%
+The three are the cash reserve ratio, CRR. The eighteen are the statutory liquidity ratio, SLR. Statutory means, the law wants it. || CASH RESERVE RATIO (CRR) 3% · STATUTORY LIQUIDITY RATIO (SLR) 18%
 They look like twins, and the exam lives from that. So first each one alone, and then both side by side. || 1. Of what? 2. CRR 3. SLR 4. Side by side
 ## A per cent of what?
 Before we count, one question. Three per cent of what? Not of the bank's profit, and not of its capital. || % of WHAT?
 It is counted on what the bank owes to the public. Savings and current accounts can be taken out at any time. That is demand. || DEMAND: savings, current accounts
 Fixed deposits come back on a fixed day. That is time. || TIME: fixed deposits
-What it owes to other banks is taken out in part. That is why the word net stands in front. || NET: money between banks is adjusted
+What a bank owes to other banks is netted off in part. That is why the word net stands in front. || NET: money between banks is adjusted
 Together we call it the net demand and time liabilities. In the bank everybody says N-D-T-L. || NET DEMAND AND TIME LIABILITIES (NDTL)
 Is the cash reserve ratio counted on the capital, or on the deposits and other debts of the bank? || CRR: % of capital, or of NDTL? || 7
 On the deposits and other debts, the net demand and time liabilities. || NDTL
 ## The three rupees
-This money is not here in the strong room. It is in our account with the Reserve Bank, in cash, and only in cash. || CRR: CASH, in the account with the RBI
+First, let us take the cash reserve ratio, CRR. This money is not kept here in the strong room; it sits in our account with the Reserve Bank, in cash, and only in cash. || CRR: CASH, in the account with the RBI
 And what does the Reserve Bank pay for it? Nothing. Not one paisa. || INTEREST: NONE
 Then why do banks keep it? Because the law says so, section forty-two of the Reserve Bank of India Act. || SECTION 42(1), RBI ACT, 1934: scheduled banks
 A few small banks are not on the list of scheduled banks. For them it is section eighteen of the Banking Regulation Act. || NON-SCHEDULED banks: SECTION 18, BANKING REGULATION ACT
@@ -38,7 +38,7 @@ Section forty-two of the Reserve Bank of India Act. || SECTION 42, RBI ACT
 What is the highest cash reserve ratio that the law allows? || CRR: highest limit in the law? || 7
 There is no limit. || NO LIMIT
 ## The eighteen rupees
-And now you may turn round. Do you see gold? A few packets. That could count. But most of it is something else. || SLR: what counts?
+Now let us move to the second twin, the statutory liquidity ratio, SLR. Look inside, a few packets of gold can count, though most of it is kept in something else. || SLR: what counts?
 Three things count. Cash, gold, and government bonds that are not pledged to anybody. || CASH · GOLD · unencumbered GOVERNMENT SECURITIES
 Not pledged, the law calls it unencumbered. A bond that is with somebody else as security cannot help us in need. || UNENCUMBERED = not pledged
 The bank keeps this itself. And it earns something, because bonds pay interest. || Kept by the BANK ITSELF · bonds EARN interest
@@ -53,21 +53,21 @@ Forty per cent. || 40%
 And the section? || SLR: section? || 6
 Twenty-four, Banking Regulation Act. || SECTION 24, BANKING REGULATION ACT
 ## Side by side
-Two shelves, one beside the other. Left C-R-R, right S-L-R. Let me go down once. || CRR ↔ SLR
+Two shelves, one beside the other. Left CRR, right SLR. Let me go down once. || CRR ↔ SLR
 Where is it? Left with the Reserve Bank, right with the bank itself. || WITH THE RBI ↔ WITH THE BANK
 In what form? Left only cash. Right cash, gold or bonds. || CASH only ↔ CASH, GOLD, SECURITIES
 Does it earn? Left no. Right yes. || NO interest ↔ EARNS interest
-Which act? Left the Reserve Bank of India Act, right the Banking Regulation Act. || RBI ACT, 42 ↔ BANKING REGULATION ACT, 24
-Limits? Left none. Right forty per cent. || NO limit ↔ MAXIMUM 40%
+Which act? For CRR, the Reserve Bank of India Act for scheduled banks; for SLR, the Banking Regulation Act. || RBI ACT, 42 ↔ BANKING REGULATION ACT, 24
+Statutory limits? For CRR, none; for SLR, an upper limit of forty per cent and no lower limit. || NO limit ↔ MAXIMUM 40%
 And who fixes both of them? The Reserve Bank, not the government. || Both fixed by: the RESERVE BANK
 If both go up, banks can lend less, and prices calm down. If they go down, more money comes to the people. || RATIO UP → less lending · DOWN → more lending
-S-L-R must be kept only in cash. Is that true? || "SLR only in cash": true? || 6
+SLR must be kept only in cash. Is that true? || "SLR only in cash": true? || 6
 No, gold and government securities count too. || NOT TRUE
-Banks earn interest on their C-R-R money. Is that true? || "Banks earn interest on CRR": true? || 6
+Banks earn interest on their CRR money. Is that true? || "Banks earn interest on CRR": true? || 6
 No. || NOT TRUE
 Who fixes the ratios, the government or the Reserve Bank? || Who fixes CRR and SLR? || 6
 The Reserve Bank. || RESERVE BANK
-The Reserve Bank raises the C-R-R. Does lending go up or down? || CRR up: lending? || 7
+The Reserve Bank raises the CRR. Does lending go up or down? || CRR up: lending? || 7
 Down. || DOWN
 ## Akola, Purna Commercial Bank
 Now let us test this with real sums. In Akola, Vaishali and Harun at Purna Commercial Bank have net demand and time liabilities of five thousand crore. Take your calculator. || Purna Commercial Bank, Akola · NDTL Rs 5,000 crore
@@ -78,9 +78,9 @@ A hundred and thirty-five crore. || Rs 135 CRORE
 How much do they need for the statutory liquidity ratio? || SLR 18% of 5,000 = ? || 11
 Nine hundred crore. || Rs 900 CRORE
 They have gold for twenty crore, cash for eighty, and free government bonds for seven hundred and fifty. Is that enough? || 20 + 80 + 750 = ? needed: 900 || 16
-No. That is eight hundred and fifty. Fifty crore are missing. || 850 → Rs 50 CRORE short
+No. That adds up to eight hundred and fifty crore, so fifty crore is missing. || 850 → Rs 50 CRORE short
 ## Five questions, the way the paper asks them
-Deshraj closes the door again, so listen without looking. First. What does C-R-R stand for? || 1. CRR stands for? || 6
+Deshraj closes the door again, so listen without looking. First. What does CRR stand for? || 1. CRR stands for? || 6
 Cash reserve ratio. || CASH RESERVE RATIO
 Second. What is the statutory liquidity ratio today? || 2. SLR today? || 6
 Eighteen per cent. || 18%
