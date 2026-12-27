@@ -24,7 +24,7 @@ You remember who spoke of saving and investment. The classical ones, with the tw
 How steep is it? This depends on two things. How strongly does Mr Bakshi react to the rate? And how far does his money travel in the town, from the mason to the bicycle? || Slope depends on: 1. how strongly investment reacts to the rate 2. the MULTIPLIER
 Which market is in balance along the IS line, the market for goods or the market for money? || Along IS: which market is in equilibrium? || 6
 The market for goods. || GOODS MARKET
-Someone says, investment rises when the rate of interest rises. Is it so? || "Investment rises when the rate rises" || 6
+Someone says that investment rises when the rate of interest rises. Is that true? || "Investment rises when the rate rises" || 6
 No, it falls. This is why the line goes down. || FALSE
 ## The second line, for money
 Now the tin with the cash. If the town earns more, everybody needs more in the tin. || Higher INCOME → more cash wanted
@@ -48,7 +48,7 @@ And only at the end you ask what happens when somebody moves a line. || STEP 4: 
 Who joined the classical theory and that of Keynes? || Who merged the two theories? || 6
 Hicks and Hansen. || HICKS and HANSEN
 ## Who pushes which line?
-Now there are two people who can push. The one is the government, and the other one is the Reserve Bank. And each of them can push only one line. || Government pushes IS · Reserve Bank pushes LM
+Now there are two players who can push these lines. One is the government, and the other is the Reserve Bank. And each of them can push only one line. || Government pushes IS · Reserve Bank pushes LM
 The government builds a new bridge here at Itarsi, or it takes less tax. More is bought in the country, at every rate of interest. So the goods line moves to the right. || More government spending or lower tax → IS shifts RIGHT
 Look where the new crossing lies. Farther to the right, and higher up. The income has grown, and so has the rate. || IS right → INCOME UP, RATE UP
 And there is a small bitterness in it. Because the rate is higher now, Mr Bakshi leaves his machine for later. The government has pushed him out a little. It is called crowding out. || CROWDING OUT: higher rate → less private investment
@@ -59,7 +59,7 @@ Now the Reserve Bank. It gives more money into the market. That moves the money 
 The new crossing lies farther right again, but this time lower down. The income has grown, and the rate has fallen. || LM right → INCOME UP, RATE DOWN
 So both help the country to make more. You see the difference only at the rate. If the government pushes, it goes up. If the Reserve Bank pushes, it goes down. || Both: income up · government: rate UP · RBI: rate DOWN
 And when prices rise too fast, the Reserve Bank pulls the other way. It sells government bonds, and with them it takes money out of the market. || Against inflation: RBI SELLS government securities (OMO)
-Or it lets the banks keep more in cash. That is the CRR, and it comes in a class of its own. || ... or raises the CRR
+Or it requires the banks to keep more in cash. That is the CRR, and it comes in a class of its own. || ... or raises the CRR
 Then there is less money, and the money line goes to the left. The rate rises, and the country buys less. || Less money → LM shifts LEFT → rate UP, income DOWN
 A statement says, less money supply moves the LM line to the right. True or false? || "Less money supply shifts LM right" || 7
 False. It goes to the left. || FALSE: LEFT
@@ -68,7 +68,7 @@ False. It moves the IS line. || FALSE: IS
 The government raises the taxes. Which line, and which way? || Higher taxes: which line, which way? || 8
 The IS line, to the left. || IS LEFT
 ## Thanjavur, Cauvery National Bank
-In Thanjavur there is a blackboard in the meeting room, and nobody has wiped it since the last talk. Stephen reads the news, and Kaveri draws. || Cauvery National Bank, Thanjavur
+Now let us test these shifts on a blackboard in Thanjavur, where Stephen reads out the news and Kaveri draws the curves. || Cauvery National Bank, Thanjavur
 He reads, the government will build roads for two lakh crore. Which line does she move? || Big road programme: which line, which way? || 7
 IS, to the right. || IS RIGHT
 What happens to the rate of interest? || Rate of interest? || 6
@@ -76,9 +76,9 @@ It goes up. || UP
 He reads on. The Reserve Bank is selling bonds in the market. Which line now, and which way? || RBI sells bonds: which line, which way? || 8
 LM, to the left. || LM LEFT
 A small factory owner in the back asks, both raise the rate, so what does it mean for me? What does Kaveri answer? || Both raise the rate: what does it mean for private investment? || 9
-Loans get dearer, so fewer will invest. || LESS private investment
+Loans get costlier, so fewer businesses will invest. || LESS private investment
 ## Five questions, the way the paper asks them
-A goods train goes through, with fifty-eight wagons. We need only five. First. What is on the upright axis of the graph? || 1. Vertical axis? || 6
+A goods train goes through, with fifty-eight wagons. We need only five. First. What is on the vertical axis of the graph? || 1. Vertical axis? || 6
 The rate of interest. || RATE OF INTEREST
 Second. Along which line is saving equal to investment? || 2. Saving = investment along which line? || 6
 IS. || IS

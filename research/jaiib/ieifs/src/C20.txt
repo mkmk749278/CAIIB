@@ -1,0 +1,107 @@
+# C20 · "Half my commission in cash" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: C7.6 to C7.9 (insurance laws, intermediaries, reinsurance, insurance repositories and e-insurance account).
+- Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · rules as on 31 December 2026".
+- Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customer: Rafiq. Case: Ambika Commercial Bank, Navsari: Farida, Komal.
+- Greeting / goodbye: fresh for C20.
+===
+## Opening
+Quick, shut the window, the rain is coming in on Rafiq's policies. He has spread all seven on the counter, to dry them. || JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · Rules as on 31 December 2026
+And while they dry he asks about the agent at the gate. Half of the commission back in cash. Kind, or not allowed? || Half of the commission in cash: kind or not allowed?
+Not allowed. It is called a rebate, and it can cost the agent up to ten lakh rupees. || REBATE of commission or premium: PROHIBITED · penalty up to Rs 10 LAKH
+Why so hard? Because then people buy the policy with the largest present, and not the right one. || People should choose the right policy, not the largest present
+Today we meet everyone who stands between you and the insurer. Then we ask who insures the insurer. And at the end we find a place for these seven papers where it never rains. || 1. The laws 2. Agents and brokers 3. Reinsurance 4. The e-insurance account
+## The laws and their teeth
+Three laws carry the whole house. The Insurance Act of nineteen thirty-eight, the LIC Act of fifty-six, and the IRDA Act of ninety-nine. || INSURANCE ACT, 1938 · LIC ACT, 1956 · IRDA ACT, 1999
+The new law that brought the hundred per cent for foreigners changed all three at once, in December twenty twenty-five. || All three amended by the SABKA BIMA SABKI RAKSHA ACT, 2025
+It also gave the watchman larger teeth. An insurer that breaks the rules could be fined one crore at most. Now it is ten crore. || HIGHEST PENALTY: Rs 10 CRORE (old: Rs 1 crore)
+And there is a new fund to teach and protect those who hold policies. || POLICYHOLDERS' EDUCATION AND PROTECTION FUND
+One old rule stays, with a new number. The money of the policyholders may not be invested outside India. || Policyholders' money: NOT invested outside India (section 27E, old 27C)
+And every insurer must do a part of its business in villages and with poor people. || A share of business in RURAL and SOCIAL sectors
+How high is the largest penalty for an insurer now? || Largest penalty now? || 6
+Ten crore. || Rs 10 CRORE
+May an insurer put Rafiq's money into shares in New York? || Policyholders' money into foreign shares? || 6
+No. || NO
+## Who stands in between
+Between Rafiq and the insurer there is nearly always somebody. All of them must be licensed by IRDAI, and must keep a code of conduct. || INTERMEDIARIES: link customer and insurer · licensed by IRDAI · CODE OF CONDUCT
+Take the agent first. An agent sells for one life insurer. The agent is the mouth of the company. || AGENT: represents ONE insurer
+A broker is the other way round. A broker works for the customer, looks at many insurers, and brings the best offer. || BROKER: represents the CUSTOMER, deals with MANY insurers
+And who pays the broker? The insurer does, by commission. The customer pays no fee. || The customer pays NO fee to the broker
+A wrong sentence comes back every year. A broker may represent only one company. No, that is the agent. || WRONG: "a broker represents only one insurer"
+Another one says, brokers need no licence, or may not even have one. Wrong again. They have rules of their own, and these are not the rules for corporate agents. || Brokers: LICENSED, under their OWN regulations, not those for corporate agents
+A corporate agent is a firm that sells insurance beside its real work. Our bank is one. || CORPORATE AGENT: a firm such as a bank
+Then there are the ones who come after the damage. The surveyor looks at the burnt shop and says how large the loss is. || SURVEYOR and LOSS ASSESSOR
+And the TPA, the third party administrator, settles the bill between the hospital and the insurer. || TPA = THIRD PARTY ADMINISTRATOR: health claims
+All these are intermediaries by law, and since February twenty twenty-six there are two more. The managing general agent, who does the whole work for an insurer, and the insurance repository, which we need for our wet papers. || NEW since 5 February 2026: MANAGING GENERAL AGENTS · INSURANCE REPOSITORIES
+Until now they had to renew the licence every three years. Now they register once. || ONE-TIME REGISTRATION (old: renewal every 3 years)
+If a broker and an insurer quarrel, they go to IRDAI. || Dispute insurer against intermediary: IRDAI
+And you remember, foreigners may own all of a broker's firm. || FDI in intermediaries: 100%
+Who may bring offers from five insurers, the agent or the broker? || Offers from 5 insurers: agent or broker? || 6
+The broker. || BROKER
+A broker gives a discount from his own commission. Is this allowed? || Discount from the commission: allowed? || 6
+No, a rebate is prohibited. || NO: REBATE prohibited
+Broker, surveyor, third party administrator, policyholder. Who is not an intermediary? || Broker · surveyor · TPA · policyholder: NOT an intermediary? || 7
+The policyholder. || POLICYHOLDER
+## Who insures the insurer?
+Think of the flood in the south. One night, and forty thousand houses under water. Can one insurer pay for all of them? || One night, 40,000 houses
+It would break. So it has given away a part of the risk before, to another insurer. This is reinsurance, insurance for insurers. || REINSURANCE = INSURANCE FOR INSURERS
+The first insurer keeps a part, and passes on the rest with a part of the premium. It is called the ceding insurer. || CEDING INSURER → REINSURER: part of the risk + part of the premium
+What does it bring? It can take larger risks, its losses are more even, and a disaster is spread over many shoulders. || Larger capacity · steadier results · disasters SPREAD
+What does it not bring? The risk does not disappear. In the options you read, it removes all risk, and that is false. || FALSE: "it eliminates all risk"
+There are two ways to do it. By a treaty for a whole class of policies, or one by one for a single large risk. That second way is called facultative. || TREATY: a whole class · FACULTATIVE: one single risk
+Do not mix it with co-insurance. There, several insurers share one policy, side by side, and the customer sees them all. || CO-INSURANCE: several insurers share ONE policy
+India has one national reinsurer, GIC, now called GIC Re. Every general insurer must pass a part to it. || NATIONAL REINSURER: GENERAL INSURANCE CORPORATION OF INDIA (GIC Re) · OBLIGATORY CESSION
+But it is not alone. Foreign reinsurers have branches here. To open one, they needed five thousand crore of own funds. Now a thousand is enough. || FOREIGN REINSURANCE BRANCHES: net owned fund Rs 1,000 CRORE (old: 5,000)
+An Indian firm that wants to do only this needs two hundred crore, that you know from the last class. || INDIAN REINSURER: Rs 200 CRORE
+Which is the national reinsurer of India? || National reinsurer? || 6
+GIC Re, the General Insurance Corporation. || GIC Re
+Two insurers share one policy for a ship. Is this reinsurance or co-insurance? || Two insurers, one policy: reinsurance or co-insurance? || 7
+Co-insurance. || CO-INSURANCE
+How much must a foreign reinsurer have today, to open a branch? || Foreign reinsurer's branch: own funds? || 6
+A thousand crore. || Rs 1,000 CRORE
+## Where it never rains
+Now the seven papers. One has a hole already where the name was. || 7 papers, one damaged
+You know that shares lie in a demat account and not in a drawer. The same exists for policies. The house that keeps them is an insurance repository. || INSURANCE REPOSITORY: keeps policies in ELECTRONIC form
+IRDAI started it on the sixteenth of September, twenty thirteen. || Launched by IRDAI: 16 SEPTEMBER 2013
+In it every person has one account, the e-insurance account, e-I-A. One for each person, for life, health, motor, pension, for everything together. || E-INSURANCE ACCOUNT (eIA): ONE per person, for ALL policies
+It has its own number, a login and a password, and it costs nothing. || Own number · login · FREE
+You can open it even if you have no policy yet. And old papers can be changed into electronic ones. || Even WITHOUT a policy · old paper policies can be converted
+You may name an authorised representative, who can look into the account when you are dead. But this person does not get the money. The money goes to the nominee. || AUTHORISED REPRESENTATIVE: may see the account, does NOT get the money → NOMINEE
+And the repository only keeps. It does not sell policies, and it does not issue them. || A repository does NOT sell or issue policies
+Five of them got permission at the start. The names of the two share depositories are behind the first two, then come Stock Holding, Karvy and CAMS. || 5: NSDL's NDML · CDSL's CENTRAL INSURANCE REPOSITORY · SHCIL PROJECTS · KARVY · CAMS
+If you buy a policy on an insurer's website, this account must be made for you within fifteen days. || Policy bought online: account within 15 DAYS
+How many e-insurance accounts may Rafiq have? || E-insurance accounts per person? || 6
+One. || ONE
+Can he open it before he has bought a single policy? || Without any policy: possible? || 6
+Yes. || YES
+Can he buy a new policy from the repository? || Buy a policy from the repository? || 6
+No, it only keeps them. || NO
+## Navsari, Ambika Commercial Bank
+A cloth trader in Navsari wants to insure a store worth forty crore. At Ambika Commercial Bank Farida leads the insurance desk, and Komal is in her first week. || Ambika Commercial Bank, Navsari
+A man shows offers from five insurers, and says he works for the customer. What is he, an agent or a broker? || Offers from 5 insurers, for the customer: who is he? || 7
+A broker. || BROKER
+Then he whispers, I give you fifteen thousand of my commission. What should Farida tell him, and what can it cost him? || Rs 15,000 of his commission: penalty up to? || 9
+It is prohibited, and it can cost up to ten lakh. || PROHIBITED · up to Rs 10 LAKH
+Komal asks, how can one insurer carry forty crore? What will it do? || How can one insurer carry 40 crore? || 7
+Pass on a part, by reinsurance. || REINSURANCE
+The trader buys on the insurer's website. In how many days must he have his e-insurance account? || Bought online: eIA within? || 6
+Within fifteen days. || 15 DAYS
+## Five questions, the way the paper asks them
+The rain has stopped, but the papers are still wet, so we have time. First. Who licenses the brokers? || 1. Brokers: licensed by? || 6
+IRDAI. || IRDAI
+Second. Insurance for insurers. What is it called? || 2. Insurance for insurers? || 6
+Reinsurance. || REINSURANCE
+Third. The customer pays the broker a fee. True or false? || 3. "The customer pays the broker a fee": true? || 6
+False. || FALSE
+Fourth. How high was the largest penalty before the new law, and how high is it now? || 4. Largest penalty: old and new? || 7
+One crore before, ten crore now. || Rs 1 CRORE → Rs 10 CRORE
+Fifth. When did IRDAI start the repositories, in which year? || 5. Insurance repositories: year? || 6
+In twenty thirteen. || 2013
+## From memory
+Turn the papers over with me, and tell me while you do it. What is the difference between an agent and a broker? || M: INSURANCE RULES → LAWS: 1938, 1956, 1999, changed 2025, penalty 10 crore → BETWEEN: agent = one insurer, broker = customer, many insurers, TPA, surveyor, no rebate (10 lakh) → REINSURANCE: GIC Re, treaty or facultative, foreign branch 1,000 crore → E-ACCOUNT: one per person, free, 15 days, repository does not sell || 12
+The agent sells for one insurer. The broker works for the customer, with many insurers. || AGENT: ONE insurer · BROKER: the CUSTOMER, MANY insurers
+And who gets the money when the holder of the account dies, the nominee or the authorised representative? || On death: nominee or authorised representative? || 7
+The nominee. || NOMINEE
+From this window you see four boards in one street. Our bank, a share broker, the insurance office, and a small desk for pensions. Each one has another watchman. || Bank · broker · insurance · pension desk: 4 watchmen
+But if one evening the storm hits all four together, who calls the four watchmen to one table? Take your umbrella. || Who brings the four together?
