@@ -1,0 +1,118 @@
+# D24 · "The way out" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: D10.6 to D10.9, D13.15 (venture capital regulation, instruments, advantages, exit; alternative investment funds).
+- Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026". SEBI (Alternative Investment Funds) Regulations, 2012; RBI (Investment in AIF) Directions, 2025.
+- Story: Tawa Bank, Itarsi: Mythili, Anusuya, Deshraj; founders Meghna and Farhan, his uncle Mr Siddiqui. Case: Mindhola Commercial Bank, Surat: Neha, Jignesh.
+- Greeting / goodbye: fresh for D24.
+===
+## Opening
+No, Mr Siddiqui, please take the good chair, you came with a cheque book, and we have to disappoint you. || JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026
+Farhan's uncle wants to put twenty-five lakh into the fund from Pune. I asked whether that is enough. It is not. He needs one crore. || Uncle's Rs 25 lakh: NOT ENOUGH · minimum Rs 1 CRORE
+Why so much? Because in such a fund you can lose everything, and the law wants only people in it who can bear that. || Only for those who can bear the loss
+Today we see the rules for the fund, with what paper it invests, what is good and bad about it for Meghna and Farhan, and how it gets out again. || 1. The fund 2. The papers 3. Good and bad 4. The way out 5. Three categories 6. Banks as investors
+## The rules for the fund
+SEBI regulates it. The rules are the Alternative Investment Funds Regulations of twenty twelve. || SEBI (ALTERNATIVE INVESTMENT FUNDS) REGULATIONS, 2012
+A venture capital fund must have at least twenty crore in each scheme. This sum is called the corpus. || CORPUS: at least Rs 20 CRORE per scheme
+A fund that wants to do social good needs only five. || SOCIAL IMPACT FUND: Rs 5 CRORE
+Each investor brings at least one crore. Only the people who work for the fund may come in with twenty-five lakh. || EACH INVESTOR: at least Rs 1 CRORE · employees Rs 25 LAKH
+And the fund must put at least seventy-five per cent of its money into young companies that are not listed on the big exchange. Before it was two thirds. || At least 75% in UNLISTED shares of young companies (old: two thirds)
+Now a warning, because old questions print old numbers. The rules of ninety-six said, five crore for the fund and five lakh for the investor. || OLD, 1996: corpus Rs 5 crore · investor Rs 5 lakh
+The rules of ninety-six are gone. Today it is twenty crore, and one crore. || TODAY: Rs 20 CRORE · Rs 1 CRORE
+And the old rules had a list of what was forbidden. Real estate, finance companies, and lending against gold. || OLD NEGATIVE LIST: REAL ESTATE · finance companies · GOLD financing
+For angel funds there is a special rule. Only accredited investors may join, that is people whose wealth has been checked and certified. || ANGEL FUNDS: only ACCREDITED INVESTORS
+How large must a scheme be at least? || Corpus of a scheme? || 6
+Twenty crore. || Rs 20 CRORE
+And how much must a normal investor bring? || Investor: at least? || 6
+One crore. || Rs 1 CRORE
+How much of its money must a venture fund put into unlisted young companies? || Into unlisted companies: at least? || 7
+Seventy-five per cent. || 75%
+## With which paper?
+The fund does not simply give a bag of money. What does it get for it? || What does the fund receive?
+Often ordinary equity shares. || 1. EQUITY SHARES
+Most often it takes preference shares that must become equity later. So it is paid first if the company fails, and it is an owner if it succeeds. || 2. COMPULSORILY CONVERTIBLE PREFERENCE SHARES: most used
+There are also debentures that must be converted. || 3. COMPULSORILY CONVERTIBLE DEBENTURES
+Then an unusual thing, a conditional loan. It has no fixed interest. The company pays a part of its sales, as soon as it sells something. || 4. CONDITIONAL LOAN: no interest, a ROYALTY on sales
+And an income note is a mixture. A small interest, and a small part of the sales. || 5. INCOME NOTE: LOW interest + royalty
+The first three count as equity, also for the Reserve Bank. A debenture that is never converted does not. || EQUITY INSTRUMENTS: the first three · a non-convertible debenture is NOT
+In a conditional loan, what does the company pay instead of interest? || Conditional loan: instead of interest? || 7
+A royalty on its sales. || ROYALTY on SALES
+Which paper has a low interest and a royalty as well? || Low interest + royalty? || 6
+The income note. || INCOME NOTE
+## Good and bad for the founders
+Meghna has made two columns on the back of an envelope. Let me read. || GOOD ↔ BAD
+Good. No instalment in the hard years. Somebody experienced sits beside us. And other investors trust us more. || GOOD: no instalments · advice and contacts · better name
+Bad. We own less of our company. The fund can say no to big decisions. And it wants us to hurry, because it wants to leave. || BAD: smaller OWN SHARE · less CONTROL · pressure to grow and sell
+And if the dryer becomes famous, it will be the most expensive money of our lives. For they give away a part of everything. || If it succeeds: the MOST EXPENSIVE money
+For the country it is good. New ideas, new jobs, new exports. || For the country: INNOVATION · JOBS · EXPORTS
+Which one is a disadvantage for founders, advice or loss of control? || Disadvantage: advice or loss of control? || 6
+Loss of control. || LOSS OF CONTROL
+## The way out
+A venture capitalist is a guest. He comes, he helps, and he goes. The going is called exit, and it is asked again and again. || EXIT: how the investor leaves
+The most beautiful way is the public issue. The company is listed, and the fund sells its shares on the exchange. || 1. PUBLIC ISSUE (IPO): usually the best price
+The second is that a large company buys the whole firm. || 2. SALE to a company, MERGER
+The third is that another fund buys his part. || 3. SECONDARY SALE: to another fund
+In the fourth way the founders buy back his shares themselves. || 4. BUYBACK by the PROMOTERS
+And the sad way, the company is closed, and he writes his money off. || 5. LIQUIDATION, write-off
+If the options are public issue, merger and buyback, then all of them are right. || TRAP: "all of these" is often RIGHT
+Two rights belong here. Suppose the fund has a buyer for the whole firm, but a small owner refuses. The fund may drag him along. || DRAG-ALONG: the small owner MUST sell too
+And the other way round. If the founders sell, the fund may say, take me along at the same price. || TAG-ALONG: the investor MAY sell too, same price
+Another fund takes over the shares. What is this exit called? || Sold to another fund: called? || 7
+Secondary sale. || SECONDARY SALE
+Which right forces a small owner to sell with the others? || Small owner is forced to sell: which right? || 7
+Drag-along. || DRAG-ALONG
+Is the liquidation of the company an exit too? || Liquidation: an exit? || 6
+Yes, a sad one. || YES
+## Three categories
+Venture capital is only one room in a larger house. The house is called alternative investment funds. Private money is collected and invested by a plan. || ALTERNATIVE INVESTMENT FUNDS (AIF): privately pooled money
+Category one has funds that are useful for the country. Venture capital, small firms, infrastructure, social funds, and angels. || CATEGORY I: VENTURE CAPITAL · SME · INFRASTRUCTURE · SOCIAL · ANGEL
+Category two is what is left between. Private equity and debt funds. || CATEGORY II: PRIVATE EQUITY · DEBT FUNDS
+Category three may borrow in order to bet more, and trade with derivatives. Hedge funds belong here. || CATEGORY III: HEDGE FUNDS, may use LEVERAGE and derivatives
+One and two may not borrow, only for a short time when money is late. || I and II: no leverage, except temporary
+A scheme may have a thousand investors at most. || At most 1,000 INVESTORS in a scheme
+And whoever manages the fund must put in his own money too. Two and a half per cent of the corpus or five crore, whichever is lower. || MANAGER'S OWN MONEY: 2.5% or Rs 5 CRORE, whichever is LOWER
+In category three it is more. Five per cent or ten crore, again the lower one. || CATEGORY III: 5% or Rs 10 CRORE, whichever is lower
+To which category does a venture capital fund belong? || Venture capital fund: category? || 6
+Category one. || CATEGORY I
+And a hedge fund? || Hedge fund: category? || 6
+Category three. || CATEGORY III
+A category one fund has a corpus of a hundred crore. How much must the manager put in? || Category I, corpus 100 crore: manager's own money? || 14
+Two and a half per cent is two and a half crore. That is lower than five, so two and a half crore. || 2.5% × 100 = 2.5 → Rs 2.5 CRORE
+## May a bank join?
+Deshraj asks, could Tawa Bank put money into this fund too? Yes, but the Reserve Bank has drawn lines, since January twenty twenty-six. || RBI (INVESTMENT IN AIF) DIRECTIONS, 2025: in force from 1 JANUARY 2026
+One bank may take at most ten per cent of a scheme. || ONE bank or finance company: at most 10% of the corpus
+And all banks and finance companies together at most twenty per cent. || ALL together: at most 20%
+Why? A bank could give money to a fund, and the fund lends it to a customer who can no longer pay the bank. So a bad loan looks healthy. || DANGER: a bad loan is hidden through the fund
+So if a bank has more than five per cent, and the fund lends to one of the bank's own borrowers, the bank must set aside the full amount of its share in that loan. || More than 5% + fund lends to the bank's BORROWER → 100% PROVISION on its share
+How much of a scheme may one bank hold? || One bank: at most? || 6
+Ten per cent. || 10%
+And all of them together? || All together: at most? || 6
+Twenty per cent. || 20%
+## Surat, Mindhola Commercial Bank
+Now let us test these lines in a real treasury. In Surat, Jignesh of Mindhola Commercial Bank has a fund with a corpus of three hundred crore before him, and Neha asks. || Mindhola Commercial Bank, Surat
+The bank wants to put in thirty-five crore. Is that allowed? || Corpus 300 crore · bank 35 crore: allowed? || 11
+No. Ten per cent is thirty crore. || 10% × 300 = 30 → NO
+The fund says it will put seventy per cent into unlisted young companies. Is this enough for a venture fund? || 70% in unlisted companies: enough? || 8
+No, it needs seventy-five. || NO: 75%
+A doctor wants to join with fifty lakh. May he? || Investor with 50 lakh: allowed? || 7
+No, one crore is the minimum. || NO: Rs 1 CRORE
+After six years the founders buy the shares back from the fund. What is this way out called? || Founders buy the shares back: called? || 7
+Promoter buyback. || PROMOTER BUYBACK
+## Five questions, the way the paper asks them
+Mr Siddiqui has put his cheque book away, so let us use the time. First. Who regulates venture capital funds? || 1. Regulator? || 6
+SEBI. || SEBI
+Second. Which old minimum per investor do you still find in books? || 2. OLD minimum per investor? || 7
+Five lakh. || Rs 5 LAKH, today Rs 1 CRORE
+Third. Which exit usually brings the best price? || 3. Best price: which exit? || 6
+The public issue. || IPO
+Fourth. Which category may borrow in order to invest more? || 4. May use leverage? || 6
+Category three. || CATEGORY III
+Fifth. How large must a social impact fund be? || 5. Social impact fund: corpus? || 6
+Five crore. || Rs 5 CRORE
+## From memory
+Turn your envelope over, there is nothing on the other side. How does an investor get out? || M: FUND: SEBI 2012, corpus 20 crore (social 5), investor 1 crore, 75% unlisted → PAPERS: equity, convertible preference, convertible debentures, conditional loan, income note → EXIT: IPO, sale or merger, secondary sale, buyback, liquidation → CATEGORY I: venture, II: private equity, III: hedge → BANK: 10% alone, 20% together || 14
+Public issue, sale or merger, sale to another fund, buyback, or liquidation. || 5 EXITS
+And the two numbers, for the fund and for the investor? || Corpus and investor? || 7
+Twenty crore and one crore. || Rs 20 CRORE · Rs 1 CRORE
+Meghna and Farhan have their two crore. And now Dr Shabnam calls. She wants a new scanner for her clinic, for five years, but she does not want to buy it. || A scanner for 5 years, without buying it
+Is that possible? Who is the owner then, and who writes it off in the tax papers? Mr Siddiqui, shall Deshraj call you a rickshaw? || Who is the owner? Who claims depreciation?

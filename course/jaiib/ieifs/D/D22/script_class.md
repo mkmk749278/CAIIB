@@ -3,14 +3,14 @@
 - Status: draft for the listeners
 - Syllabus: D9.14 to D9.17 (TReDS: meaning, participants, process, eligibility of the operator).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026". RBI (Trade Receivables Discounting System) Directions, 2026, of 23 June 2026.
-- Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya; customer Tahira (sews uniforms). Case: Gundar Commercial Bank, Madurai: Karthik, Meena.
+- Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya; customer Rehana (sews uniforms). Case: Gundar Commercial Bank, Madurai: Karthik, Meena.
 - Greeting / goodbye: fresh for D22.
 
 ---
 
 ## Opening
 
-N001 · Who has left the fan on the papers? Tahira's bills are all over the floor. Never mind, I like them there, look how many there are.
+N001 · Who has left the fan on the papers? Rehana's bills are all over the floor. Never mind, I like them there, look how many there are.
 
 > 1 C: "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026"
 
@@ -52,7 +52,7 @@ N010 · The regulator is the Reserve Bank, and not SEBI, although there is biddi
 
 > 1 C: "REGULATOR: RBI, not SEBI · PAYMENT AND SETTLEMENT SYSTEMS ACT, 2007"
 
-N011 · And the most important sentence. It is always without recourse to the seller. If the workshop does not pay, nobody comes to Tahira for the money.
+N011 · And the most important sentence. It is always without recourse to the seller. If the workshop does not pay, nobody comes to Rehana for the money.
 
 > 1 C: "ALWAYS WITHOUT RECOURSE to the small firm"
 
@@ -152,7 +152,7 @@ N034 · Let us pick up one bill from the floor. Eight lakh rupees, for four hund
 
 > 1 C: "Invoice: Rs 8 LAKH, 90 days"
 
-N035 · Step one. Tahira uploads it. On the platform it gets a new name, factoring unit.
+N035 · Step one. Rehana uploads it. On the platform it gets a new name, factoring unit.
 
 > 1 C: "1. UPLOAD: the bill becomes a FACTORING UNIT"
 
@@ -172,7 +172,7 @@ N039 · Why so cheap for a small tailor? Because they look at who has to pay, an
 
 > 1 C: "Rate depends on the BUYER's credit, not on the small seller's"
 
-N040 · Step four. Tahira chooses the best bid. The next working day the money is in her account.
+N040 · Step four. Rehana chooses the best bid. The next working day the money is in her account.
 
 > 1 C: "4. SELLER CHOOSES → money on T+1"
 
@@ -184,7 +184,7 @@ N042 · Step five. On the due date the platform takes the eight lakh from the wo
 
 > 1 C: "5. DUE DATE: buyer's account DEBITED → FINANCIER paid"
 
-N043 · Tahira sleeps on that day. She has nothing more to do with it.
+N043 · Rehana sleeps on that day. She has nothing more to do with it.
 
 > 1 C: "The seller is out of it"
 
@@ -384,6 +384,6 @@ N090 · All this works when you have sold something. But this afternoon two youn
 
 > 1 C: "A solar grain dryer: one model, no sales, no land"
 
-N091 · No sales, no land, no bills. No bank will lend them money. Who would put money into such an idea, and what does he want for it? Tahira, here is the last one, it was under my shoe.
+N091 · No sales, no land, no bills. No bank will lend them money. Who would put money into such an idea, and what does he want for it? Rehana, here is the last one, it was under my shoe.
 
 > 1 C: "Who puts money into an idea?"
