@@ -48,7 +48,7 @@ N009 · So Vikas feels it soon, upwards and downwards.
 
 > 1 C: "Fast, UP and DOWN"
 
-N010 · Naveen's loan is older. His rate comes from inside the bank, from what money costs us. It is the marginal cost of funds based lending rate, M-C-L-R.
+N010 · Naveen's loan is older. His rate comes from inside the bank, the marginal cost of funds based lending rate, M-C-L-R, which replaced the base rate in April twenty sixteen.
 
 > 1 C: "MARGINAL COST OF FUNDS BASED LENDING RATE (MCLR), since April 2016"
 
@@ -60,11 +60,11 @@ N012 · It has four parts. The first is that cost of new money.
 
 > 1 C: "1. MARGINAL COST OF FUNDS"
 
-N013 · The second you can explain yourselves since yesterday. Three rupees of every hundred earn nothing at the Reserve Bank. That loss is counted too.
+N013 · The second is the negative carry on the cash reserve, the loss because three rupees of every hundred earn nothing at the Reserve Bank.
 
 > 1 C: "2. NEGATIVE CARRY ON CRR"
 
-N014 · The third is our running cost, salaries and rent. The fourth is a little more for longer loans.
+N014 · The third is our operating cost, such as salaries and rent. The fourth is a tenor premium, a little extra for longer loans.
 
 > 1 C: "3. OPERATING COST · 4. TENOR PREMIUM"
 
@@ -126,7 +126,7 @@ N028 · One key to an old question had this the wrong way round, and called buyi
 
 > 1 C: "TRAP: BUYING is EXPANSIONARY, not contractionary"
 
-N029 · Such a purchase is for long. For a few days there are auctions. The Reserve Bank says, bring me your spare money, and tell me your rate.
+N029 · Such an open market operation is for the long term. For just a few days, the Reserve Bank holds auctions and says, bring me your spare money and quote your rate.
 
 > 1 C: "For LONG: OMO · for a FEW DAYS: auctions"
 
@@ -158,7 +158,7 @@ N036 · All these tools hit everybody at once. We call them quantitative. The ra
 
 > 1 C: "QUANTITATIVE: rates · CRR · SLR · OMO · MSS → for EVERYBODY"
 
-N037 · Others aim at one place. Whoever pledges gold or shares may get less for them. Or the Reserve Bank talks seriously to the banks, that is moral suasion.
+N037 · Others are qualitative tools that aim at specific areas, such as tighter margins on gold or shares, or the Reserve Bank talking seriously to banks, called moral suasion.
 
 > 1 C: "QUALITATIVE: MARGIN on loans · credit rationing · MORAL SUASION → for ONE place"
 
@@ -220,7 +220,7 @@ N051 · So the Reserve Bank turned round, and opened everything. In a few months
 
 > 1 C: "REPO RATE: 9% → 4.75%"
 
-N052 · The cash reserve ratio went from nine to five. The other ratio went from twenty-five to twenty-four.
+N052 · The cash reserve ratio went from nine to five, and the statutory liquidity ratio went from twenty-five to twenty-four.
 
 > 1 C: "CRR: 9% → 5% · SLR: 25% → 24%"
 

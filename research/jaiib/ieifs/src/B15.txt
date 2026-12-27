@@ -17,13 +17,13 @@ It wants growth, work for all, calm prices, and a fair share for the poor. || GO
 Watching the stock market is not among them. That is the job of SEBI. || TRAP: regulating the STOCK MARKET is NOT a goal
 The man behind this idea is Keynes. An option says Pigou. That is false. || JOHN MAYNARD KEYNES (not Pigou)
 Suppose business is weak, and shops are empty. The government builds a road, or takes less tax. So people have money and buy. || WEAK BUSINESS → spend MORE, tax LESS
-This is an expansionary policy. In the picture from the river, the I-S line moves to the right. || EXPANSIONARY · IS line → RIGHT
+This is an expansionary policy, and on the investment-saving graph, the I-S curve shifts to the right. || EXPANSIONARY · IS line → RIGHT
 If everything is too hot and prices run, it does the opposite. It spends less or takes more tax. This is contractionary, and the line moves to the left. || PRICES TOO HIGH → spend LESS, tax MORE: CONTRACTIONARY · IS line ← LEFT
 Some things work without any new law. If you earn more, you pay a higher rate of tax. In a bad year you pay less. || PROGRESSIVE INCOME TAX: works by itself
 These are automatic stabilisers. They soften the ups and downs. || AUTOMATIC STABILISERS
 There are two kinds of tax. Income tax is direct. You pay it yourself, and you cannot pass it on. || DIRECT TAX: income tax, company tax · cannot be passed on
 GST is indirect. The shopkeeper pays it in, but it is in your price. || INDIRECT TAX: GST, customs · passed on to the buyer
-And since April twenty twenty-six there is a new income tax act, that of twenty twenty-five. || INCOME-TAX ACT, 2025: in force from 1 April 2026
+Note one recent update: from April twenty twenty-six, the new Income Tax Act of twenty twenty-five has come into force. || INCOME-TAX ACT, 2025: in force from 1 April 2026
 Is regulating the stock market a goal of fiscal policy? || Stock market: goal of fiscal policy? || 6
 No. || NO
 In a slowdown, should the government raise taxes or cut them? || Slowdown: taxes up or down? || 6
@@ -39,7 +39,7 @@ The budget is laid before Parliament every year. The Constitution calls it the a
 A money bill is defined in article one ten. It begins only in the Lok Sabha, and the Rajya Sabha can keep it for fourteen days at most. || ARTICLE 110: MONEY BILL · only LOK SABHA · Rajya Sabha 14 days
 All income goes into one large pot, the Consolidated Fund of India. Nothing leaves it without Parliament. Article two sixty-six. || ARTICLE 266: CONSOLIDATED FUND
 For a flood or an earthquake there is a small second pot, the Contingency Fund. Article two sixty-seven. || ARTICLE 267: CONTINGENCY FUND, for sudden needs
-And a part of the taxes goes to the States. How much, is proposed every five years by the Finance Commission, article two eighty. || ARTICLE 280: FINANCE COMMISSION, every 5 years
+A share of central taxes also goes to the States, and the Finance Commission recommends that share every five years under article two eighty. || ARTICLE 280: FINANCE COMMISSION, every 5 years
 The sixteenth was led by Arvind Panagariya. The States get forty-one per cent, the same as before. || 16TH: ARVIND PANAGARIYA · 2026 to 2031 · STATES 41%
 Which article speaks of the budget? || Budget: article? || 6
 Article one twelve. || 112
@@ -51,7 +51,7 @@ Forty-one per cent. || 41%
 Now Deshraj's book again. There is more than one way to measure a gap, and the exam wants three. || THREE DEFICITS
 The first looks only at daily life. Salaries, interest, subsidies on one side. Taxes and fees on the other. If daily life costs more than daily income, this is the revenue deficit. || REVENUE DEFICIT = revenue expenditure − revenue receipts
 It is the worst kind, for nothing remains from it. As if you borrowed for vegetables. || Borrowing for DAILY costs
-The second takes everything. All spending, minus all that comes in without borrowing. This is the fiscal deficit. || FISCAL DEFICIT = total expenditure − all receipts EXCEPT borrowing
+The second takes everything: total spending minus all non-borrowing receipts, such as taxes, fees, or selling a government asset. This is the fiscal deficit. || FISCAL DEFICIT = total expenditure − all receipts EXCEPT borrowing
 So it shows how much the government must borrow in this year. || = what must be BORROWED
 And the third asks, how much of this gap comes from old debts? Take the interest away, and you have the primary deficit. || PRIMARY DEFICIT = fiscal deficit − INTEREST payments
 This year the fiscal deficit is planned at four point three per cent of the GDP. || 2026-27: FISCAL DEFICIT 4.3% of GDP
@@ -67,13 +67,13 @@ The Fiscal Responsibility and Budget Management Act, F-R-B-M. It has been asked 
 What does it want? That today's people do not leave their debts to their children. That the economy is stable for long. And that the Reserve Bank is not disturbed in its work. || GOALS: FAIRNESS between generations · long-term STABILITY · free hand for monetary policy
 In numbers, the fiscal deficit should come down to three per cent of the GDP. || TARGET: FISCAL DEFICIT 3% of GDP
 And the government must be open. With the budget it lays three papers on the table. || THREE STATEMENTS with the budget
-One about the coming years, the medium term fiscal policy. One about its plan, the fiscal policy strategy. And one about the whole economy, the macro-economic framework. || MEDIUM-TERM FISCAL POLICY · FISCAL POLICY STRATEGY · MACRO-ECONOMIC FRAMEWORK
+They are three statements: the medium term fiscal policy statement for the coming years, the fiscal policy strategy statement for the plan, and the macro-economic framework statement for the whole economy. || MEDIUM-TERM FISCAL POLICY · FISCAL POLICY STRATEGY · MACRO-ECONOMIC FRAMEWORK
 Later N K Singh led a committee that looked at the law again. It said three things. || N K SINGH COMMITTEE, 2017
 First, look not only at one year, but at the whole mountain of debt. Forty per cent of the GDP for the centre, sixty together with the States. || 1. DEBT: CENTRE 40% · CENTRE + STATES 60% of GDP
 Second, in a war or a disaster the government may go off the path, but only by half a per cent. This is the escape clause. || 2. ESCAPE CLAUSE: up to 0.5% of GDP
 And third, independent experts should watch it, a fiscal council. This one has not been set up until today. || 3. FISCAL COUNCIL: recommended, NOT created
 In twenty eighteen the debt goal and the escape clause came into the law. || 2018: debt goal and escape clause in the ACT
-And where are we? The centre's debt is planned at fifty-five point six per cent this year. So the goal of forty is still far away. || TODAY: centre's debt 55.6% of GDP
+And where are we today? The centre's debt is planned at fifty-five point six per cent of the GDP this year, so the goal of forty per cent is still far away. || TODAY: centre's debt 55.6% of GDP
 Which fiscal deficit does the law want? || FRBM: fiscal deficit target? || 6
 Three per cent of the GDP. || 3% of GDP
 Which committee proposed a goal for the debt and an escape clause? || Debt goal, escape clause: which committee? || 7

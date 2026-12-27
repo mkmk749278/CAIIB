@@ -23,15 +23,15 @@ To bring savings to those who can invest them. || SAVINGS → INVESTMENT
 Is Germany bank-based or market-based? || Germany: bank-based or market-based? || 6
 Bank-based. || BANK-BASED
 ## Its parts
-The machine has four parts. Institutions, markets, instruments and services. || INSTITUTIONS · MARKETS · INSTRUMENTS · SERVICES
+Now, what is this financial machine made of? It has four parts: institutions, markets, instruments, and services. || INSTITUTIONS · MARKETS · INSTRUMENTS · SERVICES
 Institutions are banks, insurers, pension funds, mutual funds, and finance companies. || INSTITUTIONS: banks · insurers · pension funds · mutual funds · NBFCs
-Markets are places where money is traded, even if they are only in a computer. The money market, the capital market, the market for dollars. || MARKETS: money · capital · foreign exchange
+Markets are places where money is traded, even if they exist only on a computer, the money market, the capital market, and the foreign exchange market. || MARKETS: money · capital · foreign exchange
 Instruments are the papers. A share, a bond, a deposit. || INSTRUMENTS: share · bond · deposit
 And services are the help around it. Somebody pays, somebody advises, somebody guarantees. || SERVICES: payment · advice · guarantee
 Over all of this there are four regulators. The Reserve Bank for banks and finance companies. SEBI for shares and mutual funds. || RBI: banks, NBFCs · SEBI: securities, mutual funds
 IRDAI for insurance. And PFRDA for pensions. || IRDAI: insurance · PFRDA: pensions
-There is one group with a strange name, the non-intermediary institutions. They lend for development, but they do not take deposits from the public. || NON-INTERMEDIARY INSTITUTIONS: finance development, NO public deposits
-Finance companies, mutual funds, funds that buy bad loans. All of these are financial companies without being banks, and all of them are regulated. || NON-BANK, but REGULATED: NBFC · mutual fund · asset reconstruction company · infrastructure debt fund
+Among institutions, there is one special group called non-intermediary institutions, development bodies that lend for long-term growth without taking deposits from the public. || NON-INTERMEDIARY INSTITUTIONS: finance development, NO public deposits
+Alongside them sit non-bank financial intermediaries, finance companies, mutual funds, and funds that buy bad loans, which are not banks, yet all of them are regulated. || NON-BANK, but REGULATED: NBFC · mutual fund · asset reconstruction company · infrastructure debt fund
 Share, bond, bank. Which of the three is an institution? || Share · bond · bank: which is an institution? || 6
 The bank. || BANK
 Who regulates mutual funds? || Mutual funds: regulator? || 6
@@ -53,8 +53,8 @@ How much overdraft can a Jan Dhan account have? || Jan Dhan: overdraft up to? ||
 Ten thousand rupees. || Rs 10,000
 ## Four phases
 Now the history, and you need only four drawers. The exam gives you an event and asks, which drawer? || FOUR PHASES
-The first drawer goes up to nineteen fifty-one, before the plans. Few banks, many moneylenders, nothing for the village. || PHASE 1: up to 1951, mostly UNORGANISED
-But three foundations were laid in it. The Imperial Bank in twenty-one, the Reserve Bank in thirty-five, and the Banking Regulation Act in forty-nine. || 1921 IMPERIAL BANK · 1935 RBI · 1949 BANKING REGULATION ACT
+The first drawer goes up to nineteen fifty-one, before the five-year plans. The system was mostly unorganised, few banks, many moneylenders, and nothing for the village. || PHASE 1: up to 1951, mostly UNORGANISED
+Yet three big foundations were laid in it: the Imperial Bank in nineteen twenty-one, the Reserve Bank in nineteen thirty-five, and the Banking Regulation Act in nineteen forty-nine. || 1921 IMPERIAL BANK · 1935 RBI · 1949 BANKING REGULATION ACT
 Since that act no company may do banking without a licence from the Reserve Bank. || No banking without an RBI LICENCE
 The second drawer, from fifty-one to the middle of the eighties. The government takes the lead. || PHASE 2: 1951 to mid-1980s, the GOVERNMENT leads
 State Bank in fifty-five. Life insurance corporation, LIC, in fifty-six. Fourteen banks become government banks in sixty-nine, and six more in eighty. || 1955 SBI · 1956 LIC · 1969 and 1980 NATIONALISATION

@@ -48,7 +48,7 @@ N009 · Suppose business is weak, and shops are empty. The government builds a r
 
 > 1 C: "WEAK BUSINESS → spend MORE, tax LESS"
 
-N010 · This is an expansionary policy. In the picture from the river, the I-S line moves to the right.
+N010 · This is an expansionary policy, and on the investment-saving graph, the I-S curve shifts to the right.
 
 > 1 C: "EXPANSIONARY · IS line → RIGHT"
 
@@ -72,7 +72,7 @@ N015 · GST is indirect. The shopkeeper pays it in, but it is in your price.
 
 > 1 C: "INDIRECT TAX: GST, customs · passed on to the buyer"
 
-N016 · And since April twenty twenty-six there is a new income tax act, that of twenty twenty-five.
+N016 · Note one recent update: from April twenty twenty-six, the new Income Tax Act of twenty twenty-five has come into force.
 
 > 1 C: "INCOME-TAX ACT, 2025: in force from 1 April 2026"
 
@@ -134,7 +134,7 @@ N030 · For a flood or an earthquake there is a small second pot, the Contingenc
 
 > 1 C: "ARTICLE 267: CONTINGENCY FUND, for sudden needs"
 
-N031 · And a part of the taxes goes to the States. How much, is proposed every five years by the Finance Commission, article two eighty.
+N031 · A share of central taxes also goes to the States, and the Finance Commission recommends that share every five years under article two eighty.
 
 > 1 C: "ARTICLE 280: FINANCE COMMISSION, every 5 years"
 
@@ -180,7 +180,7 @@ N041 · It is the worst kind, for nothing remains from it. As if you borrowed fo
 
 > 1 C: "Borrowing for DAILY costs"
 
-N042 · The second takes everything. All spending, minus all that comes in without borrowing. This is the fiscal deficit.
+N042 · The second takes everything: total spending minus all non-borrowing receipts, such as taxes, fees, or selling a government asset. This is the fiscal deficit.
 
 > 1 C: "FISCAL DEFICIT = total expenditure − all receipts EXCEPT borrowing"
 
@@ -242,7 +242,7 @@ N056 · And the government must be open. With the budget it lays three papers on
 
 > 1 C: "THREE STATEMENTS with the budget"
 
-N057 · One about the coming years, the medium term fiscal policy. One about its plan, the fiscal policy strategy. And one about the whole economy, the macro-economic framework.
+N057 · They are three statements: the medium term fiscal policy statement for the coming years, the fiscal policy strategy statement for the plan, and the macro-economic framework statement for the whole economy.
 
 > 1 C: "MEDIUM-TERM FISCAL POLICY · FISCAL POLICY STRATEGY · MACRO-ECONOMIC FRAMEWORK"
 
@@ -266,7 +266,7 @@ N062 · In twenty eighteen the debt goal and the escape clause came into the law
 
 > 1 C: "2018: debt goal and escape clause in the ACT"
 
-N063 · And where are we? The centre's debt is planned at fifty-five point six per cent this year. So the goal of forty is still far away.
+N063 · And where are we today? The centre's debt is planned at fifty-five point six per cent of the GDP this year, so the goal of forty per cent is still far away.
 
 > 1 C: "TODAY: centre's debt 55.6% of GDP"
 
