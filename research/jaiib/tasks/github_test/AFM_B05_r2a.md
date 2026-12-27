@@ -62,6 +62,8 @@ What they agree on, they write down. This paper is the partnership deed. Who get
 
 And if they have written nothing? Then the law helps. Profits are shared equally. Nobody gets a salary, and nobody gets interest on capital.
 
+That is the Indian Partnership Act of nineteen thirty-two. And the law for the other one, the LLP, is from two thousand eight.
+
 But if a partner lent money to the firm, he gets six per cent.
 
 One brother put in ninety thousand, the other ten thousand, and nothing was written. How do they share the profit? (pause 8 seconds)
@@ -85,6 +87,8 @@ In the partnership firm.
 Now the fourth glass. A company is a person too, but one that nobody can shake hands with. The law has made it. An artificial legal person.
 
 It can own a house, sign a contract, go to court. In its own name.
+
+Only a citizen it is not, so it cannot vote.
 
 Its owners come and go. They die, they sell. It lives on. Perpetual succession.
 
@@ -144,7 +148,11 @@ The fourth basis is the one that Marimuthu needs. How many people, and how open 
 
 A private company keeps its door half closed. Three things stand in its rules. The shares cannot be sold freely. The number of members is limited. And it may not ask the public for money.
 
+Limited means, from two to two hundred members, and workers who hold shares are not counted.
+
 Every company that is not private is public. As simple as that.
+
+It needs at least seven members, and there is no highest number.
 
 But if a private company is the subsidiary of a public one, it counts as public as well.
 

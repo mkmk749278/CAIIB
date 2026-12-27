@@ -130,272 +130,288 @@ N029 · Nothing. It is a right, not a duty.
 
 > 1 C: "a RIGHT, not an obligation"
 
-N030 · Shares for an invention, given today. Is that an option or sweat equity?
+N030 · For the company it is a kind of salary. So its value goes into the books as an employee cost, spread over the years of waiting.
+
+> 1 C: "ESOP value = EMPLOYEE COST over the VESTING period"
+
+N031 · Shares for an invention, given today. Is that an option or sweat equity?
 
 > 1 C: "Shares for KNOW-HOW: ESOP or sweat equity?" · H: 7 s
 
-N031 · Sweat equity.
+N032 · Sweat equity.
 
 > 1 C: "SWEAT EQUITY"
 
 ## Free shares
 
-N032 · Now the word that the exam loves, bonus shares. You hold two, you get one free of charge. Is anybody richer?
+N033 · Now the word that the exam loves, bonus shares. You hold two, you get one free of charge. Is anybody richer?
 
 > 1 C: "BONUS 1 : 2: is anyone RICHER?" · H: 8 s
 
-N033 · No. A chapati cut into three pieces is not more than one cut into two.
+N034 · No. A chapati cut into three pieces is not more than one cut into two.
 
 > 1 C: "the same chapati, more pieces"
 
-N034 · In the books, reserves become capital. One goes down, the other goes up, and together they stay the same.
+N035 · In the books, reserves become capital. One goes down, the other goes up, and together they stay the same.
 
 > 1 C: "RESERVES ↓ · SHARE CAPITAL ↑ · NET WORTH unchanged"
 
-N035 · On Sankari's slate. One lakh shares of ten rupees, one new for every two old. How many new ones?
+N036 · The entry goes in two steps. Reserves, debit, bonus to shareholders, credit. Then bonus to shareholders, debit, share capital, credit.
+
+> 1 C: "RESERVES Dr → To BONUS TO SHAREHOLDERS; then BONUS TO SHAREHOLDERS Dr → To SHARE CAPITAL"
+
+N037 · On Sankari's slate. One lakh shares of ten rupees, one new for every two old. How many new ones?
 
 > 1 C: "1,00,000 shares of Rs 10 · bonus 1 : 2: new shares?" · H: 9 s
 
-N036 · Fifty thousand. Five lakh rupees leave the reserves, and the capital is fifteen lakh now.
+N038 · Fifty thousand. Five lakh rupees leave the reserves, and the capital is fifteen lakh now.
 
 > 1 C: "50,000 → Rs 5 lakh · capital 10 → Rs 15 LAKH"
 
-N037 · Out of which reserves? Three are allowed. Free reserves, securities premium, and the capital redemption reserve.
+N039 · Out of which reserves? Three are allowed. Free reserves, securities premium, and the capital redemption reserve.
 
 > 1 C: "SECTION 63: FREE RESERVES · SECURITIES PREMIUM · CAPITAL REDEMPTION RESERVE"
 
-N038 · And one is strictly forbidden. Suppose the company's land has become more valuable, and it writes this paper gain into a revaluation reserve. Can it give out shares from that?
+N040 · And one is strictly forbidden. Suppose the company's land has become more valuable, and it writes this paper gain into a revaluation reserve. Can it give out shares from that?
 
 > 1 C: "land valued higher → REVALUATION RESERVE: bonus shares?" · H: 7 s
 
-N039 · No. It is only a value on paper.
+N041 · No. It is only a value on paper.
 
 > 1 C: "✗ REVALUATION RESERVE"
 
-N040 · There are more conditions. The articles must allow it. The company must have paid its fixed deposits, its debentures and its workers on time.
+N042 · There are more conditions. The articles must allow it. The company must have paid its fixed deposits, its debentures and its workers on time.
 
 > 1 C: "ARTICLES · no DEFAULT on deposits, debt or staff dues · shareholders' approval"
 
-N041 · And a company that has no money for a dividend cannot say, take bonus shares for it.
+N043 · And a company that has no money for a dividend cannot say, take bonus shares for it.
 
 > 1 C: "✗ in place of DIVIDEND"
 
-N042 · The section is sixty-three. A false option says sixty-one or sixty-four.
+N044 · The section is sixty-three. A false option says sixty-one or sixty-four.
 
 > 1 C: "SECTION 63 (not 61, not 64)"
 
-N043 · Which reserve can never become bonus shares?
+N045 · Which reserve can never become bonus shares?
 
 > 1 C: "never for BONUS SHARES?" · H: 7 s
 
-N044 · The revaluation reserve.
+N046 · The revaluation reserve.
 
 > 1 C: "REVALUATION RESERVE"
 
 ## First ask the family
 
-N045 · Your company needs money and wants to sell more shares. Whom must it ask first? Those who are already in it.
+N047 · Your company needs money and wants to sell more shares. Whom must it ask first? Those who are already in it.
 
 > 1 C: "RIGHTS ISSUE (section 62): existing EQUITY holders first, in proportion"
 
-N046 · If you hold four, you may buy one more, usually a little cheaper than on the market. This is a rights issue.
+N048 · If you hold four, you may buy one more, usually a little cheaper than on the market. This is a rights issue.
 
 > 1 C: "e.g. 1 for 4, usually below the MARKET PRICE"
 
-N047 · You may take it, let it pass, or give the right to someone else. That last one is called renunciation.
+N049 · You may take it, let it pass, or give the right to someone else. That last one is called renunciation.
 
 > 1 C: "or RENOUNCE it in favour of another person"
 
-N048 · After that, what is a share worth? Take four at one hundred and twenty, and one at eighty.
+N050 · After that, what is a share worth? Take four at one hundred and twenty, and one at eighty.
 
 > 1 C: "4 shares at 120 · 1 new at 80"
 
-N049 · Four times one hundred and twenty is four hundred and eighty. Plus eighty is five hundred and sixty. By how many do you divide?
+N051 · Four times one hundred and twenty is four hundred and eighty. Plus eighty is five hundred and sixty. By how many do you divide?
 
 > 1 C: "480 + 80 = 560 ÷ ?" · H: 9 s
 
-N050 · By five, because now you have five. One hundred and twelve rupees.
+N052 · By five, because now you have five. One hundred and twelve rupees.
 
 > 1 C: "560 ÷ 5 = Rs 112 (price after the rights issue)"
 
-N051 · Shares are offered to existing holders, for money, in proportion. Bonus or rights?
+N053 · Shares are offered to existing holders, for money, in proportion. Bonus or rights?
 
 > 1 C: "existing holders, for MONEY: bonus or rights?" · H: 6 s
 
-N052 · Rights.
+N054 · Rights.
 
 > 1 C: "RIGHTS"
 
 ## Buying itself back
 
-N053 · At last the other way round. The company has more money than ideas, and buys its own shares from its owners. Buy-back.
+N055 · At last the other way round. The company has more money than ideas, and buys its own shares from its owners. Buy-back.
 
 > 1 C: "BUY-BACK (section 68)"
 
-N054 · If it could do that without a limit, nothing would be left for a bank like ours. So there are limits.
+N056 · If it could do that without a limit, nothing would be left for a bank like ours. So there are limits.
 
 > 1 C: "limits protect the LENDERS"
 
-N055 · At most twenty-five per cent of the paid-up capital and the free reserves, and securities premium counts as well.
+N057 · At most twenty-five per cent of the paid-up capital and the free reserves, and securities premium counts as well.
 
 > 1 C: "maximum 25% of PAID-UP CAPITAL + FREE RESERVES (with securities premium)"
 
-N056 · Up to ten per cent the board alone may decide. Above that, up to twenty-five, it needs a special resolution.
+N058 · Up to ten per cent the board alone may decide. Above that, up to twenty-five, it needs a special resolution.
 
 > 1 C: "up to 10%: BOARD · up to 25%: SPECIAL RESOLUTION"
 
-N057 · And afterwards the debts may not be more than twice the owners' money.
+N059 · And afterwards the debts may not be more than twice the owners' money.
 
 > 1 C: "after it: DEBT : EQUITY not above 2 : 1"
 
-N058 · Now a sum. Capital forty lakh, free reserves twenty, premium ten. What is the most it may spend on a buy-back?
+N060 · Now a sum. Capital forty lakh, free reserves twenty, premium ten. What is the most it may spend on a buy-back?
 
 > 1 C: "capital 40 + free reserves 20 + premium 10 lakh × 25% = ?" · H: 13 s
 
-N059 · Seventy lakh, a quarter of it. Seventeen lakh fifty thousand.
+N061 · Seventy lakh, a quarter of it. Seventeen lakh fifty thousand.
 
 > 1 C: "25% × 70 = Rs 17.5 LAKH"
 
-N060 · And who must agree to a buy-back of eighteen per cent?
+N062 · And who must agree to a buy-back of eighteen per cent?
 
 > 1 C: "Buy-back of 18%: who approves?" · H: 7 s
 
-N061 · The shareholders, by special resolution.
+N063 · The shareholders, by special resolution.
 
 > 1 C: "SPECIAL RESOLUTION"
 
 ## And the dividend?
 
-N062 · Now, coming back to dividend: if the securities premium cannot pay a dividend, what can? Profits, this year's or older ones, after deducting depreciation and old losses first.
+N064 · Now, coming back to dividend: if the securities premium cannot pay a dividend, what can? Profits, this year's or older ones, after deducting depreciation and old losses first.
 
 > 1 C: "DIVIDEND (section 123): from PROFITS, after DEPRECIATION and past LOSSES"
 
-N063 · Older profits often lie in the general reserve. That is a free reserve.
+N065 · Older profits often lie in the general reserve. That is a free reserve.
 
 > 1 C: "GENERAL RESERVE = a FREE reserve ✓"
 
-N064 · Capital reserve, securities premium, revaluation reserve, general reserve. From which one can a dividend come?
+N066 · It can also pay for a buy-back or for bonus shares. Only one thing it cannot do, bring in money for new shares.
+
+> 1 C: "GENERAL RESERVE: dividend, BUY-BACK, BONUS · not an issue of NEW shares for cash"
+
+N067 · And one more thing. A dividend that is only proposed after the year has ended is not yet a debt. It is told in the notes.
+
+> 1 C: "PROPOSED DIVIDEND after year-end: NOTES only, not a LIABILITY"
+
+N068 · Capital reserve, securities premium, revaluation reserve, general reserve. From which one can a dividend come?
 
 > 1 C: "Capital · premium · revaluation · GENERAL: dividend from which?" · H: 8 s
 
-N065 · The general reserve.
+N069 · The general reserve.
 
 > 1 C: "GENERAL RESERVE"
 
-N066 · And one thing from last time, now that you know the premium. A share of ten is sold at twelve, and the holder has paid eight, two of them premium. His share is forfeited. How much goes to forfeited shares?
+N070 · And one thing from last time, now that you know the premium. A share of ten is sold at twelve, and the holder has paid eight, two of them premium. His share is forfeited. How much goes to forfeited shares?
 
 > 1 C: "face 10 + premium 2 · paid 8, of which 2 premium · FORFEITED SHARES?" · H: 11 s
 
-N067 · Six. The premium that came in stays in its box.
+N071 · Six. The premium that came in stays in its box.
 
 > 1 C: "Rs 6: premium already received is NOT touched"
 
 ## Virudhachalam, Vashishta Bank
 
-N068 · Now let us test you with a pottery company that has grown. At Vashishta Bank in Virudhachalam, Leela asks for its last three years, and Anwar explains them.
+N072 · Now let us test you with a pottery company that has grown. At Vashishta Bank in Virudhachalam, Leela asks for its last three years, and Anwar explains them.
 
 > 1 C: "Vashishta Bank, Virudhachalam"
 
-N069 · Its kiln master got shares for a secret glaze. No money was paid. What are they?
+N073 · Its kiln master got shares for a secret glaze. No money was paid. What are they?
 
 > 1 C: "shares for a secret GLAZE: called?" · H: 7 s
 
-N070 · Sweat equity.
+N074 · Sweat equity.
 
 > 1 C: "SWEAT EQUITY"
 
-N071 · It gave three bonus shares for every five. Before, the capital was twenty lakh. What is it now?
+N075 · It gave three bonus shares for every five. Before, the capital was twenty lakh. What is it now?
 
 > 1 C: "capital 20 lakh · bonus 3 : 5: new capital?" · H: 13 s
 
-N072 · Thirty-two lakh. Twelve lakh was added.
+N076 · Thirty-two lakh. Twelve lakh was added.
 
 > 1 C: "20 × 3 ÷ 5 = 12 → Rs 32 LAKH"
 
-N073 · Anwar wants to pay a dividend out of the securities premium. What does Leela say?
+N077 · Anwar wants to pay a dividend out of the securities premium. What does Leela say?
 
 > 1 C: "DIVIDEND from securities premium?" · H: 6 s
 
-N074 · Not allowed.
+N078 · Not allowed.
 
 > 1 C: "NOT ALLOWED"
 
-N075 · Two shares at ninety, one new one at sixty. The price after the rights issue?
+N079 · Two shares at ninety, one new one at sixty. The price after the rights issue?
 
 > 1 C: "2 at 90 · 1 new at 60: price after?" · H: 13 s
 
-N076 · Eighty rupees. Two hundred and forty, divided by three.
+N080 · Eighty rupees. Two hundred and forty, divided by three.
 
 > 1 C: "240 ÷ 3 = Rs 80"
 
 ## Five questions, the way the paper asks them
 
-N077 · The box is closed again. First. How many uses does the law allow for the securities premium?
+N081 · The box is closed again. First. How many uses does the law allow for the securities premium?
 
 > 1 C: "1. SECURITIES PREMIUM: how many uses?" · H: 6 s
 
-N078 · Five.
+N082 · Five.
 
 > 1 C: "FIVE"
 
-N079 · Second. What does section sixty-three deal with?
+N083 · Second. What does section sixty-three deal with?
 
 > 1 C: "2. SECTION 63: about?" · H: 6 s
 
-N080 · Bonus shares.
+N084 · Bonus shares.
 
 > 1 C: "BONUS SHARES"
 
-N081 · Third. Which shares may be issued at a discount?
+N085 · Third. Which shares may be issued at a discount?
 
 > 1 C: "3. At a DISCOUNT: which shares?" · H: 7 s
 
-N082 · Sweat equity shares.
+N086 · Sweat equity shares.
 
 > 1 C: "SWEAT EQUITY"
 
-N083 · Fourth. An employee stock option. Is it a right or an obligation?
+N087 · Fourth. An employee stock option. Is it a right or an obligation?
 
 > 1 C: "4. ESOP: right or obligation?" · H: 7 s
 
-N084 · A right.
+N088 · A right.
 
 > 1 C: "a RIGHT"
 
-N085 · Fifth. Do bonus shares change the net worth of a company?
+N089 · Fifth. Do bonus shares change the net worth of a company?
 
 > 1 C: "5. BONUS SHARES change NET WORTH?" · H: 7 s
 
-N086 · No.
+N090 · No.
 
 > 1 C: "NO"
 
 ## From memory
 
-N087 · Hold up one hand, five keys.
+N091 · Hold up one hand, five keys.
 
 > 1 M: SECURITIES PREMIUM: preliminary expenses · issue expenses · fully paid bonus · premium on redemption · buy-back, never DIVIDEND → DISCOUNT void, except SWEAT EQUITY (special resolution, 3 years) → ESOP = a right → BONUS (63): free reserves, premium, CRR, never revaluation → RIGHTS (62): existing holders → BUY-BACK (68): 25%, Board 10%, 2 : 1
 
-N088 · What are the five uses of the premium?
+N092 · What are the five uses of the premium?
 
 > 1 C: "The five keys?" · H: 13 s
 
-N089 · Preliminary expenses, issue expenses, fully paid bonus shares, premium on redemption, and buy-back.
+N093 · Preliminary expenses, issue expenses, fully paid bonus shares, premium on redemption, and buy-back.
 
 > 1 C: "PRELIMINARY · ISSUE EXPENSES · BONUS · REDEMPTION PREMIUM · BUY-BACK"
 
-N090 · And the three reserves for bonus shares?
+N094 · And the three reserves for bonus shares?
 
 > 1 C: "BONUS from which three?" · H: 9 s
 
-N091 · Free reserves, securities premium, capital redemption reserve.
+N095 · Free reserves, securities premium, capital redemption reserve.
 
 > 1 C: "FREE RESERVES · SECURITIES PREMIUM · CAPITAL REDEMPTION RESERVE"
 
-N092 · Arul lays the printed report of his company on Zakira's desk. Thenmozhi opens it, and she looks for the cash where she always finds it. At the top.
+N096 · Arul lays the printed report of his company on Zakira's desk. Thenmozhi opens it, and she looks for the cash where she always finds it. At the top.
 
 > 1 C: "the printed BALANCE SHEET of a company"
 
-N093 · It is not there. Factories stand at the top. Everything seems to hang upside down.
+N097 · It is not there. Factories stand at the top. Everything seems to hang upside down.
 
 > 1 C: "cash is not at the top: why?"

@@ -214,7 +214,7 @@ Which five questions can a ratio answer? (pause 13 seconds)
 
 Liquidity, solvency, activity, profitability and market value.
 
-And name any two limits that ratios have. (pause 9 seconds)
+And can you name any two limits that ratios have? (pause 9 seconds)
 
 Window dressing, and old prices.
 

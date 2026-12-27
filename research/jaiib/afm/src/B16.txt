@@ -34,6 +34,7 @@ Three hundred and thirty. || Rs 330 LAKH
 A quarter goes into the statutory reserve. Now stop. A quarter of three hundred and thirty, or of two hundred and eighty? || STATUTORY RESERVE 25%: of 330 or of 280? || 8
 Of two hundred and eighty. Only this year's profit counts. || 25% × 280 = Rs 70 LAKH
 A quarter of two hundred and eighty is seventy lakh, so subtracting seventy from three hundred and thirty leaves two hundred and sixty lakh to carry into the balance sheet. || 330 − 70 = Rs 260 LAKH carried forward
+The Banking Regulation Act itself asks only for twenty per cent, in section seventeen. The Reserve Bank has raised it to twenty-five. || BR ACT section 17: 20% · RBI: 25%
 A bank wants to take something out of its reserves later. May the board decide this alone? || taking money OUT of reserves: the Board alone? || 7
 No. It needs the permission of the Reserve Bank. || prior RBI APPROVAL
 And there is a line that nobody may cross. All costs and all provisions stand above it, before the profit is shown. You cannot hide a bad loan by paying for it out of the reserve. || ABOVE THE LINE: all expenses and provisions, before net profit · reserves: only BELOW the line
@@ -54,6 +55,8 @@ Now to the line without a number. Two weeks ago the paper mill missed its instal
 If interest or principal is overdue for more than ninety days. || overdue for MORE than 90 DAYS
 Until then we write its interest as income, even if it has not been paid. That is accrual. || STANDARD: interest on ACCRUAL basis
 From then on only what really comes in counts, cash. And any interest we already booked, but never received, we reverse. Even if the government has guaranteed the loan. || NPA: only on CASH basis · unpaid interest already booked: REVERSED · also with a GOVERNMENT guarantee
+There is one mild exception. A loan against the customer's own fixed deposit, savings certificates or life policy. As long as they cover it, the interest may still be booked. || EXCEPTION: loans against TERM DEPOSITS, NSC, KVP, LIFE POLICIES with enough margin
+All this stands in the Reserve Bank's prudential norms on income recognition, asset classification and provisioning. The paper calls them IRACP norms. || IRACP NORMS: INCOME RECOGNITION, ASSET CLASSIFICATION, PROVISIONING
 The bad loan now goes down a staircase. For the first twelve months it is substandard. || SUBSTANDARD: NPA up to 12 MONTHS
 After that it is doubtful. And if somebody finds that nothing will come any more, it is a loss asset. || DOUBTFUL: after 12 months substandard · LOSS: loss identified, not yet written off
 Interest on a bad loan. Accrual or cash? || interest on an NPA: accrual or cash? || 6

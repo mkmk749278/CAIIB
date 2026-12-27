@@ -56,354 +56,366 @@ N011 · It costs a lot to set up at the beginning, the staff must be trained, an
 
 > 1 C: "− high INITIAL COST · TRAINING · CYBER attacks"
 
-N012 · Does one posting in a computer system have to be typed twice, for debit and for credit?
+N012 · A machine can also break down, and the program is old after a few years.
+
+> 1 C: "− CRASHES · quickly OBSOLETE"
+
+N013 · Does one posting in a computer system have to be typed twice, for debit and for credit?
 
 > 1 C: "computer: type both postings SEPARATELY?" · H: 6 s
 
-N013 · No. One voucher, once.
+N014 · No. One voucher, once.
 
 > 1 C: "NO: SINGLE entry point"
 
-N014 · A list says, speed, fewer errors, reports at once, and fraud is completely impossible. Which one is not true?
+N015 · A list says, speed, fewer errors, reports at once, and fraud is completely impossible. Which one is not true?
 
 > 1 C: "Speed · fewer errors · instant reports · NO FRAUD at all: which is NOT an advantage?" · H: 8 s
 
-N015 · That fraud is impossible.
+N016 · That fraud is impossible.
 
 > 1 C: ""complete elimination of fraud" ✗"
 
 ## Rubbish in, rubbish out
 
-N016 · Isakki asks, can this machine make a mistake? It adds accurately. But suppose Thenmozhi types the electricity bill into the account for furniture.
+N017 · Isakki asks, can this machine make a mistake? It adds accurately. But suppose Thenmozhi types the electricity bill into the account for furniture.
 
 > 1 C: "electricity bill → posted to FURNITURE"
 
-N017 · Debit and credit are equal. No red light comes on. The balance sheet is wrong all the same.
+N018 · Debit and credit are equal. No red light comes on. The balance sheet is wrong all the same.
 
 > 1 C: "debit = credit → NO warning"
 
-N018 · This is a logical error. The machine believes what you tell it.
+N019 · This is a logical error. The machine believes what you tell it.
 
 > 1 C: "LOGICAL ERROR: wrong code, wrong sign, wrong formula"
 
-N019 · People who work with computers say, garbage in, garbage out.
+N020 · People who work with computers say, garbage in, garbage out.
 
 > 1 C: "GIGO: GARBAGE IN, GARBAGE OUT"
 
-N020 · So we need helpers. One types, another one checks and lets it pass. Maker and checker.
+N021 · So we need helpers. One types, another one checks and lets it pass. Maker and checker.
 
 > 1 C: "MAKER-CHECKER: two persons"
 
-N021 · And the machine writes a diary. Who changed what, when, and what stood there before. This diary is called the audit trail.
+N022 · And the machine writes a diary. Who changed what, when, and what stood there before. This diary is called the audit trail.
 
 > 1 C: "AUDIT TRAIL: user · time · OLD value · NEW value"
 
-N022 · Somebody has changed an amount at eleven at night. Where do you see who it was?
+N023 · Somebody has changed an amount at eleven at night. Where do you see who it was?
 
 > 1 C: "who CHANGED an entry at 11 pm?" · H: 6 s
 
-N023 · In the audit trail.
+N024 · In the audit trail.
 
 > 1 C: "AUDIT TRAIL"
 
-N024 · A wrong account code. Which kind of error is it?
+N025 · A wrong account code. Which kind of error is it?
 
 > 1 C: "WRONG ACCOUNT CODE: which error?" · H: 6 s
 
-N025 · A logical error.
+N026 · A logical error.
 
 > 1 C: "LOGICAL ERROR"
 
 ## A few words from inside
 
-N026 · There are three kinds of computers. One measures things that flow, like heat or pressure. Think of an old thermometer. Analog.
+N027 · There are three kinds of computers. One measures things that flow, like heat or pressure. Think of an old thermometer. Analog.
 
 > 1 C: "ANALOG: continuous quantities: temperature, pressure, voltage · science, engineering"
 
-N027 · One counts in zeros and ones. That is ours, digital. And one can do both, hybrid.
+N028 · One counts in zeros and ones. That is ours, digital. And one can do both, hybrid.
 
 > 1 C: "DIGITAL: 0 and 1: ACCOUNTING, banking · HYBRID: both"
 
-N028 · Which kind of computer keeps accounts?
+N029 · Which kind of computer keeps accounts?
 
 > 1 C: "ACCOUNTING: which computer?" · H: 6 s
 
-N029 · A digital one.
+N030 · A digital one.
 
 > 1 C: "DIGITAL"
 
-N030 · Two hundred, the seventh of May, Muthammal. These are data, raw facts. If I sort them, and you see who is late, that is information.
+N031 · Two hundred, the seventh of May, Muthammal. These are data, raw facts. If I sort them, and you see who is late, that is information.
 
 > 1 C: "DATA: raw facts → INFORMATION: processed, useful"
 
-N031 · All this data is stored in a database, and the software that manages it is called a database management system.
+N032 · All this data is stored in a database, and the software that manages it is called a database management system.
 
 > 1 C: "DATABASE · DBMS"
 
-N032 · If it stores them in tables that are linked with each other, it is relational. A row is one customer. A column is one property, for example the account number.
+N033 · If it stores them in tables that are linked with each other, it is relational. A row is one customer. A column is one property, for example the account number.
 
 > 1 C: "RDBMS: TABLES · ROW = record · COLUMN = attribute · linked by KEYS · language SQL"
 
-N033 · And every account has a number that tells where it belongs, assets, income, expenses. The list of all these numbers is the chart of accounts.
+N034 · And every account has a number that tells where it belongs, assets, income, expenses. The list of all these numbers is the chart of accounts.
 
 > 1 C: "CHART OF ACCOUNTS: codes for asset, liability, equity, income, expense"
 
-N034 · A summary of customers who pay late. Is that data or information?
+N035 · A summary of customers who pay late. Is that data or information?
 
 > 1 C: "list of LATE PAYERS, sorted: data or information?" · H: 6 s
 
-N035 · Information.
+N036 · Information.
 
 > 1 C: "INFORMATION"
 
 ## Which program does Sankari buy?
 
-N036 · Sankari wants a program for her pickles. In the shop there are three kinds, as with clothes.
+N037 · Sankari wants a program for her pickles. In the shop there are three kinds, as with clothes.
 
 > 1 C: "accounting SOFTWARE: three kinds"
 
-N037 · From the rack, ready to use. Cheap, quick, and it does not fit everywhere.
+N038 · From the rack, ready to use. Cheap, quick, and it does not fit everywhere.
 
 > 1 C: "READY-TO-USE: low cost, quick, rigid"
 
-N038 · From the rack, but the tailor changes it. Customised.
+N039 · From the rack, but the tailor changes it. Customised.
 
 > 1 C: "CUSTOMISED: a standard package, CHANGED for you"
 
-N039 · And sewn for her alone, from the first thread. Tailor-made. Expensive, and it takes long. That is for the very large.
+N040 · And sewn for her alone, from the first thread. Tailor-made. Expensive, and it takes long. That is for the very large.
 
 > 1 C: "TAILOR-MADE: built from nothing, costly, exact fit"
 
-N040 · Such a program does more than ledgers. It keeps the stock and the wages, reconciles the bank, and prepares GST and the tax that is deducted at source.
+N041 · Such a program does more than ledgers. It keeps the stock and the wages, reconciles the bank, and prepares GST and the tax that is deducted at source.
 
 > 1 C: "+ STOCK · PAYROLL · BANK RECONCILIATION · GST · TDS"
 
-N041 · A standard package was changed for a hospital. Is it customised or tailor-made?
+N042 · A standard package was changed for a hospital. Is it customised or tailor-made?
 
 > 1 C: "standard package, CHANGED: customised or tailor-made?" · H: 7 s
 
-N042 · Customised.
+N043 · Customised.
 
 > 1 C: "CUSTOMISED"
 
 ## How the machine came to us
 
-N043 · Ponnusamy was there when it came. In nineteen eighty-three a committee sat down under Doctor Rangarajan, and it planned the first machines for the banks.
+N044 · Ponnusamy was there when it came. In nineteen eighty-three a committee sat down under Doctor Rangarajan, and it planned the first machines for the banks.
 
 > 1 C: "RANGARAJAN COMMITTEE, 1983-84: first plan for computers in banks"
 
-N044 · In eighty-eight there was a second one, under the same man, for the plan of the nineties.
+N045 · In eighty-eight there was a second one, under the same man, for the plan of the nineties.
 
 > 1 C: "2nd RANGARAJAN COMMITTEE, 1988: plan for 1990 to 1994"
 
-N045 · First there was one machine at one counter, it only posted the ledger. ALPM, advanced ledger posting machine.
+N046 · First there was one machine at one counter, it only posted the ledger. ALPM, advanced ledger posting machine.
 
 > 1 C: "1. ALPM: ADVANCED LEDGER POSTING MACHINE"
 
-N046 · Then the whole branch had computers, but only this branch. Total branch automation.
+N047 · Then the whole branch had computers, but only this branch. Total branch automation.
 
 > 1 C: "2. TOTAL BRANCH AUTOMATION (TBA)"
 
-N047 · Muthammal could take her money here, and nowhere else. And then all branches were tied together. Core banking.
+N048 · Muthammal could take her money here, and nowhere else. And then all branches were tied together. Core banking.
 
 > 1 C: "3. CORE BANKING SOLUTION (CBS) → 4. digital banking"
 
-N048 · Core banking, ledger posting machine, branch automation. Which came first?
+N049 · Core banking, ledger posting machine, branch automation. Which came first?
 
 > 1 C: "CBS · ALPM · TBA: which came FIRST?" · H: 7 s
 
-N049 · The ledger posting machine.
+N050 · The ledger posting machine.
 
 > 1 C: "ALPM"
 
 ## Where the balances live
 
-N050 · Now to our question. In a cool hall, far from here, stand the machines of the whole bank. The data centre. There Muthammal's balance lives, only there.
+N051 · Now to our question. In a cool hall, far from here, stand the machines of the whole bank. The data centre. There Muthammal's balance lives, only there.
 
 > 1 C: "central DATA CENTRE: the master accounts live ONLY there"
 
-N051 · Our screens are windows. Core stands for centralised online real-time environment.
+N052 · Our screens are windows. Core stands for centralised online real-time environment.
 
 > 1 C: "CORE = CENTRALISED ONLINE REAL-TIME ENVIRONMENT"
 
-N052 · So she can go to any branch, or to a cash machine in Delhi at midnight. She is a customer of the bank, not of the branch.
+N053 · Between the windows and the big database stand two helpers. An application server that does the work, and a middleware that connects ATM, phone and internet to it.
+
+> 1 C: "DATABASE ↔ APPLICATION SERVER ↔ MIDDLEWARE ↔ BRANCH · ATM · INTERNET"
+
+N054 · So she can go to any branch, or to a cash machine in Delhi at midnight. She is a customer of the bank, not of the branch.
 
 > 1 C: "ANYWHERE, ANYTIME banking"
 
-N053 · And how do we reach the hall? The screens in this room are tied together by a small net, LAN, local area network.
+N055 · And how do we reach the hall? The screens in this room are tied together by a small net, LAN, local area network.
 
 > 1 C: "LAN: inside ONE branch or building"
 
-N054 · All branches connect to the data centre through a wide area network, or WAN, while a network covering a single city is a metropolitan area network, or MAN.
+N056 · All branches connect to the data centre through a wide area network, or WAN, while a network covering a single city is a metropolitan area network, or MAN.
 
 > 1 C: "WAN: branches ↔ data centre, across the country · MAN: one CITY"
 
-N055 · A branch in Tenkasi and the data centre in Mumbai. Which net?
+N057 · And what travels to your phone travels in secret writing, encrypted. You see it by the letters HTTPS.
+
+> 1 C: "WEB: HTTPS, encrypted (TLS)"
+
+N058 · A branch in Tenkasi and the data centre in Mumbai. Which net?
 
 > 1 C: "Tenkasi ↔ Mumbai: LAN, MAN or WAN?" · H: 6 s
 
-N056 · WAN, wide area network.
+N059 · WAN, wide area network.
 
 > 1 C: "WAN"
 
-N057 · In the hall many programs run on UNIX, some of them in a very old language, COBOL. It is older than Ponnusamy's service, and just as reliable.
+N060 · In the hall many programs run on UNIX, some of them in a very old language, COBOL. It is older than Ponnusamy's service, and just as reliable.
 
 > 1 C: "UNIX / Linux, mainframe · COBOL · RDBMS"
 
-N058 · A payment is posted at once, in real time. But some work waits for the night and runs in one group, called batch processing, for all accounts together, such as interest.
+N061 · A payment is posted at once, in real time. But some work waits for the night and runs in one group, called batch processing, for all accounts together, such as interest.
 
 > 1 C: "REAL TIME: customer transactions ↔ BATCH: grouped work"
 
-N059 · The night work is called end of day. And in the morning the date is changed, beginning of day.
+N062 · The night work is called end of day. And in the morning the date is changed, beginning of day.
 
 > 1 C: "EOD: END OF DAY: interest accrual, balancing · BOD: BEGINNING OF DAY"
 
-N060 · Between the systems the data should run through without a human hand. Straight through processing.
+N063 · Between the systems the data should run through without a human hand. Straight through processing.
 
 > 1 C: "STP: STRAIGHT THROUGH PROCESSING: no manual touch"
 
-N061 · The bank also keeps internal accounts for temporary or open items, such as suspense, inter-office, and pointing accounts, where each entry waits until its matching entry arrives.
+N064 · The bank also keeps internal accounts for temporary or open items, such as suspense, inter-office, and pointing accounts, where each entry waits until its matching entry arrives.
 
 > 1 C: "OFFICE accounts: SUSPENSE · INTER-OFFICE · POINTING (item matched with item)"
 
-N062 · In the exam, if a question asks which of these internal accounts always needs a reference number before you can open it on screen, the answer is none of them.
+N065 · In the exam, if a question asks which of these internal accounts always needs a reference number before you can open it on screen, the answer is none of them.
 
 > 1 C: "recalled answer: none of these needs one fixed reference number for access"
 
-N063 · Interest for all savings accounts, real time or batch?
+N066 · Interest for all savings accounts, real time or batch?
 
 > 1 C: "interest on ALL savings accounts: real time or batch?" · H: 6 s
 
-N064 · Batch, at the end of the day.
+N067 · Batch, at the end of the day.
 
 > 1 C: "BATCH, EOD"
 
-N065 · And if the hall itself goes dark? There is a second hall, in another city. At least every half year the bank must practise the move, for a full working day.
+N068 · And if the hall itself goes dark? There is a second hall, in another city. At least every half year the bank must practise the move, for a full working day.
 
 > 1 C: "DISASTER RECOVERY site: DRILL at least every HALF-YEAR"
 
-N066 · How long may it take until we work again? That is recovery time. How much data may be lost? That is recovery point, and it should be almost nothing.
+N069 · How long may it take until we work again? That is recovery time. How much data may be lost? That is recovery point, and it should be almost nothing.
 
 > 1 C: "RTO: TIME until we work again · RPO: DATA that may be lost, near ZERO"
 
 ## Nannilam, Vettar Bank
 
-N067 · Now let us test you in a town with two temples and one generator. At Vettar Bank in Nannilam, Hemalatha looks at the screens, and Sikandar learns.
+N070 · Now let us test you in a town with two temples and one generator. At Vettar Bank in Nannilam, Hemalatha looks at the screens, and Sikandar learns.
 
 > 1 C: "Vettar Bank, Nannilam"
 
-N068 · The line to the data centre is cut. Sikandar looks for the balances on the computer of the branch. Will he find them?
+N071 · The line to the data centre is cut. Sikandar looks for the balances on the computer of the branch. Will he find them?
 
 > 1 C: "line cut: balances on the BRANCH computer?" · H: 7 s
 
-N069 · No. They live only in the data centre.
+N072 · No. They live only in the data centre.
 
 > 1 C: "NO: only in the DATA CENTRE"
 
-N070 · A salesman promises that with core banking the bank can charge a fee for each click, and that this is its real benefit. Is it?
+N073 · A salesman promises that with core banking the bank can charge a fee for each click, and that this is its real benefit. Is it?
 
 > 1 C: ""benefit of CBS: a FEE for every transaction": right?" · H: 7 s
 
-N071 · No. The benefit is banking anywhere, at once, with less work.
+N074 · No. The benefit is banking anywhere, at once, with less work.
 
 > 1 C: "✗ not a benefit"
 
-N072 · Sikandar types a loan, and he wants to approve it himself. Which rule says no?
+N075 · Sikandar types a loan, and he wants to approve it himself. Which rule says no?
 
 > 1 C: "types AND approves: which rule is broken?" · H: 6 s
 
-N073 · Maker and checker.
+N076 · Maker and checker.
 
 > 1 C: "MAKER-CHECKER"
 
-N074 · The last recovery drill was fourteen months ago.
+N077 · The last recovery drill was fourteen months ago.
 
 > 1 C: "last RECOVERY DRILL 14 months ago"
 
-N075 · Is that in order?
+N078 · Is that in order?
 
 > 1 C: "In order?" · H: 6 s
 
-N076 · No. Every half year.
+N079 · No. Every half year.
 
 > 1 C: "NO: HALF-YEARLY"
 
 ## Five questions, the way the paper asks them
 
-N077 · Leave the candle burning, the current will need another minute. First. What does core stand for in core banking?
+N080 · Leave the candle burning, the current will need another minute. First. What does core stand for in core banking?
 
 > 1 C: "1. CORE = ?" · H: 9 s
 
-N078 · Centralised online real-time environment.
+N081 · Centralised online real-time environment.
 
 > 1 C: "CENTRALISED ONLINE REAL-TIME ENVIRONMENT"
 
-N079 · Second. Which computer measures temperature and pressure?
+N082 · Second. Which computer measures temperature and pressure?
 
 > 1 C: "2. Temperature, pressure: which computer?" · H: 6 s
 
-N080 · An analog one.
+N083 · An analog one.
 
 > 1 C: "ANALOG"
 
-N081 · Third. Name one disadvantage of accounts on a computer.
+N084 · Third. Name one disadvantage of accounts on a computer.
 
 > 1 C: "3. Computerised accounting: one DISADVANTAGE?"
 
-N082 · Which one comes to your mind?
+N085 · Which one comes to your mind?
 
 > 1 C: "one is enough" · H: 7 s
 
-N083 · High cost at the beginning, or the danger of attacks, or no work without power.
+N086 · High cost at the beginning, or the danger of attacks, or no work without power.
 
 > 1 C: "INITIAL COST · CYBER risk · POWER"
 
-N084 · Fourth. Garbage in, what comes out?
+N087 · Fourth. Garbage in, what comes out?
 
 > 1 C: "4. GIGO: garbage in → ?" · H: 6 s
 
-N085 · Garbage.
+N088 · Garbage.
 
 > 1 C: "GARBAGE OUT"
 
-N086 · Fifth. Which committee planned the first computers in Indian banks?
+N089 · Fifth. Which committee planned the first computers in Indian banks?
 
 > 1 C: "5. First plan for BANK COMPUTERS: which committee?" · H: 6 s
 
-N087 · The Rangarajan Committee.
+N090 · The Rangarajan Committee.
 
 > 1 C: "RANGARAJAN COMMITTEE, 1983-84"
 
 ## From memory
 
-N088 · Blow out the candle, and think of the dark hall far away.
+N091 · Blow out the candle, and think of the dark hall far away.
 
 > 1 M: ONE ENTRY updates all books → same double entry → quick, but power, cost, attacks · GIGO, logical errors → MAKER-CHECKER, AUDIT TRAIL → ANALOG / DIGITAL / HYBRID → READY · CUSTOMISED · TAILOR-MADE → RANGARAJAN 1983, 1988 → ALPM → TBA → CBS → LAN, WAN → real time, EOD batch → drill half-yearly
 
-N089 · What were the three stations from one machine to core banking?
+N092 · What were the three stations from one machine to core banking?
 
 > 1 C: "ALPM → ? → ?" · H: 9 s
 
-N090 · The ledger posting machine, total branch automation, core banking.
+N093 · The ledger posting machine, total branch automation, core banking.
 
 > 1 C: "ALPM · TOTAL BRANCH AUTOMATION · CORE BANKING"
 
-N091 · What does an audit trail tell you?
+N094 · What does an audit trail tell you?
 
 > 1 C: "AUDIT TRAIL: what does it show?" · H: 8 s
 
-N092 · Who changed something, when, and what stood there before.
+N095 · Who changed something, when, and what stood there before.
 
 > 1 C: "WHO · WHEN · OLD and NEW value"
 
-N093 · The light comes back. On all screens the same picture, and Muthammal's balance is there, to the last paisa.
+N096 · The light comes back. On all screens the same picture, and Muthammal's balance is there, to the last paisa.
 
 > 1 C: "the balance is still there"
 
-N094 · Ponnusamy puts his pencil away. Now you can read accounts and write them, he says. That was the past. Tomorrow it is about the future.
+N097 · Ponnusamy puts his pencil away. Now you can read accounts and write them, he says. That was the past. Tomorrow it is about the future.
 
 > 1 C: "accounts = the PAST · finance = the FUTURE"
 
-N095 · For Sankari sits at the door with a letter from Chennai. Somebody wants ten times as many jars. Shall she dare it, and with whose money?
+N098 · For Sankari sits at the door with a letter from Chennai. Somebody wants ten times as many jars. Shall she dare it, and with whose money?
 
 > 1 C: "next: MODULE C: FINANCIAL MANAGEMENT"

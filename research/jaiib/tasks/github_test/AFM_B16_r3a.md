@@ -86,6 +86,8 @@ Of two hundred and eighty. Only this year's profit counts.
 
 A quarter of two hundred and eighty is seventy lakh, so subtracting seventy from three hundred and thirty leaves two hundred and sixty lakh to carry into the balance sheet.
 
+The Banking Regulation Act itself asks only for twenty per cent, in section seventeen. The Reserve Bank has raised it to twenty-five.
+
 A bank wants to take something out of its reserves later. May the board decide this alone? (pause 7 seconds)
 
 No. It needs the permission of the Reserve Bank.
@@ -121,6 +123,10 @@ If interest or principal is overdue for more than ninety days.
 Until then we write its interest as income, even if it has not been paid. That is accrual.
 
 From then on only what really comes in counts, cash. And any interest we already booked, but never received, we reverse. Even if the government has guaranteed the loan.
+
+There is one mild exception. A loan against the customer's own fixed deposit, savings certificates or life policy. As long as they cover it, the interest may still be booked.
+
+All this stands in the Reserve Bank's prudential norms on income recognition, asset classification and provisioning. The paper calls them IRACP norms.
 
 The bad loan now goes down a staircase. For the first twelve months it is substandard.
 

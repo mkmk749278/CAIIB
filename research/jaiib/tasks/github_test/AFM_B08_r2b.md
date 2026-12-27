@@ -128,6 +128,8 @@ Two hundred he still owed. That debt is wiped out, so we credit calls in arrears
 
 And the eight hundred that he paid is ours now. We credit forfeited shares.
 
+If the share had a premium and he had paid it, that premium stays where it is, and does not come in here. Only a premium that he has not paid is taken back, by a debit to securities premium.
+
 Say it once in one breath. Debit share capital, credit calls in arrears, credit forfeited shares.
 
 Here is where the exam sets its trap. A share of ten rupees, only seven are called so far, two of them unpaid. By how much per share do you debit share capital? (pause 10 seconds)

@@ -136,11 +136,15 @@ At last the customer. She comes through five doors now, branch, cash machine, co
 
 Muthammal starts a loan form on her nephew's phone, and finishes it here at the counter, and we see everything. That is omni-channel.
 
+It works because all these channels read from the same central computer.
+
 And what do we call a bank with no branch door at all, only an app? Take a guess. (pause 6 seconds)
 
 A neo bank.
 
 In India it cannot have a licence of its own. So behind every neo bank stands a real bank with a licence.
+
+What it is good at is speed. You open the account in minutes, without a branch, and every payment is on your screen at once.
 
 And how does money travel electronically? You need three names. NEFT settles in half-hourly batches, like trains running day and night, forty-eight batches a day.
 

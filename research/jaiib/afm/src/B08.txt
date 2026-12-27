@@ -58,6 +58,7 @@ Slate, please, Sankari. We want to undo his part of the capital. So which accoun
 Share capital. By the amount that was called up. Here that is ten rupees on a hundred shares, one thousand. || Dr SHARE CAPITAL A/c 1,000 (CALLED-UP amount)
 Two hundred he still owed. That debt is wiped out, so we credit calls in arrears. || Cr CALLS IN ARREARS A/c 200
 And the eight hundred that he paid is ours now. We credit forfeited shares. || Cr FORFEITED SHARES A/c 800 (paid so far)
+If the share had a premium and he had paid it, that premium stays where it is, and does not come in here. Only a premium that he has not paid is taken back, by a debit to securities premium. || PREMIUM received: stays in SECURITIES PREMIUM · premium UNPAID: SECURITIES PREMIUM Dr
 Say it once in one breath. Debit share capital, credit calls in arrears, credit forfeited shares. || Dr SHARE CAPITAL · Cr CALLS IN ARREARS · Cr FORFEITED SHARES
 Here is where the exam sets its trap. A share of ten rupees, only seven are called so far, two of them unpaid. By how much per share do you debit share capital? || Face 10 · CALLED UP 7 · unpaid 2: debit share capital per share? || 10
 Seven. Never by the face value, always by what was called up. || Rs 7: CALLED-UP, not the face value

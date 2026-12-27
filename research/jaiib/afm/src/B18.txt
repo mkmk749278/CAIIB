@@ -19,6 +19,7 @@ What does it do better? It is quick. It never adds wrongly. It can take a millio
 It also needs no cupboard full of ledgers. A copy lies safely in another place. || + little PAPER · BACKUP · role-based access
 And what are its drawbacks? Look around you. No current, no work. || − depends on POWER, hardware
 It costs a lot to set up at the beginning, the staff must be trained, and there is always the risk of cyberattacks and online fraud. || − high INITIAL COST · TRAINING · CYBER attacks
+A machine can also break down, and the program is old after a few years. || − CRASHES · quickly OBSOLETE
 Does one posting in a computer system have to be typed twice, for debit and for credit? || computer: type both postings SEPARATELY? || 6
 No. One voucher, once. || NO: SINGLE entry point
 A list says, speed, fewer errors, reports at once, and fraud is completely impossible. Which one is not true? || Speed · fewer errors · instant reports · NO FRAUD at all: which is NOT an advantage? || 8
@@ -64,9 +65,11 @@ The ledger posting machine. || ALPM
 ## Where the balances live
 Now to our question. In a cool hall, far from here, stand the machines of the whole bank. The data centre. There Muthammal's balance lives, only there. || central DATA CENTRE: the master accounts live ONLY there
 Our screens are windows. Core stands for centralised online real-time environment. || CORE = CENTRALISED ONLINE REAL-TIME ENVIRONMENT
+Between the windows and the big database stand two helpers. An application server that does the work, and a middleware that connects ATM, phone and internet to it. || DATABASE ↔ APPLICATION SERVER ↔ MIDDLEWARE ↔ BRANCH · ATM · INTERNET
 So she can go to any branch, or to a cash machine in Delhi at midnight. She is a customer of the bank, not of the branch. || ANYWHERE, ANYTIME banking
 And how do we reach the hall? The screens in this room are tied together by a small net, LAN, local area network. || LAN: inside ONE branch or building
 All branches connect to the data centre through a wide area network, or WAN, while a network covering a single city is a metropolitan area network, or MAN. || WAN: branches ↔ data centre, across the country · MAN: one CITY
+And what travels to your phone travels in secret writing, encrypted. You see it by the letters HTTPS. || WEB: HTTPS, encrypted (TLS)
 A branch in Tenkasi and the data centre in Mumbai. Which net? || Tenkasi ↔ Mumbai: LAN, MAN or WAN? || 6
 WAN, wide area network. || WAN
 In the hall many programs run on UNIX, some of them in a very old language, COBOL. It is older than Ponnusamy's service, and just as reliable. || UNIX / Linux, mainframe · COBOL · RDBMS

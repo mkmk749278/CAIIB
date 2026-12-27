@@ -18,6 +18,7 @@ Sometimes the exam paper lists a sole banker alongside sole trader and partnersh
 No. A sole trader does, a sole banker does not. || NO: SOLE TRADER exists, SOLE BANKER does not
 Next to it is the family's board. A Hindu undivided family can run a business too. Nobody signs a contract for it, you are born into it. Hindu law governs it. || 2. HINDU UNDIVIDED FAMILY (HUF): by HINDU LAW, not by contract
 The oldest leads it, the karta. He answers with everything that he has. The others, the coparceners, only with their share in the family business. || KARTA: UNLIMITED liability · COPARCENERS: limited to their SHARE
+There is no contract behind it, only the family law of the Hindus, with its two schools, Mitakshara and Dayabhaga. || HINDU LAW: MITAKSHARA · DAYABHAGA
 In the family business, whose own house is in danger? || HUF debts: whose PRIVATE property? || 6
 The house of the karta. || the KARTA's
 ## The board of two
@@ -28,6 +29,7 @@ And the debts? Each partner owes them together with the others, and each one owe
 So the bank can take the whole amount from one single partner. Marimuthu puts the board down again. || the bank may claim ALL from ONE partner
 At most fifty people may be partners. In the act you find one hundred, but the rule has fixed fifty. || maximum: 50 partners (Rule 10; the Act's ceiling: 100)
 Who registers such a firm? Not a ministry in Delhi. The registrar of firms of the state. || registered with: REGISTRAR OF FIRMS (STATE Government)
+It is not a must. But a firm that is not registered can hardly sue its own customer in court. || registration OPTIONAL · UNREGISTERED: cannot SUE to enforce a contract
 Can a bank take the whole debt of the firm from one partner? || one partner: liable for the WHOLE debt? || 6
 Yes. Jointly and severally. || YES: JOINT and SEVERAL
 And how many partners may there be at most? || PARTNERSHIP: maximum? || 6

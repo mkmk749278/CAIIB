@@ -204,206 +204,210 @@ N046 · And the eight hundred that he paid is ours now. We credit forfeited shar
 
 > 1 C: "Cr FORFEITED SHARES A/c 800 (paid so far)"
 
-N047 · Say it once in one breath. Debit share capital, credit calls in arrears, credit forfeited shares.
+N047 · If the share had a premium and he had paid it, that premium stays where it is, and does not come in here. Only a premium that he has not paid is taken back, by a debit to securities premium.
+
+> 1 C: "PREMIUM received: stays in SECURITIES PREMIUM · premium UNPAID: SECURITIES PREMIUM Dr"
+
+N048 · Say it once in one breath. Debit share capital, credit calls in arrears, credit forfeited shares.
 
 > 1 C: "Dr SHARE CAPITAL · Cr CALLS IN ARREARS · Cr FORFEITED SHARES"
 
-N048 · Here is where the exam sets its trap. A share of ten rupees, only seven are called so far, two of them unpaid. By how much per share do you debit share capital?
+N049 · Here is where the exam sets its trap. A share of ten rupees, only seven are called so far, two of them unpaid. By how much per share do you debit share capital?
 
 > 1 C: "Face 10 · CALLED UP 7 · unpaid 2: debit share capital per share?" · H: 10 s
 
-N049 · Seven. Never by the face value, always by what was called up.
+N050 · Seven. Never by the face value, always by what was called up.
 
 > 1 C: "Rs 7: CALLED-UP, not the face value"
 
-N050 · And how much goes to forfeited shares?
+N051 · And how much goes to forfeited shares?
 
 > 1 C: "credit FORFEITED SHARES per share?" · H: 7 s
 
-N051 · Five.
+N052 · Five.
 
 > 1 C: "7 − 2 = Rs 5"
 
 ## Sold again
 
-N052 · The hundred shares now belong to nobody. The company sells them again, a reissue. And it may go below ten rupees.
+N053 · The hundred shares now belong to nobody. The company sells them again, a reissue. And it may go below ten rupees.
 
 > 1 C: "REISSUE of forfeited shares"
 
-N053 · Is that not forbidden, selling under the face value? For new shares it is. But here somebody has already paid eight.
+N054 · Is that not forbidden, selling under the face value? For new shares it is. But here somebody has already paid eight.
 
 > 1 C: "below face value: allowed, up to the amount FORFEITED"
 
-N054 · So how low may the price go for one share?
+N055 · So how low may the price go for one share?
 
 > 1 C: "already paid 8 of 10: lowest price on reissue?" · H: 9 s
 
-N055 · Two rupees. Together with the eight it makes ten.
+N056 · Two rupees. Together with the eight it makes ten.
 
 > 1 C: "Rs 2"
 
-N056 · Arul sold them for nine. So bank gets nine hundred. One rupee each is missing, one hundred, and that comes out of the forfeited shares.
+N057 · Arul sold them for nine. So bank gets nine hundred. One rupee each is missing, one hundred, and that comes out of the forfeited shares.
 
 > 1 C: "Dr BANK 900 · Dr FORFEITED SHARES 100 · Cr SHARE CAPITAL 1,000"
 
-N057 · How much is left there from the eight hundred?
+N058 · How much is left there from the eight hundred?
 
 > 1 C: "800 − 100 = ?" · H: 7 s
 
-N058 · Seven hundred. That is a gain, but not from cement. So where does it go?
+N059 · Seven hundred. That is a gain, but not from cement. So where does it go?
 
 > 1 C: "Rs 700: a gain, not from trading → which reserve?" · H: 7 s
 
-N059 · To capital reserve.
+N060 · To capital reserve.
 
 > 1 C: "Dr FORFEITED SHARES 700 · Cr CAPITAL RESERVE 700"
 
-N060 · One step more, and most students fall here. Suppose he sells only fifty of the hundred shares, again for nine rupees. How much goes to capital reserve now?
+N061 · One step more, and most students fall here. Suppose he sells only fifty of the hundred shares, again for nine rupees. How much goes to capital reserve now?
 
 > 1 C: "only 50 of 100 reissued at Rs 9"
 
-N061 · Take only what belongs to these fifty. Forfeited on them, fifty times eight, four hundred. Missing, fifty times one, fifty.
+N062 · Take only what belongs to these fifty. Forfeited on them, fifty times eight, four hundred. Missing, fifty times one, fifty.
 
 > 1 C: "forfeited on 50 shares: 400 · discount: 50"
 
-N062 · So how much?
+N063 · So how much?
 
 > 1 C: "CAPITAL RESERVE = ?" · H: 9 s
 
-N063 · Three hundred and fifty.
+N064 · Three hundred and fifty.
 
 > 1 C: "400 − 50 = Rs 350"
 
-N064 · And the other four hundred stays in forfeited shares until those are sold too. In the balance sheet it is added to the share capital.
+N065 · And the other four hundred stays in forfeited shares until those are sold too. In the balance sheet it is added to the share capital.
 
 > 1 C: "other 50 shares: Rs 400 stays in FORFEITED SHARES, added to share capital"
 
-N065 · Before we practise, remember one related term about reserves: if a reserve is not just kept in the books, and its money is invested in special outside investments, it is called a fund.
+N066 · Before we practise, remember one related term about reserves: if a reserve is not just kept in the books, and its money is invested in special outside investments, it is called a fund.
 
 > 1 C: "RESERVE + earmarked INVESTMENTS outside the business = a FUND"
 
 ## Panruti, Gadilam Bank
 
-N066 · Now let us test you with a company that packs jackfruit chips. At Gadilam Bank in Panruti, Hema reads the numbers, and Rafi writes the entries.
+N067 · Now let us test you with a company that packs jackfruit chips. At Gadilam Bank in Panruti, Hema reads the numbers, and Rafi writes the entries.
 
 > 1 C: "Gadilam Bank, Panruti"
 
-N067 · Two hundred shares of twenty rupees. The holder paid five on application, and he did not pay eight on allotment. The shares are forfeited.
+N068 · Two hundred shares of twenty rupees. The holder paid five on application, and he did not pay eight on allotment. The shares are forfeited.
 
 > 1 C: "200 shares of Rs 20 · application 5 paid · allotment 8 unpaid"
 
-N068 · What stands in forfeited shares?
+N069 · What stands in forfeited shares?
 
 > 1 C: "FORFEITED SHARES A/c = ?" · H: 10 s
 
-N069 · One thousand. Two hundred times five.
+N070 · One thousand. Two hundred times five.
 
 > 1 C: "200 × 5 = Rs 1,000"
 
-N070 · And by how much is share capital debited?
+N071 · And by how much is share capital debited?
 
 > 1 C: "Dr SHARE CAPITAL = ?" · H: 11 s
 
-N071 · By two thousand six hundred. Thirteen rupees were called up.
+N072 · By two thousand six hundred. Thirteen rupees were called up.
 
 > 1 C: "200 × 13 = Rs 2,600"
 
-N072 · Twenty other shares, seven rupees called up, five paid, forfeited. Fifteen of them are sold again as seven paid-up, for eight rupees.
+N073 · Twenty other shares, seven rupees called up, five paid, forfeited. Fifteen of them are sold again as seven paid-up, for eight rupees.
 
 > 1 C: "20 shares · called 7 · paid 5 · 15 reissued as Rs 7 paid-up for Rs 8"
 
-N073 · Is anything missing on the reissue?
+N074 · Is anything missing on the reissue?
 
 > 1 C: "missing?" · H: 7 s
 
-N074 · No. He actually pays one rupee more. So the entire five rupees on fifteen shares is a gain.
+N075 · No. He actually pays one rupee more. So the entire five rupees on fifteen shares is a gain.
 
 > 1 C: "no discount: all of 15 × 5"
 
-N075 · How much goes to capital reserve?
+N076 · How much goes to capital reserve?
 
 > 1 C: "CAPITAL RESERVE = ?" · H: 9 s
 
-N076 · Seventy-five rupees.
+N077 · Seventy-five rupees.
 
 > 1 C: "Rs 75"
 
-N077 · Rafi writes calls in arrears on the asset side. What does Hema say?
+N078 · Rafi writes calls in arrears on the asset side. What does Hema say?
 
 > 1 C: "CALLS IN ARREARS as an asset?" · H: 7 s
 
-N078 · No, it is deducted from the capital.
+N079 · No, it is deducted from the capital.
 
 > 1 C: "DEDUCTED from share capital"
 
 ## Five questions, the way the paper asks them
 
-N079 · Leave the slate as it is, you may look at it. First. What is over-subscription?
+N080 · Leave the slate as it is, you may look at it. First. What is over-subscription?
 
 > 1 C: "1. OVER-SUBSCRIPTION?" · H: 7 s
 
-N080 · More shares are applied for than are offered.
+N081 · More shares are applied for than are offered.
 
 > 1 C: "APPLIED > OFFERED"
 
-N081 · Second. When shares are forfeited, which account is debited?
+N082 · Second. When shares are forfeited, which account is debited?
 
 > 1 C: "2. FORFEITURE: DEBIT?" · H: 6 s
 
-N082 · Share capital.
+N083 · Share capital.
 
 > 1 C: "SHARE CAPITAL"
 
-N083 · Third. And which two are credited?
+N084 · Third. And which two are credited?
 
 > 1 C: "3. … and which two CREDITS?" · H: 7 s
 
-N084 · Calls in arrears and forfeited shares.
+N085 · Calls in arrears and forfeited shares.
 
 > 1 C: "CALLS IN ARREARS · FORFEITED SHARES"
 
-N085 · Fourth. After the reissue something is left in the forfeited shares account. Where is it transferred?
+N086 · Fourth. After the reissue something is left in the forfeited shares account. Where is it transferred?
 
 > 1 C: "4. Balance after REISSUE goes to?" · H: 7 s
 
-N086 · To capital reserve.
+N087 · To capital reserve.
 
 > 1 C: "CAPITAL RESERVE"
 
-N087 · Fifth. How many days of notice before shares can be forfeited?
+N088 · Fifth. How many days of notice before shares can be forfeited?
 
 > 1 C: "5. NOTICE before forfeiture?" · H: 6 s
 
-N088 · At least fourteen.
+N089 · At least fourteen.
 
 > 1 C: "14 DAYS"
 
 ## From memory
 
-N089 · Wipe the slate, Sankari. Follow one share from the first five rupees to the day it is sold again.
+N090 · Wipe the slate, Sankari. Follow one share from the first five rupees to the day it is sold again.
 
 > 1 M: 90% MINIMUM SUBSCRIPTION → APPLICATION → ALLOTMENT → CALL (due, then received) → too many: PRO-RATA, excess to allotment → ADVANCE = liability, ARREARS = deducted → 14 days → FORFEITURE: Dr share capital (called-up), Cr arrears, Cr forfeited shares → REISSUE → CAPITAL RESERVE, only for the shares sold
 
-N090 · Which entry do you make on the day of forfeiture?
+N091 · Which entry do you make on the day of forfeiture?
 
 > 1 C: "The entry on FORFEITURE?" · H: 9 s
 
-N091 · Debit share capital, credit calls in arrears, credit forfeited shares.
+N092 · Debit share capital, credit calls in arrears, credit forfeited shares.
 
 > 1 C: "Dr SHARE CAPITAL · Cr CALLS IN ARREARS · Cr FORFEITED SHARES"
 
-N092 · If only half of the forfeited shares are sold again, for which ones do you take the gain?
+N093 · If only half of the forfeited shares are sold again, for which ones do you take the gain?
 
 > 1 C: "CAPITAL RESERVE: gain on which shares?" · H: 8 s
 
-N093 · Only for those that were sold again.
+N094 · Only for those that were sold again.
 
 > 1 C: "only the REISSUED ones"
 
-N094 · Everything here cost ten rupees, says Thenmozhi. But the shares of your company cost two hundred, and ten is printed on them.
+N095 · Everything here cost ten rupees, says Thenmozhi. But the shares of your company cost two hundred, and ten is printed on them.
 
 > 1 C: "printed Rs 10, sold at Rs 200"
 
-N095 · Arul smiles. And who do the other hundred and ninety belong to? May the directors pay themselves a dinner with it?
+N096 · Arul smiles. And who do the other hundred and ninety belong to? May the directors pay themselves a dinner with it?
 
 > 1 C: "the other Rs 190: free money?"
