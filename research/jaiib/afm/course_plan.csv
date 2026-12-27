@@ -10,7 +10,8 @@ A08,"US GAAP, IFRS and ours, side by side",A1.5 A1.6 A1.7
 A09,Transfer pricing: selling to your own family,A1.8
 A10,"The concepts behind every entry: entity, money, cost, matching",A2.1 A2.2
 A11,"Double entry, prudence, realisation, cash or accrual",A2.3 A2.4 A2.5 A2.6
-A12,"Three kinds of account, and the golden rules",A3.1 A3.2 A3.3
+A12,"What a record is, and the kinds of account",A3.1 A3.2
+A12b,Debit and credit: the golden rules,A3.3
 A13,From voucher to journal to ledger,A3.4 A3.5
 A14,Why the cash book and the pass book do not agree,A4.1 A4.2 A4.3 A4.4 A4.5 A4.7 A4.10
 A15,"Bank reconciliation: the sums, both ways",A4.6 A4.8 A4.9
@@ -24,7 +25,8 @@ A22,Capital or revenue: which side of the line,A7.1 A7.2 A7.3
 A23,"Bills, notes and cheques: who draws, who pays, when",A8.1 A8.2 A8.3
 A24,"Bills in the books: discount, dishonour, renewal, accommodation",A8.4 A8.5 A8.6
 A25,"How a bank keeps its books, and the back office",A9.1 A9.2 A9.3 A10.1 A10.2 A10.3
-A26,"Bank audits: concurrent, risk based, statutory",A11.1 A11.2 A11.3 A11.4 A11.5 A11.6
+A26,"Why banks are audited: internal, inspection and risk based",A11.1 A11.2 A11.4 A11.6
+A26b,Concurrent audit and statutory audit,A11.3 A11.5
 B01,"Assets equal liabilities plus capital, with the sums",B1.1 B1.2
 B02,"Adjustments: outstanding, prepaid, accrued, bad debts",B2.1 B2.2
 B03,"Trading, profit and loss, balance sheet: which item goes where",B2.3
@@ -44,7 +46,8 @@ B16,"A bank's profit, provisions and special items",B6.6 B6.7 B6.8
 B17,"Notes to accounts, Basel disclosures, listing and Ind AS",B6.10 B6.11 B6.12 B7.10 B7.9
 B18,"Accounts on a computer, and core banking",B7.1 B7.2 B7.3 B7.4 B7.5 B7.6 B7.7 B7.8
 C01,"Sole owner, partners or company",C1.1
-C02,"What a finance manager decides, and for whom",C1.2 C1.3 C1.4 C1.5 C1.6 C1.7 C1.8 C1.9 C1.10 C1.11
+C02,"What a finance manager decides, and the idea of risk and return",C1.2 C1.3 C1.4 C1.5 C1.6
+C02b,"Whose money is it? Agency problem, ethics and the manager's work",C1.7 C1.8 C1.9 C1.10 C1.11
 C03,"Reading a ratio: groups, uses, limits",C2.1 C2.2 C2.3 C2.4 C2.6
 C04,Can it pay today? Current and quick ratio,C2.5
 C05,"Can it carry its debt? Debt-equity, coverage, DSCR",C2.5
@@ -88,7 +91,8 @@ D14,"Joint products, by-products and service costing",D4.21 D4.22 D4.23 D4.24 D4
 D15,"Standard costs, and the kinds of standard",D5.1 D5.2 D5.3 D5.4 D5.5 D5.8 D5.9
 D16,"Variances: material, labour, overhead",D5.6 D5.7
 D17,"Marginal cost, contribution and the P/V ratio",D6.1 D6.2 D6.3 D6.6
-D18,"Break-even, margin of safety and target profit",D6.4 D6.5 D6.7
+D18,The break-even point,D6.4
+D18b,"Margin of safety, target profit and profit planning",D6.5 D6.7
 D19,"Marginal or absorption costing: two profits, one factory",D6.8 D6.9 D6.10
 D20,"Budgets: what, who, fixed and flexible",D7.1 D7.2 D7.3 D7.5 D7.6
 D21,"Cash, sales and production budgets; zero based and performance",D7.4 D7.7 D7.8

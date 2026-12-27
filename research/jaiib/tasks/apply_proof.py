@@ -8,7 +8,7 @@ norm = lambda s: ' '.join(re.sub(r'[^a-z0-9%]+', ' ', s.lower().replace(',', '')
 ACT = norm(next(Path(sys.argv[2]).rglob('income_tax_act_2025_full.txt')).read_text()); PAGES = [norm(p.read_text(errors='replace')) for p in Path(sys.argv[2]).rglob('*.txt')]
 if not re.search(r'(?m)^\s*```', md): md = re.sub(r'\\([^\w\s])', r'\1', md).replace('\\_', '_')  # the Docs export escaped everything
 md = md.replace('\\_', '_') if '\\_' in md else md
-i = md.index('paper,fid,verdict'); body = '\n'.join(l.strip() for l in re.split(r'(?m)^\s*```\s*$', md[i:])[0].splitlines() if l.strip()); P = [r for r in csv.DictReader(io.StringIO(body)) if (r['fid'] or '').strip()]; P = [r for r in P if r['verdict']]
+i = md.index('paper,fid,verdict'); body = '\n'.join(l.strip() for l in re.split(r'(?m)^\s*```\s*$', md[i:])[0].splitlines() if l.strip()); P = [r for r in csv.DictReader(io.StringIO(body)) if (r['fid'] or '').strip() and re.fullmatch('[A-Z]+', r['paper'] or '')]; P = [r for r in P if r['verdict']]
 print('rows', len(P), 'broken', sum(None in r or r['source'] is None for r in P))
 c = collections.Counter(); lost = []
 for paper in {r['paper'] for r in P}:
