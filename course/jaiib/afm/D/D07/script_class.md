@@ -208,170 +208,174 @@ N047 · Tobacco and pan masala did not change on that day. They were left for a 
 
 > 1 C: "not on that day: PAN MASALA, TOBACCO goods"
 
-N048 · Bank charges, for a transfer or for a loan file, have the standard rate.
+N048 · Cigarettes and bidis belong to them.
+
+> 1 C: "GUTKHA, CIGARETTES, BIDIS too"
+
+N049 · Bank charges, for a transfer or for a loan file, have the standard rate.
 
 > 1 C: "BANK CHARGES: 18%"
 
-N049 · Which two rates have disappeared?
+N050 · Which two rates have disappeared?
 
 > 1 C: "GONE: ?" · H: 8 s
 
-N050 · Twelve and twenty-eight.
+N051 · Twelve and twenty-eight.
 
 > 1 C: "12% · 28%"
 
 ## Who decides, and what stays outside
 
-N051 · Who decides all this? Not the Centre alone, and not a State alone. There is a council for it, the GST Council.
+N052 · Who decides all this? Not the Centre alone, and not a State alone. There is a council for it, the GST Council.
 
 > 1 C: "GST COUNCIL"
 
-N052 · It is set up under Article two hundred and seventy-nine A of the Constitution, and the Union Finance Minister sits at its head.
+N053 · It is set up under Article two hundred and seventy-nine A of the Constitution, and the Union Finance Minister sits at its head.
 
 > 1 C: "ARTICLE 279A · HEAD: UNION FINANCE MINISTER"
 
-N053 · Along with the Union Finance Minister sit the Union Minister of State for Finance, and one minister from each State.
+N054 · Along with the Union Finance Minister sit the Union Minister of State for Finance, and one minister from each State.
 
 > 1 C: "+ MINISTER of STATE · one from each STATE · 33 members"
 
-N054 · They vote, but the votes do not weigh the same. The Centre has one third. All States together have two thirds.
+N055 · They vote, but the votes do not weigh the same. The Centre has one third. All States together have two thirds.
 
 > 1 C: "CENTRE 1/3 · STATES 2/3"
 
-N055 · And a decision needs three quarters of the weight. So neither side can push anything through alone.
+N056 · And a decision needs three quarters of the weight. So neither side can push anything through alone.
 
 > 1 C: "DECISION: at least 3/4 of the weighted votes"
 
-N056 · A few things have stayed outside. Alcohol for drinking is outside for good.
+N057 · A few things have stayed outside. Alcohol for drinking is outside for good.
 
 > 1 C: "OUTSIDE for good: ALCOHOLIC LIQUOR for drinking"
 
-N057 · Five oil products are outside for now, until the Council names a day. Crude oil, diesel, petrol, natural gas, and aircraft fuel.
+N058 · Five oil products are outside for now, until the Council names a day. Crude oil, diesel, petrol, natural gas, and aircraft fuel.
 
 > 1 C: "OUTSIDE until notified: CRUDE · DIESEL · PETROL · NATURAL GAS · AVIATION FUEL"
 
-N058 · Can the States pass a decision without the Centre?
+N059 · Can the States pass a decision without the Centre?
 
 > 1 C: "only the STATES: enough?" · H: 8 s
 
-N059 · No. They have two thirds, and three quarters are needed.
+N060 · No. They have two thirds, and three quarters are needed.
 
 > 1 C: "NO: 2/3 < 3/4"
 
-N060 · Petrol, packaged food, alcohol. Which one is under GST?
+N061 · Petrol, packaged food, alcohol. Which one is under GST?
 
 > 1 C: "PETROL · PACKAGED FOOD · ALCOHOL: which has GST?" · H: 7 s
 
-N061 · The packaged food.
+N062 · The packaged food.
 
 > 1 C: "PACKAGED FOOD"
 
 ## Kundadam, Peranai Bank
 
-N062 · Now let us test you in Kundadam, where the wind turbines stand between the goats. At Peranai Bank, Edison has a pile of bills, and Meenatchi holds one after the other against the light.
+N063 · Now let us test you in Kundadam, where the wind turbines stand between the goats. At Peranai Bank, Edison has a pile of bills, and Meenatchi holds one after the other against the light.
 
 > 1 C: "Peranai Bank, Kundadam"
 
-N063 · A pump for ten thousand rupees, sold within Tamil Nadu, at eighteen per cent. Which lines are on the bill?
+N064 · A pump for ten thousand rupees, sold within Tamil Nadu, at eighteen per cent. Which lines are on the bill?
 
 > 1 C: "PUMP Rs 10,000, same STATE, 18%: ?" · H: 11 s
 
-N064 · CGST nine hundred and SGST nine hundred.
+N065 · CGST nine hundred and SGST nine hundred.
 
 > 1 C: "CGST 900 + SGST 900"
 
-N065 · A machine that came from Germany by ship. Which GST?
+N066 · A machine that came from Germany by ship. Which GST?
 
 > 1 C: "IMPORT: which GST?" · H: 7 s
 
-N066 · IGST.
+N067 · IGST.
 
 > 1 C: "IGST"
 
-N067 · A clerk says that GST is a direct tax, because the shop pays it itself. Is that right?
+N068 · A clerk says that GST is a direct tax, because the shop pays it itself. Is that right?
 
 > 1 C: "the SHOP pays, so DIRECT?" · H: 8 s
 
-N068 · No. The consumer bears it, so it is indirect.
+N069 · No. The consumer bears it, so it is indirect.
 
 > 1 C: "NO: INDIRECT"
 
-N069 · And V-T GST, does that exist?
+N070 · And V-T GST, does that exist?
 
 > 1 C: "VTGST?" · H: 6 s
 
-N070 · No. There are only four names.
+N071 · No. There are only four names.
 
 > 1 C: "NO: CGST, SGST, UTGST, IGST"
 
 ## Five questions, the way the paper asks them
 
-N071 · Meenatchi ties the bills together, and we take five questions, the way the paper asks them. First. When did GST begin?
+N072 · Meenatchi ties the bills together, and we take five questions, the way the paper asks them. First. When did GST begin?
 
 > 1 C: "1. GST: START?" · H: 6 s
 
-N072 · On the first of July twenty seventeen.
+N073 · On the first of July twenty seventeen.
 
 > 1 C: "1 JULY 2017"
 
-N073 · Second. From which country is the dual model?
+N074 · Second. From which country is the dual model?
 
 > 1 C: "2. DUAL GST from ?" · H: 6 s
 
-N074 · From Canada.
+N075 · From Canada.
 
 > 1 C: "CANADA"
 
-N075 · Third. Which article is behind the GST Council?
+N076 · Third. Which article is behind the GST Council?
 
 > 1 C: "3. GST COUNCIL: ARTICLE?" · H: 6 s
 
-N076 · Article two hundred and seventy-nine A.
+N077 · Article two hundred and seventy-nine A.
 
 > 1 C: "ARTICLE 279A"
 
-N077 · Fourth. Origin or destination, what is GST based on?
+N078 · Fourth. Origin or destination, what is GST based on?
 
 > 1 C: "4. ORIGIN or DESTINATION?" · H: 6 s
 
-N078 · Destination.
+N079 · Destination.
 
 > 1 C: "DESTINATION"
 
-N079 · Fifth. What do you call a tax whose impact and incidence are on the same person?
+N080 · Fifth. What do you call a tax whose impact and incidence are on the same person?
 
 > 1 C: "5. IMPACT = INCIDENCE: ?" · H: 7 s
 
-N080 · A direct tax.
+N081 · A direct tax.
 
 > 1 C: "DIRECT TAX"
 
 ## From memory
 
-N081 · Take the aunt's bill in your hand once more, in your thoughts.
+N082 · Take the aunt's bill in your hand once more, in your thoughts.
 
 > 1 M: DIRECT: same person, progressive → INDIRECT: consumer bears, regressive → GST 1 July 2017, destination, from Canada → CGST + SGST or UTGST · IGST across the border → 5% · 18% · 40% → COUNCIL 279A: 1/3, 2/3, 3/4 → OUTSIDE: liquor, 5 oil products
 
-N082 · Which four names does GST have, and when do you use IGST?
+N083 · Which four names does GST have, and when do you use IGST?
 
 > 1 C: "4 NAMES = ? · IGST when?" · H: 11 s
 
-N083 · Central, State, Union Territory, and integrated. IGST between two States, and on imports.
+N084 · Central, State, Union Territory, and integrated. IGST between two States, and on imports.
 
 > 1 C: "CGST · SGST · UTGST · IGST: other State, import"
 
-N084 · How are the votes in the Council divided, and how many are needed?
+N085 · How are the votes in the Council divided, and how many are needed?
 
 > 1 C: "VOTES = ?" · H: 10 s
 
-N085 · One third, two thirds, and three quarters for a decision.
+N086 · One third, two thirds, and three quarters for a decision.
 
 > 1 C: "1/3 · 2/3 · 3/4"
 
-N086 · Now I understand it, says the aunt. But if every shop in the chain writes this tax on the bill, do I not pay it five times over?
+N087 · Now I understand it, says the aunt. But if every shop in the chain writes this tax on the bill, do I not pay it five times over?
 
 > 1 C: "every shop in the CHAIN: 5 times?"
 
-N087 · No, says Sankari, and she should know. She gets her part back, every month.
+N088 · No, says Sankari, and she should know. She gets her part back, every month.
 
 > 1 C: "next: HOW GST WORKS in a business"

@@ -22,7 +22,7 @@ A close-ended fund. || CLOSE-ENDED
 Which kind must be listed on the exchange? || Must be listed: which kind? || 6
 The close-ended one. || CLOSE-ENDED
 ## The first tray, shares
-Now let us go along the five trays. Tray one is equity funds, all companies on the exchange are put in one long row, the largest first. || Companies in a row by MARKET VALUE
+Now let us go along the five trays. Tray one is equity funds. Think of all companies on the stock exchange lined up in one long row, largest by market value first. || Companies in a row by MARKET VALUE
 Numbers one to a hundred are large cap. A hundred and one to two hundred and fifty are mid cap. All after that are small cap. || LARGE CAP 1 to 100 · MID CAP 101 to 250 · SMALL CAP from 251
 A large cap fund must put at least eighty per cent into the first hundred. || LARGE CAP FUND: at least 80% in large companies
 Now two that look alike. A multi cap fund needs at least a quarter in each, large, mid and small. So it has at least seventy-five per cent in shares. || MULTI CAP: 25% + 25% + 25% = at least 75% in shares
@@ -40,11 +40,11 @@ For how many years is the money locked in the E-L-S-S? || ELSS: locked for? || 6
 Three. || 3 YEARS
 ## The second tray, bonds
 Tray two is debt funds, which invest in bonds. SEBI lists sixteen kinds, and the exam asks about three of them. || DEBT FUNDS: 16 kinds
-A liquid fund takes only paper that runs out within ninety-one days. For money that you need next month. || LIQUID FUND: papers up to 91 DAYS
+A liquid fund buys only short-term debt papers that mature within ninety-one days, ideal for money you need next month. || LIQUID FUND: papers up to 91 DAYS
 A gilt fund buys government bonds, at least eighty per cent. No borrower can fail there, but the price may move. || GILT FUND: at least 80% GOVERNMENT SECURITIES
 A floater fund has at least sixty-five per cent in bonds whose interest rate moves with the market. || FLOATER FUND: at least 65% in FLOATING RATE paper
 And one rule for all debt funds: not more than twenty per cent of the money may go into any one sector. || ONE SECTOR: at most 20% of the fund
-How are they taxed? The gain is added to your income, and you pay your normal rate. The old rule with twenty per cent and indexation is gone for what you buy since April twenty twenty-three. || TAX on debt funds: YOUR SLAB RATE (old: 20% with indexation, bought before April 2023)
+How are they taxed? The gain is added to your income, and you pay your normal rate. The old rule of twenty per cent tax with inflation indexation is gone for units bought from April twenty twenty-three onwards. || TAX on debt funds: YOUR SLAB RATE (old: 20% with indexation, bought before April 2023)
 Which fund buys mainly government bonds? || Mainly government bonds: which fund? || 6
 A gilt fund. || GILT
 A liquid fund. Papers of up to how many days? || Liquid fund: up to how many days? || 6
@@ -71,7 +71,7 @@ Now to the ten rupees. When a fund is born, it sells its first units at ten rupe
 It may be open for fifteen days at most, and for at least three working days. || OPEN: at least 3 working days, at most 15 DAYS
 There is a minimum subscription amount it must collect; if too little comes in, everybody gets their money back. || THRESHOLD: minimum sum to collect, otherwise REFUND
 After that an open-ended fund opens for daily business, within five working days. || Open-ended: daily business within 5 working days of allotment
-There are papers with it. The scheme information document, and a short one, the key information memorandum. || SCHEME INFORMATION DOCUMENT · KEY INFORMATION MEMORANDUM
+Two key documents come with every new fund offer: the detailed scheme information document, and a shorter summary called the key information memorandum. || SCHEME INFORMATION DOCUMENT · KEY INFORMATION MEMORANDUM
 They are filed with SEBI. But SEBI does not say that the fund is good. || Filed with SEBI, NOT approved by SEBI
 And why is it not cheap? Asif puts ten thousand into a new fund at ten rupees, and Nisar ten thousand into an old one at a hundred. || Asif: 1,000 units at Rs 10 · Nisar: 100 units at Rs 100
 Both funds grow by twelve per cent. Then both brothers have eleven thousand two hundred. || + 12% → both Rs 11,200
@@ -83,7 +83,7 @@ No. || NO
 Is a unit of ten rupees cheaper than one of a hundred, if both grow by the same per cent? || Rs 10 or Rs 100, same growth: cheaper? || 7
 No. || NO difference
 ## Mandya, Shimsha Commercial Bank
-Now let us test the trays with four customers. In Mandya, Nagaveni at Shimsha Commercial Bank gives each of them a word, and Irshad finds the fund. || Shimsha Commercial Bank, Mandya
+Now let us test the trays with four customers. In Mandya, Nagaveni at Shimsha Commercial Bank reads out each customer's need, and Irshad picks the right fund. || Shimsha Commercial Bank, Mandya
 A trader has money for six weeks. Which fund? || Money for 6 weeks: which fund? || 6
 A liquid fund. || LIQUID FUND
 A teacher wants the whole Nifty, and low costs. Which fund? || The whole Nifty, low cost: which fund? || 6

@@ -302,128 +302,132 @@ N070 · And one must know what holds the whole firm back. With most it is the sa
 
 > 1 C: "PRINCIPAL BUDGET FACTOR: SALES, MACHINE or MATERIAL"
 
-N071 · Finally the period. Mostly a year, cut into months or quarters.
+N071 · The paper calls this the principal budget factor.
+
+> 1 C: "PRINCIPAL BUDGET FACTOR, also LIMITING FACTOR"
+
+N072 · Finally the period. Mostly a year, cut into months or quarters.
 
 > 1 C: "BUDGET PERIOD: 1 YEAR, in MONTHS, QUARTERS"
 
-N072 · Or a rolling budget. When one quarter is over, a new one is added at the other end. So you always look a whole year ahead.
+N073 · Or a rolling budget. When one quarter is over, a new one is added at the other end. So you always look a whole year ahead.
 
 > 1 C: "ROLLING, CONTINUOUS BUDGET: 1 QUARTER ends, 1 is ADDED"
 
-N073 · A budget which always has the next twelve months before it. What is it called?
+N074 · A budget which always has the next twelve months before it. What is it called?
 
 > 1 C: "always 12 MONTHS ahead: ?" · H: 7 s
 
-N074 · A rolling budget.
+N075 · A rolling budget.
 
 > 1 C: "ROLLING BUDGET"
 
 ## Nanguneri, Alagar Bank
 
-N075 · Now let us test you in Nanguneri, where wind mills turn over the dry land. At Alagar Bank, Paavai is looking at a maker of wooden doors, and Ezhumalai has questions about his plan.
+N076 · Now let us test you in Nanguneri, where wind mills turn over the dry land. At Alagar Bank, Paavai is looking at a maker of wooden doors, and Ezhumalai has questions about his plan.
 
 > 1 C: "Alagar Bank, Nanguneri"
 
-N076 · He planned one hundred doors, with two lakh for wood. He made seventy, and the wood cost one lakh forty-five thousand. Has he saved?
+N077 · He planned one hundred doors, with two lakh for wood. He made seventy, and the wood cost one lakh forty-five thousand. Has he saved?
 
 > 1 C: "PLAN: 100 DOORS, WOOD 2,00,000 · ACTUAL: 70, 1,45,000: SAVED?" · H: 16 s
 
-N077 · No. Seventy doors should have cost one lakh forty thousand. He spent five thousand too much.
+N078 · No. Seventy doors should have cost one lakh forty thousand. He spent five thousand too much.
 
 > 1 C: "70 × 2,000 = 1,40,000: 5,000 TOO MUCH"
 
-N078 · Which kind of budget did you use for that?
+N079 · Which kind of budget did you use for that?
 
 > 1 C: "which BUDGET?" · H: 6 s
 
-N079 · A flexible one.
+N080 · A flexible one.
 
 > 1 C: "FLEXIBLE"
 
-N080 · His rent is thirty thousand. How much of it do you write into the plan for seventy doors?
+N081 · His rent is thirty thousand. How much of it do you write into the plan for seventy doors?
 
 > 1 C: "RENT for 70 DOORS?" · H: 7 s
 
-N081 · The whole thirty thousand.
+N082 · The whole thirty thousand.
 
 > 1 C: "Rs 30,000, FIXED"
 
-N082 · And who is responsible for the wood? He says, all of us. What is missing?
+N083 · And who is responsible for the wood? He says, all of us. What is missing?
 
 > 1 C: ""ALL OF US": what is MISSING?" · H: 9 s
 
-N083 · A budget centre with one responsible person.
+N084 · A budget centre with one responsible person.
 
 > 1 C: "BUDGET CENTRE, 1 PERSON"
 
 ## Five questions, the way the paper asks them
 
-N084 · Ezhumalai knocks on the wood of the desk for luck, and we take five questions, the way the paper asks them. First. How is a budget usually expressed?
+N085 · Ezhumalai knocks on the wood of the desk for luck, and we take five questions, the way the paper asks them. First. How is a budget usually expressed?
 
 > 1 C: "1. BUDGET expressed in ?" · H: 8 s
 
-N085 · In money and in physical units.
+N086 · In money and in physical units.
 
 > 1 C: "MONEY + PHYSICAL UNITS"
 
-N086 · Second. What is a budget centre?
+N087 · Second. What is a budget centre?
 
 > 1 C: "2. BUDGET CENTRE = ?" · H: 9 s
 
-N087 · A section with its own budget and a responsible person.
+N088 · A section with its own budget and a responsible person.
 
 > 1 C: "SECTION, own BUDGET, RESPONSIBLE person"
 
-N088 · Third. Which budget is prepared according to the capacity of a unit?
+N089 · Third. Which budget is prepared according to the capacity of a unit?
 
 > 1 C: "3. by CAPACITY: which BUDGET?" · H: 7 s
 
-N089 · A flexible budget.
+N090 · A flexible budget.
 
 > 1 C: "FLEXIBLE"
 
-N090 · Fourth. The comparison of actual and budgeted performance. What is that called?
+N091 · Fourth. The comparison of actual and budgeted performance. What is that called?
 
 > 1 C: "4. ACTUAL ↔ BUDGETED: ?" · H: 7 s
 
-N091 · Budgetary control.
+N092 · Budgetary control.
 
 > 1 C: "BUDGETARY CONTROL"
 
-N092 · Fifth. Sales are sixty thousand at fifty per cent of capacity. How much at eighty per cent?
+N093 · Fifth. Sales are sixty thousand at fifty per cent of capacity. How much at eighty per cent?
 
 > 1 C: "5. SALES 60,000 at 50% → at 80%?" · H: 11 s
 
-N093 · Ninety-six thousand rupees.
+N094 · Ninety-six thousand rupees.
 
 > 1 C: "60,000 ÷ 50 × 80 = Rs 96,000"
 
 ## From memory
 
-N094 · The large sheet hangs before you.
+N095 · The large sheet hangs before you.
 
 > 1 M: BUDGET: WANT ↔ FORECAST: GUESS → CONTROL: compare, act → BUDGET CENTRE, MANUAL, CHART → FIXED: 1 level · FLEXIBLE: moves with OUTPUT, rent stays → + planning, clear duties · − estimates, March spending → ROLLING: 12 months ahead
 
-N095 · In what does a budget differ from a forecast?
+N096 · In what does a budget differ from a forecast?
 
 > 1 C: "BUDGET ↔ FORECAST: ?" · H: 12 s
 
-N096 · A budget is a target that somebody answers for. A forecast is only what will probably happen.
+N097 · A budget is a target that somebody answers for. A forecast is only what will probably happen.
 
 > 1 C: "TARGET ↔ PROBABLE EVENT"
 
-N097 · How do you make a flexible budget from three kinds of costs?
+N098 · How do you make a flexible budget from three kinds of costs?
 
 > 1 C: "FLEX: FIXED? VARIABLE? MIXED?" · H: 13 s
 
-N098 · Fixed stays, variable grows with the number, mixed is cut in two.
+N099 · Fixed stays, variable grows with the number, mixed is cut in two.
 
 > 1 C: "SAME · × UNITS · SPLIT"
 
-N099 · On Sankari's sheet everything looks good, for the whole year a fine profit. Then Marimuthu puts his finger on July.
+N100 · On Sankari's sheet everything looks good, for the whole year a fine profit. Then Marimuthu puts his finger on July.
 
 > 1 C: "YEAR: a PROFIT · but JULY?"
 
-N100 · In July we have to buy mangoes for the whole year, and the hotel pays in September. With what do we pay?
+N101 · In July we have to buy mangoes for the whole year, and the hotel pays in September. With what do we pay?
 
 > 1 C: "JULY: with WHAT do we PAY? → next: CASH BUDGET"

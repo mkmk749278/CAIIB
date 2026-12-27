@@ -48,6 +48,7 @@ Now let us look at three special kinds of leases. First is sale and leaseback: a
 The machine never moves. But now there is money in the account. || Machine stays, CASH comes in
 The second special type is a leveraged lease, used for very expensive assets like an aircraft or a ship. The lessor himself does not have enough money, so he borrows most of it. || LEVERAGED LEASE: the lessor BORROWS part of the price
 He puts in about twenty per cent, and a lender gives eighty. So there are three parties, lessor, lender and lessee. || About 20% lessor + 80% LENDER → THREE PARTIES
+If the user stops paying, the lender can take only the machine and the rent, not the rest of the owner's property. That is called non-recourse. And the depreciation on the whole machine belongs to the owner. || LENDER: NON-RECOURSE · LESSOR claims DEPRECIATION on the full cost
 And if the lessor and the lessee live in different countries, it is a cross-border lease. || CROSS-BORDER LEASE: two countries
 Our airlines use many aircraft like this, both by operating and by finance lease. || AIRLINES: operating AND finance leases
 The lessor borrows a part of the price from a bank. What kind of lease is this? || Lessor borrows part of the price: which lease? || 7

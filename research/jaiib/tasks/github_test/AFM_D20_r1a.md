@@ -176,6 +176,8 @@ Then the chart with the responsibilities, the committee and the officer, a clean
 
 And one must know what holds the whole firm back. With most it is the sales, with some a machine or a material.
 
+The paper calls this the principal budget factor.
+
 Finally the period. Mostly a year, cut into months or quarters.
 
 Or a rolling budget. When one quarter is over, a new one is added at the other end. So you always look a whole year ahead.

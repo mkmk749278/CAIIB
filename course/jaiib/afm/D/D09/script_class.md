@@ -208,232 +208,240 @@ N047 · You know many of its tools already, and the others come in the next clas
 
 > 1 C: "TOOLS: match 4"
 
-N048 · Budgetary control compares the plan with what really happened.
+N048 · Ratios, cash flow and fund flow, and the choice of investments belong to it too.
+
+> 1 C: "also: RATIO ANALYSIS · CASH and FUND FLOW · CAPITAL BUDGETING"
+
+N049 · Budgetary control compares the plan with what really happened.
 
 > 1 C: "BUDGETARY CONTROL: BUDGET ↔ ACTUAL"
 
-N049 · Standard costing compares the cost that a thing should have with the cost that it had.
+N050 · Standard costing compares the cost that a thing should have with the cost that it had.
 
 > 1 C: "STANDARD COSTING: STANDARD COST ↔ ACTUAL COST"
 
-N050 · Marginal costing asks how cost, volume and profit hang together.
+N051 · Marginal costing asks how cost, volume and profit hang together.
 
 > 1 C: "MARGINAL COSTING: COST, VOLUME, PROFIT"
 
-N051 · And responsibility accounting asks who is answerable for which number.
+N052 · And responsibility accounting asks who is answerable for which number.
 
 > 1 C: "RESPONSIBILITY ACCOUNTING: WHO answers for it"
 
-N052 · Then there is one tool from mathematics, and the paper asks for it again and again. Linear programming.
+N053 · Then there is one tool from mathematics, and the paper asks for it again and again. Linear programming.
 
 > 1 C: "LINEAR PROGRAMMING, LP"
 
-N053 · Sankari has only forty hours of the machine, and only eighty kilos of oil. Mango pickle needs much oil, lemon pickle needs much time. How many of each should she make?
+N054 · Sankari has only forty hours of the machine, and only eighty kilos of oil. Mango pickle needs much oil, lemon pickle needs much time. How many of each should she make?
 
 > 1 C: "40 HOURS, 80 KG OIL: how many MANGO, how many LEMON?"
 
-N054 · For that you use linear programming. It shares out things that are scarce, so that the profit is highest or the cost is lowest.
+N055 · For that you use linear programming. It shares out things that are scarce, so that the profit is highest or the cost is lowest.
 
 > 1 C: "LP: share SCARCE things → highest PROFIT or lowest COST"
 
-N055 · It is a mathematical tool, and with two products you can draw it on a graph, alongside other statistical tools like correlation and regression that management accounting uses.
+N056 · It is a mathematical tool, and with two products you can draw it on a graph, alongside other statistical tools like correlation and regression that management accounting uses.
 
 > 1 C: "MATHEMATICAL, GRAPHICAL technique"
 
-N056 · If only one thing is scarce, you do not need it. Then you take the product that earns most per kilo or per hour.
+N057 · It has four parts. What you decide, what you want to be as large or small as possible, the limits, and the rule that nothing can be less than zero.
+
+> 1 C: "DECISION VARIABLES · OBJECTIVE FUNCTION · CONSTRAINTS · NON-NEGATIVITY"
+
+N058 · If only one thing is scarce, you do not need it. Then you take the product that earns most per kilo or per hour.
 
 > 1 C: "only ONE scarce thing: rank by CONTRIBUTION per unit of it"
 
-N057 · Linear programming, a tool of what kind?
+N059 · Linear programming, a tool of what kind?
 
 > 1 C: "LP: which KIND of tool?" · H: 7 s
 
-N058 · A mathematical one.
+N060 · A mathematical one.
 
 > 1 C: "MATHEMATICAL"
 
-N059 · Comparing the budget with the real numbers, what is it called?
+N061 · Comparing the budget with the real numbers, what is it called?
 
 > 1 C: "BUDGET ↔ ACTUAL: ?" · H: 6 s
 
-N060 · Budgetary control.
+N062 · Budgetary control.
 
 > 1 C: "BUDGETARY CONTROL"
 
 ## Keeping the three apart
 
-N061 · Now the comparison, and with it nine past questions. Cost accounting against financial accounting.
+N063 · Now the comparison, and with it nine past questions. Cost accounting against financial accounting.
 
 > 1 C: "COST ↔ FINANCIAL ACCOUNTING"
 
-N062 · For whom? The one for managers inside, the other for people outside.
+N064 · For whom? The one for managers inside, the other for people outside.
 
 > 1 C: "INSIDE ↔ OUTSIDE"
 
-N063 · How often? The one all the time, the other every quarter and every year.
+N065 · How often? The one all the time, the other every quarter and every year.
 
 > 1 C: "CONTINUOUS ↔ PERIODIC"
 
-N064 · About what? The one about the single product, the other about the whole firm.
+N066 · About what? The one about the single product, the other about the whole firm.
 
 > 1 C: "PRODUCT ↔ WHOLE FIRM"
 
-N065 · And is it compulsory by law? Cost accounting mostly is not, while financial accounting always is.
+N067 · And is it compulsory by law? Cost accounting mostly is not, while financial accounting always is.
 
 > 1 C: "mostly VOLUNTARY ↔ COMPULSORY"
 
-N066 · So the two may even show different profits, for example because interest received is pure financial income and is not in the cost books at all. Then somebody must explain the difference, in a reconciliation.
+N068 · So the two may even show different profits, for example because interest received is pure financial income and is not in the cost books at all. Then somebody must explain the difference, in a reconciliation.
 
 > 1 C: "DIFFERENT PROFIT → RECONCILIATION"
 
-N067 · If the firm keeps only one set of books for both, there is nothing to explain. This is an integrated system.
+N069 · If the firm keeps only one set of books for both, there is nothing to explain. This is an integrated system.
 
 > 1 C: "INTEGRATED system: ONE set of books, no reconciliation"
 
-N068 · Now how does management accounting relate to cost accounting? Cost accounting delivers the numbers, and management accounting uses them across the whole business.
+N070 · Now how does management accounting relate to cost accounting? Cost accounting delivers the numbers, and management accounting uses them across the whole business.
 
 > 1 C: "COST ACCOUNTING feeds → MANAGEMENT ACCOUNTING, wider"
 
-N069 · Which one is wider, cost accounting or management accounting?
+N071 · Which one is wider, cost accounting or management accounting?
 
 > 1 C: "WIDER: COST or MANAGEMENT ACCOUNTING?" · H: 6 s
 
-N070 · Management accounting.
+N072 · Management accounting.
 
 > 1 C: "MANAGEMENT ACCOUNTING"
 
 ## The neighbour
 
-N071 · And in Arul's company there is one more office on the same floor. There sits the finance manager. He asks, where do we get the money, where do we put it, and how much do we give to the shareholders?
+N073 · And in Arul's company there is one more office on the same floor. There sits the finance manager. He asks, where do we get the money, where do we put it, and how much do we give to the shareholders?
 
 > 1 C: "FINANCIAL MANAGEMENT: RAISE funds · INVEST · DIVIDEND · WORKING CAPITAL"
 
-N072 · You know his goal from an earlier module, to make the owners richer over the long run. Not merely the profit of one year.
+N074 · You know his goal from an earlier module, to make the owners richer over the long run. Not merely the profit of one year.
 
 > 1 C: "GOAL: WEALTH maximisation, not PROFIT"
 
-N073 · He thinks in cash flows and in the cost of capital. The management accountant next door thinks in costs, budgets and performance.
+N075 · He thinks in cash flows and in the cost of capital. The management accountant next door thinks in costs, budgets and performance.
 
 > 1 C: "FINANCE: CASH FLOW, COST OF CAPITAL ↔ MANAGEMENT ACCOUNTING: COST, BUDGET, PERFORMANCE"
 
-N074 · But every morning they need each other. No plan for the money without a cash budget.
+N076 · But every morning they need each other. No plan for the money without a cash budget.
 
 > 1 C: "they OVERLAP: CASH BUDGET"
 
-N075 · Whether to take a loan or to sell new shares. Whose question is that?
+N077 · Whether to take a loan or to sell new shares. Whose question is that?
 
 > 1 C: "LOAN or SHARES: whose question?" · H: 7 s
 
-N076 · The finance manager's.
+N078 · The finance manager's.
 
 > 1 C: "FINANCIAL MANAGEMENT"
 
 ## Sangagiri, Walayar Bank
 
-N077 · Now let us test you in Sangagiri, below the old fort, where the lorries are repaired. At Walayar Bank, a maker of wooden furniture asks for a loan, and Vadivu and Barkath look at his papers.
+N079 · Now let us test you in Sangagiri, below the old fort, where the lorries are repaired. At Walayar Bank, a maker of wooden furniture asks for a loan, and Vadivu and Barkath look at his papers.
 
 > 1 C: "Walayar Bank, Sangagiri"
 
-N078 · He shows the audited balance sheet. From which accounting does it come?
+N080 · He shows the audited balance sheet. From which accounting does it come?
 
 > 1 C: "AUDITED BALANCE SHEET: from ?" · H: 7 s
 
-N079 · From financial accounting.
+N081 · From financial accounting.
 
 > 1 C: "FINANCIAL ACCOUNTING"
 
-N080 · Then a page with the cost of one chair, wood, wages, varnish. And this?
+N082 · Then a page with the cost of one chair, wood, wages, varnish. And this?
 
 > 1 C: "COST of ONE CHAIR: from ?" · H: 7 s
 
-N081 · Cost accounting.
+N083 · Cost accounting.
 
 > 1 C: "COST ACCOUNTING"
 
-N082 · And a plan for next year, with three possible prices and what each would bring. Which accounting is that?
+N084 · And a plan for next year, with three possible prices and what each would bring. Which accounting is that?
 
 > 1 C: "PLAN with 3 PRICES: from ?" · H: 8 s
 
-N083 · Management accounting.
+N085 · Management accounting.
 
 > 1 C: "MANAGEMENT ACCOUNTING"
 
-N084 · His rivals are cheaper. Vadivu wants him to use thinner wood. Barkath wants him to waste less and to talk to his supplier. Who advises better?
+N086 · His rivals are cheaper. Vadivu wants him to use thinner wood. Barkath wants him to waste less and to talk to his supplier. Who advises better?
 
 > 1 C: "THINNER WOOD or LESS WASTE?" · H: 9 s
 
-N085 · Barkath. The cost must fall, and the quality must stay.
+N087 · Barkath. The cost must fall, and the quality must stay.
 
 > 1 C: "cut WASTE, NEGOTIATE, keep QUALITY"
 
 ## Five questions, the way the paper asks them
 
-N086 · The furniture maker drinks his tea, and we take five questions, the way the paper asks them. First. What is the primary aim of cost accounting?
+N088 · The furniture maker drinks his tea, and we take five questions, the way the paper asks them. First. What is the primary aim of cost accounting?
 
 > 1 C: "1. COST ACCOUNTING: primary AIM?" · H: 7 s
 
-N087 · Finding out the cost.
+N089 · Finding out the cost.
 
 > 1 C: "ASCERTAINMENT of COST"
 
-N088 · Second. Which accounting is not bound by law or by standards?
+N090 · Second. Which accounting is not bound by law or by standards?
 
 > 1 C: "2. no LAW, no STANDARD: ?" · H: 7 s
 
-N089 · Management accounting.
+N091 · Management accounting.
 
 > 1 C: "MANAGEMENT ACCOUNTING"
 
-N090 · Third. Which institute belongs to the cost accountants?
+N092 · Third. Which institute belongs to the cost accountants?
 
 > 1 C: "3. COST ACCOUNTANTS: INSTITUTE?" · H: 7 s
 
-N091 · I-C-M-A-I.
+N093 · I-C-M-A-I.
 
 > 1 C: "ICMAI"
 
-N092 · Fourth. What does linear programming share out?
+N094 · Fourth. What does linear programming share out?
 
 > 1 C: "4. LP shares out: ?" · H: 7 s
 
-N093 · Scarce resources.
+N095 · Scarce resources.
 
 > 1 C: "SCARCE RESOURCES"
 
-N094 · Fifth. Which accounting uses correlation, regression and graphs?
+N096 · Fifth. Which accounting uses correlation, regression and graphs?
 
 > 1 C: "5. CORRELATION, REGRESSION: which?" · H: 7 s
 
-N095 · Management accounting.
+N097 · Management accounting.
 
 > 1 C: "MANAGEMENT ACCOUNTING"
 
 ## From memory
 
-N096 · Three books lie on Sankari's table.
+N098 · Three books lie on Sankari's table.
 
 > 1 M: FINANCIAL: past, outside, compulsory → COST: one unit, inside, section 148 → MANAGEMENT: future, decisions, no rules → TOOLS: BUDGET · STANDARD · MARGINAL · RESPONSIBILITY · LP → FINANCIAL MANAGEMENT: raise, invest, dividend
 
-N097 · Say each of the three in one short sentence. What does it do, and for whom?
+N099 · Say each of the three in one short sentence. What does it do, and for whom?
 
 > 1 C: "FINANCIAL = ? · COST = ? · MANAGEMENT = ?" · H: 16 s
 
-N098 · Financial looks back, for outsiders. Cost finds the cost of one unit, for the firm. Management helps to decide.
+N100 · Financial looks back, for outsiders. Cost finds the cost of one unit, for the firm. Management helps to decide.
 
 > 1 C: "BACK, OUTSIDE · UNIT, INSIDE · DECIDE"
 
-N099 · What is the difference between cost and costing?
+N101 · What is the difference between cost and costing?
 
 > 1 C: "COST ↔ COSTING?" · H: 9 s
 
-N100 · Cost is the money spent. Costing is the work of finding it out.
+N102 · Cost is the money spent. Costing is the work of finding it out.
 
 > 1 C: "MONEY ↔ TECHNIQUE"
 
-N101 · Now Sankari takes a jar, turns it round, and begins to count. The mangoes, the oil, the glass. And Esakkiammal's wages. But the lamp over the table? And the rent?
+N103 · Now Sankari takes a jar, turns it round, and begins to count. The mangoes, the oil, the glass. And Esakkiammal's wages. But the lamp over the table? And the rent?
 
 > 1 C: "the LAMP? the RENT?"
 
-N102 · Some of it you can see in the jar, and some of it you cannot.
+N104 · Some of it you can see in the jar, and some of it you cannot.
 
 > 1 C: "next: DIRECT and INDIRECT cost"

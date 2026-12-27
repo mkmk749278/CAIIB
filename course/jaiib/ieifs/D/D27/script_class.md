@@ -36,7 +36,7 @@ N006 · The words in the exam are degree of safety. They mean just this, repayme
 
 > 1 C: "DEGREE OF SAFETY = timely repayment"
 
-N007 · And now what it is not. It is no advice to buy.
+N007 · And now what it is not. It is not advice to buy.
 
 > 1 C: "NOT advice to buy, sell or hold"
 
@@ -52,7 +52,7 @@ N010 · What is rated? Bonds, debentures, commercial paper, certificates of depo
 
 > 1 C: "RATED: bonds · debentures · commercial paper · certificates of deposit · companies · cities · countries"
 
-N011 · Not rated is your savings account. Nor a loan from one company to another, the inter-corporate deposit.
+N011 · What is not rated? Your savings account, and a loan from one company to another, called an inter-corporate deposit.
 
 > 1 C: "NOT RATED: savings account · INTER-CORPORATE DEPOSIT"
 
@@ -228,7 +228,7 @@ N052 · For the company. Good letters mean lower interest, and buyers who have n
 
 > 1 C: "COMPANY: LOWER interest · more buyers · good name"
 
-N053 · And for banks, a good rating lowers the risk weight of the loan, so the bank has to keep less capital.
+N053 · And for banks, a good rating lowers the loan's risk weight, how risky it counts as, so the bank has to keep less capital aside.
 
 > 1 C: "BANK: rating decides the RISK WEIGHT → capital"
 
@@ -296,7 +296,7 @@ N068 · One crore.
 
 ## Five questions, the way the paper asks them
 
-N069 · The goods train is passing, so I speak up. First. In which year was CRISIL founded?
+N069 · The goods train is passing, so I will speak up. First. In which year was CRISIL founded?
 
 > 1 C: "1. CRISIL: year?" · H: 6 s
 
@@ -354,7 +354,7 @@ N082 · CRISIL from ICICI and UTI, ICRA from IFCI, CARE from IDBI.
 
 > 1 C: "ICICI, UTI · IFCI · IDBI"
 
-N083 · Mr Lakhera asks a very good thing. Double A plus is good, he understands. But is there something above it? And from which letter on should he keep away?
+N083 · Mr Lakhera asks a very good question. Double A plus is good, he understands, but is there something above it, and from which letter should he stay away?
 
 > 1 C: "What is above AA+? Where does it become dangerous?"
 

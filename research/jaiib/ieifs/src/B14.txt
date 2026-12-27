@@ -14,6 +14,7 @@ We follow this road from the Reserve Bank to the brothers. Then we look at the b
 ## From the repo rate to your loan
 How a rate change travels from the Reserve Bank into your pocket is called transmission. || TRANSMISSION: policy rate → bank rates → you
 Vikas has the new kind. His rate is measured by something outside the bank, so it is called the external benchmark lending rate, E-B-L-R. || EXTERNAL BENCHMARK LENDING RATE (EBLR)
+Since the first of October twenty nineteen, new floating loans to persons and small firms must be of this kind. || since 1 OCTOBER 2019: floating RETAIL and MSE loans
 Outside means, the bank cannot change it. It may be the repo rate, or the yield of treasury bills of three or six months. || BENCHMARK: REPO RATE · 3-month or 6-month TREASURY BILL yield · another FBIL rate
 New floating loans to people and to small firms must be of this kind. And the rate is adjusted at least every three months. || NEW floating RETAIL and MSME loans · reset at least every 3 MONTHS
 So Vikas feels the change soon, whether rates go up or down. || Fast, UP and DOWN

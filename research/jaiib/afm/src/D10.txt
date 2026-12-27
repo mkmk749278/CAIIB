@@ -91,7 +91,9 @@ Manufacturing costing. That does not exist. || MANUFACTURING COSTING
 ## Techniques are something else
 A method says how you find the cost. A technique says how you look at it. || METHOD: how to FIND · TECHNIQUE: how to LOOK at it
 You can put marginal costing, standard costing, absorption costing or budgets on top of any method. They come one by one in the next classes. || TECHNIQUES: MARGINAL · STANDARD · ABSORPTION · BUDGETARY CONTROL · UNIFORM
+And if many firms of one trade all calculate in the same way, so that they can compare, that is uniform costing. || UNIFORM COSTING: same principles in many firms
 One of them has been asked thirteen times, so here it is. Activity-based costing, A-B-C. || ACTIVITY-BASED COSTING, ABC
+The costs of each kind of work are first collected in one pot, the activity cost pool. || ACTIVITY COST POOL
 Sankari makes mango pickle in one large lot, and lemon pickle in ten small ones. For each lot the machine must be cleaned. Who causes the cleaning cost? || CLEANING: 1 LARGE lot MANGO, 10 SMALL lots LEMON: who CAUSES it?
 The lemon pickle, ten times out of eleven. But if you share the cost by the number of jars, the mango pays most of it. That is unfair, and it leads to wrong prices. || by JARS: MANGO pays: WRONG
 So this technique first asks what was done, cleaning, ordering, checking. And then it charges each product by how often it needed that. || COST by ACTIVITY actually USED

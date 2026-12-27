@@ -14,6 +14,7 @@ We ask first what cash is. Then we sort every payment into one of three buckets.
 ## What is cash?
 The notes in the box, of course, and the money in the current account. || CASH: in hand + DEMAND DEPOSITS with banks
 But companies also park money for a few weeks, in a treasury bill for example. It is as good as cash. A cash equivalent. || CASH EQUIVALENTS: short-term, highly liquid
+The report must say what is inside, so much cash, so much in such papers, and it must agree with the balance sheet. Under Ind A-S seven even a bank overdraft that can be called back any day may count here. || DISCLOSE the COMPONENTS, reconciled with the BALANCE SHEET · Ind AS 7: bank OVERDRAFT repayable on demand
 It must quickly turn into a known amount, and its value may hardly change. And it runs three months or less. || known AMOUNT · little RISK of change · 3 MONTHS or less
 Three months counted from when? From the day on which you bought it, not from the balance sheet. || counted from the date of ACQUISITION
 A treasury bill had ten months to run when the company bought it. On the day of the balance sheet only one month is left. Is it a cash equivalent now? || T-Bill bought with 10 months to run · 1 month left now: cash equivalent? || 9

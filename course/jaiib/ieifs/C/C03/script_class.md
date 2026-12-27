@@ -180,174 +180,178 @@ N041 · And he measured unemployment by four things. By time, by income, by will
 
 > 1 C: "UNEMPLOYMENT by TIME · INCOME · WILLINGNESS · PRODUCTIVITY"
 
-N042 · Which committee was about the boards of banks?
+N042 · By time means, whoever works less than twenty-eight hours a week is badly short of work. From twenty-eight to forty-eight hours, a little less so.
+
+> 1 C: "under 28 HOURS a week: intensely unemployed · 28 to 48: less so"
+
+N043 · Which committee was about the boards of banks?
 
 > 1 C: "Boards of banks: committee?" · H: 6 s
 
-N043 · The P J Nayak Committee.
+N044 · The P J Nayak Committee.
 
 > 1 C: "P J NAYAK"
 
-N044 · Who coined the phrase, Hindu rate of growth?
+N045 · Who coined the phrase, Hindu rate of growth?
 
 > 1 C: ""Hindu rate of growth": who?" · H: 6 s
 
-N045 · Raj Krishna.
+N046 · Raj Krishna.
 
 > 1 C: "RAJ KRISHNA"
 
 ## Fintech or techfin?
 
-N046 · The reform goes on, but now it comes from the mobile phone. Two words look like the same word turned round, and they are not the same.
+N047 · The reform goes on, but now it comes from the mobile phone. Two words look like the same word turned round, and they are not the same.
 
 > 1 C: "FINTECH ↔ TECHFIN"
 
-N047 · Fintech is a firm born for finance that uses technology, for example, a peer-to-peer lending app that connects lenders and borrowers directly.
+N048 · Fintech is a firm born for finance that uses technology, for example, a peer-to-peer lending app that connects lenders and borrowers directly.
 
 > 1 C: "FINTECH: starts with FINANCE · peer-to-peer lending"
 
-N048 · Techfin is a technology giant that already has crores of users, for messages or for searching. And one day it adds payments.
+N049 · Techfin is a technology giant that already has crores of users, for messages or for searching. And one day it adds payments.
 
 > 1 C: "TECHFIN: starts with TECHNOLOGY · then adds finance"
 
-N049 · So WhatsApp Pay is techfin. Google Pay too.
+N050 · So WhatsApp Pay is techfin. Google Pay too.
 
 > 1 C: "WHATSAPP PAY · GOOGLE PAY = TECHFIN"
 
-N050 · The test is one question. What was the firm before it touched money?
+N051 · The test is one question. What was the firm before it touched money?
 
 > 1 C: "TEST: what did it do FIRST?"
 
-N051 · And a neo bank? It lives only on a mobile phone. It has no branch, and in India it works together with a bank that has a licence.
+N052 · And a neo bank? It lives only on a mobile phone. It has no branch, and in India it works together with a bank that has a licence.
 
 > 1 C: "NEO BANK: fully digital, NO BRANCH · with a licensed bank"
 
-N052 · What is WhatsApp Pay, fintech or techfin?
+N053 · What is WhatsApp Pay, fintech or techfin?
 
 > 1 C: "WhatsApp Pay: fintech or techfin?" · H: 6 s
 
-N053 · Techfin.
+N054 · Techfin.
 
 > 1 C: "TECHFIN"
 
-N054 · What is a peer to peer lending app?
+N055 · What is a peer to peer lending app?
 
 > 1 C: "Peer-to-peer lending app: which?" · H: 6 s
 
-N055 · Fintech.
+N056 · Fintech.
 
 > 1 C: "FINTECH"
 
-N056 · Which kind of bank has no branch at all?
+N057 · Which kind of bank has no branch at all?
 
 > 1 C: "No branch at all: which bank?" · H: 6 s
 
-N057 · A neo bank.
+N058 · A neo bank.
 
 > 1 C: "NEO BANK"
 
 ## Jamshedpur, Subarnarekha Commercial Bank
 
-N058 · Now let us give marks to a bank ourselves. In Jamshedpur, Joba prepares for the inspector at Subarnarekha Commercial Bank, and Tapan has the list.
+N059 · Now let us give marks to a bank ourselves. In Jamshedpur, Joba prepares for the inspector at Subarnarekha Commercial Bank, and Tapan has the list.
 
 > 1 C: "Subarnarekha Commercial Bank, Jamshedpur"
 
-N059 · Its capital is fourteen per cent. That is good. Under which letter does it go?
+N060 · Its capital is fourteen per cent. That is good. Under which letter does it go?
 
 > 1 C: "Capital 14%: which letter?" · H: 6 s
 
-N060 · C.
+N061 · C.
 
 > 1 C: "C, CAPITAL ADEQUACY"
 
-N061 · A single clerk can release a payment without a second check. Which letter is weak?
+N062 · A single clerk can release a payment without a second check. Which letter is weak?
 
 > 1 C: "No second check: which letter?" · H: 8 s
 
-N062 · S, systems and controls.
+N063 · S, systems and controls.
 
 > 1 C: "S, SYSTEMS AND CONTROLS"
 
-N063 · On Friday the bank could hardly pay its depositors. Which letter?
+N064 · On Friday the bank could hardly pay its depositors. Which letter?
 
 > 1 C: "Hardly able to pay depositors: which letter?" · H: 6 s
 
-N064 · L.
+N065 · L.
 
 > 1 C: "L, LIQUIDITY"
 
-N065 · A borrower has paid nothing since the first of August. On the fifteenth of November, is his loan bad?
+N066 · A borrower has paid nothing since the first of August. On the fifteenth of November, is his loan bad?
 
 > 1 C: "Nothing paid from 1 August to 15 November: bad loan?" · H: 12 s
 
-N066 · Yes, that is more than ninety days.
+N067 · Yes, that is more than ninety days.
 
 > 1 C: "106 days → YES"
 
 ## Five questions, the way the paper asks them
 
-N067 · The bell will ring in a minute. First. In which year was RTGS introduced?
+N068 · The bell will ring in a minute. First. In which year was RTGS introduced?
 
 > 1 C: "1. RTGS: year?" · H: 6 s
 
-N068 · Two thousand four.
+N069 · Two thousand four.
 
 > 1 C: "2004"
 
-N069 · Second. What was the subject of the Andhyarujina Committee?
+N070 · Second. What was the subject of the Andhyarujina Committee?
 
 > 1 C: "2. Andhyarujina: subject?" · H: 8 s
 
-N070 · The legal side of securitisation and of taking security.
+N071 · The legal side of securitisation and of taking security.
 
 > 1 C: "SECURITISATION law → SARFAESI"
 
-N071 · Third. In CAMELS in India, what is S?
+N072 · Third. In CAMELS in India, what is S?
 
 > 1 C: "3. S in CAMELS, India?" · H: 6 s
 
-N072 · Systems and controls.
+N073 · Systems and controls.
 
 > 1 C: "SYSTEMS AND CONTROLS"
 
-N073 · Fourth. What did Nayak want for the government's stake in public banks?
+N074 · Fourth. What did Nayak want for the government's stake in public banks?
 
 > 1 C: "4. Nayak: government's part?" · H: 7 s
 
-N074 · Less than fifty per cent.
+N075 · Less than fifty per cent.
 
 > 1 C: "BELOW 50%"
 
-N075 · Fifth. Which one is techfin, a small insurance app or a search engine that offers payments?
+N076 · Fifth. Which one is techfin, a small insurance app or a search engine that offers payments?
 
 > 1 C: "5. TECHFIN: insurance app, or search engine with payments?" · H: 8 s
 
-N076 · The search engine.
+N077 · The search engine.
 
 > 1 C: "SEARCH ENGINE"
 
 ## From memory
 
-N077 · Close the report and give it back to Golu. What are the six letters?
+N078 · Close the report and give it back to Golu. What are the six letters?
 
 > 1 M: CAMELS (Padmanabhan 1995): capital, asset quality, management, earnings, liquidity, systems → 1992 norms → 1993 tribunals → 2000 CIBIL → 2002 SARFAESI → 2004 90 days, RTGS → 2005 NEFT → 2014 NAYAK → FINTECH ↔ TECHFIN · NEO BANK · H: 14 s
 
-N078 · Capital, asset quality, management, earnings, liquidity, systems and controls.
+N079 · Capital, asset quality, management, earnings, liquidity, systems and controls.
 
 > 1 C: "C A M E L S"
 
-N079 · And what happened in two thousand four?
+N080 · And what happened in two thousand four?
 
 > 1 C: "2004: which two things?" · H: 8 s
 
-N080 · Ninety days for bad loans, and RTGS.
+N081 · Ninety days for bad loans, and RTGS.
 
 > 1 C: "90 DAYS · RTGS"
 
-N081 · Deshraj asks something quite different. All these reforms, he says, but which was the very first bank in India?
+N082 · Deshraj asks something quite different. All these reforms, he says, but which was the very first bank in India?
 
 > 1 C: "The FIRST bank in India?"
 
-N082 · And which banks did the government take, in which year, and why? The watchman is jingling his keys, let us go.
+N083 · And which banks did the government take, in which year, and why? The watchman is jingling his keys, let us go.
 
 > 1 C: "Nationalisation: which banks, when, why?"

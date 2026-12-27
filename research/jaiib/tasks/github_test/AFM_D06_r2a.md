@@ -76,6 +76,8 @@ Must everybody send it through the internet? Nearly everybody. Only people of ei
 
 And there is a group that need not file at all. Seventy-five or older, only a pension and interest, and both in the same bank.
 
+They must also live in India, so be resident.
+
 Then the bank calculates the tax, deducts it, and it is done. The old papers call it one hundred and ninety-four P.
 
 If the interest comes from a second bank, the relief is gone.

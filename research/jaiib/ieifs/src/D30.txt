@@ -30,7 +30,7 @@ In our feast there are three roles. The first is the one who had the idea and br
 The fund itself is a trust, under the Indian Trusts Act. And who holds the money for the people? The trustees. || THE FUND = a TRUST (Indian Trusts Act, 1882) · 2. TRUSTEES: hold the assets for the unit holders
 The third is the cook, the asset management company, A-M-C. She buys, decides, and calculates the value of a unit every evening. || 3. ASSET MANAGEMENT COMPANY (AMC): invests, calculates the value
 The trustees choose the cook, and they look over her shoulder all the time. || Trustees APPOINT and SUPERVISE the AMC
-And there are two helpers. The papers do not lie with the cook, but with the custodian. || CUSTODIAN: keeps the securities safe
+And there are two helpers. The actual securities, the shares and bonds, do not stay with the cook, they stay with the custodian. || CUSTODIAN: keeps the securities safe
 And somebody writes down who has how many units. This is the registrar and transfer agent. CAMS and KFintech are such firms. || REGISTRAR AND TRANSFER AGENT: records of unit holders (CAMS, KFintech)
 Who holds the assets for the investors? || Holds the assets for investors? || 6
 The trustees. || TRUSTEES
@@ -45,7 +45,7 @@ Now let us see how mutual funds grew in India. In nineteen sixty-three, Parliame
 For twenty-three years it was alone in the country. || PHASE 1, 1964 to 1987: only UTI
 In eighty-seven the public sector banks came in, State Bank first. || PHASE 2, from 1987: PUBLIC SECTOR banks · SBI MUTUAL FUND
 In ninety-three the private ones, first Kothari Pioneer. And SEBI wrote its first rules. || PHASE 3, from 1993: PRIVATE funds · KOTHARI PIONEER · SEBI rules
-In two thousand three UTI was cut in two. || PHASE 4, from 2003: UTI split in two
+In two thousand three, UTI was split into two separate parts. || PHASE 4, from 2003: UTI split in two
 And since April twenty twenty-six there is a completely new set of rules. The old ones of ninety-six are gone. || SEBI (MUTUAL FUNDS) REGULATIONS, 2026: from 1 APRIL 2026 (old: 1996)
 Who started the first mutual fund in India? || First mutual fund in India: by whom? || 6
 The Unit Trust of India. || UTI
@@ -58,7 +58,7 @@ It is the club of the asset management companies. It wants the whole trade to gr
 So, who regulates? SEBI. Who fosters and develops? AMFI. || REGULATES → SEBI · DEVELOPS → AMFI
 Whoever wants to sell mutual funds must hold an AMFI Registration Number, called an A-R-N. || SELLERS need an AMFI REGISTRATION NUMBER (ARN)
 Two more things protect Asif. If he wants his money back, he must have it within three working days. || MONEY BACK: within 3 WORKING DAYS
-And if the fund changes its whole nature, he may leave within thirty days. || FUND CHANGES its basic nature: 30 DAYS to leave free
+And if the fund changes its basic nature or rules, he is given thirty days to exit. || FUND CHANGES its basic nature: 30 DAYS to leave free
 Who regulates mutual funds? || Regulator? || 6
 SEBI. || SEBI
 Who was founded to develop the mutual fund industry? || Founded to DEVELOP the industry? || 6
@@ -69,7 +69,7 @@ Within three working days. || 3 WORKING DAYS
 Our bank sells funds too, and there are three things it may not do. It may not promise a return. || BANK as a seller: NO promise of a return
 It may not buy units back from one customer and give them to another. And it must say clearly that it is not liable for a loss. || NOT buy back units · must say: the bank is NOT liable
 If a bank wants to run its own mutual fund, it cannot do so inside a bank department; it must set up a separate subsidiary or a joint venture. || OWN fund: only through a SUBSIDIARY or JOINT VENTURE
-And what does it bring the country? Small savings go into companies. Funds buy when foreigners sell. And they vote at the meetings of the companies. || FOR THE COUNTRY: savings → companies · steadier market · better governance
+And how do mutual funds help the country? They channel small savings into companies, buy in the market when foreign investors sell, and vote at company meetings. || FOR THE COUNTRY: savings → companies · steadier market · better governance
 May a bank promise a customer eight per cent on a fund? || Bank promises 8% on a fund: allowed? || 6
 No. || NO
 May a bank run a mutual fund in its own department? || Mutual fund with risk in the bank itself? || 7
@@ -82,7 +82,7 @@ He says, last year my neighbour got twelve per cent, so I will get it too. True?
 No, nothing is guaranteed. || NOT GUARANTEED
 A boy at the bus stand wants to sell him a fund. What must the boy have? || A seller needs? || 7
 A registration number from AMFI. || ARN
-On Monday he asks for his money back. There is no holiday. When is it there at the latest? || Asks on Monday: money at the latest? || 9
+On Monday he asks for his money back, and there is no holiday that week. By which day must the money reach him at the latest? || Asks on Monday: money at the latest? || 9
 On Thursday. || 3 working days → THURSDAY
 ## Five questions, the way the paper asks them
 The pumpkin is in the pot, so wash your hands and listen. First. Under which act is a mutual fund a trust? || 1. Trust under which act? || 7

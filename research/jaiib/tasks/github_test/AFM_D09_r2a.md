@@ -130,6 +130,8 @@ The reporting to the shareholders.
 
 You know many of its tools already, and the others come in the next classes. Four you must be able to match.
 
+Ratios, cash flow and fund flow, and the choice of investments belong to it too.
+
 Budgetary control compares the plan with what really happened.
 
 Standard costing compares the cost that a thing should have with the cost that it had.
@@ -145,6 +147,8 @@ Sankari has only forty hours of the machine, and only eighty kilos of oil. Mango
 For that you use linear programming. It shares out things that are scarce, so that the profit is highest or the cost is lowest.
 
 It is a mathematical tool, and with two products you can draw it on a graph, alongside other statistical tools like correlation and regression that management accounting uses.
+
+It has four parts. What you decide, what you want to be as large or small as possible, the limits, and the rule that nothing can be less than zero.
 
 If only one thing is scarce, you do not need it. Then you take the product that earns most per kilo or per hour.
 

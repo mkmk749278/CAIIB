@@ -66,7 +66,7 @@ N013 · The close-ended one.
 
 ## The first tray, shares
 
-N014 · Now let us go along the five trays. Tray one is equity funds, all companies on the exchange are put in one long row, the largest first.
+N014 · Now let us go along the five trays. Tray one is equity funds. Think of all companies on the stock exchange lined up in one long row, largest by market value first.
 
 > 1 C: "Companies in a row by MARKET VALUE"
 
@@ -136,7 +136,7 @@ N030 · Tray two is debt funds, which invest in bonds. SEBI lists sixteen kinds,
 
 > 1 C: "DEBT FUNDS: 16 kinds"
 
-N031 · A liquid fund takes only paper that runs out within ninety-one days. For money that you need next month.
+N031 · A liquid fund buys only short-term debt papers that mature within ninety-one days, ideal for money you need next month.
 
 > 1 C: "LIQUID FUND: papers up to 91 DAYS"
 
@@ -152,7 +152,7 @@ N034 · And one rule for all debt funds: not more than twenty per cent of the mo
 
 > 1 C: "ONE SECTOR: at most 20% of the fund"
 
-N035 · How are they taxed? The gain is added to your income, and you pay your normal rate. The old rule with twenty per cent and indexation is gone for what you buy since April twenty twenty-three.
+N035 · How are they taxed? The gain is added to your income, and you pay your normal rate. The old rule of twenty per cent tax with inflation indexation is gone for units bought from April twenty twenty-three onwards.
 
 > 1 C: "TAX on debt funds: YOUR SLAB RATE (old: 20% with indexation, bought before April 2023)"
 
@@ -256,7 +256,7 @@ N059 · After that an open-ended fund opens for daily business, within five work
 
 > 1 C: "Open-ended: daily business within 5 working days of allotment"
 
-N060 · There are papers with it. The scheme information document, and a short one, the key information memorandum.
+N060 · Two key documents come with every new fund offer: the detailed scheme information document, and a shorter summary called the key information memorandum.
 
 > 1 C: "SCHEME INFORMATION DOCUMENT · KEY INFORMATION MEMORANDUM"
 
@@ -302,7 +302,7 @@ N070 · No.
 
 ## Mandya, Shimsha Commercial Bank
 
-N071 · Now let us test the trays with four customers. In Mandya, Nagaveni at Shimsha Commercial Bank gives each of them a word, and Irshad finds the fund.
+N071 · Now let us test the trays with four customers. In Mandya, Nagaveni at Shimsha Commercial Bank reads out each customer's need, and Irshad picks the right fund.
 
 > 1 C: "Shimsha Commercial Bank, Mandya"
 

@@ -198,198 +198,218 @@ N044 · All of them vertical. A balance sheet with a left and a right side is no
 
 > 1 C: "always VERTICAL · T-form ✗"
 
-N045 · At the bottom of the profit and loss there is one part more in Ind A-S. Gains that nobody has cashed yet, for example land that was valued higher. Other comprehensive income.
+N045 · And all assets fall under two heads only, non-current and current.
+
+> 1 C: "ASSETS: NON-CURRENT + CURRENT"
+
+N046 · At the bottom of the profit and loss there is one part more in Ind A-S. Gains that nobody has cashed yet, for example land that was valued higher. Other comprehensive income.
 
 > 1 C: "P&L + OTHER COMPREHENSIVE INCOME (OCI)"
 
-N046 · It goes into the owners' money, but it does not count for the earnings per share.
+N047 · It goes into the owners' money, but it does not count for the earnings per share.
 
 > 1 C: "OCI → OTHER EQUITY · not in EPS"
 
-N047 · And do you remember aunt Valliammai's preference share? It has to be paid back one day. For Ind A-S that is a debt, not equity.
+N048 · And do you remember aunt Valliammai's preference share? It has to be paid back one day. For Ind A-S that is a debt, not equity.
 
 > 1 C: "REDEEMABLE PREFERENCE SHARES in Ind AS = a LIABILITY"
 
-N048 · So the dividend on it stands with the interest, as a finance cost. What happens to the debt to equity ratio?
+N049 · So the dividend on it stands with the interest, as a finance cost. What happens to the debt to equity ratio?
 
 > 1 C: "their dividend = FINANCE COST · DEBT-EQUITY ratio: up or down?" · H: 7 s
 
-N049 · It goes up.
+N050 · It goes up.
 
 > 1 C: "UP"
 
-N050 · In a Division two balance sheet, what comes first?
+N051 · In a Division two balance sheet, what comes first?
 
 > 1 C: "DIVISION II: what comes FIRST?" · H: 6 s
 
-N051 · Assets.
+N052 · Assets.
 
 > 1 C: "ASSETS"
 
 ## The numbers with a story
 
-N052 · Before the case, let us walk through the Ind A-S numbers that the paper asks in this chapter. Most of them you have met. Ind A-S one is the presentation itself.
+N053 · Before the case, let us walk through the Ind A-S numbers that the paper asks in this chapter. Most of them you have met. Ind A-S one is the presentation itself.
 
 > 1 C: "Ind AS 1: PRESENTATION OF FINANCIAL STATEMENTS"
 
-N053 · It names the full set, and it allows no extraordinary items. It gives no fixed form, that comes from the schedule.
+N054 · It names the full set, and it allows no extraordinary items. It gives no fixed form, that comes from the schedule.
 
 > 1 C: "Ind AS 1: complete set · NO extraordinary items · no rigid FORMAT"
 
-N054 · And if a company changes its policy backwards, it must show a third balance sheet, that of the beginning.
+N055 · And if a company changes its policy backwards, it must show a third balance sheet, that of the beginning.
 
 > 1 C: "policy changed RETROSPECTIVELY → + OPENING balance sheet"
 
-N055 · One hundred and ten is the family again, consolidation. The test is control, and control has three parts.
+N056 · One hundred and ten is the family again, consolidation. The test is control, and control has three parts.
 
 > 1 C: "Ind AS 110: CONSOLIDATED STATEMENTS: CONTROL = 3 parts"
 
-N056 · You have power over the other firm. Your gain depends on how it does. And you can use the power to change that gain.
+N057 · You have power over the other firm. Your gain depends on how it does. And you can use the power to change that gain.
 
 > 1 C: "1. POWER 2. VARIABLE RETURNS 3. the ability to USE the power"
 
-N057 · One hundred and three is buying a business. Only one method is left, the acquisition method, and goodwill is not written off year by year. It is tested.
+N058 · The old A-S twenty-one was simpler. More than half of the votes, or control of the board.
+
+> 1 C: "AS 21: over 50% of VOTES, or control of the BOARD"
+
+N059 · One hundred and three is buying a business. Only one method is left, the acquisition method, and goodwill is not written off year by year. It is tested.
 
 > 1 C: "Ind AS 103: BUSINESS COMBINATIONS: ACQUISITION method · goodwill: yearly IMPAIRMENT test"
 
-N058 · In the old A-S fourteen there were two, pooling of interests and purchase, and goodwill was written off within five years.
+N060 · In the old A-S fourteen there were two, pooling of interests and purchase, and goodwill was written off within five years.
 
 > 1 C: "AS 14: POOLING OF INTERESTS or PURCHASE · goodwill amortised ≤ 5 years"
 
-N059 · Sixteen is property, plant and equipment, like the new A-S ten. A plane is written off in parts, the engine separately, the seats separately.
+N061 · Sixteen is property, plant and equipment, like the new A-S ten. A plane is written off in parts, the engine separately, the seats separately.
 
 > 1 C: "Ind AS 16 (≈ AS 10): COMPONENT accounting · COST or REVALUATION model"
 
-N060 · And every year the company looks again at useful life and method.
+N062 · And every year the company looks again at useful life and method.
 
 > 1 C: "useful life, residual value, method: REVIEWED every year"
 
-N061 · Forty is investment property, a house held for rent. In India it is kept only at cost, and the fair value is disclosed in the notes.
+N063 · Forty is investment property, a house held for rent. In India it is kept only at cost, and the fair value is disclosed in the notes.
 
 > 1 C: "Ind AS 40: INVESTMENT PROPERTY: COST model only, fair value in notes"
 
-N062 · One hundred and thirteen says what fair value is. The price that you would get if you sold it, today, in the market.
+N064 · One hundred and thirteen says what fair value is. The price that you would get if you sold it, today, in the market.
 
 > 1 C: "Ind AS 113: FAIR VALUE = EXIT price between market participants"
 
-N063 · Seven has the cash flow. Twenty-nine is for countries where prices run wild, hyperinflation.
+N065 · The costs of selling are not taken off. And there are three levels. A price from the market, a price drawn from similar things, and, if nothing else is there, the company's own estimate.
+
+> 1 C: "TRANSACTION COSTS not deducted · LEVEL 1: market price · LEVEL 2: observable inputs · LEVEL 3: own estimate"
+
+N066 · It is used for things and for papers alike, whenever another standard asks for fair value.
+
+> 1 C: "FINANCIAL and NON-FINANCIAL items"
+
+N067 · And its neighbour one hundred and seven wants to know about the papers. How important are loans and shares for this company, and what can go wrong with them? The borrower, the cash, the market.
+
+> 1 C: "Ind AS 107: FINANCIAL INSTRUMENTS: DISCLOSURES: significance + CREDIT, LIQUIDITY, MARKET RISK"
+
+N068 · Seven has the cash flow. Twenty-nine is for countries where prices run wild, hyperinflation.
 
 > 1 C: "Ind AS 7: CASH FLOWS · Ind AS 29: HYPERINFLATIONARY ECONOMIES"
 
-N064 · One hundred and three, one hundred and ten, one hundred and thirteen. Which one is about control?
+N069 · One hundred and three, one hundred and ten, one hundred and thirteen. Which one is about control?
 
 > 1 C: "Ind AS 103 · 110 · 113: CONTROL?" · H: 8 s
 
-N065 · One hundred and ten.
+N070 · One hundred and ten.
 
 > 1 C: "Ind AS 110"
 
 ## Omalur, Sarabanga Bank
 
-N066 · Now let us test you with a company that weaves carpets. At Sarabanga Bank in Omalur, Devika holds its report, and Salim asks.
+N071 · Now let us test you with a company that weaves carpets. At Sarabanga Bank in Omalur, Devika holds its report, and Salim asks.
 
 > 1 C: "Sarabanga Bank, Omalur"
 
-N067 · Its year ended on the thirty-first of March. Today is the tenth of October, and there was no annual general meeting yet. Is that in order?
+N072 · Its year ended on the thirty-first of March. Today is the tenth of October, and there was no annual general meeting yet. Is that in order?
 
 > 1 C: "year end 31 March · 10 October, no AGM: in order?" · H: 8 s
 
-N068 · No. It had to be held by the end of September.
+N073 · No. It had to be held by the end of September.
 
 > 1 C: "NO: by 30 SEPTEMBER"
 
-N069 · It holds seventy per cent of a dye factory, but the report shows only one set of accounts. What is missing?
+N074 · It holds seventy per cent of a dye factory, but the report shows only one set of accounts. What is missing?
 
 > 1 C: "holds 70% of another company, ONE set of accounts: missing?" · H: 8 s
 
-N070 · The consolidated financial statements.
+N075 · The consolidated financial statements.
 
 > 1 C: "CONSOLIDATED STATEMENTS"
 
-N071 · Its stock was not valued by the accounting standard. In the notes you read, we deviated, because the software was new. Which sentence is still missing?
+N076 · Its stock was not valued by the accounting standard. In the notes you read, we deviated, because the software was new. Which sentence is still missing?
 
 > 1 C: "note: deviation + reason: what is missing?" · H: 8 s
 
-N072 · The financial effect.
+N077 · The financial effect.
 
 > 1 C: "FINANCIAL EFFECT"
 
-N073 · Its income is thirty crore, and it writes in lakhs. Allowed?
+N078 · Its income is thirty crore, and it writes in lakhs. Allowed?
 
 > 1 C: "income 30 crore, figures in LAKHS: allowed?" · H: 6 s
 
-N074 · Yes.
+N079 · Yes.
 
 > 1 C: "YES"
 
 ## Five questions, the way the paper asks them
 
-N075 · Arul answers with you, let us see who is faster. First. In which form does a company show its balance sheet?
+N080 · Arul answers with you, let us see who is faster. First. In which form does a company show its balance sheet?
 
 > 1 C: "1. FORM of a company balance sheet?" · H: 6 s
 
-N076 · In vertical form.
+N081 · In vertical form.
 
 > 1 C: "VERTICAL"
 
-N077 · Second. Which sheet is for the managers only, cash flow or funds flow?
+N082 · Second. Which sheet is for the managers only, cash flow or funds flow?
 
 > 1 C: "2. NOT in the financial statements: cash flow or funds flow?" · H: 6 s
 
-N078 · Funds flow.
+N083 · Funds flow.
 
 > 1 C: "FUNDS FLOW"
 
-N079 · Third. Below one hundred crore, a company may round off to which units?
+N084 · Third. Below one hundred crore, a company may round off to which units?
 
 > 1 C: "3. Total income below 100 crore: ROUND OFF to?" · H: 8 s
 
-N080 · Hundreds, thousands, lakhs or millions.
+N085 · Hundreds, thousands, lakhs or millions.
 
 > 1 C: "HUNDREDS · THOUSANDS · LAKHS · MILLIONS"
 
-N081 · Fourth. Which division of the schedule is for Ind A-S companies that are not finance companies?
+N086 · Fourth. Which division of the schedule is for Ind A-S companies that are not finance companies?
 
 > 1 C: "4. Ind AS company, not an NBFC: which DIVISION?" · H: 6 s
 
-N082 · Division two.
+N087 · Division two.
 
 > 1 C: "DIVISION II"
 
-N083 · Fifth. Under Ind A-S, a redeemable preference share is what?
+N088 · Fifth. Under Ind A-S, a redeemable preference share is what?
 
 > 1 C: "5. REDEEMABLE PREFERENCE SHARE under Ind AS?" · H: 7 s
 
-N084 · A financial liability.
+N089 · A financial liability.
 
 > 1 C: "FINANCIAL LIABILITY"
 
 ## From memory
 
-N085 · Close the report, and go through its pages in your head.
+N090 · Close the report, and go through its pages in your head.
 
 > 1 M: BOARD prepares, AGM in 6 months, signatures, auditor → SET: balance sheet, P&L, cash flow, changes in equity, notes; not cost sheet, not funds flow → UNITS: 100 crore total income → 129(5): deviation, reasons, effect → 129(3): consolidated → DIVISION I / II / III → Ind AS 1, 16, 40, 103, 110, 113
 
-N086 · Which five parts does the set have?
+N091 · Which five parts does the set have?
 
 > 1 C: "The five parts of the SET?" · H: 12 s
 
-N087 · Balance sheet, profit and loss, cash flow, changes in equity, and the notes.
+N092 · Balance sheet, profit and loss, cash flow, changes in equity, and the notes.
 
 > 1 C: "BALANCE SHEET · P&L · CASH FLOW · CHANGES IN EQUITY · NOTES"
 
-N088 · And the three sentences after a broken rule?
+N093 · And the three sentences after a broken rule?
 
 > 1 C: "Three disclosures?" · H: 8 s
 
-N089 · Deviation, reasons, financial effect.
+N094 · Deviation, reasons, financial effect.
 
 > 1 C: "DEVIATION · REASONS · FINANCIAL EFFECT"
 
-N090 · Hello, says Arul, are you still there? Look at page ninety. The ready-mix company made a profit of four crore, and still it had to borrow for the wages.
+N095 · Hello, says Arul, are you still there? Look at page ninety. The ready-mix company made a profit of four crore, and still it had to borrow for the wages.
 
 > 1 C: "profit 4 crore, and no money for WAGES"
 
-N091 · Thenmozhi thinks of Sankari in the spring. She had the same thing, on one page of a school notebook. Where did the money go?
+N096 · Thenmozhi thinks of Sankari in the spring. She had the same thing, on one page of a school notebook. Where did the money go?
 
 > 1 C: "profit, but no CASH: where did it go?"

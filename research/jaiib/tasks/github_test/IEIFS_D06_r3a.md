@@ -68,6 +68,8 @@ A bank needs more. A net owned fund of a thousand crore, a capital ratio of nine
 
 The final approval comes from a department with a long name, the Internal Debt Management Department of the Reserve Bank.
 
+But a bank first asks the department of regulation, whether it may do this business at all.
+
 What may such a dealer not do? Take deposits from the public.
 
 You remember how much it may borrow in call money, two hundred and twenty-five per cent of its net owned fund.

@@ -24,6 +24,7 @@ Its capital must be at least fifteen per cent of its risk-weighted assets, that 
 And at least half of all that it invests must be in government bonds, on every single day. || At least 50% of investments in GOVERNMENT SECURITIES, at any time
 A bank needs more. A net owned fund of a thousand crore, a capital ratio of nine per cent, net bad loans under three per cent, and three years of profit. || BANK: net owned fund Rs 1,000 CRORE · CRAR 9% · net NPA under 3% · profit for 3 YEARS
 The final approval comes from a department with a long name, the Internal Debt Management Department of the Reserve Bank. || Final permission: INTERNAL DEBT MANAGEMENT DEPARTMENT (IDMD), RBI
+But a bank first asks the department of regulation, whether it may do this business at all. || BANK: first the DEPARTMENT OF REGULATION, then IDMD
 What may such a dealer not do? Take deposits from the public. || NOT allowed: PUBLIC DEPOSITS
 You remember how much it may borrow in call money, two hundred and twenty-five per cent of its net owned fund. || Call and notice money: up to 225% of net owned fund
 Since which year do we have primary dealers? || Primary dealers since? || 6

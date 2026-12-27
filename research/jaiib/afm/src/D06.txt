@@ -29,6 +29,7 @@ The source of income. || SOURCE of INCOME
 ## On paper, or not at all
 Must everybody send it through the internet? Nearly everybody. Only people of eighty and above may still write on paper, with form one or form four. || PAPER RETURN: only AGE 80+, ITR-1 or ITR-4
 And there is a group that need not file at all. Seventy-five or older, only a pension and interest, and both in the same bank. || NO RETURN: AGE 75+, only PENSION + INTEREST, in the SAME BANK
+They must also live in India, so be resident. || RESIDENT senior citizens only
 Then the bank calculates the tax, deducts it, and it is done. The old papers call it one hundred and ninety-four P. || the BANK deducts the tax (old: 194P)
 If the interest comes from a second bank, the relief is gone. || two BANKS: must FILE
 A man of seventy-eight has his pension in one bank and his deposits in another. Must he file? || AGE 78, PENSION bank A, FD bank B: FILE? || 9
