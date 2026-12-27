@@ -18,7 +18,7 @@ N002 · I asked you what happens at her cart when everybody has more notes in th
 
 > 1 C: "More money, the same fruit → the price rises"
 
-N003 · But if only mangoes get dearer, this is no inflation yet. Next month it may be over. We speak of it when nearly everything becomes dearer, and stays on the way up.
+N003 · But if only mangoes get costlier, that is not inflation yet. Next month it may be over. We call it inflation when nearly everything becomes costlier, and keeps going up.
 
 > 1 C: "INFLATION: a SUSTAINED rise in the GENERAL price level"
 
@@ -40,7 +40,7 @@ N007 · Now the bag costs ten rupees more from a price of a hundred and twenty-f
 
 > 1 C: "From 125 to 135: inflation?" · H: 14 s
 
-N008 · Ten by one hundred and twenty-five is nought point nought eight. Eight per cent as well.
+N008 · Ten divided by one hundred and twenty-five is zero point zero eight. Eight per cent as well.
 
 > 1 C: "10 ÷ 125 = 8%"
 
@@ -48,7 +48,7 @@ N009 · And there is a second sum. Kashibai needs twenty thousand rupees a month
 
 > 1 C: "Rs 20,000 today, prices +5% a year: after 2 years?"
 
-N010 · Go one year at a time. Twenty thousand times one point nought five is twenty-one thousand. And again times one point nought five, twenty-two thousand and fifty.
+N010 · Go one year at a time. Twenty thousand times one point zero five is twenty-one thousand. And again times one point zero five is twenty-two thousand and fifty.
 
 > 1 C: "20,000 × 1.05 = 21,000 · × 1.05 = Rs 22,050"
 
@@ -202,7 +202,7 @@ N046 · And there is a third cause that has grown into the country itself. Too f
 
 > 1 C: "STRUCTURAL: poor storage, slow transport, fixed prices"
 
-N047 · It also belongs here that people get used to it. The worker expects dearer bread, and asks for higher wages. The baker pays higher wages, and makes the bread dearer. They go round and round.
+N047 · Related to this is what happens when people start expecting inflation. The worker expects costlier bread, and asks for higher wages. The baker pays higher wages, and makes the bread costlier. They go round and round.
 
 > 1 C: "WAGE-PRICE SPIRAL: people expect inflation, and so it comes"
 
@@ -232,7 +232,7 @@ N053 · The government can help by spending less, or by taking more tax.
 
 > 1 C: "... and less government spending"
 
-N054 · But against dear diesel, a higher interest rate is a poor medicine. It does not make a single litre more. There it helps to lower the tax on fuel, to import, or to open the stores.
+N054 · But against costly diesel, a higher interest rate is poor medicine. It does not produce a single extra litre. There it helps to lower the tax on fuel, import more, or release buffer stocks.
 
 > 1 C: "Against COST-PUSH: cut taxes on goods, import, release stocks"
 
@@ -262,7 +262,7 @@ N060 · Twenty-four by two hundred is twelve per cent.
 
 > 1 C: "12%"
 
-N061 · Without food and fuel it was only four. How do you call this second number?
+N061 · Without food and fuel it was only four. What do you call this second number?
 
 > 1 C: "4% without food and fuel: which name?" · H: 6 s
 

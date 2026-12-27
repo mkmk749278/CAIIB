@@ -20,7 +20,7 @@ Now stop and count. Salma still has a thousand in her account. The dealer has ni
 Nobody has printed anything. The loan has made the nine hundred. This is called credit creation. || CREDIT CREATION: loans make new deposits
 And it goes on. The dealer's bank keeps ninety, and lends eight hundred and ten. That money lands in a third account. || 1,000 → 900 → 810 → 729 → ...
 Each step is smaller than the one before, and in the end it is almost nothing. How much will it be, all together? || All together?
-You need not add it up. Divide one by the part that is kept back. Ten per cent is nought point one, and one by nought point one is ten. || 1 ÷ 0.10 = 10
+You need not add it up. Divide one by the part that is kept back. Ten per cent is zero point one, and one divided by zero point one is ten. || 1 ÷ 0.10 = 10
 So a thousand can become ten thousand in deposits. || Rs 1,000 → up to Rs 10,000 of deposits
 Which part of a deposit makes no new loan, the part that is kept, or the part that is lent? || Which part creates no new money? || 6
 The part that is kept. So the more a bank must keep, the less new money comes. || More reserve → less new money
@@ -43,9 +43,9 @@ It falls. Money in a tin cannot be lent. || FALLS
 Now the question that has come twice. The reserve ratio is lowered from fifteen per cent to ten. What happens to the money? || Reserve ratio 15% → 10%
 Banks keep less, so they can lend more. The money supply grows. || Less kept → more lent → MONEY SUPPLY UP
 And in figures. One by nought point one five is six point six seven. One by nought point one is ten. || 1 ÷ 0.15 = 6.67 · 1 ÷ 0.10 = 10
-So with a hundred crore of reserves, the most that the banks can make was about six hundred and sixty-seven crore. Now it is a thousand crore. || Rs 100 cr: 666.67 cr → 1,000 cr
+So with a hundred crore of reserves, the most that the banks could create earlier was about six hundred and sixty-seven crore. Now it is a thousand crore. || Rs 100 cr: 666.67 cr → 1,000 cr
 Now you. The ratio goes from twelve per cent to eight. How large was the multiplier before, and how large is it now? || 12% → 8%: multiplier before? After? || 20
-One by nought point one two is eight point three three. One by nought point nought eight is twelve and a half. || 8.33 → 12.5
+One divided by zero point one two is eight point three three. One divided by zero point zero eight is twelve and a half. || 8.33 → 12.5
 On your exam calculator you type one, divide, point one two, equals. || Keys: 1 ÷ .12 = 8.33 · 1 ÷ .08 = 12.5
 And if the ratio is four per cent, and nobody keeps cash at home? || Ratio 4%: multiplier? || 12
 Twenty-five. || 1 ÷ 0.04 = 25
@@ -68,7 +68,7 @@ The multiplier. || MULTIPLIER
 In Rajkot, Falguni is preparing a talk for new officers, with one small invented country. Jignesh plays the student. He has a calculator, and so do you. || Bhadar Bank, Rajkot: an invented country
 Reserve money thirty lakh crore, broad money one hundred and sixty-five lakh crore. What is the multiplier? || M0 = 30 · M3 = 165: multiplier? || 14
 One hundred and sixty-five by thirty is five and a half. || 5.5
-The GDP is two hundred and ninety-seven lakh crore. How large is the velocity? || GDP = 297 · M3 = 165: velocity? || 16
+With the same broad money of one hundred and sixty-five lakh crore, GDP is two hundred and ninety-seven lakh crore. How large is the velocity? || GDP = 297 · M3 = 165: velocity? || 16
 Two hundred and ninety-seven by one hundred and sixty-five is one point eight. || 1.8 times a year
 The reserve ratio is cut from ten per cent to five. What does the simple multiplier become? || Ratio 10% → 5%: simple multiplier? || 12
 It goes from ten to twenty. || 10 → 20
@@ -81,7 +81,7 @@ Second. Who developed it? || 2. Who developed it? || 6
 Friedman and Schwartz. || MILTON FRIEDMAN · ANNA SCHWARTZ
 Third. The reserve ratio goes up. What happens to the money supply? || 3. Reserve ratio up: money supply? || 6
 It falls. || FALLS
-Fourth. How do we call the number of times that a rupee is used in a year? || 4. How often a rupee is used in a year? || 6
+Fourth. What do we call the number of times that a rupee is used in a year? || 4. How often a rupee is used in a year? || 6
 The velocity of money. || VELOCITY
 Fifth. Cash kept by the people, extra reserves, SLR bonds. Which one does not touch the multiplier? || 5. Cash held · extra reserves · SLR bonds: which does NOT affect the multiplier? || 8
 The SLR bonds. || SLR SECURITIES

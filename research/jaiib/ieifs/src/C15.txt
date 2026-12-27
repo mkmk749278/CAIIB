@@ -1,0 +1,124 @@
+# C15 · "Fourteen women and a tin box" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: C5.1 to C5.5 (microfinance: evolution, Grameen model, SHG-Bank Linkage, SHG, JLG).
+- Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · rules as on 31 December 2026".
+- Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customer: Parvati Bai (leader of the milk women). Case: Wana Gramin Bank, Hinganghat: Charu, Moreshwar.
+- Greeting / goodbye: fresh for C15.
+===
+## Opening
+Take off your shoes and sit on the mat. There is no chair here, and Parvati Bai does not start before everybody sits. || JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · Rules as on 31 December 2026
+These are the fourteen women from under the bridge. Last time I asked you what they have that a bank can trust, and now you see it standing in the middle. It is a tin box with three locks. || 14 women · one box · three locks
+Every Tuesday each one puts fifty rupees in. When somebody needs money for a doctor, she gets it from the box, and pays it back with interest. For eight months not one rupee has been lost. || Rs 50 a week each · small loans to each other · 8 months, nothing lost
+So they have no land, but they have eight months of proof, and thirteen others who look. That is worth more than a piece of paper, and a large part of banking in India stands on it. || PROOF + THE GROUP = the security
+Today we hear who had this idea, what a self-help group is, what a joint liability group is, and what you may never ask from them. || 1. Microfinance 2. Grameen 3. Self-help group (SHG) 4. Joint liability group (JLG)
+## What is microfinance?
+A normal bank asks, what can you give me if you do not pay? The poor family has nothing to give. So it went to the moneylender. || No security → no bank loan → moneylender
+Microfinance means small loans without security, for families with a low income. For such a loan the family may earn at most three lakh rupees in a year. || MICROFINANCE: small loans, NO COLLATERAL, for LOW-INCOME households (up to Rs 3 LAKH a year)
+And loans are only one part. It also means small savings, small insurance and a small pension. || MICRO-CREDIT · MICRO-SAVINGS · MICRO-INSURANCE · MICRO-PENSION
+A loan to a large company stands in the options now and then. That is never microfinance. || NOT: loans to large companies
+It does not matter whether the money comes over the counter or by an app. If it is without security and for such a family, it is a microfinance loan. || Counter or app: the same rules
+In India this grew in three steps. First the co-operatives and the village branches. Then, in the nineties, the groups. And after two thousand came companies that live from it. || 1. CO-OPERATIVES, social banking → 2. SHGs in the 1990s → 3. Companies, then apps
+Those companies are the NBFC-MFI, the non-banking finance companies for microfinance. They work for profit. || NBFC-MFI = finance company for microfinance, FOR PROFIT
+Beside them there are trusts, societies, co-operatives, and so-called section eight companies. They do not work for profit. || TRUSTS · SOCIETIES · SECTION 8 COMPANIES · CO-OPERATIVES: not for profit
+In twenty ten there was trouble with these firms. A committee under Mr Malegam looked into it, and since the end of twenty eleven they have rules of their own. || MALEGAM COMMITTEE (January 2011) → NBFC-MFI rules from 2 December 2011
+Those rules we take in the next class. || Rules in detail: next class
+Which of these four works for profit, a trust, a society, a section eight company, or an NBFC-MFI? || Trust · society · Section 8 company · NBFC-MFI: for profit? || 7
+The NBFC-MFI. || NBFC-MFI
+Small insurance, small savings, a loan to a steel firm. What is not microfinance? || Small insurance · small savings · loan to a steel firm: NOT microfinance? || 7
+The loan to the steel firm. || LARGE COMPANY
+## The professor from Bangladesh
+The idea is famous through one man. Professor Muhammad Yunus in Bangladesh gave tiny loans to women who made bamboo stools. || PROFESSOR MUHAMMAD YUNUS, Bangladesh
+Every one of them paid back. Out of this he made the Grameen Bank, and people call him the father of microfinance. || GRAMEEN BANK · "FATHER OF MICROFINANCE"
+His groups are small. Five people, nearly always women, and they choose each other. || GRAMEEN GROUP: 5 members, mostly women, who CHOOSE each other
+And they do not all get money on the same day. First two get it. The others watch, and only when those two pay well, the next ones have their turn. || Loans ONE AFTER ANOTHER (staggered), not all at once
+Every week they meet and save a little. If one does not pay, the others are ashamed, and they help her. || Weekly meetings · small savings · the group stands behind each one
+This is called social collateral. The security is not a field, it is what the neighbours think of you. || SOCIAL COLLATERAL
+Who is the father of microfinance? || Father of microfinance? || 6
+Muhammad Yunus. || MUHAMMAD YUNUS
+How many people make a Grameen group? || Grameen group: how many? || 6
+Five. || 5
+## The Indian way
+India went its own way. Our women had begun to save in larger groups. In February nineteen ninety-two NABARD asked the banks to try something, to give a loan to the whole group. || NABARD, FEBRUARY 1992: SHG-BANK LINKAGE PROGRAMME
+Five hundred groups were the aim. After one year there were two hundred and twenty-five, after two years six hundred and twenty. || Pilot aim: 500 SHGs · March 1993: 225 · March 1994: 620
+There are three models, and the question is always, what does the voluntary organisation do, the NGO? || 3 MODELS: what does the NGO do?
+In model one the bank does everything. It builds the group and it lends to it. There is no NGO. || MODEL I: BANK builds the group + BANK lends
+In model two an NGO, or a government office, builds the group. But the bank lends directly to it. || MODEL II: NGO or GOVERNMENT builds the group + BANK lends
+Most groups in India are of this second kind. || MODEL II = the most common
+In model three the bank gives the money to the NGO, and the NGO lends it to the group. || MODEL III: BANK → NGO → group: the NGO is the go-between
+And if a bank has lent to a group, NABARD can give it the full amount as refinance. A hundred per cent, not ninety. || NABARD REFINANCE: 100%
+Our women were brought together by a teacher from an NGO, and the loan would come from us. Which model is it? || NGO built the group, the bank lends: which model? || 7
+Model two. || MODEL II
+In which model does the NGO itself lend to the group? || The NGO lends to the group: model? || 6
+In model three. || MODEL III
+## The self-help group
+Now we count. How many sit on this mat? Fourteen. A self-help group, SHG, has normally ten to twenty members. || SELF-HELP GROUP (SHG): 10 to 20 members
+More than twenty would have to be registered. Up to twenty it can stay as it is. || Up to 20: no registration needed
+And in the hills, in far tribal villages, or for people with disabilities? There you will not easily find ten. So five are enough. || Hills, remote tribal areas, persons with disabilities: at least 5
+Its first aim is to learn saving. The loan comes later. || First aim: the SAVINGS HABIT
+Many of these groups belong to a government programme, the National Rural Livelihoods Mission, NRLM. The money comes from Delhi and from the State together. || DAY-NRLM: NATIONAL RURAL LIVELIHOODS MISSION, Centre + State
+In a normal State it is sixty to forty. In the north-east and in the Himalaya, Delhi pays ninety and the State ten. In a union territory Delhi pays all. || CENTRE : STATE = 60 : 40 · north-east and Himalaya 90 : 10 · union territories 100%
+A good group keeps five rules. They are called Panchasutra, five threads. || PANCHASUTRA: 5 rules
+They meet regularly, and they save regularly. They lend to each other regularly. They repay in time, and they keep their books up to date. || 1. MEET 2. SAVE 3. LEND TO EACH OTHER 4. REPAY IN TIME 5. BOOKS UP TO DATE
+Security is not among the five. If you see it in the list, that is the wrong one. || NOT among them: collateral
+How many members may a normal group have? || SHG: normal size? || 6
+Ten to twenty. || 10 to 20
+And how few are enough in a far village in the hills? || Hills, remote area: at least? || 6
+Five. || 5
+Regular meetings, savings, security, good books. Which one is not a thread of the Panchasutra? || Meetings · savings · collateral · good books: NOT Panchasutra? || 7
+Security. || COLLATERAL
+## At the counter with the group
+On Thursday they came to open the account. Mythili had put fourteen forms on the table. Anusuya took eleven away. || 14 forms?
+For a savings account it is enough to check those who will act for the group, the president, the secretary, the treasurer. Not every member. || Savings account: KYC only of the OFFICE BEARERS
+What do they bring? Their own identity papers, and a paper on which the group decides to open the account and who may sign. || Papers of the office bearers + RESOLUTION of the group
+Only when the loan comes, every member is checked. || At the LOAN: every member
+And when may the loan come? The group must have worked for six months. You read that in its own book, not on the date when the account was opened. || LOAN after 6 MONTHS of active life, BY ITS OWN BOOKS, not from the account's date
+This is a real trap. Parvati's group has an account since last week, and it can have a loan today, because the book shows eight months. || Account: 1 week · book: 8 months → YES
+For a loan up to ten lakh rupees you take nothing. No security, no margin, and you may not lock their savings. || Up to Rs 10 LAKH: NO collateral · NO margin · NO lien on savings
+A margin is the part that the borrower must bring herself. || MARGIN = the borrower's own part
+Between ten and twenty lakh there is still no security. But you may ask for a margin, at most ten per cent, and only on the part above ten. || Rs 10 to 20 LAKH: no collateral · margin up to 10%, only on the part ABOVE 10 lakh
+A group takes sixteen lakh. The part above ten is six lakh, and ten per cent of it is sixty thousand. || 16 lakh − 10 lakh = 6 lakh · 10% = Rs 60,000
+Fifteen members open a savings account. How many must be checked at least, all, or only the office bearers? || Savings account of 15 members: check whom? || 7
+Only the office bearers. || OFFICE BEARERS
+A group takes a loan of thirteen lakh. How high may the margin be at most? || Loan 13 lakh: highest margin? || 14
+Three lakh is above ten, and ten per cent of three lakh is thirty thousand. || 10% × 3 lakh = Rs 30,000
+## Six men without land
+Behind the mat six men have waited. They farm on land that belongs to others, and one has asked, are we a self-help group too? || 6 tenant farmers
+No. They do not want to save together. They only want a loan, and each one will stand for the others. That is a joint liability group, JLG. || JOINT LIABILITY GROUP (JLG): each one is liable for all
+It has four to ten members. It need not keep savings with the bank. The loan depends on what they need for the field. || JLG: 4 to 10 members · NO savings needed · loan by need
+NABARD started this in two thousand six, for farmers on other people's land and for very small businesses. || NABARD, 2006: TENANT FARMERS, SHARECROPPERS, small business
+The bank may lend to the group, or to each one, and all of them guarantee. || Loan to the group or to each member, MUTUAL GUARANTEE
+Can both live together? Yes. If four women of the box want to open a dairy, they can form a joint liability group, and get a second loan beside that of the big group. || JLG INSIDE an SHG: allowed, extra loan
+Keep them apart by one question. Does the group save first? Then it is a self-help group. || SAVES FIRST = SHG · BORROWS ONLY = JLG
+How many members may a joint liability group have? || JLG: size? || 6
+Four to ten. || 4 to 10
+Seven tenants have no savings with us. May we refuse the loan for this reason? || No savings: refuse the JLG? || 6
+No. They need none. || NO
+## Hinganghat, Wana Gramin Bank
+Among the cotton fields of Hinganghat, at Wana Gramin Bank, two groups come on the same morning. Charu has the pen, and Moreshwar has the rule book. || Wana Gramin Bank, Hinganghat
+Savitri's group has twelve women. The account is four months old, but the book shows nine months of work. Are they ready for a loan? || Account 4 months · book 9 months: ready for a loan? || 8
+Yes. The book counts, and it needs six months. || YES: 6 months by the BOOKS
+They want eighteen lakh. Moreshwar writes a margin of one lakh eighty thousand. What is right? || Loan 18 lakh, margin 1,80,000: right? || 14
+Eighty thousand at most. Only the eight lakh above ten count. || 10% × 8 lakh = Rs 80,000
+Then Charu wants to lock their savings as security. May she? || Lock their savings? || 6
+No. || NO
+The second group is five men who grow chillies on rented land, and they save nothing. What kind of group is this? || 5 tenant farmers, no savings: which group? || 7
+A joint liability group. || JLG
+## Five questions, the way the paper asks them
+The box is locked again, all three keys are back in three blouses. Now yours. First. In which year did NABARD start with linking groups to banks? || 1. SHG-Bank Linkage: year? || 6
+In nineteen ninety-two. || 1992
+Second. In a Grameen group, do all five get the loan on the first day? || 2. Grameen: all five loans on day one? || 6
+No, one after the other. || NO: staggered
+Third. How much refinance can a bank get from NABARD for a loan to a self-help group? || 3. NABARD refinance for SHG loans? || 6
+A hundred per cent. || 100%
+Fourth. In Assam, how do Delhi and the State share the cost of the programme? || 4. Assam: Centre and State share? || 7
+Ninety to ten. || 90 : 10
+Fifth. Which committee stands behind the special rules for microfinance companies? || 5. Rules for NBFC-MFIs: which committee? || 6
+The Malegam committee. || MALEGAM COMMITTEE
+## From memory
+Put your shoes on, but slowly. Which are the two kinds of groups, how large are they, and what is the difference? || M: MICROFINANCE → no collateral, low income, savings + insurance + pension too → GRAMEEN: Yunus, 5 members, one after another → SHG: NABARD 1992, 10 to 20 (hills 5), Model II most common, 5 rules, loan after 6 months by the books, no collateral to 20 lakh → JLG: 2006, 4 to 10, no savings, tenant farmers || 14
+The self-help group has ten to twenty members and saves first. The joint liability group has four to ten, and only borrows. || SHG 10 to 20, SAVES · JLG 4 to 10, BORROWS
+And the five threads? || Panchasutra? || 10
+Meet, save, lend to each other, repay in time, and keep the books. || MEET · SAVE · LEND · REPAY · BOOKS
+Parvati Bai says one thing about her sister in the next village. She has loans from four companies, and four men come on four days. || Her sister: 4 companies, 4 loans
+How much of her income may they take from her in a month, all four together? And who stops the fifth one? Find a number, even a wrong one. Then we will see. || How much may all of them take in a month?

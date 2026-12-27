@@ -1,0 +1,117 @@
+# C17 · "Salma's lorry in two days" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: C6.1 to C6.5, C6.7 (NBFC: meaning, evolution, role, regulators, layers, types).
+- Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · rules as on 31 December 2026".
+- Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customer: Salma (lorries). Case: Kulsi Commercial Bank, Guwahati: Himani, Partha.
+- Greeting / goodbye: fresh for C17.
+===
+## Opening
+Hold on to the side, it is high. This is Salma's new lorry, and she has allowed me to give you this class from the back of it. || JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · Rules as on 31 December 2026
+She came to us first. Deshraj asked for three years of tax papers. Then she went to a finance company across the road, and in two days she had the key. || Bank: 3 years of papers · finance company: 2 days
+Yesterday she asked there for a savings account and a cheque book as well. They laughed. They are not allowed to do that. || Savings account, cheque book: NOT allowed there
+So what is such a company? It lends like a bank, but it is none. The name says it, non-banking financial company, NBFC. || NON-BANKING FINANCIAL COMPANY (NBFC)
+We look at what makes a company an NBFC, who watches it, how large and small ones are sorted, and which kinds there are. || 1. What it is 2. Its history 3. Who regulates whom 4. Four layers 5. Kinds
+## What makes it an NBFC
+The law is the Reserve Bank of India Act. First of all, it must be a company. A partnership or a co-operative society cannot be one. || RBI ACT, 1934: an NBFC is a COMPANY
+Its main business is money. It lends, or it takes deposits under a scheme, or it buys shares and bonds. Lending is the most common. || Main business: LOANS, deposits under a scheme, shares and bonds
+And the Reserve Bank can name other institutions too, if the central government agrees. || + others notified by RBI with the Central Government's approval
+But when is money the main business? A shoe factory also has some shares. For this there is a test with two halves. || Main business? THE 50-50 TEST
+More than half of its assets must be financial, loans and shares. And more than half of its income must come from them. Both, not only one. || FINANCIAL ASSETS over 50% of total assets AND their INCOME over 50% of gross income
+Total assets here means without things that you cannot touch, such as goodwill. || Total assets WITHOUT intangible assets (goodwill)
+Before it starts, it needs a certificate from the Reserve Bank. To be registered as a company is not enough. || CERTIFICATE OF REGISTRATION from RBI, section 45-IA
+A company has seventy per cent of its assets in loans. But only forty per cent of its income comes from them. Is it an NBFC? || Assets 70% financial · income 40% financial: an NBFC? || 9
+No. Both must be above fifty. || NO: BOTH over 50%
+## What it may not do
+Now back to the cheque book. A finance company cannot take money that you may ask back at any moment. So no savings account and no current account. || NO DEMAND DEPOSITS: no savings, no current accounts
+It is not part of the payment system, and it cannot give you a cheque drawn on itself. || Not in the PAYMENT SYSTEM · no cheques drawn on itself
+And if you put a fixed deposit there, and the company breaks, the deposit insurance pays nothing. With a bank it pays up to five lakh. || Deposits there: NO DEPOSIT INSURANCE (DICGC) · bank: up to Rs 5 lakh
+Then why do people go there? Because it is fast, it does not ask for so many papers, and it goes where no bank branch is. || STRONG: fast, flexible, close to small borrowers
+Lorries, two-wheelers, gold loans, small shops. It helps people who come to a bank too early, and so it adds to the banks, it does not replace them. || For small firms, vehicles, gold, first borrowers: COMPLEMENTS the banks
+But it has fewer things to offer than a bank. || Narrower range of products than a bank
+Three things. A lorry loan, a cheque book, a gold loan. Which one can a finance company not give? || Lorry loan · cheque book · gold loan: NOT from an NBFC? || 7
+The cheque book. || CHEQUE BOOK
+Someone has two lakh rupees in deposit with a finance company, and it breaks down. How much does the deposit insurance pay? || NBFC deposit 2 lakh, company fails: insurance pays? || 7
+Nothing. || NOTHING
+## How they grew up
+In the sixties they were small family firms, which sold a scooter or a sewing machine on instalments. In sixty-three the Reserve Bank got its first powers over them. || 1963: first powers for RBI, Chapter III-B of the RBI Act
+In ninety-two a working group under A. C. Shah said, there are too many classes of these firms. Make one set of rules for all. || A. C. SHAH WORKING GROUP, 1992: too many classes → UNIFORM RULES
+And look at their loans, not only at their deposits. || Watch the ASSETS too, not only the deposits
+Then a large firm broke down, and thousands of families lost their savings. So in ninety-seven the law was changed. Since then every one must register and must have enough money of its own. || 1997: COMPULSORY REGISTRATION + minimum NET OWNED FUND
+Twenty years later, two giants fell, IL and FS, and a housing company. This brought us the layers of today, and we climb them in a minute. || 2018: IL&FS, DHFL → SCALE BASED REGULATION
+There is a darker word that you must know, shadow banking. It means work like that of a bank, but outside the rules for banks. || SHADOW BANKING: bank-like lending OUTSIDE banking regulation
+It is not a crime. Finance companies, money market funds, hedge funds, all of this is counted there. But if it breaks, it can pull the banks down too. || NBFCs · money market funds · hedge funds · securitisation: not illegal, but RISKY for the whole system
+And the opposite of a risky house is narrow banking. That means the money is put only into very safe things, such as government bonds. || NARROW BANKING: only very safe assets, like government securities
+Which committee looked into these companies in ninety-two? || NBFCs, 1992: which committee? || 6
+The A. C. Shah working group. || A. C. SHAH
+What do we call bank-like work outside the bank rules? || Bank-like work outside the rules? || 6
+Shadow banking. || SHADOW BANKING
+## Who watches whom?
+Not everyone who handles money is under the Reserve Bank. If two offices watched the same house, there would be a quarrel. So some are left to others. || One house, one regulator
+Insurance goes to IRDAI. Brokers and merchant bankers go to SEBI. || INSURANCE: IRDAI · BROKERS, MERCHANT BANKS: SEBI
+A Nidhi is a company where only the members save and borrow. It goes to the Ministry of Corporate Affairs. || NIDHI (members save and lend among themselves): MINISTRY OF CORPORATE AFFAIRS
+And the chit fund? Deshraj was in one for years. Twenty people pay every month, and one of them gets the whole pot. || CHIT FUND: 20 pay, one gets the pot
+Chit funds are watched by the State governments, under the Chit Funds Act of nineteen eighty-two. More than ten past questions ask this. || CHIT FUNDS: STATE GOVERNMENTS, Chit Funds Act, 1982
+Foreign direct investment is not allowed in them. || No FDI in chit funds
+Housing finance companies are different. Until twenty nineteen the National Housing Bank made their rules. Now it is the Reserve Bank. || HOUSING FINANCE COMPANIES: RBI since August 2019 · NHB still supervises
+And one more kind has its own law, the factor. It buys unpaid bills from firms. It registers with the Reserve Bank too, under the Factoring Regulation Act. || NBFC-FACTOR: RBI, under the FACTORING REGULATION ACT, 2011
+Who watches chit funds? || Chit funds: regulator? || 6
+The State governments. || STATE GOVERNMENTS
+And a Nidhi? || Nidhi: regulator? || 6
+The Ministry of Corporate Affairs. || MINISTRY OF CORPORATE AFFAIRS
+## Four layers
+Now climb. The Reserve Bank thinks of a building with four floors. The higher you live, the harder the rules. || SCALE BASED REGULATION: 4 LAYERS
+At the bottom is the base layer. There live those that take no deposits and have less than a thousand crore of assets. || BASE LAYER: no deposits, under Rs 1,000 CRORE
+Then comes the middle layer. From a thousand crore on. And every company that takes deposits lives here at least, even a tiny one. || MIDDLE LAYER: Rs 1,000 crore and more · ALL DEPOSIT-TAKING NBFCs
+In the upper layer are a few very large ones, which the Reserve Bank picks itself. || UPPER LAYER: chosen by RBI
+And the top layer should stay empty. It is for one that has become too dangerous. || TOP LAYER: normally empty
+In old papers you read systemically important, from five hundred crore. That was before the layers. Today the line is a thousand. || Old: "systemically important" from Rs 500 crore · today Rs 1,000 crore
+And very small ones without public money and without customers? Since July twenty twenty-six they need no registration at all, below a thousand crore. || Since 1 JULY 2026: no public funds + no customers + under 1,000 crore → NO registration
+A company has three hundred crore, and it takes deposits. On which floor does it live? || 300 crore, takes deposits: which layer? || 8
+In the middle layer. || MIDDLE LAYER
+And one with eight hundred crore and no deposits? || 800 crore, no deposits: which layer? || 7
+In the base layer. || BASE LAYER
+## The kinds
+Last, the names on the doors. The most common is the investment and credit company, ICC. It lends, and it buys shares. || NBFC-ICC: INVESTMENT AND CREDIT COMPANY
+Three old kinds were melted into it, the asset finance company, the loan company and the investment company. || = Asset Finance Company + Loan Company + Investment Company
+An old question asks about the asset finance company. It had to have sixty per cent in real things like lorries and machines. Today this kind no longer exists by itself. || Old: ASSET FINANCE COMPANY, 60% in physical assets
+The factor needs half and half. Half of the assets and half of the income must come from buying bills. || NBFC-FACTOR: 50% of assets + 50% of income from factoring
+The infrastructure finance company needs more. Three quarters of its assets must be loans for roads and power, and it needs three hundred crore of its own. || INFRASTRUCTURE FINANCE COMPANY (NBFC-IFC): at least 75% in infrastructure · NOF Rs 300 CRORE
+It also needs a good rating, at least A, and a capital ratio of fifteen per cent. || Rating at least A · capital ratio 15%
+The infrastructure debt fund comes later. It takes over the loan when the road is ready and has worked for a year. || INFRASTRUCTURE DEBT FUND (IDF-NBFC): projects READY and running for 1 YEAR · NOF Rs 300 crore
+Earlier it needed a parent, a sponsor, and if this was a bank, it could hold up to forty-nine per cent. Since August twenty twenty-three no sponsor is needed. || SPONSOR: no longer needed since August 2023 · old: bank 30% to 49%
+And the microfinance company you know from Sukhwati's kitchen. || NBFC-MFI: small loans to poor households
+Then there is the core investment company. It holds shares of its own group, at least ninety per cent. || CORE INVESTMENT COMPANY (CIC): 90% in its own GROUP
+What you will not find is a wholesale deposit company. That name is invented. || NOT a kind: "wholesale deposit-taking NBFC"
+How much of its assets must an infrastructure finance company have in infrastructure? || Infrastructure Finance Company: at least? || 6
+Seventy-five per cent. || 75%
+Which three old kinds became the investment and credit company? || ICC = which three? || 9
+Asset finance, loan, and investment company. || ASSET FINANCE + LOAN + INVESTMENT
+## Guwahati, Kulsi Commercial Bank
+The papers of a firm called Kamrup Finance lie on the table at Kulsi Commercial Bank in Guwahati. Himani has the calculator, and Partha reads. || Kulsi Commercial Bank, Guwahati
+Its assets are six hundred and fifty crore. Fifty of them are goodwill, and three hundred and thirty are loans. Is the first half of the test passed? || Assets 650 · goodwill 50 · loans 330 crore: over 50%? || 18
+Without goodwill there are six hundred. Three hundred and thirty of six hundred is fifty-five per cent. Yes. || 330 ÷ 600 = 55% → YES
+Its income is eighty crore, and thirty-six come from interest. And the second half? || Income 80 · interest 36 crore: over 50%? || 14
+Thirty-six of eighty is forty-five per cent. No. So it is not an NBFC. || 36 ÷ 80 = 45% → NO → not an NBFC
+Partha says, but it takes deposits from the public with a good rate, and these are insured like ours. Is this right? || "Its deposits are insured like a bank's": right? || 7
+No. Only bank deposits are insured. || NO DICGC cover
+And its sister firm runs a chit fund. To whom does a customer complain? || Chit fund: complain to? || 7
+To the State government. || STATE GOVERNMENT
+## Five questions, the way the paper asks them
+Salma wants to drive off at five, so I speak fast. First. Who gives a finance company its certificate? || 1. Certificate of registration from? || 6
+The Reserve Bank. || RBI
+Second. Which regulator belongs to housing finance companies today? || 2. Housing finance companies: regulator? || 6
+The Reserve Bank. || RBI (not NHB)
+Third. From how much on does a company without deposits live in the middle layer? || 3. Middle layer without deposits: from? || 6
+From a thousand crore. || Rs 1,000 CRORE
+Fourth. The International Finance Corporation is a daughter of the Reserve Bank. True or false? || 4. "IFC is an RBI subsidiary": true? || 7
+False. It belongs to the World Bank Group. || FALSE: WORLD BANK GROUP
+Fifth. Does an infrastructure debt fund pay for a road that is only a plan? || 5. Debt fund: road still on paper? || 6
+No, only when the road is ready. || NO: finished projects
+## From memory
+We climb down now, backwards, please. While you hold on, which are the four floors, and who lives in the lower two? || M: NBFC → COMPANY, RBI Act, 50-50 test, certificate → CANNOT: savings, cheques, insurance → HISTORY: 1963, Shah 1992, 1997 registration, layers → OTHERS: Nidhi MCA, chit funds States, insurance IRDAI, brokers SEBI → LAYERS: base, middle (1,000 crore or deposits), upper, top → KINDS: ICC, factor 50, IFC 75, debt fund, MFI 60, CIC 90 || 14
+Base, middle, upper and top. In the base are those under a thousand crore without deposits, and in the middle the larger ones, and all that take deposits. || BASE · MIDDLE · UPPER · TOP
+And which two things must be over fifty per cent? || 50-50 test: which two? || 7
+The financial assets, and the income from them. || FINANCIAL ASSETS + INCOME from them
+Salma's uncle has put three lakh into this company for four years, at thirteen per cent. He is proud of the rate. || Deposit with an NBFC: 4 years, 13%
+Anusuya read the paper twice and said, something here is not allowed. What is it? Look out, the engine is running. || What is not allowed here?
