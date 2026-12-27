@@ -1,0 +1,114 @@
+# C07 · "Who sits on top?" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: C3.1, C3.2 (birth of the Reserve Bank, RBI Act 1934, capital, Central Board, directions of the government).
+- Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · rules as on 31 December 2026".
+- Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Case: Mahanadi Commercial Bank, Sambalpur: Sujata, Bikram.
+- Greeting / goodbye: fresh for C07.
+===
+## Opening
+Look at this ten rupee note. It has been in so many hands that it is soft like cloth. But one thing you can still read on it, Reserve Bank of India, and below it a signature. || JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · Rules as on 31 December 2026
+All the banks we have met stand under this one bank. It gives them their licence, and it looks into their books. So I asked you, who looks after the Reserve Bank? Who owns it, and may anyone give it an order? || Who owns RBI? Who runs it? Who may order it?
+The government owns it. A board runs it. And yes, there is one who may give it an order, but he must first ask somebody. || OWNER: Government of India · RUN BY: the Central Board
+We go to its birth first, then to its money, then to the table where the board sits. || 1. Birth 2. Money 3. The board 4. Who may give orders
+## How it was born
+A hundred years ago India had no central bank. The government looked after the notes, and the Imperial Bank looked after some of the rest. || Before RBI: government + Imperial Bank
+In nineteen twenty-six a commission from London looked at the Indian rupee, and said, you need a bank of your own for this. || 1926: ROYAL COMMISSION on Indian Currency and Finance
+It had a long name, but everybody calls it after its chairman. The Hilton Young Commission. || = HILTON YOUNG COMMISSION → "India needs a Reserve Bank"
+Eight years later there was a law. The Reserve Bank of India Act was passed on the sixth of March, nineteen thirty-four. || RBI ACT, 1934: passed 6 March 1934
+But the doors opened only a year later, on the first of April, nineteen thirty-five. In the exam these two dates stand side by side, so do not mix them. || RBI STARTED WORK: 1 APRIL 1935
+At first it belonged to private people who had bought shares. After independence the government took it over, on the first of January, nineteen forty-nine. || NATIONALISED: 1 JANUARY 1949
+So put them in a row. A commission in twenty-six, a law in thirty-four, an open door in thirty-five, and a new owner in forty-nine. || 1926 → 1934 → 1935 → 1949
+Which commission wanted the Reserve Bank? || Which commission? || 6
+The Hilton Young Commission. || HILTON YOUNG
+And when did it start its work? || Started work? || 6
+On the first of April, nineteen thirty-five. || 1 APRIL 1935
+## The two laws
+The law of nineteen thirty-four is about the Reserve Bank itself. In its first version it had five chapters. Others were put in between later. At the end there are two lists, called schedules. || RBI ACT: 5 original chapters (later ones inserted) + 2 SCHEDULES
+The first schedule divides India into four areas. The second names the scheduled banks. || FIRST: 4 areas · SECOND: scheduled banks
+Section three is its birth certificate. There shall be a bank, it says, and it shall be called the Reserve Bank of India. || SECTION 3: RBI is established
+And the other banks? Until then they stood in the companies law, like a cloth mill. The Indian Companies Act of nineteen thirteen had a small part for them. || Banks before 1949: INDIAN COMPANIES ACT, 1913 (Part XA, since 1936)
+That was not enough. When a cloth mill fails, its owners lose. When a bank fails, a whole town loses. || Not enough for banks
+So in March nineteen forty-nine they got their own law. At first it was called the Banking Companies Act, and since nineteen sixty-six it has been the Banking Regulation Act. || BANKING REGULATION ACT, 1949 · in force 16 March 1949 · old name: Banking Companies Act (until 1 March 1966)
+In twenty twenty-five Parliament changed both of them, and the laws of the State banks too, with one single act. || BANKING LAWS (AMENDMENT) ACT, 2025: 19 changes in 5 laws
+Which law stood over the banks before nineteen forty-nine? || Law for banks before 1949? || 8
+The Indian Companies Act of nineteen thirteen. || INDIAN COMPANIES ACT, 1913
+Which section sets up the Reserve Bank? || RBI is set up by Section? || 6
+Section three. || 3
+## Its own money
+Now guess. The bank of all banks, with all the gold and all the dollars. How large is its capital? || RBI's own capital?
+Five crore rupees. That is less than some houses in Mumbai cost. || CAPITAL OF RBI: Rs 5 CRORE (Section 4)
+It was a great sum in nineteen thirty-five, and nobody has changed it since. Close to thirty past questions ask for it, so keep it. || Unchanged since 1935
+It also has reserves, of course, and they are very large. But the capital is five crore. || Reserves are separate
+And does it pay income tax? Section forty-eight says no. No income tax and no super tax. || SECTION 48: NO INCOME TAX, NO SUPER TAX
+Somebody may ask about GST. The section does not say a word about it. || GST: not mentioned in Section 48
+How much is the capital of the Reserve Bank? || Capital of RBI? || 6
+Five crore rupees. || Rs 5 CRORE
+Which section frees it from income tax? || Free from income tax: Section? || 6
+Section forty-eight. || 48
+## The board
+Now into the room. It is called the Central Board, and at most twenty-one people sit there. || CENTRAL BOARD (Section 8): at most 21
+Do not learn twenty-one. Build it. At the head, the governor. Beside him the deputy governors, and there may be no more than four of them. || 1 GOVERNOR + at most 4 DEPUTY GOVERNORS = 5
+These five are there the whole day. It is their work, so they are called whole-time officials. || They are WHOLE-TIME officials
+Now India is large. It has four areas, west, east, north and south, and each has a small board of its own. One person comes from each of them. || 4 LOCAL BOARDS: Mumbai, Kolkata, New Delhi, Chennai → 1 each = 4
+Then the government names ten others, from industry, from farming, from universities. || + 10 DIRECTORS named by the Central Government
+And two of its own officers. In old books there is only one, but today it is two. || + 2 GOVERNMENT OFFICIALS (old books: 1)
+Five, four, ten and two. That makes twenty-one. || 5 + 4 + 10 + 2 = 21
+How long may they stay? The governor and his deputies for not more than five years at a time, and they can be appointed again. || GOVERNOR and DEPUTY GOVERNORS: up to 5 YEARS
+The ten others stay for four years, and may come back once. So eight years at most. || The 10 DIRECTORS: 4 YEARS, at most 2 terms
+And those from the four local boards sit here only as long as they sit there. || Local Board directors: as long as they are on the Local Board
+There is one title that sounds as if it belonged here, executive director. He is an officer of the Reserve Bank, but he has no chair on this board. The head of the bankers' association has none either. || NOT on the board: EXECUTIVE DIRECTORS of RBI · CEO of the Indian Banks' Association
+How many deputy governors may there be? || Deputy Governors: at most? || 6
+Four. || 4
+And how many people come from the local boards? || From the Local Boards? || 6
+Four, one from each. || 4
+A governor, a deputy governor, an executive governor. Which of them does not exist on the board? || Governor · Deputy Governor · "Executive Governor": who is NOT a member? || 7
+The executive governor. || "EXECUTIVE GOVERNOR"
+## How the board works
+The board must meet at least six times a year. And there must be at least one meeting in each quarter, so that nobody puts all six into winter. || MEETINGS (Section 13): at least 6 A YEAR, at least 1 in each QUARTER
+Do you remember the other table, with six chairs? That was the MPC, and there it was four times a year. So board six, MPC four. || CENTRAL BOARD: 6 · MPC: 4
+The governor takes the chair. If the votes are equal, he votes a second time. You know that already from the other table. || TIE: the Governor's second, CASTING vote
+At that other table one of the deputy governors sits too, but he never leads it. The chair is always for the governor. || Deputy Governor: member of the MPC, never its chairperson
+How often must the Central Board meet in a year? || Central Board meetings? || 6
+At least six times. || AT LEAST 6
+## Who may give it an order?
+Now the last question. Suppose the government wants something, and the Reserve Bank does not. || Government against RBI?
+Section seven answers it. The Central Government may give directions to the Reserve Bank, if it is needed in the public interest. || SECTION 7: the CENTRAL GOVERNMENT may give DIRECTIONS in the PUBLIC INTEREST
+But first it must talk to the governor. It must listen to him. It need not agree with him. || First CONSULT the GOVERNOR
+And if the order has then been given in writing, the Reserve Bank has to follow it. The governor can go, but he cannot refuse. || After that RBI must follow · the Governor can only resign
+It is a door that nobody likes to open. But it is there, and it is asked. || Rarely used, often asked
+With whom must the government talk before it gives an order? || Consult whom before a direction? || 6
+With the governor. || THE GOVERNOR
+And under which section? || Which Section? || 6
+Section seven. || 7
+## Sambalpur, Mahanadi Commercial Bank
+In Sambalpur, Sujata has painted a large sheet about the Reserve Bank for the training room. Bikram has the bad habit of reading everything twice. || Mahanadi Commercial Bank, Sambalpur
+She has written, capital five crore, and it pays income tax like any company. What must go? || "Capital Rs 5 crore, pays income tax": what is wrong? || 8
+The tax. The Reserve Bank pays no income tax. || NO INCOME TAX: Section 48
+Then, governor, four deputies, four from the local boards, ten directors, one government officer. Bikram counts twenty. Where is the mistake? || 1 + 4 + 4 + 10 + 1 = 20: what is wrong? || 10
+There are two government officers, so twenty-one. || 2 officials → 21
+Then, the governor is appointed for more than ten years. || "Governor's term: more than 10 years"
+What should stand there? || Right? || 6
+Not more than five. || UP TO 5 YEARS
+And at the bottom, the Central Government can never give directions to the Reserve Bank. Is it so? || "Government can never give directions": right? || 7
+No. It can, after it has talked to the governor. || WRONG: Section 7
+## Five questions, the way the paper asks them
+Deshraj wants his ten rupees back for tea, so let us be quick. First. The act was passed in thirty-four. When did the Reserve Bank start its work? || 1. RBI began work in? || 6
+In April nineteen thirty-five. || APRIL 1935
+Second. When was it nationalised? || 2. Nationalised? || 6
+On the first of January, nineteen forty-nine. || 1 JANUARY 1949
+Third. How many local boards are there? || 3. Local Boards? || 6
+Four. || 4
+Fourth. For how long do the ten directors sit there? || 4. Term of the 10 nominated directors? || 6
+For four years. || 4 YEARS
+Fifth. Who votes a second time in a tie? || 5. Casting vote? || 6
+The governor. || THE GOVERNOR
+## From memory
+Turn the note over in your hand, and tell me. How do you build the twenty-one? || M: THE RESERVE BANK → BORN: Hilton Young 1926 · Act 1934 · work 1 April 1935 · nationalised 1 January 1949 → MONEY: capital Rs 5 crore · no income tax (48) → BOARD: Governor + 4 deputies + 4 local + 10 + 2 = 21 · meets 6 times → ORDER: Section 7, Central Government after consulting the Governor || 12
+Governor and four deputies, four from the local boards, ten directors, two officers. || 1 + 4 + 4 + 10 + 2 = 21
+What is its capital? || Capital? || 6
+Five crore rupees. || Rs 5 CRORE
+And which section lets the government give directions? || Government directions: Section? || 6
+Section seven. || 7
+Tomorrow Ratan comes with his tin box. There are three thousand rupees in it, all in ten rupee coins, and a five hundred rupee note that his goat has half eaten. The new boy at the counter wants to send him away. Is he allowed to? || Rs 3,000 in coins · half a Rs 500 note: may we refuse?
+And who has printed all this? I keep the note until then. Deshraj must pay for his tea himself. || Who makes our notes and coins?
