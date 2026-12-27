@@ -1,6 +1,6 @@
 # C14 · "A loan in small papers" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 23 of 23 past questions · last two fresh listeners 8 / 8.5 / 9 / 8.5 and 7.5 / 8 / 8.5 / 8 and 7 / 7 / 7 / 7 and 8 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C4.1 to C4.5 (debt, debentures, bond terms, kinds of bonds, call, put and conversion).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module C · May / June 2027 · rules as on 31 December 2026". Companies Act 2013, section 71; for the rest general knowledge.
 - Story: Tenkasi and Chennai: Sankari, cousin Arul, aunt Valliammai, Zakira, Marimuthu. Case: Nallathangal Bank, Dharapuram: Thilaga, Nazir.
@@ -70,7 +70,7 @@ N014 · No, never.
 
 ## Rules that protect her
 
-N015 · Because so many small people lend, the law takes care of them. Three rules, all from section seventy-one of the Companies Act.
+N015 · Because many small investors lend money through debentures, the law protects them with three rules from section seventy-one of the Companies Act.
 
 > 1 C: "COMPANIES ACT, section 71"
 
@@ -236,7 +236,7 @@ N054 · A covered bond is issued by a bank, with a pool of good loans behind it.
 
 > 1 C: "COVERED bond: a POOL of assets, stays ON the bank's BALANCE SHEET · double claim"
 
-N055 · That makes it different from asset-backed securities, where the loans leave the bank's books.
+N055 · That makes it different from asset-backed securities, which are bonds backed by loans that leave the bank's books.
 
 > 1 C: "ASSET-BACKED securities: assets LEAVE the balance sheet · COVERED bond is not one of them"
 
@@ -314,7 +314,7 @@ N073 · She will do it when rates rise, because then she gets more somewhere els
 
 > 1 C: "used when rates RISE · higher PRICE, lower YIELD"
 
-N074 · As a formula: the value of a callable bond is a straight bond minus the call option, and a puttable bond is a straight bond plus the put option.
+N074 · Put it as a formula: the value of a callable bond is an ordinary straight bond minus the call option, while a puttable bond is a straight bond plus the put option.
 
 > 1 C: "CALLABLE = STRAIGHT − CALL · PUTTABLE = STRAIGHT + PUT"
 
@@ -360,7 +360,7 @@ N084 · The call.
 
 ## Dharapuram, Nallathangal Bank
 
-N085 · Now let us test your eye with a new pile. In Dharapuram, at Nallathangal Bank, Thilaga pulls four papers out of an old tin trunk, and Nazir names them.
+N085 · Now let us test what you have learned with four examples. In Dharapuram, at Nallathangal Bank, Thilaga pulls four bond papers out of an old tin trunk, and Nazir names them.
 
 > 1 C: "Nallathangal Bank, Dharapuram"
 

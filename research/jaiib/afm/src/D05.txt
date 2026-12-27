@@ -15,7 +15,7 @@ The idea is simple. Tax is easiest to get where the money flows. So whoever pays
 Who does the work, the one who pays or the one who receives? Always the payer. He calculates, he deducts, and he deposits. || PAYER = DEDUCTOR: calculates, deducts, deposits
 And the one who receives loses nothing. In the return the amount is counted for him, and if it was too much, he gets it back. || RECEIVER = DEDUCTEE: gets CREDIT, or a REFUND
 For this work the payer needs a number of his own, the TAN. It has ten characters, like the PAN. || TAN: TAX DEDUCTION AND COLLECTION ACCOUNT NUMBER, 10 characters
-The PAN says who the taxpayer is. The TAN says who collects for the State. || PAN: who PAYS tax · TAN: who DEDUCTS or COLLECTS
+The PAN identifies the taxpayer. The TAN identifies who deducts or collects tax for the government. || PAN: who PAYS tax · TAN: who DEDUCTS or COLLECTS
 If a school pays its teachers, who needs the TAN for it? || SCHOOL pays TEACHERS: who needs a TAN? || 8
 The school. || the SCHOOL
 Who gets the credit for the tax that was deducted? || CREDIT for: ? || 7
@@ -31,7 +31,7 @@ The average rate. || AVERAGE RATE
 Now the aunt. On a fixed deposit the bank deducts ten per cent, but only once the interest of the year has crossed a line. || FD INTEREST: 10%, above a LINE
 For most people the line is fifty thousand rupees a year. For people of sixty and above it is one lakh. || BANK, CO-OPERATIVE BANK, POST OFFICE: Rs 50,000 · SENIOR: Rs 1,00,000
 Old papers have forty and fifty thousand. That changed in April twenty twenty-five. || OLD: 40,000 · senior 50,000, until 31 March 2025
-And now the trap in which very many fall. If the line is crossed, the tax is taken from the whole interest, not only from the part above. || above the line: 10% of the WHOLE INTEREST
+Now watch out for a trap that catches many students. Once the interest crosses the limit, tax is deducted on the whole interest, not just the part above. || above the line: 10% of the WHOLE INTEREST
 A clerk of thirty gets fifty-five thousand of interest on his deposit. How much does the bank keep? || AGE 30, FD INTEREST 55,000: TDS? || 11
 Five thousand five hundred. Ten per cent of all fifty-five thousand. || 55,000 × 10% = Rs 5,500, not 500
 And our aunt this year, with one lakh twenty-five thousand? || AGE 70, FD INTEREST 1,25,000: TDS? || 10
@@ -72,7 +72,7 @@ A tour package to a foreign country, two per cent. || OVERSEAS TOUR PACKAGE: 2%
 And for money sent abroad under the Liberalised Remittance Scheme above ten lakh in a year, TCS is two per cent for studies and medical treatment, and twenty per cent for everything else. || MONEY SENT ABROAD, above Rs 10 LAKH: 2% studies, medical · 20% other
 Some buyers are free from it. The Central government and the States, government companies, and embassies. || FREE: GOVERNMENTS, PUBLIC SECTOR COMPANIES, EMBASSIES
 Also a factory that needs the goods for its own production and signs a declaration for it. || and a MANUFACTURER, with a DECLARATION
-Once there was also a tax on every large sale of goods, above fifty lakh. It was struck out in April twenty twenty-five. || OLD: GOODS above Rs 50 LAKH, 206C(1H), 0.1%: gone since 1 April 2025
+Earlier, there was also a tax on large sales of goods above fifty lakh rupees. That was removed in April twenty twenty-five. || OLD: GOODS above Rs 50 LAKH, 206C(1H), 0.1%: gone since 1 April 2025
 And whoever forgets to collect pays one per cent interest for every month. || NOT COLLECTED: 1% INTEREST a MONTH
 A car dealer sells a car for twelve lakh. How much does he collect? || CAR Rs 12 LAKH: TCS? || 9
 Twelve thousand rupees. || 1% = Rs 12,000
@@ -96,7 +96,7 @@ None. The line is fifty thousand. || NO: line Rs 50,000 a month
 A trader takes one crore ten lakh in cash in a year. How much does the bank keep back? || CASH Rs 1.10 CRORE: TDS? || 12
 Twenty thousand. Two per cent of the ten lakh above the line. || 2% × 10,00,000 = Rs 20,000
 ## Five questions, the way the paper asks them
-Rajathi signs the list, and we take five questions, the way the paper asks them. First. From which bank interest is TDS deducted for a senior citizen? || 1. SENIOR CITIZEN, BANK INTEREST: above ? || 7
+Rajathi signs the list, and we take five questions, the way the paper asks them. First. Above what bank interest amount is TDS deducted for a senior citizen? || 1. SENIOR CITIZEN, BANK INTEREST: above ? || 7
 Above one lakh rupees. || Rs 1,00,000
 Second. Who is responsible for deducting the tax? || 2. TDS: whose DUTY? || 6
 The payer. || PAYER, DEDUCTOR
@@ -107,7 +107,7 @@ Twenty per cent. || 20%
 Fifth. Under which head is a dividend taxed? || 5. DIVIDEND: which HEAD? || 7
 Income from other sources. || INCOME FROM OTHER SOURCES
 ## From memory
-The slip lies on the counter again, and the aunt nods already. || M: TDS: PAYER keeps back → SALARY 392, average rate → FD 10% above 50,000, senior 1 lakh, on ALL → RENT 50,000 a month · PROPERTY 50 lakh, 1% · CASH 1 crore, 2% → no PAN 20% → TCS: SELLER collects, 394: scrap, liquor, timber 2% · car 1%
+The deposit slip is back on the counter, and the aunt nods with relief. || M: TDS: PAYER keeps back → SALARY 392, average rate → FD 10% above 50,000, senior 1 lakh, on ALL → RENT 50,000 a month · PROPERTY 50 lakh, 1% · CASH 1 crore, 2% → no PAN 20% → TCS: SELLER collects, 394: scrap, liquor, timber 2% · car 1%
 What is the difference between TDS and TCS? || TDS ↔ TCS = ? || 12
 In TDS the payer keeps a part back. In TCS the seller collects it on top. || PAYER keeps back · SELLER collects
 How much must the bank take from an interest above the line, from all of it or from the excess? || ABOVE THE LINE: 10% of ? || 8

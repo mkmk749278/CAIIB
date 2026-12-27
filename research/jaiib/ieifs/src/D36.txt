@@ -21,6 +21,7 @@ Someone who starts at eighteen pays forty-two rupees a month for the smallest pe
 Someone who starts at forty pays much more, two hundred and ninety-one up to one thousand four hundred and fifty-four rupees. || START AT 40: Rs 291 to Rs 1,454 a month
 You see why one should not wait. || Early start = small payment
 The bank auto-debits the money from the account, every month, every three months, or every six months. || AUTO-DEBIT: monthly · quarterly · half-yearly
+A savings account in the post office will do as well. || BANK or POST OFFICE savings account
 And if there is nothing in the account? Then she pays later, with one rupee a month for every hundred. Even this goes into her own pot. || LATE: Rs 1 per month for every Rs 100, into her own pension
 When she dies, her husband gets the same pension. And after both, the saved money goes to the nominee. || AFTER HER: the SPOUSE, the same pension → then the money to the NOMINEE
 Up to which age can one join the Atal Pension Yojana? || APY: join up to? || 6
@@ -47,6 +48,7 @@ Now let us move to the National Pension System, N-P-S. Dr Shabnam, you get more 
 You may join from eighteen to seventy. The old books say sixty-five. || JOIN: 18 to 70 (old: 65)
 Indians abroad may join too, and overseas citizens. But no Hindu undivided family. || NRI and OVERSEAS CITIZENS of India: allowed · HINDU UNDIVIDED FAMILY: not allowed
 You get a twelve-digit number for life, the permanent retirement account number, PRAN, just like the twelve-digit U-A-N in provident fund. || PERMANENT RETIREMENT ACCOUNT NUMBER (PRAN): 12 DIGITS
+It goes with you when you change the job or the city. || PRAN is PORTABLE: job, sector, place
 So remember, PRAN belongs to the pension system, and U-A-N to the provident fund. || PRAN → NPS, PFRDA ↔ UAN → EPF, EPFO
 Who keeps the records? The central recordkeeping agencies. There are three, Protean, KFin and CAMS. || CENTRAL RECORDKEEPING AGENCIES: PROTEAN (formerly NSDL e-Gov) · KFINTECH · CAMS
 And then there are two drawers. Tier one is the real pension account. It is a must, and it stays shut till sixty. || TIER 1: compulsory · for old age · closed until 60

@@ -11,7 +11,7 @@ Five thousand rupees every year, for the next machine. Sankari has already paint
 How much will it be after four years, at eight per cent? You could count each payment by itself. But there is a shorter way for amounts that are always the same. || at 8%: how much after 4 years?
 Such a row of equal payments is an annuity. You will learn what it grows to, and what it is worth today. And you will see why it matters whether you pay on the first day or on the last. || ANNUITY: FUTURE VALUE · PRESENT VALUE · first day or last day?
 ## What an annuity is
-An annuity is a row of equal payments, at equal distances, for a fixed time. Five thousand, every year, four times. || ANNUITY = EQUAL payments · REGULAR intervals · FIXED number
+An annuity is a series of equal payments, made at equal intervals, for a fixed time. Five thousand, every year, four times. || ANNUITY = EQUAL payments · REGULAR intervals · FIXED number
 If the amounts differ, it is not an annuity, and you have to calculate each payment separately. || unequal amounts ✗ → one by one
 The rate has to stay the same, too. If each year has another rate, you also go one by one. || changing rates → one by one
 By the way, in later classes we will also see a related term called a forward rate, which is a rate for a future period built into today's rates. || FORWARD RATE: rate for a FUTURE period, implied in today's rates
@@ -34,11 +34,11 @@ Now the short way, in three steps. One point zero eight raised to the power of f
 Take away one, zero point three six zero five. Divide by the rate, zero point zero eight. That gives four point five zero six. || step 2: (1.360489 − 1) ÷ 0.08 = 4.506112
 And times five thousand, you are at the same amount. || step 3: × 5,000 = Rs 22,530.56
 So remember the order: compound one plus the rate, minus one, divided by the rate, times the payment. || FUTURE VALUE = C × [(1 + r)ⁿ − 1] ÷ r
-The number in the middle, four point five, is the future value factor of an annuity. It is always larger than the number of years. || FACTOR (FVIFA) > number of payments
+That middle number, four point five zero six, is the future value factor of an annuity. It is always larger than the number of years. || FACTOR (FVIFA) > number of payments
 Many papers give you exactly this sum with two lakh rupees at the end of every year, for ten years, at nine per cent. One point zero nine, multiplied by itself ten times, is two point three six seven four. || Rs 2,00,000 a year · 10 years · 9%: 1.09¹⁰ = 2.367364
 Minus one, by zero point zero nine, fifteen point one nine three. Times two lakh, about thirty lakh thirty-nine thousand rupees. || (2.367364 − 1) ÷ 0.09 = 15.19293 × 2,00,000 = Rs 30,38,586
 The same deposits at ten per cent would grow to about thirty-one lakh eighty-seven thousand. || at 10%: 15.937425 × 2,00,000 = Rs 31,87,485
-Now you, a short one. Twenty thousand rupees at the end of each year, for three years, at ten per cent. What is there in the end? || Rs 20,000 at the END of the year · 3 years · 10%? || 25
+Now you try a short one. Twenty thousand rupees at the end of each year, for three years, at ten per cent. What is the final amount? || Rs 20,000 at the END of the year · 3 years · 10%? || 25
 Sixty-six thousand two hundred rupees. One point three three one, minus one, by zero point one, is three point three one. || 0.331 ÷ 0.1 = 3.31 × 20,000 = Rs 66,200
 How much interest does the last payment earn in an ordinary annuity? || ORDINARY ANNUITY: interest on the LAST payment? || 7
 None. It comes on the last day. || NONE
@@ -57,7 +57,7 @@ Three steps again. For three years at ten per cent, one point one cubed is one p
 One minus this number, zero point two four eight seven. Divided by zero point one, two point four eight seven. || step 2: (1 − 0.751315) ÷ 0.10 = 2.486852
 Times ten thousand, twenty-four thousand eight hundred and sixty-nine rupees. That is a fair amount for today. || step 3: × 10,000 = Rs 24,868.52
 This factor, two point four eight seven, is the present value factor of an annuity. It is always smaller than the number of years. || PRESENT VALUE = C × [1 − 1 ÷ (1 + r)ⁿ] ÷ r · FACTOR (PVIFA) < number of payments
-For a single sum you use the small factor of one year only. For a row of equal payments, you use this one, which is all the small factors added up. || SINGLE SUM: PVIF · ROW of payments: PVIFA = the PVIFs added
+For a single sum arriving in a specific year, you use just that single year's discounting factor. For a series of equal payments, you use this annuity factor, which adds all those individual factors up. || SINGLE SUM: PVIF · ROW of payments: PVIFA = the PVIFs added
 And if the rate goes up, it gets smaller. Money that comes later is then worth less. || RATE up → FACTOR down
 Often the paper gives you the factor. Then it is only one multiplication. || factor GIVEN: just multiply
 Eight thousand rupees every year for five years, at eight per cent, and the factor is three point nine nine two seven. What is it worth today? || Rs 8,000 a year · 5 years · FACTOR 3.9927: TODAY? || 15
@@ -79,7 +79,7 @@ One lakh twenty-six thousand seven hundred and nineteen rupees. || 1,17,332 × 1
 Now let us test it at Vembar Bank in Vilathikulam. Jesintha has four customers in the morning, and Nazar must first say which kind it is, and then the number. || Vembar Bank, Vilathikulam
 A weaver will put ten thousand rupees away at the end of each year, for three years, at ten per cent. What does he get? || Rs 10,000 at the END · 3 years · 10%? || 20
 Thirty-three thousand one hundred rupees. || ORDINARY: 3.31 × 10,000 = Rs 33,100
-His wife does the same, but always on the first day of the year. And she? || same, at the BEGINNING? || 15
+His wife does the same, but always on the first day of the year. How much does she get? || same, at the BEGINNING? || 15
 Thirty-six thousand four hundred and ten. Ten per cent more. || DUE: 33,100 × 1.10 = Rs 36,410
 A school wants a prize of six thousand rupees every year, for ever. The bank gives six per cent. How much must be paid in today? || Rs 6,000 for ever · 6%: TODAY? || 12
 One lakh rupees. || PERPETUITY: 6,000 ÷ 0.06 = Rs 1,00,000

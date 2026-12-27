@@ -10,16 +10,16 @@
 Wait, do not switch off the television, Rukhmini's company is on it. That small green number at the bottom is her company's share price. || JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026
 She bought ten more on Friday, and asked whether they were hers on the same evening. No. They came on Monday, the next working day. || Bought on FRIDAY → hers on MONDAY
 And her second question was, what stops the market when everybody runs to the door? There is a switch for it. You will see it today. || Everybody sells: what stops it? CIRCUIT BREAKER
-First the old houses in which this happens, then the clock, the switch, the papers that hang in the shop window, and some words that the exam loves. || 1. The exchanges 2. Settlement and demat 3. Circuit breakers 4. The papers 5. Words of the market
+First, the stock exchanges where trading happens, then settlement timing, the circuit breaker switch, the instruments you can buy, and some market words that the exam loves. || 1. The exchanges 2. Settlement and demat 3. Circuit breakers 4. The papers 5. Words of the market
 ## The old houses
 A hundred and fifty years ago some brokers met under a banyan tree in Bombay. From this came the oldest stock exchange in Asia, BSE, in eighteen seventy-five. || BSE (BOMBAY STOCK EXCHANGE), 1875: OLDEST IN ASIA
 Then Calcutta, in nineteen hundred and eight. || CALCUTTA STOCK EXCHANGE, 1908
-In nineteen ninety came one for small and middle companies, which the large houses did not want. It was the Over the Counter Exchange of India. || OTCEI = OVER THE COUNTER EXCHANGE OF INDIA, 1990: SMALL and MEDIUM companies
+In nineteen ninety came an exchange for small and medium companies that the big exchanges did not want. It was the Over the Counter Exchange of India. || OTCEI = OVER THE COUNTER EXCHANGE OF INDIA, 1990: SMALL and MEDIUM companies
 Two years later the National Stock Exchange, NSE. || NSE (NATIONAL STOCK EXCHANGE), 1992
 And in Gujarat's GIFT City, India's international financial hub, there are two more exchanges; the first one there was India INX, and it belongs to BSE. || GIFT CITY: INDIA INX (promoted by BSE), the FIRST international exchange · NSE IX
 More than twenty past questions want them in the right order. BSE, Calcutta, the one over the counter, NSE, and GIFT City at the end. || ORDER: BSE 1875 → CALCUTTA 1908 → OTCEI 1990 → NSE 1992 → GIFT CITY 2016, 2017
 All of them are regulated by SEBI. || REGULATOR: SEBI
-There are three laws behind this market, one for securities contracts, one for SEBI, and one for depositories. A bill wants to make a single code out of them, but it is not yet a law. || SCRA 1956 · SEBI ACT 1992 · DEPOSITORIES ACT 1996 · Securities Markets Code: only a BILL
+Three separate laws govern this market: one for securities contracts, one for SEBI, and one for depositories. A bill proposes to merge them into a single code, though it is not yet a law. || SCRA 1956 · SEBI ACT 1992 · DEPOSITORIES ACT 1996 · Securities Markets Code: only a BILL
 An exchange is called an auction market. Everybody calls a price, and the best ones find each other. || AUCTION MARKET: buy and sell orders are matched
 Which one is the oldest in Asia? || Oldest exchange in Asia? || 6
 BSE. || BSE, 1875
@@ -62,7 +62,7 @@ In some preference shares, unpaid dividends add up, so what was not paid this ye
 The debenture you know. A lender, not an owner. || DEBENTURE: CREDITOR, fixed interest
 And there are baskets. An ETF is an Exchange Traded Fund, a basket of shares that you buy like one share. A REIT is a Real Estate Investment Trust, a basket of office buildings. And an InvIT is an Infrastructure Investment Trust, a basket of roads and power lines. || ETF = EXCHANGE TRADED FUND · REIT = REAL ESTATE INVESTMENT TRUST · InvIT = INFRASTRUCTURE INVESTMENT TRUST
 You can also buy bonus shares, given free to owners, and rights shares, offered first to existing owners, once they are listed, but not a treasury bill, because that belongs to the money market. || Rights and bonus shares: tradable · T-bill, CP, CD: MONEY market
-Now a small profit. Rukhmini bought fifty shares at two hundred and forty rupees, and paid sixty rupees of charges. || 50 × 240 + 60
+Now let us try a quick share-profit calculation like the exam asks. Rukhmini bought fifty shares at two hundred and forty rupees, and paid sixty rupees of charges. || 50 × 240 + 60
 That is twelve thousand and sixty in all. She sells them for three hundred each and gets fifteen thousand. || Cost 12,060 · sale 50 × 300 = 15,000
 So she has gained two thousand nine hundred and forty. Do not forget the charges. || PROFIT = 15,000 − 12,060 = Rs 2,940
 Who gets paid first when a company is closed, the preference share or the equity share? || Winding up: first preference or equity? || 6
@@ -72,11 +72,11 @@ Yes, on everything. || YES
 A hundred shares are bought at a hundred and eighty, with charges of two hundred. They are sold at two hundred. What is the gain? || 100 at 180, charges 200, sold at 200: profit? || 18
 The cost is eighteen thousand two hundred, the sale twenty thousand. A gain of one thousand eight hundred. || 20,000 − 18,200 = Rs 1,800
 ## Words that the exam loves
-You had the green shoe in the last class. Up to fifteen per cent of extra shares, to keep the price steady after listing. That rule has come up in twenty past questions, so it is worth repeating once more. || GREEN SHOE OPTION: over-allotment up to 15%, PRICE STABILISATION
+Now let us run through a few market terms the exam loves. First, you had the green shoe in the last class: up to fifteen per cent of extra shares, to keep the price steady after listing. That rule has come up in twenty past questions, so it is worth repeating once more. || GREEN SHOE OPTION: over-allotment up to 15%, PRICE STABILISATION
 A new word is the anchor investor. It is a large institution that buys one working day before the public offer opens. || ANCHOR INVESTOR: a qualified institution, buys 1 WORKING DAY BEFORE the issue opens
 Just as an anchor steadies a ship, an anchor investor gives other investors confidence. It must take at least ten crore, or two crore in an issue of a small company. || At least Rs 10 CRORE · small-company issue: Rs 2 CRORE
 When you buy or sell a share on the exchange, a small tax is charged, the securities transaction tax. It is a direct tax. || SECURITIES TRANSACTION TAX (STT): DIRECT tax on trades on an exchange
-Another basic term is the spot price, which is simply the price for immediate delivery today. || SPOT PRICE: price for immediate delivery
+Another basic term is the spot price, which is simply the current price for immediate delivery today, rather than on a future date. || SPOT PRICE: price for immediate delivery
 A share costs a hundred in Mumbai and a hundred and two elsewhere at the same second. Somebody buys here and sells there. This is arbitrage, a gain without risk, and it brings the prices together. || ARBITRAGE: buy and sell at the same time in two markets, no risk, prices come TOGETHER
 A speculator is different. He takes a risk and hopes. || SPECULATION: takes a RISK
 Another term you will hear often is large-cap, which means the hundred largest listed companies; their prices usually move more calmly than small ones. || LARGE-CAP: top 100 by market value, steadier

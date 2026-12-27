@@ -70,11 +70,11 @@ N014 · For the second decision you need a map of the sources. Some money is in 
 
 > 1 C: "sources of finance: INTERNAL · EXTERNAL"
 
-N015 · Inside is the profit that nobody took out. Retained earnings. And what is written off as depreciation, for no cash leaves the house for it.
+N015 · Inside the business is the profit that nobody took out, called retained earnings, plus the amount set aside as depreciation, because depreciation is only a book entry and no cash actually leaves the business.
 
 > 1 C: "INTERNAL: RETAINED EARNINGS · DEPRECIATION"
 
-N016 · Outside is everything else. Shares, debentures, loans, public deposits, an overdraft, the credit of the garlic dealer, factoring.
+N016 · Outside the business is everything else. Shares, debentures and loans. Public deposits, an overdraft and factoring. And the credit that the garlic dealer gives, called trade credit.
 
 > 1 C: "EXTERNAL: shares · DEBENTURES · term loans · public deposits · overdraft · TRADE CREDIT · FACTORING"
 
@@ -100,7 +100,7 @@ N021 · Long-term debentures. Or shares.
 
 ## What is it all for?
 
-N022 · Marimuthu knows what it is for. Profit, he says, as much as possible, this year.
+N022 · Now, what should be the main goal of all these financial decisions? Marimuthu thinks he knows: profit, he says, as much as possible, this year.
 
 > 1 C: "aim 1: PROFIT MAXIMISATION"
 
@@ -184,7 +184,7 @@ N041 · Today's.
 
 ## The price of fear
 
-N042 · Now to the fear. The bank pays Sankari seven per cent on a deposit, and she sleeps well. If the pickles brought only seven too, would she get up at four?
+N042 · Now let us look at risk. The bank pays Sankari seven per cent on a deposit, and she sleeps well. If the pickles brought only seven too, would she get up at four?
 
 > 1 C: "deposit 7% · pickles 7%?"
 
@@ -274,7 +274,7 @@ N063 · The third theory is the efficient market hypothesis: share prices alread
 
 > 1 C: "EFFICIENT MARKET HYPOTHESIS: WEAK: past prices · SEMI-STRONG: all PUBLIC information · STRONG: public and PRIVATE"
 
-N064 · And two gentlemen called Modigliani and Miller said, a cake does not grow if you cut it differently. In a perfect world without tax it does not matter for the value of a firm how much of it is borrowed.
+N064 · On the mix of debt and equity, two economists called Modigliani and Miller said a cake does not grow if you cut it differently: in a perfect world without tax, it does not matter for the value of a firm how much of it is borrowed.
 
 > 1 C: "MODIGLIANI-MILLER: no tax, perfect market → firm value does NOT depend on DEBT / EQUITY"
 
@@ -372,7 +372,7 @@ N086 · Sunk cost.
 
 ## From memory
 
-N087 · Leave the letter where it is, and collect it all.
+N087 · Leave the letter where it is, and let us wrap up two final points.
 
 > 1 M: INVEST · FINANCE · DIVIDEND · LIQUIDITY → INTERNAL: retained earnings, depreciation · EXTERNAL: the rest → aims: PROFIT < WEALTH → time value · incremental (sunk ✗, opportunity ✓) · cash, not profit → RISK-RETURN: risk-free + premium → UNSYSTEMATIC: diversify · SYSTEMATIC: beta → MARKOWITZ · CAPM · EFFICIENT MARKET · MM
 

@@ -7,7 +7,7 @@
 - Greeting / goodbye: fresh for D28.
 ===
 ## Opening
-Picture a rating ladder with nine rungs in front of you. Nobody has to climb it; we only use it to see how safe a bond is. || JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026
+Picture a rating ladder with eight rungs in front of you. Nobody has to climb it; we only use it to see how safe a bond is. || JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026
 Is there something above double A plus? Yes, one step, triple A. And from double B downwards, a careful investor like Mr Lakhera should keep away. || Above AA+: AAA · from BB on: keep away
 And nobody throws dice. Four or five people work for weeks, and then a committee votes. || Not dice: analysts + a RATING COMMITTEE
 Nisar needs forty crore for his factory, and he will sell bonds. So the agency comes to him. We go with it, and look at what it asks, how it decides, what the letters mean, and what the law wants of the agency. || 1. What they look at 2. The steps 3. The ladder 4. Outlook and watch 5. Rules and fees
@@ -47,7 +47,7 @@ A plus or a minus shows a little higher or lower on the same rung. || + and −:
 For debts of up to one year there is a shorter ladder. A one is the best, then two, three, four, and D. || SHORT-TERM, up to 1 year: A1 · A2 · A3 · A4 · D
 So A one is not a long-term rating. And on this short-term scale, you only get a plus, never a minus. || A1 = SHORT-TERM only · only "+"
 Sometimes you also see two letters in brackets after a rating. S-O is used for structured finance, where many loans are bundled together into one packet. || (SO): STRUCTURED finance
-And C-E means that somebody else guarantees the payment. || (CE): CREDIT ENHANCEMENT, a guarantee from outside
+And C-E, or credit enhancement, means that somebody else guarantees the payment. || (CE): CREDIT ENHANCEMENT, a guarantee from outside
 Which is the lowest letter of investment grade? || Lowest investment grade? || 6
 Triple B. || BBB
 What does D mean? || D? || 6
@@ -84,7 +84,7 @@ The company that is rated. || THE ISSUER
 May an analyst talk about the fee? || Analyst discusses the fee: allowed? || 6
 No. || NO
 ## Chandrapur, Pranhita Commercial Bank
-Now let us read four real looking lines. In Chandrapur, Mangala has a list of bonds at Pranhita Commercial Bank, and Sudhir may buy only investment grade. || Pranhita Commercial Bank, Chandrapur · only investment grade
+Now let us test this on four real-world bond entries at a bank desk. In Chandrapur, Mangala has a list of bonds at Pranhita Commercial Bank, and Sudhir may buy only investment grade. || Pranhita Commercial Bank, Chandrapur · only investment grade
 A cement company, triple B minus. May he buy? || BBB−: allowed? || 7
 Yes, it just makes the cut. || YES: still investment grade
 A sugar mill, double B plus. May he? || BB+: allowed? || 6

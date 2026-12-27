@@ -8,7 +8,7 @@
 ===
 ## Opening
 Asif, put the hammer down for half an hour, we want to talk about your six hundred and ten. || JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026
-The number goes from three hundred to nine hundred. It is kept by a credit information company. And once a year he may see it for free. Those were my questions. || SCORE: 300 to 900 · kept by a CREDIT INFORMATION COMPANY · FREE once a year
+From last time, here are the answers to those three questions: the number goes from three hundred to nine hundred, a credit information company keeps it, and once a year he may see it for free. || SCORE: 300 to 900 · kept by a CREDIT INFORMATION COMPANY · FREE once a year
 From seven hundred and fifty on, banks are pleased. With six ten they say no, or they want more interest. || 750 and more: GOOD
 Today we look at how the number is made, who keeps it, what a bank must report, and what Asif can do if it is wrong. Then we put score and rating side by side. || 1. How it is made 2. Four companies 3. What banks report 4. If it is wrong 5. Score or rating
 ## How is it made?
@@ -16,7 +16,7 @@ Nobody has sat with Asif. A program reads his past, and counts. This is credit s
 It wants to answer one question. How likely is it that he pays the next loan? || PURPOSE: will this person repay?
 Five things go in. Did he pay in time? This weighs most. || 1. PAYMENT HISTORY (most important)
 How much of his limit does he use? If the card allows one lakh and he always uses ninety-five thousand, that looks like need. || 2. CREDIT UTILISATION
-How long has he had loans? Which kinds? And how often has he asked for new ones lately? || 3. LENGTH of history · 4. MIX of loans · 5. RECENT ENQUIRIES
+How long has he held loans? Does he have a healthy mix of loan types? And has he applied for too many new loans lately, which looks risky? || 3. LENGTH of history · 4. MIX of loans · 5. RECENT ENQUIRIES
 If a person never had a loan, there is no number. The report shows minus one, or no history. || −1 or NH = NO HISTORY
 That is not bad. The machine simply knows nothing about him. || Not bad, only unknown
 What is the range of the credit score? || Score: from … to …? || 6
@@ -45,7 +45,7 @@ In twenty fourteen a committee under Aditya Puri said, every lender must be a me
 Banks, finance companies, housing companies, co-operative banks. All. || Every credit institution
 And it must be cheap. At most ten thousand rupees to join each company, and five thousand every year. || FEES per company: joining up to Rs 10,000 · yearly up to Rs 5,000
 The data goes in one form, the same for all. The uniform credit reporting format, U-C-R-F. The Reserve Bank prescribes it. || UNIFORM CREDIT REPORTING FORMAT (UCRF), prescribed by RBI
-There are three. One for people, two for firms, three for microfinance. || FORM 1: consumer · FORM 2: commercial · FORM 3: microfinance
+This format has three versions: form one for people, form two for firms, and form three for microfinance. || FORM 1: consumer · FORM 2: commercial · FORM 3: microfinance
 And how often? Since July twenty twenty-six every week. On the ninth, the sixteenth, the twenty-third, and the last day of the month. || SINCE JULY 2026: WEEKLY (9th, 16th, 23rd, last day)
 Must the bank ask Asif whether it may report him? No. The law allows it already. || Customer's consent: NOT needed, the ACT allows it
 Which committee wanted every lender to join all four companies? || Join ALL companies: which committee? || 7
@@ -59,7 +59,7 @@ Now, what can Asif do if his credit report has a mistake? First, look. Each of t
 Looking at your own number does not make it worse. || Your own check does NOT lower the score
 And there it is. A card fee that he never owed, and beside it the word, settled. || Entry: "SETTLED"
 Settled means, he could not pay, and the bank gave up a part. That hurts for years. But he only had a disagreement over the bill. That must be marked as disputed. || SETTLED: bank gave up a part · DISPUTED: a quarrel about the bill
-So he writes to the bank. It has twenty-one days, and the company nine more. || CORRECTION: bank 21 DAYS + company 9 DAYS = 30 DAYS
+So he writes to the bank. The bank has twenty-one days to check, and the credit information company has nine more days to fix it. || CORRECTION: bank 21 DAYS + company 9 DAYS = 30 DAYS
 After thirty days without an answer he gets a hundred rupees for every further day. || Later than 30 days: Rs 100 A DAY to the customer
 How often can he see his report free of charge? || Free report: how often? || 6
 Once a year from each company. || ONCE A YEAR
@@ -79,7 +79,7 @@ The rating. || RATING
 Letters from triple A to D. Rating or score? || AAA to D: which? || 6
 Rating. || RATING
 ## Kalyan, Ulhas Commercial Bank
-Now let us test it at a loan desk. In Kalyan, Smita has four files at Ulhas Commercial Bank, and Parvez opens the first. || Ulhas Commercial Bank, Kalyan
+Now let us step away from Asif's shop and test this at a loan desk in Kalyan, where Smita has four files at Ulhas Commercial Bank and Parvez opens the first. || Ulhas Commercial Bank, Kalyan
 The report of a young nurse shows minus one. Is she a bad borrower? || Report shows −1: bad borrower? || 7
 No, she has no history. || NO HISTORY
 A shopkeeper paid a loan, but his report from another company does not show it. The lender was not a member there. Which committee ended that? || Loan missing, lender was not a member: which committee ended this? || 9

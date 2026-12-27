@@ -106,7 +106,7 @@ N023 · And if a company breaks the rules? The Reserve Bank can forbid it to tak
 
 > 1 C: "Breaks the rules → RBI can stop DEPOSITS and the SALE of its assets"
 
-N024 · Now net owned fund. We need to know how to count it. Take the shares that the owners have paid, and the free reserves.
+N024 · Now net owned fund. We need to know how to count it. Take the shares that the owners have paid for, and the free reserves, meaning past profits kept aside with no restriction.
 
 > 1 C: "OWNED FUND = paid-up equity + free reserves"
 
@@ -184,7 +184,7 @@ N042 · Paying for the shares that they buy. Forbidden too.
 
 > 1 C: "NO finance for their INVESTMENT in shares"
 
-N043 · And banks may not take over trade bills that finance companies have already discounted, except when a maker of lorries or scooters has sold to its dealer.
+N043 · And banks may not buy over trade bills that finance companies have already paid early at a discount, except when a maker of lorries or scooters has sold to its dealer.
 
 > 1 C: "NO rediscounting of their bills, except maker-to-dealer bills for VEHICLES"
 
@@ -268,7 +268,7 @@ N062 · How much can the ombudsman give? Up to thirty lakh rupees for the loss, 
 
 > 1 C: "UP TO Rs 30 LAKH for loss + UP TO Rs 3 LAKH for harassment"
 
-N063 · Older books say twenty lakh and one lakh.
+N063 · Do not get confused if older books still say twenty lakh and one lakh.
 
 > 1 C: "Old (2021): 20 lakh and 1 lakh"
 
@@ -374,7 +374,7 @@ N087 · Ten days, five thousand each. Fifty thousand rupees.
 
 ## Five questions, the way the paper asks them
 
-N088 · Rafiq cleans his glasses, he wants to hear this too. First. How much of the profit goes into the reserve fund every year?
+N088 · Rafiq cleans his glasses, he wants to hear five quick questions too. First. How much of the profit goes into the reserve fund every year?
 
 > 1 C: "1. Reserve fund: share of net profit?" · H: 6 s
 

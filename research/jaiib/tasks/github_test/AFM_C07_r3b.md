@@ -56,7 +56,7 @@ The same six lakh, forty per cent of sales, sixty-seven per cent of cost. Which 
 
 Sales.
 
-Sales one lakh thirty thousand two hundred, cost seventy thousand eight hundred. The gross profit ratio? (pause 15 seconds)
+Now pick up your calculator for an exam-style sum: sales are one lakh thirty thousand two hundred, and cost is seventy thousand eight hundred. What is the gross profit ratio? (pause 15 seconds)
 
 Forty-five point six two per cent.
 
@@ -104,7 +104,7 @@ A piece of land was sold once, and the net profit jumps to thirty per cent. Shou
 
 No. Next year there is no land to sell.
 
-Now the long form that the paper likes. Gross profit seventy-five thousand. The office costs fifteen thousand and selling twenty-six thousand. The interest is ten thousand, and an accident cost nine thousand.
+Now try a longer exam-style sum, jot these down if you can. Gross profit is seventy-five thousand, office costs are fifteen thousand, selling costs are twenty-six thousand, interest is ten thousand, and an accident cost nine thousand.
 
 And rent of fifteen thousand comes in. What is the net profit? (pause 13 seconds)
 
@@ -126,7 +126,7 @@ Divided by nine lakh? (pause 10 seconds)
 
 Twenty-six point six seven per cent. Return on capital employed, or return on investment.
 
-And only for Sankari? Then we take what is left after us and after the tax, and only her five lakh.
+Now what about return on equity, the return for Sankari alone? For that we take what is left after interest and tax, and divide by only her five lakh.
 
 One lakh fifty thousand divided by five lakh? (pause 8 seconds)
 

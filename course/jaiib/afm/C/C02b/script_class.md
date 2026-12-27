@@ -240,7 +240,7 @@ N055 · Only the third.
 
 > 1 C: "ONLY 3"
 
-N056 · How many per cent, and of how many years?
+N056 · What percentage of profit, and averaged over how many years?
 
 > 1 C: "? % of ? YEARS" · H: 7 s
 
@@ -258,7 +258,7 @@ N059 · Yes, because of the profit. One test is enough.
 
 ## Two keys in the finance department
 
-N060 · Someone inside the company has to manage all this money cleanly, so now we go up to the seventh floor to the chief financial officer. Below this chair there are two doors.
+N060 · Someone inside the company has to manage all this money cleanly, so now we go up to the seventh floor to the chief financial officer. Directly under the CFO sit two key roles.
 
 > 1 C: "CHIEF FINANCIAL OFFICER, CFO → 2 DOORS"
 
@@ -354,11 +354,11 @@ N082 · So today he sits at the table where the plans are made. He looks after r
 
 > 1 C: "TODAY: STRATEGIC PARTNER · GOVERNANCE · RISK · DIGITAL · ESG"
 
-N083 · The last one has even become a matter of price. A clean firm gets some money more cheaply.
+N083 · That last part even affects borrowing costs. A clean firm can raise funding more cheaply.
 
 > 1 C: "SUSTAINABILITY → COST OF CAPITAL"
 
-N084 · The passive writer of the past, or the active creator of value. Which one describes the finance manager of today?
+N084 · The passive record-keeper of the past, or the active creator of value. Which one describes the finance manager of today?
 
 > 1 C: "RECORD KEEPER or VALUE CREATOR: today?" · H: 7 s
 
@@ -388,7 +388,7 @@ N090 · A loan covenant.
 
 > 1 C: "COVENANT"
 
-N091 · The company had profits of four crore, six crore and eight crore. How much must it give for society?
+N091 · The company had profits of four crore, six crore, and eight crore. How much must it spend on CSR?
 
 > 1 C: "4 · 6 · 8 CRORE: CSR?" · H: 14 s
 

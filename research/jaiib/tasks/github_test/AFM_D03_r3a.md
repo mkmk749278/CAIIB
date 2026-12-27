@@ -72,7 +72,7 @@ How much must be paid by the fifteenth of December? (pause 6 seconds)
 
 Seventy-five per cent.
 
-From which amount on must one pay in advance? (pause 6 seconds)
+From what tax amount onwards must you pay advance tax? (pause 6 seconds)
 
 Ten thousand rupees.
 
@@ -224,7 +224,7 @@ Fifteen, forty-five, seventy-five, one hundred per cent.
 
 What is the difference between a timing difference and a permanent one? (pause 10 seconds)
 
-The one reverses later. The other never does, and causes no deferred tax.
+A timing difference reverses later. A permanent difference never does, and creates no deferred tax.
 
 Ponnusamy comes with a shoebox under his arm. In it there are receipts, for insurance, for the school, for the temple. Somebody told him that each of them is worth money.
 

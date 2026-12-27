@@ -8,7 +8,7 @@ The students watch a video, so a picture is on the screen while the voice speaks
 **Part 2: the fixes.** For each fault that matters, one line edit: `OLD: "<the exact sentence>"` then `NEW: "<better sentence>"` and one line why. Simple Indian English, words a teacher would say. Never change a fact, a name, a year, a count or a pause. A new line must not say, or hint at, the answer to a later question. Always give the five weakest lines, also when the scores are high: a report without any OLD / NEW edit is not counted.
 **Part 3: the pauses.** For every "(pause N seconds)": is the answer already given in the lines before it, or is the pause too short to think? List only the faults.
 
-Save your answer as `research/jaiib/tasks/github_test/answers/AFM_D06_r2b.md` on the branch `gemini/listen-2`.
+Save your answer as `research/jaiib/tasks/github_test/answers/AFM_D06_r2b.md` on the branch `gemini/listen-1`.
 
 ---
 
@@ -106,7 +106,7 @@ A belated return can be corrected as well.
 
 And if you wake up only after years? Then there is the updated return, with extra tax on top.
 
-For that you have forty-eight months, counted from the end of the year that follows the tax year. In the old law it began with twenty-four.
+For that you have forty-eight months, four full years, counted from the end of the year that follows the tax year. In the old law it began with twenty-four months.
 
 Somebody with four lakh of income files late. What is the fee? (pause 8 seconds)
 
@@ -120,11 +120,11 @@ How many months does the updated return have? (pause 6 seconds)
 
 Forty-eight.
 
-Before you write, look at what the State already knows. There is a statement with your salary, your interest and the tax that was deducted.
+Before you fill in any of these returns, check what the tax department already knows about you. There is a statement showing your salary, your interest, and the tax already deducted.
 
 It used to be form twenty-six A-S, and later the annual information statement, A-I-S. Now it is form one hundred and sixty-eight.
 
-And here a warning about three letters. I-T-R is this return. S-T-R is something quite different, the report about a suspicious transaction.
+Before we move to refunds, one quick exam-trap warning about two look-alike three-letter names. I-T-R is this income tax return, while S-T-R is something quite different, a suspicious transaction report.
 
 A bank sends that to the Financial Intelligence Unit, within seven days after the suspicion is firm.
 
@@ -132,7 +132,7 @@ Where is an S-T-R sent, to the income-tax department or to the Financial Intelli
 
 To the Financial Intelligence Unit.
 
-The aunt's return is in, and now she waits for her twelve thousand. When may the office keep it?
+Now suppose Aunt Valliammai's return is in, and she is waiting for her twelve thousand rupee refund. When is the tax office allowed to hold that refund back?
 
 First, if she still owes tax from an earlier year. The office may set the one against the other. But it must tell her in writing before.
 
@@ -148,7 +148,7 @@ And if somebody owes tax and simply does not pay? Then the Tax Recovery Officer 
 
 He draws up a statement of what is owed. It is form one hundred and fifty-three.
 
-With it he may sell movable property. He may sell immovable property, like land and houses. And he may appoint a receiver who manages the property and collects its income.
+With it he may sell movable property like vehicles or gold, sell immovable property like land and houses, or appoint a receiver who manages the property and collects its income.
 
 In the old law there was a fourth way, prison. That was struck out by the Finance Act of twenty twenty-six.
 
@@ -158,7 +158,7 @@ Selling the car, selling the house, arrest. Which one is no longer possible for 
 
 Arrest.
 
-Now let us test you in Mettupalayam, where the little train to the mountains starts. At Pillur Bank, Jaffar helps pensioners with their returns, and Pandiammal sits beside him with a kettle.
+Now let us take a quick break from Aunt Valliammai's return and practise at Pillur Bank in Mettupalayam, where the little mountain train starts, Jaffar helps pensioners with their returns while Pandiammal sits beside him with a kettle.
 
 A teacher has only a salary, nine lakh. Which form? (pause 7 seconds)
 

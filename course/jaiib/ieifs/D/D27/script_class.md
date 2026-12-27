@@ -64,7 +64,7 @@ N013 · If the letters are for one bond, it is an instrument rating. If they are
 
 > 1 C: "INSTRUMENT RATING: one bond · ISSUER RATING: the whole company"
 
-N014 · A rating saves the investor all work of his own. Is that true?
+N014 · A rating saves the investor from doing any research of his own. Is that true?
 
 > 1 C: ""With a rating, no analysis is needed": true?" · H: 7 s
 
@@ -140,7 +140,7 @@ N031 · Now, how did credit rating begin? In America, people bought railway bond
 
 > 1 C: "1909: JOHN MOODY rates RAILWAY bonds, USA"
 
-N032 · India waited till eighty-seven. A committee under Vaghul wrote about the money market, and it said, we need such an agency.
+N032 · India waited until nineteen eighty-seven. A committee under Vaghul studied the money market and recommended setting up a credit rating agency.
 
 > 1 C: "VAGHUL COMMITTEE, 1987"
 
@@ -186,11 +186,11 @@ N042 · Next, what happens after a rating is given? Double A plus today does not
 
 > 1 C: "SURVEILLANCE: until the bond is repaid"
 
-N043 · If things go better, there is an upgrade. If they go worse, a downgrade.
+N043 · If the company's position improves, there is an upgrade. If it weakens, there is a downgrade.
 
 > 1 C: "UPGRADE · DOWNGRADE"
 
-N044 · Suppose the company is angry and does not answer any more. Then the agency goes on, and writes beside the rating, issuer not cooperating.
+N044 · Suppose the company is unhappy and stops sharing information. The agency still continues and marks the rating as issuer not cooperating.
 
 > 1 C: "ISSUER NOT COOPERATING: the rating continues"
 

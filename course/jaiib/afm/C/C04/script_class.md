@@ -70,7 +70,7 @@ N014 · Two. The stock is already inside, so you do not touch it.
 
 ## The acid test
 
-N015 · Now Zakira takes the jars out. Stock one lakh eighty thousand. And also what Sankari has paid ahead, the insurance, twenty thousand. You cannot get that back by Monday either.
+N015 · Now Zakira, the bank officer, takes the jars out. Stock is one lakh eighty thousand. She also removes prepaid expenses, like the insurance of twenty thousand that Sankari has paid ahead, because you cannot get that back by Monday either.
 
 > 1 C: "− STOCK 1,80,000 − PREPAID EXPENSES 20,000"
 
@@ -170,7 +170,7 @@ N038 · The quick ratio.
 
 ## The gap is the stock
 
-N039 · Now the trick that solves half of all the sums. Take the current ratio and subtract the quick ratio. What lies between them?
+N039 · Now let us learn a trick that solves half of all the sums. Both ratios divide by current liabilities, so if you take the current ratio and subtract the quick ratio, what lies between them?
 
 > 1 C: "CURRENT − QUICK = ?" · H: 7 s
 
@@ -270,15 +270,15 @@ N062 · If you type one point three three, you get four thousand nine hundred an
 
 ## How can she make it better?
 
-N063 · Sankari looks at her figures and asks, what can I do? The paper asks the same, and very often.
+N063 · Now Sankari looks at her figures and asks, how can I improve my current ratio? The exam asks this exact question very often.
 
 > 1 C: "how to IMPROVE the current ratio?"
 
-N064 · Bring long-term money in. A new share, or a loan for seven years. The cash rises, and the short debts stay.
+N064 · First, bring long-term money into the business, such as issuing new shares or taking a loan for seven years. Cash rises, while the short-term debts stay the same.
 
 > 1 C: "+ LONG-TERM funds: equity, long-term loan"
 
-N065 · Sell a machine that you do not need. Leave the profit in the business.
+N065 · You can also sell a machine that you do not need for cash, or leave the profit in the business instead of taking it out.
 
 > 1 C: "sell idle FIXED ASSETS · RETAIN profit"
 
@@ -416,7 +416,7 @@ N097 · Up.
 
 ## From memory
 
-N098 · Cover the figures with your hand, and say what stays.
+N098 · Now pause without looking at any figures, and recall the two main shortcuts.
 
 > 1 M: CURRENT = assets ÷ liabilities, norm 2 : 1 → QUICK = assets − STOCK − PREPAID ÷ liabilities, norm 1 : 1 (liquid, acid test) → gap × liabilities = STOCK → WORKING CAPITAL = (ratio − 1) × liabilities → improve: long-term money, sell idle assets, pay creditors if above 1
 

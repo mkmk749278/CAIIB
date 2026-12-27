@@ -8,8 +8,8 @@
 ===
 ## Opening
 Come up on the verandah, but do not touch the wall, there are old calendars on it. Every one of them is from a bank, and half of these banks do not exist any more. || JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · Rules as on 31 December 2026
-The first bank in India was the Bank of Hindustan, in seventeen seventy. That was the question. || FIRST BANK: BANK OF HINDUSTAN, 1770
-And the government took over fourteen banks in sixty-nine and six more in eighty, so that they would lend to farmers and small borrowers too. || NATIONALISED: 14 in 1969 · 6 in 1980
+The first bank in India was the Bank of Hindustan, in seventeen seventy. That exact fact has been asked in the exam. || FIRST BANK: BANK OF HINDUSTAN, 1770
+And the government took over fourteen banks in nineteen sixty-nine and six more in nineteen eighty, so that they would lend to farmers and small borrowers too. || NATIONALISED: 14 in 1969 · 6 in 1980
 More than a hundred past questions come from this wall. So we go slowly from the first calendar to the last, and then we practise the kind of question that nobody expects. || 1. Before 1947 2. State Bank 3. 1969 and 1980 4. Mergers 5. A strange question
 ## Before independence
 Bank of Hindustan, seventeen seventy, and long gone. || 1770: BANK OF HINDUSTAN
@@ -24,24 +24,24 @@ Punjab National Bank. || PUNJAB NATIONAL BANK, 1894
 ## The family of State Bank
 Now the three British banks. In nineteen twenty-one they become one, the Imperial Bank of India. || 1921: three banks → IMPERIAL BANK OF INDIA
 And on the first of July nineteen fifty-five, the Imperial Bank became the State Bank of India by an Act of Parliament. || 1 JULY 1955: IMPERIAL BANK → STATE BANK OF INDIA
-So if they ask for its oldest ancestor, go back the whole way. It is the bank in Calcutta, eighteen six. || OLDEST ANCESTOR of SBI: BANK OF CALCUTTA, 1806
+So if they ask for State Bank's oldest ancestor, go back the whole way to the Calcutta presidency bank, the Bank of Bengal, from eighteen oh six. || OLDEST ANCESTOR of SBI: BANK OF CALCUTTA, 1806
 Do not confuse this with the Reserve Bank. That one was nationalised in January forty-nine. || RBI: nationalised 1 JANUARY 1949
 What was the State Bank called just before fifty-five? || SBI before 1955? || 6
 Imperial Bank of India. || IMPERIAL BANK OF INDIA
 From how many banks was the Imperial Bank made? || Imperial Bank: from how many banks? || 6
 From three. || THREE
 ## Sixty-nine and eighty
-Mr Dubey was a young clerk then. On Saturday, the nineteenth of July nineteen sixty-nine, he read in the newspaper that he now worked for the government. || 19 JULY 1969
+Now jump forward to nineteen sixty-nine, when a young bank clerk named Mr Dubey opened his Saturday newspaper on the nineteenth of July and read that he now worked for the government. || 19 JULY 1969
 The banks belonged to big business houses, and they lent to big business houses. A farmer got almost nothing. || WHY: loans for FARMERS, small industry, villages
 So the government took over fourteen banks. How did it choose? By their deposits. All with fifty crore and more. || 1969: 14 BANKS · DEPOSITS of Rs 50 CRORE and more
 By deposits, not by capital. That is the trap. || TRAP: by DEPOSITS, not by capital
-And in April nineteen eighty came six more banks; this time the deposit line was two hundred crore. || 15 APRIL 1980: 6 BANKS · DEPOSITS of Rs 200 CRORE and more
+And on the fifteenth of April nineteen eighty came six more banks; this time the deposit line was two hundred crore. || 15 APRIL 1980: 6 BANKS · DEPOSITS of Rs 200 CRORE and more
 Nationalised means that the government owns at least fifty-one per cent. || NATIONALISED: government owns at least 51%
 Now the names. Learn just the six from eighty, because all the other nationalised banks are from sixty-nine. || LEARN THE SIX
 Andhra Bank. Corporation Bank. New Bank of India. || 1980: ANDHRA BANK · CORPORATION BANK · NEW BANK OF INDIA
 Oriental Bank of Commerce. Punjab and Sind Bank. And Vijaya Bank. || ORIENTAL BANK OF COMMERCE · PUNJAB AND SIND BANK · VIJAYA BANK
 Say them once with me, from south to north. Vijaya, Corporation, Andhra. New Bank, Oriental, Punjab and Sind. || VIJAYA · CORPORATION · ANDHRA · NEW BANK · ORIENTAL · PUNJAB AND SIND
-Everything else is from nineteen sixty-nine. The exam likes Dena Bank, Allahabad Bank, Syndicate Bank, and UCO Bank, which is headquartered in Kolkata. || 1969: DENA · ALLAHABAD · SYNDICATE · UCO · CANARA · UNION · BANK OF INDIA · BARODA · and others
+Everything else is from nineteen sixty-nine. The exam often asks about Dena Bank, Allahabad Bank, Syndicate Bank, and UCO Bank, and one extra detail the exam likes is that UCO Bank's head office is in Kolkata. || 1969: DENA · ALLAHABAD · SYNDICATE · UCO · CANARA · UNION · BANK OF INDIA · BARODA · and others
 How large did the deposits have to be in sixty-nine? || 1969: deposits at least? || 6
 Fifty crore. || Rs 50 CRORE
 And in eighty? || 1980: deposits at least? || 6
@@ -59,7 +59,7 @@ In twenty seventeen State Bank takes in its five associate banks, and the women'
 Now the most frequent question of the whole module. April twenty nineteen. Dena Bank and Vijaya Bank go into Bank of Baroda. || 1 APRIL 2019: DENA + VIJAYA → BANK OF BARODA
 Remember it with one word, D-V-B. Dena, Vijaya, Baroda. || D · V · B
 And in April twenty twenty, ten banks became four. || 1 APRIL 2020: 10 banks → 4
-Oriental Bank and United Bank of India go into Punjab National Bank. || ORIENTAL + UNITED BANK OF INDIA → PUNJAB NATIONAL BANK
+First, Oriental Bank and United Bank of India, careful, United Bank, not Union Bank, go into Punjab National Bank. || ORIENTAL + UNITED BANK OF INDIA → PUNJAB NATIONAL BANK
 Andhra Bank and Corporation Bank go into Union Bank of India. || ANDHRA + CORPORATION → UNION BANK OF INDIA
 Syndicate Bank goes into Canara Bank. And Allahabad Bank into Indian Bank. || SYNDICATE → CANARA BANK · ALLAHABAD → INDIAN BANK
 So out of twenty-seven public sector banks, counting State Bank, its associates, and the nationalised banks, twelve are left: State Bank and eleven others. || TODAY: 12 PUBLIC SECTOR BANKS
@@ -81,7 +81,7 @@ From private to public. || PRIVATE → PUBLIC
 And from New Bank of India to Oriental Bank, in seventy-nine? || New Bank of India → Oriental Bank, 1979? || 13
 From private to private. Both were taken only in eighty. || PRIVATE → PRIVATE
 ## Hospet, Tungabhadra Commercial Bank
-Now let us test this with a box of old service books. In Hospet, Basavaraj reads at Tungabhadra Commercial Bank, and Lalitha answers. Be faster than she is. || Tungabhadra Commercial Bank, Hospet
+Now let us leave the verandah for a minute and test this with a box of old service books at Tungabhadra Commercial Bank in Hospet, where Basavaraj reads the questions and Lalitha answers. Try to be faster than she is. || Tungabhadra Commercial Bank, Hospet
 Joined Imperial Bank in fifty. In which bank did this person work in fifty-six? || Imperial Bank 1950 → in 1956 it is? || 7
 State Bank of India. || STATE BANK OF INDIA
 Joined Vijaya Bank in twenty fifteen. In which bank in twenty twenty? || Vijaya Bank 2015 → in 2020 it is? || 7

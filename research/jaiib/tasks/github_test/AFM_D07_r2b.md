@@ -70,7 +70,7 @@ That is why the indirect tax is called regressive. It weighs more on small incom
 
 The income tax works the other way round. The rate rises with the income. That is called progressive.
 
-And yet the books praise the indirect tax for one thing, and the paper asks for it. It makes spending more expensive, so people save more. And from savings come new factories.
+And yet the books praise one of these two families for a surprising reason, and the paper asks for it. Taxing goods makes spending more expensive, so people save more, and from savings come new factories.
 
 So which of the two families is called more growth-oriented? (pause 8 seconds)
 
@@ -112,7 +112,7 @@ If you are in a Union Territory without a legislature of its own, for example in
 
 And if the thing crosses a State border, or is imported from abroad? Then there is only one line on the bill, the integrated one, IGST. The Centre collects it, and passes the State's share on to the State that uses the thing.
 
-So the rate stays the same. Eighteen is either nine and nine, or eighteen at once.
+So the total rate stays the same, just like the aunt's mixer at eighteen per cent, which is either nine and nine inside the State, or eighteen at once across States.
 
 A phone maker sells phones for five lakh to a customer in another State. Which tax, and how much, at eighteen per cent? (pause 12 seconds)
 
@@ -132,7 +132,7 @@ Tobacco and pan masala did not change on that day. They were left for a later da
 
 Cigarettes and bidis belong to them.
 
-Bank charges, for a transfer or for a loan file, have the standard rate.
+Bank charges, for a transfer or for a loan file, attract that standard eighteen per cent rate.
 
 Which two rates have disappeared? (pause 8 seconds)
 
@@ -148,7 +148,7 @@ They vote, but the votes do not weigh the same. The Centre has one third. All St
 
 And a decision needs three quarters of the weight. So neither side can push anything through alone.
 
-A few things have stayed outside. Alcohol for drinking is outside for good.
+Even with the Council deciding rates, a few things have stayed outside GST altogether. Alcohol for drinking is outside for good.
 
 Five oil products are outside for now, until the Council names a day. Crude oil, diesel, petrol, natural gas, and aircraft fuel.
 
@@ -160,7 +160,7 @@ Petrol, packaged food, alcohol. Which one is under GST? (pause 7 seconds)
 
 The packaged food.
 
-Now let us test you in Kundadam, where the wind turbines stand between the goats. At Peranai Bank, Edison has a pile of bills, and Meenatchi holds one after the other against the light.
+Now let us step out of the shop for a quick bill-checking drill at Peranai Bank in Kundadam, where wind turbines stand between the goats, Edison has a pile of bills, and Meenatchi holds one after the other against the light.
 
 A pump for ten thousand rupees, sold within Tamil Nadu, at eighteen per cent. Which lines are on the bill? (pause 11 seconds)
 

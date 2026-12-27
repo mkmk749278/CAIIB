@@ -49,6 +49,7 @@ Before you begin, you put down a deposit, the initial margin. || INITIAL MARGIN
 And every evening it is settled. If the price went against you today, you pay today. This is called mark to market. || DAILY settlement: MARK TO MARKET
 So nobody can hide a big loss until the end. And the clearing corporation guarantees the rest. || CLEARING CORPORATION guarantees: hardly any default risk
 Currency futures run for twelve months at most, and only for seven permitted currency pairs. || CURRENCY FUTURES: up to 12 MONTHS · 7 PAIRS · settled in RUPEES
+Four of them are with the rupee, against the dollar, the euro, the pound and the yen. || 4 with the RUPEE: USD, EUR, GBP, JPY · 3 cross pairs
 The exchange has opening hours. Forwards between banks go on all night. || FUTURES: exchange hours · FORWARDS: 24 hours
 Now, how is the price of a future found? From today's price and the two interest rates. Take spot eighty-four rupees, India seven per cent, America five, for six months. || Spot 84 · India 7% · America 5% · 6 months
 For half a year this is three and a half per cent here, and two and a half there. || Half a year: 3.5% and 2.5%

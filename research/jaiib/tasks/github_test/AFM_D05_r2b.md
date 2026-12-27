@@ -50,7 +50,7 @@ And the one who receives loses nothing. In the return the amount is counted for 
 
 For this work the payer needs a number of his own, the TAN. It has ten characters, like the PAN.
 
-The PAN says who the taxpayer is. The TAN says who collects for the State.
+The PAN identifies the taxpayer. The TAN identifies who deducts or collects tax for the government.
 
 If a school pays its teachers, who needs the TAN for it? (pause 8 seconds)
 
@@ -78,7 +78,7 @@ For most people the line is fifty thousand rupees a year. For people of sixty an
 
 Old papers have forty and fifty thousand. That changed in April twenty twenty-five.
 
-And now the trap in which very many fall. If the line is crossed, the tax is taken from the whole interest, not only from the part above.
+Now watch out for a trap that catches many students. Once the interest crosses the limit, tax is deducted on the whole interest, not just the part above.
 
 A clerk of thirty gets fifty-five thousand of interest on his deposit. How much does the bank keep? (pause 11 seconds)
 
@@ -156,7 +156,7 @@ Some buyers are free from it. The Central government and the States, government 
 
 Also a factory that needs the goods for its own production and signs a declaration for it.
 
-Once there was also a tax on every large sale of goods, above fifty lakh. It was struck out in April twenty twenty-five.
+Earlier, there was also a tax on large sales of goods above fifty lakh rupees. That was removed in April twenty twenty-five.
 
 And whoever forgets to collect pays one per cent interest for every month.
 
@@ -198,7 +198,7 @@ A trader takes one crore ten lakh in cash in a year. How much does the bank keep
 
 Twenty thousand. Two per cent of the ten lakh above the line.
 
-Rajathi signs the list, and we take five questions, the way the paper asks them. First. From which bank interest is TDS deducted for a senior citizen? (pause 7 seconds)
+Rajathi signs the list, and we take five questions, the way the paper asks them. First. Above what bank interest amount is TDS deducted for a senior citizen? (pause 7 seconds)
 
 Above one lakh rupees.
 
@@ -218,7 +218,7 @@ Fifth. Under which head is a dividend taxed? (pause 7 seconds)
 
 Income from other sources.
 
-The slip lies on the counter again, and the aunt nods already.
+The deposit slip is back on the counter, and the aunt nods with relief.
 
 What is the difference between TDS and TCS? (pause 12 seconds)
 

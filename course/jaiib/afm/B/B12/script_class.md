@@ -1,6 +1,6 @@
 # B12 · "Where did the money go?" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 32 of 32 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 7 / 8 / 9 / 8 and 8 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B5.1 and B5.3 (cash flow statement).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · rules as on 31 December 2026". AS 3; Ind AS 7; Companies Act, 2013, section 2(40).
 - Story: Porunai Bank and Sankari's yard: Thenmozhi, Ponnusamy, Sankari, Zakira. Case: Chinnar Bank, Pennagaram: Rekha, Farook.
@@ -14,7 +14,7 @@ N001 · Three buckets stand at the well in Sankari's yard, and today you may get
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · Rules as on 31 December 2026"
 
-N002 · Where did the money go, was the question. The profit cannot tell us, because it is made on the accrual basis. It counts a sale before the customer has paid.
+N002 · How can a company show a profit and still run out of cash? The profit figure cannot tell us, because it is made on the accrual basis, it counts a sale even before the customer has paid.
 
 > 1 C: "PROFIT: accrual basis ≠ CASH"
 
@@ -36,7 +36,7 @@ N006 · But companies also park money for a few weeks, in a treasury bill for ex
 
 > 1 C: "CASH EQUIVALENTS: short-term, highly liquid"
 
-N007 · The report must say what is inside, so much cash, so much in such papers, and it must agree with the balance sheet. Under Ind A-S seven even a bank overdraft that can be called back any day may count here.
+N007 · The report must say what is inside, so much cash, so much in such papers, and it must agree with the balance sheet. Under the newer standard, Ind A-S seven, even a bank overdraft that can be called back any day may count here.
 
 > 1 C: "DISCLOSE the COMPONENTS, reconciled with the BALANCE SHEET · Ind AS 7: bank OVERDRAFT repayable on demand"
 
@@ -94,294 +94,302 @@ N020 · Third bucket. Who gave her the money? Owners and lenders. It comes in, a
 
 > 1 C: "3. FINANCING: OWNERS' capital and BORROWINGS"
 
-N021 · Issue of shares, debentures, a loan. Paying back the loan, buying back shares, and the dividend.
+N021 · And one payment can fall into two buckets. If she pays a loan instalment, the principal is financing, but the interest may stand elsewhere.
+
+> 1 C: "ONE payment, TWO buckets possible: PRINCIPAL ↔ INTEREST"
+
+N022 · Issue of shares, debentures, a loan. Paying back the loan, buying back shares, and the dividend.
 
 > 1 C: "issue / redemption of SHARES, DEBENTURES · loans · BUY-BACK · DIVIDEND PAID"
 
-N022 · There is no fourth bucket. If the paper offers you speculative activities, you know what to do.
+N023 · There is no fourth bucket. If the paper offers you speculative activities, you know what to do.
 
 > 1 C: "✗ "SPECULATIVE activities""
 
-N023 · Now quickly, one after the other. The wages of the women in the yard?
+N024 · Now quickly, one after the other. The wages of the women in the yard?
 
 > 1 C: "WAGES: which activity?" · H: 6 s
 
-N024 · Operating.
+N025 · Operating.
 
 > 1 C: "OPERATING"
 
-N025 · Sale of an old machine?
+N026 · Sale of an old machine?
 
 > 1 C: "SALE of an old machine?" · H: 6 s
 
-N026 · Investing.
+N027 · Investing.
 
 > 1 C: "INVESTING"
 
-N027 · A dividend is paid to the shareholders?
+N028 · A dividend is paid to the shareholders?
 
 > 1 C: "DIVIDEND PAID?" · H: 6 s
 
-N028 · Financing.
+N029 · Financing.
 
 > 1 C: "FINANCING"
 
-N029 · The company pays for a building that it puts up itself?
+N030 · The company pays for a building that it puts up itself?
 
 > 1 C: "own BUILDING under construction?" · H: 6 s
 
-N030 · Investing.
+N031 · Investing.
 
 > 1 C: "INVESTING"
 
 ## The same thing in a bank
 
-N031 · Here is the place where the examiner smiles. For whom do you make this statement? For Sankari or for a bank?
+N032 · Here is the place where the examiner smiles. For whom do you make this statement? For Sankari or for a bank?
 
 > 1 C: "for a COMPANY or for a BANK?"
 
-N032 · Sankari pays interest to us. That is the price of borrowed money. So it goes into financing.
+N033 · Sankari pays interest to us. That is the price of borrowed money. So it goes into financing.
 
 > 1 C: "INTEREST PAID: ordinary company → FINANCING"
 
-N033 · We pay interest on savings accounts every day. That is our business. So for a bank it is operating.
+N034 · We pay interest on savings accounts every day. That is our business. So for a bank it is operating.
 
 > 1 C: "INTEREST PAID: BANK → OPERATING"
 
-N034 · The same with interest and dividend that come in. For her, investing. For a bank, operating.
+N035 · The same with interest and dividend that come in. For her, investing. For a bank, operating.
 
 > 1 C: "INTEREST / DIVIDEND RECEIVED: company → INVESTING · BANK → OPERATING"
 
-N035 · Loans to customers, deposits, and bonds that the dealer buys and sells every day, all of it is operating for a bank.
+N036 · Loans to customers, deposits, and bonds that the dealer buys and sells every day, all of it is operating for a bank.
 
 > 1 C: "BANK: loans, deposits, TRADING securities → OPERATING"
 
-N036 · And the dividend that is paid out? It goes to the owners, so in both a company and a bank it is financing.
+N037 · And the dividend that is paid out? It goes to the owners, so in both a company and a bank it is financing.
 
 > 1 C: "DIVIDEND PAID: always FINANCING, bank or not"
 
-N037 · Interest paid by a steel company. Which bucket?
+N038 · Interest paid by a steel company. Which bucket?
 
 > 1 C: "Steel company: INTEREST PAID?" · H: 6 s
 
-N038 · Financing.
+N039 · Financing.
 
 > 1 C: "FINANCING"
 
-N039 · Interest paid by Porunai Bank?
+N040 · Interest paid by Porunai Bank?
 
 > 1 C: "Bank: INTEREST PAID?" · H: 6 s
 
-N040 · Operating.
+N041 · Operating.
 
 > 1 C: "OPERATING"
 
-N041 · And the bank buys a building for a new branch?
+N042 · And the bank buys a building for a new branch?
 
 > 1 C: "Bank buys a BRANCH building?" · H: 6 s
 
-N042 · Investing. That is not its daily business.
+N043 · Investing. That is not its daily business.
 
 > 1 C: "INVESTING"
 
 ## The sum
 
-N043 · Now the first bucket in figures. There are two ways. The direct one looks at every payment, what came in from customers, what went out.
+N044 · Now the first bucket in figures. There are two ways. The direct one looks at every payment, what came in from customers, what went out.
 
 > 1 C: "DIRECT method: gross RECEIPTS and PAYMENTS"
 
-N044 · The indirect one starts with the profit and repairs it. Both give the same answer. Does the choice change the other two buckets?
+N045 · Do not mix this statement with a cash budget. A budget looks ahead, and this statement looks back.
+
+> 1 C: "CASH BUDGET = forecast · CASH FLOW STATEMENT = the past"
+
+N046 · The indirect one starts with the profit and repairs it. Both give the same answer. Does the choice change the other two buckets?
 
 > 1 C: "INDIRECT method: start from PROFIT and adjust · other two buckets change?" · H: 6 s
 
-N045 · No.
+N047 · No.
 
 > 1 C: "NO: only OPERATING has two methods"
 
-N046 · Let us repair a profit. One lakh fifty thousand before tax.
+N048 · Let us repair a profit. One lakh fifty thousand before tax.
 
 > 1 C: "PROFIT before tax 1,50,000"
 
-N047 · In it there is depreciation, thirty thousand. That was a cost, but did anybody pay it to someone? No. So we add it back.
+N049 · In it there is depreciation, thirty thousand. That was a cost, but did anybody pay it to someone? No. So we add it back.
 
 > 1 C: "+ DEPRECIATION 30,000 (no cash went out)"
 
-N048 · Everything of that kind comes back. Patents written off, or a loss when a machine was sold. A gain on such a sale is taken off, for the money stands in the second bucket.
+N050 · Everything of that kind comes back. Patents written off, or a loss when a machine was sold. A gain on such a sale is subtracted from profit here, because the full sale money already stands in the second bucket, investing.
 
 > 1 C: "add back: AMORTISATION, LOSS on sale · subtract: GAIN on sale"
 
-N049 · Then we look at the yard. Customers owe her twenty-five thousand more than last year. Is that good for her cash?
+N051 · Then we look at the yard. Customers owe her twenty-five thousand more than last year. Is that good for her cash?
 
 > 1 C: "DEBTORS up 25,000: cash better or worse?" · H: 7 s
 
-N050 · Worse. She has sold, but the money is not there. Minus.
+N052 · Worse. She has sold, but the money is not there. Minus.
 
 > 1 C: "− 25,000"
 
-N051 · There are fewer jars on the shelf, fifteen thousand less. So she turned stock into money. Plus.
+N053 · There are fewer jars on the shelf, fifteen thousand less. So she turned stock into money. Plus.
 
 > 1 C: "STOCK down 15,000: + 15,000"
 
-N052 · And she owes her suppliers ten thousand more than last year. Plus or minus?
+N054 · And she owes her suppliers ten thousand more than last year. Plus or minus?
 
 > 1 C: "CREDITORS up 10,000: plus or minus?" · H: 7 s
 
-N053 · Plus.
+N055 · Plus.
 
 > 1 C: "+ 10,000"
 
-N054 · At last the income tax, thirty-five thousand, paid.
+N056 · At last the income tax, thirty-five thousand, paid.
 
 > 1 C: "− INCOME TAX paid 35,000"
 
-N055 · Type along with me. One lakh fifty thousand, plus thirty, minus twenty-five, plus fifteen, plus ten, minus thirty-five. What do you get?
+N057 · Add it up with me, step by step. One lakh fifty thousand, plus thirty, minus twenty-five, plus fifteen, plus ten, minus thirty-five. What do you get?
 
 > 1 C: "1,50,000 + 30,000 − 25,000 + 15,000 + 10,000 − 35,000 = ?" · H: 16 s
 
-N056 · One lakh forty-five thousand.
+N058 · One lakh forty-five thousand.
 
 > 1 C: "Rs 1,45,000 OPERATING CASH FLOW"
 
-N057 · If you ever forget the signs, one sentence helps. More money in stock and customers, less in the box.
+N059 · If you ever forget the signs, one sentence helps. More money in stock and customers, less in the box.
 
 > 1 C: "current ASSET up = cash DOWN · current LIABILITY up = cash UP"
 
-N058 · In the end, the three buckets together must explain the change in cash from last year to this year. If they do not, look for a mistake.
+N060 · In the end, the three buckets together must explain the change in cash from last year to this year. If they do not, look for a mistake.
 
 > 1 C: "OPERATING + INVESTING + FINANCING = change in cash = reconciled with the BALANCE SHEET"
 
 ## Who need not make it?
 
-N059 · All companies must prepare a cash flow statement, says the law, except four kinds that are exempt.
+N061 · All companies must prepare a cash flow statement, says the law, except four kinds that are exempt.
 
 > 1 C: "CASH FLOW STATEMENT: all companies except …"
 
-N060 · The one person company, the small company, the dormant one, and a young private company that counts as a start-up.
+N062 · The one person company, the small company, the dormant one, and a young private company that counts as a start-up.
 
 > 1 C: "ONE PERSON · SMALL · DORMANT · private START-UP"
 
-N061 · A listed company with a loss. Must it make one?
+N063 · A listed company with a loss. Must it make one?
 
 > 1 C: "LISTED company, with a loss: must it?" · H: 6 s
 
-N062 · Yes.
+N064 · Yes.
 
 > 1 C: "YES"
 
-N063 · And now the answer for the ready-mix company. Four crore of profit. Six crore stand with builders who have not paid. So it borrows for the wages.
+N065 · And remember that puzzle of a ready-mix concrete company with strong profits but no cash? Four crore of profit, yet six crore stand with builders who have not paid, so it has to borrow just for the wages.
 
 > 1 C: "profit 4 crore · customers owe 6 crore MORE → negative operating cash"
 
-N064 · A bank reads that before it reads the profit.
+N066 · A bank reads that before it reads the profit.
 
 > 1 C: "for a LENDER: cash first"
 
 ## Pennagaram, Chinnar Bank
 
-N065 · Now let us test you beside another waterfall. At Chinnar Bank in Pennagaram, Rekha reads the figures of a ready-made garments company, and Farook sorts them.
+N067 · Now let us leave Sankari's yard for a minute and practise at Chinnar Bank in Pennagaram, beside another waterfall, where Rekha reads the figures of a ready-made garments company and Farook sorts them.
 
 > 1 C: "Chinnar Bank, Pennagaram"
 
-N066 · Profit four lakh, depreciation sixty thousand. Creditors up by thirty thousand, stock up by seventy thousand. The operating cash flow?
+N068 · Profit four lakh, depreciation sixty thousand. Creditors up by thirty thousand, stock up by seventy thousand. The operating cash flow?
 
 > 1 C: "profit 4,00,000 · depreciation 60,000 · creditors + 30,000 · stock + 70,000: OPERATING?" · H: 16 s
 
-N067 · Four lakh twenty thousand.
+N069 · Four lakh twenty thousand.
 
 > 1 C: "4,00,000 + 60,000 + 30,000 − 70,000 = Rs 4,20,000"
 
-N068 · It sold an old machine for fifty thousand and bought a new one for one lakh. Investing?
+N070 · It sold an old machine for fifty thousand and bought a new one for one lakh. Investing?
 
 > 1 C: "sold 50,000 · bought 1,00,000: INVESTING?" · H: 9 s
 
-N069 · Minus fifty thousand.
+N071 · Minus fifty thousand.
 
 > 1 C: "− Rs 50,000"
 
-N070 · It lost eight thousand on the old machine. What happens to this loss in the first bucket?
+N072 · It lost eight thousand on the old machine. What happens to this loss in the first bucket?
 
 > 1 C: "LOSS on the sale 8,000: in operating?" · H: 8 s
 
-N071 · It is added back.
+N073 · It is added back.
 
 > 1 C: "+ 8,000"
 
-N072 · Farook puts the interest on our loan into operating. Right?
+N074 · Farook puts the interest on our loan into operating. Right?
 
 > 1 C: "garments company, INTEREST PAID → operating?" · H: 7 s
 
-N073 · Wrong. For a company that is not in finance it is financing.
+N075 · Wrong. For a company that is not in finance it is financing.
 
 > 1 C: "FINANCING"
 
 ## Five questions, the way the paper asks them
 
-N074 · Dry your hands, and answer. First. Which accounting standard is about cash flow?
+N076 · Dry your hands, and answer. First. Which accounting standard is about cash flow?
 
 > 1 C: "1. CASH FLOW STATEMENTS: which AS?" · H: 6 s
 
-N075 · A-S three.
+N077 · A-S three.
 
 > 1 C: "AS 3"
 
-N076 · Second. Which statement is not made on the accrual basis?
+N078 · Second. Which statement is not made on the accrual basis?
 
 > 1 C: "2. NOT on ACCRUAL basis: which statement?" · H: 6 s
 
-N077 · The cash flow statement.
+N079 · The cash flow statement.
 
 > 1 C: "CASH FLOW STATEMENT"
 
-N078 · Third. How many months may a cash equivalent run at most?
+N080 · Third. How many months may a cash equivalent run at most?
 
 > 1 C: "3. CASH EQUIVALENT: at most?" · H: 6 s
 
-N079 · Three, from the day of buying.
+N081 · Three, from the day of buying.
 
 > 1 C: "3 MONTHS from acquisition"
 
-N080 · Fourth. Money from issuing debentures. Which activity?
+N082 · Fourth. Money from issuing debentures. Which activity?
 
 > 1 C: "4. ISSUE OF DEBENTURES: which activity?" · H: 6 s
 
-N081 · Financing.
+N083 · Financing.
 
 > 1 C: "FINANCING"
 
-N082 · Fifth. Which company need not make this statement? One is enough.
+N084 · Fifth. Which company need not make this statement? One is enough.
 
 > 1 C: "5. EXEMPT: name one?" · H: 7 s
 
-N083 · A one person company, or a small one, or a dormant one.
+N085 · A one person company, or a small one, or a dormant one.
 
 > 1 C: "OPC · SMALL · DORMANT · private START-UP"
 
 ## From memory
 
-N084 · Tip out the buckets, but keep their names.
+N086 · Tip out the buckets, but keep their names.
 
 > 1 M: CASH + EQUIVALENTS (3 months from buying) → OPERATING: customers, suppliers, staff, tax → INVESTING: long-term assets → FINANCING: owners, lenders, dividend → BANK: interest = operating, dividend paid = still financing → INDIRECT: profit + depreciation + loss, assets up −, liabilities up + → exempt: OPC, small, dormant, start-up
 
-N085 · What lies in each of the three buckets?
+N087 · What lies in each of the three buckets?
 
 > 1 C: "Three buckets: what is in each?" · H: 14 s
 
-N086 · Daily business. Long-term assets. Owners and lenders.
+N088 · Daily business. Long-term assets. Owners and lenders.
 
 > 1 C: "OPERATING · INVESTING · FINANCING"
 
-N087 · And two things are added back to the profit although nobody paid them. Which ones, for example?
+N089 · And two things are added back to the profit although nobody paid them. Which ones, for example?
 
 > 1 C: "Added back to PROFIT: examples?" · H: 9 s
 
-N088 · Depreciation, and a loss on the sale of an asset.
+N090 · Depreciation, and a loss on the sale of an asset.
 
 > 1 C: "DEPRECIATION · LOSS ON SALE"
 
-N089 · Ponnusamy wipes his glasses. When I was young, he says, we did not have this statement. We had another one, on yellow paper. And with it I once caught a man who had bought a cinema with our crop loan.
+N091 · Ponnusamy wipes his glasses. When I was young, he says, we did not have this statement. We had another one, on yellow paper. And with it I once caught a man who had bought a cinema with our crop loan.
 
 > 1 C: "an older sheet, on YELLOW paper"
 
-N090 · How can a sheet of paper see a cinema, asks Thenmozhi.
+N092 · How can a sheet of paper see a cinema, asks Thenmozhi.
 
 > 1 C: "Which sheet shows money used for the WRONG thing?"

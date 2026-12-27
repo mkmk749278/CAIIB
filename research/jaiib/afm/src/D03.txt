@@ -26,7 +26,7 @@ No, on none of the three days, it paid only ten per cent by June, thirty by Sept
 And the rest came on the thirty-first of March. That is too late as well, the last day is the fifteenth. || REST by 31 MARCH: late, due 15 MARCH
 How much must be paid by the fifteenth of December? || by 15 DECEMBER: ? || 6
 Seventy-five per cent. || 75%
-From which amount on must one pay in advance? || ADVANCE TAX from which amount? || 6
+From what tax amount onwards must you pay advance tax? || ADVANCE TAX from which amount? || 6
 Ten thousand rupees. || Rs 10,000
 ## Firms
 Now let us look at taxpayers who are not individuals. If Sankari and her brother start a partnership, the firm pays tax on its own. || FIRM: pays its OWN tax
@@ -109,6 +109,6 @@ Think of the four dates and of the two profits. || M: ADVANCE TAX: 15 → 45 →
 How do the four steps of the advance tax go? || 4 STEPS = ? || 10
 Fifteen, forty-five, seventy-five, one hundred per cent. || 15 → 45 → 75 → 100%
 What is the difference between a timing difference and a permanent one? || TIMING or PERMANENT: difference? || 10
-The one reverses later. The other never does, and causes no deferred tax. || REVERSES | NEVER, no deferred tax
+A timing difference reverses later. A permanent difference never does, and creates no deferred tax. || REVERSES | NEVER, no deferred tax
 Ponnusamy comes with a shoebox under his arm. In it there are receipts, for insurance, for the school, for the temple. Somebody told him that each of them is worth money. || PONNUSAMY'S SHOEBOX: which RECEIPTS count?
 Some of them, says Mr Ganapathy. Let us empty the box. || next: DEDUCTIONS, 80C and its family

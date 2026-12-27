@@ -22,7 +22,7 @@ N003 · And her second question was, what stops the market when everybody runs t
 
 > 1 C: "Everybody sells: what stops it? CIRCUIT BREAKER"
 
-N004 · First the old houses in which this happens, then the clock, the switch, the papers that hang in the shop window, and some words that the exam loves.
+N004 · First, the stock exchanges where trading happens, then settlement timing, the circuit breaker switch, the instruments you can buy, and some market words that the exam loves.
 
 > 1 C: "1. The exchanges 2. Settlement and demat 3. Circuit breakers 4. The papers 5. Words of the market"
 
@@ -36,7 +36,7 @@ N006 · Then Calcutta, in nineteen hundred and eight.
 
 > 1 C: "CALCUTTA STOCK EXCHANGE, 1908"
 
-N007 · In nineteen ninety came one for small and middle companies, which the large houses did not want. It was the Over the Counter Exchange of India.
+N007 · In nineteen ninety came an exchange for small and medium companies that the big exchanges did not want. It was the Over the Counter Exchange of India.
 
 > 1 C: "OTCEI = OVER THE COUNTER EXCHANGE OF INDIA, 1990: SMALL and MEDIUM companies"
 
@@ -56,7 +56,7 @@ N011 · All of them are regulated by SEBI.
 
 > 1 C: "REGULATOR: SEBI"
 
-N012 · There are three laws behind this market, one for securities contracts, one for SEBI, and one for depositories. A bill wants to make a single code out of them, but it is not yet a law.
+N012 · Three separate laws govern this market: one for securities contracts, one for SEBI, and one for depositories. A bill proposes to merge them into a single code, though it is not yet a law.
 
 > 1 C: "SCRA 1956 · SEBI ACT 1992 · DEPOSITORIES ACT 1996 · Securities Markets Code: only a BILL"
 
@@ -222,7 +222,7 @@ N051 · You can also buy bonus shares, given free to owners, and rights shares, 
 
 > 1 C: "Rights and bonus shares: tradable · T-bill, CP, CD: MONEY market"
 
-N052 · Now a small profit. Rukhmini bought fifty shares at two hundred and forty rupees, and paid sixty rupees of charges.
+N052 · Now let us try a quick share-profit calculation like the exam asks. Rukhmini bought fifty shares at two hundred and forty rupees, and paid sixty rupees of charges.
 
 > 1 C: "50 × 240 + 60"
 
@@ -260,7 +260,7 @@ N060 · The cost is eighteen thousand two hundred, the sale twenty thousand. A g
 
 ## Words that the exam loves
 
-N061 · You had the green shoe in the last class. Up to fifteen per cent of extra shares, to keep the price steady after listing. That rule has come up in twenty past questions, so it is worth repeating once more.
+N061 · Now let us run through a few market terms the exam loves. First, you had the green shoe in the last class: up to fifteen per cent of extra shares, to keep the price steady after listing. That rule has come up in twenty past questions, so it is worth repeating once more.
 
 > 1 C: "GREEN SHOE OPTION: over-allotment up to 15%, PRICE STABILISATION"
 
@@ -276,7 +276,7 @@ N064 · When you buy or sell a share on the exchange, a small tax is charged, th
 
 > 1 C: "SECURITIES TRANSACTION TAX (STT): DIRECT tax on trades on an exchange"
 
-N065 · Another basic term is the spot price, which is simply the price for immediate delivery today.
+N065 · Another basic term is the spot price, which is simply the current price for immediate delivery today, rather than on a future date.
 
 > 1 C: "SPOT PRICE: price for immediate delivery"
 

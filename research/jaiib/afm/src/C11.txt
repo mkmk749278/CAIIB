@@ -16,7 +16,7 @@ A floating rate moves with something outside. Another name for it is variable ra
 The water on which the boat floats is called the benchmark. For most small borrowers it must be something that everybody can see, an external benchmark. || BENCHMARK · EXTERNAL benchmark
 For example the repo rate of the Reserve Bank, or the yield of treasury bills for three or six months. || REPO RATE · 3-MONTH, 6-MONTH TREASURY BILL yield · other benchmarks of FBIL
 Who must be linked to it? Floating loans to persons and families, and floating loans to micro, small and medium enterprises. Sankari's pickle workshop is one of them. || for floating RETAIL loans and floating MSME loans
-And how often must the bank look at the water again? At least once in three months. || RESET: at least once in 3 MONTHS
+And how often must the bank check the benchmark and reset the rate? At least once in three months. || RESET: at least once in 3 MONTHS
 On top of the benchmark the bank puts its own part, the spread. It is also called the margin. || LENDING RATE = BENCHMARK + SPREAD (margin)
 The repo rate is six per cent now. If the spread for Sankari is four per cent, she pays ten. || REPO 6% + SPREAD 4% = 10%
 In an older question you read the words base rate margin. It means the same thing, what the bank adds to its base rate to get the rate for the customer. || BASE RATE MARGIN: what is ADDED to the base rate
@@ -48,7 +48,7 @@ After a year you give back ten thousand. Ten per cent, says the man. Is it ten p
 Count again. You had only nine thousand in your hand, and you paid one thousand for it. One thousand by nine thousand is eleven point one per cent. || 1,000 ÷ 9,000 = 11.11%
 Interest that is taken off at the beginning is called front-end interest, or discount. || FRONT-END interest (discount): deducted at the START
 Interest that you pay at the end of each period, on money that you really received, is back-end interest. || BACK-END interest (normal): paid at the END of the period
-With the same rate on the paper, front-end always costs more. || same nominal rate: FRONT-END costs MORE
+For the same stated interest rate, front-end interest always costs the borrower more than back-end interest. || same nominal rate: FRONT-END costs MORE
 There is a formula as well: the rate as a decimal, divided by one minus the rate. Zero point one divided by zero point nine is again eleven point one per cent. || EFFECTIVE = r ÷ (1 − r) = 0.10 ÷ 0.90 = 11.11%
 Do banks do that too? Yes, when they discount a bill. A trader brings a bill for one lakh that will be paid in three months. The bank takes its interest off, and pays out the rest. || BILL DISCOUNTING = FRONT-END interest
 Treasury bills, commercial paper and certificates of deposit work in the same way. You buy them for less, and get the full amount in the end. || also: TREASURY BILLS · COMMERCIAL PAPER · CERTIFICATES OF DEPOSIT
@@ -59,7 +59,7 @@ Front-end. || FRONT-END
 Twenty per cent, front-end, for one year. What does it really cost? || FRONT-END 20% · 1 year: EFFECTIVE? || 15
 Twenty-five per cent. Twenty by eighty. || 0.20 ÷ 0.80 = 25%
 ## Day by day
-Now to savings accounts. The balance goes up and down the whole month. On which balance should the bank count its interest? || SAVINGS: the balance changes every day
+Now let us move to our third topic, savings account interest. Because your balance goes up and down through the whole month, on which balance should the bank calculate interest? || SAVINGS: the balance changes every day
 On each daily balance, for as many days as it stood there. You multiply the balance by its days, and this is called a product. || PRODUCT = BALANCE × DAYS
 Then you add all the products, multiply by the rate, and divide by a hundred and by three hundred and sixty-five. || INTEREST = SUM OF PRODUCTS × RATE ÷ (100 × 365)
 Isakki's own account in April. For ten days there are twenty thousand rupees in it, then for ten days thirty-five thousand, and for the last ten days twenty-five thousand. || APRIL: 20,000 × 10 · 35,000 × 10 · 25,000 × 10

@@ -45,7 +45,7 @@ Now, imagine that you have forgotten a deposit. You notice it yourself, in Octob
 For nine months after the end of the tax year that costs nothing. After that there is a fee, again one thousand or five thousand. || within 9 MONTHS: free · later: FEE Rs 1,000 or 5,000 (Finance Act, 2026)
 A belated return can be corrected as well. || a BELATED RETURN can be REVISED too
 And if you wake up only after years? Then there is the updated return, with extra tax on top. || UPDATED RETURN: with ADDITIONAL TAX
-For that you have forty-eight months, counted from the end of the year that follows the tax year. In the old law it began with twenty-four. || 48 MONTHS from the end of the NEXT financial year, section 263(6) (old: 139(8A), first 24)
+For that you have forty-eight months, four full years, counted from the end of the year that follows the tax year. In the old law it began with twenty-four months. || 48 MONTHS from the end of the NEXT financial year, section 263(6) (old: 139(8A), first 24)
 Somebody with four lakh of income files late. What is the fee? || INCOME 4 LAKH, LATE: FEE? || 8
 One thousand rupees. || Rs 1,000
 Which return do you send when you have found a mistake of your own, belated or revised? || own MISTAKE: BELATED or REVISED? || 8
@@ -53,14 +53,14 @@ Revised. || REVISED
 How many months does the updated return have? || UPDATED RETURN: months? || 6
 Forty-eight. || 48
 ## Before you send it
-Before you write, look at what the State already knows. There is a statement with your salary, your interest and the tax that was deducted. || ANNUAL STATEMENT: what the STATE already knows
+Before you fill in any of these returns, check what the tax department already knows about you. There is a statement showing your salary, your interest, and the tax already deducted. || ANNUAL STATEMENT: what the STATE already knows
 It used to be form twenty-six A-S, and later the annual information statement, A-I-S. Now it is form one hundred and sixty-eight. || OLD: 26AS, AIS → now FORM 168
-And here a warning about three letters. I-T-R is this return. S-T-R is something quite different, the report about a suspicious transaction. || ITR = income tax RETURN · STR = SUSPICIOUS TRANSACTION REPORT
+Before we move to refunds, one quick exam-trap warning about two look-alike three-letter names. I-T-R is this income tax return, while S-T-R is something quite different, a suspicious transaction report. || ITR = income tax RETURN · STR = SUSPICIOUS TRANSACTION REPORT
 A bank sends that to the Financial Intelligence Unit, within seven days after the suspicion is firm. || STR: BANK → FIU-IND, within 7 DAYS
 Where is an S-T-R sent, to the income-tax department or to the Financial Intelligence Unit? || STR goes to ? || 7
 To the Financial Intelligence Unit. || FIU-IND
 ## Money that comes back
-The aunt's return is in, and now she waits for her twelve thousand. When may the office keep it? || REFUND: when is it HELD BACK?
+Now suppose Aunt Valliammai's return is in, and she is waiting for her twelve thousand rupee refund. When is the tax office allowed to hold that refund back? || REFUND: when is it HELD BACK?
 First, if she still owes tax from an earlier year. The office may set the one against the other. But it must tell her in writing before. || OLD TAX due: SET-OFF, only after WRITTEN INTIMATION, section 438 (old: 245)
 Second, if her case is still being examined. Then it can wait for up to sixty days after the examination. For that the officer needs reasons in writing, and the consent of the Commissioner. || CASE open: WITHHOLD up to 60 DAYS · REASONS in writing + approval of the PRINCIPAL COMMISSIONER or COMMISSIONER
 Third, if the PAN is inoperative, for example because it was never linked to Aadhaar. Then there is no refund, and no interest for waiting either. || PAN INOPERATIVE: no REFUND, no INTEREST
@@ -69,13 +69,13 @@ Tell the taxpayer in writing. || WRITTEN INTIMATION
 ## Money that the State fetches
 And if somebody owes tax and simply does not pay? Then the Tax Recovery Officer comes. || TAX not paid: TAX RECOVERY OFFICER
 He draws up a statement of what is owed. It is form one hundred and fifty-three. || RECOVERY STATEMENT: FORM 153 (old: 57)
-With it he may sell movable property. He may sell immovable property, like land and houses. And he may appoint a receiver who manages the property and collects its income. || 1. MOVABLE property · 2. IMMOVABLE property · 3. a RECEIVER who manages it
+With it he may sell movable property like vehicles or gold, sell immovable property like land and houses, or appoint a receiver who manages the property and collects its income. || 1. MOVABLE property · 2. IMMOVABLE property · 3. a RECEIVER who manages it
 In the old law there was a fourth way, prison. That was struck out by the Finance Act of twenty twenty-six. || OLD 4th: ARREST and PRISON: omitted from 1 April 2026
 Careful with old answer keys then. Today it is three ways, not four. || section 413 (old: 222): 3 WAYS
 Selling the car, selling the house, arrest. Which one is no longer possible for old tax? || CAR · HOUSE · ARREST: which is gone? || 8
 Arrest. || ARREST
 ## Mettupalayam, Pillur Bank
-Now let us test you in Mettupalayam, where the little train to the mountains starts. At Pillur Bank, Jaffar helps pensioners with their returns, and Pandiammal sits beside him with a kettle. || Pillur Bank, Mettupalayam
+Now let us take a quick break from Aunt Valliammai's return and practise at Pillur Bank in Mettupalayam, where the little mountain train starts, Jaffar helps pensioners with their returns while Pandiammal sits beside him with a kettle. || Pillur Bank, Mettupalayam
 A teacher has only a salary, nine lakh. Which form? || SALARY 9 LAKH: FORM? || 7
 Form one, Sahaj. || ITR-1
 Her husband has a small shop and uses the presumptive way. Which form? || SHOP, PRESUMPTIVE: FORM? || 7

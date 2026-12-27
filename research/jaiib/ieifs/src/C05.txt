@@ -17,8 +17,9 @@ Deposits on demand, that is savings and current accounts. And deposits for a tim
 Loans come as a term loan, a running business limit called cash credit, an overdraft, or paying a trade bill early, called discounting a bill. || LOANS: term loan · cash credit · overdraft · bill discounting
 Everything else is secondary. It sends money, collects cheques, gives guarantees, rents lockers, and sells insurance. || SECONDARY: transfers · collection · guarantees · lockers · insurance
 And by lending, a bank creates new deposits, each loan spent comes back into the banking system as someone else's deposit. || By lending, banks CREATE CREDIT
-Around it there are helpers that are asked by name. IMPS, the immediate payment service. It works day and night, up to five lakh rupees at once. || IMPS = IMMEDIATE PAYMENT SERVICE: 24 × 7, up to Rs 5 LAKH, by NPCI
+Alongside these services are four banking terms often asked by name. First, IMPS, the immediate payment service, which works day and night up to five lakh rupees per transaction. || IMPS = IMMEDIATE PAYMENT SERVICE: 24 × 7, up to Rs 5 LAKH, by NPCI
 Then NACH, the national automated clearing house. If ten thousand instalments or salaries go out on one day, that is NACH. It replaced the old Electronic Clearing Service, or ECS. || NACH = NATIONAL AUTOMATED CLEARING HOUSE: BULK payments (EMI, SIP, salary) · replaced ECS
+It is run by the National Payments Corporation of India. || NACH: operated by NPCI
 The cash machine over there has no bank's name on it. It belongs to a company that is not a bank. This is a white label ATM. The first was Indicash, by Tata. || WHITE LABEL ATM: owned by a NON-BANK · first: INDICASH (Tata)
 And if two people do not trust each other, a bank holds the money between them until both have done their part. That is an escrow account. || ESCROW ACCOUNT: a neutral third party holds the money
 Which two functions are primary? || Primary functions: two? || 7
@@ -35,6 +36,7 @@ Five lakh, that is a number from ninety years ago. It is still the right answer.
 But if you want to open a new large bank today, a universal bank, you need one thousand crore; earlier it was five hundred crore. || NEW UNIVERSAL BANK: Rs 1,000 CRORE (old: Rs 500 crore), since 3 December 2026
 So read the question. In the list, five lakh. A new licence, a thousand crore. || LIST → 5 LAKH · LICENCE → 1,000 CRORE
 A scheduled bank keeps its cash reserve under section forty-two of the Reserve Bank of India Act, while a non-scheduled bank keeps it under section eighteen of the Banking Regulation Act. || CASH RESERVE: section 42 RBI ACT ↔ section 18 BANKING REGULATION ACT
+And a non-scheduled bank cannot normally borrow from the Reserve Bank. || NON-SCHEDULED: normally NO LOANS from the RBI
 And only the scheduled one can normally borrow from the Reserve Bank. || NON-SCHEDULED: no normal borrowing from the RBI
 And the minimum capital requirement for any banking company is laid down in section eleven of the Banking Regulation Act. || MINIMUM CAPITAL of a banking company: SECTION 11, BANKING REGULATION ACT
 How much capital and reserves does a bank need to come into the second schedule? || Second Schedule: capital and reserves? || 7
@@ -56,10 +58,10 @@ Is a foreign bank in India scheduled or non-scheduled? || Foreign bank: schedule
 Scheduled. || SCHEDULED
 ## The smallest of them
 You will not find the local area bank here. There are only two in the whole country. || LOCAL AREA BANK: only 2 in India
-They were invented in ninety-six, so that the savings of a small area become loans in the same area. || SINCE 1996: local savings → local loans
+They were introduced in nineteen ninety-six, so that the savings of a small area become loans in the same area. || SINCE 1996: local savings → local loans
 Three districts at most, and they must touch each other. Capital of at least five crore. || At most 3 NEIGHBOURING districts · capital Rs 5 CRORE
 One is the Coastal Local Area Bank, the other Krishna Bhima Samruddhi. || COASTAL · KRISHNA BHIMA SAMRUDDHI
-And they are the example for a non-scheduled bank. || LOCAL AREA BANK = NON-SCHEDULED
+And they are the classic example of a non-scheduled bank. || LOCAL AREA BANK = NON-SCHEDULED
 In how many districts may a local area bank work? || Local area bank: how many districts? || 6
 In three at most. || 3
 How many of these banks are there today? || Local area banks today? || 6
@@ -93,7 +95,7 @@ No, five lakh. The thousand crore is for a new universal bank. || NO: Rs 5 LAKH
 The bus is on the bridge, so be quick. First. What does IMPS stand for? || 1. IMPS? || 6
 Immediate payment service. || IMMEDIATE PAYMENT SERVICE
 Second. In which year was the law for regional rural banks made? || 2. RRB Act: year? || 6
-Seventy-six. || 1976
+Nineteen seventy-six. || 1976
 Third. What holds the money between buyer and seller until both have done their part? || 3. Money held between two parties: which account? || 7
 An escrow account. || ESCROW ACCOUNT
 Fourth. How much capital does a local area bank need? || 4. Local area bank: capital? || 6

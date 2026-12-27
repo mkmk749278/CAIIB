@@ -31,8 +31,9 @@ If the time is in days, you divide by three hundred and sixty-five. || DAYS ÷ 3
 You try one. Twenty-four thousand rupees, at eight per cent simple interest, for nine months. How much interest? || Rs 24,000 · 8% · 9 months: INTEREST? || 15
 One thousand four hundred and forty rupees. A whole year would be one thousand nine hundred and twenty, and nine months are three quarters of it. || 1,920 × 9 ÷ 12 = Rs 1,440
 You can also turn the formula round. If the rate is missing, take the interest times a hundred, and divide by principal times years. || RATE = INTEREST × 100 ÷ (P × T)
+And if the simple interest for four years is given, divide by four first. One year of simple interest is the same as the first year of compound interest. || SI for 4 years ÷ 4 = 1 year = first year's CI
 And if the principal or the years are missing, it is the same. Interest times a hundred, divided by the two that you know. || P = INTEREST × 100 ÷ (R × T) · T = INTEREST × 100 ÷ (P × R)
-Isakki's sister put twenty thousand rupees away, and after three years she had got four thousand eight hundred as simple interest. That is one thousand six hundred a year on twenty thousand. || 4,800 ÷ 3 = 1,600 a year ÷ 20,000 = 8%
+Isakki's sister deposited twenty thousand rupees, and after three years she earned four thousand eight hundred as simple interest. That is one thousand six hundred a year on twenty thousand. || 4,800 ÷ 3 = 1,600 a year ÷ 20,000 = 8%
 So the rate was eight per cent. || RATE = 8%
 Sometimes one account has two rates. A bank may pay one rate on the first lakh of a savings account, and a higher one on the rest. That is differential interest. || DIFFERENTIAL INTEREST: different rates for different SLABS
 Say three per cent up to one lakh, and four per cent above it. Isakki's cousin has three lakh there for a year. || up to Rs 1 lakh: 3% · above: 4% · balance Rs 3 lakh
@@ -45,7 +46,7 @@ Zakira shows it to Sankari with a small amount. Ten thousand rupees at ten per c
 After one year eleven thousand. After two years twelve thousand one hundred. After three years thirteen thousand three hundred and ten. || 11,000 → 12,100 → 13,310
 With simple interest it would be thirteen thousand. The three hundred and ten more is interest on interest. || SIMPLE: 13,000 · COMPOUND: 13,310 → + 310
 So the two are equal for the first year, and after that compound interest runs ahead. || year 1: EQUAL · after that COMPOUND is higher
-How far ahead after two years? Principal, times the rate, times the rate again. For ten thousand at ten per cent that is one hundred rupees. || 2 YEARS: CI − SI = P × r × r = 10,000 × 0.1 × 0.1 = Rs 100
+How far ahead after two years? Principal times the rate as a decimal, times the rate as a decimal again. For ten thousand at ten per cent, ten thousand times zero point one times zero point one is one hundred rupees. || 2 YEARS: CI − SI = P × r × r = 10,000 × 0.1 × 0.1 = Rs 100
 Some papers give you the simple interest for four years and the compound interest for another time. Then begin with the simple one. Divide it by four, and you have the interest of one year. || simple interest of 4 YEARS ÷ 4 = interest of YEAR 1 → principal × rate
 On your calculator it is quick. Ten per cent means times one point one. Three years, so one point one times one point one times one point one. That is one point three three one. || 1.1 × 1.1 × 1.1 = 1.331
 Multiply it by the principal, and you have the amount. The formula says, principal times one plus r, to the power of n, where r is the rate written as a decimal, like zero point one for ten per cent. || AMOUNT = P × (1 + r)ⁿ
@@ -54,7 +55,7 @@ Fifteen thousand nine hundred and seventy-two rupees. || 12,000 × 1.331 = Rs 15
 Careful, the question before was for the amount. What is the compound interest alone? || and the COMPOUND INTEREST only? || 9
 Three thousand nine hundred and seventy-two. The amount minus the principal. || 15,972 − 12,000 = Rs 3,972
 ## A town grows like money
-You would not expect it in a paper for bankers, but one sum there is about people. A town has ten lakh people today, and it grows by five per cent every year. How many are there after two years? || TOWN: 10,00,000 people · + 5% a year
+You might not expect it in a banking paper, but one common question is about population growth. A town has ten lakh people today and grows by five per cent every year. How many are there after two years? || TOWN: 10,00,000 people · + 5% a year
 It is the same sum. The new children have children too, so a town grows like compound interest. || population = COMPOUND growth
 One point zero five times one point zero five is one point one zero two five. Times ten lakh, eleven lakh two thousand five hundred. || 1.05 × 1.05 = 1.1025 → 11,02,500
 For five years, multiply by one point zero five, five separate times. You get about twelve lakh seventy-six thousand. || 1.05⁵ = 1.27628 → 12,76,282
@@ -94,7 +95,7 @@ Three per cent. || about 3%
 Now let us test all of it in another town. In Gummidipoondi, Rukmani and Zubair of Arani Bank have four customers on the bench, and each of them wants a number. || Arani Bank, Gummidipoondi
 A fisherman wants forty thousand rupees for eight months, at six per cent simple interest. How much interest will he pay? || Rs 40,000 · 6% · 8 months, simple? || 15
 One thousand six hundred rupees. A year would be two thousand four hundred, and he needs two thirds of it. || 2,400 × 8 ÷ 12 = Rs 1,600
-A teacher puts fifty thousand away at eight per cent simple interest for three years. How much will be paid to her in the end, with her own money? || Rs 50,000 · 8% · 3 years, simple: AMOUNT? || 15
+A teacher deposits fifty thousand rupees at eight per cent simple interest for three years. What total amount will she receive at the end, including her principal? || Rs 50,000 · 8% · 3 years, simple: AMOUNT? || 15
 Sixty-two thousand. Twelve thousand is interest, and fifty thousand is her own. || 12,000 + 50,000 = Rs 62,000
 A shopkeeper leaves twenty thousand at ten per cent for two years, compounded every year. What is the amount? || Rs 20,000 · 10% · 2 years, compound? || 18
 Twenty-four thousand two hundred. || 20,000 × 1.21 = Rs 24,200

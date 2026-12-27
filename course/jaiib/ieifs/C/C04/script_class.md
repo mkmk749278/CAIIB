@@ -1,6 +1,6 @@
 # C04 · "Fourteen names on a Saturday" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 LOCKED (27 Dec 2026)** · 30 of 30 past questions · last two fresh listeners 9 / 9 / 9.5 / 9 and 9 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 30 of 30 past questions · last two fresh listeners 9 / 9 / 9.5 / 9 and 9 / 8 / 9 / 9 and 7 / 7 / 9 / 8 (clarity, flow, exam, keep watching)
 - Syllabus: C2.2 (evolution of banking: early banks, State Bank, nationalisation, mergers).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · rules as on 31 December 2026".
 - Story: Mr Dubey's (retired banker) verandah in Itarsi: Mythili, Deshraj, Anusuya. Case: Tungabhadra Commercial Bank, Hospet: Lalitha, Basavaraj.
@@ -14,11 +14,11 @@ N001 · Come up on the verandah, but do not touch the wall, there are old calend
 
 > 1 C: "JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · Rules as on 31 December 2026"
 
-N002 · The first bank in India was the Bank of Hindustan, in seventeen seventy. That was the question.
+N002 · The first bank in India was the Bank of Hindustan, in seventeen seventy. That exact fact has been asked in the exam.
 
 > 1 C: "FIRST BANK: BANK OF HINDUSTAN, 1770"
 
-N003 · And the government took over fourteen banks in sixty-nine and six more in eighty, so that they would lend to farmers and small borrowers too.
+N003 · And the government took over fourteen banks in nineteen sixty-nine and six more in nineteen eighty, so that they would lend to farmers and small borrowers too.
 
 > 1 C: "NATIONALISED: 14 in 1969 · 6 in 1980"
 
@@ -74,7 +74,7 @@ N015 · And on the first of July nineteen fifty-five, the Imperial Bank became t
 
 > 1 C: "1 JULY 1955: IMPERIAL BANK → STATE BANK OF INDIA"
 
-N016 · So if they ask for its oldest ancestor, go back the whole way. It is the bank in Calcutta, eighteen six.
+N016 · So if they ask for State Bank's oldest ancestor, go back the whole way to the Calcutta presidency bank, the Bank of Bengal, from eighteen oh six.
 
 > 1 C: "OLDEST ANCESTOR of SBI: BANK OF CALCUTTA, 1806"
 
@@ -100,7 +100,7 @@ N021 · From three.
 
 ## Sixty-nine and eighty
 
-N022 · Mr Dubey was a young clerk then. On Saturday, the nineteenth of July nineteen sixty-nine, he read in the newspaper that he now worked for the government.
+N022 · Now jump forward to nineteen sixty-nine, when a young bank clerk named Mr Dubey opened his Saturday newspaper on the nineteenth of July and read that he now worked for the government.
 
 > 1 C: "19 JULY 1969"
 
@@ -116,7 +116,7 @@ N025 · By deposits, not by capital. That is the trap.
 
 > 1 C: "TRAP: by DEPOSITS, not by capital"
 
-N026 · And in April nineteen eighty came six more banks; this time the deposit line was two hundred crore.
+N026 · And on the fifteenth of April nineteen eighty came six more banks; this time the deposit line was two hundred crore.
 
 > 1 C: "15 APRIL 1980: 6 BANKS · DEPOSITS of Rs 200 CRORE and more"
 
@@ -140,7 +140,7 @@ N031 · Say them once with me, from south to north. Vijaya, Corporation, Andhra.
 
 > 1 C: "VIJAYA · CORPORATION · ANDHRA · NEW BANK · ORIENTAL · PUNJAB AND SIND"
 
-N032 · Everything else is from nineteen sixty-nine. The exam likes Dena Bank, Allahabad Bank, Syndicate Bank, and UCO Bank, which is headquartered in Kolkata.
+N032 · Everything else is from nineteen sixty-nine. The exam often asks about Dena Bank, Allahabad Bank, Syndicate Bank, and UCO Bank, and one extra detail the exam likes is that UCO Bank's head office is in Kolkata.
 
 > 1 C: "1969: DENA · ALLAHABAD · SYNDICATE · UCO · CANARA · UNION · BANK OF INDIA · BARODA · and others"
 
@@ -210,7 +210,7 @@ N048 · And in April twenty twenty, ten banks became four.
 
 > 1 C: "1 APRIL 2020: 10 banks → 4"
 
-N049 · Oriental Bank and United Bank of India go into Punjab National Bank.
+N049 · First, Oriental Bank and United Bank of India, careful, United Bank, not Union Bank, go into Punjab National Bank.
 
 > 1 C: "ORIENTAL + UNITED BANK OF INDIA → PUNJAB NATIONAL BANK"
 
@@ -294,7 +294,7 @@ N068 · From private to private. Both were taken only in eighty.
 
 ## Hospet, Tungabhadra Commercial Bank
 
-N069 · Now let us test this with a box of old service books. In Hospet, Basavaraj reads at Tungabhadra Commercial Bank, and Lalitha answers. Be faster than she is.
+N069 · Now let us leave the verandah for a minute and test this with a box of old service books at Tungabhadra Commercial Bank in Hospet, where Basavaraj reads the questions and Lalitha answers. Try to be faster than she is.
 
 > 1 C: "Tungabhadra Commercial Bank, Hospet"
 

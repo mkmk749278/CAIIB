@@ -1,6 +1,6 @@
 # D07 · "Money that never goes back" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 23 of 23 past questions · last two fresh listeners 7 / 8.5 / 8.5 / 8.5 and 8 / 8.5 / 8.5 / 8.5 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D4.1, D4.6 (primary market; IPO, FPO, rights, bonus, preferential, composite issue; red herring prospectus).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026".
 - Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya; customer Nisar (workshop). Case: Denwa Commercial Bank, Hoshangabad: Suresh, Meenakshi.

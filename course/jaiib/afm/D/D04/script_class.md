@@ -166,7 +166,7 @@ N037 · But only for eight years, and only for higher studies.
 
 > 1 C: "up to 8 YEARS · HIGHER STUDIES"
 
-N038 · Then the receipt of the temple charity. For gifts to approved institutions it was eighty G, and today it is one hundred and thirty-three.
+N038 · Next is the temple charity receipt. For donations to approved institutions, it was eighty G, and today it is section one hundred and thirty-three.
 
 > 1 C: "DONATIONS: 80G → now SECTION 133"
 
@@ -228,7 +228,7 @@ N052 · The patent must have been registered on or after the first of April, two
 
 > 1 C: "PATENT registered from 1 APRIL 2003 · RESIDENT INDIVIDUAL, true and first INVENTOR"
 
-N053 · If she sells the patent for good, or sells the clips themselves, that is no royalty.
+N053 · If she sells the patent outright, or simply sells the clips themselves, that does not count as royalty.
 
 > 1 C: "SALE of the patent or of the product: NOT royalty"
 
@@ -254,7 +254,7 @@ N058 · Eighty Q-Q-B.
 
 ## Interest
 
-N059 · We come to our own shop, the bank. For the interest on a savings account you may take off up to ten thousand rupees. Eighty T-T-A, now section one hundred and fifty-three.
+N059 · Now we come to our own workplace, the bank. For savings account interest, you can deduct up to ten thousand rupees, that was eighty T-T-A, now section one hundred and fifty-three.
 
 > 1 C: "SAVINGS INTEREST: 80TTA → now SECTION 153 · up to Rs 10,000"
 
@@ -388,7 +388,7 @@ N090 · Fifty thousand.
 
 > 1 C: "Rs 50,000, 80TTB → 153"
 
-N091 · Fourth. For whom is eighty U?
+N091 · Fourth. Who can claim section eighty U?
 
 > 1 C: "4. 80U: for WHOM?" · H: 7 s
 

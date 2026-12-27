@@ -104,7 +104,7 @@ N022 · The thirtieth of May.
 
 ## Why we still count the old way
 
-N023 · Arul's company uses Ind A-S. Thenmozhi asks, why not our bank? It was planned. The Reserve Bank has put it off, until further notice.
+N023 · Next is accounting standards. Arul's company uses Ind A-S, the newer Indian accounting rules, so Thenmozhi asks, why not our bank? It was planned, but the Reserve Bank has put it off until further notice.
 
 > 1 C: "Ind AS for COMMERCIAL BANKS: DEFERRED till further notice"
 
@@ -170,7 +170,7 @@ N038 · Integrity.
 
 > 1 C: "INTEGRITY"
 
-N039 · How do we protect? One password is not enough, there must be a second proof. Data travels locked. That is encryption.
+N039 · Now, how do we protect these systems? One password is not enough, so we add a second proof to log in, and we lock data while it travels, which is called encryption.
 
 > 1 C: "TWO-FACTOR / MULTI-FACTOR authentication · ENCRYPTION · digital certificates (PKI)"
 
@@ -212,7 +212,7 @@ N048 · Once in twelve months.
 
 ## The digital doors
 
-N049 · At last the customer. She comes through five doors now, branch, cash machine, computer, telephone, app. If each door knows nothing of the other, that is multi-channel.
+N049 · Finally, let us look at how the customer reaches the bank. She comes through five doors now: branch, cash machine, computer, telephone, and app. If each door works separately and knows nothing of the other, that is multi-channel.
 
 > 1 C: "MULTI-CHANNEL: many doors, each for itself"
 
@@ -240,7 +240,7 @@ N055 · What it is good at is speed. You open the account in minutes, without a 
 
 > 1 C: "fast ONBOARDING · no BRANCHES, low cost · REAL-TIME view"
 
-N056 · And how does money travel electronically? You need three names. NEFT settles in half-hourly batches, like trains running day and night, forty-eight batches a day.
+N056 · Next, how does money move electronically across these channels? You need three names. First, NEFT settles in half-hourly batches, like trains running day and night, forty-eight batches a day.
 
 > 1 C: "NEFT: 24 × 7, 48 half-hourly BATCHES, net settlement"
 
@@ -260,7 +260,7 @@ N060 · RTGS.
 
 > 1 C: "RTGS"
 
-N061 · Beware of two thieves. One writes, with a false link, that is phishing. The other one calls, that is vishing.
+N061 · With electronic banking, customers must also beware of two common scams. When a fraudster writes to you with a false link, that is phishing; when they call you on the phone, that is vishing.
 
 > 1 C: "PHISHING: false mail or link · VISHING: false phone CALL"
 

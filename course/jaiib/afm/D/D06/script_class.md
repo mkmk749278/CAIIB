@@ -156,7 +156,7 @@ N035 · And if you wake up only after years? Then there is the updated return, w
 
 > 1 C: "UPDATED RETURN: with ADDITIONAL TAX"
 
-N036 · For that you have forty-eight months, counted from the end of the year that follows the tax year. In the old law it began with twenty-four.
+N036 · For that you have forty-eight months, four full years, counted from the end of the year that follows the tax year. In the old law it began with twenty-four months.
 
 > 1 C: "48 MONTHS from the end of the NEXT financial year, section 263(6) (old: 139(8A), first 24)"
 
@@ -186,7 +186,7 @@ N042 · Forty-eight.
 
 ## Before you send it
 
-N043 · Before you write, look at what the State already knows. There is a statement with your salary, your interest and the tax that was deducted.
+N043 · Before you fill in any of these returns, check what the tax department already knows about you. There is a statement showing your salary, your interest, and the tax already deducted.
 
 > 1 C: "ANNUAL STATEMENT: what the STATE already knows"
 
@@ -194,7 +194,7 @@ N044 · It used to be form twenty-six A-S, and later the annual information stat
 
 > 1 C: "OLD: 26AS, AIS → now FORM 168"
 
-N045 · And here a warning about three letters. I-T-R is this return. S-T-R is something quite different, the report about a suspicious transaction.
+N045 · Before we move to refunds, one quick exam-trap warning about two look-alike three-letter names. I-T-R is this income tax return, while S-T-R is something quite different, a suspicious transaction report.
 
 > 1 C: "ITR = income tax RETURN · STR = SUSPICIOUS TRANSACTION REPORT"
 
@@ -212,7 +212,7 @@ N048 · To the Financial Intelligence Unit.
 
 ## Money that comes back
 
-N049 · The aunt's return is in, and now she waits for her twelve thousand. When may the office keep it?
+N049 · Now suppose Aunt Valliammai's return is in, and she is waiting for her twelve thousand rupee refund. When is the tax office allowed to hold that refund back?
 
 > 1 C: "REFUND: when is it HELD BACK?"
 
@@ -246,7 +246,7 @@ N056 · He draws up a statement of what is owed. It is form one hundred and fift
 
 > 1 C: "RECOVERY STATEMENT: FORM 153 (old: 57)"
 
-N057 · With it he may sell movable property. He may sell immovable property, like land and houses. And he may appoint a receiver who manages the property and collects its income.
+N057 · With it he may sell movable property like vehicles or gold, sell immovable property like land and houses, or appoint a receiver who manages the property and collects its income.
 
 > 1 C: "1. MOVABLE property · 2. IMMOVABLE property · 3. a RECEIVER who manages it"
 
@@ -268,7 +268,7 @@ N061 · Arrest.
 
 ## Mettupalayam, Pillur Bank
 
-N062 · Now let us test you in Mettupalayam, where the little train to the mountains starts. At Pillur Bank, Jaffar helps pensioners with their returns, and Pandiammal sits beside him with a kettle.
+N062 · Now let us take a quick break from Aunt Valliammai's return and practise at Pillur Bank in Mettupalayam, where the little mountain train starts, Jaffar helps pensioners with their returns while Pandiammal sits beside him with a kettle.
 
 > 1 C: "Pillur Bank, Mettupalayam"
 

@@ -84,7 +84,7 @@ N018 · Seventy-five per cent.
 
 > 1 C: "75%"
 
-N019 · From which amount on must one pay in advance?
+N019 · From what tax amount onwards must you pay advance tax?
 
 > 1 C: "ADVANCE TAX from which amount?" · H: 6 s
 
@@ -402,7 +402,7 @@ N094 · What is the difference between a timing difference and a permanent one?
 
 > 1 C: "TIMING or PERMANENT: difference?" · H: 10 s
 
-N095 · The one reverses later. The other never does, and causes no deferred tax.
+N095 · A timing difference reverses later. A permanent difference never does, and creates no deferred tax.
 
 > 1 C: "REVERSES | NEVER, no deferred tax"
 

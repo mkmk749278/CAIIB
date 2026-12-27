@@ -110,7 +110,7 @@ Now an education loan, old section eighty E. Here it is the interest that is tak
 
 But only for eight years, and only for higher studies.
 
-Then the receipt of the temple charity. For gifts to approved institutions it was eighty G, and today it is one hundred and thirty-three.
+Next is the temple charity receipt. For donations to approved institutions, it was eighty G, and today it is section one hundred and thirty-three.
 
 Depending on the institution the whole gift counts, or half of it.
 
@@ -140,7 +140,7 @@ The tailor Stella has invented a clip for buttonholes, and has a patent on it. F
 
 The patent must have been registered on or after the first of April, two thousand three. And only the real first inventor gets it, a resident person, not a company.
 
-If she sells the patent for good, or sells the clips themselves, that is no royalty.
+If she sells the patent outright, or simply sells the clips themselves, that does not count as royalty.
 
 And if the money comes from abroad, for both, it must be in India within six months after the end of the tax year.
 
@@ -152,7 +152,7 @@ Which of the two is for authors, eighty Q-Q-B or eighty R-R-B? (pause 7 seconds)
 
 Eighty Q-Q-B.
 
-We come to our own shop, the bank. For the interest on a savings account you may take off up to ten thousand rupees. Eighty T-T-A, now section one hundred and fifty-three.
+Now we come to our own workplace, the bank. For savings account interest, you can deduct up to ten thousand rupees, that was eighty T-T-A, now section one hundred and fifty-three.
 
 That is for people under sixty, and only for the savings account. Not for a fixed deposit, and not for a recurring one.
 
@@ -216,7 +216,7 @@ Third. Up to how much interest can a senior citizen deduct? (pause 6 seconds)
 
 Fifty thousand.
 
-Fourth. For whom is eighty U? (pause 7 seconds)
+Fourth. Who can claim section eighty U? (pause 7 seconds)
 
 For a person with a disability himself.
 
