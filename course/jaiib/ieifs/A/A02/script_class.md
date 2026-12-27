@@ -86,7 +86,7 @@ N018 · These twenty rupees are his value added. If you put together the value a
 
 > 1 C: "GVA = GROSS VALUE ADDED: what every producer has added"
 
-N019 · And the difference from GDP, which we met last time? A customer also pays taxes on the goods, and some goods get a subsidy. Take GVA, add those taxes, take away those subsidies, and you have GDP.
+N019 · And GDP, which we met last time? GDP looks at the price that the customer pays. If the dal carries five rupees of tax, he pays a hundred and five. So you add the taxes. And if the government pays two rupees of it as a subsidy, he pays two less. So you take the subsidies away.
 
 > 1 C: "GDP = GVA + taxes on products − subsidies on products"
 
@@ -116,7 +116,7 @@ N025 · Anusuya reads something from a magazine to us. Services have now reached
 
 N026 · Services. But the same magazine says on the next page that services have less than fifty-four per cent of GDP. Is that a printing mistake?
 
-> 1 C: "56.4% of GVA, but 53.6% of GDP: a mistake?" · H: 6 s
+> 1 C: "56.4% of GVA, but 53.6% of GDP: a mistake?" · H: 10 s
 
 N027 · No. GDP also contains the taxes on products, so the whole roti is a little larger. The same piece of a larger roti is a smaller share.
 
@@ -126,7 +126,7 @@ N028 · And how much do the factories alone bring? Manufacturing is only one par
 
 > 1 C: "MANUFACTURING alone: about 16 to 17% · all industry: about 25 to 28%"
 
-N029 · The government wants to bring that up to twenty-five, with a programme called Make in India, and with a reward for every additional thing that a factory produces. We will visit such a factory later in this module.
+N029 · The government wants to bring that up to twenty-five, with a programme called Make in India, and with a reward called the production linked incentive. A factory that produces more gets a part of the additional sales.
 
 > 1 C: "Target 25%: MAKE IN INDIA · Production Linked Incentive (PLI)"
 
@@ -148,7 +148,7 @@ N033 · Mythili asks something that nobody has ever asked him. If two of you wen
 
 > 1 C: "If two go away: not one sack less"
 
-N034 · So two of these men look busy, from morning to evening, and add nothing to the harvest. Nobody would call them unemployed. But they are, only one cannot see it.
+N034 · So two of these men look busy, from morning to evening, and add nothing to the harvest. Nobody would call them unemployed. But two of them really are, and from outside you cannot see it.
 
 > 1 C: "They work, but they add nothing"
 
@@ -168,7 +168,7 @@ N038 · Forty-three people share less than twenty rupees. There you have the rea
 
 > 1 C: "43 people, less than 20 rupees"
 
-N039 · This one comes in many clothes in past exams, but it is always the same body. Highest share of jobs, lowest share of output. Which sector is it? You know it now, it is the primary sector.
+N039 · Past exams ask this in many different ways, and the idea is always the same. Highest share of jobs, lowest share of output. Which sector is it? You know it now, it is the primary sector.
 
 > 1 C: "Most jobs, least output = PRIMARY SECTOR"
 
@@ -210,13 +210,13 @@ N048 · In the middle. In India, industry never was the largest sector. The lead
 
 > 1 C: "Industry never led in India"
 
-N049 · One more thing about difficult years. When the virus came, farming stayed calm. The seeds do not know a lockdown. But hotels, shops, trains and cinemas, where people meet each other, fell the deepest and came back last.
+N049 · This also explains what happened when the virus came. The fields did not stop for a lockdown, and many people who lost their work in the city went back to them. But hotels, shops, trains and cinemas, where people meet each other, fell the deepest and came back last.
 
 > 1 C: "COVID-19: farming held · hotels, trade, transport came back last"
 
 ## What kind of country?
 
-N050 · In the afternoon Anusuya asks Mythili to describe India to someone who has never been here. In five lines, and without a single elephant.
+N050 · Now we have all the pieces, the three sectors, the jobs and the jump. In the afternoon Anusuya asks Mythili to put them together, and to describe India's economy in five lines.
 
 > 1 C: "India in five lines"
 
@@ -232,7 +232,7 @@ N053 · Third. Many people work in farming, but services bring the money. That w
 
 > 1 C: "3. Jobs in farming, money from services"
 
-N054 · Fourth. The incomes are far apart. Between a flat in Mumbai and Halke's kitchen are not only seven hundred kilometres.
+N054 · Fourth. The incomes are far apart. A flat in Mumbai and Halke's kitchen are seven hundred kilometres apart, and in income even further.
 
 > 1 C: "4. UNEQUAL INCOMES"
 
@@ -248,7 +248,7 @@ N057 · Now, how do others see us? Every year the World Bank puts all countries 
 
 > 1 C: "WORLD BANK: 4 income groups: low · lower-middle · upper-middle · high"
 
-N058 · And what does it look at? Not the size of the country, and not its army. Only the income for one person, the gross national income per capita.
+N058 · And what does it look at? Only the income for one person. It is called gross national income per capita, and it is almost the same as GDP per person. It only adds what our people earn abroad, and takes away what foreigners earn here.
 
 > 1 C: "Measured by GNI PER CAPITA (gross national income per person)"
 
@@ -280,17 +280,17 @@ N065 · The newest technology in many industries. That is what a developed count
 
 > 1 C: "Many industries, advanced technology = DEVELOPED"
 
-N066 · And poverty? The World Bank draws a line at three dollars a day for one person. It used to be two dollars fifteen. Below it live about five in a hundred Indians.
+N066 · How poor is poor? For that the World Bank draws a line at three dollars a day for one person. In an older book it is two dollars fifteen. Below this line live about five in a hundred Indians.
 
 > 1 C: "EXTREME POVERTY: 3.00 dollars a day (old: 2.15) · India 5.3% (2022-23)"
 
-N067 · What pushes such an economy up or down? Prices, the number of people, trade with the world, savings, and what the government spends. If a paper asks which one of them does not matter, the answer is none. All of them do.
+N067 · Can a country leave this group? It depends on many things at once. If prices run away, or the population grows faster than the output, everybody becomes poorer. If people save, and the country sells more abroad, it moves up. So if a paper gives you such a list and asks which one does not matter, the answer is, none of them.
 
 > 1 C: "Inflation · population · trade balance · savings · government spending: ALL matter"
 
 ## The year two thousand and forty-seven
 
-N068 · Above Anusuya's desk hangs a poster from head office. Viksit Bharat, a developed India. And a year, twenty forty-seven.
+N068 · India has set itself a date for leaving it. The date is on a poster above Anusuya's desk. Viksit Bharat, a developed India, by twenty forty-seven.
 
 > 1 C: "VIKSIT BHARAT @2047: a developed India"
 
@@ -324,17 +324,17 @@ N075 · Now you are on your own, in another town. In Ujjain, at Shipra Mercantil
 
 > 1 C: "Shipra Mercantile Bank, Ujjain: four notes"
 
-N076 · The first note. A limestone mine sold for eighteen per cent more rupees than last year, but the tonnes went down by five per cent. Hariprasad writes, the mine has produced more. What do you say?
+N076 · The first note is about a limestone mine. Hariprasad has put it under industry, because the machines there are so large. Where does it belong?
 
-> 1 C: "Note 1: rupees +18%, tonnes −5%. "Produced more"?" · H: 7 s
+> 1 C: "Note 1: a limestone mine = industry?" · H: 6 s
 
-N077 · It has produced less. Only the price has gone up. In real terms, counted in tonnes, it is a minus.
+N077 · In the primary sector. The size of the machine does not matter. The stone comes straight out of the earth.
 
-> 1 C: "Real output fell. Only the price rose"
+> 1 C: "Mining = PRIMARY"
 
 N078 · The second note. A power company asks for a loan, and he has put it under services, because electricity cannot be touched. Is that right?
 
-> 1 C: "Note 2: a power company = services?" · H: 5 s
+> 1 C: "Note 2: a power company = services?" · H: 7 s
 
 N079 · No. Electricity, gas and water supply belong to the secondary sector. It feels strange, and that is exactly why it is asked.
 
@@ -410,7 +410,7 @@ N095 · Below, they take from nature. In the middle, they make one thing into an
 
 N096 · How do you get from GVA to GDP?
 
-> 1 C: "GVA → GDP?" · H: 7 s
+> 1 C: "GVA → GDP?" · H: 8 s
 
 N097 · You add the taxes on products, and you take away the subsidies.
 

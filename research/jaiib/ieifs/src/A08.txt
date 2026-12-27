@@ -1,0 +1,107 @@
+# A08 · "How large may the loan be?" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: A4.3 (priority sector: loan limits for education, housing, social infrastructure and renewable energy; priority sector lending certificates; shortfall and RIDF).
+- Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module A · May / June 2027 · rules as on 31 December 2026 · RBI Priority Sector Lending Directions, 2025".
+- Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customers: Ratan (soya farmer), Nisar (tractors for rent), Mr Ekka (house), Dr Bhavna (clinic), Pannalal (solar roof). Case: Godavari Commercial Bank, Nashik: Shaila, Abhay.
+- Greeting / goodbye: fresh for A08.
+===
+## Opening
+Six files lie in a row on the floor of Tawa Bank in Itarsi, because the desk is too small for them. Step over them carefully, and stand next to Mythili. || JAIIB Indian Economy & Indian Financial System · Module A · May / June 2027 · rules as on 31 December 2026
+All six want the green slip. All six are standing in front of the right door, a farmer, a student, a family, a doctor. But Anusuya has a ruler in her hand today. || The right door is not enough
+Because each door also has a height. If the loan is too tall, it does not go through, however good the purpose is. || Each category has a LIMIT
+The bank may still give such a loan. It only does not count as priority. So today you learn five heights, and what a bank does when at the end of the year too few loans have gone through. || Above the limit: a normal loan, not priority
+## Two files from the field
+We begin with the question that I left you with. Ratan wants to build a shed for his harvest. And Nisar, his neighbour, buys three tractors and rents them out to others. Is that still agriculture? || A shed for the harvest · tractors for rent
+Yes, both. Agriculture has three rooms behind its door. The first is farm credit. Seed, a pump, a tractor, everything the farmer needs to grow something. || AGRICULTURE: 1. FARM CREDIT
+The second is agriculture infrastructure. What stands around the farm and helps it, a store, a cold room, better soil. Ratan's shed goes in there. || 2. AGRICULTURE INFRASTRUCTURE: storage, cold stores, soil and water
+And the third is ancillary services. Somebody helps the farmers without farming himself. Nisar with his tractors. || 3. ANCILLARY SERVICES: help for farmers, for example machines on hire
+A young woman with a college degree opens a small office where farmers get advice on sick plants. Which of the three rooms? || Advice for farmers, for a fee: which room? || 6
+Ancillary services. She does not grow anything, but she helps those who do. || ANCILLARY SERVICES
+## The student
+The third file belongs to a student who wants to become an engineer, for twenty-four lakh rupees. Is that small enough? || Education: a loan of Rs 24 lakh
+Yes. An education loan counts up to twenty-five lakh. It was twenty lakh in the older rules, so in an old book this file would have stayed outside. || EDUCATION: up to Rs 25 LAKH (old: 20 lakh)
+And it does not have to be a college. A course to become a welder or a nurse is just as good. || Vocational courses included
+## The family with the plans
+Now it gets interesting. The next one is Mr Ekka, who works for the railway. He wants thirty-four lakh for a house in Itarsi. || Housing: Rs 34 lakh in Itarsi
+A house in Mumbai costs more than one in Itarsi. So one height for all of India would not be fair. RBI looks at the size of the town. || The limit depends on the size of the town
+The largest cities, with fifty lakh people or more. Fifty lakh rupees. That one is easy, fifty and fifty. || 50 lakh people or more: loan up to Rs 50 LAKH
+The middle ones, from ten lakh people up. Forty-five lakh. And everywhere else, thirty-five. || 10 to below 50 lakh people: Rs 45 LAKH · below 10 lakh: Rs 35 LAKH
+Mr Ekka wants thirty-four, and Itarsi is small. So he is through? Mythili already has the green slip in her hand. Anusuya holds her wrist. || 34 is less than 35. Is he through?
+There is a second height, and that is where most people hit their head. The house itself must not be too expensive. In a small town, no more than forty-four lakh. || SECOND TEST: the cost of the house · small town: up to Rs 44 lakh
+Why that? Otherwise a rich man could build a palace for two crore, borrow only thirty-five lakh for it, and take the green slip away from somebody who needs it. || A small loan for a palace is not priority
+For the middle towns the house may cost fifty-seven lakh, and for the largest cities sixty-three. || Cost of the dwelling: Rs 63 lakh (largest) · 57 lakh (middle) · 44 lakh (small)
+Mr Ekka's house costs forty-two lakh. So both tests are fine, and now he gets his slip. || Loan 34 ≤ 35 · cost 42 ≤ 44 → priority
+You do the next one. A town with twenty lakh people. The loan is forty lakh, and the flat costs seventy lakh. Priority, or not? || Town: 20 lakh people · loan 40 lakh · flat 70 lakh || 12
+Not. The loan is small enough, because forty-five is allowed. But the flat costs more than fifty-seven. || Loan 40 ≤ 45, but cost 70 > 57: NOT priority
+Older books have thirty-five lakh for the large cities and twenty-five for the others. If you see only these two among the options, the question is old. || Old figures: loan 35 lakh / 25 lakh
+## The doctor
+The fifth file is thick. Doctor Bhavna has a small clinic near the bus stand, and wants to turn it into a hospital with thirty beds. Eleven crore rupees. || Dr Bhavna: a hospital, Rs 11 crore
+Schools, drinking water, toilets and hospitals are social infrastructure. For schools and water the height is eight crore for one borrower. || SOCIAL INFRASTRUCTURE: schools, drinking water, sanitation: Rs 8 CRORE per borrower
+A hospital needs expensive machines, so there it is more, twelve crore. In the old rules it was five and ten. || HEALTH CARE: Rs 12 CRORE per borrower (old: 5 and 10 crore)
+But one thing decides it all, the place. Delhi and Mumbai have enough hospitals. It counts only in the smaller towns, from the second tier down to the sixth. The tier is the class of a town by its size, and the sixth is the village. || Only in TIER II to TIER VI centres (not in the largest cities)
+Itarsi is one of these, and eleven is less than twelve. The doctor gets her green slip. || 11 ≤ 12, small town → priority
+The next morning a man wants ten crore rupees for a school in the same town. Does he also get one? || A school, Rs 10 crore, the same town || 7
+No. Twelve is only for health. For a school the limit is eight. || School: limit 8 crore → NOT priority
+## The sun on the roof
+And the last file is Pannalal, retired from the railway. He wants to put solar panels on his roof, for six lakh. || Pannalal: solar panels, Rs 6 lakh
+For renewable energy there are two heights, and they are as far apart as an elephant and a cat. For one household, ten lakh. || RENEWABLE ENERGY: a household up to Rs 10 LAKH
+For a company that makes power from sun or wind, thirty-five crore. It was fifteen once, and then thirty, and both are still in old question papers. || A power producer or public utility: up to Rs 35 CRORE per borrower (old: 15, then 30 crore)
+Lakh for the family, crore for the company. Listen for these two words, and you cannot lose. || Household = LAKH · company = CRORE
+And you do not need a farm for it. Some options say that it is only for farmers. That is an invention. || Not only for farmers · no separate target of its own
+A temple trust, a hotel or a town council wants street lamps that run on sunlight. The loan is twenty crore rupees for one borrower. Is it within the height? || Solar street lighting, Rs 20 crore, one borrower || 6
+Yes, up to thirty-five crore, also for public purposes such as street lighting. || Yes: up to Rs 35 crore
+Let us put all heights on one card, because you will want to look at it again. || EDUCATION 25 lakh · HOUSING 50 / 45 / 35 lakh (cost 63 / 57 / 44) · SCHOOLS, WATER 8 crore · HEALTH 12 crore · RENEWABLE 35 crore, household 10 lakh
+## Buying what you do not have
+It is March. Anusuya adds up all green slips, and the bank is short. A few crore are missing to forty per cent, and only nine days are left. || March, and the target is not reached
+Somewhere in Tamil Nadu a small bank has the opposite problem. It has lent far more to farmers than it had to. || Another bank has lent more than its target
+Is there a way that the one can help the other? Yes. The bank in Tamil Nadu sells us its extra achievement, on paper. Only that. The farmers stay its customers, and the loans stay in its books. || One bank sells its extra ACHIEVEMENT
+This paper is a priority sector lending certificate, a PSLC. It is as if your brother has run ten rounds of the field, and you have run six. He sells you two of his rounds for the school report. He still has the sore legs. || PSLC = PRIORITY SECTOR LENDING CERTIFICATE
+And if a farmer in Tamil Nadu does not pay back? Then the bank there has the loss, and not we. The risk does not travel with the paper. || No loan and NO CREDIT RISK moves to the buyer
+There are four kinds. One for agriculture, one for small and marginal farmers, one for micro enterprises, and a general one. || 4 TYPES: Agriculture · Small and Marginal Farmers · Micro Enterprises · General
+They are bought and sold on RBI's own computer platform, e-Kuber, in pieces of twenty-five lakh rupees. || On RBI's E-KUBER · lots of Rs 25 LAKH
+And they are like milk. They all go bad on the same day, the thirty-first of March, whether you bought them in May or this morning. || All expire on 31 MARCH
+A paper says, a bank buys these certificates to reach its capital adequacy, or to reach its priority target. Which one? || For capital adequacy, or for the PSL target? || 5
+For the priority sector target. With capital it has nothing to do. || PSL TARGET, not capital
+And from whom can we buy? || From which banks can we buy? || 6
+From banks that have lent more than their own target. Nobody can sell rounds that he has not run. || From banks ABOVE their target
+## And if it is still not enough?
+Suppose nobody sells. Then comes the part that no bank likes. The missing money itself has to go away, into a fund at NABARD that builds roads and bridges in villages. || Still short? The missing amount goes into a fund
+Its name is Rural Infrastructure Development Fund, RIDF. RBI can also name other funds, with the housing bank or with SIDBI. || RIDF = RURAL INFRASTRUCTURE DEVELOPMENT FUND, with NABARD · or other funds (NHB, SIDBI, MUDRA)
+The bank gets interest on it, but very little. RBI has an official rate, the bank rate, and from that something is taken away. The more is missing, the more is taken. || Interest = BANK RATE minus a cut
+Less than five points missing, two are taken off. From five to under ten, three. Ten or more, four. || Short by under 5 points: −2 · 5 to under 10: −3 · 10 or more: −4 (percentage points)
+Do it once with me. The bank rate is six and a quarter per cent, and a bank is short by seven points. How much interest does it get on that money? || Bank Rate 6.25% · short by 7 points: the interest? || 12
+Three and a quarter per cent. Seven lies between five and ten, so three points are taken off. || 6.25 − 3 = 3.25%
+At three and a quarter you lose money each day, because our depositors get more from us than that. So every manager would rather look for one more farmer. || Less than what depositors are paid: a loss
+And if the total is reached, but only one smaller target is missed, for example the weaker sections, it is always two points. || Only a SUB-TARGET missed: Bank Rate −2
+RBI also remembers it. If such a bank asks for a permission later, its failure lies on the table. || RBI also looks at it when it gives approvals
+## Nashik, Godavari Commercial Bank
+In the city of Nashik, with about twenty lakh people, the same row of files lies on a proper desk. You have the ruler this time, and Abhay holds the files for you, at Godavari Commercial Bank. || Godavari Commercial Bank, Nashik: about 20 lakh people
+A young man, a course in repairing aircraft, twenty-three lakh rupees. Priority, or not? || Vocational course, Rs 23 lakh || 6
+Priority. It is under twenty-five lakh, and such courses are included. || Yes: ≤ 25 lakh
+A family wants a loan of forty-four lakh for a flat that costs fifty-six lakh. And here? || Loan 44 lakh · flat 56 lakh · Nashik || 12
+Priority. Nashik is in the middle group. Forty-five is allowed for the loan, and fifty-seven for the flat. || 44 ≤ 45 · 56 ≤ 57: yes
+A company with a solar park, forty crore. What do you say? || A solar park, Rs 40 crore || 6
+Not priority. For one borrower the height is thirty-five crore. The bank may still give the loan. || 40 > 35: NOT priority
+At the end the bank is short by one crore rupees, and wants to buy certificates. How many pieces does it need? || Short by Rs 1 crore: how many PSLC lots? || 10
+Four pieces of twenty-five lakh. || 100 lakh ÷ 25 lakh = 4 lots
+## Five questions, the way the paper asks them
+Five short ones from the paper. First. The highest education loan that still counts as priority? || 1. Education: the limit? || 5
+Twenty-five lakh rupees. Twenty was yesterday. || Rs 25 LAKH
+Second. A hospital in a small town, under the rules for social infrastructure. The highest loan for one borrower? || 2. Health care in a small town: the limit? || 5
+Twelve crore rupees. || Rs 12 CRORE
+Third. A family wants solar panels at home. The highest amount? || 3. Solar at home: the limit? || 5
+Ten lakh rupees. || Rs 10 LAKH
+Fourth. Which statement about the certificates is wrong? They are traded on e-Kuber. There are four kinds. The buyer takes over the risk of the loans. || 4. PSLC: which statement is wrong? || 7
+The last. The risk stays with the seller. || Wrong: "the buyer takes the risk"
+Fifth. A small finance bank misses its target. What does RBI do? || 5. The target is missed: what follows? || 7
+The bank must put the missing amount into the rural fund or another one that RBI names, at an interest below the bank rate. || Deposit in RIDF or other specified funds, below the Bank Rate
+## From memory
+The files go back on the shelf. Say the three heights for a house once more, from the largest city down to the small town, only the loans. || M: HOW LARGE? → AGRICULTURE: farm credit · infrastructure · ancillary → EDUCATION 25 lakh → HOUSING: loan 50, 45, 35 · cost 63, 57, 44 → SOCIAL: 8 crore, health 12 · Tier II to VI → RENEWABLE: 35 crore, household 10 lakh → SHORT? PSLC (4 types, e-Kuber, 31 March, no risk) · RIDF: Bank Rate −2, −3, −4 || 10
+Fifty, forty-five and thirty-five lakh. || Rs 50 / 45 / 35 lakh
+A bank buys a certificate in November. How long is it good for? || Bought in November: valid until? || 6
+Until the thirty-first of March. || 31 MARCH
+And a bank misses its target by twelve points. How much is taken off the bank rate? || Short by 12 points || 6
+Four points. || Bank Rate −4
+One file has fallen behind the cupboard. It is from Phool Singh with the dal mill. He has machines for three crore, and sells for fifteen crore a year. Is he micro, small or medium? || Machines Rs 3 crore, sales Rs 15 crore: micro, small or medium?
+Anusuya hangs the ruler back on its nail. A child has scratched a height on the wood there, long ago, and the word Deshraj. || The ruler goes back on its nail
