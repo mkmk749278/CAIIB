@@ -1,0 +1,115 @@
+# D19 · "Ten contracts in one" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: D8.12 to D8.15 (interest rate and currency swaps, credit default swaps, ISDA documentation).
+- Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026". RBI (Credit Derivatives) Directions, 2026, in force since 25 June 2026.
+- Story: Tawa Bank, treasury, Bhopal: Mythili, Anusuya, Tarini; customer Mr Bakshi (tiles). Case: Banjar Commercial Bank, Jabalpur: Vivek, Shalini.
+- Greeting / goodbye: fresh for D19.
+===
+## Opening
+Hold the lift, please, Mr Bakshi is coming with us. He wants to see with his own eyes what becomes of his five years. || JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026
+His new factory needs a loan for five years, and the interest changes every six months. I asked whether he needs ten small contracts, or one. || 5 years, a new rate every 6 months: 10 contracts or 1?
+One. It is called an interest rate swap. A swap means to exchange. || ONE: an INTEREST RATE SWAP
+We look at this first, then at a swap of two currencies. Then comes an insurance against somebody who does not pay. And at the end, the paper that holds all such contracts together. || 1. Interest rate swap 2. Currency swap 3. Credit default swap 4. The Indian rules 5. ISDA
+## Fixed against floating
+Mr Bakshi pays a floating rate. It rises and falls, and he sleeps badly. What he wants is one fixed rate for five years. || His loan: FLOATING · his wish: FIXED
+Somewhere there is somebody who wants the opposite. The two make a contract. He pays him a fixed rate, and gets the floating one in return. || He PAYS FIXED, RECEIVES FLOATING
+What he receives goes straight to his lender. So the only thing left for him is the fixed rate. || Floating in = floating out → only FIXED remains
+This is an interest rate swap. Two sides exchange two streams of interest in the same currency. || INTEREST RATE SWAP (IRS): two streams of INTEREST, SAME currency
+And the loan amount itself? It never moves. It is used only to calculate the interest. This is the notional principal. || NOTIONAL PRINCIPAL: only to calculate, NOT exchanged
+In practice only the difference is paid. Take one crore, fixed eight per cent, and floating nine this time. || Rs 1 crore · fixed 8% · floating 9% · half a year
+One per cent of a crore for half a year is fifty thousand rupees. Mr Bakshi gets it, because he is the one who receives floating. || 1,00,00,000 × 1% × ½ = Rs 50,000 to the one who receives floating
+And next time, if floating is seven, he pays. || Floating 7%: he pays Rs 50,000
+You know the forward rate agreement from the line on the floor. It is for one period only. The swap is for many. || FRA: ONE period · IRS: MANY periods
+Now a question that was really difficult in the exam. A bank takes a deposit in dollars for five years and pays three per cent, fixed. It lends the money at SOFR plus four, floating. || BANK: pays 3% FIXED · receives SOFR + 4% FLOATING
+What is the bank afraid of? That rates fall. Then it earns less, and still pays three. || Bank fears: rates FALL
+So in a swap it wants the opposite. It receives fixed and pays floating. || BANK: RECEIVES FIXED, PAYS FLOATING
+And its borrower is afraid that rates rise. He pays fixed and receives floating, like Mr Bakshi. || BORROWER fears a RISE: PAYS FIXED, RECEIVES FLOATING
+Is the loan amount exchanged in an interest rate swap? || IRS: is the principal exchanged? || 6
+No, it is only notional. || NO: NOTIONAL
+A borrower with a floating loan is afraid that rates rise. What should he pay in the swap, fixed or floating? || Fears a rise: pays fixed or floating? || 7
+Fixed. || PAYS FIXED
+Two crore, fixed eight, floating nine, half a year. How much is the difference? || Rs 2 crore · 8% and 9% · half a year: difference? || 14
+One lakh rupees. || 2,00,00,000 × 1% × ½ = Rs 1 LAKH
+## Two currencies
+Now somebody has a loan in dollars, but he earns in rupees. A swap can help him too. || Loan in DOLLARS, income in RUPEES
+In a currency swap both sides pay interest, but each one in a different currency. || CURRENCY SWAP: two DIFFERENT currencies
+And here is the difference. The amounts themselves are usually exchanged too, at the beginning or at the end or both times. || PRINCIPAL usually EXCHANGED, at the start, the end or both
+Why? Because he really needs the dollars to pay back his loan. || He needs real dollars to repay
+In which swap does the principal usually change hands? || Principal changes hands: IRS or currency swap? || 7
+In the currency swap. || CURRENCY SWAP
+How many currencies are there in an interest rate swap? || IRS: how many currencies? || 6
+One. || 1
+## An insurance against non-payment
+The third one has a longer name. Our bank holds a bond of a cement company for ten crore. The bond pays well. But what if the company goes under? || We hold a BOND of a cement company: Rs 10 crore
+We could sell it. But we want to keep the bond and only give away the fear. || Keep the BOND, give away the RISK
+So we find somebody, and pay a small fee every quarter. If the company does not pay, that party makes good our loss. This is a credit default swap, C-D-S. || CREDIT DEFAULT SWAP (CDS)
+The one who pays the fee is the protection buyer. That is us. The one who takes the risk is the protection seller. || PROTECTION BUYER: pays the PREMIUM · PROTECTION SELLER: pays if it goes wrong
+The cement company is called the reference entity. It does not even have to know about it. || REFERENCE ENTITY: the company whose risk it is
+And what makes the seller pay? A credit event. The company is bankrupt, does not pay, or its debts are restructured. || CREDIT EVENT: bankruptcy, failure to pay, restructuring
+Is the bond sold in this? No, it stays with us. || The BOND stays with its owner
+And the interest of the bond? It is not exchanged either. There is only the fee in one direction, and perhaps one payment in the other. || TRAP: "interest and principal of the bond are exchanged" is FALSE
+In a credit default swap, who pays the regular fee? || CDS: who pays the fee? || 6
+The protection buyer. || PROTECTION BUYER
+Which risk does it move, interest rate risk or credit risk? || CDS moves which risk? || 6
+Credit risk. || CREDIT RISK
+The company goes bankrupt. Who pays now? || Bankruptcy: who pays? || 6
+The protection seller. || PROTECTION SELLER
+## The rules in India
+The Reserve Bank has written new rules for this. They have been in force since the twenty-fifth of June, twenty twenty-six. || RBI (CREDIT DERIVATIVES) DIRECTIONS, 2026: in force since 25 JUNE 2026
+The rules of twenty twenty-two are gone. || OLD: Directions of 2022
+First, who may offer such contracts? That is a market-maker. Large commercial banks, primary dealers, and the large development institutions. || MARKET-MAKERS: commercial BANKS · STANDALONE PRIMARY DEALERS · ALL-INDIA FINANCIAL INSTITUTIONS
+Four kinds of banks may not. Payments banks, small finance banks, local area banks, and regional rural banks. || NOT: PAYMENTS BANKS · SMALL FINANCE BANKS · LOCAL AREA BANKS · REGIONAL RURAL BANKS
+Private persons may not be offered such a contract at all. || Not for INDIVIDUALS
+A company counts as non-retail if its net worth is five hundred crore, or its turnover a thousand crore. You know these two numbers from the dollar market. || NON-RETAIL: net worth Rs 500 CRORE OR turnover Rs 1,000 CRORE
+A smaller company may only insure what it really has. If it sells the bond, it must end the contract within a month. || RETAIL USER: only for a real exposure · exit within 1 MONTH
+All foreign investors together may sell protection for at most five per cent of all corporate bonds. || FOREIGN PORTFOLIO INVESTORS: sell protection up to 5% of all corporate bonds
+And every deal must be reported to CCIL within thirty minutes. || REPORT to CCIL within 30 MINUTES
+Primary dealer, payments bank, large commercial bank. Which one may not be a market-maker? || Primary dealer · payments bank · commercial bank: NOT a market-maker? || 7
+The payments bank. || PAYMENTS BANK
+Within how many minutes must a deal be reported? || Reported within? || 6
+Thirty. || 30 MINUTES
+## One paper for all
+Tarini has made fifty swaps with the same bank in London. Does she write a new contract of eighty pages each time? || 50 swaps with one bank: 50 long contracts?
+No. There is one large contract that both sign once. It comes from the International Swaps and Derivatives Association, ISDA. || ISDA = INTERNATIONAL SWAPS AND DERIVATIVES ASSOCIATION
+It has four parts. The first is the master agreement. It is printed, and the same all over the world. || 1. MASTER AGREEMENT: standard text for everybody
+The second is the schedule. There the two banks write what they want to have differently. || 2. SCHEDULE: what the two sides CHANGE or ADD
+The third is about security, that is who has to deposit how much when the value moves. || 3. CREDIT SUPPORT ANNEX: COLLATERAL
+And the fourth is the confirmation. A short paper for each single deal, with amount, rate and date. || 4. CONFIRMATION: the details of EACH deal
+Why is it so important that all is one contract? Suppose the London bank fails. In some swaps it owes us four crore, in others we owe it one and a half. || They owe us 4 crore · we owe 1.5 crore
+Without this contract, somebody could demand our one and a half and never pay us the four. || Danger: only the good deals are picked
+With it, everything is closed on the same day and counted together. Four minus one and a half. We are owed two and a half crore. || CLOSE-OUT NETTING: 4 − 1.5 = Rs 2.5 CRORE, ONE amount
+Where do two banks write their special wishes, in the schedule or in the confirmation? || Special terms between two banks: schedule or confirmation? || 7
+In the schedule. || SCHEDULE
+Which part has the amount and the rate of a single deal? || One single deal: which part? || 6
+The confirmation. || CONFIRMATION
+They owe us six crore, and we owe them four. What remains after close-out netting? || They owe 6, we owe 4: after netting? || 8
+Two crore, to us. || Rs 2 CRORE to us
+## Jabalpur, Banjar Commercial Bank
+Now let us test this on three letters that came by the same post. At Banjar Commercial Bank in Jabalpur, Shalini opens them, and Vivek asks. || Banjar Commercial Bank, Jabalpur
+A company with a net worth of six hundred crore wants protection for its bonds. Is it retail or non-retail? || Net worth 600 crore: retail or non-retail? || 9
+Non-retail. Five hundred is enough. || NON-RETAIL
+A payments bank would like to offer credit default swaps. May it? || Payments bank as market-maker? || 7
+No. || NO
+A sugar mill has a floating loan and wants to pay the same every half year. Which contract does Shalini propose? || Floating loan, wants a fixed payment: which contract? || 8
+An interest rate swap, in which the mill pays fixed. || INTEREST RATE SWAP: pays FIXED
+And with a new partner bank, which paper must be signed before the first swap? || Before the first swap: which paper? || 8
+The ISDA master agreement. || ISDA MASTER AGREEMENT
+## Five questions, the way the paper asks them
+Mr Bakshi has a train, so we do these quickly. First. In which swap is the principal only notional? || 1. Principal only notional? || 6
+In an interest rate swap. || INTEREST RATE SWAP
+Second. In a credit default swap, what does the protection buyer keep? || 2. Protection buyer keeps? || 7
+The bond. || the BOND
+Third. How many periods does a forward rate agreement cover? || 3. FRA: how many periods? || 6
+One. || 1
+Fourth. What does the letter A at the end of ISDA mean? || 4. ISDA: the A? || 6
+Association. || ASSOCIATION
+Fifth. Private persons and credit default swaps. Is it allowed to offer it to them? || 5. CDS for individuals? || 6
+No. || NOT ALLOWED
+## From memory
+Turn away from the screens for a minute. Which three swaps did you meet, and what does each one move? || M: IRS: fixed ↔ floating, same currency, principal not exchanged, many periods → CURRENCY SWAP: two currencies, principal exchanged → CDS: protection buyer pays a fee, seller pays after a credit event, bond stays → RULES 2026: no payments, small finance, local area, rural banks; no individuals; 30 minutes; 5% → ISDA: master, schedule, credit support annex, confirmation; netting || 14
+The interest rate swap moves interest. The currency swap moves interest and principal in two currencies. And the credit default swap moves the danger that somebody does not pay. || IRS · CURRENCY SWAP · CDS
+And what are the four parts of the ISDA papers? || ISDA: 4 parts? || 9
+Master agreement, schedule, credit support annex, and confirmation. || MASTER · SCHEDULE · ANNEX · CONFIRMATION
+Nisar's brother makes brake parts. He delivers today, and his customer pays after ninety days. But his workers want their wages on Saturday. || Sold today, paid after 90 days
+Is there somebody who buys such an unpaid bill from him? And if the customer never pays, who has the loss? The lift is here, Mr Bakshi, mind your umbrella. || Who buys an unpaid bill? Who bears the loss?

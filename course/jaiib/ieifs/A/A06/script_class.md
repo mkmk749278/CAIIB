@@ -58,7 +58,7 @@ N011 · First Visvesvaraya, then Nehru's committee, then the Bombay Plan.
 
 ## The first two photographs
 
-N012 · In March nineteen fifty the free government sets up an office for it, the Planning Commission. The Prime Minister himself takes the chair.
+N012 · In March nineteen fifty, the government of independent India sets up an office for this, the Planning Commission. The Prime Minister himself takes the chair.
 
 > 1 C: "PLANNING COMMISSION: 15 March 1950 · chaired by the Prime Minister"
 
@@ -150,7 +150,7 @@ N033 · From there on, one idea comes back in the titles, growth must reach ever
 
 > 1 C: "9TH: growth with social justice · 11TH, 2007-12: faster, more INCLUSIVE growth"
 
-N034 · And the twelfth adds one more word, sustainable. The children should also still have something of it. That was the last one, from twenty twelve to twenty seventeen.
+N034 · And the twelfth adds one more word, sustainable, meaning future generations should still have resources left. That was the last one, from twenty twelve to twenty seventeen.
 
 > 1 C: "12TH, 2012-17: faster, more inclusive and SUSTAINABLE · the LAST Five-Year Plan"
 
@@ -184,7 +184,7 @@ N041 · And the harvest became six times as large. The country that once lived f
 
 > 1 C: "FOODGRAINS: 45 → 272 million tonnes (2016-17) · 357.7 million tonnes (2024-25)"
 
-N042 · Something else came too. Steel and power, medicines, the great technical institutes, a rocket that flies to the moon. But poverty went more slowly than promised, and factories never took in all the people from the fields.
+N042 · Something else came too. Steel and power, medicines, the great technical institutes, a rocket that flies to the moon. But poverty came down more slowly than promised, and factories never absorbed all the workers leaving the fields.
 
 > 1 C: "Steel, power, pharma, IITs, IIMs, ISRO · but slow on poverty and factory jobs"
 
@@ -268,7 +268,7 @@ N061 · It also says how a good government should be. There are seven points, an
 
 > 1 C: "7 PILLARS: pro-people · pro-activity · participation ..."
 
-N062 · Strengthening women. Leaving nobody out. The same chance for everyone. And an open book.
+N062 · Empowering women, leaving nobody out, equal opportunity for everyone, and transparency like an open book.
 
 > 1 C: "... empowering women · inclusion · equality of opportunity · TRANSPARENCY"
 
@@ -386,7 +386,7 @@ N089 · Thirty-one years. Nobody in this room would have met Deshraj.
 
 > 1 C: "About 31 years"
 
-N090 · One thing for the way. A bank also has its own little plan each year, and the government has a hand in it. Of a hundred rupees that we lend, how many must go to people whom banks would rather forget?
+N090 · One question to take home with you. A bank also has its own little plan each year, and the government has a hand in it. Of a hundred rupees that we lend, how many must go to people whom banks would rather forget?
 
 > 1 C: "Of every Rs 100 lent, how much must go to the priority sectors?"
 

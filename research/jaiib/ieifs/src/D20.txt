@@ -1,0 +1,129 @@
+# D20 · "Wages on Saturday" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: D9.1 to D9.8 (factoring: parties, law, types, process, international factoring, bill discounting, cost, benefits).
+- Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026".
+- Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya; customer Asif (brake parts, Nisar's brother). Case: Swarnamukhi Commercial Bank, Tirupati: Kavitha, Mohan.
+- Greeting / goodbye: fresh for D20.
+===
+## Opening
+Do not touch the boxes, they are heavier than they look. There are brake parts in them, and Asif has to load them before noon. || JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026
+He is Nisar's brother. He delivers today, and gets his money after ninety days. But on Saturday six men want their wages. || Sold today · paid after 90 DAYS · wages on SATURDAY
+I asked who buys such an unpaid bill, and who has the loss if the customer never pays. || Who buys the bill? Who bears the loss?
+A factor buys it. And the loss depends on the kind of contract. That is what this class is about. || A FACTOR · the loss: it depends on the CONTRACT
+First the three people in it, then the law, the kinds, what it costs, and factoring across the border. || 1. Three people 2. The law 3. The kinds 4. Money and cost 5. Across the border 6. Not the same as a discounted bill
+## Three people and one bill
+Asif has sold brake parts for ten lakh rupees. All he has is an invoice. The money that he is still owed is called a receivable. || INVOICE → RECEIVABLE: money still to come
+He sells this receivable to a factor. The factor gives him a large part at once, and collects the money from the customer later. This is factoring. || FACTORING: sale of RECEIVABLES to a FACTOR for quick money
+What is sold? Not the brake parts. The unpaid bill. || SOLD: the UNPAID BILL, not the goods
+The law has its own words for the three. Asif, who gives the claim away, is the assignor. || ASSIGNOR: the SELLER of goods
+The factor, who takes it, is the assignee. || ASSIGNEE: the FACTOR
+And the customer, who must pay, is the debtor. || DEBTOR: the BUYER of the goods
+There must be a real sale behind it. An order is not enough. A purchase order only says what somebody wants to buy, how much, and at what price. || REAL TRADE needed · PURCHASE ORDER: only an order, nothing sold yet
+The factor does more than pay. He keeps the list of who owes what, he collects, and he looks at whether the customer is good. || FINANCE + SALES LEDGER + COLLECTION + CREDIT CHECK
+Who is the assignee, Asif or the factor? || Assignee: seller or factor? || 6
+The factor. || FACTOR
+What is sold in factoring? || Sold in factoring? || 6
+Receivables, that is unpaid invoices. || RECEIVABLES
+How many parties are there inside the country? || Domestic factoring: parties? || 6
+Three. || 3: SELLER · FACTOR · BUYER
+## Where it came from
+In nineteen eighty-eight a study group looked at late payments, because small firms were suffering from them. It was led by Kalyanasundaram. || KALYANASUNDARAM STUDY GROUP, 1988
+It said, India needs factors. In ninety-one the State Bank and Canara Bank each founded a company for it. || 1991: SBI FACTORS · CANBANK FACTORS
+Much later came the law, the Factoring Regulation Act of twenty eleven. || FACTORING REGULATION ACT, 2011
+Who may be a factor? A bank may, without registering for it. And a finance company may, if factoring is its main business. || BANKS: no separate registration · NBFC-FACTOR: registered with RBI
+Main business means half. At least half of its assets and half of its income must come from factoring. || NBFC-FACTOR: at least 50% of ASSETS and 50% of INCOME from factoring
+If it also discounts bills, that does not count. || Bill discounting does NOT count
+Which study group recommended factoring? || Factoring: recommended by? || 7
+Kalyanasundaram. || KALYANASUNDARAM, 1988
+How much of its income must a finance company earn from factoring to be a factor? || NBFC-Factor: income from factoring? || 7
+At least fifty per cent. || 50%
+## Who bears the loss?
+This is the question that is asked most. There are two main kinds, and the word is recourse. It means, can the factor come back to Asif? || RECOURSE: can the factor come back to the seller?
+With recourse he can. If the customer does not pay, Asif must give the money back. So Asif bears the loss. || WITH RECOURSE: the SELLER bears the loss
+Without recourse he cannot. The factor bears the loss himself. || WITHOUT RECOURSE: the FACTOR bears the loss
+You find it also as non-recourse. And there is something in between, limited recourse. || also: NON-RECOURSE · LIMITED RECOURSE
+All of them are allowed in India. If a sentence says only one is, it is false. || ALL are allowed
+So whom does the bank look at before it signs? With recourse, at Asif. Without recourse, at the customer. || Bank's EXPOSURE: with recourse = SELLER · without = BUYER
+Now some smaller kinds. If the customer is told about it, it is disclosed. If he is not told, it is undisclosed. || DISCLOSED ↔ UNDISCLOSED
+Asif does not want his customer to know. For him undisclosed is right. || Customer relations undisturbed: UNDISCLOSED
+A sweet maker has large bills only before Diwali. He gives one single invoice when he needs to. This is spot factoring. || SPOT FACTORING: single invoices, seasonal business, FLEXIBLE
+In maturity factoring there is no money in advance. The factor collects, and pays on the due date. || MATURITY FACTORING: NO advance
+And in reverse factoring the buyer begins it. A large company says to the factor, please pay my small suppliers early. || REVERSE FACTORING: started by the BUYER
+The factor gets no money from the customer, and bears the loss. Which kind is it? || Factor bears the loss: which kind? || 6
+Without recourse. || WITHOUT RECOURSE
+A firm needs money only in the wedding season. Which kind fits? || Only in the season: which kind? || 7
+Spot factoring. || SPOT FACTORING
+Who starts reverse factoring, the seller or the buyer? || Reverse factoring: started by? || 6
+The buyer. || BUYER
+## How much, and at what price?
+How much does Asif get at once? Usually up to eighty per cent. || ADVANCE: up to 80%
+Of ten lakh he has eight on Friday. Saturday is saved. || 10 lakh × 80% = Rs 8 LAKH
+The other twenty stay with the factor until the customer has paid. They cover returned goods and disputes. || 20% kept as MARGIN, paid later
+He pays two things for it. Interest on the money that he had early. And a fee for the work. || COST: 1. DISCOUNT CHARGE (interest) 2. SERVICE FEE
+Let us calculate. Eight lakh for ninety days at twelve per cent. || 8 lakh · 12% · 90 days
+For a year it would be ninety-six thousand. A quarter of a year is twenty-four thousand. || 8,00,000 × 12% = 96,000 · ÷ 4 = Rs 24,000
+And the fee, say one per cent of the invoice, ten thousand. Together thirty-four thousand. || Fee 1% of 10 lakh = 10,000 · total Rs 34,000
+Without recourse the fee is higher, because the factor carries the danger. || WITHOUT RECOURSE: HIGHER fee
+What if the customer is late? Ninety days after the due date the bank must count it as a bad asset, an N-P-A. || Not paid 90 DAYS after the due date: NPA
+And how does the factor know that Asif has not sold the same bill twice? He looks into a central register, CERSAI. || CERSAI: register, against DOUBLE financing
+An invoice is for fifty lakh. How much can be paid in advance at most? || Invoice 50 lakh: advance up to? || 8
+Forty lakh. || 80% = Rs 40 LAKH
+Where does a factor check whether a bill has already been sold? || Sold twice? Check where? || 7
+In CERSAI. || CERSAI
+What are the two parts of the cost? || Cost: 2 parts? || 7
+The discount charge and the service fee. || DISCOUNT CHARGE + SERVICE FEE
+## Across the border
+Factoring is not only for India. Suppose Asif sells to a workshop in Kenya. How should a factor in Bhopal know whether this workshop pays? || Buyer abroad: who knows him?
+So there are often two factors. One in Asif's country, the export factor. He pays Asif. || EXPORT FACTOR: in the SELLER's country, pays the seller
+And one in Kenya, the import factor. He knows the customer, vouches for him, and collects. || IMPORT FACTOR: in the BUYER's country, covers and collects
+This is the two-factor system, or dual factoring. Now there are four parties. || TWO-FACTOR SYSTEM (DUAL FACTORING): 4 PARTIES
+The bank's risk is then the import factor, no longer the customer. || Exposure: on the IMPORT FACTOR
+And if the import factor himself does not pay? Then the export factor has the loss. || Import factor fails → EXPORT FACTOR bears it
+There are simpler ways. In the single-factor system the export factor does nearly all the work. The import factor comes in only when the customer does not pay. || SINGLE-FACTOR SYSTEM: import factor only if the buyer DEFAULTS
+And in direct import factoring Asif deals straight with the factor in Kenya. There is no export factor. || DIRECT IMPORT FACTORING: only the factor in the BUYER's country
+How many parties are there in the two-factor system? || Two-factor system: parties? || 6
+Four. || 4: SELLER · BUYER · EXPORT FACTOR · IMPORT FACTOR
+In whose country does the import factor work, the seller's or the buyer's? || Import factor: whose country? || 6
+In the buyer's. || BUYER'S
+In which system does the import factor come in only after a default? || Import factor only after a default: which system? || 8
+In the single-factor system. || SINGLE-FACTOR
+## Not the same as a discounted bill
+Deshraj says, we have done this since I was young. We discount bills. Is it not the same? || BILL DISCOUNTING: the same?
+No. In discounting there is one bill, and one loan against it. We give the full amount, minus the interest. || BILL DISCOUNTING: ONE bill · 100% minus discount
+Factoring goes on and on, for all bills of a seller. And it gives about eighty per cent. || FACTORING: CONTINUOUS · about 80%
+In discounting we only give money. The factor also keeps the books and collects. || DISCOUNTING: only FINANCE · FACTORING: + LEDGER + COLLECTION
+And in discounting the bank can nearly always come back to the seller. || DISCOUNTING: usually WITH RECOURSE
+Look what Asif has gained. Quick money, no new mortgage, and nobody in his workshop has to phone customers any more. || BENEFITS: quick cash · no mortgage · no collection work
+Who also keeps the sales ledger, the bank that discounts or the factor? || Keeps the sales ledger: which one? || 6
+The factor. || FACTOR
+Is bill discounting usually with or without recourse? || Bill discounting: recourse? || 6
+With recourse. || WITH RECOURSE
+## Tirupati, Swarnamukhi Commercial Bank
+Now let us test this on a cloth firm in Tirupati. Before festivals it sells three times as much as usual. Its owner is with Kavitha at Swarnamukhi Commercial Bank, and Mohan takes notes. || Swarnamukhi Commercial Bank, Tirupati
+He wants money for single invoices, only before the festivals. Which kind does Kavitha propose? || Single invoices, only before festivals: which kind? || 8
+Spot factoring. || SPOT FACTORING
+His customers should not hear of it. Which word belongs to that? || Customers must not know: which kind? || 7
+Then it must be undisclosed. || UNDISCLOSED
+His invoice is forty lakh. How much can he get at once? || Invoice 40 lakh: at once up to? || 8
+Thirty-two lakh. || 80% = Rs 32 LAKH
+He also exports to Britain, with two factors and without recourse. On whom does the bank's risk fall? || Two factors, without recourse: risk on? || 9
+On the import factor in Britain. || IMPORT FACTOR
+## Five questions, the way the paper asks them
+Asif is loading, and we have the time of ten boxes. First. In which kind must the seller give the money back when the customer does not pay? || 1. Seller must repay: which kind? || 7
+In factoring with recourse. || WITH RECOURSE
+Second. What is the seller of the bill called in the law? || 2. Seller: the law's word? || 6
+Assignor. || ASSIGNOR
+Third. Is factoring only for trade inside the country? || 3. Only domestic? || 6
+No, for foreign trade too. || NO: also INTERNATIONAL
+Fourth. In which kind does the seller get no advance? || 4. No advance: which kind? || 7
+In maturity factoring. || MATURITY FACTORING
+Fifth. What is another name for the two-factor system? || 5. Two-factor system: also called? || 7
+Dual factoring. || DUAL FACTORING
+## From memory
+Lean on a box if you like. Who are the three, and who bears the loss? || M: SELLER = assignor · FACTOR = assignee · BUYER = debtor → KALYANASUNDARAM 1988, Act 2011 → WITH recourse: seller's loss · WITHOUT: factor's loss → undisclosed, spot, maturity, reverse → 80% advance, discount charge + fee, 90 days NPA, CERSAI → ABROAD: export factor + import factor, 4 parties → DISCOUNTING: one bill, only finance, with recourse || 14
+Seller, factor and buyer. With recourse the seller bears it, without recourse the factor. || WITH: SELLER · WITHOUT: FACTOR
+And how much is usually paid in advance? || Advance? || 6
+Up to eighty per cent. || 80%
+Asif has seen a tender. Kenya wants signals for its railway, fifteen crore, and pays over four years. || Rs 15 crore, paid over 4 YEARS
+No factor waits for four years. Is there something else, that pays him the whole sum at once, and never comes back to him? That was the tenth box, now you can close the van. || 4 years, the whole sum, no way back: what is it called?
