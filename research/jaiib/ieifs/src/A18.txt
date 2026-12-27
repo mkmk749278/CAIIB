@@ -9,7 +9,7 @@
 ## Opening
 Mr Lim from Singapore has sneezed eleven times. Nobody had told him about the turmeric. He is standing in Zubeda's mill in Itarsi, and between two sneezes he says that he wants to buy a third of it. || JAIIB Indian Economy & Indian Financial System · Module A · May / June 2027 · rules as on 31 December 2026
 Is he allowed to? And what do we call his money? These were my two questions. Mythili from Tawa Bank has come along, because Zubeda wants somebody at her side who reads slowly. || Allowed? And what is his money called?
-Today is worth more marks than most classes in this module. More than two hundred questions that candidates remember are on this one topic. || Over 200 recalled questions on foreign investment
+Today is worth more marks than most classes in this module. Past papers have asked about this one topic more than two hundred times. || Over 200 recalled questions on foreign investment
 We go like this. Two kinds of foreign money. Three ways to come in. Two doors, one open and one with a guard. And then the limits that you must know by heart, but there are only a few. || 2 kinds of money → 3 ways → 2 routes → the limits
 ## To stay, or to look in
 Anusuya compares it with guests. One guest rents a room, brings his furniture, and wants to have a say in what is cooked. Another one drinks a tea, and leaves when it starts to rain. || Two guests: one stays, one looks in
@@ -48,7 +48,7 @@ In front of the other one stands a guard, and you must ask first. This is the go
 Most goods, spices as well, go through the first door, up to a hundred per cent. So Mr Lim may come in, sneezing. || Most manufacturing: 100% automatic
 But he must keep to the limit of the field, and the company must report it. When Zubeda's company has given him the shares, it has thirty days for the form. || Report the issue of shares to RBI within 30 DAYS (Form FC-GPR)
 Thirty days. Sixty and ninety also stand in the paper, but only as traps. || Not 60, not 90
-There are guests who must always go to the guard, wherever they want to go. Someone from Pakistan, for example. And for him defence, space and atomic energy stay closed. || Investor from PAKISTAN: GOVERNMENT ROUTE only · not in defence, space, atomic energy
+There are investors who must always ask the government, in whatever sector. Someone from Pakistan, for example. And for him defence, space and atomic energy stay closed. || Investor from PAKISTAN: GOVERNMENT ROUTE only · not in defence, space, atomic energy
 A company received money through the automatic route, and issued the shares on the first of June. Until when must it report, and did it have to ask before? || Shares issued on 1 June, automatic route: report until when? Permission before? || 9
 Within thirty days, so by the first of July. And it did not have to ask. || 30 days · no prior approval
 ## Closed for everybody
@@ -67,7 +67,7 @@ And here there are both doors in one. Up to forty-nine nobody asks. From there t
 A bank that belongs to the State is much more careful. There it is only twenty. || PUBLIC SECTOR BANKS: 20%, government route
 Small finance banks and payments banks are private banks, so for them it is seventy-four too. || SMALL FINANCE BANKS and PAYMENTS BANKS: 74%
 Defence also has seventy-four, but in another way. Up to seventy-four you go through the first door, and after that the guard asks, even up to a hundred. || DEFENCE: up to 74% AUTOMATIC · above 74%: GOVERNMENT route
-Do you see what is alike in both? For a bank seventy-four is the end. For defence, seventy-four is where the asking begins. || BANK: 74 = the END · DEFENCE: 74 = asking BEGINS
+The same number, and two meanings. For a private bank seventy-four per cent is the end. For defence, the asking begins above seventy-four. || BANK: 74 = the END · DEFENCE: 74 = asking BEGINS
 With medicines it depends on whether it is new. A new factory, a hundred per cent, first door. An old one that everybody needs, first door only to seventy-four, and then the guard. || PHARMA: greenfield 100% automatic · brownfield 74% automatic, above that government route
 Medical devices, a hundred, first door. And FM radio, forty-nine, because the voice in the radio is a sensitive matter. || MEDICAL DEVICES: 100% automatic · FM RADIO: 49%
 Someone writes, a hundred per cent in defence is allowed on the automatic route. What is wrong? || "Defence: 100% automatic"? || 7
@@ -77,7 +77,7 @@ It is allowed, because sixty is less than seventy-four. But it is more than fort
 ## Not a share, but a loan
 Zubeda has listened to all this, and shakes her head. I do not want anybody who has a say in my mill, she says. Can he not simply lend me something? || Not a share: a loan from abroad
 She is right, that is possible for a company. It is called external commercial borrowing. She stays the owner, but she has to pay it back, with interest. || ECB = EXTERNAL COMMERCIAL BORROWING: a loan from a lender abroad
-There was a fixed limit for it, seven hundred and fifty million dollars a year. Since February twenty twenty-six there is a new rule. A billion dollars, or three times what the company owns, whichever is more. || Old limit: USD 750 million a year · now (February 2026): USD 1 BILLION outstanding, or total borrowing up to 300% of net worth, whichever is HIGHER
+There was a fixed limit for it, seven hundred and fifty million dollars a year. Since February twenty twenty-six there is a new rule. A billion dollars, or three times the company's net worth, whichever is more. || Old limit: USD 750 million a year · now (February 2026): USD 1 BILLION outstanding, or total borrowing up to 300% of net worth, whichever is HIGHER
 And the loan has to run for three years on average, at least. For quick money this door is not made. || Average maturity: at least 3 years as a rule
 What is the difference between a loan from abroad and direct investment, for Zubeda? || ECB or FDI: the difference for the owner? || 8
 The loan must be paid back, but she alone decides. A share is not paid back, but she has a partner. || ECB: a DEBT · FDI: a PARTNER

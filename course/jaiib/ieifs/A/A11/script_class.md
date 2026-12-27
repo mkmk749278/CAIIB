@@ -156,7 +156,7 @@ N035 · Then they could have one dye house for all, and one good designer. Such 
 
 > 1 C: "CLUSTER: many small units of the same craft, together"
 
-N036 · The scheme that builds such clusters is called SFURTI. In Hindi the word means energy, and you hear the task in its long name. It wants to give traditional industries new life.
+N036 · The scheme that builds such clusters is called SFURTI. In Hindi the word means energy. The R in the middle stands for regeneration, new life for traditional industries.
 
 > 1 C: "SFURTI = SCHEME OF FUND FOR REGENERATION OF TRADITIONAL INDUSTRIES"
 
@@ -178,7 +178,7 @@ N040 · Between the newest and the oldest there is Mehrunnisa, with her plastic 
 
 > 1 C: "An old machine that wastes every tenth box"
 
-N041 · For a small firm that buys better technology, there was a subsidy on the loan. It was fifteen per cent, on a loan of up to one crore.
+N041 · For a small firm that buys better technology, there was a subsidy on the loan, the Credit Linked Capital Subsidy. It was fifteen per cent, on a loan of up to one crore.
 
 > 1 C: "CLCSS = CREDIT LINKED CAPITAL SUBSIDY SCHEME: 15% on loans up to Rs 1 crore"
 
@@ -194,7 +194,7 @@ N044 · There are other programmes that carry a message in their name. Zero defe
 
 > 1 C: "ZED = ZERO DEFECT ZERO EFFECT · also LEAN, MSME INNOVATIVE, RAMP"
 
-N045 · And three short names that have been asked as a matching question. If you know the one important word in each, you will manage. ASPIRE is for villages. New village businesses, and places where they learn to walk.
+N045 · And three short names that have been asked as a matching question. If you know the one important word in each, you will manage. ASPIRE is for villages. New village businesses, and incubators, where such a business is helped in its first years.
 
 > 1 C: "ASPIRE → innovation, RURAL industry, incubators"
 
@@ -216,11 +216,11 @@ N049 · Did you notice whose name has come up again and again? SIDBI, the bank f
 
 > 1 C: "SIDBI = SMALL INDUSTRIES DEVELOPMENT BANK OF INDIA"
 
-N050 · The first is a portal, Udyami Mitra. Mitra is a friend. A small firm can look at loans from many banks there, compare them, and somebody helps with the papers. More than forty recalls have asked for this friend.
+N050 · The first is a portal, Udyami Mitra. Mitra is a friend. A small firm can look at loans from many banks there, compare them, and somebody helps with the papers. Past papers have asked for this portal more than forty times.
 
 > 1 C: "UDYAMI MITRA: SIDBI's portal · credit from many lenders + handholding"
 
-N051 · Udyam and Udyami Mitra sound like brothers, but they are not. Udyam is the register, from the ministry. Udyami Mitra is the helper, from SIDBI, and nobody must use it.
+N051 · Udyam and Udyami Mitra sound like brothers, but they are not. Udyam is the register, from the ministry. Udyami Mitra is the helper, from SIDBI, and it is optional.
 
 > 1 C: "UDYAM = register (ministry) · UDYAMI MITRA = help with loans (SIDBI), not compulsory"
 
@@ -244,7 +244,7 @@ N056 · Why does a firm need this? A bank lends only if the owner also brings a 
 
 > 1 C: "It fills the gap in the owner's own money (quasi-equity)"
 
-N057 · There is another SMILE, from another ministry, and it helps transgender persons and people who beg. The same name, and quite different people.
+N057 · But watch out for a trap. There is another SMILE, from another ministry, and it helps transgender persons and people who beg. The same name, and quite different people.
 
 > 1 C: "The other SMILE: Ministry of Social Justice: marginalised persons"
 
@@ -278,7 +278,7 @@ N064 · The best known result is in your hand. Almost every phone that is used i
 
 > 1 C: "99.2% of the mobile phones used in India are made here"
 
-N065 · You remember the reward for more production, with its fourteen sectors. Mobile phones are in it, medical devices, and cars. If a paper asks which of these three belong to it, take all of them.
+N065 · You remember the production linked incentive, the reward for more production, with its fourteen sectors. Mobile phones are in it, medical devices, and cars. If a paper asks which of these three belong to it, take all of them.
 
 > 1 C: "PLI, 14 sectors: mobile phones, medical devices, automobiles: all three are in"
 
@@ -324,7 +324,7 @@ N075 · And to the last one he said, you must register on Udyami Mitra, it is th
 
 > 1 C: ""Udyami Mitra is compulsory"?" · H: 6 s
 
-N076 · Nobody must. It is an offer from SIDBI. The register is Udyam.
+N076 · No, it is optional. SIDBI only offers it. The register is Udyam.
 
 > 1 C: "Not compulsory"
 
@@ -332,7 +332,7 @@ N076 · Nobody must. It is an offer from SIDBI. The register is Udyam.
 
 N077 · Five more, the way they are printed. First. Which institution launched the portal Udyami Mitra?
 
-> 1 C: "1. Udyami Mitra: launched by?" · H: 5 s
+> 1 C: "1. Udyami Mitra: launched by?" · H: 6 s
 
 N078 · SIDBI.
 
@@ -356,7 +356,7 @@ N082 · Interest subsidy eligibility certificate.
 
 N083 · Fourth. With which sector do you connect SFURTI?
 
-> 1 C: "4. SFURTI: which sector?" · H: 5 s
+> 1 C: "4. SFURTI: which sector?" · H: 6 s
 
 N084 · With small industry, and there with the traditional crafts.
 
@@ -382,7 +382,7 @@ N088 · Is the idea new? And, who is the owner?
 
 N089 · What does greenfield mean?
 
-> 1 C: "Greenfield?" · H: 5 s
+> 1 C: "Greenfield?" · H: 6 s
 
 N090 · It is the first business of this person, and not the extension of an old one.
 
@@ -390,7 +390,7 @@ N090 · It is the first business of this person, and not the extension of an old
 
 N091 · And which of SIDBI's helpers lends money against a bill?
 
-> 1 C: "Money against a GST invoice?" · H: 5 s
+> 1 C: "Money against a GST invoice?" · H: 6 s
 
 N092 · GST Sahay.
 

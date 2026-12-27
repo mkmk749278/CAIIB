@@ -3,7 +3,7 @@
 - Status: draft for the listeners
 - Syllabus: B4.7 (IS and LM, Hicks and Hansen, effect of fiscal and monetary policy).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module B · May / June 2027".
-- Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customer: Mr Wadhwa (factory). Case: Cauvery National Bank, Thanjavur: Kaveri, Stephen.
+- Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customer: Mr Bakshi (tile factory). Case: Cauvery National Bank, Thanjavur: Kaveri, Stephen.
 - Greeting / goodbye: fresh for B09.
 ===
 ## Opening
@@ -15,13 +15,13 @@ That is the whole of IS and LM. It looks difficult, and it has only four sentenc
 Mythili puts a sheet on the railing. Before we draw, we say what stands where. Up the side, the rate of interest. Along the bottom, the income of the country. || Vertical: RATE OF INTEREST · horizontal: INCOME (output)
 So every point on this paper says two things at once. How high is the rate, and how much does the country make? || Each point = a rate AND an income
 ## The first line, for goods
-Begin with the factories. Mr Wadhwa builds when the rate is low. That we know. || Low rate → more INVESTMENT
+Begin with the factories. Mr Bakshi builds when the rate is low. That we know. || Low rate → more INVESTMENT
 If he builds, the masons earn. They buy bicycles, and the bicycle maker earns. So the income of the whole town grows. || More investment → more INCOME
 Say it in one breath. A low rate goes with a high income. And a high rate goes with a low income. || Low rate ↔ high income · high rate ↔ low income
 So this line goes down, from the top left to the bottom right. It is called IS. || IS curve: slopes DOWN
 I stands for investment, and S for saving. On each point of this line, both are the same, and the market for goods is at rest. || IS = INVESTMENT = SAVING · equilibrium in the GOODS MARKET
 You remember who spoke of saving and investment. The classical ones, with the two chairs. This line comes from them. || IS comes from the CLASSICAL side
-How steep is it? This depends on two things. How strongly does Mr Wadhwa react to the rate? And how far does his money travel in the town, from the mason to the bicycle? || Slope depends on: 1. how strongly investment reacts to the rate 2. the MULTIPLIER
+How steep is it? This depends on two things. How strongly does Mr Bakshi react to the rate? And how far does his money travel in the town, from the mason to the bicycle? || Slope depends on: 1. how strongly investment reacts to the rate 2. the MULTIPLIER
 Which market is in balance along the IS line, the market for goods or the market for money? || Along IS: which market is in equilibrium? || 6
 The market for goods. || GOODS MARKET
 Someone says, investment rises when the rate of interest rises. Is it so? || "Investment rises when the rate rises" || 6
@@ -51,7 +51,7 @@ Hicks and Hansen. || HICKS and HANSEN
 Now there are two people who can push. The one is the government, and the other one is the Reserve Bank. And each of them can push only one line. || Government pushes IS · Reserve Bank pushes LM
 The government builds a new bridge here at Itarsi, or it takes less tax. More is bought in the country, at every rate of interest. So the goods line moves to the right. || More government spending or lower tax → IS shifts RIGHT
 Look where the new crossing lies. Farther to the right, and higher up. The income has grown, and so has the rate. || IS right → INCOME UP, RATE UP
-And there is a small bitterness in it. Because the rate is higher now, Mr Wadhwa leaves his machine for later. The government has pushed him out a little. It is called crowding out. || CROWDING OUT: higher rate → less private investment
+And there is a small bitterness in it. Because the rate is higher now, Mr Bakshi leaves his machine for later. The government has pushed him out a little. It is called crowding out. || CROWDING OUT: higher rate → less private investment
 How far does the line move? By the amount that was spent, times the multiplier. || Distance of the shift = extra spending × MULTIPLIER
 Suppose the bridge costs a hundred crore, and the multiplier is three. How far does it move? || Spending +100 cr, multiplier 3: shift? || 8
 Three hundred crore. || Rs 300 crore
@@ -95,5 +95,5 @@ Who moves which one? || Who moves which? || 7
 The government moves IS, and the Reserve Bank moves LM. || GOVERNMENT: IS · RBI: LM
 And what is crowding out? || Crowding out? || 8
 The government spends, the rate goes up, and private people invest less. || Private investment pushed out
-On paper the two lines cross so nicely, and all is at rest. But look over there at Mr Wadhwa's yard. Two years ago his lamps were burning day and night. Now the cement is piled up to the roof, and the watchman is asleep. Why does a country not simply stay at the junction? || Two years ago: work day and night. Now: full sheds, no buyers. Why does it go up and down?
+On paper the two lines cross so nicely, and all is at rest. But look over there at Mr Bakshi's yard. Two years ago his lamps were burning day and night. Now the tiles are piled up to the roof, and the watchman is asleep. Why does a country not simply stay at the junction? || Two years ago: work day and night. Now: full sheds, no buyers. Why does it go up and down?
 Come down carefully, the third step is loose. It has been loose since Deshraj was young. || The loose step

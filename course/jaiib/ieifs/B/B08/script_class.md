@@ -3,7 +3,7 @@
 - Status: draft for the listeners
 - Syllabus: B4.1 to B4.6 (classical theory of interest, Keynes' liquidity preference, money demand, equilibrium and its shifts).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module B · May / June 2027".
-- Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customers: Mr Wadhwa (factory), Kashibai (pension). Case: Damodar Mercantile Bank, Asansol: Shreya, Tarun.
+- Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customers: Mr Bakshi (tile factory), Kashibai (pension). Case: Damodar Mercantile Bank, Asansol: Shreya, Tarun.
 - Greeting / goodbye: fresh for B08.
 
 ---
@@ -28,9 +28,9 @@ N004 · These two answers are the two great theories of interest. The first is t
 
 ## For the waiting
 
-N005 · In front of Mythili sits Mr Wadhwa, who wants a new machine. Behind him sits Kashibai, who has put something aside.
+N005 · In front of Mythili sits Mr Bakshi, who wants a new machine. Behind him sits Kashibai, who has put something aside.
 
-> 1 C: "Mr Wadhwa wants a machine · Kashibai saves"
+> 1 C: "Mr Bakshi wants a machine · Kashibai saves"
 
 N006 · The old economists say, everything about interest is in these two chairs. She saves, and he invests.
 
@@ -40,7 +40,7 @@ N007 · Kashibai saves more if the rate is higher, because then the waiting pays
 
 > 1 C: "SAVING: higher rate → more saving (slopes UP)"
 
-N008 · Mr Wadhwa borrows less if the rate is higher, because then fewer machines are worth it. So the line of investment goes down.
+N008 · Mr Bakshi borrows less if the rate is higher, because then fewer machines are worth it. So the line of investment goes down.
 
 > 1 C: "INVESTMENT: higher rate → less investment (slopes DOWN)"
 
@@ -52,7 +52,7 @@ N010 · So interest is the reward for waiting. For giving up something today.
 
 > 1 C: "CLASSICAL: interest = reward for WAITING (abstinence)"
 
-N011 · And how much Mr Wadhwa can pay depends on what one more machine brings him. The books call it the marginal productivity of capital.
+N011 · And how much Mr Bakshi can pay depends on what one more machine brings him. The books call it the marginal productivity of capital.
 
 > 1 C: "He pays from the MARGINAL PRODUCTIVITY OF CAPITAL"
 
@@ -68,7 +68,7 @@ N014 · And three people stand behind it. Marshall, whom you know from the table
 
 > 1 C: "ALFRED MARSHALL · A.C. PIGOU · IRVING FISHER"
 
-N015 · The rate goes up from seven to nine per cent. What does the classical theory say, does Mr Wadhwa invest more or less?
+N015 · The rate goes up from seven to nine per cent. What does the classical theory say, does Mr Bakshi invest more or less?
 
 > 1 C: "Rate 7% → 9%: investment up or down?" · H: 6 s
 
@@ -102,7 +102,7 @@ N022 · John Maynard Keynes looked at it, and wrote his General Theory. His firs
 
 > 1 C: "KEYNES, 1936: full employment is NOT normal"
 
-N023 · His second point is cleverer. How much Kashibai saves does not depend on the rate alone. It depends mostly on her income. And that changes when Mr Wadhwa builds or does not build.
+N023 · His second point is cleverer. How much Kashibai saves does not depend on the rate alone. It depends mostly on her income. And that changes when Mr Bakshi builds or does not build.
 
 > 1 C: "Saving depends on INCOME, and income depends on investment"
 
@@ -168,7 +168,7 @@ N038 · Preference.
 
 > 1 C: "PREFERENCE"
 
-N039 · Mr Wadhwa keeps cash because he thinks that interest rates will soon go up. Which motive is it?
+N039 · Mr Bakshi keeps cash because he thinks that interest rates will soon go up. Which motive is it?
 
 > 1 C: "Cash kept because rates may rise: which motive?" · H: 7 s
 
@@ -254,7 +254,7 @@ N058 · If the central bank puts more money into the market, the post moves to t
 
 > 1 C: "MORE MONEY SUPPLY → rate FALLS"
 
-N059 · Then Mr Wadhwa thinks, now the machine pays. He invests, people get work, and more is made in the country.
+N059 · Then Mr Bakshi thinks, now the machine pays. He invests, people get work, and more is made in the country.
 
 > 1 C: "Rate down → investment up → demand up → output UP"
 

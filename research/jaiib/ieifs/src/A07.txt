@@ -19,8 +19,8 @@ In nineteen sixty-eight the government told the banks for the first time, think 
 A year later the largest banks belonged to the State, and in December each district got one bank that had to lead the others there. The lead bank. || July 1969: bank nationalisation · December 1969: LEAD BANK SCHEME
 Such lending has a name today. Priority sector lending, in short PSL. Money for those who would otherwise not get it, or get it too late. || PRIORITY SECTOR LENDING (PSL): enough credit, in time, for sectors that would be left out
 It is a loan like any other. It is not free, it is not a gift, and it must be paid back. || Not free. Not a gift. A normal loan
-And who must take part? Commercial banks, regional rural banks, small finance banks, local area banks and urban co-operative banks. Banks. A finance company that is not a bank has no such target. || Applies to BANKS · NOT to NBFCs · exempt: salary earners' co-operative banks
-Someone at the bus stop says, priority sector loans carry no interest, because the government pays it. Is he right? || "PSL loans carry no interest"? || 5
+And who must take part? Commercial banks, regional rural banks, small finance banks, local area banks and urban co-operative banks. Banks. An NBFC, that is a finance company and not a bank, has no such target. || Applies to BANKS · NOT to NBFCs · exempt: salary earners' co-operative banks
+Someone at the bus stop says, priority sector loans carry no interest, because the government pays it. Is he right? || "PSL loans carry no interest"? || 6
 No. Priority is about who gets the money, and not about a gift. || Ordinary loans, with interest
 ## Eight doors
 Who gets a green slip? Imagine a house with eight doors. We go around it once. || EIGHT categories = eight doors
@@ -32,14 +32,14 @@ And the eighth is called simply others. There you find for example the small loa
 Each loan goes through one door only. If a woman borrows for her field, you count her once and not twice. || One loan = ONE category
 And weaker sections? Everybody wants to make that the ninth door. But it is a group of people, and not a door. || WEAKER SECTIONS = people, NOT a ninth category
 A small farmer, a family from a scheduled caste or tribe, a potter, a woman with a small loan, a savings group. They come in through different doors, and we count them a second time on a separate list, to see if they got their share. || Small and marginal farmers · SC / ST · artisans and women, each up to Rs 2 lakh · SHG / JLG · DRI borrowers
-Now, Mr Chawla. A large hotel company, a car for seventy lakh. Which of the eight doors is his? || A luxury car for a large company: which door? || 5
+Now, Mr Chawla. A large hotel company, a car for seventy lakh. Which of the eight doors is his? || A luxury car for a large company: which door? || 6
 None. Large companies are outside the priority sector. He gets his loan, but without a green slip. || None: large corporates are OUTSIDE PSL
 Next in the queue, a grandmother wants forty thousand rupees for a loom, together with her savings group. Which door, and does she also count on the separate list? || A savings group member, Rs 40,000 for a loom || 9
 Others, as a microfinance loan. And yes, she is also counted for the weaker sections. || Category: OTHERS · also counts as WEAKER SECTION
 ## Forty of what?
 Forty rupees of every hundred. But of which hundred? A bank's loans change every day. || 40% of WHAT?
 So RBI says, take the loans of the bank on the last day of the previous year, the thirty-first of March, and correct them a little. That is the adjusted net bank credit, the ANBC. || ANBC = ADJUSTED NET BANK CREDIT
-Some banks lend little, but they sign many guarantees. For them there is a second figure, which turns all these promises into an amount of loans. || CEOBSE = CREDIT EQUIVALENT OF OFF-BALANCE SHEET EXPOSURE
+Some banks lend little, but they sign many guarantees. For them there is a second figure. It turns all these promises into an amount of loans, and its long name is the credit equivalent of off-balance sheet exposures. || CEOBSE = CREDIT EQUIVALENT OF OFF-BALANCE SHEET EXPOSURE
 You work out both, and take the higher one. So nobody can make himself small. || ANBC or CEOBSE, WHICHEVER IS HIGHER
 And always from the thirty-first of March that is behind us, not the one that is coming. A target must stand still while you run towards it. || As on 31 March of the PRECEDING year
 A small sum. On the last thirty-first of March our bank had an ANBC of ten thousand crore. The other figure was eight thousand. How much must go to the priority sector this year? || ANBC 10,000 crore · CEOBSE 8,000 crore · target 40% || 12
@@ -48,7 +48,7 @@ Four thousand crore. Forty per cent of ten thousand, because ten thousand is the
 Now let us see what happens inside the forty. Forty per cent, that is the target for every Indian commercial bank, and for a foreign bank with twenty or more branches. || 40%: domestic commercial banks · foreign banks with 20 or more branches
 But a clever bank could give all forty to exporters, and Ratan would stand outside again. So there are smaller targets inside. Eighteen of the hundred for agriculture. || AGRICULTURE: 18%
 And inside these eighteen, fourteen for farmers who are people and not companies. Non-corporate farmers. || inside it: NON-CORPORATE FARMERS 14%
-And inside the fourteen, ten for the smallest ones, who have only a little land. || inside that: SMALL AND MARGINAL FARMERS 10%
+And inside the fourteen, ten for the small and marginal farmers, who have only a little land. || inside that: SMALL AND MARGINAL FARMERS 10%
 Think of three steel boxes that fit into each other. You never put them side by side. Eighteen, with fourteen in it, with ten in it. The bank gives eighteen in all, and not forty-two. || 18 ⊃ 14 ⊃ 10: never add them
 Then, seven and a half for micro enterprises, the smallest businesses. And twelve for the weaker sections. The twelve were ten in older books. || MICRO ENTERPRISES 7.5% · WEAKER SECTIONS 12% (old: 10%)
 Deshraj asks Mythili something. We have lent ten per cent to small farmers. Must we now find fourteen more per cent for the non-corporate farmers? What does she say? || 10% to small farmers: how much more for the 14%? || 7
@@ -71,13 +71,13 @@ Yes, ten per cent, like an Indian bank. From twenty branches on, it is treated l
 A target on paper has not yet sown any field. So how does Anusuya find the farmers? She goes where they already meet, to their co-operative society and their producer company. || Agriculture: work with farmers' co-operatives, producer organisations, SHGs
 For small shops she has a loan that looks at the money going in and out each day, and not at a thick balance sheet that nobody there has. || MSME: loans based on cash flow · guarantee cover · bill discounting
 And for the poorest you need people who go to them. Somebody who explains a passbook. A simple account form. A local helper with a small machine, the business correspondent. || Weaker sections: financial literacy · simple KYC · SHGs · business correspondents
-The savings groups, by the way, have had a door into the banks since nineteen ninety-two. NABARD opened it. || SHG-BANK LINKAGE: NABARD, 1992
+The savings groups of the women, the self-help groups, have been linked with banks since nineteen ninety-two. NABARD began it. || SHG-BANK LINKAGE: NABARD, 1992
 What happens if a bank does not reach its target? It has to pay the missing money into a fund for villages, and gets only little interest on it. We will look at that closely in a later class. || Shortfall → money into funds such as RIDF, at low interest
 ## Jaisalmer, Maharani Gramin Bank
 Out of the green, into the sand. In Jaisalmer stands Maharani Gramin Bank, a regional rural bank. Kamla checks a yearly report there, and Altaf has written it. || Maharani Gramin Bank, Jaisalmer: a REGIONAL RURAL BANK
-He starts with the sentence, our target is sixty per cent. What must stand there? || "Our target is 60%" || 5
+He starts with the sentence, our target is sixty per cent. What must stand there? || "Our target is 60%" || 6
 Seventy-five. Sixty belongs to small finance banks and urban co-operative banks. || RRB = 75%
-Then he writes, weaker sections, twelve per cent. What does Kamla change? || "Weaker sections: 12%" || 5
+Then he writes, weaker sections, twelve per cent. What does Kamla change? || "Weaker sections: 12%" || 6
 Fifteen, because it is a regional rural bank. || RRB: 15%
 The third line. The ANBC is one thousand crore. For medium companies, schools and solar parks together we have lent two hundred crore, and we count all of it. How much may they count? || ANBC 1,000 crore · Rs 200 crore to medium, social, renewable: how much counts? || 12
 A hundred and fifty crore. These three together count only up to fifteen per cent. || 1000 × 15 % = 150 crore
@@ -86,9 +86,9 @@ The last one, the thirty-first of March before the year began. || 31 March of th
 ## Five questions, the way the paper asks them
 Five questions from the paper now. First. What is priority sector lending for? || 1. The purpose of PSL? || 7
 To bring enough credit, in time, to sectors and people whom banks would otherwise leave out. || Timely, adequate credit for neglected sectors
-Second. Three statements. Banks must lend a part of their credit to the priority sector. RBI sets the targets. Finance companies have the same targets. Which one is false? || 2. Which statement is false? || 7
+Second. Three statements. Banks must lend a part of their credit to the priority sector. RBI sets the targets. Finance companies have the same targets. Which one is false? || 2. Which statement is false? || 8
 The third. Finance companies that are not banks have no such targets. || False: NBFCs have NO PSL targets
-Third. How many categories does the priority sector have? || 3. How many categories? || 5
+Third. How many categories does the priority sector have? || 3. How many categories? || 6
 Eight. || 8
 Fourth. A small finance bank gives a farmer a loan for a modern harvester. Which category is this? || 4. SFB, a harvester for a farmer: category? || 6
 Agriculture. And inside agriculture, it is farm credit. || AGRICULTURE: farm credit

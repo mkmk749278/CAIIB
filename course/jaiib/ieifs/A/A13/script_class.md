@@ -52,7 +52,7 @@ N010 · You need not count on your fingers. Follow the sack from the farm to the
 
 > 1 C: "Road · rail · port · water · air · mass transport · logistics"
 
-N011 · And because so many try to trick you here, listen to what is not on the list. Telephone lines are infrastructure, but they are no engine of GatiShakti.
+N011 · And because so many try to trick you here, listen to what is not on the list. Telephone lines are infrastructure, but they are not one of the seven engines of GatiShakti.
 
 > 1 C: "NOT an engine: telecom"
 
@@ -88,7 +88,7 @@ N018 · Since September twenty twenty-two there is also a policy for this, the N
 
 N019 · A trader sends mangoes in one box, by lorry to the station, by train to the coast, and then by ship. What do we call such a journey?
 
-> 1 C: "One box: lorry, train, ship" · H: 5 s
+> 1 C: "One box: lorry, train, ship" · H: 6 s
 
 N020 · Multimodal.
 
@@ -104,7 +104,7 @@ N022 · Almost, please. If somebody offers you a hundred per cent, it is not yet
 
 > 1 C: "Not yet 100%"
 
-N023 · There is one more problem on the rails. A goods train has to wait each time a passenger train wants to pass. So two long lines were built only for goods. One in the east, one in the west.
+N023 · There is one more problem on the rails. A goods train has to wait each time a passenger train wants to pass. So two long lines were built only for goods, the Dedicated Freight Corridors. One in the east, one in the west.
 
 > 1 C: "DEDICATED FREIGHT CORRIDORS: only for goods trains"
 
@@ -146,7 +146,7 @@ N032 · And the national highways have grown by more than half within eleven yea
 
 > 1 C: "National highways: 91,287 km (2013-14) → 1,46,204 km (March 2025)"
 
-N033 · Salma remembers the toll gates of earlier years. Forty minutes, for a slip of paper. Today a small sticker behind the glass pays while she rolls through.
+N033 · Salma remembers the toll gates of earlier years. Forty minutes, for a slip of paper. Today a small sticker behind the glass, the FASTag, pays while she rolls through.
 
 > 1 C: "FASTAG: toll by sticker, about 98.5% of all toll collection"
 
@@ -182,7 +182,7 @@ N041 · It belongs to the road ministry, strange as it sounds, and a company of 
 
 > 1 C: "Ministry of Road Transport and Highways · carried out by NHLML"
 
-N042 · A small town in Uttarakhand gets a cable car up to its temple. A harbour in Gujarat gets a new quay. A six-lane road joins two industrial cities. Which garland is each?
+N042 · A small town in Uttarakhand gets a cable car up to its temple. A harbour in Gujarat gets a new berth for ships. A six-lane road joins two industrial cities. Which garland is each?
 
 > 1 C: "Cable car · quay · six-lane road: which "mala"?" · H: 12 s
 
@@ -192,7 +192,7 @@ N043 · Parvatmala, Sagarmala and Bharatmala.
 
 ## In the air
 
-N044 · The last way is for things that cannot wait. Medicine, flowers, and people whose mother is ill.
+N044 · And then there is the air, for things that cannot wait. Medicine, flowers, and people whose mother is ill.
 
 > 1 C: "For what cannot wait"
 
@@ -214,7 +214,7 @@ N048 · And at the gate? You look into a camera, and the door opens. No paper, n
 
 N049 · A town with an old airstrip gets a daily flight to the capital, with a cheap ticket. Which scheme is behind it?
 
-> 1 C: "A small town, a daily cheap flight: which scheme?" · H: 5 s
+> 1 C: "A small town, a daily cheap flight: which scheme?" · H: 6 s
 
 N050 · UDAN.
 
@@ -250,7 +250,7 @@ N056 · In the middle of the country lies Nagpur, where everything crosses. At W
 
 N057 · He writes, GatiShakti has five engines. How many should it be?
 
-> 1 C: ""Five engines"?" · H: 5 s
+> 1 C: ""Five engines"?" · H: 6 s
 
 N058 · Seven.
 
@@ -270,7 +270,7 @@ N061 · He writes, the goods line in the east is longer than the one in the west
 
 N062 · Is that right?
 
-> 1 C: "Is it?" · H: 5 s
+> 1 C: "Is it?" · H: 6 s
 
 N063 · No, the western one is longer.
 
@@ -296,7 +296,7 @@ N067 · That all kinds of transport are planned together, and goods move without
 
 N068 · Second. Is it true that airports are not covered by GatiShakti?
 
-> 1 C: "2. "Airports are not covered"?" · H: 5 s
+> 1 C: "2. "Airports are not covered"?" · H: 6 s
 
 N069 · Not true. They are one of the seven engines.
 
@@ -312,7 +312,7 @@ N071 · Twelve hundred kilometres, within five years.
 
 N072 · Fourth. In the budget of twenty twenty-two, how many Vande Bharat trains were announced?
 
-> 1 C: "4. Vande Bharat trains?" · H: 5 s
+> 1 C: "4. Vande Bharat trains?" · H: 6 s
 
 N073 · Four hundred.
 

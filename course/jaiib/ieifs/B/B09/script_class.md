@@ -3,7 +3,7 @@
 - Status: draft for the listeners
 - Syllabus: B4.7 (IS and LM, Hicks and Hansen, effect of fiscal and monetary policy).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module B · May / June 2027".
-- Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customer: Mr Wadhwa (factory). Case: Cauvery National Bank, Thanjavur: Kaveri, Stephen.
+- Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customer: Mr Bakshi (tile factory). Case: Cauvery National Bank, Thanjavur: Kaveri, Stephen.
 - Greeting / goodbye: fresh for B09.
 
 ---
@@ -38,7 +38,7 @@ N006 · So every point on this paper says two things at once. How high is the ra
 
 ## The first line, for goods
 
-N007 · Begin with the factories. Mr Wadhwa builds when the rate is low. That we know.
+N007 · Begin with the factories. Mr Bakshi builds when the rate is low. That we know.
 
 > 1 C: "Low rate → more INVESTMENT"
 
@@ -62,7 +62,7 @@ N012 · You remember who spoke of saving and investment. The classical ones, wit
 
 > 1 C: "IS comes from the CLASSICAL side"
 
-N013 · How steep is it? This depends on two things. How strongly does Mr Wadhwa react to the rate? And how far does his money travel in the town, from the mason to the bicycle?
+N013 · How steep is it? This depends on two things. How strongly does Mr Bakshi react to the rate? And how far does his money travel in the town, from the mason to the bicycle?
 
 > 1 C: "Slope depends on: 1. how strongly investment reacts to the rate 2. the MULTIPLIER"
 
@@ -176,7 +176,7 @@ N039 · Look where the new crossing lies. Farther to the right, and higher up. T
 
 > 1 C: "IS right → INCOME UP, RATE UP"
 
-N040 · And there is a small bitterness in it. Because the rate is higher now, Mr Wadhwa leaves his machine for later. The government has pushed him out a little. It is called crowding out.
+N040 · And there is a small bitterness in it. Because the rate is higher now, Mr Bakshi leaves his machine for later. The government has pushed him out a little. It is called crowding out.
 
 > 1 C: "CROWDING OUT: higher rate → less private investment"
 
@@ -346,7 +346,7 @@ N080 · The government spends, the rate goes up, and private people invest less.
 
 > 1 C: "Private investment pushed out"
 
-N081 · On paper the two lines cross so nicely, and all is at rest. But look over there at Mr Wadhwa's yard. Two years ago his lamps were burning day and night. Now the cement is piled up to the roof, and the watchman is asleep. Why does a country not simply stay at the junction?
+N081 · On paper the two lines cross so nicely, and all is at rest. But look over there at Mr Bakshi's yard. Two years ago his lamps were burning day and night. Now the tiles are piled up to the roof, and the watchman is asleep. Why does a country not simply stay at the junction?
 
 > 1 C: "Two years ago: work day and night. Now: full sheds, no buyers. Why does it go up and down?"
 

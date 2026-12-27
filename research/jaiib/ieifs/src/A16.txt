@@ -66,19 +66,19 @@ It also said that a loan with a guarantee from a government is to be judged like
 Someone in the paper says, the second Narasimham committee came in nineteen ninety-one and lowered SLR. What is wrong with it? || "Narasimham II, 1991, lowered SLR": what is wrong? || 8
 That was the first one. The second came in nineteen ninety-eight, and made the banks strong. || I: 1991, chains off · II: 1998, strength
 ## Someone must watch
-When you take the chains off, somebody must watch. So in nineteen ninety-four a board was set up inside RBI, only for supervision. || BOARD FOR FINANCIAL SUPERVISION (BFS): November 1994, within RBI
-And how does it judge a bank? With marks, like in school. Is there enough capital? How good are the loans, and the managers? Does the bank earn, does it have cash, are its controls in order? The first letters give a word that nobody forgets, CAMELS. || CAMELS: Capital · Asset quality · Management · Earnings · Liquidity · Systems and controls
+When you take the chains off, somebody must watch. So in nineteen ninety-four the Board for Financial Supervision was set up inside RBI, only to watch over banks. || BOARD FOR FINANCIAL SUPERVISION (BFS): November 1994, within RBI
+And how does it judge a bank? With marks, like in school. Is there enough capital? How good are the assets, and how good is the management? Then its earnings, its liquidity, and its systems. The first letters give a word that nobody forgets, CAMELS. || CAMELS: Capital · Asset quality · Management · Earnings · Liquidity · Systems and controls
 These are steps of supervision. A Lok Adalat, where a bank and a borrower settle a small case, is none. That is a way to get money back, not a way to watch banks. || LOK ADALAT = recovery, NOT supervision
-The money that came from abroad needed new rules too. The rupee's price had been fixed by office. In March nineteen ninety-two there were two prices for a year, one by office and one from the market. || LERMS, March 1992: two exchange rates
+The money that came from abroad needed new rules too. The price of the rupee had been fixed by RBI. From March nineteen ninety-two there were two prices for a year, an official one and one from the market. || LERMS, March 1992: two exchange rates
 A year later there was only one, made by the market. And from nineteen ninety-four rupees could be changed freely for all current payments. || 1993: one market rate · 1994: CURRENT ACCOUNT CONVERTIBILITY
 And if you invest in shares, there is somebody who watches as well. SEBI got its own law in nineteen ninety-two. || SEBI ACT, 1992
-In nineteen ninety-seven one more bad habit ended. Whenever the government had no money, RBI had simply printed a note for it, an ad-hoc treasury bill. Since then there is only a short advance, with a limit. || 1997: ad-hoc Treasury Bills ended → WAYS AND MEANS ADVANCES
+In nineteen ninety-seven one more bad habit ended. Whenever the government had no money, RBI had simply printed a note for it, an ad-hoc treasury bill. Since then there is only a short advance with a limit, called ways and means advances. || 1997: ad-hoc Treasury Bills ended → WAYS AND MEANS ADVANCES
 CAMELS, the board for supervision, Lok Adalat. Which of them is not a step of supervision? || CAMELS · BFS · Lok Adalat: which is NOT supervision? || 7
 Lok Adalat. || LOK ADALAT
 ## The second round
 Mr Wadhwa retired in two thousand and five. He says, we took down walls. But you, Mythili, had to build something in their place. || First round: removing. Second round: building
 She does not understand at once. Anusuya helps. When the walls are gone, you need good rules for all. This is the second generation of reforms. || SECOND GENERATION reforms: new institutions and rules
-A law that keeps the State from spending too much. One tax for the whole country instead of many. A law for firms that cannot pay any more. And the net on which all of India pays by phone. || FRBM (fiscal discipline) · GST · IBC (insolvency) · DIGITAL PUBLIC INFRASTRUCTURE
+The FRBM Act, which keeps the State from spending too much. GST, one tax for the whole country. The Insolvency and Bankruptcy Code, for firms that cannot pay any more. And UPI, on which all of India pays by phone. || FRBM (fiscal discipline) · GST · IBC (insolvency) · DIGITAL PUBLIC INFRASTRUCTURE
 Try to sort. No more licence for a loom. One tax for all states. Which belongs to the first generation, and which to the second? || No licence for a loom · one tax for all states: first or second generation? || 8
 The licence was the first, and GST the second. || First: licences ended · Second: GST
 ## Dewas, Malwa National Bank

@@ -18,7 +18,7 @@ The people who load it come to work by metro or by city bus. That is called mass
 And the last one is not a vehicle at all. It is the place where we are standing, the yard, the warehouse, the crane. Logistics infrastructure. || 7. LOGISTICS INFRASTRUCTURE
 Logistics means everything that has to happen so that a thing is in the right place at the right time. || LOGISTICS: the right thing, in the right place, at the right time
 You need not count on your fingers. Follow the sack from the farm to the ship, and all seven come by themselves. || Road · rail · port · water · air · mass transport · logistics
-And because so many try to trick you here, listen to what is not on the list. Telephone lines are infrastructure, but they are no engine of GatiShakti. || NOT an engine: telecom
+And because so many try to trick you here, listen to what is not on the list. Telephone lines are infrastructure, but they are not one of the seven engines of GatiShakti. || NOT an engine: telecom
 A paper gives you three, the bullet train, logistics and the railways, and asks which of them does not belong to GatiShakti. What is your answer? || Bullet train · logistics · railways: which does NOT belong? || 8
 None of them. All three belong to it. A bullet train is also a railway. || NONE: all three belong
 ## The time between the wheels
@@ -27,12 +27,12 @@ That is where the money goes. Not while the wheels turn, but in between. Loading
 So the idea is simple. Do not think of a lorry here and a train there. Think of one journey, in which road, rail, water and air fit together. This is called multimodal transport. || MULTIMODAL TRANSPORT: road, rail, water and air as ONE journey
 How do they fit together? The best trick is a steel box. You pack it once, at the farm, and then only the box changes from the lorry to the train and to the ship. || One container, several vehicles
 Since September twenty twenty-two there is also a policy for this, the National Logistics Policy. GatiShakti plans what is built. The policy cares about how it is used, the papers, the rules and the training. || NATIONAL LOGISTICS POLICY: 17 September 2022 · GatiShakti = what is built, the Policy = how it runs
-A trader sends mangoes in one box, by lorry to the station, by train to the coast, and then by ship. What do we call such a journey? || One box: lorry, train, ship || 5
+A trader sends mangoes in one box, by lorry to the station, by train to the coast, and then by ship. What do we call such a journey? || One box: lorry, train, ship || 6
 Multimodal. || MULTIMODAL transport
 ## On the rails
 Here comes our train. No smoke, no diesel, only a hum. Almost every main line in India now has electricity, ninety-nine and a half of every hundred kilometres. || Broad gauge electrified: 99.6% (March 2026)
 Almost, please. If somebody offers you a hundred per cent, it is not yet true. || Not yet 100%
-There is one more problem on the rails. A goods train has to wait each time a passenger train wants to pass. So two long lines were built only for goods. One in the east, one in the west. || DEDICATED FREIGHT CORRIDORS: only for goods trains
+There is one more problem on the rails. A goods train has to wait each time a passenger train wants to pass. So two long lines were built only for goods, the Dedicated Freight Corridors. One in the east, one in the west. || DEDICATED FREIGHT CORRIDORS: only for goods trains
 They are nearly finished, and there the goods trains no longer have to stand aside. The western one goes towards Mumbai, and it is the longer of the two. || Eastern 1,337 km · WESTERN 1,506 km · over 96% complete
 Deshraj once saw two trains on the same line here, and he still does not like to talk about it. For that there is now Kavach. The word means armour. || KAVACH = armour
 If a driver does not see a red signal, the train brakes by itself. It is made in India. || KAVACH: Indian system that stops the train AUTOMATICALLY, against collisions
@@ -43,7 +43,7 @@ A protection against collisions. It brakes the train by itself. || Automatic tra
 ## On the road
 Let us not forget Salma. Without her lorry the sack would still be in Kesla. India has the second longest road network in the world. Not the longest. || Road network: 2ND largest in the world
 And the national highways have grown by more than half within eleven years. || National highways: 91,287 km (2013-14) → 1,46,204 km (March 2025)
-Salma remembers the toll gates of earlier years. Forty minutes, for a slip of paper. Today a small sticker behind the glass pays while she rolls through. || FASTAG: toll by sticker, about 98.5% of all toll collection
+Salma remembers the toll gates of earlier years. Forty minutes, for a slip of paper. Today a small sticker behind the glass, the FASTag, pays while she rolls through. || FASTAG: toll by sticker, about 98.5% of all toll collection
 The great plan behind the highways is called Bharatmala. Mala is a garland. A garland of roads for all of Bharat, approved in twenty seventeen. || BHARATMALA PARIYOJANA (2017): highways
 It does not simply build roads anywhere. It joins places where goods are made with places where they are needed, and it reaches to the borders and to the ports. || Economic corridors · feeder roads · border roads · coastal and port roads · expressways
 In its first phase almost thirty-five thousand kilometres were planned, and about two thirds are ready. || Phase I: 34,800 km planned · 22,590 km completed (March 2026)
@@ -52,15 +52,15 @@ And parvat is the mountain. What do you build on a mountain, where a road would 
 So Parvatmala is the national programme for ropeways, in the hills, and also in very crowded cities. || PARVATMALA PARIYOJANA = NATIONAL ROPEWAYS DEVELOPMENT PROGRAMME
 More than two hundred and fifty of them are planned within five years, with twelve hundred kilometres in all, together with private companies. || Over 250 projects · 1,200 KM · 5 years · PPP
 It belongs to the road ministry, strange as it sounds, and a company of the highway authority carries it out. || Ministry of Road Transport and Highways · carried out by NHLML
-A small town in Uttarakhand gets a cable car up to its temple. A harbour in Gujarat gets a new quay. A six-lane road joins two industrial cities. Which garland is each? || Cable car · quay · six-lane road: which "mala"? || 12
+A small town in Uttarakhand gets a cable car up to its temple. A harbour in Gujarat gets a new berth for ships. A six-lane road joins two industrial cities. Which garland is each? || Cable car · quay · six-lane road: which "mala"? || 12
 Parvatmala, Sagarmala and Bharatmala. || PARVATMALA · SAGARMALA · BHARATMALA
 ## In the air
-The last way is for things that cannot wait. Medicine, flowers, and people whose mother is ill. || For what cannot wait
+And then there is the air, for things that cannot wait. Medicine, flowers, and people whose mother is ill. || For what cannot wait
 Not long ago only seventy-four towns in India had an airport that was in use. Now there are more than twice as many. || Operational airports: 74 (2014) → 165 (July 2026)
 Many of them are small, and no airline would fly there for its own pleasure. So the government pays a part of the empty seats, and the ticket stays cheap. The scheme is called UDAN, which means flight. || UDAN: regional air routes, with support so that fares stay low
 It has just been extended for ten more years, with a hundred new airports, and landing places for helicopters. || MODIFIED UDAN (March 2026): 10 years, to 2035-36 · Rs 28,840 crore · 100 airports, 200 helipads
 And at the gate? You look into a camera, and the door opens. No paper, no card. Digi Yatra. || DIGI YATRA: your FACE is your boarding pass · 38 airports
-A town with an old airstrip gets a daily flight to the capital, with a cheap ticket. Which scheme is behind it? || A small town, a daily cheap flight: which scheme? || 5
+A town with an old airstrip gets a daily flight to the capital, with a cheap ticket. Which scheme is behind it? || A small town, a daily cheap flight: which scheme? || 6
 UDAN. || UDAN
 ## What the bank sees
 Back to our sack. Why should a bank officer stand in a goods yard at five in the morning? Because every point on this journey is a customer. || Why does it matter to a bank?
@@ -70,23 +70,23 @@ What brings a sack faster to the ship, a faster lorry, or less waiting between t
 Less waiting. The lorry needs three hours, and the waiting needed ten. || 10 hours of waiting against 3 hours of driving
 ## Nagpur, Wainganga Bank
 In the middle of the country lies Nagpur, where everything crosses. At Wainganga Bank a project for a large warehouse is on the table, and Joseph has written a summary for Archana. She does not trust it. || Wainganga Bank, Nagpur: a logistics park
-He writes, GatiShakti has five engines. How many should it be? || "Five engines"? || 5
+He writes, GatiShakti has five engines. How many should it be? || "Five engines"? || 6
 Seven. || 7
 He writes, a new highway passes by, and it was built under Sagarmala. What would you change? || "A highway under Sagarmala"? || 6
 Bharatmala. Sagarmala belongs to the ports. || BHARATMALA
 He writes, the goods line in the east is longer than the one in the west. || "The eastern corridor is longer"
-Is that right? || Is it? || 5
+Is that right? || Is it? || 6
 No, the western one is longer. || WESTERN: 1,506 km
 And he writes, the ropeway in the hills nearby is a project of the railways. Under which programme does it run? || The ropeway: which programme? || 6
 Under Parvatmala, which belongs to the road ministry. || PARVATMALA, Ministry of Road Transport
 ## Five questions, the way the paper asks them
 Now five that you should answer before the train is out of sight. First. What is the main purpose of PM GatiShakti? || 1. The purpose of PM GatiShakti? || 7
 That all kinds of transport are planned together, and goods move without a break. || Multimodal connectivity, lower logistics cost
-Second. Is it true that airports are not covered by GatiShakti? || 2. "Airports are not covered"? || 5
+Second. Is it true that airports are not covered by GatiShakti? || 2. "Airports are not covered"? || 6
 Not true. They are one of the seven engines. || Airports ARE an engine
 Third. How many kilometres of ropeway does Parvatmala want, and within how many years? || 3. Parvatmala: how long, how soon? || 8
 Twelve hundred kilometres, within five years. || 1,200 KM · 5 YEARS
-Fourth. In the budget of twenty twenty-two, how many Vande Bharat trains were announced? || 4. Vande Bharat trains? || 5
+Fourth. In the budget of twenty twenty-two, how many Vande Bharat trains were announced? || 4. Vande Bharat trains? || 6
 Four hundred. || 400
 Fifth. Which programme for highways was approved in twenty seventeen, and what does its name mean? || 5. Highways, 2017? || 7
 Bharatmala, a garland for India. || BHARATMALA

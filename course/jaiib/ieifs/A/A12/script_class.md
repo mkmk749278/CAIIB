@@ -96,7 +96,7 @@ N020 · Then there are special banks and funds that do nothing else. The younges
 
 > 1 C: "Special institutions: NaBFID · NIIF · IIFCL · IRFC"
 
-N021 · Large foreign banks for development lend too, for example the World Bank and the Asian one.
+N021 · Large foreign banks for development lend too, for example the World Bank and the Asian Development Bank.
 
 > 1 C: "World Bank · ADB · AIIB"
 
@@ -124,7 +124,7 @@ N027 · But if few cars will come, no company wants to live from the toll. Then 
 
 > 1 C: "HAM = HYBRID ANNUITY MODEL: part paid during building, the rest in fixed payments"
 
-N028 · And one that looks like a partnership, but is none. The government pays for everything, and the company only builds. EPC. That is like hiring a mason for your house.
+N028 · And one that looks like a partnership, but is none. The government pays for everything, and the company only builds. EPC, that is engineering, procurement and construction. That is like hiring a mason for your house.
 
 > 1 C: "EPC = engineering, procurement, construction: the government pays all, no real PPP"
 
@@ -160,7 +160,7 @@ N035 · In the other stands what is already there and can bring in money. That i
 
 N036 · An airport from nineteen eighty gets a second runway. Is this greenfield or brownfield?
 
-> 1 C: "A second runway for an old airport?" · H: 5 s
+> 1 C: "A second runway for an old airport?" · H: 6 s
 
 N037 · Brownfield. The airport is already there.
 
@@ -180,7 +180,7 @@ N040 · Infrastructure. A loan is named after what the money builds, and not aft
 
 > 1 C: "The PURPOSE decides: infrastructure loan"
 
-N041 · And how does all this help a village bank? If there is a good road and a good net, our helper with the small machine gets to every village. It costs less, and more people save and borrow.
+N041 · And how does all this help a village bank? If there is a good road and good internet, our business correspondent gets to every village with his small machine. It costs less, and more people save and borrow.
 
 > 1 C: "Better roads and net → cheaper banking, more accounts, more loans"
 
@@ -190,11 +190,11 @@ N042 · Deshraj has something to tell about this bridge. First the road office m
 
 > 1 C: "First the road, then the water pipe, then the cable"
 
-N043 · All of India laughs about that, and pays for it. In October twenty twenty-one something was done about it, and you must know its name. PM GatiShakti. More than forty people have been asked about it.
+N043 · All of India laughs about that, and pays for it. In October twenty twenty-one something was done about it, and you must know its name. PM GatiShakti. Past papers have asked for it more than forty times.
 
 > 1 C: "PM GATISHAKTI: launched 13 OCTOBER 2021"
 
-N044 · It is no new money, and it is no building company. It is one large digital map. Sixteen ministries put their plans on it, roads, rails, pipes, cables. So each one sees what the others want to do.
+N044 · It is not a new fund, and it is not a building company. It is one large digital map. Sixteen ministries put their plans on it, roads, rails, pipes, cables. So each one sees what the others want to do.
 
 > 1 C: "One digital platform · 16 MINISTRIES plan together"
 
@@ -228,7 +228,7 @@ N051 · In this field there are three more things to know. Foreigners may own a 
 
 > 1 C: "Telecom: 100% FOREIGN DIRECT INVESTMENT, automatic route"
 
-N052 · There is public wireless internet from small shops. And there is a glass fibre cable to the village councils.
+N052 · There is PM-WANI, public wireless internet from small shops. And there is BharatNet, a glass fibre cable to the village councils.
 
 > 1 C: "PM-WANI: public Wi-Fi · BHARATNET (earlier NOFN): optical fibre to gram panchayats"
 
@@ -238,7 +238,7 @@ N053 · To the villages, note that. A wrong option says, to the large cities.
 
 N054 · You live next to a new tower and want to know its radiation. Which portal do you open?
 
-> 1 C: "The radiation of a tower: which portal?" · H: 5 s
+> 1 C: "The radiation of a tower: which portal?" · H: 6 s
 
 N055 · Tarang Sanchar.
 
@@ -270,7 +270,7 @@ N061 · But the sun has one fault. It goes down. While it is dark here, it is no
 
 > 1 C: "When it is dark here, it is day somewhere else"
 
-N062 · India proposed that, at the first meeting of the solar alliance. One Sun, One World, One Grid. A grid is a net of power lines.
+N062 · India proposed that, at the first meeting of the solar alliance. One Sun, One World, One Grid. A grid is a network of power lines.
 
 > 1 C: "OSOWOG = ONE SUN ONE WORLD ONE GRID · International Solar Alliance"
 
@@ -310,7 +310,7 @@ N070 · No. It is allowed, and wanted. Its money is long, and so is the road.
 
 N071 · And this same road, is it greenfield or brownfield?
 
-> 1 C: "A road in use for ten years?" · H: 5 s
+> 1 C: "A road in use for ten years?" · H: 6 s
 
 N072 · Brownfield.
 
@@ -328,7 +328,7 @@ N074 · The hybrid annuity model.
 
 N075 · Five for you, as the paper prints them. First. Heavy investment at the start, a long gestation period, economies of scale, externalities. Which of these belong to infrastructure?
 
-> 1 C: "1. Which are traits of infrastructure?" · H: 6 s
+> 1 C: "1. Which are traits of infrastructure?" · H: 8 s
 
 N076 · All four.
 
@@ -336,7 +336,7 @@ N076 · All four.
 
 N077 · Second. Which one is not infrastructure? Irrigation, telecommunication, railways, manufacturing.
 
-> 1 C: "2. Which is NOT infrastructure?" · H: 5 s
+> 1 C: "2. Which is NOT infrastructure?" · H: 6 s
 
 N078 · Manufacturing.
 
@@ -352,7 +352,7 @@ N080 · Sixteen, and DPIIT.
 
 N081 · Fourth. What is India's place in the world in solar power?
 
-> 1 C: "4. Solar power: India's rank?" · H: 5 s
+> 1 C: "4. Solar power: India's rank?" · H: 6 s
 
 N082 · Third. If you had fifth, that was some years ago.
 

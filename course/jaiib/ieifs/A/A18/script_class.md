@@ -18,7 +18,7 @@ N002 · Is he allowed to? And what do we call his money? These were my two quest
 
 > 1 C: "Allowed? And what is his money called?"
 
-N003 · Today is worth more marks than most classes in this module. More than two hundred questions that candidates remember are on this one topic.
+N003 · Today is worth more marks than most classes in this module. Past papers have asked about this one topic more than two hundred times.
 
 > 1 C: "Over 200 recalled questions on foreign investment"
 
@@ -166,7 +166,7 @@ N037 · Thirty days. Sixty and ninety also stand in the paper, but only as traps
 
 > 1 C: "Not 60, not 90"
 
-N038 · There are guests who must always go to the guard, wherever they want to go. Someone from Pakistan, for example. And for him defence, space and atomic energy stay closed.
+N038 · There are investors who must always ask the government, in whatever sector. Someone from Pakistan, for example. And for him defence, space and atomic energy stay closed.
 
 > 1 C: "Investor from PAKISTAN: GOVERNMENT ROUTE only · not in defence, space, atomic energy"
 
@@ -238,7 +238,7 @@ N054 · Defence also has seventy-four, but in another way. Up to seventy-four yo
 
 > 1 C: "DEFENCE: up to 74% AUTOMATIC · above 74%: GOVERNMENT route"
 
-N055 · Do you see what is alike in both? For a bank seventy-four is the end. For defence, seventy-four is where the asking begins.
+N055 · The same number, and two meanings. For a private bank seventy-four per cent is the end. For defence, the asking begins above seventy-four.
 
 > 1 C: "BANK: 74 = the END · DEFENCE: 74 = asking BEGINS"
 
@@ -276,7 +276,7 @@ N063 · She is right, that is possible for a company. It is called external comm
 
 > 1 C: "ECB = EXTERNAL COMMERCIAL BORROWING: a loan from a lender abroad"
 
-N064 · There was a fixed limit for it, seven hundred and fifty million dollars a year. Since February twenty twenty-six there is a new rule. A billion dollars, or three times what the company owns, whichever is more.
+N064 · There was a fixed limit for it, seven hundred and fifty million dollars a year. Since February twenty twenty-six there is a new rule. A billion dollars, or three times the company's net worth, whichever is more.
 
 > 1 C: "Old limit: USD 750 million a year · now (February 2026): USD 1 BILLION outstanding, or total borrowing up to 300% of net worth, whichever is HIGHER"
 

@@ -234,11 +234,11 @@ N053 · That was the first one. The second came in nineteen ninety-eight, and ma
 
 ## Someone must watch
 
-N054 · When you take the chains off, somebody must watch. So in nineteen ninety-four a board was set up inside RBI, only for supervision.
+N054 · When you take the chains off, somebody must watch. So in nineteen ninety-four the Board for Financial Supervision was set up inside RBI, only to watch over banks.
 
 > 1 C: "BOARD FOR FINANCIAL SUPERVISION (BFS): November 1994, within RBI"
 
-N055 · And how does it judge a bank? With marks, like in school. Is there enough capital? How good are the loans, and the managers? Does the bank earn, does it have cash, are its controls in order? The first letters give a word that nobody forgets, CAMELS.
+N055 · And how does it judge a bank? With marks, like in school. Is there enough capital? How good are the assets, and how good is the management? Then its earnings, its liquidity, and its systems. The first letters give a word that nobody forgets, CAMELS.
 
 > 1 C: "CAMELS: Capital · Asset quality · Management · Earnings · Liquidity · Systems and controls"
 
@@ -246,7 +246,7 @@ N056 · These are steps of supervision. A Lok Adalat, where a bank and a borrowe
 
 > 1 C: "LOK ADALAT = recovery, NOT supervision"
 
-N057 · The money that came from abroad needed new rules too. The rupee's price had been fixed by office. In March nineteen ninety-two there were two prices for a year, one by office and one from the market.
+N057 · The money that came from abroad needed new rules too. The price of the rupee had been fixed by RBI. From March nineteen ninety-two there were two prices for a year, an official one and one from the market.
 
 > 1 C: "LERMS, March 1992: two exchange rates"
 
@@ -258,7 +258,7 @@ N059 · And if you invest in shares, there is somebody who watches as well. SEBI
 
 > 1 C: "SEBI ACT, 1992"
 
-N060 · In nineteen ninety-seven one more bad habit ended. Whenever the government had no money, RBI had simply printed a note for it, an ad-hoc treasury bill. Since then there is only a short advance, with a limit.
+N060 · In nineteen ninety-seven one more bad habit ended. Whenever the government had no money, RBI had simply printed a note for it, an ad-hoc treasury bill. Since then there is only a short advance with a limit, called ways and means advances.
 
 > 1 C: "1997: ad-hoc Treasury Bills ended → WAYS AND MEANS ADVANCES"
 
@@ -280,7 +280,7 @@ N064 · She does not understand at once. Anusuya helps. When the walls are gone,
 
 > 1 C: "SECOND GENERATION reforms: new institutions and rules"
 
-N065 · A law that keeps the State from spending too much. One tax for the whole country instead of many. A law for firms that cannot pay any more. And the net on which all of India pays by phone.
+N065 · The FRBM Act, which keeps the State from spending too much. GST, one tax for the whole country. The Insolvency and Bankruptcy Code, for firms that cannot pay any more. And UPI, on which all of India pays by phone.
 
 > 1 C: "FRBM (fiscal discipline) · GST · IBC (insolvency) · DIGITAL PUBLIC INFRASTRUCTURE"
 

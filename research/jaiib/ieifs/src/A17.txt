@@ -14,7 +14,7 @@ Zubeda also wants to know whom she must ask for permission. She thinks, RBI. She
 ## Who is in charge?
 RBI looks after the money when it comes in from Hamburg. But what may be sold abroad and what may not, and who gets help, is decided somewhere else. || RBI: the foreign MONEY
 Trade belongs to the Ministry of Commerce and Industry. And in this ministry there is one office for foreign trade, with a long name, the Directorate General of Foreign Trade. DGFT. || TRADE: MINISTRY OF COMMERCE AND INDUSTRY → DGFT = DIRECTORATE GENERAL OF FOREIGN TRADE
-This office gives Zubeda her number as an exporter, and it also writes the rule book, the Foreign Trade Policy. || DGFT runs the FOREIGN TRADE POLICY (FTP)
+This office gives Zubeda her importer-exporter code, the IEC, and it also writes the rule book, the Foreign Trade Policy. || DGFT runs the FOREIGN TRADE POLICY (FTP)
 So remember the turmeric goes through DGFT, and the euro goes through the bank under RBI's rules. || Goods: DGFT · money: bank, RBI
 Who runs the Foreign Trade Policy, the finance ministry, RBI, or the commerce ministry through DGFT? || Finance ministry, RBI, or commerce ministry? || 6
 The Ministry of Commerce, through DGFT. || MINISTRY OF COMMERCE AND INDUSTRY, through DGFT
@@ -42,7 +42,7 @@ On eight lakh rupees, the net amount. || 10 − 2 = Rs 8 lakh, NET
 MEIS was very popular. But other countries complained. They said, India pays its exporters a present for each sack that they send. That is unfair. || Complaint: a present for every export
 The World Trade Organisation has a rule about this. A present for exports is not allowed. But you may give back what you have taken. || WTO: no subsidy for exports · but taxes may be GIVEN BACK
 Think of Zubeda. In her turmeric there is tax hidden in many places. On the diesel for the lorry, on the power for the mill. Nobody gives it back to her. The buyer in Hamburg would have to pay Indian taxes. || Hidden taxes: fuel, electricity
-So the new scheme counts these hidden taxes and returns them. It is called RoDTEP. The name is nothing but its own description. || RoDTEP = REMISSION OF DUTIES AND TAXES ON EXPORTED PRODUCTS
+So the new scheme counts these hidden taxes and returns them. It is called RoDTEP. The long name says it all, remission of duties and taxes on exported products. || RoDTEP = REMISSION OF DUTIES AND TAXES ON EXPORTED PRODUCTS
 A remission is a giving back. So MEIS was a reward, and RoDTEP is a refund. In this one word lies the whole difference. || MEIS = REWARD (old) · RoDTEP = REFUND (today)
 Zubeda folds the leaflet, and makes a small funnel from it for the turmeric. That is what it is good for now. || The old leaflet
 In an option you read, MEIS refunded the taxes that are hidden in the goods. Is it right? || "MEIS refunded hidden taxes": right? || 6
@@ -52,10 +52,10 @@ The policy that is valid now came on the last day of March in twenty twenty-thre
 It has no end. The old ones ran for five years. This one stays, and is changed when the world changes. So if an option says, from twenty twenty-three to twenty twenty-eight, it is wrong. || NO END DATE: open-ended, updated when needed
 And it has a goal. In the year twenty thirty, India wants to sell for two trillion dollars. || Goal: USD 2 TRILLION of exports by 2030
 It stands on four pillars. The first you have just understood by yourself. From reward to refund. In the book it is, from incentive to remission. || PILLAR 1: INCENTIVE TO REMISSION
-The second, nobody exports alone. The Centre works with the States, with districts, and with our embassies. || PILLAR 2: EXPORT PROMOTION THROUGH COLLABORATION
-The third, less paper and less waiting. You apply at home on the computer. || PILLAR 3: EASE OF DOING BUSINESS
-And the fourth is for what is new. Selling through the internet. Every district as an exporter of its own special thing. || PILLAR 4: EMERGING AREAS: e-commerce · DISTRICTS AS EXPORT HUBS · SCOMET
-SCOMET is a strange word there. It is a list of goods that could also be used for weapons. For these you need a special permission. || SCOMET: list of goods with possible military use, export needs permission
+The second is collaboration, because nobody exports alone. The Centre works with the States, with districts, and with our embassies. || PILLAR 2: EXPORT PROMOTION THROUGH COLLABORATION
+The third is ease of doing business, less paper and less waiting. You apply at home on the computer. || PILLAR 3: EASE OF DOING BUSINESS
+And the fourth is for emerging areas, for what is new. Selling through the internet. Every district as an exporter of its own special thing. || PILLAR 4: EMERGING AREAS: e-commerce · DISTRICTS AS EXPORT HUBS · SCOMET
+One more strange word belongs here, SCOMET. It is a list of goods that could also be used for weapons. For these you need a special permission. || SCOMET: list of goods with possible military use, export needs permission
 In the exam they usually give you these four, and ask which of them are pillars. All of them. Do not look for a wrong one. || All FOUR are pillars
 Put them into Zubeda's day. She gets back her hidden taxes. The district office helps her. She applied from her phone at night. And Itarsi may one day be known for its turmeric. Which four pillars were these? || Taxes back · district helps · applied by phone · a district known for turmeric: the four pillars? || 14
 Remission. Collaboration. Ease of doing business. Emerging areas. || 1. REMISSION 2. COLLABORATION 3. EASE 4. EMERGING AREAS

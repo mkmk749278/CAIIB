@@ -56,13 +56,13 @@ N011 · It is a loan like any other. It is not free, it is not a gift, and it mu
 
 > 1 C: "Not free. Not a gift. A normal loan"
 
-N012 · And who must take part? Commercial banks, regional rural banks, small finance banks, local area banks and urban co-operative banks. Banks. A finance company that is not a bank has no such target.
+N012 · And who must take part? Commercial banks, regional rural banks, small finance banks, local area banks and urban co-operative banks. Banks. An NBFC, that is a finance company and not a bank, has no such target.
 
 > 1 C: "Applies to BANKS · NOT to NBFCs · exempt: salary earners' co-operative banks"
 
 N013 · Someone at the bus stop says, priority sector loans carry no interest, because the government pays it. Is he right?
 
-> 1 C: ""PSL loans carry no interest"?" · H: 5 s
+> 1 C: ""PSL loans carry no interest"?" · H: 6 s
 
 N014 · No. Priority is about who gets the money, and not about a gift.
 
@@ -108,7 +108,7 @@ N023 · A small farmer, a family from a scheduled caste or tribe, a potter, a wo
 
 N024 · Now, Mr Chawla. A large hotel company, a car for seventy lakh. Which of the eight doors is his?
 
-> 1 C: "A luxury car for a large company: which door?" · H: 5 s
+> 1 C: "A luxury car for a large company: which door?" · H: 6 s
 
 N025 · None. Large companies are outside the priority sector. He gets his loan, but without a green slip.
 
@@ -132,7 +132,7 @@ N029 · So RBI says, take the loans of the bank on the last day of the previous 
 
 > 1 C: "ANBC = ADJUSTED NET BANK CREDIT"
 
-N030 · Some banks lend little, but they sign many guarantees. For them there is a second figure, which turns all these promises into an amount of loans.
+N030 · Some banks lend little, but they sign many guarantees. For them there is a second figure. It turns all these promises into an amount of loans, and its long name is the credit equivalent of off-balance sheet exposures.
 
 > 1 C: "CEOBSE = CREDIT EQUIVALENT OF OFF-BALANCE SHEET EXPOSURE"
 
@@ -166,7 +166,7 @@ N037 · And inside these eighteen, fourteen for farmers who are people and not c
 
 > 1 C: "inside it: NON-CORPORATE FARMERS 14%"
 
-N038 · And inside the fourteen, ten for the smallest ones, who have only a little land.
+N038 · And inside the fourteen, ten for the small and marginal farmers, who have only a little land.
 
 > 1 C: "inside that: SMALL AND MARGINAL FARMERS 10%"
 
@@ -254,7 +254,7 @@ N058 · And for the poorest you need people who go to them. Somebody who explain
 
 > 1 C: "Weaker sections: financial literacy · simple KYC · SHGs · business correspondents"
 
-N059 · The savings groups, by the way, have had a door into the banks since nineteen ninety-two. NABARD opened it.
+N059 · The savings groups of the women, the self-help groups, have been linked with banks since nineteen ninety-two. NABARD began it.
 
 > 1 C: "SHG-BANK LINKAGE: NABARD, 1992"
 
@@ -270,7 +270,7 @@ N061 · Out of the green, into the sand. In Jaisalmer stands Maharani Gramin Ban
 
 N062 · He starts with the sentence, our target is sixty per cent. What must stand there?
 
-> 1 C: ""Our target is 60%"" · H: 5 s
+> 1 C: ""Our target is 60%"" · H: 6 s
 
 N063 · Seventy-five. Sixty belongs to small finance banks and urban co-operative banks.
 
@@ -278,7 +278,7 @@ N063 · Seventy-five. Sixty belongs to small finance banks and urban co-operativ
 
 N064 · Then he writes, weaker sections, twelve per cent. What does Kamla change?
 
-> 1 C: ""Weaker sections: 12%"" · H: 5 s
+> 1 C: ""Weaker sections: 12%"" · H: 6 s
 
 N065 · Fifteen, because it is a regional rural bank.
 
@@ -312,7 +312,7 @@ N071 · To bring enough credit, in time, to sectors and people whom banks would 
 
 N072 · Second. Three statements. Banks must lend a part of their credit to the priority sector. RBI sets the targets. Finance companies have the same targets. Which one is false?
 
-> 1 C: "2. Which statement is false?" · H: 7 s
+> 1 C: "2. Which statement is false?" · H: 8 s
 
 N073 · The third. Finance companies that are not banks have no such targets.
 
@@ -320,7 +320,7 @@ N073 · The third. Finance companies that are not banks have no such targets.
 
 N074 · Third. How many categories does the priority sector have?
 
-> 1 C: "3. How many categories?" · H: 5 s
+> 1 C: "3. How many categories?" · H: 6 s
 
 N075 · Eight.
 

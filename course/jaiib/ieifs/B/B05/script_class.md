@@ -3,7 +3,7 @@
 - Status: draft for the listeners
 - Syllabus: B3.2 (money multiplier, credit creation, velocity of money, with sums).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module B · May / June 2027".
-- Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customers: Salma (lorries), Mr Bakshi (tiles). Case: Bhadar Bank, Rajkot: Falguni, Jignesh.
+- Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customers: Salma (lorries), Mr Bakshi (tile factory). Case: Bhadar Bank, Rajkot: Falguni, Jignesh.
 - Greeting / goodbye: fresh for B05.
 
 ---
@@ -36,9 +36,9 @@ N006 · A bank does not leave this money lying there. It must keep a part, let u
 
 > 1 C: "Keep 10% = Rs 100 (reserve) · lend Rs 900"
 
-N007 · Mr Bakshi needs nine hundred for tiles. He borrows the money, and pays the tile dealer.
+N007 · Mr Bakshi needs nine hundred for clay, because he makes tiles. He borrows the money, and pays the clay dealer.
 
-> 1 C: "Loan Rs 900 → the tile dealer is paid"
+> 1 C: "Loan Rs 900 → the clay dealer is paid"
 
 N008 · And what does the dealer do? He brings the nine hundred to his bank.
 
@@ -312,7 +312,7 @@ N072 · The SLR bonds.
 
 ## From memory
 
-N073 · Follow the thousand rupees once more, from Salma to the tile dealer. Why does the money become more?
+N073 · Follow the thousand rupees once more, from Salma to the clay dealer. Why does the money become more?
 
 > 1 M: A DEPOSIT GOES FOR A WALK → keep a part, lend the rest → loan = new deposit → SIMPLE: 1 ÷ reserve ratio → COUNTRY: M3 ÷ M0 (Friedman, Schwartz) → DOWN if: CRR, extra reserves, cash at home rise → SPEED: GDP ÷ M3 · M × V = P × Y · H: 12 s
 

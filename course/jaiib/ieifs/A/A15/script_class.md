@@ -40,7 +40,7 @@ N007 · Four things cross the border. First goods and services, the soya and the
 
 > 1 C: "1. TRADE in goods and services · 2. CAPITAL"
 
-N008 · Third, knowledge, a better machine or a new method. And fourth, people, the nurse from Kerala in a hospital in London.
+N008 · Third, technology, a better machine or a new method. And fourth, labour, like the nurse from Kerala in a hospital in London.
 
 > 1 C: "3. TECHNOLOGY · 4. LABOUR"
 
@@ -162,7 +162,7 @@ N036 · Then there are walls without a tax. Only ten thousand toys may come in e
 
 > 1 C: "QUOTA = a limit on the quantity"
 
-N037 · Or you need a licence. Or a foreign firm sells below its own cost, and must pay an additional duty for that.
+N037 · Or you need a licence. Or a foreign firm sells below its own cost, and that is called dumping. Then it must pay an anti-dumping duty.
 
 > 1 C: "LICENCES · ANTI-DUMPING DUTY · local content rules"
 
@@ -184,13 +184,13 @@ N041 · So ask one question each time. Does this make life harder for the foreig
 
 N042 · Import duty on steel. A limit on foreign sugar. GST on televisions. Which one is not protectionist?
 
-> 1 C: "Duty on steel · limit on sugar · GST on televisions: which is NOT?" · H: 7 s
+> 1 C: "Duty on steel · limit on sugar · GST on televisions: which is NOT?" · H: 8 s
 
 N043 · The GST on televisions, because Indian ones pay it as well.
 
 > 1 C: "GST"
 
-N044 · Mr Upadhyay wants to know what India does. It does two things at once. It helps its own factories to become strong, with the reward for more production. And it makes agreements with those who want to trade.
+N044 · Mr Upadhyay wants to know what India does. It does two things at once. It helps its own factories to become strong, with the production linked incentive. And it makes agreements with those who want to trade.
 
 > 1 C: "India: PLI and Atmanirbhar Bharat + free trade agreements, for example with EFTA"
 
@@ -200,7 +200,7 @@ N045 · And for himself? He will put a filter on his chimney. Anusuya already ha
 
 ## The account with the world
 
-N046 · Now the last room, with the large book. When you keep a book for your home, you write down what comes in and what goes out. India does that too, for everything between people here and people abroad.
+N046 · Now the last room, with the large book. Its name is the balance of payments. When you keep a book for your home, you write down what comes in and what goes out. India does that too, for everything between people here and people abroad.
 
 > 1 C: "BALANCE OF PAYMENTS (BoP): all transactions between RESIDENTS and NON-RESIDENTS"
 
@@ -216,7 +216,7 @@ N049 · In the second part, something stays behind. A foreigner buys a factory h
 
 > 1 C: "CAPITAL (and financial) ACCOUNT: changes what we OWN or OWE abroad"
 
-N050 · So ask, is it finished afterwards, or does something remain, a possession or a debt?
+N050 · So ask, is it all over after the payment, or does something remain, a property or a debt?
 
 > 1 C: "Finished → current · something remains → capital"
 
@@ -286,7 +286,7 @@ N065 · Current account. It is a service, and the amount does not matter.
 
 N066 · A medicine company buys a factory in Poland. And this one?
 
-> 1 C: "A factory bought in Poland?" · H: 5 s
+> 1 C: "A factory bought in Poland?" · H: 6 s
 
 N067 · Capital account. Afterwards it owns something abroad.
 
@@ -312,7 +312,7 @@ N071 · The old one, FERA.
 
 N072 · Five questions, and Mr Upadhyay wants to answer them with you. First. In which year did globalisation formally come to India?
 
-> 1 C: "1. Globalisation in India: the year?" · H: 5 s
+> 1 C: "1. Globalisation in India: the year?" · H: 6 s
 
 N073 · Nineteen ninety-one.
 
@@ -336,7 +336,7 @@ N077 · In the current account, under visible trade.
 
 N078 · Fourth. Which organisation writes the manual for the balance of payments? World Bank, WTO or IMF?
 
-> 1 C: "4. The BoP manual: World Bank, WTO or IMF?" · H: 5 s
+> 1 C: "4. The BoP manual: World Bank, WTO or IMF?" · H: 6 s
 
 N079 · The IMF.
 

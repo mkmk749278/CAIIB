@@ -40,7 +40,7 @@ N007 · In the nineteen forties everybody was writing plans. Eight big businessm
 
 > 1 C: "1944: BOMBAY PLAN, by 8 industrialists"
 
-N008 · Someone else wrote one for villages, in the spirit of Gandhi. Then came one for workers, and one that wanted good for all.
+N008 · Then came the Gandhian Plan, for the villages. Then the People's Plan, for the workers. And the Sarvodaya Plan, which wanted good for all.
 
 > 1 C: "1944 GANDHIAN PLAN (S.N. Agarwal) · 1945 PEOPLE'S PLAN (M.N. Roy) · 1950 SARVODAYA PLAN (Jayaprakash Narayan)"
 
@@ -124,7 +124,7 @@ N027 · Then the sixth and the seventh, in the nineteen eighties. Here the slow 
 
 > 1 C: "6TH, 1980-85 · 7TH, 1985-90: growth above 5%"
 
-N028 · So these two broke the Hindu rate of growth. The fifth had already come close to it, with something under five.
+N028 · For thirty years India had grown by about three and a half per cent, and people called it the Hindu rate of growth. These two plans broke it. The fifth had already come close to five.
 
 > 1 C: "The 6th and 7th broke the "Hindu rate of growth""
 
@@ -146,7 +146,7 @@ N032 · With the eighth plan, in nineteen ninety-two, a new time begins. The Sta
 
 > 1 C: "8TH PLAN, 1992-97: HUMAN DEVELOPMENT, with the reforms"
 
-N033 · From there on, one word comes back in all the titles. The ninth says growth with social justice. The eleventh says faster and more inclusive. Inclusive means that nobody is left outside the door.
+N033 · From there on, one idea comes back in the titles, growth must reach everybody. The ninth says growth with social justice. The eleventh says faster and more inclusive. Inclusive means that nobody is left outside the door.
 
 > 1 C: "9TH: growth with social justice · 11TH, 2007-12: faster, more INCLUSIVE growth"
 
@@ -252,7 +252,7 @@ N057 · A dream, a way, and a list for the kitchen door. The longer it is, the l
 
 > 1 C: "The dream · the way · the list"
 
-N058 · NITI Aayog also runs some things of its own. Its best known programme looks for the districts that have been left behind, a hundred and fifteen at the start, and measures every month if children there learn to read and get their vaccines.
+N058 · NITI Aayog also runs some things of its own. Its best known one is the Aspirational Districts Programme. It took the districts that had been left behind, a hundred and fifteen at the start, and measures every month if children there learn to read and get their vaccines.
 
 > 1 C: "ASPIRATIONAL DISTRICTS PROGRAMME: 5 January 2018 · 115 districts"
 
@@ -272,9 +272,9 @@ N062 · Strengthening women. Leaving nobody out. The same chance for everyone. A
 
 > 1 C: "... empowering women · inclusion · equality of opportunity · TRANSPARENCY"
 
-N063 · Is the seven years the vision, or the strategy?
+N063 · Back to the three papers of NITI Aayog for a moment. Is the seven-year paper the vision, or the strategy?
 
-> 1 C: "Seven years: vision or strategy?" · H: 5 s
+> 1 C: "Seven years: vision or strategy?" · H: 6 s
 
 N064 · The strategy. The vision is the long one, fifteen years.
 
@@ -282,13 +282,13 @@ N064 · The strategy. The vision is the long one, fifteen years.
 
 ## Surat, Tapi National Bank
 
-N065 · In Surat the monsoon has also left its mark, but on a quiz. At Tapi National Bank, Hiren wants to hold it on Friday, and Parveen reads his answers before the staff does.
+N065 · Now to Surat, to Tapi National Bank. Hiren has written a quiz for the staff, and Parveen reads his answers before the staff does.
 
 > 1 C: "Tapi National Bank, Surat: a quiz for Friday"
 
 N066 · Question one. Who is the chairperson of NITI Aayog? He has written, the finance minister, because it is about money. What is right?
 
-> 1 C: "Chairperson: the finance minister?" · H: 5 s
+> 1 C: "Chairperson: the finance minister?" · H: 6 s
 
 N067 · The Prime Minister. And it is not even about money.
 
@@ -312,7 +312,7 @@ N071 · The first plan was for farming, and it followed the Harrod-Domar model.
 
 N072 · And the last one. The Atal Innovation Mission belongs to the ministry for small industries. Does it?
 
-> 1 C: "Atal Innovation Mission: whose is it?" · H: 5 s
+> 1 C: "Atal Innovation Mission: whose is it?" · H: 6 s
 
 N073 · No, it belongs to NITI Aayog.
 
@@ -322,7 +322,7 @@ N073 · No, it belongs to NITI Aayog.
 
 N074 · Five now, as they come in the paper. First. Which institution did NITI Aayog replace?
 
-> 1 C: "1. NITI Aayog replaced ...?" · H: 5 s
+> 1 C: "1. NITI Aayog replaced ...?" · H: 6 s
 
 N075 · The Planning Commission.
 
@@ -336,7 +336,7 @@ N077 · National Institution for Transforming India.
 
 > 1 C: "NATIONAL INSTITUTION FOR TRANSFORMING INDIA"
 
-N078 · Third. Which plans had to break off or wait? Give me the three gaps in the row of five-year plans, only the decade of each.
+N078 · Third. Three times the row of five-year plans had a gap, because the country had to wait. In which decade was each of them?
 
 > 1 C: "3. Three gaps: which decades?" · H: 9 s
 
@@ -346,7 +346,7 @@ N079 · The sixties, the seventies, and the early nineties.
 
 N080 · Fourth. Who approved the five-year plans in the old days?
 
-> 1 C: "4. Who approved the plans?" · H: 5 s
+> 1 C: "4. Who approved the plans?" · H: 6 s
 
 N081 · The National Development Council.
 
@@ -354,7 +354,7 @@ N081 · The National Development Council.
 
 N082 · Fifth. How many districts were in the Aspirational Districts Programme when it began?
 
-> 1 C: "5. Aspirational Districts: how many?" · H: 5 s
+> 1 C: "5. Aspirational Districts: how many?" · H: 6 s
 
 N083 · One hundred and fifteen.
 
@@ -380,7 +380,7 @@ N087 · Cooperative federalism.
 
 N088 · And how long did a person live, on average, when it all began?
 
-> 1 C: "Life expectancy at the start?" · H: 5 s
+> 1 C: "Life expectancy at the start?" · H: 6 s
 
 N089 · Thirty-one years. Nobody in this room would have met Deshraj.
 
