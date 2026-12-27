@@ -1,0 +1,403 @@
+# A19 · "The girl with the bricks" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: A8.6, A8.7, A11.1 to A11.6 (growth and development, poverty, unemployment, inequality, migration, remedies, the pandemic).
+- Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module A · May / June 2027 · figures as on 31 December 2026".
+- Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customers: Dinesh (mason from Balaghat) and his daughter Rani, 9. Case: Pench Bank, Chhindwara: Kavita, Harish.
+- Greeting / goodbye: fresh for A19.
+
+---
+
+## Opening
+
+N001 · She counts them as she carries them. Four bricks on the head, eleven steps, and back. She is nine, her name is Rani, and she is working beside her father on the wall opposite Zubeda's mill in Itarsi.
+
+> 1 C: "JAIIB Indian Economy & Indian Financial System · Module A · May / June 2027 · figures as on 31 December 2026"
+
+N002 · Mr Lim has reckoned that the town will earn ten per cent more. And I asked you if Rani will then live better.
+
+> 1 C: "The town earns 10% more. Does Rani live better?"
+
+N003 · The answer is, perhaps. More money in a town does not say who gets it, and what it is used for. Today we learn to measure exactly that. Who is poor, who has no work, how unequal we are, and why people leave home.
+
+> 1 C: "Poverty · work · inequality · migration · what helps"
+
+## More, or better?
+
+N004 · Two words that sound alike. Growth, and development. Growth is, the country produces more than last year. You can put it in one figure, the real GDP.
+
+> 1 C: "ECONOMIC GROWTH = more output: real GDP, real income per head · QUANTITY"
+
+N005 · Development is, people live better. They earn more, yes, but they also read, they are healthy, and fewer are poor.
+
+> 1 C: "ECONOMIC DEVELOPMENT = income + health + literacy + less poverty + fairness · QUANTITY and QUALITY"
+
+N006 · Rani grows each year. But is she developing well, if she carries bricks and cannot read? You see, a child can grow without that. A country too.
+
+> 1 C: "A child can grow and still miss school"
+
+N007 · Usually growth comes first and makes development possible. With an empty purse no school is built.
+
+> 1 C: "Growth usually comes FIRST, and development follows, but not by itself"
+
+N008 · And what makes growth possible? Machines, roads, trained people. In one word, capital formation, a part of today's income that is not eaten up, but built into something.
+
+> 1 C: "Vital for growth: CAPITAL FORMATION"
+
+N009 · Someone says that a country has developed because its GDP rose by eight per cent. Do you agree?
+
+> 1 C: ""GDP rose by 8%, so the country has developed"" · H: 6 s
+
+N010 · No. It has grown. If people live better, we do not know yet.
+
+> 1 C: "That is GROWTH only"
+
+## How to measure a good life
+
+N011 · Then what do we measure, if not only money? The United Nations take three things. How long do people live? How long do they go to school? And what do they earn?
+
+> 1 C: "Three questions: how long, how learned, how much"
+
+N012 · Together this is the Human Development Index. Life, school, income.
+
+> 1 C: "HUMAN DEVELOPMENT INDEX (HDI): LIFE EXPECTANCY · EDUCATION · INCOME per head (GNI, PPP)"
+
+N013 · In India we also have a measure for the opposite, for poverty. And it does not ask for your salary at all. It asks, what are you lacking?
+
+> 1 C: "NATIONAL MULTIDIMENSIONAL POVERTY INDEX (MPI), NITI Aayog"
+
+N014 · There are three fields again. Health, education, and how one lives, with water, a toilet, a cooking stove, power. In all there are twelve points.
+
+> 1 C: "HEALTH · EDUCATION · STANDARD OF LIVING · equal weight · 12 indicators"
+
+N015 · Each thing that is missing gives points. If a family has a third of all the points or more, it counts as poor.
+
+> 1 C: "Poor = a score of ONE THIRD (33.33%) or more"
+
+N016 · In twenty sixteen it was one Indian in four. Five years later it was about one in seven.
+
+> 1 C: "24.85% (2015-16) → 14.96% (2019-21)"
+
+N017 · The older way was a line in rupees. How much does a person need so that he gets enough to eat? One expert, Rangarajan, said in twenty fourteen, nine hundred and seventy-two rupees a month in the village, and fourteen hundred and seven in town.
+
+> 1 C: "POVERTY LINE, RANGARAJAN 2014: Rs 972 (rural) · Rs 1,407 (urban) a month per person"
+
+N018 · Before him it was Tendulkar, with lower figures. His line for the village was eight hundred and sixteen.
+
+> 1 C: "TENDULKAR: Rs 816 (rural) · Rs 1,000 (urban)"
+
+N019 · Rani's family. No toilet, no year of school for her, no gas stove. In the index the family gets forty per cent of the points. Is it poor by the index? And would it matter if her father earned well this month?
+
+> 1 C: "A score of 40%: poor by the MPI? Does this month's wage matter?" · H: 9 s
+
+N020 · It is poor, since forty is more than a third. And the wage does not matter, the index does not ask for it.
+
+> 1 C: "40% ≥ 33.33% → POOR · income is not part of the MPI"
+
+## Who has work?
+
+N021 · Rani's father Dinesh worked on two days last week. On the others he stood at the crossing, and nobody took him. Does he have work, or not? It depends on how you ask.
+
+> 1 C: "Two days of work in one week: employed?"
+
+N022 · Our labour survey asks in two ways. The first looks at the whole last year. What did you mostly do?
+
+> 1 C: "PLFS, USUAL STATUS: the last 365 DAYS"
+
+N023 · The second looks at the last seven days. And there, one single hour of work is enough to count as employed.
+
+> 1 C: "CURRENT WEEKLY STATUS: the last 7 DAYS · at least 1 HOUR on any day = employed"
+
+N024 · So Dinesh is employed by this count. When you see a small unemployment figure in the newspaper, remember that hour.
+
+> 1 C: "Dinesh: EMPLOYED by the weekly count"
+
+N025 · Then there is the participation rate. Of a hundred grown people, how many work or look for work? Here it is about fifty-six.
+
+> 1 C: "LABOUR FORCE PARTICIPATION RATE (LFPR): working + looking for work · 55.7% (October 2026)"
+
+N026 · Those who do not even look are not in it. A student, or a grandmother.
+
+> 1 C: "Not counted: people who do not look for work"
+
+N027 · You met a hidden kind of unemployment in the first classes. Five brothers on a field that needs three. Two are there, but the harvest would be the same without them.
+
+> 1 C: "DISGUISED UNEMPLOYMENT: mostly in AGRICULTURE"
+
+N028 · And there is a new worry. The economy grows, and yet there are hardly more jobs, because a machine does the work. This is jobless growth.
+
+> 1 C: "JOBLESS GROWTH: GDP rises, jobs hardly do · capital-intensive technology"
+
+N029 · A woman worked for one hour on Tuesday, and not at all on the other six days. How does the weekly count see her?
+
+> 1 C: "One hour on Tuesday, nothing else: weekly status?" · H: 6 s
+
+N030 · As employed.
+
+> 1 C: "EMPLOYED"
+
+## How unequal are we?
+
+N031 · Now picture a hundred people in a row, the poorest in front, the richest at the end, and one cake for all. If the first half gets half of the cake, everything is equal.
+
+> 1 C: "100 people in a row, one cake"
+
+N032 · In truth the first half gets much less. If you draw that, you get a line that sags like a wet washing line. This is the Lorenz curve.
+
+> 1 C: "LORENZ CURVE: share of people against share of income · straight line = equality"
+
+N033 · The more it sags, the more unequal. And because nobody can say how much a line sags, it was turned into a number, the Gini coefficient.
+
+> 1 C: "GINI COEFFICIENT: measures INEQUALITY"
+
+N034 · Zero is, all have the same. One is, a single person has everything.
+
+> 1 C: "0 = perfect equality · 1 = complete inequality"
+
+N035 · So a small Gini is a good one. For what people spend, it has gone down in India, in the villages and also in the towns.
+
+> 1 C: "Consumption, 2023-24: rural 0.237 · urban 0.284 (both lower than a year before)"
+
+N036 · A person in town spends about seven thousand rupees a month, and one in the village about four thousand. This gap is getting smaller, too.
+
+> 1 C: "Spending per person a month: Rs 6,996 urban · Rs 4,122 rural · gap 70%"
+
+N037 · But be careful. That is about spending. In wealth, houses and land and shares, the difference is far larger. A world report said that the poorer half of mankind owns only two per cent of all wealth.
+
+> 1 C: "WORLD INEQUALITY REPORT 2022: the poorest half of the world owns about 2% of wealth"
+
+N038 · The Gini of a country falls from point three five to point three. Has it become more equal, or less?
+
+> 1 C: "Gini from 0.35 to 0.30: more equal or less?" · H: 6 s
+
+N039 · More equal. Down is towards zero.
+
+> 1 C: "MORE EQUAL"
+
+## Why Dinesh left home
+
+N040 · Dinesh is not from here. He is from a village near Balaghat, three hundred kilometres to the east. Why did he go?
+
+> 1 C: "From Balaghat to Itarsi"
+
+N041 · Two things did it. At home there was one harvest, and too many hands. That pushed him. In town there are walls to build. That pulled him.
+
+> 1 C: "MIGRATION: PUSH (low farm income, too little work, drought) · PULL (wages, jobs, schools)"
+
+N042 · Can you say, it was only the drought? The drought was one reason, but there were debts too, and a brother who had already gone. You cannot separate them cleanly. An option that says it is easy is wrong.
+
+> 1 C: "Environment, economy and family act TOGETHER: not easy to separate"
+
+N043 · For the town, it means more people on the same land. How many people live on one square kilometre? This is population density, and you only have to divide.
+
+> 1 C: "POPULATION DENSITY = people ÷ area"
+
+N044 · Fifteen lakh people in a district of three thousand square kilometres. How many live on one square kilometre?
+
+> 1 C: "15,00,000 people · 3,000 sq km: density?" · H: 10 s
+
+N045 · Five hundred.
+
+> 1 C: "15,00,000 ÷ 3,000 = 500 per sq km"
+
+N046 · Until lately, somebody who went away lost his cheap grain, because the ration card belonged to the shop at home. Now it works everywhere. Dinesh shows his card in Itarsi, and gets his rice.
+
+> 1 C: "ONE NATION ONE RATION CARD (2019): the same card in any State"
+
+N047 · He need not give back his card at home, or ask for a new one.
+
+> 1 C: "No new card needed"
+
+N048 · And for people like him, without a contract and without a pension fund, there is a register, e-Shram. Each one gets a number.
+
+> 1 C: "e-SHRAM (August 2021): national database of UNORGANISED workers · more than 31 crore"
+
+N049 · Someone who has a provident fund from his firm does not belong in it. It is meant for the others.
+
+> 1 C: "NOT for workers with EPFO"
+
+## What helps?
+
+N050 · Anusuya asks Mythili to say what she would do, if she were the government for one day.
+
+> 1 C: "What reduces poverty and unemployment?"
+
+N051 · Mythili counts slowly on Rani's bricks. Factories that need many hands. Training. Roads in the villages. A bank account for each one.
+
+> 1 C: "Labour-intensive industry · skills · rural infrastructure · financial inclusion"
+
+N052 · Guaranteed work in the villages in the lean months. Money that goes straight into the account. And loans for women's groups, now up to twenty lakh rupees without security.
+
+> 1 C: "Guaranteed rural work · DIRECT BENEFIT TRANSFER · self-help groups: up to Rs 20 LAKH without collateral"
+
+N053 · For these women's groups there is a mission of its own, for the villages, with a long name. NRLM. A group must have lived for six months, by its own books.
+
+> 1 C: "DAY-NRLM = Deendayal Antyodaya Yojana, NATIONAL RURAL LIVELIHOODS MISSION · groups of women · at least 6 months active"
+
+N054 · You see that it is not only gifts. A gift helps today. Training helps when I am no longer there, says Anusuya.
+
+> 1 C: "Not only cash: skills and work"
+
+N055 · Four troubles stand in the paper. Poverty, growth without jobs, inequality, and migration that strains the towns. Which of them are challenges for India?
+
+> 1 C: "Poverty · jobless growth · inequality · migration: which are India's challenges?" · H: 7 s
+
+N056 · All four.
+
+> 1 C: "ALL FOUR"
+
+## The spring when everybody walked
+
+N057 · Dinesh once walked the whole way home, for nine days, with Rani on his shoulders. That was in the spring of twenty twenty, when everything was shut.
+
+> 1 C: "March 2020: the lockdown"
+
+N058 · In the first days the government gave a relief package of one point seven lakh crore rupees. Free grain, gas, and money for women with a Jan Dhan account.
+
+> 1 C: "PM GARIB KALYAN YOJANA, March 2020: Rs 1.70 lakh crore"
+
+N059 · In May came the great package, twenty lakh crore, about a tenth of our GDP.
+
+> 1 C: "ATMANIRBHAR BHARAT package, 12 May 2020: Rs 20 LAKH CRORE, about 10% of GDP"
+
+N060 · Was it all money that was handed out? No. A large part were loans and help from RBI, so that the banks did not run dry.
+
+> 1 C: "Not only cash: also loans and RBI liquidity"
+
+N061 · It stood on five pillars. Economy, infrastructure, system, people, demand.
+
+> 1 C: "5 PILLARS: ECONOMY · INFRASTRUCTURE · SYSTEM · DEMOGRAPHY · DEMAND"
+
+N062 · And which work stood up again first? The fields never stopped. The factories came back after the first wave.
+
+> 1 C: "First back: AGRICULTURE · then MANUFACTURING"
+
+N063 · Hotels, buses and trade needed longest, because there people sit close together.
+
+> 1 C: "Last: trade, hotels, transport"
+
+N064 · A statement says that hotels and transport recovered fastest after the lockdown. True?
+
+> 1 C: ""Hotels and transport recovered fastest": true?" · H: 6 s
+
+N065 · Not true. Farming held out best.
+
+> 1 C: "Agriculture was the strongest"
+
+## Chhindwara, Pench Bank
+
+N066 · Now over the hills to Chhindwara. Pench Bank has asked four families about their lives, and Kavita and Harish are filling in the last column. Help them.
+
+> 1 C: "Pench Bank, Chhindwara"
+
+N067 · Family one has a score of twenty-five per cent in the poverty index. Does she write poor?
+
+> 1 C: "Score 25%: poor?" · H: 6 s
+
+N068 · No. It takes a third.
+
+> 1 C: "25% < 33.33% → not poor"
+
+N069 · Family two. The son worked for two hours last Tuesday. Harish writes unemployed, by the weekly count.
+
+> 1 C: "Two hours on Tuesday: "unemployed""
+
+N070 · Is that right?
+
+> 1 C: "Is it?" · H: 6 s
+
+N071 · No, he is employed.
+
+> 1 C: "EMPLOYED"
+
+N072 · Family three has moved in from Odisha, and thinks that it must first get a new ration card. What does Kavita say?
+
+> 1 C: "From Odisha: a new ration card?" · H: 6 s
+
+N073 · That the old one works here too.
+
+> 1 C: "ONE NATION ONE RATION CARD"
+
+N074 · And family four. The daughter weaves at home for a trader, without any contract. Which register is for her?
+
+> 1 C: "A weaver without a contract: which register?" · H: 6 s
+
+N075 · e-Shram.
+
+> 1 C: "e-SHRAM"
+
+## Five questions, the way the paper asks them
+
+N076 · Dinesh has his break now, and Rani sits down next to you. Read her the questions. First. Which index looks at life expectancy, education and income?
+
+> 1 C: "1. Life expectancy, education, income: which index?" · H: 6 s
+
+N077 · The Human Development Index.
+
+> 1 C: "HDI"
+
+N078 · Second. What does the Gini coefficient measure?
+
+> 1 C: "2. The Gini coefficient measures?" · H: 6 s
+
+N079 · Inequality.
+
+> 1 C: "INEQUALITY"
+
+N080 · Third. Which part of the economy has the most hidden unemployment?
+
+> 1 C: "3. Disguised unemployment: where?" · H: 6 s
+
+N081 · Agriculture.
+
+> 1 C: "AGRICULTURE"
+
+N082 · Fourth. The GDP rises, but jobs do not. What is it called?
+
+> 1 C: "4. GDP up, jobs flat?" · H: 6 s
+
+N083 · Jobless growth.
+
+> 1 C: "JOBLESS GROWTH"
+
+N084 · Fifth. Growth is about quantity. What more does development look at?
+
+> 1 C: "5. Development: what more?" · H: 7 s
+
+N085 · At health, education, poverty and fairness.
+
+> 1 C: "HEALTH · EDUCATION · POVERTY · EQUITY"
+
+## From memory
+
+N086 · Put three bricks on top of each other. On the first stands poor, on the second work, on the third unequal. Which measure belongs to each of them?
+
+> 1 M: A GOOD LIFE → GROWTH (GDP) or DEVELOPMENT (HDI: life, school, income) → POOR: MPI, 12 points, one third · Rangarajan 972 / 1,407 → WORK: 365 days or 7 days, 1 hour · jobless growth → UNEQUAL: Lorenz, Gini 0 to 1 → MIGRATION: push and pull · ration card · e-Shram → 2020: 1.70 and 20 lakh crore · H: 14 s
+
+N087 · For poor, the multidimensional index. For work, the labour survey. For unequal, the Gini.
+
+> 1 C: "MPI · PLFS · GINI"
+
+N088 · From what score on is a family poor?
+
+> 1 C: "MPI: poor from?" · H: 6 s
+
+N089 · From one third.
+
+> 1 C: "33.33%"
+
+N090 · And what do push and pull mean, when somebody leaves home?
+
+> 1 C: "Push and pull?" · H: 8 s
+
+N091 · Push is what drives him away, like a bad harvest. Pull is what draws him, like a wage.
+
+> 1 C: "PUSH: away from home · PULL: to the town"
+
+N092 · If a family runs out of money, it goes to a neighbour or to us. But where does a whole country go when it runs out of dollars, as India did in nineteen ninety-one? There are two houses for that. They stand in one city, opposite each other. What are their names, and which one helps with what?
+
+> 1 C: "A whole country without dollars: to which house does it go?"
+
+N093 · Anusuya has spoken with Dinesh. The school is two streets away, and it is free up to fourteen, you remember. On Monday Rani will count other things.
+
+> 1 C: "Monday: school"

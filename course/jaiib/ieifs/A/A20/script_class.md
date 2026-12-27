@@ -1,0 +1,361 @@
+# A20 · "Two houses in Washington" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: A9.1 (international economic organisations: IMF and World Bank Group).
+- Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module A · May / June 2027 · as on 31 December 2026".
+- Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Deshraj's letters from a pen friend; Gauri (his daughter). Case: Panchganga Bank, Kolhapur: Aparna, Moses.
+- Greeting / goodbye: fresh for A20.
+
+---
+
+## Opening
+
+N001 · Deshraj has a shoe box on his knees, and he will not let anybody else open it. There are forty years of letters in it, from a pen friend whom he has never seen.
+
+> 1 C: "JAIIB Indian Economy & Indian Financial System · Module A · May / June 2027 · as on 31 December 2026"
+
+N002 · She works as a cook in Washington, in a canteen between two large houses. And exactly these two houses we are looking for, here in the tea room of Tawa Bank in Itarsi.
+
+> 1 C: "Two houses in Washington"
+
+N003 · I asked you where a country goes when it runs out of dollars. Into one of the two. And into the other when it wants to build a dam. Which is which?
+
+> 1 C: "No more dollars → which house? · A new dam → which house?"
+
+N004 · In one of her letters she wrote it so clearly that Deshraj knows it by heart. In the left house sit the doctors, and in the right one the builders.
+
+> 1 C: "THE DOCTORS · THE BUILDERS"
+
+## Twin sisters
+
+N005 · In the summer of nineteen forty-four the war was not over yet. In a hotel in the mountains of America people from forty-four countries met. The place is called Bretton Woods.
+
+> 1 C: "BRETTON WOODS CONFERENCE, July 1944"
+
+N006 · They had seen how countries ruined each other before the war, with high duties and cheap money. They wanted a house that keeps order with money, and one that rebuilds what is broken.
+
+> 1 C: "Goal: cooperation, stability, trade, development"
+
+N007 · So two were founded together, the International Monetary Fund and the World Bank. Because they were born at the same time, they are called the twin sisters.
+
+> 1 C: "IMF + WORLD BANK (IBRD) = the BRETTON WOODS TWINS"
+
+N008 · And India? It was not independent yet, and still it was there from the beginning. It has been a member since the end of nineteen forty-five, a founding member.
+
+> 1 C: "India: FOUNDING MEMBER, 27 December 1945"
+
+N009 · Today there are a hundred and ninety-one members in the Fund.
+
+> 1 C: "IMF: 191 members"
+
+N010 · WTO, the World Bank, the IMF. Which of these three is not one of the twins?
+
+> 1 C: "WTO · World Bank · IMF: which is NOT a twin?" · H: 6 s
+
+N011 · The WTO. It came fifty years later.
+
+> 1 C: "WTO (1995)"
+
+## The doctors
+
+N012 · Now into the left house, to the doctors, the IMF. A patient comes in. He cannot pay his imports any more, his money falls each day.
+
+> 1 C: "IMF = INTERNATIONAL MONETARY FUND"
+
+N013 · The doctor gives him dollars, for a short time, and tells him what he must change. India was there in nineteen ninety-one, you know that.
+
+> 1 C: "Helps with a BALANCE OF PAYMENTS crisis: short-term support, with conditions"
+
+N014 · But a good doctor also comes when nobody is ill. Every year the Fund looks at each country, and writes a report. That is surveillance.
+
+> 1 C: "SURVEILLANCE: checks every member's economy"
+
+N015 · And it cares that countries keep order with their exchange rates. So balance of payments, exchange rates, stability. That is its trade.
+
+> 1 C: "STABILITY · EXCHANGE RATES · BALANCE OF PAYMENTS"
+
+N016 · What it does not do is build. No dam, no school, no road. If you read that the IMF gives long loans for roads, cross it out.
+
+> 1 C: "The IMF does NOT finance roads or dams"
+
+N017 · A country has no dollars left for oil. Another one wants a loan for twenty years for a railway. Which of the two goes to the IMF?
+
+> 1 C: "No dollars for oil · 20-year loan for a railway: who goes to the IMF?" · H: 7 s
+
+N018 · The one without dollars. The other one goes next door, to the World Bank.
+
+> 1 C: "No dollars → IMF · railway → WORLD BANK"
+
+## A coin that nobody has seen
+
+N019 · In one letter there was once a riddle. In our house they have a money, wrote the cook, that nobody has ever held in his hand. What is it?
+
+> 1 C: "A money that nobody has ever held"
+
+N020 · It is called Special Drawing Rights, SDR. The IMF created it, so that countries have one more reserve besides dollars and gold.
+
+> 1 C: "SDR = SPECIAL DRAWING RIGHTS: a RESERVE ASSET created by the IMF"
+
+N021 · Is it a currency? No. You can buy no tea with it. Only governments and central banks may hold it.
+
+> 1 C: "NOT a currency · not for the public"
+
+N022 · It is more like a voucher. If India needs dollars, it can hand in some of its SDR to another country, and get real dollars for it.
+
+> 1 C: "A potential claim on the currencies of other MEMBERS"
+
+N023 · And a claim against whom? Not against the IMF. Against the other members, who give the real money. In this sentence the paper likes to hide its mistake.
+
+> 1 C: "NOT a claim on the IMF"
+
+N024 · What is it worth? For that they fill a basket with five real currencies. Dollar, euro, the Chinese renminbi, yen and pound.
+
+> 1 C: "SDR BASKET: 5 currencies · dollar 43.38 · euro 29.31 · renminbi 12.28 · yen 7.59 · pound 7.44 %"
+
+N025 · The order is easy, the dollar is the largest, the euro next, and China third. The rupee is not in it.
+
+> 1 C: "Largest: US DOLLAR · INDIAN RUPEE: not in the basket"
+
+N026 · And every five years they look into the basket, and see if it still fits. The one of today is from August twenty twenty-two.
+
+> 1 C: "REVIEW: every 5 YEARS · current basket from 1 August 2022"
+
+N027 · Three statements about SDR. The IMF created it. It has five currencies in the basket. The public can pay with it. Which one is false?
+
+> 1 C: "IMF created it · 5 currencies · the public can pay with it: which is FALSE?" · H: 8 s
+
+N028 · That the public can pay with it.
+
+> 1 C: "FALSE: the public cannot use it"
+
+## The builders
+
+N029 · Now to the right house, the World Bank. Here nobody is in a hurry. Loans run for twenty or thirty years, for schools, water, farming.
+
+> 1 C: "WORLD BANK: LONG-TERM DEVELOPMENT loans"
+
+N030 · There are two doors in it. Through one go countries that can pay interest, though not very easily. This is the old part from nineteen forty-four, the IBRD.
+
+> 1 C: "IBRD = International Bank for Reconstruction and Development: middle-income countries"
+
+N031 · Through the other go the poorest. They get loans almost without interest, or a gift that they need not pay back. That is IDA.
+
+> 1 C: "IDA = International Development Association: the POOREST countries, interest-free credits and grants"
+
+N032 · Because it is so soft, it is called the soft loan window. This name is asked for again and again.
+
+> 1 C: "IDA = the SOFT LOAN WINDOW"
+
+N033 · IBRD and IDA together are the World Bank. India has been to both doors.
+
+> 1 C: "WORLD BANK = IBRD + IDA"
+
+N034 · And you have seen the results. Clean India, schooling for all, water for the fields, the cleaning of the Ganga, the women's groups in the villages. The World Bank has put money into all of these.
+
+> 1 C: "World Bank support in India: SWACHH BHARAT · SARVA SHIKSHA ABHIYAN · PMKSY · GANGA BASIN · NRLM"
+
+N035 · Which part of the World Bank would a very poor country go to, to get a loan without interest?
+
+> 1 C: "A very poor country, a loan without interest: where?" · H: 6 s
+
+N036 · To IDA, the soft loan window.
+
+> 1 C: "IDA"
+
+## Three more rooms
+
+N037 · The right house has grown. There are three more rooms today, and all five together are called the World Bank Group.
+
+> 1 C: "WORLD BANK GROUP: 5 institutions"
+
+N038 · In the first room no government is served, only private firms. It gives them loans, and buys shares. The IFC.
+
+> 1 C: "IFC = International Finance Corporation: PRIVATE SECTOR"
+
+N039 · A wrong option once said, the IFC is a daughter of RBI. You may smile about that.
+
+> 1 C: "NOT a subsidiary of RBI"
+
+N040 · In the second one there is insurance. A firm wants to build in a country where the government may fall tomorrow, or take the factory away. MIGA insures this danger.
+
+> 1 C: "MIGA = Multilateral Investment GUARANTEE Agency: insures POLITICAL risk"
+
+N041 · It gives no loan at all. Just look at the G. It stands for guarantee.
+
+> 1 C: "G = GUARANTEE, not a loan · it encourages FDI into developing countries"
+
+N042 · And in the third room people quarrel. An investor says, your country has cheated me. The country says no. A judge in between listens to both. That is ICSID.
+
+> 1 C: "ICSID: settles DISPUTES between investors and countries"
+
+N043 · And now comes the question that everybody must know. Of these five India is in four. In one it is not. Which one might that be?
+
+> 1 C: "India is a member of FOUR of the five"
+
+N044 · The room where people quarrel. India did not want a foreign judge over itself.
+
+> 1 C: "India is NOT a member of ICSID"
+
+N045 · So India is in IBRD, IDA, IFC and MIGA.
+
+> 1 C: "India: IBRD · IDA · IFC · MIGA"
+
+N046 · A firm builds a power plant abroad, and fears that the new government there will take it away. Which room does it go to?
+
+> 1 C: "Fear that a government takes the plant away: which institution?" · H: 6 s
+
+N047 · To MIGA.
+
+> 1 C: "MIGA"
+
+## Who may come in, and who decides
+
+N048 · You cannot simply walk into the third room. First you must be a member of the Fund, the doctors. Only then are you let into IBRD. And only from there into the others.
+
+> 1 C: "IMF → IBRD → IDA, IFC, MIGA"
+
+N049 · Who has the say there? The members own the house. Each has a few votes just because it is there, and more votes for more shares.
+
+> 1 C: "VOTES: basic votes for all + votes by SHARE of capital"
+
+N050 · That is why America has more weight than Nepal.
+
+> 1 C: "Large shareholders: more votes"
+
+N051 · And once a year, on the first of July, the World Bank sorts all countries by income per head. Low, lower middle, upper middle, high.
+
+> 1 C: "4 INCOME GROUPS by GNI per capita: LOW · LOWER-MIDDLE · UPPER-MIDDLE · HIGH"
+
+N052 · India is in lower middle. The limits between the groups change each year. If you read upper higher, that is an invention.
+
+> 1 C: "India: LOWER-MIDDLE · limits updated EVERY YEAR · "upper-higher" does not exist"
+
+N053 · Someone says, the income limits of the World Bank have been the same for twenty years. Is that so?
+
+> 1 C: ""The income limits never change": true?" · H: 6 s
+
+N054 · No. They are set anew every year.
+
+> 1 C: "Updated each 1 July"
+
+## Kolhapur, Panchganga Bank
+
+N055 · At Panchganga Bank in Kolhapur a wall poster is to be made for a school, about the two houses. Moses has painted it beautifully, but nobody has checked the text. Aparna asks you to do it, before the paint is dry.
+
+> 1 C: "Panchganga Bank, Kolhapur: a poster"
+
+N056 · On it stands, the World Bank Group has five members, IMF, IBRD, IDA, IFC and MIGA. Which one does not belong there, and which one is missing?
+
+> 1 C: "IMF · IBRD · IDA · IFC · MIGA: which is wrong, which is missing?" · H: 10 s
+
+N057 · The IMF does not belong there. ICSID is missing.
+
+> 1 C: "NOT: IMF · missing: ICSID"
+
+N058 · On it stands, the rupee is two per cent of the SDR basket. What must he paint over it?
+
+> 1 C: ""The rupee: 2% of the SDR basket"?" · H: 6 s
+
+N059 · That the rupee is not in the basket.
+
+> 1 C: "Not in the basket"
+
+N060 · On it stands, the basket is checked every year. How often is it?
+
+> 1 C: ""The basket is checked every year"?" · H: 6 s
+
+N061 · Every five years.
+
+> 1 C: "EVERY 5 YEARS"
+
+N062 · And on it stands, for a power plant abroad you get insurance from the IFC.
+
+> 1 C: ""Insurance from the IFC""
+
+N063 · Who gives it?
+
+> 1 C: "Who insures?" · H: 6 s
+
+N064 · MIGA. The IFC gives money to private firms.
+
+> 1 C: "MIGA · IFC = money for private firms"
+
+## Five questions, the way the paper asks them
+
+N065 · Deshraj takes out five envelopes, and in each there is a question. First. Which conference created the IMF and the World Bank?
+
+> 1 C: "1. IMF and World Bank: from which conference?" · H: 6 s
+
+N066 · Bretton Woods, in nineteen forty-four.
+
+> 1 C: "BRETTON WOODS, 1944"
+
+N067 · Second. How many currencies are in the SDR basket?
+
+> 1 C: "2. Currencies in the SDR basket?" · H: 6 s
+
+N068 · Five.
+
+> 1 C: "5"
+
+N069 · Third. What is the soft loan window of the World Bank?
+
+> 1 C: "3. The soft loan window?" · H: 6 s
+
+N070 · IDA.
+
+> 1 C: "IDA"
+
+N071 · Fourth. MIGA encourages investment, insures against political risk, and gives long loans for roads. Which of these is not its work?
+
+> 1 C: "4. Encourages FDI · insures political risk · long loans for roads: which is NOT MIGA?" · H: 8 s
+
+N072 · The long loans for roads.
+
+> 1 C: "Long loans are not MIGA's work"
+
+N073 · Fifth. Name the four institutions of the group in which India sits.
+
+> 1 C: "5. India's four?"
+
+N074 · Which four are they?
+
+> 1 C: "Which four?" · H: 9 s
+
+N075 · IBRD, IDA, IFC and MIGA.
+
+> 1 C: "IBRD · IDA · IFC · MIGA"
+
+## From memory
+
+N076 · The box is closed again. Imagine the two houses, with the canteen in the middle. Who sits in the left one, and what does he give? Who sits in the right one?
+
+> 1 M: BRETTON WOODS 1944 → IMF, the doctors: balance of payments, exchange rates, surveillance · SDR: 5 currencies, every 5 years, no rupee → WORLD BANK GROUP, the builders: IBRD middle income · IDA soft loans · IFC private · MIGA insurance · ICSID disputes (India not) → 4 income groups, every year · H: 12 s
+
+N077 · On the left the IMF, short help when the dollars run out. On the right the World Bank, long loans to build.
+
+> 1 C: "IMF: short help · WORLD BANK: long loans"
+
+N078 · What is an SDR, if it is not a currency?
+
+> 1 C: "What is an SDR?" · H: 7 s
+
+N079 · A reserve that the IMF has created for its members.
+
+> 1 C: "A RESERVE ASSET"
+
+N080 · And in which house of the group is India missing?
+
+> 1 C: "India is missing in?" · H: 6 s
+
+N081 · In ICSID.
+
+> 1 C: "ICSID"
+
+N082 · In the last letter there is a photo. The cook stands by a lake, in front of another house, and on the back is written, here they quarrel about every single bicycle that crosses a border. It is not Washington. Which house is this, and what are the rules in it?
+
+> 1 C: "A house by a lake, about every bicycle that crosses a border: which one?"
+
+N083 · Deshraj has put the box under his arm. Gauri's wedding is in February, and one invitation will go to Washington.
+
+> 1 C: "One invitation to Washington"
