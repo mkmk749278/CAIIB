@@ -130,7 +130,7 @@
     "title": "Silos vs Integrated",
     "question": "Why not manage each risk in its own room?",
     "options": [
-      "Think of risk spillovers"
+      "Say one reason out loud"
     ],
     "lid": "N091",
     "ch": 4,
