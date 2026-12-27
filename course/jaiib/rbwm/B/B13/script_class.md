@@ -200,7 +200,7 @@ N045 · Not in cash. Only below fifty thousand.
 
 > 1 C: "At most Rs 49,999 in cash"
 
-N046 · And the cheque? Earlier, it travelled in a bag through half of India. Now only its picture travels, under the cheque truncation system.
+N046 · Now what about a cheque? Earlier, it travelled in a bag through half of India. Now only its picture travels, under the cheque truncation system.
 
 > 1 C: "CHEQUE TRUNCATION SYSTEM (CTS): only the IMAGE travels"
 
@@ -268,7 +268,7 @@ N061 · And if the fault was neither yours nor the bank's, a breach somewhere on
 
 > 1 C: "3. THIRD PARTY's fault: reported within 3 WORKING DAYS → ZERO"
 
-N062 · From the fourth to the seventh day, you bear a part, up to a limit. And after seven days, the policy of the bank's board decides.
+N062 · From the fourth to the seventh working day, you bear a part, up to a limit. And after seven working days, the policy of the bank's board decides.
 
 > 1 C: "4 to 7 working days: limited (e.g. Rs 10,000 for savings) · after 7: Board-approved policy"
 
