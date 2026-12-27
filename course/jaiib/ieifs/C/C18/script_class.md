@@ -56,7 +56,7 @@ N011 · It may not give presents for a deposit, no watch, no pressure cooker. An
 
 > 1 C: "NO GIFTS for deposits · NO DEPOSIT INSURANCE"
 
-N012 · A company has forty crore of its own money. How much may it take from the public?
+N012 · A company has a net owned fund of forty crore. How much may it take from the public?
 
 > 1 C: "Net owned fund 40 crore: deposits at most?" · H: 12 s
 
@@ -86,7 +86,7 @@ N018 · Our Reserve Bank Act has a chapter only for these companies, Chapter thr
 
 > 1 C: "RBI ACT, CHAPTER III-B"
 
-N019 · Forty-five I A. No start without a certificate and without the minimum of own money.
+N019 · Forty-five I A. No start without a certificate and without the minimum net owned fund.
 
 > 1 C: "Section 45-IA: CERTIFICATE OF REGISTRATION + minimum NET OWNED FUND"
 
@@ -114,7 +114,7 @@ N025 · From this take away old losses, and things that are only on paper, like 
 
 > 1 C: "− accumulated losses − deferred expenses − intangible assets"
 
-N026 · Then look at what the company has lent to its own sisters and to other finance companies. What is more than ten per cent of the owned fund goes off as well.
+N026 · Then look at what the company has lent to its own sisters and to other finance companies. What is more than ten per cent of the owned fund is deducted as well.
 
 > 1 C: "− money in GROUP COMPANIES and other NBFCs above 10% of owned fund = NET OWNED FUND"
 
@@ -150,7 +150,7 @@ N034 · Twenty may stay, fifteen go off. A hundred and eighty-five crore.
 
 > 1 C: "200 − (35 − 20) = Rs 185 CRORE"
 
-N035 · How much own money does a peer to peer platform need?
+N035 · How much net owned fund does a peer to peer platform need?
 
 > 1 C: "P2P: minimum?" · H: 6 s
 
@@ -214,7 +214,7 @@ N049 · Rafiq asks, and what about Salma's lorry loan? She too has rights, and e
 
 > 1 C: "FAIR PRACTICES CODE / Responsible Business Conduct"
 
-N050 · The papers must be in a language that she understands. The penalty for late payment stands there in bold letters. And she gets a copy of everything, without asking.
+N050 · The papers must be in a language that she understands. The penalty for late payment is printed in bold letters. And she gets a copy of everything, without asking.
 
 > 1 C: "BORROWER'S LANGUAGE · penalties in BOLD · COPY of the agreement"
 
@@ -348,7 +348,7 @@ N081 · No. All that take deposits are in the middle layer.
 
 > 1 C: "NO: MIDDLE LAYER"
 
-N082 · Our own money is sixty crore, and we have ninety-five crore of deposits. Is this allowed?
+N082 · Our net owned fund is sixty crore, and we have ninety-five crore of deposits. Is this allowed?
 
 > 1 C: "Net owned fund 60 · deposits 95 crore: allowed?" · H: 14 s
 
@@ -406,7 +406,7 @@ N095 · Bank.
 
 > 1 C: "BANK"
 
-N096 · Fifth. How much own money does an infrastructure finance company need?
+N096 · Fifth. How much net owned fund does an infrastructure finance company need?
 
 > 1 C: "5. Infrastructure Finance Company: net owned fund?" · H: 6 s
 
@@ -420,7 +420,7 @@ N098 · Fold the paper and put it away. Which are the numbers for a deposit, the
 
 > 1 M: NBFC RULES → DEPOSITS: 12 to 60 months, 12.5%, 1.5 times own money, 5 to 25% liquid → PROFIT: 20% to reserve → OWN MONEY: 10 crore, 2 (P2P, AA), 300 (infrastructure) → BANKS: no bridge loan, no shares as security → CUSTOMER: 21 days, 30 days, 5,000 a day, 8 to 7 → OMBUDSMAN: 30 days, 30 lakh + 3 lakh → UPPER LAYER: 1 lakh crore · H: 14 s
 
-N099 · Twelve to sixty months, twelve and a half per cent, and one and a half times the own money.
+N099 · Twelve to sixty months, twelve and a half per cent, and one and a half times the net owned fund.
 
 > 1 C: "12 to 60 MONTHS · 12.5% · 1.5 TIMES"
 

@@ -106,7 +106,7 @@ N023 · Seven thousand. The whole year is fourteen thousand.
 
 ## Reading the name, finding the day
 
-N024 · Now a name yourself. A bond is issued in twenty twenty-seven for six years, and it pays seven point one per cent. How will it be called?
+N024 · Now a name yourself. A bond is issued in twenty twenty-seven for six years, and it pays seven point one per cent. What will its name be?
 
 > 1 C: "Issued 2027, 6 years, 7.10%: name?" · H: 12 s
 
@@ -184,7 +184,7 @@ N042 · Then there is a market for bonds that are not born yet. The auction is a
 
 > 1 C: "WHEN ISSUED: trading BEFORE the security is issued"
 
-N043 · Who thinks that the price will fall sells there without having the bond. That is a short position, and it is dangerous.
+N043 · Someone who thinks that the price will fall may sell there without having the bond. That is a short position, and it is dangerous.
 
 > 1 C: "SHORT: selling what you do not have · LONG: buying"
 
@@ -284,7 +284,7 @@ N066 · Now a case from Kerala. Mathew sells pepper in Dubai, he is a non-reside
 
 > 1 C: "Chalakudy River Bank, Aluva · Mathew, NRI"
 
-N067 · One is a new bond of the centre, issued in twenty twenty-six for ten years, at seven point one eight per cent. How is it called?
+N067 · One is a new bond of the centre, issued in twenty twenty-six for ten years, at seven point one eight per cent. What is its name?
 
 > 1 C: "7.18%, issued 2026, 10 years: name?" · H: 10 s
 

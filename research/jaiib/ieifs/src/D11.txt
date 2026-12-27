@@ -1,0 +1,113 @@
+# D11 · "The number that died" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: D5.5, D5.9, D5.10 (LIBOR and alternative reference rates, US Dollar Index, ADR and GDR).
+- Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026".
+- Story: Tawa Bank, treasury room, Bhopal: Mythili, Anusuya, dealer Tarini. Case: Tamsa Commercial Bank, Satna: Arvind, Sunita.
+- Greeting / goodbye: fresh for D11.
+===
+## Opening
+Good, you brought your own cups. Mythili, pour the tea, and I will read you something from an old file. || JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026
+Loan in dollars, twenty eighteen. Interest, LIBOR plus one and a half per cent. Tarini has crossed out the first word with a red pen. || "LIBOR + 1.5%" (2018)
+I asked you why the whole world gave up a number that it had used for so long. The short answer is this. LIBOR was mostly what a few banks said they would pay, and not what anybody really paid. || LIBOR: banks' ESTIMATES, not real deals
+Today we meet its five successors, then the Indian ones. After that we see how the strength of the dollar is measured, and how an Indian company can be listed in New York. || 1. Why LIBOR ended 2. The five new rates 3. India 4. Dollar Index 5. ADR and GDR
+## Why LIBOR ended
+LIBOR means London Interbank Offered Rate. Every morning some large banks in London said at what rate they could borrow from each other. || LIBOR = LONDON INTERBANK OFFERED RATE
+Loans, bonds and swaps all over the world were tied to it. || Loans, bonds and swaps were linked to it
+But over the years banks hardly borrowed from each other like this any more. So the number was based on opinions, and no longer showed the real market. The regulators call this unrepresentative. || LIBOR became UNREPRESENTATIVE of the market
+The last dollar rates were published on the thirtieth of June, twenty twenty-three. After that it was over. || Last USD LIBOR: 30 JUNE 2023
+The new numbers come from real deals, made overnight. They are called alternative reference rates, A-R-R. || ALTERNATIVE REFERENCE RATES (ARRs): from REAL overnight deals
+Why was LIBOR given up? Was it too high, or did it no longer show the real market? || LIBOR ended because: too high, or unrepresentative? || 8
+It no longer showed the real market. || UNREPRESENTATIVE
+After which date were there no more dollar rates? || Last USD LIBOR? || 7
+After the thirtieth of June, twenty twenty-three. || 30 JUNE 2023
+## Five names, five places
+Now the five new names. More than eighty past questions are about them, and most only ask, which country? || 5 rates, 5 places
+America has SOFR, the Secured Overnight Financing Rate. || USA: SOFR = SECURED OVERNIGHT FINANCING RATE
+Secured means that the lender gets security, and here it is the bonds of the American government. || Based on overnight loans against US TREASURY securities
+A committee with a similar name recommended it, the Alternative Reference Rates Committee. || Recommended by the ALTERNATIVE REFERENCE RATES COMMITTEE (ARRC)
+Britain has SONIA, the Sterling Overnight Index Average. The letter S is for sterling, the British pound. || UNITED KINGDOM: SONIA = STERLING OVERNIGHT INDEX AVERAGE
+The euro countries have the euro short-term rate, and the European Central Bank publishes it. || EURO AREA: €STR = EURO SHORT-TERM RATE, by the EUROPEAN CENTRAL BANK
+Switzerland has SARON, the Swiss Average Rate Overnight. || SWITZERLAND: SARON = SWISS AVERAGE RATE OVERNIGHT
+And Japan has TONAR. T for Tokyo. || JAPAN: TONAR (Tokyo)
+Two of the five are secured, the American and the Swiss one. In the other three nobody gives security. || SECURED: SOFR, SARON · UNSECURED: SONIA, €STR, TONAR
+And between these two there is one difference. The Swiss rate comes only from deals among banks. || SARON: secured AND only between BANKS
+Now a trap that made me laugh. The options once contained SOFIA. This is a city, and no interest rate. || SOFIA: NOT a reference rate
+To which country does SONIA belong? || SONIA: which country? || 6
+To the United Kingdom. || UNITED KINGDOM
+And SARON? || SARON: which country? || 6
+Switzerland. || SWITZERLAND
+SOFR, TONAR, SOFIA. Which one is not a reference rate? || SOFR · TONAR · SOFIA: NOT a reference rate? || 6
+SOFIA. || SOFIA
+What is the security behind SOFR? || SOFR: which security? || 7
+Bonds of the American government. || US TREASURY SECURITIES
+## And in India?
+India had a rate that contained LIBOR, called MIFOR. It was used for swaps between dollars and rupees. || MIFOR: used USD LIBOR inside
+When LIBOR stopped, MIFOR had to stop on the same day. || MIFOR ended on 30 JUNE 2023
+Its successor is Modified MIFOR, with SOFR inside. MIFOR stands for Mumbai Interbank Forward Outright Rate. || MODIFIED MIFOR (MMIFOR): MUMBAI INTERBANK FORWARD OUTRIGHT RATE, uses SOFR
+And who publishes these numbers? Financial Benchmarks India, FBIL. You met it when we spoke of the clubs of the traders. || FBIL = FINANCIAL BENCHMARKS INDIA PRIVATE LIMITED
+It publishes the overnight rate of our own money market too, MIBOR, and the yields of government bonds and treasury bills. || FBIL also: MIBOR, G-Sec yields, T-bill yields
+MIBOR never contained LIBOR, so it is still alive. || MIBOR continues
+What replaced MIFOR? || MIFOR → ? || 6
+Modified MIFOR. || MODIFIED MIFOR (MMIFOR)
+Who publishes the reference rates in India? || Reference rates in India: published by? || 6
+FBIL. || FBIL
+## How strong is the dollar?
+On the news they say, the dollar index rose today. What is that? || US DOLLAR INDEX (USDX)
+It compares the dollar with six other currencies at the same time. It began in nineteen seventy-three, at a hundred. || Dollar against 6 CURRENCIES · since 1973, base 100
+If it is at a hundred and four, the dollar is four per cent stronger than at the start. || 104 = 4% stronger than at the start
+The six are not equal. More than half of the weight is the euro, fifty-seven point six per cent. || EURO: 57.6%
+Then the Japanese yen, about fourteen, and the British pound, about twelve. || JAPANESE YEN 13.6% · BRITISH POUND 11.9%
+The Canadian dollar has nine. The Swedish krona and the Swiss franc have about four each. || CANADIAN DOLLAR 9.1% · SWEDISH KRONA 4.2% · SWISS FRANC 3.6%
+Remember the order with their places. Europe, Japan, Britain, Canada, Sweden, Switzerland. || ORDER: EUR → JPY → GBP → CAD → SEK → CHF
+Who is missing? The Chinese yuan, the Indian rupee, and the Australian dollar. || NOT in it: CHINESE YUAN, INDIAN RUPEE, AUSTRALIAN DOLLAR
+The basket changed only once, in nineteen ninety-nine, when the euro replaced the old European currencies. || Changed ONCE: 1999, the EURO came in
+There are also futures on this index. At the end the six currencies are really delivered, not only a cash difference. || USDX FUTURES: PHYSICALLY settled in the 6 currencies
+Which currency has the largest weight in the dollar index? || Largest weight? || 6
+The euro. || EURO: 57.6%
+Yen, yuan, pound. Which one is not in the basket? || Yen · yuan · pound: NOT in the basket? || 6
+The yuan. || CHINESE YUAN
+How many currencies are there in the basket? || Currencies in the basket? || 6
+Six. || 6
+## An Indian share in New York
+A software company from Bengaluru wants money from American investors. But Americans do not want to open an account in Mumbai and pay in rupees. || American investors, Indian shares
+So a bank in America takes the Indian shares into safe keeping, and issues certificates for them, in dollars. This is an American depository receipt, A-D-R. || AMERICAN DEPOSITORY RECEIPT (ADR): certificate in DOLLARS, issued by a US BANK against foreign shares
+It can be bought and sold in New York like any American share. || Traded on US exchanges (NYSE, NASDAQ) or over the counter
+There are levels. At level one it is only traded over the counter, and the company gets no new money. At level three it is listed, and the company does raise new money. || LEVEL I: over the counter, NO new money · LEVEL III: listed, raises NEW money
+If the same is done for the rest of the world, it is a global depository receipt, G-D-R. Usually it is listed in London or Luxembourg. || GLOBAL DEPOSITORY RECEIPT (GDR): outside the USA, LONDON or LUXEMBOURG
+And turn it round. A foreign company wants money from Indian investors. Then it is an Indian depository receipt, I-D-R. || INDIAN DEPOSITORY RECEIPT (IDR): a FOREIGN company raises money in INDIA
+In India the rules for receipts abroad are in the Depository Receipts Scheme of twenty fourteen. || DEPOSITORY RECEIPTS SCHEME, 2014
+An Indian company wants to raise new money in New York and be listed there. Which level of ADR does it need? || New money, listed in New York: ADR level? || 7
+Level three. || LEVEL III
+A company from London raises money in Mumbai. What does it issue? || Foreign company, money from India: issues? || 6
+An Indian depository receipt. || IDR
+In which currency is an ADR? || ADR: currency? || 6
+In dollars. || US DOLLARS
+## Satna, Tamsa Commercial Bank
+Now let us test this on a real desk. In Satna, Sunita of Tamsa Commercial Bank has found two old contracts, and Arvind has to bring them up to date. || Tamsa Commercial Bank, Satna
+The first is a dollar loan, linked to LIBOR. Which rate should he use instead? || Dollar loan, LIBOR → ? || 6
+SOFR. || SOFR
+The second is a swap, linked to MIFOR. What comes in its place? || Swap, MIFOR → ? || 6
+Modified MIFOR. || MODIFIED MIFOR
+A customer borrows in British pounds. Which rate is it for him? || Loan in British pounds: rate? || 6
+SONIA. || SONIA
+And Sunita asks, the yuan fell today, does this change the dollar index? || Yuan falls: does the dollar index change? || 7
+No, the yuan is not in the basket. || NO
+## Five questions, the way the paper asks them
+Drink up, the tea is getting cold. First. What does the letter S in SOFR mean, sterling or secured? || 1. SOFR: the S? || 6
+Secured. Secured Overnight Financing Rate. || SECURED
+Second. Which country uses TONAR? || 2. TONAR: country? || 6
+Japan. || JAPAN
+Third. Which rate is secured, and only between banks? || 3. Secured and only between banks? || 7
+SARON. || SARON
+Fourth. Which currency comes second in the dollar index? || 4. Dollar index: second largest weight? || 6
+The Japanese yen. || JAPANESE YEN
+Fifth. Where are GDRs usually listed? || 5. GDR: usually listed in? || 6
+In London or Luxembourg. || LONDON or LUXEMBOURG
+## From memory
+Put your cup down and close the file. Which five rates replaced LIBOR, and where? || M: LIBOR ended 30 June 2023, not representative → SOFR: USA, secured, Treasury · SONIA: UK · €STR: euro area · SARON: Swiss, secured, banks only · TONAR: Japan → INDIA: MIFOR → Modified MIFOR, FBIL → DOLLAR INDEX: 6 currencies, euro 57.6%, no yuan, no rupee → ADR: USA, dollars · GDR: London, Luxembourg · IDR: foreign company in India || 14
+SOFR in America, SONIA in Britain, the euro short-term rate in Europe, SARON in Switzerland, TONAR in Japan. || SOFR · SONIA · €STR · SARON · TONAR
+And the largest weight in the dollar index? || Dollar index: largest? || 6
+The euro. || EURO
+Tomorrow we are back in Itarsi. Dr Bhavna has a letter from a university in Leeds, and she needs to send forty thousand dollars for her son. || 40,000 dollars to Leeds
+May she simply do that? Does she have to ask anybody? And where does she get the best price for her dollars? Wash your cups, please, the sink is on the left. || Allowed? Whom to ask? Best price?

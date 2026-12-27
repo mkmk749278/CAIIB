@@ -126,7 +126,7 @@ N028 · The gain is three rupees fifty, and you divide by ninety-six fifty.
 
 > 1 C: "3.50 ÷ 96.50"
 
-N029 · And now with your calculator. What does it bring for a whole year?
+N029 · And now with your calculator. What is the yield for a whole year?
 
 > 1 C: "× 365 ÷ 182 × 100 = ?" · H: 20 s
 
@@ -210,7 +210,7 @@ N048 · The size and the time are the same as with the bank's paper, five lakh, 
 
 > 1 C: "Rs 5 LAKH and multiples · 7 DAYS to 1 YEAR (as CD)"
 
-N049 · But because nothing stands behind it, somebody must check the company first. A rating agency gives it marks, and it needs at least A three.
+N049 · But because it has no security, somebody must check the company first. A rating agency gives it marks, and it needs at least A three.
 
 > 1 C: "CREDIT RATING: at least A3"
 

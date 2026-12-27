@@ -22,7 +22,7 @@ It gives ninety-nine rupees and eight paise. Less than a hundred. || = Rs 99.08
 That is called a discount. It happens always when the market wants more than the bond pays. || YTM above the coupon rate → DISCOUNT, below 100
 And if the market wants only seven? Then you divide by one point zero seven, and it is a hundred rupees and ninety-three paise. That is a premium. || 108 ÷ 1.07 = 100.93 · YTM below the coupon rate → PREMIUM, above 100
 If both are the same, it costs just a hundred. || YTM = coupon rate → 100 (PAR)
-And what does not change? The coupon, and the hundred at the end. Who keeps the bond to the end loses nothing of it. || COUPON and FACE VALUE do not change
+And what does not change? The coupon, and the hundred at the end. Anyone who keeps the bond to the end gets all of it. || COUPON and FACE VALUE do not change
 So when the Reserve Bank lowers its rate to help the economy, what do the prices of old bonds do? || RBI lowers rates: old bonds' prices? || 7
 They rise. || PRICES RISE
 A bond pays eight and a quarter per cent, and the market now wants eight and three quarters. Is its price above a hundred or below? || Coupon 8.25%, market 8.75%: above or below 100? || 8
@@ -56,7 +56,7 @@ The first one looks at the paper. Eight rupees on a hundred, eight per cent. Tha
 The second looks at what it costs. Eight rupees, but you paid only ninety-six. That is the current yield. || CURRENT YIELD = coupon ÷ PRICE × 100
 Eight divided by ninety-six, times a hundred. Eight point three three per cent. || 8 ÷ 96 × 100 = 8.33%
 The third looks to the end. You get the coupons, and also the four rupees that you paid less. That is the yield to maturity. || YIELD TO MATURITY: coupons + gain or loss up to the end
-So for a cheap bond the three stand like steps. Coupon lowest, current yield above it, yield to maturity on top. || DISCOUNT bond: coupon rate < current yield < YTM
+So for a cheap bond the three are like steps. Coupon lowest, current yield above it, yield to maturity on top. || DISCOUNT bond: coupon rate < current yield < YTM
 A bond of a thousand rupees pays eighty a year and costs nine hundred and fifty. What is the coupon rate? || Face 1,000, coupon 80, price 950: coupon rate? || 8
 Eight per cent. || 80 ÷ 1,000 = 8%
 And the current yield? || Current yield? || 14

@@ -14,7 +14,7 @@ N001 · Move your foot, please, the trolley is coming. It is cold on platform tw
 
 > 1 C: "JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · Rules as on 31 December 2026"
 
-N002 · A welding machine, soya oil, seed, and doors. And behind each one stands a house that never gives a loan to you or me, but without it these crates would not be here.
+N002 · A welding machine, soya oil, seed, and doors. Behind each one is an institution that never gives a loan to you or me, but without it these crates would not be here.
 
 > 1 C: "Four crates, four institutions"
 
@@ -308,7 +308,7 @@ N071 · No. It belongs to the government.
 
 ## Five questions, the way the paper asks them
 
-N072 · The train is ten minutes late, so there is time for five. First. What stands behind the S in SMILE, small or SIDBI?
+N072 · The train is ten minutes late, so there is time for five. First. What does the S in SMILE mean, small or SIDBI?
 
 > 1 C: "1. SMILE: S stands for?" · H: 6 s
 

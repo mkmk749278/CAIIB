@@ -52,7 +52,7 @@ N010 · There are two smaller ones too. IBBI is for firms that cannot pay any mo
 
 > 1 C: "IBBI: insolvency · IFSCA: international centres (GIFT City)"
 
-N011 · RERA is for flats and builders. It stands in the options, but it is no watchman of money.
+N011 · RERA is for flats and builders. It appears in the options, but it does not regulate money.
 
 > 1 C: "RERA: real estate, NOT a financial regulator"
 
@@ -188,7 +188,7 @@ N043 · And inside the Reserve Bank there is a board that looks at how the banks
 
 > 1 C: "BOARD FOR FINANCIAL SUPERVISION (BFS), 1994"
 
-N044 · How is the computer system of the Reserve Bank called, what is its name?
+N044 · What is the name of the Reserve Bank's computer system?
 
 > 1 C: "RBI's core banking system?" · H: 6 s
 
@@ -414,6 +414,6 @@ N097 · There, the light is back. Look at the broker's board across the road, he
 
 > 1 C: "SEBI's board? IRDAI's board?"
 
-N098 · How many chairs stand there? And who watches the pension of Mythili's father, who was in a factory, and who watches hers? They are not the same. Blow out the candle, please.
+N098 · How many chairs are there? And who watches the pension of Mythili's father, who was in a factory, and who watches hers? They are not the same. Blow out the candle, please.
 
 > 1 C: "Father's pension, Mythili's pension: who watches?"

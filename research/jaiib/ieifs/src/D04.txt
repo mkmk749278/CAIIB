@@ -32,7 +32,7 @@ Fifty years. || 50 YEARS
 Two lakh at seven per cent. How much comes every six months? || 2 lakh at 7%: every 6 months? || 12
 Seven thousand. The whole year is fourteen thousand. || 14,000 ÷ 2 = Rs 7,000
 ## Reading the name, finding the day
-Now a name yourself. A bond is issued in twenty twenty-seven for six years, and it pays seven point one per cent. How will it be called? || Issued 2027, 6 years, 7.10%: name? || 12
+Now a name yourself. A bond is issued in twenty twenty-seven for six years, and it pays seven point one per cent. What will its name be? || Issued 2027, 6 years, 7.10%: name? || 12
 Seven point one per cent G-S twenty thirty-three. The year of the end. || 7.10% GS 2033
 Sometimes it says G-O-I in place of G-S, Government of India. It is the same. || GS or GOI: the same
 And if two bonds have the same rate and the same year? Then the month is put behind. || Same rate, same year: + MONTH (for example 6.05% GS 2019 FEB)
@@ -52,7 +52,7 @@ Who may take part? Banks, dealers, insurers, companies, and Mr Wadhwa too. For p
 Even the central bank of a neighbour, for example Nepal, may buy our bonds. || Foreign CENTRAL BANKS may invest too
 A bond that is bought today is delivered on the next working day. You know that, T plus one. || SETTLEMENT: T+1
 Then there is a market for bonds that are not born yet. The auction is announced, but nothing is issued. People trade already, for the case that it is issued. That is when issued. || WHEN ISSUED: trading BEFORE the security is issued
-Who thinks that the price will fall sells there without having the bond. That is a short position, and it is dangerous. || SHORT: selling what you do not have · LONG: buying
+Someone who thinks that the price will fall may sell there without having the bond. That is a short position, and it is dangerous. || SHORT: selling what you do not have · LONG: buying
 So families, that is Hindu undivided families, and Indians who live abroad may only buy there, only go long. || HUFs, NRIs, OCIs: only LONG positions
 To whom does NDS-OM belong, to CCIL or to the Reserve Bank? || NDS-OM: owned by? || 6
 To the Reserve Bank. || RBI
@@ -78,7 +78,7 @@ On which machine is the auction held? || Auction: on which system? || 6
 On e-Kuber. || e-KUBER
 ## Aluva, Chalakudy River Bank
 Now a case from Kerala. Mathew sells pepper in Dubai, he is a non-resident, and he is home for ten days. At Chalakudy River Bank Reshma has two circulars for him. || Chalakudy River Bank, Aluva · Mathew, NRI
-One is a new bond of the centre, issued in twenty twenty-six for ten years, at seven point one eight per cent. How is it called? || 7.18%, issued 2026, 10 years: name? || 10
+One is a new bond of the centre, issued in twenty twenty-six for ten years, at seven point one eight per cent. What is its name? || 7.18%, issued 2026, 10 years: name? || 10
 Seven point one eight per cent G-S twenty thirty-six. || 7.18% GS 2036
 The other is from Kerala, three thousand crore. How much is kept there for small bidders? || Kerala, 3,000 crore: reserved? || 10
 With a State it is ten per cent. Three hundred crore. || 10% = Rs 300 CRORE

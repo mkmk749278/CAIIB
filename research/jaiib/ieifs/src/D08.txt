@@ -80,7 +80,7 @@ A listed company needs money fast. A public offer takes months. Before two thous
 So SEBI made a quick door at home, the qualified institutions placement, Q-I-P. || QUALIFIED INSTITUTIONS PLACEMENT (QIP), 2006
 Only listed companies may use it, and only qualified institutional buyers may buy. That means funds, insurers, banks. || LISTED company → only QUALIFIED INSTITUTIONAL BUYERS
 And debentures? These are loans, as you know. Some can be changed into shares later, they are convertible. The others are not. || DEBENTURE: CONVERTIBLE into shares · NON-CONVERTIBLE (NCD): never
-Who holds one that is not convertible is a creditor and has no vote. || NCD holder: CREDITOR, no vote
+Anyone who holds a non-convertible one is a creditor and has no vote. || NCD holder: CREDITOR, no vote
 If a company sells convertible ones to the public, it needs three things. A rating. A debenture trustee, who fights for the holders. And a reserve for the day when it must pay back, where the law asks for it. || PUBLIC ISSUE: RATING · DEBENTURE TRUSTEE · DEBENTURE REDEMPTION RESERVE (where required)
 One last word, because it was asked. You owe me fifty, I owe you eighty. We do not pay both. I give you thirty. That is bilateral netting. || BILATERAL NETTING: two parties pay only the DIFFERENCE
 On the stock exchange it is done with all at once, through the clearing house. That is multilateral. || Exchange: MULTILATERAL NETTING through the clearing corporation
@@ -114,5 +114,5 @@ Rukhmini, now you ask them. Which three numbers does SEBI want on the normal roa
 Assets of three crore, a profit of fifteen crore, a net worth of one crore. || 3 · 15 · 1
 And what happens with the money in ASBA? || ASBA: the money? || 6
 It is blocked in the account until the shares are given. || BLOCKED
-On Friday her shares will come, and on Monday they stand on the exchange. She will see a number that moves every second. || Friday: allotted · Monday: listed
+On Friday her shares will come, and on Monday they will be listed on the exchange. She will see a number that moves every second. || Friday: allotted · Monday: listed
 Will she really have the shares on the same day when she buys more? And what stops the market, when everybody runs to the door at once? Shake the umbrella outside, please. || Bought today: mine when? Who stops a crash?

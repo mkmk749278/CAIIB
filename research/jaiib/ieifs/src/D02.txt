@@ -33,11 +33,11 @@ But since the thirtieth of November, twenty twenty-six, there are new directions
 Companies may lend there, but not borrow. And payments banks may only borrow. || TERM MONEY: COMPANIES only LEND · PAYMENTS BANKS only BORROW
 In an old paper the answer is, finance companies are not allowed at all. Read whether it says call or term. || Read the question: CALL or TERM?
 And who has made a term deal can end it only after fourteen days. || Term deal: may end only after 14 DAYS
-Because all this is without security, there are limits. Think, what could a bank lose? So the limit hangs on its own money. || LIMITS on borrowing
+Because all this is without security, there are limits. Think, what could a bank lose? So the limit depends on its own capital. || LIMITS on borrowing
 A normal bank may borrow, on average over a fortnight, as much as its capital funds. A hundred per cent. On a single day, a hundred and twenty-five. || SCHEDULED COMMERCIAL BANK: 100% of capital funds on average · 125% on any one day
 A co-operative bank gets much less, two per cent of its deposits of last March. || CO-OPERATIVE BANK: 2% of AGGREGATE DEPOSITS (last year-end)
-A primary dealer may take two hundred and twenty-five per cent of its own funds. || PRIMARY DEALER: 225% of NET OWNED FUND
-And a finance company in term money two hundred. || NBFC in term money: 200% of NET OWNED FUND
+A primary dealer may borrow up to two hundred and twenty-five per cent of its net owned fund. || PRIMARY DEALER: 225% of NET OWNED FUND
+And a finance company in term money, up to two hundred per cent of its net owned fund. || NBFC in term money: 200% of NET OWNED FUND
 For banks in term money their own board sets the limit. || BANKS in term money: limit by their own BOARD
 A co-operative bank has deposits of eight hundred crore. How much may it borrow here? || Co-operative bank, deposits 800 crore: borrow up to? || 12
 Two per cent, sixteen crore. || 2% × 800 = Rs 16 CRORE

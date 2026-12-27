@@ -114,7 +114,7 @@ N025 · It is not a punishment. A long penalty case need not come before it.
 
 > 1 C: "No formal penalty case needed first"
 
-N026 · Who does not agree goes to a court of its own, the Securities Appellate Tribunal, SAT, within forty-five days.
+N026 · Anyone who does not agree can go to a special court, the Securities Appellate Tribunal, SAT, within forty-five days.
 
 > 1 C: "APPEAL 1: SECURITIES APPELLATE TRIBUNAL (SAT), 45 DAYS"
 
@@ -274,7 +274,7 @@ N064 · The provident fund.
 
 > 1 C: "EPF: Ministry of Labour"
 
-N065 · Which ministry stands above PFRDA?
+N065 · Under which ministry does PFRDA work?
 
 > 1 C: "PFRDA: ministry?" · H: 6 s
 

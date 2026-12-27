@@ -19,7 +19,7 @@ Second the rate, at most twelve and a half per cent. Interest may be paid or add
 Third, how much in all. One and a half times its net owned fund, its own money. || TOTAL DEPOSITS: at most 1.5 times NET OWNED FUND
 And fourth, a part must stay safe. It keeps between five and twenty-five per cent of the deposits in government bonds and the like. The Reserve Bank says how much. || LIQUID ASSETS: 5% to 25% of deposits, in approved securities free of any charge
 It may not give presents for a deposit, no watch, no pressure cooker. And there is no deposit insurance, you know that. || NO GIFTS for deposits · NO DEPOSIT INSURANCE
-A company has forty crore of its own money. How much may it take from the public? || Net owned fund 40 crore: deposits at most? || 12
+A company has a net owned fund of forty crore. How much may it take from the public? || Net owned fund 40 crore: deposits at most? || 12
 One and a half times forty is sixty crore. || 1.5 × 40 = Rs 60 CRORE
 And for how long may one deposit run at most? || Longest deposit? || 6
 Sixty months. || 60 MONTHS
@@ -27,14 +27,14 @@ A pamphlet says, interest is added every week. Is it allowed? || Weekly compound
 No, not more often than monthly. || NO: MONTHLY at the most
 ## Profit and own money
 Our Reserve Bank Act has a chapter only for these companies, Chapter three B. Three sections of it are asked by number. || RBI ACT, CHAPTER III-B
-Forty-five I A. No start without a certificate and without the minimum of own money. || Section 45-IA: CERTIFICATE OF REGISTRATION + minimum NET OWNED FUND
+Forty-five I A. No start without a certificate and without the minimum net owned fund. || Section 45-IA: CERTIFICATE OF REGISTRATION + minimum NET OWNED FUND
 Forty-five I B, the safe part of the deposits that we just had. || Section 45-IB: LIQUID ASSETS
 Forty-five I C, the savings of the company itself. Each year, before the owners get a dividend, twenty per cent of the net profit goes into a reserve fund. || Section 45-IC: RESERVE FUND, at least 20% of NET PROFIT, before any dividend
 The options say ten. If the company takes something out of this fund, it must tell the Reserve Bank within twenty-one days. || NOT 10% · use of the fund: report in 21 DAYS
 And if a company breaks the rules? The Reserve Bank can forbid it to take any deposit, and to sell anything it owns. || Breaks the rules → RBI can stop DEPOSITS and the SALE of its assets
 Now net owned fund. We need to know how to count it. Take the shares that the owners have paid, and the free reserves. || OWNED FUND = paid-up equity + free reserves
 From this take away old losses, and things that are only on paper, like goodwill. || − accumulated losses − deferred expenses − intangible assets
-Then look at what the company has lent to its own sisters and to other finance companies. What is more than ten per cent of the owned fund goes off as well. || − money in GROUP COMPANIES and other NBFCs above 10% of owned fund = NET OWNED FUND
+Then look at what the company has lent to its own sisters and to other finance companies. What is more than ten per cent of the owned fund is deducted as well. || − money in GROUP COMPANIES and other NBFCs above 10% of owned fund = NET OWNED FUND
 Let us do one. The owned fund is a hundred crore, and eighteen crore are with a sister firm. Ten may stay, eight go off. Ninety-two are left. || 100 − (18 − 10) = Rs 92 CRORE
 And the minimum? Ten crore for the investment and credit company, for the microfinance company and for the factor. || Rs 10 CRORE: ICC, MFI, FACTOR (old ones by 31 March 2027)
 Two crore for a company that only brings lenders and borrowers together on a screen. That is peer to peer lending. And for the account aggregator, which only carries data. || Rs 2 CRORE: P2P (peer-to-peer lending) · ACCOUNT AGGREGATOR
@@ -43,7 +43,7 @@ The profit is fifty crore. How much must go into the reserve fund at least? || N
 Twenty per cent, so ten crore. || 20% = Rs 10 CRORE
 Owned fund two hundred crore, thirty-five with a sister firm. How much is the net owned fund? || Owned fund 200 · sister firm 35 crore: net? || 16
 Twenty may stay, fifteen go off. A hundred and eighty-five crore. || 200 − (35 − 20) = Rs 185 CRORE
-How much own money does a peer to peer platform need? || P2P: minimum? || 6
+How much net owned fund does a peer to peer platform need? || P2P: minimum? || 6
 Two crore. || Rs 2 CRORE
 ## When they come to us for money
 These companies borrow from banks, and then lend on. How much may we give them? || Bank → NBFC → customer
@@ -60,7 +60,7 @@ Is a bank's loan to a finance company still limited by the company's own money? 
 No, that ceiling was withdrawn. || WITHDRAWN
 ## How they must treat you
 Rafiq asks, and what about Salma's lorry loan? She too has rights, and every one of them has a number. || FAIR PRACTICES CODE / Responsible Business Conduct
-The papers must be in a language that she understands. The penalty for late payment stands there in bold letters. And she gets a copy of everything, without asking. || BORROWER'S LANGUAGE · penalties in BOLD · COPY of the agreement
+The papers must be in a language that she understands. The penalty for late payment is printed in bold letters. And she gets a copy of everything, without asking. || BORROWER'S LANGUAGE · penalties in BOLD · COPY of the agreement
 If she wants to move the loan to another lender, they must answer within twenty-one days. || TRANSFER of the loan: answer in 21 DAYS
 When she has paid everything, she gets her papers back within thirty days. After that every day costs them five thousand rupees. || All paid → papers back in 30 DAYS · then Rs 5,000 A DAY
 And they may call her between eight in the morning and seven in the evening. For microfinance it was nine to six. || CALLS: 8 A.M. to 7 P.M. · microfinance 9 to 6
@@ -95,7 +95,7 @@ From one lakh crore. || Rs 1 LAKH CRORE
 In Tiruppur, between bales of T-shirts, a finance company asks Noyyal Commercial Bank for credit. Sundaram is its director, and Nithya has the rule book open. || Noyyal Commercial Bank, Tiruppur
 We take deposits, he says, and we have only seven hundred crore, so we are in the base layer. Is he right? || Takes deposits, 700 crore: base layer? || 8
 No. All that take deposits are in the middle layer. || NO: MIDDLE LAYER
-Our own money is sixty crore, and we have ninety-five crore of deposits. Is this allowed? || Net owned fund 60 · deposits 95 crore: allowed? || 14
+Our net owned fund is sixty crore, and we have ninety-five crore of deposits. Is this allowed? || Net owned fund 60 · deposits 95 crore: allowed? || 14
 One and a half times sixty is ninety. It is five crore too much. || 1.5 × 60 = 90 → 5 CRORE TOO MUCH
 We would give you good shares as security. May Nithya take them? || Shares as security: may the bank? || 7
 No. || NO
@@ -110,11 +110,11 @@ Third. Twelve to sixty months. No savings accounts. Insured by the deposit insur
 Insured. || INSURED: WRONG
 Fourth. Which word may such a company not have in its name? || 4. A word not allowed in its name? || 7
 Bank. || BANK
-Fifth. How much own money does an infrastructure finance company need? || 5. Infrastructure Finance Company: net owned fund? || 6
+Fifth. How much net owned fund does an infrastructure finance company need? || 5. Infrastructure Finance Company: net owned fund? || 6
 Three hundred crore. || Rs 300 CRORE
 ## From memory
 Fold the paper and put it away. Which are the numbers for a deposit, the time, the rate and the total? || M: NBFC RULES → DEPOSITS: 12 to 60 months, 12.5%, 1.5 times own money, 5 to 25% liquid → PROFIT: 20% to reserve → OWN MONEY: 10 crore, 2 (P2P, AA), 300 (infrastructure) → BANKS: no bridge loan, no shares as security → CUSTOMER: 21 days, 30 days, 5,000 a day, 8 to 7 → OMBUDSMAN: 30 days, 30 lakh + 3 lakh → UPPER LAYER: 1 lakh crore || 14
-Twelve to sixty months, twelve and a half per cent, and one and a half times the own money. || 12 to 60 MONTHS · 12.5% · 1.5 TIMES
+Twelve to sixty months, twelve and a half per cent, and one and a half times the net owned fund. || 12 to 60 MONTHS · 12.5% · 1.5 TIMES
 And how much for each day, if the papers come late? || Late papers: a day? || 6
 Five thousand rupees. || Rs 5,000
 Rafiq will ask for his money back. Then he took another paper out of his bag, brown and soft, a life policy from nineteen eighty-eight. || A life policy from 1988

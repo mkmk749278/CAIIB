@@ -18,7 +18,7 @@ N002 · He asked for money that he never has to pay back. I asked you what he gi
 
 > 1 C: "Money never paid back: what does he give?"
 
-N003 · He gives away a part of the workshop. Who buys a share is an owner, not a lender. The owner gets a part of the profit, if there is one, and may vote.
+N003 · He gives away a part of the workshop. Anyone who buys a share is an owner, not a lender. The owner gets a part of the profit, if there is one, and may vote.
 
 > 1 C: "SHARE = a part of the OWNERSHIP: profit if there is one, and a VOTE"
 
@@ -90,7 +90,7 @@ N019 · In an IPO a small investor may ask for shares up to two lakh rupees. The
 
 > 1 C: "RETAIL INDIVIDUAL INVESTOR: up to Rs 2 LAKH"
 
-N020 · Who asks for more is in another group, the non-institutional investors.
+N020 · Anyone who asks for more is in another group, the non-institutional investors.
 
 > 1 C: "Over Rs 2 lakh: NON-INSTITUTIONAL INVESTOR"
 
@@ -106,7 +106,7 @@ N023 · And ninety per cent must be ordered, or all the money goes back.
 
 > 1 C: "MINIMUM SUBSCRIPTION: 90%"
 
-N024 · A steel company is on the exchange since long, and offers new shares to everybody. IPO or FPO?
+N024 · A steel company has been listed for many years, and offers new shares to everybody. IPO or FPO?
 
 > 1 C: "Listed, offers to the public: IPO or FPO?" · H: 7 s
 
@@ -140,7 +140,7 @@ N031 · So the company asks its owners first. For four that you have you may buy
 
 > 1 C: "RIGHTS ISSUE: to EXISTING shareholders, in proportion, they PAY"
 
-N032 · Who counts as an owner? Whoever stands in the book on one fixed day, the record date.
+N032 · Who counts as an owner? Whoever is in the register on one fixed day, the record date.
 
 > 1 C: "RECORD DATE: who is in the register on this day"
 
@@ -228,7 +228,7 @@ N052 · Now imagine that Nisar goes to the public. People ask, what do you do, h
 
 > 1 C: "Business · accounts · RISKS · use of the money"
 
-N053 · All this must stand in a book, the prospectus.
+N053 · All this must be written in a document, the prospectus.
 
 > 1 C: "PROSPECTUS"
 
@@ -236,7 +236,7 @@ N054 · But what does a share cost? He does not know it yet. First he must hear 
 
 > 1 C: "BOOK BUILDING: collect bids first, then fix the price"
 
-N055 · So he brings out a book in which everything stands except the price, or how many shares there will be. This is the red herring prospectus, R-H-P.
+N055 · So he brings out a document that shows everything except the price, or how many shares there will be. This is the red herring prospectus, R-H-P.
 
 > 1 C: "RED HERRING PROSPECTUS (RHP): WITHOUT the final PRICE or QUANTITY"
 

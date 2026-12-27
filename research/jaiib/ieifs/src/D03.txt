@@ -37,7 +37,7 @@ It shows seven point one four. So the yield is seven point one four per cent a y
 Two slips are common. Some divide by a hundred, and some take three hundred and sixty days. || SLIPS: dividing by 100 · using 360 days
 Now you. A bill of a hundred and eighty-two days costs ninety-six rupees and fifty paise. What is the gain, and by what do you divide it? || Price 96.50, 182 days: gain? divide by? || 14
 The gain is three rupees fifty, and you divide by ninety-six fifty. || 3.50 ÷ 96.50
-And now with your calculator. What does it bring for a whole year? || × 365 ÷ 182 × 100 = ? || 20
+And now with your calculator. What is the yield for a whole year? || × 365 ÷ 182 × 100 = ? || 20
 Seven point two seven per cent. || YIELD = 7.27% a year
 ## The bank's paper
 The second paper is from a bank. The certificate of deposit, C-D. It is like a fixed deposit that you can sell to somebody else. || CERTIFICATE OF DEPOSIT (CD): a deposit that can be SOLD (negotiable), UNSECURED
@@ -59,7 +59,7 @@ No. || NO
 The third is from the tyre factory. Commercial paper, C-P. A company says, lend me money for sixty days, here is my promise. Nothing else. || COMMERCIAL PAPER (CP): company's PROMISSORY NOTE, UNSECURED, at a DISCOUNT
 It is quick, and often cheaper than a loan from us. || Quick money for working capital
 The size and the time are the same as with the bank's paper, five lakh, and seven days to one year. That is easy to remember. || Rs 5 LAKH and multiples · 7 DAYS to 1 YEAR (as CD)
-But because nothing stands behind it, somebody must check the company first. A rating agency gives it marks, and it needs at least A three. || CREDIT RATING: at least A3
+But because it has no security, somebody must check the company first. A rating agency gives it marks, and it needs at least A three. || CREDIT RATING: at least A3
 Old notes speak of two agencies for those who borrow over a thousand crore. This rule is gone since April twenty twenty-four. || Old: two ratings above Rs 1,000 crore a year → DROPPED, 1 April 2024
 Its loans with the banks must be in order, that is, standard. || Bank loans classified STANDARD
 A company need not show a fixed wealth any more. But other bodies, such as a limited liability partnership, need a net worth of a hundred crore. || OTHER BODIES (for example an LLP): net worth Rs 100 CRORE · companies: no fixed amount now

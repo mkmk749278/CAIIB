@@ -106,11 +106,11 @@ N023 · And where does the share lie? Not in a cupboard. It is an entry in a dem
 
 > 1 C: "DEMAT ACCOUNT at a DEPOSITORY"
 
-N024 · The older one is NSDL, from ninety-six. Behind it stood IDBI, UTI and NSE.
+N024 · The older one is NSDL, from ninety-six. It was promoted by IDBI, UTI and NSE.
 
 > 1 C: "NSDL, 1996: promoted by IDBI, UTI and NSE"
 
-N025 · The other is CDSL, and behind it stood BSE.
+N025 · The other is CDSL, promoted by BSE.
 
 > 1 C: "CDSL: promoted by BSE"
 
@@ -138,7 +138,7 @@ N031 · Sixteen.
 
 > 1 C: "16"
 
-N032 · Which exchange stands behind NSDL, NSE or BSE?
+N032 · Which exchange promoted NSDL, NSE or BSE?
 
 > 1 C: "NSDL: NSE or BSE?" · H: 6 s
 
@@ -272,7 +272,7 @@ N063 · As an anchor holds a ship, it gives others courage. It must take at leas
 
 > 1 C: "At least Rs 10 CRORE · small-company issue: Rs 2 CRORE"
 
-N064 · When you buy or sell a share on the exchange, a small tax goes off, the securities transaction tax. It is a direct tax.
+N064 · When you buy or sell a share on the exchange, a small tax is charged, the securities transaction tax. It is a direct tax.
 
 > 1 C: "SECURITIES TRANSACTION TAX (STT): DIRECT tax on trades on an exchange"
 
@@ -350,7 +350,7 @@ N082 · CDSL.
 
 > 1 C: "CDSL"
 
-N083 · She sells some on the exchange. Which tax goes off?
+N083 · She sells some on the exchange. Which tax does she pay?
 
 > 1 C: "Selling on the exchange: which tax?" · H: 6 s
 
@@ -384,7 +384,7 @@ N090 · By twenty per cent.
 
 > 1 C: "20%"
 
-N091 · Third. Which exchange stood behind CDSL?
+N091 · Third. Which exchange promoted CDSL?
 
 > 1 C: "3. CDSL: which exchange?" · H: 6 s
 

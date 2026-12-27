@@ -292,7 +292,7 @@ N068 · And debentures? These are loans, as you know. Some can be changed into s
 
 > 1 C: "DEBENTURE: CONVERTIBLE into shares · NON-CONVERTIBLE (NCD): never"
 
-N069 · Who holds one that is not convertible is a creditor and has no vote.
+N069 · Anyone who holds a non-convertible one is a creditor and has no vote.
 
 > 1 C: "NCD holder: CREDITOR, no vote"
 
@@ -422,7 +422,7 @@ N099 · It is blocked in the account until the shares are given.
 
 > 1 C: "BLOCKED"
 
-N100 · On Friday her shares will come, and on Monday they stand on the exchange. She will see a number that moves every second.
+N100 · On Friday her shares will come, and on Monday they will be listed on the exchange. She will see a number that moves every second.
 
 > 1 C: "Friday: allotted · Monday: listed"
 

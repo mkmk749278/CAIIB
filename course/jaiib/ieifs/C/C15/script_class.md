@@ -44,7 +44,7 @@ N008 · And loans are only one part. It also means small savings, small insuranc
 
 > 1 C: "MICRO-CREDIT · MICRO-SAVINGS · MICRO-INSURANCE · MICRO-PENSION"
 
-N009 · A loan to a large company stands in the options now and then. That is never microfinance.
+N009 · A loan to a large company sometimes appears among the options. That is never microfinance.
 
 > 1 C: "NOT: loans to large companies"
 
@@ -418,7 +418,7 @@ N098 · Ninety to ten.
 
 > 1 C: "90 : 10"
 
-N099 · Fifth. Which committee stands behind the special rules for microfinance companies?
+N099 · Fifth. Which committee recommended the special rules for microfinance companies?
 
 > 1 C: "5. Rules for NBFC-MFIs: which committee?" · H: 6 s
 

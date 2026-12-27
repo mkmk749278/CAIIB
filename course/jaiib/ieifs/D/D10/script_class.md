@@ -98,7 +98,7 @@ N021 · Then came the crisis of ninety-one. And in March ninety-two India tried 
 
 > 1 C: "MARCH 1992: TWO rates"
 
-N022 · An exporter had to give forty per cent of his dollars at the low price of the State. For the other sixty he got the market price.
+N022 · An exporter had to give forty per cent of his dollars at the low official rate. For the other sixty he got the market price.
 
 > 1 C: "40% at the OFFICIAL rate · 60% at the MARKET rate"
 
@@ -228,7 +228,7 @@ N053 · One dollar is seventy-five rupees. How much is one rupee in dollars?
 
 > 1 C: "1 dollar = 75 rupees: 1 rupee = ?" · H: 12 s
 
-N054 · One divided by seventy-five, nought point nought one three three.
+N054 · One divided by seventy-five, zero point zero one three three.
 
 > 1 C: "1 ÷ 75 = 0.0133"
 
@@ -284,7 +284,7 @@ N066 · It was founded in nineteen fifty-eight.
 
 > 1 C: "Since 1958"
 
-N067 · The banks made it themselves, it is not an office of the State. It writes the rules by which banks deal with each other and with customers.
+N067 · The banks made it themselves, it is not a government body. It writes the rules by which banks deal with each other and with customers.
 
 > 1 C: "SELF-REGULATORY: uniform RULES for forex business"
 

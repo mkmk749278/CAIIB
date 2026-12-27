@@ -110,7 +110,7 @@ N024 · And who has made a term deal can end it only after fourteen days.
 
 > 1 C: "Term deal: may end only after 14 DAYS"
 
-N025 · Because all this is without security, there are limits. Think, what could a bank lose? So the limit hangs on its own money.
+N025 · Because all this is without security, there are limits. Think, what could a bank lose? So the limit depends on its own capital.
 
 > 1 C: "LIMITS on borrowing"
 
@@ -122,11 +122,11 @@ N027 · A co-operative bank gets much less, two per cent of its deposits of last
 
 > 1 C: "CO-OPERATIVE BANK: 2% of AGGREGATE DEPOSITS (last year-end)"
 
-N028 · A primary dealer may take two hundred and twenty-five per cent of its own funds.
+N028 · A primary dealer may borrow up to two hundred and twenty-five per cent of its net owned fund.
 
 > 1 C: "PRIMARY DEALER: 225% of NET OWNED FUND"
 
-N029 · And a finance company in term money two hundred.
+N029 · And a finance company in term money, up to two hundred per cent of its net owned fund.
 
 > 1 C: "NBFC in term money: 200% of NET OWNED FUND"
 

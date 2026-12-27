@@ -30,7 +30,7 @@ London. || LONDON (United Kingdom)
 ## How India came into it
 For many years the government simply said what a dollar costs. First tied to the pound and gold, later to a basket of currencies. || FIXED RATE: after 1947 · 1975: BASKET of currencies
 Then came the crisis of ninety-one. And in March ninety-two India tried a thing with two prices. || MARCH 1992: TWO rates
-An exporter had to give forty per cent of his dollars at the low price of the State. For the other sixty he got the market price. || 40% at the OFFICIAL rate · 60% at the MARKET rate
+An exporter had to give forty per cent of his dollars at the low official rate. For the other sixty he got the market price. || 40% at the OFFICIAL rate · 60% at the MARKET rate
 This was LERMS, the Liberalised Exchange Rate Management System. || LERMS = LIBERALISED EXCHANGE RATE MANAGEMENT SYSTEM
 It lived for only one year. Since March ninety-three there is one price, and the market makes it. || MARCH 1993: ONE, market-determined rate
 But the Reserve Bank does look on. When the rupee jumps too wildly, it buys or sells dollars. It does not hold a fixed price. That is a managed float. || MANAGED FLOAT: RBI only calms excessive VOLATILITY, no fixed target
@@ -63,7 +63,7 @@ On Monday. Saturday and Sunday do not count. || MONDAY
 An importer needs dollars. The screen says eighty-five twenty and eighty-five twenty-three. Which price does she pay? || Importer buys dollars: 85.20 / 85.23: pays? || 9
 Eighty-five twenty-three. The bank sells. || OFFER: 85.23
 One dollar is seventy-five rupees. How much is one rupee in dollars? || 1 dollar = 75 rupees: 1 rupee = ? || 12
-One divided by seventy-five, nought point nought one three three. || 1 ÷ 75 = 0.0133
+One divided by seventy-five, zero point zero one three three. || 1 ÷ 75 = 0.0133
 ## Who sits in this market?
 On top the Reserve Bank, which keeps our reserves. Then the banks with a licence, the authorised dealers of the first category. || RBI · AUTHORISED DEALERS CATEGORY I: banks
 The primary dealers also have a small licence, category three. And for currency futures the exchanges and their clearing houses are allowed too. || PRIMARY DEALERS: category III · exchanges, clearing corporations: currency derivatives
@@ -78,7 +78,7 @@ No, he only brings the two sides together. || NO
 ## The club of the dealers
 You remember FIMMDA, the club for bonds. For foreign exchange there is an older one, FEDAI. || FEDAI = FOREIGN EXCHANGE DEALERS' ASSOCIATION OF INDIA
 It was founded in nineteen fifty-eight. || Since 1958
-The banks made it themselves, it is not an office of the State. It writes the rules by which banks deal with each other and with customers. || SELF-REGULATORY: uniform RULES for forex business
+The banks made it themselves, it is not a government body. It writes the rules by which banks deal with each other and with customers. || SELF-REGULATORY: uniform RULES for forex business
 It also trains the staff of banks, and it helps when two members quarrel. || TRAINS bank staff · helps to settle disputes · speaks for members with RBI
 Members are the banks that have a licence, public, private and foreign ones, and co-operative banks too. || MEMBERS: public, private, foreign and CO-OPERATIVE banks with a licence
 Brokers are not members. FEDAI only gives them a certificate, it accredits them. || BROKERS: ACCREDITED, NOT members
