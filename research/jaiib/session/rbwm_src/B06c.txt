@@ -33,10 +33,10 @@ It goes to a fund at RBI. The Depositor Education and Awareness Fund. || → DEP
 RBI runs it, not the government, and not the State Bank. || Run by RBI (BR Act, section 26A)
 Each such account gets its own number, so that the money can be found again. || Each has a unique number (UDRN)
 Once a year, within thirty days after the end of the year, each bank reports to RBI which deposits nobody has claimed. || Yearly RETURN to RBI within 30 DAYS after 31 December
-So the money of Prabhakar is there since last year. Is it lost? No. He or his heirs can come at any time. We pay him, with interest where it is due, and get it back from the fund. || Owner or heirs can still CLAIM it from the bank
+So Prabhakar's money has been in that fund since last year. Is it lost? No. He or his heirs can come at any time. We pay him, with interest where it is due, and get it back from the fund. || Owner or heirs can still CLAIM it from the bank
 Two years, and ten years. What happens to the account after each of them? || 2 years → ? · 10 years → ? || 10
 After more than two years it is inoperative. After ten years the money goes to the fund at RBI. || 2: inoperative · 10: unclaimed → DEAF
-An account can also stop for a quite different reason, although the customer uses it. Every few years the bank must check his K-Y-C papers again. A retired teacher used his account every month. But for ten years he had not renewed his papers, and he answered no message. Suddenly his transfer failed. What was the reason? || KYC not renewed after 10 years, transfer fails → why? || 9
+An account can also be restricted for a completely different reason, even when the customer uses it regularly. Every few years the bank must check his K-Y-C papers again. A retired teacher used his account every month. But for ten years he had not renewed his papers, and he answered no message. Suddenly his transfer failed. What was the reason? || KYC not renewed after 10 years, transfer fails → why? || 9
 His periodic K-Y-C was overdue, so the bank had put a limit on the account. || Periodic KYC updation not done
 ## Whom shall we call?
 Back to the letter from Toronto. Prabhakar has no wife and no children. If he had died there, whom would we have called? We would have needed a name. || Whom do we call?
@@ -55,18 +55,18 @@ No. For a locker only one after the other. || Lockers: successive only
 And if two people have rented a locker together, both must sign the nomination. || JOINT locker: nomination by ALL hirers together
 And you can always change your mind. You can make a nomination, cancel it, or change it. Earlier the bank had three forms for that, one for each, and today one form is enough. || MAKE · CANCEL · CHANGE (old forms DA1, DA2, DA3; since Nov 2025 one form)
 ## When somebody has died
-Now, what happens with this nomination if the depositor passes away? A depositor has died, and the family brings the papers. How long may the bank take to pay? || Claim after a death
+Now, what happens to this nomination if a depositor passes away and the family brings the papers? How long may the bank take to pay? || Claim after a death
 Fifteen calendar days, from the day when all the papers are there. This has been asked twelve times. || 15 CALENDAR DAYS from receipt of all documents (asked 12 times)
-If it takes longer, and it is the bank's fault, then it pays interest. The Bank Rate, plus four per cent a year. || Late by the bank's fault → BANK RATE + 4 % a year
+If it takes longer, and it is the bank's fault, it pays interest at RBI's Bank Rate plus four per cent a year. || Late by the bank's fault → BANK RATE + 4 % a year
 If the bank is late with opening a locker for the family, it pays a fixed amount, five thousand rupees for each day. || LOCKER: Rs 5,000 A DAY
 And if there is no nominee? Then the family would normally need a paper from the court, to prove that they are the heirs. But up to fifteen lakh, the bank makes it easy. A simple claim is enough, without the court. || NO nominee: up to Rs 15 LAKH: simple procedure, no court paper
 If two people hold a deposit together, the nominee has to wait. He gets the money only when both have died. || JOINT deposit: nominee's right only after ALL holders have died
 Husband and wife have a deposit together, their son is the nominee. The husband dies. The son says, now it is mine. Is he right? || Joint deposit, husband dies, son = nominee → son's turn? || 7
 No. The mother is still alive. || Only after both have died
 ## Three small rules from the counter
-Now the money is safe, asleep or awake, and the family is cared for. What is left are the small questions of every day. While Gulzar Begum fills in her form, three customers bring them to Lokesh at the cash counter. || Three rules at the counter
+Now the deposit is safe, asleep or awake, and the family is taken care of. That leaves a few everyday counter rules, and while Gulzar Begum fills in her form, three customers walk up to Lokesh at the cash counter. || Three rules at the counter
 A man brings a cheque from the first of February. Today is the twentieth of May. Too old. A cheque and a demand draft stay valid for three months. || CHEQUE, DEMAND DRAFT: valid 3 MONTHS from the date
-A woman without an account wants cash for a cheque. She can have it if the cheque is not crossed, and only at the bank whose name is on the cheque, at the branch that keeps the account. || Cash without an account: only an OPEN (uncrossed) cheque, at the DRAWEE bank
+A woman without an account wants cash for a cheque. She can get it only if the cheque is not crossed, and only at the specific branch of that bank where the account is held. || Cash without an account: only an OPEN (uncrossed) cheque, at the DRAWEE bank
 If a cheque has two lines across it, it is a crossed cheque, and the money goes only into an account. || CROSSED cheque → only into an account
 And a man wants to buy a demand draft of sixty thousand rupees in cash. No, from fifty thousand rupees onwards, it must be bought through an account. || DRAFT of Rs 50,000 and above: NOT for cash
 And there are three things that a savings customer gets free of charge. The first is the passbook. It must show the address and telephone number of the branch, its code, and how much of the deposit is insured. || PASSBOOK free: branch address, phone, IFSC, MICR, insurance cover

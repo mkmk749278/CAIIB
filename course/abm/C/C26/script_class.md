@@ -1,6 +1,6 @@
 # C26 · "Can Pay, Will Not Pay: Wilful Defaulters, Large Defaulters, and Borrowers Who Do Not Cooperate" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C26_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 9 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C26_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 9 / 9 / 9, fixed · second listen before recording, 27 Dec 2026, r7: 8.5 / 8.5 / 9 / 9, mended
 - Syllabus: C8.2–C8.3 wilful defaulters, large defaulters, non-cooperative borrowers. Facts with opened sources: `gemini_ABM_SCRIPT_C26_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Panchaganga Bank, Sangli: Yashoda, Shreyas; Dattaram Cold Storage.
@@ -102,7 +102,7 @@ N018 · Sadanand owes one crore forty lakh rupees. Let us say his account is now
 
 > 1 C: "Sadanand: ₹1.40 crore · doubtful · Large? Wilful? Both?" · H: 8 s
 
-N019 · Only a large defaulter. The first word is about the amount. The second is about his conduct.
+N019 · Only a large defaulter. Large defaulter is about the amount. Wilful defaulter is about his conduct.
 
 
 > 1 C: "Large = amount · Wilful = conduct"
@@ -123,7 +123,7 @@ N022 · The second is the Review Committee. Its head is the Managing Director, w
 
 > 1 C: "Review Committee: MD & CEO + two independent / non-executive directors · nobody sits on both · smaller loans: lower ranks, by Board policy"
 
-N023 · Now the days. The bank must look at every Non-Performing Asset of twenty-five lakh rupees or more. If it finds signs of wilful default, it must finish the whole process within six months from the day the account became an NPA.
+N023 · Now let us look at the time limits. The bank must look at every Non-Performing Asset of twenty-five lakh rupees or more. If it finds signs of wilful default, it must finish the whole process within six months from the day the account became an NPA.
 
 
 > 1 C: "NPA of ₹25 lakh and above: examine · signs found → finish within 6 months of NPA"
@@ -138,7 +138,7 @@ N025 · If the committee is still not satisfied, it sends its proposal to the Re
 
 > 1 C: "Proposal with reasons → 15 days to write to the Review Committee"
 
-N026 · The Review Committee must also offer him a personal hearing. He can come himself, but he cannot insist on a lawyer, because this is an inside matter of the bank. Then the committee gives a written order with its reasons.
+N026 · The Review Committee must also offer him a personal hearing. He can come himself, but he cannot insist on a lawyer, because this is an internal matter of the bank. Then the committee gives a written order with its reasons.
 
 
 > 1 C: "Personal hearing · no right to a lawyer · reasoned order"
@@ -148,7 +148,7 @@ N027 · After this, his name goes on the List of Wilful Defaulters. The bank sen
 
 > 1 C: "List of Wilful Defaulters → all credit information companies, every month"
 
-N027a · There are two lists, one for cases where a suit is filed, and one where it is not. And before a new loan to a company, the bank checks its directors against them. Two people can have the same name, so it goes by their numbers, the DIN and the PAN.
+N027a · There are two lists, one for cases where a suit is filed, and one where it is not. And before a new loan to a company, the bank checks its directors against them. Two people can have the same name, so the bank matches them by number, the PAN and the DIN, the Director Identification Number.
 
 
 > 1 C: "Suit-filed list + non-suit-filed list · every month · to all credit information companies · directors checked by DIN and PAN"
@@ -178,7 +178,7 @@ N032 · The proposal reaches him on fifteenth July. Fifteen more days, and we ar
 
 > 1 C: "Proposal 15 July + 15 days = 30 July"
 
-N033 · Now you. Another account becomes an NPA on fifteenth May. The show cause notice goes out on eighteenth July, and July has thirty-one days. By when must the bank finish? And until when can the borrower answer?
+N033 · Now you try one. Another account becomes an NPA on fifteenth May. The show cause notice goes out on eighteenth July, and July has thirty-one days. By when must the bank finish? And until when can the borrower answer?
 
 
 > 1 C: "NPA 15 May · notice 18 July · 1. Finish by? · 2. Answer until?" · H: 20 s
@@ -199,7 +199,7 @@ N037 · If he wants money to start a new business, the wait is longer: five year
 
 > 1 C: "Credit for a new venture: 5 years after removal"
 
-N038 · His loan cannot be restructured either, unless he goes out and new promoters take over the company. And every loan agreement must say that the borrower will not bring such a person onto his board.
+N038 · His loan cannot be restructured either, unless he exits and new promoters take over the company. And every loan agreement must say that the borrower will not bring such a person onto his board.
 
 
 > 1 C: "No restructuring unless promoters are replaced · covenant: no listed person on the board"
@@ -214,12 +214,12 @@ N040 · Now a trap. Such a borrower makes a compromise with the bank, and pays a
 
 > 1 C: "Compromise: name removed only after FULL payment of the agreed amount · criminal case continues"
 
-N042 · Sometimes the company gets new owners under the insolvency law. Then the company's name comes off the list. But the old promoters and directors still carry the bars.
+N042 · Sometimes the company gets new owners under the insolvency law. Then the company's name comes off the list. But the old promoters and directors still face those same restrictions.
 
 
 > 1 C: "New owners under the insolvency law: company's name removed · bars stay on the old promoters and directors"
 
-N043 · And who in a company is caught? The promoters and the whole-time directors. An independent director or a nominee director is safe, unless he agreed to it. Or he read about it in the board minutes and did not write his objection.
+N043 · Now, inside a company, who actually gets named on this list? The promoters and the whole-time directors. An independent director or a nominee director is safe, unless he agreed to it. Or he read about it in the board minutes and did not write his objection.
 
 
 > 1 C: "Promoters, whole-time directors: yes · Independent / nominee: only if they consented, or knew from the minutes and did not object"
@@ -284,7 +284,7 @@ N055 · Yes, it is above twenty-five lakh. And the act is selling the security w
 N056 · Question two: what two things did Yashoda do wrong?
 
 
-> 1 C: "Q2: Two things Yashoda did wrong?" · H: 10 s
+> 1 C: "Q2: Two things Yashoda did wrong?" · H: 12 s
 
 N057 · She was late. Six months from tenth March ended on tenth September. And she had no power to do it. There was no notice, no hearing, and no committee.
 

@@ -1,6 +1,6 @@
 # ABM · Module D · Lesson D15 · Reporting a Fraud: Red Flags, Days and Provision
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c2 (23 Dec 2026): past-question gaps filled, mind map added · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D15_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 8 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c2 (23 Dec 2026): past-question gaps filled, mind map added · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D15_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 8 / 9 / 9, fixed · second listen before recording, 27 Dec 2026, r7: 8.5 / 8 / 9 / 8.5, mended
 - 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: D7.5 fraud: early warning, red flag, natural justice, reporting to police, RBI and DAKSH, provisions, after a fraud. Facts with opened sources: `gemini_ABM_SCRIPT_D15_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
@@ -33,7 +33,7 @@ N012 · Stop one, the early warning. Cheques come back. The stock report is late
 
 > 1 C: "1. Early Warning Signals (EWS), linked to the core banking system"
 
-N014 · A committee of the Board, the one for risk, decides which signs the bank watches. And no sign may lie on a table for more than thirty days, better less.
+N014 · A committee of the Board, the one for risk, decides which signs the bank watches. And no warning sign should lie on a table for more than thirty days, preferably less.
 
 > 1 C: "Risk Management Committee of the Board approves the signals · examine preferably within 30 days"
 
@@ -151,7 +151,7 @@ N043f · No. Since fifteenth November twenty twelve, such a failed attempt is no
 
 > 1 C: "Attempted fraud ≥ ₹1 crore: Audit Committee of the Board, not RBI (circular of 15 Nov 2012) · attempted PAYMENT fraud: DAKSH, any amount"
 
-N043g · And the frauds that did happen? The seniors bring a regular review of them to the Board or its Audit Committee. Why all this trouble? Because people trust us with their money, and that trust needs the highest ethical standards.
+N043g · And the frauds that did happen? The seniors bring a regular review of them to the Board or its Audit Committee. Why all this reporting? Because people trust us with their money, and that trust needs the highest ethical standards.
 
 > 1 C: "Periodic fraud review → Board / ACB · purpose: public trust, highest ethical standards"
 
@@ -185,11 +185,11 @@ N059a · And RBI may also fine the bank for being late. That power is in the Ban
 
 > 1 C: "Late or missing report: RBI's penalty power, BR Act s. 47A"
 
-N059b · And when may the bank close the file? When the court or the police have finished, and the staff question is finished too. For small cases there is a short cut, only for the reports. A case of up to one crore can be closed there early, if the staff side is done and the police or the court case has taken more than three years.
+N059b · And when may the bank close the file? When the court or the police have finished, and the staff question is finished too. For small cases there is a short cut, only for reporting. A case of up to one crore can be closed early in the reports, if the staff side is done and the police or court case has taken more than three years.
 
 > 1 C: "Closing for statistics: up to ₹1 crore · staff side complete · more than 3 years with police or court"
 
-N060 · Now back to spreading the loss — a quick sum. A fraud of sixteen crore, found in quarter three, October to December, and reported in time. We take four equal parts. How much is one part?
+N060 · Now back to spreading that loss over four quarters, with a quick sum. A fraud of sixteen crore, found in quarter three, October to December, and reported in time. We take four equal parts. How much is one part?
 
 > 1 C: "₹16 crore · found in Q3 · 4 equal quarters · One part?" · H: 7 s
 
@@ -197,11 +197,11 @@ N061 · Four crore. And how many parts fall into this year, before the thirty-fi
 
 > 1 C: "16 ÷ 4 = ₹4 crore · How many quarters this year?" · H: 7 s
 
-N061b · Two, quarter three and quarter four. So eight crore this year, and eight are still open.
+N061b · Two, quarter three and quarter four. So eight crore goes against this year's profit, and eight crore is still open.
 
 > 1 C: "2 × 4 = ₹8 crore charged · ₹8 crore open on 31 March"
 
-N058 · These open eight crore cannot simply be hidden till next year. The bank takes them out of its reserves on the thirty-first of March. But never out of the Statutory Reserve.
+N058 · This open eight crore cannot simply be hidden till next year. The bank takes it out of its reserves on the thirty-first of March. But never out of the Statutory Reserve.
 
 > 1 C: "Open balance: debit reserves other than the Statutory Reserve · reversed next year, quarter by quarter"
 
@@ -307,7 +307,7 @@ N086c · Now see the road from above. First a smell, then a flag. A letter, and 
 
 > 1 M: road "Sign 30 days → Flag 7 / 180 days → Notice 21 days → Order" · left "Police: ₹1 lakh+ · PSB CBI from ₹6 cr · private SFIO from ₹1 cr" · right "RBI: FMR 14 · DAKSH 7" · end "Provision 4 quarters · staff, ABBFF ₹3 cr · 5 years no credit"
 
-N087 · The young officer who wrote rice is sitting outside Sunanda's door. He says, I made a mistake, I did not steal. Is there a difference? And who decides that?
+N087 · The young officer who wrote rice is sitting outside Sunanda's door. He says, I made a mistake, I did not steal. Think about it for next time: is there a difference, and who decides that?
 
 > 1 C: "A mistake or misconduct? Who decides?" · H: 4 s
 

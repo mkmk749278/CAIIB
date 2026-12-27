@@ -11,16 +11,16 @@ Purushottam has put on a tie for the first time in nine years. He sits very stra
 What does the bank look at first, the flat or the man? That was the question at the end of our last class. || Homework: a home loan: what does the bank look at first?
 It looks at the man first. || The person, not the house
 ## Two questions
-Is he able to pay the loan back, and is he willing to? That is his creditworthiness. || 1. CREDITWORTHINESS: able and willing to repay
+First, is he able to pay the loan back, and is he willing to? That is his creditworthiness. || 1. CREDITWORTHINESS: able and willing to repay
 Second, the bank asks what can go wrong, the risk of the loan. || 2. The RISK of the loan
 Many people think, the bank has the house, so nothing can happen. RBI says no. A security can never replace the appraisal of the borrower. || Security CANNOT replace the appraisal (RBI)
 A dealer brings the papers of a house worth three crore, but no proof of any income. Is the house enough for a loan? || House worth 3 crore, no proof of income → enough? || 5
 No. The bank must still appraise the borrower. || No
 So Rahmath asks many questions. What do you earn, and for how many more years? Which other loans do you have? Where does your own share of the price come from? || INCOME · years left to earn · OTHER LOANS · own MARGIN
 And she looks at his credit report, to see how he has paid his loans until now. || CREDIT BUREAU: CIBIL · Experian · Equifax · CRIF High Mark
-But she may not judge him by his marital status, his religion, or his gender, remember that, because exams often test it. || NOT a rating factor: marital status, religion, gender (asked)
+But she may not judge him by his marital status, his religion, or his gender. Remember that, because exams often test it. || NOT a rating factor: marital status, religion, gender (asked)
 And if she refuses the loan, she must give him the reasons in writing. That holds for every loan, however small. || Rejection: REASONS IN WRITING, for every loan
-Before we look at the loan numbers, note one quick exam point: housing finance companies also give home loans, and most of their loans are for homes. RBI regulates them, like the other finance companies, since twenty nineteen, whereas before that it was the National Housing Bank. || HOUSING FINANCE COMPANY: a kind of NBFC, mainly home loans · regulator RBI since 2019 (before: NHB)
+Before we look at the loan numbers, note one quick exam point: housing finance companies also give home loans, and most of their loans are for homes. RBI has regulated them, like the other finance companies, since twenty nineteen. Before that it was the National Housing Bank. || HOUSING FINANCE COMPANY: a kind of NBFC, mainly home loans · regulator RBI since 2019 (before: NHB)
 ## How much of his income?
 Now a sum that comes in almost every paper. It shows how much of a person's income already goes into fixed payments. It is the fixed obligation to income ratio, F-O-I-R, FOIR. || FIXED OBLIGATION TO INCOME RATIO (FOIR) (asked 12 times)
 Add up all the instalments of a month, the old ones and the new one, and divide by the net monthly income. || (old instalments + new instalment) ÷ net monthly income
@@ -60,7 +60,7 @@ No. At most ten per cent. || No: at most 10 %
 Before he signs, Purushottam gets a page with all the costs of the loan. This is the key fact statement. It also shows the annual percentage rate, the true yearly cost with interest and all charges together. || KEY FACT STATEMENT (KFS) with the ANNUAL PERCENTAGE RATE
 The offer is valid for at least three working days, so that he can think about it. || Valid at least 3 WORKING DAYS (loans of 7 days or more)
 And he gets a copy of everything that he signs. || COPY of the agreement and all enclosures
-The loan papers must be stamped before he signs, or at the same time. Not on the next day. || STAMP: BEFORE or AT signing
+The loan papers must be stamped, meaning the stamp duty must be paid, before he signs, or at the same time. Not on the next day. || STAMP: BEFORE or AT signing
 A lawyer also checks the title. Does the seller really own the flat, and is there any other loan on it? || LEGAL check: clear TITLE, 13 to 30 years · no other loan, no court case
 Purushottam is buying the flat jointly with his nephew Karthik, who lives in Canada. Since Karthik cannot come, he gives his uncle a power of attorney so his uncle can sign for him. || Cannot come: POWER OF ATTORNEY
 A special power of attorney is for one act only. A general one covers many matters. || SPECIAL: one act (banks prefer it) · GENERAL: many matters
@@ -75,7 +75,7 @@ A house costs fifty lakh. What is the largest loan for it? || Q2. House Rs 50 la
 Forty lakh rupees. That is eighty per cent. || 80 % = Rs 40 lakh
 The third application is refused. The customer asks why, and the answer is, that is our policy. Is this enough? || Q3. "Refused, our policy" → enough? || 6
 No. He must get the reasons in writing. || No: written reasons
-And Mr Mendonca, the manager, says, let him sign today, we will stamp the papers tomorrow. Is that right? || Q4. Sign today, stamp tomorrow? || 6
+Finally, the branch manager, Mr Mendonca, tells Sindhu, let him sign today, we will stamp the papers tomorrow. Is that right? || Q4. Sign today, stamp tomorrow? || 6
 No. They must be stamped before he signs, or at the same time. || Before or at signing
 ## Five questions, the way they come in the paper
 Now five quick questions, the way the exam asks them. One. FOIR compares two things. What are they? || 1. FOIR = ? || 7

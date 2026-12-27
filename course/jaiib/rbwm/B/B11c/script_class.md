@@ -1,6 +1,6 @@
 # B11c · "The card in the letter box" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Cards nobody asked for, higher limit without asking, closing a card, hidden charges, fees that can be waived; charge card; virtual card; card against a fixed deposit; third part of the plan of B11
+- Status: **c1.2 LOCKED (27 Dec 2026)** · 55 of 55 past questions of its syllabus points (shared points read in the sister classes too) · last two fresh listeners 9 / 9 / 9.5 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B6.1, B6.2 (credit cards: conduct; charge cards).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Thippeswamy (Vasanthi's father, 63), Sanjana (student with a fixed deposit). Case: Marudhanadhi Commercial Bank, Nilakottai: Kannagi, Mr Basheer.
@@ -86,11 +86,11 @@ N018 · Interest and fees, by the way, do not count when we ask if she is over t
 
 > 1 C: "Interest and fees do not count for the limit"
 
-N019 · And every charge must be disclosed on the first day, later, the bank cannot add a new fee without her consent.
+N019 · And every charge must be disclosed on the first day. Later, the bank cannot add a new fee without her consent.
 
 > 1 C: "NO CHARGE that was not told at the start and agreed"
 
-N020 · There is one exception, taxes of the government.
+N020 · There is just one exception: government taxes.
 
 > 1 C: "Exception: government TAXES"
 
@@ -146,7 +146,7 @@ N032 · Now let us look at three special types of cards. At noon an old gentlema
 
 > 1 C: "A strict card"
 
-N033 · It is a charge card, so each month he must pay the full bill, there is no minimum-due option, and nothing can be carried over.
+N033 · It is a charge card, so each month he must pay the full bill. There is no minimum-due option, and nothing can be carried over.
 
 > 1 C: "CHARGE CARD: FULL payment on the due date · NO minimum · NO carry-over"
 
@@ -176,7 +176,7 @@ N039 · No. He must pay all thirty thousand.
 
 ## A card without plastic
 
-N040 · Vasanthi shows her father something. In her app there is a virtual card, a card with no plastic. It has a number, a date, and a secret code, but no plastic.
+N040 · Vasanthi shows her father something. In her app there is a virtual card, which exists only on the screen. It has a number, a date, and a secret code, but no plastic.
 
 > 1 C: "VIRTUAL CARD: number, expiry date, CVV, NO plastic"
 
@@ -188,7 +188,7 @@ N042 · If a thief gets the number tomorrow, it is worth nothing.
 
 > 1 C: "Safer: can be blocked at once"
 
-N043 · Can she hold it to the machine in Imran's shop?
+N043 · Can she hold it to the card machine in Imran's shop?
 
 > 1 C: "Virtual card at a shop's machine?" · H: 5 s
 
@@ -198,7 +198,7 @@ N044 · No, that is not what it is for. It is for the internet.
 
 ## A card with a safety net
 
-N045 · At two o'clock, Sanjana walks in, she is nineteen, with no income and no credit history, so no bank will give her a regular card.
+N045 · At two o'clock, Sanjana walks in. She is nineteen, with no income and no credit history, so no bank will give her a regular card.
 
 > 1 C: "Sanjana, 19: no income, no history"
 

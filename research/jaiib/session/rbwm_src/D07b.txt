@@ -15,7 +15,7 @@ But all of it is only for the old tax regime. Please do not forget this for a mo
 The most famous one is section eighty C. In the new Act it is section one hundred and twenty-three. || OLD 80C → NEW SECTION 123
 You can deduct up to one and a half lakh a year, for everything in this section together. || Up to Rs 1.5 LAKH a year, ALL TOGETHER
 What belongs here? The provident fund, life insurance premiums, and the Equity Linked Savings Scheme, that is, tax-saving mutual funds. || PROVIDENT FUND (EPF, PPF) · LIFE INSURANCE · ELSS
-The five-year tax-saving deposit, the Sukanya Samriddhi account for a daughter, and the unit-linked insurance plan. || 5-year tax-saving DEPOSIT · SUKANYA · ULIP
+The five-year tax-saving deposit, the Sukanya Samriddhi account for a daughter, and the unit-linked insurance plan, which combines insurance with investment. || 5-year tax-saving DEPOSIT · SUKANYA · ULIP
 Tuition fees for two children. And the principal of a home loan, the part of the instalment that repays the loan itself. || TUITION fees, 2 children · home loan PRINCIPAL
 What does not belong here? The interest on the home loan, and health insurance. They have sections of their own. || NOT here: home loan INTEREST · HEALTH insurance
 Only individuals and Hindu undivided families can use this section, companies cannot. || For INDIVIDUALS and HUFs
@@ -49,7 +49,7 @@ But only the interest, not the principal. || Interest only, NOT the principal
 A son repays his education loan. This year he pays sixty thousand of principal, and seventy thousand of interest. How much can he deduct? || Principal 60,000 · interest 70,000 → deduction? || 7
 Seventy thousand. || Rs 70,000
 ## Interest from the bank
-And the last ones are for people with a bank account. || Bank interest
+And the last deductions are for the interest that people earn on a bank account. || Bank interest
 Section eighty T-T-A is for the interest on a savings account. You can deduct up to ten thousand rupees. || OLD 80TTA: SAVINGS account interest: Rs 10,000
 Section eighty T-T-B is for senior citizens. They can deduct up to fifty thousand, and for them the interest on fixed deposits counts too. || OLD 80TTB: SENIOR citizens: Rs 50,000, also FIXED and RECURRING deposits
 In the new Act both are in section one hundred and fifty-three. || Both → NEW SECTION 153
@@ -64,7 +64,7 @@ Only if Shalini sells it later, the gain is taxed. And when calculating that gai
 A will can also take care of somebody who cannot take care of himself. A father who worries about a disabled son can create a trust in his will, only for him. || TRUST made by WILL, only for a DEPENDENT relative
 The income of such a trust is taxed at the normal slab rates, and not at the maximum rate, the highest one there is. Past exam papers have tested this exact point. || → taxed at NORMAL SLAB rates, not the maximum rate (asked)
 A will works only after death, and can be changed until then. A trust can also begin during a person's life. || WILL: after death, can be changed · TRUST: can start in life
-Suppose a daughter inherits a house in March, and sells it in October. Which of the two brings capital gains tax? || Inherits in March · sells in October → tax on which? || 6
+Now back to inheriting a house. Suppose a daughter inherits a house in March, and sells it in October. Which of the two brings capital gains tax? || Inherits in March · sells in October → tax on which? || 6
 The sale in October. || Only the SALE
 ## Mulugu, Akeru Commercial Bank
 Now some practice. In Mulugu, Srinidhi of Akeru Commercial Bank goes through a customer's receipts. He is in the old regime. || Case: Akeru Commercial Bank, Mulugu · Srinidhi (old regime)

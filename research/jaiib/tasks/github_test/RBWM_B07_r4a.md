@@ -64,17 +64,17 @@ Both have been asked again and again. Seven days, ten years.
 
 Siddappa's two lakh is a normal deposit. For very large ones, a bank may offer a rate of its own. They are called bulk deposits, and they begin at three crore rupees in one deposit.
 
-And there is a close cousin for people who do not know the exact withdrawal date. They say, I will tell you one banking day before. That is a notice deposit.
+And there is a similar option for people who do not know the exact withdrawal date. They say, I will tell you one banking day before. That is a notice deposit.
 
 A cousin working in Muscat wants to join in. With foreign earnings from there, in an N-R-E, Non-Resident External, deposit, he must keep the money for at least one year.
 
-For his Indian income, like rent from Davanagere, in an N-R-O, Non-Resident Ordinary, deposit, seven days are enough.
+For his Indian income, like rent from Davanagere, he can use an N-R-O, Non-Resident Ordinary, deposit, where seven days is enough.
 
 And if he wants to keep it in dollars, there is the Foreign Currency Non-Resident deposit, F-C-N-R. At least one year, and at most five.
 
 Three deposits. Four days, eight months in N-R-E, nine years at home. Which of them are possible? (pause 9 seconds)
 
-Only the nine years. Four days are too short, and N-R-E needs one year.
+Only the nine years. Four days is too short, and N-R-E needs one year.
 
 What do I get, asks Siddappa? Seven per cent for one year. Has RBI fixed that? No. Each bank does it by itself, by a policy of its board.
 
@@ -110,7 +110,7 @@ One lakh four thousand and forty. The forty rupees are the interest on the inter
 
 In a formula, you take one plus the quarterly rate, raise it to the power of the number of quarters, and then multiply by the deposit amount.
 
-On your calculator you type one point zero two, press multiply once, and then press equals once for each further quarter. At the end you multiply by the deposit.
+On a basic desk calculator, you type one point zero two, press multiply once, and then press equals once for each further quarter. At the end you multiply by the deposit.
 
 The more often it is added, the better for him.
 

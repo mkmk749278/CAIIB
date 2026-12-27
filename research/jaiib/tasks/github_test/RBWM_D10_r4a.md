@@ -86,7 +86,7 @@ No. The account must be in the son's name alone, and the father operates it as g
 
 Now somebody has many shares, and no time to look after them. He wants the bank to do it for him. That is portfolio management. The bank itself may not do it, only a company of its group.
 
-Three small rules are asked. First, the money must be taken for at least one year.
+Three small rules often come up in the exam. First, the money must be taken for at least one year.
 
 Second, it may not be lent out in the call money market, where banks borrow from each other for a day.
 
@@ -108,7 +108,7 @@ In factoring without recourse, the factor bears the loss.
 
 And in limited recourse, the two share it as they have agreed.
 
-A past exam question offered factoring with collateral security. There is no such type.
+A past exam question listed factoring with collateral security as one of the options. There is no such type.
 
 For a bank, factoring counts as a loan. But a loan to whom?
 
@@ -136,15 +136,15 @@ It also collects taxes and pays pensions. RBI appoints it as an agency bank for 
 
 The bank must send its claim for this commission to RBI within sixty days after the end of the quarter.
 
-If it has claimed too much, it pays penal interest, two per cent above the Bank Rate.
+If it has claimed too much, it pays penal interest, two per cent above RBI's Bank Rate.
 
 The third is a pension fund, but only through a subsidiary. For that its net worth must be at least five hundred crore, not a thousand crore as in insurance. It must have made a profit for three years, and its net bad loans may be at most three per cent.
 
-And the fourth is gold. A bank can take it as a deposit. The Gold Monetisation Scheme began in twenty fifteen, to use the gold that lies idle in cupboards, and to import less.
+And the fourth para-banking service is gold deposits. A bank can take gold as a deposit. The Gold Monetisation Scheme began in twenty fifteen, to use the gold that lies idle in cupboards, and to import less.
 
 The medium-term and long-term gold deposits ended in March twenty twenty-five. A bank may still offer the short-term gold deposits of up to three years.
 
-One word is left for all of them. Banks, mutual funds and insurers all stand between savers and borrowers. They are called financial intermediaries.
+Before we practise, there is one umbrella term to remember. Banks, mutual funds, and insurers all stand between savers and borrowers. They are called financial intermediaries.
 
 RBI and SEBI are not intermediaries. They are regulators.
 

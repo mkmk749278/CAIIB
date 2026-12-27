@@ -1,6 +1,6 @@
 # ABM · D06 · Internal Controls and Its Importance
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c2 (23 Dec 2026): past-question gaps filled, mind map added · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D06_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 8 / 8 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c2 (23 Dec 2026): past-question gaps filled, mind map added · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D06_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 8 / 8 / 9, fixed · second listen before recording, 27 Dec 2026, r7: 9 / 9 / 8.5 / 9.5, mended
 - 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: D3.3 internal controls: types, five parts, two people, compulsory leave, limits. Facts with opened sources: `gemini_ABM_SCRIPT_D06_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
@@ -37,7 +37,7 @@ N009 · A thing like this second approval is called an internal control. It is n
 
 > 1 C: "Internal control = a process, done by everybody, every day"
 
-N012 · It wants three things. The work should run well, the books should be right, and nobody should break the law.
+N012 · Internal control aims for three things. The work should run well, the books should be right, and nobody should break the law.
 
 > 1 C: "Aims: operations · reliable reports · compliance"
 
@@ -113,11 +113,11 @@ N039 · Then one morning somebody else sits on his chair. And by eleven o'clock 
 
 > 1 C: "Another person on the chair: the hole appears"
 
-N041 · So RBI says: in sensitive jobs you go on leave for at least ten working days at a stretch, every year. And nobody tells you before.
+N041 · So RBI says: in sensitive jobs you go on leave for at least ten working days at a stretch, every year. And nobody tells you in advance.
 
 > 1 C: "Mandatory leave: ≥ 10 working days · one spell · every year · no prior intimation"
 
-N041a · And who decides which jobs are sensitive? Not the branch manager. The Board has a policy, and from it comes a list. The list is looked at again from time to time.
+N041a · And who decides which jobs are sensitive? Not the branch manager. The Board has a policy, and from it comes a list. The list is reviewed from time to time.
 
 > 1 C: "List of sensitive positions: by a Board-approved policy, reviewed periodically"
 
@@ -133,7 +133,7 @@ N046 · No, twice no. The ten days must be at a stretch, and they must be a surp
 
 > 1 C: "One spell · surprise"
 
-N046a · And one with no options. A cashier went on leave on Monday and came back on the next Friday, with one bank holiday in between. How many working days was he away? The week has five working days.
+N046a · Now one without options. A cashier went on leave on Monday and came back on the next Friday, with one bank holiday in between. How many working days was he away? The week has five working days.
 
 > 1 C: "Leave Monday to Thursday of next week · 5-day week · 1 holiday → working days?" · H: 10 s
 
@@ -215,7 +215,7 @@ N069 · Three kinds of checks, and four things that can beat them. Say them once
 
 > 1 C: "1. Three types? · 2. Four limits?" · H: 14 s
 
-N070 · Preventive, detective, corrective. A tired eye, two who agree, a boss who pushes, and the cost.
+N070 · Preventive, detective, corrective. Human error, the tired eye. Collusion, two who agree. Management override, the boss who pushes. And the cost.
 
 > 1 C: "Preventive · detective · corrective | error · collusion · override · cost"
 

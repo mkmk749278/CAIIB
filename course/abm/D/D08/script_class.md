@@ -1,6 +1,6 @@
 # D08 · "Who Tests the Testers: Compliance Testing, Statutory Audit, Credit Audit, and Good Compliance" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c2 (23 Dec 2026): past-question gaps filled, mind map added · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D08_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8 / 8, fixed; r2: 8 / 8 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c2 (23 Dec 2026): past-question gaps filled, mind map added · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D08_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8 / 8, fixed; r2: 8 / 8 / 9 / 9, fixed · second listen before recording, 27 Dec 2026, r7: 9 / 9 / 9.5 / 9, mended
 - 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: D4.4 to D4.8 compliance testing, statutory audit, credit audit, good compliance. Facts with opened sources: `gemini_ABM_SCRIPT_D08_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
@@ -53,7 +53,7 @@ N015 · And the policy of the compliance department, how often is that looked at
 
 > 1 C: "The compliance policy: reviewed how often?" · H: 6 s
 
-N015a · Every year. And remember from the first class what that quality programme from a moment ago is called: QAIP.
+N015a · Every year. And remember from the first class what that quality programme from a moment ago is called: QAIP, the Quality Assurance and Improvement Programme.
 
 > 1 C: "QAIP: outside review, at least once in 3 years"
 
@@ -61,7 +61,7 @@ N016 · So keep the two apart. The compliance policy is reviewed every year, and
 
 > 1 C: "Policy: every year · outside review: at least once in 3 years"
 
-N017 · And if compliance finds something ugly, and the big bosses do not want to hear it? Then it may go straight to the Board, past all of them.
+N017 · And if compliance finds a serious breach, and the big bosses do not want to hear it? Then it may go straight to the Board, past all of them.
 
 > 1 C: "Right of direct access to the Board / ACB, bypassing normal reporting lines"
 
@@ -111,7 +111,7 @@ N029 · When the work is done, the auditors write a second, much longer report, 
 
 > 1 C: "LFAR = Long Form Audit Report · to RBI within 60 days of receiving it"
 
-N030 · And if the auditors themselves have been careless, the bank must report that too, within two months after the audit.
+N030 · And if the auditors themselves have a serious lapse, the bank must report that too, within two months after the audit ends.
 
 > 1 C: "Serious lapse of the auditor: report to RBI within 2 months of completing the audit"
 
@@ -171,7 +171,7 @@ N050 · He asks three things. Did we follow our own loan policy? Did we follow t
 
 > 1 C: "Policy? · Sanction terms? · Early warning signals?"
 
-N050a · When does he come? For a new or a renewed loan, three to six months after the sanction. He reads all the big ones. From the small ones he pulls a few without looking, say five to ten out of a hundred.
+N050a · When does he come? For a new or a renewed loan, three to six months after the sanction. He reads all the big ones. From the small ones he picks a random sample, say five to ten out of a hundred.
 
 > 1 C: "New / renewed loans: within 3–6 months of sanction · all above the cut-off · random 5–10 % of the rest"
 
@@ -285,7 +285,7 @@ N072 · Now the four testers, without looking. Who are they? And one number: how
 
 > 1 C: "1. Four testers? · 2. Outside review of compliance: how often?" · H: 14 s
 
-N074 · Compliance testing, the statutory auditor, credit audit, and the legal audit of the deeds. And Zubin, the internal auditor, stands behind them all. The stranger comes at least once in three years.
+N074 · Compliance testing, the statutory auditor, credit audit, and the legal audit of the deeds. And the internal auditor Zubin stands behind them all. The reviewer from outside, our stranger, comes at least once in three years.
 
 > 1 C: "Compliance testing · statutory audit · credit audit · legal audit of title deeds · 3 years"
 

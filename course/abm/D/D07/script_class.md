@@ -1,6 +1,6 @@
 # D07 · "Ten Deals, Nine Unchecked Months: Compliance Risk, Inherent Risk, and Control Risk" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c2 (23 Dec 2026): past-question gaps filled, mind map added · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D07_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 8 / 7.5 / 8.5, fixed; r2: 9 / 9 / 9 / 9
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c2 (23 Dec 2026): past-question gaps filled, mind map added · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D07_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 8 / 7.5 / 8.5, fixed; r2: 9 / 9 / 9 / 9 · second listen before recording, 27 Dec 2026, r7: 8.5 / 8.5 / 9.5 / 9, mended
 - 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: D4.1 compliance issues, D4.2 compliance risk, D4.3 inherent risk, control risk and scoring. Facts with opened sources: `gemini_ABM_SCRIPT_D07_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
@@ -53,7 +53,7 @@ N015 · Now you have RBI's definition of compliance risk, almost word by word. S
 
 > 1 C: "Compliance risk = risk of legal or regulatory sanctions, material financial loss, or loss to reputation, from not complying"
 
-N016 · The rules are not only the laws and RBI's circulars. An association that sets rules for its own members counts too. In forex, that is FEDAI.
+N016 · The rules are not only the laws and RBI's circulars. An association that sets rules for its own members counts too. In forex, that is FEDAI, the Foreign Exchange Dealers' Association of India.
 
 > 1 C: "Laws, regulations, rules, codes of conduct, and standards of self-regulatory organisations"
 
@@ -115,11 +115,11 @@ N027s · How does a bank see it coming? In two ways. It puts all the money that 
 
 > 1 C: "Liquidity risk · flow approach: cash in and out by time bands · stock approach: ratios · stress test + contingency funding plan"
 
-N027e · And one risk comes through the cable. RBI wants every bank to have a cyber security policy of its own, not hidden inside the IT policy. The Board approves it.
+N027e · And one risk comes through the bank's computer network. RBI wants every bank to have a cyber security policy of its own, not hidden inside the IT policy. The Board approves it.
 
 > 1 C: "Cyber security policy: Board-approved, separate from the IT policy (RBI, 2 June 2016)"
 
-N027f · Somebody watches the network day and night, in the Security Operations Centre. And there is a plan for the bad day. It has four steps: find the attack, answer it, get back to work, and keep it from spreading.
+N027f · Somebody watches the network day and night, in the Security Operations Centre. And there is a plan for the bad day. It has four steps: detect the attack, respond to it, recover, and keep it from spreading.
 
 > 1 C: "SOC: 24 × 7 watch · Cyber Crisis Management Plan: detection · response · recovery · containment"
 
@@ -175,7 +175,7 @@ N050 · Only if both are low is the risk low, that is box G. And beside the box 
 
 > 1 C: "G: Low Risk · Very High (B or F) + increasing trend → immediate audit attention"
 
-N050a · Now fill the boxes that are left. In the middle of the square sits box E, and it is high. Beside it on the left, D, is medium. Box F on the right is very high. And H, a village lane with middling brakes, is medium.
+N050a · Now fill the boxes that are left. In the middle of the square sits box E, and it is high. Beside it on the left, D, is medium. Box F on the right is very high. And H, a village lane with medium brakes, is medium.
 
 > 1 C: "A High · B Very high · C Extremely high / D Medium · E High · F Very high / G Low · H Medium · I High"
 
@@ -201,7 +201,7 @@ N060 · Four times three is twelve. Twelve times zero point four is four point e
 
 > 1 C: "4 × 3 = 12 · 12 × 0.40 = 4.8"
 
-N063 · Now you. Threat three, vulnerability five, and the control risk is again zero point four. What is the residual risk?
+N063 · Now you try one. Threat three, vulnerability five, and the control risk is again zero point four. What is the residual risk?
 
 > 1 C: "Threat 3 · vulnerability 5 · control risk 0.40 · Residual risk?" · H: 14 s
 
@@ -241,7 +241,7 @@ N073b · And if something looks wrong, the amount does not matter at all. That i
 
 > 1 C: "STR: any amount · do not tip off the customer"
 
-N073c · How fast must it go? Promptly, once the bank is satisfied that the thing is suspicious. Older books say within seven working days. That limit was taken out in October twenty twenty-three, so do not wait for a seventh day.
+N073c · How fast must it go? Promptly, once the bank is satisfied that the transaction is suspicious. Older books say within seven working days. That limit was taken out in October twenty twenty-three, so do not wait for a seventh day.
 
 > 1 C: "STR: promptly, once satisfied that it is suspicious · Old rule (till Oct 2023): within 7 working days"
 

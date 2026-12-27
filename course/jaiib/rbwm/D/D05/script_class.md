@@ -44,7 +44,7 @@ N008 · Vanajakshi looks into her folder. The contract says, discretionary. So h
 
 > 1 C: "Hers: discretionary → he may"
 
-N009 · Now a case from the paper. The contract is non-discretionary. The customer is on a ship for two weeks, and nobody can reach her. Prices are crashing. What must the manager do?
+N009 · Now here is a case from a past exam. The contract is non-discretionary. The customer is on a ship for two weeks, and nobody can reach her. Prices are crashing. What must the manager do?
 
 > 1 C: "Non-discretionary · client unreachable for 2 weeks · prices crash → manager?" · H: 9 s
 
@@ -112,7 +112,7 @@ N024 · In a discretionary contract, he may invest only in listed securities, th
 
 > 1 C: "DISCRETIONARY: only LISTED or traded securities"
 
-N025 · In the other two contracts, up to a quarter of the money may go into unlisted ones.
+N025 · In the other two contracts, up to a quarter, or twenty-five per cent, of the money may go into unlisted ones.
 
 > 1 C: "Non-discretionary, advisory: up to 25 % UNLISTED"
 
@@ -208,7 +208,7 @@ N047 · Some clients go further, and want only companies that are good for natur
 
 > 1 C: "ESG = Environmental · Social · Governance: portfolio by social values"
 
-N048 · Is portfolio management always better? No, the fees are higher, the money sits in fewer shares, and because the shares are in her own name, she pays tax on the profit of every sale.
+N048 · So compared to a mutual fund, is portfolio management always better? No, the fees are higher, the money sits in fewer shares, and because the shares are in her own name, she pays tax on the profit of every sale.
 
 > 1 C: "BAD sides: high entry · higher FEES · concentrated · tax at each sale · paperwork"
 
@@ -230,7 +230,7 @@ N052 · An E-S-G portfolio, built on social values.
 
 ## And the bank?
 
-N053 · May Bhadra Bank offer this service itself? Only through a company of its group, and with the prior approval of RBI.
+N053 · Now, what about our own bank? May Bhadra Bank offer this service itself? Only through a company of its group, and with the prior approval of RBI.
 
 > 1 C: "BANK: only through a GROUP company, with RBI's prior approval"
 
@@ -238,7 +238,7 @@ N054 · And even through a bank's group company, nobody may promise a fixed retu
 
 > 1 C: "No guaranteed return"
 
-N055 · And one last SEBI rule. For very large investors, the ones with ten crore rupees or more, many of these limits are relaxed. SEBI trusts them to look after themselves.
+N055 · And one last SEBI rule on these client limits. For very large investors, the ones with ten crore rupees or more, many of SEBI's usual limits are relaxed. SEBI trusts them to look after themselves.
 
 > 1 C: "LARGE VALUE accredited investor: from Rs 10 CRORE, fewer limits"
 

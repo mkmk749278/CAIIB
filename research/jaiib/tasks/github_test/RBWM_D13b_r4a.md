@@ -54,7 +54,7 @@ So here is the rule. Divide the yearly rate by the number of times in a year, an
 
 Half-yearly means two times a year, quarterly means four times, and monthly means twelve.
 
-Quarterly means every three months. A past exam question offered every six months, and that was wrong.
+Quarterly means every three months. A past exam question gave every six months as an option, and that was wrong.
 
 A deposit runs for three years at eight per cent, with quarterly compounding. What rate do you use each time, and how many times? (pause 9 seconds)
 
@@ -72,7 +72,7 @@ So how can we compare two deposits fairly? We need the true yearly rate. It is c
 
 For Shalini's quarterly deposit it is eight point two four per cent, although the receipt says eight.
 
-How do we find it? One point zero two, times one point zero two, and again, until it stands there four times. Then subtract one. What is left, we read as a per cent.
+How do we find it? Multiply one point zero two by itself so it appears four times. Then subtract one. What is left, we read as a per cent.
 
 Now you, with the calculator. Twelve per cent a year, compounded quarterly. So each quarter it is three per cent. Write one point zero three four times, multiply, and subtract one. Pause the video if you need more time. What is the effective annual rate? (pause 26 seconds)
 
@@ -114,7 +114,7 @@ How much is that all together? (pause 8 seconds)
 
 Thirty-three thousand one hundred.
 
-The formula gives the same result. It has three steps. Take one plus the rate, and multiply it once for each year. Subtract one. And divide what is left by the rate.
+The formula gives the same result. First, find the factor in three steps: take one plus the rate and multiply it once for each year, subtract one, and divide what is left by the rate. Then multiply by the yearly payment.
 
 Here that is one point three three one, minus one, divided by zero point one. The result is three point three one. Multiply it by ten thousand.
 
@@ -152,7 +152,7 @@ The present value of the income, minus the cost, is called the net present value
 
 If the net present value is above zero, the business should buy the machine. If it is below zero, it should not.
 
-His press costs one lakh rupees. After two years it brings in one lakh thirty thousand, one time. The rate is ten per cent.
+His press costs one lakh rupees. After two years it brings in one lakh thirty thousand, in one lump sum. The rate is ten per cent.
 
 For two years at ten per cent, the factor is one point one times one point one, which is one point two one. Divide one lakh thirty thousand by it. What is it worth today, and should he buy the press? (pause 16 seconds)
 

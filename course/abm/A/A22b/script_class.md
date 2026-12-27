@@ -1,6 +1,6 @@
 # A22b · "Table by Table to the Best Mix: The Simplex Method" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A22b_r1.md`), corrected by Claude; every sum checked · blind listening r1: 7.5 / 9 / 9.5 / 8.5, fixed; r2: 8.5 / 9 / 9 / 9 · second listen before recording, 27 Dec 2026, r9: 7.5 / 9 / 9.5 / 9, mended, heard again
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A22b_r1.md`), corrected by Claude; every sum checked · blind listening r1: 7.5 / 9 / 9.5 / 8.5, fixed; r2: 8.5 / 9 / 9 / 9 · second listen before recording, 27 Dec 2026, r9: 7.5 / 9 / 9.5 / 9, mended, heard again · 27 Dec 2026, r10: 7 / 9 / 9 / 8, mended, heard again
 - Syllabus: A8.2. Facts with opened sources: `gemini_ABM_SCRIPT_A22b_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Nagavali Bank, Srikakulam: Srinivas, Kavitha, Ramesh.
@@ -171,7 +171,7 @@ N039 · Build the new Y row by dividing every entry of row S two by one point fi
 
 > 1 B: "New y-row: [0, 1, -1/3, 2/3 | 40]."
 
-N040 · Now update row X: subtract zero point five times the new Y row from old row X. The right hand side: fifty minus half of forty, thirty. Under S one: zero point five plus half of one third, which is two thirds. Under S two: zero minus half of two thirds, which is minus one third.
+N040 · Now update row X: subtract zero point five times the new Y row from old row X. The right hand side: fifty minus half of forty, thirty. Under S one, the new Y row has minus one third, and subtracting a minus means adding. So zero point five plus half of one third, which is two thirds. Under S two: zero minus half of two thirds, which is minus one third.
 
 > 1 B: "New x-row RHS: 50 - (0.5 × 40) = 50 - 20 = 30. Full new x-row: [1, 0, 2/3, -1/3 | 30]."
 
@@ -207,7 +207,7 @@ N048 · Check it on your calculator: twenty times one hundred credit hours is tw
 
 > 1 G: "Green tick on 3,100 duality match."
 
-N048a · This cross-check has a name, duality. Every problem has a partner problem. If the first one looks for the most profit, the partner looks for the least cost. Our hour limits become the partner's shadow-price variables, and our loan variables become its limits. And both give the same final figure.
+N048a · This cross-check has a name, duality. Every problem has a partner problem. If the first one looks for the most profit, the partner looks for the least cost. Each of our hour limits gets a shadow-price variable in the partner problem, and our profit figures become its limits. And both give the same final figure.
 
 
 > 1 C: "Duality: max profit ↔ min cost · limits ↔ variables · same final value"
@@ -216,7 +216,7 @@ N049 · Now your turn to practice the two remaining table skills: first, computi
 
 > 1 C: "Learner Drill 2 (New Row Elimination)."
 
-N050 · Jot down these two rows carefully as I read them. Our new pivot row for X one reads one and zero point five. Then zero point two five, and zero. Its right hand side is twenty. The old row S two reads three and five. Then zero, and one. Its right hand side is ninety. Compute the new S two row, and pause the video if you want a little extra time.
+N050 · Jot down these two rows carefully as I read them. The columns are X one and X two, then S one and S two, then the right hand side. Our new pivot row for X one reads one and zero point five. Then zero point two five and zero. And at the end twenty. The old row S two reads three and five. Then zero and one. And at the end ninety. Compute the new S two row, and pause the video if you want a little extra time.
 
 > 1 B: "Old s2: [3, 5, 0, 1 | 90] minus 3 × New pivot [1, 0.5, 0.25, 0 | 20]" · H: 25 s
 
@@ -228,15 +228,15 @@ N052 · Now subtract from old row S two: three minus three is zero; five minus o
 
 > 1 B: "New s2 row: [0, 3.5, -0.75, 1 | 30]."
 
-N053 · Now try reading a finished final table. Basic variable X one equals twenty five earning forty thousand each, and X two equals fifteen earning thirty thousand each. The bottom Z minus C row shows zero under X one and X two — plus fifteen under S one and plus eight under S two. Is this table optimal, what is total profit Z, and what is one extra hour of resource one worth?
+N053 · Now try reading a finished final table, and pause the video if you need a moment. Basic variable X one equals twenty five earning forty thousand each, and X two equals fifteen earning thirty thousand each. The bottom Z minus C row shows zero under X one and X two, plus fifteen under S one, and plus eight under S two. Is this table optimal, what is total profit Z, and what is one extra hour of resource one worth?
 
-> 1 C: "Learner Drill 3 (Read Final Table): x1 = 25 (c=40), x2 = 15 (c=30), z_j - c_j = [0, 0, +15, +8]" · H: 20 s
+> 1 C: "Learner Drill 3 (Read Final Table): x1 = 25 (c=40), x2 = 15 (c=30), z_j - c_j = [0, 0, +15, +8]" · H: 30 s
 
 N054 · Let us check. First, every Z minus C entry is zero or positive so the table is optimal. Second, press forty times twenty five to get one thousand and thirty times fifteen to get four hundred fifty; add them to get one thousand four hundred fifty — in thousand rupees, that is fourteen point five lakh rupees. Third, the shadow price under S one is fifteen — so one extra hour of resource one is worth fifteen thousand rupees.
 
 > 1 B: "Solution: Optimal (all >= 0) | Z = 1,000 + 450 = 1,450 (₹14.50 lakh) | Shadow price s1 = ₹12k."
 
-N054a · A finished table can also carry a message. The papers ask for three such messages.
+N054a · A finished table can also carry a special message. Past exams test three of them.
 
 
 > 1 C: "Three messages in the final table"
@@ -306,7 +306,7 @@ N066 · Twelve lakh after one step, and the table can still improve.
 
 N067 · Question five, the final step: suppose a later table reaches Z minus C equal to zero under X one, zero under X two, plus twelve under S one, and plus four under S two. Is this table optimal, and what do plus twelve and plus four tell Srinivas about hiring extra staff hours?
 
-> 1 C: "Case Q5: z_j - c_j = [0, 0, +12, +4] -> Optimal? What do +12 and +4 mean?" · H: 12 s
+> 1 C: "Case Q5: z_j - c_j = [0, 0, +12, +4] -> Optimal? What do +12 and +4 mean?" · H: 16 s
 
 N068 · Every Z minus C value is zero or positive, so the table is optimal. Plus twelve under S one means one extra field inspection hour adds twelve thousand rupees; plus four under S two means one extra appraisal hour adds four thousand. So if Srinivas can add hours at only one desk, he adds them at inspection.
 

@@ -1,6 +1,6 @@
 # Lesson D04 — What a Bank Must Disclose, Accounting Standards and Listing Rules
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c2 (23 Dec 2026): past-question gaps filled, mind map added · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D04_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 9 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c2 (23 Dec 2026): past-question gaps filled, mind map added · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D04_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 9 / 9 / 9, fixed · second listen before recording, 27 Dec 2026, r8: 8 / 7.5 / 9.5 / 8.5, mended, heard again
 - 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: D2.3 disclosures, D2.4 accounting standards in banks. Facts with opened sources: `gemini_ABM_SCRIPT_D04_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
@@ -119,7 +119,7 @@ N033 · Only one question remains: how old is old? For Nostro, a debit is old af
 
 > 1 C: "Nostro: debit > 2 years → 100 % · credit > 3 years → Blocked Account"
 
-N034 · Between branches, a debit is old already after six months. And a credit after five years.
+N034 · Between branches, a debit becomes old after just six months. And a credit after five years.
 
 > 1 C: "Inter-branch: net debit > 6 months → 100 % · credit > 5 years → Blocked Account"
 
@@ -165,13 +165,13 @@ N046 · Fifty crore rupees. If you got forty, you stopped at the Act.
 
 > 1 C: "200 × 25 % = ₹50 crore (not 40)"
 
-N046s · Can the bank later use this reserve, for example for a big loss? RBI wants to be asked first. And Section seventeen says the bank must report it to RBI within twenty-one days.
+N046s · Can the bank later use this reserve, for example for a big loss? RBI must approve it first. And Section seventeen says the bank must report any such use to RBI within twenty-one days.
 
 > 1 C: "Taking money out of the Statutory Reserve: RBI's approval first · report within 21 days, s. 17(2)"
 
 ## When the usual rule does not fit a bank
 
-N047 · Now the auditor's own list. All companies in India follow the Accounting Standards. But a bank is a special animal, so for some of them RBI has said how a bank should read them. You need only a few.
+N047 · Now the auditor's own list. All companies in India follow the Accounting Standards. But a bank works differently from other companies, so for some of the standards RBI has said how a bank must apply them. You need only a few.
 
 > 1 C: "Accounting Standards, as RBI reads them for banks"
 
@@ -219,7 +219,7 @@ N064 · And the last one. Accounting Standard twenty-eight is about things that 
 
 > 1 C: "AS 28, impairment: mainly fixed assets · not loans and investments"
 
-N064a · Two more numbers from past papers, only to recognise them. Fifteen is about what the bank owes its own people, pension and gratuity. Twenty-two is about taxes on income.
+N064a · Two more numbers from past papers, only to recognise them. Accounting Standard fifteen is about what the bank owes its own people, pension and gratuity. Accounting Standard twenty-two is about taxes on income.
 
 > 1 C: "AS 15 Employee Benefits · AS 22 Accounting for Taxes on Income"
 
@@ -237,9 +237,9 @@ N068a · Not for every meeting. Exams like to give a list and ask which one does
 
 > 1 C: "Tell the exchange before: results · dividend · bonus · buyback · delisting · fund raising (+ changing rights of a security, or its interest / redemption date)"
 
-N068b · And if the Board only wants to move the registered office? Which side of the list?
+N068b · And if the Board only wants to move the registered office? Is that on the list, or not?
 
-> 1 C: "Moving the registered office → tell before?" · H: 4 s
+> 1 C: "Moving the registered office → tell before?" · H: 6 s
 
 N068c · Not on it. For that you need no letter two days before.
 
@@ -269,7 +269,7 @@ N072 · No. Tuesday and Thursday do not count, so only Wednesday is left. The le
 
 > 1 C: "Only Wednesday counts → 1 day. Send it by Monday"
 
-N070a · How late may the results come at all? Forty-five days after a quarter. For the full year, sixty days, because the auditors must sign first.
+N070a · And what is the last date for the results? Forty-five days after a quarter. For the full year, sixty days, because the auditors must sign first.
 
 > 1 C: "Results: quarter 45 days · year 60 days (audited)"
 

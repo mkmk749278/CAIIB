@@ -94,7 +94,7 @@ A man takes a loan to repair his roof, and he pays two lakh ten thousand of inte
 
 Thirty thousand.
 
-In the past there were two extra deductions for people who bought their first house. New loans do not get them any more, but the paper still asks about them.
+In the past there were two extra deductions for people who bought their first house. New loans do not get them any more, but the exam still asks about them.
 
 The first was section eighty double E, now section one hundred and thirty. It gave an extra fifty thousand rupees of interest.
 
@@ -128,7 +128,7 @@ One lakh fourteen thousand. So two lakh sixty-six thousand remain.
 
 Now we subtract the interest, and say it is four lakh. That is more than what remains. So on paper there is a loss of one lakh thirty-four thousand.
 
-You can set off this loss against your other income, like your salary, by up to two lakh a year, and carry the rest forward for eight years.
+You can set off this loss against your other income, like your salary, by up to two lakh a year, and carry any leftover loss forward to reduce tax in future years, for up to eight years.
 
 Even if the owner is a non-resident who rents out a flat in India, these same deductions apply.
 
@@ -178,7 +178,7 @@ An owner of the house.
 
 In Canada it is midnight now. Before we finish, let us check three things from memory. One. If a house is not complete within five years, what does the limit of two lakh become? (pause 6 seconds)
 
-Thirty thousand. Two. When a house is rented out, how many per cent can be deducted for repairs without receipts? (pause 5 seconds)
+Thirty thousand. Two. When a house is rented out, what percentage can be deducted for repairs without receipts? (pause 5 seconds)
 
 Thirty per cent. And the last one. For section eighty double E, what was the highest loan, and the highest price of the house? (pause 8 seconds)
 

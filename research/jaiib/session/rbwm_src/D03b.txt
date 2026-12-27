@@ -72,9 +72,9 @@ No. The bank is only an agent, and nobody guarantees the fund. || No
 Shalini's mother, Vanajakshi, has listened so far. Now she asks, and what about property? I would like to own a piece of an office tower. That is possible too. || A piece of an office tower?
 There is the real estate investment trust, R-E-I-T, called a reet. It owns buildings, rents them out, and shares the rent with its investors. || REAL ESTATE INVESTMENT TRUST (REIT): owns, lets, shares the RENT
 Do not mix it up with a real estate fund. The trust owns the buildings itself, and shares the rent. The fund usually only buys shares of property companies. || REIT: owns buildings, pays out rent · REAL ESTATE FUND: buys shares of property companies
-Even small investors can join, with little money. || For SMALL investors, too (asked)
+Unlike buying a whole building, even small investors can join with a modest amount. || For SMALL investors, too (asked)
 It is regulated by SEBI, not by RBI. || Regulator: SEBI
-Such a trust needs at least two hundred investors, and it must collect at least fifty crore rupees. And at least eighty per cent of its money must be in finished buildings that earn rent. || At least 200 investors · Rs 50 CRORE · 80 % in completed, rent-earning property
+To qualify, such a trust needs at least two hundred investors, and it must collect at least fifty crore rupees. Also, at least eighty per cent of its money must be in finished buildings that earn rent. || At least 200 investors · Rs 50 CRORE · 80 % in completed, rent-earning property
 Who regulates such a trust, RBI or SEBI? || REIT: RBI or SEBI? || 5
 SEBI. || SEBI
 ## Mandasa, Mahendratanaya Commercial Bank
@@ -103,6 +103,6 @@ The notes are in the envelope. Before we finish, let us check three things from 
 Assets minus what the fund owes, divided by the number of units. Two. For whom is a systematic withdrawal plan useful? || Memory 2: withdrawal plan: for? || 6
 For somebody who needs a regular income, like a retired person. And the last one. Which charge has been abolished, the entry load or the exit load? || Memory 3: abolished: entry or exit load? || 5
 The entry load. || Entry load
-Shalini has filled in the form, for the fifth of each month. Then she takes back one ten-rupee note, for a balloon. || M: centre "D03b: mutual funds" · "One pot, spread risk, no guarantee" · "NAV = (assets − debts) ÷ units" · "Open: any day · close-ended: exchange · interval" · "Equity, debt, hybrid, money market, sector, index, ELSS 3 years" · "SIP in, SWP out" · "REIT: SEBI, rent"
+Shalini has filled in her S-I-P form, for the fifth of each month. Then she takes back one ten-rupee note, for a balloon. || M: centre "D03b: mutual funds" · "One pot, spread risk, no guarantee" · "NAV = (assets − debts) ÷ units" · "Open: any day · close-ended: exchange · interval" · "Equity, debt, hybrid, money market, sector, index, ELSS 3 years" · "SIP in, SWP out" · "REIT: SEBI, rent"
 If your money grows by eight per cent a year, asks Mr Hegde, in how many years will it double? You can do that in your head. || Homework: 8 % a year: doubled in how many years?
 The balloon is red, and it is tied to the chair where Shalini sat. || Next: old age, wills, and three small rules

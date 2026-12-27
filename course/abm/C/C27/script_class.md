@@ -1,6 +1,6 @@
 # C27 · "Which Door, Which Clock: Recovery Options, Restructuring, and RBI's Stressed Assets Framework" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r5, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C27_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 9 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r5, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C27_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 9 / 9 / 9, fixed · second listen before recording, 27 Dec 2026, r6: 8.5 / 8 / 9.5 / 9, mended
 - Syllabus: C8.3–C8.4 stressed assets: legal forums, compromise, technical write-off, resolution framework. Facts with opened sources: `gemini_ABM_SCRIPT_C27_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Manjra Commercial Bank, Kaij: Anagha, Vinayak; Dhondiba; Wagh Steels.
@@ -140,7 +140,7 @@ N021d · Nobody told him, and those days are gone. So we must use the ordinary w
 N021e · It has a price. If a loan is standard and you restructure it, on that day it becomes sub-standard. If it is already bad, as his is, it stays in the same class.
 > 1 C: "Restructured: standard → sub-standard at once · NPA → stays in its class"
 
-N021l · The same thought helps a small customer. A man loses his job and cannot pay his instalments. Should the officer wait for the default, send a recovery agent, or talk to him now?
+N021l · Talking early helps a retail customer too. A man loses his job and cannot pay his instalments. Should the officer wait for the default, send a recovery agent, or talk to him now?
 
 > 1 C: "Job lost · wait, recovery agent, or talk now?" · H: 5 s
 
@@ -148,7 +148,7 @@ N021m · Talk now. Offer him some months without instalments, or smaller ones, b
 
 > 1 C: "Act before the default: deferment or smaller instalments"
 
-N021r · Some customers also have an insurance for the loan. If they die, or lose the job, it pays the instalments. It is called loan payment protection. The bank may offer it, but never force it.
+N021r · Some retail borrowers also take an insurance cover for their loan. If they die, or lose the job, it pays the instalments. It is called loan payment protection. The bank may offer it, but never force it.
 
 > 1 C: "Loan payment protection insurance: pays instalments on death, disability or job loss · optional, never forced"
 
@@ -174,7 +174,7 @@ N021k · Neither. Fraud and wilful default are shut out. There is one door: if t
 
 > 1 C: "Fraud, wilful default: no restructuring · exception: complete change of owners" [paras 84–85]
 
-N021h · Before we move to big corporate loans, remember that small firms have their own restructuring scheme, issued on seventeenth March twenty sixteen. In it, a committee looks at each sick firm with loans up to twenty-five crore, and decides: correct it, restructure it, or recover the money.
+N021h · Before we move to big corporate loans, remember that small firms, the MSMEs, have their own restructuring scheme. It was issued on seventeenth March twenty sixteen. In it, a committee looks at each sick firm with loans up to twenty-five crore. It can correct the account, restructure it, or recover the money.
 > 1 C: "MSME revival framework (17 March 2016): loans up to ₹25 crore · committee · rectification, restructuring, recovery"
 
 ## The big borrower and the calendar
@@ -183,7 +183,7 @@ N022 · The third file is Purandar Alloys. When many banks have lent to one comp
 
 > 1 C: "Resolution of Stressed Assets Directions, 2025 · from the framework of 7 June 2019"
 
-N022a · Old names still sit in the options: CDR, SDR, S four A, and the five by twenty-five scheme. Those were earlier schemes for big loans. The rules of June twenty nineteen work in their place, so do not choose them as today's rule.
+N022a · Old names for big corporate loans still sit in exam options as traps: CDR, SDR, S four A, and the five by twenty-five scheme. Those were earlier schemes. The rules of June twenty nineteen work in their place, so do not choose them as today's rule.
 
 
 > 1 N: "CDR · SDR · S4A · 5/25 ✗ old schemes" · 2 C: "Today: Resolution of Stressed Assets"
@@ -251,13 +251,13 @@ N037 · After the second, forty-five more, so one hundred ninety-five crore rupe
 
 > 1 C: "300 × 15 % = 45 · 150 + 45 = ₹195 crore · 10 June 2027"
 
-N040 · If the lenders go to the insolvency court, they can take back half of this extra provision on the day they file. They take back the other half when the case is admitted.
+N040 · If the lenders go to the insolvency court, the NCLT, they can take back half of this extra provision on the day they file. They take back the other half when the case is admitted.
 
 > 1 C: "Insolvency: half of the extra provision reversed on filing, half on admission"
 
 ## Practice case: Manjra Commercial Bank, Kaij
 
-N042 · Now we go to Kaij, to Manjra Commercial Bank. Anagha is the branch manager, and Vinayak is the credit officer. One file is Dhondiba, a trader, who owes eighteen lakh rupees without security.
+N042 · Now let us test all these doors and clocks in a practice case. We go to Kaij, to Manjra Commercial Bank. Anagha is the branch manager, and Vinayak is the credit officer. One file is Dhondiba, a trader, who owes eighteen lakh rupees without security.
 
 > 1 C: "Manjra Commercial Bank, Kaij · Dhondiba: ₹18 lakh, no security"
 
@@ -283,7 +283,7 @@ N047 · Restructuring. In a compromise, the money must come within three months.
 
 N048 · Question three: on Wagh Steels, the fifth bank says no. Must it still follow the plan?
 
-> 1 C: "Q3: Fifth bank says no · Bound?" · H: 10 s
+> 1 C: "Q3: Fifth bank says no · Bound?" · H: 12 s
 
 N049 · Yes. Eighty per cent of the money and four banks out of five are both enough. But it must get at least the liquidation value.
 

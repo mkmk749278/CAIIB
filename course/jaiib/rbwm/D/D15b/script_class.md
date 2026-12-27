@@ -108,7 +108,7 @@ N023 · If there is no scrap value, the book value reaches zero at the end.
 
 ## The slide
 
-N024 · The second is the written down value method. Here the percentage is the same every year, but it is taken from the value that is left.
+N024 · The second is the written down value method. Here we do not subtract scrap value first; the percentage stays the same every year, taken from the value that is left.
 
 > 1 C: "2. WRITTEN DOWN VALUE (WDV): same PERCENTAGE of what is LEFT (asked 28 times)"
 
@@ -116,7 +116,7 @@ N025 · So the depreciation is high at first, and then it becomes smaller every 
 
 > 1 C: "Amount falls every year · book value falls"
 
-N026 · A building is worth forty lakh, and the rate is twenty per cent. In the first year it loses eight lakh, and thirty-two lakh are left.
+N026 · A building is worth forty lakh, and the rate is twenty per cent. In the first year it loses eight lakh, and thirty-two lakh is left.
 
 > 1 C: "40 lakh · 20 % · year 1: − 8 → 32"
 
@@ -136,7 +136,7 @@ N030 · There is a quicker way on the calculator: if twenty per cent goes each y
 
 > 1 C: "QUICK: × 0.8 for each year: 40 × 0.8 × 0.8 × 0.8 = 20.48"
 
-N031 · Now you. One lakh rupees, a rate of ten per cent, and three years. What is the written down value?
+N031 · Now you try that shortcut: one lakh rupees, a rate of ten per cent, and three years. What is the written down value?
 
 > 1 C: "1,00,000 × 0.9 × 0.9 × 0.9 = ?" · H: 11 s
 
@@ -314,7 +314,7 @@ N073 · One lakh twenty thousand.
 
 > 1 C: "Rs 1,20,000"
 
-N074 · And Mr Colaco, the manager, says, he can pay for the monthly oil of the machine from the sinking fund. Is that right?
+N074 · Finally, the branch manager, Mr Colaco, says the owner can pay for the monthly oil of the machine from the sinking fund. Is that right?
 
 > 1 C: "Q4. Monthly running cost from the sinking fund?" · H: 6 s
 

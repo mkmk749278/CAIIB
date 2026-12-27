@@ -44,7 +44,7 @@ Two of these parts are mixed up most often, intelligence and research. || Intell
 Marketing intelligence runs all the time, like our ears. || INTELLIGENCE: always, everyday, no fixed question
 Marketing research has a question, a beginning, and an end. || RESEARCH: one QUESTION, start and end, questionnaire
 For example, how have the buying habits of people changed? The paper has asked this, and the answer is marketing research. || Changes in CONSUMPTION patterns → marketing RESEARCH (asked)
-Some specialist market research agencies do only this kind of work. O-R-G, MARG and I-M-R-B are the names that past exams have asked for. || Research agencies: ORG · MARG · IMRB
+Some specialist market research agencies do only this kind of work. O-R-G, MARG and I-M-R-B are the names that past exams have asked about. || Research agencies: ORG · MARG · IMRB
 The Central Statistical Office is not one of them. It is an office of the government. || NOT one: CSO (government)
 So marketing research is not the whole system. It is only one of its four parts. || Research = ONE PART of MKIS
 A bank asks four hundred students why they do not use its app. Is that marketing intelligence, or marketing research? || 400 students asked: why not our app? → which? || 6
@@ -63,9 +63,9 @@ In control, it shows what is not normal, for example a branch that is falling be
 And it helps with each of the seven Ps. Which product is missing? What price do others charge? Did the advertisement bring customers? || Product gaps · rivals' price · footfall · did the campaign pay?
 A poster for car loans hung in twelve towns, and in four of them nobody came. Which of the seven Ps does this concern? || Poster in 12 towns, nobody came in 4 → which P? || 6
 Promotion. || Promotion
-The paper sees it as one of three systems that support decisions in a bank. The other two are the management information system and the computer information system. || Decision support: MIS · MARKETING information system · COMPUTER information system
+In the exam, a marketing information system is treated as one of three systems that support decisions in a bank, along with the management information system and the computer information system. || Decision support: MIS · MARKETING information system · COMPUTER information system
 ## Good or useless
-When is such information good? It must be timely, accurate, relevant, complete, and easy to read. || TIMELY · ACCURATE · RELEVANT · COMPLETE · easy to READ
+Now, for any of these systems to help managers, when is the information actually good? It must be timely, accurate, relevant, complete, and easy to read. || TIMELY · ACCURATE · RELEVANT · COMPLETE · easy to READ
 The system also has disadvantages. It costs a lot to set up. || Cost of setting up
 And if wrong data goes in, wrong answers come out. Garbage in, garbage out. || GARBAGE IN, garbage out
 The textbook points out one more drawback that often comes up in the exam: in practice, most systems put too little emphasis on implementation and control. || Textbook drawback: LITTLE EMPHASIS on IMPLEMENTATION and CONTROL

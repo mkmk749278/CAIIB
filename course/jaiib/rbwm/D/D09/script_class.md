@@ -90,13 +90,13 @@ N019 · There is also a smaller role, the referral. The bank only sends the cust
 
 > 1 C: "REFERRAL: only points to another company · bank's name NOT on its papers · NOT for insurance"
 
-N020 · And the bank may not attract customers with lotteries or foreign trips. Even for borrowers, only a small gift worth up to two hundred and fifty rupees is allowed.
+N020 · In all its selling, the bank may not attract customers with lotteries or foreign trips, and even for borrowers, only a small gift worth up to two hundred and fifty rupees is allowed.
 
 > 1 C: "No prizes, lotteries, trips · small gift up to Rs 250"
 
 ## Selling funds
 
-N021 · Now let us look at mutual funds. Before Chethan may sell them, he must pass an exam, the NISM Series five A.
+N021 · Now let us look at mutual funds. Before a bank staff member like Chethan may sell them, he must pass an exam, the NISM Series five A.
 
 > 1 C: "To sell mutual funds: NISM SERIES V-A certificate"
 
@@ -132,7 +132,7 @@ N029 · The companies from rank one hundred and one to two hundred and fifty are
 
 > 1 C: "MID CAP: 101 to 250 (at least 65 %)"
 
-N030 · And all companies from rank two hundred and fifty-one are small cap.
+N030 · And all companies from rank two hundred and fifty-one onwards are small cap.
 
 > 1 C: "SMALL CAP: from 251 (at least 65 %)"
 
@@ -182,7 +182,7 @@ N041 · No.
 
 > 1 C: "No"
 
-N042 · How does an insurer know what premium to charge? It calculates how many people of an age die or fall ill in a year. This is called actuarial science.
+N042 · Before we look at specific policies, here is one exam term: how does an insurer know what premium to charge? It calculates how many people of an age die or fall ill in a year, and this is called actuarial science.
 
 > 1 C: "ACTUARIAL science: reckons premiums from risk"
 
@@ -218,7 +218,7 @@ N049 · Apart from health cover, banks also sell insurance for a house. It pays 
 
 ## When it is needed
 
-N050 · And when somebody with a life policy dies, the insurer must pay within fifteen days after it has all the papers.
+N050 · Coming back to life insurance, when somebody with a life policy dies, the insurer must pay within fifteen days after it has all the papers.
 
 > 1 C: "LIFE CLAIM: within 15 DAYS of all papers"
 
@@ -226,7 +226,7 @@ N051 · If it has to investigate the case, it has forty-five days.
 
 > 1 C: "with inquiry: 45 DAYS"
 
-N052 · If it pays late, it must also pay interest, at two per cent above the Bank Rate.
+N052 · If it pays late, it must also pay interest at two per cent above the RBI's Bank Rate.
 
 > 1 C: "Late: interest at BANK RATE + 2 %"
 

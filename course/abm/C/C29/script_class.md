@@ -1,6 +1,6 @@
 # C29 · "Who Sits in the Chair? The Insolvency Code, Its People, and the 2026 Law" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C29_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 8 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C29_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 8 / 9 / 9, fixed · second listen before recording, 27 Dec 2026, r7: 9 / 9 / 9.5 / 9.5, mended
 - Syllabus: C8.6 insolvency and bankruptcy: meaning, institutions, appeals, 2026 amendments. Facts with opened sources: `gemini_ABM_SCRIPT_C29_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Penganga Commercial Bank, Nanded: Chandrakant, Lalita; Nanded Dal and Oil Mills, Tryambak.
@@ -97,11 +97,11 @@ N020 · And what if another law says something different, for example a tax law 
 
 > 1 C: "Another law disagrees?"
 
-N021 · Then the Code wins. It says so itself.
+N021 · Then the Code wins. The Code itself says that it stands above the other laws.
 
 > 1 C: "IBC overrides other laws (Section 238)"
 
-N022 · A private company has defaulted on seventy-five lakh rupees. Can Bhima Bank start an insolvency case against it?
+N022 · A private company has defaulted on seventy-five lakh rupees. Can Vaishali's bank, Bhima Bank, start an insolvency case against it?
 
 > 1 C: "Company · default ₹75 lakh · IBC case?" · H: 6 s
 
@@ -135,7 +135,7 @@ N029 · Third, the man who goes to the factory and runs the case, the Insolvency
 
 > 1 C: "Insolvency Professional (IP)"
 
-N030 · He is a member of an agency that watches his work. And in the case, you will hear him called the Resolution Professional.
+N030 · He is a member of an Insolvency Professional Agency, which watches his work. And in the case, you will hear him called the Resolution Professional.
 
 > 1 C: "Insolvency Professional Agency (IPA) · in the case: Resolution Professional (RP)"
 
@@ -166,7 +166,7 @@ N036 · To go to the NCLAT, he has thirty days. If he has a good reason for bein
 
 > 1 C: "NCLT → NCLAT: 30 days + up to 15"
 
-N037 · The new law also hurries the judges. The NCLAT must finish the appeal within three months from the day it received it.
+N037 · The new law also gives the appeal judges a deadline. The NCLAT must finish the appeal within three months from the day it received it.
 
 > 1 C: "NCLAT must decide within 3 months of receipt (from 26 May 2026)"
 
@@ -243,7 +243,7 @@ N058 · No. The old automatic stop is gone.
 
 > 1 C: "No interim moratorium"
 
-N056 · To round off the May twenty twenty-six changes, the same law closed the fast-track process for small companies. It also brings some new things, such as cases for a whole group of companies and for assets abroad. But those parts have not started yet.
+N056 · To round off the May twenty twenty-six changes, the same law closed the fast-track process for small companies. It also brings some new things, such as group insolvency, one case for a whole group of companies, and cross-border insolvency, for assets abroad. But those parts have not started yet.
 
 > 1 C: "Fast-track process: removed · group, cross-border and creditor-initiated insolvency: passed, not yet in force (December 2026)"
 

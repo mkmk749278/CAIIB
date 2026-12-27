@@ -1,6 +1,6 @@
 # A07 · "How Wide Is the Wobble: Standard Deviation, Variance, and Coefficient of Variation" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r5, then r7, every point fixed · before that: c1.3 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A07_r1.md`), corrected by Claude; every sum checked · blind listening r1, r2: 7 / 7 / 9 / 7.5, fixed; r3: 9 / 9 / 9.5 / 9 · second listen before recording, 27 Dec 2026, r8: 7 / 7 / 9 / 8, mended, heard again
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r5, then r7, every point fixed · before that: c1.3 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A07_r1.md`), corrected by Claude; every sum checked · blind listening r1, r2: 7 / 7 / 9 / 7.5, fixed; r3: 9 / 9 / 9.5 / 9 · second listen before recording, 27 Dec 2026, r8: 7 / 7 / 9 / 8, mended, heard again · 27 Dec 2026, r9: 7 / 8 / 9 / 9, mended, heard again
 - Syllabus: A3.10. Facts with opened sources: `gemini_ABM_SCRIPT_A07_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Vedavati Bank, Kadapa: Prakash, Meenakshi, Arvind, Jyoti.
@@ -242,7 +242,7 @@ N056 · Remember what CV measures: it measures variation, or wobble. So a lower 
 
 > 1 G: "Lower CV = more consistent → Kanpur (10%) is steadier than Lucknow (15%) ✓"
 
-N056a · Some papers do not say per cent. They say coefficient of standard deviation. It is the same division, without the hundred. For Lucknow it is zero point one five.
+N056a · Watch one change of wording. Some papers ask for the coefficient of standard deviation, and not the coefficient of variation. It is the same division, only without the hundred. For Lucknow it is zero point one five.
 
 > 1 B: "Coefficient of SD = SD ÷ mean = 0.15 · CV = 0.15 × 100 = 15 %"
 
@@ -278,7 +278,7 @@ N064 · Let us check your calculator. Nine divided by fifteen equals zero point 
 
 > 1 G: "Mean = (9 ÷ 15) × 100 = 0.60 × 100 = ₹60L ✓"
 
-N051a · Kalpana has her answer. Before we practise at another bank, one more spread sum that comes up in the exam. Two groups become one. What happens to the spread? It has two parts now: the spread inside each group, and the distance between the two groups.
+N051a · Kalpana has her answer. Before we practise at another bank, one more spread sum that comes up in the exam. Suppose the Regional Office merges two groups of loans into one. What happens to the spread? It has two parts now: the spread inside each group, and the distance between the two groups.
 
 
 > 1 S: two small clouds of dots, arrows inside each "within the group", one long arrow between them "between the groups"
@@ -302,7 +302,7 @@ N051p · If the two groups are not equal in size, the bigger one counts for more
 
 > 1 B: "Group 1: n 40, mean 10, SD 3 · Group 2: n 60, mean 15, SD 4 · combined mean = 1300 ÷ 100 = 13"
 
-N051q · Now each group has two parts: its own variance, and the square of its distance from thirteen. Group one: the variance is nine. The distance is three, squared is nine. Together eighteen. Group two: the variance is sixteen. The distance is two, squared is four. Together twenty.
+N051q · Now each group has two parts: its own variance, and the square of its distance from thirteen. Group one has a mean of ten, so it is three away from thirteen. Its variance is nine. Three squared is another nine. Together eighteen. Group two has a mean of fifteen, so it is two away. Its variance is sixteen. Two squared is four. Together twenty.
 
 > 1 B: "Group 1: 3² + (10 − 13)² = 9 + 9 = 18 · Group 2: 4² + (15 − 13)² = 16 + 4 = 20"
 
@@ -314,7 +314,7 @@ N051s · The two parts have names, and one paper asked them. The spread inside e
 
 > 1 C: "Within-group = spread inside each group · Between-group = distance of group means from the combined mean"
 
-N064a · Past papers also slip one more quick formula beside these: the standard error, which measures how much a sample mean wobbles and gets its own class later. The formula is simple: standard deviation divided by the square root of the number of values. Try it, and pause the video if you need to. The variance is one point zero six, and there are forty values. What are the standard deviation and the standard error?
+N064a · Past papers often place a cousin beside the standard deviation: the standard error. It measures how much a sample mean wobbles, and it gets its own class later. For now, just learn its short formula: standard deviation divided by the square root of the number of values. Try it, and pause the video if you need to. The variance is one point zero six, and there are forty values. What are the standard deviation and the standard error?
 
 > 1 B: "SE = SD ÷ √n · variance 1.06 · n = 40 → SD = ? SE = ?" · H: 15 s
 
@@ -352,7 +352,7 @@ N071 · The four values add up to sixty-four. Divide by four, and the mean is si
 
 > 1 G: "Mean = 16 · SS = 80 · σ = √(80÷4) = √20 = 4.47 · s = √(80÷3) = √26.67 = 5.16 ✓"
 
-N072 · Question four tests Kadapa's budget revision. South Wing's monthly recoveries currently have a standard deviation of twelve lakh and a variance of one hundred forty-four. Next year, Prakash adds a flat five lakh bonus to every month's figure and then doubles every resulting figure — so that five doubles to ten, written as Y equals two X plus ten. What are the new standard deviation and the new variance?
+N072 · Question four tests Kadapa's budget revision. South Wing's monthly recoveries currently have a standard deviation of twelve lakh and a variance of one hundred forty-four. Next year, Prakash adds a flat five lakh to every month's figure, and then doubles the total. The five also doubles, to ten, so the formula is Y equals two X plus ten. What are the new standard deviation and the new variance?
 
 > 1 C: Case Q4 "Old SD = ₹12L, Var = 144 · Y = 2X + 10 → Find new SD and new Variance" · H: 15 s
 

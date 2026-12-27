@@ -11,7 +11,7 @@ Mallanna has put a road map of India on the counter of Bhadra Bank in Davanagere
 He wants to send eleven thousand rupees to his son. In our last class I asked you at the end, who watches over all these roads? || Homework: who watches over the roads of money?
 One answer first, and then we travel along the line. || One answer first
 ## The police of the road
-Nobody in this country may open a road for money, without asking RBI. || Nobody may run a PAYMENT SYSTEM without RBI's AUTHORISATION
+Nobody in this country can start a road for money without RBI's permission. || Nobody may run a PAYMENT SYSTEM without RBI's AUTHORISATION
 It is in a law of two thousand seven, the Payment and Settlement Systems Act. || PAYMENT AND SETTLEMENT SYSTEMS ACT (PSS Act), 2007, section 4
 RBI may give orders to all who drive on these roads. || RBI may issue DIRECTIONS (section 18)
 And one point in it surprises people. If you have agreed that an instalment is taken from your account, and there is no money, it is a crime, like a bounced cheque. || SECTION 25: electronic debit fails for LACK OF FUNDS → punishable, like a bounced cheque
@@ -19,10 +19,10 @@ But only if the money was missing. If there was enough, and the machine made the
 A man had twelve thousand in his account. An instalment of four thousand failed, because a computer was down. Has he committed an offence? || Enough balance, computer down → offence? || 6
 No. The bank has to answer for it. || Bank's deficiency
 ## The builder of the roads
-RBI watches. But who builds? Most of them were built by one company. The National Payments Corporation of India, N-P-C-I. || NATIONAL PAYMENTS CORPORATION OF INDIA (NPCI)
+RBI watches these payment roads. But who builds them? Most of them were built by one company. The National Payments Corporation of India, N-P-C-I. || NATIONAL PAYMENTS CORPORATION OF INDIA (NPCI)
 Who founded it? Two together, RBI and the Indian Banks' Association. This was asked sixteen times. || Set up by RBI + INDIAN BANKS' ASSOCIATION (IBA) · asked 16 times
 In December two thousand eight, with ten large banks as owners. || December 2008 · 10 promoter banks
-And it is not there to make a profit. In the company law, this is a Section eight company. In old books, Section twenty-five. || NOT-FOR-PROFIT: SECTION 8 company (old: section 25)
+And it is set up not to make a profit. Under company law, this is a Section eight company, called Section twenty-five in older books. || NOT-FOR-PROFIT: SECTION 8 company (old: section 25)
 What belongs to it? U-P-I, IMPS, RuPay, the bulk payments called NACH, the National Automated Clearing House, the Bharat Bill Payment System, and the network of the cash machines. || UPI · IMPS · RUPAY · NACH · AEPS · bill payment · ATM network (NFS) · cheque images (CTS)
 But two roads belong to RBI itself, NEFT and RTGS. We travel on them in the class after next. || RBI itself runs NEFT and RTGS
 Which of them is not run by N-P-C-I: U-P-I, RuPay, or RTGS? || UPI · RuPay · RTGS: which is NOT run by NPCI? || 6
@@ -60,11 +60,11 @@ Not in cash. Only below fifty thousand. || At most Rs 49,999 in cash
 And the cheque? Earlier, it travelled in a bag through half of India. Now only its picture travels, under the cheque truncation system. || CHEQUE TRUNCATION SYSTEM (CTS): only the IMAGE travels
 The paper stays where it was handed in. By law, this picture is as good as the cheque. || Electronic image = a cheque in law (NI Act, section 6)
 It began in Delhi in February two thousand eight. || Began: NEW DELHI region, FEBRUARY 2008
-Since October twenty twenty-five the pictures no longer wait for a certain hour. They run all day, from nine to three. || Since 4 OCTOBER 2025: CONTINUOUS clearing · cheques sent 9 AM to 3 PM
+Since October twenty twenty-five, the cheque pictures no longer wait for a fixed clearing hour; they run all day, from nine to three. || Since 4 OCTOBER 2025: CONTINUOUS clearing · cheques sent 9 AM to 3 PM
 What stays behind in this system, the picture or the paper? || CTS: what does not travel? || 5
 The paper. || Paper cheque
 ## Birthdays
-Exam questions often ask you to match payment systems with their launch years, and remembering four is enough. || Match: system and year
+Since we just heard two thousand eight for cheque truncation, here are the four launch years that exam questions often ask you to match. || Match: system and year
 Cheque truncation started in two thousand eight, and mobile banking began in October of the same year. || CTS: 2008 · MOBILE BANKING rules: October 2008
 IMPS, twenty ten. U-P-I, twenty sixteen. || IMPS: 2010 · UPI: 2016
 Which of the two is older, IMPS or U-P-I? || Older: IMPS or UPI? || 5
@@ -77,7 +77,7 @@ What disappears after your report is our loss. || After reporting: the bank
 And if the fault was neither yours nor the bank's, a breach somewhere on the road, you have three working days to report it and bear nothing. || 3. THIRD PARTY's fault: reported within 3 WORKING DAYS → ZERO
 From the fourth to the seventh day, you bear a part, up to a limit. And after seven days, the policy of the bank's board decides. || 4 to 7 working days: limited (e.g. Rs 10,000 for savings) · after 7: Board-approved policy
 And while we look into it, the money comes back to your account, within ten working days. || Bank credits the amount within 10 WORKING DAYS · decides within 90 DAYS
-These are the rules until the end of twenty twenty-six. From January twenty twenty-seven, the three and the seven working days both become five calendar days. So look at the date in the question. || New rules from 1 JANUARY 2027 (issued, coming)
+These are the rules until the end of twenty twenty-six. From January twenty twenty-seven, both the three-working-day and seven-working-day limits are replaced by a single window of five calendar days, so check the date in the question. || New rules from 1 JANUARY 2027 (issued, coming)
 A shopkeeper told a stranger his PIN at ten o'clock. At eleven, five thousand rupees was gone. At twelve he called the bank. At one, another three thousand disappeared. How much does he bear? || 5,000 gone, then reported, then 3,000 gone → he bears? || 12
 Five thousand. The three thousand after his call are borne by the bank. || Rs 5,000
 ## Vempalli, Upparu Commercial Bank

@@ -1,6 +1,6 @@
 # B15b · "A postman's question" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · IDRBT, INFINET, SFMS, IFTAS, the national financial switch, cloud computing, hardware security module, tap without the switch; second part of the plan of B15
+- Status: **c1.2 LOCKED (27 Dec 2026)** · 19 of 19 past questions · last two fresh listeners 8.5 / 8 / 9 / 9 and 8 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B8.6 to B8.9 (IDRBT; INFINET, SFMS, NFS, IBCC).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Shivappa (retired postman). Case: Chitravati Commercial Bank, Bukkapatnam: Tejaswi, Mrs Fernandes.
@@ -28,7 +28,7 @@ N004 · Who builds something like that? In the nineties, every bank was trying t
 
 > 1 C: "1994: a joint workshop for all banks"
 
-N005 · It was the committee of Mr Saraf.
+N005 · That was the Saraf Committee.
 
 > 1 C: "W. S. SARAF COMMITTEE (1994)"
 
@@ -66,7 +66,7 @@ N013 · Now the road. It opened in June nineteen ninety-nine. The Indian financi
 
 > 1 C: "INDIAN FINANCIAL NETWORK (INFINET): 19 June 1999"
 
-N014 · At first the messages flew up to a satellite, and down again. Today they run in lines on the ground.
+N014 · At first the messages went up to a satellite and came back down. Today they travel through cables on the ground.
 
 > 1 C: "First by satellite (VSAT) · now leased lines and MPLS, encrypted"
 
@@ -114,7 +114,7 @@ N024 · Written in S-F-M-S, on INFINET.
 
 ## The switch
 
-N025 · Then the workshop built a third thing. In August two thousand four.
+N025 · Then I-D-R-B-T built a third system, in August two thousand four.
 
 > 1 C: "Third work: 27 August 2004"
 
@@ -150,13 +150,13 @@ N033 · No. The switch is for cash machines. In a shop, the card network carries
 
 > 1 C: "No: NFS = ATMs · shop: card network · tap = NEAR FIELD COMMUNICATION (NFC), also in smart watches"
 
-N034 · One last detail about the cash machine before we move on: who checks your PIN there? In the bank's data centre sits a steel box that guards the keys to all PINs, and if anyone forces it open, it wipes itself, the exam calls it a host security module.
+N034 · One last detail about the cash machine before we move on: who checks your PIN there? In the bank's data centre sits a steel box that guards the keys to all PINs, and if anyone forces it open, it wipes itself. The exam calls it a host security module.
 
 > 1 C: "HOST (HARDWARE) SECURITY MODULE (HSM): guards secret keys, checks PINs, tamper-proof"
 
 ## A cloud over the banks
 
-N035 · And the fourth thing the I-D-R-B-T built. A small bank needs computers, but only a few on ordinary days, and many on the last day of the month. Must it buy them all?
+N035 · Now for the fourth system I-D-R-B-T built. A small bank needs only a few computers on ordinary days, but many on the last day of the month. Must it buy them all?
 
 > 1 C: "Few on most days, many on month end: buy all?"
 
@@ -206,7 +206,7 @@ N046 · UPI is not among them. That was N-P-C-I.
 
 > 1 C: "UPI: NPCI, NOT IDRBT"
 
-N047 · Later, these four systems were transferred. The switch went to N-P-C-I, and the other three went in April twenty sixteen to a company called IFTAS, the Indian Financial Technology and Allied Services.
+N047 · Later, these four systems were transferred. The switch went to N-P-C-I. The other three, INFINET, S-F-M-S and the banking cloud, went in April twenty sixteen to a company called IFTAS. That is the Indian Financial Technology and Allied Services.
 
 > 1 C: "INFINET, SFMS, IBCC → IFTAS (1 April 2016)"
 

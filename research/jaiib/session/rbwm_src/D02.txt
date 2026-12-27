@@ -43,15 +43,15 @@ For employees and directors of the fund, twenty-five lakh is enough. || Staff, d
 For people with a lot of money and experience, SEBI makes the rules of these funds lighter. They are called accredited investors. They have an income of two crore a year, or a net worth of seven and a half crore, half of it in financial assets. || ACCREDITED INVESTOR: income Rs 2 CRORE a year · or net worth Rs 7.5 CRORE, half of it financial
 Vanajakshi would like to put seventy lakh into an alternative investment fund. Can she join? || Rs 70 lakh → AIF? || 7
 No. The minimum is one crore. || No: Rs 1 crore
-Aside from A-I-Fs, there is also a newer product between a regular mutual fund and portfolio management. It is the specialised investment fund, S-I-F, and it starts at ten lakh. || SPECIALISED INVESTMENT FUND (SIF): from Rs 10 LAKH · between mutual fund and PMS
+Aside from A-I-Fs, there is also a newer middle-ground option between a regular mutual fund and portfolio management, called the specialised investment fund, S-I-F, which starts at ten lakh. || SPECIALISED INVESTMENT FUND (SIF): from Rs 10 LAKH · between mutual fund and PMS
 ## Gold on paper
-Then buy gold, says her brother. But she has enough bangles. Is there gold that needs no locker? || Gold that needs no locker
+Back at the counter, Purushottam tells Vanajakshi, then buy gold. But she already has enough bangles. Is there gold that needs no locker? || Gold that needs no locker
 Yes, the Sovereign Gold Bond. RBI issues it on behalf of the Government of India. || SOVEREIGN GOLD BOND (SGB): issued by RBI for the GOVERNMENT OF INDIA
 Why did the government create it? So that people buy less physical gold, because that gold must be imported. || Aim: SUBSTITUTE for physical gold, fewer IMPORTS (asked 5 times)
 You buy it in grams, starting from one gram. One person can buy at most four kilos a year, and a trust at most twenty. || From 1 GRAM · at most 4 KG a year (person, HUF) · 20 KG (trust)
 There is no making charge, and no thief can take it. And it even pays interest, two and a half per cent a year, paid every half year. || 2.5 % a year, paid HALF-YEARLY, on the issue price
 It runs for eight years. After the fifth year you can leave early, on the dates when interest is paid. || 8 YEARS · exit after the 5th YEAR, on interest dates
-At the end you get the price of gold at that time. It is the average price of the last three business days, for the purest gold. || Paid at the average price of 999 gold over the last 3 BUSINESS DAYS (IBJA)
+At the end, you get the market price of the purest gold, taken as the average of the last three business days. || Paid at the average price of 999 gold over the last 3 BUSINESS DAYS (IBJA)
 The issue price is calculated in the same way. || Issue price: same method, last 3 business days of the week before
 Who may buy it? People who live in India, Hindu undivided families, trusts, universities and charities. Non-resident Indians may not. || Buyers: RESIDENT individuals, HUFs, trusts, universities, charities · NOT NRIs
 And you can pledge the bond to take a loan. || Loan against SGB: PLEDGE / lien

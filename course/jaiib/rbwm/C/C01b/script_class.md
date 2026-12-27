@@ -1,6 +1,6 @@
 # C01b · "Seven things about a glass of tea" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · The marketing mix: four Ps and seven Ps, core product, price, place, promotion, people, process, physical evidence; what makes a service different; pricing; second part of the plan of C01
+- Status: **c1.2 LOCKED (27 Dec 2026)** · 18 of 18 past questions · last two fresh listeners 9 / 8.5 / 9 / 9.5 and 8 / 8 / 9 / 8 (clarity, flow, exam, keep watching)
 - Syllabus: C1.2 (marketing mix).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module C · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); tea stalls of Govinda and Shakuntala. Case: Lakshmantirtha Commercial Bank, Ponnampet: Harshitha, Mr Rego.
@@ -24,7 +24,7 @@ N003 · You may have three or four. Together we shall find all seven.
 
 ## The first four
 
-N004 · The first P is the product. What do you get here? The tea. And if you like, with ginger in it.
+N004 · In marketing, these seven things are called the seven Ps. The first P is the product. What do you get here? The tea. And if you like, with ginger in it.
 
 > 1 C: "1. PRODUCT: what is offered"
 
@@ -54,7 +54,7 @@ N010 · People. That comes in a moment.
 
 ## In the bank
 
-N011 · Now let us apply this to a bank. The product is the account, the loan, and the card, with all their features. And the policies that we sell for others.
+N011 · Now let us apply this to a bank. The product is the account, the loan, and the card, with all their features. And the insurance policies we sell for other companies.
 
 > 1 C: "PRODUCT: deposits, loans, cards, third-party insurance and funds"
 
@@ -156,7 +156,7 @@ N035 · Process.
 
 > 1 C: "Process"
 
-N036 · And the ceiling of the branch is dripping, on the customers. Which P is that?
+N036 · And what if the ceiling of the branch is leaking right onto the customers? Which P is that?
 
 > 1 C: "Dripping ceiling → which P?" · H: 5 s
 
@@ -168,7 +168,7 @@ N038 · Which of the seven matters most, when somebody stands in front of you? T
 
 > 1 C: "Most emphasised in delivery: PEOPLE"
 
-N039 · In the options you will meet strange Ps, such as presence, priority, participants. They do not belong here.
+N039 · In exam questions, you will often see strange Ps in the options, such as presence, priority, and participants. They do not belong here.
 
 > 1 C: "NOT among the 7: Presence · Priority · Participants"
 
@@ -220,7 +220,7 @@ N050 · Then it looks at what other banks are charging.
 
 > 1 C: "+ COMPETITORS"
 
-N051 · And whether people run away if the price goes up.
+N051 · The bank also checks whether customers will leave if the price goes up.
 
 > 1 C: "+ how SENSITIVE the customer is"
 
@@ -330,7 +330,7 @@ N076 · The napkin has dried. Before we finish, let us check three things from m
 
 > 1 C: "Memory 1: the 4 Ps?" · H: 9 s
 
-N077 · Product, price, place, promotion. Two. What does it mean that a service is inseparable?
+N077 · Product, price, place, promotion. Two. What do we mean when we say a service is inseparable?
 
 > 1 C: "Memory 2: inseparable?" · H: 7 s
 
@@ -342,7 +342,7 @@ N079 · Place.
 
 > 1 C: "Place"
 
-N080 · Yes, seven things. But Chethan has added an eighth, quite small, at the bottom. She laughs.
+N080 · Yes, seven things. But Chethan has added an eighth note, quite small, at the bottom. Shakuntala laughs.
 
 > 1 M: centre "C01b: the seven Ps" · "Product (core), price (interest, fees), place (no walls), promotion" · "People, process, physical evidence" · "Service: intangible, inseparable, variable, perishable, trust" · "Price: cost, work, risk, others" · "Not: presence, priority"
 

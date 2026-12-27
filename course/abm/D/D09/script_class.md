@@ -1,6 +1,6 @@
 # D09 · "One Hundred Twenty Per Cent of Target, Forty Unhappy Borrowers: Compliance Culture and GRC" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r5, then r7, every point fixed · before that: c2 (23 Dec 2026): past-question gaps filled, mind map added · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D09_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 8 / 8 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r5, then r7, every point fixed · before that: c2 (23 Dec 2026): past-question gaps filled, mind map added · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D09_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 8 / 8 / 9, fixed · second listen before recording, 27 Dec 2026, r8: 9 / 9.5 / 9 / 9.5, mended
 - Syllabus: D5.1 to D5.3, D5.6 compliance culture, GRC, why compliance programmes fail. Facts with opened sources: `gemini_ABM_SCRIPT_D09_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Kalpathy Bank, Palakkad: Shailaja, Satyajit, Pradyumna.
@@ -64,7 +64,7 @@ N018d · Departments talk to each other. Compliance is independent. Somebody is 
 
 > 1 C: "5. no silos · 6. independent compliance · 7. accountability · 8. early search for risk · 9. no exceptions · 10. regular self-check"
 
-N018e · Ten signs. One paper has asked for them as a list. You do not need the words, you need the picture. Think of the branch with the cake, and turn everything round.
+N018e · Ten signs. One paper has asked for them as a list. You do not need the exact words, just keep the picture in your mind. Think of the branch with the cake, and turn everything round.
 
 > 1 C: "Ten signs = the branch with the cake, turned round"
 
@@ -128,11 +128,11 @@ N028a · What does the bank gain from it? The same thing is not checked three ti
 
 > 1 C: "GRC gains: no double checks · lower cost · one view of risk · faster change · fewer penalties"
 
-N026 · Many banks buy a computer system for it. It has one part each for incidents, for policies and for audits, and one where the branches check themselves.
+N026 · Many banks buy a computer system for it. It has modules for incidents, for policies and for audits, and one where the branches assess themselves.
 
 > 1 C: "GRC system: incident, policy and compliance, audit management, RCSA, key risk indicators"
 
-N027 · The exam likes to put strangers among them. Two have come up in the past. Profitability is not a part of GRC. And a customer feedback module does not belong to such a system.
+N027 · The exam likes to slip wrong options into this list. Two have come up in the past. Profitability is not a part of GRC. And a customer feedback module does not belong to such a system.
 
 > 1 C: "Not part of GRC: profitability · customer feedback module"
 
@@ -188,7 +188,7 @@ N046 · At their record in following the rules.
 
 > 1 C: "Record of compliance: due weightage"
 
-N041 · A salesman offers them a GRC system with four parts. Incidents, policies, audits, and customer feedback. Which one is the stranger?
+N041 · A software salesman offers them a GRC system with four modules. Incidents, policies, audits, and customer feedback. Which one does not belong?
 
 > 1 C: "4. Incident · policy · audit · customer feedback · Which does not belong?" · H: 6 s
 

@@ -36,7 +36,7 @@ N006 · Shakuntala looks at who stands in front of her, and then she makes the t
 
 > 1 C: "MARKETING: starts with the customer's NEED"
 
-N007 · And she makes a profit from it, that is part of marketing too: finding what people need, satisfying it, and earning a profit.
+N007 · And she makes a profit from it. That is part of marketing too: finding what people need, satisfying it, and earning a profit.
 
 > 1 C: "Identify, anticipate and satisfy needs, PROFITABLY"
 
@@ -228,7 +228,7 @@ N051 · The third stage, implementation, is about people and their skills, how t
 
 > 1 C: "IMPLEMENTATION: people, culture, structure, decisions, rewards, skills, action plans"
 
-N052 · And the fourth stage, control, you know already. A branch compares its new accounts with its target. Which of the four stages is that?
+N052 · And in the fourth stage, the bank checks whether its plan worked. Now suppose a branch compares its new accounts with its target. Which of the four stages is that?
 
 > 1 C: "New accounts against target → which stage?" · H: 5 s
 
@@ -238,7 +238,7 @@ N053 · Control.
 
 ## Where to grow?
 
-N054 · If you want to sell more, there are four ways. The first is more of the same product to the same customers. That is market penetration.
+N054 · Now, when a bank wants to grow its sales, there are four ways. The first is selling more of the same product to the same customers. That is market penetration.
 
 > 1 C: "MARKET PENETRATION: same product, same customers"
 
@@ -254,7 +254,7 @@ N057 · And the fourth is a new product for new customers, the boldest one. That
 
 > 1 C: "DIVERSIFICATION: new product, new customers"
 
-N058 · In a case from the paper, a bank wants to sell its credit cards to more people than now, to groups that have none yet.
+N058 · In a case from the paper, a bank wants to sell its credit cards to more people, reaching groups that have none yet.
 
 > 1 C: "Case: XYZ Bank, credit cards for new groups"
 
@@ -266,7 +266,7 @@ N060 · Market development.
 
 > 1 C: "Market development"
 
-N061 · The textbook also gives a nine-letter marketing checklist spelled P-R-O-P-A-G-A-T-E, propagate. P, R and O stand for product, risk, and opportunity.
+N061 · Before we practise, note one nine-letter marketing checklist from the textbook, spelled P-R-O-P-A-G-A-T-E, propagate. P, R and O stand for product, risk, and opportunity.
 
 > 1 C: "PROPAGATE: P Product · R Risk · O Opportunity"
 

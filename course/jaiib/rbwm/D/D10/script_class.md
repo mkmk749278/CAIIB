@@ -116,7 +116,7 @@ N025 · Now somebody has many shares, and no time to look after them. He wants t
 
 > 1 C: "PORTFOLIO MANAGEMENT: only a GROUP company, with RBI approval"
 
-N026 · Three small rules are asked. First, the money must be taken for at least one year.
+N026 · Three small rules often come up in the exam. First, the money must be taken for at least one year.
 
 > 1 C: "Money for at least 1 YEAR"
 
@@ -162,7 +162,7 @@ N036 · And in limited recourse, the two share it as they have agreed.
 
 > 1 C: "LIMITED RECOURSE: in between"
 
-N037 · A past exam question offered factoring with collateral security. There is no such type.
+N037 · A past exam question listed factoring with collateral security as one of the options. There is no such type.
 
 > 1 C: "NOT a type: "with collateral security" (asked)"
 
@@ -220,7 +220,7 @@ N050 · The bank must send its claim for this commission to RBI within sixty day
 
 > 1 C: "Claim within 60 DAYS after the quarter (old: 90)"
 
-N051 · If it has claimed too much, it pays penal interest, two per cent above the Bank Rate.
+N051 · If it has claimed too much, it pays penal interest, two per cent above RBI's Bank Rate.
 
 > 1 C: "Wrong claim: BANK RATE + 2 %"
 
@@ -228,7 +228,7 @@ N052 · The third is a pension fund, but only through a subsidiary. For that its
 
 > 1 C: "PENSION FUND through a subsidiary: net worth Rs 500 CRORE · net NPA at most 3 %"
 
-N053 · And the fourth is gold. A bank can take it as a deposit. The Gold Monetisation Scheme began in twenty fifteen, to use the gold that lies idle in cupboards, and to import less.
+N053 · And the fourth para-banking service is gold deposits. A bank can take gold as a deposit. The Gold Monetisation Scheme began in twenty fifteen, to use the gold that lies idle in cupboards, and to import less.
 
 > 1 C: "GOLD MONETISATION SCHEME, 2015: use idle household gold, fewer imports"
 
@@ -236,7 +236,7 @@ N054 · The medium-term and long-term gold deposits ended in March twenty twenty
 
 > 1 C: "Medium and long term: ENDED 26 March 2025 · short term (1 to 3 years): bank's choice"
 
-N055 · One word is left for all of them. Banks, mutual funds and insurers all stand between savers and borrowers. They are called financial intermediaries.
+N055 · Before we practise, there is one umbrella term to remember. Banks, mutual funds, and insurers all stand between savers and borrowers. They are called financial intermediaries.
 
 > 1 C: "FINANCIAL INTERMEDIARIES: banks, NBFCs, mutual funds, insurers, pension funds"
 

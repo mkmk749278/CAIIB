@@ -50,7 +50,7 @@ You can deduct up to one and a half lakh a year, for everything in this section 
 
 What belongs here? The provident fund, life insurance premiums, and the Equity Linked Savings Scheme, that is, tax-saving mutual funds.
 
-The five-year tax-saving deposit, the Sukanya Samriddhi account for a daughter, and the unit-linked insurance plan.
+The five-year tax-saving deposit, the Sukanya Samriddhi account for a daughter, and the unit-linked insurance plan, which combines insurance with investment.
 
 Tuition fees for two children. And the principal of a home loan, the part of the instalment that repays the loan itself.
 
@@ -110,7 +110,7 @@ A son repays his education loan. This year he pays sixty thousand of principal, 
 
 Seventy thousand.
 
-And the last ones are for people with a bank account.
+And the last deductions are for the interest that people earn on a bank account.
 
 Section eighty T-T-A is for the interest on a savings account. You can deduct up to ten thousand rupees.
 
@@ -138,7 +138,7 @@ The income of such a trust is taxed at the normal slab rates, and not at the max
 
 A will works only after death, and can be changed until then. A trust can also begin during a person's life.
 
-Suppose a daughter inherits a house in March, and sells it in October. Which of the two brings capital gains tax? (pause 6 seconds)
+Now back to inheriting a house. Suppose a daughter inherits a house in March, and sells it in October. Which of the two brings capital gains tax? (pause 6 seconds)
 
 The sale in October.
 

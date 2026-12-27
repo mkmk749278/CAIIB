@@ -1,6 +1,6 @@
 # D11 · "What the bank looks at" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Home loan: application, appraisal, FOIR, LTV slabs, stamp duty, valuer, plan and affidavit, documents, key fact statement, stamping, power of attorney, RERA; first part of the plan of D11
+- Status: **c1.2 LOCKED (27 Dec 2026)** · 20 of 20 past questions of its syllabus points (shared points read in the sister classes too) · last two fresh listeners 9 / 8 / 9 / 9 and 8 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D5.1 to D5.7 (home loan: origination, appraisal, documentation).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Purushottam (wants a loan for the smaller flat), his nephew Karthik (in Canada). Case: Yeleru Commercial Bank, Yeleswaram: Sindhu, Mr Mendonca.
@@ -24,7 +24,7 @@ N003 · It looks at the man first.
 
 ## Two questions
 
-N004 · Is he able to pay the loan back, and is he willing to? That is his creditworthiness.
+N004 · First, is he able to pay the loan back, and is he willing to? That is his creditworthiness.
 
 > 1 C: "1. CREDITWORTHINESS: able and willing to repay"
 
@@ -52,7 +52,7 @@ N010 · And she looks at his credit report, to see how he has paid his loans unt
 
 > 1 C: "CREDIT BUREAU: CIBIL · Experian · Equifax · CRIF High Mark"
 
-N011 · But she may not judge him by his marital status, his religion, or his gender, remember that, because exams often test it.
+N011 · But she may not judge him by his marital status, his religion, or his gender. Remember that, because exams often test it.
 
 > 1 C: "NOT a rating factor: marital status, religion, gender (asked)"
 
@@ -60,7 +60,7 @@ N012 · And if she refuses the loan, she must give him the reasons in writing. T
 
 > 1 C: "Rejection: REASONS IN WRITING, for every loan"
 
-N013 · Before we look at the loan numbers, note one quick exam point: housing finance companies also give home loans, and most of their loans are for homes. RBI regulates them, like the other finance companies, since twenty nineteen, whereas before that it was the National Housing Bank.
+N013 · Before we look at the loan numbers, note one quick exam point: housing finance companies also give home loans, and most of their loans are for homes. RBI has regulated them, like the other finance companies, since twenty nineteen. Before that it was the National Housing Bank.
 
 > 1 C: "HOUSING FINANCE COMPANY: a kind of NBFC, mainly home loans · regulator RBI since 2019 (before: NHB)"
 
@@ -212,7 +212,7 @@ N048 · And he gets a copy of everything that he signs.
 
 > 1 C: "COPY of the agreement and all enclosures"
 
-N049 · The loan papers must be stamped before he signs, or at the same time. Not on the next day.
+N049 · The loan papers must be stamped, meaning the stamp duty must be paid, before he signs, or at the same time. Not on the next day.
 
 > 1 C: "STAMP: BEFORE or AT signing"
 
@@ -270,7 +270,7 @@ N062 · No. He must get the reasons in writing.
 
 > 1 C: "No: written reasons"
 
-N063 · And Mr Mendonca, the manager, says, let him sign today, we will stamp the papers tomorrow. Is that right?
+N063 · Finally, the branch manager, Mr Mendonca, tells Sindhu, let him sign today, we will stamp the papers tomorrow. Is that right?
 
 > 1 C: "Q4. Sign today, stamp tomorrow?" · H: 6 s
 

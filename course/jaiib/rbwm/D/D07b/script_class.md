@@ -40,7 +40,7 @@ N007 · What belongs here? The provident fund, life insurance premiums, and the 
 
 > 1 C: "PROVIDENT FUND (EPF, PPF) · LIFE INSURANCE · ELSS"
 
-N008 · The five-year tax-saving deposit, the Sukanya Samriddhi account for a daughter, and the unit-linked insurance plan.
+N008 · The five-year tax-saving deposit, the Sukanya Samriddhi account for a daughter, and the unit-linked insurance plan, which combines insurance with investment.
 
 > 1 C: "5-year tax-saving DEPOSIT · SUKANYA · ULIP"
 
@@ -168,7 +168,7 @@ N037 · Seventy thousand.
 
 ## Interest from the bank
 
-N038 · And the last ones are for people with a bank account.
+N038 · And the last deductions are for the interest that people earn on a bank account.
 
 > 1 C: "Bank interest"
 
@@ -226,7 +226,7 @@ N051 · A will works only after death, and can be changed until then. A trust ca
 
 > 1 C: "WILL: after death, can be changed · TRUST: can start in life"
 
-N052 · Suppose a daughter inherits a house in March, and sells it in October. Which of the two brings capital gains tax?
+N052 · Now back to inheriting a house. Suppose a daughter inherits a house in March, and sells it in October. Which of the two brings capital gains tax?
 
 > 1 C: "Inherits in March · sells in October → tax on which?" · H: 6 s
 

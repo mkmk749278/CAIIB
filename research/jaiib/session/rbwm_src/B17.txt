@@ -12,7 +12,7 @@ Our last class left you with a question, what came first. The cash machine, the 
 The credit card. In the fifties, in America, and in India in nineteen eighty. || CREDIT CARD: 1950s in the world, 1980 in India
 ## From the ledger to the screen
 In Venkoba's time, there was a ledger as heavy as a child. Whoever wanted his balance had to wait until someone turned through the pages. || Stage 0: HAND-WRITTEN LEDGERS
-Then the machines came. First single computers, each one alone, and then mainframes, very large ones. || 1. Single computers, then MAINFRAMES
+Then the machines came. First came standalone computers working on their own, and then very large central machines called mainframes. || 1. Single computers, then MAINFRAMES
 Then the A-T-M. For the first time, you could get money when the bank was closed. || 2. ATM: cash outside banking hours
 Then came electronic clearing, internet banking, and mobile banking. Now the customer had the machine himself, at home and in his pocket. || 3. ELECTRONIC CLEARING · 4. INTERNET BANKING · 5. MOBILE BANKING: the customer's own device
 And today there are machines that learn, artificial intelligence. || 6. AI-driven platforms
@@ -35,7 +35,7 @@ The first is hardware, the machines you can touch. || 1. HARDWARE: machines, dat
 The second is software, the programs that run on them. || 2. SOFTWARE: programs
 And the third is the network, the lines that connect them. || 3. COMMUNICATION NETWORKS: lines
 And over all three there must be governance, which means rules, security, and somebody who is responsible. || Over all: GOVERNANCE · cyber SECURITY · compliance
-You can also divide it by the work. In front, facing the customer, with app and counter, is the front office. || FRONT OFFICE: customer channels
+That was dividing technology by its parts; we can also divide it by the work. In front, facing the customer through the app and counter, is the front office. || FRONT OFFICE: customer channels
 Behind it is the middle office, the people who watch the risk. || MIDDLE OFFICE: risk, analysis
 And at the very back is the back office, where transactions are processed and the accounts are tallied. || BACK OFFICE: processing, reconciliation
 A colleague compares all night what came in with what was entered. Is she in the front, middle or back office? || Matches entries every night → which office? || 6

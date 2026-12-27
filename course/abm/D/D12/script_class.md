@@ -1,6 +1,6 @@
 # D12 · "Twice Tenzin Got It Wrong: The Compliance Officer in a Finance Company" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c2 (23 Dec 2026): past-question gaps filled, mind map added · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D12_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 8 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c2 (23 Dec 2026): past-question gaps filled, mind map added · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D12_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 8 / 9 / 9, fixed · second listen before recording, 27 Dec 2026, r7: 9 / 9.5 / 9.5 / 9.5, mended
 - Syllabus: D6.3 compliance function and CCO in finance companies, compared with banks. Facts with opened sources: `gemini_ABM_SCRIPT_D12_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Brahmani Credit and Brahmani Housing Finance, Durgapur: Debabrata, Indrani.
@@ -18,7 +18,7 @@ N002 · Must every finance company have such a person? That was your question. R
 
 > 1 C: "Every NBFC?" · H: 5 s
 
-N009 · Only from the Middle Layer upwards. On the ground floor these rules do not apply.
+N009 · Only from the Middle Layer upwards. In the Base Layer, on the ground floor, these rules do not apply.
 
 > 1 C: "Compliance Function rules: Middle Layer and Upper Layer only · not the Base Layer"
 
@@ -106,11 +106,11 @@ N023 · And every new product goes over her table before it is sold. After that,
 
 > 1 C: "New product: CCO evaluates before launch · intensive monitoring at least 6 months"
 
-N019 · And when RBI has inspected the company, the answer to RBI always goes through the compliance office. No other department may send it alone.
+N019 · And when RBI has inspected the company, the reply to RBI always goes through the compliance office. No other department may send it alone.
 
 > 1 C: "Reply to RBI's inspection report: necessarily through the compliance office"
 
-N019a · The policy of the compliance office is looked at every year, as in the bank. And once a year she asks where the company could break a rule.
+N019a · The compliance policy is reviewed every year, as in the bank. And once a year she asks where the company could break a rule.
 
 > 1 C: "Policy review: yearly · Compliance risk assessment: yearly"
 
@@ -170,7 +170,7 @@ N040b · Do you remember the second door, three levels in the Middle Layer? RBI 
 
 > 1 C: "Second door closed: 2 levels for Middle and Upper"
 
-N040c · And this work can't be given to an outside firm. Before a big company changes one of these people, RBI must know it five working days earlier.
+N040c · And this work cannot be outsourced. Before a big company changes one of these people, it must tell RBI at least five working days earlier.
 
 > 1 C: "No outsourcing · Middle and Upper: 5 working days' notice to RBI"
 

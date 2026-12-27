@@ -1,6 +1,6 @@
 # D12b · "Before and after" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Registration (4 months, fine), Registrar of Companies (30 days), CERSAI (what, law, fees, no late limit), fraud and how one finds it, paying out by stages, statement, closing the loan (30 days, Rs 5,000 a day), fraud report; second part of the plan of D12
+- Status: **c1.2 LOCKED (27 Dec 2026)** · 10 of 10 past questions of its syllabus points (shared points read in the sister classes too) · last two fresh listeners 8 / 8 / 8.5 / 8.5 and 9 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D5.10 to D5.15 (registration, CERSAI, disbursement, follow-up, closure, frauds).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Purushottam, a man with false deeds (Mr X). Case: Rajulagedda Commercial Bank, Anandapuram: Vaishnavi, Mr Sequeira Pinto.
@@ -36,7 +36,7 @@ N006 · What is recorded there? All mortgages, also the equitable ones.
 
 > 1 C: "ALL MORTGAGES, equitable too"
 
-N007 · It also records hypothecated machines and stock, unpaid bills sold to a factor, which is a company that buys bills, and flats that are still under construction.
+N007 · It also records hypothecated machines and stock, meaning movable goods given as loan security, unpaid bills sold to a factor, which is a company that buys bills, and flats that are still under construction.
 
 > 1 C: "HYPOTHECATION · FACTORED bills · INTANGIBLES · flats UNDER CONSTRUCTION"
 
@@ -98,7 +98,7 @@ N021 · If there was a good reason for the delay, there are four more months. Bu
 
 > 1 C: "Late: 4 more months, FINE up to 10 TIMES the fee"
 
-N022 · Only for a will is there no such limit.
+N022 · Only a will has no such time limit.
 
 > 1 C: "Will: no time limit"
 
@@ -156,7 +156,7 @@ N035 · It gets an encumbrance certificate from the sub-registrar. It shows whet
 
 > 1 C: "ENCUMBRANCE CERTIFICATE from the sub-registrar"
 
-N036 · It compares the deed with the certified copy there. It looks at the tax receipts, and it visits the house.
+N036 · It also compares the deed with the certified copy at the sub-registrar's office, checks the tax receipts, and visits the house.
 
 > 1 C: "CERTIFIED COPY · tax and electricity bills · SITE VISIT · CERSAI"
 
@@ -168,7 +168,7 @@ N038 · The encumbrance certificate.
 
 > 1 C: "Encumbrance certificate"
 
-N039 · And if it was a fraud, the bank must report it to RBI within fourteen days, whatever the amount is.
+N039 · And if the bank actually finds a fraud, it must report it to RBI within fourteen days, whatever the amount is.
 
 > 1 C: "Fraud → report to RBI within 14 DAYS, ANY amount"
 
@@ -262,7 +262,7 @@ N060 · Not before it has registered the mortgage.
 
 > 1 C: "No"
 
-N061 · And Mr Sequeira Pinto, the manager, says, a fraud below one lakh does not have to be reported to RBI. Is that right?
+N061 · Finally, her branch manager, Mr Sequeira Pinto, says a fraud below one lakh does not have to be reported to RBI. Is that right?
 
 > 1 C: "Q4. Fraud below Rs 1 lakh → report to RBI?" · H: 6 s
 

@@ -23,12 +23,12 @@ What is the shortest time? Seven days. RBI has fixed it. || SHORTEST: 7 DAYS (RB
 And the longest? For that, RBI has no rule. The banks usually stop at ten years. || LONGEST: usually 10 YEARS (the bank's own policy)
 Both have been asked again and again. Seven days, ten years. || 7 days · 10 years: asked often
 Siddappa's two lakh is a normal deposit. For very large ones, a bank may offer a rate of its own. They are called bulk deposits, and they begin at three crore rupees in one deposit. || BULK deposit: Rs 3 CRORE and above in one deposit
-And there is a close cousin for people who do not know the exact withdrawal date. They say, I will tell you one banking day before. That is a notice deposit. || NOTICE deposit: at least ONE full banking day's notice
+And there is a similar option for people who do not know the exact withdrawal date. They say, I will tell you one banking day before. That is a notice deposit. || NOTICE deposit: at least ONE full banking day's notice
 A cousin working in Muscat wants to join in. With foreign earnings from there, in an N-R-E, Non-Resident External, deposit, he must keep the money for at least one year. || NRE term deposit: at least 1 YEAR · free of Indian income tax · may go back abroad
-For his Indian income, like rent from Davanagere, in an N-R-O, Non-Resident Ordinary, deposit, seven days are enough. || NRO: 7 DAYS · Indian income · interest is taxed
+For his Indian income, like rent from Davanagere, he can use an N-R-O, Non-Resident Ordinary, deposit, where seven days is enough. || NRO: 7 DAYS · Indian income · interest is taxed
 And if he wants to keep it in dollars, there is the Foreign Currency Non-Resident deposit, F-C-N-R. At least one year, and at most five. || FCNR(B): deposit kept in FOREIGN CURRENCY · 1 to 5 YEARS
 Three deposits. Four days, eight months in N-R-E, nine years at home. Which of them are possible? || 4 days · NRE 8 months · domestic 9 years: which are possible? || 9
-Only the nine years. Four days are too short, and N-R-E needs one year. || Domestic, 9 years
+Only the nine years. Four days is too short, and N-R-E needs one year. || Domestic, 9 years
 ## Who says how much?
 What do I get, asks Siddappa? Seven per cent for one year. Has RBI fixed that? No. Each bank does it by itself, by a policy of its board. || RATE: each BANK decides, by a Board-approved policy
 Is he sixty already? Then a little more. Senior citizens may get a higher rate. || SENIOR CITIZEN: higher rate possible
@@ -48,7 +48,7 @@ Two per cent. So after three months, a hundred and two thousand rupees. || 1,00,
 And in the next quarter it is again two per cent, but now of a hundred and two thousand. How much is there after six months? || 1,02,000 × 1.02 = ? || 16
 One lakh four thousand and forty. The forty rupees are the interest on the interest. || 1,04,040
 In a formula, you take one plus the quarterly rate, raise it to the power of the number of quarters, and then multiply by the deposit amount. || A = P × (1 + r ÷ 4) ^ (number of quarters)
-On your calculator you type one point zero two, press multiply once, and then press equals once for each further quarter. At the end you multiply by the deposit. || Keys: 1.02 × = = = ... × P
+On a basic desk calculator, you type one point zero two, press multiply once, and then press equals once for each further quarter. At the end you multiply by the deposit. || Keys: 1.02 × = = = ... × P
 The more often it is added, the better for him. || More frequent compounding → more interest
 Four banks pay the same eight per cent. One adds the interest each month, one each quarter, one twice a year, one once. Where does Siddappa get the most? || Monthly · quarterly · half-yearly · yearly: highest return? || 7
 Where it is added each month. || Monthly

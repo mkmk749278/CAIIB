@@ -70,7 +70,7 @@ N014 · Companies may use it, banks, and the government as well.
 
 > 1 C: "Users: companies · banks · GOVERNMENT"
 
-N015 · Since August twenty twenty-one it works on every day, also on Sundays. Before, no salary came on a holiday.
+N015 · Since August twenty twenty-one, it works every day, including Sundays. Before that, no salary came on a holiday.
 
 > 1 C: "EVERY day since 1 AUGUST 2021"
 
@@ -96,7 +96,7 @@ N020 · No. You must have allowed it, once, in writing or in the app. This permi
 
 > 1 C: "MANDATE: the customer's permission for debits"
 
-N021 · The mandate takes a short route: the collecting company's bank sends it off, and that bank is called the sponsor bank.
+N021 · The mandate takes a short route: the collecting company's bank, called the sponsor bank, sends it to N-P-C-I.
 
 > 1 C: "1. SPONSOR bank (of the company) sends it"
 
@@ -218,7 +218,7 @@ N049 · Below it are the operating units, banks and others, who bring in the cus
 
 > 1 C: "OPERATING UNITS (BBPOUs): banks and non-banks"
 
-N050 · They no longer need separate permission from RBI, though any operating unit that is not a bank must keep customers' money in a separate account meant only for this.
+N050 · They no longer need separate permission from RBI, though any non-bank operating unit must keep customers' money in a separate dedicated account.
 
 > 1 C: "Banks, payment aggregators: no separate RBI authorisation · non-banks: ESCROW account"
 
@@ -248,7 +248,7 @@ N056 · And a bill to a company. The bill payment system.
 
 > 1 C: "One bill → BBPS"
 
-N057 · A company pays dividends to nine thousand shareholders. A grandmother draws cash at the agent. A student pays the hostel's electricity. Which names?
+N057 · A company pays dividends to nine thousand shareholders. A grandmother draws cash at the agent. A student pays the hostel's electricity. Which system fits each one?
 
 > 1 C: "Dividends to 9,000 · grandmother's cash · electricity bill → which systems?" · H: 14 s
 
@@ -290,7 +290,7 @@ N066 · And a village agent was ill for four months. What must happen before he 
 
 > 1 C: "Q4. Agent idle for 4 months → ?" · H: 7 s
 
-N067 · His papers must be checked again.
+N067 · His K-Y-C papers must be checked again.
 
 > 1 C: "Fresh KYC by the acquiring bank"
 

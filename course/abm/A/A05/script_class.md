@@ -1,6 +1,6 @@
 # A05 · "When One Giant Loan Spoils the Average: Median, Quartiles, and Mode" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A05_r1.md`), corrected by Claude; every sum checked · blind listening r1 7/7/8/7, every point fixed, r2 asked · second listen before recording, 27 Dec 2026, r9: 7 / 8.5 / 9 / 8.5, mended, heard again
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A05_r1.md`), corrected by Claude; every sum checked · blind listening r1 7/7/8/7, every point fixed, r2 asked · second listen before recording, 27 Dec 2026, r9: 7 / 8.5 / 9 / 8.5, mended, heard again · 27 Dec 2026, r10: 7 / 9 / 9 / 8, mended, heard again
 - Syllabus: A3.5, A3.6. Facts with opened sources: `gemini_ABM_SCRIPT_A05_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Chambal Bank, Kota: Sangeeta, Pankaj, Manish.
@@ -80,7 +80,7 @@ N017 · On your basic calculator, type twenty-one, plus, twenty-five, equals, di
 
 > 17 N: "Calc: 21 + 25 = ÷ 2 = 23"
 
-N018 · Never pick the middle number before sorting: papers print the figures in jumbled order, and whoever skips the sort loses the mark.
+N018 · Never pick the middle number before sorting: exam papers print the figures in jumbled order, and whoever skips the sort loses the mark.
 
 > 18 C: "Rule 1: Always sort smallest to largest before finding the median"
 
@@ -117,7 +117,7 @@ N025a · When your data is just a plain list of numbers rather than a grouped ta
 
 > 1 C: "Plain list: Q1 at (n + 1) ÷ 4 · Q3 at 3(n + 1) ÷ 4"
 
-N025b · Here are eleven customer waiting times, already sorted. First two, three and five. Then six, eight and nine. Then ten, twelve and fifteen. And last eighteen and twenty. What are the first and third quartiles?
+N025b · Write down these eleven customer waiting times as I read them. They are already sorted. First two, three and five. Then six, eight and nine. Then ten, twelve and fifteen. And last eighteen and twenty. What are the first and third quartiles?
 
 
 > 1 B: "2, 3, 5, 6, 8, 9, 10, 12, 15, 18, 20 · n = 11 · Q1 = ? · Q3 = ?" · H: 25 s
@@ -295,7 +295,7 @@ N066 · That means our fraction equals zero point six. On top we have f-one minu
 
 > 66 B: "(f1 − 12) ÷ (2f1 − 28) = 0.6"
 
-N067 · Now cross-multiply one side at a time, keeping f-one minus twelve on the left. Multiply zero point six into both terms on the right: zero point six times two f-one is one point two f-one, and zero point six times twenty-eight is sixteen point eight, giving one point two f-one minus sixteen point eight.
+N067 · Now write a short equation. On the left, f-one minus twelve. On the right, zero point six times the bracket, two f-one minus twenty-eight. Then open the bracket: zero point six times two f-one is one point two f-one, and zero point six times twenty-eight is sixteen point eight, giving one point two f-one minus sixteen point eight.
 
 > 67 B: "f1 − 12 = 1.2 f1 − 16.8"
 
@@ -407,7 +407,7 @@ N093 · Twenty point five lakh. Because Kota's brackets are inclusive with a gap
 
 > 93 C: "Q1 Ans: L = 20.5 (not 21 — inclusive gap adjustment)"
 
-N094 · Question two: using that same sixty-account Kota table with the true lower boundary of twenty point five and width ten, calculate the grouped median overdraft limit in lakh rupees.
+N094 · Question two: take that same sixty-account Kota table. The true lower boundary is twenty point five, and the width is ten. The count before the median class is sixteen, and the median class itself has twenty accounts. Calculate the grouped median overdraft limit in lakh rupees.
 
 > 94 B: "Q2: Kota Table on board (L = 20.5, N/2 = 30, cf = 16, f = 20, h = 10) → Find Median" · H: 40 s
 
@@ -415,7 +415,7 @@ N095 · Thirty minus preceding cumulative frequency sixteen equals fourteen; fou
 
 > 95 C: "Q2 Ans: 20.5 + (14 ÷ 20) × 10 = ₹27.5L"
 
-N096 · Question three: on that same Kota table standing on the board, the twenty-one to thirty bracket also holds the highest count of twenty accounts. Find the grouped mode in lakh rupees.
+N096 · Question three: on that same Kota table, the twenty-one to thirty bracket also holds the highest count, twenty accounts. There are twelve just before it, and eighteen just after it. Find the grouped mode in lakh rupees.
 
 > 96 B: "Q3: Modal class 21–30 (L = 20.5, f1 = 20, f0 = 12, f2 = 18, h = 10) → Find Mode" · H: 40 s
 
@@ -463,7 +463,7 @@ N106 · The second quartile, marking the fiftieth percentile right in the centre
 
 N107 · Question three: over six days, a clearing desk logs daily cheque returns as nine, eleven, twelve, eleven, fifteen, and twelve. What is the mode of this series?
 
-> 107 B: "Q3: 9, 11, 12, 11, 15, 12 → Find Mode" · H: 7 s
+> 107 B: "Q3: 9, 11, 12, 11, 15, 12 → Find Mode" · H: 10 s
 
 N108 · Both eleven and twelve — the series is bimodal because both appear twice, and you must never average them into eleven point five.
 

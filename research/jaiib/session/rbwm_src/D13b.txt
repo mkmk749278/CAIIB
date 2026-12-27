@@ -17,7 +17,7 @@ That gives one lakh eight thousand two hundred and forty-three rupees. || = Rs 1
 With interest once a year, it would have been one lakh eight thousand. || Once a year: Rs 1,08,000
 So here is the rule. Divide the yearly rate by the number of times in a year, and multiply the years by the same number. || RATE ÷ m · YEARS × m
 Half-yearly means two times a year, quarterly means four times, and monthly means twelve. || HALF-YEARLY m = 2 · QUARTERLY m = 4 · MONTHLY m = 12
-Quarterly means every three months. A past exam question offered every six months, and that was wrong. || Quarterly = every 3 MONTHS (not 6)
+Quarterly means every three months. A past exam question gave every six months as an option, and that was wrong. || Quarterly = every 3 MONTHS (not 6)
 A deposit runs for three years at eight per cent, with quarterly compounding. What rate do you use each time, and how many times? || 8 %, 3 years, quarterly → rate each time? · how many times? || 9
 Two per cent, twelve times. || 2 %, 12 times
 The more often the interest is added, the more you get. But the gain becomes smaller and smaller. From monthly to daily it is very little. || More often = more, but the gain gets smaller
@@ -27,7 +27,7 @@ Monthly. || Monthly
 ## The true rate
 So how can we compare two deposits fairly? We need the true yearly rate. It is called the effective annual rate, E-A-R. || EFFECTIVE ANNUAL RATE (EAR): the true yearly rate
 For Shalini's quarterly deposit it is eight point two four per cent, although the receipt says eight. || 8 % quarterly → EAR 8.24 %
-How do we find it? One point zero two, times one point zero two, and again, until it stands there four times. Then subtract one. What is left, we read as a per cent. || EAR = (1 + r ÷ m) to the power m − 1
+How do we find it? Multiply one point zero two by itself so it appears four times. Then subtract one. What is left, we read as a per cent. || EAR = (1 + r ÷ m) to the power m − 1
 Now you, with the calculator. Twelve per cent a year, compounded quarterly. So each quarter it is three per cent. Write one point zero three four times, multiply, and subtract one. Pause the video if you need more time. What is the effective annual rate? || 12 % quarterly: 1.03 × 1.03 × 1.03 × 1.03 − 1 = ? || 26
 Twelve point five five per cent. || 1.1255 − 1 = 12.55 %
 And here is a surprise. A credit card charges four per cent a month. On paper that is forty-eight per cent a year. But the effective annual rate is about sixty. || 4 % a month: nominal 48 % → EAR about 60 %
@@ -50,7 +50,7 @@ The second one has earned interest for one year. It is eleven thousand. || Middl
 And the first one has earned interest for two years. It is twelve thousand one hundred. || First: 12,100
 How much is that all together? || 10,000 + 11,000 + 12,100 = ? || 8
 Thirty-three thousand one hundred. || Rs 33,100
-The formula gives the same result. It has three steps. Take one plus the rate, and multiply it once for each year. Subtract one. And divide what is left by the rate. || FUTURE VALUE = A × [(1 + r)ⁿ − 1] ÷ r
+The formula gives the same result. First, find the factor in three steps: take one plus the rate and multiply it once for each year, subtract one, and divide what is left by the rate. Then multiply by the yearly payment. || FUTURE VALUE = A × [(1 + r)ⁿ − 1] ÷ r
 Here that is one point three three one, minus one, divided by zero point one. The result is three point three one. Multiply it by ten thousand. || (1.331 − 1) ÷ 0.1 = 3.31
 And if she pays at the beginning of each year? Then every payment earns interest for one year more, so we multiply the whole result by one plus the rate, here, one point one. || ANNUITY DUE = ordinary × (1 + r)
 How much is thirty-three thousand one hundred, multiplied by one point one? || 33,100 × 1.1 = ? || 8
@@ -71,7 +71,7 @@ Thirty thousand rupees now. || Rs 30,000 now
 One last use of present value. A man wants to buy a coconut press for his shop. Is it worth the money? We take the present value of all that the press will bring, and compare it with what it costs today. || NET PRESENT VALUE (NPV)
 The present value of the income, minus the cost, is called the net present value, N-P-V. || NPV = present value of all that comes in − cost today
 If the net present value is above zero, the business should buy the machine. If it is below zero, it should not. || NPV above 0: YES · below 0: NO
-His press costs one lakh rupees. After two years it brings in one lakh thirty thousand, one time. The rate is ten per cent. || Cost 1,00,000 · brings 1,30,000 in 2 years · 10 %
+His press costs one lakh rupees. After two years it brings in one lakh thirty thousand, in one lump sum. The rate is ten per cent. || Cost 1,00,000 · brings 1,30,000 in 2 years · 10 %
 For two years at ten per cent, the factor is one point one times one point one, which is one point two one. Divide one lakh thirty thousand by it. What is it worth today, and should he buy the press? || 1,30,000 ÷ 1.21 = ? → buy? || 16
 It is worth about one lakh seven thousand. That is seven thousand more than the cost, so he should buy it. || 1,07,438 − 1,00,000 = + Rs 7,438 → yes
 And if the machine can still be sold at the very end? That amount is called the terminal value. We bring it back to today's value too, and add it. || TERMINAL VALUE: worth at the end of the period

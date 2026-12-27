@@ -74,7 +74,7 @@ N015 · We can also ask the other way round. How much rent do I get each year, a
 
 > 1 C: "GROSS RENTAL YIELD = yearly rent ÷ price × 100"
 
-N016 · A plot costs forty-five lakh, and the house on it thirty-five lakh. The rent is forty-eight thousand rupees a month.
+N016 · A plot costs forty-five lakh, and the house on it costs thirty-five lakh. The rent is forty-eight thousand rupees a month.
 
 > 1 C: "Plot 45 + building 35 = 80 lakh · rent Rs 48,000 a month"
 
@@ -240,7 +240,7 @@ N054 · The builder must show him the approved plans, and the dates when each st
 
 > 1 C: "RERA: builder shows sanctioned plans, stages, dates"
 
-N055 · And every three months the builder must update the web page of the authority. How many flats are sold, and how far is the building?
+N055 · And every three months the builder must update the authority's web page, showing how many flats are sold and how far the construction has progressed.
 
 > 1 C: "Web page of the authority, updated every QUARTER"
 
@@ -290,7 +290,7 @@ N066 · Fifty lakh. Thirty lakh for the first belt, and twenty lakh for the seco
 
 > 1 C: "30 lakh + 20 lakh"
 
-N067 · And Mrs Rego Pinto, the manager, says, land loses two per cent of its value every year. Is that right?
+N067 · Finally, the branch manager, Mrs Rego Pinto, says land loses two per cent of its value every year. Is that right?
 
 > 1 C: "Q4. Land loses 2 % a year?" · H: 5 s
 

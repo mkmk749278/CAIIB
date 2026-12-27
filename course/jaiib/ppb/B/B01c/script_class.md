@@ -1,6 +1,6 @@
 # B01c · "A Drawer Full of Bills" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Third part of B01 (factoring, forfaiting, export credit, commercial paper, credit enhancement, acquisition and digital loans)
+- Status: **c1.6 LOCKED (27 Dec 2026)** · 8 of 8 past questions · last two fresh listeners 8.5 / 8 / 9 / 9 and 8 / 8 / 9 / 8 (clarity, flow, exam, keep watching)
 - Syllabus: B1.7 (other credit facilities).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Rudresh (bakery), Meher (exports granite tables). Case: Panchaganga Commercial Bank, Kolhapur: Ketaki, Dilip, Shabnam, Mr Oswal.
@@ -36,7 +36,7 @@ N006 · He writes the reminders too, and he keeps the list of who owes what. The
 
 > 1 C: "Also: collection · sales ledger"
 
-N007 · It is meant for short-term bills, up to three or six months.
+N007 · It is meant for short-term bills, usually three to six months.
 
 > 1 C: "Short-term: up to 90–180 days"
 
@@ -178,7 +178,7 @@ N039 · Two. Too small, and too long.
 
 ## When the rating is too low, and two newer loans
 
-N040 · So the market looks at one thing, the credit rating. And what if the rating is not good enough? Then the company comes back to a bank after all, and the bank can help. A housing company wants to sell bonds, and its rating is a little too low.
+N040 · So the market looks at one thing, the credit rating. And what if the rating is not good enough? Then the company comes back to a bank after all, and the bank can help. A housing company wants to borrow from investors by selling bonds, and its rating is a little too low.
 
 > 1 C: "Bond rating too low"
 
@@ -296,7 +296,7 @@ N067 · With it the seller loses, if the buyer does not pay. Without it the fact
 
 > 1 C: "Seller bears · factor bears · Memory 3: credit before shipment?" · H: 5 s
 
-N068 · Pre-shipment, or packing credit. And the last. What does E-C-G-C not do?
+N068 · Pre-shipment, or packing credit. And the last. Does E-C-G-C insure exports, or does it fix the interest rate?
 
 > 1 C: "Packing credit · Memory 4: not a task of ECGC?" · H: 6 s
 
@@ -304,7 +304,7 @@ N069 · Fix the interest.
 
 > 1 C: "Interest rates"
 
-N070 · Rudresh sums it up for his wife on the phone. I sold the bills, eighty now and the rest later. If the hotel dies, it is not my funeral. For the big machines the brother with the French name, forfaiting, does it, and he pays the whole amount, less the interest. The lady with the tables gets money for the stone before she has polished it.
+N070 · Rudresh sums it up for his wife on the phone. I sold the bills, eighty now and the rest later. If the hotel fails to pay, it is not my loss. For big export machines there is the brother with the French name, forfaiting, and he pays the whole amount, less the interest. The lady with the tables gets money for the stone before she has polished it.
 
 > 1 M: centre "B01c: other ways to money" · "Factoring: short bills, about 80 % now, with or without recourse, fund based" · "Two-factor: export factor pays, import factor takes the risk and collects" · "Forfaiting: exports, long, 100 % less discount, always without recourse" · "Export credit: pre-shipment (packing), post-shipment · ECGC insures, does not fix interest" · "CP: Rs 5 lakh, 7 days – 1 year, A3, no Rs 4 crore rule" · "PCE: part of a bond of HFC / NBFC · acquisition finance: non-financial companies · app loan: cooling-off"
 

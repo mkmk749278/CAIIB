@@ -24,7 +24,7 @@ N003 · One answer first, and then we travel along the line.
 
 ## The police of the road
 
-N004 · Nobody in this country may open a road for money, without asking RBI.
+N004 · Nobody in this country can start a road for money without RBI's permission.
 
 > 1 C: "Nobody may run a PAYMENT SYSTEM without RBI's AUTHORISATION"
 
@@ -54,7 +54,7 @@ N010 · No. The bank has to answer for it.
 
 ## The builder of the roads
 
-N011 · RBI watches. But who builds? Most of them were built by one company. The National Payments Corporation of India, N-P-C-I.
+N011 · RBI watches these payment roads. But who builds them? Most of them were built by one company. The National Payments Corporation of India, N-P-C-I.
 
 > 1 C: "NATIONAL PAYMENTS CORPORATION OF INDIA (NPCI)"
 
@@ -66,7 +66,7 @@ N013 · In December two thousand eight, with ten large banks as owners.
 
 > 1 C: "December 2008 · 10 promoter banks"
 
-N014 · And it is not there to make a profit. In the company law, this is a Section eight company. In old books, Section twenty-five.
+N014 · And it is set up not to make a profit. Under company law, this is a Section eight company, called Section twenty-five in older books.
 
 > 1 C: "NOT-FOR-PROFIT: SECTION 8 company (old: section 25)"
 
@@ -212,7 +212,7 @@ N048 · It began in Delhi in February two thousand eight.
 
 > 1 C: "Began: NEW DELHI region, FEBRUARY 2008"
 
-N049 · Since October twenty twenty-five the pictures no longer wait for a certain hour. They run all day, from nine to three.
+N049 · Since October twenty twenty-five, the cheque pictures no longer wait for a fixed clearing hour; they run all day, from nine to three.
 
 > 1 C: "Since 4 OCTOBER 2025: CONTINUOUS clearing · cheques sent 9 AM to 3 PM"
 
@@ -226,7 +226,7 @@ N051 · The paper.
 
 ## Birthdays
 
-N052 · Exam questions often ask you to match payment systems with their launch years, and remembering four is enough.
+N052 · Since we just heard two thousand eight for cheque truncation, here are the four launch years that exam questions often ask you to match.
 
 > 1 C: "Match: system and year"
 
@@ -276,7 +276,7 @@ N063 · And while we look into it, the money comes back to your account, within 
 
 > 1 C: "Bank credits the amount within 10 WORKING DAYS · decides within 90 DAYS"
 
-N064 · These are the rules until the end of twenty twenty-six. From January twenty twenty-seven, the three and the seven working days both become five calendar days. So look at the date in the question.
+N064 · These are the rules until the end of twenty twenty-six. From January twenty twenty-seven, both the three-working-day and seven-working-day limits are replaced by a single window of five calendar days, so check the date in the question.
 
 > 1 C: "New rules from 1 JANUARY 2027 (issued, coming)"
 

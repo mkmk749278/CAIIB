@@ -1,6 +1,6 @@
 # D14 · "The same every month" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · EMI: formula with given factor, interest and principal in the first instalment, total interest, table, loan from the instalment, balance later, change of rate, pre-EMI interest; whole plan of D14
+- Status: **c1.2 LOCKED (27 Dec 2026)** · 19 of 19 past questions of its syllabus points (shared points read in the sister classes too) · last two fresh listeners 9 / 9 / 9.5 / 9 and 9 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D7.4 (EMI and amortisation).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Purushottam. Case: Naguleru Commercial Bank, Karempudi: Sushma, Mr D'Costa Rao.
@@ -228,13 +228,13 @@ N052 · Less.
 
 > 1 C: "Less"
 
-N053 · That same reverse formula also tells us how much somebody still owes, we simply take n as the number of months left.
+N053 · That same reverse formula also tells us how much somebody still owes, because the remaining loan is what the leftover instalments pay off; we simply take n as the number of months left.
 
 > 1 C: "OUTSTANDING balance = instalment × (F − 1) ÷ (r × F), with n = months LEFT (asked: 60 of 240 paid)"
 
 ## If the rate changes
 
-N054 · Purushottam has a floating rate. That means, the bank may change it during the loan, up or down. What happens if it rises?
+N054 · Now suppose Purushottam has a floating rate, which means the bank may change the rate up or down during the loan. What happens if it rises?
 
 > 1 C: "Floating rate rises"
 
@@ -272,7 +272,7 @@ N062 · Now some practice. In Karempudi, Sushma of Naguleru Commercial Bank has 
 
 > 1 C: "Case: Naguleru Commercial Bank, Karempudi · Sushma · loan Rs 1 lakh, 10 %, 12 months"
 
-N063 · His instalment is eight thousand seven hundred and ninety-two rupees. How much of the first one is interest?
+N063 · His instalment is eight thousand seven hundred and ninety-two rupees. How much of the first instalment is interest?
 
 > 1 C: "Q1. EMI 8,792 · interest in month 1 = 1,00,000 × 10 % ÷ 12 = ?" · H: 10 s
 
@@ -296,7 +296,7 @@ N068 · Five thousand five hundred and four.
 
 > 1 C: "Rs 5,504"
 
-N069 · And Mr D'Costa Rao, the manager, puts ten per cent into the formula for r. What is wrong with that?
+N069 · Finally, the branch manager, Mr D'Costa Rao, puts ten per cent into the formula for r. What is wrong with that?
 
 > 1 C: "Q4. r = 10 % in the EMI formula → ?" · H: 6 s
 

@@ -1,6 +1,6 @@
 # C28 · "Selling a Stressed Loan: ARCs, Security Receipts, and Swiss Challenge" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C28_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8.5 / 9 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C28_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8.5 / 9 / 9 / 9, fixed · second listen before recording, 27 Dec 2026, r7: 8.5 / 8.5 / 9.5 / 9, mended
 - Syllabus: C8.5 transfer of stressed loans, ARCs, security receipts, Swiss Challenge. Facts with opened sources: `gemini_ABM_SCRIPT_C28_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Bhogawati Commercial Bank, Solapur: Kedar, Mandakini; Kundalika Looms.
@@ -28,7 +28,7 @@ N006 · First, which loans are these? RBI calls them stressed loans.
 
 > 1 C: "Which loans?"
 
-N007 · It means a loan that is already an NPA, or one that is late and on the way there, an SMA.
+N007 · It means a loan that is already an NPA, or one that is overdue and on the way there, a Special Mention Account, or SMA.
 
 > 1 C: "Stressed loan = SMA or NPA"
 
@@ -105,11 +105,11 @@ N022a · And the ARC must put its own money into these papers too, so that it al
 
 > 1 C: "ARC's own share: 15 % of sellers' holding or 2.5 % of all SRs, whichever is higher" [para 81]
 
-N023 · So the bank must not value it too high. In our books it is the lower of two figures: what the ARC says it is worth today, or the book value of the loan on the day we sold it.
+N023 · So the bank must not value this Security Receipt too high. In our books it is the lower of two figures: what the ARC says it is worth today, or the book value of the loan on the day we sold it.
 
 > 1 C: "Value in the books: lower of (a) value by the ARC's NAV · (b) net book value at transfer"
 
-N024 · An ARC gets five years to recover, and sometimes eight. If the paper is still unpaid after that, it is a loss asset, and the bank provides one hundred per cent.
+N024 · An ARC normally gets five years to recover, and it can go up to eight. If the paper is still unpaid after that, it is a loss asset, and the bank provides one hundred per cent.
 
 > 1 C: "Not redeemed by the end of 5 (or 8) years → loss asset, 100 %"
 
@@ -171,7 +171,7 @@ N041 · If the buyer is another bank, there is no such question. A bank or a fin
 
 > 1 C: "Buyer is a bank or NBFC → full price in cash"
 
-N042 · Now you. A paper mill owes a bank ninety crore rupees. The bank has set aside forty-five crore.
+N042 · Now you try one. A paper mill owes a bank ninety crore rupees. The bank has set aside forty-five crore.
 
 > 1 C: "Paper mill: outstanding ₹90 crore · provision ₹45 crore"
 
@@ -233,7 +233,7 @@ N052 · When must a bank do this? If it has talked to only one buyer, and the bo
 
 > 1 C: "Mandatory 1: bilateral deal + all lenders' exposure ₹100 crore or more"
 
-N053 · There is a second case. The lenders have an Inter-Creditor Agreement, and with seventy-five per cent by value and sixty per cent by number, they decide that all of them will sell and go. Then the Swiss Challenge is a must for any amount.
+N053 · There is a second case. The lenders have an Inter-Creditor Agreement, and with seventy-five per cent by value and sixty per cent by number, they decide that all of them will sell the loan and exit. Then the Swiss Challenge is a must for any amount.
 
 > 1 C: "Mandatory 2: all lenders exit together under an ICA (75 % by value, 60 % by number) → any amount"
 
@@ -307,7 +307,7 @@ N072 · No. With that letter, it is not a true sale.
 
 N073 · Now from memory. We sell to an ARC. When do we have a profit, and how much is it? What is the minimum step in a Swiss Challenge? And when is the auction a must?
 
-> 1 C: "1. Profit on a sale to an ARC? · 2. Minimum mark-up? · 3. When is Swiss Challenge a must?" · H: 20 s
+> 1 C: "1. Profit on a sale to an ARC? · 2. Minimum mark-up? · 3. When is Swiss Challenge a must?" · H: 25 s
 
 N074 · Only when the cash is more than the net book value, and only the difference. Five to fifteen per cent of the base bid.
 

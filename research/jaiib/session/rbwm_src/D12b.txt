@@ -14,7 +14,7 @@ In the past, often it could not. Today it looks into a central register, and tha
 The register is called CERSAI. The full name is long. It is the Central Registry of Securitisation, Asset Reconstruction and Security Interest of India. || CENTRAL REGISTRY OF SECURITISATION ASSET RECONSTRUCTION AND SECURITY INTEREST OF INDIA (CERSAI) (asked 13 times)
 It was set up under the SARFAESI Act of two thousand two, and it is a government company. || Under the SARFAESI ACT, 2002 (Section 20) · a GOVERNMENT company
 What is recorded there? All mortgages, also the equitable ones. || ALL MORTGAGES, equitable too
-It also records hypothecated machines and stock, unpaid bills sold to a factor, which is a company that buys bills, and flats that are still under construction. || HYPOTHECATION · FACTORED bills · INTANGIBLES · flats UNDER CONSTRUCTION
+It also records hypothecated machines and stock, meaning movable goods given as loan security, unpaid bills sold to a factor, which is a company that buys bills, and flats that are still under construction. || HYPOTHECATION · FACTORED bills · INTANGIBLES · flats UNDER CONSTRUCTION
 And what is the purpose? Nobody should get several loans on the same property. || Purpose: prevents several loans on ONE property
 A bank that has not registered its security there cannot use SARFAESI to take over and sell the property without going to court. || Not registered → no SARFAESI action
 And a bank that has registered it comes before all other creditors, even before the tax office. || Registered → PRIORITY, also over taxes
@@ -30,7 +30,7 @@ There is also a much older register, the office of the sub-registrar. There the 
 Every deed about land or a house worth a hundred rupees or more must be registered there. || Rights in immovable property from Rs 100: registration COMPULSORY
 It must be done within four months from the day on which it was signed. || within 4 MONTHS of signing (asked 4 times)
 If there was a good reason for the delay, there are four more months. But then the fine can be up to ten times the fee. || Late: 4 more months, FINE up to 10 TIMES the fee
-Only for a will is there no such limit. || Will: no time limit
+Only a will has no such time limit. || Will: no time limit
 A deed was signed on the tenth of January. Until which date can it be registered without a fine? || Signed 10 January → until? || 6
 Until the tenth of May. || 10 May
 And there is a third place to register if the borrower is a company: if a company mortgages its own property, the bank's claim, called a charge, must also be registered with the Registrar of Companies, within thirty days. || COMPANY's own property: also REGISTRAR OF COMPANIES, within 30 DAYS (Section 77)
@@ -45,10 +45,10 @@ Or the valuer writes double the real value, and gets a share for it. || INFLATED
 Or the borrower does not even exist. || FICTITIOUS borrower
 How does a bank protect itself? It checks the chain of owners for the last thirteen to thirty years. || Check the CHAIN of title, 13 to 30 years
 It gets an encumbrance certificate from the sub-registrar. It shows whether there is already a loan or another claim on the house. || ENCUMBRANCE CERTIFICATE from the sub-registrar
-It compares the deed with the certified copy there. It looks at the tax receipts, and it visits the house. || CERTIFIED COPY · tax and electricity bills · SITE VISIT · CERSAI
+It also compares the deed with the certified copy at the sub-registrar's office, checks the tax receipts, and visits the house. || CERTIFIED COPY · tax and electricity bills · SITE VISIT · CERSAI
 Which certificate shows whether there is already a loan or another claim on a house? || Shows existing charges on a house → which paper? || 6
 The encumbrance certificate. || Encumbrance certificate
-And if it was a fraud, the bank must report it to RBI within fourteen days, whatever the amount is. || Fraud → report to RBI within 14 DAYS, ANY amount
+And if the bank actually finds a fraud, it must report it to RBI within fourteen days, whatever the amount is. || Fraud → report to RBI within 14 DAYS, ANY amount
 And the law protects the home buyer from fraud too. Once the builder has signed an agreement to sell a flat, he may not mortgage this flat any more. || RERA: after an agreement for sale the builder may NOT mortgage that flat
 ## Paying out
 Now back to an honest customer. Purushottam's flat is still under construction. Does the builder get the whole loan now? || Flat under construction: all the money at once?
@@ -73,7 +73,7 @@ A company has mortgaged its own warehouse. Within how many days must this be reg
 Within thirty days. || 30 days
 Her bank forgot to register a mortgage in CERSAI, and now it wants to use SARFAESI. Can it? || Q3. No CERSAI entry → SARFAESI? || 5
 Not before it has registered the mortgage. || No
-And Mr Sequeira Pinto, the manager, says, a fraud below one lakh does not have to be reported to RBI. Is that right? || Q4. Fraud below Rs 1 lakh → report to RBI? || 6
+Finally, her branch manager, Mr Sequeira Pinto, says a fraud below one lakh does not have to be reported to RBI. Is that right? || Q4. Fraud below Rs 1 lakh → report to RBI? || 6
 No. Every fraud must be reported. || Yes, every fraud
 ## Five questions, the way they come in the paper
 Five questions from past papers now. One. The name CERSAI begins with two words. What are they? || 1. CERSAI: the full name begins with? || 6

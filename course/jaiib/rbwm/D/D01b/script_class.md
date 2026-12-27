@@ -40,7 +40,7 @@ N007 · But the bank may sell such products for other companies. Then it is only
 
 > 1 C: "As an AGENT: may SELL them · FEE only · NO risk"
 
-N008 · As an agent, the bank can also help the customer later, for example by taking up a complaint on their behalf first.
+N008 · As an agent, the bank can also help the customer later, for example by taking up their complaint first.
 
 > 1 C: "Agency: marketing, sale, first help with complaints, service"
 
@@ -136,7 +136,7 @@ N030 · Sometimes one plan covers all that the client has, the investments, the 
 
 > 1 C: "PRIVATE WEALTH MANAGEMENT: one plan for the client's whole wealth"
 
-N031 · If the client has money in several countries, it becomes global wealth management. It covers investment, accounts, tax and inheritance in all of them.
+N031 · If the client has money in several countries, it becomes global wealth management, covering investments, accounts, tax, and inheritance across all those countries.
 
 > 1 C: "GLOBAL WEALTH MANAGEMENT: investment, accounting, tax, estate, across countries"
 
@@ -234,7 +234,7 @@ N053 · And you must ask how much risk he took for it.
 
 > 1 C: "And with how much RISK?"
 
-N054 · How strongly the returns go up and down is measured by the standard deviation.
+N054 · How strongly the returns swing up and down is measured by standard deviation, so a higher number means more risk.
 
 > 1 C: "STANDARD DEVIATION: how much it swings"
 

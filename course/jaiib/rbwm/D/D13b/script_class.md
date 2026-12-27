@@ -48,7 +48,7 @@ N009 · Half-yearly means two times a year, quarterly means four times, and mont
 
 > 1 C: "HALF-YEARLY m = 2 · QUARTERLY m = 4 · MONTHLY m = 12"
 
-N010 · Quarterly means every three months. A past exam question offered every six months, and that was wrong.
+N010 · Quarterly means every three months. A past exam question gave every six months as an option, and that was wrong.
 
 > 1 C: "Quarterly = every 3 MONTHS (not 6)"
 
@@ -86,7 +86,7 @@ N018 · For Shalini's quarterly deposit it is eight point two four per cent, alt
 
 > 1 C: "8 % quarterly → EAR 8.24 %"
 
-N019 · How do we find it? One point zero two, times one point zero two, and again, until it stands there four times. Then subtract one. What is left, we read as a per cent.
+N019 · How do we find it? Multiply one point zero two by itself so it appears four times. Then subtract one. What is left, we read as a per cent.
 
 > 1 C: "EAR = (1 + r ÷ m) to the power m − 1"
 
@@ -174,7 +174,7 @@ N039 · Thirty-three thousand one hundred.
 
 > 1 C: "Rs 33,100"
 
-N040 · The formula gives the same result. It has three steps. Take one plus the rate, and multiply it once for each year. Subtract one. And divide what is left by the rate.
+N040 · The formula gives the same result. First, find the factor in three steps: take one plus the rate and multiply it once for each year, subtract one, and divide what is left by the rate. Then multiply by the yearly payment.
 
 > 1 C: "FUTURE VALUE = A × [(1 + r)ⁿ − 1] ÷ r"
 
@@ -254,7 +254,7 @@ N058 · If the net present value is above zero, the business should buy the mach
 
 > 1 C: "NPV above 0: YES · below 0: NO"
 
-N059 · His press costs one lakh rupees. After two years it brings in one lakh thirty thousand, one time. The rate is ten per cent.
+N059 · His press costs one lakh rupees. After two years it brings in one lakh thirty thousand, in one lump sum. The rate is ten per cent.
 
 > 1 C: "Cost 1,00,000 · brings 1,30,000 in 2 years · 10 %"
 

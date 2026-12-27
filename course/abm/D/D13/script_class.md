@@ -1,6 +1,6 @@
 # ABM · D13 · Fraud and Forgery: Definitions, Penalties and Where They Happen
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c2 (23 Dec 2026): past-question gaps filled, mind map added · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D13_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 9 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c2 (23 Dec 2026): past-question gaps filled, mind map added · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D13_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 9 / 9 / 9, fixed · second listen before recording, 27 Dec 2026, r7: 9 / 9 / 9.5 / 9.5, mended
 - Syllabus: D7.1, D7.2, D7.3 fraud and forgery: what they are, the punishments, and where they happen in a bank. Facts with opened sources: `gemini_ABM_SCRIPT_D13_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Chenab Bank, Jammu (private): Farida, Rajinder; illustrative companies.
@@ -82,7 +82,7 @@ N013 · Why lower? Think of a small company. Eight lakh rupees can already break
 
 > 1 C: "Small company → lower line"
 
-N014 · If the fraud reaches the line, prison from six months up to ten years. And a fine too. At least the money of the fraud, at most three times that.
+N014 · If the fraud reaches the line, prison from six months up to ten years. And a fine too. At least the amount of the fraud, and at most three times that amount.
 
 > 1 C: "At or above the line: 6 months to 10 years + fine of 1 to 3 times the amount"
 
@@ -120,7 +120,7 @@ N022 · One per cent would be fifty lakh. But ten lakh is lower, so ten is the l
 
 ## The false paper
 
-N023 · Now back to the cheque. The thief sat at a table somewhere, and copied a name. In that minute, before he had one rupee, he had already done something. He had made a false paper, to cheat with it. That is forgery.
+N023 · Now back to the cheque. The thief sat at a table somewhere, and copied a name. In that minute, before he had one rupee, he had already done something. He had made a false document, to cheat with it. That is forgery.
 
 > 1 C: "Forgery: making a false document with intent to cheat, harm or support a false claim"
 
@@ -176,7 +176,7 @@ N033c · And if two people plan it together, that alone is a crime, criminal con
 
 > 1 C: "Criminal conspiracy: BNS s. 61 · two or more agree"
 
-N033d · Now sort two. A cashier takes home the bank's money that he keeps every day. A stranger sells you a flat that is not his. Which is which?
+N033d · Now try sorting two cases. A cashier takes home the bank's money that he keeps every day. A stranger sells you a flat that is not his. Which is which?
 
 > 1 C: "Cashier with the bank's cash · Stranger with a false flat → which section?" · H: 6 s
 
@@ -210,7 +210,7 @@ N039 · Then trade and forex, with false bills for goods that no ship has ever c
 
 > 1 C: "Trade and forex: false bills, false letters of credit"
 
-N039a · And how do you make it hard for the thief? Blank drafts lie under two keys and are counted every day. Every year somebody checks whether the bank keeps the law in its deals. And an alert clerk who stops a fraud gets a reward.
+N039a · And how do you make it hard for the thief? Blank drafts lie under two keys and are counted every day. Every year somebody checks whether the bank follows the law in its transactions. And an alert clerk who stops a fraud gets a reward.
 
 > 1 C: "Prevention: blank drafts in joint custody, balanced daily · yearly legal compliance audit · reward alert staff"
 
@@ -222,7 +222,7 @@ N041 · No. A mistake is a shortage, not a fraud. It becomes one when somebody h
 
 > 1 C: "Shortage by mistake ✗ · cash shortage on account of fraud ✓"
 
-N041a · Old books had amounts for this. A shortage above ten thousand rupees was called fraud. That rule is gone. Today only one thing counts, was it fraud?
+N041a · Old books had amounts for this. A shortage above ten thousand rupees was called fraud. That rule is gone. Today only one thing counts: was it fraud, or only a mistake?
 
 > 1 C: "Old: shortage above ₹10,000 = fraud ✗ · Now: only 'cash shortage on account of fraud'"
 
@@ -260,11 +260,11 @@ N049 · The second file is about a big company, turnover fifty crore. It has tak
 
 > 1 C: "Turnover ₹50 crore · fraud ₹15 lakh of public deposits" · H: 10 s
 
-N050 · Yes. The line is ten lakh. And from how many years does prison begin here?
+N050 · Yes. The line is ten lakh. And what is the minimum prison term here?
 
 > 1 C: "Public interest: from ? years" · H: 5 s
 
-N051 · From three. It was the money of the public.
+N051 · Three years. It was the money of the public.
 
 > 1 C: "At least 3 years"
 

@@ -1,6 +1,6 @@
 # B17 · "A slip from 1991" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · How bank technology grew in the world and in India; its parts; front, middle and back office; benefits, hurdles; embedded finance, open banking, public digital infrastructure; which bank uses how much; first part of the plan of B17
+- Status: **c1.2 LOCKED (27 Dec 2026)** · 4 of 4 past questions · last two fresh listeners 8 / 8 / 9 / 8 and 8 / 8 / 8 / 8 (clarity, flow, exam, keep watching)
 - Syllabus: B9.1 to B9.9 and B9.17 (technology in banking, its evolution, India, challenges, benefits).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager), Lokesh (cashier); Venkoba (75, former head cashier). Case: Dindi Commercial Bank, Devarakonda: Akhila, Mr Fredrick.
@@ -28,7 +28,7 @@ N004 · In Venkoba's time, there was a ledger as heavy as a child. Whoever wante
 
 > 1 C: "Stage 0: HAND-WRITTEN LEDGERS"
 
-N005 · Then the machines came. First single computers, each one alone, and then mainframes, very large ones.
+N005 · Then the machines came. First came standalone computers working on their own, and then very large central machines called mainframes.
 
 > 1 C: "1. Single computers, then MAINFRAMES"
 
@@ -116,7 +116,7 @@ N025 · And over all three there must be governance, which means rules, security
 
 > 1 C: "Over all: GOVERNANCE · cyber SECURITY · compliance"
 
-N026 · You can also divide it by the work. In front, facing the customer, with app and counter, is the front office.
+N026 · That was dividing technology by its parts; we can also divide it by the work. In front, facing the customer through the app and counter, is the front office.
 
 > 1 C: "FRONT OFFICE: customer channels"
 

@@ -1,6 +1,6 @@
 # D16 · Who watches the watchers? The vigilance function
 
-- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c2 (23 Dec 2026): past-question gaps filled, mind map added · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D16_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 9 / 8, fixed; r2: 9 / 9 / 9 / 9
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c2 (23 Dec 2026): past-question gaps filled, mind map added · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D16_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 9 / 8, fixed; r2: 9 / 9 / 9 / 9 · second listen before recording, 27 Dec 2026, r7: 8.5 / 8.5 / 9 / 9, mended
 - 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: D7.6 vigilance in public sector banks (CVC, CVO), D7.7 vigilance in private and foreign banks (CIV). Facts with opened sources: `gemini_ABM_SCRIPT_D16_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
@@ -89,7 +89,7 @@ N021 · Preventive. Punitive. And detective.
 
 ## In a public sector bank
 
-N023 · Who watches over this work from above? Here there are two worlds, and you must not mix them. In a public sector bank, the road goes up to Delhi. There sits the Central Vigilance Commission, the CVC. You know it already from the letter without a name.
+N023 · Who watches over this work from above? Here there are two worlds, and you must not mix them. In a public sector bank, the road goes up to Delhi. There sits the Central Vigilance Commission, the CVC. You know it already from the rule on anonymous complaints, the letter without a name.
 
 > 1 C: "Public sector: Central Vigilance Commission (CVC), New Delhi"
 
@@ -133,7 +133,7 @@ N037 · The commissioner. The officer sits in one bank.
 
 > 1 C: "CVC: Commissioner · CVO: in one bank"
 
-N037a · How does RBI see this work in the public sector? Four times a year the bank sends a return about its fight against corruption, the Vigilance Monitoring Return, VMR.
+N037a · How does RBI see this work in the public sector? Four times a year the bank sends a return on its vigilance work, the Vigilance Monitoring Return, VMR.
 
 > 1 C: "Vigilance Monitoring Return (VMR-I): quarterly"
 
@@ -179,7 +179,7 @@ N051 · In the first week of every month she goes through all her open cases. No
 
 > 1 C: "First week of every month: review of all pending matters"
 
-N051a · Now a surprise. A letter without a name arrives on her table. For the CVC, and for RBI, it would be a dead letter. Is it dead for her too?
+N051a · Now a surprise. An anonymous complaint, a letter without a name, arrives on her table. For the CVC, and for RBI, it would be a dead letter. Is it dead for her too?
 
 > 1 C: "Letter without a name → to the CIV: dead?" · H: 5 s
 
@@ -187,7 +187,7 @@ N051b · No. RBI says, she may look at it, if there is something in it. This dif
 
 > 1 C: "Unsigned complaint: CVC ✗ · RBI's scheme ✗ · CIV may act on merit ✓"
 
-N056 · The police are different in the two worlds as well. From last time, a private bank with a fraud of one crore or more. Who gets it?
+N056 · One last difference between the two worlds is the police. From last time, a private bank with a fraud of one crore or more. Who gets it?
 
 > 1 C: "Private bank · fraud ₹1 crore or more · Who?" · H: 7 s
 
@@ -235,7 +235,7 @@ N072 · Is he free then? No. He signed for something that he never saw. For this
 
 > 1 C: "Not free: ordinary disciplinary case for negligence"
 
-N072a · Tenzin asks, and if somebody finds such a mistake only after ten years? Past papers give this answer. After four years, or after two internal audits have seen nothing, one normally lets an honest mistake rest. But never a fraud, never a crime, and never bad intention.
+N072a · Tenzin asks, and if somebody finds such a mistake only after ten years? Past papers give this answer. After four years, or after two internal audits have seen nothing, the bank normally lets an honest mistake rest. But never a fraud, never a crime, and never bad intention.
 
 > 1 C: "As past papers put it: normally no action after 4 years or 2 internal audits · not for fraud, crime or bad intention"
 

@@ -1,6 +1,6 @@
 # B06c · "Letters from Toronto" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Inoperative accounts, unclaimed deposits and the fund of RBI; nomination, up to four; deposits and lockers; claims after a death; some rules on cheques and passbooks; part of the plan of B06
+- Status: **c1.2 LOCKED (27 Dec 2026)** · 19 of 19 past questions of its syllabus points (shared points read in the sister classes too) · last two fresh listeners 8 / 8 / 9 / 9 and 8 / 8 / 9 / 8 (clarity, flow, exam, keep watching)
 - Syllabus: B4.9, B4.17 (inoperative accounts; other instructions: nomination, settlement, cheques).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027". Nomination: rules in force since 1 November 2025.
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Prabhakar (lives in Toronto), Gulzar Begum and her four children. Case: Ithikkara Commercial Bank, Kottarakkara: Noufal, Mrs Thampi.
@@ -108,7 +108,7 @@ N023 · Once a year, within thirty days after the end of the year, each bank rep
 
 > 1 C: "Yearly RETURN to RBI within 30 DAYS after 31 December"
 
-N024 · So the money of Prabhakar is there since last year. Is it lost? No. He or his heirs can come at any time. We pay him, with interest where it is due, and get it back from the fund.
+N024 · So Prabhakar's money has been in that fund since last year. Is it lost? No. He or his heirs can come at any time. We pay him, with interest where it is due, and get it back from the fund.
 
 > 1 C: "Owner or heirs can still CLAIM it from the bank"
 
@@ -120,7 +120,7 @@ N026 · After more than two years it is inoperative. After ten years the money g
 
 > 1 C: "2: inoperative · 10: unclaimed → DEAF"
 
-N027 · An account can also stop for a quite different reason, although the customer uses it. Every few years the bank must check his K-Y-C papers again. A retired teacher used his account every month. But for ten years he had not renewed his papers, and he answered no message. Suddenly his transfer failed. What was the reason?
+N027 · An account can also be restricted for a completely different reason, even when the customer uses it regularly. Every few years the bank must check his K-Y-C papers again. A retired teacher used his account every month. But for ten years he had not renewed his papers, and he answered no message. Suddenly his transfer failed. What was the reason?
 
 > 1 C: "KYC not renewed after 10 years, transfer fails → why?" · H: 9 s
 
@@ -192,7 +192,7 @@ N043 · And you can always change your mind. You can make a nomination, cancel i
 
 ## When somebody has died
 
-N044 · Now, what happens with this nomination if the depositor passes away? A depositor has died, and the family brings the papers. How long may the bank take to pay?
+N044 · Now, what happens to this nomination if a depositor passes away and the family brings the papers? How long may the bank take to pay?
 
 > 1 C: "Claim after a death"
 
@@ -200,7 +200,7 @@ N045 · Fifteen calendar days, from the day when all the papers are there. This 
 
 > 1 C: "15 CALENDAR DAYS from receipt of all documents (asked 12 times)"
 
-N046 · If it takes longer, and it is the bank's fault, then it pays interest. The Bank Rate, plus four per cent a year.
+N046 · If it takes longer, and it is the bank's fault, it pays interest at RBI's Bank Rate plus four per cent a year.
 
 > 1 C: "Late by the bank's fault → BANK RATE + 4 % a year"
 
@@ -226,7 +226,7 @@ N051 · No. The mother is still alive.
 
 ## Three small rules from the counter
 
-N052 · Now the money is safe, asleep or awake, and the family is cared for. What is left are the small questions of every day. While Gulzar Begum fills in her form, three customers bring them to Lokesh at the cash counter.
+N052 · Now the deposit is safe, asleep or awake, and the family is taken care of. That leaves a few everyday counter rules, and while Gulzar Begum fills in her form, three customers walk up to Lokesh at the cash counter.
 
 > 1 C: "Three rules at the counter"
 
@@ -234,7 +234,7 @@ N053 · A man brings a cheque from the first of February. Today is the twentieth
 
 > 1 C: "CHEQUE, DEMAND DRAFT: valid 3 MONTHS from the date"
 
-N054 · A woman without an account wants cash for a cheque. She can have it if the cheque is not crossed, and only at the bank whose name is on the cheque, at the branch that keeps the account.
+N054 · A woman without an account wants cash for a cheque. She can get it only if the cheque is not crossed, and only at the specific branch of that bank where the account is held.
 
 > 1 C: "Cash without an account: only an OPEN (uncrossed) cheque, at the DRAWEE bank"
 

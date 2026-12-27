@@ -70,7 +70,7 @@ N014 · Siddappa's two lakh is a normal deposit. For very large ones, a bank may
 
 > 1 C: "BULK deposit: Rs 3 CRORE and above in one deposit"
 
-N015 · And there is a close cousin for people who do not know the exact withdrawal date. They say, I will tell you one banking day before. That is a notice deposit.
+N015 · And there is a similar option for people who do not know the exact withdrawal date. They say, I will tell you one banking day before. That is a notice deposit.
 
 > 1 C: "NOTICE deposit: at least ONE full banking day's notice"
 
@@ -78,7 +78,7 @@ N016 · A cousin working in Muscat wants to join in. With foreign earnings from 
 
 > 1 C: "NRE term deposit: at least 1 YEAR · free of Indian income tax · may go back abroad"
 
-N017 · For his Indian income, like rent from Davanagere, in an N-R-O, Non-Resident Ordinary, deposit, seven days are enough.
+N017 · For his Indian income, like rent from Davanagere, he can use an N-R-O, Non-Resident Ordinary, deposit, where seven days is enough.
 
 > 1 C: "NRO: 7 DAYS · Indian income · interest is taxed"
 
@@ -90,7 +90,7 @@ N019 · Three deposits. Four days, eight months in N-R-E, nine years at home. Wh
 
 > 1 C: "4 days · NRE 8 months · domestic 9 years: which are possible?" · H: 9 s
 
-N020 · Only the nine years. Four days are too short, and N-R-E needs one year.
+N020 · Only the nine years. Four days is too short, and N-R-E needs one year.
 
 > 1 C: "Domestic, 9 years"
 
@@ -166,7 +166,7 @@ N037 · In a formula, you take one plus the quarterly rate, raise it to the powe
 
 > 1 C: "A = P × (1 + r ÷ 4) ^ (number of quarters)"
 
-N038 · On your calculator you type one point zero two, press multiply once, and then press equals once for each further quarter. At the end you multiply by the deposit.
+N038 · On a basic desk calculator, you type one point zero two, press multiply once, and then press equals once for each further quarter. At the end you multiply by the deposit.
 
 > 1 C: "Keys: 1.02 × = = = ... × P"
 

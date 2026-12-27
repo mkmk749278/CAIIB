@@ -32,7 +32,7 @@ N005 · Why do people invest at all? They give up some spending today, to have m
 
 > 1 C: "INVEST = give up spending TODAY, for more LATER"
 
-N006 · So what is not an aim of investing? To spend more today. The paper has asked this.
+N006 · So what is not an aim of investing? Spending more today. Past exams have actually asked this.
 
 > 1 C: "NOT an aim: more spending now (asked)"
 
@@ -44,7 +44,7 @@ N008 · Before you buy anything, look at four things. The return, the risk, the 
 
 > 1 C: "Elements: RETURN · RISK · SAFETY · LIQUIDITY"
 
-N009 · Also think about the time and the tax, although the textbook does not count them among the basic elements.
+N009 · In real life, you also think about time and tax, though for the exam only those four count as the basic elements.
 
 > 1 C: "+ time, tax"
 
@@ -120,7 +120,7 @@ N026 · Let us calculate one. In four years a share earned eight, twelve, sixtee
 
 > 1 C: "8 · 12 · 16 · 4 → average 10"
 
-N027 · The distances from ten are two, two, six and six. We square each one. That gives four, four, thirty-six and thirty-six, together eighty.
+N027 · The distances from ten are two, two, six and six. We square each one so plus and minus do not cancel out. That gives four, four, thirty-six and thirty-six, together eighty.
 
 > 1 C: "2, 2, 6, 6 → squares 4, 4, 36, 36 = 80"
 
@@ -174,7 +174,7 @@ N039 · It has five steps. First, he writes down her goals and how much risk she
 
 > 1 C: "1. Goals, risk, time, tax → INVESTMENT POLICY STATEMENT"
 
-N040 · Second, he decides the asset allocation.
+N040 · Second, he decides the asset allocation, meaning how much goes into shares, bonds, or deposits.
 
 > 1 C: "2. ASSET ALLOCATION"
 
@@ -218,7 +218,7 @@ N050 · And who are his clients? Individuals like Vanajakshi, but also instituti
 
 > 1 C: "Clients: INDIVIDUALS and INSTITUTIONS (pension funds, insurers)"
 
-N051 · So if an exam option says only institutions or only individuals, mark it wrong. And what does he charge? Usually one to two per cent a year of the money he manages.
+N051 · So if an exam option says only institutions or only individuals, mark it wrong. Now, how much does an investment manager charge? Usually one to two per cent a year of the money he manages.
 
 > 1 C: ""Only institutions" / "only individuals" = wrong · fee: about 1 to 2 % a year of the assets"
 
