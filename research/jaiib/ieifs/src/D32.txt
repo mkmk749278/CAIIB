@@ -1,0 +1,108 @@
+# D32 · "The needle on red" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: D13.8 to D13.14 (risks, risk-o-meter, NAV, expenses, loads, SIP / STP / SWP, returns, role in the market).
+- Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026". SEBI (Mutual Funds) Regulations and Master Circular, 2026.
+- Story: Nisar's jeep in the garage, Itarsi: Mythili, Deshraj, Anusuya; Asif. Case: Vamsadhara Commercial Bank, Srikakulam: Padma, Rizwan.
+- Greeting / goodbye: fresh for D32.
+===
+## Opening
+Hop in, all of you, but do not start it, the jeep has no brakes today. We only need its dashboard. || JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026
+Asif's fund has a dial like this too, and its needle is on red. It says how dangerous the fund is, and not how good. That is the risk-o-meter. || RISK-O-METER: how much RISK, not how good
+And the number that changes every morning is the net asset value. What is in the pot, minus what it owes, divided by the units. || NET ASSET VALUE (NAV) = (assets − liabilities) ÷ units
+We begin with this number, because it is a sum in the exam. Then costs, then the needle, then the ways to pay in, and at last, what did it bring me? || 1. NAV 2. Costs 3. The needle 4. Paying in 5. Return
+## The number of the morning
+The fund has shares worth ninety-eight lakh, and four lakh in cash. It owes two lakh. And there are five lakh units. || Shares 98 lakh + cash 4 lakh − owes 2 lakh · 5 lakh units
+Ninety-eight plus four is a hundred and two. Minus two is a hundred. A hundred lakh divided by five lakh is twenty. || 98 + 4 − 2 = 100 · 100 ÷ 5 = Rs 20
+So one unit is worth twenty rupees today. || NAV = Rs 20
+It must be on the website by eleven at night on every working day. || PUBLISHED: by 11 PM every business day (old: 9 PM)
+For share funds it is rounded to two decimal places. For bond funds and index funds to four. || DECIMALS: share funds 2 · debt and index funds 4
+And at which value does Asif buy? At that of the day on which his money has really reached the fund. The clock stops at three in the afternoon. || Value of the day the MONEY ARRIVES, before 3 PM
+A fund has forty-nine lakh in shares, three lakh in cash, and owes two lakh. There are two lakh units. What is the net asset value? || (49 + 3 − 2) ÷ 2 = ? || 16
+Twenty-five rupees. || 50 ÷ 2 = Rs 25
+To how many decimal places for a debt fund? || Debt fund: decimals? || 6
+Four. || 4
+## What does it cost?
+The cook wants to be paid. Every day a small piece is taken from the pot. This is the expense ratio. || EXPENSE RATIO: yearly cost in % of the pot
+There is an upper limit for it, and the new rules have made it cleaner. It is now called base expense ratio, and taxes are counted apart. || Since April 2026: BASE EXPENSE RATIO, taxes counted apart
+For an index fund it is at most zero point nine per cent. || INDEX FUND: at most 0.90%
+Then there was a fee for coming in, the entry load. It is forbidden since two thousand nine. || ENTRY LOAD: abolished, AUGUST 2009
+A fee for going out is allowed, the exit load. Often one per cent, if you leave within a year. || EXIT LOAD: allowed, often 1% within a year
+And this fee goes back into the pot, for those who stay. || Exit load goes back to the SCHEME
+A fund with neither of them is a no-load fund. || NO-LOAD FUND: neither
+Which load is forbidden today? || Forbidden: entry or exit load? || 6
+The entry load. || ENTRY LOAD
+Who gets the exit load? || Exit load goes to? || 6
+The scheme, that is the other investors. || THE SCHEME
+## The needle
+Now the dial. It has six fields. It begins with low, and then low to moderate. || 1. LOW · 2. LOW TO MODERATE
+Then moderate, and moderately high. Then high, and at the end very high. || 3. MODERATE · 4. MODERATELY HIGH · 5. HIGH · 6. VERY HIGH
+Until twenty twenty there were five. Very high is new since January twenty twenty-one. || SIX levels since JANUARY 2021 (old: five)
+It is checked every month, with what is really in the pot, and shown within ten days. || Checked every MONTH, shown within 10 days
+And beside it is a second dial, that of the benchmark. So Asif sees whether his fund is wilder than the market. || Two dials: SCHEME and BENCHMARK
+What are these dangers? Share prices fall, that is market risk. Interest rates rise and bonds lose value, that is interest rate risk. || MARKET RISK · INTEREST RATE RISK
+A company does not pay, that is credit risk. And nobody wants to buy my bond today, that is liquidity risk. || CREDIT RISK · LIQUIDITY RISK
+Many shares help against the bad luck of one company. They do not help if the whole market falls. || DIVERSIFICATION: helps against ONE company's risk, not the MARKET'S
+And if one bond in the pot goes bad, the fund may put it into a separate small pot. This is called side pocketing. || SIDE POCKETING: the bad bond in a SEGREGATED portfolio
+How many levels has the risk-o-meter? || Risk-o-meter: levels? || 6
+Six. || SIX
+Which is the highest? || Highest level? || 6
+Very high. || VERY HIGH
+Interest rates rise and the bond fund falls. Which risk is this? || Rates rise, bond fund falls: which risk? || 7
+Interest rate risk. || INTEREST RATE RISK
+## Paying in, moving, taking out
+Asif pays five hundred on the fifth of every month. That is a systematic investment plan, S-I-P. || SYSTEMATIC INVESTMENT PLAN (SIP): a fixed sum at fixed times
+Now see what happens. He gets many units when they are cheap, and few when they are costly. So he does not have to guess the right day. || Cheap → MANY units · costly → FEW: RUPEE COST AVERAGING
+Let us count. Three times a thousand rupees. The unit costs ten, then twenty, then twenty-five. || Rs 1,000 at 10 · at 20 · at 25
+He gets a hundred, then fifty, then forty. Together a hundred and ninety units for three thousand rupees. || 100 + 50 + 40 = 190 units for Rs 3,000
+So on average he paid about fifteen rupees seventy-nine for each. The average of the three prices would be more than eighteen. || 3,000 ÷ 190 = Rs 15.79 ↔ average price 18.33
+Nisar has one lakh at once, and he is afraid of the market. He puts it into a liquid fund, and every month a part moves over into a share fund. || SYSTEMATIC TRANSFER PLAN (STP): from one FUND to another
+This is a systematic transfer plan. Mostly from bonds into shares, inside the same fund company. || STP: same AMC, usually DEBT → EQUITY
+And Mr Lakhera, who is retired, takes out six thousand every month. A systematic withdrawal plan. || SYSTEMATIC WITHDRAWAL PLAN (SWP): money OUT at fixed times
+In, over, out. I, T, W. || I = IN · T = TRANSFER · W = WITHDRAWAL
+A fixed sum every month into a fund. Which plan? || Fixed sum into a fund: which plan? || 6
+S-I-P. || SIP
+From a liquid fund every week into a share fund. Which plan? || Liquid fund → share fund: which plan? || 6
+S-T-P. || STP
+A pensioner takes out a fixed sum every month. Which plan? || Fixed sum out: which plan? || 6
+S-W-P. || SWP
+## What did it bring me?
+Two sums, and you will have them for life. Asif bought at twenty-five and the unit is at thirty now. How much did he gain? || Bought at 25, now 30
+Five on twenty-five. That is twenty per cent. This is the absolute return. It does not ask how long. || ABSOLUTE RETURN = (30 − 25) ÷ 25 = 20%
+But if it took years, we want to know how much it was per year. That is the compound annual growth rate, C-A-G-R. || COMPOUND ANNUAL GROWTH RATE (CAGR): per YEAR
+Ten thousand became twelve thousand one hundred in two years. Divide the end by the beginning. One point two one. || 12,100 ÷ 10,000 = 1.21
+Two years, so press the root key once. One point one. || √1.21 = 1.10
+Take away one, and you have ten per cent a year. || 1.10 − 1 = 10% a year
+For four years press the root key twice. || 4 years: √ twice
+Five lakh became seven lakh. What is the absolute return? || Rs 5 lakh → 7 lakh: absolute return? || 11
+Forty per cent. || 2 ÷ 5 = 40%
+One lakh became one lakh forty-six thousand four hundred and ten in four years. What is the growth rate per year? || 1,46,410 ÷ 1,00,000 = 1.4641 · √ √ = ? || 18
+Ten per cent a year. || 1.4641 → 1.21 → 1.10 → 10%
+## Srikakulam, Vamsadhara Commercial Bank
+Now let us test this with one customer who asks everything. In Srikakulam, Rizwan sits with him at Vamsadhara Commercial Bank, and Padma listens. || Vamsadhara Commercial Bank, Srikakulam
+A clerk demands two per cent for coming into the fund. Right? || 2% entry load: right? || 6
+No, there is no entry load. || NO
+He leaves after five months with fifty thousand rupees. The exit load is one per cent. What does he pay? || 1% of Rs 50,000 = ? || 9
+Five hundred rupees. || Rs 500
+His unit was at sixteen, now it is at twenty. What is the absolute return? || 16 → 20: absolute return? || 10
+Twenty-five per cent. || 4 ÷ 16 = 25%
+Is a fund with the needle on low surely the better one? || Needle on low = better fund? || 7
+No. It is only less risky. || LESS RISK, not better
+## Five questions, the way the paper asks them
+It is hot under this roof, so quickly. First. By when must the net asset value be published? || 1. NAV: by what time? || 6
+By eleven at night. || 11 PM
+Second. How many decimal places for a share fund? || 2. Share fund: decimals? || 6
+Two. || 2
+Third. Which level was added in twenty twenty-one? || 3. Risk-o-meter: added in 2021? || 6
+Very high. || VERY HIGH
+Fourth. Which benefit does a monthly plan bring when prices go up and down? || 4. SIP: main benefit? || 7
+Rupee cost averaging. || RUPEE COST AVERAGING
+Fifth. Foreign investors sell, and the market falls less than people feared. Who steadied it? || 5. Foreigners sell: who steadies the market? || 8
+Mutual funds, with the monthly money of small savers. || MUTUAL FUNDS (domestic institutional investors)
+## From memory
+Hands off the steering wheel, eyes on the roof. How do you find the net asset value? || M: NAV = (assets − liabilities) ÷ units · by 11 PM · decimals 2 and 4 → COST: no entry load, exit load to the scheme → NEEDLE: 6 levels, monthly → SIP in · STP over · SWP out → ABSOLUTE RETURN = gain ÷ start → CAGR = root of (end ÷ start) − 1 || 14
+Assets minus liabilities, divided by the number of units. || (ASSETS − LIABILITIES) ÷ UNITS
+And how do you get the growth per year for two years? || 2 years: CAGR? || 9
+End divided by beginning, the root, and minus one. || √(end ÷ start) − 1
+Asif signs his plan and is happy. Then he looks at his hand, there is a fresh cut from the saw. He has a wife and two children. || Asif's cut hand
+What are they to live on if something happens to him? No fund helps there. Climb out on this side, the other door is jammed. || Who pays if something happens to him?

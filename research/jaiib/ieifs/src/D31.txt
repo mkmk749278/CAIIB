@@ -1,0 +1,112 @@
+# D31 · "Is ten rupees cheap?" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: D13.4, D13.7 (kinds of mutual fund schemes, new fund offer).
+- Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026". SEBI Master Circular for Mutual Funds, 20 March 2026.
+- Story: Bhagwati's vegetable shelves and the sweet shop of Itarsi: Mythili, Deshraj, Anusuya; Asif, sweet maker Gopal. Case: Shimsha Commercial Bank, Mandya: Nagaveni, Irshad.
+- Greeting / goodbye: fresh for D31.
+===
+## Opening
+Do not lean on the glass, Gopal has just polished it. Behind it are forty kinds of sweet, and yet there are only five trays. || JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026
+With funds it is the same. Hundreds of names, and five trays. Asif has only to know the trays. || Hundreds of funds, FIVE groups
+And the new fund for ten rupees a unit? It is not cheap. A small sweet for ten rupees or a large one for a hundred, what counts is how it grows. || Rs 10 a unit is NOT cheap: only GROWTH counts
+First we ask when you can get in and out. Then we go along the five trays. And at the end we look at the new fund. || 1. When in, when out? 2. Shares 3. Bonds 4. The other trays 5. New fund offer
+## When in, when out?
+This is the first way to sort them, by their structure. || BY STRUCTURE
+In an open-ended fund Asif can buy and give back on any working day. It has no last day. || OPEN-ENDED: buy and sell any day at the unit value · no end date
+A close-ended fund has a fixed last day. He can get in only at the beginning. || CLOSE-ENDED: FIXED maturity date · entry only at the start
+And if he needs money before? Then he sells his units on the stock exchange. That is why it must be listed there. || Must be LISTED on a stock exchange
+The third opens its door only at certain times. An interval scheme. || INTERVAL SCHEME: open only at certain times
+What is a fund with a fixed maturity date called? || Fixed maturity date: called? || 6
+A close-ended fund. || CLOSE-ENDED
+Which kind must be listed on the exchange? || Must be listed: which kind? || 6
+The close-ended one. || CLOSE-ENDED
+## The first tray, shares
+All companies on the exchange are put in one long row, the largest first. || Companies in a row by MARKET VALUE
+Numbers one to a hundred are large cap. A hundred and one to two hundred and fifty are mid cap. All after that are small cap. || LARGE CAP 1 to 100 · MID CAP 101 to 250 · SMALL CAP from 251
+A large cap fund must put at least eighty per cent into the first hundred. || LARGE CAP FUND: at least 80% in large companies
+Now two that look alike. A multi cap fund needs at least a quarter in each, large, mid and small. So it has at least seventy-five per cent in shares. || MULTI CAP: 25% + 25% + 25% = at least 75% in shares
+A flexi cap fund mixes as it likes. It only needs sixty-five per cent in shares. || FLEXI CAP: any mix, at least 65% in shares
+In an old question the multi cap still has sixty-five. That was so until twenty twenty. || OLD: multi cap 65%, until 2020
+And one share fund saves tax under the old tax system. The equity linked savings scheme, E-L-S-S. The money is locked for three years. || EQUITY LINKED SAVINGS SCHEME (ELSS): tax saving · locked for 3 YEARS
+As a rule, a fund counts as a share fund if it has at least sixty-five per cent in shares. || EQUITY FUND: at least 65% in shares
+Company number one hundred and twenty. Large, mid or small? || Company no. 120: large, mid or small? || 6
+Mid cap. || MID CAP
+How much must a large cap fund put into large companies? || Large cap fund: at least? || 6
+Eighty per cent. || 80%
+A quarter each in large, mid and small. Which fund is this? || 25% in each: which fund? || 6
+Multi cap. || MULTI CAP
+For how many years is the money locked in the E-L-S-S? || ELSS: locked for? || 6
+Three. || 3 YEARS
+## The second tray, bonds
+Here are sixteen kinds, and the exam wants four. || DEBT FUNDS: 16 kinds
+A liquid fund takes only paper that runs out within ninety-one days. For money that you need next month. || LIQUID FUND: papers up to 91 DAYS
+A gilt fund buys government bonds, at least eighty per cent. No borrower can fail there, but the price may move. || GILT FUND: at least 80% GOVERNMENT SECURITIES
+A floater fund has at least sixty-five per cent in bonds whose interest rate moves with the market. || FLOATER FUND: at least 65% in FLOATING RATE paper
+And a rule for all of them. Not more than twenty per cent of the money into one branch of industry. || ONE SECTOR: at most 20% of the fund
+How are they taxed? The gain is added to your income, and you pay your normal rate. The old rule with twenty per cent and indexation is gone for what you buy since April twenty twenty-three. || TAX on debt funds: YOUR SLAB RATE (old: 20% with indexation, bought before April 2023)
+Which fund buys mainly government bonds? || Mainly government bonds: which fund? || 6
+A gilt fund. || GILT
+A liquid fund. Papers of up to how many days? || Liquid fund: up to how many days? || 6
+Ninety-one. || 91 DAYS
+What is special about the bonds in a floater fund? || Floater fund: what kind of bonds? || 7
+Their interest rate moves with the market. || FLOATING RATE
+How much of a debt fund may go into one sector? || One sector: at most? || 6
+Twenty per cent. || 20%
+## The other three trays
+The third tray is mixed, like a plate with sweet and salty. Shares and bonds together, a hybrid fund. || HYBRID: shares + bonds
+The fourth is for one goal. For old age, or for the children. || SOLUTION-ORIENTED: RETIREMENT · CHILDREN
+And the fifth is called others, but it is asked most. An index fund simply buys what is in an index, for example all fifty companies of the Nifty. || INDEX FUND: copies an INDEX, at least 95%
+Nobody has to choose there, so it is cheap. || PASSIVE → low cost
+A fund of funds does not buy shares. It buys units of another fund, at least ninety-five per cent. || FUND OF FUNDS: buys OTHER FUNDS, at least 95%
+And with gold or silver it is a commodity fund. || COMMODITY FUND: gold, silver, commodity contracts
+Which fund copies an index? || Copies an index? || 6
+An index fund. || INDEX FUND
+How much of its money must a fund of funds have in other funds? || Fund of funds: at least? || 6
+Ninety-five per cent. || 95%
+A fund with shares and bonds. What is it called? || Shares + bonds: called? || 6
+A hybrid fund. || HYBRID
+## The new fund
+Now to the ten rupees. When a fund is born, it sells its first units at ten rupees. This is the new fund offer, N-F-O. || NEW FUND OFFER (NFO): first units, usually Rs 10
+It may be open for fifteen days at most, and for at least three working days. || OPEN: at least 3 working days, at most 15 DAYS
+There is a smallest sum that it must collect. If too little comes, everybody gets his money back. || THRESHOLD: minimum sum to collect, otherwise REFUND
+After that an open-ended fund opens for daily business, within five working days. || Open-ended: daily business within 5 working days of allotment
+There are papers with it. The scheme information document, and a short one, the key information memorandum. || SCHEME INFORMATION DOCUMENT · KEY INFORMATION MEMORANDUM
+They are filed with SEBI. But SEBI does not say that the fund is good. || Filed with SEBI, NOT approved by SEBI
+And why is it not cheap? Asif puts ten thousand into a new fund at ten rupees, and Nisar ten thousand into an old one at a hundred. || Asif: 1,000 units at Rs 10 · Nisar: 100 units at Rs 100
+Both funds grow by twelve per cent. Then both brothers have eleven thousand two hundred. || + 12% → both Rs 11,200
+So look at the growth and not at the price of a unit. || GROWTH, not the unit price
+For how many days can a new fund offer be open at most? || NFO: at most? || 6
+Fifteen. || 15 DAYS
+Has SEBI checked that the new fund is good? || SEBI certifies the fund: true? || 6
+No. || NO
+Is a unit of ten rupees cheaper than one of a hundred, if both grow by the same per cent? || Rs 10 or Rs 100, same growth: cheaper? || 7
+No. || NO difference
+## Mandya, Shimsha Commercial Bank
+Now let us test the trays with four customers. In Mandya, Nagaveni at Shimsha Commercial Bank gives each of them a word, and Irshad finds the fund. || Shimsha Commercial Bank, Mandya
+A trader has money for six weeks. Which fund? || Money for 6 weeks: which fund? || 6
+A liquid fund. || LIQUID FUND
+A teacher wants the whole Nifty, and low costs. Which fund? || The whole Nifty, low cost: which fund? || 6
+An index fund. || INDEX FUND
+A fund has thirty per cent in large, twenty in mid, and thirty in small companies. May it be called multi cap? || 30% large · 20% mid · 30% small: multi cap? || 10
+No, mid needs at least twenty-five. || NO: mid below 25%
+In a new fund at ten rupees a farmer puts in twenty-five thousand. How many units? || Rs 25,000 ÷ Rs 10 = ? || 8
+Two thousand five hundred. || 2,500 UNITS
+## Five questions, the way the paper asks them
+Gopal weighs our box, so five more. First. By what do we divide funds into open-ended and close-ended? || 1. Open-ended, close-ended: sorted by? || 7
+By their structure, that is by their maturity. || STRUCTURE / MATURITY
+Second. Into how many groups does SEBI sort open-ended funds? || 2. SEBI: how many groups? || 6
+Five. || EQUITY · DEBT · HYBRID · SOLUTION · OTHER
+Third. Which share fund mixes large, mid and small as it likes, with sixty-five per cent in shares? || 3. Any mix, 65% in shares: which fund? || 7
+Flexi cap. || FLEXI CAP
+Fourth. In which group is a large cap fund? || 4. Large cap fund: group? || 6
+Equity. || EQUITY
+Fifth. What does a commodity fund buy? || 5. Commodity fund buys? || 6
+Gold, silver or commodity contracts. || GOLD · SILVER · commodities
+## From memory
+The box is tied. Before you open it, which five trays did we see? || M: STRUCTURE: open-ended · close-ended (listed) · interval → SHARES: large 80%, multi 25+25+25, flexi 65%, ELSS 3 years → BONDS: liquid 91 days, gilt 80%, floater 65%, sector 20% → HYBRID → SOLUTION → OTHER: index 95%, fund of funds 95% → NFO: 15 days, Rs 10 || 13
+Shares, bonds, mixed, for one goal, and the others. || EQUITY · DEBT · HYBRID · SOLUTION · OTHER
+And what is the difference between multi cap and flexi cap? || Multi cap ↔ flexi cap? || 9
+Multi cap needs a quarter in each size. Flexi cap is free. || 25% EACH ↔ FREE
+Asif has decided. Five hundred rupees every month into one fund. But every morning the app shows another number, and beside it a clock with a needle on red. || Rs 500 a month · a number every day · a needle on red
+How is this number made? And what does the needle want to tell him? Eat the pedas outside, please, Gopal's mother is watching. || How is the daily number made? What does the needle say?
