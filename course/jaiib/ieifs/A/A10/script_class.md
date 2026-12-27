@@ -54,7 +54,7 @@ N010 · The Udyam Assist Platform, because hers is an informal micro enterprise.
 
 ## Mehrunnisa's second machine
 
-N011 · Now she is on the list, and we can talk about the money. She needs sixty lakh rupees. We already know that up to twenty lakh a bank may not ask a small business for security. But she needs more than that.
+N011 · Guddi is on the list now. Back to Mehrunnisa, who has been waiting politely with her plastic boxes. She needs sixty lakh rupees for a second machine. We already know that up to twenty lakh a bank may not ask a small business for security. But she needs more than that.
 
 > 1 C: "Rs 60 lakh: more than the Rs 20 lakh rule"
 
@@ -112,11 +112,11 @@ N024 · Many books say that it ended in twenty twenty-three. But in May twenty t
 
 > 1 C: "ECLGS 5.0: May 2026 to 31 March 2027, or until Rs 2.55 lakh crore of guarantees"
 
-N025 · And now two figures. For small and medium enterprises the government covers everything, a hundred per cent. For other businesses, such as an airline, ninety.
+N025 · And now two figures. For micro, small and medium enterprises the government covers everything, a hundred per cent. For other businesses, such as an airline, ninety.
 
 > 1 C: "Cover: 100% for MSMEs · 90% for non-MSMEs, including airlines · no guarantee fee"
 
-N026 · So the bank has no risk at all with Mehrunnisa there. For which kind of borrower does it still carry a small part?
+N026 · A small airline and a bakery both need such a loan. With which of the two does the bank still carry a small part of the risk?
 
 > 1 C: "Who is covered only 90%?" · H: 6 s
 
@@ -138,7 +138,7 @@ N030 · Imagine you win a prize that is paid next Diwali. A friend gives you the
 
 > 1 C: "DISCOUNTING: less money, but today"
 
-N031 · For bills of small firms there is a platform on the internet for it, controlled by RBI. Its name is TReDS.
+N031 · For bills of small firms there is a platform on the internet for it, controlled by RBI. It is called the Trade Receivables Discounting System, in short TReDS.
 
 > 1 C: "TReDS = TRADE RECEIVABLES DISCOUNTING SYSTEM"
 
@@ -150,7 +150,7 @@ N033 · And if the hotel does not pay in five months? That is the best part. The
 
 > 1 C: "WITHOUT RECOURSE: the bank cannot come back to the seller"
 
-N034 · It is no loan for a machine, by the way. No bill, no TReDS.
+N034 · But it is not a loan for buying a machine. No bill, no TReDS.
 
 > 1 C: "Only for unpaid bills, not for machines"
 
@@ -186,7 +186,7 @@ N041 · In older books the stairs are ten, twenty and fifty thousand. Only the f
 
 N042 · She has paid back her first loan, right on time. How much can she have now?
 
-> 1 C: "First loan repaid: how much is the next?" · H: 5 s
+> 1 C: "First loan repaid: how much is the next?" · H: 6 s
 
 N043 · Twenty-five thousand rupees.
 
@@ -248,7 +248,7 @@ N056 · Since twenty twenty-four he may grow a little more. Tarun Plus goes up t
 
 > 1 C: "TARUN PLUS: up to Rs 20 LAKH, only after a Tarun loan is repaid"
 
-N057 · And one more, for those who start something completely new, and who need not only a loan but a gift with it. The PMEGP. A part of the project is paid by the government as a subsidy.
+N057 · And one more, for those who start something completely new, and who need help on top of the loan. The Prime Minister's Employment Generation Programme, PMEGP. The government pays a part of the project as a subsidy.
 
 > 1 C: "PMEGP: a NEW unit, loan with a subsidy"
 
@@ -280,7 +280,7 @@ N063 · No. Up to twenty lakh he may not take any security.
 
 N064 · A transport company that is not an MSME comes with ECLGS. How much of the loan is covered?
 
-> 1 C: "ECLGS 5.0, not an MSME: the cover?" · H: 5 s
+> 1 C: "ECLGS 5.0, not an MSME: the cover?" · H: 6 s
 
 N065 · Ninety per cent.
 
@@ -306,7 +306,7 @@ N069 · The third, fifty thousand rupees.
 
 N070 · Then the usual five, as they come in the paper. First. Which size of enterprise cannot get cover from CGTMSE?
 
-> 1 C: "1. Not covered by CGTMSE?" · H: 5 s
+> 1 C: "1. Not covered by CGTMSE?" · H: 6 s
 
 N071 · Medium enterprises.
 
@@ -314,7 +314,7 @@ N071 · Medium enterprises.
 
 N072 · Second. Up to which amount can the loan be, for that guarantee? One crore, two, five or ten?
 
-> 1 C: "2. CGTMSE limit: 1, 2, 5 or 10 crore?" · H: 5 s
+> 1 C: "2. CGTMSE limit: 1, 2, 5 or 10 crore?" · H: 6 s
 
 N073 · Ten crore.
 
@@ -322,7 +322,7 @@ N073 · Ten crore.
 
 N074 · Third. What did Udyam Registration replace?
 
-> 1 C: "3. Udyam replaced ...?" · H: 5 s
+> 1 C: "3. Udyam replaced ...?" · H: 6 s
 
 N075 · Udyog Aadhaar.
 
@@ -330,7 +330,7 @@ N075 · Udyog Aadhaar.
 
 N076 · Fourth. PM Vishwakarma. It has eighteen trades. It gives up to three lakh. The borrower pays eight per cent. Which one is wrong?
 
-> 1 C: "4. PM Vishwakarma: which is wrong?" · H: 7 s
+> 1 C: "4. PM Vishwakarma: which is wrong?" · H: 8 s
 
 N077 · The last. He pays five, and eight is the government's part.
 
