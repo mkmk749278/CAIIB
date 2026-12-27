@@ -66,11 +66,11 @@ N013 · Last year Ratan got pipes that water the plants drop by drop. Now he har
 
 > 1 C: "Better TECHNOLOGY → supply curve shifts RIGHT"
 
-N014 · Diesel gets dearer, or wages go up. Now each crate costs him more, and he offers less at every price. To the left.
+N014 · Diesel gets costlier, or wages go up. Now each crate costs him more, and he offers less at every price. To the left.
 
 > 1 C: "Higher COSTS (diesel, wages) → shifts LEFT"
 
-N015 · A tax works like a cost, so it moves the line to the left. A subsidy from the State works like a present, to the right.
+N015 · A tax works like a cost, so it moves the line to the left. A subsidy from the State lowers his cost, so it moves the line to the right.
 
 > 1 C: "TAX → left · SUBSIDY → right"
 
@@ -116,7 +116,7 @@ N025 · Too much is offered. This is a surplus, and the price must go down.
 
 > 1 C: "Price ABOVE the meeting point → SURPLUS (excess supply) → price falls"
 
-N026 · He calls ten. Now all the buyers shout, and the farmers look at the sky. Too little is there. A shortage, and the price goes up.
+N026 · He calls ten. Now all the buyers shout, and the farmers look at the sky. Too little is offered. A shortage, and the price goes up.
 
 > 1 C: "Price BELOW → SHORTAGE (excess demand) → price rises"
 
@@ -234,7 +234,7 @@ N053 · The farmers. The price up and the quantity down, those are opposite ways
 
 ## A price by order
 
-N054 · Sometimes a government does not like the price that comes out. Bread is too dear, so it orders, nobody may take more than ten rupees. This is a price ceiling.
+N054 · Sometimes a government does not like the price that comes out. Bread is too expensive, so it orders that nobody may charge more than ten rupees. This is a price ceiling.
 
 > 1 C: "PRICE CEILING: a legal MAXIMUM price"
 
@@ -360,7 +360,7 @@ N083 · Ratan has sold all his crates, at eighteen. Tell him what he has done th
 
 > 1 M: THE AUCTION → SUPPLY: price up, more offered · curve goes up · shifts: technology, cost, tax, sellers → MEETING POINT: equilibrium, nothing left, nothing missing → ABOVE: surplus · BELOW: shortage → DETECTIVE: same way = demand · opposite = supply → ORDER: ceiling = shortage · floor = surplus → TAX: the inelastic side pays · H: 12 s
 
-N084 · His goes up, that of the buyers goes down, and they cross at the equilibrium.
+N084 · His line goes up, the buyers' line goes down, and they cross at the equilibrium.
 
 > 1 C: "UP · DOWN · CROSS"
 

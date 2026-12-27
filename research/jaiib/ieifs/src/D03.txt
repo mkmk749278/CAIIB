@@ -1,0 +1,116 @@
+# D03 · "Four papers on Tarini's desk" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: D2.3, D2.4, D2.5, D2.8 (treasury bills, certificates of deposit, commercial paper, bills rediscounting).
+- Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026".
+- Story: Tawa Bank, treasury room, Bhopal: Mythili, Anusuya, dealer Tarini. Case: Gautami Commercial Bank, Rajahmundry: Sravani, Nagesh.
+- Greeting / goodbye: fresh for D03.
+===
+## Opening
+Who has moved my four papers? They were in a row, and now the tyre factory lies on top of the government. || JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026
+I asked which of them you would buy for three months with your own money. Mythili wrote, the one from the government. And the first question she would ask is, who pays me back? || First question: WHO PAYS ME BACK?
+That is the right question. The government can hardly fail. A bank can, a tyre factory can more easily. So the government pays the least, and the factory the most. || Safer paper = lower return
+We take them one by one, from the safest to the fourth, which is only a bill. || 1. Treasury bill 2. Certificate of deposit 3. Commercial paper 4. Bills rediscounting
+## The government's paper
+The treasury bill, T-bill for short, is a short loan to the Government of India. Only to it. A State cannot issue one. || TREASURY BILL (T-BILL): GOVERNMENT OF INDIA only, NOT the States
+There are three lengths, ninety-one, a hundred and eighty-two, and three hundred and sixty-four days. || 91 · 182 · 364 DAYS
+In the options you find two hundred and seventy, or two hundred and seventy-three. It sounds right, because it is nine months. It does not exist. || NOT issued: 270, 271, 273 days
+It pays no interest on the way. You buy it for less than a hundred and get a hundred at the end. So we say it has a zero coupon. || ZERO COUPON: issued at a DISCOUNT, repaid at FACE VALUE
+You can start with ten thousand rupees. In old books it is twenty-five thousand. || Minimum Rs 10,000 and multiples (old: Rs 25,000)
+The Reserve Bank sells them on Wednesdays by auction. Five per cent is kept aside for small people who do not want to bid a price. || AUCTION: WEDNESDAY, by RBI · 5% for NON-COMPETITIVE (retail) bidders
+If you buy one later from somebody else, you get it on the next working day. That is written T plus one. || Bought later: settles T+1, next WORKING day
+Buy on a Friday, and it comes on Monday. || Friday → MONDAY
+And if the government needs money for only a few weeks? Then there is the cash management bill, for less than ninety-one days. || CASH MANAGEMENT BILL (CMB): under 91 DAYS
+Which State issues treasury bills? || Treasury bills: which State? || 6
+None. Only the Government of India does. || NONE
+Ninety-one days, two hundred and seventy-three, three hundred and sixty-four. Which one does not exist? || 91 · 273 · 364 days: NOT issued? || 7
+Two hundred and seventy-three. || 273 DAYS
+With how much money can you start? || Smallest amount? || 6
+With ten thousand rupees. || Rs 10,000
+## What does it really bring?
+Now a small sum, slowly. You buy a bill of ninety-one days for ninety-eight rupees and twenty-five paise. At the end you get a hundred. || Price 98.25 · after 91 days: 100
+What have you earned? One rupee seventy-five. || GAIN = 100 − 98.25 = 1.75
+But on what money? Not on a hundred. On what you paid, ninety-eight twenty-five. || 1.75 ÷ 98.25 (the price PAID)
+And this was only for ninety-one days. You want to know it for a whole year. So multiply by three hundred and sixty-five and divide by ninety-one. || × 365 ÷ 91
+On the calculator, one point seven five, divided by ninety-eight point two five, times three hundred and sixty-five, divided by ninety-one, times a hundred. || 1.75 ÷ 98.25 × 365 ÷ 91 × 100
+It shows seven point one four. So the yield is seven point one four per cent a year. || YIELD = 7.14% a year
+Two slips are common. Some divide by a hundred, and some take three hundred and sixty days. || SLIPS: dividing by 100 · using 360 days
+Now you. A bill of a hundred and eighty-two days costs ninety-six rupees and fifty paise. What is the gain, and by what do you divide it? || Price 96.50, 182 days: gain? divide by? || 14
+The gain is three rupees fifty, and you divide by ninety-six fifty. || 3.50 ÷ 96.50
+And then for the year? Try it on your calculator. || × 365 ÷ 182 × 100 = ? || 20
+Seven point two seven per cent. || YIELD = 7.27% a year
+## The bank's paper
+The second paper is from a bank. The certificate of deposit, C-D. It is like a fixed deposit that you can sell to somebody else. || CERTIFICATE OF DEPOSIT (CD): a deposit that can be SOLD (negotiable), UNSECURED
+It is a promise to pay on a fixed day, and it exists only in the computer. || USANCE PROMISSORY NOTE · only in DEMAT form
+Who may issue it? Commercial banks, regional rural banks and small finance banks. Co-operative banks may not. || ISSUED BY: commercial banks, RRBs, SMALL FINANCE BANKS · NOT co-operative banks
+The smallest piece is five lakh rupees, and then it goes on in steps of five lakh. Before twenty twenty-one it was one lakh. || Minimum Rs 5 LAKH and multiples (old: Rs 1 lakh)
+It runs from seven days to one year. || 7 DAYS to 1 YEAR
+This too is sold for less, and paid back in full. || Issued at a DISCOUNT, repaid at face value
+Now a surprise. On a fixed deposit you get a loan any day. On this paper the bank may give you none. || NO LOAN against a CD
+It may buy its own paper back, but only after seven days. || BUYBACK: only after 7 DAYS
+And if two people trade it, they must report it within fifteen minutes. || Trades reported within 15 MINUTES (F-TRAC)
+Rural bank, small finance bank, co-operative bank. Who may not issue it? || RRB · small finance bank · co-operative bank: may NOT issue a CD? || 7
+The co-operative bank. || CO-OPERATIVE BANK
+What is the smallest amount? || CD: smallest amount? || 6
+Five lakh rupees. || Rs 5 LAKH
+Mr Khandelwal has such a paper of ten lakh and wants a loan against it from his bank. Is this possible? || Loan against a CD? || 6
+No. || NO
+## The factory's paper
+The third is from the tyre factory. Commercial paper, C-P. A company says, lend me money for sixty days, here is my promise. Nothing else. || COMMERCIAL PAPER (CP): company's PROMISSORY NOTE, UNSECURED, at a DISCOUNT
+It is quick, and often cheaper than a loan from us. || Quick money for working capital
+The size and the time are the same as with the bank's paper, five lakh, and seven days to one year. That is easy to remember. || Rs 5 LAKH and multiples · 7 DAYS to 1 YEAR (as CD)
+But because nothing stands behind it, somebody must check the company first. A rating agency gives it marks, and it needs at least A three. || CREDIT RATING: at least A3
+Old notes speak of two agencies for those who borrow over a thousand crore. This rule is gone since April twenty twenty-four. || Old: two ratings above Rs 1,000 crore a year → DROPPED, 1 April 2024
+Its loans with the banks must be in order, that is, standard. || Bank loans classified STANDARD
+A company need not show a fixed wealth any more. But other bodies, such as a limited liability partnership, need a net worth of a hundred crore. || OTHER BODIES (for example an LLP): net worth Rs 100 CRORE · companies: no fixed amount now
+And there must be a bank in between, the issuing and paying agent. On the last day the money must be there by three in the afternoon. || ISSUING AND PAYING AGENT (IPA) compulsory · repayment money by 3 P.M.
+There are no days of grace. And no bank may promise to pay in its place. || NO grace days · NO underwriting or co-acceptance · NO call or put option
+How much may private people buy, all of them together? A quarter of the issue, twenty-five per cent. || INDIVIDUALS (with HUFs) together: up to 25% of the issue
+And who does not pay back may not issue again until all is paid, or for six months, whichever comes first. || DEFAULT: barred until repaid or 6 MONTHS, whichever is earlier
+Which rating does a commercial paper need at least? || CP: lowest rating? || 6
+A three. || A3
+The factory issues forty crore. How much of it may private people buy together? || Issue 40 crore: individuals together up to? || 10
+Ten crore. || 25% = Rs 10 CRORE
+Treasury bill, certificate of deposit, commercial paper. Which one comes from a bank? || T-bill · CD · CP: which comes from a bank? || 6
+The certificate of deposit. || CD
+## Only a bill
+The fourth paper has the coffee ring. Halke sold sacks to a mill, and the mill will pay in ninety days. Halke did not want to wait, so our bank paid him earlier and kept the bill. That is discounting. || BILL DISCOUNTED: the bank pays the seller early
+Now our bank needs money too. It goes to another bank with this bill, and gets money for it. The bill is discounted a second time. || BILLS REDISCOUNTING SCHEME (BRDS): a bill discounted a SECOND time, bank to bank
+It does not send all the little bills. It writes one paper over all of them, the derivative usance promissory note. || DERIVATIVE USANCE PROMISSORY NOTE: one paper for many bills
+This goes for at least fifteen days, and up to ninety. || 15 to 90 DAYS
+Which bills may be used? Real trade bills with a date in the future. A bill that is due at sight cannot. || Genuine USANCE bills · NOT demand bills
+Nor bills for services, such as an I-T firm writes. || NOT bills for SERVICES
+And if a finance company has discounted the bill before? Only if it was for a small truck, or a vehicle with two or three wheels. || Bills discounted by NBFCs: only light trucks, two- and three-wheelers
+Mutual funds may take part too, but only on the side that gives the money. || MUTUAL FUNDS: only as LENDERS
+For how many days at least does this run? || BRDS: at least? || 6
+Fifteen. || 15 DAYS
+In which of the four papers is something discounted twice? || Discounted twice: which one? || 6
+In bills rediscounting. || BILLS REDISCOUNTING
+## Rajahmundry, Gautami Commercial Bank
+Now a case from a paper mill on the Godavari. Nagesh is its finance man, and he sits with Sravani at Gautami Commercial Bank. || Gautami Commercial Bank, Rajahmundry
+The mill wants to issue commercial paper for sixty days, eight crore, and its rating is A two. Is the rating good enough? || CP 8 crore, 60 days, rating A2: enough? || 7
+Yes, A two is better than A three. || A2 is better than A3 → YES
+Nagesh asks, will your bank promise to pay if we cannot? What does Sravani say? || Bank underwrites the CP? || 6
+No, this is not allowed. || NOT ALLOWED
+How much may private people buy of the eight crore? || 25% of 8 crore? || 8
+Two crore. || Rs 2 CRORE
+And his cousin has a bill for software work and wants the bank to rediscount it with another one. Possible? || Bill for software work: BRDS? || 7
+No, services are out. || NO: SERVICES
+## Five questions, the way the paper asks them
+Put the four papers back into their row, and answer. First. A security without interest, bought for less and paid back in full. What is it called? || 1. No interest, bought below face value: called? || 7
+Zero coupon. || ZERO COUPON
+Second. Which is the shortest treasury bill? || 2. Shortest treasury bill? || 6
+Ninety-one days. || 91 DAYS
+Third. How much was the smallest certificate of deposit before twenty twenty-one, and how much is it now? || 3. CD: smallest, old and now? || 7
+One lakh then, five lakh now. || Rs 1 LAKH → Rs 5 LAKH
+Fourth. What is the shortest time for a commercial paper? || 4. CP: shortest time? || 6
+Seven days. || 7 DAYS
+Fifth. Has a commercial paper a longer life than a certificate of deposit? || 5. CP longer than CD? || 7
+No. Both end after one year at most. || NO: both up to 1 YEAR
+## From memory
+Turn all four face down. Who signs each of them? || M: FOUR PAPERS → T-BILL: Government of India, 91, 182, 364, Rs 10,000, Wednesday, T+1 → CD: banks not co-operative, 5 lakh, 7 days to 1 year, no loan → CP: company, A3, 5 lakh, individuals 25%, 3 p.m. → BILLS: rediscounted, 15 to 90 days, no services → YIELD = gain ÷ price × 365 ÷ days || 12
+The government, a bank, a company, and the last one is a trade bill that a bank passes on. || GOVERNMENT · BANK · COMPANY · TRADE BILL
+And how do you find the yield of a treasury bill? || Yield? || 9
+The gain divided by the price, times three hundred and sixty-five, divided by the days. || GAIN ÷ PRICE × 365 ÷ DAYS
+Tarini opens a drawer and takes out a fifth one. It says seven point two five per cent, G-S, twenty thirty-three. || 7.25% GS 2033
+Three signs, and each one tells you something. Can you read it, before we meet? And please, no coffee near this drawer. || What do the three signs mean?

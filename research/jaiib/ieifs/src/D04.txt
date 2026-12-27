@@ -1,0 +1,106 @@
+# D04 · "Seven twenty-five, twenty thirty-three" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: D3.1, D3.3 (government securities: kinds, names, NDS-OM, when issued, auctions).
+- Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026".
+- Story: Tawa Bank, Itarsi and treasury room, Bhopal: Mythili, Anusuya, Tarini; customer Mr Wadhwa. Case: Chalakudy River Bank, Aluva: Reshma, Mathew.
+- Greeting / goodbye: fresh for D04.
+===
+## Opening
+Mr Wadhwa is here before all of us, with a magnifying glass. He is eighty-one, and he wants to buy a government bond that ends when he is eighty-eight. || JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026
+So he can read Tarini's paper for us. Seven point two five per cent, G-S, twenty thirty-three. || 7.25% GS 2033
+The first is the interest for a year. G-S means government security, so the Government of India pays. And the last is the year in which the money comes back. || 7.25% = COUPON · GS = GOVERNMENT SECURITY · 2033 = year of MATURITY
+Many read twenty thirty-three as the year of issue. No, it is the end. || NOT the year of issue
+Today we learn what kinds of these papers there are, how you read them, where they are traded, and how you buy one at an auction. || 1. The kinds 2. Name and pay days 3. Where they trade 4. The auction
+## Long loans to the government
+The treasury bill ends within a year. What is longer is called a dated security, because the day of its end is written on it. || SHORT: treasury bills · LONG: DATED GOVERNMENT SECURITIES (G-Secs)
+How long can it be? From three years to fifty. Fifty is new, since twenty twenty-three. || 3 to 50 YEARS (old books: 5 to 40)
+Think of it. A child is born today, and will get the money when it is a grandparent. || 50 years
+You can begin with ten thousand rupees. || Minimum Rs 10,000 and multiples
+And the interest comes twice a year, every six months. || INTEREST: HALF-YEARLY
+Mr Wadhwa buys for one lakh, at seven point two five per cent. How much does he get each time? || 1 lakh at 7.25%
+For the year it is seven thousand two hundred and fifty. And half of it each time, three thousand six hundred and twenty-five. || 7,250 a year → Rs 3,625 every 6 MONTHS
+States borrow too. Their papers were called State development loans. The new name is State government securities. || STATE GOVERNMENT SECURITIES (SGS), old name STATE DEVELOPMENT LOANS (SDL)
+They also pay every six months, and the Reserve Bank holds their auctions as well. || Half-yearly interest · auctions by RBI
+And there is a strange one, called STRIPS. Imagine that you cut a bond with scissors. Each interest payment becomes a small paper of its own, and the final amount becomes one too. || STRIPS: interest and principal are SEPARATED
+Each piece then pays only once, at its end. So each is a zero coupon paper. || Each piece = ZERO COUPON
+Since June twenty twenty-five this can be done with the papers of the States as well, if they have at most fourteen years left and at least a thousand crore is outstanding. || State securities too since 12 JUNE 2025: up to 14 years left, at least Rs 1,000 CRORE outstanding
+How often does a State pay interest on its papers? || State securities: interest? || 6
+Every six months. || HALF-YEARLY
+How long may a government bond run at most today? || Government bond: longest? || 6
+Fifty years. || 50 YEARS
+Two lakh at seven per cent. How much comes every six months? || 2 lakh at 7%: every 6 months? || 12
+Seven thousand. The whole year is fourteen thousand. || 14,000 ÷ 2 = Rs 7,000
+## Reading the name, finding the day
+Now a name yourself. A bond is issued in twenty twenty-seven for six years, and it pays seven point one per cent. How will it be called? || Issued 2027, 6 years, 7.10%: name? || 12
+Seven point one per cent G-S twenty thirty-three. The year of the end. || 7.10% GS 2033
+Sometimes it says G-O-I in place of G-S, Government of India. It is the same. || GS or GOI: the same
+And if two bonds have the same rate and the same year? Then the month is put behind. || Same rate, same year: + MONTH (for example 6.05% GS 2019 FEB)
+Mr Wadhwa asks, and if my interest day is a Sunday? Then he gets it on the next working day. || INTEREST on a holiday → NEXT working day
+But if the last day is a Sunday, when the whole money comes back? Then he gets it before, on the working day before the Sunday. || MATURITY on a holiday → PREVIOUS working day
+Why this difference? If they paid the whole sum late, somebody would have to pay interest for one more day. So they pay early. || Interest: later · principal: EARLIER
+Interest day is a Sunday. When does it come? || Interest due on Sunday: paid on? || 6
+On Monday, if this is a working day. || NEXT WORKING DAY
+The last day of the bond is a Sunday. When does the money come? || Maturity on Sunday: paid on? || 6
+On the working day before. || PREVIOUS WORKING DAY
+## Where they trade
+Tarini has one screen that nobody may touch. There she sees offers, but no names. It is a market where you do not know with whom you trade. || ANONYMOUS electronic trading
+It is called NDS-OM, Negotiated Dealing System, Order Matching. || NDS-OM = NEGOTIATED DEALING SYSTEM, ORDER MATCHING
+It belongs to the Reserve Bank. And CCIL makes sure that money and papers really change hands. || OWNED by RBI · settled through CCIL
+On it you find the papers of the centre, treasury bills, and the papers of the States. Not the bonds of companies. || TRADED: G-Secs, T-bills, State securities · NOT CORPORATE BONDS
+Who may take part? Banks, dealers, insurers, companies, and Mr Wadhwa too. For people like him there is a free account at the Reserve Bank, Retail Direct. || Banks, primary dealers, companies, INDIVIDUALS (RBI RETAIL DIRECT), eligible NRIs
+Even the central bank of a neighbour, for example Nepal, may buy our bonds. || Foreign CENTRAL BANKS may invest too
+A bond that is bought today is delivered on the next working day. You know that, T plus one. || SETTLEMENT: T+1
+Then there is a market for bonds that are not born yet. The auction is announced, but nothing is issued. People trade already, for the case that it is issued. That is when issued. || WHEN ISSUED: trading BEFORE the security is issued
+Who thinks that the price will fall sells there without having the bond. That is a short position, and it is dangerous. || SHORT: selling what you do not have · LONG: buying
+So families, that is Hindu undivided families, and Indians who live abroad may only buy there, only go long. || HUFs, NRIs, OCIs: only LONG positions
+To whom does NDS-OM belong, to CCIL or to the Reserve Bank? || NDS-OM: owned by? || 6
+To the Reserve Bank. || RBI
+Treasury bill, State paper, company bond. Which one is not traded there? || T-bill · State security · company bond: NOT on NDS-OM? || 7
+The company bond. || CORPORATE BOND
+On a Friday Tarini buys a bond. When does she have it? || Bought on Friday: settled on? || 6
+On Monday. || MONDAY, T+1
+## The auction
+Now we buy. The auction runs on the machine of the Reserve Bank, e-Kuber. Do not mix the two. New bonds come on e-Kuber, old bonds change hands on NDS-OM. || AUCTION: e-KUBER · later trading: NDS-OM
+Three banks want bonds. The first offers a hundred and one, the second a hundred, the third ninety-nine. All three get some. || Bids: 101 · 100 · 99 · all successful
+What does each of them pay? There are two ways. || Who pays what?
+In the first way all pay the same, the lowest price that was still accepted, ninety-nine. That is the uniform price auction, and it is also called Dutch. || UNIFORM PRICE (DUTCH): ALL pay the cut-off, 99
+In the second way everybody pays what they offered. A hundred and one, a hundred, ninety-nine. That is the multiple price auction, the French one. || MULTIPLE PRICE (FRENCH): each pays its OWN bid
+Dutch, all the same. French, each their own. || DUTCH = same · FRENCH = own
+And Mr Wadhwa, what should he bid? He knows nothing about yields. He need not. He says only how much he wants, and gets the price that comes out. This is non-competitive bidding. || NON-COMPETITIVE BIDDING: only the AMOUNT, no price
+Five per cent of every issue of the centre is kept for such people. With the States it is ten per cent. || Reserved: 5% CENTRE · 10% STATES
+And one person can ask for up to two crore in one auction. || One bid: up to Rs 2 CRORE
+Everybody pays the same price. Which auction is it, Dutch or French? || All pay the same: Dutch or French? || 6
+Dutch, the uniform price. || DUTCH = UNIFORM PRICE
+The government sells bonds for twenty thousand crore. How much is kept for small bidders? || Centre, 20,000 crore: reserved? || 10
+Five per cent, a thousand crore. || 5% = Rs 1,000 CRORE
+On which machine is the auction held? || Auction: on which system? || 6
+On e-Kuber. || e-KUBER
+## Aluva, Chalakudy River Bank
+Now a case from Kerala. Mathew sells pepper in Dubai, he is a non-resident, and he is home for ten days. At Chalakudy River Bank Reshma has two circulars for him. || Chalakudy River Bank, Aluva · Mathew, NRI
+One is a new bond of the centre, issued in twenty twenty-six for ten years, at seven point one eight per cent. How is it called? || 7.18%, issued 2026, 10 years: name? || 10
+Seven point one eight per cent G-S twenty thirty-six. || 7.18% GS 2036
+The other is from Kerala, three thousand crore. How much is kept there for small bidders? || Kerala, 3,000 crore: reserved? || 10
+With a State it is ten per cent. Three hundred crore. || 10% = Rs 300 CRORE
+Mathew believes that the price will fall. May he sell in the when issued market what he does not have? || NRI: short in When Issued? || 7
+No, he may only buy. || ONLY LONG
+And in twenty thirty-six the last day falls on a holiday. When does he get his money? || Maturity on a holiday: paid on? || 7
+On the working day before. || PREVIOUS WORKING DAY
+## Five questions, the way the paper asks them
+Mr Wadhwa lends you his glass for five more. First. What is the new name of State development loans? || 1. State development loans: new name? || 6
+State government securities. || STATE GOVERNMENT SECURITIES
+Second. What is the smallest amount for a government bond? || 2. Smallest amount? || 6
+Ten thousand rupees. || Rs 10,000
+Third. A bond is cut into its interest and its principal. What are the pieces called? || 3. Interest and principal separated: called? || 7
+STRIPS. || STRIPS
+Fourth. Everybody pays what they have offered. Which auction is it? || 4. Each pays its own bid: which auction? || 7
+The multiple price auction, the French one. || MULTIPLE PRICE (FRENCH)
+Fifth. What does the year in the name show, the start or the end? || 5. Year in the name: start or end? || 6
+The end. || MATURITY
+## From memory
+Give the glass back, you do not need it now. Which two days are there when a holiday comes in between? || M: GOVERNMENT SECURITIES → KINDS: T-bills, dated 3 to 50 years, State securities, STRIPS · half-yearly interest, Rs 10,000 → NAME: rate + GS + end year → HOLIDAY: interest next, maturity previous → TRADE: NDS-OM (RBI), T+1, When Issued only long for NRIs → AUCTION: e-Kuber, Dutch same, French own, 5% and 10% || 12
+Interest comes on the next working day, the principal on the working day before. || INTEREST: NEXT · PRINCIPAL: PREVIOUS
+And how much is kept for small bidders, by the centre and by the States? || Non-competitive: centre, States? || 7
+Five per cent, and ten. || 5% · 10%
+But now Mr Wadhwa is upset. His neighbour bought the same bond last year for a hundred, and today the screen says ninety-six. || Bought at 100, today 96
+The government has not become poorer. It pays every rupee. So why did the price fall? Think about what new bonds pay today. And hold the door for him, he has his stick. || The government still pays. Why 96?

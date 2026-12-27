@@ -8,7 +8,7 @@
 ===
 ## Opening
 Everything here is yellow. The table, the scale, Zubeda's sleeves, and now your fingers too. In a small mill in Itarsi turmeric is being ground, and Tawa Bank has come to have a look. || JAIIB Indian Economy & Indian Financial System · Module A · May / June 2027 · rules as on 31 December 2026
-Zubeda has an order from Hamburg, four hundred kilos. It is her first one from abroad. She has a paper in her hand, an old leaflet from a fair, and on it stands in fat letters, MEIS, reward for exporters. || Zubeda's first export order · an old leaflet: MEIS
+Zubeda has an order from Hamburg, four hundred kilos. It is her first one from abroad. She has an old leaflet from a fair in her hand, and in bold letters it says, MEIS, reward for exporters. || Zubeda's first export order · an old leaflet: MEIS
 So here is our question from the record room. Who helps an Indian firm to sell abroad, and what became of MEIS? || Who helps an exporter? What became of MEIS?
 Zubeda also wants to know whom she must ask for permission. She thinks, RBI. She is not the only one who thinks that. We begin with this, and then go through the old policy and the new one. || 1. Who is in charge? 2. How it was. 3. The old policy. 4. The new one
 ## Who is in charge?
@@ -22,7 +22,7 @@ The Ministry of Commerce, through DGFT. || MINISTRY OF COMMERCE AND INDUSTRY, th
 Deshraj sits on a sack, and thinks of his father's radio. A foreign one would have cost three times as much, because of the duty. So they bought the Indian one, and it hissed. || Before 1991: high duties, few foreign goods
 That was the plan. What we buy from abroad, we should make ourselves. This is import substitution. || IMPORT SUBSTITUTION: make at home what you import
 The duties were very high, and for many things there was a quota as well, or no permission at all. || High TARIFFS · import QUOTAS and licences
-Already in nineteen eighty-four a committee said, it would be better to earn with exports. Its head was Abid Hussain. But it took seven more years, and a crisis. || ABID HUSSAIN COMMITTEE, 1984: trade policy, growth led by exports
+As early as nineteen eighty-four a committee said it would be better to earn through exports. Its head was Abid Hussain. But it took seven more years, and a crisis. || ABID HUSSAIN COMMITTEE, 1984: trade policy, growth led by exports
 After nineteen ninety-one the wind turned. The quotas went. What remained was a duty, and that became lower and lower. || After 1991: quotas replaced by tariffs, and tariffs lowered
 And the new plan was, sell to others, and with that money buy what we need. This is export promotion. || EXPORT PROMOTION: earn by selling abroad
 The money had to move more easily, too. You know the three steps from Mr Wadhwa's story. First two exchange rates side by side, then one from the market, then free changing for current payments. || 1992 LERMS · 1993 one market rate · 1994 current account convertible
@@ -32,7 +32,7 @@ Import substitution. || IMPORT SUBSTITUTION
 Now to Zubeda's leaflet. It comes from the policy for the years twenty fifteen to twenty twenty. || FOREIGN TRADE POLICY 2015-20
 Before that there were many small rewards for exporters, and nobody understood them any more. They were put together into two. One for goods, and one for services. || Many small schemes → TWO
 MEIS is for goods, because M stands for merchandise. And SEIS, with an S, is for services. || MEIS = MERCHANDISE EXPORTS FROM INDIA SCHEME · SEIS = SERVICES EXPORTS FROM INDIA SCHEME
-How did it work? If Zubeda had sold turmeric for one lakh rupees at that time, she would have got a paper worth perhaps three thousand. No cash. A paper with which one can pay customs duty. || MEIS: a DUTY CREDIT SCRIP, usually 2% to 5% of the export value (FOB)
+How did it work? If Zubeda had sold turmeric for one lakh rupees at that time, she would have got a paper worth perhaps three thousand. No cash. A paper called a duty credit scrip, with which you can pay customs duty. || MEIS: a DUTY CREDIT SCRIP, usually 2% to 5% of the export value (FOB)
 But Zubeda does not import anything, so what does she do with it? She sells it to someone who does. That was allowed. || The scrip could be SOLD to another importer
 For services the reward was counted on what is left in foreign money. A hotel earns dollars from its guests, but it also spends dollars for wine from France. Only the difference counts, net, not gross. || SEIS: 3% or 5% of NET foreign exchange earned
 And one more good thing came in those years. An exporter must now show only three papers, and an importer three as well. || Compulsory documents: 3 for EXPORT and 3 for IMPORT
@@ -50,12 +50,12 @@ No, that is RoDTEP. MEIS was a reward on the value of the goods. || RoDTEP refun
 ## The policy of today
 The policy that is valid now came on the last day of March in twenty twenty-three. And there is one thing that no earlier one had. || FOREIGN TRADE POLICY 2023: announced 31 March 2023
 It has no end. The old ones ran for five years. This one stays, and is changed when the world changes. So if an option says, from twenty twenty-three to twenty twenty-eight, it is wrong. || NO END DATE: open-ended, updated when needed
-And it has a goal. In the year twenty thirty, India wants to sell for two trillion dollars. || Goal: USD 2 TRILLION of exports by 2030
+And it has a goal. By the year twenty thirty, India wants to reach two trillion dollars in exports. || Goal: USD 2 TRILLION of exports by 2030
 It stands on four pillars. The first you have just understood by yourself. From reward to refund. In the book it is, from incentive to remission. || PILLAR 1: INCENTIVE TO REMISSION
 The second is collaboration, because nobody exports alone. The Centre works with the States, with districts, and with our embassies. || PILLAR 2: EXPORT PROMOTION THROUGH COLLABORATION
 The third is ease of doing business, less paper and less waiting. You apply at home on the computer. || PILLAR 3: EASE OF DOING BUSINESS
 And the fourth is for emerging areas, for what is new. Selling through the internet. Every district as an exporter of its own special thing. || PILLAR 4: EMERGING AREAS: e-commerce · DISTRICTS AS EXPORT HUBS · SCOMET
-One more strange word belongs here, SCOMET. It is a list of goods that could also be used for weapons. For these you need a special permission. || SCOMET: list of goods with possible military use, export needs permission
+One more strange word belongs here, SCOMET. It is a list of goods that could also be used for weapons. For these you need special permission. || SCOMET: list of goods with possible military use, export needs permission
 In the exam they usually give you these four, and ask which of them are pillars. All of them. Do not look for a wrong one. || All FOUR are pillars
 Put them into Zubeda's day. She gets back her hidden taxes. The district office helps her. She applied from her phone at night. And Itarsi may one day be known for its turmeric. Which four pillars were these? || Taxes back · district helps · applied by phone · a district known for turmeric: the four pillars? || 14
 Remission. Collaboration. Ease of doing business. Emerging areas. || 1. REMISSION 2. COLLABORATION 3. EASE 4. EMERGING AREAS

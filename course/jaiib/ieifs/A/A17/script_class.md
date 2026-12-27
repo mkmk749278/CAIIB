@@ -14,7 +14,7 @@ N001 · Everything here is yellow. The table, the scale, Zubeda's sleeves, and n
 
 > 1 C: "JAIIB Indian Economy & Indian Financial System · Module A · May / June 2027 · rules as on 31 December 2026"
 
-N002 · Zubeda has an order from Hamburg, four hundred kilos. It is her first one from abroad. She has a paper in her hand, an old leaflet from a fair, and on it stands in fat letters, MEIS, reward for exporters.
+N002 · Zubeda has an order from Hamburg, four hundred kilos. It is her first one from abroad. She has an old leaflet from a fair in her hand, and in bold letters it says, MEIS, reward for exporters.
 
 > 1 C: "Zubeda's first export order · an old leaflet: MEIS"
 
@@ -66,7 +66,7 @@ N013 · The duties were very high, and for many things there was a quota as well
 
 > 1 C: "High TARIFFS · import QUOTAS and licences"
 
-N014 · Already in nineteen eighty-four a committee said, it would be better to earn with exports. Its head was Abid Hussain. But it took seven more years, and a crisis.
+N014 · As early as nineteen eighty-four a committee said it would be better to earn through exports. Its head was Abid Hussain. But it took seven more years, and a crisis.
 
 > 1 C: "ABID HUSSAIN COMMITTEE, 1984: trade policy, growth led by exports"
 
@@ -104,7 +104,7 @@ N022 · MEIS is for goods, because M stands for merchandise. And SEIS, with an S
 
 > 1 C: "MEIS = MERCHANDISE EXPORTS FROM INDIA SCHEME · SEIS = SERVICES EXPORTS FROM INDIA SCHEME"
 
-N023 · How did it work? If Zubeda had sold turmeric for one lakh rupees at that time, she would have got a paper worth perhaps three thousand. No cash. A paper with which one can pay customs duty.
+N023 · How did it work? If Zubeda had sold turmeric for one lakh rupees at that time, she would have got a paper worth perhaps three thousand. No cash. A paper called a duty credit scrip, with which you can pay customs duty.
 
 > 1 C: "MEIS: a DUTY CREDIT SCRIP, usually 2% to 5% of the export value (FOB)"
 
@@ -172,7 +172,7 @@ N038 · It has no end. The old ones ran for five years. This one stays, and is c
 
 > 1 C: "NO END DATE: open-ended, updated when needed"
 
-N039 · And it has a goal. In the year twenty thirty, India wants to sell for two trillion dollars.
+N039 · And it has a goal. By the year twenty thirty, India wants to reach two trillion dollars in exports.
 
 > 1 C: "Goal: USD 2 TRILLION of exports by 2030"
 
@@ -192,7 +192,7 @@ N043 · And the fourth is for emerging areas, for what is new. Selling through t
 
 > 1 C: "PILLAR 4: EMERGING AREAS: e-commerce · DISTRICTS AS EXPORT HUBS · SCOMET"
 
-N044 · One more strange word belongs here, SCOMET. It is a list of goods that could also be used for weapons. For these you need a special permission.
+N044 · One more strange word belongs here, SCOMET. It is a list of goods that could also be used for weapons. For these you need special permission.
 
 > 1 C: "SCOMET: list of goods with possible military use, export needs permission"
 
