@@ -27,28 +27,28 @@ You can sort the same three people in other ways too. By owner, a business is pu
 ## Who brings how much?
 Now to the rupees. Phool Singh buys pulses for eighty rupees, and sells the dal for a hundred. How much did his mill really create? Not a hundred. Only twenty, because the eighty was there before he came. || Buys at 80, sells at 100: he added 20
 These twenty rupees are his value added. If you put together the value added of every farm, mill and shop in India, you have the gross value added, the GVA. || GVA = GROSS VALUE ADDED: what every producer has added
-And the difference from GDP, which we met last time? A customer also pays taxes on the goods, and some goods get a subsidy. Take GVA, add those taxes, take away those subsidies, and you have GDP. || GDP = GVA + taxes on products − subsidies on products
+And GDP, which we met last time? GDP looks at the price that the customer pays. If the dal carries five rupees of tax, he pays a hundred and five. So you add the taxes. And if the government pays two rupees of it as a subsidy, he pays two less. So you take the subsidies away. || GDP = GVA + taxes on products − subsidies on products
 Now cut the GVA of India like a roti, into three pieces. The largest piece is services. More than fifty-five rupees in every hundred. || SERVICES: more than 55% of GVA (55.7% in April to June 2026)
 The second is industry, the whole secondary sector. About a quarter. And it has hardly moved for thirty years, always somewhere around twenty-five to thirty. || INDUSTRY: about 25%, for thirty years between 25 and 30%
 And the smallest is the primary sector. A little less than twenty. || PRIMARY: just under 20%
 When Deshraj was a boy, that smallest piece was the largest one. Decade after decade the share of farming in the output has gone down, and the share of services has gone up. || Falling share: farming. Rising share: services
 Careful with one word here. The share has gone down, not the wheat. India grows more wheat than ever before. The other pieces have simply grown faster. || The SHARE falls, not the harvest
 Anusuya reads something from a magazine to us. Services have now reached more than fifty-six per cent of GVA, the highest ever, and they grew by nine per cent in one year. Which sector is therefore the engine of growth? That is easy now. || Services: 56.4% of GVA (Economic Survey 2025-26, highest ever) · +9.1% in 2025-26
-Services. But the same magazine says on the next page that services have less than fifty-four per cent of GDP. Is that a printing mistake? || 56.4% of GVA, but 53.6% of GDP: a mistake? || 6
+Services. But the same magazine says on the next page that services have less than fifty-four per cent of GDP. Is that a printing mistake? || 56.4% of GVA, but 53.6% of GDP: a mistake? || 10
 No. GDP also contains the taxes on products, so the whole roti is a little larger. The same piece of a larger roti is a smaller share. || GDP is larger than GVA (taxes), so the share is smaller
 And how much do the factories alone bring? Manufacturing is only one part of industry. Without power, water and construction it is about sixteen or seventeen per cent. || MANUFACTURING alone: about 16 to 17% · all industry: about 25 to 28%
-The government wants to bring that up to twenty-five, with a programme called Make in India, and with a reward for every additional thing that a factory produces. We will visit such a factory later in this module. || Target 25%: MAKE IN INDIA · Production Linked Incentive (PLI)
+The government wants to bring that up to twenty-five, with a programme called Make in India, and with a reward called the production linked incentive. A factory that produces more gets a part of the additional sales. || Target 25%: MAKE IN INDIA · Production Linked Incentive (PLI)
 Your turn. A paper says that industry brings about twenty-seven per cent. A student writes, so our factories make twenty-seven per cent of everything. What has he forgotten? || "27% of everything comes from factories"? || 6
 That industry is more than factories. Power, gas, water and all the building sites are in that figure too. || Industry = factories + power, gas, water + construction
 ## Four brothers
 Halke is still sitting there with his file. He has four acres of wheat, and three brothers who live with him. All four work on the field. || Four brothers, four acres
 Mythili asks something that nobody has ever asked him. If two of you went to the city, how much less wheat would you harvest? Halke thinks for a long time. Then he says, not one sack. || If two go away: not one sack less
-So two of these men look busy, from morning to evening, and add nothing to the harvest. Nobody would call them unemployed. But they are, only one cannot see it. || They work, but they add nothing
+So two of these men look busy, from morning to evening, and add nothing to the harvest. Nobody would call them unemployed. But two of them really are, and from outside you cannot see it. || They work, but they add nothing
 That is disguised unemployment. Disguised is like a man at a fair with a false beard. The unemployment is there, but it is wearing the clothes of work. || DISGUISED UNEMPLOYMENT: more people on the work than it needs
 In the language of economics, the marginal productivity of the extra worker is almost zero. Marginal means the last one who was added. The last man adds nothing. || MARGINAL PRODUCTIVITY of the extra worker: nearly zero
 Now put Halke's field into the big picture. In a hundred working Indians, about forty-three work in farming. And the whole primary sector, mines included, brings less than twenty of every hundred rupees. || Farming: about 43% of workers (2025) · primary sector: under 20% of GVA
 Forty-three people share less than twenty rupees. There you have the reason why so many farm families are poor, without a single lazy person among them. || 43 people, less than 20 rupees
-This one comes in many clothes in past exams, but it is always the same body. Highest share of jobs, lowest share of output. Which sector is it? You know it now, it is the primary sector. || Most jobs, least output = PRIMARY SECTOR
+Past exams ask this in many different ways, and the idea is always the same. Highest share of jobs, lowest share of output. Which sector is it? You know it now, it is the primary sector. || Most jobs, least output = PRIMARY SECTOR
 Let us turn it around. Salma's lorry firm needs six drivers for six routes, and she has six. A cousin asks for work, and she takes him as a seventh, out of kindness. He sits in the office. What do we call his job? || Six routes, seven drivers: the seventh is ...? || 6
 Disguised unemployment. It is most common on farms, but it can happen in an office too, wherever one more person changes nothing. || Disguised unemployment, also in an office
 ## The jump over the middle
@@ -59,17 +59,17 @@ But a jump has its price. A factory can take a man who left school at twelve, an
 So the output moved to services, and the people did not move with it. Halke's brothers are still on the field, because the factory that could have taken them was never built. || The output moved. The people stayed
 A visitor from abroad says to Anusuya, India did what every country does. First farms, then a long time with factories on top, and now services. In which part is he wrong? || "Farms, then factories on top, then services"? || 7
 In the middle. In India, industry never was the largest sector. The lead went from farming directly to services. || Industry never led in India
-One more thing about difficult years. When the virus came, farming stayed calm. The seeds do not know a lockdown. But hotels, shops, trains and cinemas, where people meet each other, fell the deepest and came back last. || COVID-19: farming held · hotels, trade, transport came back last
+This also explains what happened when the virus came. The fields did not stop for a lockdown, and many people who lost their work in the city went back to them. But hotels, shops, trains and cinemas, where people meet each other, fell the deepest and came back last. || COVID-19: farming held · hotels, trade, transport came back last
 ## What kind of country?
-In the afternoon Anusuya asks Mythili to describe India to someone who has never been here. In five lines, and without a single elephant. || India in five lines
+Now we have all the pieces, the three sectors, the jobs and the jump. In the afternoon Anusuya asks Mythili to put them together, and to describe India's economy in five lines. || India in five lines
 First. A mixed economy. The government has railways, banks and steel plants, and right beside them are private airlines, private banks and private steel plants. Both sectors live in the same house. || 1. A MIXED ECONOMY: public and private side by side
 Second. The income for one person is low. All output, divided by all people, is about two lakh thirteen thousand rupees for one year. || 2. LOW PER CAPITA INCOME: Rs 2,12,979 a year (2025-26, constant 2022-23 prices)
 Third. Many people work in farming, but services bring the money. That we have seen since six in the morning. || 3. Jobs in farming, money from services
-Fourth. The incomes are far apart. Between a flat in Mumbai and Halke's kitchen are not only seven hundred kilometres. || 4. UNEQUAL INCOMES
+Fourth. The incomes are far apart. A flat in Mumbai and Halke's kitchen are seven hundred kilometres apart, and in income even further. || 4. UNEQUAL INCOMES
 And fifth, something good. Most Indians are of working age, or will be soon. Few grandparents and few babies for each worker. This is called the demographic dividend. || 5. DEMOGRAPHIC DIVIDEND: a large share of people of working age
 A dividend is a gift from the numbers. But it is only paid if these young people have learnt something, and find work. || A dividend only if they have skills and jobs
 Now, how do others see us? Every year the World Bank puts all countries into four boxes. Low income, lower middle, upper middle, and high. || WORLD BANK: 4 income groups: low · lower-middle · upper-middle · high
-And what does it look at? Not the size of the country, and not its army. Only the income for one person, the gross national income per capita. || Measured by GNI PER CAPITA (gross national income per person)
+And what does it look at? Only the income for one person. It is called gross national income per capita, and it is almost the same as GDP per person. It only adds what our people earn abroad, and takes away what foreigners earn here. || Measured by GNI PER CAPITA (gross national income per person)
 India is in the second box from below. A lower middle income country. || India: LOWER-MIDDLE-INCOME
 Here is something to think about. India is the fourth largest economy in the world, and Switzerland is far behind. Still, Switzerland is in the top box, and India is not. How is that possible? || 4th largest, but not in the top box: why? || 7
 Because the boxes ask about one person, not about the total. Few Swiss share a small pot, but each of them gets a full plate. || The boxes look at one person, not at the total
@@ -77,10 +77,10 @@ What else do you find in a country that is still developing? Low productivity. A
 Unemployment that is built into the way a country works is called structural. The skills of the people and the jobs of the time do not fit together. || STRUCTURAL UNEMPLOYMENT: skills and jobs do not match
 A paper gives four signs. Low income per person. Most workers on the land. Many different industries with the newest technology. Structural unemployment. Which one does not belong to a developing country? || Which sign does not belong? || 7
 The newest technology in many industries. That is what a developed country looks like. || Many industries, advanced technology = DEVELOPED
-And poverty? The World Bank draws a line at three dollars a day for one person. It used to be two dollars fifteen. Below it live about five in a hundred Indians. || EXTREME POVERTY: 3.00 dollars a day (old: 2.15) · India 5.3% (2022-23)
-What pushes such an economy up or down? Prices, the number of people, trade with the world, savings, and what the government spends. If a paper asks which one of them does not matter, the answer is none. All of them do. || Inflation · population · trade balance · savings · government spending: ALL matter
+How poor is poor? For that the World Bank draws a line at three dollars a day for one person. In an older book it is two dollars fifteen. Below this line live about five in a hundred Indians. || EXTREME POVERTY: 3.00 dollars a day (old: 2.15) · India 5.3% (2022-23)
+Can a country leave this group? It depends on many things at once. If prices run away, or the population grows faster than the output, everybody becomes poorer. If people save, and the country sells more abroad, it moves up. So if a paper gives you such a list and asks which one does not matter, the answer is, none of them. || Inflation · population · trade balance · savings · government spending: ALL matter
 ## The year two thousand and forty-seven
-Above Anusuya's desk hangs a poster from head office. Viksit Bharat, a developed India. And a year, twenty forty-seven. || VIKSIT BHARAT @2047: a developed India
+India has set itself a date for leaving it. The date is on a poster above Anusuya's desk. Viksit Bharat, a developed India, by twenty forty-seven. || VIKSIT BHARAT @2047: a developed India
 Why just that year? Mythili counts. In nineteen forty-seven we became independent. So it is one hundred years of freedom. || 1947 + 100 = 2047
 A house needs pillars, and this one has four. Yuva, the young people. Garib, the poor. Mahilayen, the women. And Annadata, the farmers, the ones who give us food. || FOUR PILLARS: YUVA · GARIB · MAHILAYEN · ANNADATA
 You can see them all in our hall this morning. A student at the counter, an old porter from the station, two women from a savings group, and Halke. || The four pillars, in our own hall
@@ -89,9 +89,9 @@ Two of the four pillars, quickly. The word for the farmer, and the word for the 
 Annadata, and Yuva. || ANNADATA · YUVA
 ## Ujjain, Shipra Mercantile Bank
 Now you are on your own, in another town. In Ujjain, at Shipra Mercantile Bank, Farida has to approve four notes by a new officer, Hariprasad. You are sitting beside her. || Shipra Mercantile Bank, Ujjain: four notes
-The first note. A limestone mine sold for eighteen per cent more rupees than last year, but the tonnes went down by five per cent. Hariprasad writes, the mine has produced more. What do you say? || Note 1: rupees +18%, tonnes −5%. "Produced more"? || 7
-It has produced less. Only the price has gone up. In real terms, counted in tonnes, it is a minus. || Real output fell. Only the price rose
-The second note. A power company asks for a loan, and he has put it under services, because electricity cannot be touched. Is that right? || Note 2: a power company = services? || 5
+The first note is about a limestone mine. Hariprasad has put it under industry, because the machines there are so large. Where does it belong? || Note 1: a limestone mine = industry? || 6
+In the primary sector. The size of the machine does not matter. The stone comes straight out of the earth. || Mining = PRIMARY
+The second note. A power company asks for a loan, and he has put it under services, because electricity cannot be touched. Is that right? || Note 2: a power company = services? || 7
 No. Electricity, gas and water supply belong to the secondary sector. It feels strange, and that is exactly why it is asked. || Electricity, gas, water = SECONDARY
 The third note. A family of five works on a plot that three could harvest. He writes, no unemployment in this family. Is he right? || Note 3: five on a plot for three. "No unemployment"? || 6
 No. Two of them are in disguised unemployment. If they left, the harvest would stay the same. || Two are in disguised unemployment
@@ -111,7 +111,7 @@ A mixed economy. || MIXED ECONOMY
 ## From memory
 Before we go, build the whole thing once more in your head, like a house with three floors. What work is done on each floor, primary, secondary and tertiary? || M: WHAT KIND OF ECONOMY → THREE SECTORS: primary (nature, mines) under 20% · secondary (makes, power, building) about 25% · tertiary (services) over 55% → JOBS: farming about 43% · disguised unemployment → THE JUMP: farm to services → KIND: mixed · low per person · unequal · demographic dividend → WORLD BANK: 4 groups · GNI per capita · lower-middle → 2047: Yuva, Garib, Mahilayen, Annadata || 12
 Below, they take from nature. In the middle, they make one thing into another. On top, they do something for others. || Takes from nature · makes · serves
-How do you get from GVA to GDP? || GVA → GDP? || 7
+How do you get from GVA to GDP? || GVA → GDP? || 8
 You add the taxes on products, and you take away the subsidies. || + taxes on products − subsidies
 And what is the demographic dividend? || The demographic dividend? || 7
 The advantage of having a large part of the people of working age. || Many people of working age
