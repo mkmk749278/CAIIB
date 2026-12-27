@@ -1,0 +1,100 @@
+# A17 · "Turmeric for Hamburg" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: A8.1 to A8.3 (foreign trade policy: before and after 1991, FTP 2015-20, FTP 2023 and export promotion).
+- Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module A · May / June 2027 · rules as on 31 December 2026".
+- Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customer: Zubeda (spice grinder, first export). Case: Panchavati Bank, Sangli: Swapnil, Irene.
+- Greeting / goodbye: fresh for A17.
+===
+## Opening
+Everything here is yellow. The table, the scale, Zubeda's sleeves, and now your fingers too. In a small mill in Itarsi turmeric is being ground, and Tawa Bank has come to have a look. || JAIIB Indian Economy & Indian Financial System · Module A · May / June 2027 · rules as on 31 December 2026
+Zubeda has an order from Hamburg, four hundred kilos. It is her first one from abroad. She has a paper in her hand, an old leaflet from a fair, and on it stands in fat letters, MEIS, reward for exporters. || Zubeda's first export order · an old leaflet: MEIS
+So here is our question from the record room. Who helps an Indian firm to sell abroad, and what became of MEIS? || Who helps an exporter? What became of MEIS?
+Zubeda also wants to know whom she must ask for permission. She thinks, RBI. She is not the only one who thinks that. We begin with this, and then go through the old policy and the new one. || 1. Who is in charge? 2. How it was. 3. The old policy. 4. The new one
+## Who is in charge?
+RBI looks after the money when it comes in from Hamburg. But what may be sold abroad and what may not, and who gets help, is decided somewhere else. || RBI: the foreign MONEY
+Trade belongs to the Ministry of Commerce and Industry. And in this ministry there is one office for foreign trade, with a long name, the Directorate General of Foreign Trade. DGFT. || TRADE: MINISTRY OF COMMERCE AND INDUSTRY → DGFT = DIRECTORATE GENERAL OF FOREIGN TRADE
+This office gives Zubeda her number as an exporter, and it also writes the rule book, the Foreign Trade Policy. || DGFT runs the FOREIGN TRADE POLICY (FTP)
+So remember the turmeric goes through DGFT, and the euro goes through the bank under RBI's rules. || Goods: DGFT · money: bank, RBI
+Who runs the Foreign Trade Policy, the finance ministry, RBI, or the commerce ministry through DGFT? || Finance ministry, RBI, or commerce ministry? || 6
+The Ministry of Commerce, through DGFT. || MINISTRY OF COMMERCE AND INDUSTRY, through DGFT
+## How it was before
+Deshraj sits on a sack, and thinks of his father's radio. A foreign one would have cost three times as much, because of the duty. So they bought the Indian one, and it hissed. || Before 1991: high duties, few foreign goods
+That was the plan. What we buy from abroad, we should make ourselves. This is import substitution. || IMPORT SUBSTITUTION: make at home what you import
+The duties were very high, and for many things there was a quota as well, or no permission at all. || High TARIFFS · import QUOTAS and licences
+Already in nineteen eighty-four a committee said, it would be better to earn with exports. Its head was Abid Hussain. But it took seven more years, and a crisis. || ABID HUSSAIN COMMITTEE, 1984: trade policy, growth led by exports
+After nineteen ninety-one the wind turned. The quotas went. What remained was a duty, and that became lower and lower. || After 1991: quotas replaced by tariffs, and tariffs lowered
+And the new plan was, sell to others, and with that money buy what we need. This is export promotion. || EXPORT PROMOTION: earn by selling abroad
+The money had to move more easily, too. You know the three steps from Mr Wadhwa's story. First two exchange rates side by side, then one from the market, then free changing for current payments. || 1992 LERMS · 1993 one market rate · 1994 current account convertible
+A country puts a high duty on foreign bicycles, so that its people build their own. Is that import substitution or export promotion? || High duty on foreign bicycles, to build our own: which plan? || 6
+Import substitution. || IMPORT SUBSTITUTION
+## The old leaflet
+Now to Zubeda's leaflet. It comes from the policy for the years twenty fifteen to twenty twenty. || FOREIGN TRADE POLICY 2015-20
+Before that there were many small rewards for exporters, and nobody understood them any more. They were put together into two. One for goods, and one for services. || Many small schemes → TWO
+MEIS is for goods, because M stands for merchandise. And SEIS, with an S, is for services. || MEIS = MERCHANDISE EXPORTS FROM INDIA SCHEME · SEIS = SERVICES EXPORTS FROM INDIA SCHEME
+How did it work? If Zubeda had sold turmeric for one lakh rupees at that time, she would have got a paper worth perhaps three thousand. No cash. A paper with which one can pay customs duty. || MEIS: a DUTY CREDIT SCRIP, usually 2% to 5% of the export value (FOB)
+But Zubeda does not import anything, so what does she do with it? She sells it to someone who does. That was allowed. || The scrip could be SOLD to another importer
+For services the reward was counted on what is left in foreign money. A hotel earns dollars from its guests, but it also spends dollars for wine from France. Only the difference counts, net, not gross. || SEIS: 3% or 5% of NET foreign exchange earned
+And one more good thing came in those years. An exporter must now show only three papers, and an importer three as well. || Compulsory documents: 3 for EXPORT and 3 for IMPORT
+A guide in Agra earned ten lakh rupees from foreign guests, and spent two lakh of it abroad. On how much was his SEIS reward counted? || Earned Rs 10 lakh, spent Rs 2 lakh abroad: SEIS on how much? || 8
+On eight lakh rupees, the net amount. || 10 − 2 = Rs 8 lakh, NET
+## Why the reward had to go
+MEIS was very popular. But other countries complained. They said, India pays its exporters a present for each sack that they send. That is unfair. || Complaint: a present for every export
+The World Trade Organisation has a rule about this. A present for exports is not allowed. But you may give back what you have taken. || WTO: no subsidy for exports · but taxes may be GIVEN BACK
+Think of Zubeda. In her turmeric there is tax hidden in many places. On the diesel for the lorry, on the power for the mill. Nobody gives it back to her. The buyer in Hamburg would have to pay Indian taxes. || Hidden taxes: fuel, electricity
+So the new scheme counts these hidden taxes and returns them. It is called RoDTEP. The name is nothing but its own description. || RoDTEP = REMISSION OF DUTIES AND TAXES ON EXPORTED PRODUCTS
+A remission is a giving back. So MEIS was a reward, and RoDTEP is a refund. In this one word lies the whole difference. || MEIS = REWARD (old) · RoDTEP = REFUND (today)
+Zubeda folds the leaflet, and makes a small funnel from it for the turmeric. That is what it is good for now. || The old leaflet
+In an option you read, MEIS refunded the taxes that are hidden in the goods. Is it right? || "MEIS refunded hidden taxes": right? || 6
+No, that is RoDTEP. MEIS was a reward on the value of the goods. || RoDTEP refunds · MEIS rewarded
+## The policy of today
+The policy that is valid now came on the last day of March in twenty twenty-three. And there is one thing that no earlier one had. || FOREIGN TRADE POLICY 2023: announced 31 March 2023
+It has no end. The old ones ran for five years. This one stays, and is changed when the world changes. So if an option says, from twenty twenty-three to twenty twenty-eight, it is wrong. || NO END DATE: open-ended, updated when needed
+And it has a goal. In the year twenty thirty, India wants to sell for two trillion dollars. || Goal: USD 2 TRILLION of exports by 2030
+It stands on four pillars. The first you have just understood by yourself. From reward to refund. In the book it is, from incentive to remission. || PILLAR 1: INCENTIVE TO REMISSION
+The second, nobody exports alone. The Centre works with the States, with districts, and with our embassies. || PILLAR 2: EXPORT PROMOTION THROUGH COLLABORATION
+The third, less paper and less waiting. You apply at home on the computer. || PILLAR 3: EASE OF DOING BUSINESS
+And the fourth is for what is new. Selling through the internet. Every district as an exporter of its own special thing. || PILLAR 4: EMERGING AREAS: e-commerce · DISTRICTS AS EXPORT HUBS · SCOMET
+SCOMET is a strange word there. It is a list of goods that could also be used for weapons. For these you need a special permission. || SCOMET: list of goods with possible military use, export needs permission
+In the exam they usually give you these four, and ask which of them are pillars. All of them. Do not look for a wrong one. || All FOUR are pillars
+Put them into Zubeda's day. She gets back her hidden taxes. The district office helps her. She applied from her phone at night. And Itarsi may one day be known for its turmeric. Which four pillars were these? || Taxes back · district helps · applied by phone · a district known for turmeric: the four pillars? || 14
+Remission. Collaboration. Ease of doing business. Emerging areas. || 1. REMISSION 2. COLLABORATION 3. EASE 4. EMERGING AREAS
+## Someone who holds her hand
+Zubeda says, that is all very well. But I do not even know what a bill of lading is. Who tells me such things? || Who teaches a beginner?
+For this there is Niryat Bandhu. Niryat is export, and bandhu is a brother, a friend. It is for people who send something abroad for the first time. || NIRYAT BANDHU = "friend of exports", by DGFT
+They explain the papers to her, they train her, they answer her questions, and show her how to sell on the internet. || Mentoring · counselling · training · help with documents and e-commerce
+What it does not do is asked most of all. It gives no money. Not for the ship, not for the lorry, not for anything. || It gives NO money: no subsidy for freight or logistics
+Mythili writes on a yellow bag, a friend gives advice, not money. She is a little proud of that. || A friend gives ADVICE, not money
+And there is something new for exporters. In November twenty twenty-five, the government decided on an Export Promotion Mission, with twenty-five thousand crore rupees for six years. || EXPORT PROMOTION MISSION: approved 12 November 2025 · Rs 25,060 crore · 2025-26 to 2030-31
+A man wants Niryat Bandhu to pay half of his sea freight. What do you tell him? || "Niryat Bandhu, please pay half my freight" || 6
+That it gives training and advice, but no money for transport. || Training and advice only
+## Sangli, Panchavati Bank
+In Sangli grapes are dried into raisins, and a young man wants to sell them to Dubai. At Panchavati Bank, Irene has taken down what he says. Swapnil checks it with you. || Panchavati Bank, Sangli: raisins for Dubai
+He says, I will ask RBI for the trade policy. Where should she send him? || The trade policy: ask whom? || 6
+To DGFT, in the Ministry of Commerce. || DGFT
+He says, I will hurry, because the policy ends in twenty twenty-eight. What does Swapnil answer? || "The policy ends in 2028"? || 6
+That it has no end date. || Open-ended
+He says, for my goods I will get MEIS, three per cent. What is the right name today, and what does he get? || "MEIS, 3%": what is right today? || 8
+RoDTEP. He gets back the taxes that are hidden in his raisins. || RoDTEP: a refund of hidden taxes
+And he says, by twenty thirty India wants to export for one trillion dollars. How much is it? || "One trillion by 2030"? || 6
+Two trillion. || USD 2 TRILLION
+## Five questions, the way the paper asks them
+Rub your hands, the yellow stays anyway. Five questions. First. Before nineteen ninety-one India had high duties, and afterwards they were lowered. Are both statements right? || 1. High duties before 1991, lower after: both right? || 6
+Both are right. || BOTH
+Second. What does Niryat Bandhu offer to a new exporter? || 2. Niryat Bandhu offers? || 7
+Mentoring, training and help with the papers. No money. || MENTORING, TRAINING
+Third. A paper from MEIS, a duty credit scrip. Could you sell it to somebody else? || 3. Could a MEIS scrip be sold? || 6
+Yes. || YES, transferable
+Fourth. Who led the committee on trade policy in nineteen eighty-four? || 4. The 1984 committee? || 6
+Abid Hussain. || ABID HUSSAIN
+Fifth. Which pillar do districts as export hubs belong to? || 5. Districts as export hubs: which pillar? || 6
+To the fourth, emerging areas. || EMERGING AREAS
+## From memory
+Zubeda sews up the first sack. Until she is ready, you may tell her the way from the closed door to today. What was before nineteen ninety-one, what came with the policy of twenty fifteen, and what is valid now? || M: EXPORT POLICY → WHO: Ministry of Commerce, DGFT → BEFORE 1991: import substitution, high duties, quotas · Abid Hussain 1984 → AFTER: export promotion → FTP 2015-20: MEIS goods, SEIS services (net) · 3 documents → FTP 2023: no end · USD 2 trillion by 2030 · 4 pillars · RoDTEP → NIRYAT BANDHU: advice, no money || 14
+Before, high duties and import substitution. Then MEIS and SEIS as rewards. Now a policy without an end, with refunds instead of rewards. || Substitution → rewards → refunds
+What is the difference between MEIS and RoDTEP, in one word each? || MEIS and RoDTEP, one word each? || 8
+Reward, and refund. || REWARD · REFUND
+And the four pillars once more? || The four pillars? || 12
+Remission, collaboration, ease, and emerging areas. || REMISSION · COLLABORATION · EASE · EMERGING AREAS
+While we were grinding, a man called. He is from Singapore, and he wants to buy a part of Zubeda's mill, a third of it. She has a customer abroad for one hour, and already a partner. Is he allowed to do that? What do we call his money? || A man in Singapore wants to buy a third of the mill: allowed? What is his money called?
+Wash your hands when you get home. It will not help. || Yellow fingers

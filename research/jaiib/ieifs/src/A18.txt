@@ -1,0 +1,115 @@
+# A18 · "The man from Singapore" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: A8.4, A8.5 (foreign direct investment, routes and limits, kinds; foreign portfolio investment; borrowing abroad).
+- Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module A · May / June 2027 · rules as on 31 December 2026".
+- Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customer: Zubeda (spice mill), Mr Lim (Singapore). Case: Netravati Bank, Mangaluru: Shobha, Wilson.
+- Greeting / goodbye: fresh for A18.
+===
+## Opening
+Mr Lim from Singapore has sneezed eleven times. Nobody had told him about the turmeric. He is standing in Zubeda's mill in Itarsi, and between two sneezes he says that he wants to buy a third of it. || JAIIB Indian Economy & Indian Financial System · Module A · May / June 2027 · rules as on 31 December 2026
+Is he allowed to? And what do we call his money? These were my two questions. Mythili from Tawa Bank has come along, because Zubeda wants somebody at her side who reads slowly. || Allowed? And what is his money called?
+Today is worth more marks than most classes in this module. More than two hundred questions that candidates remember are on this one topic. || Over 200 recalled questions on foreign investment
+We go like this. Two kinds of foreign money. Three ways to come in. Two doors, one open and one with a guard. And then the limits that you must know by heart, but there are only a few. || 2 kinds of money → 3 ways → 2 routes → the limits
+## To stay, or to look in
+Anusuya compares it with guests. One guest rents a room, brings his furniture, and wants to have a say in what is cooked. Another one drinks a tea, and leaves when it starts to rain. || Two guests: one stays, one looks in
+The first is foreign direct investment, FDI. He brings money for a long time, he brings knowledge, and he wants to help to decide. || FDI = FOREIGN DIRECT INVESTMENT: long term · technology · a say in management
+The second is foreign portfolio investment, FPI. He buys shares on the stock exchange because he hopes that they will rise. Tomorrow he may sell them. || FPI = FOREIGN PORTFOLIO INVESTMENT: shares on the market, for a return
+But where is the line? For a company that is listed on the exchange it is ten per cent. Ten or more is direct. Less than ten is portfolio. || LISTED company: 10% OR MORE = FDI · LESS THAN 10% = FPI
+And if the company is not on the exchange at all, like Zubeda's little company? Then every share is direct investment, even one per cent. For you cannot leave there quickly. || UNLISTED company: ANY share = FDI
+So Mr Lim's third is direct investment. That answers one of the two questions. || One third of an unlisted company = FDI
+A fund in London buys eight per cent of a listed cement company. A firm in Seoul buys four per cent of an unlisted toy maker. Which one is FDI? || 8% of a LISTED company · 4% of an UNLISTED one: which is FDI? || 10
+The four per cent. The toy maker is not listed, so any share counts. The eight per cent are portfolio. || 8% listed = FPI · 4% unlisted = FDI
+## Hot money
+Do you know why the second guest worries RBI? Imagine that America raises its interest rates tonight. Tomorrow morning thousands of funds sell their Indian shares, and take the dollars home. || US interest rates rise → funds sell Indian shares
+Share prices fall, and the rupee falls as well. This money burns your fingers, it is so quick. So it is called hot money. || HOT MONEY: short term, can leave overnight · shares and rupee fall
+Mr Lim cannot do that. He cannot pack a third of a spice mill into his suitcase. || FDI is the most STABLE kind of foreign money
+So when a country is in trouble with its dollars, which foreign money is the safest one? Direct investment. || In a balance of payments crisis: FDI is the steadiest
+You will also read FII in the paper, foreign institutional investors. Those are the big funds, pension funds and hedge funds. SEBI has put them together with others under one name, and that is FPI. || FII (old name) → merged into FPI by SEBI · includes hedge funds
+There are true statements about them, that they buy on the market, that they are quick, that they bring much money. And one false one stands between them. They build factories and lead the company. No, they do not. || FALSE about FIIs: "long-term investment in factories, management control"
+And where does this money stand in the big account book? You remember the test, does something remain afterwards? For both of them, yes. So neither of them stands in the current account. || Both FDI and FPI: CAPITAL / FINANCIAL ACCOUNT, never the current account
+A statement says, foreign institutional investors bring long money and want to run the company. What do you say? || "FIIs bring long-term money and want to run the company" || 6
+Wrong. This describes direct investment. || That is FDI. FII money is HOT MONEY
+## Three ways to come in
+Now Mr Lim. How can a foreigner come into a business here? He could buy land outside the town and build his own spice mill. New walls, new machines, new people. || Way 1: build something new
+You know the word for a new thing in an empty field, greenfield. When Hyundai built its car factory near Chennai, there were fields before. || GREENFIELD FDI: a new subsidiary or plant from nothing · Hyundai, PepsiCo, McDonald's
+Or he buys a mill that is there already. That is brownfield. A Japanese firm once bought Ranbaxy, an Indian maker of medicines that everybody knew. || BROWNFIELD FDI: buying into an EXISTING company · Daiichi Sankyo bought Ranbaxy
+What is the advantage of the second way? He saves years. The customers are there, the licence is there, the staff knows its work. || Advantage of brownfield: FAST entry: customers, licence, staff are there
+It is the same with banks. If a foreign bank buys shares of an Indian one, it gets the branches along with it. || A foreign bank buys an Indian bank → its branches at once
+And the third way is a marriage. One side brings the technology, the other knows the country. They share costs, and they share the profit. This is a joint venture. || JOINT VENTURE: foreign + Indian partner share investment, technology and profit
+Many of you grew up with one. Hero Honda. Hero knew the Indian roads, and Honda knew the engine. || Example: HERO HONDA
+So we have built, bought and married. What is Mr Lim's plan with Zubeda's mill? || Built, bought, or married? || 7
+He buys into a mill that exists. Brownfield. || BROWNFIELD
+And if he and Zubeda founded a new company for sauces, with his machines and her spices, and shared the profit? || A new company together, sharing the profit? || 6
+A joint venture. || JOINT VENTURE
+## Two doors
+We still have to ask if he may. India has two doors for foreign money. In front of one there is nobody. You go in, and report it afterwards. This is the automatic route. || AUTOMATIC ROUTE: no permission before, only a report afterwards
+In front of the other one stands a guard, and you must ask first. This is the government route. || GOVERNMENT ROUTE: approval FIRST
+Most goods, spices as well, go through the first door, up to a hundred per cent. So Mr Lim may come in, sneezing. || Most manufacturing: 100% automatic
+But he must keep to the limit of the field, and the company must report it. When Zubeda's company has given him the shares, it has thirty days for the form. || Report the issue of shares to RBI within 30 DAYS (Form FC-GPR)
+Thirty days. Sixty and ninety also stand in the paper, but only as traps. || Not 60, not 90
+There are guests who must always go to the guard, wherever they want to go. Someone from Pakistan, for example. And for him defence, space and atomic energy stay closed. || Investor from PAKISTAN: GOVERNMENT ROUTE only · not in defence, space, atomic energy
+A company received money through the automatic route, and issued the shares on the first of June. Until when must it report, and did it have to ask before? || Shares issued on 1 June, automatic route: report until when? Permission before? || 9
+Within thirty days, so by the first of July. And it did not have to ask. || 30 days · no prior approval
+## Closed for everybody
+Some doors have no handle at all. Nobody from abroad may go in, not even with permission. || PROHIBITED: neither route
+Think of games of luck first. Lotteries, betting, casinos. || LOTTERY · GAMBLING, BETTING, CASINOS
+Then of small savings clubs, where neighbours put their money together. Chit funds and Nidhi companies. || CHIT FUNDS · NIDHI COMPANIES
+And of land. Nobody shall come from outside, buy fields and flats, and wait until they are dearer. || REAL ESTATE BUSINESS · trading in transferable development rights (TDRs) · also tobacco products
+Luck, neighbours, land. That is enough for the exam. || LUCK · NEIGHBOURS · LAND
+Telecom, chit fund, medical devices. Into which one can no foreigner put money? || Telecom · chit fund · medical devices: which is closed? || 7
+The chit fund. || CHIT FUND: prohibited
+## The limits
+Now the figures. Do not learn a table. Ask how sensitive a field is. A telephone company? Not very much any more. So everything is free, a hundred per cent, first door. || TELECOM: 100%, AUTOMATIC (old: 49%, then government route)
+Insurance was a long fight. It was twenty-six, then forty-nine, then seventy-four. Since a law of December twenty twenty-five it is a hundred. Many books still print seventy-four. || INSURANCE: 100% (Act of December 2025) · old: 26 → 49 → 74%
+Now the one that is asked most, your own trade. A private bank may belong to foreigners up to seventy-four per cent. || PRIVATE BANKS: 74% in all
+And here there are both doors in one. Up to forty-nine nobody asks. From there to seventy-four the guard does. || Up to 49%: AUTOMATIC · above 49% to 74%: GOVERNMENT route
+A bank that belongs to the State is much more careful. There it is only twenty. || PUBLIC SECTOR BANKS: 20%, government route
+Small finance banks and payments banks are private banks, so for them it is seventy-four too. || SMALL FINANCE BANKS and PAYMENTS BANKS: 74%
+Defence also has seventy-four, but in another way. Up to seventy-four you go through the first door, and after that the guard asks, even up to a hundred. || DEFENCE: up to 74% AUTOMATIC · above 74%: GOVERNMENT route
+Do you see what is alike in both? For a bank seventy-four is the end. For defence, seventy-four is where the asking begins. || BANK: 74 = the END · DEFENCE: 74 = asking BEGINS
+With medicines it depends on whether it is new. A new factory, a hundred per cent, first door. An old one that everybody needs, first door only to seventy-four, and then the guard. || PHARMA: greenfield 100% automatic · brownfield 74% automatic, above that government route
+Medical devices, a hundred, first door. And FM radio, forty-nine, because the voice in the radio is a sensitive matter. || MEDICAL DEVICES: 100% automatic · FM RADIO: 49%
+Someone writes, a hundred per cent in defence is allowed on the automatic route. What is wrong? || "Defence: 100% automatic"? || 7
+Only seventy-four per cent are automatic. For more, the government must agree. || 74% automatic, then government route
+A foreign bank owns forty-five per cent of an Indian private bank, and wants to go up to sixty. Is that allowed, and through which door? || From 45% to 60% of a private bank: allowed? Which route? || 9
+It is allowed, because sixty is less than seventy-four. But it is more than forty-nine, so the government must agree. || Allowed · GOVERNMENT ROUTE
+## Not a share, but a loan
+Zubeda has listened to all this, and shakes her head. I do not want anybody who has a say in my mill, she says. Can he not simply lend me something? || Not a share: a loan from abroad
+She is right, that is possible for a company. It is called external commercial borrowing. She stays the owner, but she has to pay it back, with interest. || ECB = EXTERNAL COMMERCIAL BORROWING: a loan from a lender abroad
+There was a fixed limit for it, seven hundred and fifty million dollars a year. Since February twenty twenty-six there is a new rule. A billion dollars, or three times what the company owns, whichever is more. || Old limit: USD 750 million a year · now (February 2026): USD 1 BILLION outstanding, or total borrowing up to 300% of net worth, whichever is HIGHER
+And the loan has to run for three years on average, at least. For quick money this door is not made. || Average maturity: at least 3 years as a rule
+What is the difference between a loan from abroad and direct investment, for Zubeda? || ECB or FDI: the difference for the owner? || 8
+The loan must be paid back, but she alone decides. A share is not paid back, but she has a partner. || ECB: a DEBT · FDI: a PARTNER
+## Mangaluru, Netravati Bank
+By the sea, in Mangaluru, Netravati Bank has four foreign visitors in one week. Shobha looks after them, and Wilson, who is new, has given each a label. Peel off the wrong ones. || Netravati Bank, Mangaluru
+A fund from Norway buys six per cent of a listed cashew company. On the label stands FDI. Is it? || 6% of a LISTED company: FDI? || 7
+No, it is less than ten per cent. Portfolio. || FPI
+A firm from Vietnam builds a new fish factory on empty land. On the label stands brownfield. || A new factory on empty land
+What must be on it? || Which kind? || 6
+Greenfield. || GREENFIELD
+A man wants to put money into a casino on a ship, and Wilson wrote, ask the government. Will that help? || A casino, "government route"? || 6
+No. Gambling is closed, whomever you ask. || PROHIBITED
+And an insurer from France wants to own its Indian company alone. On the label stands, not possible, only seventy-four. || An insurer: "only 74%"
+Is this still so? || Is it still so? || 6
+No. Since the new law it is a hundred per cent. || 100%
+## Five questions, the way the paper asks them
+Five more, and Mr Lim will answer the first one himself, if he can stop sneezing. First. What is the highest foreign share in a private bank? || 1. Foreign share in a private bank, highest? || 6
+Seventy-four per cent. || 74%
+Second. A foreign parent sets up a new subsidiary from scratch. Which kind is it? || 2. A new subsidiary from scratch? || 6
+Greenfield. || GREENFIELD
+Third. FII money has another name. What is it? || 3. FII money is also called? || 6
+Hot money. || HOT MONEY
+Fourth. What is the foreign limit in telecom, and through which route? || 4. Telecom: limit and route? || 6
+A hundred per cent, automatic. || 100% AUTOMATIC
+Fifth. An advantage of buying an existing bank, compared with founding a new one? What would you say? || 5. Buying an existing bank: the advantage? || 7
+You are in the market at once, with branches and customers. || FASTER ENTRY
+## From memory
+Mr Lim is outside now, and breathes. Go through it once more with him. Where is the line between the guest who stays and the one who looks in? || M: FOREIGN MONEY → FDI: 10% or more, any share if unlisted, stays → FPI / FII: under 10%, hot money → WAYS: greenfield · brownfield · joint venture → DOORS: automatic (report in 30 days) · government → CLOSED: luck, neighbours, land → LIMITS: telecom, insurance 100 · private bank 74 (49 auto) · PSB 20 · defence 74 auto · FM 49 → ECB: a loan || 9
+At ten per cent for a listed company. In an unlisted one, any share is direct. || 10% · any share if unlisted
+What does seventy-four mean for a private bank, and what does it mean for defence? || 74: private bank? defence? || 10
+For the bank it is the most that is allowed. For defence, it is where the government must be asked. || Bank: the ceiling · Defence: end of the automatic route
+And three things that are closed for all? || Closed: name three? || 8
+Lottery and gambling, chit funds and Nidhis, and real estate business. || LUCK · NEIGHBOURS · LAND
+Mr Lim has made a sum on a slip of paper. With his machines the mill will make ten per cent more next year, and all Itarsi will be richer. Zubeda looks out at the street, where a girl of nine is carrying bricks. Will she be better off too? Is a town that earns more always a town that lives better? || The mill earns more. Does the girl with the bricks live better?
+Zubeda has not signed yet. She has given him a bag of turmeric to take home, tied up twice. || A bag for Singapore, tied twice

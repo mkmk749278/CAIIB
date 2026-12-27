@@ -1,0 +1,109 @@
+# A23 · "Two rupees out of a hundred" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: A10.3, A10.4 (India's climate promises, SDG India Index, green finance, corporate social responsibility).
+- Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module A · May / June 2027 · rules as on 31 December 2026".
+- Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customers: Mr Bakshi (tile factory), Usha Devi (school kitchen). Case: Krishna Valley Bank, Guntur: Lavanya, Stephen.
+- Greeting / goodbye: fresh for A23 (last class of Module A).
+===
+## Opening
+A hundred and twelve plates, and each gets one spoon of dal. Usha Devi cooks for the school in Itarsi, and today you are standing beside her with the bucket of rice. || JAIIB Indian Economy & Indian Financial System · Module A · May / June 2027 · rules as on 31 December 2026
+On the new kitchen wall there is a small sign. This kitchen was paid for by Bakshi Tiles. Mythili from Tawa Bank reads it, and wonders. Is Mr Bakshi so kind, or does he have to do it? || "This kitchen was paid for by Bakshi Tiles"
+I asked you two things last time. Who counts in India how far we have come with the seventeen goals? And must a company give away a part of its profit? || 1. Who counts? 2. Must a company give?
+So today has two halves. First India, its promises and its green money. Then the companies, with a sum that is asked again and again. And with that the first module is finished. || India's promises · green money · CSR, with the sum
+## Five promises
+At the meeting in Glasgow the Prime Minister of India made five promises. He called them Panchamrit, the five nectars, like the mixture that you get in the temple. || PANCHAMRIT: India's 5 promises, COP26, Glasgow, 2021
+The first four are for the year twenty thirty. Five hundred gigawatt from clean sources. Half of the energy from the sun, the wind and the like. || By 2030: 1. 500 GW non-fossil capacity · 2. 50% of energy from RENEWABLES
+A billion tonnes less carbon than was expected. And forty-five per cent less carbon for each rupee that we earn. || 3. 1 BILLION TONNES less carbon · 4. carbon INTENSITY down 45% (against 2005)
+The fifth takes longer. Net zero in twenty seventy. || 5. NET ZERO by 2070
+What does it mean, less for each rupee? If Bhuri Bai makes twice as many bricks, but burns only a little more coal, then each brick has less smoke. So India may grow, but every rupee must become cleaner. || INTENSITY = carbon per rupee of GDP: growth goes on, each rupee gets cleaner
+In older books you find thirty-three to thirty-five per cent for this, and forty for clean power. That was the first promise, from twenty fifteen. || Old promise (2015): 33 to 35% intensity · 40% non-fossil capacity
+In Glasgow, India also gave the world a word. LiFE, lifestyle for environment. Switch off the light, carry a bag of cloth. Small things, but for a billion people. || LiFE = LIFESTYLE FOR ENVIRONMENT
+Most of the smoke comes from making power, so that is where the change has to begin. And on the road, FAME helps those who buy an electric vehicle. || Net zero begins with the ENERGY sector · FAME: faster adoption and manufacture of ELECTRIC VEHICLES
+Five hundred gigawatt, forty-five per cent, twenty seventy. What belongs to each of the three? || 500 · 45 · 2070: what belongs to each? || 12
+Gigawatt of clean power. Less carbon for each rupee. And the year for net zero. || 500 GW non-fossil · 45% intensity · 2070 net zero
+## Who counts?
+Now the first question from last time. NITI Aayog counts. It gives each State marks for the goals, from zero to a hundred. || SDG INDIA INDEX: by NITI AAYOG · score 0 to 100 for each State
+In twenty eighteen India had fifty-seven. The last time, it was seventy-one. || 57 (2018) → 66 (2020-21) → 71 (2023-24)
+Two offices with long names also come up in the paper. One is in the finance ministry, and it thinks about money for the climate. CCFU. || CCFU = CLIMATE CHANGE FINANCE UNIT, Ministry of Finance
+The other is at RBI. It asks what a flood does to a bank, if all its borrowers live by the river. The Sustainable Finance Group. || SUSTAINABLE FINANCE GROUP (SFG): RBI, Department of Regulation, since May 2021
+And one goal, by the way, is helped by ourselves each morning when we open. If a woman has an account and can save, she is less poor. Goal one. || FINANCIAL INCLUSION → SDG 1, NO POVERTY
+Who publishes the index for the goals? RBI, the statistics ministry, or NITI Aayog? || RBI, statistics ministry, or NITI Aayog? || 6
+NITI Aayog. || NITI AAYOG
+## Green money
+Usha Devi puts a hundred rupees into a fixed deposit each month. Now Anusuya has a new one for her. It is a green deposit. || GREEN DEPOSIT
+She gets her interest as always. But the bank may use the money only for clean things. For solar plants, clean buses, for forests. || A fixed deposit with interest · money EARMARKED for green projects
+Not for a coal power plant. And a hospital? That is a fine thing, but it is not green. || NOT eligible: FOSSIL FUEL power · health buildings
+Can the bank first lend for a solar plant, and collect the green deposits for it afterwards? No. First the green money, then the green loan. || NOT allowed: finance first, raise green deposits later for the same project
+If a large company or the government needs money for this, it issues a green bond. The word means a promise in writing, and green says what the money is for. || GREEN BONDS: by companies, banks, governments · only for green projects
+In India they began in twenty fifteen. The government itself came later. It made its rules for them in twenty twenty-two. || First Indian green bonds: 2015 · SOVEREIGN GREEN BONDS framework: November 2022
+And since twenty twenty-three there is a market for carbon. Who smokes less than allowed for his tonne of steel gets a certificate, and can sell it to someone who smokes too much. || CARBON CREDIT TRADING SCHEME (2023): certificates, based on carbon per tonne made
+A bank financed a wind park in March. In June it wants to collect green deposits for this same wind park. Is that allowed? || Loan in March, green deposits in June for the same project: allowed? || 7
+No. The deposits must come first. || NOT ALLOWED
+## Must Mr Bakshi give?
+Now to the sign on the wall. Since the Companies Act of twenty thirteen, a large company must do something for society. India was one of the first countries to put that into a law. || CORPORATE SOCIAL RESPONSIBILITY (CSR): COMPANIES ACT 2013, SECTION 135
+Who is large? There are three tests, and one is enough. If the company itself is worth five hundred crore. || ANY ONE of three: 1. NET WORTH Rs 500 CRORE or more
+Or if it sells for a thousand crore in a year. || 2. TURNOVER Rs 1,000 CRORE or more
+Or if it has a profit of five crore. This last one catches most of them. || 3. NET PROFIT Rs 5 CRORE or more
+Five hundred, a thousand, five. Worth, sales, profit. || 500 worth · 1,000 sales · 5 profit
+Then it needs a committee for it, with three directors at least, and one of them must be independent, so not one of the family. || CSR COMMITTEE: at least 3 DIRECTORS, 1 INDEPENDENT
+And how much must it give? Two rupees out of every hundred of profit. Not of one year, but of the average of the last three. || At least 2% of the AVERAGE NET PROFIT of the last 3 YEARS
+Bakshi Tiles sells for two hundred crore, is worth eighty crore, and made a profit of six crore last year. Must it give? || Sales 200 crore · worth 80 crore · profit 6 crore: CSR? || 9
+Yes. The profit is more than five crore, and one test is enough. || YES: profit ≥ Rs 5 crore
+## The sum
+Now we count. In the last three years Mr Bakshi made four crore, five crore, and six crore. || Profits: 4 · 5 · 6 crore
+Together that is fifteen crore. By three, five crore. And two per cent of it is ten lakh rupees. || 4 + 5 + 6 = 15 · 15 ÷ 3 = 5 crore · 2% = Rs 10 LAKH
+So the kitchen has cost him ten lakh. And you see the order. Add, divide by three, times two per cent. || ADD → ÷ 3 → × 2%
+There are two traps in it. If the paper gives you five years, take only the last three. And if there was a loss in one year, it counts with a minus. || Trap 1: only the LAST 3 years · Trap 2: a loss counts as MINUS
+Now you. Profits of six, eight, nine, eleven and ten lakh rupees, in this order. || Profits, 5 years: 6 · 8 · 9 · 11 · 10 lakh
+How much must be given? || CSR = ? || 20
+Nine and eleven and ten are thirty. By three, ten lakh. Two per cent of it is twenty thousand rupees. || 9 + 11 + 10 = 30 · ÷ 3 = 10 lakh · 2% = Rs 20,000
+And one with a loss. A hundred lakh profit, then a hundred lakh loss, then three hundred lakh profit. || +100 · −100 · +300 lakh
+What do you get? || CSR = ? || 20
+A hundred less a hundred is nothing, and three hundred is left. By three, a hundred. Two per cent, two lakh rupees. || 300 ÷ 3 = 100 lakh · 2% = Rs 2 LAKH
+If the average is zero or less, nothing has to be given. || Average zero or negative → nil
+## What counts, and what does not
+May Mr Bakshi use the ten lakh for whatever he likes? No. There is a list at the end of the law, schedule seven. || SCHEDULE VII: the list of allowed activities
+Hunger, health, school, women, water, nature. You see at once that these are the goals from last time. || Hunger, poverty · health · education · equality · environment · water → SDGs are built in
+And he shall begin near his own factory. That is why the kitchen stands here in Itarsi, and not in Delhi. || Preference: the LOCAL AREA
+What does not count? Everything that helps the company itself. A new guest house. A training for his own managers. And no money for a political party. || NOT CSR: own guest house · training or conferences for own staff · POLITICAL parties
+If he gives too much in one year, it is not lost. He can count the rest in the next three years. || Extra spending: set off in the next 3 YEARS
+But he cannot deduct it from his income as a business cost. It is not a trick to save tax. || CSR spending is NOT a business expense for income tax
+And if he does not give? The rest must go into a fund, for example the relief fund of the Prime Minister. If it does not go there either, there is a penalty. || Unspent money → a Schedule VII fund, e.g. PM'S NATIONAL RELIEF FUND
+For the company, twice the missing amount, but one crore at most. For the officer who is to blame, one tenth of it, but two lakh at most. || PENALTY: COMPANY 2 × the amount, max Rs 1 CRORE · OFFICER one tenth, max Rs 2 LAKH
+Nobody goes to prison for that today. It is a civil offence, and no crime. || CIVIL offence, not criminal
+And how is this different from ESG? CSR is a duty by law, with a fixed sum. ESG is a pair of glasses for the investor. He looks through them at the whole company. || CSR = legal duty, 2% · ESG = the investor's view of the whole company
+For that, the thousand largest companies on the stock exchange must write a report each year. || BRSR (SEBI): sustainability report, TOP 1,000 listed companies
+A company builds a guest house for its directors, trains its own managers, and digs a well for the next village. Which of these counts as CSR? || Guest house · training own managers · a village well: which is CSR? || 8
+Only the well. || THE WELL
+## Guntur, Krishna Valley Bank
+In Guntur they are checking three loans for large customers this week, and the CSR papers belong to that. Stephen of Krishna Valley Bank has done the sums, and Lavanya hands them to you before she signs. || Krishna Valley Bank, Guntur
+A cotton mill is worth six hundred crore, but made hardly any profit. Stephen writes, no CSR committee needed. Is that right? || Net worth 600 crore, hardly any profit: no committee? || 7
+No. It is worth more than five hundred, and one test is enough. || One test is enough: committee needed
+A chilli exporter made two, four and six crore. He writes, two per cent of six crore, so twelve lakh. || Profits 2 · 4 · 6 crore: "2% of 6 = 12 lakh"
+What is the right figure? || CSR = ? || 15
+Twelve by three is four crore. Two per cent of it, eight lakh. He took only the last year. || 12 ÷ 3 = 4 crore · 2% = Rs 8 LAKH
+And a third company has not given thirty lakh that it owed, and has not paid it into a fund either. How high is the penalty for the company? || Rs 30 lakh not given: penalty for the company? || 9
+Twice the amount is sixty lakh. That is less than one crore, so sixty lakh. || 2 × 30 = Rs 60 LAKH (max 1 crore)
+And for the officer? || For the officer? || 9
+One tenth is three lakh, but two lakh is the most. So two lakh. || 10% = 3 lakh → max Rs 2 LAKH
+## Five questions, the way the paper asks them
+The plates are empty now, and before you wash them, five questions. First. Which section of the Companies Act is about CSR? || 1. CSR: which section? || 6
+Section one hundred and thirty-five. || SECTION 135
+Second. How many directors must be in the committee, and how many of them independent? || 2. CSR committee: directors, independent? || 7
+Three at least, and one of them independent. || 3 · 1
+Third. Green bonds came to India in twenty seventeen. Is it right? || 3. "Green bonds in India since 2017": right? || 6
+No, in twenty fifteen. || 2015
+Fourth. By how much shall the carbon for each rupee go down until twenty thirty? || 4. Carbon intensity by 2030? || 6
+By forty-five per cent. || 45%
+Fifth. A coal power plant, a solar park, a clean bus. For which of them may no green deposit be used? || 5. Coal plant · solar park · clean bus: NOT for green deposits? || 7
+For the coal power plant. || COAL POWER
+## From memory
+Dry your hands, and look at the sign once more. Bakshi Tiles. How does he count what he must give, in three steps? || M: INDIA → PROMISES (Panchamrit): 500 GW, 50%, 1 billion t, 45%, net zero 2070 → COUNTS: NITI Aayog, 57 → 71 → GREEN MONEY: green deposit first, loan after · green bonds 2015 · RBI SFG · CCFU → CSR: Section 135 · 500 / 1,000 / 5 crore, any one · 3 directors, 1 independent · 2% of 3-year average · penalty 1 crore / 2 lakh || 9
+Add up the last three years, divide by three, and take two per cent of it. || ADD → ÷ 3 → 2%
+Which companies must do it? Say the three figures. || Who must? Three figures? || 9
+Worth five hundred crore, or sales of a thousand, or a profit of five. || 500 · 1,000 · 5 crore
+And which body counts the goals in India? || SDG India Index? || 6
+NITI Aayog. || NITI AAYOG
+With this the first module is over. We have followed a sack to Dubai, stood on a bridge, and opened a register of nineteen ninety-one. Next we go down to something smaller, to one family and one shop. Why does a woman in the market buy the second mango for less than the first? || Module B: why is the second mango worth less than the first?
+Usha Devi has kept one plate back. It is for you. Sit down with the children, there is room at the end of the row. || One plate is left
