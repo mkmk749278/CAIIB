@@ -218,7 +218,8 @@ def decide(jobs, st, now):
         # a class in the making (script, listener, stage video) goes ahead of plans and research (24 Dec 2026: 20 plan jobs)
         # CAIIB and JAIIB classes take turns: the one with fewer jobs in hand goes first (25 Dec 2026: 60 CAIIB listens stood before every JAIIB one)
         track = lambda x: x.split('|')[0] + (':JAIIB' if '/JAIIB_' in x else ''); hand = [track(x) for x in held]
-        k = min(todo, key=lambda k: (k.split('|')[0] in busy, not jobs[k]['stage'], not re.search(r'_(SCRIPT|LISTEN)_|^STAGE_', jobs[k]['slug']), hand.count(track(k)), jobs[k]['asked'])); todo.remove(k)
+        k = min(todo, key=lambda k: (k.split('|')[0] in busy, not jobs[k]['stage'], '_COVER_Z' not in jobs[k]['slug'], not re.search(r'_(SCRIPT|LISTEN)_|^STAGE_', jobs[k]['slug']), hand.count(track(k)), jobs[k]['asked'])); todo.remove(k)
+        # past-question checks named _COVER_Z go before listens (27 Dec 2026: 14 classes with both listens passed waited behind 199 listens)
         # a stage video goes before listens (25 Dec 2026: AR would have waited behind 200 of them)
         j = jobs[k]; hello = re.fullmatch(r'POOL_HELLO_G(\d)', j['slug'])
         if hello:
