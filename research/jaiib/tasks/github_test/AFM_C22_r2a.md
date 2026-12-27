@@ -88,6 +88,8 @@ The time value of money, and the cash after the payback.
 
 The second way comes from the bookkeeper. The accounting rate of return, ARR. It does not look at cash, but at the profit in the books, after depreciation and tax.
 
+You accept the project if it reaches the rate that you have set.
+
 Over four years, the three-lakh machine loses seventy-five thousand a year in depreciation, so one lakh twenty thousand minus seventy-five thousand leaves an accounting profit of forty-five thousand.
 
 Divide this by the investment. But which one? At the start it is three lakh, and at the end nothing. On average, one lakh fifty thousand.
@@ -111,6 +113,8 @@ Forty per cent.
 Does the ARR consider the time value of money? (pause 6 seconds)
 
 No. Payback and ARR, both do not.
+
+They are the traditional methods. NPV, IRR, and the profitability index do count time, and together they are called discounted cash flow methods.
 
 Now for the better way. We take each amount and ask, what is it worth today? You did this in the chapter on interest.
 

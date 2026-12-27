@@ -17,6 +17,7 @@ Six thousand rupees, six hundred jars. How much rent is in each? || 6,000 ÷ 600
 Ten rupees. So for him a jar costs forty. || 30 + 10 = Rs 40
 The jar has absorbed its share of the fixed cost, as bread absorbs milk. That is absorption costing, also called full costing. || ABSORPTION COSTING = FULL COSTING
 All costs of making go into the product, the variable and the fixed ones. || PRODUCT COST: VARIABLE + FIXED MANUFACTURING COST
+The accounting standards want it like this for the value of the stock, A-S two and Ind A-S two. || STOCK VALUE: AS 2 / Ind AS 2 = ABSORPTION costing
 Only the costs of making go into the jar, not the salesman and not the office. Those belong to the month in absorption costing too. || SELLING, ADMINISTRATION: NOT in the STOCK
 Which costing puts the variable and the fixed production costs into the product? || VARIABLE + FIXED into the PRODUCT: ? || 7
 Absorption costing. || ABSORPTION COSTING
@@ -29,7 +30,7 @@ Eleven rupees, and three rupees seventy-five. || 11.00 · 3.75
 And the whole lamp? || 45 + 3.75 + 11 = ? || 8
 Fifty-nine rupees seventy-five. || Rs 59.75
 Now let us try a tougher exam question that has been asked nine times, combining absorption costing with break-even. The variable cost is two hundred rupees, the total cost is two hundred and eighty, the fixed cost is forty lakh, and the margin of safety is twenty per cent. || VARIABLE 200 · TOTAL 280 · FIXED 40,00,000 · SAFETY 20%
-You look for the units and the price. It takes three small steps. How much fixed cost is in one piece, and how many pieces are that? || 1. FIXED per UNIT? → UNITS? || 16
+You need to find the number of units and the selling price in three small steps. First, how much fixed cost is in one piece, and how many pieces were made? || 1. FIXED per UNIT? → UNITS? || 16
 Eighty rupees. So fifty thousand pieces. || 280 − 200 = 80 → 40,00,000 ÷ 80 = 50,000
 Second. With twenty per cent safety, where is the break-even point? || 2. BREAK-EVEN = 80% of 50,000 = ? || 10
 At forty thousand pieces. || 40,000
@@ -51,7 +52,7 @@ Over-absorption. || OVER-ABSORBED by 1,000
 ## Side by side
 Now put the two methods side by side. What does the exam mostly ask here? Five clear differences. || 5 DIFFERENCES
 First, the fixed cost of production. In marginal costing it belongs to the month, in absorption costing to the product. || 1. FIXED PRODUCTION COST: PERIOD ↔ PRODUCT
-Second, the stock. Without the fixed part it is worth less, with it more. || 2. STOCK: LOWER ↔ HIGHER
+Second, stock valuation: without the fixed production cost, closing stock is valued lower; with it included, closing stock is valued higher. || 2. STOCK: LOWER ↔ HIGHER
 Third, the middle line of the profit statement: marginal costing shows contribution, while absorption costing shows gross profit. || 3. CONTRIBUTION ↔ GROSS PROFIT
 Fourth, the purpose: marginal costing is for internal management decisions and break-even analysis, while absorption costing is required by accounting standards for published accounts. || 4. DECISIONS, BREAK-EVEN ↔ PUBLISHED ACCOUNTS, AS 2, Ind AS 2
 And the last one, under- and over-absorption, exists only in absorption costing. || 5. UNDER-, OVER-ABSORPTION: only ABSORPTION COSTING
@@ -67,7 +68,7 @@ Marginal costing. || MARGINAL
 ## Where the thousand rupees went
 Now both methods in full. Five hundred jars at fifty rupees give twenty-five thousand of sales, for both. || SALES 25,000
 Sankari takes off fifteen thousand for the five hundred jars sold at thirty rupees each, and the whole rent of six thousand, leaving four thousand. || MARGINAL: 25,000 − 500 × 30 − 6,000 = 4,000
-Mr Ganapathy takes off five hundred jars at forty rupees. How much is left for him? || ABSORPTION: 25,000 − 500 × 40 = ? || 11
+Mr Ganapathy subtracts the full cost of the five hundred jars sold, at forty rupees each, from twenty-five thousand. How much profit is left for him? || ABSORPTION: 25,000 − 500 × 40 = ? || 11
 Five thousand. || Rs 5,000
 Because one hundred jars are still on the shelf, each with ten rupees of rent inside. This part of the rent waits there for the next month. || 100 JARS × Rs 10 = Rs 1,000 of RENT wait on the SHELF
 Do you see the formula? How much the stock has grown, times the fixed cost in one piece. || DIFFERENCE = (CLOSING − OPENING STOCK) × FIXED COST per UNIT

@@ -1,6 +1,6 @@
 # C25 · "Full of orders, and no cash" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (27 Dec 2026)** · 30 of 30 past questions · last two fresh listeners 7 / 9 / 9 / 9 and 8 / 8 / 9 / 9 and 9 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C9.1 to C9.7 (working capital, operating cycle, cash management, accruals, trade credit, bank finance: Tandon, Nayak, cash budget).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module C · May / June 2027 · rules as on 31 December 2026". Companies Act 2013, Schedule III (operating cycle); RBI Call, Notice and Term Money Markets Directions 2026 (30 November 2026); RBI turnover method for micro and small enterprises; committees as history.
 - Story: Kuttalam and Tenkasi: Sankari, Marimuthu, Thenmozhi, Ponnusamy, Zakira. Case: Varattar Bank, Harur: Thamarai, Yasin.
@@ -32,7 +32,7 @@ N005 · But a part of it is paid by others. By the lime seller, who waits, and b
 
 > 1 C: "NET WORKING CAPITAL = CURRENT ASSETS − CURRENT LIABILITIES"
 
-N006 · That part stands on long money. It is the cushion on which the business sits.
+N006 · That part is funded by long-term money. It is the cushion on which the business sits.
 
 > 1 C: "paid by LONG-TERM funds = the cushion"
 
@@ -240,7 +240,7 @@ N055 · Suppose you do not take the discount. For twenty more days, you pay two 
 
 > 1 C: "20 extra days cost Rs 2 on Rs 98"
 
-N056 · But a year has more than eighteen times twenty days. Two by ninety-eight, times three hundred and sixty-five by twenty. Thirty-seven per cent a year.
+N056 · There are more than eighteen such twenty-day periods in a year. Two divided by ninety-eight, times three hundred and sixty-five divided by twenty, comes to thirty-seven per cent a year.
 
 > 1 C: "2 ÷ 98 × 365 ÷ 20 = 37.24% a year"
 
@@ -266,7 +266,7 @@ N061 · Now let us go to the bank. Its help comes in two forms: fund-based facil
 
 > 1 C: "FUND BASED: cash credit, overdraft, bills · NON-FUND BASED: LC, guarantee"
 
-N062 · In a cash credit, Sankari gives stock and debtors as security by hypothecation, and may draw up to a limit. She draws, pays back, and draws again. Interest is charged only on what she uses, day by day.
+N062 · In a cash credit, Sankari gives stock and debtors as security by hypothecation, meaning she keeps using them in her shop while the bank has a charge on them. She may draw up to a limit. She draws, pays back, and draws again. Interest is charged only on what she uses, day by day.
 
 > 1 C: "CASH CREDIT: against STOCK and DEBTORS · drawing power · REVOLVING · interest on the daily balance"
 
@@ -320,7 +320,7 @@ N074 · The second one is stricter for the owner. With it, the current ratio is 
 
 > 1 C: "METHOD II → CURRENT RATIO at least 1.33 : 1"
 
-N075 · Current assets five lakh, current liabilities two lakh. What does the bank give by the first method?
+N075 · Current assets five lakh, other current liabilities two lakh. What does the bank give by the first method?
 
 > 1 C: "ASSETS 5,00,000 · OTHERS 2,00,000: METHOD I?" · H: 15 s
 
@@ -430,7 +430,7 @@ N100 · Chore, nineteen seventy-nine. He wanted the second method, and a part of
 
 > 1 C: "CHORE, 1979: METHOD II, split into LOAN + CASH CREDIT"
 
-N101 · And Nayak, nineteen ninety-one, for the small ones.
+N101 · And Nayak, nineteen ninety-one, for small enterprises.
 
 > 1 C: "NAYAK, 1991: 20% of TURNOVER"
 

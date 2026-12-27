@@ -160,7 +160,7 @@ N036 · A bank holds the bond of a company and is afraid that it will fail. It p
 
 > 1 C: "PROTECTION BUYER pays a PREMIUM regularly"
 
-N037 · If the company fails, the other one pays for the loss. If not, he keeps the premiums.
+N037 · If the company fails, the other party pays for the loss. If not, they keep the premiums.
 
 > 1 C: "PROTECTION SELLER pays only if a CREDIT EVENT happens"
 
@@ -280,7 +280,7 @@ N065 · What does a short put mean?
 
 > 1 C: "SHORT PUT = ?" · H: 9 s
 
-N066 · You received a premium, and you must buy if the other one wants to sell.
+N066 · You received a premium, and you must buy if the option buyer wants to sell.
 
 > 1 C: "PREMIUM received, must BUY if exercised"
 

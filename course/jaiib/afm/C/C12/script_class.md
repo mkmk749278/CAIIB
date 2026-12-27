@@ -36,7 +36,7 @@ N006 · The rate has to stay the same, too. If each year has another rate, you a
 
 > 1 C: "changing rates → one by one"
 
-N007 · By the way, in later classes we will also see a related term called a forward rate, which is a rate for a future period built into today's rates.
+N007 · Keep one small note for later classes: when interest rates differ across future periods, you will meet the term forward rate, which is a rate for a future period built into today's rates.
 
 > 1 C: "FORWARD RATE: rate for a FUTURE period, implied in today's rates"
 
@@ -148,7 +148,7 @@ N033 · None. It comes on the last day.
 
 ## Backwards: the sinking fund
 
-N034 · Sankari thinks it over again, and turns the question round. The new machine costs five lakh rupees, in four years. How much must she put aside each year?
+N034 · Sankari thinks it over again and flips the question around. The new machine costs five lakh rupees in four years. How much must she put aside each year?
 
 > 1 C: "goal: Rs 5,00,000 in 4 years"
 
@@ -206,7 +206,7 @@ N047 · For a single sum arriving in a specific year, you use just that single y
 
 > 1 C: "SINGLE SUM: PVIF · ROW of payments: PVIFA = the PVIFs added"
 
-N048 · And if the rate goes up, it gets smaller. Money that comes later is then worth less.
+N048 · And if the interest rate goes up, the present value factor gets smaller, because money that comes later is worth less today.
 
 > 1 C: "RATE up → FACTOR down"
 
@@ -374,7 +374,7 @@ N087 · More. The present value factor is less.
 
 > 1 C: "MORE · PRESENT VALUE factor: LESS"
 
-N088 · Sankari has hung the tin on a nail. Then Zakira gives her a sheet with sixty lines on it, one for every month, and in each line stands the same amount.
+N088 · Sankari has hung the tin on a nail. Then Zakira gives her a sheet with sixty lines on it, one for every month, and every line shows the same amount.
 
 > 1 C: "60 months, the same INSTALMENT"
 

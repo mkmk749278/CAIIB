@@ -8,7 +8,7 @@
 ===
 ## Opening
 Move the lunch box a little, Nirmala needs space for her files. She does the taxes for half of Kuttalam, and Sankari's two sheets lie between them. || JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026
-Eighteen thousand a year in equal parts, or twenty thousand first and then less. Which one should Sankari take? || Equal parts, or more at first: which one?
+Eighteen thousand a year in equal parts, or twenty thousand in the first year and then less, which depreciation method should Sankari take? || Equal parts, or more at first: which one?
 The answer comes from two people. The repair man, and the taxman. After this class you can say for any asset which method suits it, and why. || The REPAIR man · the TAXMAN
 ## The repair man
 A new machine hardly needs a mechanic. In the fifth year he comes every month. So the repairs go up from year to year. || Repairs: low at first, HIGH later
@@ -36,9 +36,9 @@ Both methods share one weakness. The money in the machine could have earned inte
 A complicated formula to find the rate. Is this a weakness of straight line or of written down value? || Needs a ROOT to find the rate: which method? || 8
 Of written down value. || WDV
 ## Which thing, which method
-Now we go through the street and choose. A lease of ten years. It gives the same use every year and ends on a fixed day. Equal parts. || LEASE for fixed years → STRAIGHT LINE
+Now let us pick the right method for everyday assets. Take a lease of ten years: it gives the same use every year and ends on a fixed day, so use straight line, in equal parts. || LEASE for fixed years → STRAIGHT LINE
 Now take a building, a cupboard, or a patent, a legal right with a fixed life. All three need little repair and give steady use, so use straight line again. || BUILDING · FURNITURE · PATENT → STRAIGHT LINE
-A machine, a lorry, a computer. Many repairs later, or old after three years. Written down value. || PLANT & MACHINERY · VEHICLES · COMPUTERS → WDV
+Now take a machine, a lorry, or a computer. They need heavier repairs later, or become outdated after three years, so use written down value. || PLANT & MACHINERY · VEHICLES · COMPUTERS → WDV
 You choose now. A delivery van that will need the garage more every year. || Delivery van, more repairs every year
 Which method? || Method? || 6
 Written down value. || WDV
@@ -56,7 +56,7 @@ One quick trap from past papers: you may see FIFO, First In First Out, in the op
 No, that is for the value of stock. || NO: for STOCK
 ## The fastest of all
 One relative of written down value is in a great hurry. It is called double declining balance. || DOUBLE DECLINING BALANCE
-You take the straight line rate and double it. With a life of five years, one fifth is twenty per cent a year. Double is forty. || Life 5 years: 1 ÷ 5 = 20% → DOUBLE = 40%
+You take the straight line rate and double it, simply two divided by the useful life. With a life of five years, one fifth is twenty per cent a year, so double is forty per cent. || Life 5 years: 1 ÷ 5 = 20% → DOUBLE = 40%
 Then you use it like written down value, on what is left. || on the OPENING book value
 Sankari's computer cost sixty thousand, it lives three years, and nothing is left at the end. One third, doubled, is two thirds. || Computer 60,000 · 3 years · residual nil → rate 2/3
 In the first year two thirds of sixty thousand, forty thousand. How much is left in the book? || Year 1: 60,000 × 2 ÷ 3 = 40,000 → left? || 7
@@ -69,7 +69,7 @@ Straight line, ordinary written down value, sum of the digits, double declining.
 Double declining balance. || DOUBLE DECLINING BALANCE
 ## Part of a year
 Before our last rule, one quick timing check: Marimuthu's car came on the first of October, and our accounting year ends on the thirty-first of March. How much of the first year does it carry in the accounts? || Car, 1 OCTOBER, books close 31 MARCH
-In your own books you count the months. October to March, six months, so half of the yearly amount. || ACCOUNTS: by the months (or days) → 6 ÷ 12 = HALF
+In accounting, you simply count the months the asset was used. October to March is six months, so you charge half of the yearly depreciation. || ACCOUNTS: by the months (or days) → 6 ÷ 12 = HALF
 The car cost ten lakh, and the yearly rate is ten per cent, straight line. What is the first year's amount? || 10,00,000 · 10% straight line · from 1 October: year 1? || 11
 Fifty thousand. || 1,00,000 × 6 ÷ 12 = Rs 50,000
 An asset comes on the first of January. How many months count up to March? || From 1 JANUARY to 31 March: months? || 7

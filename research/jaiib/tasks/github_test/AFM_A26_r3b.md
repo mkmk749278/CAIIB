@@ -74,6 +74,8 @@ Is finding fraud also the main purpose of the statutory audit, that yearly check
 
 No. Its purpose is an opinion on the accounts.
 
+And the internal audit? It helps to improve the controls, the handling of risk, and the daily work.
+
 Computers need a check too. Who may enter the system, are the data right, does the bank keep running when the power fails? That is the information systems audit, or IS audit.
 
 It is planned by risk as well, like the internal audit that we come to in a moment.

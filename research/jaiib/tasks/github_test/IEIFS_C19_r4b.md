@@ -90,7 +90,7 @@ And in December twenty twenty-five a new law made it one hundred. The law is cal
 
 Older question papers have seventy-four as the answer. If a hundred is there, take a hundred.
 
-Middlemen like insurance brokers and corporate agents got this earlier: for these insurance intermediaries, one hundred per cent foreign ownership has been allowed since twenty nineteen under the automatic route, without prior government approval.
+Middlemen like insurance brokers, surveyors and corporate agents got this earlier: for these insurance intermediaries, one hundred per cent foreign ownership has been allowed since twenty nineteen under the automatic route, without prior government approval.
 
 When a large part of an insurer's shares changes hands, IRDAI must agree. The line was one per cent, and the new law made it five.
 

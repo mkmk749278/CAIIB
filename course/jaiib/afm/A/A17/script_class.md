@@ -182,7 +182,7 @@ N041 · If a computer is debited to office expenses, or a big overhaul that give
 
 > 1 C: "Computer in OFFICE EXPENSES · overhaul that adds years in REPAIRS → PRINCIPLE"
 
-N042 · In all these cases a debit stands for a debit, so the trial balance agrees, always.
+N042 · In all these cases, one debit simply replaces another debit, so the trial balance always agrees.
 
 > 1 C: "PRINCIPLE → trial balance always AGREES"
 
@@ -262,7 +262,7 @@ N060 · One thousand eight hundred. Returns make the sales smaller, so with too 
 
 > 1 C: "−1,800 → PROFIT +1,800"
 
-N061 · Purchases returns of forty-six thousand were posted as forty-seven thousand eight hundred. That is one thousand eight hundred too much. Purchases look smaller, so the profit is too high again.
+N061 · Purchases returns of forty-six thousand were posted as forty-seven thousand eight hundred, which is one thousand eight hundred too much. Because we showed extra goods returned to suppliers, purchases look smaller, so the profit is too high again.
 
 > 1 C: "Purchases returns 46,000 posted as 47,800: +1,800 → PROFIT +1,800"
 
@@ -324,7 +324,7 @@ N075 · The difference is seven hundred and forty. You see a balance for rent of
 
 > 1 C: "Difference 740 · rent 370: suspect?" · H: 10 s
 
-N076 · The rent stands on the wrong side.
+N076 · The rent has been posted on the wrong side.
 
 > 1 C: "740 ÷ 2 = 370 → WRONG SIDE"
 

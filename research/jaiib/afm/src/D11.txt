@@ -52,7 +52,7 @@ And third, from the department into the single piece. That is absorption. || 3. 
 Usually that is done by the hour. Where machines do the work, by the machine hour. Where hands do it, by the labour hour. || MACHINE HOUR RATE · LABOUR HOUR RATE
 A department has sixty thousand rupees of overheads and three thousand machine hours. How much is one hour? || 60,000 ÷ 3,000 HOURS = ? || 10
 Twenty rupees. || Rs 20 an HOUR
-And an order that takes four machine hours? || 4 HOURS: ? || 7
+So how much overhead is charged to an order that takes four machine hours? || 4 HOURS: ? || 7
 Eighty rupees. || Rs 80
 These rates are fixed at the beginning of the year, so they are an estimate. If more is charged to the orders than was really spent, it is over-absorption. If less, under-absorption. || CHARGED > SPENT: OVER-ABSORPTION · CHARGED < SPENT: UNDER-ABSORPTION
 The orders were charged fifty-five thousand, and sixty thousand were spent. Which one is it? || CHARGED 55,000 · SPENT 60,000: ? || 9

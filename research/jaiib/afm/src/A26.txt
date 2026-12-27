@@ -28,6 +28,7 @@ Which two are right? || Which TWO are right? || 10
 The first and the third. || 1 and 3
 Is finding fraud also the main purpose of the statutory audit, that yearly check of the accounts? || FRAUD detection = main purpose of the STATUTORY audit? || 7
 No. Its purpose is an opinion on the accounts. || NO
+And the internal audit? It helps to improve the controls, the handling of risk, and the daily work. || INTERNAL AUDIT: improves CONTROLS, RISK MANAGEMENT, OPERATIONS
 ## Two more for the list
 Computers need a check too. Who may enter the system, are the data right, does the bank keep running when the power fails? That is the information systems audit, or IS audit. || INFORMATION SYSTEMS (IS) AUDIT: access · data · continuity
 It is planned by risk as well, like the internal audit that we come to in a moment. || risk based too

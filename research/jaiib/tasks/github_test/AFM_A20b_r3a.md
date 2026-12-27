@@ -38,7 +38,7 @@ A20b narration, exactly as spoken (pauses marked in brackets; the voice does not
 
 Move the lunch box a little, Nirmala needs space for her files. She does the taxes for half of Kuttalam, and Sankari's two sheets lie between them.
 
-Eighteen thousand a year in equal parts, or twenty thousand first and then less. Which one should Sankari take?
+Eighteen thousand a year in equal parts, or twenty thousand in the first year and then less, which depreciation method should Sankari take?
 
 The answer comes from two people. The repair man, and the taxman. After this class you can say for any asset which method suits it, and why.
 
@@ -86,11 +86,11 @@ A complicated formula to find the rate. Is this a weakness of straight line or o
 
 Of written down value.
 
-Now we go through the street and choose. A lease of ten years. It gives the same use every year and ends on a fixed day. Equal parts.
+Now let us pick the right method for everyday assets. Take a lease of ten years: it gives the same use every year and ends on a fixed day, so use straight line, in equal parts.
 
 Now take a building, a cupboard, or a patent, a legal right with a fixed life. All three need little repair and give steady use, so use straight line again.
 
-A machine, a lorry, a computer. Many repairs later, or old after three years. Written down value.
+Now take a machine, a lorry, or a computer. They need heavier repairs later, or become outdated after three years, so use written down value.
 
 You choose now. A delivery van that will need the garage more every year.
 
@@ -122,7 +122,7 @@ No, that is for the value of stock.
 
 One relative of written down value is in a great hurry. It is called double declining balance.
 
-You take the straight line rate and double it. With a life of five years, one fifth is twenty per cent a year. Double is forty.
+You take the straight line rate and double it, simply two divided by the useful life. With a life of five years, one fifth is twenty per cent a year, so double is forty per cent.
 
 Then you use it like written down value, on what is left.
 
@@ -146,7 +146,7 @@ Double declining balance.
 
 Before our last rule, one quick timing check: Marimuthu's car came on the first of October, and our accounting year ends on the thirty-first of March. How much of the first year does it carry in the accounts?
 
-In your own books you count the months. October to March, six months, so half of the yearly amount.
+In accounting, you simply count the months the asset was used. October to March is six months, so you charge half of the yearly depreciation.
 
 The car cost ten lakh, and the yearly rate is ten per cent, straight line. What is the first year's amount? (pause 11 seconds)
 

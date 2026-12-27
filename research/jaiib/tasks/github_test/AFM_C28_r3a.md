@@ -108,7 +108,7 @@ And one contract has the name swap, but it is more like an insurance. The credit
 
 A bank holds the bond of a company and is afraid that it will fail. It pays a premium each quarter to somebody else.
 
-If the company fails, the other one pays for the loss. If not, he keeps the premiums.
+If the company fails, the other party pays for the loss. If not, they keep the premiums.
 
 The bank keeps its bond. Only the danger has moved.
 
@@ -166,7 +166,7 @@ And a short call? You sold someone the right to buy, so you must sell and delive
 
 What does a short put mean? (pause 9 seconds)
 
-You received a premium, and you must buy if the other one wants to sell.
+You received a premium, and you must buy if the option buyer wants to sell.
 
 An option can be worth something today, or nothing. For this there are three expressions, and they are not hard.
 
