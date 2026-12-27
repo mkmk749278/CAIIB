@@ -1,6 +1,6 @@
 # D05 · "He calls, she nods" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Portfolio management services: three kinds, SEBI rules (Rs 50 lakh, Rs 5 crore, no borrowing, separate, fees, exit load, reports), against mutual funds, good and bad sides, banks; first part of the plan of D05
+- Status: **c1.2 LOCKED (27 Dec 2026)** · 29 of 29 past questions · last two fresh listeners 9 / 8 / 9 / 9 and 9 / 9 / 9.5 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D2.12, D2.13, D2.15 to D2.18 (portfolio management services).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Vanajakshi, Mr Hegde. Case: Kinnera Commercial Bank, Mannanur: Ruchitha, Mr Fernandez.
@@ -82,7 +82,7 @@ N017 · SEBI is also the regulator that watches over these managers.
 
 > 1 C: "Regulator: SEBI (Portfolio Managers) Regulations, 2020"
 
-N018 · A teacher has thirty lakh rupees, and he would like to join such a service. Can he?
+N018 · A teacher has thirty lakh rupees, and he would like a portfolio manager for it. Can he?
 
 > 1 C: "Rs 30 lakh → PMS?" · H: 5 s
 
@@ -230,7 +230,7 @@ N052 · An E-S-G portfolio, built on social values.
 
 ## And the bank?
 
-N053 · Now, what about our own bank? May Bhadra Bank offer this service itself? Only through a company of its group, and with the prior approval of RBI.
+N053 · Now, what about our own bank? May Bhadra Bank offer this service itself? Only through a group company, and with the prior approval of RBI.
 
 > 1 C: "BANK: only through a GROUP company, with RBI's prior approval"
 
@@ -238,7 +238,7 @@ N054 · And even through a bank's group company, nobody may promise a fixed retu
 
 > 1 C: "No guaranteed return"
 
-N055 · And one last SEBI rule on these client limits. For very large investors, the ones with ten crore rupees or more, many of SEBI's usual limits are relaxed. SEBI trusts them to look after themselves.
+N055 · And one last SEBI rule on these client limits. For very large investors, the ones who invest ten crore rupees or more, many of SEBI's usual limits are relaxed. SEBI trusts them to look after themselves.
 
 > 1 C: "LARGE VALUE accredited investor: from Rs 10 CRORE, fewer limits"
 

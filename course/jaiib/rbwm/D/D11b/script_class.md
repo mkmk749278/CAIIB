@@ -1,6 +1,6 @@
 # D11b · "Two names on one loan" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Tax benefits of a home loan: interest 24(b) → 22(2), principal 80C → 123, 80EE → 130, 80EEA → 131, joint loan, building years, five instalments, repair, let-out house; second part of the plan of D11
+- Status: **c1.2 LOCKED (27 Dec 2026)** · 15 of 15 past questions of its syllabus points (shared points read in the sister classes too) · last two fresh listeners 9 / 8 / 9 / 9 and 9 / 9 / 9.5 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D6.1 (tax benefits of housing loans).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Purushottam, Karthik on the screen, Mr Srinivas. Case: Talperu Commercial Bank, Sankhavaram: Bhargavi, Mr Machado.
@@ -32,7 +32,7 @@ N005 · First, the interest part. There is an old Income Tax Act and a new one, 
 
 > 1 C: "INTEREST: old SECTION 24(b) → new SECTION 22"
 
-N006 · For the house in which you live yourself, you can deduct up to two lakh rupees of interest a year.
+N006 · For the house you live in yourself, you can deduct up to two lakh rupees of interest a year.
 
 > 1 C: "Own house: up to Rs 2 LAKH a year"
 
@@ -82,7 +82,7 @@ N017 · Four lakh. Each of them pays two and a half, and can deduct two.
 
 > 1 C: "2 + 2 = Rs 4 lakh"
 
-N018 · A father signs the loan, so that his daughter gets it. The flat belongs only to her. How much can the father deduct?
+N018 · A father signs the loan as a co-borrower, so that his daughter gets it. The flat belongs only to her. How much can the father deduct?
 
 > 1 C: "Father only signs, flat is hers → his deduction?" · H: 6 s
 
@@ -212,7 +212,7 @@ N048 · Even if the owner is a non-resident who rents out a flat in India, these
 
 > 1 C: "NON-RESIDENT with rent in India: same deductions"
 
-N049 · All of this is for houses in which people live.
+N049 · All of this is only for residential houses, the ones people live in.
 
 > 1 C: "Only RESIDENTIAL houses"
 

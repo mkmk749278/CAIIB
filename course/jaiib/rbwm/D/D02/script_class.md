@@ -1,6 +1,6 @@
 # D02 · "The brother's painting" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Alternative assets, art and wine, alternative investment funds (three categories, minimum, accredited investor, angel fund), specialised investment fund, Sovereign Gold Bonds; first part of the plan of D02
+- Status: **c1.2 LOCKED (27 Dec 2026)** · 11 of 11 past questions · last two fresh listeners 9 / 8.5 / 9.5 / 9 and 8 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D1.5 (alternative assets), part of D1.6 (Sovereign Gold Bonds).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Vanajakshi, her brother Purushottam, Mr Hegde. Case: Janjhavathi Commercial Bank, Kurupam: Sirisha, Mr Lobo Prabhu.
@@ -170,7 +170,7 @@ N038 · You buy it in grams, starting from one gram. One person can buy at most 
 
 > 1 C: "From 1 GRAM · at most 4 KG a year (person, HUF) · 20 KG (trust)"
 
-N039 · There is no making charge, and no thief can take it. And it even pays interest, two and a half per cent a year, paid every half year.
+N039 · There is no making charge, and no thief can take it. And it even pays interest, two and a half per cent a year, paid every six months.
 
 > 1 C: "2.5 % a year, paid HALF-YEARLY, on the issue price"
 
@@ -250,7 +250,7 @@ N057 · They are illiquid. A quick sale at a good price is difficult.
 
 > 1 C: "Illiquid"
 
-N058 · A teacher wants a hundred grams of gold for her daughter, for ten years from now, and she has no locker. What can Sirisha suggest?
+N058 · A teacher wants a hundred grams of gold for her daughter's wedding, many years from now, and she has no locker. What can Sirisha suggest?
 
 > 1 C: "Q3. 100 g of gold, no locker, long time → ?" · H: 6 s
 

@@ -1,6 +1,6 @@
 # D13b · "Four times a year" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Compounding within the year, effective annual rate, continuous; annuities: ordinary and due, future and present value; net present value, terminal value; second part of the plan of D13
+- Status: **c1.2 LOCKED (27 Dec 2026)** · 65 of 65 past questions of its syllabus points (shared points read in the sister classes too) · last two fresh listeners 8 / 8 / 9 / 9 and 9 / 9 / 9.5 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D7.2 (compounding, annuities, net present value).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager); Vanajakshi, Shalini. Case: Paluru Commercial Bank, Kondapi: Nithya, Mr Vas.
@@ -18,7 +18,7 @@ N002 · If the bank adds interest every quarter instead of once a year, do you g
 
 > 1 C: "Homework: interest every quarter instead of every year: more or less?"
 
-N003 · Yes, there is more. The interest is added earlier, so it starts to earn earlier.
+N003 · Yes, there is more. The interest is added earlier, so it starts to earn interest earlier.
 
 > 1 C: "More: interest starts earning earlier"
 

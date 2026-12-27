@@ -49,7 +49,7 @@ A fund earned fourteen per cent, and the risk-free rate is six. The standard dev
 Zero point eight. || 0.8
 ## Somebody who does it for you
 At the next desk, Vanajakshi has listened to all this. She says, I do not want to do such sums every evening. Then a professional can handle it for her, and that is investment management. || INVESTMENT MANAGEMENT: a professional looks after the investments
-It has five steps. First, he writes down her goals and how much risk she can take. This paper is the investment policy statement. || 1. Goals, risk, time, tax → INVESTMENT POLICY STATEMENT
+It has five steps. First, he writes down her goals and how much risk she can take. This document is called the investment policy statement. || 1. Goals, risk, time, tax → INVESTMENT POLICY STATEMENT
 Second, he decides the asset allocation, meaning how much goes into shares, bonds, or deposits. || 2. ASSET ALLOCATION
 Third, he analyses and selects the shares and bonds. || 3. Analyse, SELECT securities
 Fourth, he builds the portfolio. || 4. BUILD the portfolio
@@ -66,7 +66,7 @@ So if an exam option says only institutions or only individuals, mark it wrong. 
 How does he know what suits which client? He puts each investor into one of three groups. || Three types
 A conservative investor does not want to lose money. He gets mostly bonds and deposits. || CONSERVATIVE: debt, Government bonds, liquid
 A moderate investor takes a mix of safe bonds and growth shares. || MODERATE: mix
-And an aggressive investor can wait for many years, and can bear big losses on the way. He gets mostly shares. || AGGRESSIVE: mostly shares, long time
+And an aggressive investor can wait for many years, and can live with big losses for a while on the way. He gets mostly shares. || AGGRESSIVE: mostly shares, long time
 Vanajakshi is sixty-one, and above all she wants to sleep well. To which of the three groups does she belong? || Vanajakshi, 61, wants quiet → which type? || 5
 She is a conservative investor. || Conservative
 ## Tekkali, Gomukhi Commercial Bank
@@ -80,7 +80,7 @@ No. A high return always comes with risk. || Not possible
 And Mrs Tellis, the manager, calculates the market capitalisation with the face value of ten rupees. What should she use instead? || Q4. Company value = face value × shares → ? || 6
 The market price of the share. || Market price × shares
 ## Five questions, the way they come in the paper
-Let us take five questions of the kind that comes in the paper. One. What is the basic aim of investing? || 1. Basic aim of investment? || 6
+Now for five questions of the kind that come in the paper. One. What is the basic aim of investing? || 1. Basic aim of investment? || 6
 The highest return for the lowest risk. || Maximum return, minimum risk
 Two. How do you calculate market capitalisation? || 2. Market capitalisation? || 6
 Market price, multiplied by the number of shares. || Market price × shares

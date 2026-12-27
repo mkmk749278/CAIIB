@@ -52,7 +52,7 @@ What belongs here? The provident fund, life insurance premiums, and the Equity L
 
 The five-year tax-saving deposit, the Sukanya Samriddhi account for a daughter, and the unit-linked insurance plan, which combines insurance with investment.
 
-Tuition fees for two children. And the principal of a home loan, the part of the instalment that repays the loan itself.
+School or college fees, the tuition part, for two children. And the principal of a home loan, the part of the instalment that repays the loan itself.
 
 What does not belong here? The interest on the home loan, and health insurance. They have sections of their own.
 
@@ -130,11 +130,11 @@ That was the list, and the receipts are sorted. Only one paper is left, the deed
 
 When a house passes to somebody by a will or as a gift, there is no capital gains tax on that day. That is the tax on the profit from a sale, and nothing was sold.
 
-Only if Shalini sells it later, the gain is taxed. And when calculating that gain, the years her mother owned the house are counted as well, because the tax depends on how long a house was owned.
+The gain is taxed only if Shalini sells it later. And when calculating that gain, the years her mother owned the house are counted as well, because the tax depends on how long a house was owned.
 
 A will can also take care of somebody who cannot take care of himself. A father worries about a disabled son. In his will he can create a trust, only for him. In a trust, somebody looks after the money for another person.
 
-The income of such a trust is taxed at the normal slab rates, and not at the maximum rate, the highest one there is. Past exam papers have tested this exact point.
+The income of such a trust is taxed at the normal slab rates, and not at the maximum marginal rate, the highest one there is. Past exam papers have tested this exact point.
 
 A will works only after death, and can be changed until then. A trust can also begin during a person's life.
 
@@ -184,7 +184,7 @@ All the clips are back in place. Before we finish, let us check three things fro
 
 One hundred and twenty-three, and one hundred and twenty-six. Two. Which part of a home loan instalment belongs to eighty C? (pause 6 seconds)
 
-The principal. And the last one. Before what age must the Sukanya account be opened? (pause 5 seconds)
+The principal. And the last one. Before what age must a Sukanya Samriddhi account be opened? (pause 5 seconds)
 
 Before the girl is ten years old.
 

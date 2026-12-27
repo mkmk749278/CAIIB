@@ -1,6 +1,6 @@
 # D15b · "A tin for the roof" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (26 Dec 2026)** · Life of a building; depreciation: straight line and written down value with sums; sinking fund: aim, formula, factor, sums; second part of the plan of D15
+- Status: **c1.2 LOCKED (27 Dec 2026)** · 44 of 44 past questions of its syllabus points (shared points read in the sister classes too) · last two fresh listeners 9.5 / 9.5 / 9.5 / 9.5 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D8.2 to D8.4 (life of a building, depreciation, sinking fund).
 - Rule / Edition note (opening card): "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027".
 - Story: Bhadra Bank, Davanagere: Chethan, Rahmath, Poornima (manager), Lokesh (cashier); Mr Anantha (valuer), Purushottam. Case: Ongeru Commercial Bank, Narasaraopet: Jahnavi, Mr Colaco.
@@ -124,11 +124,11 @@ N027 · In the second year it loses twenty per cent of thirty-two lakh. How much
 
 > 1 C: "Year 2: 20 % of 32 = ? · left?" · H: 14 s
 
-N028 · Six lakh forty thousand. And twenty-five lakh sixty thousand are left.
+N028 · Six lakh forty thousand. And twenty-five lakh sixty thousand is left.
 
 > 1 C: "6.40 · left 25.60 lakh"
 
-N029 · In the third year it loses five lakh twelve thousand, and twenty lakh forty-eight thousand are left.
+N029 · In the third year it loses five lakh twelve thousand, and twenty lakh forty-eight thousand is left.
 
 > 1 C: "Year 3: − 5.12 → Rs 20.48 lakh"
 

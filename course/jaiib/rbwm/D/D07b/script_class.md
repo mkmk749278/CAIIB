@@ -44,7 +44,7 @@ N008 · The five-year tax-saving deposit, the Sukanya Samriddhi account for a da
 
 > 1 C: "5-year tax-saving DEPOSIT · SUKANYA · ULIP"
 
-N009 · Tuition fees for two children. And the principal of a home loan, the part of the instalment that repays the loan itself.
+N009 · School or college fees, the tuition part, for two children. And the principal of a home loan, the part of the instalment that repays the loan itself.
 
 > 1 C: "TUITION fees, 2 children · home loan PRINCIPAL"
 
@@ -210,7 +210,7 @@ N047 · When a house passes to somebody by a will or as a gift, there is no capi
 
 > 1 C: "Property passing by WILL or GIFT: NO capital gains tax then"
 
-N048 · Only if Shalini sells it later, the gain is taxed. And when calculating that gain, the years her mother owned the house are counted as well, because the tax depends on how long a house was owned.
+N048 · The gain is taxed only if Shalini sells it later. And when calculating that gain, the years her mother owned the house are counted as well, because the tax depends on how long a house was owned.
 
 > 1 C: "On later sale: the previous owner's YEARS are added"
 
@@ -218,7 +218,7 @@ N049 · A will can also take care of somebody who cannot take care of himself. A
 
 > 1 C: "TRUST made by WILL, only for a DEPENDENT relative"
 
-N050 · The income of such a trust is taxed at the normal slab rates, and not at the maximum rate, the highest one there is. Past exam papers have tested this exact point.
+N050 · The income of such a trust is taxed at the normal slab rates, and not at the maximum marginal rate, the highest one there is. Past exam papers have tested this exact point.
 
 > 1 C: "→ taxed at NORMAL SLAB rates, not the maximum rate (asked)"
 
@@ -324,7 +324,7 @@ N074 · One hundred and twenty-three, and one hundred and twenty-six. Two. Which
 
 > 1 C: "Memory 2: home loan in 80C: which part?" · H: 6 s
 
-N075 · The principal. And the last one. Before what age must the Sukanya account be opened?
+N075 · The principal. And the last one. Before what age must a Sukanya Samriddhi account be opened?
 
 > 1 C: "Memory 3: Sukanya: girl below?" · H: 5 s
 

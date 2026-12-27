@@ -37,8 +37,8 @@ The second is the written down value method. Here we do not subtract scrap value
 So the depreciation is high at first, and then it becomes smaller every year. || Amount falls every year · book value falls
 A building is worth forty lakh, and the rate is twenty per cent. In the first year it loses eight lakh, and thirty-two lakh is left. || 40 lakh · 20 % · year 1: − 8 → 32
 In the second year it loses twenty per cent of thirty-two lakh. How much is that, and how much is left? || Year 2: 20 % of 32 = ? · left? || 14
-Six lakh forty thousand. And twenty-five lakh sixty thousand are left. || 6.40 · left 25.60 lakh
-In the third year it loses five lakh twelve thousand, and twenty lakh forty-eight thousand are left. || Year 3: − 5.12 → Rs 20.48 lakh
+Six lakh forty thousand. And twenty-five lakh sixty thousand is left. || 6.40 · left 25.60 lakh
+In the third year it loses five lakh twelve thousand, and twenty lakh forty-eight thousand is left. || Year 3: − 5.12 → Rs 20.48 lakh
 There is a quicker way on the calculator: if twenty per cent goes each year, eighty per cent stays, so just multiply forty lakh by zero point eight, three times. || QUICK: × 0.8 for each year: 40 × 0.8 × 0.8 × 0.8 = 20.48
 Now you try that shortcut: one lakh rupees, a rate of ten per cent, and three years. What is the written down value? || 1,00,000 × 0.9 × 0.9 × 0.9 = ? || 11
 Seventy-two thousand nine hundred. || Rs 72,900

@@ -25,17 +25,17 @@ Twelve rupees. || Rs 12
 The fund calculates it again on every business day. || Every business day
 A week later one unit costs twelve rupees fifty. Shalini invests two thousand rupees. How many units does she get? || Rs 2,000 ÷ Rs 12.50 = ? || 16
 A hundred and sixty units. || 160 units
-And there is a cut-off time to get the price of the same day. For most funds it is three in the afternoon. For the very short-term ones, half past one. || Cut-off: 3 PM · liquid, overnight funds (buying): 1.30 PM
+And there is a cut-off time to get the price of the same day. For most funds it is three in the afternoon. For the very short-term ones, the liquid funds, it is half past one. || Cut-off: 3 PM · liquid, overnight funds (buying): 1.30 PM
 ## Open or closed?
 Can she take her money out whenever she likes? That depends on the kind of fund. || Two kinds of doors
 In an open-ended fund she can buy and sell units on any business day, directly with the fund, at the net asset value. || OPEN-ENDED: NO end date · buy and sell any day with the fund, at NAV
 In a close-ended fund she can buy units from the fund only at the start, in the new fund offer. Then the fund is closed for some years. || CLOSE-ENDED: buy only at the start (NEW FUND OFFER) · fixed term
 And if she needs money before that? She can sell her units to somebody else on the stock exchange. || Out earlier: sell on the STOCK EXCHANGE, at market price
-There is also a third kind, the interval fund. It opens only at fixed times. || INTERVAL FUND: opens at fixed times
+There is also a third kind, the interval fund. You can buy and sell its units with the fund only at fixed times. || INTERVAL FUND: opens at fixed times
 Shalini may suddenly need the money for a hospital. Should she take an open-ended or a close-ended fund? || May need it any day → open or close-ended? || 5
 An open-ended fund. || Open-ended
 ## What is in the pot?
-The next question is, what does the fund buy? An equity fund buys shares. It moves the most, and it needs a long time. || EQUITY fund: shares, long time
+The next question is, what does the fund buy? An equity fund buys shares. Its price rises and falls the most, so it needs a long time. || EQUITY fund: shares, long time
 A debt fund buys bonds, and it is calmer. || DEBT fund: bonds
 A hybrid fund buys both. It suits somebody who wants a regular income and some growth. If most of its money is in bonds, it is called a conservative hybrid fund. || HYBRID (balanced): regular INCOME + some GROWTH (asked)
 A money market fund buys very short-term debt instruments, like Treasury Bills. It is for money that you need back in a few weeks or months. || MONEY MARKET fund: T-Bills and the like, for weeks and months · LIQUID (asked 5 times)
@@ -96,7 +96,7 @@ Three. What does S-I-P stand for? || 3. SIP? || 6
 Systematic investment plan. || Systematic Investment Plan
 Four. What is the price of one unit called? || 4. Price of a unit? || 5
 Net asset value. || NAV
-Five. Which fund simply copies an index? || 5. Copies an index? || 5
+Five. Which low-cost fund simply copies the Nifty? || 5. Copies an index? || 5
 An index fund. || Index fund
 ## From memory
 The notes are in the envelope. Before we finish, let us check three things from memory. One. How do you calculate the net asset value? || Memory 1: NAV? || 8

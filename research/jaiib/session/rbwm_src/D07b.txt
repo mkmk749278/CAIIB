@@ -16,7 +16,7 @@ The most famous one is section eighty C. In the new Act it is section one hundre
 You can deduct up to one and a half lakh a year, for everything in this section together. || Up to Rs 1.5 LAKH a year, ALL TOGETHER
 What belongs here? The provident fund, life insurance premiums, and the Equity Linked Savings Scheme, that is, tax-saving mutual funds. || PROVIDENT FUND (EPF, PPF) · LIFE INSURANCE · ELSS
 The five-year tax-saving deposit, the Sukanya Samriddhi account for a daughter, and the unit-linked insurance plan, which combines insurance with investment. || 5-year tax-saving DEPOSIT · SUKANYA · ULIP
-Tuition fees for two children. And the principal of a home loan, the part of the instalment that repays the loan itself. || TUITION fees, 2 children · home loan PRINCIPAL
+School or college fees, the tuition part, for two children. And the principal of a home loan, the part of the instalment that repays the loan itself. || TUITION fees, 2 children · home loan PRINCIPAL
 What does not belong here? The interest on the home loan, and health insurance. They have sections of their own. || NOT here: home loan INTEREST · HEALTH insurance
 Only individuals and Hindu undivided families can use this section, companies cannot. || For INDIVIDUALS and HUFs
 Shalini pays ninety thousand into the provident fund, and one lakh into an Equity Linked Savings Scheme. How much can she deduct? || EPF 90,000 + ELSS 1,00,000 → deduction? || 9
@@ -60,9 +60,9 @@ Nothing. Below sixty, only the interest from a savings account counts. || Nil: o
 ## When somebody dies
 That was the list, and the receipts are sorted. Only one paper is left, the deed of the house, and it brings a new question. Vanajakshi asks in a low voice, and when I die, will my daughter pay tax on this house? || Tax and the will
 When a house passes to somebody by a will or as a gift, there is no capital gains tax on that day. That is the tax on the profit from a sale, and nothing was sold. || Property passing by WILL or GIFT: NO capital gains tax then
-Only if Shalini sells it later, the gain is taxed. And when calculating that gain, the years her mother owned the house are counted as well, because the tax depends on how long a house was owned. || On later sale: the previous owner's YEARS are added
+The gain is taxed only if Shalini sells it later. And when calculating that gain, the years her mother owned the house are counted as well, because the tax depends on how long a house was owned. || On later sale: the previous owner's YEARS are added
 A will can also take care of somebody who cannot take care of himself. A father worries about a disabled son. In his will he can create a trust, only for him. In a trust, somebody looks after the money for another person. || TRUST made by WILL, only for a DEPENDENT relative
-The income of such a trust is taxed at the normal slab rates, and not at the maximum rate, the highest one there is. Past exam papers have tested this exact point. || → taxed at NORMAL SLAB rates, not the maximum rate (asked)
+The income of such a trust is taxed at the normal slab rates, and not at the maximum marginal rate, the highest one there is. Past exam papers have tested this exact point. || → taxed at NORMAL SLAB rates, not the maximum rate (asked)
 A will works only after death, and can be changed until then. A trust can also begin during a person's life. || WILL: after death, can be changed · TRUST: can start in life
 Now back to inheriting a house. Suppose a daughter inherits a house in March, and sells it in October. Which of the two brings capital gains tax? || Inherits in March · sells in October → tax on which? || 6
 The sale in October. || Only the SALE
@@ -90,7 +90,7 @@ Fifteen years. || 15 years
 ## From memory
 All the clips are back in place. Before we finish, let us check three things from memory. One. What are the new section numbers for eighty C, and for eighty D? || Memory 1: new sections: 80C · 80D? || 10
 One hundred and twenty-three, and one hundred and twenty-six. Two. Which part of a home loan instalment belongs to eighty C? || Memory 2: home loan in 80C: which part? || 6
-The principal. And the last one. Before what age must the Sukanya account be opened? || Memory 3: Sukanya: girl below? || 5
+The principal. And the last one. Before what age must a Sukanya Samriddhi account be opened? || Memory 3: Sukanya: girl below? || 5
 Before the girl is ten years old. || 10 years
 Mr Srinivas returns the bundle with both hands. Not one receipt is missing, he says. That has happened to me only once before, in nineteen ninety-seven. || M: centre "D07b: the list (old regime)" · "80C → 123: 1.5 lakh" · "80D → 126: 25,000 / 50,000, check-up 5,000 inside" · "80E → 129: full interest" · "80TTA 10,000 · 80TTB 50,000 → 153" · "PPF 15 years · Sukanya 21" · "Will: no tax until sale"
 Vanajakshi has also sold her factory, and her brother has sold a flat. How much tax do you pay on such a gain? || Homework: sold a flat at a profit: what does one pay?
