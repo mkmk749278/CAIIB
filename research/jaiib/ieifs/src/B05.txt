@@ -27,10 +27,10 @@ The part that is kept. So the more a bank must keep, the less new money comes. |
 ## The multiplier
 This number, ten in our story, is the simple deposit multiplier. One, divided by the reserve ratio. || SIMPLE DEPOSIT MULTIPLIER = 1 ÷ RESERVE RATIO
 In real life it is always smaller. Some people keep their notes at home in a tin, and that part does not go for a walk. And some banks keep more than they must. || In real life less: cash kept at home, extra reserves
-So for a whole country we do it differently. We look at what came out in the end. We take the broad money, and divide it by the base money. || MONEY MULTIPLIER = BROAD MONEY ÷ RESERVE MONEY = M3 ÷ M0
+So for a whole country we do it differently. We look at what came out in the end: we take broad money and divide it by base money, also called reserve money. || MONEY MULTIPLIER = BROAD MONEY ÷ RESERVE MONEY = M3 ÷ M0
 Base money is forty lakh crore, broad money two hundred and twenty. Two hundred and twenty by forty is five and a half. || M3 220 ÷ M0 40 = 5.5
 In words, each rupee of the Reserve Bank has become five and a half rupees. || Each rupee of base money → Rs 5.50 of broad money
-Which two do you need? The small one in the middle and the big one, M zero and M three. Not M one. || M3 and M0. Not M1.
+Which two measures do you need? The smallest base, M zero, and the broadest measure, M three, not M one. || M3 and M0. Not M1.
 Two people worked this out, Milton Friedman and Anna Schwartz, both from America. Not Keynes, and not Robbins. || MILTON FRIEDMAN and ANNA SCHWARTZ
 What changes the number? The reserve ratio that the Reserve Bank orders. What the banks keep on top of it. And how much cash the people like to hold. || It depends on: CRR · EXCESS RESERVES · CASH-DEPOSIT RATIO
 Each of these three works in the same way. If it rises, the multiplier falls. || Any of them UP → multiplier DOWN
@@ -50,7 +50,7 @@ On your exam calculator you type one, divide, point one two, equals. || Keys: 1 
 And if the ratio is four per cent, and nobody keeps cash at home? || Ratio 4%: multiplier? || 12
 Twenty-five. || 1 ÷ 0.04 = 25
 ## How fast does it run?
-Deshraj takes one hundred rupee note, and makes a small cross on it with a pencil. Then he buys tea leaves with it. || One marked note
+Now let us move to our second idea, how fast money moves. Deshraj takes a hundred-rupee note, makes a small cross on it with a pencil, and buys tea leaves with it. || One marked note
 The tea seller pays the milkman with it. The milkman buys rope. By evening the note has bought things for three hundred rupees, and it is still only one note. || 1 note, 3 purchases: Rs 300 of business with Rs 100
 How often a rupee changes hands in a year, that is the velocity of money. || VELOCITY OF MONEY: how often one unit of money buys goods and services in a year
 For the whole country you cannot make crosses. So you calculate. You take the value of all that the country has made and sold in the year, and divide it by the money. || VELOCITY = NOMINAL GDP ÷ MONEY SUPPLY (M3)
@@ -65,7 +65,7 @@ The multiplier has M three on top, and here it is at the bottom. || M3 ÷ M0 · 
 Broad money divided by reserve money. Is this the multiplier or the velocity? || Broad money ÷ reserve money = ? || 6
 The multiplier. || MULTIPLIER
 ## Rajkot, Bhadar Bank
-In Rajkot, Falguni is preparing a talk for new officers, with one small invented country. Jignesh plays the student. He has a calculator, and so do you. || Bhadar Bank, Rajkot: an invented country
+Now let us put both formulas together with four quick sums. In Rajkot, Falguni is preparing a talk for new officers using a small invented country, and Jignesh plays the student with his calculator ready. || Bhadar Bank, Rajkot: an invented country
 Reserve money thirty lakh crore, broad money one hundred and sixty-five lakh crore. What is the multiplier? || M0 = 30 · M3 = 165: multiplier? || 14
 One hundred and sixty-five by thirty is five and a half. || 5.5
 With the same broad money of one hundred and sixty-five lakh crore, GDP is two hundred and ninety-seven lakh crore. How large is the velocity? || GDP = 297 · M3 = 165: velocity? || 16
@@ -75,7 +75,7 @@ It goes from ten to twenty. || 10 → 20
 And the velocity falls to one and a half, while the money stays at one hundred and sixty-five. How large is the GDP now? || V = 1.5, M3 = 165: GDP? || 18
 One hundred and sixty-five times one and a half is two hundred and forty-seven point five lakh crore. || 247.5 lakh crore
 ## Five questions, the way the paper asks them
-The marked note has come back to Deshraj, with a tea stain. For each hand that it went through, one question. First. How is the money multiplier defined? || 1. Money multiplier = ? || 7
+The marked note has come back to Deshraj with a tea stain, and here are five quick questions to wrap up. First: how is the money multiplier defined? || 1. Money multiplier = ? || 7
 Broad money divided by reserve money. || M3 ÷ M0
 Second. Who developed it? || 2. Who developed it? || 6
 Friedman and Schwartz. || MILTON FRIEDMAN · ANNA SCHWARTZ
@@ -88,7 +88,7 @@ The SLR bonds. || SLR SECURITIES
 ## From memory
 Follow the thousand rupees once more, from Salma to the clay dealer. Why does the money become more? || M: A DEPOSIT GOES FOR A WALK → keep a part, lend the rest → loan = new deposit → SIMPLE: 1 ÷ reserve ratio → COUNTRY: M3 ÷ M0 (Friedman, Schwartz) → DOWN if: CRR, extra reserves, cash at home rise → SPEED: GDP ÷ M3 · M × V = P × Y || 12
 Because each loan lands in another account, and is a new deposit there. || LOAN → NEW DEPOSIT
-Which two formulas have we had? || Multiplier? Velocity? || 10
+Which two country-level formulas did we learn, one for the money multiplier and one for velocity? || Multiplier? Velocity? || 10
 Broad money by reserve money, and GDP by broad money. || M3 ÷ M0 · GDP ÷ M3
 And when the reserve ratio is lowered, what then? || Ratio lowered? || 6
 The multiplier rises, and there is more money. || MORE MONEY

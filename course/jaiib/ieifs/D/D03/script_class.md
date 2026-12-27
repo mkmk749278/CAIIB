@@ -140,7 +140,7 @@ N031 · The second paper is from a bank. The certificate of deposit, C-D. It is 
 
 > 1 C: "CERTIFICATE OF DEPOSIT (CD): a deposit that can be SOLD (negotiable), UNSECURED"
 
-N032 · It is a promise to pay on a fixed day, and it exists only in the computer.
+N032 · It is a promise to pay on a fixed day, and it exists only in electronic, or demat, form.
 
 > 1 C: "USANCE PROMISSORY NOTE · only in DEMAT form"
 
@@ -222,7 +222,7 @@ N051 · Its loans with the banks must be in order, that is, standard.
 
 > 1 C: "Bank loans classified STANDARD"
 
-N052 · A company need not show a fixed wealth any more. But other bodies, such as a limited liability partnership, need a net worth of a hundred crore.
+N052 · A company no longer needs to show a minimum net worth, though other bodies such as a limited liability partnership still need a net worth of a hundred crore.
 
 > 1 C: "OTHER BODIES (for example an LLP): net worth Rs 100 CRORE · companies: no fixed amount now"
 
@@ -234,7 +234,7 @@ N054 · There are no days of grace. And no bank may promise to pay in its place.
 
 > 1 C: "NO grace days · NO underwriting or co-acceptance · NO call or put option"
 
-N055 · How much may private people buy, all of them together? A quarter of the issue, twenty-five per cent.
+N055 · How much may individual investors buy, all of them together? A quarter of the issue, twenty-five per cent.
 
 > 1 C: "INDIVIDUALS (with HUFs) together: up to 25% of the issue"
 
@@ -284,7 +284,7 @@ N066 · This goes for at least fifteen days, and up to ninety.
 
 > 1 C: "15 to 90 DAYS"
 
-N067 · Which bills may be used? Real trade bills with a date in the future. A bill that is due at sight cannot.
+N067 · Which bills may be used? Genuine trade bills payable at a future date. A bill that is due at sight cannot be used.
 
 > 1 C: "Genuine USANCE bills · NOT demand bills"
 
@@ -388,7 +388,7 @@ N091 · Seven days.
 
 > 1 C: "7 DAYS"
 
-N092 · Fifth. Has a commercial paper a longer life than a certificate of deposit?
+N092 · Fifth. Does a commercial paper have a longer maximum tenure than a certificate of deposit?
 
 > 1 C: "5. CP longer than CD?" · H: 7 s
 

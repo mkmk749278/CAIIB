@@ -23,7 +23,7 @@ For the smaller profit. || SMALLER PROFIT
 What is the first thing the Reserve Bank wants to be sure of? || First licensing condition? || 7
 That the depositors can be paid in full. || DEPOSITORS CAN BE PAID IN FULL
 ## The accounts that nobody touches
-Mr Raghuvanshi has found my three books. One belonged to a railway guard, and since eleven years nobody has written a line in it. || Untouched for 11 years
+Mr Raghuvanshi has found my three books. One belonged to a railway guard, and for eleven years nobody has made a single entry in it. || Untouched for 11 years
 After ten years an account counts as unclaimed. Each year, within thirty days after the end of December, we must send the Reserve Bank a list of them. || SECTION 26: UNCLAIMED after 10 YEARS · RETURN within 30 DAYS after the year ends
 And the money itself does not stay with us. It goes into a fund at the Reserve Bank, the Depositor Education and Awareness Fund. || SECTION 26A: money goes to the DEPOSITOR EDUCATION AND AWARENESS FUND (DEA Fund)
 Is it lost for the family? No. If the guard's daughter comes with her papers, we pay her, and get it back from the fund. || The family can still CLAIM it
@@ -34,17 +34,17 @@ Within thirty days after the end of the year. || 30 DAYS after 31 December
 ## The yearly duties
 He goes on turning pages. Once a year a bank makes its accounts and its balance sheet, and an auditor checks them. || SECTION 29: ACCOUNTS · SECTION 30: AUDIT
 Then it sends three copies to the Reserve Bank, and it has three months for that. If it asks nicely, it can get three more. || SECTION 31: 3 COPIES to RBI within 3 MONTHS (+ up to 3 more)
-And there is a rule against running away. Of all that a bank owes in India, it must hold at least seventy-five per cent as assets here in India. It is measured on the last Friday of each quarter. || SECTION 25: ASSETS IN INDIA at least 75% of demand and time liabilities, last Friday of every QUARTER
+There is also a rule against taking depositors' money out of the country. Of all that a bank owes in India, its liabilities, it must hold at least seventy-five per cent as assets here in India, measured on the last Friday of each quarter. || SECTION 25: ASSETS IN INDIA at least 75% of demand and time liabilities, last Friday of every QUARTER
 A foreign bank cannot collect money in Itarsi and take it all to London. || So deposits stay in the country
 How many copies go to the Reserve Bank, and in how many months? || Copies? Months? || 7
 Three copies in three months. || 3 COPIES · 3 MONTHS
 ## The visit
 And now the visit itself. Section thirty-five. The Reserve Bank may inspect any bank, at any time. The government can also tell it to go. || SECTION 35: INSPECTION at any time, or when the Central Government directs
 If it finds something, it need not only talk. By section thirty-five A it gives directions, and the bank must follow them. || SECTION 35A: binding DIRECTIONS, for the public, for banking policy, for depositors
-Two letters more, and we are at the bad loans. If the government allows it, the Reserve Bank can say to a bank, take this borrower to the insolvency court. || SECTION 35AA: RBI, authorised by the Central Government, directs a bank to start INSOLVENCY against a defaulter
+Add one more letter, section thirty-five AA, and we are at bad loans. If the government authorises it, the Reserve Bank can direct a bank to take a borrower to the insolvency court. || SECTION 35AA: RBI, authorised by the Central Government, directs a bank to start INSOLVENCY against a defaulter
 And thirty-five AB is for all other stressed loans. || SECTION 35AB: directions on STRESSED ASSETS
 And if somebody hides a book from the inspector, or writes a false number, there is punishment. || SECTION 46: PENALTIES for false statements, hiding documents
-By the way, there is one place where the law stands before us like a wall. A borrower cannot go to a court and say, my bank takes too much interest, make it less. || SECTION 21A: a court cannot REOPEN a loan because the bank's interest is too high
+And here is one place where the law protects banks directly. A borrower cannot go to a court and ask the judge to reduce the interest rate just because he feels it is too high. || SECTION 21A: a court cannot REOPEN a loan because the bank's interest is too high
 Which section lets the Reserve Bank look into our books? || Inspection: Section? || 6
 Section thirty-five. || 35
 And give orders? || Directions: Section? || 6
@@ -64,19 +64,19 @@ The government, when the Reserve Bank asks for it. || CENTRAL GOVERNMENT, on RBI
 ## The co-operative banks
 Behind Mr Raghuvanshi stands a man from the co-operative bank next door. He hopes that all this is not for him. || And co-operative banks?
 But it is. Since the first of March, nineteen sixty-six, this law holds for co-operative banks as well, with some changes. It is section fifty-six. || SECTION 56: CO-OPERATIVE BANKS, since 1 MARCH 1966
-For a long time the States had half of the reins. When a co-operative bank in Mumbai broke down in twenty nineteen, Parliament pulled them tighter. || After the failure of PMC Bank in 2019
+For a long time the States shared control over them with the Reserve Bank. When a co-operative bank in Mumbai failed in twenty nineteen, Parliament tightened the rules. || After the failure of PMC Bank in 2019
 Since twenty twenty the Reserve Bank can also rebuild or merge a co-operative bank, and it need not even put it to sleep before. || AMENDMENT ACT, 2020: stronger supervision · scheme possible WITHOUT a moratorium
 And since August twenty twenty-five their directors may stay for ten years in a row, not only eight. The other banks still have eight. || Directors of co-operative banks: 10 YEARS since 1 August 2025
-But a small credit society in the village, and the farm credit society, are outside. If it is no bank, it has no licence. || Village credit societies, PACS: OUTSIDE, no RBI licence
+But a small credit society in the village, and the farm credit society, are outside. If it is not a bank, it does not hold a banking licence. || Village credit societies, PACS: OUTSIDE, no RBI licence
 A statement says, all co-operative societies in India are under the Reserve Bank. Is it right? || "ALL co-operative societies are regulated by RBI": right? || 7
 No. Only the co-operative banks. || WRONG: only co-operative BANKS
 ## Datia, Sindh River Co-operative Bank
-In Datia, Ritu prepares her bank for exactly such a visit. Balwant plays the inspector, and he enjoys it. || Sindh River Co-operative Bank, Datia
+Now let us practise with a mock inspection. In Datia, Ritu prepares her co-operative bank for exactly such a visit. Balwant plays the inspector, and he enjoys it. || Sindh River Co-operative Bank, Datia
 I see forty-five savings accounts here, untouched for twelve years. Where should their money be? || 45 accounts, untouched for 12 years: money belongs in? || 7
 In the Depositor Education and Awareness Fund. || DEA FUND
 Here is a letter from a borrower. Fourteen per cent is too much, he will go to court. Can the judge bring it down for this reason? || "14% is too much": can a court reopen it? || 7
 No. || NO: Section 21A
-Your chairman's friend is a director since nine years. Must he go today? || Director for 9 years, co-operative bank: must he go? || 8
+Your chairman's friend has been a director for nine years. Must he step down today? || Director for 9 years, co-operative bank: must he go? || 8
 No. In a co-operative bank he has ten. || NO: 10 YEARS
 You want to open a branch in Gwalior next week. What do you need first? || New branch in another town: first? || 6
 The permission of the Reserve Bank. || RBI'S PERMISSION

@@ -13,7 +13,7 @@ Not one of the three is allowed. There is a law that ties a bank by its hands an
 Between twenty and thirty past questions are on this law as a whole, and thirty more on one single section of it. So let us walk through the warehouse, and answer Badri point by point. || 1. What is a bank? 2. Buying and owning 3. The board 4. The profit 5. SLR and nominees
 ## What is a bank?
 Badri lends money too. Is he a bank? || Badri lends money. Is he a bank?
-No, because he lends his own money. A bank takes deposits from the public, and uses them to lend or to invest. || SECTION 5(b): BANKING = accepting DEPOSITS from the PUBLIC, for LENDING or INVESTMENT
+No, because he lends his own money. Under section five b, a bank takes deposits from the public and uses them to lend or to invest. || SECTION 5(b): BANKING = accepting DEPOSITS from the PUBLIC, for LENDING or INVESTMENT
 And the public may take the money back, at once or on a certain day, by cheque or by another order. || + repayable on demand or otherwise + WITHDRAWABLE by cheque, draft, order
 All three must be there. From the public, for lending, and with a way to take it out. || PUBLIC · LENDING · WITHDRAWABLE
 Therefore he may not write bank over his gate either. The word belongs to us. No company, no firm and no single person may use it, says section seven. || SECTION 7: nobody else may use BANK, BANKER, BANKING in the name
@@ -38,8 +38,8 @@ Seven years. || 7 YEARS
 Under section eight we may sell the sacks. May we buy more soya with the money? || Buy more soya? || 6
 No. || NO: Section 8
 ## Who sits at the top?
-A bank is led by its directors, and not by an outside firm that is paid for it. Such a firm was called a managing agent, and section ten forbids it. || SECTION 10: NO MANAGING AGENT
-You know the next one from the coins. At least fifty-one per cent of the board must have learned something useful. || SECTION 10A: at least 51% with special knowledge or experience
+That settles what a bank may trade and hold; now let us look at who runs the bank. A bank must be led by its directors, not by a paid outside firm called a managing agent, which section ten forbids. || SECTION 10: NO MANAGING AGENT
+You already heard the next rule in our last class. At least fifty-one per cent of the board must have special knowledge in fields useful to a bank. || SECTION 10A: at least 51% with special knowledge or experience
 And an ordinary director goes after eight years in a row. || DIRECTORS: at most 8 YEARS in a row (co-operative banks 10)
 What if the chair of the managing director stands empty for months? Then the Reserve Bank may put somebody on it, by section ten BB. || SECTION 10BB: RBI may appoint a CHAIRMAN or MANAGING DIRECTOR if the post is vacant
 And there is a new number. If a director holds a share of more than two crore in a firm, the law says that he has an interest in it. Until twenty twenty-five it was five lakh, since nineteen sixty-eight. || SUBSTANTIAL INTEREST: Rs 2 CRORE since 1 August 2025 (old: Rs 5 lakh)
@@ -49,27 +49,27 @@ Which section forbids managing agents? || Managing agents forbidden: Section? ||
 Section ten. || 10
 ## The owners and the profit
 Now a word to the owners, because they always want their money first. || The owners
-Before it opens, a bank must have a minimum of capital. That is section eleven. A minimum, mind you. The law never says how rich a bank may be. || SECTION 11: MINIMUM paid-up capital and reserves
+Before it opens, a bank must have a minimum amount of capital. That is section eleven. Only a minimum, mind you, the law never sets a ceiling on how much capital a bank can have. || SECTION 11: MINIMUM paid-up capital and reserves
 However many shares somebody has, he may not vote with more than twenty-six per cent. In old books you find ten. || SECTION 12: VOTING RIGHTS at most 26% (old: 10%)
-And when may they have a dividend? First all the old costs of starting must be off the books, the costs of founding, for example. || SECTION 15: NO DIVIDEND until capitalised expenses are written off
+And when may they have a dividend? First, all the old starting expenses, like the cost of setting up the bank, must be written off the books. || SECTION 15: NO DIVIDEND until capitalised expenses are written off
 Then, section seventeen. Of each year's profit at least twenty per cent goes into a reserve fund, before anybody sees a dividend. || SECTION 17: at least 20% OF PROFIT to the RESERVE FUND, before any dividend
 People call it the statutory reserve fund. And the Reserve Bank asks the commercial banks for a little more, twenty-five. But the law says twenty. || = STATUTORY RESERVE FUND · RBI asks scheduled commercial banks for 25%
 If the fund has grown large enough, the government can free a bank from it. || Central Government may EXEMPT, if the fund is large enough
 And if a bank takes something out of this fund, it must tell the Reserve Bank within twenty-one days. || Taking money OUT: report to RBI within 21 DAYS
-Our profit is fifty crore. How much goes into the reserve fund at least? || Profit 50 crore: to the Reserve Fund at least? || 9
+Our profit is fifty crore. By law, how much goes into the reserve fund at least? || Profit 50 crore: to the Reserve Fund at least? || 9
 Ten crore. || 10 CRORE
 How much may one owner vote with, if he has forty per cent of the shares? || Holds 40% of the shares: voting rights? || 7
 Twenty-six per cent. || 26%
 ## Shares and friends
-May a bank own another company? A daughter company, yes, if she does something that belongs to banking. || SECTION 19(1): SUBSIDIARY only for PERMITTED business
-But a daughter that makes shoes, no. || No subsidiary for other business
+May a bank own another company? Yes, it may own a subsidiary company, as long as that company does work related to banking. || SECTION 19(1): SUBSIDIARY only for PERMITTED business
+But a subsidiary that makes shoes, no. || No subsidiary for other business
 And if it only buys shares? Then at most thirty per cent of that company, or thirty per cent of its own capital and reserves, and always the smaller of the two. || SECTION 19(2): at most 30% of THAT company's capital or 30% of OUR capital and reserves, the LESSER
 Let us count it once. A cement company has a capital of two hundred crore. Our own capital and reserves are five hundred. How many crore of shares may we hold? || Company's capital 200 · our capital + reserves 500: at most? || 14
 Thirty per cent of two hundred is sixty, and of five hundred it is one hundred and fifty. The smaller one counts, so sixty crore. || 60 or 150 → 60 CRORE
 Then section twenty, against friends. We may not lend against our own shares. And we may not give a loan without security to a director, or to a firm of his. || SECTION 20: NO loan against our OWN SHARES · NO UNSECURED loan to DIRECTORS or their firms
 Can you see why? If the bank falls, its own shares are paper. || Own shares are worthless when you need them
 And in section twenty-one the Reserve Bank may say to whom banks shall lend, and with how much security. || SECTION 21: RBI may control ADVANCES
-Which section holds the rule for daughter companies and for shares? || Subsidiaries and shares: Section? || 6
+Which section holds the rule for subsidiaries and for shares? || Subsidiaries and shares: Section? || 6
 Nineteen. || 19
 ## The great section
 Now the one with thirty questions, so stand still for a moment. Section twenty-four, the Statutory Liquidity Ratio, SLR. || SECTION 24: STATUTORY LIQUIDITY RATIO (SLR)
@@ -81,7 +81,7 @@ Section twenty-four of the Banking Regulation Act. || SECTION 24, BANKING REGULA
 And the highest rate that the law allows? || Highest SLR the Act allows? || 6
 Forty per cent. || 40%
 ## Who gets it after me?
-And one that every customer asks, since November twenty twenty-five. You may name four people who get your money. || NOMINATION: up to FOUR persons, since 1 November 2025 (old: one)
+Now one last rule that every customer asks about at the counter, since November twenty twenty-five: you may name up to four nominees to receive your money. || NOMINATION: up to FOUR persons, since 1 November 2025 (old: one)
 For a deposit you can say, all at once, each with his part. Half to the wife, and a quarter to each child. It must make a hundred. || DEPOSITS: SIMULTANEOUS (shares add up to 100%) or SUCCESSIVE
 Or one after the other. If the first one is no longer alive, the second one gets it. || SUCCESSIVE: one after the other
 For a locker only the second way is allowed. You cannot cut a necklace into four pieces. || LOCKERS and safe custody: only SUCCESSIVE
@@ -89,12 +89,12 @@ And for a loan there is no nominee. Nobody wants to inherit it. || LOANS: NO nom
 Deposit, locker, loan. For which of them is there no nominee? || Deposit · locker · loan: NO nomination for? || 6
 For the loan. || LOAN
 ## Durg, Shivnath Bank
-In Durg the directors meet tomorrow, and Ananya looks through their wishes. Farooq keeps the book of the law on his knees. || Shivnath Bank, Durg
+Now let us test these rules with four quick cases: in Durg, the directors of Shivnath Bank meet tomorrow, and Ananya looks through their wishes while Farooq keeps the book of the law on his knees. || Shivnath Bank, Durg
 They have taken over a hotel, and want to keep it for nine years. The Reserve Bank knows nothing about it. Does Ananya let it pass? || A seized hotel for 9 years, RBI not asked: allowed? || 7
 No. Seven years, and for more they must ask. || NO: 7 YEARS, then RBI's permission
 The profit was eighty crore. They want to put twelve into the reserve fund. Is it enough? || Profit 80 · to the Reserve Fund 12: enough? || 10
 No. Twenty per cent of eighty is sixteen. || NO: 16 CRORE
-A large customer asks for a loan, and brings shares of Shivnath Bank as security. May they? || Loan against the bank's OWN shares? || 6
+A large customer asks for a loan, and brings shares of their own bank, Shivnath Bank, as security. May they accept it? || Loan against the bank's OWN shares? || 6
 No. || NO: Section 20
 And a widow wants to share her deposit among three nephews, fifty, thirty and twenty per cent. Is it allowed? || Deposit, three nominees: 50, 30, 20%: allowed? || 8
 Yes. It is not more than four, and it makes a hundred. || YES

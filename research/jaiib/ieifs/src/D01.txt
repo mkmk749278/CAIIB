@@ -10,7 +10,7 @@
 Watch your feet, there is soya everywhere. At six in the morning the grain market is loudest, so come under this roof, where I can hear myself. || JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026
 At the mill I asked where banks meet at night, when one has too much money till tomorrow and the other too little. || Too much here, too little there: where do they meet?
 They meet in a market too. Only it has no roof, no lamp and no soya. It is a line between two screens, and it is called the money market. || THE MONEY MARKET: no building, only a network
-Here you see people calling prices, so today we use the grain market to understand all the others. What a market of money is, which kinds there are, what it is good for, and how a price is born. || 1. What it is 2. How it grew 3. The kinds 4. What it is good for 5. How a price is found
+Here you see people calling out prices, so today we use the grain market to understand all financial markets: what a financial market is, what kinds exist, what it is good for, and how prices are discovered. || 1. What it is 2. How it grew 3. The kinds 4. What it is good for 5. How a price is found
 ## What a financial market is
 Badri has two hundred sacks and needs money. The oil mill has money and needs sacks. The market brings them together. || Someone HAS · someone NEEDS
 Now put paper in place of the sacks. Somebody has saved money, and somebody needs it for a factory. What goes from hand to hand is a share, a bond, a deposit, or dollars. || SAVERS (surplus) ↔ BORROWERS (deficit): shares, bonds, deposits, currency
@@ -55,7 +55,7 @@ There is a second way to sort. Does the paper come fresh from the company, or fr
 If it is new, the company gets the money. That is the primary market, for example an IPO. || PRIMARY MARKET: new issue, the COMPANY gets the money (IPO)
 If it is used, one investor sells to another. The company gets nothing. That is the secondary market, the stock exchange. || SECONDARY MARKET: investor to investor, the company gets NOTHING
 Without the second nobody would like the first. You buy more gladly when you know that you can sell again. || Secondary market gives LIQUIDITY
-And a third way. On the exchange everything is standard, same size, same day, and a house in the middle guarantees. || EXCHANGE-TRADED: standard contracts, central counterparty
+And a third way to sort them: on an exchange everything is standardised, same lot size, same settlement day, and a clearing house in the middle guarantees the trade. || EXCHANGE-TRADED: standard contracts, central counterparty
 Over the counter, OTC, two people agree by themselves, and it is made to measure. || OVER THE COUNTER (OTC): two parties, made to measure
 Many think that this is without rules. No. In India such trades must be reported on platforms of their own. || OTC ≠ unregulated: reported on NDS-CALL, CROMS, F-TRAC
 Beside these there are markets for foreign currency, for derivatives, for insurance and for pensions. || Also: FOREX · DERIVATIVES · INSURANCE · PENSION markets
@@ -67,7 +67,7 @@ Here is always somebody who buys. He can sell whenever he wants. That is liquidi
 He need not run from mill to mill. It saves time and money. || 2. LOWER SEARCH AND TRANSACTION COST
 He learns what soya is worth today. || 3. PRICE DISCOVERY
 And his sacks go where they are needed. With money it is the same, savings go into factories. || 4. SAVINGS → INVESTMENT
-A money market can do two things more. It can pass on a risk to somebody who wants to carry it. || 5. RISK TRANSFER
+A financial market can do two things more: it can pass on risk to somebody willing to carry it. || 5. RISK TRANSFER
 And when the Reserve Bank changes its rate, the market carries this into every loan. || 6. TRANSMITS the Reserve Bank's policy rate
 Good firms get money easily, weak firms must pay more. So the money goes to the better ones. || Better firms: cheaper money
 What does it not give? A guarantee. No market promises you a fixed gain. || NOT a function: GUARANTEED RETURN
@@ -80,7 +80,7 @@ A market maker. || MARKET MAKER
 Listen now, they are selling Badri's sacks. Four thousand five hundred. Four thousand six hundred. Fifty. Nobody goes higher, and it is done. || 4,500 → 4,600 → 4,650
 Nobody has ordered this price. Many people have looked at the beans, at the sky and at yesterday's price, and out of this it came. That is price discovery. || PRICE DISCOVERY: the price comes from buyers and sellers and all they KNOW
 On what does it depend? On supply and demand, on the news, on how much risk people like, and on how wildly prices jump. || DEPENDS ON: supply and demand · information · attitude to risk · volatility · the market's rules
-It works well only if many are there, if everybody sees the prices, and if it costs little. With three buyers it does not work. || NEEDS: many participants, OPEN prices, low cost
+It works well only when many participants are present, everyone can see the prices, and trading costs are low. With just three buyers it does not work. || NEEDS: many participants, OPEN prices, low cost
 For money there is such an auction every Wednesday. The Reserve Bank sells the treasury bills of the government. || Every WEDNESDAY: auction of TREASURY BILLS
 Their rate is almost without risk. So all the other short papers look at it, and add a little for their own risk. || T-bill rate = base for commercial paper, certificates of deposit
 On which day are treasury bills sold? || Treasury bills: auction on? || 6

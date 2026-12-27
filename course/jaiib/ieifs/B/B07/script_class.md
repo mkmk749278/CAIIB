@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · It rained in the night, and Guddi has wiped her slate. Sixty again. Good for us. But in the newspaper on the tea table there is another number, and it is the one that moves the whole country.
+N001 · It rained in the night, and Guddi has wiped her shop slate, back down to sixty, which is good for us. But in the newspaper on the tea table there is another price number, and it is the one that moves the whole country.
 
 > 1 C: "JAIIB Indian Economy & Indian Financial System · Module B · May / June 2027 · Rules as on 31 December 2026"
 
@@ -114,7 +114,7 @@ N025 · This one comes out every month, too.
 
 > 1 C: "WPI: MONTHLY"
 
-N026 · Together with it, something new was born, the Producer Price Index. It follows what the makers get, and what they pay for their materials. There is even one for seven services.
+N026 · Alongside the new WPI, something new was also introduced: the Producer Price Index. It tracks what producers receive and what they pay for their materials, and there is even a separate index covering seven services.
 
 > 1 C: "PRODUCER PRICE INDEX (PPI), new in 2026: output · input · 7 services"
 
@@ -198,7 +198,7 @@ N045 · Two hundred.
 
 ## Three small sums
 
-N046 · At the end of one year the CPI stood at one hundred and eighteen. A year later it was one hundred and twenty-four point six. How high was inflation?
+N046 · Now let us see how exam questions ask you to calculate inflation from index numbers. Suppose at the end of one year the CPI stood at one hundred and eighteen, and a year later it was one hundred and twenty-four point six. How high was inflation?
 
 > 1 C: "CPI 118 → 124.6"
 
@@ -222,7 +222,7 @@ N051 · The second kind goes backwards. In December the index was one hundred an
 
 > 1 C: "December 189 = 0.1% LESS than November. November?"
 
-N052 · Many take a little from one hundred and eighty-nine. But November was the larger one. December is ninety-nine point nine per cent of November.
+N052 · Many students wrongly subtract from one hundred and eighty-nine, but remember, November was the larger number. Since December is zero point one per cent lower, December is ninety-nine point nine per cent of November.
 
 > 1 C: "189 = 99.9% of November"
 
@@ -244,7 +244,7 @@ N056 · And how much may prices rise? The aim is four per cent. Two above and tw
 
 > 1 C: "TARGET: CPI 4%, tolerance ±2% → 2% to 6%"
 
-N057 · The central government sets this for five years, after talking to the Reserve Bank. In March twenty twenty-six it said the same again, up to March twenty thirty-one.
+N057 · The central government sets this target for five years in consultation with the Reserve Bank, and in March twenty twenty-six it retained the same target up to March twenty thirty-one.
 
 > 1 C: "Set by the CENTRAL GOVERNMENT for 5 years: 1 April 2026 to 31 March 2031 (before: 2021 to 2026)"
 
@@ -274,7 +274,7 @@ N063 · Six per cent.
 
 ## Bhusawal, Tapti Commercial Bank
 
-N064 · In Bhusawal, Rohini reads the note that Farooq has written for the head office. She has a red pencil behind her ear, and the note is short.
+N064 · Now let us check your understanding with four quick office examples. In Bhusawal, Rohini is checking a short note that Farooq has written for the head office, with a red pencil behind her ear.
 
 > 1 C: "Tapti Commercial Bank, Bhusawal"
 

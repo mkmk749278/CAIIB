@@ -9,7 +9,7 @@
 ## Opening
 Careful, the gate is rusty. Laxman has guarded this mill for four years, and he says you are the first class that ever came to see it. || JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · Rules as on 31 December 2026
 Six hundred crore, five banks, and a chain. I asked what you would do, if you were all five banks. || 600 crore · 5 banks · 1 chain
-One of you wrote, let them sell the loan to somebody who does only this. That is the answer. One house buys the bad loans from all the banks, and then one hand decides, not five. || Sell the loan to ONE house that does only this
+One of you wrote: let them sell the loan to a specialist company that does only this. That is the answer. One institution buys the bad loans from all the banks, so one hand decides instead of five. || Sell the loan to ONE house that does only this
 People call such a house a bad bank. It is not bad, it takes the bad loans. Today we see how India built it, and after that how the public sector banks were taught to work better. || 1. The bad bank: NARCL and IDRCL 2. How it pays 3. EASE: better public sector banks
 ## Two houses with long names
 Begin with the older idea. In ninety-eight the second Narasimham committee said, let there be companies that buy bad loans. || NARASIMHAM COMMITTEE II, 1998 → ASSET RECONSTRUCTION COMPANIES (ARCs)
@@ -31,7 +31,7 @@ A loan of three hundred crore has gone bad. Is it large enough for NARCL? || Bad
 No. It starts at five hundred. || NO: from Rs 500 CRORE
 ## How the bad bank pays
 Now the money. Say NARCL and the five banks agree that this mill is worth two hundred crore, not six hundred. || Loan 600 crore · agreed price 200 crore
-Does it pay two hundred in cash? No, it has not so much. It pays fifteen per cent in cash. That is thirty crore. || 15% CASH = Rs 30 CRORE
+Does it pay two hundred in cash? No, it does not have that much cash. It pays fifteen per cent in cash, which is thirty crore. || 15% CASH = Rs 30 CRORE
 For the other eighty-five per cent the banks get papers, security receipts. They say, when the mill is sold, you get your part. That is a hundred and seventy crore. || 85% SECURITY RECEIPTS = Rs 170 CRORE
 And if the mill brings less than that? Then the government steps in, with a guarantee. It pays the gap. || Sold for less → GOVERNMENT GUARANTEE covers the gap
 For all such papers together the guarantee is thirty thousand six hundred crore, and it holds for five years. || GUARANTEE: up to Rs 30,600 CRORE · 5 YEARS
@@ -48,7 +48,7 @@ But a clean book gets dirty again, if the bank goes on as before. So in November
 Out of it came a programme with a friendly name, EASE. Enhanced Access and Service Excellence. || EASE = ENHANCED ACCESS AND SERVICE EXCELLENCE
 It began in January twenty eighteen, and it is only for public sector banks. || EASE 1.0: JANUARY 2018 · for PUBLIC SECTOR BANKS only
 Two words say what it wants. Clean banking and smart banking. || CLEAN and SMART BANKING
-Clean means careful loans and good control. Smart means that machines do the dull work and the customer need not wait. || CLEAN: sound lending, governance · SMART: technology, quick service
+Clean means careful lending and strong controls. Smart means digital systems handle the routine work so the customer does not have to wait. || CLEAN: sound lending, governance · SMART: technology, quick service
 It also wanted more people to have accounts, and more loans for small firms. || + financial inclusion + credit for small firms
 And every bank gets marks, like in school. More than a hundred and twenty things are measured. || EASE INDEX: 120+ measures
 There were wrong sentences in the paper. That it is for private banks. That it measures twenty things. That it wants to close village branches. All wrong. || WRONG: private banks · 20 measures · fewer rural branches
@@ -69,7 +69,7 @@ Number five came in June twenty twenty-two and was called EASENext. It had two p
 Number seven looked at a developed India by twenty forty-seven. Growth, happy customers, and strong banks. || EASE 7.0 (2024-25): growth, CUSTOMER DELIGHT, RESILIENT BANKING · VIKSIT BHARAT 2047
 And number eight belongs to the year twenty twenty-five to twenty-six. It is called EASERise, and the word rise gives you its four themes. || EASE 8.0 = EASERise (2025-26)
 R for risk and resilience, I for innovation, S for social and economic impact, and E for excellence. || R: RISK AND RESILIENCE · I: INNOVATION · S: SOCIO-ECONOMIC IMPACT · E: EXCELLENCE
-Has it helped? In December twenty twenty-five the bad loans of the public sector banks were at two point one per cent, as low as never before. || Gross bad loans: 2.10% (December 2025)
+Has it helped? In December twenty twenty-five the bad loans of the public sector banks were at two point one per cent, lower than ever before. || Gross bad loans: 2.10% (December 2025)
 The year before they had earned one lakh seventy-eight thousand crore together. And not one of them is under the special watch of the Reserve Bank that is called prompt corrective action. || Profit 2024-25: Rs 1.78 LAKH CRORE · banks under PROMPT CORRECTIVE ACTION: 0
 Which number brought banking together with others, collaborative banking? || Collaborative banking: which EASE? || 7
 Number four. || EASE 4.0
@@ -96,7 +96,7 @@ Third. In which month and year did EASE begin? || 3. EASE 1.0: when? || 6
 In January twenty eighteen. || JANUARY 2018
 Fourth. At which meeting was it born? || 4. The meeting before EASE? || 6
 At PSB Manthan, in twenty seventeen. || PSB MANTHAN, 2017
-Fifth. Which four themes has EASERise? || 5. EASERise: four themes? || 10
+Fifth. What are the four themes of EASERise? || 5. EASERise: four themes? || 10
 Risk and resilience, innovation, social and economic impact, excellence. || RISK AND RESILIENCE · INNOVATION · SOCIO-ECONOMIC IMPACT · EXCELLENCE
 ## From memory
 Put your hand on the chain. What happens with this loan, step by step, if the bad bank takes it? || M: BAD LOAN over 500 crore → NARCL buys (public banks 51%) → 15% cash + 85% receipts → guarantee 30,600 crore, 5 years → IDRCL manages (public at most 49%) → EASE: Manthan 2017, January 2018, clean and smart, IBA → 4.0 collaborative · 5.0 Next · 8.0 Rise → bad loans 2.10% || 14

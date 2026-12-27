@@ -11,7 +11,7 @@ How is it? Out. That was Imran, and he is not happy about it. We are at the rail
 Look at the umpire. He says who may play, and he may send a player off. But he himself never takes a bat. That is the Reserve Bank. || RBI = the UMPIRE: it decides, it does not play
 You asked if it could buy the small finance company at the station. No, it could not. An umpire does not own a team. || May RBI buy the company? NO
 And the paper in the window? That is the permission to play. Without it, the company may not even begin. || The paper in the window = permission to start
-So today, what it may do, what it may not do, and whom it holds by the collar. In the law of nineteen thirty-four, each of these has its section, and the paper loves section numbers. I say each one with its reason, then it stays. || RBI ACT, 1934: what RBI MAY do · may NOT do · whom it controls
+So today we cover what the Reserve Bank may do, what it may not do, and whom it regulates. In the nineteen thirty-four act, each of these has its own section, and the exam loves section numbers. I will give you the reason behind each one so it sticks. || RBI ACT, 1934: what RBI MAY do · may NOT do · whom it controls
 ## What it may do
 Section seventeen is the list of its work. In past papers this number has come about ten times. || SECTION 17: BUSINESS that RBI MAY transact
 It may take money from the governments and from banks and keep it. For this it pays no interest. || DEPOSITS from governments, banks and others: WITHOUT INTEREST
@@ -21,7 +21,7 @@ And on a bad day, when no bank wants to lend and trade stands still, it may even
 Then it is the banker of the government. The Central Government must bring all its money there, and it gets no interest for it. For the States it is by agreement, but in fact they do it too. || BANKER to the CENTRAL GOVERNMENT (Sections 20, 21) · STATES by AGREEMENT (21A)
 It also looks after the debt of the government, and sells its bonds. || Manages the PUBLIC DEBT
 A bank opens a branch in a village. Has that anything to do with section seventeen? One old paper made it sound so. It has not. A branch comes from the other law, the Banking Regulation Act. || New branch of a bank: Section 23 of the BANKING REGULATION ACT, not Section 17
-What stands in section seventeen? || Section 17 is about? || 7
+What does section seventeen cover? || Section 17 is about? || 7
 The business that the Reserve Bank may do. || BUSINESS RBI MAY TRANSACT
 Does it pay interest on the money that the government keeps there? || Interest on government deposits? || 6
 No. || NO
@@ -46,29 +46,29 @@ How is it counted? As an average over a fortnight. Until twenty twenty-five the 
 Since the fifteenth of December twenty twenty-five it is simple. From the first to the fifteenth, and from the sixteenth to the last day of the month. || NEW FORTNIGHT: 1st to 15th · 16th to the LAST DAY · since 15 December 2025
 Which section holds the CRR, and which the SLR? || CRR: Section? · SLR: Section? || 8
 Forty-two of the Reserve Bank's law, and twenty-four of the Banking Regulation Act. || 42 (RBI ACT) · 24 (BANKING REGULATION ACT)
-In February, how long is the second fortnight? || Second fortnight of February? || 7
+In February, from which date to which date does the second fortnight run? || Second fortnight of February? || 7
 From the sixteenth to the last day. || 16th to the LAST DAY
 ## The company in the window
 Now to the small finance company. It is not a bank, but it lends money, so it is a non-banking financial company, an NBFC. || NBFC = NON-BANKING FINANCIAL COMPANY
 In the nineties many of these took the savings of the people and vanished. So in nineteen ninety-seven a whole chapter was made sharper. It is chapter three B. || CHAPTER III-B, sharpened in 1997: NBFCs
 Before it does its first business, such a company needs two things. A paper from the Reserve Bank, the certificate of registration, and enough money of its own. || SECTION 45-IA: CERTIFICATE OF REGISTRATION + minimum NET OWNED FUND
-Then somebody must look into its books. The auditor has to ask, have you sent the Reserve Bank everything it wants? If not, he must report it. || SECTION 45MA: duties of the AUDITOR of an NBFC
+Then, under section forty-five MA, an auditor must check its books and see whether it has sent the Reserve Bank everything it wants. If not, he must report it. || SECTION 45MA: duties of the AUDITOR of an NBFC
 And if it goes badly? Then the Reserve Bank can take the company apart. The good part goes on, and the bad part is put aside. This is section forty-five MBA, and I promise you it has nothing to do with a college. || SECTION 45MBA: RBI can RESOLVE or SPLIT an NBFC in the public interest
 Registration, auditors, splitting. Which of the three is section forty-five MA? || Registration · auditors · splitting: which is Section 45MA? || 8
 The auditors. || AUDITORS
 What must an NBFC have, before it does its first business? || Before its first business? || 7
 The certificate of registration, and its own funds. || CERTIFICATE OF REGISTRATION + NET OWNED FUND
 ## The rate, the target and the letter
-The six chairs are in this law too, in chapter three F. Three sections of it are asked. || CHAPTER III-F: monetary policy
+The Monetary Policy Committee, with its six chairs, is in this law too, under chapter three F. Three sections of it are asked in the exam. || CHAPTER III-F: monetary policy
 Forty-five ZA, the inflation target, which the government sets every five years. Forty-five ZB, the committee. And forty-five ZN, the letter, if the target was missed. || 45ZA: TARGET · 45ZB: COMMITTEE · 45ZN: FAILURE, the report
-A for aim, B for board, and N for not reached. That is my own little rope, take it if it helps. || A = aim · B = board · N = not reached
-And a chapter before it is about paper that depends on other paper, for example on the price of the dollar next month. These are derivatives, and here too the Reserve Bank may give directions. || CHAPTER III-D: DERIVATIVES (45U), directions (45W)
+A for aim, B for board, and N for not reached. That is my little memory trick, use it if it helps. || A = aim · B = board · N = not reached
+Just before that chapter, the law also covers contracts whose value depends on something else, like next month's dollar price. These are derivatives, and here too the Reserve Bank can issue directions. || CHAPTER III-D: DERIVATIVES (45U), directions (45W)
 Under which section must the Reserve Bank explain why it has missed the target? || Missed target, report to the government: Section? || 8
 Forty-five ZN. || 45ZN
 And a sentence that is wrong, though it sounds right. This law, they write, also contains the Banking Regulation Act. It does not. Those are two laws. || RBI ACT and BANKING REGULATION ACT: TWO separate laws
 Trade policy with foreign countries does not come from the Reserve Bank either. The commerce ministry makes it. || FOREIGN TRADE POLICY: Commerce Ministry, not RBI
 ## The two lists at the back
-At the very end are two lists. In the second one stands our own bank, and that is why we are called a scheduled bank. || SECOND SCHEDULE = the list of SCHEDULED BANKS
+At the very end of the act are two lists, called schedules. Our own bank is listed in the second schedule, and that is why we are called a scheduled bank. || SECOND SCHEDULE = the list of SCHEDULED BANKS
 What must a bank show to get on it? At least five lakh rupees of capital and reserves. And the Reserve Bank must be satisfied that it does not harm its depositors. || Needed: capital + reserves of at least Rs 5 LAKH · business not harmful to DEPOSITORS (Section 42(6))
 Five lakh is a joke today. But so it stands in the law. || Rs 5 lakh, since 1934
 Must it earn a profit every year? No. That is not a condition, and the paper offers it as the wrong one. || NOT a condition: income above expenditure every year
@@ -81,7 +81,7 @@ The banks. || SCHEDULED BANKS
 Which area does Madhya Pradesh belong to? || Madhya Pradesh: which area? || 6
 The western. || WESTERN
 ## The two rooms once more
-You know the Issue Department, with its gold. Let us look what stands on its other side. || RBI's balance sheet: two departments
+Now let us look at the Reserve Bank's balance sheet. You already know the Issue Department holds gold and securities, let us see what it owes on the other side. || RBI's balance sheet: two departments
 What it owes are the notes themselves. Each note is a promise. || ISSUE DEPARTMENT owes: NOTES
 In the other room, the Banking Department, it owes the deposits of the banks and the governments, and there is its small capital. || BANKING DEPARTMENT owes: DEPOSITS of banks and governments, capital, reserves
 And what does it own there? Its loans, its investments and the bills it has bought. || BANKING DEPARTMENT owns: LOANS, INVESTMENTS, BILLS
@@ -109,7 +109,7 @@ The profit. || PROFIT EVERY YEAR
 Fifth. Who makes the foreign trade policy, the Reserve Bank or the commerce ministry? || 5. Foreign Trade Policy: RBI or Commerce Ministry? || 6
 The commerce ministry. || COMMERCE MINISTRY
 ## From memory
-The over is finished, and you have a minute. Which section has which job? || M: THE UMPIRE → MAY: 17 business · 18 emergency · 20, 21 government's banker · 22 notes → MAY NOT: 19 trade, shares, loans on houses → HOLDS: banks 42 CRR · NBFCs 45-IA certificate, 45MA auditor, 45MBA splitting → POLICY: 45ZA aim, 45ZB committee, 45ZN failure → LISTS: 1st areas, 2nd scheduled banks || 14
+The over is finished, so let us do a quick recap of four key sections of the Reserve Bank Act: seventeen, nineteen, twenty-two from our earlier class, and forty-two. Which section has which job? || M: THE UMPIRE → MAY: 17 business · 18 emergency · 20, 21 government's banker · 22 notes → MAY NOT: 19 trade, shares, loans on houses → HOLDS: banks 42 CRR · NBFCs 45-IA certificate, 45MA auditor, 45MBA splitting → POLICY: 45ZA aim, 45ZB committee, 45ZN failure → LISTS: 1st areas, 2nd scheduled banks || 14
 Seventeen may, nineteen may not. Twenty-two the notes, forty-two the cash reserve. || 17 MAY · 19 MAY NOT · 22 NOTES · 42 CRR
 And how do the two fortnights run? || The two fortnights? || 7
 From the first to the fifteenth, and from the sixteenth to the end. || 1 to 15 · 16 to the end

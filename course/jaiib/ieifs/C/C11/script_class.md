@@ -70,7 +70,7 @@ N014 · That the depositors can be paid in full.
 
 ## The accounts that nobody touches
 
-N015 · Mr Raghuvanshi has found my three books. One belonged to a railway guard, and since eleven years nobody has written a line in it.
+N015 · Mr Raghuvanshi has found my three books. One belonged to a railway guard, and for eleven years nobody has made a single entry in it.
 
 > 1 C: "Untouched for 11 years"
 
@@ -112,7 +112,7 @@ N024 · Then it sends three copies to the Reserve Bank, and it has three months 
 
 > 1 C: "SECTION 31: 3 COPIES to RBI within 3 MONTHS (+ up to 3 more)"
 
-N025 · And there is a rule against running away. Of all that a bank owes in India, it must hold at least seventy-five per cent as assets here in India. It is measured on the last Friday of each quarter.
+N025 · There is also a rule against taking depositors' money out of the country. Of all that a bank owes in India, its liabilities, it must hold at least seventy-five per cent as assets here in India, measured on the last Friday of each quarter.
 
 > 1 C: "SECTION 25: ASSETS IN INDIA at least 75% of demand and time liabilities, last Friday of every QUARTER"
 
@@ -138,7 +138,7 @@ N030 · If it finds something, it need not only talk. By section thirty-five A i
 
 > 1 C: "SECTION 35A: binding DIRECTIONS, for the public, for banking policy, for depositors"
 
-N031 · Two letters more, and we are at the bad loans. If the government allows it, the Reserve Bank can say to a bank, take this borrower to the insolvency court.
+N031 · Add one more letter, section thirty-five AA, and we are at bad loans. If the government authorises it, the Reserve Bank can direct a bank to take a borrower to the insolvency court.
 
 > 1 C: "SECTION 35AA: RBI, authorised by the Central Government, directs a bank to start INSOLVENCY against a defaulter"
 
@@ -150,7 +150,7 @@ N033 · And if somebody hides a book from the inspector, or writes a false numbe
 
 > 1 C: "SECTION 46: PENALTIES for false statements, hiding documents"
 
-N034 · By the way, there is one place where the law stands before us like a wall. A borrower cannot go to a court and say, my bank takes too much interest, make it less.
+N034 · And here is one place where the law protects banks directly. A borrower cannot go to a court and ask the judge to reduce the interest rate just because he feels it is too high.
 
 > 1 C: "SECTION 21A: a court cannot REOPEN a loan because the bank's interest is too high"
 
@@ -226,7 +226,7 @@ N051 · But it is. Since the first of March, nineteen sixty-six, this law holds 
 
 > 1 C: "SECTION 56: CO-OPERATIVE BANKS, since 1 MARCH 1966"
 
-N052 · For a long time the States had half of the reins. When a co-operative bank in Mumbai broke down in twenty nineteen, Parliament pulled them tighter.
+N052 · For a long time the States shared control over them with the Reserve Bank. When a co-operative bank in Mumbai failed in twenty nineteen, Parliament tightened the rules.
 
 > 1 C: "After the failure of PMC Bank in 2019"
 
@@ -238,7 +238,7 @@ N054 · And since August twenty twenty-five their directors may stay for ten yea
 
 > 1 C: "Directors of co-operative banks: 10 YEARS since 1 August 2025"
 
-N055 · But a small credit society in the village, and the farm credit society, are outside. If it is no bank, it has no licence.
+N055 · But a small credit society in the village, and the farm credit society, are outside. If it is not a bank, it does not hold a banking licence.
 
 > 1 C: "Village credit societies, PACS: OUTSIDE, no RBI licence"
 
@@ -252,7 +252,7 @@ N057 · No. Only the co-operative banks.
 
 ## Datia, Sindh River Co-operative Bank
 
-N058 · In Datia, Ritu prepares her bank for exactly such a visit. Balwant plays the inspector, and he enjoys it.
+N058 · Now let us practise with a mock inspection. In Datia, Ritu prepares her co-operative bank for exactly such a visit. Balwant plays the inspector, and he enjoys it.
 
 > 1 C: "Sindh River Co-operative Bank, Datia"
 
@@ -272,7 +272,7 @@ N062 · No.
 
 > 1 C: "NO: Section 21A"
 
-N063 · Your chairman's friend is a director since nine years. Must he go today?
+N063 · Your chairman's friend has been a director for nine years. Must he step down today?
 
 > 1 C: "Director for 9 years, co-operative bank: must he go?" · H: 8 s
 

@@ -10,9 +10,9 @@
 Mr Bakshi has brought us a mango plant in a pot. It is as long as my arm, and he says, you will eat from it in eight years. Then he sat down and asked for twenty years. || JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · Rules as on 31 December 2026
 He wants a new kiln, and pays it back over twenty years. Most of our deposits go home after one year. Can we give it to him? || Deposits: 1 year · loan: 20 years
 A part, perhaps. But if a bank gives all its money for twenty years, and the people come after one, it breaks. This has a name, maturity mismatch. || MATURITY MISMATCH: short deposits, long loans
-In nineteen forty-seven the whole country stood where Mr Bakshi stands now. So today we hear how India built houses for long money, why they came, and why most of them became banks. || 1. Why 2. What they do 3. IFCI, ICICI, IDBI 4. How they became banks 5. The five of today
+In nineteen forty-seven the whole country stood where Mr Bakshi stands now. So today we see how India built special institutions for long-term money, why they came, and why most of them later became banks. || 1. Why 2. What they do 3. IFCI, ICICI, IDBI 4. How they became banks 5. The five of today
 ## Why the banks could not do it
-Imagine the first years after independence. The country needs steel, cement and power. Such a factory costs very much, and for years it earns nothing. || A steel plant: costs much, earns late
+Imagine the first years after independence. The country needs steel, cement and power. Such a factory costs a huge amount of money, and for years it earns nothing. || A steel plant: costs much, earns late
 The banks gave money for coal and cotton, for a few months, and wanted goods as security. For machines they had no money. || BANKS: SHORT-TERM WORKING CAPITAL, against security
 Could the factory sell shares? The share market was small, and people did not trust it. || CAPITAL MARKET: small and weak
 And the farmer, the small workshop and the man who wanted a house got nearly nothing. || Farmers, small firms, housing: almost no credit
@@ -23,7 +23,7 @@ Because their deposits were short, and the plant needed money for many years. ||
 First of all, it lends for a long time. But it does more. It helps a young man to plan his first factory, it gives advice, and it buys the shares that nobody else wants. || + advice, training of entrepreneurs, UNDERWRITING new shares
 It also goes where others do not like to go. A poor district, a small firm, a new kind of work. || BALANCED REGIONAL DEVELOPMENT: backward areas
 Then it helps the other lenders. A bank gives a farmer a loan, and the DFI gives the bank the money for it. This is refinance. || REFINANCE: the DFI lends to the lender
-And here is something you will need in the branch. If a bank does not lend enough to farmers and small firms, it must pay the missing part into a fund with one of these houses. || SHORTFALL in PRIORITY SECTOR lending → funds such as RIDF, with NABARD, SIDBI, NHB
+And here is something you will need in the branch. If a bank does not lend enough to farmers and small firms, it must put the shortfall into a fund with one of these institutions, for farmers, that is the rural infrastructure fund, RIDF, with NABARD. || SHORTFALL in PRIORITY SECTOR lending → funds such as RIDF, with NABARD, SIDBI, NHB
 Where does a DFI itself get its money? From the government, from the market by selling bonds, and from the World Bank and others like it. All three. || FUNDS: GOVERNMENT · MARKET BORROWING · WORLD BANK, ADB and others
 Not from your savings account. A DFI does not take such deposits. And it does not run after a quick profit. || NOT: savings and current deposits · NOT: short-term profit
 Long loans, help for poor districts, quick profit, advice for new firms. What is not the work of a DFI? || Long loans · backward districts · quick profit · advice: which is NOT its aim? || 8
@@ -34,7 +34,7 @@ Refinance. || REFINANCE
 Now the three old ones, in the order of their birth. The first came only a year after independence, in nineteen forty-eight. It was for industry. || 1948: IFCI, INDUSTRIAL FINANCE CORPORATION OF INDIA
 IFCI, the Industrial Finance Corporation of India. The first one, in forty-eight. Close to thirty past questions want just this. || First DFI of India: IFCI, 1948
 It was made by the government, by an act of its own, and not by the Reserve Bank. || Set up by the GOVERNMENT, not by RBI
-It also founded others. A management school near Delhi, a company that gives ratings, one for tourism, and one for villages. || IFCI founded: MDI · ICRA · TFCI · RGVN
+It also founded others. The Management Development Institute near Delhi, the rating company ICRA, a finance company for tourism, and an organisation for village development in the north-east. || IFCI founded: MDI · ICRA · TFCI · RGVN
 In nineteen ninety-three it was turned into an ordinary company, so that it could collect money in the market by itself. || 1993: a COMPANY under the Companies Act, to raise money freely
 Later it was in trouble, and the government bought more than half of it. So since twenty fifteen it is a government company. || 2015: GOVERNMENT COMPANY (51%)
 Which was the first DFI in India, and in which year? || First DFI? Year? || 6
@@ -43,13 +43,13 @@ IFCI, nineteen forty-eight. || IFCI · 1948
 The second one had a godmother. In nineteen fifty-five the World Bank said, India also needs a house for private industry. Together with the government and Indian firms, ICICI was born. || 1955: ICICI, INDUSTRIAL CREDIT AND INVESTMENT CORPORATION OF INDIA · WORLD BANK + Government + industry
 Its work was to finance private factories. || For PRIVATE industry
 In nineteen ninety-nine it did something that no Indian house of this kind had done. It was listed on the New York Stock Exchange. No other finance house in Asia had done so before, outside Japan. || 1999: first Indian DFI on the NEW YORK STOCK EXCHANGE (first Asian outside Japan)
-And in two thousand two it did something that sounds strange. The mother went into her own daughter. ICICI became a part of ICICI Bank. || 2002: ICICI merged INTO ICICI BANK
+And in two thousand two it did something that sounds unusual: the parent company merged into its own daughter company, ICICI became part of ICICI Bank. || 2002: ICICI merged INTO ICICI BANK
 Usually the large one swallows the small one. When the parent goes into the child, it is a reverse merger. || REVERSE MERGER: the parent merges into its subsidiary
 Who stood behind the birth of ICICI, the Reserve Bank, the World Bank or the IMF? || Behind ICICI: RBI, World Bank or IMF? || 7
 The World Bank. || WORLD BANK
 ## The big brother
 The third came in nineteen sixty-four. IDBI, the Industrial Development Bank of India. At first it belonged to the Reserve Bank. || 1964: IDBI, INDUSTRIAL DEVELOPMENT BANK OF INDIA · owned by RBI
-It should lead all the others. It brought them to one table, it refinanced them and the banks, and it gave technical advice. || APEX: coordinated other DFIs · refinance · technical help
+It was meant to lead all the others. It brought them to one table, it refinanced them and the banks, and it gave technical advice. || APEX: coordinated other DFIs · refinance · technical help
 In nineteen seventy-six it went over to the government. || 1976: from RBI to the GOVERNMENT
 In the same year it began the soft loan scheme for five old industries, so that they could buy new machines. Cement, cotton, jute, sugar and engineering. || SOFT LOAN SCHEME, 1976: CEMENT · COTTON TEXTILES · JUTE · SUGAR · ENGINEERING
 Then it became a bank as well. The old act ended in October two thousand four. || IDBI Act repealed from 1 OCTOBER 2004 → IDBI BANK
@@ -60,7 +60,7 @@ IFCI in forty-eight, ICICI in fifty-five, IDBI in sixty-four. || IFCI 1948 → I
 Coffee, cotton, jute, sugar. Which one was not in the soft loan scheme? || Coffee · cotton · jute · sugar: which is NOT in the Soft Loan Scheme? || 7
 Coffee. || COFFEE
 ## Why did they become banks?
-For forty years this went well. Then in the nineties the ground moved. || The 1990s
+For forty years this worked well. Then in the nineties the ground shifted. || The 1990s
 Until then the government had given them cheap money. Now it stopped. Many of their loans went bad. And the banks began to give long loans too, with cheap deposits behind them. || Cheap money STOPPED · BAD LOANS rose · BANKS competed
 A house without cheap money cannot lend cheaply. So the question came up, why two kinds of houses? || Why two kinds?
 In nineteen ninety-eight a working group under Mr Khan answered. Bring them together, step by step, into one house that does everything. That is a universal bank. || KHAN WORKING GROUP, 1998 → UNIVERSAL BANKING: DFIs and banks move together
@@ -73,28 +73,28 @@ ICICI. || ICICI
 ## Who is left?
 So were they all gone? No. The big factories have found their banks. But farms, small firms, houses, exports and roads still need long money. || Long money is still needed
 Today five of them stand under the Reserve Bank. They are called all India financial institutions. || 5 ALL INDIA FINANCIAL INSTITUTIONS (AIFIs), regulated by RBI
-NABARD for the village, SIDBI for small firms, NHB for houses. EXIM Bank for foreign trade. And the youngest, from twenty twenty-one, NaBFID for roads and power. || NABARD · SIDBI · NHB · EXIM BANK · NaBFID (2021)
+Listen carefully to all five names: NABARD for villages, SIDBI for small firms, NHB for housing, EXIM Bank for foreign trade, and the youngest, set up in twenty twenty-one, NaBFID for roads and power. || NABARD · SIDBI · NHB · EXIM BANK · NaBFID (2021)
 Three of them mostly give refinance, those for village, small firms and houses. The other two lend directly. || REFINANCE: NABARD, SIDBI, NHB · DIRECT: EXIM Bank, NaBFID
-IFCI, ICICI, IDBI and UTI are not among the five any more. UTI is a mutual fund, and in the options it stands there very often. || NOT AIFIs today: IFCI, ICICI, IDBI, UTI
+IFCI, ICICI, IDBI and UTI are not among those five any more. Watch out for UTI in particular, it is a mutual fund, and exam questions often put it among the options as a trap. || NOT AIFIs today: IFCI, ICICI, IDBI, UTI
 Below them each State has its own, the State financial corporations, since nineteen fifty-one. || STATES: STATE FINANCIAL CORPORATIONS (SFCs), 1951
 State Bank, SEBI, SIDBI, a regional rural bank. Which one is a DFI? || SBI · SEBI · SIDBI · RRB: which is a DFI? || 7
 SIDBI. || SIDBI
 How many all India financial institutions are there today? || AIFIs today? || 6
 Five. || 5
 ## Ichalkaranji, Warna Commercial Bank
-In Ichalkaranji they weave cotton, and Warna Commercial Bank lives from the looms. Sameena brings four papers, and Rohan has just finished his tea. || Warna Commercial Bank, Ichalkaranji
+Now let us test what we learned with four branch questions: in Ichalkaranji, where they weave cotton, Warna Commercial Bank serves the looms, and Sameena brings four papers to Rohan right after his tea. || Warna Commercial Bank, Ichalkaranji
 A mill needs forty crore for new looms, over fifteen years, and at first it will earn little. What is better about a DFI than about us? || 40 crore, 15 years, little income at first: why a DFI? || 9
 It gives long money, and it can wait. || LONG-TERM money that can wait
-The old owner says, in seventy-six we got a cheap loan for cotton mills. From which house was that? || Cheap loan for cotton mills, 1976: from? || 7
+The old owner says, in seventy-six we got a cheap loan for cotton mills. From which institution was that? || Cheap loan for cotton mills, 1976: from? || 7
 From IDBI, by the soft loan scheme. || IDBI, SOFT LOAN SCHEME
 Our own bank has lent too little to farmers this year. Where must the missing part go? || Too little lent to farmers: the missing part goes? || 8
 Into the rural infrastructure fund, RIDF, with NABARD. || RIDF, with NABARD
-And on a list there stand IFCI, IDBI, UTI and SIDBI. Which one of them is still one of the five? || IFCI · IDBI · UTI · SIDBI: which is an AIFI today? || 7
+Suppose an exam question lists IFCI, IDBI, UTI and SIDBI. Which one of them is still one of the five? || IFCI · IDBI · UTI · SIDBI: which is an AIFI today? || 7
 Only SIDBI. || SIDBI
 ## Five questions, the way the paper asks them
 Put the mango by the window, it needs light. And here are five. First. Which DFI was not founded by the Reserve Bank, IDBI or IFCI? || 1. NOT founded by RBI: IDBI or IFCI? || 6
 IFCI. || IFCI
-Second. The parent goes into the daughter. What is this called? || 2. Parent merges into its subsidiary? || 6
+Second. A parent company merges into its own subsidiary. What is this called? || 2. Parent merges into its subsidiary? || 6
 A reverse merger. || REVERSE MERGER
 Third. Which Indian DFI was the first on the stock exchange of New York? || 3. First on the New York Stock Exchange? || 6
 ICICI. || ICICI, 1999

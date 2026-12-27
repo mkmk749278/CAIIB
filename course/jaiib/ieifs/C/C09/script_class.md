@@ -26,7 +26,7 @@ N004 · And the paper in the window? That is the permission to play. Without it,
 
 > 1 C: "The paper in the window = permission to start"
 
-N005 · So today, what it may do, what it may not do, and whom it holds by the collar. In the law of nineteen thirty-four, each of these has its section, and the paper loves section numbers. I say each one with its reason, then it stays.
+N005 · So today we cover what the Reserve Bank may do, what it may not do, and whom it regulates. In the nineteen thirty-four act, each of these has its own section, and the exam loves section numbers. I will give you the reason behind each one so it sticks.
 
 > 1 C: "RBI ACT, 1934: what RBI MAY do · may NOT do · whom it controls"
 
@@ -64,7 +64,7 @@ N013 · A bank opens a branch in a village. Has that anything to do with section
 
 > 1 C: "New branch of a bank: Section 23 of the BANKING REGULATION ACT, not Section 17"
 
-N014 · What stands in section seventeen?
+N014 · What does section seventeen cover?
 
 > 1 C: "Section 17 is about?" · H: 7 s
 
@@ -160,7 +160,7 @@ N036 · Forty-two of the Reserve Bank's law, and twenty-four of the Banking Regu
 
 > 1 C: "42 (RBI ACT) · 24 (BANKING REGULATION ACT)"
 
-N037 · In February, how long is the second fortnight?
+N037 · In February, from which date to which date does the second fortnight run?
 
 > 1 C: "Second fortnight of February?" · H: 7 s
 
@@ -182,7 +182,7 @@ N041 · Before it does its first business, such a company needs two things. A pa
 
 > 1 C: "SECTION 45-IA: CERTIFICATE OF REGISTRATION + minimum NET OWNED FUND"
 
-N042 · Then somebody must look into its books. The auditor has to ask, have you sent the Reserve Bank everything it wants? If not, he must report it.
+N042 · Then, under section forty-five MA, an auditor must check its books and see whether it has sent the Reserve Bank everything it wants. If not, he must report it.
 
 > 1 C: "SECTION 45MA: duties of the AUDITOR of an NBFC"
 
@@ -208,7 +208,7 @@ N047 · The certificate of registration, and its own funds.
 
 ## The rate, the target and the letter
 
-N048 · The six chairs are in this law too, in chapter three F. Three sections of it are asked.
+N048 · The Monetary Policy Committee, with its six chairs, is in this law too, under chapter three F. Three sections of it are asked in the exam.
 
 > 1 C: "CHAPTER III-F: monetary policy"
 
@@ -216,11 +216,11 @@ N049 · Forty-five ZA, the inflation target, which the government sets every fiv
 
 > 1 C: "45ZA: TARGET · 45ZB: COMMITTEE · 45ZN: FAILURE, the report"
 
-N050 · A for aim, B for board, and N for not reached. That is my own little rope, take it if it helps.
+N050 · A for aim, B for board, and N for not reached. That is my little memory trick, use it if it helps.
 
 > 1 C: "A = aim · B = board · N = not reached"
 
-N051 · And a chapter before it is about paper that depends on other paper, for example on the price of the dollar next month. These are derivatives, and here too the Reserve Bank may give directions.
+N051 · Just before that chapter, the law also covers contracts whose value depends on something else, like next month's dollar price. These are derivatives, and here too the Reserve Bank can issue directions.
 
 > 1 C: "CHAPTER III-D: DERIVATIVES (45U), directions (45W)"
 
@@ -242,7 +242,7 @@ N055 · Trade policy with foreign countries does not come from the Reserve Bank 
 
 ## The two lists at the back
 
-N056 · At the very end are two lists. In the second one stands our own bank, and that is why we are called a scheduled bank.
+N056 · At the very end of the act are two lists, called schedules. Our own bank is listed in the second schedule, and that is why we are called a scheduled bank.
 
 > 1 C: "SECOND SCHEDULE = the list of SCHEDULED BANKS"
 
@@ -292,7 +292,7 @@ N067 · The western.
 
 ## The two rooms once more
 
-N068 · You know the Issue Department, with its gold. Let us look what stands on its other side.
+N068 · Now let us look at the Reserve Bank's balance sheet. You already know the Issue Department holds gold and securities, let us see what it owes on the other side.
 
 > 1 C: "RBI's balance sheet: two departments"
 
@@ -398,7 +398,7 @@ N092 · The commerce ministry.
 
 ## From memory
 
-N093 · The over is finished, and you have a minute. Which section has which job?
+N093 · The over is finished, so let us do a quick recap of four key sections of the Reserve Bank Act: seventeen, nineteen, twenty-two from our earlier class, and forty-two. Which section has which job?
 
 > 1 M: THE UMPIRE → MAY: 17 business · 18 emergency · 20, 21 government's banker · 22 notes → MAY NOT: 19 trade, shares, loans on houses → HOLDS: banks 42 CRR · NBFCs 45-IA certificate, 45MA auditor, 45MBA splitting → POLICY: 45ZA aim, 45ZB committee, 45ZN failure → LISTS: 1st areas, 2nd scheduled banks · H: 14 s
 
