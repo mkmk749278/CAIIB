@@ -86,7 +86,7 @@ N018 · Now a neighbour, Gomti Bai. She owns three acres, but last year she sold
 
 > 1 C: "Three acres, and she paid income tax: yes or no?" · H: 6 s
 
-N019 · No. Whoever pays income tax is outside, even with land.
+N019 · No. Anyone who pays income tax is not eligible, even if they own land.
 
 > 1 C: "Income-tax payer = excluded"
 
@@ -128,7 +128,7 @@ N028 · Honey is golden, and so is a ripe mango. The golden revolution is fruit,
 
 > 1 C: "GOLDEN: horticulture and honey · 1991 to 2003 · NIRPAKH TUTEJ"
 
-N029 · A prawn is pink, and so is an onion. The pink revolution also takes in medicines and the meat trade, that is, the processing. The name that papers want with it is Durgesh Patel.
+N029 · A prawn is pink, and so is an onion. The pink revolution also covers medicines and meat processing, and the name that exams link with it is Durgesh Patel.
 
 > 1 C: "PINK: onions, prawns, medicines, meat and poultry · DURGESH PATEL"
 
@@ -140,7 +140,7 @@ N031 · And brown is leather and cocoa. The coffee that tribal farmers grow in t
 
 > 1 C: "BROWN: leather, cocoa, non-conventional energy"
 
-N032 · Now the only real trick in this box. If the word fibre stands behind the colour, it is a different thing. Golden fibre is jute, and silver fibre is cotton.
+N032 · Now the only real trick in this box. If the word fibre comes after the colour, it is a different crop altogether. Golden fibre is jute, and silver fibre is cotton.
 
 > 1 C: "GOLDEN FIBRE = JUTE · SILVER FIBRE = COTTON"
 
@@ -192,7 +192,7 @@ N043 · Like the sun at six in the morning. It is not high yet, but everybody ca
 
 > 1 C: "Not high yet, but rising"
 
-N044 · If there is a sunrise, there must also be a sunset. The petrol workshop next door has the same tools as thirty years ago. Every month a customer less. That is a sunset sector.
+N044 · If there is a sunrise, there must also be a sunset. The petrol workshop next door still uses the same tools as thirty years ago, and loses customers every month. That is a sunset sector.
 
 > 1 C: "SUNSET SECTOR: old technology · falling demand · fewer jobs"
 
@@ -260,7 +260,7 @@ N059 · Lakhan used to work in a large factory. He had a letter with his working
 
 > 1 C: "ORGANISED (formal): registered · fixed terms · regular wages · provident fund, insurance, gratuity, paid leave"
 
-N060 · Sonu has nothing of that. If he is ill, he earns nothing. No paper says that he works here at all. That is the unorganised sector, the informal one.
+N060 · Sonu has none of those benefits. If he falls ill, he earns nothing, and no paper even shows that he works here. That is the unorganised sector, or the informal sector.
 
 > 1 C: "UNORGANISED (informal): not registered · no job security · no fixed hours · little social security"
 
@@ -284,7 +284,7 @@ N065 · He enters his own details, nobody has to sign for him, and he gets a num
 
 > 1 C: "Self-declaration → UNIVERSAL ACCOUNT NUMBER · over 31.48 crore registered (26 January 2026)"
 
-N066 · Through the same portal he now reaches fourteen central schemes, for example insurance, and the ration card that works in every state.
+N066 · Through the same portal he can now access fourteen central schemes, such as insurance and a ration card that works in every state.
 
 > 1 C: "One-stop solution: 14 central schemes"
 
@@ -378,7 +378,7 @@ N087 · Kurien to the white one, milk. Tutej to the golden one, fruit and honey.
 
 ## From memory
 
-N088 · The tractor is home again. Now drive the road once more with closed eyes. Halke's phone made a small noise. How much money was it, and after how many months will it make that noise again?
+N088 · The tractor is home again. Now retrace the road once more from memory. Halke's phone made a small noise. How much money was it, and after how many months will it make that noise again?
 
 > 1 M: ONE ROAD, OLD AND NEW → SEASONS: kharif (rice, cotton) · rabi (wheat, mustard) · zaid (melon) → PM-KISAN: 3 × 2,000 = 6,000 → COLOURS: green, white, blue, yellow, silver, golden, pink, grey, brown, evergreen · "fibre": jute, cotton → SUNRISE and sunset · hydrogen 5 million tonnes by 2030 → WORK: organised and unorganised · e-Shram · H: 8 s
 
