@@ -16,7 +16,7 @@ In ninety-one the banks were ill. Of a hundred rupees, more than half was locked
 Whom they lent to, and at what rate, others decided. And nobody wrote in the books how many loans were already dead. || Rates and customers fixed from outside · bad loans HIDDEN
 ## The first visit, ninety-one
 His committee was called the Committee on the Financial System. || 1991: COMMITTEE ON THE FINANCIAL SYSTEM = NARASIMHAM I
-Now, his prescriptions. First, give the banks their money back. The liquidity ratio should fall to twenty-five per cent, and the cash ratio to between three and five. || SLR → 25% · CRR → 3 to 5%
+Now, his prescriptions. First, give the banks their money back. The statutory liquidity ratio, SLR, should fall to twenty-five per cent. And the cash reserve ratio, CRR, to between three and five per cent. || SLR → 25% · CRR → 3 to 5%
 Second, let the banks fix their own interest rates. || FREE INTEREST RATES
 Third, less lending by order. The share for the priority sectors should fall to ten per cent. This one the government did not accept. || PRIORITY SECTOR → 10%: NOT ACCEPTED
 Fourth, honest books. Say which loans are bad, and keep money aside for them. || HONEST BOOKS: income recognition, asset classification, provisions
@@ -54,7 +54,7 @@ Thirty-three per cent. || 33%
 Here is where marks are lost. The two visits are mixed in the options. So let us put them side by side. || 1991 ↔ 1998
 Eight per cent belongs to the first. Nine and ten belong to the second. || 8% ↔ 9% and 10%
 A fund for bad loans, first. Companies for bad loans, second. || Reconstruction FUND ↔ Reconstruction COMPANIES
-The tribunals come from the first visit. || TRIBUNALS ← 1991
+Debt recovery tribunals come from the first visit, not the second. || TRIBUNALS ← 1991
 Four tiers and private banks, first. Merging the strong, narrow banking and thirty-three per cent, second. || 4 TIERS, private banks ↔ STRONG mergers, NARROW BANKING, 33%
 And neither of them wanted more orders from above. If an option says more directed lending or more government control, it is false. || TRAP: "more directed lending", "more government control" are WRONG
 Thirty-three per cent for the government. First or second visit? || 33%: 1991 or 1998? || 6

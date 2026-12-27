@@ -90,7 +90,7 @@ N019 · So the gain is spread among everybody, and nobody sees it. But the loss 
 
 > 1 C: "Many gain a little. A few lose a lot"
 
-N020 · They speak of lost jobs, and of rich people who get richer. They are afraid that a whole country stops because one factory far away is closed. And they are afraid for their language and their culture.
+N020 · They speak of lost jobs, and of rich people who get richer. They worry that supply chains could break down across the whole country if a single key factory abroad shuts down. And they are afraid for their language and their culture.
 
 > 1 C: "Against it: lost JOBS · INEQUALITY · supply shocks from abroad · CULTURE"
 
@@ -132,7 +132,7 @@ N029 · Privatisation. Fairness says nothing about who owns the factory.
 
 > 1 C: "PRIVATISATION is not part of it"
 
-N030 · In world trade, there is also a rule in this spirit. A poor country gets more time to open its market, and its goods may enter rich countries at a lower duty.
+N030 · In the same spirit, world trade rules give poorer countries extra time to open their markets and lower duties on their exports to rich countries.
 
 > 1 C: "WTO: SPECIAL AND DIFFERENTIAL TREATMENT for developing countries · lower duties under the GSP"
 
@@ -150,7 +150,7 @@ N033 · Firms look for a second place, so that they do not depend only on China.
 
 > 1 C: "CHINA PLUS ONE · FRIEND-SHORING · RESHORING (back home)"
 
-N034 · And governments build walls to protect their own factories. That is protectionism. RBI also says that it is gaining ground.
+N034 · When governments raise walls to shield their own factories, that is protectionism, and even the RBI has noted that it is on the rise.
 
 > 1 C: "PROTECTIONISM: shielding home industry from foreign competition"
 
@@ -204,7 +204,7 @@ N046 · Now the last room, with the large book. Its name is the balance of payme
 
 > 1 C: "BALANCE OF PAYMENTS (BoP): all transactions between RESIDENTS and NON-RESIDENTS"
 
-N047 · The book has two parts. In the first is what is over when it is done. Soya sold, a hotel bill paid, a son in Dubai who sends money home. That is the current account.
+N047 · The book has two parts. The first part is the current account, which records transactions that are finished once paid, like soya sold abroad, a hotel bill paid, or a son in Dubai sending money home.
 
 > 1 C: "CURRENT ACCOUNT: goods, services, incomes, money sent home"
 
@@ -228,7 +228,7 @@ N052 · And somebody has to say how such a book is written, so that all countrie
 
 > 1 C: "BALANCE OF PAYMENTS MANUAL (BPM6): published by the IMF"
 
-N053 · After the crisis of nineteen ninety-one, India also asked an expert how to bring this account in order. He was called Rangarajan. Not Narasimham, he was the one for the banks.
+N053 · After the nineteen ninety-one crisis, India appointed a committee under Rangarajan to fix the balance of payments, do not confuse him with Narasimham, who handled banking reforms.
 
 > 1 C: "HIGH LEVEL COMMITTEE ON BALANCE OF PAYMENTS (1991-93): Dr C. RANGARAJAN · Narasimham = banking reforms"
 

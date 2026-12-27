@@ -28,7 +28,7 @@ N004 · Today we sit down at this table. First, what they are there for. Then wh
 
 ## What are they there for?
 
-N005 · Monetary policy sounds large. It means only this. How much money there is, and what it costs.
+N005 · Monetary policy sounds like a big term, but it really means only two things: how much money is in the economy, and how much it costs to borrow.
 
 > 1 C: "MONETARY POLICY: how much money, and at what price · done by RBI"
 
@@ -94,7 +94,7 @@ N020 · The other three come from outside. They are people who know the economy,
 
 > 1 C: "3 from outside, appointed by the CENTRAL GOVERNMENT"
 
-N021 · These three stay for four years, and then never again. Why never again? So that nobody votes to please the one who could give him a second term.
+N021 · These three external members serve a single term of four years and cannot be reappointed.
 
 > 1 C: "External members: 4 YEARS, NO re-appointment"
 
@@ -152,7 +152,7 @@ N034 · Because one word from them could move crores in the market.
 
 > 1 C: "Why? Their words move markets"
 
-N035 · Two weeks after the meeting everybody can read who voted for what.
+N035 · Two weeks after the meeting, the Reserve Bank publishes the minutes, so everybody can read who voted for what.
 
 > 1 C: "Minutes: on the 14th day"
 
@@ -186,7 +186,7 @@ N042 · Why did they raise it? They expect that prices will rise by more than fi
 
 > 1 C: "RBI's forecast for 2026-27: inflation 5.3%, growth 7.5%"
 
-N043 · So you see the first rule again. Growth is good, and so they could take care of the prices.
+N043 · So you see the first rule again: because growth is holding up well, they could focus on keeping prices in check.
 
 > 1 C: "Growth good → they act on prices"
 
@@ -254,7 +254,7 @@ N058 · Then, the members from outside can be appointed again. Right or wrong?
 
 > 1 C: ""External members can be re-appointed": right?" · H: 6 s
 
-N059 · Wrong. Four years, and then no more.
+N059 · Wrong. They get one term of four years, and cannot be reappointed.
 
 > 1 C: "WRONG"
 

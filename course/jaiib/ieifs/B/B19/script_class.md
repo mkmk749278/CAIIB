@@ -90,7 +90,7 @@ N019 · Now with the real numbers. Fifty-three point four seven go out. Thirty-f
 
 > 1 C: "53.47 − (35.33 + 1.18)"
 
-N020 · Sixteen point nine six lakh crore are missing. And look, that is the line I have struck out. The fiscal deficit is exactly what must be borrowed.
+N020 · So sixteen point nine six lakh crore is the gap. And look, that is the line I have struck out. The fiscal deficit is exactly what must be borrowed.
 
 > 1 C: "= 16.96 lakh crore = THE BORROWINGS"
 
@@ -184,7 +184,7 @@ N042 · An old key says that it has risen. You have worked it out yourself, so t
 
 > 1 C: "An old answer key says "rose": the sum shows it FELL"
 
-N043 · In one past paper, they even applied this idea to a bank. What can cause a primary deficit for a bank? Setting aside more money as provisions for bad loans, because that is a cost other than interest.
+N043 · One quick exam twist: a past paper even used this primary deficit idea for a bank. There, setting aside more money for bad loans counts as a cost other than interest, so it can push the bank into a primary deficit.
 
 > 1 C: "Asked about a bank: more PROVISIONS for bad loans → primary deficit"
 
@@ -210,7 +210,7 @@ N048 · If the Reserve Bank lends, new money comes into the country. This part h
 
 > 1 C: "MONETISED DEFICIT = increase in net RBI credit to the government"
 
-N049 · What it does not do, it does not go to a private firm and ask for a loan at the door. In the paper this is the wrong one among four.
+N049 · What the government does not do is walk up to a private company and ask for a loan. On an exam MCQ, that is usually the wrong option.
 
 > 1 C: "NOT a method: borrowing directly from the private sector"
 
@@ -278,7 +278,7 @@ N064 · And next year there is more interest to pay, so the deficit grows again.
 
 > 1 C: "More interest → larger deficit"
 
-N065 · Therefore they now look at the whole mountain of debt too. For the Centre it is fifty-five point six per cent of the GDP, and it should go down.
+N065 · Because yearly borrowing piles up, policymakers also track the Centre's total debt, now fifty-five point six per cent of GDP, and aim to bring it down.
 
 > 1 C: "CENTRE'S DEBT: 55.6% of GDP (budget 2026-27), falling"
 
@@ -354,7 +354,7 @@ N082 · Less the interest payments.
 
 > 1 C: "− INTEREST PAYMENTS"
 
-N083 · Fourth. Somebody writes that in growing countries the fiscal deficit is by law always zero. Is that true?
+N083 · Fourth. True or false: in a growing country, the fiscal deficit must always be zero by law?
 
 > 1 C: "4. "In emerging economies fiscal deficit is legally always zero": true?" · H: 6 s
 

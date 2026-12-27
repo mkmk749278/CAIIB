@@ -116,7 +116,7 @@ N025 · For services the reward was counted on what is left in foreign money. A 
 
 > 1 C: "SEIS: 3% or 5% of NET foreign exchange earned"
 
-N026 · And one more good thing came in those years. An exporter must now show only three papers, and an importer three as well.
+N026 · To cut down paperwork during those same years, the rules reduced the required documents to just three for an exporter and three for an importer.
 
 > 1 C: "Compulsory documents: 3 for EXPORT and 3 for IMPORT"
 
@@ -154,7 +154,7 @@ N034 · Zubeda folds the leaflet, and makes a small funnel from it for the turme
 
 > 1 C: "The old leaflet"
 
-N035 · In an option you read, MEIS refunded the taxes that are hidden in the goods. Is it right?
+N035 · Suppose an exam option says that MEIS refunded the hidden taxes inside exported goods. Would you mark it right?
 
 > 1 C: ""MEIS refunded hidden taxes": right?" · H: 6 s
 
@@ -188,11 +188,11 @@ N042 · The third is ease of doing business, less paper and less waiting. You ap
 
 > 1 C: "PILLAR 3: EASE OF DOING BUSINESS"
 
-N043 · And the fourth is for emerging areas, for what is new. Selling through the internet. Every district as an exporter of its own special thing.
+N043 · And the fourth pillar covers emerging areas, like selling online through e-commerce, and developing each district as an export hub for its local speciality.
 
 > 1 C: "PILLAR 4: EMERGING AREAS: e-commerce · DISTRICTS AS EXPORT HUBS · SCOMET"
 
-N044 · One more strange word belongs here, SCOMET. It is a list of goods that could also be used for weapons. For these you need special permission.
+N044 · And for sensitive items, remember one special list called SCOMET, goods that can also be used for weapons and therefore need special permission before export.
 
 > 1 C: "SCOMET: list of goods with possible military use, export needs permission"
 
@@ -230,7 +230,7 @@ N052 · Mythili writes on a yellow bag, a friend gives advice, not money. She is
 
 > 1 C: "A friend gives ADVICE, not money"
 
-N053 · And there is something new for exporters. In November twenty twenty-five, the government decided on an Export Promotion Mission, with twenty-five thousand crore rupees for six years.
+N053 · Beyond mentoring, the government also approved a new Export Promotion Mission in November twenty twenty-five, with twenty-five thousand crore rupees spread over six years.
 
 > 1 C: "EXPORT PROMOTION MISSION: approved 12 November 2025 · Rs 25,060 crore · 2025-26 to 2030-31"
 

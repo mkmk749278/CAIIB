@@ -42,7 +42,7 @@ N007 · His committee was called the Committee on the Financial System.
 
 > 1 C: "1991: COMMITTEE ON THE FINANCIAL SYSTEM = NARASIMHAM I"
 
-N008 · Now, his prescriptions. First, give the banks their money back. The liquidity ratio should fall to twenty-five per cent, and the cash ratio to between three and five.
+N008 · Now, his prescriptions. First, give the banks their money back. The statutory liquidity ratio, SLR, should fall to twenty-five per cent. And the cash reserve ratio, CRR, to between three and five per cent.
 
 > 1 C: "SLR → 25% · CRR → 3 to 5%"
 
@@ -190,7 +190,7 @@ N043 · A fund for bad loans, first. Companies for bad loans, second.
 
 > 1 C: "Reconstruction FUND ↔ Reconstruction COMPANIES"
 
-N044 · The tribunals come from the first visit.
+N044 · Debt recovery tribunals come from the first visit, not the second.
 
 > 1 C: "TRIBUNALS ← 1991"
 

@@ -11,7 +11,7 @@ Turn round, all of you, while Deshraj opens the strong room. Vikas is allowed to
 A bank gets a hundred rupees from him. How many may it lend? Seventy-nine. || Of Rs 100: may lend Rs 79
 Three must be in cash with the Reserve Bank, and eighteen in safe things that can be sold quickly. || Rs 3: CRR · Rs 18: SLR
 The three are the cash reserve ratio, CRR. The eighteen are the statutory liquidity ratio, SLR. Statutory means, the law wants it. || CASH RESERVE RATIO (CRR) 3% · STATUTORY LIQUIDITY RATIO (SLR) 18%
-They look like twins, and the exam lives from that. So first each one alone, and then both side by side. || 1. Of what? 2. CRR 3. SLR 4. Side by side
+They look like twins, and the exam loves to test the differences between them. So first each one alone, and then both side by side. || 1. Of what? 2. CRR 3. SLR 4. Side by side
 ## A per cent of what?
 Before we count, one question. Three per cent of what? Not of the bank's profit, and not of its capital. || % of WHAT?
 It is counted on what the bank owes to the public. Savings and current accounts can be taken out at any time. That is demand. || DEMAND: savings, current accounts
@@ -26,7 +26,7 @@ And what does the Reserve Bank pay for it? Nothing. Not one paisa. || INTEREST: 
 Then why do banks keep it? Because the law says so, section forty-two of the Reserve Bank of India Act. || SECTION 42(1), RBI ACT, 1934: scheduled banks
 A few small banks are not on the list of scheduled banks. For them it is section eighteen of the Banking Regulation Act. || NON-SCHEDULED banks: SECTION 18, BANKING REGULATION ACT
 And what is the use of it? If the Reserve Bank asks for more, banks can lend less. So there is less money in the market. It is also a cushion that protects the depositors. || PURPOSE: controls LIQUIDITY and money supply · safety
-In June twenty twenty-five the ratio was four per cent. Then it came down in four small steps, and since the end of November twenty twenty-five it is three. || June 2025: 4% → 3.75 → 3.5 → 3.25 → 3% (29 Nov 2025)
+In June twenty twenty-five the ratio was four per cent. Then it was cut in four steps of a quarter per cent each, so since the end of November twenty twenty-five it stands at three per cent. || June 2025: 4% → 3.75 → 3.5 → 3.25 → 3% (29 Nov 2025)
 How low or how high may it go? There is no limit in the law, neither below nor above. || LIMITS in the law: NO minimum · NO maximum
 Until two thousand six there were limits, three and fifteen per cent. Old books still print them. || OLD, until June 2006: 3% to 15%
 And must the money be there every day? On average over the fortnight, one hundred per cent. On a single day at least ninety per cent of it. || AVERAGE over the fortnight: 100% · EACH DAY: at least 90%
@@ -40,7 +40,7 @@ There is no limit. || NO LIMIT
 ## The eighteen rupees
 Now let us move to the second twin, the statutory liquidity ratio, SLR. Look inside, a few packets of gold can count, though most of it is kept in something else. || SLR: what counts?
 Three things count. Cash, gold, and government bonds that are not pledged to anybody. || CASH · GOLD · unencumbered GOVERNMENT SECURITIES
-Not pledged, the law calls it unencumbered. A bond that is with somebody else as security cannot help us in need. || UNENCUMBERED = not pledged
+In law, a bond that is not pledged anywhere is called unencumbered. If it is already pledged as security, it cannot help us in an emergency. || UNENCUMBERED = not pledged
 The bank keeps this itself. And it earns something, because bonds pay interest. || Kept by the BANK ITSELF · bonds EARN interest
 Why the law wants it is easy to see. If many people come for their money, bonds are sold the same day. And the government always has a buyer for its bonds. || PURPOSE: safety for depositors · buyers for government bonds
 The section is twenty-four, in the Banking Regulation Act. || SECTION 24, BANKING REGULATION ACT, 1949
@@ -56,7 +56,7 @@ Twenty-four, Banking Regulation Act. || SECTION 24, BANKING REGULATION ACT
 Two shelves, one beside the other. Left CRR, right SLR. Let me go down once. || CRR ↔ SLR
 Where is it? Left with the Reserve Bank, right with the bank itself. || WITH THE RBI ↔ WITH THE BANK
 In what form? Left only cash. Right cash, gold or bonds. || CASH only ↔ CASH, GOLD, SECURITIES
-Does it earn? Left no. Right yes. || NO interest ↔ EARNS interest
+Does it earn interest? On the left, CRR earns nothing; on the right, SLR does earn interest. || NO interest ↔ EARNS interest
 Which act? For CRR, the Reserve Bank of India Act for scheduled banks; for SLR, the Banking Regulation Act. || RBI ACT, 42 ↔ BANKING REGULATION ACT, 24
 Statutory limits? For CRR, none; for SLR, an upper limit of forty per cent and no lower limit. || NO limit ↔ MAXIMUM 40%
 And who fixes both of them? The Reserve Bank, not the government. || Both fixed by: the RESERVE BANK
@@ -74,7 +74,7 @@ Now let us test this with real sums. In Akola, Vaishali and Harun at Purna Comme
 How much must they keep as cash reserve? || CRR 3% of 5,000 = ? || 11
 A hundred and fifty crore. || Rs 150 CRORE
 And on one single day at least? || One day: 90% of 150 = ? || 12
-A hundred and thirty-five crore. || Rs 135 CRORE
+Ninety per cent of a hundred and fifty crore, which is a hundred and thirty-five crore. || Rs 135 CRORE
 How much do they need for the statutory liquidity ratio? || SLR 18% of 5,000 = ? || 11
 Nine hundred crore. || Rs 900 CRORE
 They have gold for twenty crore, cash for eighty, and free government bonds for seven hundred and fifty. Is that enough? || 20 + 80 + 750 = ? needed: 900 || 16

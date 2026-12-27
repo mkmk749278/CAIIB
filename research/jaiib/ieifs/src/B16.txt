@@ -29,7 +29,7 @@ GDP at market price twelve hundred crore. Indirect taxes one hundred and fifty, 
 Twelve hundred less one hundred and fifty, plus fifty, is eleven hundred crore. || Rs 1,100 cr
 There is one thing in the middle, and the paper likes it. It is called basic prices. The taxes on making are in it, for example the tax on the factory land. The taxes on the product, like GST, are not. || GVA AT BASIC PRICES = GVA at factor cost + PRODUCTION taxes − production subsidies
 So it is a staircase with three steps. Below is the factor cost. With the taxes on production you come to basic prices. With the taxes on the product you come to the market price. || FACTOR COST → (+ production taxes) → BASIC PRICES → (+ product taxes) → MARKET PRICE
-At each upward step, you also subtract the matching subsidy, production subsidies at the first step, and product subsidies at the second. || each time minus the subsidy of that kind
+And just as before, subsidies move the opposite way to taxes: going up from factor cost to basic prices you subtract production subsidies, and going up to market price you subtract product subsidies. || each time minus the subsidy of that kind
 India shows its sectors at basic prices, and the big headline number at market prices. || India: GVA at BASIC PRICES · GDP at MARKET PRICES
 GVA at basic prices is one thousand, taxes on products one hundred and fifty, and subsidies on products thirty. How large is the GDP? || GVA 1,000 + product taxes 150 − product subsidies 30: GDP? || 14
 Eleven hundred and twenty. || 1,120
@@ -55,14 +55,14 @@ Fifty more come in than go out. So two thousand and fifty. || 2,050 cr
 ## National income
 Now do all three at once. Take the GDP, bring it to our people, take away the wear, and take away the taxes. What is left is the real income of the nation. || GDP → + NFIA → − DEPRECIATION → − NET INDIRECT TAXES
 It has a long name, net national product at factor cost, and a short one, national income. || NATIONAL INCOME = NNP AT FACTOR COST
-If you do not take the taxes away, it is the net national product at market price. In the exam NNP alone is the GNP minus depreciation. || NNP = GNP − DEPRECIATION
+If you do not take the taxes away, it is the net national product at market price. When the exam just says NNP with no label after it, it simply means GNP minus depreciation. || NNP = GNP − DEPRECIATION
 Go slowly with me. GDP at market price two thousand crore. From abroad plus a hundred. Two thousand one hundred. || GDP 2,000 + NFIA 100 = 2,100
 Depreciation two hundred. Nineteen hundred. || − depreciation 200 = 1,900
 Indirect taxes one hundred and fifty, out. Seventeen hundred and fifty. Subsidies fifty, in. Eighteen hundred crore is the national income. || − taxes 150 + subsidies 50 = 1,800 cr
 Now it is your turn, on paper. GDP at market price fifteen thousand. Depreciation twelve hundred. || GDP at MP 15,000 · depreciation 1,200
-From abroad come five hundred, and eight hundred go out. Indirect taxes eighteen hundred, subsidies six hundred. || In 500 · out 800 · indirect taxes 1,800 · subsidies 600
+Five hundred comes in from abroad, and eight hundred goes out. Indirect taxes are eighteen hundred, and subsidies are six hundred. || In 500 · out 800 · indirect taxes 1,800 · subsidies 600
 How large is the national income? || National income? || 45
-Three hundred more go out, so fourteen thousand seven hundred. Less twelve hundred, thirteen thousand five hundred. || 15,000 − 300 = 14,700 · − 1,200 = 13,500
+Three hundred more goes out than comes in, so fifteen thousand minus three hundred gives fourteen thousand seven hundred. Subtract twelve hundred for depreciation, and you get thirteen thousand five hundred. || 15,000 − 300 = 14,700 · − 1,200 = 13,500
 Less eighteen hundred, plus six hundred. Twelve thousand three hundred crore. || − 1,800 + 600 = Rs 12,300 cr
 If the exam question also gives you exports and imports, simply ignore them, because they are already counted in the GDP. || Exports and imports: already INSIDE the GDP
 ## Down to your own purse
@@ -79,7 +79,7 @@ Now let us test all of this with a quick practice round. In Kottayam, every seco
 A nurse from Kottayam works in Kuwait. Is her salary in India's GDP, or in India's GNP? || A nurse in Kuwait, resident of India: in GDP or GNP? || 8
 In the GNP. She is one of ours, but she earns outside. || GNP
 GDP is one thousand billion, taxes are five, subsidies are three, and depreciation is only zero point zero five. What is the net domestic product at factor cost? || GDP 1,000 · depreciation 0.05 · taxes 5 · subsidies 3: NDP at factor cost? || 25
-One thousand less nought point nought five, less five, plus three. Nine hundred and ninety-seven point nine five. || 997.95
+One thousand minus zero point zero five, minus five, plus three. Nine hundred and ninety-seven point nine five. || 997.95
 Vishnu writes, basic prices are the factor cost plus the taxes on products. What is wrong? || "Basic prices = factor cost + PRODUCT taxes": what is wrong? || 9
 It must be the taxes on production. || PRODUCTION taxes
 And which number is called the national income? || National income = ? || 6
@@ -97,7 +97,7 @@ Fifth. Personal income minus personal taxes. What is it called? || 5. Personal i
 Disposable income. || PERSONAL DISPOSABLE INCOME
 ## From memory
 Wipe your fingers, and look at your page. Which three questions stand behind all these letters? || M: THREE QUESTIONS → WEAR? gross − depreciation = net → WHERE? domestic + income from abroad = national → TAX? market price − indirect taxes + subsidies = factor cost → ALL THREE: NATIONAL INCOME = NNP at factor cost → PURSE: − company profit and tax + pensions = personal income · − income tax = disposable || 12
-With wear or without. Inside the country, or its people. With taxes, or without. || GROSS / NET · DOMESTIC / NATIONAL · MARKET PRICE / FACTOR COST
+With taxes or without. With wear or without. Inside the country, or our people. || GROSS / NET · DOMESTIC / NATIONAL · MARKET PRICE / FACTOR COST
 How do you get to basic prices from the factor cost? || Factor cost → basic prices? || 8
 Add the taxes on production, less the subsidies on production. || + PRODUCTION TAXES − PRODUCTION SUBSIDIES
 And what do you get, if you take the depreciation from the GDP? || GDP − depreciation? || 6

@@ -17,7 +17,7 @@ The first four are for the year twenty thirty. Five hundred gigawatt from clean 
 A billion tonnes less carbon than was expected. And forty-five per cent less carbon for each rupee that we earn. || 3. 1 BILLION TONNES less carbon · 4. carbon INTENSITY down 45% (against 2005)
 The fifth takes longer. Net zero in twenty seventy. || 5. NET ZERO by 2070
 What does it mean, less for each rupee? If Bhuri Bai makes twice as many bricks, but burns only a little more coal, then each brick has less smoke. So India may grow, but every rupee must become cleaner. || INTENSITY = carbon per rupee of GDP: growth goes on, each rupee gets cleaner
-In older books you find thirty-three to thirty-five per cent for this, and forty for clean power. That was the first promise, from twenty fifteen. || Old promise (2015): 33 to 35% intensity · 40% non-fossil capacity
+In older books you may still see thirty-three to thirty-five per cent for cutting carbon per rupee, and forty per cent for clean power. Those were our older targets from twenty fifteen. || Old promise (2015): 33 to 35% intensity · 40% non-fossil capacity
 In Glasgow, India also gave the world a word. LiFE, lifestyle for environment. Switch off the light, carry a bag of cloth. Small things, but for a billion people. || LiFE = LIFESTYLE FOR ENVIRONMENT
 Most of the smoke comes from making power, so that is where the change has to begin. And on the road, FAME helps those who buy an electric vehicle. || Net zero begins with the ENERGY sector · FAME: faster adoption and manufacture of ELECTRIC VEHICLES
 Five hundred gigawatt, forty-five per cent, twenty seventy. What belongs to each of the three? || 500 · 45 · 2070: what belongs to each? || 12
@@ -25,9 +25,9 @@ Gigawatt of clean power. Less carbon for each rupee. And the year for net zero. 
 ## Who counts?
 Now the first question from last time. NITI Aayog counts. It gives each State marks for the goals, from zero to a hundred. || SDG INDIA INDEX: by NITI AAYOG · score 0 to 100 for each State
 In twenty eighteen India had fifty-seven. The last time, it was seventy-one. || 57 (2018) → 66 (2020-21) → 71 (2023-24)
-Two offices with long names also come up in the paper. One is in the finance ministry, and it thinks about money for the climate. CCFU. || CCFU = CLIMATE CHANGE FINANCE UNIT, Ministry of Finance
+Two offices with long names also come up in the paper. One is in the finance ministry, and it thinks about money for the climate, the Climate Change Finance Unit, or CCFU. || CCFU = CLIMATE CHANGE FINANCE UNIT, Ministry of Finance
 The other is at RBI. It asks what a flood does to a bank, if all its borrowers live by the river. The Sustainable Finance Group. || SUSTAINABLE FINANCE GROUP (SFG): RBI, Department of Regulation, since May 2021
-And by the way, we help one of these goals ourselves every morning when we open our branch. If a woman has an account and can save, she is less poor. That is goal one. || FINANCIAL INCLUSION → SDG 1, NO POVERTY
+And remember, our own branch work connects to these goals too. Every morning when we help a woman open a savings account, we support goal one, reducing poverty. || FINANCIAL INCLUSION → SDG 1, NO POVERTY
 Who publishes the index for the goals? RBI, the statistics ministry, or NITI Aayog? || RBI, statistics ministry, or NITI Aayog? || 6
 NITI Aayog. || NITI AAYOG
 ## Green money
@@ -55,12 +55,12 @@ Now we count. In the last three years Mr Bakshi made four crore, five crore, and
 Together that is fifteen crore. Divided by three, that gives five crore. And two per cent of five crore is ten lakh rupees. || 4 + 5 + 6 = 15 · 15 ÷ 3 = 5 crore · 2% = Rs 10 LAKH
 So the kitchen has cost him ten lakh. And you see the order. Add, divide by three, times two per cent. || ADD → ÷ 3 → × 2%
 There are two traps in it. If the paper gives you five years, take only the last three. And if there was a loss in one year, it counts with a minus. || Trap 1: only the LAST 3 years · Trap 2: a loss counts as MINUS
-Now you. Profits of six, eight, nine, eleven and ten lakh rupees, in this order. || Profits, 5 years: 6 · 8 · 9 · 11 · 10 lakh
+Now you try one. Suppose from oldest year to latest, the profits are six, eight, nine, eleven, and ten lakh rupees. || Profits, 5 years: 6 · 8 · 9 · 11 · 10 lakh
 How much must be given? || CSR = ? || 20
 Nine and eleven and ten are thirty. By three, ten lakh. Two per cent of it is twenty thousand rupees. || 9 + 11 + 10 = 30 · ÷ 3 = 10 lakh · 2% = Rs 20,000
 And one with a loss. A hundred lakh profit, then a hundred lakh loss, then three hundred lakh profit. || +100 · −100 · +300 lakh
 What do you get? || CSR = ? || 20
-A hundred less a hundred is nothing, and three hundred is left. By three, a hundred. Two per cent, two lakh rupees. || 300 ÷ 3 = 100 lakh · 2% = Rs 2 LAKH
+A hundred minus the loss of a hundred is zero, leaving three hundred lakh. Divided by three gives an average of a hundred lakh, and two per cent of that is two lakh rupees. || 300 ÷ 3 = 100 lakh · 2% = Rs 2 LAKH
 If the average is zero or less, nothing has to be given. || Average zero or negative → nil
 ## What counts, and what does not
 May Mr Bakshi use the ten lakh for whatever he likes? No. There is a list at the end of the law, schedule seven. || SCHEDULE VII: the list of allowed activities

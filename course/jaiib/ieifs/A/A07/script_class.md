@@ -128,7 +128,7 @@ N028 · Forty rupees of every hundred. But of which hundred? A bank's loans chan
 
 > 1 C: "40% of WHAT?"
 
-N029 · So RBI says, take the loans of the bank on the last day of the previous year, the thirty-first of March, and correct them a little. That is the adjusted net bank credit, the ANBC.
+N029 · So RBI says, take the bank's net loans on the thirty-first of March of the previous year and make the required adjustments, that is called adjusted net bank credit, or ANBC.
 
 > 1 C: "ANBC = ADJUSTED NET BANK CREDIT"
 
@@ -136,7 +136,7 @@ N030 · Some banks lend little, but they sign many guarantees. For them there is
 
 > 1 C: "CEOBSE = CREDIT EQUIVALENT OF OFF-BALANCE SHEET EXPOSURE"
 
-N031 · You work out both, and take the higher one. So nobody can make himself small.
+N031 · You work out both numbers and take whichever is higher, so no bank can shrink its target by using guarantees instead of loans.
 
 > 1 C: "ANBC or CEOBSE, WHICHEVER IS HIGHER"
 
@@ -162,7 +162,7 @@ N036 · But a clever bank could give all forty to exporters, and Ratan would sta
 
 > 1 C: "AGRICULTURE: 18%"
 
-N037 · And inside these eighteen, fourteen for farmers who are people and not companies. Non-corporate farmers.
+N037 · Inside that eighteen per cent, fourteen per cent must go to non-corporate farmers, meaning individual farmers, not companies.
 
 > 1 C: "inside it: NON-CORPORATE FARMERS 14%"
 
@@ -254,11 +254,11 @@ N058 · And for the poorest you need people who go to them. Somebody who explain
 
 > 1 C: "Weaker sections: financial literacy · simple KYC · SHGs · business correspondents"
 
-N059 · The savings groups of the women, the self-help groups, have been linked with banks since nineteen ninety-two. NABARD began it.
+N059 · Alongside them, women's self-help groups have been linked with banks since nineteen ninety-two under a programme started by NABARD.
 
 > 1 C: "SHG-BANK LINKAGE: NABARD, 1992"
 
-N060 · What happens if a bank does not reach its target? It has to pay the missing money into a fund for villages, and gets only little interest on it. We will look at that closely in a later class.
+N060 · What happens if a bank does not reach its target? It has to put the shortfall into a rural development fund, where it earns very low interest. We will look at that closely in a later class.
 
 > 1 C: "Shortfall → money into funds such as RIDF, at low interest"
 

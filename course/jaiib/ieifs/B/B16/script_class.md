@@ -94,7 +94,7 @@ N020 · So it is a staircase with three steps. Below is the factor cost. With th
 
 > 1 C: "FACTOR COST → (+ production taxes) → BASIC PRICES → (+ product taxes) → MARKET PRICE"
 
-N021 · At each upward step, you also subtract the matching subsidy, production subsidies at the first step, and product subsidies at the second.
+N021 · And just as before, subsidies move the opposite way to taxes: going up from factor cost to basic prices you subtract production subsidies, and going up to market price you subtract product subsidies.
 
 > 1 C: "each time minus the subsidy of that kind"
 
@@ -192,7 +192,7 @@ N043 · It has a long name, net national product at factor cost, and a short one
 
 > 1 C: "NATIONAL INCOME = NNP AT FACTOR COST"
 
-N044 · If you do not take the taxes away, it is the net national product at market price. In the exam NNP alone is the GNP minus depreciation.
+N044 · If you do not take the taxes away, it is the net national product at market price. When the exam just says NNP with no label after it, it simply means GNP minus depreciation.
 
 > 1 C: "NNP = GNP − DEPRECIATION"
 
@@ -212,7 +212,7 @@ N048 · Now it is your turn, on paper. GDP at market price fifteen thousand. Dep
 
 > 1 C: "GDP at MP 15,000 · depreciation 1,200"
 
-N049 · From abroad come five hundred, and eight hundred go out. Indirect taxes eighteen hundred, subsidies six hundred.
+N049 · Five hundred comes in from abroad, and eight hundred goes out. Indirect taxes are eighteen hundred, and subsidies are six hundred.
 
 > 1 C: "In 500 · out 800 · indirect taxes 1,800 · subsidies 600"
 
@@ -220,7 +220,7 @@ N050 · How large is the national income?
 
 > 1 C: "National income?" · H: 45 s
 
-N051 · Three hundred more go out, so fourteen thousand seven hundred. Less twelve hundred, thirteen thousand five hundred.
+N051 · Three hundred more goes out than comes in, so fifteen thousand minus three hundred gives fourteen thousand seven hundred. Subtract twelve hundred for depreciation, and you get thirteen thousand five hundred.
 
 > 1 C: "15,000 − 300 = 14,700 · − 1,200 = 13,500"
 
@@ -284,7 +284,7 @@ N065 · GDP is one thousand billion, taxes are five, subsidies are three, and de
 
 > 1 C: "GDP 1,000 · depreciation 0.05 · taxes 5 · subsidies 3: NDP at factor cost?" · H: 25 s
 
-N066 · One thousand less nought point nought five, less five, plus three. Nine hundred and ninety-seven point nine five.
+N066 · One thousand minus zero point zero five, minus five, plus three. Nine hundred and ninety-seven point nine five.
 
 > 1 C: "997.95"
 
@@ -352,7 +352,7 @@ N081 · Wipe your fingers, and look at your page. Which three questions stand be
 
 > 1 M: THREE QUESTIONS → WEAR? gross − depreciation = net → WHERE? domestic + income from abroad = national → TAX? market price − indirect taxes + subsidies = factor cost → ALL THREE: NATIONAL INCOME = NNP at factor cost → PURSE: − company profit and tax + pensions = personal income · − income tax = disposable · H: 12 s
 
-N082 · With wear or without. Inside the country, or its people. With taxes, or without.
+N082 · With taxes or without. With wear or without. Inside the country, or our people.
 
 > 1 C: "GROSS / NET · DOMESTIC / NATIONAL · MARKET PRICE / FACTOR COST"
 

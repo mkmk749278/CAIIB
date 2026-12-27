@@ -260,7 +260,7 @@ N060 · The Reserve Bank wants the leaf to swim near the middle step. That is wh
 
 > 1 C: "Goal: call rate near the REPO RATE"
 
-N061 · If prices rise too fast, the committee moves all three steps up. Loans become costlier, and people buy less. Such a policy is called hawkish, like the hawk.
+N061 · If prices rise too fast, the committee moves all three steps up so loans become costlier and people buy less. Such a tough, inflation-fighting stance is called hawkish.
 
 > 1 C: "Prices too high → rates UP: HAWKISH"
 
@@ -268,7 +268,7 @@ N062 · Sometimes it also raises the cash reserve ratio, or sells bonds. These a
 
 > 1 C: "other tools: CASH RESERVE RATIO · OMO sales"
 
-N063 · If business is weak and people lose work, it moves them down. This is dovish, like the dove.
+N063 · If business is weak and people are losing jobs, it moves the steps down to support growth. This softer stance is called dovish.
 
 > 1 C: "Weak business → rates DOWN: DOVISH"
 
@@ -334,7 +334,7 @@ N078 · Take your calculator: she borrows a hundred crore for one night at six p
 
 > 1 C: "Rs 100 crore × 6.25% ÷ 365 = ?" · H: 20 s
 
-N079 · About one lakh seventy-one thousand rupees.
+N079 · Six point two five crore divided by three hundred and sixty-five is about one lakh seventy-one thousand rupees.
 
 > 1 C: "100 crore × 6.25 ÷ 100 ÷ 365 = Rs 1,71,233"
 

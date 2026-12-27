@@ -12,7 +12,7 @@ That was on the fourth of December, twenty twenty-six. And everybody says, the R
 Six people at one table. Each has one vote, and each may say no. || SIX people, one vote each
 Today we sit down at this table. First, what they are there for. Then who they are, and by which rules they vote. And then how their word reaches the money market. || 1. The aim 2. The six 3. The rules 4. The target of each day
 ## What are they there for?
-Monetary policy sounds large. It means only this. How much money there is, and what it costs. || MONETARY POLICY: how much money, and at what price · done by RBI
+Monetary policy sounds like a big term, but it really means only two things: how much money is in the economy, and how much it costs to borrow. || MONETARY POLICY: how much money, and at what price · done by RBI
 The law says what it is for. To keep prices stable, and at the same time not to forget growth. || PRIMARY OBJECTIVE: PRICE STABILITY, while keeping GROWTH in mind · RBI Act, 1934
 The order matters. Prices first. A doctor also brings down the fever first, and then he thinks of the holidays. || First prices, then growth
 Taxes do not belong to it. How much income tax you pay is decided by the government, and that is fiscal policy. || NOT monetary policy: tax rates, government spending
@@ -29,7 +29,7 @@ It is called the Monetary Policy Committee, the MPC. The government set it up by
 Three of the six come from the Reserve Bank. The governor takes the chair, because of his office. || 3 from RBI: 1. GOVERNOR = Chairperson (ex officio)
 Beside him sits the deputy governor who looks after monetary policy. And one more officer, whom the board of the Reserve Bank names. || 2. DEPUTY GOVERNOR in charge of monetary policy · 3. one RBI OFFICER named by the Central Board
 The other three come from outside. They are people who know the economy, and the government picks them. || 3 from outside, appointed by the CENTRAL GOVERNMENT
-These three stay for four years, and then never again. Why never again? So that nobody votes to please the one who could give him a second term. || External members: 4 YEARS, NO re-appointment
+These three external members serve a single term of four years and cannot be reappointed. || External members: 4 YEARS, NO re-appointment
 And the finance minister? He does not sit there. Nor does his secretary. || NOT members: Finance Minister, Finance Secretary
 How many sit at the table, if you leave out the chairperson? || Members without the Chairperson? || 6
 Five. || 5
@@ -44,7 +44,7 @@ Then the governor votes a second time. It is called the casting vote. || TIE →
 And what the majority decides, the Reserve Bank must do. Even if the governor himself was against it. || The decision is BINDING on RBI
 There is one more rule, and I like it. Seven days before they decide, and seven days after, they observe a silent period. No interview, not a word at a wedding. || SILENT PERIOD: 7 days before the decision to 7 days after the announcement
 Because one word from them could move crores in the market. || Why? Their words move markets
-Two weeks after the meeting everybody can read who voted for what. || Minutes: on the 14th day
+Two weeks after the meeting, the Reserve Bank publishes the minutes, so everybody can read who voted for what. || Minutes: on the 14th day
 At a meeting there are five members, and neither the governor nor the deputy governor has come. May they decide? || 5 present, no Governor, no Deputy Governor: may they decide? || 8
 No. One of the two must be there. || NO
 How often must they meet by law? || Meetings by law? || 6
@@ -53,7 +53,7 @@ Four times a year. || AT LEAST 4
 Now to the television again. The repo rate is what a bank pays when it borrows from the Reserve Bank for a short time. It is now six per cent. || REPO RATE: 6.00% since 4 December 2026
 Before that it was five and a half. So they raised it by fifty basis points. A basis point is a hundredth of a per cent. || +50 BASIS POINTS · 100 basis points = 1 percentage point
 Why did they raise it? They expect that prices will rise by more than five per cent this year. That is in the band, but it is near the edge. || RBI's forecast for 2026-27: inflation 5.3%, growth 7.5%
-So you see the first rule again. Growth is good, and so they could take care of the prices. || Growth good → they act on prices
+So you see the first rule again: because growth is holding up well, they could focus on keeping prices in check. || Growth good → they act on prices
 Old notes will show you different rates. For your May exam, whatever rate was valid on the last day of the previous December is what counts. || Exam: rates as on 31 DECEMBER 2026
 From five and a half to six per cent. How many basis points is that? || 5.50% → 6.00%: basis points? || 7
 Fifty. || 50
@@ -71,7 +71,7 @@ Now let us check four quick facts on a banking-hall poster in Sasaram, where Alo
 He has written, the committee has seven members. Does she strike it out? || "7 members": right? || 6
 Yes. There are six. || WRONG: 6
 Then, the members from outside can be appointed again. Right or wrong? || "External members can be re-appointed": right? || 6
-Wrong. Four years, and then no more. || WRONG
+Wrong. They get one term of four years, and cannot be reappointed. || WRONG
 Then, the first committee was set up in twenty eighteen. || "First set up in 2018"
 Is this one right? || Right? || 6
 No, in twenty sixteen. || WRONG: 2016

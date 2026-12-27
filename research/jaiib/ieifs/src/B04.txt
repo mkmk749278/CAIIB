@@ -48,7 +48,7 @@ This is M zero, reserve money. It is called base money too, or high-powered mone
 Now the next circle. It asks, what can people spend at once? The notes in your purse, yes. And the money in your savings or current account that you can take out any day. || M1: what can people spend AT ONCE?
 Those are demand deposits. So M one is the currency with the public, plus demand deposits, plus the other deposits with the Reserve Bank. || M1 = CURRENCY WITH THE PUBLIC + DEMAND DEPOSITS + OTHER DEPOSITS WITH RBI
 It is called narrow money, because it counts only what is quickly at hand. || M1 = NARROW MONEY
-Look closely, one word has changed. In M zero it was currency in circulation. Here it is currency with the public. The notes in our vault are missing now. || M0: currency IN CIRCULATION (with vault cash) · M1: currency WITH THE PUBLIC (without it)
+Look closely, one word has changed. In M zero we used currency in circulation. In M one we use currency with the public, so the notes sitting inside our bank vault are left out. || M0: currency IN CIRCULATION (with vault cash) · M1: currency WITH THE PUBLIC (without it)
 And there is a good reason for that. If you bring me five hundred rupees, your account goes up by five hundred. If we counted the note in my vault as well, we would count it twice. || Why? The deposit is counted already. No double counting.
 Next, the fixed deposits, also called time deposits. They are money too, only slower. Add them, and you have M three. || M3 = M1 + TIME DEPOSITS with banks
 That is broad money, and when the newspaper says that the money supply has grown, this is the number they mean. || M3 = BROAD MONEY: the main measure in India
@@ -72,7 +72,7 @@ We want broad money, M three. First the currency with the public, ten thousand. 
 Then all bank deposits, eighteen thousand. The demand deposits are already in there, so do not add them again. || + 18,000 (demand deposits are inside)
 And the other deposits with the Reserve Bank, five thousand. The post office stays outside. || + 5,000 · post office stays outside
 Ten and eighteen and five is thirty-three. Thirty-three thousand crore. || M3 = Rs 33,000 crore
-Now you, with the same figures. How large is narrow money, M one? || Same figures: M1? || 20
+Now you try narrow money, M one, using the same list: ten thousand crore with the public, ten thousand demand deposits, eighteen thousand all bank deposits, and five thousand other deposits with the Reserve Bank. How large is M one? || Same figures: M1? || 20
 Ten thousand with the public, ten thousand demand deposits, and five thousand other deposits. Twenty-five thousand crore. || M1 = 10,000 + 10,000 + 5,000 = Rs 25,000 crore
 ## Where does it come from?
 You can look at the same money from the other side, too. So far we asked who holds it. Now we ask how it came into the world. || Same money, other side: its SOURCES

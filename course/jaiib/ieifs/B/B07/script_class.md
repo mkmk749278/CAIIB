@@ -118,7 +118,7 @@ N026 · Alongside the new WPI, something new was also introduced: the Producer P
 
 > 1 C: "PRODUCER PRICE INDEX (PPI), new in 2026: output · input · 7 services"
 
-N027 · What the makers pay is measured with taxes and transport, because they really pay that.
+N027 · When measuring what producers pay for inputs, taxes and transport are included, because those are real costs they actually bear.
 
 > 1 C: "INPUT PPI: at PURCHASER'S PRICE"
 
@@ -148,7 +148,7 @@ N033 · The National Statistical Office.
 
 ## No bag at all
 
-N034 · Both bags have a hole. No family buys a bridge, and no trader a tank. So a lot of what the country makes is in no bag.
+N034 · Both bags still miss a lot. No family buys a bridge, and no trader buys a tank, so huge parts of what India produces never enter either bag.
 
 > 1 C: "What no bag shows: bridges, machines, government services"
 
@@ -164,7 +164,7 @@ N037 · Now divide the first by the second, times a hundred. What comes out is o
 
 > 1 C: "GDP DEFLATOR = NOMINAL GDP ÷ REAL GDP × 100"
 
-N038 · Nominal twelve hundred, real one thousand. Twelve hundred by one thousand times a hundred is a hundred and twenty.
+N038 · Suppose nominal GDP is twelve hundred and real GDP is one thousand. Divide twelve hundred by one thousand and multiply by a hundred, and you get one hundred and twenty.
 
 > 1 C: "1,200 ÷ 1,000 × 100 = 120"
 
@@ -218,7 +218,7 @@ N050 · Ten by two hundred, five per cent.
 
 > 1 C: "5%"
 
-N051 · The second kind goes backwards. In December the index was one hundred and eighty-nine. That was nought point one per cent less than in November. What was it in November?
+N051 · The second kind goes backwards. In December the index was one hundred and eighty-nine. That was zero point one per cent less than in November. What was it in November?
 
 > 1 C: "December 189 = 0.1% LESS than November. November?"
 
