@@ -3,11 +3,11 @@
 - Status: draft for the listeners
 - Syllabus: D9.14 to D9.17 (TReDS: meaning, participants, process, eligibility of the operator).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026". RBI (Trade Receivables Discounting System) Directions, 2026, of 23 June 2026.
-- Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya; customer Tahira (sews uniforms). Case: Gundar Commercial Bank, Madurai: Karthik, Meena.
+- Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya; customer Rehana (sews uniforms). Case: Gundar Commercial Bank, Madurai: Karthik, Meena.
 - Greeting / goodbye: fresh for D22.
 ===
 ## Opening
-Who has left the fan on the papers? Tahira's bills are all over the floor. Never mind, I like them there, look how many there are. || JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026
+Who has left the fan on the papers? Rehana's bills are all over the floor. Never mind, I like them there, look how many there are. || JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026
 She sews uniforms for the railway workshop. It is a good customer, and it always pays. But late. || TAHIRA: uniforms · buyer: RAILWAY WORKSHOP, pays LATE
 I asked for a place where many banks bid for one such bill, on a screen. It exists, and she put her first bill there this morning. || Many banks bid for one bill, on a screen
 Before lunch she had five bids. The place is called TReDS, and more than a hundred past questions have been asked about it. || TReDS
@@ -18,7 +18,7 @@ It is an electronic platform. Small firms sell their unpaid bills there, and man
 The Reserve Bank thought of it. Its first guidelines are from December twenty fourteen. || RBI GUIDELINES: 3 DECEMBER 2014
 Now everything is in one set of rules from June twenty twenty-six. || RBI (TReDS) DIRECTIONS, 23 JUNE 2026
 The regulator is the Reserve Bank, and not SEBI, although there is bidding. It gives the licence under the Payment and Settlement Systems Act of two thousand and seven. || REGULATOR: RBI, not SEBI · PAYMENT AND SETTLEMENT SYSTEMS ACT, 2007
-And the most important sentence. It is always without recourse to the seller. If the workshop does not pay, nobody comes to Tahira for the money. || ALWAYS WITHOUT RECOURSE to the small firm
+And the most important sentence. It is always without recourse to the seller. If the workshop does not pay, nobody comes to Rehana for the money. || ALWAYS WITHOUT RECOURSE to the small firm
 And when the buyer has accepted a bill there, he must pay. He cannot say later, the buttons were loose. || Accepted bill: buyer MUST PAY, no deductions
 What does the letter D in TReDS mean? || TReDS: the D? || 6
 Discounting. || DISCOUNTING
@@ -44,15 +44,15 @@ Which two founded R-X-I-L? || RXIL: founded by? || 7
 SIDBI and the National Stock Exchange. || SIDBI and NSE
 ## The way of a bill
 Let us pick up one bill from the floor. Eight lakh rupees, for four hundred uniforms, payable in ninety days. || Invoice: Rs 8 LAKH, 90 days
-Step one. Tahira uploads it. On the platform it gets a new name, factoring unit. || 1. UPLOAD: the bill becomes a FACTORING UNIT
+Step one. Rehana uploads it. On the platform it gets a new name, factoring unit. || 1. UPLOAD: the bill becomes a FACTORING UNIT
 A factoring unit can be an invoice or a bill of exchange. Not only invoices. || FACTORING UNIT: INVOICE or BILL OF EXCHANGE
 Step two. The workshop looks at it and accepts. Yes, we have got the uniforms, and we will pay. || 2. BUYER ACCEPTS
 Step three. The financiers bid. One says nine per cent, one says eight and a half. || 3. FINANCIERS BID: the lowest discount wins
 Why so cheap for a small tailor? Because they look at who has to pay, and that is the railway workshop. || Rate depends on the BUYER's credit, not on the small seller's
-Step four. Tahira chooses the best bid. The next working day the money is in her account. || 4. SELLER CHOOSES → money on T+1
+Step four. Rehana chooses the best bid. The next working day the money is in her account. || 4. SELLER CHOOSES → money on T+1
 For eight lakh at eight per cent and ninety days, the discount is sixteen thousand. || 8,00,000 × 8% ÷ 4 = Rs 16,000 → she gets Rs 7,84,000
 Step five. On the due date the platform takes the eight lakh from the workshop's account and pays the financier. || 5. DUE DATE: buyer's account DEBITED → FINANCIER paid
-Tahira sleeps on that day. She has nothing more to do with it. || The seller is out of it
+Rehana sleeps on that day. She has nothing more to do with it. || The seller is out of it
 Now turn it round. Sometimes the workshop itself uploads the bill, to help its suppliers. This is called reverse factoring. || BUYER uploads: REVERSE FACTORING · SELLER uploads: FACTORING
 What is a bill called after it has been uploaded? || Uploaded bill: called? || 6
 A factoring unit. || FACTORING UNIT
@@ -104,4 +104,4 @@ Upload, accept, bid, choose, and the buyer pays. || UPLOAD → ACCEPT → BID �
 And who can be a seller there? || Seller? || 6
 Only a micro, small or medium enterprise. || MSME
 All this works when you have sold something. But this afternoon two young engineers were here. They have a dryer for grain that runs on the sun, and one single model of it. || A solar grain dryer: one model, no sales, no land
-No sales, no land, no bills. No bank will lend them money. Who would put money into such an idea, and what does he want for it? Tahira, here is the last one, it was under my shoe. || Who puts money into an idea?
+No sales, no land, no bills. No bank will lend them money. Who would put money into such an idea, and what does he want for it? Rehana, here is the last one, it was under my shoe. || Who puts money into an idea?
