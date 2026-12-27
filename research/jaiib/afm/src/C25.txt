@@ -144,7 +144,7 @@ Fifth. Money between banks for one night, without security? || 5. OVERNIGHT, uns
 Call money. || CALL MONEY
 ## From memory
 Close Sankari's drawer again. || M: GROSS = current assets · NET = − current liabilities → CYCLE: stock + process + shelf + debtors − creditors → CASH: transaction, precaution, speculation → TRADE CREDIT 2/10 net 30 = 37% → TANDON I 75% of gap · II gap − 25% of assets → NAYAK 20% → CASH BUDGET: peak
-Tandon's two methods in your own words. The first, and the second. || METHOD I = ? · METHOD II = ? || 14
+Tandon had two methods. How do you work out the first, and how the second? || METHOD I = ? · METHOD II = ? || 14
 Three quarters of the gap. And the gap, minus a quarter of the current assets. || 75% of GAP · GAP − 25% of ASSETS
 And what do you do with the days of the creditors? || CREDITORS' days: + or − ? || 6
 Take them off. || −

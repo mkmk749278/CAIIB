@@ -342,7 +342,7 @@ N078 · Now let us test you in Perambalur, in the maize country. At Marudaiyar B
 
 > 1 C: "Marudaiyar Bank, Perambalur"
 
-N079 · A listed company with a very good rating needs twenty crore for sixty days, without security.
+N079 · A listed company with a very good rating needs twenty crore for sixty days, without security. What fits?
 
 > 1 C: "LISTED, top RATING, 20 crore, 60 days, unsecured: = ?" · H: 8 s
 
@@ -350,7 +350,7 @@ N080 · A commercial paper.
 
 > 1 C: "COMMERCIAL PAPER"
 
-N081 · A maize mill has bills on forty shops. It wants money now, and nobody has time to run after the shops.
+N081 · A maize mill has bills on forty shops. It wants money now, and nobody has time to run after the shops. What fits here?
 
 > 1 C: "BILLS on 40 shops, wants COLLECTION too: = ?" · H: 8 s
 
@@ -358,7 +358,7 @@ N082 · Factoring.
 
 > 1 C: "FACTORING"
 
-N083 · A small bolt maker has a bill on a government company, and several banks are to bid for it.
+N083 · A small bolt maker has a bill on a government company, and several banks are to bid for it. Where does the bill go?
 
 > 1 C: "MSME, bill on a big buyer, banks BID: = ?" · H: 7 s
 
@@ -366,7 +366,7 @@ N084 · TReDS.
 
 > 1 C: "TREDS"
 
-N085 · A machine goes to Kenya, and the buyer pays over four years with promissory notes.
+N085 · A machine goes to Kenya, and the buyer pays over four years with promissory notes. What is this called?
 
 > 1 C: "EXPORT, 4 YEARS, PROMISSORY NOTES: = ?" · H: 7 s
 
@@ -422,7 +422,7 @@ N097 · Six ways, and you walk through them once more.
 
 > 1 M: PUBLIC DEPOSIT: 6 to 36 months → ICD: company to company, unsecured → RIGHTS DEBENTURES: own shareholders → COMMERCIAL PAPER: 5 lakh, 7 days to 1 year, A3, unsecured → FACTORING: 80%, collects · FORFAITING: exports, 100%, no recourse → TREDS: MSMEs
 
-N098 · Four facts about the commercial paper. Amount, time, rating, security.
+N098 · What are the four facts about the commercial paper, amount, time, rating and security?
 
 > 1 C: "CP: AMOUNT · TIME · RATING · SECURITY = ?" · H: 13 s
 

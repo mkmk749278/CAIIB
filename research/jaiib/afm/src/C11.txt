@@ -13,14 +13,14 @@ Today we get into this boat. Then we look at a trick with interest that is taken
 ## The stone and the boat
 A fixed rate stays the same for the whole time of the loan. If interest rates in the country rise, Sankari is safe. If they fall, she gets nothing from it. || FIXED: same rate all the time · safe if rates RISE · no gain if they FALL
 A floating rate moves with something outside. Another name for it is variable rate, and the paper has asked for that name. || FLOATING = VARIABLE rate: moves with a BENCHMARK
-The water on which the boat swims is called the benchmark. For most small borrowers it must be something that everybody can see, an external benchmark. || BENCHMARK · EXTERNAL benchmark
+The water on which the boat floats is called the benchmark. For most small borrowers it must be something that everybody can see, an external benchmark. || BENCHMARK · EXTERNAL benchmark
 For example the repo rate of the Reserve Bank, or the yield of treasury bills for three or six months. || REPO RATE · 3-MONTH, 6-MONTH TREASURY BILL yield · other benchmarks of FBIL
 Who must be linked to it? Floating loans to persons and families, and floating loans to micro, small and medium enterprises. Sankari's pickle workshop is one of them. || for floating RETAIL loans and floating MSME loans
 And how often must the bank look at the water again? At least once in three months. || RESET: at least once in 3 MONTHS
 On top of the benchmark the bank puts its own part, the spread. It is also called the margin. || LENDING RATE = BENCHMARK + SPREAD (margin)
 The repo rate is six per cent now. If the spread for Sankari is four per cent, she pays ten. || REPO 6% + SPREAD 4% = 10%
 In an older question you read the words base rate margin. It means the same thing, what the bank adds to its base rate to get the rate for the customer. || BASE RATE MARGIN: what is ADDED to the base rate
-In the margin is the risk of the customer, and also the length of the loan. || margin covers: CREDIT RISK, TENOR
+The margin includes the customer's credit risk and the length of the loan. || margin covers: CREDIT RISK, TENOR
 The repo rate falls by a quarter per cent. What happens to Sankari's rate at the next reset? || REPO − 0.25%: Sankari's rate at the next RESET? || 8
 It falls by a quarter per cent as well, to nine point seven five. || 10% → 9.75%
 What is another name for a floating rate? || FLOATING rate: other name? || 6
@@ -29,21 +29,21 @@ Variable rate. || VARIABLE RATE
 Before the external benchmark, banks used benchmarks that they counted themselves. Four names come up, and the order is easy. || benchmarks over the years
 First came the B-P-L-R, in two thousand and three. Then the base rate in twenty ten, and then M-C-L-R in twenty sixteen. Since twenty nineteen these floating loans to families and small firms go with the external benchmark. || BPLR 2003 → BASE RATE 2010 → MCLR 2016 → EXTERNAL BENCHMARK 2019
 M-C-L-R stands for marginal cost of funds based lending rate. It is an internal benchmark, made inside the bank. || MCLR = MARGINAL COST of FUNDS based LENDING RATE: INTERNAL
-Four things go into it. What new money costs the bank. What it loses because its cash reserve at the Reserve Bank earns nothing. Its running costs. And something extra for a longer time. || MCLR: 1. MARGINAL COST of funds · 2. NEGATIVE CARRY on CRR · 3. OPERATING COSTS · 4. TENOR PREMIUM
+Four things go into it. What new money costs the bank. What it loses because its cash reserve ratio at the Reserve Bank earns nothing. Its operating costs. And a tenor premium for a longer loan. || MCLR: 1. MARGINAL COST of funds · 2. NEGATIVE CARRY on CRR · 3. OPERATING COSTS · 4. TENOR PREMIUM
 Is M-C-L-R an internal or an external benchmark? || MCLR: INTERNAL or EXTERNAL? || 6
 Internal. || INTERNAL
 How often must a rate with an external benchmark be reset at least? || EXTERNAL benchmark: RESET at least? || 7
 Once in three months. || every 3 MONTHS
 ## When the water rises
 The boat can also rise. If the rate goes up, Sankari has to pay more. Either her instalment gets bigger, or she pays for more months. || rate UP → bigger INSTALMENT or more MONTHS
-But there is a border. The instalment must at least cover the interest of the month. Otherwise the loan would grow, although she pays every month. || INSTALMENT must cover the month's INTEREST
+But there is a border. The instalment must at least cover the interest of the month. Otherwise the loan balance would actually grow, even though she pays every month. || INSTALMENT must cover the month's INTEREST
 Such a growing loan is called negative amortisation. When a bank makes a loan longer, it must see to it that this does not happen. || NEGATIVE AMORTISATION: the loan GROWS while you pay · not allowed to happen
 May she change from the boat to the stone, from floating to fixed? A bank may offer this choice at a reset, if its board has a policy for it. || SWITCH to FIXED at a reset: the bank MAY offer it (board policy)
 In a book from twenty twenty-three you find that it must offer it. This has been changed. Today the word is may. || 2023: "shall offer" → now: "MAY offer"
 A loan has an interest of nine thousand rupees this month, and the instalment is only eight thousand. What do we call that? || INTEREST 9,000 · INSTALMENT 8,000: what is it? || 9
 Negative amortisation. The loan grows by a thousand rupees. || NEGATIVE AMORTISATION: + 1,000
 ## First or last
-Now to the trick. Isakki knows a moneylender near the bus stand. You ask for ten thousand rupees, and he gives you nine thousand. The thousand, he says, is my interest, and I take it now. || asks for Rs 10,000 · gets Rs 9,000
+Now that you know how loan rates move, let us look at a trick with how interest is collected. Isakki knows a moneylender near the bus stand. You ask for ten thousand rupees, and he gives you nine thousand. The thousand, he says, is my interest, and I take it now. || asks for Rs 10,000 · gets Rs 9,000
 After a year you give back ten thousand. Ten per cent, says the man. Is it ten per cent? || 10%?
 Count again. You had only nine thousand in your hand, and you paid one thousand for it. One thousand by nine thousand is eleven point one per cent. || 1,000 ÷ 9,000 = 11.11%
 Interest that is taken off at the beginning is called front-end interest, or discount. || FRONT-END interest (discount): deducted at the START
@@ -67,12 +67,12 @@ Two lakh, and three lakh fifty thousand, and two lakh fifty thousand. Together e
 Four per cent of it is thirty-two thousand. Divided by three hundred and sixty-five, eighty-seven rupees and sixty-seven paise. || 8,00,000 × 4% = 32,000 ÷ 365 = Rs 87.67
 In the old days the bank took the lowest balance between the tenth and the last day of the month. Isakki would have got interest for twenty thousand only. This rule ended in twenty ten. || old rule: LOWEST balance from the 10th to the end ✗ (ended 2010)
 Today it is always the daily product. Up to one lakh rupees a bank must pay the same rate to everybody. Above that it may pay different rates. || SAVINGS: DAILY PRODUCT · up to Rs 1 LAKH: UNIFORM rate · above: may DIFFER
-And it must put the interest into the account every quarter, or more often. Even if the account is frozen. || credited QUARTERLY or more often · also on FROZEN accounts
+And the bank must credit this interest every quarter, or more often, even if the account is frozen. || credited QUARTERLY or more often · also on FROZEN accounts
 Cash credit and overdraft are counted in the same way, only that here the customer pays. || same method: CASH CREDIT, OVERDRAFT
 Now you. An overdraft stands at fifty thousand for twelve days, and at thirty thousand for eighteen days. What is the sum of the products? || 50,000 × 12 days · 30,000 × 18 days: SUM of PRODUCTS? || 20
 Eleven lakh forty thousand. Six lakh and five lakh forty thousand. || 6,00,000 + 5,40,000 = 11,40,000
 And the interest at nine per cent? || at 9%: INTEREST? || 18
-Two hundred and eighty-one rupees. || 11,40,000 × 9% = 1,02,600 ÷ 365 = Rs 281.10
+Two hundred and eighty-one rupees. Eleven lakh forty thousand times nine, divided by a hundred and by three hundred and sixty-five. || 11,40,000 × 9% = 1,02,600 ÷ 365 = Rs 281.10
 ## Tirukoilur, Thenpennai Bank
 Now let us test it on the other side of the hills, in Tirukoilur. At Thenpennai Bank, Poongodi puts four papers on the counter, and Ignatius has to answer without a book. || Thenpennai Bank, Tirukoilur
 A small rice mill has a floating loan. The repo rate is six per cent, the spread three and a half. What does the mill pay? || REPO 6% + SPREAD 3.5%: RATE? || 8

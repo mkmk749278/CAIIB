@@ -120,7 +120,7 @@ N026 · Half of nine is four and a half per cent. Two times seven is fourteen pe
 
 > 1 C: "9% ÷ 2 = 4.5% · 7 × 2 = 14 periods"
 
-N027 · Fourteen times one point zero four five? You can be clever. Do it seven times, and you have one point three six zero nine. Multiply this by itself, and all fourteen are done.
+N027 · Multiply one point zero four five by itself fourteen times? You can be clever. Do it seven times, and you have one point three six zero nine. Multiply this by itself, and all fourteen are done.
 
 > 1 C: "1.045⁷ = 1.36086 → × itself = 1.85194"
 
@@ -140,7 +140,7 @@ N031 · Sixteen periods, at two point one two five per cent.
 
 > 1 C: "16 periods · 8.5 ÷ 4 = 2.125%"
 
-N032 · Now the amount comes easily. Multiply one point zero two one two five by itself four times over in pairs. By itself, then the answer by itself, then again, and once more. That is sixteen.
+N032 · Now the amount comes easily. Square one point zero two one two five four times in a row, that takes the power from two, to four, to eight, and finally to sixteen.
 
 > 1 C: "square 4 times: 2 → 4 → 8 → 16 periods"
 
@@ -178,7 +178,7 @@ N040 · It is only an estimate, and it is made for compound interest.
 
 > 1 C: "an ESTIMATE · only for COMPOUND interest"
 
-N041 · At simple interest nothing speeds up. At ten per cent simple, you need ten full years to double.
+N041 · With simple interest, interest never earns interest, so nothing speeds up. At ten per cent simple, you need ten full years to double.
 
 > 1 C: "SIMPLE interest: 100 ÷ RATE = years to double"
 
@@ -220,7 +220,7 @@ N050 · With our ten thousand, that is a hundred times three point one, three hu
 
 > 1 C: "100 × 3.1 = Rs 310"
 
-N051 · And in general, it is what compound interest gives, minus rate times years, all times the principal.
+N051 · And in general, take one plus r to the power of n minus one, then subtract rate times years, and finally multiply by the principal.
 
 > 1 C: "GENERAL: P × [(1 + r)ⁿ − 1 − n × r]"
 
@@ -278,7 +278,7 @@ N064 · Because compound interest works harder, so you need less money at the st
 
 > 1 C: "COMPOUND grows faster"
 
-N065 · And our town is back as well. It has twenty-four lakh people, and grows by seven per cent. What is the difference between the number in six years and the number four years ago?
+N065 · One more tricky exam sum brings back our town from the last class: it has twenty-four lakh people, and grows by seven per cent. What is the difference between the number in six years and the number four years ago?
 
 > 1 C: "24 LAKH · 7%: 6 years LATER − 4 years AGO"
 
@@ -294,7 +294,7 @@ N068 · One minus the other is about seventeen lakh seventy-one thousand.
 
 > 1 C: "DIFFERENCE = 17,70,804"
 
-N069 · If the paper asks only for the growth between the fifth and the sixth year, take the number of the fifth year, and five or seven per cent of it, whatever the rate is.
+N069 · If the paper asks only for the growth between the fifth and the sixth year, take the fifth year's population and simply calculate the given percentage rate on it.
 
 > 1 C: "YEAR 6 − YEAR 5 = P₅ × r"
 

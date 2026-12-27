@@ -36,7 +36,7 @@ N006 · When is a thing an asset and not simply a cost of the year? If it helps 
 
 > 1 C: "ASSET if: FUTURE BENEFIT is probable + COST can be measured"
 
-N007 · Suppose Marimuthu writes the whole machine as a cost of this year, five lakh. That is wrong. He has broken A-S ten.
+N007 · Suppose Marimuthu writes the whole machine, say, five lakh, as a cost of this single year. That is wrong; he has broken A-S ten.
 
 > 1 C: "Machine written off as an expense → AS 10 VIOLATED"
 
@@ -152,7 +152,7 @@ N034 · Only if you buy a business and pay more than its assets are worth, goodw
 
 > 1 C: "GOODWILL appears only when you BUY a business"
 
-N035 · If two companies join, that is A-S fourteen, amalgamation. The goodwill is then written off step by step, normally within five years.
+N035 · That purchased goodwill comes up in two exam standards: first, when two companies join, which is A-S fourteen, amalgamation, where the goodwill is written off step by step, normally within five years.
 
 > 1 C: "AS 14, AMALGAMATION: goodwill written off, normally within 5 YEARS"
 
@@ -202,11 +202,11 @@ N046 · On the day of the deal you take the rate of that day. Ninety rupees, so 
 
 > 1 C: "DAY OF THE DEAL: rate of that day · 5,000 × 90 = Rs 4,50,000"
 
-N047 · On the thirty-first of March she has not paid yet, and the euro costs ninety-two. Now look at what is still open. Because the debt must be settled in money, it is a monetary item, so it is revalued at the closing rate to four lakh sixty thousand.
+N047 · On the thirty-first of March she has not paid yet, and the euro costs ninety-two. Now look at what is still open. Because the debt must be settled in money, it is a monetary item, so we revalue those five thousand euros at the closing rate of ninety-two, giving four lakh sixty thousand.
 
 > 1 C: "YEAR END: MONEY items at the CLOSING RATE · debt 5,000 × 92 = Rs 4,60,000"
 
-N048 · So the euro has cost her ten thousand rupees more, and this is a loss of the year.
+N048 · So the euro has cost her ten thousand rupees more, and this goes to the profit and loss account as a loss of the year.
 
 > 1 C: "Difference Rs 10,000 → PROFIT AND LOSS account"
 
@@ -244,7 +244,7 @@ N056 · The government gives Sankari a subsidy for food machines. That is A-S tw
 
 > 1 C: "AS 12: GOVERNMENT GRANTS"
 
-N057 · Other names for a government grant are subsidy, cash incentive, and duty drawback, whereas a royalty paid to use someone's brand or patent is not a grant.
+N057 · Other names for a government grant are subsidy, cash incentive, and duty drawback, which is a refund of customs duty, whereas a royalty paid to use someone's brand or patent is not a grant.
 
 > 1 C: "also: SUBSIDY · CASH INCENTIVE · DUTY DRAWBACK · NOT: royalty"
 
@@ -252,7 +252,7 @@ N058 · She may write it only when she is sure of two things. She will fulfil th
 
 > 1 C: "Record when: CONDITIONS will be met + money will be RECEIVED"
 
-N059 · And one related standard number to keep in mind: if Sankari parks spare money by buying shares or bonds, that is covered under A-S thirteen, investments.
+N059 · And while we are on twelve, remember the very next number too: if Sankari parks spare money in shares or bonds, that comes under A-S thirteen, investments.
 
 > 1 C: "AS 13: INVESTMENTS"
 

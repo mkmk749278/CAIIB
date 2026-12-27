@@ -532,7 +532,7 @@ N124 · Close Sankari's drawer again.
 
 > 1 M: GROSS = current assets · NET = − current liabilities → CYCLE: stock + process + shelf + debtors − creditors → CASH: transaction, precaution, speculation → TRADE CREDIT 2/10 net 30 = 37% → TANDON I 75% of gap · II gap − 25% of assets → NAYAK 20% → CASH BUDGET: peak
 
-N125 · Tandon's two methods in your own words. The first, and the second.
+N125 · Tandon had two methods. How do you work out the first, and how the second?
 
 > 1 C: "METHOD I = ? · METHOD II = ?" · H: 14 s
 
