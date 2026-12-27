@@ -17,10 +17,10 @@ And now the four numbers. By June fifteen per cent. By September forty-five. By 
 Careful. These are totals. Forty-five per cent does not mean forty-five more in September. It means that forty-five must be paid by then, June included. || CUMULATIVE: June is INCLUDED in September
 Sankari expects forty thousand rupees of tax. By June fifteen per cent, six thousand. || SANKARI: TAX 40,000 · JUNE: 15% = Rs 6,000
 And how much does she pay in September? || by SEPTEMBER 45%: pays now ? || 14
-Twelve thousand. Forty-five per cent is eighteen thousand, and six are paid already. || 18,000 − 6,000 = Rs 12,000
+Twelve thousand. Forty-five per cent is eighteen thousand, and six thousand is already paid. || 18,000 − 6,000 = Rs 12,000
 Who need not do this? A resident person of sixty or more who has no business and no profession. Aunt Valliammai, with her pension and her deposits. || EXEMPT: RESIDENT, AGE 60+, NO business or profession, section 403(3) (old: 207(2))
 But if the aunt opened a shop, she would have to pay in advance too. || with a BUSINESS: must pay
-Whoever pays too late or too little pays interest. For the first two dates there is a little mercy, twelve and thirty-six per cent are enough to be left alone. || late or short: INTEREST · enough for safety: JUNE 12%, SEPTEMBER 36%
+Whoever pays too late or too little pays interest. For the first two dates there is a small relief: no interest is charged if you have paid at least twelve per cent by June and thirty-six per cent by September. || late or short: INTEREST · enough for safety: JUNE 12%, SEPTEMBER 36%
 Now a case from the paper. A company owes ten lakh in all. By June it pays one lakh, by September two more, by December two more. Has it kept the rule? || COMPANY: TAX 10 LAKH · paid 1 + 2 + 2 LAKH: enough? || 16
 No, on none of the three days. || 1 < 1.5 · 3 < 4.5 · 5 < 7.5 LAKH
 And the rest came on the thirty-first of March. That is too late as well, the last day is the fifteenth. || REST by 31 MARCH: late, due 15 MARCH
@@ -29,10 +29,10 @@ Seventy-five per cent. || 75%
 From which amount on must one pay in advance? || ADVANCE TAX from which amount? || 6
 Ten thousand rupees. || Rs 10,000
 ## Firms
-Now let us look at people who are not human beings. If Sankari and her brother found a partnership, the firm pays itself. || FIRM: pays its OWN tax
+Now let us look at taxpayers who are not individuals. If Sankari and her brother start a partnership, the firm pays tax on its own. || FIRM: pays its OWN tax
 For it there is no staircase and no free first step. Thirty per cent, from the first rupee. || PARTNERSHIP FIRM, LLP: FLAT 30%, no BASIC EXEMPTION
 A limited liability partnership is taxed in the same way. In the options you will see twenty and forty per cent. Leave them. || LLP = treated as a FIRM: 30%
-Above one crore of income a surcharge of twelve per cent is added. And the cess of four per cent always. || + SURCHARGE 12% above Rs 1 CRORE · + CESS 4%
+Above one crore of income, a surcharge of twelve per cent is added on the tax. And the cess of four per cent is always added on top. || + SURCHARGE 12% above Rs 1 CRORE · + CESS 4%
 A firm with an income of ten lakh. How much is the tax, with the cess? || FIRM: INCOME Rs 10 LAKH: TAX + CESS? || 14
 Three lakh twelve thousand. || 3,00,000 × 1.04 = Rs 3,12,000
 And the partners do not pay again for their share of the profit. You remember, it is exempt. || PARTNER'S SHARE of profit: EXEMPT
@@ -42,7 +42,7 @@ Thirty per cent, flat. || 30%
 ## Companies
 The tax on the profit of companies has a name of its own, corporate tax. || CORPORATE TAX = CORPORATION TAX
 An Indian company normally pays thirty per cent. If its turnover was not above four hundred crore in the base year, twenty-five. || DOMESTIC COMPANY: 30% · turnover up to Rs 400 CRORE: 25%
-But it can choose a lower rate, twenty-two per cent. For that it gives up most of its special benefits. || OPTION: 22%, section 200 (old: 115BAA)
+But under section two hundred, called one hundred and fifteen B-A-A in older papers, it can choose a lower rate of twenty-two per cent, giving up most of its special benefits. || OPTION: 22%, section 200 (old: 115BAA)
 In return it is free from the minimum tax that other companies must pay. And once it has chosen, it cannot go back. || no MINIMUM ALTERNATE TAX · choice cannot be REVERSED
 A new company that makes things pays fifteen per cent, if it began in the time that the law allowed. || NEW MANUFACTURING company: 15%, section 201 (old: 115BAB)
 And a foreign company pays thirty-five. It was forty in the old books. || FOREIGN COMPANY: 35% (old: 40%)
@@ -72,10 +72,10 @@ Such a difference is called a timing difference, because it begins in one year a
 But a fine for a broken rule? In the books it is a cost, and the tax office never accepts it. Not this year, and not in ten years. || FINE, PENALTY: NEVER allowed
 That is a permanent difference. For it there is no deferred tax at all. || PERMANENT DIFFERENCE → NO deferred tax
 The same with farm income. It is in the profit, and it is never taxed. || AGRICULTURAL INCOME: permanent too
-The rule stands in accounting standard twenty-two. It looks at the profit and loss account, and speaks of timing differences. || AS 22: PROFIT AND LOSS approach, TIMING differences
+This rule is given in accounting standard twenty-two. It looks at the profit and loss account and calls them timing differences. || AS 22: PROFIT AND LOSS approach, TIMING differences
 The larger companies use Ind A-S twelve. It looks at the balance sheet, and compares the value in the books with the value for the tax. There they are called temporary differences. || Ind AS 12: BALANCE SHEET approach, TEMPORARY differences
 With our machine, nine lakh in the books, and seven lakh fifty thousand for the tax. The difference is again one lakh fifty thousand. || 9,00,000 − 7,50,000 = 1,50,000: same result
-And in the balance sheet such an item always stands among the non-current ones, even if it reverses within a year. || Ind AS 1: always NON-CURRENT
+And in the balance sheet, deferred tax is always shown as non-current, even if it reverses within a year. || Ind AS 1: always NON-CURRENT
 A last trap. What does a deferred tax asset do to the profit of the year? || DTA recognised: PROFIT up or down? || 8
 It raises it, because the tax cost becomes smaller. A deferred tax liability lowers it. || DTA → PROFIT ↑ · DTL → PROFIT ↓
 So the tax of a year has two parts, the current tax and the deferred tax. And for the current one the books set aside an amount, the provision for taxation. || TAX EXPENSE = CURRENT TAX ± DEFERRED TAX · Dr TAX EXPENSE, Cr PROVISION FOR TAXATION

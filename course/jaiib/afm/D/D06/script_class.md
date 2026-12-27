@@ -24,7 +24,7 @@ N003 · Today we choose the right form for her. Then we see what happens if some
 
 ## Seven forms
 
-N004 · The return stands in section two hundred and sixty-three. In all older papers it is one hundred and thirty-nine.
+N004 · The income tax return comes under section two hundred and sixty-three. In all older papers it is section one hundred and thirty-nine.
 
 > 1 C: "RETURN: SECTION 263 (old: 139)"
 
@@ -36,7 +36,7 @@ N006 · Form one is the simplest, and it is called Sahaj, easy. Salary or pensio
 
 > 1 C: "ITR-1, SAHAJ: RESIDENT, SALARY, ONE HOUSE, other sources, up to Rs 50 LAKH"
 
-N007 · Form two is for people without a business for whom form one is not enough. They have, for example, sold shares or land, or own several houses, or earn above fifty lakh.
+N007 · Form two is for individuals and Hindu undivided families without a business for whom form one is not enough. They have, for example, sold shares or land, or own several houses, or earn above fifty lakh.
 
 > 1 C: "ITR-2: INDIVIDUAL, HUF, NO BUSINESS · capital gains, more houses, above 50 lakh"
 
@@ -48,7 +48,7 @@ N009 · Form four is called Sugam. It is for small businesses that do not calcul
 
 > 1 C: "ITR-4, SUGAM: PRESUMPTIVE income"
 
-N010 · Then three that are not for people. Five for firms and LLPs, six for companies, and seven for trusts.
+N010 · Then three forms that are not for individuals. Five for firms and LLPs, six for companies, and seven for trusts.
 
 > 1 C: "ITR-5: FIRMS, LLP · ITR-6: COMPANIES · ITR-7: TRUSTS"
 
@@ -120,7 +120,7 @@ N026 · Yes.
 
 ## Late and wrong
 
-N027 · When must it be there? For salaried people and pensioners by the thirty-first of July. For small businesses without an audit, and for trusts, now a month later, the thirty-first of August.
+N027 · By when must it be filed? For salaried people and pensioners, by the thirty-first of July. For small businesses without an audit, and for trusts, now a month later, the thirty-first of August.
 
 > 1 C: "31 JULY: salary, pension · 31 AUGUST: business without AUDIT, trusts (new)"
 
@@ -198,7 +198,7 @@ N045 · A bank sends that to the Financial Intelligence Unit, within seven days 
 
 > 1 C: "STR: BANK → FIU-IND, within 7 DAYS"
 
-N046 · To whom goes an S-T-R, to the income-tax department or to the Financial Intelligence Unit?
+N046 · Where is an S-T-R sent, to the income-tax department or to the Financial Intelligence Unit?
 
 > 1 C: "STR goes to ?" · H: 7 s
 
@@ -220,7 +220,7 @@ N050 · Second, if her case is still being examined. Then it can wait for up to 
 
 > 1 C: "CASE open: WITHHOLD up to 60 DAYS · REASONS in writing + approval of the PRINCIPAL COMMISSIONER or COMMISSIONER"
 
-N051 · Third, if the PAN does not work any more, for example because it was never linked. Then there is no refund, and no interest for the waiting either.
+N051 · Third, if the PAN is inoperative, for example because it was never linked to Aadhaar. Then there is no refund, and no interest for waiting either.
 
 > 1 C: "PAN INOPERATIVE: no REFUND, no INTEREST"
 
@@ -242,7 +242,7 @@ N055 · He draws up a statement of what is owed. It is form one hundred and fift
 
 > 1 C: "RECOVERY STATEMENT: FORM 153 (old: 57)"
 
-N056 · With it he may take movable things and sell them. He may take land and houses and sell them. And he may appoint somebody who manages the property and collects its income.
+N056 · With it he may sell movable property. He may sell immovable property, like land and houses. And he may appoint a receiver who manages the property and collects its income.
 
 > 1 C: "1. MOVABLE property · 2. IMMOVABLE property · 3. a RECEIVER who manages it"
 

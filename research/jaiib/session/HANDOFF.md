@@ -43,7 +43,7 @@ Read this first, then `research/jaiib/STATUS.md` (long history), `tasks/SCRIPT_R
 NPS gazette, PMEGP, DAY-NRLM, SEBI informant reward, A05 N020a, A13 N038a, 50 partners (Rule 10), Official Languages Rule 5, FCRA, number of rating agencies (details in STATUS.md).
 
 ## State, 27 Dec 2026, 9:30 PM IST (IE & IFS and AFM)
-- **AFM: every class script is written (102 of 102).** IE & IFS: all 104 written. PPB 147 and RBWM 107 are locked. What remains for both papers: two listens by different Geminis (8 or more), past-question coverage with zero open, lock.
+- **AFM: every class script is written (105 of 105).** IE & IFS: all 104 written. PPB 147 and RBWM 107 are locked. What remains for both papers: two listens by different Geminis (8 or more), past-question coverage with zero open, lock.
 - `.cache` is lost with the container. Copies of the helpers are in `research/jaiib/session/tools/`; env `P=AFM` or `P=IEIFS` chooses the paper.
 - One round: `gh_in.sh` and `col.sh` (collect) → `st.sh > .cache/st.out` → `need.py` (who needs a next round) → `fx.sh <PAPER> <class_rN a or b>` (read the fixes) → `ap.py <class_rN>:all` or `:1,3` (use them) → `put.sh <class> x dry` (must PASS) → `snd.sh <PAPER> <how many> <class>:rN` → `lanes.py go <open cover jobs, without JAIIB_>` → PR.
 - Coverage: `mkq.py <classes>` → `cover.py make <PAPER> JAIIB_<PAPER>_COVER_Xnn <classes>` → answers in `.cache/cov_in` → `cr.py <PAPER> <classes>` → `ins.py <dir>` for missing lines → `autolock.py` with `GO=1`. Second rounds are Ynn with `ONLY=<file of question ids>`.

@@ -21,7 +21,7 @@ What do you take away from the profit after tax? || EPS: PROFIT AFTER TAX minus 
 The preference dividend. || PREFERENCE DIVIDEND
 Profit after tax twelve lakh, preference dividend two lakh, five lakh equity shares. What are the earnings per share? || 12,00,000 − 2,00,000 · 5,00,000 shares: EPS? || 10
 Two rupees. || Rs 2
-Now you calculate the aunt yourself. Profit after tax ten lakh. Eighty thousand equity shares, and twenty thousand preference shares that get two rupees each. || PAT 10,00,000 · 80,000 equity shares · 20,000 preference shares × Rs 2
+Now you calculate the preference dividend yourself. Profit after tax ten lakh. Eighty thousand equity shares, and twenty thousand preference shares that get two rupees each. || PAT 10,00,000 · 80,000 equity shares · 20,000 preference shares × Rs 2
 How much is the preference dividend? || 20,000 × 2 = ? || 7
 Forty thousand. || Rs 40,000
 And the earnings per share? || 9,60,000 ÷ 80,000 = ? || 10
@@ -48,7 +48,7 @@ Suppose profit after tax, also called net income, is twenty lakh, and preference
 Eight rupees forty-four. || Rs 8.44
 ## Two companies side by side
 Now a question with two companies, and it looks terrible, but you can do it. Company A sells for thirty lakh and has fifteen lakh before interest and tax. || A: SALES 30 · EBIT 15 lakh
-Company B sells for twenty lakh and has twelve lakh. Which one has the better operating profit ratio? || B: SALES 20 · EBIT 12 lakh: better OPERATING PROFIT RATIO? || 11
+Company B sells for twenty lakh and has twelve lakh before interest and tax. Divide that profit by sales: which one has the better operating profit ratio? || B: SALES 20 · EBIT 12 lakh: better OPERATING PROFIT RATIO? || 11
 B. Sixty per cent against fifty. || B: 60% · A: 50%
 Now per share. A pays forty-five thousand interest, thirty-five per cent tax, and fifty-five thousand to the preference shares. It has two lakh shares. || A: 15,00,000 − 45,000 = 14,55,000 → − 35% = 9,45,750 → − 55,000 = 8,90,750 ÷ 2,00,000
 That gives four rupees forty-five. || A: EPS Rs 4.45
@@ -56,14 +56,14 @@ Working through the same steps, company B comes out at three rupees thirteen per
 A. || A
 You see, one ratio praises B, the other one praises A. Therefore always read which one they ask for. || read WHICH ratio is asked
 ## What the market pays
-In the hall somebody shouts, it earns five rupees, and I have paid eighty. Is that much? || PRICE Rs 80 · EPS Rs 5
+In the hall somebody shouts, it earns five rupees, and I have paid eighty. Is that too much? || PRICE Rs 80 · EPS Rs 5
 Divide. How many times the earnings has he paid? || 80 ÷ 5 = ? || 7
 Sixteen times. The price-earnings ratio. || PRICE-EARNINGS RATIO (P/E) = MARKET PRICE ÷ EPS = 16
 If nothing changes, he waits sixteen years until the share has earned its price. People pay so much only if they believe that it will grow. || a HIGH P/E: hope of GROWTH
 Or the earnings are very low just this year. Then the ratio is high too, and it is no good news. || … or the EPS is very LOW this year
 Price seventy, earnings eight. The ratio? || 70 ÷ 8 = ? || 8
 Eight point seven five. || 8.75 times
-Turned round. The ratio is fifteen, the earnings are twenty rupees. What does the share cost? || P/E 15 · EPS Rs 20: PRICE? || 8
+Now let us work backwards. The ratio is fifteen, and the earnings are twenty rupees. What does the share cost? || P/E 15 · EPS Rs 20: PRICE? || 8
 Three hundred rupees. || 15 × 20 = Rs 300
 Ratio fifteen, earnings twelve? || P/E 15 · EPS Rs 12: PRICE? || 7
 One hundred and eighty. || Rs 180
@@ -111,7 +111,7 @@ Unchanged. || UNCHANGED
 Fifth. The retention ratio is seventy per cent. The payout? || 5. RETENTION 70%: PAYOUT? || 6
 Thirty per cent. || 30%
 ## From memory
-Hold your plate still and say the four. || M: EPS = (PAT − preference dividend) ÷ weighted EQUITY SHARES → P/E = PRICE ÷ EPS → PRICE = P/E × EPS → PAYOUT = DIVIDEND ÷ EPS, + RETENTION = 100 → YIELD = DIVIDEND ÷ MARKET PRICE → BONUS: debt-equity unchanged
+Hold your plate still and think of the four ratios we just learnt. || M: EPS = (PAT − preference dividend) ÷ weighted EQUITY SHARES → P/E = PRICE ÷ EPS → PRICE = P/E × EPS → PAYOUT = DIVIDEND ÷ EPS, + RETENTION = 100 → YIELD = DIVIDEND ÷ MARKET PRICE → BONUS: debt-equity unchanged
 Which two ratios use the market price? || with the MARKET PRICE: which two? || 9
 The price-earnings ratio and the dividend yield. || P/E · DIVIDEND YIELD
 And which two use the earnings per share? || with the EPS: which two? || 9

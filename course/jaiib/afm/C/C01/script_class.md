@@ -174,7 +174,7 @@ N039 · Now, what if Sankari wants a company all by herself without a second mem
 
 > 1 C: "a company with ONE member?" · H: 6 s
 
-N040 · Yes. A one person company. In law it is a private company.
+N040 · Yes, a one person company, which sits on the same private-company board because in law it is a private company.
 
 > 1 C: "6. ONE PERSON COMPANY (OPC) = a PRIVATE company"
 
@@ -238,7 +238,7 @@ N054 · The sole proprietorship, the family business and the partnership firm.
 
 ## When does a business live long?
 
-N055 · Sankari listens, and then she asks something that is on no board. Which of them lives longest?
+N055 · Now that all seven legal forms are clear, Sankari asks one practical finance question that decides survival for any of them: which business actually lasts the longest?
 
 > 1 C: "which business LASTS?"
 
@@ -276,7 +276,7 @@ N063 · The whole loan.
 
 > 1 C: "ALL"
 
-N064 · Sixty friends want to found a partnership for a resort.
+N064 · Sixty friends want to start a partnership firm for a resort.
 
 > 1 C: "60 friends, PARTNERSHIP"
 

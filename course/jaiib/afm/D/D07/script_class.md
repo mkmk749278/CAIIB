@@ -14,7 +14,7 @@ N001 · Aunt Valliammai lays the bill for her new mixer on the counter. Four tho
 
 > 1 C: "MIXER Rs 4,000 + Rs 720"
 
-N002 · Thenmozhi looks at the bill. There stand two lines, C-G-S-T and S-G-S-T, three hundred and sixty rupees each.
+N002 · Thenmozhi looks at the bill. There are two lines on it, C-G-S-T and S-G-S-T, three hundred and sixty rupees each.
 
 > 1 C: "CGST 360 + SGST 360"
 
@@ -40,7 +40,7 @@ N007 · With the mixer it is different. The shop hands the money to the State, b
 
 > 1 C: "INDIRECT TAX: the seller hands it over, the CONSUMER bears it"
 
-N008 · Here belong GST, the old value added tax, and the customs duty at the border.
+N008 · This group includes GST, the old value added tax, and customs duty at the border.
 
 > 1 C: "GST · VAT · CUSTOMS DUTY"
 
@@ -162,11 +162,11 @@ N036 · CGST for the Centre, and SGST for the State.
 
 > 1 C: "CGST: CENTRAL · SGST: STATE"
 
-N037 · If you are in a Union Territory without a parliament of its own, for example in Lakshadweep, the State's half is called UTGST.
+N037 · If you are in a Union Territory without a legislature of its own, for example in Lakshadweep, the State's half is called UTGST.
 
 > 1 C: "UTGST: UNION TERRITORY without a legislature"
 
-N038 · And if the thing crosses the border of a State? Then there is only one line on the bill, the integrated one, IGST. The Centre collects it, and passes the State's share on to the State that uses the thing.
+N038 · And if the thing crosses a State border, or is imported from abroad? Then there is only one line on the bill, the integrated one, IGST. The Centre collects it, and passes the State's share on to the State that uses the thing.
 
 > 1 C: "another STATE, or IMPORT: IGST, INTEGRATED"
 
@@ -226,11 +226,11 @@ N051 · Who decides all this? Not the Centre alone, and not a State alone. There
 
 > 1 C: "GST COUNCIL"
 
-N052 · It stands in the Constitution, in Article two hundred and seventy-nine A. At its head sits the Union Finance Minister.
+N052 · It is set up under Article two hundred and seventy-nine A of the Constitution, and the Union Finance Minister sits at its head.
 
 > 1 C: "ARTICLE 279A · HEAD: UNION FINANCE MINISTER"
 
-N053 · With them a minister of state from Delhi, and one minister from each State.
+N053 · Along with the Union Finance Minister sit the Union Minister of State for Finance, and one minister from each State.
 
 > 1 C: "+ MINISTER of STATE · one from each STATE · 33 members"
 

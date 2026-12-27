@@ -170,7 +170,7 @@ N038 · But it shows only the fever, not the illness.
 
 > 1 C: "shows SYMPTOMS, not CAUSES"
 
-N039 · The Reserve Bank uses them too. If a bank lends to a real estate trust, a REIT, its board must have fixed which debt service coverage it wants to see.
+N039 · In banking practice, the Reserve Bank also links three exam rules to these credit checks: first, if a bank lends to a real estate investment trust, a REIT, its board must fix its own minimum debt service coverage ratio.
 
 > 1 C: "lending to REITs / InvITs: BOARD-APPROVED policy with DSCR benchmark"
 
@@ -228,7 +228,7 @@ N052 · The same accounting policies.
 
 > 1 C: "SAME ACCOUNTING POLICIES"
 
-N053 · And fourth, no ratio tells you that the owner drinks, or that everybody loves the pickles.
+N053 · And fourth, ratios miss qualitative factors, no ratio tells you that the owner drinks, or that everybody loves the pickles.
 
 > 1 C: "no QUALITATIVE facts: management, brand"
 
@@ -278,7 +278,7 @@ N064 · And the owner inside looks at the turnover of stock and the operating ra
 
 > 1 C: "MANAGEMENT → TURNOVER ratios, OPERATING RATIO, return on capital"
 
-N065 · If a bank lends to a housing finance company, it looks at long-term debt to equity, at the past, and at how well that company gets its own loans back.
+N065 · If a bank lends to a housing finance company, it looks at long-term debt to equity, at its past track record, and at how well that company recovers its own loans.
 
 > 1 C: "loan to a HOUSING FINANCE company: LONG-TERM DEBT-EQUITY · track record · RECOVERY"
 
@@ -384,7 +384,7 @@ N089 · Liquidity, solvency, activity, profitability and market value.
 
 > 1 C: "LIQUIDITY · SOLVENCY · ACTIVITY · PROFITABILITY · MARKET"
 
-N090 · And which two limits do ratios have?
+N090 · And name any two limits that ratios have.
 
 > 1 C: "two LIMITS?" · H: 9 s
 

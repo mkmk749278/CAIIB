@@ -32,7 +32,7 @@ N005 · Kabir takes the bill to a bank, which discounts it, and he has the money
 
 > 1 C: "discount → money for 3 months → Kabir gives it back → Marimuthu pays the bill"
 
-N006 · To accommodate someone means to do him a favour. This is an accommodation bill. Drawn and accepted without consideration, that is, without anything given for it, only to raise money for a time.
+N006 · To accommodate someone means to do him a favour. This is an accommodation bill. It is drawn and accepted without consideration, meaning nothing was sold or given for it, purely to raise money for a short time.
 
 > 1 C: "ACCOMMODATION BILL: WITHOUT CONSIDERATION, only to raise short-term money"
 
@@ -150,7 +150,7 @@ N033 · False.
 
 ## Why Zakira says no
 
-N034 · So why does Zakira shake her head? Think what the bank sees. A bill with two good names. It believes that somewhere pickles were sold and will bring money.
+N034 · So why does Zakira shake her head? Think what the bank sees. A bill with two good names. It believes that real cloth or other goods were sold and will bring in money.
 
 > 1 C: "the bank believes in a SALE that never was"
 
@@ -188,7 +188,7 @@ N042 · You remember day books, like the sales book. These two work the same way
 
 > 1 C: "SUBSIDIARY books = books of ORIGINAL ENTRY"
 
-N043 · In the bills receivable book, each customer's account is credited individually right away. Then at the month end, the total goes in one line to the debit of the bills receivable account.
+N043 · In the bills receivable book, each customer's account is credited individually right away because his dues are now covered by a bill, and at the month end the total goes in one line to the debit of the bills receivable account.
 
 > 1 C: "B/R BOOK: each debtor Cr at once · periodic TOTAL → Dr of BILLS RECEIVABLE A/c"
 
@@ -246,7 +246,7 @@ N056 · One thousand two hundred.
 
 > 1 C: "Rs 1,200"
 
-N057 · We take it out of this year's income. Debit interest and discount, credit an account with a confusing name. Rebate on bills discounted.
+N057 · We reduce this year's income by debiting interest and discount, and we credit an account with a confusing name called rebate on bills discounted.
 
 > 1 C: "INTEREST & DISCOUNT Dr 1,200 → To REBATE ON BILLS DISCOUNTED 1,200"
 

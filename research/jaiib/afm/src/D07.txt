@@ -8,14 +8,14 @@
 ===
 ## Opening
 Aunt Valliammai lays the bill for her new mixer on the counter. Four thousand rupees, and seven hundred and twenty on top. I paid my income tax in July, she says. Who wants this now? || MIXER Rs 4,000 + Rs 720
-Thenmozhi looks at the bill. There stand two lines, C-G-S-T and S-G-S-T, three hundred and sixty rupees each. || CGST 360 + SGST 360
+Thenmozhi looks at the bill. There are two lines on it, C-G-S-T and S-G-S-T, three hundred and sixty rupees each. || CGST 360 + SGST 360
 At the end of this class you can read every line of that bill. We begin with the two families of taxes. Then we see how one tax took the place of many. And then its four names, its rates, and the people who decide them. || DIRECT, INDIRECT → GST → 4 NAMES → RATES → COUNCIL
 ## Two families
 You need two words for this. Impact and incidence. The impact is on the one who must hand the tax to the State. The incidence is on the one whose purse becomes lighter in the end. || IMPACT: who must PAY it to the State · INCIDENCE: who BEARS it
 With the income tax it is the same person. The aunt owes it, and the aunt pays it. She cannot pass it on to anybody. That is a direct tax. || DIRECT TAX: impact and incidence on the SAME person
 Income tax and corporate tax belong here. || INCOME TAX · CORPORATE TAX
 With the mixer it is different. The shop hands the money to the State, but the aunt has paid it, within the price. That is an indirect tax. || INDIRECT TAX: the seller hands it over, the CONSUMER bears it
-Here belong GST, the old value added tax, and the customs duty at the border. || GST · VAT · CUSTOMS DUTY
+This group includes GST, the old value added tax, and customs duty at the border. || GST · VAT · CUSTOMS DUTY
 There is a third direct tax that you meet only in the exam, the wealth tax. One per cent on certain wealth above thirty lakh. It was abolished from April twenty sixteen. || WEALTH TAX: DIRECT, 1% above Rs 30 LAKH, ABOLISHED from 1 April 2016
 It brought in too little for so much work. But if you are asked for its kind, it is still direct. || abolished, but its KIND: DIRECT
 GST, customs duty, wealth tax. Which one is direct? || GST · CUSTOMS · WEALTH TAX: which is DIRECT? || 7
@@ -47,8 +47,8 @@ The service tax. || SERVICE TAX
 ## Four names
 Now back to the bill. Buyer and seller are both in Tamil Nadu. Then two of them share the tax, half and half. || same STATE: two HALVES
 CGST for the Centre, and SGST for the State. || CGST: CENTRAL · SGST: STATE
-If you are in a Union Territory without a parliament of its own, for example in Lakshadweep, the State's half is called UTGST. || UTGST: UNION TERRITORY without a legislature
-And if the thing crosses the border of a State? Then there is only one line on the bill, the integrated one, IGST. The Centre collects it, and passes the State's share on to the State that uses the thing. || another STATE, or IMPORT: IGST, INTEGRATED
+If you are in a Union Territory without a legislature of its own, for example in Lakshadweep, the State's half is called UTGST. || UTGST: UNION TERRITORY without a legislature
+And if the thing crosses a State border, or is imported from abroad? Then there is only one line on the bill, the integrated one, IGST. The Centre collects it, and passes the State's share on to the State that uses the thing. || another STATE, or IMPORT: IGST, INTEGRATED
 So the rate stays the same. Eighteen is either nine and nine, or eighteen at once. || 18% = 9% + 9% or 18%
 A phone maker sells phones for five lakh to a customer in another State. Which tax, and how much, at eighteen per cent? || PHONES Rs 5 LAKH, other STATE, 18%: which? how much? || 12
 IGST, ninety thousand rupees. || IGST: 5,00,000 × 18% = Rs 90,000
@@ -64,8 +64,8 @@ Which two rates have disappeared? || GONE: ? || 8
 Twelve and twenty-eight. || 12% · 28%
 ## Who decides, and what stays outside
 Who decides all this? Not the Centre alone, and not a State alone. There is a council for it, the GST Council. || GST COUNCIL
-It stands in the Constitution, in Article two hundred and seventy-nine A. At its head sits the Union Finance Minister. || ARTICLE 279A · HEAD: UNION FINANCE MINISTER
-With them a minister of state from Delhi, and one minister from each State. || + MINISTER of STATE · one from each STATE · 33 members
+It is set up under Article two hundred and seventy-nine A of the Constitution, and the Union Finance Minister sits at its head. || ARTICLE 279A · HEAD: UNION FINANCE MINISTER
+Along with the Union Finance Minister sit the Union Minister of State for Finance, and one minister from each State. || + MINISTER of STATE · one from each STATE · 33 members
 They vote, but the votes do not weigh the same. The Centre has one third. All States together have two thirds. || CENTRE 1/3 · STATES 2/3
 And a decision needs three quarters of the weight. So neither side can push anything through alone. || DECISION: at least 3/4 of the weighted votes
 A few things have stayed outside. Alcohol for drinking is outside for good. || OUTSIDE for good: ALCOHOLIC LIQUOR for drinking

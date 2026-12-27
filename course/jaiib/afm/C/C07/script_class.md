@@ -206,7 +206,7 @@ N047 · One lakh fifty thousand divided by five lakh?
 
 > 1 C: "1,50,000 ÷ 5,00,000 = ?" · H: 8 s
 
-N048 · Thirty per cent.
+N048 · Thirty per cent. That is Sankari's return on equity, or ROE.
 
 > 1 C: "30%"
 
@@ -244,7 +244,7 @@ N056 · First the margin. How much of each rupee stays? Ten per cent.
 
 > 1 C: "1. NET PROFIT MARGIN = PAT ÷ SALES = 10%"
 
-N057 · Second, the speed, called asset turnover: how much does each rupee of assets sell? One point two five.
+N057 · Second, the speed, called asset turnover: how much does each rupee of assets sell? Fifteen lakh divided by twelve lakh, one point two five.
 
 > 1 C: "2. ASSET TURNOVER = SALES ÷ TOTAL ASSETS = 1.25"
 
@@ -302,7 +302,7 @@ N070 · Ninety.
 
 > 1 C: "90%"
 
-N071 · Shop two has a profit after tax of sixty thousand, equity of four lakh. Nazar divides by all assets. What should stand below for the return on equity?
+N071 · Shop two has a profit after tax of sixty thousand and equity of four lakh. Nazar divides by total assets. What should be in the denominator for return on equity?
 
 > 1 C: "ROE: 60,000 ÷ ?" · H: 7 s
 
@@ -312,7 +312,7 @@ N072 · The equity.
 
 ## Five questions, the way the paper asks them
 
-N073 · The coin still lies there, whoever answers all five may keep it. First. What is the denominator of the net profit ratio?
+N073 · Back at Marimuthu's table, the coin still lies there, and whoever answers all five may keep it. First. What is the denominator of the net profit ratio?
 
 > 1 C: "1. NET PROFIT RATIO: the DENOMINATOR?" · H: 6 s
 

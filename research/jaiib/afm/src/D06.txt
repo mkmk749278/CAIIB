@@ -11,13 +11,13 @@ Aunt Valliammai wants her twelve thousand rupees back. And Mr Ganapathy says tha
 A return is a letter to the State with a fixed form. This is what I earned, this is what I may deduct, this I have already paid. || INCOME TAX RETURN, ITR: INCOME − DEDUCTIONS → TAX − already PAID
 Today we choose the right form for her. Then we see what happens if somebody is late or has made a mistake. And at the end, how the State gives money back, and how it fetches it. || FORM → DATE → MISTAKES → REFUND → RECOVERY
 ## Seven forms
-The return stands in section two hundred and sixty-three. In all older papers it is one hundred and thirty-nine. || RETURN: SECTION 263 (old: 139)
+The income tax return comes under section two hundred and sixty-three. In all older papers it is section one hundred and thirty-nine. || RETURN: SECTION 263 (old: 139)
 There are seven forms, and they do not ask whether you are a man or a woman. They ask who you are, and where your income comes from. || which FORM? by TAXPAYER and SOURCE of income, not GENDER
 Form one is the simplest, and it is called Sahaj, easy. Salary or pension, one house, interest, and in all not above fifty lakh. || ITR-1, SAHAJ: RESIDENT, SALARY, ONE HOUSE, other sources, up to Rs 50 LAKH
-Form two is for people without a business for whom form one is not enough. They have, for example, sold shares or land, or own several houses, or earn above fifty lakh. || ITR-2: INDIVIDUAL, HUF, NO BUSINESS · capital gains, more houses, above 50 lakh
+Form two is for individuals and Hindu undivided families without a business for whom form one is not enough. They have, for example, sold shares or land, or own several houses, or earn above fifty lakh. || ITR-2: INDIVIDUAL, HUF, NO BUSINESS · capital gains, more houses, above 50 lakh
 Form three is for those with a business or a profession. || ITR-3: BUSINESS, PROFESSION
 Form four is called Sugam. It is for small businesses that do not calculate their profit exactly, but take a fixed part of the turnover. In the law this is presumptive. || ITR-4, SUGAM: PRESUMPTIVE income
-Then three that are not for people. Five for firms and LLPs, six for companies, and seven for trusts. || ITR-5: FIRMS, LLP · ITR-6: COMPANIES · ITR-7: TRUSTS
+Then three forms that are not for individuals. Five for firms and LLPs, six for companies, and seven for trusts. || ITR-5: FIRMS, LLP · ITR-6: COMPANIES · ITR-7: TRUSTS
 So which form does the aunt need, with her pension, one house and some interest? || PENSION, 1 HOUSE, INTEREST: which FORM? || 9
 Form one. || ITR-1
 Thenmozhi's colleague has a salary and has sold a plot. Which one? || SALARY + PLOT sold: which FORM? || 9
@@ -36,7 +36,7 @@ Yes. || YES
 And the lady of eighty-two with a pension, may she file on paper? || AGE 82, ITR-1: on PAPER? || 7
 Yes. || YES
 ## Late and wrong
-When must it be there? For salaried people and pensioners by the thirty-first of July. For small businesses without an audit, and for trusts, now a month later, the thirty-first of August. || 31 JULY: salary, pension · 31 AUGUST: business without AUDIT, trusts (new)
+By when must it be filed? For salaried people and pensioners, by the thirty-first of July. For small businesses without an audit, and for trusts, now a month later, the thirty-first of August. || 31 JULY: salary, pension · 31 AUGUST: business without AUDIT, trusts (new)
 And if you miss the day? You can still send it, as a belated return. But it costs a fee. || LATE = BELATED RETURN + FEE
 One thousand rupees if the total income is not above five lakh. Five thousand if it is. || FEE: Rs 1,000 up to 5 LAKH · Rs 5,000 above, section 428 (old: 234F)
 In the options there is often ten thousand. That was once so, and it is over. || not 10,000
@@ -56,19 +56,19 @@ Before you write, look at what the State already knows. There is a statement wit
 It used to be form twenty-six A-S, and later the annual information statement, A-I-S. Now it is form one hundred and sixty-eight. || OLD: 26AS, AIS → now FORM 168
 And here a warning about three letters. I-T-R is this return. S-T-R is something quite different, the report about a suspicious transaction. || ITR = income tax RETURN · STR = SUSPICIOUS TRANSACTION REPORT
 A bank sends that to the Financial Intelligence Unit, within seven days after the suspicion is firm. || STR: BANK → FIU-IND, within 7 DAYS
-To whom goes an S-T-R, to the income-tax department or to the Financial Intelligence Unit? || STR goes to ? || 7
+Where is an S-T-R sent, to the income-tax department or to the Financial Intelligence Unit? || STR goes to ? || 7
 To the Financial Intelligence Unit. || FIU-IND
 ## Money that comes back
 The aunt's return is in, and now she waits for her twelve thousand. When may the office keep it? || REFUND: when is it HELD BACK?
 First, if she still owes tax from an earlier year. The office may set the one against the other. But it must tell her in writing before. || OLD TAX due: SET-OFF, only after WRITTEN INTIMATION, section 438 (old: 245)
 Second, if her case is still being examined. Then it can wait for up to sixty days after the examination. For that the officer needs reasons in writing, and the consent of the Commissioner. || CASE open: WITHHOLD up to 60 DAYS · REASONS in writing + approval of the PRINCIPAL COMMISSIONER or COMMISSIONER
-Third, if the PAN does not work any more, for example because it was never linked. Then there is no refund, and no interest for the waiting either. || PAN INOPERATIVE: no REFUND, no INTEREST
+Third, if the PAN is inoperative, for example because it was never linked to Aadhaar. Then there is no refund, and no interest for waiting either. || PAN INOPERATIVE: no REFUND, no INTEREST
 What must the office do before it uses a refund for an old debt? || SET-OFF: what first? || 8
 Tell the taxpayer in writing. || WRITTEN INTIMATION
 ## Money that the State fetches
 And if somebody owes tax and simply does not pay? Then the Tax Recovery Officer comes. || TAX not paid: TAX RECOVERY OFFICER
 He draws up a statement of what is owed. It is form one hundred and fifty-three. || RECOVERY STATEMENT: FORM 153 (old: 57)
-With it he may take movable things and sell them. He may take land and houses and sell them. And he may appoint somebody who manages the property and collects its income. || 1. MOVABLE property · 2. IMMOVABLE property · 3. a RECEIVER who manages it
+With it he may sell movable property. He may sell immovable property, like land and houses. And he may appoint a receiver who manages the property and collects its income. || 1. MOVABLE property · 2. IMMOVABLE property · 3. a RECEIVER who manages it
 In the old law there was a fourth way, prison. That was struck out by the Finance Act of twenty twenty-six. || OLD 4th: ARREST and PRISON: omitted from 1 April 2026
 Careful with old answer keys then. Today it is three ways, not four. || section 413 (old: 222): 3 WAYS
 Selling the car, selling the house, arrest. Which one is no longer possible for old tax? || CAR · HOUSE · ARREST: which is gone? || 8

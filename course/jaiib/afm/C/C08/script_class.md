@@ -64,7 +64,7 @@ N013 · Two rupees.
 
 > 1 C: "Rs 2"
 
-N014 · Now you calculate the aunt yourself. Profit after tax ten lakh. Eighty thousand equity shares, and twenty thousand preference shares that get two rupees each.
+N014 · Now you calculate the preference dividend yourself. Profit after tax ten lakh. Eighty thousand equity shares, and twenty thousand preference shares that get two rupees each.
 
 > 1 C: "PAT 10,00,000 · 80,000 equity shares · 20,000 preference shares × Rs 2"
 
@@ -166,7 +166,7 @@ N037 · Now a question with two companies, and it looks terrible, but you can do
 
 > 1 C: "A: SALES 30 · EBIT 15 lakh"
 
-N038 · Company B sells for twenty lakh and has twelve lakh. Which one has the better operating profit ratio?
+N038 · Company B sells for twenty lakh and has twelve lakh before interest and tax. Divide that profit by sales: which one has the better operating profit ratio?
 
 > 1 C: "B: SALES 20 · EBIT 12 lakh: better OPERATING PROFIT RATIO?" · H: 11 s
 
@@ -196,7 +196,7 @@ N044 · You see, one ratio praises B, the other one praises A. Therefore always 
 
 ## What the market pays
 
-N045 · In the hall somebody shouts, it earns five rupees, and I have paid eighty. Is that much?
+N045 · In the hall somebody shouts, it earns five rupees, and I have paid eighty. Is that too much?
 
 > 1 C: "PRICE Rs 80 · EPS Rs 5"
 
@@ -224,7 +224,7 @@ N051 · Eight point seven five.
 
 > 1 C: "8.75 times"
 
-N052 · Turned round. The ratio is fifteen, the earnings are twenty rupees. What does the share cost?
+N052 · Now let us work backwards. The ratio is fifteen, and the earnings are twenty rupees. What does the share cost?
 
 > 1 C: "P/E 15 · EPS Rs 20: PRICE?" · H: 8 s
 
@@ -406,7 +406,7 @@ N094 · Thirty per cent.
 
 ## From memory
 
-N095 · Hold your plate still and say the four.
+N095 · Hold your plate still and think of the four ratios we just learnt.
 
 > 1 M: EPS = (PAT − preference dividend) ÷ weighted EQUITY SHARES → P/E = PRICE ÷ EPS → PRICE = P/E × EPS → PAYOUT = DIVIDEND ÷ EPS, + RETENTION = 100 → YIELD = DIVIDEND ÷ MARKET PRICE → BONUS: debt-equity unchanged
 
