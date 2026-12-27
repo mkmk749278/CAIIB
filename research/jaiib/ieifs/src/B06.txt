@@ -9,15 +9,15 @@
 ## Opening
 Guddi has written a new number on her slate. Yesterday it said sixty, and today it says seventy. The mangoes are the same, and she looks a little guilty. || JAIIB Indian Economy & Indian Financial System · Module B · May / June 2027
 I asked you what happens at her cart when everybody has more notes in the hand, and the fruit is the same. This is what happens. She has twenty kilos, and forty people want them. So she takes more. || More money, the same fruit → the price rises
-But if only mangoes get dearer, this is no inflation yet. Next month it may be over. We speak of it when nearly everything becomes dearer, and stays on the way up. || INFLATION: a SUSTAINED rise in the GENERAL price level
+But if only mangoes get costlier, that is not inflation yet. Next month it may be over. We call it inflation when nearly everything becomes costlier, and keeps going up. || INFLATION: a SUSTAINED rise in the GENERAL price level
 Today we count it, then we give names to its kinds, and we ask who suffers and who is secretly glad. And then the causes, because the paper loves them. || 1. Counting 2. Kinds 3. Who loses, who gains 4. Causes 5. Cures
 ## Counting it
 Take one bag, always with the same things in it. Rice, oil, soap, the bus ticket. Last year it cost a hundred and fifty rupees, and this year a hundred and sixty-two. || The same bag: last year 150, this year 162
 The difference is twelve. Compare it with the old price, not with the new one. Twelve by a hundred and fifty, times a hundred, is eight per cent. || INFLATION = (new − old) ÷ OLD × 100 = 12 ÷ 150 × 100 = 8%
 Now the bag costs ten rupees more from a price of a hundred and twenty-five. How much per cent is that? || From 125 to 135: inflation? || 14
-Ten by one hundred and twenty-five is nought point nought eight. Eight per cent as well. || 10 ÷ 125 = 8%
+Ten divided by one hundred and twenty-five is zero point zero eight. Eight per cent as well. || 10 ÷ 125 = 8%
 And there is a second sum. Kashibai needs twenty thousand rupees a month today. How much will she need in two years, if prices go up by five per cent each year? || Rs 20,000 today, prices +5% a year: after 2 years?
-Go one year at a time. Twenty thousand times one point nought five is twenty-one thousand. And again times one point nought five, twenty-two thousand and fifty. || 20,000 × 1.05 = 21,000 · × 1.05 = Rs 22,050
+Go one year at a time. Twenty thousand times one point zero five is twenty-one thousand. And again times one point zero five is twenty-two thousand and fifty. || 20,000 × 1.05 = 21,000 · × 1.05 = Rs 22,050
 So for each year you multiply once more. || FV = PV × (1 + r) for each year
 Now you. Somebody spends ten thousand a month, and prices go up by ten per cent a year. What does the same life cost after two years? || Rs 10,000, +10% a year: after 2 years? || 20
 Eleven thousand after one year, and twelve thousand one hundred after two. || Rs 12,100
@@ -57,7 +57,7 @@ For the country the two are not alike. If demand pulls, more is produced, as far
 So which of the two can lead into stagflation? || Which one can end in stagflation? || 7
 Cost-push. Less output and higher prices, at the same time. || COST-PUSH
 And there is a third cause that has grown into the country itself. Too few cold stores, so half of the onions rot. Bad roads. This is called structural. || STRUCTURAL: poor storage, slow transport, fixed prices
-It also belongs here that people get used to it. The worker expects dearer bread, and asks for higher wages. The baker pays higher wages, and makes the bread dearer. They go round and round. || WAGE-PRICE SPIRAL: people expect inflation, and so it comes
+Related to this is what happens when people start expecting inflation. The worker expects costlier bread, and asks for higher wages. The baker pays higher wages, and makes the bread costlier. They go round and round. || WAGE-PRICE SPIRAL: people expect inflation, and so it comes
 Now sort. The government builds roads for a lakh crore, and cuts the income tax. What will that be? || Big road spending + income tax cut: which inflation? || 7
 Demand-pull. More money is in the hands of the people. || DEMAND-PULL
 The monsoon fails, and the harvest is small. Did people suddenly get more money? || Monsoon fails, small harvest: demand-pull? || 7
@@ -65,7 +65,7 @@ No. There is less supply, so it comes from the cost side. || NO: supply shock, C
 ## What can you do against it?
 If too much money is about, you make it scarcer. The Reserve Bank raises its interest rate, loans get dearer, and people buy less. || Against DEMAND-PULL: higher interest rates, less credit
 The government can help by spending less, or by taking more tax. || ... and less government spending
-But against dear diesel, a higher interest rate is a poor medicine. It does not make a single litre more. There it helps to lower the tax on fuel, to import, or to open the stores. || Against COST-PUSH: cut taxes on goods, import, release stocks
+But against costly diesel, a higher interest rate is poor medicine. It does not produce a single extra litre. There it helps to lower the tax on fuel, import more, or release buffer stocks. || Against COST-PUSH: cut taxes on goods, import, release stocks
 And against the rotting onions there are only cold stores and good roads. || Against STRUCTURAL: storage, roads
 The Reserve Bank raises its rate. Which kind of inflation is it fighting, the pulled or the pushed one? || Higher interest rate: mainly against which? || 6
 The pulled one. || DEMAND-PULL
@@ -73,7 +73,7 @@ The pulled one. || DEMAND-PULL
 In Shajapur, Aparna has to speak before the farmers' club on Saturday, about why everything is so dear. Yusuf asks what the farmers will ask. || Kshipra Gramin Bank, Shajapur
 Their basket cost two hundred last year, and now it costs two hundred and twenty-four. How much per cent is that? || 200 → 224: inflation? || 14
 Twenty-four by two hundred is twelve per cent. || 12%
-Without food and fuel it was only four. How do you call this second number? || 4% without food and fuel: which name? || 6
+Without food and fuel it was only four. What do you call this second number? || 4% without food and fuel: which name? || 6
 Core inflation. || CORE
 The potash for the fields has become dearer all over the world. Which cause is that? || Fertiliser dearer worldwide: which cause? || 6
 Cost-push. || COST-PUSH

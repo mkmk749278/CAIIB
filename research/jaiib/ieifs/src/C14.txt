@@ -1,0 +1,117 @@
+# C14 · "A bridge over the Narmada" · CLASS EDITION (c1, with cue sheet)
+
+- Status: draft for the listeners
+- Syllabus: C4.14, C9.2 to C9.4 (infrastructure finance, NIIF, InvITs, infrastructure debt funds, GIFT City, NaBFID).
+- Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · rules as on 31 December 2026".
+- Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customer: Mr Solanki (bridge contractor). Case: Kanhan Commercial Bank, Bhandara: Raghav, Shirin.
+- Greeting / goodbye: fresh for C14.
+===
+## Opening
+You must speak louder today, the pile driver is working behind me. Since Monday they have been hitting iron into the river bed, and there are eleven years to go. || JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · Rules as on 31 December 2026
+The contractor, Mr Solanki, asked Deshraj whether Tawa Bank would lend for the whole bridge. Deshraj looked at the river, then at his tiffin, and said, my customers want their money back before the second pillar stands. || Bridge: 20 years · deposits: a few months
+In the last class I said that there is a fifth house, young and very large, and it was made for bridges. It is called NaBFID. We speak it nab-fid. || NaBFID
+But a bridge has more helpers than one. So first we look at all who pay, and then we go into this house, room by room. || 1. Who pays for roads and power? 2. NaBFID: work, money, owners, board
+## Who pays for a bridge?
+Roads, railways, power, water. All of this together is infrastructure. || INFRASTRUCTURE: roads, rail, power, water
+The largest payer is the government itself. In its budget for the year twenty twenty-six to twenty-seven it wants to spend twelve point two lakh crore on such things. Twelve years earlier it was two. || Public capital spending: Rs 2 lakh crore (2014-15) → Rs 12.2 LAKH CRORE (budget 2026-27)
+Then come the banks, the finance companies, the insurers, the pension funds and the mutual funds. Money also comes from abroad. || Banks · NBFCs · insurance · pension funds · mutual funds · foreign loans · World Bank and others
+If the paper lists them and asks who brings money for infrastructure, the answer is all of them. || "Which channels?" ALL
+Behind all of them stands the family that saves. India saves about twenty-nine rupees out of every hundred it earns, most of it comes from homes, and about half of their financial savings lies in bank deposits. || Domestic savings about 29% of GDP · HOUSEHOLDS save most · about half of their financial savings: bank deposits
+And exactly this makes the banks careful. A deposit can be taken out tomorrow, and the bridge pays back in twenty years. The two sides do not fit, and we call it asset-liability mismatch. || ASSET-LIABILITY MISMATCH (ALM)
+Why should a bank not pay for the whole bridge alone? || Why not the bank alone? || 8
+Its deposits are short, and the bridge needs money for twenty years. || SHORT deposits, LONG asset
+## Three helpers with short names
+The first helper is a fund with the government behind it, for investors from India and abroad. It is the National Investment and Infrastructure Fund, NIIF, since twenty fifteen. || NIIF = NATIONAL INVESTMENT AND INFRASTRUCTURE FUND · 2015 · about USD 4.9 billion
+It looks after nearly five billion dollars, and it takes part in projects as an investor. || NIIF: a FUND, not a bank
+The second helper needs a bridge that already stands and takes toll. The builder wants his money back, to begin the next one. So he sells the finished road to many investors, and the toll goes to them. || Finished road + toll → sold to many investors
+That is an infrastructure investment trust, an InvIT. SEBI made the rules for it in twenty fourteen. || InvIT = INFRASTRUCTURE INVESTMENT TRUST · rules by SEBI, 2014
+Its cousin for offices and malls is called REIT. || REIT: the same for OFFICES and MALLS
+The third helper is a debt fund, IDF, the infrastructure debt fund. When a road is ready, it takes over the bank's loan, so the bank has money again for a new road. || IDF = INFRASTRUCTURE DEBT FUND: refinances READY projects, frees the banks
+It can be a trust under SEBI, or a company under the Reserve Bank. || Trust form: SEBI · company form: RBI
+And for money from abroad there is a whole town, GIFT City in Gandhinagar in Gujarat. It is India's first international financial services centre. || GIFT CITY, GANDHINAGAR, GUJARAT: first INTERNATIONAL FINANCIAL SERVICES CENTRE (IFSC)
+The options offer Ahmedabad and Mumbai too. || NOT Ahmedabad, NOT Mumbai
+And if a project goes wrong while it is still being built? For that the budget of twenty twenty-six announced a fund that carries a part of the lender's risk, the infrastructure risk guarantee fund. || INFRASTRUCTURE RISK GUARANTEE FUND: part of the lender's risk during construction
+A road takes toll for three years already. What does the builder use, to sell it to many investors? || Finished toll road, sold to many investors: by? || 7
+An InvIT. || InvIT
+What does the letter D stand for in IDF? || IDF: the D? || 6
+Debt. Infrastructure debt fund. || INFRASTRUCTURE DEBT FUND
+In which town stands GIFT City? || GIFT City: town? || 6
+In Gandhinagar. || GANDHINAGAR
+## What NaBFID is
+Now to our young house. The full name is National Bank for Financing Infrastructure and Development. || NaBFID = NATIONAL BANK FOR FINANCING INFRASTRUCTURE AND DEVELOPMENT
+It has its own law from twenty twenty-one. The President signed in March, and in April it began. || NaBFID ACT, 2021 · signed 28 March · in force 19 APRIL 2021
+It sits in Mumbai. It is the fifth all India financial institution, and the Reserve Bank regulates it. || Head office: MUMBAI · 5th AIFI · regulated by RBI
+In the government it belongs to the Ministry of Finance, not to the ministry for roads. || Ministry of FINANCE
+Why was it built? Because in India there was nobody who gives enough money for so long a time. || Problem: too little LONG-TERM money for infrastructure
+It has two tasks, and the exam loves to take one away. The financial task is to lend, to invest, and to bring other investors in. || 1. FINANCIAL: lend, invest, attract investors
+The development task is to help a real market to grow, where bonds and loans for bridges are bought and sold. || 2. DEVELOPMENTAL: a deep market for bonds, loans and derivatives
+Someone says, it has only the development task. That is wrong, it has both. || "Only developmental": WRONG
+And it may help a private bridge as well as one of the government. The project may even lie partly outside India. || Government AND private projects · wholly or partly in India
+Can you open a savings account there? No. It takes no deposits from the public. || NO deposits from the public
+Does NaBFID lend only for government projects? || Only government projects? || 6
+No, for private ones too. || NO: private too
+Who regulates it, the Reserve Bank or SEBI? || Regulator: RBI or SEBI? || 6
+The Reserve Bank. || RBI
+## Its money
+Three numbers, and they are mixed up in the options. Think of a tank. || Think of a water tank
+How large may the tank be? One lakh crore. That is the authorised capital, the most that it may ever have in shares. || AUTHORISED CAPITAL: Rs 1,00,000 CRORE
+How much water did the government pour in at the start? Twenty thousand crore, for shares. || GOVERNMENT'S SHARES: Rs 20,000 CRORE
+And one bucket was a present. Five thousand crore, for which the government got no shares. || GRANT: Rs 5,000 CRORE, no shares
+The government helps in one more way. When NaBFID borrows from the World Bank, or from a foreign fund, the government may stand guarantee. || Government GUARANTEE for foreign borrowing
+For this it takes a small fee, at most zero point one per cent. That is one rupee in a thousand. || Guarantee fee: at most 0.1%
+It may also pay back what the house loses when the dollar goes up. || + may reimburse the cost of hedging against currency moves
+What has it done with this money? By December twenty twenty-five it had agreed to loans of about three lakh crore, and had paid out a little more than one. || By December 2025: approved about Rs 3.03 lakh crore · paid out about Rs 1.09 lakh crore
+Twenty thousand crore, five thousand crore, one lakh crore. Which one is the authorised capital? || 20,000 · 5,000 · 1,00,000 crore: authorised capital? || 7
+One lakh crore. || Rs 1 LAKH CRORE
+And what was the five thousand, shares or a grant? || Rs 5,000 crore: shares or grant? || 6
+A grant. || GRANT
+## Who may own it
+At the start the government had every share, a hundred per cent. || At the start: GOVERNMENT 100%
+It may sell some. But it must always keep at least twenty-six per cent. || Always at least 26%
+In a government company it is fifty-one, so your hand goes to fifty-one by itself. Here it is twenty-six. || NOT 51%
+Who can buy the others? Large and patient ones. The World Bank and such, state funds of other countries, pension funds, insurers, banks. || May hold shares: MULTILATERAL INSTITUTIONS · SOVEREIGN WEALTH FUNDS · PENSION FUNDS · INSURERS · BANKS
+And you and I? No. A private person cannot buy its shares. || NOT individuals
+How much must the government keep at least? || Government's lowest share? || 6
+Twenty-six per cent. || 26%
+A pension fund, a foreign state fund, a dentist from Bhopal. Who may not buy shares? || Pension fund · sovereign wealth fund · a dentist: who may NOT hold shares? || 7
+The dentist. || INDIVIDUALS
+## Who sits at the table
+The board is asked surprisingly often, so go round the table once. At the head sits the chairperson. The government chooses that person, after asking the Reserve Bank. || CHAIRPERSON: by the GOVERNMENT, after consulting RBI
+Next to them are two officers of the government. || 2 directors from the GOVERNMENT
+The managing director does the daily work. This one is appointed by the board, and so are up to three deputies. || MANAGING DIRECTOR + up to 3 deputies: by the BOARD
+The shareholders may choose up to three. || Up to 3 elected by SHAREHOLDERS
+And then the independent directors, who have no business with the house. Remember at most three for them. || INDEPENDENT DIRECTORS: up to 3
+Who appoints these independent ones? Many say the government. No, the board does it, after a small committee has suggested the names. || Appointed by the BOARD, on advice of its Nomination and Remuneration Committee
+Do the banking laws hold here? Only those parts that the government has named for it. || Banking Regulation Act, RBI Act: as far as the GOVERNMENT NOTIFIES
+How many independent directors may there be? || Independent directors: at most? || 6
+Three. || 3
+And who appoints them? || Appointed by? || 6
+The board. || The BOARD
+## Bhandara, Kanhan Commercial Bank
+Far from the noise, in Bhandara, a sun power firm has a plan for eighteen years. At Kanhan Commercial Bank Shirin reads it aloud, and Raghav stops her four times. || Kanhan Commercial Bank, Bhandara: solar plant, 18 years
+We have mostly deposits for one year. What do we call the danger, if we lend for eighteen? || Deposits 1 year, loan 18 years: the danger? || 7
+Asset-liability mismatch. || ASSET-LIABILITY MISMATCH
+The firm is private. Can it still go to NaBFID? || Private firm: may NaBFID lend? || 6
+Yes. || YES
+Raghav is pleased, and wants to buy ten shares of NaBFID for his son. Will he get them? || Ten shares for his son? || 6
+No. They are not for private persons. || NO: not for individuals
+And in five years the plant runs, and our loan should go to someone else, so that we can lend again. Which fund takes over such loans? || Plant is ready: who takes over the bank's loan? || 8
+An infrastructure debt fund. || INFRASTRUCTURE DEBT FUND
+## Five questions, the way the paper asks them
+The men have a tea break, so it is quiet, and I ask quickly. First. In which year was NaBFID set up? || 1. NaBFID: year? || 6
+In twenty twenty-one. || 2021
+Second. Which statement is wrong? It has both tasks. It takes public deposits. The Reserve Bank regulates it. || 2. Both tasks · takes public deposits · regulated by RBI: which is WRONG? || 8
+It takes public deposits. || Takes public deposits: WRONG
+Third. A foreign fund lends to it, and the government guarantees. How high may the fee be? || 3. Guarantee fee: at most? || 6
+Zero point one per cent. || 0.1%
+Fourth. Who chooses the chairperson, and whom must they ask first? || 4. Chairperson: chosen by? After asking? || 7
+The government, after asking the Reserve Bank. || GOVERNMENT, after consulting RBI
+Fifth. NIIF or NaBFID, which one is older? || 5. Older: NIIF or NaBFID? || 6
+NIIF, from twenty fifteen. || NIIF, 2015
+## From memory
+They are hitting again, so think while you walk to the bank with me. What are the three amounts of money in the tank, and what is each one? || M: LONG MONEY FOR INFRASTRUCTURE → Government budget, banks, funds → Helpers: NIIF 2015 · InvIT (ready assets) · IDF (takes over loans) · GIFT City → NaBFID 2021, Mumbai, 5th AIFI, RBI → tasks: financial + developmental → money: 1 lakh crore authorised, 20,000 shares, 5,000 grant, fee 0.1% → owners: government 26% at least, no individuals → board: chairperson by government, MD and independents (3) by board || 14
+One lakh crore authorised, twenty thousand crore for shares, five thousand crore as a grant. || 1,00,000 · 20,000 · 5,000 crore
+And the lowest share that the government may have? || Lowest share? || 6
+Twenty-six per cent. || 26%
+Under the bridge fourteen women wash milk cans. They want a loan too. Not for eleven years, only for four buffaloes. They have no land, no gold, and no paper with a stamp. || 14 women, 4 buffaloes, no land, no gold
+What have they got that a bank can trust? Look at them for a moment before you answer. We go down to them next time. || What can the bank trust?

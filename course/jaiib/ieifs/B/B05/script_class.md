@@ -60,7 +60,7 @@ N012 · Each step is smaller than the one before, and in the end it is almost no
 
 > 1 C: "All together?"
 
-N013 · You need not add it up. Divide one by the part that is kept back. Ten per cent is nought point one, and one by nought point one is ten.
+N013 · You need not add it up. Divide one by the part that is kept back. Ten per cent is zero point one, and one divided by zero point one is ten.
 
 > 1 C: "1 ÷ 0.10 = 10"
 
@@ -148,7 +148,7 @@ N033 · And in figures. One by nought point one five is six point six seven. One
 
 > 1 C: "1 ÷ 0.15 = 6.67 · 1 ÷ 0.10 = 10"
 
-N034 · So with a hundred crore of reserves, the most that the banks can make was about six hundred and sixty-seven crore. Now it is a thousand crore.
+N034 · So with a hundred crore of reserves, the most that the banks could create earlier was about six hundred and sixty-seven crore. Now it is a thousand crore.
 
 > 1 C: "Rs 100 cr: 666.67 cr → 1,000 cr"
 
@@ -156,7 +156,7 @@ N035 · Now you. The ratio goes from twelve per cent to eight. How large was the
 
 > 1 C: "12% → 8%: multiplier before? After?" · H: 20 s
 
-N036 · One by nought point one two is eight point three three. One by nought point nought eight is twelve and a half.
+N036 · One divided by zero point one two is eight point three three. One divided by zero point zero eight is twelve and a half.
 
 > 1 C: "8.33 → 12.5"
 
@@ -244,7 +244,7 @@ N056 · One hundred and sixty-five by thirty is five and a half.
 
 > 1 C: "5.5"
 
-N057 · The GDP is two hundred and ninety-seven lakh crore. How large is the velocity?
+N057 · With the same broad money of one hundred and sixty-five lakh crore, GDP is two hundred and ninety-seven lakh crore. How large is the velocity?
 
 > 1 C: "GDP = 297 · M3 = 165: velocity?" · H: 16 s
 
@@ -294,7 +294,7 @@ N068 · It falls.
 
 > 1 C: "FALLS"
 
-N069 · Fourth. How do we call the number of times that a rupee is used in a year?
+N069 · Fourth. What do we call the number of times that a rupee is used in a year?
 
 > 1 C: "4. How often a rupee is used in a year?" · H: 6 s
 

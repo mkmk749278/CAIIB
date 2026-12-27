@@ -68,7 +68,7 @@ N014 · The number comes out every month.
 
 > 1 C: "CPI: MONTHLY"
 
-N015 · Older question papers still say twenty twelve. If both years stand in the options, which one do you take?
+N015 · Older question papers still say twenty twelve. If both years appear in the options, which one do you choose?
 
 > 1 C: "Base year of the CPI today?" · H: 6 s
 
@@ -102,7 +102,7 @@ N022 · And in the wagon there are three heaps. The smallest is fuel and power, 
 
 > 1 C: "FUEL & POWER 14.11% · PRIMARY ARTICLES 22.76%"
 
-N023 · And the largest by far is what the factories make, about sixty-three.
+N023 · And the largest by far is manufactured products, what the factories make, at about sixty-three per cent.
 
 > 1 C: "MANUFACTURED PRODUCTS 63.13%: the highest weight (old: 64.23%)"
 
@@ -202,7 +202,7 @@ N046 · At the end of one year the CPI stood at one hundred and eighteen. A year
 
 > 1 C: "CPI 118 → 124.6"
 
-N047 · The difference is six point six. Divide it by the old number, by one hundred and eighteen. That is nought point nought five five nine, so about five point six per cent.
+N047 · The difference is six point six. Divide it by the old number, one hundred and eighteen. That is zero point zero five five nine, so about five point six per cent.
 
 > 1 C: "6.6 ÷ 118 = 0.0559 → 5.59%"
 
@@ -226,7 +226,7 @@ N052 · Many take a little from one hundred and eighty-nine. But November was th
 
 > 1 C: "189 = 99.9% of November"
 
-N053 · So divide by nought point nine nine nine. One hundred and eighty-nine point one nine.
+N053 · So divide one hundred and eighty-nine by zero point nine nine nine, and you get one hundred and eighty-nine point one nine.
 
 > 1 C: "189 ÷ 0.999 = 189.19"
 
@@ -252,7 +252,7 @@ N058 · And what if it goes wrong? One bad month is not enough. If the average i
 
 > 1 C: "FAILURE: average outside 2% to 6% for THREE quarters in a row"
 
-N059 · Then it must write a letter to the government. Why it happened, what it will do, and by when it will be in order.
+N059 · Then it must write a letter to the government explaining why it happened, what it will do, and by when inflation will be back inside the band.
 
 > 1 C: "RBI's written REPORT to the Central Government: reasons, remedies, time (Section 45ZN)"
 
@@ -286,7 +286,7 @@ N066 · Yes. It is the Office of the Economic Adviser.
 
 > 1 C: "WRONG: OFFICE OF ECONOMIC ADVISER"
 
-N067 · Nominal GDP nine hundred and ninety, real GDP eight hundred and twenty-five. He writes, the deflator is one hundred and twenty. Is it right?
+N067 · Nominal GDP is nine hundred and ninety, and real GDP is eight hundred and twenty-five. He writes that the deflator is one hundred and twenty. Is he right?
 
 > 1 C: "990 ÷ 825 × 100 = 120?" · H: 14 s
 
