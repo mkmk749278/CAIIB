@@ -202,178 +202,182 @@ N046 · This factor, two point four eight seven, is the present value factor of 
 
 > 1 C: "PRESENT VALUE = C × [1 − 1 ÷ (1 + r)ⁿ] ÷ r · FACTOR (PVIFA) < number of payments"
 
-N047 · And if the rate goes up, it gets smaller. Money that comes later is then worth less.
+N047 · For a single sum you use the small factor of one year only. For a row of equal payments, you use this one, which is all the small factors added up.
+
+> 1 C: "SINGLE SUM: PVIF · ROW of payments: PVIFA = the PVIFs added"
+
+N048 · And if the rate goes up, it gets smaller. Money that comes later is then worth less.
 
 > 1 C: "RATE up → FACTOR down"
 
-N048 · Often the paper gives you the factor. Then it is only one multiplication.
+N049 · Often the paper gives you the factor. Then it is only one multiplication.
 
 > 1 C: "factor GIVEN: just multiply"
 
-N049 · Eight thousand rupees every year for five years, at eight per cent, and the factor is three point nine nine two seven. What is it worth today?
+N050 · Eight thousand rupees every year for five years, at eight per cent, and the factor is three point nine nine two seven. What is it worth today?
 
 > 1 C: "Rs 8,000 a year · 5 years · FACTOR 3.9927: TODAY?" · H: 15 s
 
-N050 · Thirty-one thousand nine hundred and forty-two rupees.
+N051 · Thirty-one thousand nine hundred and forty-two rupees.
 
 > 1 C: "8,000 × 3.9927 = Rs 31,941.60"
 
-N051 · And fifty thousand a year, with the factor three point seven nine one?
+N052 · And fifty thousand a year, with the factor three point seven nine one?
 
 > 1 C: "Rs 50,000 a year · FACTOR 3.791?" · H: 12 s
 
-N052 · One lakh eighty-nine thousand five hundred and fifty.
+N053 · One lakh eighty-nine thousand five hundred and fifty.
 
 > 1 C: "50,000 × 3.791 = Rs 1,89,550"
 
 ## One step earlier
 
-N053 · And if Sankari pays on the first day of the year, and not on the last? Then each payment lies there one year longer.
+N054 · And if Sankari pays on the first day of the year, and not on the last? Then each payment lies there one year longer.
 
 > 1 C: "payment at the BEGINNING → one period MORE"
 
-N054 · So you do not learn a new formula. You take the ordinary annuity, and multiply once more by one plus the rate.
+N055 · So you do not learn a new formula. You take the ordinary annuity, and multiply once more by one plus the rate.
 
 > 1 C: "ANNUITY DUE = ORDINARY × (1 + r)"
 
-N055 · Twenty-two thousand five hundred and thirty-one, times one point zero eight, is twenty-four thousand three hundred and thirty-three.
+N056 · Twenty-two thousand five hundred and thirty-one, times one point zero eight, is twenty-four thousand three hundred and thirty-three.
 
 > 1 C: "22,530.56 × 1.08 = Rs 24,333"
 
-N056 · It is the same for the present value. Aunt Valliammai's twenty-four thousand eight hundred and sixty-nine, times one point one, would be about twenty-seven thousand three hundred and fifty-five.
+N057 · It is the same for the present value. Aunt Valliammai's twenty-four thousand eight hundred and sixty-nine, times one point one, would be about twenty-seven thousand three hundred and fifty-five.
 
 > 1 C: "PRESENT VALUE due: 24,868.52 × 1.10 = Rs 27,355.37"
 
-N057 · You can check it. The first ten thousand comes today, whole. The other two payments, coming after one and two years, are together worth seventeen thousand three hundred and fifty-five.
+N058 · You can check it. The first ten thousand comes today, whole. The other two payments, coming after one and two years, are together worth seventeen thousand three hundred and fifty-five.
 
 > 1 C: "check: 10,000 + 9,090.91 + 8,264.46 = Rs 27,355.37"
 
-N058 · So the annuity due is always worth more, in the future and also today.
+N059 · So the annuity due is always worth more, in the future and also today.
 
 > 1 C: "ANNUITY DUE > ORDINARY, both FUTURE and PRESENT value"
 
-N059 · Same instalment, same rate, same time. Which one gives the higher future value, ordinary annuity or annuity due?
+N060 · Same instalment, same rate, same time. Which one gives the higher future value, ordinary annuity or annuity due?
 
 > 1 C: "higher FUTURE VALUE: ORDINARY or DUE?" · H: 7 s
 
-N060 · The annuity due.
+N061 · The annuity due.
 
 > 1 C: "ANNUITY DUE"
 
-N061 · Twenty thousand rupees at the beginning of each year, for five years, at eight per cent. The ordinary value would be one lakh seventeen thousand three hundred and thirty-two. What is it now?
+N062 · Twenty thousand rupees at the beginning of each year, for five years, at eight per cent. The ordinary value would be one lakh seventeen thousand three hundred and thirty-two. What is it now?
 
 > 1 C: "ORDINARY: Rs 1,17,332 · 8%: as ANNUITY DUE?" · H: 18 s
 
-N062 · One lakh twenty-six thousand seven hundred and nineteen rupees.
+N063 · One lakh twenty-six thousand seven hundred and nineteen rupees.
 
 > 1 C: "1,17,332 × 1.08 = Rs 1,26,718.56"
 
 ## Vilathikulam, Vembar Bank
 
-N063 · Now let us test it at Vembar Bank in Vilathikulam. Jesintha has four customers in the morning, and Nazar must first say which kind it is, and then the number.
+N064 · Now let us test it at Vembar Bank in Vilathikulam. Jesintha has four customers in the morning, and Nazar must first say which kind it is, and then the number.
 
 > 1 C: "Vembar Bank, Vilathikulam"
 
-N064 · A weaver will put ten thousand rupees away at the end of each year, for three years, at ten per cent. What does he get?
+N065 · A weaver will put ten thousand rupees away at the end of each year, for three years, at ten per cent. What does he get?
 
 > 1 C: "Rs 10,000 at the END · 3 years · 10%?" · H: 20 s
 
-N065 · Thirty-three thousand one hundred rupees.
+N066 · Thirty-three thousand one hundred rupees.
 
 > 1 C: "ORDINARY: 3.31 × 10,000 = Rs 33,100"
 
-N066 · His wife does the same, but always on the first day of the year. And she?
+N067 · His wife does the same, but always on the first day of the year. And she?
 
 > 1 C: "same, at the BEGINNING?" · H: 15 s
 
-N067 · Thirty-six thousand four hundred and ten. Ten per cent more.
+N068 · Thirty-six thousand four hundred and ten. Ten per cent more.
 
 > 1 C: "DUE: 33,100 × 1.10 = Rs 36,410"
 
-N068 · A school wants a prize of six thousand rupees every year, for ever. The bank gives six per cent. How much must be paid in today?
+N069 · A school wants a prize of six thousand rupees every year, for ever. The bank gives six per cent. How much must be paid in today?
 
 > 1 C: "Rs 6,000 for ever · 6%: TODAY?" · H: 12 s
 
-N069 · One lakh rupees.
+N070 · One lakh rupees.
 
 > 1 C: "PERPETUITY: 6,000 ÷ 0.06 = Rs 1,00,000"
 
-N070 · And a shop needs sixty-six thousand two hundred rupees in three years, at ten per cent, using the same factor of three point three one. How much at the end of each year?
+N071 · And a shop needs sixty-six thousand two hundred rupees in three years, at ten per cent, using the same factor of three point three one. How much at the end of each year?
 
 > 1 C: "TARGET Rs 66,200 · 3 years · 10%: each year?" · H: 18 s
 
-N071 · Twenty thousand rupees. Sixty-six thousand two hundred by three point three one.
+N072 · Twenty thousand rupees. Sixty-six thousand two hundred by three point three one.
 
 > 1 C: "SINKING FUND: 66,200 ÷ 3.31 = Rs 20,000"
 
 ## Five questions, the way the paper asks them
 
-N072 · Nazar gets a cup of tea, and you get five questions, the way the paper asks them. First. A fixed sum, paid regularly over a certain time. What is this called?
+N073 · Nazar gets a cup of tea, and you get five questions, the way the paper asks them. First. A fixed sum, paid regularly over a certain time. What is this called?
 
 > 1 C: "1. FIXED sum, REGULAR, for a time = ?" · H: 6 s
 
-N073 · An annuity.
+N074 · An annuity.
 
 > 1 C: "ANNUITY"
 
-N074 · Second. In an ordinary annuity, when are the payments made?
+N075 · Second. In an ordinary annuity, when are the payments made?
 
 > 1 C: "2. ORDINARY ANNUITY: payments when?" · H: 6 s
 
-N075 · At the end of each period.
+N076 · At the end of each period.
 
 > 1 C: "END of the period"
 
-N076 · Third. How do you get from an ordinary annuity to an annuity due?
+N077 · Third. How do you get from an ordinary annuity to an annuity due?
 
 > 1 C: "3. ORDINARY → DUE: × ?" · H: 7 s
 
-N077 · Multiply by one plus the rate.
+N078 · Multiply by one plus the rate.
 
 > 1 C: "× (1 + r)"
 
-N078 · Fourth. Four items: sinking fund, loan instalment, present value of rent, and accounting rate of return. Which one has nothing to do with annuities?
+N079 · Fourth. Four items: sinking fund, loan instalment, present value of rent, and accounting rate of return. Which one has nothing to do with annuities?
 
 > 1 C: "4. NOT annuity: SINKING FUND · INSTALMENT · RENT · ACCOUNTING RATE OF RETURN?" · H: 10 s
 
-N079 · The accounting rate of return. It works with profits from the books, and does not care when the money comes.
+N080 · The accounting rate of return. It works with profits from the books, and does not care when the money comes.
 
 > 1 C: "ACCOUNTING RATE OF RETURN: no time value"
 
-N080 · Fifth. The present value factor for five years is given as five point six. Can that be right?
+N081 · Fifth. The present value factor for five years is given as five point six. Can that be right?
 
 > 1 C: "5. PRESENT VALUE FACTOR, 5 years = 5.6?" · H: 8 s
 
-N081 · No. It must be smaller than five.
+N082 · No. It must be smaller than five.
 
 > 1 C: "NO: < 5"
 
 ## From memory
 
-N082 · Let us fill the tin once more, from memory.
+N083 · Let us fill the tin once more, from memory.
 
 > 1 M: ANNUITY = equal, regular, fixed number → ORDINARY: END ↔ DUE: BEGINNING = ORDINARY × (1 + r) → FUTURE VALUE = C × [(1 + r)ⁿ − 1] ÷ r → SINKING FUND = TARGET ÷ factor → PRESENT VALUE = C × [1 − 1 ÷ (1 + r)ⁿ] ÷ r → PERPETUITY = C ÷ r
 
-N083 · Rent and insurance premium, which kind?
+N084 · Rent and insurance premium, which kind?
 
 > 1 C: "RENT, PREMIUM: which kind?" · H: 6 s
 
-N084 · Annuity due.
+N085 · Annuity due.
 
 > 1 C: "ANNUITY DUE"
 
-N085 · The future value factor for ten years, is it more or less than ten?
+N086 · The future value factor for ten years, is it more or less than ten?
 
 > 1 C: "FUTURE VALUE FACTOR, 10 years: more or less than 10?" · H: 7 s
 
-N086 · More. The present value factor is less.
+N087 · More. The present value factor is less.
 
 > 1 C: "MORE · PRESENT VALUE factor: LESS"
 
-N087 · Sankari has hung the tin on a nail. Then Zakira gives her a sheet with sixty lines on it, one for every month, and in each line stands the same amount.
+N088 · Sankari has hung the tin on a nail. Then Zakira gives her a sheet with sixty lines on it, one for every month, and in each line stands the same amount.
 
 > 1 C: "60 months, the same INSTALMENT"
 
-N088 · It is an annuity, says Sankari. I give it, and the bank gets it. She has understood it. So next time we work out her E-M-I.
+N089 · It is an annuity, says Sankari. I give it, and the bank gets it. She has understood it. So next time we work out her E-M-I.
 
 > 1 C: "next: the EMI"

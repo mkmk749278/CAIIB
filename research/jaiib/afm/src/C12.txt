@@ -57,6 +57,7 @@ Three steps again. For three years at ten per cent, one point one cubed is one p
 One minus this number, zero point two four eight seven. Divided by zero point one, two point four eight seven. || step 2: (1 − 0.751315) ÷ 0.10 = 2.486852
 Times ten thousand, twenty-four thousand eight hundred and sixty-nine rupees. That is a fair amount for today. || step 3: × 10,000 = Rs 24,868.52
 This factor, two point four eight seven, is the present value factor of an annuity. It is always smaller than the number of years. || PRESENT VALUE = C × [1 − 1 ÷ (1 + r)ⁿ] ÷ r · FACTOR (PVIFA) < number of payments
+For a single sum you use the small factor of one year only. For a row of equal payments, you use this one, which is all the small factors added up. || SINGLE SUM: PVIF · ROW of payments: PVIFA = the PVIFs added
 And if the rate goes up, it gets smaller. Money that comes later is then worth less. || RATE up → FACTOR down
 Often the paper gives you the factor. Then it is only one multiplication. || factor GIVEN: just multiply
 Eight thousand rupees every year for five years, at eight per cent, and the factor is three point nine nine two seven. What is it worth today? || Rs 8,000 a year · 5 years · FACTOR 3.9927: TODAY? || 15
