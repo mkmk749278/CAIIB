@@ -33,7 +33,7 @@ N005 · Five may put up the tent. Two authorities, the State Authority and the D
 N006 · In the taluk. So two authorities, and three committees. And over all of them there's one for the whole country, the National Legal Services Authority, NALSA.
 > 2 C: "TALUK · 2 authorities + 3 committees = 5"
 
-N007 · And now the paper mixes a wrong one in. The panchayat committee. The district consumer forum. May they?
+N007 · Now two more names that the exam likes to mix in. The panchayat committee, and the district consumer forum. Can they hold one?
 > 2 C: "PANCHAYAT COMMITTEE · CONSUMER FORUM → may organise?" · H: 5 s
 
 N008 · No. Neither of them.
@@ -48,7 +48,7 @@ N010 · The Central Government, with the Chief Justice of India.
 
 ## What may be brought
 
-N011 · Rukmini's case is already in court. The man from table eight hasn't sued yet. May he sit there too?
+N011 · Rukmini's case is already in court. The man from table eight hasn't sued yet. Can he sit there too?
 > 3 C: "PENDING case ✓ · matter NOT YET in court → ?" · H: 5 s
 
 N012 · Yes. Both may. What's not yet in court is called pre-litigation. And there's no waiting time and no last day for coming here. The thirty days that you know belong to the Ombudsman.
@@ -126,7 +126,7 @@ N032 · Beside the tent there's a small house with a blue door. It's open the wh
 N033 · Banks.
 > 6 C: "BANKING"
 
-N034 · Three people sit there. The chairman's a district judge, or was one. And two who know about such services. You may only come here before you go to court. Whoever has once gone in can't go to a court with it any more. A man has a case at the civil court since last year, about his electricity bill. May he go to the blue door now?
+N034 · Three people sit there. The chairman's a district judge, or was one. And two who know about such services. You may only come here before you go to court. Whoever has once gone in can't go to a court with it any more. A man has a case at the civil court since last year, about his electricity bill. Can he go to the blue door now?
 > 6 C: "3 members: DISTRICT JUDGE + 2 · only BEFORE a court case · case pending → ?" · H: 6 s
 
 N035 · No. He's too late for it.
@@ -231,7 +231,7 @@ N064 · Put the tent and the house with the blue door side by side. Which cases,
 N065 · The tent takes cases from the court and from before. There's no limit in the Act. Without agreement, they go back. The house only takes cases from before, about services for everybody, up to one crore. If they don't agree, it decides by itself. And nobody can appeal, against either of them.
 > 9 M: "LOK ADALAT: LEGAL SERVICES AUTHORITIES ACT, 1987 · STATE, DISTRICT AUTHORITY + SUPREME COURT, HIGH COURT, TALUK COMMITTEE · not panchayat, not consumer forum | pending and pre-litigation · never non-compoundable offences · other party HEARD | no limit in the Act · banks ₹20 lakh ( RBI ) | only compromise · fails: back to court, same stage | AWARD = decree, final, NO APPEAL, court fee refunded | PERMANENT: public utilities, banking · before any court · ₹1 crore ( Act 10 lakh ) · chairman + 2 · DECIDES by majority"
 
-N066 · Is there somebody with whom you've been quarrelling for years about a small amount? Perhaps you only need a table and tea.
+N066 · If somebody asks you at the counter, a small loan case, where could we settle it, you know two addresses now.
 > 9 C: "Your task: one old quarrel, one table"
 
 N067 · Rukmini puts the sheet away. In a plastic sleeve this time. The thread dealer asks if she needs any thread. She does.

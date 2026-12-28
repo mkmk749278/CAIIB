@@ -111,7 +111,7 @@ N028 · No. Something more is needed. A signed paper, a cheque, a witness. Remem
 
 ## When must the banker come himself?
 
-N029 · The other bank has nothing to do with the quarrel. It isn't suing, and it isn't being sued. Then its officer should be able to work in peace. May the thread dealer's lawyer simply have him called as a witness?
+N029 · The other bank has nothing to do with the quarrel. It isn't suing, and it isn't being sued. Then its officer should be able to work in peace. Can the thread dealer's lawyer simply have him called as a witness?
 > 6 C: "Bank NOT a party → officer forced to come or bring the books?" · H: 6 s
 
 N030 · No. Only if the court orders it, for a special reason. In the new Act, for the first time, the three reasons are written down. The entry's doubtful. Or the book has gaps. Or the bank didn't obey an earlier order. The lawyer says, I'd simply like to look the man in the eye. Is that one of them?
@@ -135,7 +135,7 @@ N034 · The judge orders that Rukmini may look at the entry. The bank has to get
 N035 · And bank holidays?
 > 7 C: "3 CLEAR DAYS · BANK HOLIDAYS counted?" · H: 5 s
 
-N036 · Aren't counted. Let's try it. The order comes on Thursday. On Saturday the bank's closed, and on Sunday too. What's the first day on which it has to show the book?
+N036 · No, they aren't counted. Let's try it. The order comes on Thursday. On Saturday the bank's closed, and on Sunday too. What's the first day on which it has to show the book?
 > 7 C: "Served THURSDAY · Saturday, Sunday closed → first day = ?" · H: 14 s
 
 N037 · Friday's one, Monday two, Tuesday three. So on Wednesday. But that's only for looking at the entry. If the court orders the bank to bring a book or a copy, the date is the one that the court writes into the order.
@@ -192,7 +192,7 @@ N052 · No. It takes a Superintendent of Police.
 
 ## Six slips
 
-N053 · Six slips out of the washing. Can you still read them?
+N053 · Six quick ones.
 > 9 S: six crumpled slips on a counter
 
 N054 · One. Prima facie, or conclusive?
@@ -240,7 +240,7 @@ N066 · Follow the thirty-eight thousand from the bank's book to the judge's tab
 N067 · An entry in the book, wherever it lies. A copy, with one certificate, signed by the branch head. The banker himself stays at his desk. And on the table, it counts at first sight, until somebody proves the opposite.
 > 10 M: "BANKERS' BOOKS EVIDENCE ACT, 2026, in force 1 OCTOBER 2026 ( old: 1891 ) | BOOKS: written, digital, cloud · POST OFFICE savings bank too | PROCEEDING: court, arbitration, police investigation · old 'Judge' = High Court | CERTIFIED COPY: FIRST SCHEDULE written, SECOND electronic, 1 certificate ( old 3 ) · branch head, office head, authorised officer | PRIMA FACIE, not conclusive · CHANDRADHAR GOSWAMI: corroboration | bank not a party: only by order for SPECIAL CAUSE · police: SUPERINTENDENT | 3 CLEAR DAYS without bank holidays | COSTS like a money decree · good faith"
 
-N068 · Next time you put a slip into your pocket, take a photo of it first.
+N068 · And the three clear days, look at them once more tonight. That's the sum they like to ask.
 > 10 C: "Your task: photograph one slip today"
 
 N069 · There it is, in line fourteen. Thirty-eight thousand, on the nineteenth of August, for the thread dealer. Rukmini puts her finger on it. He'd looked in the wrong account.

@@ -87,7 +87,7 @@ N020 · Now the complaint's lying on the table. The commission looks at it and s
 N021 · Then it counts as accepted. Deemed admitted.
 > 5 C: "DEEMED ADMITTED"
 
-N022 · May it simply throw it out without listening to him?
+N022 · Can it simply throw it out without listening to him?
 > 5 C: "reject without hearing him?" · H: 4 s
 
 N023 · No.
@@ -128,7 +128,7 @@ N035 · Question one. Which commission does Vasantha go to?
 N036 · To the District Commission. Exactly fifty lakh still belongs there.
 > 7 C: "DISTRICT ( ≤ 50 lakh )"
 
-N037 · Question two. May she file it where she lives now?
+N037 · Question two. Can she file it where she lives now?
 > 7 C: "2. Her own district → ?" · H: 5 s
 
 N038 · Yes.
@@ -155,7 +155,7 @@ N044 · Until January twenty twenty-eight.
 
 ## Six people at the bus stand
 
-N045 · Six people are waiting at the bus stand. Send each one to the right door.
+N045 · Six quick ones before we lock up.
 > 8 S: a bench at a bus stand
 
 N046 · One. A car for eighteen lakh. Which commission?
@@ -191,7 +191,7 @@ N055 · Thirty, and fifteen more.
 N056 · Six. A lawyer. Must, or may?
 > 8 C: "Q6. ADVOCATE: MUST / MAY?" · H: 4 s
 
-N057 · May.
+N057 · May. He can take one, but he doesn't have to.
 > 8 C: "MAY"
 
 

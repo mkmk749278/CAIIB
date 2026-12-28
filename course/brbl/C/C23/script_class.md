@@ -27,7 +27,7 @@ N003 · There are four ways into liquidation. Nobody made an offer in time. The 
 N004 · Sixty-six. In an old paper it said seventy-five for this. That's wrong today. Since May twenty twenty-six, the committee can also ask for one last chance. The rescue's allowed to start once more, for a hundred twenty days at most, and only once.
 > 2 C: "COMMITTEE ≥ 66% ( old 75 ) · since 26 MAY 2026: CIRP restored ONCE, ≤ 120 DAYS"
 
-N005 · After a hundred days, a second buyer appears, and they'd like another hundred twenty. May they?
+N005 · After a hundred days, a second buyer appears, and they'd like another hundred twenty. Can they get it?
 > 2 C: "A second restoration → ?" · H: 5 s
 
 N005a · No. Only once. And if nobody asks for this chance, the tribunal gives the order to sell. It has thirty days for it.
@@ -48,7 +48,7 @@ N009 · The tribunal.
 
 ## A new face
 
-N010 · Now an officer is needed to sell the assets. He is called the liquidator. The woman with the grey folder knows every screw in this firm. In the old book it says, she simply carries on. And since May twenty twenty-six, may she?
+N010 · Now an officer is needed to sell the assets. He is called the liquidator. The woman with the grey folder knows every screw in this firm. In the old book it says, she simply carries on. And since May twenty twenty-six, can she?
 > 3 C: "Same RESOLUTION PROFESSIONAL as LIQUIDATOR → old book: yes · today ?" · H: 6 s
 
 N011 · No. It has to be a new one. The Board, the I-B-B-I, names him within ten days. That's why she's giving her folder to a man with a green one.
@@ -69,7 +69,7 @@ N015 · No, not any more. He only keeps the list up to date. In old questions th
 
 ## What isn't for sale
 
-N016 · The man with the green folder walks through the yard and counts. The lorry, the scales, the tables. What belongs to the firm goes into one big pot. It's called the liquidation estate. Now he comes to Shivappa's bags. They were only lent, the rice came in them. May he sell them?
+N016 · The man with the green folder walks through the yard and counts. The lorry, the scales, the tables. What belongs to the firm goes into one big pot. It's called the liquidation estate. Now he comes to Shivappa's bags. They were only lent, the rice came in them. Can he sell them?
 > 4 C: "LIQUIDATION ESTATE · goods of others, only LENT to the firm → ?" · H: 5 s
 
 N017 · No. They don't belong to the firm.
@@ -81,7 +81,7 @@ N018 · And the provident fund of the workers, does that go into the pot?
 N019 · No.
 > 4 C: "✗"
 
-N020 · And the owner's flat, if he did not give a personal guarantee? A shareholder's personal assets do not go into the pot either. And Golden Grain owns a second company, in Mysuru, a bakery. May he sell its ovens?
+N020 · And the owner's flat, if he did not give a personal guarantee? A shareholder's personal assets do not go into the pot either. And Golden Grain owns a second company, in Mysuru, a bakery. Can he sell its ovens?
 > 4 C: "SHAREHOLDERS' private assets ✗ · ovens of a SUBSIDIARY → ?" · H: 6 s
 
 N021 · No. Only the shares in the bakery. The ovens belong to the bakery.
@@ -105,7 +105,7 @@ N025 · In the folder there's something strange. Eighteen months before the end,
 N026 · Yes. And if he'd been a stranger?
 > 5 C: "✓ brother · a stranger, 18 months → ?" · H: 5 s
 
-N027 · Then he could keep it. It's counted back from the day of the filing.
+N027 · Then he could keep it. You count back from the day of the filing.
 > 5 C: "✗ > 1 YEAR · counted from the INITIATION DATE ( filing )"
 
 N028 · And if the firm sold a car worth twenty lakh to the brother for two lakh? Undervalued. Or simply gave it away. The same numbers?
@@ -135,7 +135,7 @@ N034 · We'll sell it ourselves, outside. But they have to say so within fourtee
 N035 · It's in the pot. And if the two hold it together, one alone can't do what it likes. Sixty-six per cent of them must agree. You know this number by now.
 > 6 C: "✗ given up · shared security: ≥ 66% by value"
 
-N036 · If a bank sells it by itself and gets more than it's owed, may it keep the rest?
+N036 · If a bank sells it by itself and gets more than it's owed, can it keep the rest?
 > 6 C: "Surplus from its own sale → ?" · H: 5 s
 
 N037 · No. It goes to the liquidator. And it must still pay its share of the liquidation costs and workmen's dues. And if it gets too little? Then it stands quite far back in the queue with the rest.
@@ -147,7 +147,7 @@ N037 · No. It goes to the liquidator. And it must still pay its share of the li
 N038 · Five marks from Balaganur. Against Balaganur Sugar Traders Private Limited, the application was filed on the first of June twenty twenty-six. The rescue failed, and Vinoda had run it. The firm had paid back the director's brother in August twenty twenty-four, ahead of all the others. It had paid a stranger ahead of the others in April twenty twenty-five. Akram's bank has a mortgage on a warehouse. It's owed seven crore, sells the warehouse itself, and gets seven crore fifty lakh.
 > 7 C: "Case · Balaganur Sugar Traders Private Limited · filed 1 June 2026 · Vinoda ran the rescue · brother paid August 2024 · stranger paid April 2025 · Akram's bank: due ₹7 crore, sale ₹7.50 crore"
 
-N039 · Question one. May Vinoda become the liquidator?
+N039 · Question one. Can Vinoda become the liquidator?
 > 7 C: "1. Vinoda = LIQUIDATOR?" · H: 5 s
 
 N040 · No.
@@ -180,7 +180,7 @@ N048 · No.
 
 ## Six things in the yard
 
-N049 · Six things are lying in the yard. Pot, or not?
+N049 · Six quick ones from the yard.
 > 8 C: "POT or NOT?"
 
 N050 · One. The office tables. Pot, or not?
@@ -192,7 +192,7 @@ N051 · Into the pot.
 N052 · Two. The gratuity money of the drivers. Pot, or not?
 > 8 C: "Q2. GRATUITY → pot?" · H: 4 s
 
-N053 · Not.
+N053 · Not into the pot.
 > 8 C: "✗"
 
 N054 · Three. A car that was given to a stranger eight months before the filing. Can it be brought back?
@@ -228,7 +228,7 @@ N062 · Walk across the yard once more. Who sells now, what's he not allowed to 
 N063 · A new liquidator sells, never the one from before. Not for sale are things that were only lent, the workers' funds, private things, and what belongs to a subsidiary. He looks back two years with relatives, one year with strangers, and without a limit if somebody cheated on purpose.
 > 9 M: "LIQUIDATION: no plan, plan rejected or broken, 66% · one restart ≤ 120 days · order in 30 days = discharge of staff · new moratorium | LIQUIDATOR: not the old professional · IBBI 10 days · committee supervises, 66% replaces · no fresh claims ( 26 May 2026 ) | NOT in the estate: lent or trust assets, PF, pension, gratuity, private assets, subsidiary's assets | no sale to s. 29A persons | LOOK BACK from filing: preference, undervalue 2 / 1 years · extortionate 2 · defrauding no limit | SECURED CREDITOR: give up or realise · 14 days · 66% · surplus back"
 
-N064 · If you lend something, write your name on it. A bag's enough to learn that from.
+N064 · So whatever you lend to a firm, keep a paper that says it's yours.
 > 9 C: "Your task: your name on one lent thing"
 
 N065 · The man with the green folder counts the bags. Four hundred. He ticks a box. Take them with you, he says to Shivappa.
