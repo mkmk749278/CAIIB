@@ -5,7 +5,9 @@ Run `tools/voice/studio/build.py` first. OLD WORDS? = the start or the end does 
 import json, re, subprocess, sys, glob
 import numpy as np
 from faster_whisper import WhisperModel
-W = lambda t: re.findall(r'[a-z]+', t.lower().replace("'", '').replace('-', ' '))
+# numbers are heard as figures and written in words: leave them out on both sides (28 Dec: C03 part 1 ends in a sum and looked like old words)
+NUM = set('zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty thirty forty fifty sixty seventy eighty ninety hundred thousand point percent'.split())
+W = lambda t: [w for w in re.findall(r'[a-z]+', t.lower().replace("'", '').replace('-', ' ')) if w not in NUM]
 _m = None; _p = {}
 def texts(s):
     if s not in _p:
