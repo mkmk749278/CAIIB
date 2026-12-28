@@ -18,7 +18,7 @@ You can write it in three ways. As a proportion, two to one. As a percentage, tw
 The stock was sold six times in a year. Which way is that? || stock sold 6 TIMES a year: which way? || 6
 Times, a rate. || TIMES
 And even a good ratio is lonely. Twenty per cent, is that much? You must compare it. || one ratio alone says LITTLE
-With last year, inside the firm. With the neighbour, between firms. Or with your own plan. || compare: LAST YEARS (intra-firm) · OTHER FIRMS (inter-firm) · the BUDGET
+Compare it with last year inside the firm, with a neighbour between firms, or with your own plan. || compare: LAST YEARS (intra-firm) · OTHER FIRMS (inter-firm) · the BUDGET
 ## Sorting them by paper
 How do we bring order into forty ratios? There are two ways. The old one asks only, on which paper did I find the two figures? || TRADITIONAL grouping: by STATEMENT
 Both in the balance sheet, then it is a balance sheet ratio. Current assets and current liabilities, for example. || both from the BALANCE SHEET: current ratio, debt-equity
@@ -26,16 +26,16 @@ When both figures come from the profit and loss account, like profit and sales, 
 And if one figure comes from the balance sheet and the other from the profit and loss account, that is a composite ratio: sales from one statement, stock from the other. || one from EACH: COMPOSITE (mixed): turnover ratios, return on capital
 Net profit divided by sales. Which of the three? || NET PROFIT ÷ SALES: which group? || 6
 A profit and loss ratio. || PROFIT AND LOSS ratio
-Sales divided by fixed assets? || SALES ÷ FIXED ASSETS: which group? || 6
+And what about sales divided by fixed assets? || SALES ÷ FIXED ASSETS: which group? || 6
 Composite. || COMPOSITE
 ## Sorting them by question
 The second way is the one that you need in the bank. It asks, what do I want to know? And there are five questions. || FUNCTIONAL grouping: by PURPOSE
 Can she pay her bills this month? Liquidity. Current ratio and quick ratio. || 1. LIQUIDITY: CURRENT RATIO, QUICK RATIO
-Can she carry her debts for years? Solvency, also called leverage: debt to equity, and the two coverage ratios, interest coverage and debt service coverage. || 2. SOLVENCY (LEVERAGE): DEBT-EQUITY · DEBT TO TOTAL ASSETS · INTEREST COVERAGE · DEBT SERVICE COVERAGE (DSCR)
+Can she carry her debts for years? Solvency, also called leverage: debt to equity, plus two coverage ratios, interest coverage for interest, and debt service coverage for both interest and loan instalments. || 2. SOLVENCY (LEVERAGE): DEBT-EQUITY · DEBT TO TOTAL ASSETS · INTEREST COVERAGE · DEBT SERVICE COVERAGE (DSCR)
 How fast does she turn her goods into money? Activity, or turnover. || 3. ACTIVITY (TURNOVER, EFFICIENCY)
 Here you find the turnover of stock, of debtors, of creditors, of fixed assets and of total assets. || INVENTORY · DEBTORS · CREDITORS · FIXED ASSETS · TOTAL ASSETS turnover
 Does she earn? Profitability. Gross profit, net profit, the operating ratio, the return on capital and on equity. || 4. PROFITABILITY: GROSS, NET PROFIT · OPERATING RATIO · RETURN ON CAPITAL EMPLOYED · RETURN ON EQUITY
-And the fifth group is market value ratios, only for shares on the exchange: what does the market say? || 5. MARKET (VALUATION): earnings per share · price-earnings · dividend yield · payout
+And the fifth group is market value ratios, like the price-earnings ratio, only for shares on the exchange: what does the market say? || 5. MARKET (VALUATION): earnings per share · price-earnings · dividend yield · payout
 Now the paper turns this into a game, find the stranger. Debt-equity, interest coverage, quick ratio, debt to total assets. Which one is not a solvency ratio? || Debt-equity · interest coverage · QUICK · debt to total assets: NOT solvency? || 9
 The quick ratio. It is liquidity. || QUICK RATIO = LIQUIDITY
 Stock turnover, debtors turnover, debt-equity. Which one is not an activity ratio? || Stock turnover · debtors turnover · DEBT-EQUITY: NOT activity? || 7
@@ -84,7 +84,7 @@ A rice mill wants cash for three months, for paddy. Haneef calculates only the d
 Which group did he forget? || which GROUP is missing? || 7
 Liquidity. || LIQUIDITY
 Mill A depreciates its machines in equal parts, and mill B uses the reducing balance method. Renuka compares their profit ratios without checking. || straight line ↔ written down value
-Is it fair? || Fair? || 6
+Is that comparison fair? || Fair? || 6
 No. The accounting policies differ. || NO: different POLICIES
 A shop has a net profit of three lakh and sales of sixty lakh. How many per cent? || net profit 3 lakh · sales 60 lakh = ? || 9
 Five per cent. || 3 ÷ 60 = 5%

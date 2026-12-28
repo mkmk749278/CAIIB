@@ -48,7 +48,7 @@ A quick way to find the sum. The life, times the life plus one, divided by two. 
 What is the sum for a life of ten years? || Life 10 years: sum? || 9
 Fifty-five. || 10 × 11 ÷ 2 = 55
 ## The trap in the third year
-Now watch where most marks are lost. A vehicle for five lakh, no residual value, eight years. The question asks for the third year. || 5,00,000 · nil · 8 years · THIRD year?
+Now watch where most marks are lost. Take a vehicle costing five lakh, with no residual value and an eight-year life. The question asks for the third year. || 5,00,000 · nil · 8 years · THIRD year?
 The sum is eight times nine, divided by two. Thirty-six. || 8 × 9 ÷ 2 = 36
 And now many write three divided by thirty-six. Wrong. You need the years that are still ahead, not the number of the year. || WRONG: 3/36 → use the years still AHEAD
 At the beginning of the third year, two years are over. So how many are ahead? || Start of year 3 of 8: years ahead? || 8
@@ -67,7 +67,7 @@ If one lakh ten thousand is to be spread, how much is gone after three years? ||
 Fifty-four thousand. One slice is two thousand. || 1,10,000 ÷ 55 = 2,000 × 27 = Rs 54,000
 ## Where will the next machine come from?
 Now to Sankari's own question. I write depreciation every year, she says. So after five years there is one lakh in a box somewhere, and I buy the new machine? || Depreciation written → money in a box?
-No. Depreciation keeps the reported profit down, so less cash is taken out by the owner, but the money is not sitting in a box, it has long become lemons, jars and salt. || NO: the money is INSIDE the business, not in a box
+No. Depreciation keeps the reported profit down, so less cash is taken out by the owner, but the money is not sitting in a box. It has long become lemons, jars and salt. || NO: the money is INSIDE the business, not in a box
 If you want it ready on the day, you must put it aside. That is the sinking fund method, also called the depreciation fund method. || SINKING FUND (DEPRECIATION FUND) method
 Each year you charge the same amount to the profit. And the same amount in real money you invest outside the business, in safe securities that earn interest. || each year: equal charge to PROFIT + equal CASH invested OUTSIDE, at compound interest
 The interest is not spent. It goes back into the fund and is invested again. So the money grows by itself. || INTEREST → back into the FUND, not into profit and loss
@@ -88,7 +88,7 @@ And if you pay small instalments along the way and then one big lump sum at the 
 For both, a sinking fund makes the last day easy. || SINKING FUND prepares for that day
 If the paper asks for the final fund value formula, let C be each year's payment, r the interest rate, and n the number of years. Take one plus r to the power n, subtract one, divide that whole result by r, and multiply by C. || A = C × [(1 + r)ⁿ − 1] ÷ r
 In words, it is what equal yearly payments grow to with compound interest. You meet it again in module B. || = future value of equal yearly payments (Module B)
-Unexpected expenses, a bonus for the staff, or repayment of a debt, for which of these do you build a sinking fund? || Unexpected expenses · staff bonus · repaying a DEBT: sinking fund for which? || 8
+Unexpected expenses, a bonus for the staff, or repayment of a debt: which of these do you build a sinking fund for? || Unexpected expenses · staff bonus · repaying a DEBT: sinking fund for which? || 8
 The repayment of a debt, or a new asset. || DEBT repayment or asset REPLACEMENT
 ## Kotagiri, Moyar Bank
 Now let us test you in the hills. At Moyar Bank in Kotagiri, Fathima and Suresh look at a carrot washing machine. || Moyar Bank, Kotagiri

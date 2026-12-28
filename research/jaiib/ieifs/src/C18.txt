@@ -15,7 +15,7 @@ Somebody who promises more than the law allows is either careless or in trouble.
 Not every finance company may take deposits. It needs a special permission from the Reserve Bank for it. || PUBLIC DEPOSITS: only NBFCs that RBI has AUTHORISED
 And if it is allowed to take deposits, four key rules apply. First is the tenure: at least twelve months, and at most sixty. || TENURE: 12 to 60 MONTHS
 A deposit that you can take back on any day is never allowed. || NO demand deposits
-Second the rate, at most twelve and a half per cent. Interest may be paid or added once a month, but not every week. || RATE: at most 12.5% · paid or compounded NOT more often than MONTHLY
+Second is the interest rate, which can be at most twelve and a half per cent. Interest may be paid or added once a month, but not every week. || RATE: at most 12.5% · paid or compounded NOT more often than MONTHLY
 Third, how much total deposit can it take? Up to one and a half times its net owned fund, which is its own money. || TOTAL DEPOSITS: at most 1.5 times NET OWNED FUND
 And fourth, a part must stay safe. It keeps between five and twenty-five per cent of the deposits in government bonds and the like. The Reserve Bank says how much. || LIQUID ASSETS: 5% to 25% of deposits, in approved securities free of any charge
 It may not give presents for a deposit, no watch, no pressure cooker. And there is no deposit insurance, you know that. || NO GIFTS for deposits · NO DEPOSIT INSURANCE
@@ -52,7 +52,7 @@ But one limit stays. A bank may not put too much of its capital into one borrowe
 What a bank is not allowed to do has been asked nine times in past exams. First, a bridge loan, money given until other funds arrive, such as until their bonds are sold, is forbidden. || NO BRIDGE LOANS
 Taking shares and debentures as security from a finance company is also forbidden. || NO loans against SHARES and DEBENTURES
 Lending money to a finance company so it can buy shares in other firms is forbidden too. || NO finance for their INVESTMENT in shares
-Banks also cannot do bill rediscounting for finance companies, that is, buying trade bills they already paid early at a discount, except when a maker of lorries or scooters has sold to its dealer. || NO rediscounting of their bills, except maker-to-dealer bills for VEHICLES
+Banks also cannot do bill rediscounting for finance companies, buying trade bills that the finance company already discounted earlier, except when a maker of lorries or scooters has sold to its dealer. || NO rediscounting of their bills, except maker-to-dealer bills for VEHICLES
 On the other hand, if a finance company, say, one giving solar loans, faces rising bad loans, a safer way to work with a bank is co-lending, where both lend together and share the risk. || Rising defaults → CO-LENDING with a bank, share the risk
 A finance company wants five crore until its bonds are sold next month. May we lend? || 5 crore until its bonds are sold: may we? || 7
 No. It is a bridge loan. || NO: BRIDGE LOAN
@@ -79,7 +79,7 @@ If she does not like the decision, she has thirty days for an appeal. It goes to
 And large companies need an Internal Ombudsman of their own: deposit-taking ones with ten or more branches, and non-deposit ones with five thousand crore or more in assets. || INTERNAL OMBUDSMAN: deposit-taking with 10 branches · others from Rs 5,000 CRORE
 How much can the ombudsman give for a loss today? || Ombudsman: for loss, up to? || 6
 Thirty lakh. || Rs 30 LAKH
-A core investment company, a deposit-taking company. For which one does the scheme not hold? || Core investment · deposit-taking: NOT covered? || 7
+Between a core investment company and a deposit-taking company, which one is outside the ombudsman scheme? || Core investment · deposit-taking: NOT covered? || 7
 For the core investment company. || CORE INVESTMENT COMPANY
 ## The building once more
 Remember the four regulatory layers from our earlier class, base, middle, upper, and top, with all deposit-taking companies in the middle layer? Now let us see which specialised companies sit in each layer. || BASE · MIDDLE · UPPER · TOP
@@ -106,9 +106,9 @@ Rafiq cleans his glasses, he wants to hear five quick questions too. First. How 
 At least twenty per cent. || 20%
 Second. Under which section does the Reserve Bank register finance companies? || 2. Registration: section of the RBI Act? || 6
 Section forty-five I A. || 45-IA
-Third. Twelve to sixty months. No savings accounts. Insured by the deposit insurance. Which one is wrong? || 3. 12 to 60 months · no savings accounts · insured: WRONG? || 8
+Third, check these three statements on NBFC deposits: twelve to sixty months, no savings accounts, and insured by deposit insurance. Which one is wrong? || 3. 12 to 60 months · no savings accounts · insured: WRONG? || 8
 Insured. || INSURED: WRONG
-Fourth. Which word may such a company not have in its name? || 4. A word not allowed in its name? || 7
+Fourth, thinking back to our earlier NBFC class, which word may a finance company not have in its name? || 4. A word not allowed in its name? || 7
 Bank. || BANK
 Fifth. How much net owned fund does an infrastructure finance company need? || 5. Infrastructure Finance Company: net owned fund? || 6
 Three hundred crore. || Rs 300 CRORE

@@ -24,7 +24,7 @@ The financing decision. || FINANCING
 ## Money from inside, money from outside
 For the second decision you need a map of the sources. Some money is in the house already, some must come through the door. || sources of finance: INTERNAL · EXTERNAL
 Inside the business is the profit that nobody took out, called retained earnings, plus the amount set aside as depreciation, because depreciation is only a book entry and no cash actually leaves the business. || INTERNAL: RETAINED EARNINGS · DEPRECIATION
-Outside the business is everything else. Shares, debentures and loans. Public deposits, an overdraft and factoring. And the credit that the garlic dealer gives, called trade credit. || EXTERNAL: shares · DEBENTURES · term loans · public deposits · overdraft · TRADE CREDIT · FACTORING
+Outside the business comes everything else. Shares, debentures and loans. Public deposits and an overdraft. Factoring, which means selling unpaid bills for cash. And the credit that the garlic dealer gives, called trade credit. || EXTERNAL: shares · DEBENTURES · term loans · public deposits · overdraft · TRADE CREDIT · FACTORING
 Debentures, trade credit, factoring, retained earnings. Which one comes from inside? || Debentures · trade credit · factoring · RETAINED EARNINGS: which is INTERNAL? || 7
 Retained earnings. || RETAINED EARNINGS
 Now a simple rule for the match. Long things need long money, short things need short money. || LONG-TERM asset ← LONG-TERM money
@@ -38,7 +38,7 @@ So the better aim is wealth. What is the whole business worth, with all the mone
 It looks far, it counts the risk, and it counts the time. || LONG term · RISK · TIME VALUE
 If the paper asks for the aims of financial management, you name both. If it asks for the better one, which one do you pick? || the BETTER aim? || 7
 Wealth maximisation. || WEALTH MAXIMISATION
-And what belongs to a finance manager's work? Good use of the money, sound investments, the right capital structure, and filing statutory returns with the authorities on time. || FINANCE MANAGER: use of funds · sound investment · capital structure · regulatory returns on time
+To reach that goal of wealth maximisation, a finance manager handles four core duties: good use of the money, sound investments, the right capital structure, and filing statutory returns with the authorities on time. || FINANCE MANAGER: use of funds · sound investment · capital structure · regulatory returns on time
 Is it also his work that everybody comes to the factory each morning? || high ATTENDANCE of workers: a function of finance? || 6
 No. || NO: HR
 ## Three rules of the trade
@@ -57,7 +57,7 @@ Now let us look at risk. The bank pays Sankari seven per cent on a deposit, and 
 Of course not. For more uncertainty she wants more return. The trade-off between risk and return. || RISK-RETURN TRADE-OFF: higher risk → higher EXPECTED return
 But listen to the word expected. It is not promised. If it were promised, there would be no risk. || EXPECTED, never GUARANTEED
 So what she demands has two parts. What she gets without any risk, and something on top for each fear. || REQUIRED RETURN = RISK-FREE RATE + RISK PREMIUM
-The fear about the business itself, about too many loans, about selling in a hurry, about people who do not pay. || premium for: BUSINESS · FINANCIAL · LIQUIDITY · DEFAULT risk
+Those fears cover the business itself, taking on too many loans, having to sell in a hurry, and dealing with people who do not pay. || premium for: BUSINESS · FINANCIAL · LIQUIDITY · DEFAULT risk
 Does a higher risk promise a higher return? || higher risk = GUARANTEED higher return? || 6
 No. It is only expected. || NO: EXPECTED
 And here is a question about banks. Bad loans, wild markets, stolen passwords, strict rules. Which one does not make a bank riskier? || Bad loans · volatile markets · cyber attacks · STRICT REGULATION: which does NOT raise risk? || 8
@@ -69,8 +69,8 @@ What hits everybody, inflation, interest rates, a recession, is systematic risk.
 Against the first one there is a simple medicine. Do not put everything into one jar. Diversification. || DIVERSIFICATION removes UNSYSTEMATIC risk
 Does it help against the second one too? || diversification against SYSTEMATIC risk? || 6
 No. || NO
-Four famous theories grew out of this, and the paper asks what each one says. Markowitz said, mix things that do not all fall at the same time, and your risk comes down. Portfolio theory. || MARKOWITZ: MODERN PORTFOLIO THEORY: mix assets with LOW CORRELATION
-Then came a formula. The market moves by one, and how much does my share move? This number is called beta. || BETA: how strongly a share moves with the market (systematic risk)
+Four famous finance theories are tested in this chapter, and the paper asks what each one says. Markowitz said, mix things that do not all fall at the same time, and your risk comes down. Portfolio theory. || MARKOWITZ: MODERN PORTFOLIO THEORY: mix assets with LOW CORRELATION
+Then came a formula based on beta: if the overall market moves by one per cent, how much does my share move? || BETA: how strongly a share moves with the market (systematic risk)
 The return that I may expect is the safe rate, plus beta times what the market pays above the safe rate. The capital asset pricing model. || CAPM: RISK-FREE + BETA × (MARKET − RISK-FREE)
 Let us try one together. The risk-free rate is seven per cent, the market returns twelve per cent, and beta is one point two. What return may you expect? || risk-free 7% · market 12% · beta 1.2: expected return? || 12
 Thirteen per cent. Twelve minus seven is five, times one point two is six, plus seven. || 7 + 1.2 × (12 − 7) = 13%

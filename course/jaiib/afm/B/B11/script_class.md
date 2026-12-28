@@ -58,7 +58,7 @@ N011 · The board.
 
 ## What belongs to the set
 
-N012 · Page through the report. Balance sheet. Statement of profit and loss. Then the cash flow statement.
+N012 · When you flip through the report, you see the balance sheet, the statement of profit and loss, and then the cash flow statement.
 
 > 1 C: "FINANCIAL STATEMENTS, section 2(40): 1. BALANCE SHEET 2. PROFIT AND LOSS 3. CASH FLOW"
 
@@ -66,7 +66,7 @@ N013 · If the company follows Ind A-S, a page on how the owners' money changed.
 
 > 1 C: "4. STATEMENT OF CHANGES IN EQUITY (if applicable)"
 
-N014 · And at the end forty pages of notes. Do they belong to the accounts, or are they only an explanation?
+N014 · At the end sit forty pages of notes, and think for a moment before I tell you: do they belong to the accounts, or are they only an explanation?
 
 > 1 C: "NOTES TO ACCOUNTS: part of the statements?" · H: 7 s
 
@@ -232,7 +232,7 @@ N052 · Assets.
 
 ## The numbers with a story
 
-N053 · Before the case, let us walk through the Ind A-S numbers that the paper asks in this chapter. Most of them you have met. Ind A-S one is the presentation itself.
+N053 · Before we look at the case, let us quickly revise the key Ind A-S numbers tested in this chapter, starting with Ind A-S one on presentation.
 
 > 1 C: "Ind AS 1: PRESENTATION OF FINANCIAL STATEMENTS"
 
@@ -292,7 +292,7 @@ N067 · And Ind A-S one hundred and seven covers disclosures for financial instr
 
 > 1 C: "Ind AS 107: FINANCIAL INSTRUMENTS: DISCLOSURES: significance + CREDIT, LIQUIDITY, MARKET RISK"
 
-N068 · Seven has the cash flow. Twenty-nine is for countries where prices run wild, hyperinflation.
+N068 · Ind A-S seven covers the cash flow statement, and Ind A-S twenty-nine deals with hyperinflation, for countries where prices run wild.
 
 > 1 C: "Ind AS 7: CASH FLOWS · Ind AS 29: HYPERINFLATIONARY ECONOMIES"
 

@@ -56,7 +56,7 @@ A customer wants to put five thousand rupees in coins into his account. Up to ho
 
 All of it.
 
-Now, who issues our currency notes? The Reserve Bank, you might say, and that is nearly right. It is the central bank, it works for the country and not for profit. It alone may issue the bank notes of India, under section twenty-two, which has been asked many times.
+Now, who issues our currency notes? The Reserve Bank, you might say, and that is nearly right. It is the central bank, it works for the country and not for profit. It alone may issue the bank notes of India, under section twenty-two of the Reserve Bank of India Act, which has been asked many times.
 
 But there is one small note that is not from it. The one rupee note. It is made by the government, and so are all the coins.
 
@@ -104,7 +104,7 @@ Gold, foreign securities, silver, rupee coins. Which one is not in the Issue Dep
 
 Silver.
 
-At least two hundred crore. How much of it in gold? (pause 6 seconds)
+Out of that minimum two hundred crore, how much must be in gold? (pause 6 seconds)
 
 One hundred and fifteen crore.
 
@@ -134,7 +134,7 @@ The Central Government, when the board of the Reserve Bank recommends it.
 
 Ratan's box is empty, and Deshraj asks him, where do so many coins come from? From the fair, he says. Next month there is another one, and he wishes our bank had a table there.
 
-So here is a question for us. We want to stand there with a table for ten days. Must we ask the Reserve Bank? (pause 7 seconds)
+So take a guess: if we want to stand at that fair with a table for ten days, must we ask the Reserve Bank first? (pause 7 seconds)
 
 No. For a temporary counter in the same town, a bank needs no permission, if it stays for not more than one month.
 
@@ -144,7 +144,7 @@ And whom does a branch serve? First its own streets, and the villages just aroun
 
 Do the banks really reach everybody in this way? The Reserve Bank measures it once a year, in July. The number is called the Financial Inclusion Index, and it goes from zero to a hundred.
 
-A counter in a college, open the whole year. Is it temporary, or an outlet? (pause 7 seconds)
+Suppose a bank runs a counter in a college all year round, is that temporary, or a full banking outlet? (pause 7 seconds)
 
 An outlet.
 
@@ -174,7 +174,7 @@ Our Tier one capital is a thousand crore. How much may one borrower get? (pause 
 
 One fifth, two hundred crore.
 
-Now we use these rules in another branch, in Morena, where it is a busy week. Four people come to Manoj, and Shaheen lets him answer.
+Now let us test these rules at another branch in Morena, where Manoj handles four customers during a busy week.
 
 A bus conductor brings two thousand five hundred rupees in five rupee coins, for his account. Does Manoj take them? (pause 6 seconds)
 
@@ -196,7 +196,7 @@ Ratan waits for his receipt, so we have five minutes. First. Which section allow
 
 Twenty-four.
 
-Second. The two thousand rupee note in twenty twenty-three. Was it demonetised, or withdrawn? (pause 7 seconds)
+Second, in twenty twenty-three, was the two thousand rupee note demonetised, or withdrawn? (pause 7 seconds)
 
 Withdrawn.
 

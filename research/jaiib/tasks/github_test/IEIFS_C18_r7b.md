@@ -50,7 +50,7 @@ And if it is allowed to take deposits, four key rules apply. First is the tenure
 
 A deposit that you can take back on any day is never allowed.
 
-Second the rate, at most twelve and a half per cent. Interest may be paid or added once a month, but not every week.
+Second is the interest rate, which can be at most twelve and a half per cent. Interest may be paid or added once a month, but not every week.
 
 Third, how much total deposit can it take? Up to one and a half times its net owned fund, which is its own money.
 
@@ -120,7 +120,7 @@ Taking shares and debentures as security from a finance company is also forbidde
 
 Lending money to a finance company so it can buy shares in other firms is forbidden too.
 
-Banks also cannot do bill rediscounting for finance companies, that is, buying trade bills they already paid early at a discount, except when a maker of lorries or scooters has sold to its dealer.
+Banks also cannot do bill rediscounting for finance companies, buying trade bills that the finance company already discounted earlier, except when a maker of lorries or scooters has sold to its dealer.
 
 On the other hand, if a finance company, say, one giving solar loans, faces rising bad loans, a safer way to work with a bank is co-lending, where both lend together and share the risk.
 
@@ -170,7 +170,7 @@ How much can the ombudsman give for a loss today? (pause 6 seconds)
 
 Thirty lakh.
 
-A core investment company, a deposit-taking company. For which one does the scheme not hold? (pause 7 seconds)
+Between a core investment company and a deposit-taking company, which one is outside the ombudsman scheme? (pause 7 seconds)
 
 For the core investment company.
 
@@ -218,11 +218,11 @@ Second. Under which section does the Reserve Bank register finance companies? (p
 
 Section forty-five I A.
 
-Third. Twelve to sixty months. No savings accounts. Insured by the deposit insurance. Which one is wrong? (pause 8 seconds)
+Third, check these three statements on NBFC deposits: twelve to sixty months, no savings accounts, and insured by deposit insurance. Which one is wrong? (pause 8 seconds)
 
 Insured.
 
-Fourth. Which word may such a company not have in its name? (pause 7 seconds)
+Fourth, thinking back to our earlier NBFC class, which word may a finance company not have in its name? (pause 7 seconds)
 
 Bank.
 

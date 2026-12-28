@@ -20,8 +20,8 @@ Only the difference in interest is paid: if the market stands at nine on that da
 So who buys an FRA? Whoever fears that rates rise, a borrower. And whoever fears a fall sells it, a lender. || BUYER = borrower, fears a RISE · SELLER = lender, fears a FALL
 How much is it? One per cent of a crore is one lakh, for a year. For three months it is twenty-five thousand. || 1% × 1,00,00,000 × 90 ÷ 360 = Rs 25,000
 But this is paid at the start of the three months, not at the end. So bring it down to that day. || paid at the START → discount it
-To find its value today, we discount that twenty-five thousand using the nine per cent market rate. For three months, nine per cent divided by four is two point two five per cent. Divide twenty-five thousand by one point zero two two five, and you get about twenty-four thousand four hundred and fifty rupees. || 25,000 ÷ 1.0225 = Rs 24,449.88
-A two by five FRA. How many months does it cover? || 2 × 5 FRA: how many MONTHS? || 7
+To find its value today, we discount that twenty-five thousand using the nine per cent market rate. For three months, nine per cent divided by four is two point two five per cent. Add one to that rate to get one point zero two two five, divide twenty-five thousand by it, and you get about twenty-four thousand four hundred and fifty rupees. || 25,000 ÷ 1.0225 = Rs 24,449.88
+If a contract is a two by five FRA, how many months does it cover? || 2 × 5 FRA: how many MONTHS? || 7
 Three. || 5 − 2 = 3 MONTHS
 The agreed rate is seven, and the market stands at six. Who pays whom? || AGREED 7% · MARKET 6%: who PAYS? || 9
 The buyer pays the seller. || BUYER pays SELLER
@@ -38,7 +38,7 @@ Swaps are customised contracts traded over the counter, meaning directly between
 Small users may use swaps only to hedge their risk. Larger companies may go beyond simple hedging if they have a net worth of five hundred crore or a turnover of one thousand crore. || RETAIL users: only HEDGING · others: net worth Rs 500 CRORE or turnover Rs 1,000 CRORE
 What do the two parties exchange in an interest rate swap? || INTEREST RATE SWAP: exchange of ? || 7
 Interest payments. || INTEREST PAYMENTS
-And the principal? || and the PRINCIPAL? || 6
+And is the principal exchanged? || and the PRINCIPAL? || 6
 It is not exchanged. || NOT exchanged
 ## Two currencies, and a debt that fails
 A currency swap is different. There, one side owes dollars and the other side rupees. || CURRENCY SWAP: two CURRENCIES
@@ -102,7 +102,7 @@ The rate climbs from seven to eleven per cent, and the cap is at nine. How much 
 Two per cent. || 11 − 9 = 2%
 Whoever fears falling rates, does he buy a cap or a floor? || fears FALLING rates: CAP or FLOOR? || 7
 A floor. || FLOOR
-Moving back to regular options for one quick exam term, traders also combine options into set patterns, and one famous pattern is the butterfly strategy, which uses four options across three strike prices. || BUTTERFLY SPREAD: 4 options, 3 STRIKES
+Just as a collar combines two options, traders also combine regular options into set patterns; one famous exam term is the butterfly strategy, which uses four options across three strike prices. || BUTTERFLY SPREAD: 4 options, 3 STRIKES
 You buy one option at a lower strike, sell two at the middle strike, and buy one at a higher strike, a bet that the price will stay steady, so you earn the highest profit if it finishes right in the middle. || BUY 1 low · SELL 2 middle · BUY 1 high → best if PRICE = MIDDLE strike
 Gain and loss are both limited. || limited GAIN, limited LOSS
 ## Mecheri, Thoppaiyar Bank
@@ -124,7 +124,7 @@ Third. What can the buyer of an option lose at most? || 3. option BUYER: loses a
 The premium. || PREMIUM
 Fourth. Fixed against floating, in the same currency. What is this swap called? || 4. FIXED for FLOATING, same currency = ? || 8
 A plain vanilla interest rate swap. || PLAIN VANILLA IRS
-Fifth. A call. The price is above the strike. In or out of the money? || 5. CALL, PRICE > STRIKE: ITM or OTM? || 7
+Fifth, for a call option when the price is above the strike, is it in the money or out of the money? || 5. CALL, PRICE > STRIKE: ITM or OTM? || 7
 In the money. || IN THE MONEY
 ## From memory
 Think of two hands. One calls a thing, and the other puts it away. || M: FRA: one rate, only the difference → SWAP: IRS no principal · CURRENCY SWAP with principal · CDS insurance → OPTION: right, no duty · CALL buy · PUT sell · BUYER loses at most the PREMIUM → ITM: call above, put below → CAP for borrowers · FLOOR for lenders

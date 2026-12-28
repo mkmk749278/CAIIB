@@ -1,6 +1,6 @@
 # D28 · "From triple A to D" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 15 of 15 past questions · last two fresh listeners 8.5 / 8.5 / 9 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D12.7 to D12.12 (rating factors, process, symbols, outlook, SEBI rules, fees).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026". SEBI (Credit Rating Agencies) Regulations, 1999.
 - Story: the ladder in the godown of Nisar's new factory, Itarsi: Mythili, Deshraj, Anusuya; Nisar. Case: Pranhita Commercial Bank, Chandrapur: Mangala, Sudhir.
@@ -86,11 +86,11 @@ N018 · The analyst team studies everything thoroughly and writes a report for t
 
 > 1 C: "5. ANALYSIS · 6. REPORT to the RATING COMMITTEE"
 
-N019 · And only this committee gives the letters. Not the man who visited him, and never the man who sold him the contract.
+N019 · And only this committee assigns the rating: not the analyst who visited him, and never the sales person who brought in the contract.
 
 > 1 C: "7. The RATING COMMITTEE decides, nobody else"
 
-N020 · Then Nisar is told. If he has new facts, he may ask them to look again.
+N020 · Then Nisar is told the rating. If he has new facts, he may ask the committee to look again.
 
 > 1 C: "8. Told to the company, which may APPEAL"
 
@@ -272,140 +272,144 @@ N063 · First a fee that depends on the size of the issue. Then every year a sma
 
 > 1 C: "INITIAL FEE (by issue size) + yearly SURVEILLANCE FEE"
 
-N064 · You can see the danger at once. Whoever pays naturally wants a good rating. So the analysts who rate the bond are not allowed to discuss fees with the company.
+N064 · Debentures, bonds and commercial paper are normally rated. A loan from one company to another, called an inter-corporate deposit, usually is not.
+
+> 1 C: "RATED: debentures, bonds, CP · NOT usually: INTER-CORPORATE DEPOSIT"
+
+N065 · You can see the danger at once. Whoever pays naturally wants a good rating. So the analysts who rate the bond are not allowed to discuss fees with the company.
 
 > 1 C: "DANGER: conflict of interest → analysts may NOT discuss FEES"
 
-N065 · And the agency must show on its website how many of its good letters later defaulted.
+N066 · And the agency must show on its website how many of its higher-rated bonds later defaulted.
 
 > 1 C: "Must publish DEFAULT RATES and fees"
 
-N066 · How much net worth does an agency need?
+N067 · How much net worth does an agency need?
 
 > 1 C: "Agency: net worth?" · H: 6 s
 
-N067 · Twenty-five crore.
+N068 · Twenty-five crore.
 
 > 1 C: "Rs 25 CRORE"
 
-N068 · Who pays for the rating?
+N069 · Who pays for the rating?
 
 > 1 C: "Who pays?" · H: 6 s
 
-N069 · The company that is rated.
+N070 · The company that is rated.
 
 > 1 C: "THE ISSUER"
 
-N070 · May an analyst talk about the fee?
+N071 · May an analyst talk about the fee?
 
 > 1 C: "Analyst discusses the fee: allowed?" · H: 6 s
 
-N071 · No.
+N072 · No.
 
 > 1 C: "NO"
 
 ## Chandrapur, Pranhita Commercial Bank
 
-N072 · Now let us test this on four real-world bond entries at a bank desk. In Chandrapur, Mangala has a list of bonds at Pranhita Commercial Bank, and Sudhir may buy only investment grade.
+N073 · Now let us test this on four real-world bond entries at a bank desk. In Chandrapur, Mangala has a list of bonds at Pranhita Commercial Bank, and Sudhir may buy only investment grade.
 
 > 1 C: "Pranhita Commercial Bank, Chandrapur · only investment grade"
 
-N073 · A cement company, triple B minus. May he buy?
+N074 · A cement company, triple B minus. May he buy?
 
 > 1 C: "BBB−: allowed?" · H: 7 s
 
-N074 · Yes, it just makes the cut.
+N075 · Yes, it just makes the cut.
 
 > 1 C: "YES: still investment grade"
 
-N075 · A sugar mill, double B plus. May he?
+N076 · A sugar mill, double B plus. May he?
 
 > 1 C: "BB+: allowed?" · H: 6 s
 
-N076 · No.
+N077 · No.
 
 > 1 C: "NO"
 
-N077 · A power company earns ninety crore of cash and must pay sixty this year. What is its debt service coverage ratio?
+N078 · A power company earns ninety crore of cash and must pay sixty this year. What is its debt service coverage ratio?
 
 > 1 C: "90 ÷ 60 = ?" · H: 10 s
 
-N078 · One and a half.
+N079 · One and a half.
 
 > 1 C: "1.5"
 
-N079 · Beside a hotel chain it says, single A, outlook negative. Will it surely be downgraded?
+N080 · Beside a hotel chain it says, single A, outlook negative. Will it surely be downgraded?
 
 > 1 C: "A, outlook negative: downgrade certain?" · H: 7 s
 
-N080 · No, it only may be.
+N081 · No, it only may be.
 
 > 1 C: "NOT certain"
 
 ## Five questions, the way the paper asks them
 
-N081 · Now let us do a quick five-question revision. First: single A, triple A, triple B. What is the right order, with the safest first?
+N082 · Now let us do a quick five-question revision. First: single A, triple A, triple B. What is the right order, with the safest first?
 
 > 1 C: "1. Order: A · AAA · BBB?" · H: 9 s
 
-N082 · Triple A, single A, triple B.
+N083 · Triple A, single A, triple B.
 
 > 1 C: "AAA > A > BBB"
 
-N083 · Second. Into how many broad grades are ratings divided?
+N084 · Second. Into how many broad grades are ratings divided?
 
 > 1 C: "2. How many broad grades?" · H: 6 s
 
-N084 · Three.
+N085 · Three.
 
 > 1 C: "THREE"
 
-N085 · Third. How much must the promoter hold at least?
+N086 · Third. How much must the promoter hold at least?
 
 > 1 C: "3. Promoter: at least?" · H: 6 s
 
-N086 · Twenty-six per cent.
+N087 · Twenty-six per cent.
 
 > 1 C: "26%"
 
-N087 · Fourth. Which ending shows a guarantee from outside?
+N088 · Fourth. Which ending shows a guarantee from outside?
 
 > 1 C: "4. Guarantee from outside: ending?" · H: 6 s
 
-N088 · C-E.
+N089 · C-E.
 
 > 1 C: "(CE)"
 
-N089 · Fifth. For which maturity of debts is A one used?
+N090 · Fifth. For which maturity of debts is A one used?
 
 > 1 C: "5. A1: for which debts?" · H: 6 s
 
-N090 · For debts of up to one year.
+N091 · For debts of up to one year.
 
 > 1 C: "up to 1 YEAR"
 
 ## From memory
 
-N091 · Look away from the ladder. What are the rungs, from top to bottom?
+N092 · Look away from the ladder. What are the rungs, from top to bottom?
 
 > 1 M: LOOK AT: business, finance (debt service coverage), management → COMMITTEE decides → AAA · AA · A · BBB | BB · B · C | D → SHORT: A1 to A4, D → OUTLOOK 1 to 2 years · WATCH 90 days → SEBI: 25 crore, 26% → ISSUER PAYS · H: 13 s
 
-N092 · Triple A, double A, single A, triple B. Then double B, single B, C, and D.
+N093 · Triple A, double A, single A, triple B. Then double B, single B, C, and D.
 
 > 1 C: "AAA AA A BBB · BB B C · D"
 
-N093 · And where is the border?
+N094 · And where is the border?
 
 > 1 C: "Border?" · H: 6 s
 
-N094 · Below triple B.
+N095 · Below triple B.
 
 > 1 C: "below BBB"
 
-N095 · Nisar is through. But his brother Asif stands here with a red face. The bank refused him a credit card, and a machine gave him six hundred and ten.
+N096 · Nisar is through. But his brother Asif stands here with a red face. The bank refused him a credit card, and a machine gave him six hundred and ten.
 
 > 1 C: "Asif: 610, refused"
 
-N096 · From how much to how much does this number go? Who keeps it, and can he see it for free? Let go of the ladder now, slowly.
+N097 · From how much to how much does this number go? Who keeps it, and can he see it for free? Let go of the ladder now, slowly.
 
 > 1 C: "Range of the score? Who keeps it? Is it free?"

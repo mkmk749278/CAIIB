@@ -1,6 +1,6 @@
 # C27 · "A price that hangs on another price" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 17 of 17 past questions · last two fresh listeners 7 / 7 / 8 / 7 and 8 / 8 / 9 / 9 and 9 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C10.1 to C10.3 (derivatives, participants, futures, cost of carry).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module C · May / June 2027 · rules as on 31 December 2026". Reserve Bank of India Act 1934, section 45U(a) (definition of a derivative); for the rest general knowledge of financial markets. Prices are our own examples.
 - Story: Kuttalam: aunt Valliammai, Arul, Sankari, Isakki, Ponnusamy. Case: Nagavathi Bank, Palacode: Kavinila, Haroon.
@@ -32,7 +32,7 @@ N005 · The word derivative comes from derive. Its value is derived from somethi
 
 > 1 C: "UNDERLYING: share, currency, INTEREST RATE, index, commodity, credit"
 
-N006 · The Reserve Bank of India Act has its own definition, in section forty-five U. An instrument that is settled on a future date, and whose value comes from changes in interest rates, exchange rates, credit ratings or prices of securities.
+N006 · The Reserve Bank of India Act gives its own definition in section forty-five U: it is an instrument settled on a future date whose value comes from changes in interest rates, exchange rates, credit ratings, or prices of securities.
 
 > 1 C: "RBI ACT, 1934, section 45U: settled in the FUTURE, value from INTEREST, EXCHANGE RATE, CREDIT, PRICES"
 
@@ -100,7 +100,7 @@ N021 · Strict supervision. It lowers it.
 
 ## Two market places
 
-N022 · Now let us see where people trade in it. You can make a direct contract between two parties, just like Sankari made with her bank, and this is called over the counter.
+N022 · Now let us see where people trade derivatives. You can make a direct contract between two parties, just like Sankari made with her bank, and this is called over the counter.
 
 > 1 C: "OVER THE COUNTER, OTC: between TWO"
 
@@ -136,7 +136,7 @@ N030 · Wrong. That is the future.
 
 > 1 C: "WRONG: that is a FUTURE"
 
-N031 · And another one. In India every derivative must end with a real delivery. Right or wrong?
+N031 · And take a guess on this exam statement: in India, every derivative must end with a real delivery. Right or wrong?
 
 > 1 C: "every DERIVATIVE must be DELIVERED: right?" · H: 7 s
 
@@ -192,7 +192,7 @@ N043 · The speculator.
 
 ## The future
 
-N044 · Now to the future itself. It is a contract on an exchange to buy or sell a fixed amount of something, on a fixed day, at a price that is agreed today.
+N044 · Now let us look closely at the futures contract itself. It is a contract on an exchange to buy or sell a fixed amount of something, on a fixed day, at a price that is agreed today.
 
 > 1 C: "FUTURE: exchange, fixed AMOUNT, fixed DAY, price agreed TODAY"
 
@@ -274,7 +274,7 @@ N063 · The forward. The exchange has only fixed sizes and fixed days.
 
 > 1 C: "FORWARD"
 
-N064 · Daily settlement, clearing house, standard size. Which of the two is this?
+N064 · If a contract has daily settlement, a clearing house, and a standard size, which of the two is it?
 
 > 1 C: "DAILY settlement, CLEARING HOUSE, STANDARD: = ?" · H: 7 s
 

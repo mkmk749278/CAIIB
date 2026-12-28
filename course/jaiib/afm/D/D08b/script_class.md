@@ -1,6 +1,6 @@
 # D08b · "No tax on interest" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 16 of 16 past questions · last two fresh listeners 9 / 8 / 9 / 9 and 7 / 7 / 8.5 / 8 and 8 / 8 / 9 / 8 (clarity, flow, exam, keep watching)
 - Syllabus: D2.2 (GST for banks, reverse charge, half credit, place of supply, leases, TDS and TCS under GST, penalties).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module D · May / June 2027 · rules as on 31 December 2026". CGST Act, 2017, sections 9(3), 17(4), 51, 52, 74A, 122, 125, 132, Schedule II; IGST Act, 2017, section 12(12); Notifications 12/2017 and 15/2024-Central Tax.
 - Story: Tenkasi, Porunai Bank: Thenmozhi, Zakira, Ponnusamy, Sankari, Isakki. Case: Annur (Walajah Bank): Rosalind, Udayar.
@@ -100,7 +100,7 @@ N021 · It is the same with a service that you buy from a foreign firm that is n
 
 > 1 C: "SERVICE from ABROAD: the INDIAN buyer pays IGST"
 
-N022 · And here is the point that the paper likes. This tax must be paid in cash. You may not set your credit against it.
+N022 · And here is the point that the paper likes. This tax must be paid in cash; you may not set your input tax credit against it.
 
 > 1 C: "pay in CASH, never with ITC"
 
@@ -192,7 +192,7 @@ N043 · But a flat that a person rents to live in is free.
 
 > 1 C: "RESIDENTIAL flat for own living: EXEMPT"
 
-N044 · But if the machine will belong to the user after the last payment, as in hire purchase, it is a sale of goods.
+N044 · On the other hand, if a leased machine will belong to the user after the last payment, as in hire purchase, it is a sale of goods.
 
 > 1 C: "title passes at the END: HIRE PURCHASE: supply of GOODS"
 
@@ -260,7 +260,7 @@ N059 · And whoever only pays late pays the interest that you know from the last
 
 > 1 C: "LATE PAYMENT of GST: INTEREST 18% a year on the net cash tax, section 50"
 
-N060 · For fraud it is the whole tax once again.
+N060 · For fraud, the penalty is a hundred per cent of the tax.
 
 > 1 C: "FRAUD: 100% of the TAX"
 
@@ -310,7 +310,7 @@ N071 · The mill.
 
 > 1 C: "the MILL"
 
-N072 · The bank has bought computers with forty thousand rupees of GST. How much credit, with the simple rule?
+N072 · The bank has bought computers with forty thousand rupees of GST. How much credit can it claim under the simple rule?
 
 > 1 C: "ITC 40,000, 50% OPTION: ?" · H: 8 s
 
@@ -328,7 +328,7 @@ N075 · Up to five years.
 
 ## Five questions, the way the paper asks them
 
-N076 · The auditor closes his bag, and we take five questions, the way the paper asks them. First. The GST rate on a loan processing fee?
+N076 · The auditor closes his bag, and we take five questions, the way the paper asks them. First, what is the GST rate on a loan processing fee?
 
 > 1 C: "1. PROCESSING FEE: RATE?" · H: 6 s
 

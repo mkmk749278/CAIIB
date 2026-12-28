@@ -63,18 +63,18 @@ A statement says, in a dry lease the lessor runs the machine and insures it. Rig
 Wrong. That is a wet lease. || WRONG: that is WET
 ## What stands in the contract
 Now let us see what is written in Stella's lease agreement: who the two parties are, the exact machines with their numbers, how long the lease runs, and how much rent she pays. || PARTIES · ASSET with serial numbers · TERM · RENT
-Who repairs, who insures, who pays the tax. Whether she may pass them on. || MAINTENANCE, INSURANCE, TAXES, SUB-LEASING
+It also states who handles repairs, insurance, and tax, and whether she may pass the machines on. || MAINTENANCE, INSURANCE, TAXES, SUB-LEASING
 And what happens in the end. Return them, go on renting, or buy them. || at the END: RETURN · RENEW · PURCHASE
 Many lease contracts have two parts: a primary period in which the asset's cost is recovered, and then a secondary period with a much smaller rent. || PRIMARY period · SECONDARY period
 If she leaves a finance lease early, she must normally pay the rest of the rents, at today's value. || early exit from a FINANCE LEASE → present value of the remaining RENTALS
 Such a contract binds both. It can be for a flat, a shop or a machine, and it is not only for companies. || legally BINDING · residential, commercial, equipment · NOT only for companies
 ## The law
-Many look for an equipment leasing act. India has none. || no "Equipment Leasing Act" in India
+Now, which Indian law covers this agreement? Many look for an equipment leasing act, but India has none. || no "Equipment Leasing Act" in India
 For machines, the Contract Act of eighteen seventy-two applies, with its rules on bailment. Bailment means, I give you a thing, and you give it back. || MOVABLE: INDIAN CONTRACT ACT, 1872 · BAILMENT, sections 148 to 171
 For land and houses, it is the Transfer of Property Act of eighteen eighty-two, section one hundred and five. || IMMOVABLE: TRANSFER OF PROPERTY ACT, 1882 · section 105
 If a house is leased for more than one year, the lease must be registered. || house, land over 1 YEAR → must be REGISTERED
 And the GST? Renting out a machine counts as a service. The rate is the same as if you had sold the thing. || GST: lease of goods = supply of SERVICES · same rate as the goods
-A business that rents may normally take this tax back as input tax credit. || INPUT TAX CREDIT for the business lessee
+The lessee business that rents the machine may normally take this tax back as input tax credit. || INPUT TAX CREDIT for the business lessee
 Which act applies to the lease of a machine? || lease of a MACHINE: which ACT? || 8
 The Indian Contract Act. || INDIAN CONTRACT ACT, 1872
 ## In whose books?
@@ -93,7 +93,7 @@ Only the lessor still divides them into finance and operating. || LESSOR: still 
 Under Ind AS one hundred and sixteen, a lessee's profit statement shows two costs in place of the rent. Which ones? || IND AS 116, LESSEE: rent becomes ? + ? || 10
 Depreciation, and interest. || DEPRECIATION + INTEREST
 In a finance lease, whose balance sheet shows the machine as an asset? || FINANCE LEASE: ASSET in the books of ? || 7
-In those of the lessee. || LESSEE
+The lessee's balance sheet. || LESSEE
 And who claims the depreciation for income tax? || INCOME TAX: DEPRECIATION claimed by ? || 7
 The lessor. || LESSOR
 Which standard divides leases into finance and operating for both sides? || FINANCE and OPERATING for BOTH: which standard? || 8
@@ -106,7 +106,7 @@ A loan costs ten per cent, and the tax is thirty per cent. So seven per cent. ||
 First way, lease. Sixty thousand of rent, at the end of each of two years. After tax that is forty-two thousand. || LEASE: 60,000 × 0.70 = Rs 42,000 a year
 To bring both years of rent into today's money at seven per cent, we multiply the forty-two thousand by a combined discount number called the present value annuity factor, which is one point eight zero eight, giving seventy-five thousand nine hundred and thirty-six. || 0.9346 + 0.8734 = 1.8080 × 42,000 = Rs 75,936
 Second way, buy. One lakh goes out today. Over two years, depreciation is fifty thousand a year, which at thirty per cent tax saves fifteen thousand every year. || BUY: 1,00,000 · DEPRECIATION 50,000 × 30% = 15,000 saved a year
-Multiply fifteen thousand by the same one point eight zero eight factor, and you save twenty-seven thousand one hundred and twenty in today's money. So buying costs seventy-two thousand eight hundred and eighty. || 15,000 × 1.808 = 27,120 → 1,00,000 − 27,120 = Rs 72,880
+Multiply fifteen thousand by the same one point eight zero eight factor, and you save twenty-seven thousand one hundred and twenty in today's money. Subtract that from the one lakh outlay, and buying costs seventy-two thousand eight hundred and eighty. || 15,000 × 1.808 = 27,120 → 1,00,000 − 27,120 = Rs 72,880
 Seventy-five thousand nine hundred and thirty-six for the lease, seventy-two thousand eight hundred and eighty for buying. What do you advise? || LEASE 75,936 · BUY 72,880: which? || 8
 Buy. It is about three thousand cheaper. || BUY: 3,056 less
 If the thing is still worth something at the end, that speaks for buying as well. The lessee gives it back, and gets nothing. || SALVAGE VALUE → a plus for BUYING

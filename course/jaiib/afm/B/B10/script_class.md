@@ -1,6 +1,6 @@
 # B10 · "Factories at the top" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 34 of 34 past questions · last two fresh listeners 8 / 8 / 9 / 9 and 7 / 7 / 7 / 7 and 8 / 8 / 9 / 8 (clarity, flow, exam, keep watching)
 - Syllabus: B4.1 (Schedule III: form of the balance sheet and statement of profit and loss).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · rules as on 31 December 2026". Companies Act, 2013, Schedule III, Division I.
 - Story: Porunai Bank, Tenkasi: Thenmozhi, Ponnusamy, Zakira, cousin Arul's company report. Case: Paravanar Bank, Kurinjipadi: Sudha, Imran.
@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Turn the report round, Thenmozhi, you are holding it correctly. It only follows another law than we do.
+N001 · Stop turning the report round, Thenmozhi, you are already holding it the right way. Companies simply follow a different law from banks.
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · Rules as on 31 December 2026"
 
@@ -40,7 +40,7 @@ N007 · The second head is share application money pending allotment, which is m
 
 > 1 C: "(2) SHARE APPLICATION MONEY pending allotment"
 
-N008 · Then the long debts, and at last the short ones.
+N008 · Then come the long debts, called non-current liabilities, and at last the short ones, called current liabilities.
 
 > 1 C: "(3) NON-CURRENT LIABILITIES · (4) CURRENT LIABILITIES"
 
@@ -124,7 +124,7 @@ N027 · The goods for sale.
 
 ## The assets, drawer by drawer
 
-N028 · Ponnusamy pulls out the first drawer. Things that you can touch and that stay. Land, buildings, machines, vehicles, furniture.
+N028 · Now Ponnusamy pulls out the first drawer under non-current assets: things that you can touch and that stay, like land, buildings, machines, vehicles, and furniture.
 
 > 1 C: "PROPERTY, PLANT AND EQUIPMENT: land · buildings · machines · vehicles · furniture"
 
@@ -160,7 +160,7 @@ N036 · Next is the second head of the lower block, current assets. It holds uns
 
 > 1 C: "CURRENT ASSETS: INVENTORIES · TRADE RECEIVABLES (with bills receivable)"
 
-N037 · Short-term investments, short-term loans that we gave, and cash and cash equivalents.
+N037 · It also holds short-term investments, short-term loans that we gave, and cash and cash equivalents.
 
 > 1 C: "CURRENT INVESTMENTS · CASH AND CASH EQUIVALENTS · SHORT-TERM LOANS AND ADVANCES"
 
@@ -180,7 +180,7 @@ N041 · Investment property.
 
 > 1 C: "INVESTMENT PROPERTY"
 
-N042 · Long assets need long money, that is fixed capital. Short ones need working capital.
+N042 · Remember how the two sides match: long-term assets need long-term money, called fixed capital, while short-term assets need working capital.
 
 > 1 C: "non-current ← FIXED CAPITAL · current ← WORKING CAPITAL"
 
@@ -214,7 +214,7 @@ N049 · The provision for income tax and the unclaimed dividend. Are they in the
 
 > 1 C: "Provision for tax · unclaimed dividend: same drawer?" · H: 9 s
 
-N050 · No. The tax is a short-term provision, the dividend is an other current liability.
+N050 · No. The tax is a short-term provision, while the unclaimed dividend goes under other current liabilities.
 
 > 1 C: "SHORT-TERM PROVISIONS ≠ OTHER CURRENT LIABILITIES"
 

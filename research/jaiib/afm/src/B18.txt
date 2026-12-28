@@ -40,14 +40,14 @@ Before we look at how bank data is stored, remember one basic classification the
 One counts in zeros and ones. That is ours, digital. And one can do both, hybrid. || DIGITAL: 0 and 1: ACCOUNTING, banking · HYBRID: both
 Which kind of computer keeps accounts? || ACCOUNTING: which computer? || 6
 A digital one. || DIGITAL
-Two hundred, the seventh of May, Muthammal. These are data, raw facts. If I sort them, and you see who is late, that is information. || DATA: raw facts → INFORMATION: processed, useful
+Now, what goes into that digital computer? Two hundred, the seventh of May, Muthammal, these are data, raw facts. If I sort them and you see who is late, that is information. || DATA: raw facts → INFORMATION: processed, useful
 All this data is stored in a database, and the software that manages it is called a database management system. || DATABASE · DBMS
 If it stores them in tables that are linked with each other, it is relational. A row is one customer. A column is one property, for example the account number. || RDBMS: TABLES · ROW = record · COLUMN = attribute · linked by KEYS · language SQL
 And every account has a number that tells where it belongs, assets, income, expenses. The list of all these numbers is the chart of accounts. || CHART OF ACCOUNTS: codes for asset, liability, equity, income, expense
 A summary of customers who pay late. Is that data or information? || list of LATE PAYERS, sorted: data or information? || 6
 Information. || INFORMATION
 ## Which program does Sankari buy?
-Sankari wants a program for her pickles. In the shop there are three kinds, as with clothes. || accounting SOFTWARE: three kinds
+Now suppose Sankari wants an accounting program for her pickles. Just like buying clothes, there are three kinds available. || accounting SOFTWARE: three kinds
 From the rack, ready to use. Cheap, quick, and it does not fit everywhere. || READY-TO-USE: low cost, quick, rigid
 From the rack, but the tailor changes it. Customised. || CUSTOMISED: a standard package, CHANGED for you
 And sewn for her alone, from the first thread. Tailor-made. Expensive, and it takes long. That is for the very large. || TAILOR-MADE: built from nothing, costly, exact fit
@@ -75,7 +75,7 @@ WAN, wide area network. || WAN
 In the hall many programs run on UNIX, some of them in a very old language, COBOL. It is older than Ponnusamy's service, and just as reliable. || UNIX / Linux, mainframe · COBOL · RDBMS
 A payment is posted at once, in real time. But some work waits for the night and runs in one group, called batch processing, for all accounts together, such as interest. || REAL TIME: customer transactions ↔ BATCH: grouped work
 The night work is called end of day. And in the morning, changing the date to start the new working day is called beginning of day. || EOD: END OF DAY: interest accrual, balancing · BOD: BEGINNING OF DAY
-Between the systems the data should run through without a human hand. Straight through processing. || STP: STRAIGHT THROUGH PROCESSING: no manual touch
+When data moves from one bank system to the next without a human hand retyping it, that is called straight through processing. || STP: STRAIGHT THROUGH PROCESSING: no manual touch
 The bank also keeps internal accounts for temporary or open items, such as suspense, inter-office, and pointing accounts, where each entry waits until its matching entry arrives. || OFFICE accounts: SUSPENSE · INTER-OFFICE · POINTING (item matched with item)
 And watch out for one tricky exam question: when you open these internal accounts on screen in core banking, the system does not always ask for a separate reference number. || recalled answer: none of these needs one fixed reference number for access
 Interest for all savings accounts, real time or batch? || interest on ALL savings accounts: real time or batch? || 6
@@ -91,7 +91,7 @@ No. The benefit is banking anywhere, at once, with less work. || ✗ not a benef
 Sikandar types a loan, and he wants to approve it himself. Which rule says no? || types AND approves: which rule is broken? || 6
 Maker and checker. || MAKER-CHECKER
 The last recovery drill was fourteen months ago. || last RECOVERY DRILL 14 months ago
-Is that in order? || In order? || 6
+Is that within the rule? || In order? || 6
 No. Every half year. || NO: HALF-YEARLY
 ## Five questions, the way the paper asks them
 Leave the candle burning, the current will need another minute. First. What does core stand for in core banking? || 1. CORE = ? || 9

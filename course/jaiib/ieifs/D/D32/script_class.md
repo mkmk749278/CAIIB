@@ -18,7 +18,7 @@ N002 · Asif's fund has a dial like this too, and its needle is on red. It says 
 
 > 1 C: "RISK-O-METER: how much RISK, not how good"
 
-N003 · And the number that changes every morning is the net asset value, the fund's assets minus its liabilities, divided by the number of units.
+N003 · And the number that updates every working day is the net asset value, the fund's assets minus its liabilities, divided by the number of units.
 
 > 1 C: "NET ASSET VALUE (NAV) = (assets − liabilities) ÷ units"
 
@@ -52,7 +52,7 @@ N010 · And at which NAV does Asif buy? At the NAV of the day his money actually
 
 > 1 C: "Value of the day the MONEY ARRIVES, before 3 PM"
 
-N011 · Only a liquid fund closes its counter earlier, at half past one.
+N011 · Only a liquid fund, which is a very short-term debt fund, closes its counter earlier, at half past one.
 
 > 1 C: "LIQUID FUND: cut-off 1:30 PM"
 
@@ -64,7 +64,7 @@ N013 · Twenty-five rupees.
 
 > 1 C: "50 ÷ 2 = Rs 25"
 
-N014 · To how many decimal places for a debt fund?
+N014 · To how many decimal places is the NAV rounded for a debt fund?
 
 > 1 C: "Debt fund: decimals?" · H: 6 s
 
@@ -78,7 +78,7 @@ N016 · The fund manager has to be paid too. Every day a small fee is taken from
 
 > 1 C: "EXPENSE RATIO: yearly cost in % of the pot"
 
-N017 · There is an upper limit for it, and the new rules have made it cleaner. It is now called base expense ratio, and taxes are charged separately.
+N017 · SEBI sets an upper limit for it, and the new rules have made it cleaner: it is now called base expense ratio, and taxes are charged separately.
 
 > 1 C: "Since April 2026: BASE EXPENSE RATIO, taxes counted apart"
 
@@ -120,7 +120,7 @@ N026 · The scheme, that is the other investors.
 
 ## The needle
 
-N027 · Now look at the dial. It has six levels. It begins with low, and then low to moderate.
+N027 · Now let us go through the risk-o-meter's six levels, starting with low, and then low to moderate.
 
 > 1 C: "1. LOW · 2. LOW TO MODERATE"
 
@@ -182,7 +182,7 @@ N041 · Interest rate risk.
 
 ## Paying in, moving, taking out
 
-N042 · Asif pays five hundred on the fifth of every month. That is a systematic investment plan, S-I-P.
+N042 · Now let us look at the ways to invest: Asif pays five hundred on the fifth of every month, and that is a systematic investment plan, S-I-P.
 
 > 1 C: "SYSTEMATIC INVESTMENT PLAN (SIP): a fixed sum at fixed times"
 
@@ -302,7 +302,7 @@ N070 · Now let us test this with one customer who asks everything. In Srikakula
 
 > 1 C: "Vamsadhara Commercial Bank, Srikakulam"
 
-N071 · A clerk demands two per cent for coming into the fund. Right?
+N071 · A clerk demands two per cent just for entering the fund, is that allowed?
 
 > 1 C: "2% entry load: right?" · H: 6 s
 

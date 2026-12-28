@@ -1,6 +1,6 @@
 # B17 · "What the bank must show" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 6 of 6 past questions · last two fresh listeners 8 / 8 / 9 / 8 and 8 / 8 / 9 / 8 (clarity, flow, exam, keep watching)
 - Syllabus: B6.10 to B6.12, B7.9, B7.10 (Basel disclosures, listing, Ind A-S in banks; cyber security; digital channels).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · rules as on 31 December 2026". RBI (Commercial Banks) Capital Adequacy Directions, 2025, Annex III; SEBI LODR; RBI IT Governance Directions, 2023; asset classification Directions of 27 April 2026, in force from 1 April 2027.
 - Story: Porunai Bank, Tenkasi: Thenmozhi, Ponnusamy, Zakira, Isakki, cousin Arul. Case: Vennar Bank, Mannargudi: Kalpana, Yasin.
@@ -18,7 +18,7 @@ N002 · In Basel sits a committee of bank supervisors from many countries. What 
 
 > 1 C: "BASEL: be strong AND show it"
 
-N003 · Today is about showing and hiding. What a bank must show to the market. And what it must hide from thieves.
+N003 · Today is about showing and hiding: what a bank must show to the market, and what it must hide from thieves.
 
 > 1 C: "1 SHOW: Basel · stock exchange · Ind AS → 2 PROTECT: cyber security → 3 the digital DOORS"
 
@@ -56,7 +56,7 @@ N011 · Where is this rule written today? For years it was a circular from twent
 
 > 1 C: "today: CAPITAL ADEQUACY DIRECTIONS, 28 November 2025, Annex III (old: circular of 2013)"
 
-N012 · And one small fact is worth a mark. Must an outside auditor check these tables?
+N012 · And one small fact is worth a mark, take a guess, must an outside auditor check these tables?
 
 > 1 C: "PILLAR 3 tables: external AUDIT needed?" · H: 7 s
 
@@ -132,7 +132,7 @@ N029 · There are three stages. In stage one, a healthy loan, we count what may 
 
 > 1 C: "STAGE 1: 12-month loss · STAGE 2 (risk clearly up) and STAGE 3 (bad): LIFETIME loss"
 
-N030 · The Reserve Bank issued these rules in April twenty twenty-six, and they apply from the first of April, twenty twenty-seven. Until then, banks still calculate provisions with the old fifteen, twenty-five, and forty per cent slabs.
+N030 · The Reserve Bank issued these rules in April twenty twenty-six, and they apply from the first of April, twenty twenty-seven. Until then, banks still calculate provisions on bad loans with the old fifteen, twenty-five, and forty per cent slabs.
 
 > 1 C: "RBI Directions of 27 April 2026, in force from 1 APRIL 2027 · until then the present rates"
 
@@ -212,7 +212,7 @@ N048 · Once in twelve months.
 
 ## The digital doors
 
-N049 · Finally, let us look at how the customer reaches the bank. She comes through five doors now: branch, cash machine, computer, telephone, and app. If each door works separately and knows nothing of the other, that is multi-channel.
+N049 · Now that we have seen how the bank guards its systems, let us look at how the customer reaches them. There are five doors: branch, cash machine, computer, telephone and app. If each door works separately and knows nothing of the others, that is multi-channel.
 
 > 1 C: "MULTI-CHANNEL: many doors, each for itself"
 

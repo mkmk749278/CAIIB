@@ -15,10 +15,10 @@ More than twenty past questions ask for just this point, and most of them are sm
 Six thousand rupees of rent, twenty rupees from each jar. How many jars? || 6,000 ÷ 20 = ? || 9
 Three hundred. || 300 JARS
 At the three hundredth jar the rent is paid. She has gained nothing, and she has lost nothing. This is the break-even point. || BREAK-EVEN POINT: NO PROFIT, NO LOSS
-There the sales are as large as all the costs together, the fixed and the variable ones. || TOTAL SALES = TOTAL COST, FIXED + VARIABLE
-And said in the other way, there the contribution is as large as the fixed cost. || CONTRIBUTION = FIXED COST
+At that point, total sales equal all costs put together, both fixed and variable. || TOTAL SALES = TOTAL COST, FIXED + VARIABLE
+In other words, that twenty rupees left from each jar, which we call contribution, equals the fixed cost. || CONTRIBUTION = FIXED COST
 So the first formula for break-even in units is what we have just done: fixed cost divided by contribution per unit. || BREAK-EVEN in UNITS = FIXED COST ÷ CONTRIBUTION per UNIT
-Not divided by the price. The fifty rupees do not all belong to the rent, thirty of them go for mangoes and work. || not ÷ PRICE ✗
+Not divided by the selling price. Suppose each jar sells for fifty rupees, all fifty do not go towards rent, because thirty rupees go for mangoes and work, leaving twenty. || not ÷ PRICE ✗
 And every jar after that is worth twenty rupees of profit to her. If she sells three hundred and one, how much has she earned? || 301 JARS: PROFIT? || 8
 Twenty rupees. || Rs 20
 At break-even, how large is the profit? || at BREAK-EVEN: PROFIT = ? || 6
@@ -28,7 +28,7 @@ To the fixed cost. || FIXED COST
 ## The same point in rupees
 The bank does not want to hear about jars. It wants rupees. Three hundred jars at fifty rupees, how much is that? || 300 × 50 = ? || 8
 Fifteen thousand rupees. || Rs 15,000
-Now the second formula, for break-even sales in rupees: fixed cost divided by the P/V ratio, so you do not need the jars at all. || BREAK-EVEN in RUPEES = FIXED COST ÷ P/V RATIO
+Now the second formula, for break-even sales in rupees: fixed cost divided by the P/V ratio, that is, the Profit-Volume ratio, so you do not need the jars at all. || BREAK-EVEN in RUPEES = FIXED COST ÷ P/V RATIO
 Her P/V ratio, twenty rupees of contribution out of fifty rupees, is forty per cent. Six thousand, divided by point four. How much? || 6,000 ÷ 0.4 = ? || 10
 Fifteen thousand. The same. || Rs 15,000 ✓
 On your small calculator you can divide by forty, and then multiply by one hundred. || KEYS: 6000 ÷ 40 × 100 = 15000
@@ -52,7 +52,7 @@ Five thousand. Twenty-five thousand, divided by five. || 25,000 ÷ 5 = 5,000
 And the sixth. An app costs forty thousand to build. Each download brings five rupees and costs two. How many downloads? || FIXED 40,000 · PRICE 5 · VARIABLE 2: DOWNLOADS? || 14
 Thirteen thousand three hundred and thirty-three, and a little more. To cover everything you need one more, thirteen thousand three hundred and thirty-four. || 40,000 ÷ 3 = 13,333.33 → full cover: 13,334 · options often 13,333
 ## Backwards
-Sometimes the exam flips the sum around: you are given the break-even sales and the ratio, and you have to find the fixed cost. || backwards: FIXED COST?
+Sometimes the exam flips the sum around: you are given the break-even sales and the P/V ratio, and you simply multiply them together to find the fixed cost. || backwards: FIXED COST?
 Break-even sales of two lakh fifty thousand, ratio forty per cent. The fixed cost? || FIXED COST = 2,50,000 × 40% = ? || 11
 One lakh rupees. || Rs 1,00,000
 And if the firm already earns something? Sales four lakh, ratio forty per cent, profit sixty thousand. || SALES 4,00,000 · P/V 40% · PROFIT 60,000
@@ -66,8 +66,8 @@ Thenmozhi draws it on a page. Below, the number of jars. On the left, the rupees
 One line starts at zero and climbs steeply. These are the sales. || SALES LINE: from 0
 The other starts at six thousand, because the rent is there from the beginning, and climbs more gently. That is the total cost. || TOTAL COST LINE: from 6,000
 At three hundred jars they cross. On the left of it is loss, on the right profit. || they CROSS at 300 · left LOSS, right PROFIT
-And look at the opening between the two lines. This is the angle of incidence. || ANGLE OF INCIDENCE: between the 2 LINES
-If it is wide, the profit grows fast after the crossing. A wide angle is good. || WIDE ANGLE = high P/V RATIO = fast PROFIT
+Notice the V-shaped opening formed where the sales line rises above the total cost line after they cross. That opening is called the angle of incidence. || ANGLE OF INCIDENCE: between the 2 LINES
+The wider that opening is, the faster the profit grows after the crossing. || WIDE ANGLE = high P/V RATIO = fast PROFIT
 A large or a small angle of incidence, which one is better? || LARGE or SMALL ANGLE: better? || 6
 A large one. || LARGE
 What does the chart show at the point where the lines cross? || CROSSING POINT = ? || 6
@@ -86,10 +86,10 @@ The third. The profit at that point is always zero, and it moves nothing. || 3 i
 ## What we have silently assumed
 Ponnusamy has listened and shakes his head. In real life it is not so smooth. || real life is not so SMOOTH
 He is right. We have assumed that every cost is either fixed or variable. || costs: FIXED or VARIABLE
-That the price and the cost per piece do not change. That the product mix stays the same. And that everything that is made is also sold. || PRICE, UNIT COST constant · SAME MIX · MADE = SOLD
+We also assume that the selling price and variable cost per piece do not change, that the product mix, the share of different items sold, stays the same, and that everything made is also sold. || PRICE, UNIT COST constant · SAME MIX · MADE = SOLD
 Still, it is very useful for setting prices, planning the year's budget, and deciding staff bonuses. || USES: PRICING · PROFIT PLANNING · INCENTIVES
 And for us in the bank. If a customer reaches the point only when he sells nine tenths of all he can make, a small bad month is enough, and he cannot pay the instalment. || CREDIT APPRAISAL: can he reach it and still PAY?
-Before our bank case, think for a second: financial accounting or cost and management accounting, which branch does all this belong to? || BREAK-EVEN: which ACCOUNTING? || 6
+One quick theory question before our bank case: does break-even belong to financial accounting, or to cost and management accounting? || BREAK-EVEN: which ACCOUNTING? || 6
 To cost and management accounting. || COST and MANAGEMENT ACCOUNTING
 ## Aravakurichi, Sankaraparani Bank
 Now let us test you in Aravakurichi, among the drumstick trees. At Sankaraparani Bank, Sulaiman wants a loan for a small mill for leaf powder, and Chithra opens her pad. || Sankaraparani Bank, Aravakurichi

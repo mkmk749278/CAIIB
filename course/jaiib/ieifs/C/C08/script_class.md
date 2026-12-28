@@ -154,7 +154,7 @@ N034 · Silver.
 
 > 1 C: "SILVER"
 
-N035 · At least two hundred crore. How much of it in gold?
+N035 · Out of that minimum two hundred crore, how much must be in gold?
 
 > 1 C: "Of Rs 200 crore: gold at least?" · H: 6 s
 
@@ -220,7 +220,7 @@ N049 · Ratan's box is empty, and Deshraj asks him, where do so many coins come 
 
 > 1 C: "The bank at the FAIR?"
 
-N050 · So here is a question for us. We want to stand there with a table for ten days. Must we ask the Reserve Bank?
+N050 · So take a guess: if we want to stand at that fair with a table for ten days, must we ask the Reserve Bank first?
 
 > 1 C: "A table at the fair for 10 days?" · H: 7 s
 
@@ -240,7 +240,7 @@ N054 · Do the banks really reach everybody in this way? The Reserve Bank measur
 
 > 1 C: "FINANCIAL INCLUSION INDEX (FI-Index): RBI, every July, 0 to 100, no base year"
 
-N055 · A counter in a college, open the whole year. Is it temporary, or an outlet?
+N055 · Suppose a bank runs a counter in a college all year round, is that temporary, or a full banking outlet?
 
 > 1 C: "College counter, all year: temporary or OUTLET?" · H: 7 s
 
@@ -350,7 +350,7 @@ N080 · Twenty-four.
 
 > 1 C: "24"
 
-N081 · Second. The two thousand rupee note in twenty twenty-three. Was it demonetised, or withdrawn?
+N081 · Second, in twenty twenty-three, was the two thousand rupee note demonetised, or withdrawn?
 
 > 1 C: "2. Rs 2,000 note, 2023: demonetised or withdrawn?" · H: 7 s
 

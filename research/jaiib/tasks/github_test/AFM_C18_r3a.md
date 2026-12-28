@@ -78,13 +78,13 @@ If they climb, small first and then large, you climb too. Add them. The dollar i
 
 If the points go down, larger number first and smaller number second, you go down too and subtract them. The dollar is cheaper later, so it is at a discount.
 
-So here, twenty and twenty-five, we climb. Eighty-two fifty plus twenty paise is eighty-two seventy. For this the bank buys.
+So here, twenty and twenty-five, we climb. Eighty-two fifty plus twenty paise is eighty-two seventy, which is the bank's buying rate.
 
-Plus twenty-five paise is eighty-two seventy-five. For this it sells.
+Adding twenty-five paise gives eighty-two seventy-five, which is the bank's selling rate.
 
 Now one with two spot prices. Eighty-four, to eighty-four twenty, and the points are forty, forty-five paise.
 
-Left to left, right to right. Eighty-four forty, to eighty-four sixty-five.
+Add the left number to the left buying rate and the right number to the right selling rate, giving eighty-four forty to eighty-four sixty-five.
 
 Look at the gap between buying and selling. It was twenty paise, now it is twenty-five. For a later day the gap is always wider, because more can happen until then.
 
@@ -100,7 +100,7 @@ And now a hard one. Spot is ninety fifty, to ninety seventy. The points are thir
 
 Ninety twenty, to ninety forty-five. The points go down, so you take them off.
 
-In one exam sum, spot was eighty-two fifty, and the points were given as one hundred and one hundred and fifty. Because forex quotes go to four decimal places, those meant ten and fifteen paise, so the answer was eighty-two sixty to eighty-two sixty-five.
+In one exam sum, spot was eighty-two fifty, and the points were given as one hundred and one hundred and fifty. Because forex quotes use four decimal places, those mean point zero one zero zero and point zero one five zero, that is, ten and fifteen paise, so the answer was eighty-two sixty to eighty-two sixty-five.
 
 Isakki asks, how does the bank know what the dollar will cost in March? Can it look into the future? No, it cannot. And it need not.
 
@@ -158,7 +158,7 @@ As a formula. Points divided by spot, times the days of the year, divided by the
 
 There was a sum with a spot of one point two five, points of zero point zero one six five, ninety days, and a year of three hundred and sixty-five. The answer was five point three five per cent.
 
-Now you, a round one. Spot fifty, and the forward for six months is fifty-one. How many per cent a year is this premium? (pause 18 seconds)
+Now you try an easy round-number sum. Spot is fifty, and the six-month forward is fifty-one. How many per cent a year is this premium? (pause 18 seconds)
 
 Four per cent. One by fifty is two per cent, and a year has two half-years.
 

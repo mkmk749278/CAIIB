@@ -1,6 +1,6 @@
 # A21 · "It counts bottles" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 21 of 21 past questions · last two fresh listeners 8.5 / 9 / 9 / 9 and 8 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A6.11 to A6.13 (units of production, sum of the years' digits, sinking fund).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · rules as on 31 December 2026". AS 10; textbook methods. Calculator: basic, 12 digits.
 - Story: Sankari's workshop, Kuttalam: Sankari, Marimuthu, the salesman Mr Rajan, Thenmozhi, Ponnusamy. Case: Moyar Bank, Kotagiri: Fathima, Suresh.
@@ -168,7 +168,7 @@ N038 · Fifty-five.
 
 ## The trap in the third year
 
-N039 · Now watch where most marks are lost. A vehicle for five lakh, no residual value, eight years. The question asks for the third year.
+N039 · Now watch where most marks are lost. Take a vehicle costing five lakh, with no residual value and an eight-year life. The question asks for the third year.
 
 > 1 C: "5,00,000 · nil · 8 years · THIRD year?"
 
@@ -242,7 +242,7 @@ N056 · Now to Sankari's own question. I write depreciation every year, she says
 
 > 1 C: "Depreciation written → money in a box?"
 
-N057 · No. Depreciation keeps the reported profit down, so less cash is taken out by the owner, but the money is not sitting in a box, it has long become lemons, jars and salt.
+N057 · No. Depreciation keeps the reported profit down, so less cash is taken out by the owner, but the money is not sitting in a box. It has long become lemons, jars and salt.
 
 > 1 C: "NO: the money is INSIDE the business, not in a box"
 
@@ -324,7 +324,7 @@ N076 · In words, it is what equal yearly payments grow to with compound interes
 
 > 1 C: "= future value of equal yearly payments (Module B)"
 
-N077 · Unexpected expenses, a bonus for the staff, or repayment of a debt, for which of these do you build a sinking fund?
+N077 · Unexpected expenses, a bonus for the staff, or repayment of a debt: which of these do you build a sinking fund for?
 
 > 1 C: "Unexpected expenses · staff bonus · repaying a DEBT: sinking fund for which?" · H: 8 s
 

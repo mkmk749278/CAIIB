@@ -8,7 +8,7 @@
 ===
 ## Opening
 Move the lunch box a little, Nirmala needs space for her files. She does the taxes for half of Kuttalam, and Sankari's two sheets lie between them. || JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026
-Eighteen thousand a year in equal parts, or twenty thousand in the first year and then less, which depreciation method should Sankari take? || Equal parts, or more at first: which one?
+Eighteen thousand a year in equal parts, or twenty thousand in the first year and less after that, which depreciation method should Sankari choose? || Equal parts, or more at first: which one?
 The answer comes from two people. The repair man, and the taxman. After this class you can say for any asset which method suits it, and why. || The REPAIR man · the TAXMAN
 ## The repair man
 A new machine hardly needs a mechanic. In the fifth year he comes every month. So the repairs go up from year to year. || Repairs: low at first, HIGH later
@@ -58,7 +58,7 @@ No, that is for valuing inventory, the stock of goods. || NO: for STOCK
 One relative of written down value is in a great hurry. It is called double declining balance. || DOUBLE DECLINING BALANCE
 You take the straight line rate and double it, simply two divided by the useful life. With a life of five years, one fifth is twenty per cent a year, so double is forty per cent. || Life 5 years: 1 ÷ 5 = 20% → DOUBLE = 40%
 Then you use it like written down value, on what is left. || on the OPENING book value
-Sankari's computer cost sixty thousand, it lives three years, and nothing is left at the end. One third, doubled, is two thirds. || Computer 60,000 · 3 years · residual nil → rate 2/3
+Sankari's computer cost sixty thousand rupees. It lasts three years, and nothing is left at the end. One third, doubled, is two thirds. || Computer 60,000 · 3 years · residual nil → rate 2/3
 In the first year two thirds of sixty thousand, forty thousand. How much is left in the book? || Year 1: 60,000 × 2 ÷ 3 = 40,000 → left? || 7
 Twenty thousand. || Rs 20,000
 And the depreciation of the second year is two thirds of twenty thousand. || Year 2: 2/3 of 20,000
@@ -72,7 +72,7 @@ Now that we have covered the methods, what if a business buys an asset in the mi
 In accounting, you simply count the months the asset was used. October to March is six months, so you charge half of the yearly depreciation. || ACCOUNTS: by the months (or days) → 6 ÷ 12 = HALF
 The car cost ten lakh, and the yearly rate is ten per cent, straight line. What is the first year's amount? || 10,00,000 · 10% straight line · from 1 October: year 1? || 11
 Fifty thousand. || 1,00,000 × 6 ÷ 12 = Rs 50,000
-An asset comes on the first of January. How many months count up to March? || From 1 JANUARY to 31 March: months? || 7
+An asset is bought on the first of January. How many months count up to March? || From 1 JANUARY to 31 March: months? || 7
 Three. || 3 of 12
 ## Changing your mind
 One last rule before we practise: after three years, Sankari wants to change from one method to the other. Is she allowed to do that? || Change of METHOD: allowed?
@@ -84,7 +84,7 @@ Only for the future. || FUTURE only (prospective)
 Now let us test you in the tea hills. At Pykara Bank in Gudalur, Ambika looks at a tea factory's plan, and Jamal at its tax papers. || Pykara Bank, Gudalur
 The factory uses straight line for its rolling machines, and the owner complains that the later years are too heavy. Why? || Straight line on machines, late years heavy: why? || 11
 The depreciation stays the same, and the repairs rise. || same depreciation + RISING repairs
-Which method would even this out, asks Jamal? || Which method evens it out? || 6
+Jamal asks: which method would even this out? || Which method evens it out? || 6
 Written down value. || WDV
 The factory also holds a fifteen-year lease on a godown. Which method there? || 15-year LEASE on a godown: method? || 7
 Straight line. || STRAIGHT LINE
@@ -96,7 +96,7 @@ Written down value. || WDV
 Second. Which method suits an asset with heavy repairs in its later years? || 2. Heavy repairs LATER: which method? || 7
 Written down value again. || WDV
 Third. Does AS Ten allow only one method? || 3. AS 10: only one method? || 6
-No, a variety of methods. || NO: a VARIETY
+No, it allows a variety of methods. || NO: a VARIETY
 Fourth. A car is bought on the first of October. What part of the yearly depreciation goes into the accounts of the first year? || 4. Car bought 1 October: which part of the year? || 8
 Half. || HALF (6 of 12 months)
 Fifth. Which one of the two is simpler, and spreads the cost evenly? || 5. Simple, cost spread EVENLY: which? || 6

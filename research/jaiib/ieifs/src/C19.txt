@@ -17,10 +17,10 @@ In eighteen fifty came the first one for ships, fire and goods. Triton, also in 
 In nineteen twelve there was a law only for life insurance. In nineteen thirty-eight came the main law for both, the Insurance Act, and it still holds. || 1912: law for LIFE only · 1938: INSURANCE ACT, life + general
 After independence there were more than two hundred small insurers, and many cheated. So the government took them all. || 245 insurers and societies
 On the first of September, nineteen fifty-six, the Life Insurance Corporation was born, LIC. The government gave five crore rupees. || LIC: 1 SEPTEMBER 1956 · LIC Act, 1956 · capital Rs 5 CRORE from the Government
-Sixteen years later came general insurance. In seventy-two all general insurers were brought under one holding company, GIC, with four subsidiaries. || 1972: GENERAL INSURANCE nationalised → GIC + 4 subsidiaries
+Sixteen years later came general insurance. In nineteen seventy-two all general insurers were brought under one parent holding company, the General Insurance Corporation, or GIC, with four subsidiaries under it. || 1972: GENERAL INSURANCE nationalised → GIC + 4 subsidiaries
 For a long time these two were alone. In ninety-three the government asked R. N. Malhotra, is this still good? || 1993: R. N. MALHOTRA COMMITTEE
 He said, let private firms in, with at least a hundred crore of capital. The government should keep only half of LIC and GIC. || MALHOTRA: private firms in, capital Rs 100 CRORE · Government's share down to 50%
-The post office may sell life insurance in the villages. And GIC should not hold more than five per cent of any one company. || POSTAL LIFE INSURANCE in villages · GIC: at most 5% in one company
+The post office may sell life insurance in the villages. And when GIC invests in company shares, it should not hold more than five per cent of any one company. || POSTAL LIFE INSURANCE in villages · GIC: at most 5% in one company
 In the exam, these numbers are often twisted, fifty per cent becomes eighty, a hundred crore becomes two hundred, and five per cent becomes ten. || Wrong options: 80% · 200 crore · 10%
 And he recommended setting up an independent regulator. It was created by law in nineteen ninety-nine, and began work in April two thousand. Today we call it IRDAI, the Insurance Regulatory and Development Authority of India. || IRDA ACT, 1999 · in force 19 APRIL 2000 → IRDAI, INSURANCE REGULATORY AND DEVELOPMENT AUTHORITY OF INDIA
 From that day LIC and GIC were not alone any more. New firms came, and the customer could choose. || End of the MONOPOLY → competition, choice
@@ -37,7 +37,7 @@ It went up like a staircase. Twenty-six per cent, then forty-nine, then seventy-
 And in December twenty twenty-five a new law made it one hundred. The law is called Sabka Bima Sabki Raksha. Insurance for all, protection for all. || 100% since December 2025: SABKA BIMA SABKI RAKSHA ACT, 2025
 Older question papers have seventy-four as the answer. If a hundred is there, take a hundred. || Old answer: 74%
 Middlemen like insurance brokers, surveyors and corporate agents got this earlier: for these insurance intermediaries, one hundred per cent foreign ownership has been allowed since twenty nineteen under the automatic route, without prior government approval. || INTERMEDIARIES (brokers, surveyors): 100%, AUTOMATIC ROUTE, since 2019
-When a large part of an insurer's shares changes hands, IRDAI must agree. The line was one per cent, and the new law made it five. || Transfer of shares: IRDAI's approval above 5% (old: 1%)
+Another ownership rule is about share transfers: when a large part of an insurer's shares changes hands, IRDAI must agree, and the new law raised that line from one per cent to five. || Transfer of shares: IRDAI's approval above 5% (old: 1%)
 And how much capital must an insurer have? A hundred crore, for life, for general and for health. || CAPITAL: Rs 100 CRORE: life, general, health
 Two hundred crore, if it insures only other insurers. That is a reinsurer. || Rs 200 CRORE: REINSURER (insures the insurers)
 How much of an Indian insurance company may foreigners own today? || FDI in insurance companies today? || 6

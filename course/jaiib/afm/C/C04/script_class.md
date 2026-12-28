@@ -1,6 +1,6 @@
 # C04 · "Can you pay on Monday?" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 38 of 38 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 9 / 9 / 1 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C2.5 (current ratio, quick ratio and the sums around them).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module C · May / June 2027 · rules as on 31 December 2026". General knowledge; every sum solved in two ways, on a basic calculator.
 - Story: Porunai Bank, Tenkasi: Sankari, Zakira, Thenmozhi. Case: Kothaiyar Bank, Kulasekharam: Jessy, Anas.
@@ -28,7 +28,7 @@ N004 · What will turn into money within a year? Cash, the bank account, the deb
 
 > 1 C: "CURRENT ASSETS: cash, bank, debtors, stock, prepaid expenses = 6,00,000"
 
-N005 · And what must be paid within a year? The dealer, the overdraft, the bills. Current liabilities, three lakh.
+N005 · And what must be paid within a year? The dealer, the overdraft, and the bills, together these are current liabilities, and they total three lakh.
 
 > 1 C: "CURRENT LIABILITIES: creditors, overdraft, bills payable = 3,00,000"
 
@@ -52,7 +52,7 @@ N010 · Keep these two apart. The ratio divides, the working capital subtracts.
 
 > 1 C: "÷ ratio · − working capital"
 
-N011 · Current assets fifty thousand, current liabilities twenty thousand. The current ratio?
+N011 · Current assets are fifty thousand and current liabilities are twenty thousand. What is the current ratio?
 
 > 1 C: "50,000 ÷ 20,000 = ?" · H: 8 s
 
@@ -130,7 +130,7 @@ N029 · One to one.
 
 > 1 C: "90,000 ÷ 90,000 = 1 : 1"
 
-N030 · With no stock at all, current assets are two lakh, and current liabilities are eighty thousand. What is the quick ratio?
+N030 · With no stock or prepaid expenses at all, current assets are two lakh, and current liabilities are eighty thousand. What is the quick ratio?
 
 > 1 C: "assets 2,00,000 · liabilities 80,000 · NO stock: QUICK?" · H: 9 s
 
@@ -220,7 +220,7 @@ N050 · Two. Fifty thousand divided by one lakh is a half, plus one point five.
 
 ## When they give you the working capital
 
-N051 · Another family of sums gives you the difference instead of the stock. Ratio two to one, working capital sixty thousand.
+N051 · Another family of sums gives you the working capital, the difference, instead of the stock. Say the ratio is two to one and working capital is sixty thousand.
 
 > 1 C: "CURRENT RATIO 2 : 1 · WORKING CAPITAL 60,000"
 
@@ -374,7 +374,7 @@ N087 · How old is the stock?
 
 ## Five questions, the way the paper asks them
 
-N088 · Clear the calculator, press C, and go. First. The formula of the current ratio?
+N088 · Clear the calculator, press C, and go. First, what is the formula for the current ratio?
 
 > 1 C: "1. CURRENT RATIO = ?" · H: 7 s
 

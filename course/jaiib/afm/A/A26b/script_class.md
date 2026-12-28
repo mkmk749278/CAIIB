@@ -48,7 +48,7 @@ N009 · Not if the manager is involved.
 
 > 1 C: "NO: not if INVOLVED"
 
-N010 · And every quarter the Audit Committee of the Board looks at a summary.
+N010 · And every quarter, the Audit Committee of the Board reviews a summary of all these concurrent audit findings.
 
 > 1 C: "every QUARTER → AUDIT COMMITTEE of the Board (ACB)"
 
@@ -62,7 +62,7 @@ N012 · Concurrent audit.
 
 ## Not too long, not too close
 
-N013 · Often it is a firm from outside. In one branch it may stay for three years, in the whole bank for five.
+N013 · Often, the concurrent auditor is a firm from outside, and it may stay in one branch for three years and in the whole bank for five.
 
 > 1 C: "external concurrent auditor: ONE BRANCH 3 years · the BANK 5 years"
 
@@ -116,7 +116,7 @@ N025 · His opinion is whether they give a true and fair view, and whether laws 
 
 > 1 C: "TRUE AND FAIR VIEW · laws, standards · controls"
 
-N026 · In a bank, he looks closely at loans and advances, along with key Reserve Bank compliance rules like priority sector lending, reserve ratios such as C-R-R and S-L-R, and capital adequacy, to check whether guidelines were followed.
+N026 · In a bank, he looks closely at loans and advances, and checks key Reserve Bank guidelines like priority sector lending, reserve ratios such as C-R-R and S-L-R, and capital adequacy.
 
 > 1 C: "LOANS · PRIORITY SECTOR · CRR · SLR · CAPITAL · RBI rules"
 
@@ -162,15 +162,15 @@ N036 · And who takes the decision in the bank? In a private bank, the owners. T
 
 > 1 C: "PRIVATE bank: SHAREHOLDERS at the ANNUAL GENERAL MEETING (AGM)"
 
-N037 · In a public sector bank, the Board chooses, together with its Audit Committee, from a list of the Reserve Bank.
+N037 · In a public sector bank, the Board and its Audit Committee choose from a list given by the Reserve Bank.
 
 > 1 C: "PUBLIC SECTOR bank: BOARD / Audit Committee, from the RBI's list"
 
-N038 · In any other company, it is again the shareholders. That is under section one hundred and thirty-nine of the Companies Act.
+N038 · Just to compare, in any other company it is again the shareholders, under section one hundred and thirty-nine of the Companies Act.
 
 > 1 C: "other COMPANIES: SHAREHOLDERS at the AGM (Companies Act, section 139)"
 
-N039 · For every vacancy, the bank sends the Reserve Bank at least two names, in order of preference.
+N039 · Coming back to banks, for every vacancy the bank sends the Reserve Bank at least two names, in order of preference.
 
 > 1 C: "at least 2 FIRMS for every vacancy, in order of preference"
 
@@ -276,11 +276,11 @@ N063 · No. It is submitted in addition to the short report.
 
 > 1 C: "NO: in ADDITION"
 
-N064 · The Board reads this long report, adds its own comments, and must send it to the Reserve Bank within sixty days.
+N064 · The Board reads this long report, adds its own comments, and must send it to the Reserve Bank within sixty days of receiving it.
 
 > 1 C: "LFAR + views of the Board → RBI within 60 DAYS"
 
-N065 · The accounts themselves also go to the Reserve Bank, with the auditor's report, in three copies. Within three months of the end of the year.
+N065 · The accounts themselves also go to the Reserve Bank, with the auditor's report, in three copies within three months of the end of the year.
 
 > 1 C: "ACCOUNTS + audit report: 3 COPIES to RBI within 3 MONTHS (can be extended by 3 more)"
 

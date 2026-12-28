@@ -82,7 +82,7 @@ Eight lakh eighty thousand. || 14,80,000 − 6,00,000 = Rs 8,80,000
 Selling and office expenses two lakh, other expenses thirty thousand. The net profit? || − 2,00,000 − 30,000: net profit? || 9
 Six lakh fifty thousand. || Rs 6,50,000
 Hamza forgot to count chairs worth forty thousand in the closing stock. What is the true net profit? || Closing stock was 40,000 TOO LOW: true net profit? || 11
-Six lakh ninety thousand. || + 40,000 = Rs 6,90,000
+Six lakh ninety thousand, because adding forty thousand to closing stock lowers the cost of goods sold and raises profit by forty thousand. || + 40,000 = Rs 6,90,000
 The owner takes sixty thousand home from the shop. Does Hamza take it off the profit? || DRAWINGS 60,000: deduct from profit? || 8
 No. Drawings reduce the capital, not the profit. || NO: from CAPITAL
 ## Five questions, the way the paper asks them
@@ -101,7 +101,7 @@ Lay the calculator face down. Which three lines did you use? || M: COGS = openin
 Cost of goods sold, gross profit, net profit. || COGS · GROSS · NET
 Twenty per cent on sales. Which figure do you take as one hundred? || 20% ON SALES: what is 100? || 6
 The sales. || SALES = 100
-Sankari still looks at her palm. Not bad, says Zakira, but for ten lakh I need more than one woman with a good heart. || a loan of ten lakh: only ONE person behind it?
+Sankari still looks at her palm. Not bad, says Zakira at the bank, but for a ten-lakh loan I need more than one woman with a good heart. || a loan of ten lakh: only ONE person behind it?
 If you break your leg tomorrow, who runs the business? Who signs? Who pays us? || What if she cannot work?
 Then we make a company, says Marimuthu, as if it were tea. Zakira looks at him. Which kind? || WHICH KIND of company?
 Keep that profit figure on your palm for now, we will answer Zakira's question next time. || What does a company change?

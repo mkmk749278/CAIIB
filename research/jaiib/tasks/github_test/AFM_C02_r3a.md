@@ -66,7 +66,7 @@ For the second decision you need a map of the sources. Some money is in the hous
 
 Inside the business is the profit that nobody took out, called retained earnings, plus the amount set aside as depreciation, because depreciation is only a book entry and no cash actually leaves the business.
 
-Outside the business is everything else. Shares, debentures and loans. Public deposits, an overdraft and factoring. And the credit that the garlic dealer gives, called trade credit.
+Outside the business comes everything else. Shares, debentures and loans. Public deposits and an overdraft. Factoring, which means selling unpaid bills for cash. And the credit that the garlic dealer gives, called trade credit.
 
 Debentures, trade credit, factoring, retained earnings. Which one comes from inside? (pause 7 seconds)
 
@@ -92,7 +92,7 @@ If the paper asks for the aims of financial management, you name both. If it ask
 
 Wealth maximisation.
 
-And what belongs to a finance manager's work? Good use of the money, sound investments, the right capital structure, and filing statutory returns with the authorities on time.
+To reach that goal of wealth maximisation, a finance manager handles four core duties: good use of the money, sound investments, the right capital structure, and filing statutory returns with the authorities on time.
 
 Is it also his work that everybody comes to the factory each morning? (pause 6 seconds)
 
@@ -126,7 +126,7 @@ But listen to the word expected. It is not promised. If it were promised, there 
 
 So what she demands has two parts. What she gets without any risk, and something on top for each fear.
 
-The fear about the business itself, about too many loans, about selling in a hurry, about people who do not pay.
+Those fears cover the business itself, taking on too many loans, having to sell in a hurry, and dealing with people who do not pay.
 
 Does a higher risk promise a higher return? (pause 6 seconds)
 
@@ -148,9 +148,9 @@ Does it help against the second one too? (pause 6 seconds)
 
 No.
 
-Four famous theories grew out of this, and the paper asks what each one says. Markowitz said, mix things that do not all fall at the same time, and your risk comes down. Portfolio theory.
+Four famous finance theories are tested in this chapter, and the paper asks what each one says. Markowitz said, mix things that do not all fall at the same time, and your risk comes down. Portfolio theory.
 
-Then came a formula. The market moves by one, and how much does my share move? This number is called beta.
+Then came a formula based on beta: if the overall market moves by one per cent, how much does my share move?
 
 The return that I may expect is the safe rate, plus beta times what the market pays above the safe rate. The capital asset pricing model.
 

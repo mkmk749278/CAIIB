@@ -138,7 +138,7 @@ Wrong. That is a wet lease.
 
 Now let us see what is written in Stella's lease agreement: who the two parties are, the exact machines with their numbers, how long the lease runs, and how much rent she pays.
 
-Who repairs, who insures, who pays the tax. Whether she may pass them on.
+It also states who handles repairs, insurance, and tax, and whether she may pass the machines on.
 
 And what happens in the end. Return them, go on renting, or buy them.
 
@@ -148,7 +148,7 @@ If she leaves a finance lease early, she must normally pay the rest of the rents
 
 Such a contract binds both. It can be for a flat, a shop or a machine, and it is not only for companies.
 
-Many look for an equipment leasing act. India has none.
+Now, which Indian law covers this agreement? Many look for an equipment leasing act, but India has none.
 
 For machines, the Contract Act of eighteen seventy-two applies, with its rules on bailment. Bailment means, I give you a thing, and you give it back.
 
@@ -158,7 +158,7 @@ If a house is leased for more than one year, the lease must be registered.
 
 And the GST? Renting out a machine counts as a service. The rate is the same as if you had sold the thing.
 
-A business that rents may normally take this tax back as input tax credit.
+The lessee business that rents the machine may normally take this tax back as input tax credit.
 
 Which act applies to the lease of a machine? (pause 8 seconds)
 
@@ -194,7 +194,7 @@ Depreciation, and interest.
 
 In a finance lease, whose balance sheet shows the machine as an asset? (pause 7 seconds)
 
-In those of the lessee.
+The lessee's balance sheet.
 
 And who claims the depreciation for income tax? (pause 7 seconds)
 
@@ -218,7 +218,7 @@ To bring both years of rent into today's money at seven per cent, we multiply th
 
 Second way, buy. One lakh goes out today. Over two years, depreciation is fifty thousand a year, which at thirty per cent tax saves fifteen thousand every year.
 
-Multiply fifteen thousand by the same one point eight zero eight factor, and you save twenty-seven thousand one hundred and twenty in today's money. So buying costs seventy-two thousand eight hundred and eighty.
+Multiply fifteen thousand by the same one point eight zero eight factor, and you save twenty-seven thousand one hundred and twenty in today's money. Subtract that from the one lakh outlay, and buying costs seventy-two thousand eight hundred and eighty.
 
 Seventy-five thousand nine hundred and thirty-six for the lease, seventy-two thousand eight hundred and eighty for buying. What do you advise? (pause 8 seconds)
 

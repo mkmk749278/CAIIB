@@ -9,7 +9,7 @@
 ## Opening
 Hop into the jeep, all of you, but do not start it because we only need its dashboard to understand how a mutual fund shows its risk and value. || JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026
 Asif's fund has a dial like this too, and its needle is on red. It says how dangerous the fund is, and not how good. That is the risk-o-meter. || RISK-O-METER: how much RISK, not how good
-And the number that changes every morning is the net asset value, the fund's assets minus its liabilities, divided by the number of units. || NET ASSET VALUE (NAV) = (assets − liabilities) ÷ units
+And the number that updates every working day is the net asset value, the fund's assets minus its liabilities, divided by the number of units. || NET ASSET VALUE (NAV) = (assets − liabilities) ÷ units
 We begin with this number, because it is a sum in the exam. Then costs, then the needle, then the ways to pay in, and at last, what did it bring me? || 1. NAV 2. Costs 3. The needle 4. Paying in 5. Return
 ## The number of the morning
 The fund has shares worth ninety-eight lakh, and four lakh in cash. It owes two lakh. And there are five lakh units. || Shares 98 lakh + cash 4 lakh − owes 2 lakh · 5 lakh units
@@ -18,14 +18,14 @@ So one unit is worth twenty rupees today. || NAV = Rs 20
 It must be on the website by eleven at night on every working day. || PUBLISHED: by 11 PM every business day (old: 9 PM)
 For equity funds it is rounded to two decimal places; for debt funds and index funds, to four. || DECIMALS: share funds 2 · debt and index funds 4
 And at which NAV does Asif buy? At the NAV of the day his money actually reaches the fund, with the cut-off time at three in the afternoon. || Value of the day the MONEY ARRIVES, before 3 PM
-Only a liquid fund closes its counter earlier, at half past one. || LIQUID FUND: cut-off 1:30 PM
+Only a liquid fund, which is a very short-term debt fund, closes its counter earlier, at half past one. || LIQUID FUND: cut-off 1:30 PM
 A fund has forty-nine lakh in shares, three lakh in cash, and owes two lakh. There are two lakh units. What is the net asset value? || (49 + 3 − 2) ÷ 2 = ? || 16
 Twenty-five rupees. || 50 ÷ 2 = Rs 25
-To how many decimal places for a debt fund? || Debt fund: decimals? || 6
+To how many decimal places is the NAV rounded for a debt fund? || Debt fund: decimals? || 6
 Four. || 4
 ## What does it cost?
 The fund manager has to be paid too. Every day a small fee is taken from the fund. This is the expense ratio. || EXPENSE RATIO: yearly cost in % of the pot
-There is an upper limit for it, and the new rules have made it cleaner. It is now called base expense ratio, and taxes are charged separately. || Since April 2026: BASE EXPENSE RATIO, taxes counted apart
+SEBI sets an upper limit for it, and the new rules have made it cleaner: it is now called base expense ratio, and taxes are charged separately. || Since April 2026: BASE EXPENSE RATIO, taxes counted apart
 For an index fund it is at most zero point nine per cent. || INDEX FUND: at most 0.90%
 Then there was a fee for coming in, the entry load. It is forbidden since two thousand nine. || ENTRY LOAD: abolished, AUGUST 2009
 A fee for going out is allowed, the exit load. Often one per cent, if you leave within a year. || EXIT LOAD: allowed, often 1% within a year
@@ -36,7 +36,7 @@ The entry load. || ENTRY LOAD
 Who gets the exit load? || Exit load goes to? || 6
 The scheme, that is the other investors. || THE SCHEME
 ## The needle
-Now look at the dial. It has six levels. It begins with low, and then low to moderate. || 1. LOW · 2. LOW TO MODERATE
+Now let us go through the risk-o-meter's six levels, starting with low, and then low to moderate. || 1. LOW · 2. LOW TO MODERATE
 Then moderate, and moderately high. Then high, and at the end very high. || 3. MODERATE · 4. MODERATELY HIGH · 5. HIGH · 6. VERY HIGH
 Until twenty twenty there were five. Very high is new since January twenty twenty-one. || SIX levels since JANUARY 2021 (old: five)
 It is checked every month against the fund's actual portfolio, and shown within ten days. || Checked every MONTH, shown within 10 days
@@ -52,7 +52,7 @@ Very high. || VERY HIGH
 Interest rates rise and the bond fund falls. Which risk is this? || Rates rise, bond fund falls: which risk? || 7
 Interest rate risk. || INTEREST RATE RISK
 ## Paying in, moving, taking out
-Asif pays five hundred on the fifth of every month. That is a systematic investment plan, S-I-P. || SYSTEMATIC INVESTMENT PLAN (SIP): a fixed sum at fixed times
+Now let us look at the ways to invest: Asif pays five hundred on the fifth of every month, and that is a systematic investment plan, S-I-P. || SYSTEMATIC INVESTMENT PLAN (SIP): a fixed sum at fixed times
 Now see what happens. He gets many units when they are cheap, and few when they are costly. So he does not have to guess the right day. || Cheap → MANY units · costly → FEW: RUPEE COST AVERAGING
 Let us count. Three times a thousand rupees. The unit costs ten, then twenty, then twenty-five. || Rs 1,000 at 10 · at 20 · at 25
 He gets a hundred, then fifty, then forty. Together a hundred and ninety units for three thousand rupees. || 100 + 50 + 40 = 190 units for Rs 3,000
@@ -83,7 +83,7 @@ Use your calculator: one lakh became one lakh forty-six thousand four hundred an
 Ten per cent a year. || 1.4641 → 1.21 → 1.10 → 10%
 ## Srikakulam, Vamsadhara Commercial Bank
 Now let us test this with one customer who asks everything. In Srikakulam, Rizwan sits with him at Vamsadhara Commercial Bank, and Padma listens. || Vamsadhara Commercial Bank, Srikakulam
-A clerk demands two per cent for coming into the fund. Right? || 2% entry load: right? || 6
+A clerk demands two per cent just for entering the fund, is that allowed? || 2% entry load: right? || 6
 No, there is no entry load. || NO
 He leaves after five months with fifty thousand rupees. The exit load is one per cent. What does he pay? || 1% of Rs 50,000 = ? || 9
 Five hundred rupees. || Rs 500

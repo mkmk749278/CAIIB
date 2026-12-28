@@ -38,7 +38,7 @@ A20b narration, exactly as spoken (pauses marked in brackets; the voice does not
 
 Move the lunch box a little, Nirmala needs space for her files. She does the taxes for half of Kuttalam, and Sankari's two sheets lie between them.
 
-Eighteen thousand a year in equal parts, or twenty thousand in the first year and then less, which depreciation method should Sankari take?
+Eighteen thousand a year in equal parts, or twenty thousand in the first year and less after that, which depreciation method should Sankari choose?
 
 The answer comes from two people. The repair man, and the taxman. After this class you can say for any asset which method suits it, and why.
 
@@ -126,7 +126,7 @@ You take the straight line rate and double it, simply two divided by the useful 
 
 Then you use it like written down value, on what is left.
 
-Sankari's computer cost sixty thousand, it lives three years, and nothing is left at the end. One third, doubled, is two thirds.
+Sankari's computer cost sixty thousand rupees. It lasts three years, and nothing is left at the end. One third, doubled, is two thirds.
 
 In the first year two thirds of sixty thousand, forty thousand. How much is left in the book? (pause 7 seconds)
 
@@ -152,7 +152,7 @@ The car cost ten lakh, and the yearly rate is ten per cent, straight line. What 
 
 Fifty thousand.
 
-An asset comes on the first of January. How many months count up to March? (pause 7 seconds)
+An asset is bought on the first of January. How many months count up to March? (pause 7 seconds)
 
 Three.
 
@@ -172,7 +172,7 @@ The factory uses straight line for its rolling machines, and the owner complains
 
 The depreciation stays the same, and the repairs rise.
 
-Which method would even this out, asks Jamal? (pause 6 seconds)
+Jamal asks: which method would even this out? (pause 6 seconds)
 
 Written down value.
 
@@ -194,7 +194,7 @@ Written down value again.
 
 Third. Does AS Ten allow only one method? (pause 6 seconds)
 
-No, a variety of methods.
+No, it allows a variety of methods.
 
 Fourth. A car is bought on the first of October. What part of the yearly depreciation goes into the accounts of the first year? (pause 8 seconds)
 

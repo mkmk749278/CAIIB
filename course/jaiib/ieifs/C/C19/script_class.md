@@ -1,6 +1,6 @@
 # C19 · "The brown paper from 1988" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 22 of 22 past questions · last two fresh listeners 8 / 8 / 9 / 8.5 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C7.1 to C7.5 (insurance: history, foreign investment and capital, size, penetration and density, players).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · rules as on 31 December 2026".
 - Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customer: Rafiq. Case: Gomti Mercantile Bank, Sitapur: Shalini, Raghuvir.
@@ -48,7 +48,7 @@ N009 · On the first of September, nineteen fifty-six, the Life Insurance Corpor
 
 > 1 C: "LIC: 1 SEPTEMBER 1956 · LIC Act, 1956 · capital Rs 5 CRORE from the Government"
 
-N010 · Sixteen years later came general insurance. In seventy-two all general insurers were brought under one holding company, GIC, with four subsidiaries.
+N010 · Sixteen years later came general insurance. In nineteen seventy-two all general insurers were brought under one parent holding company, the General Insurance Corporation, or GIC, with four subsidiaries under it.
 
 > 1 C: "1972: GENERAL INSURANCE nationalised → GIC + 4 subsidiaries"
 
@@ -60,7 +60,7 @@ N012 · He said, let private firms in, with at least a hundred crore of capital.
 
 > 1 C: "MALHOTRA: private firms in, capital Rs 100 CRORE · Government's share down to 50%"
 
-N013 · The post office may sell life insurance in the villages. And GIC should not hold more than five per cent of any one company.
+N013 · The post office may sell life insurance in the villages. And when GIC invests in company shares, it should not hold more than five per cent of any one company.
 
 > 1 C: "POSTAL LIFE INSURANCE in villages · GIC: at most 5% in one company"
 
@@ -126,7 +126,7 @@ N028 · Middlemen like insurance brokers, surveyors and corporate agents got thi
 
 > 1 C: "INTERMEDIARIES (brokers, surveyors): 100%, AUTOMATIC ROUTE, since 2019"
 
-N029 · When a large part of an insurer's shares changes hands, IRDAI must agree. The line was one per cent, and the new law made it five.
+N029 · Another ownership rule is about share transfers: when a large part of an insurer's shares changes hands, IRDAI must agree, and the new law raised that line from one per cent to five.
 
 > 1 C: "Transfer of shares: IRDAI's approval above 5% (old: 1%)"
 

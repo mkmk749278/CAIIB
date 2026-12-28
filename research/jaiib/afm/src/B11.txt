@@ -20,9 +20,9 @@ And the checking is done by the auditor. He writes whether the accounts are true
 Who presents the accounts to the shareholders, the auditor or the board? || Who LAYS the accounts before the AGM? || 6
 The board. || BOARD OF DIRECTORS
 ## What belongs to the set
-Page through the report. Balance sheet. Statement of profit and loss. Then the cash flow statement. || FINANCIAL STATEMENTS, section 2(40): 1. BALANCE SHEET 2. PROFIT AND LOSS 3. CASH FLOW
+When you flip through the report, you see the balance sheet, the statement of profit and loss, and then the cash flow statement. || FINANCIAL STATEMENTS, section 2(40): 1. BALANCE SHEET 2. PROFIT AND LOSS 3. CASH FLOW
 If the company follows Ind A-S, a page on how the owners' money changed. Statement of changes in equity. || 4. STATEMENT OF CHANGES IN EQUITY (if applicable)
-And at the end forty pages of notes. Do they belong to the accounts, or are they only an explanation? || NOTES TO ACCOUNTS: part of the statements? || 7
+At the end sit forty pages of notes, and think for a moment before I tell you: do they belong to the accounts, or are they only an explanation? || NOTES TO ACCOUNTS: part of the statements? || 7
 They belong to them. A balance sheet without its notes is not complete. || 5. EXPLANATORY NOTES: an INTEGRAL part
 Notes break down each figure, state the accounting policies, and disclose important items that do not appear in any column. || notes: break-up · POLICIES · DISCLOSURES
 Now two sheets that you will not find there. The cost sheet, which says what one bag of cement costs. And the funds flow statement. || NOT in the set: ✗ COST SHEET · ✗ FUNDS FLOW STATEMENT
@@ -66,7 +66,7 @@ It goes up. || UP
 In a Division two balance sheet, what comes first? || DIVISION II: what comes FIRST? || 6
 Assets. || ASSETS
 ## The numbers with a story
-Before the case, let us walk through the Ind A-S numbers that the paper asks in this chapter. Most of them you have met. Ind A-S one is the presentation itself. || Ind AS 1: PRESENTATION OF FINANCIAL STATEMENTS
+Before we look at the case, let us quickly revise the key Ind A-S numbers tested in this chapter, starting with Ind A-S one on presentation. || Ind AS 1: PRESENTATION OF FINANCIAL STATEMENTS
 Ind A-S one names the full set of statements, allows no extraordinary items, and gives no fixed format, that layout comes from Schedule Three. || Ind AS 1: complete set · NO extraordinary items · no rigid FORMAT
 And if a company changes its accounting policy retrospectively, it must show a third balance sheet from the start of the comparative period. || policy changed RETROSPECTIVELY → + OPENING balance sheet
 One hundred and ten is the family again, consolidation. The test is control, and control has three parts. || Ind AS 110: CONSOLIDATED STATEMENTS: CONTROL = 3 parts
@@ -81,7 +81,7 @@ One hundred and thirteen says what fair value is. The price that you would get i
 The costs of selling are not taken off. And there are three levels. A price from the market, a price drawn from similar things, and, if nothing else is there, the company's own estimate. || TRANSACTION COSTS not deducted · LEVEL 1: market price · LEVEL 2: observable inputs · LEVEL 3: own estimate
 It applies to both physical assets and financial instruments alike, whenever another standard asks for fair value. || FINANCIAL and NON-FINANCIAL items
 And Ind A-S one hundred and seven covers disclosures for financial instruments like loans and shares, how important they are for the company, and the risks around them: credit risk, liquidity risk, and market risk. || Ind AS 107: FINANCIAL INSTRUMENTS: DISCLOSURES: significance + CREDIT, LIQUIDITY, MARKET RISK
-Seven has the cash flow. Twenty-nine is for countries where prices run wild, hyperinflation. || Ind AS 7: CASH FLOWS · Ind AS 29: HYPERINFLATIONARY ECONOMIES
+Ind A-S seven covers the cash flow statement, and Ind A-S twenty-nine deals with hyperinflation, for countries where prices run wild. || Ind AS 7: CASH FLOWS · Ind AS 29: HYPERINFLATIONARY ECONOMIES
 One hundred and three, one hundred and ten, one hundred and thirteen. Which one is about control? || Ind AS 103 · 110 · 113: CONTROL? || 8
 One hundred and ten. || Ind AS 110
 ## Omalur, Sarabanga Bank

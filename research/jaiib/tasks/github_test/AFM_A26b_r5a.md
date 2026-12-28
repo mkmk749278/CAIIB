@@ -54,13 +54,13 @@ To the manager as well? Always? (pause 7 seconds)
 
 Not if the manager is involved.
 
-And every quarter the Audit Committee of the Board looks at a summary.
+And every quarter, the Audit Committee of the Board reviews a summary of all these concurrent audit findings.
 
 Which audit runs along with the daily work and reports faults at once? (pause 7 seconds)
 
 Concurrent audit.
 
-Often it is a firm from outside. In one branch it may stay for three years, in the whole bank for five.
+Often, the concurrent auditor is a firm from outside, and it may stay in one branch for three years and in the whole bank for five.
 
 It can also be a retired officer of the bank, but not above the age of seventy.
 
@@ -86,7 +86,7 @@ Who prepares the accounts, he asks Thenmozhi. You, she says. No. The bank prepar
 
 His opinion is whether they give a true and fair view, and whether laws and standards were followed. He also looks at the controls.
 
-In a bank, he looks closely at loans and advances, along with key Reserve Bank compliance rules like priority sector lending, reserve ratios such as C-R-R and S-L-R, and capital adequacy, to check whether guidelines were followed.
+In a bank, he looks closely at loans and advances, and checks key Reserve Bank guidelines like priority sector lending, reserve ratios such as C-R-R and S-L-R, and capital adequacy.
 
 His report is printed with the accounts, so everybody can read it.
 
@@ -108,11 +108,11 @@ The Reserve Bank. Always before, never after.
 
 And who takes the decision in the bank? In a private bank, the owners. The shareholders, at their yearly meeting.
 
-In a public sector bank, the Board chooses, together with its Audit Committee, from a list of the Reserve Bank.
+In a public sector bank, the Board and its Audit Committee choose from a list given by the Reserve Bank.
 
-In any other company, it is again the shareholders. That is under section one hundred and thirty-nine of the Companies Act.
+Just to compare, in any other company it is again the shareholders, under section one hundred and thirty-nine of the Companies Act.
 
-For every vacancy, the bank sends the Reserve Bank at least two names, in order of preference.
+Coming back to banks, for every vacancy the bank sends the Reserve Bank at least two names, in order of preference.
 
 Who appoints the statutory auditor of a private sector bank? (pause 8 seconds)
 
@@ -162,9 +162,9 @@ Does the long one replace the short one? (pause 7 seconds)
 
 No. It is submitted in addition to the short report.
 
-The Board reads this long report, adds its own comments, and must send it to the Reserve Bank within sixty days.
+The Board reads this long report, adds its own comments, and must send it to the Reserve Bank within sixty days of receiving it.
 
-The accounts themselves also go to the Reserve Bank, with the auditor's report, in three copies. Within three months of the end of the year.
+The accounts themselves also go to the Reserve Bank, with the auditor's report, in three copies within three months of the end of the year.
 
 And if the statutory auditor's work is found unsatisfactory, the bank must report this to the Reserve Bank within two months after the audit.
 

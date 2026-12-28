@@ -9,7 +9,7 @@
 ## Opening
 Close the window, the monsoon is blowing the pages about. Thenmozhi has the thick chapter open, and on its first page stands the name of a town in Switzerland. || JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · Rules as on 31 December 2026
 In Basel sits a committee of bank supervisors from many countries. What it wants from us can be said in one sentence. Do not only be strong, show it. || BASEL: be strong AND show it
-Today is about showing and hiding. What a bank must show to the market. And what it must hide from thieves. || 1 SHOW: Basel · stock exchange · Ind AS → 2 PROTECT: cyber security → 3 the digital DOORS
+Today is about showing and hiding: what a bank must show to the market, and what it must hide from thieves. || 1 SHOW: Basel · stock exchange · Ind AS → 2 PROTECT: cyber security → 3 the digital DOORS
 ## The third pillar
 Think of three pillars that carry a roof. The first is capital, enough money of its own. The second is the supervisor, who looks at each bank. || PILLAR 1: CAPITAL · PILLAR 2: SUPERVISION
 And the third is the market itself. If a bank has to publish its risks, the depositors and investors can judge it. Market discipline. || PILLAR 3: DISCLOSURE = MARKET DISCIPLINE
@@ -19,7 +19,7 @@ And DF eleven to fifteen speak of the capital in detail, and of what the top man
 Which pillar is this whole chapter? || DISCLOSURE: which pillar of Basel? || 6
 The third. || PILLAR 3
 Where is this rule written today? For years it was a circular from twenty thirteen. Since November twenty twenty-five it is part of the directions on capital adequacy. || today: CAPITAL ADEQUACY DIRECTIONS, 28 November 2025, Annex III (old: circular of 2013)
-And one small fact is worth a mark. Must an outside auditor check these tables? || PILLAR 3 tables: external AUDIT needed? || 7
+And one small fact is worth a mark, take a guess, must an outside auditor check these tables? || PILLAR 3 tables: external AUDIT needed? || 7
 No, unless somebody asks for it. || NOT required, unless specified
 ## Four times a year
 Porunai Bank has shares on the stock exchange. So there is a second regulator watching, SEBI. || LISTED banks: SEBI rules
@@ -39,7 +39,7 @@ No. || NO
 One key idea from Ind AS is coming soon, all the same. Today we put money aside when a loan has already gone bad. Incurred loss. The house has burnt, and then we buy a bucket. || today: INCURRED LOSS: after the default
 The new way asks on the first day, how much could we lose here? Expected credit loss. || new: EXPECTED CREDIT LOSS (ECL): before the default
 There are three stages. In stage one, a healthy loan, we count what may be lost in the next twelve months. In stage two, if the risk has clearly grown, or in stage three, if it has gone bad, we count what may be lost until its end. || STAGE 1: 12-month loss · STAGE 2 (risk clearly up) and STAGE 3 (bad): LIFETIME loss
-The Reserve Bank issued these rules in April twenty twenty-six, and they apply from the first of April, twenty twenty-seven. Until then, banks still calculate provisions with the old fifteen, twenty-five, and forty per cent slabs. || RBI Directions of 27 April 2026, in force from 1 APRIL 2027 · until then the present rates
+The Reserve Bank issued these rules in April twenty twenty-six, and they apply from the first of April, twenty twenty-seven. Until then, banks still calculate provisions on bad loans with the old fifteen, twenty-five, and forty per cent slabs. || RBI Directions of 27 April 2026, in force from 1 APRIL 2027 · until then the present rates
 A loan is still paid on time, but the borrower's biggest customer is bankrupt, and his risk has clearly grown. Which stage would it be? || paid on time, but RISK clearly UP: which stage? || 8
 Stage two. || STAGE 2
 ## What must be hidden
@@ -60,7 +60,7 @@ And every bank has an incident response plan for a bad day: detect the breach, c
 Penetration testing, how often at least? || PENETRATION TESTING: how often? || 6
 Once in twelve months. || 12 MONTHS
 ## The digital doors
-Finally, let us look at how the customer reaches the bank. She comes through five doors now: branch, cash machine, computer, telephone, and app. If each door works separately and knows nothing of the other, that is multi-channel. || MULTI-CHANNEL: many doors, each for itself
+Now that we have seen how the bank guards its systems, let us look at how the customer reaches them. There are five doors: branch, cash machine, computer, telephone and app. If each door works separately and knows nothing of the others, that is multi-channel. || MULTI-CHANNEL: many doors, each for itself
 Muthammal starts a loan form on her nephew's phone, and finishes it here at the counter, and we see everything. That is omni-channel. || OMNI-CHANNEL: all channels JOINED, one view of the customer
 It works because all these channels read from the same central computer. || all channels ↔ one CORE BANKING SYSTEM
 And what do we call a bank with no branch door at all, only an app? Take a guess. || only an APP, no branch: called? || 6

@@ -1,6 +1,6 @@
 # B04 · "What did she earn" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 34 of 34 past questions · last two fresh listeners 8 / 8 / 9 / 8 and 8 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B2.3 (final accounts: sums on cost of goods sold, gross profit, net profit, margins).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · rules as on 31 December 2026". General accounting principles. Calculator: basic, 12 digits.
 - Story: Porunai Bank, Tenkasi: Sankari, Thenmozhi, Ponnusamy, Zakira. Case: Karuvannur Bank, Irinjalakuda: Elsamma, Hamza.
@@ -298,7 +298,7 @@ N069 · Hamza forgot to count chairs worth forty thousand in the closing stock. 
 
 > 1 C: "Closing stock was 40,000 TOO LOW: true net profit?" · H: 11 s
 
-N070 · Six lakh ninety thousand.
+N070 · Six lakh ninety thousand, because adding forty thousand to closing stock lowers the cost of goods sold and raises profit by forty thousand.
 
 > 1 C: "+ 40,000 = Rs 6,90,000"
 
@@ -370,7 +370,7 @@ N086 · The sales.
 
 > 1 C: "SALES = 100"
 
-N087 · Sankari still looks at her palm. Not bad, says Zakira, but for ten lakh I need more than one woman with a good heart.
+N087 · Sankari still looks at her palm. Not bad, says Zakira at the bank, but for a ten-lakh loan I need more than one woman with a good heart.
 
 > 1 C: "a loan of ten lakh: only ONE person behind it?"
 

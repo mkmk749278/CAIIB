@@ -1,6 +1,6 @@
 # D03 · "The State does not like to wait" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 17 of 17 past questions · last two fresh listeners 8 / 7 / 9 / 8 and 8.5 / 8.5 / 9.5 / 9 and 8 / 8 / 9 / 8 (clarity, flow, exam, keep watching)
 - Syllabus: D1.1 (advance tax, tax of firms and companies, deferred tax, timing and permanent differences).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module D · May / June 2027 · rules as on 31 December 2026". Income-tax Act, 2025, sections 200, 201, 403, 404, 408, 425; rates for tax year 2026-27; AS 22, Ind AS 12 and Ind AS 1. Old section numbers of the 1961 Act on the cards.
 - Story: Tenkasi and Kuttalam: Zakira, Sankari, aunt Valliammai, Arul, auditor Mr Ganapathy, Isakki. Case: Nallar Bank, Palladam: Gnanam, Shameem.
@@ -68,7 +68,7 @@ N014 · Now a case from the paper. A company owes ten lakh in all. By June it pa
 
 > 1 C: "COMPANY: TAX 10 LAKH · paid 1 + 2 + 2 LAKH: enough?" · H: 16 s
 
-N015 · No, on none of the three days, it paid only ten per cent by June, thirty by September, and fifty by December.
+N015 · No, it failed on all three dates. It paid only ten per cent by June, thirty by September, and fifty by December.
 
 > 1 C: "1 < 1.5 · 3 < 4.5 · 5 < 7.5 LAKH"
 
@@ -122,7 +122,7 @@ N027 · And the partners do not pay again for their share of the profit. You rem
 
 > 1 C: "PARTNER'S SHARE of profit: EXEMPT"
 
-N028 · And if the firm made a loss? A firm and a company must send in a return anyway.
+N028 · And if the firm made a loss? A firm and a company must still file a return anyway.
 
 > 1 C: "RETURN: a FIRM and a COMPANY always, even with a LOSS"
 
@@ -160,7 +160,7 @@ N036 · And a foreign company pays thirty-five per cent, compared to forty per c
 
 > 1 C: "FOREIGN COMPANY: 35% (old: 40%)"
 
-N037 · With twenty-two per cent there is a number that is asked again and again. Add ten per cent surcharge on the tax, and four per cent cess on both.
+N037 · With twenty-two per cent there is a number that is asked again and again. Here a ten per cent surcharge applies at every income level, and four per cent cess is added on both.
 
 > 1 C: "22% × 1.10 × 1.04"
 
@@ -248,11 +248,11 @@ N057 · Such a difference is called a timing difference, because it begins in on
 
 > 1 C: "TIMING DIFFERENCE: arises in one year, REVERSES later"
 
-N058 · But a fine for a broken rule? In the books it is a cost, and the tax office never accepts it. Not this year, and not in ten years.
+N058 · Now take a penalty for breaking a rule. In the books it is a cost, and the tax office never accepts it, not this year and not in ten years.
 
 > 1 C: "FINE, PENALTY: NEVER allowed"
 
-N059 · That is a permanent difference. For it there is no deferred tax at all.
+N059 · That is a permanent difference, so it creates no deferred tax at all.
 
 > 1 C: "PERMANENT DIFFERENCE → NO deferred tax"
 
@@ -268,7 +268,7 @@ N062 · The larger companies use Ind A-S twelve. It uses the balance sheet appro
 
 > 1 C: "Ind AS 12: BALANCE SHEET approach, TEMPORARY differences"
 
-N063 · With our ten-lakh machine after one year of depreciation, nine lakh stands in the books, and seven lakh fifty thousand for the tax. The difference is again one lakh fifty thousand.
+N063 · Take our ten-lakh machine after one year of depreciation: its book value is nine lakh, and its tax value is seven lakh fifty thousand. The difference is again one lakh fifty thousand.
 
 > 1 C: "9,00,000 − 7,50,000 = 1,50,000: same result"
 

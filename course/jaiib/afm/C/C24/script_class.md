@@ -224,7 +224,7 @@ N051 · Now let us see what is written in Stella's lease agreement: who the two 
 
 > 1 C: "PARTIES · ASSET with serial numbers · TERM · RENT"
 
-N052 · Who repairs, who insures, who pays the tax. Whether she may pass them on.
+N052 · It also states who handles repairs, insurance, and tax, and whether she may pass the machines on.
 
 > 1 C: "MAINTENANCE, INSURANCE, TAXES, SUB-LEASING"
 
@@ -246,7 +246,7 @@ N056 · Such a contract binds both. It can be for a flat, a shop or a machine, a
 
 ## The law
 
-N057 · Many look for an equipment leasing act. India has none.
+N057 · Now, which Indian law covers this agreement? Many look for an equipment leasing act, but India has none.
 
 > 1 C: "no "Equipment Leasing Act" in India"
 
@@ -266,7 +266,7 @@ N061 · And the GST? Renting out a machine counts as a service. The rate is the 
 
 > 1 C: "GST: lease of goods = supply of SERVICES · same rate as the goods"
 
-N062 · A business that rents may normally take this tax back as input tax credit.
+N062 · The lessee business that rents the machine may normally take this tax back as input tax credit.
 
 > 1 C: "INPUT TAX CREDIT for the business lessee"
 
@@ -340,7 +340,7 @@ N079 · In a finance lease, whose balance sheet shows the machine as an asset?
 
 > 1 C: "FINANCE LEASE: ASSET in the books of ?" · H: 7 s
 
-N080 · In those of the lessee.
+N080 · The lessee's balance sheet.
 
 > 1 C: "LESSEE"
 
@@ -390,7 +390,7 @@ N091 · Second way, buy. One lakh goes out today. Over two years, depreciation i
 
 > 1 C: "BUY: 1,00,000 · DEPRECIATION 50,000 × 30% = 15,000 saved a year"
 
-N092 · Multiply fifteen thousand by the same one point eight zero eight factor, and you save twenty-seven thousand one hundred and twenty in today's money. So buying costs seventy-two thousand eight hundred and eighty.
+N092 · Multiply fifteen thousand by the same one point eight zero eight factor, and you save twenty-seven thousand one hundred and twenty in today's money. Subtract that from the one lakh outlay, and buying costs seventy-two thousand eight hundred and eighty.
 
 > 1 C: "15,000 × 1.808 = 27,120 → 1,00,000 − 27,120 = Rs 72,880"
 

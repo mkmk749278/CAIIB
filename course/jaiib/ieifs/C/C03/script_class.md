@@ -1,6 +1,6 @@
 # C03 · "Six letters for a school report" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 25 of 25 past questions · last two fresh listeners 8 / 7.5 / 9 / 8.5 and 9 / 8 / 9 / 9 and 8 / 8 / 9 / 8 (clarity, flow, exam, keep watching)
 - Syllabus: C1.6, C1.7 (banking reforms 1992 to 2008, CAMELS, later committees, fintech and techfin).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · rules as on 31 December 2026".
 - Story: the government school in Itarsi on report day: Mythili, Anusuya, Deshraj and his nephew Golu. Case: Subarnarekha Commercial Bank, Jamshedpur: Joba, Tapan.
@@ -36,7 +36,7 @@ N006 · A is asset quality. Are its loans good? If more and more loans go bad, i
 
 > 1 C: "A = ASSET QUALITY · more bad loans → A gets worse"
 
-N007 · M is management. Not money, as one option says.
+N007 · M is management, watch out in the exam, because one trick option says money.
 
 > 1 C: "M = MANAGEMENT (not "money")"
 
@@ -82,7 +82,7 @@ N017 · Padmanabhan's.
 
 ## One spoon after the other
 
-N018 · Now let us trace the reforms in order from nineteen ninety-two. They began with prudential norms, which are four rules for honest bank books: what counts as income, when a loan is called bad, setting aside money for losses called provisioning, and keeping enough capital.
+N018 · Now let us trace the reforms in order from nineteen ninety-two. They began with prudential norms, four rules for honest bank books. They cover what counts as income, when a loan is called bad, setting aside money for losses called provisioning, and keeping enough capital.
 
 > 1 C: "FROM 1992: PRUDENTIAL NORMS = income recognition · asset classification · provisions · capital"
 
@@ -118,7 +118,7 @@ N026 · Remember one exam trap across all these reforms: every reform wanted mor
 
 > 1 C: "TRAP: "reduce market forces" is WRONG"
 
-N027 · And for resolving failing borrowers, the Insolvency and Bankruptcy Code came later, in twenty sixteen, covering companies as well, not just individuals.
+N027 · And much later, in twenty sixteen, India added the Insolvency and Bankruptcy Code to resolve failing borrowers, covering companies as well, not just individuals.
 
 > 1 C: "INSOLVENCY AND BANKRUPTCY CODE, 2016: companies too, not only individuals"
 
@@ -176,7 +176,7 @@ N040 · Before we move to digital banking, let us quickly note one non-banking n
 
 > 1 C: "RAJ KRISHNA: "HINDU RATE OF GROWTH", about 3.5%"
 
-N041 · And he measured unemployment by four things. By time, by income, by willingness and by productivity.
+N041 · And he measured unemployment by four things: time, income, willingness, and productivity.
 
 > 1 C: "UNEMPLOYMENT by TIME · INCOME · WILLINGNESS · PRODUCTIVITY"
 
@@ -340,7 +340,7 @@ N079 · Capital, asset quality, management, earnings, liquidity, systems and con
 
 > 1 C: "C A M E L S"
 
-N080 · And what happened in two thousand four?
+N080 · And what two big changes happened in two thousand four?
 
 > 1 C: "2004: which two things?" · H: 8 s
 

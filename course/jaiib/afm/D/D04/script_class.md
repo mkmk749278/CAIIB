@@ -1,6 +1,6 @@
 # D04 · "Ponnusamy's shoebox" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 35 of 35 past questions · last two fresh listeners 8 / 8 / 9 / 8.5 and 7 / 8.5 / 9.5 / 8.5 and 9 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D1.2 to D1.4 (deductions: savings, health insurance, education loan, donations, pension, authors, patents, interest, disability).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module D · May / June 2027 · rules as on 31 December 2026". Income-tax Act, 2025, Chapter VIII, sections 123 (with Schedule XV), 124, 126, 129, 130, 133, 151, 152, 153, 154; old numbers of the 1961 Act (80C to 80U) on the cards. Old regime only.
 - Story: Tenkasi: Ponnusamy, Thenmozhi, Isakki, auditor Mr Ganapathy, aunt Valliammai, the clerk Mani, the tailor Stella. Case: Vaniyar Bank, Pappireddipatti: Nallamma, Velan.
@@ -70,7 +70,7 @@ N014 · A tax-saving equity fund called ELSS, locked for three years. A five-yea
 
 > 1 C: "ELSS FUND, 3 years · TAX-SAVING FD, 5 years · TUITION FEES"
 
-N015 · And from the home loan the part that pays back the loan itself, the principal. The interest is somewhere else, you remember.
+N015 · It also covers your home loan principal, the part that pays back the loan itself. The interest is somewhere else, you remember.
 
 > 1 C: "HOME LOAN: PRINCIPAL here · INTEREST: house property"
 
@@ -124,7 +124,7 @@ N027 · Up to twenty-five thousand for yourself, your husband or wife, and the c
 
 > 1 C: "SELF, FAMILY: Rs 25,000 · SENIOR: Rs 50,000"
 
-N028 · And for your parents the same once more, on top. Twenty-five, or fifty thousand if they are over sixty.
+N028 · And for your parents, the same limit applies once more on top: twenty-five thousand, or fifty thousand if they are sixty or older.
 
 > 1 C: "PARENTS: + Rs 25,000 · SENIOR: + Rs 50,000"
 
@@ -174,11 +174,11 @@ N039 · Depending on the institution the whole gift counts, or half of it.
 
 > 1 C: "100% or 50%"
 
-N040 · And in cash, at most two thousand rupees. If you give more than two thousand in cash, no deduction is allowed, you must pay it through a bank.
+N040 · And in cash, at most two thousand rupees is allowed. If you give more than two thousand in cash, no deduction is allowed; you must pay it through a bank.
 
 > 1 C: "CASH: at most Rs 2,000"
 
-N041 · One older rule that still comes up in papers, old section eighty E-E, gave first-time home buyers an extra fifty thousand rupees of home loan interest, but only for loans sanctioned between April twenty sixteen and March twenty seventeen.
+N041 · Before we move on, one older rule still comes up in papers: old section eighty E-E gave first-time home buyers an extra fifty thousand rupees of home loan interest, but only for loans sanctioned between April twenty sixteen and March twenty seventeen.
 
 > 1 C: "FIRST HOUSE: 80EE → now 130 · Rs 50,000 extra INTEREST · LOAN from 1 April 2016 to 31 March 2017"
 
@@ -232,7 +232,7 @@ N053 · If she sells the patent outright, or simply sells the clips themselves, 
 
 > 1 C: "SALE of the patent or of the product: NOT royalty"
 
-N054 · And if the money comes from abroad, for both, it must be in India within six months after the end of the tax year.
+N054 · And for both authors and inventors, if the money comes from abroad, it must be brought into India within six months after the end of the tax year.
 
 > 1 C: "FOREIGN ROYALTY: brought in within 6 MONTHS of the year end"
 
@@ -396,7 +396,7 @@ N092 · Fourth. Who can claim section eighty U?
 
 > 1 C: "4. 80U: for WHOM?" · H: 7 s
 
-N093 · For a person with a disability himself.
+N093 · A person with a disability himself.
 
 > 1 C: "the person WITH a DISABILITY → 154"
 

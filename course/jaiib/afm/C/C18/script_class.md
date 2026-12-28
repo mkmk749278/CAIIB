@@ -98,11 +98,11 @@ N021 · If the points go down, larger number first and smaller number second, yo
 
 > 1 C: "25 / 20 DESCENDING → SUBTRACT → DISCOUNT"
 
-N022 · So here, twenty and twenty-five, we climb. Eighty-two fifty plus twenty paise is eighty-two seventy. For this the bank buys.
+N022 · So here, twenty and twenty-five, we climb. Eighty-two fifty plus twenty paise is eighty-two seventy, which is the bank's buying rate.
 
 > 1 C: "BUYING: 82.50 + 0.20 = Rs 82.70"
 
-N023 · Plus twenty-five paise is eighty-two seventy-five. For this it sells.
+N023 · Adding twenty-five paise gives eighty-two seventy-five, which is the bank's selling rate.
 
 > 1 C: "SELLING: 82.50 + 0.25 = Rs 82.75"
 
@@ -110,7 +110,7 @@ N024 · Now one with two spot prices. Eighty-four, to eighty-four twenty, and th
 
 > 1 C: "SPOT 84.00 / 84.20 · points 0.40 / 0.45"
 
-N025 · Left to left, right to right. Eighty-four forty, to eighty-four sixty-five.
+N025 · Add the left number to the left buying rate and the right number to the right selling rate, giving eighty-four forty to eighty-four sixty-five.
 
 > 1 C: "84.40 / 84.65"
 
@@ -142,7 +142,7 @@ N032 · Ninety twenty, to ninety forty-five. The points go down, so you take the
 
 > 1 C: "90.20 / 90.45"
 
-N033 · In one exam sum, spot was eighty-two fifty, and the points were given as one hundred and one hundred and fifty. Because forex quotes go to four decimal places, those meant ten and fifteen paise, so the answer was eighty-two sixty to eighty-two sixty-five.
+N033 · In one exam sum, spot was eighty-two fifty, and the points were given as one hundred and one hundred and fifty. Because forex quotes use four decimal places, those mean point zero one zero zero and point zero one five zero, that is, ten and fifteen paise, so the answer was eighty-two sixty to eighty-two sixty-five.
 
 > 1 C: "points 100 / 150 = 0.100 / 0.150 → Rs 82.60 / 82.65"
 
@@ -264,7 +264,7 @@ N061 · There was a sum with a spot of one point two five, points of zero point 
 
 > 1 C: "0.0165 ÷ 1.25 × 365 ÷ 90 × 100 = 5.35%"
 
-N062 · Now you, a round one. Spot fifty, and the forward for six months is fifty-one. How many per cent a year is this premium?
+N062 · Now you try an easy round-number sum. Spot is fifty, and the six-month forward is fifty-one. How many per cent a year is this premium?
 
 > 1 C: "SPOT 50 · 6 months 51: PREMIUM a year?" · H: 18 s
 

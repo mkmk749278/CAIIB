@@ -58,11 +58,11 @@ Who presents the accounts to the shareholders, the auditor or the board? (pause 
 
 The board.
 
-Page through the report. Balance sheet. Statement of profit and loss. Then the cash flow statement.
+When you flip through the report, you see the balance sheet, the statement of profit and loss, and then the cash flow statement.
 
 If the company follows Ind A-S, a page on how the owners' money changed. Statement of changes in equity.
 
-And at the end forty pages of notes. Do they belong to the accounts, or are they only an explanation? (pause 7 seconds)
+At the end sit forty pages of notes, and think for a moment before I tell you: do they belong to the accounts, or are they only an explanation? (pause 7 seconds)
 
 They belong to them. A balance sheet without its notes is not complete.
 
@@ -140,7 +140,7 @@ In a Division two balance sheet, what comes first? (pause 6 seconds)
 
 Assets.
 
-Before the case, let us walk through the Ind A-S numbers that the paper asks in this chapter. Most of them you have met. Ind A-S one is the presentation itself.
+Before we look at the case, let us quickly revise the key Ind A-S numbers tested in this chapter, starting with Ind A-S one on presentation.
 
 Ind A-S one names the full set of statements, allows no extraordinary items, and gives no fixed format, that layout comes from Schedule Three.
 
@@ -170,7 +170,7 @@ It applies to both physical assets and financial instruments alike, whenever ano
 
 And Ind A-S one hundred and seven covers disclosures for financial instruments like loans and shares, how important they are for the company, and the risks around them: credit risk, liquidity risk, and market risk.
 
-Seven has the cash flow. Twenty-nine is for countries where prices run wild, hyperinflation.
+Ind A-S seven covers the cash flow statement, and Ind A-S twenty-nine deals with hyperinflation, for countries where prices run wild.
 
 One hundred and three, one hundred and ten, one hundred and thirteen. Which one is about control? (pause 8 seconds)
 

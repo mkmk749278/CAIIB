@@ -1,6 +1,6 @@
 # C03 · "She does not read, she divides" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 15 of 15 past questions · last two fresh listeners 8 / 8 / 9 / 8 and 9 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C2.1 to C2.4, C2.6 (what a ratio is; groups; uses; limits; who looks at which).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module C · May / June 2027 · rules as on 31 December 2026". RBI (Commercial Banks) Credit Facilities Directions, 2025; the rest is general knowledge.
 - Story: Porunai Bank, Tenkasi: Zakira, Thenmozhi, Sankari, Ponnusamy. Case: Uppanar Bank, Sirkazhi: Renuka, Haneef.
@@ -52,7 +52,7 @@ N010 · And even a good ratio is lonely. Twenty per cent, is that much? You must
 
 > 1 C: "one ratio alone says LITTLE"
 
-N011 · With last year, inside the firm. With the neighbour, between firms. Or with your own plan.
+N011 · Compare it with last year inside the firm, with a neighbour between firms, or with your own plan.
 
 > 1 C: "compare: LAST YEARS (intra-firm) · OTHER FIRMS (inter-firm) · the BUDGET"
 
@@ -82,7 +82,7 @@ N017 · A profit and loss ratio.
 
 > 1 C: "PROFIT AND LOSS ratio"
 
-N018 · Sales divided by fixed assets?
+N018 · And what about sales divided by fixed assets?
 
 > 1 C: "SALES ÷ FIXED ASSETS: which group?" · H: 6 s
 
@@ -100,7 +100,7 @@ N021 · Can she pay her bills this month? Liquidity. Current ratio and quick rat
 
 > 1 C: "1. LIQUIDITY: CURRENT RATIO, QUICK RATIO"
 
-N022 · Can she carry her debts for years? Solvency, also called leverage: debt to equity, and the two coverage ratios, interest coverage and debt service coverage.
+N022 · Can she carry her debts for years? Solvency, also called leverage: debt to equity, plus two coverage ratios, interest coverage for interest, and debt service coverage for both interest and loan instalments.
 
 > 1 C: "2. SOLVENCY (LEVERAGE): DEBT-EQUITY · DEBT TO TOTAL ASSETS · INTEREST COVERAGE · DEBT SERVICE COVERAGE (DSCR)"
 
@@ -116,7 +116,7 @@ N025 · Does she earn? Profitability. Gross profit, net profit, the operating ra
 
 > 1 C: "4. PROFITABILITY: GROSS, NET PROFIT · OPERATING RATIO · RETURN ON CAPITAL EMPLOYED · RETURN ON EQUITY"
 
-N026 · And the fifth group is market value ratios, only for shares on the exchange: what does the market say?
+N026 · And the fifth group is market value ratios, like the price-earnings ratio, only for shares on the exchange: what does the market say?
 
 > 1 C: "5. MARKET (VALUATION): earnings per share · price-earnings · dividend yield · payout"
 
@@ -304,7 +304,7 @@ N070 · Mill A depreciates its machines in equal parts, and mill B uses the redu
 
 > 1 C: "straight line ↔ written down value"
 
-N071 · Is it fair?
+N071 · Is that comparison fair?
 
 > 1 C: "Fair?" · H: 6 s
 
