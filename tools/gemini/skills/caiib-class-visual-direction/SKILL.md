@@ -262,6 +262,10 @@ changed, re-run the checks, watch again.
 - **A calculator is built with `data-calc-display` on the LCD and `data-calc-key` on every key**, or the
   "display = keys" check skips it silently. The LCD shows what a basic 12-digit calculator shows: digits only, no
   operator signs, no Indian commas; after × or ÷ it shows the running result.
+- **Every step you wrote reaches the screen.** Reveal steps by the word that names them, never by counting sentences: B03 r2 had sums of three
+  steps spoken in two sentences, so the last step, the answer, never appeared (28 Dec 2026). For each sum and list look at the last frame before the
+  board changes: the final answer must be there.
+- **No half-empty cards.** A card's title and lines sit together in its middle; a long list spoken over 14 s arrives item by item (B04 master, 28 Dec 2026).
 - **No text on a moving or growing shape.** The overlap check compares text with text only. In S00 r6 the rising
   capital bar ran up through the word CAPITAL. Look for this yourself in the frames where anything grows or moves.
 
