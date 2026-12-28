@@ -1,6 +1,6 @@
 # D05 · "Ten per cent gone" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 20 of 20 past questions · last two fresh listeners 8 / 8 / 9 / 8.5 and 8 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D1.5 (tax deducted at source, tax collected at source, TAN).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module D · May / June 2027 · rules as on 31 December 2026". Income-tax Act, 2025, sections 392, 393 and 394 as amended by the Finance Act, 2026; Income-tax Rules, 2026 (Form 121, Form 140); rates for tax year 2026-27. Old sections 192 to 194, 194A, 194-IA, 194N, 206C on the cards.
 - Story: Tenkasi: aunt Valliammai, Zakira, Thenmozhi, Ponnusamy, Sankari, Isakki. Case: Kowsika Bank, Sulur: Rajathi, Musthafa.
@@ -32,7 +32,7 @@ N005 · Who does the work, the one who pays or the one who receives? Always the 
 
 > 1 C: "PAYER = DEDUCTOR: calculates, deducts, deposits"
 
-N006 · And the one who receives loses nothing. In the return the amount is counted for him, and if it was too much, he gets it back.
+N006 · And the one who receives loses nothing. In the tax return, that amount is credited to him, and if too much was deducted, he gets a refund.
 
 > 1 C: "RECEIVER = DEDUCTEE: gets CREDIT, or a REFUND"
 
@@ -88,7 +88,7 @@ N018 · The average rate.
 
 ## Interest at our counter
 
-N019 · Now the aunt. On a fixed deposit the bank deducts ten per cent, but only once the interest of the year has crossed a line.
+N019 · Now the aunt. On a fixed deposit the bank deducts ten per cent, but only once the interest for the year crosses the threshold limit.
 
 > 1 C: "FD INTEREST: 10%, above a LINE"
 
@@ -236,7 +236,7 @@ N054 · Why only with some goods? These are trades in which a lot was sold witho
 
 > 1 C: "SCRAP · LIQUOR · TIMBER · TENDU LEAVES · COAL, LIGNITE, IRON ORE"
 
-N055 · All of it stands in section three hundred and ninety-four. In the old law it was section two hundred and six C.
+N055 · All of these TCS rules come under section three hundred and ninety-four, whereas in the old law they were under section two hundred and six C.
 
 > 1 C: "SECTION 394 (old: 206C)"
 
@@ -268,7 +268,7 @@ N062 · Earlier, there was also a tax on large sales of goods above fifty lakh r
 
 > 1 C: "OLD: GOODS above Rs 50 LAKH, 206C(1H), 0.1%: gone since 1 April 2025"
 
-N063 · And whoever forgets to collect pays one per cent interest for every month.
+N063 · And any seller who fails to collect TCS has to pay one per cent interest per month for the delay.
 
 > 1 C: "NOT COLLECTED: 1% INTEREST a MONTH"
 
@@ -344,7 +344,7 @@ N080 · None. The line is fifty thousand.
 
 > 1 C: "NO: line Rs 50,000 a month"
 
-N081 · A trader takes one crore ten lakh in cash in a year. How much does the bank keep back?
+N081 · A trader withdraws one crore ten lakh in cash in a year. How much TDS does the bank deduct?
 
 > 1 C: "CASH Rs 1.10 CRORE: TDS?" · H: 12 s
 

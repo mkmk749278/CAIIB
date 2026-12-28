@@ -60,7 +60,7 @@ N012 · But this is paid at the start of the three months, not at the end. So br
 
 > 1 C: "paid at the START → discount it"
 
-N013 · So we discount that twenty-five thousand at the nine per cent market rate for three months: nine per cent divided by four is two point two five per cent, so we divide twenty-five thousand by one point zero two two five.
+N013 · So we discount that twenty-five thousand at the nine per cent market rate for three months: nine per cent divided by four is two point two five per cent, so we divide twenty-five thousand by one point zero two two five, which comes to about twenty-four thousand four hundred and fifty rupees.
 
 > 1 C: "25,000 ÷ 1.0225 = Rs 24,449.88"
 
@@ -290,7 +290,7 @@ N067 · An option can be worth something today, or nothing. For this there are t
 
 > 1 C: "MONEYNESS"
 
-N068 · If you would gain by using it now, it is in the money. If you would lose, it is out of the money. And if it makes no difference, at the money.
+N068 · If using the option right now would give you a profit, it is in the money. If using it right now would give you a worse price than the market, it is out of the money. And if it makes no difference, it is at the money.
 
 > 1 C: "IN THE MONEY, ITM · OUT OF THE MONEY, OTM · AT THE MONEY, ATM"
 
@@ -376,7 +376,7 @@ N088 · A floor.
 
 > 1 C: "FLOOR"
 
-N089 · Before we wrap up options, there is one more exam term you should know: the butterfly strategy, which combines four options across three strike prices.
+N089 · Traders also combine options into set patterns, and one famous pattern is the butterfly strategy, which uses four options across three strike prices.
 
 > 1 C: "BUTTERFLY SPREAD: 4 options, 3 STRIKES"
 

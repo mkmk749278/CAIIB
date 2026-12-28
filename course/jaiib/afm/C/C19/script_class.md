@@ -210,292 +210,296 @@ N047 · Then each rupee of cheap debt pulls the average down. And the firm becom
 
 > 1 C: "more DEBT → Ko FALLS → VALUE RISES · best: as much debt as possible"
 
-N048 · Let us see it with a company from an old paper. It earns four crore a year, and has only shares. Shareholders expect twenty per cent, so divide four crore by twenty per cent, and the firm is worth twenty crore.
+N048 · By this theory the best mix would be almost nothing but debt.
+
+> 1 C: "NET INCOME APPROACH: best = nearly 100% DEBT"
+
+N049 · Let us see it with a company from an old paper. It earns four crore a year, and has only shares. Shareholders expect twenty per cent, so divide four crore by twenty per cent, and the firm is worth twenty crore.
 
 > 1 C: "EBIT 4 crore ÷ 20% = V 20 CRORE"
 
-N049 · Now it takes eight crore of debt at ten per cent, and uses it to buy back shares. Interest is eighty lakh. For the shareholders, three crore twenty lakh is left.
+N050 · Now it takes eight crore of debt at ten per cent, and uses it to buy back shares. Interest is eighty lakh. For the shareholders, three crore twenty lakh is left.
 
 > 1 C: "DEBT 8 crore at 10% → INTEREST 0.8 → left 3.2 CRORE"
 
-N050 · They still expect only twenty per cent. So the shares are worth sixteen crore.
+N051 · They still expect only twenty per cent. So the shares are worth sixteen crore.
 
 > 1 C: "S = 3.2 ÷ 20% = 16 CRORE"
 
-N051 · Plus eight crore of debt. The firm is worth twenty-four crore, four crore more than before.
+N052 · Plus eight crore of debt. The firm is worth twenty-four crore, four crore more than before.
 
 > 1 C: "V = 16 + 8 = 24 CRORE"
 
-N052 · And the average cost is four by twenty-four, sixteen point six seven per cent. It was twenty.
+N053 · And the average cost is four by twenty-four, sixteen point six seven per cent. It was twenty.
 
 > 1 C: "Ko = 4 ÷ 24 = 16.67%"
 
-N053 · In the Net Income approach, a firm takes more debt. What happens to the overall cost of capital?
+N054 · In the Net Income approach, a firm takes more debt. What happens to the overall cost of capital?
 
 > 1 C: "NET INCOME: more DEBT → Ko = ?" · H: 8 s
 
-N054 · It falls.
+N055 · It falls.
 
 > 1 C: "FALLS"
 
-N055 · And which two costs stay the same in it?
+N056 · And which two costs stay the same in it?
 
 > 1 C: "which two are CONSTANT?" · H: 8 s
 
-N056 · The cost of debt and the cost of equity.
+N057 · The cost of debt and the cost of equity.
 
 > 1 C: "Kd and Ke"
 
 ## The second answer, no, never
 
-N057 · Then the same Durand showed the opposite picture. Shareholders are not blind. When debt grows, their risk grows, and they ask for more.
+N058 · Then the same Durand showed the opposite picture. Shareholders are not blind. When debt grows, their risk grows, and they ask for more.
 
 > 1 C: "NET OPERATING INCOME APPROACH, DAVID DURAND"
 
-N058 · Exactly so much more, that the gain from the cheap debt is eaten up. So the average stays the same. This is the Net Operating Income approach.
+N059 · Exactly so much more, that the gain from the cheap debt is eaten up. So the average stays the same. This is the Net Operating Income approach.
 
 > 1 C: "Ko constant, Kd constant · Ke RISES · VALUE stays the same"
 
-N059 · So which mix is the best? None. Each is as good as the other.
+N060 · So which mix is the best? None. Each is as good as the other.
 
 > 1 C: "no optimal structure"
 
-N060 · A firm earns two lakh before interest, and the overall cost is ten per cent. So it is worth twenty lakh, with debt or without.
+N061 · A firm earns two lakh before interest, and the overall cost is ten per cent. So it is worth twenty lakh, with debt or without.
 
 > 1 C: "V = EBIT ÷ Ko = 2 lakh ÷ 10% = 20 LAKH"
 
-N061 · Five lakh is debt at eight per cent, so interest is forty thousand. That leaves one lakh sixty thousand for shareholders, whose shares are worth fifteen lakh.
+N062 · Five lakh is debt at eight per cent, so interest is forty thousand. That leaves one lakh sixty thousand for shareholders, whose shares are worth fifteen lakh.
 
 > 1 C: "S = 20 − 5 = 15 LAKH · left: 2,00,000 − 40,000 = 1,60,000"
 
-N062 · One lakh sixty thousand divided by fifteen lakh is ten point six seven per cent, slightly higher than the ten per cent before, because shareholders now carry more risk.
+N063 · One lakh sixty thousand divided by fifteen lakh is ten point six seven per cent, slightly higher than the ten per cent before, because shareholders now carry more risk.
 
 > 1 C: "Ke = 1,60,000 ÷ 15,00,000 = 10.67%"
 
-N063 · A firm earns six crore, and the overall cost is twelve per cent. What is it worth in this approach?
+N064 · A firm earns six crore, and the overall cost is twelve per cent. What is it worth in this approach?
 
 > 1 C: "NET OPERATING INCOME: EBIT 6 crore, Ko 12%: V = ?" · H: 14 s
 
-N064 · Fifty crore.
+N065 · Fifty crore.
 
 > 1 C: "6 ÷ 0.12 = Rs 50 CRORE"
 
-N065 · And after it takes twenty crore of debt?
+N066 · And after it takes twenty crore of debt?
 
 > 1 C: "+ DEBT 20 crore: V = ?" · H: 8 s
 
-N066 · Still fifty crore.
+N067 · Still fifty crore.
 
 > 1 C: "Rs 50 CRORE"
 
 ## The third answer, up to a point
 
-N067 · Most bankers would say, both are too simple. A little debt helps, and too much is a danger. That is the Traditional approach, and the name with it is Ezra Solomon.
+N068 · Most bankers would say, both are too simple. A little debt helps, and too much is a danger. That is the Traditional approach, and the name with it is Ezra Solomon.
 
 > 1 C: "TRADITIONAL APPROACH, EZRA SOLOMON"
 
-N068 · It has three steps. At first the shareholders hardly notice the debt, and the average cost falls.
+N069 · It has three steps. At first the shareholders hardly notice the debt, and the average cost falls.
 
 > 1 C: "1. moderate debt: Ko FALLS"
 
-N069 · Then comes a best zone. The average is at its lowest, and the value at its highest.
+N070 · Then comes a best zone. The average is at its lowest, and the value at its highest.
 
 > 1 C: "2. OPTIMUM: Ko LOWEST, value HIGHEST"
 
-N070 · And if the firm goes on borrowing, the bank and the shareholders become nervous. Both ask for more, and the average climbs.
+N071 · And if the firm goes on borrowing, the bank and the shareholders become nervous. Both ask for more, and the average climbs.
 
 > 1 C: "3. too much debt: Kd and Ke rise → Ko RISES"
 
-N071 · Draw this line with your finger. Down, flat, and up again, like a saucer. If a question speaks of a U shape, this is the one.
+N072 · Draw this line with your finger. Down, flat, and up again, like a saucer. If a question speaks of a U shape, this is the one.
 
 > 1 C: "Ko = U SHAPE → TRADITIONAL APPROACH"
 
-N072 · There is a statement with a reason in the paper. More debt lowers the overall cost up to a point. Reason, debt is cheaper, also because of tax. Both are right, and the reason explains it.
+N073 · There is a statement with a reason in the paper. More debt lowers the overall cost up to a point. Reason, debt is cheaper, also because of tax. Both are right, and the reason explains it.
 
 > 1 C: "ASSERTION and REASON: BOTH correct, R explains A"
 
-N073 · Sankari's aunt was right about too much debt. And Arul was right about a little.
+N074 · Sankari's aunt was right about too much debt. And Arul was right about a little.
 
 > 1 C: "a little helps, too much hurts"
 
-N074 · In which approach does the overall cost first fall and then rise?
+N075 · In which approach does the overall cost first fall and then rise?
 
 > 1 C: "Ko falls, then rises: which approach?" · H: 7 s
 
-N075 · In the Traditional approach.
+N076 · In the Traditional approach.
 
 > 1 C: "TRADITIONAL"
 
 ## What they all take for granted
 
-N076 · These theories only work in a very simple world. There is only debt and equity, and nothing else. No preference shares.
+N077 · These theories only work in a very simple world. There is only debt and equity, and nothing else. No preference shares.
 
 > 1 C: "ASSUMED: only DEBT and EQUITY"
 
-N077 · In the basic models, there is no tax. All profit is paid out as dividend, the profit does not grow, the assets do not change, and the business risk stays the same.
+N078 · In the basic models, there is no tax. All profit is paid out as dividend, the profit does not grow, the assets do not change, and the business risk stays the same.
 
 > 1 C: "no TAX · 100% PAYOUT · constant EBIT · fixed ASSETS · same BUSINESS RISK"
 
-N078 · Which of these is not an assumption? No taxes, full payout, or the existence of preference shares?
+N079 · Which of these is not an assumption? No taxes, full payout, or the existence of preference shares?
 
 > 1 C: "NOT assumed: no tax, full payout, PREFERENCE SHARES?" · H: 9 s
 
-N079 · Preference shares. These basic theories assume there are none.
+N080 · Preference shares. These basic theories assume there are none.
 
 > 1 C: "PREFERENCE SHARES"
 
 ## And with tax?
 
-N080 · Two professors looked at the question again, Modigliani and Miller. In the paper they are just M M.
+N081 · Two professors looked at the question again, Modigliani and Miller. In the paper they are just M M.
 
 > 1 C: "MM = MODIGLIANI and MILLER"
 
-N081 · In a world without tax, they said, debt changes nothing. Two equal firms are worth the same. If one were more expensive, people would sell it and buy the other.
+N082 · In a world without tax, they said, debt changes nothing. Two equal firms are worth the same. If one were more expensive, people would sell it and buy the other.
 
 > 1 C: "MM, NO TAX: value with debt = value without debt · ARBITRAGE"
 
-N082 · But there is tax. Interest may be deducted before tax, and a dividend may not. So debt saves tax. This is the tax shield.
+N083 · But there is tax. Interest may be deducted before tax, and a dividend may not. So debt saves tax. This is the tax shield.
 
 > 1 C: "INTEREST is tax-deductible = TAX SHIELD · DIVIDEND is not"
 
-N083 · At a tax of thirty per cent, a loan at ten per cent really costs only seven.
+N084 · At a tax of thirty per cent, a loan at ten per cent really costs only seven.
 
 > 1 C: "real cost = Kd × (1 − TAX) = 10 × 0.70 = 7%"
 
-N084 · And the firm with debt is worth more. The extra is the tax rate, times the debt.
+N085 · And the firm with debt is worth more. The extra is the tax rate, times the debt.
 
 > 1 C: "MM WITH TAX: V (with debt) = V (without) + TAX RATE × DEBT"
 
-N085 · A firm is worth seventy lakh without debt. It takes twenty lakh of debt, and the tax is thirty per cent. So plus six lakh, seventy-six lakh.
+N086 · A firm is worth seventy lakh without debt. It takes twenty lakh of debt, and the tax is thirty per cent. So plus six lakh, seventy-six lakh.
 
 > 1 C: "70 + 30% × 20 = 70 + 6 = 76 LAKH"
 
-N086 · Then why does nobody work only with debt? Because at some point the fear of failure costs more than the tax saves. That balance is the trade-off theory.
+N087 · Then why does nobody work only with debt? Because at some point the fear of failure costs more than the tax saves. That balance is the trade-off theory.
 
 > 1 C: "TRADE-OFF THEORY: TAX SHIELD against the cost of DISTRESS"
 
-N087 · What is the tax advantage of debt?
+N088 · What is the tax advantage of debt?
 
 > 1 C: "TAX ADVANTAGE of debt?" · H: 8 s
 
-N088 · The interest is deducted before tax.
+N089 · The interest is deducted before tax.
 
 > 1 C: "INTEREST is TAX-DEDUCTIBLE"
 
-N089 · A firm is worth one crore without debt. It borrows forty lakh, and the tax rate is twenty-five per cent. What is it worth by M M with tax?
+N090 · A firm is worth one crore without debt. It borrows forty lakh, and the tax rate is twenty-five per cent. What is it worth by M M with tax?
 
 > 1 C: "V 100 lakh · DEBT 40 lakh · TAX 25%: V = ?" · H: 15 s
 
-N090 · One crore ten lakh.
+N091 · One crore ten lakh.
 
 > 1 C: "100 + 10 = 110 LAKH"
 
 ## Peravurani, Ambuliyar Bank
 
-N091 · Now let us test you with the coconut oil mill of Peravurani. At Ambuliyar Bank, Muthuselvi has its papers, and her colleague Ilango has oil on his cuffs.
+N092 · Now let us test you with the coconut oil mill of Peravurani. At Ambuliyar Bank, Muthuselvi has its papers, and her colleague Ilango has oil on his cuffs.
 
 > 1 C: "Ambuliyar Bank, Peravurani · coconut oil mill"
 
-N092 · The contribution is ten lakh, EBIT is five lakh, and the interest one lakh. How large is the financial leverage?
+N093 · The contribution is ten lakh, EBIT is five lakh, and the interest one lakh. How large is the financial leverage?
 
 > 1 C: "CONTRIBUTION 10 · EBIT 5 · INTEREST 1: FINANCIAL leverage?" · H: 14 s
 
-N093 · One point two five. EBT is four lakh, and five by four is one point two five.
+N094 · One point two five. EBT is four lakh, and five by four is one point two five.
 
 > 1 C: "5 ÷ 4 = 1.25"
 
-N094 · And the combined leverage?
+N095 · And the combined leverage?
 
 > 1 C: "COMBINED leverage?" · H: 12 s
 
-N095 · Two point five.
+N096 · Two point five.
 
 > 1 C: "10 ÷ 4 = 2.5"
 
-N096 · The sales fall by ten per cent. By how much does the profit before tax fall?
+N097 · The sales fall by ten per cent. By how much does the profit before tax fall?
 
 > 1 C: "SALES −10% → EBT ?" · H: 9 s
 
-N097 · By twenty-five per cent.
+N098 · By twenty-five per cent.
 
 > 1 C: "−25%"
 
-N098 · The mill earns eight per cent on its money, and the new loan costs eleven. Would you borrow to make the owners richer?
+N099 · The mill earns eight per cent on its money, and the new loan costs eleven. Would you borrow to make the owners richer?
 
 > 1 C: "earns 8% · loan 11%: does it pay?" · H: 8 s
 
-N099 · No. The owners would pay the difference.
+N100 · No. The owners would pay the difference.
 
 > 1 C: "NO"
 
 ## Five questions, the way the paper asks them
 
-N100 · Ilango washes his hands, and here are five questions, the way the paper asks them. First. Capital structure plus current liabilities. What do you get?
+N101 · Ilango washes his hands, and here are five questions, the way the paper asks them. First. Capital structure plus current liabilities. What do you get?
 
 > 1 C: "1. CAPITAL STRUCTURE + CURRENT LIABILITIES = ?" · H: 7 s
 
-N101 · The financial structure.
+N102 · The financial structure.
 
 > 1 C: "FINANCIAL STRUCTURE"
 
-N102 · Second. Operating leverage three, financial leverage two. The combined leverage?
+N103 · Second. Operating leverage three, financial leverage two. The combined leverage?
 
 > 1 C: "2. OPERATING 3 · FINANCIAL 2: COMBINED?" · H: 8 s
 
-N103 · Six.
+N104 · Six.
 
 > 1 C: "3 × 2 = 6"
 
-N104 · Third. In which approach does the cost of equity rise, while the overall cost stays the same?
+N105 · Third. In which approach does the cost of equity rise, while the overall cost stays the same?
 
 > 1 C: "3. Ke RISES, Ko CONSTANT: which approach?" · H: 8 s
 
-N105 · In the Net Operating Income approach.
+N106 · In the Net Operating Income approach.
 
 > 1 C: "NET OPERATING INCOME"
 
-N106 · Fourth. Who proposed the Net Income approach?
+N107 · Fourth. Who proposed the Net Income approach?
 
 > 1 C: "4. NET INCOME APPROACH: who?" · H: 7 s
 
-N107 · David Durand.
+N108 · David Durand.
 
 > 1 C: "DAVID DURAND"
 
-N108 · Fifth. A loan at twelve per cent, and a tax rate of twenty-five per cent. What does the loan cost after tax?
+N109 · Fifth. A loan at twelve per cent, and a tax rate of twenty-five per cent. What does the loan cost after tax?
 
 > 1 C: "5. LOAN 12% · TAX 25%: cost after tax?" · H: 10 s
 
-N109 · Nine per cent.
+N110 · Nine per cent.
 
 > 1 C: "12 × 0.75 = 9%"
 
 ## From memory
 
-N110 · Sankari puts her sheet away, and you put yours away too.
+N111 · Sankari puts her sheet away, and you put yours away too.
 
 > 1 M: CAPITAL STRUCTURE = long-term mix → OPERATING = contribution ÷ EBIT · FINANCIAL = EBIT ÷ EBT · COMBINED = × → TRADING ON EQUITY → NET INCOME: Ko falls · NET OPERATING INCOME: Ko constant · TRADITIONAL: U shape → MM with tax: + tax rate × debt
 
-N111 · Three answers to one question. Does more debt make the firm more valuable? Recall all three.
+N112 · Three answers to one question. Does more debt make the firm more valuable? Recall all three.
 
 > 1 C: "NET INCOME · NET OPERATING INCOME · TRADITIONAL = ?" · H: 12 s
 
-N112 · Always. Never. And up to a point.
+N113 · Always. Never. And up to a point.
 
 > 1 C: "ALWAYS · NEVER · UP TO A POINT"
 
-N113 · And what do you do with the two levers to get the combined one?
+N114 · And what do you do with the two levers to get the combined one?
 
 > 1 C: "COMBINED leverage = ?" · H: 6 s
 
-N114 · Multiply them.
+N115 · Multiply them.
 
 > 1 C: "OPERATING × FINANCIAL"
 
-N115 · On her way out Sankari stops at the door. The bank's money costs me ten per cent, she says. But my own six lakh, that costs me nothing, does it?
+N116 · On her way out Sankari stops at the door. The bank's money costs me ten per cent, she says. But my own six lakh, that costs me nothing, does it?
 
 > 1 C: "is OWN MONEY free?"
 
-N116 · Ponnusamy closes his eyes for a moment. That, he says, is the most expensive mistake in business.
+N117 · Ponnusamy closes his eyes for a moment. That, he says, is the most expensive mistake in business.
 
 > 1 C: "next: the COST of each kind of money"

@@ -60,6 +60,7 @@ And one sum you need for every theory. The value of the firm is the value of its
 ## The first answer, yes, always
 David Durand said, let us think it through. Suppose the shareholders stay calm, however much you borrow. K e does not move, and K d does not move. || NET INCOME APPROACH, DAVID DURAND: Kd constant, Ke constant
 Then each rupee of cheap debt pulls the average down. And the firm becomes more and more valuable. This is the Net Income approach. || more DEBT → Ko FALLS → VALUE RISES · best: as much debt as possible
+By this theory the best mix would be almost nothing but debt. || NET INCOME APPROACH: best = nearly 100% DEBT
 Let us see it with a company from an old paper. It earns four crore a year, and has only shares. Shareholders expect twenty per cent, so divide four crore by twenty per cent, and the firm is worth twenty crore. || EBIT 4 crore ÷ 20% = V 20 CRORE
 Now it takes eight crore of debt at ten per cent, and uses it to buy back shares. Interest is eighty lakh. For the shareholders, three crore twenty lakh is left. || DEBT 8 crore at 10% → INTEREST 0.8 → left 3.2 CRORE
 They still expect only twenty per cent. So the shares are worth sixteen crore. || S = 3.2 ÷ 20% = 16 CRORE

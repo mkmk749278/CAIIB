@@ -9,13 +9,13 @@
 ## Opening
 Asif, put the hammer down for half an hour, we want to talk about your six hundred and ten. || JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026
 From last time, here are the answers to those three questions: the number goes from three hundred to nine hundred, a credit information company keeps it, and once a year he may see it for free. || SCORE: 300 to 900 · kept by a CREDIT INFORMATION COMPANY · FREE once a year
-From seven hundred and fifty on, banks are pleased. With six ten they say no, or they want more interest. || 750 and more: GOOD
+At seven hundred and fifty and above, banks are pleased. With six ten they say no, or they charge higher interest. || 750 and more: GOOD
 Today we look at how the number is made, who keeps it, what a bank must report, and what Asif can do if it is wrong. Then we put score and rating side by side. || 1. How it is made 2. Four companies 3. What banks report 4. If it is wrong 5. Score or rating
 ## How is it made?
 Nobody has sat with Asif. A program reads his past, and counts. This is credit scoring. || CREDIT SCORING: a number from past credit behaviour
 It wants to answer one question. How likely is it that he pays the next loan? || PURPOSE: will this person repay?
 Five things go in. Did he pay in time? This weighs most. || 1. PAYMENT HISTORY (most important)
-How much of his limit does he use? If the card allows one lakh and he always uses ninety-five thousand, that looks like need. || 2. CREDIT UTILISATION
+How much of his limit does he use? If the card allows one lakh and he always uses ninety-five thousand, that looks like financial stress. || 2. CREDIT UTILISATION
 How long has he held loans? Does he have a healthy mix of loan types? And has he applied for too many new loans lately, which looks risky? || 3. LENGTH of history · 4. MIX of loans · 5. RECENT ENQUIRIES
 If a person never had a loan, there is no number. The report shows minus one, or no history. || −1 or NH = NO HISTORY
 That is not bad. The machine simply knows nothing about him. || Not bad, only unknown
@@ -58,9 +58,9 @@ Uniform credit reporting format. || UNIFORM CREDIT REPORTING FORMAT
 Now, what can Asif do if his credit report has a mistake? First, look. Each of the four must give him one full report every year free of charge. || FREE FULL CREDIT REPORT: once a calendar year from EACH company
 Looking at your own number does not make it worse. || Your own check does NOT lower the score
 And there it is. A card fee that he never owed, and beside it the word, settled. || Entry: "SETTLED"
-Settled means, he could not pay, and the bank gave up a part. That hurts for years. But he only had a disagreement over the bill. That must be marked as disputed. || SETTLED: bank gave up a part · DISPUTED: a quarrel about the bill
+Settled means he could not pay in full, and the bank waived a part of the dues. That hurts for years. But he only had a disagreement over the bill, so it must be marked as disputed. || SETTLED: bank gave up a part · DISPUTED: a quarrel about the bill
 So he writes to the bank. The bank has twenty-one days to check, and the credit information company has nine more days to fix it. || CORRECTION: bank 21 DAYS + company 9 DAYS = 30 DAYS
-After thirty days without an answer he gets a hundred rupees for every further day. || Later than 30 days: Rs 100 A DAY to the customer
+After thirty days without a resolution, he gets a hundred rupees for every extra day of delay. || Later than 30 days: Rs 100 A DAY to the customer
 How often can he see his report free of charge? || Free report: how often? || 6
 Once a year from each company. || ONCE A YEAR
 In how many days must a mistake be corrected? || Correction within? || 6

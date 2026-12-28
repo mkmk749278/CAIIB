@@ -13,7 +13,7 @@ Today you learn this work, which many of you will do yourselves at the counter. 
 ## Whose job it is
 The idea is simple. Tax is easiest to get where the money flows. So whoever pays out keeps a part of it back and sends it to the government. || TDS: at the moment of PAYMENT
 Who does the work, the one who pays or the one who receives? Always the payer. He calculates, he deducts, and he deposits. || PAYER = DEDUCTOR: calculates, deducts, deposits
-And the one who receives loses nothing. In the return the amount is counted for him, and if it was too much, he gets it back. || RECEIVER = DEDUCTEE: gets CREDIT, or a REFUND
+And the one who receives loses nothing. In the tax return, that amount is credited to him, and if too much was deducted, he gets a refund. || RECEIVER = DEDUCTEE: gets CREDIT, or a REFUND
 For this work the payer needs a number of his own, the TAN. It has ten characters, like the PAN. || TAN: TAX DEDUCTION AND COLLECTION ACCOUNT NUMBER, 10 characters
 The PAN identifies the taxpayer. The TAN identifies who deducts or collects tax for the government. || PAN: who PAYS tax · TAN: who DEDUCTS or COLLECTS
 If a school pays its teachers, who needs the TAN for it? || SCHOOL pays TEACHERS: who needs a TAN? || 8
@@ -28,7 +28,7 @@ Nearly all other TDS payments are grouped today under a single section, three hu
 What does an employer use for the salary, a flat ten per cent or the average rate? || SALARY: flat 10% or AVERAGE RATE? || 7
 The average rate. || AVERAGE RATE
 ## Interest at our counter
-Now the aunt. On a fixed deposit the bank deducts ten per cent, but only once the interest of the year has crossed a line. || FD INTEREST: 10%, above a LINE
+Now the aunt. On a fixed deposit the bank deducts ten per cent, but only once the interest for the year crosses the threshold limit. || FD INTEREST: 10%, above a LINE
 Older papers know this rule as section one hundred and ninety-four A, for interest that does not come from securities. || old: SECTION 194A: interest OTHER THAN on SECURITIES
 For most people the line is fifty thousand rupees a year. For people of sixty and above it is one lakh. || BANK, CO-OPERATIVE BANK, POST OFFICE: Rs 50,000 · SENIOR: Rs 1,00,000
 Old papers have forty and fifty thousand. That changed in April twenty twenty-five. || OLD: 40,000 · senior 50,000, until 31 March 2025
@@ -66,7 +66,7 @@ The buyer of a house. || HOUSE BUYER
 ## The seller who collects
 Now for its brother, Tax Collected at Source, or TCS. Here the payer does not keep anything back; the seller collects a little extra on top of the price and sends it to the government. || TCS: the SELLER COLLECTS it on top of the PRICE
 Why only with some goods? These are trades in which a lot was sold without a trace. Scrap, alcohol, timber, tendu leaves, coal, and iron ore. || SCRAP · LIQUOR · TIMBER · TENDU LEAVES · COAL, LIGNITE, IRON ORE
-All of it stands in section three hundred and ninety-four. In the old law it was section two hundred and six C. || SECTION 394 (old: 206C)
+All of these TCS rules come under section three hundred and ninety-four, whereas in the old law they were under section two hundred and six C. || SECTION 394 (old: 206C)
 And since April twenty twenty-six the rate is easy. For all these goods it is two per cent. Scrap used to have one, and tendu leaves five. || since 1 APRIL 2026: 2% (old: scrap, liquor, coal 1% · tendu leaves 5%)
 A car above ten lakh rupees has one per cent, and that on the whole price. || MOTOR VEHICLE above Rs 10 LAKH: 1%
 A tour package to a foreign country, two per cent. || OVERSEAS TOUR PACKAGE: 2%
@@ -74,7 +74,7 @@ And for money sent abroad under the Liberalised Remittance Scheme above ten lakh
 Some buyers are free from it. The Central government and the States, government companies, and embassies. || FREE: GOVERNMENTS, PUBLIC SECTOR COMPANIES, EMBASSIES
 Also a factory that needs the goods for its own production and signs a declaration for it. || and a MANUFACTURER, with a DECLARATION
 Earlier, there was also a tax on large sales of goods above fifty lakh rupees. That was removed in April twenty twenty-five. || OLD: GOODS above Rs 50 LAKH, 206C(1H), 0.1%: gone since 1 April 2025
-And whoever forgets to collect pays one per cent interest for every month. || NOT COLLECTED: 1% INTEREST a MONTH
+And any seller who fails to collect TCS has to pay one per cent interest per month for the delay. || NOT COLLECTED: 1% INTEREST a MONTH
 A car dealer sells a car for twelve lakh. How much does he collect? || CAR Rs 12 LAKH: TCS? || 9
 Twelve thousand rupees. || 1% = Rs 12,000
 An embassy buys scrap wood. TCS? || EMBASSY buys TIMBER: TCS? || 6
@@ -94,7 +94,7 @@ The same shopkeeper, but without a PAN? || no PAN: ? || 8
 Twelve thousand. || 20% = Rs 12,000
 The bank pays thirty-five thousand rupees of rent a month. TDS? || RENT 35,000 a MONTH: TDS? || 7
 None. The line is fifty thousand. || NO: line Rs 50,000 a month
-A trader takes one crore ten lakh in cash in a year. How much does the bank keep back? || CASH Rs 1.10 CRORE: TDS? || 12
+A trader withdraws one crore ten lakh in cash in a year. How much TDS does the bank deduct? || CASH Rs 1.10 CRORE: TDS? || 12
 Twenty thousand. Two per cent of the ten lakh above the line. || 2% × 10,00,000 = Rs 20,000
 ## Five questions, the way the paper asks them
 Rajathi signs the list, and we take five questions, the way the paper asks them. First. Above what bank interest amount is TDS deducted for a senior citizen? || 1. SENIOR CITIZEN, BANK INTEREST: above ? || 7

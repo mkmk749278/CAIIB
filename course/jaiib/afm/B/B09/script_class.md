@@ -22,7 +22,7 @@ N003 · We open the box first. Then come five kinds of shares that are given out
 
 > 1 C: "1 PREMIUM, five uses 2 DISCOUNT 3 BONUS 4 RIGHTS 5 SWEAT EQUITY and ESOP 6 BUY-BACK"
 
-N004 · In the bank of past questions this is one of the thickest pages. So please copy the numbers.
+N004 · Among past exam questions, this is one of the most heavily tested topics. So please note down the numbers.
 
 > 1 C: "many past questions here"
 
@@ -118,7 +118,7 @@ N026 · And she cannot sell these shares for three years.
 
 > 1 C: "may not be sold for 3 YEARS"
 
-N027 · Its little sister is the option. The company tells its people, in three years you may buy a share for one hundred, whatever it costs then.
+N027 · Its little sister is the employee stock option, or ESOP. The company tells its people, in three years you may buy a share for one hundred, whatever it costs then.
 
 > 1 C: "ESOP: EMPLOYEE STOCK OPTION: a right to buy at a FUTURE DATE at a price FIXED TODAY"
 
@@ -126,7 +126,7 @@ N028 · You may. You do not have to. If the price is eighty, what do you do?
 
 > 1 C: "Option at 100 · market 80: buy?" · H: 7 s
 
-N029 · Nothing. It is a right, not a duty.
+N029 · Nothing. It is a right, not an obligation.
 
 > 1 C: "a RIGHT, not an obligation"
 
@@ -282,11 +282,11 @@ N065 · Older profits often lie in the general reserve. That is a free reserve.
 
 > 1 C: "GENERAL RESERVE = a FREE reserve ✓"
 
-N066 · It can also pay for a buy-back or for bonus shares. Only one thing it cannot do: bring fresh cash into the company when used for bonus shares.
+N066 · It can also be used for a buy-back or for bonus shares. Only one thing it cannot do: bring fresh cash into the company when used for bonus shares.
 
 > 1 C: "GENERAL RESERVE: dividend, BUY-BACK, BONUS · not an issue of NEW shares for cash"
 
-N067 · And one more thing. A dividend that is only proposed after the year has ended is not yet a debt. It is told in the notes.
+N067 · And one more thing. A dividend that is only proposed after the year has ended is not yet a liability. It is disclosed in the notes to accounts.
 
 > 1 C: "PROPOSED DIVIDEND after year-end: NOTES only, not a LIABILITY"
 

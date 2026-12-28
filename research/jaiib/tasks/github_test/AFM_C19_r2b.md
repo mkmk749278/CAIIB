@@ -130,6 +130,8 @@ David Durand said, let us think it through. Suppose the shareholders stay calm, 
 
 Then each rupee of cheap debt pulls the average down. And the firm becomes more and more valuable. This is the Net Income approach.
 
+By this theory the best mix would be almost nothing but debt.
+
 Let us see it with a company from an old paper. It earns four crore a year, and has only shares. Shareholders expect twenty per cent, so divide four crore by twenty per cent, and the firm is worth twenty crore.
 
 Now it takes eight crore of debt at ten per cent, and uses it to buy back shares. Interest is eighty lakh. For the shareholders, three crore twenty lakh is left.
