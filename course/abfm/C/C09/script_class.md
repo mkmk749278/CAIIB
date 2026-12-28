@@ -144,7 +144,7 @@ N040 · Put together the values from many methods. Not choose the best one.
 
 ## Where does the return come from?
 
-N041 · One check on price to book before we go on. It hangs on the return on equity. But two firms can both show twenty per cent, and one of them is standing on glass. For this one takes the return apart, in three parts. DuPont.
+N041 · One check on price to book before we go on. It hangs on the return on equity. But two firms can both show twenty per cent, and one of them is standing on glass. For this one takes the return apart, in three parts. DuPont, you know it from module A. Here it's a lie detector for the ratio.
 > 5 C: "DUPONT ANALYSIS: take RETURN ON EQUITY apart"
 
 N042 · What stays with each rupee of sales? How often does the firm turn over its assets? And how much of it is on borrowed money? Margin, times turnover, times the equity multiplier.
@@ -171,7 +171,7 @@ N048 · An example. Multiply the three together: after tax, three quarters are l
 N049 · Six per cent. And then on with turnover and multiplier, as before.
 > 5 B: "= NET MARGIN 6%"
 
-N050 · One quick exam note before we move from multiples to book value: an earlier paper asked a question about a photocopier maker. In its laboratory at PARC, Xerox invented half of today's computer. Others got rich with it. What was missing?
+N050 · And does a high return at least go to the one with the best ideas? An earlier paper asked about a photocopier maker. In its laboratory at PARC, Xerox invented half of today's computer. Others got rich with it. What was missing?
 > 5 C: "XEROX PARC: great inventions, little money → what was missing?" · H: 7 s
 
 N051 · A business model to sell it. So beautiful inventions alone don't earn a neighbour's high ratio.
@@ -186,7 +186,7 @@ N052 · Now for our second big valuation approach today: the book value approach
 N053 · As a floor. Below this, hardly anyone sells. And for banks and firms that are being closed.
 > 6 C: "FLOOR / LIQUIDATION benchmark · financial firms · asset-heavy firms"
 
-N054 · The book value per share. The preference shareholders are inside the equity. So take them off first. Equity ninety crore, ten of it preference, four crore shares. What's one ordinary share worth in the books?
+N054 · The book value per share, B-V-P-S. The preference shareholders are inside the equity. So take them off first. Equity ninety crore, ten of it preference, four crore shares. What's one ordinary share worth in the books?
 > 6 C: "( 90 − 10 ) ÷ 4 = ?" · H: 8 s
 
 N055 · Twenty rupees.
@@ -279,7 +279,7 @@ N081 · One point two.
 
 ## Six spoons back in the drawer
 
-N082 · Six spoons go back in the drawer, six quick questions.
+N082 · Which spoon for which pot? Six quick questions.
 > 9 S: spoons laid in a drawer
 
 N083 · One. An airline. Which ratio?

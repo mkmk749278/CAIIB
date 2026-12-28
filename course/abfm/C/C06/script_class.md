@@ -285,7 +285,7 @@ N083 · No. He needs the free cash.
 
 ## Six coins
 
-N084 · Six coins, six quick questions.
+N084 · Dividends only, six quick questions.
 > 9 S: six coins falling into a jar
 
 N085 · One. Four rupees for ever, sixteen per cent. What's it worth?

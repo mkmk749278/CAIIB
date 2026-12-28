@@ -57,7 +57,7 @@ N013 · That more of them say yes than no. In one question on this, seventy-five
 
 ## Two shortcuts, one long way
 
-N014 · Must a parent company that merges with its own subsidiary go through all this? There's a fast track. Not to the tribunal, but to the Central Government. For two small companies, for example, or for a holding company and a subsidiary that belongs to it entirely.
+N014 · Must a parent company that merges with its own subsidiary go through all this? There's a fast track, section two hundred and thirty-three. Not to the tribunal, but to the Central Government. For two small companies, for example, or for a holding company and a subsidiary that belongs to it entirely.
 > 3 C: "FAST TRACK, s. 233: small companies · holding + WHOLLY-OWNED subsidiary · CENTRAL GOVERNMENT, not NCLT"
 
 N015 · Since September twenty twenty-five, more may use it, for instance unlisted firms with loans of up to two hundred crore. But the hurdle is higher. Three quarters, or nine tenths?
@@ -261,7 +261,7 @@ N074 · Mirjan's owners alone.
 
 ## Six crumbs
 
-N075 · Six crumbs, six quick questions.
+N075 · Six quick questions, and then somebody must cut this cake.
 > 10 S: cake crumbs on a plate
 
 N076 · One. Which share of the debt must a lender have, to object?

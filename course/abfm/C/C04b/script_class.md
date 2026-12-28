@@ -18,7 +18,7 @@ N001 · How do you sleep, asks Padmini? Akash looks at her. I've lent Kudla ten 
 N002 · There you have the whole class. Whoever sleeps badly wants more.
 > 1 S: two beds, one person asleep, one awake
 
-N003 · What does money cost? The lender's, the owner's, and the two mixed. This mixture is called the weighted average cost of capital, WACC. It's the most asked sum of the whole module, twenty-five times. In every one of the last exams somebody had it.
+N003 · What does money cost? The lender's, the owner's, and the two mixed. This mixture is the weighted average cost of capital, WACC. You worked it out in module B. Today it gets two new corners, a firm that isn't listed, and cash that lies idle. It's the most asked sum of the whole module, twenty-five times. In every one of the last exams somebody had it.
 > 1 C: "COST OF DEBT · PREFERENCE · EQUITY → WEIGHTED AVERAGE COST OF CAPITAL (25+ questions) · GROWTH"
 
 
@@ -228,7 +228,7 @@ N065 · The third one is the most honest. What a firm wants to grow, it must fir
 N066 · Five per cent.
 > 7 B: "1/3 × 15% = 5%"
 
-N067 · For the shares alone it's the same. How much of the profit stays in, times the return on equity. If sixty per cent stays in, and the equity earns twenty per cent?
+N067 · For the shares alone it's the same. How much of the profit stays in, times the return on equity, R-O-E. If sixty per cent stays in, and the equity earns twenty per cent?
 > 7 C: "RETENTION 60% × RETURN ON EQUITY 20% = ?" · H: 6 s
 
 N068 · Twelve per cent growth.
@@ -285,7 +285,7 @@ N083 · Thirteen point seven four per cent.
 
 ## Six bad nights
 
-N084 · Six questions for people who can't sleep.
+N084 · Six questions on what money costs.
 > 9 S: a clock at three in the morning
 
 N085 · One. Nine per cent before tax, tax twenty-five. After tax?

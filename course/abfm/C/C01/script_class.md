@@ -276,7 +276,7 @@ N079 · And what does the firm earn from its work, after tax, before interest? W
 N080 · Six.
 > 9 B: "₹6 crore"
 
-N081 · So six earned, four point eight needed. One crore twenty is left over. This is the economic value added, E-V-A.
+N081 · So six earned, four point eight needed. One crore twenty is left over. This is the economic value added, E-V-A. You've met it in module A.
 > 9 B: "ECONOMIC VALUE ADDED (EVA) = 6 − 4.80 = ₹1.20 crore"
 
 N082 · It goes the other way as well. Six of forty is fifteen per cent. Fifteen less twelve?

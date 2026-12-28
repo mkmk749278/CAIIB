@@ -102,7 +102,7 @@ N027 · Whoever has many firms can also let the computer draw a line through all
 
 ## How much of it is mine?
 
-N028 · Before price comes profit, per share. Earnings per share, E-P-S. The profit after tax, divided by the number of equity shares. What was it for Kudla? You've heard it already.
+N028 · Before price comes profit, per share. Earnings per share, E-P-S. The profit after tax, P-A-T, divided by the number of equity shares. What was it for Kudla? You've heard it already.
 > 4 C: "5.25 crore ÷ 1 crore shares = ?" · H: 5 s
 
 N029 · Five twenty-five.
@@ -120,7 +120,7 @@ N032 · The second. The number of shares isn't given. All it says is, share capi
 N033 · Twenty rupees.
 > 4 B: "₹20"
 
-N034 · And if new shares were issued in the middle of the year? Then one counts them only for the months they were there. The weighted average, says accounting standard thirty-three.
+N034 · And if new shares were issued in the middle of the year? Then one counts them only for the months they were there. The weighted average, says Ind A-S thirty-three.
 > 4 C: "Ind AS 33: WEIGHTED AVERAGE number of ordinary shares"
 
 
@@ -198,7 +198,7 @@ N056 · Five point two seven five.
 N057 · Times five twenty-five, not quite twenty-eight rupees. And Nazeer has eighty-four on his phone. Who's lying? Nobody. The neighbours at sixteen grow much faster. Whoever pays Kudla sixteen, pays for a growth she doesn't have.
 > 6 C: "5.275 × 5.25 = ₹27.7 vs ₹84 → peers are priced for FASTER GROWTH"
 
-N058 · Often the exam doesn't give you the growth, but only what stays in the firm. Do you remember? Return on equity times the part that's kept. Here twenty per cent, and sixty per cent is kept. The growth?
+N058 · Often the exam doesn't give you the growth, but only what stays in the firm. Do you remember? Return on equity, R-O-E, times the part that's kept. Here twenty per cent, and sixty per cent is kept. The growth?
 > 6 C: "g = RETURN ON EQUITY × RETENTION RATIO = 20% × 60% = ?" · H: 6 s
 
 N059 · Twelve per cent.

@@ -264,7 +264,7 @@ N076 · The shared laboratory. The price of the cans is only pecuniary.
 
 ## Six wedding cards
 
-N077 · Six wedding cards, six quick questions.
+N077 · Who marries whom, and why? Six quick questions.
 > 9 S: red and gold wedding cards
 
 N078 · One. A bank and a life insurer. Which type?

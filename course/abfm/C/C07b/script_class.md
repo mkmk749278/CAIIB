@@ -255,7 +255,7 @@ N073 · One point six times, yet the market is charging three times.
 
 ## Six lines on the wall
 
-N074 · Six more lines on Rohini's wall, and then we're out of the wet.
+N074 · Six more, all on ratios that jump less.
 > 9 S: six chalk lines on a wall
 
 N075 · One. Price forty-eight, book value sixteen. Price to book?
