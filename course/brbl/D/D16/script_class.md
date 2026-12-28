@@ -153,7 +153,7 @@ N043 · Then those who know it are liable themselves for the debts after those s
 
 ## The mask
 
-N044 · So a man can hide behind the company. And if he does it so as to cheat?
+N044 · So a man can hide behind the company. And if he hides there to cheat somebody?
 > 6 C: "company used to CHEAT → what does the court do?" · H: 4 s
 
 N045 · Then the judge pulls the mask off and looks at who's behind it. That's called lifting the corporate veil.
@@ -177,7 +177,7 @@ N050 · And if it was founded with false papers, the National Company Law Tribun
 
 ## Firm and company
 
-N051 · Now put the two side by side, Nagaveni's partnership firm and Raghu's company. I'll name a thing, and you say firm or company. A person of its own. Firm, or company?
+N051 · Now put the two side by side, Nagaveni's partnership firm and Raghu's company. I'll name a feature, and you say firm or company. It is a person of its own in law. Firm, or company?
 > 7 C: "separate PERSON = FIRM / COMPANY?" · H: 4 s
 
 N052 · Company.

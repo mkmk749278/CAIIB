@@ -51,7 +51,7 @@ N011 · A licence.
 
 ## How long's the notice?
 
-N012 · They didn't talk about any time. Now the law has two answers. For fields and factories it runs from year to year. For everything else from month to month.
+N012 · They didn't talk about any time. Now the law has two answers. A lease for a farm or a factory runs from year to year. Every other lease runs from month to month.
 > 3 C: "nothing agreed: FIELD or FACTORY = YEAR to year · all else = MONTH to month ( section 106 )"
 
 N013 · And how much notice is that? One of them needs six months, the other only fifteen days. Which one's for the field and the factory?
@@ -105,7 +105,7 @@ N026 · Not needed.
 N027 · It ends when the time's up. Or he gives it back. Or he buys the shed, and then he's owner and tenant in one. That's called merger. After such a merger, does anybody still pay rent?
 > 5 C: "ENDS: TIME up · SURRENDER · notice · tenant becomes OWNER = MERGER → rent?" · H: 4 s
 
-N028 · No. To whom? He'd pay himself.
+N028 · No. He is the owner now. He would only be paying himself.
 > 5 C: "MERGER"
 
 N029 · Or he breaks a promise in it, and she takes it away from him. That's called forfeiture.
@@ -129,7 +129,7 @@ N034 · He'd like to build a brick wall inside. May he?
 N035 · Not without her consent.
 > 5 C: "✗ needs the lessor's CONSENT"
 
-N036 · Earlier we mentioned fields for six months' notice when this chapter applies—so by default, does this whole chapter apply to agricultural farm fields as well?
+N036 · One warning. We just spoke of farms and their six months' notice. Does this chapter really apply to every farm lease by itself?
 > 5 C: "chapter on LEASES applies to FARM land?" · H: 4 s
 
 N037 · No, unless the State Government has said so in the Gazette.

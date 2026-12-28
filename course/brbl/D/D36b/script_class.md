@@ -30,7 +30,7 @@ N004 · Each police force has a minimum rank that is allowed to investigate a co
 N005 · And everywhere else a deputy superintendent.
 > 2 C: "ASSISTANT COMMISSIONER · DEPUTY SUPERINTENDENT"
 
-N006 · In the C-B-I, in Bengaluru, and in Tumakuru, what is the minimum rank at which a police officer may investigate?
+N006 · Now you. In the CBI, in Bengaluru, and in Tumakuru: what is the lowest rank that may investigate?
 > 2 C: "CBI = ? · BENGALURU = ? · TUMAKURU = ?" · H: 9 s
 
 N007 · Inspector, assistant commissioner, deputy superintendent.

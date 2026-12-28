@@ -228,7 +228,7 @@ N065 · Two. Prema was in India for a hundred thirty days. Is it enough?
 N066 · Yes.
 > 7 C: "✓ at least 120"
 
-N067 · Three. Suhas leaves. On the first of January Prema's alone. Until when is she safe?
+N067 · Three. Suhas leaves. On the first of January Prema's alone. Till when is she safe?
 > 7 C: "Q3. until ?" · H: 5 s
 
 N068 · Till the end of June.

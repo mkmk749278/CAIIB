@@ -48,7 +48,7 @@ N009 · The articles.
 N010 · In the memorandum there are six drawers. We'll fill them for Tengina. The first one. What's it called?
 > 3 C: "1. NAME clause"
 
-N011 · At the end of the name something must stand. For a public one it's the word Limited. And for Raghu's private one?
+N011 · At the end of the name there must be a word that shows what kind of company it is. For a public one it's Limited. And for Raghu's private one?
 > 3 C: "name ends with: private = ? · public = ?" · H: 4 s
 
 N012 · Private Limited. And for a public one, Limited.
@@ -60,7 +60,7 @@ N013 · Which companies don't have to write Limited at the end?
 N014 · The section eight ones.
 > 3 C: "SECTION 8 companies"
 
-N015 · The second drawer. Where's it at home? Does the whole address stand there?
+N015 · The second drawer, the registered office. Must the full address be written in it?
 > 3 C: "2. REGISTERED OFFICE clause: the full ADDRESS or only the ?" · H: 4 s
 
 N016 · No, only the State. Karnataka.
@@ -90,7 +90,7 @@ N023 · Raghu's written ten lakh, in shares of ten rupees. How many shares can h
 N024 · One lakh.
 > 3 B: "1,00,000 shares"
 
-N025 · And the sixth, the association. Those who found it write, we want this company, and each one takes at least one share.
+N025 · And the sixth, the association clause. The founders write, we want this company, and each one takes at least one share.
 > 3 C: "6. ASSOCIATION or SUBSCRIPTION clause: each subscriber takes at least 1 SHARE"
 
 N026 · In a One Person Company, there is one more clause naming the nominee.
@@ -294,7 +294,7 @@ N086 · No.
 N087 · Six. Must every company write Limited behind its name?
 > 9 C: "Q6. = ?" · H: 4 s
 
-N088 · No, section eight ones needn't.
+N088 · No, section eight companies don't have to.
 > 9 C: "✗ not SECTION 8"
 
 

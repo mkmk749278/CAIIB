@@ -123,7 +123,7 @@ N032 · You.
 N033 · If you hid a fault, and he was hurt by it, you must compensate him for the injury. And if you lend him your boat for a month, for nothing, and take it back after a week, because you feel like it?
 > 5 C: "lent FREE for a month, taken back after a week, he loses by it → ?" · H: 5 s
 
-N034 · You may. But if his damage is larger than his benefit, you have to pay the difference.
+N034 · You may. But if he loses more by it than he gained from the boat, you have to pay him the difference.
 > 5 C: "✓ may take it back, pays the excess LOSS"
 
 N035 · And a loan like that, for nothing, ends if one of the two dies.
@@ -144,7 +144,7 @@ N038 · Now to the chalk. The miller's worked on this copra. With his skill, wit
 N039 · But only this oil, for this pressing. Last year she owed him for another pressing. May he keep this oil for the old bill as well?
 > 6 C: "old bill from LAST YEAR → may he keep THIS oil for it?" · H: 5 s
 
-N040 · No. Only for the work on these things. That's why it's called particular lien.
+N040 · No. Only for the work on these things. That's why it's called particular lien. Section one hundred seventy.
 > 6 C: "✗ PARTICULAR LIEN ( section 170 ): only for work on THESE goods"
 
 N041 · And he only has it if he's put labour or skill into them. Somebody who only gives your cow a place in his field?
@@ -186,7 +186,7 @@ N051 · But the bank's lien has limits, and the exam asks for these. The sealed 
 N052 · On none of the three. They came for another purpose, or for none at all.
 > 7 C: "✗ none: given for a SPECIFIC purpose, or left by mistake"
 
-N053 · And the bank's got one more thing over the miller. He may only keep. The bank may, after a fair notice, sell as well. That's why they call it an implied pledge.
+N053 · And the bank can do one more thing that the miller can't. He may only keep. The bank may also sell, after reasonable notice. That's why they call it an implied pledge.
 > 7 C: "banker's lien = IMPLIED PLEDGE: may also SELL after reasonable notice"
 
 N054 · A tailor and your unpaid suit. A bank and shares that lie there. Particular, or general?

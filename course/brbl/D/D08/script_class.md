@@ -108,7 +108,7 @@ N029 · Too late. She let the shopkeeper believe it. That's estoppel.
 N030 · And through the fourth, ratification, it only begins afterwards. Somebody bought for you without asking, and you say, good, I'll take it. From which day does it count?
 > 4 C: "4. RATIFICATION: accepts it LATER → counts from ?" · H: 5 s
 
-N031 · From the day on which he bought.
+N031 · From the day he bought them.
 > 4 C: "from the DAY OF THE ACT"
 
 N032 · Raghu bought thirty sacks without asking, ten good, twenty mouldy. May Nagaveni say, I'll ratify the ten?
@@ -153,7 +153,7 @@ N043 · And what the agent hears counts, too. While they're bargaining, the trad
 N044 · Yes. What the agent hears at his work, the principal's heard.
 > 5 C: "✓ NOTICE to the agent = notice to the PRINCIPAL ( section 229 )"
 
-N045 · And if Kavya had known it already last month, before she worked for her?
+N045 · And if Kavya had known it already last month, before she began to work for Nagaveni?
 > 5 C: "heard BEFORE the agency began → ?" · H: 4 s
 
 N046 · Then not.
@@ -267,7 +267,7 @@ N078 · Ratification.
 N079 · Five. Dinesh told him about wet bags. Leela says, I didn't know. Does that help her?
 > 8 C: "Q5. = ?" · H: 4 s
 
-N080 · She counts as knowing it.
+N080 · The law treats her as if she knew it.
 > 8 C: "NOTICE to the agent"
 
 

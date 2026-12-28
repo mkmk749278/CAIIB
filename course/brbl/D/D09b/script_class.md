@@ -126,7 +126,7 @@ N035 · Then hers. Although they were still at his place.
 N036 · But she'd wanted to fetch them on Monday, and he had put her off, because his lorry was broken. Then there's the fire on Wednesday. Who bears it now?
 > 4 C: "property passed, but SELLER delays delivery → loss from the delay = ?" · H: 5 s
 
-N037 · Then he bears it, for without his delay they wouldn't have been there any more.
+N037 · Then he bears the loss. Without his delay, the sacks wouldn't have been there any more.
 > 4 C: "the one at FAULT for the DELAY bears it"
 
 N038 · And may he be careless with them in the meantime, because they belong to her?

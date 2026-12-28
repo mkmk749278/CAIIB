@@ -30,7 +30,7 @@ N004 · Eight thousand five hundred a sack at most, that was the order. She paid
 N005 · Thirty thousand.
 > 2 B: "₹30,000"
 
-N006 · Kavya isn't eighteen, so she needn't make it good. A grown-up agent would have to. For the first duty is, do what you've been told. And if nothing was said, do what's usual in the trade.
+N006 · Kavya isn't eighteen, so she doesn't have to pay for it. A grown-up agent would have to. For the first duty is, do what you've been told. And if nothing was said, do what's usual in the trade.
 > 2 C: "DUTY 1 ( section 211 ): follow DIRECTIONS · none given → the CUSTOM of the trade"
 
 N007 · A broker sells your goods on credit, though in his trade everybody pays cash. The buyer goes bust. Who bears the loss?
@@ -60,7 +60,7 @@ N014 · The principal's. Every rupee.
 N015 · Nagaveni says, find me a buyer for my old mill. The agent says, I've found one. It's he himself, and he doesn't say so. What can she do?
 > 2 C: "agent secretly buys it HIMSELF → principal may ?" · H: 5 s
 
-N016 · She can cancel the deal, if he hid something important or it's bad for her. Or she can claim what he's earned by it.
+N016 · She can cancel the deal, if he hid something important or if it's bad for her. Or she can claim the profit he made from it.
 > 2 C: "REPUDIATE ( 215 ) if hidden or harmful · or CLAIM his benefit ( 216 )"
 
 N017 · A question from one paper. An agent sells goods that are on the way, in the middle of the journey. Is he liable for the damage?
@@ -183,7 +183,7 @@ N052 · You may refuse.
 N053 · And then there are two who only pretend. The first says he's somebody's agent, and he's nobody's. If that person doesn't say yes to it afterwards, the pretender pays your damage himself.
 > 5 C: "PRETENDED agent, no ratification → he pays COMPENSATION ( 235 )"
 
-N054 · The second says, I'm buying for Raghu, and it's really for himself. Can he demand the goods?
+N054 · The second says, I'm buying for Raghu. But he is really buying for himself. Can he demand the goods?
 > 5 C: "says "for RAGHU", really for himself → can he demand performance?" · H: 4 s
 
 N055 · No.

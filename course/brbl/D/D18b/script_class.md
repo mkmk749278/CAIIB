@@ -102,7 +102,7 @@ N027 · In many books it still says, the Tribunal.
 
 ## Whom does it bind?
 
-N028 · And whom do the articles bind? As soon as they're registered, it's as if everybody had signed them. The company towards the members, the members towards the company, and one member towards the other.
+N028 · And whom do the articles bind? Once they're registered, it's as if everybody had signed them. The company is bound to the members, the members to the company, and the members to each other.
 > 5 C: "bind: COMPANY ↔ MEMBERS · member ↔ member ( section 10 )"
 
 N029 · Raghu's agreed to pay in fifty thousand for his shares and hasn't paid. What's that now?
@@ -150,7 +150,7 @@ N041 · And now the other way round. Tengina itself wants to become a member of 
 N042 · The memorandum. It has to be allowed to do this at all.
 > 6 C: "MEMORANDUM: its OBJECTS must allow it"
 
-N043 · In, articles. Out, memorandum.
+N043 · So keep it like this. Somebody comes in, look in the articles. The company goes out and joins another one, look in the memorandum.
 > 6 C: "IN → ARTICLES · OUT → MEMORANDUM"
 
 N044 · Priyanka, four questions. Which paper do you open each time? One, can it borrow ten lakh for biscuits? Two, how many directors must sign? Three, is a cinema allowed? Four, how do you transfer a share?

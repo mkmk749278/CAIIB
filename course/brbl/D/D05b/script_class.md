@@ -12,7 +12,7 @@
 
 ## What do I get from it?
 
-N001 · He's paid it. Two lakh and the interest, in notes, from the sale of his moped and his mother's bangles. The clerk has put a stamp on it. And now? asks Raghu. Is it gone?
+N001 · He's paid it. Two lakh and the interest, in notes, from the sale of his moped and from his family. The clerk has put a stamp on it. And now? asks Raghu. Is it gone?
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026"
 
 N002 · Priyanka gives him something that he didn't expect. A key.
@@ -27,7 +27,7 @@ N003 · Behind it lies a gold chain that Manjunath gave the bank as security. It
 N004 · When Raghu's paid everything, he steps into the bank's shoes. Whatever the bank could've demanded from Manjunath, he can demand now. Nobody has to write it down for him.
 > 2 C: "surety PAID all → gets ALL rights the creditor had against the debtor · automatically ( section 140 )"
 
-N005 · This stepping in has a difficult name, subrogation. In the exam it says, he steps into the shoes of the creditor. Learn that sentence, it's asked word for word.
+N005 · This stepping in has a difficult name, subrogation. Section one hundred forty. In the exam it says, he steps into the shoes of the creditor. Learn that sentence, it's asked word for word.
 > 2 C: "SUBROGATION: steps into the CREDITOR'S SHOES"
 
 N007 · Now the bank's written him a letter, please pay. He hasn't paid yet. Has he already got this right?
@@ -36,7 +36,7 @@ N007 · Now the bank's written him a letter, please pay. He hasn't paid yet. Has
 N008 · No. Only when he's paid all he's liable for.
 > 2 C: "after he has PAID ALL he's liable for"
 
-N009 · And the second right is indemnity. Whatever Raghu has rightfully paid for Manjunath, Manjunath has to give back to him.
+N009 · And the second right is indemnity, section one hundred forty-five. Whatever Raghu has rightfully paid for Manjunath, Manjunath has to give back to him.
 > 2 C: "2 INDEMNITY: debtor must repay what the surety RIGHTFULLY paid ( section 145 )"
 
 N010 · Rightfully, that word counts. Raghu's lawyer cost twelve thousand, because the bank's sum really had to be checked. He gets that. But if he pays fifty thousand more than was owed, out of pride?
@@ -48,7 +48,7 @@ N011 · He doesn't get that.
 
 ## The gold that's gone
 
-N012 · And the third right is the benefit of all securities. Everything that the bank held as security on the day Raghu signed the guarantee belongs to him too. Even if he never knew about it.
+N012 · And the third right is the benefit of all securities, section one hundred forty-one. Everything that the bank held as security on the day Raghu signed the guarantee belongs to him too. Even if he never knew about it.
 > 3 C: "3 SECURITIES the creditor held when the guarantee was given → surety gets the benefit, even if he didn't KNOW ( section 141 )"
 
 N013 · Now it gets exciting. What if the bank's given the chain back to Manjunath in the meantime, because he asked so nicely? Then something's missing that Raghu was counting on.
@@ -105,7 +105,7 @@ N027 · No. From each of them it can still ask for everything.
 N028 · And now the sum. We do it slowly, and more than once. Three people stand for one debt, but each one has written a limit into his paper. The first two lakh, the second four, the third eight. The debtor doesn't pay six lakh. Who bears how much?
 > 5 C: "CAPS: ₹2 LAKH · ₹4 LAKH · ₹8 LAKH · default ₹6 LAKH → each pays? ( section 147 )"
 
-N029 · The trap lies there like a banana skin. Their limits are in the ratio one to two to four, so many candidates mistakenly divide the debt in that ratio. No. The Act says, in section a hundred forty-seven, equally, as far as everybody's limit goes. Try it. How much does each one pay?
+N029 · Here is the trap. Their limits are in the ratio one to two to four, so many candidates mistakenly divide the debt in that ratio. No. The Act says, in section a hundred forty-seven, equally, as far as everybody's limit goes. Try it. How much does each one pay?
 > 5 B: "EQUAL, up to each cap: 6 ÷ 3 = ? each · within the caps?" · H: 10 s
 
 N030 · Two lakh each. The first's just at his limit, the others are far below.

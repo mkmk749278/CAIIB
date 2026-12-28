@@ -93,7 +93,7 @@ N023 · They make crackers and candles. Only the crackers are forbidden. Does th
 N024 · No. The candles go on.
 > 4 C: "✗ lawful part continues"
 
-N025 · One of five's insolvent. Is that way three, or way four?
+N025 · In one firm, one partner out of five becomes insolvent. In another, four out of five. Which of them ends by an event, and which one by compulsion?
 > 4 C: "1 of 5 insolvent = ? · 4 of 5 insolvent = ?" · H: 6 s
 
 N026 · One of five's an event, and the deed can prevent it. Four of five is compulsory.
@@ -201,7 +201,7 @@ N056 · The firm's dissolved, and nobody outside knows it. Chandrappa orders bot
 N057 · All of them, until there's been a public notice.
 > 7 C: "ALL partners, until PUBLIC NOTICE ( section 45 )"
 
-N058 · Who doesn't need it? You know the three of them already.
+N058 · For whom is no notice needed? You met these three in the last class.
 > 7 C: "no notice needed for: ?" · H: 5 s
 
 N059 · The dead one, the insolvent one, and the one nobody knew.
@@ -228,7 +228,7 @@ N065 · They may stop him.
 N066 · One last rule on dissolution: suppose a young partner paid an entry premium of fifty thousand rupees to join a firm for a fixed ten-year term. After two it's all over. May he have some of it back?
 > 7 C: "paid a PREMIUM for 10 years, ends after 2 → part back?" · H: 5 s
 
-N067 · Yes, a fair part. But not if it ended through a death, or through his own bad behaviour.
+N067 · Yes, a fair part. But not if the firm ended because a partner died, or because of his own bad behaviour.
 > 7 C: "✓ fair part ( section 51 ) · ✗ DEATH · ✗ his own MISCONDUCT"
 
 

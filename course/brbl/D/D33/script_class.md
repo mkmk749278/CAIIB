@@ -15,7 +15,7 @@
 N001 · In the corridor sits a young man, Anil, with a sheet on his knees. My father's in the government hospital here, he says. They give him injections, and nobody tells me what's in them.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026"
 
-N002 · How long do they have to answer? he asks. Thirty days, says somebody. By then he's dead, says Anil.
+N002 · How long do they have to answer? he asks. Thirty days, says somebody. My father doesn't have thirty days, says Anil.
 > 1 S: a young man on a corridor bench with a sheet of paper
 
 N003 · There's a shorter clock. There are five clocks, and the exam mixes them. And there's a list of things that they may keep to themselves, and this list was changed in twenty twenty-five.
@@ -93,7 +93,7 @@ N025 · As a rule, yes. Unless it's an enormous amount of work or damages the pa
 
 ## When they may say no
 
-N026 · Now let us look at the exemption list — what an office may refuse to give out. Suppose you are in the office yourself, Priyanka. What would you hold back? What harms the country. What a court's forbidden. What the Cabinet's still discussing.
+N026 · Now the list of what an office may refuse to give out. Suppose you are in the office yourself, Priyanka. What would you hold back? What harms the security of the country. What a court has forbidden. What belongs to Parliament's privilege. What the Cabinet is still discussing.
 > 4 C: "may REFUSE ( section 8 ): SECURITY of the country · forbidden by a COURT · PRIVILEGE of Parliament · CABINET papers"
 
 N027 · What would spoil an investigation that's still going on. What a foreign State told us in confidence. What could cost somebody his life.

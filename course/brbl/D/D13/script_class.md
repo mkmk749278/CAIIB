@@ -93,7 +93,7 @@ N023 · And if there's a copy of the deed in the bank's file?
 N024 · Then the bank knew it, and the firm isn't bound.
 > 4 C: "✗ bank KNOWS the limit"
 
-N025 · And here's something for your desk. If you tell one partner something important, does it count as told to the firm?
+N025 · And here's something for your desk. If you tell one partner something important, does it count as notice to the whole firm?
 > 4 C: "notice to a partner who's usually ACTIVE = notice to the FIRM?" · H: 4 s
 
 N026 · Yes, if he usually works there. Except when he's cheating the firm together with you.
@@ -255,7 +255,7 @@ N071 · Six lakh.
 
 ## The quick round
 
-N072 · Six short ones. One. Every partner's the what of the firm?
+N072 · Six short ones. One. What is every partner to the firm?
 > 11 C: "Q1. = ?" · H: 4 s
 
 N073 · Agent.

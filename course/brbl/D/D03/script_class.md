@@ -90,10 +90,10 @@ N023 · Then it bears the costs itself.
 
 ## Must the bank pay first?
 
-N024 · Now the question that came again and again. The court's decided, the bank has to pay two lakh. It hasn't paid yet. May it already go to the man and say, now it's your turn? Or does it have to pay first?
+N024 · Now the question that came again and again. The court has decided that the bank must pay two lakh. The bank hasn't paid yet. May it already go to the man and say, now it's your turn? Or does it have to pay first?
 > 4 C: "liability is CERTAIN, not yet PAID → may the holder claim now?" · H: 6 s
 
-N025 · It may already. A judge in Bombay said that in nineteen forty-two. If you first had to be ruined yourself, what good would the promise be?
+N025 · It may go to him already. A judge in Bombay said that in nineteen forty-two. If you had to be ruined first, what good would the promise be?
 > 4 C: "✓ as soon as liability is ABSOLUTE, before paying · GAJANAN MORESHWAR, Bombay, 1942"
 
 N026 · The case is called Gajanan Moreshwar against Moreshwar Madan. So the list of rights in the Act isn't the whole list.
@@ -111,7 +111,7 @@ N029 · When does the liability of the indemnifier begin, then? When he's signed
 N030 · When it's certain.
 > 4 C: "when it becomes CERTAIN"
 
-N031 · From then on the time for going to court runs. Indemnity has no period of its own, so the general one counts, three years. The liability was certain in March twenty twenty-four. Until when can the bank go to court?
+N031 · From then on the time for going to court runs. Indemnity has no period of its own, so the general one counts, three years. The liability was certain in March twenty twenty-four. Till when can the bank go to court?
 > 4 C: "time to SUE: general rule, 3 YEARS · certain in March 2024 → until ?" · H: 5 s
 
 N032 · Until March twenty twenty-seven.
@@ -132,7 +132,7 @@ N035 · Fire, ships, cars, burglary. All of that makes good a loss. And if it on
 N036 · Now compare that with life insurance. Suppose your grandfather has a policy with L-I-C. He dies, and the family gets ten lakh. Did somebody work out what he was worth?
 > 5 C: "LIFE insurance ( LIC ): family gets the fixed sum → indemnity?" · H: 5 s
 
-N037 · No. You can't make good a life. A fixed sum was promised. So life insurance is no indemnity.
+N037 · No. Nobody can count what a life is worth. A fixed sum was promised. So life insurance is no indemnity. And personal accident insurance isn't one either.
 > 5 C: "✗ LIFE insurance · ✗ personal ACCIDENT insurance"
 
 N038 · Sort them. A godown against fire. A life. A ship. Which of them are indemnities?
@@ -159,7 +159,7 @@ N043 · The insurance company can cancel the policy and refuse to pay, because i
 N044 · Now let's leave insurance and look at implied indemnity — where an indemnity exists by law even though nobody said a word. A father pays the bank, because his son hasn't. What may he ask of his son?
 > 6 C: "father pays as GUARANTOR → may ask of his son ?" · H: 4 s
 
-N045 · That he gives it back. The son's promised it, by law, silently.
+N045 · That he gives it back. His son has promised it without a word. The law puts that promise there.
 > 6 C: "IMPLIED INDEMNITY: debtor → surety"
 
 N046 · Priyanka sends a messenger to sell an old scooter for the bank. He's sued, because it wasn't the bank's at all. He did it in good faith. Who stands for it?
@@ -207,7 +207,7 @@ N058 · Four. She lost a deposit receipt in the fire. For a new one, the bank as
 N059 · Two.
 > 7 C: "2"
 
-N060 · Five. A court orders the bank to pay twenty thousand because of the old receipt. It hasn't paid yet. May it ask Savithri already?
+N060 · Five. A court orders the bank to pay twenty thousand because of the old receipt. The bank hasn't paid yet. Can it ask Savithri for the money already?
 > 7 C: "Q5. liability certain, not paid → claim?" · H: 5 s
 
 N061 · Yes.

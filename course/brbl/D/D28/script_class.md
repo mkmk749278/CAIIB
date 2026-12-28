@@ -150,7 +150,7 @@ N042 · Yes. But its worth has to be put down in figures.
 N043 · Nilofer may lend it money as well. She then has the same rights as any outside lender.
 > 4 C: "partner LENDS to the LLP = like an OUTSIDER"
 
-N044 · And she'd like to sell her share of the profit to her uncle. Is the LLP over because of it? May he sit down under the kite and have his say?
+N044 · And she'd like to pass her share of the profit to her uncle. Is the LLP over because of it? And may the uncle sit down under the kite and help to manage it?
 > 4 C: "sells PROFIT SHARE to her uncle → LLP ends? · uncle MANAGES?" · H: 5 s
 
 N045 · Neither. He only gets money.
@@ -198,8 +198,8 @@ N059 · Yes, for a fee.
 N060 · And if somebody knowingly writes something false in them? Up to two years of prison, and a fine of one to five lakh. So what's worse here, to be late, or to lie?
 > 6 C: "FALSE statement, knowingly: up to 2 YEARS + ₹1 to 5 LAKH · late or false, what's worse?" · H: 4 s
 
-N061 · To lie. For being late you only pay.
-> 5 C: "2 YEARS + fine ₹1 to ₹5 LAKH"
+N061 · To lie. If you are only late, you pay money. If you lie, you can go to prison.
+> 5 C: "LATE: money only · LIE: up to 2 YEARS + ₹1 to ₹5 LAKH"
 
 
 ## Going away
@@ -312,7 +312,7 @@ N093 · Five.
 N094 · They split the sixty thousand into two equal piles. And then they write it down after all, sixty for Nilofer, forty for Kavya, from next month. Both sign. Tell me what counts without a paper, who's liable for whom, and the two yearly papers with their times.
 > 9 C: "NOTHING written: share? wage? · LIABLE for whom? · FRAUD? · 6 MONTHS / 60 DAYS?" · H: 24 s
 
-N095 · Equal shares, no wage. Everybody only for his own wrong, and nobody for the other. With fraud there's no limit. The accounts in six months, and the return in sixty days.
+N095 · If nothing is written, equal shares and no salary. Everybody is liable for his own wrong, and nobody for the other's. With fraud there's no limit. The statement of account within six months, and the annual return in sixty days.
 > 9 M: "NO AGREEMENT → FIRST SCHEDULE: equal, no wage, majority, all for new partner or business, arbitration | AGENT of the LLP only ( 26 ) · debts = LLP's ( 27 ) · own wrong only ( 28 ) · FRAUD unlimited + 5 years ( 30 ) | YEARLY: statement in 6 months ( 34 ) · return in 60 days ( 35 ), ₹100 a day, max 1 lakh / 50,000 · small: no audit | LEAVE: 30 days' notice ( 24 ) · address 15 days, Registrar 30 | profit share can be sold, not the say ( 42 )"
 
 N096 · Which agreement in your own life was never written down? Write it in three lines.

@@ -156,7 +156,7 @@ N045 · A third.
 N046 · Ten directors. A third of that would be three and a bit. How many then?
 > 6 B: "10 ÷ 3 = 3.33 → ?" · H: 5 s
 
-N047 · Four. A fraction counts as one.
+N047 · Four. A fraction is always rounded up.
 > 6 B: "4 · fraction rounded UP"
 
 N048 · And large public ones that aren't listed need two of them. Any one of three limits triggers it: ten crore of capital, a hundred crore of turnover, or fifty crore of debts.

@@ -39,7 +39,7 @@ N007 · At any time.
 N008 · Where? With the Registrar of Firms, whom the State appoints. Not with the one for companies.
 > 2 C: "with the REGISTRAR OF FIRMS, appointed by the STATE Government"
 
-N009 · On the form there are six things. The name. The main place. The other places. When each one joined. Who they are, with full name and address. And for how long.
+N009 · The form asks six things. The firm's name. Its main place. Its other places. The date each partner joined. Their full names and addresses. And how long the firm shall last.
 > 2 C: "STATEMENT: firm NAME · PRINCIPAL place · OTHER places · date each JOINED · partners' NAMES, ADDRESSES · DURATION"
 
 N010 · And who signs?
@@ -48,7 +48,7 @@ N010 · And who signs?
 N011 · All the partners, or their agents.
 > 2 C: "ALL partners or their agents"
 
-N012 · May they call themselves Royal Oil, or Empire Oil?
+N012 · May they call themselves Royal Oil, or Crown Oil, or Empire Oil?
 > 2 C: "firm name "ROYAL Oil" → allowed?" · H: 4 s
 
 N013 · Not without the State Government's written consent. Nobody should think that a king stands behind it.
@@ -225,7 +225,7 @@ N064 · Five. A false statement. How long in prison at the most?
 N065 · Three months.
 > 7 C: "3 MONTHS"
 
-N066 · Six. Next month comes the L-L-P, the firm with limited liability. The old firm can live without a register. Can this one, too?
+N066 · Six. A few classes from now you'll meet the L-L-P, the firm with limited liability. The old firm can live without a register. Can this one, too?
 > 7 C: "Q6. LLP without registration?" · H: 4 s
 
 N067 · No. Unlike the old firm.

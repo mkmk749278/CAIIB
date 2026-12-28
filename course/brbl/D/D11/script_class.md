@@ -81,7 +81,7 @@ N020 · Does it depend on whether they write down, we're partners? No. You look 
 N021 · And now a trap. Somebody gets a share of the profit. Is he a partner because of this?
 > 3 C: "gets a SHARE of the profit → partner for sure?" · H: 4 s
 
-N022 · Not for sure. It's a sign, but no proof.
+N022 · Not for sure. Sharing the profit is a sign, but it's no proof.
 > 3 C: "✗ only a sign, not conclusive"
 
 N023 · Two sisters have inherited a house, and share the rent. Are they partners?
@@ -174,7 +174,7 @@ N048 · If the options are twenty, fifty, two hundred, take fifty. If fifty isn'
 N049 · In old books you find ten for banks and twenty for the others.
 > 6 C: "✗ old Act of 1956: 10 banking, 20 others"
 
-N050 · For two groups there's no limit. The Hindu undivided family. And professionals such as lawyers and chartered accountants, who have an Act of their own.
+N050 · For two groups there's no limit. The Hindu undivided family. And professionals such as lawyers and chartered accountants, who work under an Act of their own.
 > 6 C: "no limit: HUF · PROFESSIONALS under a special Act ( lawyers, CAs )"
 
 N051 · And if the sixty do it all the same, without registering a company? Each of them pays a fine of up to one lakh, and is liable with his own money.

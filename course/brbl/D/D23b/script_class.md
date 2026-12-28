@@ -15,7 +15,7 @@
 N001 · For ever? asks Mrs. Fernandes again. She was a headmistress for thirty years, and she doesn't let go of a question.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026"
 
-N002 · Nobody's there for ever, says Mr. Sadashiva. Every year some of you have to stand up.
+N002 · Nobody's there for ever, says Mr. Sadashiva. Every year some of the directors step down and ask to be chosen again.
 > 1 S: an elderly headmistress looking over her glasses across a long table
 
 N003 · Who chooses them? How old may they be? And who stands up when? There's a sum in it that the examiner likes, and a big yearly meeting that he asks about with five questions at once.

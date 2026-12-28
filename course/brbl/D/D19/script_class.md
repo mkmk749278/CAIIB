@@ -87,7 +87,7 @@ N022 · The objects in the memorandum.
 
 ## Three walls, not one
 
-N023 · Ultra vires means, beyond the powers. But beyond whose? There are four steps. One, beyond the Act. Two, beyond the memorandum. Three, beyond the articles. Four, only beyond what the board itself is allowed.
+N023 · Ultra vires means, beyond the powers. But beyond whose? There are four levels. Beyond the Act. Beyond the memorandum. Beyond the articles. And the mildest, only beyond what the board itself may do.
 > 4 C: "BEYOND: 1. the ACT · 2. the MEMORANDUM · 3. the ARTICLES · 4. the DIRECTORS' powers"
 
 N024 · Which of them can the members ratify later?
@@ -192,7 +192,7 @@ N053 · And fourth. He never even read the articles, so he cannot claim he relie
 N054 · A forged resolution, very well done. Your bank noticed nothing. Does indoor management help?
 > 7 C: "FORGED resolution, bank didn't notice → protected?" · H: 4 s
 
-N055 · No. Something forged is nothing at all.
+N055 · No. A forged paper is no paper at all in law.
 > 7 C: "✗ FORGERY"
 
 N056 · And the director says, put the loan into my own account, please. Does indoor management still protect you?
@@ -252,7 +252,7 @@ N071 · Two. The case for ultra vires?
 N072 · Ashbury.
 > 9 C: "ASHBURY v. RICHE"
 
-N073 · Three. Knowledge of public papers is assumed. What's it called?
+N073 · Three. The law assumes that you've read the company's public papers. What's this called?
 > 9 C: "Q3. = ?" · H: 4 s
 
 N074 · Constructive notice.

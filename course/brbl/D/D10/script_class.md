@@ -138,7 +138,7 @@ N036 · Kavya. She may send it back.
 N037 · And yet the trader hasn't invented his rule. You walk through a market and buy a horse. The seller doesn't tell you that it bites. Does he have to?
 > 6 C: "CAVEAT EMPTOR, "let the BUYER beware" ( section 16 ): seller must reveal faults?" · H: 4 s
 
-N038 · No. The seller needn't tell you unpleasant truths. You've got eyes.
+N038 · No. The seller doesn't have to point out the faults to you. You've got eyes.
 > 6 C: "✗ no implied promise of QUALITY or FITNESS"
 
 N039 · But then come the exceptions. You say, I need a rope for a well of forty metres. You trust his knowledge, and he deals in ropes. It breaks at twenty, so the seller is responsible because you relied on his judgment.
@@ -369,7 +369,7 @@ N107 · Yes.
 N108 · On Friday a lorry stops in the yard, with new sacks. Kavya opens every one, right down to the bottom. Tell me the big and the small promise, the three that nobody says, and the three weapons of the seller.
 > 12 C: "CONDITION / WARRANTY? · 3 IMPLIED? · CAVEAT EMPTOR + 3? · UNPAID SELLER: 3?" · H: 24 s
 
-N109 · At the big one you may send it back, at the small one you only get money. Right to sell, peace, no hidden charge. And the seller keeps, stops, or sells again.
+N109 · If a condition is broken you may send the goods back. If a warranty is broken you only get money. Three silent promises: the right to sell, quiet possession, no hidden charge. And a seller who isn't paid keeps the goods, stops them on the road, or sells them again.
 > 12 M: "CONDITION: essential, repudiate + damages · WARRANTY: collateral, damages only · label doesn't decide | IMPLIED: title ( condition ) · quiet possession, no charge ( warranties ) · description, sample ( conditions ) | CAVEAT EMPTOR ( 16 ) except: purpose told · merchantable · usage | UNPAID SELLER ( 45 ): lien for price ( 47 ) · stoppage if insolvent ( 50 ) · resale after notice ( 54 ) | bank holding the paper comes first ( 53 )"
 
 N110 · Which guarantee card's lying in your drawer? Read what it promises you. Is the promise big or small?

@@ -18,7 +18,7 @@ N001 · Black screen, white letters. Pay two lakh. Three thousand addresses of c
 N002 · Whom do you call at such an hour? asks Raghu.
 > 1 S: a dark screen with white letters, a man staring at it in the night
 
-N003 · There are two roads again. On one of them somebody has to pay damages. On the other he goes to prison. Today the first road. And one court on it with five letters, asked eleven times.
+N003 · There are two roads again. On one of them somebody has to pay damages. On the other he goes to prison. Today the first road. And one tribunal on it that was asked eleven times.
 > 1 C: "2 ROADS: DAMAGES ( today ) · PRISON ( next time ) · which TRIBUNAL?"
 
 

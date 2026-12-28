@@ -270,7 +270,7 @@ N081 · Yes.
 
 ## Paper after all
 
-N082 · Mrs. Bano shuts her notebook. They got him because of a pizza, she says. He'd ordered it with a stolen password. Tell me the years, the letters, who may investigate, and what happens to a cheque.
+N082 · Mrs. Bano shuts her notebook. They got him because of a pizza, she says. He'd ordered it with a stolen password. Now tell me the years, the letters, who may investigate, and what happens to a cheque.
 > 10 C: "3 / 7 / 10 / LIFE? · 66 B, C, D, F? · INSPECTOR · CHEQUE: image, paper stays?" · H: 24 s
 
 N083 · Three years for nearly everything. Seven for not helping, ten for a protected system, life for terror. An inspector may investigate. And the picture's a cheque, and the paper stays with the bank that collects.

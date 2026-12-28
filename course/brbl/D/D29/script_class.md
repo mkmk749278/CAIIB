@@ -63,7 +63,7 @@ N014 · And a paper on which it says, I'll sell you the land in June. Is she the
 N015 · No. It's only a promise. It creates no right in the land itself.
 > 3 C: "✗ no interest, no charge by itself"
 
-N016 · So under the tamarind nothing happened yet, before the law.
+N016 · So under the tamarind nothing has happened yet, in the eyes of the law. The land is still his.
 > 3 C: "handshake = ✗ no sale of land"
 
 
@@ -78,7 +78,7 @@ N018 · Yes, if she can't easily see it for herself.
 N019 · And he shows her all the papers, answers her questions, and pays the taxes up to the day of the sale.
 > 4 C: "also: shows TITLE DEEDS · answers questions · pays TAXES up to the sale"
 
-N020 · And the other way round. She knows that a road's going to be built there, and he doesn't. The land will be worth double. She needn't tell him that, for it has nothing to do with his title. But suppose she knows that he owns more land than he thinks. Must she tell him, or may she keep quiet?
+N020 · And the other way round. She knows that a road's going to be built there, and he doesn't. The land will be worth double. She doesn't have to tell him that, for it has nothing to do with his title. But suppose she knows that he owns more land than he thinks. Must she tell him, or may she keep quiet?
 > 4 C: "buyer knows the seller's RIGHT is larger than he thinks → must say it?" · H: 5 s
 
 N021 · She must tell him. That's about his title.
@@ -174,7 +174,7 @@ N047 · Five years later she's paid back everything. She says, now give me my pa
 N048 · Redemption, section sixty.
 > 7 C: "REDEMPTION ( section 60 )"
 
-N049 · Your loan paper has a small sentence at the bottom. If she's one day late, the grove belongs to the bank for ever. Does this sentence count, or is it void?
+N049 · Your loan paper has a small sentence at the bottom. If she's one day late, the grove belongs to the bank for ever. Is this sentence valid, or is it void?
 > 7 C: ""one day LATE, the grove is ours for ever" → valid?" · H: 5 s
 
 N050 · It's void. You can't put a chain on this right. That's called a clog.
@@ -297,7 +297,7 @@ N085 · Eighteen eighty-two.
 N086 · On Monday they sit side by side in the registrar's office, and Rangappa puts his thumb on it. Now it's hers. Tell me how land changes its owner, what a mortgage is, and the right that nobody can take from her.
 > 10 C: "SALE of land: how? · MORTGAGE = ? · paper + witnesses? · REDEMPTION?" · H: 22 s
 
-N087 · By a registered paper, from a hundred rupees on. A mortgage transfers an interest in a specific piece of land, for a loan. Two witnesses. And when it's paid it comes back, whatever's written there.
+N087 · By a registered paper, from a hundred rupees on. A mortgage transfers an interest in a specific piece of land, for a loan. Two witnesses. And when the loan is paid, the land comes back, whatever the deed says.
 > 10 M: "IMMOVABLE: ✗ timber, crops, grass | SALE ( 54 ): registered from ₹100 · contract gives no right · unpaid seller, prepaid buyer have a CHARGE | MORTGAGE ( 58a ): interest in specific land for a loan · registered + 2 witnesses ( 59 ) except title deeds | REDEMPTION ( 60 ): can't be clogged · once a mortgage, always a mortgage · one by one ( 61 )"
 
 N088 · Who's got the deeds of the house you're living in at the moment? You, or a bank?

@@ -132,7 +132,7 @@ N035 · And in a year with a loss? Does he still get his three thousand?
 N036 · Yes. It's a loan, so the interest is due, profit or no profit.
 > 5 C: "✓ even in a LOSS"
 
-N039 · So now both of them. Capital, advance. When's there interest, and how much?
+N039 · Now put the two side by side. Capital, and advance. When does a partner get interest on each, and how much?
 > 5 C: "interest: CAPITAL = ? · ADVANCE = ?" · H: 10 s
 
 N040 · On the capital only if it's agreed, and only out of profit. On the advance six per cent, always.
@@ -210,7 +210,7 @@ N061 · And if he sells umbrellas there?
 N062 · That's his. Unless they'd forbidden each other any other business.
 > 7 C: "✗ doesn't compete"
 
-N063 · May the partners forbid that at all, when the general rule says nobody can be stopped from carrying on a trade or business?
+N063 · May the partners write such a ban at all, when the general rule says nobody can be stopped from carrying on a trade or business?
 > 7 C: "deed: "no other business while a partner" → valid?" · H: 4 s
 
 N064 · They may, as long as he's a partner. That's an exception.

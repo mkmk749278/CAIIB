@@ -105,7 +105,7 @@ N029 · And someone who helps or abets the bribe?
 N030 · Also three to seven.
 > 3 C: "3 to 7"
 
-N031 · And what about a gift that nobody asked for? Mr. Bhat gets a refrigerator from somebody who has a file with him, for a tenth of the price.
+N031 · And what about a gift that nobody asked for? Mr. Bhat gets a refrigerator from somebody who has a file with him, for a tenth of the price. For taking a valuable thing so cheaply, he can get six months to five years.
 > 3 C: "buys a REFRIGERATOR for 1/10 of its price from someone with a FILE at his desk ( 11 ) → 6 MONTHS to 5 YEARS"
 
 N032 · In court they prove that he took it. Must the police now show that it was for a favour, or must Mr. Bhat show that it wasn't?
@@ -288,7 +288,7 @@ N089 · Ten years.
 N090 · Raghu takes his hand out of his pocket. Yes, it's hot, he says. And I'll wait. He sits down on the chair and takes out a biscuit. Tell me who's a public servant, what the envelope can be, the four ladders, and the seven days.
 > 8 C: "PUBLIC SERVANT = ? · UNDUE ADVANTAGE = ? · 2-5 / 3-7 / 4-10 / 5-10? · GIVER: 7 / 7?" · H: 24 s
 
-N091 · Whoever does a public job, even the head of a private bank. Everything beyond the lawful pay, and to try is enough. Two to five for trying to put something aside, three to seven for the envelope, four to ten for the house, and five to ten if he does it again. And whoever's forced reports it in seven days.
+N091 · Whoever does a public job, even the head of a private bank. Everything beyond the lawful pay, and to try is enough. Three to seven years for the envelope. Four to ten for the wealth he can't explain. Two to five for only trying to misuse what was entrusted to him. Five to ten if he does it again. And whoever was forced to give reports it in seven days.
 > 8 M: "PUBLIC SERVANT: State, judge, university, public AND private bank · ✗ private factory | UNDUE ADVANTAGE: anything beyond legal pay, asking is enough | TAKES ( 7 ), middleman ( 7A ), helper ( 12 ): 3 to 7 · cheap gift ( 11 ): 6 months to 5 | GIVES ( 8 ): up to 7 · forced: report in 7 days · company = fine ( 9 ), director 3 to 7 ( 10 ) | MISCONDUCT ( 13 ): misappropriation, unexplained wealth 4 to 10 · attempt ( 15 ) 2 to 5 · again ( 14 ) 5 to 10"
 
 N092 · What have customers wanted to give you at your counter? A sweet, a watch? Where's the line in your bank's rules?

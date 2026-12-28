@@ -258,7 +258,7 @@ N077 · Forty-five.
 
 ## Who's behind it
 
-N078 · So behind each key there's somebody, and behind him another one, says Nagaveni. That's exactly like with people. Tell me the two levels, the ten and the fifteen days, what Lydia has to guard, and when an e-mail counts as received.
+N078 · So behind each key there's somebody, and above him somebody else, says Nagaveni. That's exactly like with people. Tell me the two levels, the ten and the fifteen days, what Lydia has to guard, and when an e-mail counts as received.
 > 9 C: "2 STOREYS? · 10 / 15? · her DUTY? · SENT when? RECEIVED when?" · H: 22 s
 
 N079 · The authority gives the certificate, and the Controller watches it. Ten days for a licence, fifteen for a certificate. She guards her private key, and reports it at once. And it's there when it comes in, not when it's read.
