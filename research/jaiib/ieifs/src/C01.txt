@@ -25,12 +25,12 @@ Bank-based. || BANK-BASED
 ## Its parts
 Now, what is this financial machine made of? It has four parts: institutions, markets, instruments, and services. || INSTITUTIONS · MARKETS · INSTRUMENTS · SERVICES
 Institutions are banks, insurers, pension funds, mutual funds, and finance companies. || INSTITUTIONS: banks · insurers · pension funds · mutual funds · NBFCs
-Markets are places where money is traded, even if they exist only on a computer, the money market, the capital market, and the foreign exchange market. || MARKETS: money · capital · foreign exchange
+Markets are places where money is traded, even if they exist only on a computer. There are three main ones: the money market for short-term funds, the capital market for long-term shares and bonds, and the foreign exchange market. || MARKETS: money · capital · foreign exchange
 Instruments are the papers. A share, a bond, a deposit. || INSTRUMENTS: share · bond · deposit
 And services are the support around it: moving payments, giving financial advice, and standing as a guarantor. || SERVICES: payment · advice · guarantee
 Over all of this there are four regulators. The Reserve Bank for banks and finance companies. SEBI for shares and mutual funds. || RBI: banks, NBFCs · SEBI: securities, mutual funds
 IRDAI for insurance. And PFRDA for pensions. || IRDAI: insurance · PFRDA: pensions
-Inside the system, you will also hear two technical terms. First, some institutions do not collect public deposits at all; these are called non-intermediary institutions, mostly development bodies that lend for long-term growth from their own or government funds. || NON-INTERMEDIARY INSTITUTIONS: finance development, NO public deposits
+Now, two exam terms you must keep apart. First, some institutions never collect deposits from the public. They are called non-intermediary institutions, mostly development bodies that lend for long-term growth from their own or government funds. || NON-INTERMEDIARY INSTITUTIONS: finance development, NO public deposits
 Alongside them sit non-bank financial intermediaries, such as finance companies, mutual funds, and funds that buy bad loans. They pool and channel money without being banks, and all of them are regulated. || NON-BANK, but REGULATED: NBFC · mutual fund · asset reconstruction company · infrastructure debt fund
 Share, bond, bank. Which of the three is an institution? || Share · bond · bank: which is an institution? || 6
 The bank. || BANK
@@ -57,12 +57,12 @@ The first drawer goes up to nineteen fifty-one, before the five-year plans. The 
 Yet three big foundations were laid in it: the Imperial Bank in nineteen twenty-one, the Reserve Bank in nineteen thirty-five, and the Banking Regulation Act in nineteen forty-nine. || 1921 IMPERIAL BANK · 1935 RBI · 1949 BANKING REGULATION ACT
 Since that act no company may do banking without a licence from the Reserve Bank. || No banking without an RBI LICENCE
 The second drawer, from fifty-one to the middle of the eighties. The government takes the lead. || PHASE 2: 1951 to mid-1980s, the GOVERNMENT leads
-State Bank in fifty-five. Life insurance corporation, LIC, in fifty-six. Fourteen banks became government banks in nineteen sixty-nine, and six more in nineteen eighty. || 1955 SBI · 1956 LIC · 1969 and 1980 NATIONALISATION
+The State Bank of India was formed in nineteen fifty-five, and the Life Insurance Corporation, LIC, in nineteen fifty-six. Then fourteen banks became government banks in nineteen sixty-nine, and six more in nineteen eighty. || 1955 SBI · 1956 LIC · 1969 and 1980 NATIONALISATION
 And the development banks come up: ICICI, IDBI, EXIM Bank, and NABARD. || DEVELOPMENT BANKS: ICICI · IDBI · EXIM BANK · NABARD
-The third drawer opens with the crisis of ninety-one, and the doors open up. SEBI becomes strong, the National Stock Exchange comes, and new private banks. || PHASE 3: after 1991, REFORMS · SEBI · NSE · private banks
+The third drawer begins with the economic crisis of ninety-one, when India opened its doors. SEBI becomes strong, the National Stock Exchange is set up, and new private banks enter. || PHASE 3: after 1991, REFORMS · SEBI · NSE · private banks
 Banks may fix their own interest rates. And they must keep capital for their risks. || Free interest rates · CAPITAL rules
-The fourth drawer begins with the world crisis of two thousand eight. Now the word is safety. More capital, a joint council of regulators that watches over the whole system, and then UPI in your hand. || PHASE 4: after 2008, SAFETY and DIGITAL · Basel III · FSDC · UPI
-Books call these four phases pre-independence, counting up to nineteen fifty-one, post-independence, after liberalisation, and after the global crisis. A phase before or after Covid is not among them. || TRAP: "before / after COVID" is NOT a phase
+The fourth drawer begins with the world crisis of two thousand eight, bringing two big changes: stricter safety through more capital and a joint council of regulators, and then digital payments with UPI in your hand. || PHASE 4: after 2008, SAFETY and DIGITAL · Basel III · FSDC · UPI
+Books name these four phases pre-independence, post-independence, after liberalisation, and after the global crisis, with the first phase counted up to nineteen fifty-one. A phase before or after Covid is not among them. || TRAP: "before / after COVID" is NOT a phase
 In which phase was the life insurance corporation founded? || LIC, 1956: which phase? || 7
 In the second. || PHASE 2
 And new private banks? || New private banks: which phase? || 6
@@ -72,7 +72,7 @@ No. That is the second. || WRONG: Phase 2
 In which phase did development banks come up? || Development banks: which phase? || 6
 In the second. || PHASE 2
 ## Srinagar in Garhwal, Mandakini Commercial Bank
-Now let us step away from this road and test the drawers in the mountains. In Srinagar in Garhwal, Hema has a box of old papers at Mandakini Commercial Bank, and Bhuvan sorts them. || Mandakini Commercial Bank, Srinagar (Garhwal)
+Now we take the four drawers to another bank, up in the mountains. In Srinagar in Garhwal, Hema has a box of old papers at Mandakini Commercial Bank, and Bhuvan sorts them. || Mandakini Commercial Bank, Srinagar (Garhwal)
 The first paper is the licence that the bank had to get under the Act of forty-nine. Who gives such a licence? || Banking licence: from whom? || 7
 The Reserve Bank. || RBI
 The second is a receipt from a chit fund. Formal or informal? || Chit fund receipt: formal or informal? || 6

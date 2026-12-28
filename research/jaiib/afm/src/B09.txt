@@ -10,7 +10,7 @@
 No dinner, says Arul. That money lies in a box with five keys, and none of them opens the dining room. || JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · Rules as on 31 December 2026
 Ten rupees is printed on the share, and two hundred is paid. What is above the face value is called the premium. || price 200 − face value 10 = PREMIUM 190
 We open the box first. Then come five kinds of shares that are given out in a special way. Bonus, rights, sweat, options, and at last the other way round, when a company buys its own shares. || 1 PREMIUM, five uses 2 DISCOUNT 3 BONUS 4 RIGHTS 5 SWEAT EQUITY and ESOP 6 BUY-BACK
-In the bank of past questions this is one of the thickest pages. So please copy the numbers. || many past questions here
+Among past exam questions, this is one of the most heavily tested topics. So please note down the numbers. || many past questions here
 ## The box with five keys
 The box has a name, securities premium account. The whole premium goes in, and that is also true if the shares were paid with a machine and not with cash. || SECURITIES PREMIUM ACCOUNT (section 52): the whole premium, cash or not
 In the entry, ten rupees go to share capital and the rest to securities premium. || on allotment: Dr SHARE ALLOTMENT · Cr SHARE CAPITAL (face) · Cr SECURITIES PREMIUM
@@ -35,9 +35,9 @@ There is one famous exception. Imagine an engineer who gives the company her inv
 Not her real sweat, but her knowledge. For directors and employees only. || for DIRECTORS and EMPLOYEES: at a discount, or for KNOW-HOW, intellectual property, value addition
 Because existing shareholders are giving up a part of their ownership here, more than half of the votes is not enough. It takes a special resolution, three quarters. || SPECIAL RESOLUTION (75%)
 And she cannot sell these shares for three years. || may not be sold for 3 YEARS
-Its little sister is the option. The company tells its people, in three years you may buy a share for one hundred, whatever it costs then. || ESOP: EMPLOYEE STOCK OPTION: a right to buy at a FUTURE DATE at a price FIXED TODAY
+Its little sister is the employee stock option, or ESOP. The company tells its people, in three years you may buy a share for one hundred, whatever it costs then. || ESOP: EMPLOYEE STOCK OPTION: a right to buy at a FUTURE DATE at a price FIXED TODAY
 You may. You do not have to. If the price is eighty, what do you do? || Option at 100 · market 80: buy? || 7
-Nothing. It is a right, not a duty. || a RIGHT, not an obligation
+Nothing. It is a right, not an obligation. || a RIGHT, not an obligation
 For the company it is a kind of salary. So its value goes into the books as an employee cost, spread over the years of waiting. || ESOP value = EMPLOYEE COST over the VESTING period
 Shares for an invention, given today. Is that an option or sweat equity? || Shares for KNOW-HOW: ESOP or sweat equity? || 7
 Sweat equity. || SWEAT EQUITY
@@ -78,8 +78,8 @@ The shareholders, by special resolution. || SPECIAL RESOLUTION
 ## And the dividend?
 Now, coming back to dividend: if the securities premium cannot pay a dividend, what can? Profits, this year's or older ones, after deducting depreciation and old losses first. || DIVIDEND (section 123): from PROFITS, after DEPRECIATION and past LOSSES
 Older profits often lie in the general reserve. That is a free reserve. || GENERAL RESERVE = a FREE reserve ✓
-It can also pay for a buy-back or for bonus shares. Only one thing it cannot do: bring fresh cash into the company when used for bonus shares. || GENERAL RESERVE: dividend, BUY-BACK, BONUS · not an issue of NEW shares for cash
-And one more thing. A dividend that is only proposed after the year has ended is not yet a debt. It is told in the notes. || PROPOSED DIVIDEND after year-end: NOTES only, not a LIABILITY
+It can also be used for a buy-back or for bonus shares. Only one thing it cannot do: bring fresh cash into the company when used for bonus shares. || GENERAL RESERVE: dividend, BUY-BACK, BONUS · not an issue of NEW shares for cash
+And one more thing. A dividend that is only proposed after the year has ended is not yet a liability. It is disclosed in the notes to accounts. || PROPOSED DIVIDEND after year-end: NOTES only, not a LIABILITY
 Capital reserve, securities premium, revaluation reserve, general reserve. From which one can a dividend come? || Capital · premium · revaluation · GENERAL: dividend from which? || 8
 The general reserve. || GENERAL RESERVE
 One last check on the securities premium box, linking back to forfeiture: a share of ten is sold at twelve, and the holder paid eight, two of them premium, before forfeiting. How much goes to forfeited shares? || face 10 + premium 2 · paid 8, of which 2 premium · FORFEITED SHARES? || 11

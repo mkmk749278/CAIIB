@@ -78,7 +78,7 @@ N016 · Institutions are banks, insurers, pension funds, mutual funds, and finan
 
 > 1 C: "INSTITUTIONS: banks · insurers · pension funds · mutual funds · NBFCs"
 
-N017 · Markets are places where money is traded, even if they exist only on a computer, the money market, the capital market, and the foreign exchange market.
+N017 · Markets are places where money is traded, even if they exist only on a computer. There are three main ones: the money market for short-term funds, the capital market for long-term shares and bonds, and the foreign exchange market.
 
 > 1 C: "MARKETS: money · capital · foreign exchange"
 
@@ -98,7 +98,7 @@ N021 · IRDAI for insurance. And PFRDA for pensions.
 
 > 1 C: "IRDAI: insurance · PFRDA: pensions"
 
-N022 · Inside the system, you will also hear two technical terms. First, some institutions do not collect public deposits at all; these are called non-intermediary institutions, mostly development bodies that lend for long-term growth from their own or government funds.
+N022 · Now, two exam terms you must keep apart. First, some institutions never collect deposits from the public. They are called non-intermediary institutions, mostly development bodies that lend for long-term growth from their own or government funds.
 
 > 1 C: "NON-INTERMEDIARY INSTITUTIONS: finance development, NO public deposits"
 
@@ -202,7 +202,7 @@ N046 · The second drawer, from fifty-one to the middle of the eighties. The gov
 
 > 1 C: "PHASE 2: 1951 to mid-1980s, the GOVERNMENT leads"
 
-N047 · State Bank in fifty-five. Life insurance corporation, LIC, in fifty-six. Fourteen banks became government banks in nineteen sixty-nine, and six more in nineteen eighty.
+N047 · The State Bank of India was formed in nineteen fifty-five, and the Life Insurance Corporation, LIC, in nineteen fifty-six. Then fourteen banks became government banks in nineteen sixty-nine, and six more in nineteen eighty.
 
 > 1 C: "1955 SBI · 1956 LIC · 1969 and 1980 NATIONALISATION"
 
@@ -210,7 +210,7 @@ N048 · And the development banks come up: ICICI, IDBI, EXIM Bank, and NABARD.
 
 > 1 C: "DEVELOPMENT BANKS: ICICI · IDBI · EXIM BANK · NABARD"
 
-N049 · The third drawer opens with the crisis of ninety-one, and the doors open up. SEBI becomes strong, the National Stock Exchange comes, and new private banks.
+N049 · The third drawer begins with the economic crisis of ninety-one, when India opened its doors. SEBI becomes strong, the National Stock Exchange is set up, and new private banks enter.
 
 > 1 C: "PHASE 3: after 1991, REFORMS · SEBI · NSE · private banks"
 
@@ -218,11 +218,11 @@ N050 · Banks may fix their own interest rates. And they must keep capital for t
 
 > 1 C: "Free interest rates · CAPITAL rules"
 
-N051 · The fourth drawer begins with the world crisis of two thousand eight. Now the word is safety. More capital, a joint council of regulators that watches over the whole system, and then UPI in your hand.
+N051 · The fourth drawer begins with the world crisis of two thousand eight, bringing two big changes: stricter safety through more capital and a joint council of regulators, and then digital payments with UPI in your hand.
 
 > 1 C: "PHASE 4: after 2008, SAFETY and DIGITAL · Basel III · FSDC · UPI"
 
-N052 · Books call these four phases pre-independence, counting up to nineteen fifty-one, post-independence, after liberalisation, and after the global crisis. A phase before or after Covid is not among them.
+N052 · Books name these four phases pre-independence, post-independence, after liberalisation, and after the global crisis, with the first phase counted up to nineteen fifty-one. A phase before or after Covid is not among them.
 
 > 1 C: "TRAP: "before / after COVID" is NOT a phase"
 
@@ -260,7 +260,7 @@ N060 · In the second.
 
 ## Srinagar in Garhwal, Mandakini Commercial Bank
 
-N061 · Now let us step away from this road and test the drawers in the mountains. In Srinagar in Garhwal, Hema has a box of old papers at Mandakini Commercial Bank, and Bhuvan sorts them.
+N061 · Now we take the four drawers to another bank, up in the mountains. In Srinagar in Garhwal, Hema has a box of old papers at Mandakini Commercial Bank, and Bhuvan sorts them.
 
 > 1 C: "Mandakini Commercial Bank, Srinagar (Garhwal)"
 

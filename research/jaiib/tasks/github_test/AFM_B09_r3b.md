@@ -42,7 +42,7 @@ Ten rupees is printed on the share, and two hundred is paid. What is above the f
 
 We open the box first. Then come five kinds of shares that are given out in a special way. Bonus, rights, sweat, options, and at last the other way round, when a company buys its own shares.
 
-In the bank of past questions this is one of the thickest pages. So please copy the numbers.
+Among past exam questions, this is one of the most heavily tested topics. So please note down the numbers.
 
 The box has a name, securities premium account. The whole premium goes in, and that is also true if the shares were paid with a machine and not with cash.
 
@@ -88,11 +88,11 @@ Because existing shareholders are giving up a part of their ownership here, more
 
 And she cannot sell these shares for three years.
 
-Its little sister is the option. The company tells its people, in three years you may buy a share for one hundred, whatever it costs then.
+Its little sister is the employee stock option, or ESOP. The company tells its people, in three years you may buy a share for one hundred, whatever it costs then.
 
 You may. You do not have to. If the price is eighty, what do you do? (pause 7 seconds)
 
-Nothing. It is a right, not a duty.
+Nothing. It is a right, not an obligation.
 
 For the company it is a kind of salary. So its value goes into the books as an employee cost, spread over the years of waiting.
 
@@ -166,9 +166,9 @@ Now, coming back to dividend: if the securities premium cannot pay a dividend, w
 
 Older profits often lie in the general reserve. That is a free reserve.
 
-It can also pay for a buy-back or for bonus shares. Only one thing it cannot do: bring fresh cash into the company when used for bonus shares.
+It can also be used for a buy-back or for bonus shares. Only one thing it cannot do: bring fresh cash into the company when used for bonus shares.
 
-And one more thing. A dividend that is only proposed after the year has ended is not yet a debt. It is told in the notes.
+And one more thing. A dividend that is only proposed after the year has ended is not yet a liability. It is disclosed in the notes to accounts.
 
 Capital reserve, securities premium, revaluation reserve, general reserve. From which one can a dividend come? (pause 8 seconds)
 

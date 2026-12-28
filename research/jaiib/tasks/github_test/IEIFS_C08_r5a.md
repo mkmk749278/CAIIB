@@ -36,13 +36,13 @@ Be blunt. Praise only what truly works. Do not rewrite the whole lesson.
 
 C08 narration, exactly as spoken (pauses marked in brackets; the voice does not say them):
 
-Hear that rattle? That is Ratan's tin box, three hundred coins of ten rupees. And he holds the five hundred rupee note in two fingers, because it is still a little wet.
+Hear that rattle? That is Ratan's tin box, three hundred coins of ten rupees. And he holds the five hundred rupee note in two fingers, because it is still a little wet. His goat has chewed it.
 
 The boy at the counter said, coins only up to a thousand rupees, that is the law. And I asked you if he may send Ratan away.
 
 No, he may not. The boy has half of a rule in his head. There is a limit of a thousand rupees, but it is for the shop, not for the bank.
 
-Today we empty this box. We see who makes the money, what stands behind it, and who may take it away again. And at the end come a few rules that our own branch lives by.
+Today we empty this box. We see who makes the money, what stands behind it, and who may take it away again. And at the end we ask the same about our own bank, where it may stand, and how much it may lend.
 
 If you buy a cow and pay with coins, the farmer must take them up to one thousand rupees. Above that he may say no.
 
@@ -56,7 +56,7 @@ A customer wants to put five thousand rupees in coins into his account. Up to ho
 
 All of it.
 
-Now, who issues our currency notes? The Reserve Bank, you might say, and that is nearly right. It alone may issue the bank notes of India, under section twenty-two, which has been asked many times.
+Now, who issues our currency notes? The Reserve Bank, you might say, and that is nearly right. It is the central bank, it works for the country and not for profit. It alone may issue the bank notes of India, under section twenty-two, which has been asked many times.
 
 But there is one small note that is not from it. The one rupee note. It is made by the government, and so are all the coins.
 
@@ -64,7 +64,7 @@ They only go through the Reserve Bank's hands on their way to you.
 
 Look closely at a one rupee note. It carries the signature of the finance secretary, and not the governor.
 
-And nobody else in India may write a paper that says, whoever brings this gets the money at once. That would be a private banknote.
+And nobody else in India may issue a paper that promises cash to whoever brings it. That would be a private banknote.
 
 Who issues the one rupee note? (pause 6 seconds)
 
@@ -78,7 +78,7 @@ The largest one in your purse today is five hundred. But how large could it be? 
 
 It begins with the two rupee note. A note of a thousand would be allowed too, and one of five thousand, even if you never see them.
 
-Do not mix up three nearby sections of the RBI Act. Section twenty makes Central Government banking RBI's duty, section twenty-one gives RBI the exclusive right to do it, and section twenty-two covers issuing notes.
+The number before twenty-four you know, section twenty-two, for the notes. Its two neighbours are about the account of the Central Government. By section twenty the Reserve Bank must keep this account, and by section twenty-one nobody else may.
 
 What is the largest note that the law allows? (pause 6 seconds)
 
@@ -90,7 +90,7 @@ In the Reserve Bank there are two departments, like two rooms. The Issue Departm
 
 For each note that goes out, the Issue Department must hold something of value. Gold coins and gold bars, foreign securities, rupee coins, and securities of our government.
 
-What does not lie there? Silver bars. And loans, which the Reserve Bank has given to somebody. Those belong to the other room.
+What does not lie in the Issue Department? Silver bars. And loans that the Reserve Bank has given to banks or governments. Those belong to the Banking Department.
 
 And how much of it must be gold and foreign paper? Two hundred crore at least, and of this at least one hundred and fifteen crore in gold.
 
@@ -130,47 +130,49 @@ Who can declare that a note is no longer money? (pause 7 seconds)
 
 The Central Government, when the board of the Reserve Bank recommends it.
 
-The box is empty, so before we finish, here is a quick checklist of other branch rules from this chapter, do not try to swallow all of them at once, just listen for the key numbers.
+Ratan's box is empty, and Deshraj asks him, where do so many coins come from? From the fair, he says. Next month there is another one, and he wishes our bank had a table there.
 
-First the door itself. Next month there is a fair, and we want to stand there with a table for ten days. Must we ask the Reserve Bank?
+So here is a question for us. We want to stand there with a table for ten days. Must we ask the Reserve Bank? (pause 7 seconds)
 
-No. A bank needs no prior permission for a temporary counter in the same town, if it stays for not more than one month.
+No. For a temporary counter in the same town, a bank needs no permission, if it stays for not more than one month.
 
-But an extension counter, for example in a college, is something else. It stays, and so it counts as a full banking outlet.
+But a counter that stays, for example in a college, is something else. That is an extension counter, and it counts as a full banking outlet.
 
-Then, whom do we serve? A branch looks first at its own streets and the villages just around it. That is its primary territory. The wider area beyond that is its secondary territory.
+And whom does a branch serve? First its own streets, and the villages just around it. That is its primary territory. What lies beyond is its secondary territory.
 
-Next is capital adequacy: for every hundred rupees of risky loans, global rules ask for eight rupees of capital, while India asks for nine.
+Do the banks really reach everybody in this way? The Reserve Bank measures it once a year, in July. The number is called the Financial Inclusion Index, and it goes from zero to a hundred.
 
-On top of that nine per cent comes a cushion of two and a half per cent, making eleven and a half per cent in all.
+A counter in a college, open the whole year. Is it temporary, or an outlet? (pause 7 seconds)
 
-Out of that nine per cent, seven per cent must be core capital called Tier one, and within Tier one, five and a half per cent must be pure equity shares.
+An outlet.
 
-Next, do not put all eggs in one basket. A single borrower can get at most twenty per cent, one-fifth, of the bank's Tier one capital, and a connected group of borrowers can get at most twenty-five per cent, one-quarter.
+Who publishes the Financial Inclusion Index? (pause 6 seconds)
 
-And if nothing comes in on a loan for ninety days, we classify it as a non-performing asset.
+The Reserve Bank.
 
-Next is priority sector lending, loans to farmers, small firms, and weaker sections: forty per cent for commercial banks, sixty for small finance banks, and seventy-five for regional rural banks.
+Behind the notes of the Reserve Bank there is gold. And what stands behind the loans of our own bank? Its own money, the money of its owners. This is called capital.
 
-A bank's investment in another company's shares is capped too: at thirty per cent of that company, or thirty per cent of our own capital and reserves, whichever is less.
+If a loan goes bad, the loss is taken from this money first, and not from the deposit of Munni Bai. So the rule says how much of it a bank must have.
 
-How does the Reserve Bank see if banks reach everybody? It counts, once a year in July. The number is called the Financial Inclusion Index, and it goes from zero to a hundred.
+For every hundred rupees of risky loans, the world rule asks for eight rupees of capital. India asks for nine.
 
-And who sits on our own board? At least fifty-one per cent of the directors must have special knowledge useful to a bank, such as law, farming, or accounts.
+Then comes a cushion for bad years, two and a half. So eleven and a half in all.
 
-A non-executive director, who is not a whole-time employee, may serve for eight years in a row, and in a co-operative bank for ten.
+Of the nine, at least seven must be the strongest kind of capital, which is there from the first day of a loss. It is called Tier one. And most of it, five and a half, must be ordinary shares and kept profits.
 
-And one final rule Ratan can use right away: for nomination on his account, he may now name up to four people to receive his money after him.
+Without the cushion, how much capital does India ask for on a hundred rupees of risky loans? (pause 6 seconds)
 
-We have a Tier one capital of a thousand crore. How much may one borrower get? (pause 10 seconds)
+Nine rupees.
 
-Two hundred crore.
+Now a second rule, and it uses the same Tier one. Never put all eggs in one basket. One borrower may get at most one fifth of it, twenty per cent.
 
-What must an Indian bank hold in capital, without the cushion? (pause 6 seconds)
+And a family of companies that belong together may get at most one quarter, twenty-five per cent.
 
-Nine per cent.
+Our Tier one capital is a thousand crore. How much may one borrower get? (pause 10 seconds)
 
-In Morena it is a wild week. Four people come to Manoj, and each wants something else. Shaheen lets him answer.
+One fifth, two hundred crore.
+
+Now we use these rules in another branch, in Morena, where it is a busy week. Four people come to Manoj, and Shaheen lets him answer.
 
 A bus conductor brings two thousand five hundred rupees in five rupee coins, for his account. Does Manoj take them? (pause 6 seconds)
 
@@ -200,9 +202,9 @@ Third. Up to how much must a shopkeeper take ten rupee coins? (pause 6 seconds)
 
 Up to one thousand rupees.
 
-Fourth. The Reserve Bank wants to earn as much as it can with loans to the public. Is this a true statement about it? (pause 6 seconds)
+Fourth. Our Reserve Bank, is it a bank that wants as much profit as possible? (pause 6 seconds)
 
-No.
+No. It is the central bank. It works for the country.
 
 Fifth. Gold, foreign securities, loans to banks. Which one is not in the Issue Department? (pause 7 seconds)
 

@@ -18,7 +18,7 @@ N002 · From last time, here are the answers to those three questions: the numbe
 
 > 1 C: "SCORE: 300 to 900 · kept by a CREDIT INFORMATION COMPANY · FREE once a year"
 
-N003 · From seven hundred and fifty on, banks are pleased. With six ten they say no, or they want more interest.
+N003 · At seven hundred and fifty and above, banks are pleased. With six ten they say no, or they charge higher interest.
 
 > 1 C: "750 and more: GOOD"
 
@@ -40,7 +40,7 @@ N007 · Five things go in. Did he pay in time? This weighs most.
 
 > 1 C: "1. PAYMENT HISTORY (most important)"
 
-N008 · How much of his limit does he use? If the card allows one lakh and he always uses ninety-five thousand, that looks like need.
+N008 · How much of his limit does he use? If the card allows one lakh and he always uses ninety-five thousand, that looks like financial stress.
 
 > 1 C: "2. CREDIT UTILISATION"
 
@@ -206,7 +206,7 @@ N047 · And there it is. A card fee that he never owed, and beside it the word, 
 
 > 1 C: "Entry: "SETTLED""
 
-N048 · Settled means, he could not pay, and the bank gave up a part. That hurts for years. But he only had a disagreement over the bill. That must be marked as disputed.
+N048 · Settled means he could not pay in full, and the bank waived a part of the dues. That hurts for years. But he only had a disagreement over the bill, so it must be marked as disputed.
 
 > 1 C: "SETTLED: bank gave up a part · DISPUTED: a quarrel about the bill"
 
@@ -214,7 +214,7 @@ N049 · So he writes to the bank. The bank has twenty-one days to check, and the
 
 > 1 C: "CORRECTION: bank 21 DAYS + company 9 DAYS = 30 DAYS"
 
-N050 · After thirty days without an answer he gets a hundred rupees for every further day.
+N050 · After thirty days without a resolution, he gets a hundred rupees for every extra day of delay.
 
 > 1 C: "Later than 30 days: Rs 100 A DAY to the customer"
 

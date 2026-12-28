@@ -8,7 +8,7 @@ The students watch a video, so a picture is on the screen while the voice speaks
 **Part 2: the fixes.** For each fault that matters, one line edit: `OLD: "<the exact sentence>"` then `NEW: "<better sentence>"` and one line why. Simple Indian English, words a teacher would say. Never change a fact, a name, a year, a count or a pause. A new line must not say, or hint at, the answer to a later question. Always give the five weakest lines, also when the scores are high: a report without any OLD / NEW edit is not counted.
 **Part 3: the pauses.** For every "(pause N seconds)": is the answer already given in the lines before it, or is the pause too short to think? List only the faults.
 
-Save your answer as `research/jaiib/tasks/github_test/answers/AFM_C28_r3b.md` on the branch `gemini/listen-2`.
+Save your answer as `research/jaiib/tasks/github_test/answers/AFM_C28_r3b.md` on the branch `gemini/listen-1`.
 
 ---
 
@@ -60,7 +60,7 @@ How much is it? One per cent of a crore is one lakh, for a year. For three month
 
 But this is paid at the start of the three months, not at the end. So bring it down to that day.
 
-So we discount that twenty-five thousand at the nine per cent market rate for three months: nine per cent divided by four is two point two five per cent, so we divide twenty-five thousand by one point zero two two five.
+So we discount that twenty-five thousand at the nine per cent market rate for three months: nine per cent divided by four is two point two five per cent, so we divide twenty-five thousand by one point zero two two five, which comes to about twenty-four thousand four hundred and fifty rupees.
 
 A two by five FRA. How many months does it cover? (pause 7 seconds)
 
@@ -170,7 +170,7 @@ You received a premium, and you must buy if the option buyer wants to sell.
 
 An option can be worth something today, or nothing. For this there are three expressions, and they are not hard.
 
-If you would gain by using it now, it is in the money. If you would lose, it is out of the money. And if it makes no difference, at the money.
+If using the option right now would give you a profit, it is in the money. If using it right now would give you a worse price than the market, it is out of the money. And if it makes no difference, it is at the money.
 
 For a call that means, the price is above the strike. For a put, the price is below it.
 
@@ -212,7 +212,7 @@ Whoever fears falling rates, does he buy a cap or a floor? (pause 7 seconds)
 
 A floor.
 
-Before we wrap up options, there is one more exam term you should know: the butterfly strategy, which combines four options across three strike prices.
+Traders also combine options into set patterns, and one famous pattern is the butterfly strategy, which uses four options across three strike prices.
 
 You buy one option at a lower strike, sell two at the middle strike, and buy one at a higher strike, and you earn the highest profit if the price stays in the middle.
 

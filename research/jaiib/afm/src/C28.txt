@@ -20,7 +20,7 @@ Only the difference in interest is paid. If the market stands at nine on that da
 So who buys an FRA? Whoever fears that rates rise, a borrower. And whoever fears a fall sells it, a lender. || BUYER = borrower, fears a RISE · SELLER = lender, fears a FALL
 How much is it? One per cent of a crore is one lakh, for a year. For three months it is twenty-five thousand. || 1% × 1,00,00,000 × 90 ÷ 360 = Rs 25,000
 But this is paid at the start of the three months, not at the end. So bring it down to that day. || paid at the START → discount it
-So we discount that twenty-five thousand at the nine per cent market rate for three months: nine per cent divided by four is two point two five per cent, so we divide twenty-five thousand by one point zero two two five. || 25,000 ÷ 1.0225 = Rs 24,449.88
+So we discount that twenty-five thousand at the nine per cent market rate for three months: nine per cent divided by four is two point two five per cent, so we divide twenty-five thousand by one point zero two two five, which comes to about twenty-four thousand four hundred and fifty rupees. || 25,000 ÷ 1.0225 = Rs 24,449.88
 A two by five FRA. How many months does it cover? || 2 × 5 FRA: how many MONTHS? || 7
 Three. || 5 − 2 = 3 MONTHS
 The agreed rate is seven, and the market stands at six. Who pays whom? || AGREED 7% · MARKET 6%: who PAYS? || 9
@@ -80,7 +80,7 @@ What does a short put mean? || SHORT PUT = ? || 9
 You received a premium, and you must buy if the option buyer wants to sell. || PREMIUM received, must BUY if exercised
 ## In the money
 An option can be worth something today, or nothing. For this there are three expressions, and they are not hard. || MONEYNESS
-If you would gain by using it now, it is in the money. If you would lose, it is out of the money. And if it makes no difference, at the money. || IN THE MONEY, ITM · OUT OF THE MONEY, OTM · AT THE MONEY, ATM
+If using the option right now would give you a profit, it is in the money. If using it right now would give you a worse price than the market, it is out of the money. And if it makes no difference, it is at the money. || IN THE MONEY, ITM · OUT OF THE MONEY, OTM · AT THE MONEY, ATM
 For a call that means, the price is above the strike. For a put, the price is below it. || CALL, ITM: PRICE > STRIKE · PUT, ITM: PRICE < STRIKE
 What you would gain now is the intrinsic value. It can be zero, but never below. || INTRINSIC VALUE: never NEGATIVE
 The premium is mostly higher than that, because there is still time in which something can happen. This is the time value. || PREMIUM = INTRINSIC VALUE + TIME VALUE
@@ -102,7 +102,7 @@ The rate climbs from seven to eleven per cent, and the cap is at nine. How much 
 Two per cent. || 11 − 9 = 2%
 Whoever fears falling rates, does he buy a cap or a floor? || fears FALLING rates: CAP or FLOOR? || 7
 A floor. || FLOOR
-Before we wrap up options, there is one more exam term you should know: the butterfly strategy, which combines four options across three strike prices. || BUTTERFLY SPREAD: 4 options, 3 STRIKES
+Traders also combine options into set patterns, and one famous pattern is the butterfly strategy, which uses four options across three strike prices. || BUTTERFLY SPREAD: 4 options, 3 STRIKES
 You buy one option at a lower strike, sell two at the middle strike, and buy one at a higher strike, and you earn the highest profit if the price stays in the middle. || BUY 1 low · SELL 2 middle · BUY 1 high → best if PRICE = MIDDLE strike
 Gain and loss are both limited. || limited GAIN, limited LOSS
 ## Mecheri, Thoppaiyar Bank

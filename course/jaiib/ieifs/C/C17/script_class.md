@@ -1,6 +1,6 @@
 # C17 · "Salma's lorry in two days" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 29 of 29 past questions · last two fresh listeners 7 / 7 / 7 / 7 and 8 / 8 / 9 / 8 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C6.1 to C6.5, C6.7 (NBFC: meaning, evolution, role, regulators, layers, types).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · rules as on 31 December 2026".
 - Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customer: Salma (lorries). Case: Kulsi Commercial Bank, Guwahati: Himani, Partha.
@@ -86,7 +86,7 @@ N018 · Then why do people go there? Because it is fast, it does not ask for so 
 
 > 1 C: "STRONG: fast, flexible, close to small borrowers"
 
-N019 · Lorries, two-wheelers, gold loans, small shops. It helps people who come to a bank too early, and so it adds to the banks, it does not replace them.
+N019 · Lorries, two-wheelers, gold loans, small shops. It helps people who are not yet ready for a bank loan, so it complements the banks rather than replacing them.
 
 > 1 C: "For small firms, vehicles, gold, first borrowers: COMPLEMENTS the banks"
 
@@ -220,7 +220,7 @@ N050 · At the bottom is the base layer. There live those that take no deposits 
 
 > 1 C: "BASE LAYER: no deposits, under Rs 1,000 CRORE"
 
-N051 · Then comes the middle layer. From a thousand crore on. And every company that takes deposits lives here at least, even a tiny one.
+N051 · Then comes the middle layer, from a thousand crore upwards. And every company that takes deposits sits here at minimum, even a tiny one.
 
 > 1 C: "MIDDLE LAYER: Rs 1,000 crore and more · ALL DEPOSIT-TAKING NBFCs"
 
@@ -262,7 +262,7 @@ N060 · Last, the names on the doors. The most common is the investment and cred
 
 > 1 C: "NBFC-ICC: INVESTMENT AND CREDIT COMPANY"
 
-N061 · Three old kinds were melted into it, the asset finance company, the loan company and the investment company.
+N061 · Three old kinds were merged into it: the asset finance company, the loan company, and the investment company.
 
 > 1 C: "= Asset Finance Company + Loan Company + Investment Company"
 
@@ -366,7 +366,7 @@ N085 · The Reserve Bank.
 
 > 1 C: "RBI"
 
-N086 · Second. Which regulator belongs to housing finance companies today?
+N086 · Second. Which regulator oversees housing finance companies today?
 
 > 1 C: "2. Housing finance companies: regulator?" · H: 6 s
 

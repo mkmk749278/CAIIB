@@ -27,7 +27,7 @@ Now back to the cheque book. A finance company cannot take money that you may as
 It is not part of the payment system, and it cannot give you a cheque drawn on itself. || Not in the PAYMENT SYSTEM · no cheques drawn on itself
 And if you put a fixed deposit there and the company fails, deposit insurance pays nothing. With a bank, it covers up to five lakh rupees. || Deposits there: NO DEPOSIT INSURANCE (DICGC) · bank: up to Rs 5 lakh
 Then why do people go there? Because it is fast, it does not ask for so many papers, and it goes where no bank branch is. || STRONG: fast, flexible, close to small borrowers
-Lorries, two-wheelers, gold loans, small shops. It helps people who come to a bank too early, and so it adds to the banks, it does not replace them. || For small firms, vehicles, gold, first borrowers: COMPLEMENTS the banks
+Lorries, two-wheelers, gold loans, small shops. It helps people who are not yet ready for a bank loan, so it complements the banks rather than replacing them. || For small firms, vehicles, gold, first borrowers: COMPLEMENTS the banks
 Still, because it cannot take demand deposits or issue cheques, it has fewer services to offer than a bank. || Narrower range of products than a bank
 Three things. A lorry loan, a cheque book, a gold loan. Which one can a finance company not give? || Lorry loan · cheque book · gold loan: NOT from an NBFC? || 7
 The cheque book. || CHEQUE BOOK
@@ -62,7 +62,7 @@ The Ministry of Corporate Affairs. || MINISTRY OF CORPORATE AFFAIRS
 ## Four layers
 Now climb. The Reserve Bank thinks of a building with four floors. The higher you live, the harder the rules. || SCALE BASED REGULATION: 4 LAYERS
 At the bottom is the base layer. There live those that take no deposits and have less than a thousand crore of assets. || BASE LAYER: no deposits, under Rs 1,000 CRORE
-Then comes the middle layer. From a thousand crore on. And every company that takes deposits lives here at least, even a tiny one. || MIDDLE LAYER: Rs 1,000 crore and more · ALL DEPOSIT-TAKING NBFCs
+Then comes the middle layer, from a thousand crore upwards. And every company that takes deposits sits here at minimum, even a tiny one. || MIDDLE LAYER: Rs 1,000 crore and more · ALL DEPOSIT-TAKING NBFCs
 In the upper layer are a few very large ones, which the Reserve Bank picks itself. || UPPER LAYER: chosen by RBI
 And the top layer should stay empty. It is for one that has become too dangerous. || TOP LAYER: normally empty
 In old papers you will see the term systemically important, meaning large enough to affect the whole system, starting at five hundred crore. That was before the layers; today the line is one thousand crore. || Old: "systemically important" from Rs 500 crore · today Rs 1,000 crore
@@ -73,7 +73,7 @@ And one with eight hundred crore and no deposits? || 800 crore, no deposits: whi
 In the base layer. || BASE LAYER
 ## The kinds
 Last, the names on the doors. The most common is the investment and credit company, ICC. It lends, and it buys shares. || NBFC-ICC: INVESTMENT AND CREDIT COMPANY
-Three old kinds were melted into it, the asset finance company, the loan company and the investment company. || = Asset Finance Company + Loan Company + Investment Company
+Three old kinds were merged into it: the asset finance company, the loan company, and the investment company. || = Asset Finance Company + Loan Company + Investment Company
 An old question asks about the asset finance company. It had to have sixty per cent in real things like lorries and machines. Today this kind no longer exists by itself. || Old: ASSET FINANCE COMPANY, 60% in physical assets
 The factor needs half and half. Half of the assets and half of the income must come from buying bills. || NBFC-FACTOR: 50% of assets + 50% of income from factoring
 The infrastructure finance company needs more: three quarters of its assets must be infrastructure loans like roads and power, and it needs three hundred crore of its own money, called net owned funds. || INFRASTRUCTURE FINANCE COMPANY (NBFC-IFC): at least 75% in infrastructure · NOF Rs 300 CRORE
@@ -100,7 +100,7 @@ To the State government. || STATE GOVERNMENT
 ## Five questions, the way the paper asks them
 Salma wants to drive off at five, so I speak fast. First. Who gives a finance company its certificate? || 1. Certificate of registration from? || 6
 The Reserve Bank. || RBI
-Second. Which regulator belongs to housing finance companies today? || 2. Housing finance companies: regulator? || 6
+Second. Which regulator oversees housing finance companies today? || 2. Housing finance companies: regulator? || 6
 The Reserve Bank. || RBI (not NHB)
 Third. From what asset size onwards does a company without deposits sit in the middle layer? || 3. Middle layer without deposits: from? || 6
 From a thousand crore. || Rs 1,000 CRORE
