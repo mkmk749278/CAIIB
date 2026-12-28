@@ -8,19 +8,19 @@
 ===
 ## Opening
 Rukhmini, you are blocking the door with that umbrella. Come in, you are the right person today, you have just ordered your first share. || JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026
-She looks at her phone and says, the bank has not taken my money. But I cannot use it either. || Not taken, but not free
-Exactly so. It is blocked. It leaves the account only when she really gets the shares. That was half of my question. || BLOCKED until the shares are given
-The other half was Nisar. He earned four crore last year, may he go to the public? No, not on the normal road. We begin with him. || 1. Who may go public 2. Who gets how much 3. The helpers 4. ASBA 5. The large ones only: QIP 6. Debentures
+She looks at her phone. For my share order, she says, the bank has not taken my money. But I cannot use it either. || Not taken, but not free
+Exactly so. It is blocked. It leaves her account only when she really gets the shares, and later today we see how that works. || BLOCKED until the shares are given
+But first we need a company that sells shares. Nisar earned four crore last year. May he sell shares of his company to the public? Not on the normal road, and we begin with the reason. || 1. Who may go public 2. Who gets how much 3. The helpers 4. ASBA 5. The large ones only: QIP 6. Debentures
 ## Three, fifteen, one
 SEBI does not want a tailor with a good story to collect money from ten thousand teachers. So it asks for three numbers. || SEBI rules: ICDR Regulations
 The first. Net tangible assets, meaning things you can touch like land, machines, and stock, worth at least three crore, in each of the last three years. || NET TANGIBLE ASSETS: at least Rs 3 CRORE in each of 3 years
 The second. An operating profit, that is profit from the real business, of fifteen crore on average over three years. || AVERAGE OPERATING PROFIT: at least Rs 15 CRORE over 3 years
 The third. A net worth, that is, assets minus all debts, of one crore in each of the three years. || NET WORTH: at least Rs 1 CRORE in each of 3 years
 Three, fifteen, one. That is assets, profit, net worth. || 3 · 15 · 1
-There is a small rule in the first one. Not more than half of these assets may be cash and the like. || At most 50% of these assets in MONETARY form (not for a pure offer for sale)
+The first number has a small rule of its own. Not more than half of these assets may be cash and the like. || At most 50% of these assets in MONETARY form (not for a pure offer for sale)
 Nisar with his four crore fails at the second number. Is it over? No. There is another road. || 4 crore < 15 crore
-On this road he must give at least seventy-five per cent of the shares to large institutions. They can judge him, and if they do not want him, there is no issue. || SECOND ROAD: at least 75% to QUALIFIED INSTITUTIONAL BUYERS (QIBs)
-On either road, the promoter, the founder, may not run away. Twenty per cent of the company must stay in his hands, and he cannot sell it for eighteen months. || PROMOTER: at least 20%, LOCKED IN for 18 MONTHS
+On this road he must give at least seventy-five per cent of the shares to large institutions. They can judge him, and if they do not want him, the share issue cannot go ahead. || SECOND ROAD: at least 75% to QUALIFIED INSTITUTIONAL BUYERS (QIBs)
+Whichever road Nisar takes, he may not collect the money and run away. He is the promoter, the founder. At least twenty per cent of the company must stay in his hands, and he cannot sell it for eighteen months. || PROMOTER: at least 20%, LOCKED IN for 18 MONTHS
 If most of the issue money goes into buildings and machines, that promoter lock-in period is three years. || Mainly for capital expenditure: 3 YEARS
 What must the average operating profit be on the normal road? || Average operating profit? || 6
 Fifteen crore. || Rs 15 CRORE
@@ -31,12 +31,12 @@ Eighteen months. || 18 MONTHS
 ## Who gets how much?
 Now let us see how the shares are divided among three groups of buyers: small retail investors putting in up to two lakh, rich individuals and firms above that, and large institutions. || RETAIL (RII) · NON-INSTITUTIONAL (NII) · INSTITUTIONS (QIB)
 On the normal road the small ones are protected. At least thirty-five per cent for them. || NORMAL ROAD: RETAIL at least 35%
-At least fifteen for the rich ones, and at most fifty for the institutions. || NON-INSTITUTIONAL at least 15% · INSTITUTIONS at most 50%
-On the second road, those shares are reversed. At least seventy-five for the institutions, at most fifteen for the rich, and at most ten for the small. || SECOND ROAD: QIB at least 75% · NII at most 15% · RETAIL at most 10%
+At least fifteen per cent for rich individuals and firms, called non-institutional investors, and at most fifty per cent for large institutions. || NON-INSTITUTIONAL at least 15% · INSTITUTIONS at most 50%
+On the second road, it is turned round, because there the institutions must judge the company. At least seventy-five for the institutions, at most fifteen for the rich, and at most ten for the small. || SECOND ROAD: QIB at least 75% · NII at most 15% · RETAIL at most 10%
 Listen to the words at least and at most. Half of the wrong options only change these. || AT LEAST or AT MOST?
-And there must be at least a thousand people who get shares. || At least 1,000 allottees
-The price has a rule too, and you know it from the last class. The top of the price band may be at most twenty per cent above the bottom. A band from one hundred may go up to one hundred and twenty, not more. || PRICE BAND: highest price at most 120% of the lowest · 100 to 120
-If the price jumps wildly in the first weeks, there is a brake: the company may give out up to fifteen per cent more shares than planned to add supply and calm the price, called the green shoe option. || GREEN SHOE OPTION: up to 15% extra shares, to STEADY the price after listing
+Two more conditions before the shares can be traded. At least a thousand people must get shares. And the National Stock Exchange lists only a company with a paid-up capital of ten crore or more. || At least 1,000 allottees · NSE: paid-up capital at least Rs 10 CRORE
+Now the price. It has a rule too, and you know it from the last class. The top of the price band may be at most twenty per cent above the bottom. A band from one hundred may go up to one hundred and twenty, not more. || PRICE BAND: highest price at most 120% of the lowest · 100 to 120
+And after the listing, the price may jump wildly in the first weeks. For that there is a brake, the green shoe option. The company may give out up to fifteen per cent more shares than planned, and more shares calm the price. || GREEN SHOE OPTION: up to 15% extra shares, to STEADY the price after listing
 It is named after a shoe factory that did it first. || Named after the Green Shoe Company
 An issue on the normal road is worth two hundred crore. How much must go to retail investors at least? || Normal road, 200 crore: retail at least? || 12
 Thirty-five per cent, seventy crore. || 35% = Rs 70 CRORE
@@ -50,7 +50,7 @@ Then somebody who writes down who ordered, and who gets what. That is the regist
 Syndicate members, such as registered brokers, collect the share applications from investors. || SYNDICATE MEMBERS: collect bids
 And an underwriter promises, if nobody buys, I buy. If this promise is given early, before the issue opens, it is hard underwriting. || UNDERWRITER: takes what is left · HARD UNDERWRITING: promised before the issue opens
 Soft underwriting comes later, when the price is known, and it is a smaller risk. || SOFT: after the price is known
-And after the issue closes, who checks whether Nisar really builds a hall instead of buying a car? || Who checks the use of the money?
+The issue closes, and Nisar has the money. Who checks whether he really builds a hall with it, and not a new car? || Who checks the use of the money?
 If the new money is over a hundred crore, a monitoring agency must do it. It is a rating agency registered with SEBI, and it reports every quarter. Earlier it was a bank. || FRESH ISSUE over Rs 100 CRORE → MONITORING AGENCY = CREDIT RATING AGENCY (old: banks, Rs 500 crore) · QUARTERLY report
 Only the new money counts. If old owners sell their shares at the same time, this is an offer for sale, and it does not count. || OFFER FOR SALE: old owners sell, NOT counted
 And where are the shares finally kept? In a depository. You never talk to it yourself, only to its agent, called a depository participant, for example our bank. || DEPOSITORY (NSDL, CDSL) = PRINCIPAL · DEPOSITORY PARTICIPANT = AGENT
@@ -62,13 +62,13 @@ A depository participant, is it an agent or an owner? || Depository participant:
 An agent. || AGENT of the depository
 ## Rukhmini's blocked money
 Now let us return to Rukhmini's blocked money: earlier, people sent a cheque and their money was gone for weeks. If they got nothing, they waited for it to come back. || Before: cheque sent, money gone
-Now it is ASBA, Application Supported by Blocked Amount. || ASBA = APPLICATION SUPPORTED BY BLOCKED AMOUNT
+Today it works by ASBA, Application Supported by Blocked Amount. || ASBA = APPLICATION SUPPORTED BY BLOCKED AMOUNT
 Her bank blocks the money, but it stays in her account and even earns interest. || Money stays in the account, BLOCKED, and earns interest
-A bank that may do this is a self-certified syndicate bank. || SELF-CERTIFIED SYNDICATE BANK (SCSB)
+A bank that SEBI has approved to block money under ASBA is called a self-certified syndicate bank. || SELF-CERTIFIED SYNDICATE BANK (SCSB)
 If she gets half of the shares, half is taken, and the rest is free again. || Only the part for shares received is DEBITED
 ASBA is now mandatory for every public issue. All applications go through ASBA, with no cheque and no draft. || COMPULSORY for all public issues · no cheque, no draft
 And up to five lakh rupees a person must use UPI for it. Before twenty twenty-two UPI stopped at two lakh. || INDIVIDUALS up to Rs 5 LAKH: by UPI (old limit: Rs 2 lakh)
-Do not mix this with the investor category. She is a retail investor only up to two lakh, though by UPI she may apply up to five lakh. || RETAIL: 2 lakh · UPI: 5 lakh
+So there are two limits, and the paper mixes them. Two lakh decides whether she is a retail investor. Five lakh decides whether she must pay by UPI. || RETAIL: 2 lakh · UPI: 5 lakh
 And if her money is set free later than the rules allow? Then she must be paid fifteen per cent interest a year for the delay. || LATE unblocking: interest 15% a year
 Where is Rukhmini's money until she gets the shares? || Until allotment: where is the money? || 6
 In her own account, blocked. || BLOCKED in her account
@@ -78,12 +78,12 @@ And is she then a retail investor? || 3 lakh: retail investor? || 7
 No. Retail ends at two lakh. || NO: NON-INSTITUTIONAL
 ## Only for the large ones
 Now leave new issues aside and think of a company that is already listed and needs money fast. A public offer takes months, so before two thousand six many went abroad for it. || Fast money for LISTED companies
-So SEBI made a quick door at home, the qualified institutions placement, Q-I-P. || QUALIFIED INSTITUTIONS PLACEMENT (QIP), 2006
+So SEBI opened a quick road at home, the qualified institutions placement, Q-I-P. || QUALIFIED INSTITUTIONS PLACEMENT (QIP), 2006
 Only listed companies may use it, and only qualified institutional buyers may buy. That means funds, insurers, banks. || LISTED company → only QUALIFIED INSTITUTIONAL BUYERS
-Besides shares, companies can also raise long-term money through debentures, which are loans from investors, as you know. Some can be changed into shares later, they are convertible. The others are not. || DEBENTURE: CONVERTIBLE into shares · NON-CONVERTIBLE (NCD): never
+So far we sold shares. A company can also borrow from investors for many years, and such a loan is called a debenture. Some can be changed into shares later, they are convertible. The others are not. || DEBENTURE: CONVERTIBLE into shares · NON-CONVERTIBLE (NCD): never
 Anyone who holds a non-convertible one is a creditor and has no vote. || NCD holder: CREDITOR, no vote
-If a company sells convertible debentures to the public, it needs three things: a credit rating, a debenture trustee who protects the holders, and a repayment reserve wherever the law requires one. || PUBLIC ISSUE: RATING · DEBENTURE TRUSTEE · DEBENTURE REDEMPTION RESERVE (where required)
-Once shares and debentures are listed, people trade them every day, and instead of paying for every trade separately, the amounts owed both ways are cancelled out. That is called netting. Suppose you owe me fifty and I owe you eighty; we do not pay both ways, I just give you thirty, and that is bilateral netting. || BILATERAL NETTING: two parties pay only the DIFFERENCE
+If a company sells convertible debentures to the public, it needs three things: a credit rating, a debenture trustee who protects the holders, and a separate repayment reserve kept aside wherever the law requires one. || PUBLIC ISSUE: RATING · DEBENTURE TRUSTEE · DEBENTURE REDEMPTION RESERVE (where required)
+One last word, for the time when all these papers are traded every day. Nobody pays for each trade separately. What we owe each other is set off, and only the difference is paid. That is called netting. Suppose you owe me fifty and I owe you eighty; we do not pay both ways, I just give you thirty, and that is bilateral netting. || BILATERAL NETTING: two parties pay only the DIFFERENCE
 On the stock exchange it is done across all traders at once, through the clearing house that settles trades. That is multilateral. Bilateral netting is only for certain contracts that two institutions make directly with each other. || Exchange: MULTILATERAL NETTING through the clearing corporation · BILATERAL: only permitted contracts between two institutions
 Can Rukhmini buy in a QIP? || QIP: open to Rukhmini? || 6
 No, only the large institutions. || ONLY QIBs

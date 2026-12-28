@@ -183,7 +183,7 @@ N034 · On NRO, the interest is taxed. Balances and sale money can go abroad up 
 
 > 1 C: "Pair 2 · NRO: Indian income, taxable, USD 1M cap on sales/balances (current income outside cap)"
 
-N035 · Two more accounts. FCNR B is a fixed deposit in foreign currency, for one to five years, and never a savings account. The Special Non-Resident Rupee account, SNRR, is for any non-resident with business in India, and it pays no interest.
+N035 · Two more accounts. FCNR B is a fixed deposit in foreign currency, for one to five years, and never a savings account. The Special Non-Resident Rupee account, SNRR, is for any non-resident, since June twenty twenty-six even without business in India, and it pays no interest.
 
 > 1 C: "FCNR(B): foreign-currency FD only (1–5 yrs) · SNRR: rupees, freely repatriable, zero interest"
 

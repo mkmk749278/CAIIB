@@ -47,7 +47,7 @@ Quotes on the official pages: 02: 11 of 11; 05: 7 of 10; 07: 9 of 11 (05.7 to 05
 **Open point, two official texts:** forex hours. RBI press releases 2022-2023/1682 and 2025-2026/586 give OTC FCY/INR trades 9:00 AM to 3:30 PM (AFM C17); FEDAI Rule 1.1 (10th edition, 20 Aug 2026) gives
 9 AM to 5 PM for the onshore market (BFM A00, public, and C01). Each class cites its own source. Read both again at the freeze and let BFM C01 name both.
 
-## 28 Dec 2026, before noon IST: sweeps 04, 06, 08, 09 (all twelve are in) and course comparisons TWIN_01 to 13, 15 to 17, 19, 20
+## 28 Dec 2026, before noon IST: sweeps 04, 06, 08, 09 (all twelve are in) and course comparisons TWIN_01 to 13, 15 to 17, 19 to 21, 23 to 26
 Sweeps: every readable quote stands on the official page. EPF wage ceiling ₹25,000 (IE & IFS D35 right), export realisation 9 / 12 months (BFM A11, AR right), single access route and VRR withdrawn (IE & IFS D06, BFM C02b right).
 
 | Found | Proof (official) | Mended 28 Dec |
@@ -63,6 +63,11 @@ Sweeps: every readable quote stands on the official page. EPF wage ceiling ₹25
 | Mutual funds: solution-oriented funds stopped, life cycle funds new; debt funds 17 kinds, not 16 | SEBI circular of 26 Feb 2026, clauses 2.6.1, 2.6.3.16, 3 | IE & IFS D31 |
 | Section 8 BR Act has more than one exception | BR Act, s. 8 | PPB A01 |
 | Safe custody: trustee is wrong only while bailee is among the options (A09 and A01 disagreed) | both classes of BRBL | BRBL A09 |
+| New small finance bank ₹300 crore (converted UCB ₹150 crore, 300 in 5 years), not 200 / 100 | RBI Master Direction id 13135, para 19 | IE & IFS C06 |
+| Universal bank ₹1,000 crore stands in the Directions of 28 Nov 2025, not new since 3 Dec 2026 | RBI id 13168, para 14 | IE & IFS C05 (card) |
+| Rediscounting NBFC bills: all commercial vehicles, not only light ones | RBI id 13156 | IE & IFS D03, PPB B17b, ABM C13 |
+| FEMA has one crime (hidden foreign assets, s. 13(1C)) | FEMA s. 13(1C), as BRBL B13b | PPB A11 |
+| SNRR account: no business in India needed since June 2026 | as BFM A17 N033 | BFM AR (**the public video still says it: note for description / pinned comment, ask the owner**) |
 | TReDS: five participants, with insurers and the credit guarantee trust | TReDS Directions 2026, Id 13526, para 12 | PPB B24 |
 
 Not mended, both right: 3 working days (today) and 5 calendar days (electronic frauds from 1 Jan 2027) in BRBL A12, RBWM C03, PPB A07b, C05c; NEFT with cash up to ₹50,000 for a walk-in customer (BFM C04b) and no cash from ₹50,000 upwards (BRBL B07, PPB A04b).
@@ -72,3 +77,5 @@ Not mended, both right: 3 working days (today) and 5 calendar days (electronic f
 **Read at the freeze:** Form 61B (PPB A03b) seems to be Form 166 in the Income-tax Rules 2026; only a draft form was found, so the class still says 61B.
 
 **28 Dec 2026, TWIN_14 and TWIN_18:** Gemini 2 could not open them through GitHub (115 and 145 KB). Cut by topic into TWIN_21 to 26 (`research/jaiib/session/tools/twinsplit.py`; every line placed). Keep a GitHub job file under about 70 KB.
+
+**Voice pages (28 Dec 2026):** all courses are now in ONE page, Voice studio (PLAYBOOK §9). It is rebuilt from the scripts, so every class in it carries today's words; the old eight pages stay as a copy and are not refreshed.

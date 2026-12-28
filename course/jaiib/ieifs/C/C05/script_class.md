@@ -112,7 +112,7 @@ N024 · Five lakh, that is a number from ninety years ago. It is still the right
 
 N025 · But if you want to open a new large bank today, a universal bank, you need one thousand crore; earlier it was five hundred crore.
 
-> 1 C: "NEW UNIVERSAL BANK: Rs 1,000 CRORE (old: Rs 500 crore), since 3 December 2026"
+> 1 C: "NEW UNIVERSAL BANK: Rs 1,000 CRORE (old: Rs 500 crore) · Directions of 28 November 2025"
 
 N026 · So read the question. In the list, five lakh. A new licence, a thousand crore.
 

@@ -86,7 +86,7 @@ It does not send all the little bills one by one. Instead, it writes one combine
 This goes for at least fifteen days, and up to ninety. || 15 to 90 DAYS
 Which bills may be used? Genuine trade bills payable at a future date. A bill that is due at sight cannot be used. || Genuine USANCE bills · NOT demand bills
 Nor bills for services, such as an I-T firm writes. || NOT bills for SERVICES
-And if a finance company has discounted the bill before? Only if it was for a small truck, or a vehicle with two or three wheels. || Bills discounted by NBFCs: only light trucks, two- and three-wheelers
+And if a finance company has discounted the bill before? Only if it was for a truck, a bus or another commercial vehicle, or for a vehicle with two or three wheels. || Bills discounted by NBFCs: only commercial vehicles, light ones included, and two- and three-wheelers
 Mutual funds may take part too, but only on the side that gives the money. || MUTUAL FUNDS: only as LENDERS
 For how many days at least does this run? || BRDS: at least? || 6
 Fifteen. || 15 DAYS

@@ -174,9 +174,9 @@ N037 · Three more RBI rules on bill rediscounting come up often in banking exam
 
 > 1 C: "N: 'RBI Rediscounting & Repo Rules (3 quick rules)'"
 
-N038 · First, a bank can rediscount only usance bills held by other banks; it must not rediscount bills earlier discounted by NBFCs, except bills arising from the sale of light commercial vehicles and two or three wheelers.
+N038 · First, a bank can rediscount only usance bills held by other banks; it must not rediscount bills earlier discounted by NBFCs, except bills arising from the sale of commercial vehicles, light ones included, and two or three wheelers.
 
-> 1 C: "N: 'No rediscounting of NBFC bills EXCEPT LCVs & 2/3-wheelers'"
+> 1 C: "N: 'No rediscounting of NBFC bills EXCEPT commercial vehicles (incl. LCVs) & 2/3-wheelers'"
 
 N039 · Second, while banks may use commercial judgment to discount genuine services-sector bills, services-sector bills are never eligible for rediscounting.
 
