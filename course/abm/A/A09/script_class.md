@@ -18,11 +18,11 @@ N002 · Before we start today's topic, let us quickly check the kurtosis homewor
 
 > 1 N: "Last class check: σ = 2 → σ⁴ = 16 · β₂ = 64 ÷ 16 = 4 (> 3, leptokurtic)"
 
-N003 · Just as Dheeraj shuts that folder, Branch Manager Alka walks in with a fresh note from Regional Credit Head Kalpana: Lucknow's retail book is growing through both the Branch Desk and Direct Selling Agents, or DSAs, and Kalpana wants hard odds — not gut feelings — on default risk, document errors, and which channel is really driving Non-Performing Assets, or NPAs.
+N003 · Just as Dheeraj shuts that folder, Alka walks in with a fresh note from Kalpana: Lucknow's retail book is growing through both the Branch Desk and DSAs, and Kalpana wants hard odds, not gut feelings, on default risk, document errors, and which channel is really driving NPAs.
 
 > 1 S: Lucknow branch morning huddle · Alka holding Kalpana's credit risk memo
 
-N004 · Step into Lucknow's morning huddle with us, and let us measure the one thing every banker worries about before signing a file: the chance of what happens next.
+N004 · Today we start probability, putting a hard number on the chance of what happens next.
 
 > 1 C: "Allowed exam calculator: + − × ÷ % √ · 12 digits · no brackets · no factorial key"
 
@@ -107,7 +107,7 @@ N022 · Press eight plus five, equals thirteen; divided by twenty, equals zero p
 
 > 1 B: "(8 + 5) ÷ 20 = 13 ÷ 20 = 0.65"
 
-N023 · Now Alka changes the test, and this is where officers lose marks. Dheeraj pulls one hundred active loan files to audit documentation. Thirty files have a late Know Your Customer, or KYC, update. Twenty files have a missing income proof. And ten files have both problems at the same time.
+N023 · Now Alka changes the test, and this is where officers lose marks. Dheeraj pulls one hundred active loan files to audit documentation. Thirty files have a late KYC update, twenty have a missing income proof, and ten files have both problems at the same time.
 
 > 1 S: Audit tray of 100 files · 30 late KYC · 20 missing income · 10 have both
 
@@ -127,7 +127,7 @@ N027 · Let us key it in on our basic calculator. Press thirty, plus twenty, min
 
 > 1 B: "30 + 20 − 10 = 40 · 40 ÷ 100 = 0.40 (40%)"
 
-N028 · Your turn on the calculator. At Lucknow branch, out of fifty small-business loans, twenty have delayed Goods and Services Tax, or GST, filings, fifteen have high credit-card utilization, and five have both flags. What is the probability a randomly picked loan has at least one of these two flags?
+N028 · Your turn on the calculator. At Lucknow branch, out of fifty small-business loans, twenty have delayed GST filings, fifteen have high credit-card utilization, and five have both flags. What is the probability a randomly picked loan has at least one of these two flags?
 
 > 1 C: "50 loans · 20 delayed GST · 15 high card use · 5 both · Find P(GST or Card)" · H: 10 s
 
@@ -141,7 +141,7 @@ N030 · For a branch manager, subtracting the overlap prevents double-counting t
 
 ## Multiplying Probabilities: Independent, Dependent, and the Classic Trap
 
-N031 · Now Farooq moves from the word or to the word and. Before a retail loan is cleared at Lucknow, it passes two completely separate digital checks: an automated Permanent Account Number, or PAN, verification with a ninety per cent pass rate, and an independent credit bureau score check with an eighty per cent pass rate.
+N031 · Now Farooq moves from the word or to the word and. Before a retail loan is cleared at Lucknow, it passes two completely separate digital checks: an automated PAN verification with a ninety per cent pass rate, and an independent credit bureau score check with an eighty per cent pass rate.
 
 > 1 S: Two separate check lanes · PAN check 90% · Bureau check 80%
 
@@ -299,11 +299,11 @@ N066 · For Dheeraj's recovery team, conditional probability tells them where to
 
 ## Bayes' Theorem: Build a Thousand-Account Tree First
 
-N067 · Now comes Kalpana's headline question for Lucknow, and this is the heart of conditional probability in banking. Sixty per cent of Lucknow's personal loans are sourced by the Branch Desk, where two per cent turn into Non-Performing Assets. The other forty per cent are sourced by Direct Selling Agents, where five per cent turn into Non-Performing Assets.
+N067 · Now comes Kalpana's headline question for Lucknow, and this is the heart of conditional probability in banking. Sixty per cent of Lucknow's personal loans are sourced by the Branch Desk, where two per cent turn into NPAs. The other forty per cent are sourced by DSAs, where five per cent turn into NPAs.
 
 > 1 S: Lucknow sourcing split · Branch Desk 60% (2% NPA) · DSA 40% (5% NPA)
 
-N068 · A random personal loan at Lucknow has just turned NPA. Kalpana asks Alka: what is the probability that this bad loan came from a Direct Selling Agent?
+N068 · A random personal loan at Lucknow has just turned NPA. Kalpana asks Alka: what is the probability that this bad loan came from a DSA?
 
 > 1 N: "Given NPA → Find P(DSA | NPA)"
 
@@ -311,7 +311,7 @@ N069 · No wall of symbols. Pretend Lucknow has exactly one thousand personal lo
 
 > 1 M: "Tree of 1,000 Loans: Root = 1,000"
 
-N070 · First split by channel. Sixty per cent of one thousand is six hundred loans from the Branch Desk. Forty per cent of one thousand is four hundred loans from Direct Selling Agents.
+N070 · First split by channel. Sixty per cent of one thousand is six hundred loans from the Branch Desk. Forty per cent of one thousand is four hundred loans from DSAs.
 
 > 1 M: "Branch Desk: 600 loans · DSA: 400 loans"
 
@@ -319,7 +319,7 @@ N071 · Now apply each channel's NPA rate. On the Branch Desk side, two per cent
 
 > 1 B: "Branch Desk NPAs: 600 × 0.02 = 12"
 
-N072 · On the Direct Selling Agent side, five per cent of four hundred loans turn NPA: press four hundred, times, zero point zero five, equals twenty NPAs.
+N072 · On the DSA side, five per cent of four hundred loans turn NPA: press four hundred, times, zero point zero five, equals twenty NPAs.
 
 > 1 B: "DSA NPAs: 400 × 0.05 = 20"
 
@@ -327,7 +327,7 @@ N073 · Now put all the bad loans into one basket. Total NPAs across Lucknow equ
 
 > 1 B: "Total NPAs = 12 + 20 = 32"
 
-N074 · Out of those thirty-two bad loans, twenty came from Direct Selling Agents. Press twenty, divided by, thirty-two, equals zero point six two five — sixty-two point five per cent.
+N074 · Out of those thirty-two bad loans, twenty came from DSAs. Press twenty, divided by, thirty-two, equals zero point six two five — sixty-two point five per cent.
 
 > 1 B: "P(DSA | NPA) = 20 ÷ 32 = 0.625 (62.5%)"
 
@@ -348,15 +348,15 @@ N077 · Remember our fourth memory hook: Given shrinks the room; Bayes builds a 
 
 > 1 C: "Hook: Given shrinks the room; Bayes builds a thousand-loan tree"
 
-N078 · Your turn with the thousand-loan tree — listen carefully to the four numbers. Next quarter, suppose Branch Desk originates fifty per cent of loans with a four per cent NPA rate, and Direct Selling Agents originate fifty per cent with a six per cent NPA rate. If a loan turns NPA, what is the probability it came from a Direct Selling Agent?
+N078 · Your turn with the thousand-loan tree — listen carefully to the four numbers. Next quarter, suppose Branch Desk originates fifty per cent of loans with a four per cent NPA rate, and DSAs originate fifty per cent with a six per cent NPA rate. If a loan turns NPA, what is the probability it came from a DSA?
 
 > 1 C: "Board: 1,000 loans · Branch 50% (4% NPA) · DSA 50% (6% NPA) · Find P(DSA | NPA)" · H: 20 s
 
-N079 · Walk the tree. Branch Desk has five hundred loans; four per cent of five hundred is twenty NPAs. Direct Selling Agents have five hundred loans; six per cent of five hundred is thirty NPAs. Total NPAs equal twenty plus thirty, which is fifty. Now press thirty, divided by, fifty, equals zero point six zero — sixty per cent.
+N079 · Walk the tree. Branch Desk has five hundred loans; four per cent of five hundred is twenty NPAs. DSAs have five hundred loans; six per cent of five hundred is thirty NPAs. Total NPAs equal twenty plus thirty, which is fifty. Now press thirty, divided by, fifty, equals zero point six zero — sixty per cent.
 
 > 1 B: "Branch = 20 · DSA = 30 · Total = 50 · 30 ÷ 50 = 0.60 (60%)"
 
-N080 · Notice the management takeaway for Alka: even when Direct Selling Agents bring in fewer loans than the Branch Desk, a higher default rate makes them the biggest source of NPAs — so tightening DSA underwriting pays off faster than tightening branch walk-ins.
+N080 · Notice the management takeaway for Alka: even when DSAs bring in fewer loans than the Branch Desk, a higher default rate makes them the biggest source of NPAs — so tightening DSA underwriting pays off faster than tightening branch walk-ins.
 
 > 1 N: "Branch takeaway: High default rates turn a smaller channel into the main NPA source"
 
@@ -442,7 +442,7 @@ N097 · Question two. Mukesh looks at Gwalior's two channels and says: "Because 
 
 > 1 C: "Case Q2: Branch Counter vs. Digital App (cannot occur together) · Independent? Right or Wrong?" · H: 7 s
 
-N098 · Mukesh is wrong. Because a loan cannot come from both channels, the two events are mutually exclusive — which makes them strongly dependent, since knowing a loan came from the Branch Counter forces its Digital App probability straight to zero. The near miss is agreeing with Mukesh by confusing "mutually exclusive" with "independent."
+N098 · Mukesh is wrong. Because a loan cannot come from both channels, the two events are mutually exclusive, which makes them strongly dependent, since knowing a loan came from the Branch Counter forces its Digital App probability straight to zero. Many officers slip here by mixing up mutually exclusive with independent.
 
 > 1 B: "Q2 Answer: Wrong — Mutually exclusive non-zero events are DEPENDENT"
 
@@ -454,7 +454,7 @@ N100 · Total NPAs equal fourteen plus twenty-one, which is thirty-five. Press t
 
 > 1 B: "Q3 Answer: 21 ÷ 35 = 0.60 (60%) · Not 0.07 (forward rate) or 0.30 (prior)"
 
-N101 · Question four. Shipra Bank runs three independent Automated Teller Machines, or ATMs, in Gwalior. On salary day, each machine has a ten per cent chance of going down and a ninety per cent chance of staying up. What is the probability that at least one ATM goes down?
+N101 · Question four. Shipra Bank runs three independent ATMs in Gwalior. On salary day, each machine has a ten per cent chance of going down and a ninety per cent chance of staying up. What is the probability that at least one ATM goes down?
 
 > 1 C: "Case Q4: 3 independent ATMs · 10% down (90% up) each · Find P(at least one down)" · H: 15 s
 
@@ -526,7 +526,7 @@ N117 · Prior probability before the new evidence, and posterior probability aft
 
 ## Close
 
-N118 · Before we close today's notebook, take a quiet breath and recall the four core rules we put to work today.
+N118 · Four rules helped us today. Which ones?
 
 > 1 C: "Final Recall: Name the 4 core rules from today's class" · H: 12 s
 
@@ -544,6 +544,6 @@ N121 · Today we measured the chance of one event at a time; next class, Alka as
 
 > 1 C: "Next class (A10): Random Variables, Expected Value & Probability Distributions"
 
-N122 · Fold away Lucknow's thousand-account tree, and I will meet you back at the desk when single chances turn into expected rupees.
+N122 · Keep that thousand-loan tree. From next class on, chances turn into expected rupees.
 
 > 1 S: Closing card · "CAIIB ABM · Module A · Probability Rules, Conditional Probability & Bayes' Theorem"

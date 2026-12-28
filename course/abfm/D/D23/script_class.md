@@ -69,7 +69,7 @@ N016 · The cousin who's founded it is called the sponsor. He puts in only a lit
 N017 · In GIFT City the sponsor must hold between fifteen and twenty percent.
 > 3 C: "GIFT CITY: sponsor holds 15% to 20% after the issue"
 
-N018 · Next, the clock. In America he usually has eighteen to twenty-four months. In GIFT City, what stands in the offer paper, at most thirty-six. And if he finds nothing by then?
+N018 · Next, the clock. In America he usually has eighteen to twenty-four months. In GIFT City, what stands in the offer document, at most thirty-six. And if he finds nothing by then?
 > 3 C: "TIME: US usually 18 to 24 MONTHS · GIFT City ≤ 36 MONTHS → nothing found?" · H: 5 s
 
 N019 · Then the company's wound up, and everybody gets his money back out of the box, with interest.
@@ -99,8 +99,8 @@ N025 · In GIFT City, though, it's allowed. The authority there is a different o
 N026 · Has an Indian firm ever done it? Yes, in America. A company for wind and sun, in August twenty twenty-one. ReNew Power.
 > 4 C: "RENEW POWER → NASDAQ through a SPAC, AUGUST 2021"
 
-N026a · And why does a firm choose this road? The paper asks for the advantages, and usually all of them are right. It's quicker, three to six months. The price is agreed beforehand, between two people at a table. An experienced sponsor comes with it. And large investors can bring extra money at the same time, that's called a PIPE.
-> 3 C: "SPAC ADVANTAGES: FASTER, 3 to 6 months · PRICE agreed upfront · experienced SPONSOR · extra money by PIPE → "all of the above""
+N026a · And why does a firm choose this road, and not an ordinary listing? The paper asks for the advantages, and usually all of them are right. We'll go through them one by one in a moment.
+> 3 C: "WHY A SPAC? five reasons ahead → often "all of the above""
 
 N027 · And because the letters look alike, two others get mixed in. An S-P-V is a box, too, but it's not listed, and nobody votes in it. You ring-fence one single project inside a Special Purpose Vehicle—say, a highway—so if it fails it doesn't pull the parent company down with it.
 > 4 C: "SPV = SPECIAL PURPOSE VEHICLE: separate box for ONE project · protects both sides if one fails · NOT a listed shell"
@@ -123,8 +123,8 @@ N031 · The second's the price. With an ordinary listing she only knows on the l
 N032 · Here she negotiates it, months before.
 > 5 C: "NEGOTIATES it, months before"
 
-N033 · Third, the cousin's experience. He knows the exchange, he knows people, and he sits on her board later. And fourth, a firm without a profit can tell a story here. An ordinary listing would be difficult with a loss.
-> 5 C: "3 experienced SPONSOR · 4 a way for young firms WITHOUT profit yet · 5 less roadshow"
+N033 · Third, the cousin's experience. He knows the exchange, and he sits on her board later. Fourth, large investors can bring extra money at the same time, a PIPE. And fifth, a firm without a profit can tell a story here. An ordinary listing would be difficult with a loss.
+> 5 C: "3 experienced SPONSOR · 4 extra money by PIPE · 5 a way for young firms WITHOUT profit yet"
 
 N034 · And for the one who puts in money? He comes to a young firm that he couldn't otherwise get to. An experienced person chooses for him. And he can get out again. Which of these three's a benefit for investors?
 > 5 C: "for INVESTORS: early access / experienced manager / money back if unhappy → ?" · H: 5 s

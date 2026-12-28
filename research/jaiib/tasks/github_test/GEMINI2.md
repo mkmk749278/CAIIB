@@ -9,9 +9,9 @@ For Gemini 2. The owner asked for this: requests and answers in GitHub, no Drive
    your branch already. After every ten jobs, and after the last one, read this page on `main` again: new jobs are added all the time, the most urgent in front. Go on until every job
    on the page has an answer. If the app stops you, the owner writes `go on`: read this page again and take the first job without an answer.
 
-   `STUDENT_ABFM_D_8`, `STUDENT_ABFM_D_9`, `STUDENT_BRBL_B_1`, `STUDENT_BRBL_B_2`, `STUDENT_BRBL_B_3`, `STUDENT_BRBL_B_4`, `STUDENT_BRBL_B_5`,
-   `STUDENT_BRBL_D_1`, `STUDENT_BRBL_D_2`, `STUDENT_BRBL_D_3`, `STUDENT_BRBL_D_4`, `STUDENT_BRBL_D_5`, `STUDENT_BRBL_D_6`, `STUDENT_BRBL_D_7`,
-   `STUDENT_BRBL_D_8`, `STUDENT_BRBL_D_9`, `STUDENT_BRBL_D_10`
+   `STUDENT_BRBL_B_1`, `STUDENT_BRBL_B_2`, `STUDENT_BRBL_B_3`, `STUDENT_BRBL_B_4`, `STUDENT_BRBL_B_5`, `STUDENT_BRBL_D_1`, `STUDENT_BRBL_D_2`,
+   `STUDENT_BRBL_D_3`, `STUDENT_BRBL_D_4`, `STUDENT_BRBL_D_5`, `STUDENT_BRBL_D_6`, `STUDENT_BRBL_D_7`, `STUDENT_BRBL_D_8`, `STUDENT_BRBL_D_9`,
+   `STUDENT_BRBL_D_10`
 
 3. First line of every answer: `Listener: Gemini 2 · Model: <the model you run on now, as the app shows it>`. If you cannot see it, write `not known`.
    On a light model (Helium, Hydrogen, Flash, Flash-Lite) do no job, and say so.

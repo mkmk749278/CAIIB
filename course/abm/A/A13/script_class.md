@@ -18,7 +18,7 @@ N002 · Keep that bell curve right beside your notebook, because today probabili
 
 > 2 C: "CAIIB Advanced Bank Management · Module A · Expected Loss, Value at Risk & Option Valuation (BIS Basel Framework CRE35 & MAR30 · UT Austin Financial Math · BSOPM) · May / June 2027"
 
-N003 · Branch Manager Alka walks the floor before ten with three folders tucked under her arm: Dheeraj's corporate term-loan proposal at the credit desk, Farooq's government-bond risk sheet at the treasury desk, and a foreign-exchange client's option quote forwarded by Regional Credit Head Kalpana.
+N003 · Alka has three folders under her arm. A corporate term loan from Dheeraj's credit desk. A risk sheet on government bonds from Farooq's treasury desk. And an option quote for a foreign exchange client, sent by Kalpana.
 
 > 3 S: Alka walks past three Lucknow desks — Credit (Dheeraj), Treasury (Farooq), Options sheet from Kalpana
 
@@ -26,7 +26,7 @@ N004 · Every single folder asks the same practical question in a different dres
 
 > 4 B: Three-Desk Morning Board (5-row compact table) — Row 1: Credit Desk · Expected Loss = PD × LGD × EAD · Row 2: Treasury Desk · 1-Day VaR = Position × z × σ · Row 3: Multi-Day / Month→Day · × √t or ÷ √(trading days) · Row 4: Mean-Adjusted VaR · Position × (z·σ − μ) · Row 5: Options Desk · European Parity: C + K·e⁻ʳᵀ = P + S
 
-N005 · By the end of this class, you will calculate credit Expected Loss without falling into the recovery-rate trap, compute one-day, multi-day, monthly-to-daily, and mean-adjusted Value at Risk on your basic exam calculator, and price European options using Put-Call Parity while keeping the five inputs of the classic option pricing model straight.
+N005 · Three folders, three sums. The expected loss on a loan. The Value at Risk for a day, for ten days, and from a month down to a day. And the price of an option with Put-Call Parity.
 
 > 5 M: Lesson compass — "Credit Expected Loss · Treasury VaR (1-day, √t, month→day, mean-adj) · Options & Put-Call Parity"
 
@@ -333,7 +333,7 @@ N067a · This five-input model has a famous name, Black-Scholes. And there is a 
 
 > 1 S: left "Black-Scholes · 5 inputs · European" · right a small up/down tree "Binomial"
 
-N067b · Traders also ask how much the option price moves when one input moves. These are called the Greeks. Delta is for the share price. Vega is for volatility. Theta is for time, the value that melts away each day.
+N067b · Traders also track how sensitive an option's price is to each input using the Greeks: Delta measures how much the price moves with the share price, Vega measures sensitivity to volatility, and Theta measures time decay as each day passes.
 
 
 > 1 C: "Delta: share price · Vega: volatility · Theta: time"
@@ -386,7 +386,7 @@ N076 · Question four: Debashish checks a European call option with a strike pri
 
 > 76 C: "Case Q4 · European Call · Strike K = ₹100 · Spot at expiry S_T = ₹92 → Payoff?" · H: 5 s
 
-N077 · The payoff is zero rupees — never minus eight rupees. The near miss is subtracting one hundred from ninety-two and writing minus eight, forgetting that an option holder simply lets a losing right expire worthless.
+N077 · The payoff is zero rupees, never minus eight rupees. Some subtract one hundred from ninety-two and write minus eight, and forget that an option holder simply lets a losing right expire worthless.
 
 > 77 N: "Call payoff = max(92 − 100, 0) = ₹0 (right without obligation)"
 
@@ -446,7 +446,7 @@ N090 · Both rise — higher volatility increases the upside payoff potential fo
 
 ## Close
 
-N091 · Before we step away from Lucknow's three desks, pause and name all four hooks that carried this class.
+N091 · Four short sentences carry the three folders. Can you find them?
 
 > 91 C: "Pause & recall all 4 hooks" · H: 12 s
 
@@ -454,12 +454,12 @@ N092 · First: recovery is what you save; Loss Given Default is what you lose, s
 
 > 92 B: Four-Hook Summary Card — "1. LGD = 1 − Recovery · 2. One-tailed z & × √t · 3. Month→Day ÷ √(days) · 4. Parity = European only"
 
-> 1 M: centre "Applied Risk Models" · "Credit Expected Loss: EL = PD × LGD × EAD; LGD = 1 minus recovery rate (trap); EL covered by pricing and provisions; Unexpected Loss absorbed by regulatory capital" · "Value at Risk Basics: Max loss over horizon at confidence; One-tailed left loss tail only; 95% uses 1.645 or 1.65 (trap); 99% one-tailed z = 2.33" · "VaR Scaling and Mean: One-day VaR = Position×z×sigma; Multi-day scales by root of days; Month to day divides by root days; Mean-adjusted VaR = Position(z×sigma - mu)" · "Option Basics: Right without obligation at strike K; European exercises only on expiry date; American exercises any day until expiry; Payoff floored at zero, Intrinsic + Time" · "Put-Call Parity: Call + PV(K) = Put + Spot; PV(K) = K × e⁻ʳᵀ; Holds for European options only; Five inputs: Spot, Strike, Time, Rate, Volatility"
+> 1 M: centre "Applied Risk Models" · "Credit Expected Loss: EL = PD × LGD × EAD; LGD = 1 minus recovery rate (trap); EL covered by pricing and provisions; CCF turns an unused limit into exposure; Unexpected Loss absorbed by regulatory capital" · "Value at Risk Basics: Max loss over horizon at confidence; One-tailed left loss tail only; 95% uses 1.645 or 1.65 (trap); 99% one-tailed z = 2.33" · "VaR Scaling and Mean: One-day VaR = Position×z×sigma; Multi-day scales by root of days; Month to day divides by root days; Mean-adjusted VaR = Position(z×sigma - mu); 3 methods: parametric, historical, Monte Carlo" · "Option Basics: Right without obligation at strike K; European exercises only on expiry date; American exercises any day until expiry; Payoff floored at zero, Intrinsic + Time" · "Put-Call Parity: Call + PV(K) = Put + Spot; PV(K) = K × e⁻ʳᵀ; Holds for European options only; Five inputs: Spot, Strike, Time, Rate, Volatility; Greeks: delta price, vega volatility, theta time"
 
 N093 · Here is one short homework problem to bring to our next class: if a portfolio's one-day ninety-five per cent Value at Risk is forty lakh rupees, what is its four-day ninety-five per cent Value at Risk, assuming independent daily returns with zero mean?
 
 > 93 C: "Homework for next class: 1-day 95% VaR = ₹40 lakh → Find 4-day 95% VaR (zero mean, independent daily returns)"
 
-N094 · Close those three morning folders, and next time we step out of probability models into how a bank draws a reliable sample from thousands of customer accounts.
+N094 · Close the three folders. Next time, how a bank picks a few files out of thousands, and can still trust the answer.
 
 > 94 S: Alka stacks the three folders on the Lucknow counter; end card "CAIIB ABM · Module A · Next: Sampling Methods"

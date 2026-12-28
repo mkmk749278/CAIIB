@@ -30,7 +30,7 @@ N005 · Kalpana wants one plain number before she approves next month's budget: 
 
 > 5 N: "Kalpana's question: Spend X = ₹12 lakh → Forecast deposits Y = ?"
 
-N006 · By the end you will build both regression lines on a basic calculator, read correlation straight from two slopes, and say how far off a forecast usually is.
+N006 · Two lines today, both on a basic calculator. Then we get the correlation from their slopes, and we ask how far off a forecast usually is.
 
 > 6 M: Lesson compass — "Y on X · X on Y · r from Slopes · Standard Error · Extrapolation"
 
@@ -432,15 +432,15 @@ N095d · And the intercept, as always, is mean of Y minus slope times mean of X.
 
 ## Case Study: Indravati Bank, Jagdalpur
 
-N096 · Now step into a fresh five-question branch case at Indravati Bank in Jagdalpur, where Branch Manager Mukul, Credit Officer Leela, and Audit Officer Tushar are reviewing twelve branches to see how annual credit growth X in per cent drives annual non-performing asset growth Y in per cent.
+N096 · Now step into a fresh five-question branch case at Indravati Bank in Jagdalpur, where Branch Manager Mukul, Credit Officer Leela, and Audit Officer Tushar are reviewing twelve branches to see how annual credit growth X in per cent drives annual NPA growth Y in per cent.
 
 > 96 S: Indravati Bank, Jagdalpur — Mukul, Leela, Tushar reviewing 12-branch credit sheet
 
-N097 · Leela places their twelve-branch summary sheet on the table: mean credit growth is fourteen per cent, mean non-performing asset growth is forty per cent, covariance of X and Y is sixty, standard deviation of X is five, standard deviation of Y is fifteen, and the sum of squared errors around the Y on X line is nine hundred seventy-two.
+N097 · Leela places their twelve-branch summary sheet on the table: mean credit growth is fourteen per cent, mean NPA growth is forty per cent, covariance of X and Y is sixty, standard deviation of X is five, standard deviation of Y is fifteen, and the sum of squared errors around the Y on X line is nine hundred seventy-two.
 
 > 97 B: Jagdalpur 12-branch sheet — "n = 12 · x̄ = 14% · ȳ = 40% · Cov = 60 · σ_x = 5 · σ_y = 15 · SSE = 972"
 
-N098 · First, Mukul wants the working equation linking credit growth to non-performing asset growth so he can stress-test next year's targets: using covariance sixty, standard deviation of X five, mean X fourteen, and mean Y forty, find the regression line of Y on X, pausing the video if you need longer.
+N098 · First, Mukul wants the working equation linking credit growth to NPA growth so he can stress-test next year's targets: using covariance sixty, standard deviation of X five, mean X fourteen, and mean Y forty, find the regression line of Y on X, pausing the video if you need longer.
 
 > 98 C: "Case Q1: Find Y on X line | Cov = 60, σ_x = 5, x̄ = 14, ȳ = 40" · H: 25 s
 
@@ -448,7 +448,7 @@ N099 · Square standard deviation five to get variance twenty-five, then divide 
 
 > 99 B: Q1 Step 1 — "σ_x² = 25 · Slope = 60 ÷ 25 = 2.40"
 
-N100 · Multiply two point four zero by mean credit growth fourteen to get thirty-three point six zero, and subtract that from mean non-performing asset growth forty to get an intercept of six point four zero, so the line is predicted Y equals six point four zero plus two point four zero X.
+N100 · Multiply two point four zero by mean credit growth fourteen to get thirty-three point six zero, and subtract that from mean NPA growth forty to get an intercept of six point four zero, so the line is predicted Y equals six point four zero plus two point four zero X.
 
 > 100 B: Q1 Step 2 — "a = 40 − (2.40 × 14) = 6.40 → ŷ = 6.40 + 2.40x"
 
@@ -456,7 +456,7 @@ N101 · If you got twelve, you divided by five and forgot to square it. A slope 
 
 > 101 N: "Q1: ŷ = 6.40 + 2.40x · Near miss: 60 ÷ 5 = 12"
 
-N102 · Second, Mukul plans eighteen per cent credit growth next year while a zonal circular asks about fifty per cent growth: using the line six point four zero plus two point four zero X, forecast non-performing asset growth at eighteen per cent and decide whether the line holds at fifty per cent.
+N102 · Second, Mukul plans eighteen per cent credit growth next year while a zonal circular asks about fifty per cent growth: using the line six point four zero plus two point four zero X, forecast NPA growth at eighteen per cent and decide whether the line holds at fifty per cent.
 
 > 102 C: "Case Q2: Forecast ŷ at X = 18%, and judge X = 50%" · H: 20 s
 
@@ -476,7 +476,7 @@ N106 · Multiply standard deviation five by standard deviation fifteen to get se
 
 > 106 B: Q3 Solution — "r = 60 ÷ (5 × 15) = 60 ÷ 75 = +0.80"
 
-N107 · Many pick covariance divided by just one standard deviation and land above one, which is impossible for correlation; a clean plus zero point eight zero tells Tushar's audit note that faster lending and rising non-performing assets move closely together in Jagdalpur.
+N107 · Many pick covariance divided by just one standard deviation and land above one, which is impossible for correlation; a clean plus zero point eight zero tells Tushar's audit note that faster lending and rising NPAs move closely together in Jagdalpur.
 
 > 107 N: "Q3: r = +0.80 (strong positive link)"
 
@@ -508,7 +508,7 @@ N113 · Do not fall for dividing by twelve to get nine point zero zero per cent,
 
 N114 · Mukul has his answers. Four short checks now, on points where easy marks are lost.
 
-> 114 M: Six rapid exam checks — "Unlabeled Lines · Intersection · Angle · Units · Mixed Signs · OLS Target"
+> 114 M: Four rapid exam checks — "Unlabeled Lines · Intersection · Angle · Mixed Signs"
 
 N115 · Question one: an exam gives two unlabeled lines, Y equals four plus two X and X equals one plus zero point three Y — does keeping the first as Y on X and the second as X on Y pass the slope-product check, or must you swap them?
 
@@ -567,6 +567,6 @@ N130 · And carry one homework sum into our next class on time series: given two
 
 > 130 C: "Homework (A19): Y = 10 + 0.8X and X = 5 + 0.5Y → Find r"
 
-N131 · Keep Lucknow's two crossing lines in your notebook. Next time we follow one branch ledger through the calendar.
+N131 · Both lines cross where the averages meet. Next time we follow one ledger through the calendar.
 
 > 131 C: "Next up: Time Series Analysis"

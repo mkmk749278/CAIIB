@@ -122,7 +122,7 @@ N027 · No — because the population is skewed and twenty-five is below thirty.
 
 ## Worked Sum 1 (Teacher) & Practice Sum 1 (Learner): CLT Probability via Z-Score
 
-N028 · Now let us put the Central Limit Theorem to work on Dheeraj's actual numbers at Gomti Bank, using our basic eight-function exam calculator.
+N028 · Now let us put the Central Limit Theorem to work on Dheeraj's actual numbers at Gomti Bank, using our basic exam calculator.
 
 > 1 S: Dheeraj at desk with 8-function calculator and Z-table card
 
@@ -265,7 +265,7 @@ N058 · And the fourth rule: without replacement and over five per cent — both
 
 ## Worked Sum 2 (Teacher) & Practice Sum 2 (Learner): FPC and Finite SE
 
-N059 · Let us work Farooq's corporate desk sum step by step on a basic eight-function calculator, because this exact finite-population structure appears repeatedly in past exams.
+N059 · Let us work Farooq's corporate desk sum step by step on a basic calculator, because this exact finite-population structure appears repeatedly in past exams.
 
 > 1 S: Farooq and Dheeraj working the corporate desk numbers
 
@@ -329,7 +329,7 @@ N073 · Normal parent means any n; skewed parent means thirty or more; plain Sta
 
 ## Case Study: Palar Bank, Vellore (Five Exam-Style Questions)
 
-N074 · Let us leave Lucknow for a fresh branch desk: welcome to Palar Bank's Vellore branch, where Branch Manager Elango is preparing a quarterly review of his Micro, Small, and Medium Enterprises — MSME — working-capital portfolio.
+N074 · Let us leave Lucknow for a fresh branch desk: welcome to Palar Bank's Vellore branch, where Branch Manager Elango is preparing a quarterly review of his MSME working-capital portfolio.
 
 > 1 S: Palar Bank, Vellore branch; Elango, Malathi, and Kannan around a conference table
 
@@ -381,7 +381,7 @@ N086 · Audit Officer Kannan objects: our MSME loans are heavily right-skewed, s
 
 > 1 B: "Case Q4: Kannan says skewed MSME loans block the normal curve (or turn individual loans normal). Is he right?" · H: 7 s
 
-N087 · Careful of a near miss here: a tired candidate might agree with Kannan's first half, or might say yes, one hundred loans is big enough to make the individual loans normal. Both halves of Kannan's claim are wrong.
+N087 · A tired candidate might agree with Kannan's first half, or might say yes, one hundred loans is big enough to make the individual loans normal. Both halves of Kannan's claim are wrong.
 
 > 1 G: "Near miss cleared: Individual loans stay skewed; sample means x̄ turn Normal!"
 
@@ -475,6 +475,6 @@ N108 · Next class, we step from knowing how sample averages behave into using a
 
 > 1 N: "Next class (A16): Point Estimation & Properties of a Good Estimator"
 
-N109 · Tuck those two finite-population keys and that thirty-file bell rule into the front of your notebook, and I will meet you back at the desk when we turn samples into estimates.
+N109 · Thirty files for the bell, and over five per cent for the correction. Next time, one sample has to speak for everybody.
 
 > 1 S: Lucknow credit desk fades out cleanly · C: "End of A15 · Central Limit Theorem & Small Populations"

@@ -177,7 +177,7 @@ N049 · They are, just as in an ordinary listing.
 N050 · So is it still a short cut with a SPAC?
 > 6 C: "still a SHORT CUT?" · H: 4 s
 
-N051 · Quicker, yes. But no longer more lenient.
+N051 · Quicker, yes. But no longer easier.
 > 6 C: "faster, not softer"
 
 
@@ -249,7 +249,7 @@ N071 · Five. At least so many millions must be there on the day. What's that ca
 N072 · Minimum cash condition.
 > 8 C: "MINIMUM CASH CONDITION"
 
-N073 · Six. How many years of checked accounts in GIFT City?
+N073 · Six. How many years of audited accounts in GIFT City?
 > 8 C: "Q6. = ?" · H: 4 s
 
 N074 · Three.

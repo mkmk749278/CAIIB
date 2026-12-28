@@ -182,7 +182,7 @@ N035 · Question one. Using the zero zero to nine nine convention, what is the p
 
 > 35 S: Q1 · Find P(30 cards) and its 00–99 tag interval · H: 20 s
 
-N036 · Twenty days divided by fifty total days equals zero point four zero. The first row, twenty cards, took fifteen divided by fifty, or zero point three zero—tags zero zero to two nine. Adding zero point four zero brings cumulative probability to zero point seven zero, so thirty cards gets tags three zero to six nine. The near miss is writing three zero to seven zero, which sneaks in forty-one numbers instead of forty.
+N036 · Twenty days divided by fifty total days equals zero point four zero. The first row, twenty cards, took fifteen divided by fifty, or zero point three zero, tags zero zero to two nine. Adding zero point four zero brings cumulative probability to zero point seven zero, so thirty cards gets tags three zero to six nine. Watch the trap of writing three zero to seven zero, which sneaks in forty-one numbers instead of forty.
 
 > 36 S: Q1 Answer · P(30) = 20 ÷ 50 = 0.40 · Cum: 0.30 → 0.70 · Tags: 30–69 (40 numbers)
 
@@ -232,12 +232,12 @@ N047 · Here they are: for zero zero to nine nine tags, each row ends one below 
 
 > 47 S: 4 Pillars · 00–19 = 20 nums · Short run wanders · Tests policy (no optimum) · Fixed vs next-event clock
 
-> 1 M: centre "Monte Carlo Simulation" · "Deterministic vs Stochastic: Linear programming is deterministic, optimises; Simulation is stochastic, tests what-if plans; Simulation never guarantees mathematical optimum (trap)" · "Monte Carlo Steps: List outcomes and past probabilities; Build cumulative probability column; Assign random-number tag intervals; Draw random numbers and simulate days" · "Random Number Tags: 00-99 table ends 1 below cumulative; 20% gets 00-19, not 00-20 (trap); Next row starts at prior cumulative" · "Run Length and Inputs: Short runs wander from expected value; Long runs settle near true mean; Controllable inputs = stock we decide; Uncontrollable inputs = random customer demand" · "Clock and Stopping: Fixed-time clock steps at equal gaps; Next-event clock jumps event to event; Stop by period, trials, or steady state"
+> 1 M: centre "Monte Carlo Simulation" · "Deterministic vs Stochastic: Linear programming is deterministic, optimises; Simulation is stochastic, tests what-if plans; Simulation never guarantees mathematical optimum (trap)" · "Monte Carlo Steps: List outcomes and past probabilities; Build cumulative probability column; Assign random-number tag intervals; Draw random numbers and simulate days" · "Random Number Tags: 00-99 table ends 1 below cumulative; 20% gets 00-19, not 00-20 (trap); Next row starts at prior cumulative" · "Run Length and Inputs: Short runs wander from expected value; Long runs settle near true mean; Controllable inputs = stock we decide; Uncontrollable inputs = random customer demand" · "Clock and Stopping: Fixed-time clock steps at equal gaps; Next-event clock jumps event to event; Stop by period, trials, or steady state; Verify the program, validate against the real branch"
 
 N048 · Here is one quick homework problem for your Module A revision. In a zero zero to nine nine random-number table, if an event has a probability of zero point one five and the previous cumulative probability was zero point four zero, what exact two-digit random-number interval do you assign to this event?
 
 > 48 S: A23 Homework · 00–99 table · Prior Cum P = 0.40, Event P = 0.15 · Find exact 2-digit interval
 
-N049 · Back in Lucknow, Farooq closes his strongroom register, Dheeraj stacks his last set of sheets, and Alka switches off the desk lamp as Kalpana waves from the doorway—our Gomti Bank team has walked with us through every corner of quantitative banking, and we leave them ready for Monday morning. Take a quiet breath, be proud of finishing Module A, and I will meet you fresh when people management begins in Module B.
+N049 · In Lucknow, Farooq closes his register, and Alka switches off the desk lamp. That was Module A. You've been through the whole of statistics on a basic calculator, and you can be proud of that. In Module B the numbers rest, and the people come in.
 
 > 49 N: "End of Module A · Gomti Bank, Lucknow"

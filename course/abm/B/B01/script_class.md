@@ -43,7 +43,7 @@ N010 · Then, inside the big circle, she draws a smaller one around file four al
 N011 · This is the single relationship you must never mix up. HRM is the broad umbrella that manages people from the day they apply until the day they retire. HRD is a developmental subsystem inside HRM.
 > 1 C: rule card "HRD is a subsystem of HRM" · nested circles pulsing
 
-N012 · Lock that in with our first memory hook. HRM runs the house. HRD grows the people inside it.
+N012 · HRM runs the house. HRD grows the people inside it.
 > 1 C: memory hook "HRM runs the house; HRD grows the people inside it"
 
 N013 · Inside that big HRM umbrella sit several broad subsystems. Acquisition brings the right people in: recruitment, selection and placement. Compensation and maintenance look after them: pay and benefits, safety and industrial relations. And HRD makes them grow: learning, appraisal and career.
@@ -75,7 +75,7 @@ N020 · Shanthi points through the glass toward the branch officers working on t
 N021 · In today's knowledge era, the primary source of wealth creation is Human Capital. Human capital means the collective knowledge, skills, abilities, and experience carried inside a bank's employees. Competitors can buy the same software tomorrow, yet they cannot copy a skilled, committed team overnight.
 > 1 G: "Knowledge Era: Human Capital (Knowledge, Skills, Abilities)" glowing
 
-N021a · This knowledge era has a short form that exams have asked directly: ITES. It means Information Technology Enabled Services, work like call centres and back offices that lives on people and computers. Now, back to human capital.
+N021a · One child of this knowledge era is ITES, Information Technology Enabled Services. That is work like call centres and back offices that lives on people and computers. Now, back to human capital.
 > 1 C: "ITES = Information Technology Enabled Services"
 
 N022 · That shift in how banks value people did not happen in one leap. Management scholar Dave Ulrich and his co-authors mapped the evolution of human resources across four clear waves. To feel the difference instead of mugging up labels, let us put one single branch headache into all four waves: long customer wait times at the branch loan desk.
@@ -96,7 +96,7 @@ N026 · Now reach the top, Wave Four: HR from the Outside In. Here HR stops look
 N027 · Facing our slow loan desk, a Wave Four HR team talks directly to small-business borrowers to find out why approvals feel painful. Then it trains and rewards officers on transparent status updates and faster customer turnaround so customers stay loyal and investors see steady growth.
 > 1 S: HR officer speaking with a local shopkeeper borrower, then updating the loan desk playbook
 
-N028 · Notice the cleanest trap between the top two steps. Lock it in with our second memory hook. Wave three looks inside at strategy. Wave four looks outside at the customer.
+N028 · Notice the cleanest trap between the top two steps. Wave three looks inside at strategy. Wave four looks outside at the customer.
 > 1 C: memory hook "Wave 3 looks inside at strategy · Wave 4 looks outside at the customer"
 
 N029 · Quick check before we leave the four waves. Suppose a bank's HR team meets major corporate clients and retail depositors to understand what they expect from digital banking, and then redesigns branch training and incentives around those expectations. Is that Wave Three or Wave Four?
@@ -116,7 +116,7 @@ N032 · Shanthi laughs gently and writes four bold letters on the board: V, U, C
 N033 · Where did this word come from? From the army, not from a bank. The records of the United States Army War College show VUCA entering its course in the autumn of nineteen eighty-seven, to describe a world that was becoming hard to read. Managers took it up later, because business faces the same four storms.
 > 1 N: origin badge "U.S. Army War College · Fall 1987 (AY 1988)"
 
-N034 · Let us unpack each letter cleanly using our third memory hook. Volatility is speed. Uncertainty is fog. Complexity is tangles. Ambiguity is no map.
+N034 · Let us unpack each letter cleanly with one small picture for each. Volatility is speed. Uncertainty is fog. Complexity is tangles. Ambiguity is no map.
 > 1 C: memory hook "V = Speed · U = Fog · C = Tangles · A = No Map"
 
 N035 · V stands for Volatility. It means rapid, sudden, large swings in the environment, like interest rates or bond yields jumping sharply in a matter of days. The key clue is speed and size of change.
@@ -234,7 +234,7 @@ N062 · In Bengaluru zone, Narmada Bank is keeping all one hundred twenty existi
 N063 · Step three is measuring the Gap. Compare Demand of one hundred thirty-five officers against internal Supply of one hundred eight officers. One hundred thirty-five minus one hundred eight leaves a Shortage of twenty-seven officers.
 > 1 G: Gap bar "Demand 135 − Supply 108 = Shortage of 27 Officers"
 
-N064 · Tie the three steps together with our fourth memory hook. Supply is who stays. Demand is who you need. And the Gap tells you whether to hire or redeploy.
+N064 · Supply is who stays. Demand is who you need. And the Gap tells you whether to hire or redeploy.
 > 1 C: memory hook "Supply = Who Stays · Demand = Who You Need · Gap = Hire or Redeploy"
 
 N065 · Now, what action plan does a bank build once it knows the gap? When Demand exceeds Supply, you face a Manpower Shortage. Your remedies are external recruitment, internal promotions or transfers from surplus zones, targeted training to upgrade existing staff, temporary overtime, or outsourcing non-core tasks.
@@ -246,7 +246,7 @@ N066 · What if the numbers flip and Supply exceeds Demand, say after a bank mer
 N067 · First come gentler, humane steps: a hiring freeze so you do not replace people who retire or resign naturally, redeploying and retraining surplus staff into growing digital or sales desks, and offering Voluntary Retirement Schemes, or VRS, to encourage early retirement. Layoffs or retrenchment sit strictly as a painful last resort.
 > 1 G: Surplus ladder "1. Hiring Freeze / Attrition · 2. Redeploy & Retrain · 3. VRS / Early Retirement · 4. Layoff (Last Resort)"
 
-N067a · And since we just mentioned bank mergers, remember one Indian banking exam name: the Narasimham Committee. It recommended merging banks into fewer, stronger institutions for greater efficiency and stability, not opening more banks or restricting mergers to private banks alone.
+N067a · And who wanted those bank mergers in India? The Narasimham Committee. It recommended merging banks into fewer, stronger institutions for greater efficiency and stability, not opening more banks or restricting mergers to private banks alone.
 > 1 C: "Narasimham Committee on mergers: fewer but stronger banks, for efficiency and stability"
 
 N068 · Quick check. A bank merges two branches in the same street and now has ten clerks too many. Three ideas are on the table: overtime for the others, hiring a few trainees, or not replacing the two clerks who retire in May. Which one fits a surplus?
@@ -323,5 +323,5 @@ N089 · By five o'clock in Bengaluru, Joseph closes his notebook with a much cle
 N090 · One small thing for your own branch. Pick one routine people headache at your desk and ask yourself: would a Wave One HR team, a Wave Two team, a Wave Three team, or a Wave Four team solve it best?
 > 1 N: takeaway card "Test one branch headache across Ulrich's 4 Waves"
 
-N091 · Keep those two morning memos in mind; next time we look at the four hats Shanthi wears when HR sits at the strategy table.
+N091 · Two morning memos, and one of them reached the strategy table. Next time, the four hats that Shanthi wears there.
 > 1 C: closing card "Next: Strategic HRM & Ulrich's Four HR Roles" · fade out

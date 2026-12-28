@@ -9,14 +9,13 @@ For Gemini 1. The owner asked for this: requests and answers in GitHub, no Drive
    your branch already. After every ten jobs, and after the last one, read this page on `main` again: new jobs are added all the time, the most urgent in front. Go on until every job
    on the page has an answer. If the app stops you, the owner writes `go on`: read this page again and take the first job without an answer.
 
-   `STUDENT_ABM_A_17`, `STUDENT_ABM_A_18`, `STUDENT_ABM_B_1`, `STUDENT_ABM_B_2`, `STUDENT_ABM_B_3`, `STUDENT_ABM_B_4`, `STUDENT_ABM_B_5`,
-   `STUDENT_ABM_B_6`, `STUDENT_ABM_B_7`, `STUDENT_ABM_B_8`, `STUDENT_ABM_B_9`, `STUDENT_ABM_B_10`, `STUDENT_ABM_B_11`, `STUDENT_ABM_B_12`,
-   `STUDENT_ABM_B_13`, `STUDENT_ABM_B_14`, `STUDENT_ABM_C_1`, `STUDENT_ABM_C_2`, `STUDENT_ABM_C_3`, `STUDENT_ABM_C_4`, `STUDENT_ABM_C_5`,
-   `STUDENT_ABM_C_6`, `STUDENT_ABM_C_7`, `STUDENT_ABM_C_8`, `STUDENT_ABM_C_9`, `STUDENT_ABM_C_10`, `STUDENT_ABM_C_11`, `STUDENT_ABM_C_12`,
-   `STUDENT_ABM_C_13`, `STUDENT_ABM_C_14`, `STUDENT_ABM_D_1`, `STUDENT_ABM_D_2`, `STUDENT_ABM_D_3`, `STUDENT_ABM_D_4`, `STUDENT_BRBL_A_1`,
-   `STUDENT_BRBL_A_2`, `STUDENT_BRBL_A_3`, `STUDENT_BRBL_A_4`, `STUDENT_BRBL_A_5`, `STUDENT_BRBL_A_6`, `STUDENT_BRBL_A_7`, `STUDENT_BRBL_A_8`,
-   `STUDENT_BRBL_A_9`, `STUDENT_BRBL_A_10`, `STUDENT_BRBL_C_1`, `STUDENT_BRBL_C_2`, `STUDENT_BRBL_C_3`, `STUDENT_BRBL_C_4`, `STUDENT_BRBL_C_5`,
-   `STUDENT_BRBL_C_6`, `STUDENT_BRBL_C_7`, `STUDENT_BRBL_C_8`, `STUDENT_BRBL_C_9`
+   `STUDENT_ABM_B_3`, `STUDENT_ABM_B_4`, `STUDENT_ABM_B_5`, `STUDENT_ABM_B_6`, `STUDENT_ABM_B_7`, `STUDENT_ABM_B_8`, `STUDENT_ABM_B_9`,
+   `STUDENT_ABM_B_10`, `STUDENT_ABM_B_11`, `STUDENT_ABM_B_12`, `STUDENT_ABM_B_13`, `STUDENT_ABM_B_14`, `STUDENT_ABM_C_1`, `STUDENT_ABM_C_2`,
+   `STUDENT_ABM_C_3`, `STUDENT_ABM_C_4`, `STUDENT_ABM_C_5`, `STUDENT_ABM_C_6`, `STUDENT_ABM_C_7`, `STUDENT_ABM_C_8`, `STUDENT_ABM_C_9`,
+   `STUDENT_ABM_C_10`, `STUDENT_ABM_C_11`, `STUDENT_ABM_C_12`, `STUDENT_ABM_C_13`, `STUDENT_ABM_C_14`, `STUDENT_ABM_D_1`, `STUDENT_ABM_D_2`,
+   `STUDENT_ABM_D_3`, `STUDENT_ABM_D_4`, `STUDENT_BRBL_A_1`, `STUDENT_BRBL_A_2`, `STUDENT_BRBL_A_3`, `STUDENT_BRBL_A_4`, `STUDENT_BRBL_A_5`,
+   `STUDENT_BRBL_A_6`, `STUDENT_BRBL_A_7`, `STUDENT_BRBL_A_8`, `STUDENT_BRBL_A_9`, `STUDENT_BRBL_A_10`, `STUDENT_BRBL_C_1`, `STUDENT_BRBL_C_2`,
+   `STUDENT_BRBL_C_3`, `STUDENT_BRBL_C_4`, `STUDENT_BRBL_C_5`, `STUDENT_BRBL_C_6`, `STUDENT_BRBL_C_7`, `STUDENT_BRBL_C_8`, `STUDENT_BRBL_C_9`
 
 3. First line of every answer: `Listener: Gemini 1 · Model: <the model you run on now, as the app shows it>`. If you cannot see it, write `not known`.
    On a light model (Helium, Hydrogen, Flash, Flash-Lite) do no job, and say so.
