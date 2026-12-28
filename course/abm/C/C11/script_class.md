@@ -26,7 +26,7 @@ N004 · Sit with Omkar for this one, and take out your basic calculator. Today w
 
 > 1 C: "Allowed exam calculator: + − × ÷ % √ · 12 digits · no brackets · no x²"
 
-N005 · By the time we wrap up, you will compute working capital limits under the Nayak Turnover method, compare Tandon Method One and Method Two on the same balance sheet, calculate monthly Drawing Power without tripping over unpaid creditors, and spot the peak deficit month in a seasonal Cash Budget.
+N005 · So today we size a limit in four ways. The Nayak Turnover method. Tandon's Method One and Method Two on the same balance sheet. Monthly Drawing Power. And a Cash Budget for a business that lives by its season.
 
 > 1 M: "Four Tools Today: 1. Nayak Turnover (MSE) → 2. Tandon MPBF I & II → 3. Drawing Power → 4. Cash Budget"
 
@@ -400,7 +400,7 @@ N094 · So the peak is in May: one hundred ten lakh rupees. If you said sixty-fi
 
 ## Chapter 5 · Fresh Five-Question Case Study
 
-N095 · Now step away from Kolhapur and walk into a completely fresh branch for a five-question exam-style case study: Purna Bank's Akola branch.
+N095 · Now a new file and five exam-style questions, at Purna Bank's Akola branch.
 
 > 1 S: Purna Bank, Akola branch — Branch Manager Archana and Credit Officer Girish reviewing a file
 
@@ -492,10 +492,10 @@ N116 · Twenty-five per cent total working capital, twenty per cent minimum bank
 
 > 1 M: centre "Working Capital Assessment" · "Nayak Turnover Method: MSE limits up to Rs 5 crore; 25% need: 20% bank, 5% owner (trap); Digital turnover: up to 30% IBA policy; Turnover current ratio 1.25, ideal 1.33" · "Tandon Method One: Working Capital Gap = TCA minus OCL; Never put Cash Credit inside OCL; Owner brings 25% of Working Capital Gap; Bank funds 75% gap, ratio floor 1.17" · "Tandon Two and Three: Chore Committee standard: 25% of TCA; Deduct higher of required or actual NWC; Method Two minimum Current Ratio 1.33; Method Three: 100% core assets, never used" · "Drawing Power Monthly: Paid stock = total stock minus creditors; Strip out debtors overdue beyond 90 days; Apply stock and debtor margins to net; Draw lower of DP or limit (trap)" · "Cash Budget Method: For seasonal sugar, tea, construction, software; Monthly projected cash receipts minus payments; Limit set from cumulative peak deficit; Surplus months pay the bank account down"
 
-N117 · Here is your homework puzzle before we meet again: what if the borrower is an information technology or software firm with zero raw material and zero factory stock? Which figures does the bank then look at? We will answer that right at the start of our next class.
+N117 · One twist before you go. What if the borrower is a software firm with zero raw material and zero factory stock? Which figures does the bank look at then?
 
 > 1 C: "Homework for C12: How do banks finance an IT/software firm with zero raw material and zero factory stock?" · H: 2 s
 
-N118 · Think about that software firm, and I will meet you back at Bhima Bank Kolhapur when a software founder walks in with laptops instead of a godown.
+N118 · Such a founder is on the way to Bhima Bank in Kolhapur right now, with laptops instead of a godown.
 
 > 1 S: Kolhapur desk closing card — "C11 Complete · Next: C12 (IT/Software WC, Loan System & Delivery)"

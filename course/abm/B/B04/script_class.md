@@ -128,7 +128,7 @@ N031 · Cognitive dissonance, reduced by rationalising or changing his belief in
 N032 · We just saw what sits inside an attitude and why clashing beliefs feel uneasy. But Salim is still puzzled. Karthik has seen the numbers, and he holds on to his dislike of the new portal all the same.
 > 1 S: Salim looking at Karthik's closed laptop; bridge "What's inside → Why it stays"
 
-N034 · Good numbers just bounced off him, like a ball off a wall. That does not happen without a reason.
+N034 · Good numbers just bounced off him, like a ball off a wall. Why would that happen?
 > 1 S: data sheet bouncing off a wall in front of Karthik
 
 N035 · In nineteen sixty, psychologist Daniel Katz explained that people keep an attitude because it does a job for them. He grouped those jobs into four functions of attitude, and this has come up in past exams repeatedly, including case questions on senior staff and workplace tradition.
@@ -229,7 +229,7 @@ N067 · What about the Unknown pane? Feedback alone cannot unlock what nobody kn
 N068 · One quick trap to clear before we test this. Do not confuse the Johari Window with three-sixty-degree feedback. Johari Window is a personal self-awareness and communication model by Luft and Ingham; three-sixty-degree feedback is a formal performance appraisal method where bosses, peers, and subordinates rate you.
 > 1 C: trap card "Johari Window = self-awareness model (Luft & Ingham) ≠ 360-degree appraisal"
 
-N068a · Also keep one past paper case in mind where the Johari Window fails in a team spread across five countries. Why? In some cultures people do not speak about themselves in front of others, and nobody tells the boss his fault. So people do not open up, the feedback does not come, and the open pane stays small.
+N068a · The Johari Window has a limit too. Think of a team spread across five countries. In some cultures people do not speak about themselves in front of others, and nobody tells the boss his fault. So people do not open up, the feedback does not come, and the open pane stays small.
 > 1 C: "Global team: culture can inhibit open communication → less sharing, less feedback → Open pane stays small"
 
 N069 · Let us run three sharp checks on the window. First: a branch manager has a habit of tapping his pen impatiently while customers speak. Every clerk notices it, but the manager has no idea. Which pane is that, and what shrinks it?
@@ -350,7 +350,7 @@ N106 · Two, Self-regulation: controlling or redirecting disruptive impulses, th
 N107 · Three, Motivation: an inner drive to work for reasons beyond money or status, with energy and persistence even after setbacks.
 > 1 G: bar 3 glows · N: "3. Motivation (inner drive & persistence)" [F9]
 
-N108 · Now the two with others. Four, Empathy: understanding the emotional makeup of other people and treating them according to their emotional reactions. Karthik finally sensing why Ananya stayed silent is empathy.
+N108 · Now the two with others. Four, Empathy: sensing what another person feels, and treating them with that in mind. Karthik finally sensing why Ananya stayed silent is empathy.
 > 1 G: bar 4 glows · N: "4. Empathy (sense & understand others' feelings)" [F9]
 
 N109 · Five is Social skill: proficiency in managing relationships, building networks, and finding common ground to move a team forward. All five stand on the card — three inside you and two with others: Self-awareness, Self-regulation, and Motivation inside; Empathy and Social skill with others.
@@ -475,15 +475,15 @@ N150 · T for Threat. It comes from outside you, so it cannot be a weakness, and
 
 ## Close
 
-N151 · Let us pull the whole branch day together from Narmada Bank. Five big blocks built today's class. Name all five to yourself before I run through them.
+N151 · Let us pull the whole Mysuru day together. Five models helped us read Karthik and Ananya. How many can you name before I do?
 > 1 S: blank Mind Map with Narmada Bank at centre and 5 empty branches · H: 15 s
 
 N152 · First is the ABC attitude parts and cognitive dissonance. Second is Katz's four attitude functions. Third is the four-pane Johari Window. Fourth is Berne's Transactional Analysis and four life positions. Fifth is Goleman's five Emotional Intelligence parts, Schutz's FIRO-B, and personal self-awareness tools.
 > 1 M: reveal all 5 nodes "ABC & Dissonance" · "Katz's 4 Functions" · "Johari Window" · "TA & Life Positions" · "EI, FIRO-B & Tools"
 > 1 M: centre "Attitude and Self-Awareness" · "Attitude and Persuasion: Rosenberg Hovland 1960 ABC attitude model; Affective, Behavioural, Cognitive not Intellectual (trap); Central persuasion logic, Peripheral persuasion charm; Festinger 1957 Cognitive Dissonance three fixes" · "Katz 1960 Functions: Adjustment utilitarian, seeks rewards avoids pain; Ego-defensive protects self-esteem, hardest to change; Value-expressive shows core values and identity; Knowledge organises information to make sense" · "Johari Window: Luft and Ingham 1955 four panes; Open Arena and Unknown Dark panes; Blind Spot shrunk by Feedback (trap); Hidden Facade shrunk by Self-disclosure" · "Transactional Analysis: Eric Berne 1961 Parent, Adult, Child; Parent Critical or Nurturing, Adult rational; Child Free, Adapted, or Little Professor; Complementary, Crossed, and Ulterior transactions" · "Harris 1969 Life Positions: Four OK positions shape workplace stance; I am OK, You are OK healthy; One-up, one-down, and hopeless other three" · "Emotional Intelligence: Goleman 1995 and 1998 five parts; Three inside Self-awareness, Self-regulation, Motivation; Two with others Empathy, Social skill" · "FIRO-B and Self-Awareness: Schutz 1958 Inclusion, Control, Affection; Each need has Expressed and Wanted; Four levels individual, pair, group, organisation; Personal SWOT, Patent vs Inner Self"
 
-N153 · Four short lines to carry out of this room: Feel, Act, Think for ABC. Others tell you your Blind spot; you open your own Hidden door. Parent judges, Child reacts, Adult checks the facts. And for Goleman's five, three inside you, two with others.
-> 1 C: 4-hook summary card
+N153 · So, for revision. Feel, Act, Think is ABC. Others tell you your Blind spot; you open your own Hidden door. Parent judges, Child reacts, Adult checks the facts. And of Goleman's five, three are inside you and two are with others.
+> 1 C: the class in one card, big words only
 
 N154 · Before your next working day, draw the four-pane Johari Window on a slip of paper, write one habit you want feedback on, and one thing you can share openly with your desk tomorrow.
 > 1 C: homework card "Draw 4-pane Johari Window · mark 1 Feedback goal + 1 Disclosure goal" · C: "You can now (B2.3 & B2.5): Diagnose attitudes & Katz functions · Map Johari panes · Spot TA states & EI parts"

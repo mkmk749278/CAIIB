@@ -32,7 +32,7 @@
 
 ## Warm-up
 
-N001 · Welcome back. Keep your calculator handy, and step with me out of a quiet public sector branch into a glass-walled boardroom in Mumbai.
+N001 · Keep your calculator handy. We leave the quiet public sector branch, and walk into a glass-walled boardroom in Mumbai.
 
 > 1 S: title card "The Bonus That Broke a Bank" · subtitle "CAIIB Advanced Bank Management · Module B · May / June 2027"
 
@@ -356,9 +356,9 @@ N076 · Walk back through Triveni's boardroom from memory — from who the rules
 
 > 1 S: blank 7-branch Mind Map "Triveni Commercial Bank · RBI Pay & Leave Rules" · H: 12 s
 
-N077 · Carry our four lines with you: Fifty of total to start, Three hundred of fixed to stop. Two hundred is the bridge: half in shares below, two-thirds in shares above. Malus locks what is waiting, Clawback pulls back what was paid. Ten straight days, zero warning, email only.
+N077 · Now the numbers once more. Variable pay is at least fifty per cent of the total, and at most three hundred per cent of fixed pay. Two hundred is the bridge: half in shares up to there, two-thirds above it. Malus locks what is waiting, and clawback pulls back what was paid. And the surprise leave: ten straight days, no warning, email only.
 
-> 1 C: 4-hook summary card
+> 1 C: the class in one card, big words only
 
 > 1 M: centre "RBI Executive Pay Rules" · "Scope and Approval: Private and foreign bank WTDs, MD, CEO; Material Risk Takers: risk impact, top 0.3%; Prior RBI approval Section 35B Pravaah portal" · "Variable Pay Limits: Variable pay minimum 50% of total pay; Maximum variable pay 300% of fixed pay; 50% total floor, 300% fixed cap (trap); Poor performance cuts variable pay to zero" · "Share-Linked and Bans: Up to 200% fixed: minimum 50% non-cash; Above 200% fixed: minimum 67% share-linked; No guaranteed bonus except first-year share joining; Hedging or insuring executive pay strictly banned" · "Deferral and Vesting: Defer minimum 60% variable pay 3+ years; Defer minimum 50% cash bonus 3+ years; Cash under 25 lakh deferral not mandatory; Vesting after 1 year, max pro-rata yearly" · "Malus Clawback Controls: Malus freezes unvested pay, NPA divergence triggers; Clawback recovers already paid bonus for fraud; Control staff fixed-heavy, no 50% floor (trap)" · "Mandatory Surprise Leave: 2025 Miscellaneous Directions for sensitive staff positions; Minimum 10 unbroken working days, zero warning; Zero system or VPN access, email only"
 

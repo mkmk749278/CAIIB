@@ -84,7 +84,7 @@ N018 · Bill Purchase — a demand or sight bill is always purchased, whereas a 
 
 > 1 C: "N: 'Answer: Bill Purchase (Demand = Purchase | Usance = Discount)'"
 
-N018a · One more thing about usance bills: papers often give you a date and ask you to count the maturity day, leaving out the first day. A bill of one hundred and twenty days, from the tenth of January twenty twenty-seven. Which day?
+N018a · On a usance bill you must also be able to count the maturity day. You leave out the first day. A bill of one hundred and twenty days, from the tenth of January twenty twenty-seven. Which day?
 
 > 1 B: "120 days from 10 January 2027 = ?" · H: 26 s
 
@@ -316,13 +316,13 @@ N068 · Third, if a financier buys credit insurance on TReDS, the insurance prem
 
 > 1 C: "N: '2026 Rule 3 (Para 21): Insurance premium NEVER on seller; NOT a Credit Risk Mitigant (CRM)'"
 
-N069 · And to put Factoring and Forfaiting side by side from past papers so you never mix them up: Factoring finances short-term domestic or export trade receivables, on TReDS always without recourse, whereas Forfaiting finances medium-to-long-term export receivables for capital goods, always without recourse to the exporter.
+N069 · And one line joins the two rules. A factor may work with recourse outside. On TReDS, never.
 
 > 1 C: "N: 'Factoring (short-term receivables) vs. Forfaiting (medium/long-term export receivables, without recourse)'"
 
 ## Case Study — Pennaiyar Commercial Bank, Hosur
 
-N072 · Now we leave Kolhapur for Pennaiyar Commercial Bank in Hosur, where Chief Manager Gajendran and Credit Officer Kalaivani are reviewing the trade-receivables desk of Sivakumar, proprietor of Hosur Precision Gears, an MSME unit.
+N072 · Now we go to Pennaiyar Commercial Bank in Hosur, where Chief Manager Gajendran and Credit Officer Kalaivani are reviewing the trade-receivables desk of Sivakumar, proprietor of Hosur Precision Gears, an MSME unit.
 
 > 1 C: "N: 'Case Study · Pennaiyar Commercial Bank, Hosur · Hosur Precision Gears (MSME)'"
 
@@ -416,7 +416,7 @@ N094 · Discounting a bill just because the drawer is a known customer without v
 
 ## Quick-Fire Past-Exam Round
 
-N095 · The Hosur file is closed. Five short ones to finish, and all of them have come up in past exams.
+N095 · The Hosur file is closed. Five short ones to finish.
 
 > 1 C: "N: 'Quick-Fire Round · 5 fresh past-exam angles'"
 
@@ -480,6 +480,6 @@ N109 · And here is your question before we meet again: what if a buyer does not
 
 > 1 C: "N: 'Next class question: How do Bank Guarantees & Letters of Credit work?'" · H: 2 s
 
-N110 · Pack away Tejal's seventy-three-day tractor invoice, keep that three-hundred-sixty-five-day calculator chain handy, and next time we step onto the non-fund side of the credit counter.
+N110 · Tejal's seventy-three-day tractor invoice can go into the drawer. Next time we step onto the non-fund side of the credit counter.
 
 > 1 C: "N: 'See you in the next class'"

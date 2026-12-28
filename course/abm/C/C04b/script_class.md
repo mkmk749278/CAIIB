@@ -35,7 +35,7 @@ N006 · No, it is not a clean report at all: those two words, except for, turn i
 
 > 6 C: "Except for = Qualified Opinion (NOT a clean report)"
 
-N007 · Pull up a chair at the Kolhapur credit table, and let us open an audited annual report from its back page first.
+N007 · Let us open the audited annual report from its back page first.
 
 > 7 S: Vaishali and Omkar seated at the Kolhapur credit desk
 
@@ -187,7 +187,7 @@ N043 · Right next to that, the auditor must also report whether funds raised on
 
 > 43 N: "Short-term funds (CC) used for long-term assets = Liquidity mismatch"
 
-N044 · Field Officer Faizan nods from the doorway: whenever a borrower uses Cash Credit money to buy a factory shed, their daily working cash dries up within months.
+N044 · Field Officer Faizan has seen it on his visits: whenever a borrower uses Cash Credit money to buy a factory shed, their daily working cash dries up within months.
 
 > 44 S: Faizan nodding at the doorway · N: "Short-term money in long-term shed → working cash dries up"
 
@@ -199,7 +199,7 @@ N046 · First, undisputed statutory arrears beyond six months signal acute cash-
 
 > 46 G: Answer — "1. Cash-flow stress (statutory arrears > 6 months) · 2. Short-term funds diverted to long-term asset"
 
-N046a · Now what about a borrower who is not a company, such as a trader or partnership firm, must their accounts be audited too? RBI wants the bank to insist on it when the loan is large. The cut-off is in each bank's own policy. In past papers it is working capital of twenty-five lakh rupees and above.
+N046a · And a borrower who is not a company, such as a trader or a partnership firm? RBI wants the bank to insist on audited accounts when the loan is large. The cut-off is in each bank's own policy. In the exam it is usually working capital of twenty-five lakh rupees and above.
 
 > 1 C: "Borrower not a company: audited accounts for working capital of ₹25 lakh and above (bank policy, asked)"
 
@@ -221,7 +221,7 @@ N050 · Past exams ask for eight of these standards by number. Three of them are
 
 > 50 M: "8 Exam-Key Standards — 3 Live Scenes (AS 2, AS 9, AS 29) + 5 Quick Cards (AS 1, 3, 5, 10, 18)"
 
-N051 · First, Accounting Standard two, Valuation of Inventories. This is what the auditor's words were about.
+N051 · First, Accounting Standard two, Valuation of Inventories. You know the rule from last time, the lower of cost and what the stock will really bring. This is what the auditor's words were about.
 
 > 51 B: Scene 1 — "AS 2: Valuation of Inventories"
 
@@ -297,7 +297,7 @@ N069 · Did last year's missed expense slip quietly into this year's profit? Acc
 
 > 69 C: "AS 5 — Net Profit/Loss, Prior Period Items & Policy Changes"
 
-N069a · Side note on three extra numbers that show up in matching questions: Accounting Standard sixteen is Borrowing Costs, the interest on money borrowed for building something. Nineteen is Leases. And twenty is Earnings Per Share, the profit for each share.
+N069a · Three more numbers come in matching questions. Sixteen is Borrowing Costs, the interest on money borrowed for building something. Nineteen is Leases. And twenty is Earnings Per Share, the profit for each share.
 
 > 1 C: "AS 16 Borrowing Costs · AS 19 Leases · AS 20 Earnings Per Share"
 
@@ -447,7 +447,7 @@ N104 · Not less than eight financial years under Section one hundred twenty-eig
 
 ## Case Study: Noyyal Commercial Bank, Erode
 
-N105 · Now let us leave Kolhapur and step into a fresh credit desk at Noyyal Commercial Bank's Erode branch, where Senior Credit Manager Subramanian, Credit Officer Gayathri, and Field Officer Selvam are reviewing two borrower files before sanction.
+N105 · Now a fresh credit desk. We are at Noyyal Commercial Bank's Erode branch, where Senior Credit Manager Subramanian, Credit Officer Gayathri, and Field Officer Selvam are reviewing two borrower files before sanction.
 
 > 105 S: Tamiraparani Bank, Erode branch — Subramanian, Gayathri, Selvam at credit desk
 
@@ -605,7 +605,7 @@ N142 · The next time an audited report lands on your desk at the branch, turn s
 
 > 1 M: centre "Audit Reports and Standards" · "Four Auditor Opinions: Read back to front opinion first; Unmodified clean Qualified isolated caution (trap); Adverse material pervasive proven wrong; Disclaimer blocked from sufficient evidence" · "Three CARO 2020 Remarks: Working capital above five crore stock match; Undisputed statutory dues unpaid six months; Term loan or short-term fund diversion; Non-company audit twenty-five lakh working capital" · "Core Accounting Standards: Section 133 ICAI NFRA Central Government; AS 2 lower of cost or NRV; AS 9 postpone revenue if collection uncertain; AS 29 probable provision possible contingent note" · "More Accounting Standards: AS 1 policies AS 3 dividend financing; AS 5 prior period AS 10 PPE; AS 6 depreciation merged into AS 10; AS 18 related party 16 19 20" · "Ind AS Applicability: Listed companies except SME exchange; Unlisted companies NBFCs net worth 250 crore; Non-corporates and small companies stay AS; RBI deferred Ind AS for banks" · "Books and Tax Audit: Section 128 preserve books eight years; Section 63 Form 26 replaces 44AB 3CA-3CD; One crore ten if cash 5% (trap); Both cash sides 5% professionals fifty lakh" · "Financial Statement Formats: Companies follow Schedule Three Companies Act; Banks follow BR Act Section 29; Bank format under BR Third Schedule"
 
-N143 · Now carry one question with you into our next class: once you have the audited Balance Sheet and Profit and Loss Account in front of you, how does a credit officer read every line of both statements differently from an accountant?
+N143 · The audited Balance Sheet and Profit and Loss Account are now in front of us. How does a credit officer read every line of them differently from an accountant? Vaishali is already looking for her red pencil.
 
 > 143 C: "Next Class Homework: How does a credit officer read every line of the Balance Sheet and P&L differently from an accountant?"
 

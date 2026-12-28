@@ -11,15 +11,15 @@
 
 ## Warm-up
 
-N001 · Good to have you with us again. We are at Bhima Bank's Kolhapur branch, and a renewal file is waiting for Omkar.
+N001 · We are back at Bhima Bank's Kolhapur branch, and a renewal file is waiting for Omkar.
 
 > 1 C: "TITLE CARD: ABM C04 · Reading the Borrower's Accounts — Part 1 · Bhima Bank, Kolhapur"
 
-N002 · Before we open today's file, let us answer the question we left on your desk last time.
+N002 · Last time we asked how a banker reads the borrower's own accounts, to see whether he can really repay. He does it in two steps.
 
 > 1 C: "RECAP CARD: Last class homework — 'Once a loan passes these gates, how does a banker read the borrower's own accounts to see whether he can repay?'"
 
-N003 · Before a banker trusts any profit figure, what must he check first? Whether the borrower has brought the full set of accounts.
+N003 · First, before he trusts any profit figure, he checks whether the borrower has brought the full set of accounts.
 
 > 1 C: "STEP 1: Check for a complete, legally valid set of accounts."
 
@@ -157,7 +157,7 @@ N035 · After Tejal leaves, Omkar asks Vaishali who else reads a company's accou
 
 > 1 C: "TRANSITION: Users / Stakeholders of Financial Statements"
 
-N036 · Users of financial statements fall neatly into two groups: internal users inside the organisation and external users outside it.
+N036 · And who reads these statements? Two groups: internal users inside the organisation, and external users outside it.
 
 > 1 C: "TWO GROUPS: Internal Users vs. External Users"
 
@@ -349,7 +349,7 @@ N078 · A fifty-rupee stapler lasts three years, but nobody spreads its cost ove
 
 > 1 C: "EXAMPLE: ₹50 stapler expensed immediately instead of depreciated over 3 years."
 
-N079 · Now join the two lists. Accounting Standard One, on accounting policies, picks a few of these rules and gives them a special place. Exams love this one.
+N079 · Now join the two lists. Accounting Standard One, on accounting policies, takes three of these rules and calls them fundamental assumptions. The exam loves this one.
 
 > 1 C: "STANDARD CARD: AS 1 — Disclosure of Accounting Policies"
 
@@ -531,7 +531,7 @@ N122 · Because the eligible stock securing the cash credit facility is now smal
 
 ## Part 8 — Quick-Fire Past-Exam Check
 
-N123 · The case is over. Four short ones now, the way past papers ask them.
+N123 · The case is over. Now four short ones.
 
 > 1 C: "SECTION CARD: Quick-Fire Past-Exam Check (4 Questions)"
 

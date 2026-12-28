@@ -14,7 +14,7 @@ N001 · At ten in the morning inside Bhima Bank's Kolhapur branch, field officer
 
 > 0 C: edition card "CAIIB ABM · Software Finance, Loan System & Commercial Paper · May / June 2027" · 1 S: Bhima Bank Kolhapur desk; Faizan placing blank stock sheet before Omkar, Vaishali watching
 
-N002 · Omkar looks at the empty sheet and asks Branch Manager Vaishali how a bank can possibly give working capital when there is nothing to count in a godown. Step right into Kolhapur beside them, and welcome to our class on software finance, the Reserve Bank of India's Loan System, and other working capital rules.
+N002 · Omkar looks at the empty sheet and asks Branch Manager Vaishali how a bank can possibly give working capital when there is nothing to count in a godown.
 
 > 1 N: title bar "Software Finance, Loan System & Commercial Paper" · goal line "Assess asset-light IT firms, split large limits under RBI's Loan System, and check Commercial Paper rules"
 
@@ -22,7 +22,7 @@ N003 · That blank sheet answers last time's question on how banks finance a sof
 
 > 1 C: C11 homework answer "Zero stock ≠ zero WC · Assess via Cash Budget or Projected Turnover"
 
-N004 · By the end of this class, you will be able to appraise an asset-light software firm, compute the mandatory loan share for a large corporate borrower, and check the core rules on undrawn cash credit and Commercial Paper.
+N004 · Three things today. How to appraise a software firm that owns almost nothing you can touch. How much of a large company's limit must be a loan. And the core rules on undrawn cash credit and Commercial Paper.
 
 > 1 N: "3 outcomes: Software WC · RBI 60% Loan System · CCF & Commercial Paper"
 
@@ -168,7 +168,7 @@ N038 · Verify it the second way: forty per cent of one hundred eighty crore rup
 
 ## Packing Credit
 
-N038a · Our split is done. But we took export credit out first, and we never said what it is. Before the ship leaves, banks call it packing credit. The exporter has an order or a letter of credit from abroad, and he needs money now to make the goods. When the buyer's money comes in, it closes this loan first.
+N038a · Our split is done. But we took export credit out first, and we never looked at it. Before the ship leaves, banks call it packing credit. The exporter has an order or a letter of credit from abroad, and he needs money now to make the goods. When the buyer's money comes in, it closes this loan first.
 
 > 1 C: "Pre-shipment (packing) credit: against an export order or LC, before shipment · repaid from the export money"
 
@@ -256,7 +256,7 @@ N051a · Keep three last limits on Commercial Paper ready for the exam. First, a
 
 > 1 C: "Individuals and HUFs: up to 25 % of an issue · settlement within T + 4 · buyback only after 7 days"
 
-N051b · And if the company fails to repay? Then the door is shut. It cannot issue any new paper until it has paid everything back, or until six months have passed. Listen well, the rule says whichever is earlier, not whichever is later.
+N051b · And if the company fails to repay? Then the door is shut. It cannot issue any new paper until it has paid everything back, or until six months have passed, whichever is earlier. Earlier, not later.
 
 
 > 1 C: "After a default: no new CP till full repayment or 6 months, whichever is earlier"
@@ -275,7 +275,7 @@ N054 · It breaks the minimum tenor rule and the minimum credit rating rule. Com
 
 ## Five-Mark Practice Case
 
-N055 · Now let us leave Bhima Bank in Kolhapur and step into a fresh branch for a five-mark exam case. You are sitting beside credit officer Aarti and branch manager Milind at Indrayani Commercial Bank's Solapur branch.
+N055 · Now a case for five marks. Credit officer Aarti and branch manager Milind are at Indrayani Commercial Bank's Solapur branch.
 
 > 1 S: Indrayani Commercial Bank, Solapur branch; Aarti and Milind reviewing Vidyut Cables Limited file
 
@@ -397,10 +397,10 @@ N083 · Next time you review any corporate working capital sanction note at your
 
 > 1 C: desk habit "Check total banking-system WC ≥ ₹150 cr · carve out export & inland bills first"
 
-N084 · And here is one question to carry into our next class: instead of lending against open book debts inside a Cash Credit account, how do banks finance trade through bills and the Reserve Bank's Trade Receivables Discounting System, TReDS for short?
+N084 · All this was lending against open book debts, inside a Cash Credit account. But a sale can also be on a bill. How do banks finance that, and what is the Reserve Bank's TReDS, the Trade Receivables Discounting System?
 
 > 1 S: preview card "Next class: Bills, Discounting Rules & TReDS"
 
-N085 · We leave Kolhapur's corporate folder stamped and filed, and next time we open the trade bills register together.
+N085 · The big company's folder is stamped and filed. Next time we open the trade bills register.
 
 > 1 S: closing card with Split Bar + CP 3-Rule Strip

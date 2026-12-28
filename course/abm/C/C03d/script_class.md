@@ -72,7 +72,7 @@ N015 · So, a company has machines for twenty crore. It sells for one hundred th
 
 > 1 C: "Machinery ₹20 crore · sales ₹130 crore, exports ₹40 crore → ?" · H: 10 s
 
-N016 · One hundred thirty minus forty is ninety. Below one hundred, so it is small. If you forgot the exports, you said medium.
+N016 · One hundred thirty minus forty is ninety crore. That is below one hundred, so it is a small enterprise. If you forgot to take out the exports, you said medium.
 
 > 1 B: "130 − 40 = 90 → small"
 
@@ -172,7 +172,7 @@ N032 · And she should not have to run to two counters, one for the machine and 
 
 > 1 C: "Composite loan (term loan + working capital): up to ₹1 crore"
 
-N032a · Some notes say one crore for MSMEs and twenty-five crore for companies. The one-crore composite loan ceiling is the actual RBI rule. In RBI's MSME rules there is no composite loan of twenty five crore, because twenty five crore is actually the limit for the stressed MSME revival framework we are about to meet.
+N032a · Some notes say one crore for MSMEs and twenty-five crore for companies. Only the first is RBI's rule: a composite loan up to one crore. Twenty-five crore belongs to something else, the framework for reviving a stressed MSME, and we are just coming to it.
 
 > 1 C: "Composite loan: ₹1 crore (MSME, RBI) · ₹25 crore = the revival framework, not a composite loan"
 
@@ -218,7 +218,7 @@ N040 · Eighteen point seven five divided by twelve is one point five six two fi
 
 > 1 B: "10,00,000 × 1.015625 × 1.015625 = ₹10,31,494"
 
-N041 · So the shop has to pay thirty-one thousand four hundred ninety-four rupees more. Shobha looks at the number two times.
+N041 · So the shop has to pay thirty-one thousand four hundred ninety-four rupees more, only as interest. Shobha looks at the number two times.
 
 > 1 G: "Interest ₹31,494"
 
@@ -286,7 +286,7 @@ N056 · Now make one page with Shobha in the middle. Above her the two rulers. O
 
 > 1 M: centre "MSME" · top "Micro 2.5 / 10 · Small 25 / 100 · Medium 125 / 500" · left "No collateral ₹20 lakh · 14 days up to ₹25 lakh · composite ₹1 crore" · right "Pay in 45 days, 15 without paper · 3 × Bank Rate, monthly · Council" · bottom "Udyam = proof · PMEGP = KVIC · CGTMSE = guarantee, ₹10 crore"
 
-N057 · And from memory, the medium enterprise. How many crore of machines, and how many of sales? And from which amount may the bank ask a small unit for collateral?
+N057 · And from memory, the medium enterprise. What are its limits for investment and for turnover? And above which loan amount may the bank ask a small unit for collateral?
 
 > 1 C: "Medium: ? / ? · Collateral possible above ?" · H: 8 s
 

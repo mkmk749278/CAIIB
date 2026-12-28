@@ -14,7 +14,7 @@ N001 · Take a quiet moment, picture the single password you typed before openin
 
 > 1 N: "Title card — B15: The staff records behind one login | Narmada Bank, Kochi Zonal Office"
 
-N002 · In our last class, we sat through tough grievance talks and pay settlements across a branch network. Once an appraisal closes, a transfer order is signed, or a leave request is approved, one practical question hits every bank with thousands of employees.
+N002 · In our last class we settled quarrels and closed a hard negotiation. But once an appraisal closes, a transfer order is signed, or a leave request is approved, one practical question hits every bank with thousands of employees.
 
 > 1 N: "Bridge card from B14 — Appraisals, Transfers, Leave, Settlements → 'Where do all these records live?'"
 
@@ -34,7 +34,7 @@ N006 · Before we touch a single textbook definition, pause and think about your
 
 > 1 N: "Question prompt — One login, five terms: Data, Information, HRIS, HRMS, e-HRM"
 
-N007 · By the end of this class, you will separate all five cleanly, spot the biggest exam trap in e-HRM, and know who may see a staff file.
+N007 · Today we keep all five apart, catch the biggest exam trap in e-HRM, and see who may open a staff file.
 
 > 1 N: "Lesson roadmap — 1. Data vs Information & IT limits | 2. HRIS, HRMS & Cloud HRM | 3. Three levels of e-HRM | 4. Privacy & DPDP law"
 
@@ -102,7 +102,7 @@ N022 · HRIS stands for Human Resource Information System. HRMS stands for Human
 
 > 1 N: "Full forms — HRIS = Human Resource Information System | HRMS = Human Resource Management System"
 
-N022a · And do not mix them with HRD, Human Resource Development. HRD is not software. It is the work of growing people, as we learned in our first class. The software only helps with it, for example with training records and appraisals.
+N022a · And HRD, Human Resource Development? That is not software. It is the work of growing people, as we learned in our first class. The software only helps with it, for example with training records and appraisals.
 
 > 1 C: "HRIS (data, payroll) is inside HRMS (whole suite) · HRD = developing people, not a software"
 
@@ -172,7 +172,7 @@ N038 · Screen One — payslips, leave applications, and personal address update
 
 > 1 N: "Base tier highlighted — Operational e-HRM: Payroll, leave, personal data updates → Efficiency & cost savings"
 
-N038a · A past question calls this first level Transactional e-HRM. It is the same thing. Payslips and leave are daily transactions.
+N038a · You may also see this first level called Transactional e-HRM. It is the same thing. Payslips and leave are daily transactions.
 
 
 > 1 N: "Operational = Transactional e-HRM in some papers"

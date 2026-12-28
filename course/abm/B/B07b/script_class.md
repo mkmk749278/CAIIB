@@ -38,7 +38,7 @@ N002 · Today we walk inside with her. We will put every date of her complaint o
 
 ## Chapter 1 · The Calendar, Conciliation, Inquiry, Report, Action, and Appeal
 
-N003 · Past exams have asked about these deadlines too. So let us start with the fifth of March, two thousand twenty-six.
+N003 · The exam likes these deadlines, so let us work on a real calendar. We start with the fifth of March, two thousand twenty-six.
 > 1 S: POSH Calendar Timeline Strip appears · 5 Mar 2026 pinned on left
 
 N004 · That fifth of March was Prakash's latest unwelcome remark. How long does Kavya have to put her complaint in writing? Think before I answer.
@@ -196,7 +196,7 @@ N047 · What if an employer ignores all this, or never forms an Internal Committ
 N048 · And if the employer breaks the law a second time, the same section doubles the punishment, and the business can even lose its licence.
 > 1 N: "s. 26(2): Repeat = 2× punishment + licence/registration cancellation · s. 27: non-cognizable" [F10]
 
-N047a · Past papers sometimes ask only for a section number. You have met most of them on the way. Section fifteen is how the compensation is decided, from her trauma to his income. Section nineteen is the list of the employer's duties that we just went through. One small stray section past papers also pick up is section eight: the Government gives grants, and from them the members of the district's Local Committee get their fees.
+N047a · Three section numbers are worth keeping. Section fifteen is how the compensation is decided, from her trauma to his income. Section nineteen is the list of the employer's duties that we just went through. And section eight: the Government gives grants, and from them the members of the district's Local Committee get their fees.
 
 > 1 C: "POSH Act: s. 15 compensation · s. 19 employer's duties · s. 8 grants for the Local Committee"
 

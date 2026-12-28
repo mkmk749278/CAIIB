@@ -34,7 +34,7 @@
 
 ## Warm-up
 
-N001 · Welcome in, and settle in. Today we step past the appraisal form and ask what a rating sheet still hides from a manager.
+N001 · Today we step past the appraisal form and ask what a rating sheet still hides from a manager.
 
 > 1 S: title card "Finding What a Rating Cannot See" · subtitle "CAIIB Advanced Bank Management · Module B · May / June 2027"
 
@@ -128,9 +128,9 @@ N023 · Notice the exam trap here. If a question mentions Carl Rogers or asks wh
 
 > 1 B: "Trap watch: Rogers / no advice = Non-Directive · Eclectic / shared = Participative"
 
-N024 · Keep our first memory line close: Directive tells, Non-directive listens, Participative builds together.
+N024 · So you can tell the style by who does the talking. Directive tells, Non-directive listens, Participative builds together.
 
-> 1 C: Hook 1 · "Directive tells, Non-directive listens, Participative builds together"
+> 1 C: "Directive tells, Non-directive listens, Participative builds together"
 
 N025 · Quick check before we leave Vadodara. A branch manager notices a young teller making repeated cash-tally mistakes. The manager sits down privately, listens without interrupting, and reflects the teller's feelings back without giving any instruction, hoping the teller will see the root cause herself. Which counselling style is this, and who pioneered it?
 
@@ -194,9 +194,9 @@ N039 · Third, in nineteen ninety-three, Lyle Spencer and Signe Spencer publishe
 
 > 1 N: "1993 · Lyle & Signe Spencer · 'Competence at Work' (Iceberg Model)" [F5]
 
-N040 · Before we look at the iceberg, keep our second memory line close: Competence is the job's standard; Competency is the person's habit.
+N040 · Before we look at the iceberg, one letter makes the difference. Competence is the job's standard. Competency is the person's habit.
 
-> 1 C: Hook 2 · "Competence is the job's standard; Competency is the person's habit"
+> 1 C: "Competence is the job's standard; Competency is the person's habit"
 
 N041 · Now picture a giant iceberg floating in dark water. Only the tip sticks out above the surface; most of the mass lies hidden underneath.
 
@@ -234,9 +234,9 @@ N049 · When a bank maps all the competencies required for a role like Regional 
 
 > 1 N: "Competency Mapping: identifying key role competencies & assessing people against them"
 
-N050 · Keep our third memory line close: Above the waterline sit Skills and Knowledge; below it sit Self-Concept, Traits, and Motives.
+N050 · So where is the waterline? Above it sit Skills and Knowledge. Below it sit Self-Concept, Traits and Motives.
 
-> 1 C: Hook 3 · "Above the waterline: Skills and Knowledge; below it: Self-Concept, Traits, and Motives"
+> 1 C: "Above the waterline: Skills and Knowledge; below it: Self-Concept, Traits, and Motives"
 
 N051 · Meet Bhavesh for a moment. He is a credit analyst at the Rajkot branch. He knows every ratio in the credit manual, yet whenever a branch head challenges his note, he loses his temper and shuts down. On Spencer and Spencer's iceberg, what is strong in Bhavesh above the waterline, and what is failing him below it?
 
@@ -260,7 +260,7 @@ N055 · An Assessment Centre is NOT a physical building, a training college, or 
 
 > 1 N: "Assessment Centre = structured method (multiple exercises + multiple assessors + simulations)" [F6]
 
-N056 · Let us catch a second past-exam trap right alongside it. Now test your instinct on a classic exam trap: in Human Resources, does an Assessment Centre belong to campus recruitment of fresh graduates, employee benefits, or performance management and appraisal?
+N056 · There is one more trap about it. In Human Resources, does an Assessment Centre belong to campus recruitment of fresh graduates, employee benefits, or performance management and appraisal?
 
 > 1 N: "Exam trap: Assessment Centre belongs to which HRM area?" · H: 5 s
 
@@ -386,9 +386,9 @@ N086 · SMART stands for Specific and Measurable, Achievable and Relevant, and T
 
 > 1 N: "SMART = future goal-setting (Specific, Measurable, Achievable, Relevant, Time-bound) · STAR = past-behaviour interview (Situation, Task, Action, Result)"
 
-N087 · Keep our fourth and final memory line close: STAR looks back at what you did; SMART looks ahead at what you will hit.
+N087 · Two short forms, two directions. STAR looks back at what you did. SMART looks ahead at what you will hit.
 
-> 1 C: Hook 4 · "STAR looks back at what you did; SMART looks ahead at what you will hit"
+> 1 C: "STAR looks back at what you did; SMART looks ahead at what you will hit"
 
 N088 · Back to the interview room. A panel asks a candidate, "Tell me about a time you handled a serious branch audit lapse." The candidate describes the audit finding, states her role, and then jumps straight to saying the branch cleared the re-audit with zero penalties. Which letter of STAR is missing, and why does that break the Behavioural Event Interview?
 
@@ -508,7 +508,7 @@ N115 · SMART looks forward to future goals; STAR looks back at past behaviour.
 
 ## Close
 
-N116 · Before we wrap up, name the four tools of today's class to yourself.
+N116 · Four tools helped us see what the rating sheet had hidden. Which four?
 
 > 1 S: blank Mind Map with "Finding What a Rating Cannot See" at centre and 4 empty branches · H: 10 s
 
@@ -518,9 +518,9 @@ N117 · Employee counselling — directive, non-directive, and participative. Co
 
 > 1 M: centre "Counselling Competencies Assessment" · "Employee Counselling Styles: Directive tells, Non-directive listens, Carl Rogers; Participative eclectic blends both as equal partners; Four steps: rapport, explore, plan, follow up" · "Competence vs Competency: Competence: job standard, Competency: behaviour (trap); McClelland 1973: test competence rather than intelligence; Boyatzis 1982 Competent Manager, Spencers 1993 Iceberg" · "Competency Iceberg Model: Above waterline: visible Knowledge and Skills; Below waterline: Self-Concept, Traits, and core Motives; Deeper traits harder to see or train" · "Assessment Centres: Multi-exercise multi-assessor process, never a building (trap); Belongs to performance management, not campus hiring; In-Basket, Leaderless Group Discussion, Role Play; Business Game and Case Analysis with presentation" · "BEI and STAR: Probes real past incidents, never hypotheticals; STAR: Situation, Task, Action 60%, Result; STAR looks back, SMART sets future goals"
 
-N118 · Carry our four lines out of the room. Directive tells, Non-directive listens, Participative builds together. Competence is the job's standard; Competency is the person's habit. Above the waterline: Skills and Knowledge; below it: Self-Concept, Traits, and Motives. STAR looks back at what you did; SMART looks ahead at what you will hit.
+N118 · Two of these are easy to lose in the exam hall. Competence is the job's standard, and competency is the person's habit. And an Assessment Centre is a process, not a building.
 
-> 1 C: 4-hook summary card
+> 1 C: "Competence = the job's standard · Competency = the person's habit · Assessment Centre = a process, not a building"
 
 N119 · One small exercise before your next shift. Pick one tough moment you handled at your branch in the last six months and write it out in four clear STAR lines, making sure Action is the longest line on the page.
 

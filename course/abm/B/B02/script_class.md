@@ -68,7 +68,7 @@ N020 · Administrative Expert — management of firm infrastructure — sitting 
 > 1 G: bottom-left box lights up "Administrative Expert · Day-to-Day + Processes ✓" [F1]
 
 N023 · Four boxes, one short line to carry them: Strategy, Systems, People, Change. Ulrich's four chairs.
-> 1 C: memory hook 1 "Strategy, Systems, People, Change — Ulrich's four chairs"
+> 1 C: "Strategy, Systems, People, Change — Ulrich's four chairs"
 
 N023a · Beyond Ulrich's four chairs, exams also test a five-role list of HR work. Watch Joseph do all five in one week. He helps a branch that is short of people: the supportive role. He studies why officers leave, and builds a better transfer system: system development and research.
 > 1 C: "1 Supportive · 2 System development and research"
@@ -125,7 +125,7 @@ N034 · Line or staff? One short sentence keeps them apart.
 > 1 S: simple road graphic with HR laying the road and a branch manager driving
 
 N035 · HR builds the road; line managers drive the car.
-> 1 C: memory hook 2 "HR builds the road; line managers drive the car"
+> 1 C: "HR builds the road; line managers drive the car"
 
 N036 · Would Joseph make a good HRD manager himself? He asks Shanthi what it takes. She turns to the classic Indian answer, by Udai Pareek and T.V. Rao.
 > 1 S: Shanthi drawing 3 columns titled "Pareek & Rao · HRD Manager Attributes"
@@ -226,7 +226,7 @@ N062 · A strategy succeeds only when you combine both: vertical or external fit
 > 1 G: both beams glowing together "Success = Vertical Fit + Horizontal Fit" [F2]
 
 N063 · Two directions, then. Vertical aims up at business goals; horizontal links practices side by side.
-> 1 C: memory hook 3 "Vertical aims up at business goals; horizontal links practices side by side"
+> 1 C: "Vertical aims up at business goals; horizontal links practices side by side"
 
 N064 · Let us test that bridge on a live example. Suppose Narmada Bank decides to expand rural agri-finance, so HR shifts recruitment toward agriculture graduates. Which fit is that? And if HR also aligns its rural posting allowance, agri-training, and seasonal appraisal cycle so none of them clash, which fit is that?
 > 1 N: "Check: hiring agri-grads for agri strategy → ? · aligning allowance + training + appraisal → ?" · H: 7 s
@@ -332,7 +332,7 @@ N094 · Why? Because workers must trust the Welfare Officer as a neutral welfare
 > 1 N: "Welfare Officer = neutral welfare bridge, never a disciplinary prosecutor" [F7]
 
 N095 · So remember, two fifty, and only in a factory, a mine or a plantation.
-> 1 C: memory hook 4 "Two fifty, and only in a factory, a mine or a plantation"
+> 1 C: "Two fifty, and only in a factory, a mine or a plantation"
 
 N096 · Now turn to the second major code on Shanthi's desk: the Code on Social Security of two thousand and twenty, which also took effect on the twenty-first of November, two thousand and twenty-five. It merges nine existing social security laws into one framework.
 > 1 N: "Code on Social Security, 2020 (effective 21 Nov 2025): merges 9 social security Acts" [F8, F9]
@@ -469,7 +469,7 @@ N132 · All five parts stand on the summary card: HR roles including Ulrich's fo
 > 1 M: centre "HR Roles and Codes" · "Ulrich 1997 Four Roles: Strategic Partner and Administrative Expert; Employee Champion and Change Agent; Axes Future vs Day-to-day, Process vs People; Banking Core, People, Organisational, Transformation" · "HRD Roles and Attributes: Supportive, System, Managerial, Competence, Process roles; Pareek 1990 line managers, four growth ways; Pareek Rao Technical, Managerial, Personality attributes; Concern for excellence is Personality attribute" · "Strategic HRM: Ulrich Lake 1990 strategy, capabilities, practices; Becker Huselid Ulrich Technical vs HPWS; Vertical strategy fit, Horizontal bundling fit; SHRM nine competencies People, Character, Job" · "India HR Timeline: 1923 Workmen Compensation Act earliest; 1948 ESI and Factories Sec 49; 1959 Employment Exchanges, 1961 Apprentices Act; 1975 L&T SBI, 1985 NHRDN, 1990 AHRD" · "Four Labour Codes: 29 laws, 4 codes, 21 Nov 2025; Wages, IR, OSHWC, Social Security Codes; IR replaced 1926, 1946, 1947 Acts; EPF covers 20 staff, climate survey" · "OSHWC Code 2020: Replaces 13 laws, formal appointment letter; Inspector-cum-Facilitator replaces old inspector role; Welfare Officer 250 factory, mine, plantation (trap); Rule 57 of 8 May 2026" · "Social Security Code: Replaces 9 laws, Sec 139 Career Centres; Sec 2(26) excludes apprentices, FTE 1 year; Sec 53 gratuity wage x 15/26 (trap); Sec 113-114 gig 1-2% cap 5%"
 
 N133 · Four short lines to keep sharp before exam day. Strategy, Systems, People, Change: Ulrich's four chairs. HR builds the road; line managers drive the car. Vertical aims up at business goals; horizontal links practices side by side. And two fifty, only in a factory, a mine or a plantation.
-> 1 C: 4-hook summary card
+> 1 C: the class in one card, big words only
 
 N134 · Before your next study session, look at one recent policy or circular at your own branch and tag two things on a sticky note: which Ulrich role created it, and whether it shows vertical fit and horizontal fit with how your branch is actually appraised.
 > 1 C: homework card "Pick 1 branch circular · tag its Ulrich role + check Vertical & Horizontal fit" · C: "You can now (B1.3, B1.4 & B1.5): Map Ulrich & IIBF HR roles · Distinguish Vertical vs Horizontal fit · Apply 2025/2026 Labour Codes cleanly"

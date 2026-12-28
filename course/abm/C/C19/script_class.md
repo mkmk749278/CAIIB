@@ -72,7 +72,7 @@ N014 · Hypothecation. A truck can be moved, and it stays with the borrower. If 
 
 > 1 C: "G: 'Bank holds the pledge; borrower runs the hypothecation'"
 
-N014a · One quick exam detail on those two, because December twenty twenty-six asked them by their exact law. Pledge is in the Indian Contract Act, section one hundred seventy-two. Hypothecation is in the SARFAESI Act, section two.
+N014a · Each of the two has its home in a law. Pledge is in the Indian Contract Act, section one hundred seventy-two. Hypothecation is in the SARFAESI Act, section two.
 
 > 1 C: "Pledge: Contract Act, s. 172, lender holds · Hypothecation: SARFAESI Act, s. 2(1)(n), borrower holds"
 
@@ -144,7 +144,7 @@ N027 · Once LIC or the buyer gets notice of it, the money must come to the bank
 
 > 1 C: "N: 'Once notified, LIC or debtor pays directly to the bank'"
 
-N027a · Papers ask the steps for a life policy, so let us do Mr. Mohite's. He signs the assignment on the policy itself or on a separate paper, before a witness, and a notice goes to LIC. This is section thirty-eight of the Insurance Act.
+N027a · Now Mr. Mohite's life policy, step by step. He signs the assignment on the policy itself or on a separate paper, before a witness, and a notice goes to LIC. This is section thirty-eight of the Insurance Act.
 
 > 1 C: "LIC policy: endorsement or separate deed · at least one witness · notice to the insurer, who registers it · Insurance Act, 1938, s. 38"
 
@@ -234,7 +234,7 @@ N040 · The second office is for every borrower, a person or a company. It is th
 
 > 1 C: "C: 'CERSAI (SARFAESI Chapter IV & IVA): Covers mortgages, hypothecations & assignments for ALL borrowers'"
 
-N040a · One exam question asks only the law behind it: section twenty of the SARFAESI Act. The body that runs it is a company of the not-for-profit kind, a section eight company under the Companies Act.
+N040a · The registry was set up under section twenty of the SARFAESI Act. The body that runs it is a company of the not-for-profit kind, a section eight company under the Companies Act.
 
 > 1 C: "CERSAI: registry under SARFAESI Act, s. 20 · run by a Section 8 (not-for-profit) company"
 
@@ -246,7 +246,7 @@ N042 · If it is registered, the bank is paid before all other debts, even befor
 
 > 1 C: "C: 'SARFAESI s. 26E: Registered secured creditor gets PRIORITY over other debts & Govt taxes (subject to IBC)'"
 
-N043 · And when the loan is over, all this must be undone, and quickly. Once a personal loan backed by property, such as a home loan, is fully repaid, the bank must return the property papers and remove its charge within thirty days. For every day of delay, it pays the borrower five thousand rupees.
+N043 · And when the loan is over, all this must be undone, and quickly. You remember it from the loan papers. Thirty days to return the deeds of a repaid home loan, and to remove the charge. After that, five thousand rupees for every day of delay.
 
 > 1 C: "C: 'RBI Circular 12535 (Sept 2023): Return original deeds & clear registry within 30 days of closure · Penalty = ₹5,000/day'"
 

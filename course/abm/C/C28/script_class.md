@@ -201,9 +201,9 @@ N048 · But a part of that ten is not cash. That part must be subtracted from th
 
 > 1 C: "Non-cash part: deducted from CET1 · no dividend from it"
 
-N049 · The extra is ten, and the cash was nine. So one crore rupees is subtracted.
+N049 · How big is that part? RBI gives the sum itself: the extra, minus the cash received. The extra is ten, and the cash was nine. So one crore rupees is subtracted.
 
-> 1 C: "10 − 9 = ₹1 crore"
+> 1 C: "RBI: excess − cash received at the transfer · 10 − 9 = ₹1 crore"
 
 ## Asking for a better price
 
@@ -291,7 +291,7 @@ N069 · Question four: go back to the first offer, twelve in cash and sixteen in
 
 > 1 C: "Q4: ₹12 crore cash + ₹16 crore guaranteed SRs, NBV ₹20 crore · Profit? CET1 deduction?" · H: 30 s
 
-N070 · Twenty-eight minus twenty is eight crore, all to profit. And from CET One, nothing. The extra is eight, and the cash of twelve is more than that.
+N070 · Twenty-eight minus twenty is eight crore, all to profit. And from CET One? The extra is eight, and the cash received is twelve. Eight minus twelve leaves nothing to subtract.
 
 > 1 C: "28 − 20 = ₹8 crore · 8 − 12 → no deduction"
 

@@ -56,7 +56,7 @@ N009a · And an appeal is not free. The borrower must first deposit half of the 
 
 > 1 C: "Deposit before appeal: 50 % of the debt · can be reduced, not below 25 %" [RDB Act s. 21]
 
-N009b · The law also gives them a clock. The DRT should finish a case in one hundred eighty days, and the DRAT an appeal in six months. Real cases often take longer, but the paper asks what the law says.
+N009b · The law also gives them a clock. The DRT should finish a case in one hundred eighty days, and the DRAT an appeal in six months. Real cases often take longer, but in the exam you answer with the law.
 
 
 > 1 C: "DRT: 180 days · DRAT: 6 months" [RDB Act ss. 19(24), 20(6)]
@@ -75,7 +75,7 @@ N010 · For Sadanand, the amount is big enough for the DRT. And because his shop
 
 > 1 C: "Sadanand: DRT possible · SARFAESI possible (mortgaged shop)"
 
-N012 · We studied SARFAESI in the class on documents. You remember that it does not work for farm land, for debts up to one lakh rupees, or when less than twenty per cent of the dues is left.
+N012 · We studied SARFAESI when we took hold of the security. You remember that it does not work for farm land, for debts up to one lakh rupees, or when less than twenty per cent of the dues is left.
 
 > 1 C: "SARFAESI not for: farm land · debt up to ₹1 lakh · less than 20 % of dues left"
 
@@ -140,23 +140,7 @@ N021d · Nobody told him, and those days are gone. So we must use the ordinary w
 N021e · It has a price. If a loan is standard and you restructure it, on that day it becomes sub-standard. If it is already bad, as his is, it stays in the same class.
 > 1 C: "Restructured: standard → sub-standard at once · NPA → stays in its class"
 
-N021l · Talking early helps a retail customer too. A man loses his job and cannot pay his instalments. Should the officer wait for the default, send a recovery agent, or talk to him now?
-
-> 1 C: "Job lost · wait, recovery agent, or talk now?" · H: 5 s
-
-N021m · Talk now. Offer him some months without instalments, or smaller ones, before he defaults. It protects his credit score, and the bank's money too.
-
-> 1 C: "Act before the default: deferment or smaller instalments"
-
-N021r · Some retail borrowers also take an insurance cover for their loan. If they die, or lose the job, it pays the instalments. It is called loan payment protection. The bank may offer it, but never force it.
-
-> 1 C: "Loan payment protection insurance: pays instalments on death, disability or job loss · optional, never forced"
-
-N021s · It does not pay for everything. The policy names the covered events, and often has a waiting period at the start and a maximum payout limit. An illness that he hid is usually not covered.
-
-> 1 C: "Loan payment protection: death, disability, job loss · waiting period, limit, exclusions · voluntary, never forced with the loan"
-
-N021f · Now back to Sadanand's restructured loan: when does a restructured account become standard again? For a small firm like his, with loans below twenty-five crore rupees, after one year of clean payment counted from the first instalment — and he must never be late by more than thirty days.
+N021f · And when does a restructured account become standard again? For a small firm like Sadanand's, with loans below twenty-five crore rupees, after one year of clean payment counted from the first instalment. And he must never be late by more than thirty days.
 > 1 C: "MSME below ₹25 crore: 1 year of satisfactory performance from the first payment due · never more than 30 days late"
 
 N021g · A bigger borrower must also repay at least ten per cent of the loan, and one year must have passed.
@@ -174,6 +158,22 @@ N021k · Neither. Fraud and wilful default are shut out. There is one door: if t
 
 > 1 C: "Fraud, wilful default: no restructuring · exception: complete change of owners" [paras 84–85]
 
+N021l · Restructuring is for a loan that is already in trouble. With a retail customer you can talk earlier. A man loses his job and cannot pay his instalments. Should the officer wait for the default, send a recovery agent, or talk to him now?
+
+> 1 C: "Job lost · wait, recovery agent, or talk now?" · H: 5 s
+
+N021m · Talk now. Offer him some months without instalments, or smaller ones, before he defaults. It protects his credit score, and the bank's money too.
+
+> 1 C: "Act before the default: deferment or smaller instalments"
+
+N021r · Some retail borrowers also take an insurance cover for their loan. If they die, or lose the job, it pays the instalments. It is called loan payment protection. The bank may offer it, but never force it.
+
+> 1 C: "Loan payment protection insurance: pays instalments on death, disability or job loss · optional, never forced"
+
+N021s · It does not pay for everything. The policy names the covered events, and often has a waiting period at the start and a maximum payout limit. An illness that he hid is usually not covered.
+
+> 1 C: "Loan payment protection: death, disability, job loss · waiting period, limit, exclusions · voluntary, never forced with the loan"
+
 N021h · Before we move to big corporate loans, remember that small firms, the MSMEs, have their own restructuring scheme. It was issued on seventeenth March twenty sixteen. In it, a committee looks at each sick firm with loans up to twenty-five crore. It can correct the account, restructure it, or recover the money.
 > 1 C: "MSME revival framework (17 March 2016): loans up to ₹25 crore · committee · rectification, restructuring, recovery"
 
@@ -183,7 +183,7 @@ N022 · The third file is Purandar Alloys. When many banks have lent to one comp
 
 > 1 C: "Resolution of Stressed Assets Directions, 2025 · from the framework of 7 June 2019"
 
-N022a · Old names for big corporate loans still sit in exam options as traps: CDR, SDR, S four A, and the five by twenty-five scheme. Those were earlier schemes. The rules of June twenty nineteen work in their place, so do not choose them as today's rule.
+N022a · You may still hear old names for big corporate loans: CDR, SDR, S four A, and the five by twenty-five scheme. They are history. The rules of June twenty nineteen took their place.
 
 
 > 1 N: "CDR · SDR · S4A · 5/25 ✗ old schemes" · 2 C: "Today: Resolution of Stressed Assets"

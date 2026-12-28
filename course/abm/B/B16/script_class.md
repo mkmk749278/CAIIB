@@ -94,7 +94,7 @@ N020 · Who leads a bank's formal effort to capture and protect this institution
 
 > 1 N: "Role card — Chief Knowledge Officer (CKO): Leads knowledge capture & sharing to prevent brain drain | Note (seen in class notes): Knowledge workers include creators, handlers, and processors"
 
-N020b · So why does a bank spend money on all this? Past case studies often ask for the main goal, which is better work from employees, sharper decisions, and fresh ideas. In an exam question on the main goal of Knowledge Management, choose raising employee productivity over cutting cost or entering new markets.
+N020b · So why does a bank spend money on all this? For better work from its people, sharper decisions, and fresh ideas. If a question asks for the main goal of Knowledge Management, choose raising employee productivity over cutting cost or entering new markets.
 
 
 > 1 C: "Goals of KM: employee productivity ↑ · better decisions · innovation" · 2 N: "not: cost-cutting, advertising, market reach"
@@ -103,7 +103,7 @@ N021 · Before we trace how Raghuveer's wisdom moves from his head into the bank
 
 > 1 N: "High-weight badge — Five Core Components of KM (10+ exam sources): People, Process, Technology, Structure, Culture"
 
-N022 · Say all five aloud: People, Process, Technology, Structure, and Culture. Exam questions love asking which option is not one of the five — and they slip in a word like "Strategy". Strategy is not on the list.
+N022 · Again, all five: People, Process, Technology, Structure, and Culture. If an option says Strategy, throw it out. Strategy is not on the list.
 
 > 1 N: "Exam trap card — Core 5: People, Process, Technology, Structure, Culture | Common distractor: Strategy"
 
@@ -153,7 +153,7 @@ N033 · For uniform rules like KYC or anti-money-laundering updates across ten t
 
 > 1 N: "Method guide — WBT/CBT (self-paced scale) | VILT (live remote interaction) | VR/AR & Simulations (safe hands-on practice)"
 
-N033a · Don't mix up VR and AR. In Virtual Reality, you wear the headset and the whole world is made by the computer. In Augmented Reality, you still see your real counter, and the computer adds labels and instructions on top of it.
+N033a · And VR is not AR. In Virtual Reality, you wear the headset and the whole world is made by the computer. In Augmented Reality, you still see your real counter, and the computer adds labels and instructions on top of it.
 
 
 > 1 S: left, officer inside a computer-made vault "VR: all computer" · right, a real counter with floating labels "AR: real + added"

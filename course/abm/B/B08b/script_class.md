@@ -81,24 +81,24 @@ N014 · Vroom combined all three links by multiplication, never addition: Motiva
 N015 · Let us picture how that multiplication behaves with a quick illustration. Remember, these numbers are simply an illustration to picture the rule, not a measured psychological score from a lab.
 > 1 N: "Illustrative numbers (to picture the rule, not a measured score)"
 
-N016 · Suppose Padma is confident her effort will deliver a clean audit, so we picture her Expectancy at zero point eight. She strongly trusts that a clean audit leads to the credit-desk role, so Instrumentality is zero point nine. And she values that role at plus eight on a minus-ten to plus-ten scale.
-> 1 N: "Padma: E = 0.8 · I = 0.9 · V = +8"
+N016 · Suppose Padma is confident her effort will deliver a clean audit, so her Expectancy is zero point eight. She strongly trusts that a clean audit leads to the credit-desk role, so Instrumentality is zero point nine. These two run from zero to one. Valence runs from minus one to plus one, and she wants that role badly: plus zero point eight.
+> 1 N: "Padma: E (0 to 1) = 0.8 · I (0 to 1) = 0.9 · V (−1 to +1) = +0.8"
 
-N017 · Multiply them on a basic calculator: zero point eight times zero point nine gives zero point seven two; times eight gives five point seven six — a strong positive pull.
-> 1 N: "0.8 × 0.9 × 8 = 5.76 (strong positive motivational force)"
+N017 · Multiply them on a basic calculator. Zero point eight times zero point nine gives zero point seven two. Times zero point eight gives about zero point five eight. A strong positive pull.
+> 1 N: "0.8 × 0.9 × 0.8 = 0.576 ≈ 0.58 (strong positive motivational force)"
 
-N018 · Now keep Padma's skill at zero point eight and her desire at plus eight, but change just one thing: suppose the branch has a rumour that postings go only by seniority, never performance. Instrumentality drops to zero. Zero point eight times zero times eight equals zero — the entire chain collapses.
-> 1 B: "Zero-Collapse Rule: 0.8 × 0 × 8 = 0 · If ANY one link is zero, motivation = zero!"
+N018 · Now keep Padma's skill at zero point eight and her desire at plus zero point eight, but change just one thing: suppose the branch has a rumour that postings go only by seniority, never performance. Instrumentality drops to zero. Zero point eight times zero times zero point eight equals zero — the entire chain collapses.
+> 1 B: "Zero-Collapse Rule: 0.8 × 0 × 0.8 = 0 · If ANY one link is zero, motivation = zero!"
 
-N019 · And what if the reward for top performance is a sudden transfer she dreads — Valence of minus five? Zero point eight times zero point nine times minus five gives minus three point six. Instead of working harder, a rational officer slows down to avoid the unwanted outcome.
-> 1 N: "Negative Valence: 0.8 × 0.9 × (−5) = −3.6 (effort moves backward)"
+N019 · And what if the reward for top performance is a sudden transfer she dreads, a Valence of minus zero point five? Zero point eight times zero point nine times minus zero point five gives minus zero point three six. Instead of working harder, a sensible officer slows down to avoid what she does not want.
+> 1 N: "Negative Valence: 0.8 × 0.9 × (−0.5) = −0.36 (effort moves backward)"
 
-N019a · We used minus ten to plus ten there just to keep the mental maths easy, but the textbooks, and so the exam, use a smaller range. Expectancy and instrumentality go from zero to one. Valence goes from minus one to plus one.
+N019a · So check the ranges once more, because a question can ask for them. Expectancy and instrumentality go from zero to one. Only valence can go below zero, from minus one to plus one.
 
 > 1 C: "Expectancy 0 to 1 · Instrumentality 0 to 1 · Valence −1 to +1"
 
-N020 · Past exams test Vroom's VIE model heavily — both the three definitions and the multiplication rule. Keep our first memory line: Can I do it, will it pay, do I want it — multiply V, I, and E.
-> 1 C: Hook 1 — "Can I do it, will it pay, do I want it — multiply V, I, and E"
+N020 · The exam asks for the three meanings, and for the multiplication. So ask three plain questions. Can I do it? Will it pay? Do I want it? Then multiply.
+> 1 C: "Can I do it, will it pay, do I want it — multiply V, I, and E"
 
 N021 · Quick check. Asha, a branch officer, knows she can easily meet her retail-deposit target, and she badly wants the annual performance bonus. Yet last year three top performers received nothing because of a freeze, so Asha believes hitting the target will not lead to any bonus. Which exact link in Vroom's model has broken for Asha?
 > 1 N: "Check 1: Asha can hit target & wants bonus, but doubts target leads to bonus — E, I, or V?" · H: 7 s
@@ -138,8 +138,8 @@ N031 · And what if Nikhil cannot change his pay? Adams showed that people act t
 N032 · Note one subtle exam point: Adams also described over-reward inequity — when your ratio is noticeably *higher* than a peer's, which creates discomfort or guilt and can push a person to work harder or justify why they deserve more.
 > 1 N: "Over-reward inequity (ratio > peer's) → guilt/discomfort → raise inputs or rationalise" [F10]
 
-N033 · Keep our second memory line: Outcome over Input, my ratio against yours — that is Adams' scale.
-> 1 C: Hook 2 — "Outcome over Input, my ratio against yours — that is Adams' scale"
+N033 · So for Adams, it is never my salary alone. It is my outcome over my input, against yours.
+> 1 C: "Outcome over Input, my ratio against yours — that is Adams' scale"
 
 N034 · Now connect Vroom and Adams together. Four years after Vroom, in nineteen sixty-eight, Lyman Porter and Edward Lawler looked at real managers and spotted two missing bridges in Vroom's chain.
 > 1 C: "Porter & Lawler (1968): Extended Expectancy Model" [F11]
@@ -153,8 +153,8 @@ N036 · Second, Porter and Lawler flipped an old assumption about happiness at w
 N037 · That satisfaction then loops back to shape how strongly the officer values future rewards. Notice how Porter and Lawler knitted Vroom's expectancy, Herzberg's intrinsic versus extrinsic rewards, and Adams' equity into one complete loop.
 > 1 N: "Porter-Lawler integrates Vroom + Intrinsic/Extrinsic Rewards + Adams' Equity" [F11]
 
-N038 · Keep our third memory line: Effort needs skill and clear role before performance pays.
-> 1 C: Hook 3 — "Effort needs skill and clear role before performance pays"
+N038 · Effort alone is not enough, they say. Effort needs skill and a clear role before performance pays.
+> 1 C: "Effort needs skill and clear role before performance pays"
 
 N039 · Before we walk over to Vinod's desk, two more ideas about how effort is shaped on the branch floor.
 > 1 S: two quick side-cards on screen
@@ -221,8 +221,8 @@ N058 · They said a job motivates naturally when it scores well on five traits: 
 N059 · One honest caveat too: job enrichment is not magic for everyone. Researchers noted that if an employee does not want extra autonomy, or feels handed heavier responsibility with zero fair recognition, enrichment can actually cause frustration.
 > 1 N: "Caveat: enrichment works best when employee wants growth & perceives fair support" [F14]
 
-N060 · Keep our fourth memory line: Rotation shifts seats, Enlargement widens the desk, Enrichment deepens the power.
-> 1 C: Hook 4 — "Rotate shifts seats, Enlarge widens the desk, Enrich deepens the power"
+N060 · Now keep the three apart. Rotation shifts seats. Enlargement widens the desk. Enrichment deepens the power.
+> 1 C: "Rotate shifts seats, Enlarge widens the desk, Enrich deepens the power"
 
 N061 · Quick check. Gopal has spent four years doing only cheque-clearing entries at his branch. To reduce monotony, his manager keeps him at the same desk and adds debit card issuance and passbook printing — both at the same clerical level, with no change in approval authority. Which job design technique is this?
 > 1 N: "Check 2: Gopal stays at desk, gets ATM cards & passbooks at same level — which technique?" · H: 4 s
@@ -285,11 +285,11 @@ N078 · Accurate role perception. Porter and Lawler showed that effort alone doe
 N079 · Six fast recall questions to review part two — every one fresh. Answer out loud before I confirm.
 > 1 S: title card "Quick Round · 6 Questions"
 
-N080 · One. In Vroom's formula, if Expectancy is zero point nine, Valence is plus ten, and Instrumentality is zero, what is the motivational force?
-> 1 N: "Q1: E = 0.9, V = +10, I = 0 → Force = ?" · H: 4 s
+N080 · One. In Vroom's formula, if Expectancy is zero point nine, Valence is plus one, and Instrumentality is zero, what is the motivational force?
+> 1 N: "Q1: E = 0.9, V = +1, I = 0 → Force = ?" · H: 4 s
 
 N081 · Zero. Because Vroom multiplies the three terms, any single zero collapses total force to zero.
-> 1 N: "Q1: Zero (0.9 × 0 × 10 = 0) ✓" [F9]
+> 1 N: "Q1: Zero (0.9 × 0 × 1 = 0) ✓" [F9]
 
 N082 · Two. In Porter and Lawler's model, does satisfaction come *before* performance, or *after* performance and perceived equitable rewards?
 > 1 N: "Q2: Porter-Lawler — satisfaction before performance, or after equitable rewards?" · H: 5 s
@@ -323,15 +323,15 @@ N091 · Job Enrichment.
 
 ## Close
 
-N092 · Pause, and picture Coimbatore in the centre, with today's four big ideas around it. Call out all four before I do.
+N092 · Vinod's counter looks different now. Which four ideas brought us here? Say them, then I will.
 > 1 S: blank Mind Map with "Coimbatore · How Effort Starts & How Jobs Are Built" at centre and 4 empty branches · H: 13 s
 
 N093 · First is Vroom's three-link VIE chain and its zero-collapse multiplication. Second is Adams' two-pan equity scale comparing Outcomes over Inputs. Third is Porter and Lawler's complete loop — plus Skinner's reinforcement and the Pygmalion effect. Fourth is one counter job changed four ways: Simplification, Rotation, Enlargement, and Enrichment.
 > 1 M: reveal all 4 nodes "Vroom VIE (V×I×E)" · "Adams Equity (O/I)" · "Porter-Lawler, Skinner & Pygmalion" · "Job Design (4 Ways & Herzberg)"
 > 1 M: centre "Process Theories Job Design" · "Vroom 1964 Expectancy: Motivational Force = V*I*E; Expectancy effort-performance, Instrumentality performance-reward, Valence value; Any zero collapses force, negative reverses (trap); E, I: 0-1, Valence: -1 to +1" · "Adams Equity Theory: Compares own Outcomes/Inputs ratio against peer; Under-reward cuts effort, over-reward brings guilt; Balance by changing pay, hours, or comparison" · "Porter Lawler 1968: Effort needs abilities and clear role perception; Performance leads to rewards then satisfaction (trap); Skinner operant conditioning reinforces rewarded behaviour; Pygmalion 1968 Rosenthal-Jacobson self-fulfilling expectation" · "Four Job Designs: Simplification narrows steps like Taylor, breeds boredom; Rotation shifts seats horizontally for cross-training; Enlargement widens same-level tasks at one desk; Enrichment adds vertical autonomy, not promotion" · "Herzberg and JCM: Only Job Enrichment builds true Herzberg motivators; Hackman-Oldham 5 traits: Skill Variety, Task Identity; Plus Task Significance, Autonomy, and Feedback"
 
-N094 · Keep our four short lines ready for exam day. Vroom asks whether I can do it, whether it will pay and whether I want it, and he multiplies the three. Adams puts my Outcome over Input against yours. Effort needs skill and clear role before performance pays. Rotation shifts seats, Enlargement widens the desk, and Enrichment deepens the power.
-> 1 C: 4-hook summary card
+N094 · If two of them slip, let these stay. In Vroom, one zero kills the whole chain. And only Enrichment gives a person more power. A wider desk does not.
+> 1 C: "Vroom: any one zero = zero · Enlargement = wider, same power · Enrichment = more power"
 
 N095 · One small reflection before your next working day: look at your own desk and ask which single Vroom link feels weakest this week — skill, trust in reward, or wanting the reward — and name one small way your role could be enriched with more autonomy.
 > 1 C: homework card "Check your weakest Vroom link + 1 way to enrich your desk" · C: "You can now (B3.4 Part 2): Apply Vroom's VIE & Adams' Equity ratios · Trace Porter & Lawler's loop & Pygmalion effect · Contrast Simplification, Rotation, Enlargement & Enrichment · Link Job Enrichment to Herzberg"

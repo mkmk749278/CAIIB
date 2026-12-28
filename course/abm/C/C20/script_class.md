@@ -154,7 +154,7 @@ N040 · And fourth, the bank must use the reports of the credit information comp
 
 > 1 N: "Para 128(4): Mandatory Credit Information Company (CIC) reports" [F6]
 
-N040a · But is this not the customer's secret? So the loan agreement itself must have a clause that lets the banks exchange his information. Watch out for this exam trap: any statement saying banks should avoid such an exchange clause, or skip credit bureau reports, is wrong.
+N040a · But is this not the customer's secret? So the loan agreement itself must have a clause that lets the banks exchange his information. A bank should never avoid such a clause, and never skip the credit bureau report.
 
 > 1 N: "Para 128(5): suitable clauses in loan agreements for exchange of credit information (confidentiality)" [F6]
 
@@ -190,7 +190,7 @@ N043e · Any other bank can keep only a collection account. Money may come in, b
 
 > 1 C: "Other banks: collection account only · money moved within 2 working days to the designated account"
 
-N043f · Banks must check all this at least once every half year. And watch out for this trap: until March twenty twenty-six, the old circular used five crore and fifty crore rupees instead of ten, and exam options may still include those old figures.
+N043f · Banks must check all this at least once every half year. You may also meet five crore and fifty crore in this place. Those were the old lines, until March twenty twenty-six. Now there is one, ten crore.
 
 > 1 C: "Check at least half-yearly · old lines: ₹5 crore, ₹50 crore (2022 circular) ✗ · now: ₹10 crore"
 

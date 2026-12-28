@@ -86,7 +86,7 @@ N022 · At place c stand the other employees, for example the accountant and the
 
 > 1 C: "c · other employees' dues, 12 months"
 
-N023 · So a worker gets twenty-four months and stands beside the banks. An office employee gets twelve, one place below. Exam papers love to change these two numbers.
+N023 · So a worker gets twenty-four months and stands beside the banks. An office employee gets twelve, one place below. Twenty-four and twelve: do not let anyone change them for you.
 
 > 1 C: "Workmen 24 months (b) · other employees 12 months (c)"
 

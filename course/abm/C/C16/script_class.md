@@ -18,7 +18,7 @@ N002 · Sit beside him, and keep your basic calculator open.
 
 > 2 N: "Bhima Bank, Kolhapur · Sarang Pumps ₹1 crore Term Loan proposal"
 
-N003 · Last time we asked how an officer tests a new factory or expansion on the exam calculator using DSCR, NPV, IRR, Break-Even, and sensitivity checks.
+N003 · Last time we asked two things: does that cash cover the bank every year, and is the machine worth buying? Five tests answer them: DSCR, NPV, IRR, Break-Even, and sensitivity.
 
 > 3 N: "Answering previous class question: 5 viability tests on a basic calculator"
 
@@ -79,11 +79,11 @@ N013c · The financial one passes. The economic one may fail.
 
 > 1 C: "Financial ✓ · Economic ✗"
 
-N014 · Quick check before our first sum: in past exams, candidates often misplace break-even and sensitivity analysis — do they belong to Technical Appraisal or Financial Appraisal?
+N014 · One quick check before our first sum. Break-even and sensitivity analysis: do they belong to Technical Appraisal or Financial Appraisal?
 
 > 14 N: "Check: Break-Even & Sensitivity — Technical or Financial Appraisal? · H: 5 s"
 
-N015 · They belong strictly to Financial Appraisal, never Technical Appraisal, because they test rupee margins and cash survival rather than engineering design.
+N015 · Financial Appraisal, never Technical. They take their sales figures from the market side, but they test rupee margins and cash survival, not engineering design.
 
 > 15 N: "Answer: Financial Appraisal (past-exam trap)"
 
@@ -171,7 +171,7 @@ N035 · Forty-five divided by thirty gives one point five zero, and checking bac
 
 > 35 N: "Answer: DSCR = 45 ÷ 30 = 1.50 (Check: 1.50 × 30 = 45)"
 
-N035a · Before we leave DSCR, meet a cousin of it with a strange name, the Vanquish Ratio. It came up in December twenty twenty six. It is the term loan divided by EBITDA, the profit before interest, tax, depreciation and amortisation.
+N035a · DSCR has a cousin whose name you have heard already, the Vanquish Ratio. It is the term loan divided by EBITDA, the profit before interest, tax, depreciation and amortisation.
 
 
 > 1 C: "Vanquish ratio = term loan ÷ EBITDA"

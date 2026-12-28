@@ -14,7 +14,7 @@ N001 · Two factories made the same profit last year: one crore rupees each. One
 
 > 1 S: "Title card 'The Ratios a Banker Looks At' · CAIIB Advanced Bank Management · Module C · May / June 2027 · Two folders, both Net Profit ₹1 cr"
 
-N002 · Good to see you. The profit is the same, so the profit cannot tell you which is which.
+N002 · The profit is the same, so the profit cannot tell you which is which.
 
 > 1 S: "Vaishali's desk · Folder A glowing steady vs Folder B flashing cash warning"
 
@@ -336,7 +336,7 @@ N074 · One, the net profit margin. Two, asset turnover: sales divided by total 
 
 > 1 G: "Sarang Pumps DuPont: 7.50% × 1.5504 × 1.9846 = 23.08%"
 
-N074a · Some papers call asset turnover the project turnover ratio. It is the same sum.
+N074a · Asset turnover has a second name in some papers: project turnover ratio. It is the same sum.
 
 
 > 1 C: "Project turnover ratio = sales ÷ total assets"
@@ -360,12 +360,12 @@ N076c · Forty lakh divided by eight lakh, five rupees a share. Sixty divided by
 
 > 1 B: "40 ÷ 8 = ₹5 · 60 ÷ 5 = 12 times"
 
-N076d · Three more exam ratios will wait for our project appraisal class, namely break even, margin of safety, and the Vanquish Ratio, which divides long term debt by EBITDA.
+N076d · Three more ratios will wait for our project appraisal class: break-even, margin of safety, and one with a strange name, the Vanquish Ratio, which is long term debt divided by EBITDA.
 
 
 > 1 C: "Later: break-even · margin of safety · Vanquish ratio = long-term debt ÷ EBITDA"
 
-N076e · And EBITDA itself? It is the profit before four things are taken out: interest, tax, depreciation and amortisation. That is all the long name says.
+N076e · EBITDA you know from the profit sheet. It is the profit before interest, tax, depreciation and amortisation are taken out.
 
 > 1 C: "EBITDA = Earnings Before Interest, Tax, Depreciation and Amortisation"
 

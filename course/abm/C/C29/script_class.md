@@ -63,12 +63,12 @@ N014a · Why did we need a new law? Before it, there were many laws, and each ha
 
 > 1 S: six small cards "one law · in time · best value · entrepreneurship and credit · balance all interests · set up IBBI" [IBC long title]
 
-N014b · Now, one paper asked what was not a purpose of the Code. To promote entrepreneurship, or to increase the recovery of bank NPAs?
+N014b · Now, which of these is not a purpose of the Code? To promote entrepreneurship, or to increase the recovery of bank NPAs?
 
 
 > 1 C: "Not a purpose: promote entrepreneurship, or recover bank NPAs?" · H: 6 s
 
-N014c · To recover NPAs. It sounds right to a banker, but the law does not say it. Entrepreneurship is there in its opening words. Some old answer keys have it the wrong way.
+N014c · To recover NPAs. It sounds right to a banker, but the law does not say it. Entrepreneurship is there in its opening words.
 
 
 > 1 N: "Recovery of bank NPAs: not in the law's opening words ✗"

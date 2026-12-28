@@ -287,7 +287,7 @@ N062 · Be very clear on the rule here: shifting overdue debtors and dead stock 
 
 > 1 C: "C: Important Distinction — Schedule III (Law): 12m loan instalments · Indian Banking CMA Practice (Caution): Overdue debtors > 6m & Dead stock > 1 yr"
 
-N063 · Now look at the board to see all four moves applied together on Sarang Pumps' actual Balance Sheet. You can see the full Before and After table on screen, and I will walk you through every headline shift aloud.
+N063 · Now all four moves together, on Sarang Pumps' actual Balance Sheet. We go through every big shift one by one.
 
 > 1 C: "C: Sarang Pumps Before & After CMA Table (₹ lakh) — Reported CA 500 (Stock 220 incl. 40 dead, Debtors 260 incl. 60 >6m, Cash 20) → Adjusted CA 400 (+100 to NCA) · Reported TL 400 (80 due <12m) → Adjusted TL 320 · Reported CL 240 → Adjusted CL 320 · Book NW 800 (Cap 500 + Free Res 300) − Goodwill 120 − Prelim 30 → TNW 650 · Reported NWC 260 → Adjusted NWC 80"
 
@@ -333,7 +333,7 @@ N073 · If a junior officer had skipped rearrangement and jumped straight to rat
 
 ## Case Study: Hagari Grameen Bank, Sindhanur
 
-N074 · Let us put everything from today's class into action with a fresh case at Hagari Grameen Bank in Sindhanur.
+N074 · Now a fresh case, at Hagari Grameen Bank in Sindhanur.
 
 > 1 C: "S: Sindhanur branch meeting table · N: Basavaraj (BM), Girija (Credit Officer), Lingaraj (Promoter, Vijayanagara Agro Mills Pvt Ltd)"
 
@@ -457,7 +457,7 @@ N103 · Because fixed costs stay put even when sales and variable costs shrink, 
 
 > 1 M: centre "Projections and CMA Rearrangement" · "Banker Lens and Tools: Owners read ceiling bankers read floor; Common-size sales or balance sheet hundred; Trend analysis base year hundred pyramid" · "Testing Projection Guesses: Verify sales jump with confirmed orders; Check stock debtor days against norms; Fast growth without capital causes overtrading (trap); Sanction on banker adjusted stressed figures" · "Sensitivity What-If Analysis: Contribution equals sales minus variable costs; Fixed costs stay put when sales drop; Small sales dip hits profit harder (trap); Raw material price rise shrinks profit" · "Four CMA Rearrangements: Twelve-month term loan into current liabilities; Debtors over six months into non-current; Dead stock shifted to non-current assets; Deduct goodwill fictitious items for TNW" · "Law vs CMA Practice: Twelve-month debt is Schedule Three law; Slow debtors dead stock banker caution; Rearrangement shrinks Net Working Capital cushion"
 
-N104 · Before you leave, here is your homework question to carry into our next class: once you have rearranged the Balance Sheet into clean CMA numbers, which exact ratios measure Liquidity, Solvency, Activity, and Profitability, and how does DuPont link them?
+N104 · So the Balance Sheet is clean now. Which ratios will you take from it to test Liquidity, Solvency, Activity, and Profitability, and how does DuPont link them?
 
 > 1 C: "C: C07 Homework → Next Class (C08): Liquidity, Solvency, Activity & Profitability Ratios + DuPont"
 

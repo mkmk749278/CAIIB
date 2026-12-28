@@ -15,9 +15,9 @@ N001 · A sharp red pencil lies across a freshly printed balance sheet on Vaisha
 
 > 1 N: "Bhima Bank, Kolhapur · Red pencil on Sarang Pumps' balance sheet"
 
-N002 · Good to have you with us.
+N002 · It is hers, and it has been busy.
 
-> 2 N: "Financial Statements: The Banker's View"
+> 2 N: "The red pencil: financial statements, the banker's view"
 
 N003 · Last time we left you with a question: how does a credit officer strip down a balance sheet and a profit sheet differently from the company's accountant?
 
@@ -27,7 +27,7 @@ N004 · The accountant records history for tax and compliance, while a banker as
 
 > 4 N: "Accountant: historical record | Banker: repayment safety"
 
-N005 · Today, by the time we fold up this sheet, you will be able to adjust any borrower's balance sheet and profit statement for real net worth, working capital, and cash repayment power.
+N005 · Today we adjust this balance sheet and profit statement until they show the real net worth, the real working capital, and the cash that can repay a loan.
 
 > 5 N: "Three banker checks: TNW · Adjusted NWC · Cash Accruals"
 
@@ -77,7 +77,7 @@ N016 · Everything that stays in the business longer than that — like Sarang P
 
 > 16 N: "Non-Current = stays > 12 months (Sarang Pumps Net Fixed Assets: ₹790L; 5-yr Term Loan)"
 
-N017 · Tejal nods, satisfied, and says her chartered accountant followed Schedule Three to the letter.
+N017 · Tejal says her chartered accountant followed Schedule Three to the letter.
 
 > 17 N: "Tejal: 'Our balance sheet follows Schedule III'"
 
@@ -349,7 +349,7 @@ N083 · Now subtract depreciation of eighty lakh rupees, which brings us to two 
 
 > 83 N: "EBITDA ₹350L − Depreciation ₹80L = EBIT ₹270L"
 
-N083a · Hold on at that eighty lakh. How did the accountant find it? There are two ways to write a machine off. Under the straight line method, it loses the same amount every year. Under the written down value method, it loses a fixed percentage of whatever is left.
+N083a · Where did that eighty lakh come from? There are two ways to write a machine off. Under the straight line method, it loses the same amount every year. Under the written down value method, it loses a fixed percentage of whatever is left.
 
 > 1 C: "Straight line: same rupees every year · Written down value (WDV): same % of what is left"
 
@@ -477,7 +477,7 @@ N107 · Strip out that sixty-lakh gain and add back fifty lakh of depreciation, 
 
 ## Case Study — Swarnamukhi Mercantile Bank, Nellore
 
-N108 · Now let us leave Kolhapur and step into the credit cabin of Swarnamukhi Mercantile Bank in Nellore, where Chief Manager Harish and Credit Officer Swathi are appraising a proposal from Subbarao, promoter of Simhapuri Auto Forgings Private Limited.
+N108 · Now a different town. In the credit cabin of Swarnamukhi Mercantile Bank in Nellore, Chief Manager Harish and Credit Officer Swathi are appraising a proposal from Subbarao, promoter of Simhapuri Auto Forgings Private Limited.
 
 > 108 N: "Case Study · Swarnamukhi Mercantile Bank, Nellore · Simhapuri Auto Forgings Pvt. Ltd."
 
@@ -647,7 +647,7 @@ N148 · Next time a borrower's balance sheet lands on your branch desk, pick up 
 
 > 148 N: "Desk habit: Check those 4 lines before the totals"
 
-N149 · And here is your question to mull over before we meet again: a company can show one crore fifty lakh rupees in net profit on its profit and loss account and still bounce its EMI cheque — how do cash flow and funds flow statements reveal where the cash actually went?
+N149 · Here is a puzzle to end with. A company can show one crore fifty lakh rupees in net profit on its profit and loss account and still bounce its EMI cheque. Where did the cash go, and which statement will tell us?
 
 > 149 N: "Next class question: ₹1.50 crore PAT, yet bounced EMI — how do Cash Flow & Funds Flow reveal it?"
 

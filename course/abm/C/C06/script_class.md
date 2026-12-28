@@ -11,7 +11,7 @@
 
 ## Warm-up
 
-N001 · Good to have you here. This morning a cheque from Sarang Pumps came back to Bhima Bank's Kolhapur branch. There was no money in the account.
+N001 · This morning a cheque from Sarang Pumps came back to Bhima Bank's Kolhapur branch. There was no money in the account.
 
 > 1 C: "TITLE CARD: ABM C06 · Where Did the Cash Go? · Bhima Bank, Kolhapur"
 
@@ -322,23 +322,9 @@ N074 · Not now. The profit is ninety lakh, but the cash is less, because stock 
 
 > 1 C: "ANSWER Q5: Hold limit enhancement; require ₹30 L long-term fund infusion + tighter debtor/stock control."
 
-## Closing Recall and Homework
+## Dividends and Idle Cash
 
-N075 · Close your notes. A company pays interest: which head? A bank pays interest: which head? And in Funds Flow, what does it mean if the long-term use is more than the long-term money?
-
-> 1 C: "1. Company pays interest → ? · 2. Bank pays interest → ? · 3. Long-term use > long-term money → ?" · H: 15 s
-
-N076 · For a company, financing. For a bank, operating. And the last one means that short-term money has gone into long-term things.
-
-> 1 G: "Company: Financing · Bank: Operating · Use > money in → diversion of short-term funds"
-
-> 1 M: centre "Cash and Funds Flow" · "Cash Flow Structure: 3 heads: Operating, Investing, Financing; Cash equivalents mature within 3 months; Non-cash items stay in notes only; Ind AS-7 includes overdraft, AS-3 excludes" · "Indirect Operating Cash: Start with Net Profit, add Depreciation; Add Interest Paid, deduct Interest Received; Current Assets up deduct, Liabilities up add" · "Company vs Bank Heads: Dividends paid = Financing for all; Company interest paid = Financing head; Bank interest paid/received = Operating (trap); Bank dividend received = Operating head" · "Funds Flow Statement: Needs 2 balance sheets plus P&L; Funds mean Net Working Capital change; Long-term uses > sources = diversion (trap); Short-term money diverted to fixed assets"
-
-N080 · One question to take home. All this is about last year. But the loan is for next year. How does a banker test figures that have not happened yet?
-
-> 1 C: "HOMEWORK: 'Historical statements tell you what happened last year — how do bankers rearrange statements and test a borrower's future financial projections?'"
-
-N080a · Before we close our notes, let us cover two quick cash-management points that exams often attach to this chapter. A company pays a dividend of ten thousand rupees, and it rises by ten per cent every year. How much flows out in the first year after that, and in the second?
+N080a · Two more things about cash belong here. First, dividends. A company pays a dividend of ten thousand rupees, and it rises by ten per cent every year. How much flows out in the first year after that, and in the second?
 
 > 1 B: "Dividend 10,000 · +10 % a year → year 1 = ? · year 2 = ?" · H: 10 s
 
@@ -350,9 +336,25 @@ N080c · And how does a good company manage its cash? It plans the money for the
 
 > 1 C: "Fund management: cash budget · collect fast · pay on the due date · invest idle money short-term"
 
-N080s · Papers call these the techniques of fund management. Papers also ask for two models of the cash balance. Baumol's model finds the best amount of cash to keep when the need is steady. The Miller-Orr model is for a need that jumps up and down, so it sets an upper and a lower limit.
+N080s · These habits are called the techniques of fund management. And how much cash should lie ready? Two models answer. Baumol's model finds the best amount of cash to keep when the need is steady. The Miller-Orr model is for a need that jumps up and down, so it sets an upper and a lower limit.
 
 > 1 C: "Cash budget · fast collection · pay on the due date · park idle money · Baumol: steady need · Miller–Orr: upper and lower limit"
+
+## Closing Recall and Homework
+
+N075 · Close your notes. A company pays interest: which head? A bank pays interest: which head? And in Funds Flow, what does it mean if the long-term use is more than the long-term money?
+
+> 1 C: "1. Company pays interest → ? · 2. Bank pays interest → ? · 3. Long-term use > long-term money → ?" · H: 15 s
+
+N076 · For a company, financing. For a bank, operating. And the last one means that short-term money has gone into long-term things.
+
+> 1 G: "Company: Financing · Bank: Operating · Use > money in → diversion of short-term funds"
+
+> 1 M: centre "Cash and Funds Flow" · "Cash Flow Structure: 3 heads: Operating, Investing, Financing; Cash equivalents mature within 3 months; Non-cash items stay in notes only; Ind AS-7 includes overdraft, AS-3 excludes" · "Indirect Operating Cash: Start with Net Profit, add Depreciation; Add Interest Paid, deduct Interest Received; Current Assets up deduct, Liabilities up add" · "Company vs Bank Heads: Dividends paid = Financing for all; Company interest paid = Financing head; Bank interest paid/received = Operating (trap); Bank dividend received = Operating head" · "Funds Flow Statement: Needs 2 balance sheets plus P&L; Funds mean Net Working Capital change; Long-term uses > sources = diversion (trap); Short-term money diverted to fixed assets" · "Managing Cash: Cash budget, collect fast, pay on due date; Invest idle money short-term; Baumol: steady need, one best amount; Miller-Orr: upper and lower limit"
+
+N080 · One question to take home. All this is about last year. But the loan is for next year. How does a banker test figures that have not happened yet?
+
+> 1 C: "HOMEWORK: 'Historical statements tell you what happened last year — how do bankers rearrange statements and test a borrower's future financial projections?'"
 
 N081 · Omkar closes last year's accounts. Next time we open a sheet about the year that has not come yet.
 

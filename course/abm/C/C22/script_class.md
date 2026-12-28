@@ -244,11 +244,11 @@ N060 · And the charge goes to CERSAI, the central registry of securities, so th
 
 > 1 N: "CERSAI registration stops multiple lending against the same asset"
 
-N061 · The second is a guarantee. Someone stronger promises to pay. ECGC does it for export loans, and CGTMSE for loans to small businesses. They get their own class soon.
+N061 · The second is a guarantee. Someone stronger promises to pay. ECGC does it for export loans, and CGTMSE for loans to small businesses, as you saw in the MSME class.
 
-> 1 C: "2. Guarantees: third-party / ECGC / CGTMSE backstops (full ECGC & CGTMSE mechanics in C25)"
+> 1 C: "2. Guarantees: third-party / ECGC / CGTMSE backstops"
 
-N061a · A case has come on this. A company sells abroad and takes an export guarantee. What is the main purpose: more profit, more customers, less tax, or less risk?
+N061a · A company sells abroad and takes an export guarantee. What is the main purpose: more profit, more customers, less tax, or less risk?
 
 > 1 C: "Export guarantee, main purpose? profit · market share · tax · risk" · H: 8 s
 
@@ -264,7 +264,7 @@ N063 · The fourth is to spread. Lend to different industries and places, and sh
 
 > 1 N: "4. Diversification & Syndication: spread across sectors, geographies, and multiple lenders"
 
-N063s · For this a bank writes limits for itself. So much for steel at the most, so much for real estate. It looks at risk on two levels, the single loan, that is micro, and the whole book of loans together, that is macro. Watch out for a common exam trap: a past paper claimed macro risk looks only at single loans, which is backwards.
+N063s · For this a bank writes limits for itself. So much for steel at the most, so much for real estate. It looks at risk on two levels. The single loan, that is micro. The whole book of loans together, that is macro. Never the other way round.
 
 > 1 C: "Own limits for each sector · Micro: one loan · Macro: the whole portfolio"
 
@@ -276,7 +276,7 @@ N064 · The fifth is covenants, the borrower's written promises. Some say what h
 
 > 1 C: "5. Covenants: Affirmative (insure, report) & Negative (no fresh debt / no asset sale without consent)"
 
-N064t · And if an account still shows stress, in spite of all five, banks have three steps. Exam papers call them the three Rs. Rectification: the borrower puts the account in order. Restructuring: he gets easier terms. Recovery: the bank goes for its money.
+N064t · And if an account still shows stress, in spite of all five, banks have three steps, the three Rs. Rectification: the borrower puts the account in order. Restructuring: he gets easier terms. Recovery: the bank goes for its money.
 
 > 1 C: "Stress → Rectification · Restructuring · Recovery (details in the class on restructuring)"
 

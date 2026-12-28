@@ -44,7 +44,7 @@ N003 · Rohan introduced a forty-crore-rupee consortium loan, while Yashwant's b
 
 > 1 N: "₹40 cr consortium account (illustrative) · Rohan introduced · Yashwant services · Both claim full credit"
 
-N004 · Good to sit with you for this class on conflict resolution and negotiation. By the end of this session, you will know how to pick the right way out of a workplace quarrel and how to plan a bank negotiation down to the last rupee.
+N004 · Today two skills. Picking the right way out of a quarrel at work, and planning a bank negotiation down to the last rupee.
 
 > 1 N: title bar "Which Way Out of a Quarrel? Conflict Resolution & Negotiation"
 
@@ -102,7 +102,7 @@ N017 · Past exams have also tested a short three-step sequence for resolving wo
 
 > 1 C: "LTR = Listen, Talk, Resolve (three-step sequence as asked in past exams; Dec 2025 & Jun 2026)"
 
-N017a · In one past paper, the middle step was written as mediate instead of talk: listen, mediate, resolve. It is the same order. In mediation, a neutral person helps the two sides to agree, but does not decide for them.
+N017a · Some papers write the middle step as mediate instead of talk: listen, mediate, resolve. It is the same order. In mediation, a neutral person helps the two sides to agree, but does not decide for them.
 
 
 > 1 C: "listen → talk / mediate → resolve" · 2 N: "mediator helps, does not decide"
@@ -334,7 +334,7 @@ N071 · Now flip the numbers for a moment. What if the bank's auction estimate w
 
 > 1 B: "No-ZOPA test: 9.0 − 9.5 = −0.5 cr → no overlap → walk away to BATNA"
 
-N072 · Hold the three terms with one simple picture: BATNA is your exit door, Reservation Price is the last figure you will accept, and ZOPA is the shared room.
+N072 · Think of a room. The ZOPA is the room you both can stand in. Your Reservation Price is the wall, the last figure you will accept. And BATNA is your exit door.
 
 > 1 C: hook "BATNA is your exit door, Reservation Price is your floor, ZOPA is the shared room"
 
@@ -448,7 +448,7 @@ N098 · Distributive negotiation divides a fixed pie in a win-lose, short-term e
 
 ## Chapter 7 · Map Recap and Close
 
-N099 · Before we close, name the four big frameworks of today's class to yourself.
+N099 · Sujata's week is over. Which four frameworks took her through it?
 
 > 1 M: blank 4-block lesson map on screen · 2 H: 10 s
 
@@ -458,7 +458,7 @@ N100 · Every framework from today fits together cleanly: Follett's three ways w
 
 > 1 M: centre "Conflict Resolution Negotiation" · "Follett and LTR: Follett 1925: Domination, Compromise, Integration preferred (trap); Active listening = most vital manager attribute; Three-step LTR: Listen, Talk or Mediate, Resolve; Mediator helps agree, Arbitrator binds decision" · "Thomas-Kilmann 5 Modes: Axes: Assertiveness (self) vs Cooperativeness (other); Competing high-low compliance, Avoiding low-low trivial; Accommodating low-high yields, Compromising moderate-moderate middle; Collaborating high-high solves both sides fully" · "Blake-Mouton Grid 1964: Read Production first, People second (trap); 1,1 Impoverished, 1,9 Country Club, 9,1 Authority-Compliance; 5,5 Middle-of-the-Road, 9,9 Team Management ideal" · "Negotiation Approaches: Distributive fixed pie, win-lose, short-term; Integrative expandable pie, mutual gain, long-term; Fisher-Ury 1981 Principled: separate people from problem; Interests not positions, mutual options, objective criteria" · "BATNA and ZOPA: BATNA = Best Alternative To Negotiated Agreement; Keep BATNA private, sets Reservation walk-away price; ZOPA = buyer max minus seller min"
 
-N101 · One small practice step before you close your notebook: pick one real disagreement from your branch this past month, write down which Thomas–Kilmann mode was used, and check whether a different mode would have served better.
+N101 · The next time two people quarrel in your branch, watch quietly. Which Thomas-Kilmann mode did they use, and would another one have worked better?
 
 > 1 N: "Desk step: map 1 real branch disagreement to its TKI mode"
 

@@ -34,7 +34,7 @@
 
 ## Warm-up
 
-N001 · Welcome to class. Settle into your chair, take a slow breath, and let us ask one plain question that every branch manager faces on Monday morning.
+N001 · Let us start with a plain question that every branch manager faces on Monday morning.
 > 1 S: title card "What Do People Want?" · subtitle "CAIIB Advanced Bank Management · Module B · May / June 2027"
 
 N002 · In our last class, we saw how a safe branch prevents harm. Clear rules, fair safety, and steady conditions keep trouble away from the counter.
@@ -133,16 +133,16 @@ N027a · McGregor has shown how a manager shapes the mood of a branch. That mood
 
 > 1 C: "Motivation: one person's drive · Morale: the mood of the team"
 
-N027b · Four things lift morale, and a past paper gave all four. Tell people the goal. Take their ideas seriously. Notice it when they reach a milestone. And care for their well-being while letting them take part in decisions.
+N027b · Four things lift morale. Tell people the goal. Take their ideas seriously. Notice it when they reach a milestone. And care for their well-being while letting them take part in decisions.
 
 > 1 C: "Morale: share goals · value ideas · recognise milestones · wellness and participation"
 
-N027c · Papers also speak of motivation at two levels: individual level and organisation level. At the individual level, ask what this one person needs. Growth, respect, money. At the organisation level, ask what the bank does for everybody: fair rewards, a good culture, a clear goal.
+N027c · Motivation itself works at two levels. At the individual level, ask what this one person needs. At the organisation level, ask what the bank does for everybody: fair rewards, good leaders, and a job worth doing.
 
 > 1 C: "Individual level: one person's needs · Organisation level: rewards, culture, shared goal for all"
 
-N028 · To lock McGregor in before we move on, take our first memory line: X watches the clock, Y trusts the mind.
-> 1 C: Hook 1 — "X watches the clock, Y trusts the mind"
+N028 · So, McGregor in one breath. X watches the clock, Y trusts the mind.
+> 1 C: "X watches the clock, Y trusts the mind"
 
 N029 · Quick check before we move on. Manoj, a branch head, believes his clerks will slack off unless he locks the attendance register at nine-thirty sharp and signs off every voucher himself. Which of McGregor's theories matches Manoj's belief?
 > 1 N: "Check 1: Manoj locks register & checks every voucher — Theory X or Theory Y?" · H: 4 s
@@ -188,8 +188,8 @@ N041 · On the exam, you must know the clean five-step ascending order from bott
 N042 · Yet if you open Maslow's own nineteen forty-three paper, Maslow explicitly warned that the hierarchy is not a rigid, all-or-none staircase. He wrote that a lower need does not have to be one hundred per cent satisfied before the next need emerges — in real life, most people are partly satisfied and partly unsatisfied at every level at the same time, and some people even value esteem or ideals above comfort.
 > 1 N: "Maslow (1943) primary nuance: order is NOT rigid; partial satisfaction (not 100%) allows higher needs to emerge" [F4]
 
-N043 · Carry our second memory line for the five steps in order: Bread, Shield, Bond, Pride, Peak — five steps up Maslow's ladder.
-> 1 C: Hook 2 — "Bread, Shield, Bond, Pride, Peak — five steps up Maslow's ladder"
+N043 · Climb it once more from the ground. Bread, then a shield: Physiological and Safety. Then a bond: Social. Then pride and peak: Esteem and Self-actualisation.
+> 1 C: "Bread, Shield, Bond, Pride, Peak — five steps up Maslow's ladder"
 
 N044 · Still, managers in the nineteen sixties wanted a model that felt closer to real office life — where people want two things at once, and sometimes fall backward when blocked.
 > 1 S: arrow from Maslow 5 steps to Alderfer 3 bands
@@ -230,8 +230,8 @@ N056 · Quick check. Tarun, a branch officer, is denied a chance to lead a new d
 N057 · Alderfer's. Maslow's ladder has no road down. Blocked at Growth, Tarun slid back to Existence, the allowances, and Relatedness, the tea breaks: frustration-regression.
 > 1 N: "Check 2 Answer: Alderfer's ERG · Frustration-Regression ✓" [F5]
 
-N055 · Keep our third memory line: Blocked at Growth, slide back down — that is Alderfer's frustration-regression.
-> 1 C: Hook 3 — "Blocked at Growth, slide back down: Alderfer's frustration-regression"
+N055 · Blocked at Growth, slide back down. That is Alderfer, and that is the word to look for in a case: frustration-regression.
+> 1 C: "Blocked at Growth, slide back down: Alderfer's frustration-regression"
 
 ## Chapter 3 · Herzberg's Two Scales, McClelland's Three Drives, and Content vs Process
 
@@ -280,11 +280,11 @@ N071 · Before we move to our next thinker, one Herzberg rule trips up many cand
 N071i · Herzberg was not alone in saying meaningful responsibility matters; one more thinker stood beside him, Chris Argyris. A child waits, and thinks only of today. A grown person acts on her own and plans far ahead. Argyris said many offices treat grown people like children, with tight rules, and then wonder why they lose interest.
 > 1 C: "Chris Argyris: Immaturity–Maturity theory · passive → active · dependent → independent · short view → long view"
 
-N071k · And do not mix motivation with performance appraisal, as a past exam question tried to. Motivation is the wish to work. Appraisal looks at what came out of it. So motivation works on two levels. One is inside the person, her own needs and goals. The other is what the bank builds around her, like fair rewards, good leaders and a job worth doing.
-> 1 C: "Motivation = the wish to work · Appraisal = measuring the result · Individual level: needs, goals · Organisation level: rewards, leadership, job design"
+N071k · One more pair that gets mixed up: motivation and performance appraisal. Motivation is the wish to work. Appraisal looks at what came out of it.
+> 1 C: "Motivation = the wish to work · Appraisal = measuring the result"
 
-N072 · Now back to Herzberg himself, and to our fourth memory line: Hygiene stops the ache, Motivators light the spark.
-> 1 C: Hook 4 — "Hygiene stops the ache, Motivators light the spark"
+N072 · Now back to Herzberg himself. Hygiene stops the ache. Motivators light the spark.
+> 1 C: "Hygiene stops the ache, Motivators light the spark"
 
 N073 · Now Ramesh looks across the Coimbatore hall at three different officers: Padma, Shalini, and Karim. All three work under the same manager and the same rules, yet each one lights up for a completely different reason.
 > 1 S: three spotlights on Padma (Achievement), Shalini (Affiliation), Karim (Power)
@@ -433,15 +433,15 @@ N119 · Content theories ask what motivates people; Process theories ask how mot
 
 ## Close
 
-N120 · Before we pack up, let us recall today. We built four big blocks around Coimbatore branch. Try saying all four to yourself first.
+N120 · It is evening in Coimbatore. Vinod, Padma, Shalini and Karim are going home. Which four groups of ideas did we use to understand them?
 > 1 S: blank Mind Map with "Coimbatore Branch · What Do People Want?" at centre and 4 empty branches · H: 18 s
 
 N121 · First, the shift from Taylor and the rabble hypothesis to Mayo and McGregor's Theory X and Theory Y. Second, Maslow's five steps — with his own non-rigid caveat — and Alderfer's three-band ERG bridge. Third, Herzberg's two separate scales of hygiene and motivators. Fourth, McClelland's three learned drives and the line separating content from process.
 > 1 M: reveal all 4 nodes "Taylor, Mayo, Rabble & Theory X/Y" · "Maslow 5 & Alderfer ERG" · "Herzberg 2 Scales" · "McClelland 3 Needs & Content vs Process"
 > 1 M: centre "Content Motivation Theories" · "Early Thinkers: Taylor 1911 time-motion misses the person; Fayol 5 functions, 14 principles, unity command; Elton Mayo 1945 Hawthorne criticised rabble hypothesis; Rabble hypothesis = unorganised money-only crowd" · "McGregor and Morale: Theory X controls, Theory Y trusts self-direction; Manager assumptions, not employee personality types (trap); Motivation = individual, Morale = whole team; Morale: goal, ideas, milestones, health participation" · "Maslow 1943 Hierarchy: Physiological, Safety, Social, Esteem, Self-actualisation; Satisfied need no longer motivates effort; Maslow warned order is not rigid" · "Alderfer 1969 ERG: Existence, Relatedness, Growth compress five steps; Multiple need levels activate at once; Frustration-regression slides down when Growth blocked" · "Herzberg 1959 Two-Factor: Hygiene context: pay, security, conditions, policy (trap); Motivators content: achievement, recognition, responsibility, growth; Two scales: opposite dissatisfaction is no dissatisfaction; Argyris: tight rules treat adults like children" · "McClelland Three Needs: Achievement: moderate risk, responsibility, rapid feedback; Affiliation wants warmth, avoids unpopular conflict; Institutional social power beats personal ego power; Content asks what, Process asks how"
 
-N122 · Take our four short lines with you. X watches the clock, Y trusts the mind. Then five steps up Maslow's ladder. Bread and Shield. Bond, Pride and Peak. Blocked at Growth, slide back down: that is Alderfer. Hygiene stops the ache, Motivators light the spark.
-> 1 C: 4-hook summary card
+N122 · Two traps to carry out of here. In Maslow you climb up, and only Alderfer lets you slide back down. And in Herzberg, a better salary stops the ache, but it does not light the spark.
+> 1 C: "Maslow: up only · Alderfer: up and down · Herzberg: salary = hygiene, not a motivator"
 
 N123 · One small exercise before your next shift at the branch: pick one complaint you heard this week and tag it — was it a missing hygiene factor, or a missing motivator?
 > 1 C: homework card "Tag 1 branch complaint this week: Hygiene factor or Motivator?" · C: "You can now (B3.4 Part 1): Explain Rabble Hypothesis & Theory X/Y · Order Maslow's 5 needs & apply Alderfer's ERG · Separate Herzberg's Hygiene vs Motivators · Spot McClelland's 3 drives & distinguish Content vs Process" · H: 5 s

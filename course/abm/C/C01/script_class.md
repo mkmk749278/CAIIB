@@ -89,7 +89,7 @@ N017b · A lending officer also watches two numbers from the Government's budget
 
 > 1 C: "Fiscal deficit = total expenditure − receipts without borrowings · Revenue deficit = revenue expenditure − revenue receipts"
 
-N017c · If the Government borrows much, less money may be left for companies, and interest can rise. While we are on public spending, keep one economist's name ready for a one mark question: Hugh Dalton, who said public spending is justified as long as the good it does outweighs the pain of taxation.
+N017c · If the Government borrows much, less money may be left for companies, and interest can rise. So when is public spending worth it? The economist Hugh Dalton answered: as long as the good it does outweighs the pain of taxation.
 
 > 1 C: "High government borrowing → less for others, rates up · Dalton: maximum social advantage"
 
@@ -133,7 +133,7 @@ N027 · It arises from both internal factors inside the bank and external factor
 
 > 1 S: Both Internal (weak appraisal/structuring) + External (economy/weather/policy)
 
-N027a · And there is a loss that no rating can see coming. A flood wipes out the whole factory in one night, or a court orders a penalty larger than the company's entire worth. Everything the borrower owns is gone. Past papers call this annihilation risk.
+N027a · And there is a loss that no rating can see coming. A flood wipes out the whole factory in one night, or a court orders a penalty larger than the company's entire worth. Everything the borrower owns is gone. That is annihilation risk.
 
 > 1 C: "Annihilation risk: one event wipes out the borrower's whole net worth · no rating model catches it"
 
@@ -517,7 +517,7 @@ N117 · Back at Bhima Bank in Kolhapur, Omkar closes the day with Sarang Pumps' 
 
 > 1 M: centre "Principles of Sound Lending" · "Role of Credit: Financial intermediation moves savings to borrowers; Non-productive credit causes inflationary pressure (trap); Credit risk is internal plus external" · "Banking History Milestones: 1967 Social Control, Jul 1969 14 banks; Dec 1969 Lead Bank by Gadgil, Nariman; Aug 1975 Tandon need-based, 1980 6 banks; Dec 1980 Chore, 1991/98 Narasimham consolidation" · "Recovery Laws: DRT 1993 and SARFAESI Act 2002; IBC May 2016 brought creditor-in-control regime" · "Six Cardinal Principles: Safety first, Liquidity second, Profitability third; Purpose fourth means productive, never speculative; Diversification fifth spreads sector concentration risk; Security sixth is fallback cushion only (trap)" · "Five Cs and Appraisal: Classic 3 Cs = Character, Capacity, Capital; Plus Collateral and external Conditions; Independent appraisal never trusts borrower consultant"
 
-N118 · Before our next class, take one question home with you: once you know the principles of lending, how do legal borrower types — a sole proprietor, a partnership, a limited liability partnership, a company, or a trust — change the way a bank lends?
+N118 · Next time we stay at Omkar's desk. A sole proprietor, a partnership, a limited liability partnership, a company, or a trust: who can sign, and what must the bank check each time?
 
 > 1 S: Homework for C02: How do legal borrower types change the way a bank lends?
 
