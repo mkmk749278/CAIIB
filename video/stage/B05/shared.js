@@ -467,8 +467,8 @@
     const r = hasSide ? 148 : 180;
     let out = `
       <circle cx="${cx}" cy="${cy}" r="64" fill="rgba(242,184,75,0.20)" stroke="${PALETTE.goldBright}" stroke-width="4"/>
-      <text x="${cx}" y="${cy - 4}" text-anchor="middle" font-family="${TYPE.font}" font-size="32" font-weight="800" fill="${PALETTE.goldBright}">BASEL</text>
-      <text x="${cx}" y="${cy + 30}" text-anchor="middle" font-family="${TYPE.font}" font-size="32" font-weight="800" fill="${PALETTE.goldBright}">III</text>
+      <text x="${cx}" y="${cy - 11}" text-anchor="middle" font-family="${TYPE.font}" font-size="32" font-weight="800" fill="${PALETTE.goldBright}">BASEL</text>
+      <text x="${cx}" y="${cy + 34}" text-anchor="middle" font-family="${TYPE.font}" font-size="32" font-weight="800" fill="${PALETTE.goldBright}">III</text>
     `;
     CAP_BRANCHES.forEach((b, idx) => {
       const rad = (b.angle * Math.PI) / 180;
