@@ -9,10 +9,9 @@ For Gemini 1. The owner asked for this: requests and answers in GitHub, no Drive
    your branch already. After every ten jobs, and after the last one, read this page on `main` again: new jobs are added all the time, the most urgent in front. Go on until every job
    on the page has an answer. If the app stops you, the owner writes `go on`: read this page again and take the first job without an answer.
 
-   `AFM_A20b_r4a`, `AFM_A26b_r4a`, `AFM_C01_r3a`, `AFM_C12_r3a`, `AFM_C28_r3b`, `AFM_C19_r2b`, `AFM_C27_r2a`, `AFM_D08b_r2b`, `IEIFS_C01_r8a`,
-   `IEIFS_C03_r6a`, `IEIFS_C18_r6a`, `IEIFS_C08_r5a`, `IEIFS_D06_r5a`, `IEIFS_C19_r4a`, `IEIFS_C22_r4a`, `IEIFS_D29_r4a`, `IEIFS_D28_r3a`,
-   `IEIFS_D32_r3a`, `AFM_B16_r5a`, `AFM_A21_r4a`, `AFM_B04_r4a`, `AFM_B17_r4a`, `AFM_B18_r4a`, `AFM_C03_r4a`, `AFM_C04_r4a`, `AFM_B11_r3a`,
-   `AFM_C02_r3a`, `AFM_C18_r3a`, `AFM_C24_r3a`, `AFM_D18_r3a`
+   `IEIFS_C01_r9a`, `IEIFS_C03_r7a`, `IEIFS_D06_r5a`, `IEIFS_C19_r4a`, `IEIFS_C22_r4a`, `IEIFS_D28_r3a`, `AFM_B16_r5a`, `AFM_A21_r4a`, `AFM_C28_r4a`,
+   `AFM_C27_r3a`, `AFM_D08b_r3a`, `IEIFS_C18_r7a`, `IEIFS_C08_r6a`, `IEIFS_D29_r5a`, `IEIFS_D32_r4a`, `AFM_A20b_r5a`, `AFM_A26b_r5a`, `AFM_B04_r4a`,
+   `AFM_B17_r4a`, `AFM_B18_r4a`, `AFM_C03_r4a`, `AFM_C04_r4a`, `AFM_B11_r3a`, `AFM_C02_r3a`, `AFM_C18_r3a`, `AFM_C24_r3a`, `AFM_D18_r3a`
 
 3. First line of every answer: `Listener: Gemini 1 · Model: <the model you run on now, as the app shows it>`. If you cannot see it, write `not known`.
    On a light model (Helium, Hydrogen, Flash, Flash-Lite) do no job, and say so.

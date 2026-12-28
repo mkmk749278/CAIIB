@@ -1,6 +1,6 @@
 # C01 · "What shall I paint on the board?" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 10 of 10 past questions · last two fresh listeners 9 / 8 / 9 / 9 and 8 / 7 / 8 / 8 and 8 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C1.1 (forms of business organisation).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module C · May / June 2027 · rules as on 31 December 2026". Companies Act, 2013; Indian Partnership Act, 1932; Limited Liability Partnership Act, 2008; co-operative societies law.
 - Story: Kuttalam and Porunai Bank, Tenkasi: Sankari, Marimuthu, Zakira, Thenmozhi, a sign painter. Case: Sigur Bank, Masinagudi: Rosamma, Akbar.
@@ -94,7 +94,7 @@ N020 · Who registers such a firm? Not a ministry in Delhi. The registrar of fir
 
 > 1 C: "registered with: REGISTRAR OF FIRMS (STATE Government)"
 
-N021 · It is not a must. But a firm that is not registered can hardly sue its own customer in court.
+N021 · Registration is optional, but an unregistered firm cannot go to court to sue a customer on a contract.
 
 > 1 C: "registration OPTIONAL · UNREGISTERED: cannot SUE to enforce a contract"
 
@@ -128,7 +128,7 @@ N028 · At least two partners, and no upper limit.
 
 > 1 C: "minimum 2 partners · NO maximum"
 
-N029 · Two of them are designated, they answer to the law. Both are human beings, and at least one lives in India.
+N029 · Two of them are designated partners who answer to the law. Both must be individuals, and at least one must be resident in India.
 
 > 1 C: "2 DESIGNATED PARTNERS, individuals, 1 RESIDENT in India"
 
@@ -162,11 +162,11 @@ N036 · There is no limit.
 
 ## The boards that end in Limited
 
-N037 · Now the painter needs more paint, for the names get longer. A company. It is always a person of its own, and the owners lose only what their shares cost.
+N037 · Now the painter needs more paint, because the names are getting longer. A company is always a separate legal person, and the owners can lose only the amount they put into their shares.
 
 > 1 C: "5. COMPANY: separate LEGAL PERSON · liability LIMITED to the shares"
 
-N038 · A private company needs two members, and may have two hundred. It does not sell its shares to the public, and one cannot sell them on freely.
+N038 · A private company needs at least two members, and can have up to two hundred. It does not offer its shares to the public, and members cannot freely transfer their shares to anyone.
 
 > 1 C: "PRIVATE: 2 to 200 members · share transfer RESTRICTED · no offer to the PUBLIC"
 
@@ -250,7 +250,7 @@ N057 · Now that all seven legal forms are clear, Sankari asks one practical fin
 
 > 1 C: "which business LASTS?"
 
-N058 · That does not depend on the name. Her money has a price, the interest of the bank, and what she herself wants for her savings. Cost of capital.
+N058 · That does not depend on the name. Her money has a price: the interest she pays the bank, plus the return she expects on her own savings. That is the cost of capital.
 
 > 1 C: "COST OF CAPITAL: the price of all the money in the business"
 

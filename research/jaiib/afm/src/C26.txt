@@ -37,14 +37,14 @@ To whom are rights debentures offered first? || RIGHTS DEBENTURES: first to whom
 To the existing shareholders. || EXISTING SHAREHOLDERS
 ## The paper of the strong
 Back to Arul's photo. A commercial paper, CP, is a promise to pay, a promissory note. It is unsecured, and it runs for a short time. || COMMERCIAL PAPER, CP = UNSECURED PROMISSORY NOTE, money market
-Whoever has only a good name to pledge must really have a good name. So it needs a rating, at least A three. || RATING: at least A3
+When a company borrows only on its name without security, its creditworthiness must be proven, so it needs a rating of at least A three. || RATING: at least A3
 The minimum amount is five lakh, and then in multiples of five lakh. So no small pickle maker buys it casually. || at least Rs 5 LAKH, in multiples of Rs 5 LAKH
 It runs from seven days up to one year. || 7 DAYS to 1 YEAR
-There is no real paper any more. It lives only in a demat account. || only in DEMAT form
-It is sold below its value, and paid back in full. The difference is the interest. || sold at a DISCOUNT, repaid at FACE VALUE
+There is no real paper any more. It lives only in electronic form, in a demat account. || only in DEMAT form
+It is sold at a discount below its face value and paid back in full on maturity, and that difference is the interest. || sold at a DISCOUNT, repaid at FACE VALUE
 May the company buy it back earlier? Yes, but not before seven days have passed. The old rule said thirty, and some old questions still have it. || BUYBACK: only after 7 DAYS (old rule: 30 days)
 And when the day has come, the money must be there. No days of grace. || no DAYS OF GRACE
-What is not allowed? Nobody may guarantee the sale, no bank may stand behind it, and there is no right to end it early. || not allowed: UNDERWRITING, CO-ACCEPTANCE, CALL or PUT OPTION
+What is not allowed? No underwriting to guarantee the sale, no bank guarantee behind it, and no call or put option to end it early. || not allowed: UNDERWRITING, CO-ACCEPTANCE, CALL or PUT OPTION
 What is the shortest time for a commercial paper? || CP: at least ? || 6
 Seven days. || 7 DAYS
 And its smallest amount? || CP: smallest AMOUNT? || 6
@@ -70,7 +70,7 @@ Four point one seven per cent. || 20,000 ÷ 4,80,000 = 4.17%
 Now let us look at Sankari again. She has no rating, but she has a drawer full of bills that shops have not paid yet. Somebody buys these bills from her. He is a factor. || FACTOR buys unpaid BILLS = TRADE RECEIVABLES
 This business is called factoring. He pays about eighty per cent at once, and the rest when the shop has paid. || FACTORING: 75 to 85% at once, the rest later
 He also keeps the book of debtors, sends the reminders, and collects the money. It is much more than a loan. || + keeps the SALES LEDGER, COLLECTS
-Three people belong to it. Sankari, who sells the bill, is the assignor. The factor. And the shop, the debtor. || ASSIGNOR = seller · FACTOR · DEBTOR = buyer
+There are three parties in factoring: Sankari, who sells the bill, is the assignor; the finance firm buying it is the factor; and the shop that must pay is the debtor. || ASSIGNOR = seller · FACTOR · DEBTOR = buyer
 And if the shop never pays? That depends on the contract. With recourse, the factor comes back to Sankari. || WITH RECOURSE: the SELLER bears the loss
 Without recourse, he bears it himself. || WITHOUT RECOURSE: the FACTOR bears it
 This is the difference from bill discounting. There the bank normally comes back to the seller, and it keeps no sales ledger for him. || BILL DISCOUNTING: normally with recourse, only FINANCE
@@ -79,7 +79,7 @@ With trade receivables, that is, unpaid bills. || TRADE RECEIVABLES
 In factoring without recourse, who bears the loss if the debtor does not pay? || WITHOUT RECOURSE: loss with ? || 7
 The factor. || FACTOR
 ## The same, for exports
-If an overseas buyer like Herr Vogel wanted two years to pay for an export order, something else would be needed. A bank buys his promise with all its risk, and Sankari gets her money today. That is forfaiting. || FORFAITING: EXPORT receivables, medium and long term
+If an overseas export buyer, like Herr Vogel in Germany, wanted two years to pay for an order, something else would be needed. A bank buys his promise with all its risk, and Sankari gets her money today. That is forfaiting. || FORFAITING: EXPORT receivables, medium and long term
 It is only for exports, it is always without recourse, and it runs from about half a year to five years or more. || only EXPORTS · always WITHOUT RECOURSE · 180 DAYS to 5 YEARS and more
 The bill is paid in full, less the discount, not only eighty per cent. || 100%, less DISCOUNT
 A bill of exchange or a promissory note is needed, and mostly the bank of the buyer stands behind it. || BILL OF EXCHANGE or PROMISSORY NOTE, backed by the importer's bank
@@ -88,13 +88,14 @@ Similar to factoring, but only for exports, with bills of exchange or promissory
 Forfaiting. || FORFAITING
 ## A market for bills
 Small firms often wait very long for their money, above all from large companies. For them there is an online platform called TReDS, the Trade Receivables Discounting System. || TREDS = TRADE RECEIVABLES DISCOUNTING SYSTEM
+On TReDS each accepted bill becomes one factoring unit. And if the big buyer starts the process and not the seller, it is called reverse factoring. || BILL on TReDS = FACTORING UNIT · started by the BUYER = REVERSE FACTORING
 The small firm puts its bill there. The large buyer confirms it. And then several banks bid for it, and the cheapest one wins. || MSME uploads the bill → BUYER accepts → FINANCIERS bid
 The Reserve Bank gives the licence for it, under the Payment and Settlement Systems Act of two thousand and seven. || authorised by RBI · PAYMENT AND SETTLEMENT SYSTEMS ACT, 2007
 Only micro, small and medium enterprises can sell there. And if the buyer fails, nobody comes back to them. || SELLERS: only MSMEs · WITHOUT RECOURSE to the seller
 On TReDS, who can be the seller of a bill? || TREDS: SELLER = ? || 7
 Only a micro, small or medium enterprise. || MSME
 ## Perambalur, Marudaiyar Bank
-Now let us test you in Perambalur, in the maize country. At Marudaiyar Bank, George sorts requests, and Selvanayaki asks him, which way fits? || Marudaiyar Bank, Perambalur
+Now let us test you with four branch cases at Marudaiyar Bank in Perambalur, where George sorts requests, and Selvanayaki asks him, which way fits? || Marudaiyar Bank, Perambalur
 A listed company with a very good rating needs twenty crore for sixty days, without security. What fits? || LISTED, top RATING, 20 crore, 60 days, unsecured: = ? || 8
 A commercial paper. || COMMERCIAL PAPER
 A maize mill has bills on forty shops. It wants money now, and nobody has time to run after the shops. What fits here? || BILLS on 40 shops, wants COLLECTION too: = ? || 8
@@ -115,7 +116,7 @@ The assignor. || ASSIGNOR
 Fifth. A limited liability partnership has a net worth of fifty crore. Can it issue a commercial paper? || 5. LLP, NET WORTH 50 CRORE: CP? || 8
 No. A hundred crore is needed. || NO: 100 CRORE
 ## From memory
-Six ways, and you walk through them once more. || M: PUBLIC DEPOSIT: 6 to 36 months → ICD: company to company, unsecured → RIGHTS DEBENTURES: own shareholders → COMMERCIAL PAPER: 5 lakh, 7 days to 1 year, A3, unsecured → FACTORING: 80%, collects · FORFAITING: exports, 100%, no recourse → TREDS: MSMEs
+Now let us quickly recap the key points from these six funding routes. || M: PUBLIC DEPOSIT: 6 to 36 months → ICD: company to company, unsecured → RIGHTS DEBENTURES: own shareholders → COMMERCIAL PAPER: 5 lakh, 7 days to 1 year, A3, unsecured → FACTORING: 80%, collects · FORFAITING: exports, 100%, no recourse → TREDS: MSMEs
 What are the four facts about the commercial paper, amount, time, rating and security? || CP: AMOUNT · TIME · RATING · SECURITY = ? || 13
 Five lakh rupees, seven days to one year, A three rating, and unsecured. || Rs 5 LAKH · 7 DAYS to 1 YEAR · A3 · UNSECURED
 And factoring or forfaiting, which one is always without recourse? || always WITHOUT RECOURSE: which? || 7

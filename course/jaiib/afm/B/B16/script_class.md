@@ -86,7 +86,7 @@ N018 · Let us go down once, in lakh. Interest earned twelve hundred, other inco
 
 > 1 C: "13: 1,200 + 14: 200 = 1,400"
 
-N019 · Interest paid seven hundred, expenses three hundred, provisions one hundred and twenty. Eleven hundred and twenty. What is the net profit?
+N019 · Against fourteen hundred lakh of income, interest paid is seven hundred, expenses three hundred, and provisions one hundred and twenty, eleven hundred and twenty in all. What is the net profit?
 
 > 1 C: "15: 700 + 16: 300 + provisions 120 = 1,120 · NET PROFIT?" · H: 9 s
 
@@ -126,7 +126,7 @@ N028 · No. It needs the permission of the Reserve Bank.
 
 > 1 C: "prior RBI APPROVAL"
 
-N029 · And there is a line that nobody may cross. All costs and all provisions stand above it, before the profit is shown. You cannot hide a bad loan by paying for it out of the reserve.
+N029 · And there is a strict rule about the profit line: all costs and all provisions must stand above it, before the net profit is shown. You cannot hide a bad loan by paying for it out of the reserve.
 
 > 1 C: "ABOVE THE LINE: all expenses and provisions, before net profit · reserves: only BELOW the line"
 
@@ -228,7 +228,7 @@ N052 · For medium firms and all other regular, good loans, called standard loan
 
 > 1 C: "0.40%: medium and all others · 1.00%: commercial real estate · 0.75%: its residential housing part"
 
-N053 · Substandard, fifteen per cent of the whole loan. And if there was no security from the beginning, twenty-five.
+N053 · For a substandard asset, the provision is fifteen per cent of the whole loan. And if there was no security from the beginning, it is twenty-five per cent.
 
 > 1 C: "SUBSTANDARD: 15% of the total · UNSECURED: 25% (infrastructure with escrow: 20%)"
 
@@ -244,7 +244,7 @@ N056 · But when it is doubtful, we cut the loan in two pieces. What the securit
 
 > 1 C: "DOUBTFUL: split: SECURED part | UNSECURED part"
 
-N057 · The bare part, one hundred per cent, at once.
+N057 · For the unsecured part, the bare portion with no security, the provision is one hundred per cent at once.
 
 > 1 C: "UNSECURED part: 100%"
 
@@ -302,7 +302,7 @@ N070 · Two old RBI limits have been removed under the new rules: the old twenty
 
 > 1 C: "gone: HTM limit 25% ✗ · HFT 90 days ✗"
 
-N071 · SLR stands for Statutory Liquidity Ratio, the approved liquid securities a bank is required to hold. Now tell me, do units of a mutual fund count as SLR investments?
+N071 · SLR stands for Statutory Liquidity Ratio, the approved liquid securities like government bonds that a bank is required to hold. Now tell me, do units of a mutual fund count as SLR investments?
 
 > 1 C: "MUTUAL FUND units: SLR or non-SLR?" · H: 6 s
 

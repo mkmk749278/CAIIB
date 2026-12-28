@@ -66,7 +66,7 @@ N013 · Nirmala opens the tax file. For your own books, she says, you may choose
 
 > 1 C: "Own books: choose · INCOME TAX: no free choice"
 
-N014 · Income tax law works with written down value. It puts similar assets together into one block, with one rate for the whole block.
+N014 · Income tax law works with written down value. It groups similar assets, such as all computers or all vehicles, into one block with a single rate for the whole block.
 
 > 1 C: "INCOME TAX → WDV on a BLOCK OF ASSETS"
 
@@ -100,7 +100,7 @@ N021 · And for the written down value? The even burden. And it writes off a lar
 
 > 1 C: "WDV + : even burden · fits things that are soon OUTDATED · accepted for tax"
 
-N022 · Against it, a small book value always remains on the books. And to find the exact rate from cost, life and scrap, you need an n-th root formula, which a basic calculator cannot easily do.
+N022 · Against it, a small book value always remains on the books. And to find the exact rate from cost, life, and scrap value, you need a complicated root formula that a basic calculator cannot easily handle.
 
 > 1 C: "WDV − : never zero · finding the RATE needs a root formula"
 
@@ -160,7 +160,7 @@ N035 · It only asks that the method match how the asset is used up, and it name
 
 > 1 C: "AS 10 names: STRAIGHT LINE · DIMINISHING BALANCE · UNITS OF PRODUCTION"
 
-N036 · Textbooks also mention a few more names you should just recognise for now: sum of the years' digits, sinking fund, annuity, machine hour rate, and revaluation for small items like loose tools, where you simply check their value again each year.
+N036 · Textbooks also list five more names you only need to recognise for now: sum of the years' digits, sinking fund, annuity, machine hour rate, and revaluation, which is used for small items like loose tools by checking their value each year.
 
 > 1 C: "+ SUM OF THE YEARS' DIGITS · SINKING FUND · ANNUITY · MACHINE HOUR RATE · REVALUATION (loose tools)"
 
@@ -226,7 +226,7 @@ N051 · Thirteen thousand three hundred and thirty-three.
 
 > 1 C: "20,000 × 2 ÷ 3 = Rs 13,333.33"
 
-N052 · Of all the methods, this one takes the most in the first two years.
+N052 · Because the rate is doubled, this method writes off a much heavier chunk at the start.
 
 > 1 C: "HIGHEST in years 1 and 2"
 
@@ -240,7 +240,7 @@ N054 · Double declining balance.
 
 ## Part of a year
 
-N055 · Now that we have covered the methods, let us look at a quick timing rule: suppose Marimuthu buys a car on the first of October, and our accounting year ends on the thirty-first of March. How much of the first year's depreciation goes into the accounts?
+N055 · Now that we have covered the methods, what if a business buys an asset in the middle of the year? Suppose Marimuthu buys a car on the first of October, and our accounting year ends on the thirty-first of March. How much of the first year's depreciation goes into the accounts?
 
 > 1 C: "Car, 1 OCTOBER, books close 31 MARCH"
 
@@ -274,7 +274,7 @@ N062 · Yes, if the new method fits the use of the machine better. And what abou
 
 > 1 C: "YES, if it fits the use better"
 
-N063 · AS Ten treats the change as a change in an estimate. You go on from today's book value, and only the coming years change. The old rule wanted every past year calculated again from the start, but that rule is gone.
+N063 · AS Ten treats this switch as a change in an accounting estimate, which simply means you continue from today's book value and change only the coming years. The old rule wanted every past year calculated again from the start, but that rule is gone.
 
 > 1 C: "CHANGE IN ESTIMATE → only the FUTURE · old rule (recalculate the past): GONE"
 

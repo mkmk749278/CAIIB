@@ -116,7 +116,7 @@ N025 · His opinion is whether they give a true and fair view, and whether laws 
 
 > 1 C: "TRUE AND FAIR VIEW · laws, standards · controls"
 
-N026 · In a bank he looks closely at the loans and advances, along with key regulatory checks like priority sector lending, C-R-R, S-L-R, and capital adequacy, to see whether Reserve Bank guidelines were followed.
+N026 · In a bank, he looks closely at loans and advances, along with key Reserve Bank compliance rules like priority sector lending, reserve ratios such as C-R-R and S-L-R, and capital adequacy, to check whether guidelines were followed.
 
 > 1 C: "LOANS · PRIORITY SECTOR · CRR · SLR · CAPITAL · RBI rules"
 
@@ -196,7 +196,7 @@ N044 · For six years. Even if he was there for only one.
 
 > 1 C: "6 YEARS, even after a shorter stay"
 
-N045 · Older books say four years. That is over.
+N045 · Older textbooks still say four years, so do not get trapped, that old rule has changed.
 
 > 1 C: "old: 4 years ✗"
 
@@ -254,7 +254,7 @@ N058 · Four.
 
 > 1 C: "4"
 
-N059 · Now, the statutory auditors cannot visit every single branch. So they cover the twenty branches with the biggest loans, which together must hold at least fifteen per cent of all loans.
+N059 · Once appointed, statutory auditors obviously cannot visit every single branch, so they must cover the twenty branches with the biggest loans, holding at least fifteen per cent of total loans.
 
 > 1 C: "TOP 20 BRANCHES by advances, covering at least 15% of all advances"
 
@@ -276,7 +276,7 @@ N063 · No. It is submitted in addition to the short report.
 
 > 1 C: "NO: in ADDITION"
 
-N064 · The Board reads it, writes its view, and sends it to the Reserve Bank. Within how many days? Sixty.
+N064 · The Board reads this long report, adds its own comments, and must send it to the Reserve Bank within sixty days.
 
 > 1 C: "LFAR + views of the Board → RBI within 60 DAYS"
 

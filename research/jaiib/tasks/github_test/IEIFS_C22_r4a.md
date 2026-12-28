@@ -104,7 +104,7 @@ A man without any licence gives false tips. Can SEBI order him to stop? (pause 6
 
 Yes. The order can go to any person.
 
-Now we move to the middle. IRDAI, the Insurance Regulatory and Development Authority of India, you know from the brown policy.
+Now we move to the middle chairs. IRDAI, the Insurance Regulatory and Development Authority of India, which you already met in our insurance class.
 
 It was the Malhotra committee that wanted it, in ninety-three. The act is from ninety-nine, and it started in April two thousand.
 
@@ -140,13 +140,13 @@ One chairperson, three full time, three part time. Seven.
 
 It began in two thousand three as an interim body without its own law. Its act was passed in September twenty thirteen, and came into force on the first of February, twenty fourteen.
 
-In the government it belongs to the Department of Financial Services in the Ministry of Finance.
+In the government, it comes under the Department of Financial Services in the Ministry of Finance.
 
 It regulates the National Pension System, NPS, and the Atal Pension Yojana for people with small incomes.
 
 PFRDA also regulates NPS Vatsalya, a pension account for children, and the Unified Pension Scheme for government staff, since twenty twenty-five.
 
-More than two crore people are in the NPS. Since October twenty twenty-five there is also a door for those who bring your dinner on a scooter, NPS e-Shramik.
+More than two crore people are in the NPS. Since October twenty twenty-five, there is also a scheme for gig and delivery workers, like those who bring your dinner on a scooter, called NPS e-Shramik.
 
 Follow Mythili's money now. She pays it in at a bank or an office. That is the point of presence.
 
@@ -154,7 +154,7 @@ Somebody must write down that it is hers. That is the central recordkeeping agen
 
 Then the pension fund invests the money, while a trustee bank moves the cash safely between all these bodies.
 
-The custodian keeps the shares and bonds safe. And the NPS Trust owns everything, but for the members, not for itself.
+The custodian keeps the shares and bonds safe. And the NPS Trust holds all these assets in trust for the members, not for itself.
 
 Which one invests the money, the recordkeeping agency or the pension fund? (pause 7 seconds)
 
@@ -204,7 +204,7 @@ One. The two come from the government.
 
 Fifth. In which year did the PFRDA Act come into force? (pause 7 seconds)
 
-Since twenty fourteen. It was passed the year before.
+In twenty fourteen. It was passed the year before.
 
 Now carry the chairs back with us. Nine, ten and seven. How are they made up? (pause 14 seconds)
 

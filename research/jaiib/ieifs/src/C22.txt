@@ -44,7 +44,7 @@ Forty-five. || 45 DAYS
 A man without any licence gives false tips. Can SEBI order him to stop? || No licence, false tips: can SEBI stop him? || 6
 Yes. The order can go to any person. || YES: ANY PERSON
 ## Ten chairs: IRDAI
-Now we move to the middle. IRDAI, the Insurance Regulatory and Development Authority of India, you know from the brown policy. || IRDAI = INSURANCE REGULATORY AND DEVELOPMENT AUTHORITY OF INDIA
+Now we move to the middle chairs. IRDAI, the Insurance Regulatory and Development Authority of India, which you already met in our insurance class. || IRDAI = INSURANCE REGULATORY AND DEVELOPMENT AUTHORITY OF INDIA
 It was the Malhotra committee that wanted it, in ninety-three. The act is from ninety-nine, and it started in April two thousand. || MALHOTRA COMMITTEE, 1993 → IRDA ACT, 1999 → 19 April 2000
 The government chooses all ten. One chairperson, up to five full-time members, and up to four part-time members who come only for meetings. || 1 CHAIRPERSON + up to 5 WHOLE-TIME + up to 4 PART-TIME = 10
 One, five, four. More than twenty past questions want only these three numbers. || 1 + 5 + 4
@@ -63,14 +63,14 @@ The Malhotra committee. || MALHOTRA COMMITTEE
 And now to the window. PFRDA is the Pension Fund Regulatory and Development Authority. || PFRDA = PENSION FUND REGULATORY AND DEVELOPMENT AUTHORITY
 One chairperson, three full time, three part time. Seven. || 1 CHAIRPERSON + 3 WHOLE-TIME + 3 PART-TIME = 7
 It began in two thousand three as an interim body without its own law. Its act was passed in September twenty thirteen, and came into force on the first of February, twenty fourteen. || 2003: interim · PFRDA ACT passed 19 SEPTEMBER 2013 · in force 1 FEBRUARY 2014
-In the government it belongs to the Department of Financial Services in the Ministry of Finance. || DEPARTMENT OF FINANCIAL SERVICES, MINISTRY OF FINANCE
+In the government, it comes under the Department of Financial Services in the Ministry of Finance. || DEPARTMENT OF FINANCIAL SERVICES, MINISTRY OF FINANCE
 It regulates the National Pension System, NPS, and the Atal Pension Yojana for people with small incomes. || NATIONAL PENSION SYSTEM (NPS) · ATAL PENSION YOJANA (APY)
 PFRDA also regulates NPS Vatsalya, a pension account for children, and the Unified Pension Scheme for government staff, since twenty twenty-five. || NPS VATSALYA (children) · UNIFIED PENSION SCHEME (UPS), 2025
-More than two crore people are in the NPS. Since October twenty twenty-five there is also a door for those who bring your dinner on a scooter, NPS e-Shramik. || NPS: about 2.1 crore subscribers · NPS e-SHRAMIK: gig workers, October 2025
+More than two crore people are in the NPS. Since October twenty twenty-five, there is also a scheme for gig and delivery workers, like those who bring your dinner on a scooter, called NPS e-Shramik. || NPS: about 2.1 crore subscribers · NPS e-SHRAMIK: gig workers, October 2025
 Follow Mythili's money now. She pays it in at a bank or an office. That is the point of presence. || POINT OF PRESENCE (PoP): collects the money
 Somebody must write down that it is hers. That is the central recordkeeping agency. || CENTRAL RECORDKEEPING AGENCY (CRA): keeps the records
 Then the pension fund invests the money, while a trustee bank moves the cash safely between all these bodies. || PENSION FUND: invests · TRUSTEE BANK: moves the money
-The custodian keeps the shares and bonds safe. And the NPS Trust owns everything, but for the members, not for itself. || CUSTODIAN: keeps the securities · NPS TRUST: holds the assets for the members
+The custodian keeps the shares and bonds safe. And the NPS Trust holds all these assets in trust for the members, not for itself. || CUSTODIAN: keeps the securities · NPS TRUST: holds the assets for the members
 Which one invests the money, the recordkeeping agency or the pension fund? || Invests the money: recordkeeping agency or pension fund? || 7
 The pension fund. || PENSION FUND
 Provident fund, NPS, Atal Pension Yojana. Which one does PFRDA not regulate? || EPF · NPS · Atal Pension Yojana: NOT PFRDA? || 7
@@ -97,7 +97,7 @@ Twenty-five. Three times seven is only twenty-one. || 25 > 21
 Fourth. How many people on the board of SEBI come from the Reserve Bank, one or two? || 4. SEBI board: from RBI, 1 or 2? || 6
 One. The two come from the government. || 1 from RBI · 2 from the GOVERNMENT
 Fifth. In which year did the PFRDA Act come into force? || 5. PFRDA Act in force since? || 7
-Since twenty fourteen. It was passed the year before. || 1 FEBRUARY 2014
+In twenty fourteen. It was passed the year before. || 1 FEBRUARY 2014
 ## From memory
 Now carry the chairs back with us. Nine, ten and seven. How are they made up? || M: SEBI 1992: 1 + 2 + 1 + 5 = 9 → insider trading 25 crore or 3 times → 11D any person → SAT 45, Supreme Court 60 → IRDAI 2000: 1 + 5 + 4 = 10 → 5 years, age 65 → PFRDA 2014: 1 + 3 + 3 = 7 → NPS, APY, UPS → PoP, records, fund, custodian, trust || 14
 One, two, one and five for SEBI. One, five and four for IRDAI. One, three and three for PFRDA. || 1+2+1+5 · 1+5+4 · 1+3+3

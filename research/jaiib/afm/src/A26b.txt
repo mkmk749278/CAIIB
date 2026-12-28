@@ -35,7 +35,7 @@ And now to Mr Ganapathy himself. Statutory audit. A statute is a law. So the ban
 For banks, the law is section thirty of the Banking Regulation Act. || BANKING REGULATION ACT, SECTION 30
 Who prepares the accounts, he asks Thenmozhi. You, she says. No. The bank prepares them, and I give an opinion on them. || the BANK prepares · the AUDITOR gives an OPINION
 His opinion is whether they give a true and fair view, and whether laws and standards were followed. He also looks at the controls. || TRUE AND FAIR VIEW · laws, standards · controls
-In a bank he looks closely at the loans and advances, along with key regulatory checks like priority sector lending, C-R-R, S-L-R, and capital adequacy, to see whether Reserve Bank guidelines were followed. || LOANS · PRIORITY SECTOR · CRR · SLR · CAPITAL · RBI rules
+In a bank, he looks closely at loans and advances, along with key Reserve Bank compliance rules like priority sector lending, reserve ratios such as C-R-R and S-L-R, and capital adequacy, to check whether guidelines were followed. || LOANS · PRIORITY SECTOR · CRR · SLR · CAPITAL · RBI rules
 His report is printed with the accounts, so everybody can read it. || the report is PUBLIC
 And he must be a chartered accountant, or a firm in which most of the partners in India are chartered accountants. || CHARTERED ACCOUNTANT, or a firm with a majority of CA partners in India
 The exam paper likes to give you three wrong statements on this. The management decides how often it is done. The auditor prepares the accounts. Its first aim is to make the work more efficient. All three are wrong. || ✗ management sets how often · ✗ auditor prepares the accounts · ✗ first aim is efficiency
@@ -56,7 +56,7 @@ The shareholders, at the annual general meeting. || SHAREHOLDERS at the AGM
 Mr Ganapathy holds up his letter again. He gets three years in a row, and each year it has to be approved again. || 3 YEARS in a row, approved each year
 And then he must go, guess how long he must stay away before he can come back to the same bank? || Then OUT for how long? || 7
 For six years. Even if he was there for only one. || 6 YEARS, even after a shorter stay
-Older books say four years. That is over. || old: 4 years ✗
+Older textbooks still say four years, so do not get trapped, that old rule has changed. || old: 4 years ✗
 Can the concurrent auditor of a bank also be its statutory auditor? No. He would check his own work. || CONCURRENT auditor ≠ STATUTORY auditor of the same bank
 And if a firm has done any other non-audit work for the bank, there must be a cooling-off gap of one year before it can become statutory auditor. || other work for the bank ↔ audit: 1 YEAR gap
 One firm cannot take every bank in the country. In one year at most four commercial banks, and only one of them from the public sector. || ONE FIRM: max 4 commercial banks a year, only 1 PUBLIC SECTOR bank
@@ -71,13 +71,13 @@ Our bank has assets of forty thousand crore. How many firms does it need at leas
 Two. || 2
 And how many can it have at most? || At most? || 6
 Four. || 4
-Now, the statutory auditors cannot visit every single branch. So they cover the twenty branches with the biggest loans, which together must hold at least fifteen per cent of all loans. || TOP 20 BRANCHES by advances, covering at least 15% of all advances
+Once appointed, statutory auditors obviously cannot visit every single branch, so they must cover the twenty branches with the biggest loans, holding at least fifteen per cent of total loans. || TOP 20 BRANCHES by advances, covering at least 15% of all advances
 ## What he leaves behind
 After the financial year ends, he hands in two reports. The short one is the opinion that everybody can read. || 1. the AUDIT REPORT: the opinion
 Then there is a long one. It lists every weakness he has found, in loans, in controls, and in internal audit. It is called the long form audit report. || 2. LONG FORM AUDIT REPORT (LFAR): gaps and WEAK AREAS in operations, risk, controls
 Does the long one replace the short one? || Does the LFAR REPLACE the audit report? || 7
 No. It is submitted in addition to the short report. || NO: in ADDITION
-The Board reads it, writes its view, and sends it to the Reserve Bank. Within how many days? Sixty. || LFAR + views of the Board → RBI within 60 DAYS
+The Board reads this long report, adds its own comments, and must send it to the Reserve Bank within sixty days. || LFAR + views of the Board → RBI within 60 DAYS
 The accounts themselves also go to the Reserve Bank, with the auditor's report, in three copies. Within three months of the end of the year. || ACCOUNTS + audit report: 3 COPIES to RBI within 3 MONTHS (can be extended by 3 more)
 And if the statutory auditor's work is found unsatisfactory, the bank must report this to the Reserve Bank within two months after the audit. || serious lapse by the AUDITOR → bank reports to RBI within 2 MONTHS
 Sometimes the Reserve Bank is not satisfied with the audit, so it can order a special audit of a single transaction or of a whole period, in the interest of the public or the depositors. || SPECIAL AUDIT: ordered by the RBI · section 30(1B) · any transaction or period

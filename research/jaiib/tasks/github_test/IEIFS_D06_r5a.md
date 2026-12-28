@@ -58,7 +58,7 @@ There are two kinds. Some are companies of their own, the standalone primary dea
 
 The second kind operates as a dedicated department inside a bank.
 
-A company of its own needs a net owned fund of a hundred and fifty crore. If it does other business too, such as company bonds, it needs two hundred and fifty.
+A standalone primary dealer needs a net owned fund of a hundred and fifty crore. If it does other business too, such as company bonds, it needs two hundred and fifty crore.
 
 Its capital must be at least fifteen per cent of its risk-weighted assets, that is, its holdings adjusted for how risky they are.
 
@@ -118,7 +118,7 @@ What did he not need? No broker, and no demat account.
 
 It costs nothing to open it, and nothing to keep it.
 
-He can hold it alone or with his wife, and he can name two people who get it after him.
+He can hold it alone or jointly with his wife, and he can name two nominees who get it after him.
 
 Who may open one? Only individual persons, including an Indian living abroad. A company may not.
 
@@ -126,7 +126,7 @@ And there are four things on the shelf. Treasury bills, bonds of the centre, bon
 
 Not the bonds of a company, even if it is the best one in the country.
 
-New ones he orders at the auction without quoting a price, accepting whatever price the auction sets. Old ones he buys on RBI's online trading screen, NDS-OM.
+Fresh bonds he orders at the auction without quoting a price, accepting whatever price the auction sets. Existing bonds he buys on RBI's online trading screen, NDS-OM.
 
 What does the Reserve Bank take each year for the account? (pause 6 seconds)
 
@@ -158,7 +158,7 @@ In December twenty twenty-six the Reserve Bank closed this door for new money. T
 
 If your paper asks about it, look at the options. The aim was long and steady money, not quick money.
 
-And one bond has a colour. A green bond brings money only for clean things, sun, wind, trains, water.
+And one bond has a colour. A green bond raises money only for clean projects like sun, wind, trains, and water.
 
 The Government of India issues them too, called sovereign green bonds. The rules for them were approved on the ninth of November, twenty twenty-two.
 
@@ -206,7 +206,7 @@ And how many people can he name to get it after him? (pause 6 seconds)
 
 Two.
 
-Dipankar's dealer has a net owned fund of three hundred crore. How much may it borrow from companies? (pause 12 seconds)
+Now look at the primary dealer's balance sheet: it has a net owned fund of three hundred crore. How much may it borrow from companies? (pause 12 seconds)
 
 Four hundred and fifty crore.
 

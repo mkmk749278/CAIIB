@@ -9,10 +9,10 @@
 ## Opening
 A borrower stands at the counter with his loan statement. On the interest there is no GST. On the file charge there is eighteen per cent. Did the computer make a mistake? || INTEREST: no GST · FILE CHARGE: 18%: a MISTAKE?
 No, the computer is right. And today you learn to explain it to him. || the COMPUTER is right
-Four main parts await us: what is free and taxed in a bank, when the buyer pays the tax instead of the seller, why a bank loses half of its credit along with leasing and TDS rules, and what happens to those who cheat. || FREE → REVERSE CHARGE → HALF CREDIT → CHEATING
+We will cover four main parts today: what is exempt and what is taxed in a bank, when the buyer pays the tax instead of the seller, how a bank claims half its credit, plus quick rules on leasing and TDS, and what happens when someone pays too little or cheats. || FREE → REVERSE CHARGE → HALF CREDIT → CHEATING
 ## What is free, and what is not
 The rule is short. What the bank earns as interest is free. On loans, on deposits, and on discounted bills. || INTEREST, DISCOUNT: EXEMPT
-What the bank earns as a fee is taxed. For the loan file, for the locker, for a demand draft, for a transfer. || FEES: 18%: PROCESSING FEE · LOCKER · DD · TRANSFER
+What the bank earns as a fee is taxed at eighteen per cent, for the loan file, the locker, a demand draft, or a transfer. || FEES: 18%: PROCESSING FEE · LOCKER · DD · TRANSFER
 And now the exception that everybody forgets. The interest on a credit card is taxed too, like a fee. || CREDIT CARD INTEREST: TAXABLE, 18%
 Two more things are free of GST: the services of a pension fund, and the sale of a claim to money, like a debt, what the book calls an actionable claim. || EXEMPT: PENSION FUND services · ACTIONABLE CLAIMS (not betting, lottery)
 A loan of one lakh. The interest is nine thousand, and the file charge one thousand. How much GST? || INTEREST 9,000 · FILE CHARGE 1,000: GST? || 10
@@ -20,9 +20,9 @@ One hundred and eighty rupees. Only on the file charge. || 1,000 × 18% = Rs 180
 Interest on a fixed deposit, interest on a credit card. Which one is taxed? || FD INTEREST or CREDIT CARD INTEREST: taxed? || 7
 The one on the credit card. || CREDIT CARD
 ## Where was the service given?
-A bank branch in Tenkasi charges a fee to a customer in Kerala. Is that a supply within the State, or across the border? || BRANCH in TENKASI, CUSTOMER in KERALA
+Now, once a bank fee is taxed, which GST applies? Say a bank branch in Tenkasi charges a fee to a customer in Kerala, is that within the State, or across a State border? || BRANCH in TENKASI, CUSTOMER in KERALA
 What counts is the address of the customer in the books of the bank. Not the place of the branch. || PLACE OF SUPPLY: CUSTOMER'S ADDRESS in the bank's records
-So here it is Kerala, and IGST stands on the bill. || KERALA → IGST
+So here the place of supply is Kerala, and IGST goes on the bill. || KERALA → IGST
 Only if the bank has no address on record for him, the place of the branch counts. || no ADDRESS: the BRANCH
 The customer's address in the books is in Chennai, and the branch is in Madurai. Both are in Tamil Nadu. Which tax? || CHENNAI and MADURAI: which TAX? || 9
 CGST and SGST. || CGST + SGST
@@ -38,12 +38,12 @@ The Indian mill. || the INDIAN MILL, reverse charge
 May it use its credit for that? || with ITC? || 6
 No, only cash. || NO: CASH
 ## Half of the credit
-Our bank also buys things. Computers, paper, the work of the guards. And everywhere it pays GST. How much of it does it get back? || BANK buys COMPUTERS, GUARDS: how much ITC?
+Our bank also buys things, computers, paper, and security services. And everywhere it pays GST. How much of it does it get back? || BANK buys COMPUTERS, GUARDS: how much ITC?
 Most of what a bank earns is interest, and that is free. And for free things there is no credit, you remember. || EXEMPT income → no ITC
 To calculate that exactly every month would be terrible. So the law lets the bank choose a simple rule. It takes half of the credit, and the other half is lost. || OPTION: take 50% of the ITC, the rest LAPSES, section 17(4)
 But not for bills between two branches of the same bank in different States. There it gets all of it. || SAME PAN, two STATES: 100%
 Because each State has its own registration. And if the Tenkasi branch works for the one in Kerala, that counts as a supply. || each STATE: own REGISTRATION · BRANCH to BRANCH = SUPPLY
-Now a month of our bank. File charges of two lakh in the State, and a fee of one lakh to a customer in Gujarat. How much GST has it collected? || FEES 2,00,000 + 1,00,000, 18%: GST? || 12
+Now look at one month for our bank. It earns file charges of two lakh within the State, and a fee of one lakh from a customer in Gujarat. How much total GST has it collected? || FEES 2,00,000 + 1,00,000, 18%: GST? || 12
 Fifty-four thousand rupees. || 36,000 + 18,000 = Rs 54,000
 On its purchases it paid twenty-four thousand outside, and six thousand to its own branch in another State. How much credit may it take? || PAID: outside 24,000 · own BRANCH 6,000: ITC? || 14
 Eighteen thousand. Half of twenty-four, and all of the six. || 12,000 + 6,000 = Rs 18,000
@@ -102,7 +102,7 @@ By the customer's address in the records of the bank. || CUSTOMER'S ADDRESS on r
 Fifth. The penalty for fraud? || 5. FRAUD: PENALTY? || 6
 One hundred per cent of the tax. || 100%
 ## From memory
-Put the loan statement beside the penalty list. || M: BANK: INTEREST free · FEES and CARD interest 18% → PLACE: customer's address → REVERSE CHARGE: buyer pays, in cash → ITC: 50%, own branches 100% → LEASE: service · HIRE PURCHASE: goods → TDS: government, 2% · TCS: platforms, 0.5% → 10% or 100%, PRISON up to 5 years
+Now step back and put the whole lesson together, from the loan statement to the penalty list. || M: BANK: INTEREST free · FEES and CARD interest 18% → PLACE: customer's address → REVERSE CHARGE: buyer pays, in cash → ITC: 50%, own branches 100% → LEASE: service · HIRE PURCHASE: goods → TDS: government, 2% · TCS: platforms, 0.5% → 10% or 100%, PRISON up to 5 years
 Why does a bank get only half of its credit? || why only 50% ITC? || 11
 Because most of its income is interest, and interest is free of GST. || INTEREST is EXEMPT
 What does reverse charge mean, and how must it be paid? || REVERSE CHARGE = ? || 11

@@ -1,6 +1,6 @@
 # C26 · "Short money without a bank" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 9 of 9 past questions · last two fresh listeners 8 / 8 / 9 / 9 and 8 / 7 / 9 / 8 and 8 / 7 / 9 / 8 and 8.5 / 8.5 / 9.5 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C9.8 to C9.13 (public deposits, inter-corporate deposits, loans of institutions, rights debentures, commercial paper, factoring, forfaiting, TReDS).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module C · May / June 2027 · rules as on 31 December 2026". Companies Act 2013, sections 73 to 76 and 186; Companies (Acceptance of Deposits) Rules 2014; RBI Commercial Paper and Non-Convertible Debentures Directions 2024 (in force 1 April 2024); TReDS under the Payment and Settlement Systems Act 2007.
 - Story: Tenkasi and Kuttalam: Arul, Sankari, Ponnusamy, Thenmozhi, aunt Valliammai, Isakki. Case: Marudaiyar Bank, Perambalur: Selvanayaki, George.
@@ -122,7 +122,7 @@ N026 · Back to Arul's photo. A commercial paper, CP, is a promise to pay, a pro
 
 > 1 C: "COMMERCIAL PAPER, CP = UNSECURED PROMISSORY NOTE, money market"
 
-N027 · Whoever has only a good name to pledge must really have a good name. So it needs a rating, at least A three.
+N027 · When a company borrows only on its name without security, its creditworthiness must be proven, so it needs a rating of at least A three.
 
 > 1 C: "RATING: at least A3"
 
@@ -134,11 +134,11 @@ N029 · It runs from seven days up to one year.
 
 > 1 C: "7 DAYS to 1 YEAR"
 
-N030 · There is no real paper any more. It lives only in a demat account.
+N030 · There is no real paper any more. It lives only in electronic form, in a demat account.
 
 > 1 C: "only in DEMAT form"
 
-N031 · It is sold below its value, and paid back in full. The difference is the interest.
+N031 · It is sold at a discount below its face value and paid back in full on maturity, and that difference is the interest.
 
 > 1 C: "sold at a DISCOUNT, repaid at FACE VALUE"
 
@@ -150,7 +150,7 @@ N033 · And when the day has come, the money must be there. No days of grace.
 
 > 1 C: "no DAYS OF GRACE"
 
-N034 · What is not allowed? Nobody may guarantee the sale, no bank may stand behind it, and there is no right to end it early.
+N034 · What is not allowed? No underwriting to guarantee the sale, no bank guarantee behind it, and no call or put option to end it early.
 
 > 1 C: "not allowed: UNDERWRITING, CO-ACCEPTANCE, CALL or PUT OPTION"
 
@@ -248,7 +248,7 @@ N056 · He also keeps the book of debtors, sends the reminders, and collects the
 
 > 1 C: "+ keeps the SALES LEDGER, COLLECTS"
 
-N057 · Three people belong to it. Sankari, who sells the bill, is the assignor. The factor. And the shop, the debtor.
+N057 · There are three parties in factoring: Sankari, who sells the bill, is the assignor; the finance firm buying it is the factor; and the shop that must pay is the debtor.
 
 > 1 C: "ASSIGNOR = seller · FACTOR · DEBTOR = buyer"
 
@@ -282,7 +282,7 @@ N064 · The factor.
 
 ## The same, for exports
 
-N065 · If an overseas buyer like Herr Vogel wanted two years to pay for an export order, something else would be needed. A bank buys his promise with all its risk, and Sankari gets her money today. That is forfaiting.
+N065 · If an overseas export buyer, like Herr Vogel in Germany, wanted two years to pay for an order, something else would be needed. A bank buys his promise with all its risk, and Sankari gets her money today. That is forfaiting.
 
 > 1 C: "FORFAITING: EXPORT receivables, medium and long term"
 
@@ -316,132 +316,136 @@ N072 · Small firms often wait very long for their money, above all from large c
 
 > 1 C: "TREDS = TRADE RECEIVABLES DISCOUNTING SYSTEM"
 
-N073 · The small firm puts its bill there. The large buyer confirms it. And then several banks bid for it, and the cheapest one wins.
+N073 · On TReDS each accepted bill becomes one factoring unit. And if the big buyer starts the process and not the seller, it is called reverse factoring.
+
+> 1 C: "BILL on TReDS = FACTORING UNIT · started by the BUYER = REVERSE FACTORING"
+
+N074 · The small firm puts its bill there. The large buyer confirms it. And then several banks bid for it, and the cheapest one wins.
 
 > 1 C: "MSME uploads the bill → BUYER accepts → FINANCIERS bid"
 
-N074 · The Reserve Bank gives the licence for it, under the Payment and Settlement Systems Act of two thousand and seven.
+N075 · The Reserve Bank gives the licence for it, under the Payment and Settlement Systems Act of two thousand and seven.
 
 > 1 C: "authorised by RBI · PAYMENT AND SETTLEMENT SYSTEMS ACT, 2007"
 
-N075 · Only micro, small and medium enterprises can sell there. And if the buyer fails, nobody comes back to them.
+N076 · Only micro, small and medium enterprises can sell there. And if the buyer fails, nobody comes back to them.
 
 > 1 C: "SELLERS: only MSMEs · WITHOUT RECOURSE to the seller"
 
-N076 · On TReDS, who can be the seller of a bill?
+N077 · On TReDS, who can be the seller of a bill?
 
 > 1 C: "TREDS: SELLER = ?" · H: 7 s
 
-N077 · Only a micro, small or medium enterprise.
+N078 · Only a micro, small or medium enterprise.
 
 > 1 C: "MSME"
 
 ## Perambalur, Marudaiyar Bank
 
-N078 · Now let us test you in Perambalur, in the maize country. At Marudaiyar Bank, George sorts requests, and Selvanayaki asks him, which way fits?
+N079 · Now let us test you with four branch cases at Marudaiyar Bank in Perambalur, where George sorts requests, and Selvanayaki asks him, which way fits?
 
 > 1 C: "Marudaiyar Bank, Perambalur"
 
-N079 · A listed company with a very good rating needs twenty crore for sixty days, without security. What fits?
+N080 · A listed company with a very good rating needs twenty crore for sixty days, without security. What fits?
 
 > 1 C: "LISTED, top RATING, 20 crore, 60 days, unsecured: = ?" · H: 8 s
 
-N080 · A commercial paper.
+N081 · A commercial paper.
 
 > 1 C: "COMMERCIAL PAPER"
 
-N081 · A maize mill has bills on forty shops. It wants money now, and nobody has time to run after the shops. What fits here?
+N082 · A maize mill has bills on forty shops. It wants money now, and nobody has time to run after the shops. What fits here?
 
 > 1 C: "BILLS on 40 shops, wants COLLECTION too: = ?" · H: 8 s
 
-N082 · Factoring.
+N083 · Factoring.
 
 > 1 C: "FACTORING"
 
-N083 · A small bolt maker has a bill on a government company, and several banks are to bid for it. Where does the bill go?
+N084 · A small bolt maker has a bill on a government company, and several banks are to bid for it. Where does the bill go?
 
 > 1 C: "MSME, bill on a big buyer, banks BID: = ?" · H: 7 s
 
-N084 · TReDS.
+N085 · TReDS.
 
 > 1 C: "TREDS"
 
-N085 · A machine goes to Kenya, and the buyer pays over four years with promissory notes. What is this called?
+N086 · A machine goes to Kenya, and the buyer pays over four years with promissory notes. What is this called?
 
 > 1 C: "EXPORT, 4 YEARS, PROMISSORY NOTES: = ?" · H: 7 s
 
-N086 · Forfaiting.
+N087 · Forfaiting.
 
 > 1 C: "FORFAITING"
 
 ## Five questions, the way the paper asks them
 
-N087 · George closes the last file, and now five questions, the way the paper asks them. First. After how many days may a commercial paper be bought back at the earliest?
+N088 · George closes the last file, and now five questions, the way the paper asks them. First. After how many days may a commercial paper be bought back at the earliest?
 
 > 1 C: "1. CP BUYBACK: after ?" · H: 7 s
 
-N088 · After seven days.
+N089 · After seven days.
 
 > 1 C: "7 DAYS"
 
-N089 · Second. What is the lowest rating for it?
+N090 · Second. What is the lowest rating for it?
 
 > 1 C: "2. CP: lowest RATING?" · H: 6 s
 
-N090 · A three.
+N091 · A three.
 
 > 1 C: "A3"
 
-N091 · Third. An inter-corporate deposit. Is it secured?
+N092 · Third. An inter-corporate deposit. Is it secured?
 
 > 1 C: "3. ICD: SECURED?" · H: 6 s
 
-N092 · No.
+N093 · No.
 
 > 1 C: "UNSECURED"
 
-N093 · Fourth. In factoring, what do we call the one who sells the bill?
+N094 · Fourth. In factoring, what do we call the one who sells the bill?
 
 > 1 C: "4. FACTORING: SELLER of the bill = ?" · H: 7 s
 
-N094 · The assignor.
+N095 · The assignor.
 
 > 1 C: "ASSIGNOR"
 
-N095 · Fifth. A limited liability partnership has a net worth of fifty crore. Can it issue a commercial paper?
+N096 · Fifth. A limited liability partnership has a net worth of fifty crore. Can it issue a commercial paper?
 
 > 1 C: "5. LLP, NET WORTH 50 CRORE: CP?" · H: 8 s
 
-N096 · No. A hundred crore is needed.
+N097 · No. A hundred crore is needed.
 
 > 1 C: "NO: 100 CRORE"
 
 ## From memory
 
-N097 · Six ways, and you walk through them once more.
+N098 · Now let us quickly recap the key points from these six funding routes.
 
 > 1 M: PUBLIC DEPOSIT: 6 to 36 months → ICD: company to company, unsecured → RIGHTS DEBENTURES: own shareholders → COMMERCIAL PAPER: 5 lakh, 7 days to 1 year, A3, unsecured → FACTORING: 80%, collects · FORFAITING: exports, 100%, no recourse → TREDS: MSMEs
 
-N098 · What are the four facts about the commercial paper, amount, time, rating and security?
+N099 · What are the four facts about the commercial paper, amount, time, rating and security?
 
 > 1 C: "CP: AMOUNT · TIME · RATING · SECURITY = ?" · H: 13 s
 
-N099 · Five lakh rupees, seven days to one year, A three rating, and unsecured.
+N100 · Five lakh rupees, seven days to one year, A three rating, and unsecured.
 
 > 1 C: "Rs 5 LAKH · 7 DAYS to 1 YEAR · A3 · UNSECURED"
 
-N100 · And factoring or forfaiting, which one is always without recourse?
+N101 · And factoring or forfaiting, which one is always without recourse?
 
 > 1 C: "always WITHOUT RECOURSE: which?" · H: 7 s
 
-N101 · Forfaiting.
+N102 · Forfaiting.
 
 > 1 C: "FORFAITING"
 
-N102 · The aunt gives Arul his photo back. And you sit there all day and buy paper, she asks? Not only paper, says Arul. Also the price of the dollar for next March, because we buy our coal abroad.
+N103 · The aunt gives Arul his photo back. And you sit there all day and buy paper, she asks? Not only paper, says Arul. Also the price of the dollar for next March, because we buy our coal abroad.
 
 > 1 C: "the PRICE of next March?"
 
-N103 · You cannot buy a price, says the aunt. But you can.
+N104 · You cannot buy a price, says the aunt. But you can.
 
 > 1 C: "next: DERIVATIVES and FUTURES"

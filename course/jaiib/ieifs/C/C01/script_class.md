@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Mind the onions, the whole road is a market today. And look there, two men on this road lend money. One of them is our Deshraj, the other sits under the neem tree.
+N001 · Mind the onions, the whole road is a market today. And look there, two men on this road lend money. One of them is Deshraj at the bank branch, and the other is a moneylender sitting under the neem tree.
 
 > 1 C: "JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · Rules as on 31 December 2026"
 
@@ -98,11 +98,11 @@ N021 · IRDAI for insurance. And PFRDA for pensions.
 
 > 1 C: "IRDAI: insurance · PFRDA: pensions"
 
-N022 · Within institutions, remember an intermediary is a middleman who collects money from the public and passes it on. Some bodies never collect public deposits, so they are called non-intermediary institutions, mostly development bodies that lend for long-term growth using their own or government funds.
+N022 · Within institutions, remember an intermediary is a middleman who collects money from the public and passes it on. Some bodies never collect deposits from the public, they are not middlemen, so we call them non-intermediary institutions, mostly development bodies that lend for long-term growth using their own or government funds.
 
 > 1 C: "NON-INTERMEDIARY INSTITUTIONS: finance development, NO public deposits"
 
-N023 · By contrast, non-bank financial intermediaries do act as middlemen: finance companies, mutual funds, and specialist funds that buy bad loans pool money from others and channel it without being banks, and all of them are regulated.
+N023 · By contrast, non-bank financial intermediaries do act as middlemen. Finance companies, mutual funds, and specialist funds that buy bad loans pool money from others and channel it without being banks, and all of them are regulated.
 
 > 1 C: "NON-BANK, but REGULATED: NBFC · mutual fund · asset reconstruction company · infrastructure debt fund"
 
@@ -132,7 +132,7 @@ N029 · That is the informal system. Moneylenders, old family bankers, and chit 
 
 > 1 C: "INFORMAL: MONEYLENDERS · INDIGENOUS BANKERS · CHIT FUNDS"
 
-N030 · It costs the lender very little to run, and it has no fixed structure, yet the interest it charges borrowers is often very high.
+N030 · This informal system costs the lender very little to run and has no fixed structure, yet the interest charged to borrowers is often very high.
 
 > 1 C: "Low cost to run · no fixed structure · often high interest"
 
@@ -148,7 +148,7 @@ N033 · How do you bring Munni Bai from the neem tree to the bank counter? With 
 
 > 1 C: "PRADHAN MANTRI JAN DHAN YOJANA: 28 August 2014, ZERO BALANCE"
 
-N034 · With it comes a RuPay card with accident cover of two lakh, and an overdraft of up to ten thousand, which means she can withdraw up to that amount extra when she needs it.
+N034 · With it comes a RuPay card with two lakh rupees of accident cover, and an overdraft of up to ten thousand rupees, meaning she can withdraw up to that amount beyond her balance when she needs it.
 
 > 1 C: "RuPay card · accident cover Rs 2 LAKH · overdraft up to Rs 10,000"
 
@@ -186,7 +186,7 @@ N042 · Now the history, and you need only four drawers. The exam gives you an e
 
 > 1 C: "FOUR PHASES"
 
-N043 · The first drawer goes up to nineteen fifty-one, before the five-year plans. The system was mostly unorganised, few banks, many moneylenders, and nothing for the village.
+N043 · The first drawer goes up to nineteen fifty-one, before the five-year plans. The system was mostly unorganised, with few banks, many moneylenders, and almost no banking in the villages.
 
 > 1 C: "PHASE 1: up to 1951, mostly UNORGANISED"
 
@@ -340,7 +340,7 @@ N079 · Jan Dhan, Aadhaar, mobile.
 
 ## From memory
 
-N080 · Look down the empty road and count with me. Which four phases are there?
+N080 · Before we wrap up, count them back with me. Which four phases are there?
 
 > 1 M: FINANCIAL SYSTEM: savings → investment · institutions, markets, instruments, services → RBI, SEBI, IRDAI, PFRDA → FORMAL ↔ INFORMAL → PHASE 1 to 1951 → PHASE 2 government leads → PHASE 3 after 1991 → PHASE 4 after 2008 · H: 13 s
 

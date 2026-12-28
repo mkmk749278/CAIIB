@@ -14,11 +14,11 @@ N001 · Asif, put the hammer down for half an hour, we want to talk about your s
 
 > 1 C: "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026"
 
-N002 · From last time, here are the answers to those three questions: the number goes from three hundred to nine hundred, a credit information company keeps it, and once a year he may see it for free.
+N002 · From last time, here are the three quick facts on this score: the number goes from three hundred to nine hundred, a credit information company keeps it, and once a year he may see it for free.
 
 > 1 C: "SCORE: 300 to 900 · kept by a CREDIT INFORMATION COMPANY · FREE once a year"
 
-N003 · At seven hundred and fifty and above, banks are pleased. With six ten they say no, or they charge higher interest.
+N003 · At seven hundred and fifty and above, banks are happy to lend. With six ten they say no, or they charge higher interest.
 
 > 1 C: "750 and more: GOOD"
 
@@ -148,7 +148,7 @@ N033 · In twenty fourteen a committee under Aditya Puri said, every lender must
 
 > 1 C: "ADITYA PURI COMMITTEE, 2014: member of ALL FOUR"
 
-N034 · Banks, finance companies, housing companies, co-operative banks. All.
+N034 · That covers all of them: banks, finance companies, housing finance companies, and co-operative banks.
 
 > 1 C: "Every credit institution"
 
@@ -168,7 +168,7 @@ N038 · And how often? Since July twenty twenty-six every week. On the ninth, th
 
 > 1 C: "SINCE JULY 2026: WEEKLY (9th, 16th, 23rd, last day)"
 
-N039 · Must the bank ask Asif whether it may report him? No. The law allows it already.
+N039 · Must the bank ask Asif whether it may report him? No, the law allows it already, and other permitted users like telephone companies can also access this data.
 
 > 1 C: "Customer's consent: NOT needed, the ACT allows it"
 
@@ -214,7 +214,7 @@ N049 · Settled means he could not pay in full, and the bank waived a part of th
 
 > 1 C: "SETTLED: bank gave up a part · DISPUTED: a quarrel about the bill"
 
-N050 · So he writes to the bank. The bank has twenty-one days to check, and the credit information company has nine more days to fix it.
+N050 · So he complains to the bank. The bank gets twenty-one days to verify it, and the credit information company gets nine more days to fix it.
 
 > 1 C: "CORRECTION: bank 21 DAYS + company 9 DAYS = 30 DAYS"
 
@@ -370,7 +370,7 @@ N086 · Yes, as a permitted user.
 
 ## From memory
 
-N087 · Hammer or no hammer, now without paper. Which four companies keep the scores?
+N087 · Now keep the phone aside and answer from memory. Which four companies keep the scores?
 
 > 1 M: SCORE 300 to 900, 750 good · paid in time, limit used, length, mix, enquiries → SIDDIQUI 1999 → CIBIL 2000 → FOUR: CIBIL, Equifax, Experian, CRIF (RBI, Act of 2005) → ADITYA PURI 2014: join all; 10,000 and 5,000 → UCRF, weekly → 30 DAYS, Rs 100 → SCORE ↔ RATING · H: 14 s
 

@@ -7,7 +7,7 @@
 - Greeting / goodbye: fresh for C11.
 ===
 ## Opening
-Floating rate, reset every three months. Sankari read this line under her own name, and she thought of a boat on the river. The picture is good, so we keep it. || FLOATING RATE = a boat on the water
+Floating rate, reset every three months. Sankari read this line under her own name on her loan paper, and she thought of a boat on the river. That is a good picture, so let us keep it. || FLOATING RATE = a boat on the water
 A boat goes up and down with the water. A stone on the bank does not. That is the whole difference between a floating and a fixed rate. || FLOATING = boat · FIXED = stone
 Today we get into this boat. Then we look at a trick with interest that is taken away at the beginning. And at last we count interest day by day, as the bank does it on a savings account. || 1. FIXED, FLOATING · 2. FRONT-END, BACK-END · 3. PRODUCT METHOD
 ## The stone and the boat
@@ -19,7 +19,7 @@ Who must be linked to it? Floating loans to persons and families, and floating l
 And how often must the bank check the benchmark and reset the rate? At least once in three months. || RESET: at least once in 3 MONTHS
 On top of the benchmark the bank puts its own part, the spread. It is also called the margin. || LENDING RATE = BENCHMARK + SPREAD (margin)
 The repo rate is six per cent now. If the spread for Sankari is four per cent, she pays ten. || REPO 6% + SPREAD 4% = 10%
-In an older question you read the words base rate margin. It means the same thing, what the bank adds to its base rate to get the rate for the customer. || BASE RATE MARGIN: what is ADDED to the base rate
+In an older question, you may see the words base rate margin. It means the same thing: the extra rate the bank adds to its base rate to arrive at the rate for the customer. || BASE RATE MARGIN: what is ADDED to the base rate
 The margin includes the customer's credit risk and the length of the loan. || margin covers: CREDIT RISK, TENOR
 The repo rate falls by a quarter per cent. What happens to Sankari's rate at the next reset? || REPO − 0.25%: Sankari's rate at the next RESET? || 8
 It falls by a quarter per cent as well, to nine point seven five. || 10% → 9.75%
@@ -49,7 +49,7 @@ Count again. You had only nine thousand in your hand, and you paid one thousand 
 Interest that is taken off at the beginning is called front-end interest, or discount. || FRONT-END interest (discount): deducted at the START
 Interest that you pay at the end of each period, on money that you really received, is back-end interest. || BACK-END interest (normal): paid at the END of the period
 For the same stated interest rate, front-end interest always costs the borrower more than back-end interest. || same nominal rate: FRONT-END costs MORE
-There is a formula as well: the rate as a decimal, divided by one minus the rate. Zero point one divided by zero point nine is again eleven point one per cent. || EFFECTIVE = r ÷ (1 − r) = 0.10 ÷ 0.90 = 11.11%
+There is a formula as well: the rate as a decimal, divided by one minus the rate. Zero point one divided by zero point nine gives zero point one one one, which is again eleven point one per cent. || EFFECTIVE = r ÷ (1 − r) = 0.10 ÷ 0.90 = 11.11%
 Do banks do that too? Yes, when they discount a bill. A trader brings a bill for one lakh that will be paid in three months. The bank takes its interest off, and pays out the rest. || BILL DISCOUNTING = FRONT-END interest
 Treasury bills, commercial paper and certificates of deposit work in the same way. You buy them for less, and get the full amount in the end. || also: TREASURY BILLS · COMMERCIAL PAPER · CERTIFICATES OF DEPOSIT
 But most loans are not like that. A home loan, a crop loan, Sankari's loan, there the interest comes at the end of the period, on what is still owed. || most LOANS: BACK-END, on the outstanding balance
@@ -64,12 +64,12 @@ On each daily balance, for as many days as it stood there. You multiply the bala
 Then you add all the products, multiply by the rate, and divide by a hundred and by three hundred and sixty-five. || INTEREST = SUM OF PRODUCTS × RATE ÷ (100 × 365)
 Isakki's own account in April. For ten days there are twenty thousand rupees in it, then for ten days thirty-five thousand, and for the last ten days twenty-five thousand. || APRIL: 20,000 × 10 · 35,000 × 10 · 25,000 × 10
 Multiply each balance by ten days: two lakh, three lakh fifty thousand, and two lakh fifty thousand. Together, eight lakh. || 2,00,000 + 3,50,000 + 2,50,000 = 8,00,000
-Four per cent of it is thirty-two thousand. Divided by three hundred and sixty-five, eighty-seven rupees and sixty-seven paise. || 8,00,000 × 4% = 32,000 ÷ 365 = Rs 87.67
+Four per cent of it is thirty-two thousand. Divide that by three hundred and sixty-five, and you get eighty-seven rupees and sixty-seven paise. || 8,00,000 × 4% = 32,000 ÷ 365 = Rs 87.67
 In the old days the bank took the lowest balance between the tenth and the last day of the month. Isakki would have got interest for twenty thousand only. This rule ended in twenty ten. || old rule: LOWEST balance from the 10th to the end ✗ (ended 2010)
 Today it is always the daily product. Up to one lakh rupees a bank must pay the same rate to everybody. Above that it may pay different rates. || SAVINGS: DAILY PRODUCT · up to Rs 1 LAKH: UNIFORM rate · above: may DIFFER
 And the bank must credit this interest every quarter, or more often, even if the account is frozen. || credited QUARTERLY or more often · also on FROZEN accounts
 Cash credit and overdraft interest is calculated the same way, except that here the customer pays. || same method: CASH CREDIT, OVERDRAFT
-Now you. An overdraft stands at fifty thousand for twelve days, and at thirty thousand for eighteen days. What is the sum of the products? || 50,000 × 12 days · 30,000 × 18 days: SUM of PRODUCTS? || 20
+Now you try one. An overdraft stands at fifty thousand rupees for twelve days, and at thirty thousand rupees for eighteen days. What is the sum of the products? || 50,000 × 12 days · 30,000 × 18 days: SUM of PRODUCTS? || 20
 Eleven lakh forty thousand. Six lakh and five lakh forty thousand. || 6,00,000 + 5,40,000 = 11,40,000
 Now use your calculator: what is the interest at nine per cent? || at 9%: INTEREST? || 18
 Two hundred and eighty-one rupees. Eleven lakh forty thousand times nine, divided by a hundred and by three hundred and sixty-five. || 11,40,000 × 9% = 1,02,600 ÷ 365 = Rs 281.10

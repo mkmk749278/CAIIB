@@ -24,7 +24,7 @@ Capital structure. || CAPITAL STRUCTURE
 With a long iron bar you can lift a stone that you could never lift by hand. This is a lever. In a firm, fixed costs work like a lever. || LEVERAGE: a small push, a big effect
 There are two kinds of fixed costs. Rent and salaries come from the work itself. They make the operating leverage. || fixed OPERATING costs → OPERATING LEVERAGE → business risk
 And interest comes from borrowing. It makes the financial leverage. || fixed INTEREST → FINANCIAL LEVERAGE → financial risk
-Arul has the sheet of a small tile factory with him. Sales ten lakh, variable costs six lakh. What is left is four lakh, the contribution. || SALES 10 lakh − VARIABLE 6 lakh = CONTRIBUTION 4 lakh
+Arul has the sheet of a small tile factory with him. Sales are ten lakh, and variable costs, costs that rise with output, are six lakh, leaving four lakh as the contribution. || SALES 10 lakh − VARIABLE 6 lakh = CONTRIBUTION 4 lakh
 Take off fixed costs of two lakh. Two lakh is left. This is the profit before interest and tax, EBIT. || − FIXED 2 lakh = EBIT 2 lakh (earnings before interest and tax)
 Take off fifty thousand of interest. One and a half lakh. That is the profit before tax, EBT. || − INTEREST 0.5 lakh = EBT 1.5 lakh (earnings before tax)
 Now three divisions. Contribution by EBIT is the operating leverage. Four by two is two. || OPERATING = CONTRIBUTION ÷ EBIT = 4 ÷ 2 = 2
@@ -50,8 +50,8 @@ One with a lot of debt compared with its equity. || high DEBT to EQUITY
 So how much debt may a firm carry? Some reasons lie inside the firm. Does the money come in steadily? Does it have land that it can pledge? Do the owners want to stay in control? || INSIDE: steady cash, growth, assets to pledge, CONTROL, profit, flexibility
 And some lie outside. The interest rate, the tax, the mood of the market, and the rating. || OUTSIDE: INTEREST RATES, TAX, market, credit RATING, rules
 A firm with high rent and salaries already has one lever. It should be careful with a second one. || high OPERATING leverage → keep FINANCIAL leverage low
-The banker looks at two coverage ratios here: how many times profit covers interest, the interest coverage ratio, and whether cash covers interest and instalments together, the debt service coverage ratio. || INTEREST COVERAGE = EBIT ÷ INTEREST · DSCR = DEBT SERVICE COVERAGE RATIO
-A question asks what influences the capital structure. The demand for the product, the cost of debt, and taxes. The key said, only the last two. They act directly on the financing. || DEMAND · COST OF DEBT · TAX → key: COST OF DEBT and TAX
+A banker checks two coverage ratios here. First, the interest coverage ratio, how many times profit covers interest. Second, the debt service coverage ratio, whether cash covers both interest and loan instalments together. || INTEREST COVERAGE = EBIT ÷ INTEREST · DSCR = DEBT SERVICE COVERAGE RATIO
+Watch one exam question on what influences capital structure: between product demand, cost of debt, and taxes, the exam counts only the cost of debt and taxes, because they act directly on financing. || DEMAND · COST OF DEBT · TAX → key: COST OF DEBT and TAX
 ## Does the mix change the value?
 Now we come to the part that students fear, and it is only one question. If a firm takes more debt, does the whole firm become more valuable? || does more DEBT change the VALUE of the firm?
 Three symbols first. K d is the cost of debt. K e is the cost of equity, what shareholders expect. And K o is the average of all, the overall cost of capital. || Kd = cost of DEBT · Ke = cost of EQUITY · Ko = OVERALL cost
@@ -65,7 +65,7 @@ Let us see it with a company from an old paper. It earns four crore a year, and 
 Now it takes eight crore of debt at ten per cent, and uses it to buy back shares. Interest is eighty lakh. For the shareholders, three crore twenty lakh is left. || DEBT 8 crore at 10% → INTEREST 0.8 → left 3.2 CRORE
 They still expect only twenty per cent. So the shares are worth sixteen crore. || S = 3.2 ÷ 20% = 16 CRORE
 Plus eight crore of debt. The firm is worth twenty-four crore, four crore more than before. || V = 16 + 8 = 24 CRORE
-And the average cost is four by twenty-four, sixteen point six seven per cent. It was twenty. || Ko = 4 ÷ 24 = 16.67%
+And the average cost is four crore profit divided by twenty-four crore total value, which is sixteen point six seven per cent, down from twenty. || Ko = 4 ÷ 24 = 16.67%
 In the Net Income approach, a firm takes more debt. What happens to the overall cost of capital? || NET INCOME: more DEBT → Ko = ? || 8
 It falls. || FALLS
 And which two costs stay the same in it? || which two are CONSTANT? || 8
@@ -87,7 +87,7 @@ It has three steps. At first the shareholders hardly notice the debt, and the av
 Then comes a best zone. The average is at its lowest, and the value at its highest. || 2. OPTIMUM: Ko LOWEST, value HIGHEST
 And if the firm goes on borrowing, the bank and the shareholders become nervous. Both ask for more, and the average climbs. || 3. too much debt: Kd and Ke rise → Ko RISES
 Draw this line with your finger. Down, flat, and up again, like a saucer. If a question speaks of a U shape, this is the one. || Ko = U SHAPE → TRADITIONAL APPROACH
-There is a statement with a reason in the paper. More debt lowers the overall cost up to a point. Reason, debt is cheaper, also because of tax. Both are right, and the reason explains it. || ASSERTION and REASON: BOTH correct, R explains A
+In a past assertion-reason question, the statement said more debt lowers overall cost up to a point, and the reason said debt is cheaper, partly due to tax; both are correct, and the reason explains the statement. || ASSERTION and REASON: BOTH correct, R explains A
 Sankari's aunt was right about too much debt. And Arul was right about a little. || a little helps, too much hurts
 In which approach does the overall cost first fall and then rise? || Ko falls, then rises: which approach? || 7
 In the Traditional approach. || TRADITIONAL
@@ -102,7 +102,7 @@ In a world without tax, they said, debt changes nothing. Two equal firms are wor
 But there is tax. Interest may be deducted before tax, and a dividend may not. So debt saves tax. This is the tax shield. || INTEREST is tax-deductible = TAX SHIELD · DIVIDEND is not
 At a tax of thirty per cent, a loan at ten per cent really costs only seven. || real cost = Kd × (1 − TAX) = 10 × 0.70 = 7%
 And the firm with debt is worth more. The extra is the tax rate, times the debt. || MM WITH TAX: V (with debt) = V (without) + TAX RATE × DEBT
-A firm is worth seventy lakh without debt. It takes twenty lakh of debt, and the tax is thirty per cent. So plus six lakh, seventy-six lakh. || 70 + 30% × 20 = 70 + 6 = 76 LAKH
+A firm is worth seventy lakh without debt. It takes twenty lakh of debt at a thirty per cent tax rate, thirty per cent of twenty lakh is six lakh, so add six lakh to get seventy-six lakh. || 70 + 30% × 20 = 70 + 6 = 76 LAKH
 Then why does nobody work only with debt? Because at some point the fear of failure costs more than the tax saves. That balance is the trade-off theory. || TRADE-OFF THEORY: TAX SHIELD against the cost of DISTRESS
 What is the tax advantage of debt? || TAX ADVANTAGE of debt? || 8
 The interest is deducted before tax. || INTEREST is TAX-DEDUCTIBLE

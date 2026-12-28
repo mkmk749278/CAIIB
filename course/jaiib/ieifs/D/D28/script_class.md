@@ -14,7 +14,7 @@ N001 · Picture a rating ladder with eight rungs in front of you. Nobody has to 
 
 > 1 C: "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026"
 
-N002 · Is there something above double A plus? Yes, one step, triple A. And from double B downwards, a careful investor like Mr Lakhera should keep away.
+N002 · Before we climb the full ladder, keep two landmarks in mind: triple A sits one step above double A plus at the top, and from double B downwards, a careful investor like Mr Lakhera should keep away.
 
 > 1 C: "Above AA+: AAA · from BB on: keep away"
 
@@ -94,7 +94,7 @@ N020 · Then Nisar is told. If he has new facts, he may ask them to look again.
 
 > 1 C: "8. Told to the company, which may APPEAL"
 
-N021 · And then it is published, and the watching begins.
+N021 · And then the rating is published, and ongoing surveillance begins.
 
 > 1 C: "9. PUBLISHED + SURVEILLANCE"
 
@@ -256,7 +256,7 @@ N059 · The promoter, that is the founder behind it, must hold at least twenty-s
 
 > 1 C: "PROMOTER: at least 26%"
 
-N060 · And an agency cannot simply take a rating away while the bond is still running.
+N060 · And an agency cannot simply withdraw a rating while the bond is still running.
 
 > 1 C: "NO withdrawal while the bond is outstanding"
 
@@ -376,7 +376,7 @@ N088 · C-E.
 
 > 1 C: "(CE)"
 
-N089 · Fifth. For which debts is A one?
+N089 · Fifth. For which maturity of debts is A one used?
 
 > 1 C: "5. A1: for which debts?" · H: 6 s
 
@@ -386,7 +386,7 @@ N090 · For debts of up to one year.
 
 ## From memory
 
-N091 · Look away from the ladder. What are the rungs, from above?
+N091 · Look away from the ladder. What are the rungs, from top to bottom?
 
 > 1 M: LOOK AT: business, finance (debt service coverage), management → COMMITTEE decides → AAA · AA · A · BBB | BB · B · C | D → SHORT: A1 to A4, D → OUTLOOK 1 to 2 years · WATCH 90 days → SEBI: 25 crore, 26% → ISSUER PAYS · H: 13 s
 

@@ -1,6 +1,6 @@
 # D02 · "Slabs, rebate, and the tax on a salary" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 14 of 14 past questions · last two fresh listeners 8 / 8 / 9 / 9 and 9 / 8.5 / 9.5 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D1.1 (rates, standard deduction, rebate, new and old regime, house rent allowance, total income).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module D · May / June 2027 · rules as on 31 December 2026". Income-tax Act, 2025, sections 5, 13, 19(1), 22, 156, 202(1); rates for tax year 2026-27 (Finance Act 2026). Old section numbers of the 1961 Act on the cards.
 - Story: Tenkasi: Thenmozhi, Zakira, Ponnusamy, Isakki, auditor Mr Ganapathy. Case: Vaippar Bank, Vilathikulam: Poongodi, Devaraj.
@@ -28,11 +28,11 @@ N004 · There are two ways, and we call them regimes. The new one is the default
 
 > 1 C: "NEW REGIME = DEFAULT, section 202(1) (old: 115BAC)"
 
-N005 · It stands in section two hundred and two. Older papers write one hundred and fifteen B-A-C.
+N005 · Under the new tax law, it is in section two hundred and two, while older papers still write section one hundred and fifteen B-A-C.
 
 > 1 C: "SECTION 202 (old: 115BAC)"
 
-N006 · It has low rates, but hardly anything may be taken off.
+N006 · It has lower rates, but you can claim very few deductions.
 
 > 1 C: "NEW: LOW rates, few DEDUCTIONS"
 
@@ -112,7 +112,7 @@ N024 · A taxable income of ten lakh. What is the tax under these slabs?
 
 > 1 C: "TAXABLE Rs 10 LAKH: ?" · H: 15 s
 
-N025 · Forty thousand. Twenty for the step to eight lakh, and twenty for the two lakh above it.
+N025 · Forty thousand rupees. Twenty thousand for the step up to eight lakh, and twenty thousand for the two lakh above it.
 
 > 1 C: "4 LAKH × 5% = 20,000 · 2 LAKH × 10% = 20,000 → Rs 40,000"
 
@@ -200,7 +200,7 @@ N045 · And for the very rich there is an extra tax on the tax, the surcharge. I
 
 > 1 C: "SURCHARGE: above Rs 50 LAKH · NEW: at most 25% · OLD: up to 37%"
 
-N046 · Now you. A taxable income of thirteen lakh, in the new regime. What must be paid, with the cess?
+N046 · Now you try one. A taxable income of thirteen lakh, in the new regime. What is the total tax to be paid, including the cess?
 
 > 1 C: "TAXABLE Rs 13 LAKH: TAX + CESS = ?" · H: 25 s
 
@@ -356,7 +356,7 @@ N082 · One lakh twenty-four thousand eight hundred.
 
 ## Five questions, the way the paper asks them
 
-N083 · Devaraj has stopped sneezing, and we take five questions, the way the paper asks them. First. How much is the standard deduction for an employee in the new regime?
+N083 · With those three pay slips done, let us do five quick questions, just the way the paper asks them. First one: how much is the standard deduction for an employee in the new regime?
 
 > 1 C: "1. STANDARD DEDUCTION, NEW regime?" · H: 6 s
 

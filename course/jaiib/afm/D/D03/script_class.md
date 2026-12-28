@@ -140,7 +140,7 @@ N031 · The tax on the profit of companies has a name of its own, corporate tax.
 
 > 1 C: "CORPORATE TAX = CORPORATION TAX"
 
-N032 · An Indian company normally pays thirty per cent. If its turnover was not above four hundred crore in the base year, twenty-five.
+N032 · An Indian company normally pays thirty per cent tax, and twenty-five per cent if its turnover was not above four hundred crore in the specified base year.
 
 > 1 C: "DOMESTIC COMPANY: 30% · turnover up to Rs 400 CRORE: 25%"
 
@@ -156,7 +156,7 @@ N035 · A new manufacturing company pays fifteen per cent, if it began within th
 
 > 1 C: "NEW MANUFACTURING company: 15%, section 201 (old: 115BAB)"
 
-N036 · And a foreign company pays thirty-five. It was forty in the old books.
+N036 · And a foreign company pays thirty-five per cent, compared to forty per cent in the old books.
 
 > 1 C: "FOREIGN COMPANY: 35% (old: 40%)"
 
@@ -172,7 +172,7 @@ N039 · Twenty-five point one six eight per cent. This is the effective rate.
 
 > 1 C: "EFFECTIVE RATE 25.168%"
 
-N040 · Arul's company has chosen it, and has fifty lakh of taxable profit. How much tax in all?
+N040 · Arul's company has opted for Section two hundred, and has fifty lakh of taxable profit. How much tax will it pay in all?
 
 > 1 C: "TAXABLE PROFIT 50 LAKH × 25.168% = ?" · H: 13 s
 
@@ -280,7 +280,7 @@ N065 · A last trap. What does a deferred tax asset do to the profit of the year
 
 > 1 C: "DTA recognised: PROFIT up or down?" · H: 8 s
 
-N066 · It raises it, because the tax cost becomes smaller. A deferred tax liability lowers it.
+N066 · A deferred tax asset increases the profit for the year because the tax expense goes down, whereas a deferred tax liability lowers the profit.
 
 > 1 C: "DTA → PROFIT ↑ · DTL → PROFIT ↓"
 
@@ -314,7 +314,7 @@ N073 · A weaver expects eight thousand rupees of tax for the year. Must he pay 
 
 > 1 C: "TAX Rs 8,000: ADVANCE TAX?" · H: 7 s
 
-N074 · No. It begins with ten thousand.
+N074 · No. Advance tax applies only from ten thousand rupees onwards.
 
 > 1 C: "NO: from Rs 10,000"
 
@@ -344,7 +344,7 @@ N080 · No. An LLP pays thirty per cent from the first rupee.
 
 ## Five questions, the way the paper asks them
 
-N081 · The looms stop for the tea break, and we have five questions, the way the paper asks them. First. On which day is the last part of the advance tax due?
+N081 · Now that we have finished the four branch cases, let us try five quick questions the way the paper asks them. First. On which day is the last part of the advance tax due?
 
 > 1 C: "1. ADVANCE TAX: last DATE?" · H: 6 s
 

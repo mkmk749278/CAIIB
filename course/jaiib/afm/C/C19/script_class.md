@@ -1,6 +1,6 @@
 # C19 · "Own money and borrowed money" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 14 of 14 past questions · last two fresh listeners 8 / 8 / 9 / 9 and 8 / 8 / 9 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: C6.1 to C6.9 (capital structure, leverage, factors, Net Income, Net Operating Income, Traditional and MM approaches, taxes).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module C · May / June 2027 · rules as on 31 December 2026". General knowledge of financial management; every sum solved in two ways, on a basic calculator.
 - Story: Tenkasi and Kuttalam: Zakira, Sankari, Arul, Marimuthu, aunt Valliammai, Thenmozhi, Ponnusamy. Case: Ambuliyar Bank, Peravurani: Muthuselvi, Ilango.
@@ -74,7 +74,7 @@ N015 · And interest comes from borrowing. It makes the financial leverage.
 
 > 1 C: "fixed INTEREST → FINANCIAL LEVERAGE → financial risk"
 
-N016 · Arul has the sheet of a small tile factory with him. Sales ten lakh, variable costs six lakh. What is left is four lakh, the contribution.
+N016 · Arul has the sheet of a small tile factory with him. Sales are ten lakh, and variable costs, costs that rise with output, are six lakh, leaving four lakh as the contribution.
 
 > 1 C: "SALES 10 lakh − VARIABLE 6 lakh = CONTRIBUTION 4 lakh"
 
@@ -174,11 +174,11 @@ N039 · A firm with high rent and salaries already has one lever. It should be c
 
 > 1 C: "high OPERATING leverage → keep FINANCIAL leverage low"
 
-N040 · The banker looks at two coverage ratios here: how many times profit covers interest, the interest coverage ratio, and whether cash covers interest and instalments together, the debt service coverage ratio.
+N040 · A banker checks two coverage ratios here. First, the interest coverage ratio, how many times profit covers interest. Second, the debt service coverage ratio, whether cash covers both interest and loan instalments together.
 
 > 1 C: "INTEREST COVERAGE = EBIT ÷ INTEREST · DSCR = DEBT SERVICE COVERAGE RATIO"
 
-N041 · A question asks what influences the capital structure. The demand for the product, the cost of debt, and taxes. The key said, only the last two. They act directly on the financing.
+N041 · Watch one exam question on what influences capital structure: between product demand, cost of debt, and taxes, the exam counts only the cost of debt and taxes, because they act directly on financing.
 
 > 1 C: "DEMAND · COST OF DEBT · TAX → key: COST OF DEBT and TAX"
 
@@ -230,7 +230,7 @@ N052 · Plus eight crore of debt. The firm is worth twenty-four crore, four cror
 
 > 1 C: "V = 16 + 8 = 24 CRORE"
 
-N053 · And the average cost is four by twenty-four, sixteen point six seven per cent. It was twenty.
+N053 · And the average cost is four crore profit divided by twenty-four crore total value, which is sixteen point six seven per cent, down from twenty.
 
 > 1 C: "Ko = 4 ÷ 24 = 16.67%"
 
@@ -314,7 +314,7 @@ N072 · Draw this line with your finger. Down, flat, and up again, like a saucer
 
 > 1 C: "Ko = U SHAPE → TRADITIONAL APPROACH"
 
-N073 · There is a statement with a reason in the paper. More debt lowers the overall cost up to a point. Reason, debt is cheaper, also because of tax. Both are right, and the reason explains it.
+N073 · In a past assertion-reason question, the statement said more debt lowers overall cost up to a point, and the reason said debt is cheaper, partly due to tax; both are correct, and the reason explains the statement.
 
 > 1 C: "ASSERTION and REASON: BOTH correct, R explains A"
 
@@ -370,7 +370,7 @@ N085 · And the firm with debt is worth more. The extra is the tax rate, times t
 
 > 1 C: "MM WITH TAX: V (with debt) = V (without) + TAX RATE × DEBT"
 
-N086 · A firm is worth seventy lakh without debt. It takes twenty lakh of debt, and the tax is thirty per cent. So plus six lakh, seventy-six lakh.
+N086 · A firm is worth seventy lakh without debt. It takes twenty lakh of debt at a thirty per cent tax rate, thirty per cent of twenty lakh is six lakh, so add six lakh to get seventy-six lakh.
 
 > 1 C: "70 + 30% × 20 = 70 + 6 = 76 LAKH"
 

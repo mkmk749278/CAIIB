@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Hop in, all of you, but do not start it, the jeep has no brakes today. We only need its dashboard.
+N001 · Hop into the jeep, all of you, but do not start it because we only need its dashboard to understand how a mutual fund shows its risk and value.
 
 > 1 C: "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026"
 
@@ -132,7 +132,7 @@ N029 · Until twenty twenty there were five. Very high is new since January twen
 
 > 1 C: "SIX levels since JANUARY 2021 (old: five)"
 
-N030 · It is checked every month, with what is really in the pot, and shown within ten days.
+N030 · It is checked every month against the fund's actual portfolio, and shown within ten days.
 
 > 1 C: "Checked every MONTH, shown within 10 days"
 
@@ -198,7 +198,7 @@ N045 · He gets a hundred, then fifty, then forty. Together a hundred and ninety
 
 > 1 C: "100 + 50 + 40 = 190 units for Rs 3,000"
 
-N046 · So on average he paid about fifteen rupees seventy-nine per unit, compared with an average price above eighteen, this benefit is called rupee cost averaging.
+N046 · So on average he paid about fifteen rupees seventy-nine per unit, compared with a simple average price above eighteen rupees. This benefit is called rupee cost averaging.
 
 > 1 C: "3,000 ÷ 190 = Rs 15.79 ↔ average price 18.33"
 
@@ -214,7 +214,7 @@ N049 · And Mr Lakhera, who is retired, takes out six thousand every month, a sy
 
 > 1 C: "SYSTEMATIC WITHDRAWAL PLAN (SWP): money OUT at fixed times"
 
-N050 · In, over, out. I, T, W.
+N050 · Remember it as in, over, out: I for S-I-P puts money in, T for S-T-P moves it over, and W for S-W-P takes it out.
 
 > 1 C: "I = IN · T = TRANSFER · W = WITHDRAWAL"
 
@@ -378,7 +378,7 @@ N088 · Mutual funds, with the monthly money of small savers.
 
 ## From memory
 
-N089 · Hands off the steering wheel, eyes on the roof. How do you find the net asset value?
+N089 · Now look away from the dashboard and think. How do you find the net asset value?
 
 > 1 M: NAV = (assets − liabilities) ÷ units · by 11 PM · decimals 2 and 4 → COST: no entry load, exit load to the scheme → NEEDLE: 6 levels, monthly → SIP in · STP over · SWP out → ABSOLUTE RETURN = gain ÷ start → CAGR = root of (end ÷ start) − 1 · H: 14 s
 

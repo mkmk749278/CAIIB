@@ -14,7 +14,7 @@ N001 · The salesman from Coimbatore has polished shoes, and Sankari's yard is f
 
 > 1 C: "MACHINE: Rs 3,00,000 · brings Rs 1,20,000 a year · 4 years"
 
-N002 · Four years, that is four lakh eighty thousand. So you win one lakh eighty thousand, for nothing. Marimuthu wants to sign at once.
+N002 · Four years, that is four lakh eighty thousand. So it sounds like you make a clear profit of one lakh eighty thousand. Marimuthu wants to sign at once.
 
 > 1 C: "4 × 1,20,000 = 4,80,000 − 3,00,000 = + 1,80,000?"
 
@@ -32,7 +32,7 @@ N005 · Buying a machine, building a factory, replacing old equipment. Such deci
 
 > 1 C: "CAPITAL BUDGETING = INVESTMENT APPRAISAL = long-term CAPITAL EXPENDITURE"
 
-N006 · You cannot easily go back. Whoever sells the machine after a month gets half the price.
+N006 · You cannot easily reverse it. If you try to sell the machine after a month, you get only half the price.
 
 > 1 C: "hard to REVERSE, only with a heavy loss"
 
@@ -78,7 +78,7 @@ N016 · If the money comes in unevenly, you add it up year by year until the sum
 
 > 1 C: "uneven inflows → add up year by year"
 
-N017 · It is quick, and it tells you how long you must worry. But it has two blind eyes.
+N017 · It is quick, and it tells you how long you must worry. But payback has two major blind spots.
 
 > 1 C: "quick, shows LIQUIDITY · but …"
 
@@ -234,7 +234,7 @@ N054 · Although a hundred and twenty thousand came back for one hundred. You se
 
 > 1 C: "time costs money"
 
-N055 · Your turn. A machine costs fifty thousand, and brings sixty thousand five hundred, but only after two years. The rate is ten per cent. What is the NPV?
+N055 · Now try one yourself. A machine costs fifty thousand and brings sixty thousand five hundred after two years, at a ten per cent rate. What is the NPV?
 
 > 1 C: "COST 50,000 · after 2 YEARS 60,500 · 10%: NPV?" · H: 25 s
 

@@ -41,15 +41,15 @@ Which rate does an LLP pay? || LLP: RATE? || 6
 Thirty per cent, flat. || 30%
 ## Companies
 The tax on the profit of companies has a name of its own, corporate tax. || CORPORATE TAX = CORPORATION TAX
-An Indian company normally pays thirty per cent. If its turnover was not above four hundred crore in the base year, twenty-five. || DOMESTIC COMPANY: 30% · turnover up to Rs 400 CRORE: 25%
+An Indian company normally pays thirty per cent tax, and twenty-five per cent if its turnover was not above four hundred crore in the specified base year. || DOMESTIC COMPANY: 30% · turnover up to Rs 400 CRORE: 25%
 But under section two hundred, called one hundred and fifteen B-A-A in older papers, it can choose a lower rate of twenty-two per cent, giving up most of its special benefits. || OPTION: 22%, section 200 (old: 115BAA)
 In return it is exempt from Minimum Alternate Tax, or MAT, the minimum tax floor that other companies must pay. And once it has chosen, it cannot go back. || no MINIMUM ALTERNATE TAX · choice cannot be REVERSED
 A new manufacturing company pays fifteen per cent, if it began within the time that the law allowed. || NEW MANUFACTURING company: 15%, section 201 (old: 115BAB)
-And a foreign company pays thirty-five. It was forty in the old books. || FOREIGN COMPANY: 35% (old: 40%)
+And a foreign company pays thirty-five per cent, compared to forty per cent in the old books. || FOREIGN COMPANY: 35% (old: 40%)
 With twenty-two per cent there is a number that is asked again and again. Add ten per cent surcharge on the tax, and four per cent cess on both. || 22% × 1.10 × 1.04
 On your calculator, twenty-two times one point one, times one point zero four. What do you get? || KEYS: 22 × 1.1 × 1.04 = ? || 14
 Twenty-five point one six eight per cent. This is the effective rate. || EFFECTIVE RATE 25.168%
-Arul's company has chosen it, and has fifty lakh of taxable profit. How much tax in all? || TAXABLE PROFIT 50 LAKH × 25.168% = ? || 13
+Arul's company has opted for Section two hundred, and has fifty lakh of taxable profit. How much tax will it pay in all? || TAXABLE PROFIT 50 LAKH × 25.168% = ? || 13
 Twelve lakh fifty-eight thousand four hundred. || Rs 12,58,400
 Which section allows a company to choose twenty-two per cent today? || COMPANY, 22%: SECTION ? || 7
 Section two hundred. Older papers write one hundred and fifteen B-A-A. || SECTION 200 (old: 115BAA)
@@ -77,7 +77,7 @@ The larger companies use Ind A-S twelve. It uses the balance sheet approach, com
 With our ten-lakh machine after one year of depreciation, nine lakh stands in the books, and seven lakh fifty thousand for the tax. The difference is again one lakh fifty thousand. || 9,00,000 − 7,50,000 = 1,50,000: same result
 And in the balance sheet, deferred tax is always shown as non-current, even if it reverses within a year. || Ind AS 1: always NON-CURRENT
 A last trap. What does a deferred tax asset do to the profit of the year? || DTA recognised: PROFIT up or down? || 8
-It raises it, because the tax cost becomes smaller. A deferred tax liability lowers it. || DTA → PROFIT ↑ · DTL → PROFIT ↓
+A deferred tax asset increases the profit for the year because the tax expense goes down, whereas a deferred tax liability lowers the profit. || DTA → PROFIT ↑ · DTL → PROFIT ↓
 So the tax of a year has two parts, the current tax and the deferred tax. And for the current year's tax, the company sets aside an estimated amount in the books, called the provision for taxation. || TAX EXPENSE = CURRENT TAX ± DEFERRED TAX · Dr TAX EXPENSE, Cr PROVISION FOR TAXATION
 A fine of twenty thousand. How much deferred tax does it cause? || FINE 20,000: DEFERRED TAX? || 7
 None. It is a permanent difference. || 0
@@ -86,7 +86,7 @@ Ind A-S twelve. || Ind AS 12
 ## Palladam, Nallar Bank
 Now let us test these tax rules on four branch cases. At Nallar Bank in Palladam, Shameem asks Gnanam four quick questions. || Nallar Bank, Palladam
 A weaver expects eight thousand rupees of tax for the year. Must he pay in advance? || TAX Rs 8,000: ADVANCE TAX? || 7
-No. It begins with ten thousand. || NO: from Rs 10,000
+No. Advance tax applies only from ten thousand rupees onwards. || NO: from Rs 10,000
 A yarn trader expects one lakh of tax. How much must he have paid by the fifteenth of September? || TAX Rs 1,00,000: by 15 SEPTEMBER in all? || 8
 Forty-five thousand in all. || Rs 45,000
 A mill writes off two lakh in its books, and three lakh for the tax, at a tax rate of thirty per cent. What arises, and how much? || BOOKS 2 LAKH · TAX 3 LAKH · 30%: what, how much? || 14
@@ -94,7 +94,7 @@ A deferred tax liability of thirty thousand. || DTL 1,00,000 × 30% = Rs 30,000
 Two brothers want an LLP, because they think that the first four lakh are free. Is that right? || LLP: first 4 LAKH free? || 7
 No. An LLP pays thirty per cent from the first rupee. || NO: FLAT 30%
 ## Five questions, the way the paper asks them
-The looms stop for the tea break, and we have five questions, the way the paper asks them. First. On which day is the last part of the advance tax due? || 1. ADVANCE TAX: last DATE? || 6
+Now that we have finished the four branch cases, let us try five quick questions the way the paper asks them. First. On which day is the last part of the advance tax due? || 1. ADVANCE TAX: last DATE? || 6
 On the fifteenth of March. || 15 MARCH
 Second. What does a timing difference do in a later year? || 2. TIMING DIFFERENCE later: ? || 7
 It reverses. || it REVERSES

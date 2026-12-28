@@ -19,7 +19,7 @@ The second duty. After the auction it always names two prices, one for buying an
 Who regulates them? The Reserve Bank, not SEBI. || REGULATOR: RBI, not SEBI
 There are two kinds. Some are companies of their own, the standalone primary dealers. By law they are non-banking finance companies, and under RBI's size-and-risk grouping called the layer rules, they always sit in the middle layer. || STANDALONE PRIMARY DEALER (SPD) = NBFC, always MIDDLE LAYER
 The second kind operates as a dedicated department inside a bank. || BANK primary dealer: a DEPARTMENT of a bank
-A company of its own needs a net owned fund of a hundred and fifty crore. If it does other business too, such as company bonds, it needs two hundred and fifty. || SPD: net owned fund Rs 150 CRORE (core) · Rs 250 CRORE (with other business)
+A standalone primary dealer needs a net owned fund of a hundred and fifty crore. If it does other business too, such as company bonds, it needs two hundred and fifty crore. || SPD: net owned fund Rs 150 CRORE (core) · Rs 250 CRORE (with other business)
 Its capital must be at least fifteen per cent of its risk-weighted assets, that is, its holdings adjusted for how risky they are. || Capital ratio (CRAR): 15%
 And at least half of all that it invests must be in government bonds, on every single day. || At least 50% of investments in GOVERNMENT SECURITIES, at any time
 A bank wanting to run a primary dealer department needs stricter numbers: a thousand crore in net owned fund and at least a nine per cent capital ratio, plus net bad loans under three per cent and three years of profit. || BANK: net owned fund Rs 1,000 CRORE · CRAR 9% · net NPA under 3% · profit for 3 YEARS
@@ -51,11 +51,11 @@ What he has now is a Retail Direct Gilt account. Gilt is an old word for governm
 What did he need? A savings account in India, his PAN, a proof of who he is, a mobile number and an email. || NEEDED: rupee SAVINGS ACCOUNT, PAN, identity proof, mobile, email
 What did he not need? No broker, and no demat account. || NOT needed: broker, demat account
 It costs nothing to open it, and nothing to keep it. || FEE: ZERO
-He can hold it alone or with his wife, and he can name two people who get it after him. || Single or JOINT · up to 2 NOMINEES
+He can hold it alone or jointly with his wife, and he can name two nominees who get it after him. || Single or JOINT · up to 2 NOMINEES
 Who may open one? Only individual persons, including an Indian living abroad. A company may not. || INDIVIDUALS, also eligible NRIs · NO companies
 And there are four things on the shelf. Treasury bills, bonds of the centre, bonds of the States, and sovereign gold bonds. || BUY: T-BILLS · DATED G-SECS · STATE SECURITIES · SOVEREIGN GOLD BONDS
 Not the bonds of a company, even if it is the best one in the country. || NOT corporate bonds
-New ones he orders at the auction without quoting a price, accepting whatever price the auction sets. Old ones he buys on RBI's online trading screen, NDS-OM. || AUCTION: non-competitive bid, taken by RBI · old bonds: NDS-OM
+Fresh bonds he orders at the auction without quoting a price, accepting whatever price the auction sets. Existing bonds he buys on RBI's online trading screen, NDS-OM. || AUCTION: non-competitive bid, taken by RBI · old bonds: NDS-OM
 What does the Reserve Bank take each year for the account? || Yearly fee? || 6
 Nothing. || ZERO
 Mr Bakshi wants to open one for his tile company. Can he? || For a company? || 6
@@ -72,7 +72,7 @@ And out of its non-government bond holdings, at most ten per cent may be in bond
 Foreign funds buy here as well. For long-term foreign investors, there was a special option called the voluntary retention route. They promised to keep their money invested for three years, and in return, some regular foreign-investment limits were relaxed for them. || VOLUNTARY RETENTION ROUTE (VRR): long-term foreign money, at least 3 YEARS, fewer limits
 In December twenty twenty-six the Reserve Bank closed this door for new money. Those who are already inside may stay until their promise ends. || WITHDRAWN on 4 DECEMBER 2026 · old commitments run on
 If your paper asks about it, look at the options. The aim was long and steady money, not quick money. || Aim: LONG-TERM, stable money
-And one bond has a colour. A green bond brings money only for clean things, sun, wind, trains, water. || GREEN BOND: money ONLY for climate-friendly projects
+And one bond has a colour. A green bond raises money only for clean projects like sun, wind, trains, and water. || GREEN BOND: money ONLY for climate-friendly projects
 The Government of India issues them too, called sovereign green bonds. The rules for them were approved on the ninth of November, twenty twenty-two. || SOVEREIGN GREEN BONDS: framework of 9 NOVEMBER 2022
 The money must be kept in a separate account, and the issuer must be able to show what was built with it. || Use of the money: ring-fenced and reported
 What makes a bond green, its low rate, or what is done with the money? || Green bond: low rate or use of the money? || 7
@@ -98,7 +98,7 @@ The doctor asks, can I buy the bond of a tea company in my new account at the Re
 No. Only government papers and gold bonds. || NO
 And how many people can he name to get it after him? || Nominees: up to? || 6
 Two. || 2
-Dipankar's dealer has a net owned fund of three hundred crore. How much may it borrow from companies? || Own funds 300 crore: ICD up to? || 12
+Now look at the primary dealer's balance sheet: it has a net owned fund of three hundred crore. How much may it borrow from companies? || Own funds 300 crore: ICD up to? || 12
 Four hundred and fifty crore. || 150% × 300 = Rs 450 CRORE
 It has a hundred crore in bonds that are not from the government. How much of this may be unlisted? || Non-government bonds 100 crore: unlisted up to? || 9
 Ten crore. || 10% = Rs 10 CRORE

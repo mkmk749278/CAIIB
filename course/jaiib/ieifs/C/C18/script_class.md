@@ -22,7 +22,7 @@ N003 · Four years is fine. Thirteen per cent is not. A finance company may prom
 
 > 1 C: "4 years: allowed · 13%: NOT allowed, at most 12.5%"
 
-N004 · Somebody who promises more than the law allows is either careless or in trouble. So today we read the rule book of these companies.
+N004 · Somebody who promises more than the law allows is either careless or in trouble. So today we cover five parts of the NBFC rule book: deposit limits, RBI Act sections and net owned fund, bank lending rules, customer rights and the ombudsman, and the four layers.
 
 > 1 C: "1. Deposits 2. Profit and own money 3. Our bank and them 4. The customer 5. Complaints 6. The layers again"
 
@@ -44,7 +44,7 @@ N008 · Second the rate, at most twelve and a half per cent. Interest may be pai
 
 > 1 C: "RATE: at most 12.5% · paid or compounded NOT more often than MONTHLY"
 
-N009 · Third, how much in all. One and a half times its net owned fund, its own money.
+N009 · Third, how much total deposit can it take? Up to one and a half times its net owned fund, which is its own money.
 
 > 1 C: "TOTAL DEPOSITS: at most 1.5 times NET OWNED FUND"
 
@@ -102,7 +102,7 @@ N022 · Exam options often try to trap you with ten per cent, so remember twenty
 
 > 1 C: "NOT 10% · use of the fund: report in 21 DAYS"
 
-N023 · And if a company breaks the rules? The Reserve Bank can forbid it to take any deposit, and to sell anything it owns.
+N023 · And if a company breaks the rules, the Reserve Bank can ban it from taking any deposit or selling its assets.
 
 > 1 C: "Breaks the rules → RBI can stop DEPOSITS and the SALE of its assets"
 
@@ -142,7 +142,7 @@ N032 · Twenty per cent, so ten crore.
 
 > 1 C: "20% = Rs 10 CRORE"
 
-N033 · Owned fund two hundred crore, thirty-five with a sister firm. How much is the net owned fund?
+N033 · Owned fund is two hundred crore, with thirty-five crore lent to a sister firm. How much is the net owned fund?
 
 > 1 C: "Owned fund 200 · sister firm 35 crore: net?" · H: 16 s
 
@@ -180,11 +180,11 @@ N041 · Taking shares and debentures as security from a finance company is also 
 
 > 1 C: "NO loans against SHARES and DEBENTURES"
 
-N042 · Paying for the shares that they buy. Forbidden too.
+N042 · Lending money to a finance company so it can buy shares in other firms is forbidden too.
 
 > 1 C: "NO finance for their INVESTMENT in shares"
 
-N043 · And banks may not buy over trade bills that finance companies have already paid early at a discount, known as bill rediscounting, except when a maker of lorries or scooters has sold to its dealer.
+N043 · Banks also cannot do bill rediscounting for finance companies, that is, buying trade bills they already paid early at a discount, except when a maker of lorries or scooters has sold to its dealer.
 
 > 1 C: "NO rediscounting of their bills, except maker-to-dealer bills for VEHICLES"
 
@@ -318,7 +318,7 @@ N074 · Any company placed in the upper layer gets three months to draw up a pla
 
 > 1 C: "UPPER: plan in 3 MONTHS · comply in 24 MONTHS · stay at least 5 YEARS"
 
-N075 · A housing finance company has four hundred crore. In which layer does it live?
+N075 · A housing finance company has four hundred crore in assets. Which layer does it fall into?
 
 > 1 C: "Housing finance company, 400 crore: layer?" · H: 8 s
 
@@ -432,7 +432,7 @@ N101 · Five thousand rupees.
 
 > 1 C: "Rs 5,000"
 
-N102 · Rafiq will ask for his money back. Then he took another paper out of his bag, brown and soft, a life policy from nineteen eighty-eight.
+N102 · Rafiq decides to ask for his money back. Then he pulls another paper out of his bag, brown and soft, a life insurance policy from nineteen eighty-eight.
 
 > 1 C: "A life policy from 1988"
 
