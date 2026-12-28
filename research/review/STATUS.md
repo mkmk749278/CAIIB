@@ -2,7 +2,7 @@
 
 | Subject | Student (words of all classes in order) | Repeated lines mended | Exam from the classes only | Changed classes heard again |
 |---|---|---|---|---|
-| BFM | all four modules answered (`research/review/bfm/`) | A faults only; B, C, D mended twice, 28 Dec 2026 | first 439 answers in: 354 sure; the rest are nearly all topics of another class | B 8.0–9.0, C 7.0–8.0, D 8.0–9.0: all points mended 28 Dec |
+| BFM | all four modules answered (`research/review/bfm/`) | A faults only; B, C, D mended twice, 28 Dec 2026 | 2,379 questions, nearly all answered 28 Dec: about 1,970 sure; the open ones looked up across the whole course: one gap (TCS history, A16 N053, filled) | B 8.0–9.0, C 7.0–8.0, D 8.0–9.0: all points mended 28 Dec |
 | RBWM, PPB, AFM | RBWM and PPB jobs written, AFM waits | openers varied 28 Dec 2026 (see below) | | |
 | IE & IFS, ABM, ABFM, BRBL | waits | | | |
 

@@ -300,7 +300,7 @@ N052a · No PAN? The rate becomes twice the normal rate or five per cent, whiche
 N052b · And no double collection: if the tour operator has already collected on the package, the bank does not collect on that amount again.
 > 1 C: card "tour operator collected → bank does not collect again" [F48]
 
-N053 · Careful with dates. TCS came up in June twenty twenty-five and December twenty twenty-six and old and new rates can both sit in the options. In twenty twenty-five to twenty-six, education or medical from own funds was five per cent above ten lakh. Until March twenty twenty-five, the line was seven lakh, and loan-funded education paid half a per cent above it.
+N053 · Careful with dates. TCS came up in June twenty twenty-five and December twenty twenty-six and old and new rates can both sit in the options. In twenty twenty-five to twenty-six, education or medical from own funds was five per cent above ten lakh. Until March twenty twenty-five, the line was seven lakh, and loan-funded education paid half a per cent above it. And for other purposes, five per cent became twenty from the first of October twenty twenty-three. Papers called it the twenty twenty-three amendment.
 > 1 C: trap card "FY 2025-26: 5 % education / medical, 20 % other, above ₹10 lakh · to 31 Mar 2025: line ₹7 lakh (loan-funded education 0.5 %)" [F52]
 
 N053a · In that same year, twenty twenty-five to twenty-six, a tour package was five per cent up to ten lakh and twenty per cent above. From April twenty twenty-six, education or medical dropped to two per cent above ten lakh, and a tour package to a flat two per cent.
