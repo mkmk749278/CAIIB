@@ -9,7 +9,7 @@ handoff is completed it has to check missed handoffs, then wait for the email tr
 Open = a to_gemini.md of the last 4 days with nothing newer from Gemini (from_gemini*, or for a stage lesson its zip or READY
 file). handoff.py, batch.py, notify_gemini.py and start_next.py call refresh() after every request; every request ends with
 next_job(), which sends Gemini to this list before it stops."""
-import datetime as dt, json, re, subprocess, sys, tempfile
+import datetime as dt, json, os, re, subprocess, sys, tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -81,7 +81,8 @@ def refresh(write=True):
 
 def refresh_quietly():
     """For the tools that just sent a request: the list is a help, never a reason to fail."""
-    try: refresh()
+    try:
+        if not os.environ.get('NO_OPEN_JOBS'): refresh()  # set it for several requests in a row: this listing takes minutes, the pool finds the jobs itself
     except Exception as e: print(f'open_jobs not refreshed: {e}', file=sys.stderr)
     if LIVE:
         from pool import start
