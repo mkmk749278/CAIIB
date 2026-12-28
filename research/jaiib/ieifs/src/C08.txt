@@ -31,7 +31,7 @@ Section twenty-two. || 22
 ## How large may a note be?
 The largest one in your purse today is five hundred. But how large could it be? Section twenty-four allows up to ten thousand rupees. || SECTION 24: notes from Rs 2 up to Rs 10,000
 It begins with the two rupee note. A note of a thousand would be allowed too, and one of five thousand, even if you never see them. || 2 · 5 · 10 · 20 · 50 · 100 · 500 · 1,000 · 5,000 · 10,000
-The number before twenty-four you know, section twenty-two, for the notes. Its two neighbours are about the account of the Central Government. By section twenty the Reserve Bank must keep this account, and by section twenty-one nobody else may. || SECTION 20: duty to do Government business · 21: right to do it · 22: NOTES
+The number before twenty-four you know, section twenty-two, for the notes. Its two neighbours are about the account of the Central Government. By section twenty the Reserve Bank must keep this account, and by section twenty-one nobody else may. For a state it does the same, but only by an agreement. || SECTION 20: duty to do Government business · 21: right to do it · 21A: STATES by agreement · 22: NOTES
 What is the largest note that the law allows? || Largest note allowed by law? || 6
 Ten thousand rupees. || Rs 10,000
 ## What stands behind it?
@@ -41,13 +41,14 @@ For each note that goes out, the Issue Department must hold something of value. 
 What does not lie in the Issue Department? Silver bars. And loans that the Reserve Bank has given to banks or governments. Those belong to the Banking Department. || NOT there: SILVER · LOANS AND ADVANCES
 And how much of it must be gold and foreign paper? Two hundred crore at least, and of this at least one hundred and fifteen crore in gold. || MINIMUM RESERVE SYSTEM: Rs 200 CRORE, of which GOLD at least Rs 115 CRORE
 That is very little for all the notes of India. But it is the law, and in truth they hold far more. || The rest (up to Rs 85 crore): foreign securities
+You find it in section thirty-three of the same Act. || SECTION 33: what backs the notes
 It is called the minimum reserve system, because only this minimum is fixed. The number of notes can grow with the country. || Notes can grow with the economy
 Gold, foreign securities, silver, rupee coins. Which one is not in the Issue Department? || Gold · foreign securities · silver · rupee coin: which is NOT an asset of the Issue Department? || 8
 Silver. || SILVER
 At least two hundred crore. How much of it in gold? || Of Rs 200 crore: gold at least? || 6
 One hundred and fifteen crore. || Rs 115 CRORE
 ## The half-eaten note
-Ratan asks, do I have a right to a new one? The answer is a little hard. By the law nobody has a right to the value of a note that is lost, stolen or torn. || SECTION 28: NO RIGHT to the value of a lost, stolen or torn note
+Ratan asks, do I have a right to a new one? The answer is a little hard. By section twenty-eight nobody has a right to the value of a note that is lost, stolen or torn. || SECTION 28: NO RIGHT to the value of a lost, stolen or torn note
 But the Reserve Bank gives it back as a matter of grace, by its own rules. It depends on how much of the note is still there. || Paid as a MATTER OF GRACE, under the refund rules
 The goat has left more than two thirds. So we lay it flat, we measure it, and Ratan gets his money. || Ratan's note: measured, and paid
 Does a customer have a legal right to a new note for a burnt one? || Burnt note: a legal RIGHT to payment? || 6

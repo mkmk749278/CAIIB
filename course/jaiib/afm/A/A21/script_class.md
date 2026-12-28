@@ -242,7 +242,7 @@ N056 · Now to Sankari's own question. I write depreciation every year, she says
 
 > 1 C: "Depreciation written → money in a box?"
 
-N057 · No. Depreciation keeps the profit down, so less is taken out. But the money is not in a box. It has long become lemons, jars and salt.
+N057 · No. Depreciation keeps the reported profit down, so less cash is taken out by the owner, but the money is not sitting in a box, it has long become lemons, jars and salt.
 
 > 1 C: "NO: the money is INSIDE the business, not in a box"
 
@@ -270,7 +270,7 @@ N063 · Let us see how it grows. After the first year, thirty thousand two hundr
 
 > 1 C: "End of year 1: 30,211.50"
 
-N064 · In the second year it earns about three thousand and twenty-one, and when she adds the same yearly amount again, rounding the paise brings the total to sixty-three thousand four hundred and forty-four.
+N064 · In the second year it earns about three thousand and twenty-one in interest, and once she adds the same yearly amount again, the total grows to sixty-three thousand four hundred and forty-four.
 
 > 1 C: "+ 3,021.15 + 30,211.50 = 63,444.15"
 
@@ -316,7 +316,7 @@ N074 · For both, a sinking fund makes the last day easy.
 
 > 1 C: "SINKING FUND prepares for that day"
 
-N075 · If the paper asks for the formula for the final fund value, write C for each year's payment, r for the interest rate, and n for the number of years: raise one plus r to the power n, then subtract one from that result, divide the whole thing by r, and multiply by C.
+N075 · If the paper asks for the formula for the final fund value, let C be each year's payment, r the interest rate, and n the number of years. First take one plus r to the power n, and subtract one; then divide that by r, and multiply by C.
 
 > 1 C: "A = C × [(1 + r)ⁿ − 1] ÷ r"
 
@@ -346,7 +346,7 @@ N081 · Forty-five thousand.
 
 > 1 C: "4.50 × 10,000 = Rs 45,000"
 
-N082 · Suresh wants the sum of the digits for another one. Ten thousand, salvage one thousand, four years. The second year?
+N082 · Next, Suresh tries the sum of the digits on another machine costing ten thousand, with a salvage value of one thousand and a four-year life. What is the second year's depreciation?
 
 > 1 C: "SYD: 10,000 · salvage 1,000 · 4 years: year 2?" · H: 14 s
 
@@ -362,7 +362,7 @@ N085 · No. He sells them.
 
 > 1 C: "NO: SELL"
 
-N086 · Which method lets him carry nothing in a year when the machine never ran?
+N086 · Which method lets him charge zero depreciation in a year when the machine never ran?
 
 > 1 C: "Machine never ran, depreciation NIL: which method?" · H: 8 s
 

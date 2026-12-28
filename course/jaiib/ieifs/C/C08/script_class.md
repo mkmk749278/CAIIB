@@ -100,9 +100,9 @@ N021 · It begins with the two rupee note. A note of a thousand would be allowed
 
 > 1 C: "2 · 5 · 10 · 20 · 50 · 100 · 500 · 1,000 · 5,000 · 10,000"
 
-N022 · The number before twenty-four you know, section twenty-two, for the notes. Its two neighbours are about the account of the Central Government. By section twenty the Reserve Bank must keep this account, and by section twenty-one nobody else may.
+N022 · The number before twenty-four you know, section twenty-two, for the notes. Its two neighbours are about the account of the Central Government. By section twenty the Reserve Bank must keep this account, and by section twenty-one nobody else may. For a state it does the same, but only by an agreement.
 
-> 1 C: "SECTION 20: duty to do Government business · 21: right to do it · 22: NOTES"
+> 1 C: "SECTION 20: duty to do Government business · 21: right to do it · 21A: STATES by agreement · 22: NOTES"
 
 N023 · What is the largest note that the law allows?
 
@@ -138,272 +138,276 @@ N030 · That is very little for all the notes of India. But it is the law, and i
 
 > 1 C: "The rest (up to Rs 85 crore): foreign securities"
 
-N031 · It is called the minimum reserve system, because only this minimum is fixed. The number of notes can grow with the country.
+N031 · You find it in section thirty-three of the same Act.
+
+> 1 C: "SECTION 33: what backs the notes"
+
+N032 · It is called the minimum reserve system, because only this minimum is fixed. The number of notes can grow with the country.
 
 > 1 C: "Notes can grow with the economy"
 
-N032 · Gold, foreign securities, silver, rupee coins. Which one is not in the Issue Department?
+N033 · Gold, foreign securities, silver, rupee coins. Which one is not in the Issue Department?
 
 > 1 C: "Gold · foreign securities · silver · rupee coin: which is NOT an asset of the Issue Department?" · H: 8 s
 
-N033 · Silver.
+N034 · Silver.
 
 > 1 C: "SILVER"
 
-N034 · At least two hundred crore. How much of it in gold?
+N035 · At least two hundred crore. How much of it in gold?
 
 > 1 C: "Of Rs 200 crore: gold at least?" · H: 6 s
 
-N035 · One hundred and fifteen crore.
+N036 · One hundred and fifteen crore.
 
 > 1 C: "Rs 115 CRORE"
 
 ## The half-eaten note
 
-N036 · Ratan asks, do I have a right to a new one? The answer is a little hard. By the law nobody has a right to the value of a note that is lost, stolen or torn.
+N037 · Ratan asks, do I have a right to a new one? The answer is a little hard. By section twenty-eight nobody has a right to the value of a note that is lost, stolen or torn.
 
 > 1 C: "SECTION 28: NO RIGHT to the value of a lost, stolen or torn note"
 
-N037 · But the Reserve Bank gives it back as a matter of grace, by its own rules. It depends on how much of the note is still there.
+N038 · But the Reserve Bank gives it back as a matter of grace, by its own rules. It depends on how much of the note is still there.
 
 > 1 C: "Paid as a MATTER OF GRACE, under the refund rules"
 
-N038 · The goat has left more than two thirds. So we lay it flat, we measure it, and Ratan gets his money.
+N039 · The goat has left more than two thirds. So we lay it flat, we measure it, and Ratan gets his money.
 
 > 1 C: "Ratan's note: measured, and paid"
 
-N039 · Does a customer have a legal right to a new note for a burnt one?
+N040 · Does a customer have a legal right to a new note for a burnt one?
 
 > 1 C: "Burnt note: a legal RIGHT to payment?" · H: 6 s
 
-N040 · No. It is only a matter of grace.
+N041 · No. It is only a matter of grace.
 
 > 1 C: "NO, only grace"
 
 ## Who takes it away again?
 
-N041 · You remember the evening in November twenty sixteen. From midnight on, the old five hundred and thousand rupee notes were no longer money.
+N042 · You remember the evening in November twenty sixteen. From midnight on, the old five hundred and thousand rupee notes were no longer money.
 
 > 1 C: "8 NOVEMBER 2016"
 
-N042 · Who can do that? Not the Reserve Bank alone. Its board recommends it, and the Central Government declares it in the Gazette.
+N043 · Who can do that? Not the Reserve Bank alone. Its board recommends it, and the Central Government declares it in the Gazette.
 
 > 1 C: "SECTION 26(2): the CENTRAL GOVERNMENT declares it, on the RECOMMENDATION of RBI's Central Board"
 
-N043 · And then in May twenty twenty-three they said goodbye to the two thousand rupee note. Many call this demonetisation too, but it was not.
+N044 · And then in May twenty twenty-three they said goodbye to the two thousand rupee note. Many call this demonetisation too, but it was not.
 
 > 1 C: "MAY 2023: Rs 2,000 notes WITHDRAWN"
 
-N044 · It was only taken out of circulation. It was still good money, you could bring it, and it was still legal tender. The reason was the Clean Note Policy, under the Reserve Bank of India Act.
+N045 · It was only taken out of circulation. It was still good money, you could bring it, and it was still legal tender. The reason was the Clean Note Policy, under the Reserve Bank of India Act.
 
 > 1 C: "WITHDRAWAL, still LEGAL TENDER · Clean Note Policy, RBI Act, 1934"
 
-N045 · From the twenty-third of May people could change them, up to twenty thousand rupees at a time. That is ten notes.
+N046 · From the twenty-third of May people could change them, up to twenty thousand rupees at a time. That is ten notes.
 
 > 1 C: "Exchange: up to Rs 20,000 at a time, from 23 May 2023"
 
-N046 · Who can declare that a note is no longer money?
+N047 · Who can declare that a note is no longer money?
 
 > 1 C: "Who can declare a note no longer legal tender?" · H: 7 s
 
-N047 · The Central Government, when the board of the Reserve Bank recommends it.
+N048 · The Central Government, when the board of the Reserve Bank recommends it.
 
 > 1 C: "CENTRAL GOVERNMENT, on the recommendation of RBI's Central Board"
 
 ## A table at the fair
 
-N048 · Ratan's box is empty, and Deshraj asks him, where do so many coins come from? From the fair, he says. Next month there is another one, and he wishes our bank had a table there.
+N049 · Ratan's box is empty, and Deshraj asks him, where do so many coins come from? From the fair, he says. Next month there is another one, and he wishes our bank had a table there.
 
 > 1 C: "The bank at the FAIR?"
 
-N049 · So here is a question for us. We want to stand there with a table for ten days. Must we ask the Reserve Bank?
+N050 · So here is a question for us. We want to stand there with a table for ten days. Must we ask the Reserve Bank?
 
 > 1 C: "A table at the fair for 10 days?" · H: 7 s
 
-N050 · No. For a temporary counter in the same town, a bank needs no permission, if it stays for not more than one month.
+N051 · No. For a temporary counter in the same town, a bank needs no permission, if it stays for not more than one month.
 
 > 1 C: "TEMPORARY OFFICE up to 1 MONTH, same town: NO PERMISSION needed"
 
-N051 · But a counter that stays, for example in a college, is something else. That is an extension counter, and it counts as a full banking outlet.
+N052 · But a counter that stays, for example in a college, is something else. That is an extension counter, and it counts as a full banking outlet.
 
 > 1 C: "EXTENSION COUNTER = an independent BANKING OUTLET"
 
-N052 · And whom does a branch serve? First its own streets, and the villages just around it. That is its primary territory. What lies beyond is its secondary territory.
+N053 · And whom does a branch serve? First its own streets, and the villages just around it. That is its primary territory. What lies beyond is its secondary territory.
 
 > 1 C: "PRIMARY territory: the branch's area and its immediate surroundings · SECONDARY: beyond"
 
-N053 · Do the banks really reach everybody in this way? The Reserve Bank measures it once a year, in July. The number is called the Financial Inclusion Index, and it goes from zero to a hundred.
+N054 · Do the banks really reach everybody in this way? The Reserve Bank measures it once a year, in July. The number is called the Financial Inclusion Index, and it goes from zero to a hundred.
 
 > 1 C: "FINANCIAL INCLUSION INDEX (FI-Index): RBI, every July, 0 to 100, no base year"
 
-N054 · A counter in a college, open the whole year. Is it temporary, or an outlet?
+N055 · A counter in a college, open the whole year. Is it temporary, or an outlet?
 
 > 1 C: "College counter, all year: temporary or OUTLET?" · H: 7 s
 
-N055 · An outlet.
+N056 · An outlet.
 
 > 1 C: "BANKING OUTLET"
 
-N056 · Who publishes the Financial Inclusion Index?
+N057 · Who publishes the Financial Inclusion Index?
 
 > 1 C: "FI-Index: published by?" · H: 6 s
 
-N057 · The Reserve Bank.
+N058 · The Reserve Bank.
 
 > 1 C: "RBI"
 
 ## How much may a bank lend?
 
-N058 · Behind the notes of the Reserve Bank there is gold. And what stands behind the loans of our own bank? Its own money, the money of its owners. This is called capital.
+N059 · Behind the notes of the Reserve Bank there is gold. And what stands behind the loans of our own bank? Its own money, the money of its owners. This is called capital.
 
 > 1 C: "Behind the LOANS: the bank's own CAPITAL"
 
-N059 · If a loan goes bad, the loss is taken from this money first, and not from the deposit of Munni Bai. So the rule says how much of it a bank must have.
+N060 · If a loan goes bad, the loss is taken from this money first, and not from the deposit of Munni Bai. So the rule says how much of it a bank must have.
 
 > 1 C: "LOSS → CAPITAL first → depositors are safe"
 
-N060 · For every hundred rupees of risky loans, the world rule asks for eight rupees of capital. India asks for nine.
+N061 · For every hundred rupees of risky loans, the world rule asks for eight rupees of capital. India asks for nine.
 
 > 1 C: "CAPITAL (CRAR): world 8% · INDIA 9%"
 
-N061 · Then comes a cushion for bad years, two and a half. So eleven and a half in all.
+N062 · Then comes a cushion for bad years, two and a half. So eleven and a half in all.
 
 > 1 C: "+ CAPITAL CONSERVATION BUFFER 2.5% = 11.5%"
 
-N062 · Of the nine, at least seven must be the strongest kind of capital, which is there from the first day of a loss. It is called Tier one. And most of it, five and a half, must be ordinary shares and kept profits.
+N063 · Of the nine, at least seven must be the strongest kind of capital, which is there from the first day of a loss. It is called Tier one. And most of it, five and a half, must be ordinary shares and kept profits.
 
 > 1 C: "TIER 1: 7% · of this COMMON EQUITY TIER 1 (CET1): 5.5%"
 
-N063 · Without the cushion, how much capital does India ask for on a hundred rupees of risky loans?
+N064 · Without the cushion, how much capital does India ask for on a hundred rupees of risky loans?
 
 > 1 C: "INDIA, without the buffer: ?" · H: 6 s
 
-N064 · Nine rupees.
+N065 · Nine rupees.
 
 > 1 C: "9%"
 
-N065 · Now a second rule, and it uses the same Tier one. Never put all eggs in one basket. One borrower may get at most one fifth of it, twenty per cent.
+N066 · Now a second rule, and it uses the same Tier one. Never put all eggs in one basket. One borrower may get at most one fifth of it, twenty per cent.
 
 > 1 C: "One borrower: at most 20% of TIER 1 CAPITAL"
 
-N066 · And a family of companies that belong together may get at most one quarter, twenty-five per cent.
+N067 · And a family of companies that belong together may get at most one quarter, twenty-five per cent.
 
 > 1 C: "CONNECTED GROUP: at most 25% of TIER 1 CAPITAL"
 
-N067 · Our Tier one capital is a thousand crore. How much may one borrower get?
+N068 · Our Tier one capital is a thousand crore. How much may one borrower get?
 
 > 1 C: "TIER 1 = Rs 1,000 CRORE · one borrower: ?" · H: 10 s
 
-N068 · One fifth, two hundred crore.
+N069 · One fifth, two hundred crore.
 
 > 1 C: "200 CRORE"
 
 ## Morena, Chambal Mercantile Bank
 
-N069 · Now we use these rules in another branch, in Morena, where it is a busy week. Four people come to Manoj, and Shaheen lets him answer.
+N070 · Now we use these rules in another branch, in Morena, where it is a busy week. Four people come to Manoj, and Shaheen lets him answer.
 
 > 1 C: "Chambal Mercantile Bank, Morena"
 
-N070 · A bus conductor brings two thousand five hundred rupees in five rupee coins, for his account. Does Manoj take them?
+N071 · A bus conductor brings two thousand five hundred rupees in five rupee coins, for his account. Does Manoj take them?
 
 > 1 C: "Rs 2,500 in coins, for the account?" · H: 6 s
 
-N071 · Yes, all of them.
+N072 · Yes, all of them.
 
 > 1 C: "YES"
 
-N072 · A woman has burnt a note in the oven, and says, the law gives me a new one. Is that right?
+N073 · A woman has burnt a note in the oven, and says, the law gives me a new one. Is that right?
 
 > 1 C: ""The law gives me a new note": right?" · H: 6 s
 
-N073 · No. She may get a new note, but only as a matter of grace.
+N074 · No. She may get a new note, but only as a matter of grace.
 
 > 1 C: "NO, grace"
 
-N074 · Head office wants a counter at the Gwalior fair for twenty days, and the bank already has a branch there. Must it ask the Reserve Bank first?
+N075 · Head office wants a counter at the Gwalior fair for twenty days, and the bank already has a branch there. Must it ask the Reserve Bank first?
 
 > 1 C: "Fair counter, same city, 20 days: permission?" · H: 7 s
 
-N075 · No, because the temporary counter is in the same town for less than one month.
+N076 · No, because the temporary counter is in the same town for less than one month.
 
 > 1 C: "NO"
 
-N076 · And a steel firm wants five hundred crore. The bank's Tier one capital is two thousand. Is that allowed?
+N077 · And a steel firm wants five hundred crore. The bank's Tier one capital is two thousand. Is that allowed?
 
 > 1 C: "Tier 1 capital 2,000 · loan 500 to one firm: allowed?" · H: 12 s
 
-N077 · No. A fifth is four hundred.
+N078 · No. A fifth is four hundred.
 
 > 1 C: "NO: at most 400 CRORE"
 
 ## Five questions, the way the paper asks them
 
-N078 · Ratan waits for his receipt, so we have five minutes. First. Which section allows notes up to ten thousand rupees?
+N079 · Ratan waits for his receipt, so we have five minutes. First. Which section allows notes up to ten thousand rupees?
 
 > 1 C: "1. Denominations of notes: Section?" · H: 6 s
 
-N079 · Twenty-four.
+N080 · Twenty-four.
 
 > 1 C: "24"
 
-N080 · Second. The two thousand rupee note in twenty twenty-three. Was it demonetised, or withdrawn?
+N081 · Second. The two thousand rupee note in twenty twenty-three. Was it demonetised, or withdrawn?
 
 > 1 C: "2. Rs 2,000 note, 2023: demonetised or withdrawn?" · H: 7 s
 
-N081 · Withdrawn.
+N082 · Withdrawn.
 
 > 1 C: "WITHDRAWN, still legal tender"
 
-N082 · Third. Up to how much must a shopkeeper take ten rupee coins?
+N083 · Third. Up to how much must a shopkeeper take ten rupee coins?
 
 > 1 C: "3. A shop must accept coins up to?" · H: 6 s
 
-N083 · Up to one thousand rupees.
+N084 · Up to one thousand rupees.
 
 > 1 C: "Rs 1,000"
 
-N084 · Fourth. Our Reserve Bank, is it a bank that wants as much profit as possible?
+N085 · Fourth. Our Reserve Bank, is it a bank that wants as much profit as possible?
 
 > 1 C: "4. RBI = a bank for MAXIMUM PROFIT: true?" · H: 6 s
 
-N085 · No. It is the central bank. It works for the country.
+N086 · No. It is the central bank. It works for the country.
 
 > 1 C: "FALSE: a CENTRAL BANK"
 
-N086 · Fifth. Gold, foreign securities, loans to banks. Which one is not in the Issue Department?
+N087 · Fifth. Gold, foreign securities, loans to banks. Which one is not in the Issue Department?
 
 > 1 C: "5. Gold · foreign securities · loans to banks: NOT in the Issue Department?" · H: 7 s
 
-N087 · The loans.
+N088 · The loans.
 
 > 1 C: "LOANS AND ADVANCES"
 
 ## From memory
 
-N088 · The tin box is empty, and Ratan leaves it to us as a present. Who makes what, the notes, the one rupee note, and the coins?
+N089 · The tin box is empty, and Ratan leaves it to us as a present. Who makes what, the notes, the one rupee note, and the coins?
 
 > 1 M: OUR MONEY → MADE BY: RBI notes (22), Re 1 note and coins by the government → SIZE: up to Rs 10,000 (24) → BEHIND IT: Issue Department, Rs 200 crore, gold 115 (33) → TORN: grace only (28) → TAKEN BACK: Central Government on RBI Board's advice (26) → COINS: shop up to Rs 1,000, bank no limit · H: 12 s
 
-N089 · Notes by the Reserve Bank. The one rupee note and the coins by the government.
+N090 · Notes by the Reserve Bank. The one rupee note and the coins by the government.
 
 > 1 C: "NOTES: RBI · Re 1 and COINS: GOVERNMENT"
 
-N090 · How much must lie behind the notes at least?
+N091 · How much must lie behind the notes at least?
 
 > 1 C: "Minimum reserve?" · H: 6 s
 
-N091 · Two hundred crore, with one hundred and fifteen in gold.
+N092 · Two hundred crore, with one hundred and fifteen in gold.
 
 > 1 C: "Rs 200 CRORE, gold 115"
 
-N092 · One picture before you go. Next to the station there is a small finance company. It has framed a paper from the Reserve Bank, and hung it in the window.
+N093 · One picture before you go. Next to the station there is a small finance company. It has framed a paper from the Reserve Bank, and hung it in the window.
 
 > 1 C: "A finance company with a paper from RBI in the window"
 
-N093 · What gives the Reserve Bank power over a company that is not even a bank? And could the Reserve Bank buy this company, if it wanted to?
+N094 · What gives the Reserve Bank power over a company that is not even a bank? And could the Reserve Bank buy this company, if it wanted to?
 
 > 1 C: "RBI's power over a non-bank? May RBI BUY it?"
 
-N094 · Now go, and wash your hands, please. You have been holding the note that the goat chewed.
+N095 · Now go, and wash your hands, please. You have been holding the note that the goat chewed.
 
 > 1 C: "The goat's note"

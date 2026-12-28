@@ -90,7 +90,7 @@ N019 · Two lakh fifty thousand.
 
 > 1 C: "7,50,000 − 5,00,000 = Rs 2,50,000"
 
-N020 · Net sales minus cost of goods sold. So if you know the sales and the gross profit, you also find the cost, by going backwards.
+N020 · Gross profit is net sales minus cost of goods sold. Keep that formula in mind for backwards sums too, and now try one forward sum with Mr Sharma.
 
 > 1 C: "GROSS PROFIT = NET SALES − COGS · COGS = NET SALES − GROSS PROFIT"
 
@@ -118,7 +118,7 @@ N026 · One lakh thirty thousand five hundred.
 
 > 1 C: "Rs 1,30,500"
 
-N027 · On the other side, sales of one lakh forty-five thousand and closing stock of twenty-five thousand. That makes one lakh seventy thousand.
+N027 · On the other side of the trading account, we put sales of one lakh forty-five thousand and closing stock of twenty-five thousand. Together, that makes one lakh seventy thousand.
 
 > 1 C: "sales 1,45,000 + closing 25,000 = 1,70,000"
 
@@ -274,7 +274,7 @@ N063 · Goods for fifty thousand.
 
 ## Irinjalakuda, Karuvannur Bank
 
-N064 · Now let us test you with a furniture store. At Karuvannur Bank in Irinjalakuda, Elsamma reads the numbers, and Hamza types.
+N064 · Now let us test you with a furniture store. At Karuvannur Bank in Irinjalakuda, they are checking a loan file: Elsamma reads the numbers, and Hamza types.
 
 > 1 C: "Karuvannur Bank, Irinjalakuda"
 

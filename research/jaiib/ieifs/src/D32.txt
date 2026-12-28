@@ -18,6 +18,7 @@ So one unit is worth twenty rupees today. || NAV = Rs 20
 It must be on the website by eleven at night on every working day. || PUBLISHED: by 11 PM every business day (old: 9 PM)
 For equity funds it is rounded to two decimal places; for debt funds and index funds, to four. || DECIMALS: share funds 2 · debt and index funds 4
 And at which NAV does Asif buy? At the NAV of the day his money actually reaches the fund, with the cut-off time at three in the afternoon. || Value of the day the MONEY ARRIVES, before 3 PM
+Only a liquid fund closes its counter earlier, at half past one. || LIQUID FUND: cut-off 1:30 PM
 A fund has forty-nine lakh in shares, three lakh in cash, and owes two lakh. There are two lakh units. What is the net asset value? || (49 + 3 − 2) ÷ 2 = ? || 16
 Twenty-five rupees. || 50 ÷ 2 = Rs 25
 To how many decimal places for a debt fund? || Debt fund: decimals? || 6
@@ -60,6 +61,7 @@ Nisar has one lakh at once, and he is afraid of the market. He puts it into a li
 This is a systematic transfer plan, S-T-P, mostly moving money from debt into equity inside the same fund house. || STP: same AMC, usually DEBT → EQUITY
 And Mr Lakhera, who is retired, takes out six thousand every month, a systematic withdrawal plan, S-W-P. || SYSTEMATIC WITHDRAWAL PLAN (SWP): money OUT at fixed times
 In, over, out. I, T, W. || I = IN · T = TRANSFER · W = WITHDRAWAL
+And once a year he should look at his mix. If shares have grown too large a part, he sells a few and buys bonds. This is called rebalancing. || REBALANCING: bring the mix back to the plan
 A fixed sum every month into a fund. Which plan? || Fixed sum into a fund: which plan? || 6
 S-I-P. || SIP
 From a liquid fund every week into a share fund. Which plan? || Liquid fund → share fund: which plan? || 6
@@ -69,6 +71,7 @@ S-W-P. || SWP
 ## What did it bring me?
 Two sums, and you will have them for life. Asif bought at twenty-five and the unit is at thirty now. How much did he gain? || Bought at 25, now 30
 Five on twenty-five. That is twenty per cent. This is the absolute return. It does not ask how long. || ABSOLUTE RETURN = (30 − 25) ÷ 25 = 20%
+We use it for up to one year. If he held the units for only a part of a year, we stretch the gain to a full year. This is the annualised return. || ABSOLUTE RETURN: up to 1 year · ANNUALISED = return × 365 ÷ days held
 But if it took years, we want to know how much it was per year. That is the compound annual growth rate, C-A-G-R. || COMPOUND ANNUAL GROWTH RATE (CAGR): per YEAR
 Ten thousand became twelve thousand one hundred in two years. Divide the end by the beginning. One point two one. || 12,100 ÷ 10,000 = 1.21
 For two years, take your calculator and press the square root key once, which gives one point one. || √1.21 = 1.10

@@ -28,14 +28,14 @@ Thirty-seven thousand. You do not need the sales. || 10,000 + 40,000 + 5,000 −
 Now to the sales. Sankari sold for seven lakh sixty thousand. Jars for ten thousand came back. So her net sales are seven lakh fifty thousand. || Sales 7,60,000 − returns 10,000 = 7,50,000
 The goods had cost five lakh. What is the gross profit? || Gross profit? || 8
 Two lakh fifty thousand. || 7,50,000 − 5,00,000 = Rs 2,50,000
-Net sales minus cost of goods sold. So if you know the sales and the gross profit, you also find the cost, by going backwards. || GROSS PROFIT = NET SALES − COGS · COGS = NET SALES − GROSS PROFIT
+Gross profit is net sales minus cost of goods sold. Keep that formula in mind for backwards sums too, and now try one forward sum with Mr Sharma. || GROSS PROFIT = NET SALES − COGS · COGS = NET SALES − GROSS PROFIT
 Mr Sharma has opening stock fifty thousand, purchases eighty thousand, closing stock forty-five thousand. He sold for one lakh ten thousand. || Opening 50,000 · purchases 80,000 · closing 45,000 · sales 1,10,000
 His gross profit? || GROSS PROFIT? || 14
 Twenty-five thousand. The goods cost him eighty-five thousand. || 1,10,000 − 85,000 = Rs 25,000
 Now with wages and fuel. Opening stock seventeen thousand, purchases fifty-two thousand, wages forty-six thousand five hundred, fuel fifteen thousand. || Opening 17,000 · purchases 52,000 · wages 46,500 · fuel 15,000
 All of this together makes how much? || Together? || 13
 One lakh thirty thousand five hundred. || Rs 1,30,500
-On the other side, sales of one lakh forty-five thousand and closing stock of twenty-five thousand. That makes one lakh seventy thousand. || sales 1,45,000 + closing 25,000 = 1,70,000
+On the other side of the trading account, we put sales of one lakh forty-five thousand and closing stock of twenty-five thousand. Together, that makes one lakh seventy thousand. || sales 1,45,000 + closing 25,000 = 1,70,000
 And the gross profit? || Gross profit? || 8
 Thirty-nine thousand five hundred. || 1,70,000 − 1,30,500 = Rs 39,500
 You see, you get the same gross profit whether you calculate the cost of goods sold first, or place both sides of the trading account side by side. || two ways, one answer
@@ -76,7 +76,7 @@ Sometimes the closing stock is missing. A shop had a fire before anyone could co
 What was still in the shop? || CLOSING STOCK? || 14
 Goods for fifty thousand. || 3,20,000 − 2,70,000 = Rs 50,000
 ## Irinjalakuda, Karuvannur Bank
-Now let us test you with a furniture store. At Karuvannur Bank in Irinjalakuda, Elsamma reads the numbers, and Hamza types. || Karuvannur Bank, Irinjalakuda
+Now let us test you with a furniture store. At Karuvannur Bank in Irinjalakuda, they are checking a loan file: Elsamma reads the numbers, and Hamza types. || Karuvannur Bank, Irinjalakuda
 Sales fifteen lakh, returned chairs twenty thousand, cost of goods six lakh. The gross profit? || Sales 15,00,000 · sales returns 20,000 · COGS 6,00,000: gross profit? || 12
 Eight lakh eighty thousand. || 14,80,000 − 6,00,000 = Rs 8,80,000
 Selling and office expenses two lakh, other expenses thirty thousand. The net profit? || − 2,00,000 − 30,000: net profit? || 9

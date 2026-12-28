@@ -8,7 +8,7 @@ The students watch a video, so a picture is on the screen while the voice speaks
 **Part 2: the fixes.** For each fault that matters, one line edit: `OLD: "<the exact sentence>"` then `NEW: "<better sentence>"` and one line why. Simple Indian English, words a teacher would say. Never change a fact, a name, a year, a count or a pause. A new line must not say, or hint at, the answer to a later question. Always give the five weakest lines, also when the scores are high: a report without any OLD / NEW edit is not counted.
 **Part 3: the pauses.** For every "(pause N seconds)": is the answer already given in the lines before it, or is the pause too short to think? List only the faults.
 
-Save your answer as `research/jaiib/tasks/github_test/answers/AFM_A21_r3b.md` on the branch `gemini/listen-2`.
+Save your answer as `research/jaiib/tasks/github_test/answers/AFM_A21_r3b.md` on the branch `gemini/listen-1`.
 
 ---
 
@@ -148,7 +148,7 @@ Fifty-four thousand. One slice is two thousand.
 
 Now to Sankari's own question. I write depreciation every year, she says. So after five years there is one lakh in a box somewhere, and I buy the new machine?
 
-No. Depreciation keeps the profit down, so less is taken out. But the money is not in a box. It has long become lemons, jars and salt.
+No. Depreciation keeps the reported profit down, so less cash is taken out by the owner, but the money is not sitting in a box, it has long become lemons, jars and salt.
 
 If you want it ready on the day, you must put it aside. That is the sinking fund method, also called the depreciation fund method.
 
@@ -162,7 +162,7 @@ Three times that is only about ninety thousand six hundred. Who pays the rest? T
 
 Let us see how it grows. After the first year, thirty thousand two hundred and eleven.
 
-In the second year it earns about three thousand and twenty-one, and when she adds the same yearly amount again, rounding the paise brings the total to sixty-three thousand four hundred and forty-four.
+In the second year it earns about three thousand and twenty-one in interest, and once she adds the same yearly amount again, the total grows to sixty-three thousand four hundred and forty-four.
 
 In the third year it earns six thousand three hundred and forty-four, and when she adds the last yearly instalment, the total reaches one lakh.
 
@@ -184,7 +184,7 @@ And if you pay small instalments along the way and then one big lump sum at the 
 
 For both, a sinking fund makes the last day easy.
 
-If the paper asks for the formula for the final fund value, write C for each year's payment, r for the interest rate, and n for the number of years: raise one plus r to the power n, then subtract one from that result, divide the whole thing by r, and multiply by C.
+If the paper asks for the formula for the final fund value, let C be each year's payment, r the interest rate, and n the number of years. First take one plus r to the power n, and subtract one; then divide that by r, and multiply by C.
 
 In words, it is what equal yearly payments grow to with compound interest. You meet it again in module B.
 
@@ -198,7 +198,7 @@ It costs five lakh, residual value fifty thousand, and it can wash one lakh sack
 
 Forty-five thousand.
 
-Suresh wants the sum of the digits for another one. Ten thousand, salvage one thousand, four years. The second year? (pause 14 seconds)
+Next, Suresh tries the sum of the digits on another machine costing ten thousand, with a salvage value of one thousand and a four-year life. What is the second year's depreciation? (pause 14 seconds)
 
 Two thousand seven hundred. Three out of ten.
 
@@ -206,7 +206,7 @@ The farmer has a two-year sinking fund, and this is the final year. Should he bu
 
 No. He sells them.
 
-Which method lets him carry nothing in a year when the machine never ran? (pause 8 seconds)
+Which method lets him charge zero depreciation in a year when the machine never ran? (pause 8 seconds)
 
 Units of production.
 

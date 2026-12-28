@@ -78,7 +78,7 @@ The largest one in your purse today is five hundred. But how large could it be? 
 
 It begins with the two rupee note. A note of a thousand would be allowed too, and one of five thousand, even if you never see them.
 
-The number before twenty-four you know, section twenty-two, for the notes. Its two neighbours are about the account of the Central Government. By section twenty the Reserve Bank must keep this account, and by section twenty-one nobody else may.
+The number before twenty-four you know, section twenty-two, for the notes. Its two neighbours are about the account of the Central Government. By section twenty the Reserve Bank must keep this account, and by section twenty-one nobody else may. For a state it does the same, but only by an agreement.
 
 What is the largest note that the law allows? (pause 6 seconds)
 
@@ -96,6 +96,8 @@ And how much of it must be gold and foreign paper? Two hundred crore at least, a
 
 That is very little for all the notes of India. But it is the law, and in truth they hold far more.
 
+You find it in section thirty-three of the same Act.
+
 It is called the minimum reserve system, because only this minimum is fixed. The number of notes can grow with the country.
 
 Gold, foreign securities, silver, rupee coins. Which one is not in the Issue Department? (pause 8 seconds)
@@ -106,7 +108,7 @@ At least two hundred crore. How much of it in gold? (pause 6 seconds)
 
 One hundred and fifteen crore.
 
-Ratan asks, do I have a right to a new one? The answer is a little hard. By the law nobody has a right to the value of a note that is lost, stolen or torn.
+Ratan asks, do I have a right to a new one? The answer is a little hard. By section twenty-eight nobody has a right to the value of a note that is lost, stolen or torn.
 
 But the Reserve Bank gives it back as a matter of grace, by its own rules. It depends on how much of the note is still there.
 
