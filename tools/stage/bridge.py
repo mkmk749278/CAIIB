@@ -94,6 +94,8 @@ def validate(zip_path: Path, stage_id: str):
                 continue
             if rel.split('/')[0] == 'node_modules':
                 continue  # never commit dependencies; the renderer installs its own
+            if rel.split('/')[0] == 'fonts':
+                continue  # ensure_fonts.sh puts them there before every check; never committed (C05 r1 was refused for one)
             if Path(rel).suffix.lower() not in ALLOWED_EXT:
                 problems.append(f'file type not allowed: {n}')
                 continue
