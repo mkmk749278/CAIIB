@@ -73,7 +73,7 @@ N017 · And right under the roof, the Top Layer? Go up and look. It is empty. RB
 
 > 1 C: "Top Layer: ideally empty"
 
-N017a · Since when does this house stand? Since the first of October, twenty twenty-two. Papers have asked for the date.
+N017a · Since when does this house stand? Since the first of October, twenty twenty-two.
 
 > 1 C: "Scale-based regulation: from 1 October 2022"
 
@@ -253,7 +253,7 @@ N061a · In the Middle Layer two cases get a little more room. If the loan is fo
 
 > 1 C: "Middle Layer: infra loan +5 / +10 · IFC: 30 % / 50 %"
 
-N061b · Now try a quick sum without options. A normal finance company in the Middle Layer has eight hundred crore of Tier One. How much may it lend to one borrower, and how much if the extra part is for a road project?
+N061b · Now a sum for you. A normal finance company in the Middle Layer has eight hundred crore of Tier One. How much may it lend to one borrower, and how much if the extra part is for a road project?
 
 > 1 C: "Tier 1 ₹800 crore · one borrower = ? · with infrastructure = ?" · H: 16 s
 

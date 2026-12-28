@@ -48,7 +48,7 @@ N006c · Usually not. Silence alone is not fraud, unless it was his duty to spea
 
 > 1 C: "Mere silence ≠ fraud, unless there is a duty to speak"
 
-N007 · For companies there is a newer and harder law. The Companies Act, twenty thirteen, Section four hundred and forty-seven. Keep this number, it is asked again and again.
+N007 · For companies there is a newer and harder law. The Companies Act, twenty thirteen, Section four hundred and forty-seven. This is the one number of today that you must not lose.
 
 > 1 C: "Companies Act 2013, Section 447"
 
@@ -74,7 +74,7 @@ N011 · Now back to our director. What does the fraud cost him? For this the law
 
 > 1 C: "The line: ₹10 lakh or 1 % of turnover, whichever is lower"
 
-N012 · Lower. Not higher. Say it once more to yourself, because the wrong word always stands there among the four options.
+N012 · Lower. Not higher. Say it once more to yourself, because in a hurry the two words change places.
 
 > 1 C: "Whichever is LOWER"
 
@@ -136,7 +136,7 @@ N026 · Which law? Until twenty twenty-four it was the old Indian Penal Code, Se
 
 > 1 C: "IPC Section 463 (old) → BNS Section 336 (from 1 July 2024)"
 
-N027 · The exam likes to ask for the old number and the new one together. Four sixty-three, three thirty-six.
+N027 · Keep the old number and the new one together, like an old house number and a new one. Four sixty-three, three thirty-six.
 
 > 1 C: "463 → 336"
 
@@ -164,7 +164,7 @@ N033 · And the man who did not make the false paper, but uses it and knows that
 
 > 1 C: "Using a forged document as genuine: punished like the forger (Section 340)"
 
-N033a · Forgery has three relatives in the new law, and exams mix them. Cheating. You trick somebody, and he gives you his money himself. That is Section three hundred and eighteen.
+N033a · Forgery has three relatives in the new law, and people mix them up. Cheating. You trick somebody, and he gives you his money himself. That is Section three hundred and eighteen.
 
 > 1 C: "Cheating: BNS s. 318 · old IPC s. 420"
 
@@ -294,6 +294,6 @@ N056 · This thief was old-fashioned. He needed a pen, and a steady hand. But mo
 
 > 1 C: "No pen, no counter: how does he get in?"
 
-N057 · Sunanda puts the cheque into a plastic cover and writes the date on it. Mister Dorjee has drunk three cups of tea by now, and he smiles a little again. We meet next to the server room.
+N057 · Sunanda puts the cheque into a plastic cover and writes the date on it. Mister Dorjee has drunk three cups of tea by now, and he smiles a little again. Next time we go after the thieves who never needed a pen, next to the server room.
 
 > 1 C: "Next: the cyber desk"

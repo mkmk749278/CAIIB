@@ -103,7 +103,7 @@ N038 · Ten million is one crore. So it is six crore, and the C-B-I gets it.
 
 > 1 C: "60 million = ₹6 crore → CBI"
 
-N038a · In old papers you see other steps for the public sector banks. Three crore, twenty-five crore, fifty crore, and a joint director in Delhi. All gone. Only one line is left, six crore.
+N038a · Before this there were many steps for the public sector banks. Three crore, twenty-five crore, fifty crore, and a joint director in Delhi. All gone. Only one line is left, six crore.
 
 > 1 C: "Old steps ₹3 / 25 / 50 crore, CBI Joint Director ✗ · Now one line: ₹6 crore"
 
@@ -111,7 +111,7 @@ N039 · The second door is RBI. There is an online form, the Fraud Monitoring Re
 
 > 1 C: "FMR (Fraud Monitoring Return): every amount · within 14 days of classification"
 
-N039c · Old papers say twenty-one days, and they count from the day the fraud was found. Both are gone. It is fourteen, and it runs from the day the bank has decided, yes, this is fraud.
+N039c · Old books say twenty-one days, and they count from the day the fraud was found. Both are gone. It is fourteen, and it runs from the day the bank has decided, yes, this is fraud.
 
 > 1 C: "Old: 21 days from detection ✗ · Now: 14 days from classification"
 
@@ -123,7 +123,7 @@ N039b · All these forms together make one big list, the Central Fraud Registry.
 
 > 1 C: "Central Fraud Registry (CFR)"
 
-N041 · Older teachers tell you about a flash report and a monthly certificate. RBI does not want them any more.
+N041 · You may still hear of a flash report and a monthly certificate. RBI does not want them any more.
 
 > 1 C: "Old trap: flash report ✗ · monthly certificates ✗"
 
@@ -239,7 +239,7 @@ N051 · Who watches all this from above? The special committee of the Board for 
 
 > 1 C: "SCBMF: at least 3 Board members (1 whole-time + at least 2 independent / non-executive) · headed by an independent / non-executive director"
 
-N051a · Its short name in the exam is SCBMF. One of the three is a whole-time director, and at least two come from outside the daily business.
+N051a · Its short name is SCBMF. One of the three is a whole-time director, and at least two come from outside the daily business.
 
 > 1 C: "SCBMF: at least 3 = 1 whole-time + 2 independent / non-executive · chair not the MD"
 

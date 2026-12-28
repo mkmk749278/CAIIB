@@ -52,7 +52,7 @@ N012 · But the committee only recommends. The Board decides.
 
 > 1 C: "Committee recommends · BOARD decides"
 
-N012a · One quick exam contrast here, so you do not mix the compliance head up with the bank's CEO. For the CEO the Board's yes is not enough. RBI must approve him before he starts, by section thirty-five B of the Banking Regulation Act. For the compliance officer, the bank only tells RBI's Department of Supervision.
+N012a · Do not mix him up with the bank's CEO here. For the CEO the Board's yes is not enough. RBI must approve him before he starts, by section thirty-five B of the Banking Regulation Act. For the compliance officer, the bank only tells RBI's Department of Supervision.
 
 > 1 C: "MD & CEO: prior approval of RBI, s. 35B BR Act · CCO: Board decides, RBI (Department of Supervision) is informed"
 
@@ -60,7 +60,7 @@ N012s · The CEO has limits too. In a private bank nobody can be CEO after the a
 
 > 1 C: "Private bank MD & CEO: up to age 70 · at most 15 years · promoter or major shareholder 12 · then a gap of 3 years"
 
-N013 · Now keep those CEO numbers in a separate box, and come back to the Chief Compliance Officer: there must be no vigilance case pending against him, and nothing adverse from RBI.
+N013 · Those were the CEO's numbers. Now back to our Chief Compliance Officer. The Board has chosen him. But there must be no vigilance case pending against him, and nothing adverse from RBI.
 
 > 1 C: "No pending vigilance case or adverse RBI observation"
 
@@ -130,7 +130,7 @@ N041 · And there is a second pair of eyes. Before the bank appoints a CCO, or m
 
 > 1 C: "BEFORE appointment, early transfer or removal: tell RBI's Senior Supervisory Manager"
 
-N041a · Which department of RBI is that? The Department of Supervision. Past papers have asked for this name again and again, and they put the Department of Regulation beside it.
+N041a · Which department of RBI is that? The Department of Supervision, the one that inspects banks. Not the Department of Regulation, which writes the rules.
 
 > 1 C: "Intimation goes to RBI's Department of Supervision (not Regulation)"
 
@@ -268,7 +268,7 @@ N076e · May a bank give the compliance work to a big law firm? The new letter s
 
 > 1 C: "Control functions cannot be outsourced · Experts may assist"
 
-N076f · So which one do you write in the exam? Look for the date in the question. No date, and you see fifty-five among the options? Then it is asking about the rule you learnt first.
+N076f · So which one do you write in the exam? Until the thirty-first of March, twenty twenty-seven, fifty-five years and fifteen years are the rule. From the first of April the bank's own policy decides. If the question gives a date, look at the date. If it gives none and fifty-five is among the options, it asks for the older rule.
 
 > 1 C: "Before April 2027: 55 / 15 / 5 · From April 2027: bank's policy"
 

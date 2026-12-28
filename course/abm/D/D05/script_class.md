@@ -189,7 +189,7 @@ N043 · And abroad? The bank opens a branch in Singapore. There the rules of Sin
 
 > 1 C: "Overseas: local people with local knowledge do it, under the CCO's oversight"
 
-N043a · Papers sometimes add a detail here. If a bank has several branches in one part of the world, one officer may look after the whole group. Past papers call him an officer of Scale three or four.
+N043a · And if the bank has several branches in one part of the world, one officer may look after the whole group. He is usually an officer of Scale three or four.
 
 > 1 C: "Past-paper answer: Scale III–IV officer for a cluster of foreign branches"
 
@@ -207,7 +207,7 @@ N050 · Now the lift reaches the ground floor, the branch. How does Sunanda know
 
 > 1 C: "Branch → regional office → Head Office Compliance Department"
 
-N051 · By which day these papers must be ready is not in RBI's rules. Each bank fixes it itself. But one number has come up in past exams. A branch abroad sends it every month, within five days.
+N051 · By which day these papers must be ready is not in RBI's rules. Each bank fixes it itself. Only for a branch abroad you should keep the number from the first class. Every month, within five days after the month ends.
 
 > 1 C: "In the model many banks follow: overseas branch, monthly, within 5 days of month-end"
 
