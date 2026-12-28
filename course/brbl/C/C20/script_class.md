@@ -137,13 +137,13 @@ N040 · And if it was before that, let's say in February twenty twenty?
 N041 · Then yes.
 > 7 C: "✓"
 
-N042 · And in the end, a few who aren't allowed to knock at all. Section eleven. A firm that's in the middle of an insolvency itself can't start a second one for itself. One that has only just come out of one has to wait twelve months. And a firm that already has an order to be wound up can't either. Somebody came out in January. May they knock again in October?
+N042 · And in the end, a few who aren't allowed to knock at all. Section eleven. A firm that's in the middle of an insolvency itself can't start a second one for itself. One that has only just come out of one has to wait twelve months. And a firm that already has an order to be wound up can't either. Somebody came out in January. Can they knock again in October?
 > 7 C: "s. 11: NOT entitled · in a CIRP · finished one less than 12 MONTHS ago · LIQUIDATION order passed · out in January, October → ?" · H: 7 s
 
 N043 · No. Not before next January.
 > 7 C: "✗ 12 MONTHS"
 
-N044 · But one trick question. Golden Grain's in insolvency, and somebody owes Golden Grain three crore. May it start an insolvency against this other firm?
+N044 · But one trick question. Golden Grain's in insolvency, and somebody owes Golden Grain three crore. Can it start an insolvency against this other firm?
 > 7 C: "Firm in CIRP → may file against ANOTHER firm that owes it?" · H: 6 s
 
 N045 · Yes. It may collect its own money.
@@ -188,7 +188,7 @@ N056 · No. Since May twenty twenty-six, it can't name anybody.
 
 ## Six knocks
 
-N057 · Six knocks at the door. Do you open?
+N057 · Six quick ones at the door.
 > 9 C: "OPEN or NOT?"
 
 N058 · One. A bank with a default of eighty lakh, everything included. Do you open?
@@ -200,7 +200,7 @@ N059 · No.
 N060 · Two. A supplier with two crore, without having written a letter before. Open, or not?
 > 9 C: "Q2. No DEMAND NOTICE → ?" · H: 5 s
 
-N061 · Not yet. First the letter, then ten days.
+N061 · No, not yet. First the letter, then ten days.
 > 9 C: "✗ 10 days"
 
 N062 · Three. Sixty buyers out of a project with six hundred flats, one buyer a flat. Are they enough?
@@ -236,7 +236,7 @@ N070 · The bank, the supplier, the firm itself. What does each of them have to 
 N071 · All of them need one crore. The bank goes straight there, with the proof and a name. The supplier writes a letter first and waits ten days, and there mustn't be a real dispute from before. The firm needs three quarters of its shareholders, and may not name anybody.
 > 10 M: "THRESHOLD: ₹1 CRORE since 24 March 2020, principal + interest · pre-packaged ₹10 lakh | s. 7 FINANCIAL CREDITOR: no notice · proof, name · 14 days, 7 to correct · default proved = must admit ( 26 May 2026 ) · home buyers 100 or 10%, lower | s. 9 OPERATIONAL CREDITOR: notice, 10 DAYS · earlier real dispute = rejected ( MOBILOX ) · bank certificate if available | s. 10 DEBTOR: 3/4 · cannot name the professional ( 26 May 2026 ) | s. 10A: 25 March 2020 – 24 March 2021 NEVER | s. 11: in CIRP, 12 months, liquidation · may still sue its own debtors"
 
-N072 · If somebody owes you something, write it to them. Politely, with a date. One day that letter will be worth a lot.
+N072 · If a customer of yours is waiting for his money from a company, you can tell him now how it starts. With a letter.
 > 10 C: "Your task: one polite letter with a date"
 
 N073 · On the eleventh day, Shivappa takes the counterfoil from behind the clock. On the twenty-first, he's standing in the tribunal, in his good shirt. Admitted, says Fathima, and shows him the sheet.

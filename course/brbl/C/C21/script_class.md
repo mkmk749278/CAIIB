@@ -24,22 +24,22 @@ N002 · In the past it took many years until a sick firm was saved or closed. Me
 N003 · The process that tries to save the firm has a long name. Corporate Insolvency Resolution Process. If it works, there's a plan. If it doesn't, there's a second stage. The paper asked for the two stages. What's the second one?
 > 2 C: "STAGE 1 = CORPORATE INSOLVENCY RESOLUTION PROCESS ( CIRP ) · STAGE 2 = ?" · H: 5 s
 
-N004 · Liquidation. The firm's sold off, and closed. But first we try to save it. For this there are a hundred eighty days, from the day of admission. If that isn't enough, you can ask for more time. Once, not twice, and ninety days at most.
+N004 · Liquidation. The firm's sold off, and closed. But first we try to save it. For this there are a hundred and eighty days, from the day of admission. If that isn't enough, you can ask for more time. Once, not twice, and ninety days at most.
 > 2 C: "LIQUIDATION · CIRP: 180 DAYS from ADMISSION + once at most 90"
 
-N005 · Golden Grain got sixty more, and now wants another thirty. May it?
+N005 · Golden Grain got sixty more, and now wants another thirty. Can it get them?
 > 2 C: "First extension 60 → second extension 30?" · H: 5 s
 
-N006 · No. Only once, even if the ninety weren't used up. And the lenders must agree to it. They sit together in a committee, and we'll visit it in two classes from now. How many per cent of the votes does it take? Sixty-six.
+N006 · No. Only once, even if the ninety weren't used up. And the lenders must agree to it. They sit together in the committee of creditors, all the lenders who aren't related to the firm. Sixty-six per cent of their votes must say yes. Who sits there and how they vote, we'll see two classes from now.
 > 2 C: "66% · old: 75%"
 
 N007 · In old books it says seventy-five. That was before twenty eighteen.
 > 2 C: "66% · old: 75%"
 
-N008 · And if somebody's fighting before a court in the meantime, and the days are running away? With everything together, court cases as well, there's a last limit. This number was asked six times.
+N008 · And if somebody's fighting before a court in the meantime, and the days are running away? With everything together, court cases as well, there's a last limit, and the exam wants this number.
 > 2 C: "OUTER LIMIT, court cases included = ? days"
 
-N009 · Which number is it? Three hundred thirty.
+N009 · Three hundred and thirty days.
 > 2 C: "330 DAYS"
 
 N011 · Now with the calendar. A firm was admitted on the tenth of January. February has twenty-eight days this year. On what date are the hundred eighty days over?
@@ -84,7 +84,7 @@ N021 · One year. Then those who are insolvent themselves, directors who've been
 N022 · No. Connected persons are barred too. And every bidder has to put a statement on oath into the envelope, that none of these bars apply to him.
 > 4 C: "✗ CONNECTED PERSONS · every bidder: AFFIDAVIT under s. 29A"
 
-N023 · But there's an exception for the small ones. If a small firm's for sale, often nobody comes, only its own owner. So the one with the bad loan of one year may bid there. And if he's a wilful defaulter, may he bid for his small firm?
+N023 · But there's an exception for the small ones. If a small firm's for sale, often nobody comes, only its own owner. So the one with the bad loan of one year may bid there. And if he's a wilful defaulter, can he bid for his small firm?
 > 4 C: "MSME: the NPA bar is lifted · WILFUL DEFAULTER bar lifted?" · H: 6 s
 
 N024 · No. That stays shut for everybody.
@@ -114,7 +114,7 @@ N031 · The supplier forty-five lakh. The lender four crore.
 N032 · Then the committee votes on the plan. How many per cent does it take?
 > 5 C: "COMMITTEE approves the PLAN: ≥ ?%" · H: 5 s
 
-N033 · Sixty-six again. And it writes down why. The bidder may sit there when they talk about his plan. May he vote?
+N033 · Sixty-six again. And it writes down why. The bidder may sit there when they talk about his plan. Can he vote?
 > 5 C: "66%, with written reasons · bidder votes?" · H: 5 s
 
 N034 · No. Only if he's a lender himself.
@@ -183,7 +183,7 @@ N052 · Two crore eighty lakh.
 
 ## Six small numbers to stick on
 
-N053 · Now six quick revision questions — take the small numbers and stick them on the clock.
+N053 · Now six quick ones on the clock.
 > 8 S: small paper numbers on a cardboard clock
 
 N054 · One. The normal time is how many days?
@@ -231,7 +231,7 @@ N066 · Walk through the journey of a resolution plan from day one until the cle
 N067 · A hundred eighty days, ninety more with sixty-six per cent, three hundred thirty at the end. Bidders with a clean past. Suppliers the higher amount, lenders against it the lower one. Sixty-six per cent for the plan. Thirty days at the tribunal. Then it binds everybody.
 > 9 M: "CLOCK from admission: 180 + 90 ( 66%, once ) · cap 330 with court cases | WITHDRAWAL: 90%, only after the committee is formed and before the first invitation ( 26 May 2026 ) | s. 29A: wilful defaulter, NPA ≥ 1 year, insolvent, barred director, connected persons · affidavit · MSME: NPA bar lifted, wilful defaulter not | PLAN pays: process costs · supplier ≥ HIGHER · dissenting lender ≥ LOWER | COMMITTEE 66% · NCLT 30 days · Competition Commission before the NCLT | BINDS all, also tax · guarantors and old offenders not freed"
 
-N068 · Set yourself a clock for something that you keep putting off. One date, and only one extension.
+N068 · A hundred and eighty, ninety, three hundred and thirty. Say them once more before you sleep.
 > 9 C: "Your task: one date, one extension"
 
 N069 · The woman at the desk sticks the number back on. Shivappa asks, is it always so big? My neighbour has a small oil press, with eleven people. They'd never survive a clock like this.

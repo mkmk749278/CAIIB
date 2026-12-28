@@ -15,7 +15,7 @@
 N001 · Two sugars, no milk, please, says the thin man. Mister Damle has come from Mumbai by the night train. He's from Sagarika Asset Reconstruction. He puts his tablet on the table, very gently, as if it was asleep. You have a rice mill, I hear.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module C · May / June 2027 · rules up to 31 December 2026"
 
-N002 · Can one buy a loan, asks Imran, like a scooter? One can. And even without asking the one who owes it. Today you'll learn the names of everyone who takes part. In the exam they were asked more than twenty times, one name after another. Who's the seller, who's the buyer, and what does the bank get for it?
+N002 · Can you buy a loan, asks Imran, like a scooter? You can. And even without asking the borrower. Today you'll learn the names of everyone who takes part. The exam likes to ask these names one after another. Who's the seller, who's the buyer, and what does the bank get for it?
 > 1 C: "SELLER · BUYER · the PAPER in return"
 
 
@@ -27,7 +27,7 @@ N003 · A loan has two ends. At the one end there's our bank, it gave the money 
 N004 · The originator. The loan originated with it. And Shivappa is the obligor, he has the obligation.
 > 2 C: "ORIGINATOR = owner who SELLS · OBLIGOR = the one who must PAY"
 
-N005 · The question about the originator came seven times. Once a wrong section stood there, a clause that was deleted long ago. The right one's section two, one, r. Now careful. Is obligor just another word for borrower?
+N005 · The originator stands in section two, one, r. Now careful. Is obligor just another word for borrower?
 > 2 C: "ORIGINATOR: s. 2(1)(r) · OBLIGOR = only the borrower?" · H: 6 s
 
 N006 · No, it's wider. The borrower is in it too. But so is a customer who owes for goods, even if his duty only comes later, or only under some condition.
@@ -39,7 +39,7 @@ N006 · No, it's wider. The borrower is in it too. But so is a customer who owes
 N007 · Mister Damle calls what he buys a financial asset. That's a debt, or a claim, or a right that's attached to it. Shivappa's loan has a mill behind it. But a personal loan, with nothing behind it? May he buy that too?
 > 3 C: "FINANCIAL ASSET: secured debt ✓ · UNSECURED debt?" · H: 6 s
 
-N008 · Yes. Here one trips easily. To enforce by oneself, with glue and notice, one needs a security. To sell a loan to him, one doesn't.
+N008 · Yes. Here many people trip. To enforce it yourself, with a notice on the door, you need a security. To sell a loan to him, you don't.
 > 3 C: "✓ SELL: secured or unsecured · ENFORCE under s. 13: only secured"
 
 
@@ -63,7 +63,7 @@ N013 · SEBI, the one with Securities and Exchange Board in its name. The RBI is
 
 ## Who stands behind him?
 
-N014 · Such a company belongs to somebody. The large owners are called sponsors, and this was asked nine times. Whoever holds ten per cent of the equity or more is one. And the RBI looks at each of them, whether he's fit and proper.
+N014 · Such a company belongs to somebody. The large owners are called sponsors. Whoever holds ten per cent of the equity or more is one. And the RBI looks at each of them, whether he's fit and proper.
 > 5 C: "SPONSOR = holds ≥ 10% of the paid-up EQUITY · must be FIT AND PROPER"
 
 N016 · Let's do it once. The company has three hundred twenty crore of equity. Besides that, eighty crore of preference shares. A family owns thirty crore of the equity, and twenty of the preference shares. How much equity would it need to be a sponsor?
@@ -147,7 +147,7 @@ N039 · That of SEBI.
 
 ## Six business cards
 
-N040 · Six business cards are lying on the table. Say who each one is.
+N040 · Six people, and you say who each one is.
 > 8 S: six blank business cards
 
 N041 · One. He has to pay the loan. Who is that?
@@ -195,7 +195,7 @@ N053 · Try to put them all into one sentence. Originator, A-R-C, scheme, qualif
 N054 · The originator sells the loan to an A-R-C. It collects the money by a scheme, from qualified buyers, and gives them security receipts. And it gets it back from the obligor.
 > 9 M: "ORIGINATOR s. 2(1)(r): bank that sells · OBLIGOR: who must pay, wider than borrower | FINANCIAL ASSET: secured or unsecured | ARC: certificate from the RBI, s. 3 · realises the loan · BOARD = SEBI | SPONSOR: ≥ 10% of paid-up equity, fit and proper | CHAIN: SECURITISATION → SCHEME ( own accounts ) → QUALIFIED BUYERS, no individuals → SECURITY RECEIPT = undivided interest"
 
-N055 · If somebody asks you tonight what you've learned, say, how to sell a debt without the debtor. Then watch their face.
+N055 · Try to explain it at home tonight in one sentence. How can a bank sell a debt without asking the borrower?
 > 9 C: "Your task: explain the chain to somebody at home"
 
 N056 · Mister Damle stirs his coffee, although there's nothing left in it. For your mill, he says, I could imagine a number. Imran leans forward.
