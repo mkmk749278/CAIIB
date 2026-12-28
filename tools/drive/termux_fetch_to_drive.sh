@@ -66,9 +66,26 @@ for u in "$@"; do
   if [[ "$u" == @* ]]; then
     LIST=1; inDrive=" $({ ls -1 2>/dev/null; [[ -n "$NODRIVE" ]] || rclone lsf "${REMOTE}$DEST" </dev/null 2>/dev/null; } | sed -n 's/^\(.\{11\}\)\..*vtt$/\1/p' | sort -u | tr '\n' ' ')$(cat nocap.txt 2>/dev/null | tr '\n' ' ')"
     mapfile -t ids < <(curl -fsSL "https://raw.githubusercontent.com/mkmk749278/CAIIB/main/${u#@}" | grep -v '^#' | cut -f1)
+    # A line "ytsearch12:words" in a list: the phone searches (YouTube refuses many searches from the cloud, 2026-12-28), once, and keeps the answer.
+    # Only videos of 5 to 120 minutes, none that reads out a paper's questions. The titles found go to Drive too (found_*.tsv).
+    want=(); news=0; SEARCHLEFT=""
+    for id in "${ids[@]}"; do
+      [[ "$id" == ytsearch* ]] || { want+=("$id"); continue; }
+      f="found_$(printf %s "$id" | md5sum | cut -c1-10).tsv"
+      if [[ ! -s "$f" ]]; then
+        [[ -z "${MAX:-}" || $news -lt 6 ]] || { SEARCHLEFT=1; continue; }   # the worker's slice: six searches, then captions; it comes back
+        news=$((news + 1))
+        yt-dlp --js-runtimes node --flat-playlist --no-warnings -q --print "%(id)s	%(duration)s	%(view_count)s	%(channel)s	%(title)s" "$id" </dev/null > "$f.new" 2>/dev/null
+        [[ -s "$f.new" ]] && mv "$f.new" "$f" || { rm -f "$f.new"; echo "   no answer to the search '${id#*:}', next time again"; SEARCHLEFT=1; sleep 20; continue; }
+        [[ -n "$NODRIVE" ]] || rclone copyto "$f" "${REMOTE}$DEST/$f" </dev/null 2>/dev/null
+        sleep 10
+      fi
+      while IFS= read -r x; do [[ " ${want[*]-} " == *" $x "* ]] || want+=("$x"); done < <(awk -F'\t' '$2>=300 && $2<=7200 && tolower($5) !~ /memory.?based|paper solution|question paper|actual paper|answer key|paper review|admit card|vacanc/ {print $1}' "$f")
+    done
+    ids=(${want[@]+"${want[@]}"})
     for id in "${ids[@]}"; do [[ -z "$id" || "$inDrive" == *" $id "* ]] || urls+=("https://youtu.be/$id"); done
     echo "List: ${#ids[@]} videos, ${#urls[@]} still to fetch"
-    [[ ${#ids[@]} -gt 0 && ${#urls[@]} -eq 0 ]] && { [[ -z "$NODRIVE" ]] || { echo "All captions are on this phone. Tell Claude."; exit 0; }; echo "All done already. Tell Claude: the captions are in Drive, CAIIB/$DEST."; exit 0; }
+    [[ ${#ids[@]} -gt 0 && ${#urls[@]} -eq 0 && -z "${SEARCHLEFT:-}" ]] && { [[ -z "$NODRIVE" ]] || { echo "All captions are on this phone. Tell Claude."; exit 0; }; echo "All done already. Tell Claude: the captions are in Drive, CAIIB/$DEST."; exit 0; }
   elif [[ "$u" == ytsearch* ]]; then
     # A search ("ytsearch30:CAIIB BFM memory based questions"): its videos, newest first, without repeats.
     mapfile -t ids < <(yt-dlp --js-runtimes node --flat-playlist --no-warnings -q --print "%(id)s" "$u")
@@ -82,6 +99,7 @@ for u in "$@"; do
 done
 # MAX=10 (the studio worker's fetch_captions job): only that many this time; exit 75 = more left, the worker comes back for them.
 MORE=""; if [[ -n "$LIST" && -n "${MAX:-}" && ${#urls[@]} -gt $MAX ]]; then urls=("${urls[@]:0:MAX}"); MORE=1; fi
+[[ -z "${SEARCHLEFT:-}" || -z "${MAX:-}" ]] || MORE=1
 set -- "${urls[@]}"
 [[ $# -ge 1 ]] || { echo "no videos found" >&2; exit 2; }
 

@@ -69,6 +69,9 @@ The booklets call these "illustrative": the real paper is harder. Puzzles, seati
 
 About 115 classes. **How a class must differ from CAIIB:** one question kind, solved slowly once, then the fast way, then three by the student against a clock, then when to skip it. The tests in our app belong to every class from the first day.
 
+## Collected by the phone (owner, 28 Dec 2026: "use Termux to collect everything")
+`research/bankjobs/videos.tsv`: public class, strategy, analysis, writing and interview videos (captions only) → Drive `BANKJOBS/_downloads/captions/`, titles in `found_*.tsv` there. Use: which question kinds, how many of each, how hard, how long teachers spend, what students struggle with. Never copied, never a source of facts; videos that read out a paper's questions are left out.
+
 ## Next
 1. The 2027-28 IBPS calendar (January) and the SBI clerk notification; the prelims booklets of 2026.
 2. Check the topic list against official samples and a public syllabus of each kind (leads only), and set the order.
