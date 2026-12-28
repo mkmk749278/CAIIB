@@ -65,7 +65,15 @@ urls=(); LIST=""
 for u in "$@"; do
   if [[ "$u" == @* ]]; then
     LIST=1; inDrive=" $({ ls -1 2>/dev/null; [[ -n "$NODRIVE" ]] || rclone lsf "${REMOTE}$DEST" </dev/null 2>/dev/null; } | sed -n 's/^\(.\{11\}\)\..*vtt$/\1/p' | sort -u | tr '\n' ' ')$(cat nocap.txt 2>/dev/null | tr '\n' ' ')"
-    mapfile -t ids < <(curl -fsSL "https://raw.githubusercontent.com/mkmk749278/CAIIB/main/${u#@}" | grep -v '^#' | cut -f1)
+    # The network drops for a moment now and then. On 28 Dec 2026 one such moment gave "List: 0 videos" and a wait of 20 minutes: so ask up to five
+    # times, then use the list of the last run, and never call an unread list an empty one.
+    lf="list_$(printf %s "$u" | md5sum | cut -c1-10).tsv"
+    for w in 10 20 40 60 0; do
+      curl -fsSL --max-time 60 "https://raw.githubusercontent.com/mkmk749278/CAIIB/main/${u#@}" -o "$lf.new" 2>/dev/null && [[ -s "$lf.new" ]] && { mv "$lf.new" "$lf"; break; }
+      [[ $w -gt 0 ]] && sleep "$w"
+    done
+    [[ -s "$lf" ]] || { echo "No internet just now, so the list could not be read. The same job comes back by itself." >&2; exit 75; }
+    mapfile -t ids < <(grep -v '^#' "$lf" | cut -f1)
     # A line "ytsearch12:words" in a list: the phone searches (YouTube refuses many searches from the cloud, 2026-12-28), once, and keeps the answer.
     # Only videos of 5 to 120 minutes, none that reads out a paper's questions. The titles found go to Drive too (found_*.tsv).
     want=(); news=0; SEARCHLEFT=""

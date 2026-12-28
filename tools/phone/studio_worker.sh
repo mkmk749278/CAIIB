@@ -2,7 +2,7 @@
 # Studio worker v3: the owner's phone runs jobs from Drive Studio-Queue/pending/ for every project (v2: 2026-12-04; v3: 2026-12-22, docs/PLAYBOOK.md §8).
 # Two lanes run side by side: "quick" (messages, workflow starts, ping) and "heavy" (one download at a time; caption lists give way to everything else).
 # A job is claimed by moving it pending/ -> running/, then done/ or failed/. Projects and their Drive places: ~/.studio_worker/routes.tsv (private, from Drive).
-# Install or update: tools/phone/install_worker.sh. Commands: studio start | status | retry | stop | restart
+# Install or update: tools/phone/install_worker.sh. Commands: studio start | status (plain words) | log (technical) | retry | stop | restart
 # Any project's session can see the phone without asking the owner: Drive Studio-Queue/worker/status.txt, new every 2 minutes (old time = phone offline
 # or stopped), and can free a stuck download lane with a job {"action":"restart_heavy"}, or renew this worker from main with {"action":"update_worker"} (2026-12-24).
 set -uo pipefail
@@ -204,7 +204,7 @@ run_action() {  # the job itself; sets STATUS: done, failed, or again (goes back
   case "$ACTION" in
     ping)
       {
-        echo "STATUS=ONLINE"; echo "VERSION=v3.2"
+        echo "STATUS=ONLINE"; echo "VERSION=v3.3"
         echo "REMOTES=$(rclone listremotes </dev/null | tr '\n' ' ')"
         echo "YT_DLP=$(yt-dlp --version 2>/dev/null || echo missing)"
         echo "GH_AUTH=$(gh auth status >/dev/null 2>&1 && echo OK || echo NOT_LOGGED_IN)"
@@ -327,6 +327,10 @@ come_back() {
 waiting() { [ -f "$WORK/later/$1" ] && [ "$(date +%s)" -lt "$(sed -n 2p "$WORK/later/$1")" ]; }
 
 finish() {  # log up, job out of running/
+  if [ "$ACTION" = fetch_captions ]; then  # total and what is left after this slice
+    awk -v now="$(date +%s)" '/^List: [1-9]/ {t=$2; l=$4} /^[0-9]+ of [0-9]+ fetched/ {g=$3} END {if (t) {l-=g; print t, (l<0?0:l), now}}' "$LOG_FILE" > "$WORK/caps.new" 2>/dev/null
+    [ -s "$WORK/caps.new" ] && mv "$WORK/caps.new" "$WORK/caps.txt" || rm -f "$WORK/caps.new"
+  fi
   come_back
   [ "$STATUS" = done ] && rm -f "$WORK/later/$JOB"
   if [ "$STATUS" = failed ]; then
@@ -345,6 +349,7 @@ finish() {  # log up, job out of running/
 }
 
 one_job() {
+  touch "$WORK/beat_$LANE"
   if [ "$LANE" = heavy ]; then touch "$WORK/beat_heavy"; echo "$ACTION" > "$WORK/busy_heavy"; echo "$LOG_FILE" > "$WORK/busy_log"; fi
   run_action; finish
   if [ "$LANE" = heavy ]; then rm -f "$WORK/busy_heavy"; touch "$WORK/beat_heavy"; fi
@@ -430,6 +435,77 @@ revive_heavy() {
   setsid nohup bash "$0" _loop heavy </dev/null >> "$DAEMON_LOG" 2>&1 9>&- &
 }
 
+# The heavy lane looks after the quick one too: on 28 Dec 2026 the quick lane was killed at 4:42 PM and messages, alerts and the status stood still for
+# two hours while downloads went on. Runs beside the heavy lane, so a long download does not hold it up. Frozen = no beat for an hour.
+watch_quick() {
+  while sleep "${WATCH_SEC:-120}"; do
+    if alive quick; then
+      [ $(( $(date +%s) - $(stat -c %Y "$WORK/beat_quick" 2>/dev/null || date +%s) )) -lt "${QUICK_QUIET:-3600}" ] && continue
+      wait_for_net; [ $(( $(date +%s) - $(stat -c %Y "$WORK/beat_quick" 2>/dev/null || date +%s) )) -lt "${QUICK_QUIET:-3600}" ] && continue
+      [ -s "$WORK/quick.pid" ] && { kill -TERM -- "-$(cat "$WORK/quick.pid")" 2>/dev/null; sleep 3; kill -KILL -- "-$(cat "$WORK/quick.pid")" 2>/dev/null; sleep 1; }
+    fi
+    say "Lane quick had stopped; starting it again"; touch "$WORK/beat_quick"
+    setsid nohup bash "$0" _loop quick </dev/null >> "$DAEMON_LOG" 2>&1 &
+  done
+}
+
+# Plain words for the owner (28 Dec 2026: "improve studio to know info clean"). The technical log is behind "studio log".
+ist() { TZ=IST-5:30 date "$@"; }
+nice() {  # a job's file name in plain words
+  local n=${1%.json} a s
+  n=$(sed -E 's/^[0-9]{8}_[0-9]{4,6}_//' <<<"$n")
+  for a in notify_claude gemini_alert fetch_captions fetch_media fetch_transcript fetch_clip upload_vo gh_workflow restart_heavy update_worker ping; do
+    [[ $n == *"$a" ]] || continue
+    s=${n%"$a"}; s=${s%_}; s=${s//[-_]/ }
+    case $a in
+      notify_claude) echo "Message to Claude: $s";; gemini_alert) echo "Reminder: Gemini ${s#g} is waiting";; fetch_captions) echo "Captions: $s";;
+      fetch_media) echo "Video download: $s";; fetch_transcript) echo "Transcript: $s";; fetch_clip) echo "Clip: $s";; upload_vo) echo "Voice upload: $s";;
+      gh_workflow) echo "Start on GitHub: $s";; restart_heavy) echo "Restart of the downloads";; update_worker) echo "Studio update";; ping) echo "Test";;
+    esac; return
+  done
+  echo "${n//[-_]/ }"
+}
+caps_line() {  # how far the caption list is: total and left are kept in caps.txt (they outlive a slice), this slice's own count comes from its log
+  local total left when got=0
+  [ -s "$WORK/caps.txt" ] && read -r total left when < "$WORK/caps.txt" || return 0
+  if [ "$(cat "$WORK/busy_heavy" 2>/dev/null)" = fetch_captions ] && alive heavy; then
+    local l; l=$(grep -h '^List: [1-9]' "$(cat "$WORK/busy_log")" 2>/dev/null | tail -1)
+    if [ -n "$l" ]; then total=$(cut -d' ' -f2 <<<"$l"); left=$(cut -d' ' -f4 <<<"$l"); got=$(grep -c '^== [0-9]' "$(cat "$WORK/busy_log")"); [ "$got" -gt 0 ] && got=$((got - 1)); fi
+  fi
+  left=$((left - got)); [ "$left" -ge 0 ] || left=0
+  echo "$((total - left)) of $total videos done, $left to go"
+}
+report() {
+  local l j n run wait again ok=1 caps drive=0; caps=$(caps_line)
+  run=$(timeout 60 rclone lsf "${QUEUE}running" --files-only </dev/null 2>/dev/null) || drive=1
+  wait=$(timeout 60 rclone lsf "${QUEUE}pending" --files-only </dev/null 2>/dev/null) || drive=1
+  echo "STUDIO   $(ist '+%d %b, %I:%M %p')"; echo
+  alive quick || ok=0; alive heavy || ok=0
+  if [ $ok = 0 ]; then echo "NOT RUNNING. Type: studio restart"
+  elif [ -f "$WORK/drive_down" ]; then echo "GOOGLE DRIVE SIGN-IN LOST. Tell Claude."
+  elif [ $drive = 1 ]; then echo "Running, but Google Drive did not answer just now. It tries again by itself."
+  else echo "All good. Everything is running."; fi
+  echo "  Messages    $(alive quick && echo ON || echo STOPPED)"
+  echo "  Downloads   $(alive heavy && echo ON || echo STOPPED)"
+  echo; echo "NOW"
+  n=0; while IFS= read -r j; do [ -n "$j" ] || continue; n=1; echo "  $(nice "$j")"; [[ $j == *fetch_captions.json && -n $caps ]] && echo "    $caps"; done <<<"$run"
+  [ $n = 1 ] || { [ $drive = 1 ] && echo "  Not known, no answer from Drive" || echo "  Nothing"; }
+  echo; echo "WAITING"
+  n=0; while IFS= read -r j; do
+    [ -n "$j" ] || continue; n=$((n + 1)); [ $n -le 8 ] || continue; again=""
+    waiting "$j" && again=" (again at $(ist -d "@$(sed -n 2p "$WORK/later/$j")" '+%I:%M %p'))"
+    echo "  $(nice "$j")$again"; [[ $j == *fetch_captions.json && -n $caps ]] && echo "    $caps"
+  done <<<"$wait"
+  [ $n -gt 8 ] && echo "  and $((n - 8)) more"
+  [ $n -gt 0 ] || { [ $drive = 1 ] && echo "  Not known, no answer from Drive" || echo "  Nothing"; }
+  echo; echo "LAST FINISHED"
+  tail -n 400 "$DAEMON_LOG" 2>/dev/null | sed -nE 's/^\[([0-9-]+ [0-9:]+)\] \[[a-z]+\] Finished ([^ ]+) -> (done|failed)$/\1|\2|\3/p' | tail -n 5 | while IFS='|' read -r l j n; do
+    echo "  $(date -d "$l" '+%I:%M %p' 2>/dev/null)  $(nice "$j")$([ "$n" = failed ] && echo '  FAILED')"; done
+  if [ -s "$WORK/failures.txt" ]; then
+    j=$(grep "^$(ist '+%d %b')" "$WORK/failures.txt" | tail -n 3); [ -z "$j" ] || { echo; echo "FAILED TODAY (Claude can see these)"; sed -E 's/^[0-9]+ [A-Za-z]+ ([0-9:]+ [AP]M) IST  ([^ ]+\.json): .*/\1 \2/' <<<"$j" | while read -r l n j; do echo "  $l $n  $(nice "$j")"; done; }
+  fi
+}
+
 # The phone's own status, for the sessions that cannot see it. Sign-in links, tokens and mail addresses never leave the phone.
 clean() { sed -E 's#https?://127\.0\.0\.1[^ ]*#(sign-in link)#g; s#([?&](state|code|key|token|sig)=)[^ &"]+#\1***#g; s#(ya29\.|gh[pousr]_|github_pat_|GOCSPX-|AIza|1//)[A-Za-z0-9_.-]+#***#g; s#[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+\.[A-Za-z.]+#(mail)#g'; }
 post_status() {
@@ -438,10 +514,11 @@ post_status() {
   STATUS_LAST=$now; f="$WORK/status.txt"
   {
     echo "Phone status, $(TZ=IST-5:30 date '+%d %b %Y %I:%M:%S %p') IST. Written every 2 minutes; if this time is old, the phone is offline or the worker stopped."
+    report; echo; echo "--- Technical ---"
     for l in quick heavy; do alive $l && echo "Lane $l: RUNNING" || echo "Lane $l: STOPPED"; done
     if [ -f "$WORK/busy_heavy" ]; then j=$(cat "$WORK/busy_log" 2>/dev/null); echo "Download lane: in a job, last line $(( (now - $(stat -c %Y "$j" 2>/dev/null || echo "$now")) / 60 )) min ago: $(grep -h '^List: ' "$j" 2>/dev/null | tail -1), $(grep -hc '^== [0-9]' "$j" 2>/dev/null) asked in this round"; fi
     if command -v termux-battery-status >/dev/null; then echo "Battery: $(timeout 5 termux-battery-status 2>/dev/null | jq -r '"\(.percentage)% \(.status)"' 2>/dev/null)"; fi
-    echo "Worker v3.2. Google sign-in: one for all projects (creator), $([ -f "$WORK/drive_down" ] && echo LOST || echo working). Never ask the owner for another remote (moe, bob)."
+    echo "Worker v3.3. Google sign-in: one for all projects (creator), $([ -f "$WORK/drive_down" ] && echo LOST || echo working). Never ask the owner for another remote (moe, bob)."
     echo "Free space: $(df -h "$HOME" | awk 'END {print $4}')"
     echo "Now: $(timeout 60 rclone lsf "${QUEUE}running" --files-only </dev/null 2>/dev/null | tr '\n' ' ')"
     echo "Waiting: $(timeout 60 rclone lsf "${QUEUE}pending" --files-only </dev/null 2>/dev/null | tr '\n' ' ')"
@@ -470,23 +547,25 @@ case "${1:-start}" in
     LANE="${2:?lane}"
     exec 9>"$WORK/$LANE.lock"; flock -n 9 || { say "already running; this copy stops"; exit 0; }
     echo "$$" > "$WORK/$LANE.pid"
-    [ "$LANE" = heavy ] && { rm -f "$WORK/busy_heavy"; touch "$WORK/beat_heavy"; }
+    touch "$WORK/beat_$LANE"
+    [ "$LANE" = heavy ] && { rm -f "$WORK/busy_heavy"; watch_quick </dev/null 9>&- & }
     if [ "$LANE" = quick ] && [ "$(stat -c %s "$DAEMON_LOG" 2>/dev/null || echo 0)" -gt 2000000 ]; then t=$(tail -n 2000 "$DAEMON_LOG"); echo "$t" > "$DAEMON_LOG"; fi
     say "Worker v3 online (PID $$)"
     until check_drive; do sleep "$DOWN_SEC"; done
     recover
     [ "$LANE" = quick ] && every=$QUICK_SEC || every=$HEAVY_SEC
     while true; do
-      [ "$LANE" = heavy ] && touch "$WORK/beat_heavy"
+      touch "$WORK/beat_$LANE"
       # a job stranded in running/ while Drive was away goes back to the queue (heavy lane only: the quick lane may have workflows in work beside it)
       if check_drive; then [ "$LANE" = heavy ] && [ -n "$LOST" ] && { LOST=""; recover; }; [ "$LANE" = quick ] && sync_routes; round; [ "$LANE" = quick ] && { revive_heavy; wake_pool; post_status; }; sleep "$every"; else LOST=1; sleep "$DOWN_SEC"; fi
     done ;;
-  status)
+  status) report; echo; echo "More detail: studio log" ;;
+  log)
     for l in quick heavy; do alive $l && echo "Lane $l: RUNNING" || echo "Lane $l: STOPPED"; done
     [ -f "$WORK/drive_down" ] && echo "GOOGLE DRIVE SIGN-IN LOST: tell Claude" || echo "Google Drive: OK at the last check"
     echo "Now: $(rclone lsf "${QUEUE}running" --files-only </dev/null 2>/dev/null | tr '\n' ' ')"
     echo "Waiting: $(rclone lsf "${QUEUE}pending" --files-only </dev/null 2>/dev/null | wc -l)"
-    echo "--- Recent log ---"; tail -n 12 "$DAEMON_LOG" 2>/dev/null ;;
+    echo "--- Recent log ---"; tail -n "${2:-30}" "$DAEMON_LOG" 2>/dev/null ;;
   retry)
     n=0
     while IFS= read -r j; do rclone moveto "${QUEUE}failed/$j" "${QUEUE}pending/$j" "${RCLONE_FLAGS[@]}" </dev/null && { echo "Re-queued: $j"; n=$((n+1)); }; done \
@@ -500,5 +579,5 @@ case "${1:-start}" in
     done
     command -v termux-wake-unlock >/dev/null && termux-wake-unlock 2>/dev/null; true ;;
   restart) bash "$0" stop; sleep 2; bash "$0" start ;;
-  *) echo "Usage: studio [start|status|retry|stop|restart]" ;;
+  *) echo "Usage: studio [start|status|log|retry|stop|restart]" ;;
 esac
