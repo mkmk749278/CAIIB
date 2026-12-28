@@ -1,0 +1,1010 @@
+[
+  {
+    "t": 0.5,
+    "band": 3,
+    "line_id": "N001",
+    "word": "Six",
+    "what": "Overnight call money 6:45 PM"
+  },
+  {
+    "t": 4.98,
+    "band": 3,
+    "line_id": "N001",
+    "word": "overnight",
+    "what": "Call rate 6.15%"
+  },
+  {
+    "t": 7.24,
+    "band": 3,
+    "line_id": "N001",
+    "word": "six",
+    "what": "Policy repo 6.00%"
+  },
+  {
+    "t": 14.58,
+    "band": 3,
+    "line_id": "N002",
+    "word": "Cash",
+    "what": "Tight cash heading"
+  },
+  {
+    "t": 16.98,
+    "band": 3,
+    "line_id": "N002",
+    "word": "Which",
+    "what": "Question: which RBI window caps borrowing?"
+  },
+  {
+    "t": 27.98,
+    "band": 3,
+    "line_id": "N003",
+    "word": "Hold",
+    "what": "Recall last class"
+  },
+  {
+    "t": 29.2,
+    "band": 3,
+    "line_id": "N003",
+    "word": "First,",
+    "what": "UCB deposits ₹1,500 cr"
+  },
+  {
+    "t": 38.86,
+    "band": 3,
+    "line_id": "N003",
+    "word": "What",
+    "what": "2% combined borrowing cap?"
+  },
+  {
+    "t": 46.2,
+    "band": 3,
+    "line_id": "N004",
+    "word": "One",
+    "what": "Answer: ₹30 crore"
+  },
+  {
+    "t": 46.301,
+    "band": 3,
+    "line_id": "N004",
+    "word": "And",
+    "what": "Recall: integrated treasury"
+  },
+  {
+    "t": 61.06,
+    "band": 3,
+    "line_id": "N005",
+    "word": "One",
+    "what": "Answer: one combined desk"
+  },
+  {
+    "t": 68.16,
+    "band": 3,
+    "line_id": "N005",
+    "word": "Tonight",
+    "what": "Three parts: liquidity, global links, benchmarks"
+  },
+  {
+    "t": 77.86,
+    "band": 3,
+    "line_id": "N006",
+    "word": "In",
+    "what": "Exam weight: 27 of 100 questions"
+  },
+  {
+    "t": 88.74,
+    "band": 3,
+    "line_id": "N010",
+    "word": "Back",
+    "what": "Choice: SDF vs MSF ceiling"
+  },
+  {
+    "t": 100.73,
+    "band": 3,
+    "line_id": "N011",
+    "word": "The",
+    "what": "Answer: Marginal Standing Facility"
+  },
+  {
+    "t": 108.34,
+    "band": 3,
+    "line_id": "N012",
+    "word": "Picture",
+    "what": "LAF three-lane corridor"
+  },
+  {
+    "t": 113.96,
+    "band": 3,
+    "line_id": "N013",
+    "word": "The",
+    "what": "WACR operating target"
+  },
+  {
+    "t": 125.44,
+    "band": 3,
+    "line_id": "N014",
+    "word": "In",
+    "what": "Policy repo 6.00% (4 Dec 2026)"
+  },
+  {
+    "t": 131.843,
+    "band": 3,
+    "line_id": "N015",
+    "word": "Two",
+    "what": "Symmetric 50 bps corridor"
+  },
+  {
+    "t": 138.92,
+    "band": 3,
+    "line_id": "N016",
+    "word": "The",
+    "what": "SDF floor 5.75%"
+  },
+  {
+    "t": 148.12,
+    "band": 3,
+    "line_id": "N017",
+    "word": "The",
+    "what": "MSF ceiling 6.25% = Bank Rate"
+  },
+  {
+    "t": 156.48,
+    "band": 3,
+    "line_id": "N018",
+    "word": "So",
+    "what": "Call rate capped at 6.25%"
+  },
+  {
+    "t": 166.12,
+    "band": 3,
+    "line_id": "N019",
+    "word": "Now",
+    "what": "Trap question: SDF collateral?"
+  },
+  {
+    "t": 178.58,
+    "band": 3,
+    "line_id": "N020",
+    "word": "No.",
+    "what": "SDF needs zero collateral"
+  },
+  {
+    "t": 185.2,
+    "band": 3,
+    "line_id": "N021",
+    "word": "SDF",
+    "what": "SDF Apr 2022, Sec 17 RBI Act"
+  },
+  {
+    "t": 196.94,
+    "band": 3,
+    "line_id": "N022",
+    "word": "Three",
+    "what": "SDF: ₹1 cr min, no cap, SLR only"
+  },
+  {
+    "t": 210.1,
+    "band": 3,
+    "line_id": "N023",
+    "word": "All",
+    "what": "All LAF participants including SPDs"
+  },
+  {
+    "t": 220.7,
+    "band": 3,
+    "line_id": "N024",
+    "word": "At",
+    "what": "MSF: dip up to 2% of NDTL into SLR"
+  },
+  {
+    "t": 232.28,
+    "band": 3,
+    "line_id": "N025",
+    "word": "That",
+    "what": "NDTL from 2nd preceding fortnight, no waiver"
+  },
+  {
+    "t": 246.72,
+    "band": 3,
+    "line_id": "N026",
+    "word": "Watch",
+    "what": "Covid 3% trap ended Dec 2021; 2% current"
+  },
+  {
+    "t": 254.48,
+    "band": 3,
+    "line_id": "N027",
+    "word": "MSF",
+    "what": "₹1 cr min; SPDs cannot borrow MSF"
+  },
+  {
+    "t": 262.28,
+    "band": 3,
+    "line_id": "N028",
+    "word": "Both",
+    "what": "Daily 7:00–11:59 PM with weekend reversals"
+  },
+  {
+    "t": 274.26,
+    "band": 3,
+    "line_id": "N029",
+    "word": "Let",
+    "what": "Sum: NDTL ₹15,000 cr max 2% dip"
+  },
+  {
+    "t": 288.38,
+    "band": 3,
+    "line_id": "N030",
+    "word": "Key",
+    "what": "Calculator: 15000 × 0.02 = ₹300 cr"
+  },
+  {
+    "t": 293.62,
+    "band": 3,
+    "line_id": "N031",
+    "word": "Now",
+    "what": "Borrow ₹200 cr overnight at 6.25%"
+  },
+  {
+    "t": 302.14,
+    "band": 3,
+    "line_id": "N032",
+    "word": "Convert",
+    "what": "Calculator: 20000 × 0.0625 ÷ 365 = ₹3.42 lakh"
+  },
+  {
+    "t": 314.46,
+    "band": 3,
+    "line_id": "N033",
+    "word": "Your",
+    "what": "Your turn: NDTL ₹22,500 cr max MSF dip"
+  },
+  {
+    "t": 334.62,
+    "band": 3,
+    "line_id": "N034",
+    "word": "Key",
+    "what": "Answer: ₹450 cr (₹675 cr is old 3% trap)"
+  },
+  {
+    "t": 346.1,
+    "band": 3,
+    "line_id": "N035",
+    "word": "Let",
+    "what": "Check 1: RBI operating target?"
+  },
+  {
+    "t": 356.325,
+    "band": 3,
+    "line_id": "N036",
+    "word": "The",
+    "what": "Answer: WACR"
+  },
+  {
+    "t": 360.78,
+    "band": 3,
+    "line_id": "N036",
+    "word": "Next,",
+    "what": "Check 2: SDF toward CRR or SLR?"
+  },
+  {
+    "t": 369.52,
+    "band": 3,
+    "line_id": "N037",
+    "word": "SLR",
+    "what": "Answer: SLR only"
+  },
+  {
+    "t": 372.2,
+    "band": 3,
+    "line_id": "N037",
+    "word": "Last",
+    "what": "Check 3: Can SPD borrow under MSF?"
+  },
+  {
+    "t": 380.56,
+    "band": 3,
+    "line_id": "N038",
+    "word": "No.",
+    "what": "Answer: No, SDF and repo only"
+  },
+  {
+    "t": 386.48,
+    "band": 3,
+    "line_id": "N039",
+    "word": "SDF",
+    "what": "Corridor summary: SDF 5.75% floor, MSF 6.25% ceiling"
+  },
+  {
+    "t": 399.16,
+    "band": 3,
+    "line_id": "N040",
+    "word": "Now",
+    "what": "Recall: zero collateral window?"
+  },
+  {
+    "t": 409.28,
+    "band": 3,
+    "line_id": "N041",
+    "word": "SDF,",
+    "what": "Answer: SDF at 5.75%"
+  },
+  {
+    "t": 417.9,
+    "band": 3,
+    "line_id": "N042",
+    "word": "Older",
+    "what": "Old 14-day main op"
+  },
+  {
+    "t": 429.38,
+    "band": 3,
+    "line_id": "N043",
+    "word": "discontinued",
+    "what": "Discontinued 30 Sep 2025"
+  },
+  {
+    "t": 438.4,
+    "band": 3,
+    "line_id": "N044",
+    "word": "Transient",
+    "what": "7-day VRR/VRRR primary tool"
+  },
+  {
+    "t": 448.3,
+    "band": 3,
+    "line_id": "N045",
+    "word": "RBI",
+    "what": "At least 1 day advance notice"
+  },
+  {
+    "t": 455.12,
+    "band": 3,
+    "line_id": "N046",
+    "word": "Clear",
+    "what": "0.25% NDTL fixed repo ended Feb 2020"
+  },
+  {
+    "t": 464.38,
+    "band": 3,
+    "line_id": "N047",
+    "word": "VRR",
+    "what": "e-Kuber, ₹1 cr min, multiple-price"
+  },
+  {
+    "t": 473.84,
+    "band": 3,
+    "line_id": "N048",
+    "word": "Multiple-price",
+    "what": "Each winner pays own bid rate"
+  },
+  {
+    "t": 480.86,
+    "band": 3,
+    "line_id": "N049",
+    "word": "In",
+    "what": "VRR: reject <= repo, highest win first"
+  },
+  {
+    "t": 491.38,
+    "band": 3,
+    "line_id": "N050",
+    "word": "In",
+    "what": "VRRR: reject >= repo, lowest win first"
+  },
+  {
+    "t": 505.64,
+    "band": 3,
+    "line_id": "N051",
+    "word": "Walk",
+    "what": "VRR auction: ₹50,000 cr notified, repo 6%"
+  },
+  {
+    "t": 513.6,
+    "band": 3,
+    "line_id": "N052",
+    "word": "Bank",
+    "what": "Bank A 6.08% (₹20k), Bank B 6.06% (₹18k)"
+  },
+  {
+    "t": 522.4,
+    "band": 3,
+    "line_id": "N053",
+    "word": "Bank",
+    "what": "Bank C 6.04%, Bank D 6.00%"
+  },
+  {
+    "t": 537.62,
+    "band": 3,
+    "line_id": "N054",
+    "word": "Bank",
+    "what": "Bank D rejected; ₹12,000 cr left"
+  },
+  {
+    "t": 548.84,
+    "band": 3,
+    "line_id": "N055",
+    "word": "Bank",
+    "what": "Bank C gets ₹12,000 cr (50% pro-rata)"
+  },
+  {
+    "t": 557.62,
+    "band": 3,
+    "line_id": "N056",
+    "word": "Watch",
+    "what": "Multiple-price: each pays own bid"
+  },
+  {
+    "t": 568.44,
+    "band": 3,
+    "line_id": "N056a",
+    "word": "In",
+    "what": "Two statement traps: uniform-price & sort flip"
+  },
+  {
+    "t": 580.62,
+    "band": 3,
+    "line_id": "N057",
+    "word": "For",
+    "what": "Three durable tools: OMOs, LT VRR/VRRR, FX swaps"
+  },
+  {
+    "t": 591.88,
+    "band": 3,
+    "line_id": "N058",
+    "word": "On",
+    "what": "TCCFM set up 4 Nov 2026, quarterly"
+  },
+  {
+    "t": 603.3,
+    "band": 3,
+    "line_id": "N059",
+    "word": "Quick",
+    "what": "Check: VRRR highest or lowest bids?"
+  },
+  {
+    "t": 615.18,
+    "band": 3,
+    "line_id": "N060",
+    "word": "The",
+    "what": "Answer: lowest bids"
+  },
+  {
+    "t": 620.2,
+    "band": 3,
+    "line_id": "N060",
+    "word": "Now",
+    "what": "Check: 3 durable liquidity tools?"
+  },
+  {
+    "t": 628.12,
+    "band": 3,
+    "line_id": "N061",
+    "word": "Open",
+    "what": "Answer: OMOs, LT VRR/VRRR, FX swaps"
+  },
+  {
+    "t": 635.58,
+    "band": 3,
+    "line_id": "N062",
+    "word": "So",
+    "what": "Auction summary: 7-day lead, multiple-price"
+  },
+  {
+    "t": 645.18,
+    "band": 3,
+    "line_id": "N062a",
+    "word": "Now",
+    "what": "Linked case: Mumbai bank short of cash"
+  },
+  {
+    "t": 664.8,
+    "band": 3,
+    "line_id": "N062b",
+    "word": "That",
+    "what": "VRR bid ₹500 cr @ 6.05%"
+  },
+  {
+    "t": 684.44,
+    "band": 3,
+    "line_id": "N062c",
+    "word": "Step",
+    "what": "Step 1: morning VRR allotment & rate?"
+  },
+  {
+    "t": 698.685,
+    "band": 3,
+    "line_id": "N062d",
+    "word": "Five",
+    "what": "Answer: ₹200 cr @ 6.05%"
+  },
+  {
+    "t": 705.864,
+    "band": 3,
+    "line_id": "N062e",
+    "word": "Step",
+    "what": "Step 2: max MSF dip & uncovered gap?"
+  },
+  {
+    "t": 731.644,
+    "band": 3,
+    "line_id": "N062f",
+    "word": "Thirty-six",
+    "what": "Answer: ₹720 cr MSF, ₹180 cr uncovered"
+  },
+  {
+    "t": 749.484,
+    "band": 3,
+    "line_id": "N062g",
+    "word": "Step",
+    "what": "Step 3: 1-night MSF interest in ₹ lakh?"
+  },
+  {
+    "t": 775.364,
+    "band": 3,
+    "line_id": "N062h",
+    "word": "Seven",
+    "what": "Calculator: 72000 × 0.0625 ÷ 365 = ₹12.33 lakh"
+  },
+  {
+    "t": 796.364,
+    "band": 3,
+    "line_id": "N063",
+    "word": "Now",
+    "what": "Recall: advance notice for VRR?"
+  },
+  {
+    "t": 810.804,
+    "band": 3,
+    "line_id": "N064",
+    "word": "At",
+    "what": "Answer: at least 1 day"
+  },
+  {
+    "t": 818.484,
+    "band": 3,
+    "line_id": "N064a",
+    "word": "Domestic",
+    "what": "Domestic vs global markets"
+  },
+  {
+    "t": 826.964,
+    "band": 3,
+    "line_id": "N065",
+    "word": "Bridge",
+    "what": "Bridge 1: Interest parity and FX swaps"
+  },
+  {
+    "t": 836.344,
+    "band": 3,
+    "line_id": "N066",
+    "word": "Bridge",
+    "what": "Bridge 2: FPI debt 3 clean lanes"
+  },
+  {
+    "t": 846.584,
+    "band": 3,
+    "line_id": "N067",
+    "word": "The",
+    "what": "General Route: 6% Central / 2% State G-Secs"
+  },
+  {
+    "t": 855.284,
+    "band": 3,
+    "line_id": "N068",
+    "word": "Under",
+    "what": "FAR: zero ceiling on specified G-Secs"
+  },
+  {
+    "t": 865.624,
+    "band": 3,
+    "line_id": "N068a",
+    "word": "Corporate",
+    "what": "Single Access Route for corporate bonds"
+  },
+  {
+    "t": 874.124,
+    "band": 3,
+    "line_id": "N069",
+    "word": "Old",
+    "what": "Old 15% corp cap & VRR open"
+  },
+  {
+    "t": 881.124,
+    "band": 3,
+    "line_id": "N070",
+    "word": "Both",
+    "what": "Both gone from 4 Dec 2026"
+  },
+  {
+    "t": 891.224,
+    "band": 3,
+    "line_id": "N072",
+    "word": "Bridge",
+    "what": "Overseas borrowing cap: 100% Tier I or $10M"
+  },
+  {
+    "t": 904.764,
+    "band": 3,
+    "line_id": "N073",
+    "word": "Borrowing",
+    "what": "Above 50%: Board policy, 12% CRAR, >=3 yr"
+  },
+  {
+    "t": 920.484,
+    "band": 3,
+    "line_id": "N074",
+    "word": "Quick",
+    "what": "Sum: ₹420 cr Tier I at ₹84/$"
+  },
+  {
+    "t": 942.344,
+    "band": 3,
+    "line_id": "N075",
+    "word": "Fifty",
+    "what": "Answer: $50 million ceiling"
+  },
+  {
+    "t": 949.324,
+    "band": 3,
+    "line_id": "N076",
+    "word": "On",
+    "what": "ADR/GDR: who bears currency risk?"
+  },
+  {
+    "t": 965.564,
+    "band": 3,
+    "line_id": "N077",
+    "word": "The",
+    "what": "Answer: the overseas holder"
+  },
+  {
+    "t": 975.364,
+    "band": 3,
+    "line_id": "N077a",
+    "word": "The",
+    "what": "Share +6% to ₹901, dollar to ₹91"
+  },
+  {
+    "t": 982.724,
+    "band": 3,
+    "line_id": "N078",
+    "word": "Key",
+    "what": "Calculator: 901 ÷ 91 × 100 = $990.11 loss"
+  },
+  {
+    "t": 993.784,
+    "band": 3,
+    "line_id": "N079",
+    "word": "One",
+    "what": "Treasury books: HTM, AFS, FVTPL (HFT)"
+  },
+  {
+    "t": 1006.564,
+    "band": 3,
+    "line_id": "N080",
+    "word": "Recognised",
+    "what": "Exchanges: price discovery, liquidity, 15-min reporting"
+  },
+  {
+    "t": 1017.024,
+    "band": 3,
+    "line_id": "N081",
+    "word": "Let",
+    "what": "Check: FPI route with zero ceiling?"
+  },
+  {
+    "t": 1029.324,
+    "band": 3,
+    "line_id": "N082",
+    "word": "The",
+    "what": "Answer: FAR"
+  },
+  {
+    "t": 1032.324,
+    "band": 3,
+    "line_id": "N082",
+    "word": "Next:",
+    "what": "Check: export credit inside Tier I cap?"
+  },
+  {
+    "t": 1042.224,
+    "band": 3,
+    "line_id": "N083",
+    "word": "No.",
+    "what": "Answer: No, sits outside"
+  },
+  {
+    "t": 1045.564,
+    "band": 3,
+    "line_id": "N084",
+    "word": "F-A-R",
+    "what": "Summary: FAR, Single Access, ADR FX risk"
+  },
+  {
+    "t": 1056.484,
+    "band": 3,
+    "line_id": "N085",
+    "word": "Final",
+    "what": "Recall: FPI corporate bonds route?"
+  },
+  {
+    "t": 1067.224,
+    "band": 3,
+    "line_id": "N086",
+    "word": "The",
+    "what": "Answer: Single Access Route"
+  },
+  {
+    "t": 1068.864,
+    "band": 3,
+    "line_id": "N086",
+    "word": "Older",
+    "what": "LIBOR outdated in textbooks"
+  },
+  {
+    "t": 1075.884,
+    "band": 3,
+    "line_id": "N087",
+    "word": "LIBOR",
+    "what": "LIBOR & MIFOR ceased Jun 2023 / Sep 2024"
+  },
+  {
+    "t": 1090.759,
+    "band": 3,
+    "line_id": "N088",
+    "word": "Five",
+    "what": "SOFR: Secured Overnight Financing Rate"
+  },
+  {
+    "t": 1107.684,
+    "band": 3,
+    "line_id": "N088a",
+    "word": "June",
+    "what": "Tested Jun 2026: SOFR full form & publisher"
+  },
+  {
+    "t": 1115.704,
+    "band": 3,
+    "line_id": "N089",
+    "word": "Three",
+    "what": "Unsecured: SONIA, €STR, TONA"
+  },
+  {
+    "t": 1123.824,
+    "band": 3,
+    "line_id": "N089a",
+    "word": "The",
+    "what": "SARON (CHF) secured by repo"
+  },
+  {
+    "t": 1129.904,
+    "band": 3,
+    "line_id": "N090",
+    "word": "In",
+    "what": "FBIL Modified MIFOR = Adjusted SOFR + Forward Premia"
+  },
+  {
+    "t": 1142.664,
+    "band": 3,
+    "line_id": "N091",
+    "word": "FBIL,",
+    "what": "FBIL under FBA Directions 2023, ₹5 cr min net worth"
+  },
+  {
+    "t": 1158.044,
+    "band": 3,
+    "line_id": "N092",
+    "word": "FBIL",
+    "what": "First 3: MIBOR, USD/INR Ref, T-Bill"
+  },
+  {
+    "t": 1167.484,
+    "band": 3,
+    "line_id": "N092b",
+    "word": "The",
+    "what": "Next 3: G-Sec, SDL, Modified MIFOR"
+  },
+  {
+    "t": 1174.444,
+    "band": 3,
+    "line_id": "N092a",
+    "word": "Old",
+    "what": "FIMMDA vs FBIL distinction"
+  },
+  {
+    "t": 1184.104,
+    "band": 3,
+    "line_id": "N093",
+    "word": "On",
+    "what": "SORR launched 7 Jul 2025"
+  },
+  {
+    "t": 1196.324,
+    "band": 3,
+    "line_id": "N094",
+    "word": "From",
+    "what": "MIBOR shifted to 12:45 PM"
+  },
+  {
+    "t": 1205.204,
+    "band": 3,
+    "line_id": "N095",
+    "word": "One",
+    "what": "Myth check: MIBOR interbank-only?"
+  },
+  {
+    "t": 1216.364,
+    "band": 3,
+    "line_id": "N096",
+    "word": "False.",
+    "what": "False: non-banks use MIBOR-OIS"
+  },
+  {
+    "t": 1234.704,
+    "band": 3,
+    "line_id": "N097",
+    "word": "Quick",
+    "what": "Check: USD replacement for LIBOR?"
+  },
+  {
+    "t": 1245.679,
+    "band": 3,
+    "line_id": "N098",
+    "word": "SOFR,",
+    "what": "Answer: SOFR, secured"
+  },
+  {
+    "t": 1249.004,
+    "band": 3,
+    "line_id": "N098",
+    "word": "And",
+    "what": "Check: FBIL July 2025 benchmark?"
+  },
+  {
+    "t": 1258.364,
+    "band": 3,
+    "line_id": "N099",
+    "word": "SORR,",
+    "what": "Answer: SORR"
+  },
+  {
+    "t": 1262.024,
+    "band": 3,
+    "line_id": "N100",
+    "word": "LIBOR",
+    "what": "Benchmarks summary: SOFR, Modified MIFOR, 6 + SORR"
+  },
+  {
+    "t": 1276.504,
+    "band": 3,
+    "line_id": "N101",
+    "word": "Quick",
+    "what": "Drill 1: SDF rate at 6% repo?"
+  },
+  {
+    "t": 1288.164,
+    "band": 3,
+    "line_id": "N102",
+    "word": "Five",
+    "what": "Answer: 5.75%"
+  },
+  {
+    "t": 1289.904,
+    "band": 3,
+    "line_id": "N102",
+    "word": "Second:",
+    "what": "Drill 2: VRR highest or lowest bids?"
+  },
+  {
+    "t": 1300.564,
+    "band": 3,
+    "line_id": "N103",
+    "word": "Highest",
+    "what": "Answer: highest bids"
+  },
+  {
+    "t": 1303.764,
+    "band": 3,
+    "line_id": "N103",
+    "word": "Third:",
+    "what": "Drill 3: ADR FX risk?"
+  },
+  {
+    "t": 1311.304,
+    "band": 3,
+    "line_id": "N104",
+    "word": "The",
+    "what": "Answer: overseas ADR holder"
+  },
+  {
+    "t": 1316.684,
+    "band": 3,
+    "line_id": "N104a",
+    "word": "Now",
+    "what": "Exam round intro"
+  },
+  {
+    "t": 1320.224,
+    "band": 3,
+    "line_id": "N104b",
+    "word": "Question",
+    "what": "Exam Q1: SOFR full form & publisher?"
+  },
+  {
+    "t": 1330.524,
+    "band": 3,
+    "line_id": "N104c",
+    "word": "Secured",
+    "what": "Answer: Secured Overnight Financing Rate, NY Fed"
+  },
+  {
+    "t": 1335.524,
+    "band": 3,
+    "line_id": "N104d",
+    "word": "Question",
+    "what": "Exam Q2: which rate is not unsecured?"
+  },
+  {
+    "t": 1349.539,
+    "band": 3,
+    "line_id": "N104e",
+    "word": "SARON.",
+    "what": "Answer: SARON"
+  },
+  {
+    "t": 1356.064,
+    "band": 3,
+    "line_id": "N104f",
+    "word": "Question",
+    "what": "Exam Q3: 3 statements on MIBOR, SORR, LIBOR"
+  },
+  {
+    "t": 1384.004,
+    "band": 3,
+    "line_id": "N104g",
+    "word": "One",
+    "what": "Answer: 1 and 2"
+  },
+  {
+    "t": 1389.104,
+    "band": 3,
+    "line_id": "N104h",
+    "word": "Question",
+    "what": "Exam Q4: pick the false statement"
+  },
+  {
+    "t": 1422.744,
+    "band": 3,
+    "line_id": "N104i",
+    "word": "Option",
+    "what": "Answer: Option C (FBIL, not FIMMDA)"
+  },
+  {
+    "t": 1430.264,
+    "band": 3,
+    "line_id": "N105",
+    "word": "Back",
+    "what": "Full class mind map builds"
+  },
+  {
+    "t": 1455.949,
+    "band": 3,
+    "line_id": "N106",
+    "word": "That",
+    "what": "Full mind map complete"
+  },
+  {
+    "t": 1462.304,
+    "band": 3,
+    "line_id": "N107",
+    "word": "One",
+    "what": "Practice sum: ₹100 cr 1-day SDF vs MSF"
+  },
+  {
+    "t": 1477.884,
+    "band": 3,
+    "line_id": "N108",
+    "word": "Work",
+    "what": "OfficerOS end card"
+  }
+]

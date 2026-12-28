@@ -1,0 +1,8 @@
+{
+  "id": "C02b",
+  "look": "room",
+  "audio": "BFM/C02b/stage/master.wav",
+  "duration": 1486.67,
+  "entry": "c02b_full.html",
+  "script": "course/bfm/C/C02b/script_class.md"
+}
