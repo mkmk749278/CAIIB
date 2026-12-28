@@ -28,16 +28,16 @@ To the fixed cost. || FIXED COST
 ## The same point in rupees
 The bank does not want to hear about jars. It wants rupees. Three hundred jars at fifty rupees, how much is that? || 300 × 50 = ? || 8
 Fifteen thousand rupees. || Rs 15,000
-Now the second formula, for break-even sales in rupees: fixed cost divided by the P/V ratio, that is, the Profit-Volume ratio, so you do not need the jars at all. || BREAK-EVEN in RUPEES = FIXED COST ÷ P/V RATIO
+Now the second formula, for break-even sales in rupees: fixed cost divided by the P/V ratio, that is, the Profit-Volume ratio, which is simply contribution divided by selling price, so you do not need the jars at all. || BREAK-EVEN in RUPEES = FIXED COST ÷ P/V RATIO
 Her P/V ratio, twenty rupees of contribution out of fifty rupees, is forty per cent. Six thousand, divided by point four. How much? || 6,000 ÷ 0.4 = ? || 10
 Fifteen thousand. The same. || Rs 15,000 ✓
-On your small calculator you can divide by forty, and then multiply by one hundred. || KEYS: 6000 ÷ 40 × 100 = 15000
+On your small calculator, you can divide the fixed cost by forty, and then multiply by one hundred. || KEYS: 6000 ÷ 40 × 100 = 15000
 So first check what the question asks for: units, or rupees. In the exam, both numbers often appear among the options. || UNITS or RUPEES? both stand in the OPTIONS
 Fixed cost eighty thousand, P/V ratio forty per cent. The break-even sales? || FIXED 80,000 · P/V 40%: SALES? || 11
 Two lakh rupees. || 80,000 ÷ 0.4 = Rs 2,00,000
 ## Practice until it sits
 Now six sums, one after the other, as they have come in past papers. Take the calculator. || 6 SUMS from the paper
-A pen sells at twenty rupees and costs ten. The fixed cost is one lakh. How many pens? || PRICE 20 · VARIABLE 10 · FIXED 1,00,000: UNITS? || 11
+A pen sells at twenty rupees and has a variable cost of ten. The fixed cost is one lakh. How many pens? || PRICE 20 · VARIABLE 10 · FIXED 1,00,000: UNITS? || 11
 Ten thousand. || 1,00,000 ÷ 10 = 10,000
 Price two hundred, variable cost one hundred and twenty, fixed cost one lakh sixty thousand. How many? || PRICE 200 · VARIABLE 120 · FIXED 1,60,000: UNITS? || 14
 Two thousand. || 1,60,000 ÷ 80 = 2,000
@@ -45,7 +45,7 @@ Now let us try one with the P/V ratio. Selling price one hundred, P/V ratio eigh
 Two thousand five hundred. Eighty per cent of one hundred is eighty, and that is the contribution. || CONTRIBUTION 100 × 80% = 80 → 2,00,000 ÷ 80 = 2,500
 Price sixty, variable cost forty, fixed cost two lakh. This time, how much are the sales in rupees? || PRICE 60 · VARIABLE 40 · FIXED 2,00,000: how many RUPEES? || 17
 Six lakh rupees. Ten thousand pieces, times sixty. || 2,00,000 ÷ 20 = 10,000 × 60 = Rs 6,00,000
-Find the units first here. The P/V ratio would be thirty-three point three three per cent, which gives an awkward decimal. || crooked RATIO: go via the UNITS
+It is cleaner to find the units first here, because the P/V ratio would be thirty-three point three three per cent, which gives an awkward decimal. || crooked RATIO: go via the UNITS
 Now one with four costs. Factory overheads, meaning general factory running costs, are ten thousand, and selling overheads are fifteen thousand, both fixed. For each piece, variable cost is fifteen rupees for making and five for selling, and the selling price is twenty-five. || FIXED 10,000 + 15,000 · VARIABLE 15 + 5 · PRICE 25
 First add the fixed costs together and the variable costs together. How many pieces is that? || UNITS? || 16
 Five thousand. Fixed cost is ten thousand plus fifteen thousand, which is twenty-five thousand; variable cost is fifteen plus five, which is twenty; so contribution is twenty-five minus twenty, or five rupees, and twenty-five thousand divided by five is five thousand. || 25,000 ÷ 5 = 5,000
@@ -80,13 +80,13 @@ It goes up too, because each jar now leaves less. || VARIABLE COST ↑ → BREAK
 And if she can raise the price? || PRICE ↑: ? || 6
 Then it goes down. That is good. || PRICE ↑ → BREAK-EVEN ↓
 And what does not move it at all? The number of jars she actually sells, and for a listed company, the price of its share on the stock exchange. || NO effect: ACTUAL SALES · SHARE PRICE
-That second one has been asked four times. A maker of school bags sees no change in his break-even point. What has changed? The market price of the share. || SCHOOL BAGS, no change: MARKET PRICE of the SHARE
+That second one has been asked four times: if a maker of school bags sees no change in his break-even point even though something moved, the answer is the market price of his share. || SCHOOL BAGS, no change: MARKET PRICE of the SHARE
 Here are three statements. A higher cost raises the point. It does not depend on how much you sell. A higher profit brings it down. Which one is wrong? || 1. COST ↑ → HIGHER · 2. not from SALES · 3. PROFIT ↑ → LOWER: WRONG? || 14
 The third. The profit at that point is always zero, and it moves nothing. || 3 is WRONG
 ## What we have silently assumed
 Now let us pause and ask what assumptions we made here. Ponnusamy has been listening and shakes his head: in real life, it is not so smooth. || real life is not so SMOOTH
 He is right. We have assumed that every cost is either fixed or variable. || costs: FIXED or VARIABLE
-We also assume that the selling price and variable cost per piece do not change, that the product mix, the share of different items sold, stays the same, and that everything made is also sold. || PRICE, UNIT COST constant · SAME MIX · MADE = SOLD
+We also assume three more things: that selling price and variable cost per piece stay constant, that the product mix, meaning the share of different items sold, stays the same, and that everything made is also sold. || PRICE, UNIT COST constant · SAME MIX · MADE = SOLD
 Still, it is very useful for setting prices, planning the year's budget, and deciding staff bonuses. || USES: PRICING · PROFIT PLANNING · INCENTIVES
 And for us in the bank, if a customer reaches break-even only when he sells nine tenths of all he can make, even one bad month is enough to stop him from paying the instalment. || CREDIT APPRAISAL: can he reach it and still PAY?
 One quick theory question before our bank case: does break-even belong to financial accounting, or to cost and management accounting? || BREAK-EVEN: which ACCOUNTING? || 6

@@ -35,6 +35,7 @@ At least fifteen for the rich ones, and at most fifty for the institutions. || N
 On the second road, those shares are reversed. At least seventy-five for the institutions, at most fifteen for the rich, and at most ten for the small. || SECOND ROAD: QIB at least 75% · NII at most 15% · RETAIL at most 10%
 Listen to the words at least and at most. Half of the wrong options only change these. || AT LEAST or AT MOST?
 And there must be at least a thousand people who get shares. || At least 1,000 allottees
+The price has a rule too, and you know it from the last class. The top of the price band may be at most twenty per cent above the bottom. A band from one hundred may go up to one hundred and twenty, not more. || PRICE BAND: highest price at most 120% of the lowest · 100 to 120
 If the price jumps wildly in the first weeks, there is a brake: the company may give out up to fifteen per cent more shares than planned to add supply and calm the price, called the green shoe option. || GREEN SHOE OPTION: up to 15% extra shares, to STEADY the price after listing
 It is named after a shoe factory that did it first. || Named after the Green Shoe Company
 An issue on the normal road is worth two hundred crore. How much must go to retail investors at least? || Normal road, 200 crore: retail at least? || 12
@@ -50,7 +51,7 @@ Syndicate members, such as registered brokers, collect the share applications fr
 And an underwriter promises, if nobody buys, I buy. If this promise is given early, before the issue opens, it is hard underwriting. || UNDERWRITER: takes what is left · HARD UNDERWRITING: promised before the issue opens
 Soft underwriting comes later, when the price is known, and it is a smaller risk. || SOFT: after the price is known
 And after the issue closes, who checks whether Nisar really builds a hall instead of buying a car? || Who checks the use of the money?
-If the new money is over a hundred crore, a monitoring agency must do it. It is a rating agency registered with SEBI. Earlier it was a bank. || FRESH ISSUE over Rs 100 CRORE → MONITORING AGENCY = CREDIT RATING AGENCY (old: banks, Rs 500 crore)
+If the new money is over a hundred crore, a monitoring agency must do it. It is a rating agency registered with SEBI, and it reports every quarter. Earlier it was a bank. || FRESH ISSUE over Rs 100 CRORE → MONITORING AGENCY = CREDIT RATING AGENCY (old: banks, Rs 500 crore) · QUARTERLY report
 Only the new money counts. If old owners sell their shares at the same time, this is an offer for sale, and it does not count. || OFFER FOR SALE: old owners sell, NOT counted
 And where do the shares lie in the end? In a depository. You never talk to it yourself, but to its agent, called a depository participant, for example our bank. || DEPOSITORY (NSDL, CDSL) = PRINCIPAL · DEPOSITORY PARTICIPANT = AGENT
 An issue has ninety crore of new shares, and thirty crore of old shares that owners sell. Is a monitoring agency needed? || 90 new + 30 offer for sale: monitoring agency? || 12
@@ -68,7 +69,7 @@ If she gets half of the shares, half is taken, and the rest is free again. || On
 ASBA is now mandatory for every public issue. All applications go through ASBA, with no cheque and no draft. || COMPULSORY for all public issues · no cheque, no draft
 And up to five lakh rupees a person must use UPI for it. Before twenty twenty-two UPI stopped at two lakh. || INDIVIDUALS up to Rs 5 LAKH: by UPI (old limit: Rs 2 lakh)
 Do not mix this with the investor category. She is a retail investor only up to two lakh, though by UPI she may apply up to five lakh. || RETAIL: 2 lakh · UPI: 5 lakh
-And if they free the money too late? Then they must pay her fifteen per cent interest a year. || LATE unblocking: interest 15% a year
+And if her money is set free later than the rules allow? Then she must be paid fifteen per cent interest a year for the delay. || LATE unblocking: interest 15% a year
 Where is Rukhmini's money until she gets the shares? || Until allotment: where is the money? || 6
 In her own account, blocked. || BLOCKED in her account
 She orders for three lakh. Must she use UPI? || Application of 3 lakh: UPI? || 6
@@ -82,8 +83,8 @@ Only listed companies may use it, and only qualified institutional buyers may bu
 Besides shares, companies can also raise long-term money through debentures, which are loans from investors, as you know. Some can be changed into shares later, they are convertible. The others are not. || DEBENTURE: CONVERTIBLE into shares · NON-CONVERTIBLE (NCD): never
 Anyone who holds a non-convertible one is a creditor and has no vote. || NCD holder: CREDITOR, no vote
 If a company sells convertible debentures to the public, it needs three things: a credit rating, a debenture trustee who protects the holders, and a repayment reserve wherever the law requires one. || PUBLIC ISSUE: RATING · DEBENTURE TRUSTEE · DEBENTURE REDEMPTION RESERVE (where required)
-Before we leave the market, one exchange term that helps settle trades, and shows up often in exams, is netting. Suppose you owe me fifty and I owe you eighty; we do not pay both ways, I just give you thirty, and that is bilateral netting. || BILATERAL NETTING: two parties pay only the DIFFERENCE
-On the stock exchange it is done with all at once, through the clearing house. That is multilateral. || Exchange: MULTILATERAL NETTING through the clearing corporation
+Once shares and debentures are listed, people trade them every day, and those trades must be paid for. The word for this is netting. Suppose you owe me fifty and I owe you eighty; we do not pay both ways, I just give you thirty, and that is bilateral netting. || BILATERAL NETTING: two parties pay only the DIFFERENCE
+On the stock exchange it is done with all at once, through the clearing house. That is multilateral. Bilateral netting is only for certain contracts that two institutions make directly with each other. || Exchange: MULTILATERAL NETTING through the clearing corporation · BILATERAL: only permitted contracts between two institutions
 Can Rukhmini buy in a QIP? || QIP: open to Rukhmini? || 6
 No, only the large institutions. || ONLY QIBs
 Who protects the holders of debentures? || Protects debenture holders? || 6
@@ -92,7 +93,7 @@ The debenture trustee. || DEBENTURE TRUSTEE
 Now let us test these rules with a quick branch case. At Bina Commercial Bank in Vidisha, Kavita puts two files on the table, and Pranav must find the mistakes. || Bina Commercial Bank, Vidisha
 A company has net tangible assets of two crore. Can it go the normal road? || Net tangible assets 2 crore: normal road? || 7
 No, it needs three. || NO: Rs 3 CRORE
-Its price band goes from two hundred to two hundred and fifty rupees. Is this allowed? || Band 200 to 250: allowed? || 12
+Now think of the price band. Theirs goes from two hundred to two hundred and fifty rupees. Is this allowed? || Band 200 to 250: allowed? || 12
 No. A hundred and twenty per cent of two hundred is two hundred and forty. || Highest cap: 240 → NO
 It wants a hundred and fifteen crore of new money. Who must watch how it is used? || Fresh issue 115 crore: who watches? || 7
 A rating agency. || CREDIT RATING AGENCY as monitoring agency

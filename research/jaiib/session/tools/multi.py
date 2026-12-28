@@ -3,7 +3,7 @@ import subprocess as S,sys,glob,re,os,csv,concurrent.futures as cf
 P=sys.argv[1]; low=P.lower()
 def one(c):
     p=f'course/jaiib/{low}/{c[0]}/{c}/script_class.md'
-    if not os.path.exists(p) or 'LOCKED' in open(p).read(): return
+    if not os.path.exists(p) or __import__('re').search(r'(?m)^- Status: .{0,12}LOCKED', open(p).read()): return
     rs=sorted({re.search(r'_(r\d+)[ab]__',f)[1] for f in glob.glob(f'.cache/lis/JAIIB_{P}_LISTEN_{c}_r*__*') if 'superseded' not in f},key=lambda r:int(r[1:]))
     if not rs: return
     best=None

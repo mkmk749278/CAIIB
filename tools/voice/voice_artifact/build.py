@@ -43,7 +43,7 @@ def lessons():
         f, s = p + '/voice_page_class.html', p + '/script_class.md'
         if not (os.path.exists(f) and os.path.exists(s)):
             continue
-        if PAPER and 'LOCKED' not in open(s).read(3000):
+        if PAPER and not re.search(r'(?mi)^[-*] +\**Status.*\bLOCKED', open(s).read(3000)):  # not 'BLOCKED ACCOUNT' in the text (28 Dec 2026)
             continue
         i = SPECIAL.get(os.path.relpath(p, COURSE), os.path.basename(p))
         head = next(l for l in open(s) if l.startswith('# '))

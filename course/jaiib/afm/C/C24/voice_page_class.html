@@ -1,0 +1,150 @@
+<title>C24 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C24 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/afm/C/C24/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Who is who + Why not simply buy? + The two that decide everything + Wet, dry, and with three people + What stands in the contract + The law + In whose books? + Lease or buy? (N001–N097)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N097", "text": "Stella has three new sewing machines in her shop, and none of them is hers. Each month she pays two thousand rupees, and in return she may sew on them. Sankari's aunt finds this strange. You pay, and in the end you have nothing? Stella laughs. I have the dresses, she says. This is leasing. Today we learn the two names that everybody mixes up, then the kinds of leases, above all the two that decide everything, and at the end we calculate. Lease or buy? The owner of the machine gives it to somebody else to use, for an agreed time, and gets rent for it. That is a lease. The owner is the lessor. The user is the lessee. How do you keep them apart? Lessee has a double e at the end, like employee. The employee works with the machine. The machine remains the property of the lessor. So Stella may not sell it or pledge it. In a hire purchase that is different. There the machine becomes yours with the last instalment. The rent need not be the same each month. It may start small and grow, or rest in the months without work. Stella pays two thousand a month and sews. What is she, the lessor or the lessee? The lessee. And who is the owner? The lessor. Stella has limited cash in hand. If she buys, she must bring a margin from her own pocket. In a lease she brings nothing at the start, which is hundred per cent financing. So her money stays free for cloth and thread, and her limit at the bank too. And sewing machines grow old quickly. In three years there is a better one. Then she gives this one back. There is also a tax advantage. Depreciation cuts taxable profit, so someone with no profit cannot use it. The profitable owner can, and passes part of that saving back as a lower rent. But do not believe that a lease is always cheap. Often it costs more than a loan. A lessee need not bring money of his own for the machine. What do we call this advantage? Hundred per cent financing. Now to the most important pair. Imagine two people with a van. The first one rents it for eight years, and it will hardly live longer than that. He pays its whole price in the rents, he repairs it, and he cannot simply give it back. On paper he is not the owner. But in reality, all the risks and rewards of ownership are his. This is a finance lease. The second one takes the van for six months, for the season. The rental firm repairs it, and afterwards it goes to the next customer. Here the risks stay with the owner. This is an operating lease. So accounting looks at the economic substance, not just the legal title document: who actually carries the risks and rewards of ownership? In a finance lease the lessor gets his full price back from this one customer. It is a full payout lease. In an operating lease he does not. He needs several customers, one after the other. How do you recognise a finance lease? The lease covers most of the life of the machine. Or the rents together are worth about its full price today. Or ownership passes to you at the end, or you may buy it at a very low price. Or the machine was specially built only for you. A laptop is rented for six months, and can be returned at any time. Finance or operating? Operating. Who carries the risk that the machine becomes outdated, in a finance lease? The lessee. And in one sentence, by what do we tell a finance lease from an operating lease? By who carries the risks and rewards of ownership. Besides finance and operating, let us look at the other kinds of leases you should know for the exam, starting with a pair from aeroplanes: dry lease and wet lease. Dry means, you get only the aircraft. The crew, the repairs and the insurance are your business. Wet means, the crew sits in it already. The owner also repairs it and insures it. So it costs more. An aircraft costs so much that even the owner cannot pay it alone. He puts in twenty to forty per cent, and a lender gives the rest. Then there are three people in the contract. The lessor, the lessee, and the lender. This is a leveraged lease. The lender has the aircraft and the rents as security. If they are not enough, he cannot ask the lessor for more. And what if a company already owns a building, and needs cash? It sells the building, and rents it back on the same day. Sale and leaseback. If both the lessor and the lessee are based in India, it is a domestic lease. If one of them is based abroad, it is a cross-border lease. Who bears the repairs in a wet lease? The lessor. How many parties are there in a leveraged lease? Three. A statement says, in a dry lease the lessor runs the machine and insures it. Right or wrong? Wrong. That is a wet lease. Now let us see what is written in Stella's lease agreement: who the two parties are, the exact machines with their numbers, how long the lease runs, and how much rent she pays. It also states who handles repairs, insurance, and tax, and whether she may pass the machines on. And what happens in the end. Return them, go on renting, or buy them. Many lease contracts have two parts: a primary period in which the asset's cost is recovered, and then a secondary period with a much smaller rent. If she leaves a finance lease early, she must normally pay the rest of the rents, at today's value. Such a contract binds both. It can be for a flat, a shop or a machine, and it is not only for companies. Now, which Indian law covers this agreement? Many look for an equipment leasing act, but India has none. For machines, the Contract Act of eighteen seventy-two applies, with its rules on bailment. Bailment means, I give you a thing, and you give it back. For land and houses, it is the Transfer of Property Act of eighteen eighty-two, section one hundred and five. If a house is leased for more than one year, the lease must be registered. And the GST? Renting out a machine counts as a service. The rate is the same as if you had sold the thing. The lessee business that rents the machine may normally take this tax back as input tax credit. Which act applies to the lease of a machine? The Indian Contract Act. Now we come to a question where two answers seem to fight. Take your time here. First the income tax. There the legal owner counts. So the lessor claims the depreciation, and the rents are his taxable income. The lessee claims the lease rent as a tax-deductible expense. But in the accounts the substance counts. For small and unlisted companies, the old Accounting Standard nineteen applies. With a finance lease, the lessee writes the machine into his own books as an asset, and what he owes as a liability. And he depreciates it. At which amount? At the fair value, or at the present value of the rents, whichever is lower. The lessor then has no machine in his books, only a claim to money. With an operating lease it is simple. The lessee only books the rent, and the machine stays in the books of the lessor. Large and listed companies follow Ind A-S one hundred and sixteen. For the lessee, it removes the split between finance and operating leases. He always books a right-of-use asset and a lease liability on the balance sheet, and charges depreciation and interest in the profit statement instead of rent. There are two exceptions. Leases of up to twelve months, and things of low value. Only the lessor still divides them into finance and operating. Under Ind A-S one hundred and sixteen, a lessee's profit statement shows two costs in place of the rent. Which ones? Depreciation, and interest. In a finance lease, whose balance sheet shows the machine as an asset? The lessee's balance sheet. And who claims the depreciation for income tax? The lessor. Which standard divides leases into finance and operating for both sides? Accounting Standard nineteen. Sankari's nephew needs a computer system for one lakh. He has already decided that he needs it. Now he only asks, how do I pay for it? So we compare what each way costs him, after tax, in today's money. Which rate do we use? A lease is as firm as a debt. So we take what debt costs after tax. A loan costs ten per cent, and the tax is thirty per cent. So seven per cent. First option, leasing. The rent is sixty thousand at the end of each year for two years. After saving thirty per cent in tax, that comes to forty-two thousand a year. To bring both years of rent into today's money at seven per cent, we multiply the forty-two thousand by a combined discount number called the present value annuity factor, which is one point eight zero eight, giving seventy-five thousand nine hundred and thirty-six. Second way, buy. One lakh goes out today. Over two years, depreciation is fifty thousand a year, which at thirty per cent tax saves fifteen thousand every year. Multiply fifteen thousand by the same one point eight zero eight factor, and you save twenty-seven thousand one hundred and twenty in today's money. Subtract that from the one lakh outlay, and buying costs seventy-two thousand eight hundred and eighty. Seventy-five thousand nine hundred and thirty-six for the lease, seventy-two thousand eight hundred and eighty for buying. What do you advise? Buy. It is about three thousand cheaper. If the asset still has resale value at the end, that also favours buying. In a lease, the lessee gives it back and gets nothing. The rent is thirty thousand a year, and the tax is twenty-five per cent. What does it cost after tax? Twenty-two thousand five hundred."}]}, {"file": "part_2.mp3", "section": "Vedasandur, Nanganjiyar Bank + Five questions, the way the paper asks them + From memory (N098–N123)", "turns": [{"speaker": "Teacher", "first": "N098", "last": "N123", "text": "Now let us test you in Vedasandur, among the spinning mills. At Nanganjiyar Bank, Yamini reads out leases, and Farook says what they are. A mill takes a spinning frame for nine years. It lives for ten. The mill repairs it, and cannot give it back. Finance or operating? A finance lease. The mill is small and follows Accounting Standard nineteen. Does it show the frame in its balance sheet? Yes, as an asset, with a liability against it. Another mill sells its warehouse to a company, and rents it at once. What is this called? Sale and leaseback. A flower exporter hires a freight plane for a week, with two pilots. Which lease? A wet lease. Farook brushes cotton off his shirt, and here are five questions, the way the paper asks them. First. Who receives the lease rent? The lessor. Second. Finance lease. Can it normally be cancelled? No. Third. In which lease does the lender give sixty to eighty per cent of the money? In the leveraged lease. Fourth. Under Ind A-S one hundred and sixteen, what does the lessee write down as an asset? The right-of-use asset. Fifth. Lease or buy. At which rate do you discount? At the cost of debt after tax. Listen to Stella's machines for a moment, and then answer. Three parties, crew on board, sold and rented back. Name the three leases. Leveraged lease, wet lease, sale and leaseback. And for whom did Ind A-S one hundred and sixteen remove the split between finance and operating leases? Only for the lessee. Sankari walks home with two boxes of thread for Stella under her arm. Her machine is on its way, and the loan is signed. Yet in the evening she opens the drawer, and there are three hundred rupees in it. Full of jars, full of orders, and no cash. How can that be?"}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

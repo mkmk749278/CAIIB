@@ -118,314 +118,318 @@ N026 · And there must be at least a thousand people who get shares.
 
 > 1 C: "At least 1,000 allottees"
 
-N027 · If the price jumps wildly in the first weeks, there is a brake: the company may give out up to fifteen per cent more shares than planned to add supply and calm the price, called the green shoe option.
+N027 · The price has a rule too, and you know it from the last class. The top of the price band may be at most twenty per cent above the bottom. A band from one hundred may go up to one hundred and twenty, not more.
+
+> 1 C: "PRICE BAND: highest price at most 120% of the lowest · 100 to 120"
+
+N028 · If the price jumps wildly in the first weeks, there is a brake: the company may give out up to fifteen per cent more shares than planned to add supply and calm the price, called the green shoe option.
 
 > 1 C: "GREEN SHOE OPTION: up to 15% extra shares, to STEADY the price after listing"
 
-N028 · It is named after a shoe factory that did it first.
+N029 · It is named after a shoe factory that did it first.
 
 > 1 C: "Named after the Green Shoe Company"
 
-N029 · An issue on the normal road is worth two hundred crore. How much must go to retail investors at least?
+N030 · An issue on the normal road is worth two hundred crore. How much must go to retail investors at least?
 
 > 1 C: "Normal road, 200 crore: retail at least?" · H: 12 s
 
-N030 · Thirty-five per cent, seventy crore.
+N031 · Thirty-five per cent, seventy crore.
 
 > 1 C: "35% = Rs 70 CRORE"
 
-N031 · On the second road, what do the institutions get, at least or at most seventy-five per cent?
+N032 · On the second road, what do the institutions get, at least or at most seventy-five per cent?
 
 > 1 C: "Second road: QIB 75%: at least or at most?" · H: 7 s
 
-N032 · At least.
+N033 · At least.
 
 > 1 C: "AT LEAST 75%"
 
-N033 · What is the green shoe good for?
+N034 · What is the green shoe good for?
 
 > 1 C: "Green shoe: what for?" · H: 7 s
 
-N034 · To keep the price steady after listing.
+N035 · To keep the price steady after listing.
 
 > 1 C: "PRICE STABILISATION"
 
 ## The people around the table
 
-N035 · Nisar cannot do this alone. First he needs a merchant banker, who leads everything. The merchant banker must be registered with SEBI.
+N036 · Nisar cannot do this alone. First he needs a merchant banker, who leads everything. The merchant banker must be registered with SEBI.
 
 > 1 C: "MERCHANT BANKER = LEAD MANAGER, registered with SEBI"
 
-N036 · Then somebody who writes down who ordered, and who gets what. That is the registrar to the issue, and it must be connected with both of India's electronic share depositories.
+N037 · Then somebody who writes down who ordered, and who gets what. That is the registrar to the issue, and it must be connected with both of India's electronic share depositories.
 
 > 1 C: "REGISTRAR TO THE ISSUE: connected with ALL depositories"
 
-N037 · Syndicate members, such as registered brokers, collect the share applications from investors.
+N038 · Syndicate members, such as registered brokers, collect the share applications from investors.
 
 > 1 C: "SYNDICATE MEMBERS: collect bids"
 
-N038 · And an underwriter promises, if nobody buys, I buy. If this promise is given early, before the issue opens, it is hard underwriting.
+N039 · And an underwriter promises, if nobody buys, I buy. If this promise is given early, before the issue opens, it is hard underwriting.
 
 > 1 C: "UNDERWRITER: takes what is left · HARD UNDERWRITING: promised before the issue opens"
 
-N039 · Soft underwriting comes later, when the price is known, and it is a smaller risk.
+N040 · Soft underwriting comes later, when the price is known, and it is a smaller risk.
 
 > 1 C: "SOFT: after the price is known"
 
-N040 · And after the issue closes, who checks whether Nisar really builds a hall instead of buying a car?
+N041 · And after the issue closes, who checks whether Nisar really builds a hall instead of buying a car?
 
 > 1 C: "Who checks the use of the money?"
 
-N041 · If the new money is over a hundred crore, a monitoring agency must do it. It is a rating agency registered with SEBI. Earlier it was a bank.
+N042 · If the new money is over a hundred crore, a monitoring agency must do it. It is a rating agency registered with SEBI, and it reports every quarter. Earlier it was a bank.
 
-> 1 C: "FRESH ISSUE over Rs 100 CRORE → MONITORING AGENCY = CREDIT RATING AGENCY (old: banks, Rs 500 crore)"
+> 1 C: "FRESH ISSUE over Rs 100 CRORE → MONITORING AGENCY = CREDIT RATING AGENCY (old: banks, Rs 500 crore) · QUARTERLY report"
 
-N042 · Only the new money counts. If old owners sell their shares at the same time, this is an offer for sale, and it does not count.
+N043 · Only the new money counts. If old owners sell their shares at the same time, this is an offer for sale, and it does not count.
 
 > 1 C: "OFFER FOR SALE: old owners sell, NOT counted"
 
-N043 · And where do the shares lie in the end? In a depository. You never talk to it yourself, but to its agent, called a depository participant, for example our bank.
+N044 · And where do the shares lie in the end? In a depository. You never talk to it yourself, but to its agent, called a depository participant, for example our bank.
 
 > 1 C: "DEPOSITORY (NSDL, CDSL) = PRINCIPAL · DEPOSITORY PARTICIPANT = AGENT"
 
-N044 · An issue has ninety crore of new shares, and thirty crore of old shares that owners sell. Is a monitoring agency needed?
+N045 · An issue has ninety crore of new shares, and thirty crore of old shares that owners sell. Is a monitoring agency needed?
 
 > 1 C: "90 new + 30 offer for sale: monitoring agency?" · H: 12 s
 
-N045 · No. Only the ninety count.
+N046 · No. Only the ninety count.
 
 > 1 C: "NO: 90 < 100"
 
-N046 · Who leads the whole issue?
+N047 · Who leads the whole issue?
 
 > 1 C: "Leads the issue?" · H: 6 s
 
-N047 · The merchant banker.
+N048 · The merchant banker.
 
 > 1 C: "MERCHANT BANKER"
 
-N048 · A depository participant, is it an agent or an owner?
+N049 · A depository participant, is it an agent or an owner?
 
 > 1 C: "Depository participant: agent or owner?" · H: 6 s
 
-N049 · An agent.
+N050 · An agent.
 
 > 1 C: "AGENT of the depository"
 
 ## Rukhmini's blocked money
 
-N050 · Now let us return to Rukhmini's blocked money: earlier, people sent a cheque and their money was gone for weeks. If they got nothing, they waited for it to come back.
+N051 · Now let us return to Rukhmini's blocked money: earlier, people sent a cheque and their money was gone for weeks. If they got nothing, they waited for it to come back.
 
 > 1 C: "Before: cheque sent, money gone"
 
-N051 · Now it is ASBA, Application Supported by Blocked Amount.
+N052 · Now it is ASBA, Application Supported by Blocked Amount.
 
 > 1 C: "ASBA = APPLICATION SUPPORTED BY BLOCKED AMOUNT"
 
-N052 · Her bank blocks the money, but it stays in her account and even earns interest.
+N053 · Her bank blocks the money, but it stays in her account and even earns interest.
 
 > 1 C: "Money stays in the account, BLOCKED, and earns interest"
 
-N053 · A bank that may do this is a self-certified syndicate bank.
+N054 · A bank that may do this is a self-certified syndicate bank.
 
 > 1 C: "SELF-CERTIFIED SYNDICATE BANK (SCSB)"
 
-N054 · If she gets half of the shares, half is taken, and the rest is free again.
+N055 · If she gets half of the shares, half is taken, and the rest is free again.
 
 > 1 C: "Only the part for shares received is DEBITED"
 
-N055 · ASBA is now mandatory for every public issue. All applications go through ASBA, with no cheque and no draft.
+N056 · ASBA is now mandatory for every public issue. All applications go through ASBA, with no cheque and no draft.
 
 > 1 C: "COMPULSORY for all public issues · no cheque, no draft"
 
-N056 · And up to five lakh rupees a person must use UPI for it. Before twenty twenty-two UPI stopped at two lakh.
+N057 · And up to five lakh rupees a person must use UPI for it. Before twenty twenty-two UPI stopped at two lakh.
 
 > 1 C: "INDIVIDUALS up to Rs 5 LAKH: by UPI (old limit: Rs 2 lakh)"
 
-N057 · Do not mix this with the investor category. She is a retail investor only up to two lakh, though by UPI she may apply up to five lakh.
+N058 · Do not mix this with the investor category. She is a retail investor only up to two lakh, though by UPI she may apply up to five lakh.
 
 > 1 C: "RETAIL: 2 lakh · UPI: 5 lakh"
 
-N058 · And if they free the money too late? Then they must pay her fifteen per cent interest a year.
+N059 · And if her money is set free later than the rules allow? Then she must be paid fifteen per cent interest a year for the delay.
 
 > 1 C: "LATE unblocking: interest 15% a year"
 
-N059 · Where is Rukhmini's money until she gets the shares?
+N060 · Where is Rukhmini's money until she gets the shares?
 
 > 1 C: "Until allotment: where is the money?" · H: 6 s
 
-N060 · In her own account, blocked.
+N061 · In her own account, blocked.
 
 > 1 C: "BLOCKED in her account"
 
-N061 · She orders for three lakh. Must she use UPI?
+N062 · She orders for three lakh. Must she use UPI?
 
 > 1 C: "Application of 3 lakh: UPI?" · H: 6 s
 
-N062 · Yes, it is under five lakh.
+N063 · Yes, it is under five lakh.
 
 > 1 C: "YES"
 
-N063 · And is she then a retail investor?
+N064 · And is she then a retail investor?
 
 > 1 C: "3 lakh: retail investor?" · H: 7 s
 
-N064 · No. Retail ends at two lakh.
+N065 · No. Retail ends at two lakh.
 
 > 1 C: "NO: NON-INSTITUTIONAL"
 
 ## Only for the large ones
 
-N065 · A listed company needs money fast. A public offer takes months. Before two thousand six many went abroad for it.
+N066 · A listed company needs money fast. A public offer takes months. Before two thousand six many went abroad for it.
 
 > 1 C: "Fast money for LISTED companies"
 
-N066 · So SEBI made a quick door at home, the qualified institutions placement, Q-I-P.
+N067 · So SEBI made a quick door at home, the qualified institutions placement, Q-I-P.
 
 > 1 C: "QUALIFIED INSTITUTIONS PLACEMENT (QIP), 2006"
 
-N067 · Only listed companies may use it, and only qualified institutional buyers may buy. That means funds, insurers, banks.
+N068 · Only listed companies may use it, and only qualified institutional buyers may buy. That means funds, insurers, banks.
 
 > 1 C: "LISTED company → only QUALIFIED INSTITUTIONAL BUYERS"
 
-N068 · Besides shares, companies can also raise long-term money through debentures, which are loans from investors, as you know. Some can be changed into shares later, they are convertible. The others are not.
+N069 · Besides shares, companies can also raise long-term money through debentures, which are loans from investors, as you know. Some can be changed into shares later, they are convertible. The others are not.
 
 > 1 C: "DEBENTURE: CONVERTIBLE into shares · NON-CONVERTIBLE (NCD): never"
 
-N069 · Anyone who holds a non-convertible one is a creditor and has no vote.
+N070 · Anyone who holds a non-convertible one is a creditor and has no vote.
 
 > 1 C: "NCD holder: CREDITOR, no vote"
 
-N070 · If a company sells convertible debentures to the public, it needs three things: a credit rating, a debenture trustee who protects the holders, and a repayment reserve wherever the law requires one.
+N071 · If a company sells convertible debentures to the public, it needs three things: a credit rating, a debenture trustee who protects the holders, and a repayment reserve wherever the law requires one.
 
 > 1 C: "PUBLIC ISSUE: RATING · DEBENTURE TRUSTEE · DEBENTURE REDEMPTION RESERVE (where required)"
 
-N071 · Before we leave the market, one exchange term that helps settle trades, and shows up often in exams, is netting. Suppose you owe me fifty and I owe you eighty; we do not pay both ways, I just give you thirty, and that is bilateral netting.
+N072 · Once shares and debentures are listed, people trade them every day, and those trades must be paid for. The word for this is netting. Suppose you owe me fifty and I owe you eighty; we do not pay both ways, I just give you thirty, and that is bilateral netting.
 
 > 1 C: "BILATERAL NETTING: two parties pay only the DIFFERENCE"
 
-N072 · On the stock exchange it is done with all at once, through the clearing house. That is multilateral.
+N073 · On the stock exchange it is done with all at once, through the clearing house. That is multilateral. Bilateral netting is only for certain contracts that two institutions make directly with each other.
 
-> 1 C: "Exchange: MULTILATERAL NETTING through the clearing corporation"
+> 1 C: "Exchange: MULTILATERAL NETTING through the clearing corporation · BILATERAL: only permitted contracts between two institutions"
 
-N073 · Can Rukhmini buy in a QIP?
+N074 · Can Rukhmini buy in a QIP?
 
 > 1 C: "QIP: open to Rukhmini?" · H: 6 s
 
-N074 · No, only the large institutions.
+N075 · No, only the large institutions.
 
 > 1 C: "ONLY QIBs"
 
-N075 · Who protects the holders of debentures?
+N076 · Who protects the holders of debentures?
 
 > 1 C: "Protects debenture holders?" · H: 6 s
 
-N076 · The debenture trustee.
+N077 · The debenture trustee.
 
 > 1 C: "DEBENTURE TRUSTEE"
 
 ## Vidisha, Bina Commercial Bank
 
-N077 · Now let us test these rules with a quick branch case. At Bina Commercial Bank in Vidisha, Kavita puts two files on the table, and Pranav must find the mistakes.
+N078 · Now let us test these rules with a quick branch case. At Bina Commercial Bank in Vidisha, Kavita puts two files on the table, and Pranav must find the mistakes.
 
 > 1 C: "Bina Commercial Bank, Vidisha"
 
-N078 · A company has net tangible assets of two crore. Can it go the normal road?
+N079 · A company has net tangible assets of two crore. Can it go the normal road?
 
 > 1 C: "Net tangible assets 2 crore: normal road?" · H: 7 s
 
-N079 · No, it needs three.
+N080 · No, it needs three.
 
 > 1 C: "NO: Rs 3 CRORE"
 
-N080 · Its price band goes from two hundred to two hundred and fifty rupees. Is this allowed?
+N081 · Now think of the price band. Theirs goes from two hundred to two hundred and fifty rupees. Is this allowed?
 
 > 1 C: "Band 200 to 250: allowed?" · H: 12 s
 
-N081 · No. A hundred and twenty per cent of two hundred is two hundred and forty.
+N082 · No. A hundred and twenty per cent of two hundred is two hundred and forty.
 
 > 1 C: "Highest cap: 240 → NO"
 
-N082 · It wants a hundred and fifteen crore of new money. Who must watch how it is used?
+N083 · It wants a hundred and fifteen crore of new money. Who must watch how it is used?
 
 > 1 C: "Fresh issue 115 crore: who watches?" · H: 7 s
 
-N083 · A rating agency.
+N084 · A rating agency.
 
 > 1 C: "CREDIT RATING AGENCY as monitoring agency"
 
-N084 · And an old man wants to pay for his shares by cheque. What does Pranav tell him?
+N085 · And an old man wants to pay for his shares by cheque. What does Pranav tell him?
 
 > 1 C: "Payment by cheque?" · H: 6 s
 
-N085 · Not possible, only by ASBA.
+N086 · Not possible, only by ASBA.
 
 > 1 C: "ONLY ASBA"
 
 ## Five questions, the way the paper asks them
 
-N086 · Rukhmini gets nothing until Friday, so she stays for five questions. First. What does the first A in ASBA stand for?
+N087 · Rukhmini gets nothing until Friday, so she stays for five questions. First. What does the first A in ASBA stand for?
 
 > 1 C: "1. ASBA: the first A?" · H: 6 s
 
-N087 · Application. Application Supported by Blocked Amount.
+N088 · Application. Application Supported by Blocked Amount.
 
 > 1 C: "APPLICATION SUPPORTED BY BLOCKED AMOUNT"
 
-N088 · Second. How much do retail investors get at least on the normal road?
+N089 · Second. How much do retail investors get at least on the normal road?
 
 > 1 C: "2. Retail, normal road: at least?" · H: 6 s
 
-N089 · Thirty-five per cent.
+N090 · Thirty-five per cent.
 
 > 1 C: "35%"
 
-N090 · Third. How many extra shares may a green shoe bring at most?
+N091 · Third. How many extra shares may a green shoe bring at most?
 
 > 1 C: "3. Green shoe: up to?" · H: 6 s
 
-N091 · Fifteen per cent of the issue.
+N092 · Fifteen per cent of the issue.
 
 > 1 C: "15%"
 
-N092 · Fourth. From which amount of new money is a monitoring agency needed?
+N093 · Fourth. From which amount of new money is a monitoring agency needed?
 
 > 1 C: "4. Monitoring agency: over?" · H: 6 s
 
-N093 · Over a hundred crore.
+N094 · Over a hundred crore.
 
 > 1 C: "Over Rs 100 CRORE"
 
-N094 · Fifth. Who may buy in a qualified institutions placement?
+N095 · Fifth. Who may buy in a qualified institutions placement?
 
 > 1 C: "5. QIP: who may buy?" · H: 6 s
 
-N095 · Only qualified institutional buyers.
+N096 · Only qualified institutional buyers.
 
 > 1 C: "QUALIFIED INSTITUTIONAL BUYERS"
 
 ## From memory
 
-N096 · Rukhmini, now you ask them. Which three numbers does SEBI want on the normal road?
+N097 · Rukhmini, now you ask them. Which three numbers does SEBI want on the normal road?
 
 > 1 M: GOING PUBLIC → 3 crore assets, 15 crore profit, 1 crore net worth, 3 years → else 75% to institutions → PROMOTER 20%, 18 months → SHARES: retail 35% at least, rich 15% at least, institutions 50% at most → HELPERS: merchant banker, registrar, underwriter, monitor over 100 crore → ASBA: blocked, UPI up to 5 lakh → QIP: listed, institutions only · H: 14 s
 
-N097 · Assets of three crore, a profit of fifteen crore, a net worth of one crore.
+N098 · Assets of three crore, a profit of fifteen crore, a net worth of one crore.
 
 > 1 C: "3 · 15 · 1"
 
-N098 · And what happens with the money in ASBA?
+N099 · And what happens with the money in ASBA?
 
 > 1 C: "ASBA: the money?" · H: 6 s
 
-N099 · It is blocked in the account until the shares are given.
+N100 · It is blocked in the account until the shares are given.
 
 > 1 C: "BLOCKED"
 
-N100 · On Friday her shares will come, and on Monday they will be listed on the exchange. She will see a number that moves every second.
+N101 · On Friday her shares will come, and on Monday they will be listed on the exchange. She will see a number that moves every second.
 
 > 1 C: "Friday: allotted · Monday: listed"
 
-N101 · Will she really have the shares on the same day when she buys more? And what stops the market, when everybody runs to the door at once? Shake the umbrella outside, please.
+N102 · Will she really have the shares on the same day when she buys more? And what stops the market, when everybody runs to the door at once? Shake the umbrella outside, please.
 
 > 1 C: "Bought today: mine when? Who stops a crash?"

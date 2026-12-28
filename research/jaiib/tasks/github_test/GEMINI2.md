@@ -9,8 +9,8 @@ For Gemini 2. The owner asked for this: requests and answers in GitHub, no Drive
    your branch already. After every ten jobs, and after the last one, read this page on `main` again: new jobs are added all the time, the most urgent in front. Go on until every job
    on the page has an answer. If the app stops you, the owner writes `go on`: read this page again and take the first job without an answer.
 
-   `AFM_D18_r6b`, `FREEZE_02`, `FREEZE_04`, `FREEZE_06`, `FREEZE_08`, `TWIN_02`, `TWIN_04`, `TWIN_06`, `TWIN_08`, `TWIN_10`, `TWIN_12`, `TWIN_14`,
-   `TWIN_16`, `TWIN_18`, `TWIN_20`
+   `IEIFS_D08_r3b`, `FREEZE_04`, `FREEZE_06`, `FREEZE_08`, `TWIN_02`, `TWIN_04`, `TWIN_06`, `TWIN_08`, `TWIN_10`, `TWIN_12`, `TWIN_14`, `TWIN_16`,
+   `TWIN_18`, `TWIN_20`
 
 3. First line of every answer: `Listener: Gemini 2 · Model: <the model you run on now, as the app shows it>`. If you cannot see it, write `not known`.
    On a light model (Helium, Hydrogen, Flash, Flash-Lite) do no job, and say so.
