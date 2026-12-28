@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · The painting shows a cow, or perhaps a mountain. Purushottam, Vanajakshi's brother, has leaned it against the wall of Bhadra Bank, and steps back. In ten years it will be worth five times as much, he says. Do come in, and tell me what you see.
+N001 · The painting shows a cow, or perhaps a mountain. Purushottam, Vanajakshi's brother, has leaned it against the wall of Bhadra Bank, and steps back. In ten years it will be worth five times as much, he says.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 
@@ -158,7 +158,7 @@ N035 · Back at the counter, Purushottam tells Vanajakshi, then buy gold. But sh
 
 > 1 C: "Gold that needs no locker"
 
-N036 · Yes, the Sovereign Gold Bond. RBI issues it on behalf of the Government of India.
+N036 · Yes, the Sovereign Gold Bond, S-G-B. RBI issues it on behalf of the Government of India.
 
 > 1 C: "SOVEREIGN GOLD BOND (SGB): issued by RBI for the GOVERNMENT OF INDIA"
 

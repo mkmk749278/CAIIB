@@ -198,7 +198,7 @@ N044 · A what-if model, a simulation.
 
 ## What it is for
 
-N045 · What do managers do with all this? Marketing work has four steps: planning, organising, implementing, and control. The system helps in each one.
+N045 · What do managers do with all this? In this chapter, marketing work has four steps: planning, organising, implementing, and control. The system helps in each one.
 
 > 1 C: "Helps in PLANNING · ORGANISING · IMPLEMENTING · CONTROL"
 
@@ -350,7 +350,7 @@ N080 · Collect, process, analyse, store, disseminate. Two. Which part shows res
 
 > 1 C: "Memory 2: results · happenings?" · H: 7 s
 
-N081 · Internal records show results, marketing intelligence shows happenings. Which part is used the least?
+N081 · Internal records show results, marketing intelligence shows happenings. Three. Which part is used the least?
 
 > 1 C: "Memory 3: least used?" · H: 5 s
 

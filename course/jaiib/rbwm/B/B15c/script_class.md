@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · The catalogue is as thick as a brick, and it lies open at page two hundred on the desk of Poornima, the manager of Bhadra Bank. Mr Kiran, a salesman in a white shirt, has already poured himself some tea. There is a cup for you too, and a chair next to Chethan.
+N001 · The catalogue is as thick as a brick, and it lies open at page two hundred on the desk of Poornima, the manager of Bhadra Bank. Mr Kiran, a salesman in a white shirt, has already poured himself some tea.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027"
 
@@ -44,7 +44,7 @@ N008 · Third, the system is designed and built.
 
 > 1 C: "3. Plan and build"
 
-N009 · And before it goes to customers, the bank staff who will actually use it test it, like Rahmath on an ordinary Tuesday. This is called user acceptance testing.
+N009 · And before it goes to customers, the bank staff who will actually use it test it, like Rahmath on an ordinary Tuesday. This is called user acceptance testing, U-A-T.
 
 > 1 C: "4. USER ACCEPTANCE TESTING (UAT): the users try it first"
 
@@ -78,7 +78,7 @@ N016 · There is annual maintenance of one lakh, plus staff training, upgrades t
 
 > 1 C: "+ care every year · training · upgrades · retiring it"
 
-N017 · All these costs together, over the whole life of the system, are called the total cost of ownership.
+N017 · All these costs together, over the whole life of the system, are called the total cost of ownership, T-C-O.
 
 > 1 C: "TOTAL COST OF OWNERSHIP (TCO): buy + run + maintain + train + retire"
 

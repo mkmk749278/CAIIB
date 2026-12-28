@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Zubeida the tailor puts her ear against the cash machine outside Bhadra Bank. It is counting, she says. I can hear it. But it gives nothing. On her phone it says that four thousand have gone. Come and listen, too.
+N001 · Zubeida the tailor puts her ear against the cash machine outside Bhadra Bank. It is counting, she says. I can hear it. But it gives nothing. On her phone it says that four thousand have gone.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module C · May / June 2027"
 

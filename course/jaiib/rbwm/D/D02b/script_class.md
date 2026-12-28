@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Vanajakshi has drawn a line down the middle of a page. On the left it says, sleeps well, and on the right, sleeps badly. She has written shares on the right. Now she holds the pen over the word bond, and looks at Mr Hegde in Bhadra Bank. Sit where you can see the page.
+N001 · Vanajakshi has drawn a line down the middle of a page. On the left it says, sleeps well, and on the right, sleeps badly. She has written shares on the right. Now she holds the pen over the word bond, and looks at Mr Hegde in Bhadra Bank.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 
@@ -346,7 +346,7 @@ N079 · In the regular one the investor, in the mandatory one nobody, in the rev
 
 > 1 C: "Memory 2: duration?" · H: 6 s
 
-N080 · How strongly the price of a bond moves when interest rates change. What is special about a perpetual bond?
+N080 · How strongly the price of a bond moves when interest rates change. Three. What is special about a perpetual bond?
 
 > 1 C: "Memory 3: perpetual?" · H: 5 s
 

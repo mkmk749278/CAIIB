@@ -24,7 +24,7 @@ N003 · There is. And for twenty rupees it is a very good one.
 
 ## For accidents
 
-N004 · It is called the Pradhan Mantri Suraksha Bima Yojana. It is an accident insurance.
+N004 · It is called the Pradhan Mantri Suraksha Bima Yojana, P-M-S-B-Y. It is an accident insurance.
 
 > 1 C: "PRADHAN MANTRI SURAKSHA BIMA YOJANA (PMSBY): ACCIDENT insurance"
 
@@ -74,7 +74,7 @@ N015 · No. A fever is not an accident.
 
 ## For every death
 
-N016 · For that there is a second one, the Pradhan Mantri Jeevan Jyoti Bima Yojana. It is a life insurance, and it pays for a death from any cause.
+N016 · For that there is a second one, the Pradhan Mantri Jeevan Jyoti Bima Yojana, P-M-J-J-B-Y. It is a life insurance, and it pays for a death from any cause.
 
 > 1 C: "PRADHAN MANTRI JEEVAN JYOTI BIMA YOJANA (PMJJBY): LIFE insurance (asked 39 times)"
 

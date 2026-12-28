@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Behind the filing cabinet in Bhadra Bank there was a frame, with its face to the wall. Lokesh wipes off the dust with his sleeve. Our commitment to you, it says, and a date, two thousand and six. Good day. Would you hold the other end? It is heavy.
+N001 · Behind the filing cabinet in Bhadra Bank there was a frame, with its face to the wall. Lokesh wipes off the dust with his sleeve. Our commitment to you, it says, and a date, two thousand and six.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module C · May / June 2027"
 

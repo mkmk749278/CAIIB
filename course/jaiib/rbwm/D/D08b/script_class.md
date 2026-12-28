@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · On the floor of Bhadra Bank a flat is being laid out with chalk. Here is the kitchen, says Purushottam, and steps over a line. And here is the balcony. Lokesh is standing in the bathroom, and does not know it. Welcome, come in through the door, please.
+N001 · On the floor of Bhadra Bank a flat is being laid out with chalk. Here is the kitchen, says Purushottam, and steps over a line. And here is the balcony. Lokesh is standing in the bathroom, and does not know it.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 

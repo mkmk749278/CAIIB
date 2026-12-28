@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Purushottam has sold a flat, and he is in a splendid mood. He has brought a box of sweets to Bhadra Bank and is handing them out even to people he does not know. Only Mr Srinivas does not take one yet. When did you buy it, he asks. You may help yourself, do take one with cashew.
+N001 · Purushottam has sold a flat, and he is in a splendid mood. He has brought a box of sweets to Bhadra Bank and is handing them out even to people he does not know. Only Mr Srinivas does not take one yet. When did you buy it, he asks.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 

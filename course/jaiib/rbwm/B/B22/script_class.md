@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Eshwarappa has four mango trees behind Bhadra Bank, and they are in blossom. Not a single fruit yet. And still he has already sold them, to a dealer from Hubballi, and has the money in his shirt pocket. A lovely morning, come and stand in the shade with us.
+N001 · Eshwarappa has four mango trees behind Bhadra Bank, and they are in blossom. Not a single fruit yet. And still he has already sold them, to a dealer from Hubballi, and has the money in his shirt pocket.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027"
 
@@ -84,7 +84,7 @@ N017 · Imagine that the bank fails in three years. Then its creditors come and 
 
 > 1 C: "If the bank fails: are the investors' loans gone?"
 
-N018 · No. That is why they are moved into a separate company or trust, a special purpose vehicle, like a box that does not belong to the bank.
+N018 · No. That is why they are moved into a separate company or trust, a special purpose vehicle, or special purpose entity, S-P-E, like a box that does not belong to the bank.
 
 > 1 C: "SPECIAL PURPOSE ENTITY (SPE), old name SPECIAL PURPOSE VEHICLE (SPV): company or trust"
 
@@ -232,7 +232,7 @@ N052 · Why should it check the borrower, if somebody else carries the loss? So 
 
 > 1 C: "Two bolts"
 
-N053 · The first is time. The bank must hold each loan itself for some months, before it may sell it. This is the minimum holding period.
+N053 · The first is time. The bank must hold each loan itself for some months, before it may sell it. This is the minimum holding period, M-H-P.
 
 > 1 C: "MINIMUM HOLDING PERIOD (MHP): 3 months (loan up to 2 years) · 6 months (longer)"
 

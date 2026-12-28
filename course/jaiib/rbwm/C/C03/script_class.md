@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Your account will be blocked today, press here. Zubeida the tailor pressed. That was at ten past nine last night, and now it is ten in the morning, and she is standing in front of the shutter of Bhadra Bank before it goes up. Good morning. Let her go in first, please.
+N001 · Your account will be blocked today, press here. Zubeida the tailor pressed. That was at ten past nine last night, and now it is ten in the morning, and she is standing in front of the shutter of Bhadra Bank before it goes up.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module C · May / June 2027"
 

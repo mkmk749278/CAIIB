@@ -308,7 +308,7 @@ N070 · Two and one. Two. What must be paid so that an N-P-A becomes standard ag
 
 > 1 C: "Memory 2: to become standard again?" · H: 6 s
 
-N071 · Everything that is overdue, interest and principal. Which write-off lets the borrower go free?
+N071 · Everything that is overdue, interest and principal. Three. Which write-off lets the borrower go free?
 
 > 1 C: "Memory 3: borrower free after which write-off?" · H: 6 s
 

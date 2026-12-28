@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Under a neem tree behind the court of Davanagere there are twelve tables, and four hundred people waiting for their names to be called. At table seven sits a judge, who is eating an orange. Rahmath of Bhadra Bank and Mahantesh share a bench. There is room on it for you.
+N001 · Under a neem tree behind the court of Davanagere there are twelve tables, and four hundred people waiting for their names to be called. At table seven sits a judge, who is eating an orange. Rahmath of Bhadra Bank and Mahantesh share a bench.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027"
 

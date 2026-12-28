@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · A pot of glue, a brush and a rolled-up poster. That is what Rahmath of Bhadra Bank has in her basket this morning, and a padlock, too. She is waiting for the rickshaw, and does not look happy. Get in, there is room for two more.
+N001 · A pot of glue, a brush and a rolled-up poster. That is what Rahmath of Bhadra Bank has in her basket this morning, and a padlock, too. She is waiting for the rickshaw, and does not look happy.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027"
 
@@ -96,7 +96,7 @@ N020 · Veerabhadra writes back. You have counted wrongly, two payments are miss
 
 > 1 C: "Objection by the borrower"
 
-N021 · He has a right to that. And the bank must read it, and answer. Within fifteen days, with reasons.
+N021 · He has a right to that, section thirteen, sub-section three A. And the bank must read it, and answer. Within fifteen days, with reasons.
 
 > 1 C: "Bank answers with reasons within 15 DAYS: Section 13(3A)"
 

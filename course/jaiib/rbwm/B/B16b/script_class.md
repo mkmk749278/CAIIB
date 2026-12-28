@@ -24,7 +24,7 @@ N003 · No, not any more. Somebody can carry the data for her, without looking i
 
 ## The messenger with closed eyes
 
-N004 · RBI permits certain companies to do only this. If you say yes, they fetch your data from one place and bring it to another. Such a company is called an account aggregator.
+N004 · RBI permits certain companies to do only this. If you say yes, they fetch your data from one place and bring it to another. Such a company is called an account aggregator, A-A.
 
 > 1 C: "ACCOUNT AGGREGATOR (AA): an NBFC licensed by RBI"
 
@@ -150,7 +150,7 @@ N033 · Girija's brother Sudeep asks, can't I simply lend a little to others, th
 
 > 1 C: "Lend to a stranger through an app?"
 
-N034 · You can. It is called peer-to-peer lending. A platform brings people who have money together with people who need it.
+N034 · You can. It is called peer-to-peer lending, P-to-P. A platform brings people who have money together with people who need it.
 
 > 1 C: "PEER-TO-PEER (P2P) lending: platform licensed by RBI as an NBFC"
 
@@ -212,7 +212,7 @@ N048 · And if the company does not pay? That is the bank's problem, not Sudeep'
 
 > 1 C: "WITHOUT RECOURSE to the seller"
 
-N049 · Who sells their unpaid bills on TReDS? Micro, small and medium enterprises. And who are the buyers who owe them for those goods? Companies, and government offices.
+N049 · Who sells their unpaid bills on TReDS? Micro, small and medium enterprises, M-S-M-E. And who are the buyers who owe them for those goods? Companies, and government offices.
 
 > 1 C: "Sellers: MSMEs · buyers: companies, PSUs, government · financiers: banks, factors"
 
@@ -322,7 +322,7 @@ N074 · The customer, the provider, the user, and the aggregator. Two. How much 
 
 > 1 C: "Memory 2: one lender, one borrower?" · H: 6 s
 
-N075 · Fifty thousand. In a techfin, what came first, finance or technology?
+N075 · Fifty thousand. Three. In a techfin, what came first, finance or technology?
 
 > 1 C: "Memory 3: TechFin: first came?" · H: 5 s
 

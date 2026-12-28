@@ -322,7 +322,7 @@ N074 · Simple, conditional sale, usufructuary, English, deposit of title deeds,
 
 > 1 C: "Memory 2: two letters?" · H: 6 s
 
-N075 · The letter of intent, and the letter of confirmation. Once the borrower repays everything, he can get his house back. What is this right called?
+N075 · The letter of intent, and the letter of confirmation. Three. Once the borrower repays everything, he can get his house back. What is this right called?
 
 > 1 C: "Memory 3: right to get it back?" · H: 5 s
 

@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Mrs Kamath has slept for three hours. She came by the night train from Mumbai, and now she sits in Bhadra Bank with her fourth coffee, and a coffee ring on her folder. She helps companies to get onto the stock exchange. Good morning, there is a cup for you too.
+N001 · Mrs Kamath has slept for three hours. She came by the night train from Mumbai, and now she sits in Bhadra Bank with her fourth coffee, and a coffee ring on her folder. She helps companies to get onto the stock exchange.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 

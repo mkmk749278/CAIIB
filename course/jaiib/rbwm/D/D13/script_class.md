@@ -190,7 +190,7 @@ N042 · To find in how many years money doubles, use the rule of seventy-two, ju
 
 > 1 C: "RULE OF 72: double (asked 24 times)"
 
-N043 · In the same way, divide a hundred and fifteen by the rate to see when money becomes three times, and divide a hundred and forty-four by the rate for four times.
+N043 · You remember the other two rules as well. Divide a hundred and fifteen by the rate to see when money becomes three times, and divide a hundred and forty-four by the rate for four times.
 
 > 1 C: "115: triple · 144: four times"
 

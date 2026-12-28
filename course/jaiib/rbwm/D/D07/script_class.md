@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · There are seven steps up to the roof of Bhadra Bank, and Mr Srinivas has put a slip of paper on each. On the lowest one he has written zero, and on the highest one thirty. Ganesh stands on the second step, and looks up. Good day, please hold on to the rail.
+N001 · There are seven steps up to the roof of Bhadra Bank, and Mr Srinivas has put a slip of paper on each. On the lowest one he has written zero, and on the highest one thirty. Ganesh stands on the second step, and looks up.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 

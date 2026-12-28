@@ -146,7 +146,7 @@ N032 · The deemed resident is also not ordinarily resident. And so is the visit
 
 > 1 C: "Also: the 120-day visitors, and deemed residents"
 
-N033 · So there are three statuses. Ordinarily resident, not ordinarily resident, and non-resident. An O-C-I, an Overseas Citizen of India, is not one of them. That is a card for travel, not a tax status.
+N033 · So there are three statuses. Ordinarily resident, R-O-R. Not ordinarily resident, R-N-O-R. And non-resident, N-R. An O-C-I, an Overseas Citizen of India, is not one of them. That is a card for travel, not a tax status.
 
 > 1 C: "3 statuses: ROR · RNOR · NON-RESIDENT · OCI is NOT a tax status (asked)"
 

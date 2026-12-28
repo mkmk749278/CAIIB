@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Five empty mango crates stand in a row on the floor of Bhadra Bank. Mr Srinivas has written a word on each one with chalk, and Ganesh throws his slips of paper into them, one by one. Sometimes he hits the wrong one. Do stand behind the line, please.
+N001 · Five empty mango crates stand in a row on the floor of Bhadra Bank. Mr Srinivas has written a word on each one with chalk, and Ganesh throws his slips of paper into them, one by one. Sometimes he hits the wrong one.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 

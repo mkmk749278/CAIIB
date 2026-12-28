@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · In front of the railway station of Davanagere a young man called Vikram is putting up an umbrella and a folding table. Credit card, loan, free pen, he calls. The umbrella says Bhadra Bank. But nobody in Bhadra Bank has ever seen him. Take a pen, and come with me.
+N001 · In front of the railway station of Davanagere a young man called Vikram is putting up an umbrella and a folding table. Credit card, loan, free pen, he calls. The umbrella says Bhadra Bank. But nobody in Bhadra Bank has ever seen him.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module C · May / June 2027"
 
@@ -172,11 +172,11 @@ N038 · It can call on the sister's guarantee. And it cannot blame the agent, be
 
 ## Two kinds of helpers in the village
 
-N039 · Agents work in the villages too. You know Lakshman with his machine under the tamarind tree. He takes deposits and pays out cash for the bank. He is a business correspondent.
+N039 · Agents work in the villages too. You know Lakshman with his machine under the tamarind tree. He takes deposits and pays out cash for the bank. He is a business correspondent, a B-C.
 
 > 1 C: "BUSINESS CORRESPONDENT (BC): small DEPOSITS, small loans paid out and collected, remittances"
 
-N040 · There is a second kind, who only helps and never touches money. He finds borrowers, explains the loan, helps with the form, and reminds them to pay. He is the business facilitator.
+N040 · There is a second kind, who only helps and never touches money. He finds borrowers, explains the loan, helps with the form, and reminds them to pay. He is the business facilitator, the B-F.
 
 > 1 C: "BUSINESS FACILITATOR (BF): finds, explains, helps, follows up · NO CASH, no transactions"
 

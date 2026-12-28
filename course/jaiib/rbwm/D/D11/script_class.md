@@ -104,7 +104,7 @@ N022 · So look at the share of the income, and not at the rupees.
 
 ## How much of the house?
 
-N023 · Now the second sum. What part of the price may the bank lend at most? This is the loan to value ratio, and RBI has fixed it.
+N023 · Now the second sum. What part of the price may the bank lend at most? This is the loan to value ratio, L-T-V, and RBI has fixed it.
 
 > 1 C: "LOAN TO VALUE (LTV): highest share of the price"
 

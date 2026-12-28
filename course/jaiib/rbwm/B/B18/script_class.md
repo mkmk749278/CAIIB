@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · On the fifth of the month, nothing came. On the sixth, Farida of the vegetable cart sends her son to Bhadra Bank, with a cauliflower and a message. My mother says, she has not forgotten you. Good morning, Junaid, and good morning to you as well.
+N001 · On the fifth of the month, nothing came. On the sixth, Farida of the vegetable cart sends her son to Bhadra Bank, with a cauliflower and a message. My mother says, she has not forgotten you.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027"
 

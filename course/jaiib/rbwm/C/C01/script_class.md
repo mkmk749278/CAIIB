@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Across the road from Bhadra Bank there are two tea stalls, eleven steps apart. The same milk, the same price. Two people are standing at Govinda's stall, and nineteen at Shakuntala's. Take a glass too, and stand with us in the longer queue.
+N001 · Across the road from Bhadra Bank there are two tea stalls, eleven steps apart. The same milk, the same price. Two people are standing at Govinda's stall, and nineteen at Shakuntala's.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module C · May / June 2027"
 
@@ -206,7 +206,7 @@ N046 · Then you choose one or two of the groups. That is targeting.
 
 > 1 C: "TARGETING: choose the group"
 
-N047 · And then you make sure that they have a clear picture in mind when they hear your name. That is positioning.
+N047 · And then you make sure that they have a clear picture in mind when they hear your name. That is positioning. Segmentation, targeting, positioning. S-T-P.
 
 > 1 C: "POSITIONING: a clear picture in the customer's mind"
 
@@ -364,7 +364,7 @@ N083 · Customer orientation, integrated effort, and profit. Two. Who is the cus
 
 > 1 C: "Memory 2: customer = buys or uses?" · H: 5 s
 
-N084 · The one who buys. What do we call it if the same product goes to new customers?
+N084 · The one who buys. Three. What do we call it if the same product goes to new customers?
 
 > 1 C: "Memory 3: same product, new people?" · H: 6 s
 

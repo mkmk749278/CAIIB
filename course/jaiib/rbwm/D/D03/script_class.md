@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Vanajakshi has not come alone today. Her daughter Shalini sits beside her in Bhadra Bank, and has a boy on her lap, who is trying to eat the pen. On the page with the line there is now a third column, and it is empty. Good morning, just push the toys aside.
+N001 · Vanajakshi has not come alone today. Her daughter Shalini sits beside her in Bhadra Bank, and has a boy on her lap, who is trying to eat the pen. On the page with the line there is now a third column, and it is empty.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 

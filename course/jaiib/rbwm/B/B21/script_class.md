@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · By noon, please, says a voice on the telephone. Poornima, the manager of Bhadra Bank, looks at the clock. It is twenty to eleven. The regional office wants to know how many loans are more than thirty days late. Good day, please come in, we need everybody now.
+N001 · By noon, please, says a voice on the telephone. Poornima, the manager of Bhadra Bank, looks at the clock. It is twenty to eleven. The regional office wants to know how many loans are more than thirty days late.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027"
 
@@ -210,7 +210,7 @@ N047 · The part that watches these legal requirements has a name of its own in 
 
 > 1 C: "INDEX MONITORING SYSTEM: watches statutory and RBI requirements"
 
-N048 · Then for the bank itself. It shows whether money comes in when it has to go out, which is asset-liability management, and which branch earns or loses money.
+N048 · Then for the bank itself. It shows whether money comes in when it has to go out, which is asset-liability management, A-L-M, and which branch earns or loses money.
 
 > 1 C: "Asset-liability management · branch profit: ROA, ROE, cost to income"
 

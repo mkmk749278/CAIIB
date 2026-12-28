@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Vanajakshi has written a letter, and does not want anybody to read it yet. She has laid it under the calendar on Poornima's desk in Bhadra Bank. First the sum, she says, then the letter. Come and sit down, you are just in time for the sum.
+N001 · Vanajakshi has written a letter, and does not want anybody to read it yet. She has laid it under the calendar on Poornima's desk in Bhadra Bank. First the sum, she says, then the letter.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 
@@ -148,7 +148,7 @@ N033 · No. You must be forty or younger.
 
 > 1 C: "No: up to 40"
 
-N034 · Vanajakshi is already sixty-one. For her there is the Senior Citizens' Savings Scheme.
+N034 · Vanajakshi is already sixty-one. For her there is the Senior Citizens' Savings Scheme, S-C-S-S.
 
 > 1 C: "SENIOR CITIZENS' SAVINGS SCHEME (SCSS)"
 
