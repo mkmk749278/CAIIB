@@ -1,0 +1,9 @@
+{
+  "id": "C03",
+  "look": "room",
+  "audio": "BFM/C03/stage/master.wav",
+  "script": "course/bfm/C/C03/script_class.md",
+  "entry": "c03_full.html",
+  "duration": 1470.746,
+  "fps": 30
+}
