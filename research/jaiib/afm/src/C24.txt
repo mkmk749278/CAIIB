@@ -22,7 +22,7 @@ The lessee. || LESSEE
 And who is the owner? || OWNER = ? || 6
 The lessor. || LESSOR
 ## Why not simply buy?
-Stella has a small till. If she buys, she must bring a margin from her own pocket. In a lease she brings nothing at the start, that is hundred per cent financing. || 100% FINANCING, no margin money
+Stella has limited cash in hand. If she buys, she must bring a margin from her own pocket. In a lease she brings nothing at the start, which is hundred per cent financing. || 100% FINANCING, no margin money
 So her money stays free for cloth and thread, and her limit at the bank too. || WORKING CAPITAL and credit limits stay free
 And sewing machines grow old quickly. In three years there is a better one. Then she gives this one back. || protection against OBSOLESCENCE
 There is also a tax advantage. Depreciation cuts taxable profit, so someone with no profit cannot use it. The profitable owner can, and passes part of that saving back as a lower rent. || TAX: the LESSOR claims depreciation → lower RENT
@@ -103,13 +103,13 @@ Sankari's nephew needs a computer system for one lakh. He has already decided th
 So we compare what each way costs him, after tax, in today's money. || compare PRESENT VALUE of costs AFTER TAX
 Which rate do we use? A lease is as firm as a debt. So we take what debt costs after tax. || RATE = COST OF DEBT AFTER TAX, not WACC
 A loan costs ten per cent, and the tax is thirty per cent. So seven per cent. || 10 × 0.70 = 7%
-First way, lease. Sixty thousand of rent, at the end of each of two years. After tax that is forty-two thousand. || LEASE: 60,000 × 0.70 = Rs 42,000 a year
+First option, leasing. The rent is sixty thousand at the end of each year for two years. After saving thirty per cent in tax, that comes to forty-two thousand a year. || LEASE: 60,000 × 0.70 = Rs 42,000 a year
 To bring both years of rent into today's money at seven per cent, we multiply the forty-two thousand by a combined discount number called the present value annuity factor, which is one point eight zero eight, giving seventy-five thousand nine hundred and thirty-six. || 0.9346 + 0.8734 = 1.8080 × 42,000 = Rs 75,936
 Second way, buy. One lakh goes out today. Over two years, depreciation is fifty thousand a year, which at thirty per cent tax saves fifteen thousand every year. || BUY: 1,00,000 · DEPRECIATION 50,000 × 30% = 15,000 saved a year
 Multiply fifteen thousand by the same one point eight zero eight factor, and you save twenty-seven thousand one hundred and twenty in today's money. Subtract that from the one lakh outlay, and buying costs seventy-two thousand eight hundred and eighty. || 15,000 × 1.808 = 27,120 → 1,00,000 − 27,120 = Rs 72,880
 Seventy-five thousand nine hundred and thirty-six for the lease, seventy-two thousand eight hundred and eighty for buying. What do you advise? || LEASE 75,936 · BUY 72,880: which? || 8
 Buy. It is about three thousand cheaper. || BUY: 3,056 less
-If the thing is still worth something at the end, that speaks for buying as well. The lessee gives it back, and gets nothing. || SALVAGE VALUE → a plus for BUYING
+If the asset still has resale value at the end, that also favours buying. In a lease, the lessee gives it back and gets nothing. || SALVAGE VALUE → a plus for BUYING
 The rent is thirty thousand a year, and the tax is twenty-five per cent. What does it cost after tax? || RENT 30,000 · TAX 25%: after TAX? || 10
 Twenty-two thousand five hundred. || 30,000 × 0.75 = Rs 22,500
 ## Vedasandur, Nanganjiyar Bank
@@ -137,7 +137,7 @@ At the cost of debt after tax. || COST OF DEBT AFTER TAX
 Listen to Stella's machines for a moment, and then answer. || M: LESSOR owns · LESSEE uses → FINANCE: risks with the LESSEE, full payout, not cancellable · OPERATING: risks with the LESSOR → DRY bare · WET with crew · LEVERAGED 3 parties · SALE AND LEASEBACK → CONTRACT ACT / TRANSFER OF PROPERTY ACT → AS 19: two kinds · IND AS 116: right-of-use → LEASE or BUY: cost of debt after tax
 Three parties, crew on board, sold and rented back. Name the three leases. || 3 PARTIES · CREW on board · SOLD and rented back = ? || 11
 Leveraged lease, wet lease, sale and leaseback. || LEVERAGED · WET · SALE AND LEASEBACK
-And for whom did Ind AS one hundred and sixteen abolish the two kinds? || IND AS 116: one model for ? || 7
+And for whom did Ind AS one hundred and sixteen remove the split between finance and operating leases? || IND AS 116: one model for ? || 7
 Only for the lessee. || LESSEE
 Sankari walks home with two boxes of thread for Stella under her arm. Her machine is on its way, and the loan is signed. Yet in the evening she opens the drawer, and there are three hundred rupees in it. || in the drawer: Rs 300
 Full of jars, full of orders, and no cash. How can that be? || next: WORKING CAPITAL
