@@ -191,10 +191,10 @@ N051 · The infrastructure finance company.
 N052 · Four of these companies are asked by name. First, the micro lender. He gives small loans without security, to families that earn up to three lakh rupees a year.
 > 8 C: "NBFC-MFI: loans WITHOUT COLLATERAL · household income up to ₹3 LAKH a year"
 
-N053 · And all the instalments of this family together may not eat up more than half of its income. If it pays back early, there is no penalty. Of the lender's assets, seventy-five per cent must be such loans.
-> 8 C: "All repayments ≤ 50% of monthly income · NO prepayment penalty · ≥ 75% of assets = microfinance loans"
+N053 · And all the instalments of this family together may not eat up more than half of its income. If it pays back early, there is no penalty. Of the lender's assets, at least sixty per cent must be such loans. It was seventy-five until June twenty twenty-five, and old papers still say so.
+> 8 C: "All repayments ≤ 50% of monthly income · NO prepayment penalty · ≥ 60% of total assets = microfinance loans ( old, to June 2025: 75% )"
 
-N054 · Second, the infrastructure finance company. Again seventy-five per cent of its assets, here in things like roads and power. It needs a rating of at least A. And its capital must be fifteen per cent, ten of that in Tier one.
+N054 · Second, the infrastructure finance company. Here it is seventy-five per cent of the assets, in things like roads and power. It needs a rating of at least A. And its capital must be fifteen per cent, ten of that in Tier one.
 > 8 C: "NBFC-IFC: ≥ 75% infrastructure loans · NOF ₹300 crore · rating at least 'A' · CAPITAL 15%, Tier 1 10%"
 
 N055 · Third, the platform. It lends nothing itself, and promises nothing. One person may lend at most fifty lakh over all platforms, and one person may borrow at most ten lakh.

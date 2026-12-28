@@ -151,8 +151,8 @@ N030b · Five good years as a scheduled bank. Profit in the last two years. In b
 N030c · And size: a net worth of one thousand crore, and average total assets of fifty thousand crore over the last four quarters.
 > 1 C: "Net worth ≥ ₹1,000 crore · average total assets ≥ ₹50,000 crore (last 4 quarters)" [para 56(2)]
 
-N031 · A payments bank needs one hundred crore of equity, a fifteen per cent capital ratio, and a leverage ratio, Tier one capital over total exposure, of at least three per cent.
-> 1 C: card "Payments bank: ₹100 cr equity · CRAR 15 % · leverage ≥ 3 %" [F16]
+N031 · A payments bank needs one hundred crore of equity, a fifteen per cent capital ratio, and a leverage ratio of at least three per cent. For this bank, that means net worth divided by what it owes to outsiders.
+> 1 C: card "Payments bank: ₹100 cr equity · CRAR 15 % · leverage ≥ 3 % = net worth ÷ outside liabilities" [F16]
 
 
 N032 · It takes only current and savings deposits, up to two lakh per customer. It cannot lend, and it cannot issue credit cards.

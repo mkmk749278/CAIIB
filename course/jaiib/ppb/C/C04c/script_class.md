@@ -198,9 +198,9 @@ N045 · If the customer scans a Q-R code and pays with the debit card, the ceili
 
 > 1 C: "With QR: 0.30 % · 0.80 %"
 
-N046 · And for a RuPay debit card and for U-P-I it is nothing at all.
+N046 · And for a RuPay debit card it is nothing at all. For U-P-I it is nothing up to two thousand rupees. Above that, since October twenty twenty-six, a shop pays point four per cent, but never more than three hundred rupees. The customer still pays nothing.
 
-> 1 C: "RUPAY DEBIT CARD and UPI: ZERO MDR"
+> 1 C: "ZERO MDR: RUPAY DEBIT CARD · UPI up to Rs 2,000 | UPI above Rs 2,000 (from 15 October 2026): 0.40 %, max Rs 300, small shops free · old: all UPI zero"
 
 N047 · Savitri sells for fifteen lakh a year. Somebody buys sweets for one thousand rupees with a debit card, not RuPay. How much may the bank take from her at the most?
 
@@ -214,7 +214,7 @@ N049 · And if the same man pays by U-P-I?
 
 > 1 C: "Same sale by UPI → MDR?" · H: 4 s
 
-N050 · Nothing.
+N050 · Nothing. One thousand is below the two thousand.
 
 > 1 C: "Zero"
 
@@ -338,13 +338,13 @@ N078 · Two thousand, and ten thousand. And the last. For which two ways of payi
 
 > 1 C: "Memory 3: zero MDR?" · H: 6 s
 
-N079 · RuPay debit card, and U-P-I.
+N079 · RuPay debit card, and U-P-I up to two thousand rupees.
 
-> 1 C: "RuPay debit · UPI"
+> 1 C: "RuPay debit · UPI up to Rs 2,000"
 
-N080 · Savitri explains it to her daughter behind the counter. The big machine at the bank eats two hundred notes. The clever one also gives. From us people may take two thousand, if they have a debit card. And when they pay with a card, the bank takes a little from us, but with U-P-I nothing. So smile when they take out the phone.
+N080 · Savitri explains it to her daughter behind the counter. The big machine at the bank eats two hundred notes. The clever one also gives. From us people may take two thousand, if they have a debit card. And when they pay with a card, the bank takes a little from us, but with U-P-I nothing, as long as it is not more than two thousand. So smile when they take out the phone.
 
-> 1 M: centre "C04c: cash machines and shops" · "BNA: 200 mixed notes, counts, sorts, credits at once, deposit only, no RBI permission" · "Recycler: takes and gives, keeps bad notes · cardless Rs 20,000 a day" · "PoS: contactless Rs 5,000 · cash 2,000 / 10,000 a month, 1 %, no credit card" · "MDR paid by shop: 0.40 % (max 200) / 0.90 % (max 1,000) · RuPay debit, UPI zero" · "Failed: T + 5, then Rs 100 a day"
+> 1 M: centre "C04c: cash machines and shops" · "BNA: 200 mixed notes, counts, sorts, credits at once, deposit only, no RBI permission" · "Recycler: takes and gives, keeps bad notes · cardless Rs 20,000 a day" · "PoS: contactless Rs 5,000 · cash 2,000 / 10,000 a month, 1 %, no credit card" · "MDR paid by shop: 0.40 % (max 200) / 0.90 % (max 1,000) · RuPay debit zero, UPI zero up to 2,000, then 0.40 % (max 300)" · "Failed: T + 5, then Rs 100 a day"
 
 N081 · Murugesh looks at the card in his hand. It has a small golden square, a stripe on the back, and sixteen numbers. What is all that good for?
 

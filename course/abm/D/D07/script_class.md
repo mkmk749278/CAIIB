@@ -233,9 +233,9 @@ N073 · He should send flowers. On this thermometer two means well controlled.
 
 > 1 C: "2 → well controlled"
 
-N073a · One more habit belongs to the compliance risk of every branch, and that is the report about cash. A customer brings ten lakh rupees or more in cash. The report goes to the Government's financial intelligence unit in Delhi by the fifteenth of the next month.
+N073a · One more habit belongs to the compliance risk of every branch, and that is the report about cash. A customer brings more than ten lakh rupees in cash. The report goes to the Government's financial intelligence unit in Delhi by the fifteenth of the next month.
 
-> 1 C: "CTR: cash ₹10 lakh and above · to FIU-IND by the 15th of next month"
+> 1 C: "CTR: cash of MORE than ₹10 lakh · to FIU-IND by the 15th of next month"
 
 N073b · And if something looks wrong, the amount does not matter at all. That is the suspicious transaction report, and nobody tells the customer about it.
 
