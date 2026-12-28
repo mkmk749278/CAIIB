@@ -1,0 +1,835 @@
+[
+  {
+    "t": 0.5,
+    "band": 3,
+    "line_id": "N001",
+    "word": "Two",
+    "what": "THE PUZZLE: Same 12% Ratio, Different Payouts"
+  },
+  {
+    "t": 14.78,
+    "band": 3,
+    "line_id": "N002",
+    "word": "Last",
+    "what": "QUICK CHECK: Basel III's Core Layer"
+  },
+  {
+    "t": 29.9,
+    "band": 3,
+    "line_id": "N003",
+    "word": "Common",
+    "what": "CORE CAPITAL: Common Equity Comes First"
+  },
+  {
+    "t": 42.76,
+    "band": 3,
+    "line_id": "N004",
+    "word": "Now",
+    "what": "TWO 12% BANKS: Look Inside Each 12%"
+  },
+  {
+    "t": 60.8,
+    "band": 3,
+    "line_id": "N005",
+    "word": "Both",
+    "what": "HOLD YOUR GUESS: Which Bank Pays Out Less?"
+  },
+  {
+    "t": 75.28,
+    "band": 3,
+    "line_id": "N006",
+    "word": "Think",
+    "what": "THE CAPITAL STACK: Three Layers of Regulatory Capital"
+  },
+  {
+    "t": 85.72,
+    "band": 3,
+    "line_id": "N007",
+    "word": "Inside",
+    "what": "CET1 \u00b7 TWO BUCKETS: What Sits Inside CET1"
+  },
+  {
+    "t": 107.38,
+    "band": 3,
+    "line_id": "N008",
+    "word": "Current-year",
+    "what": "CET1 \u00b7 QUARTERLY PROFIT: Current-Year Profit Rule"
+  },
+  {
+    "t": 118.06,
+    "band": 3,
+    "line_id": "N009",
+    "word": "The",
+    "what": "ADDITIONAL TIER 1: Perpetual Instruments (AT1)"
+  },
+  {
+    "t": 132.32,
+    "band": 3,
+    "line_id": "N010",
+    "word": "Non-cumulative",
+    "what": "AT1 \u00b7 TWO KEY RULES: Non-Cumulative & Call Option"
+  },
+  {
+    "t": 147.16,
+    "band": 3,
+    "line_id": "N010w",
+    "word": "A-T",
+    "what": "AT1 TRIPWIRE: Pre-Specified Loss Trigger"
+  },
+  {
+    "t": 164.46,
+    "band": 3,
+    "line_id": "N011",
+    "word": "CET",
+    "what": "TIER 2 \u00b7 TOP LAYER: General Provisions & Subordinated Debt"
+  },
+  {
+    "t": 185.24,
+    "band": 3,
+    "line_id": "N012",
+    "word": "Watch",
+    "what": "CLASSIC SLIP: Specific vs General Provisions"
+  },
+  {
+    "t": 199.22,
+    "band": 3,
+    "line_id": "N012a",
+    "word": "And",
+    "what": "RBI INSPECTION: Short Provisioning Eats Capital"
+  },
+  {
+    "t": 214.38,
+    "band": 3,
+    "line_id": "N013",
+    "word": "These",
+    "what": "CORE PRINCIPLE: Going-Concern vs Gone-Concern"
+  },
+  {
+    "t": 235.6,
+    "band": 3,
+    "line_id": "N014",
+    "word": "Going-concern",
+    "what": "ANSWER: Going-Concern Capital Wins"
+  },
+  {
+    "t": 242.66,
+    "band": 3,
+    "line_id": "N015",
+    "word": "Tier",
+    "what": "TIER 2 BONDS: Five-Year Capital Countdown"
+  },
+  {
+    "t": 264.1,
+    "band": 3,
+    "line_id": "N016",
+    "word": "Try",
+    "what": "QUICK SUM: Tier 2 Bond Remaining Value"
+  },
+  {
+    "t": 281.88,
+    "band": 3,
+    "line_id": "N017",
+    "word": "Two",
+    "what": "ANSWER \u00b7 \u20b9200 CR: 2.5 Years = 60% Off \u2192 40% Counts"
+  },
+  {
+    "t": 291.42,
+    "band": 3,
+    "line_id": "N018",
+    "word": "Next",
+    "what": "CET1 DEDUCTIONS: Deducted Straight From Common Equity"
+  },
+  {
+    "t": 310.82,
+    "band": 3,
+    "line_id": "N018a",
+    "word": "Two",
+    "what": "TWO SMALLER RULES: Cross-Holdings & Timing DTA"
+  },
+  {
+    "t": 325.62,
+    "band": 3,
+    "line_id": "N019",
+    "word": "Revaluation",
+    "what": "PREMISES REVALUATION: Property Revaluation Reserve"
+  },
+  {
+    "t": 346.634,
+    "band": 3,
+    "line_id": "N019a",
+    "word": "One",
+    "what": "FOREIGN BRANCHES: Foreign Currency Translation Reserve"
+  },
+  {
+    "t": 363.22,
+    "band": 3,
+    "line_id": "N020",
+    "word": "That",
+    "what": "EXAM ALERT: Discount vs Qualifying Share"
+  },
+  {
+    "t": 374.44,
+    "band": 3,
+    "line_id": "N021",
+    "word": "And",
+    "what": "BASEL III CLEANUP: No More Tier 3 Capital"
+  },
+  {
+    "t": 385.08,
+    "band": 3,
+    "line_id": "N024",
+    "word": "Tier",
+    "what": "CHAPTER 1 RECAP: Stack, Deductions & Revaluation"
+  },
+  {
+    "t": 399.52,
+    "band": 3,
+    "line_id": "N024a",
+    "word": "Two",
+    "what": "TEXTBOOK TERMS: Undisclosed Reserves & Density"
+  },
+  {
+    "t": 419.18,
+    "band": 3,
+    "line_id": "N025",
+    "word": "Now",
+    "what": "CHAPTER 2: RBI Minimums Against RWA"
+  },
+  {
+    "t": 429.82,
+    "band": 3,
+    "line_id": "N027",
+    "word": "Minimum",
+    "what": "INDIA'S FLOOR: 5.5% \u00b7 7.0% \u00b7 9.0% of RWA"
+  },
+  {
+    "t": 439.34,
+    "band": 3,
+    "line_id": "N028",
+    "word": "Subtract",
+    "what": "THE LAYER CAPS: Subtract Minimums to Get Caps"
+  },
+  {
+    "t": 453.7,
+    "band": 3,
+    "line_id": "N028a",
+    "word": "Put",
+    "what": "PUT RUPEES ON IT: Caps on \u20b940,000 Cr RWA"
+  },
+  {
+    "t": 467.7,
+    "band": 3,
+    "line_id": "N028b",
+    "word": "Papers",
+    "what": "BACKWARD SUM: Find RWA From Tier 1"
+  },
+  {
+    "t": 483.0,
+    "band": 3,
+    "line_id": "N029",
+    "word": "Extra",
+    "what": "ONE-WAY RULE: Higher Capital Fills Lower Gaps"
+  },
+  {
+    "t": 495.24,
+    "band": 3,
+    "line_id": "N030",
+    "word": "Two",
+    "what": "OLD TEXTBOOK LIMITS: Today's RBI Caps vs Old Rules"
+  },
+  {
+    "t": 520.08,
+    "band": 3,
+    "line_id": "N031",
+    "word": "Now",
+    "what": "CONSERVATION BUFFER: Where Does the 2.5% CCB Sit?"
+  },
+  {
+    "t": 538.86,
+    "band": 3,
+    "line_id": "N032",
+    "word": "On",
+    "what": "CCB ON TOP: Add 2.5% CET1 to Every Step"
+  },
+  {
+    "t": 556.78,
+    "band": 3,
+    "line_id": "N032a",
+    "word": "So",
+    "what": "TABLE CHECK: Test Every Line Separately"
+  },
+  {
+    "t": 569.38,
+    "band": 3,
+    "line_id": "N033",
+    "word": "Basel's",
+    "what": "INDIA VS BASEL: India Keeps Every Bar +1% Higher"
+  },
+  {
+    "t": 583.82,
+    "band": 3,
+    "line_id": "N034",
+    "word": "July",
+    "what": "REPEATED QUESTION: CET1 + Conservation Buffer"
+  },
+  {
+    "t": 591.48,
+    "band": 3,
+    "line_id": "N035",
+    "word": "It",
+    "what": "WHY A BUFFER?: Dip Under Stress, Restrict Payouts"
+  },
+  {
+    "t": 602.68,
+    "band": 3,
+    "line_id": "N036",
+    "word": "So",
+    "what": "CONSERVATION TAP: All Distributions Capped Together"
+  },
+  {
+    "t": 618.44,
+    "band": 3,
+    "line_id": "N037",
+    "word": "You",
+    "what": "FIVE CCB BANDS: Step +0.625% \u00b7 Drop Retention \u221220%"
+  },
+  {
+    "t": 639.619,
+    "band": 3,
+    "line_id": "N039",
+    "word": "Now",
+    "what": "OPENING PUZZLE: Bank Two: 7.5% CET1"
+  },
+  {
+    "t": 656.559,
+    "band": 3,
+    "line_id": "N040",
+    "word": "Seven",
+    "what": "PUZZLE SOLVED: 7.5% \u2192 Retain 40% (Max Payout 60%)"
+  },
+  {
+    "t": 680.559,
+    "band": 3,
+    "line_id": "N041",
+    "word": "Watch",
+    "what": "SUBTLE RBI CASE: 9% CET1, Zero AT1, Zero Tier 2"
+  },
+  {
+    "t": 696.459,
+    "band": 3,
+    "line_id": "N042",
+    "word": "Empty.",
+    "what": "BUFFER IS EMPTY: CET1 Must Fill Lower Slots First"
+  },
+  {
+    "t": 710.759,
+    "band": 3,
+    "line_id": "N043",
+    "word": "Three",
+    "what": "BUFFER USAGE RULES: Three Rules on Using CCB"
+  },
+  {
+    "t": 733.099,
+    "band": 3,
+    "line_id": "N044a",
+    "word": "Past",
+    "what": "MULTI-YEAR SUM: Loans Grow Faster Than Capital"
+  },
+  {
+    "t": 749.439,
+    "band": 3,
+    "line_id": "N044b",
+    "word": "Risk-weighted",
+    "what": "GIVEN DATA: Two-Year Capital Growth Setup"
+  },
+  {
+    "t": 766.859,
+    "band": 3,
+    "line_id": "N044c",
+    "word": "Year",
+    "what": "YEAR 1: Grow RWA First, Then Add Profit"
+  },
+  {
+    "t": 776.759,
+    "band": 3,
+    "line_id": "N044d",
+    "word": "Your",
+    "what": "YOUR TURN \u00b7 YEAR 2: Grow RWA 25%, Add 1% Profit"
+  },
+  {
+    "t": 797.144,
+    "band": 3,
+    "line_id": "N044e",
+    "word": "One",
+    "what": "YEAR 2 RESULT: \u20b99,250 Cr vs \u20b910,000 Cr Needed"
+  },
+  {
+    "t": 812.179,
+    "band": 3,
+    "line_id": "N044f",
+    "word": "So",
+    "what": "SHORTFALL \u20b9750 CR: Profitable Yet Capital-Short"
+  },
+  {
+    "t": 822.739,
+    "band": 3,
+    "line_id": "N044g",
+    "word": "Two",
+    "what": "TWO SLIPS TO AVOID: Compounding & Decimal Rates"
+  },
+  {
+    "t": 842.919,
+    "band": 3,
+    "line_id": "N045",
+    "word": "Hold",
+    "what": "CHAPTER 2 RECAP: Floor + CCB = 8 \u00b7 9.5 \u00b7 11.5%"
+  },
+  {
+    "t": 858.299,
+    "band": 3,
+    "line_id": "N046",
+    "word": "Now",
+    "what": "CHAPTER 3 \u00b7 CCyB: Countercyclical Capital Buffer"
+  },
+  {
+    "t": 872.959,
+    "band": 3,
+    "line_id": "N048",
+    "word": "Regulators",
+    "what": "TWO JOBS OF CCyB: Slow Booms, Support Slumps"
+  },
+  {
+    "t": 883.059,
+    "band": 3,
+    "line_id": "N049",
+    "word": "It",
+    "what": "CCyB RANGE: Held Entirely in Common Equity"
+  },
+  {
+    "t": 889.799,
+    "band": 3,
+    "line_id": "N050",
+    "word": "RBI's",
+    "what": "MAIN TRIGGER: Credit-to-GDP Gap"
+  },
+  {
+    "t": 903.059,
+    "band": 3,
+    "line_id": "N051",
+    "word": "The",
+    "what": "ACTIVATION BAND: 3 pp Trigger \u00b7 15 pp Full \u00b7 4Q Notice"
+  },
+  {
+    "t": 918.699,
+    "band": 3,
+    "line_id": "N052",
+    "word": "Today",
+    "what": "INDIA STATUS: India CCyB Stands at Zero"
+  },
+  {
+    "t": 929.339,
+    "band": 3,
+    "line_id": "N053",
+    "word": "Now",
+    "what": "SYSTEMIC BANKS: Too Big to Fail \u2192 Extra CET1"
+  },
+  {
+    "t": 944.499,
+    "band": 3,
+    "line_id": "N054",
+    "word": "There",
+    "what": "TWO LABELS: G-SIB vs D-SIB"
+  },
+  {
+    "t": 957.899,
+    "band": 3,
+    "line_id": "N055",
+    "word": "RBI",
+    "what": "RBI SCORING (2014): Four Systemic Factors"
+  },
+  {
+    "t": 971.839,
+    "band": 3,
+    "line_id": "N056",
+    "word": "The",
+    "what": "FIVE D-SIB BUCKETS: 0.20% Steps \u00b7 Bucket 5 Empty"
+  },
+  {
+    "t": 986.859,
+    "band": 3,
+    "line_id": "N057",
+    "word": "Can",
+    "what": "QUICK RECALL: India's Three D-SIBs"
+  },
+  {
+    "t": 996.499,
+    "band": 3,
+    "line_id": "N058",
+    "word": "State",
+    "what": "NOV 2026 LIST: SBI 0.80% \u00b7 HDFC 0.40% \u00b7 ICICI 0.20%"
+  },
+  {
+    "t": 1014.299,
+    "band": 3,
+    "line_id": "N059",
+    "word": "Watch",
+    "what": "OUTDATED NOTES: April 2025 Bucket Upgrade"
+  },
+  {
+    "t": 1031.259,
+    "band": 3,
+    "line_id": "N060",
+    "word": "The",
+    "what": "ADD TO 8% CET1: Total CET1 Needed to Clear Buffers"
+  },
+  {
+    "t": 1059.339,
+    "band": 3,
+    "line_id": "N060a",
+    "word": "State",
+    "what": "TOTAL CET1 BARS: SBI 8.8% \u00b7 HDFC 8.4% \u00b7 ICICI 8.2%"
+  },
+  {
+    "t": 1068.759,
+    "band": 3,
+    "line_id": "N062",
+    "word": "Now",
+    "what": "FOREIGN G-SIBS IN INDIA: Branch vs Wholly Owned Subsidiary"
+  },
+  {
+    "t": 1091.539,
+    "band": 3,
+    "line_id": "N064",
+    "word": "Both",
+    "what": "CHAPTER 3 RECAP: CCyB Zero \u00b7 Three D-SIBs"
+  },
+  {
+    "t": 1116.679,
+    "band": 3,
+    "line_id": "N065",
+    "word": "Now",
+    "what": "CHAPTER 4 \u00b7 SECOND RULER: What If Risk Weights Understate Risk?"
+  },
+  {
+    "t": 1130.419,
+    "band": 3,
+    "line_id": "N067",
+    "word": "Before",
+    "what": "POST-2008 BACKSTOP: Two Rulers Side by Side"
+  },
+  {
+    "t": 1145.519,
+    "band": 3,
+    "line_id": "N068",
+    "word": "Leverage",
+    "what": "LEVERAGE RATIO: Tier 1 \u00f7 Total Exposure Measure"
+  },
+  {
+    "t": 1167.959,
+    "band": 3,
+    "line_id": "N069",
+    "word": "No",
+    "what": "SIMPLE BACKSTOP: No Weights, No Netting, No Collateral"
+  },
+  {
+    "t": 1177.639,
+    "band": 3,
+    "line_id": "N070",
+    "word": "India's",
+    "what": "INDIA MINIMUMS: 4.0% D-SIB \u00b7 3.5% Other Banks"
+  },
+  {
+    "t": 1189.759,
+    "band": 3,
+    "line_id": "N071",
+    "word": "Try",
+    "what": "FORWARD SUM: Calculate Leverage Ratio"
+  },
+  {
+    "t": 1210.559,
+    "band": 3,
+    "line_id": "N072",
+    "word": "Six",
+    "what": "ANSWER \u00b7 4.2%: Passes Both Minimums"
+  },
+  {
+    "t": 1220.919,
+    "band": 3,
+    "line_id": "N073",
+    "word": "Now",
+    "what": "BACKWARD SUM: Maximum Exposure (Non-D-SIB)"
+  },
+  {
+    "t": 1242.939,
+    "band": 3,
+    "line_id": "N074",
+    "word": "Divide",
+    "what": "ANSWER \u00b7 \u20b91,20,000 CR: Non-D-SIB Max Exposure"
+  },
+  {
+    "t": 1254.379,
+    "band": 3,
+    "line_id": "N075",
+    "word": "If",
+    "what": "AS A D-SIB (4.0%): Tighter Cap at 4.0%"
+  },
+  {
+    "t": 1266.259,
+    "band": 3,
+    "line_id": "N076",
+    "word": "Of",
+    "what": "MOST ASKED IN EXAM: Leverage Minimums & Backward Sums"
+  },
+  {
+    "t": 1281.559,
+    "band": 3,
+    "line_id": "N077",
+    "word": "From",
+    "what": "APRIL 2027 UPDATE: Gross Exposure & Foreign G-SIB Buffer"
+  },
+  {
+    "t": 1302.439,
+    "band": 3,
+    "line_id": "N078",
+    "word": "Before",
+    "what": "2026 UPDATE \u00b7 1 / 4: Quarterly Profit Rule (8 May 2026)"
+  },
+  {
+    "t": 1320.563,
+    "band": 3,
+    "line_id": "N079",
+    "word": "Second,",
+    "what": "2026 UPDATE \u00b7 2 / 4: IFR Discontinued (18 May 2026)"
+  },
+  {
+    "t": 1341.723,
+    "band": 3,
+    "line_id": "N080",
+    "word": "Third,",
+    "what": "2026 UPDATE \u00b7 3 / 4: Stage 1 & 2 ECL Provisions (Apr 2027)"
+  },
+  {
+    "t": 1360.903,
+    "band": 3,
+    "line_id": "N081",
+    "word": "Fourth,",
+    "what": "2026 UPDATE \u00b7 4 / 4: FY 2026\u201327 Dividend Bands"
+  },
+  {
+    "t": 1382.963,
+    "band": 3,
+    "line_id": "N081a",
+    "word": "Above",
+    "what": "ABOVE 8% + z: Rising Share of Adjusted Profit"
+  },
+  {
+    "t": 1393.423,
+    "band": 3,
+    "line_id": "N082",
+    "word": "Keep",
+    "what": "KEEP TWO TABLES SEPARATE: CCB Table vs Dividend Table"
+  },
+  {
+    "t": 1409.203,
+    "band": 3,
+    "line_id": "N085",
+    "word": "With",
+    "what": "CASE STUDY: Putting the Full Stack to Work"
+  },
+  {
+    "t": 1417.723,
+    "band": 3,
+    "line_id": "N086",
+    "word": "Meet",
+    "what": "HARBOUR BANK \u00b7 GIVEN: RWA \u20b950,000 Cr \u00b7 Non-D-SIB"
+  },
+  {
+    "t": 1434.343,
+    "band": 3,
+    "line_id": "N087",
+    "word": "Step",
+    "what": "HARBOUR \u00b7 STEP 1: Calculate CET1, Tier 1 & Total Ratios"
+  },
+  {
+    "t": 1458.963,
+    "band": 3,
+    "line_id": "N088",
+    "word": "Three",
+    "what": "STEP 1 ANSWER: 7.0% \u00b7 8.5% \u00b7 10.5%"
+  },
+  {
+    "t": 1479.043,
+    "band": 3,
+    "line_id": "N089",
+    "word": "Step",
+    "what": "HARBOUR \u00b7 STEP 2: Buffer Cap, Dividend & Shortfall"
+  },
+  {
+    "t": 1503.348,
+    "band": 3,
+    "line_id": "N090",
+    "word": "A-T",
+    "what": "STEP 2 ANSWER: 60% Retain \u00b7 Zero Dividend \u00b7 \u20b9500 Cr"
+  },
+  {
+    "t": 1538.143,
+    "band": 3,
+    "line_id": "N091",
+    "word": "Step",
+    "what": "HARBOUR \u00b7 STEP 3: Leverage Ratio Check"
+  },
+  {
+    "t": 1562.965,
+    "band": 3,
+    "line_id": "N092",
+    "word": "Four",
+    "what": "STEP 3 ANSWER: 3.70% \u00b7 Passes 3.5%, Fails 4.0%"
+  },
+  {
+    "t": 1577.103,
+    "band": 3,
+    "line_id": "N093",
+    "word": "Watch",
+    "what": "TWO CASE SLIPS: Avoid These Two Exam Traps"
+  },
+  {
+    "t": 1590.303,
+    "band": 3,
+    "line_id": "N094",
+    "word": "Now",
+    "what": "EXAM DRILL \u00b7 Q1 / 10: Premises Revaluation Reserve"
+  },
+  {
+    "t": 1607.523,
+    "band": 3,
+    "line_id": "N095",
+    "word": "Two",
+    "what": "EXAM DRILL \u00b7 Q2 / 10: Q1: \u20b9270 Cr \u00b7 Q2: Spot the False Statement"
+  },
+  {
+    "t": 1637.723,
+    "band": 3,
+    "line_id": "N096",
+    "word": "The",
+    "what": "EXAM DRILL \u00b7 Q3 / 10: Q2: 3rd False (7%) \u00b7 Q3: Total + CCB"
+  },
+  {
+    "t": 1655.363,
+    "band": 3,
+    "line_id": "N097",
+    "word": "Eleven",
+    "what": "EXAM DRILL \u00b7 Q4 / 10: Q3: 11.5% / 10.5% \u00b7 Q4: Not a D-SIB?"
+  },
+  {
+    "t": 1673.693,
+    "band": 3,
+    "line_id": "N098",
+    "word": "Axis",
+    "what": "EXAM DRILL \u00b7 Q5 / 10: Q4: Axis Bank \u00b7 Q5: Find Exposure"
+  },
+  {
+    "t": 1693.523,
+    "band": 3,
+    "line_id": "N099",
+    "word": "One",
+    "what": "EXAM DRILL \u00b7 Q6 / 10: Q5: \u20b91,80,000 Cr \u00b7 Q6: CCyB Indicator"
+  },
+  {
+    "t": 1711.423,
+    "band": 3,
+    "line_id": "N100",
+    "word": "The",
+    "what": "EXAM DRILL \u00b7 Q7 / 10: Q6: Credit-to-GDP \u00b7 Q7: Tier 2 Bond"
+  },
+  {
+    "t": 1735.183,
+    "band": 3,
+    "line_id": "N101",
+    "word": "Forty",
+    "what": "EXAM DRILL \u00b7 Q8 / 10: Q7: \u20b940 Cr \u00b7 Q8: Letter 'z' in 2026 Rules"
+  },
+  {
+    "t": 1751.703,
+    "band": 3,
+    "line_id": "N102",
+    "word": "The",
+    "what": "EXAM DRILL \u00b7 Q9 / 10: Q8: D-SIB Surcharge \u00b7 Q9: CET1 Shortfall"
+  },
+  {
+    "t": 1793.143,
+    "band": 3,
+    "line_id": "N102a",
+    "word": "Seven",
+    "what": "EXAM DRILL \u00b7 Q10 / 10: Q9: Short \u20b97.5 Cr \u00b7 Q10: RWA & Max AT1"
+  },
+  {
+    "t": 1837.578,
+    "band": 3,
+    "line_id": "N102b",
+    "word": "Two",
+    "what": "Q10 ANSWER: RWA \u20b935,000 Cr \u00b7 Max AT1 \u20b9525 Cr"
+  },
+  {
+    "t": 1856.363,
+    "band": 3,
+    "line_id": "N103",
+    "word": "Now",
+    "what": "CLOSING MAP \u00b7 1 / 5: Recall the Capital Stack"
+  },
+  {
+    "t": 1866.658,
+    "band": 3,
+    "line_id": "N104",
+    "word": "At",
+    "what": "BRANCH 1 LIT: Capital Stack & Minimums?"
+  },
+  {
+    "t": 1888.663,
+    "band": 3,
+    "line_id": "N105",
+    "word": "India",
+    "what": "BRANCH 2 LIT: Floor 5.5 \u00b7 7 \u00b7 9% + 2.5% CCB"
+  },
+  {
+    "t": 1912.163,
+    "band": 3,
+    "line_id": "N106",
+    "word": "The",
+    "what": "BRANCH 3 LIT: CCyB & D-SIB Surcharges"
+  },
+  {
+    "t": 1932.583,
+    "band": 3,
+    "line_id": "N107",
+    "word": "Beside",
+    "what": "BRANCH 4 LIT: Unweighted Leverage Ratio"
+  },
+  {
+    "t": 1942.743,
+    "band": 3,
+    "line_id": "N108",
+    "word": "So",
+    "what": "COMPLETE MIND MAP: Full Basel III Capital Picture"
+  },
+  {
+    "t": 1954.443,
+    "band": 3,
+    "line_id": "N109",
+    "word": "One",
+    "what": "CARRY INTO NEXT CLASS: One Quick Calculation"
+  },
+  {
+    "t": 1971.783,
+    "band": 3,
+    "line_id": "N110",
+    "word": "Coming",
+    "what": "NEXT CLASS: Loan Risk Weights"
+  },
+  {
+    "t": 1979.203,
+    "band": 3,
+    "line_id": "N111",
+    "word": "That",
+    "what": "OFFICEROS: See you in the next class"
+  }
+]
