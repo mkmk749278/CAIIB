@@ -27,7 +27,7 @@ N003 · First two amounts out of the past, because they still sit in the options
 N004 · The amendment of twenty sixteen removed it. You know from last time what hurts today instead. What can a bank not do, if it hasn't filed?
 > 2 C: "Since the 2016 amendment: s. 27 omitted · today's price for not filing = ?" · H: 6 s
 
-N005 · It can't enforce. No entry, no glue. That's worse than five thousand rupees.
+N005 · It can't enforce. No entry, no notice on the gate. That's worse than five thousand rupees.
 > 2 C: "NO ENFORCEMENT, s. 26D"
 
 N006 · The second old amount was for a reconstruction company that didn't obey the RBI. Five lakh, and ten thousand a day. That's gone too. So if an option gives you one of these old amounts, cross it out.
