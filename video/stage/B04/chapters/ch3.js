@@ -65,7 +65,10 @@
       }
       let out = heading('Two Layers of Capital', '', 1);
       out += card({ x: 120, y: 170, w: 1040, h: 185, head: 'Tier 1 — Core Cushion', body: t >= t41b ? 'Equity · Reserves · PNCPS' : 'Core capital', tone: 'gold', p: step(t, t41), dim: t >= t42 });
-      out += card({ x: 120, y: 395, w: 1040, h: 185, head: 'Tier 2 — Supplement', body: 'Provisions · Hybrids · Reval · Sub debt', tone: 'teal', p: step(t, t42) });
+      out += card({ x: 120, y: 385, w: 1040, h: 84, head: 'Tier 2 — Supplement', tone: 'teal', p: step(t, t42) });
+      [['Provisions', 'General', 513.12], ['Hybrids', 'Debt + equity', 514.42], ['Revaluation', 'Reserves', 517.36], ['Sub debt', 'After deposits', 518.82]].forEach(([head, body, at], i) => {
+        out += card({ x: 120 + i * 265, y: 485, w: 245, h: 125, head, body, tone: 'teal', p: step(t, at) });
+      });
       return out;
     }
 
