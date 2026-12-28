@@ -117,7 +117,7 @@ N048: A newspaper reports that a bank has written off three hundred crore. Your 
 N049: No. They still owe it.
 
 **Molakalmuru, Jinigi Commercial Bank**
-N050: Now some practice. In Molakalmuru, Kavana of Jinigi Commercial Bank is sorting her files into rooms.
+N050: In Molakalmuru, Kavana of Jinigi Commercial Bank is sorting her files into rooms.
 N051: A car loan has been N-P-A for eleven months. In which room is it?
 (pause 6 seconds)
 N052: Substandard.
@@ -234,7 +234,7 @@ N048: A colleague looks for the provision for healthy loans in schedule nine, wi
 N049: In schedule five.
 
 **Madhugiri, Jayamangali Commercial Bank**
-N050: Now some practice. In Madhugiri, Namratha of Jayamangali Commercial Bank is doing the last pages before the year closes.
+N050: In Madhugiri, Namratha of Jayamangali Commercial Bank is doing the last pages before the year closes.
 N051: A house loan of thirty lakh has been late since November. It is the end of March, and the house is worth more. How much does she put aside?
 (pause 13 seconds)
 N052: It is substandard. Four lakh fifty thousand.
@@ -361,7 +361,7 @@ N056: Is it right that the bank cannot touch the guarantor?
 N057: No. It can.
 
 **Magadi, Kanva Commercial Bank**
-N058: Now some practice. In Magadi, Inchara of Kanva Commercial Bank is responsible for the recovery agents.
+N058: In Magadi, Inchara of Kanva Commercial Bank is responsible for the recovery agents.
 N059: A new company offers nine people, two of them without the certificate. How many may work?
 (pause 7 seconds)
 N060: Seven, if the police check is clean.
@@ -476,7 +476,7 @@ N048: In which of the two can someone be ordered to pay, although he says no?
 N049: In the tribunal.
 
 **Hoskote, Pinakini Commercial Bank**
-N050: Now some practice. In Hoskote, Meghana of Pinakini Commercial Bank has four cases on her desk.
+N050: In Hoskote, Meghana of Pinakini Commercial Bank has four cases on her desk.
 N051: A shop owner owes eighteen lakh, and is ready to agree on twelve. Where does she go with him?
 (pause 7 seconds)
 N052: To the Lok Adalat.
@@ -603,7 +603,7 @@ N055: And the seven?
 N056: For the newspapers.
 
 **Yelandur, Suvarnavathi Commercial Bank**
-N057: Now some practice. In Yelandur, Bhoomika of Suvarnavathi Commercial Bank has a sad case. A house loan, unpaid.
+N057: In Yelandur, Bhoomika of Suvarnavathi Commercial Bank has a sad case. A house loan, unpaid.
 N058: The borrower has vanished, and before that he sold the house secretly, to a man we shall call X. X lives in it and says, I have paid. Is the bank's right gone?
 (pause 9 seconds)
 N059: No. The mortgage stays on the house, whoever lives in it.
@@ -860,7 +860,7 @@ N066: And if the M-I-S does not work properly at all? The answer is not hiring n
 N067: The committee will bring all the bank's data into one central store called a data warehouse, have it checked when it is typed in, and train the staff.
 
 **Chikodi, Dudhganga Commercial Bank**
-N068: Now some practice. In Chikodi, Pallavi of Dudhganga Commercial Bank has had a new M-I-S since Monday, and nobody likes it.
+N068: In Chikodi, Pallavi of Dudhganga Commercial Bank has had a new M-I-S since Monday, and nobody likes it.
 N069: The cashiers say, nobody asked us before. Which factor is this, by its book name?
 (pause 7 seconds)
 N070: Humanistic, lack of participation by the users.

@@ -66,6 +66,7 @@ class · line
 OLD: exact words
 NEW: words to speak (no fact, number or date changed; never give away an answer before its pause)
 ```
+Repair faults first: a question without its answer, a broken promise between classes, a word used before it is explained, a rule that contradicts another class, a sentence nobody would say. NEW is the whole line, as a warm teacher says it: full sentences, no lists of bare figures, no slashes or symbols, no instruction to us. Leave a line alone if it is only a matter of taste. The pictures' maps are not to be repaired here.
 {last}
 ## The classes
 '''

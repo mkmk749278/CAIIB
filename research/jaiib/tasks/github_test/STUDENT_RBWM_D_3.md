@@ -115,7 +115,7 @@ N047: And if a non-resident works in Pune for a month, is the salary of that mon
 N048: Yes, because it was earned in India.
 
 **Cherla, Taliperu Commercial Bank**
-N049: Now some practice. In Cherla, Anvesh of Taliperu Commercial Bank has three passports in front of him.
+N049: In Cherla, Anvesh of Taliperu Commercial Bank has three passports in front of him.
 N050: A teacher left India for a job in Kuwait on the first of September. This year he was here for a hundred and fifty-three days. What is his status?
 (pause 8 seconds)
 N051: Non-resident. He left for a job, so only the hundred and eighty-two days count.
@@ -243,7 +243,7 @@ N055: A man has a loss of three and a half lakh from his house, and he has a sal
 N056: Two lakh rupees.
 
 **Khanapur, Kadam Commercial Bank**
-N057: Now some practice. In Khanapur, a customer empties an envelope full of slips in front of Varshini of Kadam Commercial Bank.
+N057: In Khanapur, a customer empties an envelope full of slips in front of Varshini of Kadam Commercial Bank.
 N058: He has interest on a deposit, a dividend, a gift of three lakh from his father, and ninety thousand rupees from cotton on his own field. Which two of these are taxed under other sources?
 (pause 11 seconds)
 N059: The interest and the dividend.
@@ -365,7 +365,7 @@ N054: At what rate does a foreign company pay income tax today?
 N055: Thirty-five per cent.
 
 **Bhainsa, Suddavagu Commercial Bank**
-N056: Now some practice. In Bhainsa, Nikitha of Suddavagu Commercial Bank has four tax questions waiting at her counter, all under the new regime.
+N056: In Bhainsa, Nikitha of Suddavagu Commercial Bank has four tax questions waiting at her counter, all under the new regime.
 N057: A teacher has a salary of twelve lakh sixty thousand. How much tax does he pay?
 (pause 9 seconds)
 N058: Nothing. After the standard deduction his income is below twelve lakh.
@@ -488,7 +488,7 @@ N052: Now back to inheriting a house. Suppose a daughter inherits a house in Mar
 N053: The sale in October.
 
 **Mulugu, Akeru Commercial Bank**
-N054: Now some practice. In Mulugu, Srinidhi of Akeru Commercial Bank goes through a customer's receipts. The customer is in the old regime.
+N054: In Mulugu, Srinidhi of Akeru Commercial Bank goes through a customer's receipts. The customer is in the old regime.
 N055: He paid one lakh into the Public Provident Fund, and seventy thousand in school fees for two children. How much can he deduct under eighty C?
 (pause 8 seconds)
 N056: One and a half lakh.
@@ -624,7 +624,7 @@ N063: Long-term.
 N064: One more special case. If fire or a flood destroys a house, the money from the insurance also counts as a capital gain. It is taxed in the year in which it comes.
 
 **Sangareddy, Haldi Commercial Bank**
-N065: Now some practice. In Sangareddy, a customer of Haldi Commercial Bank has sold many things this year. Tejasvi helps him with the tax.
+N065: In Sangareddy, a customer of Haldi Commercial Bank has sold many things this year. Tejasvi helps him with the tax.
 N066: He sold gold after three years, with a gain of eight lakh. How much tax is that, before the cess?
 (pause 9 seconds)
 N067: One lakh rupees.
@@ -762,7 +762,7 @@ N062: And somebody sells shares, and builds a house with the money. Which sectio
 N063: Fifty-four F.
 
 **Narsapur, Pillaperu Commercial Bank**
-N064: Now some practice. In Narsapur, sellers come to Hrithik of Pillaperu Commercial Bank with their questions.
+N064: In Narsapur, sellers come to Hrithik of Pillaperu Commercial Bank with their questions.
 N065: A woman sold a house with a gain of seventy lakh. After two months she puts sixty lakh into the bonds. How much of her gain is exempt?
 (pause 9 seconds)
 N066: Fifty lakh. That is the limit for the bonds.

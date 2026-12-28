@@ -130,7 +130,7 @@ N060: Her brother has her power of attorney. Suppose she dies on a Monday, and o
 N061: No. The power of attorney ended with her death.
 
 **Ichchapuram, Bahuda Commercial Bank**
-N062: Now some practice. In Ichchapuram, an old schoolmaster has brought all his papers to Yashaswini of Bahuda Commercial Bank.
+N062: In Ichchapuram, an old schoolmaster has brought all his papers to Yashaswini of Bahuda Commercial Bank.
 N063: His deposit pays six per cent. In how many years will it double?
 (pause 6 seconds)
 N064: In twelve years.
@@ -253,7 +253,7 @@ N056: Vanajakshi is sixty-one, and above all she wants to sleep well. To which o
 N057: She is a conservative investor.
 
 **Tekkali, Gomukhi Commercial Bank**
-N058: Now some practice. In Tekkali, a salt merchant has four questions for Sampath of Gomukhi Commercial Bank.
+N058: In Tekkali, a salt merchant has four questions for Sampath of Gomukhi Commercial Bank.
 N059: He bought a share for five hundred rupees, and sold it for five hundred and forty. He also got ten rupees of dividend. What is his return, in per cent?
 (pause 9 seconds)
 N060: Ten per cent.
@@ -383,7 +383,7 @@ N056: A cement company wants to raise capital. Who does this work, the portfolio
 N057: The investment banker.
 
 **Narasannapeta, Peddagedda Commercial Bank**
-N058: Now some practice. In Narasannapeta, a brick maker who wants to grow has some questions for Dilip of Peddagedda Commercial Bank.
+N058: In Narasannapeta, a brick maker who wants to grow has some questions for Dilip of Peddagedda Commercial Bank.
 N059: He needs money for a second kiln, but he wants no new partners. Should he sell shares, or take a loan?
 (pause 6 seconds)
 N060: Take a loan.
@@ -632,7 +632,7 @@ N057: A share has a beta of zero point five. The market falls by twenty per cent
 N058: By about ten per cent.
 
 **Utnoor, Peddavagu Commercial Bank**
-N059: Now some practice. In Utnoor, Siddharth of Peddavagu Commercial Bank goes through the portfolio of a customer with her.
+N059: In Utnoor, Siddharth of Peddavagu Commercial Bank goes through the portfolio of a customer with her.
 N060: She holds the shares of three banks. I have diversified, she says. Is she right?
 (pause 6 seconds)
 N061: Not really. All three belong to one industry, so they move together.
@@ -754,7 +754,7 @@ N053: Now let us check that advance-tax rule: the tax of a shop for the year is 
 N054: Thirty thousand.
 
 **Asifabad, Vattivagu Commercial Bank**
-N055: Now some practice. In Asifabad, Srija of Vattivagu Commercial Bank helps customers at a table with a sign, tax questions.
+N055: In Asifabad, Srija of Vattivagu Commercial Bank helps customers at a table with a sign, tax questions.
 N056: An old form says, assessment year twenty twenty-four to twenty-five. In which year was that income earned?
 (pause 7 seconds)
 N057: In twenty twenty-three to twenty-four.

@@ -131,7 +131,7 @@ N061: Blockchain.
 N062: So far the technology worked for the bank. The last page of the catalogue is for customers with savings. There are robo-advisors, programs that ask a few questions and invest the money automatically. They are cheap and work round the clock, though for a complicated inheritance, you still need a human advisor.
 
 **Koilkuntla, Kundu Commercial Bank**
-N063: Now some practice. In Koilkuntla, Vamsi of Kundu Commercial Bank has got the task of finding a new loan program.
+N063: In Koilkuntla, Vamsi of Kundu Commercial Bank has got the task of finding a new loan program.
 N064: Mrs Pinto, the manager, says, install it in one branch first, then we will see whether we need it. What should come first?
 (pause 6 seconds)
 N065: The feasibility study.
@@ -257,7 +257,7 @@ N057: Of the two crore, half a crore was used. Later the borrowers pay after all
 N058: One and a half crore.
 
 **Madhira, Munneru Commercial Bank**
-N059: Now some practice. In Madhira, Sravani of Munneru Commercial Bank checks a new partner, a company with a loan app.
+N059: In Madhira, Sravani of Munneru Commercial Bank checks a new partner, a company with a loan app.
 N060: The partner wants the instalments into its own account first, and will pass them on each Friday. What does she say?
 (pause 6 seconds)
 N061: No. Straight to the bank.
@@ -375,7 +375,7 @@ N052: The big company goes bankrupt after two months. Must Sudeep pay the money 
 N053: No. He sold the bill without recourse.
 
 **Kusumanchi, Paleru Commercial Bank**
-N054: Now some practice. In Kusumanchi, Harika of Paleru Commercial Bank has four customers on her list.
+N054: In Kusumanchi, Harika of Paleru Commercial Bank has four customers on her list.
 N055: The first one's aggregator statement shows eighty thousand, but his bank's own book shows eighteen thousand. Which one counts?
 (pause 7 seconds)
 N056: The bank's book.
@@ -496,7 +496,7 @@ N053: A tractor-selling app offers the farmer a loan right at the checkout scree
 N054: Embedded finance.
 
 **Devarakonda, Dindi Commercial Bank**
-N055: Now some practice. In Devarakonda, Akhila of Dindi Commercial Bank is putting up a small exhibition, seventy years of the bank.
+N055: In Devarakonda, Akhila of Dindi Commercial Bank is putting up a small exhibition, seventy years of the bank.
 N056: On the table lie a printing ledger machine, a photo of a branch on its own computers, and one of the central data room. In which order does she put the three names?
 (pause 9 seconds)
 N057: Ledger machine, branch automation, core banking.
@@ -622,7 +622,7 @@ N058: A machine gives lower limits to everyone from one part of the town, only b
 N059: Bias.
 
 **Sircilla, Manair Commercial Bank**
-N060: Now some practice. In Sircilla, among the weavers, Sahiti of Manair Commercial Bank has to decide which tool fits each job.
+N060: In Sircilla, among the weavers, Sahiti of Manair Commercial Bank has to decide which tool fits each job.
 N061: Each evening four hundred slips are copied into a table, always in the same way. Does she need a learning machine?
 (pause 6 seconds)
 N062: No. Automation is enough.
@@ -739,7 +739,7 @@ N051: The potter's kiln was washed away by the river. The dealer waits for the e
 N052: The potter.
 
 **Koratagere, Pampa Commercial Bank**
-N053: Now some practice. In Koratagere, Spoorthi of Pampa Commercial Bank has four names on her list this morning.
+N053: In Koratagere, Spoorthi of Pampa Commercial Bank has four names on her list this morning.
 N054: The first has been late for twenty-nine days. Which mark does she give?
 (pause 5 seconds)
 N055: S-M-A zero.

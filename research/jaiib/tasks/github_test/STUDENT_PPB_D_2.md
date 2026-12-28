@@ -119,7 +119,7 @@ N049: A small printer has waited for his money for five months. The bank says, h
 N050: No. The bank has a duty to him too.
 
 **Kovilpatti, Gundar Commercial Bank**
-N051: Now some practice. Give the flowers to Halamma. In Kovilpatti, where they make sweets from groundnuts, Valli of Gundar Commercial Bank has a cousin who loves shares.
+N051: Give the flowers to Halamma. In Kovilpatti, where they make sweets from groundnuts, Valli of Gundar Commercial Bank has a cousin who loves shares.
 N052: She knows from a file that a cotton firm will be sold. She says nothing to her cousin, but she buys five hundred shares for herself. Is that allowed?
 (pause 5 seconds)
 N053: No. That is insider trading.
@@ -371,7 +371,7 @@ N057: Two front desks. At one they chat about cricket, and the farmer waits. At 
 N058: The second one.
 
 **Tenkasi, Tamirabarani Commercial Bank**
-N059: Now some practice. Put the tiger back into the bag. In Tenkasi, below the cloudy hills, Rathna of Tamirabarani Commercial Bank must decide about people today.
+N059: Put the tiger back into the bag. In Tenkasi, below the cloudy hills, Rathna of Tamirabarani Commercial Bank must decide about people today.
 N060: Kathir sells the most policies. Four old people did not know what they had signed. The zonal office says, leave him alone, he is our best. What happens if she obeys?
 (pause 7 seconds)
 N061: The others learn that it is allowed.
@@ -501,7 +501,7 @@ N060: And it must be honest. Suppose an app hides the button "no" so well that e
 N061: No. It is a trick, and it is called a dark pattern.
 
 **Kangeyam, Amaravathi Commercial Bank**
-N062: Now some practice. Lock the screen before you go. In Kangeyam, Ponni has just joined the I-T department of Amaravathi Commercial Bank.
+N062: Lock the screen before you go. In Kangeyam, Ponni has just joined the I-T department of Amaravathi Commercial Bank.
 N063: Velan from sales wants the numbers of all rich customers for a car dealer. It is for a good price, he says. What does she answer?
 (pause 5 seconds)
 N064: No. The customers have not agreed.

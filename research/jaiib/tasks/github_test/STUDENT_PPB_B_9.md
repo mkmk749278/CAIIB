@@ -613,7 +613,7 @@ N033: What is the smallest share that the finance company must keep in each loan
 N034: Ten per cent.
 
 **Anjangaon, Shahanur Commercial Bank**
-N035: Now some practice, under another tree. In Anjangaon, where they grow betel leaves, Prachi of Shahanur Commercial Bank sits on the ground with a notebook.
+N035: Under another tree. In Anjangaon, where they grow betel leaves, Prachi of Shahanur Commercial Bank sits on the ground with a notebook.
 N036: Meena and her husband Suresh earn two lakh eighty thousand a year together. Can they get a microfinance loan?
 (pause 6 seconds)
 N037: Yes. It is below three lakh.

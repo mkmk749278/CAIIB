@@ -118,7 +118,7 @@ N052: Fifty thousand rupees. The thirty days ended on the thirty-first of March,
 N053: Along with returning the deeds, the bank must also remove its entry from CERSAI.
 
 **Anandapuram, Rajulagedda Commercial Bank**
-N054: Now some practice. In Anandapuram, Vaishnavi of Rajulagedda Commercial Bank gets four questions at her counter.
+N054: In Anandapuram, Vaishnavi of Rajulagedda Commercial Bank gets four questions at her counter.
 N055: A deed was signed seven months ago, and it was never registered. There was a good reason for the delay. Can it still be registered?
 (pause 7 seconds)
 N056: Yes, but with a fine.
@@ -256,7 +256,7 @@ N059: Almost twenty-two per cent.
 N060: If a mutual fund brings only eight per cent, it is better for him to wait.
 
 **Kandukur, Manneru Commercial Bank**
-N061: Now some practice. In Kandukur, Revathi of Manneru Commercial Bank calculates with a groundnut trader.
+N061: In Kandukur, Revathi of Manneru Commercial Bank calculates with a groundnut trader.
 N062: He deposits two lakh rupees at ten per cent compound interest, for two years. How much will he have at the end?
 (pause 9 seconds)
 N063: Two lakh forty-two thousand rupees.
@@ -389,7 +389,7 @@ N061: It is worth about one lakh seven thousand. That is seven thousand more tha
 N062: And if the machine can still be sold at the very end? That amount is called the terminal value. We bring it back to today's value too, and add it.
 
 **Kondapi, Paluru Commercial Bank**
-N063: Now some practice. In Kondapi, three savers and the manager have questions for Nithya of Paluru Commercial Bank.
+N063: In Kondapi, three savers and the manager have questions for Nithya of Paluru Commercial Bank.
 N064: A deposit pays six per cent a year, compounded half-yearly. By what number do you multiply, and how many times in a year?
 (pause 8 seconds)
 N065: By one point zero three, two times.
@@ -526,7 +526,7 @@ N060: When he pays only this pre-E-M-I interest, does his debt become smaller?
 N061: No. He has not paid back any principal.
 
 **Karempudi, Naguleru Commercial Bank**
-N062: Now some practice. In Karempudi, Sushma of Naguleru Commercial Bank has a loan for a shoemaker. It is one lakh rupees, at ten per cent, for one year.
+N062: In Karempudi, Sushma of Naguleru Commercial Bank has a loan for a shoemaker. It is one lakh rupees, at ten per cent, for one year.
 N063: His instalment is eight thousand seven hundred and ninety-two rupees. How much of the first instalment is interest?
 (pause 10 seconds)
 N064: Eight hundred and thirty-three rupees.
@@ -659,7 +659,7 @@ N058: In which country did sellers need a home information pack?
 N059: In England and Wales.
 
 **Rapur, Kandaleru Commercial Bank**
-N060: Now some practice. In Rapur, Aparna of Kandaleru Commercial Bank checks the reports of valuers.
+N060: In Rapur, Aparna of Kandaleru Commercial Bank checks the reports of valuers.
 N061: A house brings in a net rent of four lakh rupees a year, and the rate is eight per cent. What is its value?
 (pause 14 seconds)
 N062: Fifty lakh.

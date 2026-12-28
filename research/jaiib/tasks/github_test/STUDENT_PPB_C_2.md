@@ -610,7 +610,7 @@ N054: He has written a letter, it took three days too long, and he owed nothing.
 N055: One thousand five hundred rupees.
 
 **Ajaigarh, Ken Commercial Bank**
-N056: Now some practice. Take the cards with you to another desk. In Ajaigarh, below an old fort, Deepali of Ken Commercial Bank has a line of people with cards.
+N056: Take the cards with you to another desk. In Ajaigarh, below an old fort, Deepali of Ken Commercial Bank has a line of people with cards.
 N057: Parvez paid by tapping at a restaurant, and lost the card an hour later. He fears that somebody can buy a motorcycle with it by tapping. Can that happen in one payment?
 (pause 7 seconds)
 N058: No. Above five thousand rupees the PIN is needed. He should block it all the same, at once.
@@ -725,7 +725,7 @@ N048: Vidya types her password, and after that her PIN. Are those two proofs of 
 N049: No. She knows both. It is only one kind, twice.
 
 **Nathdwara, Banas Commercial Bank**
-N050: Now some practice. Finish your cake, we have to travel. In Nathdwara, where pilgrims pay with phones, Gurpreet of Banas Commercial Bank has four customers with the same kind of questions.
+N050: Finish your cake, we have to travel. In Nathdwara, where pilgrims pay with phones, Gurpreet of Banas Commercial Bank has four customers with the same kind of questions.
 N051: Champalal sells flowers. He has a small wallet for twenty-five months, and suddenly nothing can be put in. Why?
 (pause 7 seconds)
 N052: Because he has not given his full K-Y-C papers within twenty-four months.

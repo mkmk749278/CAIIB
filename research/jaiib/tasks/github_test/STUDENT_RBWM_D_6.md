@@ -141,7 +141,7 @@ N065: Sinking funds are not only for buildings. A town that has borrowed money w
 N066: Because that money is set aside and invested outside, in the balance sheet it is shown as sinking fund investment.
 
 **Narasaraopet, Ongeru Commercial Bank**
-N067: Now some practice. Let us step out of Bhadra Bank for a quick branch drill: in Narasaraopet, Jahnavi of Ongeru Commercial Bank looks at an oil press that costs fifteen lakh rupees.
+N067: Let us step out of Bhadra Bank for a quick branch drill: in Narasaraopet, Jahnavi of Ongeru Commercial Bank looks at an oil press that costs fifteen lakh rupees.
 N068: Its scrap value is three lakh, and its life is eight years. By the straight line method, how much is the depreciation for one year?
 (pause 9 seconds)
 N069: One lakh fifty thousand rupees.
@@ -277,7 +277,7 @@ N065: Must Venkoba pay income tax on his monthly payments from the bank?
 N066: No. They are a loan.
 
 **Udayagiri, Boggeru Commercial Bank**
-N067: Now some practice. Let us step into another branch for practice: in Udayagiri, a widow of sixty-eight, who lives in her own house, sits in front of Sahithi of Boggeru Commercial Bank.
+N067: Let us step into another branch for practice: in Udayagiri, a widow of sixty-eight, who lives in her own house, sits in front of Sahithi of Boggeru Commercial Bank.
 N068: Her building has only fourteen years of life left. Can she get a reverse mortgage on it?
 (pause 6 seconds)
 N069: No. It needs at least twenty years.

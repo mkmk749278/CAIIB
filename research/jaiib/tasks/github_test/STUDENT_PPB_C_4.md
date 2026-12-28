@@ -128,7 +128,7 @@ N059: Google Glass, a smartwatch, a wall clock. Which one is not a wearable?
 N060: The wall clock.
 
 **Akhnoor, Tawi Commercial Bank**
-N061: Now some practice. Put the phone down, Kaveri will wait. In Akhnoor, near the old fort, Shamima of Tawi Commercial Bank has to choose machines for the coming year.
+N061: Put the phone down, Kaveri will wait. In Akhnoor, near the old fort, Shamima of Tawi Commercial Bank has to choose machines for the coming year.
 N062: Four banks want one common list of customers' papers, that none of them can change secretly. What do they need?
 (pause 6 seconds)
 N063: A blockchain, a permissioned one.
@@ -253,7 +253,7 @@ N054: A file reached us with two lines missing, even though nobody read it. What
 N055: Integrity.
 
 **Rangpo, Teesta Commercial Bank**
-N056: Now some practice, up in the mountains. In Rangpo, where the lorries wait for the bridge, Pema of Teesta Commercial Bank has four questions on her desk.
+N056: Up in the mountains. In Rangpo, where the lorries wait for the bridge, Pema of Teesta Commercial Bank has four questions on her desk.
 N057: Bimala, her senior, wants to ask the core banking system itself how loans have grown in the last fifteen years. What does Pema propose?
 (pause 6 seconds)
 N058: To ask the data warehouse. Otherwise the counters freeze again.
@@ -482,7 +482,7 @@ N044: Puttamma's cousin has typed his code into a false page. What is the first 
 N045: He calls the bank and one nine three zero, at once.
 
 **Namchi, Rangit Commercial Bank**
-N046: Now some practice. Up in the mountains the same hooks hang in the water. In Namchi, Dawa of Rangit Commercial Bank keeps a board with the best lies of the week.
+N046: Up in the mountains the same hooks hang in the water. In Namchi, Dawa of Rangit Commercial Bank keeps a board with the best lies of the week.
 N047: Yangchen got a text message from a parcel service, with a link, five rupees to pay. Which name does Dawa write under it?
 (pause 5 seconds)
 N048: Smishing.

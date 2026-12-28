@@ -1,0 +1,206 @@
+# STUDENT_ABM_B_12: the whole subject as a student · B13 to B13
+
+Save your answer as `research/jaiib/tasks/github_test/answers/STUDENT_ABM_B_12.md` on your own branch (`gemini/listen-1` or `gemini/listen-2`). First line: `Listener: Gemini <number> · Model: <model>`.
+**This is part 12 of 14 of Module B. Do the parts in order.** First read your own answers to the earlier parts of this module on your branch, so that you hear what comes again.
+
+## Who you are
+You are a bank officer in a town branch, a science graduate, 29, first attempt at **CAIIB Advanced Bank Management (ABM)** in May 2027. You listen on your phone after work, one class after the other, tired, with earphones. You have failed one exam before because a paid course was boring. You owe the teacher nothing.
+These are the spoken words of the classes, in course order. `(pause)` is time for you to think. `[MIND MAP ON SCREEN]` is all you know of the pictures.
+Read every class from the first to the last word, in order. Write from memory first, then look up the exact lines.
+
+## Be strict
+9 or 10: I would tell my colleagues tonight. 8: good, I go on without thinking. 7: fine, but my hand goes to another app. 6 or less: I would stop. Do not be kind and do not invent: praise without a quoted line counts for nothing, and so does blame.
+If a class is really good, say so in one line and go on.
+
+## Write
+### 1. My diary
+For each class 3 to 5 lines: what I still know an hour later (no looking up), where my mind went away (line number), what I had to hear twice, and how I felt at the end.
+
+### 2. Scores
+One ```csv block, first row exactly: `class,easy to learn,live lecture feel,interest,trust,ready for exam questions,mind map helps`
+Scores 1 to 10. **Live lecture feel**: does somebody stand in front of me and think with me (10), or is a text being read to me (1)? **Mind map helps**: could I revise the class tomorrow from the map and its words alone? No map: write 0.
+
+### 3. The AI and script test
+A colleague hears ten minutes and says: "This is a script, read by a machine." Which lines would they quote? Give up to 15 of the worst in this part: line number, the exact words, what gives it away (a phrase that comes in every class, a too tidy list of three, a slogan, stiff English, a false joke, a question nobody would ask), and how a good Indian teacher would say it, with the same facts.
+One ```csv block, first row exactly: `class,line,words,what gives it away,better`
+
+### 4. The same again
+What did I hear again and again **across the classes**: openings, goodbyes, ways to ask, ways to praise, ways to announce a trap or a pause, the same story shape? Quote it with the classes. This is the most important part: only you hear the classes one after the other.
+
+### 5. Trust
+Where did I doubt the teacher? A figure that differs from an earlier class, a rule without a reason, a promise not kept ("we will see later" and it never came), a topic used before it was taught. Quote both places.
+
+### 6. From class to class
+Does each class lead into the next? Where does the order feel wrong, and which class could I skip without loss?
+
+### 7. Fixes
+At most 15 for this part, the ones that matter most, as
+```
+class · line
+OLD: exact words
+NEW: words to speak (no fact, number or date changed; never give away an answer before its pause)
+```
+Repair faults first: a question without its answer, a broken promise between classes, a word used before it is explained, a rule that contradicts another class, a sentence nobody would say. NEW is the whole line, as a warm teacher says it: full sentences, no lists of bare figures, no slashes or symbols, no instruction to us. Leave a line alone if it is only a matter of taste. The pictures' maps are not to be repaired here.
+
+## The classes
+
+### Class B13: Is Every Quarrel Bad? Conflict: Concept, Types, Reasons, and Phases
+
+**Warm-up**
+N001: Two days before quarter-end at Narmada Bank's Rajkot branch, Jignesh from business development drops a two-crore working-capital file onto the credit desk and asks for same-day disbursement.
+N002: Madhavi, the credit appraisal officer, flips through the folder and slides it right back. The borrower's stock statements are three months old, and she refuses to sign until fresh numbers arrive.
+N003: Voices rise across the open floor. Jignesh says credit is killing the branch's quarterly target, and Madhavi replies that rushing an unchecked file is how a standard loan turns into a non-performing asset, or NPA.
+N004: Good to have you in class today. Last time we mapped competencies and used Behavioural Event Interviews to place capable officers on the right desks. Yet even when two officers are skilled and well chosen, clashes like this happen every week.
+N005: That brings us straight to the question we carried out of our last class: is every quarrel inside a bank bad, and how does a quiet disagreement grow into an open fight? By the end of this class, you will be able to judge whether a conflict helps or harms a branch, classify its type and structural cause, and trace its exact stages across every framework the exam tests.
+
+**Chapter 1 · What Conflict Is, Three Views, and Functional Versus Dysfunctional**
+N006: Before anyone raises a voice, ask a simpler question: what actually makes this a conflict?
+N007: Conflict is the process in which one person or group perceives that another has blocked, or is about to block, something they care about — their goal, their plan, or their standard of work.
+N008: Notice how common this is in real management life. A classic textbook study found that top and middle managers spend approximately twenty per cent of their working time dealing with some form of conflict.
+N009: That is one full working day out of every five. And conflict is not a rare accident. As communication scholars Joyce Hocker and William Wilmot observed, conflict is universal and inevitable whenever human beings work together.
+N010: Just as important, conflict is not always a sign of a poor relationship. Even a strong, healthy branch team will disagree when deadlines tighten and stakes are high.
+N011: Now notice one single word in our definition that has come up in past exams: perception. Conflict lives in how people interpret what happened, not merely in the bare words spoken.
+N012: Suppose the branch manager sends one short message to two officers: please tighten your file checks this week. One officer nods calmly and treats it as routine guidance. The other feels personally accused and snaps back.
+N013: Same sentence, completely different reaction. Why did conflict start with the second officer and not the first? Because a person's reaction to conflict is driven by perception — how they read the intent behind the remark.
+N014: Now walk back to our Rajkot credit desk. Three managers overhear Jignesh and Madhavi arguing over that two-crore file, and each manager sees that same quarrel through a completely different lens.
+N015: First is Dilip, the senior branch manager. He hurries over, lowers his voice sharply, and says, stop this immediately. A good branch has no arguments. Conflict means poor communication, lack of trust, and weak discipline.
+N016: Dilip is speaking the Traditional view of conflict, which dominated management thinking up to the nineteen forties. Under this view, every quarrel is destructive and must be stamped out at once.
+N017: Next is Zoya, the operations manager. She pulls Dilip aside and says, relax, you cannot put twenty people in one branch and expect silence. Conflict is natural and bound to happen. Accept it, live with it, and calm them down.
+N018: Zoya is speaking the Human Relations view, also called the behavioural view, which held sway from the late nineteen forties through the mid-nineteen seventies. It recognised that conflict is inevitable and cannot always be eliminated, and even began to see that it might sometimes help.
+N019: Then Rustom, the visiting regional credit head, steps in with a third view. He says, wait. If nobody ever questions a rushed quarter-end loan, this branch will sleepwalk into bad debt. Keep a healthy level of debate alive so people challenge weak assumptions, and step in only if it turns nasty.
+N020: Rustom is speaking the Interactionist view, the modern view accepted today. A completely peaceful team can grow sleepy and blind to risk. Keep all three views in one line. Traditional: suppress it. Human Relations: accept it. Interactionist: channel it.
+N021: Rustom's point splits every workplace quarrel into two sharply different kinds: Functional conflict and Dysfunctional conflict.
+N022: Functional conflict is constructive. When Jignesh and Madhavi debate the missing stock statements, the disbursement slows by two days, but the borrower submits fresh figures, an inventory shortfall is spotted, and the bank avoids a future non-performing asset. The conflict improved the decision.
+N023: Dysfunctional conflict is destructive. If Jignesh starts calling Madhavi lazy in the canteen and Madhavi deliberately sits on Jignesh's clean files for a week, energy drains away from customers, trust breaks, and branch performance drops.
+N024: Now imagine the other extreme, where conflict is zero. People nod along to every weak proposal just to stay polite — apathy sets in, and performance stays low there too.
+N025: Picture an upside-down U. This is the inverted-U curve, adapted from David Brown: too little conflict breeds complacency, moderate functional conflict drives peak performance, and excessive dysfunctional conflict wrecks the team.
+N026: So the real job of a bank manager is never to push conflict to zero. It is to protect functional debate while stopping dysfunctional hostility.
+N027: Let us check that idea right away. A senior officer says in a meeting: disagreements are a natural part of any branch; we cannot avoid them, so we should simply accept that they happen. Which of the three views of conflict is she stating — Traditional, Human Relations, or Interactionist?
+(pause 5 seconds)
+N028: The Human Relations view. Traditional would try to stamp it out completely, while Interactionist goes further and actively encourages a minimum level of healthy debate to prevent complacency.
+
+**Chapter 2 · Types of Conflict: Inside One Head, Between People, and Across Teams**
+N029: After lunch, Rustom sits down with the branch staff to untangle what is actually happening, because calling everything "a fight" hides the real problem. You can classify conflict in three practical ways. Ask how many people are involved. Ask what the clash is about. And ask where it sits, in goals, ideas, feelings or behaviour.
+N030: Start with how many people are involved — the four levels of conflict. And the first level needs only one person.
+[MIND MAP ON SCREEN: 4 levels appear: Intrapersonal · Interpersonal · Intergroup · Interorganisational [F5]]
+N031: Meet Tariq, a bright Scale Two officer sitting quietly in the corner of the Rajkot branch. Nobody is arguing with him, yet he has not slept well all week. His conflict is entirely inside his own mind. That is Intrapersonal conflict.
+N032: Psychologist Kurt Lewin showed that intrapersonal conflict takes three classic shapes, and each feels different in your chest.
+N033: First, imagine Tariq receives two dream transfer offers on the very same morning: foreign exchange dealing in Mumbai or corporate credit in Bengaluru. He wants both, yet he can accept only one. Choosing between two positive, mutually exclusive goals is Approach–Approach conflict.
+N034: Second, imagine a harder week. The zone tells Tariq he must either take an unpopular remote recovery posting for a year or forfeit his promotion eligibility for two cycles. Both choices hurt, yet he must pick one. Choosing between two unpleasant options is Avoidance–Avoidance conflict.
+N035: Third is what Tariq is actually facing today. He has been offered a fast-track promotion to Surat. The higher pay and leadership role pull him forward, while leaving his ageing parents in Rajkot pulls him back. One single choice carries both a strong positive and a strong negative. That is Approach–Avoidance conflict.
+N036: Do not let an exam option fool you into thinking Approach–Avoidance happens between two colleagues. All three of Lewin's shapes happen inside one single officer's head.
+N037: Keep all three straight in one line: Two goods, two bads, one mixed bag — Approach, Avoidance, Both.
+N038: Now widen the circle from one person to two. Jignesh and Madhavi disagreeing face to face over that loan file is Interpersonal conflict — between two individuals. Because only two people stand opposite each other, it can turn personal very quickly.
+N039: Widen it again. By evening, Jignesh's entire sales team is grumbling that credit officers never care about targets, while Madhavi's credit team is grumbling that sales officers never check documents. That is Intergroup conflict — between two teams or departments, where an "us against them" wall builds up.
+N040: And when two separate institutions clash — say Narmada Bank and another lender disagreeing over collateral sharing in a consortium loan — that is Interorganisational conflict.
+N041: Now look at the second lens, which past exams also ask about: what is the quarrel actually about? Harvard's Program on Negotiation groups workplace conflict into three clear types — Task, Relationship, and Value.
+[MIND MAP ON SCREEN: 3 cards appear: Task Conflict · Relationship Conflict · Value Conflict [F7]]
+N042: Task conflict is about the work itself: work assignments, loan procedures, resource allocation, or how to read a borrower's stock statement. Jignesh and Madhavi's original dispute over three-month-old stock figures is Task conflict — and when kept respectful, it is the kind most likely to stay functional.
+N043: Relationship conflict comes from interpersonal friction — personality clashes, abrupt tone, or working-style irritation that has nothing to do with the loan itself. If Madhavi resents Jignesh's loud manner and Jignesh feels she talks down to him, that is Relationship conflict.
+N044: Value conflict runs deeper still. It arises from fundamental differences in ethics, personal principles, identity, or cultural and religious beliefs.
+N045: Suppose a bank asks an officer to push an investment product she believes misleads elderly retirees, or two team members clash over deeply held ethical or cultural norms. That is Value conflict.
+N046: Watch a subtle exam trap here. If a statement claims that value conflict arises only from written organisational policies and never from personal or cultural differences, mark it false immediately. Personal, ethical, and cultural beliefs sit right at the heart of value conflict.
+N047: Now look at the third lens: whether the clash sits in goals, ideas, feelings, or behaviour. The names are Goal, Cognitive, Affective, and Behavioural conflict.
+[MIND MAP ON SCREEN: 3 badges: Goal Conflict · Cognitive Conflict · Affective Conflict (plus Behavioural on card) [F5]]
+N048: Goal conflict happens when two sides want incompatible outcomes. Sales wants maximum disbursement before thirty-first March; Credit wants zero risky exposures. Both goals cannot win at the same time.
+N049: Cognitive conflict happens when two sides hold incompatible ideas or interpretations of the facts. Jignesh reads the borrower's growing sales as strength; Madhavi reads the unverified stock as a red flag.
+N050: Affective conflict happens when feelings and emotions clash — anger, resentment, or simply not liking each other. And if someone acts in a way others find unacceptable, like shouting on the branch floor, that is called Behavioural conflict.
+N051: And tie this back for a moment to our earlier class on roles: when a boss demands speed while a customer demands slow checks in the same job, that is intra-role conflict, and when a job clashes with your own ethics, like the value conflict we just saw, that is person-role conflict.
+N052: Quick question. An officer must choose between two painful options — accept an unpopular remote transfer or lose promotion eligibility for two years. Which conflict inside one person is that? And one more: two colleagues agree on the credit figures, yet clash bitterly because one finds the other's blunt tone insulting. Is that task, relationship, or value conflict?
+(pause 10 seconds)
+N053: First answer: Avoidance–Avoidance conflict, because both options are unattractive. Second answer: Relationship conflict, because the friction is personal and stylistic rather than about the work numbers or ethical values.
+
+**Chapter 3 · Why Conflict Builds Inside a Bank**
+N054: Rustom now asks Dilip a sharper question: why do Jignesh and Madhavi keep clashing every quarter even though both are decent, hardworking officers?
+N055: Because most workplace conflict is not caused by "bad people." It is built straight into the structure of how a bank operates. Let us trace the main structural reasons right across the Rajkot branch floor.
+N056: First: dependence on a common, scarce resource pool. Both the retail sales desk and the small-business credit desk rely on the same two data-entry clerks and one shared valuation officer. When staff, time, or budget are scarce, one team's gain feels like the other team's loss.
+N057: Second: task interdependence. Jignesh cannot disburse a single rupee until Madhavi clears the appraisal, and Madhavi cannot close the file until operations verifies Know Your Customer, or KYC, papers. The more tightly one desk depends on another, the faster a small delay snowballs into a clash.
+N058: Third: jurisdictional ambiguity — unclear boundaries over who owns a task. Neither the sales circular nor the credit manual states clearly who must chase a borrower for overdue quarterly stock statements. So each desk expects the other to do it, and both end up pointing fingers.
+N059: Fourth: lack of common performance standards, or clashing targets and reward systems. Jignesh's appraisal rewards quarterly loan volume. Madhavi's appraisal penalises fresh non-performing assets. The bank itself handed them opposing scorecards and then acted surprised when they argued.
+N060: Fifth: communication breakdowns and status inconsistencies. When an urgent email is withheld, or when one department gets flexible hours while another is policed to the minute, frustration builds quietly in the background.
+N061: Add individual differences such as temperament, tolerance for ambiguity, and working style. Remember too from our earlier class on roles that Role Expectation Conflict, when people expect clashing things from your desk, and Resource Inadequacy, when you lack the tools or staff to deliver, add to the same pressure.
+N062: Now pause on one vital distinction that has tripped up candidates in past exams. Two different questions sound nearly identical, yet have different answers.
+N063: Question one: why do two officers react differently when a manager says the very same thing, or what drives a person's personal reaction to conflict? As we saw at the start, the answer is Perception.
+N064: Question two: when a conflict actually lands on a manager's table, what should the manager base their response on? Facts — verified dates, documents, and logs — never rumours or canteen gossip.
+N065: Keep those two apart: Perception explains how people experience a clash; Facts are what a manager uses to judge and respond to it.
+N066: Quick check on structural causes. A bank launches a new digital loan desk, and no circular clarifies whether branch officers or the central processing cell must collect post-sanction insurance receipts. Within a month, the two units are blaming each other for audit gaps. Which structural cause of conflict is at work here?
+(pause 5 seconds)
+N067: Jurisdictional ambiguity — unclear boundaries over where one unit's responsibility ends and the other's begins. It is not scarce resources or clashing reward targets; nobody defined who owns the task.
+
+**Chapter 4 · How a Quarrel Unfolds: Pondy's Five Stages, Thomas's Four, and the Prelude List**
+N068: We now know what conflict is, what types exist, and why the branch structure builds it. Our last question for today is how a quiet tension actually travels from a silent desk to a shouting match on the branch floor.
+N069: Let us walk Jignesh and Madhavi's quarrel step by step through the most famous stage model in organisational behaviour: Louis Pondy's five stages of a conflict episode, published in nineteen sixty-seven.
+N070: Stage one is Latent conflict. "Latent" simply means hidden beneath the surface. Weeks before quarter-end, the structural seeds are already sitting in Rajkot: clashing targets, a shared valuation desk, and unclear ownership of stock follow-ups. Nobody has complained yet, yet the conditions are quietly loaded.
+N071: Stage two is Perceived conflict. Now the clash enters the mind — it becomes cognitive awareness. Jignesh realises in his head that Madhavi's stock-statement rule is going to slow his quarter-end file. Notice: he is not angry yet. He simply sees that their goals do not match.
+N072: Stage three is Felt conflict. Now the mind hands it to the gut — emotional involvement begins. Jignesh feels anxious about missing his target; Madhavi feels pressured and disrespected. Tension, worry, and hostility are now felt personally, even though neither has raised a voice yet.
+N073: Slow down on stages two and three, because exam options often swap them. You perceive a clash in your head first, and you feel the stress in your gut second. Perceived comes before Felt.
+N074: Stage four is Manifest conflict. "Manifest" simply means out in the open, visible to everyone. Jignesh drops the file hard on Madhavi's desk, Madhavi pushes it back, and voices rise across the Rajkot branch floor. Open argument, withholding cooperation, or hostile emails all sit here.
+N075: Stage five is Conflict Aftermath. Every quarrel leaves a footprint. If Rustom sits both officers down, clarifies who chases stock statements, and fixes the bottleneck, the aftermath is healthier teamwork. If Dilip merely orders them to stay quiet, suppressed resentment sinks back underground — and becomes the Latent conflict for next quarter's fight.
+N076: Lock Pondy's five stages into memory with one line: Head perceives before the gut feels — Latent, Perceived, Felt, Manifest, Aftermath.
+N077: One detail saves real marks in the exam hall. In banking papers and textbooks, three different phase lists are in circulation. You do not need to panic when the option names do not say "Latent" — you simply read the first word in the options to see which list the question is using.
+N078: Track one is Louis Pondy's five-stage list, which you just walked through: Latent, Perceived, Felt, Manifest, Aftermath.
+N079: Track two is Kenneth Thomas's four-stage conflict process, from nineteen seventy-six. Its first word is Frustration: someone feels blocked in reaching an important goal.
+N080: After Frustration comes Conceptualisation — each side figures out what the problem is, what it wants, and what strategy it might use. Third is Behaviour — putting that chosen strategy into action. Fourth is Outcome — how satisfied both sides are, which either closes the issue or sows the next frustration.
+N081: Track three is the five-phase communication list that also appears in past exams and open communication textbooks. Its first word is Prelude.
+N082: Let us walk through those five phases one by one. Phase one is Prelude, the backdrop that makes a clash possible: the setting, poor coordination, and differences in culture or religion, education or background.
+N083: Phase two, Triggering Event, is the specific spark — a sharp refusal, a missed meeting, or public criticism. Remember this nuance: a triggering event sparks the quarrel, yet without prelude conditions already sitting underneath, a single remark may not escalate at all.
+N084: Next come the final three phases. Phase three is Initiation, when Jignesh first confronts Madhavi at the credit desk. Phase four is Differentiation, where both sides give their reasons and the quarrel either cools down or grows. Phase five is Resolution, where they explore options to settle it.
+N085: Notice how cleanly you can decode any exam question on conflict phases in two seconds: Latent means Pondy, Frustration means Thomas, Prelude means the five-phase communication track.
+N086: One last boundary to keep clear before our case study. Do not mix Pondy's five conflict stages with Thomas and Kilmann's five conflict-handling modes like competing and collaborating, which belong to our next class. And do not mix them with Bruce Tuckman's five group stages from Forming to Adjourning.
+N087: Quick check on the three lists. An exam question asks which stage immediately follows Frustration in the conflict process. Which scholar's list is the question using, and what is the stage that comes right after Frustration?
+(pause 7 seconds)
+N088: It is using Kenneth Thomas's four-stage model, and the stage right after Frustration is Conceptualisation — where each side frames the problem and thinks through its options before acting. Only after Conceptualisation does Thomas move to the third stage, Behaviour.
+
+**Case Study · Krishna Valley Bank, Vijayawada Branch**
+N089: Now let us put everything together in a five-question exam case. New bank, new city, new people.
+N090: At Krishna Valley Bank's Vijayawada branch, Nikhil heads retail loan sales and Aparna heads credit operations. Both teams share a single overstretched property-valuation desk, and their appraisals pull them in opposite directions: Nikhil is rewarded purely on monthly loan volume, while Aparna is judged on zero audit defects.
+N091: For three weeks, Nikhil knew in his head that Aparna's extra title checks would slow down his month-end numbers, though he stayed calm. Then on Friday, when she returned his biggest housing loan file for a missing land extract, resentment boiled up in his chest — though he had not yet confronted her.
+N092: Meanwhile, Nikhil's colleague Suhani, a Scale Two agriculture officer, receives an offer to head a new agri-business cell in another state. The post offers rapid career growth and a strong allowance, yet she dreads uprooting her two school-going children in the middle of the academic year.
+N093: On Monday morning, Nikhil sends a terse email to Zonal Head Bharath claiming Aparna is holding up his files out of personal bias. Instead of acting on canteen gossip or silencing both officers, Bharath pulls the exact file-processing timestamps from the core banking system and schedules a joint review so both sides can debate the turnaround rules openly and catch weak loans early.
+N094: Question one. Bharath refuses to silence the disagreement and instead encourages an open debate on credit turnaround rules so weak loans are caught early. Which of the three views of conflict is Bharath applying, and is the resulting debate functional or dysfunctional?
+(pause 7 seconds)
+N095: The Interactionist view, and Functional conflict. If you thought of the Human Relations view, look closer: Human Relations merely accepts conflict as inevitable, whereas the Interactionist view actively maintains a healthy level of constructive debate to keep decisions sharp.
+N096: Question two. Name one structural reason built into the Vijayawada branch that is driving this intergroup clash between Nikhil's team and Aparna's team.
+(pause 5 seconds)
+N097: Either dependence on a common scarce resource pool — the single overstretched valuation desk — or lack of common performance standards, meaning clashing reward targets. Notice it is not jurisdictional ambiguity: both teams know their own jobs clearly, yet their shared bottleneck and opposing scorecards pit them against each other.
+N098: Question three. When Nikhil went from calmly recognising that Aparna's checks would slow his numbers to feeling resentment boil inside his chest before any open argument happened, which exact transition in Louis Pondy's model did he cross?
+(pause 5 seconds)
+N099: From Perceived conflict to Felt conflict. If you said Manifest conflict, pause and check: he has not confronted her openly yet. Perceived is the calm cognitive recognition in the head, and Felt is the emotional resentment in the gut right before open behaviour.
+N100: Question four. Which subtype of intrapersonal conflict is Suhani facing with the out-of-state promotion offer?
+(pause 5 seconds)
+N101: Approach–Avoidance conflict. If you picked Approach–Approach, check the number of offers: Approach–Approach means choosing between two separate attractive options. Suhani has one single option that carries both a strong positive pull and a painful negative cost.
+N102: Question five. First, what is Bharath basing his managerial response on when he pulls the system timestamps instead of listening to canteen gossip? Second, what explains why Nikhil read Aparna's routine document query as a personal attack?
+(pause 7 seconds)
+N103: First, Bharath is responding on Facts — verified system records, never rumours. Second, Nikhil's reaction is driven by Perception — how he interpreted her intent. Keeping those two answers distinct saves a classic mark in conflict cases.
+
+**Quick Six-Question Exam Round**
+N104: Six quick exam-style questions to test the corners our checks and case did not touch.
+N105: One. Roughly what share of a top or middle manager's time is spent dealing with conflict, according to the organisational behaviour textbook study?
+(pause 5 seconds)
+N106: Approximately twenty per cent — about one working day in five.
+N107: Two. True or false: workplace conflict is always a sign of a poor relationship and never arises in strong, healthy teams.
+(pause 5 seconds)
+N108: False. Conflict is inevitable and can occur even in strong, healthy relationships.
+N109: Three. An officer receives two equally attractive dream job offers on the same day and must choose one. Which intrapersonal conflict is this?
+(pause 5 seconds)
+N110: Approach–Approach conflict — choosing between two positive, mutually exclusive goals.
+N111: Four. True or false: value conflict arises only from written organisational policies and never from personal, ethical, or cultural differences.
+(pause 5 seconds)
+N112: False. Value conflict arises directly from deeply held personal, ethical, religious, or cultural beliefs.
+N113: Five. When two teams want incompatible outcomes, that is Goal conflict. What do we call conflict that arises when they hold incompatible ideas or interpretations of the same data?
+(pause 5 seconds)
+N114: Cognitive conflict. Incompatible feelings or emotions are Affective conflict.
+N115: Six. In the five-phase conflict list that begins with Prelude, what is the very next phase, and can it grow into full conflict if no prelude conditions exist?
+(pause 7 seconds)
+N116: Triggering Event. And without prelude conditions already present in the background, a triggering event alone may not escalate into full conflict.
+
+**Close**
+N117: Before we wrap up, name the four big parts of our Rajkot day to yourself.
+(pause 11 seconds)
+N118: Here are all four parts of our Rajkot day together. You have the concept with its twenty per cent time share and inverted-U curve, the main conflict types across levels and focus, the structural causes with perception versus facts, and all three phase lists from Pondy, Thomas, and the prelude track.
+[MIND MAP ON SCREEN: reveal 4 nodes "Concept, 3 Views & Inverted-U" · "Types & Levels" · "Bank Structural Causes" · "3 Phase Lists (Pondy · Thomas · Prelude)"]
+[MIND MAP ON SCREEN: centre "Workplace Conflict Basics" · "Concept and Views: Managers spend ~20% time handling conflict; Traditional suppress, Human Relations accept, Interactionist channel; Inverted-U curve: moderate functional conflict peaks performance; Hocker-Wilmot: conflict is universal and inevitable" · "Conflict Levels: Intrapersonal Lewin: Approach-Approach, Avoidance-Avoidance, Approach-Avoidance; Interpersonal two people, Intergroup teams, Interorganisational institutions; All three Lewin shapes sit inside (trap)" · "Focus and Content: Harvard types: Task, Relationship, Value conflict; Value includes personal, ethical, cultural beliefs (trap); Goal outcomes, Cognitive ideas, Affective feelings, Behavioural" · "Structural Causes: Scarce shared resources and high task interdependence; Jurisdictional ambiguity over unclear task ownership; Clashing scorecards, communication gaps, status differences; Perception drives reaction, Facts guide manager response" · "Three Phase Tracks: Pondy 1967: Latent, Perceived, Felt, Manifest, Aftermath; Thomas 1976: Frustration, Conceptualisation, Behaviour, Outcome; Prelude, Triggering Event, Initiation, Differentiation, Resolution"]
+N119: Carry four short lines with you. The three views in order are suppress it, accept it, channel it. The three shapes inside one head are two goods, two bads and one mixed bag. For Pondy's five, the head perceives before the gut feels. And with the phase lists, the first word tells you whose list it is. Latent means Pondy. Frustration means Thomas. Prelude means the five-phase communication track.
+N120: One small thing to do on your next working day: the next time two desks disagree at your branch, pause for ten seconds and ask yourself silently whether it is a healthy task debate worth protecting, or a personal clash that needs cooling down.
+N121: And carry this question into our next class. Once a quarrel is out in the open, which way out do you pick — compete, accommodate, avoid, compromise, or collaborate — and how do you negotiate a settlement that holds?
+N122: Keep these conflict tools steady at your desk, and next time we learn the ways out, in a new city with a new quarrel.

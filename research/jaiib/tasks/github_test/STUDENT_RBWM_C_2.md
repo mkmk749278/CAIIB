@@ -135,7 +135,7 @@ N061: A fraud of seventy lakh in a private bank. To which police?
 N062: The state police.
 
 **Paloncha, Kinnerasani Commercial Bank**
-N063: Now some practice. In Paloncha, Snigdha of Kinnerasani Commercial Bank has four sheets before her.
+N063: In Paloncha, Snigdha of Kinnerasani Commercial Bank has four sheets before her.
 N064: A clerk of the bank himself took nine thousand. The customer noticed it after five months. What does she bear?
 (pause 6 seconds)
 N065: Nothing.
@@ -251,7 +251,7 @@ N046: Without encryption, how much can a customer transfer over the internet, an
 N047: Nothing over the internet, five thousand by phone.
 
 **Chintalapudi, Tammileru Commercial Bank**
-N048: Now some practice. In Chintalapudi, Yamini of Tammileru Commercial Bank helps at the desk for digital matters.
+N048: In Chintalapudi, Yamini of Tammileru Commercial Bank helps at the desk for digital matters.
 N049: A shepherd wants to know his balance out on the hill, without internet. What code does she write on a slip for him?
 (pause 6 seconds)
 N050: Star ninety-nine hash.
@@ -373,7 +373,7 @@ N053: A college says, we are in partnership, so please approve all our students 
 N054: No. It appraises each student separately.
 
 **Tiruvuru, Yerrakalva Commercial Bank**
-N055: Now some practice. In Tiruvuru, Lasya of Yerrakalva Commercial Bank has to decide who should sell what.
+N055: In Tiruvuru, Lasya of Yerrakalva Commercial Bank has to decide who should sell what.
 N056: She wants to sell two hundred credit cards a week, in five towns, and she wants to pay no fixed salaries. Whom does she use?
 (pause 6 seconds)
 N057: Direct selling agents.
@@ -495,7 +495,7 @@ N053: The score can lie anywhere between minus a hundred and plus a hundred.
 N054: Before we practise, remember one more exam difference: satisfaction can come from a single good visit, whereas loyalty is built over many good visits.
 
 **Tuni, Tandava Commercial Bank**
-N055: Now some practice. In Tuni, Keerthana of Tandava Commercial Bank looks after customers of all kinds.
+N055: In Tuni, Keerthana of Tandava Commercial Bank looks after customers of all kinds.
 N056: A teacher has been with the bank for ten years. The bank sends her a birthday greeting and some reward points. What is the aim of that?
 (pause 7 seconds)
 N057: Retention. The bank wants to keep her.

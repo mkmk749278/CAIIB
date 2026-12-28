@@ -149,7 +149,7 @@ N072: May it keep as much as it likes? No, not more than twenty per cent of all 
 N073: You too can buy such a security, if you happen to have one crore rupees, because one crore is the minimum investment.
 
 **Hiriyur, Garani Commercial Bank**
-N074: Now some practice. In Hiriyur, Shruthi of Garani Commercial Bank has three heaps of farm loans on her table.
+N074: In Hiriyur, Shruthi of Garani Commercial Bank has three heaps of farm loans on her table.
 N075: The first heap, ten crore, was lent for eighteen months, payable in instalments. How much does the bank have to keep?
 (pause 10 seconds)
 N076: Fifty lakh. Five per cent.
