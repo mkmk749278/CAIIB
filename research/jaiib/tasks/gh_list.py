@@ -16,4 +16,9 @@ for j in jobs:
     if len(l + x) > 150: w.append(l); l = '  '
     l += x
 w.append(l.rstrip(','))
-f.write_text(re.sub(r'(\n\n)(   `[\s\S]*?`)(\n\n3\. )', lambda m: m[1] + '\n'.join(w) + m[3], t, count=1)); print(g, len(jobs))
+if not jobs: w = ['   (no job now: write `no job` in the chat)']
+# everything between step 2 and step 3 is the list (28 Dec 2026: the old pattern could not refill an empty page)
+i = t.index('\n\n3. First line'); k = t.rindex('answer.\n\n', 0, i) + 9
+new = t[:k] + '\n'.join(w) + t[i:]
+assert all(f'`{j}`' in new for j in jobs), 'a job is missing on the page'
+f.write_text(new); print(g, len(jobs))
