@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1280, initial-scale=1.0" />
+<title>Mean, Variance, Standard Deviation &amp; Volatility</title>
+<link rel="stylesheet" href="shared.css" />
+</head>
+<body>
+<div id="stage">
+  <svg id="scene" viewBox="0 0 1280 720" width="1280" height="720" xmlns="http://www.w3.org/2000/svg"></svg>
+</div>
+
+<script src="room/tokens.js"></script>
+<script src="room/countdown.js"></script>
+<script src="data/b03_captions.js"></script>
+<script src="shared.js"></script>
+<script src="chapters/ch1.js"></script>
+<script src="chapters/ch2.js"></script>
+<script src="chapters/ch3.js"></script>
+<script src="chapters/ch4.js"></script>
+<script src="chapters/ch5.js"></script>
+<script src="chapters/ch6.js"></script>
+<script src="chapters/ch7.js"></script>
+<script>
+(function () {
+  const DURATION = 1884.009;
+  const svg = document.getElementById("scene");
+
+  function renderAt(t) {
+    t = Math.max(0, Math.min(DURATION, Number(t) || 0));
+    const U = window.B03UI;
+    let body = "";
+    for (let ch = 1; ch <= 7; ch++) {
+      const mod = window.B03_CHAPTERS[ch];
+      if (mod && t >= mod.t0 && t < mod.t1) {
+        body = mod.render(t);
+        break;
+      }
+    }
+    if (!body && window.B03_CHAPTERS[7]) {
+      body = window.B03_CHAPTERS[7].render(t);
+    }
+    const defs = (window.RoomTokens && window.RoomTokens.defsSvg) ? window.RoomTokens.defsSvg() : "";
+    svg.innerHTML = defs + U.backdrop(t, DURATION) + body;
+  }
+
+  window.renderAt = renderAt;
+  window.STAGE_DURATION = DURATION;
+  renderAt(0);
+})();
+</script>
+</body>
+</html>
