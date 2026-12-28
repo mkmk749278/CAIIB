@@ -16,9 +16,9 @@ def page(u):
         f.write_text(u + '\n' + html.unescape(t))
     return f.read_text()
 for a in sys.argv[1:]:
-    t = Path(a).read_text(); m = re.search(r'```csv\n(.*?)```', t, re.S)
+    t = re.sub(r'\\([`_*])', r'\1', Path(a).read_text()); m = re.search(r'```csv\n(.*?)```', t, re.S)
     if not m: print(a, 'no table'); continue
-    R = list(csv.DictReader(io.StringIO(m[1]), skipinitialspace=True))
+    R = list(csv.DictReader(io.StringIO('\n'.join(x for x in m[1].split('\n') if x.strip())), skipinitialspace=True))
     with ThreadPoolExecutor(4) as ex: P = list(ex.map(lambda r: page((r['source'] or '').strip()), R))
     for r, p in zip(R, P):
         ok = 'NO PAGE' if not p else 'exact' if norm(r['quote'] or 'x?') in norm(p) else 'QUOTE NOT FOUND'
