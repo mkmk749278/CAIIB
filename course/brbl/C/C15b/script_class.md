@@ -27,13 +27,13 @@ N003 · First a surprise. He admits something. Four crore I owe you, he writes, 
 N004 · No. For the part he's admitted, it can order at once. He has thirty days to pay it. If he doesn't, there's a certificate for this part already. And what about the forty lakh?
 > 2 C: "✗ order for the ADMITTED part → pay in 30 DAYS, else RECOVERY CERTIFICATE · the other ₹40 lakh → ?" · H: 5 s
 
-N005 · About those they go on arguing.
+N005 · For those, the case goes on.
 > 2 C: "the rest: the case goes on"
 
 
 ## Two ways of asking back
 
-N006 · Now the eight lakh. There are two ways for a borrower to ask for money. Learn them as a pair. The first one's small and tidy. You owe me an exact sum, and I take it off mine. That's called set-off. He has to say it at the first hearing, unless the tribunal lets him do it later.
+N006 · Now the eight lakh. There are two ways for a borrower to ask for money. Learn them as a pair. The first one's small and tidy. You owe me an exact sum, so I take it off what I owe you. That's called set-off. He has to say it at the first hearing, unless the tribunal lets him do it later.
 > 3 C: "SET-OFF: an ASCERTAINED sum · claimed at the FIRST HEARING"
 
 N008 · The second one's bigger. You did me harm, and I want damages for it, even if nobody knows yet how much. That's the counter-claim. Which of the two is Shivappa's sheet?
@@ -75,10 +75,10 @@ N017 · Suppose somebody loads his machines onto lorries at night, before there'
 N018 · Two things. He gives a security. Or his property's attached, so nobody may move it any more.
 > 5 C: "furnish SECURITY · or conditional ATTACHMENT"
 
-N019 · But it has to ask him first why it shouldn't do so. If it skips the steps that the law lays down for this, what's the attachment worth then?
+N019 · But it has to ask him first why it shouldn't do so. If the tribunal skips those steps, does the attachment still hold?
 > 5 C: "ATTACHMENT without the steps of s. 19(13) → ?" · H: 5 s
 
-N020 · Nothing. It's void.
+N020 · No. It's void.
 > 5 C: "VOID"
 
 N021 · And if somebody has to look after the mill, so that it doesn't go to ruin? Then the tribunal can put a person in there, a receiver. And a commissioner, if somebody only has to count, or sell. The rice is going bad, and there's no certificate yet. Must the receiver wait for it?
@@ -87,7 +87,7 @@ N021 · And if somebody has to look after the mill, so that it doesn't go to rui
 N022 · No. He can come before it, and after it as well.
 > 5 C: "✓ before or after"
 
-N023 · And whoever doesn't obey its orders? He can go to civil prison, for up to three months. May that happen without a word from him?
+N023 · And whoever doesn't obey its orders? He can go to civil prison, for up to three months. Can that happen without hearing him first?
 > 5 C: "Disobeys the tribunal → CIVIL PRISON up to 3 MONTHS · without a hearing?" · H: 5 s
 
 N024 · No. Here too, he's heard first.
@@ -120,7 +120,7 @@ N031 · Both sides.
 N032 · The certificate's only one sheet. But it can do a lot. The bank takes it to the Recovery Officer. And if it wants to have a company wound up, or a person declared insolvent, this sheet counts as a decree, that's the judgment of a court. So must the bank go to a civil court first, to have the debt proved?
 > 7 C: "RECOVERY CERTIFICATE = DECREE for winding up or insolvency · prove the debt again in a civil court?" · H: 6 s
 
-N033 · No. It's proved already. And if there's also land in another tribunal's area, a copy goes there.
+N033 · No. It's proved already. And if there's also land in another tribunal's area, a copy can be sent there.
 > 7 C: "✗ already a DECREE · land elsewhere: copy to that DRT"
 
 N034 · Suppose the mill's sold in the end. Three crore sixty lakh. The auction, the watchmen and the valuer cost eighteen lakh. Who's paid first?
@@ -132,7 +132,7 @@ N035 · The costs. How much is then left for the bank, and how much is still mis
 N036 · Three crore forty-two lakh for the bank. And ninety lakh's missing.
 > 7 B: "3.42 · 4.32 − 3.42 = 0.90 crore"
 
-N037 · But if there's an insolvency running, it's shared out differently.
+N037 · But if the company is in insolvency, another law shares the money out. We come to it in a few classes.
 > 7 C: "INSOLVENCY pending → the Code's order"
 
 
@@ -222,7 +222,7 @@ N062 · Now the second half of the way, from his answer to the sheet of paper. W
 N063 · What he admits is ordered at once. He can set something off, or claim damages. Everybody proves it on oath. The tribunal can attach things, or put in a receiver. Then comes peace, or an order, and the certificate.
 > 10 M: "ADMITTED part: pay in 30 DAYS, else certificate | SET-OFF: exact sum, first hearing · COUNTER-CLAIM: also damages · both like a cross-suit, same tribunal | PROOF: affidavits · 2 hearings · 180 DAYS | PROTECT: security, attachment ( void without the steps ), RECEIVER before or after, COMMISSIONER · civil prison 3 MONTHS after hearing | COMPROMISE recorded · FINAL ORDER in 30 days, interest until payment, copy to both | CERTIFICATE = decree for winding up, insolvency · copy to other DRTs | SALE: costs first, then banks · insolvency: the Code"
 
-N064 · If you're wrong in a quarrel, but only a little, admit the part. The rest gets smaller by itself.
+N064 · One line for tomorrow at the bank. What a borrower admits, the tribunal can order at once. Only the rest is argued about.
 > 10 C: "Your task: admit one part"
 
 N065 · In the corridor they stand side by side, the bank on the left, the mill on the right. Eight lakh, says Shivappa, that's for the three farmers. And the four crore, asks Imran. He puts on his cap.

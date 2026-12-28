@@ -27,7 +27,7 @@ N003 · From the district to the State, the factory has forty-five days. All the
 N004 · Thirty.
 > 2 C: "30 DAYS"
 
-N005 · And from there, where does it go, if the National Commission heard the case first?
+N005 · And from there, where does it go, if the National Commission itself was the first to hear the case?
 > 2 C: "30 DAYS · NATIONAL → ? in 30 days" · H: 5 s
 
 N006 · To the Supreme Court. Also in thirty.
@@ -48,7 +48,7 @@ N011 · Twenty-one left in March. And twenty-four in April. So the twenty-fourth
 N012 · If they come later, is it over? Not quite. If there's a good reason, the State Commission may still take it.
 > 2 C: "after 45 days: only with SUFFICIENT CAUSE"
 
-N013 · And can one take a case up all the steps, simply because one doesn't like the result? A second appeal, to the National Commission, needs something special. A question of facts, or a question of law?
+N013 · And can you take a case up all the steps, only because you don't like the result? A second appeal, to the National Commission, needs something special. A question of facts, or a question of law?
 > 2 C: "SECOND APPEAL to the NATIONAL COMMISSION only on a substantial question of ?" · H: 5 s
 
 N014 · Of law. And how long may the appellate commission take? It should decide the appeal within ninety days of admitting it.
@@ -56,7 +56,7 @@ N014 · Of law. And how long may the appellate commission take? It should decide
 
 ## A mistake in writing
 
-N016 · Sometimes there's only a slip in the order. Four thousand instead of forty thousand. One doesn't have to go upstairs for that. That's called review, and the same commission can look at it again. Within thirty days. Is that an appeal?
+N016 · Sometimes there's only a slip in the order. Four thousand instead of forty thousand. You don't have to go upstairs for that. It's called review, and the same commission can look at it again. Within thirty days. Is that an appeal?
 > 3 C: "Mistake apparent from the record → REVIEW by the same commission, 30 DAYS · = appeal?" · H: 5 s
 
 N017 · No. An appeal goes upstairs. A review stays in the same room.
@@ -110,7 +110,7 @@ N031 · No. Nobody can be forced into it.
 N032 · But if both say yes, a mediator comes, from a panel valid for five years. If he once worked for the factory, what does he have to do?
 > 5 C: "✗ · MEDIATOR on a panel for 5 YEARS · connected with one side → must ?" · H: 5 s
 
-N033 · Say so. And then he can be replaced. If they agree, they sign, and the mediator sends it to the commission. It passes a formal order recording the settlement within seven days. Can one still appeal against that?
+N033 · Say so. And then he can be replaced. If they agree, they sign, and the mediator sends it to the commission. It passes a formal order recording the settlement within seven days. Can either of them still appeal after that?
 > 5 C: "DISCLOSE it · settlement signed → order in 7 DAYS · APPEAL?" · H: 5 s
 
 N034 · No. They wanted it that way themselves. And if they only agree about half of it? About the cooker yes, about the arm no?
@@ -158,7 +158,7 @@ N046 · No.
 
 ## Six steps up
 
-N047 · Climb six steps, and answer on each.
+N047 · Six steps now, and an answer on each.
 > 7 S: six steps to a doorway
 
 N048 · One. From the district to the State?
@@ -176,7 +176,7 @@ N051 · Thirty days.
 N052 · Three. How much must be put down first?
 > 7 C: "Q3. ?%" · H: 4 s
 
-N053 · Fifty.
+N053 · Fifty per cent.
 > 7 C: "50%"
 
 N054 · Four. An obvious slip in writing, who corrects it?
@@ -206,7 +206,7 @@ N060 · Go up once more. How many days on each step, and how much money? And wha
 N061 · Forty-five to the State, thirty to the national one, thirty to the Supreme Court. Each time, half the money first. The short way's mediation. Five days for a yes, seven for the order, and no appeal.
 > 8 M: "APPEAL: DISTRICT → STATE 45 days · STATE → NATIONAL 30 · NATIONAL → SUPREME COURT 30 · 50% deposit · second appeal: question of law · decided in 90 days | REVIEW same Commission 30 days · REVISION: STATE, NATIONAL · TRANSFER between States: NATIONAL | not obeyed: 1 month – 3 years, ₹25,000 – 1 lakh · penalty appeal 30 days | MEDIATION: consent 5 days · panel 5 years · mediator discloses · order 7 days · no appeal · part settled, rest heard"
 
-N062 · Next time something's broken, first write down what would really be enough for you. It's often less than you'd demand in anger.
+N062 · Did you ever complain about a phone or a fridge? Think how far up it would've gone, by its price.
 > 8 C: "Your task: what would be enough?"
 
 N063 · The factory pays. In front of the tea stall there's a new cooker, a quite ordinary one. On the carton there's no film star, only a drawing. Huliyappa pours out a glass for Imran, and doesn't take any money.

@@ -12,7 +12,7 @@
 
 ## A polite letter
 
-N001 · Dear sir, we regret to inform you. That's how it begins, on thick cream paper, with a golden ear of corn at the top. Shivappa's sitting on the scale with it, and the needle shows eighty-one kilos. Two crore ten lakh, he says. For rice that's long since been eaten.
+N001 · Dear sir, we regret to inform you. That's how it begins, on thick cream paper, with a golden ear of corn at the top. Shivappa's sitting on the scale with it, and the needle shows eighty-one kilos. Two crore ten lakh, he says. For rice that people have eaten months ago.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module C · May / June 2027 · rules up to 31 December 2026"
 
 N002 · If a firm can no longer pay anyone, it does no good if every creditor pulls at its assets separately. The first one gets the tables, the second one the lorry, and the rest get nothing. So since twenty sixteen there's one law for all of them together, the Insolvency and Bankruptcy Code. Up to fifteen questions in one paper have come from it. We'll need six classes, and today we start with its words.
@@ -33,7 +33,7 @@ N005 · A company or an L-L-P is called a corporate person in the Code. If it ow
 N006 · Corporate debtor. So Golden Grain Exports is one. And Shivappa's mill? It belongs to him alone, it isn't a company. Is it a corporate debtor?
 > 2 C: "CORPORATE DEBTOR · Shivappa's own mill?" · H: 5 s
 
-N007 · No. And one kind of company stays outside too. What if a bank or an insurer can't pay any more? May a creditor drag it there?
+N007 · No. And one kind of company stays outside too. What if a bank or an insurer can't pay any more? Can a creditor take it there?
 > 2 C: "✗ · BANKS, INSURERS = FINANCIAL SERVICE PROVIDERS → creditor may file?" · H: 6 s
 
 N008 · No. They're left out. For large finance companies, from five hundred crore, there's a side door. But only one may go through it. Who?
@@ -105,7 +105,7 @@ N026 · At the second table sit those who gave something else. Rice, cement, the
 N027 · At the second one. Operational debt. And the workers with their wages?
 > 5 C: "OPERATIONAL DEBT · WAGES → ?" · H: 5 s
 
-N028 · Operational too. It's for their work. And the taxes that the State wants?
+N028 · Operational too. It's for their work. And the taxes that the Government wants?
 > 5 C: "OPERATIONAL · TAXES → ?" · H: 5 s
 
 N029 · Also at the second table. This one surprises most people.
@@ -141,7 +141,7 @@ N038 · Right at the front, with the costs. Otherwise nobody would lend anything
 
 ## Case: Harihara Timber
 
-N039 · Five marks from Harihara. Harihara Timber Private Limited can't pay any more. Vimala's bank lent it three crore. It owes a forest contractor forty lakh for timber. The workers are waiting for fourteen lakh in wages. The State wants nine lakh tax. And six lakh for the provident fund are missing. Fakruddin, a director, has stood guarantor for the loan.
+N039 · Five marks from Harihara. Harihara Timber Private Limited can't pay any more. Vimala's bank lent it three crore. It owes a forest contractor forty lakh for timber. The workers are waiting for fourteen lakh in wages. The Government wants nine lakh in tax. And six lakh for the provident fund are missing. Fakruddin, a director, has stood guarantor for the loan.
 > 7 C: "Case · Harihara Timber Private Limited · bank ₹3 crore · timber ₹40 lakh · wages ₹14 lakh · tax ₹9 lakh · PROVIDENT FUND ₹6 lakh · Fakruddin: director, guarantor · Vimala"
 
 N040 · Question one. Which of these is financial debt?
@@ -162,7 +162,7 @@ N044 · Question three. What happens to the six lakh?
 N045 · It's kept outside, for the workers.
 > 7 C: "outside the estate"
 
-N046 · Question four. The State says, a law gives us a charge on the wood, so we're secured. Is it right?
+N046 · Question four. The Government says, a law gives us a charge on the wood, so we're secured. Is it right?
 > 7 C: "4. Charge by law only → secured?" · H: 6 s
 
 N047 · No. Not without an agreement.
@@ -177,7 +177,7 @@ N049 · Yes.
 
 ## Six labels
 
-N050 · Fathima has six labels. Where do you stick them?
+N050 · Fathima has come up to help, she's the bank's lawyer. She has six labels. Where do you stick them?
 > 8 S: six sticky labels on a desk
 
 N051 · One. What test does financial debt have?
@@ -210,7 +210,7 @@ N059 · Five. The day of admission, or the day of filing, when does the clock st
 N060 · From the admission.
 > 8 C: "ADMISSION"
 
-N061 · Six. An insurance company can't pay. May its supplier file?
+N061 · Six. An insurance company can't pay. Can its supplier file?
 > 8 C: "Q6. Insurer → supplier may file?" · H: 4 s
 
 N062 · No.
@@ -222,10 +222,10 @@ N062 · No.
 N063 · Go into the room once more. Who's standing outside the door, who's sitting at which table, and what's in the drawer that nobody may touch?
 > 9 C: "OUTSIDE · TABLE ONE · TABLE TWO · DRAWER → ?" · H: 20 s
 
-N064 · Outside stand banks and insurers. At table one sit lenders and home buyers. At table two, suppliers, workers, and the State. And in the drawer lie provident fund, pension and gratuity.
+N064 · Outside stand banks and insurers. At table one sit lenders and home buyers. At table two, suppliers, workers, and the Government. And in the drawer lie provident fund, pension and gratuity.
 > 9 M: "COVERS: companies, LLPs, personal guarantors, firms, individuals · not financial service providers ( large NBFC: only the RBI ) | INSOLVENCY = cannot pay when due · DEFAULT = due and unpaid, even one instalment | CLAIM: also disputed · CREDITOR: also a DECREE-HOLDER | SECURITY INTEREST: by agreement only ( 26 May 2026 ), not a performance guarantee | FINANCIAL DEBT: time value · loans, bonds, home buyers · OPERATIONAL: goods, services, wages, taxes · PF outside | RELATED PARTY: director, partner, relative | DATES: filing = initiation ( first one ), admission = commencement · PROCESS COSTS first"
 
-N065 · Think of the shop where you still owe something this month. At which table does the shopkeeper sit?
+N065 · Take any bill your own branch still has to pay. At which table would that person sit?
 > 9 C: "Your task: one bill of your own, which table?"
 
 N066 · Second table, says Shivappa, and stands up. The needle swings back to zero. I've never sat at the second table in my life. And where's this room?

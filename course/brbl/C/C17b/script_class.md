@@ -12,7 +12,7 @@
 
 ## Two stamps
 
-N001 · The answer from Golden Grain Exports takes nine days. In the meantime, the man with the sleeve protectors has attached the mill's old lorry, just to be on the safe side. Number two-eight-four, a green one. But that isn't mine, says Shivappa. It belongs to my cousin. And beside him, his cousin's standing, and he's cross.
+N001 · The answer from Golden Grain Exports takes nine days. In the meantime, the Recovery Officer has attached the mill's old lorry, just to be on the safe side. Number two-eight-four, a green one. But that isn't mine, says Shivappa. It belongs to my cousin. And beside him, his cousin's standing, and he's cross.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module C · May / June 2027 · rules up to 31 December 2026"
 
 N002 · What do you do if the Recovery Officer makes a mistake? Where do you go, by when, and with how much? And then two more things that are often asked. What happens to old cases from before. And who comes first, if there isn't enough for everybody.
@@ -69,16 +69,16 @@ N017 · No. Appeals stayed with their court.
 N018 · And for old judgments that nobody had carried out, from before the year two thousand? With those, a bank could go to the tribunal, and get a recovery certificate for them. And who recovers the money then?
 > 3 C: "Old unexecuted DECREE, before the 2000 amendment → RECOVERY CERTIFICATE → who collects?" · H: 5 s
 
-N019 · The man with the guava, the Recovery Officer.
+N019 · The Recovery Officer.
 > 3 C: "RECOVERY OFFICER"
 
 
 ## Who comes first?
 
-N020 · Now the lady from the tax office is standing in the doorway again. You've met her. Who comes first, if the bank has a security, the State with its taxes, or the bank?
+N020 · Now the lady from the tax office is standing in the doorway again. You've met her. Who comes first, if the bank has a security, the Government with its taxes, or the bank?
 > 4 C: "SECURED CREDITOR against TAXES → first = ?" · H: 6 s
 
-N021 · The bank. This stands in this Act as well, in section thirty-one B. And where does it stop again?
+N021 · The bank. This Act says so too, in section thirty-one B. And where does it stop again?
 > 4 C: "SECURED CREDITOR first, s. 31B · except when ?" · H: 5 s
 
 N022 · In an insolvency. Then the code shares it out.
@@ -108,10 +108,10 @@ N028 · The Central Government. And Parliament can look at them. For how many da
 N029 · Thirty.
 > 5 C: "30 session days"
 
-N030 · And something quite fresh. In November twenty twenty-six, the Supreme Court had to decide about this. The certificate's from one tribunal, but the land's in the area of another one. May the first tribunal go on by itself, or must it always send the paper over?
+N030 · And something quite fresh. In November twenty twenty-six, the Supreme Court decided a case of the State Bank, against Loganathan. The certificate's from one tribunal, but the land's in the area of another one. Can the first tribunal go on by itself, or must it always send the certificate over?
 > 5 C: "SBI v. S. LOGANATHAN, 27 November 2026: land outside the area → may execute itself / must transfer?" · H: 7 s
 
-N031 · It may go on by itself. It can send it over, but it doesn't have to.
+N031 · It can go on by itself. It can send it over, but it doesn't have to.
 > 5 C: "MAY execute itself · transfer is its choice"
 
 
@@ -153,7 +153,7 @@ N042 · Then the insolvency code shares it out.
 
 ## Six signatures
 
-N043 · The man's holding six papers out to be signed. Answer, then sign.
+N043 · Six to finish. Answer before I do.
 > 7 S: a hand holding out six papers
 
 N044 · One. Against a Recovery Officer's order, you appeal to?
@@ -201,10 +201,10 @@ N056 · Go through the house once more, from the bottom to the top. Ground floor
 N057 · At the bottom the Recovery Officer. From him up to the Presiding Officer it's thirty days and half, no less. From there up to the Chairperson it's thirty days and half, with luck a quarter. And above it, only the Constitution.
 > 8 M: "RECOVERY OFFICER → DRT, s. 30: 30 DAYS from issue · debtor 50% FLAT ( s. 30A ) · third person nothing | DRT → DRAT, s. 20, 21: 30 DAYS from receipt · 50%, floor 25% | OLD CASES: suits moved, go on from the stage · appeals stayed · decrees before 2000: certificate | FIRST: secured creditor before taxes, s. 31B · insolvency: the Code | GOOD FAITH · overrides other laws, but beside SFC, SIDBI Acts · RULES: Central Government, 30 days in Parliament | LOGANATHAN 2026: may execute outside its area"
 
-N058 · If you've made a mistake with somebody's things, give them back before they appeal. It's cheaper for both.
+N058 · And if it's ever your lorry that's been taken by mistake, you know the way now. First floor, thirty days, and no deposit.
 > 8 C: "Your task: one mistake put right today"
 
-N059 · The cousin gets his green lorry back the same afternoon. The man with the sleeve protectors has signed it himself, and added a sorry in small letters. And then the post comes, with an envelope from Bengaluru.
+N059 · The cousin gets his green lorry back the same afternoon. The Recovery Officer has signed it himself, and added a sorry in small letters. And then the post comes, with an envelope from Bengaluru.
 > 8 S: a green lorry driving out of a yard
 
 N060 · Golden Grain Exports, he reads. He reads it twice. They write that they can't pay. Not me, not you, not anybody. Shivappa sits down on the scale.
