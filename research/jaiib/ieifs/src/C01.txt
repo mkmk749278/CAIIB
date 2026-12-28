@@ -15,7 +15,7 @@ Today we see what this machine does, what it is made of, who stands outside it, 
 Munni Bai sells bangles. In a good month she has five hundred rupees left. She is a saver. || SURPLUS: has money left → SAVER
 At the other end of the road a man wants to build a cold store, and he does not have enough money. || DEFICIT: needs money → INVESTOR
 These two will never meet. The financial system brings her money to him. That is its first task. || FIRST TASK: savings → investment
-And there is more. It gives the money to the man with the better plan. It spreads the risk over many. It lets people pay each other. And it finds a price for money, like the rate of interest. || ALSO: ALLOCATES capital · spreads RISK · PAYMENTS · PRICE of money
+And it does four more things: it sends money to the person with the stronger plan, spreads risk across many savers, lets people make payments smoothly, and helps set the price of money, such as the rate of interest. || ALSO: ALLOCATES capital · spreads RISK · PAYMENTS · PRICE of money
 Now, how does money go from savers to companies? In Germany and Japan mostly through banks. In America and Britain mostly through the share and bond markets. || BANK-BASED: GERMANY, JAPAN · MARKET-BASED: USA, UK
 And India? Both. Strong banks, and a growing market. So we are mixed. || INDIA: MIXED
 What is the first task of a financial system? || First task? || 7
@@ -26,12 +26,12 @@ Bank-based. || BANK-BASED
 Now, what is this financial machine made of? It has four parts: institutions, markets, instruments, and services. || INSTITUTIONS · MARKETS · INSTRUMENTS · SERVICES
 Institutions are banks, insurers, pension funds, mutual funds, and finance companies. || INSTITUTIONS: banks · insurers · pension funds · mutual funds · NBFCs
 Markets are places where money is traded, even if they exist only on a computer. There are three main ones: the money market for short-term funds, the capital market for long-term shares and bonds, and the foreign exchange market. || MARKETS: money · capital · foreign exchange
-Instruments are the papers. A share, a bond, a deposit. || INSTRUMENTS: share · bond · deposit
+Instruments are the financial documents or contracts themselves, such as a share, a bond, or a bank deposit. || INSTRUMENTS: share · bond · deposit
 And services are the support around it: moving payments, giving financial advice, and standing as a guarantor. || SERVICES: payment · advice · guarantee
 Over all of this there are four regulators. The Reserve Bank for banks and finance companies. SEBI for shares and mutual funds. || RBI: banks, NBFCs · SEBI: securities, mutual funds
 IRDAI for insurance. And PFRDA for pensions. || IRDAI: insurance · PFRDA: pensions
-Now, two exam terms you must keep apart. First, some institutions never collect deposits from the public. They are called non-intermediary institutions, mostly development bodies that lend for long-term growth from their own or government funds. || NON-INTERMEDIARY INSTITUTIONS: finance development, NO public deposits
-Alongside them sit non-bank financial intermediaries, such as finance companies, mutual funds, and funds that buy bad loans. They pool and channel money without being banks, and all of them are regulated. || NON-BANK, but REGULATED: NBFC · mutual fund · asset reconstruction company · infrastructure debt fund
+Within institutions, there are two exam terms you must keep apart. First, some bodies never collect deposits from the public: these are non-intermediary institutions, mostly development bodies that lend for long-term growth using their own or government funds. || NON-INTERMEDIARY INSTITUTIONS: finance development, NO public deposits
+By contrast, non-bank financial intermediaries, such as finance companies, mutual funds, and specialist funds that buy bad loans, do pool money from others and channel it without being banks, and all of them are regulated. || NON-BANK, but REGULATED: NBFC · mutual fund · asset reconstruction company · infrastructure debt fund
 Share, bond, bank. Which of the three is an institution? || Share · bond · bank: which is an institution? || 6
 The bank. || BANK
 Who regulates mutual funds? || Mutual funds: regulator? || 6
@@ -39,7 +39,7 @@ SEBI. || SEBI
 ## Who stays outside?
 And now to the neem tree. Seth Kanhaiya lends quickly, he asks for no form, and he knows every family. But nobody watches over him. || UNDER THE TREE: quick, no papers, no regulator
 That is the informal system. Moneylenders, old family bankers, and chit funds, where neighbours put money together every month. || INFORMAL: MONEYLENDERS · INDIGENOUS BANKERS · CHIT FUNDS
-It is cheap to run, and it has no fixed structure. Often the interest it charges is very high. || Low cost to run · no fixed structure · often high interest
+It costs the lender very little to run, and it has no fixed structure, yet the interest it charges borrowers is often very high. || Low cost to run · no fixed structure · often high interest
 The formal system is all that has a licence and a regulator. Our bank, the insurer, the pension fund. || FORMAL: licence + REGULATOR
 Suppose an exam question gives you four names: chit fund, finance company, pension fund, and mutual fund. The one that is not a recognised financial institution is the chit fund. || CHIT FUND: NOT a recognised financial institution
 How do you bring Munni Bai from the neem tree to the bank counter? With a bank account that needs no minimum balance, launched under the Jan Dhan plan in August twenty fourteen. || PRADHAN MANTRI JAN DHAN YOJANA: 28 August 2014, ZERO BALANCE
@@ -56,12 +56,12 @@ Now the history, and you need only four drawers. The exam gives you an event and
 The first drawer goes up to nineteen fifty-one, before the five-year plans. The system was mostly unorganised, few banks, many moneylenders, and nothing for the village. || PHASE 1: up to 1951, mostly UNORGANISED
 Yet three big foundations were laid in it: the Imperial Bank in nineteen twenty-one, the Reserve Bank in nineteen thirty-five, and the Banking Regulation Act in nineteen forty-nine. || 1921 IMPERIAL BANK · 1935 RBI · 1949 BANKING REGULATION ACT
 Since that act no company may do banking without a licence from the Reserve Bank. || No banking without an RBI LICENCE
-The second drawer, from fifty-one to the middle of the eighties. The government takes the lead. || PHASE 2: 1951 to mid-1980s, the GOVERNMENT leads
+The second drawer runs from fifty-one through the middle of the eighties, right up to the reforms ahead, and here the government takes the lead. || PHASE 2: 1951 to mid-1980s, the GOVERNMENT leads
 The State Bank of India was formed in nineteen fifty-five, and the Life Insurance Corporation, LIC, in nineteen fifty-six. Then fourteen banks became government banks in nineteen sixty-nine, and six more in nineteen eighty. || 1955 SBI · 1956 LIC · 1969 and 1980 NATIONALISATION
 And the development banks come up: ICICI, IDBI, EXIM Bank, and NABARD. || DEVELOPMENT BANKS: ICICI · IDBI · EXIM BANK · NABARD
 The third drawer begins with the economic crisis of ninety-one, when India opened its doors. SEBI becomes strong, the National Stock Exchange is set up, and new private banks enter. || PHASE 3: after 1991, REFORMS · SEBI · NSE · private banks
-Banks may fix their own interest rates. And they must keep capital for their risks. || Free interest rates · CAPITAL rules
-The fourth drawer begins with the world crisis of two thousand eight, bringing two big changes: stricter safety through more capital and a joint council of regulators, and then digital payments with UPI in your hand. || PHASE 4: after 2008, SAFETY and DIGITAL · Basel III · FSDC · UPI
+Banks are now free to fix their own interest rates, and they must also keep a safety cushion of capital against their risks. || Free interest rates · CAPITAL rules
+The fourth drawer begins with the world crisis of two thousand eight, and brings two big changes. First came stricter safety, with more capital and a joint council of regulators; then came digital payments, with UPI in your hand. || PHASE 4: after 2008, SAFETY and DIGITAL · Basel III · FSDC · UPI
 Books name these four phases pre-independence, post-independence, after liberalisation, and after the global crisis, with the first phase counted up to nineteen fifty-one. A phase before or after Covid is not among them. || TRAP: "before / after COVID" is NOT a phase
 In which phase was the life insurance corporation founded? || LIC, 1956: which phase? || 7
 In the second. || PHASE 2

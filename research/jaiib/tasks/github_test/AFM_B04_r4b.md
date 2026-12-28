@@ -74,7 +74,7 @@ The goods had cost five lakh. What is the gross profit? (pause 8 seconds)
 
 Two lakh fifty thousand.
 
-Net sales minus cost of goods sold. So if you know the sales and the gross profit, you also find the cost, by going backwards.
+Gross profit is net sales minus cost of goods sold. Keep that formula in mind for backwards sums too, and now try one forward sum with Mr Sharma.
 
 Mr Sharma has opening stock fifty thousand, purchases eighty thousand, closing stock forty-five thousand. He sold for one lakh ten thousand.
 
@@ -88,7 +88,7 @@ All of this together makes how much? (pause 13 seconds)
 
 One lakh thirty thousand five hundred.
 
-On the other side, sales of one lakh forty-five thousand and closing stock of twenty-five thousand. That makes one lakh seventy thousand.
+On the other side of the trading account, we put sales of one lakh forty-five thousand and closing stock of twenty-five thousand. Together, that makes one lakh seventy thousand.
 
 And the gross profit? (pause 8 seconds)
 
@@ -162,7 +162,7 @@ What was still in the shop? (pause 14 seconds)
 
 Goods for fifty thousand.
 
-Now let us test you with a furniture store. At Karuvannur Bank in Irinjalakuda, Elsamma reads the numbers, and Hamza types.
+Now let us test you with a furniture store. At Karuvannur Bank in Irinjalakuda, they are checking a loan file: Elsamma reads the numbers, and Hamza types.
 
 Sales fifteen lakh, returned chairs twenty thousand, cost of goods six lakh. The gross profit? (pause 12 seconds)
 

@@ -40,7 +40,7 @@ N007 · These two will never meet. The financial system brings her money to him.
 
 > 1 C: "FIRST TASK: savings → investment"
 
-N008 · And there is more. It gives the money to the man with the better plan. It spreads the risk over many. It lets people pay each other. And it finds a price for money, like the rate of interest.
+N008 · And it does four more things: it sends money to the person with the stronger plan, spreads risk across many savers, lets people make payments smoothly, and helps set the price of money, such as the rate of interest.
 
 > 1 C: "ALSO: ALLOCATES capital · spreads RISK · PAYMENTS · PRICE of money"
 
@@ -82,7 +82,7 @@ N017 · Markets are places where money is traded, even if they exist only on a c
 
 > 1 C: "MARKETS: money · capital · foreign exchange"
 
-N018 · Instruments are the papers. A share, a bond, a deposit.
+N018 · Instruments are the financial documents or contracts themselves, such as a share, a bond, or a bank deposit.
 
 > 1 C: "INSTRUMENTS: share · bond · deposit"
 
@@ -98,11 +98,11 @@ N021 · IRDAI for insurance. And PFRDA for pensions.
 
 > 1 C: "IRDAI: insurance · PFRDA: pensions"
 
-N022 · Now, two exam terms you must keep apart. First, some institutions never collect deposits from the public. They are called non-intermediary institutions, mostly development bodies that lend for long-term growth from their own or government funds.
+N022 · Within institutions, there are two exam terms you must keep apart. First, some bodies never collect deposits from the public: these are non-intermediary institutions, mostly development bodies that lend for long-term growth using their own or government funds.
 
 > 1 C: "NON-INTERMEDIARY INSTITUTIONS: finance development, NO public deposits"
 
-N023 · Alongside them sit non-bank financial intermediaries, such as finance companies, mutual funds, and funds that buy bad loans. They pool and channel money without being banks, and all of them are regulated.
+N023 · By contrast, non-bank financial intermediaries, such as finance companies, mutual funds, and specialist funds that buy bad loans, do pool money from others and channel it without being banks, and all of them are regulated.
 
 > 1 C: "NON-BANK, but REGULATED: NBFC · mutual fund · asset reconstruction company · infrastructure debt fund"
 
@@ -132,7 +132,7 @@ N029 · That is the informal system. Moneylenders, old family bankers, and chit 
 
 > 1 C: "INFORMAL: MONEYLENDERS · INDIGENOUS BANKERS · CHIT FUNDS"
 
-N030 · It is cheap to run, and it has no fixed structure. Often the interest it charges is very high.
+N030 · It costs the lender very little to run, and it has no fixed structure, yet the interest it charges borrowers is often very high.
 
 > 1 C: "Low cost to run · no fixed structure · often high interest"
 
@@ -198,7 +198,7 @@ N045 · Since that act no company may do banking without a licence from the Rese
 
 > 1 C: "No banking without an RBI LICENCE"
 
-N046 · The second drawer, from fifty-one to the middle of the eighties. The government takes the lead.
+N046 · The second drawer runs from fifty-one through the middle of the eighties, right up to the reforms ahead, and here the government takes the lead.
 
 > 1 C: "PHASE 2: 1951 to mid-1980s, the GOVERNMENT leads"
 
@@ -214,11 +214,11 @@ N049 · The third drawer begins with the economic crisis of ninety-one, when Ind
 
 > 1 C: "PHASE 3: after 1991, REFORMS · SEBI · NSE · private banks"
 
-N050 · Banks may fix their own interest rates. And they must keep capital for their risks.
+N050 · Banks are now free to fix their own interest rates, and they must also keep a safety cushion of capital against their risks.
 
 > 1 C: "Free interest rates · CAPITAL rules"
 
-N051 · The fourth drawer begins with the world crisis of two thousand eight, bringing two big changes: stricter safety through more capital and a joint council of regulators, and then digital payments with UPI in your hand.
+N051 · The fourth drawer begins with the world crisis of two thousand eight, and brings two big changes. First came stricter safety, with more capital and a joint council of regulators; then came digital payments, with UPI in your hand.
 
 > 1 C: "PHASE 4: after 2008, SAFETY and DIGITAL · Basel III · FSDC · UPI"
 

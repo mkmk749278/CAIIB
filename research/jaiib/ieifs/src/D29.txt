@@ -28,6 +28,7 @@ Whether he paid in time. || PAYMENT HISTORY
 ## Who keeps it?
 In nineteen ninety-nine, a working group under Siddiqui said banks must share information on borrowers who default. || SIDDIQUI WORKING GROUP, 1999
 So in two thousand CIBIL was founded, the first in India. Today its name is TransUnion CIBIL. || CIBIL, 2000 → TRANSUNION CIBIL, India's FIRST
+It began to work in two thousand four, and each of these companies has its own way of counting, so the number is not the same everywhere. || Founded 2000 · started work 2004 · each company's own score model
 There are four now. TransUnion CIBIL, Equifax, Experian and CRIF High Mark. || FOUR: TRANSUNION CIBIL · EQUIFAX · EXPERIAN · CRIF HIGH MARK
 Learn these four, for more than forty past questions ask which name does not belong. || Asked again and again: which one is NOT among them?
 ICRA does not belong because it rates bonds, and neither do CRISIL or CARE. SEBI is a regulator. || NOT: ICRA · CRISIL · CARE (rating agencies) · SEBI (regulator)
