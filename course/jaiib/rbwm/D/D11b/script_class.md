@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Karthik is sitting on Rahmath's desk in Bhadra Bank, leaning against a stapler. That is, his face is, on a video call. In Canada it is half past eleven at night, and he is wearing a woollen cap. Say hello to him. He can see you, but only your chin.
+N001 · Karthik is sitting on Rahmath's desk in Bhadra Bank, leaning against a stapler. That is, his face is, on a video call. In Canada it is half past eleven at night, and he is wearing a woollen cap.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 

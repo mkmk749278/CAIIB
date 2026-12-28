@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Today Vanajakshi has brought biscuits, and a man with rimless glasses is sitting beside her. This is Mr Hegde. He does not work for Bhadra Bank. He works for a subsidiary, a company that the bank owns. Take a biscuit, they have cashew in them.
+N001 · Today Vanajakshi has brought biscuits, and a man with rimless glasses is sitting beside her. This is Mr Hegde. He does not work for Bhadra Bank. He works for a subsidiary, a company that the bank owns.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 

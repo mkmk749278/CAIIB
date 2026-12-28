@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Chethan of Bhadra Bank has written a list on a paper napkin, and a drop of tea has run through the middle of it. One to seven, it says. Seven things in which the stall of Shakuntala differs from that of Govinda. Hold the napkin by the corner, please, it is wet.
+N001 · Chethan of Bhadra Bank has written a list on a paper napkin, and a drop of tea has run through the middle of it. One to seven, it says. Seven things in which the stall of Shakuntala differs from that of Govinda.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module C · May / June 2027"
 

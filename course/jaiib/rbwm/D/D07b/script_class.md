@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Vanajakshi has kept every receipt since nineteen eighty-eight, with a clip for each year. She lays the last bundle on the table in Bhadra Bank, and Mr Srinivas takes off his glasses, out of respect. Good morning. If you find a clip on the floor, it belongs to her.
+N001 · Vanajakshi has kept every receipt since nineteen eighty-eight, with a clip for each year. She lays the last bundle on the table in Bhadra Bank, and Mr Srinivas takes off his glasses, out of respect.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 
@@ -324,7 +324,7 @@ N074 · One hundred and twenty-three, and one hundred and twenty-six. Two. Which
 
 > 1 C: "Memory 2: home loan in 80C: which part?" · H: 6 s
 
-N075 · The principal. Before what age must a Sukanya Samriddhi account be opened?
+N075 · The principal. Three. Before what age must a Sukanya Samriddhi account be opened?
 
 > 1 C: "Memory 3: Sukanya: girl below?" · H: 5 s
 

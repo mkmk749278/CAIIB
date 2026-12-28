@@ -356,7 +356,7 @@ N082 · Zero point zero one. Two. When a floating rate rises, which three choice
 
 > 1 C: "Memory 2: rate rises: three choices?" · H: 7 s
 
-N083 · A higher instalment, a longer time, or both. What is the E-M-I formula?
+N083 · A higher instalment, a longer time, or both. Three. What is the E-M-I formula?
 
 > 1 C: "Memory 3: EMI = ?" · H: 9 s
 

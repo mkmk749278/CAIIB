@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · The telephone of Noorjahan, Zubeida's mother, is nineteen years old, and is held together by a rubber band. She puts it on Rahmath's desk in Bhadra Bank and says, it has never been ill. Come nearer, it does not bite.
+N001 · The telephone of Noorjahan, Zubeida's mother, is nineteen years old, and is held together by a rubber band. She puts it on Rahmath's desk in Bhadra Bank and says, it has never been ill.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module C · May / June 2027"
 
@@ -80,7 +80,7 @@ N016 · No. Six months at most.
 
 ## Two keys
 
-N017 · If money goes out, one factor is not enough. There must be two, and that is called two-factor authentication. One is something you know, the mobile PIN.
+N017 · If money goes out, one factor is not enough. There must be two, and that is called two-factor authentication. One is something you know, the mobile PIN, the M-PIN.
 
 > 1 C: "Every DEBIT: TWO-FACTOR AUTHENTICATION, one factor = MOBILE PIN (MPIN) or stronger"
 

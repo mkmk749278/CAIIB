@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Eknath has drawn a calendar on the back of an invoice, and he has crossed off thirty days on it, each with a red cross. He puts it on Poornima's desk in Bhadra Bank, and says, today is the thirty-first. Good morning. Let us stand beside him, because he is right.
+N001 · Eknath has drawn a calendar on the back of an invoice, and he has crossed off thirty days on it, each with a red cross. He puts it on Poornima's desk in Bhadra Bank, and says, today is the thirty-first. And he is right.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module C · May / June 2027"
 

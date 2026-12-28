@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · The notebook of Basheer Ahmed the tailor has a page for every customer. Chest, waist, shoulder, left arm a little shorter. Married in March. Does not like brown. Chethan of Bhadra Bank is having his first suit made, and reads his own page upside down. There is another stool, do sit.
+N001 · The notebook of Basheer Ahmed the tailor has a page for every customer. Chest, waist, shoulder, left arm a little shorter. Married in March. Does not like brown. Chethan of Bhadra Bank is having his first suit made, and reads his own page upside down.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module C · May / June 2027"
 
@@ -114,7 +114,7 @@ N024 · Analytical C-R-M.
 
 ## A path with four stations
 
-N025 · With such a notebook the bank can follow a customer through his whole life with us. This customer life cycle has four stages.
+N025 · With such a notebook the bank can follow a customer through his whole life with us. You know three stages of the customer life cycle already, acquire, grow, retain. In the books on C-R-M a fourth one is added at the end.
 
 > 1 C: "CUSTOMER LIFE CYCLE"
 
@@ -218,7 +218,7 @@ N049 · And those who give zero to six are the detractors, unhappy customers who
 
 > 1 C: "0 to 6: DETRACTORS"
 
-N050 · The net promoter score is the percentage of promoters, minus the percentage of detractors. The passives are left out.
+N050 · The net promoter score, N-P-S, is the percentage of promoters, minus the percentage of detractors. The passives are left out.
 
 > 1 C: "NET PROMOTER SCORE (NPS) = % promoters − % detractors"
 

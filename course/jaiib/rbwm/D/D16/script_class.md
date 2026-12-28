@@ -94,7 +94,7 @@ N020 · Banks and housing finance companies offer it.
 
 > 1 C: "By BANKS and HOUSING FINANCE COMPANIES"
 
-N021 · The scheme was introduced by the National Housing Bank in two thousand seven.
+N021 · The scheme was introduced by the National Housing Bank, N-H-B, in two thousand seven.
 
 > 1 C: "Scheme by the NATIONAL HOUSING BANK (NHB), 2007"
 

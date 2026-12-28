@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Lokesh, the cashier of Bhadra Bank, has a share. Just one. It hangs in a frame above his bed, and he bought it with his first salary, for a thousand rupees. Today he has brought it along to show it to Mr Hegde. Hold it up to the light, and you can see the watermark.
+N001 · Lokesh, the cashier of Bhadra Bank, has a share. Just one. It hangs in a frame above his bed, and he bought it with his first salary, for a thousand rupees. Today he has brought it along to show it to Mr Hegde.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 

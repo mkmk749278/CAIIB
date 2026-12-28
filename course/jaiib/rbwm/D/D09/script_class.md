@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Purushottam is turning over his insurance policy on the desk of Bhadra Bank, like a coin whose date he cannot find. On the front there is our name, small. On the back there is another one, large. So whose is it, he asks. Good day, come and read along, you have the better eyes.
+N001 · Purushottam is turning over his insurance policy on the desk of Bhadra Bank, like a coin whose date he cannot find. On the front there is our name, small. On the back there is another one, large. So whose is it, he asks.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 

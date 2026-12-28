@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Ganesh has a shoebox under his arm. In it is his whole year. Bills for milk and sugar, for umbrellas, a parking ticket, and an ice cream spoon. He empties it out over the desk of Bhadra Bank, in front of a man with sleeve guards. This is Mr Srinivas. He understands taxes. Take care of the spoon.
+N001 · Ganesh has a shoebox under his arm. In it is his whole year. Bills for milk and sugar, for umbrellas, a parking ticket, and an ice cream spoon. He empties it out over the desk of Bhadra Bank, in front of a man with sleeve guards. This is Mr Srinivas. He understands taxes.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 
@@ -326,7 +326,7 @@ N075 · The fifteenth of June, September, December and March. Two. Who needs a T
 
 > 1 C: "Memory 2: TAN: who?" · H: 6 s
 
-N076 · Everybody who deducts tax from others. Which was the last assessment year?
+N076 · Everybody who deducts tax from others. Three. Which was the last assessment year?
 
 > 1 C: "Memory 3: last assessment year?" · H: 6 s
 

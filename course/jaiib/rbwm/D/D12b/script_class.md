@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · In Bhadra Bank this morning, two people are holding the title deed of the same house. One is Rahmath, who has kept it in our safe since last year. The other is a friendly gentleman in a cream-coloured suit, who would like a loan on it. Good morning. Please stay near the door, and look as if nothing is wrong.
+N001 · In Bhadra Bank this morning, two people are holding the title deed of the same house. One is Rahmath, who has kept it in our safe since last year. The other is a friendly gentleman in a cream-coloured suit, who would like a loan on it.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 

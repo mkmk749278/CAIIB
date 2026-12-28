@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Yallappa the carpenter has a tape measure in his hand, and he is measuring the three steps in front of Bhadra Bank. He does this from his wheelchair. One metre and four centimetres high, he says, so you will need twelve metres of ramp. Good day, please walk round us, on the left.
+N001 · Yallappa the carpenter has a tape measure in his hand, and he is measuring the three steps in front of Bhadra Bank. He does this from his wheelchair. One metre and four centimetres high, he says, so you will need twelve metres of ramp.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module C · May / June 2027"
 

@@ -316,7 +316,7 @@ N072 · The sponsor bank. Two. How much net worth must a white label company hav
 
 > 1 C: "Memory 2: WLA company: net worth?" · H: 5 s
 
-N073 · A hundred crore. How much may the shop charge for giving cash?
+N073 · A hundred crore. Three. How much may the shop charge for giving cash?
 
 > 1 C: "Memory 3: cash at POS: charge?" · H: 5 s
 

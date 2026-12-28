@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Mr Anantha is lying on his stomach in the empty flat, and he looks along the floor. A marble is rolling away from him, quite slowly, towards the kitchen. Two centimetres, he says, and writes it down. He values houses for Bhadra Bank. Good morning, please step over the tape.
+N001 · Mr Anantha is lying on his stomach in the empty flat, and he looks along the floor. A marble is rolling away from him, quite slowly, towards the kitchen. Two centimetres, he says, and writes it down. He values houses for Bhadra Bank.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 

@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Under Poornima's desk at Bhadra Bank stands an umbrella, though it has not rained in Davanagere for four months. The auditor Savitha pulls it out and says, that is my whole profession. Welcome, and take the dry chair.
+N001 · Under Poornima's desk at Bhadra Bank stands an umbrella, though it has not rained in Davanagere for four months. The auditor Savitha pulls it out and says, that is my whole profession.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027"
 
@@ -54,7 +54,7 @@ N010 · For most other healthy loans, cars, personal loans, and medium firms, it
 
 > 1 C: "0.40 %: ALL OTHERS (car, personal, MEDIUM enterprises)"
 
-N011 · For builders who build homes to sell them, zero point seven five per cent.
+N011 · For builders who build homes to sell them, zero point seven five per cent. In the rule book they are commercial real estate, residential housing, C-R-E-R-H.
 
 > 1 C: "0.75 %: commercial real estate, RESIDENTIAL housing (CRE-RH)"
 

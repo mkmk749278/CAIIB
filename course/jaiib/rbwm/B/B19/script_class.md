@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Ten minutes to seven in the evening. Nataraj, a man with a brown folder and polished shoes, stands before the house where Mahantesh rehearses with his wedding band. From inside comes a march. Chethan from Bhadra Bank is with him, to learn. Come along, but quietly, it is not our house.
+N001 · Ten minutes to seven in the evening. Nataraj, a man with a brown folder and polished shoes, stands before the house where Mahantesh rehearses with his wedding band. From inside comes a march. Chethan from Bhadra Bank is with him, to learn.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027"
 
@@ -70,7 +70,7 @@ N014 · The police are asked too, before anyone begins. And after some years, on
 
 > 1 C: "POLICE verification before employment · checked again PERIODICALLY"
 
-N015 · Each agent must complete training and pass an exam held by I-I-B-F, the same institute that examines you.
+N015 · Each agent must complete training and pass the exam for debt recovery agents, D-R-A, held by I-I-B-F, the same institute that examines you.
 
 > 1 C: "Certificate for DEBT RECOVERY AGENTS (DRA): from IIBF"
 
@@ -142,7 +142,7 @@ N031 · Is that worth considering? If the bus brings little, and the court would
 
 > 1 C: "Security weak, court slow → think about it"
 
-N032 · This is a one time settlement. The bank gives up a part, and gets the rest now.
+N032 · This is a one time settlement, O-T-S. The bank gives up a part, and gets the rest now.
 
 > 1 C: "ONE TIME SETTLEMENT (OTS): a compromise, one lump sum"
 

@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Shalini has brought two fixed deposit receipts to Bhadra Bank. Both are for one lakh, and both say eight per cent. But one of them pays more at the end than the other. Somebody has miscalculated, she says. Come in, and look over her shoulder. Nobody has miscalculated.
+N001 · Shalini has brought two fixed deposit receipts to Bhadra Bank. Both are for one lakh, and both say eight per cent. But one of them pays more at the end than the other. Somebody has miscalculated, she says. No, says Rahmath.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 

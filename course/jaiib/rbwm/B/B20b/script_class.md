@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · The paddy stands up to the knee, and is so green that it hurts the eyes. Siddamma walks ahead on the narrow bank between two fields, Rahmath and Chethan of Bhadra Bank come behind, with their shoes in their hands. Mind the crab, and good morning.
+N001 · The paddy stands up to the knee, and is so green that it hurts the eyes. Siddamma walks ahead on the narrow bank between two fields, Rahmath and Chethan of Bhadra Bank come behind, with their shoes in their hands.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027"
 
@@ -142,7 +142,7 @@ N031 · The bank that sells is called, in this law, the originator.
 
 > 1 C: "ORIGINATOR (Section 2): owner of the asset that the ARC acquires"
 
-N032 · Usually it does not get all of it in cash. It gets a part in cash, and for the rest a paper. The security receipt.
+N032 · Usually it does not get all of it in cash. It gets a part in cash, and for the rest a paper. The security receipt, S-R.
 
 > 1 C: "Paid partly in CASH, partly in SECURITY RECEIPTS (SRs)"
 

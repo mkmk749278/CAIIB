@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · It is raining on the ice cream cart of Ganesh, outside Bhadra Bank. Nobody wants ice cream today. He pulls a tarpaulin aside, and under it hang fourteen umbrellas. By noon he has sold nine. Come in under the roof, and watch him well. He is our teacher this morning.
+N001 · It is raining on the ice cream cart of Ganesh, outside Bhadra Bank. Nobody wants ice cream today. He pulls a tarpaulin aside, and under it hang fourteen umbrellas. By noon he has sold nine.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module D · May / June 2027"
 
@@ -224,7 +224,7 @@ N051 · Seven and a half.
 
 > 1 C: "7.5"
 
-N052 · And the third measure asks, did he earn more than we could expect at this risk? The extra part is called alpha, or Jensen's alpha.
+N052 · And the third measure goes one step further than the alpha you know, the extra over the benchmark. It asks, did he earn more than we could expect at this risk? This is Jensen's alpha.
 
 > 1 C: "JENSEN'S ALPHA: more than expected for this beta?"
 

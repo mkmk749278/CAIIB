@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Congratulations Girija, your loan is ready, five minutes, no papers. Girija holds her phone away from her as if it were hot. The whole queue in Bhadra Bank has heard it, and an old man asks, where do you get that? Come closer, we shall look at it together.
+N001 · Congratulations Girija, your loan is ready, five minutes, no papers. Girija holds her phone away from her as if it were hot. The whole queue in Bhadra Bank has heard it, and an old man asks, where do you get that?
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027"
 
@@ -24,7 +24,7 @@ N003 · Three parties stand behind such an offer, and you must be able to tell t
 
 ## Three behind one button
 
-N004 · The first has the money, and the permission to lend. It is a bank, or a finance company. RBI calls it the regulated entity.
+N004 · The first has the money, and the permission to lend. It is a bank, or a finance company. RBI calls it the regulated entity, R-E.
 
 > 1 C: "1. REGULATED ENTITY (RE): bank or finance company, lends the money"
 
@@ -88,7 +88,7 @@ N018 · No.
 
 ## Before she says yes
 
-N019 · Before she takes the loan, RBI gives her clear protections. First, she gets a sheet with everything on it. You know it from the class on how a loan is made, the key facts statement. It shows the yearly rate that includes every fee and charge.
+N019 · Before she takes the loan, RBI gives her clear protections. First, she gets a sheet with everything on it. You know it from the class on how a loan is made, the key facts statement, K-F-S. It shows the yearly rate that includes every fee and charge.
 
 > 1 C: "KEY FACT STATEMENT (KFS) with the ANNUAL PERCENTAGE RATE (APR)"
 
@@ -172,7 +172,7 @@ N038 · And where do I complain, asks Girija? First to the lender, or to its ser
 
 > 1 C: "1. Complaint to the lender / LSP (grievance officer)"
 
-N039 · They have thirty days to answer. After that, or if she is not satisfied, she can complain to RBI on its website.
+N039 · They have thirty days to answer. After that, or if she is not satisfied, she can complain to RBI on its website, the complaint management system, C-M-S.
 
 > 1 C: "2. After 30 DAYS or rejected → RBI's COMPLAINT MANAGEMENT SYSTEM (CMS)"
 
@@ -188,7 +188,7 @@ N042 · And what if you buy a pair of shoes and pay in three parts, without noti
 
 > 1 C: "BUY NOW PAY LATER (BNPL)"
 
-N043 · It is a loan all the same. Buy now, pay later follows the same rules, with the key facts statement, the cooling-off period and the credit bureau.
+N043 · It is a loan all the same. Buy now, pay later, B-N-P-L, follows the same rules, with the key facts statement, the cooling-off period and the credit bureau.
 
 > 1 C: "BNPL = digital loan: KFS · cooling-off · reported to the bureaus"
 
@@ -206,7 +206,7 @@ N046 · Why should a bank trust customers whom a stranger has found? The service
 
 > 1 C: "Helper promises to share the loss"
 
-N047 · This is the default loss guarantee.
+N047 · This is the default loss guarantee, D-L-G.
 
 > 1 C: "DEFAULT LOSS GUARANTEE (DLG)"
 

@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Two hundred rupees, in blue ink, on a slip as thin as onion skin. Chethan has put it on the counter of Bhadra Bank, and an old man bends over it with a magnifying glass. That is my handwriting, says Venkoba. He was head cashier here for thirty years. You may touch it, but carefully.
+N001 · Two hundred rupees, in blue ink, on a slip as thin as onion skin. Chethan has put it on the counter of Bhadra Bank, and an old man bends over it with a magnifying glass. That is my handwriting, says Venkoba. He was head cashier here for thirty years.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027"
 
