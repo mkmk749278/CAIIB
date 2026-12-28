@@ -390,6 +390,6 @@ N091 · Nisar puts the chalk down and asks, may I do it next month? He earned fo
 
 > 1 C: "Profit 4 crore last year: may he do an IPO?"
 
-N092 · SEBI has three numbers for him. And his customers ask, when I order a share, does my money leave my account at once? What do you think? Mind your head at the shutter.
+N092 · SEBI has three numbers for him. And his customers ask, when I order a share, does my money leave my account at once? What do you think?
 
 > 1 C: "Which numbers? And where is the investor's money?"

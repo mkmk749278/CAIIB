@@ -450,6 +450,6 @@ N106 · Nisar has found one, category one, with twelve and a half crore of liqui
 
 > 1 C: "Liquid net worth: 12.5 crore"
 
-N107 · How much may this firm promise to buy, if the public does not come? And may it manage the shares of its own sister company? Nisar, your sleeve is still green.
+N107 · How much may this firm promise to buy, if the public does not come? And may it manage the shares of its own sister company?
 
 > 1 C: "How much may it underwrite? Its own sister's issue?"

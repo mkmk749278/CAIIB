@@ -178,7 +178,7 @@ N040 · In the nineties many of these took the savings of the people and vanishe
 
 > 1 C: "CHAPTER III-B, sharpened in 1997: NBFCs"
 
-N041 · Before it does its first business, such a company needs two things. A certificate of registration from the Reserve Bank, and enough money of its own, called net owned fund.
+N041 · Before it does its first business, such a company needs two things. Section forty-five I-A of the RBI Act asks for them. A certificate of registration from the Reserve Bank, and enough money of its own, called net owned fund.
 
 > 1 C: "SECTION 45-IA: CERTIFICATE OF REGISTRATION + minimum NET OWNED FUND"
 

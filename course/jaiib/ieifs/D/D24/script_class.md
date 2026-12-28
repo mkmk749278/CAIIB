@@ -362,7 +362,7 @@ N084 · Promoter buyback.
 
 ## Five questions, the way the paper asks them
 
-N085 · Mr Siddiqui has put his cheque book away, so let us use the time. First. Who regulates venture capital funds?
+N085 · Now five questions. First. Who regulates venture capital funds?
 
 > 1 C: "1. Regulator?" · H: 6 s
 

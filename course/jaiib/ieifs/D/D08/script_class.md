@@ -118,7 +118,7 @@ N026 · The shares are divided. Before they can be traded, two more conditions. 
 
 > 1 C: "At least 1,000 allottees · NSE: paid-up capital at least Rs 10 CRORE"
 
-N027 · And at what price? That has a rule too, and you know it from the last class. The top of the price band may be at most twenty per cent above the bottom. A band from one hundred may go up to one hundred and twenty, not more.
+N027 · And at what price? You know that from the last class. The top of the price band must be at least five per cent above the bottom, and at most twenty. So a band from one hundred may end anywhere between one hundred and five and one hundred and twenty.
 
 > 1 C: "PRICE BAND: highest price at most 120% of the lowest · 100 to 120"
 
@@ -382,7 +382,7 @@ N089 · Not possible, only by ASBA.
 
 ## Five questions, the way the paper asks them
 
-N090 · Rukhmini's shares will not arrive until Friday, so she stays for five quick questions. First. What does the first A in ASBA stand for?
+N090 · Rukhmini's shares will arrive on Friday. Until then, five questions. First. What does the first A in ASBA stand for?
 
 > 1 C: "1. ASBA: the first A?" · H: 6 s
 

@@ -230,7 +230,7 @@ N053 · A governor, a deputy governor, an executive director. Which of them has 
 
 > 1 C: "Governor · Deputy Governor · "Executive Governor": who is NOT a member?" · H: 7 s
 
-N054 · The executive governor.
+N054 · The executive director.
 
 > 1 C: ""EXECUTIVE GOVERNOR""
 

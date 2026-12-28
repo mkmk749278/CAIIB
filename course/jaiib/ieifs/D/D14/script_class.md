@@ -242,7 +242,7 @@ N056 · Who checks whether the dealer keeps to her limits?
 
 > 1 C: "Checks the limits?" · H: 6 s
 
-N057 · The mid office.
+N057 · The middle office.
 
 > 1 C: "MID OFFICE"
 
@@ -342,11 +342,11 @@ N080 · Eighteen thousand crore.
 
 > 1 C: "Rs 18,000 CRORE"
 
-N081 · And who in the bank should have made this report, the front office or the mid office?
+N081 · And who in the bank should have made this report, the front office or the middle office?
 
 > 1 C: "Risk report: made by?" · H: 7 s
 
-N082 · The mid office.
+N082 · The middle office.
 
 > 1 C: "MID OFFICE"
 
@@ -414,6 +414,6 @@ N097 · Mythili, Nisar called again. He is serious now, a hundred and twenty cro
 
 > 1 C: "Nisar: an issue of 120 crore"
 
-N098 · May Tawa Bank simply write his prospectus and sell his shares? Or does it need a special licence for that, and from whom? Mind the glass door.
+N098 · May Tawa Bank simply write his prospectus and sell his shares? Or does it need a special licence for that, and from whom?
 
 > 1 C: "Who may manage a public issue? Whose licence?"

@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Shoes off, please, the carpet is new. This is where Nisar's prospectus is being written, and Ms Farida has cleared one hour for us.
+N001 · This is where Nisar's prospectus is being written, in Ms Farida's office. She has cleared one hour for us.
 
 > 1 C: "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026"
 
@@ -22,7 +22,7 @@ N003 · It may promise twenty times as much, two hundred and fifty crore. And no
 
 > 1 C: "20 × 12.5 = Rs 250 CRORE · sister company: NO"
 
-N004 · Today it is all about what she may do, what she must never do, and how she must behave. Three numbers will stay with you. Twenty times, eight years, twenty-one days.
+N004 · You know three of her numbers from the last class. Twenty times, eight years, twenty-one days. Today you hear what stands behind them, what she may do, what she must never do, and how she must behave.
 
 > 1 C: "1. What she may do 2. What she must not do 3. How much she may promise 4. Books and complaints 5. Conduct"
 
@@ -324,7 +324,7 @@ N075 · Wrong again. It must be eight financial years.
 
 ## Five questions, the way the paper asks them
 
-N076 · Ms Farida looks at the clock, so let us do five quick questions. First. What is the limit for all underwriting?
+N076 · Ms Farida wants to know what we have learned. First. What is the limit for all underwriting?
 
 > 1 C: "1. Total underwriting: up to?" · H: 7 s
 
@@ -386,6 +386,6 @@ N090 · So Nisar gets his money. But he has a new worry. The oil for his machine
 
 > 1 C: "Prices that jump every week"
 
-N091 · Is there a paper that lives only from the price of something else? Which law defines it, and why does one always win what the other loses? Thank you, Ms Farida, it is a beautiful carpet.
+N091 · Is there a paper that lives only from the price of something else? Which law defines it, and why does one always win what the other loses?
 
 > 1 C: "A paper that lives from another price?"

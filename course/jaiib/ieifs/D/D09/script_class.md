@@ -268,7 +268,7 @@ N060 · The cost is eighteen thousand two hundred, the sale twenty thousand. A g
 
 ## Words that the exam loves
 
-N061 · Now let us run through a few market terms the exam loves. First, a quick reminder of the green shoe option from the last class: up to fifteen per cent extra shares can be issued to keep the price steady after listing. That rule has come up in twenty past questions, so it is worth repeating once more.
+N061 · Now a few market terms that the exam loves. The first you know from Rukhmini's class, the green shoe option, up to fifteen per cent more shares. It has come in twenty past questions, so say it once more to yourself.
 
 > 1 C: "GREEN SHOE OPTION: over-allotment up to 15%, PRICE STABILISATION"
 
@@ -376,7 +376,7 @@ N086 · No, she is a creditor.
 
 ## Five questions, the way the paper asks them
 
-N087 · The advertisement is on, so we have two minutes. First. Which was the first exchange in GIFT City?
+N087 · Five questions on the market. First. Which was the first exchange in GIFT City?
 
 > 1 C: "1. First exchange in GIFT City?" · H: 6 s
 

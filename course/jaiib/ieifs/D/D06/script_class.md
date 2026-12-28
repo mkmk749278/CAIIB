@@ -14,7 +14,7 @@ N001 · Slowly, he types with one finger. Mr Wadhwa has taken my chair, my glass
 
 > 1 C: "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026"
 
-N002 · Yes, at the Reserve Bank itself. An old man can buy there without a broker, and it costs him nothing.
+N002 · Yes, at the Reserve Bank itself. You heard the name, Retail Direct. An old man can buy there without a broker, and it costs him nothing.
 
 > 1 C: "Buying directly from RBI: possible and free"
 
@@ -442,6 +442,6 @@ N104 · All these papers have one thing in common, somebody must pay back. Nisar
 
 > 1 C: "Every bond must be paid back"
 
-N105 · And he asks, is there also money that I never have to pay back? There is. But what does he give away for it? Ask Nisar that, and wipe the chair before you go.
+N105 · And he asks, is there also money that I never have to pay back? There is. But what does he give away for it?
 
 > 1 C: "Money that is never paid back: what is the price?"

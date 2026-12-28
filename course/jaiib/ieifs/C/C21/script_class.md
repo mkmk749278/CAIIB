@@ -466,10 +466,10 @@ N110 · Up to five lakh rupees.
 
 > 1 C: "Rs 5 LAKH"
 
-N111 · There, the light is back. Look at the broker's board across the road, he is counting his chairs. SEBI has a board as well, and so has IRDAI.
+N111 · There, the light is back. We have seen how many chairs each board has.
 
 > 1 C: "SEBI's board? IRDAI's board?"
 
-N112 · How many chairs are there? And who watches the pension of Mythili's father, who was in a factory, and who watches hers? They are not the same. Blow out the candle, please.
+N112 · But who puts the people on those chairs? And who watches the pension of Mythili's father, who was in a factory, and who watches hers? They are not the same. Blow out the candle, please.
 
 > 1 C: "Father's pension, Mythili's pension: who watches?"

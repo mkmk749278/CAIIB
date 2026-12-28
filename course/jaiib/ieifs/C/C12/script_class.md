@@ -116,7 +116,7 @@ N025 · It also helped set up the Management Development Institute near Delhi, t
 
 > 1 C: "IFCI founded: MDI · ICRA · TFCI · RGVN"
 
-N026 · A fourth one belongs to this list, Rashtriya Gramin Vikas Nidhi, for poor villages.
+N026 · A fifth one belongs to this list, Rashtriya Gramin Vikas Nidhi, for poor villages.
 
 > 1 C: "also RGVN, RASHTRIYA GRAMIN VIKAS NIDHI, 1990"
 
@@ -322,7 +322,7 @@ N074 · Five.
 
 ## Ichalkaranji, Warna Commercial Bank
 
-N075 · Now let us test what we learned with four branch questions: in Ichalkaranji, where they weave cotton, Warna Commercial Bank serves the looms, and Sameena brings four papers to Rohan right after his tea.
+N075 · Now four questions from a branch. Sameena of Warna Commercial Bank in Ichalkaranji brings four papers to Rohan, right after his tea.
 
 > 1 C: "Warna Commercial Bank, Ichalkaranji"
 

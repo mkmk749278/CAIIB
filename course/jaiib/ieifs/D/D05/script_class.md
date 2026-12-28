@@ -410,6 +410,6 @@ N096 · Mr Wadhwa has understood it. He laughs and says, then I keep mine to the
 
 > 1 C: "No broker, no demat account?"
 
-N097 · Can an old man buy straight from the Reserve Bank? And who buys the bonds in a week when nobody wants them? Somebody must. Bring the stone back to the garden, and think about it.
+N097 · Then he may buy at the Reserve Bank itself. He does not know yet how that account works. And who buys the bonds in a week when nobody wants them? Somebody must. Think about it.
 
 > 1 C: "Buying directly from RBI? Who MUST buy?"

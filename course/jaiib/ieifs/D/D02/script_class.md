@@ -196,7 +196,7 @@ N045 · Money market mutual funds also put their cash into such short papers.
 
 > 1 C: "MONEY MARKET MUTUAL FUNDS hold short papers too"
 
-N046 · And one number about people like you and me. In an issue of commercial paper, all individuals together may buy at most twenty-five per cent.
+N046 · Now back to the repo itself.
 
 > 1 C: "COMMERCIAL PAPER: all INDIVIDUALS together, up to 25%"
 
@@ -486,6 +486,6 @@ N115 · On her desk lies one more thing, a list with four papers that can be bou
 
 > 1 C: "Government · bank · tyre factory · a bill: four papers"
 
-N116 · Which one would you buy for three months with your own money, and what would you ask first? Close the door softly, she is phoning again.
+N116 · Which one would you buy for three months with your own money, and what would you ask first?
 
 > 1 C: "Which would you buy for 3 months?"

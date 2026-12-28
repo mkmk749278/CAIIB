@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Hold the lift, please, Mr Bakshi is coming with us. He wants to see with his own eyes what becomes of his five years.
+N001 · Mr Bakshi has come with us today. He wants to see with his own eyes what becomes of his five years.
 
 > 1 C: "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026"
 
@@ -352,7 +352,7 @@ N082 · The ISDA master agreement.
 
 ## Five questions, the way the paper asks them
 
-N083 · Mr Bakshi has a train, so we do these quickly. First. In which swap is the principal only notional?
+N083 · Five questions before Mr Bakshi's train. First. In which swap is the principal only notional?
 
 > 1 C: "1. Principal only notional?" · H: 6 s
 
@@ -414,6 +414,6 @@ N097 · Nisar's brother makes brake parts. He delivers today, and his customer p
 
 > 1 C: "Sold today, paid after 90 days"
 
-N098 · Is there somebody who buys such an unpaid bill from him? And if the customer never pays, who has the loss? The lift is here, Mr Bakshi, mind your umbrella.
+N098 · Is there somebody who buys such an unpaid bill from him? And if the customer never pays, who has the loss?
 
 > 1 C: "Who buys an unpaid bill? Who bears the loss?"

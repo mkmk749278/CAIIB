@@ -328,7 +328,7 @@ N076 · Forty thousand rupees.
 
 ## Five questions, the way the paper asks them
 
-N077 · Asif has picked up his phone, and he writes down the answers. First. What is the range of a CIBIL score?
+N077 · Asif writes down the answers, so be exact. First. What is the range of a CIBIL score?
 
 > 1 C: "1. CIBIL score: range?" · H: 6 s
 
@@ -390,6 +390,6 @@ N091 · On the way out Asif asks, I can put aside five hundred rupees a month, n
 
 > 1 C: "Rs 500 a month: a little of many shares?"
 
-N092 · You can. But who buys them for you, and who takes care that nobody runs off with the money? Mind the oil on the floor.
+N092 · You can. But who buys them for you, and who takes care that nobody runs off with the money?
 
 > 1 C: "Who invests it? Who guards the money?"

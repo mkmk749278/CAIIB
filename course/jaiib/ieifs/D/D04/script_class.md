@@ -384,6 +384,6 @@ N090 · But now Mr Wadhwa is upset. His neighbour bought the same bond last year
 
 > 1 C: "Bought at 100, today 96"
 
-N091 · The government has not become poorer. It pays every rupee. So why did the price fall? Think about what new bonds pay today. And hold the door for him, he has his stick.
+N091 · The government has not become poorer. It pays every rupee. So why did the price fall? Think about what new bonds pay today.
 
 > 1 C: "The government still pays. Why 96?"

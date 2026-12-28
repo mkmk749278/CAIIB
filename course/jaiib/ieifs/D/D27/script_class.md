@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Lift your feet, the sweeper wants to pass. And then look at the poster over there, for it holds our whole class.
+N001 · On the platform of Itarsi hangs a poster for a bond. In one corner stand three letters, quite small, and they are our whole class today.
 
 > 1 C: "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026"
 
@@ -300,7 +300,7 @@ N069 · One crore.
 
 ## Five questions, the way the paper asks them
 
-N070 · The goods train is passing, so I will speak up. First. In which year was CRISIL founded?
+N070 · Five about the agencies. First. In which year was CRISIL founded?
 
 > 1 C: "1. CRISIL: year?" · H: 6 s
 
@@ -362,6 +362,6 @@ N084 · Mr Lakhera asks a very good question. Double A plus is good, he understa
 
 > 1 C: "What is above AA+? Where does it become dangerous?"
 
-N085 · And how do they find these letters, does somebody throw dice? His train is here, so hold his bag, Deshraj.
+N085 · And how do they find these letters, does somebody throw dice?
 
 > 1 C: "How are the letters found?"

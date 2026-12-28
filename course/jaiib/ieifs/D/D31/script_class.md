@@ -202,7 +202,7 @@ N046 · The fourth tray is new. A life cycle fund has a fixed end date, and it m
 
 > 1 C: "LIFE CYCLE FUNDS: end date after 5 to 30 years (since 26 February 2026) · old, stopped: SOLUTION-ORIENTED (retirement, children)"
 
-N047 · And the fifth is called others, but it is asked most. An index fund simply buys what is in an index, for example all fifty companies of the Nifty.
+N047 · And the fifth is called others, but it is asked most. An index fund simply buys what is in an index, for example all fifty companies of the Nifty. At least ninety-five per cent of its money must be there.
 
 > 1 C: "INDEX FUND: copies an INDEX, at least 95%"
 
@@ -348,7 +348,7 @@ N081 · Two thousand five hundred.
 
 ## Five questions, the way the paper asks them
 
-N082 · Gopal weighs our box, so five more. First. By what do we divide funds into open-ended and close-ended?
+N082 · Gopal weighs our box, and we use the time. First. By what do we divide funds into open-ended and close-ended?
 
 > 1 C: "1. Open-ended, close-ended: sorted by?" · H: 7 s
 
@@ -410,6 +410,6 @@ N096 · Asif has decided. Five hundred rupees every month into one fund. But eve
 
 > 1 C: "Rs 500 a month · a number every day · a needle on red"
 
-N097 · How is this number made? And what does the needle want to tell him? Eat the pedas outside, please, Gopal's mother is watching.
+N097 · How is this number made? And what does the needle want to tell him?
 
 > 1 C: "How is the daily number made? What does the needle say?"

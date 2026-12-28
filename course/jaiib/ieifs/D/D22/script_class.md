@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Who has left the fan on the papers? Rehana's bills are all over the floor. Never mind, I like them there, look how many there are.
+N001 · Rehana's bills are lying all over the floor, a fan has blown them from the desk. Look how many there are, and each one is money that has not come yet.
 
 > 1 C: "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026"
 
@@ -106,7 +106,7 @@ N023 · For years there were these three. In June twenty twenty-three a fourth c
 
 > 1 C: "FOURTH, since 7 JUNE 2023: INSURANCE COMPANIES"
 
-N024 · And with the new rules a fifth one came, the government's guarantee fund for small firms.
+N024 · And with the new rules a fifth one came, the government's guarantee trust for small firms, C-G-T-M-S-E.
 
 > 1 C: "FIFTH, since 2026: CREDIT GUARANTEE FUND TRUST (CGTMSE)"
 
@@ -322,7 +322,7 @@ N075 · No, only as a buyer.
 
 ## Five questions, the way the paper asks them
 
-N076 · Pick up one bill each, and answer while you do it. First. In which year did the Reserve Bank publish its first guidelines for TReDS?
+N076 · Take these five while we pick the bills up. First. In which year did the Reserve Bank publish its first guidelines for TReDS?
 
 > 1 C: "1. First guidelines: year?" · H: 6 s
 
@@ -384,6 +384,6 @@ N090 · All this works when you have sold something. But this afternoon two youn
 
 > 1 C: "A solar grain dryer: one model, no sales, no land"
 
-N091 · No sales, no land, no bills. No bank will lend them money. Who would put money into such an idea, and what does he want for it? Rehana, here is the last one, it was under my shoe.
+N091 · No sales, no land, no bills. No bank will lend them money. Who would put money into such an idea, and what does he want for it?
 
 > 1 C: "Who puts money into an idea?"

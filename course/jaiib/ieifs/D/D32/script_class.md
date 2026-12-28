@@ -336,7 +336,7 @@ N078 · No. It is only less risky.
 
 ## Five questions, the way the paper asks them
 
-N079 · Back in Asif's jeep, it is hot under this roof, so let us take five quick questions. First. By when must the net asset value be published?
+N079 · Now five questions, back in Asif's jeep. First. By when must the net asset value be published?
 
 > 1 C: "1. NAV: by what time?" · H: 6 s
 
