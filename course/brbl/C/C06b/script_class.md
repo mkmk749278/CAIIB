@@ -24,7 +24,7 @@ N002 · Is the mill now closed? No. Behind the gate the machines are still runni
 N003 · First tell me one thing from last time. How many days did we have to wait before Imran could go with the glue?
 > 2 C: "Notice under s. 13(2) → ? days" · H: 4 s
 
-N004 · Sixty. Now the bank has four doors, and it may choose one or several. The first is what he's doing here, taking possession. The second, it takes over the management of the business. The third, it puts a manager over the property. And the fourth has to do with that customer who's owed Shivappa money for eleven months. What can the bank tell him?
+N004 · Sixty. Now section thirteen, four, opens four doors for the bank, and it may choose one or several. The first is what he's doing here, taking possession. The second, it takes over the management of the business. The third, it puts a manager over the property. And the fourth has to do with that customer who's owed Shivappa money for eleven months. What can the bank tell him?
 > 2 C: "s. 13(4): 1 POSSESSION · 2 take over MANAGEMENT · 3 appoint a MANAGER · 4 write to his DEBTOR: ?" · H: 8 s
 
 N005 · Pay us, not him.
@@ -54,7 +54,7 @@ N012 · Sixty-five per cent. It's enough.
 
 ## What this paper does
 
-N013 · Back to the gate. This is symbolic possession. Three things belong to it. The sheet goes to Shivappa in his hand. A second goes on the gate. And the third?
+N013 · Back to the gate. This is symbolic possession. Three things belong to it. The sheet, the notice in Appendix Four, goes to Shivappa in his hand. A second goes on the gate. And the third?
 > 4 C: "POSSESSION NOTICE, Appendix IV: 1 to the BORROWER · 2 on the DOOR · 3 in ?" · H: 6 s
 
 N014 · In two newspapers, one in the local language, here Kannada. And at the latest within seven days. This was asked about a godown. The bank took the godown on the third of June. The newspaper has it on the twelfth. In time?
@@ -66,7 +66,7 @@ N015 · No. The tenth was the last day.
 N016 · And if it wasn't Shivappa standing there, but a locked gate and two dogs? May Imran climb over it?
 > 4 C: "Gate locked → officer breaks it open?" · H: 5 s
 
-N017 · No. He goes to a magistrate. In a big city it's the Chief Metropolitan Magistrate. And elsewhere, like in Raichur?
+N017 · No. He goes to a magistrate, under section fourteen. In a big city it's the Chief Metropolitan Magistrate. And elsewhere, like in Raichur?
 > 4 C: "✗ s. 14: CHIEF METROPOLITAN MAGISTRATE or ?" · H: 6 s
 
 N018 · The District Magistrate. The bank brings him an affidavit with nine points. That the debt is real, that the notice was sent, that it answered the objection. Is he a judge now, who decides who's right?
@@ -132,7 +132,7 @@ N036 · Because a bank may only do banking. Milling rice isn't on its list.
 
 ## Three glasses
 
-N037 · Now the money. Savitri puts three glasses in a row on the table. She pours from left to right, and only when one's full does the next one get something. The bank, Shivappa, the costs. In which order?
+N037 · Now the money, and section thirteen, seven. Savitri puts three glasses in a row on the table. She pours from left to right, and only when one's full does the next one get something. The bank, Shivappa, the costs. In which order?
 > 7 C: "s. 13(7): BANK'S DUES · RESIDUE to the borrower · COSTS → order?" · H: 8 s
 
 N038 · First the costs, then the bank, then what's left goes to the one it belongs to. So the costs come before the bank, that's the trap.

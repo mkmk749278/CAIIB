@@ -21,7 +21,7 @@ N002 · This is Shivappa, from Krishna Rice Mills. He told the bank about it thr
 N003 · Behind him somebody clears her throat. Savitri runs the recovery department, and she's got one sentence that you'll hear often from now on. First be fair, then be quick. Before we ask anybody for money, she says, let's see how customers complain about us.
 > 1 C: "MODULE C · recovery, and the borrower's rights · first: a complaint against the BANK"
 
-N004 · So today it's about the RBI's Ombudsman. In many papers there were five to eight questions on it, more than on almost anything else. Who's covered, who sits there, and how do you reach him?
+N004 · So today it's about the RBI's Ombudsman. Who's covered, who sits there, and how do you reach him?
 > 1 C: "TODAY: the RBI OMBUDSMAN · who is covered · who decides · how to complain · 5 to 8 questions in some papers"
 
 
@@ -33,7 +33,7 @@ N005 · In the old days there were three doors. One for banks, since two thousan
 N006 · Integrated. The Integrated Ombudsman Scheme. And since the first of July twenty twenty-six there's a new edition. Anyone who complained before that day stays in the old one.
 > 2 C: "INTEGRATED OMBUDSMAN SCHEME, 2026: from 1 JULY 2026 · earlier complaints stay under 2021"
 
-N007 · Keep this date in mind. Almost all the numbers have changed with it, and the old ones sit among the options, smiling.
+N007 · Keep this date in mind. Almost all the numbers have changed with it, and the old ones are still in many books.
 > 2 C: "⚠ old 2021 numbers = traps"
 
 N008 · The scheme stands on four Acts. The RBI Act. The Banking Regulation Act. The Act on payment systems. The fourth has to do with the people who keep your credit score. Which Act is that?
@@ -51,7 +51,7 @@ N010 · No. That's another road, it comes later in this module.
 N011 · Imran makes two columns. Every commercial bank is in. The regional rural banks too, and the State and Central co-operative banks. An urban co-operative bank is in if it's on the RBI's schedule. And if it isn't? Then it depends on the deposits. From how much? Fifty crore.
 > 3 C: "≥ ₹50 CRORE deposits"
 
-N012 · This one number was asked four times.
+N012 · Fifty crore. Only for the town banks that aren't on the schedule.
 > 3 C: "≥ ₹50 CRORE deposits"
 
 N013 · For a finance company, it depends on its size, on its assets. It must take deposits, or deal with customers. And be how big? A hundred crore.
@@ -66,7 +66,7 @@ N015 · Out.
 N016 · Then the companies with wallets on the phone that aren't banks, and the credit bureaus. They're in as well.
 > 3 C: "IN: non-bank wallet issuers · credit information companies"
 
-N017 · And now the ones outside, although the RBI watches over them. The most famous one was asked five times. Who lends only for flats and houses?
+N017 · And now the ones outside, although the RBI watches over them. The best known one first. Who lends only for flats and houses?
 > 3 C: "OUT, asked 5 times: lenders for homes = ?" · H: 6 s
 
 N018 · Housing finance companies. Also outside are those that only build roads and dams, the infrastructure finance companies. And the primary dealers, who trade in government paper. Also the core investment companies, that only hold shares of their own group, and the companies that guarantee mortgages.
@@ -87,13 +87,13 @@ N021 · Imran's got an objection. If we give Shivappa his money back tomorrow, t
 N022 · No. It's enough if the service was bad. It's called deficiency in service, and no money has to be lost for it. Three weeks of silence are enough.
 > 4 C: "DEFICIENCY IN SERVICE: any shortcoming, even WITHOUT financial loss"
 
-N023 · Now three stories from the exam. A payment you didn't make, trouble with a credit card, and a fraud on the phone. Which of them may go to the Ombudsman?
+N023 · Now three stories from the counter. A payment you didn't make, trouble with a credit card, and a fraud on the phone. Which of them may go to the Ombudsman?
 > 4 C: "Unauthorised payment · credit card dispute · digital fraud → which count?" · H: 5 s
 
 N024 · All three.
 > 4 C: "ALL"
 
-N025 · And who may complain? Say Rahul lives in Dubai and has an N-R-E account here. His question came up in three papers. May he?
+N025 · And who may complain? Say Rahul lives in Dubai and has an N-R-E account here. May he?
 > 4 C: "NRI with an NRE account → may complain?" · H: 6 s
 
 N026 · Yes. What counts is where the bank works, not where the customer sleeps.
@@ -111,7 +111,7 @@ N028 · No. Only if it's the advocate's own account.
 N029 · Shivappa pushes back his cap. And who's this Ombudsman? A judge? No. An officer of the RBI itself. It appoints him, and mostly a deputy too. For how long at a time?
 > 5 C: "OMBUDSMAN = RBI OFFICER, appointed for ? years at a time" · H: 6 s
 
-N030 · Three years. This came up five times.
+N030 · Three years at a time.
 > 5 C: "3 YEARS at a time · Deputy too"
 
 N031 · In Hindi one says Lokpal for both, and so the examiner once mixed in the other Lokpal, the one against corruption. That Lokpal sits for five years, or until what age? Seventy.
@@ -126,7 +126,7 @@ N033 · And do I have to travel to Bengaluru? No. It's all the same where you li
 
 ## Three ways, and one that isn't
 
-N034 · How do you file a complaint? Over the RBI's website. By email. Or by letter, to a city in the north where all letters arrive. Which one?
+N034 · How do you file a complaint? Over the RBI's website, the Complaint Management System, C-M-S. By email. Or by letter, to a city in the north where all letters arrive. Which one?
 > 6 C: "1 cms.rbi.org.in · 2 crpc@rbi.org.in · 3 letter to the CENTRALISED RECEIPT AND PROCESSING CENTRE, ?" · H: 6 s
 
 N035 · Chandigarh.

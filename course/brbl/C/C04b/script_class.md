@@ -33,7 +33,7 @@ N005 · The council has two hats. With the first one, it only tries to bring the
 N006 · Conciliation. Two chairs, close together. Only if that fails, it becomes a judge, an arbitrator. And if the need's great? May it order some money even before the end?
 > 2 C: "1 CONCILIATION → fails → 2 ARBITRATION · interim relief before the award: possible?" · H: 6 s
 
-N007 · Yes. An interim payment, to help while the case is still going on. One statement in the paper said that it can't, and it was wrong.
+N007 · Yes. An interim payment, to help while the case is still going on.
 > 2 C: "✓ INTERIM MEASURES by the council · not by the RBI"
 
 N008 · All of this runs by a law that you'll meet more often. The Arbitration and Conciliation Act of nineteen ninety-six. And how do you file a reference with the council today? Online — the old portal for this was called Samadhaan.
@@ -102,10 +102,10 @@ N026 · First class, or a Metropolitan Magistrate.
 
 ## The Minister and the Secretary
 
-N027 · Now we fly to Delhi. There, two groups think about small firms. Neither of them helps Rukmini with her bill. The first is the National Board, with its head office in Delhi. It has a chapter to itself in the Act, the second. This was asked three times. Forty-seven people sit there. Whom would you put in the chair?
+N027 · Now we fly to Delhi. There, two groups think about small firms. Neither of them helps Rukmini with her bill. The first is the National Board, with its head office in Delhi. It has a chapter to itself in the Act, the second. Forty-seven people sit there. Whom would you put in the chair?
 > 5 C: "CHAPTER II = NATIONAL BOARD FOR MSMEs · head office DELHI · 47 members · Chair = ?" · H: 5 s
 
-N028 · The Minister. And how often must they meet? Twice a year was a wrong option. It's more often.
+N028 · The Minister. And how often must they meet? Twice a year isn't enough.
 > 5 C: "Chair: MINISTER for MSMEs · meets at least once every ? months" · H: 5 s
 
 N029 · Every three months. Three members of Parliament are in it. Two from the Lok Sabha, and one from the Rajya Sabha. And from the RBI, somebody of a certain rank. Governor, or Executive Director?
@@ -123,7 +123,7 @@ N032 · No. And who may remove a member, the Supreme Court or the Central Govern
 N033 · The Central Government. But first it must listen to him.
 > 5 C: "CENTRAL GOVERNMENT, after a hearing"
 
-N034 · The second group is smaller, and it was asked four times. The Advisory Committee. Before the government changes the size limits, it has to ask this committee. Here, the Minister is not in the chair. Who chairs it instead?
+N034 · The second group is smaller, and it stands in section seven. The Advisory Committee. Before the government changes the size limits, it has to ask this committee. Here, the Minister is not in the chair. Who chairs it instead?
 > 5 C: "ADVISORY COMMITTEE, s. 7: Chair = ? · advises before the size limits are changed" · H: 6 s
 
 N035 · The Secretary of the ministry. So the Board has the Minister, the Committee has the Secretary. Say it once yourself, the other way round. Who sits in the Committee's chair, and who in the Board's?
@@ -144,7 +144,7 @@ N039 · And the rules for it all? Those for the Board are made by the Centre. An
 N040 · By the State.
 > 5 C: "STATE"
 
-N040a · One old question asked for the numbers of these sections. Hiding the dues in the accounts, that's section twenty-two. The penalties are in twenty-seven, and since October also in twenty-seven A. And the Centre makes its rules under twenty-nine, for the Board, its Member-Secretary, the fund and the forms.
+N040a · Four numbers for the edge of your page. Hiding the dues in the accounts, that's section twenty-two. The penalties are in twenty-seven, and since October also in twenty-seven A. And the Centre makes its rules under twenty-nine, for the Board, its Member-Secretary, the fund and the forms.
 > 6 C: "s. 22 disclose dues in ACCOUNTS · s. 27, 27A PENALTIES · s. 29 rules by the CENTRE: Board, Member-Secretary, FUND, forms · s. 30 rules by the STATE"
 
 

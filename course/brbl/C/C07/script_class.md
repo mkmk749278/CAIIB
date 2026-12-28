@@ -72,7 +72,7 @@ N016 · So much for the bank's side. Now to Shivappa's letter, and where he can 
 N017 · No, that one's from two thousand two. The law that built them is called the Recovery of Debts Act. In it, the first room is in section three, the upper one in section eight.
 > 4 C: "✗ RECOVERY OF DEBTS ACT, 1993 · DRT s. 3 · DRAT s. 8"
 
-N018 · What you file at the lower one, the D-R-T, is an application. And in the upper one?
+N018 · What you file at the lower one, the D-R-T, is an application, under section seventeen. And in the upper one, under section eighteen?
 > 4 C: "DRT: APPLICATION, s. 17 · DRAT: ?, s. 18" · H: 5 s
 
 N019 · An appeal. If you mix up the two words, you mix up all the numbers after them.
@@ -87,7 +87,7 @@ N020 · Now Shivappa's question. The glue came on the tenth of June. What can he
 N021 · Only against the sheet. As long as the bank only writes letters, the door's closed. It opens with the first step against his property.
 > 5 C: "✓ a MEASURE under s. 13(4) · ✗ the reply under s. 13(3A)"
 
-N022 · And now the number that was asked eight times. The door stays open for forty-five days. Not thirty, not sixty. Twenty days are left in June. From the tenth of June, which day is the last?
+N022 · And now the number of this class. The door stays open for forty-five days. Not thirty, not sixty. Twenty days are left in June. From the tenth of June, which day is the last?
 > 5 C: "s. 17: within 45 DAYS of the measure · 10 June + 45: 20 in June + ? in July = ?" · H: 10 s
 
 N024 · The twenty-fifth of July.
@@ -123,7 +123,7 @@ N032 · Where his branch is.
 N033 · And if somebody lives in Srinagar? Older books say he has to go to the district judge. Where does he go today?
 > 6 C: "JAMMU AND KASHMIR: old: DISTRICT JUDGE → today ?" · H: 5 s
 
-N034 · As everywhere in India, to the Debts Recovery Tribunal.
+N034 · Since twenty twenty, as everywhere in India, to the Debts Recovery Tribunal.
 > 6 C: "DRT, then DRAT ( since 18 March 2020 )"
 
 

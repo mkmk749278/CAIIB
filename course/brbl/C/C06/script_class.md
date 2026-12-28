@@ -15,7 +15,7 @@
 N001 · Imran's letter had nine lines, and four of them were angry. Savitri has crossed all of it out. Left on the paper is only the name, Krishna Rice Mills. Now we'll write it again, she says, and this time the law helps us.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module C · May / June 2027 · rules up to 31 December 2026"
 
-N002 · This one letter was asked nine times in the papers we know. Who gets it, what's in it, how long it runs, and what you do if he writes back. After it, you'll be able to write one yourself.
+N002 · This one letter decides whether everything after it stands. Who gets it, what's in it, how long it runs, and what you do if he writes back. After it, you'll be able to write one yourself.
 > 1 C: "THE DEMAND NOTICE, s. 13(2): to WHOM · WHAT · HOW LONG · and the REPLY"
 
 
@@ -24,7 +24,7 @@ N002 · This one letter was asked nine times in the papers we know. Who gets it,
 N003 · In the folder there are two names. Shivappa signed for the loan. His brother signed too, as guarantor. Does the brother also get a letter? Is he a borrower in this law, although he never saw a rupee?
 > 2 C: "BORROWER: the one who took the loan ✓ · the GUARANTOR?" · H: 6 s
 
-N004 · Yes. The word borrower is wide here, and it came up seven times. The guarantor is in it. And Shivappa's aunt, who gave a small house as security for him?
+N004 · Yes. The word borrower is wide here. The guarantor is in it. And Shivappa's aunt, who gave a small house as security for him?
 > 2 C: "✓ guarantor · a person who gave her house as MORTGAGE for him?" · H: 5 s
 
 N005 · She too. Whoever took the money, whoever guaranteed it, whoever gave a security for it. A statement that leaves out the guarantor is wrong.
@@ -57,7 +57,7 @@ N012 · Yes. The Act names it itself.
 N013 · And the machines? They stand in the mill and work, he uses them every day. But they're the bank's security. What's that called, pledge or hypothecation?
 > 3 C: "Movable, stays with the BORROWER = PLEDGE / HYPOTHECATION?" · H: 6 s
 
-N014 · Hypothecation. For movable things, without handing them over. With a pledge, one hands it over. And here a paper asked for the exact section. Section two, one, n.
+N014 · Hypothecation. For movable things, without handing them over. With a pledge, one hands it over. The exact place is section two, one, n.
 > 3 C: "HYPOTHECATION, s. 2(1)(n) · movable · NO possession given · pledge = possession given"
 
 N015 · The paddy comes and goes, every day there are different bags. The charge floats above it, and when it gets serious, it sinks down and holds on to what's there. What do we call that moment?
@@ -108,13 +108,13 @@ N028 · Shivappa isn't the kind of man who hides. But others are. The postman ri
 N029 · In the newspaper. In two newspapers, and one of them must be in the local language.
 > 5 C: "TWO leading NEWSPAPERS, one in the LOCAL LANGUAGE"
 
-N030 · In one exam paper there was an option, within six months. Is there such a deadline in the rule?
+N030 · And must the bank publish it within six months? Is there such a deadline in the rule?
 > 5 C: "'Within 6 months' in Rule 3?" · H: 5 s
 
 N031 · No. That's invented. And the bank doesn't put it in the newspaper straight away, only if the normal way fails.
 > 5 C: "✗ no such deadline · only when normal service fails"
 
-N032 · And from the day the letter arrives, something is frozen. May Shivappa quickly sell the mill to his cousin?
+N032 · And from the day the letter arrives, something is frozen, by section thirteen, thirteen. May Shivappa quickly sell the mill to his cousin?
 > 5 C: "After the notice: sell the MILL without the bank's consent?" · H: 5 s
 
 N033 · No. Not sell, not lease, unless the bank agrees in writing. And his bags of rice, may he sell those?
@@ -129,7 +129,7 @@ N034 · Yes. That's his ordinary business. If he wasn't allowed to, he could nev
 N035 · On the first of May there's a letter with a peacock on it. Shivappa writes, you've charged me the interest for March twice. Imran wants to put it into the drawer. Until June there's time, he says. Is he right?
 > 6 C: "Borrower's OBJECTION received → ignore it until day 60?" · H: 5 s
 
-N036 · No. The bank must read it, and if it says no, it must give its reasons. Once it had one week for that. Today it has fifteen days. From the first of May, until when?
+N036 · No. The bank must read it, and if it says no, it must give its reasons. That's section thirteen, three A. Once it had one week for that. Today it has fifteen days. From the first of May, until when?
 > 6 C: "s. 13(3A): REASONS for rejecting, within 15 DAYS ( old: 1 week ) · 1 May + 15 = ?" · H: 7 s
 
 N038 · The sixteenth of May.

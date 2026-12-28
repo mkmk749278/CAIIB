@@ -51,7 +51,7 @@ N010 · Fifteen. So until the sixteenth of June. The day after is the appointed 
 N011 · And if they'd written, sixty days? In a case it was just like that. Can you agree on sixty days with a small supplier?
 > 3 C: "Written credit of 60 DAYS → valid?" · H: 6 s
 
-N012 · No. There's an upper limit, even if both have signed. Not sixty, not ninety. This was asked more than ten times. What's the limit in days? Forty-five days.
+N012 · No. There's an upper limit, even if both have signed. Not sixty, not ninety. What's the limit in days? Forty-five days.
 > 3 C: "≤ 45 DAYS from acceptance"
 
 N014 · So the latest day, from the first of June on?
@@ -138,7 +138,7 @@ N037 · The mill sells its rice in three States, and has an office in Hyderabad.
 N038 · At hers. The one who waits for her money shouldn't have to travel as well.
 > 6 C: "where the SUPPLIER is · buyer anywhere in India"
 
-N039 · And who sits there? The wrong option was three to seven people. From three to how many is it really?
+N039 · And who sits there? Not up to seven people, it's a smaller table. From three to how many?
 > 6 C: "MEMBERS: 3 to ?" · H: 5 s
 
 N040 · Five. And who chairs this council? There's been a change since the fifteenth of December twenty twenty-six. Before, it was the Director of Industries. That's how it is in all the old books. Now it's an officer of the State who's at least a Joint Director. A Deputy Director from Kalaburagi, may he take the chair?

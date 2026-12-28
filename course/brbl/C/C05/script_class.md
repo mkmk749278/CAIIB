@@ -15,7 +15,7 @@
 N001 · The yellow line in Imran's list has turned red. For three months, nothing's come from Krishna Rice Mills. The loan is four crore. Imran already has his bag over his shoulder. I'm going to the mill now, he says, and I'll lock it.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module C · May / June 2027 · rules up to 31 December 2026"
 
-N002 · With what, asks Savitri. With a padlock, says Imran. She pushes a thin book across to him. With this, or not at all. It has a long name, and we say it like a word. SARFAESI. In some papers there were ten to fifteen questions about it. We'll need six classes for it, one after another.
+N002 · With what, asks Savitri. With a padlock, says Imran. She pushes a thin book across to him. With this, or not at all. It has a long name, and we say it like a word. SARFAESI. It is the strongest tool a bank has. We'll need six classes for it, one after another.
 > 1 C: "SARFAESI ACT, 2002 · 10 to 15 questions in some papers"
 
 N003 · Today only two questions. Why does this law exist, and who may use it? Because not everyone who's lent money may do that.
@@ -45,7 +45,7 @@ N009 · The twenty-first of June. The law reaches back to that day.
 
 ## Mister Shivappa calls a lawyer
 
-N010 · Shivappa, whose mill it is, has heard about it, and he's angry. A bank that's its own judge? That can't be allowed. It isn't a stupid thought. In two thousand four, a company went to the Supreme Court with just this question. Mardia Chemicals. This case was asked eight times. What do you think, did the law fall, or did it stay?
+N010 · Shivappa, whose mill it is, has heard about it, and he's angry. A bank that's its own judge? That can't be allowed. It isn't a stupid thought. In two thousand four, a company went to the Supreme Court with just this question. Mardia Chemicals. Keep this name. What do you think, did the law fall, or did it stay?
 > 3 C: "MARDIA CHEMICALS v. UNION OF INDIA ( 2004 ): Act struck down / upheld?" · H: 6 s
 
 N011 · It stayed. Only one piece was cut out. The borrower was allowed to complain to the tribunal, but first he had to deposit seventy-five per cent, three quarters of what the bank asked for. With Shivappa's four crore, how much would that be?
@@ -78,7 +78,7 @@ N020 · No. Only when the bank takes an actual enforcement measure. You'll see t
 
 ## Which bank is a bank?
 
-N021 · Now for the second question. Who may use the book? Savitri draws a circle. Inside there's every banking company, the nationalised banks, the State Bank. That's easy. And now one that was asked five times. A small rural bank, a Gramin bank, may it too?
+N021 · Now for the second question. Who may use the book? Savitri draws a circle. Inside there's every banking company, the nationalised banks, the State Bank. That's easy. And now one that isn't so easy. A small rural bank, a Gramin bank, may it too?
 > 4 C: "REGIONAL RURAL BANK → may use SARFAESI?" · H: 6 s
 
 N022 · Yes. It isn't named in the Act itself, though. The Central Government brought it in by a notification, in two thousand seven.
@@ -96,7 +96,7 @@ N025 · The Central Government.
 
 ## Not every finance company
 
-N026 · And the ones that aren't banks? Here the word is financial institution. Inside are the big ones, and two from abroad. One belongs to the World Bank, I-F-C. The other was added in two thousand three, and it sits in Manila, the Asian Development Bank. And the finance companies, the N-B-F-Cs? Every one of them that's registered with the RBI?
+N026 · And the ones that aren't banks? Here the word is financial institution. Inside are the big ones, with trustees and reconstruction companies. And two from abroad. One belongs to the World Bank, I-F-C. The other was added in two thousand three, and it sits in Manila, the Asian Development Bank. And the finance companies, the N-B-F-Cs? Every one of them that's registered with the RBI?
 > 5 C: "FINANCIAL INSTITUTION: public institutions · IFC · ASIAN DEVELOPMENT BANK · debenture trustees · reconstruction companies · NBFC registered with RBI → automatically?" · H: 5 s
 
 N028 · No. Only those which the government has named. And they need a certain size. A hundred crore of assets.
@@ -120,7 +120,7 @@ N033 · Two short points are left. Fathima comes in with a folder under her arm.
 N034 · No. Both roads may run side by side. The Supreme Court said that in two thousand eight. Remember the name, Transcore.
 > 6 C: "✗ TRANSCORE ( 2008 ): both remedies together"
 
-N035 · And the second. If a word in this Act is not defined, you look it up in four other Acts. The Contract Act, the Transfer of Property Act, the Companies Act. And the SEBI Act. One option says, the Banking Regulation Act. Is it on the list?
+N035 · And the second. If a word in this Act is not defined, you look it up in four other Acts. The Contract Act, the Transfer of Property Act, the Companies Act. And the SEBI Act. And the Banking Regulation Act, is it on the list?
 > 6 C: "Undefined words: CONTRACT ACT · TRANSFER OF PROPERTY ACT · COMPANIES ACT · SEBI ACT · BANKING REGULATION ACT?" · H: 5 s
 
 N036 · No. That's the trap.
