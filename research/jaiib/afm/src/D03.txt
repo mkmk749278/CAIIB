@@ -22,7 +22,7 @@ Who need not do this? A resident person of sixty or more who has no business and
 But if the aunt opened a shop, she would have to pay in advance too. || with a BUSINESS: must pay
 Whoever pays too late or too little pays interest. For the first two dates there is a small relief: no interest is charged if you have paid at least twelve per cent by June and thirty-six per cent by September. || late or short: INTEREST · enough for safety: JUNE 12%, SEPTEMBER 36%
 Now a case from the paper. A company owes ten lakh in all. By June it pays one lakh, by September two more, by December two more. Has it kept the rule? || COMPANY: TAX 10 LAKH · paid 1 + 2 + 2 LAKH: enough? || 16
-No, on none of the three days, it paid only ten per cent by June, thirty by September, and fifty by December. || 1 < 1.5 · 3 < 4.5 · 5 < 7.5 LAKH
+No, it failed on all three dates. It paid only ten per cent by June, thirty by September, and fifty by December. || 1 < 1.5 · 3 < 4.5 · 5 < 7.5 LAKH
 And the rest came on the thirty-first of March. That is too late as well, the last day is the fifteenth. || REST by 31 MARCH: late, due 15 MARCH
 How much must be paid by the fifteenth of December? || by 15 DECEMBER: ? || 6
 Seventy-five per cent. || 75%
@@ -36,7 +36,7 @@ Above one crore of income, a surcharge of twelve per cent is added on the tax. A
 A firm with an income of ten lakh. How much is the tax, with the cess? || FIRM: INCOME Rs 10 LAKH: TAX + CESS? || 14
 Three lakh twelve thousand. || 3,00,000 × 1.04 = Rs 3,12,000
 And the partners do not pay again for their share of the profit. You remember, it is exempt. || PARTNER'S SHARE of profit: EXEMPT
-And if the firm made a loss? A firm and a company must send in a return anyway. || RETURN: a FIRM and a COMPANY always, even with a LOSS
+And if the firm made a loss? A firm and a company must still file a return anyway. || RETURN: a FIRM and a COMPANY always, even with a LOSS
 Which rate does an LLP pay? || LLP: RATE? || 6
 Thirty per cent, flat. || 30%
 ## Companies
@@ -46,7 +46,7 @@ But under section two hundred, called one hundred and fifteen B-A-A in older pap
 In return it is exempt from Minimum Alternate Tax, or MAT, the minimum tax floor that other companies must pay. And once it has chosen, it cannot go back. || no MINIMUM ALTERNATE TAX · choice cannot be REVERSED
 A new manufacturing company pays fifteen per cent, if it began within the time that the law allowed. || NEW MANUFACTURING company: 15%, section 201 (old: 115BAB)
 And a foreign company pays thirty-five per cent, compared to forty per cent in the old books. || FOREIGN COMPANY: 35% (old: 40%)
-With twenty-two per cent there is a number that is asked again and again. Add ten per cent surcharge on the tax, and four per cent cess on both. || 22% × 1.10 × 1.04
+With twenty-two per cent there is a number that is asked again and again. Here a ten per cent surcharge applies at every income level, and four per cent cess is added on both. || 22% × 1.10 × 1.04
 On your calculator, twenty-two times one point one, times one point zero four. What do you get? || KEYS: 22 × 1.1 × 1.04 = ? || 14
 Twenty-five point one six eight per cent. This is the effective rate. || EFFECTIVE RATE 25.168%
 Arul's company has opted for Section two hundred, and has fifty lakh of taxable profit. How much tax will it pay in all? || TAXABLE PROFIT 50 LAKH × 25.168% = ? || 13
@@ -69,12 +69,12 @@ The books show fifty lakh of profit, and the tax return forty lakh, because of h
 A deferred tax liability. || DTL on 10 LAKH
 ## What comes back, and what never does
 Such a difference is called a timing difference, because it begins in one year and reverses in another. Sixteen past questions were about this. || TIMING DIFFERENCE: arises in one year, REVERSES later
-But a fine for a broken rule? In the books it is a cost, and the tax office never accepts it. Not this year, and not in ten years. || FINE, PENALTY: NEVER allowed
-That is a permanent difference. For it there is no deferred tax at all. || PERMANENT DIFFERENCE → NO deferred tax
+Now take a penalty for breaking a rule. In the books it is a cost, and the tax office never accepts it, not this year and not in ten years. || FINE, PENALTY: NEVER allowed
+That is a permanent difference, so it creates no deferred tax at all. || PERMANENT DIFFERENCE → NO deferred tax
 The same applies to agricultural, or farm, income. It sits in the book profit, and it is never taxed. || AGRICULTURAL INCOME: permanent too
 This rule is given in accounting standard twenty-two. It looks at the profit and loss account and calls them timing differences. || AS 22: PROFIT AND LOSS approach, TIMING differences
 The larger companies use Ind A-S twelve. It uses the balance sheet approach, comparing the book value with the tax value, and calls them temporary differences. || Ind AS 12: BALANCE SHEET approach, TEMPORARY differences
-With our ten-lakh machine after one year of depreciation, nine lakh stands in the books, and seven lakh fifty thousand for the tax. The difference is again one lakh fifty thousand. || 9,00,000 − 7,50,000 = 1,50,000: same result
+Take our ten-lakh machine after one year of depreciation: its book value is nine lakh, and its tax value is seven lakh fifty thousand. The difference is again one lakh fifty thousand. || 9,00,000 − 7,50,000 = 1,50,000: same result
 And in the balance sheet, deferred tax is always shown as non-current, even if it reverses within a year. || Ind AS 1: always NON-CURRENT
 A last trap. What does a deferred tax asset do to the profit of the year? || DTA recognised: PROFIT up or down? || 8
 A deferred tax asset increases the profit for the year because the tax expense goes down, whereas a deferred tax liability lowers the profit. || DTA → PROFIT ↑ · DTL → PROFIT ↓

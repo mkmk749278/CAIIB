@@ -1,6 +1,6 @@
 # B16 · "What goes through the house" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 22 of 22 past questions · last two fresh listeners 8 / 8 / 9 / 8.5 and 8 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B6.6 to B6.8 (special items; Form B; schedules 13 to 16; provisions).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · rules as on 31 December 2026". Banking Regulation Act, 1949, Third Schedule, Form B; RBI (Commercial Banks) Directions, 2025: Financial Statements; IRACP; Investment Portfolio.
 - Story: Porunai Bank, Tenkasi: Zakira, Thenmozhi, Isakki, Ponnusamy. Case: Agniyar Bank, Pattukkottai: Selvarani, Rahim.
@@ -252,7 +252,7 @@ N058 · And on the secured part, the provision rises with how long it stays doub
 
 > 1 C: "SECURED part: up to 1 year 25% · 1 to 3 years 40% · more than 3 years 100%"
 
-N059 · A loss asset, one hundred per cent.
+N059 · And for a loss asset, the provision is one hundred per cent.
 
 > 1 C: "LOSS: 100%"
 
@@ -276,7 +276,7 @@ N064 · One quick extra rule on provisions: if the bad loan was actually a fraud
 
 > 1 C: "FRAUD: provision over up to 4 QUARTERS, if reported in time"
 
-N065 · And a staff home loan, where the interest is paid only after the principal? Is the interest overdue from the first quarter?
+N065 · What about a bank staff home loan, where by rule interest is collected only after the principal is repaid? Is that interest overdue from the first quarter?
 
 > 1 C: "STAFF HOUSING LOAN, interest after principal: overdue at once?" · H: 7 s
 

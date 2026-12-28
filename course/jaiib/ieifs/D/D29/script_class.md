@@ -64,7 +64,7 @@ N013 · From three hundred to nine hundred.
 
 > 1 C: "300 to 900"
 
-N014 · A hundred to nine hundred, says an option. True?
+N014 · If an exam option says a hundred to nine hundred, is that true or false?
 
 > 1 C: ""100 to 900": true?" · H: 6 s
 
@@ -82,7 +82,7 @@ N017 · Whether he paid in time.
 
 ## Who keeps it?
 
-N018 · In nineteen ninety-nine, a working group under Siddiqui said banks must share information on borrowers who default.
+N018 · Now, who actually keeps these scores? In nineteen ninety-nine, a working group under Siddiqui said banks must share information on borrowers who default.
 
 > 1 C: "SIDDIQUI WORKING GROUP, 1999"
 
@@ -110,11 +110,11 @@ N024 · They are called credit information companies. The Reserve Bank registers
 
 > 1 C: "CREDIT INFORMATION COMPANIES: registered by RBI · CREDIT INFORMATION COMPANIES (REGULATION) ACT, 2005"
 
-N025 · And they keep reports on people and on companies, both.
+N025 · And they keep credit reports on both individuals and companies.
 
 > 1 C: "Reports on INDIVIDUALS and COMPANIES"
 
-N026 · Equifax, ICRA, Experian. Which one is not a credit information company?
+N026 · Between Equifax, ICRA, and Experian, which one is not a credit information company?
 
 > 1 C: "Equifax · ICRA · Experian: NOT a credit information company?" · H: 7 s
 
@@ -140,7 +140,7 @@ N031 · Siddiqui's.
 
 ## What must a bank do?
 
-N032 · Next, what must banks report and to whom? At first a bank was a member of one company, and another bank of another. So each knew only half.
+N032 · Next, what must banks report and to whom? At first, one bank joined one credit company and another bank joined a different one, so each knew only half.
 
 > 1 C: "OLD: each bank with one company → half a picture"
 
@@ -168,7 +168,7 @@ N038 · And how often? Since July twenty twenty-six every week. On the ninth, th
 
 > 1 C: "SINCE JULY 2026: WEEKLY (9th, 16th, 23rd, last day)"
 
-N039 · Must the bank ask Asif whether it may report him? No, the law allows it already, and other permitted users like telephone companies can also access this data.
+N039 · Must the bank ask Asif whether it may report him? No, the law allows it already. Other permitted users, like telephone companies, can also access this data.
 
 > 1 C: "Customer's consent: NOT needed, the ACT allows it"
 
@@ -206,7 +206,7 @@ N047 · Looking at your own number does not make it worse.
 
 > 1 C: "Your own check does NOT lower the score"
 
-N048 · And there it is. A card fee that he never owed, and beside it the word, settled.
+N048 · Asif opens his free report, and there it is: a card fee that he never owed, with the word settled beside it.
 
 > 1 C: "Entry: "SETTLED""
 
@@ -248,7 +248,7 @@ N057 · A hundred rupees.
 
 ## Score or rating?
 
-N058 · Finally, let us compare credit rating and credit score side by side. Nisar has letters from a credit rating, while Asif has a number from a credit score, and the exam loves to mix them.
+N058 · Finally, let us compare credit rating and credit score side by side. A company like Nisar's gets letters from a credit rating, while Asif gets a number from a credit score, and the exam loves to mix them.
 
 > 1 C: "NISAR: letters ↔ ASIF: number"
 

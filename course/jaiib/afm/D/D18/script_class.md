@@ -40,11 +40,11 @@ N007 · At the three hundredth jar the rent is paid. She has gained nothing, and
 
 > 1 C: "BREAK-EVEN POINT: NO PROFIT, NO LOSS"
 
-N008 · There the sales are as large as all the costs together, the fixed and the variable ones.
+N008 · At that point, total sales equal all costs put together, both fixed and variable.
 
 > 1 C: "TOTAL SALES = TOTAL COST, FIXED + VARIABLE"
 
-N009 · And said in the other way, there the contribution is as large as the fixed cost.
+N009 · In other words, that twenty rupees left from each jar, which we call contribution, equals the fixed cost.
 
 > 1 C: "CONTRIBUTION = FIXED COST"
 
@@ -52,7 +52,7 @@ N010 · So the first formula for break-even in units is what we have just done: 
 
 > 1 C: "BREAK-EVEN in UNITS = FIXED COST ÷ CONTRIBUTION per UNIT"
 
-N011 · Not divided by the price. The fifty rupees do not all belong to the rent, thirty of them go for mangoes and work.
+N011 · Not divided by the selling price. Suppose each jar sells for fifty rupees, all fifty do not go towards rent, because thirty rupees go for mangoes and work, leaving twenty.
 
 > 1 C: "not ÷ PRICE ✗"
 
@@ -90,7 +90,7 @@ N019 · Fifteen thousand rupees.
 
 > 1 C: "Rs 15,000"
 
-N020 · Now the second formula, for break-even sales in rupees: fixed cost divided by the P/V ratio, so you do not need the jars at all.
+N020 · Now the second formula, for break-even sales in rupees: fixed cost divided by the P/V ratio, that is, the Profit-Volume ratio, so you do not need the jars at all.
 
 > 1 C: "BREAK-EVEN in RUPEES = FIXED COST ÷ P/V RATIO"
 
@@ -182,7 +182,7 @@ N041 · Thirteen thousand three hundred and thirty-three, and a little more. To 
 
 ## Backwards
 
-N042 · Sometimes the exam flips the sum around: you are given the break-even sales and the ratio, and you have to find the fixed cost.
+N042 · Sometimes the exam flips the sum around: you are given the break-even sales and the P/V ratio, and you simply multiply them together to find the fixed cost.
 
 > 1 C: "backwards: FIXED COST?"
 
@@ -236,11 +236,11 @@ N054 · At three hundred jars they cross. On the left of it is loss, on the righ
 
 > 1 C: "they CROSS at 300 · left LOSS, right PROFIT"
 
-N055 · And look at the opening between the two lines. This is the angle of incidence.
+N055 · Notice the V-shaped opening formed where the sales line rises above the total cost line after they cross. That opening is called the angle of incidence.
 
 > 1 C: "ANGLE OF INCIDENCE: between the 2 LINES"
 
-N056 · If it is wide, the profit grows fast after the crossing. A wide angle is good.
+N056 · The wider that opening is, the faster the profit grows after the crossing.
 
 > 1 C: "WIDE ANGLE = high P/V RATIO = fast PROFIT"
 
@@ -312,7 +312,7 @@ N072 · He is right. We have assumed that every cost is either fixed or variable
 
 > 1 C: "costs: FIXED or VARIABLE"
 
-N073 · That the price and the cost per piece do not change. That the product mix stays the same. And that everything that is made is also sold.
+N073 · We also assume that the selling price and variable cost per piece do not change, that the product mix, the share of different items sold, stays the same, and that everything made is also sold.
 
 > 1 C: "PRICE, UNIT COST constant · SAME MIX · MADE = SOLD"
 
@@ -324,7 +324,7 @@ N075 · And for us in the bank. If a customer reaches the point only when he sel
 
 > 1 C: "CREDIT APPRAISAL: can he reach it and still PAY?"
 
-N076 · Before our bank case, think for a second: financial accounting or cost and management accounting, which branch does all this belong to?
+N076 · One quick theory question before our bank case: does break-even belong to financial accounting, or to cost and management accounting?
 
 > 1 C: "BREAK-EVEN: which ACCOUNTING?" · H: 6 s
 

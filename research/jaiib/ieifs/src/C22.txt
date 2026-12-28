@@ -25,7 +25,7 @@ SEBI. || SEBI
 Since when does SEBI have its own law? || SEBI Act: since? || 6
 Since the thirtieth of January, nineteen ninety-two. || 30 JANUARY 1992
 ## What SEBI can do to you
-Imagine an officer of a company. He knows today that a large order comes tomorrow. He buys shares tonight. || He knows today what the others learn tomorrow
+Now, how does SEBI stop cheating? Imagine an officer of a company who knows today that a large order is coming tomorrow, and buys shares tonight. || He knows today what the others learn tomorrow
 This is insider trading. He uses what the others cannot know. || INSIDER TRADING
 The penalty goes up to twenty-five crore, or three times the profit, whichever is higher. || PENALTY: up to Rs 25 CRORE or 3 TIMES the profit, whichever is HIGHER
 It is the same for fraud in the market. || Same for FRAUDULENT and unfair trade
@@ -33,7 +33,7 @@ Say he has gained six crore. Three times six is eighteen. Twenty-five is higher,
 And with a gain of twelve crore? Three times twelve is thirty-six, and that is higher. So thirty-six crore. || Profit 12: 3 × 12 = 36 → limit Rs 36 CRORE
 Must SEBI wait until the damage is done? No. After an inquiry it can say, stop this now, and do not do it again. That is a cease and desist order, section eleven D. || CEASE AND DESIST ORDER, section 11D: after an INQUIRY
 It may give this order to anybody, not only to a registered broker. It also applies when someone is only about to break the rule. || ANY PERSON, not only registered brokers · also if a breach is LIKELY · preventive
-It is not a punishment. A long penalty case need not come before it. || No formal penalty case needed first
+It is an urgent stop order, not a fine, so SEBI does not have to finish a long penalty case before passing it. || No formal penalty case needed first
 Anyone who does not agree can go to a special court, the Securities Appellate Tribunal, SAT, within forty-five days. || APPEAL 1: SECURITIES APPELLATE TRIBUNAL (SAT), 45 DAYS
 And from there to the Supreme Court, within sixty days. || APPEAL 2: SUPREME COURT, 60 DAYS
 Remember it simply: the higher the court, the longer the appeal window, forty-five days first, then sixty. || 45 → 60
@@ -47,7 +47,7 @@ Yes. The order can go to any person. || YES: ANY PERSON
 Now we move to the middle chairs. IRDAI, the Insurance Regulatory and Development Authority of India, which you already met in our insurance class. || IRDAI = INSURANCE REGULATORY AND DEVELOPMENT AUTHORITY OF INDIA
 It was the Malhotra committee that wanted it, in ninety-three. The act is from ninety-nine, and it started in April two thousand. || MALHOTRA COMMITTEE, 1993 → IRDA ACT, 1999 → 19 April 2000
 The government chooses all ten. One chairperson, up to five full-time members, and up to four part-time members who come only for meetings. || 1 CHAIRPERSON + up to 5 WHOLE-TIME + up to 4 PART-TIME = 10
-One, five, four. More than twenty past questions want only these three numbers. || 1 + 5 + 4
+One, five, four. More than twenty past questions ask only for these three numbers. || 1 + 5 + 4
 What is their tenure? Five years, or until they turn sixty-five, whichever is earlier. || TERM: 5 YEARS or up to age 65, whichever is earlier
 Before February twenty twenty-six it was different. The full-time members had to go at sixty-two. Now the age of sixty-five is the same for both the chairperson and all full-time members. || Old: whole-time members up to 62 · new since 5 February 2026: 65
 There is also a council that gives advice, the Insurance Advisory Committee, with twenty-five members at most. || INSURANCE ADVISORY COMMITTEE: up to 25 members

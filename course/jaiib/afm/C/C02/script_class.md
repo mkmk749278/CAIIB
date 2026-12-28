@@ -74,7 +74,7 @@ N015 · Inside the business is the profit that nobody took out, called retained 
 
 > 1 C: "INTERNAL: RETAINED EARNINGS · DEPRECIATION"
 
-N016 · Outside the business is everything else. Shares, debentures and loans. Public deposits, an overdraft and factoring. And the credit that the garlic dealer gives, called trade credit.
+N016 · Outside the business comes everything else. Shares, debentures and loans. Public deposits and an overdraft. Factoring, which means selling unpaid bills for cash. And the credit that the garlic dealer gives, called trade credit.
 
 > 1 C: "EXTERNAL: shares · DEBENTURES · term loans · public deposits · overdraft · TRADE CREDIT · FACTORING"
 
@@ -128,7 +128,7 @@ N028 · Wealth maximisation.
 
 > 1 C: "WEALTH MAXIMISATION"
 
-N029 · And what belongs to a finance manager's work? Good use of the money, sound investments, the right capital structure, and filing statutory returns with the authorities on time.
+N029 · To reach that goal of wealth maximisation, a finance manager handles four core duties: good use of the money, sound investments, the right capital structure, and filing statutory returns with the authorities on time.
 
 > 1 C: "FINANCE MANAGER: use of funds · sound investment · capital structure · regulatory returns on time"
 
@@ -200,7 +200,7 @@ N045 · So what she demands has two parts. What she gets without any risk, and s
 
 > 1 C: "REQUIRED RETURN = RISK-FREE RATE + RISK PREMIUM"
 
-N046 · The fear about the business itself, about too many loans, about selling in a hurry, about people who do not pay.
+N046 · Those fears cover the business itself, taking on too many loans, having to sell in a hurry, and dealing with people who do not pay.
 
 > 1 C: "premium for: BUSINESS · FINANCIAL · LIQUIDITY · DEFAULT risk"
 
@@ -246,11 +246,11 @@ N056 · No.
 
 > 1 C: "NO"
 
-N057 · Four famous theories grew out of this, and the paper asks what each one says. Markowitz said, mix things that do not all fall at the same time, and your risk comes down. Portfolio theory.
+N057 · Four famous finance theories are tested in this chapter, and the paper asks what each one says. Markowitz said, mix things that do not all fall at the same time, and your risk comes down. Portfolio theory.
 
 > 1 C: "MARKOWITZ: MODERN PORTFOLIO THEORY: mix assets with LOW CORRELATION"
 
-N058 · Then came a formula. The market moves by one, and how much does my share move? This number is called beta.
+N058 · Then came a formula based on beta: if the overall market moves by one per cent, how much does my share move?
 
 > 1 C: "BETA: how strongly a share moves with the market (systematic risk)"
 

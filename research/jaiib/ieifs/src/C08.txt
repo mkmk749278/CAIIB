@@ -45,7 +45,7 @@ You find this minimum reserve rule in section thirty-three of the same Act. || S
 It is called the minimum reserve system, because only this minimum is fixed. The number of notes can grow with the country. || Notes can grow with the economy
 Gold, foreign securities, silver, rupee coins. Which one is not in the Issue Department? || Gold · foreign securities · silver · rupee coin: which is NOT an asset of the Issue Department? || 8
 Silver. || SILVER
-At least two hundred crore. How much of it in gold? || Of Rs 200 crore: gold at least? || 6
+Out of that minimum two hundred crore, how much must be in gold? || Of Rs 200 crore: gold at least? || 6
 One hundred and fifteen crore. || Rs 115 CRORE
 ## The half-eaten note
 Ratan asks, do I have a right to a new one? The answer is a little hard. By section twenty-eight nobody has a right to the value of a note that is lost, stolen or torn. || SECTION 28: NO RIGHT to the value of a lost, stolen or torn note
@@ -63,12 +63,12 @@ Who can declare that a note is no longer money? || Who can declare a note no lon
 The Central Government, when the board of the Reserve Bank recommends it. || CENTRAL GOVERNMENT, on the recommendation of RBI's Central Board
 ## A table at the fair
 Ratan's box is empty, and Deshraj asks him, where do so many coins come from? From the fair, he says. Next month there is another one, and he wishes our bank had a table there. || The bank at the FAIR?
-So here is a question for us. We want to stand there with a table for ten days. Must we ask the Reserve Bank? || A table at the fair for 10 days? || 7
+So take a guess: if we want to stand at that fair with a table for ten days, must we ask the Reserve Bank first? || A table at the fair for 10 days? || 7
 No. For a temporary counter in the same town, a bank needs no permission, if it stays for not more than one month. || TEMPORARY OFFICE up to 1 MONTH, same town: NO PERMISSION needed
 But a counter that stays, for example in a college, is something else. That is an extension counter, and it counts as a full banking outlet. || EXTENSION COUNTER = an independent BANKING OUTLET
 And whom does a branch serve? First its own streets, and the villages just around it. That is its primary territory. What lies beyond is its secondary territory. || PRIMARY territory: the branch's area and its immediate surroundings · SECONDARY: beyond
 Do the banks really reach everybody in this way? The Reserve Bank measures it once a year, in July. The number is called the Financial Inclusion Index, and it goes from zero to a hundred. || FINANCIAL INCLUSION INDEX (FI-Index): RBI, every July, 0 to 100, no base year
-A counter in a college, open the whole year. Is it temporary, or an outlet? || College counter, all year: temporary or OUTLET? || 7
+Suppose a bank runs a counter in a college all year round, is that temporary, or a full banking outlet? || College counter, all year: temporary or OUTLET? || 7
 An outlet. || BANKING OUTLET
 Who publishes the Financial Inclusion Index? || FI-Index: published by? || 6
 The Reserve Bank. || RBI
@@ -97,7 +97,7 @@ No. A fifth is four hundred. || NO: at most 400 CRORE
 ## Five questions, the way the paper asks them
 Ratan waits for his receipt, so we have five minutes. First. Which section allows notes up to ten thousand rupees? || 1. Denominations of notes: Section? || 6
 Twenty-four. || 24
-Second. The two thousand rupee note in twenty twenty-three. Was it demonetised, or withdrawn? || 2. Rs 2,000 note, 2023: demonetised or withdrawn? || 7
+Second, in twenty twenty-three, was the two thousand rupee note demonetised, or withdrawn? || 2. Rs 2,000 note, 2023: demonetised or withdrawn? || 7
 Withdrawn. || WITHDRAWN, still legal tender
 Third. Up to how much must a shopkeeper take ten rupee coins? || 3. A shop must accept coins up to? || 6
 Up to one thousand rupees. || Rs 1,000

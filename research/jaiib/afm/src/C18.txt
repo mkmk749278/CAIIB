@@ -30,10 +30,10 @@ These are the forward points. They tell you how far the forward price is away fr
 Do we add them, or take them off? The numbers themselves tell us. || + or − ?
 If they climb, small first and then large, you climb too. Add them. The dollar is then more expensive later, and we say, it is at a premium. || 20 / 25 ASCENDING → ADD → PREMIUM
 If the points go down, larger number first and smaller number second, you go down too and subtract them. The dollar is cheaper later, so it is at a discount. || 25 / 20 DESCENDING → SUBTRACT → DISCOUNT
-So here, twenty and twenty-five, we climb. Eighty-two fifty plus twenty paise is eighty-two seventy. For this the bank buys. || BUYING: 82.50 + 0.20 = Rs 82.70
-Plus twenty-five paise is eighty-two seventy-five. For this it sells. || SELLING: 82.50 + 0.25 = Rs 82.75
+So here, twenty and twenty-five, we climb. Eighty-two fifty plus twenty paise is eighty-two seventy, which is the bank's buying rate. || BUYING: 82.50 + 0.20 = Rs 82.70
+Adding twenty-five paise gives eighty-two seventy-five, which is the bank's selling rate. || SELLING: 82.50 + 0.25 = Rs 82.75
 Now one with two spot prices. Eighty-four, to eighty-four twenty, and the points are forty, forty-five paise. || SPOT 84.00 / 84.20 · points 0.40 / 0.45
-Left to left, right to right. Eighty-four forty, to eighty-four sixty-five. || 84.40 / 84.65
+Add the left number to the left buying rate and the right number to the right selling rate, giving eighty-four forty to eighty-four sixty-five. || 84.40 / 84.65
 Look at the gap between buying and selling. It was twenty paise, now it is twenty-five. For a later day the gap is always wider, because more can happen until then. || check: the FORWARD gap is WIDER than the spot gap
 The points are thirty-two, thirty-five. Is the currency at a premium or at a discount? || 32 / 35: PREMIUM or DISCOUNT? || 7
 At a premium. || ASCENDING = PREMIUM
@@ -41,7 +41,7 @@ Spot is eighty-three, and the dollar has a premium of seventy-five paise for thr
 Eighty-three seventy-five. || Rs 83.75
 And now a hard one. Spot is ninety fifty, to ninety seventy. The points are thirty, twenty-five. What is the forward rate? || SPOT 90.50 / 90.70 · points 0.30 / 0.25: FORWARD? || 20
 Ninety twenty, to ninety forty-five. The points go down, so you take them off. || 90.20 / 90.45
-In one exam sum, spot was eighty-two fifty, and the points were given as one hundred and one hundred and fifty. Because forex quotes go to four decimal places, those meant ten and fifteen paise, so the answer was eighty-two sixty to eighty-two sixty-five. || points 100 / 150 = 0.100 / 0.150 → Rs 82.60 / 82.65
+In one exam sum, spot was eighty-two fifty, and the points were given as one hundred and one hundred and fifty. Because forex quotes use four decimal places, those mean point zero one zero zero and point zero one five zero, that is, ten and fifteen paise, so the answer was eighty-two sixty to eighty-two sixty-five. || points 100 / 150 = 0.100 / 0.150 → Rs 82.60 / 82.65
 ## Where the points come from
 Isakki asks, how does the bank know what the dollar will cost in March? Can it look into the future? No, it cannot. And it need not. || does the bank know the FUTURE? no
 It only looks at two interest rates. That of India, and that of America. || the difference between two INTEREST RATES
@@ -73,7 +73,7 @@ Spot is eighty-four, and the forward for three months is eighty-four point eight
 Eighty-four paise of eighty-four rupees is one per cent. But that is for three months. In a year there are four of them, so four per cent. || 0.84 ÷ 84 = 1% × 4 = 4% a year
 As a formula. Points divided by spot, times the days of the year, divided by the days of the forward, times a hundred. || PER CENT a year = POINTS ÷ SPOT × (YEAR ÷ DAYS) × 100
 There was a sum with a spot of one point two five, points of zero point zero one six five, ninety days, and a year of three hundred and sixty-five. The answer was five point three five per cent. || 0.0165 ÷ 1.25 × 365 ÷ 90 × 100 = 5.35%
-Now you, a round one. Spot fifty, and the forward for six months is fifty-one. How many per cent a year is this premium? || SPOT 50 · 6 months 51: PREMIUM a year? || 18
+Now you try an easy round-number sum. Spot is fifty, and the six-month forward is fifty-one. How many per cent a year is this premium? || SPOT 50 · 6 months 51: PREMIUM a year? || 18
 Four per cent. One by fifty is two per cent, and a year has two half-years. || 1 ÷ 50 = 2% × 2 = 4%
 ## When the price does not fit
 What if a bank gives another price than this rule? Then people come who look for a profit without risk. || forward price ≠ PARITY → ARBITRAGE

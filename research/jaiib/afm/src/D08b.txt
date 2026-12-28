@@ -31,7 +31,7 @@ Now let us flip the rule around. Normally the seller collects the tax and sends 
 But a cotton farmer knows nothing of invoices and returns. So for some goods and services, the law says the buyer must pay the tax, this is called reverse charge. || REVERSE CHARGE MECHANISM, RCM: the BUYER pays
 Raw cotton from a farmer is such a case. Silk yarn, and lottery tickets from a State are others. || RAW COTTON · SILK YARN · LOTTERY from the State
 It is the same with a service that you buy from a foreign firm that is not registered here. The Indian firm pays the tax. || SERVICE from ABROAD: the INDIAN buyer pays IGST
-And here is the point that the paper likes. This tax must be paid in cash. You may not set your credit against it. || pay in CASH, never with ITC
+And here is the point that the paper likes. This tax must be paid in cash; you may not set your input tax credit against it. || pay in CASH, never with ITC
 Not in banknotes, of course. It means paying from your online cash balance on the GST portal, called the electronic cash ledger. || ELECTRONIC CASH LEDGER
 An Indian mill buys advice from a firm in London. Who pays the GST? || ADVICE from LONDON: who pays GST? || 8
 The Indian mill. || the INDIAN MILL, reverse charge
@@ -55,7 +55,7 @@ Half. || 50%
 Before we leave bank transactions, look at one more case: leasing versus hire purchase. A machine that is only rented out is a service, and GST applies on each rental payment. || OPERATING LEASE, RENT: supply of SERVICES, GST on the RENTALS
 The same applies to a shop or an office that is rented out. || LEASE of LAND, BUILDING: SERVICE
 But a flat that a person rents to live in is free. || RESIDENTIAL flat for own living: EXEMPT
-But if the machine will belong to the user after the last payment, as in hire purchase, it is a sale of goods. || title passes at the END: HIRE PURCHASE: supply of GOODS
+On the other hand, if a leased machine will belong to the user after the last payment, as in hire purchase, it is a sale of goods. || title passes at the END: HIRE PURCHASE: supply of GOODS
 Renting out an office. Goods or services? || OFFICE on RENT: GOODS or SERVICES? || 7
 Services. || SERVICES
 ## Two old friends
@@ -73,7 +73,7 @@ The government office. || GOVERNMENT OFFICE
 And now the unpleasant part. Somebody has paid too little. Was it a mistake, or did he do it on purpose? || too LITTLE paid: MISTAKE or FRAUD?
 For a mistake the penalty is ten per cent of the tax, but at least ten thousand rupees. || no FRAUD: 10% of the TAX or Rs 10,000, whichever is HIGHER
 And whoever only pays late pays the interest that you know from the last class, eighteen per cent a year, on the part that he owes in cash. || LATE PAYMENT of GST: INTEREST 18% a year on the net cash tax, section 50
-For fraud it is the whole tax once again. || FRAUD: 100% of the TAX
+For fraud, the penalty is a hundred per cent of the tax. || FRAUD: 100% of the TAX
 And when the tax evaded is very large, there is prison. Above one crore, up to one year. Above two crore, up to three. Above five crore, up to five years. || PRISON: > 1 CRORE: 1 YEAR · > 2: 3 YEARS · > 5: 5 YEARS
 And for a breach that no other rule names, up to twenty-five thousand rupees. || no special rule: up to Rs 25,000
 An honest shop has paid sixty thousand too little. How much penalty? || MISTAKE, TAX 60,000: PENALTY? || 11
@@ -86,12 +86,12 @@ The bank has taken a locker rent of three thousand rupees. How much GST? || LOCK
 Five hundred and forty rupees. || 18% = Rs 540
 A spinning mill buys cotton from a farmer. Who sends the GST? || COTTON from a FARMER: who pays GST? || 7
 The mill. || the MILL
-The bank has bought computers with forty thousand rupees of GST. How much credit, with the simple rule? || ITC 40,000, 50% OPTION: ? || 8
+The bank has bought computers with forty thousand rupees of GST. How much credit can it claim under the simple rule? || ITC 40,000, 50% OPTION: ? || 8
 Twenty thousand. || Rs 20,000
 Somebody has cheated the State of six crore. How long may he go to prison? || FRAUD Rs 6 CRORE: PRISON up to ? || 8
 Up to five years. || 5 YEARS
 ## Five questions, the way the paper asks them
-The auditor closes his bag, and we take five questions, the way the paper asks them. First. The GST rate on a loan processing fee? || 1. PROCESSING FEE: RATE? || 6
+The auditor closes his bag, and we take five questions, the way the paper asks them. First, what is the GST rate on a loan processing fee? || 1. PROCESSING FEE: RATE? || 6
 Eighteen per cent. || 18%
 Second. Who pays under reverse charge? || 2. REVERSE CHARGE: who? || 6
 The one who receives the goods or the service. || the RECIPIENT

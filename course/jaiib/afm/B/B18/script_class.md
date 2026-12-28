@@ -1,6 +1,6 @@
 # B18 · "When the screen goes dark" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 17 of 17 past questions · last two fresh listeners 9 / 8 / 9 / 9 and 9 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B7.1 to B7.8 (computerised accounting; core banking).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · rules as on 31 December 2026". RBI IT Governance Directions, 2023 (recovery drills); the rest is general knowledge of systems.
 - Story: Porunai Bank, Tenkasi: Ponnusamy, Thenmozhi, Zakira, Isakki. Case: Vettar Bank, Nannilam: Hemalatha, Sikandar.
@@ -136,7 +136,7 @@ N030 · A digital one.
 
 > 1 C: "DIGITAL"
 
-N031 · Two hundred, the seventh of May, Muthammal. These are data, raw facts. If I sort them, and you see who is late, that is information.
+N031 · Now, what goes into that digital computer? Two hundred, the seventh of May, Muthammal, these are data, raw facts. If I sort them and you see who is late, that is information.
 
 > 1 C: "DATA: raw facts → INFORMATION: processed, useful"
 
@@ -162,7 +162,7 @@ N036 · Information.
 
 ## Which program does Sankari buy?
 
-N037 · Sankari wants a program for her pickles. In the shop there are three kinds, as with clothes.
+N037 · Now suppose Sankari wants an accounting program for her pickles. Just like buying clothes, there are three kinds available.
 
 > 1 C: "accounting SOFTWARE: three kinds"
 
@@ -270,7 +270,7 @@ N062 · The night work is called end of day. And in the morning, changing the da
 
 > 1 C: "EOD: END OF DAY: interest accrual, balancing · BOD: BEGINNING OF DAY"
 
-N063 · Between the systems the data should run through without a human hand. Straight through processing.
+N063 · When data moves from one bank system to the next without a human hand retyping it, that is called straight through processing.
 
 > 1 C: "STP: STRAIGHT THROUGH PROCESSING: no manual touch"
 
@@ -332,7 +332,7 @@ N077 · The last recovery drill was fourteen months ago.
 
 > 1 C: "last RECOVERY DRILL 14 months ago"
 
-N078 · Is that in order?
+N078 · Is that within the rule?
 
 > 1 C: "In order?" · H: 6 s
 

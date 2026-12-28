@@ -13,7 +13,7 @@ The value of his paper hangs on another price. That is what a derivative is, and
 We will look at why derivatives are used, three kinds of people who trade in them, and then futures contracts, including an example settled every evening. || 1. WHAT it is · 2. WHO trades · 3. FUTURES or FORWARD · 4. the PRICE of a future
 ## Derived from something
 The word derivative comes from derive. Its value is derived from something else, the underlying. That can be a share, a currency, an interest rate, gold or wheat. || UNDERLYING: share, currency, INTEREST RATE, index, commodity, credit
-The Reserve Bank of India Act has its own definition, in section forty-five U. An instrument that is settled on a future date, and whose value comes from changes in interest rates, exchange rates, credit ratings or prices of securities. || RBI ACT, 1934, section 45U: settled in the FUTURE, value from INTEREST, EXCHANGE RATE, CREDIT, PRICES
+The Reserve Bank of India Act gives its own definition in section forty-five U: it is an instrument settled on a future date whose value comes from changes in interest rates, exchange rates, credit ratings, or prices of securities. || RBI ACT, 1934, section 45U: settled in the FUTURE, value from INTEREST, EXCHANGE RATE, CREDIT, PRICES
 You put in little or no money at the start. So a small movement can bring a large gain, or a large loss. We call this high leverage. || little money at the START = HIGH LEVERAGE
 There are four big families. Forwards, futures, options and swaps. || FORWARDS · FUTURES · OPTIONS · SWAPS
 What decides the value of a derivative? || value of a DERIVATIVE comes from ? || 7
@@ -31,7 +31,7 @@ Simple pricing. || SIMPLE PRICING
 One more question about risk in banking. Jumping interest rates, exchange rates that swing, and strict supervision. Which of these does not raise the risk? || does NOT raise RISK: interest swings, currency swings, STRICT REGULATION? || 9
 Strict supervision. It lowers it. || STRICT REGULATION
 ## Two market places
-Now let us see where people trade in it. You can make a direct contract between two parties, just like Sankari made with her bank, and this is called over the counter. || OVER THE COUNTER, OTC: between TWO
+Now let us see where people trade derivatives. You can make a direct contract between two parties, just like Sankari made with her bank, and this is called over the counter. || OVER THE COUNTER, OTC: between TWO
 Both parties can choose the amount and the date as they like, but if the other side defaults, you bear the loss alone. || TAILOR-MADE · COUNTERPARTY RISK
 Or you go to an exchange. There all contracts are the same, like bricks. || EXCHANGE: STANDARDISED contracts
 Between the buyer and the seller stands a clearing house, which becomes the buyer to the seller and the seller to the buyer, so neither side has to know the other. || CLEARING HOUSE between both → very little COUNTERPARTY RISK
@@ -40,7 +40,7 @@ Swaps, futures, forwards. Which two are traded over the counter? || OTC: which t
 Swaps and forwards. || SWAPS · FORWARDS
 A statement says, forwards are standardised and traded on an exchange. Right or wrong? || FORWARDS: STANDARDISED, on an EXCHANGE: right? || 7
 Wrong. That is the future. || WRONG: that is a FUTURE
-And another one. In India every derivative must end with a real delivery. Right or wrong? || every DERIVATIVE must be DELIVERED: right? || 7
+And take a guess on this exam statement: in India, every derivative must end with a real delivery. Right or wrong? || every DERIVATIVE must be DELIVERED: right? || 7
 Wrong. Many are settled only in cash. || WRONG: many are CASH-SETTLED
 ## Three people at the tea stall
 Now let us look at three people. The first one is Arul's company. It must pay for coal in dollars in March, and it is afraid that the dollar becomes expensive. || HEDGER: has a risk and wants to get RID of it
@@ -55,7 +55,7 @@ An arbitrageur. || ARBITRAGEUR
 And who takes an open risk on purpose? || takes RISK on purpose: = ? || 6
 The speculator. || SPECULATOR
 ## The future
-Now to the future itself. It is a contract on an exchange to buy or sell a fixed amount of something, on a fixed day, at a price that is agreed today. || FUTURE: exchange, fixed AMOUNT, fixed DAY, price agreed TODAY
+Now let us look closely at the futures contract itself. It is a contract on an exchange to buy or sell a fixed amount of something, on a fixed day, at a price that is agreed today. || FUTURE: exchange, fixed AMOUNT, fixed DAY, price agreed TODAY
 It binds both, like the forward. But the exchange wants to be sure that everybody can pay. || BINDING on both
 So at the start each one puts down a deposit, the initial margin. || INITIAL MARGIN = deposit at the start
 And every evening there is a settlement. Whoever lost today pays today, and whoever won gets it today. This is called mark to market. || MARK TO MARKET, MTM: settled EVERY DAY
@@ -76,7 +76,7 @@ With a forward, the other party can default. With a future, the clearing house s
 A forward needs no margin. A future needs one from the first day. || no margin by rule | INITIAL MARGIN
 Which one of them would Sankari choose, for five thousand dollars on the fourteenth of March exactly? || SANKARI: 5,000 dollars, 14 MARCH: which? || 9
 The forward. The exchange has only fixed sizes and fixed days. || FORWARD
-Daily settlement, clearing house, standard size. Which of the two is this? || DAILY settlement, CLEARING HOUSE, STANDARD: = ? || 7
+If a contract has daily settlement, a clearing house, and a standard size, which of the two is it? || DAILY settlement, CLEARING HOUSE, STANDARD: = ? || 7
 The future. || FUTURE
 An exporter has sold ten thousand dollars forward at eighty-three. On the day the market stands at eighty-seven. How many rupees does he get? || FORWARD: 10,000 dollars at 83 · market 87: gets ? || 12
 Eight lakh thirty thousand. He is bound. || 10,000 × 83 = Rs 8,30,000

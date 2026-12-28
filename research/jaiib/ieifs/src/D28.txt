@@ -27,8 +27,8 @@ Next, how does the rating process actually work? It starts when Nisar asks for i
 The agency chooses a team, and the team collects papers. || 2. TEAM · 3. INFORMATION
 It visits the factory and talks to the management. || 4. SITE VISIT and MANAGEMENT MEETING
 The analyst team studies everything thoroughly and writes a report for the rating committee. || 5. ANALYSIS · 6. REPORT to the RATING COMMITTEE
-And only this committee gives the letters. Not the man who visited him, and never the man who sold him the contract. || 7. The RATING COMMITTEE decides, nobody else
-Then Nisar is told. If he has new facts, he may ask them to look again. || 8. Told to the company, which may APPEAL
+And only this committee assigns the rating: not the analyst who visited him, and never the sales person who brought in the contract. || 7. The RATING COMMITTEE decides, nobody else
+Then Nisar is told the rating. If he has new facts, he may ask the committee to look again. || 8. Told to the company, which may APPEAL
 And then the rating is published, and ongoing surveillance begins. || 9. PUBLISHED + SURVEILLANCE
 Who decides on the letters, the analyst or the rating committee? || Who decides the rating? || 6
 The rating committee. || RATING COMMITTEE
@@ -75,8 +75,9 @@ And an agency cannot simply withdraw a rating while the bond is still running. |
 The records are kept for five years after the bond is repaid. || RECORDS: 5 YEARS after maturity
 And who pays for all this? Not Mr Lakhera. Nisar pays, the company that is rated. || ISSUER PAYS
 First a fee that depends on the size of the issue. Then every year a smaller one for watching. || INITIAL FEE (by issue size) + yearly SURVEILLANCE FEE
+Debentures, bonds and commercial paper are normally rated. A loan from one company to another, called an inter-corporate deposit, usually is not. || RATED: debentures, bonds, CP · NOT usually: INTER-CORPORATE DEPOSIT
 You can see the danger at once. Whoever pays naturally wants a good rating. So the analysts who rate the bond are not allowed to discuss fees with the company. || DANGER: conflict of interest → analysts may NOT discuss FEES
-And the agency must show on its website how many of its good letters later defaulted. || Must publish DEFAULT RATES and fees
+And the agency must show on its website how many of its higher-rated bonds later defaulted. || Must publish DEFAULT RATES and fees
 How much net worth does an agency need? || Agency: net worth? || 6
 Twenty-five crore. || Rs 25 CRORE
 Who pays for the rating? || Who pays? || 6

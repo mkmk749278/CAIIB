@@ -136,11 +136,11 @@ N030 · Forty-five thousand by one lakh fifty thousand is thirty per cent.
 
 > 1 C: "ARR = 45,000 ÷ 1,50,000 = 30%"
 
-N031 · On the first investment it would be only fifteen. So always read which one the question wants.
+N031 · On the initial investment it would be only fifteen per cent. So always read which one the question wants.
 
 > 1 C: "on INITIAL investment: 45,000 ÷ 3,00,000 = 15%"
 
-N032 · If the profits differ, take the average first. In one sum there were five years, with two lakh three thousand together.
+N032 · If the profits differ, take the average first. In one past sum, five years of profit added up to two lakh three thousand in total.
 
 > 1 C: "five years, total PROFIT 2,03,000"
 
@@ -230,7 +230,7 @@ N053 · Reject. The NPV is minus two thousand one hundred and forty.
 
 > 1 C: "NPV = −2,140 → REJECT"
 
-N054 · Although a hundred and twenty thousand came back for one hundred. You see what time does.
+N054 · Even though one lakh twenty thousand came back on an outlay of one lakh, it still falls short. You see what time does.
 
 > 1 C: "time costs money"
 
@@ -292,7 +292,7 @@ N068 · So nine point seven per cent.
 
 > 1 C: "IRR = 9 + 0.70 × 1 = 9.7%"
 
-N069 · The trap is the minus. You add the two amounts, you do not take one off the other.
+N069 · The trap is the minus sign. You add the two amounts together, you do not subtract one from the other.
 
 > 1 C: "trap: −(−528) = +528 → ADD"
 
@@ -322,7 +322,7 @@ N075 · But the IRR tells you the price. At fifteen per cent everything together
 
 > 1 C: "at the IRR: PRESENT VALUE = PRICE"
 
-N076 · The project gives fifty-five thousand times the eleven per cent factor, and it costs fifty-five thousand times the fifteen per cent factor. So take the two sums of factors. At eleven per cent three point six nine five nine, and at fifteen three point three five two two. The difference is zero point three four three seven.
+N076 · The project brings fifty-five thousand times the five-year annuity factor at eleven per cent, and it costs fifty-five thousand times the five-year annuity factor at fifteen per cent. Those two factor sums are three point six nine five nine and three point three five two two, so the difference is zero point three four three seven.
 
 > 1 C: "3.6959 − 3.3522 = 0.3437"
 
@@ -476,7 +476,7 @@ N111 · To the long-term budget for capital expenditure.
 
 ## From memory
 
-N112 · The salesman packs up his picture. You close your eyes.
+N112 · The salesman packs up his brochure. Now close your eyes.
 
 > 1 M: PAYBACK: cost ÷ yearly cash, blind for time → ARR: profit ÷ investment → NPV: present value − outlay, > 0 accept → IRR: NPV = 0, > cost accept → PI: ÷, > 1 accept → conflict: NPV wins → unequal lives: per year
 

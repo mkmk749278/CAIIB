@@ -15,7 +15,7 @@ Today we see what this machine does, what it is made of, who stands outside it, 
 Munni Bai sells bangles. In a good month she has five hundred rupees left. She is a saver. || SURPLUS: has money left → SAVER
 At the other end of the road a man wants to build a cold store, and he does not have enough money. || DEFICIT: needs money → INVESTOR
 These two will never meet. The financial system brings her money to him. That is its first task. || FIRST TASK: savings → investment
-And it does four more things: it sends money to the person with the stronger plan, spreads risk across many savers, lets people make payments smoothly, and helps set the price of money, such as the rate of interest. || ALSO: ALLOCATES capital · spreads RISK · PAYMENTS · PRICE of money
+Beyond that, it does four more things. It sends money to the person with the stronger plan and spreads risk across many savers, while also letting people make payments smoothly and helping set the price of money, such as the rate of interest. || ALSO: ALLOCATES capital · spreads RISK · PAYMENTS · PRICE of money
 Now, how does money go from savers to companies? In Germany and Japan mostly through banks. In America and Britain mostly through the share and bond markets. || BANK-BASED: GERMANY, JAPAN · MARKET-BASED: USA, UK
 And India? Both. Strong banks, and a growing market. So we are mixed. || INDIA: MIXED
 What is the first task of a financial system? || First task? || 7
@@ -28,7 +28,7 @@ Institutions are banks, insurers, pension funds, mutual funds, and finance compa
 Markets are places where money is traded, even if they exist only on a computer. There are three main ones: the money market for short-term funds, the capital market for long-term shares and bonds, and the foreign exchange market. || MARKETS: money · capital · foreign exchange
 Instruments are the financial documents or contracts themselves, such as a share, a bond, or a bank deposit. || INSTRUMENTS: share · bond · deposit
 And services are the support around it: moving payments, giving financial advice, and standing as a guarantor. || SERVICES: payment · advice · guarantee
-Over all of this there are four regulators. The Reserve Bank for banks and finance companies. SEBI for shares and mutual funds. || RBI: banks, NBFCs · SEBI: securities, mutual funds
+Over all of this sit four regulators: the Reserve Bank watches banks and finance companies, and SEBI watches shares and mutual funds. || RBI: banks, NBFCs · SEBI: securities, mutual funds
 IRDAI for insurance. And PFRDA for pensions. || IRDAI: insurance · PFRDA: pensions
 Within institutions, remember an intermediary is a middleman who collects money from the public and passes it on. Some bodies never collect deposits from the public, they are not middlemen, so we call them non-intermediary institutions, mostly development bodies that lend for long-term growth using their own or government funds. || NON-INTERMEDIARY INSTITUTIONS: finance development, NO public deposits
 By contrast, non-bank financial intermediaries do act as middlemen. Finance companies, mutual funds, and specialist funds that buy bad loans pool money from others and channel it without being banks, and all of them are regulated. || NON-BANK, but REGULATED: NBFC · mutual fund · asset reconstruction company · infrastructure debt fund
@@ -44,7 +44,7 @@ The formal system is all that has a licence and a regulator. Our bank, the insur
 Suppose an exam question gives you four names: chit fund, finance company, pension fund, and mutual fund. The one that is not a recognised financial institution is the chit fund. || CHIT FUND: NOT a recognised financial institution
 How do you bring Munni Bai from the neem tree to the bank counter? With a bank account that needs no minimum balance, launched under the Jan Dhan plan in August twenty fourteen. || PRADHAN MANTRI JAN DHAN YOJANA: 28 August 2014, ZERO BALANCE
 With it comes a RuPay card with two lakh rupees of accident cover, and an overdraft of up to ten thousand rupees, meaning she can withdraw up to that amount beyond her balance when she needs it. || RuPay card · accident cover Rs 2 LAKH · overdraft up to Rs 10,000
-And the account, the Aadhaar number and the mobile together are called JAM. So help from the government reaches her directly. || JAM: JAN DHAN · AADHAAR · MOBILE
+Put the Jan Dhan account, the Aadhaar number, and the mobile together, and you get JAM, so help from the government reaches her directly. || JAM: JAN DHAN · AADHAAR · MOBILE
 What is the difference between the formal and the informal system? || Formal ↔ informal: difference? || 8
 The formal one is regulated, the informal one is not. || REGULATED ↔ NOT REGULATED
 To which one does the moneylender belong? || Moneylender: which system? || 6
@@ -52,17 +52,17 @@ To the informal one. || INFORMAL
 How much overdraft can a Jan Dhan account have? || Jan Dhan: overdraft up to? || 6
 Ten thousand rupees. || Rs 10,000
 ## Four phases
-Now the history, and you need only four drawers. The exam gives you an event and asks, which drawer? || FOUR PHASES
+Now let us trace the history in four steps, think of them as four drawers, because the exam gives you an event and asks, which drawer? || FOUR PHASES
 The first drawer goes up to nineteen fifty-one, before the five-year plans. The system was mostly unorganised, with few banks, many moneylenders, and almost no banking in the villages. || PHASE 1: up to 1951, mostly UNORGANISED
 Yet three big foundations were laid in it: the Imperial Bank in nineteen twenty-one, the Reserve Bank in nineteen thirty-five, and the Banking Regulation Act in nineteen forty-nine. || 1921 IMPERIAL BANK · 1935 RBI · 1949 BANKING REGULATION ACT
 Since that act no company may do banking without a licence from the Reserve Bank. || No banking without an RBI LICENCE
 The second drawer runs from nineteen fifty-one to the middle of the eighties, before the big reforms began, and here the government takes the lead. || PHASE 2: 1951 to mid-1980s, the GOVERNMENT leads
 The State Bank of India was formed in nineteen fifty-five, and the Life Insurance Corporation, LIC, in nineteen fifty-six. Then fourteen banks became government banks in nineteen sixty-nine, and six more in nineteen eighty. || 1955 SBI · 1956 LIC · 1969 and 1980 NATIONALISATION
-And the development banks come up: ICICI, IDBI, EXIM Bank, and NABARD. || DEVELOPMENT BANKS: ICICI · IDBI · EXIM BANK · NABARD
+And the long-term development banks come up in this phase: ICICI, IDBI, EXIM Bank, and NABARD. || DEVELOPMENT BANKS: ICICI · IDBI · EXIM BANK · NABARD
 The third drawer begins with the economic crisis of ninety-one, when India opened its doors. SEBI becomes strong, the National Stock Exchange is set up, and new private banks enter. || PHASE 3: after 1991, REFORMS · SEBI · NSE · private banks
 Banks are now free to fix their own interest rates, and they must also keep a safety cushion of capital against their risks. || Free interest rates · CAPITAL rules
 The fourth drawer begins with the world crisis of two thousand eight, and brings two big changes. First came stricter safety, with more capital and a joint council of regulators; then came digital payments, with UPI in your hand. || PHASE 4: after 2008, SAFETY and DIGITAL · Basel III · FSDC · UPI
-Books name these four phases pre-independence, post-independence, after liberalisation, and after the global crisis, with the first phase counted up to nineteen fifty-one. A phase before or after Covid is not among them. || TRAP: "before / after COVID" is NOT a phase
+Books name these four phases pre-independence, post-independence, after liberalisation, and after the global crisis, counting the first phase up to nineteen fifty-one when the five-year plans began. Do not get tricked if an exam option says before or after Covid, because that is not among them. || TRAP: "before / after COVID" is NOT a phase
 In which phase was the life insurance corporation founded? || LIC, 1956: which phase? || 7
 In the second. || PHASE 2
 And new private banks? || New private banks: which phase? || 6

@@ -40,8 +40,8 @@ You accept the project if it reaches the rate that you have set. || ACCEPT if AR
 Over four years, the three-lakh machine loses seventy-five thousand a year in depreciation, so one lakh twenty thousand minus seventy-five thousand leaves an accounting profit of forty-five thousand. || DEPRECIATION 3,00,000 ÷ 4 = 75,000 · PROFIT 1,20,000 − 75,000 = 45,000
 Divide this by the investment. But which one? At the start it is three lakh, and at the end nothing. On average, one lakh fifty thousand. || AVERAGE INVESTMENT = 3,00,000 ÷ 2 = 1,50,000
 Forty-five thousand by one lakh fifty thousand is thirty per cent. || ARR = 45,000 ÷ 1,50,000 = 30%
-On the first investment it would be only fifteen. So always read which one the question wants. || on INITIAL investment: 45,000 ÷ 3,00,000 = 15%
-If the profits differ, take the average first. In one sum there were five years, with two lakh three thousand together. || five years, total PROFIT 2,03,000
+On the initial investment it would be only fifteen per cent. So always read which one the question wants. || on INITIAL investment: 45,000 ÷ 3,00,000 = 15%
+If the profits differ, take the average first. In one past sum, five years of profit added up to two lakh three thousand in total. || five years, total PROFIT 2,03,000
 That is forty thousand six hundred a year. The investment was five lakh, so on average two and a half lakh. Sixteen point two four per cent. || 2,03,000 ÷ 5 = 40,600 · ÷ 2,50,000 = 16.24%
 A project costs one lakh and brings a profit of twenty thousand a year. What is the ARR on the initial investment? || COST 1,00,000 · PROFIT 20,000: ARR on INITIAL investment? || 11
 Twenty per cent. || 20%
@@ -64,7 +64,7 @@ The factors are zero point nine zero nine, zero point eight two six, and zero po
 Twenty-seven thousand two hundred and seventy. Thirty-three thousand and forty. Thirty-seven thousand five hundred and fifty. || 27,270 · 33,040 · 37,550 = 97,860
 Is that enough for one lakh? Accept or reject? || 97,860 against 1,00,000: ACCEPT or REJECT? || 8
 Reject. The NPV is minus two thousand one hundred and forty. || NPV = −2,140 → REJECT
-Although a hundred and twenty thousand came back for one hundred. You see what time does. || time costs money
+Even though one lakh twenty thousand came back on an outlay of one lakh, it still falls short. You see what time does. || time costs money
 Now try one yourself. A machine costs fifty thousand and brings sixty thousand five hundred after two years, at a ten per cent rate. What is the NPV? || COST 50,000 · after 2 YEARS 60,500 · 10%: NPV? || 25
 Zero. Sixty thousand five hundred by one point one, and once more by one point one, is fifty thousand. || 60,500 ÷ 1.1 ÷ 1.1 = 50,000 → NPV 0
 And which step does not belong to the NPV? Estimate the cash, discount it, take off the cost, or calculate the IRR? || NOT an NPV step: ESTIMATE, DISCOUNT, SUBTRACT, calculate IRR? || 9
@@ -80,7 +80,7 @@ One lakh is spent, and forty thousand comes in every year for three years. At ni
 At ten per cent it is minus five hundred and twenty-eight. So the answer lies in between, a little closer to ten. || at 10%: NPV −528
 From plus one thousand two hundred and fifty-two to minus five hundred and twenty-eight is a total gap of one thousand seven hundred and eighty, and one thousand two hundred and fifty-two divided by one thousand seven hundred and eighty is zero point seven. || 1,252 + 528 = 1,780 · 1,252 ÷ 1,780 = 0.70
 So nine point seven per cent. || IRR = 9 + 0.70 × 1 = 9.7%
-The trap is the minus. You add the two amounts, you do not take one off the other. || trap: −(−528) = +528 → ADD
+The trap is the minus sign. You add the two amounts together, you do not subtract one from the other. || trap: −(−528) = +528 → ADD
 A project has an IRR of fourteen per cent, and the money costs twelve. Accept or reject? || IRR 14% · COST 12%: ACCEPT or REJECT? || 7
 Accept. || ACCEPT
 At eleven per cent the NPV is plus three thousand, and at twelve per cent minus one thousand. What is the IRR? || at 11%: +3,000 · at 12%: −1,000: IRR? || 18
@@ -88,7 +88,7 @@ Eleven point seven five per cent. || 3,000 ÷ 4,000 = 0.75 → 11.75%
 ## A sum that looks impossible
 One past exam sum does not even give you the initial outlay. Fifty-five thousand a year for five years, an IRR of fifteen per cent, and a cost of capital of eleven. What is the NPV? || 55,000 a year · 5 YEARS · IRR 15% · COST 11% · price: ?
 But the IRR tells you the price. At fifteen per cent everything together is worth exactly what the project costs. || at the IRR: PRESENT VALUE = PRICE
-The project gives fifty-five thousand times the eleven per cent factor, and it costs fifty-five thousand times the fifteen per cent factor. So take the two sums of factors. At eleven per cent three point six nine five nine, and at fifteen three point three five two two. The difference is zero point three four three seven. || 3.6959 − 3.3522 = 0.3437
+The project brings fifty-five thousand times the five-year annuity factor at eleven per cent, and it costs fifty-five thousand times the five-year annuity factor at fifteen per cent. Those two factor sums are three point six nine five nine and three point three five two two, so the difference is zero point three four three seven. || 3.6959 − 3.3522 = 0.3437
 Times fifty-five thousand is about eighteen thousand nine hundred. That is the NPV. || 0.3437 × 55,000 ≈ Rs 18,900
 ## How much for one rupee?
 There is a close cousin of NPV called the profitability index. Instead of subtracting, you divide: how much present value do I get for each rupee I spend? || PROFITABILITY INDEX, PI = PRESENT VALUE of inflows ÷ OUTLAY
@@ -129,7 +129,7 @@ At the cost of capital. || COST OF CAPITAL
 Fifth. To which kind of budget does capital budgeting belong? || 5. CAPITAL BUDGETING: which budget? || 8
 To the long-term budget for capital expenditure. || LONG-TERM CAPITAL EXPENDITURE
 ## From memory
-The salesman packs up his picture. You close your eyes. || M: PAYBACK: cost ÷ yearly cash, blind for time → ARR: profit ÷ investment → NPV: present value − outlay, > 0 accept → IRR: NPV = 0, > cost accept → PI: ÷, > 1 accept → conflict: NPV wins → unequal lives: per year
+The salesman packs up his brochure. Now close your eyes. || M: PAYBACK: cost ÷ yearly cash, blind for time → ARR: profit ÷ investment → NPV: present value − outlay, > 0 accept → IRR: NPV = 0, > cost accept → PI: ÷, > 1 accept → conflict: NPV wins → unequal lives: per year
 NPV and IRR quarrel over two projects. Who wins? || conflict: who WINS? || 6
 The NPV. || NPV
 And at ten per cent, how do you get the present value of one rupee after three years on the calculator? || 1 rupee after 3 YEARS at 10%: keys? || 9

@@ -40,7 +40,7 @@ N007 · A deposit that you can take back on any day is never allowed.
 
 > 1 C: "NO demand deposits"
 
-N008 · Second the rate, at most twelve and a half per cent. Interest may be paid or added once a month, but not every week.
+N008 · Second is the interest rate, which can be at most twelve and a half per cent. Interest may be paid or added once a month, but not every week.
 
 > 1 C: "RATE: at most 12.5% · paid or compounded NOT more often than MONTHLY"
 
@@ -184,7 +184,7 @@ N042 · Lending money to a finance company so it can buy shares in other firms i
 
 > 1 C: "NO finance for their INVESTMENT in shares"
 
-N043 · Banks also cannot do bill rediscounting for finance companies, that is, buying trade bills they already paid early at a discount, except when a maker of lorries or scooters has sold to its dealer.
+N043 · Banks also cannot do bill rediscounting for finance companies, buying trade bills that the finance company already discounted earlier, except when a maker of lorries or scooters has sold to its dealer.
 
 > 1 C: "NO rediscounting of their bills, except maker-to-dealer bills for VEHICLES"
 
@@ -288,7 +288,7 @@ N067 · Thirty lakh.
 
 > 1 C: "Rs 30 LAKH"
 
-N068 · A core investment company, a deposit-taking company. For which one does the scheme not hold?
+N068 · Between a core investment company and a deposit-taking company, which one is outside the ombudsman scheme?
 
 > 1 C: "Core investment · deposit-taking: NOT covered?" · H: 7 s
 
@@ -390,7 +390,7 @@ N091 · Section forty-five I A.
 
 > 1 C: "45-IA"
 
-N092 · Third. Twelve to sixty months. No savings accounts. Insured by the deposit insurance. Which one is wrong?
+N092 · Third, check these three statements on NBFC deposits: twelve to sixty months, no savings accounts, and insured by deposit insurance. Which one is wrong?
 
 > 1 C: "3. 12 to 60 months · no savings accounts · insured: WRONG?" · H: 8 s
 
@@ -398,7 +398,7 @@ N093 · Insured.
 
 > 1 C: "INSURED: WRONG"
 
-N094 · Fourth. Which word may such a company not have in its name?
+N094 · Fourth, thinking back to our earlier NBFC class, which word may a finance company not have in its name?
 
 > 1 C: "4. A word not allowed in its name?" · H: 7 s
 

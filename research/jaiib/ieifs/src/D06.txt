@@ -14,12 +14,12 @@ We begin with primary dealers and their market association FIMMDA, then Mr Wadhw
 ## The firms that have promised
 Think of a village doctor. He has to come whenever he is called, even at night. For this he has some rights that others do not have. || A duty and some rights
 The primary dealer is such a doctor for government bonds. The Reserve Bank brought this system in nineteen ninety-five. || PRIMARY DEALERS (PDs): since 1995, by RBI
-The first duty. At each auction the dealer promises to take a part, even if nobody else bids. That is underwriting. || DUTY 1: UNDERWRITE the auctions
-The second duty. After the auction it always names two prices, one for buying and one for selling. So everybody can come and go. That is a market maker. || DUTY 2: two-way prices, MARKET MAKER
+Its first duty is underwriting: at each auction the dealer promises to take a part, even if nobody else bids. || DUTY 1: UNDERWRITE the auctions
+Its second duty is market making: after the auction it always names two prices, one for buying and one for selling, so everybody can come and go. || DUTY 2: two-way prices, MARKET MAKER
 Who regulates them? The Reserve Bank, not SEBI. || REGULATOR: RBI, not SEBI
 There are two kinds. Some are companies of their own, the standalone primary dealers. By law they are non-banking finance companies, and under RBI's size-and-risk grouping called the layer rules, they always sit in the middle layer. || STANDALONE PRIMARY DEALER (SPD) = NBFC, always MIDDLE LAYER
 The second kind operates as a dedicated department inside a bank. || BANK primary dealer: a DEPARTMENT of a bank
-A standalone primary dealer needs a net owned fund of a hundred and fifty crore. If it does other business too, such as company bonds, it needs two hundred and fifty crore. || SPD: net owned fund Rs 150 CRORE (core) · Rs 250 CRORE (with other business)
+A standalone primary dealer needs a net owned fund, that is its own capital and reserves, of a hundred and fifty crore. If it does other business too, such as company bonds, it needs two hundred and fifty crore. || SPD: net owned fund Rs 150 CRORE (core) · Rs 250 CRORE (with other business)
 Its capital must be at least fifteen per cent of its risk-weighted assets, that is, its holdings adjusted for how risky they are. || Capital ratio (CRAR): 15%
 And at least half of all that it invests must be in government bonds, on every single day. || At least 50% of investments in GOVERNMENT SECURITIES, at any time
 A bank wanting to run a primary dealer department needs stricter numbers: a thousand crore in net owned fund and at least a nine per cent capital ratio, plus net bad loans under three per cent and three years of profit. || BANK: net owned fund Rs 1,000 CRORE · CRAR 9% · net NPA under 3% · profit for 3 YEARS
@@ -68,11 +68,11 @@ It must pay more than the government, because it can fail. This extra is the cre
 So both move together. If the government's interest rate, or yield, goes up, the company's yield goes up too. || Government and corporate yields: POSITIVE correlation
 To keep the market transparent, whenever two traders strike a corporate bond deal directly with each other, they must report the trade to the stock exchange within fifteen minutes. || Trades reported within 15 MINUTES, to stock exchanges
 May a primary dealer buy them? Yes, with two conditions. First, the bond must have a credit rating. || PRIMARY DEALER: only RATED bonds
-And out of its non-government bond holdings, at most ten per cent may be in bonds that are not listed. || UNLISTED: up to 10% of its non-government bonds
+And out of its non-government bond holdings, at most ten per cent may be in unlisted bonds, meaning bonds not traded on a stock exchange. || UNLISTED: up to 10% of its non-government bonds
 Foreign funds buy here as well. For long-term foreign investors, there was a special option called the voluntary retention route. They promised to keep their money invested for three years, and in return, some regular foreign-investment limits were relaxed for them. || VOLUNTARY RETENTION ROUTE (VRR): long-term foreign money, at least 3 YEARS, fewer limits
 In December twenty twenty-six the Reserve Bank closed this door for new money. Those who are already inside may stay until their promise ends. || WITHDRAWN on 4 DECEMBER 2026 · old commitments run on
 If your paper asks about it, look at the options. The aim was long and steady money, not quick money. || Aim: LONG-TERM, stable money
-And one bond has a colour. A green bond raises money only for clean projects like sun, wind, trains, and water. || GREEN BOND: money ONLY for climate-friendly projects
+Before we leave bonds, one special kind has a colour: a green bond raises money only for clean projects like solar, wind, clean trains, and water. || GREEN BOND: money ONLY for climate-friendly projects
 The Government of India issues them too, called sovereign green bonds. The rules for them were approved on the ninth of November, twenty twenty-two. || SOVEREIGN GREEN BONDS: framework of 9 NOVEMBER 2022
 The money must be kept in a separate account, and the issuer must be able to show what was built with it. || Use of the money: ring-fenced and reported
 What makes a bond green, its low rate, or what is done with the money? || Green bond: low rate or use of the money? || 7

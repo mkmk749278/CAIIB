@@ -1,6 +1,6 @@
 # C22 · "Nine chairs, ten chairs, seven chairs" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 17 of 17 past questions · last two fresh listeners 8.5 / 8 / 9 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C8.3 to C8.5 (SEBI, IRDAI, PFRDA).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · rules as on 31 December 2026".
 - Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Case: Pennar Commercial Bank, Nellore: Lavanya, Srinivas.
@@ -78,7 +78,7 @@ N016 · Since the thirtieth of January, nineteen ninety-two.
 
 ## What SEBI can do to you
 
-N017 · Imagine an officer of a company. He knows today that a large order comes tomorrow. He buys shares tonight.
+N017 · Now, how does SEBI stop cheating? Imagine an officer of a company who knows today that a large order is coming tomorrow, and buys shares tonight.
 
 > 1 C: "He knows today what the others learn tomorrow"
 
@@ -110,7 +110,7 @@ N024 · It may give this order to anybody, not only to a registered broker. It a
 
 > 1 C: "ANY PERSON, not only registered brokers · also if a breach is LIKELY · preventive"
 
-N025 · It is not a punishment. A long penalty case need not come before it.
+N025 · It is an urgent stop order, not a fine, so SEBI does not have to finish a long penalty case before passing it.
 
 > 1 C: "No formal penalty case needed first"
 
@@ -164,7 +164,7 @@ N037 · The government chooses all ten. One chairperson, up to five full-time me
 
 > 1 C: "1 CHAIRPERSON + up to 5 WHOLE-TIME + up to 4 PART-TIME = 10"
 
-N038 · One, five, four. More than twenty past questions want only these three numbers.
+N038 · One, five, four. More than twenty past questions ask only for these three numbers.
 
 > 1 C: "1 + 5 + 4"
 

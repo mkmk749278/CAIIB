@@ -17,11 +17,11 @@ A small error is put right on the spot. A serious one goes at once to the head o
 And a fraud is reported at once to the internal audit department, to the vigilance officer and to the branch manager. || FRAUD → INTERNAL AUDIT dept · CHIEF VIGILANCE OFFICER · branch manager
 To the manager as well? Always? || To the BRANCH MANAGER always? || 7
 Not if the manager is involved. || NO: not if INVOLVED
-And every quarter the Audit Committee of the Board looks at a summary. || every QUARTER → AUDIT COMMITTEE of the Board (ACB)
+And every quarter, the Audit Committee of the Board reviews a summary of all these concurrent audit findings. || every QUARTER → AUDIT COMMITTEE of the Board (ACB)
 Which audit runs along with the daily work and reports faults at once? || Runs with DAILY work, reports at once: which audit? || 7
 Concurrent audit. || CONCURRENT AUDIT
 ## Not too long, not too close
-Often it is a firm from outside. In one branch it may stay for three years, in the whole bank for five. || external concurrent auditor: ONE BRANCH 3 years · the BANK 5 years
+Often, the concurrent auditor is a firm from outside, and it may stay in one branch for three years and in the whole bank for five. || external concurrent auditor: ONE BRANCH 3 years · the BANK 5 years
 It can also be a retired officer of the bank, but not above the age of seventy. || RETIRED staff: up to 70 years of age
 Suppose a partner of an audit firm sits on the Board of the bank. Can another partner of the same firm be concurrent auditor there? || Partner A on the bank's BOARD: can partner B audit? || 8
 No. The whole firm is out. || NO: the whole FIRM is barred
@@ -35,7 +35,7 @@ And now to Mr Ganapathy himself. Statutory audit. A statute is a law. So the ban
 For banks, the law is section thirty of the Banking Regulation Act. || BANKING REGULATION ACT, SECTION 30
 Who prepares the accounts, he asks Thenmozhi. You, she says. No. The bank prepares them, and I give an opinion on them. || the BANK prepares · the AUDITOR gives an OPINION
 His opinion is whether they give a true and fair view, and whether laws and standards were followed. He also looks at the controls. || TRUE AND FAIR VIEW · laws, standards · controls
-In a bank, he looks closely at loans and advances, along with key Reserve Bank compliance rules like priority sector lending, reserve ratios such as C-R-R and S-L-R, and capital adequacy, to check whether guidelines were followed. || LOANS · PRIORITY SECTOR · CRR · SLR · CAPITAL · RBI rules
+In a bank, he looks closely at loans and advances, and checks key Reserve Bank guidelines like priority sector lending, reserve ratios such as C-R-R and S-L-R, and capital adequacy. || LOANS · PRIORITY SECTOR · CRR · SLR · CAPITAL · RBI rules
 His report is printed with the accounts, so everybody can read it. || the report is PUBLIC
 And he must be a chartered accountant, or a firm in which most of the partners in India are chartered accountants. || CHARTERED ACCOUNTANT, or a firm with a majority of CA partners in India
 The exam paper likes to give you three wrong statements on this. The management decides how often it is done. The auditor prepares the accounts. Its first aim is to make the work more efficient. All three are wrong. || ✗ management sets how often · ✗ auditor prepares the accounts · ✗ first aim is efficiency
@@ -47,9 +47,9 @@ No, with the statutory audit. || NO: STATUTORY AUDIT
 A shop owner simply calls an accountant. A bank cannot. Before it appoints him, before it keeps him for one more year, and before it sends him away, it has to ask somebody. Whom? || APPOINT · RE-APPOINT · REMOVE: ask whom first? || 8
 The Reserve Bank. Always before, never after. || PRIOR APPROVAL of the RBI
 And who takes the decision in the bank? In a private bank, the owners. The shareholders, at their yearly meeting. || PRIVATE bank: SHAREHOLDERS at the ANNUAL GENERAL MEETING (AGM)
-In a public sector bank, the Board chooses, together with its Audit Committee, from a list of the Reserve Bank. || PUBLIC SECTOR bank: BOARD / Audit Committee, from the RBI's list
-In any other company, it is again the shareholders. That is under section one hundred and thirty-nine of the Companies Act. || other COMPANIES: SHAREHOLDERS at the AGM (Companies Act, section 139)
-For every vacancy, the bank sends the Reserve Bank at least two names, in order of preference. || at least 2 FIRMS for every vacancy, in order of preference
+In a public sector bank, the Board and its Audit Committee choose from a list given by the Reserve Bank. || PUBLIC SECTOR bank: BOARD / Audit Committee, from the RBI's list
+Just to compare, in any other company it is again the shareholders, under section one hundred and thirty-nine of the Companies Act. || other COMPANIES: SHAREHOLDERS at the AGM (Companies Act, section 139)
+Coming back to banks, for every vacancy the bank sends the Reserve Bank at least two names, in order of preference. || at least 2 FIRMS for every vacancy, in order of preference
 Who appoints the statutory auditor of a private sector bank? || PRIVATE bank: statutory auditor appointed by? || 8
 The shareholders, at the annual general meeting. || SHAREHOLDERS at the AGM
 ## Three years in, six years out
@@ -77,8 +77,8 @@ After the financial year ends, he hands in two reports. The short one is the opi
 Then there is a long one. It lists every weakness he has found, in loans, in controls, and in internal audit. It is called the long form audit report. || 2. LONG FORM AUDIT REPORT (LFAR): gaps and WEAK AREAS in operations, risk, controls
 Does the long one replace the short one? || Does the LFAR REPLACE the audit report? || 7
 No. It is submitted in addition to the short report. || NO: in ADDITION
-The Board reads this long report, adds its own comments, and must send it to the Reserve Bank within sixty days. || LFAR + views of the Board → RBI within 60 DAYS
-The accounts themselves also go to the Reserve Bank, with the auditor's report, in three copies. Within three months of the end of the year. || ACCOUNTS + audit report: 3 COPIES to RBI within 3 MONTHS (can be extended by 3 more)
+The Board reads this long report, adds its own comments, and must send it to the Reserve Bank within sixty days of receiving it. || LFAR + views of the Board → RBI within 60 DAYS
+The accounts themselves also go to the Reserve Bank, with the auditor's report, in three copies within three months of the end of the year. || ACCOUNTS + audit report: 3 COPIES to RBI within 3 MONTHS (can be extended by 3 more)
 And if the statutory auditor's work is found unsatisfactory, the bank must report this to the Reserve Bank within two months after the audit. || serious lapse by the AUDITOR → bank reports to RBI within 2 MONTHS
 Sometimes the Reserve Bank is not satisfied with the audit, so it can order a special audit of a single transaction or of a whole period, in the interest of the public or the depositors. || SPECIAL AUDIT: ordered by the RBI · section 30(1B) · any transaction or period
 We already saw section thirty covers statutory audit. Can you guess the exact section under which the Reserve Bank orders a special audit? || SPECIAL AUDIT: which section? || 8

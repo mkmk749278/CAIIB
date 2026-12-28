@@ -1,6 +1,6 @@
 # C28 · "The right to say no" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 20 of 20 past questions · last two fresh listeners 8 / 8 / 9 / 8.5 and 7 / 7 / 8 / 7.5 and 8 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C10.4 to C10.6 (forward rate agreements, swaps, credit default swaps, options, caps and floors).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module C · May / June 2027 · rules as on 31 December 2026". Reserve Bank of India Act 1934, section 45U(a); RBI Rupee Interest Rate Derivatives Directions 2025 (in force 1 March 2026); for the rest general knowledge of financial markets. Rates and prices are our own examples.
 - Story: Kuttalam and Tenkasi: Isakki, Arul, Sankari, aunt Valliammai, Zakira, Ponnusamy, Thenmozhi. Case: Thoppaiyar Bank, Mecheri: Tamilselvi, Stephen.
@@ -60,11 +60,11 @@ N012 · But this is paid at the start of the three months, not at the end. So br
 
 > 1 C: "paid at the START → discount it"
 
-N013 · To find its value today, we discount that twenty-five thousand using the nine per cent market rate. For three months, nine per cent divided by four is two point two five per cent. Divide twenty-five thousand by one point zero two two five, and you get about twenty-four thousand four hundred and fifty rupees.
+N013 · To find its value today, we discount that twenty-five thousand using the nine per cent market rate. For three months, nine per cent divided by four is two point two five per cent. Add one to that rate to get one point zero two two five, divide twenty-five thousand by it, and you get about twenty-four thousand four hundred and fifty rupees.
 
 > 1 C: "25,000 ÷ 1.0225 = Rs 24,449.88"
 
-N014 · A two by five FRA. How many months does it cover?
+N014 · If a contract is a two by five FRA, how many months does it cover?
 
 > 1 C: "2 × 5 FRA: how many MONTHS?" · H: 7 s
 
@@ -130,7 +130,7 @@ N029 · Interest payments.
 
 > 1 C: "INTEREST PAYMENTS"
 
-N030 · And the principal?
+N030 · And is the principal exchanged?
 
 > 1 C: "and the PRINCIPAL?" · H: 6 s
 
@@ -376,7 +376,7 @@ N088 · A floor.
 
 > 1 C: "FLOOR"
 
-N089 · Moving back to regular options for one quick exam term, traders also combine options into set patterns, and one famous pattern is the butterfly strategy, which uses four options across three strike prices.
+N089 · Just as a collar combines two options, traders also combine regular options into set patterns; one famous exam term is the butterfly strategy, which uses four options across three strike prices.
 
 > 1 C: "BUTTERFLY SPREAD: 4 options, 3 STRIKES"
 
@@ -460,7 +460,7 @@ N108 · A plain vanilla interest rate swap.
 
 > 1 C: "PLAIN VANILLA IRS"
 
-N109 · Fifth. A call. The price is above the strike. In or out of the money?
+N109 · Fifth, for a call option when the price is above the strike, is it in the money or out of the money?
 
 > 1 C: "5. CALL, PRICE > STRIKE: ITM or OTM?" · H: 7 s
 

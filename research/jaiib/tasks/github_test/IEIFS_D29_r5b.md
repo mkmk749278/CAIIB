@@ -62,7 +62,7 @@ What is the range of the credit score? (pause 6 seconds)
 
 From three hundred to nine hundred.
 
-A hundred to nine hundred, says an option. True? (pause 6 seconds)
+If an exam option says a hundred to nine hundred, is that true or false? (pause 6 seconds)
 
 False.
 
@@ -70,7 +70,7 @@ Which of the five things weighs most? (pause 6 seconds)
 
 Whether he paid in time.
 
-In nineteen ninety-nine, a working group under Siddiqui said banks must share information on borrowers who default.
+Now, who actually keeps these scores? In nineteen ninety-nine, a working group under Siddiqui said banks must share information on borrowers who default.
 
 So in two thousand CIBIL was founded, the first in India. Today its name is TransUnion CIBIL.
 
@@ -84,9 +84,9 @@ ICRA does not belong because it rates bonds, and neither do CRISIL or CARE. SEBI
 
 They are called credit information companies. The Reserve Bank registers them under the Credit Information Companies Act of two thousand five.
 
-And they keep reports on people and on companies, both.
+And they keep credit reports on both individuals and companies.
 
-Equifax, ICRA, Experian. Which one is not a credit information company? (pause 7 seconds)
+Between Equifax, ICRA, and Experian, which one is not a credit information company? (pause 7 seconds)
 
 ICRA.
 
@@ -98,7 +98,7 @@ On whose advice was CIBIL founded? (pause 6 seconds)
 
 Siddiqui's.
 
-Next, what must banks report and to whom? At first a bank was a member of one company, and another bank of another. So each knew only half.
+Next, what must banks report and to whom? At first, one bank joined one credit company and another bank joined a different one, so each knew only half.
 
 In twenty fourteen a committee under Aditya Puri said, every lender must be a member of all of them.
 
@@ -112,7 +112,7 @@ This format has three versions: form one for people, form two for firms, and for
 
 And how often? Since July twenty twenty-six every week. On the ninth, the sixteenth, the twenty-third, and the last day of the month.
 
-Must the bank ask Asif whether it may report him? No, the law allows it already, and other permitted users like telephone companies can also access this data.
+Must the bank ask Asif whether it may report him? No, the law allows it already. Other permitted users, like telephone companies, can also access this data.
 
 Which committee wanted every lender to join all four companies? (pause 7 seconds)
 
@@ -130,7 +130,7 @@ Now, what can Asif do if his credit report has a mistake? First, look. Each of t
 
 Looking at your own number does not make it worse.
 
-And there it is. A card fee that he never owed, and beside it the word, settled.
+Asif opens his free report, and there it is: a card fee that he never owed, with the word settled beside it.
 
 Settled means he could not pay in full, and the bank waived a part of the dues. That hurts for years. But he only had a disagreement over the bill, so it must be marked as disputed.
 
@@ -150,7 +150,7 @@ What does he get for each day of delay? (pause 6 seconds)
 
 A hundred rupees.
 
-Finally, let us compare credit rating and credit score side by side. Nisar has letters from a credit rating, while Asif has a number from a credit score, and the exam loves to mix them.
+Finally, let us compare credit rating and credit score side by side. A company like Nisar's gets letters from a credit rating, while Asif gets a number from a credit score, and the exam loves to mix them.
 
 The rating is for bonds and companies. The score is mostly for people and small firms.
 

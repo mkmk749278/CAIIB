@@ -40,7 +40,7 @@ Hop into the jeep, all of you, but do not start it because we only need its dash
 
 Asif's fund has a dial like this too, and its needle is on red. It says how dangerous the fund is, and not how good. That is the risk-o-meter.
 
-And the number that changes every morning is the net asset value, the fund's assets minus its liabilities, divided by the number of units.
+And the number that updates every working day is the net asset value, the fund's assets minus its liabilities, divided by the number of units.
 
 We begin with this number, because it is a sum in the exam. Then costs, then the needle, then the ways to pay in, and at last, what did it bring me?
 
@@ -56,19 +56,19 @@ For equity funds it is rounded to two decimal places; for debt funds and index f
 
 And at which NAV does Asif buy? At the NAV of the day his money actually reaches the fund, with the cut-off time at three in the afternoon.
 
-Only a liquid fund closes its counter earlier, at half past one.
+Only a liquid fund, which is a very short-term debt fund, closes its counter earlier, at half past one.
 
 A fund has forty-nine lakh in shares, three lakh in cash, and owes two lakh. There are two lakh units. What is the net asset value? (pause 16 seconds)
 
 Twenty-five rupees.
 
-To how many decimal places for a debt fund? (pause 6 seconds)
+To how many decimal places is the NAV rounded for a debt fund? (pause 6 seconds)
 
 Four.
 
 The fund manager has to be paid too. Every day a small fee is taken from the fund. This is the expense ratio.
 
-There is an upper limit for it, and the new rules have made it cleaner. It is now called base expense ratio, and taxes are charged separately.
+SEBI sets an upper limit for it, and the new rules have made it cleaner: it is now called base expense ratio, and taxes are charged separately.
 
 For an index fund it is at most zero point nine per cent.
 
@@ -88,7 +88,7 @@ Who gets the exit load? (pause 6 seconds)
 
 The scheme, that is the other investors.
 
-Now look at the dial. It has six levels. It begins with low, and then low to moderate.
+Now let us go through the risk-o-meter's six levels, starting with low, and then low to moderate.
 
 Then moderate, and moderately high. Then high, and at the end very high.
 
@@ -118,7 +118,7 @@ Interest rates rise and the bond fund falls. Which risk is this? (pause 7 second
 
 Interest rate risk.
 
-Asif pays five hundred on the fifth of every month. That is a systematic investment plan, S-I-P.
+Now let us look at the ways to invest: Asif pays five hundred on the fifth of every month, and that is a systematic investment plan, S-I-P.
 
 Now see what happens. He gets many units when they are cheap, and few when they are costly. So he does not have to guess the right day.
 
@@ -176,7 +176,7 @@ Ten per cent a year.
 
 Now let us test this with one customer who asks everything. In Srikakulam, Rizwan sits with him at Vamsadhara Commercial Bank, and Padma listens.
 
-A clerk demands two per cent for coming into the fund. Right? (pause 6 seconds)
+A clerk demands two per cent just for entering the fund, is that allowed? (pause 6 seconds)
 
 No, there is no entry load.
 

@@ -14,7 +14,7 @@ N001 · Move the lunch box a little, Nirmala needs space for her files. She does
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026"
 
-N002 · Eighteen thousand a year in equal parts, or twenty thousand in the first year and then less, which depreciation method should Sankari take?
+N002 · Eighteen thousand a year in equal parts, or twenty thousand in the first year and less after that, which depreciation method should Sankari choose?
 
 > 1 C: "Equal parts, or more at first: which one?"
 
@@ -202,7 +202,7 @@ N045 · Then you use it like written down value, on what is left.
 
 > 1 C: "on the OPENING book value"
 
-N046 · Sankari's computer cost sixty thousand, it lives three years, and nothing is left at the end. One third, doubled, is two thirds.
+N046 · Sankari's computer cost sixty thousand rupees. It lasts three years, and nothing is left at the end. One third, doubled, is two thirds.
 
 > 1 C: "Computer 60,000 · 3 years · residual nil → rate 2/3"
 
@@ -256,7 +256,7 @@ N058 · Fifty thousand.
 
 > 1 C: "1,00,000 × 6 ÷ 12 = Rs 50,000"
 
-N059 · An asset comes on the first of January. How many months count up to March?
+N059 · An asset is bought on the first of January. How many months count up to March?
 
 > 1 C: "From 1 JANUARY to 31 March: months?" · H: 7 s
 
@@ -300,7 +300,7 @@ N068 · The depreciation stays the same, and the repairs rise.
 
 > 1 C: "same depreciation + RISING repairs"
 
-N069 · Which method would even this out, asks Jamal?
+N069 · Jamal asks: which method would even this out?
 
 > 1 C: "Which method evens it out?" · H: 6 s
 
@@ -346,7 +346,7 @@ N079 · Third. Does AS Ten allow only one method?
 
 > 1 C: "3. AS 10: only one method?" · H: 6 s
 
-N080 · No, a variety of methods.
+N080 · No, it allows a variety of methods.
 
 > 1 C: "NO: a VARIETY"
 

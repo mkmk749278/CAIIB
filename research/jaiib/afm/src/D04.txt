@@ -23,7 +23,7 @@ From the gross total income. || GROSS TOTAL INCOME
 The largest heap is the savings. In the old law eighty C, today section one hundred and twenty-three. || SAVINGS: 80C → now SECTION 123, SCHEDULE XV
 What is in it? Life insurance premium. Employee provident fund and public provident fund. National savings certificates. || LIFE INSURANCE premium · EPF, PPF · NSC
 A tax-saving equity fund called ELSS, locked for three years. A five-year tax-saving fixed deposit. And children's school tuition fees. || ELSS FUND, 3 years · TAX-SAVING FD, 5 years · TUITION FEES
-And from the home loan the part that pays back the loan itself, the principal. The interest is somewhere else, you remember. || HOME LOAN: PRINCIPAL here · INTEREST: house property
+It also covers your home loan principal, the part that pays back the loan itself. The interest is somewhere else, you remember. || HOME LOAN: PRINCIPAL here · INTEREST: house property
 For all of it together there is one limit, one lakh fifty thousand rupees a year. Sixteen past questions wanted only this number. || LIMIT for ALL together: Rs 1,50,000
 An insurance company's pension plan, old eighty C-C-C, belongs to it as well, and the normal payment into the National Pension System, old eighty C-C-D one. All under the same roof. || 80C + 80CCC + 80CCD(1) = together Rs 1,50,000 (old: 80CCE)
 But on top of that, under old section eighty C-C-D one-B, you can deduct another fifty thousand rupees if you contribute to the National Pension System yourself. || EXTRA for NPS: Rs 50,000, section 124 (old: 80CCD(1B))
@@ -37,7 +37,7 @@ The health insurance. || HEALTH INSURANCE
 ## Health
 That one has its own heap. In the old law eighty D, today section one hundred and twenty-six. || HEALTH INSURANCE: 80D → now SECTION 126
 Up to twenty-five thousand for yourself, your husband or wife, and the children. If one of you is sixty or older, fifty thousand. || SELF, FAMILY: Rs 25,000 · SENIOR: Rs 50,000
-And for your parents the same once more, on top. Twenty-five, or fifty thousand if they are over sixty. || PARENTS: + Rs 25,000 · SENIOR: + Rs 50,000
+And for your parents, the same limit applies once more on top: twenty-five thousand, or fifty thousand if they are sixty or older. || PARENTS: + Rs 25,000 · SENIOR: + Rs 50,000
 So at most one lakh, if everybody is over sixty. And it comes on top of the one lakh fifty thousand. || at most Rs 1,00,000 · SEPARATE from 80C
 There is a condition that has been asked four times. The premium must not be paid in cash. || PREMIUM: NOT in CASH
 Only a preventive health check-up may be paid in cash. It counts up to five thousand rupees, within the same limit. || PREVENTIVE CHECK-UP: up to Rs 5,000, CASH allowed
@@ -50,8 +50,8 @@ Now an education loan, old section eighty E. Here it is the interest that is tak
 But only for eight years, and only for higher studies. || up to 8 YEARS · HIGHER STUDIES
 Next is the temple charity receipt. For donations to approved institutions, it was eighty G, and today it is section one hundred and thirty-three. || DONATIONS: 80G → now SECTION 133
 Depending on the institution the whole gift counts, or half of it. || 100% or 50%
-And in cash, at most two thousand rupees. If you give more than two thousand in cash, no deduction is allowed, you must pay it through a bank. || CASH: at most Rs 2,000
-One older rule that still comes up in papers, old section eighty E-E, gave first-time home buyers an extra fifty thousand rupees of home loan interest, but only for loans sanctioned between April twenty sixteen and March twenty seventeen. || FIRST HOUSE: 80EE → now 130 · Rs 50,000 extra INTEREST · LOAN from 1 April 2016 to 31 March 2017
+And in cash, at most two thousand rupees is allowed. If you give more than two thousand in cash, no deduction is allowed; you must pay it through a bank. || CASH: at most Rs 2,000
+Before we move on, one older rule still comes up in papers: old section eighty E-E gave first-time home buyers an extra fifty thousand rupees of home loan interest, but only for loans sanctioned between April twenty sixteen and March twenty seventeen. || FIRST HOUSE: 80EE → now 130 · Rs 50,000 extra INTEREST · LOAN from 1 April 2016 to 31 March 2017
 The loan had to be at most thirty-five lakh, and the house at most fifty lakh. || LOAN ≤ Rs 35 LAKH · HOUSE ≤ Rs 50 LAKH
 Match them. Eighty C, eighty D, eighty E, eighty G. What does each one stand for? || 80C · 80D · 80E · 80G = ? || 15
 Savings, health insurance, education loan interest, gifts. || SAVINGS · HEALTH · EDUCATION LOAN INTEREST · DONATIONS
@@ -65,7 +65,7 @@ And if he gets his royalty per copy, only up to fifteen per cent of the value of
 The tailor Stella has invented a clip for buttonholes, and has a patent on it. For inventors there is the same, up to three lakh. Eighty R-R-B, now one hundred and fifty-two. || INVENTORS: 80RRB → now SECTION 152 · up to Rs 3,00,000
 The patent must have been registered on or after the first of April, two thousand three. And only the real first inventor gets it, a resident person, not a company. || PATENT registered from 1 APRIL 2003 · RESIDENT INDIVIDUAL, true and first INVENTOR
 If she sells the patent outright, or simply sells the clips themselves, that does not count as royalty. || SALE of the patent or of the product: NOT royalty
-And if the money comes from abroad, for both, it must be in India within six months after the end of the tax year. || FOREIGN ROYALTY: brought in within 6 MONTHS of the year end
+And for both authors and inventors, if the money comes from abroad, it must be brought into India within six months after the end of the tax year. || FOREIGN ROYALTY: brought in within 6 MONTHS of the year end
 Stella gets four lakh of patent royalty. How much may she deduct? || PATENT ROYALTY Rs 4 LAKH: DEDUCTION? || 7
 Three lakh. || Rs 3,00,000
 Which of the two is for authors, eighty Q-Q-B or eighty R-R-B? || AUTHORS: 80QQB or 80RRB? || 7
@@ -108,7 +108,7 @@ Eighty D. || 80D → 126
 Third. Up to how much interest can a senior citizen deduct? || 3. SENIOR CITIZEN, INTEREST: up to ? || 6
 Fifty thousand. || Rs 50,000, 80TTB → 153
 Fourth. Who can claim section eighty U? || 4. 80U: for WHOM? || 7
-For a person with a disability himself. || the person WITH a DISABILITY → 154
+A person with a disability himself. || the person WITH a DISABILITY → 154
 Fifth. The largest cash gift for which there is a deduction? || 5. CASH DONATION: at most ? || 6
 Two thousand rupees. || Rs 2,000
 ## From memory

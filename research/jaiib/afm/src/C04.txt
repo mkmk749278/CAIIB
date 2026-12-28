@@ -12,13 +12,13 @@ Can you pay the garlic dealer with jars? No, she says, he has enough pickles. ||
 There lies the whole class of today. Two ratios, almost the same. One counts the jars, the other does not. And from these two the paper makes more sums than from anything else in ratios. || CURRENT RATIO counts stock · QUICK RATIO does not
 ## Two rupees for one
 What will turn into money within a year? Cash, the bank account, the debtors, and the stock. Together these are current assets, and in her case they total six lakh. || CURRENT ASSETS: cash, bank, debtors, stock, prepaid expenses = 6,00,000
-And what must be paid within a year? The dealer, the overdraft, the bills. Current liabilities, three lakh. || CURRENT LIABILITIES: creditors, overdraft, bills payable = 3,00,000
+And what must be paid within a year? The dealer, the overdraft, and the bills, together these are current liabilities, and they total three lakh. || CURRENT LIABILITIES: creditors, overdraft, bills payable = 3,00,000
 Now divide the first by the second. What do you get? || CURRENT RATIO = 6,00,000 ÷ 3,00,000 = ? || 8
 Two. We say, two to one. || 2 : 1
 For each rupee that she must pay, she has two. This is the figure that people traditionally like to see. || CURRENT RATIO = CURRENT ASSETS ÷ CURRENT LIABILITIES · norm 2 : 1
 And the difference, three lakh, is her net working capital. || NET WORKING CAPITAL = 6 − 3 = 3 lakh
 Keep these two apart. The ratio divides, the working capital subtracts. || ÷ ratio · − working capital
-Current assets fifty thousand, current liabilities twenty thousand. The current ratio? || 50,000 ÷ 20,000 = ? || 8
+Current assets are fifty thousand and current liabilities are twenty thousand. What is the current ratio? || 50,000 ÷ 20,000 = ? || 8
 Two point five. || 2.5 : 1
 Another question gives you the stock figure as well. Current assets one lakh fifty thousand, current liabilities seventy-five thousand, inventory thirty-five thousand. The current ratio? || 1,50,000 · 75,000 · inventory 35,000: CURRENT ratio? || 9
 Two. The stock is already inside, so you do not touch it. || 1,50,000 ÷ 75,000 = 2 : 1
@@ -38,7 +38,7 @@ Try this one. Current assets two lakh fifty thousand, stock seventy thousand, pr
 One point seven. || 1,70,000 ÷ 1,00,000 = 1.7 : 1
 And if the question names advance tax as well, take that out too. Suppose current assets are one lakh twenty thousand, minus stock twenty thousand, minus advance tax five thousand, minus prepaid five thousand, because you cannot get advance tax back by Monday either. Liabilities ninety thousand. What is the quick ratio? || 1,20,000 − 20,000 − 5,000 − 5,000 · liabilities 90,000: QUICK? || 13
 One to one. || 90,000 ÷ 90,000 = 1 : 1
-With no stock at all, current assets are two lakh, and current liabilities are eighty thousand. What is the quick ratio? || assets 2,00,000 · liabilities 80,000 · NO stock: QUICK? || 9
+With no stock or prepaid expenses at all, current assets are two lakh, and current liabilities are eighty thousand. What is the quick ratio? || assets 2,00,000 · liabilities 80,000 · NO stock: QUICK? || 9
 Two point five, the same as the current ratio. || 2.5 : 1
 ## What the two tell each other
 Put the two side by side, and a story comes out. Current two point five, quick only zero point six. What is wrong in this shop? || CURRENT 2.5 · QUICK 0.6: what is wrong? || 9
@@ -62,7 +62,7 @@ Fifty thousand. The gap is one. || 1 × 50,000 = Rs 50,000
 And backwards. Quick one point five, stock fifty thousand, liabilities one lakh. What is the current ratio? || QUICK 1.5 · STOCK 50,000 · LIABILITIES 1,00,000: CURRENT? || 12
 Two. Fifty thousand divided by one lakh is a half, plus one point five. || 1.5 + 0.5 = 2 : 1
 ## When they give you the working capital
-Another family of sums gives you the difference instead of the stock. Ratio two to one, working capital sixty thousand. || CURRENT RATIO 2 : 1 · WORKING CAPITAL 60,000
+Another family of sums gives you the working capital, the difference, instead of the stock. Say the ratio is two to one and working capital is sixty thousand. || CURRENT RATIO 2 : 1 · WORKING CAPITAL 60,000
 Think in parts. The assets are two parts, the liabilities one part. So the difference is one part. || assets 2 parts − liabilities 1 part = 1 part = 60,000
 What are the current assets? || CURRENT ASSETS = ? || 9
 One lakh twenty thousand. || 2 × 60,000 = Rs 1,20,000
@@ -102,7 +102,7 @@ Forty thousand. || Rs 40,000
 Anas says, his ratio is four to one, so he is excellent. What does Jessy ask first? || CURRENT 4 : 1: what to check first? || 8
 How old is the stock? || the QUICK ratio, the AGE of stock and debtors
 ## Five questions, the way the paper asks them
-Clear the calculator, press C, and go. First. The formula of the current ratio? || 1. CURRENT RATIO = ? || 7
+Clear the calculator, press C, and go. First, what is the formula for the current ratio? || 1. CURRENT RATIO = ? || 7
 Current assets divided by current liabilities. || CURRENT ASSETS ÷ CURRENT LIABILITIES
 Second. What does a current ratio of two to one mean? || 2. CURRENT RATIO 2 : 1 means? || 7
 The current assets are double the current liabilities. || assets = DOUBLE the liabilities

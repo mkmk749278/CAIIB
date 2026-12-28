@@ -1,6 +1,6 @@
 # D06 · "Somebody must buy" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 30 of 30 past questions · last two fresh listeners 8 / 7.5 / 8.5 / 8.5 and 8 / 9 / 9 / 9 and 8.5 / 8.5 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D3.4 to D3.8 (primary dealers, FIMMDA, Retail Direct, corporate bonds, green bonds, inter-corporate deposits).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026". The Voluntary Retention Route: withdrawn on 4 December 2026 (RBI/2026-27/325), taught as the old rule.
 - Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya; customer Mr Wadhwa. Case: Barak Valley Bank, Silchar: Ananya, Dipankar.
@@ -36,11 +36,11 @@ N006 · The primary dealer is such a doctor for government bonds. The Reserve Ba
 
 > 1 C: "PRIMARY DEALERS (PDs): since 1995, by RBI"
 
-N007 · The first duty. At each auction the dealer promises to take a part, even if nobody else bids. That is underwriting.
+N007 · Its first duty is underwriting: at each auction the dealer promises to take a part, even if nobody else bids.
 
 > 1 C: "DUTY 1: UNDERWRITE the auctions"
 
-N008 · The second duty. After the auction it always names two prices, one for buying and one for selling. So everybody can come and go. That is a market maker.
+N008 · Its second duty is market making: after the auction it always names two prices, one for buying and one for selling, so everybody can come and go.
 
 > 1 C: "DUTY 2: two-way prices, MARKET MAKER"
 
@@ -56,7 +56,7 @@ N011 · The second kind operates as a dedicated department inside a bank.
 
 > 1 C: "BANK primary dealer: a DEPARTMENT of a bank"
 
-N012 · A standalone primary dealer needs a net owned fund of a hundred and fifty crore. If it does other business too, such as company bonds, it needs two hundred and fifty crore.
+N012 · A standalone primary dealer needs a net owned fund, that is its own capital and reserves, of a hundred and fifty crore. If it does other business too, such as company bonds, it needs two hundred and fifty crore.
 
 > 1 C: "SPD: net owned fund Rs 150 CRORE (core) · Rs 250 CRORE (with other business)"
 
@@ -246,7 +246,7 @@ N057 · May a primary dealer buy them? Yes, with two conditions. First, the bond
 
 > 1 C: "PRIMARY DEALER: only RATED bonds"
 
-N058 · And out of its non-government bond holdings, at most ten per cent may be in bonds that are not listed.
+N058 · And out of its non-government bond holdings, at most ten per cent may be in unlisted bonds, meaning bonds not traded on a stock exchange.
 
 > 1 C: "UNLISTED: up to 10% of its non-government bonds"
 
@@ -262,7 +262,7 @@ N061 · If your paper asks about it, look at the options. The aim was long and s
 
 > 1 C: "Aim: LONG-TERM, stable money"
 
-N062 · And one bond has a colour. A green bond raises money only for clean projects like sun, wind, trains, and water.
+N062 · Before we leave bonds, one special kind has a colour: a green bond raises money only for clean projects like solar, wind, clean trains, and water.
 
 > 1 C: "GREEN BOND: money ONLY for climate-friendly projects"
 

@@ -1,6 +1,6 @@
 # C01 · "Two men lend on the market road" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 14 of 14 past questions · last two fresh listeners 7 / 8.5 / 8.5 / 8.5 and 9 / 8 / 9 / 9 and 8 / 8 / 8 / 8 (clarity, flow, exam, keep watching)
 - Syllabus: C1.1 to C1.4 (financial system: meaning, parts, phases of development).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · rules as on 31 December 2026".
 - Story: weekly market in Itarsi: Mythili, Deshraj, Anusuya; bangle seller Munni Bai, moneylender Seth Kanhaiya. Case: Mandakini Commercial Bank, Srinagar in Garhwal: Bhuvan, Hema.
@@ -40,7 +40,7 @@ N007 · These two will never meet. The financial system brings her money to him.
 
 > 1 C: "FIRST TASK: savings → investment"
 
-N008 · And it does four more things: it sends money to the person with the stronger plan, spreads risk across many savers, lets people make payments smoothly, and helps set the price of money, such as the rate of interest.
+N008 · Beyond that, it does four more things. It sends money to the person with the stronger plan and spreads risk across many savers, while also letting people make payments smoothly and helping set the price of money, such as the rate of interest.
 
 > 1 C: "ALSO: ALLOCATES capital · spreads RISK · PAYMENTS · PRICE of money"
 
@@ -90,7 +90,7 @@ N019 · And services are the support around it: moving payments, giving financia
 
 > 1 C: "SERVICES: payment · advice · guarantee"
 
-N020 · Over all of this there are four regulators. The Reserve Bank for banks and finance companies. SEBI for shares and mutual funds.
+N020 · Over all of this sit four regulators: the Reserve Bank watches banks and finance companies, and SEBI watches shares and mutual funds.
 
 > 1 C: "RBI: banks, NBFCs · SEBI: securities, mutual funds"
 
@@ -152,7 +152,7 @@ N034 · With it comes a RuPay card with two lakh rupees of accident cover, and a
 
 > 1 C: "RuPay card · accident cover Rs 2 LAKH · overdraft up to Rs 10,000"
 
-N035 · And the account, the Aadhaar number and the mobile together are called JAM. So help from the government reaches her directly.
+N035 · Put the Jan Dhan account, the Aadhaar number, and the mobile together, and you get JAM, so help from the government reaches her directly.
 
 > 1 C: "JAM: JAN DHAN · AADHAAR · MOBILE"
 
@@ -182,7 +182,7 @@ N041 · Ten thousand rupees.
 
 ## Four phases
 
-N042 · Now the history, and you need only four drawers. The exam gives you an event and asks, which drawer?
+N042 · Now let us trace the history in four steps, think of them as four drawers, because the exam gives you an event and asks, which drawer?
 
 > 1 C: "FOUR PHASES"
 
@@ -206,7 +206,7 @@ N047 · The State Bank of India was formed in nineteen fifty-five, and the Life 
 
 > 1 C: "1955 SBI · 1956 LIC · 1969 and 1980 NATIONALISATION"
 
-N048 · And the development banks come up: ICICI, IDBI, EXIM Bank, and NABARD.
+N048 · And the long-term development banks come up in this phase: ICICI, IDBI, EXIM Bank, and NABARD.
 
 > 1 C: "DEVELOPMENT BANKS: ICICI · IDBI · EXIM BANK · NABARD"
 
@@ -222,7 +222,7 @@ N051 · The fourth drawer begins with the world crisis of two thousand eight, an
 
 > 1 C: "PHASE 4: after 2008, SAFETY and DIGITAL · Basel III · FSDC · UPI"
 
-N052 · Books name these four phases pre-independence, post-independence, after liberalisation, and after the global crisis, with the first phase counted up to nineteen fifty-one. A phase before or after Covid is not among them.
+N052 · Books name these four phases pre-independence, post-independence, after liberalisation, and after the global crisis, counting the first phase up to nineteen fifty-one when the five-year plans began. Do not get tricked if an exam option says before or after Covid, because that is not among them.
 
 > 1 C: "TRAP: "before / after COVID" is NOT a phase"
 
