@@ -1,6 +1,6 @@
 # D29 · "Six hundred and ten" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 25 of 25 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D12.13 to D12.18 (credit scoring, credit information companies, reporting, score, rating and score compared).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026". CICRA, 2005; RBI (Commercial Banks – Credit Information Reporting) Directions, 2025, updated 1 July 2026.
 - Story: Asif's workshop (brake parts), Itarsi: Mythili, Deshraj, Anusuya; Asif. Case: Ulhas Commercial Bank, Kalyan: Smita, Parvez.
@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Asif, put the hammer down for half an hour, we want to talk about your six hundred and ten.
+N001 · Asif, put the hammer down for half an hour. We want to talk about your score of six hundred and ten.
 
 > 1 C: "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026"
 
@@ -32,7 +32,7 @@ N005 · Nobody has sat with Asif. A program reads his past, and counts. This is 
 
 > 1 C: "CREDIT SCORING: a number from past credit behaviour"
 
-N006 · It wants to answer one question. How likely is it that he pays the next loan?
+N006 · It tries to answer one question: how likely is he to repay his next loan?
 
 > 1 C: "PURPOSE: will this person repay?"
 
@@ -152,7 +152,7 @@ N034 · That covers all of them: banks, finance companies, housing finance compa
 
 > 1 C: "Every credit institution"
 
-N035 · And it must be cheap. At most ten thousand rupees to join each company, and five thousand every year.
+N035 · And the fees are capped: at most ten thousand rupees to join each company, and five thousand every year.
 
 > 1 C: "FEES per company: joining up to Rs 10,000 · yearly up to Rs 5,000"
 
@@ -264,7 +264,7 @@ N061 · The rating is made by people who look forward. The score by a program th
 
 > 1 C: "People, looking AHEAD ↔ program, looking BACK"
 
-N062 · For the rating Nisar pays. For the score Asif pays nothing.
+N062 · Nisar pays for the rating, while Asif pays nothing for the score.
 
 > 1 C: "ISSUER PAYS ↔ borrower pays nothing"
 

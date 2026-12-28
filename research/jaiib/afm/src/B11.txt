@@ -68,13 +68,13 @@ Assets. || ASSETS
 ## The numbers with a story
 Before we look at the case, let us quickly revise the key Ind A-S numbers tested in this chapter, starting with Ind A-S one on presentation. || Ind AS 1: PRESENTATION OF FINANCIAL STATEMENTS
 Ind A-S one names the full set of statements, allows no extraordinary items, and gives no fixed format, that layout comes from Schedule Three. || Ind AS 1: complete set · NO extraordinary items · no rigid FORMAT
-And if a company changes its accounting policy retrospectively, it must show a third balance sheet from the start of the comparative period. || policy changed RETROSPECTIVELY → + OPENING balance sheet
+And if a company changes an accounting policy for past years too, retrospectively, it must show a third balance sheet from the start of the previous year. || policy changed RETROSPECTIVELY → + OPENING balance sheet
 One hundred and ten is the family again, consolidation. The test is control, and control has three parts. || Ind AS 110: CONSOLIDATED STATEMENTS: CONTROL = 3 parts
 You have power over the other firm. Your gain depends on how it does. And you can use the power to change that gain. || 1. POWER 2. VARIABLE RETURNS 3. the ability to USE the power
 The old A-S twenty-one was simpler. More than half of the votes, or control of the board. || AS 21: over 50% of VOTES, or control of the BOARD
-Ind A-S one hundred and three covers business combinations, or buying a business. Only one method is left, the acquisition method, and goodwill is not written off year by year, it is tested for impairment. || Ind AS 103: BUSINESS COMBINATIONS: ACQUISITION method · goodwill: yearly IMPAIRMENT test
+Ind A-S one hundred and three covers business combinations, or buying a business. Only one method is left, the acquisition method, and goodwill is not written off year by year, instead, it is checked for any drop in value, called testing for impairment. || Ind AS 103: BUSINESS COMBINATIONS: ACQUISITION method · goodwill: yearly IMPAIRMENT test
 In the old A-S fourteen there were two, pooling of interests and purchase, and goodwill was written off within five years. || AS 14: POOLING OF INTERESTS or PURCHASE · goodwill amortised ≤ 5 years
-Sixteen is property, plant and equipment, like the new A-S ten. A plane is written off in parts, the engine separately, the seats separately. || Ind AS 16 (≈ AS 10): COMPONENT accounting · COST or REVALUATION model
+Ind A-S sixteen is property, plant and equipment, like the new A-S ten: a plane is written off in parts, the engine separately and the seats separately. || Ind AS 16 (≈ AS 10): COMPONENT accounting · COST or REVALUATION model
 And every year the company looks again at useful life and method. || useful life, residual value, method: REVIEWED every year
 Forty is investment property, a house held for rent. In India it is kept only at cost, and the fair value is disclosed in the notes. || Ind AS 40: INVESTMENT PROPERTY: COST model only, fair value in notes
 One hundred and thirteen says what fair value is. The price that you would get if you sold it, today, in the market. || Ind AS 113: FAIR VALUE = EXIT price between market participants
@@ -92,7 +92,7 @@ It holds seventy per cent of a dye factory, but the report shows only one set of
 The consolidated financial statements. || CONSOLIDATED STATEMENTS
 Its stock was not valued by the accounting standard. In the notes you read, we deviated, because the software was new. Which sentence is still missing? || note: deviation + reason: what is missing? || 8
 The financial effect. || FINANCIAL EFFECT
-Its income is thirty crore, and it writes in lakhs. Allowed? || income 30 crore, figures in LAKHS: allowed? || 6
+Its income is thirty crore, and it writes its figures in lakhs. Is that allowed? || income 30 crore, figures in LAKHS: allowed? || 6
 Yes. || YES
 ## Five questions, the way the paper asks them
 Arul answers with you, let us see who is faster. First. In which form does a company show its balance sheet? || 1. FORM of a company balance sheet? || 6

@@ -240,7 +240,7 @@ N054 · Ind A-S one names the full set of statements, allows no extraordinary it
 
 > 1 C: "Ind AS 1: complete set · NO extraordinary items · no rigid FORMAT"
 
-N055 · And if a company changes its accounting policy retrospectively, it must show a third balance sheet from the start of the comparative period.
+N055 · And if a company changes an accounting policy for past years too, retrospectively, it must show a third balance sheet from the start of the previous year.
 
 > 1 C: "policy changed RETROSPECTIVELY → + OPENING balance sheet"
 
@@ -256,7 +256,7 @@ N058 · The old A-S twenty-one was simpler. More than half of the votes, or cont
 
 > 1 C: "AS 21: over 50% of VOTES, or control of the BOARD"
 
-N059 · Ind A-S one hundred and three covers business combinations, or buying a business. Only one method is left, the acquisition method, and goodwill is not written off year by year, it is tested for impairment.
+N059 · Ind A-S one hundred and three covers business combinations, or buying a business. Only one method is left, the acquisition method, and goodwill is not written off year by year, instead, it is checked for any drop in value, called testing for impairment.
 
 > 1 C: "Ind AS 103: BUSINESS COMBINATIONS: ACQUISITION method · goodwill: yearly IMPAIRMENT test"
 
@@ -264,7 +264,7 @@ N060 · In the old A-S fourteen there were two, pooling of interests and purchas
 
 > 1 C: "AS 14: POOLING OF INTERESTS or PURCHASE · goodwill amortised ≤ 5 years"
 
-N061 · Sixteen is property, plant and equipment, like the new A-S ten. A plane is written off in parts, the engine separately, the seats separately.
+N061 · Ind A-S sixteen is property, plant and equipment, like the new A-S ten: a plane is written off in parts, the engine separately and the seats separately.
 
 > 1 C: "Ind AS 16 (≈ AS 10): COMPONENT accounting · COST or REVALUATION model"
 
@@ -334,7 +334,7 @@ N077 · The financial effect.
 
 > 1 C: "FINANCIAL EFFECT"
 
-N078 · Its income is thirty crore, and it writes in lakhs. Allowed?
+N078 · Its income is thirty crore, and it writes its figures in lakhs. Is that allowed?
 
 > 1 C: "income 30 crore, figures in LAKHS: allowed?" · H: 6 s
 

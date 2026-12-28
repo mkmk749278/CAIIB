@@ -9,7 +9,7 @@
 ## Opening
 Move the lunch box a little, Nirmala needs space for her files. She does the taxes for half of Kuttalam, and Sankari's two sheets lie between them. || JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026
 Eighteen thousand a year in equal parts, or twenty thousand in the first year and less after that, which depreciation method should Sankari choose? || Equal parts, or more at first: which one?
-The answer comes from two people. The repair man, and the taxman. After this class you can say for any asset which method suits it, and why. || The REPAIR man · the TAXMAN
+The answer comes from two people: the repair man and the taxman. After this class you can say for any asset which method suits it, and why. || The REPAIR man · the TAXMAN
 ## The repair man
 A new machine hardly needs a mechanic. In the fifth year he comes every month. So the repairs go up from year to year. || Repairs: low at first, HIGH later
 Now think of the whole burden of a year, depreciation and repairs together. || Burden of a year = DEPRECIATION + REPAIRS
@@ -33,7 +33,7 @@ What goes against straight line? The total yearly cost keeps rising, and income 
 And for the written down value? The even burden. And it writes off a larger share in the early years, so when a better model comes after three years, very little book value is left. || WDV + : even burden · fits things that are soon OUTDATED · accepted for tax
 Against it, a small book value always remains on the books. And to find the exact rate from cost, life, and scrap value, you need a complicated root formula that a basic calculator cannot easily handle. || WDV − : never zero · finding the RATE needs a root formula
 Both methods share one weakness: the money locked up in buying the machine could have earned interest elsewhere, and neither method counts that lost interest. || BOTH: ignore the INTEREST on the money invested
-A complicated formula to find the rate. Is this a weakness of straight line or of written down value? || Needs a ROOT to find the rate: which method? || 8
+Needing a complicated formula to find the rate, is that a weakness of straight line or of written down value? || Needs a ROOT to find the rate: which method? || 8
 Of written down value. || WDV
 ## Which thing, which method
 Now let us pick the right method for everyday assets. Take a lease of ten years: it gives the same use every year and ends on a fixed day, so use straight line, in equal parts. || LEASE for fixed years → STRAIGHT LINE
@@ -52,7 +52,7 @@ Three of these get a class of their own next, so do not learn them now. || (thre
 But one idea is forbidden for machines: revenue-based depreciation, where you say, this year I sold for ten lakh, so I will take more depreciation. Sales depend on prices and luck, not on the wear of a machine. || NOT allowed by AS 10: depreciation based on REVENUE
 Straight line, units of production, revenue-based. Which one is not a proper method for a machine? || Straight line · units of production · REVENUE-based: not allowed for a machine? || 8
 The revenue-based one. || REVENUE-based
-One quick trap from past papers: you may see FIFO, First In First Out, in the options. Is FIFO a method of depreciation? || FIFO: a method of depreciation? || 6
+One quick trap from past papers, take a guess: you may see FIFO, First In First Out, in the options; is FIFO a method of depreciation? || FIFO: a method of depreciation? || 6
 No, that is for valuing inventory, the stock of goods. || NO: for STOCK
 ## The fastest of all
 One relative of written down value is in a great hurry. It is called double declining balance. || DOUBLE DECLINING BALANCE

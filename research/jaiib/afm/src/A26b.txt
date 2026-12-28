@@ -28,7 +28,7 @@ No. The whole firm is out. || NO: the whole FIRM is barred
 And if the firm's performance is unsatisfactory, the bank gives it a chance to explain before ending the contract, and then reports this to its Audit Committee, the Reserve Bank, and the Institute of Chartered Accountants. || serious failure → CANCELLED, reported to AUDIT COMMITTEE · RBI · ICAI
 Who makes these rules for concurrent auditors in banks? || Rules for CONCURRENT AUDITORS: from whom? || 6
 The Reserve Bank. || RBI
-How long may such a firm stay in one branch? And in the bank? || One branch? the bank? || 7
+How long may a concurrent audit firm stay in one branch, and how long in the bank as a whole? || One branch? the bank? || 7
 Three years, and five. || 3 YEARS · 5 YEARS
 ## Because a law wants it
 And now to Mr Ganapathy himself. Statutory audit. A statute is a law. So the bank cannot say, this year we skip it. || STATUTORY = demanded by LAW
@@ -66,7 +66,7 @@ In twenty thirty-three. || 2027 + 6 = 2033
 A small bank needs one firm. A big one needs at least two, who work together. Joint audit. || JOINT AUDIT: at least 2 firms
 Where does big begin? At assets of fifteen thousand crore. || assets of Rs 15,000 CRORE and above → at least 2 FIRMS
 There is also a maximum limit on joint audit firms, set in four slabs by the bank's asset size: up to five lakh crore, four firms; up to ten lakh crore, six firms. || up to 5 LAKH CRORE: 4 firms · up to 10: 6
-Up to twenty lakh crore, eight firms. And above twenty lakh crore, twelve. || up to 20: 8 · above 20: 12
+Up to twenty lakh crore, the limit is eight firms, and above twenty lakh crore, it is twelve. || up to 20: 8 · above 20: 12
 Our bank has assets of forty thousand crore. How many firms does it need at least? || Assets 40,000 crore: at least how many firms? || 7
 Two. || 2
 And how many can it have at most? || At most? || 6
@@ -94,7 +94,7 @@ The prior approval of the Reserve Bank. || PRIOR APPROVAL of the RBI
 The long form audit report came in on the first of June. By when must it reach the Reserve Bank? || LFAR received 1 June: to RBI by? || 10
 By the end of July. Sixty days. || within 60 DAYS: 31 July
 ## Five questions, the way the paper asks them
-Mr Ganapathy closes his bag, but he waits for your answers. First. What does the word statute mean? || 1. STATUTE = ? || 6
+Mr Ganapathy closes his bag, but he waits for your answers. First, what does the word statute mean? || 1. STATUTE = ? || 6
 Law. || LAW
 Second. How long is one firm the statutory auditor of the same bank? || 2. STATUTORY AUDITOR of one bank: how long? || 6
 Three years. || 3 YEARS

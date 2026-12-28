@@ -33,7 +33,7 @@ Third is Section forty-five I C, which deals with the savings of the company its
 Exam options often try to trap you with ten per cent, so remember twenty. If the company takes something out of this fund, it must tell the Reserve Bank within twenty-one days. || NOT 10% · use of the fund: report in 21 DAYS
 And if a company breaks the rules, the Reserve Bank can ban it from taking any deposit or selling its assets. || Breaks the rules → RBI can stop DEPOSITS and the SALE of its assets
 Now net owned fund. We need to know how to count it. Take the shares that the owners have paid for, and the free reserves, meaning past profits kept aside with no restriction. || OWNED FUND = paid-up equity + free reserves
-From this, take away old losses and paper-only items like goodwill, what is left is the owned fund. || − accumulated losses − deferred expenses − intangible assets
+From this, subtract old losses and paper-only items like goodwill. What is left is the owned fund. || − accumulated losses − deferred expenses − intangible assets
 Then look at what the company has lent to its sister companies and to other finance companies. What is more than ten per cent of the owned fund is deducted as well. || − money in GROUP COMPANIES and other NBFCs above 10% of owned fund = NET OWNED FUND
 Let us do one example. Suppose the owned fund is a hundred crore, and eighteen crore is lent to a sister firm. Ten crore stays, the extra eight crore is deducted, so ninety-two crore is left. || 100 − (18 − 10) = Rs 92 CRORE
 And what is the minimum? Ten crore for an investment and credit company, a microfinance company, and a factor, which is a firm that buys unpaid trade bills. || Rs 10 CRORE: ICC, MFI, FACTOR (old ones by 31 March 2027)
@@ -42,7 +42,7 @@ And three hundred crore for the two infrastructure finance NBFCs, the Infrastruc
 The profit is fifty crore. How much must go into the reserve fund at least? || Net profit 50 crore: reserve fund? || 9
 Twenty per cent, so ten crore. || 20% = Rs 10 CRORE
 Owned fund is two hundred crore, with thirty-five crore lent to a sister firm. How much is the net owned fund? || Owned fund 200 · sister firm 35 crore: net? || 16
-Twenty may stay, fifteen go off. A hundred and eighty-five crore. || 200 − (35 − 20) = Rs 185 CRORE
+Twenty crore may stay, and fifteen crore comes off. That leaves a hundred and eighty-five crore. || 200 − (35 − 20) = Rs 185 CRORE
 How much net owned fund does a peer to peer platform need? || P2P: minimum? || 6
 Two crore. || Rs 2 CRORE
 ## When they come to us for money
@@ -102,7 +102,7 @@ No. || NO
 A customer waited forty days for his papers after the last payment. How much must Sundaram pay? || Papers after 40 days: pay? || 12
 Ten days, five thousand each. Fifty thousand rupees. || 10 × 5,000 = Rs 50,000
 ## Five questions, the way the paper asks them
-Rafiq cleans his glasses, he wants to hear five quick questions too. First. How much of the profit goes into the reserve fund every year? || 1. Reserve fund: share of net profit? || 6
+Rafiq cleans his glasses. He wants to hear five quick questions too. First. How much of the profit goes into the reserve fund every year? || 1. Reserve fund: share of net profit? || 6
 At least twenty per cent. || 20%
 Second. Under which section does the Reserve Bank register finance companies? || 2. Registration: section of the RBI Act? || 6
 Section forty-five I A. || 45-IA
@@ -113,7 +113,7 @@ Bank. || BANK
 Fifth. How much net owned fund does an infrastructure finance company need? || 5. Infrastructure Finance Company: net owned fund? || 6
 Three hundred crore. || Rs 300 CRORE
 ## From memory
-Fold the paper and put it away. Which are the numbers for a deposit, the time, the rate and the total? || M: NBFC RULES → DEPOSITS: 12 to 60 months, 12.5%, 1.5 times own money, 5 to 25% liquid → PROFIT: 20% to reserve → OWN MONEY: 10 crore, 2 (P2P, AA), 300 (infrastructure) → BANKS: no bridge loan, no shares as security → CUSTOMER: 21 days, 30 days, 5,000 a day, 8 to 7 → OMBUDSMAN: 30 days, 30 lakh + 3 lakh → UPPER LAYER: 1 lakh crore || 14
+Fold the paper and put it away. What are the three limits for a deposit: the tenure, the rate, and the total? || M: NBFC RULES → DEPOSITS: 12 to 60 months, 12.5%, 1.5 times own money, 5 to 25% liquid → PROFIT: 20% to reserve → OWN MONEY: 10 crore, 2 (P2P, AA), 300 (infrastructure) → BANKS: no bridge loan, no shares as security → CUSTOMER: 21 days, 30 days, 5,000 a day, 8 to 7 → OMBUDSMAN: 30 days, 30 lakh + 3 lakh → UPPER LAYER: 1 lakh crore || 14
 Twelve to sixty months, twelve and a half per cent, and one and a half times the net owned fund. || 12 to 60 MONTHS · 12.5% · 1.5 TIMES
 And how much for each day, if the papers come late? || Late papers: a day? || 6
 Five thousand rupees. || Rs 5,000

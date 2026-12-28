@@ -1,6 +1,6 @@
 # A26b · "Who chooses the auditor" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 18 of 18 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8 / 8 / 9 / 8 (clarity, flow, exam, keep watching)
 - Syllabus: A11.3 and A11.5 (concurrent audit; statutory audit: appointment, number, tenure, LFAR).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · rules as on 31 December 2026". Banking Regulation Act, 1949, section 30; Companies Act, 2013; RBI Statutory Audit and Concurrent Audit Directions, 2025.
 - Story: Porunai Bank, Tenkasi: Mr Ganapathy, Thenmozhi, Zakira, Isakki. Case: Chimmini Bank, Palappilly: Omana, Shafi.
@@ -90,7 +90,7 @@ N019 · The Reserve Bank.
 
 > 1 C: "RBI"
 
-N020 · How long may such a firm stay in one branch? And in the bank?
+N020 · How long may a concurrent audit firm stay in one branch, and how long in the bank as a whole?
 
 > 1 C: "One branch? the bank?" · H: 7 s
 
@@ -234,7 +234,7 @@ N053 · There is also a maximum limit on joint audit firms, set in four slabs by
 
 > 1 C: "up to 5 LAKH CRORE: 4 firms · up to 10: 6"
 
-N054 · Up to twenty lakh crore, eight firms. And above twenty lakh crore, twelve.
+N054 · Up to twenty lakh crore, the limit is eight firms, and above twenty lakh crore, it is twelve.
 
 > 1 C: "up to 20: 8 · above 20: 12"
 
@@ -340,7 +340,7 @@ N078 · By the end of July. Sixty days.
 
 ## Five questions, the way the paper asks them
 
-N079 · Mr Ganapathy closes his bag, but he waits for your answers. First. What does the word statute mean?
+N079 · Mr Ganapathy closes his bag, but he waits for your answers. First, what does the word statute mean?
 
 > 1 C: "1. STATUTE = ?" · H: 6 s
 

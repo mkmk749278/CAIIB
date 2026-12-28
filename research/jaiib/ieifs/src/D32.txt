@@ -10,7 +10,7 @@
 Hop into the jeep, all of you, but do not start it because we only need its dashboard to understand how a mutual fund shows its risk and value. || JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026
 Asif's fund has a dial like this too, and its needle is on red. It says how dangerous the fund is, and not how good. That is the risk-o-meter. || RISK-O-METER: how much RISK, not how good
 And the number that updates every working day is the net asset value, the fund's assets minus its liabilities, divided by the number of units. || NET ASSET VALUE (NAV) = (assets − liabilities) ÷ units
-We begin with this number, because it is a sum in the exam. Then costs, then the needle, then the ways to pay in, and at last, what did it bring me? || 1. NAV 2. Costs 3. The needle 4. Paying in 5. Return
+We begin with this number, because it comes as a sum in the exam. Then we cover costs, the risk-o-meter needle, the ways to invest, and finally how to measure your returns. || 1. NAV 2. Costs 3. The needle 4. Paying in 5. Return
 ## The number of the morning
 The fund has shares worth ninety-eight lakh, and four lakh in cash. It owes two lakh. And there are five lakh units. || Shares 98 lakh + cash 4 lakh − owes 2 lakh · 5 lakh units
 Ninety-eight plus four is a hundred and two. Minus two is a hundred. A hundred lakh divided by five lakh is twenty. || 98 + 4 − 2 = 100 · 100 ÷ 5 = Rs 20
@@ -41,7 +41,7 @@ Then moderate, and moderately high. Then high, and at the end very high. || 3. M
 Until twenty twenty there were five. Very high is new since January twenty twenty-one. || SIX levels since JANUARY 2021 (old: five)
 It is checked every month against the fund's actual portfolio, and shown within ten days. || Checked every MONTH, shown within 10 days
 And beside it is a second dial for the benchmark, the market index the fund is measured against, so Asif can see whether his fund is wilder than the market. || Two dials: SCHEME and BENCHMARK
-What are these dangers? Share prices fall, that is market risk. Interest rates rise and bonds lose value, that is interest rate risk. || MARKET RISK · INTEREST RATE RISK
+What are these risks? When share prices fall, that is market risk. When interest rates rise and bonds lose value, that is interest rate risk. || MARKET RISK · INTEREST RATE RISK
 A company does not pay, that is credit risk. And nobody wants to buy my bond today, that is liquidity risk. || CREDIT RISK · LIQUIDITY RISK
 Many shares help against the bad luck of one company. They do not help if the whole market falls. || DIVERSIFICATION: helps against ONE company's risk, not the MARKET'S
 And if one bond in the pot goes bad, the fund may put it into a separate small pot. This is called side pocketing. || SIDE POCKETING: the bad bond in a SEGREGATED portfolio
@@ -92,7 +92,7 @@ Twenty-five per cent. || 4 ÷ 16 = 25%
 Is a fund with the needle on low surely the better one? || Needle on low = better fund? || 7
 No. It is only less risky. || LESS RISK, not better
 ## Five questions, the way the paper asks them
-It is hot under this roof, so quickly. First. By when must the net asset value be published? || 1. NAV: by what time? || 6
+Back in Asif's jeep, it is hot under this roof, so let us take five quick questions. First. By when must the net asset value be published? || 1. NAV: by what time? || 6
 By eleven at night. || 11 PM
 Second. How many decimal places for a share fund? || 2. Share fund: decimals? || 6
 Two. || 2
@@ -106,6 +106,6 @@ Mutual funds, with the monthly money of small savers. || MUTUAL FUNDS (domestic 
 Now look away from the dashboard and think. How do you find the net asset value? || M: NAV = (assets − liabilities) ÷ units · by 11 PM · decimals 2 and 4 → COST: no entry load, exit load to the scheme → NEEDLE: 6 levels, monthly → SIP in · STP over · SWP out → ABSOLUTE RETURN = gain ÷ start → CAGR = root of (end ÷ start) − 1 || 14
 Assets minus liabilities, divided by the number of units. || (ASSETS − LIABILITIES) ÷ UNITS
 And how do you get the growth per year for two years? || 2 years: CAGR? || 9
-End divided by beginning, the root, and minus one. || √(end ÷ start) − 1
+End divided by beginning, take the square root, and minus one. || √(end ÷ start) − 1
 Asif signs his plan and is happy. Then he looks at his hand, there is a fresh cut from the saw. He has a wife and two children. || Asif's cut hand
 What are they to live on if something happens to him? No fund helps there. Climb out on this side, the other door is jammed. || Who pays if something happens to him?

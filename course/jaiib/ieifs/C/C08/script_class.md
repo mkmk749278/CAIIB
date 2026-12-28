@@ -1,6 +1,6 @@
 # C08 · "The goat and the banknote" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 22 of 22 past questions · last two fresh listeners 8 / 8 / 9 / 9 and 9 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C3.2, C2.9 (note issue, denominations, Minimum Reserve System, coins, demonetisation; branch, capital and exposure rules in short).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · rules as on 31 December 2026".
 - Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customer: Ratan (soya, tomatoes). Case: Chambal Mercantile Bank, Morena: Manoj, Shaheen.
@@ -14,7 +14,7 @@ N001 · Hear that rattle? That is Ratan's tin box, three hundred coins of ten ru
 
 > 1 C: "JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · Rules as on 31 December 2026"
 
-N002 · The boy at the counter said, coins only up to a thousand rupees, that is the law. And I asked you if he may send Ratan away.
+N002 · The boy at the counter said coins are taken only up to a thousand rupees, because that is the law. And I asked you if he may send Ratan away.
 
 > 1 C: ""Coins only up to Rs 1,000": right?"
 
@@ -54,7 +54,7 @@ N010 · All of it.
 
 ## Who makes the money?
 
-N011 · Now, who issues our currency notes? The Reserve Bank, you might say, and that is nearly right. It is the central bank, it works for the country and not for profit. It alone may issue the bank notes of India, under section twenty-two of the Reserve Bank of India Act, which has been asked many times.
+N011 · Now, who issues our currency notes? The Reserve Bank, you might say, and that is nearly right. It is the central bank, so it works for the country and not for profit. It alone may issue the bank notes of India, under section twenty-two of the Reserve Bank of India Act, which has been asked many times.
 
 > 1 C: "SECTION 22: RBI has the SOLE RIGHT to issue BANK NOTES"
 
@@ -118,7 +118,7 @@ N025 · Now let us look at that five hundred rupee note. It is only a piece of p
 
 > 1 C: "What makes paper worth Rs 500?"
 
-N026 · In the Reserve Bank there are two departments, like two rooms. The Issue Department has only one work, to issue the notes. Everything else is done by the Banking Department.
+N026 · In the Reserve Bank there are two departments, like two rooms. The Issue Department has only one job, to issue the notes. Everything else is done by the Banking Department.
 
 > 1 C: "ISSUE DEPARTMENT: only notes · BANKING DEPARTMENT: the rest"
 
@@ -130,7 +130,7 @@ N028 · What does not lie in the Issue Department? Silver bars. And loans that t
 
 > 1 C: "NOT there: SILVER · LOANS AND ADVANCES"
 
-N029 · And how much of it must be gold and foreign paper? Two hundred crore at least, and of this at least one hundred and fifteen crore in gold.
+N029 · And how much of it must be in gold and foreign securities? Two hundred crore at least, and of this at least one hundred and fifteen crore in gold.
 
 > 1 C: "MINIMUM RESERVE SYSTEM: Rs 200 CRORE, of which GOLD at least Rs 115 CRORE"
 
@@ -392,7 +392,7 @@ N090 · Notes by the Reserve Bank. The one rupee note and the coins by the gover
 
 > 1 C: "NOTES: RBI · Re 1 and COINS: GOVERNMENT"
 
-N091 · How much must lie behind the notes at least?
+N091 · What is the minimum reserve that must stand behind the notes?
 
 > 1 C: "Minimum reserve?" · H: 6 s
 
