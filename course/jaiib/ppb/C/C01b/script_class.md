@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Ten to five. Keerthana's finger is over the last key, and you, who sit beside her, see it at once. She wanted to type fifty thousand. It says five lakh.
+N001 · Ten to five. Keerthana's finger is over the last key, and you, who sit beside her, see it at once. A customer has brought fifty thousand. On her screen it says five lakh.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module C · May / June 2027"
 
@@ -244,7 +244,7 @@ N055 · The first. The other one only has a faster typewriter.
 
 ## Kuhi, Bakhla Commercial Bank
 
-N056 · Now you are the guard, in another town. In Kuhi, Yogita has been with Bakhla Commercial Bank for eleven days, and it is nearly evening.
+N056 · Now you are the guard. Yogita has been with Bakhla Commercial Bank for eleven days, and people ask her for small favours.
 
 > 1 C: "Case: Bakhla Commercial Bank, Kuhi · Yogita"
 

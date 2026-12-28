@@ -236,7 +236,7 @@ N053 · A letter of credit.
 
 ## Pathri, Mor Commercial Bank
 
-N054 · Now help somebody who has never sent such a letter. In Pathri, Udaykumar of Mor Commercial Bank exports oranges in his free time and answers questions in his working time.
+N054 · Now help somebody else. In Pathri, Udaykumar of Mor Commercial Bank is asked about foreign money all day long.
 
 > 1 C: "Case: Mor Commercial Bank, Pathri · Udaykumar"
 
@@ -332,7 +332,7 @@ N076 · In Belgium.
 
 > 1 C: "Belgium"
 
-N077 · Ruth calls her daughter from the bench. They have not sent the money, she says, they have sent a letter. But it is a letter that every bank believes. And your bank takes the money from an account that ours has there. At home they have a house of their own for such things, and I may not come in.
+N077 · Ruth calls her daughter from the bench. They have not sent the money, she says, they have sent a message. But it is a message that every bank believes. The money itself moves in an account that one bank keeps with the other, the nostro account. And inside India the banks have a closed network of their own, INFINET.
 
 > 1 M: centre "C03b: networks of the banks" · "INFINET: June 1999, closed user group, hub Hyderabad (IDRBT, now IFTAS)" · "BANKNET 1991 mesh · NICNET government · NFS for ATMs · SFMS: messages in India" · "SWIFT: Belgium, member cooperative, 24 × 7, standard formats, messages only, no settlement" · "BIC 4 + 2 + 2 + 3 · XXX head office" · "MT 1 customer, 2 bank, 7 LC, 9 cash · now ISO 20022"
 

@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · You will need your slippers for this one, because the road ends before the village does. We are on foot, on the way to a tamarind tree, and under it there is a tin box.
+N001 · The road ends before the village does, so we go the last part on foot. There is a tamarind tree, and under it twelve women and a tin box. One of the largest missions of the government lives in boxes like this one.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
@@ -204,7 +204,7 @@ N046 · It runs until March twenty thirty. In older books the steps are ten, twe
 
 ## The account for everybody
 
-N047 · Now the third thing. Mahboob takes his guava money home in a plastic bag. Has he no account? He has one, says Keerthana, I can see it here. A Jan Dhan account.
+N047 · Now the third thing. Mahboob takes his guava money home in a plastic bag. Has he no account? He has one, says Keerthana, I can see it here. A Jan Dhan account. In full, Pradhan Mantri Jan Dhan Yojana.
 
 > 1 C: "PRADHAN MANTRI JAN DHAN YOJANA (PMJDY)"
 
@@ -242,7 +242,7 @@ N055 · No overdraft, he is too old for it. And the cover is one lakh.
 
 ## Three small promises, once more
 
-N056 · On the wall hang three posters, and you know all three from Mallige with the jasmine. Let us name them once more.
+N056 · On the wall hang three posters, the three small insurance and pension schemes. You know them from Module A. Let us name them once more.
 
 > 1 C: "Known: PMSBY · PMJJBY · APY"
 
@@ -372,7 +372,7 @@ N086 · From eighteen to sixty-five.
 
 > 1 C: "18 to 65"
 
-N087 · Kariyamma says it to a new woman, who has just sat down. Nobody gives you a cow here. You save with us, for some months. Then there is a small fund that goes round. Then the bank comes, and it takes seven per cent and no paper for your hut. And open an account first. It costs nothing, and the card has an insurance in it.
+N087 · Kariyamma says it to a new woman, who has just sat down. Nobody gives you a cow here. You save with us first, for some months. Then the mission puts a revolving fund into the box. Then the bank comes, with seven per cent up to three lakh and no security. And open a Jan Dhan account. It costs nothing, and there is an accident insurance with the card.
 
 > 1 M: centre "B25: missions and an account" · "DAY-NRLM: rural, MoRD, 1 April 2013, replaced SGSY · no capital subsidy" · "Revolving fund 20,000-30,000 · no collateral up to 20 lakh, no margin up to 10 lakh · 7 % up to 3 lakh" · "SC/ST 50 · minorities 15 · disabled 3 %" · "DAY-NULM ended 30 Sep 2024 (old: 2 lakh / 10 lakh, no education)" · "SVANidhi 15 / 25 / 50 thousand" · "PMJDY 28 Aug 2014: overdraft 10,000, 2,000 free, 18-65, card cover 2 lakh" · "PMSBY 20 · PMJJBY 436 · APY 1,000-5,000"
 

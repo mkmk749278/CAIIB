@@ -176,7 +176,7 @@ N039 · So the Government says every year, below this price nobody need sell. It
 
 > 1 C: "MINIMUM SUPPORT PRICE (MSP), announced every year"
 
-N040 · For twenty-two crops. A commission calculates it.
+N040 · For twenty-two crops. The price is worked out by a commission, the Commission for Agricultural Costs and Prices, C-A-C-P.
 
 > 1 C: "For 22 crops · recommended by the COMMISSION FOR AGRICULTURAL COSTS AND PRICES (CACP)"
 
@@ -294,7 +294,7 @@ N067 · The Centre and the State.
 
 > 1 C: "Centre + State"
 
-N068 · Shankramma dries the plate with her sari, and she says it for next year. Two rupees of a hundred in the rain, one and a half in the cold, five for my chilli. Nobody forces me. If hail comes, I am paid. If I set fire to it, I am not. And if all of us have too much, there is a floor under the price.
+N068 · Shankramma says it once more, for next year. I pay two per cent in the kharif season, one and a half in the rabi season, five for my chilli. Nobody forces me. If hail comes, I am paid. If I set fire to the field, I am not. And if all of us have too much, there is a minimum price under it.
 
 > 1 M: centre "B21c: insurance, water, price" · "PMFBY: kharif 2 · rabi 1.5 · commercial 5 % · rest Centre + State 50:50 (90:10)" · "Voluntary since 2020 · Aadhaar · tenants too" · "4 stages: prevented sowing 25 % · standing crop · localised · post-harvest 14 days" · "Excluded: war, nuclear, malicious, preventable · delay 12 %" · "Drip: 55 / 45 %" · "MSP: 22 crops, CACP, cost + 50 % · sugarcane FRP"
 

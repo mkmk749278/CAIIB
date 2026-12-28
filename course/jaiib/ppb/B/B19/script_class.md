@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Somebody has painted a large circle on the wall of the lunch room of Kadamba Bank in Hosapete, with chalk, and our manager Gowri stands before it like a teacher. Bring your lunch box and sit on the floor.
+N001 · Our manager Gowri has drawn a large chalk circle on the wall of the lunch room of Kadamba Bank in Hosapete. It stands for one hundred rupees of loans, and today she cuts it into pieces.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
@@ -62,7 +62,7 @@ N012 · The steel mill.
 
 ## Who must give how much?
 
-N013 · Now the large numbers. A commercial bank, forty per cent. A foreign bank with twenty branches or more, the same.
+N013 · Now the large numbers. An Indian commercial bank, forty per cent. A foreign bank with twenty branches or more, the same.
 
 > 1 C: "Domestic COMMERCIAL BANKS, FOREIGN BANKS with 20 or more branches: 40 %"
 
@@ -154,7 +154,7 @@ N034 · You will calculate it in the next class. For today, think of it as the l
 
 > 1 C: "Loans, with some additions and deductions (next class)"
 
-N035 · A bank also has promises like guarantees and letters of credit. These are its off-balance sheet exposures. If their loan-equivalent value, called the credit equivalent, is larger than the A-N-B-C, we take that figure instead.
+N035 · A bank also has promises like guarantees and letters of credit. These are its off-balance sheet exposures. We turn them into the value of a loan, and that is called the credit equivalent, C-E-O-B-S-E in the exam. If it is larger than the A-N-B-C, we take that figure instead.
 
 > 1 C: "or the CREDIT EQUIVALENT of off-balance-sheet exposures (CEOBSE), whichever is HIGHER"
 
@@ -176,7 +176,7 @@ N039 · Four hundred, one hundred and eighty, and seventy-five crore.
 
 ## Balapur Road, Mun Commercial Bank
 
-N040 · Now help somebody who is new to this. Vikas at Mun Commercial Bank on Balapur Road has two bank reports on his desk, because he once said that he likes numbers. He must check the targets.
+N040 · Now help somebody who is new to this. Vikas at Mun Commercial Bank has the figures of two banks on his desk, and he must check their targets.
 
 > 1 C: "Case: Mun Commercial Bank, Balapur Road · Vikas"
 

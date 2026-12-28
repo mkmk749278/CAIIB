@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · There is a jar of mango pickle on the counter of Kadamba Bank, and a bill lies under it. You may smell the jar. The bill smells worse.
+N001 · There is a jar of mango pickle on the counter of Kadamba Bank, and a bill lies under it. The jar has been opened. The bill has not been paid.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
@@ -310,7 +310,7 @@ N071 · Sixty per cent.
 
 > 1 C: "60 %"
 
-N072 · Nagaveni explains it to Lalitamma at the door. If I write nothing, they have fifteen days. If I write something, forty-five, and never more. After that it costs them three times the Bank Rate, and the tax office gives them nothing back. If they fight, there is a council, and it is quick. And the bank should give me money for my drums without asking for my house.
+N072 · Nagaveni explains it to Lalitamma at the door. If nothing is written, they have fifteen days. If a date is written, forty-five at most. After that it costs them three times the Bank Rate, compounded every month, and they cannot deduct it from their tax. If they fight, there is a council, and it must decide in ninety days.
 
 > 1 M: centre "B23b: paid in time, and a loan" · "No written date 15 days · written max 45 days · appointed day = day after 15" · "Late: 3 × Bank Rate, compound, monthly rests, not tax-deductible" · "Council (micro and small suppliers): 90 days · buyer deposits 75 %" · "Bank: all MSME loans priority sector · Rs 20 lakh without collateral · + 20 % a year · 60 % to micro · debtors up to 180 days" · "Revival framework up to 25 crore · SRI Fund 50,000 crore · National Board every 3 months"
 

@@ -336,7 +336,7 @@ N077 · The account number.
 
 > 1 C: "Account number"
 
-N078 · Rasool repeats it at the traffic light, to a passenger who did not ask. One name, all banks. One lakh a day, but for a hospital five. In the evening the banks count it among themselves. And if somebody wants your PIN so that you get money, drive on.
+N078 · Rasool repeats it at the traffic light, to a passenger who did not ask. One U-P-I name for all my banks. One lakh a day, but for a hospital or a school five. In the evening the banks settle it among themselves. And I never need my PIN to receive money. If somebody wants it for that, drive on.
 
 > 1 M: centre "C07b: UPI" · "VPA hides the account · push and pull · PIN only to pay" · "Rs 1 lakh a day · Rs 5 lakh: tax, education, hospital, IPO, Retail Direct" · "Settlement T + 0, 12 cycles · failed T + 1 / T + 5" · "UPI 2.0: overdraft, one-time mandate, invoice in inbox, signed QR" · "LITE: below 1,000, wallet 5,000, no PIN · BHIM 3 factors" · "Bharat QR: P2M · 123Pay and *99# for simple phones"
 

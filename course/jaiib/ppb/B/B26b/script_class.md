@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · This time the tamarind tree has come to us. Thirteen women sit on the floor of Kadamba Bank, because there are not enough chairs, and you are asked to hold a baby.
+N001 · This time the women of the tamarind tree have come to us. Thirteen of them sit on the floor of Kadamba Bank, because there are not enough chairs, and they want more than a small loan.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
@@ -224,7 +224,7 @@ N050 · A joint liability group.
 
 ## Bhiwapur, Nand Commercial Bank
 
-N051 · The baby has fallen asleep on your arm, so we go softly. In Bhiwapur, Prabhakar of Nand Commercial Bank has a file with a turmeric stain.
+N051 · Now you decide. In Bhiwapur, Prabhakar of Nand Commercial Bank has the file of another group before him.
 
 > 1 C: "Case: Nand Commercial Bank, Bhiwapur · Prabhakar"
 
@@ -320,7 +320,7 @@ N073 · A lien on their savings.
 
 > 1 C: "Lien"
 
-N074 · Kariyamma folds the papers. We have a limit for three years, she says, and it opens a little more every year. We need not leave our savings here. If one of us has a lazy husband, that is her trouble, not ours. But if one of us could pay, and does not want to, I will find her before the bank does.
+N074 · Kariyamma folds the papers. Our cash credit limit runs for three years, she says, and we may draw more every year. Up to ten lakh they may not hold our savings back. If one of us has a lazy husband, that is her trouble, not ours. But if one of us could pay, and does not want to, I will find her before the bank does.
 
 > 1 M: centre "B26b: bigger loans of a group" · "Revolving fund 20-30 thousand: internal lending, credit history" · "CCL at least 6 lakh, 3 years · DP year 1: 6 × corpus or 1.5 lakh · year 2: 8 × or 3 lakh · year 3: 6 lakh" · "Doses: 24-36 · 36-48 · 48-60 · 60-84 months" · "No collateral, margin, lien up to 10 lakh · CGFMU 10-20 lakh" · "Family's default no bar · wilful defaulter: no" · "JLG 4-10, individual loans"
 

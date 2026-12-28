@@ -248,7 +248,7 @@ N056 · Yellow, and green.
 
 ## Barwani, Tapti Commercial Bank
 
-N057 · Leave Annappa his tea, and try the rules yourself. In Barwani, not far from the river, Shivani of Tapti Commercial Bank wants a new machine, and everybody advises her.
+N057 · Now try the rules yourself. Shivani of Tapti Commercial Bank wants a new machine, and everybody advises her.
 
 > 1 C: "Case: Tapti Commercial Bank, Barwani · Shivani"
 
@@ -344,7 +344,7 @@ N079 · The N-P-C-I.
 
 > 1 C: "NPCI"
 
-N080 · Annappa sums it up for the next customer, who only wants his money. This one here is brown. The machine belongs to a company, the notes and the name belong to us. Out on the highway there is a white one, no bank at all. And both know your card, because one switch connects them.
+N080 · Annappa sums it up for the next customer, who only wants his money. This one here is a brown label. The machine belongs to a company, the notes and the name belong to us. Out on the highway there is a white label, with no bank's name on it at all. And both know your card, because one switch connects them, the National Financial Switch.
 
 > 1 M: centre "C04: whose machine is it" · "ADC: ATM, mobile, internet, PoS, phone, kiosk, DBU" · "Offline: preset limit · online: live balance · networked: all banks (NFS, NPCI) · micro ATM: correspondent" · "Brown: company's hardware and lease, bank's cash and logo" · "White: non-bank owns and runs, PSS Act, 100 crore, ratio 1:2:3, no deposits, no logo" · "Yellow e-commerce · green farm · orange shares · pink women"
 

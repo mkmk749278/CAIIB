@@ -58,7 +58,7 @@ N011 · The trader. The card is only for those who farm.
 
 ## Now we count
 
-N012 · First we need the price of one acre, the scale of finance. Not Nagappa's price. In every district there is a committee that sets it, for each crop. It is called the District Level Technical Committee.
+N012 · First we need the price of one acre, the scale of finance. Not Nagappa's price. In every district there is a committee that sets it, for each crop. It is called the District Level Technical Committee, D-L-T-C.
 
 > 1 C: "SCALE OF FINANCE: cost per acre or hectare of each crop, fixed by the DISTRICT LEVEL TECHNICAL COMMITTEE (DLTC)"
 
@@ -128,7 +128,7 @@ N028 · Be careful with the number of steps. The first year has no increase. So 
 
 > 1 C: "Year 5 = year 1 × 1.10, FOUR times"
 
-N029 · Now Hanumesh wants a pump for fifty thousand. This term loan is put on top of the fifth year. The sum is the highest that this card can ever carry. It is called the maximum permissible limit.
+N029 · Now Hanumesh wants a pump for fifty thousand. This term loan is put on top of the fifth year. The sum is the highest that this card can ever carry. It is called the maximum permissible limit, M-P-L.
 
 > 1 C: "MAXIMUM PERMISSIBLE LIMIT (MPL) = short-term limit of YEAR 5 + TERM LOAN needs"
 
@@ -280,7 +280,7 @@ N064 · Five years, and six years.
 
 > 1 C: "5 · 6 years from 1 Jan 2027"
 
-N065 · Hanumesh has written it with chalk along the side of the sugarcane. My field, times their price. A tenth for our stomachs, a fifth for the pump. Every year a tenth more. And on top of the last one comes the new pump. That is all that this card can hold.
+N065 · Hanumesh writes the whole sum on the wall of his shed. My acres, times the scale of finance. Plus ten per cent for the house, plus twenty for repairs, plus the insurance. Every year ten per cent more, until the fifth. And on top of the fifth year comes the pump. That is my limit.
 
 > 1 M: centre "B21b: Kisan Credit Card" · "Cash credit + term loan · owners, tenants, oral lessees, sharecroppers, groups" · "Year 1 = area × scale of finance (DLTC) + 10 % + 20 % + insurance" · "+10 % a year, year 5 = 4 steps · MPL = year 5 + term loan" · "5 years, 6 from 1 Jan 2027" · "No collateral 2 lakh, 3 with tie-up · flexi 10,000–50,000"
 

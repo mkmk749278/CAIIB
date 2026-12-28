@@ -236,7 +236,7 @@ N054 · The gateway.
 
 ## Selu, Jamb Commercial Bank
 
-N055 · You could open such a cupboard yourself by now. Do it in Selu, where Komal of Jamb Commercial Bank waits for a technician who does not come.
+N055 · Now you are the technician. Komal of Jamb Commercial Bank has a problem in her branch, and nobody comes to help her.
 
 > 1 C: "Case: Jamb Commercial Bank, Selu · Komal"
 
@@ -332,7 +332,7 @@ N077 · The switch the MAC address, the router the I-P address.
 
 > 1 C: "MAC · IP"
 
-N078 · Thimmaiah, our oldest clerk, explains it to our manager Gowri. Inside the branch everything goes to one box. It knows us by our cards. If something must go out, a second box finds the way. The old one shouted to everybody. A little like me, he says, before I had a telephone.
+N078 · Thimmaiah, our oldest clerk, explains it to our manager Gowri. Inside the branch everything goes to one box, the switch. It knows each computer by its network card. If something must go out, a second box finds the way, the router. And the old one, the hub, shouted to everybody. A little like me, he says, before I had a telephone.
 
 > 1 M: centre "C02: the network of a branch" · "LAN: one building · MAN: city · WAN: branches and data centre" · "NIC with MAC address · Cat 5e, 100 m · Ethernet = technology" · "Hub: layer 1, to all, half-duplex · switch: layer 2, MAC, to one · router: layer 3, IP, between networks" · "Repeater strengthens · bridge joins parts · modem digital ↔ analog · gateway translates · firewall guards" · "HSM is not a network device"
 

@@ -284,11 +284,11 @@ N065 · That the trust stops at ten crore.
 
 ## Five questions, the way they come in the paper
 
-N066 · Cover your notes for these. One. How many kinds of participants are there on TReDS?
+N066 · Cover your notes for these. One. Five kinds of participants may join TReDS. How many of them do the trade?
 
 > 1 C: "1. TReDS: how many participants?" · H: 4 s
 
-N067 · Three.
+N067 · Three. Sellers, buyers and financiers. The insurance companies and the guarantee trust only protect.
 
 > 1 C: "Sellers, buyers, financiers"
 
@@ -342,7 +342,7 @@ N079 · On the amount not paid, the amount in default.
 
 > 1 C: "Amount in default"
 
-N080 · Nagaveni and Sumangala wait for the same bus, and they compare. I sold a bill, says Nagaveni. The hotel said yes, three banks wanted it, and nobody can come back to me. And I got a machine without a house, says Sumangala. A trust stands behind the bank. But not behind me. I must pay.
+N080 · Nagaveni and Sumangala wait for the same bus, and they compare. I sold a bill on TReDS, says Nagaveni. The hotel accepted it, a bank bought it, and nobody can come back to me. And I got a machine without security, says Sumangala. A trust stands behind the bank. But not behind me. I must pay.
 
 > 1 M: centre "B24: a bill sold, a loan guaranteed" · "TReDS: sellers only MSMEs · buyers companies, PSUs, government · financiers" · "Factoring unit by seller (factoring) or buyer (reverse) · without recourse · buyer's acceptance is final" · "RBI, PSS Act 2007, net worth 25 crore" · "CGTMSE: up to 10 crore, collateral-free, for the lender" · "Cover: women, Agniveer 90 · micro up to 5 lakh, SC/ST 85 · NE up to 80 · others 75 %" · "Fee 0.37 % to 1.20 % a year"
 

@@ -194,7 +194,7 @@ N044 · RBI may also tell each of them what they must do.
 
 > 1 C: "RBI may issue DIRECTIONS (s. 18)"
 
-N045 · And if an electronic payment bounces, because there is no money in the account? Then it is like a bounced cheque. It is an offence.
+N045 · And if an electronic payment bounces, because there is no money in the account? Section twenty-five of that Act says, then it is like a bounced cheque. It is an offence.
 
 > 1 C: "Electronic payment dishonoured for lack of funds = OFFENCE (s. 25), like s. 138 for cheques"
 
@@ -254,7 +254,7 @@ N058 · And who settles, when banks buy bonds of the government from each other?
 
 ## Balotra, Luni Commercial Bank
 
-N059 · At another branch. In Balotra, where cloth is printed and hung over the river, Subhadra of Luni Commercial Bank sits below a clock without hands.
+N059 · Now you sit at the counter. In Balotra, Subhadra of Luni Commercial Bank has four people waiting.
 
 > 1 C: "Case: Luni Commercial Bank, Balotra · Subhadra"
 
@@ -350,7 +350,7 @@ N081 · The Reserve Bank.
 
 > 1 C: "RBI"
 
-N082 · Vidya sends a message to her uncle. They have photographed your cheque, and your bank must answer today. The paper stays here for ten years, so your signature is safer with them than with you. And next time please take the bus or the taxi. For my fees the bus is enough.
+N082 · Vidya sends a message to her uncle. They have photographed your cheque, and your bank must answer today. The paper stays here for ten years. Next time please send the money directly. From two lakh there is R-T-G-S, one payment at a time, at once. For my fees N-E-F-T is enough, it goes every half hour.
 
 > 1 M: centre "C06: how money travels" · "MICR 9 digits: city, bank, branch · IFSC 11" · "CTS: image travels, presenting bank keeps paper 10 years, one national grid, continuous clearing" · "NEFT: half-hourly batches, 48, net, no limit" · "RTGS: one by one, gross, from Rs 2 lakh, 24 × 7" · "PSS Act 2007: RBI authorises · s. 25 bounced e-payment" · "CHAPS UK · CHIPS, Fedwire USA · CHATS Hong Kong"
 

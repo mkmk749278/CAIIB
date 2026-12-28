@@ -190,7 +190,7 @@ N043 · And before you decide, one last test. Imagine tomorrow morning. What wou
 
 > 1 C: "Test before deciding?" · H: 5 s
 
-N044 · My own name in the newspaper. The sunlight test.
+N044 · My own name in the newspaper. That is the newspaper test, and some books call it the sunlight test.
 
 > 1 C: "SUNLIGHT TEST"
 

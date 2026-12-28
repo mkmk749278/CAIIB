@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · A man in a very thin suit has come to Kadamba Bank in Hosapete, all the way from Mumbai, and he is looking for farmers. Not to meet them. To buy them. Pull a chair up to his table.
+N001 · A man has come to Kadamba Bank in Hosapete, all the way from Mumbai, and he is looking for farmers. Not to meet them. To buy them, he says. Can one buy a farmer?
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
@@ -48,7 +48,7 @@ N009 · Where is the market? On RBI's electronic platform, called e-Kuber.
 
 > 1 C: "Traded on RBI's e-KUBER"
 
-N010 · And they are like flowers. On the thirty-first of March all of them fade, no matter when they were bought.
+N010 · But a certificate does not live long. On the thirty-first of March all of them expire, no matter when they were bought.
 
 > 1 C: "All expire on 31 MARCH"
 

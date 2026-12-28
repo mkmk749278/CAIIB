@@ -200,15 +200,15 @@ N045 · And a man called Lawrence Kohlberg asked himself, how does it grow? He f
 
 > 1 C: "LAWRENCE KOHLBERG: moral development, 3 LEVELS, 6 STAGES"
 
-N046 · On the lowest level one thinks of punishment and of reward. That is the nephew.
+N046 · On the lowest level one thinks of punishment and of reward. He calls it pre-conventional. That is the nephew.
 
 > 1 C: "1. PRE-CONVENTIONAL: punishment · own advantage"
 
-N047 · On the middle one, of what the others think, and of the law. That is the sister.
+N047 · On the middle one, of what the others think, and of the law. That is the conventional level, and that is the sister.
 
 > 1 C: "2. CONVENTIONAL: approval of others · law and order"
 
-N048 · And on the highest level people follow a principle that they have understood for themselves. That is Halamma.
+N048 · And on the highest level people follow a principle that they have understood for themselves. Post-conventional. That is Halamma.
 
 > 1 C: "3. POST-CONVENTIONAL: social contract · UNIVERSAL PRINCIPLES"
 
@@ -272,7 +272,7 @@ N062 · The first step is always oneself.
 
 ## Pala, Meenachil Commercial Bank
 
-N063 · Now you judge other people. Take a biscuit with you, a paid one. In Pala, among rubber trees, Mercy of Meenachil Commercial Bank has a new team, and each one of them is different.
+N063 · Now you judge other people. Mercy of Meenachil Commercial Bank has a new team, and each one of them is different.
 
 > 1 C: "Case: Meenachil Commercial Bank, Pala · Mercy"
 

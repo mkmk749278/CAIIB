@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · The moustache on the wall has not made him laugh. Mister Inamdar from Head Office stands in the lunch room of Kadamba Bank in Hosapete, his umbrella in one hand and a sponge in the other. Pass him the chalk, please, he wants to draw it properly.
+N001 · Mister Inamdar from Head Office has come to the lunch room of Kadamba Bank in Hosapete, and he wipes Gowri's circle from the wall. It was a good picture, he says. But it was a circle of what, exactly? Now he draws it properly.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
@@ -52,7 +52,7 @@ N010 · And three things go out. First, loans funded through long-term bonds for
 
 > 1 C: "− loans financed by eligible long-term bonds for INFRASTRUCTURE and AFFORDABLE HOUSING"
 
-N011 · Second, loans that came from certain deposits of Indians abroad, for which we need no C-R-R and no S-L-R.
+N011 · Second, loans that came from certain deposits of Indians abroad, F-C-N-R-B and N-R-E deposits, on which we need to keep no C-R-R and no S-L-R.
 
 > 1 C: "− advances against FCNR(B) / NRE deposits EXEMPT from CRR and SLR"
 
@@ -266,7 +266,7 @@ N061 · Two, three and four per cent.
 
 > 1 C: "− 2 · − 3 · − 4 %"
 
-N062 · Our clerk Thimmaiah translates it for himself while he washes his lunch box. First I count what I lent, without what I gave away. Then I add the bonds, and take off what the Government lets me leave out. Forty per cent of that is my target. If I am lazy, my money builds a bridge for NABARD, and I get pocket money for it.
+N062 · Our clerk Thimmaiah puts it in his own words. First I take my net bank credit. I add certain bonds, and I take off what RBI lets me leave out. Forty per cent of that is my target. If I miss it, the missing money goes to NABARD, into the R-I-D-F, and I get very little interest for it.
 
 > 1 M: centre "B19b: ANBC and shortfall" · "Bank credit − bills rediscounted = NBC" · "+ HTM non-SLR bonds, shortfall deposits, PSLCs" · "− infrastructure / housing bonds, exempt FCNR(B) / NRE, recapitalisation bonds" · "Average of 4 quarters" · "Shortfall → RIDF (NABARD), NHB, SIDBI, MUDRA" · "Bank Rate − 2 (under 5 points, or sub-target) · − 3 (5–10) · − 4 (10+)"
 

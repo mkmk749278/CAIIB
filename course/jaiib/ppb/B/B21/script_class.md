@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Take off your shoes, we are going into the field. Nagappa walks in front, then our manager Gowri, then Keerthana from Kadamba Bank with a notebook, and the mud of Hosapete is warm.
+N001 · Take off your shoes, we are going into Nagappa's field. Our manager Gowri comes too, and Keerthana from Kadamba Bank in Hosapete, with a notebook. Before we lend to a farmer, we must see when his money goes and when it comes.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
@@ -168,11 +168,11 @@ N037 · The Budget has spoken of five lakh instead of three. As long as RBI's ow
 
 ## When it does not rain
 
-N038 · And if nothing grows? You know from the class with the red circle that we do not count ninety days for him. Short crops have two seasons, long crops one.
+N038 · And if nothing grows? You remember it from our N-P-A class: for a farm loan we do not count ninety days. We count harvests. Short crops have two seasons, long crops one.
 
 > 1 C: "NPA: short-duration crop 2 crop seasons · long-duration crop 1 season"
 
-N039 · So this kind of money follows the rain, and not the calendar.
+N039 · So this kind of money follows the harvest, and not the calendar.
 
 > 1 C: "Credit follows the crop"
 
@@ -274,7 +274,7 @@ N062 · A term loan.
 
 > 1 C: "Term loan"
 
-N063 · Huligemma has listened to all this, and now she says it to her sister. I have no land, and still I can go there. For seed it is one year. For a pump it is many years. Up to two lakh they want no bullock. And if I bring it back on the day, they take only four.
+N063 · Huligemma has listened to all this, and now she tells her sister. We have no land, and still the bank must hear us. For seed the loan runs up to twelve months, for a pump it runs for years. Up to two lakh they ask for no security. And if I pay on the day, it costs me four per cent.
 
 > 1 M: centre "B21: farm loans" · "Crop loan: sowing to marketing, 12 months · term loan: 15 months–5 years, over 5 years" · "Who: owner, tenant, oral lessee, sharecropper, farm worker, groups · not a trader" · "No collateral up to Rs 2 lakh" · "7 % up to Rs 3 lakh, bank gets 1.5 %, in time −3 % = 4 % · allied only: Rs 2 lakh" · "Aadhaar, through KCC" · "NPA by crop seasons"
 

@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · She does not say good morning, she says, please touch nothing. Then the lady lights her torch, looks under the desk at our cables, and writes something down. Better lift your feet.
+N001 · She does not say good morning, she says, please touch nothing. Then the lady lights her torch, looks under the desk at our cables, and writes something down.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module C · May / June 2027"
 
@@ -262,7 +262,7 @@ N059 · Non-repudiation.
 
 ## Digboi, Dihing Commercial Bank
 
-N060 · Now some practice. Turn off the torch, and come to Digboi, where they have pumped oil for more than a hundred years. Moushumi audits Dihing Commercial Bank today, and nobody offers her tea.
+N060 · Now you are the auditor. Moushumi audits Dihing Commercial Bank today, and nobody there is happy to see her.
 
 > 1 C: "Case: Dihing Commercial Bank, Digboi · Moushumi"
 
@@ -358,7 +358,7 @@ N082 · That the sender cannot deny it afterwards.
 
 > 1 C: "Cannot deny"
 
-N083 · Bhargavi drinks her tea in the end, and says to Keerthana, you did well. I follow footprints. I report to the Board and to nobody in between. My honey pot is empty, and still it catches flies. And you do not write your password under the keyboard, my dear.
+N083 · Bhargavi drinks her tea in the end, and says to Keerthana, you did well. I follow the footprints, the audit trail. I report to the Board and to nobody in between. My honey pot is empty, and still it catches thieves. And you do not write your password under the keyboard, my dear.
 
 > 1 M: centre "C11: who watches the machines" · "IS audit: evidence, safe + efficient, not designing · letter of audit first · around, through, with" · "Audit trail: user, terminal, time, action · not CPU" · "ACB · IT Strategy Committee · Information Security Committee · CISO" · "Gopalakrishna 2010 · honeypot · SIEM" · "Biometric: something you are" · "Private key signs, public key checks · non-repudiation"
 

@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · It smells of mustard oil and green mangoes here, and you should not lean on the wall. We are in Nagaveni's shed, behind her house, between eleven blue drums.
+N001 · It smells of mustard oil and green mangoes here. We are in Nagaveni's shed, behind her house, between eleven blue drums, and we have come to find out what the law calls this place.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
@@ -140,11 +140,11 @@ N030 · And what he spends on pollution-control equipment or worker safety is le
 
 > 1 C: "NOT counted: pollution control, research, industrial safety devices"
 
-N031 · But his press is eight years old, says Keerthana. Do we take the price of that time? No. We take what it is worth in the books today, after depreciation. That is the written down value.
+N031 · But his press is eight years old, says Keerthana. Do we take the price of that time? No. We take what it is worth in the books today, after depreciation. That is the written down value, W-D-V.
 
 > 1 C: "WRITTEN DOWN VALUE (WDV) = cost − depreciation"
 
-N032 · And where do we find it? In his income tax return, as on the thirty-first of March.
+N032 · And where do we find it? In his income tax return, the I-T-R, as on the thirty-first of March.
 
 > 1 C: "Source: INCOME TAX RETURN (ITR), as on 31 MARCH"
 
@@ -330,7 +330,7 @@ N075 · The exports.
 
 > 1 C: "Exports"
 
-N076 · Nagaveni writes it on the wall with chalk, above the drums. My machine and my sales, both are looked at. If one of them grows over the line, I move up. My land does not count, and what I send abroad does not count. My second shop does. And the paper from the website is free.
+N076 · Nagaveni writes it on the wall with chalk, above the drums. My machines and my sales, both are looked at. If one of them goes over the line, I move up. My land does not count, and what I export does not count. My second shop does count, because it has the same PAN. And Udyam registration is free.
 
 > 1 M: centre "B23: who is micro, small, medium" · "MSMED Act 2006" · "Since 1 April 2025: micro 2.5 / 10 · small 25 / 100 · medium 125 / 500 crore (turnover = 4 × investment)" · "Old 2020: 1 / 5 · 10 / 50 · 50 / 250" · "Higher category wins · same PAN clubbed" · "Investment: WDV from ITR, no land, building, furniture · exports out of turnover" · "Udyam certificate (free) · Udyam Assist for informal · traders only for PSL · 3 years benefits after moving up"
 

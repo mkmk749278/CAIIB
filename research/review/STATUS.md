@@ -3,7 +3,8 @@
 | Subject | Student (words of all classes in order) | Repeated lines mended | Exam from the classes only | Changed classes heard again |
 |---|---|---|---|---|
 | BFM | all four modules answered (`research/review/bfm/`) | A faults only; B, C, D mended twice, 28 Dec 2026 | 2,379 questions, nearly all answered 28 Dec: about 1,970 sure; the open ones looked up across the whole course: one gap (TCS history, A16 N053, filled) | B 8.0–9.0, C 7.0–8.0, D 8.0–9.0: all points mended 28 Dec |
-| RBWM, PPB, AFM | RBWM and PPB jobs written, AFM waits | openers varied 28 Dec 2026 (see below) | | |
+| PPB | 27 of 27 answers read | all four modules mended 28 Dec 2026: ready to record | | |
+| RBWM, AFM | RBWM A and B_1 to B_7 read, the rest waits | openers varied 28 Dec 2026 (see below) | | |
 | IE & IFS, ABM, ABFM, BRBL | waits | | | |
 
 Module A videos are public: a changed class A goes into the app, and to YouTube later (owner, 28 Dec).
@@ -34,3 +35,4 @@ All varied (`research/review/vary.py`, 535 lines, only the opening words; no que
 
 - **PPB A, PPB B01 to B09c, RBWM A and B mended (28 Dec 2026, afternoon).** Student scores 7 to 9, no sum wrong. PPB A 211 lines, PPB B 23, RBWM A 42, RBWM B 57; "Now some practice" taken out of 135 classes; "has come up again and again in past exams" cut to a few places. The review's own rewrites were mostly flat summaries: Claude wrote the lines, keeping every figure.
   Facts put right: PPB A03b N032 the Forged Notes Vigilance Cell is ours, not RBI's; A13b N024a personal gift from abroad up to Rs 1 lakh (FCR Rules, rule 6A as amended 2019); A18 N013 a late NEFT credit also earns repo + 2 %; A12b N034 10 % / 24 % is right (Schedule III, 12 June 2026; the reviewer remembered 5 % / 10 %); RBWM B08b N046 Rs 5,000 a day for late papers; B06b Venkatesh is no longer refused twice; the homework of B05c, B06 and B06b now fits the next class.
+- **PPB B10 to BR, C and D mended (28 Dec 2026, evening): PPB is finished.** 34 lines in B10 to B17b, 64 in B18 to BR, 42 in C, 17 in D. The closing summary of a class now names the terms the exam uses (switch, router, recycler, C-A-C-P, D-L-T-C), which before stood only on the card. Practice parts no longer travel to a new town in every class. B24 N066 asked for "how many participants" (five may join, three trade): question and answer now say which.

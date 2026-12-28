@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · He plays two notes before he sits down, to hear how large the room is. Then Nanjundappa puts his harmonium on your knees, because he needs both hands for his phone.
+N001 · Nanjundappa plays the harmonium at weddings. Today he has put it down on our counter, because he needs both hands for his phone.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module C · May / June 2027"
 
@@ -312,7 +312,7 @@ N072 · The E-C-S.
 
 > 1 C: "ECS"
 
-N073 · Nanjundappa makes a verse out of it, and he sings it at the door. One file pays eleven thousand on the first of the month. Four keys, and my old phone tells me what I have. A voice reads me my notes. And a row of letters pays for my ears, but not for my songs.
+N073 · Nanjundappa makes a verse out of it, and he sings it at the door. One NACH file pays eleven thousand on the first of the month. Star, nine nine, hash, and my old phone tells me what I have. MANI reads me my notes aloud. And one e-RUPI voucher pays for my ears, but not for my songs.
 
 > 1 M: centre "C06b: payments for everybody" · "NACH (NPCI): credit = one to many · debit = many to one · replaced ECS" · "EDI: computer to computer documents" · "*99#: simple phones, Rs 5,000" · "MANI (RBI): says the denomination, not genuineness" · "e-RUPI (NPCI, Aug 2021): person + purpose, SMS / QR, no account, 10,000 · government 1 lakh, 1 year, banks issue" · "DigiLocker: resident, issuer, requestor · e-Sign"
 

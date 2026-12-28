@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · At six in the evening the best table in Hosapete has no chairs. Come and stand with us at Kotresh's cart, near the bus station, and hold out your leaf plate.
+N001 · At six in the evening we stand at Kotresh's cart, near the bus station of Hosapete. People wait in two rows for his pani puri. He could sell twice as much, if he had a second cart.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
@@ -24,7 +24,7 @@ N003 · He can go to every bank, to ours too. The scheme for him is more than te
 
 ## Four sizes of one loan
 
-N004 · Its full name is Pradhan Mantri Mudra Yojana. It started on the eighth of April twenty fifteen.
+N004 · Its full name is Pradhan Mantri Mudra Yojana, P-M-M-Y. It started on the eighth of April twenty fifteen.
 
 > 1 C: "PRADHAN MANTRI MUDRA YOJANA (PMMY): 8 APRIL 2015"
 
@@ -82,7 +82,7 @@ N017 · But things close to the farm are allowed. Hens, milk cows, bees.
 
 > 1 C: "YES: non-farm work + allied activities: poultry, dairy, beekeeping"
 
-N018 · And who helps the bank, if the cart is stolen and he cannot pay? You know the credit-guarantee idea from Sumangala. Here it is a separate fund, the Credit Guarantee Fund for Micro Units.
+N018 · And who helps the bank, if the cart is stolen and he cannot pay? You know the idea from Sumangala, there it was a trust. Here it is a separate fund, the Credit Guarantee Fund for Micro Units, C-G-F-M-U.
 
 > 1 C: "CREDIT GUARANTEE FUND FOR MICRO UNITS (CGFMU): covers PMMY loans up to Rs 20 lakh"
 
@@ -344,7 +344,7 @@ N079 · Three years.
 
 > 1 C: "3 years"
 
-N080 · Kotresh and Devamma share the last plate. I take a baby loan without security, he says. I pay it back myself. I get a gift, says she. But it is locked away for three years. And first I sit in a class for two weeks. So we both have a loan, but only one of us has a present.
+N080 · Kotresh and Devamma share the last plate. Mine is a MUDRA loan, he says. No security, and no present either. I pay all of it back. Mine is P-M-E-G-P, says she. I get a subsidy, but it is locked away for three years, and first I must sit in a class for two weeks.
 
 > 1 M: centre "B24b: MUDRA and PMEGP" · "PMMY, 8 April 2015, no collateral: Shishu 50,000 · Kishore 5 lakh · Tarun 10 lakh · Tarun Plus 20 lakh (after a repaid Tarun)" · "Not for crops · allied yes · CGFMU cover" · "KVIC: statutory, Act of 1956 · khadi 4 %" · "PMEGP: PMRY + REGP, 2008-09 · KVIC nodal · 50 / 20 lakh" · "Margin money: general 15 / 25, own 10 · special 25 / 35, own 5 % · 3-year lock-in" · "Class VIII above 10 / 5 lakh · two weeks of training · second loan 1 crore / 25 lakh"
 
