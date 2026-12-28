@@ -318,7 +318,7 @@ N073 · On one lakh. So the tax is twelve thousand five hundred.
 
 ## Five questions, the way the paper asks them
 
-N074 · Another bus at the gate, and I must shout. First. What is the key difference between a REIT and an InvIT?
+N074 · Now five. First. What is the key difference between a REIT and an InvIT?
 
 > 1 C: "1. REIT ↔ InvIT: key difference?" · H: 9 s
 

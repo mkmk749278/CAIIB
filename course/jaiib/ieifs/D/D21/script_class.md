@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Red, yellow, green. Ms Shrivas switches the lamp through all three, and Deshraj claps like a child.
+N001 · Red, yellow, green. We are in a workshop for railway signals, and it belongs to Ms Shrivas.
 
 > 1 C: "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026"
 

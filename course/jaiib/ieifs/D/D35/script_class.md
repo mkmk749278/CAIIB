@@ -384,6 +384,6 @@ N090 · Now Lakhan's mother sells tea at the gate of the dam. She is thirty-eigh
 
 > 1 C: "Lakhan's mother: 38, tea seller, no employer"
 
-N091 · Is there a pension that the government itself guarantees for her? And up to which age may one begin? Let us hurry, she closes at six.
+N091 · Is there a pension that the government itself guarantees for her? And up to which age may one begin?
 
 > 1 C: "A guaranteed pension for her? Up to which age?"

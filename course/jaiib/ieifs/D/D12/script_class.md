@@ -28,7 +28,7 @@ N004 · Today we cover the law behind it, the yearly limit for each person, what
 
 ## From FERA to FEMA
 
-N005 · When India became independent, dollars were so scarce that every single one was counted. In nineteen forty-seven came a law to guard them, the Foreign Exchange Regulation Act, or FERA.
+N005 · You met this law in the last classes, now we open it. When India became independent, dollars were so scarce that every single one was counted. In nineteen forty-seven came a law to guard them, the Foreign Exchange Regulation Act, or FERA.
 
 > 1 C: "FERA, 1947: to CONSERVE scarce foreign exchange"
 
@@ -360,7 +360,7 @@ N084 · No. The scheme is only for individuals.
 
 ## Five questions, the way the paper asks them
 
-N085 · Dr Bhavna has ten minutes left, and so do we. First. What does the letter M in FEMA mean?
+N085 · Five short questions on this law. First. What does the letter M in FEMA mean?
 
 > 1 C: "1. FEMA: the M?" · H: 6 s
 
@@ -422,6 +422,6 @@ N099 · Doctor, your patients are waiting, and so is Halke. He gets his dollars 
 
 > 1 C: "Dollars in 3 months"
 
-N100 · If the dollar falls until then, he gets fewer rupees. Can he fix the price today? And what does it cost him? Hold the door for the doctor.
+N100 · If the dollar falls until then, he gets fewer rupees. Can he fix the price today? And what does it cost him?
 
 > 1 C: "Can Halke fix the price today?"

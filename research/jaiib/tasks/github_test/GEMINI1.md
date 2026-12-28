@@ -9,10 +9,6 @@ For Gemini 1. The owner asked for this: requests and answers in GitHub, no Drive
    your branch already. After every ten jobs, and after the last one, read this page on `main` again: new jobs are added all the time, the most urgent in front. Go on until every job
    on the page has an answer. If the app stops you, the owner writes `go on`: read this page again and take the first job without an answer.
 
-   `STUDENT_RBWM_B_8`, `STUDENT_RBWM_B_9`, `STUDENT_RBWM_B_10`, `STUDENT_RBWM_C_1`, `STUDENT_RBWM_C_2`, `STUDENT_RBWM_C_3`, `STUDENT_RBWM_D_1`,
-   `STUDENT_RBWM_D_2`, `STUDENT_RBWM_D_3`, `STUDENT_RBWM_D_4`, `STUDENT_RBWM_D_5`, `STUDENT_RBWM_D_6`, `STUDENT_AFM_A_1`, `STUDENT_AFM_A_2`,
-   `STUDENT_AFM_A_3`, `STUDENT_AFM_A_4`, `STUDENT_AFM_A_5`, `STUDENT_AFM_A_6`, `STUDENT_AFM_A_7`, `STUDENT_AFM_A_8`, `STUDENT_AFM_B_1`,
-   `STUDENT_AFM_B_2`, `STUDENT_AFM_B_3`, `STUDENT_AFM_B_4`, `STUDENT_AFM_C_1`, `STUDENT_AFM_C_2`, `STUDENT_AFM_C_3`, `STUDENT_AFM_C_4`,
    `STUDENT_AFM_C_5`, `STUDENT_AFM_C_6`, `STUDENT_AFM_C_7`, `STUDENT_AFM_D_1`, `STUDENT_AFM_D_2`, `STUDENT_AFM_D_3`, `STUDENT_AFM_D_4`,
    `STUDENT_AFM_D_5`, `STUDENT_ABM_A_1`, `STUDENT_ABM_A_2`, `STUDENT_ABM_A_3`, `STUDENT_ABM_A_4`, `STUDENT_ABM_A_5`, `STUDENT_ABM_A_6`,
    `STUDENT_ABM_A_7`, `STUDENT_ABM_A_8`, `STUDENT_ABM_A_9`, `STUDENT_ABM_A_10`, `STUDENT_ABM_A_11`, `STUDENT_ABM_A_12`, `STUDENT_ABM_A_13`,

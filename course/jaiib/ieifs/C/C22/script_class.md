@@ -284,7 +284,7 @@ N066 · The Ministry of Finance.
 
 ## Nellore, Pennar Commercial Bank
 
-N067 · Lavanya is at the counter of Pennar Commercial Bank in Nellore, with Srinivas listening from the back, when a young engineer comes in with a list.
+N067 · Now the counter of Pennar Commercial Bank in Nellore. A young engineer comes in with a list of questions, and Lavanya must answer them.
 
 > 1 C: "Pennar Commercial Bank, Nellore"
 

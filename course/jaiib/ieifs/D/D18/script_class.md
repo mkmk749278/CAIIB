@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Take a chalk, Mythili, and draw a long line on the floor. Yes, on the floor. At one end write today, at the other end twelve months.
+N001 · Mythili draws a long line on the floor with chalk. At one end she writes today, at the other end twelve months.
 
 > 1 C: "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026"
 

@@ -132,7 +132,7 @@ N029 · That settles what a bank may trade and hold; now let us look at who runs
 
 > 1 C: "SECTION 10: NO MANAGING AGENT"
 
-N030 · You already heard the next rule in our last class. At least fifty-one per cent of the board must have special knowledge in fields useful to a bank.
+N030 · Now the people on it. At least fifty-one per cent of the board must have special knowledge in fields useful to a bank.
 
 > 1 C: "SECTION 10A: at least 51% with special knowledge or experience"
 

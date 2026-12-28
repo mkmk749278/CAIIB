@@ -364,7 +364,7 @@ N084 · Since April twenty twenty-six.
 
 N085 · The lid goes on, and nobody lifts it. Who are the three in the kitchen?
 
-> 1 M: MUTUAL FUND = a trust, units, no guarantee → SPONSOR → TRUSTEES (hold, appoint, watch) → AMC (invests, daily value) → CUSTODIAN, REGISTRAR → 1964 UTI · 1987 SBI · 1993 KOTHARI PIONEER · 2026 new rules → SEBI regulates, AMFI develops · H: 13 s
+> 1 M: MUTUAL FUND = a trust, units, no guarantee → SPONSOR → TRUSTEES (hold, appoint, watch) → AMC (invests, daily value) → CUSTODIAN, REGISTRAR → 1963 UTI, 1964 first scheme US-64 · 1987 SBI · 1993 KOTHARI PIONEER · 2026 new rules → SEBI regulates, AMFI develops · H: 13 s
 
 N086 · The sponsor, the trustees, and the asset management company.
 
@@ -382,6 +382,6 @@ N089 · Now Asif has opened a list on his phone, and he is frightened. Large cap
 
 > 1 C: "Large cap · flexi cap · liquid · gilt · index"
 
-N090 · Which one is for whom? And there is one that says, new, only ten rupees a unit. Is that cheap? Taste the rice first, Asif.
+N090 · Which one is for whom? And there is one that says, new, only ten rupees a unit. Is that cheap?
 
 > 1 C: "Which kind for whom? Is Rs 10 a unit cheap?"

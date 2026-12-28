@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Five teas, please, and one without sugar. We are just in time, Savitri Bai was already folding the cloth.
+N001 · Savitri Bai sells tea near our bank, and she has done it for many years. No company will ever pay her a pension. Today she asks us about that.
 
 > 1 C: "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026"
 

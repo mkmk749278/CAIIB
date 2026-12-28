@@ -446,6 +446,6 @@ N105 · A letter has come from Pune. The fund likes the dryer. But Farhan's uncl
 
 > 1 C: "Uncle: Rs 25 lakh into the fund"
 
-N106 · Is that enough to get in? How large must such a fund be? And how does it leave the company again? Close the lid, Farhan, the wheat is done.
+N106 · You know already if that is enough to get in. But there is a harder question. How does such a fund leave the company again?
 
 > 1 C: "Is 25 lakh enough? How large is a fund? How does it leave?"

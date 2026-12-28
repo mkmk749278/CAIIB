@@ -10,11 +10,11 @@
 
 ## Opening
 
-N001 · Deshraj, please give everybody one grain of rice from your tiffin. Only one, and do not eat it.
+N001 · Deshraj has rice in his tiffin today. Take one grain of it, only one, and look at it. With this began the market that we learn today.
 
 > 1 C: "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026"
 
-N002 · Three hundred years ago in Osaka, people in Japan sold rice that nobody had harvested yet. They agreed on the price today, and the rice came months later.
+N002 · In seventeen thirty, in Osaka, people in Japan sold rice that nobody had harvested yet. They agreed on the price today, and the rice came months later.
 
 > 1 C: "OSAKA, Japan, 1730: rice sold BEFORE the harvest"
 
@@ -440,6 +440,6 @@ N103 · Mr Bakshi was here this morning. In three months he will need a loan, fo
 
 > 1 C: "Loan in 3 months, for 6 months"
 
-N104 · There is a small contract for exactly this, with two numbers in its name. Which two numbers would you write, three and six, or three and nine? Deshraj, collect the rice, please.
+N104 · There is a small contract for exactly this, with two numbers in its name. Which two numbers would you write, three and six, or three and nine?
 
 > 1 C: "3 and 6, or 3 and 9?"

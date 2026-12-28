@@ -356,7 +356,7 @@ N083 · Ten thousand rupees.
 
 ## Five questions, the way the paper asks them
 
-N084 · The queue is short now, so five quick ones. First. Under the accident scheme, a partial disability brings one and a half lakh. True?
+N084 · Five quick ones on both schemes. First. Under the accident scheme, a partial disability brings one and a half lakh. True?
 
 > 1 C: "1. PMSBY partial disability: Rs 1.5 lakh? True?" · H: 7 s
 
@@ -418,6 +418,6 @@ N098 · Nagma signs, and she smiles for the first time today. And then Asif says
 
 > 1 C: "And if he grows old?"
 
-N099 · That is a good trouble to have, but it costs money every month. His helper in the workshop asks the same, and he has a paper with twelve digits on it. Mind the loose branch when you go.
+N099 · That is a good trouble to have, but it costs money every month. His helper in the workshop asks the same, and he has a paper with twelve digits on it.
 
 > 1 C: "Living long costs money · a number with 12 digits"

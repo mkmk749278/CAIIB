@@ -52,7 +52,7 @@ N010 · You cannot buy one currency alone. You always give another one for it. S
 
 > 1 C: "Always in PAIRS"
 
-N011 · In nearly nine of ten deals the dollar is on one side.
+N011 · In nearly nine of ten deals the dollar is on one side, eighty-nine per cent.
 
 > 1 C: "DOLLAR on one side: about 89%"
 
@@ -454,6 +454,6 @@ N107 · There, London calls. A bank wants to lend dollars for three months, and 
 
 > 1 C: "3 months, dollars: SOFR + ..."
 
-N108 · Ten years ago she would have written LIBOR. It is gone. Why does a number die that the whole world used? Bring your own cup next time.
+N108 · Ten years ago she would have written LIBOR. It is gone. Why does a number die that the whole world used?
 
 > 1 C: "LIBOR is gone. Why?"

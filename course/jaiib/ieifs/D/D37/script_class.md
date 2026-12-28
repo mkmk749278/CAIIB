@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Torch to the ground, Deshraj, not into my face. We have a long road and one short question.
+N001 · It is late, and we walk home along the road, Deshraj in front with the torch. We have a long way and one short question.
 
 > 1 C: "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026"
 
@@ -282,7 +282,7 @@ N065 · Yes.
 
 ## Five questions, the way the paper asks them
 
-N066 · I can see our lights already, so five quick questions before we reach the gate. First. Which services are called para-banking, those in the core or those beside it?
+N066 · I can see our lights already. Five questions before we reach the gate. First. Which services are called para-banking, those in the core or those beside it?
 
 > 1 C: "1. Para-banking: core or beside it?" · H: 7 s
 

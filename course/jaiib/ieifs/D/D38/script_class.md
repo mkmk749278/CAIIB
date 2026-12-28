@@ -348,7 +348,7 @@ N081 · Ten thousand rupees.
 
 ## Five questions, the way the paper asks them
 
-N082 · Nobody touches the glass, it is newly cleaned. First. What is the minimum number of investors a REIT must collect money from?
+N082 · Five questions about REITs. First. What is the minimum number of investors a REIT must collect money from?
 
 > 1 C: "1. REIT: at least how many investors?" · H: 7 s
 

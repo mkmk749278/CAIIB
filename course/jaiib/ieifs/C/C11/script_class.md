@@ -82,11 +82,11 @@ N017 · After ten years an account counts as unclaimed. Each year, within thirty
 
 > 1 C: "SECTION 26: UNCLAIMED after 10 YEARS · RETURN within 30 DAYS after the year ends"
 
-N018 · And the money goes into a fund of the Reserve Bank for the education of depositors.
+N018 · Then the money must follow the list.
 
 > 1 C: "SECTION 26A: DEAF, Depositor Education and Awareness Fund"
 
-N019 · And the money itself does not stay with us. It goes into a fund at the Reserve Bank, the Depositor Education and Awareness Fund.
+N019 · It does not stay with us. It goes into a fund at the Reserve Bank, the Depositor Education and Awareness Fund.
 
 > 1 C: "SECTION 26A: money goes to the DEPOSITOR EDUCATION AND AWARENESS FUND (DEA Fund)"
 

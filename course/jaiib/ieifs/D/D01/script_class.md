@@ -390,7 +390,7 @@ N091 · No, it must be reported and it is regulated.
 
 ## Five questions, the way the paper asks them
 
-N092 · Buy yourself some guavas, and answer with your mouth full. First. By what time do we divide money market and capital market?
+N092 · Before we leave the market, five from the paper. First. By what time do we divide money market and capital market?
 
 > 1 C: "1. Dividing line: money and capital market?" · H: 6 s
 
@@ -452,6 +452,6 @@ N106 · My phone rings, it is our head office. Tonight we are fifty crore short,
 
 > 1 C: "Tonight: 50 crore short, one night"
 
-N107 · For how many nights, and do you give me something in the hand for it? What would you answer? Take a guava with you.
+N107 · For how many nights, and do you give me something in the hand for it? What would you answer?
 
 > 1 C: "How many nights? With security or without?"

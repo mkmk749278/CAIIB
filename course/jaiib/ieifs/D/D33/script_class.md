@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Asif, hold the bandage tight, and the rest of you please stand in the shade. Nagma has a question, and it is a serious one.
+N001 · Asif has hurt his hand in the workshop. It is not bad. But Nagma has seen the blood, and she has a question, and it is a serious one.
 
 > 1 C: "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026"
 
@@ -410,6 +410,6 @@ N096 · Nagma counts the notes in her purse. Four hundred and sixty. Is there so
 
 > 1 C: "Rs 460 for a year of cover?"
 
-N097 · There is, and you will still have four rupees over. Who gives it, and where does she go if the company does not pay? Asif, keep that hand up.
+N097 · There is, and you will still have four rupees over. Who gives it, and where does she go if the company does not pay?
 
 > 1 C: "Which two schemes cost Rs 456 together? Whom to complain to?"

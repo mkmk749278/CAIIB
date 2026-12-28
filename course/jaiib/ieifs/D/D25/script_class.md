@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Please leave your keys and coins in the bowl, for we are going in to a scanner. Dr Shabnam has hired it for a week, to try it.
+N001 · Dr Shabnam has a scanner in her clinic. She has not bought it. She has hired it for a week, to try it.
 
 > 1 C: "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026"
 

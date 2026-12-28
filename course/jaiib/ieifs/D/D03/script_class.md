@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Who has moved my four papers? They were in a row, and now the tyre factory lies on top of the government.
+N001 · Four papers lie on Tarini's desk, in a row. The government, a bank, a tyre factory, and a small trader. All four want to borrow, and only for a short time.
 
 > 1 C: "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026"
 

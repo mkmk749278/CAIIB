@@ -160,7 +160,7 @@ N036 · And who publishes these numbers? Financial Benchmarks India, FBIL. You m
 
 > 1 C: "FBIL = FINANCIAL BENCHMARKS INDIA PRIVATE LIMITED"
 
-N037 · It also publishes MIBOR, the Mumbai Interbank Outright Rate for our overnight money market, along with the yields of government bonds and treasury bills.
+N037 · It also publishes MIBOR for our overnight money market, along with the yields of government bonds and treasury bills. Today it stands for Mumbai Interbank Outright Rate. Older books, and older questions, say Offered Rate.
 
 > 1 C: "FBIL also: MIBOR, G-Sec yields, T-bill yields"
 
@@ -344,7 +344,7 @@ N080 · No, the yuan is not in the basket.
 
 ## Five questions, the way the paper asks them
 
-N081 · Drink up, the tea is getting cold. First. What does the letter S in SOFR mean, sterling or secured?
+N081 · Now you. First. What does the letter S in SOFR mean, sterling or secured?
 
 > 1 C: "1. SOFR: the S?" · H: 6 s
 
@@ -406,6 +406,6 @@ N095 · Tomorrow we are back in Itarsi. Dr Bhavna has a letter from a university
 
 > 1 C: "40,000 dollars to Leeds"
 
-N096 · May she simply do that? Does she have to ask anybody? And where does she get the best price for her dollars? Wash your cups, please, the sink is on the left.
+N096 · May she simply do that? Does she have to ask anybody? And where does she get the best price for her dollars?
 
 > 1 C: "Allowed? Whom to ask? Best price?"
