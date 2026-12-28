@@ -60,3 +60,12 @@ svg{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-lin
 #toast button{font-weight:700;text-decoration:underline;text-underline-offset:3px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 ::view-transition-old(root),::view-transition-new(root){animation-duration:.16s}
+#me{flex:none;min-height:40px;padding:0 16px;border-radius:20px;background:var(--lift);font-weight:600;font-size:15px}
+.who{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.who a{background:var(--slate);border-radius:22px;padding:18px;display:flex;flex-direction:column;gap:6px}
+.who b{font-size:19px}.who strong{font-size:30px;line-height:1.1;margin-top:auto}.who small{font-size:15px;font-weight:500;color:var(--soft)}
+.live{color:var(--amber);font-weight:600;font-size:15px}
+.fig{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:18px}.fig strong{display:block;font-size:40px;line-height:1.1}
+.own{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:16px}.own span{margin-right:4px}
+.own button{min-height:44px;padding:0 18px;border-radius:22px;border:1px solid var(--line);color:var(--soft);font-weight:600}
+.own [aria-pressed=true]{background:var(--amber);border-color:var(--amber);color:#1c1509}
