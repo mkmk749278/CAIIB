@@ -1,6 +1,6 @@
 # A25b · "Seven months without an answer" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 8 of 8 past questions · last two fresh listeners 9 / 8 / 9 / 9 and 8.5 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A10.1 to A10.3 (back office, reconciliation, Nostro, inter-branch accounts, blocked account, provision).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · rules as on 31 December 2026". RBI (Commercial Banks) Financial Statements: Presentation and Disclosures Directions, 2025, para 19. Calculator: basic, 12 digits.
 - Story: Back room of Porunai Bank, Tenkasi: Thenmozhi, Ponnusamy, Zakira on the phone. Case: Meenmutty Commercial Bank, Meppadi: Philomina, Shihab.
@@ -24,7 +24,7 @@ N003 · You learn who does this work, how you compare two books, and which limit
 
 ## In front and behind
 
-N004 · Out there at the counter sits the front office. It meets the customers, takes deposits, gives loans. In the treasury, it makes the deals.
+N004 · Out there at the counter sits the front office. It meets customers, takes deposits, and gives loans, and in the treasury, which is the bank's money and currency trading desk, it makes the deals.
 
 > 1 C: "FRONT OFFICE: customers · deposits · loans · dealing"
 
@@ -138,7 +138,7 @@ N030 · So the bank must set aside money for it, for the whole amount. One hundr
 
 > 1 C: "NET DEBIT older than 6 months → 100% PROVISION"
 
-N031 · Net means, debits minus credits. But here is the trap. You must not mix everything in one pot. Drafts are one category, transfers another, clearing a third. In each one you calculate alone.
+N031 · Net means, debits minus credits. But here is the trap. You must not mix everything in one pot. Drafts are one category, transfers another, clearing a third. You have to calculate the net figure separately for each category.
 
 > 1 C: "net, but CATEGORY by CATEGORY"
 
@@ -230,7 +230,7 @@ N052 · That was all inside our own bank. But we also keep an account in New Yor
 
 > 1 C: "NOSTRO: OUR account with a bank ABROAD, in foreign currency"
 
-N053 · There, too, two books must agree, ours and that of the bank in New York. The Reserve Bank wants this check to run all the time, in real time, and big differences go straight to the top.
+N053 · There too, two books must match, our book and the New York bank's book. The Reserve Bank wants this check to run all the time, in real time, with big differences going straight to senior management.
 
 > 1 C: "reconciled in REAL TIME · differences reported to top management at once"
 
@@ -352,7 +352,7 @@ N081 · Yes, and SLR as well.
 
 ## From memory
 
-N082 · Take the pencil from behind Ponnusamy's ear, he will not notice. Which four limits belong to which account?
+N082 · Now put it all together, take the pencil from behind Ponnusamy's ear, he will not notice. For inter-branch and Nostro accounts, which four time limits belong to which account?
 
 > 1 M: FRONT deals ↔ BACK settles, books, RECONCILES → open entry: time lag, mistake, FRAUD → BRANCHES: net debit > 6 months = 100%, category by category, no set-off · credit > 5 years = BLOCKED → NOSTRO: debit > 2 years = 100% · credit > 3 years = BLOCKED → blocked: CRR + SLR, 2 officials, > 1 lakh one from HO → never to profit · H: 14 s
 

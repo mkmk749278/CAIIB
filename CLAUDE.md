@@ -34,6 +34,8 @@ Never a new loose doc.
     JAIIB: `research/jaiib/session/HANDOFF.md`.
   - **Without the Drive key** (a session on the "Default" environment; the key is only in "Full"): JAIIB runs through `jaiib-auto.yml`; ABM / ABFM / BRBL listens through `caiib-listen.yml` (input `send`: `abm B04 r7 abm B05 r7`; empty = only collect), then `tools/research/listen_pull.sh` and the usual round. Both courses run in one session since 26 Dec, 11:15 PM IST (owner: "Continue both jaiib and caiib"). ABM B04, B05, B08b, B10, B11, B12, B13, C14 mended for the script check on 26 Dec; their answers still stand (`abm_still_there.py`, 26 Dec).
   - **Before 31 Dec:** the year-end rule check (fact freeze) for all papers, see "Still to do before the fact freeze" below.
+- **JAIIB (28 Dec 2026, 11:20 AM IST):** PPB 147, RBWM 107, AFM 105 LOCKED; IE & IFS 103 of 104 (D08 in its last listen). Resume: `research/jaiib/session/HANDOFF.md`. Count by the Status line only (the word BLOCKED once passed as LOCKED). AFM voice page: https://claude.ai/artifact/BzvFNa2X4hiNNLk54VM5uL.
+  **Year-end rule check:** all twelve sweeps and most course comparisons read; what was wrong, the proof and the voice pages still to refresh: `research/freeze/STATUS.md`.
 - **Paper 1 = CAIIB Bank Financial Management (BFM)** (owner, 2026-11-14). Target exam **May/June 2027**, so rules
   as at the **31 Dec 2026** cut-off unless the owner says otherwise.
 - **NOW (owner, 2026-12-08, replaces "scripts first" and "build the full course before publishing"): YouTube is the
