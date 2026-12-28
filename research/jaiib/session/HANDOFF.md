@@ -2,7 +2,7 @@
 
 Read this first, then `research/jaiib/STATUS.md` (long history), `tasks/SCRIPT_RULES.md`, `tasks/BEFORE_AFTER.md`, PLAYBOOK §4c. The truth about a class is the Status line of its `script_class.md`.
 
-**28 Dec, 11:10 AM IST, counting slip:** "BLOCKED ACCOUNT" and "ASBA" text made `grep LOCKED` count IE & IFS D08 and AFM A25b as locked. Both were still drafts (D08 7 / 7 in round 2). Mended, round 3 on GitHub.
+**28 Dec, 10:53 AM IST, counting slip:** "BLOCKED ACCOUNT" and "ASBA" text made `grep LOCKED` count IE & IFS D08 and AFM A25b as locked. Both were still drafts (D08 7 / 7 in round 2). Mended, round 3 on GitHub.
 Count only by the Status line (`^- Status: .{0,12}LOCKED`); fin.sh, st.sh, news.sh, multi.py, jaiib_voice.sh and build.py now do. The live IE & IFS voice page still holds the old D08: update it after the lock.
 
 ## Where we are
