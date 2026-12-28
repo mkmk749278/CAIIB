@@ -152,7 +152,7 @@ N045 · A special one.
 
 ## What may he earn?
 
-N046 · A chair also has a price. A public company makes a net profit of four crore, and for all its directors and managers together it may pay at most eleven per cent. How much is that?
+N046 · Directors are also paid, and the law puts a lid on it. A public company makes a net profit of four crore, and for all its directors and managers together it may pay at most eleven per cent. How much is that?
 > 7 B: "4,00,00,000 × 11 % = ?" · H: 8 s
 
 N047 · Forty-four lakh.

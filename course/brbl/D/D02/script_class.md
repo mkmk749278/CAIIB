@@ -24,10 +24,10 @@ N003 · Mr. Sadashiva asks across the table, who promised what to whom, and for 
 
 ## A year at least
 
-N004 · Last time we saw that nobody can promise never to go to court. So you can't write either, after a week your right is gone. That'd be void.
+N004 · Last time we saw that nobody can promise never to go to court. For the same reason you can't write, after one week your right is gone. That would be void.
 > 2 C: "no agreement may cut short a person's RIGHT to claim ( section 28 ) → void"
 
-N005 · But for banks there's an exception. Otherwise old guarantees would lie in the drawer for ever. A bank may write, after this period it's over for good. Only the period mustn't be too short.
+N005 · But for banks there's an exception. Otherwise old guarantees would lie in the drawer for ever. A bank may write, after this period your right to claim is over for good. Only the period mustn't be too short.
 > 2 C: "EXCEPTION for BANK guarantees: the right may end after a fixed period, but not too short"
 
 N007 · So is the draft with six months all right?
@@ -180,7 +180,7 @@ N050 · The mill. It took out the policy, it pays the premium, and it gets the m
 N051 · The second paper. Somebody's signed a loan paper in Dubai and brings it to India. It isn't stamped yet. How long does he have to get it stamped in India — thirty days, or three months?
 > 7 C: "paper signed ABROAD, brought to India → stamp within 30 DAYS or 3 MONTHS?" · H: 5 s
 
-N052 · Three months, from the day on which it arrives in India. Many tick thirty days.
+N052 · Three months, from the day it arrives in India. It is in the Stamp Act. Many tick thirty days.
 > 7 C: "3 MONTHS from first receipt in India ( Stamp Act, section 18 )"
 
 

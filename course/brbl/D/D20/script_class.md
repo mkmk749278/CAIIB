@@ -24,13 +24,13 @@ N003 · How many of the three can be? Today you'll sort people at a door. Who co
 
 ## Three ways in
 
-N004 · How did Raghu become a member? He signed the memorandum. From the day on which the company's registered he's a member, and nobody has to ask him.
+N004 · How did Raghu become a member? He signed the memorandum. From the day the company is registered he's a member, and nobody has to ask him.
 > 2 C: "1. SIGNED the MEMORANDUM → member from REGISTRATION"
 
 N005 · Mr. Pinto comes later. He needs two things. He's got to say yes in writing. And?
 > 2 C: "2. later: agrees in WRITING + ?" · H: 4 s
 
-N006 · His name has to stand in the register of members.
+N006 · His name has to be entered in the register of members.
 > 2 C: "name in the REGISTER OF MEMBERS"
 
 N007 · He's signed, but his name isn't in there yet. Is he a member?
@@ -177,7 +177,7 @@ N049 · Now what if the company refuses to register a share transfer? Suppose Mr
 N050 · No. The reasons are missing.
 > 6 C: "✗ REASONS needed"
 
-N051 · And the buyer may complain, to the Tribunal, the N-C-L-T. Does he have for ever?
+N051 · And the buyer may complain, to the Tribunal, the N-C-L-T. Can he take as long as he likes?
 > 6 C: "buyer APPEALS to the NCLT → time limit?" · H: 4 s
 
 N052 · No. There's a clock again.

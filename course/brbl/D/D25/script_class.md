@@ -159,8 +159,8 @@ N047 · So much for the large things. Now the company wants to give money away. 
 N048 · Five.
 > 4 C: "5 % · above: members, ORDINARY resolution"
 
-N049 · For a political party it's seven and a half. But the company must be at least three years old. So may a Government company that's ten years old give something?
-> 4 C: "POLITICAL PARTY: up to 7.5 % · company at least 3 YEARS old · GOVERNMENT company?" · H: 5 s
+N049 · For a political party it's seven and a half. In twenty seventeen this limit was taken away, but in February twenty twenty-four the Supreme Court struck that change down. But the company must be at least three years old. So may a Government company that's ten years old give something?
+> 4 C: "POLITICAL PARTY: up to 7.5 % ( removed 2017, the change struck down by the Supreme Court, February 2024 ) · company at least 3 YEARS old · GOVERNMENT company?" · H: 5 s
 
 N050 · No. A Government company may never, however old it is.
 > 4 C: "✗ under 3 YEARS · ✗ GOVERNMENT company"

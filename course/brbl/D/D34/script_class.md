@@ -93,7 +93,7 @@ N024 · A hash function.
 N025 · So a digital signature needs two things. Two keys, and a hash.
 > 3 C: "DIGITAL SIGNATURE ( section 3 ) = ASYMMETRIC crypto system + HASH function"
 
-N026 · Since two thousand eight there's a wider word, electronic signature. The one with the Aadhaar on the phone belongs there as well. Which one's the bigger drawer?
+N026 · Since two thousand eight there's a wider word, electronic signature. Signing with Aadhaar on the phone belongs there as well. Which is the wider one, digital signature or electronic signature?
 > 3 C: "ELECTRONIC signature / DIGITAL signature → wider = ?" · H: 4 s
 
 N027 · The electronic one. The digital one's inside it.
@@ -144,7 +144,7 @@ N040 · No. The Government may accept e-mails, but it does not have to, and nobo
 N041 · Your bank has to keep papers for eight years. Are electronic ones enough?
 > 4 C: "must KEEP records for years → electronic enough?" · H: 4 s
 
-N042 · Yes, if one can still read them, if they're unchanged, and you can see from when and from whom.
+N042 · Yes, if you can still read them, if they're unchanged, and you can see from when and from whom.
 > 4 C: "✓ if READABLE later · UNCHANGED · with DATE, ORIGIN ( section 7 )"
 
 N043 · Now the Government's gazette. If a rule is printed on paper and also in the electronic gazette, the earlier date counts. On paper it's Friday, in the electronic one it was Wednesday. Since when does it count as published?

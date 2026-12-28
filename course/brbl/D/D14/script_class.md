@@ -78,7 +78,7 @@ N019 · In May Vikas turns eighteen. Now he's got to say what he wants. In or ou
 N019a · Six months.
 > 3 C: "6 MONTHS"
 
-N021 · Six months from when? From the day on which he's become a major. Or from the day on which he's learnt that he was admitted at all. Whichever's later.
+N021 · Six months from when? From the day he turns eighteen, or from the day he learns that he was admitted at all. Whichever is later.
 > 3 C: "from MAJORITY or from KNOWING he was admitted, whichever is LATER"
 
 N022 · How does he say it? With a letter to his father?
@@ -237,7 +237,7 @@ N068 · And a partner dies, and the deed says, the firm goes on. Is there a publ
 N069 · None.
 > 7 C: "✗ no notice ( section 35 )"
 
-N070 · So for whom is there public notice? Retired. Dead. Insolvent. Sleeping.
+N070 · Four partners leave the firm's life. One has retired. One has died. One is insolvent. One was a sleeping partner whom nobody knew. For whom is a public notice needed?
 > 7 C: "PUBLIC NOTICE needed: RETIRED / DEAD / INSOLVENT / SLEEPING → ?" · H: 6 s
 
 N071 · Only for the retired one.
@@ -330,5 +330,5 @@ N096 · He gets his share, and risks only that. If he keeps silent he's a partne
 N097 · When did you or your child turn eighteen, or when will it be? Add six months. That would be Vikas's last day.
 > 10 C: "Your task: one 18th birthday + 6 MONTHS = ?"
 
-N098 · At Deepavali there's a quarrel, a loud one. Then I'll dissolve the whole thing. shouts Chandrappa, and tears the sheet of paper in two. Nagaveni looks at the two halves. Can he do that, all alone?
+N098 · At Deepavali there's a quarrel, a loud one. Then I'll dissolve the whole thing, shouts Chandrappa, and tears the sheet of paper in two. Nagaveni looks at the two halves. Can he do that, all alone?
 > 10 C: "Next time: the END of a firm: DISSOLUTION"

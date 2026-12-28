@@ -18,7 +18,7 @@ N001 · The eleventh of July's over. No letter. Mr. Sadashiva lays a new sheet o
 N002 · To whom? asks Nagaveni. To the same Mrs. Kulkarni?
 > 1 S: an old lawyer writing the word appeal on an empty sheet
 
-N003 · No. Now it goes up two steps. And at the top somebody's sitting who can make it expensive for those who kept silent. Out of their own pocket.
+N003 · No. Now it goes up two steps. And at the top sits the Information Commission, which can make it expensive for those who kept silent. Out of their own pocket.
 > 1 C: "2 STEPS up: FIRST appeal · SECOND appeal · then a PENALTY"
 
 
@@ -249,7 +249,7 @@ N076 · The information officer.
 
 ## In September
 
-N077 · In September there's a thick envelope in the box. Twenty-nine pages, plus one page with the private lines blacked out. And in October a yellow machine stands at the bridge. Tell me the two steps with their times, the side door, and the penalty.
+N077 · In September there's a thick envelope in the box. Twenty-nine pages, plus one page with the private lines blacked out. And in October work begins at the bridge. Tell me the two steps with their times, the side door, and the penalty.
 > 8 C: "FIRST: whom? days? · SECOND: whom? days? · COMPLAINT when? · PENALTY?" · H: 22 s
 
 N078 · First to somebody higher up in the same office, in thirty days. Then to the commission, in ninety. Straight there, if they don't even take the sheet. And two hundred fifty a day, up to twenty-five thousand, out of his own pocket.

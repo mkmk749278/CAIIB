@@ -18,7 +18,7 @@ N001 · So, says Mr. Pinto, with his feet on Raghu's best chair. Now a part of t
 N002 · Raghu looks at Mr. Sadashiva for help.
 > 1 S: a visitor with his feet on a chair, a young manager looking helpless
 
-N003 · A member's not the boss. The board leads the company. But a member isn't nobody either. Today it's about what he may see, what he may decide, and how a few small ones can make a big one move.
+N003 · A member's not the boss. The board leads the company. But a member isn't powerless either. Today it's about what he may see, what he may decide, and how a few small ones can make a big one move.
 > 1 C: "MEMBER: may SEE? · may VOTE? · may CALL a meeting? · still OWES?"
 
 
@@ -87,7 +87,7 @@ N024 · And now the trap. May the proxy speak? May he raise his hand?
 N025 · He can't speak, and he can't raise his hand. He can only vote on a poll.
 > 3 C: "✗ SPEAK · ✗ HANDS · ✓ only on a POLL"
 
-N026 · And one driver can't come for everybody. For how many members at the most, fifty or a hundred?
+N026 · And one person can't be the proxy for the whole village. For how many members at the most, fifty or a hundred?
 > 3 C: "one proxy for at most ? members" · H: 4 s
 
 N027 · Fifty.

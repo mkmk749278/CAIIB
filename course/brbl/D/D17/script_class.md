@@ -111,7 +111,7 @@ N029 · Nothing.
 N030 · The second kind has another promise. If it's ever wound up, I'll give so much. The sports club often takes this one.
 > 4 C: "LIMITED BY GUARANTEE: each member PROMISES a sum if it's WOUND UP"
 
-N031 · When can you ask him for it? While the club's still playing?
+N031 · When can you ask him for it? While the club is running and playing its matches?
 > 4 C: "guarantee sum can be asked when?" · H: 4 s
 
 N032 · Only when it's being wound up.
@@ -144,7 +144,7 @@ N040 · In the memorandum.
 N041 · And the third kind has no limit.
 > 4 C: "UNLIMITED company: NO limit on members' liability"
 
-N042 · Unpaid part of the shares. A promised sum. No limit. Which three kinds of company are these?
+N042 · In one company a member pays only what is unpaid on his shares. In one, a sum that he promised. In one, there's no limit. Which three kinds of company are these?
 > 4 C: "UNPAID on shares = ? · PROMISED sum = ? · NO limit = ?" · H: 7 s
 
 N043 · By shares, by guarantee, unlimited.
@@ -210,7 +210,7 @@ N060 · It needs a licence, from the Central Government. And it does not have to
 N061 · Limited.
 > 6 C: ""LIMITED" or "PRIVATE LIMITED""
 
-N062 · A partnership firm isn't a person, so normally it can't be a member of a company. Does that hold for a section eight company, too?
+N062 · A partnership firm isn't a person in law, so normally it can't be a member of a company. Does that hold for a section eight company, too?
 > 6 C: "a FIRM as a member → allowed?" · H: 4 s
 
 N063 · No. That's the exception. In a section eight company, a firm may be a member.

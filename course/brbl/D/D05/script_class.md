@@ -126,7 +126,7 @@ N033 · Debtor released, surety free. Co-surety released, is the other surety fr
 N034 · Not free.
 > 5 C: "NOT FREE"
 
-N035 · And the one who was let go, is he quite free now? Towards the bank, yes. And if the first one has to pay it all?
+N035 · And the surety who was let go, is he quite free now? Towards the bank, yes. But suppose the other one has to pay it all. Does the free one still owe him something?
 > 5 C: "released co-surety → owes his share to the OTHER surety?" · H: 5 s
 
 N036 · Then he still has to give him his part. The bank can only give away what belongs to it.

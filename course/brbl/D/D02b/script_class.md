@@ -36,7 +36,7 @@ N006 · He can also show it without words. If the new instalment's exactly four 
 N007 · But here, Raghu has said nothing—as good as telling the bank, put it wherever you like. Now the second word belongs to the bank. May it take the old one, for which it can't sue any more?
 > 2 C: "payer silent → STEP 2: the BANK chooses → even a TIME-BARRED debt?" · H: 5 s
 
-N008 · Yes. It just must not be an unlawful debt, that is all.
+N008 · Yes. The debt must only not be an unlawful one.
 > 2 C: "✓ any LAWFUL debt, even time-barred"
 
 N009 · And if nobody says anything, neither he nor the bank? Does the oldest debt go first, or the biggest?

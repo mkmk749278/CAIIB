@@ -18,7 +18,7 @@ N001 · We already sell in all of India. It's only one sentence. And it's false.
 N002 · Everybody exaggerates a bit, says Raghu. Mr. Sadashiva puts his hat on the table. A teacher in Nagpur will read this sentence, he says. And she'll take her savings out of the bank for it.
 > 1 S: one false line on a printed page, circled by a pencil
 
-N003 · What happens to somebody who writes it? Two roads lead away from it. One goes to prison, and one to the purse.
+N003 · What happens to somebody who writes it? Two roads lead away from it. On one he goes to prison. On the other he pays for the damage.
 > 1 C: "FALSE STATEMENT in a prospectus: 1. CRIMINAL → prison · 2. CIVIL → pay the loss"
 
 

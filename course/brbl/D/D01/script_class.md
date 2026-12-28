@@ -72,7 +72,7 @@ N017 · Which agreements aren't one, then? Mr. Sadashiva tells an old story. An 
 N018 · Then they part, and he stops paying. She goes to court. Does she get the money?
 > 3 C: "BALFOUR v. BALFOUR, 1919: husband promised £30 a month → can she SUE?" · H: 6 s
 
-N019 · No. In a family people promise each other a lot, and nobody means the court by that. They never wanted to bind themselves by law.
+N019 · No. In a family people promise each other a lot, and nobody is thinking of a court. They never wanted a legal bond.
 > 3 C: "✗ domestic promise: NO INTENTION to create legal relations"
 
 N020 · And if he'd promised it to a landlord for a warehouse?
@@ -186,7 +186,7 @@ N051 · The second pillar: both parties must be legally competent — old enough
 N052 · How many people do you need at least?
 > 7 C: "minimum number of parties = ?" · H: 3 s
 
-N053 · Two. Nobody can promise himself something before a court.
+N053 · Two. You can't take yourself to court for a promise you made to yourself.
 > 7 C: "2"
 
 N054 · Now the question from four papers. Which of these isn't needed for a contract? Lawful object. Able parties. Registration. Free consent.

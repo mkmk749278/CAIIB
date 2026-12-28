@@ -12,7 +12,7 @@
 
 ## A little green
 
-N001 · Raghu crumbles the copra between his fingers. It's small, broken, and a little green. On the sack it says, best ball copra. Send it back. says Raghu. Can we? asks Kavya.
+N001 · Raghu crumbles the copra between his fingers. It's small, broken, and a little green. On the sack it says, best ball copra. Send it back, says Raghu. Can we? asks Kavya.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026"
 
 N002 · Nagaveni counts on her fingers what they've said to each other. There's no paper, only a handshake, and a price. Was that a contract at all?
@@ -174,7 +174,7 @@ N048 · So Kavya's handshake was a contract. She gets back a little colour in he
 N049 · And one sham. Raghu sells the bank his van on paper, only so that the bank has a security, and gets it back when he's paid. Does this Act count?
 > 6 C: "a "sale" only meant as SECURITY → this Act?" · H: 4 s
 
-N050 · No. It isn't a sale, it only wears its clothes.
+N050 · No. That is no real sale. It is a loan dressed up as a sale.
 > 6 C: "✗ mortgage, pledge, charge in the form of a sale: not covered"
 
 
@@ -291,11 +291,11 @@ N083 · Five. Can you sell your half of a shared cow to the other owner?
 N084 · Yes.
 > 10 C: "✓"
 
-N085 · Six. Someone doesn't pay his debts any more, but no court's said a word. Is he insolvent under this Act?
-> 10 C: "Q6. = ?" · H: 4 s
+N085 · Six. The sacks had already burnt before you two agreed on them, and neither of you knew it. Is the contract valid?
+> 10 C: "Q6. goods already PERISHED, nobody knew → ?" · H: 5 s
 
-N086 · Yes.
-> 10 C: "✓ no court order needed"
+N086 · No. It's void.
+> 10 C: "✗ VOID ( section 7 )"
 
 
 ## Kavya's hand

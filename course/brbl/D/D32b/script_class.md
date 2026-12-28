@@ -18,7 +18,7 @@ N001 · Public Information Officer, it says on the little sign, under the dust. 
 N002 · And Nagaveni climbs up the stairs, with a sheet of paper and a ten-rupee note.
 > 1 S: a dusty little desk sign placed on a counter
 
-N003 · Today it's about people. Who's got to answer. Who sits above. And who appointed whom. In one past exam paper, the printed answer to this was wrong twice.
+N003 · Today it's about the people. Who has to answer you. Who sits above them. And who appoints each of them. In one past exam paper, the printed answer to this was wrong twice.
 > 1 C: "WHO answers? · WHO's above? · WHO appoints? · how to ASK?"
 
 

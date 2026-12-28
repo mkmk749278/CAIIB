@@ -30,7 +30,7 @@ N004 · A One Person Company has one single member. Is it a private company, or 
 N005 · A private one.
 > 2 C: "a PRIVATE company"
 
-N006 · And because one person can die, there has to be somebody in reserve, the nominee. Where does the name of this one stand?
+N006 · And because one person can die, there has to be somebody in reserve, the nominee. In which paper is the nominee's name written?
 > 2 C: "the NOMINEE's name stands in ?" · H: 4 s
 
 N007 · In the memorandum. And he has to have agreed beforehand, in writing.
@@ -162,7 +162,7 @@ N046 · A foreign company. An electronic place of business is enough.
 
 ## Mothers and daughters
 
-N047 · Now suppose a big biscuit house, Kaveri Biscuits, wants to have Raghu's company. When's his the daughter of theirs?
+N047 · Now suppose a big biscuit house, Kaveri Biscuits, buys itself into Raghu's company. When does his company become their subsidiary?
 > 6 C: "KAVERI BISCUITS buys into TENGINA → when is it a SUBSIDIARY? ( 2 ( 87 ) )"
 
 N048 · In two ways. They decide who sits on the board. Or they have more than how much of the votes?

@@ -24,7 +24,7 @@ N003 · Mr. Sadashiva closes his newspaper. This is the most asked case in the w
 
 ## The house in Calcutta
 
-N004 · Eighteen years. From this birthday on you may sign, says section eleven. Before that you're a minor. And it makes no difference that a court's given you a guardian. In the old days that made it twenty-one.
+N004 · Eighteen years. From this birthday on you may sign, says section eleven. Before that you're a minor. Even if a court has given you a guardian, it is still eighteen. In the old days that made it twenty-one.
 > 2 C: "MAJORITY: 18 YEARS completed ( Majority Act 1875 ) · old: 21 with a court guardian"
 
 N005 · Now the case, Mohori Bibee against Dharmodas Ghose. She stood for the lender. In Calcutta a young man called Dharmodas Ghose borrows money, twenty thousand rupees, and mortgages his house. He isn't of age yet. Then he goes to court himself and says, the mortgage doesn't count, I was a child.
@@ -45,13 +45,13 @@ N009 · No. This rule is only for people who can make a contract. A minor can't.
 N010 · And the boy with the moped lied. I'm twenty, he told the dealer. Can the dealer say, you lied, so you're bound?
 > 2 C: "minor LIED about his age → bound?" · H: 5 s
 
-N011 · No. Not even then.
+N011 · No. Not even then. The law calls this, no estoppel against a minor.
 > 2 C: "✗ no ESTOPPEL against a minor"
 
 N012 · Good, says Raghu, then he'll sign once more on his birthday, that he stands by it. Does that save the old paper?
 > 2 C: "at 18: "I confirm the old agreement" → ?" · H: 5 s
 
-N013 · No. You can't bring something to life that never lived. He needs a new contract, with something new in return.
+N013 · No. You can't bring something to life that never lived. In the exam's words, a minor's agreement cannot be ratified. He needs a new contract, with something new in return.
 > 2 C: "✗ no RATIFICATION · only a FRESH contract, fresh consideration"
 
 N014 · Now a sum from the exam. Rohan's sixteen and buys a guitar for fifty thousand. He pays ten thousand at once, and the rest in four parts. He pays two parts, and then no more. How much is still open?
@@ -90,7 +90,7 @@ N023 · No. So think about whom you send.
 N024 · Who else can't sign? Somebody who doesn't understand what he's doing at that moment. A man of unsound mind, as the Act calls it, may sign in his clear hours. And a man who's usually clear, but has just emptied a bottle of arrack?
 > 3 C: "SOUND MIND at the time of signing · usually ill, clear hour ✓ · usually well, but DRUNK → ?" · H: 5 s
 
-N025 · He may not. What counts is the moment of signing, not how he usually is.
+N025 · He may not. What counts is his mind at the moment of signing, not how he usually is.
 > 3 C: "✗ not while drunk or delirious"
 
 N026 · And then there's the question, who can make a contract in his own name? A person of age. A company, because by law it's a person. And a partnership firm, or a trust?
@@ -192,7 +192,7 @@ N054 · Yes. That's the third exception. A signed promise to pay a debt that's r
 N055 · Now the fourth pillar: the agreement itself must be lawful. Suppose Diksha promises to supply tiger skins, five hundred ninety-nine rupees each. Both are of age, both want it, the price is clear. Is it a contract?
 > 6 C: "DIKSHA: tiger skins, ₹599 each → valid?" · H: 5 s
 
-N056 · No. It's void, because the thing itself is forbidden. This one came five times, sometimes with elephant tusks.
+N056 · No. It's void, because the thing itself is forbidden. Section twenty-three, unlawful object. This one came five times, sometimes with elephant tusks.
 > 6 C: "✗ VOID, unlawful object ( section 23 ) · Wild Life ( Protection ) Act"
 
 N057 · Is it void or illegal? Both. Every illegal agreement's void. But is every void one illegal?

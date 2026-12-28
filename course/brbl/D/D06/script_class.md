@@ -159,7 +159,7 @@ N043 · And the owner has a second right. He can say on the spot, the contract's
 N044 · Now let's see the same unauthorised-use rule in a bank exam case. Royal Furniture gives old furniture worth fifty lakh to a carrier, for a cool warehouse. The carrier moves it to a hot one without asking. Ten lakh damage. The carrier says, we took reasonable care. Does that save them?
 > 6 C: "ROYAL FURNITURE → FASTTRACK MOVERS · agreed: cooled warehouse · moved to a HOT one, not asked · damage ₹10 LAKH → "we took care" ?" · H: 6 s
 
-N045 · That doesn't help it. It's the horse in Khandala. Ten lakh.
+N045 · That doesn't help the carrier. He used the goods in a way nobody had allowed, just like the horse in Khandala. Section one hundred fifty-four. He pays the ten lakh.
 > 6 C: "✗ liable, ₹10 LAKH · may also end the contract"
 
 N046 · And if it had written, we've moved it, and we're insured?
@@ -189,7 +189,7 @@ N052 · Everybody keeps his own, and he pays for the sorting and for any damage.
 N053 · And now it's flour. Her fine flour is mixed into his coarse flour, and nobody asked her. Nobody can separate them any more. What does he owe her?
 > 7 C: "WITHOUT consent, can NOT be separated → ?" · H: 5 s
 
-N054 · Then he has to replace all of it for her.
+N054 · Then he has to pay her for all of it.
 > 7 C: "BAILEE pays FULL compensation"
 
 N055 · With a yes. Without, but it can be sorted. Without a yes, and it can never be separated. What follows each time?

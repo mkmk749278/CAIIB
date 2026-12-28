@@ -24,7 +24,7 @@ N003 · You'll meet four people today who come in between two meetings. And then
 
 ## One more
 
-N004 · The simplest one first. No chair's empty. The board just wants one more, somebody who understands export. Who can bring him in, the board or the members?
+N004 · The simplest one first. No chair's empty. The board just wants one more director, somebody who understands export. Who can bring him in, the board or the members?
 > 2 C: "no chair empty, one MORE is wanted before the next meeting → who appoints?" · H: 4 s
 
 N005 · The board, if the articles allow it. That's the additional director.
@@ -63,7 +63,7 @@ N014 · Old textbooks say this casual-vacancy rule applies only to public compan
 N015 · Private ones, too, since two thousand eighteen.
 > 3 C: "✗ also PRIVATE, since 9 FEBRUARY 2018"
 
-N016 · Quickly. One more, and one gone too early. Until when does each of them stay?
+N016 · Quickly. One came as an extra director, and one in place of somebody who left too early. Till when does each of them stay?
 > 3 C: "ADDITIONAL = until ? · CASUAL VACANCY = until ?" · H: 6 s
 
 N017 · Till the next yearly meeting. And till the end of the other one's term.

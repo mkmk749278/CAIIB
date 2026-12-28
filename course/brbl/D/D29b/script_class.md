@@ -12,7 +12,7 @@
 
 ## Hot and cold
 
-N001 · The grove's already mortgaged? Priyanka looks for the file with cold fingers. Two lakh, to the co-operative bank in Tiptur. From three years ago.
+N001 · The grove is already mortgaged? Priyanka looks for the file in a hurry. Two lakh, to the co-operative bank in Tiptur, three years ago.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026"
 
 N002 · Nagaveni had forgotten to say it. Or she hadn't thought that it was important.

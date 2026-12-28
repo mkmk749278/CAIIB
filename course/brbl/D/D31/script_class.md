@@ -279,7 +279,7 @@ N086 · Twelve.
 
 ## The keys go back on the hook
 
-N087 · Ashok hangs the keys back. He writes a letter instead, and next week the shopkeeper comes and pays half of it. Tell me the three cases without a court, the order of the money, who gets sale and who gets foreclosure, and the years.
+N087 · Ashok hangs the keys back and does not take the shop. He writes a letter instead, and next week the shopkeeper comes and pays half of it. Tell me the three cases without a court, the order of the money, who gets sale and who gets foreclosure, and the years.
 > 11 C: "3 × WITHOUT court? · ORDER of money? · SALE / FORECLOSURE? · YEARS?" · H: 30 s
 
 N088 · The English one, the Government, and a notified town with the power in the deed. The older mortgage's first, then costs and my money. The rest's his. Sale for the simple one, foreclosure for the conditional sale. And twelve years, and thirty.

@@ -15,7 +15,7 @@
 N001 · Six sheets lie side by side on the table. On each of them the same grove, the same loan of four lakh, and the same Nagaveni. And yet each one's quite different.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026"
 
-N002 · In one she keeps the grove. In one she gives you the deed. And in one, Priyanka, you move in with your basket.
+N002 · In one she keeps the grove. In one she gives you the title deed. And in one, Priyanka, the bank itself moves into the grove and picks the coconuts.
 > 1 S: six sheets in a row, each with the same small drawing of a coconut grove
 
 N003 · Ten questions about these in one single paper, that's happened. They always ask three things. Who sits in the grove? Does she bind herself personally to pay? And what may the bank do if she doesn't? With these three questions you'll sort all six.
@@ -306,7 +306,7 @@ N088 · Anywhere in India.
 
 ## The fifth one
 
-N089 · We'll take the fifth, says Priyanka. Nagaveni takes the deed out of her sari bag and lays it on the desk. It's still warm. Now go through the six once more, each one with its picture.
+N089 · We'll take the fifth, says Priyanka. Nagaveni takes the deed out of her bag and lays it on the desk. Now go through the six once more, each one with its picture.
 > 11 C: "( b ) to ( g ): 6 NAMES + 1 picture each" · H: 26 s
 
 N090 · Clause b. She stays and promises. Clause c. It's sold only for show. Clause d. The bank sits in the grove and takes the fruit. Clause e. She promises personally, transfers it completely, and gets it back when she's paid. Clause f. Only the deed. And clause g. A mixture that fits none of the first five.

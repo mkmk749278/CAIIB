@@ -90,7 +90,7 @@ N023 · Nagaveni gets one lakh for the bangles. After a year she brings one lakh
 N024 · Yes. For the debt, for the interest, and for what it necessarily cost to look after them.
 > 4 C: "RETAIN for: DEBT + INTEREST + NECESSARY expenses ( section 173 )"
 
-N025 · Then there's a flood, and the bank has to have the strong room pumped out for a lot of money, so that the things are saved. That's not an ordinary expense. May it keep the bangles for this as well?
+N025 · Then there's a flood, and the bank pays a lot of money to have the strong room pumped out and the gold saved. That's not an ordinary expense, it's an extraordinary one. May it keep the bangles for this as well?
 > 4 C: "EXTRAORDINARY expense to save the goods → keep the gold for it?" · H: 5 s
 
 N026 · No. For that it can't keep the gold.
@@ -123,10 +123,10 @@ N033 · Suppose the day comes, and she can't pay. What can the bank do? It has t
 N034 · But before it sells it has to do one thing, and this was asked again and again. What?
 > 5 C: "before SELLING → must give ?" · H: 4 s
 
-N035 · A reasonable notice.
+N035 · A reasonable notice. Section one hundred seventy-six.
 > 5 C: "REASONABLE NOTICE"
 
-N036 · And if she signed at the beginning, the bank may sell without telling me?
+N036 · And if she signed a line on the first day, the bank may sell without telling me?
 > 5 C: "signed: "bank may sell without notice" → valid?" · H: 5 s
 
 N037 · That doesn't help the bank. The notice can't be signed away.

@@ -12,7 +12,7 @@
 
 ## A bridge without a bridge
 
-N001 · For a year there's been a gap in the road to the new land, and a board beside it. Bridge under construction. But nobody's constructing.
+N001 · For a year there's been a gap in the road to the new land, and a board beside it. Bridge under construction. But nobody has ever seen a worker there.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026"
 
 N002 · Who got the money for it? asks Nagaveni at the counter. The clerk, Mr. Rao, doesn't look up. That's internal, he says.
@@ -195,7 +195,7 @@ N056 · Four. The company that sold the medicine asks for the same, as a company
 N057 · No.
 > 8 C: "✗ not a CITIZEN"
 
-N058 · Five. She asks, why doesn't the doctor smile?
+N058 · Five. She asks, why does the doctor never smile?
 > 8 C: "Q5. = ?" · H: 4 s
 
 N059 · That isn't in any file.

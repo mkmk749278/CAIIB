@@ -66,7 +66,7 @@ N015 · A copy has to go to the Registrar. When, before it's published, or after
 N016 · Before, or on the same day.
 > 3 C: "on or BEFORE publication"
 
-N017 · And from then on it doesn't keep for ever, like milk. Ninety days, and it's sour. Raghu files it on the first of March. May he still bring it out in July?
+N017 · But it doesn't stay good for ever. Like milk, it has a date. It must come out within ninety days of the filing. Raghu files it on the first of March. May he still bring it out in July?
 > 3 C: "must be issued within 90 DAYS of giving it to the REGISTRAR · filed 1 MARCH → issue in JULY?" · H: 4 s
 
 N018 · No. The ninety days are over at the end of May.

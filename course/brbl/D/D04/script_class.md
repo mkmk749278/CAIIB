@@ -93,7 +93,7 @@ N024 · Not at all. He wanted it only with two.
 N025 · Third trap. The bank knows that Manjunath's stolen money before, from his last employer. It says nothing to Raghu. Is the guarantee good?
 > 3 C: "bank KNOWS a serious fact, stays SILENT → guarantee?" · H: 4 s
 
-N026 · The guarantee is invalid. The bank needn't tell him every little thing, but this it must.
+N026 · The guarantee is invalid. The bank doesn't have to tell him every little thing, but a serious one like this it must.
 > 3 C: "✗ INVALID: misrepresentation or silence on a MATERIAL fact"
 
 N027 · And if Manjunath was only seventeen? The loan to him's void, that you know. And Raghu, who's of age and signed for it?
@@ -189,7 +189,7 @@ N053 · And somebody stands for the honesty of a cashier, year after year?
 N054 · Continuing, too.
 > 6 C: "CONTINUING"
 
-N055 · Put the numbers in place. Definition. As large as the debtor's. Series.
+N055 · Three facts, three section numbers. What a guarantee is. How far the surety is liable. The guarantee for a whole series. Which number goes with which?
 > 6 C: "definition = ? · co-extensive = ? · continuing = ?" · H: 7 s
 
 N056 · A hundred twenty-six, a hundred twenty-eight, a hundred twenty-nine.
