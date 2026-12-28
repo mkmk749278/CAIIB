@@ -14,15 +14,15 @@ N001 · Rukhmini, you are blocking the door with that umbrella. Come in, you are
 
 > 1 C: "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026"
 
-N002 · She looks at her phone and says, the bank has not taken my money. But I cannot use it either.
+N002 · She looks at her phone. For my share order, she says, the bank has not taken my money. But I cannot use it either.
 
 > 1 C: "Not taken, but not free"
 
-N003 · Exactly so. It is blocked. It leaves the account only when she really gets the shares. That was half of my question.
+N003 · Exactly so. It is blocked. It leaves her account only when she really gets the shares, and later today we see how that works.
 
 > 1 C: "BLOCKED until the shares are given"
 
-N004 · The other half was Nisar. He earned four crore last year, may he go to the public? No, not on the normal road. We begin with him.
+N004 · But first we need a company that sells shares. Nisar earned four crore last year. May he sell shares of his company to the public? Not on the normal road, and we begin with the reason.
 
 > 1 C: "1. Who may go public 2. Who gets how much 3. The helpers 4. ASBA 5. The large ones only: QIP 6. Debentures"
 
@@ -48,7 +48,7 @@ N009 · Three, fifteen, one. That is assets, profit, net worth.
 
 > 1 C: "3 · 15 · 1"
 
-N010 · There is a small rule in the first one. Not more than half of these assets may be cash and the like.
+N010 · The first number has a small rule of its own. Not more than half of these assets may be cash and the like.
 
 > 1 C: "At most 50% of these assets in MONETARY form (not for a pure offer for sale)"
 
@@ -56,11 +56,11 @@ N011 · Nisar with his four crore fails at the second number. Is it over? No. Th
 
 > 1 C: "4 crore < 15 crore"
 
-N012 · On this road he must give at least seventy-five per cent of the shares to large institutions. They can judge him, and if they do not want him, there is no issue.
+N012 · On this road he must give at least seventy-five per cent of the shares to large institutions. They can judge him, and if they do not want him, the share issue cannot go ahead.
 
 > 1 C: "SECOND ROAD: at least 75% to QUALIFIED INSTITUTIONAL BUYERS (QIBs)"
 
-N013 · On either road, the promoter, the founder, may not run away. Twenty per cent of the company must stay in his hands, and he cannot sell it for eighteen months.
+N013 · Whichever road Nisar takes, he may not collect the money and run away. He is the promoter, the founder. At least twenty per cent of the company must stay in his hands, and he cannot sell it for eighteen months.
 
 > 1 C: "PROMOTER: at least 20%, LOCKED IN for 18 MONTHS"
 
@@ -102,11 +102,11 @@ N022 · On the normal road the small ones are protected. At least thirty-five pe
 
 > 1 C: "NORMAL ROAD: RETAIL at least 35%"
 
-N023 · At least fifteen for the rich ones, and at most fifty for the institutions.
+N023 · At least fifteen per cent for rich individuals and firms, called non-institutional investors, and at most fifty per cent for large institutions.
 
 > 1 C: "NON-INSTITUTIONAL at least 15% · INSTITUTIONS at most 50%"
 
-N024 · On the second road, those shares are reversed. At least seventy-five for the institutions, at most fifteen for the rich, and at most ten for the small.
+N024 · On the second road, it is turned round, because there the institutions must judge the company. At least seventy-five for the institutions, at most fifteen for the rich, and at most ten for the small.
 
 > 1 C: "SECOND ROAD: QIB at least 75% · NII at most 15% · RETAIL at most 10%"
 
@@ -114,15 +114,15 @@ N025 · Listen to the words at least and at most. Half of the wrong options only
 
 > 1 C: "AT LEAST or AT MOST?"
 
-N026 · And there must be at least a thousand people who get shares.
+N026 · Two more conditions before the shares can be traded. At least a thousand people must get shares. And the National Stock Exchange lists only a company with a paid-up capital of ten crore or more.
 
-> 1 C: "At least 1,000 allottees"
+> 1 C: "At least 1,000 allottees · NSE: paid-up capital at least Rs 10 CRORE"
 
-N027 · The price has a rule too, and you know it from the last class. The top of the price band may be at most twenty per cent above the bottom. A band from one hundred may go up to one hundred and twenty, not more.
+N027 · Now the price. It has a rule too, and you know it from the last class. The top of the price band may be at most twenty per cent above the bottom. A band from one hundred may go up to one hundred and twenty, not more.
 
 > 1 C: "PRICE BAND: highest price at most 120% of the lowest · 100 to 120"
 
-N028 · If the price jumps wildly in the first weeks, there is a brake: the company may give out up to fifteen per cent more shares than planned to add supply and calm the price, called the green shoe option.
+N028 · And after the listing, the price may jump wildly in the first weeks. For that there is a brake, the green shoe option. The company may give out up to fifteen per cent more shares than planned, and more shares calm the price.
 
 > 1 C: "GREEN SHOE OPTION: up to 15% extra shares, to STEADY the price after listing"
 
@@ -176,7 +176,7 @@ N040 · Soft underwriting comes later, when the price is known, and it is a smal
 
 > 1 C: "SOFT: after the price is known"
 
-N041 · And after the issue closes, who checks whether Nisar really builds a hall instead of buying a car?
+N041 · The issue closes, and Nisar has the money. Who checks whether he really builds a hall with it, and not a new car?
 
 > 1 C: "Who checks the use of the money?"
 
@@ -222,7 +222,7 @@ N051 · Now let us return to Rukhmini's blocked money: earlier, people sent a ch
 
 > 1 C: "Before: cheque sent, money gone"
 
-N052 · Now it is ASBA, Application Supported by Blocked Amount.
+N052 · Today it works by ASBA, Application Supported by Blocked Amount.
 
 > 1 C: "ASBA = APPLICATION SUPPORTED BY BLOCKED AMOUNT"
 
@@ -230,7 +230,7 @@ N053 · Her bank blocks the money, but it stays in her account and even earns in
 
 > 1 C: "Money stays in the account, BLOCKED, and earns interest"
 
-N054 · A bank that may do this is a self-certified syndicate bank.
+N054 · A bank that SEBI has approved to block money under ASBA is called a self-certified syndicate bank.
 
 > 1 C: "SELF-CERTIFIED SYNDICATE BANK (SCSB)"
 
@@ -246,7 +246,7 @@ N057 · And up to five lakh rupees a person must use UPI for it. Before twenty t
 
 > 1 C: "INDIVIDUALS up to Rs 5 LAKH: by UPI (old limit: Rs 2 lakh)"
 
-N058 · Do not mix this with the investor category. She is a retail investor only up to two lakh, though by UPI she may apply up to five lakh.
+N058 · So there are two limits, and the paper mixes them. Two lakh decides whether she is a retail investor. Five lakh decides whether she must pay by UPI.
 
 > 1 C: "RETAIL: 2 lakh · UPI: 5 lakh"
 
@@ -284,7 +284,7 @@ N066 · Now leave new issues aside and think of a company that is already listed
 
 > 1 C: "Fast money for LISTED companies"
 
-N067 · So SEBI made a quick door at home, the qualified institutions placement, Q-I-P.
+N067 · So SEBI opened a quick road at home, the qualified institutions placement, Q-I-P.
 
 > 1 C: "QUALIFIED INSTITUTIONS PLACEMENT (QIP), 2006"
 
@@ -292,7 +292,7 @@ N068 · Only listed companies may use it, and only qualified institutional buyer
 
 > 1 C: "LISTED company → only QUALIFIED INSTITUTIONAL BUYERS"
 
-N069 · Besides shares, companies can also raise long-term money through debentures, which are loans from investors, as you know. Some can be changed into shares later, they are convertible. The others are not.
+N069 · So far we sold shares. A company can also borrow from investors for many years, and such a loan is called a debenture. Some can be changed into shares later, they are convertible. The others are not.
 
 > 1 C: "DEBENTURE: CONVERTIBLE into shares · NON-CONVERTIBLE (NCD): never"
 
@@ -300,11 +300,11 @@ N070 · Anyone who holds a non-convertible one is a creditor and has no vote.
 
 > 1 C: "NCD holder: CREDITOR, no vote"
 
-N071 · If a company sells convertible debentures to the public, it needs three things: a credit rating, a debenture trustee who protects the holders, and a repayment reserve wherever the law requires one.
+N071 · If a company sells convertible debentures to the public, it needs three things: a credit rating, a debenture trustee who protects the holders, and a separate repayment reserve kept aside wherever the law requires one.
 
 > 1 C: "PUBLIC ISSUE: RATING · DEBENTURE TRUSTEE · DEBENTURE REDEMPTION RESERVE (where required)"
 
-N072 · Once shares and debentures are listed, people trade them every day, and instead of paying for every trade separately, the amounts owed both ways are cancelled out. That is called netting. Suppose you owe me fifty and I owe you eighty; we do not pay both ways, I just give you thirty, and that is bilateral netting.
+N072 · One last word, for the time when all these papers are traded every day. Nobody pays for each trade separately. What we owe each other is set off, and only the difference is paid. That is called netting. Suppose you owe me fifty and I owe you eighty; we do not pay both ways, I just give you thirty, and that is bilateral netting.
 
 > 1 C: "BILATERAL NETTING: two parties pay only the DIFFERENCE"
 

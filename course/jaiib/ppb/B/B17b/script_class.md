@@ -82,9 +82,9 @@ N017 · We may. That is rediscounting.
 
 > 1 C: "REDISCOUNTING"
 
-N018 · Now look at it from the other side, when another institution comes to us with its bills. What may we take? Only time bills, and only from another bank. From a finance company we take none, with one exception: bills from the sale of small lorries and of two- and three-wheelers.
+N018 · Now look at it from the other side, when another institution comes to us with its bills. What may we take? Only time bills, and only from another bank. From a finance company we take none, with one exception: bills from the sale of commercial vehicles, such as lorries, and of two- and three-wheelers.
 
-> 1 C: "Only USANCE bills held by other BANKS · not NBFC bills, except for light commercial vehicles and two / three-wheelers"
+> 1 C: "Only USANCE bills held by other BANKS · not NBFC bills, except for commercial vehicles (light ones included) and two / three-wheelers"
 
 N019 · A finance company sold a scooter on a bill. Another one sold a refrigerator. Which of these two bills may a bank rediscount?
 

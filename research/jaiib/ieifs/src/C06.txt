@@ -33,8 +33,8 @@ Small farmers, small shops, small workshops. Financial inclusion, says the paper
 So half of its loans must be of twenty-five lakh or less. || At least 50% of loans: up to Rs 25 LAKH each
 And sixty per cent must go to the priority sectors. Here is a trap. Until last year it was seventy-five, and old questions still say so. || PRIORITY SECTOR: 60% (old: 75%)
 It may not depend on one customer. At most ten per cent of its capital to one, and fifteen to a group. || ONE borrower: 10% · a GROUP: 15% of capital funds
-To open a new small finance bank, the minimum capital needed is two hundred crore. || CAPITAL: Rs 200 CRORE
-If an urban co-operative bank turns into one, a hundred crore is enough at the start. || CO-OPERATIVE BANK converting: Rs 100 CRORE at first
+To open a new small finance bank, the minimum capital needed is three hundred crore. Old papers and keys still say two hundred. || CAPITAL: Rs 300 CRORE (old: Rs 200 crore)
+If an urban co-operative bank turns into one, a hundred and fifty crore is enough at the start, and three hundred within five years. || CO-OPERATIVE BANK converting: Rs 150 CRORE at first, 300 in 5 years (old: Rs 100 crore)
 Can it grow up and become a normal bank? Yes, a universal bank. For that it needs a net worth of a thousand crore, five good years, and assets of fifty thousand crore on average. || → UNIVERSAL BANK: net worth Rs 1,000 CRORE · 5 years · average assets Rs 50,000 CRORE
 The last condition is new, since December twenty twenty-six. || Rs 50,000 crore: NEW since 3 December 2026
 What share must go to the priority sectors today? || Small finance bank: priority sector? || 6
@@ -88,7 +88,7 @@ No, sixty is the limit. || 10% × 600 = 60 → NO
 Ballu wants his glasses back, so five short ones. First. How much capital does a new payments bank need? || 1. Payments bank: capital? || 6
 A hundred crore. || Rs 100 CRORE
 Second. And a new small finance bank? || 2. Small finance bank: capital? || 6
-Two hundred crore. || Rs 200 CRORE
+Three hundred crore. || Rs 300 CRORE
 Third. Seventy-five per cent to the priority sectors. Is this still right for a small finance bank? || 3. "Priority sector 75%": still right? || 7
 No, it is sixty. || NO: 60%
 Fourth. Which bank is at the top of the village staircase? || 4. Top of the 3 steps? || 7
@@ -96,7 +96,7 @@ The State co-operative bank. || STATE CO-OPERATIVE BANK
 Fifth. How many votes does a member of a co-operative bank have? || 5. Member: how many votes? || 6
 One. || ONE
 ## From memory
-The lamp over the stall is on, and the bench must go in. What may a payments bank not do? || M: PAYMENTS BANK: 100 crore, 2 lakh per person, no loans, no credit card, 75% government securities → SMALL FINANCE BANK: 200 crore, 60% priority, 50% up to 25 lakh, 10% / 15% → CO-OPERATIVE: urban; village 3 steps, RBI supervises → SHADOW · NEO · FREE BANKING || 14
+The lamp over the stall is on, and the bench must go in. What may a payments bank not do? || M: PAYMENTS BANK: 100 crore, 2 lakh per person, no loans, no credit card, 75% government securities → SMALL FINANCE BANK: 300 crore, 60% priority, 50% up to 25 lakh, 10% / 15% → CO-OPERATIVE: urban; village 3 steps, RBI supervises → SHADOW · NEO · FREE BANKING || 14
 Lend, give a credit card, or take a fixed deposit. || NO LOANS · NO CREDIT CARD · NO FIXED DEPOSIT
 And what must a small finance bank do with half of its loans? || Small finance bank: half of the loans? || 7
 Keep them at twenty-five lakh or less. || up to Rs 25 LAKH

@@ -33,7 +33,7 @@ Now let us sort the boards into two boxes. The question is simple: is the bank l
 If yes, it is a scheduled bank. If no, a non-scheduled bank. || IN the list → SCHEDULED · NOT in it → NON-SCHEDULED
 To come in, it needs paid-up capital and reserves of five lakh rupees, and the Reserve Bank must be satisfied that its depositors are safe. That is section forty-two. || SECTION 42(6): Rs 5 LAKH capital and reserves + depositors safe
 Five lakh, that is a number from ninety years ago. It is still the right answer. || Rs 5 LAKH: old, but STILL the law
-But if you want to open a new large bank today, a universal bank, you need one thousand crore; earlier it was five hundred crore. || NEW UNIVERSAL BANK: Rs 1,000 CRORE (old: Rs 500 crore), since 3 December 2026
+But if you want to open a new large bank today, a universal bank, you need one thousand crore; earlier it was five hundred crore. || NEW UNIVERSAL BANK: Rs 1,000 CRORE (old: Rs 500 crore) · Directions of 28 November 2025
 So read the question. In the list, five lakh. A new licence, a thousand crore. || LIST → 5 LAKH · LICENCE → 1,000 CRORE
 A scheduled bank keeps its cash reserve under section forty-two of the Reserve Bank of India Act, while a non-scheduled bank keeps it under section eighteen of the Banking Regulation Act. || CASH RESERVE: section 42 RBI ACT ↔ section 18 BANKING REGULATION ACT
 And a non-scheduled bank cannot normally borrow from the Reserve Bank. || NON-SCHEDULED: normally NO LOANS from the RBI

@@ -40,9 +40,9 @@ N007 · Then trade grew, and the lock was in the way of honest people. So Parlia
 
 > 1 C: "FEMA 1999: Regulation → Management"
 
-N008 · FEMA is a civil law. Anyone who breaks it pays, but is not a criminal. And its aim is a friendly one: to make foreign trade and payments easier, and to let the market for foreign money grow in good order.
+N008 · FEMA is a civil law. Anyone who breaks it pays, but is not a criminal. There is one exception, large wealth hidden abroad. For that a court can send a person to prison. And its aim is a friendly one: to make foreign trade and payments easier, and to let the market for foreign money grow in good order.
 
-> 1 C: "FEMA: civil law · facilitate external trade and payments · orderly development of the forex market"
+> 1 C: "FEMA: civil law (one crime: hidden foreign assets above a limit, s. 13(1C), up to 5 years) · facilitate external trade and payments · orderly development of the forex market"
 
 N009 · Two dates, and the examiner likes to swap them. Parliament passed it in December nineteen ninety-nine. It began to work on the first of June two thousand.
 

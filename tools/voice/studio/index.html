@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Voice studio</title>
+<meta name="claude:search" content="A recording studio for lesson voices. It opens on the next part to record, copies its text with one tap, marks it recorded and moves on by itself. Classes are sorted by course, subject and module, with progress for each, search, and stages for enhanced voice and video. The script text stays hidden until it is asked for. Dark screen with amber buttons, made for a phone. Also: voice pages, recording tracker, teleprompter list.">
+<link rel="stylesheet" href="studio.css"></head>
+<body>
+<header><button id="back" class="ico" aria-label="Back" hidden><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+<img id="logo" src="logo.png" alt=""><b id="where">Voice studio</b>
+<button id="find" class="ico" aria-label="Search classes" aria-expanded="false"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/></svg></button></header>
+<div id="searchbox" hidden><input id="q" type="search" placeholder="Class number or name" aria-label="Class number or name" autocomplete="off"></div>
+<main id="view"><p class="quiet">Opening the studio…</p></main>
+<div id="toast" role="status" hidden><span></span><button hidden>Undo</button></div>
+<script src="studio.js"></script>
+</body></html>

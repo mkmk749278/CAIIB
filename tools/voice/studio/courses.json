@@ -1,0 +1,12 @@
+{"courses": [
+ {"id": "caiib", "name": "CAIIB", "subjects": [
+  {"id": "bfm", "short": "BFM", "name": "Bank Financial Management", "path": "course/bfm", "drive": "BFM", "modules": {"0": "Start here", "A": "International Banking", "B": "Risk Management", "C": "Treasury Management", "D": "Balance Sheet Management"}},
+  {"id": "abm", "short": "ABM", "name": "Advanced Bank Management", "path": "course/abm", "drive": "ABM", "modules": {"A": "Statistics", "B": "Human Resource Management", "C": "Credit Management", "D": "Compliance and Governance"}},
+  {"id": "abfm", "short": "ABFM", "name": "Advanced Business and Financial Management", "path": "course/abfm", "drive": "ABFM", "modules": {"A": "The Management Process", "B": "Advanced Financial Management", "C": "Valuation, Mergers and Acquisitions", "D": "Emerging Business Solutions"}},
+  {"id": "brbl", "short": "BRBL", "name": "Banking Regulations and Business Laws", "path": "course/brbl", "drive": "BRBL", "modules": {"A": "Regulations and Compliance", "B": "Banking Laws, Part A", "C": "Banking Laws, Part B", "D": "Commercial and Other Laws"}}]},
+ {"id": "jaiib", "name": "JAIIB", "subjects": [
+  {"id": "ieifs", "short": "IE & IFS", "name": "Indian Economy and Indian Financial System", "path": "course/jaiib/ieifs", "drive": "JAIIB/IEIFS", "modules": {"A": "Indian Economic Architecture", "B": "Economic Concepts Related to Banking", "C": "Indian Financial Architecture", "D": "Financial Products and Services"}},
+  {"id": "ppb", "short": "PPB", "name": "Principles and Practices of Banking", "path": "course/jaiib/ppb", "drive": "JAIIB/PPB", "modules": {"A": "General Banking Operations", "B": "Functions of Banks", "C": "Banking Technology", "D": "Ethics in Banks"}},
+  {"id": "afm", "short": "AFM", "name": "Accounting and Financial Management for Bankers", "path": "course/jaiib/afm", "drive": "JAIIB/AFM", "modules": {"A": "Accounting Principles and Processes", "B": "Financial Statements and Core Banking Systems", "C": "Financial Management", "D": "Taxation and Fundamentals of Costing"}},
+  {"id": "rbwm", "short": "RBWM", "name": "Retail Banking and Wealth Management", "path": "course/jaiib/rbwm", "drive": "JAIIB/RBWM", "modules": {"A": "Retail Banking", "B": "Retail Products and Recovery", "C": "Support Services: Marketing", "D": "Wealth Management"}}]}
+]}

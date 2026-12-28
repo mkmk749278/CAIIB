@@ -1,0 +1,8 @@
+Listener: Gemini 2 · Model: not known
+
+```csv
+no,line A,says A,line B,says B,which is right,source,quote
+1,bfm/C02 N095,"Bills discounted by NBFCs qualify for rediscounting if they arise from sales of commercial vehicles and two- or three-wheelers (brbl/A25b N008 agrees: commercial vehicles, two- and three-wheelers)",abm/C13 N038,"Banks must not rediscount NBFC bills except bills arising from the sale of light commercial vehicles and two or three wheelers",line A,https://m.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=13156,"commercial vehicles (including light commercial vehicles), and (ii) two-wheeler and three-wheeler vehicles"
+2,bfm/C02 N095,"Bills discounted by NBFCs qualify for rediscounting if they arise from sales of commercial vehicles and two- or three-wheelers (brbl/A25b N008 agrees: commercial vehicles, two- and three-wheelers)",ppb/B17b N018,"Not NBFC bills, except for small lorries / light commercial vehicles and two- and three-wheelers",line A,https://m.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=13156,"commercial vehicles (including light commercial vehicles), and (ii) two-wheeler and three-wheeler vehicles"
+3,bfm/C02 N095,"Bills discounted by NBFCs qualify for rediscounting if they arise from sales of commercial vehicles and two- or three-wheelers (brbl/A25b N008 agrees: commercial vehicles, two- and three-wheelers)",ieifs/D03 N075,"Bills discounted by NBFCs only if for a small truck / light trucks, two- and three-wheelers",line A,https://m.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=13156,"commercial vehicles (including light commercial vehicles), and (ii) two-wheeler and three-wheeler vehicles"
+```

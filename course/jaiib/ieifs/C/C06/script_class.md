@@ -110,13 +110,13 @@ N024 · It may not depend on one customer. At most ten per cent of its capital t
 
 > 1 C: "ONE borrower: 10% · a GROUP: 15% of capital funds"
 
-N025 · To open a new small finance bank, the minimum capital needed is two hundred crore.
+N025 · To open a new small finance bank, the minimum capital needed is three hundred crore. Old papers and keys still say two hundred.
 
-> 1 C: "CAPITAL: Rs 200 CRORE"
+> 1 C: "CAPITAL: Rs 300 CRORE (old: Rs 200 crore)"
 
-N026 · If an urban co-operative bank turns into one, a hundred crore is enough at the start.
+N026 · If an urban co-operative bank turns into one, a hundred and fifty crore is enough at the start, and three hundred within five years.
 
-> 1 C: "CO-OPERATIVE BANK converting: Rs 100 CRORE at first"
+> 1 C: "CO-OPERATIVE BANK converting: Rs 150 CRORE at first, 300 in 5 years (old: Rs 100 crore)"
 
 N027 · Can it grow up and become a normal bank? Yes, a universal bank. For that it needs a net worth of a thousand crore, five good years, and assets of fifty thousand crore on average.
 
@@ -322,9 +322,9 @@ N075 · Second. And a new small finance bank?
 
 > 1 C: "2. Small finance bank: capital?" · H: 6 s
 
-N076 · Two hundred crore.
+N076 · Three hundred crore.
 
-> 1 C: "Rs 200 CRORE"
+> 1 C: "Rs 300 CRORE"
 
 N077 · Third. Seventy-five per cent to the priority sectors. Is this still right for a small finance bank?
 
@@ -354,7 +354,7 @@ N082 · One.
 
 N083 · The lamp over the stall is on, and the bench must go in. What may a payments bank not do?
 
-> 1 M: PAYMENTS BANK: 100 crore, 2 lakh per person, no loans, no credit card, 75% government securities → SMALL FINANCE BANK: 200 crore, 60% priority, 50% up to 25 lakh, 10% / 15% → CO-OPERATIVE: urban; village 3 steps, RBI supervises → SHADOW · NEO · FREE BANKING · H: 14 s
+> 1 M: PAYMENTS BANK: 100 crore, 2 lakh per person, no loans, no credit card, 75% government securities → SMALL FINANCE BANK: 300 crore, 60% priority, 50% up to 25 lakh, 10% / 15% → CO-OPERATIVE: urban; village 3 steps, RBI supervises → SHADOW · NEO · FREE BANKING · H: 14 s
 
 N084 · Lend, give a credit card, or take a fixed deposit.
 

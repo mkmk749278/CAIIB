@@ -316,9 +316,9 @@ N074 · Nor bills for services, such as an I-T firm writes.
 
 > 1 C: "NOT bills for SERVICES"
 
-N075 · And if a finance company has discounted the bill before? Only if it was for a small truck, or a vehicle with two or three wheels.
+N075 · And if a finance company has discounted the bill before? Only if it was for a truck, a bus or another commercial vehicle, or for a vehicle with two or three wheels.
 
-> 1 C: "Bills discounted by NBFCs: only light trucks, two- and three-wheelers"
+> 1 C: "Bills discounted by NBFCs: only commercial vehicles, light ones included, and two- and three-wheelers"
 
 N076 · Mutual funds may take part too, but only on the side that gives the money.
 
