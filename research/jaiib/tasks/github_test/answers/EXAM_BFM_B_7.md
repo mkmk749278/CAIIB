@@ -1,0 +1,28 @@
+Listener: Gemini 1 · Model: not known
+
+```csv
+no,answer,class and line,how sure,what was missing
+252,"Standardised Duration Approach (standardised approach using the duration method for interest rate risk; Basel's internal models and maturity method are not used in India for Pillar 1)",B07 N013-N014; N084-N085,SURE,
+452,"Standardised Duration Approach (standardised approach using the duration method for interest rate risk; Basel's internal models and maturity method are not used in India for Pillar 1)",B07 N013-N014; N084-N085,SURE,
+1245,"Vertical Disallowance: a small proportion (5% under India's duration method; 10% under Basel's maturity method) of the matched position (smaller of long and short sensitivities) in each time band, to capture basis risk",B07 N040-N042; N052; N085-N086,SURE,
+1382,"General market risk charge under Standardised Duration Approach: compute sensitivity per bond = Modified Duration x Assumed Yield Change x Market Value (with minus sign if % price change is asked), slot into 15 time bands across 3 zones, then sum vertical disallowance (5% of matched sensitivity per band), horizontal disallowance (40% within Zone 1; 30% within Zones 2 & 3; 40% adjacent zones 1-2 and 2-3; 100% non-adjacent zones 1-3), full unmatched net position, and options charge if any",B07 N034-N052,SURE,
+1479,"Vertical Disallowance: a small proportion (5% under India's duration method; 10% under Basel's maturity method) of the matched position (smaller of long and short sensitivities) in each time band, to capture basis risk",B07 N040-N042; N052; N085-N086,SURE,
+1607,"Standardised Duration Approach (standardised approach using the duration method for interest rate risk; Basel's internal models and maturity method are not used in India for Pillar 1)",B07 N013-N014; N084-N085,SURE,
+1640,"Standardised Duration Approach (standardised approach using the duration method for interest rate risk; Basel's internal models and maturity method are not used in India for Pillar 1)",B07 N013-N014; N084-N085,SURE,
+1660,"Standardised Duration Approach (standardised approach using the duration method for interest rate risk; Basel's internal models and maturity method are not used in India for Pillar 1)",B07 N013-N014; N084-N085,SURE,
+1744,"Standardised Duration Approach (standardised approach using the duration method for interest rate risk; Basel's internal models and maturity method are not used in India for Pillar 1)",B07 N013-N014; N084-N085,SURE,
+1799,"Horizontal disallowance case study: after 5% vertical disallowance per band, match net zone positions within each zone (40% Zone 1, 30% Zone 2, 30% Zone 3), then across adjacent zones (40% for Zones 1-2 and 2-3), then across far zones 1-3 (100%), add the remaining unmatched net position at 100%, scale interest rate charge by 1.2, and multiply total capital charge by 12.5 for RWA",B07 N043-N054; N083a-N083g,SURE,
+2250,"Standardised Duration Approach (standardised approach using the duration method for interest rate risk; Basel's internal models and maturity method are not used in India for Pillar 1)",B07 N013-N014; N084-N085,SURE,
+```
+
+### Five questions where the class could mislead me
+1. **Q1245 / Q1479 (Vertical disallowance %)**: `B07 N042` mentions both India's **5%** (duration method) and Basel's **10%** (maturity method); if an MCQ does not state India vs Basel explicitly, a student could pick 10% instead of 5% or vice versa.
+2. **Q1382 (Middle-band assumed yield changes)**: `B07 N035` gives only the two endpoint assumed yield changes (`1.0%` up to 1 year and `0.6%` above 7.3 years) and assumes the exam gives middle-band shocks; if a question omits the shock table, the student cannot look up intermediate bands from the class alone.
+3. **Q1799 (Scaling factors & April 2027 transition)**: `B07 N067-N072` teaches both the current scaling factors (`1.2` interest rate / `2.0` equity / `1.1` forex) and the April 2027 Simplified Standardised Approach factors (`1.3 / 3.5 / 1.2` and forex actual-only); mixing up which regime applies to a May/June 2027 exam (which uses 31 Dec 2026 rules) could produce the wrong final RWA.
+4. **Q1799 (RWA multiplier 12.5 vs 11.11)**: `B07 N069` explicitly warns against the older `11.11` (`1/9%`) multiplier versus the current `12.5` (`1/8%`), which could trip a student reading older question banks that still expect `11.11`.
+5. **Q252 / Q452 / Q1607 (Approach naming)**: `B07 N013-N014` explains that Basel lists Standardised Measurement Method (maturity/duration) and Internal Models Approach, whereas RBI mandates only the **Standardised Duration Approach**; if a question asks generically about Basel rather than RBI/India, the student must watch whether the stem specifies RBI or Basel.
+
+### Three topics where I would lose most marks
+1. **Assumed yield change table across all 15 time bands** (`B07 N035`): only the two endpoints (`1.0%` and `0.6%`) are stated; if a numerical problem expects the student to recall intermediate time-band yield shocks without providing them, marks would be lost.
+2. **Specific risk weights for debt securities and equities under RBI's Standardised Duration Approach**: `B07` focuses heavily on general market risk (duration, vertical/horizontal disallowances) and equity `20.25%` / forex `9%`, so detailed specific-risk charge tables by issuer/residual maturity could cost marks if tested numerically.
+3. **Regime transition details (Dec 2026 vs April 2027 Simplified Standardised Approach)** (`B07 N067-N072`): applying the wrong scaling factor (`1.2` vs `1.3`) or forex base (higher of NOOPL/actual vs actual-only) on a multi-part case study would cascade into every sub-question's capital charge and RWA.
