@@ -74,7 +74,7 @@ N016 · Cash ten, border five. This is the pair that the exam likes to mix up.
 
 ## Pile five: houses
 
-N017 · And the registrar's office reports too, when somebody buys or sells immovable property like a house or land, for fifty lakh rupees or more. And here it says fifty lakh or more. So fifty exactly already counts.
+N017 · The registrar's office reports too, when somebody buys or sells immovable property, a house or a piece of land, for fifty lakh rupees or more. Mind the words, or more. A house for exactly fifty lakh is reported.
 > 6 C: "IMMOVABLE PROPERTY registered by the entity: ₹50 LAKH OR MORE"
 
 N018 · With houses, exactly counts as well. With cash it doesn't.
@@ -125,7 +125,7 @@ N029 · For a transaction, the clock starts on the day of the transaction. At ho
 N030 · For identity records, account files and business correspondence, the five-year clock starts only after the customer leaves the bank. When the account is closed, or the relationship is over, whichever is later.
 > 9 C: "IDENTITY records, account files, correspondence: 5 years AFTER the relationship ENDS or the account is CLOSED, whichever is LATER"
 
-N031 · A customer opened his account in twenty fifteen. A transaction in March twenty twenty-two. He closed the account in June twenty twenty-seven. Until when do you keep the slip? And until when the copy of his passport?
+N031 · A customer opened his account in twenty fifteen. A transaction in March twenty twenty-two. He closed the account in June twenty twenty-seven. How long do you keep the slip? And how long the copy of his passport?
 > 9 C: "Opened 2015 · transaction March 2022 · closed June 2027 → slip until? identity until?" · H: 18 s
 
 N032 · The slip until March twenty twenty-seven. The passport copy until June twenty thirty-two.
@@ -149,7 +149,7 @@ N036 · Houses go only every quarter. By the fifteenth of the month after the qu
 N037 · And suspicion waits for no fifteenth. Promptly. Many books still print seven working days, but that has been struck out since October twenty twenty-three.
 > 10 C: "SUSPICIOUS: PROMPTLY · ✗ 'within 7 working days' (removed 17 October 2023)"
 
-N038 · An old case asks, the report went after twenty-five days, by how many days was it late? The old answer key said, twenty-five minus seven, eighteen days. Today one would say, it wasn't prompt, and each day of delay counts by itself.
+N038 · An old case asks, the report went after twenty-five days, by how many days was it late? The old answer key said, twenty-five minus seven, eighteen days. Today we would say, it wasn't prompt, and each day of delay counts by itself.
 > 10 C: "Old: 25 − 7 = 18 days late · Today: not PROMPT · RULE 8(4): each day of delay = separate violation"
 
 N039 · Yusuf writes the short names on the piles. C-T-R is the cash transaction report. N-T-R is for the non-profit organisations. C-C-R is for counterfeit currency. S-T-R is the suspicious transaction report. And the longest is for the border. C-B-W-T-R, cross-border wire transfers.

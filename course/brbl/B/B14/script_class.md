@@ -14,7 +14,7 @@
 N001 · Look, says Jacinta. Here it says, sent. Eleven past two. And the ice man says he has nothing, and without money there's no ice. Nikhil looks at the display, then at the clock. So where is it now?
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module B · May / June 2027 · rules up to 31 December 2026"
 
-N002 · With a cheque one could at least have looked under the table.
+N002 · With a cheque you could at least have looked under the table.
 > 1 S: a phone showing a payment as sent
 
 N003 · Between two telephones lies a machine that nobody at the harbour has ever seen. And of course there's an Act for it, the Payment and Settlement Systems Act. It's young, it is short, and it asks above all, who may run such a machine at all?
@@ -41,13 +41,13 @@ N008 · And the stock exchange in Mumbai, where money flows every second: does t
 N009 · No. It is expressly left out.
 > 2 C: "✗ stock exchanges and their clearing corporations excluded"
 
-N010 · And in GIFT City it isn't the RBI that decides, once again, but the authority there.
+N010 · And in GIFT City it isn't the RBI that decides. Once again it is IFSCA.
 > 2 C: "IFSC: IFSCA, not RBI (s. 34B)"
 
 N011 · And who is a bank here? The usual ones. And cooperative banks too, and even the post office savings bank.
 > 2 C: "BANK includes: scheduled bank · banking company · CO-OPERATIVE bank · POST OFFICE SAVINGS BANK · others notified by RBI"
 
-N012 · A small case mixed two Acts. Two lines across a cheque, account payee. Which Act is that from? And the picture of the cheque that travels to Chennai?
+N012 · A small case mixed two Acts. Two lines across a cheque, account payee. Which Act is that from? And the picture of the cheque that travels to Chennai, cheque truncation, CTS?
 > 2 C: "CROSSING → which Act? · CHEQUE TRUNCATION → which Act?" · H: 8 s
 
 N013 · The two lines, the Negotiable Instruments Act. The journey of the picture, the Payment and Settlement Systems Act.
@@ -56,10 +56,10 @@ N013 · The two lines, the Negotiable Instruments Act. The journey of the pictur
 
 ## One by one, or all together
 
-N014 · Now to Jacinta's money. There are two kinds of machines. The first one takes each order alone, and settles it at once, in full. Gross settlement.
+N014 · Now to Jacinta's money. There are two ways to settle. The first one takes each payment alone, and settles it at once, in full. That is gross settlement. RTGS works like this. The G in it stands for gross.
 > 3 C: "GROSS SETTLEMENT: each instruction SEPARATELY · example: RTGS"
 
-N015 · The second one collects. For half an hour, all payments lie in one pot. And at the end, one only works out who still owes what to whom. That is netting.
+N015 · The second way collects. For some time, all payments lie in one pot. At the end, the system works out only who still owes how much to whom. That is netting. NEFT, UPI and cheque clearing work like this.
 > 3 C: "NETTING: set off or adjust obligations among participants → pay only the DIFFERENCE · NEFT, UPI, cheque clearing"
 
 N016 · Our bank must pay the bank in Udupi forty lakh. And the bank in Udupi must pay us thirty-one lakh. Gross, how much money moves altogether?
@@ -107,10 +107,10 @@ N028 · And if somebody disputes whether it's really so dangerous? Who has the l
 N029 · The RBI.
 > 4 C: "RBI"
 
-N030 · Against this there's the central counterparty, who sits down in the middle. To each seller he is the buyer. To each buyer he is the seller. If one falls, he pays.
+N030 · Against this there's the central counterparty, who sits down in the middle. For each seller he becomes the buyer. For each buyer he becomes the seller. The law has a word for stepping in like this, novation. If one side fails, he pays.
 > 4 C: "CENTRAL COUNTERPARTY (CCP): buyer to every seller, seller to every buyer · by NOVATION"
 
-N031 · A trade repository is something quite different, a big notebook in which one only writes down who has made which bet with whom. It pays nothing. It only remembers.
+N031 · A trade repository is something quite different, a big notebook that only writes down who has made which bet with whom. It pays nothing. It only remembers.
 > 4 C: "TRADE REPOSITORY: collects, stores and disseminates DATA on derivatives and financial transactions"
 
 N032 · Bets, you say? Contracts about tomorrow, whose value hangs on something else, on interest, on a currency, on a share price. What are they called?
@@ -176,7 +176,7 @@ N049 · And if the RBI says no to Solomon? It must give him its reasons in writi
 N050 · It can also take an authorisation away later. Again, first it hears him. Except when it's about monetary policy.
 > 6 C: "REVOCATION: hearing first · EXCEPT in the interest of MONETARY POLICY"
 
-N051 · And then he may complain. To whom? Not to a court, but to the Central Government. Within thirty days.
+N051 · And then he may appeal. To whom? Not to a court, but to the Central Government. Within thirty days. And the Government tries to decide in three months.
 > 6 C: "APPEAL: to the CENTRAL GOVERNMENT within 30 DAYS · it aims to decide in 3 MONTHS"
 
 
@@ -191,7 +191,7 @@ N053 · Question one. It has already begun, and says, we'll ask the RBI later. A
 N054 · No. First the authorisation.
 > 7 C: "✗ s. 4"
 
-N055 · Question two. The RBI refuses. The letter is dated the second of June, and arrived on the fifth. Until when may the firm appeal, counted from the fifth?
+N055 · Question two. The RBI refuses. The letter is dated the second of June, and arrived on the fifth. By when may the firm appeal, counted from the fifth?
 > 7 C: "2. Refusal received 5 June → appeal by?" · H: 8 s
 
 N056 · Until the fifth of July. To the Central Government.

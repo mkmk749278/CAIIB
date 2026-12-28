@@ -17,7 +17,7 @@ N001 · Winnings from the lottery. Money from horse races. Forbidden magazines. 
 N002 · Have you won, asks Leelavathi? No. Then all is well. This class is a fence with doors in it. Some doors stand open. Some have a lock. And in front of them stands one who's allowed to open, and that is us.
 > 1 S: a long fence with several doors
 
-N003 · Thirty old questions. And three of them ask only for one number, which section lets the RBI look into our books. Keep your ears open for that.
+N003 · Three of the old questions ask only for one number, which section lets the RBI look into our books. Keep your ears open for that.
 > 1 C: "FEMA: what is FREE · what needs LEAVE · the AUTHORISED PERSON"
 
 
@@ -41,7 +41,7 @@ N008 · The Act also says who can open the whole fence for a time, in the public
 N009 · The Central Government. The RBI doesn't report to Parliament.
 > 2 C: "CENTRAL GOVERNMENT, by notification · laid before each House for 30 session days"
 
-N010 · And there's one place in Gujarat where the RBI's word under this Act doesn't count. In GIFT City, another authority has its powers.
+N010 · And there's one place in Gujarat where the RBI does not use these powers. In GIFT City, they belong to IFSCA, the International Financial Services Centres Authority.
 > 2 C: "IFSC (GIFT City): powers of RBI under FEMA → IFSCA (since 1 October 2020)"
 
 
@@ -74,7 +74,7 @@ N018 · Never, ask first, or up to a limit. Which list has the lottery?
 N019 · The first. Never.
 > 3 C: "SCHEDULE I"
 
-N020 · And a donation from abroad to a school here? By its kind it's a current payment. But for this money there's an Act of its own, from twenty ten.
+N020 · And a donation from abroad to a school here? By its kind it's a current payment. But this money has an Act of its own, the Foreign Contribution Regulation Act of twenty ten, FCRA.
 > 3 C: "Foreign DONATION to an NGO: CURRENT account · plus FCRA, 2010 (Foreign Contribution Regulation Act)"
 
 
@@ -101,7 +101,7 @@ N026 · The Central Government.
 N027 · Once a loan is allowed, nobody can stop you from paying the instalments. That stands in the Act itself.
 > 4 C: "NO restriction on: AMORTISATION of loans · DEPRECIATION of direct investments, in the ordinary course"
 
-N028 · And suppose Alwyn comes home in twenty years. He has a flat in Muscat, and shares. Must he sell?
+N028 · And suppose Alwyn comes home after twenty years. He has a flat in Muscat, and shares. Must he sell them?
 > 4 C: "Returning Indian with a flat and shares bought while abroad → must sell?" · H: 5 s
 
 N029 · No. What he bought while he lived outside he may keep. The same holds for what he inherited from somebody who lives outside.

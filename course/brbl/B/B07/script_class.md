@@ -47,8 +47,8 @@ N010 · And the cheque is a special bill. The drawee is always a bank, and it is
 N011 · Even without paper. A cheque written on a computer with an electronic signature is one. And so is a truncated cheque, the picture of a paper cheque that stayed behind.
 > 2 C: "+ ELECTRONIC CHEQUE · + electronic image of a TRUNCATED CHEQUE"
 
-N012 · Who is allowed to stop the paper cheque in clearing and send only its electronic image? The clearing house, the paying bank, or the collecting bank.
-> 2 C: "TRUNCATION: by the clearing house, or the paying or collecting bank"
+N012 · Who may keep the paper back and send only its picture? The clearing house may. And so may a bank, the paying bank as well as the collecting bank.
+> 2 C: "TRUNCATION (s. 6): CLEARING HOUSE ✓ · PAYING bank ✓ · COLLECTING bank ✓"
 
 N013 · Before we move on, let us test that 'without an if' rule from notes and bills. I pay when my daughter marries, or I pay when my old father dies — which of the two is without an if?
 > 2 C: "'when my daughter marries' or 'when my father dies' → which is unconditional?" · H: 7 s

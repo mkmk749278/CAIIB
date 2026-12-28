@@ -17,7 +17,7 @@ N001 · Jacinta doesn't put the cheque down. She holds it up like a fish of fort
 N002 · And while we are at it, says Jacinta, my cousin Alwyn is flying to Muscat tomorrow for work. Can he keep his account here?
 > 1 S: an envelope with a foreign stamp, a cheque in dollars
 
-N003 · Two questions, says Leelavathi, and one Act for both. Whoever knows only five of its words can answer nearly every question from this chapter. Thirty-one old ones we have, and most of them ask just two things. Who lives here? And what kind of payment is it?
+N003 · Two questions, says Leelavathi, and one Act for both. Whoever knows only five of its words can answer nearly every question from this chapter. Most of them ask just two things. Who lives here? And what kind of payment is it?
 > 1 C: "FEMA, 1999: WHO is resident? · WHAT KIND of transaction?"
 
 
@@ -77,7 +77,7 @@ N019 · And promissory notes aren't securities. Except those of the Government.
 
 ## Alwyn and the hundred and eighty-two days
 
-N020 · Now the cousin. Who's a person resident in India? First one counts days. More than one hundred eighty-two days in India, in the financial year before.
+N020 · Now the cousin. Who's a person resident in India? First we count days. More than one hundred eighty-two days in India, in the financial year before.
 > 4 C: "PERSON RESIDENT IN INDIA: MORE THAN 182 DAYS in India in the PRECEDING financial year"
 
 N021 · Each word there is a trap. More than. So exactly one hundred eighty-two, is that enough?
@@ -89,10 +89,10 @@ N022 · No. One hundred eighty-three days or more.
 N023 · And in the year before. Not in this one.
 > 4 C: "PRECEDING year, ✗ not the current one"
 
-N024 · Then Alwyn is resident? He was here for two hundred and ten days last year. Nikhil already nods. Wait, says Leelavathi. After the days, one asks a second thing. Why is he going?
+N024 · Then Alwyn is resident? He was here for two hundred and ten days last year. Nikhil already nods. Wait, says Leelavathi. After the days comes a second question. Why is he going?
 > 4 C: "Second test: the INTENTION"
 
-N025 · Whoever goes away to work there, or for a business, or without knowing for how long, is no longer resident here. From the day on which he goes.
+N025 · If he leaves to work there, or to do business there, or without knowing for how long, he is no longer resident here. From the very day he leaves.
 > 4 C: "Left India for EMPLOYMENT · BUSINESS · UNCERTAIN stay → NOT resident, whatever the days"
 
 N026 · So Alwyn, with his two hundred and ten days, on the plane to Muscat?

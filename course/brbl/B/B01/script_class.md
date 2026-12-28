@@ -131,7 +131,7 @@ N035 · Rigorous.
 
 ## Why is it so hard to get out?
 
-N036 · Normally the State must prove everything. Here it's turned round. If somebody is charged with laundering, the court shall presume that the money comes from crime. He must show the opposite.
+N036 · In most crimes, the State must prove everything. Here, section twenty-four turns that round. If somebody is charged with laundering, the court shall presume that the money comes from crime. He has to show that it does not.
 > 6 C: "s. 24, BURDEN OF PROOF: person CHARGED under s. 3 → court SHALL PRESUME"
 
 N037 · For anybody else in whose hands the money is, the court may presume it. Shall for the accused, may for the others. This one word is the whole question.
@@ -185,7 +185,7 @@ N051 · Thirty days.
 
 ## When the officer makes the mistake
 
-N052 · The law is hard, so it also watches the officers. Somebody searches a house without writing down why. Up to two years, or fifty thousand rupees, or both.
+N052 · The law is hard on people, so it also watches the officers. Under section sixty-two, an officer who searches a house without writing down his reasons can himself get up to two years, or a fine of fifty thousand rupees, or both.
 > 8 C: "s. 62: search or arrest WITHOUT recorded reasons → up to 2 years, or ₹50,000, or both"
 
 N053 · The same for somebody who out of spite tells lies, so that another person is arrested. But the court may take it up only if the Central Government agrees, within ninety days.
@@ -230,7 +230,7 @@ N064 · Question three. The highest punishment?
 N065 · Ten years, and a fine.
 > 9 C: "10 years rigorous + fine"
 
-N066 · Question four. Until when must the complaint be with the Adjudicating Authority?
+N066 · Question four. By when must the complaint be with the Adjudicating Authority?
 > 9 C: "4. Attached 1 March → complaint by?" · H: 8 s
 
 N067 · By the thirty-first of March. Thirty days.

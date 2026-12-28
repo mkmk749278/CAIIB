@@ -143,7 +143,7 @@ N038 · Rules must be laid before Parliament, for thirty days.
 
 ## Who helps whom?
 
-N039 · One office alone wouldn't manage it. So the Act says who must help. Customs, income tax, police, the RBI, SEBI, and the stock exchanges.
+N039 · No single office can do this alone. So section fifty-four says who must help: customs, income tax, the police, the RBI, SEBI and the stock exchanges.
 > 7 C: "s. 54: officers of customs, narcotics, income tax, police, RBI, SEBI, stock exchanges ASSIST"
 
 N040 · If F-I-U sees something that breaks another law, tax for instance, it must pass it on. Not may.

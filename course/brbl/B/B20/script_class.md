@@ -41,10 +41,10 @@ N008 · Crystallisation.
 N009 · Which charges must be registered? Mortgage? Hypothecation? Pledge? Abroad too?
 > 2 C: "Must be registered: mortgage? hypothecation? PLEDGE? assets ABROAD? trademarks?" · H: 7 s
 
-N010 · All of them. In India and outside, things that one can touch and things that one can't.
+N010 · All of them. In India and outside, things that you can touch and things that you can't.
 > 2 C: "ALL · tangible or INTANGIBLE · in or OUTSIDE India"
 
-N011 · Old books say that a pledge needn't be registered. That was the Act of nineteen fifty-six. It's over.
+N011 · Old books say that a pledge does not have to be registered. That was the Act of nineteen fifty-six. It's over.
 > 2 C: "✗ old: pledge exempt (Act of 1956, s. 125)"
 
 N012 · There's one small exception. A bank borrows from the RBI and gives security for it. That need not be registered.
@@ -65,7 +65,7 @@ N015 · Leelavathi takes the calendar off the nail. Let's say the company signs 
 N016 · Thirty days. This number alone was asked more than ten times.
 > 3 C: "30 DAYS from CREATION · normal fee"
 
-N017 · So until the fourth of April. If the company has slept, there are thirty more days, with a higher fee. And then sixty more, but then it really costs, by the size of the loan.
+N017 · So up to the fourth of April. If the company forgets, there are thirty more days, with a higher fee. And then sixty more, but then it really costs, by the size of the loan.
 > 3 C: "+30 days: ADDITIONAL fee · +60 days: AD VALOREM fee"
 
 N018 · How many days altogether?
@@ -149,13 +149,13 @@ N041 · Is the loan itself gone then?
 N042 · No. The debt remains. Only the security is void against the liquidator.
 > 5 C: "✗ s. 77(4): the DEBT stays valid"
 
-N043 · If one registers late, but still within the hundred and twenty days? And in between another bank got a right on the store. Who comes first?
+N043 · And if the company registers late, but still within the hundred and twenty days? In between, another bank got a right on the store. Who comes first?
 > 5 C: "Filed LATE · another right acquired in between → first?" · H: 7 s
 
 N044 · The other one. Being late must not harm anybody who came in the meantime.
 > 5 C: "rights acquired BEFORE actual registration are SAFE"
 
-N045 · And the penalty? Five lakh for the company, fifty thousand for each officer who is to blame. Who lies in it on purpose is punished for fraud.
+N045 · And the penalty? Five lakh for the company, fifty thousand for each officer who is to blame. If somebody lies in it on purpose, that is fraud, and it is punished as fraud.
 > 5 C: "s. 86: company ₹5 LAKH · officer in default ₹50,000 · wilful false information: FRAUD, s. 447"
 
 N046 · Besides the Registrar there's another register, for all borrowers and not only for companies. The central registry, called CERSAI. Old books say thirty days there too. This time limit was removed in January twenty twenty.

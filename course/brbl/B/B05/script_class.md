@@ -11,7 +11,7 @@
 
 ## A man with a folder before his face
 
-N001 · Do you know him, asks Leelavathi, and she turns the newspaper round? One sees only a folder, two hands and a very good watch.
+N001 · Do you know him, asks Leelavathi, and she turns the newspaper round. The photo shows only a folder, two hands and a very good watch.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module B · May / June 2027 · rules up to 31 December 2026"
 
 N002 · His flat was attached last year. We've learnt how that begins. But how does it end? Who decides whether he gets it back?
@@ -23,7 +23,7 @@ N003 · Today we go along with him, from one door to the next. There are five do
 
 ## The judgment above the door
 
-N004 · Many people had gone to the Supreme Court and said, this Act is too hard. That the accused must prove his innocence. That one hardly gets bail. That one must answer the officer. This can't be right.
+N004 · Many people had gone to the Supreme Court and said, this Act is too hard. The accused must prove his innocence. He hardly gets bail. He must answer the officer. This can't be right.
 > 2 C: "Challenge: PMLA violates fundamental rights?"
 
 N005 · On the twenty-seventh of July twenty twenty-two, three judges decided. The case is called Vijay Madanlal Choudhary against Union of India.
@@ -35,7 +35,7 @@ N006 · Did they strike the Act down, or leave it?
 N007 · They left it standing. The offence, the attachment, the arrest, the burden of proof, the hard bail, and the statements before the officer.
 > 2 C: "UPHELD: s. 3 offence · s. 5 attachment · s. 19 arrest · s. 24 burden of proof · s. 45 bail · s. 50 statements"
 
-N008 · But they said one sentence that helps the accused. Without the first crime there is no laundering. If he is finally acquitted of the first crime, then he can't be punished for having washed its money.
+N008 · But they said one sentence that helps the accused. The first crime, the one that brought the money, is called the predicate offence. Without it there is no laundering. If he is finally acquitted of the predicate offence, he cannot be punished for laundering its money.
 > 2 C: "Finally DISCHARGED or ACQUITTED of the SCHEDULED OFFENCE → no money laundering offence"
 
 N009 · A man is charged with cheating and with laundering. The cheating case ends for good with an acquittal. What becomes of the second?
@@ -98,7 +98,7 @@ N024 · And may the officer of the Directorate simply arrest him? Not on a mere 
 N025 · And then a clock runs. Within twenty-four hours, he must stand before a judge. The journey time to the court is excluded.
 > 5 C: "Before the court within 24 HOURS, excluding the journey"
 
-N026 · He was arrested at eight in the evening. The road to the court took three hours. Until when at the latest?
+N026 · He was arrested at eight in the evening. The road to the court took three hours. By when must he stand before the court?
 > 5 C: "Arrest 8 PM · journey 3 hours → latest?" · H: 9 s
 
 N027 · Eleven at night on the next day.
@@ -131,7 +131,7 @@ N033 · It should be done in six months. That is a goal, not a deadline.
 N034 · And whoever isn't satisfied with the Tribunal's order goes to the High Court. Sixty days. And if there's a good reason, sixty more.
 > 7 C: "HIGH COURT (s. 42): 60 DAYS + up to 60 more for sufficient cause"
 
-N035 · And here is the finest trap in this class. At the High Court, one may argue about the law, and also about the facts.
+N035 · And here is the finest trap in this class. At the High Court, you may argue about the law, and also about the facts.
 > 7 C: "s. 42 PMLA: question of LAW OR FACT"
 
 N036 · In another Act, FEMA, about foreign money, it's only about the law. The exam likes to set the two side by side.
