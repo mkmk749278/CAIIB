@@ -67,7 +67,7 @@ Sweeps: every readable quote stands on the official page. EPF wage ceiling ₹25
 | Universal bank ₹1,000 crore stands in the Directions of 28 Nov 2025, not new since 3 Dec 2026 | RBI id 13168, para 14 | IE & IFS C05 (card) |
 | Rediscounting NBFC bills: all commercial vehicles, not only light ones | RBI id 13156 | IE & IFS D03, PPB B17b, ABM C13 |
 | FEMA has one crime (hidden foreign assets, s. 13(1C)) | FEMA s. 13(1C), as BRBL B13b | PPB A11 |
-| SNRR account: no business in India needed since June 2026 | as BFM A17 N033 | BFM AR (**the public video still says it: note for description / pinned comment, ask the owner**) |
+| SNRR account: no business in India needed since June 2026 | as BFM A17 N033 | BFM AR (the public video says the old rule at 9:29: correction comment posted 28 Dec 2026 with the owner's yes; the owner pins it) |
 | TReDS: five participants, with insurers and the credit guarantee trust | TReDS Directions 2026, Id 13526, para 12 | PPB B24 |
 
 Not mended, both right: 3 working days (today) and 5 calendar days (electronic frauds from 1 Jan 2027) in BRBL A12, RBWM C03, PPB A07b, C05c; NEFT with cash up to ₹50,000 for a walk-in customer (BFM C04b) and no cash from ₹50,000 upwards (BRBL B07, PPB A04b).
