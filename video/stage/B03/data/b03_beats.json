@@ -1,0 +1,1033 @@
+{
+  "beats": [
+    {
+      "t": 0.5,
+      "band": 3,
+      "line_id": "N001",
+      "word": "Picture",
+      "what": "two_spread: Two Branches \u00b7 Same Average"
+    },
+    {
+      "t": 14.1,
+      "band": 3,
+      "line_id": "N002",
+      "word": "Branch",
+      "what": "two_spread_q: Same Mean \u20b95,000 \u00b7 Which Is Riskier?"
+    },
+    {
+      "t": 31.37,
+      "band": 3,
+      "line_id": "N003",
+      "word": "If",
+      "what": "two_cards: Branch B Swings Wider"
+    },
+    {
+      "t": 55.26,
+      "band": 3,
+      "line_id": "N004",
+      "word": "Keep",
+      "what": "single_card: Get Ready"
+    },
+    {
+      "t": 70.98,
+      "band": 3,
+      "line_id": "N005",
+      "word": "First,",
+      "what": "choice_q: Quick Check \u00b7 1 of 2"
+    },
+    {
+      "t": 84.26,
+      "band": 3,
+      "line_id": "N006",
+      "word": "Sensitivity,",
+      "what": "choice_q: Quick Check \u00b7 2 of 2"
+    },
+    {
+      "t": 95.0,
+      "band": 3,
+      "line_id": "N007",
+      "word": "Capital.",
+      "what": "single_card: Why Today Matters"
+    },
+    {
+      "t": 102.5,
+      "band": 3,
+      "line_id": "N008",
+      "word": "An",
+      "what": "single_card: Warm-Up"
+    },
+    {
+      "t": 116.02,
+      "band": 3,
+      "line_id": "N009",
+      "word": "Five",
+      "what": "steps: Warm-Up \u00b7 Average"
+    },
+    {
+      "t": 126.36,
+      "band": 3,
+      "line_id": "N013",
+      "word": "Start",
+      "what": "single_card: Chapter 1 \u00b7 Mean"
+    },
+    {
+      "t": 139.49,
+      "band": 3,
+      "line_id": "N014",
+      "word": "Five.",
+      "what": "steps: Branch A \u00b7 Mean on Calculator"
+    },
+    {
+      "t": 149.48,
+      "band": 3,
+      "line_id": "N015",
+      "word": "The",
+      "what": "single_card: The Mean Formula"
+    },
+    {
+      "t": 156.8,
+      "band": 3,
+      "line_id": "N016",
+      "word": "Now,",
+      "what": "table: Deviation = Value \u2212 Mean"
+    },
+    {
+      "t": 168.62,
+      "band": 3,
+      "line_id": "N017",
+      "word": "Four",
+      "what": "table: Branch A \u00b7 Deviations (Mean = 5)"
+    },
+    {
+      "t": 179.34,
+      "band": 3,
+      "line_id": "N018",
+      "word": "Now",
+      "what": "table: Add the Five Deviations"
+    },
+    {
+      "t": 186.86,
+      "band": 3,
+      "line_id": "N019",
+      "word": "Zero.",
+      "what": "table: Deviations Always Cancel"
+    },
+    {
+      "t": 197.2,
+      "band": 3,
+      "line_id": "N020",
+      "word": "So",
+      "what": "two_cards: Why We Square Deviations"
+    },
+    {
+      "t": 206.98,
+      "band": 3,
+      "line_id": "N021",
+      "word": "Two",
+      "what": "single_card: Quick Check \u00b7 1 of 2"
+    },
+    {
+      "t": 216.16,
+      "band": 3,
+      "line_id": "N022",
+      "word": "Twenty,",
+      "what": "single_card: Quick Check \u00b7 2 of 2"
+    },
+    {
+      "t": 227.38,
+      "band": 3,
+      "line_id": "N023",
+      "word": "Zero.",
+      "what": "single_card: Always Zero"
+    },
+    {
+      "t": 229.02,
+      "band": 3,
+      "line_id": "N024",
+      "word": "Deviation",
+      "what": "single_card: Chapter 1 Anchor"
+    },
+    {
+      "t": 238.34,
+      "band": 3,
+      "line_id": "N025",
+      "word": "Since",
+      "what": "single_card: Chapter 2 \u00b7 Variance & SD"
+    },
+    {
+      "t": 245.26,
+      "band": 3,
+      "line_id": "N026",
+      "word": "Back",
+      "what": "table: Branch A \u00b7 Square the Deviations"
+    },
+    {
+      "t": 252.04,
+      "band": 3,
+      "line_id": "N027",
+      "word": "One.",
+      "what": "table: Sign Goes Away"
+    },
+    {
+      "t": 261.34,
+      "band": 3,
+      "line_id": "N028",
+      "word": "Next,",
+      "what": "table: Add the Five Squares"
+    },
+    {
+      "t": 279.78,
+      "band": 3,
+      "line_id": "N029",
+      "word": "Ten.",
+      "what": "steps: Branch A \u00b7 Variance"
+    },
+    {
+      "t": 291.32,
+      "band": 3,
+      "line_id": "N030",
+      "word": "Once",
+      "what": "single_card: Key Definition"
+    },
+    {
+      "t": 296.56,
+      "band": 3,
+      "line_id": "N031",
+      "word": "Now",
+      "what": "single_card: Watch the Unit"
+    },
+    {
+      "t": 307.5,
+      "band": 3,
+      "line_id": "N032",
+      "word": "Thousands",
+      "what": "two_cards: Variance Sits in Squared Units"
+    },
+    {
+      "t": 318.8,
+      "band": 3,
+      "line_id": "N032a",
+      "word": "Watch",
+      "what": "single_card: Exam Trap"
+    },
+    {
+      "t": 331.8,
+      "band": 3,
+      "line_id": "N032b",
+      "word": "Keep",
+      "what": "two_cards: Variance vs Standard Deviation"
+    },
+    {
+      "t": 349.04,
+      "band": 3,
+      "line_id": "N033",
+      "word": "So",
+      "what": "steps: Standard Deviation (SD / \u03c3)"
+    },
+    {
+      "t": 358.26,
+      "band": 3,
+      "line_id": "N034",
+      "word": "About",
+      "what": "steps: Branch A \u00b7 Standard Deviation"
+    },
+    {
+      "t": 365.54,
+      "band": 3,
+      "line_id": "N035",
+      "word": "Now",
+      "what": "table: Branch B \u00b7 Mean = 5"
+    },
+    {
+      "t": 374.54,
+      "band": 3,
+      "line_id": "N036",
+      "word": "Squares:",
+      "what": "table: Your Turn \u00b7 Finish Branch B"
+    },
+    {
+      "t": 397.76,
+      "band": 3,
+      "line_id": "N037",
+      "word": "The",
+      "what": "steps: Branch B \u00b7 Check"
+    },
+    {
+      "t": 407.7,
+      "band": 3,
+      "line_id": "N038",
+      "word": "Now",
+      "what": "two_cards: Opening Puzzle Solved"
+    },
+    {
+      "t": 423.02,
+      "band": 3,
+      "line_id": "N039",
+      "word": "That",
+      "what": "single_card: Why SD Measures Risk"
+    },
+    {
+      "t": 429.38,
+      "band": 3,
+      "line_id": "N040",
+      "word": "Now",
+      "what": "single_card: Your Turn \u00b7 Bond Returns (%)"
+    },
+    {
+      "t": 460.5,
+      "band": 3,
+      "line_id": "N041",
+      "word": "Check.",
+      "what": "table: Bond Returns \u00b7 Check (Mean = 1)"
+    },
+    {
+      "t": 474.22,
+      "band": 3,
+      "line_id": "N042",
+      "word": "Sum",
+      "what": "steps: Bond Returns \u00b7 Variance & SD"
+    },
+    {
+      "t": 487.12,
+      "band": 3,
+      "line_id": "N043",
+      "word": "If",
+      "what": "two_cards: Population (n) vs Sample (n \u2212 1)"
+    },
+    {
+      "t": 505.74,
+      "band": 3,
+      "line_id": "N044",
+      "word": "A",
+      "what": "single_card: Shortcut Formula"
+    },
+    {
+      "t": 513.58,
+      "band": 3,
+      "line_id": "N045",
+      "word": "Try",
+      "what": "steps: Shortcut on Bond Returns"
+    },
+    {
+      "t": 533.94,
+      "band": 3,
+      "line_id": "N045a",
+      "word": "One",
+      "what": "single_card: Exam Form \u00b7 June 2026"
+    },
+    {
+      "t": 541.42,
+      "band": 3,
+      "line_id": "N045b",
+      "word": "When",
+      "what": "steps: Probability-Weighted Formula"
+    },
+    {
+      "t": 554.92,
+      "band": 3,
+      "line_id": "N045c",
+      "word": "The",
+      "what": "single_card: Why Weight by Probability?"
+    },
+    {
+      "t": 566.02,
+      "band": 3,
+      "line_id": "N045d",
+      "word": "Example:",
+      "what": "two_cards: Worked Example \u00b7 Probabilities"
+    },
+    {
+      "t": 575.56,
+      "band": 3,
+      "line_id": "N045e",
+      "word": "Expected",
+      "what": "steps: Step 1 \u00b7 Expected Return"
+    },
+    {
+      "t": 584.84,
+      "band": 3,
+      "line_id": "N045f",
+      "word": "Deviations",
+      "what": "two_cards: Step 2 \u00b7 Deviations from 10%"
+    },
+    {
+      "t": 591.4,
+      "band": 3,
+      "line_id": "N045g",
+      "word": "Now",
+      "what": "steps: Step 3 \u00b7 Weighted Variance & SD"
+    },
+    {
+      "t": 607.28,
+      "band": 3,
+      "line_id": "N045h",
+      "word": "Watch",
+      "what": "single_card: Watch the Trap"
+    },
+    {
+      "t": 615.88,
+      "band": 3,
+      "line_id": "N045i",
+      "word": "The",
+      "what": "single_card: Same Table Works Everywhere"
+    },
+    {
+      "t": 623.94,
+      "band": 3,
+      "line_id": "N046",
+      "word": "Try",
+      "what": "single_card: Quick Check \u00b7 1 of 2"
+    },
+    {
+      "t": 634.12,
+      "band": 3,
+      "line_id": "N047",
+      "word": "Three",
+      "what": "choice_q: Quick Check \u00b7 2 of 2"
+    },
+    {
+      "t": 649.14,
+      "band": 3,
+      "line_id": "N048",
+      "word": "The",
+      "what": "single_card: Answer"
+    },
+    {
+      "t": 653.64,
+      "band": 3,
+      "line_id": "N049",
+      "word": "Hold",
+      "what": "two_cards: Chapter 2 Anchor"
+    },
+    {
+      "t": 665.32,
+      "band": 3,
+      "line_id": "N050",
+      "word": "Stretch",
+      "what": "single_card: Halfway"
+    },
+    {
+      "t": 668.46,
+      "band": 3,
+      "line_id": "N051",
+      "word": "Now",
+      "what": "single_card: Chapter 3 \u00b7 Choosing Portfolios"
+    },
+    {
+      "t": 676.15,
+      "band": 3,
+      "line_id": "N052",
+      "word": "Here",
+      "what": "choice_q: Less Risk Per Unit of Return?"
+    },
+    {
+      "t": 698.88,
+      "band": 3,
+      "line_id": "N053",
+      "word": "Q",
+      "what": "two_cards: Both Mean & SD Differ"
+    },
+    {
+      "t": 707.26,
+      "band": 3,
+      "line_id": "N054",
+      "word": "The",
+      "what": "steps: Coefficient of Variation (CV)"
+    },
+    {
+      "t": 723.44,
+      "band": 3,
+      "line_id": "N055",
+      "word": "Lower",
+      "what": "steps: Three Decision Rules"
+    },
+    {
+      "t": 737.98,
+      "band": 3,
+      "line_id": "N055a",
+      "word": "Choosing",
+      "what": "single_card: Exam Note"
+    },
+    {
+      "t": 743.18,
+      "band": 3,
+      "line_id": "N055b",
+      "word": "Watch",
+      "what": "two_cards: Don't Flip the Fraction"
+    },
+    {
+      "t": 754.52,
+      "band": 3,
+      "line_id": "N056",
+      "word": "Quick",
+      "what": "choice_q: Quick Check"
+    },
+    {
+      "t": 766.04,
+      "band": 3,
+      "line_id": "N057",
+      "word": "Twelve.",
+      "what": "single_card: Answer"
+    },
+    {
+      "t": 768.36,
+      "band": 3,
+      "line_id": "N058",
+      "word": "Now",
+      "what": "bell: The Normal Bell Curve"
+    },
+    {
+      "t": 780.02,
+      "band": 3,
+      "line_id": "N059",
+      "word": "Here",
+      "what": "bell: Three Numbers to Remember"
+    },
+    {
+      "t": 791.72,
+      "band": 3,
+      "line_id": "N060",
+      "word": "Say",
+      "what": "bell: 1 \u2192 68% \u00b7 2 \u2192 95% \u00b7 3 \u2192 99.7%"
+    },
+    {
+      "t": 799.02,
+      "band": 3,
+      "line_id": "N061",
+      "word": "Try",
+      "what": "single_card: Try It \u00b7 Branch C"
+    },
+    {
+      "t": 816.5,
+      "band": 3,
+      "line_id": "N062",
+      "word": "Two",
+      "what": "steps: Branch C \u00b7 95% Range (\u00b12 SD)"
+    },
+    {
+      "t": 827.67,
+      "band": 3,
+      "line_id": "N063",
+      "word": "One",
+      "what": "bell: Risk Managers Watch One Tail"
+    },
+    {
+      "t": 836.9,
+      "band": 3,
+      "line_id": "N063a",
+      "word": "This",
+      "what": "single_card: Downside Potential"
+    },
+    {
+      "t": 854.36,
+      "band": 3,
+      "line_id": "N064",
+      "word": "In",
+      "what": "two_cards: One-Tail Multipliers (Given in Exam)"
+    },
+    {
+      "t": 871.14,
+      "band": 3,
+      "line_id": "N065",
+      "word": "Two",
+      "what": "single_card: Quick Check \u00b7 1 of 2"
+    },
+    {
+      "t": 882.33,
+      "band": 3,
+      "line_id": "N066",
+      "word": "About",
+      "what": "choice_q: Quick Check \u00b7 2 of 2"
+    },
+    {
+      "t": 902.14,
+      "band": 3,
+      "line_id": "N067",
+      "word": "Fund",
+      "what": "steps: Fund X Wins (Lower CV)"
+    },
+    {
+      "t": 911.76,
+      "band": 3,
+      "line_id": "N068",
+      "word": "Keep",
+      "what": "single_card: Chapter 3 Anchor"
+    },
+    {
+      "t": 922.36,
+      "band": 3,
+      "line_id": "N069",
+      "word": "Now",
+      "what": "single_card: Chapter 4 \u00b7 Volatility Over Time"
+    },
+    {
+      "t": 930.14,
+      "band": 3,
+      "line_id": "N071",
+      "word": "Volatility",
+      "what": "single_card: What Is Volatility?"
+    },
+    {
+      "t": 936.38,
+      "band": 3,
+      "line_id": "N071a",
+      "word": "In",
+      "what": "single_card: In Risk Management"
+    },
+    {
+      "t": 945.48,
+      "band": 3,
+      "line_id": "N071b",
+      "word": "So",
+      "what": "two_cards: More Volatile vs Less Volatile"
+    },
+    {
+      "t": 959.88,
+      "band": 3,
+      "line_id": "N071c",
+      "word": "Some",
+      "what": "two_cards: Two Halves of Volatility"
+    },
+    {
+      "t": 971.12,
+      "band": 3,
+      "line_id": "N071d",
+      "word": "Think",
+      "what": "two_cards: Bank's Dollar Position"
+    },
+    {
+      "t": 983.0,
+      "band": 3,
+      "line_id": "N072",
+      "word": "Think",
+      "what": "choice_q: Daily 1% \u00b7 250 Trading Days"
+    },
+    {
+      "t": 1000.28,
+      "band": 3,
+      "line_id": "N073",
+      "word": "Smaller.",
+      "what": "single_card: The Square-Root-of-Time Rule"
+    },
+    {
+      "t": 1006.96,
+      "band": 3,
+      "line_id": "N074",
+      "word": "Good",
+      "what": "two_cards: Why \u221aTime? (Independent Days)"
+    },
+    {
+      "t": 1018.64,
+      "band": 3,
+      "line_id": "N075",
+      "word": "So",
+      "what": "steps: 1% Daily \u2192 Annual (250 Days)"
+    },
+    {
+      "t": 1029.12,
+      "band": 3,
+      "line_id": "N076",
+      "word": "Once",
+      "what": "single_card: Remember"
+    },
+    {
+      "t": 1033.82,
+      "band": 3,
+      "line_id": "N077",
+      "word": "Quick",
+      "what": "choice_q: Quick Test \u00b7 4 Days"
+    },
+    {
+      "t": 1042.8,
+      "band": 3,
+      "line_id": "N078",
+      "word": "It",
+      "what": "single_card: Answer"
+    },
+    {
+      "t": 1046.18,
+      "band": 3,
+      "line_id": "N079",
+      "word": "Worked",
+      "what": "steps: Worked Example \u00b7 1.2% Daily"
+    },
+    {
+      "t": 1062.38,
+      "band": 3,
+      "line_id": "N080",
+      "word": "Now",
+      "what": "single_card: Now Backwards \u00b7 Year to 10 Days"
+    },
+    {
+      "t": 1074.68,
+      "band": 3,
+      "line_id": "N081",
+      "word": "Ten",
+      "what": "steps: Your Turn \u00b7 Finish It"
+    },
+    {
+      "t": 1097.81,
+      "band": 3,
+      "line_id": "N082",
+      "word": "Point",
+      "what": "steps: Check \u00b7 Two Ways, Same Answer"
+    },
+    {
+      "t": 1112.52,
+      "band": 3,
+      "line_id": "N083",
+      "word": "If",
+      "what": "single_card: Watch the Slip"
+    },
+    {
+      "t": 1122.32,
+      "band": 3,
+      "line_id": "N084",
+      "word": "Now",
+      "what": "single_card: Many Days \u2192 1 Day"
+    },
+    {
+      "t": 1141.88,
+      "band": 3,
+      "line_id": "N085",
+      "word": "Forty-nine,",
+      "what": "steps: Check \u00b7 49 Days to 1 Day"
+    },
+    {
+      "t": 1150.04,
+      "band": 3,
+      "line_id": "N085a",
+      "word": "Scaling",
+      "what": "single_card: Exam Frequency"
+    },
+    {
+      "t": 1160.72,
+      "band": 3,
+      "line_id": "N085b",
+      "word": "Watch",
+      "what": "single_card: Typed-Answer Trap"
+    },
+    {
+      "t": 1176.7,
+      "band": 3,
+      "line_id": "N086",
+      "word": "So",
+      "what": "steps: The Three Scaling Moves"
+    },
+    {
+      "t": 1189.0,
+      "band": 3,
+      "line_id": "N087",
+      "word": "For",
+      "what": "single_card: Trading Days in a Year"
+    },
+    {
+      "t": 1200.88,
+      "band": 3,
+      "line_id": "N088",
+      "word": "And",
+      "what": "single_card: Real Banking Use"
+    },
+    {
+      "t": 1212.46,
+      "band": 3,
+      "line_id": "N089",
+      "word": "Two",
+      "what": "single_card: Quick Check \u00b7 1 of 2"
+    },
+    {
+      "t": 1225.26,
+      "band": 3,
+      "line_id": "N090",
+      "word": "Three",
+      "what": "choice_q: Quick Check \u00b7 2 of 2"
+    },
+    {
+      "t": 1242.86,
+      "band": 3,
+      "line_id": "N091",
+      "word": "True,",
+      "what": "single_card: Answer"
+    },
+    {
+      "t": 1245.78,
+      "band": 3,
+      "line_id": "N092",
+      "word": "Hold",
+      "what": "single_card: Chapter 4 Anchor"
+    },
+    {
+      "t": 1255.51,
+      "band": 3,
+      "line_id": "N092a",
+      "word": "Before",
+      "what": "single_card: Full Branch Case Study"
+    },
+    {
+      "t": 1266.42,
+      "band": 3,
+      "line_id": "N092b",
+      "word": "A",
+      "what": "single_card: Case Setup"
+    },
+    {
+      "t": 1274.46,
+      "band": 3,
+      "line_id": "N092c",
+      "word": "We'll",
+      "what": "single_card: One Unit at a Time"
+    },
+    {
+      "t": 1279.92,
+      "band": 3,
+      "line_id": "N092d",
+      "word": "Step",
+      "what": "single_card: Case \u00b7 Step 1: Unit Alpha"
+    },
+    {
+      "t": 1307.23,
+      "band": 3,
+      "line_id": "N092e",
+      "word": "Sum",
+      "what": "steps: Unit Alpha \u00b7 Check"
+    },
+    {
+      "t": 1329.48,
+      "band": 3,
+      "line_id": "N092f",
+      "word": "Step",
+      "what": "single_card: Case \u00b7 Step 2: Unit Beta"
+    },
+    {
+      "t": 1355.44,
+      "band": 3,
+      "line_id": "N092g",
+      "word": "Sum",
+      "what": "steps: Unit Beta \u00b7 Check"
+    },
+    {
+      "t": 1379.26,
+      "band": 3,
+      "line_id": "N092h",
+      "word": "Step",
+      "what": "single_card: Case \u00b7 Step 3: Unit Gamma & CV"
+    },
+    {
+      "t": 1408.62,
+      "band": 3,
+      "line_id": "N092i",
+      "word": "For",
+      "what": "steps: CV Comparison \u00b7 Alpha Wins"
+    },
+    {
+      "t": 1433.74,
+      "band": 3,
+      "line_id": "N092j",
+      "word": "Step",
+      "what": "single_card: Case \u00b7 Step 4: Pledged Shares"
+    },
+    {
+      "t": 1454.36,
+      "band": 3,
+      "line_id": "N092k",
+      "word": "The",
+      "what": "steps: Pledged Shares \u00b7 Check"
+    },
+    {
+      "t": 1466.66,
+      "band": 3,
+      "line_id": "N092l",
+      "word": "Notice",
+      "what": "single_card: Case Trap Recap"
+    },
+    {
+      "t": 1479.84,
+      "band": 3,
+      "line_id": "N093",
+      "word": "Now",
+      "what": "single_card: Exam Sprint \u00b7 Q1 of 8"
+    },
+    {
+      "t": 1501.16,
+      "band": 3,
+      "line_id": "N094",
+      "word": "Five",
+      "what": "single_card: Q1 Answer"
+    },
+    {
+      "t": 1506.48,
+      "band": 3,
+      "line_id": "N098a",
+      "word": "Two,",
+      "what": "four_opts: Q2 of 8 \u00b7 Which Are Correct?"
+    },
+    {
+      "t": 1531.08,
+      "band": 3,
+      "line_id": "N098b",
+      "word": "One",
+      "what": "single_card: Q2 Answer"
+    },
+    {
+      "t": 1538.24,
+      "band": 3,
+      "line_id": "N098c",
+      "word": "Three,",
+      "what": "four_opts: Q3 of 8 \u00b7 Which Is NOT True?"
+    },
+    {
+      "t": 1562.66,
+      "band": 3,
+      "line_id": "N098d",
+      "word": "C",
+      "what": "single_card: Q3 Answer"
+    },
+    {
+      "t": 1572.4,
+      "band": 3,
+      "line_id": "N098e",
+      "word": "Four,",
+      "what": "single_card: Q4 of 8 \u00b7 Typed Answer"
+    },
+    {
+      "t": 1603.88,
+      "band": 3,
+      "line_id": "N098f",
+      "word": "First,",
+      "what": "steps: Q4 \u00b7 Expected Return"
+    },
+    {
+      "t": 1613.58,
+      "band": 3,
+      "line_id": "N098o",
+      "word": "Next,",
+      "what": "steps: Q4 \u00b7 Variance"
+    },
+    {
+      "t": 1630.67,
+      "band": 3,
+      "line_id": "N098g",
+      "word": "Five,",
+      "what": "single_card: Q5 of 8 \u00b7 Typed Answer"
+    },
+    {
+      "t": 1649.8,
+      "band": 3,
+      "line_id": "N098h",
+      "word": "Zero",
+      "what": "steps: Q5 Answer"
+    },
+    {
+      "t": 1657.78,
+      "band": 3,
+      "line_id": "N098i",
+      "word": "Six,",
+      "what": "single_card: Q6 of 8 \u00b7 Typed Answer"
+    },
+    {
+      "t": 1674.58,
+      "band": 3,
+      "line_id": "N098j",
+      "word": "Fourteen",
+      "what": "steps: Q6 Answer"
+    },
+    {
+      "t": 1680.4,
+      "band": 3,
+      "line_id": "N098k",
+      "word": "Seven,",
+      "what": "choice_q: Q7 of 8 \u00b7 Less Risky? Need CV?"
+    },
+    {
+      "t": 1699.22,
+      "band": 3,
+      "line_id": "N098l",
+      "word": "Fund",
+      "what": "single_card: Q7 Answer"
+    },
+    {
+      "t": 1707.66,
+      "band": 3,
+      "line_id": "N098m",
+      "word": "Eight,",
+      "what": "single_card: Q8 of 8 \u00b7 Desk Case"
+    },
+    {
+      "t": 1733.78,
+      "band": 3,
+      "line_id": "N098n",
+      "word": "Ninety-three",
+      "what": "steps: Q8 Answer"
+    },
+    {
+      "t": 1745.66,
+      "band": 3,
+      "line_id": "N099",
+      "word": "Now",
+      "what": "mindmap: N099"
+    },
+    {
+      "t": 1758.26,
+      "band": 3,
+      "line_id": "N100",
+      "word": "Mean",
+      "what": "mindmap: N100"
+    },
+    {
+      "t": 1773.04,
+      "band": 3,
+      "line_id": "N101",
+      "word": "Variance",
+      "what": "mindmap: N101"
+    },
+    {
+      "t": 1792.84,
+      "band": 3,
+      "line_id": "N102",
+      "word": "Same",
+      "what": "mindmap: N102"
+    },
+    {
+      "t": 1812.74,
+      "band": 3,
+      "line_id": "N103",
+      "word": "Volatility",
+      "what": "mindmap: N103"
+    },
+    {
+      "t": 1823.86,
+      "band": 3,
+      "line_id": "N104",
+      "word": "So",
+      "what": "single_card: One Picture to Remember"
+    },
+    {
+      "t": 1833.34,
+      "band": 3,
+      "line_id": "N105",
+      "word": "And",
+      "what": "single_card: Ready for Market Risk"
+    },
+    {
+      "t": 1845.86,
+      "band": 3,
+      "line_id": "N106",
+      "word": "If",
+      "what": "single_card: Tonight's Two Sums"
+    },
+    {
+      "t": 1859.98,
+      "band": 3,
+      "line_id": "N107",
+      "word": "Next",
+      "what": "endcard: N107"
+    },
+    {
+      "t": 1875.42,
+      "band": 3,
+      "line_id": "N108",
+      "word": "That's",
+      "what": "endcard: N108"
+    }
+  ]
+}
