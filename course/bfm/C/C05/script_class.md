@@ -134,7 +134,7 @@ N040 · No, banks must hold all investments strictly in demat form. Third: can a
 N041 · Yes, since twelfth June twenty twenty-five, fixed-coupon State Government Securities up to fourteen years and at least one thousand crore rupees qualify.
 > 1 N: "1. No (non-SLR) · 2. No (demat-only)" [F15, F18]
 
-N043 · Keep the first block in one line: G-secs count for SLR, corporate and special bonds do not, everything sits in demat, and HFT lives inside FVTPL.
+N043 · G-secs count for SLR, corporate and special bonds do not. Everything sits in demat, and HFT lives inside FVTPL.
 > 1 M: Mind Map C (6 o'clock) → "Bonds → Varieties" [F18, F20, F21]
 
 ## Chapter 2 · Bond Price: Present Value of Cash Flows
@@ -199,7 +199,7 @@ N061 · Period four pays one hundred three rupees fifty paise. Divide by one poi
 N062 · Add all four: ninety-eight rupees nineteen paise. Forget to halve, and you get ninety-eight rupees twenty-two paise, the commonest wrong choice.
 > 1 B: box "₹98.19" · C: error note "Wrong (annual): ₹98.22" [F25]
 
-N063 · Your turn. Hit Take a moment with it; pause me if you need. Find its price.
+N063 · Your turn. A one-year bond, face value one hundred, pays an eight per cent coupon in two half-yearly parts, and the yield to maturity is ten per cent. Find its price.
 > 1 S: Your Turn card "FV ₹100 · C 8% (₹4/half-yr) · YTM 10% (5%/half-yr) · 2 periods" · H: 15 s
 
 N064 · Period one: four divided by one point zero five is three point eight one. Period two: one hundred four divided by one point zero five twice is ninety-four point three three.
@@ -217,7 +217,7 @@ N067 · At par. Second: for a five-year semi-annual bond yielding nine percent, 
 N068 · Four point five percent across ten half-yearly periods.
 > 1 N: "1. Par · 2. 4.5% for 10 periods" [F25, F26]
 
-N069 · Keep the pricing rule sharp: price and yield sit on a see-saw, and semi-annual means halve the rate and double the periods.
+N069 · Price and yield sit on a see-saw. And semi-annual means halve the rate and double the periods; most wrong answers come from forgetting one of the two.
 > 1 M: Mind Map C (6 o'clock) → "Bonds → Price" [F25, F26]
 
 ## Chapter 3 · Yields, Accrued Interest, Clean vs Dirty Price, and Spreads
@@ -321,7 +321,7 @@ N094 · Thirty over three hundred sixty. Third: should a bank capitalise broken-
 N095 · No, RBI requires broken-period interest to be expensed to Profit and Loss.
 > 1 N: "1. Clean · 2. 30/360 · 3. No (expense to P&L)" [F29, F30, F31]
 
-N096 · Hold the trading rule in one line: quote clean, settle dirty on thirty over three sixty for G-secs, and expense broken-period interest to Profit and Loss.
+N096 · Quote clean, settle dirty on thirty over three sixty for G-secs, and expense broken-period interest to Profit and Loss.
 > 1 M: Mind Map C (6 o'clock) → "Bonds → Yield (CY, YTM, Clean/Dirty, Spread)" [F29, F30, F31]
 
 ## Chapter 4 · Yield Curve Shapes and Bond Risks
@@ -359,13 +359,13 @@ N106 · Lower, because an inverted curve slopes downward. Second: which sovereig
 N107 · Zero-coupon bonds or STRIPS, because they pay no interim coupons.
 > 1 N: "1. Lower · 2. Zero-coupon / STRIPS ✓" [F6, F7, F33, F34]
 
-N108 · Keep the curve rule simple: even sovereign bonds carry rate, reinvestment, and liquidity risk, and the curve maps yields across time.
+N108 · So even sovereign bonds carry rate, reinvestment, and liquidity risk, and the curve maps yields across time.
 > 1 M: Mind Map C (6 o'clock) → "Bonds → Yield Curve & Risks" [F33, F34]
 
 N108a · Now give Meera one linked trade where every number feeds the next. She buys ten crore rupees face value of an eight point one zero percent G-sec, paid half-yearly, two years left, at a clean price of ninety-eight, forty days after its last coupon.
 > 1 S: case board "Meera · ₹10 cr FV · 8.10% G-sec · half-yearly · 2 y left · clean 98.00 · 40 days after coupon" [F28, F30]
 
-N108b · Step one: what is its current yield? Work it on your own first; the pause button is yours.
+N108b · Step one: what is its current yield?
 > 1 N: "Step 1: current yield?" [F27] · H: 8 s
 
 N108c · Eight point one zero divided by ninety-eight, times one hundred: eight point two seven percent, above the coupon because it trades at a discount.
@@ -422,7 +422,7 @@ N108s · Question five: what is reconstitution in G-secs?
 N108t · Reassembling stripped coupons and principal back into the original bond on e-Kuber.
 > 1 N: "STRIPS → back into the original bond (e-Kuber) ✓" [F7]
 
-N108u · Question six, no options: a nine percent G-sec quotes a clean price of one hundred two rupees fifty paise, sixty days after its coupon. What is its dirty price per hundred? Your calculator, your pace; pause whenever you need to.
+N108u · Question six, no options: a nine percent G-sec quotes a clean price of one hundred two rupees fifty paise, sixty days after its coupon. What is its dirty price per hundred?
 > 1 N: "9% G-sec · clean 102.50 · 60 days · dirty = ?" [F30] · H: 12 s
 
 N108v · One hundred four rupees. Nine times sixty divided by three hundred sixty is one rupee fifty paise of accrued interest, added to clean price.
@@ -445,6 +445,6 @@ N114 · One practice sum before next time: a seven point two percent G-sec quote
 N115 · And carry this teaser into next class: two three-year bonds both yield eight percent, one with annual coupons and one with zero coupons. When rates jump one percent, we will see which one falls more.
 > 1 S: preview card "3-y 8 % coupon bond vs 3-y zero, both at 8 % · rates +1 % → which falls more?"
 
-N116 · From coupon to curve, the bond book is open. Stretch your legs, and bring that dirty price with you when we meet again on OfficerOS.
+N116 · You can price a bond now with a basic calculator. Do that dirty price before the next class; we begin with it.
 > 1 S: closing notebook card · H: 2 s
 

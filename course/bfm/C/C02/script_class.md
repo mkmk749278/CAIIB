@@ -19,7 +19,7 @@
 
 ## Warm-up
 
-N001 · Four p.m. at Deccan Bank's Mumbai treasury desk. The bank is short five hundred crore rupees overnight, while across town, Godavari Textiles holds spare cash it wants to park for three months.
+N001 · Deccan Bank is short five hundred crore rupees overnight. Across town, Godavari Textiles holds spare cash it wants to park for three months.
 > 0 C: rule-version card ("as at 31 December 2026") · 1 S: notebook page; title "Money-market instruments"
 
 N002 · Do Deccan Bank and Godavari Textiles walk into the same money-market rung, or two completely different rungs?
@@ -141,7 +141,7 @@ N036a · Third, under the November twenty twenty-six rules, can a corporate comp
 N037 · No. A company may only lend there.
 > 1 N: "No: lend only ✓" [F4]
 
-N038 · Keep that unsecured rung crisp: Call is overnight, Notice two to fourteen days, Term fifteen days to one year.
+N038 · Call is overnight, Notice two to fourteen days, Term fifteen days to one year. That's the whole unsecured side.
 > 1 S: chapter summary card fills; previous notes dim [F1–F3, F12]
 
 N038a · Commercial and Small Finance Banks set Board caps, RRBs and Payments Banks keep one hundred and one hundred and twenty-five percent, and companies may only lend in Term.
@@ -248,7 +248,7 @@ N059 · T plus zero or T plus one, settled on Delivery versus Payment.
 N059a · Third, which older instrument did TREPS replace in twenty eighteen?
 > 1 N: "Third which older instrument did" · H: 4 s
 
-N060 · CBLO. Lock that secured rung in: market repo runs one day to one year on Delivery versus Payment, never against related-entity securities, Municipal bonds carry a minimum two percent haircut, and TREPS replaced CBLO.
+N060 · CBLO. On the secured side, then: market repo runs one day to one year on Delivery versus Payment, never against related-entity securities; Municipal bonds carry a minimum two percent haircut; and TREPS replaced CBLO.
 > 1 N: "CBLO ✓" · 2 S: chapter summary card fills; previous notes dim [F21, F23, F28]
 
 ## Chapter 3 · Commercial Paper and Certificate of Deposit
@@ -423,25 +423,25 @@ N102b · Step one: after the one point five percent haircut, how much cash does 
 N102c · One hundred and fifty-seven point six crore rupees. Key one hundred and sixty times zero point zero one five to get a two point four crore haircut, and subtract to reach one hundred and fifty-seven point six. Cross-check with one hundred and sixty times zero point nine eight five.
 > 1 N: "160 × 1.5% = 2.4 · 160 − 2.4 = ₹157.6 cr"
 
-N102d · Step two: compute the fourteen-day repo interest on that cash, and the second-leg repurchase price. Hit Stay on it a moment; stop me if you need longer.
+N102d · Step two: compute the fourteen-day repo interest on that cash, and the second-leg repurchase price.
 > 1 N: "Step 2: repo interest? leg-2 price?" · H: 15 s
 
 N102e · Key one hundred and fifty-seven point six, times zero point zero six five, times fourteen, divided by three hundred and sixty-five: that is thirty-nine lakh twenty-nine thousand rupees, or zero point three nine two nine crore. Adding it back gives a second-leg repurchase price of one hundred and fifty-seven point nine nine two nine crore, or one hundred and fifty-seven crore ninety-nine lakh twenty-nine thousand rupees.
 > 1 N: "157.6 × 6.5% × 14 ÷ 365 = 0.3929 cr · leg 2 ₹157.9929 cr"
 
-N102f · Step three: calculate one day's interest on the one hundred and eighty crore call borrowing, and state when it is repaid. Take the time you need on the calculator, and pause me if it helps.
+N102f · Step three: calculate one day's interest on the one hundred and eighty crore call borrowing, and state when it is repaid.
 > 1 N: "Step 3: one day's call interest? repaid when?" · H: 12 s
 
 N102g · Key one hundred and eighty, times zero point zero five eight five, divided by three hundred and sixty-five: that comes to two lakh eighty-eight thousand four hundred and ninety-three rupees. It is repaid on the next working day, so if Saturday is a holiday it settles on Monday and interest runs for three days.
 > 1 N: "180 × 5.85% ÷ 365 = ₹2,88,493 · next working day"
 
-N102h · Step four: find the annualised yield on the sixty-day CP bought at ninety-eight rupees eighty paise. Work it on your own first; the pause button is yours.
+N102h · Step four: find the annualised yield on the sixty-day CP bought at ninety-eight rupees eighty paise.
 > 1 N: "Step 4: CP yield?" · H: 12 s
 
 N102i · Discount is one hundred minus ninety-eight point eight zero, which is one point two zero. Divide one point two zero by ninety-eight point eight zero, times three hundred and sixty-five, divided by sixty, times one hundred, giving seven point three eight eight seven, or seven point three nine percent. Always divide by the issue price paid, never by one hundred.
 > 1 N: "1.2 ÷ 98.8 × 365 ÷ 60 × 100 = 7.39%"
 
-N102j · Before we wrap up, let us run a five-question past-exam round in fresh words: statement checks, a mini-case, and two typed numericals.
+N102j · Let's see how these look in a question paper. Five questions: statement checks, a mini-case, and two typed numericals.
 > 1 C: "Past-exam round"
 
 N102k · Question one, three statements. One: Call Money is repaid on the next working day. Two: a commercial bank's call borrowing is still capped by RBI at one hundred percent of capital funds. Three: FBIL publishes overnight MIBOR from NDS Call trades. Which statements are correct: A, one and two; B, one and three; C, two and three; or D, all three?
@@ -497,5 +497,5 @@ N110 · Before our next session, work one short limit check: an Urban Co-operati
 N111 · And one thought for next class: when the overnight call rate climbs above RBI's policy repo rate, which RBI window puts a ceiling on it?
 > 1 C: next-class teaser "Call rate > Repo rate → which ceiling window?" · H: 3 s
 
-N112 · That is the money-market shelf, rung by rung. Rest well tonight, and the next OfficerOS session opens RBI's liquidity corridor.
+N112 · You now know where a bank goes when it is short for one night, or for one year. Rest well tonight; next class, we see how RBI steers all these rates.
 > 1 S: notebook closes gently; fade out

@@ -19,7 +19,7 @@
 
 ## Warm-up
 
-N001 · Thursday morning at your treasury desk. The auction sheet shows a ninety-one-day Treasury Bill allotted at ninety-eight rupees seventy-five paise, say, so you earn one rupee twenty-five paise in ninety-one days.
+N001 · A ninety-one-day Treasury Bill is allotted at ninety-eight rupees seventy-five paise, say, so you earn one rupee twenty-five paise in ninety-one days.
 > 0 C: rule-version card (as at 31 Dec 2026) · 1 S: notebook page; title "T-Bills, CMBs, CP & CD: Auctions and Sums"
 
 N002 · Two colleagues pull out calculators to annualise that return. One divides by face value one hundred. The other divides by the purchase price, ninety-eight point seven five. Which divisor gives the true yield?
@@ -113,7 +113,7 @@ N029 · Ten thousand rupees, not twenty-five thousand. Third: are Cash Managemen
 N030 · Yes, under Section twenty-four of the Banking Regulation Act.
 > 1 N: "A3: Yes, SLR-eligible ✓" [F8]
 
-N031 · Hold the bills in one clean line: T-Bills run ninety-one, one-eighty-two, and three-sixty-four days from ten thousand rupees, while CMBs run under ninety-one days for SLR with no non-competitive window.
+N031 · Put the two bills side by side. T-Bills run ninety-one, one-eighty-two, and three-sixty-four days from ten thousand rupees. CMBs run under ninety-one days, count for SLR, and have no non-competitive window.
 > 1 M: add node "Money market → T-Bill auction" [F8, F10, F11]
 
 ## Chapter 2 · The auction: competitive, non-competitive, and pricing methods
@@ -208,7 +208,7 @@ N057 · Price-based, because its coupon is already fixed. Third: which method ap
 N058 · Multiple Price, because RBI moved all Government of India borrowing to Multiple Price from the first of April twenty twenty-four.
 > 1 N: "A3: Multiple Price (from 1 Apr 2024) ✓" [F21]
 
-N059 · Keep the auction rule in one line: every Government of India auction today is Multiple Price, and retail non-competitive bidders get up to five percent at weighted average.
+N059 · Every Government of India auction today is Multiple Price, and retail non-competitive bidders get up to five percent at weighted average.
 > 1 M: highlight node "T-Bill auction" [F16, F18, F21]
 
 ## Chapter 3 · Yield from price and price from yield: the sums
@@ -258,7 +258,7 @@ N072 · Now one hundred divided by one point zero three two four one one: ninety
 N073 · Subtracting the discount straight from one hundred gives ninety-six point seven five eight nine rupees, which is front-ended and wrong.
 > 1 C: Error card "Front-ended 100 − 3.2411 = ₹96.7589 (✗)" [F24]
 
-N074 · Sum three, your turn. Hit Press it through yourself first, and pause me if you're mid-way. A forty-two-day Cash Management Bill is issued at ninety-nine rupees thirty paise. Compute its annualised yield.
+N074 · Sum three, your turn. A forty-two-day Cash Management Bill is issued at ninety-nine rupees thirty paise. Compute its annualised yield.
 > 1 S: "YOUR TURN: 42-day CMB · P = ₹99.30 · Find Yield (%)" · H: 12 s
 
 N075 · Check your screen: zero point seven zero divided by ninety-nine point three zero, times three hundred sixty-five, divided by forty-two, times one hundred.
@@ -347,7 +347,7 @@ N096b · Step one: find the T-Bill's price per hundred and its annualised yield.
 N096c · Twenty-four point two two divided by twenty-five, times one hundred, is ninety-six point eight eight, so the discount is three point one two. Divide three point one two by ninety-six point eight eight, times three hundred sixty-five, divided by one hundred eighty-two, times one hundred: six point four five eight seven percent, about six point four six percent.
 > 1 N: "24.22 ÷ 25 × 100 = 96.88 · 3.12 ÷ 96.88 × 365 ÷ 182 × 100 = 6.46%"
 
-N096d · Step two: Pause here if you'd like a little longer.
+N096d · Step two: the commercial paper's yearly yield, and the cash your bank pays for it today.
 > 1 N: "Step 2: CP yield? cash today?" · H: 12 s
 
 N096e · One hundred minus ninety-eight point nine is one point one. Divide by ninety-eight point nine, times three hundred sixty-five, divided by sixty, times one hundred: six point seven six six one percent, about six point seven seven percent, thirty-one basis points above the T-Bill. Cash paid today: twenty-five lakh times zero point nine eight nine gives twenty-four lakh seventy-two thousand five hundred rupees, with twenty-five lakh coming back at maturity.
@@ -400,7 +400,7 @@ N099j · Question five, typed answer. A bank issues a seventy-three-day CD of tw
 N099k · Ninety-eight point six one nine three, and nineteen lakh seventy-two thousand three hundred eighty-six rupees. Seven times seventy-three over thirty-six thousand five hundred is zero point zero one four; one hundred divided by one point zero one four gives the price; scale it to twenty lakh.
 > 1 N: "100 ÷ 1.014 = 98.6193 · ≈ ₹19,72,386"
 
-N099l · Question six, typed answer to two decimals. A bank buys a fifty-six-day Cash Management Bill at ninety-nine rupees ten paise. What is its annualised yield? Run the keys once on your own; I can wait if you pause.
+N099l · Question six, typed answer to two decimals. A bank buys a fifty-six-day Cash Management Bill at ninety-nine rupees ten paise. What is its annualised yield?
 > 1 C: "Q6 · typed · 56-day CMB @ ₹99.10: yield?" · H: 12 s
 
 N099m · Five point nine two percent. Zero point nine zero divided by ninety-nine point one, times three hundred sixty-five over fifty-six, times one hundred gives five point nine one nine three.
@@ -421,5 +421,5 @@ N104 · One practice sum to try before next time: a bank issues a one-hundred-fo
 N105 · Next time, we put those SLR bills to work: how much CRR and SLR a bank must hold, and its ninety percent daily CRR floor.
 > 1 S: preview card "Next class: CRR, SLR, NDTL & 90 % daily minimum (from 1 Dec 2026)"
 
-N106 · Your auction board and discount bar are set. Take a breather, and bring that CD proceeds figure to the next OfficerOS class.
+N106 · Work out that CD's proceeds before we meet again; you have done every step of it today. Good work.
 > 1 S: fade out on completed Module C Mind Map

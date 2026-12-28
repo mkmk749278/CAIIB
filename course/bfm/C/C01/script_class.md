@@ -19,7 +19,7 @@
 
 ## Warm-up
 
-N001 · Nine a.m. at Kaveri Commercial Bank's Mumbai treasury. A sudden rupee liquidity crunch hits the overnight call market, and within minutes the dollar-rupee forward premium jumps and government bond yields climb.
+N001 · One morning, a sudden rupee liquidity crunch hits the overnight call market. Within minutes the dollar-rupee forward premium jumps and government bond yields climb.
 > 0 C: rule-version card (as at 31 Dec 2026) · 1 S: notebook page; title "Integrated Treasury: What, Why, and the World"
 
 N002 · Earlier, Indian banks kept money-market, forex, and bond dealers in three separate rooms. Why did banks knock down those walls and seat all three desks together?
@@ -49,7 +49,7 @@ N011 · If you guessed that merging three rooms was mainly to save office rent, 
 
 ## Chapter 1 · From separate desks to one integrated treasury
 
-N012 · Start with the clean definition: an integrated treasury unites a bank's domestic money-market, foreign-exchange, and securities desks into one coordinated unit.
+N012 · Simply put, an integrated treasury brings a bank's domestic money-market, foreign-exchange, and securities desks together into one coordinated unit.
 > 1 S: three desks snapping together into one hub · 2 N: "Integrated Treasury = Money Market + Forex + Securities" [F1]
 
 N012a · Exam books group treasury products into four markets. Three are familiar: the forex market, the money market, and the securities market covering Statutory Liquidity Ratio or SLR bonds alongside non-SLR corporate bonds.
@@ -139,7 +139,7 @@ N027 · The three roles are liquidity management, proprietary trading, and risk 
 N028 · And the three books: the ALM book for reserves and liquid assets, the merchant book for client deals, and the trading book for the bank's own positions, such as Government Securities or G-secs held for price gains.
 > 1 N: "Books: ALM (reserves/HQLA) · Merchant (clients) · Trading (HFT/FX)" · M: add nodes "Integration" & "Functions" [F9]
 
-N028a · Say that split back quietly: three roles are liquidity, trading, and risk; three books are ALM for reserves, merchant for clients, and trading for the bank's own bets; and branch admin jobs like cash-in-transit insurance stay outside the treasury door.
+N028a · So three roles: liquidity, trading, and risk. Three books: ALM for reserves, merchant for clients, and trading for the bank's own bets. Branch admin jobs like cash-in-transit insurance are not treasury work at all.
 > 1 N: "Say that split back quietly"
 
 N029 · Test that split right away. First, which book holds a corporate exporter's forward hedge?
@@ -262,7 +262,7 @@ N058d · Step one: when Kaveri Bank buys dollars spot in the interbank market, w
 N058e · Remember how the quoting bank works: it buys low and sells high, so when we initiate the deal, we pay the higher offer and receive the lower bid. Buying dollars spot, Kaveri Bank pays eighty-three point five zero; selling forward, it receives eighty-three point six two, giving a forward premium of zero point one two rupees.
 > 1 N: "Buy spot 83.50 · sell fwd 83.62 · premium ₹0.12"
 
-N058f · Step two: turn that zero point one two rupee premium into an annualised percentage on a three hundred and sixty-five day year, rounded to two decimal places. Stop the video if you want a few more seconds.
+N058f · Step two: turn that zero point one two rupee premium into an annualised percentage on a three hundred and sixty-five day year, rounded to two decimal places.
 > 1 N: "Step 2: premium % p.a.?" · H: 12 s
 
 N058g · Key zero point one two, divide by eighty-three point five zero, times three hundred and sixty-five, divide by fourteen, times one hundred, equals three point seven four six eight. That rounds to three point seven five percent a year.
@@ -283,7 +283,7 @@ N058k · The trading book, because it is the bank's own deal rather than a custo
 N059 · Keep the contrast clean: arbitrage locks matched legs with near-zero market risk, whereas speculation takes an unhedged open position carrying full market risk.
 > 1 S: 4-way sorting card "Arbitrage · Merchant · Trading · Speculation" · B: underline "near-zero market risk" [F19]
 
-N059a · Tie the whole profit chapter together in one breath: match the rate to the tenor first, count three hundred and sixty-five days on short deals, and lock both legs for arbitrage.
+N059a · Look back at the sums you just did. You matched the rate to the tenor first, you counted three hundred and sixty-five days on short deals, and for arbitrage you locked both legs.
 > 1 N: "Tie the whole profit chapter"
 
 N060 · Merchant business earns a client spread, trading takes short-term managed positions, and RBI caps a bank's net overnight open position limit in forex at twenty-five percent of total capital.
@@ -301,7 +301,7 @@ N063 · Second, can a commercial bank short-sell a Central Government dated bond
 N064 · Only the Central Government dated security within RBI limits; short-selling listed equities is prohibited.
 > 1 N: "Q2: Central G-sec only (equities barred) ✓" [F10, F11]
 
-N065 · So treasury profit comes from volume, spread, and matched arbitrage, never from equity short sales or trading subsidiary stakes.
+N065 · So treasury makes its money from volume, spreads, and matched arbitrage, not from short-selling shares or trading subsidiary stakes.
 > 1 G: "Volume · Spread · Arbitrage (No equity shorts)"
 
 
@@ -313,7 +313,7 @@ N066 · Step outside India now. Think back to that parity sum for a second: why 
 N067 · Because forward swap points, the gap between spot and forward rates, quickly adjust to match the exact interest-rate differential, bringing free profit down to zero.
 > 1 N: "Swap points = rate gap → zero arbitrage ✓" [F18]
 
-N068 · Globalisation links our economy to the world through freer cross-border flows.
+N068 · Globalisation simply means money, trade, and investment cross borders much more freely.
 > 1 S: world map with arrows linking Mumbai to London, New York, Singapore, Tokyo [F21]
 
 N068a · Globalisation makes four cross-border movements easier: direct and indirect investment, transfer of wealth, free flow of capital, and exchange of technology and human resources.
@@ -349,7 +349,7 @@ N074 · Now test the trap: Kaveri Bank's Bengaluru client remits four lakh dolla
 N075 · Current account. If you picked capital account because it sounds like buying technology, remember royalties, technical collaboration fees, and consultancy all sit in the Current Account Transactions Rules.
 > 1 B: box "Royalty & technical fees = Current Account ✓" [F25]
 
-N076 · Globalisation reshaped Indian treasuries in three concrete ways. First, domestic yields and the rupee move with global rates and volatile portfolio flows.
+N076 · Because of globalisation, three things changed for Indian treasuries. First, domestic yields and the rupee now move with global rates and volatile portfolio flows.
 > 1 N: "Impact 1: Global rate/FX linkage + FPI flow volatility" [F26]
 
 N077 · Second, new market infrastructure arrived: the Clearing Corporation of India Limited, or CCIL, for guaranteed central clearing, and depositories for demat securities.
@@ -367,7 +367,7 @@ N080a · Older textbooks still print fifty percent of Tier one as the ceiling. T
 N081 · Above fifty percent of Tier one capital, a bank needs a Board-approved policy, a twelve percent Capital to Risk-weighted Assets Ratio or CRAR, and a minimum three-year maturity; export-credit borrowings stay outside this cap.
 > 1 N: ">50% Tier I: Board policy + 12% CRAR + 3-yr min · Export credit excluded" · M: add node "Globalisation" [F31, F32]
 
-N081a · Carry this across into your exam sheet: minimum intervention is not deregulation, royalties sit on the current account, overseas borrowing caps at one hundred percent of Tier one or ten million dollars, and extra rules begin past fifty percent.
+N081a · Careful with these in the exam: minimum intervention is not deregulation, royalties sit on the current account, overseas borrowing caps at one hundred percent of Tier one or ten million dollars, and extra rules begin past fifty percent.
 > 1 N: "Carry this across into your"
 
 N082 · Two quick checks on cross-border flows. First, does an Indian company raising an ECB or completing a cross-border merger sit on the capital account or the current account?
@@ -421,7 +421,7 @@ N097 · Check that credit-rating floor: what is the minimum international rating
 N098 · At least double A minus by S and P or Fitch, or double A three by Moody's, with residual maturity under one year.
 > 1 N: "Q1: ≥ AA(-) (S&P/Fitch) or Aa3 (Moody's), <1 yr ✓" [F36]
 
-N101 · Picture the forex desk in one line: virtual, round-the-clock, and liquid, where an idle Nostro earns almost nothing until swept into overnight placements or sub-one-year paper rated double A minus or double A three.
+N101 · The forex desk, then: virtual, round-the-clock, and liquid. And an idle Nostro earns almost nothing until it is swept into overnight placements or sub-one-year paper rated double A minus or double A three.
 > 1 G: "Virtual · 24-Hour · Sweep Idle Nostro"
 
 N101a · Before we wrap up, let us run a six-question past-exam round in fresh words: negative wording, statements, a mini-case, and two typed numericals.
@@ -496,5 +496,5 @@ N106 · Before our next session, try one short sum on paper: borrow two lakh dol
 N107 · We opened at nine a.m. with three desks sitting together because markets spill over. Next class, a dealer books a large trade and his own manager confirms it. What goes wrong when the same desk checks its own deal?
 > 1 S: preview card "Next class: Front, Mid & Back Office Segregation" · H: 3 s
 
-N108 · Desk closed for tonight. Stretch, switch off, and we will pick up treasury controls in the next OfficerOS session.
+N108 · That's enough treasury for one evening. In the next class we ask who checks the dealers.
 > 0 S: end card

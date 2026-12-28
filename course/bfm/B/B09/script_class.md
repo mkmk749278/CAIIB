@@ -99,7 +99,7 @@ N016a · So if an exam question lists several swaps with plus and minus values, 
 N017 · Check yourself: what are the four market-risk factors in the Basel definition?
 > 1 S: four empty arrows · H: 4 s
 
-N018 · Interest rates, exchange rates, equity prices, and commodity prices. Hold one clean rule for this opening section: price risk moves on four factors, rates, currencies, shares, and commodities; inside the trading book, downgrades hit bond prices, and a derivative carries credit risk only when its value is positive to you.
+N018 · Interest rates, exchange rates, equity prices, and commodity prices. Two more points from this part: inside the trading book, downgrades hit bond prices, and a derivative carries credit risk only when its value is positive to you.
 > 1 S: the arrows fill · 2 M: lesson-map node 1 "four factors · price risk · downgrade and default · positive M-T-M" · H: 1 s
 
 ## Chapter 2 · Who does what
@@ -116,7 +116,7 @@ N021 · The ideal governance structure runs four tiers from top to bottom: the B
 N022 · The Board. It holds overall responsibility, decides the risk management policy, and sets the limits for liquidity, interest rate, foreign exchange, and equity price risks, along with review, reporting, and audit standards.
 > 1 C: rule card "Board: overall responsibility · risk policy · limits for liquidity, rates, FX, equity" [F7]
 
-N023 · Right below sits the Risk Management Committee, RMC, a Board-level sub-committee that may include the CEO, the Chief Risk Officer, and the heads of credit, market, and operational risk. For market risk, it sets measurement and reporting policies, reviews and approves limits including triggers and stop-losses for both books, oversees robust models, and ensures independent market risk managers are appointed.
+N023 · Right below sits the Risk Management Committee, RMC, a Board-level sub-committee that may include the CEO, the Chief Risk Officer, and the heads of credit, market, and operational risk. The Board sets the big limits; the RMC reviews and approves the working limits under them, including triggers and stop-losses for both books. It also sets measurement and reporting policies, oversees robust models, and ensures independent market risk managers are appointed.
 > 1 C: rule card "R-M-C: Board sub-committee (C-E-O, C-R-O, risk heads) · approves limits and stop-losses · robust models · independent risk managers" [F8]
 
 N024 · Third is ALCO, the top operational committee for managing the balance sheet inside the Board's parameters. It ensures the bank stays within the Board's limits and aligns business strategy with risk appetite, covering deposit and loan pricing, maturity mix, rate views, funding, and transfer pricing.
@@ -185,7 +185,7 @@ N038 · So no trade can be hidden or altered; the person who executes a deal mus
 N040 · From memory, who approves market-risk limits and stop-losses, and who monitors and reports limit usage independently to ALCO?
 > 1 S: the staircase and the three rooms, labels hidden · H: 5 s
 
-N041 · The Risk Management Committee approves them, and the middle office monitors and reports to ALCO. Keep the whole floor straight in one line: Board sets the limits, RMC approves limits and stop-losses, ALCO runs balance-sheet strategy, front office trades, middle office reports independently to ALCO, and back office confirms, reconciles, sources rates, and pays under dual control.
+N041 · The Risk Management Committee approves them, and the middle office monitors and reports to ALCO. See how the work passes down: Board sets the limits, RMC approves limits and stop-losses, ALCO runs balance-sheet strategy. Front office trades, middle office reports independently to ALCO, and back office confirms, reconciles, sources rates, and pays under dual control.
 > 1 S: the limits board beside Kiran's screen, empty · H: 5 s
 
 N041a · Now let us look at the limits themselves. What kinds of limits would you put on Kiran's desk?
@@ -194,7 +194,7 @@ N041a · Now let us look at the limits themselves. What kinds of limits would yo
 N042 · Three core kinds. First, a sensitivity limit, such as basis point value, capping how much the book loses for a one-hundredth of a percent rate move. Second, a VaR limit, capping how large a bad day may be. Third, a stop-loss or action trigger, forcing a cut once losses reach a preset amount. Extra limits like basis-risk limits sit inside the product programme.
 > 1 C: limits board fills "sensitivity (B-P-V) · VaR · stop-loss" [F15] · 2 N: "B-P-V: Module C later; VaR: next class"
 
-N043 · RBI's twenty twenty-five note makes sensitivity limits and VaR limits mandatory for every marked-to-market trading activity, with trades booked on systems that compute sensitivities every day, along with operational stop-loss or action triggers approved by top management within the Risk Management Committee's overall policy limits.
+N043 · RBI's twenty twenty-five note makes sensitivity limits and VaR limits mandatory for every marked-to-market trading activity, with trades booked on systems that compute sensitivities every day. Desks also need operational stop-loss or action triggers. Top management approves those, inside the overall limits the Risk Management Committee has approved.
 > 1 C: rule card "compulsory: sensitivity + VaR limits · measured daily · stop-loss on every M-T-M activity, approved by top management" [F15]
 
 N044 · Limit requests go annually to the Risk Management Committee, which judges the front office's capacity, internal controls, audit ratings, and past revenues before approving them.
@@ -233,7 +233,7 @@ N053 · Timely, reasonably accurate, highlighting portfolio risk concentrations,
 N054 · Quick check on model governance. Kiran's desk writes a new pricing model, and Kiran says his desk colleague who coded it has already tested it thoroughly. Is that enough?
 > 1 S: a model box with a tick from "the coder" · H: 4 s
 
-N055 · No, because validation must be independent of the people who built the model. Keep the whole controls layer in one line: every marked-to-market desk runs daily sensitivity and VaR limits plus top-management stop-losses, models are validated independently and reviewed yearly, stress tests supplement VaR quarterly, and risk reports must be timely, accurate, concentrated-risk aware, commented, and concise.
+N055 · No, because validation must be independent of the people who built the model. So the controls are these: every marked-to-market desk runs daily sensitivity and VaR limits plus top-management stop-losses. Models are validated independently and reviewed yearly. Stress tests supplement VaR quarterly. And risk reports must be timely, accurate and concise, with commentary, and must show where risk is concentrated.
 > 1 S: the tick is struck out · 2 M: node 3 "limits: sensitivity · VaR · stop-loss · daily · breach reported independently · model checks · five report qualities" · H: 1 s
 
 ## Chapter 4 · When nobody wants to buy, and cutting the risk
@@ -280,7 +280,7 @@ N066 · Remember that every hedge has a cost. Hedging cuts upside along with dow
 N067 · Quick check on liquidity shapes. One government bond trades all day while an old state-loan bond has not traded for a month. If the entire bond market froze during a crisis, which kind of liquidity risk would that freeze be?
 > 1 S: one busy paper, one dusty paper, then the whole hall frozen · H: 4 s
 
-N068 · Market-wide liquidity risk; the single dusty bond on its own is asset-specific. Hold this fourth rule cleanly: market liquidity is failing to exit a position, asset-specific or market-wide, while funding liquidity is running out of cash; hedges cut downside at the cost of some upside and, over the counter, bring counterparty risk.
+N068 · Market-wide liquidity risk; the single dusty bond on its own is asset-specific. Market liquidity is failing to exit a position; funding liquidity is running out of cash. And hedges cut downside at the cost of some upside and, over the counter, bring counterparty risk.
 > 1 S: answer box "frozen market → market-wide · one stuck paper → asset-specific" · 2 M: node 4 "market vs funding liquidity · asset-specific vs market-wide · hedge by factor" · H: 1 s
 
 ## A case from the risk report
@@ -323,7 +323,7 @@ N080 · Keep that oil scenario handy, because a sudden oil-price surge and treas
 
 ## Past-exam round
 
-N081 · Take a quick breath; now eight short exam-style questions, answering each one to yourself before I confirm. Question one: who sets the bank's limits for liquidity, interest rate, foreign exchange, and equity price risk?
+N081 · Eight short exam-style questions now, and you answer first. Question one: who sets the bank's limits for liquidity, interest rate, foreign exchange, and equity price risk?
 > 1 C: practice card "Past-exam round · 8" · 2 S: Q1 · H: 5 s
 
 N082 · The Board. Question two: who may grant the dealing room a discretionary proprietary limit for positions of its own?
@@ -352,19 +352,19 @@ N089 · FEDAI and FIMMDA. If a who-does-what question slipped, revisit the three
 
 ## The floor from memory
 
-N090 · Before we leave the dealing floor, four boxes sit empty on tonight's map. What goes in each one? Say all four to yourself before I fill them in.
+N090 · Four boxes sit empty on the board, and this time I'll wait. First box: what moves market prices, and when does a derivative carry credit risk?
 > 1 M: the lesson-map skeleton, four empty nodes · H: 6 s
 
-N091 · First, think of market risk as price risk across rates, currencies, shares, and commodities, remembering that trading-book downgrades hit prices and derivatives expose you to credit risk only when their value is positive to you.
+N091 · Rates, currencies, shares, and commodities. Trading-book downgrades hit prices, and derivatives expose you to credit risk only when their value is positive to you. Second box: who sits above, and what does each of the three rooms do?
 > 1 M: node 1 fills · H: 4 s
 
-N092 · Second, keep the rooms and tiers cleanly separated: Board, RMC, ALCO, and middle office above; front office trading, middle office watching for ALCO, and back office confirming, reconciling, pricing, and paying under dual control.
+N092 · Board, RMC, ALCO, and middle office above; front office trading, middle office watching for ALCO, and back office confirming, reconciling, pricing, and paying under dual control. Third: which controls keep the desk honest?
 > 1 M: node 2 fills · H: 4 s
 
-N093 · Third, trust independent controls: daily sensitivity and VaR limits with stop-losses, breaches escalated away from the desk, models independently checked every year, quarterly stress tests backing up VaR, and concise, timely reports.
+N093 · Daily sensitivity and VaR limits with stop-losses, breaches escalated away from the desk, models independently checked every year, quarterly stress tests backing up VaR, and concise, timely reports. And the fourth: two kinds of liquidity, and the cost of a hedge?
 > 1 M: node 3 fills · H: 4 s
 
-N094 · And fourth, separate exiting a position from finding cash: market liquidity is asset-specific or market-wide, while funding liquidity is cash outflows; match every hedge to its factor, knowing it trades away upside and adds counterparty risk over the counter.
+N094 · Market liquidity is asset-specific or market-wide, while funding liquidity is cash outflows. Match every hedge to its factor, knowing it trades away upside and adds counterparty risk over the counter.
 > 1 M: node 4 fills; the map glows once; the Module B map's branch 5 adds "factors · who does what · limits · trading liquidity · mitigation"
 
 ## Close
@@ -378,5 +378,5 @@ N096 · One quick number to carry to next class. A trading desk's one-day VaR is
 N097 · Next class we open the VaR engine itself: three ways to build it, how a bank back-tests whether its model told the truth, and how stress testing steps in on extreme days.
 > 1 S: the bell curve returns, the tail shaded
 
-N098 · The dealers trade, the middle office watches, the back office verifies, and the Board draws the lines. Switch off for tonight; next class on OfficerOS, we put a number on a bad day, three different ways.
+N098 · That wraps up who trades, who watches, and who verifies on the dealing floor. Switch off for tonight; next class we calculate Value at Risk three different ways.
 > 1 S: the floor lights dim; the notebook page turns

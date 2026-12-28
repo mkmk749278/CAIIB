@@ -153,7 +153,7 @@ N041 · Because it settles upfront at the start of the forward period. Second: c
 N043 · Yes. Any resident, even a retail user, can hedge with a MIBOR OIS.
 > 1 N: "2: Yes, for hedging ✓ [F11]"
 
-N043a · Hold the first rule in one line: an FRA is one discounted period, while an IRS is many net periods with zero principal exchange.
+N043a · So an FRA is one discounted period, while an IRS is many net periods with zero principal exchange.
 > 1 M: map adds "FRA" and "IRS" [F4, F5]
 
 ## Chapter 2 · The Decision Grid and Swaps in ALM
@@ -206,7 +206,7 @@ N059 · Receive fixed and pay floating, locking the asset yield. Second: to hedg
 N060 · Sell, or short, the IRF, which gains as bond prices fall.
 > 1 N: "2: Short IRF ✓"
 
-N060a · Keep the grid in one line: fear rising rates, pay fixed; fear falling rates, receive fixed.
+N060a · Fear rising rates, pay fixed. Fear falling rates, receive fixed.
 > 1 M: map adds "Swaps in ALM" [F25, F26]
 
 ## Chapter 3 · Currency Swaps, Five Swap Types, and FX Swap Funding
@@ -283,7 +283,7 @@ N081 · A Principal-Only Swap. Second: does a ninety-day dollar-rupee FX swap ex
 N082 · No, an FX swap exchanges principal only on its near and far legs.
 > 1 N: "2: No, principal only ✓" [F35]
 
-N082a · Keep the currency rule clear: match POS, COS, or a full swap to the exact cash flows at risk.
+N082a · POS, COS, or a full swap: whichever matches the exact cash flows at risk.
 > 1 M: map adds "Currency swaps" [F31]
 
 N082b · Now a full swap case, like the five-mark one in December twenty twenty-six. Coastal Bank has one hundred fifty crore rupees of five-year fixed loans earning nine point two zero percent, funded by six-month deposits moving with a floating benchmark.
@@ -359,7 +359,7 @@ N087j · The last. Banks cannot swap their Tier one or Tier two bonds that way.
 
 ## Close
 
-N090 · Four parts make up tonight's swaps map. Say all four to yourself before checking mine.
+N090 · Four parts today. How many can you name before I do?
 > 1 S: blank Module C mind map (Derivatives branch) · H: 5 s
 
 N091 · One: FRA, one discounted period. Two: IRS, many net periods with no principal exchange, plus basis swaps and OIS.
@@ -380,5 +380,5 @@ N094a · The reference rate fixes at five point eight zero percent. Work out who
 N095 · Next class looks at how you lock protection when rates move against you while keeping the freedom to walk away when they move your way.
 > 1 S: preview card "Protection without obligation?" · then 1 G: preview card glows
 
-N096 · Pay or receive, that grid is yours now. Give it a calm glance; in the next OfficerOS class, we buy the right to say no.
+N096 · If you can say who pays fixed and why, this class has done its work. Next time, we buy the right to say no.
 > 1 S: desk dims; closing card

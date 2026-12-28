@@ -48,7 +48,7 @@ N002 · That brings us straight back to last class's puzzle. A hundred crore of 
 N003 · No. The Government will not default, that part is true. Yet when interest rates rise, bond prices fall, and the bank loses money without anyone defaulting. That price-move loss is market risk, and RBI requires capital against it.
 > 1 S: a see-saw "rates ↑ · price ↓" · 2 S: answer box "credit risk 0 · market risk: yes → capital" [F1, F2]
 
-N004 · Today we work out how much. By the end of class, you will turn a bank's bonds, shares, and currency positions into market-risk risk-weighted assets, RWA, ready to sit in the same capital jar as loans.
+N004 · Today we work out how much. By the end of class, you will turn a bank's bonds, shares, and currency positions into market-risk risk-weighted assets, RWA, which we can add to the RWA of its loans.
 > 1 C: goal card "bonds: specific + general · shares · currency · → R-W-A" · 2 S: an empty shelf of fifteen boxes appears, unlabelled
 
 ## Chapter 1 · What gets charged, and how
@@ -92,12 +92,12 @@ N016 · Quick scope check before we price bonds. A bank's foreign currency posit
 N017 · Yes, because foreign exchange and gold are charged across the entire bank. And an AFS bond?
 > 1 S: answer "✓ yes" · H: 4 s
 
-N018 · No market-risk charge, because AFS sits in the banking book under credit risk. Keep one plain rule in your pocket: bonds and shares only if held for trading; forex and gold across the whole bank, every evening, by the standardised duration approach.
+N018 · No market-risk charge, because AFS sits in the banking book under credit risk. So bonds and shares are charged only if held for trading; forex and gold are charged across the whole bank, every evening, by the standardised duration approach.
 > 1 S: answer "✓ credit risk only" · 2 M: lesson-map node 1 "what's charged: H-F-T bonds and shares · forex and gold everywhere · daily · standardised duration" · H: 1 s
 
 ## Chapter 2 · Who issued the bond? The specific risk charge
 
-N019 · Now open the interest-rate shelf for those held-for-trading bonds. For every bond, RBI separates two distinct risks: first, whether this specific issuer could run into trouble, which is specific risk; second, how much the bond moves if general interest rates shift for everyone, which is general market risk. You calculate both charges and add them together.
+N019 · Now those held-for-trading bonds. For every bond, RBI separates two distinct risks: first, whether this specific issuer could run into trouble, which is specific risk; second, how much the bond moves if general interest rates shift for everyone, which is general market risk. You calculate both charges and add them together.
 > 1 S: three trays, labels hidden · H: 3 s
 
 N021 · Start with specific risk, which works like a compact credit weight set by who issued the bond and how much life it has left. Central and State Government securities carry zero percent.
@@ -109,7 +109,7 @@ N022 · Notice you only need one three-step ladder by remaining life for good is
 N023 · Investment-grade corporate bonds, rated triple A down to triple B, follow that same three-step ladder. Below that, double B and lower carry thirteen and a half percent, and unrated bonds carry nine percent.
 > 1 C: card "company bonds AAA–BBB: same three steps (0.28 · 1.14 · 1.80, Table 32; sovereign tables 1.13) · BB and below 13.5 % · unrated 9 %" [F11]
 
-N024 · Add one quick line for foreign sovereigns and bad-loan paper: foreign governments rated triple A or double A take zero, double B to single B take nine percent, and below B or unrated take thirteen and a half percent. Security receipts, the paper an asset reconstruction company issues when it buys bad loans from a bank, also carry thirteen and a half percent.
+N024 · Now foreign sovereigns and bad-loan paper. Foreign governments rated triple A or double A take zero. Single A to triple B take the same three steps by maturity as a State guarantee. Double B to single B take nine percent, and below B or unrated take thirteen and a half percent. Security receipts, the paper an asset reconstruction company issues when it buys bad loans from a bank, also carry thirteen and a half percent.
 > 1 C: card "foreign governments: AAA–AA 0 · A–BBB three steps · BB–B 9 · below B / unrated 13.5 · security receipts 13.5 %" [F10, F13]
 
 N025 · Your turn on the calculator; stop the video if you need longer. The trading desk holds fifty crore of a State-guaranteed bond with three years left. What is its specific risk charge?
@@ -130,7 +130,7 @@ N029 · Quick check on specific risk. An unrated corporate bond in the trading b
 N030 · Nine percent. And a Central Government bond?
 > 1 S: answer "✓ 9 %" · H: 4 s
 
-N031 · Zero, because the sovereign issuer is not in doubt. Picture specific risk in one line: it prices the issuer; Government zero, good bonds in three life steps, unrated nine, weakest and security receipts thirteen and a half.
+N031 · Zero, because the sovereign issuer is not in doubt. Specific risk is only about the issuer: Government zero, good bonds in three steps by maturity, unrated nine, weakest and security receipts thirteen and a half.
 > 1 S: answer "✓ 0 %" · 2 M: lesson-map node 2 "specific risk: by issuer and remaining life · Govt 0 · 0.28 / 1.13 / 1.80 · unrated 9 · BB and below 13.5" · H: 1 s
 
 ## Chapter 3 · When rates move: the duration method
@@ -147,13 +147,13 @@ N034 · RBI measures how much a bond would lose if yields rise by a prescribed s
 N034a · If the paper asks for the change in price as a percentage, put a minus sign in front of that same product. Yield up, price down.
 > 1 C: "% price change = − modified duration × change in yield" [F17]
 
-N035 · The assumed yield shock depends on how much life the bond has left. Up to one year, RBI assumes a full one percent yield move. From there it steps down gradually to zero point six percent for bonds with more than seven point three years left, because long-term yields swing less sharply than short-term rates and duration already magnifies length.
+N035 · The assumed yield shock depends on how much life the bond has left. Up to one year, RBI assumes a full one percent yield move. From there it steps down gradually to zero point six percent for bonds with more than seven point three years left, because long-term yields swing less sharply than short-term rates and duration already magnifies length. Learn the two ends; past questions have given the figure for the middle bands.
 > 1 S: the shelf gets labels: fifteen boxes, yield changes "1.00 × 4 · 0.90 · 0.80 · 0.75 · 0.75 · 0.70 · 0.65 · 0.60 × 5" [F18]
 
-N036 · Picture a shelf with fifteen time bands grouped into three zones. Zone one covers up to one year in four bands. Zone two covers one year to three point six years in three bands. Zone three covers everything longer in eight bands. Four plus three plus eight makes fifteen bands.
+N036 · RBI sorts bonds into fifteen time bands, grouped into three zones. Zone one covers up to one year in four bands. Zone two covers one year to three point six years in three bands. Zone three covers everything longer in eight bands. Four plus three plus eight makes fifteen bands.
 > 1 S: the zones colour in "zone 1 · up to 1 y · 4 bands" green, "zone 2 · 1–3.6 y · 3 bands" amber, "zone 3 · over 3.6 y · 8 bands" blue [F18] · 2 C: card "15 bands · 3 zones · 4 + 3 + 8"
 
-N037 · Put our homework bond on that shelf. One hundred crore of a Government bond, five years left, modified duration four. Five years falls in the four-point-three to five-point-seven year band, where the assumed yield change is zero point seven percent. What is its general market risk charge?
+N037 · Put our homework bond in its band. One hundred crore of a Government bond, five years left, modified duration four. Five years falls in the four-point-three to five-point-seven year band, where the assumed yield change is zero point seven percent. What is its general market risk charge?
 > 1 S: try card "₹100 cr · 5 years left · modified duration 4 · band 4.3–5.7 y → 0.70" · H: 10 s
 
 N038 · One hundred times four is four hundred. Multiply four hundred by zero point seven percent, zero point zero zero seven, and you get two point eight crore. A Government bond with zero credit risk and zero specific risk still needs two point eight crore of capital against rate moves.
@@ -239,13 +239,13 @@ N063 · Try one quick figure. A bank's overnight limit is eighty crore, and its 
 N064 · The higher of eighty and fifty is eighty. Eighty times nine percent, zero point zero nine, gives seven point two crore.
 > 1 S: the calculator "80 × 9 % = 7.2" · 2 S: answer box "₹7.2 cr" [F26]
 
-N064a · If an exam question asks for the risk weight on forex open positions, answer one hundred percent, since nine percent capital corresponds to a hundred percent weight. If it asks for market-risk RWA, we run that nine percent charge through the two conversion steps coming up next.
+N064a · If an exam question asks for the risk weight on forex open positions, answer one hundred percent, since nine percent capital corresponds to a hundred percent weight. If it asks for market-risk RWA, the answer comes out higher, because RBI first scales the nine percent charge up. That is our next step.
 > 1 C: card "risk weight on the open position → 100 % · capital → 9 % of the higher · R-W-A → charge × 1.1 × 12.5" [F26, F28, F29]
 
 N065 · Remember also that this forex charge sits on top of credit-risk capital on the same currency deals: credit risk covers the counterparty defaulting, while market risk covers the exchange rate moving.
 > 1 C: card "forex charge is in addition to credit-risk capital on the same deals" [F26]
 
-N066 · Just recognise one future change without mixing it into today's sums: from April twenty twenty-seven, forex capital will shift to nine percent of the actual open position only, using the shorthand method of the larger of total net longs or total net shorts plus gold, excluding permanent overseas capital. For exams on rules up to December twenty twenty-six, use the higher of limit and actual, which came up in December twenty twenty-six.
+N066 · One change is on its way: from April twenty twenty-seven, forex capital will shift to nine percent of the actual open position only, using the shorthand method of the larger of total net longs or total net shorts plus gold, excluding permanent overseas capital. It had not started on the thirty-first of December twenty twenty-six, the rule date for a May or June twenty twenty-seven paper, so use the higher of limit and actual, which came up in December twenty twenty-six.
 > 1 C: card "issued, coming 1 Apr 2027: 9 % of the actual net open position (shorthand) · structural positions may be excluded · exams on rules to 31 Dec 2026 → higher of limit and actual" [F27] · 2 C: past-exam tag "Dec 2026 · N-O-O-P-L: risk weight and capital charge"
 
 N067 · Now turn all three capital charges into market-risk RWA in two steps. First, RBI scales each class up using transition scaling factors in place since April twenty twenty-four: multiply the interest-rate charge by one point two, equity by two, and forex by one point one.
@@ -266,7 +266,7 @@ N071 · Scale each piece first: one times one point two is one point two; zero p
 N072 · Do not memorise this next footnote for today's calculations, just recognise the direction if a current-affairs question mentions it. From April twenty twenty-seven, RBI's September twenty twenty-six Market Risk Directions introduce the simplified standardised approach, raising scaling factors to one point three, three point five, and one point two, and aligning specific risk rates to Basel's figures like zero point two five instead of zero point two eight, while keeping the duration ladder.
 > 1 C: card "issued, coming 1 Apr 2027: simplified standardised approach · scalars 1.3 / 3.5 / 1.2 · specific risk at Basel figures (0.25 / 1.00 / 1.60 · 8 · 12) · duration ladder kept" [F32] · 2 C: trap card "new scalars as today's ✗"
 
-N072a · At that same April twenty twenty-seven date, credit valuation adjustment risk, CVA, the drop in a derivative's value when the other side's credit weakens, moves out of counterparty credit risk into its own separate Directions under a basic approach. Park both April twenty twenty-seven notes aside: for exams up to December twenty twenty-six, answer strictly from today's rules.
+N072a · At that same April twenty twenty-seven date, credit valuation adjustment risk, CVA, the drop in a derivative's value when the other side's credit weakens, moves out of counterparty credit risk into its own separate Directions under a basic approach. For a May or June twenty twenty-seven paper, sums use today's method; the April changes can only come as a what-is-changing question.
 > 1 C: card "C-V-A charge: today inside counterparty credit risk (CA25 para 85(3)) → from 1 Apr 2027 its own Directions, basic approach (BA-CVA) · exams on rules to 31 Dec 2026 → today's" [F33]
 
 N073 · Quick recap before our full trading-desk case. What is the combined capital charge on listed shares held for trading?
@@ -275,7 +275,7 @@ N073 · Quick recap before our full trading-desk case. What is the combined capi
 N074 · Twenty point two five percent, eleven point two five specific plus nine general. And forex is nine percent of what?
 > 1 S: answer "✓ 11.25 + 9 = 20.25 %" · H: 4 s
 
-N075 · The higher of the limit and the actual open position. Put shares, forex, and RWA on one mental index card: shares twenty point two five percent; forex nine percent on the higher of limit or actual; scale by one point two, two, and one point one, then multiply by twelve point five.
+N075 · The higher of the limit and the actual open position. So shares cost twenty point two five percent, forex nine percent on the higher of limit or actual. Then scale by one point two, two, and one point one, and multiply by twelve point five.
 > 1 S: answer "✓ the higher of limit and actual" · 2 M: lesson-map node 4 "equity 20.25 % · forex 9 % of the higher · × 1.2 / 2.0 / 1.1 · × 12.5 → R-W-A" · H: 1 s
 
 ## A trading-desk case
@@ -301,7 +301,7 @@ N081 · Step three: convert that twenty-one crore scaled charge into market-risk
 N082 · Twenty-one times twelve point five equals two hundred and sixty-two point five crore of market-risk RWA, ready to add straight into the bank's total RWA alongside loans.
 > 1 S: the calculator "21 × 12.5 = 262.5" · 2 S: answer box "market R-W-A ₹262.5 cr" [F28]
 
-N083 · Spot the two traps you avoided: charging forex on the sixty-crore actual instead of the higher hundred-crore limit, and multiplying by twelve point five before scaling.
+N083 · Two traps were waiting there: charging forex on the sixty-crore actual instead of the higher hundred-crore limit, and multiplying by twelve point five before scaling.
 > 1 C: trap card "forex on the actual when the limit is higher ✗ · skipping the scalars ✗"
 
 N083a · One more desk, and this time only the ladder, because the paper has set the zones as a case. Vertical matching is done and cost zero point two seven crore. Here is what is left, in crore. Zone one: three and a half long, one and a half short. Zone two: one long, two point two short. Zone three: half long, one short.
@@ -351,12 +351,12 @@ N090 · One hundred crore, from eight times twelve point five. Next, question se
 N091 · Six point seven five crore: this time the actual seventy-five crore is higher, and seventy-five times zero point zero nine is six point seven five. Last one, question eight: which tier of capital was once allowed only for market risk and was abolished under Basel Three?
 > 1 S: ✓ Q7 "75 × 9 % = 6.75" · 2 S: Q8 · H: 6 s
 
-N092 · Tier Three capital. Check your tally; any slip shows exactly which shelf to glance back at, the scope, the duration ladder, or the scaling step.
+N092 · Tier Three capital. Whichever question slipped, you know where to look: what is charged, the duration sums, or the scaling step.
 > 1 S: ✓ Q8 "Tier 3" · 2 N: "missed a figure → the shelf · missed a sum → the case"
 
 ## The shelf from memory
 
-N093 · Now the whole desk, from your memory first. Say each line before I say it. Scope: what is charged, and where?
+N093 · The whole desk again, and this time you talk first. What is charged, and where?
 > 1 M: the lesson-map skeleton, four empty nodes · H: 4 s
 
 N094 · Bonds and shares only if held for trading; forex and gold across the whole bank, every evening, by the standardised duration approach. Second, issuer risk?
@@ -382,5 +382,5 @@ N099 · One quick number to carry into next class. Suppose a bank's gross income
 N100 · Next class we open the third Pillar One bucket: not borrowers, not market prices, but operational risk from people, systems, and processes failing, and how RBI prices it into capital.
 > 1 S: a third jar beside credit and market, empty, labelled "?"
 
-N101 · That is the bank's entire trading desk weighed, band by band. Keep that three-year average handy; in the next OfficerOS class, it turns into capital.
+N101 · That is the bank's entire trading desk weighed. Keep that three-year average handy; in the next class it turns into capital.
 > 1 N: "that's our class" · 2 S: the page closes; map B with branches 1, 2, 3, 4 and 5 lit

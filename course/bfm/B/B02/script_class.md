@@ -19,10 +19,7 @@
   C-E-O. Numbers in words.
 - **Greeting and goodbye** (checked against `course/bfm/greetings.md`): "Good to have you back. Let's pick up from the
   house we drew last time." / "That's the framework done. Close the notebook, stretch, and bring your calculator next time."
-- **Picture**: the same house from B01. Today it gets a family tree of committees under the roof (the Board at the
-  top), three walls round it (the three lines of defence), a dial on the door (risk appetite, with a green band for
-  tolerance and a red line for capacity), and in the yard three small gauges labelled "risk measures" (sensitivity, volatility, downside) and one test dial whose family tree is stress test → sensitivity · scenario. The
-  Module B map grows branch 2 "Managing risk".
+- **Picture** (28 Dec 2026, the house picture was dropped after the student review): a tree of committees (the Board at the top), three lines of defence side by side, a dial for risk appetite with a green band for tolerance and a red line for capacity, and three small gauges for the risk measures. The Module B map grows branch 2 "Managing risk".
 - **Music bed out** under rules, traps and checks: N014–N040, N044–N070, N074–N096, N100–N122, N126–N153.
 
 ---
@@ -30,9 +27,9 @@
 ## Warm-up
 
 N001 · Picture a bank's board meeting at the start of the year. The chairman looks around the table and asks how much risk the bank is willing to take this year.
-> 1 S: notebook page opens; the rule-version card · 2 S: the B01 house sketch, doors and weather · 3 N: "Module B · class 2"
+> 1 S: notebook page opens; the rule-version card · 2 S: the B01 map: five groups and the bank-wide risks · 3 N: "Module B · class 2"
 
-N002 · Who should answer him: the risk department, because risk is their job, or the people who sanction the loans, because they take the risk every day? Pick your side and keep it.
+N002 · Who should answer him: the risk department, because risk is their job, or the people who sanction the loans, because they take the risk every day? What would you tell the chairman?
 > 1 N: "last time: the risks → today: who manages them, and how" · H: 4 s
 
 N003 · Today we build the full risk management framework, who sets the limits, who challenges them, the three lines of defence, and the what-if stress tests, and by chapter three you'll have the chairman's answer.
@@ -51,12 +48,12 @@ N007 · Basis risk. Two. By Basel's definition, is reputational risk part of ope
 > 1 S: answer "✓ basis" · 2 S: the op-risk card, small · H: 4 s
 
 N008 · No. Legal is in, strategic and reputational are out. Three. Under today's rules, which category makes up the trading book for capital?
-> 1 S: answer "✓ out" · 2 S: the two shelves, small · H: 4 s
+> 1 S: answer "✓ out" · 2 S: the two books, small · H: 4 s
 
 N009 · HFT, held for trading. Good. And one from your own branch: who sanctions a big loan at your bank, the branch manager alone, or a committee?
 > 1 S: answer "✓ HFT" · 2 S: a loan file with "sanction?" · H: 4 s
 
-N010 · Above a limit, a committee. You already live inside a risk framework. Today we walk through the whole house: the dial on the door, the committee tree under the roof, the three walls around it, and the test dials in the yard.
+N010 · Above a limit, a committee. So you already work inside a risk framework. Today we see the rest of it: how much risk the bank wants, who decides, who checks whom, and how the bank tests itself for a bad day.
 > 1 N: "you already work inside it"
 
 ## Opening
@@ -117,8 +114,8 @@ N025 · Quick check. A bank insures its cash in transit. Avoid, reduce, share or
 N026 · Share. The insurer carries part of the loss.
 > 1 G: box 3
 
-N027 · Now come back to the chairman's question: how much risk. Picture a dial on the door, where the needle shows how much risk the bank is taking.
-> 1 S: a dial draws on the house door; needle near the middle
+N027 · Now come back to the chairman's question: how much risk. Picture a dial, where the needle shows how much risk the bank is taking.
+> 1 S: a dial draws beside the Board box; needle near the middle
 
 N028 · Risk appetite is where the Board wants the needle. In RBI's words, it is the total level and types of risk the bank is willing to take, decided in advance, to meet its goals.
 > 1 C: rule card "risk appetite = level and types of risk willing to take, decided in advance" [F5] · 2 S: a green target zone on the dial · 3 B: underline "decided in advance"
@@ -129,7 +126,7 @@ N029 · Risk tolerance is the wiggle room around it. How far the needle may move
 N030 · And risk capacity is the red line. The most risk the bank can carry before it breaks the capital and liquidity rules it must meet. Appetite always sits inside capacity.
 > 1 S: a red line near the top of the dial, "capacity = the most it can carry" [F6] · 2 B: box "appetite inside capacity"
 
-N031 · Keep all three on one clean line: capacity is what you can carry, appetite is what you choose to carry, and tolerance is how far you may drift.
+N031 · So the dial has three marks: the most you can carry, what you choose to carry, and how far you may drift.
 > 1 G: red line, green zone, band, each on its word
 
 N032 · Test that line. The most risk a bank can take before breaching its capital needs: appetite or capacity?
@@ -150,30 +147,30 @@ N036 · Avoid. Second. The variation around the appetite that the bank is willin
 N037 · Risk tolerance. Third. Who sets the risk appetite, the risk department, or the Board?
 > 1 S: answer "✓ tolerance" · 2 S: Q3 · H: 4 s
 
-N038 · The Board. If you said the risk department, hold that thought; the three walls will show what the risk department actually does.
+N038 · The Board. If you said the risk department, hold that thought; the three lines will show what the risk department actually does.
 > 1 S: answer "✓ the Board"
 
-N039 · The dial in one breath: capacity is what you can carry, appetite is what you choose, tolerance is how far you may drift.
+N039 · Read the dial once more: capacity is what you can carry, appetite is what you choose, tolerance is how far you may drift.
 > 1 B: the dial pulses · 2 M: lesson-map node 1 "process and the dial" · H: 1 s
 
-N040 · Stretch for a second. Next, the people.
+N040 · Now let's look at the people and committees who run this framework.
 > 1 S: a small stretch icon · H: 1 s
 
 ## Chapter 2 · Who does what: the committee tree
 
-N041 · Now the people under the roof. First, name the four ways a bank responds to a risk.
+N041 · Now the people who run all this. First, name the four ways a bank responds to a risk.
 > 1 S: chapter title "2 · The committee tree" · H: 4 s
 
 N042 · Avoid, reduce, share, accept. Good. Now a question to start: is the Board's own risk committee made up mostly of the bank's executives, or of outsiders?
 > 1 S: a committee table with empty chairs · H: 4 s
 
-N043 · The usual guess is executives. Keep that guess, and we'll check it in a minute.
+N043 · Most people guess executives. Let's check what RBI's rules actually say.
 > 1 N: "executives?" · 2 S: the table moves to the margin with a "?" tag
 
 N044 · Let's build the tree. At the top sits the Board. RBI says the Board carries the primary responsibility: it understands the risks and sets the limits by looking at how much risk the bank can bear.
-> 1 S: under the roof, a box "Board" draws [F8] · 2 B: underline "main responsibility"
+> 1 S: a box "Board" draws [F8] · 2 B: underline "main responsibility"
 
-N044c · Examiners like asking who approves the bank's risk policy, as seen in December twenty twenty-three and December twenty twenty-six.
+N044c · The exam often asks who approves the bank's risk policy, it came up in December twenty twenty-three and again in December twenty twenty-six.
 > 1 S: exam chips "Dec 2023 · Dec 2026" [recalls]
 
 N044d · Watch the trap here. The options will name a Board committee, the chief risk officer, or the managing director as the one who approves. It is always the Board of Directors that approves the policy, and senior management that carries it out.
@@ -206,7 +203,7 @@ N050 · Once a quarter. Below the Board's committee, the bank runs committees of
 N051 · Under it work the committees for credit risk, market risk and operational risk, alongside ALCO, the Asset Liability Committee, for the balance sheet. RBI says the RMC's members include the CEO and the heads of the credit, market and operational risk committees.
 > 1 S: branches draw under RMC: "credit (CRMC) · market · operational · balance sheet (ALCO)" [F10]
 
-N051c · Take those three short names calmly: CRMC for credit risk, MRMC for market risk, and ORMC for operational risk, all working alongside ALCO under the RMC.
+N051c · The three short names are simple: CRMC for credit risk, MRMC for market risk, and ORMC for operational risk, all working alongside ALCO under the RMC.
 > 1 S: tags under RMC: "CRMC · MRMC · ORMC · ALCO" [F10]
 
 N051a · Watch the two names people mix up. A committee whose members include the CEO and the heads of the risk committees: RMCB or RMC?
@@ -290,7 +287,7 @@ N067 · No, no business targets. Third. The CRO reports to the MD and CEO. Who m
 N068 · The RMCB, the Board's committee, without the MD present.
 > 1 S: answer "✓ RMCB, without the MD"
 
-N069 · Hold the tree in one line: the Board sets, the committees run, and the CRO stays independent of business.
+N069 · So the Board sets, the committees run, and the CRO stays independent of business.
 > 1 B: the tree pulses top to bottom · 2 M: lesson-map node 2 "the committee tree" · H: 1 s
 
 N070 · Next comes the answer to the chairman's question.
@@ -298,33 +295,33 @@ N070 · Next comes the answer to the chairman's question.
 
 ## Chapter 3 · Three lines of defence
 
-N071 · Now the three walls of the house. One quick check from the tree first: does the RMCB have a majority of executives or non-executives?
+N071 · Now, who checks whom inside the bank? One quick check from the committees first: does the RMCB have a majority of executives or non-executives?
 > 1 S: chapter title "3 · Three lines of defence" · H: 4 s
 
 N072 · Non-executives. And from chapter one: what sits inside risk capacity?
 > 1 S: the dial, small · H: 4 s
 
-N073 · Risk appetite. Now picture three walls around the house. RBI's operational-risk note names them: the three lines of defence.
-> 1 S: three walls draw round the house, inner to outer · 2 C: title "three lines of defence" [F17]
+N073 · Risk appetite. RBI's operational-risk note describes three groups of people who protect the bank, one behind the other: the three lines of defence.
+> 1 S: three lines draw round the five boxes, inner to outer · 2 C: title "three lines of defence" [F17]
 
 N074 · The first line is business unit management. The branch, the loan desk, the treasury. They are responsible for finding and managing the risks in their own products and processes.
-> 1 S: wall 1 "business units · own the risks in their products" [F17] · 2 B: underline "responsible"
+> 1 S: line 1 "business units · own the risks in their products" [F17] · 2 B: underline "responsible"
 
 N075 · The second line is an independent risk management function, led by the CRO. It gives its own view, sets the methods, and challenges the first line by questioning its numbers. The compliance function usually sits here too.
-> 1 S: wall 2 "independent risk function + compliance · challenges" [F17] · 2 B: circle "challenges"
+> 1 S: line 2 "independent risk function + compliance · challenges" [F17] · 2 B: circle "challenges"
 
-N076 · The third line is audit. It gives the Board independent assurance that the whole system works. And its staff don't run any of the risk processes themselves. The walls are roles, not buildings: one department can't stand on two walls.
-> 1 S: wall 3 "audit · independent assurance to the Board" [F17] · 2 N: "audit staff don't run risk processes"
+N076 · The third line is audit. It gives the Board independent assurance that the whole system works. And its staff don't run any of the risk processes themselves. The lines are roles, not buildings: one department can't stand in two lines.
+> 1 S: line 3 "audit · independent assurance to the Board" [F17] · 2 N: "audit staff don't run risk processes"
 
 N076a · Audit here means internal audit, and under it concurrent audit, which RBI's directions require commercial banks to run. It examines transactions soon after they happen, in areas like loans, treasury and foreign exchange, as an early warning. Above them sits RBI's own inspection.
-> 1 S: under wall 3: "internal audit · concurrent audit (soon after the transaction) · RBI inspection above" [F35]
+> 1 S: under line 3: "internal audit · concurrent audit (soon after the transaction) · RBI inspection above" [F35]
 
 N076b · And RBI's operational-risk note takes a principle-based and proportionate approach: banks of different size, complexity and risk profile apply the same principles to different depths.
 > 1 N: "op-risk note: principle-based, proportionate (size · complexity · risk profile)" [F36]
 
 
 N077 · Say them with me. Business. Risk and compliance. Audit.
-> 1 G: walls 1, 2, 3 in rhythm
+> 1 G: lines 1, 2, 3 in rhythm
 
 N078 · Now come back to our year-start board meeting. Who owns the risk: the risk department, or the business?
 > 1 S: the "who owns it?" sticky note opens; the two clouds return · H: 4 s
@@ -339,15 +336,15 @@ N081 · Quick check. Your branch spots a new fraud pattern in its own accounts a
 > 1 S: a branch with a magnifier · H: 4 s
 
 N082 · The first line, because the business is managing its own risk. It's tempting to pick the second line because fraud sounds like a risk-department job, yet here the branch is fixing its own check.
-> 1 G: wall 1 · 2 C: trap card "branch tightens its own check → first line, not second"
+> 1 G: line 1 · 2 C: trap card "branch tightens its own check → first line, not second"
 
 N083 · And one more check: where does the compliance function usually sit?
-> 1 S: the three walls, labels hidden · H: 4 s
+> 1 S: the three lines, labels hidden · H: 4 s
 
 N084 · The second line, with the risk function.
-> 1 G: wall 2
+> 1 G: line 2
 
-N085 · Two checks on the walls. Which line gives the Board independent assurance?
+N085 · Two checks on the three lines. Which line gives the Board independent assurance?
 > 1 C: check card "Chapter 3 · 2 questions" · 2 S: Q1 · H: 4 s
 
 N086 · The third line, audit. Second. Can an auditor help design the bank's risk process and then audit it?
@@ -356,19 +353,19 @@ N086 · The third line, audit. Second. Can an auditor help design the bank's ris
 N087 · No. Audit staff stay out of running the risk processes. Otherwise they'd be checking their own work.
 > 1 S: answer "✓ no"
 
-N088 · Keep the three walls in one line: the business owns the risk, the risk function challenges, audit assures.
-> 1 B: the three walls pulse · 2 M: lesson-map node 3 "three lines" · H: 1 s
+N088 · The business owns the risk, the risk function challenges, audit assures.
+> 1 B: the three lines pulse · 2 M: lesson-map node 3 "three lines" · H: 1 s
 
 ## Chapter 4 · Integrated risk management and COSO
 
-N089 · From walls to the whole bank. Two warm-ups first. Which line is the business?
+N089 · Now from one risk to the whole bank. Two warm-ups first. Which line is the business?
 > 1 S: chapter title "4 · All risks together" · H: 4 s
 
-N090 · The first. And from chapter two: can the CRO vote in a sanction committee?
+N090 · The first. And from chapter two: can the CRO vote in a sanction committee, and what changes in April twenty twenty-seven?
 > 1 S: the sanction table, small · H: 4 s
 
-N091 · Only as a full voting member, answering for the decision; otherwise, an adviser with no vote. Now think about this: why not just manage each risk in its own room?
-> 1 S: four rooms of the house, each with its own manager · H: 4 s
+N091 · Until the thirty-first of March twenty twenty-seven, only as a full voting member, answering for the decision; otherwise, an adviser with no vote. From the first of April he has no vote at all. Now think about this: why not just manage each risk in its own room?
+> 1 S: four rooms, each with its own manager · H: 4 s
 
 N092 · Because, as RBI says, risks are highly interdependent, and a problem in one spills into the others, just like a bad news story turning into a run on deposits.
 > 1 S: arrows between the rooms [F19] · 2 N: "reputation → funding risk (B01)"
@@ -397,7 +394,7 @@ N097 · Now, the exam asks about one famous framework. COSO. It stands for the C
 N098 · COSO defined ERM in two thousand four as a process, run by the board, management and staff, applied in setting strategy and across the business. It spots events that may affect the firm and keeps risk within its appetite.
 > 1 C: card "COSO 2004: ERM = a process · board, management, staff · strategy setting · within risk appetite" [F21]
 
-N098c · And why does this body exist at all? To give companies good advice, frameworks for internal control, for managing risk, for governance, and for stopping fraud.
+N098c · And why does this body exist at all? To give companies good advice: frameworks for internal control, for managing risk, for governance, and for stopping fraud.
 > 1 N: "COSO's mission: internal control · ERM · governance · fraud deterrence" [pq 50]
 
 N098a · Notice the word process. ERM runs all year, not once a year.
@@ -430,7 +427,7 @@ N104 · Seven, information and communication. Eight, monitoring.
 N105 · Write the eight in your notebook. Internal environment. Objective setting. Event identification. Risk assessment. Risk response. Control activities. Information and communication. Monitoring.
 > 1 S: the margin notebook gets the eight as each is spoken · H: 10 s
 
-N105a · COSO's four objectives and eight components are a regular favourite in exams, showing up across several recent sittings through June twenty twenty-five.
+N105a · COSO's four objectives and eight components are tested very often, right through June twenty twenty-five.
 > 1 S: exam chips "Jun 2023 · Dec 2023 · Jul 2024 · Dec 2024 · Jun 2025" [recalls]
 
 N106 · Pause there and draw a line under two thousand four. Thirteen years later, in twenty seventeen, COSO refreshed the framework into five components and twenty principles.
@@ -462,20 +459,20 @@ N113 · So ERM means seeing all risks together, and COSO two thousand four has f
 
 ## Chapter 5 · What if? Testing, and how R-B-I supervises
 
-N114 · Now step outside to the test dials in the yard. First, name COSO's four objectives.
+N114 · Now let's move to stress testing and RBI supervision. First, name COSO's four objectives.
 > 1 S: chapter title "5 · What if?" · H: 5 s
 
 N115 · Strategic, operations, reporting, compliance. And from chapter one: what is risk tolerance?
 > 1 S: the dial, small · H: 4 s
 
 N116 · The variation around the appetite that the bank is willing to tolerate. Before the what-if tests, keep three quick names in your pocket for the next few classes, where we actually calculate them: sensitivity, volatility, and downside potential.
-> 1 S: three gauges in the yard, labelled "risk measures": "sensitivity · volatility · downside potential" [F28a]
+> 1 S: three gauges beside the map, labelled "risk measures": "sensitivity · volatility · downside potential" [F28a]
 
 N117 · Sensitivity is how much a value changes for a small move in one factor. Volatility is how much it swings around its average. Downside potential is the worst likely loss, which is value at risk.
 > 1 S: each gauge gets its line [F28a] · 2 N: "statistics: B03 · VaR: B09"
 
 N118 · Now the what-if tests. Stress testing and scenario analysis: two names for the same thing, or two different things?
-> 1 S: one big test dial at the gate, "stress test", with a "?" · H: 4 s
+> 1 S: one big test dial , "stress test", with a "?" · H: 4 s
 
 N119 · Here is RBI's split. Stress tests check how the bank would stand up to unlikely but plausible events, and RBI groups them into two broad kinds: sensitivity tests and scenario tests.
 > 1 C: card "stress tests: unlikely but plausible events → 2 kinds: sensitivity · scenario" [F26] · 2 B: underline "two broad kinds"
@@ -504,10 +501,10 @@ N123 · A scenario test moves many variables together, as one story. Shares, oil
 N124 · And the story can be historical, something that happened, like a market crash or a natural disaster. Or hypothetical, something plausible that hasn't happened yet, like a region-wide collapse of communications.
 > 1 S: two tags under dial 2: "historical: happened" · "hypothetical: not yet" [F26]
 
-N125 · Keep all four terms straight in one line: sensitivity moves one lever, scenario moves many levers in one story; historical means it happened, hypothetical means it could.
+N125 · Sensitivity moves one lever; a scenario moves many levers in one story. Historical means it happened; hypothetical means it could.
 > 1 G: the two branches and the two tags in turn
 
-N125a · Examiners return to stress testing, sensitivity analysis, and scenario analysis often, including papers from July twenty twenty-four through June twenty twenty-six.
+N125a · Stress testing, sensitivity analysis and scenario analysis come back often, in papers from July twenty twenty-four through June twenty twenty-six.
 > 1 S: exam chips "Jul 2024 · Dec 2025 · Jun 2026" [recalls]
 
 N125b · In statement questions, watch for two traps: a false line calling stress testing merely a regulatory formality, or a swap that calls a multi-variable story a sensitivity test.
@@ -546,7 +543,7 @@ N135 · The rating looks at the bank's inherent risks, meaning risks before cont
 N135a · Catching trouble early lets RBI take prompt corrective action, and RBI runs a framework by that exact name: PCA, Prompt Corrective Action.
 > 1 N: "early detection → prompt corrective action · RBI's PCA framework" [F29, F37]
 
-N135b · Prompt Corrective Action, PCA, is another familiar exam name, appearing in both June and December twenty twenty-three.
+N135b · Prompt Corrective Action, PCA, was asked in both June and December twenty twenty-three.
 > 1 S: exam chips "Jun 2023 · Dec 2023" [recalls]
 
 N135c · So what does RBI look at before it steps in? Three things. The capital. The bad loans, by the net N-P-A ratio. And the leverage ratio. Profit used to be on this list too. Since January twenty twenty-two it is not.
@@ -555,7 +552,7 @@ N135c · So what does RBI look at before it steps in? Three things. The capital.
 N135d · For each of them there are three steps on a staircase, and the third is the worst. Take the net N-P-As. From six per cent the bank stands on step one. From nine, on step two. From twelve, on step three.
 > 1 S: staircase · 2 B: "Net NPA: 6 % → Threshold 1 · 9 % → 2 · 12 % → 3" [RBI/2021-22/118 Annex C]
 
-N135i · For capital, RBI measures how far the bank has fallen. The minimum with the buffer is eleven and a half per cent. Up to two and a half points below it is step one. Up to four points below is step two. More than four, step three.
+N135i · For capital, RBI measures how far the bank has fallen. The minimum with the buffer is eleven and a half per cent; we build that number in the Basel classes. Up to two and a half points below it is step one. Up to four points below is step two. More than four, step three.
 > 1 S: staircase · 2 B: "CRAR + buffer 11.5 %: up to 250 bps below → 1 · 250 to 400 → 2 · over 400 → 3" [RBI/2021-22/118 Annex C]
 
 N135j · So a bank at eight per cent is three and a half points short: step two. The leverage ratio works the same way, with half a point for each step. And the C-E-T one ratio has its own limits too. A fall in either one, total capital or C-E-T one, is enough.
@@ -591,10 +588,10 @@ N140 · A stock, the position on one date. Risk-based is the flow.
 N141 · Sensitivity moves one lever, scenario moves many, and RBI supervises by risk and impact, not by size.
 > 1 B: the two dials and the "risk × impact" box pulse · 2 M: lesson-map node 5 "what if · RBS" · H: 1 s
 
-N141a · Now a bank-level stress-test case in today's exam style, where you work out each intermediate number yourself; pause the video whenever you want extra time on the calculator.
+N141a · Now let's work through a bank-level stress-test case in the exam's multi-step style. Pause if you need extra time on the calculator.
 > 1 C: practice card "Case"
 
-N141b · Start with the bank's capital base. Apex Bank holds one thousand two hundred crore rupees of regulatory capital against eight thousand crore rupees of risk-weighted assets.
+N141b · Start with the bank's capital base. Apex Bank holds one thousand two hundred crore rupees of regulatory capital against eight thousand crore rupees of risk-weighted assets, that is, its loans and other assets counted by how risky each one is.
 > 1 C: case card "Apex Bank (illustrative): capital ₹1,200 cr · RWA ₹8,000 cr · capacity floor 11.5 % · appetite 15 % · tolerance ±1 %"
 
 N141l · Next, jot down its three dial markers: a risk capacity floor of eleven point five per cent, the regulator's minimum with its buffer; a Board-set risk appetite of fifteen per cent; and a tolerance band of plus or minus one per cent.
@@ -667,7 +664,7 @@ N147l · Prompt Corrective Action. And that's concurrent audit, part of the thir
 
 ## The map, from memory
 
-N148 · Now the closing map, five branches. Say each one out loud before I draw it. Branch one: the dial. Capacity, appetite, tolerance?
+N148 · Five parts to rebuild, and you go first each time. Capacity, appetite, tolerance: what is each?
 > 1 M: the lesson-map skeleton, five empty branches · H: 5 s
 
 N149 · Capacity is what you can carry, appetite is what you choose, set by the Board, and tolerance is how far you may drift. Four responses: avoid, reduce, share, accept. Branch two: the committee tree?
@@ -687,17 +684,17 @@ N153 · Sensitivity moves one lever, scenario moves many levers in one story, hi
 
 ## Close
 
-N154 · So now you can describe the process and the four responses, tell appetite, tolerance and capacity apart, and draw the committee tree with the CRO rules.
+N154 · That's the framework covered: the risk process, the four responses, appetite versus tolerance and capacity, and the committee tree with the CRO rules.
 > 1 C: "you can now" list: "process · responses · appetite, tolerance, capacity · committees · CRO" (B1.2, B1.3)
 
 N155 · You can name the three lines, the four parts of integrated risk management, COSO's lists, the stress test and its two kinds, and how risk-based supervision works. That covers the risk management framework in the syllabus.
 > 1 C: list adds "three lines · ERM and COSO · sensitivity vs scenario · RBS" (B1.3, B6.6, B3.17)
 
-N156 · If any line made you hesitate, rewatch that chapter. Tonight, sketch the committee tree and the three walls on a blank page. Two minutes.
-> 1 S: a blank page with an empty tree and three empty walls · 2 N: "redraw from memory · 2 min"
+N156 · If one of them slipped, that chapter is worth ten more minutes. Then sketch the committees and the three lines on a blank page. Two minutes.
+> 1 S: a blank page with an empty tree and three empty lines · 2 N: "redraw from memory · 2 min"
 
 N157 · Next class, we pick up the one tool every risk number needs: the calculator. Think about whether a basic calculator can find a standard deviation before we meet again.
 > 1 S: the 8-function calculator · 2 S: the question written large
 
-N158 · That's the framework done. Close the notebook, stretch, and bring your calculator to the next OfficerOS class.
+N158 · That's the framework done. Bring your calculator to the next class; we'll need it from the first minute.
 > 1 N: "that's our class" · 2 S: the page closes; map B in the corner with branches 1 and 2 lit

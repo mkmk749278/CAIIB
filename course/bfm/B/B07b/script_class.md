@@ -84,8 +84,8 @@ N012 · Group those one-off exclusions in two quick threes. First, one-off gains
 N013 · We strip them out because they do not come from running the bank every day, so they tell you nothing about day-to-day operational scale.
 > 1 N: "one-off items ≠ size of the everyday business" [F4]
 
-N014 · Try one on your calculator in two short steps, at your own pace; pause whenever you need to. First, the add-back side: net profit is one hundred and twenty crore, provisions and contingencies are ninety crore, and operating expenses are two hundred and fifty crore.
-> 1 S: try card "net profit 120 · provisions 90 · operating expenses 250 · building sale 15 · H-T-M bonds sale 25 · write-back 10 · gross income?" · H: 30 s
+N014 · Try one on your calculator. Net profit is one hundred and twenty crore, provisions and contingencies are ninety crore, and operating expenses are two hundred and fifty crore. Add the three.
+> 1 S: try card "net profit 120 · provisions 90 · operating expenses 250 · building sale 15 · H-T-M bonds sale 25 · write-back 10 · gross income?" · H: 8 s
 
 N014a · Now the three one-offs sitting inside income to subtract: fifteen crore profit from selling an old building, twenty-five crore from selling held-to-maturity bonds, and ten crore of last year's provision written back. What is the gross income?
 > 1 N: "Now the three one-offs sitting" · H: 15 s
@@ -105,7 +105,7 @@ N017 · Quick boundary check. A regulatory fine paid by the bank: inside operati
 N018 · Inside, because fines belong to legal risk. And provisions made during the year: added back to net profit, or left out?
 > 1 S: answer "✓ inside: legal risk" · H: 4 s
 
-N019 · Added back, because gross income is measured before provisions. Keep one plain line for this first piece: operational risk is people, processes, systems, and outside events; legal is in, strategic and reputational are out; gross income adds back provisions and expenses, and strips out one-offs.
+N019 · Added back, because gross income is measured before provisions. So operational risk is people, processes, systems, and outside events; legal is in, strategic and reputational are out. And gross income adds back provisions and expenses, and strips out one-offs.
 > 1 S: answer "✓ added back" · 2 M: lesson-map node 1 "operational risk: processes, people, systems, external events · legal in · strategic and reputational out · gross income = net profit + provisions + operating expenses − one-offs" · H: 1 s
 
 ## Chapter 2 · The approach India uses: the Basic Indicator Approach
@@ -149,7 +149,7 @@ N031 · One quick edge check. If a bank's gross income in one year is exactly ze
 N032 · No, zero is dropped just like a negative year. And what multiplier turns the operational-risk charge into RWA?
 > 1 S: answer "✓ out" · H: 4 s
 
-N033 · Twelve point five, matching market risk. Hold one crisp rule for India's current method: under the Basic Indicator Approach, take fifteen percent of positive three-year gross income, drop zero or negative years from both sum and count, then multiply by twelve point five.
+N033 · Twelve point five, matching market risk. So the Basic Indicator Approach is fifteen percent of positive three-year gross income, with zero or negative years dropped from both sum and count, and then twelve point five times that for RWA.
 > 1 S: answer "✓ × 12.5" · 2 M: lesson-map node 2 "B-I-A: 15 % × average positive gross income, 3 years · bad years out of sum and count · × 12.5" · H: 1 s
 
 ## Chapter 3 · Basel's other approaches, and the one coming next
@@ -229,7 +229,7 @@ N051 · Next, the bank's own ten-year loss record adjusts that component through
 N051a · Smaller banks in the first slab, and larger banks without five years of high-quality loss data, simply hold the business indicator component itself. Just like before, the final charge multiplies by twelve point five to become RWA.
 > 1 C: card "slab 1, or < 5 years of data → charge = the component · × 12.5" [F17]
 
-N052 · Keep the date boundary firm: for any exam testing rules up to December twenty twenty-six, India's active method is BIA at fifteen percent.
+N052 · For a May or June twenty twenty-seven paper, the rules are those of the thirty-first of December twenty twenty-six, so India's active method is BIA at fifteen percent, and this new approach is the one that comes in from April.
 > 1 C: trap card "new approach as today's ✗ · today: B-I-A 15 %" [F12]
 
 N053 · Quick contrast check. Under Basel Two's TSA, what is the beta for retail banking?
@@ -238,7 +238,7 @@ N053 · Quick contrast check. Under Basel Two's TSA, what is the beta for retail
 N054 · Twelve percent. And under the April twenty twenty-seven approach, what is the slab rate on the first eight thousand crore?
 > 1 S: answer "✓ 12 %" · H: 8 s
 
-N055 · Twelve percent again: two twelves from two different rulebooks, so keep them distinct. Sum up the other methods in one clean line: Standardised splits eight lines at eighteen, fifteen, and twelve; Advanced uses the bank's own ninety-nine point nine percent model; from April twenty twenty-seven, the business indicator climbs twelve, fifteen, and eighteen percent slabs.
+N055 · Twelve percent again: two twelves from two different rulebooks. Standardised splits eight lines at eighteen, fifteen, and twelve; Advanced uses the bank's own ninety-nine point nine percent model; from April twenty twenty-seven, the business indicator climbs twelve, fifteen, and eighteen percent slabs.
 > 1 S: answer "✓ 12 %" · 2 M: lesson-map node 3 "T-S-A: 8 lines, 18 / 15 / 12 · A-M-A: own model, 99.9 %, insurance 20 % · coming 2027: business indicator, slabs 12 / 15 / 18, loss multiplier" · H: 1 s
 
 ## Chapter 4 · All three jars together
@@ -279,7 +279,7 @@ N065 · Quick reminder check: can a bank use Tier Two capital to fill a capital 
 N066 · No, only common equity can fill the buffer. And whenever a ratio falls short, the rupee shortfall is simply the missing percentage times total RWA.
 > 1 S: answer "✓ common equity only" · 2 C: card "shortfall ₹ = (required % − actual %) × total R-W-A" [F18, F19]
 
-N067 · Lock this whole assembly into one line: credit arrives as RWA already; multiply only market and operational charges by twelve point five, add them up, and check five and a half, seven, and nine, or eight, nine and a half, and eleven and a half with the buffer.
+N067 · Credit arrives as RWA already. Multiply only market and operational charges by twelve point five, add them up, and check five and a half, seven, and nine, or eight, nine and a half, and eleven and a half with the buffer.
 > 1 M: lesson-map node 4 "total R-W-A = credit + 12.5 × (market + operational charges) · ratios 5.5 / 7 / 9 · with buffer 8 / 9.5 / 11.5 · shortfall = gap × R-W-A" · H: 1 s
 
 ## A bank's year-end case
@@ -305,7 +305,7 @@ N073 · Step three: does this bank clear the minimums, and does it clear the cap
 N074 · It clears all three minimums comfortably: seven and a half beats five and a half, nine beats seven, and eleven beats nine. With the buffer, however, every single ratio is half a percent short of eight, nine and a half, and eleven and a half. Half a percent of ten thousand crore is fifty crore of common equity needed. Here all three gaps match because additional Tier One and Tier Two are already full; when one ratio lags further behind than the others, the biggest gap sets how much capital the bank must raise, which we drill next class.
 > 1 S: the ruler "7.5 vs 8 · 9 vs 9.5 · 11 vs 11.5" · 2 S: the calculator "10000 × 0.5 % = 50" · 3 S: answer box "minimums met · buffer short by 0.5 % · ₹50 cr of C-E-T 1" [F18, F19]
 
-N075 · Spot the two traps you just beat: seeing eleven percent total capital, thinking it is safely above nine, and stopping without checking the eleven and a half buffer; and trying to plug a buffer gap with Tier Two instead of common equity.
+N075 · Two traps sit in this case: seeing eleven percent total capital, thinking it is safely above nine, and stopping without checking the eleven and a half buffer; and trying to plug a buffer gap with Tier Two instead of common equity.
 > 1 C: trap card "stop at 9 % ✗ · fill the buffer with Tier 2 ✗"
 
 ## Past-exam round
@@ -345,7 +345,7 @@ N084b · Agency services, fifteen percent, so twenty-four crore. Check your scor
 
 ## The jars from memory
 
-N085 · From your memory first. Say each line before I say it. What is operational risk, and how is gross income built?
+N085 · Close your notes; I'll only confirm. What is operational risk, and how is gross income built?
 > 1 M: the lesson-map skeleton, four empty nodes · H: 4 s
 
 N086 · People, processes, systems, and outside events; legal stays in, strategic and reputational stay out; and gross income adds back provisions and expenses while stripping out one-offs. India's charge today?
@@ -371,5 +371,5 @@ N091 · One quick sum to carry into next class. Take tonight's year-end bank: to
 N092 · Next class we put one complete bank on a single page and work five full exam-style questions in a row, combining every capital trap from these last four classes.
 > 1 S: a case sheet with five question boxes
 
-N093 · Three risk buckets, one ratio ruler, and a bank fifty crore short of its buffer. Bring that bank with you; next time on OfficerOS, it sits a full exam paper.
+N093 · All three risks are now in one ratio, and our bank is fifty crore short of its buffer. Keep it in mind; in the next class it sits a full exam paper.
 > 1 N: "that's our class" · 2 S: the page closes; map B with branches 1, 2, 3, 4 and 5 lit

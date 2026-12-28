@@ -21,7 +21,7 @@
 
 ## Warm-up
 
-N001 · Four fifty-five in the afternoon at South Bank's treasury desk. Dealer Meera buys three hundred crore rupees of government bonds. Two questions hit her desk at once: which payment pipe settles her bond trade, and on which day does the cash move?
+N001 · Four fifty-five in the afternoon. Dealer Meera buys three hundred crore rupees of government bonds. Two questions come up at once: which payment pipe settles her bond trade, and on which day does the cash move?
 > 0 C: rule-version card "PSS Act 2007 · PRB w.e.f. 9 May 2025 · RTGS/NEFT FAQs Oct–Nov 2026 · NDS-OM MD 2025 (27 Apr 2026) · as at 31 Dec 2026" · 1 S: notebook page; title "Payment and Settlement Systems" · H: 4 s
 
 N002 · Officers split immediately: some say RTGS handles every large transfer, while others say CCIL settles bonds on a net basis. Keep your choice until the end of class.
@@ -36,7 +36,7 @@ N004 · CRR is one thousand five hundred crore rupees, the ninety percent daily 
 N004a · If you used ninety-nine percent for the floor, remember that temporary rule ended on thirtieth November twenty twenty-six.
 > 1 N: "50000 × 18 % = 9000 ✓" · 2 C: trap card "99 % only 16 Oct–30 Nov 2026 ✗ · 90 % from 1 Dec 2026 ✓" · 3 S: second recall card "Earlier in Module A: international bank messaging network?"
 
-N005 · One quick reach back to forex: which global network carries cross-border bank payment messages without moving money itself?
+N005 · One quick question from international banking: which global network carries cross-border bank payment messages without moving money itself?
 > 1 S: globe icon between two banks · H: 4 s
 
 N006 · SWIFT. Keep that distinction in mind, because we meet its Indian domestic twin tonight.
@@ -134,7 +134,7 @@ N034 · NEFT, because RTGS starts at two lakh rupees. Second: how many batches d
 N035 · Forty-eight half-hourly batches. Third: a company sends sixty crore rupees by NEFT. Is an LEI required?
 > 1 N: "Q2: 48 batches ✓" · H: 4 s
 
-N036 · Yes, LEI applies to both RTGS and NEFT from fifty crore rupees upward. Hold the two pipes in one line: RTGS is gross and instant from two lakh, while NEFT is batched and net across forty-eight daily windows.
+N036 · Yes, LEI applies to both RTGS and NEFT from fifty crore rupees upward. So RTGS is gross and instant from two lakh, while NEFT is batched and net across forty-eight daily windows.
 > 1 N: "Q3: Yes (≥ ₹50 cr applies to NEFT too) ✓" · 2 M: map node "RTGS/NEFT" added to Reserves &amp; payments branch [F1, F9, F14]
 
 ## Chapter 2 · The bank network: INFINET, SFMS, and SWIFT
@@ -173,7 +173,7 @@ N047 · Quick check on the wires. Which organisation operates INFINET and SFMS t
 N048 · IFTAS, the wholly owned RBI subsidiary, while IDRBT built them earlier. And does SFMS settle funds between banks?
 > 1 N: "Q1: IFTAS ✓" · H: 4 s
 
-N049 · No, messaging only; settlement occurs in RBI's books. Keep the wire picture simple: INFINET is the road, SFMS is the envelope, and IFTAS runs both.
+N049 · No, messaging only; settlement occurs in RBI's books. Think of a letter: INFINET is the road, SFMS is the envelope, and IFTAS runs both.
 > 1 N: "Q2: No — messaging only ✓" · 2 S: Ch 2 dims to corner card [F15, F16, F17]
 
 ## Chapter 3 · Market plumbing: NDS-OM, CCIL, DvP, STP, and depositories
@@ -220,7 +220,7 @@ N062 · Through novation, CCIL steps into the middle: it becomes buyer to every 
 N063 · It guarantees settlement through a Settlement Guarantee Fund, upfront initial margins, daily mark-to-market margins that collect price swings each evening, and committed bank credit lines.
 > 1 N: "CCIL guarantee: novation + Settlement Guarantee Fund (SGF) + margins" [F21]
 
-N064 · Note Clearcorp's six platforms in two groups. For bonds and money markets: NDS-OM for G-secs, NDS Call for call and notice money, TREPS for triparty repo, and CROMS for market repo. For forex and derivatives: FX-Clear for interbank dollar-rupee, and ASTROID for Overnight Indexed Swaps, or OIS.
+N064 · Clearcorp runs six platforms, in two groups. For bonds and money markets: NDS-OM for G-secs, NDS Call for call and notice money, TREPS for triparty repo, and CROMS for market repo. For forex and derivatives: FX-Clear for interbank dollar-rupee, and ASTROID for Overnight Indexed Swaps, or OIS.
 > 1 C: card "Clearcorp platforms: NDS-OM (G-sec) · TREPS (triparty repo) · CROMS (repo) · FX-CLEAR (USD-INR) · ASTROID (OIS)" [F22] · 2 M: map node "CCIL"
 
 N064a · FX-Clear has come up more than once: CCIL launched it, and Clearcorp operates it today.
@@ -268,7 +268,7 @@ N076 · Strict price-time priority. Second: under DvP Three, are securities sett
 N077 · Net, because both legs are netted. Third: which Clearcorp platform handles interbank dollar-rupee spot and swaps?
 > 1 N: "Q2: Net (both legs) ✓" · 2 N: "CCIL also settles interbank USD-INR net as CCP" · H: 4 s
 
-N078 · FX-Clear. Hold the market plumbing in one line: NDS-OM matches anonymously, STP sends it straight, and CCIL guarantees net DvP Three settlement on T plus one.
+N078 · FX-Clear. Follow one bond trade through: NDS-OM matches it anonymously, STP sends it straight on, and CCIL guarantees net DvP Three settlement on T plus one.
 > 1 N: "Q3: FX-CLEAR ✓" · 2 S: Ch 3 dims to corner card [F19, F21, F22, F23, F25]
 
 ## Chapter 4 · The law and the new overseer: PSS Act and PRB
@@ -318,7 +318,7 @@ N092 · Quick check on the law. Which board oversees India's payment systems tod
 N093 · The Payments Regulatory Board, from ninth May two thousand twenty-five. And how many days does an operator have to appeal a refusal under Section nine?
 > 1 N: "Q1: PRB, w.e.f. 9 May 2025 ✓" · H: 4 s
 
-N094 · Thirty days. Hold the law in one line: the PSS Act protects net finality under Section twenty-three, and the six-member PRB leads oversight.
+N094 · Thirty days. And the two facts of law asked most: the PSS Act protects net finality under Section twenty-three, and the six-member PRB leads oversight.
 > 1 N: "Q2: 30 days (s. 9) ✓" · 2 S: Ch 4 dims [F29, F30, F32, F33]
 
 ## Close
@@ -392,8 +392,8 @@ N098q · Question six, no options: a client sends thirty-six lakh fifty thousand
 N098r · Three thousand two hundred rupees exactly. Repo plus two is eight percent: thirty-six lakh fifty thousand times zero point zero eight, times four, divided by three hundred sixty-five.
 > 1 N: "36,50,000 × 8% × 4 ÷ 365 = ₹3,200 ✓" [F6]
 
-N099 · All four layers of India's payment plumbing are now locked in: RTGS and NEFT on the rupee pipes, INFINET and SFMS on the wires, NDS-OM and CCIL on net DvP Three, and the PSS Act with the six-member PRB.
-> 1 S: four blank slots glow one by one · H: 5 s
+N099 · From the counter to the law: RTGS and NEFT carry rupees, INFINET and SFMS carry the messages, NDS-OM and CCIL settle bonds net on DvP Three, and the PSS Act stands behind it all with the six-member PRB.
+> 1 M: the closing map fills on the voice: "RTGS · NEFT", "INFINET · SFMS", "NDS-OM · CCIL · DvP-III · T+1", "PSS Act s. 23 · PRB 6"; the whole map glows once · H: 2 s
 
 N101 · One quick review before next time: jot down the launch years of NDS, RTGS, NDS-OM, and NEFT without peeking.
 > 1 C: homework card "Draw 4-node map + years: NDS (2002), RTGS (2004), NDS-OM (Aug 2005), NEFT (Nov 2005)"
@@ -401,5 +401,5 @@ N101 · One quick review before next time: jot down the launch years of NDS, RTG
 N102 · Next class, we stay on Meera's bond desk to see why bond prices drop the moment RBI raises interest rates.
 > 1 S: preview card "Next class: Bonds — why price and yield move like a see-saw"
 
-N103 · Every rupee and every bond now has its pipe. Pour yourself some tea, and bring those four launch years along to the next OfficerOS class.
+N103 · Next time you send an RTGS at the counter, you'll know every step behind it. Keep those four launch years ready for the next class.
 > 1 S: notebook closes gently

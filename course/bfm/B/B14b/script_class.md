@@ -45,7 +45,7 @@ N009c · Watch two common traps: multi-statement questions flip reduce to increa
 > 1 C: trap card "Increase ✗ reduce ✓ · RSF ↔ NDTL swapped · 2 decimals"
 
 
-N010 · Lock in the India effective date: after COVID nineteen deferrals from the original Basel twenty eighteen target and RBI's April twenty twenty and April twenty twenty-one dates, NSFR took effect in India on the first of October, twenty twenty-one.
+N010 · One date the exam asks: NSFR took effect in India on the first of October, twenty twenty-one. Basel's target was twenty eighteen, and COVID nineteen pushed RBI's April twenty twenty and April twenty twenty-one dates further.
 > [N | Date Card: India Effective Date = 1 October 2021 (after COVID deferrals) | F2]
 
 ## Chapter 1 · NSFR Formula, Applicability & ASF Factors (2:30 – 6:00)
@@ -97,8 +97,8 @@ N019a · One quick check before we flip to assets: does a four-month inter-bank 
 N019b · Zero percent, because regular financial-institution funding under six months gets zero stable-funding credit.
 > [N | Break Misconception: 0% ASF (financial institutions under 6 months get 0%) | F5]
 
-N019c · Hold this chant for ASF: one-year horizon, one hundred percent floor, effective first October twenty twenty-one; ASF steps one hundred, ninety-five, ninety, fifty, zero, and national development banks under one year always get fifty.
-> 1 N: "Hold this chant for ASF"
+N019c · One-year horizon, one hundred percent floor, effective first October twenty twenty-one. ASF steps one hundred, ninety-five, ninety, fifty, zero, and national development banks under one year always get fifty.
+> 1 M: lesson-map node 1 "NSFR 1 y · 100 % | ASF 100 · 95 · 90 · 50 · 0"
 
 
 ## Chapter 2 · RSF Factors & Off-Balance-Sheet Items (6:00 – 9:30)
@@ -197,8 +197,8 @@ N035a · One more on RSF: what weight applies to unencumbered residential mortga
 N035b · Sixty-five percent RSF.
 > [N | Answer: 65% RSF | F7]
 
-N035n · Keep this chant for RSF: zero on cash and all CRR, five on Level one, sixty-five on low-risk mortgages, eighty-five on corporate loans and gold, one hundred on NPAs and one-year financial loans, plus five on credit lines and three on trade guarantees.
-> 1 N: "Keep this chant for RSF"
+N035n · The RSF ladder once more: zero on cash and all CRR, five on Level one, sixty-five on low-risk mortgages, eighty-five on corporate loans and gold, one hundred on NPAs and one-year financial loans, plus five on credit lines and three on trade guarantees.
+> 1 M: node 2 "RSF 0 · 5 · 65 · 85 · 100 | +5 · +3"
 
 N035c · Now let us work a full Coastal Bank case step by step. Grab a scratchpad or pause whenever you want; we will compute ASF first and RSF second.
 > 1 C: title card "Case: Coastal Bank NSFR"
@@ -206,7 +206,7 @@ N035c · Now let us work a full Coastal Bank case step by step. Grab a scratchpa
 N035d · Step one, Coastal Bank's liabilities: four hundred and fifty crore of regulatory capital over one year, one thousand two hundred crore of less stable retail deposits under one year, a three hundred crore nine-month refinance from SIDBI, and two hundred and fifty crore of three-month inter-bank deposits.
 > 1 S: "Capital 450 · retail 1,200 · SIDBI 9 m 300 · inter-bank 3 m 250"
 
-N035f · Press it through yourself first, and pause me if you're mid-way. What is Coastal Bank's total Available Stable Funding in crore?
+N035f · What is Coastal Bank's total Available Stable Funding in crore?
 > 1 S: "Step 1: ASF?" · H: 16 s
 
 N035g · One thousand six hundred and eighty crore. Capital gives four hundred and fifty; less stable retail is one thousand two hundred times zero point nine zero, or one thousand and eighty; nine-month SIDBI refinance is three hundred times zero point five zero, or one hundred and fifty; three-month inter-bank gets zero. Adding four hundred and fifty plus one thousand and eighty plus one hundred and fifty gives one thousand six hundred and eighty crore ASF.
@@ -215,7 +215,7 @@ N035g · One thousand six hundred and eighty crore. Capital gives four hundred a
 N035h · Step two, Coastal Bank's assets in two quick chunks. First, one hundred and eighty crore of total CRR at zero percent, four hundred crore of unencumbered Level one government securities at five percent, and one thousand crore of two-year performing corporate loans at one hundred percent risk weight, which take eighty-five percent RSF.
 > 1 S: "Step 2: RSF?" · H: 5 s
 
-N035o · Second, add a five hundred crore eighteen-month loan to an NBFC at one hundred percent RSF, and three hundred crore of off-balance-sheet trade letters of credit at three percent. Stay on it a moment; stop me if you need longer. What is total Required Stable Funding in crore?
+N035o · Second, add a five hundred crore eighteen-month loan to an NBFC at one hundred percent RSF, and three hundred crore of off-balance-sheet trade letters of credit at three percent. What is total Required Stable Funding in crore?
 > 1 N: "Second add a five hundred" · H: 18 s
 
 N035i · One thousand three hundred and seventy-nine crore. Total CRR is zero; Level one is four hundred times zero point zero five, or twenty; corporate loans are one thousand times zero point eight five, or eight hundred and fifty; the eighteen-month NBFC loan is five hundred; trade letters of credit are three hundred times zero point zero three, or nine. Adding twenty plus eight hundred and fifty plus five hundred plus nine gives one thousand three hundred and seventy-nine crore RSF.
@@ -295,8 +295,8 @@ N048c · And which two Basel Three Liquidity Returns are filed quarterly within 
 N048d · BLR three for available unencumbered assets and BLR seven for NSFR.
 > [N | Answer: BLR-3 (Unencumbered Assets) and BLR-7 (NSFR) | F12]
 
-N048e · Carry this chant for returns: BLR three and seven go quarterly in twenty-one days; the other five go monthly in fifteen; BLR two flags one percent concentration and BLR four flags five percent foreign currency.
-> 1 N: "Carry this chant for returns"
+N048e · So BLR three and seven go quarterly in twenty-one days; the other five go monthly in fifteen. BLR two flags one percent concentration and BLR four flags five percent foreign currency.
+> 1 M: node 3 "BLR 3, 7: quarterly, 21 d | others: monthly, 15 d"
 
 
 ## Chapter 4 · Key Exam Traps & Interdependent Items (13:15 – 14:45)
@@ -356,8 +356,8 @@ N062e · Third: under NSFR, does zero percent RSF apply to excess CRR only or to
 N062f · Total CRR, covering both mandatory and excess balances.
 > [N | Answer: Total CRR (both mandatory and excess) | F6]
 
-N062g · Keep this final comparison chant: LCR guards thirty days with excess CRR only; NSFR guards one year with zero RSF on all CRR; SLS tracks ten percent overseas currency while BLR four tracks five percent of total liabilities.
-> 1 N: "Keep this final comparison chant"
+N062g · LCR guards thirty days with excess CRR only; NSFR guards one year with zero RSF on all CRR. SLS tracks ten percent overseas currency while BLR four tracks five percent of total liabilities. Two pairs, and the exam loves to mix them.
+> 1 M: node 4 "two pairs: excess CRR / all CRR · 10 % / 5 %"
 
 
 ## Practice, Module B Wrap-up & Homework (14:45 – 16:30)
@@ -393,7 +393,7 @@ N068i · Question five: what RSF factor applies to gold held by the bank, and wh
 N068j · Eighty-five percent for both.
 > 1 N: "85 % · 85 %"
 
-N068k · Question six is a small case. A bank has six hundred crore of stable retail deposits and one hundred and forty crore of ten-month funding from companies. Its Required Stable Funding is seven hundred crore. What is its NSFR to two decimal places? Pause here if you'd like a little longer.
+N068k · Question six is a small case. A bank has six hundred crore of stable retail deposits and one hundred and forty crore of ten-month funding from companies. Its Required Stable Funding is seven hundred crore. What is its NSFR to two decimal places?
 > 1 S: "Q6: stable 600 · corporate 10 m 140 · RSF 700" · H: 16 s
 
 N068l · Ninety-one point four three percent, non-compliant. Six hundred times zero point nine five is five hundred and seventy crore, plus one hundred and forty times zero point five zero is seventy crore, giving six hundred and forty crore ASF. Dividing six hundred and forty by seven hundred times one hundred equals ninety-one point four three percent.
@@ -405,18 +405,18 @@ N068m · Question seven, spot the false statement: Option A, BLR seven is quarte
 N068n · Option C is not true. BLR three is quarterly within twenty-one days, paired with BLR seven.
 > 1 N: "C · BLR-3 quarterly"
 
-N068o · Before we close Module B, four anchors go on the board: NSFR with its ASF steps, the RSF ladder, the returns calendar, and the two pairs to keep apart. Can you say each one before I do?
-> 1 N: "Before we close Module B" · H: 8 s
+N068o · The last map of the module. Start with NSFR: what horizon, what floor, and how does ASF step down?
+> 1 M: the lesson-map skeleton, four empty boxes · H: 8 s
 
 
-N069 · First, NSFR runs over one year at a one hundred percent floor from first October twenty twenty-one, with ASF stepping down from one hundred to ninety-five, ninety, fifty, and zero, and national development banks always at fifty under one year.
-> [B | Mind-map B complete: All 10 branches. | —]
+N069 · One year at a one hundred percent floor from first October twenty twenty-one, with ASF stepping down from one hundred to ninety-five, ninety, fifty, and zero, and national development banks always at fifty under one year. And the RSF side?
+> 1 M: node 1 fills · H: 5 s
 
-N069a · Second, RSF runs zero on cash and all CRR, five on Level one, sixty-five on low-risk mortgages, eighty-five on corporate loans and gold, one hundred on NPAs and one-year financial loans, plus five on credit lines and three on trade guarantees.
-> 1 N: "Second RSF runs zero on"
+N069a · RSF runs zero on cash and all CRR, five on Level one, sixty-five on low-risk mortgages, eighty-five on corporate loans and gold, one hundred on NPAs and one-year financial loans, plus five on credit lines and three on trade guarantees. Which returns, how often, and which pairs must stay apart?
+> 1 M: node 2 "RSF ladder" fills · H: 5 s
 
-N069b · Third and fourth, BLR three and seven go quarterly in twenty-one days while the other five go monthly in fifteen, and keep the two pairs clear: excess CRR for thirty-day LCR versus all CRR for one-year NSFR, and ten percent overseas SLS versus five percent BLR four.
-> 1 N: "Third and fourth BLR three"
+N069b · BLR three and seven go quarterly in twenty-one days while the other five go monthly in fifteen. And the two pairs: excess CRR for thirty-day LCR versus all CRR for one-year NSFR, and ten percent overseas SLS versus five percent BLR four.
+> 1 M: node 3 fills, then node 4 on "two pairs"; the whole map glows once; the Module B map's branch 8 adds "NSFR · tools · returns" and is complete · H: 1 s
 
 
 N070 · Every single topic of Module B is now complete, from risk fundamentals and Basel capital stacks through market, credit, operational, and liquidity risk, and our Module B revision class comes next to pull the whole map together with the high-yield traps.
@@ -427,5 +427,5 @@ N071 · One short exercise to carry forward: write out the seven BLR returns wit
 > [S | Homework card | —]
 
 
-N072 · That completes Module B from start to finish. Be genuinely proud of getting through it. Take a well-earned evening off; next time on OfficerOS, we pull the whole module together in the revision class.
+N072 · That was the hardest module of this paper, and you've finished it. Be genuinely proud. Take a well-earned evening off; next class, we pull the whole module together.
 > [S | Goodbye card | —]

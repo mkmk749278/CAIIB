@@ -102,8 +102,8 @@ N025a · One more before we move on: a bank's temporary assets divided by volati
 N025b · Strained, because any reading below one point zero means liquid assets cannot fully cover volatile short-term liabilities.
 > [N | Break Misconception: Strained—anything below 1.0 signals potential liquidity strain | F5]
 
-N025c · Keep one short line for stock rules: core and temporary assets up, volatile and illiquid down; cover below one flashes red; inter-bank borrowing caps at two hundred percent of Net Worth, or three hundred at eleven point two five CRAR.
-> 1 N: "Keep one short line for"
+N025c · Core and temporary assets up, volatile and illiquid down. Cover below one flashes red. Inter-bank borrowing caps at two hundred percent of Net Worth, or three hundred at eleven point two five CRAR.
+> 1 M: lesson-map node 1 "stock ratios · IBL 200 / 300 %"
 
 
 ## Chapter 2 · Structural Liquidity Statement, Tolerance Limits & Broad Norms (6:00 – 9:15)
@@ -187,8 +187,8 @@ N039a · Try a quick cumulative sum, and give the keys a go yourself before I go
 N039b · Yes, it sits inside the cap. Add the crore gaps first: twelve plus eighty-four gives ninety-six crore. Add the crore outflows: three hundred plus nine hundred gives one thousand two hundred crore. Ninety-six divided by one thousand two hundred is eight percent, safely under ten percent. Always add the crore gaps and crore outflows, never the two percentages.
 > 1 N: "96 ÷ 1,200 = 8 % ✓ · add crore, not %"
 
-N039c · Carry this chant for the ladder: five, ten, fifteen, twenty on cumulative outflows across thirty days; overseas caps at ten years, seventy long, eighty long plus medium.
-> 1 N: "Carry this chant for the"
+N039c · Say it with me: five, ten, fifteen, twenty, on cumulative outflows across thirty days. Overseas: caps at ten years, seventy long, eighty long plus medium.
+> 1 M: node 2 "ladder 5 · 10 · 15 · 20 | overseas 10 y · 70 · 80"
 
 
 ## Chapter 3 · Currencies, Overseas Operations & Foreign Banks (9:15 – 11:45)
@@ -223,7 +223,8 @@ N048 · Back to our Dubai branch opener: can a bank net a US dollar maturity def
 N049 · No. Inter-currency netting is strictly disallowed, because convertibility can vanish in stress.
 > [N | Reveal: No—inter-currency netting is not allowed | F11]
 
-N050 · Keep this line for cross-border liquidity: ten percent currency gets its own tank, zero netting across currencies, stricter of host or home, and subsidiaries plus foreign branches in India stay self-reliant.
+N050 · So a ten percent currency gets its own tank, with zero netting across currencies. The stricter of host or home applies. And subsidiaries plus foreign branches in India stay self-reliant.
+> 1 M: node 3 "currencies ≥ 10 % · stricter of host / home"
 > [B | Takeaway banner: ">=10% currencies tracked separately; Host/Home stricter applies" | F11–F13]
 
 ## Chapter 4 · MIS, Five SLS Parts, Due Dates & Controls (11:45 – 14:15)
@@ -299,8 +300,8 @@ N066e · Third: within how many days must Part A one be filed with RBI?
 N066f · Within seven days from the fifteenth or the last day of the month.
 > [N | Answer: Within 7 days of the 15th or last day of the month | F15]
 
-N066g · Hold this calendar chant: Indian A one, A two, A three fortnightly in seven; overseas Part B monthly in fifteen; consolidated Part C quarterly in twenty-one.
-> 1 N: "Hold this calendar chant Indian"
+N066g · Indian A one, A two, A three: fortnightly, in seven days. Overseas Part B: monthly, in fifteen. Consolidated Part C: quarterly, in twenty-one.
+> 1 M: node 4 "A1–A3 · 7 d | B · 15 d | C · 21 d"
 
 
 ## Practice, Map Recap & Homework (14:15 – 15:45)
@@ -330,7 +331,7 @@ N034g · Step three, roll into Days two to seven: inflows are eight hundred and 
 N034h · Cumulative seven-day negative mismatch is one hundred and eighty crore on cumulative outflows of one thousand five hundred crore.
 > 1 N: "Gap 180 · outflows 1,500"
 
-N034i · Step four, test the two-to-seven-day cap: divide one hundred and eighty by one thousand five hundred, and multiply by one hundred. Take a moment with it; pause me if you need. Does it breach the ten percent limit?
+N034i · Step four, test the two-to-seven-day cap: divide one hundred and eighty by one thousand five hundred, and multiply by one hundred. Does it breach the ten percent limit?
 > 1 S: "Step 4: % vs 10 %" · H: 12 s
 
 N034j · Yes: twelve percent, breaching the ten percent tolerance limit by two percentage points and requiring ALCO action.
@@ -376,7 +377,7 @@ N072d · Question five, no options, and feel free to pause for the sum. Day one 
 N072e · Eleven percent, breaching the ten percent two-to-seven-day cap by one percentage point. Cumulative negative mismatch is sixteen plus ninety-four, or one hundred and ten crore, divided by cumulative outflows of one thousand crore, giving eleven percent.
 > 1 N: "110 ÷ 1,000 = 11 % ✗"
 
-N072f · Question six, a branch case. A bank has a Net Worth of five hundred crore and a CRAR of twelve percent. It has borrowed one thousand two hundred crore from other domestic banks, and two hundred crore more through collateralised TREPS. Is it within RBI's inter-bank liability cap? Think it through; the pause button is yours.
+N072f · Question six, a branch case. A bank has a Net Worth of five hundred crore and a CRAR of twelve percent. It has borrowed one thousand two hundred crore from other domestic banks, and two hundred crore more through collateralised TREPS. Is it within RBI's inter-bank liability cap?
 > 1 S: "Q6: NW 500 · CRAR 12 % · IBL 1,200 + TREPS 200" · H: 15 s
 
 N072g · Yes. Because CRAR is at or above eleven point two five percent, the ceiling is three hundred percent of Net Worth, or one thousand five hundred crore. Collateralised TREPS is excluded, leaving one thousand two hundred crore safely inside the cap.
@@ -388,17 +389,17 @@ N072h · Question seven: under RBI structural liquidity guidelines, what is the 
 N072i · Twenty percent of cumulative cash outflows, and the next time bucket is thirty-one days to two months.
 > 1 N: "20 % · 31 days–2 months"
 
-N072j · Before we close, try the chants from memory first: the stock ratios, the ladder, the cross-border rules, and the returns. Can you say each one before I do?
-> 1 N: "Before we close try the" · H: 8 s
+N072j · Now four boxes, no notes. The stock ratios: which way is good for each, and where does inter-bank borrowing stop?
+> 1 M: the lesson-map skeleton, four empty boxes · H: 8 s
 
-N073 · Stock ratios: core and temporary assets up, volatile and illiquid down; cover below one flashes red; inter-bank borrowing caps at two hundred percent of Net Worth, or three hundred at eleven point two five CRAR.
-> [B | Mind-map B branch 10: Stock Ratios, SLS Limits, Broad Norms, Currencies, Overseas, 5 Parts | —]
+N073 · Core and temporary assets up, volatile and illiquid down; cover below one flashes red; inter-bank borrowing caps at two hundred percent of Net Worth, or three hundred at eleven point two five CRAR. The ladder's four caps?
+> 1 M: node 1 fills · H: 5 s
 
-N073a · Maturity ladder: five, ten, fifteen, twenty on cumulative outflows across thirty days; overseas caps at ten years, seventy long, eighty long plus medium.
-> 1 N: "Maturity ladder five ten fifteen"
+N073a · Five, ten, fifteen, twenty on cumulative outflows across thirty days; overseas caps at ten years, seventy long, eighty long plus medium. And the last two: currencies, and returns?
+> 1 M: node 2 fills · H: 5 s
 
-N073b · Cross-border and returns: ten percent currency gets its own tank with zero netting, stricter of host or home, subsidiaries and foreign branches stay self-reliant; Indian A one, A two, A three fortnightly in seven, overseas Part B monthly in fifteen, consolidated Part C quarterly in twenty-one.
-> 1 N: "Cross-border and returns ten percent"
+N073b · A ten percent currency gets its own tank with zero netting, stricter of host or home, and subsidiaries and foreign branches stay self-reliant. Returns: Indian A one, A two, A three fortnightly in seven, overseas Part B monthly in fifteen, consolidated Part C quarterly in twenty-one.
+> 1 M: node 3 fills, then node 4 on "Returns"; the whole map glows once; the Module B map's branch 8 adds "RBI's ratios · ladder · returns" · H: 1 s
 
 N074 · Next class, we move to Basel Three's thirty-day survival test: the Liquidity Coverage Ratio and the April twenty twenty-six run-off changes.
 > [S | Next-class teaser card: LCR, HQLA, Haircuts, FALLCR & 1 Apr 2026 Run-offs | —]
@@ -406,5 +407,5 @@ N074 · Next class, we move to Basel Three's thirty-day survival test: the Liqui
 N075 · One short exercise to carry into next class: write out the four cumulative mismatch limits and the periodicity of all five SLS parts from memory.
 > [S | Homework card | —]
 
-N076 · That wraps up RBI's quantitative liquidity rulebook from stock snapshots to supervisory returns. Put the ratios away for the evening; next on OfficerOS, we face the thirty-day survival test.
+N076 · These were dry numbers, and you stayed with them. Put the ratios away for the evening; next class, we see if a bank can survive thirty bad days.
 > [S | Goodbye card | —]

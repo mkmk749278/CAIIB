@@ -113,7 +113,7 @@ N022 · Now a classic India-specific trap: can an Indian commercial bank use int
 > 1 C: trap card "India regulatory capital: IMA (VaR) allowed?" · H: 4 s
 
 
-N023 · No. As at thirty-first December twenty twenty-six, RBI mandates the Standardised Duration Method for commercial banks, keeping VaR strictly internal.
+N023 · No. For capital, RBI asks commercial banks to use the Standardised Duration Method. VaR stays an internal tool.
 > 1 B: box "NO IMA in India" · 2 N: "Current: Standardised Duration Method" [F12]
 
 
@@ -187,7 +187,7 @@ N039 · No, those Directions adopt the Simplified Standardised Approach, keeping
 > 1 N: "Q3: No — SSA only ✓" [F13]
 
 
-N040 · Keep this core picture steady: VaR is a cut-off crossed on one day in a hundred, never the worst possible loss; variance-covariance uses a normal formula, historical simulation replays past days, Monte Carlo draws random paths, and Indian banks keep VaR internal.
+N040 · VaR is a cut-off crossed on one day in a hundred, never the worst possible loss. Variance-covariance uses a normal formula, historical simulation replays past days, Monte Carlo draws random paths. And Indian banks keep VaR internal.
 > 1 C: chapter summary card "VaR = exceedance cut-off · 3 methods · internal in India"
 
 ## Chapter 2 · Computing VaR on the calculator
@@ -225,7 +225,7 @@ N046 · Sum one, worked step by step. Kiran's desk holds one hundred crore rupee
 > 1 S: calculator keypad + data card "Position = ₹100 cr · σ = 0.80%/day · 99% (z = 2.33)"
 
 
-N047 · Find Kiran's one-day VaR at ninety-nine percent confidence, using zed equal to two point three three. Run the keys once on your own; I can wait if you pause.
+N047 · Find Kiran's one-day VaR at ninety-nine percent confidence, using zed equal to two point three three.
 > 1 N: "1-day VaR = 100 × 0.80% × 2.33 × √1" [F20] · H: 12 s
 
 
@@ -313,7 +313,7 @@ N065 · Smaller, because the zed-score drops from two point three three to one p
 > 1 N: "Q2: Smaller (lower z) ✓" [F21]
 
 
-N066 · Lock this second rule down: single-position VaR is position times daily volatility times zed-score times square root of days; scale days by square root of t, scale confidence by the ratio of zed-scores, and obey any printed zed-score.
+N066 · So VaR for one position is position times daily volatility times zed-score times square root of days. For more days, use the square root of t; for another confidence level, use the ratio of the zed-scores; and always obey a printed zed-score.
 > 1 C: chapter summary card "Days → × √t · Confidence → × (z_new ÷ z_old)" · 2 M: node "Single-position VaR sums"
 
 N066a · Now let us work one multi-step branch case in today's exam style, where you derive volatility from raw daily returns before computing VaR. That exact chain, mean to variance to standard deviation to VaR, came up in June twenty twenty-six.
@@ -322,7 +322,7 @@ N066a · Now let us work one multi-step branch case in today's exam style, where
 N066b · Godavari Bank's treasury holds four thousand corporate bonds priced at one thousand rupees each. Over the last five trading days, daily returns were plus four percent, minus two percent, plus two percent, zero percent, and plus one percent.
 > 1 N: "4,000 bonds × ₹1,000 · returns +4 −2 +2 0 +1"
 
-N066c · Step one: find the total portfolio value and the mean daily return across those five days. Take the time you need on the calculator, and pause me if it helps.
+N066c · Step one: find the total portfolio value and the mean daily return across those five days.
 > 1 C: card "Step 1: value and mean?" · H: 12 s
 
 N066d · Four thousand times one thousand gives forty lakh rupees. For the mean, add four minus two plus two plus zero plus one, which equals five; divide by five to get one percent.
@@ -421,7 +421,7 @@ N082 · Below, because the two-rho cross term turns negative and subtracts from 
 > 1 N: "Q2: Below (2ρ term negative) ✓" [F24]
 
 
-N083 · Carry this portfolio rule with you: combined VaR is square root of VaR one squared plus VaR two squared plus two rho VaR one VaR two; only correlation plus one adds straight, and anything below plus one earns diversification savings.
+N083 · For two books: square root of VaR one squared plus VaR two squared plus two rho VaR one VaR two. Only correlation plus one adds straight; anything below plus one earns diversification savings.
 > 1 C: chapter summary card "ρ < +1 → VaR_p < VaR₁ + VaR₂" · 2 M: node "Two-position VaR & correlation"
 
 ## Chapter 4 · Back-testing and stress tests
@@ -454,7 +454,7 @@ N090 · Basel's traffic-light table sorts those two hundred and fifty days into 
 > 1 S: traffic-light chart · 2 N: "Green (0–4): +0.00 → multiplier 3.00" [F25, F29]
 
 
-N091 · Yellow, or Amber, is five to nine exceptions, where the bank must prove its model is sound. Notice the easy pattern in the plus factor: it starts at zero point four zero for five exceptions, climbs by zero point one zero to zero point five zero at six, jumps by zero point one five to zero point six five at seven, then steps by zero point one zero again to zero point seven five at eight and zero point eight five at nine.
+N091 · Yellow, or Amber, is five to nine exceptions, where the bank must prove its model is sound. The plus factor climbs with every exception: zero point four zero at five, zero point five zero at six, zero point six five at seven, zero point seven five at eight, and zero point eight five at nine.
 > 1 N: "Yellow (5–9): +0.40 to +0.85 (bank must justify)" [F29]
 
 
@@ -519,7 +519,7 @@ N105a · Now an exam-style practice round with seven fresh questions. Question o
 N105b · One lakh eleven thousand eight hundred and forty rupees. Position is eight lakh; times one point five percent is twelve thousand; times two point three three is twenty-seven thousand nine hundred and sixty; times square root of sixteen, which is four, gives one lakh eleven thousand eight hundred and forty.
 > 1 S: answer "✓ ₹1,11,840"
 
-N105c · Question two, no-options numerical: a twenty-crore book has one percent daily volatility, and the question prints zed equal to two for ninety-five percent confidence. Pause here if you'd like a little longer.
+N105c · Question two, no-options numerical: a twenty-crore book has one percent daily volatility, and the question prints zed equal to two for ninety-five percent confidence. What is the nine-day VaR, in lakh rupees?
 > 1 C: card "Q2: ₹20 cr · 1 % · z = 2 · 9 days" · H: 15 s
 
 N105d · One hundred and twenty lakh. Follow the printed zed of two: twenty crore times one percent is zero point two crore; times two is zero point four; times square root of nine, which is three, gives one point two zero crore, or one hundred and twenty lakh.
@@ -561,7 +561,7 @@ N105o · That closes the round, and four branches of tonight's map are still emp
 ## Close
 
 
-N110 · First, VaR is an exceedance cut-off rather than a worst-case ceiling, built via variance-covariance, historical simulation, or Monte Carlo, and kept internal in India. Second, single-position VaR multiplies position, volatility, zed-score, and square root of days, scaling confidence only by zed-score ratios. Third, combining two books earns diversification savings whenever correlation sits below plus one. And fourth, one-day back-testing checks accuracy through Green, Yellow, and Red zones while stress testing peers forward into extreme crashes.
+N110 · VaR is an exceedance cut-off rather than a worst-case ceiling, built via variance-covariance, historical simulation, or Monte Carlo, and kept internal in India. One position multiplies position, volatility, zed-score, and square root of days. Two books together earn diversification savings whenever correlation sits below plus one. And one-day back-testing checks accuracy through Green, Yellow, and Red zones, while stress testing looks at extreme crashes.
 > 1 M: all 4 nodes illuminate and connect to "Market Risk Measurement"
 
 
@@ -577,5 +577,5 @@ N113 · Next class we step over to the credit desk, where we meet the three numb
 > 1 N: preview question "Credit risk: what 3 numbers give Expected Loss?"
 
 
-N114 · That completes VaR, back-testing, and stress testing. Rest well tonight, try that short fifty-crore sum, and OfficerOS opens the credit desk next.
+N114 · VaR has one job: to put a number on an ordinary bad day. Try that short fifty-crore sum tonight; next class, we sit at the credit desk.
 > 1 S: closing card fades cleanly

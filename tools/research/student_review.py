@@ -2,6 +2,7 @@
 """student_review.py bfm : one listener goes through a WHOLE subject, module by module, as a real student would (owner, 28 Dec 2026).
 
 Every earlier review heard one class alone. This one shows what only a run of classes shows: sameness, AI or script feel, tiredness, trust.
+--round 2 --mods B,C : the mended modules once more, for the other Gemini (STUDENT2_...). --refresh JOB : same classes, today's words.
 Writes GitHub jobs of at most 62 KB (research/jaiib/tasks/github_test/STUDENT_BFM_A_1.md ...); all parts of a module go to one Gemini, in order (lanes.py).
 Spoken words only, with (pause) and [MIND MAP ON SCREEN: ...]; no other cue."""
 import json, os, re, sys, glob
@@ -74,7 +75,7 @@ Look at your answers to all parts. Then: my satisfaction with the module (1 to 1
 '''
 
 def main():
-    s = sys.argv[1]; base = f'{R}/course/{s}' if os.path.isdir(f'{R}/course/{s}') else f'{R}/course/jaiib/{s}'
+    a = sys.argv[1:]; rnd = a[a.index('--round') + 1] if '--round' in a else ''; only = a[a.index('--mods') + 1].split(',') if '--mods' in a else None; s = a[0]; base = f'{R}/course/{s}' if os.path.isdir(f'{R}/course/{s}') else f'{R}/course/jaiib/{s}'
     k = lambda c: (c[0], int(re.sub(r'\D', '', c) or 99), c)
     C = {}
     for f in glob.glob(base + '/00_start/script_class.md') + glob.glob(base + '/[A-Z]/*/script_class.md'):
@@ -82,6 +83,7 @@ def main():
     mods = {}
     for c in sorted(C, key=k): mods.setdefault('A' if c == '00' else c[0], []).append(c)
     for m, L in mods.items():
+        if only and m not in only: continue
         T = []
         for c in L:
             t = next(l for l in open(C[c]).read().splitlines() if l.startswith('# ')); q = re.search(r'"([^"]+)"', t)
@@ -92,8 +94,17 @@ def main():
             if P[-1] and (z + b > room or z >= want): P.append([]); z = 0
             P[-1].append((c, t)); z += b
         for i, p in enumerate(P, 1):
-            job = f'STUDENT_{s.upper()}_{m}_{i}'
+            job = f'STUDENT{rnd}_{s.upper()}_{m}_{i}'
             carry = 'First read your own answers to the earlier parts of this module on your branch, so that you hear what comes again.' if i > 1 else 'You start fresh.'
             t = f"# {job}: the whole subject as a student · {p[0][0]} to {p[-1][0]}\n\n" + ASK.format(job=job, i=i, n=len(P), m=m, carry=carry, exam=EXAM[s], last=LAST if i == len(P) else '') + ''.join(x for _, x in p)
             open(f'{OUT}/{job}.md', 'w').write(t); print(job, [c for c, _ in p], len(t.encode()) // 1000, 'KB')
-main()
+def refresh(job):
+    f = f'{OUT}/{job}.md'; t = open(f).read(); s = job.split('_')[1].lower(); base = f'{R}/course/{s}' if os.path.isdir(f'{R}/course/{s}') else f'{R}/course/jaiib/{s}'
+    back = {v: k.split(':')[1] for k, v in SPECIAL.items() if k.startswith(s + ':')}
+    h, *P = re.split(r'(?m)^(?=### Class )', t)
+    for i, p in enumerate(P):
+        c = re.match(r'### Class (\w+)', p)[1]; d = back.get(c, f'{c[0]}/{c}') if s == 'bfm' else f'{c[0]}/{c}'
+        P[i] = p.split('\n')[0] + '\n' + spoken(f'{base}/{d}/script_class.md') + '\n\n'
+    open(f, 'w').write(h + ''.join(P)); print(job, 'refreshed', len(P), 'classes')
+if '--refresh' in sys.argv: [refresh(j) for j in sys.argv[2:]]
+else: main()

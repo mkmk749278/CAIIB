@@ -571,7 +571,7 @@ N119 · Paddy is standard: it needs two seasons. The card is NPA. And security u
 N119a · Now a full case, with no options, the way June twenty twenty-six set two of them. South Bank's Guntur branch, review date thirty-first December twenty twenty-six.
 > 1 S: case board "South Bank Guntur · review 31 Dec 2026 · no options"
 
-N119b · Account one: a four-crore term loan with an instalment due on thirtieth June twenty twenty-six, still unpaid. Remember July and August both have thirty-one days. Give the SMA one, SMA two, and NPA dates, and say whether it goes to CRILC. Your calculator, your pace; pause whenever you need to.
+N119b · Account one: a four-crore term loan with an instalment due on thirtieth June twenty twenty-six, still unpaid. Remember July and August both have thirty-one days. Give the SMA one, SMA two, and NPA dates, and say whether it goes to CRILC.
 > 1 N: "A1: ₹4 cr term loan · due 30 Jun 2026 unpaid → SMA-1? SMA-2? NPA? CRILC?" · H: 14 s
 
 N119c · SMA one on thirtieth July, SMA two on twenty-ninth August, NPA on twenty-eighth September. Count thirty, sixty, and ninety days from the due date. And four crore is under the five-crore CRILC line, so it is not reported there, unless the borrower owes the bank five crore or more in all.

@@ -407,7 +407,7 @@ N093 · Now a tight eight-question exam round to lock in your speed. One, the be
 > 1 C: practice card "Mixed round · 5" · 2 S: Q1 · H: 5 s
 
 N094 · Five to eleven per cent, eight minus three and eight plus three.
-> 1 S: ✓ Q1 · 2 S: Q2 · H: 15 s
+> 1 S: ✓ Q1 · H: 1 s
 
 N098a · Two, statement form. Statement one: volatility is measured by the standard deviation. Statement two: standard deviation is in the same units as the data. Statement three: the coefficient of variation is the mean divided by the standard deviation. Which statements are correct?
 > 1 C: practice card "Recent-paper forms · 7" · 2 S: Q6, three statements · H: 6 s
@@ -469,7 +469,7 @@ N102 · Same mean, pick lower SD; when both differ, compare SD divided by mean, 
 > 1 M: branch 3 fills · H: 5 s
 
 N103 · Volatility scales with the square root of time: take the root first, then multiply to go longer or divide to go shorter, using the trading days the question gives. That's the whole map.
-> 1 M: branch 4 fills; the whole map glows once; the Module B map gets branch 5 "Statistics"
+> 1 M: branch 4 fills; the whole map glows once; the Module B map gets a small tool box at its corner "Calculator tools: mean · variance · SD · CV · √time"
 
 ## Close
 

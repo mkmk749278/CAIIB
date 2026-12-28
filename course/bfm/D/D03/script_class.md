@@ -349,7 +349,7 @@ N055a · Now the age trap. An NPA spends its first twelve months as sub-standard
 > 1 S: ladder: sub-standard (12 months) → doubtful clock starts [F24]
 
 
-N055b · A loan turned NPA on thirty-first March twenty twenty-five. Balance one crore twenty lakh, security eighty lakh. What is the provision on thirty-first December twenty twenty-six? Press it through yourself first, and pause me if you're mid-way.
+N055b · A loan turned NPA on thirty-first March twenty twenty-five. Balance one crore twenty lakh, security eighty lakh. What is the provision on thirty-first December twenty twenty-six?
 > 1 C: card "NPA 31 Mar 2025 · ₹120 L · security ₹80 L · on 31 Dec 2026?" · 2 H: 15 s · H: 12 s
 
 
@@ -480,7 +480,7 @@ N070c · Hiding stress now draws whatever higher provision and penalty RBI decid
 > 1 C: card "RSA 21: concealment / evergreening → higher provisioning + penalty at RBI's discretion" [F45, F47]
 
 
-N072 · Your turn. Suppose Ongole slips to doubtful one, balance one hundred lakh, security sixty lakh. Work out its accelerated provision. Run the keys once on your own; I can wait if you pause.
+N072 · Your turn. Suppose Ongole slips to doubtful one, balance one hundred lakh, security sixty lakh. Work out its accelerated provision.
 > 1 S: calculator prompt · 2 N: "Your turn: D1 accelerated · ₹100 L · security ₹60 L" · 3 H: 15 s · H: 12 s
 
 
@@ -672,7 +672,7 @@ N092u · Four: an unsecured infrastructure loan with an escrow, to a company wit
 N092v · Twenty-five per cent. The escrow's twenty per cent is lost under the accelerated table.
 > 1 N: "25 % ✓" [F34, F22]
 
-N092w · Fifth, no options: South Bank has five hundred crore lent to a borrower who owes eighteen hundred crore across lenders. No plan is in place three hundred sixty-five days after the review period began. What is the extra provision? Take the time you need on the calculator, and pause me if it helps.
+N092w · Fifth, no options: South Bank has five hundred crore lent to a borrower who owes eighteen hundred crore across lenders. No plan is in place three hundred sixty-five days after the review period began. What is the extra provision?
 > 1 N: "Q5: exposure ₹500 cr · borrower ₹1,800 cr · no plan by day 365 → extra provision?" · H: 14 s
 
 N092x · One hundred seventy-five crore. Twenty per cent after the first hundred and eighty days, plus fifteen more: thirty-five per cent of five hundred.

@@ -14,12 +14,12 @@ N001 · Last class we passed credit risk off the balance sheet; tonight we turn 
 > [S | notebook page; title card "B12 · Operational risk" · N: rule-version badge "RBI Rules as at 31 December 2026"]
 
 
-N002 · First, a quick spoken check of last class's four credit derivatives: CDS and TRS are unfunded, with CDS moving credit risk alone and TRS moving credit plus market risk.
-> 1 S: homework check table "CDS (unfunded, credit only) · TRS (unfunded, credit + market) · CLN (funded, double risk) · CSO (spread option)"
+N002 · First, last class's four credit derivatives. Which two are unfunded, and which of them carries market risk as well?
+> 1 S: homework check table "CDS · TRS · CLN · CSO", second column empty · H: 5 s
 
 
-N003 · A Credit Linked Note is funded so the investor carries both issuer and reference risk, while a Credit Spread Option pays whenever credit spreads widen.
-> 1 G: checkmark across all four rows ✓
+N003 · CDS and TRS are unfunded. CDS moves credit risk alone; TRS moves credit plus market risk. A Credit Linked Note is funded, so the investor carries both issuer and reference risk, while a Credit Spread Option pays whenever credit spreads widen.
+> 1 S: the column fills as spoken "CDS: unfunded, credit only · TRS: unfunded, credit + market · CLN: funded, double risk · CSO: pays on spread"
 
 
 N004 · Operational risk has appeared in seven of the last eight papers, most often testing the seven event types, the eight business lines, and their betas.
@@ -132,8 +132,8 @@ N021 · Inside, while strategic and reputational risk sit outside. Second, which
 > 1 N: "Inside ✓" · 2 S: card "Q2: Where does project finance sit?" · H: 4 s
 
 
-N022 · Commercial banking at fifteen percent. Anchor this first layer cleanly: operational risk includes legal risk and excludes strategic and reputational risk, mapped across four causes, six effects, seven Basel event types, and eight business lines at eighteen, fifteen, and twelve percent betas with project finance sitting in commercial banking at fifteen percent.
-> 1 N: "Commercial banking (15%) ✓" · 2 S: chapter card "Legal IN · Strategic/Reputational OUT · 7 events · 8 lines"
+N022 · Commercial banking at fifteen percent. So operational risk includes legal risk and excludes strategic and reputational risk. We sort it by four causes, six effects, seven Basel event types, and eight business lines at eighteen, fifteen, and twelve percent betas.
+> 1 N: "Commercial banking (15%) ✓" · 2 M: lesson-map node 1 "legal in · 7 events · 8 lines" · 3 S: chapter card "Legal IN · Strategic/Reputational OUT · 7 events · 8 lines"
 
 ## Chapter 2 · Principles and organisation structure
 
@@ -196,8 +196,8 @@ N034 · Seventeen principles across three pillars, building on Basel's twelve pr
 > 1 N: "17 (RBI) vs 12 (BCBS 2021) ✓" · 2 S: card "Q2: Which line is ORMD?" · H: 4 s
 
 
-N035 · The second line of defence. Keep this governance rule steady: operational risk governance rests on Basel's twelve principles and RBI's seventeen principles across three resilience pillars, enforced by three lines of defence where business units manage daily risk, independent ORMD challenges them, and internal audit provides assurance without running the risk.
-> 1 N: "Line 2 ✓" · 2 S: chapter card "3 Lines: Business (1) · ORMD (2) · Audit (3)"
+N035 · The second line of defence. So Basel gives twelve principles, and RBI gives seventeen across three resilience pillars. Business units manage daily risk, independent ORMD challenges them, and internal audit provides assurance without running the risk.
+> 1 N: "Line 2 ✓" · 2 M: node 2 "12 + 17 principles · 3 lines" · 3 S: chapter card "3 Lines: Business (1) · ORMD (2) · Audit (3)"
 
 ## Chapter 3 · Tools: mapping, RCSA, loss data, and KRIs
 
@@ -212,7 +212,7 @@ N038 · Tool one is business process mapping: charting every step of a workflow 
 N039 · Tool two is Risk and Control Self-Assessment, RCSA, often paired with scorecards, where teams score inherent risk, control strength, and residual risk.
 > 1 N: "RCSA + Scorecards: Inherent risk − Controls = Residual risk" [F11]
 
-N039a · Books also turn that score into one number. Multiply probability by impact. Then multiply by the part that the control does not cover. And take the square root.
+N039a · Books also turn that score into one number. Multiply probability by impact. Then multiply by the part that the control does not cover. And take the square root, which only brings the product of two scores back to the size of one.
 > 1 C: "Risk level = √(probability × impact × (1 − control))" (textbook score, not an RBI formula)
 
 N039b · A teller fraud has probability five and impact eight, and the controls stop twenty-five percent of it. What is the risk level?
@@ -256,8 +256,8 @@ N047 · KRIs. Second, why do banks run scenario analysis alongside historical lo
 > 1 N: "KRIs ✓" · 2 S: card "Q2: Why scenario analysis?" · H: 4 s
 
 
-N048 · To capture rare, severe tail events that have not yet occurred in internal history. Hold the toolkit in order: process mapping, periodic Risk and Control Self-Assessment, frequency-versus-severity loss databases, live Key Risk Indicators, and forward-looking scenario analysis for rare tail shocks.
-> 1 N: "Rare severe tail events ✓" · 2 S: chapter card "Map · RCSA · Loss Data (Freq×Sev) · KRIs · Scenarios"
+N048 · To capture rare, severe tail events that have not yet occurred in internal history. So a bank works in this order: process mapping, periodic Risk and Control Self-Assessment, frequency-versus-severity loss databases, live Key Risk Indicators, and scenario analysis for the rare shocks.
+> 1 N: "Rare severe tail events ✓" · 2 M: node 3 "map · RCSA · loss data · KRI · scenario" · 3 S: chapter card "Map · RCSA · Loss Data (Freq×Sev) · KRIs · Scenarios"
 
 ## Chapter 4 · Measurement, mitigation, and operational resilience
 
@@ -265,7 +265,7 @@ N049 · Now move to capital measurement and operational resilience. First, one q
 > 1 S: chapter title "4 · Measurement, Mitigation & Resilience" · 2 N: recall prompt "2 loss dimensions?" · H: 4 s
 
 
-N050 · Frequency and severity. Now check how operational risk capital is measured in India as at thirty-first December twenty twenty-six.
+N050 · Frequency and severity. Now the capital for all this. You worked these sums in the operational risk capital class, so we go fast and stop only where the exam sets traps.
 > 1 N: "Frequency × Severity ✓"
 
 
@@ -327,7 +327,7 @@ N058f · Maximum acceptable downtime before critical operations must resume.
 N058i · Third, what does Recovery Point Objective measure during a disaster recovery test?
 > [H | Check Q (3s): "What does RPO measure in disaster recovery?" | F19] · H: 4 s
 
-N058j · The maximum acceptable age of data loss before systems recover. Keep this capital-and-resilience rule steady: Indian banks currently hold fifteen percent BIA capital on positive gross income with Basel Three Standardised Approach arriving on first April twenty twenty-seven, insurance complements controls without an Indian BIA cap, and operational resilience tests recovery speed via RTO and data tolerance via RPO.
+N058j · The maximum acceptable age of data loss before systems recover. So Indian banks hold fifteen percent BIA capital on positive gross income, with the Basel Three Standardised Approach arriving on first April twenty twenty-seven. Insurance complements controls without an Indian BIA cap. And resilience is tested by recovery speed, RTO, and data tolerance, RPO.
 > [N | Answer: Maximum acceptable data loss window | F19]
 
 
@@ -399,20 +399,20 @@ N064n · The new Basel Three Standardised Approach built on the Business Indicat
 
 ## Map Recap & Close
 
-N065 · Before we close, four layers of operational risk wait on tonight's map. Can you name all four before I walk through them?
-> 1 S: full mind map B12 · H: 6 s
+N065 · Say the seven events, the three lines and the tools to yourself while the map is still empty. First box: what is inside operational risk, and what stays out?
+> 1 M: the lesson-map skeleton, four empty boxes · H: 6 s
 
 
-N066 · Definition and taxonomy: legal risk sits inside while strategic and reputational sit outside, mapped across four causes, six effects, seven event types, and eight business lines at eighteen, fifteen, and twelve percent betas.
-> 1 G: branch 1 glows
+N066 · Legal risk sits inside while strategic and reputational sit outside, mapped across four causes, six effects, seven event types, and eight business lines at eighteen, fifteen, and twelve percent betas. Next two boxes: who guards it, and with which tools?
+> 1 M: node 1 fills · H: 5 s
 
 
-N067 · Governance and tools: twelve Basel principles and seventeen RBI principles across three resilience pillars, three lines of defence, process mapping, RCSA, loss data, live KRIs, and scenario analysis.
-> 1 G: branches 2 & 3 glow
+N067 · Twelve Basel principles and seventeen RBI principles across three resilience pillars, and three lines of defence. The tools are process mapping, RCSA, loss data, live KRIs, and scenario analysis. And the last box: capital, and getting back on our feet?
+> 1 M: node 2 fills, then node 3 on "the tools" · H: 4 s
 
 
-N068 · Measurement and resilience: fifteen percent BIA in force today, Basel Three Standardised Approach arriving first April twenty twenty-seven, controls backed by insurance, and tested BCP with RTO and RPO.
-> 1 G: branch 4 glows
+N068 · Fifteen percent BIA in force today, Basel Three Standardised Approach arriving first April twenty twenty-seven, controls backed by insurance, and tested BCP with RTO and RPO.
+> 1 M: node 4 fills "BIA 15 % · 1 Apr 2027 SA · RTO · RPO"; the whole map glows once; the Module B map gets branch 7 "Operational risk" · H: 1 s
 
 
 N069 · One short exercise to carry to next class: jot down all seven Basel event types from memory with one real branch example beside each.
@@ -423,5 +423,5 @@ N070 · Next class we enter liquidity risk: a rumour on WhatsApp, a Monday morni
 > 1 N: next-class teaser "Next: Liquidity Risk (flows, stress tests & CFP)"
 
 
-N071 · That completes operational risk from cause and event to resilience. Step away from the screen for a while; next class on OfficerOS, we meet a bank that is profitable yet runs short of cash.
+N071 · A forged cheque, a dead ATM network, a flooded data centre: you can now name, measure and plan for each. Step away from the screen for a while; next class, we meet a bank that is profitable yet runs short of cash.
 > 1 S: close card "B12 complete"

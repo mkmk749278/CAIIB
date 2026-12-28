@@ -42,7 +42,7 @@ N002 · First, let us close last class's homework. A loan of one hundred crore, 
 N003 · At a hundred percent, the risk-weighted amount is the full one hundred crore, so capital is eleven and a half crore. At fifty percent, the risk-weighted amount drops to fifty crore, and capital is five point seven five crore. Same loan, half the capital.
 > 1 S: the calculator "100 × 100 % = 100 · 100 × 11.5 % = 11.5" · 2 S: "100 × 50 % = 50 · 50 × 11.5 % = 5.75" · 3 S: answer box "₹11.5 cr · ₹5.75 cr" [F2, B05 F13]
 
-N004 · So the risk weight decides how much capital a loan eats. Today we trace where those weights come from using one customer file, Godavari Steels: a term loan of one hundred crore, a letter of credit limit of fifty crore, and a guarantee of twenty crore. Keep those three figures on the corner of the board; we will work out their capital together just before the exam round.
+N004 · So the risk weight decides how much capital a loan eats. Today we trace where those weights come from using one customer file, Godavari Steels: a term loan of one hundred crore, a letter of credit limit of fifty crore, and a guarantee of twenty crore. Note those three figures; we'll work out their capital together at the end.
 > 1 S: the file opens, three papers "term loan ₹100 cr · LC ₹50 cr · guarantee ₹20 cr" · 2 S: a weighing scale, empty · 3 C: goal card "weights · conversion for off-balance items · collateral · one customer's capital"
 
 ## Chapter 1 · Who is the borrower?
@@ -125,7 +125,7 @@ N021 · Quick check before we move on. An unrated company owes the banking syste
 N022 · One hundred and fifty percent, because its banking-system exposure crosses two hundred crore. If you said one hundred, remember that two-hundred-crore cap for unrated borrowers. Next, a loan to a scheduled Indian bank holding its full conservation buffer: what weight?
 > 1 S: answer "✓ 150 %" · H: 4 s
 
-N023 · Twenty percent, set by that bank's own capital rather than a rating. Keep one plain line for this whole first tray: Centre zero, State guarantee twenty, Indian banks by capital, big unrated firms one hundred and fifty.
+N023 · Twenty percent, set by that bank's own capital rather than a rating. So far: Centre zero, State guarantee twenty, Indian banks by capital, big unrated firms one hundred and fifty.
 > 1 S: answer "✓ 20 %" · 2 M: lesson-map node 1 "by borrower: Govt 0 · State-guaranteed 20 · banks by capital · companies by rating · unrated big 150" · H: 1 s
 
 ## Chapter 2 · What kind of loan is it?
@@ -142,7 +142,7 @@ N027 · Personal loans are kept out of regulatory retail. Since November twenty 
 N028 · Next, housing loans to individuals. Two things decide the weight: the size of the loan, and the loan-to-value ratio, LTV, which is simply the share of the house's value that the loan funds.
 > 1 S: a house with a bar "loan ÷ value = L-T-V" · 2 N: "L-T-V = total outstanding (incl. interest, charges) ÷ realisable value" [F15]
 
-N029 · Keep the housing shortcut first: a home loan up to seventy-five lakh with LTV within eighty sits at thirty-five percent; only a small loan up to thirty lakh may go above eighty, up to ninety, at fifty percent, because loans above thirty lakh cannot go past eighty at all; and above seventy-five lakh the LTV ceiling is seventy-five, at fifty percent. In exact bands: up to thirty lakh, LTV up to eighty gets thirty-five percent, and above eighty up to ninety gets fifty; above thirty up to seventy-five lakh, LTV up to eighty gets thirty-five percent, never above eighty; above seventy-five lakh, LTV up to seventy-five gets fifty percent.
+N029 · Take the housing loans by size. Up to thirty lakh: LTV up to eighty gets thirty-five percent, and above eighty up to ninety gets fifty. Above thirty and up to seventy-five lakh: LTV can never go above eighty, and the weight is thirty-five percent. Above seventy-five lakh: LTV can go only up to seventy-five, and the weight is fifty percent.
 > 1 S: a table "≤ ₹30 lakh: L-T-V ≤ 80 → 35 % · 80–90 → 50 % | ₹30–75 lakh: ≤ 80 → 35 % | > ₹75 lakh: ≤ 75 → 50 %" [F15]
 
 N029a · One date rule to keep clear. Housing loans sanctioned between October twenty twenty and March twenty twenty-three took thirty-five or fifty percent by LTV alone, regardless of loan size, and they keep that weight. A fresh loan sanctioned today follows the size table we just walked through.
@@ -172,13 +172,13 @@ N035a · Home loans that turn bad are treated more gently, because the house sti
 N036 · Four smaller lines you will meet on the sheet. Alternative investment funds, privately pooled funds, carry one hundred and fifty percent. Capital market exposure, such as loans against shares or equity investments, carries one hundred and twenty-five percent, or the rating's weight if higher. Staff loans backed by retirement benefits or a house mortgage carry twenty percent, while other staff loans carry seventy-five. Anything else on the books takes one hundred percent.
 > 1 C: card "AIFs 150 % · capital market 125 % or rating if higher · staff loans 20 % / 75 % · other assets 100 %" [F18]
 
-N037 · Check two from this tray. First, an unsecured NPA with fifty-five percent already provided: what risk weight?
+N037 · Two from this part. First, an unsecured NPA with fifty-five percent already provided: what risk weight?
 > 1 S: question card · H: 4 s
 
 N038 · Fifty percent, because provisions have crossed fifty percent. Second, a working-capital loan of two crore to a small shop with twelve crore turnover, inside a well-spread retail book: what weight?
 > 1 S: answer "✓ 50 %" · H: 5 s
 
-N039 · Seventy-five percent, regulatory retail: small business under fifty crore turnover, ordinary product, well under seven and a half crore. Hold one line for this whole second tray: retail seventy-five, personal one hundred and twenty-five, cards one hundred and fifty, and NPAs drop as provisions rise.
+N039 · Seventy-five percent, regulatory retail: small business under fifty crore turnover, ordinary product, well under seven and a half crore. Notice how the weights climb: retail seventy-five, personal one hundred and twenty-five, cards one hundred and fifty. And an NPA's weight drops as provisions rise.
 > 1 S: answer "✓ 75 %" · 2 M: lesson-map node 2 "by loan type: retail 75 · personal 125 · cards 150 · housing by size and L-T-V · C-R-E 100 · N-P-A by provision" · H: 1 s
 
 ## Chapter 3 · Items that never touch the balance sheet
@@ -234,7 +234,7 @@ N055 · Quick check on the funnel. What is the conversion factor for a short-ter
 N056 · Twenty percent. And for an undrawn limit the bank can cancel any time, for a small borrower?
 > 1 S: answer "✓ 20 %" · H: 4 s
 
-N057 · Zero percent. Keep one clean line for off-balance-sheet items: off the books, multiply twice; financial guarantee one hundred, performance and bid bond fifty, trade letter of credit twenty.
+N057 · Zero percent. Anything off the books is multiplied twice, first by its conversion factor and then by the borrower's weight. Financial guarantee one hundred, performance and bid bond fifty, trade letter of credit twenty.
 > 1 S: answer "✓ 0 %" · 2 M: lesson-map node 3 "off-balance: amount × C-C-F × RW · 100 financial · 50 performance, bid · 20 trade L-C · undrawn 20 / 50 / 0" · H: 1 s
 
 ## Chapter 4 · Collateral and guarantees that cut the weight
@@ -242,10 +242,10 @@ N057 · Zero percent. Keep one clean line for off-balance-sheet items: off the b
 N058 · Notice one pair the exam keeps testing: financial guarantee at one hundred percent, versus performance guarantee and bid bond at fifty percent.
 > 1 S: the C-C-F cards, figures hidden · H: 3 s
 
-N060 · The conversion factor for a bid bond was asked in December twenty twenty-five and again in June twenty twenty-six. Keep financial guarantees at one hundred and job-linked guarantees at fifty cleanly apart.
+N060 · A bid bond's conversion factor was asked in December twenty twenty-five and again in June twenty twenty-six. A guarantee for money is one hundred; a guarantee for a job is fifty.
 > 1 C: past-exam tag "Dec 2025 · Jun 2026 · bid bond 50 %"
 
-N061 · Now the third tray: security. Banks hold collateral on many loans, and under RBI rules only certain approved collateral cuts capital, and only after a haircut, which is a safety markdown in case the security's price falls before the bank can sell it.
+N061 · Now the fourth piece: security. Banks hold collateral on many loans, and under RBI rules only certain approved collateral cuts capital, and only after a haircut, which is a safety markdown in case the security's price falls before the bank can sell it.
 > 1 S: the third tray "collateral"; a pair of scissors [F26]
 
 N062 · RBI calls this credit risk mitigation, and Indian banks must use the comprehensive approach. It always works account by account, never across a whole portfolio at once.
@@ -275,7 +275,7 @@ N069 · How big is each haircut? Watch the table fill, one row at a time. Two fl
 N069a · Corporate bonds use the same three bands, and you can build their rows from the Government one. For triple A and double A, just double it: one, four, and eight percent. For single A down to triple B, it is two, six, and twelve percent.
 > 1 N: "Corporate bonds: same three bands"
 
-N069b · And four kinds of security lose nothing at all: the bank's own deposits, National Savings Certificates, Kisan Vikas Patras, and the surrender value of a life policy.
+N069b · National Savings Certificates, Kisan Vikas Patras and the surrender value of a life policy lose nothing either, just like cash and the bank's own deposits.
 > 1 C: haircut table adds a row "0 %: own deposits · NSC · KVP · policy surrender value" [F29]
 
 N070 · Put this on your calculator. A loan of one hundred crore to a triple B company, secured by Government securities worth sixty crore with three years left. Find the exposure after mitigation and the risk-weighted assets. Stop the video here if you'd like to press the keys yourself.
@@ -293,37 +293,37 @@ N073 · When a single loan has two kinds of collateral, trim each one by its own
 N074 · Now guarantees as mitigation. A guarantee works by substitution: you swap the borrower's weight for the guarantor's weight on the guaranteed slice, while the uncovered slice keeps the borrower's weight. Naturally, that helps only when the guarantor carries a lower weight than the borrower.
 > 1 C: rule card "guarantee: substitution · covered part → guarantor's weight · rest → borrower's weight · only a lower-weight guarantor helps" [F31]
 
-N075 · Try a substitution sum. A fifty-crore loan to a double B company, which carries one hundred and fifty percent weight, with thirty crore guaranteed by a State Government. What are the risk-weighted assets? Take the time you need on the calculator, and pause me if it helps.
+N075 · Try a substitution sum. A fifty-crore loan to a double B company, which carries one hundred and fifty percent weight, with thirty crore guaranteed by a State Government. What are the risk-weighted assets?
 > 1 S: try card "₹50 cr · BB 150 % · ₹30 cr State-guaranteed · R-W-A?" · H: 12 s
 
 N076 · Split the loan into two slices. The guaranteed thirty crore takes the State Government guarantee weight of twenty percent: thirty times zero point two is six crore. The uncovered twenty crore keeps double B's one hundred and fifty percent: twenty times one point five is thirty crore. Six plus thirty equals thirty-six crore, down from seventy-five crore without the guarantee.
 > 1 S: the calculator "30 × 20 % = 6 · 50 − 30 = 20 · 20 × 150 % = 30 · 6 + 30 = 36" · 2 S: answer box "R-W-A ₹36 cr (₹75 cr unguaranteed)" [F31, F4]
 
-N077 · Two guarantee rules the exam checks often: the guarantee must be direct, explicit, irrevocable, and unconditional, and once the loan becomes an NPA, the guarantee stops counting as mitigation. Keep one plain line for this third tray: eligible collateral cuts exposure after its haircut, plus eight percent for a currency mismatch; a guarantee simply swaps the weight.
+N077 · Two guarantee rules the exam checks often: the guarantee must be direct, explicit, irrevocable, and unconditional, and once the loan becomes an NPA, the guarantee stops counting as mitigation. Remember what each one does: collateral cuts the exposure after its haircut, with eight percent more off for a currency mismatch; a guarantee swaps the borrower's weight for the guarantor's.
 > 1 C: card "direct · explicit · irrevocable · unconditional · loan turns N-P-A → no more relief" [F31]
 
-N078 · One last thing. What if the guarantee ends before the loan does? This is called a maturity mismatch. First, two cases where the protection does not count at all: its original maturity was under one year, or it has three months or less left today.
+N078 · One last thing. What if the protection, a guarantee or a bond, ends before the loan does? This is called a maturity mismatch. First, two cases where the protection does not count at all: its original maturity was under one year, or it has three months or less left today.
 > 1 C: card "protection ends before the loan = maturity mismatch · original maturity < 1 year → ignored · ≤ 3 months left → ignored" [F32]
 
-N078a · In every other case, it counts in part. Three steps. Step one, take the years left on the guarantee, and take away zero point two five, which is three months. Step two, do the same with the years left on the loan, but never count the loan as more than five years. Step three, divide the first by the second, and multiply by the guarantee amount. That is the protection you may use.
+N078a · In every other case, it counts in part. If it is a bond, take its haircut first. Then three steps. Step one, take the years left on the protection, and take away zero point two five, which is three months. Step two, do the same with the years left on the loan, but never count the loan as more than five years. Step three, divide the first by the second, and multiply by the amount of the protection. That is what you may use.
 > 1 C: formula card "maturity mismatch · ≤ 3 months left → ignored · original maturity < 1 year → ignored · Pa = P × (t − 0.25) ÷ (T − 0.25) · T ≤ 5" [F32]
 
 N079 · Run one quick number on your calculator: a forty-crore guarantee with two years left, covering a loan with four years left. Shave zero point two five off both: two becomes one point seven five, and four becomes three point seven five. Multiply forty by one point seven five to get seventy, then divide seventy by three point seven five: about eighteen point six seven crore of protection counts.
 > 1 S: the calculator "2 − 0.25 = 1.75 · 4 − 0.25 = 3.75" · 2 S: "40 × 1.75 = 70 · 70 ÷ 3.75 = 18.666…" · 3 S: answer box "Pa ≈ ₹18.67 cr" [F32]
 
-N080 · Two recent updates from twenty twenty-five and twenty twenty-six to keep on one mental card. Under the Emergency Credit Line Guarantee Scheme, ECLGS, version five, from June twenty twenty-six, the risk weight is zero percent on seventy-five percent of the guaranteed portion. And a clearing-member bank's trade exposure to a qualifying central counterparty, a regulated clearing house that stands in the middle of market trades so neither party faces the other directly, carries two percent.
+N080 · Two recent changes from RBI. Under the Emergency Credit Line Guarantee Scheme, ECLGS, version five, from June twenty twenty-six, the risk weight is zero percent on seventy-five percent of the guaranteed portion. And a clearing-member bank's trade exposure to a qualifying central counterparty, a regulated clearing house that stands in the middle of market trades so neither party faces the other directly, carries two percent.
 > 1 C: card "E-C-L-G-S 5.0 · 0 % on 75 % of the guaranteed part (16 Jun 2026) · qualifying central counterparty trade exposure · 2 %" [F6, F19]
 
 N081 · And one quick future footnote to park in the margin and keep strictly separate from today's exam numbers. RBI has issued a revised standardised approach taking effect from April twenty twenty-seven: double A moves to twenty percent, triple B to seventy-five, and housing moves to LTV bands from twenty to forty percent.
 > 1 C: card "issued, coming 1 Apr 2027: AA 20 · BBB 75 · housing by L-T-V 20–40 % · commitments 40 % (≤ 1 year: 30 % first 3 years) · cancellable 10 % (5 % first 3 years) · gold haircut 20 % · exams on rules to 31 Dec 2026 → today's table" [F33] · 2 C: trap card "new table as today's ✗"
 
-N081a · Under that same April twenty twenty-seven framework, most undrawn commitments move to forty percent, starting at thirty for one-year limits in the first three years, and the gold haircut rises to twenty percent. Park that future list aside for now: for any exam up to December twenty twenty-six, and for Godavari Steels next, use only today's table.
+N081a · Under that same April twenty twenty-seven framework, most undrawn commitments move to forty percent, starting at thirty for one-year limits in the first three years, and the gold haircut rises to twenty percent. So which table do you use in the May or June twenty twenty-seven exam? That exam goes by the rules as they stood on the thirty-first of December twenty twenty-six. Do your sums with today's table, and know the new one as a change that begins in April.
 > 1 N: "Under that same April twenty"
 
 N082 · Quick eligibility check before our full branch case. Can equity shares reduce a loan's capital charge under RBI's rules?
 > 1 S: question card · H: 4 s
 
-N083 · No, equity shares are not on RBI's eligible collateral list. All three trays are now set, so let us bring back Godavari Steels.
+N083 · No, equity shares are not on RBI's eligible collateral list. Borrower, off-balance-sheet item, security: we have everything we need, so let us bring back Godavari Steels.
 > 1 S: answer "✓ no" · H: 3 s
 
 ## A branch case
@@ -337,7 +337,7 @@ N086 · Step one: work out the term loan's risk-weighted assets after the thirty
 N087 · Our own rupee fixed deposit has zero haircut and zero currency mismatch. So one hundred minus thirty leaves seventy crore of net exposure. Multiply seventy by single A's fifty percent, zero point five, and you get thirty-five crore.
 > 1 S: the calculator "100 − 30 = 70 · 70 × 50 % = 35" · 2 S: answer box "loan R-W-A ₹35 cr" [F28, F29, F8]
 
-N088 · Step two: calculate the risk-weighted assets for the fifty-crore trade letter of credit and the twenty-crore financial guarantee. Work it on your own first; the pause button is yours.
+N088 · Step two: calculate the risk-weighted assets for the fifty-crore trade letter of credit and the twenty-crore financial guarantee.
 > 1 S: step card "2 · L-C and guarantee: × C-C-F × RW" · H: 12 s
 
 N089 · For the trade letter of credit, fifty times a twenty percent factor, zero point two, gives ten crore, and ten times fifty percent gives five crore. For the financial guarantee, twenty times a hundred percent factor gives twenty crore, and twenty times fifty percent gives ten crore.
@@ -349,7 +349,7 @@ N090 · Step three: add all three to get Godavari Steels' total risk-weighted as
 N091 · Thirty-five plus five plus ten equals fifty crore of total risk-weighted assets. At nine percent, fifty times zero point zero nine is four and a half crore. At eleven and a half percent, fifty times zero point one one five is five point seven five crore. That is the exact capital Godavari Steels uses.
 > 1 S: the calculator "35 + 5 + 10 = 50 · 50 × 9 % = 4.5 · 50 × 11.5 % = 5.75" · 2 S: the scale settles · 3 S: answer box "R-W-A ₹50 cr · capital ₹4.5 cr (9 %) · ₹5.75 cr (11.5 %)"
 
-N092 · Notice the two classic traps you just avoided: giving the trade letter of credit a hundred percent factor as if it were a financial guarantee, and deducting a haircut on the bank's own rupee deposit.
+N092 · There were two traps in that one: giving the trade letter of credit a hundred percent factor as if it were a financial guarantee, and deducting a haircut on the bank's own rupee deposit.
 > 1 C: trap card "trade L-C at 100 % ✗ · haircut on own deposit ✗"
 
 ## Past-exam round
@@ -384,12 +384,12 @@ N101 · One hundred and twenty, plus forty, plus zero: one hundred and sixty lak
 N101a · One and two only; protection that was under a year from the start does not count. Last, question ten, a sum to type. An unrated company, whose bank loans together are eighty crore, has a term loan of fifty crore with four years left. Its security is thirty crore of Government bonds with two years left. What are the risk-weighted assets of that loan?
 > 1 S: ✓ Q9 "1 and 2" · 2 C: Q10 "loan 50 · 4 y · G-sec 30 · 2 y · unrated" · H: 30 s [F29, F32]
 
-N101b · Thirty-six point two eight crore. Two years falls in the middle band, so two percent comes off the thirty: twenty-nine point four. Then the time: multiply by one point seven five, divide by three point seven five, and thirteen point seven two is left. Fifty minus that is thirty-six point two eight, at one hundred percent. Check your score; any miss points straight to the tray worth revising: borrower weights, conversion factors, or collateral haircuts.
+N101b · Thirty-six point two eight crore. Two years falls in the middle band, so two percent comes off the thirty: twenty-nine point four. Then the time: multiply by one point seven five, divide by three point seven five, and thirteen point seven two is left. Fifty minus that is thirty-six point two eight, at one hundred percent. If one of these went wrong, see which kind it was: borrower weights, conversion factors, or haircuts, and replay only that part.
 > 1 C: keys "30 × 2 ÷ 100 = 0.6 → 29.4 · 29.4 × 1.75 ÷ 3.75 = 13.72 · 50 − 13.72 = 36.28" · 2 N: "each miss → weights, conversion or collateral → replay that part" [F29, F32]
 
 ## Putting it on the scale
 
-N102 · Let's rebuild the scale from memory. Say each line before I say it. First, the borrower weights?
+N102 · Four pieces, four empty boxes. You fill each one before I do. First, the borrower weights?
 > 1 M: the lesson-map skeleton, four empty nodes · H: 4 s
 
 N103 · Centre zero, State guarantee twenty, Indian banks by their capital, companies by rating, big unrated firms one hundred and fifty. Second, the loan types?
@@ -401,7 +401,7 @@ N104 · Retail seventy-five, personal one hundred and twenty-five, cards one hun
 N105 · Multiply twice: financial guarantee one hundred, performance and bid bond fifty, trade letter of credit twenty. And fourth, security?
 > 1 M: node 3 fills · H: 4 s
 
-N106 · And fourth, security: eligible collateral cuts exposure after its haircut, plus eight percent for a currency mismatch; a guarantee simply swaps the weight.
+N106 · Eligible collateral cuts exposure after its haircut, plus eight percent for a currency mismatch; a guarantee simply swaps the weight.
 > 1 M: node 4 fills; the map glows once; the Module B map's branch 4 adds "credit RWA"
 
 ## Close
@@ -415,5 +415,5 @@ N108 · One thought to carry into next class. Suppose your bank's trading desk h
 N109 · Next class we move into market risk: bonds and currency positions whose price can move against the bank in a single day, and how RBI turns that movement into a capital charge.
 > 1 S: a bond price chart dipping; a currency board
 
-N110 · That is one full customer file weighed, line by line. Put the calculator down for tonight; next time on OfficerOS, we open the bank's trading book.
+N110 · That is one full customer file weighed, from the loan to its security. Put the calculator down for tonight; next class, we open the bank's trading book.
 > 1 N: "that's our class" · 2 S: the page closes; map B with branches 1, 2, 3, 4 and 5 lit

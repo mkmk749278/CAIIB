@@ -189,7 +189,7 @@ N091 · Recall the two forex open-position ceilings from our treasury organisati
 N094a · To measure the open position across multiple currencies, convert each to rupees, add all net longs, add all net shorts, and take the higher of the two totals.
 > 1 N: "Shorthand: Σ net longs vs Σ net shorts (in ₹) → take the higher" [F8]
 
-N094b · Never subtract one from the other, and never add both. December twenty twenty-six asked this as a no-options sum. On that open position, the bank holds nine percent capital.
+N094b · Never subtract one from the other, and never add both. December twenty twenty-six asked this as a no-options sum. On that open position, the bank holds nine percent capital, the same nine percent RBI asks on risk-weighted assets.
 > 1 C: trap card "longs − shorts ✗ · longs + shorts ✗ · higher of the two ✓ · capital 9%" [F8]
 
 N098 · Second, the Aggregate Gap Limit, or AGL, which caps the mismatched dates of dollars received and paid over the coming months, at six times total capital. So a bank with one thousand crore of capital may leave two hundred fifty crore open overnight, while its gaps may add up to six thousand crore.
@@ -288,7 +288,7 @@ N130 · And what control keeps any single counterparty failure small?
 N131 · Every counterparty gets a limit on how much business may be running with it at a time.
 > 1 S: other banks appear outside the desk [F12] · 2 C: card "Counterparty limit: every deal counts · excess reported at once" [F12]
 
-N132 · Hold the first two risks cleanly: desk limits guard against market risk, while counterparty limits guard against credit risk.
+N132 · So desk limits guard against market risk, while counterparty limits guard against credit risk.
 > 1 C: card "Market risk → position & stop-loss limits · Credit risk → counterparty & settlement limits" [F38]
 
 ## Chapter 6 · Evening: one number for tomorrow
@@ -343,7 +343,7 @@ N148 · The bank's own capital absorbs those extreme losses, and that is what we
 
 ## Exam cards
 
-N149 · That wraps up Farhan's afternoon on the floor. Now seven quick rule cards tied to the desk before our closing case.
+N149 · Farhan's afternoon is over. Before our closing case, seven short rules around his desk that the exam likes.
 > 1 S: chapter title "Exam cards" · cards fan out on the notebook page
 
 N150 · All of today's rules are as on thirty-one December twenty twenty-six, the date your exam follows.
@@ -516,14 +516,14 @@ N195g · Question four, three statements. One: CLS uses Payment versus Payment. 
 N195h · One and three only. DvP One is gross for both; gross bonds with net money is DvP Two.
 > 1 N: "1 and 3 ✓ · DvP-I = gross-gross · 2 = DvP-II" [F18]
 
-N196 · Say three things to yourself before closing: who fixes the stop-loss, the two settlement losses, and what VaR actually means. Give it a few seconds; pause if it helps.
+N196 · Now without looking: who fixes the stop-loss, what are the two settlement losses, and what does VaR actually mean?
 > 1 S: Mind Map C branch "Risk control" with blank twigs · H: 5 s
 
 N197 · Here is how I would say it. The Board's Risk Management Committee fixes the stop-loss, and the Mid-Office watches it.
 > 1 M: twigs light "why watch · three offices · stop-loss"
 
 N198 · If the counterparty fails before settlement, you lose the replacement cost. On settlement day, you can lose the entire principal paid.
-> 1 M: twigs light "forex limits · outsiders · other side fails"
+> 1 M: twigs light "forex limits · other side fails"
 
 N199 · And VaR is an advance warning of a bad day's loss at a chosen confidence level, never the worst possible loss.
 > 1 M: twigs light "VaR · three controls"
@@ -538,5 +538,5 @@ N202 · And carry this question forward: before any bond reaches Meera's desk, t
 N203 · Next class we open the bank's bond cupboard and see why that choice changes profit every quarter.
 > 1 S: preview card "Next class: which book does each bond belong in, and why?"
 
-N204 · That is the trading desk, its risks, and the walls that watch it. Step away from the screen for a while, and bring that broker cap figure back to OfficerOS.
+N204 · Tonight you sat in Farhan's chair. Step away from the screen for a while; that broker cap opens our next class.
 > 1 S: full branch glows; fade out

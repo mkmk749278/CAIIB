@@ -553,7 +553,7 @@ N111a · Now a full case, the kind the December papers set. Coastal Bank, all fi
 N111b · Deposits forty-two thousand, borrowings four thousand, other liabilities and provisions one thousand, and that thousand already includes a hundred and fifty of standard asset provisions. Guarantees outstanding: sixty-five hundred. Intangible assets inside Other Assets: one hundred.
 > 1 S: case board adds "deposits 42,000 · borrowings 4,000 · other liab. 1,000 (incl. std prov. 150) · guarantees 6,500 · intangibles 100"
 
-N111c · Step one: what is Coastal Bank's balance-sheet total? Take the time you need on the calculator, and pause me if it helps.
+N111c · Step one: what is Coastal Bank's balance-sheet total?
 > 1 N: "Step 1: balance-sheet total?" · H: 14 s
 
 N111d · Fifty thousand crore. Eight hundred, plus eighteen hundred, plus four hundred, plus forty-two thousand, plus four thousand, plus one thousand. The guarantees stay below the total, and the standard asset provision is already inside the one thousand, so it is not added again.
@@ -565,7 +565,7 @@ N111e · Step two: what is Coastal Bank's net worth?
 N111f · Twenty-five hundred crore. Eight hundred plus eighteen hundred, minus the hundred of intangibles. The revaluation reserve stays out.
 > 1 N: "800 + 1,800 − 100 = 2,500 ✓ · revaluation ✗" [F41]
 
-N111g · Step three: on the right shelf, cash and RBI twenty-five hundred, banks fifteen hundred, investments thirteen thousand, fixed assets one thousand, other assets two thousand. Add those five up and subtract from the fifty-thousand-crore total: what are the advances? Work it on your own first; the pause button is yours.
+N111g · Step three: on the right shelf, cash and RBI twenty-five hundred, banks fifteen hundred, investments thirteen thousand, fixed assets one thousand, other assets two thousand. Add those five up and subtract from the fifty-thousand-crore total: what are the advances?
 > 1 N: "Step 3: cash 2,500 · banks 1,500 · inv. 13,000 · fixed 1,000 · other 2,000 → advances?" · H: 14 s
 
 N111h · Thirty thousand crore. The five known shelves add to twenty thousand; fifty thousand minus twenty thousand leaves thirty thousand in Schedule nine.
