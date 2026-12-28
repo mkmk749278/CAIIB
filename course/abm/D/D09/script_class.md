@@ -52,7 +52,7 @@ N018 · Which of these is a sign of a good culture? Checks are felt as a nuisanc
 
 > 1 C: "1. Checks are a nuisance · 2. Nobody questions old habits · 3. Staff may voice concerns · Healthy?" · H: 7 s
 
-N018b · The third. Past papers ask it the other way round, too: which one is not a sign of poor culture? The answer is the same.
+N018b · The third. Now turn it round. If somebody asks which one is not a sign of a poor culture, the answer is the same.
 
 > 1 C: "3 → healthy culture (= NOT a sign of poor culture)"
 
@@ -64,7 +64,7 @@ N018d · Departments talk to each other. Compliance is independent. Somebody is 
 
 > 1 C: "5. no silos · 6. independent compliance · 7. accountability · 8. early search for risk · 9. no exceptions · 10. regular self-check"
 
-N018e · Ten signs. One paper has asked for them as a list. You do not need the exact words, just keep the picture in your mind. Think of the branch with the cake, and turn everything round.
+N018e · Ten signs. You do not need the exact words, just keep the picture in your mind. Think of the branch with the cake, and turn everything round.
 
 > 1 C: "Ten signs = the branch with the cake, turned round"
 
@@ -132,7 +132,7 @@ N026 · Many banks buy a computer system for it. It has modules for incidents, f
 
 > 1 C: "GRC system: incident, policy and compliance, audit management, RCSA, key risk indicators"
 
-N027 · The exam likes to slip wrong options into this list. Two have come up in the past. Profitability is not a part of GRC. And a customer feedback module does not belong to such a system.
+N027 · Two things do not belong here, although they sound useful. Profitability is not a part of GRC. And a customer feedback module does not belong to such a system.
 
 > 1 C: "Not part of GRC: profitability · customer feedback module"
 

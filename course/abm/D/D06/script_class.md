@@ -67,7 +67,7 @@ N026 · In nineteen ninety-eight the Basel Committee, the club of the bank super
 
 > 1 C: "Basel Committee 1998: five parts of an internal control system"
 
-N026a · The same club has also written the Core Principles for good supervision, and there are twenty-nine of them. This number has come up in past papers. It is for the supervisors, not for your branch.
+N026a · The same club has also written the Core Principles for good supervision, and there are twenty-nine of them. So do not mix the two numbers. Five parts are for your branch. Twenty-nine principles are for the supervisors.
 
 > 1 C: "Basel Core Principles: 29 · for bank supervisors"
 
@@ -133,7 +133,7 @@ N046 · No, twice no. The ten days must be at a stretch, and they must be a surp
 
 > 1 C: "One spell · surprise"
 
-N046a · Now one without options. A cashier went on leave on Monday and came back on the next Friday, with one bank holiday in between. How many working days was he away? The week has five working days.
+N046a · Now count one with me. A cashier went on leave on Monday and came back on the next Friday, with one bank holiday in between. How many working days was he away? The week has five working days.
 
 > 1 C: "Leave Monday to Thursday of next week · 5-day week · 1 holiday → working days?" · H: 10 s
 

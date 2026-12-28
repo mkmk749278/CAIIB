@@ -233,7 +233,7 @@ N068 · The Board will meet to approve the results. The bank must tell the excha
 
 > 1 C: "Regulation 29: at least 2 working days before, both days excluded"
 
-N068a · Not for every meeting. Exams like to give a list and ask which one does not belong. The results are on it, and the dividend, and bonus shares. So is a buyback, and leaving the stock exchange. So is raising money, for example with a rights issue.
+N068a · Not for every meeting. Only for the ones that move the share price. The results, the dividend, bonus shares. A buyback, and leaving the stock exchange. And raising money, for example with a rights issue.
 
 > 1 C: "Tell the exchange before: results · dividend · bonus · buyback · delisting · fund raising (+ changing rights of a security, or its interest / redemption date)"
 
@@ -285,7 +285,7 @@ N070d · Old books give you twenty-one days for the governance report and for th
 
 > 1 C: "21 days: shareholding pattern ✓ · governance report, complaints: SEBI fixes the date"
 
-N070g · Papers also ask for the numbers of these SEBI rules, so let us put a number on each door. Twenty-nine is the letter before the meeting. Thirty is big news. Thirty-three is the results. Forty-six is the bank's own website. And forty-seven is the newspaper.
+N070g · Let us put a number on each of these doors, the regulation numbers in SEBI's rules. Twenty-nine is the letter before the meeting. Thirty is big news. Thirty-three is the results. Forty-six is the bank's own website. And forty-seven is the newspaper.
 
 > 1 C: "SEBI Listing Regulations: 29 prior notice · 30 material events · 33 results · 46 website · 47 newspaper"
 

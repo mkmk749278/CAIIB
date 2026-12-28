@@ -71,7 +71,7 @@ N018 · And when it has happened, there is an inquiry, and then a punishment. Th
 
 > 1 C: "3. Punitive: after · inquiry, punishment"
 
-N019 · Past exams like to add a fourth one, corrective vigilance. It sounds good, but it is not one of the three.
+N019 · Sometimes a fourth one is added, corrective vigilance. It sounds good, but it is not one of the three.
 
 > 1 C: "Trap: “corrective vigilance” ✗"
 
@@ -137,7 +137,7 @@ N037a · How does RBI see this work in the public sector? Four times a year the 
 
 > 1 C: "Vigilance Monitoring Return (VMR-I): quarterly"
 
-N042x · The CVC also puts a clock on the CVO's desk. When the CVC sends a complaint, the CVO has one month to look at it and decide what to do. If an investigation is needed, the report is due in three months.
+N042x · The CVC also puts a clock on the CVO's desk. When the CVC sends a complaint, the CVO has one month to look at it and decide what to do. If an investigation is needed, the report is due in three months. The twelve weeks you know are only for the letter of a whistle-blower, the PIDPI letter.
 
 > 1 C: "CVO: decide on a complaint in 1 month · investigation report in 3 months"
 
@@ -235,7 +235,7 @@ N072 · Is he free then? No. He signed for something that he never saw. For this
 
 > 1 C: "Not free: ordinary disciplinary case for negligence"
 
-N072a · Tenzin asks, and if somebody finds such a mistake only after ten years? Past papers give this answer. After four years, or after two internal audits have seen nothing, the bank normally lets an honest mistake rest. But never a fraud, never a crime, and never bad intention.
+N072a · Tenzin asks, and if somebody finds such a mistake only after ten years? The usual answer is this. After four years, or after two internal audits have seen nothing, the bank normally lets an honest mistake rest. But never a fraud, never a crime, and never bad intention.
 
 > 1 C: "As past papers put it: normally no action after 4 years or 2 internal audits · not for fraud, crime or bad intention"
 

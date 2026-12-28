@@ -23,7 +23,7 @@ N003 · There was a false shop on the internet. Bikram paid twenty thousand ther
 
 > 1 C: "False shop → takes ₹20,000 · buys from a real shop with a stolen card → phone to Bikram"
 
-N004 · Three sides, the buyer, the real shop, and the owner of the card. That is why it is called triangulation. In the exam you get such a story, and four names below it. So today we do it like that. First the story, then the name.
+N004 · Three sides, the buyer, the real shop, and the owner of the card. That is why it is called triangulation. We do every trick like this today. First the story, then the name.
 
 > 1 C: "Triangulation fraud · first the story, then the name"
 
@@ -157,7 +157,7 @@ N030 · The third one locks all your files, and then a letter comes. Pay, and yo
 
 > 1 C: "Ransomware: locks (encrypts) files, demands money"
 
-N031 · What helps against ransomware? Copies of all your data, kept somewhere else, and tested. Updates on time. One thing never helps, and a past question had it in the list. Clicking on the link in a strange email, just to test it.
+N031 · What helps against ransomware? Copies of all your data, kept somewhere else, and tested. Updates on time. And what never helps? Clicking on the link in a strange email, just to test it.
 
 > 1 C: "Helps: separate, tested backups · timely patches · Never: click a link in an unsolicited email"
 
@@ -165,7 +165,7 @@ N032 · And the last threat is the quiet one. He gets into the network of the ba
 
 > 1 C: "APT, Advanced Persistent Threat: hidden, patient, long-term"
 
-N033 · An exam statement says, an APT hits at once, makes a lot of noise, and is gone again. True?
+N033 · Zubin says, an APT hits at once, makes a lot of noise, and is gone again. True?
 
 > 1 C: "'An APT causes immediate, short disruption.' True?" · H: 5 s
 
@@ -195,6 +195,18 @@ N039 · No, and no. It is the same idea as in compliance. Who guards must not se
 
 > 1 C: "CISO: no business targets · no direct reporting to the head of IT"
 
+N041a · The safest time to think about risk is before the bank builds something. Say the bank wants to start a new loan app. Which risks come with it? People who do not pay back, that is credit risk. A system that fails, or a hacker, that is operational risk.
+
+> 1 C: "New loan app: credit · operational and cyber · liquidity · market · strategic · fraud"
+
+N041b · Too many loans at the same time, and no cash left, that is liquidity risk. And if nobody wants the app, it was the wrong road from the beginning. That is strategic risk.
+
+> 1 C: add "no cash → liquidity · wrong idea → strategic"
+
+N041d · And one more, if prices move against the bank, interest rates for example. That is market risk. So one small app can carry all five.
+
+> 1 C: "Credit, operational, liquidity, strategic, market: all of these"
+
 N040 · The bank also tests its own walls by attacking itself. Every six months it looks for holes in its most important systems, this is the vulnerability assessment. And once a year friendly hackers really try to get in, this is the penetration test.
 
 > 1 C: "Critical systems: vulnerability assessment every 6 months · penetration test every 12 months"
@@ -206,18 +218,6 @@ N041 · And if it still happens, one night, at two? Then a very short clock runs
 N041c · For CERT-In the clock is also six hours. And it wants one more thing. The bank must keep the logs of its computers for a hundred and eighty days, and it must keep them in India.
 
 > 1 C: "CERT-In: report within 6 hours · logs kept 180 days, in India"
-
-N041a · The exam sometimes asks about the bank's own plans too. Say the bank wants to start a new loan app. Which risks come with it? People who do not pay back, that is credit risk. A system that fails, or a hacker, that is operational risk.
-
-> 1 C: "New loan app: credit · operational and cyber · liquidity · market · strategic · fraud"
-
-N041b · Too many loans at the same time, and no cash left, that is liquidity risk. And if nobody wants the app, it was the wrong road from the beginning. That is strategic risk.
-
-> 1 C: add "no cash → liquidity · wrong idea → strategic"
-
-N041d · And one more, if prices move against the bank, interest rates for example. That is market risk. In the past paper the answer was, all of these.
-
-> 1 C: "Credit, operational, liquidity, strategic, market: all of these"
 
 N042 · So much for the bank. And what about you, when you are the customer? No link from a stranger. No OTP and no PIN to anybody. And if your money goes, block the card and call nineteen thirty. The faster you call, the better the chance that the money can still be stopped.
 

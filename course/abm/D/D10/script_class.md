@@ -45,11 +45,11 @@ N009 · Let us begin with the public sector banks, which belong to the Governmen
 
 > 1 C: "PIDPI Resolution, 2004"
 
-N012 · Public Interest Disclosure and Protection of Informers. Past exams want the full name, and the year.
+N012 · Public Interest Disclosure and Protection of Informers. Keep the full name, and the year.
 
 > 1 C: "PIDPI = Public Interest Disclosure and Protection of Informers · 21 April 2004, amended 2013"
 
-N012s · Why do we have it? It makes an office transparent, and it builds a culture of accountability. A past paper left exactly this word out, and you had to fill it in.
+N012s · Why do we have it? It makes an office transparent, and it builds a culture of accountability. Accountability means, somebody has to answer for what he does.
 
 > 1 C: "Whistleblower policy: transparency and a culture of ACCOUNTABILITY"
 
@@ -57,7 +57,7 @@ N013 · Anybody may write, an officer, a customer, or an organisation. About cor
 
 > 1 C: "Who: any person or public servant or NGO (not the forces under Article 33) · about: corruption, misuse of office"
 
-N015 · And to whom? To the Central Vigilance Commission in Delhi, the CVC. Exams put the C-B-I next to it as a decoy. The CVC can call the C-B-I for help, but your letter goes to the CVC.
+N015 · And to whom? To the Central Vigilance Commission in Delhi, the CVC. Not to the C-B-I. The CVC can call the C-B-I for help, but your letter goes to the CVC.
 
 > 1 C: "Designated Agency: Central Vigilance Commission (CVC) · CBI or police may only assist"
 
@@ -73,7 +73,7 @@ N023 · A clerk sends a letter without a name. But he puts photos of all nine fa
 
 > 1 C: "No name, but strong proof · Action?" · H: 6 s
 
-N024 · No. No name, no action, even with the best proof. This has come up in past exams as a false statement.
+N024 · No. No name, no action, even with the best proof. Many people would say yes here. It is still no.
 
 > 1 C: "Still no action"
 
@@ -149,7 +149,7 @@ N050 · What belongs in such a policy? Four things. A proper way to report. Your
 
 > 1 C: "Four parts: formal channel · confidentiality · protection from retaliation · investigation and correction"
 
-N051 · An exam statement says: under a good policy, staff may report through any informal channel. Right?
+N051 · Tenzin says, under a good policy, staff may report through any informal channel, even over a cup of tea. Right?
 
 > 1 C: "'Report through any informal channel.' Right?" · H: 5 s
 

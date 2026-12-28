@@ -171,7 +171,7 @@ N050 · He asks three things. Did we follow our own loan policy? Did we follow t
 
 > 1 C: "Policy? · Sanction terms? · Early warning signals?"
 
-N050a · When does he come? For a new or a renewed loan, three to six months after the sanction. He reads all the big ones. From the small ones he picks a random sample, say five to ten out of a hundred.
+N050a · When does he come? For a new or a renewed loan, usually three to six months after the sanction, and the really big ones first, within three months. The big ones he reads all. From the small ones he picks a random sample, say five to ten out of a hundred.
 
 > 1 C: "New / renewed loans: within 3–6 months of sanction · all above the cut-off · random 5–10 % of the rest"
 
@@ -183,7 +183,7 @@ N050c · And where does he sit? Must he go and see the borrower's factory?
 
 > 1 C: "Credit audit: at the factory?" · H: 4 s
 
-N050d · No. He sits in the branch, with the files. This has come up as a trap.
+N050d · No. He sits in the branch, with the files. Visiting the factory is somebody else's work.
 
 > 1 C: "At the branch, on site · no visit to the borrower's factory"
 

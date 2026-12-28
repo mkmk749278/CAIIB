@@ -91,11 +91,11 @@ N026 · A few neighbouring risks have come up in past exams, so meet them quickl
 
 > 1 C: "Strategic risk: poor business decisions, or not reacting to change"
 
-N027 · And if a fraud eats the whole capital, or a ban closes the bank, the exam calls it annihilation risk. You will not find this word in RBI's rules, only in question papers.
+N027 · And if a fraud eats the whole capital, or a ban closes the bank, there is a heavy word for it, annihilation risk. You will not find this word in RBI's rules, but you may meet it in a question.
 
 > 1 C: "Annihilation risk (exam term): loss, fraud or ban that ends the bank"
 
-N027a · And the big neighbour, operational risk. A process fails, a person fails, a system fails, or something comes from outside, like a flood. RBI's sentence has a tail that exams love. Legal risk is inside. Strategic risk and reputation risk are outside.
+N027a · And the big neighbour, operational risk. A process fails, a person fails, a system fails, or something comes from outside, like a flood. RBI's sentence has a tail, and the tail is where people slip. Legal risk is inside. Strategic risk and reputation risk are outside.
 
 > 1 C: "Operational risk: process · people · systems · external events · legal risk IN · strategic and reputational risk OUT"
 

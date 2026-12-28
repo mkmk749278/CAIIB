@@ -154,7 +154,7 @@ N036 · The senior management writes it. The Board reviews it at least once a ye
 
 > 1 C: "Senior management · at least once a year"
 
-N036a · That blue file also has one rule for any overseas branch, say in London or Dubai. It has two rulers, the country where it stands and RBI. Where their rules differ, it follows the stricter one. Its people test the rules every quarter, and send a certificate to the head office. One past paper asked by when the certificate must reach the head office. The answer was within five days after the month ends.
+N036a · That blue file also has one rule for any overseas branch, say in London or Dubai. It has two rulers, the country where it stands and RBI. Where their rules differ, it follows the stricter one. Its people test the rules every quarter. And every month it sends a compliance certificate to the head office, within five days after the month ends.
 
 > 1 C: "Branch abroad: host + home rules, the stricter wins · policy review yearly · testing quarterly · certificate within 5 days of month-end (recalled answer)"
 
@@ -341,7 +341,7 @@ N080 · They must be finished in the time RBI gave, and well before the next cyc
 
 > 1 C: "In the given time, well before the next cycle"
 
-N080a · Now one in the exam's own style. Which of these is not the work of the compliance department? Reading a new circular before it goes out. Watching a new product for six months. Or doing the internal audit of a branch?
+N080a · One more, quickly. Which of these is not the work of the compliance department? Reading a new circular before it goes out. Watching a new product for six months. Or doing the internal audit of a branch?
 
 > 1 C: "NOT compliance work? 1. Vet circulars · 2. Watch new products · 3. Internal audit of a branch" · H: 6 s
 
